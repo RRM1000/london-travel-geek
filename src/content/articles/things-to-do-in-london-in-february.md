@@ -59,7 +59,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 
 ## Lunar New Year — from Saturday 6 February
 
-**Lunar New Year's Day falls on Saturday 6 February 2027**, the start of the Year of the Goat. [Chinatown London](https://chinatown.co.uk/en/experience/whats-on/chinese-new-year-in-chinatown/) covers the neighbourhood's celebrations, and the festival traditionally lasts 15 days, to the Lantern Festival on **20 February**, so the lanterns and the New Year menus overlap half term. Our [Chinese New Year in London guide](/articles/chinese-new-year-london/) covers the celebrations in full, and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) ends among the lanterns in Newport Place.
+**Lunar New Year's Day falls on Saturday 6 February 2027**, the start of the Year of the Goat. [Chinatown London](https://chinatown.co.uk/en/experience/whats-on/chinese-new-year-in-chinatown/) covers the neighbourhood's celebrations, and the festival traditionally lasts 15 days, to the Lantern Festival on **20 February**, so the lanterns and the New Year menus overlap half term. Our [Chinese New Year in London guide](/articles/chinese-new-year-london/) covers the celebrations in full, and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) ends among the lanterns in Newport Place. For the other food festivals of the year, see [London food festivals 2027](/articles/london-food-festivals-2027/).
 
 ## Pancake Day — Tuesday 9 February
 

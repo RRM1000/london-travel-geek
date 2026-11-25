@@ -77,7 +77,7 @@ April 2027 starts in the second week of the Easter school holidays and ends with
 
 ### The Ideal Home Show — 2 to 11 April
 
-**The [Ideal Home Show](https://www.idealhomeshow.co.uk/) is at Olympia from Friday 2 to Sunday 11 April**, with its Eat & Drink Festival inside. Tickets are sold through See Tickets, linked from the show's site. **Grand Designs Live** follows at ExCeL from 30 April to 3 May ([Grand Designs Live](https://www.granddesignslive.com/)); the rest of the year's shows are in our [exhibitions and conventions guide](/articles/exhibitions-conventions-london/).
+**The [Ideal Home Show](https://www.idealhomeshow.co.uk/) is at Olympia from Friday 2 to Sunday 11 April**, with its Eat & Drink Festival inside (more in [London food festivals 2027](/articles/london-food-festivals-2027/)). Tickets are sold through See Tickets, linked from the show's site. **Grand Designs Live** follows at ExCeL from 30 April to 3 May ([Grand Designs Live](https://www.granddesignslive.com/)); the rest of the year's shows are in our [exhibitions and conventions guide](/articles/exhibitions-conventions-london/).
 
 ### Gigs
 

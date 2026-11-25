@@ -27,7 +27,7 @@ heroImageAlt: "Jungle on the main stage at All Points East in Victoria Park at n
 
 > 💡 **The Short Version:** These London festivals have **2027 dates**: **Country to Country** at The O2 (12–14 March); **GALA** in Peckham Rye Park (28–30 May); four in **Brockwell Park** around the late May bank holiday, **Field Day** (29 May), **Cross the Tracks** (30 May), **City Splash** (31 May) and **Mighty Hoopla** (5–6 June); **Meltdown** at the Southbank Centre (10–20 June, curated by FKA twigs); **Hampton Court Palace Festival** (15–27 June); **Embrace LDN** in Finsbury Park (2–4 July, sold out); **Kaleidoscope** at Alexandra Palace (10 July); and **Rock N Roll Circus** in Gunnersbury Park (22–25 July). **BST Hyde Park** has announced **Bon Jovi** (24 June), **Muse** (26 June) and **Raye** (10 and 11 July), and **All Points East** has announced **Phoebe Bridgers** (27 August); the rest of both line-ups are still to come. Within a train ride, **Reading** (26–29 August), **Boomtown** (11–15 August), **Love Supreme** (2–4 July), **Henley** (7–11 July) and **Cambridge Folk Festival** (ends 1 August) have set their dates, and several are already on sale. Still to come in 2026: the **EFG London Jazz Festival** (until 22 November).
 
-Looking for 2027 stadium and arena concerts rather than festivals? See [London Concerts 2027](/articles/london-concerts-2027/).
+Looking for 2027 stadium and arena concerts rather than festivals? See [London Concerts 2027](/articles/london-concerts-2027/). If the food is the draw, see [London food festivals 2027](/articles/london-food-festivals-2027/).
 
 ## 2027 at a glance
 
@@ -248,6 +248,7 @@ Each of these has a station about **90 minutes or less by train from central Lon
 - 📅 **[Major Events Calendar](/whats-on/big-events/)**: the big gigs, sport and shows by month
 - 🎟️ **[Tickets Going On Sale Soon](/whats-on/on-sale/)**
 - 🎤 **[Best Live Music Venues in London](/articles/best-live-music-venues-london/)**
+- 🍺 **[London Beer Festivals 2027](/articles/london-beer-festivals-2027/)**: Dulwich, Ealing and the London Craft Beer Festival in Southwark Park
 - 🚆 **[Day Trips from London](/articles/day-trips-from-london/)**
 - 🎓 **[Cambridge Day Trip](/articles/cambridge-day-trip/)** and **[Oxford Day Trip](/articles/oxford-day-trip/)**
 - 🌳 **[Hackney Area Guide](/articles/hackney-area-guide/)**: Victoria Park and the canal

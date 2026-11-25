@@ -145,6 +145,8 @@ Chinatown sits between Soho, Covent Garden and Leicester Square. Our [where to s
 
 ## The rest of February
 
+Food festivals through the year, from the London Coffee Festival to Taste of London, are in [London food festivals 2027](/articles/london-food-festivals-2027/).
+
 **[Things to do in London in February](/articles/things-to-do-in-london-in-february/)** has the whole month, and **Valentine's Day** is on Sunday 14 February: our [Valentine's Day guide](/articles/valentines-day-london/) has the restaurants and the views. For the neighbourhood the rest of the year, see the [Soho area guide](/articles/soho-area-guide/).
 
 <div data-submit-event></div>

@@ -358,6 +358,7 @@ Check the difference before you plan a morning around one.
 
 ## Continue planning your London trip
 
+- 🎪 **[London Food Festivals 2027](/articles/london-food-festivals-2027/)** — the ticketed festivals, from Taste of London to Meatopia
 
 - 🥪 **[The Best Market Stalls in London](/articles/best-market-stalls-london/)** — which traders to eat at once you are there
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for and the best day to go

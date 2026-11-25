@@ -286,6 +286,7 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 - **[Christmas markets in London](/articles/christmas-markets-london/)** — every market's 2026 dates and hours, including Greenwich and Kingston.
 - **[The Christmas walk](/articles/christmas-walk-london/)** — London Bridge to Covent Garden through the markets, starting at the Horniman and ending at Mr Fogg's.
 - **[The Christmas lights walk](/articles/christmas-lights-walk-london/)** — Oxford Street to Trafalgar Square after dark, a few minutes from the Salisbury.
+- **[London beer festivals](/articles/london-beer-festivals-2027/)** — Pig's Ear in Clapton runs 1 to 5 December, and the 2027 dates are there too.
 - **[The most beautiful pubs in London](/articles/most-beautiful-pubs-london/)** — the gin palaces and the flower-covered fronts, all year.
 - **[Historic pubs and dining rooms](/articles/historic-pubs-dining-rooms-london/)** — the coaching inns, chophouses and riverside taverns behind several of these.
 

@@ -280,6 +280,7 @@ Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop 
 
 - 🍹 **[The Best Rooftop Bars in London](/articles/best-rooftop-bars-london/)** — drinking outside one floor up, and which roofs are covered
 - 🍻 **[The Best Craft Beer Pubs in London](/articles/best-craft-beer-pubs-london/)**
+- 🍺 **[London Beer Festivals 2027](/articles/london-beer-festivals-2027/)** — dates and prices for the summer's outdoor festivals, including Ealing's Walpole Park and Southwark Park
 - 🏛️ **[The Most Beautiful Pubs in London](/articles/most-beautiful-pubs-london/)**
 - 🍻 **[London's Historic Pubs and Dining Rooms](/articles/historic-pubs-dining-rooms-london/)**
 - 🍽️ **[The Best Gastropubs in London](/articles/best-gastropubs-london/)**
