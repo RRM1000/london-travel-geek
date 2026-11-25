@@ -2,6 +2,12 @@
 title: "London Deals This Month: January 2027 Theatre Sales, Cheap Tickets, Trains and Day Trips"
 seoTitle: "London Deals This Month: Food, Theatre & Days Out"
 description: "London deals for January 2027: the West End New Year Sale from 5 January, £20 off Wicked, pay-what-you-wish Renoir, £1 Roman Baths returns, £39 Eurostar and £19 LNER fares, plus what closes for the month."
+heroImage: "../../assets/articles/london-deals-this-month/shaftesbury-avenue-theatres.jpg"
+heroImageAlt: "Shaftesbury Avenue at night, with the Lyric and Apollo theatre signs lit up, Hadestown posters outside the Lyric, a crowd in winter coats on the pavement and a red double-decker bus"
+heroImageCredit: "Bryn Holmes"
+heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftesbury_Avenue_-_geograph.org.uk_-_7746457.jpg"
+heroImageLicense: "CC BY-SA 2.0"
+heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
 reviewBy: 2026-12-15
 sites: [london]

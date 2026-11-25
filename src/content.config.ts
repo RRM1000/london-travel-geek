@@ -94,6 +94,14 @@ const articles = defineCollection({
           message: `${length} characters, and Google cuts titles after about ${SEO_TITLE_MAX}. Shorten it: "${shown}"`,
         });
       }
+      // Rob, 25 November 2026: every published page has a hero image.
+      if (!data.draft && !data.heroImage) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["heroImage"],
+          message: "Every published page needs a hero image (landscape, at least 1.3:1). Add heroImage, or keep the page as draft: true.",
+        });
+      }
       // Rob, 4 October 2026: the updated date is never before the published one.
       if (data.updatedAt && data.updatedAt < data.publishedAt) {
         ctx.addIssue({

@@ -2690,6 +2690,22 @@ const hasAds = !isAdFree(Astro.url.pathname);
     flex: 0 0 auto;
   }
 
+  /* The tours card is the one that gives. Without min-height: 0 it kept its
+     natural 616px, the column's content ran 220px past its cap, and at the
+     end of the article the overflow hung over Related guides (Rob, 25 Nov
+     2026, the theatre guide). It now crops to the space left, and the column
+     clips anything else, keeping 1rem for the cards' shadows. */
+  .article__sidebar > :global(.sidebar-book:not(.sidebar-book--hotels)) {
+    flex: 0 1 auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .article__sidebar:not(.article__sidebar--ads) {
+    overflow: clip;
+    overflow-clip-margin: 1rem;
+  }
+
   /* The Hotels.com card under the tours card needs its height reserved too, so
      on a short screen the contents list scrolls instead of the pair cropping. */
   :global(.article__sidebar:has(> .sidebar-stay)) {
