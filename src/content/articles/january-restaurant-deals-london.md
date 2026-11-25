@@ -70,7 +70,7 @@ The festive brunch ends on 30 December, and the **classic bottomless brunch, fro
 
 ### The West End New Year Sale
 
-**Official London Theatre's New Year Sale launches on Tuesday 5 January 2027** with special offers, exclusive ticket prices and **dining deals**. The restaurants taking part are listed on the [sale page](https://officiallondontheatre.com/sale/) when it opens; the theatre side is on our [London deals this month](/articles/london-deals-this-month/) page.
+**Official London Theatre's New Year Sale launches on Tuesday 5 January 2027** with special offers, exclusive ticket prices and **dining deals**. The restaurants taking part are listed on the [sale page](https://officiallondontheatre.com/sale/) when it opens; our [London deals this month](/articles/london-deals-this-month/) page covers the theatre sale and the month's other offers.
 
 ## Dry January: where to drink alcohol-free
 
@@ -134,7 +134,7 @@ Every 2-for-1 offer in London, with its branch and condition, is on our [2-for-1
 - 🍽️ **[London food deals](/articles/food-deals-london/)**: every restaurant offer by type and by day of the week
 - 🥗 **[Set lunch and pre-theatre menus](/articles/restaurant-deals-london/)**: fixed-price menus across London
 - 🍸 **[Happy hours](/articles/happy-hour-london/)**: by area, with times
-- 📅 **[London deals this month](/articles/london-deals-this-month/)**: January's theatre sales, museum offers and train fares
+- 📅 **[London deals this month](/articles/london-deals-this-month/)**: theatre sales, museum offers and train fares for the month ahead
 - 🎉 **[Things to do in London in January](/articles/things-to-do-in-london-in-january/)**: the events, the end of Christmas and the sport
 - 🥞 **[Pancake Day in London](/articles/pancake-day-london/)**: races and pancakes on Tuesday 9 February
 - 🏷️ **[All London deals](/articles/london-deals/)**
