@@ -1,0 +1,30 @@
+---
+// One page per 3D venue map, built from data/3d-maps/<slug>.json.
+// noindex until Rob signs the maps off.
+import fs from "node:fs";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import VenueMap3D from "../../components/VenueMap3D.astro";
+
+export function getStaticPaths() {
+  const dir = "data/3d-maps";
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => {
+      const data = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
+      return { params: { slug: data.slug }, props: { data } };
+    })
+    .filter((p) => p.props.data.slug && p.props.data.units?.length);
+}
+
+const { data } = Astro.props as { data: any };
+const placed = data.units.length;
+const levels = data.levels.length;
+---
+<BaseLayout title={`${data.name} 3D map`} description={`Interactive 3D map of ${data.name}: find any shop by name, level by level.`} noindex>
+  <article class="container">
+    <h1>{data.name}: 3D map</h1>
+    <p>Search for a shop, pick a level, or tap any unit. {levels > 1 ? `${levels} levels` : "One level"}, {placed} shops and places to eat.</p>
+    <VenueMap3D data={data} title={data.name} />
+  </article>
+</BaseLayout>

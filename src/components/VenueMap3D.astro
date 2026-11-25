@@ -1,0 +1,59 @@
+---
+// Interactive 3D map of a shopping centre or market. Data: data/3d-maps/<slug>.json.
+interface Props { data: unknown; title: string }
+const { data, title } = Astro.props;
+---
+<section class="vm" data-venue-map aria-label={`3D map of ${title}`}>
+  <script type="application/json" set:html={JSON.stringify(data)} />
+  <div class="vm__bar">
+    <div class="vm__search">
+      <input type="search" placeholder="Find a shop" aria-label="Find a shop" data-vm-search autocomplete="off" />
+      <ul class="vm__results" data-vm-results></ul>
+    </div>
+    <div class="vm__levels" role="group" aria-label="Levels" data-vm-levels></div>
+    <button type="button" class="vm__chip vm__home" data-vm-home>Reset view</button>
+  </div>
+  <div class="vm__stage" data-vm-stage>
+    <div class="vm__info" data-vm-info hidden></div>
+  </div>
+  <div class="vm__cats" role="group" aria-label="Show only" data-vm-cats></div>
+  <p class="vm__hint">Drag to turn, scroll or pinch to zoom, right-drag or two fingers to move. Tap a shop for its details.</p>
+</section>
+
+<script>
+  import "../scripts/venue-map-3d.ts";
+</script>
+
+<style is:global>
+  .vm { margin: 1.5rem 0; }
+  .vm__bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; }
+  .vm__search { position: relative; flex: 1 1 14rem; }
+  .vm__search input { width: 100%; padding: 0.55rem 0.75rem; border: 1px solid var(--border, #d8d2c6); border-radius: 0.5rem; font: inherit; background: var(--surface, #fff); color: inherit; }
+  .vm__results { position: absolute; z-index: 5; left: 0; right: 0; top: 100%; margin: 0.25rem 0 0; padding: 0; list-style: none; background: var(--surface, #fff); border-radius: 0.5rem; box-shadow: 0 6px 20px rgb(0 0 0 / 0.15); }
+  .vm__results:empty { display: none; }
+  .vm__results li { padding: 0.15rem; }
+  .vm__results button { width: 100%; text-align: left; padding: 0.45rem 0.6rem; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; border-radius: 0.35rem; }
+  .vm__results button:hover, .vm__results button:focus-visible { background: var(--surface-strong, #f0ebe2); }
+  .vm__levels, .vm__cats { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .vm__cats { margin-top: 0.5rem; }
+  .vm__chip { --chip: var(--accent); padding: 0.35rem 0.7rem; border: 1px solid var(--chip); border-radius: 999px; background: var(--surface, #fff); color: inherit; font: inherit; font-size: 0.85rem; cursor: pointer; }
+  .vm__cats .vm__chip::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--chip); margin-right: 0.35rem; }
+  .vm__chip[aria-pressed="true"] { background: var(--chip); color: var(--accent-contrast, #fff); }
+  .vm__cats .vm__chip[aria-pressed="true"]::before { background: currentColor; }
+  .vm__home { --chip: var(--muted, #5a6a7d); }
+  .vm__stage { position: relative; height: min(70vh, 640px); min-height: 360px; border-radius: 0.75rem; overflow: hidden; touch-action: none; border: 1px solid var(--border, #d8d2c6); }
+  .vm__stage canvas { display: block; }
+  .vm__labels { position: absolute; inset: 0; pointer-events: none; }
+  .vm__label { padding: 0.15rem 0.45rem; border-radius: 0.3rem; background: rgb(20 24 30 / 0.85); color: #fff; font-size: 0.75rem; white-space: nowrap; }
+  .vm__label.is-selected { background: var(--accent); }
+  .vm__facility { min-width: 1.4rem; padding: 0.1rem 0.3rem; border-radius: 0.3rem; background: #1f4e79; color: #fff; font-size: 0.65rem; font-weight: 700; text-align: center; }
+  .vm__facility--toilets { background: #0b6e4f; }
+  .vm__facility--station { background: #dc241f; }
+  .vm__facility--car-park { background: #1d5fb8; }
+  .vm__facility--entrance { background: #444; }
+  .vm__facility--lift, .vm__facility--escalator, .vm__facility--atm, .vm__facility--baby-change { min-width: 1.1rem; padding: 0 0.2rem; font-size: 0.6rem; opacity: 0.8; background: #4a5866; }
+  .vm__info { position: absolute; z-index: 3; left: 0.75rem; bottom: 0.75rem; max-width: calc(100% - 1.5rem); display: flex; flex-direction: column; gap: 0.15rem; padding: 0.6rem 0.8rem; border-radius: 0.5rem; background: var(--surface, #fff); box-shadow: 0 4px 16px rgb(0 0 0 / 0.18); font-size: 0.9rem; }
+  .vm__info[hidden] { display: none; }
+  .vm__info span { color: var(--muted, #5a6a7d); }
+  .vm__hint { font-size: 0.8rem; color: var(--muted, #5a6a7d); margin-top: 0.5rem; }
+</style>
