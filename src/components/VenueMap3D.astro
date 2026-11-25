@@ -41,10 +41,13 @@ const { data, title } = Astro.props;
   .vm__chip[aria-pressed="true"] { background: var(--chip); color: var(--accent-contrast, #fff); }
   .vm__cats .vm__chip[aria-pressed="true"]::before { background: currentColor; }
   .vm__home { --chip: var(--muted, #5a6a7d); }
+  .vm__chip--quiet { --chip: var(--muted, #5a6a7d); }
+  .vm__chip[hidden] { display: none; }
   .vm__stage { position: relative; height: min(70vh, 640px); min-height: 360px; border-radius: 0.75rem; overflow: hidden; touch-action: none; border: 1px solid var(--border, #d8d2c6); }
   .vm__stage canvas { display: block; }
   .vm__labels { position: absolute; inset: 0; pointer-events: none; }
   .vm__label { padding: 0.15rem 0.45rem; border-radius: 0.3rem; background: rgb(20 24 30 / 0.85); color: #fff; font-size: 0.75rem; white-space: nowrap; }
+  .vm__label--auto { padding: 0.05rem 0.35rem; background: rgb(255 255 255 / 0.88); color: #1b2430; font-size: 0.66rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.2); }
   .vm__label.is-selected { background: var(--accent); }
   .vm__facility { min-width: 1.4rem; padding: 0.1rem 0.3rem; border-radius: 0.3rem; background: #1f4e79; color: #fff; font-size: 0.65rem; font-weight: 700; text-align: center; }
   .vm__facility--toilets { background: #0b6e4f; }
