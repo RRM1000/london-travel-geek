@@ -1,8 +1,9 @@
 // 3D venue map: a shopping centre or market, level by level, with every unit
 // we can place from a source. Data comes from data/3d-maps/<slug>.json (see
-// data/3d-maps/SCHEMA.md), embedded in the page as JSON.
+// data/3d-maps/SCHEMA.md), embedded in the page as JSON. The markup lives in
+// src/components/VenueMap3D.astro.
 import * as THREE from "three";
-import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { MapControls } from "three/examples/jsm/controls/MapControls.js";
 import { CSS2DRenderer, CSS2DObject } from "three/examples/jsm/renderers/CSS2DRenderer.js";
 
 type LonLat = [number, number];
@@ -19,82 +20,140 @@ interface VenueData {
 }
 
 export const CATEGORY_COLOURS: Record<string, string> = {
-  "Fashion": "#d6392f",
-  "Shoes & Accessories": "#e07a2f",
-  "Beauty & Health": "#d4569b",
-  "Electronics": "#3a6fd8",
-  "Home": "#8a6b3f",
-  "Department Store": "#6b3fa0",
-  "Sports": "#2f9e5b",
-  "Kids & Toys": "#f2b632",
-  "Food & Drink": "#e8582b",
-  "Groceries": "#6fae3a",
-  "Entertainment": "#1d8f9e",
-  "Services": "#7a8794",
-  "Jewellery": "#c9a227",
-  "Gifts & Books": "#9e5a2f",
-  "Market Stall": "#b8476f",
+  "Fashion": "#e8697a",
+  "Shoes & Accessories": "#a3708f",
+  "Beauty & Health": "#d58bd6",
+  "Electronics": "#4f8ef7",
+  "Home": "#b99470",
+  "Department Store": "#8b7cf0",
+  "Sports": "#3fb68b",
+  "Kids & Toys": "#f4c84a",
+  "Food & Drink": "#ff8a4c",
+  "Groceries": "#8cc152",
+  "Entertainment": "#2bb3c0",
+  "Services": "#9aa5b1",
+  "Jewellery": "#d4af37",
+  "Gifts & Books": "#c97b4a",
+  "Market Stall": "#e36d9a",
 };
-const FALLBACK = "#7a8794";
-const LEVEL_GAP = 9; // metres between stacked levels in the exploded view
-const UNIT_HEIGHT = 3.2;
-const STALL_RADIUS = 1.6; // a unit known only by its point is drawn as a round stall
-const STALL_HEIGHT = 2.4;
-const AUTO_LABEL_DIST = 150; // metres: shop names appear once the camera is this close
+const FALLBACK = "#9aa5b1";
 
-const FACILITY_LABEL: Record<string, string> = {
-  toilets: "WC", entrance: "Entrance", station: "Station", "car-park": "P",
-  lift: "⇅", escalator: "↗", info: "i", "baby-change": "Baby", atm: "£",
+const LEVEL_GAP = 14; // metres between floors in the stacked view
+const UNIT_HEIGHT = 3.4;
+const ANCHOR_HEIGHT = 5.6; // department stores and other big units stand taller
+const ANCHOR_AREA = 2500;
+const STALL_RADIUS = 1.5; // a unit known only by its point is drawn as a round stall
+const STALL_HEIGHT = 2.2;
+const AUTO_LABEL_DIST = 170; // stacked view: names only once the camera is this close
+const TILT = 0.82; // radians from straight down for the 3D view
+
+const svg = (body: string) => `<svg viewBox="0 0 24 24" aria-hidden="true">${body}</svg>`;
+const ICONS: Record<string, string> = {
+  toilets: `<b>WC</b>`,
+  lift: svg(`<rect x="5" y="2.5" width="14" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 5.5l3.2 4.3H8.8zM12 18.5l-3.2-4.3h6.4z" fill="currentColor"/>`),
+  escalator: svg(`<path d="M3 19h4.5L16 7.5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`),
+  atm: `<b>£</b>`,
+  info: `<b class="serif">i</b>`,
+  "baby-change": svg(`<path d="M3.5 7.5H11v6h9.5a6 6 0 0 1-6 4.5H9a5.5 5.5 0 0 1-5.5-5.5z" fill="currentColor"/><circle cx="8" cy="20" r="1.8" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="currentColor"/>`),
+  station: svg(`<rect x="5.5" y="2.5" width="13" height="14" rx="3.5" fill="currentColor"/><rect x="8" y="5.5" width="8" height="4.5" rx="1" fill="var(--vm-fac)"/><circle cx="9" cy="13" r="1.2" fill="var(--vm-fac)"/><circle cx="15" cy="13" r="1.2" fill="var(--vm-fac)"/><path d="M8.5 21.5l2-4.5M15.5 21.5l-2-4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>`),
+  "car-park": `<b>P</b>`,
+  entrance: svg(`<path d="M13 3.5h6.5v17H13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M3.5 12H14M10.5 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`),
 };
+const FACILITY_NAMES: Record<string, string> = {
+  toilets: "Toilets", lift: "Lift", escalator: "Escalator", atm: "Cash machine", info: "Information",
+  "baby-change": "Baby change", station: "Station", "car-park": "Car park", entrance: "Entrance",
+};
+// Toggleable amenity groups. Entrances, stations and car parks always show.
+const AMENITIES = [
+  { key: "toilets", types: ["toilets"], label: "Toilets", on: true },
+  { key: "info", types: ["info"], label: "Information", on: true },
+  { key: "lifts", types: ["lift", "escalator"], label: "Lifts and escalators", on: false },
+  { key: "atm", types: ["atm"], label: "Cash machines", on: false },
+  { key: "baby", types: ["baby-change"], label: "Baby change", on: false },
+];
+
+const slugify = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const tint = (hex: string, amt: number) =>
+  new THREE.Color(hex).lerp(new THREE.Color(amt > 0 ? "#ffffff" : "#000000"), Math.abs(amt));
+const shortLevel = (l: Level) =>
+  l.id.length <= 4 ? l.id : l.name.split(/\s+/).map((w) => w[0]).join("").toUpperCase();
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+const hostOf = (url: string) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
 export function mountVenueMap(root: HTMLElement) {
   const data: VenueData = JSON.parse(root.querySelector("script[type='application/json']")!.textContent!);
-  const stage = root.querySelector<HTMLElement>("[data-vm-stage]")!;
-  const levelBar = root.querySelector<HTMLElement>("[data-vm-levels]")!;
-  const catBar = root.querySelector<HTMLElement>("[data-vm-cats]")!;
-  const search = root.querySelector<HTMLInputElement>("[data-vm-search]")!;
-  const results = root.querySelector<HTMLElement>("[data-vm-results]")!;
-  const info = root.querySelector<HTMLElement>("[data-vm-info]")!;
+  const $ = <T extends HTMLElement = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
+  const stage = $("[data-vm-stage]");
+  const search = $<HTMLInputElement>("[data-vm-search]");
+  const results = $("[data-vm-results]");
+  const catBar = $("[data-vm-cats]");
+  const levelBar = $("[data-vm-levels]");
+  const levelName = $("[data-vm-level-name]");
+  const amenityBar = $("[data-vm-amenities]");
+  const card = $("[data-vm-card]");
+  const dir = $("[data-vm-dir]");
+  const dirList = $("[data-vm-dir-list]");
+  const dirCount = $("[data-vm-dir-count]");
+  const needle = $("[data-vm-needle]");
+  const hint = $("[data-vm-hint]");
+  const toast = $("[data-vm-toast]");
 
   // ---- projection: lon/lat to local metres around the venue's centre ----
   const all: LonLat[] = [];
-  data.outlines.forEach((o) => all.push(...o.polygon));
   data.units.forEach((u) => (u.polygon ? all.push(...u.polygon) : u.point && all.push(u.point)));
   const lon0 = all.reduce((s, p) => s + p[0], 0) / all.length;
   const lat0 = all.reduce((s, p) => s + p[1], 0) / all.length;
   const mLat = 111320, mLon = 111320 * Math.cos((lat0 * Math.PI) / 180);
-  // x east, z south (three.js y is up)
+  // x east, z south (three.js y is up), so north is "up" on screen from the default camera
   const proj = ([lon, lat]: LonLat) => new THREE.Vector2((lon - lon0) * mLon, -(lat - lat0) * mLat);
 
   const levels = [...data.levels].sort((a, b) => a.order - b.order);
-  // Car-park decks stay out of the stacked "All levels" view; each still has its own button.
+  const levelById = new Map(levels.map((l) => [l.id, l]));
+  // Car-park decks stay out of the stacked view; they sit behind one "P" button.
   const isCarPark = (l: Level) => /car ?park/i.test(l.name);
   const stacked = levels.filter((l) => !isCarPark(l));
-  const levelIndex = new Map(stacked.map((l, i) => [l.id, i]));
-  const elevOf = (id: string) => (levelIndex.get(id) ?? 0) * LEVEL_GAP;
+  const decks = levels.filter(isCarPark);
+  const stackIndex = new Map(stacked.map((l, i) => [l.id, i]));
 
   // ---- renderer ----
-  const css = getComputedStyle(document.documentElement);
-  const bg = css.getPropertyValue("--bg").trim() || "#faf7f2";
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(bg);
-  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  let renderer: THREE.WebGLRenderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  } catch {
+    // No WebGL (old device, or graphics switched off): say so rather than spin forever.
+    const loading = root.querySelector(".vm-loading");
+    if (loading) loading.innerHTML = "This map needs 3D graphics, which this browser has switched off. Try another browser or device.";
+    root.classList.add("is-failed");
+    return;
+  }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  stage.appendChild(renderer.domElement);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.domElement.className = "vm-canvas";
+  stage.prepend(renderer.domElement);
   const labels = new CSS2DRenderer();
-  labels.domElement.className = "vm__labels";
-  stage.appendChild(labels.domElement);
+  labels.domElement.className = "vm-labels";
+  renderer.domElement.after(labels.domElement);
 
-  const camera = new THREE.PerspectiveCamera(40, 1, 1, 5000);
-  const controls = new OrbitControls(camera, renderer.domElement);
+  const camera = new THREE.PerspectiveCamera(38, 1, 1, 8000);
+  const controls = new MapControls(camera, renderer.domElement);
   controls.enableDamping = true;
-  controls.maxPolarAngle = Math.PI * 0.47;
-  controls.screenSpacePanning = false;
+  controls.dampingFactor = 0.09;
+  controls.maxPolarAngle = Math.PI * 0.44;
+  controls.zoomToCursor = true;
 
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8a8a, 2.2));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.4);
-  sun.position.set(-200, 400, 150);
-  scene.add(sun);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd9d2c4, 1.5));
+  scene.add(new THREE.AmbientLight(0xffffff, 0.35));
+  const sun = new THREE.DirectionalLight(0xffffff, 2.1);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048);
+  sun.shadow.bias = -0.0004;
+  sun.shadow.normalBias = 0.4;
+  scene.add(sun, sun.target);
 
   // ---- geometry helpers ----
   // Drawn in x / -z so that after rotating -90deg about x it lands on x / z.
@@ -103,66 +162,86 @@ export function mountVenueMap(root: HTMLElement) {
     if (pts.length > 2 && pts[0].distanceTo(pts[pts.length - 1]) < 0.01) pts.pop();
     return pts.map((p) => new THREE.Vector2(p.x, -p.y));
   }
-  function shapeOf(poly: LonLat[], holes: LonLat[][] = []) {
+  function slab(poly: LonLat[], depth: number, holes: LonLat[][] = []) {
     const shape = new THREE.Shape(ring(poly));
     for (const h of holes) if (h.length >= 3) shape.holes.push(new THREE.Path(ring(h)));
-    return shape;
-  }
-  function slab(poly: LonLat[], depth: number, holes: LonLat[][] = []) {
-    const g = new THREE.ExtrudeGeometry(shapeOf(poly, holes), { depth, bevelEnabled: false });
+    const g = new THREE.ExtrudeGeometry(shape, { depth, bevelEnabled: false });
     g.rotateX(-Math.PI / 2);
     return g;
   }
+  // Low glass walls round a building outline: one vertical quad per edge.
+  function walls(poly: LonLat[], height: number) {
+    const pts = poly.map(proj);
+    const pos: number[] = [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i], b = pts[i + 1];
+      pos.push(a.x, 0, a.y, b.x, 0, b.y, b.x, height, b.y, a.x, 0, a.y, b.x, height, b.y, a.x, height, a.y);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    g.computeVertexNormals();
+    return g;
+  }
 
-  const OUTLINE_STYLE: Record<Outline["kind"], { colour: string; depth: number; y: number; opacity: number }> = {
-    building: { colour: "#cbc1ad", depth: 0.4, y: -0.4, opacity: 1 },
-    mall: { colour: "#ece6da", depth: 0.42, y: -0.38, opacity: 1 },
-    open: { colour: "#cfc8b8", depth: 0.3, y: -0.4, opacity: 1 },
-    water: { colour: "#6fa8c9", depth: 0.2, y: -0.6, opacity: 0.9 },
+  const OUTLINE_STYLE: Record<Outline["kind"], { colour: string; depth: number; y: number }> = {
+    building: { colour: "#e9e3d8", depth: 0.5, y: -0.5 },
+    mall: { colour: "#fbfaf6", depth: 0.52, y: -0.48 },
+    open: { colour: "#e4ddcf", depth: 0.4, y: -0.5 },
+    water: { colour: "#8ec5e6", depth: 0.2, y: -0.8 },
   };
 
-  interface LevelGroup { group: THREE.Group; floor: THREE.Mesh[] }
+  interface LevelGroup { group: THREE.Group; floors: THREE.MeshStandardMaterial[]; targetY: number }
   const levelGroups = new Map<string, LevelGroup>();
   for (const l of levels) {
     const group = new THREE.Group();
-    group.position.y = elevOf(l.id);
     scene.add(group);
-    levelGroups.set(l.id, { group, floor: [] });
+    levelGroups.set(l.id, { group, floors: [], targetY: 0 });
   }
 
   for (const o of data.outlines) {
     const lg = levelGroups.get(o.level);
     if (!lg || o.polygon.length < 3) continue;
     const s = OUTLINE_STYLE[o.kind] ?? OUTLINE_STYLE.building;
-    const mesh = new THREE.Mesh(
-      slab(o.polygon, s.depth, o.holes),
-      new THREE.MeshLambertMaterial({ color: s.colour, transparent: s.opacity < 1, opacity: s.opacity }),
-    );
+    const mat = new THREE.MeshStandardMaterial({
+      color: s.colour, roughness: o.kind === "water" ? 0.25 : 0.95, transparent: true, opacity: 1,
+    });
+    const mesh = new THREE.Mesh(slab(o.polygon, s.depth, o.holes), mat);
     mesh.position.y = s.y;
+    mesh.receiveShadow = true;
     lg.group.add(mesh);
-    lg.floor.push(mesh);
+    lg.floors.push(mat);
     if (o.kind === "building") {
-      const edges = new THREE.LineSegments(
-        new THREE.EdgesGeometry(slab(o.polygon, 0.4)),
-        new THREE.LineBasicMaterial({ color: "#857c6c" }),
+      const edge = new THREE.LineSegments(
+        new THREE.EdgesGeometry(slab(o.polygon, 0.5), 20),
+        new THREE.LineBasicMaterial({ color: "#b3a994", transparent: true, opacity: 0.9 }),
       );
-      edges.position.y = -0.4;
-      lg.group.add(edges);
+      edge.position.y = -0.5;
+      lg.group.add(edge);
+      const wall = new THREE.Mesh(walls(o.polygon, 1.1), new THREE.MeshStandardMaterial({
+        color: "#d3cab8", transparent: true, opacity: 0.45, side: THREE.DoubleSide, roughness: 0.6, depthWrite: false,
+      }));
+      lg.group.add(wall);
     }
   }
 
-  interface UnitRec { unit: Unit; mesh: THREE.Mesh; colour: THREE.Color; label: CSS2DObject; centre: THREE.Vector3; height: number; area: number }
+  // ---- units ----
+  interface UnitRec {
+    unit: Unit; slug: string; mesh: THREE.Mesh; top: THREE.MeshStandardMaterial; side: THREE.MeshStandardMaterial;
+    edges: THREE.LineSegments; base: string; label: CSS2DObject; centre: THREE.Vector3; height: number; area: number;
+  }
   const unitRecs: UnitRec[] = [];
   const meshToRec = new Map<THREE.Object3D, UnitRec>();
+  const slugSeen = new Map<string, number>();
 
   for (const u of data.units) {
     const lg = levelGroups.get(u.level);
     if (!lg) continue;
-    let geo: THREE.BufferGeometry;
-    let centre: THREE.Vector2;
-    let height = UNIT_HEIGHT, area = 8;
+    const base = CATEGORY_COLOURS[u.category] ?? FALLBACK;
+    const top = new THREE.MeshStandardMaterial({ color: tint(base, 0.32), roughness: 0.75, transparent: true });
+    const side = new THREE.MeshStandardMaterial({ color: tint(base, -0.06), roughness: 0.9, transparent: true });
+    let geo: THREE.BufferGeometry, mats: THREE.Material[];
+    let centre: THREE.Vector2, height = UNIT_HEIGHT, area = 7;
     if (u.polygon && u.polygon.length >= 3) {
-      geo = slab(u.polygon, UNIT_HEIGHT);
       const pts = u.polygon.map(proj);
       // Area-weighted centroid: a vertex average drifts towards whichever side has more corners.
       let a2 = 0, cx = 0, cy = 0;
@@ -174,287 +253,584 @@ export function mountVenueMap(root: HTMLElement) {
       centre = Math.abs(a2) > 1e-6 ? new THREE.Vector2(cx / (3 * a2), cy / (3 * a2))
         : pts.reduce((a, p) => a.add(p), new THREE.Vector2()).divideScalar(pts.length);
       if (u.point) centre = proj(u.point); // the source marker sits inside the unit, even an L-shaped one
+      if (area > ANCHOR_AREA || u.category === "Department Store") height = ANCHOR_HEIGHT;
+      geo = slab(u.polygon, height);
+      mats = [top, side]; // ExtrudeGeometry groups: 0 caps, 1 sides
     } else if (u.point) {
       centre = proj(u.point);
       height = STALL_HEIGHT;
-      geo = new THREE.CylinderGeometry(STALL_RADIUS, STALL_RADIUS, STALL_HEIGHT, 14);
+      geo = new THREE.CylinderGeometry(STALL_RADIUS, STALL_RADIUS, STALL_HEIGHT, 18);
       geo.translate(centre.x, STALL_HEIGHT / 2, centre.y);
+      mats = [side, top, top]; // CylinderGeometry groups: 0 side, 1 top, 2 bottom
     } else continue;
-    const colour = new THREE.Color(CATEGORY_COLOURS[u.category] ?? FALLBACK);
-    const mesh = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: colour.clone(), transparent: true, opacity: 0.92 }));
+    const mesh = new THREE.Mesh(geo, mats);
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    const edges = new THREE.LineSegments(
+      new THREE.EdgesGeometry(geo, 25),
+      new THREE.LineBasicMaterial({ color: tint(base, -0.35), transparent: true, opacity: 0.35 }),
+    );
+    mesh.add(edges);
     lg.group.add(mesh);
 
-    const el = document.createElement("div");
-    el.className = "vm__label";
-    el.textContent = u.name;
+    const el = document.createElement("span");
+    el.className = "vm-label";
+    el.innerHTML = `<i style="--c:${base}"></i>${esc(u.name)}`;
     const label = new CSS2DObject(el);
     label.position.set(centre.x, height + 1.2, centre.y);
     label.visible = false;
     lg.group.add(label);
 
-    const rec: UnitRec = { unit: u, mesh, colour, label, centre: new THREE.Vector3(centre.x, 0, centre.y), height, area };
+    let slug = slugify(u.name);
+    const n = (slugSeen.get(slug) ?? 0) + 1;
+    slugSeen.set(slug, n);
+    if (n > 1) slug = `${slug}-${slugify(u.level)}`;
+    const rec: UnitRec = { unit: u, slug, mesh, top, side, edges, base, label, centre: new THREE.Vector3(centre.x, 0, centre.y), height, area };
     unitRecs.push(rec);
     meshToRec.set(mesh, rec);
   }
+  const byArea = [...unitRecs].sort((a, b) => b.area - a.area);
 
-  // Lifts, escalators, cash machines and baby rooms only show on a single level, or they swamp the view.
-  const MINOR = new Set(["lift", "escalator", "atm", "baby-change"]);
-  const facilityObjs: { f: Facility; obj: CSS2DObject }[] = [];
+  // ---- facilities ----
+  interface FacRec { f: Facility; obj: CSS2DObject; el: HTMLElement; centre: THREE.Vector3 }
+  const facRecs: FacRec[] = [];
   for (const f of data.facilities ?? []) {
     const lg = levelGroups.get(f.level);
-    if (!lg) continue;
+    if (!lg || !f.point) continue;
     const c = proj(f.point);
-    const el = document.createElement("div");
-    el.className = `vm__facility vm__facility--${f.type}`;
-    el.textContent = FACILITY_LABEL[f.type] ?? f.type;
+    // Side-by-side men's and women's toilets (or a bank of lifts) read better as one badge.
+    if (facRecs.some((o) => o.f.type === f.type && o.f.level === f.level && Math.hypot(o.centre.x - c.x, o.centre.z - c.y) < 12)) continue;
+    const el = document.createElement("button");
+    el.type = "button";
+    el.className = `vm-fac vm-fac--${f.type}`;
+    el.innerHTML = ICONS[f.type] ?? `<b>${esc((f.type[0] ?? "?").toUpperCase())}</b>`;
     el.title = f.name;
+    el.setAttribute("aria-label", f.name);
     const obj = new CSS2DObject(el);
-    obj.position.set(c.x, 1.5, c.y);
+    obj.position.set(c.x, 1.4, c.y);
     lg.group.add(obj);
-    facilityObjs.push({ f, obj });
+    const rec = { f, obj, el, centre: new THREE.Vector3(c.x, 0, c.y) };
+    el.addEventListener("click", (e) => { e.stopPropagation(); selectFacility(rec, false); });
+    facRecs.push(rec);
   }
 
-  // ---- camera framing ----
-  // Frame the shop levels only; car-park decks can sprawl well beyond them.
+  // Pulsing ring under whatever is selected.
+  const halo = new THREE.Mesh(
+    new THREE.RingGeometry(0.82, 1, 64),
+    new THREE.MeshBasicMaterial({ color: getComputedStyle(root).getPropertyValue("--vm-accent").trim() || "#d6392f", transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false }),
+  );
+  halo.rotateX(-Math.PI / 2);
+  halo.visible = false;
+  halo.renderOrder = 2;
+  let haloRadius = 6;
+
+  // ---- framing ----
   const box = new THREE.Box3();
-  // Frame on the shops themselves: OSM outlines can run well past the venue.
-  for (const r of unitRecs) if (stacked.some((l) => l.id === r.unit.level)) box.expandByObject(r.mesh);
+  for (const r of unitRecs) if (stackIndex.has(r.unit.level)) box.expandByObject(r.mesh);
+  if (box.isEmpty()) box.setFromCenterAndSize(new THREE.Vector3(), new THREE.Vector3(100, 10, 100));
+  const centre0 = box.getCenter(new THREE.Vector3()).setY(0);
   const size = box.getSize(new THREE.Vector3());
   const span = Math.max(size.x, size.z, 60);
-  function frame(target: THREE.Vector3, dist: number) {
-    controls.target.copy(target);
-    camera.position.set(target.x - dist * 0.35, target.y + dist * 0.75, target.z + dist * 0.65);
-    controls.update();
-  }
-  // Fit the whole venue: a narrow (phone) stage needs the camera further back.
-  const home = () => {
-    const fit = span / (2 * Math.tan((camera.fov * Math.PI) / 360)) / Math.min(camera.aspect, 1);
-    const y = activeLevel === "all" ? size.y / 3 : 0;
-    frame(box.getCenter(new THREE.Vector3()).setY(y), fit * (activeLevel === "all" ? 0.6 : 0.58) * (camera.aspect < 1 ? 1.35 : 1));
-  };
+  controls.minDistance = 12;
+  controls.maxDistance = span * 3;
+  sun.position.set(centre0.x - span * 0.4, span * 0.9, centre0.z + span * 0.25);
+  sun.target.position.copy(centre0);
+  const sc = sun.shadow.camera;
+  sc.left = sc.bottom = -span * 0.75;
+  sc.right = sc.top = span * 0.75;
+  sc.near = 1; sc.far = span * 3;
+  sc.updateProjectionMatrix();
 
-  // ---- state: level, categories, selection ----
+  // ---- camera animation ----
+  let anim: { p0: THREE.Vector3; p1: THREE.Vector3; t0: THREE.Vector3; t1: THREE.Vector3; start: number; dur: number; done?: () => void } | null = null;
+  function animateCamera(p1: THREE.Vector3, t1: THREE.Vector3, dur = 850, done?: () => void) {
+    anim = { p0: camera.position.clone(), p1, t0: controls.target.clone(), t1, start: performance.now(), dur, done };
+  }
+  let mode3d = true;
+  function flyTo(target: THREE.Vector3, dist: number, azimuth = controls.getAzimuthalAngle(), dur?: number) {
+    const offset = new THREE.Vector3().setFromSphericalCoords(dist, mode3d ? TILT : 0.0001, azimuth);
+    animateCamera(target.clone().add(offset), target.clone(), dur);
+  }
+  const fitDistance = () => {
+    const fit = span / (2 * Math.tan((camera.fov * Math.PI) / 360)) / Math.min(camera.aspect, 1);
+    return fit * (activeLevel === "all" ? 0.75 : 0.62) * (camera.aspect < 1 ? 1.3 : 1);
+  };
+  const levelY = () => (activeLevel === "all" ? (stacked.length - 1) * LEVEL_GAP * 0.4 : 0);
+  const home = (dur?: number) => flyTo(centre0.clone().setY(levelY()), fitDistance(), 0, dur);
+  controls.addEventListener("start", () => { anim = null; hideHint(); });
+
+  // ---- state ----
   // Open on the level with the most units; the stacked view hides lower floors under upper ones.
   const unitCount = (id: string) => data.units.filter((u) => u.level === id).length;
-  const mainLevel = stacked.length > 1 ? [...stacked].sort((a, b) => unitCount(b.id) - unitCount(a.id))[0].id : "all";
-  let activeLevel: string | "all" = mainLevel;
+  const mainLevel = stacked.length > 1 ? [...stacked].sort((a, b) => unitCount(b.id) - unitCount(a.id))[0].id : stacked[0]?.id ?? "all";
+  let activeLevel: string = mainLevel;
   const activeCats = new Set<string>();
+  const amenitiesOn = new Set(AMENITIES.filter((a) => a.on).flatMap((a) => a.types));
   let selected: UnitRec | null = null;
+  let selectedFac: FacRec | null = null;
   let hovered: UnitRec | null = null;
+  let labelsDirty = true;
 
-  function matches(r: UnitRec) {
-    return (activeLevel === "all" ? r.mesh.parent!.visible : r.unit.level === activeLevel) && (!activeCats.size || activeCats.has(r.unit.category));
-  }
+  const catMatch = (r: UnitRec) => !activeCats.size || activeCats.has(r.unit.category);
+  const levelShown = (id: string) => activeLevel === "all" ? stackIndex.has(id) : activeLevel === id;
+
   function applyState() {
     for (const l of levels) {
       const lg = levelGroups.get(l.id)!;
-      const on = activeLevel === "all" ? !isCarPark(l) : activeLevel === l.id;
-      // A single level drops to the ground and the others hide.
-      lg.group.visible = on;
-      lg.group.position.y = activeLevel === "all" ? elevOf(l.id) : 0;
-    }
-    // CSS2D labels ignore a hidden parent, so set each one directly.
-    for (const { f, obj } of facilityObjs) {
-      obj.visible = levelGroups.get(f.level)!.group.visible && (activeLevel !== "all" || !MINOR.has(f.type));
+      lg.group.visible = levelShown(l.id);
+      lg.targetY = activeLevel === "all" ? (stackIndex.get(l.id) ?? 0) * LEVEL_GAP : 0;
+      // In the stacked view the upper floors turn to glass so the ones below show through.
+      const glass = activeLevel === "all" && (stackIndex.get(l.id) ?? 0) > 0;
+      lg.floors.forEach((m) => { m.opacity = glass ? 0.55 : 1; m.depthWrite = !glass; });
     }
     for (const r of unitRecs) {
-      const m = r.mesh.material as THREE.MeshLambertMaterial;
-      const on = matches(r);
-      m.color.copy(on ? r.colour : new THREE.Color("#c9c4ba"));
-      m.opacity = on ? 0.92 : 0.35;
-      // The selected shop rises so it stands out from its neighbours.
-      r.mesh.scale.y = r === selected ? 2 : 1;
+      const on = catMatch(r);
+      const isSel = r === selected;
+      r.top.color.copy(on ? tint(r.base, isSel ? 0.12 : 0.32) : new THREE.Color("#e4e0d8"));
+      r.side.color.copy(on ? tint(r.base, -0.06) : new THREE.Color("#d6d1c7"));
+      r.top.opacity = r.side.opacity = on ? 1 : 0.45;
+      r.top.emissive.set(isSel ? r.base : "#000000");
+      r.top.emissiveIntensity = isSel ? 0.25 : 0;
+      r.edges.visible = on;
+      r.mesh.castShadow = on;
+      r.mesh.scale.y = isSel ? 1.3 : 1;
       r.label.position.y = r.height * r.mesh.scale.y + 1.2;
-      (r.label.element as HTMLElement).classList.toggle("is-selected", r === selected);
+      (r.label.element as HTMLElement).classList.toggle("is-selected", isSel);
     }
+    for (const fr of facRecs) {
+      const always = !AMENITIES.some((a) => a.types.includes(fr.f.type));
+      fr.obj.visible = levelShown(fr.f.level) && (always || amenitiesOn.has(fr.f.type) || fr === selectedFac)
+        && (activeLevel !== "all" || ["entrance", "station", "toilets"].includes(fr.f.type));
+      fr.el.classList.toggle("is-selected", fr === selectedFac);
+    }
+    const lvl = levelById.get(activeLevel);
+    levelName.textContent = activeLevel === "all" ? "All levels" : lvl?.name ?? "";
+    levelBar.querySelectorAll<HTMLButtonElement>("[data-level]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.level === activeLevel)));
+    if (!dir.hidden) renderDirectory();
     labelsDirty = true;
   }
 
-  // Shop names: the selected and hovered shop always, others once the camera is
-  // close enough, biggest units first, skipping any name that would overlap one
-  // already shown.
-  let labelsDirty = true;
-  const byArea = () => [...unitRecs].sort((a, b) => b.area - a.area);
-  let ordered = byArea();
+  // Names: selected and hovered always; others where they fit, biggest units first.
   const tmp = new THREE.Vector3();
   function updateLabels() {
     labelsDirty = false;
     const w = stage.clientWidth, h = stage.clientHeight;
-    const taken: [number, number, number, number][] = [];
-    const queue = [selected, hovered, ...ordered].filter((r, i, a): r is UnitRec => !!r && a.indexOf(r) === i);
+    const taken: number[][] = [];
+    const queue = [selected, hovered, ...byArea].filter((r, i, a): r is UnitRec => !!r && a.indexOf(r) === i);
     for (const r of queue) {
       const forced = r === selected || r === hovered;
-      const shown = r.mesh.parent!.visible && (forced || matches(r));
       let show = false;
-      if (shown) {
+      if (r.mesh.parent!.visible && (forced || catMatch(r))) {
         r.label.getWorldPosition(tmp);
-        // Single level: every name that fits. Stacked view: only close up, or the floors read as noise.
         const near = activeLevel !== "all" || camera.position.distanceTo(tmp) < AUTO_LABEL_DIST;
         if (forced || near) {
           tmp.project(camera);
-          if (tmp.z < 1 && Math.abs(tmp.x) < 1.05 && Math.abs(tmp.y) < 1.05) {
+          if (tmp.z < 1 && Math.abs(tmp.x) < 1.02 && Math.abs(tmp.y) < 1.02) {
             const x = ((tmp.x + 1) / 2) * w, y = ((1 - tmp.y) / 2) * h;
-            const half = Math.min(r.unit.name.length, 24) * 3.4 + 8;
-            const box: [number, number, number, number] = [x - half, y - 11, x + half, y + 11];
-            const clash = taken.some((t) => box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1]);
-            if (forced || !clash) { show = true; taken.push(box); }
+            const half = Math.min(r.unit.name.length, 26) * 3.3 + 13;
+            const b = [x - half, y - 12, x + half, y + 12];
+            if (forced || !taken.some((t) => b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1])) {
+              show = true;
+              taken.push(b);
+            }
           }
         }
       }
       r.label.visible = show;
-      (r.label.element as HTMLElement).classList.toggle("vm__label--auto", show && !forced);
+      (r.label.element as HTMLElement).classList.toggle("is-auto", show && !forced);
     }
+  }
+
+  // ---- selection and the card ----
+  const levelLabel = (id: string) => levelById.get(id)?.name ?? id;
+  function nearestToilets(from: THREE.Vector3, level: string) {
+    const toilets = facRecs.filter((f) => f.f.type === "toilets");
+    const same = toilets.filter((f) => f.f.level === level);
+    const pool = same.length ? same : toilets;
+    let best: FacRec | null = null, bestD = Infinity;
+    for (const t of pool) { const d = t.centre.distanceTo(from); if (d < bestD) { bestD = d; best = t; } }
+    return best ? { rec: best, metres: Math.max(10, Math.round(bestD / 10) * 10), same: same.length > 0 } : null;
+  }
+  const closeBtn = `<button type="button" class="vm-icon-btn" data-close aria-label="Close">${svg(`<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>`)}</button>`;
+  function showCard(html: string) {
+    card.innerHTML = html;
+    card.hidden = false;
+    card.querySelector("[data-close]")?.addEventListener("click", () => select(null));
+  }
+  function setUrl(slug: string | null) {
+    const u = new URL(location.href);
+    if (slug) u.searchParams.set("shop", slug); else u.searchParams.delete("shop");
+    history.replaceState(null, "", u);
+  }
+  function placeHalo(group: THREE.Group, at: THREE.Vector3, radius: number) {
+    group.add(halo);
+    halo.position.set(at.x, 0.15, at.z);
+    haloRadius = radius;
+    halo.visible = true;
+  }
+
+  // Aim a little past the shop, towards the camera, so it sits above the card instead of under it.
+  function besideCard(at: THREE.Vector3, dist: number) {
+    const az = controls.getAzimuthalAngle();
+    const push = dist * (camera.aspect < 1 ? 0.17 : 0.1);
+    return at.clone().setY(0).add(new THREE.Vector3(Math.sin(az), 0, Math.cos(az)).multiplyScalar(push));
   }
 
   function select(r: UnitRec | null, fly = false) {
     selected = r;
-    if (r) {
-      const onShown = activeLevel === r.unit.level || (activeLevel === "all" && !isCarPark(levels.find((l) => l.id === r.unit.level)!));
-      // A searched-for shop gets its level on its own: in the stacked view the floors above hide it.
-      if (!onShown || fly) setLevel(r.unit.level);
-      const lvl = levels.find((l) => l.id === r.unit.level);
-      info.hidden = false;
-      info.innerHTML = "";
-      const h = document.createElement("strong");
-      h.textContent = r.unit.name;
-      const p = document.createElement("span");
-      p.textContent = [r.unit.category, lvl?.name, r.unit.unit && `Unit ${r.unit.unit}`].filter(Boolean).join(" · ");
-      info.append(h, p);
-      if (r.unit.url) {
-        const a = document.createElement("a");
-        a.href = r.unit.url;
-        a.rel = "noopener";
-        a.target = "_blank";
-        a.textContent = "Shop page";
-        info.append(a);
-      }
-      if (fly) {
-        const y = r.mesh.parent!.position.y;
-        frame(r.centre.clone().setY(y), 70);
-      }
-    } else info.hidden = true;
+    selectedFac = null;
+    halo.visible = false;
+    if (r) hideHint();
+    if (!r) {
+      card.hidden = true;
+      setUrl(null);
+      applyState();
+      return;
+    }
+    if (!levelShown(r.unit.level) || fly) setLevel(r.unit.level, false);
+    const u = r.unit;
+    const near = nearestToilets(r.centre, u.level);
+    const host = u.url ? hostOf(u.url) : "";
+    showCard(`
+      <div class="vm-card__head">
+        <i class="vm-card__dot" style="--c:${r.base}"></i>
+        <div class="vm-card__title"><strong>${esc(u.name)}</strong><span>${esc(u.category)} · ${esc(levelLabel(u.level))}${u.unit ? ` · Unit ${esc(u.unit)}` : ""}</span></div>
+        ${closeBtn}
+      </div>
+      ${near ? `<button type="button" class="vm-card__row" data-toilets><span class="vm-fac vm-fac--toilets vm-fac--inline">${ICONS.toilets}</span><span>Nearest toilets: ${near.same ? `about ${near.metres} m, same level` : esc(levelLabel(near.rec.f.level))}</span><span class="vm-card__go">Show</span></button>` : ""}
+      <div class="vm-card__actions">
+        ${u.url ? `<a class="vm-btn vm-btn--primary" href="${esc(u.url)}" target="_blank" rel="noopener">Shop page on ${esc(host)}</a>` : ""}
+        <button type="button" class="vm-btn" data-share>Share</button>
+      </div>`);
+    card.querySelector("[data-toilets]")?.addEventListener("click", () => near && selectFacility(near.rec, true));
+    card.querySelector("[data-share]")?.addEventListener("click", () => share(u.name));
+    placeHalo(r.mesh.parent as THREE.Group, r.centre, Math.sqrt(r.area / Math.PI) + 3);
+    setUrl(r.slug);
+    if (fly) {
+      const dist = Math.min(150, Math.max(70, Math.sqrt(r.area) * 2.2 + 40)) * (camera.aspect < 1 ? 1.5 : 1);
+      flyTo(besideCard(r.centre, dist), dist);
+    }
     applyState();
   }
 
-  function setLevel(id: string | "all") {
+  function selectFacility(fr: FacRec, fly: boolean) {
+    selected = null;
+    selectedFac = fr;
+    if (!levelShown(fr.f.level) || fly) setLevel(fr.f.level, false);
+    showCard(`
+      <div class="vm-card__head">
+        <span class="vm-fac vm-fac--${fr.f.type} vm-fac--inline">${ICONS[fr.f.type] ?? ""}</span>
+        <div class="vm-card__title"><strong>${esc(fr.f.name)}</strong><span>${esc(FACILITY_NAMES[fr.f.type] ?? fr.f.type)} · ${esc(levelLabel(fr.f.level))}</span></div>
+        ${closeBtn}
+      </div>`);
+    placeHalo(levelGroups.get(fr.f.level)!.group, fr.centre, 5);
+    setUrl(null);
+    if (fly) { const dist = camera.aspect < 1 ? 90 : 60; flyTo(besideCard(fr.centre, dist), dist); }
+    applyState();
+  }
+
+  async function share(name: string) {
+    const url = location.href;
+    try {
+      if (navigator.share) await navigator.share({ title: `${name} at ${data.name}`, url });
+      else { await navigator.clipboard.writeText(url); flash("Link copied"); }
+    } catch { /* the share sheet was closed */ }
+  }
+  let toastTimer = 0;
+  function flash(msg: string) {
+    toast.textContent = msg;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => (toast.hidden = true), 1800);
+  }
+
+  function setLevel(id: string, reframe = true) {
+    if (id === activeLevel) return;
+    const was = activeLevel;
     activeLevel = id;
-    levelBar.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.level === id)));
     applyState();
+    if (reframe && (id === "all" || was === "all")) home();
   }
 
-  // ---- controls UI ----
-  const mkBtn = (label: string, pressed: boolean) => {
+  // ---- level switcher ----
+  const mkLevelBtn = (id: string, text: string, title: string) => {
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "vm__chip";
-    b.textContent = label;
-    b.setAttribute("aria-pressed", String(pressed));
+    b.className = "vm-level";
+    b.dataset.level = id;
+    b.textContent = text;
+    b.title = title;
+    b.setAttribute("aria-label", title);
     return b;
   };
-  if (levels.length > 1) {
-    const allBtn = mkBtn("All levels", activeLevel === "all");
-    allBtn.dataset.level = "all";
-    levelBar.append(allBtn);
+  for (const l of [...stacked].reverse()) levelBar.append(mkLevelBtn(l.id, shortLevel(l), l.name));
+  if (stacked.length > 1) {
+    const allBtn = mkLevelBtn("all", "", "All levels, stacked");
+    allBtn.innerHTML = svg(`<path d="M12 3l9 4.5-9 4.5-9-4.5z" fill="currentColor"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>`);
+    levelBar.prepend(allBtn);
   }
-  // Shop levels top floor first, then the car-park decks.
-  for (const l of [...stacked].reverse()) {
-    const b = mkBtn(l.name, levels.length === 1 || l.id === activeLevel);
-    b.dataset.level = l.id;
-    levelBar.append(b);
-  }
-  // Car-park decks sit behind one "Car parks" chip, or they fill the bar on a phone.
-  const decks = levels.filter(isCarPark);
   if (decks.length) {
-    const toggle = mkBtn("Car parks", false);
-    toggle.classList.add("vm__chip--quiet");
-    levelBar.append(toggle);
-    const deckBtns = decks.map((l) => {
-      const b = mkBtn(l.name.replace(/^car park/i, "").trim() || l.name, false);
-      b.dataset.level = l.id;
-      b.hidden = true;
-      levelBar.append(b);
-      return b;
+    const p = document.createElement("button");
+    p.type = "button";
+    p.className = "vm-level vm-level--p";
+    p.textContent = "P";
+    p.title = "Car parks";
+    p.setAttribute("aria-label", "Car parks");
+    p.setAttribute("aria-expanded", "false");
+    const wrap = document.createElement("div");
+    wrap.className = "vm-decks";
+    wrap.hidden = true;
+    for (const l of decks) wrap.append(mkLevelBtn(l.id, l.name.replace(/^car park/i, "").trim() || l.id, l.name));
+    p.addEventListener("click", () => {
+      wrap.hidden = !wrap.hidden;
+      p.setAttribute("aria-expanded", String(!wrap.hidden));
     });
-    toggle.addEventListener("click", () => {
-      const open = toggle.getAttribute("aria-pressed") !== "true";
-      toggle.setAttribute("aria-pressed", String(open));
-      deckBtns.forEach((b) => (b.hidden = !open));
-    });
+    levelBar.append(p, wrap);
   }
+  if (levels.length < 2) levelBar.hidden = true;
   levelBar.addEventListener("click", (e) => {
-    const b = (e.target as HTMLElement).closest("button");
-    if (b?.dataset.level) { setLevel(b.dataset.level); home(); }
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-level]");
+    if (b?.dataset.level) setLevel(b.dataset.level);
   });
 
-  const cats = [...new Set(data.units.map((u) => u.category))].sort();
+  // ---- category chips, most common first ----
+  const catCount = (c: string) => data.units.filter((u) => u.category === c).length;
+  const cats = [...new Set(data.units.map((u) => u.category))].sort((a, b) => catCount(b) - catCount(a));
   for (const c of cats) {
-    const b = mkBtn(c, false);
-    b.style.setProperty("--chip", CATEGORY_COLOURS[c] ?? FALLBACK);
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "vm-chip";
+    b.style.setProperty("--c", CATEGORY_COLOURS[c] ?? FALLBACK);
     b.dataset.cat = c;
+    b.setAttribute("aria-pressed", "false");
+    b.innerHTML = `<i></i>${esc(c)}`;
     catBar.append(b);
   }
   catBar.addEventListener("click", (e) => {
-    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button");
-    if (!b?.dataset.cat) return;
-    const c = b.dataset.cat;
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-cat]");
+    if (!b) return;
+    const c = b.dataset.cat!;
     activeCats.has(c) ? activeCats.delete(c) : activeCats.add(c);
     b.setAttribute("aria-pressed", String(activeCats.has(c)));
     applyState();
   });
 
+  // ---- amenity toggles ----
+  const typesPresent = new Set((data.facilities ?? []).map((f) => f.type));
+  for (const a of AMENITIES) {
+    if (!a.types.some((t) => typesPresent.has(t))) continue;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = `vm-fac vm-fac--${a.types[0]} vm-amenity`;
+    b.innerHTML = ICONS[a.types[0]];
+    b.title = a.label;
+    b.setAttribute("aria-label", `Show ${a.label.toLowerCase()}`);
+    b.setAttribute("aria-pressed", String(a.on));
+    b.addEventListener("click", () => {
+      const on = b.getAttribute("aria-pressed") !== "true";
+      b.setAttribute("aria-pressed", String(on));
+      a.types.forEach((t) => (on ? amenitiesOn.add(t) : amenitiesOn.delete(t)));
+      applyState();
+    });
+    amenityBar.append(b);
+  }
+
+  // ---- search ----
+  type Hit = { kind: "unit"; r: UnitRec } | { kind: "fac"; f: FacRec };
+  let hits: Hit[] = [];
+  let active = -1;
+  function renderResults() {
+    results.innerHTML = "";
+    hits.forEach((h, i) => {
+      const li = document.createElement("li");
+      li.setAttribute("role", "option");
+      li.id = `vm-opt-${data.slug}-${i}`;
+      li.setAttribute("aria-selected", String(i === active));
+      if (h.kind === "unit") {
+        li.innerHTML = `<i style="--c:${h.r.base}"></i><span>${esc(h.r.unit.name)}<small>${esc(h.r.unit.category)}</small></span><em>${esc(shortLevel(levelById.get(h.r.unit.level)!))}</em>`;
+      } else {
+        li.innerHTML = `<span class="vm-fac vm-fac--${h.f.f.type} vm-fac--inline">${ICONS[h.f.f.type] ?? ""}</span><span>${esc(h.f.f.name)}<small>${esc(FACILITY_NAMES[h.f.f.type] ?? "")}</small></span><em>${esc(shortLevel(levelById.get(h.f.f.level)!))}</em>`;
+      }
+      li.addEventListener("mousedown", (e) => { e.preventDefault(); pick(i); });
+      results.append(li);
+    });
+    if (!hits.length && search.value.trim().length >= 2) {
+      const li = document.createElement("li");
+      li.className = "vm-empty";
+      li.textContent = "Nothing by that name here";
+      results.append(li);
+    }
+    results.hidden = !results.children.length;
+    search.setAttribute("aria-expanded", String(!results.hidden));
+    if (active >= 0) search.setAttribute("aria-activedescendant", `vm-opt-${data.slug}-${active}`);
+    else search.removeAttribute("aria-activedescendant");
+  }
+  function pick(i: number) {
+    const h = hits[i];
+    if (!h) return;
+    search.value = h.kind === "unit" ? h.r.unit.name : h.f.f.name;
+    hits = []; active = -1; renderResults();
+    search.blur();
+    if (h.kind === "unit") select(h.r, true); else selectFacility(h.f, true);
+  }
   search.addEventListener("input", () => {
     const q = search.value.trim().toLowerCase();
-    results.innerHTML = "";
-    if (q.length < 2) return;
-    const hits = unitRecs.filter((r) => r.unit.name.toLowerCase().includes(q)).slice(0, 8);
-    for (const r of hits) {
+    hits = [];
+    active = -1;
+    if (q.length >= 2) {
+      const starts = unitRecs.filter((r) => r.unit.name.toLowerCase().startsWith(q));
+      const inside = unitRecs.filter((r) => !starts.includes(r) && r.unit.name.toLowerCase().includes(q));
+      hits = [...starts, ...inside].slice(0, 7).map((r) => ({ kind: "unit" as const, r }));
+      // "toilets", "lift", "cash": one per level, nearest to the middle of the view first.
+      const facs = facRecs.filter((f) => `${f.f.name} ${FACILITY_NAMES[f.f.type] ?? ""}`.toLowerCase().includes(q));
+      const seen = new Set<string>();
+      for (const f of facs.sort((a, b) => a.centre.distanceTo(controls.target) - b.centre.distanceTo(controls.target))) {
+        const key = `${f.f.type}|${f.f.level}`;
+        if (seen.has(key) || hits.length >= 9) continue;
+        seen.add(key);
+        hits.push({ kind: "fac", f });
+      }
+      if (hits.length) active = 0;
+    }
+    renderResults();
+    root.classList.toggle("has-query", !!search.value);
+  });
+  search.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" && hits.length) { active = (active + 1) % hits.length; renderResults(); e.preventDefault(); }
+    else if (e.key === "ArrowUp" && hits.length) { active = (active - 1 + hits.length) % hits.length; renderResults(); e.preventDefault(); }
+    else if (e.key === "Enter") { pick(Math.max(0, active)); e.preventDefault(); }
+    else if (e.key === "Escape") { search.value = ""; hits = []; renderResults(); root.classList.remove("has-query"); }
+  });
+  search.addEventListener("blur", () => setTimeout(() => { results.hidden = true; }, 120));
+  search.addEventListener("focus", () => { if (hits.length) results.hidden = false; });
+  $("[data-vm-clear]").addEventListener("click", () => {
+    search.value = ""; hits = []; renderResults(); root.classList.remove("has-query"); search.focus();
+  });
+
+  // ---- directory ----
+  let dirScope: "level" | "all" = "level";
+  function renderDirectory() {
+    const list = unitRecs
+      .filter((r) => catMatch(r) && (dirScope === "all" || activeLevel === "all" || r.unit.level === activeLevel))
+      .sort((a, b) => a.unit.name.localeCompare(b.unit.name, "en", { sensitivity: "base" }));
+    dirCount.textContent = `${list.length} ${list.length === 1 ? "place" : "places"}`;
+    dirList.innerHTML = "";
+    let letter = "";
+    const frag = document.createDocumentFragment();
+    for (const r of list) {
+      const first = r.unit.name.trim()[0]?.toUpperCase() ?? "#";
+      const l = /[A-Z]/.test(first) ? first : "#";
+      if (l !== letter) {
+        letter = l;
+        const h = document.createElement("li");
+        h.className = "vm-dir__letter";
+        h.textContent = l;
+        frag.append(h);
+      }
       const li = document.createElement("li");
       const b = document.createElement("button");
       b.type = "button";
-      const lvl = levels.find((l) => l.id === r.unit.level)?.name ?? "";
-      b.textContent = `${r.unit.name} — ${lvl}`;
+      b.innerHTML = `<i style="--c:${r.base}"></i><span>${esc(r.unit.name)}<small>${esc(r.unit.category)}</small></span><em>${esc(shortLevel(levelById.get(r.unit.level)!))}</em>`;
       b.addEventListener("click", () => {
-        results.innerHTML = "";
-        search.value = r.unit.name;
+        if (stage.clientWidth < 720) closeDir();
         select(r, true);
       });
       li.append(b);
-      results.append(li);
+      frag.append(li);
     }
-    if (!hits.length) {
-      const li = document.createElement("li");
-      li.textContent = "No shop by that name";
-      results.append(li);
+    dirList.append(frag);
+  }
+  const dirBtn = root.querySelector<HTMLButtonElement>("[data-action='directory']");
+  function closeDir() { dir.hidden = true; dirBtn?.setAttribute("aria-pressed", "false"); }
+  root.querySelectorAll<HTMLButtonElement>("[data-vm-scope]").forEach((b) =>
+    b.addEventListener("click", () => {
+      dirScope = b.dataset.vmScope as "level" | "all";
+      root.querySelectorAll("[data-vm-scope]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      renderDirectory();
+    }));
+
+  // ---- toolbar ----
+  const fsBtn = root.querySelector<HTMLButtonElement>("[data-action='fullscreen']");
+  if (!document.fullscreenEnabled && fsBtn) fsBtn.hidden = true;
+  root.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-action]");
+    if (!b) return;
+    const off = camera.position.clone().sub(controls.target);
+    switch (b.dataset.action) {
+      case "zoom-in": animateCamera(controls.target.clone().add(off.multiplyScalar(0.6)), controls.target.clone(), 400); break;
+      case "zoom-out": animateCamera(controls.target.clone().add(off.multiplyScalar(1.6)), controls.target.clone(), 400); break;
+      case "north": flyTo(controls.target.clone(), off.length(), 0, 600); break;
+      case "dim": {
+        mode3d = !mode3d;
+        b.setAttribute("aria-pressed", String(!mode3d));
+        b.querySelector("span")!.textContent = mode3d ? "2D" : "3D";
+        b.setAttribute("aria-label", mode3d ? "Flat 2D view" : "3D view");
+        if (mode3d) controls.maxPolarAngle = Math.PI * 0.44;
+        flyTo(controls.target.clone(), off.length(), controls.getAzimuthalAngle(), 700);
+        if (!mode3d && anim) anim.done = () => { controls.maxPolarAngle = 0.0001; };
+        break;
+      }
+      case "reset":
+        select(null); search.value = ""; root.classList.remove("has-query");
+        setLevel(mainLevel, false); home();
+        break;
+      case "fullscreen":
+        if (document.fullscreenElement) document.exitFullscreen(); else root.requestFullscreen?.();
+        break;
+      case "directory":
+        dir.hidden = !dir.hidden;
+        b.setAttribute("aria-pressed", String(!dir.hidden));
+        if (!dir.hidden) renderDirectory();
+        break;
+      case "dir-close": closeDir(); break;
     }
   });
-  root.querySelector("[data-vm-home]")?.addEventListener("click", () => { select(null); setLevel(mainLevel); home(); });
+  document.addEventListener("fullscreenchange", () => root.classList.toggle("is-fullscreen", document.fullscreenElement === root));
+  root.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && (selected || selectedFac) && document.activeElement !== search) select(null);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && !(e.target as HTMLElement).closest("input, textarea")) {
+      const r = root.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < innerHeight) { e.preventDefault(); search.focus(); }
+    }
+  });
+
+  const hintTimer = window.setTimeout(hideHint, 8000);
+  function hideHint() { clearTimeout(hintTimer); hint.classList.add("is-gone"); }
 
   // ---- picking ----
   const ray = new THREE.Raycaster();
   const ndc = new THREE.Vector2();
-  function pick(ev: PointerEvent) {
-    const r = renderer.domElement.getBoundingClientRect();
-    ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+  function pickAt(ev: PointerEvent) {
+    const rect = renderer.domElement.getBoundingClientRect();
+    ndc.set(((ev.clientX - rect.left) / rect.width) * 2 - 1, -((ev.clientY - rect.top) / rect.height) * 2 + 1);
     ray.setFromCamera(ndc, camera);
-    const meshes = unitRecs.filter((u) => u.mesh.parent!.visible).map((u) => u.mesh);
+    const meshes = unitRecs.filter((u) => u.mesh.parent!.visible && catMatch(u)).map((u) => u.mesh);
     const hit = ray.intersectObjects(meshes, false)[0];
     return hit ? meshToRec.get(hit.object) ?? null : null;
   }
-  let down = { x: 0, y: 0 };
-  renderer.domElement.addEventListener("pointerdown", (e) => (down = { x: e.clientX, y: e.clientY }));
+  let down = { x: 0, y: 0, t: 0 };
+  renderer.domElement.addEventListener("pointerdown", (e) => (down = { x: e.clientX, y: e.clientY, t: performance.now() }));
   renderer.domElement.addEventListener("pointerup", (e) => {
-    if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 5) return; // a drag, not a click
-    select(pick(e));
+    if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6 || performance.now() - down.t > 500) return; // a drag
+    select(pickAt(e), false);
   });
   renderer.domElement.addEventListener("pointermove", (e) => {
-    if (e.pointerType !== "mouse") return;
-    const h = pick(e);
-    if (h !== hovered) { hovered = h; renderer.domElement.style.cursor = h ? "pointer" : ""; applyState(); }
+    if (e.pointerType !== "mouse" || e.buttons) return;
+    const h = pickAt(e);
+    if (h !== hovered) {
+      hovered = h;
+      renderer.domElement.style.cursor = h ? "pointer" : "";
+      labelsDirty = true;
+    }
   });
+  renderer.domElement.addEventListener("pointerleave", () => { if (hovered) { hovered = null; labelsDirty = true; } });
 
   // ---- sizing and loop ----
   function resize() {
     const w = stage.clientWidth, h = stage.clientHeight;
+    if (!w || !h) return;
     renderer.setSize(w, h);
     labels.setSize(w, h);
     camera.aspect = w / h;
@@ -463,15 +839,52 @@ export function mountVenueMap(root: HTMLElement) {
   }
   new ResizeObserver(resize).observe(stage);
   applyState();
+  for (const lg of levelGroups.values()) lg.group.position.y = lg.targetY;
   resize();
-  home();
-  controls.addEventListener("change", () => (labelsDirty = true));
-  renderer.setAnimationLoop(() => {
+  {
+    // Start wide and swoop in.
+    const offset = new THREE.Vector3().setFromSphericalCoords(fitDistance() * 1.5, TILT, -0.5);
+    camera.position.copy(centre0).add(offset);
+    controls.target.copy(centre0);
     controls.update();
+    home(1400);
+  }
+  controls.addEventListener("change", () => (labelsDirty = true));
+
+  // Deep link: ?shop=<slug>
+  const want = new URL(location.href).searchParams.get("shop");
+  const linked = want ? unitRecs.find((r) => r.slug === want) : undefined;
+  if (linked) setTimeout(() => select(linked, true), 600);
+
+  const bounds = box.clone().expandByScalar(span * 0.4);
+  renderer.setAnimationLoop((now) => {
+    if (anim) {
+      const t = ease(Math.min(1, (now - anim.start) / anim.dur));
+      camera.position.lerpVectors(anim.p0, anim.p1, t);
+      controls.target.lerpVectors(anim.t0, anim.t1, t);
+      labelsDirty = true;
+      if (t >= 1) { const done = anim.done; anim = null; done?.(); }
+    }
+    // Keep the venue on screen: the target can't wander far off the map.
+    const tg = controls.target;
+    const cx = THREE.MathUtils.clamp(tg.x, bounds.min.x, bounds.max.x), cz = THREE.MathUtils.clamp(tg.z, bounds.min.z, bounds.max.z);
+    if (cx !== tg.x || cz !== tg.z) { camera.position.x += cx - tg.x; camera.position.z += cz - tg.z; tg.x = cx; tg.z = cz; }
+    controls.update();
+    for (const lg of levelGroups.values()) {
+      const dy = lg.targetY - lg.group.position.y;
+      if (Math.abs(dy) > 0.01) { lg.group.position.y += dy * 0.16; labelsDirty = true; }
+    }
+    if (halo.visible) {
+      const k = (now % 1600) / 1600;
+      halo.scale.setScalar(haloRadius * (1 + 0.22 * Math.sin(k * Math.PI * 2)));
+      (halo.material as THREE.MeshBasicMaterial).opacity = 0.55 + 0.35 * Math.cos(k * Math.PI * 2);
+    }
+    needle.style.transform = `rotate(${controls.getAzimuthalAngle()}rad)`;
     if (labelsDirty) updateLabels();
     renderer.render(scene, camera);
     labels.render(scene, camera);
   });
+  root.classList.add("is-ready");
 }
 
 document.querySelectorAll<HTMLElement>("[data-venue-map]").forEach(mountVenueMap);

@@ -1,23 +1,83 @@
 ---
 // Interactive 3D map of a shopping centre or market. Data: data/3d-maps/<slug>.json.
-interface Props { data: unknown; title: string }
+// Behaviour: src/scripts/venue-map-3d.ts.
+interface Props { data: { slug: string; name: string }; title: string }
 const { data, title } = Astro.props;
+const resultsId = `vm-results-${data.slug}`;
 ---
-<section class="vm" data-venue-map aria-label={`3D map of ${title}`}>
+<section class="vm" data-venue-map aria-label={`Interactive 3D map of ${title}`}>
   <script type="application/json" set:html={JSON.stringify(data)} />
-  <div class="vm__bar">
-    <div class="vm__search">
-      <input type="search" placeholder="Find a shop" aria-label="Find a shop" data-vm-search autocomplete="off" />
-      <ul class="vm__results" data-vm-results></ul>
+  <div class="vm-stage" data-vm-stage>
+    <div class="vm-top">
+      <div class="vm-search">
+        <svg class="vm-search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <input type="search" data-vm-search placeholder="Search shops, food, toilets" aria-label="Search this map"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={resultsId} autocomplete="off" spellcheck="false" />
+        <kbd class="vm-kbd" aria-hidden="true">/</kbd>
+        <button type="button" class="vm-search__clear" data-vm-clear aria-label="Clear search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="vm-results" id={resultsId} data-vm-results role="listbox" hidden></ul>
+      </div>
+      <button type="button" class="vm-pill-btn" data-action="directory" aria-pressed="false" aria-label="Directory of every shop">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="4" cy="6" r="1.4" fill="currentColor"/><circle cx="4" cy="12" r="1.4" fill="currentColor"/><circle cx="4" cy="18" r="1.4" fill="currentColor"/></svg>
+        <span>Directory</span>
+      </button>
     </div>
-    <div class="vm__levels" role="group" aria-label="Levels" data-vm-levels></div>
-    <button type="button" class="vm__chip vm__home" data-vm-home>Reset view</button>
+
+    <div class="vm-cats" data-vm-cats role="group" aria-label="Show only these kinds of shop"></div>
+
+    <div class="vm-level-name" aria-live="polite">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 4.5-9 4.5-9-4.5z" fill="currentColor"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <span data-vm-level-name></span>
+    </div>
+
+    <div class="vm-levels" data-vm-levels role="group" aria-label="Levels"></div>
+
+    <div class="vm-tools" role="toolbar" aria-label="Map controls">
+      <button type="button" class="vm-tool" data-action="zoom-in" aria-label="Zoom in" title="Zoom in">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+      <button type="button" class="vm-tool" data-action="zoom-out" aria-label="Zoom out" title="Zoom out">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+      <button type="button" class="vm-tool" data-action="north" aria-label="Turn north up" title="North up">
+        <svg viewBox="0 0 24 24" aria-hidden="true" data-vm-needle class="vm-needle"><path d="M12 2.5l4 9.5h-8z" fill="var(--vm-accent)"/><path d="M12 21.5l-4-9.5h8z" fill="currentColor" opacity="0.35"/></svg>
+      </button>
+      <button type="button" class="vm-tool vm-tool--text" data-action="dim" aria-pressed="false" aria-label="Flat 2D view" title="2D or 3D"><span>2D</span></button>
+      <button type="button" class="vm-tool" data-action="reset" aria-label="Reset the map" title="Reset">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4.5H9" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button type="button" class="vm-tool" data-action="fullscreen" aria-label="Full screen" title="Full screen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <div class="vm-amenities" data-vm-amenities role="group" aria-label="Show on the map"></div>
+
+    <div class="vm-card" data-vm-card hidden aria-live="polite"></div>
+
+    <aside class="vm-dir" data-vm-dir hidden aria-label="Directory">
+      <header class="vm-dir__head">
+        <div><strong>Directory</strong><span data-vm-dir-count></span></div>
+        <button type="button" class="vm-icon-btn" data-action="dir-close" aria-label="Close the directory">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <div class="vm-seg" role="group" aria-label="Which levels">
+        <button type="button" data-vm-scope="level" aria-pressed="true">This level</button>
+        <button type="button" data-vm-scope="all" aria-pressed="false">Every level</button>
+      </div>
+      <ul class="vm-dir__list" data-vm-dir-list></ul>
+    </aside>
+
+    <p class="vm-hint" data-vm-hint>
+      <span class="vm-hint--mouse">Drag to move · Scroll to zoom · Right-drag to tilt and turn</span>
+      <span class="vm-hint--touch">Drag to move · Pinch to zoom · Two fingers to turn</span>
+    </p>
+    <div class="vm-toast" data-vm-toast role="status" hidden></div>
+    <div class="vm-loading" aria-hidden="true"><span></span>Loading the map</div>
   </div>
-  <div class="vm__stage" data-vm-stage>
-    <div class="vm__info" data-vm-info hidden></div>
-  </div>
-  <div class="vm__cats" role="group" aria-label="Show only" data-vm-cats></div>
-  <p class="vm__hint">Drag to turn, scroll or pinch to zoom, right-drag or two fingers to move. Tap a shop for its details.</p>
 </section>
 
 <script>
@@ -25,38 +85,193 @@ const { data, title } = Astro.props;
 </script>
 
 <style is:global>
-  .vm { margin: 1.5rem 0; }
-  .vm__bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; }
-  .vm__search { position: relative; flex: 1 1 14rem; }
-  .vm__search input { width: 100%; padding: 0.55rem 0.75rem; border: 1px solid var(--border, #d8d2c6); border-radius: 0.5rem; font: inherit; background: var(--surface, #fff); color: inherit; }
-  .vm__results { position: absolute; z-index: 5; left: 0; right: 0; top: 100%; margin: 0.25rem 0 0; padding: 0; list-style: none; background: var(--surface, #fff); border-radius: 0.5rem; box-shadow: 0 6px 20px rgb(0 0 0 / 0.15); }
-  .vm__results:empty { display: none; }
-  .vm__results li { padding: 0.15rem; }
-  .vm__results button { width: 100%; text-align: left; padding: 0.45rem 0.6rem; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; border-radius: 0.35rem; }
-  .vm__results button:hover, .vm__results button:focus-visible { background: var(--surface-strong, #f0ebe2); }
-  .vm__levels, .vm__cats { display: flex; flex-wrap: wrap; gap: 0.35rem; }
-  .vm__cats { margin-top: 0.5rem; }
-  .vm__chip { --chip: var(--accent); padding: 0.35rem 0.7rem; border: 1px solid var(--chip); border-radius: 999px; background: var(--surface, #fff); color: inherit; font: inherit; font-size: 0.85rem; cursor: pointer; }
-  .vm__cats .vm__chip::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--chip); margin-right: 0.35rem; }
-  .vm__chip[aria-pressed="true"] { background: var(--chip); color: var(--accent-contrast, #fff); }
-  .vm__cats .vm__chip[aria-pressed="true"]::before { background: currentColor; }
-  .vm__home { --chip: var(--muted, #5a6a7d); }
-  .vm__chip--quiet { --chip: var(--muted, #5a6a7d); }
-  .vm__chip[hidden] { display: none; }
-  .vm__stage { position: relative; height: min(70vh, 640px); min-height: 360px; border-radius: 0.75rem; overflow: hidden; touch-action: none; border: 1px solid var(--border, #d8d2c6); }
-  .vm__stage canvas { display: block; }
-  .vm__labels { position: absolute; inset: 0; pointer-events: none; }
-  .vm__label { padding: 0.15rem 0.45rem; border-radius: 0.3rem; background: rgb(20 24 30 / 0.85); color: #fff; font-size: 0.75rem; white-space: nowrap; }
-  .vm__label--auto { padding: 0.05rem 0.35rem; background: rgb(255 255 255 / 0.88); color: #1b2430; font-size: 0.66rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.2); }
-  .vm__label.is-selected { background: var(--accent); }
-  .vm__facility { min-width: 1.4rem; padding: 0.1rem 0.3rem; border-radius: 0.3rem; background: #1f4e79; color: #fff; font-size: 0.65rem; font-weight: 700; text-align: center; }
-  .vm__facility--toilets { background: #0b6e4f; }
-  .vm__facility--station { background: #dc241f; }
-  .vm__facility--car-park { background: #1d5fb8; }
-  .vm__facility--entrance { background: #444; }
-  .vm__facility--lift, .vm__facility--escalator, .vm__facility--atm, .vm__facility--baby-change { min-width: 1.1rem; padding: 0 0.2rem; font-size: 0.6rem; opacity: 0.8; background: #4a5866; }
-  .vm__info { position: absolute; z-index: 3; left: 0.75rem; bottom: 0.75rem; max-width: calc(100% - 1.5rem); display: flex; flex-direction: column; gap: 0.15rem; padding: 0.6rem 0.8rem; border-radius: 0.5rem; background: var(--surface, #fff); box-shadow: 0 4px 16px rgb(0 0 0 / 0.18); font-size: 0.9rem; }
-  .vm__info[hidden] { display: none; }
-  .vm__info span { color: var(--muted, #5a6a7d); }
-  .vm__hint { font-size: 0.8rem; color: var(--muted, #5a6a7d); margin-top: 0.5rem; }
+  .vm {
+    --vm-accent: var(--accent, #d6392f);
+    --vm-ink: #18212c;
+    --vm-muted: #667383;
+    --vm-card: #ffffff;
+    --vm-soft: #f4f1ea;
+    --vm-line: rgb(24 33 44 / 0.1);
+    --vm-shadow: 0 1px 2px rgb(24 33 44 / 0.08), 0 6px 18px rgb(24 33 44 / 0.12);
+    margin: 1.25rem 0 2rem;
+    color: var(--vm-ink);
+  }
+  .vm-stage {
+    position: relative;
+    height: clamp(540px, 80vh, 840px);
+    border-radius: 18px;
+    overflow: hidden;
+    touch-action: none;
+    isolation: isolate;
+    background: radial-gradient(120% 90% at 50% 35%, #fbf9f5 0%, #efeae0 70%, #e6e0d3 100%);
+    box-shadow: inset 0 0 0 1px var(--vm-line), 0 12px 40px rgb(24 33 44 / 0.1);
+  }
+  .vm.is-fullscreen .vm-stage { height: 100vh; border-radius: 0; }
+  .vm-canvas, .vm-labels { position: absolute; inset: 0; }
+  .vm-canvas { display: block; opacity: 0; transition: opacity 0.6s ease; }
+  .vm.is-ready .vm-canvas { opacity: 1; }
+  /* The label renderer sets a z-index on every label; keep them all below the controls. */
+  .vm-labels { pointer-events: none; z-index: 1; }
+  .vm button { font: inherit; color: inherit; }
+
+  /* Loading */
+  .vm-loading { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 0.75rem; color: var(--vm-muted); font-size: 0.9rem; }
+  .vm-loading span { width: 28px; height: 28px; border-radius: 50%; border: 3px solid var(--vm-line); border-top-color: var(--vm-accent); animation: vm-spin 0.9s linear infinite; }
+  .vm.is-ready .vm-loading { display: none; }
+  @keyframes vm-spin { to { rotate: 1turn; } }
+
+  /* Search bar */
+  .vm-top { position: absolute; z-index: 7; top: 12px; left: 12px; right: 12px; display: flex; gap: 8px; align-items: flex-start; }
+  .vm-search { position: relative; flex: 1 1 auto; max-width: 460px; display: flex; align-items: center; height: 48px; padding: 0 6px 0 14px; background: var(--vm-card); border-radius: 14px; box-shadow: var(--vm-shadow); }
+  .vm-search:focus-within { box-shadow: 0 0 0 2px var(--vm-accent), var(--vm-shadow); }
+  .vm-search__icon { width: 20px; height: 20px; color: var(--vm-muted); flex: none; }
+  .vm-search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; padding: 0 10px; font: inherit; font-size: 1rem; color: var(--vm-ink); }
+  .vm-search input::-webkit-search-cancel-button { display: none; }
+  .vm-kbd { flex: none; font: 600 0.75rem/1 ui-monospace, monospace; color: var(--vm-muted); border: 1px solid var(--vm-line); border-radius: 6px; padding: 4px 7px; margin-right: 6px; }
+  .vm-search__clear { display: none; flex: none; width: 34px; height: 34px; border: 0; border-radius: 10px; background: none; cursor: pointer; color: var(--vm-muted); }
+  .vm-search__clear svg { width: 18px; height: 18px; }
+  .vm.has-query .vm-search__clear { display: grid; place-items: center; }
+  .vm.has-query .vm-kbd { display: none; }
+  @media (pointer: coarse) { .vm-kbd { display: none; } }
+
+  .vm-results { position: absolute; top: calc(100% + 6px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; background: var(--vm-card); border-radius: 14px; box-shadow: var(--vm-shadow); max-height: min(380px, 55vh); overflow: auto; }
+  .vm-results[hidden] { display: none; }
+  .vm-results li, .vm-dir__list button { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border: 0; border-radius: 10px; background: none; text-align: left; cursor: pointer; }
+  .vm-results li[aria-selected="true"], .vm-results li:hover, .vm-dir__list button:hover, .vm-dir__list button:focus-visible { background: var(--vm-soft); }
+  .vm-results i, .vm-dir__list i { justify-self: center; width: 11px; height: 11px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 22%, transparent); }
+  .vm-results span, .vm-dir__list span { min-width: 0; font-weight: 600; font-size: 0.92rem; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; }
+  .vm-results small, .vm-dir__list small { display: block; font-weight: 400; font-size: 0.78rem; color: var(--vm-muted); }
+  .vm-results em, .vm-dir__list em { font-style: normal; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.02em; color: var(--vm-muted); background: var(--vm-soft); border-radius: 6px; padding: 3px 7px; }
+  .vm-results .vm-empty { display: block; color: var(--vm-muted); cursor: default; }
+  .vm-results .vm-fac--inline, .vm-dir__list .vm-fac--inline { justify-self: center; width: 22px; height: 22px; }
+
+  .vm-pill-btn { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 16px; border: 0; border-radius: 14px; background: var(--vm-card); box-shadow: var(--vm-shadow); font-weight: 600 !important; cursor: pointer; }
+  .vm-pill-btn svg { width: 20px; height: 20px; }
+  .vm-pill-btn[aria-pressed="true"] { background: var(--vm-ink); color: #fff !important; }
+
+  /* Category chips */
+  .vm-cats { position: absolute; z-index: 5; top: 70px; left: 12px; right: 72px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  .vm-cats::-webkit-scrollbar { display: none; }
+  .vm-chip { flex: none; display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px 7px 10px; border: 0; border-radius: 999px; background: rgb(255 255 255 / 0.94); box-shadow: 0 1px 2px rgb(24 33 44 / 0.08), 0 2px 8px rgb(24 33 44 / 0.08); font-size: 0.84rem !important; font-weight: 500 !important; white-space: nowrap; cursor: pointer; }
+  .vm-chip i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+  .vm-chip[aria-pressed="true"] { background: var(--c); color: #fff !important; }
+  .vm-chip[aria-pressed="true"] i { background: #fff; }
+
+  /* Current level */
+  .vm-level-name { position: absolute; z-index: 4; top: 114px; left: 12px; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px 6px 10px; border-radius: 999px; background: rgb(24 33 44 / 0.86); color: #fff; font-weight: 600; font-size: 0.84rem; pointer-events: none; }
+  .vm-level-name svg { width: 15px; height: 15px; opacity: 0.85; }
+
+  /* Level switcher */
+  .vm-levels { position: absolute; z-index: 6; top: 70px; right: 12px; display: flex; flex-direction: column; background: var(--vm-card); border-radius: 14px; box-shadow: var(--vm-shadow); overflow: hidden; }
+  .vm-levels[hidden] { display: none; }
+  .vm-level { width: 48px; height: 42px; border: 0; background: none; font-weight: 700 !important; font-size: 0.82rem !important; letter-spacing: 0.02em; cursor: pointer; display: grid; place-items: center; }
+  .vm-level + .vm-level, .vm-decks { border-top: 1px solid var(--vm-line); }
+  .vm-level svg { width: 20px; height: 20px; }
+  .vm-level:hover { background: var(--vm-soft); }
+  .vm-level[aria-pressed="true"] { background: var(--vm-accent); color: #fff !important; }
+  .vm-level--p { color: #1d5fb8 !important; }
+  .vm-level--p[aria-expanded="true"] { background: #e8f0fb; }
+  .vm-decks { display: flex; flex-direction: column; background: #f5f8fd; }
+  .vm-decks[hidden] { display: none; }
+  .vm-decks .vm-level { height: 36px; font-size: 0.72rem !important; }
+
+  /* Map tools */
+  .vm-tools { position: absolute; z-index: 6; right: 12px; bottom: 12px; display: flex; flex-direction: column; background: var(--vm-card); border-radius: 14px; box-shadow: var(--vm-shadow); overflow: hidden; }
+  .vm-tool { width: 48px; height: 44px; border: 0; background: none; display: grid; place-items: center; cursor: pointer; }
+  .vm-tool + .vm-tool { border-top: 1px solid var(--vm-line); }
+  .vm-tool:hover { background: var(--vm-soft); }
+  .vm-tool svg { width: 21px; height: 21px; }
+  .vm-tool--text span { font-weight: 700; font-size: 0.82rem; }
+  .vm-tool[aria-pressed="true"] { color: var(--vm-accent) !important; }
+  .vm-tool[hidden] { display: none; }
+
+  /* Amenity toggles */
+  .vm-amenities { position: absolute; z-index: 5; left: 12px; bottom: 12px; display: flex; gap: 6px; padding: 6px; background: var(--vm-card); border-radius: 14px; box-shadow: var(--vm-shadow); }
+  .vm-amenities:empty { display: none; }
+
+  /* Facility badges, on the map and in lists */
+  .vm-fac { --vm-fac: #2f3a45; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border-radius: 50%; border: 2px solid #fff; background: var(--vm-fac); color: #fff !important; box-shadow: 0 1px 4px rgb(24 33 44 / 0.35); font: 800 11px/1 system-ui, sans-serif; cursor: pointer; pointer-events: auto; }
+  .vm-fac svg { width: 15px; height: 15px; }
+  .vm-fac b { font-weight: 800; }
+  .vm-fac .serif { font: italic 700 15px/1 Georgia, serif; }
+  .vm-fac--toilets { --vm-fac: #0f7b5f; }
+  .vm-fac--info { --vm-fac: #2b5fad; }
+  .vm-fac--lift, .vm-fac--escalator { --vm-fac: #56636f; width: 24px; height: 24px; }
+  .vm-fac--atm { --vm-fac: #8a6a1f; width: 24px; height: 24px; }
+  .vm-fac--baby-change { --vm-fac: #b04f8a; width: 24px; height: 24px; }
+  .vm-fac--station { --vm-fac: #d0342c; width: 32px; height: 32px; }
+  .vm-fac--car-park { --vm-fac: #1d5fb8; border-radius: 8px; }
+  .vm-fac--entrance { --vm-fac: #2f3a45; }
+  .vm-fac.is-selected { box-shadow: 0 0 0 4px var(--vm-accent), 0 2px 8px rgb(24 33 44 / 0.4); }
+  .vm-fac--inline { width: 26px; height: 26px; cursor: default; box-shadow: none; border-width: 0; pointer-events: none; }
+  .vm-amenity { width: 34px; height: 34px; border-width: 0; box-shadow: none; }
+  .vm-amenity svg { width: 17px; height: 17px; }
+  .vm-amenity[aria-pressed="false"] { background: var(--vm-soft); color: var(--vm-fac) !important; }
+
+  /* Shop names */
+  .vm-label { display: inline-flex; align-items: center; gap: 5px; margin-top: -8px; padding: 3px 9px 3px 7px; border-radius: 999px; background: rgb(255 255 255 / 0.95); color: var(--vm-ink); font: 600 11.5px/1.15 system-ui, -apple-system, "Segoe UI", sans-serif; white-space: nowrap; box-shadow: 0 1px 3px rgb(24 33 44 / 0.22); }
+  .vm-label i { width: 7px; height: 7px; border-radius: 50%; background: var(--c); flex: none; }
+  .vm-label.is-auto { font-weight: 500; font-size: 10.5px; padding: 2px 8px 2px 6px; background: rgb(255 255 255 / 0.9); }
+  .vm-label.is-selected { z-index: 2; padding: 6px 12px 6px 9px; background: var(--vm-ink); color: #fff; font-size: 13px; box-shadow: 0 4px 14px rgb(24 33 44 / 0.35); }
+  .vm-label.is-selected i { width: 9px; height: 9px; box-shadow: 0 0 0 2px #fff; }
+
+  /* Shop card */
+  .vm-card { position: absolute; z-index: 8; left: 12px; bottom: 70px; width: min(370px, calc(100% - 88px)); padding: 14px; background: var(--vm-card); border-radius: 18px; box-shadow: 0 2px 4px rgb(24 33 44 / 0.08), 0 16px 40px rgb(24 33 44 / 0.22); animation: vm-rise 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2); }
+  .vm-card[hidden] { display: none; }
+  @keyframes vm-rise { from { opacity: 0; translate: 0 12px; } }
+  .vm-card__head { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: start; }
+  .vm-card__dot { width: 14px; height: 14px; margin-top: 5px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 22%, transparent); }
+  .vm-card__title strong { display: block; font-size: 1.08rem; line-height: 1.25; }
+  .vm-card__title span { display: block; margin-top: 2px; font-size: 0.85rem; color: var(--vm-muted); }
+  .vm-icon-btn { width: 34px; height: 34px; margin: -4px -4px 0 0; border: 0; border-radius: 10px; background: none; color: var(--vm-muted) !important; cursor: pointer; display: grid; place-items: center; }
+  .vm-icon-btn:hover { background: var(--vm-soft); color: var(--vm-ink) !important; }
+  .vm-icon-btn svg { width: 18px; height: 18px; }
+  .vm-card__row { display: flex; align-items: center; gap: 10px; width: 100%; margin-top: 12px; padding: 9px 12px 9px 9px; border: 0; border-radius: 12px; background: var(--vm-soft); text-align: left; font-size: 0.88rem !important; cursor: pointer; }
+  .vm-card__row:hover { background: #ece7dc; }
+  .vm-card__go { margin-left: auto; font-weight: 700; color: var(--vm-accent); }
+  .vm-card__actions { display: flex; gap: 8px; margin-top: 12px; }
+  .vm-btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 16px; border: 1px solid var(--vm-line); border-radius: 12px; background: var(--vm-card); font-weight: 600 !important; font-size: 0.9rem !important; text-decoration: none; color: var(--vm-ink) !important; cursor: pointer; }
+  .vm-btn--primary { flex: 1; background: var(--vm-accent); border-color: var(--vm-accent); color: #fff !important; }
+  .vm-btn:hover { filter: brightness(0.96); }
+
+  /* Directory */
+  .vm-dir { position: absolute; z-index: 9; top: 70px; left: 12px; bottom: 12px; width: min(340px, calc(100% - 24px)); display: flex; flex-direction: column; background: var(--vm-card); border-radius: 18px; box-shadow: 0 2px 4px rgb(24 33 44 / 0.08), 0 16px 40px rgb(24 33 44 / 0.22); overflow: hidden; }
+  .vm-dir[hidden] { display: none; }
+  .vm-dir__head { display: flex; justify-content: space-between; align-items: center; padding: 14px 14px 8px 18px; }
+  .vm-dir__head strong { font-size: 1.05rem; margin-right: 8px; }
+  .vm-dir__head span { font-size: 0.85rem; color: var(--vm-muted); }
+  .vm-seg { display: flex; margin: 0 14px 8px; padding: 3px; border-radius: 11px; background: var(--vm-soft); }
+  .vm-seg button { flex: 1; padding: 7px; border: 0; border-radius: 9px; background: none; font-size: 0.85rem !important; font-weight: 600 !important; color: var(--vm-muted) !important; cursor: pointer; }
+  .vm-seg button[aria-pressed="true"] { background: var(--vm-card); color: var(--vm-ink) !important; box-shadow: 0 1px 3px rgb(24 33 44 / 0.15); }
+  .vm-dir__list { flex: 1; overflow: auto; margin: 0; padding: 0 8px 12px; list-style: none; }
+  .vm-dir__letter { position: sticky; top: 0; z-index: 1; padding: 10px 10px 4px; background: var(--vm-card); font-weight: 800; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--vm-muted); }
+
+  /* Hint and toast */
+  .vm-hint { position: absolute; z-index: 4; left: 50%; bottom: 72px; translate: -50% 0; margin: 0; padding: 8px 14px; border-radius: 999px; background: rgb(24 33 44 / 0.82); color: #fff; font-size: 0.82rem; white-space: nowrap; pointer-events: none; transition: opacity 0.6s ease; }
+  .vm-hint.is-gone { opacity: 0; }
+  .vm-hint--touch { display: none; }
+  @media (pointer: coarse) { .vm-hint--touch { display: inline; } .vm-hint--mouse { display: none; } }
+  .vm-toast { position: absolute; z-index: 10; left: 50%; top: 76px; translate: -50% 0; padding: 8px 16px; border-radius: 999px; background: var(--vm-ink); color: #fff; font-size: 0.88rem; font-weight: 600; }
+  .vm-toast[hidden] { display: none; }
+
+  /* Phones */
+  @media (max-width: 640px) {
+    .vm-stage { height: clamp(520px, 82vh, 760px); border-radius: 14px; }
+    .vm-top { top: 8px; left: 8px; right: 8px; }
+    .vm-search { height: 46px; }
+    .vm-pill-btn { width: 46px; height: 46px; padding: 0; justify-content: center; }
+    .vm-pill-btn span { display: none; }
+    .vm-cats { top: 62px; left: 8px; right: 64px; }
+    .vm-level-name { top: 104px; left: 8px; }
+    .vm-levels { top: 62px; right: 8px; }
+    .vm-level { width: 46px; height: 40px; }
+    .vm-tools { right: 8px; bottom: 8px; }
+    .vm-tool { width: 46px; height: 42px; }
+    .vm-amenities { left: 8px; bottom: 8px; }
+    .vm-card { left: 8px; right: 8px; bottom: 8px; width: auto; }
+    .vm-dir { inset: 8px; width: auto; }
+    .vm-hint { bottom: 64px; font-size: 0.78rem; white-space: normal; text-align: center; width: max-content; max-width: calc(100% - 140px); }
+    /* Pinch does the zooming on a phone, so the column keeps only what a finger cannot do. */
+    .vm-tool[data-action="zoom-in"], .vm-tool[data-action="zoom-out"] { display: none; }
+  }
 </style>

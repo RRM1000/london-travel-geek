@@ -18,13 +18,28 @@ export function getStaticPaths() {
 }
 
 const { data } = Astro.props as { data: any };
-const placed = data.units.length;
-const levels = data.levels.length;
+// Counted from the data at build time, so the page never states a stale number.
+const places = data.units.length;
+const shopLevels = data.levels.filter((l: any) => !/car ?park/i.test(l.name)).length;
+const toilets = (data.facilities ?? []).filter((f: any) => f.type === "toilets").length;
 ---
-<BaseLayout title={`${data.name} 3D map`} description={`Interactive 3D map of ${data.name}: find any shop by name, level by level.`} noindex>
-  <article class="container">
-    <h1>{data.name}: 3D map</h1>
-    <p>Search for a shop, pick a level, or tap any unit. {levels > 1 ? `${levels} levels` : "One level"}, {placed} shops and places to eat.</p>
+<BaseLayout title={`${data.name} map`} description={`Interactive 3D map of ${data.name}: search any shop or food stall, see it level by level and find the nearest toilets.`} noindex>
+  <article class="container vm-page">
+    <p class="vm-page__eyebrow">Interactive 3D map</p>
+    <h1>{data.name} map</h1>
+    <ul class="vm-page__facts">
+      <li><strong>{places.toLocaleString("en-GB")}</strong> shops and places to eat</li>
+      {shopLevels > 1 && <li><strong>{shopLevels}</strong> levels</li>}
+      {toilets > 0 && <li><strong>{toilets}</strong> sets of toilets</li>}
+    </ul>
     <VenueMap3D data={data} title={data.name} />
   </article>
 </BaseLayout>
+
+<style>
+  .vm-page { padding-top: 1.5rem; }
+  .vm-page h1 { margin: 0.15rem 0 0.6rem; }
+  .vm-page__eyebrow { margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  .vm-page__facts { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 0.95rem; }
+  .vm-page__facts strong { color: var(--text, inherit); }
+</style>
