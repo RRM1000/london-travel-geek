@@ -23,8 +23,10 @@ const DEALS = new URL("data/food-deals/deals.json", ROOT);
 const SNAPSHOT = new URL("data/snapshot-restaurants-v2.json", ROOT);
 const CHAINS = new URL("data/food-deals/chains.json", ROOT);
 // The deal pages: every entry on them is already a deal, so a box would repeat it.
-// Add any new deal page here (and to MORE below if deals should point to it).
-const SKIP = /\/(food-deals-london|happy-hour-london|restaurant-deals-london|kids-eat-free-london|bottomless-brunch-london|restaurant-discount-cards-london|all-you-can-eat-london|off-peak-restaurant-apps-london|two-for-one-deals-london|student-discounts-london|birthday-freebies-london)\.md$/;
+// Any page with "deals" in its file name is skipped, so a new deals page (January's,
+// a month's) needs no change here; list deal pages named otherwise below (and add to
+// MORE if deals should point to them).
+const SKIP = /\/([a-z0-9-]*\bdeals\b[a-z0-9-]*|london-student-discounts|happy-hour-london|restaurant-deals-london|kids-eat-free-london|bottomless-brunch-london|restaurant-discount-cards-london|all-you-can-eat-london|off-peak-restaurant-apps-london|two-for-one-deals-london|student-discounts-london|birthday-freebies-london)\.md$/;
 
 // Where "More ... →" goes for each type of deal: its own guide, or its section of the hub.
 const HUB = "/articles/food-deals-london/";
