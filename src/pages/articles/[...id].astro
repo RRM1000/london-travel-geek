@@ -13,6 +13,9 @@ import remarkPartnerLinks from "../../lib/remark-partner-links.mjs";
 import remarkBigEvents from "../../lib/remark-big-events.mjs";
 import remarkStayStrips from "../../lib/remark-stay-strips.mjs";
 import remarkVenueListings from "../../lib/remark-venue-listings.mjs";
+import remarkVenueMap, { venueMapSlug } from "../../lib/remark-venue-map.mjs";
+import VenueMap3D from "../../components/VenueMap3D.astro";
+import fs from "node:fs";
 import rehypeTableAlign from "../../lib/rehype-table-align.mjs";
 import rehypeTableResponsive from "../../lib/rehype-table-responsive.mjs";
 
@@ -53,7 +56,7 @@ if (entry.data.area) {
   // remarkAreaRestaurants, so the Fitzrovia guide shipped a raw
   // href="hotel:charlotte-street-hotel" and no area guide could show a stay strip.
   const processor = await createMarkdownProcessor({
-    remarkPlugins: [remarkAreaRestaurants, remarkAreaDeals, remarkHotelLinks, remarkPartnerLinks, remarkStayStrips, remarkBigEvents, remarkVenueListings, remarkUntil],
+    remarkPlugins: [remarkAreaRestaurants, remarkAreaDeals, remarkHotelLinks, remarkPartnerLinks, remarkStayStrips, remarkBigEvents, remarkVenueListings, remarkUntil, remarkVenueMap],
     rehypePlugins: [rehypeTableAlign, rehypeTableResponsive],
   });
   // remarkAreaRestaurants identifies the guide from the file path's slug -
@@ -82,6 +85,18 @@ if (entry.data.area) {
   Content = rendered.Content;
   headings = rendered.headings;
 }
+
+// A {camden map} marker: load that venue map, mark our picks on it, and render it below so the
+// inline script can move it into the marker's slot before the map script mounts.
+const mapSlug = venueMapSlug(entry.body ?? "");
+let venueMap: any = null;
+if (mapSlug && fs.existsSync(`data/3d-maps/${mapSlug}.json`)) {
+  venueMap = JSON.parse(fs.readFileSync(`data/3d-maps/${mapSlug}.json`, "utf8"));
+  const picksFile = `data/3d-maps/${mapSlug}-picks.json`;
+  const picks: { unit: string; anchor: string }[] = fs.existsSync(picksFile) ? JSON.parse(fs.readFileSync(picksFile, "utf8")) : [];
+  const byName = new Map(picks.map((p) => [p.unit.toLowerCase(), p.anchor]));
+  for (const u of venueMap.units) { const a = byName.get(u.name.toLowerCase()); if (a) u.pick = a; }
+}
 ---
 
 <ArticleLayout
@@ -108,4 +123,10 @@ if (entry.data.area) {
   faq={entry.data.faq}
 >
   {typeof Content === "string" ? <Fragment set:html={Content} /> : <Content />}
+  {venueMap && (
+    <>
+      <div hidden data-venue-map-source><VenueMap3D data={venueMap} title={venueMap.name} /></div>
+      <script is:inline set:html={"(function(){var s=document.querySelector(\"[data-venue-map-source]\");var t=document.querySelector(\"[data-venue-map-slot]\");if(s&&t){t.appendChild(s.firstElementChild);}else if(s){s.hidden=false;}})();"} />
+    </>
+  )}
 </ArticleLayout>

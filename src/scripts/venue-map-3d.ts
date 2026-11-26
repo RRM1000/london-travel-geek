@@ -12,11 +12,17 @@ interface Outline { level: string; kind: "building" | "mall" | "open" | "water";
 interface Unit {
   name: string; category: string; level: string; unit?: string;
   polygon?: LonLat[]; point?: LonLat; url?: string;
+  /** Anchor of this unit's entry in the article the map sits in: it is one of our picks. */
+  pick?: string;
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
+interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
+interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water"; point: LonLat; dir?: "up" | "down" }
+/** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
+interface VenueContext { roads?: ContextRoad[]; rail?: { line: LonLat[]; bridge?: boolean }[]; labels?: ContextLabel[] }
 interface VenueData {
   slug: string; name: string; levels: Level[]; outlines: Outline[];
-  units: Unit[]; facilities?: Facility[];
+  units: Unit[]; facilities?: Facility[]; context?: VenueContext;
 }
 
 export const CATEGORY_COLOURS: Record<string, string> = {
@@ -224,6 +230,95 @@ export function mountVenueMap(root: HTMLElement) {
     }
   }
 
+  // ---- context: streets, bridges, railway and orientation labels ----
+  // A flat ribbon along a line, one quad per segment, each stretched by half the width at both ends
+  // so the joins overlap instead of leaving notches.
+  function ribbon(line: LonLat[], width: number) {
+    const pts = line.map(proj);
+    const pos: number[] = [];
+    const h = width / 2;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i], b = pts[i + 1];
+      const d = new THREE.Vector2().subVectors(b, a);
+      if (d.length() < 0.01) continue;
+      d.normalize();
+      const n = new THREE.Vector2(-d.y, d.x).multiplyScalar(h);
+      const a2 = a.clone().addScaledVector(d, -h * 0.9), b2 = b.clone().addScaledVector(d, h * 0.9);
+      const q = [a2.clone().add(n), a2.clone().sub(n), b2.clone().sub(n), b2.clone().add(n)];
+      for (const k of [0, 1, 2, 0, 2, 3]) pos.push(q[k].x, 0, q[k].y);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    g.computeVertexNormals();
+    return g;
+  }
+  const ctx = data.context;
+  // Area, bridge and station labels claim their screen space before shop names are placed.
+  const ctxReserved: { o: CSS2DObject; half: number }[] = [];
+  if (ctx) {
+    const flat = (colour: string) => new THREE.MeshBasicMaterial({ color: colour, side: THREE.DoubleSide });
+    const ROAD: Record<ContextRoad["kind"], { w: number; fill: string; edge: string }> = {
+      main: { w: 11, fill: "#ffffff", edge: "#c4bba9" },
+      street: { w: 7, fill: "#fbf9f4", edge: "#cfc6b4" },
+      lane: { w: 4.5, fill: "#f6f2ea", edge: "#d6cdbc" },
+      pedestrian: { w: 6, fill: "#f4ecdc", edge: "#d6c8ac" },
+      path: { w: 2.6, fill: "#efe6d4", edge: "#d3c6ad" },
+      towpath: { w: 3.2, fill: "#d9ccb0", edge: "#bfae8c" },
+    };
+    const add = (geo: THREE.BufferGeometry, mat: THREE.Material, y: number, order: number) => {
+      const m = new THREE.Mesh(geo, mat);
+      m.position.y = y;
+      m.renderOrder = order;
+      m.receiveShadow = false;
+      scene.add(m);
+    };
+    // Ground roads first (casing, then fill), then rail, then bridges on top of everything.
+    const roads = [...(ctx.roads ?? [])].sort((a, b) => ROAD[a.kind].w - ROAD[b.kind].w);
+    for (const rd of roads.filter((x) => !x.bridge)) {
+      const st = ROAD[rd.kind];
+      add(ribbon(rd.line, st.w + 1.6), flat(st.edge), -1.15, 1);
+      add(ribbon(rd.line, st.w), flat(st.fill), -1.1, 2);
+    }
+    for (const rl of ctx.rail ?? []) {
+      const y = rl.bridge ? -0.35 : -1.05;
+      add(ribbon(rl.line, 5.5), flat("#8a8f96"), y, 3);
+      add(ribbon(rl.line, 1.4), flat("#c9ccd1"), y + 0.02, 4);
+    }
+    for (const rd of roads.filter((x) => x.bridge)) {
+      const st = ROAD[rd.kind];
+      add(ribbon(rd.line, st.w + 2.4), flat("#7d6c52"), -0.3, 5);
+      add(ribbon(rd.line, st.w), flat("#f3e7cc"), -0.27, 6);
+    }
+
+    // Street names: one label per named main or pedestrian street, on its longest stretch.
+    const longest = new Map<string, ContextRoad>();
+    const len = (l: LonLat[]) => l.slice(1).reduce((a, p, i) => a + proj(p).distanceTo(proj(l[i])), 0);
+    for (const rd of ctx.roads ?? []) {
+      if (!rd.name || !(rd.kind === "main" || rd.kind === "pedestrian")) continue;
+      const cur = longest.get(rd.name);
+      if (!cur || len(rd.line) > len(cur.line)) longest.set(rd.name, rd);
+    }
+    const ctxLabel = (text: string, cls: string, at: LonLat, y: number) => {
+      const el = document.createElement("span");
+      el.className = `vm-ctx ${cls}`;
+      el.textContent = text;
+      const o = new CSS2DObject(el);
+      const p = proj(at);
+      o.position.set(p.x, y, p.y);
+      scene.add(o);
+      return o;
+    };
+    for (const [name, rd] of longest) {
+      if (len(rd.line) < 35) continue;
+      ctxLabel(name, "vm-ctx--street", rd.line[Math.floor(rd.line.length / 2)], 0.5);
+    }
+    for (const l of ctx.labels ?? []) {
+      const text = l.kind === "pointer" ? (l.dir === "down" ? `\u2193 ${l.text}` : `\u2191 ${l.text}`) : l.text;
+      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.kind === "area" ? 9 : 1);
+      ctxReserved.push({ o, half: text.length * (l.kind === "area" ? 4.6 : 3.4) + 12 });
+    }
+  }
+
   // ---- units ----
   interface UnitRec {
     unit: Unit; slug: string; mesh: THREE.Mesh; top: THREE.MeshStandardMaterial; side: THREE.MeshStandardMaterial;
@@ -274,7 +369,7 @@ export function mountVenueMap(root: HTMLElement) {
     lg.group.add(mesh);
 
     const el = document.createElement("span");
-    el.className = "vm-label";
+    el.className = u.pick ? "vm-label is-pick" : "vm-label";
     el.innerHTML = `<i style="--c:${base}"></i>${esc(u.name)}`;
     const label = new CSS2DObject(el);
     label.position.set(centre.x, height + 1.2, centre.y);
@@ -289,7 +384,8 @@ export function mountVenueMap(root: HTMLElement) {
     unitRecs.push(rec);
     meshToRec.set(mesh, rec);
   }
-  const byArea = [...unitRecs].sort((a, b) => b.area - a.area);
+  // Labels go to our picks first, then the biggest units.
+  const byArea = [...unitRecs].sort((a, b) => Number(!!b.unit.pick) - Number(!!a.unit.pick) || b.area - a.area);
 
   // ---- facilities ----
   interface FacRec { f: Facility; obj: CSS2DObject; el: HTMLElement; centre: THREE.Vector3 }
@@ -371,7 +467,12 @@ export function mountVenueMap(root: HTMLElement) {
   let hovered: UnitRec | null = null;
   let labelsDirty = true;
 
-  const catMatch = (r: UnitRec) => !activeCats.size || activeCats.has(r.unit.category);
+  const PICKS = "__picks";
+  const catMatch = (r: UnitRec) => {
+    if (activeCats.has(PICKS) && !r.unit.pick) return false;
+    const n = activeCats.size - (activeCats.has(PICKS) ? 1 : 0);
+    return !n || activeCats.has(r.unit.category);
+  };
   const levelShown = (id: string) => activeLevel === "all" ? stackIndex.has(id) : activeLevel === id;
 
   function applyState() {
@@ -416,6 +517,10 @@ export function mountVenueMap(root: HTMLElement) {
     labelsDirty = false;
     const w = stage.clientWidth, h = stage.clientHeight;
     const taken: number[][] = [];
+    for (const c of ctxReserved) {
+      c.o.getWorldPosition(tmp).project(camera);
+      if (tmp.z < 1) { const x = ((tmp.x + 1) / 2) * w, y = ((1 - tmp.y) / 2) * h; taken.push([x - c.half, y - 13, x + c.half, y + 13]); }
+    }
     const queue = [selected, hovered, ...byArea].filter((r, i, a): r is UnitRec => !!r && a.indexOf(r) === i);
     for (const r of queue) {
       const forced = r === selected || r === hovered;
@@ -499,11 +604,13 @@ export function mountVenueMap(root: HTMLElement) {
       </div>
       ${near ? `<button type="button" class="vm-card__row" data-toilets><span class="vm-fac vm-fac--toilets vm-fac--inline">${ICONS.toilets}</span><span>Nearest toilets: ${near.same ? `about ${near.metres} m, same level` : esc(levelLabel(near.rec.f.level))}</span><span class="vm-card__go">Show</span></button>` : ""}
       <div class="vm-card__actions">
-        ${u.url ? `<a class="vm-btn vm-btn--primary" href="${esc(u.url)}" target="_blank" rel="noopener">Shop page on ${esc(host)}</a>` : ""}
+        ${u.pick ? `<a class="vm-btn vm-btn--primary" href="${esc(u.pick)}" data-pick>Why we picked it</a>` : ""}
+        ${u.url ? `<a class="vm-btn${u.pick ? "" : " vm-btn--primary"}" href="${esc(u.url)}" target="_blank" rel="noopener">${u.pick ? esc(host) : `Shop page on ${esc(host)}`}</a>` : ""}
         <button type="button" class="vm-btn" data-share>Share</button>
       </div>`);
     card.querySelector("[data-toilets]")?.addEventListener("click", () => near && selectFacility(near.rec, true));
     card.querySelector("[data-share]")?.addEventListener("click", () => share(u.name));
+    card.querySelector("[data-pick]")?.addEventListener("click", () => { if (document.fullscreenElement) document.exitFullscreen(); });
     placeHalo(r.mesh.parent as THREE.Group, r.centre, Math.sqrt(r.area / Math.PI) + 3);
     setUrl(r.slug);
     if (fly) {
@@ -596,6 +703,15 @@ export function mountVenueMap(root: HTMLElement) {
   // ---- category chips, most common first ----
   const catCount = (c: string) => data.units.filter((u) => u.category === c).length;
   const cats = [...new Set(data.units.map((u) => u.category))].sort((a, b) => catCount(b) - catCount(a));
+  if (data.units.some((u) => u.pick)) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "vm-chip vm-chip--picks";
+    b.dataset.cat = PICKS;
+    b.setAttribute("aria-pressed", "false");
+    b.innerHTML = `<i></i>Our picks`;
+    catBar.append(b);
+  }
   for (const c of cats) {
     const b = document.createElement("button");
     b.type = "button";
