@@ -57,6 +57,10 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 
 **Saturday 6 – Saturday 20 February 2027.** [Chinatown London](https://chinatown.co.uk/en/experience/whats-on/chinese-new-year-in-chinatown/) marks the Year of the Fire Goat with two weeks of celebrations across the neighbourhood: its site describes a mix of culture, food and festivities, and the programme is still to come. For where to eat in the neighbourhood, see our [guide to the best food in Chinatown](/articles/best-food-chinatown-london/) and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) cover the restaurants, and our [Chinese New Year in London guide](/articles/chinese-new-year-london/) covers the celebrations. The parade date has not been announced.
 
+![A performer in red silk handing out lucky-money envelopes to children in Chinatown at Chinese New Year](../../assets/articles/london-food-festivals-2027/chinese-new-year-chinatown.jpg)
+
+*Lucky money handed out in Chinatown at Chinese New Year. Photo: [WorldAccent](https://commons.wikimedia.org/wiki/File:London-chinese-new-year-2011-giving-lucky-money.JPG), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
+
 ### London Cocktail Week
 
 **Monday 15 – Sunday 21 March 2027.** Drinks rather than dishes, but it is built like a food crawl. [London Cocktail Week](https://londoncocktailweek.com/) sells a wristband that gets you **£9 signature cocktails** in participating bars across the city, so you plan your own route. See our [cocktail bars guide](/articles/best-cocktail-bars-london/) for where to start.
@@ -65,9 +69,17 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 
 **Friday 2 – Sunday 11 April 2027.** The [Ideal Home Show](https://www.idealhomeshow.co.uk/) is a home and garden show, and its **Eat & Drink Festival** is the food section inside the same ticket: in 2026 it had The Great Eat (a street food hall), an Artisan Producers Market of chutneys, cheeses, breads and cured meats, and a BBQ Academy with live demonstrations. The show ran until 19 April in 2026; the 2027 show is 2 to 11 April at Olympia, whose nearest station is Kensington (Olympia). [Tickets](https://idealhome.seetickets.com/timeslot/ideal-home-show).
 
+![The Ideal Home Show sign in green topiary letters with flowers, in front of Olympia's red-brick and glass frontage](../../assets/articles/london-food-festivals-2027/ideal-home-show-olympia.jpg)
+
+*The Ideal Home Show sign outside Olympia. Photo: [Richard Cooke](https://commons.wikimedia.org/wiki/File:Olympia_London,_Ideal_Home_Show_2023_-_geograph.org.uk_-_7489752.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
 ### The London Coffee Festival, Truman Brewery
 
 **Thursday 13 – Sunday 16 May 2027.** The [London Coffee Festival](https://www.londoncoffeefestival.com/) fills the Truman Brewery off Brick Lane with **more than 275 coffee and food brands**, tastings, barista competitions and workshops. It has two industry days followed by a consumer weekend, and says it draws more than 21,000 visitors. New for 2027 is **The Green Room**, a space on the same site for coffee's journey from seed to cup, with live roasting, a filter-coffee area and guided cuppings. Tickets are not yet on sale; the site has a waiting list. Shoreditch High Street station is five minutes' walk, Aldgate East and Liverpool Street ten. Our [coffee guide](/articles/best-coffee-london/) covers the cafes behind the stands.
+
+![Six baristas on stools on a small stage with microphones, talking to a seated audience at the London Coffee Festival](../../assets/articles/london-food-festivals-2027/london-coffee-festival.jpg)
+
+*A barista panel on stage at the London Coffee Festival. Photo: [Bex Walton](https://commons.wikimedia.org/wiki/File:Dale_Harris,_Gwilym_Davies,_James_Hoffmann,_Stephen_Morrissey_and_Tim_Wendelboe_discuss_barista_competitions_at_the_London_Coffee_Festival.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ### Pub in the Park, Marlow
 
@@ -80,6 +92,10 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 ### Taste of London, Regent's Park
 
 **June. 2027 dates not yet announced.** [Taste of London](https://london.tastefestivals.com/) takes over Regent's Park for five days each summer: restaurants cook small plates you pay for by the dish, with chef demonstrations, bars and artisan producers. The 2026 festival ran **17 to 21 June** with more than 30 restaurants serving over 130 dishes, across eight sessions. 2026 entry tickets started at **£24** plus a £2.95 transaction fee; a two-dish Tasting Ticket was £39 and a three-dish one £54. The organisers also ran **Taste of the City** that June, one-off dinners and masterclasses in restaurants across London from 15 to 21 June. The festival's site says its 2027 plans go to its newsletter first.
+
+![A cream-and-maroon Morris Minor van converted into a rum bar on the grass under a tent at Taste of London](../../assets/articles/london-food-festivals-2027/taste-of-london-regents-park.jpg)
+
+*A cocktail bar in a Morris Minor at Taste of London, Regent's Park. Photo: [Anamariasmith](https://commons.wikimedia.org/wiki/File:Taste_of_London_2012.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
 ### Meatopia, Tobacco Dock
 

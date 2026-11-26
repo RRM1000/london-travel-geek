@@ -57,17 +57,33 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 
 **Entry:** free for CAMRA members with a valid card; **£5** for everyone else, **£2 on the Saturday**. The glass is free and should be returned. No under-18s, assistance dogs only; the hall is wheelchair accessible with an accessible toilet. Hackney Central and Hackney Downs Overground stations are the nearest; see our [Hackney area guide](/articles/hackney-area-guide/) for the rest of the neighbourhood.
 
+![The Round Chapel in Lower Clapton, a curved stone Victorian chapel with arched windows and steps up to its doors](../../assets/articles/london-beer-festivals-2027/round-chapel-clapton.jpg)
+
+*The Round Chapel in Lower Clapton, home of Pig's Ear. Photo: [Doyle of London](https://commons.wikimedia.org/wiki/File:West_Face_of_the_Round_Chapel,_Lower_Clapton_(01).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ### Sultan, South Wimbledon
 
 **Friday 18 – Saturday 19 December 2026.** [CAMRA's London festival list](https://london.camra.org.uk/viewnode.php?id=1250) shows a pub festival at the Sultan, 78 Norman Road, South Wimbledon, on these dates.
+
+![The Sultan, a red-brick corner pub with tall chimneys and a Hop Back Brewery sign, in South Wimbledon](../../assets/articles/london-beer-festivals-2027/sultan-south-wimbledon.jpg)
+
+*The Sultan in South Wimbledon. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Sultan,_South_Wimbledon,_SW19.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ### White Horse old ale festival, Parsons Green
 
 **Monday 11 – Sunday 17 January 2027.** CAMRA's London festival list gives the White Horse at Parsons Green an old ale festival for these dates. Old ale is a strong, dark, malty style, often aged before serving.
 
+![The White Horse on Parsons Green, a red-brick pub with a pointed gable behind a weeping willow and a terrace of umbrellas](../../assets/articles/london-beer-festivals-2027/white-horse-parsons-green.jpg)
+
+*The White Horse on Parsons Green. Photo: [Simon from London, United Kingdom](https://commons.wikimedia.org/wiki/File:The_White_Horse,_Parsons_Green.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 ### Star & Garter, Bromley
 
 **Thursday 4 – Sunday 7 February 2027.** CAMRA's London festival list shows the [Star & Garter](https://starandgarterbromley.com/pages/beer-festival), 227 High Street, BR1 1NZ, on these dates. The pub says a summer beer festival returns in June. Its autumn festival in 2026 was free to enter, with a £5 glass and 20 casks and 14 kegs. Bromley North and Bromley South are the nearest stations.
+
+![The Star and Garter on Bromley High Street, a mock-Tudor pub with black-and-white gables above three arched doorways](../../assets/articles/london-beer-festivals-2027/star-and-garter-bromley.jpg)
+
+*The Star and Garter on Bromley High Street. Photo: [Doyle of London](https://commons.wikimedia.org/wiki/File:Southwest_Face_of_the_Star_and_Garter,_Bromley_(01).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ### London Regional Cider Festival, Walworth
 
@@ -84,6 +100,10 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 **2027 not yet announced. The 35th edition ran Wednesday 8 – Saturday 11 July 2026.** The [Ealing Beer Festival](https://ebf.camra.org.uk/) describes itself as the largest outdoor London CAMRA beer festival, with over 350 cask ales, ciders, perries, craft keg, wines and world beers, plus live music and pub games, in Walpole Park, W5. In 2026 it opened noon to 10.30pm Wednesday to Friday and noon to 8pm on Saturday.
 
 **Entry in 2026:** **£10** including a polycarbonate glass and a programme; CAMRA members went in free but paid **£3** for the glass and programme on their first day. Blue Light Card holders got 20% off, entry after 8.30pm Wednesday to Friday was £5 cheaper, and a four-day pass was £20. Advance [tickets](https://ebf.camra.org.uk/tickets/) gave a pre-paid entry lane. Bars took cards and phones, but not American Express. **Under-18s went in free with an adult over 18.** There is a pass-out wristband if you want to leave and come back the same day.
+
+![Inside the Ealing Beer Festival marquee, a long wooden bar lined with casks under a white tent roof](../../assets/articles/london-beer-festivals-2027/ealing-beer-festival-marquee.jpg)
+
+*The bar inside the Ealing Beer Festival marquee in Walpole Park. Photo: [P.g.champion](https://commons.wikimedia.org/wiki/File:Ealing_Beer_Festival_2008_F1155_1.JPG), [CC BY-SA 2.0 uk](https://creativecommons.org/licenses/by-sa/2.0/uk/).*
 
 ### London Craft Beer Festival, Southwark Park
 
