@@ -1152,6 +1152,7 @@ export function mountVenueMap(root: HTMLElement) {
         if (!dir.hidden) renderDirectory();
         break;
       case "dir-close": closeDir(); break;
+      case "locate": locate(); break;
     }
   });
   document.addEventListener("fullscreenchange", () => root.classList.toggle("is-fullscreen", document.fullscreenElement === root));
@@ -1164,6 +1165,53 @@ export function mountVenueMap(root: HTMLElement) {
       if (r.bottom > 0 && r.top < innerHeight) { e.preventDefault(); search.focus(); }
     }
   });
+
+  // ---- you are here: GPS dot at street level (GPS cannot tell which mall level you are on) ----
+  const meMat = (c: number, o: number) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: o, depthTest: false });
+  const me = new THREE.Group();
+  const meAcc = new THREE.Mesh(new THREE.CircleGeometry(1, 48), meMat(0x1a73e8, 0.16));
+  const meRing = new THREE.Mesh(new THREE.CircleGeometry(4.2, 32), meMat(0xffffff, 1));
+  const meDot = new THREE.Mesh(new THREE.CircleGeometry(3, 32), meMat(0x1a73e8, 1));
+  [meAcc, meRing, meDot].forEach((m, i) => { m.rotation.x = -Math.PI / 2; m.position.y = i * 0.05; m.renderOrder = 50 + i; me.add(m); });
+  me.visible = false;
+  scene.add(me);
+  let meWatch: number | null = null;
+  let meFirst = true;
+  const locBtn = root.querySelector<HTMLButtonElement>("[data-action='locate']");
+  if (!("geolocation" in navigator) && locBtn) locBtn.hidden = true;
+  function locate() {
+    if (meWatch !== null) {
+      // Second press re-centres; the watch keeps running.
+      if (me.visible) flyTo(me.position.clone(), Math.min(fitDistance(), 320), controls.getAzimuthalAngle(), 700);
+      return;
+    }
+    locBtn?.setAttribute("aria-pressed", "true");
+    flash("Finding you…");
+    meWatch = navigator.geolocation.watchPosition((p) => {
+      const v = proj([p.coords.longitude, p.coords.latitude]);
+      const far = Math.hypot(v.x - centre0.x, v.y - centre0.z);
+      if (far > span * 0.9) {
+        me.visible = false;
+        if (meFirst) flash(`You are ${far >= 1000 ? (far / 1000).toFixed(1) + " km" : Math.round(far) + " m"} from this map`);
+        meFirst = false;
+        return;
+      }
+      me.position.set(v.x, me.position.y, v.y);
+      meAcc.scale.setScalar(Math.max(6, Math.min(p.coords.accuracy, 250)));
+      me.visible = true;
+      labelsDirty = true;
+      if (meFirst) {
+        meFirst = false;
+        if (streetLevel && activeLevel !== "all" && activeLevel !== streetLevel) setLevel(streetLevel, false);
+        flyTo(me.position.clone(), Math.min(fitDistance(), 320), controls.getAzimuthalAngle(), 900);
+      }
+    }, (err) => {
+      flash(err.code === err.PERMISSION_DENIED ? "Location is turned off for this site" : "Could not find your location");
+      if (meWatch !== null) navigator.geolocation.clearWatch(meWatch);
+      meWatch = null; meFirst = true;
+      locBtn?.setAttribute("aria-pressed", "false");
+    }, { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 });
+  }
 
   const hintTimer = window.setTimeout(hideHint, 8000);
   function hideHint() { clearTimeout(hintTimer); hint.classList.add("is-gone"); }
@@ -1247,6 +1295,13 @@ export function mountVenueMap(root: HTMLElement) {
       const k = (now % 1600) / 1600;
       halo.scale.setScalar(haloRadius * (1 + 0.22 * Math.sin(k * Math.PI * 2)));
       (halo.material as THREE.MeshBasicMaterial).opacity = 0.55 + 0.35 * Math.cos(k * Math.PI * 2);
+    }
+    if (me.visible) {
+      // Ride the street level as it moves between the stacked and single-level views.
+      const sl = levelGroups.get(streetLevel ?? (activeLevel !== "all" ? activeLevel : stacked[0]?.id ?? ""));
+      me.position.y = (sl?.group.visible ? sl.group.position.y : 0) + 1.5;
+      const k = (now % 2000) / 2000;
+      meRing.scale.setScalar(1 + 0.12 * Math.sin(k * Math.PI * 2));
     }
     needle.style.transform = `rotate(${controls.getAzimuthalAngle()}rad)`;
     if (labelsDirty) updateLabels();

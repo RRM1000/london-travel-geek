@@ -45,6 +45,9 @@ const resultsId = `vm-results-${data.slug}`;
         <svg viewBox="0 0 24 24" aria-hidden="true" data-vm-needle class="vm-needle"><path d="M12 2.5l4 9.5h-8z" fill="var(--vm-accent)"/><path d="M12 21.5l-4-9.5h8z" fill="currentColor" opacity="0.35"/></svg>
       </button>
       <button type="button" class="vm-tool vm-tool--text" data-action="dim" aria-pressed="false" aria-label="Flat 2D view" title="2D or 3D"><span>2D</span></button>
+      <button type="button" class="vm-tool" data-action="locate" aria-pressed="false" aria-label="Show my location" title="My location">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6" fill="currentColor"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
       <button type="button" class="vm-tool" data-action="reset" aria-label="Reset the map" title="Reset">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4.5H9" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
