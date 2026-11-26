@@ -218,7 +218,7 @@ Toasted sandwiches cooked flat on a plancha in front of you, the ham and cheese 
 
 ## Camden Market
 
-Camden's food traders sit mainly in West Yard by the lock and along the Stables. The market is open every day, and weekday lunchtimes are the quietest time to go.
+Camden's food traders sit mainly in West Yard by the lock and along the Stables. The market is open every day, and weekday lunchtimes are the quietest time to go. More Camden stalls, the market's layout and its hours are in our [Camden Market guide](/articles/camden-market-guide/).
 
 ### Humble Crumble
 
@@ -244,13 +244,13 @@ Fresh-cut chips fried to order in large boxes, then loaded with sauces, spices, 
 
 ### Yorkshire Burrito
 
-*£ · West Yard, and the Buck Street rooftop · open daily · Cited by 2 sources · [Camden Market listing](https://camdenmarket.com/food-drink/yorkshire-burrito)*
+*£ · West Yard, and BOXPARK Camden · open daily · Cited by 2 sources · [Camden Market listing](https://camdenmarket.com/food-drink/yorkshire-burrito)*
 
 ![Shoppers walking past the Mamma Focaccia and Yorkshire Burrito stalls in Camden Market's West Yard under a blue sky](../../assets/articles/best-street-food-london/camden-market-food-stalls.jpg)
 
 *Yorkshire Burrito, Camden Market.*
 
-A Sunday roast rolled inside a giant Yorkshire pudding: a choice of beef, chicken or cauliflower cheese, with roast potatoes and stuffing, and a pot of gravy on the side. Secret London's verdict is "It's a Yorkshire pudding. Rolled up like a burrito." It is a black-and-pink stall in West Yard, open 11am to 6pm Monday to Thursday and to 7pm Friday to Sunday, with a second stall on the Buck Street rooftop.
+A Sunday roast rolled inside a giant Yorkshire pudding: a choice of beef, chicken or cauliflower cheese, with roast potatoes and stuffing, and a pot of gravy on the side. Secret London's verdict is "It's a Yorkshire pudding. Rolled up like a burrito." It is a black-and-pink stall in West Yard, open 11am to 6pm Monday to Thursday and to 7pm Friday to Sunday, with a second counter at BOXPARK Camden on the High Street.
 
 ### The Mac Factory
 

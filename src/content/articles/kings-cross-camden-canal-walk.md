@@ -201,7 +201,7 @@ It is the busiest stretch of canal on this walk: the market crowds cross the bri
 
 Keep going north-west up Chalk Farm Road for the **Stables**, the largest of the markets: a former network of saddlers' workshops, tack rooms, stables and a horse hospital, with the listed cobbled yards still in place.
 
-The [Camden area guide](/articles/camden-area-guide/) breaks the five markets apart and says which is which.
+Our [Camden Market guide](/articles/camden-market-guide/) says which part is which and names the stalls worth queuing for; the [Camden area guide](/articles/camden-area-guide/) covers the rest of the neighbourhood.
 
 ---
 

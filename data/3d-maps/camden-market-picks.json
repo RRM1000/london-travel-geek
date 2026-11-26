@@ -1,0 +1,19 @@
+[
+  { "unit": "Funky Chips", "anchor": "#funky-chips", "kind": "food" },
+  { "unit": "Asador", "anchor": "#asador", "kind": "food" },
+  { "unit": "Yorkshire Burrito", "anchor": "#yorkshire-burrito", "kind": "food" },
+  { "unit": "Meathead", "anchor": "#meathead-mexican", "kind": "food" },
+  { "unit": "Mac Factory", "anchor": "#the-mac-factory", "kind": "food" },
+  { "unit": "Khaao", "anchor": "#khaao", "kind": "food" },
+  { "unit": "Peckish by Bill or Beak", "anchor": "#peckish-by-bill-or-beak", "kind": "food" },
+  { "unit": "Uh K-Dogs n Juicy", "anchor": "#uh-k-dogs-n-juicy", "kind": "food" },
+  { "unit": "Magic Falafel", "anchor": "#magic-falafel", "kind": "food" },
+  { "unit": "Humble Crumble", "anchor": "#humble-crumble", "kind": "food" },
+  { "unit": "Cyberdog", "anchor": "#cyberdog", "kind": "shop" },
+  { "unit": "Dr Martens", "anchor": "#dr-martens", "kind": "shop" },
+  { "unit": "Collectif", "anchor": "#collectif", "kind": "shop" },
+  { "unit": "Modfather", "anchor": "#modfather", "kind": "shop" },
+  { "unit": "Flemming's Antiques", "anchor": "#fleming-fine-antiques", "kind": "shop" },
+  { "unit": "Time Tunnel Vintage", "anchor": "#time-tunnel-vintage", "kind": "shop" },
+  { "unit": "Camden Lock Vinyl", "anchor": "#camden-lock-vinyl", "kind": "shop" }
+]

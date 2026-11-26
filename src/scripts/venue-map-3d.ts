@@ -265,29 +265,42 @@ export function mountVenueMap(root: HTMLElement) {
       path: { w: 2.6, fill: "#efe6d4", edge: "#d3c6ad" },
       towpath: { w: 3.2, fill: "#d9ccb0", edge: "#bfae8c" },
     };
-    const add = (geo: THREE.BufferGeometry, mat: THREE.Material, y: number, order: number) => {
-      const m = new THREE.Mesh(geo, mat);
-      m.position.y = y;
-      m.renderOrder = order;
-      m.receiveShadow = false;
-      scene.add(m);
+    // One mesh per colour and height, not one per street: hundreds of separate meshes ran
+    // software WebGL out of memory.
+    const batches = new Map<string, { colour: string; y: number; order: number; pos: number[] }>();
+    const add = (geo: THREE.BufferGeometry, colour: string, y: number, order: number) => {
+      const key = `${colour}|${y}|${order}`;
+      if (!batches.has(key)) batches.set(key, { colour, y, order, pos: [] });
+      const arr = geo.getAttribute("position").array as Float32Array;
+      const b = batches.get(key)!;
+      for (let i = 0; i < arr.length; i++) b.pos.push(arr[i]);
+      geo.dispose();
     };
     // Ground roads first (casing, then fill), then rail, then bridges on top of everything.
     const roads = [...(ctx.roads ?? [])].sort((a, b) => ROAD[a.kind].w - ROAD[b.kind].w);
     for (const rd of roads.filter((x) => !x.bridge)) {
       const st = ROAD[rd.kind];
-      add(ribbon(rd.line, st.w + 1.6), flat(st.edge), -1.15, 1);
-      add(ribbon(rd.line, st.w), flat(st.fill), -1.1, 2);
+      add(ribbon(rd.line, st.w + 1.6), st.edge, -1.15, 1);
+      add(ribbon(rd.line, st.w), st.fill, -1.1, 2);
     }
     for (const rl of ctx.rail ?? []) {
       const y = rl.bridge ? -0.35 : -1.05;
-      add(ribbon(rl.line, 5.5), flat("#8a8f96"), y, 3);
-      add(ribbon(rl.line, 1.4), flat("#c9ccd1"), y + 0.02, 4);
+      add(ribbon(rl.line, 5.5), "#8a8f96", y, 3);
+      add(ribbon(rl.line, 1.4), "#c9ccd1", y + 0.02, 4);
     }
     for (const rd of roads.filter((x) => x.bridge)) {
       const st = ROAD[rd.kind];
-      add(ribbon(rd.line, st.w + 2.4), flat("#7d6c52"), -0.3, 5);
-      add(ribbon(rd.line, st.w), flat("#f3e7cc"), -0.27, 6);
+      add(ribbon(rd.line, st.w + 2.4), "#7d6c52", -0.3, 5);
+      add(ribbon(rd.line, st.w), "#f3e7cc", -0.27, 6);
+    }
+
+    for (const b of batches.values()) {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.Float32BufferAttribute(b.pos, 3));
+      const m = new THREE.Mesh(g, flat(b.colour));
+      m.position.y = b.y;
+      m.renderOrder = b.order;
+      scene.add(m);
     }
 
     // Street names: one label per named main or pedestrian street, on its longest stretch.

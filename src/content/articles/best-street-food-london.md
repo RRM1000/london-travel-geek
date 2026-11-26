@@ -388,7 +388,7 @@ The rest, A to Z, with the days each one trades.
 | **Boxpark Wembley** | Wembley Park | Container | 22–24 | Greek, Korean, Brazilian BBQ | Plenty | Daily · **event days differ** |
 | **Brixton Village** | Brixton | Arcades | Not published | Caribbean, Colombian, Japanese | Plenty | **Closed many Mondays** |
 | **Broadway Market Tooting** | Tooting | Arcade | 28 | Ramen, Basque, Jamaican, Filipino | Plenty | **Many units closed Mon, evenings only midweek** |
-| **Camden Market** | Camden | Market | Not published | As broad as it gets | Some, canalside | Daily · **Thu night market to 9pm** |
+| **[Camden Market](/articles/camden-market-guide/)** | Camden | Market | Not published | As broad as it gets | Some, canalside | Daily · **Thu night market to 9pm** |
 | **Canteen** | North Greenwich | Food hall | 6 | Jamaican, ramen, Greek, congee | Plenty | Daily, **traders from 11.30am** |
 | **Corner Corner** | Canada Water | Food hall | 4–5 | Fried chicken, tacos, bao | Plenty, huge | Daily, kitchens from midday |
 | **Flat Iron Square** | Southwark | Yard | 5 | Greek, fried chicken, pizza | Plenty | Daily, more beer garden than market |
@@ -420,6 +420,7 @@ The rest, A to Z, with the days each one trades.
 - 🥥 **[The Best Sri Lankan Restaurants in London](/articles/best-sri-lankan-restaurants-london/)** — the market counters
 - 🇵🇭 **[The Best Filipino Restaurants in London](/articles/best-filipino-restaurants-london/)** — Bongbongs at Seven Dials and Spoon & Rice at both Boxparks
 - 🇵🇪 **[The Best Peruvian Restaurants in London](/articles/best-peruvian-restaurants-london/)** — the Rye Lane and Market Row stalls
+- 🧭 **[Camden Market Guide](/articles/camden-market-guide/)** — West Yard, the Stables and Hawley Wharf, stall by stall
 - 🛒 **[London's Best Markets](/articles/best-london-markets/)** — including the flower, antiques and shopping markets
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)** — places to eat well under £15
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — market and neighbourhood tastings with a guide

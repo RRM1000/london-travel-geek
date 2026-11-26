@@ -109,6 +109,8 @@ Camden has its own share of the commemorative plaques marking where notable peop
 
 *Camden Market's umbrella alley.*
 
+Our [Camden Market guide](/articles/camden-market-guide/) maps out the Lock, the Stables and Hawley Wharf, with the stalls to queue for and the shops worth finding.
+
 **Food is the main draw**: around a hundred street food counters across the lock and Hawley Wharf, from Cuban to Korean to Argentinian, most plates £8 to £12. **Hawley Wharf's food halls run 11.30am to 11pm**, later than the market's 7pm close.
 
 **The canal is the way out of the crowds.** The **London Waterbus** runs from beside the lock to **Little Venice in 45 minutes** — **£17 adult, £14 child, under-4s free** — through Regent's Park, the grounds of London Zoo and the 248-metre Maida Hill tunnel. Boarding closes five minutes before departure. Walking the towpath the same way is free and takes about an hour.
@@ -128,7 +130,7 @@ Camden has its own share of the commemorative plaques marking where notable peop
 ### Stables Market and Chalk Farm Road
 North past the railway bridge. The Stables are the Victorian horse hospital and tunnels, now railway arches full of dealers: vintage clothing, furniture, militaria, records. Expect **£15 to £60** for a decent vintage piece, more for branded denim or leather.
 
-**Go on a weekday to look at anything closely.** The arches are narrow and on a Saturday you shuffle.
+**Go on a weekday to look at anything closely.** The arches are narrow and on a Saturday you shuffle. The vintage, antiques and record shops worth finding are in our [Camden Market guide](/articles/camden-market-guide/#shops-worth-finding).
 
 Opposite stands the **Roundhouse**, built in 1847 as an engine shed and now a music venue; the cast-iron columns inside are the originals. Check what is on before you come. It is covered in full in our [live music guide](/articles/best-live-music-venues-london/).
 

@@ -221,7 +221,7 @@ A covered market hall of 1887 with market stalls and restaurants, and **a differ
 
 **The Stables**, built as a horse hospital and stables for the canal, holds the antiques and vintage; Camden Lock has the food; Hawley Wharf is the newest section.
 
-**32 Camden Lock Place, NW1 8AL**, five minutes from Camden Town station — which is **exit-only on Sunday afternoons**, so plan to leave from Chalk Farm instead.
+**32 Camden Lock Place, NW1 8AL**, five minutes from Camden Town station; Chalk Farm is closer to the Stables. Which part is which, the stalls to eat at and the hours are in our [Camden Market guide](/articles/camden-market-guide/).
 
 ### Greenwich Market, Greenwich
 
@@ -371,4 +371,5 @@ Check the difference before you plan a morning around one.
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🎪 **[Free Things to Do in London](/free/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
+- 🧭 **[Camden Market Guide](/articles/camden-market-guide/)** — the Lock, the Stables and Hawley Wharf, and the stalls to eat at
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)**
