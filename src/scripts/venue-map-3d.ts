@@ -5,9 +5,11 @@
 import * as THREE from "three";
 import { MapControls } from "three/examples/jsm/controls/MapControls.js";
 import { CSS2DRenderer, CSS2DObject } from "three/examples/jsm/renderers/CSS2DRenderer.js";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 
 type LonLat = [number, number];
-interface Level { id: string; name: string; order: number }
+/** `elevation`: the floor's real height in metres. When every level has one, the all-levels view stacks floors at true height. */
+interface Level { id: string; name: string; order: number; elevation?: number }
 interface Outline { level: string; kind: "building" | "mall" | "open" | "water"; polygon: LonLat[]; holes?: LonLat[][] }
 interface Unit {
   name: string; category: string; level: string; unit?: string;
@@ -19,10 +21,28 @@ interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
 interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water"; point: LonLat; dir?: "up" | "down" }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
-interface VenueContext { roads?: ContextRoad[]; rail?: { line: LonLat[]; bridge?: boolean }[]; labels?: ContextLabel[] }
+/** A point with a height in metres: [lon, lat, h]. */
+type LonLatH = [number, number, number];
+type Material3D = "slate" | "brick" | "glass";
+/** Buildings and structures drawn in the 3D view only. Heights are metres above the venue's main level. */
+interface ContextBuilding { name?: string; polygon: LonLat[]; height: number; base?: number }
+interface ContextSurface { kind: Material3D; strip: [LonLatH[], LonLatH[]] }
+interface ContextTri { kind: Material3D; pts: [LonLatH, LonLatH, LonLatH] }
+/** Vertical walls round a ring; a ring point's third value, when given, is the wall top there. */
+interface ContextWall { kind: Material3D; base: number; top?: number; ring: (LonLat | LonLatH)[] }
+interface Gasholder {
+  centre: LonLat; radius: number; height: number; columns: number; tiers: number; base?: number;
+  core?: { centre: LonLat; radius: number; height: number }; park?: boolean;
+}
+interface VenueContext {
+  roads?: ContextRoad[]; rail?: { line: LonLat[]; bridge?: boolean }[]; labels?: ContextLabel[];
+  buildings?: ContextBuilding[]; surfaces?: ContextSurface[]; tris?: ContextTri[]; walls?: ContextWall[]; gasholders?: Gasholder[];
+}
 interface VenueData {
   slug: string; name: string; levels: Level[]; outlines: Outline[];
   units: Unit[]; facilities?: Facility[]; context?: VenueContext;
+  /** Name of the all-levels view; with level elevations it is a true-height 3D view. */
+  allName?: string;
 }
 
 export const CATEGORY_COLOURS: Record<string, string> = {
@@ -332,6 +352,181 @@ export function mountVenueMap(root: HTMLElement) {
     }
   }
 
+  // ---- buildings: true-height massing in the 3D view, flat footprints on a single level ----
+  const realStack = levels.length > 0 && levels.every((l) => typeof l.elevation === "number");
+  const massGroup = new THREE.Group(), footGroup = new THREE.Group();
+  massGroup.visible = false;
+  scene.add(massGroup, footGroup);
+  if (ctx && (ctx.buildings?.length || ctx.surfaces?.length || ctx.walls?.length || ctx.gasholders?.length)) {
+    const MAT: Record<Material3D, THREE.Material> = {
+      slate: new THREE.MeshStandardMaterial({ color: "#6d737a", roughness: 0.62, metalness: 0.1, side: THREE.FrontSide }),
+      brick: new THREE.MeshStandardMaterial({ color: "#b47c5a", roughness: 0.95, side: THREE.DoubleSide }),
+      glass: new THREE.MeshStandardMaterial({ color: "#a8d2e4", roughness: 0.15, metalness: 0.2, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false }),
+    };
+    const v3 = (p: LonLatH | LonLat, h?: number) => { const q = proj([p[0], p[1]]); return new THREE.Vector3(q.x, h ?? (p as LonLatH)[2], q.y); };
+    const fromPos = (pos: number[]) => {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+      g.computeVertexNormals();
+      return g;
+    };
+    const quad = (pos: number[], a: THREE.Vector3, b: THREE.Vector3, c: THREE.Vector3, d: THREE.Vector3) => {
+      for (const p of [a, b, c, a, c, d]) pos.push(p.x, p.y, p.z);
+    };
+    const byKind = new Map<Material3D, number[]>();
+    const posFor = (k: Material3D) => { if (!byKind.has(k)) byKind.set(k, []); return byKind.get(k)!; };
+    // Roof strips face upwards whichever way they were drawn, so the underside can take its own colour.
+    const up = (a: THREE.Vector3, b: THREE.Vector3, c: THREE.Vector3) => new THREE.Vector3().subVectors(b, a).cross(new THREE.Vector3().subVectors(c, a)).y >= 0;
+    for (const s of ctx.surfaces ?? []) {
+      const [a, b] = s.strip, pos = posFor(s.kind);
+      for (let i = 0; i < Math.min(a.length, b.length) - 1; i++) {
+        const p = [v3(a[i]), v3(a[i + 1]), v3(b[i + 1]), v3(b[i])];
+        if (up(p[0], p[1], p[2])) quad(pos, p[0], p[1], p[2], p[3]); else quad(pos, p[0], p[3], p[2], p[1]);
+      }
+    }
+    for (const t of ctx.tris ?? []) for (const p of t.pts) { const q = v3(p); posFor(t.kind).push(q.x, q.y, q.z); }
+    // Brick walls carry an arcade: a tall arch at yard level and an arched window above, one per bay.
+    const arcadePos: number[] = [], arcadeUv: number[] = [];
+    const BAY = 6.5;
+    for (const w of ctx.walls ?? []) {
+      if (w.kind === "brick") {
+        let run = 0;
+        for (let i = 0; i < w.ring.length - 1; i++) {
+          const a = v3(w.ring[i], 0), b = v3(w.ring[i + 1], 0);
+          const seg = Math.hypot(b.x - a.x, b.z - a.z), top = w.top ?? w.base + 3;
+          const u0 = run / BAY, u1 = (run + seg) / BAY;
+          run += seg;
+          const P = (p: THREE.Vector3, y: number) => [p.x, y, p.z];
+          for (const [p, uv] of [[P(a, w.base), [u0, 0]], [P(b, w.base), [u1, 0]], [P(b, top), [u1, 1]], [P(a, w.base), [u0, 0]], [P(b, top), [u1, 1]], [P(a, top), [u0, 1]]] as [number[], number[]][]) {
+            arcadePos.push(...p); arcadeUv.push(...uv);
+          }
+        }
+        continue;
+      }
+      const pos = posFor(w.kind);
+      for (let i = 0; i < w.ring.length - 1; i++) {
+        const p = w.ring[i], q = w.ring[i + 1];
+        const tp = (p as LonLatH)[2] ?? w.top ?? w.base + 3, tq = (q as LonLatH)[2] ?? w.top ?? w.base + 3;
+        quad(pos, v3(p, w.base), v3(q, w.base), v3(q, tq), v3(p, tp));
+      }
+    }
+    if (arcadePos.length) {
+      const cv = document.createElement("canvas");
+      cv.width = 128; cv.height = 256;
+      const c2 = cv.getContext("2d")!;
+      c2.fillStyle = "#b47c5a"; c2.fillRect(0, 0, 128, 256);
+      const arch = (x: number, y: number, w: number, h: number) => { c2.beginPath(); c2.moveTo(x, y + h); c2.lineTo(x, y + w / 2); c2.arc(x + w / 2, y + w / 2, w / 2, Math.PI, 0); c2.lineTo(x + w, y + h); c2.closePath(); c2.fill(); };
+      c2.fillStyle = "#3d4650"; arch(14, 128, 100, 128); // yard-level arch, ground to about half height
+      c2.fillStyle = "#4a535c"; arch(38, 34, 52, 72); // upper-floor window
+      c2.fillStyle = "#9a6648"; c2.fillRect(0, 120, 128, 6); // string course between floors
+      const tex = new THREE.CanvasTexture(cv);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.colorSpace = THREE.SRGBColorSpace;
+      const g = new THREE.BufferGeometry();
+      g.setAttribute("position", new THREE.Float32BufferAttribute(arcadePos, 3));
+      g.setAttribute("uv", new THREE.Float32BufferAttribute(arcadeUv, 2));
+      g.computeVertexNormals();
+      const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex, roughness: 0.95, side: THREE.DoubleSide }));
+      m.castShadow = m.receiveShadow = true;
+      massGroup.add(m);
+    }
+    for (const [k, pos] of byKind) {
+      const g = fromPos(pos);
+      const m = new THREE.Mesh(g, MAT[k]);
+      m.castShadow = k !== "glass";
+      m.receiveShadow = true;
+      massGroup.add(m);
+      // Slate roofs show a warm soffit from below.
+      if (k === "slate") massGroup.add(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: "#8c6b53", roughness: 0.8, side: THREE.BackSide })));
+    }
+
+    // Other buildings: plain extruded blocks, merged into one mesh.
+    const blocks: THREE.BufferGeometry[] = [], feet: THREE.BufferGeometry[] = [];
+    for (const b of ctx.buildings ?? []) {
+      if (b.polygon.length < 4) continue;
+      const g = slab(b.polygon, b.height);
+      g.translate(0, b.base ?? 0, 0);
+      blocks.push(g.toNonIndexed());
+      const f = slab(b.polygon, 0.5);
+      f.translate(0, -0.9, 0);
+      feet.push(f.toNonIndexed());
+    }
+    const strip = (g: THREE.BufferGeometry) => { for (const k of Object.keys(g.attributes)) if (k !== "position") g.deleteAttribute(k); g.clearGroups(); return g; };
+    if (blocks.length) {
+      const g = mergeGeometries(blocks.map(strip));
+      g.computeVertexNormals();
+      const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: "#ebe6dc", roughness: 0.9 }));
+      m.castShadow = m.receiveShadow = true;
+      massGroup.add(m, new THREE.LineSegments(new THREE.EdgesGeometry(g, 30), new THREE.LineBasicMaterial({ color: "#c2b9a8", transparent: true, opacity: 0.8 })));
+      const fg = mergeGeometries(feet.map(strip));
+      fg.computeVertexNormals();
+      footGroup.add(new THREE.Mesh(fg, new THREE.MeshStandardMaterial({ color: "#e6e0d4", roughness: 0.95 })));
+    }
+
+    // Gasholders: cast-iron guide frames (columns, girder rings, cross-bracing), some with flats inside.
+    const iron: THREE.BufferGeometry[] = [], cores: THREE.BufferGeometry[] = [], brace: number[] = [];
+    for (const gh of ctx.gasholders ?? []) {
+      const c = proj(gh.centre), base = gh.base ?? 0, n = gh.columns;
+      const col = (i: number) => { const a = (i / n) * Math.PI * 2; return new THREE.Vector2(c.x + Math.cos(a) * gh.radius, c.y + Math.sin(a) * gh.radius); };
+      for (let i = 0; i < n; i++) {
+        const p = col(i);
+        const g = new THREE.CylinderGeometry(0.45, 0.55, gh.height, 8);
+        g.translate(p.x, base + gh.height / 2, p.y);
+        iron.push(g.toNonIndexed());
+      }
+      for (let k = 1; k <= gh.tiers; k++) {
+        const y = base + (gh.height * k) / gh.tiers;
+        const ring = new THREE.CylinderGeometry(gh.radius + 0.3, gh.radius + 0.3, k === gh.tiers ? 1.6 : 1.1, n * 2, 1, true);
+        ring.translate(c.x, y - 0.6, c.y);
+        iron.push(ring.toNonIndexed());
+        const y0 = base + (gh.height * (k - 1)) / gh.tiers;
+        for (let i = 0; i < n; i++) {
+          const a = col(i), b = col(i + 1);
+          brace.push(a.x, y0, a.y, b.x, y, b.y, b.x, y0, b.y, a.x, y, a.y);
+        }
+      }
+      if (gh.core) {
+        const k = proj(gh.core.centre);
+        const g = new THREE.CylinderGeometry(gh.core.radius, gh.core.radius, gh.core.height, 40);
+        g.translate(k.x, base + gh.core.height / 2, k.y);
+        cores.push(g.toNonIndexed());
+      }
+      if (gh.park) {
+        const lawn = new THREE.Mesh(new THREE.CircleGeometry(gh.radius - 0.8, 48), new THREE.MeshStandardMaterial({ color: "#9cc77c", roughness: 1 }));
+        lawn.rotation.x = -Math.PI / 2;
+        lawn.position.set(c.x, base + 0.08, c.y);
+        lawn.receiveShadow = true;
+        const canopy = new THREE.Mesh(new THREE.CylinderGeometry(gh.radius * 0.72, gh.radius * 0.72, 3, 48, 1, true), new THREE.MeshStandardMaterial({ color: "#d8dde1", roughness: 0.15, metalness: 0.7, side: THREE.DoubleSide }));
+        canopy.position.set(c.x, base + 1.5, c.y);
+        massGroup.add(lawn, canopy);
+      }
+      const ring = new THREE.RingGeometry(gh.radius - 0.6, gh.radius + 0.6, 48);
+      ring.rotateX(-Math.PI / 2);
+      ring.translate(c.x, -0.85, c.y);
+      footGroup.add(new THREE.Mesh(ring, new THREE.MeshBasicMaterial({ color: "#9aa3aa", side: THREE.DoubleSide })));
+      if (gh.core) {
+        const k = proj(gh.core.centre);
+        const disc = new THREE.CircleGeometry(gh.core.radius, 40);
+        disc.rotateX(-Math.PI / 2);
+        disc.translate(k.x, -0.88, k.y);
+        footGroup.add(new THREE.Mesh(disc, new THREE.MeshBasicMaterial({ color: "#e6e0d4" })));
+      }
+    }
+    if (iron.length) {
+      const m = new THREE.Mesh(mergeGeometries(iron.map(strip)), new THREE.MeshStandardMaterial({ color: "#8f9aa2", roughness: 0.55, metalness: 0.35, side: THREE.DoubleSide }));
+      m.geometry.computeVertexNormals();
+      m.castShadow = true;
+      massGroup.add(m);
+      massGroup.add(new THREE.LineSegments(fromPos(brace), new THREE.LineBasicMaterial({ color: "#7b858d" })));
+    }
+    if (cores.length) {
+      const m = new THREE.Mesh(mergeGeometries(cores.map(strip)), new THREE.MeshStandardMaterial({ color: "#c9cccd", roughness: 0.5, metalness: 0.3 }));
+      m.geometry.computeVertexNormals();
+      m.castShadow = m.receiveShadow = true;
+      massGroup.add(m);
+    }
+  }
+
   // ---- units ----
   interface UnitRec {
     unit: Unit; slug: string; mesh: THREE.Mesh; top: THREE.MeshStandardMaterial; side: THREE.MeshStandardMaterial;
@@ -397,6 +592,8 @@ export function mountVenueMap(root: HTMLElement) {
     unitRecs.push(rec);
     meshToRec.set(mesh, rec);
   }
+  // Dev only: lets the headless screenshot script place the camera.
+  if (import.meta.env.DEV) (root as any).__vm = { camera, controls, THREE, units: () => unitRecs.map((r) => ({ name: r.unit.name, level: r.unit.level, x: r.centre.x, z: r.centre.z })), stop: () => { anim = null; } };
   // Labels go to our picks first, then the biggest units.
   const byArea = [...unitRecs].sort((a, b) => Number(!!b.unit.pick) - Number(!!a.unit.pick) || b.area - a.area);
 
@@ -464,7 +661,7 @@ export function mountVenueMap(root: HTMLElement) {
     const fit = span / (2 * Math.tan((camera.fov * Math.PI) / 360)) / Math.min(camera.aspect, 1);
     return fit * (activeLevel === "all" ? 0.75 : 0.62) * (camera.aspect < 1 ? 1.3 : 1);
   };
-  const levelY = () => (activeLevel === "all" ? (stacked.length - 1) * LEVEL_GAP * 0.4 : 0);
+  const levelY = () => (activeLevel === "all" && !realStack ? (stacked.length - 1) * LEVEL_GAP * 0.4 : 0);
   const home = (dur?: number) => flyTo(centre0.clone().setY(levelY()), fitDistance(), 0, dur);
   controls.addEventListener("start", () => { anim = null; hideHint(); });
 
@@ -492,9 +689,9 @@ export function mountVenueMap(root: HTMLElement) {
     for (const l of levels) {
       const lg = levelGroups.get(l.id)!;
       lg.group.visible = levelShown(l.id);
-      lg.targetY = activeLevel === "all" ? (stackIndex.get(l.id) ?? 0) * LEVEL_GAP : 0;
+      lg.targetY = activeLevel !== "all" ? 0 : realStack ? l.elevation! : (stackIndex.get(l.id) ?? 0) * LEVEL_GAP;
       // In the stacked view the upper floors turn to glass so the ones below show through.
-      const glass = activeLevel === "all" && (stackIndex.get(l.id) ?? 0) > 0;
+      const glass = activeLevel === "all" && !realStack && (stackIndex.get(l.id) ?? 0) > 0;
       lg.floors.forEach((m) => { m.opacity = glass ? 0.55 : 1; m.depthWrite = !glass; });
     }
     for (const r of unitRecs) {
@@ -506,6 +703,8 @@ export function mountVenueMap(root: HTMLElement) {
       r.top.emissive.set(isSel ? r.base : "#000000");
       r.top.emissiveIntensity = isSel ? 0.25 : 0;
       r.edges.visible = on;
+      // The true-height view shows buildings from outside; a shop appears only when chosen.
+      r.mesh.visible = !(realStack && activeLevel === "all") || isSel;
       r.mesh.castShadow = on;
       r.mesh.scale.y = isSel ? 1.3 : 1;
       r.label.position.y = r.height * r.mesh.scale.y + 1.2;
@@ -518,7 +717,9 @@ export function mountVenueMap(root: HTMLElement) {
       fr.el.classList.toggle("is-selected", fr === selectedFac);
     }
     const lvl = levelById.get(activeLevel);
-    levelName.textContent = activeLevel === "all" ? "All levels" : lvl?.name ?? "";
+    levelName.textContent = activeLevel === "all" ? data.allName ?? "All levels" : lvl?.name ?? "";
+    massGroup.visible = activeLevel === "all";
+    footGroup.visible = activeLevel !== "all";
     levelBar.querySelectorAll<HTMLButtonElement>("[data-level]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.level === activeLevel)));
     if (!dir.hidden) renderDirectory();
     labelsDirty = true;
@@ -540,7 +741,8 @@ export function mountVenueMap(root: HTMLElement) {
       let show = false;
       if (r.mesh.parent!.visible && (forced || catMatch(r))) {
         r.label.getWorldPosition(tmp);
-        const near = activeLevel !== "all" || camera.position.distanceTo(tmp) < AUTO_LABEL_DIST;
+        // In the true-height view the shops are inside their buildings: only the chosen one is named.
+        const near = activeLevel !== "all" || (!realStack && camera.position.distanceTo(tmp) < AUTO_LABEL_DIST);
         if (forced || near) {
           tmp.project(camera);
           if (tmp.z < 1 && Math.abs(tmp.x) < 1.02 && Math.abs(tmp.y) < 1.02) {
@@ -605,7 +807,7 @@ export function mountVenueMap(root: HTMLElement) {
       applyState();
       return;
     }
-    if (!levelShown(r.unit.level) || fly) setLevel(r.unit.level, false);
+    if (!levelShown(r.unit.level) || fly || (realStack && activeLevel === "all")) setLevel(r.unit.level, false);
     const u = r.unit;
     const near = nearestToilets(r.centre, u.level);
     const host = u.url ? hostOf(u.url) : "";
@@ -685,7 +887,7 @@ export function mountVenueMap(root: HTMLElement) {
   };
   for (const l of [...stacked].reverse()) levelBar.append(mkLevelBtn(l.id, shortLevel(l), l.name));
   if (stacked.length > 1) {
-    const allBtn = mkLevelBtn("all", "", "All levels, stacked");
+    const allBtn = mkLevelBtn("all", "", data.allName ?? "All levels, stacked");
     allBtn.innerHTML = svg(`<path d="M12 3l9 4.5-9 4.5-9-4.5z" fill="currentColor"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>`);
     levelBar.prepend(allBtn);
   }
