@@ -2,6 +2,8 @@
 // and OpenStreetMap (osm.json).
 import fs from "node:fs";
 import pc from "polygon-clipping";
+// Spellings the estate map data gets wrong, set to the operator's own.
+const FIX_NAME = { Parrillian: "Parrillan" };
 const OUT = "C:/Users/rober/Projects/ltg-review/data/3d-maps/coal-drops-yard.json";
 const lm = JSON.parse(fs.readFileSync("z18.json", "utf8")).features;
 const osm = JSON.parse(fs.readFileSync("osm.json", "utf8")).elements;
@@ -50,7 +52,7 @@ for (const m of merged) {
     if (seen.has(key)) continue;
     seen.add(key);
     const category = CAT[p.type] ?? (p.class === "food_and_drink" ? "Food & Drink" : p.class === "retail" ? "Fashion" : "Services");
-    units.push({ name: p.name.trim(), category, level, polygon: m.ring, ...(p.url ? { url: p.url } : {}), ...(p.opening_times ? { hours: p.opening_times } : {}), lmType: p.type });
+    units.push({ name: FIX_NAME[p.name.trim()] ?? p.name.trim(), category, level, polygon: m.ring, ...(p.url ? { url: p.url } : {}), ...(p.opening_times ? { hours: p.opening_times } : {}), lmType: p.type });
     continue;
   }
   if (p._layer === "indoor" && (p.class === "restroom" || p.type === "lift" || /baby/i.test(p.name || ""))) {

@@ -1,0 +1,13 @@
+[
+  { "unit": "Dishoom", "anchor": "#dishoom", "kind": "food" },
+  { "unit": "Coal Office", "anchor": "#coal-office", "kind": "food" },
+  { "unit": "Barrafina", "anchor": "#barrafina", "kind": "food" },
+  { "unit": "Parrillan", "anchor": "#parrillan", "kind": "food" },
+  { "unit": "Morty & Bob's", "anchor": "#morty--bobs", "kind": "food" },
+  { "unit": "Redemption Roasters", "anchor": "#redemption-roasters", "kind": "food" },
+  { "unit": "Le Chocolat Alain Ducasse", "anchor": "#le-chocolat-alain-ducasse", "kind": "shop" },
+  { "unit": "Tom Dixon Shop", "anchor": "#tom-dixon", "kind": "shop" },
+  { "unit": "Honest Jon's", "anchor": "#honest-jons", "kind": "shop" },
+  { "unit": "Beyond Retro", "anchor": "#beyond-retro", "kind": "shop" },
+  { "unit": "Lightroom", "anchor": "#lightroom", "kind": "see" }
+]

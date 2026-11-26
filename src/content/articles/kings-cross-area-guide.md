@@ -3,8 +3,8 @@ title: "King's Cross Area Guide: Coal Drops Yard, the British Library and the Ca
 seoTitle: "King's Cross Guide: Coal Drops Yard, Platform 9¾, Canal"
 description: "Coal Drops Yard, Granary Square, the British Library's free Treasures Gallery, Platform 9¾ and the 30-minute canal walk to Camden, plus the two stations."
 publishedAt: 2026-08-16
-updatedAt: 2026-10-31
-reviewBy: 2027-01-26
+updatedAt: 2026-11-26
+reviewBy: 2027-01-04
 sites:
   - london
 canonicalSite: london
@@ -198,6 +198,80 @@ West of the stations, between Euston Road and Camden, a quiet residential pocket
 **The Francis Crick Institute** next door is a working research building, but its ground-floor exhibition space is free and open to the public.
 
 **The Library building is open** 9.30am to 8pm Monday to Thursday, 9.30am to 6pm Friday, 9.30am to 5pm Saturday and 11am to 5pm Sunday.
+
+## Coal Drops Yard highlights
+
+The map shows every shop and restaurant in Coal Drops Yard and round Granary Square, on all three levels; our picks below are marked on it. Shops open **11am to 7pm, and to 5pm on Sundays**, according to [the King's Cross estate](https://www.kingscross.co.uk/coal-drops-yard); the restaurants stay open later.
+
+{venue map coal-drops-yard}
+
+**Camden is a 25-minute walk west along the Regent's Canal towpath**, which starts below Granary Square and has no road crossings on the way. Our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/) takes it stop by stop, and the [Camden Market guide](/articles/camden-market-guide/) has the stalls worth finding at the other end.
+
+### Dishoom
+
+*5 Stable Street · breakfast to dinner · [book a table](https://www.dishoom.com/reservations/)*
+
+A Bombay-café restaurant over three floors of a Victorian goods shed, with a mezzanine above the open kitchen and a dim cocktail bar in the basement. At breakfast the order is the **bacon naan roll**. Later it's the **house black daal** and the **chicken ruby**. Diners queue for walk-in tables, so book.
+
+### Coal Office
+
+*2 Bagley Walk · [book a table](https://coaloffice.com/#restaurant/book)*
+
+Assaf Granit's Middle Eastern restaurant inside Tom Dixon's canalside building, designed by Dixon in steel, marble and pale tile. Share the butter-drenched **kabbalah bread** and the **Shikshukit 3.0**, a plate of beef, lamb, tahini, chickpeas and aubergine. The rooftop terrace looks over the canal and the yard.
+
+### Barrafina
+
+*Upper level, Coal Drops Yard · [book a table](https://www.barrafina.co.uk/restaurants/coal-drops-yard)*
+
+The largest of the Hart brothers' Barrafina tapas bars, up a flight of stairs under tall windows and exposed brick. Order the **tortilla**, the **arroz negro**, the **patatas bravísimas** and the ham croquetas. The bar stools facing the chefs are the seats to ask for.
+
+### Parrillan
+
+*Upper level, Coal Drops Yard, over the canal · **closed for winter, reopens in March** · [Parrillan](https://www.parrillan.co.uk/)*
+
+Barrafina's terrace grill, under a wooden pergola with a glass roof. Every table has its own small charcoal grill, and you cook the prawns, aged steak and vegetables yourself. The winter closure is the thing to check before you plan a visit around it.
+
+### Morty & Bob's
+
+*49 Coal Drops Yard, under the arches · breakfast to dinner · [Morty & Bob's](https://www.mortyandbobs.com/kingscrossn1c)*
+
+A low-lit café-bar built around the **grilled cheese**, on sourdough with a house cheese sauce, plain or with chorizo, truffle or honey. It serves the same sandwich at breakfast, lunch and dinner, with armchairs inside and tables on Lower Stable Street.
+
+### Redemption Roasters
+
+*Lower Stable Street, down the steps from Stable Street · [Redemption Roasters](https://redemptionroasters.com/pages/locations_sub_page/kings-cross)*
+
+A speciality coffee bar under a brick arch. Since 2016 the company has trained people in prison to roast coffee and work as baristas, and helped them into coffee jobs after release. It serves espresso coffees and batch filter, with sourdough toast and eggs on a short brunch menu. When it's full, there are communal tables outside.
+
+### Le Chocolat Alain Ducasse
+
+*Bagley Walk · [Le Chocolat Alain Ducasse](https://www.lechocolat-alainducasse.com/uk/)*
+
+The chef's chocolate shop, with bars and slabs under glass domes. Everything is made from the bean in his Paris workshop on vintage machines.
+
+### Tom Dixon
+
+*4–10 Bagley Walk · [Tom Dixon](https://www.tomdixon.net/)*
+
+The designer's flagship shop and studio, in the canalside arches below Coal Office. It's worth a look even if you aren't buying: the S Chair and the Melt pendant are both on show, and Melt lights the restaurant upstairs.
+
+### Honest Jon's
+
+*Coal Drops Yard · [Honest Jon's](https://honestjons.com/)*
+
+The record shop that opened on Portobello Road in 1974, also a label co-run with Damon Albarn. Its Coal Drops Yard branch stocks vinyl, CDs and books, heavy on jazz, reggae and soul, and holds DJ nights and live sets.
+
+### Beyond Retro
+
+*Units 52–54, Coal Drops Yard · [Beyond Retro](https://www.beyondretro.com/)*
+
+Rack after rack of hand-picked vintage clothing from around the world. Bring your own unwanted clothes: the shop takes vintage and high-street pieces in exchange for store credit.
+
+### Lightroom
+
+*Lewis Cubitt Square, a short walk north · [Lightroom](https://lightroom.uk/)*
+
+A four-storey room of floor-to-ceiling projection and sound, designed by Haworth Tompkins as a sister venue to the Bridge Theatre. **David Bowie: You're Not Alone** runs until 10 January 2027. The venue closes from 11 to 25 January, and a Henri Matisse show opens on 27 January. The foyer café-bar is run with St. John. Our [immersive experiences guide](/articles/immersive-experiences-london/) has the ticket prices.
 
 ## Where to eat and drink
 

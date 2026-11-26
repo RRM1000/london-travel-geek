@@ -103,6 +103,8 @@ The counters that line the lock basin are West Yard, part of Camden Lock. Food i
 
 {camden map}
 
+**King's Cross is a 25-minute walk east along the Regent's Canal towpath** from Camden Lock, with no road crossings. Our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/) covers it stop by stop. At the far end, the [King's Cross guide](/articles/kings-cross-area-guide/#coal-drops-yard-highlights) maps Coal Drops Yard the same way, with our picks.
+
 ## Where to eat
 
 These are the stalls that independent reviewers and food channels keep naming: The Infatuation, Secret London and YouTube's Only Scrans, FoodyFella, Nicole Danner, Randomly Food, An and Freddie and others. Most sit in **West Yard** or the **Stables**, a five-minute walk apart, so a crawl of three or four is easy. None takes bookings.

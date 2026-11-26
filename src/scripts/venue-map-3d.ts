@@ -23,7 +23,7 @@ interface Unit {
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
-interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park"; point: LonLat; dir?: "up" | "down" }
+interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
 /** A point with a height in metres: [lon, lat, h]. */
 type LonLatH = [number, number, number];
@@ -356,10 +356,11 @@ export function mountVenueMap(root: HTMLElement) {
       const cur = longest.get(rd.name);
       if (!cur || len(rd.line) > len(cur.line)) longest.set(rd.name, rd);
     }
-    const ctxLabel = (text: string, cls: string, at: LonLat, y: number) => {
-      const el = document.createElement("span");
-      el.className = `vm-ctx ${cls}`;
+    const ctxLabel = (text: string, cls: string, at: LonLat, y: number, href?: string) => {
+      const el = document.createElement(href ? "a" : "span");
+      el.className = `vm-ctx ${cls}${href ? " vm-ctx--link" : ""}`;
       el.textContent = text;
+      if (href) (el as HTMLAnchorElement).href = href;
       const o = new CSS2DObject(el);
       const p = proj(at);
       o.position.set(p.x, y, p.y);
@@ -371,8 +372,9 @@ export function mountVenueMap(root: HTMLElement) {
       ctxLabel(name, "vm-ctx--street", rd.line[Math.floor(rd.line.length / 2)], 0.5);
     }
     for (const l of ctx.labels ?? []) {
-      const text = l.kind === "pointer" ? (l.dir === "down" ? `\u2193 ${l.text}` : `\u2191 ${l.text}`) : l.text;
-      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.kind === "area" ? 9 : l.kind === "park" ? 3 : 1);
+      const ARROWS: Record<string, string> = { up: "\u2191", down: "\u2193", left: "\u2190", right: "\u2192", "up-left": "\u2196", "up-right": "\u2197", "down-left": "\u2199", "down-right": "\u2198" };
+      const text = l.kind === "pointer" ? `${ARROWS[l.dir ?? "up"]} ${l.text}` : l.text;
+      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.kind === "area" ? 9 : l.kind === "park" ? 3 : 1, l.href);
       ctxReserved.push({ o, half: text.length * (l.kind === "area" ? 4.6 : 3.4) + 12 });
     }
   }

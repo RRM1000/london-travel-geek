@@ -188,6 +188,7 @@ const parkLabels = [
   { text: "Wharf Road Gardens", kind: "park", point: wayCentre(581001320) },
   { text: "Somers Town Bridge", kind: "bridge", point: wayCentre(507018236) },
   { text: "King's Cross and St Pancras stations", kind: "pointer", dir: "down", point: [-0.12462, 51.53425] },
+  { text: "Camden Market: 25 min along the canal", kind: "pointer", dir: "up-left", point: [-0.1278, 51.5365], href: "/articles/camden-market-guide/" },
 ];
 
 data.context.surfaces = surfaces;
