@@ -2,6 +2,7 @@
 // towers with their real heights, the docks, streets and parks, the underground malls by level,
 // and every named shop, restaurant and bar with its OSM level. Run from this folder.
 import fs from "node:fs";
+import { loadLivingMap, inRing } from "./lm-cw.mjs";
 const OUT = process.argv[2] || "C:/Users/rober/Projects/ltg-review/data/3d-maps/canary-wharf.json";
 const osm = JSON.parse(fs.readFileSync("osm-cw.json", "utf8")).elements;
 const T = (e) => e.tags || {};
@@ -18,7 +19,7 @@ const ptOf = (e) => (e.type === "node" ? [r7(e.lon), r7(e.lat)] : e.geometry ? c
 // OSM levels: "0;1", "-2,-1,0", "0-1" all take their first value. No level means street level.
 const lvlOf = (t) => { const v = String(t.level ?? "0").split(/[;,]/)[0].trim(); const m = v.match(/^-?\d+/); return m ? parseInt(m[0], 10) : 0; };
 const lvlsOf = (t) => [...new Set(String(t.level ?? "0").split(/[;,]/).map((v) => parseInt(v, 10)).filter((n) => !Number.isNaN(n)))];
-const LID = (n) => (n < 0 ? `B${-n}` : `L${n}`);
+const LID = (n) => (n === -0.5 ? "B1M" : n === 0.5 ? "LM" : n < 0 ? `B${-n}` : `L${n}`);
 
 const CAT = (t) => {
   const a = t.amenity, s = t.shop, l = t.leisure;
@@ -78,8 +79,28 @@ for (const e of osm) {
   if (!closed(r) || !inBox(cen(r))) continue;
   for (const lv of lvlsOf(t)) { used.add(lv); outlines.push({ level: LID(lv), kind: "mall", polygon: r }); }
 }
+// ---- the estate's own map replaces OSM inside the estate ----
+// Inside the estate's regions, shops, concourses, toilets and lifts come from the estate map, with
+// their real outlines and levels. OSM keeps what lies outside them, such as West India Quay.
+const lm = loadLivingMap("lm-cw.json", inBox);
+const insideEstate = (p) => lm.regions.some((r) => inRing(p, r));
+const norm = (s) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+const lmNames = new Set(lm.units.map((u) => norm(u.name)));
+const osmKept = units.filter((u) => !insideEstate(u.point) && !lmNames.has(norm(u.name)));
+const osmDropped = units.length - osmKept.length;
+units.length = 0;
+units.push(...lm.units, ...osmKept);
+const osmMalls = outlines.filter((o) => o.kind === "mall" && !insideEstate(cen(o.polygon)));
+outlines.length = 0;
+outlines.push(...lm.outlines, ...osmMalls);
+used.clear(); used.add(0);
+for (const n of lm.used) used.add(n);
+const idToN = (id) => (id === "B1M" ? -0.5 : id === "LM" ? 0.5 : id[0] === "B" ? -Number(id.slice(1)) : Number(id.slice(1)));
+for (const u of osmKept) used.add(idToN(u.level));
+console.log({ estateUnits: lm.units.length, withOutline: lm.units.filter((u) => u.polygon).length, osmKept: osmKept.length, osmDropped });
+
 const levelNums = [...used].sort((a, b) => a - b);
-const LEVEL_NAME = (n) => (n === 0 ? "Street and plaza level" : n < 0 ? `Mall level ${n}` : `Level ${n}`);
+const LEVEL_NAME = (n) => (n === 0 ? "Street and plaza level" : n === -0.5 ? "Mall level -1M" : n === 0.5 ? "Mezzanine" : n < 0 ? `Mall level ${n}` : `Level ${n}`);
 const levels = levelNums.map((n) => ({ id: LID(n), name: LEVEL_NAME(n), order: n, elevation: n * 5, ...(n < 0 ? { underground: true } : {}) }));
 
 // Docks on every level, so the water reads whichever floor you are on.
@@ -102,6 +123,9 @@ for (const e of osm) {
   else if (t.highway === "elevator") facilities.push({ type: "lift", name: "Lift", level: lv, point: p });
   else if (t.railway === "subway_entrance" || (t.railway === "train_station_entrance")) facilities.push({ type: "entrance", name: t.name || "Station entrance", level: lv, point: p });
 }
+// Inside the estate, toilets, lifts and cash machines come from the estate map.
+for (let i = facilities.length - 1; i >= 0; i--) if (insideEstate(facilities[i].point) && ["toilets", "lift", "atm"].includes(facilities[i].type)) facilities.splice(i, 1);
+facilities.push(...lm.facilities.filter((f) => levelNums.includes(idToN(f.level))));
 // One marker per station, on every level.
 const stations = new Map();
 for (const e of osm) {
@@ -170,7 +194,10 @@ const data = {
   slug: "canary-wharf",
   name: "Canary Wharf",
   checkedAt: new Date().toISOString().slice(0, 10),
-  sources: [{ label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }],
+  sources: [
+    { label: "Canary Wharf estate map (Living Map)", url: "https://map.canarywharf.com/" },
+    { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" },
+  ],
   allName: "3D view",
   streetLevel: "L0",
   facades: true,

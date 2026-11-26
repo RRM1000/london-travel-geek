@@ -118,7 +118,7 @@ Canary Wharf has its own share of the commemorative plaques marking where notabl
 
 ## Key streets and micro-districts
 
-The map shows the towers at their real heights, the docks, and the shops, restaurants and bars, both at street level and in the malls below it. Pick a level to see its shops. The waterside restaurants at West India Quay, including the Ledger Building, are along the top edge, over the footbridge from Cabot Place.
+The map shows the towers at their real heights, the docks, and the shops, restaurants and bars, both at street level and in the malls below it. Pick a level to see its shops. The waterside restaurants at West India Quay, including the Ledger Building, are along the top edge, over the footbridge from Cabot Place. On a phone, the target button puts a blue dot where you are standing, at street level.
 
 {venue map canary-wharf}
 
