@@ -23,7 +23,7 @@ interface Unit {
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
-interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string }
+interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park" | "station"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
 /** A point with a height in metres: [lon, lat, h]. */
 type LonLatH = [number, number, number];

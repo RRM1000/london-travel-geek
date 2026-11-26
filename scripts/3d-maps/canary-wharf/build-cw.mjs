@@ -108,11 +108,17 @@ for (const e of osm) {
   const t = T(e);
   if (e.type !== "node" || !(t.railway === "station" || (t.public_transport === "station" && t.railway))) continue;
   const p = ptOf(e); if (!inBox(p)) continue;
-  const net = t.network || t.line || "";
-  const name = `${t.name}${/Elizabeth/i.test(net + (t["railway:ref"] || "")) || t.name === "Canary Wharf" && /Elizabeth/.test(JSON.stringify(t)) ? "" : ""}`;
+  // Three stations share the name Canary Wharf, so every station carries its line.
+  const line = t.network === "Elizabeth line" ? "Elizabeth line" : t.network === "London Underground" ? `${t.line || "Underground"} line` : /Docklands/.test(t.network || "") ? "DLR" : "";
+  const name = line ? `${t.name} (${line})` : t.name;
   if (!stations.has(name)) stations.set(name, p);
 }
-for (const [name, p] of stations) for (const n of levelNums) facilities.push({ type: "station", name, level: LID(n), point: p });
+// Stations sit on the street level only, so search lists each one once, with its line beside the marker.
+const stationLabels = [];
+for (const [name, p] of stations) {
+  facilities.push({ type: "station", name, level: "L0", point: p });
+  stationLabels.push({ text: name, kind: "station", point: [p[0], r7(p[1] - 0.00012)] });
+}
 
 // ---- context: streets, towers, parks, labels ----
 const KIND = { primary: "main", secondary: "main", tertiary: "main", unclassified: "street", residential: "street", service: "lane", pedestrian: "pedestrian", footway: "path", path: "path", steps: "path", cycleway: "path" };
@@ -148,7 +154,7 @@ for (const e of osm) {
 }
 const named = (n) => osm.find((e) => T(e).name === n && (e.geometry || e.type === "node"));
 const at = (n) => { const e = named(n); return e ? ptOf(e) : null; };
-const labels = [];
+const labels = [...stationLabels];
 const L = (text, kind, name, extra = {}) => { const p = Array.isArray(name) ? name : at(name); if (p) labels.push({ text, kind, point: p, ...extra }); else console.log("no label point:", name); };
 L("Canada Place", "area", "Canada Place");
 L("Cabot Place", "area", "Cabot Place Mall");
