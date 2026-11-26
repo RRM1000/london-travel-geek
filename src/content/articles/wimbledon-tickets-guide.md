@@ -584,6 +584,14 @@ Indicative 2027 Centre Court prices from an established broker, **sold as pairs*
 | Sat 10 July | **Ladies' Final** | £6,880 |
 | Sun 11 July | **Men's Final** | **£23,350** |
 
+Those prices match the wider market. Green & Purple's [debenture ticket market tracker](https://www.greenandpurple.com/wimbledon-debenture-ticket-market-tracker) combines weekly asking prices from more than ten sellers and marketplaces with its own completed sales. In November 2026 it put the median Centre Court ticket at:
+
+- **£3,595** for most days;
+- **£8,950** for the men's semi-finals;
+- **£11,675** for the men's final.
+
+All three are per ticket. The median No.1 Court ticket was **£2,345**. Its figures show prices peaking in the spring before The Championships and easing in June and July, so buying late was not more expensive in 2026.
+
 > 💡 **Hold those numbers against the ballot.** The cheapest Centre Court debenture pair on that list works out at about **£2,955 a head** for a second-round day. The 2027 ballot price for the best Centre Court seats on that same day is **£155**. The debenture market is roughly **nineteen times face value**.
 
 Because debenture tickets carry the word "debenture" printed where the price would normally be, they are the one thing on the resale market that is transferable. Check the ticket, not the seller's claim.
