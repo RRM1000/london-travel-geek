@@ -128,6 +128,7 @@ ${picker}
 <div class="mmap__buttons">
 <button type="button" class="mmap__btn" data-mmap-tilt aria-pressed="false">Flat plan</button>
 <button type="button" class="mmap__btn" data-mmap-reset>Reset</button>
+<button type="button" class="mmap__btn mmap__btn--full" data-mmap-full aria-pressed="false" aria-label="Full screen">Full screen</button>
 </div>
 <div class="mmap__floors" role="group" aria-label="Floor">${floorBtns.map((b) => `<button type="button" class="mmap__floor" data-mmap-floor="${b.key}" aria-pressed="${b.key === "0"}"${b.title ? ` title="${esc(b.title)}" aria-label="${esc(b.title)}"` : ' aria-label="All floors, stacked"'}>${esc(b.label)}</button>`).join("")}</div>
 <p class="mmap__floorname" data-mmap-floorname aria-live="polite"></p>

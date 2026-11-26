@@ -1297,6 +1297,20 @@ function make3D(data, router) {
       ? { target: anchorOf(selectedId), polar: tilted ? TILT : TOP, azimuth: tilted ? AZ : 0, distance: fitDistance() * 0.5 }
       : overview());
   });
+  // Full screen: the real Fullscreen API where the browser has it, otherwise (iPhone Safari)
+  // the stage is pinned over the page with CSS. The ResizeObserver redraws at the new size.
+  const fullBtn = root.querySelector("[data-mmap-full]");
+  const isFull = () => document.fullscreenElement === stage || stage.classList.contains("is-full");
+  const syncFull = () => { const on = isFull(); fullBtn.setAttribute("aria-pressed", String(on)); fullBtn.textContent = on ? "Exit full screen" : "Full screen"; document.documentElement.classList.toggle("mmap-locked", stage.classList.contains("is-full")); };
+  fullBtn?.addEventListener("click", () => {
+    if (document.fullscreenElement === stage) document.exitFullscreen();
+    else if (stage.classList.contains("is-full")) stage.classList.remove("is-full");
+    else if (stage.requestFullscreen) stage.requestFullscreen().catch(() => stage.classList.add("is-full")).then(syncFull);
+    else stage.classList.add("is-full");
+    syncFull();
+  });
+  document.addEventListener("fullscreenchange", syncFull);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && stage.classList.contains("is-full")) { stage.classList.remove("is-full"); syncFull(); } });
   resetBtn.addEventListener("click", () => { select(null); tilted = true; if (viewLevel !== (routeRes ? viewLevel : 0)) { viewLevel = 0; layout(); } moveTo(routeRes ? routeView() : overview()); });
   requestRender();
   return { showRoute, select, setFloor };
