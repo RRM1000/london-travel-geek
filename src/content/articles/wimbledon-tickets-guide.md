@@ -47,7 +47,7 @@ heroImage: "../../assets/articles/wimbledon-tickets-guide/wimbledon-outside-cour
 heroImageAlt: "A ladies' doubles match on an outside court at Wimbledon, with the ivy-clad Centre Court building behind"
 ---
 
-There are a small number of legitimate ways in, and the All England Club controls every one of them. Resale sites, "guaranteed Wimbledon tickets" ads and touts outside Southfields station sell tickets that are void on arrival.
+There are a small number of legitimate ways in. The All England Club sells or licenses every one of them except debenture tickets, the only Wimbledon tickets that can legally be sold on the open market. Every other ticket on a resale site is void, and so is anything sold by "guaranteed Wimbledon tickets" ads or touts outside Southfields station.
 
 **The Championships 2027 run from Monday 28 June to Sunday 11 July 2027.** The first Championships were played in 1877, so 2027 is the tournament's 150th year.
 
@@ -526,7 +526,7 @@ Two things before you count on it: resale tickets are **not eligible for a refun
 
 ## Route 5: Hospitality, debentures and official packages
 
-These are the official channels for a guaranteed ticket on a chosen day.
+These are the routes to a guaranteed ticket on a chosen day: the AELTC's official packages, and debenture tickets on the open market.
 
 ### Newmarket Holidays: a reserved No.1 Court seat with a hotel
 
@@ -542,7 +542,7 @@ These are the official channels for a guaranteed ticket on a chosen day.
 
 ### Keith Prowse — official hospitality
 
-**Keith Prowse** is the **exclusive Official Hospitality Partner**. The AELTC states that it has no affiliation with any other hospitality merchant and cannot authenticate tickets bought elsewhere. This is the only route that guarantees a ticket on a court and date of your choosing.
+**Keith Prowse** is the **exclusive Official Hospitality Partner**. The AELTC states that it has no affiliation with any other hospitality merchant and cannot authenticate tickets bought elsewhere. Of the AELTC's own channels, it is the only one that lets you pick both the court and the date. The other way to do that is a [debenture ticket](#buying-a-debenture-ticket-for-a-single-day) bought on the resale market.
 
 2027 packages are on general sale, and in October 2026 Keith Prowse said they were **over 75% sold out**. Prices are **per person and exclude VAT** — add 20% for the real number.
 
@@ -571,7 +571,7 @@ Centre Court debentures trade at roughly **2.4 times** their issue price; No.1 C
 
 ### Buying a debenture ticket for a single day
 
-You do not need to own a debenture to sit in one of its seats. Debenture holders sell individual day tickets through specialist brokers, and this is legal. It is also expensive.
+You do not need to own a debenture to sit in one of its seats. Debenture holders sell individual day tickets for a named court and date, privately, through specialist brokers or on independent ticket marketplaces. The AELTC's [debentures page](https://www.wimbledon.com/en_GB/tickets/debentures) says they are "the only Championships tickets that can be legally transferred on or sold on the open market". They are also expensive.
 
 Indicative 2027 Centre Court prices from an established broker, **sold as pairs**:
 
