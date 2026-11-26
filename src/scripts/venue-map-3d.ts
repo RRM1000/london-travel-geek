@@ -9,7 +9,7 @@ import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js
 
 type LonLat = [number, number];
 /** `elevation`: the floor's real height in metres. When every level has one, the all-levels view stacks floors at true height. */
-interface Level { id: string; name: string; order: number; elevation?: number }
+interface Level { id: string; name: string; order: number; elevation?: number; /** Hidden in the true-height view (malls below the street). */ underground?: boolean }
 interface Outline { level: string; kind: "building" | "mall" | "open" | "water"; polygon: LonLat[]; holes?: LonLat[][] }
 interface Unit {
   name: string; category: string; level: string; unit?: string;
@@ -47,6 +47,8 @@ interface VenueContext {
 interface VenueData {
   slug: string; name: string; levels: Level[]; outlines: Outline[];
   units: Unit[]; facilities?: Facility[]; context?: VenueContext;
+  /** The level at street height; see streetLevel in SCHEMA.md. */
+  streetLevel?: string;
   /** Name of the all-levels view; with level elevations it is a true-height 3D view. */
   allName?: string;
 }
@@ -224,12 +226,14 @@ export function mountVenueMap(root: HTMLElement) {
     water: { colour: "#8ec5e6", depth: 0.2, y: -0.8 },
   };
 
-  interface LevelGroup { group: THREE.Group; floors: THREE.MeshStandardMaterial[]; targetY: number }
+  interface LevelGroup { group: THREE.Group; floors: THREE.MeshStandardMaterial[]; targetY: number; water: THREE.Mesh[] }
+  // The level at street height, when the map names one: water and station markers draw there only in the true-height view.
+  const streetLevel = data.streetLevel;
   const levelGroups = new Map<string, LevelGroup>();
   for (const l of levels) {
     const group = new THREE.Group();
     scene.add(group);
-    levelGroups.set(l.id, { group, floors: [], targetY: 0 });
+    levelGroups.set(l.id, { group, floors: [], targetY: 0, water: [] });
   }
 
   for (const o of data.outlines) {
@@ -244,6 +248,7 @@ export function mountVenueMap(root: HTMLElement) {
     mesh.receiveShadow = true;
     lg.group.add(mesh);
     lg.floors.push(mat);
+    if (o.kind === "water") lg.water.push(mesh);
     if (o.kind === "building") {
       const edge = new THREE.LineSegments(
         new THREE.EdgesGeometry(slab(o.polygon, 0.5), 20),
@@ -715,7 +720,11 @@ export function mountVenueMap(root: HTMLElement) {
   function applyState() {
     for (const l of levels) {
       const lg = levelGroups.get(l.id)!;
-      lg.group.visible = levelShown(l.id);
+      // In the true-height view, malls below the street hide, and water draws on the street level only,
+      // so docks on many levels do not stack into terraces.
+      const trueAll = realStack && activeLevel === "all";
+      lg.group.visible = levelShown(l.id) && !(trueAll && l.underground);
+      lg.water.forEach((w) => (w.visible = !(trueAll && streetLevel && l.id !== streetLevel)));
       lg.targetY = activeLevel !== "all" ? 0 : realStack ? l.elevation! : (stackIndex.get(l.id) ?? 0) * LEVEL_GAP;
       // In the stacked view the upper floors turn to glass so the ones below show through.
       const glass = activeLevel === "all" && !realStack && (stackIndex.get(l.id) ?? 0) > 0;
@@ -740,7 +749,8 @@ export function mountVenueMap(root: HTMLElement) {
     for (const fr of facRecs) {
       const always = !AMENITIES.some((a) => a.types.includes(fr.f.type));
       fr.obj.visible = levelShown(fr.f.level) && (always || amenitiesOn.has(fr.f.type) || fr === selectedFac)
-        && (activeLevel !== "all" || ["entrance", "station", "toilets"].includes(fr.f.type));
+        && (activeLevel !== "all" || ["entrance", "station", "toilets"].includes(fr.f.type))
+        && !(realStack && activeLevel === "all" && streetLevel && fr.f.type === "station" && fr.f.level !== streetLevel);
       fr.el.classList.toggle("is-selected", fr === selectedFac);
     }
     const lvl = levelById.get(activeLevel);

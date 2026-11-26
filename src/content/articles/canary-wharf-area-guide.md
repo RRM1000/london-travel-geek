@@ -118,6 +118,10 @@ Canary Wharf has its own share of the commemorative plaques marking where notabl
 
 ## Key streets and micro-districts
 
+The map shows the towers at their real heights, the docks, and the shops, restaurants and bars, both at street level and in the malls below it. Pick a level to see its shops. The waterside restaurants at West India Quay, including the Ledger Building, are along the top edge, over the footbridge from Cabot Place.
+
+{venue map canary-wharf}
+
 ### Canada Square and the malls
 The centre of the estate. **One Canada Square** is the pyramid-topped tower, Britain's tallest building from 1991 to 2012, with no public viewing floor.
 
