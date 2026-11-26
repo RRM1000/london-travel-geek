@@ -16,6 +16,10 @@ interface Unit {
   polygon?: LonLat[]; point?: LonLat; url?: string;
   /** Anchor of this unit's entry in the article the map sits in: it is one of our picks. */
   pick?: string;
+  /** One line for the card: dates, days or how to use the place. */
+  note?: string;
+  /** Last day (YYYY-MM-DD) of a temporary market or event; it drops off the map after that. */
+  until?: string;
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
@@ -111,6 +115,8 @@ const hostOf = (url: string) => { try { return new URL(url).hostname.replace(/^w
 
 export function mountVenueMap(root: HTMLElement) {
   const data: VenueData = JSON.parse(root.querySelector("script[type='application/json']")!.textContent!);
+  const today = new Date().toISOString().slice(0, 10);
+  data.units = data.units.filter((u) => !u.until || u.until >= today);
   const $ = <T extends HTMLElement = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
   const stage = $("[data-vm-stage]");
   const search = $<HTMLInputElement>("[data-vm-search]");
@@ -836,6 +842,7 @@ export function mountVenueMap(root: HTMLElement) {
         <div class="vm-card__title"><strong>${esc(u.name)}</strong><span>${esc(u.category)} · ${esc(levelLabel(u.level))}${u.unit ? ` · Unit ${esc(u.unit)}` : ""}</span></div>
         ${closeBtn}
       </div>
+      ${u.note ? `<p class="vm-card__note">${esc(u.note)}</p>` : ""}
       ${near ? `<button type="button" class="vm-card__row" data-toilets><span class="vm-fac vm-fac--toilets vm-fac--inline">${ICONS.toilets}</span><span>Nearest toilets: ${near.same ? `about ${near.metres} m, same level` : esc(levelLabel(near.rec.f.level))}</span><span class="vm-card__go">Show</span></button>` : ""}
       <div class="vm-card__actions">
         ${u.pick ? `<a class="vm-btn vm-btn--primary" href="${esc(u.pick)}" data-pick>Why we picked it</a>` : ""}

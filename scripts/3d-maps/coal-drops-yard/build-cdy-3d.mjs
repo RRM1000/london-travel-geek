@@ -200,12 +200,32 @@ const lm = data.outlines.filter((o) => o.kind === "water" && o.level === "L2" &&
 const fw = lm.slice(0, 4).flatMap((o) => o.polygon);
 const fountains = toLL(mul(fw.map(toM).reduce((a, p) => add(a, p), [0, 0]), 1 / fw.length));
 console.log("fountain pts", fw.length);
+// ---- markets, the outdoor screen and the canal steps ----
+// Points from the King's Cross estate map; the canopy outline from OSM; dates from kingscross.co.uk.
+const lmPoint = (name, floor) => {
+  const f = JSON.parse(fs.readFileSync("z18.json", "utf8")).features.find((x) => x.properties.name === name && x.geometry.type === "Point" && (!floor || x.properties.floor_name === floor));
+  return f ? f.geometry.coordinates.map((v) => Math.round(v * 1e7) / 1e7) : null;
+};
+const canopy = rel.find((e) => e.id === 132741984);
+const extras = [
+  { name: "Canopy Market", category: "Market Stall", level: "L2", polygon: ll7(canopy.geometry), point: lmPoint("Canopy Market"),
+    url: "https://www.kingscross.co.uk/event/canopy-market", note: "Covered market under the Victorian canopy: street food Wednesday to Sunday, makers' stalls Friday to Sunday." },
+  { name: "Lower Stable Street Market", category: "Market Stall", level: "L1", point: lmPoint("Lower Stable Street Market"),
+    note: "Stalls along the cobbled lane under the arches, at yard level." },
+  { name: "King's Cross Winter Market", category: "Market Stall", level: "L2", point: fountains, until: "2027-01-03",
+    note: "Festive market in Granary Square, 26 November 2026 to 3 January 2027: food and drink, makers and live music. Free." },
+  { name: "Everyman Screen on the Canal", category: "Entertainment", level: "L2", point: lmPoint("Everyman Screen on the Canal"),
+    note: "Free outdoor films from late June to mid-August, watched from the Granary Square steps." },
+];
+for (const x of extras) if (x.point || x.polygon) data.units.push(x);
+const stepsPt = lmPoint("Granary Square Steps");
 data.context.labels = [
   { text: "Coal Drops Yard", kind: "area", point: toLL([-30, 40]) },
   { text: "Granary Square", kind: "area", point: fountains },
   { text: "Gasholder Park", kind: "area", point: toLL(circle(453267219).c) },
   { text: "Regent's Canal", kind: "water", point: toLL([-20, -128]) },
   ...parkLabels,
+  ...(stepsPt ? [{ text: "Granary Square steps", kind: "park", point: stepsPt }] : []),
 ];
 fs.writeFileSync(FILE, JSON.stringify(data));
 console.log({ buildings: keep.length, dropped: buildings.length - keep.length, surfaces: surfaces.length, gasholders: gasholders.length, canal: canalPolys.length, canalPts: canalPolys.map((p) => p.length), bytes: fs.statSync(FILE).size });
