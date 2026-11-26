@@ -88,7 +88,7 @@ Camden has its own share of the commemorative plaques marking where notable peop
 
 ## Top sights and activities
 
-1. **Camden Lock Market** — Beside the lock itself: craft stalls and street food, with terraced seating above the water.
+1. **Camden Lock Market** — Beside the lock itself: craft stalls and street food, with terraced seating above the water. Every part of the market, with a 3D map, is in our [Camden Market guide](/articles/camden-market-guide/).
 2. **Stables Market** — Running back into the tunnels and vaults of a Victorian horse hospital. Vintage clothing, antiques and furniture, plus the bronze horse statues.
 3. **Camden Lock and the Regent's Canal** — The lock still operates. The towpath runs east to King's Cross in 30 minutes and west to Little Venice in about 50.
 4. **Primrose Hill** — Fifteen minutes north-west. A free view of the central skyline, with a naming plaque at the summit. The village below it has the pastel terraces of **Chalcot Crescent**, used as the Browns' house in the *Paddington* films.
@@ -102,16 +102,10 @@ Camden has its own share of the commemorative plaques marking where notable peop
 
 ## Key streets and micro-districts
 
-### Camden Lock and the canal
-**Camden Market opens 10am to 7pm daily.** The cobbled lanes between the lock and the railway arches are close to impassable by early afternoon at a weekend; before eleven on a weekday you can see what the stalls are selling.
+### Camden Market and the canal
+**Camden Market opens 10am to 7pm daily**, in three parts along Chalk Farm Road: Camden Lock, the Stables and Hawley Wharf. The cobbled lanes are close to impassable by early afternoon at a weekend; before eleven on a weekday you can see what the stalls are selling.
 
-![A cobbled alley in Camden Market roofed with hundreds of pink and yellow umbrellas](../../assets/articles/camden-area-guide/camden-market-umbrellas.jpg)
-
-*Camden Market's umbrella alley.*
-
-Our [Camden Market guide](/articles/camden-market-guide/) maps out the Lock, the Stables and Hawley Wharf, with the stalls to queue for and the shops worth finding.
-
-**Food is the main draw**: around a hundred street food counters across the lock and Hawley Wharf, from Cuban to Korean to Argentinian, most plates £8 to £12. **Hawley Wharf's food halls run 11.30am to 11pm**, later than the market's 7pm close.
+**[Our Camden Market guide](/articles/camden-market-guide/)** covers it in full: a 3D map of every stall, the food stalls reviewers name most and what to order, the shops worth finding (Cyberdog, the Stables' vintage dealers), toilets and opening hours.
 
 **The canal is the way out of the crowds.** The **London Waterbus** runs from beside the lock to **Little Venice in 45 minutes** — **£17 adult, £14 child, under-4s free** — through Regent's Park, the grounds of London Zoo and the 248-metre Maida Hill tunnel. Boarding closes five minutes before departure. Walking the towpath the same way is free and takes about an hour.
 
@@ -119,24 +113,8 @@ Our [Camden Market guide](/articles/camden-market-guide/) maps out the Lock, the
 
 *Camden Lock, with a London Waterbus boat.*
 
-![Redbrick warehouse buildings along the Regent's Canal at Hawley Wharf, with the towpath running below](../../assets/articles/camden-area-guide/camden-canal-hawley-wharf.jpg)
-
-*Hawley Wharf.*
-
-![Crowds walking between glass-domed outdoor dining pods on the cobbles of Camden Lock Place](../../assets/articles/camden-area-guide/camden-lock-place-cobbles.jpg)
-
-*Camden Lock Place.*
-
-### Stables Market and Chalk Farm Road
-North past the railway bridge. The Stables are the Victorian horse hospital and tunnels, now railway arches full of dealers: vintage clothing, furniture, militaria, records. Expect **£15 to £60** for a decent vintage piece, more for branded denim or leather.
-
-**Go on a weekday to look at anything closely.** The arches are narrow and on a Saturday you shuffle. The vintage, antiques and record shops worth finding are in our [Camden Market guide](/articles/camden-market-guide/#shops-worth-finding).
-
-Opposite stands the **Roundhouse**, built in 1847 as an engine shed and now a music venue; the cast-iron columns inside are the originals. Check what is on before you come. It is covered in full in our [live music guide](/articles/best-live-music-venues-london/).
-
-![Rails of vintage coats and dresses under a brick railway arch in Camden Stables Market](../../assets/articles/camden-area-guide/stables-market-vintage.jpg)
-
-*Stables Market's vintage dealers.*
+### Chalk Farm Road and the Roundhouse
+North past the railway bridge, beyond the Stables, stands the **Roundhouse**, built in 1847 as an engine shed and now a music venue; the cast-iron columns inside are the originals. Check what is on before you come. It is covered in full in our [live music guide](/articles/best-live-music-venues-london/).
 
 ![The circular auditorium inside the Roundhouse, a converted Victorian railway engine shed](../../assets/articles/camden-area-guide/roundhouse-interior.jpg)
 
@@ -149,17 +127,7 @@ From the Tube station north: chain shops, tattoo studios and the oversized shop-
 
 *The High Street sculptures.*
 
-**[Cyberdog](https://www.cyberdog.net/)**, under the Stables, is a cybergoth and rave clothing shop built like a nightclub — neon, a DJ booth and staff dancing on podiums. It has been there since 1994 and is free to walk into.
-
-![The neon-lit interior of Cyberdog in Camden, with a DJ booth and a sign reading Raving Since '94](../../assets/articles/camden-area-guide/cyberdog-dj-booth.jpg)
-
-*Cyberdog.*
-
-**BOXPARK Camden** on the High Street is a container development with street food counters, bars and a roof terrace.
-
-![The BOXPARK Camden building, made of stacked shipping containers lettered Eat Drink Play](../../assets/articles/camden-area-guide/boxpark-camden.jpg)
-
-*BOXPARK Camden.*
+**BOXPARK Camden**, by the station, is a container development with street food counters, bars and a roof terrace; its hours and traders are in our [Camden Market guide](/articles/camden-market-guide/#boxpark-camden-the-old-buck-street-market).
 
 ### Inverness Street and Parkway
 West of the High Street. **Inverness Street** was a fruit and veg market for a century and is now a handful of stalls, but it is lined with pubs and small restaurants that serve locals rather than the market crowd.

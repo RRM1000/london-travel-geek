@@ -23,12 +23,8 @@ faq:
     a: "Camden Town on the Northern line for Camden Lock and BOXPARK, and Chalk Farm, also on the Northern line, for the Stables. Camden Road on the Overground is closest to Hawley Wharf. Camden Town has no lifts."
   - q: "Are there toilets at Camden Market?"
     a: "Yes. The market map shows toilets in the Stables basement below Saddle Row, in North Yard, in the Horse Tunnel (accessible), upstairs in West Yard, and on the lower ground floor of Hawley Wharf's Waterside Halls, which also has a Changing Places toilet."
-heroImage: "../../assets/articles/camden-market-guide/west-yard-food-stalls-crowd.jpg"
-heroImageAlt: "Crowds on the cobbles of Camden Market's West Yard between street food kiosks, a tree and a glass dining pod, with the canal beyond"
-heroImageCredit: "Mr Ignavy"
-heroImageSource: "https://commons.wikimedia.org/wiki/File:Camden_Lock_Market_-_geograph.org.uk_-_8002346.jpg"
-heroImageLicense: "CC BY-SA 2.0"
-heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
+heroImage: "../../assets/articles/camden-market-guide/camden-lock-place-cobbles.jpg"
+heroImageAlt: "Crowds walking between glass-domed outdoor dining pods on the cobbles of Camden Lock Place"
 ---
 
 > 💡 **The Short Version:** Camden Market is three linked markets beside the Regent's Canal: **Camden Lock** (street food in West Yard and a three-storey craft hall), **the Stables** (vintage, antiques and more food in a Victorian horse hospital) and **Hawley Wharf** (covered food halls open until 11pm). **It is open daily, 10am to 7pm**, and closed only on Christmas Day. For food, queue for **[Asador](#asador)**'s steak and **[Funky Chips](#funky-chips)** in the Stables, then the **[Yorkshire Burrito](#yorkshire-burrito)** or **[Meathead Mexican](#meathead-mexican)**'s birria tacos in West Yard, and finish at **[Humble Crumble](#humble-crumble)**. Come before noon, or on a weekday: Camden Town station is busiest from 1pm to 7pm on Saturdays.
@@ -41,15 +37,23 @@ For the rest of the neighbourhood, from Primrose Hill to the music venues, see o
 
 Camden Market's own site divides it into three quarters, Lock, Stables and Hawley Wharf, run together along Chalk Farm Road north of the canal. BOXPARK, by the station, is a separate business. Walking up the High Street from Camden Town station, you pass BOXPARK first, then cross the canal bridge with Camden Lock on your left, Hawley Wharf on your right and the Stables ahead past the railway bridge.
 
+![A brick-arched alley in Camden Market roofed with hundreds of pink and yellow umbrellas, with clothing shops either side](../../assets/articles/camden-market-guide/camden-market-umbrellas.jpg)
+
+*Camden Market's umbrella alley.*
+
 ### Camden Lock
 
 **Camden Lock Place, NW1 8AF.** The original market, opened as a weekend crafts market beside Hampstead Road Lock in 1974. The main entrance is on Camden Lock Place, just over the canal bridge on Chalk Farm Road, and there is a second way in from the towpath.
 
 It has three parts. **West Yard**, on the cobbles around the lock basin, has the biggest run of street food counters, with seating by the water. **Middle Yard** and **East Yard** hold craft and gift stalls. The **Market Hall**, built in brick and cast iron in 1991, has three floors of jewellery, gifts and clothing round an open atrium.
 
-![The Camden Lock basin seen from the canal bridge, with a narrowboat moored between rows of street food kiosks](../../assets/articles/camden-market-guide/camden-lock-basin.jpg)
+![Crowds walking between glass-domed outdoor dining pods on the cobbles of Camden Lock Place](../../assets/articles/camden-market-guide/camden-lock-place-cobbles.jpg)
 
-*The lock basin and West Yard from the canal bridge. Photo: [Fry72](https://commons.wikimedia.org/wiki/File:Camden_Market,_Camden_Town,_Lond%C3%BDn,_Anglie_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+*Camden Lock Place.*
+
+![A London Waterbus narrowboat moored at Camden Lock beneath a willow, with street food counters along the far bank](../../assets/articles/camden-area-guide/camden-lock-narrowboat.jpg)
+
+*The lock basin and West Yard's food counters.*
 
 ![Stalls of jewellery and gifts on the tiled floor of the Market Hall at Camden Lock, seen from a gallery beneath a red ceiling](../../assets/articles/camden-market-guide/market-hall-interior.jpg)
 
@@ -61,15 +65,27 @@ It has three parts. **West Yard**, on the cobbles around the lock basin, has the
 
 This is where the vintage clothing, antiques and furniture are, plus a second cluster of food stalls around **Stables Yard** and **Italian Alley**. **North Yard**, at the back, is the market's restaurant quarter and stays open in the evenings. The cobbles and listed buildings make parts of the Stables uneven underfoot; lifts run between Saddle Row and the basement.
 
-![The Horse Tunnel Market sign, reading Stables Market Since 1854, on a sculpted wall beneath a brick railway arch](../../assets/articles/camden-market-guide/horse-tunnel-market-sign.jpg)
+![Rails of vintage coats and racing jackets along a cobbled tunnel under brick arches in the Stables](../../assets/articles/camden-market-guide/stables-market-vintage.jpg)
 
-*The entrance to the Horse Tunnel Market in the Stables. Photo: [ell brown](https://commons.wikimedia.org/wiki/File:Camden_Market_-_Horse_Tunnel_Market_-_Stables_Market.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+*Vintage dealers under the arches in the Stables.*
 
 ### Hawley Wharf
 
 **Chalk Farm Road, NW1 8AA.** The newest part, on the canal east of Chalk Farm Road, opened in stages from 2021 on the site of the old Canal Market and Camden Lock Village. Its covered food courts, the **Waterside Halls**, are the place to eat sitting down in bad weather, and they run later than the rest: **food halls 11.30am to 11pm daily**. Its shops keep shorter hours (12pm to 6pm Monday to Wednesday, to 7pm on Fridays and Saturdays).
 
-Hawley Wharf also holds a Curzon cinema, the Lane7 bowling bar and **Babylon Park**, an indoor family park with a rollercoaster, bumper cars and soft play. **It is step-free**, with lifts to every floor and a Changing Places toilet. Entrances are off Camden High Street, along Water Lane from Kentish Town Road, and from the canal towpath.
+![Café and bar terraces under a glazed brick railway arch at Hawley Wharf, with people sitting among planters in the sun](../../assets/articles/camden-market-guide/hawley-wharf-arches.jpg)
+
+*Terraces under the railway arches at Hawley Wharf.*
+
+Hawley Wharf also holds a Curzon cinema, the Lane7 bowling bar and **Babylon Park**, an indoor family park with a rollercoaster, bumper cars and soft play.
+
+![Inside Babylon Park, with arcade machines, a small rollercoaster and neon alien screens on two levels](../../assets/articles/camden-market-guide/babylon-park-hawley-wharf.jpg)
+
+*Babylon Park at Hawley Wharf.* **It is step-free**, with lifts to every floor and a Changing Places toilet. Entrances are off Camden High Street, along Water Lane from Kentish Town Road, and from the canal towpath.
+
+![Brick warehouses and new blocks along the Regent's Canal at Hawley Wharf, with the towpath curving below](../../assets/articles/camden-market-guide/camden-canal-hawley-wharf.jpg)
+
+*Hawley Wharf from the towpath.*
 
 ### The canal-side food stalls
 
@@ -81,19 +97,15 @@ The counters that line the lock basin are West Yard, part of Camden Lock. Food i
 
 **It runs to its own hours**, later than the market's: 10am to 11pm Monday to Thursday, to 11.30pm on Fridays and Saturdays, and to 9pm on Sundays. Its [traders](https://www.boxpark.co.uk/venues/camden) include Jhol Momo, Pho Kae, Black Bear Burger, Elia and a second Yorkshire Burrito counter.
 
-![The BOXPARK Camden building of stacked blue and white shipping containers lettered Eat Drink Play and Street Food, Bars, Market Stalls](../../assets/articles/camden-market-guide/boxpark-camden.jpg)
+![The BOXPARK Camden building of stacked black and blue shipping containers lettered Eat Drink Play, with tables outside](../../assets/articles/camden-market-guide/boxpark-camden.jpg)
 
-*BOXPARK Camden on the High Street. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Boxpark_Camden_2024-11-27.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+*BOXPARK Camden on the High Street.*
 
 {camden map}
 
 ## Where to eat
 
 These are the stalls that independent reviewers and food channels keep naming: The Infatuation, Secret London and YouTube's Only Scrans, FoodyFella, Nicole Danner, Randomly Food, An and Freddie and others. Most sit in **West Yard** or the **Stables**, a five-minute walk apart, so a crawl of three or four is easy. None takes bookings.
-
-![Street food kiosks in West Yard, Camden Lock, seen from above, with queues under a tree and the brick warehouse behind](../../assets/articles/camden-market-guide/west-yard-from-above.jpg)
-
-*West Yard, Camden Lock. Photo: [Mr Ignavy](https://commons.wikimedia.org/wiki/File:Camden_Lock_Market_-_geograph.org.uk_-_8002344.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ### Funky Chips
 
@@ -171,17 +183,33 @@ Ice cream frozen to order with liquid nitrogen, in clouds of vapour behind the c
 
 **Apple crumble with hot custard**, plus seasonal fruit versions and extra toppings. Only Scrans, FoodyFella, Nicole Danner and The JNLT Channel all end their Camden films here, and it is the dessert with the queue. There is a second Humble Crumble at Old Spitalfields; see our [market stalls guide](/articles/best-market-stalls-london/#humble-crumble).
 
+![A Humble Crumble pot of crumble under a layer of custard, held on a black tray](../../assets/articles/camden-market-guide/humble-crumble-custard.jpg)
+
+*Humble Crumble's crumble and custard.*
+
 For more stalls across London, see our guides to [the best market stalls](/articles/best-market-stalls-london/) and [street food markets and food halls](/articles/best-street-food-london/). To have the stalls picked for you, our [food tours guide](/articles/london-food-tours/) includes a Camden Market tasting tour.
 
 ## Shops worth finding
 
 The Stables holds most of the vintage, antiques and subculture shops; one record shop is in Camden Lock's Middle Yard.
 
+![Rails of second-hand denim, jackets and shirts in a Camden Market vintage shop](../../assets/articles/camden-market-guide/camden-vintage-clothing.jpg)
+
+*Vintage clothing at Camden Market.*
+
 ### Cyberdog
 
 *Stables, 45 Gin House · Monday–Thursday 11am–7.30pm, Friday–Sunday 10am–8pm · [Camden Market listing](https://camdenmarket.com/shops/cyberdog)*
 
-Neon clubwear and futuristic fashion on three floors, behind two giant robot statues at the door. Staff dance on podiums to a DJ, and it is free to walk through.
+Neon clubwear and futuristic fashion on three floors, behind two giant robot statues at the door. Staff dance on podiums to a DJ, and it is free to walk through. It has been there since 1994.
+
+![The neon-lit shop floor of Cyberdog under a pink sign reading Raving Since '94](../../assets/articles/camden-market-guide/cyberdog-raving-since-94.jpg)
+
+*Cyberdog's shop floor.*
+
+![Cyberdog's DJ booth lit in rainbow neon, with mannequins in clubwear either side](../../assets/articles/camden-market-guide/cyberdog-dj-booth.jpg)
+
+*The DJ booth at Cyberdog.*
 
 ### Dr. Martens
 
