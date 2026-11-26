@@ -142,7 +142,7 @@ for (const e of osm) {
   if (t.building === "roof" || t.location === "underground" || (t.layer && parseInt(t.layer, 10) < 0)) continue;
   const r = ring(e); if (!closed(r) || !inBox(cen(r))) continue;
   const base = parseFloat(t.min_height) || (parseFloat(t["building:min_level"]) || 0) * 3.6;
-  buildings.push({ ...(t.name ? { name: t.name } : {}), height: Math.max(H(t), base + 3), base, polygon: r });
+  buildings.push({ ...(t.name ? { name: t.name } : {}), height: Math.max(H(t), base + 3), base, polygon: r, ...(t["building:colour"] ? { colour: t["building:colour"] } : {}), ...(t["building:material"] ? { material: t["building:material"] } : {}), ...(t["roof:colour"] ? { roof: t["roof:colour"] } : {}) });
 }
 // A building outline with parts inside it draws twice; keep the parts and drop the shell where OSM marks it.
 const parks = [];
@@ -173,6 +173,7 @@ const data = {
   sources: [{ label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }],
   allName: "3D view",
   streetLevel: "L0",
+  facades: true,
   levels,
   outlines,
   units,

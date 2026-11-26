@@ -47,6 +47,7 @@ Rules:
 - `level` ids must match `levels`.
 - `levels[].underground` (optional): a level below the street, hidden in the true-height view.
 - `streetLevel` (optional, top level): the level at street height. In the true-height view, water and station markers draw on it only, so docks repeated on every level do not stack.
+- `facades` (optional, top level): draw context buildings with window façades instead of plain blocks. A building is glass when OSM says glass or metal, or when it is 40 m or taller; brick when OSM says brick; stone otherwise. Building `colour`, `material` and `roof` carry OSM's building:colour, building:material and roof:colour. The glass and the docks reflect a painted sky.
 - `levels[].elevation` (optional, metres): when every level has one, the all-levels button becomes a true-height 3D view named by `allName`. Shops hide in it until one is chosen.
 
 ## 3D layer (optional, inside `context`)

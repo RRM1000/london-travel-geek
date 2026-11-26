@@ -29,7 +29,8 @@ interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "wa
 type LonLatH = [number, number, number];
 type Material3D = "slate" | "brick" | "glass";
 /** Buildings and structures drawn in the 3D view only. Heights are metres above the venue's main level. */
-interface ContextBuilding { name?: string; polygon: LonLat[]; height: number; base?: number }
+/** colour, material and roof come from OpenStreetMap's building:colour, building:material and roof:colour. */
+interface ContextBuilding { name?: string; polygon: LonLat[]; height: number; base?: number; colour?: string; material?: string; roof?: string }
 interface ContextSurface { kind: Material3D; strip: [LonLatH[], LonLatH[]] }
 interface ContextTri { kind: Material3D; pts: [LonLatH, LonLatH, LonLatH] }
 /** Vertical walls round a ring; a ring point's third value, when given, is the wall top there. */
@@ -51,6 +52,8 @@ interface VenueData {
   streetLevel?: string;
   /** Name of the all-levels view; with level elevations it is a true-height 3D view. */
   allName?: string;
+  /** Draw buildings with window façades (glass towers, brick, stone) instead of plain blocks. */
+  facades?: boolean;
 }
 
 export const CATEGORY_COLOURS: Record<string, string> = {
@@ -484,7 +487,12 @@ export function mountVenueMap(root: HTMLElement) {
       feet.push(f.toNonIndexed());
     }
     const strip = (g: THREE.BufferGeometry) => { for (const k of Object.keys(g.attributes)) if (k !== "position") g.deleteAttribute(k); g.clearGroups(); return g; };
-    if (blocks.length) {
+    if (blocks.length && data.facades) {
+      buildFacades(ctx.buildings ?? []);
+      const fg = mergeGeometries(feet.map(strip));
+      fg.computeVertexNormals();
+      footGroup.add(new THREE.Mesh(fg, new THREE.MeshStandardMaterial({ color: "#e6e0d4", roughness: 0.95 })));
+    } else if (blocks.length) {
       const g = mergeGeometries(blocks.map(strip));
       g.computeVertexNormals();
       const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: "#ebe6dc", roughness: 0.9 }));
@@ -493,6 +501,131 @@ export function mountVenueMap(root: HTMLElement) {
       const fg = mergeGeometries(feet.map(strip));
       fg.computeVertexNormals();
       footGroup.add(new THREE.Mesh(fg, new THREE.MeshStandardMaterial({ color: "#e6e0d4", roughness: 0.95 })));
+    }
+
+    // Façades: each wall carries a repeating window texture, one tile per bay and floor, tinted by the
+    // building's OpenStreetMap colour. Glass for curtain-walled towers, brick, or stone with punched windows.
+    function facadeTexture(kind: "glass" | "brick" | "stone") {
+      const cv = document.createElement("canvas");
+      cv.width = cv.height = 256;
+      const c = cv.getContext("2d")!;
+      const T = 64; // four bays by four floors, so neighbouring panes vary
+      let seed = kind.length * 977;
+      const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+      for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) {
+        const X = x * T, Y = y * T, r = rnd();
+        if (kind === "glass") {
+          const g = c.createLinearGradient(X, Y, X + T, Y + T);
+          const l = 52 + r * 14;
+          g.addColorStop(0, `hsl(205, 30%, ${l + 10}%)`); g.addColorStop(1, `hsl(208, 28%, ${l - 6}%)`);
+          c.fillStyle = g; c.fillRect(X, Y, T, T);
+          c.fillStyle = "rgba(40, 55, 66, 0.85)"; c.fillRect(X, Y, 3, T); // mullion
+          c.fillStyle = "rgba(70, 86, 98, 0.9)"; c.fillRect(X, Y, T, 9); // spandrel at the floor line
+          c.fillStyle = "rgba(255, 255, 255, 0.10)"; c.fillRect(X + 6, Y + 14, 10, T - 20); // glint
+        } else {
+          c.fillStyle = kind === "brick" ? `hsl(18, 42%, ${36 + r * 6}%)` : `hsl(38, 14%, ${80 + r * 5}%)`;
+          c.fillRect(X, Y, T, T);
+          if (kind === "brick") { c.fillStyle = "rgba(0,0,0,0.08)"; for (let k = 0; k < T; k += 5) c.fillRect(X, Y + k, T, 1); }
+          const lit = r > 0.8;
+          c.fillStyle = lit ? "#6d7f8c" : "#3f4b55";
+          const w = kind === "brick" ? 22 : 30, h = kind === "brick" ? 34 : 36;
+          c.fillRect(X + (T - w) / 2, Y + 16, w, h);
+          c.fillStyle = kind === "brick" ? "#d9cdb8" : "rgba(0,0,0,0.15)";
+          c.fillRect(X + (T - w) / 2 - 2, Y + 13, w + 4, 3); // lintel
+          c.fillStyle = "rgba(255,255,255,0.25)"; c.fillRect(X + T / 2 - 1, Y + 16, 2, h); // glazing bar
+        }
+      }
+      const tex = new THREE.CanvasTexture(cv);
+      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+      return tex;
+    }
+    function buildFacades(list: ContextBuilding[]) {
+      // A sky to reflect, so the glass reads as glass rather than flat blue.
+      const pm = new THREE.PMREMGenerator(renderer);
+      const sky = new THREE.Scene();
+      const dome = new THREE.Mesh(new THREE.SphereGeometry(100, 32, 16), new THREE.ShaderMaterial({
+        side: THREE.BackSide,
+        vertexShader: "varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+        fragmentShader: "varying vec3 p; void main(){ float h = clamp(p.y,-1.0,1.0); vec3 top = vec3(0.42,0.62,0.86); vec3 hor = vec3(0.86,0.9,0.94); vec3 gnd = vec3(0.55,0.53,0.5); gl_FragColor = vec4(h > 0.0 ? mix(hor, top, pow(h,0.6)) : mix(hor, gnd, pow(-h,0.4)), 1.0); }",
+      }));
+      sky.add(dome);
+      const env = pm.fromScene(sky, 0.02).texture;
+      pm.dispose();
+      const BAY = { glass: 3, brick: 3.2, stone: 3.4 }, FLOOR = { glass: 4, brick: 3.4, stone: 3.6 };
+      type Kind = keyof typeof BAY;
+      const walls = new Map<Kind, { pos: number[]; uv: number[]; col: number[] }>();
+      const roofs: THREE.BufferGeometry[] = [];
+      const roofCols: number[] = [];
+      const white = new THREE.Color("#ffffff");
+      const tint = (css: string | undefined, k: Kind) => {
+        if (!css) return white;
+        try { return new THREE.Color(css).lerp(white, k === "glass" ? 0.55 : 0.4); } catch { return white; }
+      };
+      for (const b of list) {
+        if (b.polygon.length < 4) continue;
+        const mat = (b.material ?? "").toLowerCase();
+        const kind: Kind = mat.includes("brick") ? "brick" : mat.includes("glass") || mat.includes("metal") || b.height >= 40 ? "glass" : "stone";
+        if (!walls.has(kind)) walls.set(kind, { pos: [], uv: [], col: [] });
+        const w = walls.get(kind)!;
+        const col = tint(kind === "brick" ? undefined : b.colour, kind);
+        const pts = b.polygon.map(proj);
+        if (pts.length > 2 && pts[0].distanceTo(pts[pts.length - 1]) < 0.01) pts.pop();
+        const cx = pts.reduce((s, p) => s + p.x, 0) / pts.length, cz = pts.reduce((s, p) => s + p.y, 0) / pts.length;
+        const y0 = b.base ?? 0, y1 = b.height;
+        let run = 0;
+        for (let i = 0; i < pts.length; i++) {
+          const a = pts[i], c = pts[(i + 1) % pts.length];
+          const len = a.distanceTo(c);
+          if (len < 0.05) continue;
+          // Wind each quad so its normal faces away from the building's centre.
+          const nx = c.y - a.y, nz = -(c.x - a.x);
+          const out = nx * ((a.x + c.x) / 2 - cx) + nz * ((a.y + c.y) / 2 - cz) >= 0;
+          const [p, q] = out ? [a, c] : [c, a];
+          const u0 = run / BAY[kind], u1 = (run + len) / BAY[kind], v0 = y0 / FLOOR[kind], v1 = y1 / FLOOR[kind];
+          const [ua, ub] = out ? [u0, u1] : [u1, u0];
+          const V: [number, number, number, number, number][] = [
+            [p.x, y0, p.y, ua, v0], [q.x, y1, q.y, ub, v1], [q.x, y0, q.y, ub, v0],
+            [p.x, y0, p.y, ua, v0], [p.x, y1, p.y, ua, v1], [q.x, y1, q.y, ub, v1],
+          ];
+          for (const [x, y, z, u, v] of V) { w.pos.push(x, y, z); w.uv.push(u, v); w.col.push(col.r, col.g, col.b); }
+          run += len;
+        }
+        const roof = slab(b.polygon, 0.01);
+        roof.translate(0, y1 - 0.01, 0);
+        const rg = strip(roof.toNonIndexed());
+        const rc = new THREE.Color(b.roof ? b.roof : kind === "brick" ? "#6f6a66" : "#a7abae");
+        for (let i = 0; i < rg.getAttribute("position").count; i++) roofCols.push(rc.r, rc.g, rc.b);
+        roofs.push(rg);
+      }
+      for (const [kind, w] of walls) {
+        const g = new THREE.BufferGeometry();
+        g.setAttribute("position", new THREE.Float32BufferAttribute(w.pos, 3));
+        g.setAttribute("uv", new THREE.Float32BufferAttribute(w.uv, 2));
+        g.setAttribute("color", new THREE.Float32BufferAttribute(w.col, 3));
+        g.computeVertexNormals();
+        const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({
+          map: facadeTexture(kind), vertexColors: true,
+          roughness: kind === "glass" ? 0.22 : 0.9, metalness: kind === "glass" ? 0.45 : 0,
+          ...(kind === "glass" ? { envMap: env, envMapIntensity: 0.9 } : {}), side: THREE.FrontSide,
+        }));
+        m.castShadow = m.receiveShadow = true;
+        massGroup.add(m);
+      }
+      if (roofs.length) {
+        const g = mergeGeometries(roofs);
+        g.setAttribute("color", new THREE.Float32BufferAttribute(roofCols, 3));
+        g.computeVertexNormals();
+        const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85 }));
+        m.castShadow = m.receiveShadow = true;
+        massGroup.add(m);
+      }
+      // Docks reflect the same sky.
+      for (const lg of levelGroups.values()) for (const w of lg.water) {
+        const wm = w.material as THREE.MeshStandardMaterial;
+        wm.color.set('#6d9fc0'); wm.roughness = 0.12; wm.metalness = 0.25; wm.envMap = env; wm.envMapIntensity = 0.8; wm.needsUpdate = true;
+      }
     }
 
     // Gasholders: cast-iron guide frames (columns, girder rings, cross-bracing), some with flats inside.
