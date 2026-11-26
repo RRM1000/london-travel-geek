@@ -143,11 +143,57 @@ try {
 for (const p of canalPolys) for (const level of ["L1", "L2", "L3"]) data.outlines.unshift({ level, kind: "water", polygon: p.map(([a, b]) => [Math.round(a * 1e7) / 1e7, Math.round(b * 1e7) / 1e7]) });
 
 data.context.buildings = keep;
+// ---- green spaces, Camley Street Natural Park, and the way to the stations ----
+const pk = JSON.parse(fs.readFileSync("osm-parks.json", "utf8")).elements;
+const camley = JSON.parse(fs.readFileSync("camley.json", "utf8")).elements;
+const ll7 = (g) => g.map((p) => [Math.round(p.lon * 1e7) / 1e7, Math.round(p.lat * 1e7) / 1e7]);
+const PBOX = { s: 51.5326, n: 51.5385, w: -0.1300, e: -0.1222 };
+const inP = ([lon, lat]) => lon >= PBOX.w && lon <= PBOX.e && lat >= PBOX.s && lat <= PBOX.n;
+const parks = [];
+for (const e of pk) {
+  const t = e.tags || {};
+  if (e.type !== "way" || !e.geometry || e.geometry.length < 4) continue;
+  const kind = ["park", "garden", "nature_reserve"].includes(t.leisure) ? "park" : t.landuse === "grass" ? "grass" : t.landuse === "forest" || t.natural === "wood" || t.natural === "scrub" || t.natural === "wetland" ? "wood" : null;
+  if (!kind || !inP(cen(ll7(e.geometry)))) continue;
+  parks.push({ kind, polygon: ll7(e.geometry) });
+}
+// Camley Street Natural Park: woodland round a pond (the relation's inner ring).
+const cOuter = camley.find((e) => e.id === 4256248), cPond = camley.find((e) => e.id === 29230411);
+parks.push({ kind: "wood", polygon: ll7(cOuter.geometry), holes: [ll7(cPond.geometry)] });
+for (const level of ["L1", "L2", "L3"]) data.outlines.unshift({ level, kind: "water", polygon: ll7(cPond.geometry) });
+data.context.parks = parks;
+
+// The two stations as massing, so the way south reads at a glance.
+const st = [
+  { id: 260720558, name: "King's Cross station", height: 22 },
+  { id: 4256246, name: "St Pancras International", height: 30.5 },
+];
+for (const s of st) {
+  const e = pk.find((x) => x.id === s.id);
+  if (e) data.context.buildings.push({ name: s.name, height: s.height, base: GROUND, polygon: ll7(e.geometry) });
+}
+const stationNodes = [
+  { name: "King's Cross station", id: 7159162454 },
+  { name: "St Pancras International", id: 3662847634 },
+];
+data.facilities = (data.facilities ?? []).filter((f) => f.type !== "station");
+for (const s of stationNodes) {
+  const n = pk.find((x) => x.id === s.id);
+  for (const level of ["L1", "L2", "L3"]) data.facilities.push({ type: "station", name: s.name, level, point: [n.lon, n.lat] });
+}
+const wayCentre = (id) => { const e = pk.find((x) => x.id === id) ?? osm.find((x) => x.id === id); return cen(ll7(e.geometry)); };
+const parkLabels = [
+  { text: "Camley Street Natural Park", kind: "park", point: cen(ll7(cOuter.geometry)) },
+  { text: "Lewis Cubitt Park", kind: "park", point: wayCentre(347275186) },
+  { text: "Wharf Road Gardens", kind: "park", point: wayCentre(581001320) },
+  { text: "Somers Town Bridge", kind: "bridge", point: wayCentre(507018236) },
+  { text: "King's Cross and St Pancras stations", kind: "pointer", dir: "down", point: [-0.12462, 51.53425] },
+];
+
 data.context.surfaces = surfaces;
 data.context.tris = tris;
 data.context.walls = walls;
 data.context.gasholders = gasholders;
-delete data.context.parks;
 // The square is where its fountains are: the estate map draws them as water features on the upper level.
 const area = (r) => Math.abs(r.map(toM).reduce((a, p, i, q) => { const n = q[(i + 1) % q.length]; return a + p[0] * n[1] - n[0] * p[1]; }, 0) / 2);
 const lm = data.outlines.filter((o) => o.kind === "water" && o.level === "L2" && o.polygon.length < 20).sort((a, b) => area(b.polygon) - area(a.polygon));
@@ -159,6 +205,7 @@ data.context.labels = [
   { text: "Granary Square", kind: "area", point: fountains },
   { text: "Gasholder Park", kind: "area", point: toLL(circle(453267219).c) },
   { text: "Regent's Canal", kind: "water", point: toLL([-20, -128]) },
+  ...parkLabels,
 ];
 fs.writeFileSync(FILE, JSON.stringify(data));
 console.log({ buildings: keep.length, dropped: buildings.length - keep.length, surfaces: surfaces.length, gasholders: gasholders.length, canal: canalPolys.length, canalPts: canalPolys.map((p) => p.length), bytes: fs.statSync(FILE).size });

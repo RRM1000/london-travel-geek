@@ -11,6 +11,7 @@ const LEVEL = { "Level 1": "L1", "Level 2": "L2", "Level 3": "L3" };
 // Focus box: Coal Drops Yard, Granary Square, Gasholder Park and the canal between.
 const BOX = { s: 51.5338, n: 51.5378, w: -0.1290, e: -0.1228 };
 const inBox = ([x, y]) => x >= BOX.w && x <= BOX.e && y >= BOX.s && y <= BOX.n;
+const inRBox = ([x, y]) => x >= BOX.w && x <= BOX.e && y >= 51.5326 && y <= BOX.n; // streets run on south to the stations
 
 // ---- merge tile-clipped pieces of each feature ----
 const groups = new Map();
@@ -93,11 +94,11 @@ for (const e of osm) {
   const kind = KIND[t.highway];
   if (e.type !== "way" || !kind || !e.geometry || t.area === "yes") continue;
   const line = geom(e);
-  if (!line.some(inBox)) continue;
+  if (!line.some(inRBox)) continue;
   if (kind === "path" && !t.name && !t.bridge) continue;
   roads.push({ ...(t.name ? { name: t.name } : {}), kind: /towpath/i.test(t.name || "") ? "towpath" : kind, line, ...(t.bridge && t.bridge !== "no" ? { bridge: true } : {}) });
 }
-const rail = osm.filter((e) => e.type === "way" && e.tags?.railway === "rail" && e.geometry && geom(e).some(inBox)).map((e) => ({ line: geom(e) }));
+const rail = osm.filter((e) => e.type === "way" && e.tags?.railway === "rail" && e.geometry && geom(e).some(inRBox)).map((e) => ({ line: geom(e) }));
 
 const data = {
   slug: "coal-drops-yard",

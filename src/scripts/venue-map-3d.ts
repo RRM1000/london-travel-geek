@@ -19,7 +19,7 @@ interface Unit {
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
-interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water"; point: LonLat; dir?: "up" | "down" }
+interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park"; point: LonLat; dir?: "up" | "down" }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
 /** A point with a height in metres: [lon, lat, h]. */
 type LonLatH = [number, number, number];
@@ -36,6 +36,8 @@ interface Gasholder {
 }
 interface VenueContext {
   roads?: ContextRoad[]; rail?: { line: LonLat[]; bridge?: boolean }[]; labels?: ContextLabel[];
+  /** Parks, gardens and grass, drawn flat under the streets on every view. */
+  parks?: { kind: "park" | "grass" | "wood"; polygon: LonLat[]; holes?: LonLat[][] }[];
   buildings?: ContextBuilding[]; surfaces?: ContextSurface[]; tris?: ContextTri[]; walls?: ContextWall[]; gasholders?: Gasholder[];
 }
 interface VenueData {
@@ -298,6 +300,23 @@ export function mountVenueMap(root: HTMLElement) {
     };
     // Ground roads first (casing, then fill), then rail, then bridges on top of everything.
     const roads = [...(ctx.roads ?? [])].sort((a, b) => ROAD[a.kind].w - ROAD[b.kind].w);
+    // Green spaces sit under the streets: one flat mesh per kind.
+    const GREEN = { park: "#c3dfa6", grass: "#d3e8bd", wood: "#a8cf8c" } as const;
+    for (const kind of ["grass", "park", "wood"] as const) {
+      const geos = (ctx.parks ?? []).filter((p) => p.kind === kind && p.polygon.length >= 4).map((p) => {
+        const shape = new THREE.Shape(ring(p.polygon));
+        for (const h of p.holes ?? []) if (h.length >= 4) shape.holes.push(new THREE.Path(ring(h)));
+        const g = new THREE.ShapeGeometry(shape);
+        g.rotateX(-Math.PI / 2);
+        for (const k of Object.keys(g.attributes)) if (k !== "position") g.deleteAttribute(k);
+        return g.index ? g.toNonIndexed() : g;
+      });
+      if (!geos.length) continue;
+      const m = new THREE.Mesh(mergeGeometries(geos), flat(GREEN[kind]));
+      m.position.y = kind === "grass" ? -1.24 : -1.22;
+      m.renderOrder = 0;
+      scene.add(m);
+    }
     for (const rd of roads.filter((x) => !x.bridge)) {
       const st = ROAD[rd.kind];
       add(ribbon(rd.line, st.w + 1.6), st.edge, -1.15, 1);
@@ -347,7 +366,7 @@ export function mountVenueMap(root: HTMLElement) {
     }
     for (const l of ctx.labels ?? []) {
       const text = l.kind === "pointer" ? (l.dir === "down" ? `\u2193 ${l.text}` : `\u2191 ${l.text}`) : l.text;
-      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.kind === "area" ? 9 : 1);
+      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.kind === "area" ? 9 : l.kind === "park" ? 3 : 1);
       ctxReserved.push({ o, half: text.length * (l.kind === "area" ? 4.6 : 3.4) + 12 });
     }
   }
