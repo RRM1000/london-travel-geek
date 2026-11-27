@@ -3,8 +3,8 @@ title: "Black Friday in London 2026: Where to Shop, Late Hours and Deals"
 seoTitle: "Black Friday London 2026: Deals, Shops & Late Hours"
 description: "Black Friday is Friday 27 November 2026. Where to shop in London, which stores open late, how to get to Bicester Village and the outlets, when the crowds peak and the theatre deals already on sale."
 publishedAt: 2026-11-08
-updatedAt: 2026-11-21
-reviewBy: 2026-12-01
+updatedAt: 2026-11-27
+reviewBy: 2026-12-17
 sites:
   - london
 canonicalSite: london
@@ -36,14 +36,14 @@ faq:
   - q: "Can I get VAT back on Black Friday purchases in London?"
     a: "No. The VAT refund for visitors ended in Great Britain on 1 January 2021. The one tax-free route is a shop shipping your purchase to an address outside the UK, which Selfridges, Harrods and fourteen Bicester Village boutiques do."
   - q: "Are there Black Friday deals on West End theatre tickets?"
-    a: "Yes. London Box Office has a Black Friday 2026 page listing discounts including Million Dollar Quartet at 75% off, The Play That Goes Wrong and Beetlejuice at 64% off, Oh, Mary! at 56% off and Matilda at 51% off."
+    a: "Yes. London Theatre Direct's Black Friday sale, mostly booked by 7 December 2026, has Beetlejuice from £20, Wicked and The Play That Goes Wrong from £25 and Hamilton from £55, many for January and February 2027 performances. ATG Tickets takes 20% off Moulin Rouge! for 2 January to 3 July 2027 if you book by 30 November, and £20 off Wicked for Monday to Friday performances from 5 January to 31 March 2027 if you book by 14 December. TodayTix lists up to 60% off at more than 85 shows."
 heroImage: "../../assets/articles/black-friday-london/black-friday-sale-window.jpg"
 heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offering up to 50% off, beside three mannequins in winter jackets"
 ---
 
-> 💡 **The Short Version:** **Black Friday is Friday 27 November 2026** and Cyber Monday is **30 November**, but most deals are already on. **[London Designer Outlet](#london-designer-outlet)** lists offers from adidas (up to 50% off on a spend-more tier), Calvin Klein, Clarks, Puma and Tommy Hilfiger, most to 30 November; **[Bicester Village](#bicester-village)** has up to 50% off the original retail price until 30 November. **Uber Boat by Thames Clippers** takes 25% off river tickets with code **BF25** until 29 November. **[Selfridges](https://www.selfridges.com/GB/en/features/info/stores/london/) stays open to 10pm**, and the Westfield centres and London Designer Outlet close at 9pm that Friday. **There is no VAT refund for visitors**, so the discount on the ticket is the only saving.
+> 💡 **The Short Version:** **Black Friday is Friday 27 November 2026** and Cyber Monday is **30 November**, but most deals are already on. **[London Designer Outlet](#london-designer-outlet)** lists offers from adidas (up to 50% off on a spend-more tier), Calvin Klein, Clarks, Puma and Tommy Hilfiger, most to 30 November; **[Bicester Village](#bicester-village)** has up to 50% off the original retail price until 30 November. **Uber Boat by Thames Clippers** takes 25% off river tickets with code **BF25** until 29 November. **[Selfridges](https://www.selfridges.com/GB/en/features/info/stores/london/) stays open to 10pm**, and the Westfield centres and London Designer Outlet close at 9pm that Friday. **West End tickets are in the sale too**: Wicked and The Play That Goes Wrong from £25 and Hamilton from £55 through **[London Theatre Direct](#theatre-tickets)**, booked by 7 December. **There is no VAT refund for visitors**, so the discount on the ticket is the only saving.
 
-*Hours, dates and offers as listed on 19 November 2026.*
+*Hours, dates and offers as listed on 19 November 2026; theatre offers as listed on 27 November 2026.*
 
 > ⚠️ **Tube drivers strike from noon on Thursday 26 November to noon on Friday 27 November.** The [RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/) called the 24-hour strike, so expect disruption on Friday morning and check TfL Go before you leave. A second strike runs from noon on Thursday 17 December.
 
@@ -248,20 +248,32 @@ Our [London food deals guide](/articles/food-deals-london/) has the offers that 
 
 ### Theatre tickets
 
-**[London Box Office has a Black Friday 2026 page](https://www.londonboxoffice.co.uk/black-friday)** with the discounts below. The percentage and the "from" price are as the site lists them, and tickets are sold while stocks last.
+**[London Theatre Direct](https://www.londontheatredirect.com/)'s Black Friday sale has the clearest terms**: each show page gives the sale price, the usual price, the performances it covers and a book-by date, and for most shows that date is **7 December 2026**. Many of the performances fall in January and February 2027, so this is the time to book a winter trip.
 
-| Show | Theatre | Listed as | From |
+| Show | Book by | From (usually) | Performances |
 | --- | --- | --- | --- |
-| **Million Dollar Quartet** (closes 6 December) | The Arts at Marble Arch | 75% off | £21 |
-| **The Play That Goes Wrong** | Duchess Theatre | 64% off | £24 |
-| **Beetlejuice The Musical** | Prince Edward Theatre | 64% off | £25 |
-| **Tosca** (English National Opera, closes 11 December) | London Coliseum | 59% off | £14 |
-| **Avenue Q** | Shaftesbury Theatre | 58% off | £25 |
-| **The Hunger Games: On Stage** | Troubadour Canary Wharf | 57% off | £31 |
-| **Oh, Mary!** | Trafalgar Theatre | 56% off | £23 |
-| **Matilda The Musical** | Cambridge Theatre | 51% off | £24 |
-| **Titanique** | Criterion Theatre | 49% off | £30 |
-| **Sinatra the Musical** | Aldwych Theatre | 48% off | £25 |
+| **[Million Dollar Quartet](https://www.londontheatregeek.co.uk/shows/million-dollar-quartet)** | 10am, 30 Nov | £30 (£48) | All performances to 29 November |
+| **[Legally Blonde](https://www.londontheatregeek.co.uk/shows/legally-blonde-the-musical)** | 7 Dec | £15 (£32) | Monday to Friday and Saturday evenings, 22 March to 30 April 2027, at the London Coliseum |
+| **[Beetlejuice](https://www.londontheatregeek.co.uk/shows/beetlejuice-the-musical)** | 7 Dec | £20 (£31) | Monday to Friday matinees to 3 December, Monday to Thursday 7 to 17 December, and the evening of Friday 11 December |
+| **[Oh, Mary!](https://www.londontheatregeek.co.uk/shows/oh-mary)** | 7 Dec | £23 (£30) | All performances to 24 December, and 18 January to 6 February 2027 |
+| **[Avenue Q](https://www.londontheatregeek.co.uk/shows/avenue-q)** | 7 Dec | £25 | All performances to 19 December |
+| **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)** | 7 Dec | £25 (£36) | Selected performances, 1 December 2026 to 28 January 2027 |
+| **[The Play That Goes Wrong](https://www.londontheatregeek.co.uk/shows/the-play-that-goes-wrong)** | 7 Dec | £25 (£55) | Tuesday to Thursday and Sunday, 30 November 2026 to 11 February 2027, except 11 December to 3 January |
+| **[Titanique](https://www.londontheatregeek.co.uk/shows/titanique)** | 7 Dec | £30 (£41) | Selected performances to 31 December |
+| **[Harry Potter and the Cursed Child](https://www.londontheatregeek.co.uk/shows/harry-potter-and-the-cursed-child-one-part)** | 7 Dec | £33 (£55) | Tuesday to Thursday, 5 January to 18 March 2027, except 16 to 18 February |
+| **[SIX](https://www.londontheatregeek.co.uk/shows/six-the-musical)** | 7 Dec | £34.50 | Tuesday to Thursday to 17 December, and 5 January to 4 February 2027 |
+| **[Matilda](https://www.londontheatregeek.co.uk/shows/matilda-the-musical)** | 7 Dec | £35 (£49) | Tuesday to Friday evenings 1 to 11 December, and all performances 5 January to 11 February 2027 |
+| **[The Devil Wears Prada](https://www.londontheatregeek.co.uk/shows/the-devil-wears-prada)** | 7 Dec | £40 (£82) | Monday to Thursday and selected Fridays to 4 February 2027 |
+| **[Dirty Dancing](https://www.londontheatregeek.co.uk/shows/dirty-dancing)** | 7 Dec | £40 | Monday to Thursday, 19 January to 18 March 2027, except 15 to 18 February |
+| **[Hamilton](https://www.londontheatregeek.co.uk/shows/hamilton)** | 7 Dec | £55 (£73) | Tuesday to Thursday to 21 December, except 27 November, and 4 January to 11 February 2027 |
+
+**The producers and theatre owners have their own offers:**
+
+* **[Moulin Rouge!](https://www.londontheatregeek.co.uk/shows/moulin-rouge-the-musical)**: **20% off all seats** for performances from **2 January to 3 July 2027**, booked by **11.59pm on Monday 30 November** through [ATG Tickets](https://www.atgtickets.com/offers/latest-deals/).
+* **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)**: **£20 off a ticket** on selected seats for Monday to Friday performances from **5 January to 31 March 2027**, booked by **11.59pm on 14 December** through [ATG Tickets](https://www.atgtickets.com/offers/latest-deals/).
+* **[Beetlejuice](https://www.londontheatregeek.co.uk/shows/beetlejuice-the-musical)**: **25% off selected seats** for every performance before **17 December**, Saturdays included, booked direct with [Delfont Mackintosh](https://www.delfontmackintosh.co.uk/discover-more/ways-to-save/ticket-deals/beetlejuice-25-off), whose link applies the code DBF.
+
+**[TodayTix's Black Friday sale](https://www.todaytix.com/london/category/black-friday)** lists **up to 60% off at more than 85 London shows**, with the saving shown show by show; TodayTix has not given an end date. **[London Box Office's Black Friday page](https://www.londonboxoffice.co.uk/black-friday)** lists its own figures, such as Oh, Mary! from £23 and Beetlejuice from £20.
 
 **The cheapest ways in outside a sale are the same all year.** Our [theatre guide](/articles/london-theatre-guide/) explains TKTS, the official booth in Leicester Square, midweek against Saturday prices, and day seats and rush tickets. Our [Christmas shows guide](/articles/christmas-shows-london/) covers the pantomimes and seasonal shows, many of which are also sold by [London Box Office](https://www.londonboxoffice.co.uk/).
 

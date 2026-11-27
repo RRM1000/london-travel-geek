@@ -9,6 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftes
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
+updatedAt: 2026-11-27
 reviewBy: 2026-12-20
 sites: [london]
 canonicalSite: london
@@ -49,6 +50,7 @@ Official London Theatre is run by the Society of London Theatre. Its [Special Of
 Most of these are in our [Christmas shows guide](/articles/christmas-shows-london/), with dates, ages and venues.
 
 - **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)**, Apollo Victoria: **£20 off a ticket** on selected seats for Monday to Friday performances from **5 January to 31 March 2027**, booked by 11.59pm on **14 December 2026** through the [ATG Tickets latest-deals page](https://www.atgtickets.com/offers/latest-deals/).
+- **London Theatre Direct's Black Friday sale**, booked by **7 December 2026**, covers January and February 2027 performances: **[Hamilton](https://www.londontheatregeek.co.uk/shows/hamilton)** from £55 (usually £73) Tuesday to Thursday, 4 January to 11 February; **[Harry Potter and the Cursed Child](https://www.londontheatregeek.co.uk/shows/harry-potter-and-the-cursed-child-one-part)** from £33 (usually £55) Tuesday to Thursday, 5 January to 18 March, except 16 to 18 February; **[Matilda](https://www.londontheatregeek.co.uk/shows/matilda-the-musical)** from £35 at all performances 5 January to 11 February; **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)** from £25 on selected performances to 28 January; and **[Dirty Dancing](https://www.londontheatregeek.co.uk/shows/dirty-dancing)** from £40 Monday to Thursday, 19 January to 18 March, except 15 to 18 February. The rest of the sale is in our [Black Friday guide](/articles/black-friday-london/#theatre-tickets) ([London Theatre Direct](https://www.londontheatredirect.com/)).
 - **Royal Court Theatre, £15 Mondays**: every seat in both theatres is £15 on a Monday, sold online only from 9am on the day, two per booking ([Royal Court](https://royalcourttheatre.com/visit/box-office-ticketing/ways-to-save/)).
 - **Donmar Warehouse, £20 tickets for 16 to 35s**: register an account with your date of birth and join the 35 and under list ([Donmar](https://www.donmarwarehouse.com/your-visit/tickets/35-and-under-20-tickets/)).
 
