@@ -147,15 +147,24 @@ for (const e of osm) {
   roads.push({ ...(t.name ? { name: t.name } : {}), kind, line, ...(bridge ? { bridge: true } : {}) });
 }
 const H = (t) => { const h = parseFloat(t.height); if (!Number.isNaN(h)) return h; const l = parseFloat(t["building:levels"]); return Number.isNaN(l) ? 12 : l * 3.4; };
+// The London Eye is drawn as a real wheel (context.wheels), so its OSM block and the stack of
+// slices modelling the rim are left out.
+const eye = osm.find((e) => e.id === 204068874);
+const eyeRing = eye ? ring(eye) : null, eyeC = eyeRing ? cen(eyeRing) : null;
+const isEye = (e, r) => eye && (e.id === eye.id || (M(cen(r), eyeC) < 75 && (T(e)["building:part"] || T(e)["building:part"] === "no" || !T(e).name) && !T(e).amenity));
 const buildings = [];
 for (const e of osm) {
   const t = T(e);
   if (e.type !== "way" || !e.geometry || !(t.building || t["building:part"])) continue;
   if (t.building === "roof" || t.location === "underground" || (t.layer && parseInt(t.layer, 10) < 0 && t.location !== "surface")) continue;
-  const r = ring(e); if (!closed(r) || !inBox(cen(r))) continue;
+  const r = ring(e); if (!closed(r) || !inBox(cen(r)) || isEye(e, r)) continue;
   const base = parseFloat(t.min_height) || (parseFloat(t["building:min_level"]) || 0) * 3.4;
   buildings.push({ ...(t.name ? { name: t.name } : {}), height: Math.round(Math.max(H(t), base + 3) * 10) / 10, base: Math.round(base * 10) / 10, polygon: r, ...(t["building:colour"] ? { colour: t["building:colour"] } : {}), ...(t["building:material"] ? { material: t["building:material"] } : {}), ...(t["roof:colour"] ? { roof: t["roof:colour"] } : {}) });
 }
+// Tower Bridge is granite and Portland stone over a steel frame; without a material its towers would
+// draw as glass offices.
+const TB = [-0.07545, 51.50555];
+for (const b of buildings) if (!b.material && M(cen(b.polygon), TB) < 140) { b.material = "stone"; b.colour ??= "#d8cdb4"; }
 const parks = [];
 for (const e of osm) {
   const t = T(e); if (e.type !== "way" || !e.geometry) continue;
@@ -178,6 +187,9 @@ for (const [text, name] of [["Jubilee Gardens", "Jubilee Gardens"], ["Potters Fi
 for (const n of ["Westminster Bridge", "Waterloo Bridge", "Blackfriars Bridge", "Millennium Bridge", "London Bridge"]) L(n, "area", n);
 labels.push({ text: "River Thames", kind: "water", point: [-0.1005, 51.5086] });
 
+// The Eye: 120 m across, 32 capsules, 135 m to the top. It really turns once in 30 minutes; the map
+// runs it once every two minutes so the movement shows.
+const wheels = eyeRing ? [{ a: eyeRing[0].map((v, i) => r6((v + eyeRing[1][i]) / 2)), b: eyeRing[2].map((v, i) => r6((v + eyeRing[3][i]) / 2)), land: [r6(eyeC[0] + 0.001), eyeC[1]], radius: 60, hub: 72, capsules: 32, period: 120 }] : [];
 const data = {
   slug: "south-bank",
   name: "South Bank",
@@ -191,7 +203,7 @@ const data = {
   units,
   facilities,
   unplaced: [],
-  context: { source: "© OpenStreetMap contributors", roads, buildings, parks, labels },
+  context: { source: "© OpenStreetMap contributors", roads, buildings, parks, labels, wheels },
 };
 fs.writeFileSync(OUT, JSON.stringify(data));
 const byCat = units.reduce((a, u) => ((a[u.category] = (a[u.category] || 0) + 1), a), {});

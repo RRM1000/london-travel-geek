@@ -39,11 +39,15 @@ interface Gasholder {
   centre: LonLat; radius: number; height: number; columns: number; tiers: number; base?: number;
   core?: { centre: LonLat; radius: number; height: number }; park?: boolean;
 }
+/** An observation wheel: a and b are the two ends of its footprint along the rim, land is a point on the
+ *  side its A-frame stands. period is seconds per turn in the animation. */
+interface Wheel { a: LonLat; b: LonLat; land: LonLat; radius: number; hub: number; capsules: number; period: number }
 interface VenueContext {
   roads?: ContextRoad[]; rail?: { line: LonLat[]; bridge?: boolean }[]; labels?: ContextLabel[];
   /** Parks, gardens and grass, drawn flat under the streets on every view. */
   parks?: { kind: "park" | "grass" | "wood"; polygon: LonLat[]; holes?: LonLat[][] }[];
   buildings?: ContextBuilding[]; surfaces?: ContextSurface[]; tris?: ContextTri[]; walls?: ContextWall[]; gasholders?: Gasholder[];
+  wheels?: Wheel[];
 }
 interface VenueData {
   slug: string; name: string; levels: Level[]; outlines: Outline[];
@@ -394,7 +398,8 @@ export function mountVenueMap(root: HTMLElement) {
   const massGroup = new THREE.Group(), footGroup = new THREE.Group();
   massGroup.visible = false;
   scene.add(massGroup, footGroup);
-  if (ctx && (ctx.buildings?.length || ctx.surfaces?.length || ctx.walls?.length || ctx.gasholders?.length)) {
+  const spins: { g: THREE.Group; period: number }[] = [];
+  if (ctx && (ctx.buildings?.length || ctx.surfaces?.length || ctx.walls?.length || ctx.gasholders?.length || ctx.wheels?.length)) {
     const MAT: Record<Material3D, THREE.Material> = {
       slate: new THREE.MeshStandardMaterial({ color: "#6d737a", roughness: 0.62, metalness: 0.1, side: THREE.FrontSide }),
       brick: new THREE.MeshStandardMaterial({ color: "#b47c5a", roughness: 0.95, side: THREE.DoubleSide }),
@@ -568,7 +573,8 @@ export function mountVenueMap(root: HTMLElement) {
       for (const b of list) {
         if (b.polygon.length < 4) continue;
         const mat = (b.material ?? "").toLowerCase();
-        const kind: Kind = mat.includes("brick") ? "brick" : mat.includes("glass") || mat.includes("metal") || b.height >= 40 ? "glass" : "stone";
+        // A stated stone or concrete wins over height, so Tower Bridge is not drawn as an office tower.
+        const kind: Kind = mat.includes("brick") ? "brick" : /stone|granite|concrete|masonry|plaster/.test(mat) ? "stone" : mat.includes("glass") || mat.includes("metal") || mat.includes("steel") || b.height >= 40 ? "glass" : "stone";
         if (!walls.has(kind)) walls.set(kind, { pos: [], uv: [], col: [] });
         const w = walls.get(kind)!;
         const col = tint(kind === "brick" ? undefined : b.colour, kind);
@@ -692,6 +698,59 @@ export function mountVenueMap(root: HTMLElement) {
       m.castShadow = m.receiveShadow = true;
       massGroup.add(m);
     }
+  }
+
+  // Observation wheels: rim, cables, capsules and hub turning on an A-frame.
+  for (const w of ctx?.wheels ?? []) {
+    const pa = proj(w.a), pb = proj(w.b), pl = proj(w.land);
+    const c = pa.clone().add(pb).multiplyScalar(0.5), d = pb.clone().sub(pa).normalize();
+    const holder = new THREE.Group();
+    holder.position.set(c.x, w.hub, c.y);
+    const th = Math.atan2(-d.y, d.x);
+    holder.rotation.y = th;
+    // Local z is the axle; the A-frame stands on the land side of it.
+    const side = Math.sign((pl.x - c.x) * Math.sin(th) + (pl.y - c.y) * Math.cos(th)) || 1;
+    const steel = new THREE.MeshStandardMaterial({ color: "#e9ecee", roughness: 0.35, metalness: 0.6 });
+    const spin = new THREE.Group();
+    const R = w.radius;
+    for (const [z, tube, rr] of [[0, 0.9, R], [2.6, 0.45, R - 2.2], [-2.6, 0.45, R - 2.2]] as const) {
+      const t = new THREE.Mesh(new THREE.TorusGeometry(rr, tube, 8, 128), steel);
+      t.position.z = z; t.castShadow = true; spin.add(t);
+    }
+    const cable: number[] = [];
+    for (let i = 0; i < 64; i++) {
+      const a = (i / 64) * Math.PI * 2, z = i % 2 ? 7 : -7;
+      cable.push(0, 0, z, Math.cos(a) * (R - 2.2), Math.sin(a) * (R - 2.2), z * 0.37);
+    }
+    for (let i = 0; i < 96; i++) {
+      const a = (i / 96) * Math.PI * 2, b = ((i + 1) / 96) * Math.PI * 2;
+      cable.push(Math.cos(a) * R, Math.sin(a) * R, 0, Math.cos(b) * (R - 2.2), Math.sin(b) * (R - 2.2), i % 2 ? 2.6 : -2.6);
+    }
+    const cg = new THREE.BufferGeometry(); cg.setAttribute("position", new THREE.Float32BufferAttribute(cable, 3));
+    spin.add(new THREE.LineSegments(cg, new THREE.LineBasicMaterial({ color: "#b9c0c6" })));
+    const glass = new THREE.MeshStandardMaterial({ color: "#cfe6f2", roughness: 0.1, metalness: 0.3 });
+    const pod = new THREE.SphereGeometry(1, 16, 10); pod.scale(2.1, 2.1, 4.2);
+    for (let i = 0; i < w.capsules; i++) {
+      const a = (i / w.capsules) * Math.PI * 2, m = new THREE.Mesh(pod, glass);
+      m.position.set(Math.cos(a) * (R + 2.4), Math.sin(a) * (R + 2.4), 0); m.castShadow = true; spin.add(m);
+    }
+    holder.add(spin);
+    const hubG = new THREE.CylinderGeometry(2.4, 2.4, 18, 20); hubG.rotateX(Math.PI / 2);
+    holder.add(new THREE.Mesh(hubG, steel));
+    // The A-frame: two legs from the bank, splayed along the rim, meeting at the ends of the hub.
+    for (const sx of [-1, 1]) {
+      const from = new THREE.Vector3(sx * 0.62 * R, -w.hub, side * 0.55 * R), to = new THREE.Vector3(0, 0, side * 8);
+      const len = from.distanceTo(to), leg = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.8, len, 10), steel);
+      leg.position.copy(from).add(to).multiplyScalar(0.5);
+      leg.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), to.clone().sub(from).normalize());
+      leg.castShadow = true; holder.add(leg);
+    }
+    massGroup.add(holder);
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduce) spins.push({ g: spin, period: w.period });
+    // Street level: the rim seen from above, a thin bar along the river.
+    const bar = new THREE.PlaneGeometry(2 * R + 8, 9); bar.rotateX(-Math.PI / 2); bar.rotateY(th); bar.translate(c.x, -0.85, c.y);
+    footGroup.add(new THREE.Mesh(bar, new THREE.MeshBasicMaterial({ color: "#9aa3aa" })));
   }
 
   // ---- units ----
@@ -1461,6 +1520,7 @@ export function mountVenueMap(root: HTMLElement) {
       const k = (now % 2000) / 2000;
       meRing.scale.setScalar(1 + 0.12 * Math.sin(k * Math.PI * 2));
     }
+    for (const sp of spins) sp.g.rotation.z = -((now / 1000) / sp.period) * Math.PI * 2;
     needle.style.transform = `rotate(${controls.getAzimuthalAngle()}rad)`;
     if (labelsDirty) updateLabels();
     renderer.render(scene, camera);
