@@ -3,14 +3,15 @@
 // candidates for an agent to read. Free: plain fetches, no APIs. Nothing here decides what
 // is an event worth listing; it finds where to look. Same shape as discover-food-deals.mjs.
 //
-//   node scripts/discover-events.mjs --from=data/events-crawl/sites-all.json [--limit=N] [--out=...]
+//   node scripts/discover-events.mjs --from=data/events-crawl/sites-all.json,data/events-crawl/sites-areas.json [--limit=N] [--out=...]
 //
 // --from is a JSON list of {slug, name, category, recommended, url}, read from the database.
 import fs from "node:fs";
 
 const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1];
-const FROM = arg("from") ?? "data/events-crawl/sites-all.json";
+// sites-areas.json is the hand-kept list of area, BID and estate sites (Soho, London Bridge, Waterloo...).
+const FROM = arg("from") ?? "data/events-crawl/sites-all.json,data/events-crawl/sites-areas.json";
 const OUT = arg("out") ?? "data/events-crawl/candidates.json";
 const LIMIT = Number(arg("limit") ?? Infinity);
 const CONCURRENCY = 8;
@@ -98,7 +99,7 @@ async function crawl(site) {
 
 // One crawl per site: several places can share a homepage. Recommended places first.
 const byHost = new Map();
-for (const s of JSON.parse(fs.readFileSync(FROM, "utf8")).sort((a, b) => (b.recommended ? 1 : 0) - (a.recommended ? 1 : 0))) {
+for (const s of FROM.split(",").flatMap((f) => JSON.parse(fs.readFileSync(f, "utf8"))).sort((a, b) => (b.recommended ? 1 : 0) - (a.recommended ? 1 : 0))) {
   let key;
   try { key = new URL(s.url).hostname.replace(/^www\./, "") + new URL(s.url).pathname.replace(/\/$/, ""); } catch { continue; }
   if (!byHost.has(key)) byHost.set(key, { ...s, url: s.url.trim(), alsoSlugs: [] });

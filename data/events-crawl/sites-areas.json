@@ -1,0 +1,233 @@
+[
+ {
+  "slug": "area-aldgate",
+  "name": "Aldgate",
+  "category": "area",
+  "recommended": true,
+  "url": "https://aldgateconnect.london/"
+ },
+ {
+  "slug": "area-angel",
+  "name": "Angel London",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.angellondon.co.uk/"
+ },
+ {
+  "slug": "area-baker-street",
+  "name": "Baker Street Quarter",
+  "category": "area",
+  "recommended": true,
+  "url": "https://bakerstreetq.co.uk/"
+ },
+ {
+  "slug": "area-bankside",
+  "name": "Bankside (Better Bankside)",
+  "category": "area",
+  "recommended": true,
+  "url": "https://betterbankside.co.uk/"
+ },
+ {
+  "slug": "area-battersea-power-station",
+  "name": "Battersea Power Station",
+  "category": "area",
+  "recommended": true,
+  "url": "https://batterseapowerstation.co.uk/"
+ },
+ {
+  "slug": "area-bond-street",
+  "name": "Bond Street",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.bondstreet.co.uk/"
+ },
+ {
+  "slug": "area-brent-cross",
+  "name": "Brent Cross Town",
+  "category": "area",
+  "recommended": true,
+  "url": "https://brentcrosstown.co.uk/"
+ },
+ {
+  "slug": "area-brixton",
+  "name": "Brixton",
+  "category": "area",
+  "recommended": true,
+  "url": "https://brixtonbid.co.uk/"
+ },
+ {
+  "slug": "area-broadgate",
+  "name": "Broadgate",
+  "category": "area",
+  "recommended": true,
+  "url": "https://broadgate.co.uk/"
+ },
+ {
+  "slug": "area-camden-town",
+  "name": "Camden Town Unlimited",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.camdentownunlimited.com/"
+ },
+ {
+  "slug": "area-chinatown",
+  "name": "Chinatown London",
+  "category": "area",
+  "recommended": true,
+  "url": "https://chinatown.co.uk/en/"
+ },
+ {
+  "slug": "area-elephant-park",
+  "name": "Elephant Park",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.elephantpark.co.uk/"
+ },
+ {
+  "slug": "area-fitzrovia",
+  "name": "Fitzrovia Partnership",
+  "category": "area",
+  "recommended": true,
+  "url": "https://fitzroviapartnership.com/"
+ },
+ {
+  "slug": "area-fleet-street",
+  "name": "Fleet Street Quarter",
+  "category": "area",
+  "recommended": true,
+  "url": "https://fleetstreetquarter.co.uk/"
+ },
+ {
+  "slug": "area-hammersmith",
+  "name": "Hammersmith",
+  "category": "area",
+  "recommended": true,
+  "url": "https://hammersmithlondon.co.uk/"
+ },
+ {
+  "slug": "area-hays-galleria",
+  "name": "Hay's Galleria / London Bridge City",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.londonbridgecity.co.uk/"
+ },
+ {
+  "slug": "area-kings-road",
+  "name": "King's Road / Duke of York Square",
+  "category": "area",
+  "recommended": true,
+  "url": "https://dukeofyorksquare.com/"
+ },
+ {
+  "slug": "area-knightsbridge",
+  "name": "Knightsbridge",
+  "category": "area",
+  "recommended": true,
+  "url": "https://knightsbridgepartnership.com/"
+ },
+ {
+  "slug": "area-leicester-square",
+  "name": "Leicester Square",
+  "category": "area",
+  "recommended": true,
+  "url": "https://leicestersquare.london/"
+ },
+ {
+  "slug": "area-london-bridge",
+  "name": "London Bridge (Team London Bridge)",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.teamlondonbridge.co.uk/"
+ },
+ {
+  "slug": "area-marylebone",
+  "name": "Marylebone Village",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.marylebonevillage.com/"
+ },
+ {
+  "slug": "area-new-west-end",
+  "name": "New West End Company",
+  "category": "area",
+  "recommended": true,
+  "url": "https://newwestend.com/"
+ },
+ {
+  "slug": "area-oxford-street",
+  "name": "Oxford Street",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.oxfordstreet.co.uk/"
+ },
+ {
+  "slug": "area-regent-street",
+  "name": "Regent Street",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.regentstreetonline.com/"
+ },
+ {
+  "slug": "area-royal-docks",
+  "name": "Royal Docks",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.royaldocks.london/"
+ },
+ {
+  "slug": "area-sloane-street",
+  "name": "Sloane Street",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.sloanestreet.co.uk/"
+ },
+ {
+  "slug": "area-soho",
+  "name": "Soho and Carnaby (This Is Soho)",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.thisissoho.co.uk/"
+ },
+ {
+  "slug": "area-st-katharine-docks",
+  "name": "St Katharine Docks",
+  "category": "area",
+  "recommended": true,
+  "url": "https://www.skdocks.co.uk/"
+ },
+ {
+  "slug": "area-vauxhall",
+  "name": "Vauxhall One",
+  "category": "area",
+  "recommended": true,
+  "url": "https://vauxhallone.co.uk/"
+ },
+ {
+  "slug": "area-victoria",
+  "name": "Victoria BID",
+  "category": "area",
+  "recommended": true,
+  "url": "https://london-hq.co.uk/"
+ },
+ {
+  "slug": "area-waterloo",
+  "name": "Waterloo (We Are Waterloo)",
+  "category": "area",
+  "recommended": true,
+  "url": "https://wearewaterloo.co.uk/"
+ },
+ {
+  "slug": "area-wembley-park",
+  "name": "Wembley Park",
+  "category": "area",
+  "recommended": true,
+  "url": "https://wembleypark.com/"
+ },
+ {
+  "slug": "area-white-city",
+  "name": "White City",
+  "category": "area",
+  "recommended": true,
+  "url": "https://whitecityplace.com/"
+ }
+]
