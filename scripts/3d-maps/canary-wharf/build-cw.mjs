@@ -84,6 +84,9 @@ for (const e of osm) {
 // their real outlines and levels. OSM keeps what lies outside them, such as West India Quay.
 const lm = loadLivingMap("lm-cw.json", inBox);
 const insideEstate = (p) => lm.regions.some((r) => inRing(p, r));
+// The estate's names that readers would not search for.
+const RENAME = { "MMy Wood Wharf": "Mercato Metropolitano Wood Wharf" };
+for (const u of lm.units) if (RENAME[u.name]) u.name = RENAME[u.name];
 const norm = (s) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
 const lmNames = new Set(lm.units.map((u) => norm(u.name)));
 // West India Quay sits inside the estate's boundary, but the estate map holds almost none of its

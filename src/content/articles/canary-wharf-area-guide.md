@@ -199,7 +199,7 @@ The DLR runs overhead on its viaduct.
 | **Crossrail Place food court** | Mixed | ££ | Under the roof garden; quick and covered |
 | **West India Quay arches** | Chain restaurants | ££ | Waterside, open at weekends |
 | **The Gun** | Historic riverside pub | ££ | Fifteen minutes east on the Thames; old, with a garden over the river |
-| **Mercato Metropolitano** | Food hall | £ | 10 George Street, Wood Wharf; the budget option, open since 2022 |
+| **Mercato Metropolitano** | Food hall | £ | 6 George Street, Wood Wharf; the budget option, open since 2022 |
 | **Fairgame** | Games and street food | ££ | Fisherman's Walk; open to 1am Fridays and Saturdays |
 | **Big Easy / Roka** | Various | ££ | Crossrail Place; busy at weekends |
 
