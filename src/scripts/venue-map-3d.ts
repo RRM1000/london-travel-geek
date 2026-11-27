@@ -1108,6 +1108,28 @@ export function mountVenueMap(root: HTMLElement) {
     b.innerHTML = `<i></i>${esc(c)}`;
     catBar.append(b);
   }
+  // Arrows either side of the chip row, so the chips past the edge can be reached without a trackpad.
+  const arrows = (["prev", "next"] as const).map((dir) => {
+    const a = document.createElement("button");
+    a.type = "button";
+    a.className = `vm-cats-arrow vm-cats-arrow--${dir}`;
+    a.setAttribute("aria-label", dir === "next" ? "More categories" : "Previous categories");
+    a.innerHTML = dir === "next" ? "&#8250;" : "&#8249;";
+    a.addEventListener("click", () => catBar.scrollBy({ left: (dir === "next" ? 1 : -1) * catBar.clientWidth * 0.7, behavior: "smooth" }));
+    catBar.after(a);
+    return a;
+  });
+  const syncArrows = () => {
+    const max = catBar.scrollWidth - catBar.clientWidth;
+    const atStart = catBar.scrollLeft <= 2, atEnd = catBar.scrollLeft >= max - 2;
+    arrows[0].hidden = atStart;
+    arrows[1].hidden = atEnd;
+    catBar.classList.toggle("vm-cats--fade-l", !atStart);
+    catBar.classList.toggle("vm-cats--fade-r", !atEnd);
+  };
+  catBar.addEventListener("scroll", syncArrows, { passive: true });
+  new ResizeObserver(syncArrows).observe(catBar);
+  syncArrows();
   catBar.addEventListener("click", (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-cat]");
     if (!b) return;

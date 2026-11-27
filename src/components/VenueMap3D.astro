@@ -154,7 +154,14 @@ const resultsId = `vm-results-${data.slug}`;
   .vm-pill-btn[aria-pressed="true"] { background: var(--vm-ink); color: #fff !important; }
 
   /* Category chips */
-  .vm-cats { position: absolute; z-index: 5; top: 70px; left: 12px; right: 72px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; mask-image: linear-gradient(90deg, #000 88%, transparent); }
+  .vm-cats { position: absolute; z-index: 5; top: 70px; left: 12px; right: 72px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; }
+  .vm-cats--fade-r { mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); }
+  .vm-cats--fade-l { mask-image: linear-gradient(90deg, transparent, #000 44px); }
+  .vm-cats--fade-l.vm-cats--fade-r { mask-image: linear-gradient(90deg, transparent, #000 44px, #000 calc(100% - 44px), transparent); }
+  .vm-cats-arrow { position: absolute; z-index: 6; top: 72px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0 0 3px; border: 0; border-radius: 50%; background: #fff; color: #18212c; font-size: 22px; line-height: 1; box-shadow: 0 1px 2px rgb(24 33 44 / 0.12), 0 2px 8px rgb(24 33 44 / 0.14); cursor: pointer; }
+  .vm-cats-arrow[hidden] { display: none; }
+  .vm-cats-arrow--prev { left: 12px; }
+  .vm-cats-arrow--next { right: 74px; }
   .vm-cats::-webkit-scrollbar { display: none; }
   .vm-chip { flex: none; display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px 7px 10px; border: 0; border-radius: 999px; background: rgb(255 255 255 / 0.94); box-shadow: 0 1px 2px rgb(24 33 44 / 0.08), 0 2px 8px rgb(24 33 44 / 0.08); font-size: 0.84rem !important; font-weight: 500 !important; white-space: nowrap; cursor: pointer; }
   .vm-chip i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
@@ -285,6 +292,9 @@ const resultsId = `vm-results-${data.slug}`;
     .vm-pill-btn { width: 46px; height: 46px; padding: 0; justify-content: center; }
     .vm-pill-btn span { display: none; }
     .vm-cats { top: 62px; left: 8px; right: 64px; }
+    .vm-cats-arrow { top: 64px; }
+    .vm-cats-arrow--prev { left: 8px; }
+    .vm-cats-arrow--next { right: 66px; }
     .vm-level-name { top: 104px; left: 8px; }
     .vm-levels { top: 62px; right: 8px; }
     .vm-level { width: 46px; height: 40px; }

@@ -1,0 +1,10 @@
+[
+  { "unit": "Museum of London Docklands", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Sea Lanes", "anchor": "#top-sights-and-activities", "kind": "do" },
+  { "unit": "Fairgame", "anchor": "#top-sights-and-activities", "kind": "do" },
+  { "unit": "Hawksmoor Wood Wharf", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Ivy in the Park", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Big Easy", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "ROKA", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Directors Box", "anchor": "#where-to-eat-and-drink", "kind": "food" }
+]
