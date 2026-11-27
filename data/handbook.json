@@ -45,7 +45,7 @@
     "Food deals hub nav: the 'Deals' menu is capped at four, so 'Off-peak restaurant apps' was swapped for 'Food deals'. Keep, or restore and drop another?",
     "Push when ready: ltg-nov-dates and cbg-nov-weak (built and spot-checked, not pushed). ltg-food-deals went live on 12 Nov.",
     "Apply to TodayTix on impact.com (programme 20944, rated a strong fit for Theatre Geek); check City Break Geek is listed as a website in the CJ account.",
-    "Mediavine launch (application 18393): reply to Jacob that the sidebar is no longer sticky; in the dashboard finish ads.txt swap, Payment Profile, Privacy Policy link, GA4 connection and the consent platform; check the application domain reads londontravelgeek.com, not .co.uk.",
+    "Mediavine launch (application 18393): reply to Jacob that the sidebar is no longer sticky; in the dashboard finish ads.txt swap, Payment Profile, Privacy Policy link, GA4 connection and the consent platform; check the application domain reads londontravelgeek.co.uk, not .com.",
     "ltg-black-friday branch (993bc93b, 775f7dae) still to push, before Black Friday week.",
     "Display ads, Journey by Mediavine: accepted 30 Oct. Send the ad script code and the ads.txt file (or redirect link) from the Mediavine dashboard, then the install can start.",
     "Spot-check two or three Ticketmaster links added on the October guide and the jazz festival page (Ticketmaster blocks our scripts, so they came from the listings feed unopened).",

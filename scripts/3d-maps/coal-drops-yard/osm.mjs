@@ -1,6 +1,6 @@
 // OSM around Coal Drops Yard: buildings and parts with heights, water, roads, rail, parks.
 import fs from "node:fs";
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const bbox = "51.5325,-0.1315,51.5398,-0.1205";
 const q = `[out:json][timeout:90];
 (

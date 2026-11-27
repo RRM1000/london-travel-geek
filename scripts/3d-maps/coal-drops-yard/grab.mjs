@@ -3,7 +3,7 @@
 import { VectorTile } from "@mapbox/vector-tile";
 import Pbf from "pbf";
 import fs from "node:fs";
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const z = Number(process.argv[2]);
 const out = process.argv[3];
 const BOX = { s: 51.5332, n: 51.5392, w: -0.1305, e: -0.1215 };

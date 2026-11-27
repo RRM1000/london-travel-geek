@@ -46,7 +46,7 @@ const PAGES = path.join(CACHE, "pages");
 const OUT = path.join(ROOT, "data", "first-table");
 const DEALS = path.join(ROOT, "data", "food-deals", "deals.json");
 const SNAPSHOT = path.join(ROOT, "data", "snapshot-restaurants-v2.json");
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const SITEMAP = "https://www.firsttable.co.uk/sitemap-restaurants.xml";
 const REFRESH_DAYS = 45;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

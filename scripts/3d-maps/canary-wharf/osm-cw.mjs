@@ -1,7 +1,7 @@
 // Canary Wharf and West India Quay from OpenStreetMap: buildings with heights, docks, streets,
 // shops and restaurants with their levels, indoor mall features, stations.
 import fs from "node:fs";
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const b = "51.4985,-0.0290,51.5090,-0.0120";
 const q = `[out:json][timeout:120];
 (

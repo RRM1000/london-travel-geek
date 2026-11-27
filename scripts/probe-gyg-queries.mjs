@@ -32,7 +32,7 @@ async function probe(q) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const res = await fetch(url, {
-        headers: { "User-Agent": UA, Referer: "https://londontravelgeek.com/" },
+        headers: { "User-Agent": UA, Referer: "https://londontravelgeek.co.uk/" },
         signal: AbortSignal.timeout(45000),
       });
       const html = await res.text();

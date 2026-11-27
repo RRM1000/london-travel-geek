@@ -1,6 +1,6 @@
 // Green spaces (parks, gardens, nature reserve, grass) and the two main-line stations round Coal Drops Yard.
 import fs from "node:fs";
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const b = "51.5310,-0.1320,51.5400,-0.1205";
 const q = `[out:json][timeout:90];
 (

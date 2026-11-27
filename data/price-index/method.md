@@ -6,7 +6,7 @@ Rules for every month:
 
 - Same sample, same source URL, same price definition. If a venue drops out (closes, blocks, stops publishing), record it under `dropped` and compare the remaining like-for-like sample, not the new median against the old.
 - Primary sources only: the operator's own price list, menu or fares page. No blogs, aggregators or delivery apps.
-- curl or Node fetch with User-Agent `LondonTravelGeek/1.0 (+https://londontravelgeek.com)`. A site that returns 403 or a bot check is dropped, not worked around.
+- curl or Node fetch with User-Agent `LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)`. A site that returns 403 or a bot check is dropped, not worked around.
 - Every data point carries its source URL and read date. Name the file `YYYY-MM.json`.
 - Adult, full price, no membership, no donation, booking fees excluded unless stated.
 

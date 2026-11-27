@@ -8,7 +8,7 @@
 // --from is a JSON list of {slug, name, category, recommended, url}, read from the database.
 import fs from "node:fs";
 
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1];
 // sites-areas.json is the hand-kept list of area, BID and estate sites (Soho, London Bridge, Waterloo...).
 const FROM = arg("from") ?? "data/events-crawl/sites-all.json,data/events-crawl/sites-areas.json";

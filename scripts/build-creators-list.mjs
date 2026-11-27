@@ -15,7 +15,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace
 const OUT = path.join(ROOT, 'data/creators.json');
 const CACHE = path.join(ROOT, 'data/creators-oembed-cache.json');
 const DRY = process.argv.includes('--dry-run');
-const UA = 'LondonTravelGeek/1.0 (https://www.londontravelgeek.com)';
+const UA = 'LondonTravelGeek/1.0 (https://www.londontravelgeek.co.uk)';
 
 // Topics that are not food or drink: their creators stay out of this list.
 const NOT_FOOD = /^(autumn-leaves|hotels-.*|karaoke|general-sights|museums|walks)$/;

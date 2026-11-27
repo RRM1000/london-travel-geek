@@ -8,7 +8,7 @@
 // data/food-deals/chains.json. Writes data/food-deals/candidates.json.
 import fs from "node:fs";
 
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=")[1];
 // --wave=N crawls only the chains added in that wave, into their own file.
 const WAVE = arg("wave");

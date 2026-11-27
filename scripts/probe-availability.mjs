@@ -43,7 +43,7 @@ async function probe(r) {
   for (let a = 0; a < 3; a++) {
     try {
       const res = await fetch(url, {
-        headers: { "User-Agent": UA, Referer: "https://londontravelgeek.com/" },
+        headers: { "User-Agent": UA, Referer: "https://londontravelgeek.co.uk/" },
         signal: AbortSignal.timeout(45000),
       });
       const html = await res.text();

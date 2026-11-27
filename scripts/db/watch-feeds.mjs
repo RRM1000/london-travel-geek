@@ -10,7 +10,7 @@ import { decode, loadMatchers, queueRow, upsertQueue } from "./tagging.mjs";
 const days = Number(process.argv[process.argv.indexOf("--days") + 1]) || 30;
 const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
 const today = new Date().toISOString().slice(0, 10);
-const UA = { "user-agent": "Mozilla/5.0 (compatible; LondonTravelGeek/1.0; +https://londontravelgeek.com)", accept: "text/html,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.8" };
+const UA = { "user-agent": "Mozilla/5.0 (compatible; LondonTravelGeek/1.0; +https://londontravelgeek.co.uk)", accept: "text/html,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.8" };
 const LONDON_SITE = /london|ldn|soho|hackney|shoreditch|peckham|islington|camden|brixton|hotdinners|timeout|standard\.co\.uk|thenudge|secretldn/i;
 
 async function get(url, ms = 15000) {

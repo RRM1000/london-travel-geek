@@ -1,6 +1,6 @@
 // Fetch the canal and gasholder multipolygons with member geometry, plus gasholder ways nearby.
 import fs from "node:fs";
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const q = `[out:json][timeout:90];
 (relation(3297055); relation(16139881); relation(7972217);)->.r; (.r; way(r.r);
  way["man_made"~"gasometer|gas_holder"](51.5325,-0.1315,51.5398,-0.1205);

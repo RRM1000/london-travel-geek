@@ -15,7 +15,7 @@ import fs from "node:fs";
 import { connect } from "./lib.mjs";
 
 const WRITE = process.argv.includes("--write");
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 // Geocodes checked by eye and found wrong (Temper's City branch resolves to its Covent Garden site).
 const SKIP = new Set(["Temper|City"]);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

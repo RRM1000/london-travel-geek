@@ -33,7 +33,7 @@ const query = `[out:json][timeout:120];area["boundary"="administrative"]["name"=
 let res;
 for (let i = 1; ; i++) {
   res = await fetch(["https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter","https://maps.mail.ru/osm/tools/overpass/api/interpreter"][(i - 1) % 3], { method: "POST",
-    headers: { "content-type": "application/x-www-form-urlencoded", "user-agent": "LondonTravelGeek/1.0 (+https://londontravelgeek.com)" },
+    headers: { "content-type": "application/x-www-form-urlencoded", "user-agent": "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)" },
     body: "data=" + encodeURIComponent(query) });
   if (res.ok) break;
   if (i >= 3) throw new Error(`Overpass ${res.status}`);

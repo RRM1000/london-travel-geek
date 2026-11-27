@@ -11,7 +11,7 @@ import fs from "node:fs";
 
 const OUT = "data/deal-locations.json";
 const DIR = "data/other-deals/";
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const REFRESH = process.argv.includes("--refresh");
 const NOT_A_PLACE = new Set(["CEA Card", "BFI"]);
 // OpenStreetMap's name where ours differs.

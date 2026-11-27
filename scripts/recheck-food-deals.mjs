@@ -9,7 +9,7 @@
 // changed ones with "recheck": "changed" so they are re-extracted before they are reused.
 import fs from "node:fs";
 
-const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.com)";
+const UA = "LondonTravelGeek/1.0 (+https://londontravelgeek.co.uk)";
 const on = process.argv.find((a) => a.startsWith("--on="))?.slice(5) ?? new Date().toISOString().slice(0, 10);
 const apply = process.argv.includes("--apply");
 const deals = JSON.parse(fs.readFileSync("data/food-deals/deals.json", "utf8"));
