@@ -12,7 +12,7 @@ const closed = (r) => r.length >= 4 && r[0][0] === r[r.length - 1][0] && r[0][1]
 const cen = (r) => { const n = closed(r) ? r.length - 1 : r.length; let x = 0, y = 0; for (let i = 0; i < n; i++) { x += r[i][0]; y += r[i][1]; } return [r7(x / n), r7(y / n)]; };
 
 // The estate and West India Quay, the Ledger Building at its north-west corner.
-const BOX = { w: -0.0275, e: -0.0135, s: 51.4995, n: 51.5085 };
+const BOX = { w: -0.0275, e: -0.0110, s: 51.4995, n: 51.5085 };
 const inBox = ([x, y]) => x >= BOX.w && x <= BOX.e && y >= BOX.s && y <= BOX.n;
 const ptOf = (e) => (e.type === "node" ? [r7(e.lon), r7(e.lat)] : e.geometry ? cen(ring(e)) : e.center ? [r7(e.center.lon), r7(e.center.lat)] : null);
 
@@ -86,7 +86,12 @@ const lm = loadLivingMap("lm-cw.json", inBox);
 const insideEstate = (p) => lm.regions.some((r) => inRing(p, r));
 const norm = (s) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
 const lmNames = new Set(lm.units.map((u) => norm(u.name)));
-const osmKept = units.filter((u) => !insideEstate(u.point) && !lmNames.has(norm(u.name)));
+// West India Quay sits inside the estate's boundary, but the estate map holds almost none of its
+// bars and restaurants. There OSM keeps any unit that is not inside (or right on top of) an estate unit.
+const WIQ = (p) => p[1] > 51.5066 && p[0] < -0.0205;
+const near = (a, b) => Math.hypot((a[0] - b[0]) * 69400, (a[1] - b[1]) * 111300) < 12;
+const lmNear = (p) => lm.units.some((l) => (l.polygon && inRing(p, l.polygon)) || (l.point && near(l.point, p)));
+const osmKept = units.filter((u) => !lmNames.has(norm(u.name)) && (!insideEstate(u.point) || (WIQ(u.point) && !lmNear(u.point))));
 const osmDropped = units.length - osmKept.length;
 units.length = 0;
 units.push(...lm.units, ...osmKept);
@@ -163,10 +168,21 @@ for (const e of osm) if (e.type === "way" && T(e)["building:part"] && e.geometry
 for (const e of osm) {
   const t = T(e);
   if (e.type !== "way" || !e.geometry || !(t.building || t["building:part"])) continue;
-  if (t.building === "roof" || t.location === "underground" || (t.layer && parseInt(t.layer, 10) < 0)) continue;
+  if (t.building === "roof" || t.location === "underground" || (t.layer && parseInt(t.layer, 10) < 0 && t.location !== "surface")) continue;
   const r = ring(e); if (!closed(r) || !inBox(cen(r))) continue;
   const base = parseFloat(t.min_height) || (parseFloat(t["building:min_level"]) || 0) * 3.6;
   buildings.push({ ...(t.name ? { name: t.name } : {}), height: Math.max(H(t), base + 3), base, polygon: r, ...(t["building:colour"] ? { colour: t["building:colour"] } : {}), ...(t["building:material"] ? { material: t["building:material"] } : {}), ...(t["roof:colour"] ? { roof: t["roof:colour"] } : {}) });
+}
+// The Crossrail Place roof garden sits on top of the building, so a ground-level park would be hidden
+// under it: colour the roof green instead.
+{
+  const rg = osm.find((e) => T(e).name === "Crossrail Place Roof Garden" && e.geometry);
+  if (rg) {
+    const gr = ring(rg);
+    let n = 0;
+    for (const b of buildings) if (gr.some((p) => inRing(p, b.polygon)) || b.polygon.some((p) => inRing(p, gr))) { b.roof = "#6fae5a"; n++; }
+    console.log("roof garden roofs:", n);
+  } else console.log("no roof garden polygon");
 }
 // A building outline with parts inside it draws twice; keep the parts and drop the shell where OSM marks it.
 const parks = [];

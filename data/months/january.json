@@ -136,6 +136,19 @@
       "verified": "2026-11-04",
       "verifiedNote": "Read from the League's own fixtures feed on 4 November 2026.",
       "internalLink": "/articles/premier-league-tickets-london/"
+    },
+    {
+      "id": "winter-lights-canary-wharf",
+      "name": "Winter Lights, Canary Wharf",
+      "what": "A free light-art trail of temporary installations across the Canary Wharf estate after dark, with no booking. The 2027 theme is RE(IMAGINE).",
+      "dateRule": "Second half of January. 2027: Tuesday 19 to Saturday 30 January, nightly about 5pm to 10pm.",
+      "typical": "19 to 30 January",
+      "area": "Canary Wharf",
+      "price": "Free",
+      "booking": "No booking.",
+      "official": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+      "verified": "2026-11-27",
+      "internalLink": "/articles/canary-wharf-area-guide/"
     }
   ],
   "notInJanuary": [
@@ -177,13 +190,6 @@
     }
   ],
   "recurringButUnverified": [
-    {
-      "id": "winter-lights-canary-wharf",
-      "name": "Winter Lights, Canary Wharf",
-      "typical": "Second half of January, nightly about 5pm to 10pm, free",
-      "official": "https://www.canarywharf.com/whats-on/winter-lights/",
-      "reason": "No 2027 dates read; canarywharf.com does not return to curl."
-    },
     {
       "id": "burns-night",
       "name": "Burns Night, 25 January",

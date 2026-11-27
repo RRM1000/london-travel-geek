@@ -158,6 +158,8 @@ East, the newest part of the estate: residential, not corporate, so it keeps goi
 
 The **boardwalk** runs along the dock edge with the waterside restaurants on it, and there is a floating lido and a padel club on the water.
 
+The [Troubadour Canary Wharf Theatre](https://www.troubadourtheatres.com/canary-wharf-theatre) on Charter Street is a 1,200-seat theatre built for *The Hunger Games: On Stage*, which is booking until February 2027.
+
 **This is where to come on a Saturday.** Ten minutes east of Canada Square on foot.
 
 ![Glass-fronted restaurants including a floating Hawksmoor along the Wood Wharf waterside promenade](../../assets/articles/canary-wharf-area-guide/wood-wharf.jpg)

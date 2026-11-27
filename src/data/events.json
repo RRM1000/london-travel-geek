@@ -1,43 +1,7 @@
 {
- "generated": "2026-11-22",
+ "generated": "2026-11-27",
  "count": 175,
  "events": [
-  {
-   "slug": "collectors-showcase-olympia",
-   "name": "Collectors Showcase",
-   "type": "exhibition-convention",
-   "style": "Rare cards, comics and memorabilia under one roof",
-   "venue": "Olympia London (The National Hall)",
-   "startsOn": "2026-11-21",
-   "endsOn": "2026-11-22",
-   "recurring": "annual",
-   "typicalWhen": "Late November, annually",
-   "area": "Olympia",
-   "borough": "Hammersmith and Fulham",
-   "zone": "2",
-   "district": "West",
-   "address": "Hammersmith Road",
-   "postcode": "W14 8UX",
-   "agePolicy": "all-ages",
-   "duration": "A few hours",
-   "price": "£5",
-   "priceBand": "under-20",
-   "booking": "recommended",
-   "indoorOutdoor": "indoor",
-   "stepFree": "yes",
-   "whyGo": "A low-priced, single-focus fair for rare cards, comics and memorabilia, in the smaller National Hall rather than Olympia's main show floor.",
-   "opNote": "In the National Hall.",
-   "goodFor": [
-    "solo",
-    "groups"
-   ],
-   "lists": [
-    "events"
-   ],
-   "website": "https://www.olympia.co.uk/events/collectors-showcase",
-   "annual": true,
-   "notYetOpen": false
-  },
   {
    "slug": "museum-of-the-home-winter-market",
    "name": "Winter Market at the Museum of the Home",
@@ -178,7 +142,7 @@
    ],
    "website": "https://www.olympia.co.uk/events/ideal-home-show-christmas",
    "annual": true,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "coal-drops-yard-mexican-christmas-market",
@@ -214,7 +178,7 @@
    ],
    "website": "https://www.kingscross.co.uk/event/mexican-christmas-market",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "chelsea-physic-garden-christmas-fair",
@@ -252,7 +216,7 @@
    "website": "https://www.chelseaphysicgarden.co.uk/visit/whats-on/christmas-fair/",
    "bookingUrl": "https://www.chelseaphysicgarden.co.uk/visit/whats-on/christmas-fair/",
    "annual": true,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "trafalgar-christmas-tree",
@@ -391,7 +355,7 @@
    "website": "https://www.alexandrapalace.com/whats-on/christmas-at-summit/",
    "bookingUrl": "https://www.alexandrapalace.com/whats-on/christmas-at-summit/",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "eltham-palace-christmas-fair",
@@ -535,7 +499,7 @@
    "website": "https://liaf.org.uk/tickets-venues",
    "bookingUrl": "https://liaf.org.uk/tickets-venues",
    "annual": true,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "sky-garden-moonlight-concert",
@@ -678,7 +642,7 @@
    ],
    "website": "https://www.kingscross.co.uk/event/lower-stable-street-christmas-market",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "film-london-jarman-award-2026-whitechapel",
@@ -749,7 +713,7 @@
    ],
    "website": "https://camdenmarket.com/events/north-yard-festive-nights",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "fan-museum-by-candlelight",
@@ -991,7 +955,7 @@
    "website": "https://www.kingscross.co.uk/event/roller-skating-rink",
    "bookingUrl": "https://christmasremixed.seetickets.com/timeslot/the-remixed-roller-skating-rink",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "sky-garden-12-nights-of-christmas",
@@ -1101,7 +1065,7 @@
    ],
    "website": "https://www.realfoodfestival.co.uk/christmas-markets/",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "ally-pally-santas-grotto",
@@ -1959,7 +1923,7 @@
    ],
    "website": "https://www.kingscross.co.uk/event/kings-cross-winter-market",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "charles-dickens-museum-christmas",
@@ -2626,6 +2590,43 @@
    "notYetOpen": true
   },
   {
+   "slug": "winter-lights-canary-wharf",
+   "name": "Winter Lights",
+   "type": "festival",
+   "style": "Free outdoor light-art trail",
+   "venue": "Across the Canary Wharf estate",
+   "startsOn": "2027-01-19",
+   "endsOn": "2027-01-30",
+   "recurring": "annual",
+   "typicalWhen": "Second half of January, nightly from about 5pm to 10pm",
+   "area": "Canary Wharf",
+   "borough": "Tower Hamlets",
+   "guide": "canary-wharf-area-guide",
+   "zone": "2",
+   "district": "East",
+   "address": "Canada Square",
+   "agePolicy": "all-ages",
+   "duration": "One to two hours",
+   "price": "Free",
+   "priceBand": "free",
+   "booking": "walk-in",
+   "indoorOutdoor": "outdoor",
+   "stepFree": "yes",
+   "whyGo": "Around twenty light installations by international artists, spread across the estate and the dockside after dark, free and with no ticket. The 2027 edition, the eleventh, runs from Tuesday 19 to Saturday 30 January under the theme RE(IMAGINE).",
+   "opNote": "No booking and no entry point - it is a self-guided trail across the whole estate, so arrive at any stop. Busiest at weekends; a weekday evening is much quieter.",
+   "goodFor": [
+    "families",
+    "date",
+    "groups"
+   ],
+   "lists": [
+    "events",
+    "free"
+   ],
+   "annual": true,
+   "notYetOpen": true
+  },
+  {
    "slug": "korea-british-museum",
    "name": "Korea",
    "type": "exhibition",
@@ -3240,7 +3241,7 @@
     "events"
    ],
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "peggy-guggenheim-in-london",
@@ -3588,7 +3589,7 @@
    "website": "https://www.pitzhanger.org.uk/whats-on/exhibitions/",
    "bookingUrl": "https://www.pitzhanger.org.uk/whats-on/exhibitions/",
    "annual": false,
-   "notYetOpen": true
+   "notYetOpen": false
   },
   {
    "slug": "secret-cinema-pirates-caribbean",
@@ -5068,42 +5069,6 @@
    "notYetOpen": false
   },
   {
-   "slug": "winter-lights-canary-wharf",
-   "name": "Winter Lights",
-   "type": "festival",
-   "style": "Free outdoor light-art trail",
-   "venue": "Across the Canary Wharf estate",
-   "recurring": "annual",
-   "typicalWhen": "Second half of January, nightly from about 5pm to 10pm",
-   "area": "Canary Wharf",
-   "borough": "Tower Hamlets",
-   "guide": "canary-wharf-area-guide",
-   "zone": "2",
-   "district": "East",
-   "address": "Canada Square",
-   "agePolicy": "all-ages",
-   "duration": "One to two hours",
-   "price": "Free",
-   "priceBand": "free",
-   "booking": "walk-in",
-   "indoorOutdoor": "outdoor",
-   "stepFree": "yes",
-   "whyGo": "Around twenty light installations by international artists, spread across the estate and the dockside after dark, free and with no ticket. The 2026 edition was the tenth.",
-   "opNote": "No booking and no entry point - it is a self-guided trail across the whole estate, so arrive at any stop. Busiest at weekends; a weekday evening is much quieter.",
-   "goodFor": [
-    "families",
-    "date",
-    "groups"
-   ],
-   "lists": [
-    "events",
-    "free"
-   ],
-   "annual": true,
-   "awaitingDates": true,
-   "notYetOpen": false
-  },
-  {
    "slug": "larger-than-life-wallace-gromit",
    "name": "Larger Than Life: Starring Wallace & Gromit",
    "type": "exhibition",
@@ -5682,6 +5647,41 @@
    ],
    "website": "https://www.musicalcon.co.uk/",
    "bookingUrl": "https://www.musicalcon.co.uk/tickets",
+   "annual": true,
+   "awaitingDates": true,
+   "notYetOpen": false
+  },
+  {
+   "slug": "collectors-showcase-olympia",
+   "name": "Collectors Showcase",
+   "type": "exhibition-convention",
+   "style": "Rare cards, comics and memorabilia under one roof",
+   "venue": "Olympia London (The National Hall)",
+   "recurring": "annual",
+   "typicalWhen": "Late November, annually",
+   "area": "Olympia",
+   "borough": "Hammersmith and Fulham",
+   "zone": "2",
+   "district": "West",
+   "address": "Hammersmith Road",
+   "postcode": "W14 8UX",
+   "agePolicy": "all-ages",
+   "duration": "A few hours",
+   "price": "£5",
+   "priceBand": "under-20",
+   "booking": "recommended",
+   "indoorOutdoor": "indoor",
+   "stepFree": "yes",
+   "whyGo": "A low-priced, single-focus fair for rare cards, comics and memorabilia, in the smaller National Hall rather than Olympia's main show floor.",
+   "opNote": "In the National Hall.",
+   "goodFor": [
+    "solo",
+    "groups"
+   ],
+   "lists": [
+    "events"
+   ],
+   "website": "https://www.olympia.co.uk/events/collectors-showcase",
    "annual": true,
    "awaitingDates": true,
    "notYetOpen": false
