@@ -1083,7 +1083,7 @@ export function mountVenueMap(root: HTMLElement) {
     });
     levelBar.append(p, wrap);
   }
-  if (levels.length < 2) levelBar.hidden = true;
+  if (levels.length < 2 && !massGroup.children.length) levelBar.hidden = true;
   levelBar.addEventListener("click", (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-level]");
     if (b?.dataset.level) setLevel(b.dataset.level);
