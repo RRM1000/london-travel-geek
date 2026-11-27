@@ -109,6 +109,10 @@ The South Bank has its own share of the commemorative plaques marking where nota
 
 ## Key streets and micro-districts
 
+The map runs from Westminster Bridge to Tower Bridge, with the buildings on both banks at their real heights and the restaurants, bars, theatres and shops on the south side. Switch to the 3D view to see the skyline, or search for a place by name. On a phone, the target button puts a blue dot where you are standing.
+
+{venue map south-bank}
+
 ### County Hall: three paid attractions in one building
 
 ![The London Eye and County Hall across the Thames on a clear summer day, with the Golden Jubilee Bridges and a river boat at the pier](../../assets/articles/south-bank-area-guide/london-eye-county-hall-summer.jpg)

@@ -1,0 +1,12 @@
+[
+  { "unit": "Tate Modern", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Borough Market", "anchor": "#top-sights-and-activities", "kind": "food" },
+  { "unit": "Southbank Centre", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Shakespeare's Globe", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "London Eye", "anchor": "#top-sights-and-activities", "kind": "do" },
+  { "unit": "HMS Belfast", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Southbank Centre Food Market", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Anchor Bankside", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Padella", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Flat Iron Square", "anchor": "#where-to-eat-and-drink", "kind": "food" }
+]

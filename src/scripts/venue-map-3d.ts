@@ -72,6 +72,8 @@ export const CATEGORY_COLOURS: Record<string, string> = {
   "Jewellery": "#d4af37",
   "Gifts & Books": "#c97b4a",
   "Market Stall": "#e36d9a",
+  "Sights": "#5b6ee1",
+  "Hotels": "#7a8f6a",
 };
 const FALLBACK = "#9aa5b1";
 
@@ -1057,7 +1059,8 @@ export function mountVenueMap(root: HTMLElement) {
     return b;
   };
   for (const l of [...stacked].reverse()) levelBar.append(mkLevelBtn(l.id, shortLevel(l), l.name));
-  if (stacked.length > 1) {
+  // A one-level map with real buildings (South Bank) still gets the true-height 3D view.
+  if (stacked.length > 1 || massGroup.children.length > 0) {
     const allBtn = mkLevelBtn("all", "", data.allName ?? "All levels, stacked");
     allBtn.innerHTML = svg(`<path d="M12 3l9 4.5-9 4.5-9-4.5z" fill="currentColor"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>`);
     levelBar.prepend(allBtn);
