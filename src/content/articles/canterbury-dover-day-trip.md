@@ -178,3 +178,4 @@ A **16-25 Railcard, Disabled Persons Railcard or Two Together Railcard** cuts a 
 - 🚇 **[London transport costs and fares](/articles/london-public-transport-costs-and-fares/)** — how contactless and capping work on the London end of the trip.
 - 🏰 **[Hever Castle from London](/articles/hever-castle-day-trip/)** — a Kent castle reached by Southern train from London Bridge, not the high-speed line.
 - 🦪 **[Whitstable day trip](/articles/whitstable-day-trip/)** — oysters and the harbour, 1 hour 15 minutes from St Pancras on the same high-speed line.
+- 🏰 **[Rye day trip](/articles/rye-day-trip/)** — a hilltop town in East Sussex, reached by changing at Ashford International.

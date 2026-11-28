@@ -146,3 +146,4 @@ Independent travel is cheaper and gives you longer in Brighton. A tour is worth 
 - 🛁 **[Bath from London](/articles/bath-day-trip/)** — another direct train from London.
 - 🚇 **[Getting around London](/articles/getting-around-london-transport-guide/)** — how to reach Victoria and London Bridge before you set off.
 - 🎟️ **[London transport costs and fares](/articles/london-public-transport-costs-and-fares/)** — how contactless and capping work on the London end of the trip.
+- 🏰 **[Rye day trip](/articles/rye-day-trip/)** — the other East Sussex day out, a hilltop town reached by changing at Ashford.

@@ -93,5 +93,6 @@ The walking tours start in Whitstable, so you still take the train yourself. For
 - 🏰 **[Leeds Castle day trip](/articles/leeds-castle-day-trip/)** — the other Kent day out.
 - 🏰 **[Hever Castle day trip](/articles/hever-castle-day-trip/)** — Anne Boleyn's childhood home, by Southern train.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take and which days they are shut.
+- 🏰 **[Rye day trip](/articles/rye-day-trip/)** — the hilltop town in East Sussex, by high-speed train and the Marshlink line.
 
 <div data-stay-strip></div>
