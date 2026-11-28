@@ -238,6 +238,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 5. **Missing the Peace Pagoda.** It is on the riverside path and easy to walk past.
 6. **Coming only for the shops.** The building and the park are the reason to come.
 
+**Helicopter flights.** London Heliport, on the river west of the Power Station, is where the shared 20-minute sightseeing flights over the Thames leave; prices and limits are in our [London helicopter tours](/articles/london-helicopter-tours/) guide.
+
 ## Where to stay
 
 New, well connected since the Tube extension, and quiet in the evening.

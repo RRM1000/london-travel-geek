@@ -586,6 +586,7 @@ The other two sites are **133A Rye Lane, Peckham SE15 4BQ** and **Manette Street
 - 💌 **[Valentine's Day in London 2027](/articles/valentines-day-london/)** — sunset viewpoints, dinner and the London Eye's private pod for two
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for and the best day to go
 - 🌿 **[Sky Garden Guide](/articles/sky-garden-guide/)** — when the free tickets come out, the ways in once they have gone, and the sunset times
+- 🚁 **[London Helicopter Tours](/articles/london-helicopter-tours/)** — the Thames from the air, from £320 a seat
 - 🔺 **[The View from The Shard](/articles/the-shard-guide/)** — tickets, discounts, winter hours and the View Guarantee
 - 🌇 **[The Best Rooftop and Riverside Restaurants in London](/articles/best-rooftop-restaurants-london/)** — the same roofs, sorted by whether the kitchen is any good
 - 🎪 **[Free Things to Do in London](/free/)**

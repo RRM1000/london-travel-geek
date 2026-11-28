@@ -201,4 +201,6 @@ Party boats and the rest of the night are in our [New Year's Eve in London guide
 
 To see the same stretch on foot, our [Thames walks](/articles/london-walks-along-the-thames/) include the [South Bank walk](/articles/south-bank-walk/), which passes London Eye Pier and Bankside Pier on its way from Westminster Bridge to Tower Bridge. The [South Bank area guide](/articles/south-bank-area-guide/) covers what is around those two piers, and the [Tower of London](/articles/tower-of-london-guide/) is beside Tower Pier. For the skyline from above, see the [best views in London](/articles/best-views-london/).
 
+For a view from the air instead, see our [London helicopter tours](/articles/london-helicopter-tours/) guide.
+
 *City Cruises and Thames River Sightseeing change price by date and demand.*
