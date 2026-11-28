@@ -48,7 +48,7 @@ Most London restaurant student discounts are a percentage off food, and **the pr
 
 **UNiDAYS** and **Student Beans** are free apps that verify you through your university, then issue a code or an ID screen at the table. Restaurants name the one they accept: Côte takes UNiDAYS, while Shoryu, Franco Manca, Rosa's Thai and Greggs take Student Beans. Where a restaurant asks for a student ID, a dated university card is what it means; Four Seasons says so in its terms, and Govinda's also accepts NUS Extra and ISIC.
 
-**Las Iguanas** on the South Bank runs a student bottomless brunch at £24.95 for two hours, Monday to Thursday, with a main dish. It's on our [bottomless brunch page](/articles/bottomless-brunch-london/) with every other package priced by the minute.
+**Las Iguanas** on the South Bank runs a student bottomless brunch at £24.95 for two hours, Sunday to Thursday, with a main dish. It's on our [bottomless brunch page](/articles/bottomless-brunch-london/) with every other package priced by the minute.
 
 ---
 

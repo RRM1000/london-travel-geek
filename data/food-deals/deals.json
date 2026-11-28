@@ -6310,23 +6310,23 @@
   "slug": null,
   "site": "https://www.iguanas.co.uk/",
   "type": "discount-group",
-  "offer": "Student discount: 40% off food and drink",
+  "offer": "Student discount: 30% off food and drink",
   "price": null,
   "days": "Sun–Thu",
   "times": null,
-  "conditions": "Student ID; extended to 26 November 2026",
+  "conditions": "Student ID; voucher code from the Las Iguanas student page",
   "branches": "all",
-  "endDate": "2026-11-26",
-  "sourceUrl": "https://www.iguanas.co.uk/offers",
-  "checked": "2026-11-11",
-  "quote": "Enjoy a boosted 40% off food and drinks. Available Sunday to Thursday, 'til 26 Nov 2026.",
+  "endDate": null,
+  "sourceUrl": "https://www.iguanas.co.uk/students",
+  "checked": "2026-11-28",
+  "quote": "Students receive 30% off food and drink Sunday to Thursday with a valid student ID.",
   "show": {
    "student-discounts-london#deals": {
     "pos": 0,
     "cells": [
-     "[Las Iguanas](https://www.iguanas.co.uk/offers)",
-     "40% off food and drink",
-     "Sunday to Thursday, until 26 November 2026",
+     "[Las Iguanas](https://www.iguanas.co.uk/students)",
+     "30% off food and drink",
+     "Sunday to Thursday",
      "Student ID. All branches"
     ]
    }
@@ -9338,33 +9338,6 @@
      "A free pizza for a new, unwrapped toy",
      "Monday 7 to Thursday 10 December 2026, noon to 5pm",
      "Toy for a child aged 4 to 17, minimum value £10; one toy per free pizza, maximum two per table; dine-in and takeaway, not delivery; any pizza on the menu; supports Cash For Kids. All Rudy's pizzerias"
-    ]
-   }
-  }
- },
- {
-  "name": "Zizzi",
-  "slug": null,
-  "site": "https://www.zizzi.co.uk/",
-  "type": "other",
-  "offer": "£1 mains",
-  "price": "£1",
-  "days": "Mon–Fri all day; Sun from 17:00",
-  "times": null,
-  "conditions": "T&Cs apply",
-  "branches": "all",
-  "endDate": "2026-11-27",
-  "sourceUrl": "https://www.zizzi.co.uk/offers",
-  "checked": "2026-11-21",
-  "quote": "£1 MAINS THIS NOVEMBER: Available all day Mon-Fri and from 5PM on Sunday until 27 November.",
-  "show": {
-   "two-for-one-deals-london#deals": {
-    "pos": 0,
-    "cells": [
-     "[Zizzi](https://www.zizzi.co.uk/offers)",
-     "Buy a main, get a second for £1",
-     "Monday to Friday all day; Sunday from 5pm; until 27 November 2026",
-     "Zillionaires' Club membership, free through the app. All branches"
     ]
    }
   }
@@ -13059,38 +13032,6 @@
     ]
    }
   }
- },
- {
-  "name": "The Ivy Chelsea Garden",
-  "slug": "the-ivy-chelsea-garden",
-  "site": "https://ivycollection.com/restaurants-near-me/the-ivy-london/the-ivy-chelsea-garden/?utm_source=LocalGoogle&utm_medium=Organic",
-  "type": "set-menu",
-  "offer": "November set menu, lunch: two courses from £25 or three from £34",
-  "price": "from £25 for 2 courses / £34 for 3",
-  "days": "Sun–Fri",
-  "times": "11:30–17:30",
-  "conditions": "Advance booking required; available 4–27 November",
-  "branches": "The Ivy Collection restaurants incl. Chelsea Garden",
-  "endDate": "2026-11-27",
-  "sourceUrl": "https://ivycollection.com/events-at-the-ivy/november-set-menu/",
-  "checked": "2026-11-11",
-  "quote": "the November Lunch Set Menu offers two courses from £25 or three courses from £34"
- },
- {
-  "name": "The Ivy Chelsea Garden",
-  "slug": "the-ivy-chelsea-garden",
-  "site": "https://ivycollection.com/restaurants-near-me/the-ivy-london/the-ivy-chelsea-garden/?utm_source=LocalGoogle&utm_medium=Organic",
-  "type": "set-menu",
-  "offer": "November set menu, dinner: two courses from £28.50 or three from £37.50, including a glass of wine",
-  "price": "from £28.50 for 2 courses / £37.50 for 3",
-  "days": "Sun–Fri",
-  "times": "from 18:00",
-  "conditions": "Advance booking required; includes a glass of Fernão Pires or Castelão Tinto; available 4–27 November",
-  "branches": "The Ivy Collection restaurants incl. Chelsea Garden",
-  "endDate": "2026-11-27",
-  "sourceUrl": "https://ivycollection.com/events-at-the-ivy/november-set-menu/",
-  "checked": "2026-11-11",
-  "quote": "November Dinner Set Menu offers two courses from £28.50 or three courses from £37.50, including a glass of either Fernão Pires or Castelão Tinto."
  },
  {
   "name": "The Ivy West Street",
