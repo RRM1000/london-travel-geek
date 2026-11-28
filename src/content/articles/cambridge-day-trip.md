@@ -278,3 +278,4 @@ After the 22:48 to Liverpool Street you are into journeys with a change — the 
 - 🎟️ **[National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/)** — the discount this trip unlocks.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take, and which days they are shut.
 - 🔐 **[Bletchley Park from London](/articles/bletchley-park-day-trip/)** — another one-destination day from the north-west end of London, direct from Euston.
+- 🎸 **[Liverpool and the Beatles](/articles/liverpool-beatles-day-trip/)** — a longer one-destination day by train, from Euston.

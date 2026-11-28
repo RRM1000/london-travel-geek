@@ -143,7 +143,7 @@ A **blue plaque** was mounted on the façade on **5 April 2019**, the concert's 
 
 ## Liverpool: the day trip
 
-Liverpool is the Beatles' home city and works as a day trip from London.
+Liverpool is the Beatles' home city and works as a day trip from London. Our [Liverpool Beatles day trip guide](/articles/liverpool-beatles-day-trip/) has the full ticket tables, winter hours and the tours.
 
 ### Getting there
 

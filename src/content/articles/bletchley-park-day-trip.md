@@ -111,5 +111,6 @@ Admission covers immersive films, interactive displays, museum collections and r
 - 🎖️ **[Churchill War Rooms](/articles/churchill-war-rooms-guide/)** — the London end of the wartime story.
 - 🎓 **[Cambridge from London](/articles/cambridge-day-trip/)** — another one-destination day by train.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take and which days they are shut.
+- 🎸 **[Liverpool and the Beatles](/articles/liverpool-beatles-day-trip/)** — the other day trip from Euston, just over two hours on Avanti.
 
 <div data-stay-strip></div>
