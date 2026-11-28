@@ -134,5 +134,6 @@ Admission covers the Castle, the gardens and about 500 acres of grounds. Inside,
 - ⛪ **[Canterbury, Dover and Leeds Castle](/articles/canterbury-dover-day-trip/)** — the high-speed trains to Canterbury and Dover, and which three-stop tours are worth it.
 - 🏰 **[Windsor from London](/articles/windsor-day-trip/)** — the other castle that makes a day.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take, and which days they are shut.
+- 🏰 **[Hever Castle from London](/articles/hever-castle-day-trip/)** — Anne Boleyn's childhood home, the only Kent castle here with its own train station.
 
 <div data-stay-strip></div>

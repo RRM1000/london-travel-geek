@@ -176,3 +176,4 @@ A **16-25 Railcard, Disabled Persons Railcard or Two Together Railcard** cuts a 
 - 🗿 **[Stonehenge from London](/articles/stonehenge-day-trip/)** — the other trip where a coach tour beats the train outright.
 - 🐑 **[The Cotswolds from London](/articles/cotswolds-day-trip/)** — the same "no useful station" problem Leeds Castle has, solved the same way.
 - 🚇 **[London transport costs and fares](/articles/london-public-transport-costs-and-fares/)** — how contactless and capping work on the London end of the trip.
+- 🏰 **[Hever Castle from London](/articles/hever-castle-day-trip/)** — a Kent castle reached by Southern train from London Bridge, not the high-speed line.
