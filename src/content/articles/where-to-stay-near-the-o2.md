@@ -216,7 +216,7 @@ The two hotels nearest the arena both reprice on a show night. These figures, fr
 
 For a three-day international sporting event at the arena, the same InterContinental room came out at **£610 to £615** a night.
 
-**The peninsula is the right call** when there's no big show that night, when you're here for a matinee or Up at The O2, or with young children who need to be in bed soon after the encore. On a big night, the same money buys a room in Canary Wharf or Stratford and change.
+**The peninsula is the right call** when there's no big show that night, when you're here for a matinee or [Up at The O2](/articles/up-at-the-o2/), or with young children who need to be in bed soon after the encore. On a big night, the same money buys a room in Canary Wharf or Stratford and change.
 
 **[InterContinental London – The O2](hotel:intercontinental-the-o2)** has 493 rooms, suites and apartments at 1 Waterview Drive, SE10 0TW, with a spa and 17-metre pool, three restaurants and two bars. A private walkway leads straight into The O2. On-site parking is £52 a day.
 

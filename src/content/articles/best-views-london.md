@@ -264,7 +264,7 @@ The hours are **10am–6pm Monday to Wednesday and Sunday, 10am–8pm Thursday t
 
 *From £37 weekday / £42 weekend · 90 minutes · summit 52 metres*
 
-A guided climb over the roof of the dome on an external walkway in a full-body harness, ending on a platform 52 metres up with the site claiming landmarks 15 miles out on a clear day.
+A guided climb ([prices, limits and what to wear](/articles/up-at-the-o2/)) over the roof of the dome on an external walkway in a full-body harness, ending on a platform 52 metres up with the site claiming landmarks 15 miles out on a clear day.
 
 **Overrated as a viewpoint, worth it as an activity.** At 52 metres you are lower than Parliament Hill, and you are in Greenwich looking at Canary Wharf, not central London. You are paying for the climb, and the climb is good.
 

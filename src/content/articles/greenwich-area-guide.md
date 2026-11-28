@@ -113,7 +113,7 @@ Greenwich has its own share of the commemorative plaques marking where notable p
 
 They are **not walkable from one another** in any sensible way. If you have a concert ticket, you want **North Greenwich** on the Jubilee line. If you want Greenwich's sights (the Royal Observatory is closed from 2 November 2026), you want **Cutty Sark** on the DLR. Arriving at the wrong one costs you half an hour.
 
-What is at North Greenwich: **The O2** arena, with the **Up at The O2** roof climb over the dome; the **IFS Cloud Cable Car** across the river to the Royal Docks, where contactless is accepted and the crossing counts as a TfL journey; and the **Design District**, a cluster of small studios and a good canteen.
+What is at North Greenwich: **The O2** arena, with the [**Up at The O2** roof climb](/articles/up-at-the-o2/) over the dome; the **IFS Cloud Cable Car** across the river to the Royal Docks, where contactless is accepted and the crossing counts as a TfL journey; and the **Design District**, a cluster of small studios and a good canteen.
 
 ![The red brick and glass domed rotunda entrance to the Greenwich Foot Tunnel beside the Thames](../../assets/articles/greenwich-area-guide/greenwich-foot-tunnel-rotunda.jpg)
 

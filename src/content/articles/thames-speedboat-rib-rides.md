@@ -65,7 +65,7 @@ Prices are the operators' own "from" figures in November 2026 and rise on peak d
 - **[Break the Barrier](https://www.thamesrockets.com/break-the-barrier/):** 45 minutes from **Bankside Pier, SE1 9DT**, at speed from the start, past Canary Wharf, Greenwich and the O2 to the Thames Barrier and back. Recommended for ages 10 and over, not suitable for under-10s, and departures are Friday to Sunday.
 - **[Thames Barrier Voyage](https://www.thamesrockets.com/thames-barrier-explorers-voyage/):** 80 minutes, the sights first and then Canary Wharf and Greenwich to the Barrier and back. All ages, Friday to Sunday, on a 12-seat RIB or on Rocket Rebel.
 - **Thames Lates:** 50 minutes for over-18s, with a drink included, in the evening.
-- **Packages:** Rocket Revolution with a London Eye ticket from £111.95, Rockets and Reefs with Sea Life London from £111.95, and Rocket Up at the O2 from £115.95 combine a ride with an attraction.
+- **Packages:** Rocket Revolution with a London Eye ticket from £111.95, Rockets and Reefs with Sea Life London from £111.95, and Rocket Up at the O2 from £115.95 combine a ride with an attraction; the O2 climb's own prices and limits are in our [Up at The O2 guide](/articles/up-at-the-o2/).
 
 **The rules:** expectant mothers are not allowed on board at any stage. Thames Rockets advises against travel with a history of neck or back problems. Everyone wears a lifejacket and stays seated. Wheelchair users are welcome but there is no space for a wheelchair on board, so you need a carer and must be able to sit unaided. At least eight passengers are needed for a public sailing, or it is rescheduled. Waterproof coats, ponchos and goggles are available, and the boats sail in the rain.
 
