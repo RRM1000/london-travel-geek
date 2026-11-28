@@ -111,5 +111,6 @@ The castle dates from 1383 and was the childhood home of Anne Boleyn, second wif
 - ⛪ **[Canterbury and Dover](/articles/canterbury-dover-day-trip/)** — the high-speed trains and the three-stop tours.
 - 🏰 **[Windsor from London](/articles/windsor-day-trip/)** — the castle that is a short train from London.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take and which days they are shut.
+- 🦪 **[Whitstable day trip](/articles/whitstable-day-trip/)** — the Kent coast, for oysters and the harbour.
 
 <div data-stay-strip></div>

@@ -135,5 +135,6 @@ Admission covers the Castle, the gardens and about 500 acres of grounds. Inside,
 - 🏰 **[Windsor from London](/articles/windsor-day-trip/)** — the other castle that makes a day.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take, and which days they are shut.
 - 🏰 **[Hever Castle from London](/articles/hever-castle-day-trip/)** — Anne Boleyn's childhood home, the only Kent castle here with its own train station.
+- 🦪 **[Whitstable day trip](/articles/whitstable-day-trip/)** — the Kent coast, by high-speed train from St Pancras.
 
 <div data-stay-strip></div>
