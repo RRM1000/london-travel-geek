@@ -306,3 +306,4 @@ A working shape:
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — costs, journey times and closing days.
 - 🏰 **[Warwick Castle from London](/articles/warwick-castle-day-trip/)** — the Chiltern line to Warwick, ticket prices and the tours that bundle it with Oxford.
 - 👑 **[Blenheim Palace from London](/articles/blenheim-palace-day-trip/)** — the Chiltern train to Oxford Parkway and the S7 bus, and the ticket that lasts a year.
+- 🎭 **[Stratford-upon-Avon from London](/articles/stratford-upon-avon-day-trip/)** — Shakespeare's houses, the Chiltern route and the tours that pair it with Oxford.

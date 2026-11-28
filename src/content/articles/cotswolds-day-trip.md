@@ -246,3 +246,4 @@ National Trust prices are the without-Gift-Aid ones. Snowshill and Hidcote are f
 - 🚗 **[Car hire and driving in the UK](/articles/car-hire-driving-uk/)** — what hiring actually costs before you commit to the drive.
 - 🏰 **[Warwick Castle from London](/articles/warwick-castle-day-trip/)** — the castle the Oxford, Stratford and Cotswolds coach tours add, and the direct train.
 - 👑 **[Blenheim Palace from London](/articles/blenheim-palace-day-trip/)** — the palace the Cotswolds coach tours pair with the villages, and how to get there by train.
+- 🎭 **[Stratford-upon-Avon from London](/articles/stratford-upon-avon-day-trip/)** — the Shakespeare houses the Cotswolds coach tours often add.

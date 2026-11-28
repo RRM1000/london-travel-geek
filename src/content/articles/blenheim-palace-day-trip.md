@@ -113,5 +113,6 @@ From **13 November 2026 to 3 January 2027** the Palace becomes a Cinderella-them
 - 🛍️ **[Bicester Village from London](/articles/bicester-village-day-trip/)** — on the same Chiltern line from Marylebone.
 - 🏰 **[Warwick Castle](/articles/warwick-castle-day-trip/)** — the Chiltern line the other way, to the Midlands.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take and which days they are shut.
+- 🎭 **[Stratford-upon-Avon day trip](/articles/stratford-upon-avon-day-trip/)** — Shakespeare's houses, on the coach tours that pair with Oxford.
 
 <div data-stay-strip></div>

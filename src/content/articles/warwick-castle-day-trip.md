@@ -102,5 +102,6 @@ From **21 November 2026 to 3 January 2027** the castle runs an ice rink (from £
 - 🏡 **[Cotswolds day trip](/articles/cotswolds-day-trip/)** — the villages the coach tours add.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take and which days they are shut.
 - 👑 **[Blenheim Palace](/articles/blenheim-palace-day-trip/)** — the other big house within reach of Oxford and Chiltern's line.
+- 🎭 **[Stratford-upon-Avon day trip](/articles/stratford-upon-avon-day-trip/)** — Shakespeare's town, on the same Chiltern line via Leamington Spa.
 
 <div data-stay-strip></div>
