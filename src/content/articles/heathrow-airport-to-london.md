@@ -1,7 +1,7 @@
 ---
 title: "Heathrow Airport to London: Every Transport Option Compared"
-seoTitle: "Heathrow to London: Tube from £4, Elizabeth Line £15.50"
-description: "The Piccadilly line is the cheapest way in at £4–£5.90 and runs straight to South Kensington, the West End and King's Cross. The Elizabeth line costs £15.50 and is faster. Heathrow Express only reaches Paddington."
+seoTitle: "Heathrow to London: Tube £5.90, Elizabeth Line £15.50"
+description: "The Piccadilly line is the cheapest way in at £5.90 and runs straight to South Kensington, the West End and King's Cross. The Elizabeth line costs £15.50 and is faster. Heathrow Express only reaches Paddington."
 publishedAt: 2026-08-04
 updatedAt: 2026-11-28
 reviewBy: 2026-11-23
@@ -29,7 +29,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 # pay-as-you-go page on 2 September 2026.
 faq:
   - q: "Can you use an Oyster card on the Heathrow Express?"
-    a: "Yes. Tap in and out at the barriers exactly as you would on the Tube, and you are charged the £26 walk-up single — the same as tapping a contactless bank card or phone. A Railcard loaded onto your Oyster applies its discount. What you do not get is TfL pricing: Heathrow Express sits outside the daily cap and Travelcards, so the tap counts for nothing towards them. If you know your date, a £10 advance single booked 30 or more days ahead is the cheap way on; otherwise the Elizabeth line (£15.50, and it counts towards your cap) or the Piccadilly line (£5.90 peak, £4.00 off-peak) beat it on price."
+    a: "Yes. Tap in and out at the barriers exactly as you would on the Tube, and you are charged the £26 walk-up single — the same as tapping a contactless bank card or phone. A Railcard loaded onto your Oyster applies its discount. What you do not get is TfL pricing: Heathrow Express sits outside the daily cap and Travelcards, so the tap counts for nothing towards them. If you know your date, a £10 advance single booked 30 or more days ahead is the cheap way on; otherwise the Elizabeth line (£15.50, and it counts towards your cap) or the Piccadilly line (£5.90 at any time) beat it on price."
 ---
 
 The Heathrow Express stops at Paddington and goes no further; the **Elizabeth line** and **Piccadilly line** carry on across Central London, which often saves a transfer and a second fare.
