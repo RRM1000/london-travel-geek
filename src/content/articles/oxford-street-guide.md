@@ -3,7 +3,7 @@ title: "Oxford Street, Traffic-Free: The Shops, the Food and the Streets Off It"
 seoTitle: "Oxford Street London: Traffic-Free Guide & Shops 2026"
 description: "Oxford Street has been traffic-free between Orchard Street and Great Portland Street since 26 October 2026. Where the closure runs, what happens to buses and bikes, which end to use, the shops worth the trip, where to eat and the side streets to turn into."
 publishedAt: 2026-10-31
-updatedAt: 2026-11-19
+updatedAt: 2026-11-28
 reviewBy: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -238,7 +238,7 @@ Both run north from the east end of Oxford Street. Rathbone Place is where Fitzr
 - **Late-opening shops.** Selfridges is open to 10pm Monday to Saturday. John Lewis stays open until 9pm on Thursdays.
 - **Evenings for the lights.** Our [Christmas lights walk](/articles/christmas-lights-walk-london/) has the dates and the quietest nights, and [Christmas in London](/articles/christmas-in-london/) has the other displays.
 - **Oxford Circus on busy Saturdays.** TfL can close the station's entrances when crowds build; Bond Street and Tottenham Court Road are the alternatives.
-- **Black Friday, Friday 27 November 2026.** Our [Black Friday guide](/articles/black-friday-london/) has the late hours, the outlets and the crowd advice for the weekend.
+- **Black Friday sales, to Cyber Monday on 30 November 2026.** Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the crowd advice for the weekend.
 
 ## Christmas opening hours
 

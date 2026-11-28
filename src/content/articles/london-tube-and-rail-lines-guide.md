@@ -3,7 +3,7 @@ title: "London Tube and Rail Lines: Which to Take and What to Expect"
 seoTitle: "London Tube Lines and Map: Which Are Cool or Crowded"
 description: "The official Tube map, then each Underground line plus the Elizabeth line, DLR and Overground: which are air-conditioned, which crowd, and the exit to use."
 publishedAt: 2026-08-05
-updatedAt: 2026-11-14
+updatedAt: 2026-11-28
 reviewBy: 2026-11-30
 sites:
   - london
@@ -29,7 +29,7 @@ The Elizabeth line, Overground, DLR, Thameslink and trams take the same Oyster c
 
 Oyster and contactless work on every line covered here. For the National Rail exceptions and the Elizabeth line boundary at West Drayton, see the [Oyster card and contactless guide](/articles/oyster-card-guide-london/). New to the network? [How to Use the London Underground](/articles/how-to-use-the-london-underground/) explains touching in and out, fare zones and interchanges. For what a journey costs, see the [2026 fares guide](/articles/london-public-transport-costs-and-fares/).
 
-> ⚠️ **The Piccadilly line does not run between Hammersmith and Heathrow or Uxbridge from 1.30am on Saturday 21 November to the end of Sunday 22 November.** No Elizabeth line or Heathrow Express trains run to or from Heathrow on Saturday 28 and Sunday 29 November, or from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only train service to the airport on those dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). **On 28 and 29 November the whole Elizabeth line is shut between Heathrow or Maidenhead and Abbey Wood or Shenfield**, so it does not run through central London either; use the Central line between Ealing Broadway, the West End, Liverpool Street and Stratford ([TfL status](https://tfl.gov.uk/tube-dlr-overground/status/)).
+> ⚠️ **No Elizabeth line or Heathrow Express trains run to or from Heathrow** on Saturday 28 and Sunday 29 November, or from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only train service to the airport on those dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). **On 28 and 29 November the whole Elizabeth line is shut between Heathrow or Maidenhead and Abbey Wood or Shenfield**, so it does not run through central London either; use the Central line between Ealing Broadway, the West End, Liverpool Street and Stratford ([TfL status](https://tfl.gov.uk/tube-dlr-overground/status/)).
 
 ## Official London rail and Tube map
 

@@ -50,7 +50,7 @@ faq:
 
 > 💡 **The Short Version:**
 > - **Entry is free, daily 10:00 to 18:00, Fridays until 21:00** (closed 24 to 26 December and 1 January). A free ticket gets fast-track entry, and walk-ups are also taken. Enter through the Sainsbury Wing on Trafalgar Square.
-> - **Two paid exhibitions are on.** *Renoir and Love* (to 31 January 2027) is £20 off-peak and £25 on Fridays and Saturdays. *Van Eyck: The Portraits* opens 21 November and runs to 11 April 2027 at £18. Under-18s and Members go free to both.
+> - **Two paid exhibitions are on.** *Renoir and Love* (to 31 January 2027) is £20 off-peak and £25 on Fridays and Saturdays. *Van Eyck: The Portraits* runs from 21 November to 11 April 2027 at £18. Under-18s and Members go free to both.
 > - **Free on Friday evenings: pay what you wish for Renoir,** from £1, in slots from 17:30, until 15 January 2027.
 > - **Free in Room 1:** *Yinka Shonibare and Thomas Gainsborough: A Conversation*, to 7 February 2027.
 > - **Leave suitcases behind.** Wheeled luggage is not allowed; the cloakroom is £3 an item and takes bags up to 56 x 25 x 45 cm.

@@ -41,7 +41,7 @@ heroImage: "../../assets/articles/black-friday-london/black-friday-sale-window.j
 heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offering up to 50% off, beside three mannequins in winter jackets"
 ---
 
-> 💡 **The Short Version:** **Black Friday is Friday 27 November 2026** and Cyber Monday is **30 November**, but most deals are already on. **[London Designer Outlet](#london-designer-outlet)** lists offers from adidas (up to 50% off on a spend-more tier), Calvin Klein, Clarks, Puma and Tommy Hilfiger, most to 30 November; **[Bicester Village](#bicester-village)** has up to 50% off the original retail price until 30 November. **Uber Boat by Thames Clippers** takes 25% off river tickets with code **BF25** until 29 November. **[Selfridges](https://www.selfridges.com/GB/en/features/info/stores/london/) stays open to 10pm**, and the Westfield centres and London Designer Outlet close at 9pm that Friday. **West End tickets are in the sale too**: Wicked and The Play That Goes Wrong from £25 and Hamilton from £55 through **[London Theatre Direct](#theatre-tickets)**, booked by 7 December. **There is no VAT refund for visitors**, so the discount on the ticket is the only saving.
+> 💡 **The Short Version:** **Black Friday was Friday 27 November 2026** and Cyber Monday is **30 November**; most offers run to 30 November. **[London Designer Outlet](#london-designer-outlet)** lists offers from adidas (up to 50% off on a spend-more tier), Calvin Klein, Clarks, Puma and Tommy Hilfiger, most to 30 November; **[Bicester Village](#bicester-village)** has up to 50% off the original retail price until 30 November. **Uber Boat by Thames Clippers** takes 25% off river tickets with code **BF25** until 29 November. **West End tickets are in the sale too**: Wicked and The Play That Goes Wrong from £25 and Hamilton from £55 through **[London Theatre Direct](#theatre-tickets)**, booked by 7 December. **There is no VAT refund for visitors**, so the discount on the ticket is the only saving.
 
 *Hours, dates and offers as listed on 19 November 2026; theatre offers as listed on 27 November 2026.*
 
@@ -51,7 +51,7 @@ heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offerin
 
 **Many shops start their Black Friday sales earlier in November.** Oxford Street's [Black Friday guide](https://www.oxfordstreet.co.uk/whats-happening/how-to-shop-black-friday-like-a-pro/) says shoppers can find deals there for most of November, and that some retailers cut prices further for Black Friday and Cyber Monday. Its [itinerary for the day](https://www.oxfordstreet.co.uk/whats-happening/plan-your-black-friday-on-oxford-street/) describes it as a whole weekend that ends on Cyber Monday, which is **30 November**. It also notes that John Lewis and Currys price-match other retailers on the same item.
 
-Covent Garden's shops run on a Thursday schedule: its [Festive Thursdays](https://www.coventgarden.london/experience/christmas-in-covent-garden/festive-thursdays) run every Thursday from 12 November to 24 December, and KIKO's Black Friday offer there, **buy three products and get three free**, is on **Thursday 26 November**.
+Covent Garden's shops run on a Thursday schedule: its [Festive Thursdays](https://www.coventgarden.london/experience/christmas-in-covent-garden/festive-thursdays) run every Thursday from 12 November to 24 December.
 
 ## Black Friday deals at the outlets and shopping centres
 
@@ -221,7 +221,6 @@ Oxford Street describes Black Friday as one of the busiest shopping days of the 
 * **Go before the crowd, not after it.** On Black Friday itself, arrive after 9.30am and shop the shops that open at 10am first. For a head start, **Westfield Stratford City and Regent Street open at 9am on Saturday**, and **London Designer Outlet opens at 9am on Friday and Saturday**.
 * **Use the late hours.** Selfridges to 10pm and the Westfield centres to 9pm give you an evening that the 8pm closers do not.
 * **Skip Saturday afternoon on Oxford Street.** TfL closes the Oxford Circus station entrances when crowds build, and Bond Street and Tottenham Court Road on the Elizabeth line are the way round it.
-* **Do Covent Garden on Thursday 26 November.** It is the day with late-night shopping, performances and KIKO's Black Friday offer.
 * **Take a bag you can carry hands-free**, as Oxford Street's own guide suggests, and wear shoes for a street over a mile long.
 
 ## Make it a Christmas trip
@@ -232,8 +231,7 @@ Oxford Street describes Black Friday as one of the busiest shopping days of the 
 
 ## Restaurant and food deals
 
-* **[Frankie & Benny's](https://www.frankieandbennys.com/food-discount)**: **40% off food**, festive specials included, **Sunday to Thursday until 26 November**, so it ends the day before Black Friday. Sign up on its website for a code, show it at the table, one code per table; drinks are excluded. There is a branch at London Designer Outlet.
-* **Paris Baguette at Battersea Power Station**: its Dark Sugar Cold Foam Brew is **free for the first 100 drinks on Friday 27 November** and **£2 on 28 and 29 November**, per the [centre's offer page](https://batterseapowerstation.co.uk/offers/paris-baguette-black-friday-free-dark-sugar-cold-foam-brew/).
+* **Paris Baguette at Battersea Power Station**: its Dark Sugar Cold Foam Brew is **£2 on 28 and 29 November**, per the [centre's offer page](https://batterseapowerstation.co.uk/offers/paris-baguette-black-friday-free-dark-sugar-cold-foam-brew/).
 * **Sticks'n'Sushi**: a gift card bought online between **27 November and 4 December** gets **an extra 10% added to its value**, per [Battersea Power Station](https://batterseapowerstation.co.uk/offers/sticksnsushi-festive-gifting-10-extra/), where it has a restaurant.
 
 Our [London food deals guide](/articles/food-deals-london/) has the offers that run all year: 2-for-1s, percentage-off deals, student discounts and deals by day of the week.

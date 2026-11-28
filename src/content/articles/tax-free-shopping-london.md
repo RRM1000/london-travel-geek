@@ -3,7 +3,7 @@ title: "Tax-Free Shopping in London: There Is No VAT Refund — Here's What Actu
 seoTitle: "Tax-Free Shopping in London 2026: No VAT Refund"
 description: "No: visitors can't claim VAT back on shopping in London, and haven't since 2021. The one way to buy tax-free, the shops that do it, and what airport duty free really saves."
 publishedAt: 2026-07-03
-updatedAt: 2026-11-01
+updatedAt: 2026-11-28
 reviewBy: 2027-03-31
 sites:
   - london
@@ -164,7 +164,7 @@ First, the arithmetic almost everyone gets wrong. **VAT is already inside the pr
 
 * **Bicester Village.** Direct from **London Marylebone in 56 minutes** on Chiltern Railways, and the station is a **two-minute walk** from the Village. **Oyster and contactless are not valid** on that line, so buy a ticket; there is a Bicester kiosk at Marylebone, open 08:45–16:30 daily. Our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the coach and the trips as well.
 * **The sales.** Late December into January, and late June into July — deeper than the year-round outlet discounts, and no shipping to arrange.
-* **Black Friday.** Friday 27 November 2026. Our [Black Friday guide](/articles/black-friday-london/) has the opening hours, the outlets and the theatre deals.
+* **Black Friday.** Sales run to Cyber Monday, 30 November 2026. Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the theatre deals.
 
 ---
 

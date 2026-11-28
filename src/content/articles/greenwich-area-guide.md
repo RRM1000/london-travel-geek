@@ -128,8 +128,6 @@ The UNESCO core: four separate sites within five minutes of each other, some fre
 
 **Paid:** the **Cutty Sark**, **£22 adult and £11 child**, open daily 10am–5pm with last entry 4.15pm. And the **Old Royal Naval College's Painted Hall**. The [Cutty Sark and National Maritime Museum guide](/articles/cutty-sark-national-maritime-museum-guide/) has discounts, hours and the winter 2026/27 events.
 
-**The Cutty Sark's Sea Shanty Festival is on Saturday 21 November 2026, 10am to 6pm**, for the ship's 157th birthday: shanty crews and choirs on the Dry Berth under the hull and on the Tween Deck, with a big sing-along at 1.30pm and 5.30pm. It is free with an ordinary Cutty Sark ticket, booked for the 10am or 2pm session; each half-day sees the full programme ([Royal Museums Greenwich](https://www.rmg.co.uk/whats-on/cutty-sark/sea-shanty-festival-2026)).
-
 **At Christmas** an ice rink goes up beside the Queen's House, **18 November 2026 to 3 January 2027**; prices and the kids-skate-free Tuesdays are in our [London ice skating guide](/articles/ice-skating-london/).
 
 **The order that works:** the free museums first, then one paid site rather than both.
@@ -147,7 +145,7 @@ Around it, **Church Street, Nelson Road and College Approach** hold the second-h
 
 **Come on a weekday if you want to browse**; weekends are crowded.
 
-A lantern parade from the Old Royal Naval College switches on the market's Christmas lights on Wednesday 18 November; the festive hours are in our [London Christmas markets guide](/articles/christmas-markets-london/).
+The festive hours are in our [London Christmas markets guide](/articles/christmas-markets-london/).
 
 ### Greenwich Park and the hill
 The climb behind the Maritime Museum is steeper than it looks: allow ten minutes, and take the path, not the grass, in wet weather.

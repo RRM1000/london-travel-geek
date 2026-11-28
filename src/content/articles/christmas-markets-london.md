@@ -340,7 +340,7 @@ A ticketed shopping fair runs under the glass roof of Olympia in the last week o
 
 **Old Spitalfields**, **Camden** and **Canopy Market** at King's Cross trade all year and add Christmas to what is already there without building a Christmas market. Days, hours and what each is for are in our [best London markets](/articles/best-london-markets/) guide. For gifts from shops rather than stalls, with Christmas dates and prices, see [gifts and souvenirs from London](/articles/london-gifts-souvenirs/).
 
-**Shopping the sales too?** Our [Black Friday guide](/articles/black-friday-london/) covers 27 November.
+**Shopping the sales too?** Our [Black Friday guide](/articles/black-friday-london/) covers the sales to 30 November.
 
 For a pub afterwards, our [Christmas pubs guide](/articles/christmas-pubs-london/) covers the decorated ones and the fireside ones.
 

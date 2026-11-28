@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are tickets to Kensington Palace?"
-    a: "From 18 November to 22 November 2026 an adult ticket (18–64) is £13.00 without the optional 10% donation, £14.30 with it. From 25 November to 3 January it is £16.00 (£17.60), because the price includes Victoria's Countryside Christmas. From 6 January to 24 March 2027 it returns to £13.00. Children aged 5–15 and young people aged 16–17 pay half the adult price, and under-5s are free with no ticket. Senior, student and disabled concessions are 80% of the adult price."
+    a: "From 25 November to 3 January an adult ticket (18–64) is £16.00 without the optional 10% donation (£17.60 with it), because the price includes Victoria's Countryside Christmas. From 6 January to 24 March 2027 it returns to £13.00. Children aged 5–15 and young people aged 16–17 pay half the adult price, and under-5s are free with no ticket. Senior, student and disabled concessions are 80% of the adult price."
   - q: "Is Kensington Palace open on Mondays and Tuesdays?"
     a: "No. Historic Royal Palaces' calendar shows the palace closed every Monday and Tuesday to 23 March 2027, including through the Christmas holidays, and closed on 24, 25 and 26 December. It opens Wednesday to Sunday."
   - q: "Can you go into Kensington Palace gardens for free?"

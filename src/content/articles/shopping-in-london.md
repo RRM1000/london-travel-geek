@@ -3,7 +3,7 @@ title: "Shopping in London: Every Street, Market and Store Worth Your Time"
 seoTitle: "Shopping in London 2026: Best Areas, Markets & Prices"
 description: "Where to shop in London by what you want to buy: department stores, streets, markets, arcades and malls, with price guides and the two rules that catch every visitor out."
 publishedAt: 2026-07-01
-updatedAt: 2026-11-01
+updatedAt: 2026-11-28
 reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
@@ -271,7 +271,7 @@ The percentages are off list price rather than off what the item last sold for, 
 
 **Shop on a weekday morning.** Saturday afternoon on Oxford Street has the same shops as a weekday, with more people in them.
 
-**Black Friday is Friday 27 November 2026.** Our [Black Friday guide](/articles/black-friday-london/) has the late-opening hours, Bicester Village and the outlets, and how to avoid the crowds.
+**Black Friday sales run to Cyber Monday, 30 November 2026.** Our [Black Friday guide](/articles/black-friday-london/) has Bicester Village and the outlets, and how to avoid the crowds.
 
 ---
 
