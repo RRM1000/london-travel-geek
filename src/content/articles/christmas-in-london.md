@@ -4,7 +4,7 @@ seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
 updatedAt: 2026-11-28
-reviewBy: 2026-11-26
+reviewBy: 2026-11-30
 sites:
   - london
 canonicalSite: london
@@ -224,7 +224,7 @@ These shows are built for children, and they book earlier than anything else in 
 
 ### The Snowman, Peacock Theatre
 
-**21 November 2026 – 3 January 2027, from £18** plus a £4 transaction fee. **1 hour 30 including a 20-minute interval.**
+**21 November 2026 – 3 January 2027, from £18** plus a £4 transaction fee. **1 hour 40 including a 20-minute interval.**
 
 It has run for 32 years and **in 2026 it is a new production** — a world premiere staged by Sadler's Wells with Birmingham Rep, with new puppets and Howard Blake's score, 'Walking in the Air' included. Book on [Ticketmaster](https://www.ticketmaster.co.uk/the-snowman-tickets/artist/1408779).
 
@@ -342,7 +342,7 @@ Almost nothing opens on 25 December, no transport runs, and what does open is a 
 
 Our [December guide](/articles/things-to-do-in-london-in-december/) has the detail. The last days of the season, to 10 January, are in our [January guide](/articles/things-to-do-in-london-in-january/).
 
-**Shopping on the same trip?** Black Friday sales run to Cyber Monday, 30 November 2026, and our [Black Friday guide](/articles/black-friday-london/) has the outlets and the theatre deals.
+**Shopping on the same trip?** Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the theatre deals.
 
 **Deciding whether December is worth it against the rest of the year?** [Best Time to Visit London](/articles/best-time-to-visit-london/) sets its weather, crowds and cost against every other month.
 
