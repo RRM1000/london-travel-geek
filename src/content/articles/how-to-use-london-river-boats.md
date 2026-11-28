@@ -25,7 +25,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 ---
 
-Three things run on the Thames and share the same piers: **Uber Boat by Thames Clippers** is scheduled transit you pay for by tapping a card, [narrated sightseeing cruises](/articles/thames-river-cruises-london/) are pre-booked tours, and the Thames Rockets speedboats are a ride.
+Three things run on the Thames and share the same piers: **Uber Boat by Thames Clippers** is scheduled transit you pay for by tapping a card, [narrated sightseeing cruises](/articles/thames-river-cruises-london/) are pre-booked tours, and the [Thames Rockets and Thames RIB Experience speedboats](/articles/thames-speedboat-rib-rides/) are a ride.
 
 > 💡 **River Boat Snapshot:**  
 > - **Transit vs Cruise:** **Uber Boat by Thames Clippers** (River Bus) is the scheduled service. Narrated cruises and dining boats are pre-booked tours.

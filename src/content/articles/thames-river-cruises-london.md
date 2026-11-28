@@ -20,7 +20,7 @@ faq:
   - q: "Which Thames cruise is best?"
     a: "For sightseeing, a narrated boat from Westminster to Greenwich: Thames River Sightseeing from £14.62 one way online, or City Cruises at £15, both with commentary from the crew. City Cruises' one-day hop-on hop-off pass is £9 online, the cheapest narrated option on the river. For a meal, City Cruises' lunch cruise from £43 covers the same landmarks as the £99 dinner. For thrills, Thames Rockets' 50-minute speedboat from the London Eye is £59.95."
   - q: "How much is a Thames river cruise?"
-    a: "Prices in September 2026: Westminster to Greenwich one way £14.62 to £15 online, return £19.12 to £21. Day passes £9 (City Cruises, online) to £29.30 (Uber Boat). Lunch cruise from £43, afternoon tea from £55, dinner from £99, all City Cruises adult prices that rise on busy dates. Speedboats £59.95 to £79.95. Westminster to Hampton Court on the seasonal upriver boat is £27 one way."
+    a: "Prices in September 2026: Westminster to Greenwich one way £14.62 to £15 online, return £19.12 to £21. Day passes £9 (City Cruises, online) to £29.30 (Uber Boat). Lunch cruise from £43, afternoon tea from £55, dinner from £99, all City Cruises adult prices that rise on busy dates. Speedboats £59.95 to £84.95. Westminster to Hampton Court on the seasonal upriver boat is £27 one way."
   - q: "Is the Uber Boat cheaper than a cruise?"
     a: "Only slightly, and not always. Westminster to Greenwich on Uber Boat is £12.40 by contactless at most times, against £14.62 online with Thames River Sightseeing and £15 with City Cruises. The Uber Boat is faster and runs every 10 to 20 minutes, but has no commentary unless you buy its £2.50 audio guide. City Cruises' £9 one-day pass beats all three."
   - q: "Do Thames cruises run in winter?"
@@ -44,7 +44,7 @@ faq:
 | Just to get there | Uber Boat | £12.40 contactless | Every 10 to 20 minutes, faster, indoor seats; no commentary |
 | A sit-down meal | City Cruises lunch or dinner | from £43 / £99 | Fixed boarding time, pre-booked only; window tables seat two |
 | Speed | Thames Rockets | from £59.95 | 50 minutes, 35mph past Canary Wharf; not for pregnant passengers or bad backs |
-| The Thames Barrier | Thames Rockets Thames Barrier Voyage | from £79.95 | 80 minutes from London Eye Pier, out to the Barrier and back |
+| The Thames Barrier | Thames Rockets Thames Barrier Voyage | from £84.95 | 80 minutes from London Eye Pier, out to the Barrier and back |
 | Kew, Richmond or Hampton Court | Thames River Boats | £20 / £22 / £27 single | One departure a day from Westminster at 11:00; three and a quarter hours to Hampton Court |
 | London lit up at night | Illuminated River tour, Uber Boat | £16.50 | Saturdays only at 21:30 from Tower Pier, until 8 May 2027 |
 
@@ -137,9 +137,11 @@ GetYourGuide sells its own set of dining cruises:
 **Thames Rockets** runs open speedboats from **London Eye Pier**, departing hourly all year. Each boat carries a live guide who is an actor or comedian. The central stretch is slow sightseeing; after Tower Bridge the boat opens up to 35mph through the Docklands to a soundtrack. Waterproof coats, ponchos and goggles are available, and it sails in rain.
 
 - [**Ultimate London Adventure**](https://www.thamesrockets.com/ultimate-london-adventure/): 50 minutes, adult **from £59.95**, child **from £49.95**, all ages.
-- [**Break the Barrier**](https://www.thamesrockets.com/break-the-barrier/): 45 minutes from **Bankside Pier**, flat out from the start, **from £69.95**, recommended for ages 10 and up.
-- [**Thames Barrier Voyage**](https://www.thamesrockets.com/thames-barrier-explorers-voyage/): 80 minutes out to the Barrier and back, **from £79.95**, child £64.95.
+- [**Break the Barrier**](https://www.thamesrockets.com/break-the-barrier/): 45 minutes from **Bankside Pier**, flat out from the start, **from £64.95**, recommended for ages 10 and up.
+- [**Thames Barrier Voyage**](https://www.thamesrockets.com/thames-barrier-explorers-voyage/): 80 minutes out to the Barrier and back, **from £84.95**, child £64.95.
 - **Thames Lates**: 18 and over, with drinks served on board, from £64.95.
+
+The second operator, Thames RIB Experience, runs 12-seat RIBs from Tower, Westminster and Embankment piers from £37. Both operators' routes, rules and prices are compared in our [Thames speedboat and RIB rides](/articles/thames-speedboat-rib-rides/) guide.
 
 A group of twelve can charter a boat privately for less per head than twelve public tickets; the [hen do guide](/articles/hen-do-london/) has the charter price.
 

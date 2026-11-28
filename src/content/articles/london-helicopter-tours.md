@@ -103,7 +103,7 @@ The Central Tour's route list also takes in Wembley Stadium, Stamford Bridge, th
 
 ## Cheaper ways to see the same view
 
-The same landmarks are free or cheap from the ground. The [London Eye](/articles/london-eye-guide/) is a 30-minute ride at 135 metres from £29, the [Shard](/articles/the-shard-guide/) is from £28, and a Westminster to Greenwich [Thames cruise](/articles/thames-river-cruises-london/) follows most of the helicopter's route at water level. Our [best views in London](/articles/best-views-london/) guide ranks the free ones.
+The same landmarks are free or cheap from the ground. The [London Eye](/articles/london-eye-guide/) is a 30-minute ride at 135 metres from £29, the [Shard](/articles/the-shard-guide/) is from £28, a Westminster to Greenwich [Thames cruise](/articles/thames-river-cruises-london/) follows most of the helicopter's route at water level, and a [speedboat ride](/articles/thames-speedboat-rib-rides/) adds speed east of Tower Bridge. Our [best views in London](/articles/best-views-london/) guide ranks the free ones.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-helicopter-tours-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,24625,71379"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

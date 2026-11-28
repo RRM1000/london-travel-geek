@@ -58,7 +58,7 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 | Crystal Maze LIVE, Piccadilly Circus | From £47 | 75 mins | Teams of 8 | 4 weeks |
 | Escape room, Mission: Breakout, Camden | From £28 | 60 mins | 3–6 a room, 18 max | 4 weeks |
 | Karaoke package, BAM Victoria | £45 (£62.50 with food) | 2 hours | 4 to 40 | 4 weeks |
-| Speedboat charter, Thames Rockets | £57.92 for 12 | 60 mins | 8 to 12 | 4 weeks |
+| Speedboat charter, [Thames Rockets](/articles/thames-speedboat-rib-rides/) | £57.92 for 12 | 60 mins | 8 to 12 | 4 weeks |
 | Immersive dinner, Murdér Express | £60 (carriage of 6) | 2 hours | Min 2 | 6 weeks |
 
 ---
