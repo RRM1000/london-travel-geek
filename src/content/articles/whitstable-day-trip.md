@@ -22,7 +22,7 @@ faq:
   - q: "When is the Whitstable Oyster Festival?"
     a: "Southeastern says Whitstable celebrates its oysters every year at the Oyster Festival in July."
   - q: "Can you do Whitstable on a tour from London?"
-    a: "GetYourGuide lists no coach tour from London to Whitstable. It does sell guided walking tours in Whitstable: a three-hour tour of town and shore from £30, a 4.5-hour walk with beer tastings from £60 and a five-hour version with lunch from £115."
+    a: "Whitstable is an easy train trip, so the tours worth booking are guided walks in the town itself: a three-hour tour of town and shore from £30, a 4.5-hour walk with beer tastings from £60 and a five-hour version with lunch from £115."
 heroImage: "../../assets/articles/whitstable-day-trip/whitstable-harbour.jpg"
 heroImageAlt: "Whitstable Harbour at low tide, with a row of black weatherboard fishing sheds, two fishing boats and an orange lifeboat"
 heroImageCredit: "Michael Garlick"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 **Whitstable is a Kent seaside town famous for oysters, and the fastest trains from London St Pancras take around 1 hour 15 minutes.** There is nothing to buy at the gate, so the day is a train fare, a table for oysters and a walk along the harbour and beach.
 
-> 💡 **The Short Version:** **There is no coach tour from London to Whitstable,** so a tour only helps once you are there: GetYourGuide's **guided walking tour of town and shore is from £30 for 3 hours** and a **walk with beer tastings is from £60**. **On your own,** take **Southeastern high-speed from St Pancras, around 1 hour 15 minutes**, or from **Victoria in 1 hour 18 minutes at best**, with an **Anytime Day Single at £31.30**. **Book your oysters:** the Royal Native Oyster Stores and the Sportsman at Seasalter need booking ahead. **The beaches are pebbles,** and the station is under 10 minutes from the sea.
+> 💡 **The Short Version:** **Whitstable is a train trip, and the tours to book are guided walks in the town:** GetYourGuide's **guided walking tour of town and shore is from £30 for 3 hours** and a **walk with beer tastings is from £60**. **On your own,** take **Southeastern high-speed from St Pancras, around 1 hour 15 minutes**, or from **Victoria in 1 hour 18 minutes at best**, with an **Anytime Day Single at £31.30**. **Book your oysters:** the Royal Native Oyster Stores and the Sportsman at Seasalter need booking ahead. **The beaches are pebbles,** and the station is under 10 minutes from the sea.
 
 > ⚠️ **The popular oyster places fill up, so book before you board.** Southeastern says the Royal Native Oyster Stores gets very busy, and Visit Canterbury tells readers to book the Michelin-starred Sportsman well in advance.
 
@@ -57,7 +57,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 ## Book a tour instead
 
-GetYourGuide lists no coach tours from London to Whitstable, so a booked tour here means a local guide rather than a ride.
+The train does the travelling, so a booked tour here means a local guide once you arrive.
 
 | Tour | Price (November 2026) | Length |
 |---|---|---|

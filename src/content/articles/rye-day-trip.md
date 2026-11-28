@@ -22,7 +22,7 @@ faq:
   - q: "What is there to see in Rye?"
     a: "Mermaid Street, which Visit 1066 Country calls one of the most photographed streets in Britain, the Norman church of St Mary's, whose tower you can climb, the Ypres Tower, and Lamb House, a National Trust property once lived in by Henry James. Camber Castle stands in the Rye Harbour Nature Reserve."
   - q: "Can you visit Rye on a tour from London?"
-    a: "GetYourGuide lists no tour from London that goes to Rye. Its East Sussex day tours from London go to Brighton and the Seven Sisters, from £89 for 9 hours."
+    a: "Rye is a train trip. The nearest booked day tours from London go to Brighton and the Seven Sisters, from £89 for 9 hours."
 heroImage: "../../assets/articles/rye-day-trip/st-marys-church-from-the-river.jpg"
 heroImageAlt: "Rye's hilltop town and the tower of St Mary's church above fishing boats moored on the muddy River Rother at low tide in evening light"
 heroImageCredit: "Michael Coppins"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 **Rye is a hilltop town in East Sussex, and its Ypres Tower, called Rye Castle and Prison, costs £5 and opens seven days a week except Christmas Day.** There is no direct train from London: the route is Southeastern's high-speed service from St Pancras to Ashford International, then a change onto the Marshlink line.
 
-> 💡 **The Short Version:** **There is no tour** from London that visits Rye: GetYourGuide's East Sussex day tours from London go to **Brighton and the Seven Sisters, from £89 for 9 hours**, so for Rye you go by train. **By train,** take **Southeastern from St Pancras to Ashford International (a typical 39 minutes, 34 at the fastest)** and **change for Rye**. **Rye Castle and Prison is £5** and shuts at 15:30 until 24 March. **The free East Street Museum is closed until spring 2027,** and the Mermaid Street, St Mary's tower and Lamb House are the rest of the day.
+> 💡 **The Short Version:** **Rye is a train trip.** The nearest booked day tours from London go to **Brighton and the Seven Sisters, from £89 for 9 hours**. **By train,** take **Southeastern from St Pancras to Ashford International (a typical 39 minutes, 34 at the fastest)** and **change for Rye**. **Rye Castle and Prison is £5** and shuts at 15:30 until 24 March. **The free East Street Museum is closed until spring 2027,** and Mermaid Street, St Mary's tower and Lamb House are the rest of the day.
 
 > ⚠️ **The East Street Museum, the free town museum, is closed until spring 2027, and Rye Castle and Prison closes at 15:30 from 1 November to 24 March.** Last admission is 15:00, so in winter plan the castle before lunch, and the climb up the tower has steep, narrow stairs.
 
@@ -72,7 +72,7 @@ Tickets bought online are for one entry each and are valid on any one day within
 
 ## Book a tour instead
 
-GetYourGuide lists no tour from London that stops at Rye. The East Sussex day tours it sells from London go to Brighton and the Seven Sisters chalk cliffs, which our [Brighton and Seven Sisters guide](/articles/brighton-seven-sisters-day-trip/) compares with the train.
+The nearest booked day tours from London go to Brighton and the Seven Sisters chalk cliffs, which our [Brighton and Seven Sisters guide](/articles/brighton-seven-sisters-day-trip/) compares with the train.
 
 | Tour | Price (November 2026) | Length |
 |---|---|---|
