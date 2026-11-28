@@ -155,6 +155,7 @@ Nothing in the villages needs a ticket, so a small-group tour from about **£89*
 More worth the day:
 
 - **Coast:** [Brighton and the Seven Sisters](/articles/brighton-seven-sisters-day-trip/); beyond that, Whitstable for oysters, Margate for Dreamland and the Turner, Broadstairs, Hastings, and Eastbourne itself.
+- **History:** [Bletchley Park](/articles/bletchley-park-day-trip/), the codebreakers' site, is direct from Euston in 34 to 50 minutes and a five-minute walk from the station.
 - **Cities and towns:** [Canterbury and Dover](/articles/canterbury-dover-day-trip/) together on the high-speed line, Winchester, Rye, St Albans and Rochester.
 - **Castles and houses:** [Leeds Castle](/articles/leeds-castle-day-trip/) (no useful station, so most people go on a coach tour with Canterbury and Dover), plus [Hever Castle](/articles/hever-castle-day-trip/), Arundel, [Warwick Castle](/articles/warwick-castle-day-trip/), [Blenheim Palace](/articles/blenheim-palace-day-trip/), Hatfield House and [Highclere, better known as Downton Abbey](/articles/downton-abbey-highclere-castle-day-trip/), which opens on set dates only.
 - **Countryside:** the Chilterns, Box Hill and the South Downs — the places where [hiring a car](/articles/car-hire-driving-uk/) helps.

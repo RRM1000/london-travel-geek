@@ -188,3 +188,4 @@ IWM says the quietest time is the afternoon, after 3pm, though school and tour g
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** — money-saving booking rules and free museums across Central London.
 - 🚇 **[Getting Around London: Transport Guide](/articles/getting-around-london-transport-guide/)** — Tube fares, contactless payments, and bus navigation.
 - ♿ **[Step-Free London](/articles/step-free-london/)** — the lift into the bunker, the 68cm pinch point, and step-free routes across the city.
+- 🔐 **[Bletchley Park from London](/articles/bletchley-park-day-trip/)** — the codebreakers' site, 34 to 50 minutes from Euston.

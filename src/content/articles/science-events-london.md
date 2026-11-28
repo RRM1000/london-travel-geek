@@ -227,7 +227,7 @@ Two more run below ground. **[Mail Rail](https://www.postalmuseum.org/visit-us/w
 
 **Do not miss the second museum.** [The National Museum of Computing](https://www.tnmoc.org/plan-your-visit) is in **Block H on the same estate**, and it is a separate charity with a separate ticket that a lot of visitors walk past. It holds the **[rebuilt Colossus](https://www.tnmoc.org/colossus)** — the world's first electronic computer, built to find the wheel settings of the Lorenz cipher the German high command used, and designed by Tommy Flowers at the Post Office Research Station in **Dollis Hill, north-west London**. The IEEE designated Colossus an **IEEE Milestone in 2026**. Day tickets are **£20 adult, £15 concession, £12.50 child aged 5–15 and £55 family**; annual tickets are £30, £25, £20 and £70. It opens **Tuesday, Thursday, Saturday and Sunday, 10.30am to 4.30pm in autumn and winter**, last admission an hour before closing, and it is 400 metres from Bletchley station. Two museums in one day is tight but doable on an early train.
 
-[Day trips from London](/articles/day-trips-from-london/) compares the rest of what is reachable and back in a day.
+Our [Bletchley Park day trip guide](/articles/bletchley-park-day-trip/) has the full ticket table and winter hours, and [Day trips from London](/articles/day-trips-from-london/) compares the rest of what is reachable and back in a day.
 
 ---
 
