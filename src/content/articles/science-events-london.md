@@ -47,7 +47,7 @@ Everything below is science in London that happens **on a date, with a way to bo
 
 ---
 
-> 🧭 **Plan the rest of it:** [Best museums](/articles/best-museums-london/) · [Greenwich](/articles/greenwich-area-guide/) · [South Kensington](/articles/south-kensington-area-guide/) · [Hidden London](/articles/hidden-london-secret-places/) · [Things to do in October](/articles/things-to-do-in-london-in-october/)
+> 🧭 **Plan the rest of it:** [Best museums](/articles/best-museums-london/) · [Greenwich](/articles/greenwich-area-guide/) · [South Kensington](/articles/south-kensington-area-guide/) · [Hidden London](/articles/hidden-london-secret-places/) · [Things to do in December](/articles/things-to-do-in-london-in-december/)
 
 ## In the diary
 
@@ -55,10 +55,6 @@ Every date and price below is the organiser's own.
 
 | Date | Price | What is on |
 | --- | --- | --- |
-| **Mon 23 Nov** | Free | RGS Be Inspired afternoon talk: Henrietta Butler on Alexander Gordon Laing's Timbuktu mission, Kensington Gore and online |
-| **Mon 23 Nov** | Members + one guest | RGS Monday Night Lecture: Mary-Ann Ochota on the future of the British countryside, Kensington Gore, 6.30pm |
-| **Tue 24 Nov** | Free | See Healthcare Differently: a materials-science panel chaired by Mark Miodownik, the Royal Society, 6.30pm |
-| **Thu 26 Nov** | Free, ticketed | Science Museum Lates: Pokémon x ESA, 6.30pm to 10pm |
 | **Sat 28–Sun 29 Nov** | £15 adult, £5 child | November Steam Up, London Museum of Water & Steam, Brentford |
 | **Sun 6 Dec** | £20.37 | Crossness Christmas Steaming Day, Thamesmead |
 | **Tue 8 Dec** | Free | See Christmas Differently: a panel on cutting Christmas's carbon and waste, chaired by Mark Miodownik, the Royal Society, 6.30pm |
@@ -93,7 +89,7 @@ Two rules decide whether you get in. **In-person tickets are only released one m
 
 ### The Royal Society, Carlton House Terrace
 
-**Free, and open to anyone.** The [public programme](https://royalsociety.org/science-events-and-lectures/public/) at 6–9 Carlton House Terrace SW1Y 5AG runs prize lectures and panels at 6.30pm, doors 6pm, with live subtitles. Coming up: two of Mark Miodownik's materials-science panels, **[See Healthcare Differently on 24 November](https://royalsociety.org/science-events-and-lectures/2026/11/see-healthcare-differently/)** and **[See Christmas Differently on 8 December](https://royalsociety.org/science-events-and-lectures/2026/12/see-christmas-differently/)**, then the **Ferrier Prize Lecture** by Kenneth Harris on 3 February 2027.
+**Free, and open to anyone.** The [public programme](https://royalsociety.org/science-events-and-lectures/public/) at 6–9 Carlton House Terrace SW1Y 5AG runs prize lectures and panels at 6.30pm, doors 6pm, with live subtitles. Coming up: Mark Miodownik's materials-science panel **[See Christmas Differently on 8 December](https://royalsociety.org/science-events-and-lectures/2026/12/see-christmas-differently/)**, the **David Attenborough Prize Lecture** on 21 January 2027, then the **Ferrier Prize Lecture** by Kenneth Harris on 3 February 2027.
 
 In-person seats are free but booked through Eventbrite, and the Society warns it issues more than it has seats, so entry is first-come. It also releases them in waves. **Watching online needs no booking at all** — it goes out on the Society's YouTube channel with a live Q&A through Slido, and the recording stays up.
 
@@ -103,7 +99,7 @@ The free **[Summer Science Exhibition](https://royalsociety.org/science-events-a
 
 The **[Monday Night Lectures](https://www.rgs.org/events/upcoming-events)** at 1 Kensington Gore SW7 2AR are the Society's flagship talks, and they are not open to the public: **Fellows and Members plus one guest**, included in membership, with a free ticket booked in advance. Doors 5.30pm at the Exhibition Road entrance, lecture 6.30pm in the Ondaatje Theatre, bar in the Map Room, card payments only. Every one is livestreamed, and members watching at home do not have to pre-book at all.
 
-The autumn run is weekly, including **Mary-Ann Ochota on the future of the British countryside on 23 November**.
+The autumn run is weekly.
 
 Membership is **£185 a year**, Fellowship from £144 — but **[Student Membership is free](https://www.rgs.org/join-us/student-membership)** for anyone studying GCSE, A Level or an undergraduate degree, which is the cheap way into the whole series. Separately, the Society hires the Ondaatje Theatre to outside promoters, and those nights are open to anyone at commercial prices.
 
@@ -129,7 +125,7 @@ Founded 1899 and run entirely by volunteers. **[Talks](https://www.hampsteadscie
 
 The collections are in the [museums guide](/articles/best-museums-london/). These are the things with a start time.
 
-**[Science Museum Lates](https://www.sciencemuseum.org.uk/see-and-do/lates)** are adults-only evenings from **6.30pm to 10pm**, with free general tickets and £12 VIP tickets. The next is **Pokémon x ESA Lates on Thursday 26 November 2026**, free but ticketed, last entry 9.15pm. Bags are discouraged and luggage is not allowed. Our [Science Museum guide](/articles/science-museum-guide/) has the rest.
+**[Science Museum Lates](https://www.sciencemuseum.org.uk/see-and-do/lates)** are adults-only evenings from **6.30pm to 10pm**, with free general tickets and £12 VIP tickets. The museum announces new dates through its newsletter. Bags are discouraged and luggage is not allowed. Our [Science Museum guide](/articles/science-museum-guide/) has the rest.
 
 **[Wellcome Collection Lates](https://wellcomecollection.org/events)** take over the whole building on a Thursday evening, **7pm to 10pm, free but ticketed**, with one ticket covering the night and everything inside it on a first-come basis. Each Late has music in the atrium, short talks and gallery tours; dates are on the events page. Exhibitions, bar, café and shop stay open, and there is a low-lit quiet space.
 

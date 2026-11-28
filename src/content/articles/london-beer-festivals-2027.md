@@ -14,7 +14,7 @@ faq:
   - q: "When are London's beer festivals in 2027?"
     a: "The Dulwich Beer & Cider Festival runs Thursday 27 to Saturday 29 May at Dulwich Hamlet FC, and the London Craft Beer Festival runs Friday 16 and Saturday 17 July in Southwark Park. Dates have not been announced yet for the Ealing Beer Festival (8 to 11 July in 2026, in Walpole Park), the London Regional Cider Festival (25 April in 2026), the Kingston Beer & Cider Festival or the Bromley CAMRA Beer and Cider Festival. The Pig's Ear festival in Clapton runs 1 to 5 December 2026, with 2027 still to come."
   - q: "Is there a Great British Beer Festival at Olympia in 2027?"
-    a: "CAMRA's site says the Great British Beer Festival, which filled Olympia every August with around 900 beers, is taking a break for now, and it lists no 2027 dates. CAMRA says there are more than a hundred of its other festivals around the country every year, and London's are on this page."
+    a: "CAMRA's site says the Great British Beer Festival, which filled Olympia every August with around 900 beers, is on a break, and it lists no 2027 dates. CAMRA says there are more than a hundred of its other festivals around the country every year, and London's are on this page."
   - q: "Do CAMRA members get into London beer festivals free?"
     a: "At CAMRA-run festivals, yes, with a valid membership card, though you usually pay for a glass. At the Dulwich festival members pay £2 for the glass and non-members £5 including a glass. At Pig's Ear in 2026 members go in free with a free glass, and non-members pay £5, or £2 on the Saturday. At Ealing in 2026 members paid £3 for a glass and programme against £10 for everyone else. The London Craft Beer Festival is not a CAMRA event, so there is no member discount."
   - q: "Can I take children or a dog to a London beer festival?"
@@ -46,10 +46,6 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 | London Craft Beer Festival | Southwark Park, SE16 | **16–17 July** | We Are Beer |
 
 ## Festivals in London
-
-### The Hope Dark Beer Festival, Carshalton
-
-**Thursday 26 – Friday 27 November 2026.** The [Hope](https://www.hopecarshalton.co.uk/), at 48 West Street, Carshalton, SM5 2PR, runs its dark beer festival with kegs in a marquee and barn, a festival bar of cask beer beside its normal cask bar, and a range of ciders. Everything is also sold in thirds, so you can work through more of the list. It has won CAMRA's Greater London Pub of the Year five times; see our [craft beer pubs guide](/articles/best-craft-beer-pubs-london/).
 
 ### Pig's Ear, Round Chapel, Clapton
 

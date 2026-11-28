@@ -112,7 +112,7 @@ King's College is **£15.75** booked early and £17 otherwise, St John's £17 (o
 
 ## The Harry Potter Studio Tour
 
-**Nothing is sold on the door.** It is £58.50 an adult and £47 a child on 2026 dates, and it closes 9 to 13 November while the sets are redressed.
+**Nothing is sold on the door.** It is £58.50 an adult and £47 a child on 2026 dates.
 
 Euston to Watford Junction is 18 minutes, and **the shuttle bus from there is free with your ticket**.
 

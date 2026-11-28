@@ -86,9 +86,6 @@ Every date opens at **10am** and closes at **10pm**, except these:
 
 | Dates | Opens |
 | --- | --- |
-| 19–20 November | 12pm |
-| 23–26 November | 12pm |
-| 27 November | 11am |
 | 30 November | 12pm |
 | 1 December (Winter Wishes) | 2pm |
 | 2 December | 12pm |
@@ -441,7 +438,7 @@ If an attraction is closed, the operator **reserves the right to offer a refund 
 
 Two limitations from the operator: **there are no accessible fast-track options on most rides**, because separate queue lines are not possible; and you must be able to take part in an evacuation — possibly stairs, at height, in low light — or be accompanied by someone who can ensure it. Accessible parking guidance is on 020 8233 5400.
 
-**Accessible Sessions run on set dates**, at lower capacity with reduced music, sound and lighting: the Ice Rink on Wednesday 25 November at 2pm, Monday 30 November at 4pm and Monday 28 December at 11am; Bar Ice on Thursday 26 November at noon and Sunday 13 December at 10:30am.
+**Accessible Sessions run on set dates**, at lower capacity with reduced music, sound and lighting: the Ice Rink on Monday 30 November at 4pm and Monday 28 December at 11am; Bar Ice on Sunday 13 December at 10:30am.
 
 ---
 

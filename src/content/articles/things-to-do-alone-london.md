@@ -18,7 +18,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What is there to do alone in London at night?"
-    a: "The National Gallery stays open until 9pm every Friday with a Friday Lates programme of talks and drawing sessions, and the British Museum opens until 8.30pm on Fridays. The V&A's free Friday Late is on the last Friday of the month (none in December or January), and Tate Modern Lates is on 27 November 2026 from 6pm to 10pm, also free. After that, Angel Comedy runs free stand-up seven nights a week in Islington, and Ronnie Scott's in Soho runs a Late Late Show as well as its main shows."
+    a: "The National Gallery stays open until 9pm every Friday with a Friday Lates programme of talks and drawing sessions, and the British Museum opens until 8.30pm on Fridays. The V&A's free Friday Late is on the last Friday of the month (none in December or January), and Tate Modern is open until 9pm on Fridays and Saturdays, with free ticketed live sessions in the Turbine Hall on 11 December and 15 January. After that, Angel Comedy runs free stand-up seven nights a week in Islington, and Ronnie Scott's in Soho runs a Late Late Show as well as its main shows."
   - q: "Is it weird to go to the cinema or a comedy club alone in London?"
     a: "No. Both are seated in the dark facing a stage or a screen, so nobody is talking to the person next to them. A single seat is also the easiest ticket to get when a show is close to selling out."
   - q: "What are the best free things to do alone in London?"
@@ -29,7 +29,7 @@ faq:
     a: "Weekday mornings at opening time and Friday evenings. A booked free ticket at the British Museum or National Gallery gets you in on a timed slot, and both galleries stay open late on Fridays, after most day visitors have gone."
 ---
 
-> 💡 **The Short Version:** London is good at things one person can do without anyone noticing they are alone. **Friday nights** are for the galleries: the [National Gallery](#national-gallery-every-friday-until-9pm) is open until 9pm every Friday, the [British Museum](#british-museum-fridays-until-830pm) until 8.30pm, and the free [V&A Friday Late](#va-friday-late-last-friday-of-the-month) and [Tate Modern Lates](#tate-modern-lates) both fall on 27 November 2026. **By day**, the [British Library](#the-british-library-kings-cross) and the [Barbican](#the-barbican-conservatory) are free places to sit, read and look. **In the evening**, take a [single seat](#seats-for-one-comedy-film-and-music) at the [Prince Charles Cinema](#prince-charles-cinema-leicester-square), [BFI Southbank](#bfi-southbank) or [free comedy at Angel Comedy](#angel-comedy-islington). **For air**, swim at a [year-round lido](#swim-outdoors-all-year) or take the [river boat](#the-river-on-your-own) east.
+> 💡 **The Short Version:** London is good at things one person can do without anyone noticing they are alone. **Friday nights** are for the galleries: the [National Gallery](#national-gallery-every-friday-until-9pm) is open until 9pm every Friday, the [British Museum](#british-museum-fridays-until-830pm) until 8.30pm, the free [V&A Friday Late](#va-friday-late-last-friday-of-the-month) falls on the last Friday of the month, and [Tate Modern](#tate-modern-on-a-friday-night) is open until 9pm on Fridays and Saturdays. **By day**, the [British Library](#the-british-library-kings-cross) and the [Barbican](#the-barbican-conservatory) are free places to sit, read and look. **In the evening**, take a [single seat](#seats-for-one-comedy-film-and-music) at the [Prince Charles Cinema](#prince-charles-cinema-leicester-square), [BFI Southbank](#bfi-southbank) or [free comedy at Angel Comedy](#angel-comedy-islington). **For air**, swim at a [year-round lido](#swim-outdoors-all-year) or take the [river boat](#the-river-on-your-own) east.
 
 *Hours, dates and prices are each venue's own, as at 19 November 2026.*
 
@@ -60,7 +60,7 @@ Going round a gallery alone means no negotiating: you stop at the one room you c
 
 *Trafalgar Square, WC2N 5DN · entrance via the Sainsbury Wing · free*
 
-**Every Friday the gallery stays open until 9pm and runs Friday Lates**: short talks in the rooms and life-drawing sessions, with Bar Giorgio in the Sainsbury Wing serving drinks and aperitivo. On 20 November 2026 the programme included a free 45-minute talk in Room 41. Daytime hours are 10am to 6pm. **Entry is free**; booking a free [general admission ticket](https://www.nationalgallery.org.uk/visiting/plan-your-visit) gets you fast-track entry. Our [National Gallery guide](/articles/national-gallery-guide/) has the rooms worth heading for.
+**Every Friday the gallery stays open until 9pm and runs Friday Lates**: short talks in the rooms and life-drawing sessions, with Bar Giorgio in the Sainsbury Wing serving drinks and aperitivo. Daytime hours are 10am to 6pm. **Entry is free**; booking a free [general admission ticket](https://www.nationalgallery.org.uk/visiting/plan-your-visit) gets you fast-track entry. Our [National Gallery guide](/articles/national-gallery-guide/) has the rooms worth heading for.
 
 ### British Museum, Fridays until 8.30pm
 
@@ -72,17 +72,17 @@ Going round a gallery alone means no negotiating: you stop at the one room you c
 
 *V&A South Kensington, Cromwell Road, SW7 2RL · free, drop in*
 
-**Performance, film, installations, talks and DJs spread through the galleries**, built around a theme: the next is *(Im)Possible Bodies* on Friday 27 November 2026. It runs on the last Friday of every month except January, May and December, so after November the next is in February. The museum is open until 10pm every Friday whether or not a Late is on, which makes any Friday a good night for the Cast Courts alone. **Free and drop-in**; [the V&A's Friday Late page](https://www.vam.ac.uk/info/friday-late) has the programme. Our [V&A guide](/articles/v-and-a-guide/) covers the galleries.
+**Performance, film, installations, talks and DJs spread through the galleries**, built around a theme. It runs on the last Friday of every month except January, May and December, so there is none in December or January and the next is in February. The museum is open until 10pm every Friday whether or not a Late is on, which makes any Friday a good night for the Cast Courts alone. **Free and drop-in**; [the V&A's Friday Late page](https://www.vam.ac.uk/info/friday-late) has the programme. Our [V&A guide](/articles/v-and-a-guide/) covers the galleries.
 
 ![The Cast Courts at the V&A, with a full-size plaster copy of a carved pulpit and doorway behind a Renaissance statue](../../assets/articles/v-and-a-guide/cast-courts.jpg)
 
 *The Cast Courts at the V&A. Photo: [Thaler Tamas](https://commons.wikimedia.org/wiki/File:Cast_Courts.Victoria_and_Albert_Museum._FotoThalertamas.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-### Tate Modern Lates
+### Tate Modern on a Friday night
 
-*Bankside, SE1 9TG · 27 November 2026, 6pm to 10pm · free*
+*Bankside, SE1 9TG · open until 9pm Friday and Saturday · free*
 
-**A night of music and art built around Tarek Atoui's Hyundai Commission in the Turbine Hall**, a sound installation that musicians play live: on 27 November the electronic musicians Nkisi and Mhamad Safa use it as a sound system. Most of it is drop-in; a few activities need a free ticket, given out on the day. **Free.** It falls on the same night as the V&A's Late, so pick one. Details are on [Tate's Lates page](https://www.tate.org.uk/whats-on/tate-modern/tate-modern-lates), and our [Tate Modern guide](/articles/tate-modern-guide/) covers the rest of the building.
+**Open until 9pm on Fridays and Saturdays, with live sessions in Tarek Atoui's Hyundai Commission in the Turbine Hall**, a sound installation that musicians play live. The next sessions are on 11 December and 15 January, free with a ticket; the [live programme page](https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui) has the line-ups and booking links. **Free.** Our [Tate Modern guide](/articles/tate-modern-guide/) covers the rest of the building.
 
 For the Science Museum's adults-only Lates, see the [Science Museum guide](/articles/science-museum-guide/) and [science in London](/articles/science-events-london/).
 
@@ -96,7 +96,7 @@ For the Science Museum's adults-only Lates, see the [Science Museum guide](/arti
 
 **The public floors are full of people on their own**: reading, working on laptops at the café tables, or sitting in the window seats facing the King's Library, George III's books in a glass tower in the middle of the building. The free **Treasures Gallery** has manuscripts, maps and printed books from the collection, and paid exhibitions run alongside (*Agatha Christie* is on now). A free Reader Pass gets you into the Reading Rooms if you have research to do.
 
-**Open Monday to Thursday 9.30am to 8pm, Friday until 6pm, Saturday until 5pm and Sunday 11am to 5pm.** The Treasures Gallery closes at 5pm on 26 November and 3 December 2026, and **the whole St Pancras site is closed on 12 and 13 December 2026**. [The Library's visit page](https://www.bl.uk/visit) has the current hours. For other places to work, see our [laptop-friendly cafés](/articles/laptop-friendly-cafes-london/); the [King's Cross guide](/articles/kings-cross-area-guide/) covers the streets around it.
+**Open Monday to Thursday 9.30am to 8pm, Friday until 6pm, Saturday until 5pm and Sunday 11am to 5pm.** The Treasures Gallery closes at 5pm on 3 December 2026, and **the whole St Pancras site is closed on 12 and 13 December 2026**. [The Library's visit page](https://www.bl.uk/visit) has the current hours. For other places to work, see our [laptop-friendly cafés](/articles/laptop-friendly-cafes-london/); the [King's Cross guide](/articles/kings-cross-area-guide/) covers the streets around it.
 
 ### Sir John Soane's Museum, Holborn
 
@@ -154,7 +154,7 @@ A seat in the dark facing a stage is the easiest place in London to be on your o
 
 - **Ronnie Scott's, 47 Frith Street, Soho.** Besides the main shows, the jazz club runs a **Late Late Show** in the main room and another in the smaller Upstairs bar, where *Viva Cuba* plays Cuban music from 20 November 2026 to 29 January 2027. Main-room shows by big names sell out, so [book ahead](https://www.ronniescotts.co.uk/).
 - **Wigmore Hall, Marylebone.** The chamber music hall on Wigmore Street, where the audience comes to listen in silence. **Under-35s get £5 tickets** across the season by adding a date of birth to a free account; [the under-35 page](https://www.wigmore-hall.org.uk/whats-on/series/under-35) explains it.
-- **St Martin-in-the-Fields, Trafalgar Square.** **Friday lunchtime concerts at 1pm**, often young soloists: **£10, or £20 with fish and chips** in the Café in the Crypt, booked in advance. Harpsichordist Nathaniel Mander plays Bach on 27 November 2026; [the lunchtime concerts page](https://www.stmartin-in-the-fields.org/lunchtime-concerts/) lists the rest.
+- **St Martin-in-the-Fields, Trafalgar Square.** **Friday lunchtime concerts at 1pm**, often young soloists: **£10, or £20 with fish and chips** in the Café in the Crypt, booked in advance. [The lunchtime concerts page](https://www.stmartin-in-the-fields.org/lunchtime-concerts/) lists the rest.
 
 The [live music venues guide](/articles/best-live-music-venues-london/) covers the gig rooms.
 

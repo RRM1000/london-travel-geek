@@ -28,7 +28,7 @@ faq:
   - q: "How much does The View from The Shard cost?"
     a: "Standard tickets for ages 13 and over start from £28, child tickets for ages 4 to 12 from £10, and children under 4 go free. The All Inclusive ticket, with a glass of Moët & Chandon champagne or a non-alcoholic cocktail and £5 to spend in the shop, starts from £38. Prices vary by day and time, so put your date into the booking page."
   - q: "Is The View from The Shard open on Mondays and Tuesdays?"
-    a: "Mostly not from November 2026 to March 2027. The operator's calendar shows it closed on Mondays and Tuesdays from November 2026 to March 2027, apart from a few dates: 23 November, 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 25 November and on 24, 25 and 26 December."
+    a: "Mostly not from November 2026 to March 2027. The operator's calendar shows it closed on Mondays and Tuesdays from November 2026 to March 2027, apart from a few dates: 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 24, 25 and 26 December."
   - q: "What is the View Guarantee at The Shard?"
     a: "If bad weather means you cannot see at least three of five landmarks (the London Eye, the Walkie Talkie, Tower Bridge, One Canada Square and St Paul's Cathedral), the duty manager gives you a revisit voucher as you leave. It is valid for at least three months and books a free standard ticket. You must claim it on the day, before you leave the building."
   - q: "Can you get a refund or change a Shard ticket?"
@@ -52,7 +52,7 @@ faq:
 > - **Sunset:** in winter it falls between about 15:55 and 16:45, so a slot around 15:00 gets you daylight, dusk and the lit city.
 > - **Bags:** nothing larger than 55 x 38 x 20 cm, and no cloakroom.
 
-> ⚠️ **The Shard is shut on Mondays and Tuesdays from November 2026 to March 2027.** The operator's calendar runs to March 2027 and shows the gallery closed those two days, except 23 November, 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 25 November and 24, 25 and 26 December. Tickets are non-refundable, so check the date before you pay.
+> ⚠️ **The Shard is shut on Mondays and Tuesdays from November 2026 to March 2027.** The operator's calendar runs to March 2027 and shows the gallery closed those two days, except 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 24, 25 and 26 December. Tickets are non-refundable, so check the date before you pay.
 
 ---
 
@@ -130,7 +130,7 @@ The operator's [opening times calendar](https://www.theviewfromtheshard.com/open
 Exceptions to the table, as listed by the operator:
 
 - **Open on a Monday or Tuesday:** 23 November (11:00 to 19:00), 22 December (11:00 to 19:00), 28 and 29 December (11:00 to 19:00), 15 and 16 February (11:00 to 19:00), and 29 to 31 March, the Easter holiday (13:00 to 21:00).
-- **Different hours:** 21 November closes at 20:00, 3 December at 17:00, 5 December at 20:00, 26 November opens at 09:30 and closes at 17:00, 31 December runs 10:00 to 17:00, and 1 January is 11:00 to 19:00. Valentine's weekend, 12 and 14 February, runs 10:00 to 22:00.
+- **Different hours:** 3 December closes at 17:00, 5 December at 20:00, 31 December runs 10:00 to 17:00, and 1 January is 11:00 to 19:00. Valentine's weekend, 12 and 14 February, runs 10:00 to 22:00.
 - **Closed:** 25 November, and 24, 25 and 26 December.
 
 ---

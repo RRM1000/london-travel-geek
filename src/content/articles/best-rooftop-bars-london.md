@@ -103,7 +103,7 @@ A seventh-floor terrace on Carter Lane looking straight at the dome of St Paul's
 
 *South Bank · top of Sea Containers London · Cited by 10 sources · [book a table](https://www.sevenrooms.com/explore/12thknot/reservations/create/search)*
 
-The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked** and closes at 10pm. The Golden Hour cocktail (Laurent-Perrier, Grey Goose, strawberry, basil) is £23; the Kiya Fizz £18. Indoor tables can be booked for up to 15. Open Tuesday to Saturday from 5pm, over-18s. **It is closed for private events on 17, 18, 19 and 24 November 2026.**
+The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked** and closes at 10pm. The Golden Hour cocktail (Laurent-Perrier, Grey Goose, strawberry, basil) is £23; the Kiya Fizz £18. Indoor tables can be booked for up to 15. Open Tuesday to Saturday from 5pm, over-18s.
 
 ## Named by nine sources
 

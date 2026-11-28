@@ -24,7 +24,7 @@ faq:
   - q: "Can you swim in the ponds on the walk?"
     a: "Yes. The route passes the Ladies' Pond and the Men's Pond, which open year-round from 7am (7.30am on some winter dates), and the Mixed Pond, which opens April to October only. A swim costs £5, or £3 for concessions and under-16s. From late May to early September some sessions have to be booked in advance."
   - q: "Is Hampstead Heath free?"
-    a: "Yes. The Heath, Parliament Hill and Primrose Hill are all free. Kenwood House and Burgh House are free to enter; Keats House charges. Primrose Hill is locked from 10pm to 6am on Friday, Saturday and Sunday nights in summer, and every night from 30 October to 9 November 2026."
+    a: "Yes. The Heath, Parliament Hill and Primrose Hill are all free. Kenwood House and Burgh House are free to enter; Keats House charges. Primrose Hill is locked from 10pm to 6am on Friday, Saturday and Sunday nights in summer."
 ---
 
 **This route starts in Hampstead village**, crosses the Heath to **Kenwood House**, comes down past the bathing ponds to **Parliament Hill**, and finishes on top of **Primrose Hill**: ten numbered stops, **about 9km and four to five hours** with stops. It is hilly, and almost all of it is free.
@@ -181,7 +181,7 @@ For more, see the [Hampstead area guide](/articles/hampstead-area-guide/#where-t
 | **Saturday** | Burgh House and Keats House closed. Burgh House café still open |
 | **Mon–Tue** | Burgh House, its café and Keats House all closed. Kenwood and the Heath as normal |
 
-**What closes:** **Burgh House** on Mondays, Tuesdays and Saturdays, and its café on Mondays and Tuesdays. **Keats House** on Mondays, Tuesdays and Saturdays, and from 1pm to 2pm on the days it opens. The **Mixed Pond** from November to March. **Primrose Hill** at 10pm on summer Friday, Saturday and Sunday nights, and every night from 30 October to 9 November 2026. **Kenwood** only from 24 to 26 December. **Lemonia** on Sunday evenings.
+**What closes:** **Burgh House** on Mondays, Tuesdays and Saturdays, and its café on Mondays and Tuesdays. **Keats House** on Mondays, Tuesdays and Saturdays, and from 1pm to 2pm on the days it opens. The **Mixed Pond** from November to March. **Primrose Hill** at 10pm on summer Friday, Saturday and Sunday nights. **Kenwood** only from 24 to 26 December. **Lemonia** on Sunday evenings.
 
 **On a Thursday or Friday** every door is open and the Keats House tour runs.
 

@@ -111,7 +111,7 @@ Ham House stood in for **Bridgerton House, Penwood House and Benedict Bridgerton
 ![Ham House in Richmond, a red-brick Jacobean mansion with tall chimneys, seen across the garden lawn and its reclining stone statue](../../assets/articles/bridgerton-london/ham-house-richmond.jpg)
 *Ham House, Richmond.*
 
-**Ham Street, Ham, Richmond, Surrey, TW10 7RS.** **Garden 10am–4pm in November, with the house open on tours only: weekday conservation tours run 10 to 24 November, and Christmas at Ham House runs 28 November 2026 to 3 January 2027.** No pre-booking for the garden — go to Visitor Reception on arrival. **Adult £18.00 (£19.80 with Gift Aid), child (5–17) £9.00, family (2 adults + up to 3 children) £45.00.** National Trust members go free.
+**Ham Street, Ham, Richmond, Surrey, TW10 7RS.** **Garden 10am–4pm in November; Christmas at Ham House runs 28 November 2026 to 3 January 2027.** No pre-booking for the garden — go to Visitor Reception on arrival. **Adult £18.00 (£19.80 with Gift Aid), child (5–17) £9.00, family (2 adults + up to 3 children) £45.00.** National Trust members go free.
 
 ### Osterley Park and House, Isleworth
 
@@ -138,7 +138,7 @@ Robert Adam's house played the **Full Moon Ball** in series three's second episo
 ![The Privy Garden at Hampton Court Palace, clipped yew obelisks radiating from a circular pond in front of a wrought-iron screen](../../assets/articles/bridgerton-london/hampton-court-privy-garden.jpg)
 *The Privy Garden, Hampton Court Palace.*
 
-Pricing until 27 November 2026: **adult £30.00 off-peak (weekdays) / £33.00 peak (weekends and bank holidays)**, child (5–17) £15.00/£16.50, under-5s free, senior and student £24.30/£26.30. **East Molesey, Surrey, KT8 9AU.**
+From 28 November 2026 to 3 January 2027, with the Winter Palace walkthrough included: **adult £33.00 off-peak (weekdays) / £36.00 peak (weekends and bank holidays)**, child (5–17) £16.50/£18.00, under-5s free, senior and student £26.30/£28.80. Our [Hampton Court Palace guide](/articles/hampton-court-palace-guide/) has the full price list. **East Molesey, Surrey, KT8 9AU.**
 
 ### Lancaster House and the Reform Club: real, but not open
 
@@ -173,7 +173,7 @@ Most of the grand interiors were filmed outside London. Each needs a full day.
 | Castle Howard, North Yorkshire | Clyvedon Castle, the Duke of Hastings's estate (S1) | House and Gardens season ended 31 Oct; Christmas event from 12 Nov |
 | Blenheim Palace, Oxfordshire | Buckingham House (S3) | Park and Gardens from £34 adult |
 | Basildon Park, Berkshire | Featherington garden (S2); Lady Tilley Arnold's home (S3) | £20 house and garden |
-| Claydon House, Buckinghamshire | The wedding breakfast (S3) | £12 house and garden; house closed until 14 November, then Fri–Mon only |
+| Claydon House, Buckinghamshire | The wedding breakfast (S3) | £12 house and garden; house open Fri–Mon only |
 | Waddesdon Manor, Buckinghamshire | Queen Charlotte | Grounds £14, house and grounds £27 |
 | Belton House, Lincolnshire | King George's residence, Queen Charlotte | National Trust — see below |
 
@@ -223,7 +223,7 @@ Basildon's Georgian rooms and rose garden did double duty: the **Featherington f
 
 ### Claydon House, Buckinghamshire
 
-The **wedding breakfast** in series three's episode seven was filmed here, in a room dressed as the Featheringtons' dining room. **Adult £13.20 (£12.00 without Gift Aid), child £6.00, family £30.00.** The house is closed until 14 November, when it reopens for House of Bells, and opens **Friday to Monday only**, so plan around that rather than around London train times. The gardens are closed until March 2027.
+The **wedding breakfast** in series three's episode seven was filmed here, in a room dressed as the Featheringtons' dining room. **Adult £13.20 (£12.00 without Gift Aid), child £6.00, family £30.00.** The house is open for House of Bells on **Fridays to Mondays only**, so plan around that rather than around London train times. The gardens are closed until March 2027.
 
 ### Waddesdon Manor, Buckinghamshire
 

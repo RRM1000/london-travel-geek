@@ -22,7 +22,7 @@ faq:
   - q: "Is the George Inn really London's last galleried inn?"
     a: "Yes. The National Trust, which owns it, describes it as London's last remaining galleried inn. The present building went up after the Southwark fire of 1676. Greene King runs it as a pub, open daily from 11am, and the cobbled yard in front of the galleries is where most people drink in summer."
   - q: "Can you visit the Rose Playhouse?"
-    a: "Only on a booked guided tour. In autumn 2026 the Rose runs 45-minute tours on Thursdays from 17 September to 26 November, at £12 or £8 for concessions, free to Southwark residents and up to four under-16s with an adult, booked in advance. The remains of the 1587 playhouse are kept under water and outlined in rope lights. On other days the building at 56 Park Street is shut."
+    a: "Only on a booked guided tour. The autumn 2026 series ran on Thursdays to 26 November; tours last 45 minutes and cost £12 or £8 for concessions, free to Southwark residents and up to four under-16s with an adult, booked in advance. The remains of the 1587 playhouse are kept under water and outlined in rope lights. On other days the building at 56 Park Street is shut."
   - q: "How much does the Bankside and Borough walk cost?"
     a: "Nothing, if you stay outside. The inn yards, Cross Bones gates, Borough Market, Southwark Cathedral, Winchester Palace, the first Globe's site, Tate Modern and the Millennium Bridge are all free. The paid stops are the Golden Hinde (£6), the Clink Prison Museum (£10 for an adult), the Rose tour (£12) and the Globe's guided tour (£31)."
 ---
@@ -177,7 +177,7 @@ Across Southwark Bridge Road, at **56 Park Street**, is **the Rose**. Philip Hen
 
 *The Rose, underwater.*
 
-> ⚠️ **The Rose opens by guided tour only, and in autumn 2026 only on Thursdays**, from 17 September to 26 November. Tours last about 45 minutes and cost **£12, or £8 for concessions**; they are free to Southwark residents and up to four under-16s with an adult. Booking is required: [book here](https://www.trybooking.com/uk/GTZW). On other days, 56 Park Street is shut.
+> ⚠️ **The Rose opens by guided tour only, on set dates.** The autumn 2026 series ran on Thursdays to 26 November. Tours last about 45 minutes and cost **£12, or £8 for concessions**; they are free to Southwark residents and up to four under-16s with an adult. Booking is required: [book here](https://www.trybooking.com/uk/GTZW). On other days, 56 Park Street is shut.
 
 Rose Alley, beside it, leads back to the river. Turn left.
 

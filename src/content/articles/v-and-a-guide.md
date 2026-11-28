@@ -23,7 +23,7 @@ faq:
   - q: "What are the V&A's opening hours?"
     a: "Daily 10:00 to 17:45, and Fridays 10:00 to 22:00, although some galleries close after 17:45. Staff begin clearing the galleries 30 minutes before closing. The museum is closed from 24 to 26 December."
   - q: "What is Friday Late at the V&A?"
-    a: "A free, drop-in evening of performance, film, installations and DJs on the last Friday of every month except January, May and December. The next is (Im)Possible Bodies on Friday 27 November 2026. The museum is likely to be crowded and may have music playing."
+    a: "A free, drop-in evening of performance, film, installations and DJs on the last Friday of every month except January, May and December. The museum is likely to be crowded and may have music playing."
   - q: "What should you see at the V&A in a short visit?"
     a: "The Cast Courts, the seven Raphael Cartoons, the Jewellery galleries and the Gamble, Morris and Poynter refreshment rooms. The V&A's own Collection highlights trail covers ten objects on levels 0 and -1, including the Ardabil Carpet and Rodin's Cybele."
   - q: "Is the V&A's Fashion Gallery open?"
@@ -39,7 +39,7 @@ faq:
 > - **Two paid exhibitions.** **Constantinople to Istanbul: One City, Two Empires** runs to 9 May 2027 (£25 weekdays, £27 weekends). **Rising Voices** runs to 10 January 2027 (£17). The V&A recommends booking ahead.
 > - **Free:** the **Freddie Mercury | Splendid Things** trail to 17 January 2027, with no ticket needed.
 > - **The galleries to start with:** the Cast Courts, the Raphael Cartoons, the Jewellery galleries, and the refreshment rooms that opened in 1868.
-> - **Friday Late** is on the last Friday of most months, free and drop-in. The next is **27 November 2026**.
+> - **Friday Late** is on the last Friday of most months, free and drop-in, with none in December or January.
 > - **Closed until 2028:** the Fashion Gallery and the South Asia gallery.
 > - **Short on time?** <a href="https://www.getyourguide.com/activity/-t879664?partner_id=WWP7I0R&amp;cmp=v-and-a-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells a guided tour of about 80 minutes</a> that includes entry.
 
@@ -80,7 +80,7 @@ The V&A also runs its own [self-guided trails](https://www.vam.ac.uk/info/va-tra
 
 **The V&A is open until 22:00 every Friday.** Shops stay open until 21:45 and cloakrooms until 21:30.
 
-- **[Friday Late](https://www.vam.ac.uk/info/friday-late):** the last Friday of every month except January, May and December. Free and drop-in, with live performance, film, installations, debate and DJs. The next is **(Im)Possible Bodies on Friday 27 November 2026**. Expect crowds and music, and the Quiet Space may not be available.
+- **[Friday Late](https://www.vam.ac.uk/info/friday-late):** the last Friday of every month except January, May and December. Free and drop-in, with live performance, film, installations, debate and DJs. Expect crowds and music, and the Quiet Space may not be available.
 - **[Festive Fridays](https://www.vam.ac.uk/event/ox3B2Zkmg7W/festive-friday-nov-dec-2026):** free, on **20 November and 4, 11 and 18 December**. Live music in the Dome includes the Rock Choir at 18:00, 19:00 and 20:00 and Freddie Mercury tribute performances at 18:30, 19:30 and 20:30. Seasonal drinks are sold at the Dome Bar.
 
 ---

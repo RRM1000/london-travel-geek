@@ -305,7 +305,7 @@ An **1881 covered market in cream, maroon and green wrought iron**, standing on 
 
 **Day to day it is shops, bars and restaurants under the ironwork**, not stalls.
 
-> ⚠️ **It keeps City hours and is quiet at weekends.** The shops, bars and restaurants trade on weekdays, and around six on a weekday evening is when it is fullest. At weekends, pop-up markets run from noon to 5pm: SoLo Craft Fair on the second Saturday of the month (next on 14 November and 12 December 2026).
+> ⚠️ **It keeps City hours and is quiet at weekends.** The shops, bars and restaurants trade on weekdays, and around six on a weekday evening is when it is fullest. At weekends, pop-up markets run from noon to 5pm: SoLo Craft Fair on the second Saturday of the month (next on 12 December 2026).
 
 **Gracechurch Street EC3V 1LT**, two minutes from Bank or Monument. Free, roofed, and open to walk through at any hour.
 

@@ -43,10 +43,10 @@ faq:
 
 Kensington Palace is the official London residence of the Prince and Princess of Wales and, in the part open to visitors, the house where Queen Victoria was born and raised. It sits inside Kensington Gardens, a ten-minute walk from either High Street Kensington or Queensway, and Historic Royal Palaces, the charity that also runs the Tower of London and Hampton Court, sells the tickets.
 
-Two things shape a visit until spring 2027. The Queen's State Apartments are shut for re-presentation until spring 2027, and the palace is closed every Monday and Tuesday. In return, adult tickets cost £13.00 to £16.00, against £19.00 until 15 November.
+Two things shape a visit until spring 2027. The Queen's State Apartments are shut for re-presentation until spring 2027, and the palace is closed every Monday and Tuesday. In return, adult tickets cost £16.00 until 3 January and £13.00 after that.
 
 > 💡 **The Short Version:**
-> - **Price:** Adult £13.00 from 18 to 22 November, £16.00 from 25 November to 3 January (Victoria's Countryside Christmas included), then £13.00 to 24 March 2027. Children 5–15 and young people 16–17 pay half; under-5s are free. An optional 10% donation is added at checkout. Book through [Historic Royal Palaces](https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/).
+> - **Price:** Adult £16.00 to 3 January (Victoria's Countryside Christmas included), then £13.00 to 24 March 2027. Children 5–15 and young people 16–17 pay half; under-5s are free. An optional 10% donation is added at checkout. Book through [Historic Royal Palaces](https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/).
 > - **Open:** Wednesday to Sunday, from 10am to 4pm (noon on some Sundays), last entry 3pm. **Closed every Monday and Tuesday to 23 March 2027, and on 24, 25 and 26 December.**
 > - **Free:** The palace gardens and the Sunken Garden, with the Diana statue, need no ticket.
 > - **Time needed:** Two to three hours inside. The quietest slot is 1pm to 3pm.
@@ -71,7 +71,7 @@ Tickets are timed to 30-minute slots. You can arrive at any point inside your sl
 
 *Prices are those listed for 18 November 2026 to 24 March 2027.*
 
-Prices fall on 18 November, when the King's Gallery closes: an adult ticket is £19.00 up to 15 November. The 25 November to 3 January price includes Victoria's Countryside Christmas, and every ticket for those dates includes it. Add 10% for the optional donation. Tick the Gift Aid box and Historic Royal Palaces can claim an extra 25% of the ticket value at no cost to you.
+Prices fell when the King's Gallery closed on 18 November. The price to 3 January includes Victoria's Countryside Christmas, and every ticket for those dates includes it. Add 10% for the optional donation. Tick the Gift Aid box and Historic Royal Palaces can claim an extra 25% of the ticket value at no cost to you.
 
 An audio guide is included in the price, in English, French, German, Italian, Japanese, Mandarin, Portuguese, Spanish and British Sign Language.
 
@@ -157,7 +157,6 @@ You view the garden from the covered Cradle Walk, entering by the Sunken Garden 
 - **Victoria's Countryside Christmas:** 25 November to 3 January, included in admission.
 - **The Duke tour:** Saturdays to 19 December, then Saturdays from 2 January to 20 March 2027, 11am to 12.15pm. It goes behind the scenes in the State Apartments, including rooms not normally open, and meets inside the ticket office. £49.00 with palace admission included, rising to £55.00 from 2 January. Online booking only.
 - **Palace in the Park:** a walking tour of the grounds, Wednesdays and Sundays to 20 December, 12pm to 1.15pm. It is a separate ticket and doesn't include palace admission.
-- **Power, Perfume and Scandal:** weekends to 22 November, 10.30am to 2.45pm, included in admission, no booking.
 
 Our [Christmas in London guide](/articles/christmas-in-london/) puts these alongside the markets and light trails, and [Things to Do in London in December](/articles/things-to-do-in-london-in-december/) and [in January](/articles/things-to-do-in-london-in-january/) list the dates against the rest of the month. Hyde Park's [Winter Wonderland](/articles/hyde-park-winter-wonderland/) is a short walk east across the park.
 

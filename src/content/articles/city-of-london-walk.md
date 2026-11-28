@@ -93,7 +93,7 @@ It is now a **covered courtyard of shops and restaurants under a glass roof**, r
 
 Round the corner on **Bartholomew Lane**, and the strongest argument for walking this route on a weekday.
 
-It is **free** and **open Monday to Friday only, 10am to 5pm, last entry 4.30pm**. The gold bar you can try to lift is the exhibit everyone remembers. It closes at weekends and on bank holidays, stays open late until 8pm on the third Thursday of the month, and closes at 3pm on Friday 27 November.
+It is **free** and **open Monday to Friday only, 10am to 5pm, last entry 4.30pm**. The gold bar you can try to lift is the exhibit everyone remembers. It closes at weekends and on bank holidays, stays open late until 8pm on the third Thursday of the month.
 
 ## 3. Leadenhall Market
 

@@ -69,7 +69,7 @@ You can also walk in through the Corner café on the north riverside side from 1
 
 The Hyundai Commission is **Tarek Atoui: Hold**, free and open to **11 April 2027**. Atoui, a sound artist and composer, has filled the hall with instruments played by wind and machine: bamboo pipes channelling air through Chinese and Southeast Asian shengs, Korean drums struck by mechanised mallets, Uzbek karnai horns, and textiles up to 30 metres long that move with the air currents. Microphones sample the sound and software replays it, so it changes through the day. You can sit or lie on stones along the floor and feel them vibrate.
 
-Musicians play the installation in a series of live sessions, free with a ticket. The next are on 27 November, 11 December and 15 January; the [live programme page](https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui) lists the line-ups and booking links.
+Musicians play the installation in a series of live sessions, free with a ticket. The next are on 11 December and 15 January; the [live programme page](https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui) lists the line-ups and booking links.
 
 ---
 
@@ -140,7 +140,7 @@ For other views without a ticket, see our [best views in London](/articles/best-
 
 ## Late openings and events
 
-Tate Modern stays open until 21:00 on Fridays and Saturdays, and the galleries are quieter in the evening. The **Corner** bar and café on Level 1 of the Natalie Bell Building stays open until 23:00 Tuesday to Saturday and runs music nights. Natural Jazz with Voices Radio is free on the first Friday of the month (next on 4 December), and Pour Decisions, a night of beer and records, is free on 26 November. Check the [Corner page](https://www.tate.org.uk/visit/tate-modern/corner) for new dates.
+Tate Modern stays open until 21:00 on Fridays and Saturdays, and the galleries are quieter in the evening. The **Corner** bar and café on Level 1 of the Natalie Bell Building stays open until 23:00 Tuesday to Saturday and runs music nights. Natural Jazz with Voices Radio is free on the first Friday of the month (next on 4 December). Check the [Corner page](https://www.tate.org.uk/visit/tate-modern/corner) for new dates.
 
 ---
 

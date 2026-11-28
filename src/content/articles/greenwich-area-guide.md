@@ -141,7 +141,7 @@ The UNESCO core: four separate sites within five minutes of each other, some fre
 ### Greenwich town centre
 A compact grid around the covered market.
 
-**Greenwich Market** is covered, so it works in the rain, and mixes antiques, crafts and makers with food. It is **open daily, 10am to 5.30pm**, closed on Christmas Day and the first six Mondays of the year. There are no stalls on Monday 9 and Tuesday 10 November while the Christmas lights go up; the shops stay open. **Goddards at Greenwich** has sold pie and mash here since 1890. There is also a **street food market by the Cutty Sark**.
+**Greenwich Market** is covered, so it works in the rain, and mixes antiques, crafts and makers with food. It is **open daily, 10am to 5.30pm**, closed on Christmas Day and the first six Mondays of the year. **Goddards at Greenwich** has sold pie and mash here since 1890. There is also a **street food market by the Cutty Sark**.
 
 Around it, **Church Street, Nelson Road and College Approach** hold the second-hand bookshops, a printmakers' gallery, a guitar shop and several pubs — including **The Admiral Hardy** on the market itself.
 

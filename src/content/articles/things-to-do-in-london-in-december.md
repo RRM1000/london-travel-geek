@@ -227,7 +227,7 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 
 **Daylight.** Sunset is **3.57pm on 1 December**, about **3.53pm from the 10th to the 15th**, **3.55pm on 21 December** and **4.02pm on the 31st**. Sunrise moves from 7.41am to 8.04am. **The shortest day is 21 December: sunrise at 8.01am, sunset at 3.55pm, 7 hours 54 minutes of daylight.**
 
-**Tube strikes.** RMT drivers strike for 24 hours from noon on **Thursday 26 November, Thursday 17 December and Saturday 19 December 2026**, and on **Monday 4 January and Wednesday 6 January 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Saturday 19 December is the last Saturday before Christmas Day, and the day of the Albert Hall's first carol concerts and the Abbey's choir concert. Check TfL Go before you travel; the February dates are in our [getting around London guide](/articles/getting-around-london-transport-guide/).
+**Tube strikes.** RMT drivers strike for 24 hours from noon on **Thursday 17 December and Saturday 19 December 2026**, and on **Monday 4 January and Wednesday 6 January 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Saturday 19 December is the last Saturday before Christmas Day, and the day of the Albert Hall's first carol concerts and the Abbey's choir concert. Check TfL Go before you travel; the February dates are in our [getting around London guide](/articles/getting-around-london-transport-guide/).
 
 **Working out which month suits you best?** [Best time to visit London](/articles/best-time-to-visit-london/) compares December against the rest of the year, and [November's guide](/articles/things-to-do-in-london-in-november/) covers the month before. With children, see [London with children](/articles/london-with-children/).
 
@@ -241,6 +241,6 @@ One evening pick a day, each at a different venue.
 
 ## Looking ahead to January
 
-Winter Wonderland closes on **3 January** with its Family Fun Day. The London New Year's Day Parade is on **Friday 1 January**, 1pm. Our [January guide](/articles/things-to-do-in-london-in-january/) has the Parade, the end of the Christmas season, the Masters snooker, MimeLondon and London Art Fair, and [London deals this month](/articles/london-deals-this-month/) has this month's theatre offers, cheap fares and the £1 Roman Baths return offer. For the rest of the Christmas run see [Christmas in London](/articles/christmas-in-london/), and for Lunar New Year, the Six Nations and half term, [February's guide](/articles/things-to-do-in-london-in-february/).
+Winter Wonderland closes on **3 January** with its Family Fun Day. The London New Year's Day Parade is on **Friday 1 January**, 1pm. Our [January guide](/articles/things-to-do-in-london-in-january/) has the Parade, the end of the Christmas season, the Masters snooker, MimeLondon and London Art Fair, and [London deals](/articles/london-deals-this-month/) has December's theatre offers, cheap fares and the £1 Roman Baths return offer. For the rest of the Christmas run see [Christmas in London](/articles/christmas-in-london/), and for Lunar New Year, the Six Nations and half term, [February's guide](/articles/things-to-do-in-london-in-february/).
 
 <div data-submit-event></div>

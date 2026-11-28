@@ -101,7 +101,7 @@ Independent travel is cheaper and gives you longer in Brighton. A tour is worth 
 
 ### The Royal Pavilion
 
-**£21.50 for an adult on the door, with 5% off standard admission booked online** — £13.00 for a child aged 5 to 18, and a family of one adult and two children gets one child ticket free. Brighton and Hove residents (BN1, BN2, BN3 and BN41 postcodes) pay £16.50, which also covers up to four children. **It's a 15–20 minute walk from Brighton station.** Open **9:30am to 5:45pm from April to September and 10am to 5:15pm from October to March**, last admission 45 minutes before closing. It is closed all day on 18 November 2026 for a private event, from 2:30pm on 24 December 2026, all day on 25 and 26 December 2026 and on 1 January 2027. The audio guide is £3 in a group or £4 alone, or £3 on your own phone.
+**£21.50 for an adult on the door, with 5% off standard admission booked online** — £13.00 for a child aged 5 to 18, and a family of one adult and two children gets one child ticket free. Brighton and Hove residents (BN1, BN2, BN3 and BN41 postcodes) pay £16.50, which also covers up to four children. **It's a 15–20 minute walk from Brighton station.** Open **9:30am to 5:45pm from April to September and 10am to 5:15pm from October to March**, last admission 45 minutes before closing. It closes from 2:30pm on 24 December 2026, and all day on 25 and 26 December 2026 and on 1 January 2027. The audio guide is £3 in a group or £4 alone, or £3 on your own phone.
 
 ![The Royal Pavilion's domed and pinnacled front entrance, seen from the lawn with visitors passing beneath its portico](../../assets/articles/brighton-seven-sisters-day-trip/royal-pavilion.jpg)
 

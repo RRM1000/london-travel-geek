@@ -99,7 +99,7 @@ Fitzrovia has its own share of the commemorative plaques marking where notable p
 2. **The BT Tower** — The tallest building in the UK from 1964 to 1980, and still the thing you navigate by. Closed to the public since 1971; sold in 2024 to MCR Hotels, who plan to turn it into a hotel.
 3. **Fitzroy Square** — A Georgian square with Robert Adam frontages on two sides.
 4. **The Fitzroy Tavern** — The pub that gave the area its name. George Orwell and Dylan Thomas drank here.
-5. **The Fitzrovia Chapel** — The surviving chapel of the Middlesex Hospital, which was demolished around it. A plain brick exterior on Pearson Square hides a ceiling of gold mosaic. Free, no booking. Open most Mondays to Wednesdays, 11am to 5pm, and at least one Sunday a month, noon to 5pm; daily during exhibitions, including *Middlesex Hospital Blues* from 16 October to 18 November 2026.
+5. **The Fitzrovia Chapel** — The surviving chapel of the Middlesex Hospital, which was demolished around it. A plain brick exterior on Pearson Square hides a ceiling of gold mosaic. Free, no booking. Open most Mondays to Wednesdays, 11am to 5pm, and at least one Sunday a month, noon to 5pm; daily during exhibitions.
 
 ![The gold mosaic vaulted ceiling and stained glass windows inside the Fitzrovia Chapel](../../assets/articles/fitzrovia-area-guide/fitzrovia-chapel-ceiling.jpg)
 

@@ -150,7 +150,7 @@ If you are not going in, the ship is free to look at from the street, and **the 
 
 *Greenwich Market.*
 
-**Two minutes inland, and the lunch stop.** Covered, open daily 10am to 5.30pm, with crafts, antiques and makers' stalls alongside street food. It closes only on Christmas Day and the first six Mondays of the year, and there are no stalls on Monday 9 and Tuesday 10 November (the shops stay open).
+**Two minutes inland, and the lunch stop.** Covered, open daily 10am to 5.30pm, with crafts, antiques and makers' stalls alongside street food. It closes only on Christmas Day and the first six Mondays of the year.
 
 **Goddards** has sold pie and mash a few doors away since 1890, to recipes it says have not changed. Weekends are shoulder to shoulder; weekdays have room.
 
@@ -163,8 +163,8 @@ If you are not going in, the ship is free to look at from the street, and **the 
 **Wren's hospital for seamen.** Three things here, three answers on cost:
 
 - **The grounds** are free and open daily 8am to 11pm.
-- **The Chapel** is free, 10am to 5pm, and closed all day on 26 November. It was rebuilt in 1779 by James "Athenian" Stuart after a fire.
-- **The Painted Hall** is £19, children free, open 10am to 5pm (last entry 4.30pm) and closed all day 16 to 19 November. The ticket converts to an annual pass at no extra cost. Talks about the ceiling run every 30 minutes from 11am to 4pm. Buy tickets at the Visitor Centre by the Cutty Sark.
+- **The Chapel** is free, 10am to 5pm. It was rebuilt in 1779 by James "Athenian" Stuart after a fire.
+- **The Painted Hall** is £19, children free, open 10am to 5pm (last entry 4.30pm). The ticket converts to an annual pass at no extra cost. Talks about the ceiling run every 30 minutes from 11am to 4pm. Buy tickets at the Visitor Centre by the Cutty Sark.
 
 ![The colonnade beside the Queen's House at the Old Royal Naval College, its white columns throwing long shadows across the flagstones](../../assets/articles/canary-wharf-greenwich-walk/naval-college-colonnade.jpg)
 

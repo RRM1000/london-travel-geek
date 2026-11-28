@@ -117,7 +117,7 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 
 ### Eat & Drink Festival Christmas, Olympia
 
-**Thursday 26 – Sunday 29 November 2026.** The food section of the [Ideal Christmas Show](https://www.theidealchristmasshow.co.uk/eat-drink-festival) at Olympia: a Festive Food Hall of independent producers, a Christmas Market of chutneys, breads, cheeses, cured meats and seafood, and festive cocktail bars. It is built for hamper shopping. For outdoor food markets this winter, see our [Christmas markets guide](/articles/christmas-markets-london/).
+**Thursday 26 – Sunday 29 November 2026.** The food section of the [Ideal Christmas Show](https://www.theidealchristmasshow.co.uk/eat-drink-festival) at Olympia: a Festive Food Hall of independent producers, a Christmas Market of chutneys, breads, cheeses, cured meats and seafood, and festive cocktail bars. It is built for hamper shopping. For outdoor food markets in winter, see our [Christmas markets guide](/articles/christmas-markets-london/).
 
 ### London Vegan Fayre
 

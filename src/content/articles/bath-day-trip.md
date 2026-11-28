@@ -202,7 +202,7 @@ Most Stonehenge trips from London bundle Bath in, which is the other way round t
 
 **The Tower Tour ticket includes the Abbey and the Discovery Museum, so you buy one or the other, not both.** It runs Monday to Saturday subject to availability. No under-5s, 5 to 15s must be accompanied, no bags up the tower, and sensible closed shoes are required — no flip flops, heels or sandals. It is not advised if you struggle with mobility, claustrophobia or vertigo.
 
-> ⚠️ **Sunday visiting is 13:00 to 15:30 only.** Monday to Friday the Abbey is open 10:00–17:30 and Saturday 10:00–18:00, with last entry 30 minutes before closing. It also closes for services and events at short notice, including **Sunday 8 November (Remembrance services)**.
+> ⚠️ **Sunday visiting is 13:00 to 15:30 only.** Monday to Friday the Abbey is open 10:00–17:30 and Saturday 10:00–18:00, with last entry 30 minutes before closing. It also closes for services and events at short notice.
 
 Free for Discovery Card holders and BA1 and BA2 residents with proof of address; carers free.
 

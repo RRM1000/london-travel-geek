@@ -37,7 +37,7 @@ faq:
 
 London restaurant offers fall into a few types: two meals for the price of one, a percentage off for a card or ID, a set day of the week, and a reward for signing up. **Each carries a condition, usually an app, an ID or a day, and that condition is what decides whether you get it.**
 
-> 💡 **The Short Version:** **Zizzi** sells a second main for £1 Monday to Friday until 27 November 2026, with its free app. **Mamma Dough** in Brixton takes half off every pizza on Mondays. **Las Iguanas** gives students 40% off food and drink Sunday to Thursday until 26 November 2026. **Côte, Yo! Sushi, Frankie & Benny's and Las Iguanas** give Blue Light Card holders 20% off. **Itsu** halves the price of all its sushi and salads for the last half hour before closing. **Sheba** and **Macellaio RC** charge no corkage, and **Tayyabs** lets you bring your own bottle. **Bella Italia** and **Las Iguanas** give a free main for downloading their apps.
+> 💡 **The Short Version:** **Mamma Dough** in Brixton takes half off every pizza on Mondays. **Las Iguanas** gives students 30% off food and drink Sunday to Thursday, with a voucher code. **Côte, Yo! Sushi, Frankie & Benny's and Las Iguanas** give Blue Light Card holders 20% off. **Itsu** halves the price of all its sushi and salads for the last half hour before closing. **Sheba** and **Macellaio RC** charge no corkage, and **Tayyabs** lets you bring your own bottle. **Bella Italia** and **Las Iguanas** give a free main for downloading their apps.
 
 > ⚠️ **Most of these exclude set menus and other offers, and several are dine-in only.** Show the app, card or ID when you order, not when the bill arrives.
 

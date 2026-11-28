@@ -31,7 +31,7 @@ faq:
   - q: "Do you need to book the National Gallery?"
     a: "No. The gallery recommends a free ticket for fast-track entry, and walk-up entry is also available. Members get priority entry. The main entrance for everyone is the Sainsbury Wing, facing Trafalgar Square."
   - q: "What are the National Gallery's opening hours?"
-    a: "Daily 10:00 to 18:00, and until 21:00 on Fridays. It is closed on 24, 25 and 26 December and on 1 January. On 17 November 2026 only, some east wing rooms and the Espresso Bar close at 16:00."
+    a: "Daily 10:00 to 18:00, and until 21:00 on Fridays. It is closed on 24, 25 and 26 December and on 1 January."
   - q: "How much is Renoir and Love at the National Gallery?"
     a: "£20 off-peak (Sunday to Thursday) and £25 on Fridays and Saturdays. A quick-visit ticket for 17:00 to 18:00, Sunday to Thursday, is £15. Under-18s and Members go free. On Friday evenings until 15 January 2027 you can pay what you wish, from £1, for slots from 17:30. It runs until 31 January 2027."
   - q: "How much is Van Eyck: The Portraits?"
@@ -96,7 +96,7 @@ Shonibare's *Mr and Mrs Andrews without their Heads* (1998), lent by the Nationa
 
 ## Opening hours and getting in
 
-- **Hours:** daily 10:00 to 18:00; Fridays until 21:00. Closed 24, 25 and 26 December and 1 January. On 17 November 2026 only, some east wing rooms and the Espresso Bar close at 16:00.
+- **Hours:** daily 10:00 to 18:00; Fridays until 21:00. Closed 24, 25 and 26 December and 1 January.
 - **Main entrance:** the **Sainsbury Wing**, which faces Trafalgar Square at the corner of Pall Mall and Whitcomb Street. It is step-free.
 - **Other entrances:** the Getty Entrance on Level 0 is step-free. The Roden Centre for Creative Learning on Orange Street, at the back, is for school groups and visitors to events there; at weekends it is also a way into the galleries.
 - **Security:** every door has a walk-through metal detector, and staff inspect bags and rucksacks.

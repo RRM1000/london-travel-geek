@@ -23,13 +23,13 @@ faq:
   - q: "Do you need to book the Science Museum in advance?"
     a: "The museum says you will need to pre-book a free ticket, and your arrival slot is printed on it. Book Wonderlab, Power Up and IMAX ahead too: they often sell out in busy periods, and booking at least a day ahead is cheaper."
   - q: "What are the Science Museum's opening hours?"
-    a: "Daily 10:00 to 18:00, with last entry at 17:15 and galleries starting to close 30 minutes before the museum does. It is closed on 24, 25 and 26 December. On Thursday 26 November 2026 the museum closes at 17:00."
+    a: "Daily 10:00 to 18:00, with last entry at 17:15 and galleries starting to close 30 minutes before the museum does. It is closed on 24, 25 and 26 December."
   - q: "How much does Wonderlab cost?"
     a: "Day passes start from £13.50 and vary with how early you book and the time of day; children aged 3 and under are free and a family group of 3 to 5 with no more than two adults gets £3 off each pass. An annual pass is £29. It is aimed at ages 7 to 14."
   - q: "How long do you need at the Science Museum?"
     a: "The museum puts an average visit at around two hours. Allow three if you add Wonderlab, which most visitors spend one to two hours in, or an IMAX film."
   - q: "Are there adult evenings at the Science Museum?"
-    a: "Yes. Lates are over-18s only, from 18:30 to 22:00 on selected dates, with free tickets and £12 VIP tickets. The next is Pokémon x ESA Lates on Thursday 26 November 2026, free and ticketed, with last entry at 21:15."
+    a: "Yes. Lates are over-18s only, from 18:30 to 22:00 on selected dates, with free tickets and £12 VIP tickets. The museum announces new dates through its newsletter."
   - q: "Can you leave bags at the Science Museum?"
     a: "Yes. Self-service lockers on level -1 take card payments only: £3 for a coat or small item, £5 for a rucksack and £7 for a carry-on-sized bag. The museum advises leaving suitcases at home."
 ---
@@ -39,7 +39,7 @@ faq:
 > - **Three paid attractions.** Wonderlab from £13.50 (ages 7–14), Power Up from £10 (ages 5 and over) and the IMAX cinema from £11. Booking ahead is cheaper than buying on the day.
 > - **Free but ticketed:** *Becoming America: How Science Shaped a Nation* runs to 25 April 2027 and includes a rare 1776 print of the Declaration of Independence.
 > - **Start on level 0:** the Energy Hall, Making the Modern World and the new Space gallery, where Apollo 10 sits beside a Soyuz capsule. Then go up for Medicine, Information Age and Flight.
-> - **Adults only:** Pokémon x ESA Lates is on Thursday 26 November 2026, free and ticketed. Children aged 7 to 11 can sleep over at Astronights from £82.
+> - **Adults only:** Lates are free with a ticket. Children aged 7 to 11 can sleep over at Astronights from £82.
 > - **From South Kensington station it is a five-minute walk.** If you would rather have a guided audio route, <a href="https://www.getyourguide.com/activity/-t1535577?partner_id=WWP7I0R&amp;cmp=science-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells a timed-entry audio tour</a>.
 
 > ⚠️ **Book the free ticket, then book Wonderlab separately.** Wonderlab, Power Up and IMAX are not included in free admission, and the museum says they often sell out in school holidays. Wonderlab needs its own timed slot, so a general ticket alone will not get you in.
@@ -66,9 +66,9 @@ Enter by the Main Entrance on Exhibition Road. Your arrival slot is printed on y
 
 Day-pass prices fall if you book at least a day ahead, and the earliest and latest slots of the day are cheapest. Wonderlab also has a limited number of £5 adult tickets for people receiving Universal Credit or certain other benefits, bookable at least a day before and for up to five people per household.
 
-**Opening hours:** daily 10:00 to 18:00, last entry 17:15. Galleries begin closing 30 minutes before the museum does, so a 16:00 arrival gives you about an hour. The museum is closed on 24, 25 and 26 December and keeps the same hours in school holidays. On Thursday 26 November 2026 it closes at 17:00.
+**Opening hours:** daily 10:00 to 18:00, last entry 17:15. Galleries begin closing 30 minutes before the museum does, so a 16:00 arrival gives you about an hour. The museum is closed on 24, 25 and 26 December and keeps the same hours in school holidays.
 
-**Short closures to know about:** Wonderlab closes at 16:00 on Tuesday 8 December 2026 and is shut from Monday 11 to Friday 15 January 2027. Flight is closed all day on Thursday 19 November 2026. Information Age opens at 11:00 on Sunday 13 December 2026 and Saturday 27 February 2027. The museum is building new galleries, so expect some noise and a few diverted routes.
+**Short closures to know about:** Wonderlab closes at 16:00 on Tuesday 8 December 2026 and is shut from Monday 11 to Friday 15 January 2027. Information Age opens at 11:00 on Sunday 13 December 2026 and Saturday 27 February 2027. The museum is building new galleries, so expect some noise and a few diverted routes.
 
 For a guided audio route with timed entry, <a href="https://www.getyourguide.com/activity/-t1535577?partner_id=WWP7I0R&amp;cmp=science-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells one</a>. Check live availability below:
 
@@ -138,7 +138,7 @@ The museum is spread over levels -1 to 3, and the galleries are free unless mark
 
 ## Lates, Astronights and the Space Show
 
-- **Lates:** adults-only evenings, 18:30 to 22:00, with free general tickets and £12 VIP tickets. **Pokémon x ESA Lates** is on Thursday 26 November 2026, with free ticketed entry from 18:30 and last entry at 21:15. It has a Pokémon Space Trail, talks in the Mathematics and Space galleries and a board game café. Free entry to the Pokémon x ESA Shop at the event has sold out. Leave bags at home, because luggage and large items are not allowed and bag-carriers can be delayed at the door. [Lates dates](https://www.sciencemuseum.org.uk/see-and-do/lates) are announced on the museum's site.
+- **Lates:** adults-only evenings, 18:30 to 22:00, with free general tickets and £12 VIP tickets. Leave bags at home, because luggage and large items are not allowed and bag-carriers can be delayed at the door. [Lates dates](https://www.sciencemuseum.org.uk/see-and-do/lates) are announced on the museum's site.
 - **Astronights:** sleepovers for children aged 7 to 11 and their adults, with a ratio of one adult to six children. Standard tickets start at £82 and VIP at £125. Doors open at 18:45, and tickets go off sale three days before each night. Dates: Saturday 5 December 2026, Friday 15 January, Friday 5 March and Friday 12 March 2027. A quieter SENsory Astronights runs on Saturday 20 February 2027 at £42.50 per camper. [Details and booking](https://www.sciencemuseum.org.uk/see-and-do/astronights).
 - **The Space Show:** a free 20-minute live show at 11:30, 13:30 and 15:30 on Saturdays and Sundays until 25 March 2027, plus selected weekdays in school holidays. Book online to guarantee seats. [Show page](https://www.sciencemuseum.org.uk/see-and-do/space-show).
 

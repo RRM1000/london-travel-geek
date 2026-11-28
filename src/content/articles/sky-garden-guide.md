@@ -114,9 +114,8 @@ Under-16s cannot be in the Sky Garden after 18:00 on weekdays or 21:00 at weeken
 
 **The first Monday of most months is a maintenance day.** The garden and bars on Levels 35 and 36 stay shut until 18:30, and only diners with a reservation are let in, at their booking time. The [closure dates page](https://skygarden.london/sky-garden-closure-dates/) lists the rest. Until Christmas:
 
-- **16 November and 7 December:** maintenance days, closed until 18:30.
-- **24 November, 3 and 10 December:** closed from 16:00.
-- **25 November:** closed all day.
+- **7 December:** maintenance day, closed until 18:30.
+- **3 and 10 December:** closed from 16:00.
 - **24 December:** closes at 18:00. **25 December:** closed. **26 December:** the bars close at 21:00.
 
 City Garden bar and Darwin Brasserie also close for a few hours on scattered dates, listed on the same page.

@@ -110,7 +110,7 @@ Friday and Saturday evenings are the fullest; a weekday lunchtime gets the same 
 **Chalets in the gardens around a circular ice rink**, run by Underbelly as Skate Leicester Square. The market is free; the rink is ticketed.
 
 - **Dates:** **31 October 2026 to 3 January 2027** ([Leicester Square](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november)), the same run as the rink, open every day except Christmas Day.
-- **Rink hours:** open until 10pm. Until 26 November the first session is at 12.15pm Monday to Friday and 10.15am at weekends; from 27 November it is 10.15am daily. The last session is 9.15pm. On Christmas Eve it closes at 6pm, on Boxing Day and New Year's Day it opens at noon.
+- **Rink hours:** open until 10pm, with the first session at 10.15am daily. The last session is 9.15pm. On Christmas Eve it closes at 6pm, on Boxing Day and New Year's Day it opens at noon.
 - **Getting there:** Leicester Square station is a minute's walk; Piccadilly Circus about four.
 
 ![A wooden chalet counter stacked with towers of fudge labelled vanilla, mint chocolate and coffee and cream, with lollipops, candy floss tubs and "I love Leicester Square" lollies around it](../../assets/articles/christmas-markets-london/leicester-square.jpg)

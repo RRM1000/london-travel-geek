@@ -178,7 +178,7 @@ Worth the effort for one reason: **Mondays and Fridays it runs to 9pm**, against
 
 Because the sweep favours west and south, you are looking back over the West End, the river and the Shard, not at the towers you are standing among — which is the opposite of what Horizon 22 four hundred metres away gives you, and the reason to do both. The entrance is at 8 Bishopsgate, EC2N 4BQ, two minutes from Liverpool Street.
 
-> ⚠️ **It closes on days that are not weekends.** The booking site lists specific 2026 closure dates on top of the standing hours, including **15 and 26 November**. Check the calendar before you travel rather than the opening hours.
+> ⚠️ **It closes on days that are not weekends.** The booking site lists specific 2026 closure dates on top of the standing hours. Check the calendar before you travel rather than the opening hours.
 
 ---
 

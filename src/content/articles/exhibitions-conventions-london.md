@@ -24,7 +24,7 @@ faq:
   - q: "When is Frieze Week in London?"
     a: "Mid-October. Frieze London and Frieze Masters open in Regent's Park — they ran 14 to 18 October in 2026 — the same days as the Affordable Art Fair in Battersea Park and 1-54 Contemporary African Art Fair at Somerset House. All are ticketed. The free version is Frieze Sculpture, an outdoor exhibition in the same park that runs for weeks either side of the fairs with no ticket needed; in 2026 it ran to 1 November."
   - q: "What Christmas fairs and shows are on in London?"
-    a: "Olympia runs the Ideal Christmas Show (26 to 29 November 2026). ExCeL has Wundrful World of Christmas, a meet-Santa experience for three to eight-year-olds running until 24 December, and Scrooge: Cirque Extravaganza, a festive circus show, on 23, 24, 27 and 28 December. The Business Design Centre in Islington hosts Good Housekeeping Live with the Country Living Christmas Market from 11 to 14 November."
+    a: "Olympia runs the Ideal Christmas Show (26 to 29 November 2026). ExCeL has Wundrful World of Christmas, a meet-Santa experience for three to eight-year-olds running until 24 December, and Scrooge: Cirque Extravaganza, a festive circus show, on 23, 24, 27 and 28 December."
 ---
 
 MCM Comic Con sells its Weekend ticket and both VIP tiers more than a month before the doors open. Olympia hosts the Ideal Christmas Show in late November. The Ideal Home Show takes over the same halls in April. This is the calendar behind all of it — every public exhibition, convention, consumer show and fair in Greater London from November 2026 to September 2027, at ExCeL, Olympia, Alexandra Palace, Somerset House and beyond.

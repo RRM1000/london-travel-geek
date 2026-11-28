@@ -185,7 +185,7 @@ If you would rather eat alone and talk to the chef, our guide to [eating alone i
 
 *Monthly evening events in bars across central London*
 
-**A network for people who have moved to a new country, with an official social every month.** The next is on Friday 27 November 2026 at 12th Knot, the rooftop bar on Upper Ground on the South Bank. Joining as a basic member is free; basic members buy a ticket for each event in advance, linked from the [InterNations London page](https://www.internations.org/london-expats).
+**A network for people who have moved to a new country, with an official social every month.** The next official events are on 4 December 2026 at The Fable by Drake&Morgan in the City and on 11 December 2026 at Stereo in Covent Garden. Joining as a basic member is free; basic members buy a ticket for each event in advance, linked from the [InterNations London page](https://www.internations.org/london-expats).
 
 ### More ways in
 

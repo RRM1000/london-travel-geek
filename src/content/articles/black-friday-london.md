@@ -45,7 +45,7 @@ heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offerin
 
 *Hours, dates and offers as listed on 19 November 2026; theatre offers as listed on 27 November 2026.*
 
-> ⚠️ **Tube drivers strike from noon on Thursday 26 November to noon on Friday 27 November.** The [RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/) called the 24-hour strike, so expect disruption on Friday morning and check TfL Go before you leave. A second strike runs from noon on Thursday 17 December.
+> ⚠️ **Tube drivers strike for 24 hours from noon on Thursday 17 December**, and again from noon on Saturday 19 December ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Check TfL Go before you leave.
 
 ## When Black Friday starts and ends
 

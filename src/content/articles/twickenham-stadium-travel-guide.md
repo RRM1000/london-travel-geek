@@ -163,7 +163,7 @@ Bike racks are in the **south-east corner by the ticket office**; bring a lock.
 
 *Saturday last trains, as timetabled for 21 November 2026. Check National Rail's journey planner for your own day.*
 
-> ⚠️ **TfL has no planned closure on the Piccadilly line over the finals weekend, 27 to 29 November 2026**, so the Hounslow East shuttle and the Friday and Saturday Night Tube both work. The Tube drivers' strike that starts at noon on Thursday 26 November ends at 11:59 on Friday 27 November, before the first kick-off. The District line is closed between High Street Kensington and Edgware Road on 28 and 29 November.
+> ⚠️ **TfL has no planned closure on the Piccadilly line over the finals weekend, 27 to 29 November 2026**, so the Hounslow East shuttle and the Friday and Saturday Night Tube both work. The District line is closed between High Street Kensington and Edgware Road on 28 and 29 November.
 
 > ⚠️ **There is no night train from Twickenham.** After 00:11 nothing runs until 06:51. The only all-night option is the **Piccadilly line from Hounslow East**, Friday and Saturday only, a 30 to 35 minute walk after the shuttle has stopped. It is tightest on **Friday 27 November 2026**, when the second Nations Championship final kicks off at **20:10**.
 
@@ -181,7 +181,6 @@ Twickenham Stadium has been **Allianz Stadium** since September 2024. It hosts E
 
 | Date | Event | Kick-off | Crowd |
 | --- | --- | --- | --- |
-| **Fri 27 Nov 2026** | Nations Championship finals | 16:40 & 20:10 | **82,000** |
 | **Sat 28 Nov 2026** | Nations Championship finals | 13:10 & 16:40 | **82,000** |
 | **Sun 29 Nov 2026** | Nations Championship finals | 13:10 & 16:40 | **82,000** |
 | Mon 28 Dec 2026 | Harlequins Big Game 18 | 14:00 & 17:00 | — |

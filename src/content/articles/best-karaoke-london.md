@@ -244,7 +244,7 @@ Three private rooms — Mel B's for six, Mark's for eight and Gwen's for ten —
 
 *The Star by Hackney Downs.*
 
-**The room is £49 an hour Sunday to Wednesday, £69 on Thursday and £109 on Friday and Saturday** (£10 more in December), with 50% off on Fridays until 22 November 2026. Over-18s only after 8pm; open until 1am on Friday and Saturday.
+**The room is £49 an hour Sunday to Wednesday, £69 on Thursday and £109 on Friday and Saturday** (£10 more in December). Over-18s only after 8pm; open until 1am on Friday and Saturday.
 
 ### The Star by Liverpool Street — six rooms in the basement
 
