@@ -5,8 +5,8 @@ description: "The family hotels London's parents, bloggers and the travel press 
 heroImage: "../../assets/articles/best-family-hotels-london/family-reading-in-bed.jpg"
 heroImageAlt: "A father reading a red picture book to two young children on a double bed, seen through an open bedroom door"
 publishedAt: 2026-09-18
-updatedAt: 2026-11-15
-reviewBy: 2026-11-12
+updatedAt: 2026-11-28
+reviewBy: 2026-12-15
 sites: [london]
 canonicalSite: london
 category: "Stay"

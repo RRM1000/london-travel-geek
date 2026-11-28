@@ -3,8 +3,8 @@ title: "Chelsea Area Guide: King's Road, Sloane Square and the Physic Garden"
 seoTitle: "Chelsea Guide: King's Road, Sloane Square & Walks"
 description: "A complete Chelsea guide: King's Road shopping, the Chelsea Physic Garden, Royal Hospital Chelsea, riverside walks and what the area is actually like now."
 publishedAt: 2026-08-14
-updatedAt: 2026-10-26
-reviewBy: 2026-11-27
+updatedAt: 2026-11-28
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london
@@ -60,7 +60,7 @@ faq:
   - q: "Is King's Road still worth visiting?"
     a: "Yes, for the walk rather than the shopping. Much of the street is now chains. What survives is the Saatchi Gallery, Duke of York Square and some independent shops at the western end."
   - q: "What is the Chelsea Physic Garden?"
-    a: "London's oldest botanic garden, founded in 1673 by the Society of Apothecaries to grow medicinal plants. It is walled, about four acres, with an easily missed entrance on Royal Hospital Road. Open 11am to 5pm every day except Saturday; adults £15."
+    a: "London's oldest botanic garden, founded in 1673 by the Society of Apothecaries to grow medicinal plants. It is walled, about four acres, with an easily missed entrance on Royal Hospital Road. Open Monday to Thursday, 11am to 4pm, and closed Friday to Sunday; adults £11 including a voluntary donation."
   - q: "Where do the Chelsea Pensioners live?"
     a: "The Royal Hospital Chelsea, a Christopher Wren building of 1682 that is still a retirement home for around 300 army veterans. The grounds host the Chelsea Flower Show each May, and parts are open to visitors."
   - q: "When is the Chelsea Flower Show?"
@@ -89,7 +89,7 @@ Chelsea has its own share of the commemorative plaques marking where notable peo
 
 ## Top sights and activities
 
-1. **Chelsea Physic Garden** — Walled botanic garden of four acres, founded in 1673 to grow medicinal plants. Open 11am to 5pm every day except Saturday; adults £15. Its ticketed Christmas Fair, 26 to 29 November 2026, is in our [London Christmas markets guide](/articles/christmas-markets-london/).
+1. **Chelsea Physic Garden** — Walled botanic garden of four acres, founded in 1673 to grow medicinal plants. Open Monday to Thursday, 11am to 4pm, and closed Friday to Sunday; adults £11 including a voluntary donation.
 2. **Royal Hospital Chelsea** — Wren's veterans' home, begun in 1682, still housing around 300 Chelsea Pensioners. The grounds are open and host the Flower Show each May.
 3. **Saatchi Gallery** — Contemporary art in a former barracks at Duke of York Square. Open daily 10am to 6pm.
 4. **King's Road** — The two-mile spine. The independents are at the western end, past World's End.
@@ -264,7 +264,7 @@ Our full route for this area: **eleven numbered stops** over about 4km and two t
 
 1. **Expecting the 1960s King's Road.** It is mostly chains now.
 2. **Walking the whole King's Road for the shops.** It is two miles. Take a bus west and walk back.
-3. **Missing the Physic Garden's closed day.** It is shut on Saturdays, and the entrance on Royal Hospital Road is hard to spot.
+3. **Missing the Physic Garden's closed days.** It is shut Friday to Sunday, and the entrance on Royal Hospital Road is hard to spot.
 4. **Assuming there is a Tube at the western end.** Sloane Square is the only station, at the far eastern edge.
 5. **Eating on the King's Road itself.** You pay a premium for the address. Duke of York Square on a Saturday costs less.
 6. **Visiting during Flower Show week without a plan.** Late May is the one time to avoid.

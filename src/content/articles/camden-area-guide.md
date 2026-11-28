@@ -3,8 +3,8 @@ title: "Camden Area Guide: The Markets, the Canal and Primrose Hill"
 seoTitle: "Camden Guide: Markets, Camden Lock & Primrose Hill"
 description: "A complete Camden guide: which of the markets is which, the canal walk to Little Venice, Primrose Hill, the music history, and when to avoid the crowds."
 publishedAt: 2026-08-22
-updatedAt: 2026-11-01
-reviewBy: 2026-11-10
+updatedAt: 2026-11-28
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london
@@ -141,7 +141,7 @@ Camden's Greek-Cypriot tavernas are a short walk from the High Street: **Andy's 
 ### Primrose Hill village
 North-west across the railway, ten minutes' walk away: pastel stucco terraces, independent shops along Regent's Park Road and local pubs.
 
-**Come for the hill itself.** It rises to about **63 metres** and the summit is a **protected London viewpoint**, with the sightline to St Paul's and the City kept clear. It is free and busiest at sunset. The Royal Parks closes the hill from 10pm to 6am on Fridays, Saturdays and Sundays from 3 April to 8 November 2026, and every night from 30 October to 9 November 2026; on other weekdays it stays open 24 hours.
+**Come for the hill itself.** It rises to about **63 metres** and the summit is a **protected London viewpoint**, with the sightline to St Paul's and the City kept clear. It is free and busiest at sunset. The Royal Parks closes the hill from 10pm to 6am during British Summer Time and leaves it open at night in winter.
 
 **Chalcot Crescent** stood in for the Brown family's house in the *Paddington* films. These are private homes, so photograph from the pavement and keep the noise down.
 

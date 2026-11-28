@@ -3,8 +3,8 @@ title: "Paddington Area Guide: Little Venice, Canals and the Heathrow Gateway"
 seoTitle: "Paddington Guide: Little Venice, Canal Walks & Hotels"
 description: "A practical Paddington guide covering Little Venice, the canal walk to Camden, station navigation, and whether it is a good base for your London trip."
 publishedAt: 2026-08-07
-updatedAt: 2026-10-26
-reviewBy: 2026-11-26
+updatedAt: 2026-11-28
+reviewBy: 2027-01-05
 sites:
   - london
 canonicalSite: london
@@ -169,6 +169,8 @@ Ayllu, beneath Smith's in Sheldon Square, is a Japanese-Peruvian restaurant with
 **By Tube and rail.** Paddington is served by the Circle, District, Bakerloo and Hammersmith & City lines, plus the Elizabeth line and National Rail services to the west of England and Wales. For Little Venice, **Warwick Avenue** on the Bakerloo line is closer than Paddington itself.
 
 **From Heathrow.** The Elizabeth line takes about 30 minutes; Heathrow Express takes 15 minutes non-stop at a premium fare. Full comparison in the [Heathrow Airport transport guide](/articles/heathrow-airport-to-london/).
+
+**Paddington station is closed from Christmas Day.** Elizabeth line and Heathrow Express trains return on New Year's Eve, and Great Western trains cannot use the station until Monday 4 January. From Sunday 27 to Wednesday 30 December no Elizabeth line or Heathrow Express trains run to or from Heathrow, and the Piccadilly line is the only train between central London and the airport.
 
 **Best exit.** Follow signs for **"Paddington Basin"** for the canal and modern waterfront, or leave via **Praed Street** for the hotels and Bayswater.
 

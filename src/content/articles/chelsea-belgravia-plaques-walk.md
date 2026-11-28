@@ -5,7 +5,7 @@ description: "Oscar Wilde, Mark Twain, Bram Stoker and George Eliot lived within
 heroImage: "../../assets/articles/chelsea-belgravia-plaques-walk/royal-hospital-chelsea-south-front.jpg"
 heroImageAlt: "The south front of the Royal Hospital Chelsea, Wren's long brick facade behind the lawns"
 publishedAt: 2026-09-09
-updatedAt: 2026-10-26
+updatedAt: 2026-11-28
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -18,9 +18,9 @@ faq:
   - q: "Which famous people lived in Chelsea?"
     a: "Oscar Wilde on Tite Street, Mark Twain on Tedworth Square, Bram Stoker on St Leonard's Terrace, George Eliot on Cheyne Walk, Alexander Fleming on Danvers Street and Thomas Carlyle on Cheyne Row — and the first five are all within about ten minutes' walk of each other. Mozart wrote his first symphony on Ebury Street in Belgravia, aged eight, and Ian Fleming lived eight minutes along the same street."
   - q: "What day should I do the Chelsea blue plaque walk?"
-    a: "Wednesday, if you want everything open. Carlyle's House opens on Wednesdays only and by pre-booked timed entry, the Chelsea Physic Garden is closed on Saturdays, and the Royal Hospital Chelsea's exhibition is closed on Mondays. Wednesday is the only day all three are open. The plaques are on public streets."
+    a: "Wednesday, if you want everything open. Carlyle's House opens on Wednesdays only and by pre-booked timed entry, the Chelsea Physic Garden is open Monday to Thursday only, and the Royal Hospital Chelsea's exhibition is closed on Mondays. Wednesday is the only day all three are open. The plaques are on public streets."
   - q: "Is the Chelsea blue plaque walk free?"
-    a: "The walk and every plaque on it are free. Three stops are optional and two of them cost money: Carlyle's House is £12 and the Chelsea Physic Garden is £15. The Royal Hospital Chelsea's exhibition and the Saatchi Gallery are both free."
+    a: "The walk and every plaque on it are free. Three stops are optional and two of them cost money: Carlyle's House is £12 and the Chelsea Physic Garden is £11 including a voluntary donation. The Royal Hospital Chelsea's exhibition and the Saatchi Gallery are both free."
   - q: "Can you go inside the blue plaque houses in Chelsea?"
     a: "Almost none of them. Oscar Wilde's, Mark Twain's and Bram Stoker's houses are all lived in. Carlyle's House on Cheyne Row is the exception, kept by the National Trust and open on Wednesdays. Photograph from the pavement and do not use anyone's steps."
   - q: "How long does the Chelsea to Belgravia walk take?"
@@ -59,7 +59,7 @@ For the wider areas — the shops, the pubs, where to stay — see the [Chelsea 
 | --- | --- | --- | --- |
 | **1** | Cheyne Walk | Free | Always |
 | **2** | Carlyle's House | £12 | **Wednesdays only, pre-booked** |
-| **3** | Chelsea Physic Garden | £15 | **Closed Saturdays** |
+| **3** | Chelsea Physic Garden | £11 | **Open Monday to Thursday only** |
 | **4** | George Eliot, 4 Cheyne Walk | Free | Always |
 | **5** | Tite Street | Free | Always |
 | **6** | Mark Twain, Tedworth Square | Free | Always |
@@ -174,7 +174,7 @@ Within a few minutes: **William Wilberforce**, who *died here* on Cadogan Place;
 
 - **Duke of York Square** (££) at stop nine: the food market runs on **Saturdays**, and there are cafés around the square the rest of the week.
 - **The Cross Keys**, Lawrence Street (££): a pub near stop 2 with its own heritage plaque listing the drinkers: **Dylan Thomas, Turner, Agatha Christie, Whistler and John Singer Sargent**.
-- **The Chelsea Physic Garden café** (££) at stop three: for garden visitors only, and closed on Saturdays with the garden.
+- **The Chelsea Physic Garden café** (££) at stop three: for garden visitors only, and open only when the garden is.
 
 For the fuller picture, the [Chelsea](/articles/chelsea-area-guide/#where-to-eat-and-drink) and [Belgravia](/articles/belgravia-area-guide/#where-to-eat-and-drink) area guides cover it.
 
@@ -185,8 +185,9 @@ For the fuller picture, the [Chelsea](/articles/chelsea-area-guide/#where-to-eat
 | Day | What you get |
 | --- | --- |
 | **Wednesday** | **Everything.** The only day Carlyle's House opens at all |
-| **Tue, Thu, Fri** | Physic Garden and Royal Hospital open; Carlyle's House shut |
-| **Sunday** | Physic Garden and Royal Hospital open; quietest streets |
+| **Tue, Thu** | Physic Garden and Royal Hospital open; Carlyle's House shut |
+| **Friday** | **Physic Garden shut**; Royal Hospital open |
+| **Sunday** | **Physic Garden shut**; Royal Hospital open; quietest streets |
 | **Saturday** | **Physic Garden shut.** Duke of York Square food market on |
 | **Monday** | **Royal Hospital shut**, Physic Garden open, Carlyle's shut |
 

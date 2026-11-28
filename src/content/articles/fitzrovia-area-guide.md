@@ -4,7 +4,7 @@ seoTitle: "Fitzrovia Guide: Charlotte Street, Restaurants & Sights"
 description: "A complete Fitzrovia guide: Charlotte Street and Goodge Street, the Georgian squares, the pubs Orwell and Dylan Thomas drank in, and where to eat."
 publishedAt: 2026-08-19
 updatedAt: 2026-11-28
-reviewBy: 2026-11-19
+reviewBy: 2027-02-01
 sites:
   - london
 canonicalSite: london

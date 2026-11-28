@@ -5,8 +5,8 @@ description: "Gringotts is a working high commission, Sherlock's flat is on the 
 heroImage: "../../assets/articles/best-london-markets/leadenhall-market.jpg"
 heroImageAlt: "The cream, maroon and green painted ironwork of Leadenhall Market's arcade under its glass roof, with shopfronts and lanterns down both sides"
 publishedAt: 2026-06-24
-updatedAt: 2026-10-26
-reviewBy: 2026-11-12
+updatedAt: 2026-11-28
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
