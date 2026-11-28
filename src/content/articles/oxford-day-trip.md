@@ -305,3 +305,4 @@ A working shape:
 - 🛍️ **[Bicester Village from London](/articles/bicester-village-day-trip/)** — the outlet village on the same Chiltern line, 56 minutes from Marylebone, with trips that combine it with Oxford.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — costs, journey times and closing days.
 - 🏰 **[Warwick Castle from London](/articles/warwick-castle-day-trip/)** — the Chiltern line to Warwick, ticket prices and the tours that bundle it with Oxford.
+- 👑 **[Blenheim Palace from London](/articles/blenheim-palace-day-trip/)** — the Chiltern train to Oxford Parkway and the S7 bus, and the ticket that lasts a year.

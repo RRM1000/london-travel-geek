@@ -113,3 +113,4 @@ The Village's services page says it will ship purchases tax-free if you live out
 - 💷 **[Tax-free shopping in London](/articles/tax-free-shopping-london/)** — what still works since the scheme ended.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — the other options, with times and prices.
 - 🏡 **[The Cotswolds from London](/articles/cotswolds-day-trip/)** — a village day out from the same corner of Oxfordshire.
+- 👑 **[Blenheim Palace from London](/articles/blenheim-palace-day-trip/)** — the palace near Oxford, by train and bus.
