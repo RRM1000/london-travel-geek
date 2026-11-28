@@ -3,7 +3,7 @@ title: "Heathrow Airport to London: Every Transport Option Compared"
 seoTitle: "Heathrow to London: Tube from £4, Elizabeth Line £15.50"
 description: "The Piccadilly line is the cheapest way in at £4–£5.90 and runs straight to South Kensington, the West End and King's Cross. The Elizabeth line costs £15.50 and is faster. Heathrow Express only reaches Paddington."
 publishedAt: 2026-08-04
-updatedAt: 2026-10-31
+updatedAt: 2026-11-28
 reviewBy: 2026-11-23
 sites:
   - london
@@ -36,7 +36,7 @@ The Heathrow Express stops at Paddington and goes no further; the **Elizabeth li
 
 > 💡 **Quick Verdict:**  
 > - **Best for Most Travellers:** Take the **Elizabeth line** (fast, air-conditioned, step-free, and reaches West End / City / Canary Wharf directly for £15.50).  
-> - **Best on a Budget:** Take the **Piccadilly line** (cheapest at £4.00–£5.90, direct to South Kensington, West End & Kings Cross).  
+> - **Best on a Budget:** Take the **Piccadilly line** (cheapest at £5.90, direct to South Kensington, West End & Kings Cross).  
 > - **Best for Paddington & Advance Deals:** Take the **Heathrow Express** (15 mins non-stop to Paddington, best if pre-booked for £10).  
 > - **Best for Groups & Heavy Bags:** Pre-book a private transfer or take a licensed London Black Cab.
 
@@ -55,7 +55,7 @@ The Heathrow Express stops at Paddington and goes no further; the **Elizabeth li
 | Transport Option | Adult Cost to Central London | Journey Time | Comfort | Best For |
 | --- | ---: | ---: | --- | --- |
 | **Elizabeth Line** | **£15.50** *(PAYG)* | 28–48 mins | 4/5 | Most visitors, luggage & direct cross-city trips |
-| **Piccadilly Line (Tube)** | **£5.90** *(Peak)* / **£4.00** *(Off-peak)* | 50–60 mins | 2/5 | Budget travellers & hotels near Piccadilly line stops |
+| **Piccadilly Line (Tube)** | **£5.90** *(any time)* | 50–60 mins | 2/5 | Budget travellers & hotels near Piccadilly line stops |
 | **Heathrow Express** | **£26.00** *(Walk-up)* / **From £10.00** *(Advance)* | 15 mins to Paddington | 5/5 | Staying near Paddington Station or pre-booked deals |
 | **National Express Coach** | From **£10.00** | 45–90 mins | 3/5 | Travel to Victoria Coach Station or late-night arrivals |
 | **London Black Cab** | **£70.00 – £120.00** *(Metered)* | 30–75 mins | 4/5 | Families, heavy luggage & door-to-door convenience |
@@ -69,13 +69,13 @@ The Heathrow Express stops at Paddington and goes no further; the **Elizabeth li
 
 | Hotel Area or Destination | Recommended Route | Why |
 | --- | --- | --- |
-| **Paddington** | Elizabeth Line or Heathrow Express | Both direct; Express saves 13 mins, Elizabeth line is £10.50 cheaper than the walk-up Express |
+| **Paddington** | Elizabeth Line or Heathrow Express | Both direct; Express saves 13 mins, Elizabeth line is £14.60 to Paddington, £11.40 cheaper than the walk-up Express |
 | **Bond St / Oxford St / Mayfair** | Elizabeth Line | Direct and step-free, into the West End |
 | **Soho / Bloomsbury / Tottenham Court Rd** | Elizabeth Line | Direct to Tottenham Court Road in ~35 minutes |
 | **Farringdon / City / St Paul's** | Elizabeth Line | Direct cross-city connection without changing trains |
 | **Liverpool St / Shoreditch** | Elizabeth Line | Direct to Liverpool Street station in ~40 minutes |
 | **Canary Wharf & Stratford** | Elizabeth Line | Direct, no change |
-| **South Kensington / Earl's Court** | Piccadilly Line | Direct and cheap (£4.00–£5.90) |
+| **South Kensington / Earl's Court** | Piccadilly Line | Direct and cheap (£5.90) |
 | **Knightsbridge / Green Park** | Piccadilly Line | Direct to Knightsbridge and Green Park |
 | **Piccadilly Circus / Leicester Square** | Piccadilly Line | Direct, though station stairs can be awkward with large bags |
 | **King's Cross St Pancras** | Piccadilly Line | Direct link to Eurostar and mainline rail connections |
@@ -98,7 +98,7 @@ The **Elizabeth line** (purple on the map) runs long air-conditioned trains with
 
 The **Piccadilly line** (dark blue on the map) serves all passenger terminals and is the cheapest direct rail link into the city centre.
 
-* **Cost & Payment:** **£5.90** during peak hours (06:30–09:29 M-F) or **£4.00** off-peak (all other times, weekends & public holidays). Pay with contactless or Oyster.
+* **Cost & Payment:** **£5.90** at any time of day, with no off-peak discount between Heathrow and central London. Pay with contactless or Oyster.
 * **Trade-Offs:** Trains take 50–60 minutes to reach Central London, lack air-conditioning, have limited luggage space, and central stations often have stairs rather than lifts.
 
 ---

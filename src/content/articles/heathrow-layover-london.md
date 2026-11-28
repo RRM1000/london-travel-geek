@@ -3,7 +3,7 @@ title: "Heathrow Layover: Can You Leave the Airport and See London?"
 seoTitle: "Heathrow Layover in London: Can You Leave the Airport?"
 description: "Leaving Heathrow on a layover needs a £20 ETA or a visa. How long the trains take, and what 8, 10 and 12 hours buy once you allow for the three-hour check-in."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-11-28
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -71,7 +71,7 @@ Three trains serve the airport. Fares are walk-up singles.
 | --- | --- | --- | --- |
 | **Heathrow Express** | 15 min | £26; from £10 if booked in advance | Paddington only, from Terminals 2 and 3 and Terminal 5 |
 | **Elizabeth line** | 28 to 42 min | £15.50 | Paddington 28, Bond Street 35, Tottenham Court Road 37, Farringdon 40, Liverpool Street 42 (times from Terminals 2 and 3) |
-| **Piccadilly line** | 50 to 60 min | £4.00 off-peak, £5.90 peak | All terminals, direct to South Kensington, Green Park, Piccadilly Circus, Covent Garden and King's Cross |
+| **Piccadilly line** | 50 to 60 min | £5.90 at any time | All terminals, direct to South Kensington, Green Park, Piccadilly Circus, Covent Garden and King's Cross |
 
 Heathrow Express prices are from [heathrowexpress.com](https://www.heathrowexpress.com/tickets-and-offers). Children aged 15 and under travel free with a paying adult. The Express stops at Paddington and goes no further; it beats the Elizabeth line to Paddington by 13 minutes and costs £10.50 more. Tap in and out with the same contactless card or phone on the Elizabeth line and Piccadilly line; our [Oyster and contactless guide](/articles/oyster-card-guide-london/) covers the daily cap. [Every Heathrow option is compared in our Heathrow to London guide](/articles/heathrow-airport-to-london/).
 

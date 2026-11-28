@@ -5,8 +5,8 @@ description: "London's outdoor Christmas ice rinks for 2026-27: Somerset House, 
 heroImage: "../../assets/articles/ice-skating-london/somerset-house-rink.jpg"
 heroImageAlt: "Skaters on the Somerset House ice rink on an overcast day, in front of the domed courtyard front with large white SKATE letters along its roofline and a marquee down the right"
 publishedAt: 2026-09-27
-updatedAt: 2026-11-22
-reviewBy: 2026-11-26
+updatedAt: 2026-11-28
+reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
 category: "Things to do"

@@ -7,7 +7,7 @@ heroImageAlt: "The glass front of BAM Karaoke Box on Victoria Street, with green
 heroImageCredit: "Ewan-M"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victoria,_SW1.jpg"
 publishedAt: 2026-10-08
-updatedAt: 2026-11-24
+updatedAt: 2026-11-28
 reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london
@@ -184,7 +184,7 @@ A 1950s-styled bowling chain with American diner food, where the karaoke booths 
 
 A late-licence pub on Essex Road whose upstairs karaoke room takes 15, with **its own host serving drinks and pizza**. The food is Hot Saint pizza. For bigger groups the Playroom takes 60, with beer pong, karaoke, its own sound system and a private bar. Six sources name it.
 
-**Room hire is free Sunday to Tuesday in October and November 2026**; book through the form. The pub is open until 2am on Friday and 3am on Saturday.
+Book rooms through the form. The pub is open until 2am on Friday and 3am on Saturday.
 
 ### The Star of Bethnal Green — five themed rooms, a few pounds a head
 

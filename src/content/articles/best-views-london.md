@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB062_R
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-26
-updatedAt: 2026-11-09
+updatedAt: 2026-11-28
 reviewBy: 2026-11-26
 sites: [london]
 canonicalSite: london

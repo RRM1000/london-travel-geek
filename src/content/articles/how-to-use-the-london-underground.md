@@ -3,7 +3,7 @@ title: "How to Use the London Underground: A First-Time Visitor’s Guide"
 seoTitle: "How to Use the London Underground"
 description: "A practical guide to planning Tube journeys, paying the correct fare, navigating stations and travelling confidently on the London Underground."
 publishedAt: 2026-08-08
-updatedAt: 2026-11-12
+updatedAt: 2026-11-28
 reviewBy: 2026-11-23
 sites:
   - london

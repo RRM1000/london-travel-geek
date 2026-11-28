@@ -3,7 +3,7 @@ title: "Bridgerton in London: Everywhere a Fan Can Actually Go"
 seoTitle: "Bridgerton Filming Locations London: Prices & Tours"
 description: "Ranger's House is free to view, with its interior open on select dates in 2027. Castle Howard played the Duke of Hastings's estate. Bath's Assembly Rooms are closed until 2027. Locations, prices and the Bridgerton tours you can book."
 publishedAt: 2026-09-15
-updatedAt: 2026-11-09
+updatedAt: 2026-11-28
 reviewBy: 2026-11-27
 sites:
   - london

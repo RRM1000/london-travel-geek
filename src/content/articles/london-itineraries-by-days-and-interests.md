@@ -3,7 +3,7 @@ title: "How to Plan a London Itinerary That Actually Works"
 seoTitle: "London Itinerary Planner: How Many Days You Need"
 description: "How many days London needs, what sells out and how far ahead, what a day costs, and the plan to follow once you know."
 publishedAt: 2026-08-07
-updatedAt: 2026-11-19
+updatedAt: 2026-11-28
 reviewBy: 2027-01-03
 sites: [london]
 canonicalSite: london
@@ -120,7 +120,7 @@ Landing in the morning means a day you are too tired to use and too early to che
 - **Go outdoors, in daylight.** A park, the river, a walk.
 - **Pick something you can leave.** A free museum lets you walk out after forty minutes; a £38 ticket does not.
 - **Deal with the bag first.** The Tower of London bans suitcases and rolling luggage and has no storage of any kind, and most museum cloakrooms take a daypack rather than a case. Our [luggage storage guide](/articles/luggage-storage-london/) has the stations, the apps and the prices.
-- **Choose the train, not the fastest train.** From Heathrow, the Elizabeth line is £15.50 and 28–45 minutes to the West End, City or Canary Wharf; the Piccadilly line is £4.00–£5.90 and 50–60 minutes and stops at South Kensington and King's Cross. Every other airport has a guide of its own, linked from [Getting around London](/articles/getting-around-london-transport-guide/).
+- **Choose the train, not the fastest train.** From Heathrow, the Elizabeth line is £15.50 and 28–45 minutes to the West End, City or Canary Wharf; the Piccadilly line is £5.90 and 50–60 minutes and stops at South Kensington and King's Cross. Every other airport has a guide of its own, linked from [Getting around London](/articles/getting-around-london-transport-guide/).
 
 A good arrival day: drop the bag, have a full meal, walk one riverside stretch in daylight, eat again early, sleep at a normal hour. The [South Bank walk](/articles/south-bank-walk/) is flat, mapped and free, and you can stop whenever you like.
 

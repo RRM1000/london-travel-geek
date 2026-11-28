@@ -3,7 +3,7 @@ title: "Black Friday in London 2026: Where to Shop, Late Hours and Deals"
 seoTitle: "Black Friday London 2026: Deals, Shops & Late Hours"
 description: "Black Friday is Friday 27 November 2026. Where to shop in London, which stores open late, how to get to Bicester Village and the outlets, when the crowds peak and the theatre deals already on sale."
 publishedAt: 2026-11-08
-updatedAt: 2026-11-27
+updatedAt: 2026-11-28
 reviewBy: 2026-12-17
 sites:
   - london

@@ -3,7 +3,7 @@ title: "London Food Festivals 2027: Dates, Tickets and What to Eat"
 seoTitle: "London Food Festivals 2027: Dates and Tickets"
 description: "London food festivals in 2027 with dates: Chinese New Year in Chinatown, London Coffee Festival, Foodies Festival at Syon Park, Vegan Life Live, plus Taste of London and Meatopia."
 publishedAt: 2026-11-25
-updatedAt: 2026-11-25
+updatedAt: 2026-11-28
 reviewBy: 2026-12-07
 sites: [london]
 canonicalSite: london

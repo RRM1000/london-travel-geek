@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Kenwood-House-JBU_03.j
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 publishedAt: 2026-09-12
-updatedAt: 2026-11-09
+updatedAt: 2026-11-28
 reviewBy: 2026-11-27
 sites: [london]
 canonicalSite: london

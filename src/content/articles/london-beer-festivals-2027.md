@@ -3,7 +3,7 @@ title: "London Beer Festivals 2027: Dates, Prices and Which to Pick"
 seoTitle: "London beer festivals 2027: dates, prices, tickets"
 description: "London beer and cider festivals with dates: London Craft Beer Festival in Southwark Park, Dulwich in May, Ealing, Pig's Ear, plus CAMRA entry rules and prices."
 publishedAt: 2026-11-25
-updatedAt: 2026-11-25
+updatedAt: 2026-11-28
 reviewBy: 2026-12-07
 sites: [london]
 canonicalSite: london

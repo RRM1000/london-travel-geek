@@ -5,7 +5,7 @@ description: "A banana-ripening warehouse full of food traders, a flower market 
 heroImage: "../../assets/articles/best-london-markets/canopy-market-kings-cross.jpg"
 heroImageAlt: "Traders and long picnic benches under the glass roof of Canopy Market in King's Cross"
 publishedAt: 2026-06-01
-updatedAt: 2026-11-12
+updatedAt: 2026-11-28
 reviewBy: 2026-12-13
 sites: [london]
 canonicalSite: london

@@ -3,7 +3,7 @@ title: "Science Museum London: Tickets, Opening Hours, Galleries & Tips"
 seoTitle: "Science Museum London 2026: Tickets, Hours, What to See"
 description: "How to visit the Science Museum: the free timed ticket, Wonderlab, Power Up and IMAX prices, opening hours and Christmas closures, the galleries worth the walk, Lates, food, lockers and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
+updatedAt: 2026-11-28
 reviewBy: 2026-12-27
 sites:
   - london

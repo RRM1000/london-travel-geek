@@ -5,7 +5,7 @@ description: "The public exhibitions and conventions in London from November 202
 heroImage: "../../assets/articles/exhibitions-conventions-london/excel-london.jpg"
 heroImageAlt: "Visitors queuing beside the Royal Victoria Dock outside ExCeL London, with dockside cranes, moored boats and a large screen advertising a show at the entrance"
 publishedAt: 2026-06-17
-updatedAt: 2026-11-09
+updatedAt: 2026-11-28
 reviewBy: 2026-11-30
 sites: [london]
 canonicalSite: london

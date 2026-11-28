@@ -3,7 +3,7 @@ title: "Bath from London: The Roman Baths, the Spa and the Train"
 seoTitle: "Bath Day Trip from London: Trains and Tickets"
 description: "Paddington to Bath Spa takes 1h15 and Advance singles cut the return from £75.90 to £47.60. The Roman Baths cost £23.50 on a weekday and £26.50 at the weekend until 18 December 2026, the rooftop pool is £44, and cars pay nothing in Bath's Clean Air Zone."
 publishedAt: 2026-09-19
-updatedAt: 2026-11-21
+updatedAt: 2026-11-28
 reviewBy: 2026-12-19
 sites: [london]
 canonicalSite: london

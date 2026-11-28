@@ -3,7 +3,7 @@ title: "Kensington Palace: Tickets, Opening Days and What to See"
 seoTitle: "Kensington Palace Tickets 2026: Prices, Hours, Tips"
 description: "Kensington Palace tickets from £13 for an adult, the palace shut every Monday and Tuesday, and what's open in winter 2026/27: the King's State Apartments, Victoria's Countryside Christmas and the free Sunken Garden."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-19
+updatedAt: 2026-11-28
 reviewBy: 2026-11-25
 sites:
   - london

@@ -3,7 +3,7 @@ title: "London Music Festivals 2027: Dates, Line-ups and Getting There"
 seoTitle: "London Festivals 2027: Dates, Line-ups, Tickets"
 description: "London festivals 2027 with dates: Field Day, Mighty Hoopla, BST Hyde Park (Bon Jovi, Muse, Raye), Kaleidoscope, All Points East, what is on sale, age rules."
 publishedAt: 2026-06-12
-updatedAt: 2026-11-21
+updatedAt: 2026-11-28
 reviewBy: 2026-12-14
 sites: [london]
 canonicalSite: london

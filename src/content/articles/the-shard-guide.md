@@ -3,7 +3,7 @@ title: "The View from The Shard: Tickets, Opening Hours and the View Guarantee"
 seoTitle: "The View from The Shard Tickets: From £28, Hours"
 description: "The View from The Shard tickets from £28 for adults and £10 for children. The View Guarantee, winter opening hours, closed Mondays and Tuesdays, discounts, sunset times and the bars in the building."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
+updatedAt: 2026-11-28
 reviewBy: 2027-01-10
 sites:
   - london

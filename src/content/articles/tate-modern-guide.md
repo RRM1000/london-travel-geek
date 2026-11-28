@@ -3,7 +3,7 @@ title: "Tate Modern: Free Entry, Exhibitions, Opening Hours and the Level 10 Vie
 seoTitle: "Tate Modern London: Exhibitions, Hours & What to See"
 description: "How to visit Tate Modern: free entry, 2026–2027 exhibition dates and prices, the Tarek Atoui Turbine Hall commission, late opening on Fridays and Saturdays, the free displays by level and the Level 10 view."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
+updatedAt: 2026-11-28
 reviewBy: 2026-12-28
 sites:
   - london

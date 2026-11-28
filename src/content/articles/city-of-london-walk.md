@@ -5,7 +5,7 @@ description: "A free 3km walk through the Square Mile, Bank to Tower Bridge in 1
 heroImage: "../../assets/articles/city-of-london-walk/bank-junction-royal-exchange.jpg"
 heroImageAlt: "The Royal Exchange portico and the Wellington statue at the Bank junction, with the City's glass towers rising behind and the Bank of England under scaffolding to the left"
 publishedAt: 2026-07-10
-updatedAt: 2026-10-26
+updatedAt: 2026-11-28
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

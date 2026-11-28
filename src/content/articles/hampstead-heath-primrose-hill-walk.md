@@ -5,7 +5,7 @@ description: "A numbered walk from Hampstead village over the Heath to Kenwood H
 heroImage: "../../assets/articles/hampstead-heath-primrose-hill-walk/hampstead-heath-pond-north-end.jpg"
 heroImageAlt: "A duckweed-covered pond fringed with reeds in a wooded corner of Hampstead Heath"
 publishedAt: 2026-09-02
-updatedAt: 2026-10-26
+updatedAt: 2026-11-28
 reviewBy: 2026-11-10
 sites: [london]
 canonicalSite: london

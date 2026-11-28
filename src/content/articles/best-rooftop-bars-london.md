@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_Sk
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-11-28
 reviewBy: 2027-02-15
 sites: [london]
 canonicalSite: london

@@ -3,7 +3,7 @@ title: "The Best Pizza in London, Cross-Referenced Across Every Major List and R
 seoTitle: "Best Pizza in London 2026: Ranked Across Major Lists"
 description: "Not our opinion. Every pizzeria here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-22
-updatedAt: 2026-11-19
+updatedAt: 2026-11-28
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london

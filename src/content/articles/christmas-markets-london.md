@@ -5,8 +5,8 @@ description: "Every London Christmas market with its 2026 dates and opening hour
 heroImage: "../../assets/articles/christmas-markets-london/trafalgar-square-festive-bar.jpg"
 heroImageAlt: "The lit Festive Bar chalet and a crowd at the Trafalgar Square Christmas market at night, under strings of lights in front of the National Gallery's portico and dome"
 publishedAt: 2026-09-27
-updatedAt: 2026-11-22
-reviewBy: 2026-11-26
+updatedAt: 2026-11-28
+reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
 category: "Things to do"

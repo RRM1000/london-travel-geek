@@ -3,7 +3,7 @@ title: "Sky Garden London: Free Tickets, Booking and Opening Hours"
 seoTitle: "Sky Garden Tickets: Free Entry, Booking & Hours"
 description: "Sky Garden is free, but its timed tickets come out every Monday, three weeks ahead. How to book, the ways in once they have gone, the hours, the terrace, sunset times and the free viewpoints nearby."
 publishedAt: 2026-10-08
-updatedAt: 2026-11-16
+updatedAt: 2026-11-28
 reviewBy: 2026-12-24
 venueEvents: "Sky Garden"
 sites:

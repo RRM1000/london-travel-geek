@@ -3,7 +3,7 @@ title: "Things to Do Alone in London: Lates, Single Seats, Lidos and Long Walks"
 seoTitle: "Things to Do Alone in London: Solo Picks That Work"
 description: "What to do in London on your own: the museum lates and which night they fall, the British Library and the Barbican Conservatory, single seats at the comedy and the cinema, live music, river boats, lidos, markets and day trips."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-11-28
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
