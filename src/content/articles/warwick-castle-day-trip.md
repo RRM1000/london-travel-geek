@@ -81,7 +81,15 @@ Warwick Castle names Evan Evans and Golden Tours as its London tour partners. Co
 
 ## What's inside
 
-Admission covers the castle, the Great Hall and State Rooms, 64 acres of grounds and gardens, live shows, the Princess Tower, Zog Playland and the Horrible Histories Maze. The State Rooms trace the castle's ownership from the 16th century to 1978, with free guided tours whose times are on the notice board outside the Great Hall. There is also a Winter Birds of Prey show. **The Castle Dungeon** is the extra-charge show, for ages 10 and over, and under-18s must have an adult.
+Admission covers the castle, the Great Hall and State Rooms, 64 acres of grounds and gardens, live shows, the Princess Tower, Zog Playland and the Horrible Histories Maze. The State Rooms trace the castle's ownership from the 16th century to 1978, with free guided tours whose times are on the notice board outside the Great Hall.
+
+![Spears, pikes and armour arranged in a sunburst on the stone wall of the Great Hall at Warwick Castle](../../assets/articles/warwick-castle-day-trip/great-hall-armour.jpg)
+*Arms and armour on the wall of the Great Hall at Warwick Castle. Photo: [Lobster1](https://commons.wikimedia.org/wiki/File:Warwick_Castle_Great_Hall_-_panoramio.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
+There is also a Winter Birds of Prey show. **The Castle Dungeon** is the extra-charge show, for ages 10 and over, and under-18s must have an adult.
+
+![A wooden trebuchet with its arm raised on a lawn among trees, with red banners and timber huts beside it](../../assets/articles/warwick-castle-day-trip/trebuchet.jpg)
+*The trebuchet in the grounds of Warwick Castle. Photo: [Peter K Burian](https://commons.wikimedia.org/wiki/File:Warwick_Castle_trebuchet.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## Christmas at the Castle
 

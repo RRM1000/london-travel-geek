@@ -90,9 +90,15 @@ The GetYourGuide entry ticket is from £28, against £25.87 for an adult ticket 
 
 Admission covers immersive films, interactive displays, museum collections and recreated World War II rooms in the restored historic buildings. **Under-8s are free** and there are children's trails and a play area. A Café and a Coffee Shop are open daily, and the Trust says most events are included in the ticket, with a few at extra cost.
 
+![A long green-painted timber hut with a number 8 sign beside its entrance](../../assets/articles/bletchley-park-day-trip/hut-8.jpg)
+*Hut 8 at Bletchley Park. Photo: [Vintage Fan 5678](https://commons.wikimedia.org/wiki/File:Bletchley_Park_Entrance_to_Hut_8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## The National Museum of Computing
 
 **The National Museum of Computing is on the same estate, in Block H, and is a separate charity with a separate ticket.** It usually opens Tuesday, Thursday, Saturday and Sunday, 10:30 to 16:30 in autumn and winter and 10:30 to 17:00 in spring and summer, with last admission an hour before closing. The museum is 400 metres from Bletchley station, and asks for at least two hours. An adult day ticket is £20, and annual tickets are £30 for an adult. Check its Days Open page before you plan the day, because it is usually shut on Mondays, Wednesdays and Fridays.
+
+![The reconstructed Colossus computer, a bank of metal racks with valves, switches and paper-tape wheels](../../assets/articles/bletchley-park-day-trip/colossus.jpg)
+*The reconstructed Colossus at The National Museum of Computing, Bletchley Park. Photo: [TedColes](https://commons.wikimedia.org/wiki/File:Frontal_view_of_the_reconstructed_Colossus_at_The_National_Museum_of_Computing,_Bletchley_Park.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## What people get wrong
 

@@ -69,6 +69,9 @@ It is open every day except Christmas Day and Boxing Day, and the museum recomme
 | Child, 12 to 17 (on site until 8pm with an adult) | £3 |
 | Under 12 | Free |
 
+![A band playing on a small stage at the end of a red-lit brick-arched cellar, with people seated in the foreground](../../assets/articles/liverpool-beatles-day-trip/cavern-club-stage.jpg)
+*The stage inside the Cavern Club, Mathew Street, Liverpool. Photo: [Evan Bench](https://commons.wikimedia.org/wiki/File:The_Cavern_Club_stage_3,_Mathew_Street,_Liverpool,_2011.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 The cloakroom is £2 an item. During International Beatleweek, 25 to 31 August 2027, the all day pass is £10. The Cavern Pub next door has free entry and live music from 12pm on Sundays, 3pm on Saturdays and 4pm on Fridays.
 
 ![A curved brick cellar wall painted in coloured panels with the names of bands that played the Cavern, including The Beatles](../../assets/articles/liverpool-beatles-day-trip/cavern-club-wall.jpg)
@@ -95,6 +98,9 @@ Our [Beatles in London guide](/articles/beatles-london/) has the costed comparis
 - **From Lime Street** to the Royal Albert Dock is a short bus ride or a walk, according to Avanti. St George's Hall is a 2-minute walk and the Walker Art Gallery 5 minutes from the station.
 - **Mathew Street,** where the Cavern Club is, is in the city centre; the Beatles Story is on the waterfront at the Royal Albert Dock.
 - **The return:** check the last Avanti train from Lime Street before you book the Cavern's late nights.
+
+![Bronze statues of the four Beatles walking side by side on a paved waterfront, with stone buildings behind](../../assets/articles/liverpool-beatles-day-trip/beatles-statue.jpg)
+*The Beatles statue on Liverpool's waterfront at Pier Head. Photo: [Loz Pycock](https://commons.wikimedia.org/wiki/File:The_Beatles_Statues.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## What people get wrong
 

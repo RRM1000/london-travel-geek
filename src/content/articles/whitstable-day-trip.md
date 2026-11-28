@@ -48,6 +48,9 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 - **Whitstable Harbour** was built in 1831 for the Crab and Winkle Line, which Southeastern calls the world's first passenger railway service. It is still a working harbour with a fish market and an open-air Harbour Market selling locally made goods. Visit Canterbury adds boat trips and a sea sauna.
 - **Oysters.** Sit down at the Whitstable Oyster Company or Wheelers Oyster Bar, or have half a dozen and a beer at The Forge Oyster Shack on the sea front. The Royal Native Oyster Stores is a whitewashed former oyster store on the beach, with homewares above the restaurant at weekends.
+
+![A brick building with chimneys and a sign reading Royal Native Oyster Stores, on a cobbled corner](../../assets/articles/whitstable-day-trip/royal-native-oyster-stores.jpg)
+*The Royal Native Oyster Stores, Whitstable. Photo: [stavros1](https://commons.wikimedia.org/wiki/File:Royal_Native_Oyster_Stores_restaurant_and_Public_house,_Whitstable.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
 - **Harbour Street** has independent shops, galleries and cafés, with buildings that Southeastern says have hardly changed in over a hundred years. The Whitstable Community Museum and Gallery and the Horsebridge Arts Centre are on Visit Canterbury's list.
 - **Whitstable Castle** has gardens, a play park and a dog-friendly tearoom, with the bistro and tearoom open seven days a week for breakfast and lunch.
 - **Tankerton.** A short stroll from Whitstable, Tankerton Slopes run down to a beach lined with colourful beach huts, and the Maunsell Sea Forts, wartime anti-aircraft defences, can be seen out at sea. At low tide you can walk out along The Street, a natural spit of land.

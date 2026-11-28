@@ -92,9 +92,15 @@ Blenheim lists three train routes, all ending on the Stagecoach S3 or S7 bus to 
 
 Blenheim reserves the right to change hours or restrict access at any time, and some areas close on cold days for frost, snow or wind. Tickets are non-refundable.
 
+![A long stone bridge with a central arch and flanking towers across a lake, with a village church on the skyline](../../assets/articles/blenheim-palace-day-trip/grand-bridge.jpg)
+*The Grand Bridge over the lake at Blenheim Palace. Photo: [Dave.Dunford](https://commons.wikimedia.org/wiki/File:Grand_Bridge,_Blenheim.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 ## Christmas at Blenheim Palace
 
 From **13 November 2026 to 3 January 2027** the Palace becomes a Cinderella-themed Christmas event, with a Great Hall tree and each State Room telling a chapter of the story. There is an Illuminated Trail with Father Christmas, The Great Skate, a covered ice rink in the Great Court, an observation wheel and a Christmas Market that runs from 13 November to 20 December 2026. The events are run with Ticketek, and Blenheim says its discounts do not apply to Christmas tickets, including the 20% green-travel code. Buying a Cinderella in the Palace ticket turns it into an Annual Pass at no extra cost.
+
+![A room painted with tall columns and figures, with a gilded table, red chairs and a marble doorway opening onto a further room](../../assets/articles/blenheim-palace-day-trip/saloon.jpg)
+*The Saloon at Blenheim Palace. Photo: [Char](https://commons.wikimedia.org/wiki/File:Interior_of_Blenheim_Palace-9322394811.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## What people get wrong
 

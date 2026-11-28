@@ -53,8 +53,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 - **The East Street Museum** is free and set in a 19th-century bottling plant, with pottery, fashions, toys, Cinque Port regalia, shipbuilding, an 18th-century fire engine and an exhibit on Captain Pugwash, created by Rye's John Ryan. It is closed until spring 2027, and then opens most weekends from Easter to October.
 - **St Mary's Church** is Norman, and you can climb its tower for views over the Rye Harbour Nature Reserve and the hilltop town of Winchelsea.
 - **Lamb House**, a National Trust property whose opening times are on the National Trust's website, was once the home of Henry James and later of E. F. Benson, who created the Mapp and Lucia books.
+
+![The red-brick front of Lamb House, with a black front door and white sash windows](../../assets/articles/rye-day-trip/lamb-house.jpg)
+*Lamb House, Rye. Photo: [Tony Hisgett](https://commons.wikimedia.org/wiki/File:Lamb_House_Rye_(4910233302).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 - **Camber Castle**, built by Henry VIII, stands in the Rye Harbour Nature Reserve.
 - **Artists and writers:** Paul Nash, Edward Burra and John Ryan all lived in Rye, and the town has independent shops, cafés and galleries.
+
+![A cobbled street lined with brick and half-timbered houses running uphill](../../assets/articles/rye-day-trip/mermaid-street.jpg)
+*Mermaid Street, Rye. Photo: [Christopher Hilton](https://commons.wikimedia.org/wiki/File:Rye,_Mermaid_Street_-_geograph.org.uk_-_2791807.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## Opening times
 

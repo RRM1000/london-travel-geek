@@ -51,6 +51,9 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 **Pay per minute and Redhill wins; pay for the shortest trip and Battersea does.** Three people on the 35-minute Redhill flight pay about £277 each, which is £7.90 a minute. One person on the shared Battersea flight pays £16 a minute but only needs 20 minutes and does not have to leave London. Prices are "from" figures for November 2026 and go up on busier dates.
 
+![A helipad with white markings in front of a red and glass terminal building and a curved tower block](../../assets/articles/london-helicopter-tours/heliport-pad-and-terminal.jpg)
+*The helipad and terminal at London Heliport, Battersea. Photo: [Peter McDermott](https://commons.wikimedia.org/wiki/File:London_Heliport_-_geograph.org.uk_-_6407225.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
 ## HeliLondon from Battersea
 
 [HeliLondon](https://helilondon.com/tours/london-from-above/) sells individual seats on a **20-minute flight from London Heliport**, on the south bank at Bridges Court Road, SW11 3BE. The helicopter climbs over the Thames and heads east past **Battersea Power Station, the Houses of Parliament, Big Ben, the London Eye and the South Bank**, then St Paul's, the City, the Shard and Tower Bridge. At Tower Bridge the pilot turns back west and flies the skyline again on the way home.
@@ -64,6 +67,9 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 *A helicopter lifting off from London Heliport, Battersea, seen from the Thames. Photo: [John M](https://commons.wikimedia.org/wiki/File:Helicopter_landing_at_Battersea_Heliport_-_geograph.org.uk_-_3565619.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 London Heliport, opened in 1959, describes itself as the capital's only CAA-licensed heliport, which is why every flight from central London starts in the same place. If you want the whole aircraft, [Battersea Helicopter](https://batterseahelicopter.com/helicopter-charter/helicopter-tour/) charters a twin-engine AS355 with a leather interior for up to five passengers, from £5,621 plus VAT for 30 minutes, about £1,124 plus VAT each with five on board.
+
+![A white and red helicopter landing at a timber platform on the Thames, with a bridge and tower blocks behind](../../assets/articles/london-helicopter-tours/heliport-river-platform.jpg)
+*A helicopter landing at the river platform at London Heliport, Battersea. Photo: [Gareth James](https://commons.wikimedia.org/wiki/File:Heliport_by_the_Thames_-_geograph.org.uk_-_4025270.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## EBG Helicopters from Redhill
 

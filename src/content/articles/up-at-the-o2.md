@@ -66,6 +66,9 @@ November 2026 prices, as "from" figures. The O2 says that by day you can see lan
 - **Phone or compact camera:** allowed on the roof but stored away in a button or zip pocket. Long hair must be tied back.
 - **Drinks** for the roof can be bought at reception on the day.
 
+![Climbers in harnesses at the top of a walkway running up the white fabric roof of The O2, among steel cables](../../assets/articles/up-at-the-o2/roof-walkway.jpg)
+*The climb walkway across the roof of The O2. Photo: [Steve Daniels](https://commons.wikimedia.org/wiki/File:Walkway_over_the_roof_-_geograph.org.uk_-_3782381.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
 ## Weather and changes
 
 Climbs run in all weather except gales, lightning, heavy snow or ice, or extreme conditions the operator thinks unsafe. If it cancels a climb for weather it rebooks or refunds you. A rescheduled ticket must be used within three months and needs at least two hours' notice. Once tickets are confirmed there is no cancellation refund.
@@ -80,6 +83,9 @@ Up at The O2 is at **The O2 in North Greenwich, postcode SE10 0DX**, with its ba
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="145554" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 **Combine it with a speedboat.** Thames Rockets sells Rocket Up at the O2, a speedboat ride plus a climb, from £115.95 (November 2026); see our [Thames speedboat and RIB rides guide](/articles/thames-speedboat-rib-rides/).
+
+![Two yellow masts rising above the white roof of The O2, with Greenwich buildings and a curved steel rail in the foreground](../../assets/articles/up-at-the-o2/roof-and-masts.jpg)
+*The roof and masts of The O2 from the climb. Photo: [Calum Taylor](https://commons.wikimedia.org/wiki/File:Up_at_The_O2_-_geograph.org.uk_-_8286600.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## What people get wrong
 

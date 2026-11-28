@@ -87,7 +87,12 @@ Hever Castle lists three stations. **Southern runs the line from London Bridge a
 
 ## What's there
 
-The castle dates from 1383 and was the childhood home of Anne Boleyn, second wife of Henry VIII. Its panelled rooms hold tapestries, antiques and Tudor portraits, and two prayer books that belonged to Anne Boleyn with her inscriptions and signature. William Waldorf Astor restored and extended it in the early 20th century, and the Astor Suite covers that period. The grounds have mazes, a lake walk with rowing boats, miniature model houses, play areas and an adventure playground, and the KSY Military Museum. Dogs are welcome in the grounds on a lead, but not in the castle, cafés or mazes.
+The castle dates from 1383 and was the childhood home of Anne Boleyn, second wife of Henry VIII. Its panelled rooms hold tapestries, antiques and Tudor portraits, and two prayer books that belonged to Anne Boleyn with her inscriptions and signature. William Waldorf Astor restored and extended it in the early 20th century, and the Astor Suite covers that period. The grounds have mazes, a lake walk with rowing boats, miniature model houses, play areas and an adventure playground, and the KSY Military Museum.
+
+![A rowing boat on the lake at Hever Castle, with trees and a cloudy sky beyond](../../assets/articles/hever-castle-day-trip/lake-boat.jpg)
+*A rowing boat on the lake at Hever Castle. Photo: [Des Blenkinsopp](https://commons.wikimedia.org/wiki/File:Boating_on_the_Lake,_Hever_Castle_-_geograph.org.uk_-_2737643.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
+Dogs are welcome in the grounds on a lead, but not in the castle, cafés or mazes.
 
 ![A stone loggia with arched openings, a climbing plant and a stone lion, looking along the colonnade to a lake](../../assets/articles/hever-castle-day-trip/loggia.jpg)
 *The loggia at Hever Castle. Photo: [HARTLEPOOLMARINA2014](https://commons.wikimedia.org/wiki/File:HEVER_CASTLE_AND_GARDENS_The_Loggia.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
