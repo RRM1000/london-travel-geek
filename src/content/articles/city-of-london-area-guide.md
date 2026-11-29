@@ -170,7 +170,7 @@ This is the one part of the City that is busy at weekends.
 
 ### Smithfield and Barbican
 
-The north-west edge of the City. **Smithfield** has been a livestock and meat market for over eight hundred years, and its Victorian market buildings become the new **London Museum**, free to enter, on 28 November 2026.
+The north-west edge of the City. **Smithfield** has been a livestock and meat market for over eight hundred years, and its Victorian market buildings now house the new **London Museum**, free to enter, which opened on 28 November 2026.
 
 **Come for St Bartholomew the Great.** Founded in 1123, it has a Norman interior that has stood in for St Paul's in *Sherlock Holmes* and appeared in *Four Weddings* and *Shakespeare in Love*. There is a small admission charge for sightseers and none for worship, and it closes to visitors during services.
 

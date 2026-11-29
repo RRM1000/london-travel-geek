@@ -125,7 +125,7 @@ faq:
 | 11 Nov 2027 to 16 Apr 2028 | **Edvard Munch**, his "soul paintings", organised with the MUNCH museum | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/edvard-munch): price to be confirmed |
 | 18 Nov 2027 to 23 Apr 2028 | **The Tudors**, Tate's first show of Tudor art in 30 years | Tate Britain | [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-tudors): price to be confirmed |
 
-Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)). The **London Museum** opens its new home in Smithfield on **28 November 2026**, with free entry and booking recommended for the first weeks ([London Museum](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/)).
+Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)). The **London Museum** opened its new home in Smithfield on **28 November 2026**, with free entry and booking recommended for the first weeks ([London Museum](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/)).
 
 <div data-stay-strip></div>
 

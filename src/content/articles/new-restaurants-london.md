@@ -15,16 +15,16 @@ faq:
   - q: "What are the new restaurants in London for December 2026?"
     a: "Din Tai Fung opens its King's Cross dumpling restaurant on 1 December 2026, Homer Lobster brings its Paris lobster rolls to Soho the same day, Caravan opens at the Southbank Centre on 3 December and Big Has opens Liman, a Turkish Cypriot grill, on Green Lanes on 3 December. Santo Cielo's Holborn sandwich shop opens on 8 December and The Hero's Return pub at Battersea Power Station on 16 December."
   - q: "Which new London restaurants opened in November 2026?"
-    a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho and Florence Knight's Lunette on the roof of the St Clement hotel."
+    a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
-    a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch trades for the last time on 28 November 2026, and Brooklands by Claude Bosi at The Peninsula closes in January 2027."
+    a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, and Brooklands by Claude Bosi at The Peninsula closes in January 2027."
 ---
 
 <!-- Monthly page: refreshed near the end of each month. This edition (24 November 2026) covers openings from mid-October to late November 2026, plus December 2026 and January 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
 
 **November 2026.** London's new restaurants, bars and cafés from mid-October to the end of November 2026, the openings dated for December and January, and the notable closures. Each entry says what to order and whether you can book.
 
-> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opens its oyster restaurant in Covent Garden on 28 November, and **[Din Tai Fung](#din-tai-fung-kings-cross)** brings its soup dumplings to King's Cross on 1 December. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
+> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** brings its soup dumplings to King's Cross on 1 December. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
 
 *Opening dates as announced by the restaurants and the trade press up to 24 November 2026. The page is refreshed at the end of each month.*
 
@@ -33,6 +33,26 @@ faq:
 ## Opened in October and November 2026
 
 Newest first.
+
+### London Museum's restaurants, Smithfield
+
+*Smithfield · West Smithfield, EC1A 9AG · Farringdon · opened 28 November 2026 · [London Museum](https://www.londonmuseum.org.uk/smithfield/)*
+
+The London Museum opened in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks.
+
+### Wright Brothers, Covent Garden
+
+*Covent Garden · 45 Great Queen Street, WC2B 5AA · Holborn or Covent Garden · opened 28 November 2026 · [book a table](https://www.sevenrooms.com/explore/wrightbrotherscoventgarden/reservations/create/search/)*
+
+The oyster merchants who started in Borough Market 20 years ago have taken over the two-storey former Margot, and have closed their South Kensington restaurant after eleven years. Kevin Gratton, who worked with Mark Hix for years, writes the menu: butter-grilled oysters with black winter truffle, ink-braised cuttlefish with sea aster, fruits de mer platters and a new oyster gelato with olive oil and caviar ([Hot Dinners](https://www.hot-dinners.com/2026110415503/Gastroblog/Latest-news/wright-brothers-opening-in-covent-garden)). For oysters and a glass without a full meal, sit at the scallop-tiled counter bar at the back.
+
+Hot Dinners Club members get 50% off food and a welcome drink at dinner on 30 November and 1 December 2026, through [Hot Dinners' soft-launch offer](https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/wright-brothers-covent-garden-restaurant-offer); the club is a paid membership. {until=2026-12-01}
+
+### Osteria Panzano, Belgravia
+
+*Knightsbridge · 10–12 William Street, SW1X 9HL · Knightsbridge · opened 27 November 2026 · [book a table](https://www.sevenrooms.com/explore/osteriapanzano/reservations/create/search/)*
+
+Arjun Waney, the restaurateur behind Zuma, La Petite Maison and COYA, has opened his first Italian restaurant in the old Noura site, cooking Tuscan dishes with some produce from his own Tuscan estate. The opening menu includes cacio e pepe with black truffle, yellowfin tuna tartare and roast turbot, with whole fish and T-bone steaks from the grill ([Hot Dinners](https://www.hot-dinners.com/2026102115462/Gastroblog/Latest-news/osteria-manzano-arjun-waney-tuscan-italian-restaurant-belgravia)). A cheese and charcuterie shop sits alongside the restaurant. Bookings are open.
 
 ### Ralphie's, Belgravia
 
@@ -115,26 +135,6 @@ Bubala's fourth restaurant, and its largest, at about 90 seats with 30 more outs
 ---
 
 ## Opening in late November and December 2026
-
-### Osteria Panzano, Belgravia
-
-*Knightsbridge · 10–12 William Street, SW1X 9HL · Knightsbridge · opens 27 November 2026 · [book a table](https://www.sevenrooms.com/explore/osteriapanzano/reservations/create/search/)*
-
-Arjun Waney, the restaurateur behind Zuma, La Petite Maison and COYA, opens his first Italian restaurant in the old Noura site, cooking Tuscan dishes with some produce from his own Tuscan estate. The opening menu includes cacio e pepe with black truffle, yellowfin tuna tartare and roast turbot, with whole fish and T-bone steaks from the grill ([Hot Dinners](https://www.hot-dinners.com/2026102115462/Gastroblog/Latest-news/osteria-manzano-arjun-waney-tuscan-italian-restaurant-belgravia)). A cheese and charcuterie shop sits alongside the restaurant. Bookings are open.
-
-### Wright Brothers, Covent Garden
-
-*Covent Garden · 45 Great Queen Street, WC2B 5AA · Holborn or Covent Garden · opens 28 November 2026 · [book a table](https://www.sevenrooms.com/explore/wrightbrotherscoventgarden/reservations/create/search/)*
-
-The oyster merchants who started in Borough Market 20 years ago take over the two-storey former Margot, and have closed their South Kensington restaurant after eleven years. Kevin Gratton, who worked with Mark Hix for years, writes the menu: butter-grilled oysters with black winter truffle, ink-braised cuttlefish with sea aster, fruits de mer platters and a new oyster gelato with olive oil and caviar ([Hot Dinners](https://www.hot-dinners.com/2026110415503/Gastroblog/Latest-news/wright-brothers-opening-in-covent-garden)). For oysters and a glass without a full meal, sit at the scallop-tiled counter bar at the back.
-
-Hot Dinners Club members get 50% off food and a welcome drink at dinner on 30 November and 1 December 2026, through [Hot Dinners' soft-launch offer](https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/wright-brothers-covent-garden-restaurant-offer); the club is a paid membership. {until=2026-12-01}
-
-### London Museum's restaurants, Smithfield
-
-*Smithfield · West Smithfield, EC1A 9AG · Farringdon · opens 28 November 2026 · [London Museum](https://www.londonmuseum.org.uk/smithfield/)*
-
-The London Museum opens in Smithfield's old General Market on 28 November, and its food comes from chef Robin Gill and the bartender Ryan Chetiyawardana, known as Mr Lyan. Clerks House, the 140-seat all-day restaurant, serves Gill's Billingsgate sandwich of hand-dived scallop, crispy smoked bacon and scallop roe butter, and pies made with meat from the caterer's own farms ([Hot Dinners](https://www.hot-dinners.com/2026072115239/Gastroblog/Latest-news/london-museum-smithfield-reveal-bar-restaurant-robin-gill-mr-lyan)). The Temperance Cocoa Rooms, an alcohol-free café, serves hot chocolate, breakfast and a tamarind and date Chelsea bun, and stays open 24 hours from Thursday to Sunday. Museum entry is free, but book a timed ticket for the first weeks.
 
 ### The Poet, Smithfield
 
@@ -220,7 +220,7 @@ The wine-led French restaurant, opened in 2015 as a sister to Le Taillevent in P
 
 ### Big Kid, Soho
 
-Big Kid's ice cream hatch on Kingly Street, known for flavours such as Marmite on toast, trades for the last time on 28 November 2026 after its landlord served notice, and its Whippies soft-serve shop in Seven Dials Market has already shut ([Broadsheet](https://www.broadsheet.com/london/food-and-drink/big-kid-ice-cream-closing)). See [the best ice cream in London](/articles/best-ice-cream-london/) for the rest.
+Big Kid's ice cream hatch on Kingly Street, known for flavours such as Marmite on toast, traded for the last time on 28 November 2026 after its landlord served notice, and its Whippies soft-serve shop in Seven Dials Market has already shut ([Broadsheet](https://www.broadsheet.com/london/food-and-drink/big-kid-ice-cream-closing)). See [the best ice cream in London](/articles/best-ice-cream-london/) for the rest.
 
 ### Brooklands by Claude Bosi, Belgravia
 

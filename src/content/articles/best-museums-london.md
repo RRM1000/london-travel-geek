@@ -256,7 +256,7 @@ Sir John Soane's on Lincoln's Inn Fields, the Grant on Gower Street and the Petr
 
 ## Newly open
 
-V&A East opened two sites in Stratford in the last eighteen months, and the London Museum opens in November 2026.
+V&A East opened two sites in Stratford in the last eighteen months, and the London Museum opened its new home at Smithfield on 28 November 2026.
 
 ### V&A East Storehouse, Stratford
 

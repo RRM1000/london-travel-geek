@@ -18,9 +18,9 @@ faq:
   - q: "How long does the Banksy route take?"
     a: "About three and a half hours with time at each stop. The Tube ride from Centre Point to the Cannon Street rat takes about 27 minutes door to door, and the Overground leg from the Pink Car to the Royal Family about 47 minutes, both by TfL's own journey planner. Stop at the Pink Car and it is closer to two and a half hours."
   - q: "Is the Banksy route free?"
-    a: "Every Banksy on the route is free, outdoors and on a public street, passage or yard. You pay only the Tube and Overground fares for the two rides, and for the London Transport Museum if you take that detour. The London Museum, which will show Banksy's piranhas from 28 November 2026, is free to enter."
+    a: "Every Banksy on the route is free, outdoors and on a public street, passage or yard. You pay only the Tube and Overground fares for the two rides, and for the London Transport Museum if you take that detour. The London Museum, which shows Banksy's piranhas, is free to enter."
   - q: "Where are Banksy's piranhas now?"
-    a: "In storage until the new London Museum opens at Smithfield on 28 November 2026, when the police sentry box painted with piranhas goes on display there. The museum is free to enter and about 11 minutes' walk from the Basquiat murals in the Beech Street tunnel, so from that date it is an easy detour on this route."
+    a: "On display at the new London Museum at Smithfield, which opened on 28 November 2026: the police sentry box painted with piranhas. The museum is free to enter and about 11 minutes' walk from the Basquiat murals in the Beech Street tunnel, an easy detour on this route."
   - q: "Can you see the 2024 Banksy animals on this route?"
     a: "No. Only three of the nine animals Banksy painted in August 2024 are still in place — the elephants in Chelsea, the pelicans in Walthamstow and the rhino in Charlton — and none of them is near this route. The monkeys on Brick Lane, which would have been on it, were removed by Transport for London in December 2024."
   - q: "Are the Banksys on this route damaged?"
@@ -71,7 +71,7 @@ For every surviving Banksy in London, including the ones this route does not rea
 | **+** | London Transport Museum | The Croydon clock rat | **Ticket** | Detour, before the Tube |
 | **3** | Steelyard Passage | The Cannon Street rat | Free | **Central line** to Bank, about 27 min door to door |
 | **4** | Beech Street tunnel | The Basquiat pair | Free | Walk, 25 min |
-| **+** | London Museum, Smithfield | The piranhas | Free | Detour, 11 min — **from 28 November 2026** |
+| **+** | London Museum, Smithfield | The piranhas | Free | Detour, 11 min |
 | **5** | Chiswell Street | The I Love London rat | Free | Walk, 3 min |
 | **6** | art'otel Hoxton | The Foundry pair | Free | Walk, 15 min |
 | **7** | Ely's Yard, Old Truman Brewery | The Pink Car | Free | Walk, 15 min |
@@ -159,7 +159,7 @@ It is **small and faded**, with no sign or frame, and easy to walk past, so look
 
 **From 28 November 2026, one of the 2024 animals is back on show.** Banksy's piranhas — a shoal painted on the glass of a City of London police sentry box, so it read as an aquarium — appeared on Ludgate Hill in August 2024 and have been in storage since.
 
-They go on display when the **new London Museum opens at Smithfield on 28 November 2026**. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 4 and 5. Before that date, there is nothing to see.
+They are on display at the **new London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 4 and 5.
 
 ![The Victorian market building at Smithfield with its green-domed corner tower, on a clear morning](../../assets/articles/banksy-walk-london/london-museum-smithfield.jpg)
 

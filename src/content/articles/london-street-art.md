@@ -18,7 +18,7 @@ tags: [street art, Banksy, free things to do, things to do, Shoreditch]
 draft: false
 faq:
   - q: "Where can I see Banksy in London?"
-    a: "Fifteen works are still viewable as originals. Ten of them fit on one route from Waterloo Place to Stoke Newington, walking with one Tube ride and one Overground train: Blind Patriotism, the 2026 statue; the Stargazing Children at Centre Point; the Cannon Street and Chiswell Street rats; two 2017 Basquiat tributes in the Beech Street tunnel; two 2004 stencils rescued from The Foundry on art'otel Hoxton; the Pink Car at the Old Truman Brewery; and the 2001 Royal Family in Stoke Newington. Of the 2024 animal series only the Chelsea elephants, the Walthamstow pelicans and the Charlton rhino remain in place, and the piranhas go on show at the London Museum from 28 November 2026."
+    a: "Fifteen works are still viewable as originals. Ten of them fit on one route from Waterloo Place to Stoke Newington, walking with one Tube ride and one Overground train: Blind Patriotism, the 2026 statue; the Stargazing Children at Centre Point; the Cannon Street and Chiswell Street rats; two 2017 Basquiat tributes in the Beech Street tunnel; two 2004 stencils rescued from The Foundry on art'otel Hoxton; the Pink Car at the Old Truman Brewery; and the 2001 Royal Family in Stoke Newington. Of the 2024 animal series only the Chelsea elephants, the Walthamstow pelicans and the Charlton rhino remain in place, and the piranhas are on show at the London Museum."
   - q: "Are Banksy works still in place?"
     a: "Some. Six of the nine 2024 animals have been removed, stolen, dismantled or swapped for a replica, and the Royal Courts of Justice mural was scrubbed off within two days. This guide marks which are gone."
   - q: "Where is the best street art in London?"
@@ -168,7 +168,7 @@ Banksy put up nine animal works across London over nine days in August 2024. **S
 | Monkeys | Brick Lane railway bridge | Removed by Transport for London, December 2024 |
 | Wolf | Rye Lane, Peckham | **Stolen** within about an hour. No arrests |
 | Big cat | Edgware Road, Cricklewood | Dismantled over billboard safety concerns |
-| Piranhas | Police sentry box, Ludgate Hill | In storage — **free display at the London Museum from 28 November 2026** |
+| Piranhas | Police sentry box, Ludgate Hill | **Free display at the London Museum**, Smithfield |
 | Gorilla | London Zoo shutter, Regent's Park | Original removed. What is on the shutter is a replica |
 
 **Go to Chelsea, Walthamstow and Charlton.** The other six are a wasted journey.
@@ -344,7 +344,7 @@ Everything else in this guide is on a wall in the street, free, and might be gon
 
 Banksy painted a shoal of piranhas on the glass of a City of London police sentry box on Ludgate Hill, so it read as an aquarium; it was moved to Guildhall Yard, then into storage.
 
-**It goes on display when the new London Museum opens at Smithfield on 28 November 2026.** The museum is free to enter, and it is about 11 minutes' walk from the Basquiat pair in the Beech Street tunnel, an easy detour on our [Banksy route](/articles/banksy-walk-london/).
+**It is on display at the new London Museum at Smithfield, which opened on 28 November 2026.** The museum is free to enter, and it is about 11 minutes' walk from the Basquiat pair in the Beech Street tunnel, an easy detour on our [Banksy route](/articles/banksy-walk-london/).
 
 ### The Croydon rat, London Transport Museum
 
@@ -422,7 +422,7 @@ Banksy has not sold new work through a London gallery since Pictures on Walls wo
 * **Walk it yourself.** Shoreditch, Hackney Wick, Camden, Brixton, Croydon and Penge all reward an aimless hour.
 * **Guided tours** run roughly £15–£30. The free walking tours are tip-based. Our [walking tours guide](/articles/best-walking-tours-london/#street-art) covers Alternative London's two, with and without a spray-painting workshop.
 * **Leake Street tunnel** under Waterloo is legal, free, open all hours, and repainted constantly.
-* **The indoor Banksys are mostly the exception.** Moco Museum is from £17.90 and runs year-round; the London Transport Museum's rat needs a £27 annual pass. The piranhas at the London Museum, from 28 November 2026, are free.
+* **The indoor Banksys are mostly the exception.** Moco Museum is from £17.90 and runs year-round; the London Transport Museum's rat needs a £27 annual pass. The piranhas at the London Museum are free.
 * **Buying it.** A print by a working street artist from a Shoreditch gallery runs from the low tens to a few hundred pounds. A resale Banksy starts around £2,450 for a Di-Faced Tenner. See **Where to buy it** above.
 
 ---
@@ -436,7 +436,7 @@ Banksy has not sold new work through a London gallery since Pictures on Walls wo
 1. **Blind Patriotism**, Waterloo Place — start near Piccadilly Circus.
 2. **Stargazing Children**, Centre Point — walk, 15 minutes.
 3. **Take the Central line** from Tottenham Court Road to Bank — about 27 minutes door to door to the **Cannon Street rat** in Steelyard Passage.
-4. **The Basquiat pair**, Beech Street tunnel — walk, 25 minutes. From 28 November 2026, detour 11 minutes to the **piranhas** at the London Museum.
+4. **The Basquiat pair**, Beech Street tunnel — walk, 25 minutes. Detour 11 minutes to the **piranhas** at the London Museum.
 5. **The I Love London rat**, Chiswell Street — 3 minutes.
 6. **The Foundry pair**, art'otel Hoxton — 15 minutes.
 7. **The Pink Car**, Ely's Yard off Brick Lane — 15 minutes. Eat here.
