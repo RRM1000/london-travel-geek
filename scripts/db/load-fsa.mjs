@@ -71,6 +71,9 @@ const client = await connect();
 // existing places without an fsa_id, matched on name + postcode
 const existing = await client.query("select id, name, postcode from places where fsa_id is null and postcode is not null");
 const byNamePc = new Map(existing.rows.map((r) => [key(r.name) + "|" + pc(r.postcode), r.id]));
+// fsa_ids a place already holds: never link one of these onto a second row (an OSM duplicate of an
+// FSA row, same name and postcode, made the 22 and 29 Nov 2026 runs fail on places_fsa_id_idx)
+const held = new Set((await client.query("select fsa_id from places where fsa_id is not null")).rows.map((r) => r.fsa_id));
 
 const rows = [];
 const links = [];
@@ -86,7 +89,7 @@ for (const e of establishments) {
   const lat = Number(e.geocode?.latitude) || null;
   const lng = Number(e.geocode?.longitude) || null;
   const match = byNamePc.get(key(e.BusinessName) + "|" + pc(e.PostCode));
-  if (match && !linked.has(match)) { linked.add(match); links.push({ id: match, fsa_id: String(e.FHRSID), attrs, lat, lng }); continue; }
+  if (match && !linked.has(match) && !held.has(String(e.FHRSID))) { linked.add(match); held.add(String(e.FHRSID)); links.push({ id: match, fsa_id: String(e.FHRSID), attrs, lat, lng }); continue; }
   rows.push({
     name: s(e.BusinessName), category, subcategory: e.BusinessType, address: address || null, postcode: s(e.PostCode),
     borough: s(e.LocalAuthorityName), lat, lng, fsa_id: String(e.FHRSID), attributes: JSON.stringify({ fsa: attrs }),
