@@ -27,7 +27,13 @@ faq:
 
 London does two breakfasts: the **Australian brunch** the city imported around 2010 (hotcakes, avocado, flat whites) and the older **fry-up**. Both are here, alongside the hotel dining rooms.
 
-> 💡 **The Short Version:** **The Wolseley** is a grand café in a 1920s car showroom. **Dishoom's bacon naan roll** is the dish people queue for. **Granger & Co** is the place for ricotta hotcakes. **Duck & Waffle** is open 24 hours forty floors up. And **Wetherspoons** does a cooked breakfast from 8am for a few pounds.
+> 💡 **The Short Version.**
+> - **The classic:** **The Wolseley**, a grand café in a 1920s car showroom on Piccadilly, from 7am on weekdays.
+> - **The most cited:** **Dishoom** (14 sources), for the bacon naan roll. Any party size can book before 6pm.
+> - **The award winner:** **Hide** in Mayfair, Best Breakfast at the FACT Dining Awards London 2026, looking over Green Park.
+> - **The fry-up:** **E Pellicci** in Bethnal Green, family-run since 1900 and #1 in Time Out's greasy spoons. Closed Sundays.
+> - **Brunch:** **Granger & Co** in Notting Hill for ricotta hotcakes. Walk-in only, so arrive before 10am.
+> - **Any hour:** **Duck & Waffle**, forty floors up in the City and open 24 hours. Book the window tables weeks ahead.
 
 > 📊 **The evidence behind this guide.**
 > **31 sources carrying 592 citations** across **287 named rooms**. **109 rooms are named by two or more independent sources; 65 by three or more.**
