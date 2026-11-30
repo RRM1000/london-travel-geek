@@ -14,7 +14,7 @@ tags: [afternoon tea, restaurants, hotels, dining, London traditions]
 draft: false
 faq:
   - q: "Where can I do afternoon tea in London cheaply?"
-    a: "The museums are the answer. Tate Modern does one for around £30 and the British Museum around £40. Under £30, the Memoir Club in Bloomsbury and the Chocolate Cocktail Club both start around £27.50, and Bishops Park Tea House in Fulham is £29 in a park. Going on a weekday rather than a weekend also cuts the price at almost every grand hotel."
+    a: "The museums are the answer. Tate Modern does one for around £30 and the British Museum around £40. Under £30, the Memoir Club in Bloomsbury and the Chocolate Cocktail Club both start around £27, and Bishops Park Tea House in Fulham is £29 in a park. Going on a weekday rather than a weekend also cuts the price at almost every grand hotel."
   - q: "Where is the best afternoon tea in London?"
     a: "The Langham's Palm Court says it is where the ritual began, in 1865. The Ritz is named by the most sources here (six) and has the strictest dress code. Claridge's is Art Deco with its own house blend. All three book weeks ahead."
   - q: "Is there a dress code for afternoon tea?"
@@ -511,7 +511,7 @@ The grand hotels run from about £75 to well over £100 a head. These cost less.
 #### Under £30
 
 * **Memoir Club**, Bloomsbury — a classic afternoon tea from about **£27.50**.
-* **The Chocolate Cocktail Club** — **£27.50** with unlimited tea, coffee or hot chocolate, and a chocolate-led menu rather than the standard tiers.
+* **The Chocolate Cocktail Club** — **£27** with unlimited tea, coffee or hot chocolate, and a chocolate-led menu rather than the standard tiers.
 * **Bishops Park Tea House**, Fulham — **£29** for finger sandwiches, scones with jam and clotted cream and mini cakes on a proper three-tier stand, in a park rather than a hotel.
 * **Candella Tea Room**, Kensington — a small independent tea room a few minutes from the palace.
 

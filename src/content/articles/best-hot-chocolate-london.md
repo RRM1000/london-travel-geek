@@ -1,11 +1,12 @@
 ---
 title: "The Best Hot Chocolate in London, Cross-Referenced Across Every Major List"
 seoTitle: "Best Hot Chocolate in London 2026, Ranked"
-description: "Eight venues named by two or more independent sources, with what each one actually pours and what it costs — plus the widely-shared list a third of which has closed."
+description: "Eight venues named by two or more independent sources, with what each one actually pours and what it costs — plus the widely-shared list with three closed names."
 heroImage: "../../assets/articles/best-hot-chocolate-london/italian-bear-chocolate-hero.webp"
 heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer"
 publishedAt: 2026-09-07
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
+lastFullCheck: 2026-11-30
 fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
@@ -17,18 +18,18 @@ faq:
   - q: "Where is the best hot chocolate in London?"
     a: "Italian Bear Chocolate on Broadwick Street is named by more independent sources than anywhere else — nine of the twelve read for this page — with Dark Sugars on Brick Lane on eight and Chin Chin in Soho on six."
   - q: "How much does a hot chocolate cost in London?"
-    a: "Between about £4 and £6 at the places worth going to. Knoops starts at £4, Chin Chin's marshmallow-topped one is £4.95, Mamasons' ube version is £5 and Italian Bear starts at £4.90. The outlier is The Chocolate Cocktail Club at £32 a head, which is a bottomless drinking experience rather than a cup of anything."
+    a: "A small cup is about £4 to £6 at the places worth going to, and £5 to £7 for a regular. At Knoops in November 2026 a small cup runs from £4.20 (28%) to £5.60 (100%) and a regular from £5.30 to £6.70. Italian Bear's small cup is £4.90, regular £6.50 and large £7.50. The outlier is The Chocolate Cocktail Club in Farringdon, whose chocolate afternoon tea with unlimited hot chocolate is £27 a head."
   - q: "Where can you get a thick, spoonable hot chocolate in London?"
-    a: "Italian Bear Chocolate on Broadwick Street, which pours a triple-layered cup closer to warm ganache than to a drink, thick enough that a spoon is the sensible tool."
+    a: "Italian Bear Chocolate on Broadwick Street, which serves the thick Italian style in milk, dark or a mix of the two, dense enough that a spoon is the sensible tool."
   - q: "Which London hot chocolate suits children?"
-    a: "Chin Chin on Greek Street, where the marshmallow is blowtorched at the counter in front of you, and Mamasons in Chinatown for the bright purple ube cocoa. Both are small and busy, so they suit a walk-and-drink rather than a long stop."
+    a: "Chin Chin on Greek Street, where the signature hot chocolate comes with marshmallow fluff, and Knoops, which has a children's size of its 34% and 54% chocolate at £3 to £3.30. Mamasons in Chinatown is the place for ube. Chin Chin and Mamasons are small and busy, so they suit a walk-and-drink rather than a long stop."
   - q: "Can you choose how dark your hot chocolate is?"
-    a: "At Knoops, yes. Its own menu runs nine cocoa percentages from 28% to 100%, and you pick the number rather than a flavour. There are five London stores — Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill."
+    a: "At Knoops, yes. Its drinks menu runs six cocoa percentages from 28% to 100%, and you pick the number rather than a flavour. There are five London stores — Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill."
 ---
 
-At the top of this list hot chocolate is closer to melted ganache in a cup, thick enough that the spoon does real work, and it costs £4 to £6. Every venue is ranked by how many independent lists, blogs and video reviews name it.
+At the top of this list hot chocolate is closer to melted ganache in a cup, thick enough that the spoon does real work, and it costs about £4 to £7. Every venue is ranked by how many independent lists, blogs and video reviews name it.
 
-> 💡 **The Short Version:** **[Italian Bear Chocolate](#italian-bear-chocolate)** on Broadwick Street is named by more sources than anywhere else: a triple-layered cup closer to warm ganache than a drink, from £4.90. **[Dark Sugars](#dark-sugars-cocoa-house)** on Brick Lane grates chocolate over the cup until the first inch is solid shavings. **[Chin Chin Dessert Club](#chin-chin-dessert-club)** in Soho blowtorches a fist-sized marshmallow on top for £4.95. **[Knoops](#knoops)** lets you order by cocoa percentage, nine of them from 28% to 100%, from £4. Only Italian Bear takes bookings; Dark Sugars and Chin Chin queue at weekends, so go on a weekday afternoon.
+> 💡 **The Short Version:** **[Italian Bear Chocolate](#italian-bear-chocolate)** on Broadwick Street is named by more sources than anywhere else: the thick Italian style in milk, dark or mixed, from £4.90 for a small cup. **[Dark Sugars](#dark-sugars-cocoa-house)** on Brick Lane serves seven hot chocolates, from Classic to Pitch Black, open 10am to 8pm daily. **[Chin Chin Dessert Club](#chin-chin-dessert-club)** in Soho tops its signature hot chocolate with marshmallow fluff and opens at 1pm. **[Knoops](#knoops)** lets you order by cocoa percentage, six of them from 28% to 100%, from £4.20 for a small. Only Italian Bear takes bookings; Dark Sugars and Chin Chin queue at weekends, so go on a weekday afternoon.
 
 > 📊 **The evidence behind this guide.**
 > **12 sources carrying 67 citations** across **39 named venues**. **Eight venues are named by two or more independent sources.**
@@ -36,7 +37,7 @@ At the top of this list hot chocolate is closer to melted ganache in a cup, thic
 > *Evidence rebuilt 7 September 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **When to go.**
-> Only Italian Bear takes bookings; the rest are counters and shops where you turn up. **Andrea's opens at weekends only**, and **Dark Sugars and Chin Chin queue at weekends**. On a weekday afternoon you walk straight in.
+> Only Italian Bear takes bookings; the rest are counters and shops where you turn up. **Italian Bear is cash-free and adds a 10% service charge.** **Andrea's opens at weekends only**, and **Dark Sugars and Chin Chin queue at weekends**. On a weekday afternoon you walk straight in.
 
 ---
 
@@ -50,9 +51,9 @@ At the top of this list hot chocolate is closer to melted ganache in a cup, thic
 
 *Italian Bear's hot chocolate.*
 
-**41 Broadwick Street, W1F 9QL.** The thick Italian style, poured in three layers so the cup arrives striped, and dense enough that it behaves more like warm ganache than a drink. From **£4.90**.
+**41 Broadwick Street, W1F 9QL.** The thick Italian style from an old family recipe, in milk, dark or mixed milk and dark, and eaten with a spoon as much as drunk. Small **£4.90**, regular £6.50, large £7.50 on the November 2026 menu. A "Triple Chocolate" add-on is £2.
 
-Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can be booked**, and there is a second shop at 29 Rathbone Place, W1T 1JG.
+Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can be booked.** The shop is cash-free, adds a 10% service charge, and is a laptop-free zone from 3.30pm. There is a second shop at 29 Rathbone Place, W1T 1JG.
 
 > 💡 **This is the old Said dal 1923 site.** Several lists still name Said dal 1923, which was at the same address.
 
@@ -70,9 +71,9 @@ Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can b
 
 *Dark Sugars' hot chocolate.*
 
-**141 Brick Lane, E1 6SB.** Chocolate is grated over frothed milk in front of you and the cup arrives buried under shavings — three kinds, piled high enough that the first inch is solid. The shop makes 72 of its own chocolates and works with Ghanaian cocoa.
+**141 Brick Lane, E1 6SB.** The cup arrives buried under chocolate shavings. The shop lists seven hot chocolates: Classic, Pitch Black, White, Vegan, Cinnamon, Chilli and Wild Strawberry. The founder sources Ghanaian cocoa, and Pitch Black is the one the shop describes as thick.
 
-Standing room only. **It is busy at weekends**, when Brick Lane's markets run.
+Open 10am to 8pm every day. **It is busy at weekends**, when Brick Lane's markets run.
 
 ### Chin Chin Dessert Club
 
@@ -82,9 +83,9 @@ Standing room only. **It is busy at weekends**, when Brick Lane's markets run.
 
 *The blowtorched marshmallow at Chin Chin.*
 
-**54 Greek Street, W1D 3DS.** A paper cup topped with a handmade marshmallow the size of a fist, blowtorched at the counter until it chars and slumps. **£4.95**, with a vegan version done in raspberry and apricot. The same kitchen makes nitrogen ice cream.
+**54 Greek Street, W1D 3DS.** The signature Chin Chin hot chocolate comes with gooey marshmallow fluff, and there is a vegan hot chocolate too. The same kitchen makes liquid-nitrogen ice cream.
 
-Tiny, loud and built for a queue rather than a sit-down. **The blowtorching** happens in front of you and takes about ten seconds, which suits children.
+Small and built for a queue rather than a sit-down. **It opens at 1pm** (1pm to 10pm Monday to Saturday, 1pm to 8pm Sunday). The Seven Dials Market branch does not list hot chocolate.
 
 ### Knoops
 
@@ -94,23 +95,23 @@ Tiny, loud and built for a queue rather than a sit-down. **The blowtorching** ha
 
 *A Knoops iced chocolate.*
 
-**2 New Row, WC2N 4LH.** You order by number, not by flavour: its own menu runs **nine cocoa percentages — 28, 34, 38, 43, 54, 65, 70, 80 and 100%** — and the same drink tastes like four different things across that range. From **£4**. Ask for 70% if you have no idea; 100% is bitter. The same percentages are sold iced.
+**2 New Row, WC2N 4LH.** You order by number, not by flavour: its drinks menu runs **six cocoa percentages — 28, 34, 54, 70, 80 and 100%** — and the same drink tastes like several different things across that range. A small cup is **£4.20 at 28%** rising to £5.60 at 100%; a regular is £5.30 to £6.70 (November 2026). Ask for 70% if you have no idea; 100% has no added sugar and is bitter. The same percentages are sold iced and as milkshakes, and a children's size of 34% or 54% is £3 to £3.30.
 
-Small, with a few seats. **Five London stores**: Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill.
+This store is open 8am to 11.30pm Monday to Thursday, 8am to midnight Friday and Saturday and 8am to 11pm Sunday. **Five London stores**: Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill.
 
 ### Mamasons Dirty Ice Cream
 
 *£ · Chinatown · 2 min from Leicester Square · Cited by 3 sources*
 
-**32 Newport Court, WC2H 7PQ.** The ube hot cocoa, **£5**, made with purple yam so it arrives violet. Filipino ice cream is the main business.
+**32 Newport Court, WC2H 7PQ.** The ube hot cocoa, made with purple yam so it arrives violet. Filipino ice cream is the main business, and the shop is walk-in only.
 
-A narrow Chinatown shopfront with almost nowhere to sit, and a queue on Friday and Saturday nights that is mostly for the ice cream. **It opens late**, which suits after a show or a late dinner in Chinatown.
+A narrow Chinatown shopfront with almost nowhere to sit. **It opens late**: noon to 10pm most days, to 10.30pm on Friday and 11pm on Saturday, which suits after a show or a late dinner in Chinatown. There is a second shop at 91 Kentish Town Road.
 
 ### Andrea's Hot Chocolate
 
 *£ · Columbia Road · 10 min from Hoxton · Cited by 2 sources · [andreacacao.com](http://andreacacao.com/)*
 
-**The Courtyard, behind Milagros Mexican shop, 61 Columbia Road, E2 7RG.** A single-origin specialist, open **Sundays 10am to 4pm** at Columbia Road, where the flower market runs. It also trades on Sundays 10am to 4pm in Victoria Park, between Bonner Gate and Gore Road, and on Saturdays 10am to 4pm in Lloyd Park, Walthamstow.
+**The Courtyard, behind Milagros Mexican shop, 61 Columbia Road, E2 7RG.** A small family business making drinking chocolate to a Colombian recipe, from Criollo cacao shipped from a family farm in Oaxaca, Mexico. It trades at Columbia Road, where the flower market runs, on **Sundays 10am to 4pm**. It also trades on Sundays 10am to 4pm in Victoria Park, between Bonner Gate and Gore Road, and on Saturdays 10am to 4pm in Lloyd Park, Walthamstow.
 
 **Weekends only; nothing Monday to Friday.**
 
@@ -122,9 +123,7 @@ A narrow Chinatown shopfront with almost nowhere to sit, and a queue on Friday a
 
 *Melt's chocolate counter.*
 
-**59 Ledbury Road, W11 2AA.** A working chocolate kitchen with the counter at the front, so the drink is made from the same chocolate being tempered a few feet behind it. Boxed chocolates, slabs and hampers are the main business, and the hot chocolate is what you drink while choosing them.
-
-**No booking and no queue.** The one to choose if you want to sit down with the cup.
+**59 Ledbury Road, W11 2AA.** A Notting Hill chocolatier that makes and sells its own chocolates, with a second site at 6 Clarendon Road, W11 3AA. Its hot chocolate is sold as melt blocks in dark, milk and vegan versions, and a set of four is £12.99. Boxed chocolates, slabs and hampers are the main business.
 
 ### Badiani
 
@@ -136,7 +135,7 @@ A narrow Chinatown shopfront with almost nowhere to sit, and a queue on Friday a
 
 **2 Mercer Walk, WC2H 9QP.** A Florentine gelateria trading since 1932, whose hot chocolate comes out thick and dessert-like.
 
-**No booking, and it is a counter**, so most people take the cup out into Mercer Walk.
+**It is a counter with no bookings.** It opens at 1pm Monday to Friday, 12pm on Saturday and 12.30pm on Sunday, and closes at 8pm Monday to Thursday and Sunday and 10pm on Friday and Saturday.
 
 > ⚠️ **Sources name Badiani as a brand, not a branch.** There are several London sites and this is the Covent Garden one. Check which you are heading for.
 
@@ -148,22 +147,21 @@ Time Out's list is dated **28 October 2022**. This is where its names stand now:
 
 | Time Out's 2022 names | |
 | --- | --- |
-| **Closed** | Paul A Young Fine Chocolates, Ruby Violet, DeRosier, Rabot 1745 |
-| **Still trading** | Chin Chin, Dark Sugars, Italian Bear, Melange, Farm Girl, The Haberdashery, Kapihan, The Parlour at Fortnum & Mason |
+| **Closed** | Paul A Young Fine Chocolates (its last shop closed in July 2023), Ruby Violet, Rabot 1745 |
+| **Still trading** | Chin Chin, Dark Sugars, Italian Bear, Melange, Farm Girl, Kapihan, The Parlour at Fortnum & Mason |
 
-**Four have closed in four years.** Rabot 1745 was Hotel Chocolat's Borough Market café.
+**Three have closed in four years.** Rabot 1745 was Hotel Chocolat's Borough Market café.
 
 ---
 
 ## Cheapest
 
-Everything on this page except Melt sits in the **£4 to £6** band, which makes price a poor way to choose. The cheap end:
+A small cup at the places on this page mostly sits in a **£4 to £6** band, which makes price a poor way to choose. The cheap end, for a small cup as at November 2026:
 
-- 💷 **[Knoops](#knoops)** — from **£4**
-- 💷 **[Italian Bear Chocolate](#italian-bear-chocolate)** — from **£4.90** for the triple-layered cup
-- 💷 **[Chin Chin Dessert Club](#chin-chin-dessert-club)** — **£4.95** including the blowtorched marshmallow
+- 💷 **[Knoops](#knoops)** — from **£4.20** at 28%, or **£3** for a child's size
+- 💷 **[Italian Bear Chocolate](#italian-bear-chocolate)** — **£4.90** for a small cup
 
-The one to know about rather than book: **The Chocolate Cocktail Club** runs bottomless chocolate cocktails at **£32 a head**. It is an evening out rather than a hot chocolate.
+The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 72 St John Street, Farringdon, serves a chocolate afternoon tea with unlimited hot chocolate, tea or coffee at **£27 a head**, on Tuesdays, Fridays and selected weekends.
 
 ---
 
@@ -171,11 +169,11 @@ The one to know about rather than book: **The Chocolate Cocktail Club** runs bot
 
 **Thick Italian** — [Italian Bear Chocolate](#italian-bear-chocolate). Melted rather than mixed, eaten with a spoon.
 
-**Classic, chocolate-forward** — [Dark Sugars](#dark-sugars-cocoa-house) and [Melt](#melt-chocolates). Real chocolate into hot milk, no theatre.
+**Classic, chocolate-forward** — [Dark Sugars](#dark-sugars-cocoa-house) and [Melt](#melt-chocolates) if you want to make it at home. Real chocolate into hot milk, no theatre.
 
 **Single origin and dark** — [Andrea's](#andreas-hot-chocolate) for the cocoa itself, [Knoops](#knoops) if you want to pick the percentage yourself.
 
-**Topped and photogenic** — [Chin Chin](#chin-chin-dessert-club) for the blowtorched marshmallow, [Mamasons](#mamasons-dirty-ice-cream) for the purple ube.
+**Topped and photogenic** — [Chin Chin](#chin-chin-dessert-club) for the marshmallow, [Mamasons](#mamasons-dirty-ice-cream) for the purple ube.
 
 ---
 
@@ -183,11 +181,11 @@ The one to know about rather than book: **The Chocolate Cocktail Club** runs bot
 
 ## Booking essentials
 
-**Only Italian Bear takes bookings.** The rest are shops and counters where you walk in.
+**Of the cafés and counters here, only Italian Bear takes bookings.** The rest are shops and counters where you walk in.
 
 - **Andrea's is weekends only.** Closed Monday to Friday.
 - **Weekend queues** at Dark Sugars and Chin Chin. A weekday afternoon is quieter.
-- **Most of these have almost nowhere to sit.** For a table, book Italian Bear or go to Melt in Notting Hill.
+- **Most of these have almost nowhere to sit.** For a table, book Italian Bear.
 
 ---
 
