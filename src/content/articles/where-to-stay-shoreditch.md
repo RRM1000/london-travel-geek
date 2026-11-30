@@ -35,7 +35,12 @@ Shoreditch is also loud. The streets around Great Eastern Street and Curtain Roa
 
 So this covers two questions: **which Shoreditch hotel**, and **where to stay near Shoreditch** if you would rather not pay the premium or be woken by it.
 
-> 💡 **The Short Version:** Shoreditch is a good place to stay for evenings out and a poor one for Westminster and the museums, which are a Tube ride west. **[The Hoxton](hotel:the-hoxton-shoreditch)** is the best all-rounder at about £200. The cheapest rooms are at **[hub by Premier Inn](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-shoreditch.html)**, £63 on a Sunday in October, and **[The Z Hotel](hotel:z-hotel-shoreditch)**, £95 on the same night, though the Z's lowest rate is a windowless room. **[Virgin Hotels](hotel:mondrian-shoreditch)** has a heated rooftop pool open all year, and **[art'otel Hoxton](hotel:artotel-london-hoxton)** an indoor pool and two rescued Banksys on the outside of the building. For the area without the price, **Stratford** is fifteen minutes away from about £100, and **the City of London** is often cheapest at weekends.
+> 💡 **The Short Version.**
+> - **The all-rounder:** **[The Hoxton](hotel:the-hoxton-shoreditch)**, about £200. Shoreditch is a good place to stay for evenings out and a poor one for Westminster and the museums, which are a Tube ride west.
+> - **The cheapest rooms:** **[hub by Premier Inn](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-shoreditch.html)**, £63 on a Sunday in October, and **[The Z Hotel](hotel:z-hotel-shoreditch)**, £95 on the same night, though the Z's lowest rate is a windowless room.
+> - **A rooftop pool:** **[Virgin Hotels](hotel:mondrian-shoreditch)** has a heated one open all year.
+> - **An indoor pool:** **[art'otel Hoxton](hotel:artotel-london-hoxton)**, with two rescued Banksys on the outside of the building.
+> - **The area without the price:** **Stratford** is fifteen minutes away from about £100, and **the City of London** is often cheapest at weekends.
 
 ## Shoreditch hotels at a glance
 

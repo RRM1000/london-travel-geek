@@ -29,9 +29,12 @@ faq:
 
 If you have a ticket for Wembley Stadium or OVO Arena Wembley, the train home decides the base, because 90,000 people are leaving at the same time. Our [Wembley Stadium and OVO Arena guide](/articles/wembley-stadium-arena-guide/) covers the stations, parking, bags and food; this page covers where to sleep.
 
-> 💡 **The Short Version:** For most people, stay around **Baker Street or Marylebone**: **35 minutes** door to door on the **Metropolitan line**, Chiltern trains from Marylebone in **under ten minutes**, and the **Jubilee Night Tube** on Fridays and Saturdays. The cheaper base is **Harrow-on-the-Hill**, where the Met is **7 minutes** from Wembley Park, **29 minutes** door to door, with a last train back at **00:56**. **Finchley Road** is just as quick and keeps the Night Tube. **Watford is no quicker than Waterloo.** The trap is a Wembley hotel on an event night: the **Novotel was £426.60 on an England match night and £131.40 a week later**. Stay next to the venue the night *after*, or on a night with nothing on.
->
-> **Three picks:** [Palmers Lodge Swiss Cottage](hotel:palmers-lodge-swiss-cottage) (£, private rooms from £48, 29 minutes door to door) · [Novotel London Wembley](hotel:novotel-london-wembley) (££, about £120, on the stadium approach) · [The Landmark London](hotel:the-landmark-london) (££££, opposite Marylebone for Chiltern trains).
+> 💡 **The Short Version.**
+> - **Where most people stay:** around **Baker Street or Marylebone**, 35 minutes door to door on the Metropolitan line, with Chiltern trains from Marylebone in under ten minutes and the Jubilee Night Tube on Fridays and Saturdays. [The Landmark London](hotel:the-landmark-london) is opposite Marylebone for Chiltern trains.
+> - **The cheaper base:** **Harrow-on-the-Hill**, where the Met is 7 minutes from Wembley Park, 29 minutes door to door, with a last train back at 00:56. [Palmers Lodge Swiss Cottage](hotel:palmers-lodge-swiss-cottage) has private rooms from £48, also 29 minutes door to door.
+> - **Also quick:** **Finchley Road** is just as quick and keeps the Night Tube.
+> - **Not worth it:** Watford is no quicker than Waterloo.
+> - **The trap:** a Wembley hotel on an event night. The Novotel was £426.60 on an England match night and £131.40 a week later. [Novotel London Wembley](hotel:novotel-london-wembley) is about £120 on a night with nothing on, so stay next to the venue the night after.
 
 ## The bases compared
 

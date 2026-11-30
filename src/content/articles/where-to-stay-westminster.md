@@ -33,7 +33,13 @@ Four districts share the SW1 postcode here, and each suits a different trip. **W
 
 What they share is quiet evenings: Whitehall and the streets around St James's Park are government offices and empty after work and at weekends.
 
-> 💡 **The Short Version:** For **Gatwick or the coach station**, sleep at Victoria: **[The Clermont](hotelscom:h10939)** is next to the station, and the **[Lime Tree Hotel](hotel:lime-tree-hotel)** is a minute from the coach station. The cheapest beds are in Pimlico: **[Astor Victoria](hotel:astor-victoria)** dorms from £18, and **[The Georgian House](hotel:georgian-house-wizard-chambers)** at about £140, **with no lift**. For the sights on foot, **[St Ermin's](hotel:st-ermins-hotel)** at about £220 is 100 metres from St James's Park station. At the top, **[The Goring](hotel:the-goring)** (about £600) is the family-owned one by Buckingham Palace, **[Corinthia](hotel:corinthia-london)** (about £750) has a swimming pool in its spa, and **[Raffles at The OWO](hotel:raffles-london-owo)** (about £900) is the Old War Office.
+> 💡 **The Short Version.**
+> - **For Gatwick or the coach station:** sleep at Victoria. **[The Clermont](hotelscom:h10939)** is next to the station, and the **[Lime Tree Hotel](hotel:lime-tree-hotel)** is a minute from the coach station.
+> - **The cheapest beds:** in Pimlico. **[Astor Victoria](hotel:astor-victoria)** has dorms from £18, and **[The Georgian House](hotel:georgian-house-wizard-chambers)** is about £140, with no lift.
+> - **For the sights on foot:** **[St Ermin's](hotel:st-ermins-hotel)**, about £220, 100 metres from St James's Park station.
+> - **By Buckingham Palace:** **[The Goring](hotel:the-goring)**, about £600, family-owned.
+> - **With a pool:** **[Corinthia](hotel:corinthia-london)**, about £750, with a swimming pool in its spa.
+> - **The Old War Office:** **[Raffles at The OWO](hotel:raffles-london-owo)**, about £900.
 
 ## Which part of Westminster
 

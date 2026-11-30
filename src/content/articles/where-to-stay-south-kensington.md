@@ -33,7 +33,12 @@ What makes it work is **a 433-metre tiled tunnel, built in 1885, running from in
 
 The drawback is the evening. The museums close between **17.45 and 18.00**, and the area empties when they do. Prices are spread out too: **a dorm bed at £18 and a boutique double at £280 on streets four minutes apart**.
 
-> 💡 **The Short Version:** **[The Ampersand](hotel:the-ampersand-hotel)** at about £280 is the one that leans into the museums, and its **Science Family Suite has a rocket-shaped bunk bed**. **[Cheval Gloucester Park](hotel:cheval-gloucester-park)** is the family answer — 98 apartments with kitchens, bookable for a single night. **[Nell Gwynn House](hotel:nell-gwynn-house-pods)** is the cheap way to cook for yourself, in a 1930s Art Deco block ten minutes east. **[Astor Hyde Park](hotel:astor-hyde-park)** is £18 a bed, but its shared dorms are for guests aged 18 to 39 and the age limit is enforced. And if anyone in your party needs a lift at the station, sleep in **Knightsbridge** instead — South Kensington has none.
+> 💡 **The Short Version.**
+> - **For the museums:** **[The Ampersand](hotel:the-ampersand-hotel)**, about £280, whose Science Family Suite has a rocket-shaped bunk bed.
+> - **For a family:** **[Cheval Gloucester Park](hotel:cheval-gloucester-park)**, 98 apartments with kitchens, bookable for a single night.
+> - **To cook cheaply:** **[Nell Gwynn House](hotel:nell-gwynn-house-pods)**, in a 1930s Art Deco block ten minutes east.
+> - **An £18 bed:** **[Astor Hyde Park](hotel:astor-hyde-park)**. Its shared dorms are for guests aged 18 to 39, and the age limit is enforced.
+> - **If anyone needs a lift at the station:** sleep in Knightsbridge instead. South Kensington has none.
 
 ## Which part of South Kensington
 

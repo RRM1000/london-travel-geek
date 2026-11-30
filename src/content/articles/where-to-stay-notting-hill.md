@@ -35,7 +35,13 @@ Notting Hill and Bayswater are one stretch of stucco streets along the north sid
 
 The Central line runs under the whole strip, stopping at Notting Hill Gate, Queensway and Lancaster Gate, and Paddington, for Heathrow, is one stop from Bayswater on the Circle line.
 
-> 💡 **The Short Version:** For Notting Hill itself, **[The Laslett](hotel:the-laslett)** is about £240 in five listed townhouses a minute from Notting Hill Gate station. **[The Portobello Hotel](hotel:the-portobello-hotel)** is about £260 for the round beds and freestanding baths, but every room takes two people only. On a budget, **[Vancouver Hotel and Studios](hotelscom:h520898)** on Prince's Square lists studios with kitchenettes from £97. With children, **[Royal Lancaster London](hotel:royal-lancaster-london)** sells interconnecting family rooms opposite Kensington Gardens. For the top end, **[Six Senses London](hotel:six-senses-london)** is about £700 inside the old Whiteleys department store. And check the calendar: **Notting Hill Carnival is on 29 and 30 August 2027**.
+> 💡 **The Short Version.**
+> - **Notting Hill itself:** **[The Laslett](hotel:the-laslett)**, about £240, in five listed townhouses a minute from Notting Hill Gate station.
+> - **Round beds:** **[The Portobello Hotel](hotel:the-portobello-hotel)**, about £260, with freestanding baths. Every room takes two people only.
+> - **On a budget:** **[Vancouver Hotel and Studios](hotelscom:h520898)** on Prince's Square, with studios and kitchenettes from £97.
+> - **With children:** **[Royal Lancaster London](hotel:royal-lancaster-london)** sells interconnecting family rooms opposite Kensington Gardens.
+> - **The top end:** **[Six Senses London](hotel:six-senses-london)**, about £700, inside the old Whiteleys department store.
+> - **Check the calendar:** Notting Hill Carnival is on 29 and 30 August 2027.
 
 ## Which part of Notting Hill and Bayswater
 

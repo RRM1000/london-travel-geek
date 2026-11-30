@@ -32,7 +32,12 @@ The plots are small, the leases are expensive, and a ground floor is worth more 
 
 The windowless part is the surprise, and it is why the West End is cheaper than its reputation. A private room one minute from Piccadilly Circus starts at £97 and a capsule berth at £33, which is Zone 3 money for a Zone 1 address. What you give up is daylight, and people react to that far more strongly than they expect.
 
-> 💡 **The Short Version:** **[Zedwell Piccadilly Circus](hotel:zedwell-piccadilly-circus)** is the value answer at **£97 to £287** for a private room, if you can sleep without a window. **[Zedwell Capsule](hotel:zedwell-piccadilly-capsule)** next door is £33 for a berth. **[The Z Hotel Covent Garden](hotel:z-hotel-covent-garden)** publishes the cheapest room in the West End that has a window: **£100, against £80 for the same room without one**. **[Broadwick Soho](hotel:broadwick-soho)** at about £450 is the best of the expensive ones and was named the UK's best hotel by Muddy Stilettos. And if you want an ordinary room at an ordinary price, **Fitzrovia** is the answer: **[The Grafton Arms](hotel:the-grafton-arms)** is about £150, five minutes from Soho Square.
+> 💡 **The Short Version.**
+> - **The value answer:** **[Zedwell Piccadilly Circus](hotel:zedwell-piccadilly-circus)**, £97 to £287 for a private room, if you can sleep without a window.
+> - **The cheapest berth:** **[Zedwell Capsule](hotel:zedwell-piccadilly-capsule)** next door, £33.
+> - **With a window:** **[The Z Hotel Covent Garden](hotel:z-hotel-covent-garden)** publishes the cheapest room in the West End that has one, £100, against £80 for the same room without.
+> - **The best of the expensive ones:** **[Broadwick Soho](hotel:broadwick-soho)**, about £450, named the UK's best hotel by Muddy Stilettos.
+> - **An ordinary room at an ordinary price:** **Fitzrovia**. **[The Grafton Arms](hotel:the-grafton-arms)** is about £150, five minutes from Soho Square.
 
 ## Which part of the West End
 

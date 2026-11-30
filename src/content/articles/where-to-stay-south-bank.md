@@ -33,7 +33,13 @@ Every hotel in this guide is within a few minutes' walk of the Thames path betwe
 
 **Waterloo** at the western end is the Jubilee, Northern and Bakerloo interchange, with mainline trains out of the same building. **London Bridge** at the eastern end has Thameslink straight to Gatwick and St Pancras. **Bankside**, between them, has Southwark station on the Jubilee line and the quietest streets of the three.
 
-> 💡 **The Short Version:** The closest hotels to the Southbank Centre and the London Eye are the three at County Hall and Westminster Bridge, ten minutes' walk or less. **[Sea Containers London](hotelscom:474803)** is the riverside hotel, but only its Riverview grades face the Thames. **[Park Plaza Westminster Bridge](hotelscom:h3113039)** is the big family option, with a 15-metre pool and 36 m² studios that sleep two adults and two children. **[The Hoxton, Southwark](hotel:the-hoxton-southwark)** is about £190 with Seabird on the roof. **[citizenM Bankside](hotel:citizenm-bankside)** is from £155 for a small room with a very large bed, and the **[Premier Inn at County Hall](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-county-hall.html)** has been as low as £92 on a quiet Sunday. On a budget, a **double capsule at [St Christopher's Village](hotel:st-christophers-village)** by Borough Market sleeps two from £53.
+> 💡 **The Short Version.**
+> - **Closest to the Eye:** the three hotels at County Hall and Westminster Bridge, ten minutes' walk or less from the Southbank Centre. The **[Premier Inn at County Hall](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-county-hall.html)** has been as low as £92 on a quiet Sunday.
+> - **The family option:** **[Park Plaza Westminster Bridge](hotelscom:h3113039)**, with a 15-metre pool and 36 m² studios that sleep two adults and two children.
+> - **The riverside hotel:** **[Sea Containers London](hotelscom:474803)**, but only its Riverview grades face the Thames.
+> - **Seabird on the roof:** **[The Hoxton, Southwark](hotel:the-hoxton-southwark)**, about £190.
+> - **A small room with a very large bed:** **[citizenM Bankside](hotel:citizenm-bankside)**, from £155.
+> - **On a budget:** a double capsule at **[St Christopher's Village](hotel:st-christophers-village)** by Borough Market sleeps two from £53.
 
 ## South Bank hotels at a glance
 
