@@ -33,7 +33,13 @@ London's Indian restaurants cover many regional cuisines under one word: game ov
 
 This guide starts with the restaurants that won something — the stars and the icons — then arranges the rest **by what each kitchen cooks**.
 
-> 💡 **The Short Version:** **Gymkhana** holds two Michelin stars and is named by more sources than anything else here — book months out. **Trishna** is the same idea at half the price and the safest booking on this page. **Dishoom** or **Kricket** for a good central meal with no plan. **Rasa** for Keralan vegetarian cooking. **Shree Krishna Vada Pav** for a counter meal under £20.
+> 💡 **The Short Version.**
+> - **The most cited:** **Gymkhana** in Mayfair (eleven sources), two Michelin stars. Book months ahead.
+> - **The Michelin-starred value:** **Trishna** in Marylebone (nine sources), Konkan and Kerala seafood with one star. The set lunch costs a fraction of dinner; book weeks ahead.
+> - **For a group:** **Brigadiers** in the City (eight sources), an Indian army mess-style bar that is loud and right for six or more.
+> - **A central meal with no plan:** **Dishoom** in Covent Garden, where most tables are held for walk-ins. Any party size can book before 6pm.
+> - **Small plates:** **Kricket** in Soho, where the counter seats are walk-in.
+> - **Vegetarian and cheap:** **Rasa** in Stoke Newington, an entirely vegetarian Keralan kitchen, and **Shree Krishna Vada Pav** in Fitzrovia. Both come in under £20 a head.
 
 > 📊 **The evidence behind this guide.**
 > **22 sources carrying 242 citations** across **103 named restaurants**. **43 restaurants are named by two or more independent sources; 42 carry a dated award.**

@@ -31,7 +31,13 @@ faq:
 
 **New Malden has one of the largest Korean communities in Europe**, around 10,000 people in the town itself and up to 20,000 across the surrounding area, and three of its streets have the grills, supermarkets and bakeries to match. It is about thirty minutes from Waterloo. Central London has a growing list too, and Time Out named a Hackney kitchen its best London restaurant of 2025.
 
-> 💡 **The Short Version:** **Jin Go Gae** in New Malden uses real charcoal, which is why purists go. **Imone** is the family-run home cooking. **You Me** has been there since 1988. **Chick and Beers** does the fried chicken. **Seoul Bakery** in Bloomsbury is the cheap central one, and **Mukbap** is fully vegan.
+> 💡 **The Short Version.**
+> - **Real charcoal:** **Jin Go Gae** on Burlington Road in New Malden (four sources), grilling galbi and pork belly at the table. Book a few days ahead for a weekend.
+> - **Family-run:** **Imone** in New Malden (four sources), for the seafood and spring onion pancake. Book a few days ahead, and not Imone BBQ next door, which is a separate grill room.
+> - **Since 1988:** **You Me** on Burlington Road, for the stews rather than the barbecue. Walk-in and cheap.
+> - **Fried chicken:** **Chick and Beers** on Burlington Road (four sources). Walk-in, closed Monday.
+> - **Cheap and central:** **Seoul Bakery** in Bloomsbury, for kimchi fried rice and seafood pancake. It is cash-friendly.
+> - **Vegan:** **Mukbap** in Shoreditch, entirely vegan Korean cooking. Closed Monday; book a few days ahead.
 
 > 📊 **The evidence behind this guide.**
 > **9 sources carrying 118 citations** across **74 named restaurants**. **19 restaurants are named by two or more independent sources; 2 hold a Michelin star.**

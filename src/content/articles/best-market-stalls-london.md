@@ -27,7 +27,12 @@ faq:
 
 These are the individual traders, not the markets. Every stall below is ranked by how many independent guides, critics, awards and food channels name it, and every one was trading at the market given when this page was written.
 
-> 💡 **The Short Version:** **[Kappacasein](#kappacasein)** at Borough Market is named by more sources than any other stall in London: a cheese toastie or raclette for £8, **Thursday to Saturday only**. **[JUMA](#juma)**'s Iraqi kubba, also at Borough, is next. The judged prizes went elsewhere: **[Oshpaz](#oshpaz)**'s Uzbek dumplings at Seven Dials took People's Choice at the 2025 British Street Food Awards, and **[Joy & Gladness](#joy--gladness)**'s goat curry at Lower Marsh won it in 2026, though it trades Monday to Wednesday lunchtimes only. None of these stalls takes bookings: go early, or on a weekday.
+> 💡 **The Short Version.**
+> - **The most cited:** **[Kappacasein](#kappacasein)** at Borough Market (six sources), a cheese toastie or raclette for £8. **Thursday to Saturday only.**
+> - **Iraqi kubba:** **[JUMA](#juma)** at Borough Market Kitchen (five sources), open Tuesday to Sunday.
+> - **The 2026 People's Choice:** **[Joy & Gladness](#joy--gladness)** at Lower Marsh Market, whose goat curry won at the British Street Food Awards. It trades Monday to Wednesday lunchtimes only.
+> - **The 2025 People's Choice:** **[Oshpaz](#oshpaz)** at Seven Dials Market, for Uzbek dumplings.
+> - **Getting in:** none of these stalls takes bookings. Go early, or on a weekday.
 
 > 📊 **The evidence behind this guide.**
 > **15 sources carrying 139 citations** across **93 named traders**. **Thirty traders are named by two or more independent sources; two carry a judged award.**

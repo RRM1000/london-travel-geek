@@ -29,7 +29,12 @@ A Sicilian room in Fitzrovia, a Florentine steak house in Clerkenwell, a Milanes
 
 This guide starts with the restaurants the sources agree on, then splits the rest by **region**, by **price**, and by **which rooms are worth booking for the room alone**.
 
-> 💡 **The Short Version:** **Trullo** and **Padella** are the two most-cited Italian restaurants in London. **River Café**, **Murano** and **Luca** are the three holding a Michelin star. **Bancone** and **Al Dente** are the value picks. **Norma** for Sicilian, **Brutto** for Florentine steak. And **Circolo Popolare** if you want the room more than the meal.
+> 💡 **The Short Version.**
+> - **The most cited:** **Trullo** in Highbury and **Padella** in Borough (nine sources each). Trullo books weeks ahead; Padella takes no reservations at Borough, so join the virtual queue.
+> - **Michelin stars:** **Luca** in Clerkenwell (eight sources), **River Café** in Hammersmith and **Murano** in Mayfair each hold one. Luca is closed Sunday, and its bar takes walk-ins.
+> - **The value pick:** **Bancone** in Covent Garden, a Bib Gourmand, for silk handkerchief pasta with walnut butter. Online bookings open up to 120 days ahead.
+> - **Sicilian:** **Norma** in Fitzrovia, closed Sunday. The ground-floor raw bar takes walk-ins.
+> - **Florentine steak:** **Brutto** in Clerkenwell, for the bistecca at around £8.25 per 100g. Walk-ins are taken at the bar.
 
 > 📊 **The evidence behind this guide.**
 > **47 sources carrying 333 citations** across **186 named restaurants**. **44 restaurants are named by two or more independent sources; 27 carry a dated award.**

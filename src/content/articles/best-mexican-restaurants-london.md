@@ -29,7 +29,13 @@ faq:
     a: "The tortilla, mostly. A taqueria presses its own; most restaurants buy them in. Comalera is the clearest example of the difference."
 ---
 
-> 💡 **The Short Version:** This guide skips the burrito chains. **Kol** in Marylebone has the Michelin star and uses only British produce; book months ahead. **Cavita**, also Marylebone, is Time Out's pick. **Santo Remedio** in Bermondsey cooks the dishes other London Mexicans avoid. For tacos in central London, **El Pastor** has sites in Borough, Soho, King's Cross and Battersea, and its Soho branch takes walk-ins. For cheap tacos, **Guacamoles** and **Comalera** are market stalls under £15. And **Mestizo** is where the mezcal is.
+> 💡 **The Short Version.**
+> - **The most cited:** **Kol** in Marylebone (nine sources), a Michelin star for Mexican technique on British produce only. Closed Sunday and Monday, and it books months ahead.
+> - **Time Out's pick:** **Cavita** in Marylebone. Closed Monday, and it books weeks ahead.
+> - **The dishes others skip:** **Santo Remedio** in Bermondsey (eight sources), for mole negro and grasshopper guacamole. It books weeks ahead.
+> - **Tacos al pastor:** **El Pastor** (seven sources), with sites in Borough, Soho, King's Cross and Battersea. The Soho branch takes walk-ins.
+> - **Cheap tacos:** **Guacamoles** in Peckham, Tooting and Hackney Wick, for birria tacos, and **Comalera** in Walthamstow, open Friday to Sunday only. Both are walk-in and under £15.
+> - **Mezcal:** **Mestizo** in Fitzrovia, with well over a hundred tequilas and mezcals. The bar takes walk-ins.
 
 > 📊 **The evidence behind this guide.**
 > **11 sources carrying 131 citations** across **59 named restaurants**. **22 restaurants are named by two or more independent sources; 1 holds a Michelin star.**

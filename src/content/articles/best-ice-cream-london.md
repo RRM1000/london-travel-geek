@@ -29,7 +29,13 @@ faq:
 
 This guide covers **Italian gelaterias**, **small-batch makers** doing miso caramel and fig leaf, **Filipino ube**, **Middle Eastern flavours** and **vegan ice cream**.
 
-> 💡 **The Short Version:** **Gelupo** in Soho, **Nardulli** in Clapham (which has the queue) and **Mamasons** are each named by four sources; Gelupo is open to midnight on Fridays and Saturdays. **Romeo & Giulietta** in Stoke Newington is Time Out's number one. **Badiani** for the Buontalenti. **Marcelo's** in Crystal Palace is entirely vegan and open two days a week only.
+> 💡 **The Short Version.**
+> - **Open late:** **Gelupo** in Soho (four sources), for ricotta and sour cherry. Open to midnight on Fridays and Saturdays.
+> - **The queue:** **Nardulli** in Clapham (four sources), for pistachio. The queue stretches towards the tube on Saturdays, but it moves fast.
+> - **The ube:** **Mamasons** in Kentish Town and Chinatown (four sources), Filipino ice cream in a toasted pandesal bun. Ube runs out early.
+> - **Time Out's number one:** **Romeo & Giulietta** in Stoke Newington, for Bronte pistachio. It has closed through the coldest months in some years, so check in winter.
+> - **The Buontalenti:** **Badiani** has twelve shops in London and a Florentine recipe from 1932.
+> - **Vegan:** **Marcelo's** in Crystal Palace, open Saturday 10am to 5pm and Sunday 11am to 5pm only.
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 105 citations** across **73 named shops**. **20 shops are named by two or more independent sources.**

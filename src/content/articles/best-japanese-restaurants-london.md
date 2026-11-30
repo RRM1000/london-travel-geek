@@ -31,7 +31,13 @@ faq:
 
 Japanese food in London splits by **format**, not by price. A seven-seat sushi counter, a charcoal yakitori grill, an izakaya built for drinking and a ramen shop are four different evenings.
 
-> 💡 **The Short Version:** **Sushi Tetsu** has seven seats and its booking windows sell out in minutes. **Sushi Atelier** is the value omakase counter, from about £60. **Roka** and **Zuma** are the robata-grill izakaya. **Jin Kichi** in Hampstead does charcoal yakitori. **Umu** serves Kyoto-style kaiseki. Sushi and ramen each have a full guide of their own: [the best sushi restaurants](/articles/best-sushi-restaurants-london/) and [the best ramen](/articles/best-ramen-london/).
+> 💡 **The Short Version.**
+> - **The most cited:** **Dinings SW3** in Chelsea (five sources), izakaya-scale plates and a courtyard. It books weeks ahead.
+> - **The hardest seat:** **Sushi Tetsu** in Clerkenwell has seven seats, and its booking windows sell out within minutes.
+> - **The value omakase:** **Sushi Atelier** in Fitzrovia, from about £60. Closed Sunday and Monday, and it books weeks ahead.
+> - **Robata grill:** **Roka** in Fitzrovia, where the black cod comes on a hoba leaf, and **Zuma** in Knightsbridge. Both book weeks ahead.
+> - **Kaiseki and yakitori:** **Umu** in Mayfair, one Michelin star and closed Sunday, and **Jin Kichi** in Hampstead, closed Monday. Book both weeks ahead.
+> - **Sushi and ramen:** each has its own guide: [the best sushi restaurants](/articles/best-sushi-restaurants-london/) and [the best ramen](/articles/best-ramen-london/).
 
 > 📊 **The evidence behind this guide.**
 > **12 sources carrying 163 citations** across **116 named restaurants**. **27 restaurants are named by two or more independent sources; 5 hold a Michelin star.**

@@ -34,7 +34,13 @@ faq:
 
 Prices come in three shapes: **per person per hour**, **for the room by the hour**, and **nothing for the room** at BAO and U9, which set a minimum spend on food and drink. The table below puts them side by side.
 
-> 💡 **The Short Version:** **Lucky Voice** is the most-named karaoke in London, with private rooms in Soho, Holborn and Liverpool Street from £8 a head an hour. **BAM Karaoke Box** in Victoria has 22 themed rooms and an open-mic stage in its bar. Time Out ranks **Rowans**, a 1913 bowling alley in Finsbury Park, number one. **BAO** charges no room fee, just £35 a head on food and drink. **Bloomsbury Lanes** is half price on Sunday, Monday and Tuesday, and **Jihwaja** in Vauxhall is the Korean noraebang, open until 3am at weekends. For free karaoke, **The Star of Kings** runs an open stage every Friday.
+> 💡 **The Short Version.**
+> - **The most cited:** **Lucky Voice** (14 sources), with private rooms in Soho, Holborn and Liverpool Street. Rooms cost £8 a head an hour off-peak and £11 to £14 from 7pm on weekdays.
+> - **The themed rooms:** **BAM Karaoke Box** in Victoria (12 sources), 22 rooms, with an open-mic stage in the bar from Thursday to Saturday.
+> - **No room fee:** **BAO KTV** (nine sources), where you spend at least £35 a head on food and drink in a two-hour slot.
+> - **Time Out's number one:** **Rowans** in Finsbury Park, a bowling alley open since 1913. Rooms are charged by the hour, from £28 on weekday daytimes to £80 on Friday and Saturday evenings.
+> - **Half price:** **Bloomsbury Lanes** charges half on Sunday, Monday and Tuesday, around £3 a head an hour for twelve people.
+> - **Late and free:** **Jihwaja** in Vauxhall, a Korean noraebang open until 3am on Friday and Saturday, and **The Star of Kings** in King's Cross, with free open karaoke every Friday from 8pm.
 
 > 📊 **The evidence behind this guide.**
 > **24 independent sources carrying 221 citations** across **99 named venues**. **42 venues are named by two or more independent sources.**
