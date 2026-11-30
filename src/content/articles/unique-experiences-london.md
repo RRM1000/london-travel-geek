@@ -31,7 +31,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 **London has more to do than see: you can drive your own boat round Canary Wharf, slide down a 178-metre tunnel, raft down an Olympic course, or comb the Thames foreshore with an archaeologist.** This guide lists the experiences worth booking, grouped by what you do, with the price, the age limit and the one rule that decides each visit. Eleven of them have their own guide, and those entries point to it.
 
-> 💡 **The Short Version:** **On the water,** a GoBoat for up to eight people is **from £10 a head** at Canary Wharf or Paddington, and the Thames Explorer Trust takes you **mudlarking for £30**. **Up high,** the **IFS Cloud Cable Car** is **£13.50 return** and Tower Bridge's glass floor is part of an **£18** ticket. **For adrenaline,** the **Helix slide** is **from £19**, and the **velodrome taster** is **£46**. **To learn something,** book a class on GetYourGuide from £23. **With friends,** try **Mission: Breakout** from **£28 a player** or a **drag brunch** at **£40**. **Book every one in advance:** most are timed sessions that turn latecomers away.
+> 💡 **The Short Version:** **On the water,** a GoBoat for up to eight people is **from £10 a head** at Canary Wharf or Paddington, a **wood-fired hot tub boat** is **from £45 a head** at Canary Wharf, and the Thames Explorer Trust takes you **mudlarking for £30**. **Up high,** the **IFS Cloud Cable Car** is **£13.50 return** and Tower Bridge's glass floor is part of an **£18** ticket. **For adrenaline,** the **Helix slide** is **from £19**, and the **velodrome taster** is **£46**. **To learn something,** book a class on GetYourGuide from £23. **With friends,** try **Mission: Breakout** from **£28 a player** or a **drag brunch** at **£40**. **Book every one in advance:** most are timed sessions that turn latecomers away.
 
 > ⚠️ **Latecomers are turned away, and most of these refund nothing.** The Lee Valley White Water Centre and VeloPark do not admit or refund late arrivals, and VeloPark wants you 30 minutes before the session. GoBoat asks for 15 minutes and still ends your hire at the booked time. GoBoat's cancellation gives a voucher, not cash, and only up to 48 hours ahead.
 
@@ -40,6 +40,9 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 | Experience | Where | From | Minimum age |
 |---|---|---|---|
 | GoBoat | Canary Wharf, Paddington | £10 a head (guide price) | Booker 18; no minimum age for passengers |
+| Hot tub boat (Skuna) | Canary Wharf | £45 a head, minimum of 2 or 4 people | Booker 18; children 12 and over with an adult |
+| Covered boat (Skuna Igloo Boat) | Canary Wharf | £54 a head with fondue | All ages; under-5s free |
+| Covered boat (GoBoat Winter Pod) | Canary Wharf | £99 a boat on GetYourGuide | Booker 18 |
 | IFS Cloud Cable Car | Greenwich Peninsula to the Royal Docks | £13.50 return | Child fares 5 to 15 |
 | Helix slide | Queen Elizabeth Olympic Park | £19 plus £5 booking fee | 8, and 1.3m tall |
 | The Dare Skywalk | Tottenham | £28 on GetYourGuide | 8, and 1.2m tall |
@@ -59,6 +62,25 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 You steer a round electric boat with a table in the middle at 3 to 6mph, with no licence and no experience, after an online video and a short briefing on the jetty. **Canary Wharf** is a loop of the docks past Harbour Quay Gardens, Crossrail Place, Billingsgate Market and Blackwall Basin, towards the O2. It is the only GoBoat site that sails after dark, and GoBoat sells drinks from a kiosk or delivers them to the boat. **Paddington** heads up the Regent's Canal past Little Venice, Maida Hill Tunnel, Regent's Park and London Zoo to Camden Lock. It is alcohol-free, so bring a picnic, and GoBoat rates it for confident beginners because the canal is narrow and trip boats come the other way.
 
 Prices are per boat, so GoBoat's from-£10-a-head guide price needs a full boat of eight. The person booking must be 18 or over, the boat takes children, babies and dogs, and boats sail in rain and snow unless visibility is poor. **The deciding fact is the weekend:** GoBoat is often fully booked, has no waiting list and gives a voucher rather than a refund, so book the slot you want. [Book at GoBoat](https://booking.goboat.co.uk/booking?country=United%20Kingdom&lang=en), or read more on its [Canary Wharf](https://goboat.co.uk/en/canary-wharf) page.
+
+### Hot tub boats
+
+*Skuna Boats, West India Quay, Canary Wharf · self-drive wood-fired hot tub for up to 8 · from £45 a head*
+
+**Skuna Boats** runs a floating wood-fired hot tub that you steer round the Canary Wharf docks yourselves. The water is fresh for each trip and heated to about 38°C, and Skuna says it can go to 40°C in winter, so it is open all year. You get a 20-minute induction and 75 minutes on the water, about two hours in all with changing time, in heated changing rooms with lockers. Robes and towels can be hired, and bring swimwear. A guided tour of the Docklands with a glass of bubbles is £39 a head, Sunday to Friday at 3.45pm.
+
+Prices start at **£45 a head**, and each boat has a minimum charge equal to two people before 5pm on weekdays and four people after 5pm and at weekends. The person booking must be 18 or over, children aged 12 and over can come with an adult, and each guest can have up to five units of alcohol, bought on site from Skuna's bar; the captain stays sober. Skuna is open seven days a week. **The deciding fact is the minimum charge:** a pair on a weekend evening pays for four. A 50% deposit secures a booking and is refundable if you cancel at least 10 days ahead, and bookings close two hours before departure. [Book at Skuna Boats](https://bookings.skunaboats.com/), or read about the [hot tub boat](https://www.skunaboats.com/hot-tub-boat).
+
+### Covered boats
+
+*Skuna Igloo Boats and GoBoat Winter Pods, Canary Wharf · from £54 a head and £99 a boat*
+
+Two operators sell a covered boat at Canary Wharf, so the water is open in any weather. **Skuna's Igloo Boat** is a clear dome for up to nine people that a Skuna guide drives: a 30-minute guided tour of the docks, then 45 minutes moored with a cheese or chocolate fondue, from **£54 a head**, and a double fondue is from £69. Children of all ages come, under-5s go free and ages 5 to 16 get £10 off. The minimum spend is four people on weekdays and six at weekends from 30 November to 10 January, and the boats do not leave the pontoon in strong wind. [Book the Igloo Boat](https://www.skunaboats.com/igloo-boat).
+
+**GoBoat's Winter Pod** is the self-drive version: a fully enclosed boat for up to eight with wraparound windows, a heated seat cushion and a cup of mulled wine for each adult on board. GetYourGuide sells the <a href="https://www.getyourguide.com/activity/-t1535900?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canary Wharf self-drive GoBoat Pod</a> for two hours at £99 a boat (November 2026), and the person booking must be 18 or over. **The deciding fact is who steers:** book the Igloo for fondue and a skipper, the Pod if you want to drive.
+
+![Six clear dome Igloo Boats moored side by side in Canary Wharf's dock, with diners inside and the London Museum Docklands behind](../../assets/articles/unique-experiences-london/skuna-igloo-boats.jpg)
+*Skuna Igloo Boats moored at West India Quay. Photo: [Acabashi](https://commons.wikimedia.org/wiki/File:Skuna_Igloo_Boats_West_India_Quay_Promenade_North_Dock_Canary_Wharf_London_England_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ### Kayaking and paddleboarding on the canals and the Thames
 
