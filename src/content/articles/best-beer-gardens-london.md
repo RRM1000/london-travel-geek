@@ -108,7 +108,7 @@ A Young's pub on Jews Row with its outside space in several parts: decking on th
 
 *The People's Park Tavern garden. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Beer_garden_of_the_People's_Park_Tavern_2024-08-02.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-A pub on the edge of Victoria Park in Hackney with long rows of picnic tables on artificial grass under bunting, and barbecue platters when the weather allows. For winter there is **the Greenhaus, a glasshouse**, bookable for four to thirty; on 28 November 2026 it hosts a winter party with DJs. The kitchen runs noon to 10pm with Sunday roasts until 4pm. The garden can be booked for four to thirty, tables are held for three hours, and under-18s are welcome until 7pm.
+A pub on the edge of Victoria Park in Hackney with long rows of picnic tables on artificial grass under bunting, and barbecue platters when the weather allows. For winter there is **the Greenhaus, a glasshouse**, bookable for four to thirty. The kitchen runs noon to 10pm with Sunday roasts until 4pm. The garden can be booked for four to thirty, tables are held for three hours, and under-18s are welcome until 7pm.
 
 ## Named by seven to ten sources
 

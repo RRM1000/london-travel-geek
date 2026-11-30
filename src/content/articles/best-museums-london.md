@@ -286,9 +286,9 @@ The two buildings are ten minutes apart; do both in a morning.
 
 ### London Museum, Smithfield
 
-*Free · opens 28 November 2026*
+*Free · opened 28 November 2026*
 
-> ⚠️ **Not open yet.** It opens on 28 November 2026, and free tickets for 28 November to 31 December can be booked on the [museum's site](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/). Walk-ups are welcome, but booking is recommended in the opening weeks.
+> 🎟️ **Book in the opening weeks.** Entry is free, and timed tickets to 31 December can be booked on the [museum's site](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/). Walk-ups are welcome, but booking is recommended.
 
 ![The colourful iron and glass roof of the covered walkway through Smithfield's Victorian General Market](../../assets/articles/best-museums-london/london-museum-market-arcade.jpg)
 

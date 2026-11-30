@@ -340,7 +340,7 @@ Everything else in this guide is on a wall in the street, free, and might be gon
 
 ### The piranhas, London Museum, Smithfield
 
-*Free · opens 28 November 2026*
+*Free · London Museum, Smithfield*
 
 Banksy painted a shoal of piranhas on the glass of a City of London police sentry box on Ludgate Hill, so it read as an aquarium; it was moved to Guildhall Yard, then into storage.
 

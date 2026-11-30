@@ -248,7 +248,6 @@ The museum publishes [planned gallery closures](https://www.britishmuseum.org/vi
 
 - **Korea** runs from 1 October 2026 to 31 January 2027 in **Room 35**, off the Great Court on Level 1, and takes about an hour. It draws on works from the National Museum of Korea and includes 23 National Treasures and Treasures. Adults pay £20, or £18 off-peak; students, 16 to 18s, jobseekers and disabled visitors pay £16 to £18; seniors pay £9 after 12:00 on Mondays; under-16s are free with an adult. [Book Korea](https://ticketing.britishmuseum.org/events/korea/?view=%5Bcalendar%5D) on the museum's ticketing site. The exhibition is closed 1 and 2 December while some light-sensitive works are swapped for others, so what you see after 3 December differs from before. The museum recommends midweek visits in the middle of the run for quieter rooms. The Audio app carries a £4 exhibition guide.
 - **[Korea Late with JUNG Festival](https://www.britishmuseum.org/events/korea-late-jung-festival)** is on Friday 6 November, 17:15 to 20:15, free to drop into, for ages 16 and over, in the Great Court, the Clore Centre for Education and Room 67.
-- **Declaring Independence: USA 250** is free, in Room 3, and runs to 29 November 2026.
 - **Multiplied Wonders: Italian Renaissance Woodcuts** is free, in Rooms 90 and 90a, from 8 October 2026 to 21 March 2027. Rooms 90 and 90a are shut on Friday evenings.
 
 An exhibition ticket also covers the permanent collection that day.

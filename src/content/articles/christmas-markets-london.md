@@ -16,7 +16,7 @@ faq:
   - q: "When do London's Christmas markets open in 2026?"
     a: "Leicester Square opened first, on Saturday 31 October 2026, and runs to 3 January 2027 alongside its ice rink. The Southbank Centre Winter Market opened on Monday 2 November and runs to Saturday 2 January. Winter by the River at London Bridge City opened on Tuesday 10 November, and Kingston on Thursday 12 November, both running to 3 January. Hyde Park Winter Wonderland opened on Thursday 19 November and Christmas Under the Canopy at King's Cross on Friday 20 November. The King's Cross Winter Market opens on Thursday 26 November. Borough Market opens seven days a week from Monday 30 November. Trafalgar Square's market opens in November and trades into early January."
   - q: "Are London's Christmas markets free?"
-    a: "Nearly all of them. Southbank, Trafalgar Square, Leicester Square, Covent Garden, Borough, Kingston, Greenwich and Crafty Fox cost nothing to walk into. The exceptions are Hyde Park Winter Wonderland, where everyone needs a timed entry ticket from £1 even to reach its market, the Chelsea Physic Garden Christmas Fair, £8 in advance or £10 on the door, and the indoor fairs at Olympia and the Business Design Centre, which start at £16."
+    a: "Nearly all of them. Southbank, Trafalgar Square, Leicester Square, Covent Garden, Borough, Kingston, Greenwich and Crafty Fox cost nothing to walk into. The exceptions are Hyde Park Winter Wonderland, where everyone needs a timed entry ticket from £1 even to reach its market, and the indoor fairs at Olympia and the Business Design Centre, which start at £16."
   - q: "Which London Christmas markets are close enough to do in one evening?"
     a: "Leicester Square, Trafalgar Square and Covent Garden are all within about ten minutes' walk of each other, and the Southbank Centre's market is across the Golden Jubilee footbridge from Trafalgar Square. Our Christmas walk strings them together with Winter by the River and Borough Market, from London Bridge to Covent Garden."
   - q: "Do London Christmas markets take cards?"
@@ -54,7 +54,6 @@ London's Christmas markets come in three kinds: the chalet markets that go up fo
 | **Greenwich Market** | Greenwich, SE10 | Daily, all year | Free | Closes at 5.30pm; the street food market next door runs Friday to Sunday to 29 Nov |
 | **Wimbledon** | The Piazza, SW19 | Winterfest 28–29 Nov 2026 | Free | Winterfest has ice skating and Santa's Grotto at Wimbledon Quarter |
 | **Crafty Fox** | RSA House, King's Cross | 5 Dec, 6 Dec, 12–13 Dec | Free | One or two days each; different makers each day |
-| **Chelsea Physic Garden fair** | Royal Hospital Road, SW3 | 26–29 Nov 2026 | £8–£10 | Ticketed; four days only |
 | **The Ideal Christmas Show** | Olympia, W14 | 26–29 Nov 2026 | From £16 | Ticketed; four days only |
 
 <details class="restaurant-map-shell" open>
@@ -313,16 +312,6 @@ More in the [Battersea area guide](/articles/battersea-area-guide/).
 - **King's Cross**, The Crossing, Granary Square: **Sunday 6 December 2026**, 11am–5pm, with 110 makers, and again on **Saturday 12 and Sunday 13 December**, 11am–5pm.
 
 **The King's Cross dates combine with Christmas Under the Canopy**, which is open on all three days under the West Handyside Canopy. More in our [King's Cross area guide](/articles/kings-cross-area-guide/).
-
-### Chelsea Physic Garden Christmas Fair
-
-**Over 100 independent businesses inside London's oldest botanic garden**, selling homewares, clothes, accessories, artisan food and drink.
-
-- **Dates:** **Thursday 26 to Saturday 28 November 2026, 10am–5pm**, and **Sunday 29 November, 10am–4pm**.
-- **Price:** **£8 booked in advance, £10 on the door**; free for Friends of the Garden.
-- **Where:** 66 Royal Hospital Road, SW3 4HS. Sloane Square is about 15 minutes' walk.
-
-Book early for the lower price: the [garden's fair page](https://www.chelseaphysicgarden.co.uk/visit/whats-on/christmas-fair/) links to its tickets. Our [Chelsea area guide](/articles/chelsea-area-guide/) has the rest of the neighbourhood.
 
 ---
 
