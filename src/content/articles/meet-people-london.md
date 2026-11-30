@@ -109,7 +109,7 @@ RSVP on the [London Social Runners Meetup page](https://www.meetup.com/londonsoc
 
 **A board-game night for people who come alone or with one friend**, in a railway arch inside the Leake Street graffiti tunnel under Waterloo station. You sit down at a table, pick from a library of more than 1,000 games, and play with whoever sits next to you. Food and drink are ordered to the table. Over 18s only. The next one is on Monday 7 December 2026.
 
-**£8 covers four hours of games. [Book a place on DesignMyNight](https://www.designmynight.com/london/bars/waterloo/draughts-waterloo/boardgame-meetup-at-waterloo-1?t=tickets)**; Draughts says spaces fill.
+**£8 covers four hours of games. [Book a place on DesignMyNight](https://www.designmynight.com/london/bars/waterloo/draughts-waterloo/boardgame-meetup-at-waterloo-1?t=tickets)**; Draughts says spaces fill. Our [board game cafés guide](/articles/board-game-cafes-london/) has the table fees and game libraries of the other London cafés.
 
 ![The entrance to Draughts in a railway arch in the Leake Street tunnel, with wooden benches outside and every wall covered in graffiti](../../assets/articles/meet-people-london/draughts-waterloo-leake-street.jpg)
 

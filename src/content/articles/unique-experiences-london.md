@@ -238,7 +238,7 @@ In winter 2026 to 2027 two rooftops show Christmas films with dinner from £75 a
 
 If none of these suits, there are more guides to browse:
 
-- **Staged and immersive:** [immersive experiences in London](/articles/immersive-experiences-london/) for theatre you walk through, and [competitive socialising](/articles/competitive-socialising-london/) for darts, crazy golf, karaoke and the bigger games.
+- **Staged and immersive:** [immersive experiences in London](/articles/immersive-experiences-london/) for theatre you walk through, and [competitive socialising](/articles/competitive-socialising-london/) for darts, crazy golf, karaoke and the bigger games, and [board game cafés](/articles/board-game-cafes-london/) for a table and a library by the hour.
 - **Off the usual route:** [hidden London and secret places](/articles/hidden-london-secret-places/) and [London food tours](/articles/london-food-tours/).
 - **Views without a harness:** [the best views in London](/articles/best-views-london/), [the Shard](/articles/the-shard-guide/) and [Thames river cruises](/articles/thames-river-cruises-london/).
 - **Beyond the studio:** [Harry Potter in London](/articles/harry-potter-london/) covers the filming locations and shops.

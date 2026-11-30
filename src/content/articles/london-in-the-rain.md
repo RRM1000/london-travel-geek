@@ -180,6 +180,7 @@ London's two Westfield centres are fully roofed malls.
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🎭 **[London Theatre: How to Choose a Show and Pay Less](/articles/london-theatre-guide/)**
 - 🎢 **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
+- 🎲 **[Board Game Cafés in London](/articles/board-game-cafes-london/)** — hours at a table for a table fee of £2 to £10 a head
 - 🕴️ **[Madame Tussauds London](/articles/madame-tussauds-london-guide/)** — two hours indoors on Marylebone Road
 - 🦈 **[SEA LIFE London Aquarium](/articles/sea-life-london-aquarium-guide/)** — one to two hours underground beside the London Eye
 - 🎬 **[London's Best Independent Cinemas](/articles/best-cinemas-london/)**
