@@ -359,7 +359,7 @@ Attached to Shakespeare's Globe on Bankside, with windows straight onto the rive
 
 Linked names, one line each, all named by two or more independent sources.
 
-- **[Sea Containers](https://www.seacontainerslondon.com/eat-drink/gordon-ramsay-restaurant/)**, South Bank — the hotel's ground-floor restaurant, now Gordon Ramsay at Sea Containers, open all day with a terrace on the river walk. *Cited by 3 sources*
+- **[Sea Containers](https://gordonramsayseacontainers.com/)**, South Bank — the hotel's ground-floor restaurant, now Gordon Ramsay at Sea Containers, open all day with a terrace on the river walk. *Cited by 3 sources*
 - **[Emilia's Crafted Pasta](https://www.emiliaspasta.com/book-a-table/)**, St Katharine Docks — a short, handmade pasta menu overlooking the yachts in the dock, and the only entry by Tower Bridge in the ££ band. *Cited by 3 sources*
 - **[Barge East](https://reservations.bargeeast.com/)**, Hackney Wick — a century-old Dutch barge on the Lea with a garden, a treehouse and a canoe hire station next to it. *Cited by 4 sources · Whitepost Lane E9 5EN*
 - **[Darcie & May Green](https://www.daisygreenfood.com/)**, Paddington — two barges painted by Sir Peter Blake, moored on the Grand Union outside the station, with a 50-metre upper deck. *Cited by 4 sources · #9 of 16, Time Out*
@@ -442,7 +442,7 @@ Named by the sources but without a full entry.
 | **[Kioku by Endo](https://kiokulondon.com/)** | Whitehall | £££ | 2 sources | Sixth floor of The OWO, Endo Kazutoshi's Japanese-Mediterranean menu; terrace in summer only |
 | **Miradora** | Leicester Square | ££ | 2 sources | A rooftop tequileria and restaurant above Leicester Square |
 | **[The Orrery](https://www.orrery-restaurant.co.uk/)** | Marylebone | £££ | 2 sources | A long first-floor room on Marylebone High Street with a roof terrace above it |
-| **[Tattu](https://tattu.co.uk/london/)** | Tottenham Court Road | £££ | 2 sources | Contemporary Chinese with a terrace, in the Now Building at Outernet |
+| **[Tattu](https://tattu.co.uk/soho/)** | Tottenham Court Road | £££ | 2 sources | Contemporary Chinese with a terrace, in the Now Building at Outernet |
 | **Sabine Rooftop Bar** | Aldgate | ££ | 2 sources | A small Aldgate roof, seventh of ten in the one ranked video in this guide |
 | **[Roe](https://roerestaurant.co.uk/)** | Canary Wharf | ££ | 2 sources | The Fallow team's Wood Wharf restaurant, on the dock rather than above it |
 | **[Gaucho Richmond](https://gauchorestaurants.com/restaurants/richmond/)** | Richmond | £££ | 3 sources | Argentinian steak in a converted riverside building on the Richmond bank |

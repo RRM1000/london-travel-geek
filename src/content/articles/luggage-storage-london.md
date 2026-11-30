@@ -91,7 +91,7 @@ Five networks book a bag into a nearby shop, hotel or storage room: **Stasher, B
 | App | London locations | Price | Cover included |
 | --- | --- | --- | --- |
 | [Stasher](https://stasher.com/luggage-storage/united-kingdom/london) | 620+ | From £1.49/bag/day | Up to £10,000 per booking |
-| [Bounce](https://usebounce.com/city/london) | 612 | From £1.95/day (most shops £3.50–£4.50) | £10,000 bag protection |
+| [Bounce](https://bounce.com/luggage-storage/london) | 612 | From £1.95/day (most shops £3.50–£4.50) | £10,000 bag protection |
 | [Radical Storage](https://radicalstorage.com/luggage-storage/london) | 799 | From £1.90/day, + £1.99 per-bag fee | £10,000 guarantee |
 | [LuggageHero](https://luggagehero.com/london/) | 250+ | From £1.49/hour or £4.90/day, + £1.80 fee/bag | £500 included; paid upgrades available |
 | [Nannybag](https://www.nannybag.com/en/luggage-storage/london) | Not published separately | £3.40/day small bag, £4.90 regular, £6.90 odd-size | £10,000 included |

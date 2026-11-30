@@ -415,7 +415,7 @@ Modelled on the Bombay dining rooms of the 1970s, from the group behind Gymkhana
 
 ▶ **In the videos:** [Harrison Webb visits from 18:15](https://www.youtube.com/watch?v=6mDJrJFvllo&t=1095s).
 
-**Book:** [Reserve a table](https://www.sevenrooms.com/reservations/empireempirelondon)
+**Book:** [Reserve a table](https://www.opentable.co.uk/r/empire-empire-london)
 
 ![A bowl of aloo dish served on floral vintage china](../../assets/articles/best-indian-restaurants-london/empire-empire.jpg)
 

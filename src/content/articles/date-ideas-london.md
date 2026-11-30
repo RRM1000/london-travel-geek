@@ -208,7 +208,7 @@ The riverside path from the London Eye to Tower Bridge is flat, lit and lined wi
 
 *TKTS online or at the Leicester Square booth · midweek over Saturday*
 
-A play or musical gives a date a fixed start and something to talk about over dinner afterwards. Book through **TKTS**, go midweek rather than on a Saturday, and think about where the two of you sit: our [London theatre guide](/articles/london-theatre-guide/) covers all three. London Theatre Geek's [date night shows](https://londontheatregeek.com/features/date-night-shows-in-london) sorts the running shows into funny, romantic, short enough for dinner after and small theatres, with where to sit as a pair and the best current deal for two.
+A play or musical gives a date a fixed start and something to talk about over dinner afterwards. Book through **TKTS**, go midweek rather than on a Saturday, and think about where the two of you sit: our [London theatre guide](/articles/london-theatre-guide/) covers all three. London Theatre Geek's [date night shows](https://londontheatregeek.co.uk/features/date-night-shows-in-london) sorts the running shows into funny, romantic, short enough for dinner after and small theatres, with where to sit as a pair and the best current deal for two.
 
 ### Ronnie Scott's, Soho
 

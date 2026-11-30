@@ -274,7 +274,7 @@ Most names here are chains. These are the branches to go to:
 ## Quick stops near a station
 
 - 🚉 **King's Cross**: **BAO King's Cross**, 4 Pancras Square. BAO's Taiwanese café sells bubble tea from a takeaway counter. There are just two: a plain oolong and a fresh milk tea. The Standard says it's "perfect for a beginner." *Cited by 2 sources · [baolondon.com](https://baolondon.com/restaurant/bao-kings-cross/)*
-- 🚉 **Liverpool Street**: **Jen Tea**, 16 Artillery Passage, E1. A narrow lane five minutes from the station, and a favourite of three London video reviewers. One calls it "very low key and very expensive," and keeps going back. Its cream cheese pearl oolong milk tea is £6.60. *Cited by 3 sources · [jentea.co.uk](https://jentea.co.uk/)*
+- 🚉 **Liverpool Street**: **Jen Tea**, 16 Artillery Passage, E1. A narrow lane five minutes from the station, and a favourite of three London video reviewers. One calls it "very low key and very expensive," and keeps going back. Its cream cheese pearl oolong milk tea is £6.60. *Cited by 3 sources*
 - 🌙 **Late in Chinatown**: **Milksha**, 65 Shaftesbury Avenue, W1D 6LH. Open until about 11pm, the latest on this page. The Strand orders strawberry Yakult with honey pearls. *Cited by 2 sources · [milksha.co.uk](https://www.milksha.co.uk/)*
 
 ![A cream cheese pearl oolong milk tea held up in front of Jen Tea's pegboard wall, with the price, £6.60, written on the board behind](../../assets/articles/best-bubble-tea-london/jen-tea-cream-cheese-oolong.jpg)

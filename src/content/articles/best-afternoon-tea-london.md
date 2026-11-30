@@ -584,9 +584,9 @@ Rooms the sources back that did not earn a full entry.
 | **[Petersham Nurseries](https://petershamnurseries.com/)** | Richmond | £££ | 2 sources | A working plant nursery with a tea house in it, in Richmond |
 | **[Aqua Shard](https://aquashard.co.uk/)** | London Bridge | ££££ | 2 sources | Level 31 of the Shard; you are buying the view |
 | **[The Swan at the Globe](https://swanlondon.co.uk/)** | Bankside | £££ | 2 sources | Next door to Shakespeare's Globe and overlooking the river; the obvious pairing with a matinée |
-| **[Dean Street Townhouse](https://www.deanstreettownhouse.com/)** | Soho | £££ | 2 sources | A Georgian dining room in the middle of Soho that serves tea all afternoon without ceremony |
+| **[Dean Street Townhouse](https://www.sohohouse.com/restaurants/dean-street-townhouse)** | Soho | £££ | 2 sources | A Georgian dining room in the middle of Soho that serves tea all afternoon without ceremony |
 | **[The Zetter](https://thezetter.com/)** | Clerkenwell | £££ | 2 sources | A Clerkenwell hotel serving afternoon tea |
-| **[The Ivy Chelsea Garden](https://theivychelseagarden.com/)** | Chelsea | £££ | 2 sources | Tea in the garden room or outside under the awning, which is what you are booking |
+| **[The Ivy Chelsea Garden](https://ivycollection.com/restaurants-near-me/the-ivy-london/the-ivy-chelsea-garden/)** | Chelsea | £££ | 2 sources | Tea in the garden room or outside under the awning, which is what you are booking |
 | **[The British Museum](https://www.britishmuseum.org/)** | Bloomsbury | ££ | 2 sources | The Great Court Restaurant, under Foster's glass roof |
 | **[Candella Tea Room](https://candellatearoom.com/)** | Kensington | ££ | 2 sources | A small independent tea room rather than a hotel lounge |
 | **[The Melody](https://www.themelodyrestaurant.co.uk/)** | Victoria | £££ | 2 sources | Inside the St Ermin's Hotel, with the courtyard's bee hives supplying the honey |

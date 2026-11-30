@@ -101,7 +101,7 @@ Two policies to check before you book: **under-sixes are admitted only at weeken
 
 *Photo: [La Citta Vita](https://www.flickr.com/photos/49539505@N04/12620350394), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Site:** [scotts-restaurant.com](https://scotts-restaurant.com/) · 20 Mount Street, W1K 2HE
+**Site:** [scotts-mayfair.com](https://scotts-mayfair.com/) · 20 Mount Street, W1K 2HE
 
 ### Bentley's Oyster Bar & Grill, Piccadilly
 

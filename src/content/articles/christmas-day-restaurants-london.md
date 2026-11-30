@@ -81,7 +81,7 @@ Dated to Friday 25 December 2026 and bookable:
 | **[Whitcomb's at The Londoner](https://www.thelondoner.com/festive-season/festive-dining)**, Leicester Square | From **£175** adult, **£80** child | Five courses, with a three-course children's menu. Lunch 12.30pm to 4pm, dinner 6pm to 10pm. |
 | **[Aqua Shard](https://aquashard.co.uk/menus/festive-menus/christmas-day-menu/)**, The Shard, London Bridge | **£200** adult, **£100** under-12s; window table **£250** | Three courses, with a 20% discretionary service charge added. A glass of Laurent-Perrier is £25 extra, and included at a window table. |
 | **[Hutong](https://hutong.co.uk/events/christmas/)**, Level 33 of The Shard, London Bridge | **£175** per person | Five courses of Northern Chinese food, 12pm to 8.30pm. |
-| **[Hard Rock Cafe](https://www.hardrockcafe.com/location/london/)**, Piccadilly Circus | Set price, shown when you book | A Christmas Day buffet, booked through OpenTable from the cafe's own site. |
+| **[Hard Rock Cafe](https://cafe.hardrock.com/london/)**, Piccadilly Circus | Set price, shown when you book | A Christmas Day buffet, booked through OpenTable from the cafe's own site. |
 
 For a venue not listed here, use the price bands above rather than a figure from a listings site: several listings pages carry a 2026 headline with 2025 prices.
 
