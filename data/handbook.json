@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "inProgress": [],
   "nextUp": [
     "Food video creators into the food guides. Creator Picks page (https://claude.ai/artifact/E3BdmPFHKrtgLvEAxEQDqa) reads 494 videos from 10 YouTube creators (2025-26): 698 venues, 277 already on the site, 85 in our data on no page, 335 new (about half with names from auto-captions, to verify). Next: record Aton Of Food, Noodle alla Gola and Jacob King as tier-D sources in the topics they cover; verify the uncertain names; retry Gary Eats, Hannah Ricketts and What's Good London with correct handles; add the strongest new openings to guides. Nothing recorded yet - waiting on Rob's go. Working files: scratchpad/social (collect.mjs, xref.mjs, build-page.mjs).",
@@ -29,6 +29,7 @@
     "Month guides for May to August 2027 (March and April done 16 Nov); outdoor cinema 2027 season dates in spring."
   ],
   "waitingOnRob": [
+    "Unique experiences guide: Lee Valley rafting summer price and Active 360 prices; whether to add it (and the London travel guide) to the home page FEATURED list; whether to add Skuna's barbecue boats back in spring.",
     "Voucher deals from affiliates (parked 24 Nov 2026): apply to Virgin Experience Days on Impact (https://app.impact.com/campaign-mediapartner-signup/Virgin-Experience-Days.brand, average £8 a sale); search Awin and Impact for Groupon, Buyagift, Red Letter Days and Time Out offers, none of which has a public affiliate page. Once accepted, Claude pulls their London deals into the deals tables, marked as vouchers, and adds them to the weekly checks.",
     "hotels.json: four Hotels.com URLs (Staycity Greenwich and Deptford, Supercity Chronicle and Rosebery) are in data/hotels-com-urls.json but not written in; run scripts/apply-hotels-com-urls.mjs --write and re-export (dry-run first; the writer overwrites the whole tab).",
     "GA4: register the site_search parameter 'results' as an event-scoped custom dimension (Admin > Custom definitions) so the weekly pull can list searches that really found nothing.",
@@ -85,6 +86,22 @@
     "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-11-30",
+      "what": "London travel guide (not live yet): new /articles/london-travel-guide/ covering a first trip in planning order (when to go, ETA, where to stay, airports, transport, money, what to see, food, evenings, day trips, budget), each step linking to its full guide. It leads the Plan menu and the mobile 'Plan your trip' button; twelve planning guides link to it."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Unique experiences guide (not live yet): /articles/unique-experiences-london/ with boats, heights, adrenaline and classes, plus hot tub boats and covered winter boats (Skuna, GoBoat Winter Pod); 18 guides link to it."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "London in the Rain: five more photos (Battersea Turbine Hall A, Crossrail Place roof garden, the King's Library, Covent Garden market hall, Leadenhall Market)."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "CJ sids on every Hotels.com link and a free-cancellation stay strip on where-to-stay pages: pushed on LTG; done on City Break Geek but not built or committed, at Rob's request."
+    },
     {
       "date": "2026-11-24",
       "what": "Deals hub (not live yet): new /articles/london-deals/ page covering food, theatre, days out, gyms, spas, students and sales, with a 'Deals ending soon' box that fills itself from the deals data; new top-level Deals menu; home page tile renamed Deals and a six-deal strip added; ten deals pages link to the hub."
