@@ -221,7 +221,7 @@ Assaf Granit's Middle Eastern restaurant inside Tom Dixon's canalside building, 
 
 ### Barrafina
 
-*Upper level, Coal Drops Yard · [book a table](https://www.barrafina.co.uk/restaurants/coal-drops-yard)*
+*Upper level, Coal Drops Yard · [book a table](https://www.barrafina.com/locations/coal-drops-yard/)*
 
 The largest of the Hart brothers' Barrafina tapas bars, up a flight of stairs under tall windows and exposed brick. Order the **tortilla**, the **arroz negro**, the **patatas bravísimas** and the ham croquetas. The bar stools facing the chefs are the seats to ask for.
 

@@ -250,7 +250,7 @@ Two minutes north, **Neal's Yard** is a twenty-metre courtyard of painted walls 
 
 *Gabriel's Wharf.*
 
-*£–££ · South Bank · 8 min from Waterloo · [Gabriel's Wharf](https://southbank.london/see-and-do/gabriels-wharf)*
+*£–££ · South Bank · 8 min from Waterloo · [Gabriel's Wharf](https://www.coinstreet.org/gabriels-wharf)*
 
 A low-rise courtyard of independent shops, galleries and small kitchens set back one block from the river between Queen's Walk and Upper Ground, and one of the few places on the South Bank where you are not paying river-frontage prices. **Limin'** does Trinidadian food, **The Gourmet Pizza Company** and **Hola Guacamole** cover the obvious, **Fed By Plants** the vegan end, **Hot Mess Toasties** the cheap one. In summer the tables spread into a sand-covered area in the middle of the courtyard, and unlike most yards in this guide, none of them belong to a single venue — sit anywhere with food from any of the kitchens.
 

@@ -119,7 +119,7 @@ The menu covers the cuisine rather than picking a lane: **ceviche and shots of l
 
 ### Llama Inn, Shoreditch — Peruvian via Brooklyn, on a rooftop
 
-*£££ · The Hoxton, 1 Willow Street, EC2A 4BH · #2 of 20, Time Out · Cited by 5 sources · [book a table](https://www.llamainnlondon.com/reservations)*
+*£££ · The Hoxton, 1 Willow Street, EC2A 4BH · #2 of 20, Time Out · Cited by 5 sources · [book a table](https://www.sevenrooms.com/experiences/llamainn)*
 
 The London branch of a **Brooklyn restaurant that opened in 2015**, reached through a yellow door on a back street and a service lift to the roof of The Hoxton. The room is glass-covered and plant-heavy.
 
