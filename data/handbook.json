@@ -4,6 +4,12 @@
   "updated": "2026-11-30",
   "inProgress": [],
   "nextUp": [
+    {
+      "what": "1 Dec, from 8am, on Rob's go: Google Places status check of the ~2,200 places on our pages (ids free; status is Place Details Pro, 5,000 free a month, then $17 per 1,000). Capped at 2,300."
+    },
+    {
+      "what": "London Museum (Smithfield, opened 28 Nov 2026) guide: new article."
+    },
     "Food video creators into the food guides. Creator Picks page (https://claude.ai/artifact/E3BdmPFHKrtgLvEAxEQDqa) reads 494 videos from 10 YouTube creators (2025-26): 698 venues, 277 already on the site, 85 in our data on no page, 335 new (about half with names from auto-captions, to verify). Next: record Aton Of Food, Noodle alla Gola and Jacob King as tier-D sources in the topics they cover; verify the uncertain names; retry Gary Eats, Hannah Ricketts and What's Good London with correct handles; add the strongest new openings to guides. Nothing recorded yet - waiting on Rob's go. Working files: scratchpad/social (collect.mjs, xref.mjs, build-page.mjs).",
     "Tidy City Break Geek and Theatre Geek the same way as LTG (one review branch, one preview port); never touch ltheatre-matinee or floorplan-3d.",
     "Live deal pages (decided 11 Nov: later). LTG is fully static, so a Sheet edit only reaches the site after a rebuild and push. Options: (1) let the weekly deals check build and push its own fixes; (2) build deal tables from the Food Deals tab at build time and trigger a Vercel deploy hook (uses build minutes); (3) recommended: add the Vercel adapter and render only the four deal pages on demand with a 24-hour cache, reading the Food Deals tab, so Sheet edits go live within a day with no push and no build minutes.",
@@ -89,6 +95,34 @@
     "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-11-30",
+      "what": "Database first: CONTENT_GUIDELINES now says every place is looked up in the places table before the web. 233 of the 842 placeholder rows the ranked guides linked to now point at their real database rows (address, status, website), so the weekly recheck covers them; 607 are left for the Google status check."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Short Version as a list by need (one line per kind of visit, with the fact that decides it) on 141 ranked and comparison pages; the rule is in CONTENT_GUIDELINES."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Full checks done: fried chicken, hot pot, fish and chips, hot chocolate, steak, burgers. Closed and removed site-wide: The Megaro, Kateh, Kuya Fernando, Antipodea, the 99 Club meal package. Link fixes on 11 articles plus Llama Inn, Barrafina Coal Drops Yard and Gabriel's Wharf."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Traffic dashboard: a 7, 28 or 90 day switch; every figure, table and suggestion follows it, each compared with the same length of time before. The chart shows the period and the one before (at least eight weeks)."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Traffic dashboard: seasonal pages (Bonfire Night, Black Friday, Halloween, Christmas, month guides and others, listed with their weeks in data/seasonal-pages.json) now sit in their own table, stay out of the pages going up and down, and get a suggestion six weeks before their season starts. Pages per visit and per person added."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Geek Sites Traffic dashboard built for all four sites (https://claude.ai/artifact/Pvnjy8jqHkYrqQYSXj4kbR): visits with a real-visitors-only switch, returning and direct visitors, Google clicks and position, pages going up and down, who sends visitors (websites, social, AI assistants), top searches and suggestions. Refreshed daily at 07:30 by the scheduled task geek-sites-dashboard-refresh (no git, no Vercel builds)."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Classic British food guide: the treacle tart photo showed bone marrow; replaced with a Commons treacle tart picture (committed locally, not pushed)."
+    },
     {
       "date": "2026-11-30",
       "what": "Radar items added after checking the venues' own pages: Backstreet Boys (8, 9, 11, 12 June), Steve Lacy (26, 27 Apr), ATEEZ (31 Mar), MIKA (24 Oct) and Within Temptation (13 Nov, OVO Arena Wembley) in the 2027 concerts guide; Aldgate in Winter (11 Dec) in the December guide; the London Museum's free celebrity audio tours in the museums guide. Skipped: Diana Krall (venue page not readable), the Coal Drops Inn pop-up (no operator page), January Blues Festival and the 3 Savile Row Beatles gallery (no opening date yet), chain openings."
@@ -768,6 +802,10 @@
     {
       "cmd": "node scripts/build-handbook.mjs",
       "what": "Rebuild this page"
+    },
+    {
+      "cmd": "node scripts/site-dashboard.mjs",
+      "what": "Pull GA4 and Search Console for all four sites into tmp/dashboard/bundle.json, the Geek Sites Traffic dashboard data"
     }
   ]
 }
