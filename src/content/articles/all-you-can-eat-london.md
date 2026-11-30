@@ -136,9 +136,9 @@ A [Korean barbecue buffet](https://www.kalbi.co.uk/) on Rosebery Avenue.
 
 ### Da Long Yi, Fitzrovia
 
-*Fitzrovia · £28.99 · every day, Sunday to Thursday 12pm to 11pm, Friday and Saturday to 11.30pm*
+*Fitzrovia · £33.99 · Monday to Wednesday all day; Thursday to Sunday only if you pay and leave before 6pm or sit after 9pm*
 
-[All-you-can-eat Sichuan hot pot](https://www.dalongyi.uk/all-you-can-eat-mobile): pick a broth, then unlimited meats, seafood, vegetables and hot pot favourites. Walk-ins are welcome and no booking is needed. Last orders are an hour before closing.
+[All-you-can-eat Sichuan hot pot](https://www.dalongyi.uk/all-you-can-eat-mobile): pick a broth, then unlimited meats, seafood, vegetables and hot pot favourites. Walk-ins only; the restaurant is open Sunday to Thursday 12pm to 11pm and Friday and Saturday to 11.30pm, with last orders an hour before closing. Children aged 3 to 10 are £18.99, and prices exclude service charge.
 
 ### FeiEr Cottage, Westminster
 
