@@ -10,7 +10,7 @@ heroImageLicense: "CC BY 4.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/4.0
 publishedAt: 2026-07-23
 updatedAt: 2026-11-28
-reviewBy: 2026-11-30
+reviewBy: 2026-12-28
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -163,11 +163,9 @@ Bike racks are in the **south-east corner by the ticket office**; bring a lock.
 
 *Saturday last trains, as timetabled for 21 November 2026. Check National Rail's journey planner for your own day.*
 
-> ⚠️ **TfL has no planned closure on the Piccadilly line over the finals weekend, 27 to 29 November 2026**, so the Hounslow East shuttle and the Friday and Saturday Night Tube both work. The District line is closed between High Street Kensington and Edgware Road on 28 and 29 November.
+> ⚠️ **There is no night train from Twickenham.** After 00:11 nothing runs until 06:51. The only all-night option is the **Piccadilly line from Hounslow East**, Friday and Saturday only, a 30 to 35 minute walk after the shuttle has stopped.
 
-> ⚠️ **There is no night train from Twickenham.** After 00:11 nothing runs until 06:51. The only all-night option is the **Piccadilly line from Hounslow East**, Friday and Saturday only, a 30 to 35 minute walk after the shuttle has stopped. It is tightest on **Friday 27 November 2026**, when the second Nations Championship final kicks off at **20:10**.
-
-**Check Sunday trains**, especially for the 29 November games. Engineering work hits this line on some Sundays and can turn a 25-minute journey to Waterloo into an hour with a change. See [South Western Railway's engineering calendar](https://www.southwesternrailway.com/plan-my-journey/planned-improvements/planned-engineering-works).
+**Check Sunday trains**, especially for England v France on Sunday 14 February 2027. Engineering work hits this line on some Sundays and can turn a 25-minute journey to Waterloo into an hour with a change. See [South Western Railway's engineering calendar](https://www.southwesternrailway.com/plan-my-journey/planned-improvements/planned-engineering-works).
 
 ---
 
@@ -181,8 +179,6 @@ Twickenham Stadium has been **Allianz Stadium** since September 2024. It hosts E
 
 | Date | Event | Kick-off | Crowd |
 | --- | --- | --- | --- |
-| **Sat 28 Nov 2026** | Nations Championship finals | 13:10 & 16:40 | **82,000** |
-| **Sun 29 Nov 2026** | Nations Championship finals | 13:10 & 16:40 | **82,000** |
 | Mon 28 Dec 2026 | Harlequins Big Game 18 | 14:00 & 17:00 | — |
 | **Sun 14 Feb 2027** | England v France, Six Nations | 15:10 | — |
 | **Sat 20 Feb 2027** | England v Italy, Six Nations | 16:40 | — |
@@ -190,7 +186,7 @@ Twickenham Stadium has been **Allianz Stadium** since September 2024. It hosts E
 
 *Crowd figures are Richmond Council's.* On a concert night everything here applies, but the crowd leaves later, closer to the last train. The big 2027 gigs elsewhere in London are in our [London concerts 2027](/articles/london-concerts-2027/) guide.
 
-**Tickets.** Each match day has its own page on the stadium's site: the finals weekend's [Friday](https://allianzstadiumtwickenham.com/nations-championship-finals-weekend-friday), [Saturday](https://allianzstadiumtwickenham.com/nations-championship-finals-weekend-saturday) and [Sunday](https://allianzstadiumtwickenham.com/nations-championship-finals-weekend-sunday). The Six Nations games have their own pages: [France](https://allianzstadiumtwickenham.com/england-v-france-guinness-mens-six-nations-2027), [Italy](https://allianzstadiumtwickenham.com/england-v-italy-guinness-mens-six-nations-2027) and [Scotland](https://allianzstadiumtwickenham.com/england-v-scotland-guinness-mens-six-nations-2027).
+**Tickets.** Each match day has its own page on the stadium's site. The Six Nations games: [France](https://allianzstadiumtwickenham.com/england-v-france-guinness-mens-six-nations-2027), [Italy](https://allianzstadiumtwickenham.com/england-v-italy-guinness-mens-six-nations-2027) and [Scotland](https://allianzstadiumtwickenham.com/england-v-scotland-guinness-mens-six-nations-2027).
 
 ---
 
@@ -209,7 +205,7 @@ Twickenham Stadium has been **Allianz Stadium** since September 2024. It hosts E
 - **Cashless throughout.** One cash machine, to the right of the England Rugby Store.
 - **Free tap water** at any bar, and water stations in the north-east and south-east corners.
 - **No smoking or vaping** anywhere inside the perimeter fence.
-- **Alcohol-free blocks**: L15, L16, U14 and U15; tick the box when you buy. Not in use for the finals weekend.
+- **Alcohol-free blocks**: L15, L16, U14 and U15; tick the box when you buy.
 - **Babies** need a front carrier (no prams or carry seats); under-2s need no ticket. The RFU advises against the steep upper tier for children under 8.
 - **Drinks can't be taken out** of the ground.
 - **On the day**: text **HELP to 60886** to report anti-social behaviour. Lost property: **020 8831 6527**.
