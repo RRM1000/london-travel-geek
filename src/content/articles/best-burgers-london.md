@@ -3,7 +3,8 @@ title: "The Best Burgers in London, Cross-Referenced Across Every Major List and
 seoTitle: "Best Burgers in London 2026: Ranked Across Every List"
 description: "Not our opinion. Every burger here is ranked by how many independent awards, critics and reviewers name it — and by what the National Burger Awards judges actually cooked against."
 publishedAt: 2026-08-31
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
+lastFullCheck: 2026-11-30
 fullCheckMonths: 3
 reviewBy: 2027-03-17
 sites: [london]
@@ -13,15 +14,15 @@ tags: [restaurants, burgers, cheap eats, American restaurants, dining]
 draft: false
 faq:
   - q: "What is the best burger in London?"
-    a: "On the evidence, Bleecker and The Plimsoll are level at the top — seven independent sources name each. Bleecker also reached the National Burger Awards 2026 final, which The Plimsoll did not enter. Honest Burgers won that final outright, but the winning burger is served at only one of its sites."
+    a: "On the evidence, Bleecker and The Plimsoll are level at the top — seven independent sources name each. Bleecker also reached the National Burger Awards 2026 final, which The Plimsoll did not enter. Honest Burgers won that final outright, with a burger that launched at only one of its sites."
   - q: "Which London burger won the National Burger Awards 2026?"
-    a: "Honest Burgers, with 'The Honest' — dry-aged beef, thick-cut Wiltshire bacon, beef and onion relish, XL cheese, pickles and diced onion. It is served only at the Smash + Grab site on Liverpool Street, not across the chain. Burger & Beyond came second in the signature round."
+    a: "Honest Burgers, with 'The Honest' — dry-aged beef, thick-cut Wiltshire bacon, beef and onion relish, XL cheese, pickles and diced onion. It launched at the Smash + Grab site on Liverpool Street and ran in every Honest restaurant from 12 May to 15 June 2026 at £15. Burger & Beyond came second in the signature round."
   - q: "Do I need to book a table for a burger in London?"
-    a: "Mostly no. Bleecker, Supernova, Jupiter Burger, Manna and the market stalls are walk-in only. The exceptions are restaurants rather than burger shops: Dove and Vesper make about ten a service and go early, Blacklock and Dover Street Counter take bookings, and Burger & Lobster is bookable too. One Club Row is the hard one to book — try its walk-in light box outside, or a lunch slot."
+    a: "Mostly no. Dumbo and Chuck's take no reservations, and Bleecker, Supernova, Manna and Jupiter Burger are counters. The exceptions are restaurants rather than burger shops: Dove, Blacklock, Dover Street Counter, Burger & Beyond, Heard, Black Bear's restaurants and Burger & Lobster all take bookings."
   - q: "Where can I get a cheap burger in London?"
-    a: "Jupiter Burger at Netil Market, Manna inside Arcade Food Hall, Mother Flipper at Brockley Market and Buk in Camden all come in well under £15. Honest Burgers and Beer + Burger Store are the cheapest of the sit-down options."
+    a: "In November 2026 Supernova's two cheeseburgers are £10 each, Manna's single smash burger is £10.90 and its double £13.90, and Beer + Burger Store's single cheeseburger, with fries, is £12."
   - q: "What is a smash burger, and is that all London does now?"
-    a: "A thin patty pressed hard onto a hot surface so the crust caramelises across the whole face. It dominates — Supernova, Manna, Jupiter, Dumbo, Bake Street and Chuck's are all smash. The counterweight is the thick dry-aged patty: Dove, Vesper and Blacklock cook that instead, and they are the ones worth booking."
+    a: "A thin patty pressed hard onto a hot surface so the crust caramelises across the whole face. It dominates — Supernova, Manna, Jupiter, Dumbo, Bake Street, Chuck's and Heard are all smash. The counterweight is the thick dry-aged patty: Dove and Blacklock cook that instead, and they are the ones worth booking."
 heroImage: "../../assets/articles/best-burgers-london/patty-and-bun.jpg"
 heroImageAlt: "A cheeseburger with a slice of melted cheese, pink pickled onion and lettuce in a glazed bun, next to a metal bucket of thick-cut chips"
 ---
@@ -30,7 +31,7 @@ London's burgers come in two shapes: the **smash**, a thin patty pressed hard on
 
 Every restaurant below is ranked by **how many independent awards, critics and reviewers named it**, with the judged award weighted above the press and the press above the listings sites. Where they disagree, it gets its own section.
 
-> 💡 **The Short Version:** **Bleecker** and **The Plimsoll** are level at the top on seven sources each. **Honest Burgers** won the National Burger Awards 2026 — but only at one branch. **Supernova** in Soho runs a 25-word menu. **Dove** makes ten burgers a night and stops. And **Jupiter Burger** at Netil Market sells two burgers and nothing else.
+> 💡 **The Short Version:** **Bleecker** and **The Plimsoll** are level at the top on seven sources each. **Honest Burgers** won the National Burger Awards 2026 with a burger that launched at one branch. **Supernova** in Soho sells two cheeseburgers at £10 each. **Dove** serves a 50-day dry-aged burger with gorgonzola. And **Jupiter Burger** at Netil Market is a hatch with a short menu.
 
 > 📊 **The evidence behind this guide.**
 > **9 sources carrying 110 citations** across **49 named burgers**. **24 are named by two or more independent sources; 6 carry a dated award.**
@@ -41,13 +42,13 @@ Every restaurant below is ranked by **how many independent awards, critics and r
 
 | If you are near… | Where to eat |
 | --- | --- |
-| **Soho & Fitzrovia** | Supernova, Heard, Manna, Chuck's, Fat Hippo |
+| **Soho & Fitzrovia** | Supernova, Heard, Manna, Chuck's |
 | **Mayfair & Victoria** | Dover Street Counter, Hanbaagaasuuteeki |
 | **Shoreditch & Spitalfields** | Burger & Beyond, Dumbo, Blacklock, One Club Row |
 | **Hackney & London Fields** | Bake Street, Jupiter Burger, Lagom (Dalston) |
 | **North London** | The Plimsoll (Finsbury Park), Bolland & Crust (Tottenham) |
 | **West London** | Dove (Notting Hill), GOAT Burger (Knightsbridge) |
-| **South London** | Mother Flipper (Brockley), Baba G's (Brixton) |
+| **South London** | Mother Flipper (Brockley Market), Baba G's (Brixton) |
 | **Multiple sites** | Bleecker, Honest Burgers, Patty & Bun, MEATliquor, Burger & Lobster, Beer + Burger Store |
 
 **Price guide:** **£** under £15 a head · **££** £15–£30 · **£££** £35+.
@@ -68,11 +69,11 @@ Two restaurants sit level at the top on seven sources each. **Bleecker** is a bu
 
 **The only name here that appears on every kind of list**: the award shortlist, the critics, the listings sites and the tourist board.
 
-The menu is tiny: **a cheeseburger, a double, a bacon double, and a blue cheeseburger**, on dry-aged beef with a crust from a hard sear. There is no lettuce or tomato. The **Bacon Double** is what it took to the National Burger Awards 2026 final.
+The menu is short: **a cheeseburger, a bacon cheeseburger, a double, a bacon double, a blue burger and a plant-based Symplicity burger**, on beef aged at least 40 days from UK native breeds. The cheeseburgers come with onion and house sauce and no lettuce or tomato. The **Bacon Double Cheeseburger** is what it took to the National Burger Awards 2026 final.
 
-Add a malted shake to cut through the salt and fat. The shops are counters and paper, no ceremony.
+Add a shake (vanilla, cherry, Oreo or chocolate), made with Bleecker's soft serve, to cut through the salt and fat. The shops are counters and paper, no ceremony.
 
-**££, walk-in, no bookings.** Victoria, Soho and Baker Street among others; queues move because the kitchen makes four things.
+**££, walk-in, no bookings.** Nine London sites, including Victoria, Soho and Baker Street. The beef is halal at Westfield, Baker Street, Soho, Victoria and Camden.
 
 ### The Plimsoll, Finsbury Park
 
@@ -88,7 +89,7 @@ The **Dexter cheeseburger** is the order: a Dexter beef patty, diced onion, pick
 
 The pub also cooks a seasonal menu, so this is a night out rather than a counter stop.
 
-**££, and it does not take bookings for the burger** — turn up, put your name down, drink while you wait. Busiest from seven and at weekends.
+**££.** The pub is at 52 St Thomas's Road.
 
 ### Honest Burgers, Liverpool Street and across London
 
@@ -98,9 +99,9 @@ The pub also cooks a seasonal menu, so this is a night out rather than a counter
 
 *Honest's cheeseburger.*
 
-**The 2026 National Burger Awards winner**, and the winning burger is served at one address.
+**The 2026 National Burger Awards winner**, with a burger that launched at one address.
 
-**The Honest** took the National Burger Awards outright: dry-aged beef from the company's own butchery, thick-cut Wiltshire bacon, a beef and onion relish, XL cheese, house pickles and diced onion. **It is on the menu only at the Smash + Grab site on Liverpool Street**, not at the chain's other branches, so ordering it elsewhere does not get you the winner.
+**The Honest** took the National Burger Awards outright: dry-aged beef from the company's own butchery, thick-cut Wiltshire bacon, a beef and onion relish, XL cheese, house pickles and diced onion. **It launched at the Smash + Grab site on Liverpool Street**, and ran in every Honest restaurant from 12 May to 15 June 2026 at £15, rosemary salted chips included. Ask at a branch whether it is still on.
 
 The other branches each run a **local special**, changed regularly: Borough Market has done Brindisa chorizo and raclette, Covent Garden Lincolnshire Poacher with bourbon barbecue sriracha and crispy onions. Rosemary salted chips come with everything.
 
@@ -136,13 +137,11 @@ The smash burgers the sources agree on.
 
 *Supernova's House Cheeseburger.*
 
-**A 25-word menu.** It went viral on the shortness of the offer.
+**A short menu.** Two cheeseburgers at £10 each, the Classic with mustard and ketchup and the House with house sauce, both two beef patties with American cheese, onions and pickles. Fries are £4, cheese sauce £2 and a sundae £5 (November 2026).
 
-The **House Cheeseburger** is a smashed patty with house sauce, and the crust comes off so lacy at the edges that The Infatuation compared it to a doily. Hand-cut fries come beside it.
+The **House Cheeseburger** crust comes off so lacy at the edges that The Infatuation compared it to a doily.
 
-The room is small and pale, closer to a coffee bar than a burger joint, and it does takeaway.
-
-**££, walk-in.** Soho, and it queues from about half past twelve.
+**££, walk-in.** Soho, 25 Peter Street, open 11.30am to 11pm every day, with breakfast served until 11.30am. There are also sites in South Kensington and Mayfair.
 
 ### Manna, Soho
 
@@ -154,9 +153,9 @@ The room is small and pale, closer to a coffee bar than a burger joint, and it d
 
 **A smash burger counter inside Arcade Food Hall**, straight up from the Tottenham Court Road ticket hall.
 
-The burger is **heavy on cheese, with pickles and diced onion** on a thin, crisp-edged patty. There is a Nashville hot chicken version alongside it.
+The **Classic Smash** is a thin, crisp-edged patty with American cheese, mustard, ketchup, mayo, pickles and diced onion: £10.90 single, £13.90 double. Nashville hot tenders and a vegan burger sit alongside it, and most of the menu is halal.
 
-Everyone you are with can eat something different, nobody has to book, and a good burger costs under a tenner.
+Everyone you are with can eat something different, and nobody has to book.
 
 **£, walk-in, food hall hours.** Order at the counter, sit anywhere.
 
@@ -170,11 +169,11 @@ Everyone you are with can eat something different, nobody has to book, and a goo
 
 **A stall at Netil Market styled as a retro diner**, from the team behind Dom's Subs.
 
-**Two burgers on the menu and nothing else.** The cheeseburger is a well-seasoned smashed patty on a Martin's potato roll, small enough to eat one-handed round the market, with hand-cut fries if you want to stop.
+**A short menu built around the cheeseburger**: a smashed patty in a soft potato roll, small enough to eat one-handed round the market.
 
 Netil Market is a small yard of traders beside Broadway Market.
 
-**£, walk-in, and market hours only**: it is not open every day, so check before travelling.
+**£, walk-in.** Open noon to 7pm Sunday to Wednesday and noon to 9pm Thursday to Saturday.
 
 ### Dumbo, Shoreditch
 
@@ -190,7 +189,7 @@ The smashburgers have **juicy, crispy-edged patties with American cheese, onions
 
 Minimal room, quick turnover, a queue that moves.
 
-**£, walk-in.** Shoreditch.
+**£, walk-in, and no reservations.** 119 Bethnal Green Road, open noon to 10.30pm every day. There is a second site on Berwick Street in Soho.
 
 ### Bake Street, Hackney
 
@@ -202,9 +201,9 @@ Minimal room, quick turnover, a queue that moves.
 
 **A bakery and all-day café whose burger is on three critics' lists.**
 
-The smashburger is a **weekend-only item**, and the **Nashville hot chicken** is the alternative when it is on.
+The kitchen runs **Wednesday to Sunday, 11am to 3pm**, with a smashburger and Nashville hot chicken on the menu. There is no indoor seating.
 
-**££, walk-in, and check the day**: the burger is weekends only.
+**££, walk-in, and no reservations.** 58 Evering Road, Stoke Newington. The café opens Tuesday to Friday 8am to 4pm and Saturday and Sunday 9am to 4pm.
 
 ### Chuck's, Fitzrovia
 
@@ -214,11 +213,11 @@ The smashburger is a **weekend-only item**, and the **Nashville hot chicken** is
 
 *Chuck's smash burger.*
 
-**A candlelit den with a natural wine list that also makes a smash burger.**
+**A neighbourhood bar attached to Carousel, at 23 Charlotte Street, serving smash burgers with natural wine and cocktails.**
 
-The signature smashburger comes with **heavily charred edges on a fluffy potato bun**, and the kitchen has a **no-modifications policy**: it arrives as built or not at all.
+The signature smashburger is a single patty with crispy edges, cheddar, pickles, white onion and house sauce on a potato roll, and the kitchen has a **no-modifications policy**: it arrives as built or not at all.
 
-**££, walk-in.** Small, in Fitzrovia.
+**££, walk-ins only.** Served from 5pm until late, Tuesday to Saturday.
 
 ### Hanbaagaasuuteeki, Victoria
 
@@ -232,7 +231,7 @@ The signature smashburger comes with **heavily charred edges on a fluffy potato 
 
 Smash patties go into **fluffy potato buns with Japanese, Korean, Thai and Chinese flavours**.
 
-**££, walk-in, open daily 11.30am to 11pm.**
+**££, walk-in.**
 
 ---
 
@@ -246,11 +245,11 @@ A thick, dry-aged patty cooked pink. These are restaurants that make a burger, n
 
 *£££ · Notting Hill · book ahead · Cited by 4 sources*
 
-**Ten burgers a service, and when they are gone they are gone.**
+**A burger on the menu of a Notting Hill restaurant.**
 
-The patty is **50-day dry-aged British beef made from bavette offcuts, seared in beef dripping** for a heavy crust over a pink centre, then finished with **Lyonnaise onions cooked in butter and champagne and a layer of melted gorgonzola**. It is very rich; The Infatuation recommends splitting it.
+The patty is **dry-aged for 50 days and finished with gorgonzola**; reviewers also describe bavette offcuts seared in beef dripping and Lyonnaise onions cooked in butter and champagne. It is very rich, and Dove's own sample menu recommends one between two, at an £18-a-head supplement.
 
-**£££ and you must book**, early in the service. Just off Portobello Road; the rest of the menu is modern European.
+**£££.** Book through SevenRooms, or join the walk-in waitlist. 31 Kensington Park Road, just off Portobello Road, open for dinner Tuesday to Saturday and for lunch Thursday to Sunday.
 
 ### Blacklock, Shoreditch and across London
 
@@ -258,9 +257,9 @@ The patty is **50-day dry-aged British beef made from bavette offcuts, seared in
 
 **A chop house whose burger critics rate above most burger restaurants.**
 
-Inside a soft sesame bun: a juicy patty, **sliced gherkins, onions caramelised in vermouth and a mild sriracha-laced burger sauce**, with **beef-dripping fries** beside it. The rest of the menu is chops over charcoal in a warehouse room, plus a Sunday roast.
+The menu lists it as **a double cheeseburger "Blacklocked" with onions caramelised in vermouth**, £14. The rest of the menu is chops over charcoal in a former furniture factory, plus a Sunday roast.
 
-**£££ and it books ahead**, particularly at weekends. Several London sites; Rivington Street is the Shoreditch one.
+**Book ahead, particularly at weekends** ([Shoreditch reservations](https://theblacklock.com/shoreditch-reservations/)). Several London sites; Rivington Street is the Shoreditch one.
 
 ### Dover Street Counter, Mayfair
 
@@ -268,9 +267,9 @@ Inside a soft sesame bun: a juicy patty, **sliced gherkins, onions caramelised i
 
 **An upmarket Mayfair diner that took its plain cheeseburger to the National Burger Awards final.**
 
-The burger is **ketchup, mustard and pickles on a golden brioche bun**, with **late-night service**.
+The cheeseburger is **a beef patty with American-style cheese, pickles, ketchup and mustard**, £16. The counter opens at noon every day and serves non-stop until late.
 
-**£££, book ahead.** Dover Street.
+**£££, and reservations are available.** Dover Street.
 
 ### Burger & Beyond, Shoreditch and Borough Yards
 
@@ -282,11 +281,11 @@ The burger is **ketchup, mustard and pickles on a golden brioche bun**, with **l
 
 **Second in the 2026 National Burger Awards**, and the most-cited name here after the top two.
 
-The **Bacon Butter Burger** is what it entered and what to order: a dry-aged patty, **double American cheese, crispy pancetta, burnt butter mayo and onion**. Beyond it, the **Bougie Burger** with marrownaise and beef-fat onions, and a **Rice Krispie fried chicken burger**.
+The **Bacon Butter Burger** is what it entered and what to order: a dry-aged patty, **double American cheese, crispy pancetta, burnt butter mayo and onion**, £14 single or £18 double (October 2026). Beyond it, the **Bougie Burger** (£22) with two patties, marrownaise and beef-fat onions, and a **Krispie fried chicken burger** with miso maple butter.
 
-Order the **dirty tots** — tater tots under bone marrow gravy — rather than fries.
+Order the **signature tots** — £8.50, with buffalo hot sauce, ranch, parmesan and bacon — rather than fries.
 
-**££, walk-in at Shoreditch**, and the beef is dry-aged, grass-fed and native breed.
+**££, and every site takes bookings**: Shoreditch, Soho, Borough Yards and Brighton. The beef is native rare breed, dry-aged on the bone for at least 40 days.
 
 ### Black Bear Burger, Shoreditch, Brixton and Exmouth Market
 
@@ -298,9 +297,9 @@ Order the **dirty tots** — tater tots under bone marrow gravy — rather than 
 
 **The 2025 national champion**, still named by five sources.
 
-The **Miso Bacon Burger** is the one that won: dry-aged beef under **miso butter mayo and smoked bacon**. The **double black and blue** is the other order — dry-aged beef, cheese, smoked bacon, blue cheese sauce and onions. Add the wings; several sources insist on it.
+The **Double Miso Bacon Burger** is the one that won (£16.90): two 45-day-aged British beef patties with cheese, smoked bacon, onion and miso butter mayo. The **Black & Blue** is the other order — dry-aged beef, cheese, smoked bacon, blue cheese sauce and onions. Add the buffalo and blue cheese wings; several sources insist on it.
 
-**££, walk-in.** Sites in Shoreditch, Brixton and Exmouth Market among others.
+**££.** Three restaurants that take bookings — Brixton Village, Exmouth Market and Westfield — and food-hall counters at Boxpark Shoreditch, Camden, Canary Wharf, Paddington, Victoria and Oxford Street.
 
 ### Heard, Soho and Borough
 
@@ -312,21 +311,19 @@ The **Miso Bacon Burger** is the one that won: dry-aged beef under **miso butter
 
 **Founded by the two-Michelin-starred chef Jordan Bailey.**
 
-Six burgers, all on **British beef from regenerative farms**, in **butter-toasted roast potato buns**. Wine or beer to match.
+Seven burgers at £13 to £15, mostly double smash patties, on **British beef from a cooperative of regenerative farms**, in **butter-toasted roast potato buns**. Each is paired with a beer and a wine on the menu.
 
-**££, walk-in.** Soho and Borough.
+**££, walk-ins welcome and tables bookable.** Soho (31 Foubert's Place, noon to 10pm every day), Borough (Flat Iron Square) and Covent Garden (Wellington Street).
 
 ---
 
 ## Cheap, quick and at a market
 
-* **Mother Flipper, Brockley** — *£ · Cited by 2 sources.* Started as a van, now a permanent Brockley site. The **Candy Bacon Flipper** is bacon fried in maple syrup with ketchup, mustard, lettuce, red onion, pickle and American cheese. **The van still trades at Brockley Market every Saturday, 10am to 2pm.**
-* **Beer + Burger Store, King's Cross and east London** — *£ · Cited by 3 sources.* Craft ale alongside a double patty cheeseburger, a monthly special, kids' meals and a vegan burger on two pea protein patties. Order the dipping gravy.
-* **Baba G's, Brixton** — *£ · Cited by 2 sources.* Indian-spiced burgers out of Brixton, on both Eater's and Hot Dinners' lists.
-* **Lucky Chip, Islington** — *£ · Cited by 2 sources.* A long-running residency operation, at the Old Queen's Head.
-* **Lagom, Dalston** — *££ · Cited by 4 sources.* A kitchen inside The Three Compasses doing a **smashburger with dill pickle slaw**, plus fried chicken and lamb. Pub setting, walk-in.
-* **Buk, Camden** — *£ · Cited by 1 source.* Thin patty, double American cheese, chilli house sauce and caramelised onion. **Halal.**
-* **Burnt Smokehouse, Leyton** — *£ · Cited by 1 source.* Double patty smashburger with caramelised onions and dill pickles, communal seating by the station. **Halal.**
+* **Mother Flipper, Brockley Market** — *£ · Cited by 2 sources.* Started as a van in 2012. The permanent Coulgate Street restaurant has closed, and Mother Flipper now caters events and **trades at Brockley Market, in the Lewisham College car park, every Saturday from 10am to 2pm.**
+* **Beer + Burger Store, King's Cross** — *£ · Cited by 3 sources.* Craft ale alongside burgers that come with fries: a single cheeseburger is £12, a double £15.50, and the French Dip comes with a side of dipping gravy at £18.50. There is a monthly guest burger, a kids' burger with fries at £7.50 and a vegan burger. The King's Cross store, 1 York Way, takes bookings; Dalston and Willesden Green are delivery only.
+* **Baba G's, Brixton** — *£ · Cited by 2 sources.* Stacked lamb patties with Indian spicing, the Bhangra Burger, eaten in at Pop Brixton and at Vinegar Yard in London Bridge, with a takeaway stall in Camden. On both Eater's and Hot Dinners' lists.
+* **Lucky Chip, Shoreditch and Battersea** — *£ · Cited by 2 sources.* A long-running burger residency operation, now cooking out of pubs at 2 Paul Street in Shoreditch and 51 Lavender Gardens in Battersea.
+* **Lagom, Dalston** — *££ · Cited by 4 sources.* A kitchen inside The Three Compasses, 99 Dalston Lane, doing a **smashburger**, plus a lamb burger and a fried chicken bun. The kitchen runs Tuesday to Friday 4pm to 10pm, Saturday noon to 10pm and Sunday noon to 8pm, and is closed on Monday. Tables can be booked.
 
 ![A Mother Flipper cheeseburger held in one hand: a thick beef patty with melted American cheese, pickles, shredded lettuce, ketchup and mustard in a glossy sesame bun](../../assets/articles/best-burgers-london/mother-flipper.jpg)
 
@@ -340,10 +337,6 @@ Six burgers, all on **British beef from regenerative farms**, in **butter-toaste
 
 *Lagom's smashburger at The Three Compasses.*
 
-![A double cheeseburger with melted cheese in a sesame bun, beside thick-cut chips and a bottle of Coca-Cola, with a sign for Buk Burger's Instagram handle on the wall behind](../../assets/articles/best-burgers-london/buk-camden.jpg)
-
-*Buk's double patty.*
-
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-burgers-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
@@ -352,11 +345,10 @@ Six burgers, all on **British beef from regenerative farms**, in **butter-toaste
 
 Named by the listings sites rather than the critics.
 
-* **Patty & Bun** — *££ · Cited by 2 sources.* Started as a 30-seat Marylebone room. Its Marylebone, Soho, Liverpool Street and Battersea restaurants closed at the end of March 2026; the restaurants left are Canary Wharf and Brighton, with counters at Swingers on Oxford Street, Lane7 in Victoria and the Leyton Star pub. Order **The Don**, or the **Ari Gold** with red leicester.
-* **MEATliquor** — *££ · Cited by 2 sources.* The **Dead Hippie** with its secret sauce is the fan order. Good vegan options, including impossible nuggets and a black bean chilli dog.
-* **Burger & Lobster** — *£££ · Cited by 2 sources.* The **B&L burger** with Nebraskan beef and Atlantic lobster, the most expensive burger in this guide: burger, lobster or lobster roll, all at one price, with the sides included. Bookable.
-* **Dirty Bones, Carnaby, Soho and Shoreditch** — *££ · Cited by 1 source.* The **Mac Daddy** is topped with pulled beef rib and mac and cheese.
-* **Fat Hippo, Soho** — *£ · National Burger Awards 2026 London finalist.* Entered **The Lovue Loot**. Won the plant-based Burger of the Year in 2025.
+* **Patty & Bun** — *££ · Cited by 2 sources.* Started as a 30-seat Marylebone room. The restaurant left is Canary Wharf, and the menu is also served at partner pubs and venues: the Star of Kings on York Way, the Leyton Star, the Star of Liverpool Street on Middlesex Street, the Crown and Castle on Kingsland Road and Swingers on John Prince's Street. Order **The Don**, or the **Ari Gold** cheeseburger.
+* **MEATliquor** — *££ · Cited by 2 sources.* The **Dead Hippie** (£14.25), with its own sauce, is the fan order. Good vegan options, including impossible nuggets and a black bean chilli dog.
+* **Burger & Lobster** — *£££ · Cited by 2 sources.* Burgers, lobster and lobster rolls, at nine London restaurants. Bookable.
+* **Dirty Bones, Soho and Oxford Street** — *££ · Cited by 1 source.* New York-inspired comfort food and cocktails. Soho is at 14 Denman Street, takes bookings and is card only.
 * **SoBe Burger, Walthamstow** — *£ · National Burger Awards 2026 London finalist.* Entered a **Double Bacon Black Garlic**.
 
 ![A cheeseburger with a slice of melted cheese, pink pickled onion and lettuce in a glazed bun, next to a metal bucket of thick-cut chips](../../assets/articles/best-burgers-london/patty-and-bun.jpg)
@@ -375,10 +367,6 @@ Named by the listings sites rather than the critics.
 
 *Dirty Bones' cheeseburger.*
 
-![A tall burger held in two hands, with a dark-seared double beef patty, crispy fried chicken pieces, bacon, pickled onion and a pale sauce spilling from a toasted bun](../../assets/articles/best-burgers-london/fat-hippo.jpg)
-
-*Fat Hippo's stacked burger.*
-
 ![A SoBe Burger double smash burger on black-and-white patterned paper: two crisp, ragged-edged patties under melted cheese, pickles and an orange sauce in a glossy brioche bun](../../assets/articles/best-burgers-london/sobe-burger.jpg)
 
 *SoBe's double smash.*
@@ -387,11 +375,11 @@ Named by the listings sites rather than the critics.
 
 ## Booking, and what to know
 
-* **Almost nothing here needs a booking.** Bleecker, Supernova, Manna, Jupiter, Dumbo, Chuck's, Bake Street and every market stall are walk-in only.
-* **Four places need one:** **Dove** and **Vesper** make roughly ten burgers a service and sell out early; **Blacklock** and **Dover Street Counter** are restaurants first. **One Club Row** is hard to book — it runs a walk-in light box outside, or try a lunch slot.
-* **The award-winning burger is at one address.** "The Honest" is served at Honest Burgers' Smash + Grab on Liverpool Street and nowhere else.
-* **Check the day before travelling** for **Bake Street** (burger at weekends only), **Jupiter Burger** (market hours) and **Mother Flipper's** Saturday van at Brockley Market.
-* **Halal:** **Buk** in Camden and **Burnt Smokehouse** in Leyton are both halal.
+* **Almost nothing here needs a booking.** Dumbo, Chuck's and Bake Street say outright that they take no reservations, and Bleecker, Supernova, Manna and Jupiter are counters.
+* **These are restaurants first and take bookings:** **Dove**, **Blacklock**, **Dover Street Counter**, **Burger & Beyond**, **Heard** and **Black Bear's** restaurants.
+* **The award-winning burger started at one address.** "The Honest" launched at Honest Burgers' Smash + Grab on Liverpool Street and ran in every Honest restaurant from 12 May to 15 June 2026.
+* **Check the day before travelling** for **Bake Street** (kitchen Wednesday to Sunday, closed Monday), **Chuck's** (Tuesday to Saturday evenings) and **Mother Flipper**, which trades only on Saturdays at Brockley Market.
+* **Halal:** most of **Manna's** menu is halal, **Bleecker's** beef is at Westfield, Baker Street, Soho, Victoria and Camden, and **Heard** serves halal beef on request.
 
 ---
 
