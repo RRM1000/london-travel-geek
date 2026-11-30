@@ -5,7 +5,7 @@ description: "Eurostar wants you inside St Pancras 75 minutes before departure a
 heroImage: "../../assets/articles/kings-cross-area-guide/coal-drops-yard-roofs.jpg"
 heroImageAlt: "Coal Drops Yard's curved zinc kissing-roof sweeping up to meet the glass-walled upper level, with a cast-iron gasholder frame and glass apartments behind, crowds on the railed walkway above brick arches and a busy plaza with market stalls below"
 publishedAt: 2026-07-07
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -18,7 +18,7 @@ faq:
   - q: "How early do you need to get to St Pancras for the Eurostar?"
     a: "Eurostar's own recommendation for London St Pancras is 75 minutes before departure on a Eurostar Standard or Eurostar Plus ticket, 45 minutes on Eurostar Premier and 60 minutes if you have booked accessible travel. The ticket gates close 30 minutes before departure on Standard, Plus and accessible bookings, and 15 minutes on Premier. Boarding is announced around 20 minutes before the train leaves. The gate-closing time is a hard stop, not a guideline."
   - q: "Which King's Cross hotel is closest to the Eurostar?"
-    a: "St Pancras London is inside the terminus building itself, and its suites include a Seat to Suite service with Eurostar on 72 hours' notice. After that, The Megaro on Belgrove Street and The Standard on Argyle Street are both about two minutes' walk, and Kabannas is directly across Euston Road. Point A on Gray's Inn Road is 0.3 km, which its own FAQ puts at six to eight minutes on foot."
+    a: "St Pancras London is inside the terminus building itself, and its suites include a Seat to Suite service with Eurostar on 72 hours' notice. After that, The Standard on Argyle Street is about two minutes' walk, and Kabannas is directly across Euston Road. Point A on Gray's Inn Road is 0.3 km, which its own FAQ puts at six to eight minutes on foot."
   - q: "Can you get to Heathrow from King's Cross in the middle of the night?"
     a: "On Friday and Saturday nights, yes. The Piccadilly line Night Tube runs through King's Cross St Pancras all the way to Heathrow Terminals 2 and 3 and Terminal 5 — Terminal 4 is not served overnight. The Victoria line also runs all night here. The Northern line Night Tube does not: it runs via Charing Cross and misses King's Cross entirely, which catches people out."
   - q: "Is King's Cross safe to stay in now?"
@@ -33,15 +33,19 @@ The timings are what decide it. **Eurostar asks Standard and Plus passengers to 
 
 What you give up is the neighbourhood. **The hotels are on the Euston Road side of the stations, and the part of King's Cross people actually visit is on the other side** — Granary Square, the fountains, Coal Drops Yard and Gasholder Park, all about ten minutes north of the concourse. Book near the platform and walk.
 
-> 💡 **The Short Version:** **St Pancras London** at about £350 is the only hotel inside the terminus, and the Chambers rooms are the ones in the actual 1873 building. **The Standard** at about £249 is the design answer, in a Brutalist council annexe with a red lift running up the outside. **The Megaro** at about £180 is the independent, two minutes from the platform, and its cheaper Essential rooms are *bigger* than its design ones. **Point A** at about £95 is the budget option, 0.3 km from both stations. **Kabannas** — the former YHA St Pancras, under a new operator — starts at £50 for a pod. And if you would rather not pay for the address, **Bloomsbury** is ten minutes' walk south and cheaper on every tier — **[Generator London](hotel:generator-london)** is £26 a bed.
->
-> **Three picks:** [Generator London](hotel:generator-london) (about £26 a bed, a party hostel) · [Zedwell Tottenham Court Road](hotel:zedwell-tottenham-court-road) (£81 to £206, windowless private room) · [Treehouse Hotel London](hotel:treehouse-hotel-london) (about £250, top-floor views, Victoria line).
+> 💡 **The Short Version.**
+> - **Inside the terminus:** **St Pancras London**, about £350 a night, is the only hotel inside the station, and the Chambers rooms are the ones in the actual 1873 building.
+> - **The design answer:** **The Standard**, about £249, is in a Brutalist council annexe with a red lift running up the outside, two minutes from St Pancras.
+> - **A train you cannot miss:** **Point A**, about £95, is 0.3 km from both stations. Breakfast starts at 07:00 at weekends, too late for an early Eurostar.
+> - **A pod from £50:** **Kabannas**, the former YHA St Pancras under a new operator, is directly across Euston Road.
+> - **Cheaper on every tier:** **Bloomsbury**, ten minutes' walk south. [Generator London](hotel:generator-london) is about £26 a bed, and [Zedwell Tottenham Court Road](hotel:zedwell-tottenham-court-road) is £81 to £206 for a windowless private room.
+> - **Somewhere quieter:** [Treehouse Hotel London](hotel:treehouse-hotel-london) in Marylebone, about £250, has top-floor views and is on the Victoria line.
 
 ## Which part of King's Cross and St Pancras
 
 The name covers two mainline stations, a Tube station serving six lines, and a redeveloped goods yard to the north.
 
-**Euston Road, Argyle Street and Belgrove Street** — the frontage facing the stations across the traffic — is where St Pancras London, The Standard, The Megaro and Kabannas sit. You are two minutes from a platform, on a main road. Ask for a room at the back.
+**Euston Road, Argyle Street and Belgrove Street** — the frontage facing the stations across the traffic — is where St Pancras London, The Standard and Kabannas sit. You are two minutes from a platform, on a main road. Ask for a room at the back.
 
 **Gray's Inn Road and King's Cross Road**, running south-east, is the cheaper end: hostels, Point A, ordinary shops, and about ten minutes on foot to the concourse.
 
@@ -82,20 +86,6 @@ The entry grade is the **Standard King Interior**, an interior room. Dogs stay f
 ![A suite at The Standard, London, with a curved floor-to-ceiling window bay, a built-in window seat and doors opening onto a private terrace](../../assets/articles/where-to-stay-kings-cross/the-standard-london-suite.jpg)
 
 *A suite at The Standard, London.*
-
-### The Megaro — two minutes from the platform, and the cheaper rooms are bigger
-
-*About £180 · 1 Belgrove Street, WC1H 8AB · King's Cross and St Pancras both 2 min*
-
-An independent hotel with a mural covering its whole front, two minutes from both concourses by its own measure. **Six room themes**, from a red-and-gold Pop Diva suite to corner suites fitted out by Diesel.
-
-A **Signature Design Room is 20–23 sq m** and a **Megaro Essential is 23–30 sq m**, so the cheaper grade is the larger. Above them the **Megaro XL runs to 35 sq m** — near enough double the 18 sq m a Standard room gets you at Broadwick Soho for two and a half times the money, as our [Soho and West End guide](/articles/where-to-stay-soho-west-end/) sets out. Book the Essential unless you came for the theming.
-
-Downstairs, **Spagnoletti** serves Italian from breakfast through to dinner and **Hokus Pokus** is a basement cocktail bar done as a Victorian apothecary. The hotel is dog friendly, and massages, facials and personal training can be booked into the room through the concierge.
-
-![A themed room at the Megaro, with a metallic flight-case style headboard, hanging globe lights and a lava lamp on the nightstand](../../assets/articles/where-to-stay-kings-cross/the-megaro-room.jpg)
-
-*One of the Megaro's themed rooms.*
 
 ### Point A Hotel King's Cross — the sensible booking for a train you cannot miss
 
@@ -169,7 +159,7 @@ Book the night before the train here, and the rest of the trip elsewhere.
 
 **Booking Office 1869**, in the station's original 1869 ticket hall, serves seven days a week from 7am until late, with drinks and snacks from noon onwards and a DJ on Saturdays from 9pm. It takes non-residents, so it works whether or not you are staying upstairs.
 
-**The Library Lounge at The Standard** runs to midnight Sunday to Wednesday and 2am Thursday to Saturday, and its bar, Double Standard, to 1am at the end of the week. **Hokus Pokus** under The Megaro is a late bar by design. **Point A** sells snacks and drinks around the clock, alcohol from 11am, and its luggage room shuts at midnight. **Kabannas** is staffed 24 hours.
+**The Library Lounge at The Standard** runs to midnight Sunday to Wednesday and 2am Thursday to Saturday, and its bar, Double Standard, to 1am at the end of the week. **Point A** sells snacks and drinks around the clock, alcohol from 11am, and its luggage room shuts at midnight. **Kabannas** is staffed 24 hours.
 
 Arriving at 11pm into a hotel two minutes from the platform means no Tube and no bus.
 

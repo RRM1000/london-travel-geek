@@ -5,7 +5,7 @@ description: "The best area to stay in London depends on the trip: Covent Garden
 heroImage: "../../assets/articles/best-areas-to-stay-in-london/covent-garden-piazza-aerial.jpg"
 heroImageAlt: "Covent Garden piazza seen from above in late afternoon light: the glass-roofed market building and its colonnade, cafe umbrellas and crowds on the cobbles below, and central London rooftops stretching away behind"
 publishedAt: 2026-09-08
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
 reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
@@ -462,7 +462,7 @@ Most people staying here are here for a train. The Eurostar leaves from St Pancr
 
 **The hotels are on the Euston Road side of the stations, and the part of King's Cross people visit is on the other side**: Granary Square, Coal Drops Yard and Gasholder Park, about ten minutes north of the concourse. Hotels on Euston Road face the busiest road in the area, so ask for a room at the back. **There is no Elizabeth line here**; Farringdon, one stop east, is the fix.
 
-St Pancras London is the only hotel inside the terminus, at about £350. The Megaro is about £180, two minutes from the platform, and Point A is about £95. Kabannas, the former YHA St Pancras, starts at £50 for a pod. For cheaper rooms, Bloomsbury is ten minutes' walk south: **[Generator London](hotel:generator-london)** is about £26 a bed and **[Zedwell Tottenham Court Road](hotel:zedwell-tottenham-court-road)** is £81 to £206 for a windowless private room. **[Treehouse Hotel London](hotel:treehouse-hotel-london)**, about £250, has top-floor views and the Victoria line, three stops down.
+St Pancras London is the only hotel inside the terminus, at about £350. Point A is about £95. Kabannas, the former YHA St Pancras, starts at £50 for a pod. For cheaper rooms, Bloomsbury is ten minutes' walk south: **[Generator London](hotel:generator-london)** is about £26 a bed and **[Zedwell Tottenham Court Road](hotel:zedwell-tottenham-court-road)** is £81 to £206 for a windowless private room. **[Treehouse Hotel London](hotel:treehouse-hotel-london)**, about £250, has top-floor views and the Victoria line, three stops down.
 
 ### Paddington: 15 minutes from Heathrow
 
