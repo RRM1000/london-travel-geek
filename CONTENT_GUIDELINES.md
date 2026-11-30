@@ -38,6 +38,7 @@ Every page on the site follows these, whoever writes it: Claude, a Sonnet agent 
 
 ## Facts
 
+- Check the database first. Every place on a page (restaurant, pub, café, hotel, attraction, museum, venue) is looked up in the `places` table before anything else: address, postcode, status, price band, website, branches. It holds about 69,000 London places, so a place missing from it is probably new: only then go to the internet. Menus, hours, prices and booking still come from the operator's own site. A conflict between the two (the database says open, the site lists no locations) is a question for Rob, not a guess either way. Connect with `scripts/db/lib.mjs`, run from the main checkout, where `work/.env` and `work/node_modules` live.
 - Never infer a fact from a name. Read the operator's own page.
 - A supplied photo is evidence about the venue. If it contradicts the copy, check the operator and fix the copy.
 - Give every time-bound claim its date and set `reviewBy` in the frontmatter. `npm run audit:dates` finds claims that have lapsed.
