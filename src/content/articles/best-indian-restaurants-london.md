@@ -585,6 +585,7 @@ Named by the sources but not written up above.
 - 🍕 **[The Best Pizza in London](/articles/best-pizza-london/)**
 - 🏛️ **[Best Areas to Visit in London: Neighbourhood Guide](/articles/best-areas-to-visit-london/)**
 - 🎭 **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**
+- 🛒 **[Asian Supermarkets in London](/articles/asian-supermarkets-london/)**: Taj Stores on Brick Lane and the big warehouses
 - 🍜 **[Soho Area Guide](/articles/soho-area-guide/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
 - ⏱️ **[Three Days in London Itinerary](/articles/three-days-in-london-itinerary/)**

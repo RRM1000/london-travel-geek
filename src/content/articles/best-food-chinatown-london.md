@@ -425,7 +425,7 @@ Order the **tom yam mama noodles** with squid, pork and prawns, and **chicken sk
 
 **The big Chinese supermarket on Gerrard Street**: noodles, sauces, frozen dumplings and dim sum, snacks and teas to take home.
 
-**Open 10am to 9pm daily.**
+**Open 10am to 9pm daily.** For Japan Centre, Seoul Plaza and the warehouses beyond Chinatown, see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
 
 ---
 
@@ -448,6 +448,7 @@ Order the **tom yam mama noodles** with squid, pork and prawns, and **chicken sk
 - 🚶 **[A Walk Through Soho and Chinatown](/articles/soho-chinatown-walk/)**: eleven stops ending on Gerrard Street
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**: good meals under £15 across the city
 - 🌙 **[Late-Night Eating in London](/articles/late-night-eating-london/)**: where the kitchens stay open
+- 🛒 **[Asian Supermarkets in London](/articles/asian-supermarkets-london/)**: Loon Fung's other shops, Japan Centre and the big warehouses
 - 🍴 **[London Food Tours](/articles/london-food-tours/)**: guided walks that include Chinatown
 - 🏮 **[Soho Area Guide](/articles/soho-area-guide/)**: Chinatown in the context of the neighbourhood
 - 🛏️ **[Where to Stay in Soho and the West End](/articles/where-to-stay-soho-west-end/)**: hotels a few minutes' walk away

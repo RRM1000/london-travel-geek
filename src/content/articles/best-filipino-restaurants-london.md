@@ -337,6 +337,7 @@ You can walk the whole thing in ten minutes. **Lutong Pinoy** at 10 Kenway Road 
 - 🍦 **[The Best Ice Cream in London](/articles/best-ice-cream-london/)** — Mamasons and the rest of the ube.
 - 🛒 **[The Best Street Food in London](/articles/best-street-food-london/)**
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
+- 🛒 **[Asian Supermarkets in London](/articles/asian-supermarkets-london/)**: Hoo Hing stocks Filipino products
 - 🕌 **[The Best Halal Restaurants in London](/articles/best-halal-restaurants-london/)**
 - 🎸 **[Camden Area Guide](/articles/camden-area-guide/)** — Bintang, Belly Bistro and Mamasons are all within a few minutes of each other.
 - 🎭 **[Soho Area Guide](/articles/soho-area-guide/)**

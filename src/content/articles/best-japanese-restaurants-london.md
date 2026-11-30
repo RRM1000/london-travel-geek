@@ -372,7 +372,7 @@ Neither sushi counter nor ramen shop: **everyday Japanese home cooking**.
 
 * **Seven Dials Market**, Covent Garden — Japanese counters in a two-floor food hall, for one dish without committing to a restaurant.
 * **Arcade Food Hall** at Centre Point and Battersea Power Station carries several Japanese and Japanese-adjacent counters, generally around £10–£14 a dish.
-* **Japan Centre**, Panton Street — a food shop as much as a restaurant, with a bento and onigiri counter and a Japanese supermarket behind it.
+* **Japan Centre**, Panton Street — a food shop as much as a restaurant, with a bento and onigiri counter and a Japanese supermarket behind it. For its other branches and the other Japanese grocers, see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
 
 #### Worth the money rather than cheap
 

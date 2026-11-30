@@ -280,7 +280,7 @@ On the Korean side: **bibimbap** in a hot stone bowl, where the rice crisps agai
 
 #### Supermarkets and food halls
 
-* **The New Malden Korean supermarkets**: H Mart and the smaller independents along the High Street sell prepared banchan, kimbap and marinated meat to take away, at a fraction of restaurant prices.
+* **The New Malden Korean supermarkets**: H Mart and the smaller independents along the High Street sell prepared banchan, kimbap and marinated meat to take away, at a fraction of restaurant prices. Seoul Plaza has shops in New Malden, Kingston, Golders Green and the West End; see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
 * **Seven Dials Market** and **Arcade Food Hall** in central London both carry Korean counters if you want a single dish without committing to a full table.
 
 #### General rules

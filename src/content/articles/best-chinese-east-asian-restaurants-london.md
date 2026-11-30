@@ -421,5 +421,6 @@ Everything else the Chinese sources carry by two or more independent publication
 - 🍲 **[The Best Hot Pot in London](/articles/best-hot-pot-london/)**
 - 🍛 **[The Best Indian Restaurants in London](/articles/best-indian-restaurants-london/)**
 - 🌿 **[Best Vegetarian and Vegan Restaurants](/articles/best-vegetarian-vegan-restaurants-london/)**
+- 🛒 **[Asian Supermarkets in London](/articles/asian-supermarkets-london/)**: Loon Fung, Wing Yip, Hoo Hing and the Japanese and Korean shops
 - 🍜 **[Soho Area Guide](/articles/soho-area-guide/)**
 - 🎭 **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**

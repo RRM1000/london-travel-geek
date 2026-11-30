@@ -343,6 +343,7 @@ The repertoire is Bangkok-standard: **pad thai, green and red curry, pad krapow*
 - 🍣 **[The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/)**
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
+- 🛒 **[Asian Supermarkets in London](/articles/asian-supermarkets-london/)**: where to buy Thai ingredients
 - 🍜 **[Soho Area Guide](/articles/soho-area-guide/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🪑 **[Eating Alone in London](/articles/eating-alone-london/)**: counters and bars that take a table for one, and how each books

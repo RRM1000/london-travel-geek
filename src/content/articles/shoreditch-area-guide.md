@@ -188,6 +188,7 @@ The **shops along the street are open on Sunday too**: independent ceramics, pri
 | **Smoking Goat** | Thai barbecue | ££ | Shoreditch High Street; walk-in only downstairs |
 | **The Ten Bells** | Historic pub | ££ | Beside Spitalfields, with its Victorian tiling intact |
 | **Brick Lane Sunday food halls** | Street food | £ | Truman Brewery; dozens of traders under cover |
+| **Taj Stores** | Spice grocer | £ | 112 Brick Lane, open 9am to 9pm daily; more in [Asian supermarkets in London](/articles/asian-supermarkets-london/) |
 | **Upmarket, Brick Lane** | Street food | £ | Truman Brewery food hall, Mon–Sat 11am–6pm and Sun 10am–6pm |
 
 **Smokestak** is named by nine of the fifteen sources behind our [barbecue guide](/articles/best-barbecue-london/), more than any other venue, and has a Michelin Bib Gourmand. The brisket goes over English oak for twelve to fourteen hours overnight.
