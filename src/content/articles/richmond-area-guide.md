@@ -3,7 +3,7 @@ title: "Richmond Area Guide: The Park, the River and Richmond Hill"
 seoTitle: "Richmond London Guide: Richmond Park, Deer & the River"
 description: "A complete Richmond guide: the deer in Richmond Park, the protected view from Richmond Hill, the riverside walk to Ham House, and how to reach Kew."
 publishedAt: 2026-08-22
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
 reviewBy: 2027-01-26
 sites:
   - london
@@ -103,7 +103,7 @@ Around the station and George Street: a working high street with chains, a marke
 
 **Richmond station is the hub and it is unusually well connected**: District line, Overground and South Western Railway from Waterloo, all on one platform group. Waterloo is about twenty minutes by train, and the District line about 30 from Earl's Court.
 
-**Eat on Red Lion Street**, two minutes off George Street: **Al Boccon di'vino at 14** serves a no-menu Italian feast where you eat what they cook that day and there is no ordering involved, and **Napoli on the Road at 12** does Neapolitan pizza. **Antipodea at 30 Hill Street** is the all-day Australian for breakfast.
+**Eat on Red Lion Street**, two minutes off George Street: **Al Boccon di'vino at 14** serves a no-menu Italian feast where you eat what they cook that day and there is no ordering involved, and **Napoli on the Road at 12** does Neapolitan pizza.
 
 The Green is two minutes west, the riverside five minutes south, and the park a twenty-minute climb.
 

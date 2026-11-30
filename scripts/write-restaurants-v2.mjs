@@ -12002,7 +12002,7 @@ const rows = [
     source: "Thin-guide backfill 2026-08-19; named across the Richmond guides collected.",
   },
   {
-    ...aus, slug: "antipodea-richmond", name: "Antipodea",
+    ...aus, slug: "antipodea-richmond", name: "Antipodea", status: "closed", statusChecked: "2026-11-30",
     style: "All-day Australian brasserie", specialities: "brunch, coffee",
     venueFormat: "Restaurant", chainType: "mini-chain",
     hood: "Richmond", borough: "Richmond upon Thames", areaGuide: "richmond-area-guide",
@@ -12093,7 +12093,7 @@ const rows = [
 
   // -------------------------------- PADDINGTON --------------------------------
   {
-    ...per, slug: "kateh", name: "Kateh",
+    ...per, slug: "kateh", name: "Kateh", status: "closed", statusChecked: "2026-11-30",
     style: "Persian", specialities: "grill, regional",
     venueFormat: "Restaurant", chainType: "independent",
     hood: "Little Venice", borough: "Westminster", areaGuide: "paddington-area-guide",
@@ -14912,7 +14912,7 @@ const rows = [
     source: "Named by 3 independent domains in data/consensus/filipino.json. Address and price band as published in our own guide, best-filipino-restaurants-london. Location enrichment not yet researched.",
   },
   {
-    ...fil, slug: "kuya-fernando", name: "Kuya Fernando",
+    ...fil, slug: "kuya-fernando", name: "Kuya Fernando", status: "closed", statusChecked: "2026-11-30",
     style: "Filipino", specialities: "regional",
     hood: "Southall",
     address: "443 Uxbridge Road, Southall",

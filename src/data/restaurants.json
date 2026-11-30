@@ -1,7 +1,7 @@
 {
  "generated": "2026-11-20",
- "count": 1032,
- "withCoords": 819,
+ "count": 1028,
+ "withCoords": 816,
  "facets": {
   "cuisine": [
    {
@@ -17,7 +17,7 @@
    {
     "value": "Chinese",
     "slug": "chinese",
-    "count": 84
+    "count": 83
    },
    {
     "value": "Indian",
@@ -72,7 +72,7 @@
    {
     "value": "Filipino",
     "slug": "filipino",
-    "count": 14
+    "count": 13
    },
    {
     "value": "Turkish",
@@ -110,11 +110,6 @@
     "count": 5
    },
    {
-    "value": "Australian",
-    "slug": "australian",
-    "count": 4
-   },
-   {
     "value": "Malaysian",
     "slug": "malaysian",
     "count": 4
@@ -125,13 +120,13 @@
     "count": 4
    },
    {
-    "value": "Caribbean",
-    "slug": "caribbean",
+    "value": "Australian",
+    "slug": "australian",
     "count": 3
    },
    {
-    "value": "Persian",
-    "slug": "persian",
+    "value": "Caribbean",
+    "slug": "caribbean",
     "count": 3
    },
    {
@@ -142,6 +137,11 @@
    {
     "value": "Ethiopian",
     "slug": "ethiopian",
+    "count": 2
+   },
+   {
+    "value": "Persian",
+    "slug": "persian",
     "count": 2
    },
    {
@@ -234,11 +234,6 @@
    {
     "value": "Kings Cross",
     "slug": "kings-cross",
-    "count": 14
-   },
-   {
-    "value": "Paddington",
-    "slug": "paddington",
     "count": 13
    },
    {
@@ -254,6 +249,11 @@
    {
     "value": "Greenwich",
     "slug": "greenwich",
+    "count": 12
+   },
+   {
+    "value": "Paddington",
+    "slug": "paddington",
     "count": 12
    },
    {
@@ -277,11 +277,6 @@
     "count": 8
    },
    {
-    "value": "Richmond",
-    "slug": "richmond",
-    "count": 8
-   },
-   {
     "value": "South Kensington",
     "slug": "south-kensington",
     "count": 8
@@ -289,6 +284,11 @@
    {
     "value": "Battersea",
     "slug": "battersea",
+    "count": 7
+   },
+   {
+    "value": "Richmond",
+    "slug": "richmond",
     "count": 7
    },
    {
@@ -306,12 +306,12 @@
    {
     "value": "regional",
     "slug": "regional",
-    "count": 253
+    "count": 250
    },
    {
     "value": "grill",
     "slug": "grill",
-    "count": 177
+    "count": 176
    },
    {
     "value": "small-plates",
@@ -381,12 +381,12 @@
    {
     "value": "hot-pot",
     "slug": "hot-pot",
-    "count": 35
+    "count": 34
    },
    {
     "value": "brunch",
     "slug": "brunch",
-    "count": 34
+    "count": 33
    },
    {
     "value": "deli",
@@ -431,7 +431,7 @@
    {
     "value": "coffee",
     "slug": "coffee",
-    "count": 21
+    "count": 20
    },
    {
     "value": "ramen",
@@ -508,7 +508,7 @@
    {
     "value": "££",
     "slug": "price-2",
-    "count": 398
+    "count": 394
    },
    {
     "value": "£££",
@@ -28765,45 +28765,6 @@
    "signature": "A pint taken across to the Terrace wall"
   },
   {
-   "slug": "antipodea-richmond",
-   "name": "Antipodea",
-   "cuisine": "Australian",
-   "style": "All-day Australian brasserie",
-   "specialities": [
-    "brunch",
-    "coffee"
-   ],
-   "format": "Restaurant",
-   "chainType": "mini-chain",
-   "area": "Richmond",
-   "zone": "4",
-   "district": "West",
-   "borough": "Richmond upon Thames",
-   "guide": "richmond-area-guide",
-   "address": "30 Hill St, Richmond TW9 1TW, UK",
-   "postcode": "TW9 1TW",
-   "lat": 51.45862,
-   "lng": -0.305515,
-   "station": "Richmond",
-   "walkMin": 10,
-   "price": "££",
-   "booking": "same-day",
-   "bookingUrl": "http://antipodea.co.uk/richmond/",
-   "website": "http://antipodea.co.uk/richmond/",
-   "outdoor": "pavement",
-   "noise": "moderate",
-   "goodFor": [
-    "families",
-    "solo",
-    "groups"
-   ],
-   "whyGo": "All-day Australian cooking that runs from brunch through laksa and Thai squid, which is a far broader range than Richmond's pub-and-Italian default.",
-   "signature": "Brunch, then laksa",
-   "lists": [
-    "breakfast"
-   ]
-  },
-  {
    "slug": "barge-east",
    "name": "Barge East",
    "cuisine": "British",
@@ -28999,45 +28960,6 @@
    "sourceCount": "3",
    "sourceTiers": "B3",
    "sourceUrls": "https://www.timeout.com/london/restaurants/bamboo-mat | https://www.theguardian.com/food/2022/jun/03/bamboo-mat-london-e10-grace-dent-restaurant-review | https://www.designmynight.com/london/peruvian-restaurants-in-london"
-  },
-  {
-   "slug": "kateh",
-   "name": "Kateh",
-   "cuisine": "Persian",
-   "style": "Persian",
-   "specialities": [
-    "grill",
-    "regional"
-   ],
-   "format": "Restaurant",
-   "chainType": "independent",
-   "area": "Little Venice",
-   "zone": "2",
-   "district": "West",
-   "borough": "Westminster",
-   "guide": "paddington-area-guide",
-   "address": "5 Warwick Pl, London W9 2PX, UK",
-   "postcode": "W9 2PX",
-   "lat": 51.522102,
-   "lng": -0.183733,
-   "station": "Warwick Avenue",
-   "walkMin": 2,
-   "price": "££",
-   "booking": "weeks",
-   "website": "http://www.katehrestaurant.co.uk/",
-   "outdoor": "pavement",
-   "noise": "moderate",
-   "goodFor": [
-    "date",
-    "groups",
-    "families"
-   ],
-   "whyGo": "A Michelin Bib Gourmand Persian kitchen in a small townhouse off Warwick Avenue, hung with Persian art and run more like a home than a restaurant.",
-   "signature": "Charcoal-grilled kebabs and saffron rice",
-   "lists": [
-    "bib-gourmand",
-    "best-value"
-   ]
   },
   {
    "slug": "the-waterway",
@@ -34928,28 +34850,6 @@
    "sourceCount": "4",
    "sourceTiers": "B1 C1 D2",
    "sourceUrls": "https://www.timeout.com/london/food-and-drink/londons-best-hot-chocolates | https://secretldn.com/filipino-food-london/ | https://www.youtube.com/@myriadrecipes"
-  },
-  {
-   "slug": "kuya-fernando",
-   "name": "Kuya Fernando",
-   "cuisine": "Filipino",
-   "style": "Filipino",
-   "specialities": [
-    "regional"
-   ],
-   "area": "Southall",
-   "zone": "4",
-   "district": "West",
-   "address": "443 Uxbridge Road, Southall",
-   "postcode": "UB1 3ET",
-   "price": "££",
-   "whyGo": "A restaurant and a Filipino grocery in the same premises, which is how a lot of this food arrived in London in the first place.",
-   "lists": [
-    "filipino"
-   ],
-   "sourceCount": "2",
-   "sourceTiers": "B1 C1",
-   "sourceUrls": "https://london.eater.com/maps/best-filipino-restaurants-london-where-to-eat-filipino-food | https://www.londonxlondon.com/filipino-restaurants-london/"
   },
   {
    "slug": "filishack-peckham",

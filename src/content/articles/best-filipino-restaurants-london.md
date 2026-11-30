@@ -5,7 +5,7 @@ description: "The best Filipino restaurant in London: Donia, a Bib Gourmand off 
 heroImage: "../../assets/articles/best-filipino-restaurants-london/kamayan-sisig.jpg"
 heroImageAlt: "Sisig served on a black cast-iron sizzling plate: chopped crisp pork with spring onions, a drizzle of mayonnaise, a raw egg yolk set in the centre and a wedge of lime"
 publishedAt: 2026-09-23
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
 reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
@@ -16,7 +16,7 @@ faq:
   - q: "Where is the best Filipino restaurant in London?"
     a: "Donia, on the top floor of Kingly Court off Carnaby Street, holds a Bib Gourmand in the 2026 Michelin Guide and is ranked 18th of 25 in The Infatuation's list of the best restaurants in London. Belly Bistro in Kentish Town is ranked higher still at 13th and is also in the 2026 guide. For home cooking rather than a modern dining room, Lutong Pinoy in Earl's Court has been at it since 1996."
   - q: "Where is London's Filipino neighbourhood?"
-    a: "Earl's Court. Earl's Court Road, Kenway Road and Hogarth Road are widely called Little Manila and hold Filipino restaurants, bakeries and supermarkets within a few minutes of each other, along with the first Jollibee to open in Britain. Kentish Town and Camden are the other cluster, and Southall, Tooting and Peckham each have one."
+    a: "Earl's Court. Earl's Court Road, Kenway Road and Hogarth Road are widely called Little Manila and hold Filipino restaurants, bakeries and supermarkets within a few minutes of each other, along with the first Jollibee to open in Britain. Kentish Town and Camden are the other cluster, and Tooting and Peckham each have one."
   - q: "What should I order at a Filipino restaurant?"
     a: "Adobo is the anchor: meat braised in vinegar, soy, garlic, bay and peppercorns. Sisig is chopped crisped pig's jowl and ear served spitting on a hot iron plate with calamansi and chilli. Kare-kare is oxtail or brisket in a thick peanut sauce with fermented shrimp paste on the side. Finish with halo-halo, a glass of shaved ice, evaporated milk, purple yam, caramel custard and jackfruit that you stir before eating."
   - q: "Do I need to book a Filipino restaurant in London?"
@@ -39,7 +39,7 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 > - **The feast:** **Lutong Pinoy** in Earl's Court, serving banana-leaf kamayan feasts since 1996. Ring ahead, as the whole table is cooked to order.
 
 > 📊 **The evidence behind this guide.**
-> **26 sources carrying 87 citations** across **29 named venues**. **18 venues are named by two or more independent sources; one holds a dated award, Donia's Bib Gourmand in the 2026 Michelin Guide.**
+> **26 sources carrying 85 citations** across **28 named venues**. **17 venues are named by two or more independent sources; one holds a dated award, Donia's Bib Gourmand in the 2026 Michelin Guide.**
 > **Built on:** the Michelin Guide; Eater London, Time Out and The Infatuation; local titles such as Secret London and Hot Dinners; YouTube.
 > *Evidence rebuilt 22 September 2026 · [How we rank →](/how-we-rank/)*
 
@@ -61,7 +61,7 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 | **East End** | Cirilo Filipino Kainan (Cable Street) |
 | **Battersea & Clapham Junction** | Kapihan, Apo |
 | **South London** | Filishack (Peckham), Turo Turo and Ading Ysa's Kitchen (Tooting), Kilig (Deptford) |
-| **West London** | Kuya Fernando (Southall), Filishack (White City) |
+| **West London** | Filishack (White City) |
 | **Covent Garden** | Bongbongs Manila Kanteen (Seven Dials Market), Jollibee (Leicester Square) |
 
 **Price guide:** **£** under £15 · **££** £15–£30 · **£££** £30–£50 · **££££** £55+.
@@ -214,14 +214,6 @@ A family-run Filipino coffee house and bakery, and the only place on this page p
 
 It closed in 2021 and came back to Battersea Park Road in January 2023.
 
-### Kuya Fernando, Southall
-
-*££ · 443 Uxbridge Road, Southall, UB1 3ET · Cited by 2 sources*
-
-A restaurant and a Filipino grocery in the same premises. **Arroz caldo** — ginger rice porridge with fried chicken and a boiled egg — is a breakfast dish here, and **pork sinigang**, a sour tamarind broth, is the dish to order.
-
-Also **beef pares**, stewed ginger beef over egg noodles in its own broth, and **lechon kawali**, pork belly slow-roasted then fried so the crackling shatters. Finish with halo-halo or a buko pandan shake, or just buy the ingredients on your way out.
-
 ### Filishack, Peckham, Elephant & Castle and White City
 
 *£ · 130 Peckham Hill Street, SE15 5JT, plus two more · Cited by 2 sources · [see the menu](https://www.filishack.co.uk/menu)*
@@ -257,7 +249,6 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 
 **Kainan and carinderia** — a family canteen cooking what a Filipino household eats on a weekday.
 * **Cirilo Filipino Kainan**, Cable Street — adobo, sisig and a £21 bottle of wine. *Cited by 5 sources*
-* **Kuya Fernando**, Southall — restaurant and grocery in one. *Cited by 2 sources*
 * **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — home cooking since 1996. *Cited by 5 sources*
 
 **Kamayan feasts** — banana leaves down the table and no cutlery. All four want four people and a phone call.

@@ -567,6 +567,34 @@
       ],
       "source": "https://www.google.com/maps/search/?api=1&query=Chilli+Cool+15+Leigh+Street+London+WC1H+9EW",
       "recorded": "2026-11-21"
+    },
+    "kateh": {
+      "name": "Kateh, Little Venice",
+      "closed": "2026-11",
+      "detail": "Persian restaurant, 5 Warwick Place W9. Confirmed closed by Rob, 30 November 2026.",
+      "source": "Confirmed closed by Rob",
+      "recorded": "2026-11-30"
+    },
+    "kuya fernando": {
+      "name": "Kuya Fernando, Southall",
+      "closed": "2026-11",
+      "detail": "Filipino restaurant and grocery, 443 Uxbridge Road, Southall UB1 3ET. Confirmed closed by Rob, 30 November 2026.",
+      "source": "Confirmed closed by Rob",
+      "recorded": "2026-11-30"
+    },
+    "antipodea": {
+      "name": "Antipodea, Richmond",
+      "closed": "2026-11",
+      "detail": "All-day Australian restaurant, 30 Hill Street, Richmond TW9 1TW. Confirmed closed by Rob, 30 November 2026.",
+      "source": "Confirmed closed by Rob",
+      "recorded": "2026-11-30"
+    },
+    "the 99 club meal package": {
+      "name": "The 99 Club meal package",
+      "closed": "2026-11",
+      "detail": "Comedy club dinner package, Leicester Square. Confirmed closed by Rob, 30 November 2026.",
+      "source": "Confirmed closed by Rob",
+      "recorded": "2026-11-30"
     }
   },
   "uncertain": {
@@ -613,10 +641,6 @@
     "maroush edgware road": {
       "name": "Maroush (56 Edgware Road)",
       "detail": "Checked 2026-09-02. No page for this address on maroush.com - the group's current list has Ranoush Juice at 43 Edgware Road, not 56. Maroush Group Ltd and Maroush II Company Ltd have both been in administration since 12 June 2026, proposals approved 29 August 2026. Maroush Express Ltd carries an active proposal to strike off. The brand still trades elsewhere. Treat this address as closed pending a phone check."
-    },
-    "kateh": {
-      "name": "Kateh, Little Venice",
-      "detail": "Checked 2026-09-02. katehrestaurant.co.uk returns a Wix 'domain not connected' error rather than an ordinary 404. New Kateh Limited was incorporated 20 August 2026 with a licensed-restaurant SIC code, which may indicate a relaunch under new ownership. Named in the Paddington area guide. Unresolved."
     },
     "goods way": {
       "name": "Goods Way, King's Cross",

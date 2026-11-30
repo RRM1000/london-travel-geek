@@ -3,7 +3,7 @@ title: "Paddington Area Guide: Little Venice, Canals and the Heathrow Gateway"
 seoTitle: "Paddington Guide: Little Venice, Canal Walks & Hotels"
 description: "A practical Paddington guide covering Little Venice, the canal walk to Camden, station navigation, and whether it is a good base for your London trip."
 publishedAt: 2026-08-07
-updatedAt: 2026-11-28
+updatedAt: 2026-11-30
 reviewBy: 2027-01-05
 sites:
   - london
@@ -97,7 +97,7 @@ Paddington has its own share of the commemorative plaques marking where notable 
 
 The junction where the Grand Union meets the Regent's Canal, lined with white stucco villas and permanently moored narrowboats. It is about ten minutes' walk from the station.
 
-**Eat and drink on the water.** **The Waterway at 54 Formosa Street** has the big terrace over the moorings; **The Summerhouse on Blomfield Road** does seafood at the water's edge and needs booking in summer; **Kateh at 5 Warwick Place** is a very small Persian restaurant on a side street that fills every night.
+**Eat and drink on the water.** **The Waterway at 54 Formosa Street** has the big terrace over the moorings, and **The Summerhouse on Blomfield Road** does seafood at the water's edge and needs booking in summer.
 
 **The Puppet Theatre Barge** is moored on Blomfield Road: a fifty-seat theatre inside a converted barge, running shows for children and, occasionally, adults. It books out, so check the programme before walking down.
 
@@ -135,7 +135,7 @@ The hotel strip, running east and south from the station front: a long parade of
 
 ### Bayswater and Queensway
 
-South-west of the station: a dense restaurant quarter serving the neighbourhood, with Cantonese, Lebanese, Persian, Greek and Malaysian places within a few streets of each other.
+South-west of the station: a dense restaurant quarter serving the neighbourhood, with Cantonese, Lebanese, Greek and Malaysian places within a few streets of each other.
 
 **Westbourne Grove is the good street**, running west from Queensway. **Al Waha at 75** is a Lebanese restaurant that takes bookings. Queensway itself is cheaper, busier and later-opening.
 
@@ -154,7 +154,6 @@ The Porchester Spa on Queensway, London's oldest spa, has Turkish baths, steam r
 | **The Waterway** | Canal-side bistro | ££ | Terrace over the narrowboats in Little Venice |
 | **The Summerhouse** | Seafood | £££ | Waterside tables on Blomfield Road; book in summer |
 | **Pearl Liang** | Cantonese, dim sum | ££ | Sheldon Square, behind Paddington Basin |
-| **Kateh** | Persian | ££ | Small Warwick Avenue restaurant; reserve ahead |
 | **Beany Green** | Australian cafe | £ | Breakfast and brunch at 6C Sheldon Square |
 | **Market Halls Paddington** | Food hall | ££ | Eight kitchens in 1 Paddington Square, a minute from the platforms; walk-in |
 

@@ -3,7 +3,7 @@ title: "Dinner and a Show in London: Jazz Suppers, Cabaret Dinners, Drag Brunche
 seoTitle: "Dinner and a Show London 2026: Jazz, Cabaret & Brunch"
 description: "A free house band with a £16.95 prix fixe at Brasserie Zédel, jazz with dinner from £16 at the 606 Club, burlesque at The Maine and Basil Fawlty serving the soup. What the show costs on top of the food, which nights, and what to book."
 publishedAt: 2026-06-21
-updatedAt: 2026-11-09
+updatedAt: 2026-11-30
 fullCheckMonths: 3
 reviewBy: 2026-12-14
 sites: [london]
@@ -394,7 +394,6 @@ None of London's comedy clubs is a restaurant, so these are the ways to eat and 
 | Where | Area | Price | What you get |
 | --- | --- | --- | --- |
 | **[The Comedy Store](https://london.thecomedystore.co.uk/food-and-drink)** | Piccadilly Circus | £ | Pizza and burgers served before the show and in the interval, eaten in the auditorium or a 25-seat diner; pre-order deals Thursday to Sunday, any pizza £11, on top of the show ticket |
-| **[The 99 Club meal package](https://www.99clubcomedy.com/meal-package/)** | Leicester Square | ££ | Two courses at Steak & Co at 6pm from £46.15, or Flesh & Buns from £62, then the 8.30pm show; booked by phone on 020 3627 8955 |
 | **[inamo comedy night](https://www.inamo-restaurant.com/inamo-experiences/comedy-night-3-dish-dinner/)** | Covent Garden | — | Three dishes from the pan-Asian set menu, then Mirth Control Comedy in the Onyx Bar, weekly on Thursdays and often Tuesdays and Sundays; pre-booked and pre-paid by email, up to 10 guests |
 
 ---
