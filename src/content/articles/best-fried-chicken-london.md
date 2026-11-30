@@ -5,7 +5,8 @@ description: "One judged championship, the sources that name each place, and the
 heroImage: "../../assets/articles/best-fried-chicken-london/butchies-tenders-hero.jpg"
 heroImageAlt: "Buttermilk-fried chicken tenders on a metal tray lined with branded paper, with cheese-covered fries alongside"
 publishedAt: 2026-09-12
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
+lastFullCheck: 2026-11-30
 fullCheckMonths: 3
 reviewBy: 2027-01-20
 sites: [london]
@@ -19,15 +20,15 @@ faq:
   - q: "Is there a fried chicken award in the UK?"
     a: "Yes, and it is new. The Fried Chicken Championships ran its first edition in January 2026, with four judges scoring across five criteria. 20Ft Fried Chicken won, Chick'N'Sours and Butchies tied for second on identical points, and Fortune Fried Chicken came third. The next one is on 19 January 2027 at Big Penny Social in Walthamstow."
   - q: "Where is the best fried chicken in central London?"
-    a: "Good Friend on Little Newport Street, a minute from Leicester Square, is the most-cited fried chicken in the city and the easiest to reach. For Nashville-style heat, Lucky's is inside Seven Dials Market and Manna is inside Arcade Food Hall on New Oxford Street. Bao on Lexington Street does the Taiwanese version as a bar snack."
+    a: "Good Friend on Little Newport Street, a minute from Leicester Square, is the most-cited fried chicken in the city and the easiest to reach. For Nashville-style heat, Lucky's is inside Seven Dials Market and Manna is inside Arcade on New Oxford Street. Bao on Lexington Street does the Taiwanese version as a bar snack."
   - q: "Where do I get Korean fried chicken in London?"
-    a: "New Malden, if you are serious about it — Chick and Beers, Tongdak and Imone are all within a short walk of each other in London's Korean quarter, out on the south-western edge of the city. In the centre, CheeMc has branches in Elephant and Castle and Soho, and sells its chicken in seven seasonings including a honey butter powder."
+    a: "New Malden, if you are serious about it — Chick and Beers, Tongdak and Imone are all within a short walk of each other in London's Korean quarter, out on the south-western edge of the city. In the centre, CheeMc has branches in Elephant and Castle and Soho, and sells its chicken in more than ten flavours."
   - q: "Do you need to book for fried chicken in London?"
-    a: "Almost never: most of this list is counter service, takeaway or a queue, and BAO Soho on Lexington Street is walk-ins only. The exceptions are Coqfighter and Kricket, which take bookings."
+    a: "Almost never: most of this list is counter service, takeaway or a queue, and BAO Soho on Lexington Street is walk-ins only. The exceptions are Coqfighter, Kricket, CheeMc and Imone, which take bookings, and Smoking Goat for groups."
   - q: "What is a chicken shop, and are the chains worth it?"
-    a: "A chicken shop is the London high-street institution: fried chicken and chips, sold cheap, usually open late. Morley's is the one the serious sources actually name — it started in south London and now runs from Edmonton to Brick Lane, and its spicy wings cost under a pound each. The international chains appear in the videos and on none of the editorial lists."
+    a: "A chicken shop is the London high-street institution: fried chicken and chips, sold cheap, usually open late. Morley's is the one the serious sources actually name — it started in Sydenham, south London, and now runs from Edmonton to Brick Lane. The international chains appear in the videos and on none of the editorial lists."
   - q: "Is Chick'N'Sours still open?"
-    a: "Yes. The Big Chill at King's Cross is open every day from midday. There is a second kitchen at Corner Corner in Canada Water, Friday to Sunday from midday, and a third at the Crown & Castle pub in Dalston."
+    a: "Yes. The Big Chill at King's Cross is open every day from midday. There is a second kitchen at Corner Corner in Canada Water, Thursday to Sunday from midday, and a third at the Crown & Castle pub in Dalston."
 ---
 
 Ask who fries the best chicken in London and you get two answers that do not overlap.
@@ -52,7 +53,7 @@ Britain's only judged fried chicken competition ran for the first time in Januar
 | **King's Cross** | Chick'N'Sours (Big Chill) |
 | **Elephant & Castle** | CheeMc, La Barra |
 | **North London** | Chick King (Tottenham) |
-| **South London** | Morley's (everywhere), Maureen's (Brixton) |
+| **South London** | Morley's (everywhere) |
 | **New Malden** | Chick and Beers, Tongdak, Imone |
 | **West & north-west** | The Best Broasted (Willesden) |
 
@@ -68,7 +69,7 @@ The **Fried Chicken Championships** was held in January 2026: four judges, five 
 
 *£ · Holles Street, W1 · 2 min from Oxford Circus · Champion, Fried Chicken Championships 2026*
 
-**It won on the 20Ft Hot Chicken Burger.** None of the seven mastheads or two blogs we collected names it. It trades from Holles Street, just behind Oxford Street, and through the delivery platforms.
+**It won on the 20Ft Hot Chicken Burger.** None of the seven mastheads or two blogs we collected names it. It trades from Market Halls Oxford Street on Holles Street, just behind Oxford Street, and from Market Halls Paddington.
 
 ![Fried chicken tenders on branded chicken shop paper beside crinkle-cut fries and a rice bowl under a thick orange sauce, on a metal tray](../../assets/articles/best-fried-chicken-london/20ft-fried-chicken.jpg)
 
@@ -104,9 +105,9 @@ They arrive with house BBQ sauce as standard. Order extra dips; skip the blue ch
 
 **Third in the championship, from a counter in Old Spitalfields Market.** The judged dish was the **Nam Jim chicken tenders**: Thai, sharp and hot rather than American and sweet.
 
-It is a sister brand of the Indian restaurant **Gunpowder** and, like the champion, appears on no editorial list.
+Like the champion, it appears on no editorial list.
 
-Order ahead for collection on its own site, or walk up. **The market's hours are its hours**, and our [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) passes the door.
+Walk up to the counter. **The market's hours are its hours**, and our [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) passes the door.
 
 ---
 
@@ -124,7 +125,7 @@ Order ahead for collection on its own site, or walk up. **The market's hours are
 
 **Seven independent sources — five mastheads and two YouTube channels — name this Taiwanese counter, more than anything else in the city.** No judge has given it anything.
 
-**Popcorn chicken** is the order: boneless, bite-size, fried dark, then shaken with one of **eleven seasonings**. Plum and chilli is the one two sources single out. The menu also has a flattened whole crispy breast, crispy squid, chicken skin, tofu and sweet potato.
+**Popcorn chicken** is the order: boneless, bite-size, fried dark, then shaken with a seasoning from a bar of **up to twelve powders**. Plum and chilli is the one two sources single out.
 
 **There is nearly always a queue out of the yellow shopfront, and it moves fast.** Takeaway is the norm.
 
@@ -132,9 +133,9 @@ Order ahead for collection on its own site, or walk up. **The market's hours are
 
 *£ · Branches across London · Cited by 8 sources*
 
-It started in south London and now runs from **Edmonton to Finsbury Park to Brick Lane**.
+It started in Sydenham, south London, and now runs from **Edmonton to Finsbury Park to Brick Lane**.
 
-**The spicy wings are the order**, fried in a peppery spice mix, at **about 80p each**.
+**The spicy wings are the order**, fried in a peppery spice mix.
 
 ### Chick King — Tottenham, and worth the journey
 
@@ -142,7 +143,7 @@ It started in south London and now runs from **Edmonton to Finsbury Park to Bric
 
 A Tottenham takeaway that four sources treat as a destination. The chicken stays crunchy without turning greasy, and is seasoned without going salty.
 
-**Order the hot wings**, crumbed rather than battered, with the thick-cut chips. The rest of the board is chicken portions, spare ribs, sausages and a chicken fillet burger, which Eater singles out for its size. **There is nothing to book and nowhere to sit**: it is a shopfront on the High Road, two minutes from White Hart Lane station.
+**Order the wings or strips**, bathed in buttermilk and coated in the house eight-spice blend, with chips. The rest of the board is peri peri chicken and a chicken fillet burger, which Eater singles out for its size. **There is nothing to book and nowhere to sit**: it is a shopfront on the High Road, two minutes from White Hart Lane station.
 
 ![Fried chicken pieces, some crumbed red and some plain, piled over chips in a takeaway box with a pot of red sauce](../../assets/articles/best-fried-chicken-london/chick-king.jpg)
 
@@ -162,15 +163,15 @@ An Elephant and Castle railway arch, good for groups, and cheap.
 
 Named by the Evening Standard, SquareMeal, Secret London and Hungry Soles.
 
-The breast is brined overnight and twice-fried in a house flour blend, then built into a **sandwich at £11.50** on a sesame bun. The original comes with sambal mayo, Korean hot sauce and pink onions; the Nashville version is dipped in hot oil and finished with green slaw and chipotle mayo. **Wings are £10** and glazed rather than sauced — sweet Korean with pickled ginger, laksa and coconut milk butter, or a Thai butter finished with toasted rice powder and lime. There is also half a chicken, marinated 24 hours and basted in the house sauces, at £13.50.
+The breast is brined overnight and twice-fried in a house flour blend, then built into a **sandwich at £11.75** on a sesame bun. The original comes with sambal mayo, Korean glaze and pink onions; the Nashville version is hot-dipped in Nashville oil and finished with slaw and chipotle mayo. **Wings are £10 for six**, tossed in a sauce of your choice: a sweet and spicy Korean glaze, a Malaysian laksa butter, or a Thai butter finished with toasted rice and lime. There is also half a chicken, marinated 24 hours and basted in the house sauces, at £13.75.
 
-Four London sites, all by a mainline or Tube station, open **noon to 10pm Monday to Saturday and noon to 9pm on Sunday**, and it takes bookings, which almost nothing else here does. Express lunch is **Monday to Friday, noon to 3pm**: sandwich and fries for £12.50. It is the one to pick for a group, or to sit down without queueing.
+Four London sites, all by a mainline or Tube station, and it takes bookings, which almost nothing else here does. Express lunch is **Monday to Friday, noon to 3pm**: a fried chicken sandwich and a side for £12.75. It is the one to pick for a group, or to sit down without queueing.
 
 ### Smoking Goat — the wings that are not really fried chicken
 
 *££ · 64 Shoreditch High Street, E1 6JJ · Cited by 3 sources*
 
-A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chicken guide. Sweet, sour and crunchy. It is a proper dining room rather than a counter, so this is the one on the list for dinner.
+A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chicken guide. Sweet, sour and crunchy. It is a proper dining room rather than a counter, so this is the one on the list for dinner. It is mostly walk-in, with a limited number of bookings for groups of up to 15.
 
 ![Glazed chicken wings on a pink oval plate, scattered with coriander, sliced red chilli and shallot in a pool of orange fish sauce dressing](../../assets/articles/best-fried-chicken-london/smoking-goat-wings.jpg)
 
@@ -180,9 +181,9 @@ A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chic
 
 *££ · 53 Lexington Street, W1F 9AS · Cited by 3 sources*
 
-The order is **Taiwanese fried chicken in hot sauce, £9.25 for five pieces**, or the **chilli lime fried chicken steak at £12.75** if you want a slab. The batter is light, with a sharp vinegary hot sauce over the top. Extra dips are £1.50, and a fried chicken bao is £5.95.
+The order is **Taiwanese fried chicken in hot sauce**, or the **chilli lime fried chicken steak** if you want a slab. The batter is light, with a sharp vinegary hot sauce over the top. There is also a fried chicken bao.
 
-**Order two portions.** This is the original BAO, on Lexington Street since 2015 and a Michelin Bib Gourmand winner for nine years. Counter seating suits eating alone. **Walk-ins only and card only**; the kitchen shuts between 3pm and 5pm Monday to Thursday.
+**Order two portions.** This is the original BAO, on Lexington Street since 2015 and a Michelin Bib Gourmand winner for nine years. Counter seating suits eating alone. **Walk-ins only**; the kitchen shuts between 3pm and 5pm Monday to Thursday.
 
 ### Chick and Beers — Korean, in New Malden
 
@@ -202,15 +203,13 @@ It is a shopfront on Burlington Road, not the High Street where Imone sits, and 
 
 Fried chicken in London means at least six different things.
 
-**Korean.** Double-fried and sauced. **New Malden is the centre** — Chick and Beers, **Tongdak** on Kingston Road (seven seasonings, and a 20–30 minute wait because it is fried to order) and **Imone** on the High Street (kan pung gi, in a smoky, spicy sauce) are all in the same quarter. In the centre, **CheeMc** has Elephant and Castle and Soho branches and sells seven flavours; the honey butter powder is the best known.
+**Korean.** Double-fried and sauced. **New Malden is the centre** — Chick and Beers, **Tongdak** on Kingston Road (eight flavours from plain original to honey butter, fried to order, so expect a wait) and **Imone** on the High Street, a Korean barbecue restaurant that takes bookings, are all in the same quarter. In the centre, **CheeMc** has Elephant and Castle and Soho branches and sells more than ten flavours.
 
 **Taiwanese.** Lighter batter, boneless, seasoned from a shaker rather than sauced. Good Friend, on the Chinatown grid our [Chinese and East Asian guide](/articles/best-chinese-east-asian-restaurants-london/) walks you round, and Bao a few streets north on Lexington Street.
 
-**Nashville hot.** Cayenne-heavy oil, served in a bun with pickles. **Lucky's Hot Chicken** at Seven Dials Market and Mikkeller on Exmouth Market twice-fries its strips and sandos, with heat levels from "country" up to an XXX seasoning. **Manna** inside Arcade Food Hall on New Oxford Street does the bun version with cheese, pickles and a house sauce.
+**Nashville hot.** Cayenne-heavy oil, served in a bun with pickles. **Lucky's Hot Chicken** is at Seven Dials Market. **Manna**, a smash-burger brand, sells crispy and hot fried chicken inside Arcade on New Oxford Street.
 
-**Caribbean and West African.** **Maureen's Brixton Kitchen** on Railton Road is a Jamaican home kitchen, takeaway only.
-
-**South Asian.** **Kricket** in Soho does Keralan fried chicken — thighs marinated in tandoori spices then rolled in masala, flour and buttermilk, served with pickled mooli and curry-leaf mayonnaise. It is a small restaurant that takes bookings.
+**South Asian.** **Kricket** in Soho on Denman Street does Keralan fried chicken, and it takes bookings.
 
 **Levantine.** **The Best Broasted** in Willesden Green does Syrian broasted chicken with toum, pickles and chips.
 
@@ -220,7 +219,7 @@ Fried chicken in London means at least six different things.
 
 ## What to know
 
-**Almost none of this needs booking**: the list is counters, takeaways and queues, and Bao is walk-ins only. The exceptions are Coqfighter and Kricket, which take bookings.
+**Almost none of this needs booking**: the list is counters, takeaways and queues, and Bao is walk-ins only. The exceptions are Coqfighter, Kricket, CheeMc and Imone, which take bookings, and Smoking Goat for groups of up to 15.
 
 **Two venues named in the sources have closed:** Sichuan Fry in Hackney and Kaieteur Kitchen in Elephant and Castle.
 
