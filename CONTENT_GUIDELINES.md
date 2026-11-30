@@ -51,6 +51,7 @@ Every page on the site follows these, whoever writes it: Claude, a Sonnet agent 
 ## Structure
 
 - The Short Version box comes first. A reader from Google wants the answer, not the working.
+- On a page that helps a reader choose (a ranked "best of" guide, where to stay, any comparison of places, areas or options), the Short Version is a short bulleted list, one line per need: a bold label ("The classic:", "The fry-up:", "Any hour:", "On a budget:"), the place in bold, what it is, and the one fact that decides a visit (booking, hours, queue, price). Five or six lines, each built from facts already on the page; "most cited" only with the number. Somewhere good but unremarkable, like a chain, belongs further down the page, not in the box. A page about one thing (an attraction, a walk, a how-to) keeps a prose Short Version of two or three facts.
 - `seoTitle` is 55 characters or fewer with the search phrase first; the build enforces it. The H1 can be longer and different.
 - Leave a `seoTitle` and description alone for at least eight weeks after changing them, so the change can be measured. Check `git log` first. Correcting a fact in one, such as a price or a year, is fine.
 - One page per search intent. Two pages must not chase the same phrase.
