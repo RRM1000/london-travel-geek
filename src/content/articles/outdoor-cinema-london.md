@@ -33,7 +33,12 @@ faq:
     a: "Only to daytime screenings. Both roofs are strictly over-18s after 5pm, and a physical photo ID is required for evening screenings. Under-18s with an adult can come to the daytime screenings at weekends and on bank holidays."
 ---
 
-> 💡 **The Short Version:** Most of London's outdoor cinema runs from May to September. **In winter 2026–27, two rooftops show Christmas films with dinner:** [JOIA](#joia-rooftop-battersea-power-station) at Battersea Power Station every night from 19 November to 24 December, and [Kitchen at Holmes](#kitchen-at-holmes-marylebone) in Marylebone from 26 November to 20 December, both from £75 a head. **In summer**, [Rooftop Cinema Club](#rooftop-cinema-club-peckham-and-stratford) is the regular one: deckchairs and wireless headphones on two roofs, from £14, adults only after 5pm. **The free screen** is [Everyman on the Canal](#everyman-on-the-canal-kings-cross) at King's Cross, late June to mid-August, on the steps down to the Regent's Canal. Rooftop Cinema Club says it returns in spring 2027.
+> 💡 **The Short Version.**
+> - **In winter 2026-27:** [JOIA](#joia-rooftop-battersea-power-station) at Battersea Power Station shows Christmas films with dinner every night from 19 November to 24 December, from £75 a head.
+> - **Also in winter:** [Kitchen at Holmes](#kitchen-at-holmes-marylebone) in Marylebone, from 26 November to 20 December, from £75 a head.
+> - **In summer:** [Rooftop Cinema Club](#rooftop-cinema-club-peckham-and-stratford) on two roofs, with deckchairs and wireless headphones, from £14. Adults only after 5pm.
+> - **The free screen:** [Everyman on the Canal](#everyman-on-the-canal-kings-cross) at King's Cross, late June to mid-August, on the steps down to the Regent's Canal.
+> - **The season:** most of London's outdoor cinema runs from May to September, and Rooftop Cinema Club says it returns in spring 2027.
 
 *Dates, prices and policies are each operator's own, as at 16 November 2026. Summer dates are the 2026 season's; 2027 dates follow when each operator announces them.*
 

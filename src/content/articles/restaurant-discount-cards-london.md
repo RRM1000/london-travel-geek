@@ -50,7 +50,12 @@ faq:
 
 This page covers **paid membership cards and subscriptions**: Tastecard, Gourmet Society, Dine Club, Meerkat Meals and NeoTaste. Restaurants' own fixed-price menus are on our [set lunch and pre-theatre page](/articles/restaurant-deals-london/); the two rarely combine.
 
-> 💡 **The Short Version:** **Tastecard at £29.99 a year** pays for itself in under two meals, and Gourmet Society sells a near-identical list for £79.99. **NeoTaste** has the most London restaurants (1,033), but each deal must be booked in advance and cannot be repeated straight away. **Meerkat Meals is free** if you were buying insurance anyway. **Only 30% of Tastecard's London restaurants accept it on both a Friday and a Saturday.**
+> 💡 **The Short Version.**
+> - **The cheapest:** **Tastecard** at £29.99 a year pays for itself in under two meals.
+> - **The same list, dearer:** **Gourmet Society** sells a near-identical list for £79.99.
+> - **The most restaurants:** **NeoTaste**, with 1,033 in London. Each deal must be booked in advance and cannot be repeated straight away.
+> - **Free:** **Meerkat Meals**, if you were buying insurance anyway.
+> - **Check the day:** only 30% of Tastecard's London restaurants accept it on both a Friday and a Saturday.
 
 > ⚠️ **These are auto-renewing subscriptions.** All four paid cards renew until you stop them, and Dine Club requires three days' notice by phone or email.
 

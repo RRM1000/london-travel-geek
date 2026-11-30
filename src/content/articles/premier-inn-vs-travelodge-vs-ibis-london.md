@@ -33,9 +33,13 @@ faq:
 
 London's budget chains are closer in price than their reputations suggest, so the choice usually comes down to the rules: what breakfast costs, who can cancel, whether the room has a window, and whether the dog can come.
 
-> 💡 **The Short Version:** **Premier Inn** for the room and for children: a king-size bed in most rooms, free Wi-Fi, a refund if you sleep badly, and up to two children per adult eat breakfast free. **hub by Premier Inn** for the cheapest Premier Inn in Zone 1, in an 11 square metre room for two at most. **Travelodge** for the lowest prices we found and the only chain of the three that takes pets in every room, though its Wi-Fi is free for only 30 minutes a day. **ibis** where the location suits: rooms of 12 to 17 square metres, and at **ibis Styles London Southwark** the breakfast is in the price. All three check in at 3pm and out at noon. **Book a Sunday night if you can**: it was the cheapest of our five sample nights at 14 of the 16 chain hotels we priced.
->
-> **Three picks:** [Premier Inn London County Hall](hotel:premier-inn-county-hall) (beside the London Eye) · [Travelodge London Central Waterloo](hotelscom:124223136) (SuperRooms, five minutes from Waterloo) · [ibis Styles London Southwark](hotelscom:220240) (breakfast included, near Borough Market).
+> 💡 **The Short Version.**
+> - **For the room and for children:** **Premier Inn**, with a king-size bed in most rooms, free Wi-Fi, a refund if you sleep badly, and breakfast free for up to two children per adult. [Premier Inn London County Hall](hotel:premier-inn-county-hall) is beside the London Eye.
+> - **The cheapest Premier Inn in Zone 1:** **hub by Premier Inn**, in an 11 square metre room for two at most.
+> - **The lowest prices, and pets:** **Travelodge**, the only one of the three that takes pets in every room. Its Wi-Fi is free for only 30 minutes a day. [Travelodge London Central Waterloo](hotelscom:124223136) is SuperRooms, five minutes from Waterloo.
+> - **Where the location suits:** **ibis**, with rooms of 12 to 17 square metres. At [ibis Styles London Southwark](hotelscom:220240), near Borough Market, breakfast is in the price.
+> - **All three:** check in at 3pm and out at noon.
+> - **When to book:** a Sunday night if you can. It was the cheapest of our five sample nights at 14 of the 16 chain hotels we priced.
 
 *Prices and policies as of 19 November 2026.*
 

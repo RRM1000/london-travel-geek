@@ -39,7 +39,12 @@ faq:
 
 **A travel eSIM and a UK SIM card are different products.** An eSIM from EE, Saily, Nomad or Airalo is data only, with no UK phone number. A pay-as-you-go SIM from O2, Three or giffgaff gives you a +44 number and usually far more data for the money, but comes with speed caps, age blocks and card problems. Home-network roaming, at $12 a day on the big US carriers, is almost always the most expensive of the three.
 
-> 💡 **The Short Version:** On an eSIM phone for a week or two, buy **EE's Travel eSIM** — unlimited data at full speed on the UK's fastest network, **£15 for 7 days, £20 for 14 days**. If you only need a few gigabytes, [Nomad](partner:nomad-uk) and [Saily](partner:saily-uk) are cheaper. If you need a **UK phone number**, or you are carrying on to Europe, buy an **O2** pay-as-you-go SIM — **£10 for 8GB** or **£15 for 25GB**, with up to **25GB of EU roaming included**. Do not buy at the airport.
+> 💡 **The Short Version.**
+> - **An eSIM phone for a week or two:** buy **EE's Travel eSIM**, with unlimited data at full speed on the UK's fastest network. It is £15 for 7 days and £20 for 14 days.
+> - **Only a few gigabytes:** [Nomad](partner:nomad-uk) and [Saily](partner:saily-uk) are cheaper.
+> - **A UK phone number:** buy an **O2** pay-as-you-go SIM, £10 for 8GB or £15 for 25GB.
+> - **Carrying on to Europe:** the O2 SIM includes up to 25GB of EU roaming.
+> - **At the airport:** do not buy there.
 
 *Prices as at September 2026, except Three's packs, as at November 2026. Links marked **ad** (Saily, Nomad and Klook) pay us a commission if you buy. EE's own eSIM pays us nothing and is the first recommendation.*
 

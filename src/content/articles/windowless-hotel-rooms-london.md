@@ -35,9 +35,12 @@ faq:
 
 Below: what the rooms are like, how each brand discloses them, and what daylight costs, which runs from £5 to £35 for the identical room.
 
-> 💡 **The Short Version:** A windowless room is a **small, private, en-suite hotel room with no daylight**, and it is not a capsule. **Zedwell** is the purpose-built version: for two people the second guest adds about £5 a night. **Z Hotels** sells a windowless "Inside" grade at all twelve London branches — cheapest at **Shoreditch and Victoria, £50** — but the premium for daylight varies wildly, from £5 at Tottenham Court Road to £35 at Shoreditch. **Read the grade name before you pay.**
->
-> **Three picks:** [The Z Hotel Shoreditch](hotel:z-hotel-shoreditch) (£50 windowless, two minutes from Old Street) · [Zedwell Greenwich](hotel:zedwell-greenwich) (£66–£145, Cutty Sark DLR) · [Zedwell Piccadilly Circus](hotel:zedwell-piccadilly-circus) (£97–£287, one minute from the Tube).
+> 💡 **The Short Version.**
+> - **What it is:** a small, private, en-suite hotel room with no daylight. It is not a capsule.
+> - **Purpose-built:** **Zedwell**, where for two people the second guest adds about £5 a night. [Zedwell Greenwich](hotel:zedwell-greenwich) is £66 to £145, by the Cutty Sark DLR, and [Zedwell Piccadilly Circus](hotel:zedwell-piccadilly-circus) is £97 to £287, one minute from the Tube.
+> - **The cheapest:** **Z Hotels** sells a windowless "Inside" grade at all twelve London branches, cheapest at Shoreditch and Victoria at £50. [The Z Hotel Shoreditch](hotel:z-hotel-shoreditch) is two minutes from Old Street.
+> - **The daylight premium:** it varies wildly, from £5 at Tottenham Court Road to £35 at Shoreditch.
+> - **Before you pay:** read the grade name.
 
 ## Two different things get called a windowless room
 

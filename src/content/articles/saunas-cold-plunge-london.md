@@ -33,7 +33,13 @@ faq:
     a: "No. Community Sauna Baths says you don't have to plunge, and the other open sessions work the same way. Check with a GP first if you are pregnant or have a heart condition, and remove glasses and contact lenses before you go into the heat."
 ---
 
-> 💡 **The Short Version:** London has communal saunas with cold plunges in most of its inner boroughs. **For the cheapest session**, [Community Sauna Baths](#community-sauna-baths) has five sites, from £11 an hour at Hackney Wick, and the [Finnish Church](#the-finnish-church-rotherhithe) in Rotherhithe charges £12. **On the water**, [TEMZ](#temz-teddington-and-hampton-court) sits on the Thames at Teddington and [Skuna](#skuna-canary-wharf) in the docks at Canary Wharf. **For a Russian steam bath with a birch-twig treatment**, book [Banya No.1](#banya-no1-hoxton). **For a one-off in the open air**, [Parliament Hill Lido](#parliament-hill-lido) has a winter sauna for £7 on top of the swim. Almost everywhere asks for swimwear and books by the session, so reserve a slot.
+> 💡 **The Short Version.**
+> - **The cheapest session:** [Community Sauna Baths](#community-sauna-baths), with five sites and sessions from £11 an hour at Hackney Wick.
+> - **Also cheap:** the [Finnish Church](#the-finnish-church-rotherhithe) in Rotherhithe, £12.
+> - **On the water:** [TEMZ](#temz-teddington-and-hampton-court) on the Thames at Teddington, and [Skuna](#skuna-canary-wharf) in the docks at Canary Wharf.
+> - **A Russian steam bath:** [Banya No.1](#banya-no1-hoxton) in Hoxton, with a birch-twig treatment. Book ahead.
+> - **In the open air:** [Parliament Hill Lido](#parliament-hill-lido), with a winter sauna for £7 on top of the swim.
+> - **Booking:** almost everywhere asks for swimwear and books by the session, so reserve a slot.
 
 *Prices, hours and rules are each operator's own, as at 19 November 2026.*
 

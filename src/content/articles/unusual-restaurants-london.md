@@ -26,7 +26,13 @@ faq:
 
 London has plenty of restaurants with a nice view and a good designer. This is not a guide to those. Everything here is somewhere the **premises are strange** — a tent, a boat, a lavatory, a bank vault, a courthouse nobody repaired.
 
-> 💡 **The Short Version:** **The Yurt Café** is a working café inside a Mongolian yurt. **Feng Shang Princess** is a floating pagoda on the canal. **The Attendant** is a Victorian public lavatory with the urinals as the counter. **Rochelle Canteen** has no sign and a buzzer. **Redemption Roasters** trains its baristas inside prisons. And **The Crosse Keys** is a Wetherspoons in a 1913 banking hall.
+> 💡 **The Short Version.**
+> - **A yurt:** **The Yurt Café** in Limehouse, a working café inside a Mongolian yurt. Ring before an evening visit, as the website and the printed menu disagree on which days it opens.
+> - **A floating pagoda:** **Feng Shang Princess** on the Regent's Canal. No lunch Monday to Friday, and food orders between 5pm and 7pm are 20% off.
+> - **A Victorian lavatory:** **The Attendant** in Fitzrovia, with the urinals as the counter.
+> - **No sign:** **Rochelle Canteen** in Shoreditch, behind a buzzer. Supper is Wednesday to Saturday only, 5.30 to 7.30pm.
+> - **Prison barista training:** **Redemption Roasters** in Bloomsbury.
+> - **A banking hall:** **The Crosse Keys**, a Wetherspoons in a 1913 banking hall.
 
 The test we applied: a rooftop with a good view is not unusual in London, because London has hundreds. A restaurant in a yurt is.
 

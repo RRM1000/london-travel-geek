@@ -27,7 +27,12 @@ faq:
 
 London has **six three-Michelin-star restaurants** in the 2026 guide, and a second tier of rooms where the building does as much work as the kitchen.
 
-> 💡 **The Short Version:** **Restaurant Gordon Ramsay** has held three stars since 2001, longer than anywhere else in London. **Core** is Clare Smyth's. **River Café's terrace** takes months. **Clos Maggiore** is the room to book for a proposal. And **Dinner by Heston closes in January 2027.**
+> 💡 **The Short Version.**
+> - **The longest three stars:** **Restaurant Gordon Ramsay**, held since 2001, longer than anywhere else in London. Closed Sunday and Monday, and the lunch menu is the cheapest way in.
+> - **Clare Smyth's:** **Core** in Notting Hill, for the potato and roe. Closed Sunday and Monday, and it books months ahead.
+> - **The terrace:** **River Café** in Hammersmith, where the terrace tables book furthest ahead.
+> - **A proposal:** **Clos Maggiore** in Covent Garden. Book the conservatory specifically and say why.
+> - **Closing:** **Dinner by Heston** closes in January 2027. It is closed Tuesdays and books months ahead.
 
 *No paid placements.*
 
