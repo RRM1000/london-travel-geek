@@ -29,7 +29,12 @@ faq:
 
 Zedwell Tottenham Court Road and The Bloomsbury Hotel are both under two minutes from the [British Museum](/articles/british-museum-guide/). Russell Square station is on the Piccadilly line, which runs to Heathrow without a change. The garden squares are quiet at night.
 
-> 💡 **The Short Version:** **[Generator London](hotel:generator-london)** is a bed in a former police building, and it says outright that it is a party hostel — wrong choice before an early train. For a private room without the party, **[Mentone Hotel](https://www.mentonehotel.com/)** and **[Ridgemount Hotel](https://www.ridgemounthotel.co.uk/)** anchor the Cartwright Gardens and Gower Street B&B strip — check which rooms are en suite before you book either. **[Zedwell Tottenham Court Road](hotel:zedwell-tottenham-court-road)** sells a windowless private Cocoon two minutes from the Museum, and **[Morgan Hotel](hotel:morgan-hotel-bloomsbury)** does similar money in family apartments up to 51 sq m. At the top, **[The Bloomsbury Hotel](hotel:the-bloomsbury-hotel)**, **[Kimpton Fitzroy London](hotel:kimpton-fitzroy-london)** and **[The Imperial](https://www.imperialhotels.co.uk/hotels/the-imperial/)**, rebuilt in 2026, all sit on or beside Russell Square.
+> 💡 **The Short Version.**
+> - **A party hostel:** **[Generator London](hotel:generator-london)**, in a former police building, says outright that it is one. It is the wrong choice before an early train.
+> - **A private room without the party:** **[Mentone Hotel](https://www.mentonehotel.com/)** and **[Ridgemount Hotel](https://www.ridgemounthotel.co.uk/)** anchor the Cartwright Gardens and Gower Street B&B strip. Check which rooms are en suite before you book either.
+> - **Windowless:** **[Zedwell Tottenham Court Road](hotel:zedwell-tottenham-court-road)** sells a windowless private Cocoon two minutes from the Museum.
+> - **Family apartments:** **[Morgan Hotel](hotel:morgan-hotel-bloomsbury)**, at similar money, with apartments up to 51 sq m.
+> - **At the top:** **[The Bloomsbury Hotel](hotel:the-bloomsbury-hotel)**, **[Kimpton Fitzroy London](hotel:kimpton-fitzroy-london)** and **[The Imperial](https://www.imperialhotels.co.uk/hotels/the-imperial/)**, rebuilt in 2026, all on or beside Russell Square.
 
 ## Which part of Bloomsbury
 

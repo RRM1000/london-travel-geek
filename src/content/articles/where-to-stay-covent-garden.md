@@ -27,7 +27,12 @@ faq:
     a: "Not Covent Garden. Platform access there is by four lifts or an emergency spiral staircase of 193 steps — no escalators — and a final flight down from the lifts means it is not wheelchair-accessible either. Leicester Square is 260 metres away, the shortest gap between adjacent stations on the whole network, and faster in both directions. Charing Cross, Embankment and Holborn are all within about ten minutes on foot and all better connected."
 ---
 
-> 💡 **The Short Version:** **[Strand Palace](hotel:strand-palace)** is the safe pick at about £140 — 785 rooms, so it still has stock when everything else has sold out. **[The Z Hotel Covent Garden](hotel:z-hotel-covent-garden)** starts at £70, but that grade has **no window at all**, and the first room here with one is £100. **hub by Premier Inn** on St Martin's Lane is about £95 for 11 square metres, and it has windowless rooms too. **[The Savoy](hotel:the-savoy)** and **[The Londoner](hotel:the-londoner)** stand a few hundred metres from both, at £700 and £450. And **Holborn is ten minutes east and £30 a night cheaper for the identical room.**
+> 💡 **The Short Version.**
+> - **The safe pick:** **[Strand Palace](hotel:strand-palace)**, about £140, with 785 rooms, so it still has stock when everything else has sold out.
+> - **The cheapest:** **[The Z Hotel Covent Garden](hotel:z-hotel-covent-garden)** starts at £70, but that grade has no window at all, and the first room here with one is £100.
+> - **Small and central:** **hub by Premier Inn** on St Martin's Lane, about £95 for 11 square metres. It has windowless rooms too.
+> - **The grand hotels:** **[The Savoy](hotel:the-savoy)** at £700 and **[The Londoner](hotel:the-londoner)** at £450, a few hundred metres from both.
+> - **To save money:** Holborn is ten minutes east and £30 a night cheaper for the identical room.
 
 Z Hotels runs twelve London hotels and publishes a from-rate for each on one website. **A Z Double — 9 square metres, one window — is £100 at its Covent Garden hotel and £70 at Z Holborn**, which Z's own site gives as five minutes away. For a family: the four-person Z Family is **£155 in Covent Garden and £95 in Holborn**.
 

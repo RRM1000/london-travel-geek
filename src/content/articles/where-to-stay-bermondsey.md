@@ -37,7 +37,11 @@ The first thing to understand is the shape of the place. **Bermondsey is long an
 
 The second is the calendar. **Maltby Street Market runs Friday evening, Saturday and Sunday**, the antiques market is Friday morning, and most of the Beer Mile arches only open on a Saturday. Come on a Tuesday and you get a residential area with one restaurant street.
 
-> 💡 **The Short Version:** **[Bermonds Locke](hotel:bermonds-locke)** is what tips the choice to this area over Bankside — 143 studios with real kitchens and a washer-dryer in the room, ten minutes from London Bridge. **[Bermondsey Square Hotel](hotel:bermondsey-square-hotel)** is about £180 with a shared terrace over the square and free breakfast if you book direct. **[Shangri-La The Shard](hotel:shangri-la-the-shard)** is about £550 — but check the aspect before you book, because the entry-level rooms face **south, away from London**. For cheaper, walk west: **[St Christopher's Village](hotel:st-christophers-village)** on Borough High Street sells a private double capsule from £53.
+> 💡 **The Short Version.**
+> - **Why here rather than Bankside:** **[Bermonds Locke](hotel:bermonds-locke)**, with 143 studios that have real kitchens and a washer-dryer in the room, ten minutes from London Bridge.
+> - **Under £200:** **[Bermondsey Square Hotel](hotel:bermondsey-square-hotel)**, about £180, with a shared terrace over the square and free breakfast if you book direct.
+> - **The Shard:** **[Shangri-La The Shard](hotel:shangri-la-the-shard)**, about £550. Check the aspect before you book, because the entry-level rooms face south, away from London.
+> - **Cheaper:** walk west to **[St Christopher's Village](hotel:st-christophers-village)** on Borough High Street, which sells a private double capsule from £53.
 
 ## Which part of Bermondsey and London Bridge
 

@@ -35,7 +35,12 @@ Marylebone is the grid of Georgian streets directly north of Oxford Street, runn
 
 **The Marble Arch corner** is for Hyde Park and the Central line. **The village** is the quiet middle, a few minutes from the Elizabeth line at Bond Street. **Baker Street and Marylebone Road** are for Regent's Park, Wembley trains and the cheapest rooms. **Langham Place** is the West End edge, five minutes from Oxford Circus.
 
-> 💡 **The Short Version:** On a budget, **The Z Hotel Gloucester Place** is £75 for a 14-square-metre room with a window, or £65 without one. In the village, **The Mandeville** starts at £200 booked direct, two minutes from Marylebone High Street. With children, **[The Landmark London](hotel:the-landmark-london)** has family rooms with two double beds and a pool with children's hours, and **Durrant's** has a family room with a separate bunk room for three. For a Wembley event, **[Dorset Square Hotel](hotel:dorset-square-hotel)** is five minutes from Marylebone station, nine minutes by train from the stadium. For the grand hotel, **[The Langham](hotel:the-langham-london)** at about £550, with afternoon tea in the Palm Court.
+> 💡 **The Short Version.**
+> - **On a budget:** **The Z Hotel Gloucester Place**, £75 for a 14-square-metre room with a window, or £65 without one.
+> - **In the village:** **The Mandeville**, from £200 booked direct, two minutes from Marylebone High Street.
+> - **With children:** **[The Landmark London](hotel:the-landmark-london)** has family rooms with two double beds and a pool with children's hours, and **Durrant's** has a family room with a separate bunk room for three.
+> - **For a Wembley event:** **[Dorset Square Hotel](hotel:dorset-square-hotel)**, five minutes from Marylebone station and nine minutes by train from the stadium.
+> - **The grand hotel:** **[The Langham](hotel:the-langham-london)**, about £550, with afternoon tea in the Palm Court.
 
 ## Which part of Marylebone
 

@@ -27,9 +27,12 @@ faq:
 
 ExCeL is a single building nearly a kilometre long, with a station at each end: **Custom House** (Elizabeth line and DLR) by the West Entrance, and **Prince Regent** (DLR only) by the East Entrance and the ICC conference suites. The two entrances are about 600 metres apart inside, so settle which end your event uses first. Our [ExCeL London guide](/articles/excel-london-guide/) covers the stations, parking and bag rules; this page covers where to sleep.
 
-> 💡 **The Short Version:** For a show at the **West Entrance**, including **MCM Comic Con**, stay on **Western Gateway**: the **ibis London ExCeL Docklands** is two minutes' walk from the venue and was **£76** on an October Sunday and **£185** on an October Saturday. For the **East Entrance and the ICC**, **Aloft London ExCeL** is a minute away at about **£115**, with an indoor pool. One stop from Custom House, **Canary Wharf** is **3 minutes** on the Elizabeth line and **Woolwich** **4**. The cheapest night in our budget hotels guide, **£34.99** on an October Sunday, was at **Travelodge London Docklands Central**, six minutes from Custom House by DLR. After an evening event, the last Elizabeth line train west leaves Custom House at **00:05**, or **22:35** on a Sunday; the **N551** night bus leaves every half hour after that.
->
-> **Three picks:** [ibis London ExCeL Docklands](hotelscom:215235) (£, £76 on an October Sunday, two minutes from ExCeL) · [Aloft London ExCeL](hotel:aloft-london-excel) (££, about £115, indoor pool beside the East Entrance) · [Sunborn London](hotelscom:463416) (£££, about £160, a moored superyacht on the dock).
+> 💡 **The Short Version.**
+> - **The West Entrance, including MCM Comic Con:** stay on Western Gateway. **[ibis London ExCeL Docklands](hotelscom:215235)** is two minutes' walk from the venue and was £76 on an October Sunday and £185 on an October Saturday.
+> - **The East Entrance and the ICC:** **[Aloft London ExCeL](hotel:aloft-london-excel)** is a minute away at about £115, with an indoor pool. [Sunborn London](hotelscom:463416) is a moored superyacht on the dock, about £160.
+> - **One stop away:** Canary Wharf is 3 minutes on the Elizabeth line and Woolwich 4.
+> - **The cheapest night:** **Travelodge London Docklands Central**, £34.99 on an October Sunday, six minutes from Custom House by DLR.
+> - **After an evening event:** the last Elizabeth line train west leaves Custom House at 00:05, or 22:35 on a Sunday. The N551 night bus leaves every half hour after that.
 
 ## The bases compared
 

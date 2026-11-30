@@ -33,7 +33,12 @@ The City of London is the Square Mile, from St Paul's in the west to the Tower i
 
 The range runs from a **£60 Z room on Fleet Street** and a hostel in St Paul's old choir school to **The Ned at about £400**, and several of the places below are apartments with kitchens.
 
-> 💡 **The Short Version:** On a budget, **[The Z Hotel City](hotelscom:h103089591)** on Fleet Street is £75 for a double with a window. For a family or a week, **[Locke at Broken Wharf](hotel:locke-at-broken-wharf)** has studios with kitchens by the Millennium Bridge at about £190, and **[Native King's Wardrobe](hotel:native-kings-wardrobe)** has apartments of up to three bedrooms by St Paul's. For the Tower, **[citizenM Tower of London](hotel:citizenm-tower-of-london)** is a minute from Tower Hill station with a ninth-floor rooftop bar. For a big night, **[The Ned](hotel:the-ned)** is a 1924 Lutyens bank with ten restaurants. Book Friday and Saturday nights, and eat in Spitalfields, Leadenhall Market or Shoreditch when the office streets close.
+> 💡 **The Short Version.**
+> - **On a budget:** **[The Z Hotel City](hotelscom:h103089591)** on Fleet Street, £75 for a double with a window.
+> - **A family or a week:** **[Locke at Broken Wharf](hotel:locke-at-broken-wharf)** has studios with kitchens by the Millennium Bridge at about £190, and **[Native King's Wardrobe](hotel:native-kings-wardrobe)** has apartments of up to three bedrooms by St Paul's.
+> - **For the Tower:** **[citizenM Tower of London](hotel:citizenm-tower-of-london)**, a minute from Tower Hill station, with a ninth-floor rooftop bar.
+> - **For a big night:** **[The Ned](hotel:the-ned)**, a 1924 Lutyens bank with ten restaurants.
+> - **When to book:** Friday and Saturday nights, and eat in Spitalfields, Leadenhall Market or Shoreditch when the office streets close.
 
 ## Weekdays, weekends and the price
 

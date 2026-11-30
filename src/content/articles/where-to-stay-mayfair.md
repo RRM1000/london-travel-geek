@@ -35,7 +35,12 @@ faq:
 
 For less, there is an underground hotel on Park Lane from £90; for a group or a long stay, there are apartments with kitchens.
 
-> 💡 **The Short Version:** **[Zedwell Park Lane](hotel:zedwell-park-lane)** is the cheapest bed in this guide at **£90 to £207**, and it is **windowless and entirely underground**. With a group or for a week, **[Native Mayfair](hotel:native-mayfair)** and **[No.5 Maddox Street](hotel:no5-maddox-street)** give you a kitchen. Among the grand hotels, choose on what you will use: **[The Connaught](hotel:the-connaught)** for its bar and Mount Street, **[Claridge's](hotel:claridges)** for the art deco rooms and the tea, **[45 Park Lane](hotel:45-park-lane)** if every window should face Hyde Park, **[Brown's](hotel:browns-hotel)** for family suites, and **[The Ritz](hotel:the-ritz-london)** only if you are happy to wear a jacket and tie to tea.
+> 💡 **The Short Version.**
+> - **The cheapest bed:** **[Zedwell Park Lane](hotel:zedwell-park-lane)**, £90 to £207, windowless and entirely underground.
+> - **A kitchen:** **[Native Mayfair](hotel:native-mayfair)** and **[No.5 Maddox Street](hotel:no5-maddox-street)**, for a group or a week.
+> - **The bar and the tea:** **[The Connaught](hotel:the-connaught)** for its bar and Mount Street, **[Claridge's](hotel:claridges)** for the art deco rooms and the tea.
+> - **Views and families:** **[45 Park Lane](hotel:45-park-lane)** if every window should face Hyde Park, **[Brown's](hotel:browns-hotel)** for family suites.
+> - **The Ritz:** **[The Ritz](hotel:the-ritz-london)** only if you are happy to wear a jacket and tie to tea.
 
 ## Which part of Mayfair
 

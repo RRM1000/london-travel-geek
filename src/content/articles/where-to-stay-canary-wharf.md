@@ -35,7 +35,12 @@ faq:
 
 Canary Wharf is a business district on the Isle of Dogs with three railways under it: the Elizabeth line, the Jubilee and the DLR. That makes it a practical base for Heathrow (about 48 minutes, no change), the City (seven minutes to Liverpool Street) and The O2 (one stop). The hotels are modern and air-conditioned, and several are aparthotels with kitchens. Little here is older than the 1980s apart from the docks and a terrace of Georgian warehouses; our [Canary Wharf area guide](/articles/canary-wharf-area-guide/) covers what there is to do.
 
-> 💡 **The Short Version:** For a kitchen, **[Locke London Canary Wharf](hotel:locke-canary-wharf)** has 279 studios and suites, five minutes from the Jubilee; the studios have a kitchen and a washer-dryer. For the river, **[Canary Riverside Plaza](hotelscom:h519049)** has 141 rooms of 37 m² or more beside the Uber Boat pier. **[Novotel London Canary Wharf](hotel:novotel-canary-wharf)**, **£156 to £229** on five sampled nights, has a pool and the Bōkan bars on floors 38 and 39. On a budget, **[Premier Inn Canary Wharf (Westferry)](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-canary-wharf-westferry.html)** is a minute from Westferry DLR, **[Point A](hotelscom:h9080289)** includes breakfast when you book direct, and **[Travelodge London Docklands Central](https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel)** at East India was £34.99 on a Sunday in October. **Sunday is the cheap night, not Saturday**: a Novotel double was £165 on Sunday 11 October and £227 on Saturday 17 October.
+> 💡 **The Short Version.**
+> - **For a kitchen:** **[Locke London Canary Wharf](hotel:locke-canary-wharf)**, with 279 studios and suites five minutes from the Jubilee. The studios have a kitchen and a washer-dryer.
+> - **For the river:** **[Canary Riverside Plaza](hotelscom:h519049)**, with 141 rooms of 37 m² or more beside the Uber Boat pier.
+> - **For a pool:** **[Novotel London Canary Wharf](hotel:novotel-canary-wharf)**, £156 to £229 on five sampled nights, with the Bōkan bars on floors 38 and 39.
+> - **On a budget:** **[Premier Inn Canary Wharf (Westferry)](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-canary-wharf-westferry.html)** is a minute from Westferry DLR, **[Point A](hotelscom:h9080289)** includes breakfast when you book direct, and **[Travelodge London Docklands Central](https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel)** at East India was £34.99 on a Sunday in October.
+> - **When to book:** Sunday is the cheap night, not Saturday. A Novotel double was £165 on Sunday 11 October and £227 on Saturday 17 October.
 
 ## Canary Wharf hotels at a glance
 

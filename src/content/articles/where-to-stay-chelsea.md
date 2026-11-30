@@ -31,7 +31,13 @@ faq:
 
 **Knightsbridge** is the busy half: Harrods, Hyde Park and the grand hotels on the main road, with the Piccadilly line running straight to Heathrow. **Chelsea** is the quiet half: garden squares, townhouse hotels of 14 to 56 rooms, and Sloane Square station at the top of the King's Road. The South Kensington museums are a walk from either.
 
-> 💡 **The Short Version:** **For the lowest price**, [Zedwell Knightsbridge](hotel:zedwell-knightsbridge) is £89 to £257 for a windowless room for two. **With a window**, the **Sloane Square Hotel** sells small doubles from about £128 on the square itself. **For a Chelsea townhouse**, [San Domenico House](hotel:san-domenico-house) is about £240 and [The Chelsea Townhouse](hotel:the-chelsea-townhouse) about £260. **For Sloane Street**, [The Cadogan](hotel:the-cadogan-belmond) is about £450 and gives guests the key to Cadogan Place's private gardens and tennis courts. **For a pool**, The Berkeley has an open-air one on its roof in spring and summer, and Bulgari a 25-metre one in its spa. **With children**, [The Lanesborough](hotel:the-lanesborough) has a butler for every room and splash hours in its spa pool. **For a kitchen**, Cheval runs apartments off Sloane Square and behind Harrods.
+> 💡 **The Short Version.**
+> - **The lowest price:** [Zedwell Knightsbridge](hotel:zedwell-knightsbridge), £89 to £257 for a windowless room for two. With a window, the **Sloane Square Hotel** sells small doubles from about £128 on the square itself.
+> - **A Chelsea townhouse:** [San Domenico House](hotel:san-domenico-house), about £240, and [The Chelsea Townhouse](hotel:the-chelsea-townhouse), about £260.
+> - **Sloane Street:** [The Cadogan](hotel:the-cadogan-belmond), about £450, which gives guests the key to Cadogan Place's private gardens and tennis courts.
+> - **A pool:** The Berkeley has an open-air one on its roof in spring and summer, and Bulgari a 25-metre one in its spa.
+> - **With children:** [The Lanesborough](hotel:the-lanesborough), with a butler for every room and splash hours in its spa pool.
+> - **A kitchen:** Cheval runs apartments off Sloane Square and behind Harrods.
 
 ## Which part of Chelsea and Knightsbridge
 
