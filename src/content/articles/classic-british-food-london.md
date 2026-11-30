@@ -137,11 +137,11 @@ A date sponge soaked in hot toffee sauce, served with cream or custard, usually 
 
 ### Treacle tart
 
-Shortcrust pastry filled with golden syrup, breadcrumbs and lemon juice and baked until set — golden syrup, not treacle proper. **[St. JOHN](https://stjohnrestaurant.com/)** in Smithfield, Fergus Henderson's nose-to-tail restaurant, open since 1994 and Michelin-starred since 2009, is known for its version, and for the bone marrow below.
+Shortcrust pastry filled with golden syrup, breadcrumbs and lemon juice and baked until set — golden syrup, not treacle proper. **[St. JOHN](https://stjohnrestaurant.com/)** in Smithfield, Fergus Henderson's nose-to-tail restaurant, open since 1994 and Michelin-starred since 2009, is known for its version, and for roast bone marrow on toast.
 
-![Three roasted bone marrow halves on a plate with a wedge of toast and a parsley salad.](../../assets/articles/classic-british-food-london/st-john-bone-marrow.jpg)
+![A round treacle tart dusted with icing sugar, half covered in custard, on a white plate with mint and redcurrants.](../../assets/articles/classic-british-food-london/treacle-tart-custard.jpg)
 
-*Bone marrow at St. JOHN.*
+*Treacle tart with custard. Photo: [Peter Smith](https://commons.wikimedia.org/wiki/File:Treacle_tart_with_custard_at_the_Blue_Vinny.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.*
 
 ### Spotted dick and sherry trifle
 
