@@ -33,7 +33,12 @@ faq:
 
 Thai food in London is now regional, and the regions differ: Isaan food from the north-east is sour, fermented and built on dried chilli, while Southern Thai is coconut-rich and hotter again. This guide is arranged by **what each kitchen actually cooks**.
 
-> 💡 **The Short Version:** **AngloThai** is the only Michelin-starred Thai restaurant in the UK. **Kiln** in Soho cooks everything over wood and charcoal — sit at the counter. **Singburi** moved to Shoreditch in 2025 and holds a Bib Gourmand for 2026. **Esarn Kheaw** has cooked Isaan on the Uxbridge Road since 1992. And **Plaza Khao Gaeng** does Southern curry-over-rice at three sites.
+> 💡 **The Short Version.**
+> - **The most cited:** **Singburi** in Shoreditch (seven sources), with a Bib Gourmand for 2026. Walk-ins welcome, closed Mondays.
+> - **The star:** **AngloThai** in Marylebone (six sources), the only Michelin-starred Thai restaurant in the UK. Tasting menus; book well ahead.
+> - **Over charcoal:** **Kiln** in Soho (five sources), where everything is cooked on one counter. The counter is walk-in only, and lunch is cheaper than dinner.
+> - **Curry over rice:** **Plaza Khao Gaeng** (five sources), Southern Thai, with a Bib Gourmand for 2026 and three sites.
+> - **Isaan:** **Esarn Kheaw** in Shepherd's Bush, open since 1992. Evenings only, Monday to Saturday.
 
 > 📊 **The evidence behind this guide.**
 > **13 sources carrying 126 citations** across **63 named restaurants**. **18 restaurants are named by two or more independent sources; 1 holds a Michelin star.**

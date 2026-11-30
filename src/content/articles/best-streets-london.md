@@ -29,7 +29,13 @@ faq:
 
 London's street lists come in three kinds: pretty residential streets, shopping streets and famous roads. This guide counts all three and ranks each street by how many independent sources name it. Our guides to [London's markets](/articles/best-london-markets/) and [Oxford Street](/articles/oxford-street-guide/) cover those two subjects in full; this page is for the streets themselves, with the day to go and the station.
 
-> 💡 **The Short Version:** **Portobello Road** is named by more sources than any other street, 18, and **Saturday** is the day. **Carnaby Street** and **Neal's Yard** follow with 13 each, then **Kynance Mews** and **Oxford Street** with 12. **Columbia Road** is a flower market on Sunday morning and an ordinary street the rest of the week. **Oxford Street** has been traffic-free between Orchard Street and Great Portland Street since 26 October 2026.
+> 💡 **The Short Version.**
+> - **The most cited:** **Portobello Road** (18 sources). Saturday is the full market and the only day the antique arcades open.
+> - **The photograph:** **Kynance Mews** in South Kensington (12 sources). Go on a weekday before 10am, before the queue for a clear shot of the arch.
+> - **Shopping:** **Carnaby Street** (13 sources), a pedestrianised street of fashion shops and cafés, with lights across it in winter.
+> - **A courtyard:** **Neal's Yard** and Seven Dials (13 sources). Use Leicester Square or Holborn station, not Covent Garden, which has a 193-step spiral staircase.
+> - **Sunday:** **Columbia Road** is a flower market every Sunday from 8am to about 3pm, and an ordinary street the rest of the week.
+> - **Traffic-free:** **Oxford Street** (12 sources) has been closed to traffic between Orchard Street and Great Portland Street since 26 October 2026.
 
 > 📊 **The evidence behind this guide.**
 > **28 independent sources carrying 392 citations** across **124 named streets**. **69 are named by two or more sources; 3 carry a dated ranking.**

@@ -27,7 +27,12 @@ heroImageAlt: "Traders and shoppers under the green ironwork and festoon lights 
 
 **Covered food halls** — Seven Dials, the Arcades, Market Halls, Boxpark — trade most days, have seating and work in the rain. **Outdoor markets** — Maltby Street, Broadway Market, the Southbank Centre — have better atmosphere and worse seating, and several of them only trade two or three days a week. Turning up on the wrong day wastes a morning, so this guide is built around days.
 
-> 💡 **The Short Version:** **Borough Market** is the biggest, with 100+ stalls by London Bridge: Tuesday to Sunday, **closed Mondays**. **Seven Dials Market** in Covent Garden is the covered hall in the centre, 21 traders, open daily. **Maltby Street**, ten minutes from Borough, trades only Friday evening, Saturday and Sunday; the **Southbank Centre Food Market** is Friday to Sunday; **Broadway Market** in Hackney is Saturday and Sunday. On a Monday, go to a food hall: Seven Dials, Arcade, Market Halls and Mercato Mayfair all trade every day. **Mercato Metropolitano at Elephant & Castle closes at the end of 2026.**
+> 💡 **The Short Version.**
+> - **The biggest:** **Borough Market**, 100-plus stalls by London Bridge, open Tuesday to Sunday and **closed Mondays**.
+> - **Under cover, in the centre:** **Seven Dials Market** in Covent Garden, 21 traders, open daily.
+> - **At weekends:** **Maltby Street**, ten minutes from Borough, trades only Friday evening, Saturday and Sunday. The **Southbank Centre Food Market** runs Friday to Sunday, and **Broadway Market** in Hackney is Saturday and Sunday.
+> - **On a Monday:** go to a food hall. Seven Dials, Arcade, Market Halls and Mercato Mayfair all trade every day.
+> - **Closing:** **Mercato Metropolitano at Elephant & Castle** closes at the end of 2026.
 
 ## Which markets are open on which day
 

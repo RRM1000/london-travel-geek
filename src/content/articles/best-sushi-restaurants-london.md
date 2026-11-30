@@ -33,7 +33,13 @@ faq:
 
 It covers restaurants where sushi, sashimi or handrolls are what the kitchen is known for. A Japanese room with a sushi counter among a much longer menu is in a short section near the end, and the [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) covers ramen, izakaya, yakitori and kaiseki.
 
-> 💡 **The Short Version:** **Sushi Tetsu** in Clerkenwell is number one on Time Out's list of London's 20 best sushi restaurants, and **Sushi Kanesaka** in Mayfair is the only Michelin star among the kitchens Michelin files under sushi. **Sumi** in Notting Hill is the most-named à la carte room. For an omakase without the four-figure bill, **Sushi Kyu** in Soho is £51.80 at lunch and **Cubé** in Mayfair £89.70. **Temaki** and **Miokuru** do handrolls, **Kulu Kulu** is the conveyor belt, and **Sushi Show**, **Atari-Ya** and **Eat Tokyo** are the cheap end.
+> 💡 **The Short Version.**
+> - **The most cited:** **Sushi Kanesaka** in Mayfair (13 sources), one Michelin star. The omakase is £420 a head plus 15% service, for dinner Tuesday to Saturday.
+> - **Time Out's number one:** **Sushi Tetsu** in Clerkenwell, seven seats and omakase at £187. Tables go on sale at 12pm every Monday for the following week.
+> - **À la carte:** **Sumi** in Notting Hill (ten sources), with nigiri by the pair. Monday opens at 5.30pm.
+> - **Omakase for less:** **Sushi Kyu** in Soho, £51.80 at lunch, with ten counter seats. Book.
+> - **By the piece:** **Eel Sushi** in Notting Hill (seven sources), from £4 a piece. Open noon to 10pm daily, and a queue forms from noon.
+> - **The conveyor belt:** **Kulu Kulu** in Soho, with plates at £3 to £5.20 and a 45-minute dining policy. Closed Sundays.
 
 > 📊 **The evidence behind this guide.**
 > **29 independent sources carrying 369 citations** across **140 named restaurants**. **79 restaurants are named by two or more independent sources.**

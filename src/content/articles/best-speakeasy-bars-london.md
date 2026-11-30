@@ -29,7 +29,13 @@ faq:
 
 The bars are ranked by how many independent sources name them: judged awards, editorial lists, blogs, YouTube creators and Reddit threads.
 
-> 💡 **The Short Version:** **Discount Suit Company** in Spitalfields and **Nightjar** on City Road are the hidden bars the most sources name. **The Mayor of Scaredy Cat Town** is the one through the fridge. For a judged verdict, **Archive & Myth**, reached through the Hippodrome Casino, is No.18 in the Top 50 Cocktail Bars 2026, and **The Spy Bar** sits behind a door in The OWO, the old War Office. **Barts** in Chelsea is the one with a password. The cheapest way in is before 7pm: **£9 cocktails at Supermax** under a King's Cross pizzeria, and **£10 classics at Opium** behind its jade door in Chinatown.
+> 💡 **The Short Version.**
+> - **The most cited:** **Discount Suit Company** in Spitalfields and **Nightjar** on City Road (13 sources each). Book Discount Suit at weekends, and Nightjar has live music every night from 9pm.
+> - **Through the fridge:** **The Mayor of Scaredy Cat Town** (11 sources), behind a fridge door in The Breakfast Club on Artillery Lane. It opens at 5pm, and at noon on Saturday for a boozy brunch.
+> - **The password:** **Barts** in Chelsea, the only bar on the page that asks for one. Closed Monday and Tuesday.
+> - **The award-listed:** **Archive & Myth**, No.18 in the Top 50 Cocktail Bars 2026, reached through the Hippodrome Casino. Book a table.
+> - **The old War Office:** **The Spy Bar** at The OWO, where Sotiris Konomi is CLASS Bar Manager of the Year 2026. Open Tuesday to Saturday from 5pm.
+> - **The cheapest way in:** **Opium** in Chinatown, where Classic Hour, 5pm to 7pm every day, puts every classic at £10.
 
 > 📊 **The evidence behind this guide.**
 > **26 independent sources carrying 308 citations** across **118 named bars**. **52 bars are named by two or more independent sources.**

@@ -31,7 +31,12 @@ Sri Lankan food in London splits in two: the central restaurants in Soho, Covent
 
 **Sri Lankan often gets filed under South Indian**, and they are not the same cooking: Sri Lanka runs on grated coconut, tamarind, smoked goraka fruit and dried Maldive fish, and its core dishes have no equivalent across the water. Where a kitchen cooks both, this guide says so.
 
-> 💡 **The Short Version:** **Hoppers** holds a MICHELIN Bib Gourmand and is named by nineteen sources. **Rambutan** in Borough Market is the one the Good Food Guide rates higher. **Kolamba** for a Soho dinner you can actually book. **Jaffna House** in Tooting has cooked the same northern repertoire since 1991, and nothing on its menu is expensive. **Karapincha** for kothu roti chopped to order inside Canary Wharf station.
+> 💡 **The Short Version.**
+> - **The most cited:** **Hoppers** (19 sources), a Michelin Bib Gourmand in the 2026 guide. Soho takes bookings for two to four and runs a virtual queue for everyone else.
+> - **The Good Food Guide's higher rating:** **Rambutan** in Borough Market (12 sources), cooking over an open wood fire. Counter seats are the ones to want, and it books weeks out.
+> - **A Soho dinner you can book:** **Kolamba** (13 sources), a Good Food Guide Local Gem. The bar counter is kept for walk-ins.
+> - **The northern repertoire:** **Jaffna House** in Tooting (12 sources), trading since 1991 and cheap. Walk in, or book on its site.
+> - **The station counter:** **Karapincha** inside Canary Wharf station, for kothu roti. Walk-in only, on office hours.
 
 > 📊 **The evidence behind this guide.**
 > **28 independent sources carrying 135 citations** across **33 named venues**. **19 are named by two or more independent sources, and one holds a dated award.**

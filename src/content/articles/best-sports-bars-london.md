@@ -29,7 +29,13 @@ faq:
 
 **This guide covers the bars and pubs in London built around watching live sport**: big screens, a fixtures list, and tables you can book for the match.
 
-> 💡 **The Short Version:** Saturday 3pm Premier League kick-offs aren't shown on UK TV, so no pub will be showing that match. For everything else, the most-named sports bars are the **Greenwood** in Victoria (30-plus screens and a 150-inch LED wall, sound on), **BOX Piccadilly** (33 screens over three floors, opened October 2025), **Big Penny Social** in Walthamstow (a beer hall for 700), **Brigadiers** (Indian barbecue in the City), **Belushi's** and **Boxpark**. Time Out ranks **The Hercules Pillars** in Holborn the best football pub, and named **Café Kick** the best bar in London in 2026. **Book for any big match**: most of these take online bookings, and some seat you by the screen showing your game only if you name it when you book.
+> 💡 **The Short Version.**
+> - **First, check the match:** Saturday 3pm Premier League kick-offs aren't shown on UK TV, so no pub will be showing that game.
+> - **The flagship:** **Greenwood** in Victoria (seven sources), with 30-plus screens and a 150-inch LED wall, sound on. It gets busy on big match days, so book.
+> - **For the NFL:** **BOX Piccadilly**, 33 screens over three floors and the NFL's official UK sports bar partner. Book for NFL nights.
+> - **A beer hall for 700:** **Big Penny Social** in Walthamstow. It closes at 8pm on Sundays, so a Sunday evening kick-off is out.
+> - **The football pub:** **The Hercules Pillars** in Holborn, Time Out's number one of 42 football pubs. Many matches go out with the sound off.
+> - **No bookings:** **Café Kick** on Exmouth Market, Time Out's best bar in London for 2026. First come, first served, so arrive early.
 
 > 📊 **The evidence behind this guide.**
 > **22 independent sources carrying 563 citations** across **370 named venues**. **90 venues are named by two or more independent sources.**

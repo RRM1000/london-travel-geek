@@ -34,7 +34,13 @@ faq:
 
 A Sunday roast is a joint of meat with a Yorkshire pudding, roast potatoes and gravy, served in pubs from about midday on Sundays. In London's ranked pubs a meat roast costs £24 to £33, and the best-known tables go weeks ahead. Every pub below is placed by how many independent awards, critics and reviewers name it, and by where it finished when a ranking exists.
 
-> 💡 **The Short Version:** **The Devonshire** in Soho is the most-cited roast in London and the UK's number one gastropub: rib of beef, £33, with tables released three weeks ahead every Thursday. **The Red Lion & Sun** in Highgate is #3 in the country and does a £15 children's roast. **Canton Arms** in Stockwell keeps tables back for walk-ins. **The Harwood Arms** is London's only Michelin-starred pub, at £64 for two courses. **Blacklock** is the group answer, at £28 a head for beef, lamb and pork together. For a deal, **Smith's Bar & Grill** in Paddington runs a bottomless roast for £42 a head.
+> 💡 **The Short Version.**
+> - **The most cited:** **The Devonshire** in Soho (six sources), rib of beef at £33. Tables are released every Thursday at 10.30am, three weeks ahead.
+> - **Third in the country:** **The Red Lion & Sun** in Highgate, with a £15 children's roast. Garden tables are booked by phone 48 hours ahead.
+> - **Walk-ins welcome:** **Canton Arms** in Stockwell keeps tables back for walk-ins. Sunday lunch stops at 3.45pm.
+> - **The Michelin star:** **The Harwood Arms** in Fulham, £64 for two courses, with roasts until 8.15pm. Tables open 90 days ahead.
+> - **For a group:** **Blacklock** (five sources, all video), where the All In is beef, lamb and pork together at £28 a head for two or more.
+> - **Bottomless:** **Smith's Bar & Grill** in Paddington, 90 minutes of unlimited small plates, roasts and puddings for £42 a head.
 
 > 📊 **The evidence behind this guide.**
 > **20 sources carrying 106 citations** across **69 named pubs and restaurants**. **22 are named by two or more independent sources; 26 carry a dated ranking.**
