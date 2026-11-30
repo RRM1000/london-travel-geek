@@ -31,7 +31,13 @@ faq:
 
 Lebanese mezze, a Turkish charcoal grill in Dalston, Palestinian home cooking in a Notting Hill townhouse and Kuwaiti machboos in Knightsbridge are four different cuisines, arranged here **by tradition**. Greek food has its own page: [**The Best Greek Restaurants in London**](/articles/best-greek-restaurants-london/).
 
-> 💡 **The Short Version:** **Al Waha** is the Lebanese room the most sources name. **The Barbary** seats about twenty around an open grill. **Mangal 2** in Dalston is the most-cited Turkish restaurant. **Akub** cooks Palestinian food at fine-dining level. **Pilpel** does a falafel lunch for about £8 in the City.
+> 💡 **The Short Version.**
+> - **The most cited:** **Bubala** in Spitalfields (five sources), entirely vegetarian, with small plates off the charcoal grill. It books weeks ahead.
+> - **The Lebanese pick:** **Al Waha** in Bayswater (four sources), where ten cold mezze plates make a full dinner. Book a few days ahead.
+> - **Palestinian:** **Akub** in Notting Hill (four sources), for Fadi Kattan's bukjet mousakhan. It books weeks ahead.
+> - **Syrian:** **Imad's Syrian Kitchen** in Kingly Court (four sources), a Michelin Bib Gourmand. It books weeks ahead.
+> - **Walk-in only:** **The Barbary** in Neal's Yard seats about twenty around an open grill, and there is always a wait.
+> - **Cheap:** **Pilpel** in Spitalfields, a falafel lunch for about £8.
 
 > 📊 **The evidence behind this guide.**
 > Counted separately for each cuisine: **Middle Eastern — 14 sources, 177 citations across 104 restaurants, 37 named twice or more**; **Turkish — 7 sources, 97 citations across 53 restaurants, 27 named twice or more**.

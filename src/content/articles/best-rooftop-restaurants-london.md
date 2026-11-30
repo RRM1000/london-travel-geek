@@ -33,7 +33,13 @@ Five of these restaurants hold a Michelin star in the 2026 guide. The rest do no
 
 Several of these are bars that serve food, and several are not rooftops at all but sealed rooms high in a building. Both are marked below.
 
-> 💡 **The Short Version:** **Brooklands by Claude Bosi** has two Michelin stars and a terrace for 26 at the top of The Peninsula. **Angler** is a starred seafood restaurant whose terrace has a roof that closes, so it works all year. **The River Café** is the riverside answer and has been since 1987. **Seabird** is named by more sources than anything else on a roof in London. **The Culpeper** is Time Out's number one, a pub with a herb garden on the roof that is closed until spring 2027. **Frank's Cafe** is the cheap one and is summer only (15 May to 12 September in 2026). And **Sky Garden is free** — you never have to buy dinner to get up there.
+> 💡 **The Short Version.**
+> - **The most cited:** **Seabird** in Southwark (nine sources, level with The River Café), on the 14th floor looking north to St Paul's. The oyster happy hour runs 3pm to 6pm daily.
+> - **The Michelin-starred terrace:** **Brooklands by Claude Bosi** at the top of The Peninsula has two stars and a terrace for 26. If the weather turns, staff move you inside.
+> - **All year:** **Angler** in Moorgate, one Michelin star, with a heated terrace and a roof that retracts.
+> - **By the river:** **The River Café** in Hammersmith (nine sources), open since 1987. Book summer lunch on the terrace.
+> - **Time Out's number one:** **The Culpeper** in Spitalfields, a pub with a herb garden on the roof. The roof is closed until spring 2027, but the pub and restaurant stay open.
+> - **Free:** **Sky Garden** is free with a timed ticket, so you never have to buy a meal for the view.
 
 > 📊 **The evidence behind this guide.**
 > **19 sources carrying 426 citations** across **212 named venues**. **92 are named by two or more independent sources; 7 are named by a judged guide.**

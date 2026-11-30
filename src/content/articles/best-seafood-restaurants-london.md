@@ -29,7 +29,13 @@ London has no coastline, but Cornish day boats, Devon crab, Scottish langoustine
 
 Seafood here comes three ways: shucked at an **oyster counter**, cooked whole over **charcoal**, or bought across a **fishmonger's slab** and cooked in the room behind it. Every restaurant below is placed by how many independent awards, critics and reviewers name it, and the two most-cited, J Sheekey (since 1896) and Scott's (since 1851), are among the oldest.
 
-> 💡 **The Short Version:** **J Sheekey** is the most-cited seafood restaurant in London, and **Scott's** is second. **Wiltons** has been trading since 1742. **The Sea, The Sea** is a working fishmonger with a bistro above it. **Behind** and **Angler** are the starred fish kitchens. **Manzi's** and **Sam's Riverside** do £2 oysters. And **Billingsgate** is open to the public before dawn.
+> 💡 **The Short Version.**
+> - **The most cited:** **J Sheekey** in Covent Garden (nine sources), open since 1896. Sit at the counter for oysters and the fish pie.
+> - **Second:** **Scott's** in Mayfair (seven sources), trading since 1851. Under-sixes are admitted only at weekend and holiday lunch.
+> - **The oldest:** **Wiltons** in St James's, founded in 1742. It keeps a dress code, serves dinner only on Saturday and is closed Sunday.
+> - **Starred fish kitchens:** **Behind** in London Fields, open Wednesday to Saturday only, and **Angler** in Moorgate. Both book weeks ahead.
+> - **Cheap oysters:** **Manzi's** in Soho, Poole rock oysters from £2, 3pm to 7pm Tuesday to Saturday and all day Sunday.
+> - **Before dawn:** **Billingsgate** fish market is open to the public from 4am to 8:30am, and closed Sunday and Monday.
 
 > 📊 **The evidence behind this guide.**
 > **15 sources carrying 187 citations** across **106 named restaurants**. **31 restaurants are named by two or more independent sources; 8 carry a dated award.**

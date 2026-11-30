@@ -30,7 +30,13 @@ London cooks several kinds of pizza: a soft Neapolitan you eat with a knife and 
 
 The judges disagree too: the Italians pick a Neapolitan pizzeria in Chiswick and the British pick a Bermondsey newcomer for 2026 and a pub kitchen in Leyton for 2025. This guide opens with the places that won something, then sorts the rest by style.
 
-> 💡 **The Short Version:** **Five Feet** in Bermondsey won National Pizza of the Year 2026 and opened on 11 November. **Short Road Pizza** won in 2025 and tops Time Out's London list. **Napoli on the Road** is first in Europe. **Crisp Pizza** is named by more sources than anything else in London. **50 Kalò** is the closest good pizza to the tourist centre. **Ria's** does Detroit. **Rudy's** and **Yard Sale** are the reliable walk-ins.
+> 💡 **The Short Version.**
+> - **The most cited:** **Crisp Pizza** at The Marlborough in Mayfair (11 sources), New Haven-style and charred at the edge. No pizza on Mondays, and the basement pizzeria takes bookings.
+> - **The national champion:** **Five Feet** in Bermondsey, National Pizza of the Year 2026 for a Sicilian square pie, opened on 11 November. Tuesday to Saturday evenings only.
+> - **The 2025 winner:** **Short Road Pizza** in Leyton, also Time Out's number one. A walk-in residency inside the William The Fourth pub, so the kitchen keeps shorter hours than the bar.
+> - **First in Europe:** **Napoli on the Road** in Chiswick, top of the 2026 50 Top Pizza list for Europe. It books ahead at weekends.
+> - **Near the tourist centre:** **50 Kalò**, one minute from Charing Cross and fourth in Europe in 2026. Order the fried starters.
+> - **A walk-in slice:** **Bad Boy Pizza Society** in Seven Dials Market (eight sources), third at the National Pizza Awards 2026.
 
 > 📊 **The evidence behind this guide.**
 > **31 sources carrying 262 citations** across **126 named pizzerias**. **39 pizzerias are named by two or more independent sources; 24 carry a dated award.**

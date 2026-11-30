@@ -33,7 +33,13 @@ faq:
 
 There is **Nikkei** — the Japanese-Peruvian cooking that came out of Japanese migration to Peru, which is why a Notting Hill room can charge £120 for a menu built on raw fish. There is **criollo**, the stews, rice dishes and charcoal chicken that Peruvian families in Lambeth, Southwark and Elephant and Castle have eaten since the 1970s. And there is **ceviche and pisco as a bar format**, where the curing counter and the spirits list are the room rather than the menu. **This guide splits them.**
 
-> 💡 **The Short Version:** **Lima** in Fitzrovia tops Time Out's ranked twenty and is the only Peruvian restaurant Greater London has ever starred. **Coya** is named by more sources than anything else here, and priced accordingly. **Tierra Peru** on Essex Road is the one Peruvian Londoners send you to. For Nikkei without the Mayfair bill, **Ayllu** in Paddington. For criollo, **Sabor Peruano** at Elephant and Castle. Under £20 a head: **Chan Chan** in Peckham's Rye Lane Market and **Lima Limón** in Brixton's Market Row.
+> 💡 **The Short Version.**
+> - **The most cited:** **Coya** in Mayfair (seven of 13 sources), open until 1am and priced to match. It books weeks ahead at weekends.
+> - **Time Out's number one:** **Lima** in Fitzrovia, the only Peruvian restaurant Greater London has starred. Closed Sundays, with a £27 two-course weekday lunch.
+> - **What Peruvian Londoners eat:** **Tierra Peru** in Islington (six sources). Bookings are by phone, and it opens at 5pm Monday to Wednesday.
+> - **Nikkei:** **Ayllu** in Paddington, open until midnight on Fridays and Saturdays. The weekend samba brunch is loud.
+> - **Criollo:** **Sabor Peruano** at Elephant and Castle. Closed Mondays, and it shuts at 9pm Tuesday to Saturday.
+> - **Cheaper ceviche:** **Señor Ceviche** in Kingly Court, ceviche at £11 to £13.
 
 > 📊 **The evidence behind this guide.**
 > **13 independent sources carrying 79 citations** across **29 named venues**, and **17 venues are named by two or more independent sources**.

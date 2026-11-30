@@ -29,7 +29,13 @@ faq:
 
 This guide is about autumn colour: which trees, in which named spot inside each place, and when to go. For London's green spaces more broadly, including the swimming ponds and Richmond Park as a deer park, see our [guide to London's best parks and gardens](/articles/best-parks-gardens-london/).
 
-> 💡 **The Short Version:** Seven of the fifteen sources name **Richmond Park**, for the Isabella Plantation's Acer Glade and the deer. **Kew Gardens**, named by six, has the widest range of named trees and is the only entry that charges. Richmond and **Bushy Park** are also where the deer rut runs, from late September to early November — keep 50 metres back. **St James's Park** (five sources) and **Greenwich Park** (four) are the free, central options. In 2026 many trees dropped leaves early after May's 35C heatwave, the Guardian reported on 1 September, so check a park's own update before a special trip.
+> 💡 **The Short Version.**
+> - **The most cited:** **Richmond Park** (seven of 15 sources), for the Isabella Plantation's Acer Glade. Free. It and **Bushy Park** are London's two deer parks, and the rut runs from late September to early November, so keep 50 metres back.
+> - **The widest range of trees:** **Kew Gardens** (six sources), and the only entry that charges: £25 to £28 at peak, £17 to £20 off-peak.
+> - **Central and free:** **St James's Park** (five sources), for the view from the Blue Bridge. Open 5am to midnight.
+> - **Old trees:** **Greenwich Park** (four sources), with 400-year-old chestnuts and a 750-year-old oak. Free, open 6am to dusk.
+> - **The Broad Walk:** **Regent's Park and Primrose Hill** (four sources), a golden tunnel of trees. Free.
+> - **Before a special trip:** in 2026 many trees dropped leaves early after May's 35C heatwave, the Guardian reported on 1 September, so check a park's own update.
 
 > 📊 **The evidence behind this guide.**
 > **15 independent sources carrying 60 citations** across **28 named places**, of which **11 are named by two or more independent sources.**

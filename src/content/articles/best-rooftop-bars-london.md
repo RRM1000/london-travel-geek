@@ -35,7 +35,12 @@ faq:
 
 This guide counts how many independent lists name each bar. For a roof where the food is the main reason to go, see the [rooftop and riverside restaurants guide](/articles/best-rooftop-restaurants-london/); for the views themselves, free and paid, see [the best views in London](/articles/best-views-london/).
 
-> 💡 **The Short Version:** **Netil 360**, **Frank's Cafe**, **Sabine** and **12th Knot** are named by ten sources each. In winter, go to **Sabine** (retractable roofs, heated) or **Radio Rooftop** (heated patios); **Frank's**, Time Out's number one the **Queen Elizabeth Hall Roof Garden**, **The Culpeper**, **Bussey** and **Roof East** are shut until spring 2027. The **Sky Garden** is free with a booked ticket. Many of these bars are 21 and over in the evening.
+> 💡 **The Short Version.**
+> - **The most cited:** **Netil 360** in Hackney, **Frank's Cafe**, **Sabine** and **12th Knot** (ten sources each).
+> - **In winter:** **Sabine** at St Paul's has retractable roofs and heating, and after 4pm it is strictly 21 and over. **Radio Rooftop** on the Strand has heated patios and is also 21 and over.
+> - **On the South Bank:** **12th Knot** at the top of Sea Containers. The terrace cannot be booked and closes at 10pm.
+> - **Free:** **Sky Garden** is free with a ticket booked online, released up to three weeks ahead.
+> - **Closed until spring 2027:** Time Out's number one, the **Queen Elizabeth Hall Roof Garden**, along with Frank's Cafe, The Culpeper, Bussey and Roof East.
 
 > 📊 **The evidence behind this guide.**
 > **20 independent sources carrying 420 citations** across **126 named bars**. **76 are named by two or more sources.**

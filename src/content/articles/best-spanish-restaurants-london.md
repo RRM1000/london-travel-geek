@@ -27,7 +27,12 @@ faq:
 
 Spanish food in London splits into two things: **tapas counters** where you stand and eat with your hands, and **Basque asadors** built around a coal fire and a single enormous piece of beef.
 
-> 💡 **The Short Version:** **Sabor** ranks first, and the suckling pig is upstairs. **Lurra** and **Ibai** do Basque asador beef. **José** is standing-room with no bookings. **Pizarro** is the same chef with tables. And **Barrafina** is a counter you can book.
+> 💡 **The Short Version.**
+> - **The most cited:** **Sabor** in Mayfair (five sources, level with Barrafina), with a Michelin star. The suckling pig is in the upstairs asador, which books separately. Closed Sunday.
+> - **A counter you can book:** **Barrafina** (five sources), with five London sites. Dean Street is walk-in only.
+> - **Sherry bar or table:** **José** in Bermondsey (four sources) has standing room and no bookings, and is full from six. **Pizarro**, a few doors up, is the same chef with tables you can book.
+> - **Basque asador:** **Lurra** in Marylebone and **Ibai** in Farringdon, both grilling aged beef over coals. Both book weeks ahead.
+> - **Small plates:** **Morito** on Exmouth Market (four sources), Spanish and North African, walk-in only.
 
 > 📊 **The evidence behind this guide.**
 > **9 sources carrying 102 citations** across **49 named restaurants**. **20 restaurants are named by two or more independent sources; 3 hold a Michelin star.**
