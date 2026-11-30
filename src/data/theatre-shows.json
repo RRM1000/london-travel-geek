@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "shows": [
   {
    "slug": "a-christmas-carol-2026",
@@ -104,21 +104,6 @@
    "opening": "2022-05-27",
    "closing": null,
    "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "affluenza",
-   "name": "Affluenza",
-   "venue": "Riverside Studios",
-   "venueSlug": "riverside-studios",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-09-26",
-   "pressNight": "2026-10-05",
-   "opening": "2026-09-26",
-   "closing": "2026-11-28",
-   "bookingFrom": "2026-07-08",
    "priorityFrom": null
   },
   {
@@ -587,6 +572,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "burlesque-the-musical-wimbledon",
+   "name": "Burlesque The Musical",
+   "venue": "New Wimbledon Theatre",
+   "venueSlug": "new-wimbledon-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-20",
+   "closing": "2027-04-24",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "cabaret",
    "name": "Cabaret",
    "venue": "Playhouse Theatre (Kit Kat Club)",
@@ -763,6 +763,21 @@
    "pressNight": null,
    "opening": "2024-09-27",
    "closing": null,
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "company",
+   "name": "Company",
+   "venue": "The Yard Theatre",
+   "venueSlug": "the-yard-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": "2027-05-27",
+   "pressNight": null,
+   "opening": "2027-05-27",
+   "closing": "2027-07-10",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1502,21 +1517,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "ilford-boy",
-   "name": "Ilford Boy",
-   "venue": "Donmar Warehouse",
-   "venueSlug": "donmar-warehouse",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": "Medium",
-   "firstPreview": "2026-10-10",
-   "pressNight": "2026-10-20",
-   "opening": "2026-10-10",
-   "closing": "2026-11-28",
-   "bookingFrom": "2026-02-06",
-   "priorityFrom": null
-  },
-  {
    "slug": "in-pieces",
    "name": "In Pieces",
    "venue": "The Other Palace",
@@ -1787,6 +1787,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "jonathan-oldfield-exquisite-corpse",
+   "name": "Jonathan Oldfield: Exquisite Corpse",
+   "venue": "Soho Theatre",
+   "venueSlug": "soho-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-11-30",
+   "closing": "2026-12-05",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "josh-sharp-an-hour-of-crowd-work-in-the-round",
    "name": "Josh Sharp: An Hour of Crowd Work in the Round",
    "venue": "Soho Theatre",
@@ -1877,6 +1892,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "kemah-bob-love-child",
+   "name": "Kemah Bob: Love Child",
+   "venue": "Soho Theatre",
+   "venueSlug": "soho-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-01",
+   "closing": "2027-03-06",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "king-john",
    "name": "King John",
    "venue": "Sam Wanamaker Playhouse",
@@ -1948,6 +1978,21 @@
    "pressNight": null,
    "opening": "2027-05-19",
    "closing": "2027-05-22",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "latency",
+   "name": "Latency",
+   "venue": "White Bear Theatre",
+   "venueSlug": "white-bear-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-16",
+   "closing": "2027-02-27",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2174,7 +2219,7 @@
    "opening": "2027-07-27",
    "closing": "2027-08-21",
    "bookingFrom": "2026-11-16",
-   "priorityFrom": null
+   "priorityFrom": "2026-11-09"
   },
   {
    "slug": "max-olesker-making-the-cut",
@@ -2502,7 +2547,7 @@
    "firstPreview": null,
    "pressNight": null,
    "opening": "2026-11-12",
-   "closing": "2026-12-19",
+   "closing": "2027-01-09",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2612,6 +2657,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "omar-badawy-guided-detour",
+   "name": "Omar Badawy: Guided Detour",
+   "venue": "Soho Theatre",
+   "venueSlug": "soho-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-07",
+   "closing": "2026-12-12",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "once-upon-a-time-in-sokoto",
    "name": "Once Upon A Time in Sokoto",
    "venue": "Lyric Hammersmith",
@@ -2714,21 +2774,6 @@
    "opening": "2026-11-23",
    "closing": "2026-12-05",
    "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "pianist",
-   "name": "The Pianist",
-   "venue": "Park Theatre",
-   "venueSlug": "park-theatre",
-   "location": "Off-West End",
-   "genre": "Musical",
-   "popularity": null,
-   "firstPreview": "2026-10-15",
-   "pressNight": "2026-10-22",
-   "opening": "2026-10-15",
-   "closing": "2026-11-28",
-   "bookingFrom": "2026-04-11",
    "priorityFrom": null
   },
   {
@@ -3508,7 +3553,7 @@
    "pressNight": null,
    "opening": null,
    "closing": null,
-   "bookingFrom": "2027-01-01",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -3734,6 +3779,21 @@
    "opening": "2027-03-10",
    "closing": null,
    "bookingFrom": "2026-10-23",
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-patron-saint-soho",
+   "name": "The Patron Saint Soho",
+   "venue": "White Bear Theatre",
+   "venueSlug": "white-bear-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-26",
+   "closing": "2027-02-13",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -4157,6 +4217,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "twist-of-fate",
+   "name": "Twist of Fate",
+   "venue": "Charing Cross Theatre",
+   "venueSlug": "charing-cross-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-17",
+   "closing": "2027-07-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "uncle-vanya-stratford-east",
    "name": "Uncle Vanya",
    "venue": "Theatre Royal Stratford East",
@@ -4199,21 +4274,6 @@
    "opening": "2026-12-07",
    "closing": "2026-12-23",
    "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "visionaries-robbins-and-macmillan",
-   "name": "Visionaries: Robbins and MacMillan (The Royal Ballet)",
-   "venue": "Royal Opera House",
-   "venueSlug": "royal-opera-house",
-   "location": "West End",
-   "genre": "Dance",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-09",
-   "closing": "2026-11-28",
-   "bookingFrom": "2026-06-24",
    "priorityFrom": null
   },
   {
