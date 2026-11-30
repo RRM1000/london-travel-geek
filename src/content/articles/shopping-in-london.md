@@ -181,7 +181,7 @@ Prices span a wide range.
 
 * **Camden**: **Stables Market** is the serious end. Expect **£15–£60** for a decent piece, more for branded denim or leather. Go on a weekday if you want to look at things, as weekends are packed.
 * **Brick Lane Vintage Market**: in the basement of the **Old Truman Brewery** at F Block, 85 Brick Lane. Dozens of independent traders cover the **1920s through to the 1990s**: denim, leather, men's suits, fur coats, bridal, vinyl and accessories. **Open seven days a week** (Mon–Fri 11am–6.30pm, Sat 11am–6pm, Sun 10am–6pm), and far calmer on a weekday.
-* **Brick Lane on a Sunday**: the wider stretch adds Upmarket, Backyard Market and the Truman yards, and **kilo sales** (buy by weight) run regularly. It is the cheapest way in, and the busiest.
+* **Brick Lane on a Sunday**: the wider stretch adds Upmarket, Backyard Market and the Truman yards. It is the cheapest way in, and the busiest.
 * **Beyond Retro**, **Rokit** and **Blitz**: the reliable chains, in Dalston and Shoreditch.
 * **Charity shops in wealthy postcodes.** Chelsea, Marylebone, Hampstead and Primrose Hill are where the good donations land.
 * **Alfies Antique Market**, Marylebone: twentieth-century design and vintage fashion over four floors, Tuesday to Saturday, 10am–6pm.
