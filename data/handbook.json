@@ -29,6 +29,7 @@
     "Month guides for May to August 2027 (March and April done 16 Nov); outdoor cinema 2027 season dates in spring."
   ],
   "waitingOnRob": [
+    "Breakfast and brunch refresh: go-ahead for the fixes and additions from the 30 Nov review, and whether Hawksmoor still serves breakfast. Booking windows unknown for Nina, Lagana and Tiella (OpenTable); Carbone and Dorian need confirming.",
     "What to book in advance: four restaurants we could not settle (The Ledbury, Core, Trivet, St John: no window on their sites, and their OpenTable/Resy pages can't be read). ENDO Chelsea's line names the 7 December release, so it needs updating after that date.",
     "Unique experiences guide: Lee Valley rafting summer price and Active 360 prices; whether to add it (and the London travel guide) to the home page FEATURED list; whether to add Skuna's barbecue boats back in spring.",
     "Voucher deals from affiliates (parked 24 Nov 2026): apply to Virgin Experience Days on Impact (https://app.impact.com/campaign-mediapartner-signup/Virgin-Experience-Days.brand, average £8 a sale); search Awin and Impact for Groupon, Buyagift, Red Letter Days and Time Out offers, none of which has a public affiliate page. Once accepted, Claude pulls their London deals into the deals tables, marked as vouchers, and adds them to the weekly checks.",
@@ -87,6 +88,10 @@
     "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-11-30",
+      "what": "Full-check dates: ranked guides now carry lastFullCheck (set only after every venue is checked against its own site) and fullCheckMonths (3 for the twelve busiest guides, 6 otherwise). node scripts/audit-full-checks.mjs --due lists what is overdue; all 58 are, since none had been recorded. Breakfast and brunch review done (18 facts stale, ~15 well-cited places missing; awaiting Rob). What to book in advance: Lore of the Land, Circolo Popolare and nine more hard-to-book restaurants added."
+    },
     {
       "date": "2026-11-30",
       "what": "What to book in advance (not live yet): /articles/what-to-book-in-advance-london/ with when bookings open at 36 hard-to-book restaurants (set-day releases like Ikoyi and The Devonshire, rolling windows, walk-in-only places), the sights table moved from the itinerary planner, theatre, seasonal and day trips. Rules live in data/booking-windows.json; scripts/write-booking-windows.mjs writes the tables and scripts/db/sync-booking-windows.mjs --write puts them in the database (39 places now have Booking Requirements). Fixed on the way: Normah's out (closed), Zylia, Mildreds, Maison François; Koya's wrong booking link removed from the database."
