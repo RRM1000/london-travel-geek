@@ -12,6 +12,7 @@ interface Props {
   image?: ImageMetadata;
   imageAlt?: string;
   tags?: string[];
+  cta?: string;
 }
 
 const {
@@ -23,6 +24,7 @@ const {
   image,
   imageAlt = "",
   tags = [],
+  cta = "Read article",
 } = Astro.props;
 
 const TagElement = empty ? "div" : "a";
@@ -53,7 +55,7 @@ const TagElement = empty ? "div" : "a";
           {tags.slice(0, 4).map((tag) => <li class="article-card__tag">{formatTag(tag)}</li>)}
         </ul>
       )}
-      {!empty && <span class="article-card__read-more">Read article &rarr;</span>}
+      {!empty && <span class="article-card__read-more">{cta} &rarr;</span>}
     </div>
   </div>
 </TagElement>

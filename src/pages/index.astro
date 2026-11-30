@@ -27,7 +27,8 @@ import SectionHeading from "../components/SectionHeading.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { activeSite } from "../sites";
 import { categoryHref } from "../lib/taxonomy";
-import { weekDealsHtml } from "../lib/remark-deal-tables.mjs";
+import type { ImageMetadata } from "astro";
+import { weekDeals as getWeekDeals } from "../lib/remark-deal-tables.mjs";
 
 const articles = (await getCollection("articles"))
   .filter((entry) => !entry.data.draft && entry.data.sites.includes(activeSite.id))
@@ -124,7 +125,40 @@ const heroTitle =
 
 // Six live offers, ending soonest first, from the deals data at build time. Each tile carries its
 // end date, so remark-until's script hides it in the browser the day it finishes.
-const weekDeals = weekDealsHtml(6);
+// Each card gets a photo: the venue's own if the assets have one (dishoom-*.jpg), else one from a
+// hand-picked set of photos that name no venue, by the kind of deal. Most guide photos show a
+// named restaurant, which would put the wrong name on a card. No photo is used twice.
+const photoLoaders = import.meta.glob<{ default: ImageMetadata }>("../assets/articles/**/*.{jpg,jpeg,png,webp}");
+const photoPaths = Object.keys(photoLoaders);
+const A = "../assets/articles/";
+const GENERIC: Record<string, string[]> = {
+  "best-gyms-london": [`${A}best-gyms-london/gym-group-floor.jpg`, `${A}best-gyms-london/puregym-free-weights.jpg`],
+  "happy-hour-london": [`${A}best-cocktail-bars-london/best-cocktail-bars-london.jpg`, `${A}best-cocktail-bars-london/dukes-bar-martini-trolley.jpg`],
+  food: [`${A}best-gastropubs-london/the-parakeet-sunday-roast.jpg`, `${A}eat-in-london-guide/eat-in-london-guide.jpg`],
+  other: [`${A}london-deals/tkts-booth-leicester-square.jpg`, `${A}eat-in-london-guide/eat-in-london-guide.jpg`],
+};
+const FOOD_PAGES = /food-deals|cheap-eats|restaurant|brunch|breakfast|lunch|roast|bottomless|all-you-can-eat|byo|kids-eat/;
+const brandKey = (n: string) =>
+  n.toLowerCase().replace(/^the\s+/, "").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const usedPhotos = new Set<string>();
+const dealPhoto = (d: { name: string; href: string }) => {
+  const key = brandKey(d.name);
+  const venue = photoPaths.filter((p) => {
+    const b = p.split("/").pop() ?? "";
+    return b.startsWith(key + "-") || b.startsWith(key + ".");
+  });
+  const slug = d.href.match(/\/articles\/([a-z0-9-]+)/)?.[1] ?? "";
+  const kind = GENERIC[slug] ? slug : FOOD_PAGES.test(slug) ? "food" : "other";
+  const pool = [...venue, ...GENERIC[kind], ...GENERIC.other].filter((p) => p in photoLoaders);
+  const p = pool.find((x) => !usedPhotos.has(x)) ?? pool[0];
+  if (p) usedPhotos.add(p);
+  return p;
+};
+const weekDeals = await Promise.all(
+  getWeekDeals(6)
+    .map((d) => ({ ...d, photo: dealPhoto(d) }))
+    .map(async (d) => ({ ...d, image: d.photo ? (await photoLoaders[d.photo]()).default : undefined })),
+);
 
 const topicTiles = [
   { label: "Eat & Drink", href: "/topics/food-and-drink/", image: eatHero },
@@ -347,7 +381,7 @@ const heroSlides = [
   </section>
 
   <!-- ================================================== deals this week -->
-  {weekDeals && (
+  {weekDeals.length > 0 && (
     <section class="section home-deals" aria-label="London deals ending soon">
       <div class="container">
         <SectionHeading
@@ -355,7 +389,13 @@ const heroSlides = [
           title="London deals ending soon"
           description="Restaurant, gym and day-out offers ending soon, and the ones that run every day."
         />
-        <Fragment set:html={weekDeals} />
+        <div class="grid grid--3">
+          {weekDeals.map((d) => (
+            <div class="home-deals__item" data-until={d.until ?? undefined}>
+              <ArticleCard label={d.when} title={d.name} description={d.text} href={d.href} image={d.image} cta="See the deal" />
+            </div>
+          ))}
+        </div>
         <p class="home-deals__more"><a href="/articles/london-deals/">All London deals<span aria-hidden="true"> →</span></a></p>
       </div>
       <script is:inline>
@@ -867,11 +907,8 @@ const heroSlides = [
   }
 
   /* ---------------------------------------------------- deals ending soon --- */
-  @media (min-width: 48rem) {
-    .home-deals :global(.week-deals) { grid-template-columns: repeat(3, 1fr); }
-  }
   .home-deals__more {
-    margin: 0;
+    margin: var(--space-4, 1.25rem) 0 0;
     font-weight: 600;
   }
 
