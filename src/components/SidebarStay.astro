@@ -8,9 +8,10 @@
 //
 // No date inputs here, unlike the strip in the article: two date fields in a
 // 14rem column would double its height. Hotels.com asks for dates on arrival.
-import { staySearchLink } from "../../scripts/lib/affiliate.mjs";
+import { staySearchLink, withCjSid } from "../../scripts/lib/affiliate.mjs";
 
-const href = staySearchLink();
+// The page slug goes to CJ as the sid.
+const href = withCjSid(staySearchLink(), Astro.url.pathname.split("/").filter(Boolean).pop() ?? "");
 ---
 
 {href && (

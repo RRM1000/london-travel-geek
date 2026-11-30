@@ -356,6 +356,33 @@ export const STAY_SEARCH_URL =
 /** The CJ-tracked London search. The page script appends &startDate=…&endDate=… when dates are picked. */
 export const staySearchLink = () => cj(STAY_SEARCH_URL);
 
+/**
+ * Tag a CJ deep link with a sid, so CJ's link report shows which page a click
+ * (and its booking) came from. Rob, 30 Nov 2026. hotels.json carries one link
+ * per hotel, untagged; the page adds its own slug when it renders the link.
+ * Anything that is not an untagged CJ dlg link comes back unchanged.
+ */
+export function withCjSid(url, sid) {
+  const s = String(url ?? "");
+  const tag = String(sid ?? "").replace(/[^a-z0-9-]/gi, "").slice(0, 64);
+  if (!tag) return s;
+  return s.replace(/^(https:\/\/www\.anrdoezrs\.net\/links\/\d+\/type\/dlg)\/(?!sid\/)/, `$1/sid/${tag}/`);
+}
+
+// The same search with Hotels.com's "Fully refundable property" filter on. Rob,
+// 30 November 2026: a test on the where-to-stay guides of whether a dated,
+// free-cancellation search books better than our dateless single-hotel links
+// (CJ's network EPC on its free-cancellation landing page is far above ours).
+// Checked 30 Nov 2026: paymentType=FREE_CANCELLATION opens the results with the
+// filter applied. The CJ sid is "fc-<page slug>", so the link report separates
+// these clicks, and their bookings, from every other Hotels.com link.
+export const STAY_SEARCH_FREE_CANCEL_URL = `${STAY_SEARCH_URL}&paymentType=FREE_CANCELLATION`;
+export const stayFreeCancelLink = (slug) => {
+  if (!CJ_PID) return "";
+  const sid = `fc-${String(slug ?? "").replace(/[^a-z0-9-]/gi, "")}`.slice(0, 64);
+  return `https://www.anrdoezrs.net/links/${CJ_PID}/type/dlg/sid/${sid}/${STAY_SEARCH_FREE_CANCEL_URL}`;
+};
+
 // The guides whose readers are choosing a place to stay. Not food or SIM pages:
 // a hotel search beside a burger list reads as an ad break, not a service.
 export const STAY_STRIP_CATEGORIES = new Set([

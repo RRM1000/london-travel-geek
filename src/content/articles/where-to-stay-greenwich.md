@@ -50,6 +50,8 @@ Our [Greenwich area guide](/articles/greenwich-area-guide/) covers the sights, t
 
 **Deptford Bridge** is the next DLR stop after Greenwich towards Lewisham, on the A2 at the foot of Blackheath Road. Deptford Market Yard, under the railway arches by Deptford station, has food stalls and bars.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Hotels in the town centre
 
 ### ibis London Greenwich — 38 rooms by the market and the park

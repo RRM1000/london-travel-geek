@@ -49,6 +49,8 @@ The name covers about half a mile, and where you sit in it decides how far you w
 
 **Thurloe Square east towards Chelsea** is stucco terraces and private garden squares — the quietest streets here, and the direction to walk for dinner.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## The tunnel, and why it decides this
 
 **Historic England lists the South Kensington Subway at 433 metres, Grade II.** It opened on 4 May 1885, is lined in cream and yellow-brown glazed brick, charged a penny toll to begin with, and has been free to walk since 1908.

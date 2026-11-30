@@ -51,6 +51,8 @@ Our [Marylebone area guide](/articles/marylebone-area-guide/) covers what to see
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="where-to-stay-marylebone-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored nofollow noopener" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Hotels in Marylebone Village
 
 ### The Marylebone — the one with a pool

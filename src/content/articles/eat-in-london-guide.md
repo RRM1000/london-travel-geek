@@ -224,6 +224,7 @@ Full guide: [**Cheap Eats in London**](/articles/cheap-eats-london/) for the fir
 * [**Most Beautiful Pubs**](/articles/most-beautiful-pubs-london/) — CAMRA's register of protected interiors, the gin palaces and flower-covered frontages.
 * [**Craft Beer Pubs**](/articles/best-craft-beer-pubs-london/) — CAMRA's branch winners and the Bermondsey and Blackhorse beer miles.
 * [**Beer Gardens**](/articles/best-beer-gardens-london/) — The gardens the lists agree on, and which are covered and heated in winter.
+* [**Beer Festivals**](/articles/london-beer-festivals-2027/) — The year's beer and cider festivals, from Pig's Ear to the London Craft Beer Festival, with dates and prices.
 * [**Wetherspoons**](/articles/best-wetherspoons-pubs-london/) — The landmark buildings, the prices and the case for the chain.
 * [**Sports Bars**](/articles/best-sports-bars-london/) — Where to watch football, rugby and the NFL, and which bars take bookings for the match.
 

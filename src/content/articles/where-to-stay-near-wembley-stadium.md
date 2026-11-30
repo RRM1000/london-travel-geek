@@ -54,6 +54,8 @@ The Metropolitan line is the fastest way to Wembley Park. **Every Met train call
 
 <div data-stay-strip></div>
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Wembley Park: walking distance
 
 On an ordinary night a Wembley room is cheap by London standards: the Novotel was £131.40 on Tuesday 13 October 2026 against £315.90 at Novotel Waterloo. On an event night it triples (see [staying next to the venue](#staying-next-to-the-venue) below).

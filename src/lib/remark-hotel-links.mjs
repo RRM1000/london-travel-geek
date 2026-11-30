@@ -33,7 +33,7 @@
 //    degrades to plain text and shouts in the console instead.
 import fs from "node:fs";
 import { visit } from "unist-util-visit";
-import { hotelAffiliate } from "../../scripts/lib/affiliate.mjs";
+import { hotelAffiliate, withCjSid } from "../../scripts/lib/affiliate.mjs";
 
 const DATA = "src/data/hotels.json";
 const CLOSED_DATA = "data/closed-hotels.json";
@@ -104,6 +104,8 @@ function degrade(node) {
 export default function remarkHotelLinks() {
   return (tree, file) => {
     const where = file?.history?.[0] ?? "an article";
+    // The page's slug, sent to CJ as its sid so the link report names the page.
+    const pageSlug = String(file?.path ?? file?.history?.[0] ?? "").split(/[\\/]/).pop().replace(/\.mdx?$/, "");
     visit(tree, "link", (node) => {
       const hc = HOTELSCOM.exec(node.url ?? "");
       if (hc) {
@@ -116,7 +118,7 @@ export default function remarkHotelLinks() {
           degrade(node);
           return;
         }
-        node.url = a.url;
+        node.url = withCjSid(a.url, pageSlug);
         node.data = node.data || {};
         node.data.hProperties = {
           ...(node.data.hProperties || {}),
@@ -164,7 +166,7 @@ export default function remarkHotelLinks() {
       }
 
       const isAffiliate = Boolean(h.affiliateUrl) && href === h.affiliateUrl;
-      node.url = href;
+      node.url = isAffiliate ? withCjSid(href, pageSlug) : href;
       node.data = node.data || {};
       node.data.hProperties = {
         ...(node.data.hProperties || {}),

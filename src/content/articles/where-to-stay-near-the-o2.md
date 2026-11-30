@@ -49,6 +49,8 @@ The O2 has one station, North Greenwich, on one Tube line, the Jubilee. So the u
 
 *Door-to-door times include the walk from the hotel and from North Greenwich to The O2's doors, for a Saturday evening arrival and a 23:00 weekday departure.*
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Where to stay, base by base
 
 ### Canary Wharf: one stop west

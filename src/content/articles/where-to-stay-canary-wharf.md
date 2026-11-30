@@ -60,6 +60,8 @@ Canary Wharf is a business district on the Isle of Dogs with three railways unde
 
 **For a work trip**, stay within a short walk of the Jubilee or the Elizabeth line: Locke, TRIBE and the two Marriott buildings on West India Quay. TRIBE's grab-and-go counter sells coffee and meals 24 hours a day, and the Hilton has an executive lounge.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Which part of Canary Wharf
 
 | Part | Stations | Hotels | What it's like |

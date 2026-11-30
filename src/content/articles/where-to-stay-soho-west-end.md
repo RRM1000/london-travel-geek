@@ -48,6 +48,8 @@ The windowless part is the surprise, and it is why the West End is cheaper than 
 
 **There is no station called the West End**, and the one you want is **Tottenham Court Road**: Elizabeth line, Central and Northern, Heathrow without a change. Covent Garden station is the trap. It runs on lifts and a spiral staircase, not escalators, and at a weekend Leicester Square, four minutes' walk away, will be quicker in both directions.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## The hotels
 
 ### Zedwell Piccadilly Circus — the value answer, if you can sleep without a window

@@ -51,6 +51,8 @@ What decides where you sleep is how early your train is, whether you can manage 
 
 Bayswater, Queensway and Lancaster Gate have their own guide: [where to stay in Notting Hill and Bayswater](/articles/where-to-stay-notting-hill/). East of Edgware Road, Marble Arch and Portman Square are in [where to stay in Marylebone](/articles/where-to-stay-marylebone/).
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Hotels by the station
 
 ### Hilton London Paddington — the 1854 railway hotel

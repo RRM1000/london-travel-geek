@@ -49,6 +49,8 @@ What they share is quiet evenings: Whitehall and the streets around St James's P
 
 Our [Westminster area guide](/articles/westminster-area-guide/) covers what to see, and the [Westminster walk](/articles/westminster-walk/) links the sights in eleven stops from Westminster Bridge to Trafalgar Square.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Victoria: for Gatwick, the coach and the palace
 
 ### The Clermont London, Victoria: next to the station

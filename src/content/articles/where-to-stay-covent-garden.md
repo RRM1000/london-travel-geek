@@ -51,6 +51,8 @@ The name covers about half a mile and shades into other areas.
 
 **Do not plan around Covent Garden station.** Platform access is by four lifts or an emergency spiral staircase of 193 steps, with no escalators at all, and a last flight of stairs down from the lifts means it is not step-free either. Leicester Square is 260 metres away — the shortest gap between any two adjacent stations on the Underground — and quicker in both directions.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## The hotels
 
 ### The Z Hotel Covent Garden — the cheapest bed here, and the window costs £30

@@ -51,6 +51,8 @@ Mayfair's four edges use different stations.
 
 Our [Mayfair area guide](/articles/mayfair-area-guide/) covers what to see once you are here: the arcades, Cork Street's galleries and the Royal Academy. The [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) finishes down Mount Street and through Shepherd Market to Green Park.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Choosing a grand hotel by what you will use
 
 | If you want | Book | Why |

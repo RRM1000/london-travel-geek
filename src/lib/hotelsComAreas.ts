@@ -45,5 +45,5 @@ const CJ_PID = "101875905";
 export function hotelsComAreaLink(articleId: string): (HotelsComArea & { href: string }) | undefined {
   const area = HOTELS_COM_AREAS[articleId];
   if (!area) return undefined;
-  return { ...area, href: `https://www.anrdoezrs.net/links/${CJ_PID}/type/dlg/${area.url}` };
+  return { ...area, href: `https://www.anrdoezrs.net/links/${CJ_PID}/type/dlg/sid/${articleId.replace(/[^a-z0-9-]/gi, "").slice(0, 64)}/${area.url}` };
 }

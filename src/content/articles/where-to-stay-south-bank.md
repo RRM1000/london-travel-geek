@@ -59,6 +59,8 @@ Every hotel in this guide is within a few minutes' walk of the Thames path betwe
 
 *Walking times are to the Royal Festival Hall in the Southbank Centre. A range of prices is the cheapest double on five sampled nights; the rest are each hotel's own rate or its band, from £ (cheapest) to £££.*
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Rooms with a Thames or London Eye view
 
 The view is sold by room grade, so book the grade, not the building.

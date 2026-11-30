@@ -12,6 +12,7 @@
 // they overlap; only the selection and the heading differ.
 import { Image } from "astro:assets";
 import data from "../data/hotels.json";
+import { withCjSid } from "../../scripts/lib/affiliate.mjs";
 import { hotelImages } from "../data/hotelImages";
 
 interface Props {
@@ -26,6 +27,8 @@ interface Props {
   order?: string[];
 }
 const { list: listName, heading, intro, only, order } = Astro.props as Props;
+// The page's slug, sent to CJ as its sid.
+const pageSlug = Astro.url.pathname.split("/").filter(Boolean).pop() ?? "";
 
 type Hotel = {
   slug: string; name: string; propertyType?: string; style?: string;
@@ -129,7 +132,7 @@ const hasAffiliate = rows.some((h) => h.affiliateUrl);
                 <a href={h.bookingUrl} rel="nofollow noopener" target="_blank">Book direct</a>
               )}
               {!h.bookingUrl && h.affiliateUrl && (
-                <a href={h.affiliateUrl} rel="sponsored nofollow noopener" target="_blank" data-affiliate={h.affiliateNetwork}>
+                <a href={withCjSid(h.affiliateUrl, pageSlug)} rel="sponsored nofollow noopener" target="_blank" data-affiliate={h.affiliateNetwork}>
                   {h.affiliateMerchant === "Booking.com" ? "Check prices on Booking.com" : "Check prices"}<span class="ah-ad">ad</span>
                 </a>
               )}

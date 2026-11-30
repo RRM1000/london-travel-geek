@@ -54,6 +54,8 @@ So this covers two questions: **which Shoreditch hotel**, and **where to stay ne
 
 *A range of prices is the cheapest double on five sampled nights between October 2026 and April 2027; "about" is a typical night.*
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Which part of Shoreditch
 
 The name covers about a mile, and the two ends are the difference between a good night's sleep and a bad one.

@@ -17,6 +17,7 @@
 // a disclosure for links that do not exist would be noise, and worse, would
 // train readers to ignore the one that appears when links do.
 import data from "../data/hotels.json";
+import { withCjSid } from "../../scripts/lib/affiliate.mjs";
 import closedData from "../../data/closed-hotels.json";
 
 interface Props {
@@ -135,7 +136,7 @@ const hasAffiliate = list.some((h) => h.affiliateUrl && !CLOSED[h.slug]);
                 <a href={h.bookingUrl} rel="nofollow noopener" target="_blank">Book direct</a>
               )}
               {!h.bookingUrl && h.affiliateUrl && (
-                <a href={h.affiliateUrl} rel="sponsored nofollow noopener" target="_blank" data-affiliate={h.affiliateNetwork}>
+                <a href={withCjSid(h.affiliateUrl, articleId)} rel="sponsored nofollow noopener" target="_blank" data-affiliate={h.affiliateNetwork}>
                   {h.affiliateMerchant === "Booking.com" ? "Check prices on Booking.com" : "Check prices"}<span class="ah-ad">ad</span>
                 </a>
               )}

@@ -49,6 +49,8 @@ The name covers two mainline stations, a Tube station serving six lines, and a r
 
 **There is no Elizabeth line here.** Six Tube lines meet at King's Cross St Pancras — Circle, Hammersmith & City, Metropolitan, Northern, Piccadilly and Victoria. Farringdon, one stop east, has the Elizabeth line.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Where to sleep
 
 ### St Pancras London — the Midland Grand, and the only hotel inside the terminus

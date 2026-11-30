@@ -45,6 +45,8 @@ ExCeL is a single building nearly a kilometre long, with a station at each end: 
 | **Greenwich Peninsula** | North Greenwich | Cable car, or Jubilee and DLR | **00:33** (Sunday 23:33) | The cable car shuts at 21:00 most nights |
 | **Central London** | Liverpool Street, Tottenham Court Road, Paddington | Elizabeth line, 10–23 min | **00:05** (Sunday 22:35) | The early Sunday finish |
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## West Entrance: Western Gateway and Custom House
 
 The west-end hotels are on Western Gateway, along Royal Victoria Dock between Royal Victoria DLR and ExCeL. Custom House, for the Elizabeth line, is about 200 metres from the West Entrance. This is the end for MCM Comic Con and the west halls.

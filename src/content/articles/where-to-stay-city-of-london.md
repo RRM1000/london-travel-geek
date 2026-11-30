@@ -45,6 +45,8 @@ The range runs from a **£60 Z room on Fleet Street** and a hostel in St Paul's 
 
 **At night it is quiet**, especially around St Paul's and the river. The exceptions are the public rooftop bars on hotels at Tower Hill and Finsbury Square.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Which part of the City
 
 **St Paul's and the river** is the west: the cathedral, the lanes of Carter Lane behind it, and the Millennium Bridge to Tate Modern. Most of the apartment buildings are here, and Fleet Street runs west to the Royal Courts of Justice.

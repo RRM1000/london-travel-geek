@@ -41,6 +41,8 @@ Zedwell Tottenham Court Road and The Bloomsbury Hotel are both under two minutes
 
 **The edges are fuzzy.** Generator London's website files it under "London King's Cross" despite its Tavistock Place address, and Arosfa Hotel's site gives its Gower Street address as Fitzrovia. Treat the boundary as a walk, not a line on a map.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Where to sleep
 
 ### Generator London — the hostel, and it says so itself

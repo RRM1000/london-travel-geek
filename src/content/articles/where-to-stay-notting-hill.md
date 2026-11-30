@@ -51,6 +51,8 @@ The Central line runs under the whole strip, stopping at Notting Hill Gate, Quee
 
 Our [Notting Hill area guide](/articles/notting-hill-area-guide/) covers the market days and where to eat, and the [colourful houses walk](/articles/notting-hill-colourful-houses/) maps the pastel streets.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## Hotels by Notting Hill Gate
 
 ### The Laslett — five listed townhouses by the station

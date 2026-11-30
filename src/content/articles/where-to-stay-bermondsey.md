@@ -53,6 +53,8 @@ Four stretches, which differ after dark.
 
 **The station trap.** Bermondsey station is not on Bermondsey Street and is not near it. If your booking says "five minutes from Bermondsey station", check which end of the area it means before you agree to the walk.
 
+<div data-stay-strip="free-cancellation"></div>
+
 ## The hotels in Bermondsey
 
 ### Bermonds Locke — the kitchen, and the washer-dryer in the room
