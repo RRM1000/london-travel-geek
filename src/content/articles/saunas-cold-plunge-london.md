@@ -185,3 +185,5 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 ## Hotel spas
 
 If you want a pool and a day in a robe, rather than a sauna by the hour, our guide to [hotel spa and pool day passes in London](/articles/hotel-spa-pool-day-passes-london/) lists the passes, from £80, that include a sauna and a steam room.
+
+For other things to book in London, from boats to classes, see our [unique experiences in London](/articles/unique-experiences-london/) guide.

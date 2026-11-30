@@ -269,3 +269,4 @@ Postman's Park, St Dunstan in the East, Leadenhall Market, Colville Place, Neal'
 - 🏰 **[Historic Houses in London](/articles/historic-houses-london/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
 - 🚂 **[King's Cross Area Guide](/articles/kings-cross-area-guide/)**
+- 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)** — boats, climbs, classes and guided mudlarking

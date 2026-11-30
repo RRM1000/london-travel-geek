@@ -417,6 +417,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 - 🎬 **[London's Best Independent Cinemas](/articles/best-cinemas-london/)**
 - 🏙️ **[Canary Wharf Area Guide](/articles/canary-wharf-area-guide/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
+- 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**
 
 ---
 

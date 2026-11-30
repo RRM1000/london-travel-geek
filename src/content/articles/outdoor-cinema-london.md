@@ -190,3 +190,5 @@ All five are open-air and summer-only.
 **Whatever the screen, take a layer.** Rooftop Cinema Club and the Barbican both warn that it gets cold once the sun is down, even in August.
 
 For indoor screens, our guide to [London's best independent cinemas](/articles/best-cinemas-london/) covers the Prince Charles, the Electric and the rest, and [London cinema deals](/articles/cinema-deals-london/) has the memberships and cheap days. For eating outdoors before a film, see [where to eat outside in London](/articles/eat-outside-london/). The [November](/articles/things-to-do-in-london-in-november/) and [December](/articles/things-to-do-in-london-in-december/) guides list what else is on in November and December 2026, and [London on a budget](/articles/london-on-a-budget/) has more free things to do.
+
+For something to do rather than watch, our [unique experiences in London](/articles/unique-experiences-london/) guide covers boats, climbs and classes.

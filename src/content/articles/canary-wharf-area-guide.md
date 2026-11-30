@@ -189,6 +189,7 @@ The DLR runs overhead on its viaduct.
 - **[Where to stay near ExCeL](/articles/where-to-stay-near-excel/)** — hotels by the entrance they suit, with Canary Wharf three minutes away on the Elizabeth line.
 - **[Exhibitions and conventions in London](/articles/exhibitions-conventions-london/)** — the year-round calendar of what's actually on at ExCeL, from MCM Comic Con to New Scientist Live.
 - **[Saunas and cold plunges in London](/articles/saunas-cold-plunge-london/)** — Skuna's sauna boats at West India Quay and Arc's 60-person sauna and ice baths.
+- **[Unique experiences in London](/articles/unique-experiences-london/)** — GoBoat's self-drive boats from Wood Wharf, and other things to book.
 
 ## Where to eat and drink
 

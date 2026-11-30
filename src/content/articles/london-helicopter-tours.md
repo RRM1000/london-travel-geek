@@ -126,5 +126,6 @@ The same landmarks are free or cheap from the ground. The [London Eye](/articles
 - 🌆 **[Best views in London](/articles/best-views-london/)** — the free and paid viewpoints compared.
 - 🚤 **[Thames river cruises](/articles/thames-river-cruises-london/)** — the route from the water.
 - 🎡 **[London Eye guide](/articles/london-eye-guide/)** and **[the Shard](/articles/the-shard-guide/)** — the fixed-point alternatives.
+- 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — the cable car, a roof climb and other things to book.
 
 <div data-stay-strip></div>

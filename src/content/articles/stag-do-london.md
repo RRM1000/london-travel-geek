@@ -228,6 +228,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — where the drinks are unlimited and where they are not
+- 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)** — rafting, a velodrome taster and escape rooms
 - 🚇 **[Getting Around London: The Transport Guide](/articles/getting-around-london-transport-guide/)**
 
 ---

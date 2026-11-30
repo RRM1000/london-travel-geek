@@ -166,4 +166,6 @@ Changes are subject to availability and carry a per-person fee, and guests stay 
 
 **Tea at a hotel instead.** If you would rather sit still, our [best afternoon tea in London](/articles/best-afternoon-tea-london/) guide ranks the hotels and tea rooms by how many independent sources name them, and includes a Thames cruise with tea. For the sights without the tea, see how the [hop-on hop-off tour buses compare](/articles/london-tour-buses-compared/), which also covers the vintage Routemaster tours with a live guide. Other food and drink bookings are in our [food tours in London](/articles/london-food-tours/) guide.
 
+**Something other than tea.** Our [unique experiences in London](/articles/unique-experiences-london/) guide covers boats, climbs, classes and escape rooms.
+
 <div data-stay-strip></div>

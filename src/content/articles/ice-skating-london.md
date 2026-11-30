@@ -236,3 +236,4 @@ The outdoor rinks all close in early January. From then until November, skate in
 - 🚶 **[Christmas walk](/articles/christmas-walk-london/)**: London Bridge to Covent Garden in ten stops
 - 🍺 **[Christmas pubs](/articles/christmas-pubs-london/)**: the decorated ones, the fireside ones and when to go
 - 🎭 **[Christmas shows and pantomimes](/articles/christmas-shows-london/)**: every panto, Nutcracker and festive show
+- 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: other things to book, from a cable car to a tunnel slide

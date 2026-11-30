@@ -238,3 +238,4 @@ Every car needs a booking confirmation to get in, and **you cannot go back to th
 - 🚇 **[London transport costs and fares](/articles/london-public-transport-costs-and-fares/)** — how contactless capping works on days like this one.
 - 👨‍👩‍👧 **[London with kids](/articles/london-with-children/)** — free farms, zoos and family days out.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take, and which days they are shut.
+- 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — more things to book once the studio tour is done.

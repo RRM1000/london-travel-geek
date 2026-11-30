@@ -146,3 +146,4 @@ The Ripper streets are open to walk at any hour, and the City and the Tower are 
 * **On a bus:** [London tour buses compared](/articles/london-tour-buses-compared/) covers the daytime sightseeing buses.
 * **Halloween:** [Halloween in London](/articles/halloween-london/) lists which Ripper walks run on the night.
 * **Something more theatrical:** [immersive experiences in London](/articles/immersive-experiences-london/).
+* **Other things to book:** [unique experiences in London](/articles/unique-experiences-london/) covers boats, classes, mudlarking and escape rooms.

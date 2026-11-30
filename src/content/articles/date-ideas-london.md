@@ -345,3 +345,4 @@ From November to mid-January the sun sets before 4.30pm, so swap the order: the 
 - 🍸 **[The best cocktail bars](/articles/best-cocktail-bars-london/)** and **[speakeasy bars](/articles/best-speakeasy-bars-london/)** — for the drink before or after
 - 🌧️ **[London in the rain](/articles/london-in-the-rain/)** — indoor plans when the weather turns
 - 💷 **[London on a budget](/articles/london-on-a-budget/)** — what the rest of a trip costs
+- 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)** — boats, a cable car, classes and other things to book together
