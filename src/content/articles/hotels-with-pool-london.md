@@ -29,9 +29,13 @@ faq:
 
 A hotel that lists a pool can mean a 25-metre lane under Knightsbridge, a warm vitality pool you float in, or a rooftop that closes for the winter. Each entry below gives the length, whether hotel guests swim free, and when children are allowed in.
 
-> 💡 **The Short Version:** For a swim above the rooftops, **[art'otel Battersea Power Station](#artotel-london-battersea-power-station)** has a heated rooftop pool on the 16th floor, open all year, and **[The Berkeley](#the-berkeley)**, named by 21 of the 31 sources, more than any other hotel, has a rooftop pool open in spring and summer only. With children, **[The Savoy](#the-savoy)** lets them swim from 9am to 5pm daily and **[London Marriott Hotel County Hall](#london-marriott-hotel-county-hall)** has a 25-metre pool free to guests. For proper lengths, **[Bulgari](#bulgari-hotel-london)**, **[The Peninsula](#the-peninsula-london)** and **[Mandarin Oriental Mayfair](#mandarin-oriental-mayfair)** each have 25 metres. Most of the rest are indoor pools below ground; [hotel pools by area](#hotel-pools-by-area) sorts them by where you want to stay. **Corinthia London is on 11 of the lists, and its spa has vitality pools, not a lap pool.**
->
-> **Three picks:** [Town Hall Hotel](hotel:town-hall-hotel) (about £220, 14m heated pool) · [art'otel London Battersea Power Station](hotel:artotel-battersea-power-station) (about £320, rooftop infinity pool all year) · [Shangri-La The Shard](hotel:shangri-la-the-shard) (about £550, level 52 infinity pool).
+> 💡 **The Short Version.**
+> - **The most cited:** **[The Berkeley](#the-berkeley)** (21 of 31 sources), with a heated rooftop pool open in spring and summer only.
+> - **A rooftop pool all year:** [art'otel London Battersea Power Station](hotel:artotel-battersea-power-station), about £320 a night, with a heated pool on the 16th floor.
+> - **The highest:** [Shangri-La The Shard](hotel:shangri-la-the-shard), about £550 a night, with the Infinity Sky Pool on level 52.
+> - **The cheaper pool:** [Town Hall Hotel](hotel:town-hall-hotel), about £220 a night, with a 14m heated pool.
+> - **With children:** **[The Savoy](#the-savoy)** lets them swim from 9am to 5pm daily, and **[London Marriott Hotel County Hall](#london-marriott-hotel-county-hall)** has a 25-metre pool free to guests.
+> - **For lengths:** **[Bulgari](#bulgari-hotel-london)**, **[The Peninsula](#the-peninsula-london)** and **[Mandarin Oriental Mayfair](#mandarin-oriental-mayfair)** each have 25 metres. Corinthia London is on 11 of the lists, but its spa has vitality pools, not a lap pool.
 
 > 📊 **The evidence behind this guide.**
 > **31 sources carrying 251 citations** across **61 named hotels**. **40 hotels are named by two or more independent sources.**

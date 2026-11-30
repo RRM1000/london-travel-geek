@@ -33,7 +33,13 @@ Pubs get called beautiful for two reasons. **The room** is a late Victorian gin 
 
 This guide counts both. For pubs here mainly for their age and stories, see our [guide to London's historic pubs](/articles/historic-pubs-dining-rooms-london/).
 
-> 💡 **The Short Version:** **The Churchill Arms** is named by more sources than anywhere, for its flowers. **The Blackfriar** and **The Princess Louise** are the interiors the lists agree on most, and both hold CAMRA's three stars. **The Viaduct Tavern** and **Ye Olde Mitre** are closed on Sundays. **The Blue Stoops** in Kensington, a former wine bar, won CAMRA's 2026 conversion award.
+> 💡 **The Short Version.**
+> - **The most cited:** **The Churchill Arms** in Kensington (seven sources), for the flowers outside. Go early for a photograph without the crowd on the pavement.
+> - **Marble and mosaic:** **The Blackfriar** (six sources), friars in bronze and mosaic, with CAMRA's three stars. Open seven days.
+> - **Tiles and mirrors:** **The Princess Louise** in Holborn (six sources), on Historic England's list of the ten best gin palaces. Open noon to 11pm daily.
+> - **Pre-Raphaelite paintings:** **The Viaduct Tavern** opposite the Old Bailey, closed Sunday and shut at 8pm on Saturday.
+> - **On Hampstead's cobbles:** **The Holly Bush** (five sources), with oak panelling and a log fire. It takes table bookings online.
+> - **The newest winner:** **The Blue Stoops** in Kensington, a former wine bar that won CAMRA's 2026 conversion award.
 
 > 📊 **The evidence behind this guide.**
 > **17 independent sources carrying 259 citations** across **187 named venues**. **38 are named by two or more sources; 129 carry a CAMRA rating or design award.**

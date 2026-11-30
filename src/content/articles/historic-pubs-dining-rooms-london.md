@@ -27,7 +27,13 @@ faq:
 
 You can sit in a 1667 cellar off Fleet Street, a Thames pub that has traded for five centuries or a 1913 banking hall for the price of a pint. This guide covers the **rooms worth going to for the room**: pubs, mostly, plus a handful of restaurants where the building matters as much as the food.
 
-> 💡 **The Short Version:** **Ye Olde Cheshire Cheese** is the one to see if you only see one — a warren of dark cellars rebuilt in 1667. **The Grapes** in Limehouse is Dickens's pub and Ian McKellen part-owns it. **The Town of Ramsgate** has had a pub on the site since 1545. **The Crosse Keys** is a Wetherspoons inside a 1913 banking hall. And **The Cinnamon Club** is the old Westminster Library with the shelves still up.
+> 💡 **The Short Version.**
+> - **The most cited:** **The Seven Stars** in Holborn (five sources), behind the Royal Courts of Justice. It has fewer than thirty seats and no reservations.
+> - **If you only see one:** **Ye Olde Cheshire Cheese** off Fleet Street, rebuilt in 1667 as a warren of dark cellars. Walk-in, with cash preferred.
+> - **Dickens's pub:** **The Grapes** in Limehouse, part-owned by Ian McKellen. The river balcony fills early, so book the dining room a few days ahead.
+> - **On the river:** **The Town of Ramsgate** in Wapping, a pub on the site since at least 1545. The terrace is tiny, so go in daylight and at low tide.
+> - **The Pilgrims' pub:** **The Mayflower** in Rotherhithe (four sources), next to the landing steps where the ship sailed in 1620. The jetty terrace fills fast.
+> - **A library to dine in:** **The Cinnamon Club** in Westminster, the old Westminster Library with the shelves still up. Indian fine dining, closed Sunday, and it books weeks ahead.
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 76 citations** across **45 named pubs and rooms**. **15 pubs and rooms are named by two or more independent sources.**

@@ -29,7 +29,13 @@ faq:
 
 Bread Street Kitchen in Southwark has closed and is not included.
 
-> 💡 **The Short Version:** **Restaurant Gordon Ramsay High** at 22 Bishopsgate is named by more sources than any other Ramsay restaurant in London, and took its first Michelin star in 2026. **Restaurant Gordon Ramsay** in Chelsea is the only three-star. **Savoy Grill** and **Lucky Cat at 22 Bishopsgate** come next on the count. For less money: **Pétrus** lunch is £65, **Lucky Cat Mayfair** has a £35 express lunch, **Street Pizza** is £20 bottomless and **Street Burger** is £17.50 with fries.
+> 💡 **The Short Version.**
+> - **The most cited:** **Restaurant Gordon Ramsay High** on floor 60 of 22 Bishopsgate (nine sources), which took its first Michelin star in 2026. Twelve counter seats and one menu at £250 a head, with every sitting at 7pm, Tuesday to Saturday.
+> - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. Lunch is £125 for three courses.
+> - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
+> - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
+> - **A cheaper lunch:** **Pétrus** has a £65 set lunch, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
+> - **Under £20:** **Street Pizza** is £20 bottomless and needs no booking, and **Street Burger** is £17.50 with fries.
 
 > 📊 **The evidence behind this guide.**
 > **27 independent sources carrying 52 citations** across **13 named restaurants**. **11 restaurants are named by two or more independent sources.**
