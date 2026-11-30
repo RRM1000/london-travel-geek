@@ -33,7 +33,12 @@ faq:
 
 **Most dim sum halls stop serving around 5pm.** It is a lunch, not a dinner.
 
-> 💡 **The Short Version:** **Royal China** on Baker Street is the benchmark and takes no bookings at peak. **A. Wong** is the only two-starred Chinese kitchen in Europe and its lunch is the cheap way in. **Tao Tao Ju** is the refined end of Chinatown. **Dragon Castle** is half the price for the same thing. And **Yauatcha City** in Broadgate is open from noon to midnight.
+> 💡 **The Short Version.**
+> - **The benchmark:** **Royal China** on Baker Street. No bookings at weekend lunch, so expect a queue, though tables turn fast.
+> - **The cheap way into two stars:** **A. Wong** in Victoria. Dim sum is served at lunch only, Wednesday to Saturday, from £5 a piece. Closed Sunday and Monday.
+> - **The refined end of Chinatown:** **Tao Tao Ju**, two minutes from Leicester Square.
+> - **Half the price:** **Dragon Castle** in Walworth, a Cantonese banqueting room serving dim sum through the day.
+> - **Open late:** **Yauatcha City** in Broadgate, noon to midnight Monday to Wednesday and to 1am Thursday to Saturday. Closed Sundays.
 
 > 📘 **No paid placements.**
 

@@ -29,7 +29,13 @@ London's specialty coffee is antipodean by descent: the flat white, the counter 
 
 This guide covers **independents**, not chains. Most are counters rather than cafés, and several have nowhere to sit.
 
-> 💡 **The Short Version:** **Monmouth** has been roasting since 1978. **Rosslyn** is a City counter with almost no seats and weekday hours. **Prufrock** runs its own barista training centre. **Kaffeine** is Australian-run, with a food counter. **The Attendant** is inside a Victorian lavatory. And **Redemption Roasters** runs barista academies in four London prisons and employs prison leavers.
+> 💡 **The Short Version.**
+> - **Roasting since 1978:** **Monmouth** in Borough, a standing counter with no seats. The queue is longest from 11am to 2pm on Saturdays, and it is closed Sundays.
+> - **The City counter:** **Rosslyn** on London Wall, with almost nowhere to sit. Open Monday to Friday only, 6.30am to 5pm.
+> - **The training centre:** **Prufrock** on Leather Lane, walk-in and open seven days.
+> - **Australian-run:** **Kaffeine** in Fitzrovia, with a food counter and limited seats. Counter service, no bookings.
+> - **The Victorian lavatory:** **The Attendant** in Fitzrovia, with about a dozen seats. Better for a stop than a long stay.
+> - **The prison roaster:** **Redemption Roasters** on Lamb's Conduit Street, which trains and employs prison leavers. Closed Sundays.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements and no chains. Where a shop roasts its own we say so.

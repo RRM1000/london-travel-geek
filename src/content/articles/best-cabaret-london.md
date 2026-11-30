@@ -35,7 +35,13 @@ London's biggest cabaret operator no longer exists. **Proud Embankment, Proud Ca
 
 Cabaret runs on short leases, small rooms and thin margins; the closed venues are listed at the foot of the page.
 
-> 💡 **The Short Version:** **Bethnal Green Working Men's Club** is the one to go to first, because its owners intend to sell it. **Crazy Coqs** is an Art Deco basement cabaret room. **Underbelly Boulevard** runs several shows a night. **The Royal Vauxhall Tavern** is £8 and **CellarDoor is free.** **The London Cabaret Club** is the full dinner-show production. And **the entire Proud operation and The Glory have closed** — do not let an old listicle send you to either.
+> 💡 **The Short Version.**
+> - **The one to see first:** **Bethnal Green Working Men's Club**, because its owners announced an intention to sell it in July 2024. Standing, pay on the door, and it closes for the summer.
+> - **The Art Deco basement:** **Crazy Coqs** under Brasserie Zédel, seated at small tables. There is no dinner in the room, so eat in the brasserie upstairs.
+> - **Several shows a night:** **Underbelly Boulevard Soho**, with Fringe transfers from £16. Age limits vary by show.
+> - **Cheap and free:** **The Royal Vauxhall Tavern**, Sunday Cabaret at £8 plus a 90p booking fee, 18+, and **CellarDoor**, with no door charge and live acts every evening from 9pm.
+> - **The full dinner production:** **The London Cabaret Club** in Holborn, from £73.09 for a Silver ticket with no food to £134.89 for Gold with three courses. Minimum age 7.
+> - **Closed:** the entire Proud operation and The Glory. Do not let an old listicle send you to either.
 
 *Venues, prices and dates as of November 2026.*
 

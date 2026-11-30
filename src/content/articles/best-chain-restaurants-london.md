@@ -35,7 +35,7 @@ faq:
     a: "The ones on this page are. Each started as a single restaurant or a handful and cooks one menu across its sites, so the Soho original and the new branch serve the same dishes. Several, including Dishoom, Kricket and Padella, are in the Michelin Guide or the British Indian Good Food Guide."
 ---
 
-> 💡 **The Short Version:**
+> 💡 **The Short Version.**
 > - **Best by the evidence:** **Hoppers** is first on Time Out's ranking of London chains (list updated 27 August 2026), and its Soho restaurant holds a 2026 Michelin Bib Gourmand.
 > - **Cheapest:** **Tonkotsu**'s £10.50 weekday lunch, **Roti King** (roti canai with dhal £10.50), **Padella**'s pasta from £9.50, **Franco Manca**'s £12.50 pizza and drink on weekdays, **Flat Iron**'s £15 steak.
 > - **For a group:** **Dishoom** takes groups of six or more for dinner, **Bancone** Kensington books up to 30 online and **Pizza Pilgrims** has feasting menus from £25 a head for eight or more.

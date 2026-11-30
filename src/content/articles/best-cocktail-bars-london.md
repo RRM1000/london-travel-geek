@@ -27,7 +27,13 @@ faq:
 
 London's cocktail scene splits in two. The **Mayfair and St James's hotel bars** charge about £20 a drink in rooms with a century of history behind them. The **east London independents** charge about £14, and most do not take bookings.
 
-> 💡 **The Short Version:** **The Connaught Bar** has twice been voted the world's best and mixes the martini at your table. **Dukes** holds guests to two martinis, poured neat from a frozen bottle. **The American Bar** at the Savoy is where the Savoy Cocktail Book was written. **Satan's Whiskers** rewrites its menu by hand every day and was named Bar of the Year at the CLASS Bar Awards 2026.
+> 💡 **The Short Version.**
+> - **The martini at your table:** **The Connaught Bar** in Mayfair, No.8 in the World's 50 Best Bars 2026 and world No.1 in 2020 and 2021. It takes no reservations, so arrive for the 4pm opening.
+> - **Two martinis only:** **Dukes** in St James's, poured neat from a frozen bottle. Walk-in only, with last orders at 10pm.
+> - **The history:** **The American Bar** at the Savoy, where Harry Craddock compiled the Savoy Cocktail Book in 1930. Open from noon, and you book through SevenRooms.
+> - **The award winner:** **Satan's Whiskers** in Bethnal Green, Bar of the Year at the CLASS Bar Awards 2026, with a menu rewritten by hand daily. Reservations are by phone only.
+> - **The chinoiserie bar:** **Artesian** at The Langham, strictly over-18s after 6pm.
+> - **Small and hard to walk into:** **Happiness Forgets** in Hoxton, a basement for about thirty people. Book through its site.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. Where a bar holds a world ranking we give the position and the year. Current rankings are from the World's 50 Best Bars 2026, announced on 7 October 2026.

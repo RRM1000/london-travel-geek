@@ -25,7 +25,12 @@ faq:
     a: "The Prince Charles, the Garden Cinema in Covent Garden, the Rio in Hackney and the BFI Southbank all run repertory programmes. The Prince Charles projects 35mm and 70mm prints."
 ---
 
-> 💡 **The Short Version:** **The Prince Charles** shows 35mm and 70mm prints, quote-alongs and all-night marathons. **Regent Street Cinema** is where the Lumières first showed film in Britain in 1896. **Electric Portobello** opened in 1911, is London's oldest purpose-built cinema, and has armchairs, sofas and front-row beds. **Genesis** charges £4.99 Monday to Wednesday, **Peckhamplex** £6.99 any day, and **Screen on the Canal** is free.
+> 💡 **The Short Version.**
+> - **Cult and classic:** **The Prince Charles** off Leicester Square, with 35mm and 70mm prints, quote-alongs and all-night marathons. Membership pays for itself in about six visits.
+> - **The oldest:** **Electric Portobello**, London's oldest purpose-built cinema, opened in 1911, with armchairs, sofas and front-row beds. An armchair is £15 before 5pm Monday to Friday and £25 on weekends, and it sells out days ahead.
+> - **Film history:** **Regent Street Cinema**, where the Lumière brothers first showed film in Britain in 1896. It has 185 seats.
+> - **Cheap tickets:** **Genesis** in Mile End charges £4.99 Monday to Wednesday, and **Peckhamplex** charges a flat £6.99 any day.
+> - **Free:** **Everyman Screen on the Canal** at King's Cross, in summer only. Seating is the canal steps, first come, first served, and they close at 10pm.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. No chains, except where a chain operates a historic building.

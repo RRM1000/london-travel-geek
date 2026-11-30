@@ -35,7 +35,12 @@ British alternative comedy started in a former Soho strip club in 1979. Several 
 
 The trade-off is certainty. A £30 ticket buys a booked bill of professionals. A free ticket buys five acts, two of whom are working something out and one of whom is about to be famous.
 
-> 💡 **The Short Version:** **The Comedy Store** is where it began. **Angel Comedy** runs free stand-up seven nights a week across two pubs. **Top Secret** is the cheap central option where big names drop in unannounced. **Always Be Comedy** in Kennington gets the surprise guests. The **Comedy Store Players** have been improvising on the Comedy Store stage since 1985.
+> 💡 **The Short Version.**
+> - **Where it began:** **The Comedy Store**, opened by Don Ward in May 1979 and now on Oxendon Street.
+> - **Improv:** **The Comedy Store Players**, on that stage since October 1985, play Sundays at 7.30pm.
+> - **Free:** **Angel Comedy** runs stand-up every night across The Camden Head and The Bill Murray. At weekends, arrive up to ninety minutes early to collect a stamp.
+> - **Cheap and central:** **Top Secret** in Covent Garden, £11 to £22 with unannounced drop-ins. It is two rooms, 170 Drury Lane and 23 Kingsway, and it sells out days ahead.
+> - **Surprise guests:** **Always Be Comedy** in Kennington, big names turning up unannounced. It runs monthly, so book when dates go on sale.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. Line-ups change weekly and rooms above pubs close without much warning; check before travelling.

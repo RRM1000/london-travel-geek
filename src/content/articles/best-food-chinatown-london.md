@@ -33,7 +33,13 @@ faq:
 
 **Chinatown is about six streets, and the food runs from a bakery bun to Peking duck.** The queue that went viral is for Noodle Inn's hand-pulled biang biang noodles, just over Charing Cross Road on Old Compton Street. Inside the gates, the old Cantonese rooms still hang roast meat in the window, and Kawan, Uncle Roger's Malaysian restaurant, opened on Macclesfield Street in 2026.
 
-> 💡 **The Short Version:** **The viral noodles are at Noodle Inn**, 4–6 Old Compton Street: biang biang noodles, no bookings at that branch, and a queue before it opens at noon. **Kung Fu Noodle** on Shaftesbury Avenue is its sister and easier to get into. **Roast duck: Four Seasons** on Gerrard Street. **Dim sum: Tao Tao Ju** on Lisle Street, **Plum Valley** on Gerrard Street, or **Dumplings' Legend** for xiao long bao. **Uncle Roger's Kawan** on Macclesfield Street is walk-in only. **Laksa: C&R Café** in Rupert Court, closed Mondays. **Snacks:** buns at **Bun House**, egg tarts at **Chinatown Bakery**, popcorn chicken at **Good Friend**, ube ice cream at **Mamasons**. **Wong Kei is cash only.**
+> 💡 **The Short Version.**
+> - **The viral noodles:** **Noodle Inn**, 4–6 Old Compton Street, for biang biang noodles. No bookings, and a queue before it opens at noon. **Kung Fu Noodle** on Shaftesbury Avenue is its sister and easier to get into.
+> - **Roast duck:** **Four Seasons** on Gerrard Street.
+> - **Dim sum:** **Tao Tao Ju** on Lisle Street, **Plum Valley** on Gerrard Street, or **Dumplings' Legend** for xiao long bao.
+> - **Malaysian:** **Uncle Roger's Kawan** on Macclesfield Street, walk-in only, and **C&R Café** in Rupert Court for laksa. C&R is closed Mondays.
+> - **Snacks:** buns at **Bun House**, egg tarts at **Chinatown Bakery**, popcorn chicken at **Good Friend** and ube ice cream at **Mamasons**.
+> - **Cash only:** **Wong Kei**.
 
 *Prices, menus and opening times are each venue's own, as at 19 November 2026.*
 

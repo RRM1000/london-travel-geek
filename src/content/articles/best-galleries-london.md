@@ -33,7 +33,12 @@ London's galleries divide into the national collections that cost nothing, the c
 
 **The free contemporary galleries are the quiet ones.** White Cube is 54,000 square feet and free, and weekdays are the quietest.
 
-> 💡 **The Short Version:** **Tate Modern** is the one everybody does and the tenth-floor view is free. **The National Gallery** is unfinishable — pick two rooms. **White Cube Bermondsey** is free contemporary art at museum scale. **Dulwich** opened in 1817 as the world's first purpose-built public gallery. And the **Wallace Collection** is the one you can complete in an afternoon.
+> 💡 **The Short Version.**
+> - **The one everybody does:** **Tate Modern**, free, with a free tenth-floor view that is open until 9pm on Fridays and Saturdays.
+> - **Pick two rooms:** **The National Gallery**, free with no booking and too big to finish. Friday late opening, to 9pm, is the quietest time for the famous paintings.
+> - **Contemporary at museum scale:** **White Cube Bermondsey**, free, with 54,000 square feet of space. Closed Mondays.
+> - **The first public gallery:** **Dulwich Picture Gallery**, opened in 1817 as the world's first purpose-built public art gallery. Ticketed, and closed Mondays.
+> - **Done in an afternoon:** **The Wallace Collection**, free, and doable in ninety minutes.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Admission prices are the galleries' own. Commercial galleries are free, and we have included the ones that mount museum-scale shows.
