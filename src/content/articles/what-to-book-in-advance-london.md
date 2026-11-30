@@ -60,6 +60,7 @@ These open a new day's tables each day, a set number of days ahead. To get a Fri
 
 | Restaurant | Area | Bookings open | Good to know |
 | --- | --- | --- | --- |
+| [Lore of the Land](https://loreoftheland.com/reservations/) | Fitzrovia | A year ahead | Guy Ritchie's pub. At the end of November 2026 Sundays were fully booked for the next ten months; any freed tables are posted on its social media. |
 | [Trullo](/articles/best-italian-restaurants-london/) | Highbury | About six months ahead |  |
 | [Restaurant Gordon Ramsay](/articles/gordon-ramsay-restaurants-london/) | Chelsea | Four months ahead | £150 a head deposit (£125 at lunch), kept if you cancel with under seven days' notice. |
 | [Dishoom](/articles/best-indian-restaurants-london/) | Covent Garden and branches | About four months ahead | Any group can book before 6pm; after 6pm only groups of six or more, and everyone else queues. |
@@ -87,6 +88,7 @@ These open a new day's tables each day, a set number of days ahead. To get a Fri
 | [Trishna](/articles/best-indian-restaurants-london/) | Marylebone | About two months ahead |  |
 | [BiBi](/articles/best-indian-restaurants-london/) | Mayfair | About eight weeks ahead | £100 a head at dinner for a change or cancellation within 48 hours. |
 | [Donia](/articles/best-filipino-restaurants-london/) | Soho | 42 days ahead | Up to eight people; closed Mondays. |
+| [Circolo Popolare](/articles/most-instagrammable-restaurants-london/) | Fitzrovia | 31 days ahead | The busiest of the Big Mamma group's London rooms. At the end of November 2026 most evenings in the following fortnight had gone to a request list, so book as soon as the date opens. |
 | [Oma](/articles/best-greek-restaurants-london/) | Borough | 30 days ahead | £60 a head for cancelling with under 72 hours' notice. |
 | [Padella (Shoreditch and Soho)](/articles/best-italian-restaurants-london/) | Shoreditch, Soho | Four weeks ahead | The Borough Market branch takes no bookings: join its virtual queue. |
 | [The Canton Arms](/articles/mothers-day-london/) | Stockwell | Four weeks ahead | Some tables are held back for walk-ins. |
