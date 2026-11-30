@@ -29,6 +29,7 @@
     "Month guides for May to August 2027 (March and April done 16 Nov); outdoor cinema 2027 season dates in spring."
   ],
   "waitingOnRob": [
+    "What to book in advance: four restaurants we could not settle (The Ledbury, Core, Trivet, St John: no window on their sites, and their OpenTable/Resy pages can't be read). ENDO Chelsea's line names the 7 December release, so it needs updating after that date.",
     "Unique experiences guide: Lee Valley rafting summer price and Active 360 prices; whether to add it (and the London travel guide) to the home page FEATURED list; whether to add Skuna's barbecue boats back in spring.",
     "Voucher deals from affiliates (parked 24 Nov 2026): apply to Virgin Experience Days on Impact (https://app.impact.com/campaign-mediapartner-signup/Virgin-Experience-Days.brand, average £8 a sale); search Awin and Impact for Groupon, Buyagift, Red Letter Days and Time Out offers, none of which has a public affiliate page. Once accepted, Claude pulls their London deals into the deals tables, marked as vouchers, and adds them to the weekly checks.",
     "hotels.json: four Hotels.com URLs (Staycity Greenwich and Deptford, Supercity Chronicle and Rosebery) are in data/hotels-com-urls.json but not written in; run scripts/apply-hotels-com-urls.mjs --write and re-export (dry-run first; the writer overwrites the whole tab).",
@@ -86,6 +87,10 @@
     "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-11-30",
+      "what": "What to book in advance (not live yet): /articles/what-to-book-in-advance-london/ with when bookings open at 36 hard-to-book restaurants (set-day releases like Ikoyi and The Devonshire, rolling windows, walk-in-only places), the sights table moved from the itinerary planner, theatre, seasonal and day trips. Rules live in data/booking-windows.json; scripts/write-booking-windows.mjs writes the tables and scripts/db/sync-booking-windows.mjs --write puts them in the database (39 places now have Booking Requirements). Fixed on the way: Normah's out (closed), Zylia, Mildreds, Maison François; Koya's wrong booking link removed from the database."
+    },
     {
       "date": "2026-11-30",
       "what": "London travel guide (not live yet): new /articles/london-travel-guide/ covering a first trip in planning order (when to go, ETA, where to stay, airports, transport, money, what to see, food, evenings, day trips, budget), each step linking to its full guide. It leads the Plan menu and the mobile 'Plan your trip' button; twelve planning guides link to it."
