@@ -29,7 +29,13 @@ faq:
 
 Every shop below is placed by how many independent awards, critics and reviewers name it. Two things came out of the numbers: **the most-cited chippy in London does not appear on Time Out's list at all**, and **the two shops with an actual award are not the two everybody writes about**.
 
-> 💡 **The Short Version:** **Poppies** is the most-cited chippy in London. **The Fryer's Delight** is the one that still fries in beef dripping. **Brockley's Rock** and **Stones** were the only London shops on the 2026 award shortlist, and Brockley's Rock reached the final ten. **Michael's Fish Bar** is Time Out's number one and costs half what the centre does. **Nautilus** fries in matzo meal. And **Masters Superfish** near Waterloo is the biggest portion for the money.
+> 💡 **The Short Version.**
+> - **The most cited:** **Poppies** in Spitalfields (eight sources), done out as a fifties chip shop and trading since 1952. It has an online booking page.
+> - **Beef dripping:** **The Fryer's Delight** in Bloomsbury (seven sources), still frying in dripping, so nothing on the menu is vegetarian. Walk-in.
+> - **The awards:** **Brockley's Rock** was the only London shop among the National Fish and Chip Awards 2026 final ten for Takeaway of the Year, and **Stones** in Acton is on the 40-shop shortlist. Stones is closed Monday.
+> - **The Time Out number one:** **Michael's Fish Bar** in Leytonstone, a takeaway counter with no seating. Cash only, closed Sunday.
+> - **Matzo meal:** **Nautilus** in West Hampstead, frying in matzo meal rather than batter. A sit-down room with about 48 seats.
+> - **The big portion:** **Masters Superfish** near Waterloo, where the small is usually the right order. Closed Sunday and Monday.
 
 > 📊 **The evidence behind this guide.**
 > **13 sources carrying 137 citations** across **57 named chippies**. **23 are named by two or more independent sources; 2 carry a dated award.**

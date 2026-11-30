@@ -31,7 +31,13 @@ faq:
 
 Some pairings are long established: **Nikkei** came out of Japanese migration to Peru and **Indo-Chinese** out of the Hakka Chinese community in Kolkata. Others are chef-made: **Japanese-Italian** in Dalston, **Korean-European** in Bermondsey and Stoke Newington, **Mexican-Japanese** above Broadgate. And some are a cook's two family kitchens on one plate. The guide is sorted by pairing, because a Kolkata chilli-chicken canteen and a Japanese-Italian tasting counter are not the same evening.
 
-> 💡 **The Short Version:** **Fatt Pundit** in Soho and Covent Garden is the most-named fusion restaurant in London, for Kolkata's Indo-Chinese cooking. **Angelina** in Dalston runs a £74 Japanese-Italian set menu, and **Osteria Angelina** in Spitalfields is the cheaper, à la carte way in. For a judged verdict, **Sollip** in Bermondsey holds a Michelin star for Korean-European cooking, and **Cálong** in Stoke Newington a Bib Gourmand for the same pairing at a quarter of the price. **Chotto Matte** in Soho is the late-night Nikkei room, **Los Mochis** the Mexican-Japanese rooftop, and **Tangra** the all-vegetarian Indo-Chinese room in Soho, open until midnight Thursday to Saturday.
+> 💡 **The Short Version.**
+> - **The most cited:** **Fatt Pundit** (eight of 28 sources), Kolkata's Indo-Chinese cooking. Soho shuts on Sunday and Covent Garden on Monday.
+> - **Japanese-Italian:** **Angelina** in Dalston, a £74 set menu, dinner only on weekdays and lunch at the weekend. **Osteria Angelina** in Spitalfields is the à la carte way in.
+> - **The Michelin star:** **Sollip** in Bermondsey, Korean-European, with dinner at £152 and lunch at £78. Open Wednesday to Saturday, with tables released on the 1st of each month for two months ahead.
+> - **The Bib Gourmand:** **Cálong** in Stoke Newington, Korean-European at a quarter of Sollip's price. Closed Monday and Tuesday, and it holds some tables for walk-ins.
+> - **Late night:** **Chotto Matte** in Soho, Nikkei cooking, open until 1.30am Monday to Saturday.
+> - **Vegetarian:** **Tangra** in Soho, all-vegetarian Indo-Chinese, open until midnight Thursday to Saturday.
 
 > 📊 **The evidence behind this guide.**
 > **28 independent sources carrying 112 citations** across **47 named restaurants**. **27 restaurants are named by two or more independent sources.**

@@ -34,7 +34,13 @@ faq:
 
 The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 2026 list puts **The Devonshire** in Soho top of the whole country. The critics who eat in London every week don't simply follow it: **Time Out's number one is The Camberwell Arms**, which the award places 60th, and **the Evening Standard's number one is The French House**, 47th in the award. This guide reads all of them together and counts which kitchens keep coming up.
 
-> 💡 **The Short Version:** **The Devonshire** is named by more sources than anywhere else and tops the award. **The Harwood Arms** is London's only Michelin-starred pub. **The Hero** in Maida Vale does a £25 weekday set lunch and holds a Bib Gourmand. **The Audley** takes no bookings at all. And seven of the pubs below are **closed on Mondays**.
+> 💡 **The Short Version.**
+> - **The most cited:** **The Devonshire** in Soho (17 sources), Gastropub of the Year at the National Restaurant Awards in June 2026. The pub and roof terrace take no bookings.
+> - **The Michelin star:** **The Harwood Arms** in Fulham, London's only Michelin-starred pub. Two courses are £64, and lunch is Friday and Saturday only.
+> - **The set lunch:** **The Hero** in Maida Vale (15 sources), a Bib Gourmand with two courses for £25, Monday to Friday.
+> - **Time Out's number one:** **The Camberwell Arms** (13 sources), cooking over charcoal.
+> - **The Evening Standard's number one:** **The French House** in Soho. Reservations open 60 days ahead, and there is no Sunday service.
+> - **No bookings:** **The Audley** in Mayfair is walk-ins only, from 11am every day.
 
 > 📊 **The evidence behind this guide.**
 > **30 independent sources carrying 431 citations** across **126 named venues**. **65 are named by two or more sources; 27 are on a judged list.**

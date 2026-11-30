@@ -33,7 +33,13 @@ faq:
     a: "Most of them, because a Greek meze table is built on dips, beans and greens. Mazi and Suzi Tros publish separate vegan menus, Vori marks its gigantes, revithada and dolmadakia as vegan, and Opso's spanakorizo (spinach rice with goat's curd) is a main course in its own right."
 ---
 
-> 💡 **The Short Version:** **Oma** in Borough Market is named by more sources than any other Greek restaurant in London and is the only one with a Michelin star. **Agora**, its souvla bar downstairs, holds a Bib Gourmand and is mostly walk-in. **Tsiakkos & Charcoal** in Maida Vale tops Time Out's ranked list, for a £35 Greek-Cypriot meze. **Andy's Taverna** in Camden, open since 1967, is the one Londoners recommend first on Reddit. For modern Greek, **Opso** and **Kima** face each other on Paddington Street in Marylebone. For the food the Cypriot community eats itself, go north to **Palmers Green**.
+> 💡 **The Short Version.**
+> - **The most cited:** **Oma** in Borough Market (17 sources), the only Greek restaurant in London with a Michelin star. Tables are released 30 days ahead.
+> - **The walk-in:** **Agora**, Oma's souvla bar downstairs and a Bib Gourmand, is mostly walk-in between 5pm and 9.30pm.
+> - **Time Out's number one:** **Tsiakkos & Charcoal** in Maida Vale, for the house meze at £35 a head. Groups of eight or more book by email.
+> - **The Reddit pick:** **Andy's Taverna** in Camden, open since 1967. Reservations are by email.
+> - **Modern Greek:** **Opso** in Marylebone, with a £35 set lunch Monday to Friday.
+> - **Greek seafood:** **Kima**, across Paddington Street from Opso, with a two-course lunch at £35 on Thursday and Friday.
 
 London's Greek restaurants are two cities. One is the modern Greek dining room: Oma, Opso, Myrtos and a run of Mayfair openings, cooking over fire with long Greek wine lists. The other is older and mostly Cypriot: family tavernas in Camden and Bayswater from the 1960s to the 1980s, and the souvlaki counters, bakeries and meze houses of Palmers Green.
 

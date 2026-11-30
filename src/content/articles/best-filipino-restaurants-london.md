@@ -31,7 +31,12 @@ London now has a Bib Gourmand and a second Filipino kitchen in the Michelin Guid
 
 The flavour is built on sourness and salt rather than heat: cane vinegar, calamansi, soy and fermented shrimp paste. Almost nothing on these menus is chilli-hot.
 
-> 💡 **The Short Version:** **Donia** off Carnaby Street holds a **Bib Gourmand in the 2026 Michelin Guide** and its lamb caldereta pie is the dish of the topic. **Belly Bistro** in Kentish Town is ranked higher by The Infatuation and its tempura cod pandesal sells out daily. **Panadera** took five stars from Time Out for its pandesal sandos, and lunch there is under a tenner. **Lutong Pinoy** in Earl's Court has been serving banana-leaf feasts since 1996. And **Kasa and Kin** in Soho is named by more of the sources than anywhere except Donia.
+> 💡 **The Short Version.**
+> - **The most cited:** **Donia** off Carnaby Street (nine sources), a Bib Gourmand in the 2026 Michelin Guide, for the lamb caldereta pie. Closed Mondays, and bookings open 42 days out.
+> - **The highest ranked:** **Belly Bistro** in Kentish Town, top of The Infatuation's Filipino list (13th of 25). Closed Monday and Tuesday.
+> - **Five stars:** **Panadera** in Soho and Marylebone (seven sources), five stars from Time Out for its pandesal sandos. No bookings, and the sandos sell out.
+> - **Restaurant, bar and bakery:** **Kasa and Kin** in Soho (eight sources), for beef kare-kare. It takes bookings, and the bakery counter runs 11am to 8pm Monday to Saturday.
+> - **The feast:** **Lutong Pinoy** in Earl's Court, serving banana-leaf kamayan feasts since 1996. Ring ahead, as the whole table is cooked to order.
 
 > 📊 **The evidence behind this guide.**
 > **26 sources carrying 87 citations** across **29 named venues**. **18 venues are named by two or more independent sources; one holds a dated award, Donia's Bib Gourmand in the 2026 Michelin Guide.**

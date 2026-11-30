@@ -35,7 +35,13 @@ Ask who fries the best chicken in London and you get two answers that do not ove
 
 Britain's only judged fried chicken competition ran for the first time in January 2026 and gave the title to **20Ft Fried Chicken**, a West End operation that appears on **no editorial list**. The place named by more independent sources than anything else in the city is **Good Friend**, a Taiwanese counter in Chinatown that has never won anything.
 
-> 💡 **The Short Version:** **20Ft Fried Chicken** won the only judged championship. **Good Friend** in Chinatown is named by more sources than anything else. **Chick'N'Sours** and **Butchies** are the only two names in both camps — and Chick'N'Sours is at the Big Chill in King's Cross. **Morley's** is the chicken shop the serious lists actually name. For Korean, go to **New Malden**.
+> 💡 **The Short Version.**
+> - **The champion:** **20Ft Fried Chicken** on Holles Street, which won the Fried Chicken Championships 2026 with its hot chicken burger. It also has a counter at Market Halls Paddington.
+> - **The Chinatown counter:** **Good Friend** on Little Newport Street, for popcorn chicken shaken with up to twelve seasoning powders. There is nearly always a queue, and it moves fast.
+> - **Joint second:** **Butchies** in Shoreditch (eight sources), where Time Out says the tenders are the better order than the sandwich.
+> - **Also joint second:** **Chick'N'Sours** at the Big Chill in King's Cross (seven sources), open every day from midday.
+> - **The chicken shop:** **Morley's** (eight sources), for the spicy wings, with branches from Edmonton to Brick Lane.
+> - **Worth the journey:** **Chick King** in Tottenham, with nothing to book and nowhere to sit.
 
 > 📊 **The evidence behind this guide.**
 > **14 independent sources carrying 130 citations** across **71 named venues**. **21 are named by two or more sources; six carry a dated award.**

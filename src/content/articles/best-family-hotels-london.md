@@ -27,9 +27,13 @@ faq:
 
 Twenty-one hotels here are named by two or more independent sources specifically for families: places parents, family-travel bloggers and the travel press keep pointing at for a room that fits two adults and two children.
 
-> 💡 **The Short Version:** **[The Athenaeum Hotel & Residences](#the-athenaeum-hotel--residences)** is named by more sources for families than any other hotel here - a Mayfair children's concierge, interconnecting rooms and serviced Residences with a bunk bed on request. **[The Landmark London](#the-landmark-london)** and **[St. Ermin's Hotel](#st-ermins-hotel)** have the biggest standard family rooms; **[The Goring](#the-goring)** and **[The Rubens at the Palace](#the-rubens-at-the-palace)** are the two closest to Buckingham Palace. On the South Bank, **[London Marriott Hotel County Hall](#london-marriott-hotel-county-hall)** and **[Park Plaza County Hall](#park-plaza-county-hall)** sit beside the London Eye. Further out, only one hotel earned its place: **[Town Hall Hotel and Apartments](#town-hall-hotel-and-apartments)** in Bethnal Green, for a pool and a two-Michelin-starred restaurant downstairs. Prices below are for one room sleeping two adults and two children, on a November weekday; the cheapest of them is **£257**. For less, **[The Drey](#the-drey)** in Earl's Court sells a room for four with bunk beds at **£243**.
->
-> **Three picks:** [The Georgian House Hotel](hotel:georgian-house-wizard-chambers) (£257 family night, Harry Potter-style Wizard Chambers) · [St. Ermin's Hotel](hotel:st-ermins-hotel) (£591, biggest standard family room) · [The Athenaeum](hotelscom:175165) (£1,066, interconnecting rooms, children's concierge).
+> 💡 **The Short Version.**
+> - **The most cited:** [The Athenaeum Hotel & Residences](hotelscom:175165) in Mayfair (10 sources), £1,066 a family night, with serviced Residences that have a bunk bed on request.
+> - **The biggest standard family room:** [St. Ermin's Hotel](hotel:st-ermins-hotel) in Westminster, £591 a family night, for two adults and up to four children.
+> - **Close to the Palace:** **[The Rubens at the Palace](#the-rubens-at-the-palace)**, three minutes from Victoria station, £727 a family night.
+> - **The cheapest:** [The Georgian House Hotel](hotel:georgian-house-wizard-chambers) in Pimlico, £257 a family night, with Harry Potter-style Wizard Chambers.
+> - **Bunk beds for four:** **[The Drey](#the-drey)** in Earl's Court, £243 a family night.
+> - **With a pool:** **[Town Hall Hotel and Apartments](#town-hall-hotel-and-apartments)** in Bethnal Green, a 14-metre heated pool open to guests every day.
 
 > 📊 **The evidence behind this guide.**
 > **36 sources carrying 351 citations** across **213 named hotels**. **61 hotels are named by two or more independent sources.**

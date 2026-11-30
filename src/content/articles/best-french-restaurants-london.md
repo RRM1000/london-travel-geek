@@ -27,7 +27,13 @@ faq:
 
 French cooking in London runs from two three-star hotel dining rooms to a Farringdon pub upstairs doing bourgeois classics.
 
-> 💡 **The Short Version:** **Alain Ducasse** and **Hélène Darroze** are two of London's six three-star kitchens. **Bouchon Racine** is the bistro revival, above a pub. **Otto's** presses duck at your table. **La Poule au Pot** serves coq au vin by candlelight. And **lunch is much cheaper everywhere**.
+> 💡 **The Short Version.**
+> - **Three stars:** **Alain Ducasse at The Dorchester** and **Hélène Darroze at The Connaught**, two of London's six three-star kitchens. Both are closed Sunday and Monday and book months ahead.
+> - **The most cited:** **Casse-Croûte** in Bermondsey and **The French House** in Soho (five sources each). The French House dining room books weeks ahead.
+> - **The bistro revival:** **Bouchon Racine** above a Clerkenwell pub, named best restaurant in the UK at the 2026 National Restaurant Awards. Closed Sunday and Monday.
+> - **The duck:** **Otto's** in Holborn, which presses duck at your table. Order it 48 hours ahead.
+> - **The cheaper way in:** **Pique-Nique** in Bermondsey (four sources), rotisserie chicken in a park pavilion, from the Casse-Croûte team and easier to book.
+> - **Lunch:** menus at almost every French restaurant here are materially cheaper than dinner.
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 114 citations** across **72 named restaurants**. **19 restaurants are named by two or more independent sources; 27 carry a dated Good Food Guide listing.**
