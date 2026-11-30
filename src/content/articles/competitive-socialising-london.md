@@ -425,6 +425,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)** — prices, group sizes and ages at clueQuest, Enigma Quests, AIM and more
 - 🎲 **[Board Game Cafés in London](/articles/board-game-cafes-london/)** — table fees, library sizes, booking and age rules
+- 🐈 **[Cat Cafes in London](/articles/cat-cafes-london/)** — entry fees, age limits and house rules
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**
 
 ---

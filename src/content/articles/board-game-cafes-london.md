@@ -205,6 +205,7 @@ Food and drink are extra everywhere. The fee is charged per hour, per session or
 - 🎮 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**: darts, shuffleboard, crazy golf and immersive games, with prices and age limits
 - 👋 **[How to Meet People in London](/articles/meet-people-london/)**: run clubs, language nights and the Draughts board game meetup for people on their own
 - 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)**: prices, group sizes and ages for puzzle rooms
+- 🐈 **[Cat Cafes in London](/articles/cat-cafes-london/)**: entry fees, age limits and house rules
 - 💑 **[Date Ideas in London](/articles/date-ideas-london/)**
 - ☔ **[London in the Rain](/articles/london-in-the-rain/)**: what to do when it is wet
 - 🌉 **[South Bank Area Guide](/articles/south-bank-area-guide/)**

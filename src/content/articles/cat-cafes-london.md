@@ -1,7 +1,7 @@
 ---
 title: "Cat Cafes in London: Prices, Age Limits and House Rules"
 seoTitle: "Cat Cafes in London: Prices, Age Limits & Booking"
-description: "The cat cafes trading in London: Lady Dinah's in Greenwich, Whiskers & Cream in Holloway, Cat-titude in Clapham and Java Whiskers in Marylebone and White City. Entry fees, minimum ages, house rules and which ones rehome cats."
+description: "The cat cafes trading in London: Lady Dinah's in Greenwich, Whiskers & Cream in Holloway, Cat-titude at Clapham Junction and Java Whiskers in Marylebone and White City. Entry fees, minimum ages, house rules and which ones rehome cats."
 heroImage: "../../assets/articles/cat-cafes-london/cat-on-cafe-table.jpg"
 heroImageAlt: "A black and white cat lying on a wooden café table beside a plant pot"
 heroImageCredit: "Hande Yılmaz"
@@ -18,7 +18,7 @@ tags: [cat cafe, things to do, activities, date ideas, rainy day, London experie
 draft: false
 faq:
   - q: "Are there any cat cafes in London?"
-    a: "Yes, five sites across four operators in November 2026: Lady Dinah's Cat Emporium in Greenwich, Whiskers & Cream on Holloway Road, Cat-titude in Clapham, and Java Whiskers in Marylebone and at Westfield London in White City. Entry to the cats runs from £12 to £18 a person."
+    a: "Yes, five sites across four operators in November 2026: Lady Dinah's Cat Emporium in Greenwich, Whiskers & Cream on Holloway Road, Cat-titude at Clapham Junction, and Java Whiskers in Marylebone and at Westfield London in White City. Entry to the cats runs from £12 to £18 a person."
   - q: "Where is Lady Dinah's Cat Emporium now?"
     a: "29-30 King William Walk, Greenwich, SE10 9HU, 143 metres from Cutty Sark DLR. It is open Wednesday to Sunday and closed Monday and Tuesday. Listings that still give a Bethnal Green or Shoreditch address are out of date."
   - q: "Can children go to a cat cafe in London?"
@@ -93,7 +93,7 @@ faq:
 
 **Open 10am to 5pm Monday, Tuesday, Thursday and Friday, 10am to 5:30pm Saturday and Sunday; closed Wednesday.** It is a minute from Upper Holloway station and seven from Archway. [Book at Whiskers & Cream](https://www.whiskersandcream.com/book-now/). The Londoner reported in November 2025 that its cats came directly from owners and are not for adoption.
 
-### Cat-titude, Clapham
+### Cat-titude, Clapham Junction
 
 *£18 for 90 minutes · 134 St John's Hill, SW11 1SL · Clapham Junction*
 
@@ -123,4 +123,4 @@ faq:
 
 - A cat cafe slot fits well into a [date night in London](/articles/date-ideas-london/) or a [day out with children](/articles/london-with-children/).
 - On your own? See [things to do alone in London](/articles/things-to-do-alone-london/).
-- Pair it with [afternoon tea in London](/articles/best-afternoon-tea-london/), or the games and bars in our [competitive socialising guide](/articles/competitive-socialising-london/).
+- Pair it with [afternoon tea in London](/articles/best-afternoon-tea-london/), or the games and bars in our [competitive socialising guide](/articles/competitive-socialising-london/). For a table of games instead, see [board game cafés in London](/articles/board-game-cafes-london/).
