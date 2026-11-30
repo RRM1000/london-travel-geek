@@ -53,6 +53,10 @@ Walking in is free, and both of Giles Gilbert Scott's turbine halls, the restore
 
 **NEON**, a purpose-built exhibition space in Circus West Village, runs large-scale ticketed shows — *Ramses and the Pharaoh's Gold* until 1 January 2027 — and there are two separate cinemas on the estate: the Cinema in the Arches at Circus West Village, and a second screen inside the power station itself. Our [immersive experiences guide](/articles/immersive-experiences-london/) covers venues a short Tube ride away.
 
+![Turbine Hall A inside Battersea Power Station, with its steel roof and skylight above balconies of shops and walkways](../../assets/articles/london-in-the-rain/battersea-turbine-hall-a.jpg)
+
+*Turbine Hall A, Battersea Power Station.*
+
 Battersea Power Station station is on the Northern line's Charing Cross branch, a few minutes from Nine Elms and about fifteen from Tottenham Court Road.
 
 <div data-stay-strip></div>
@@ -62,6 +66,10 @@ Battersea Power Station station is on the Northern line's Charing Cross branch, 
 **Canada Place, Cabot Place and Jubilee Place** are underground shopping malls that connect most of the estate to the Elizabeth line, the Jubilee line and the DLR without going outside. Our [Canary Wharf area guide](/articles/canary-wharf-area-guide/#canada-square-and-the-malls) has the layout.
 
 **[Crossrail Place](/articles/canary-wharf-area-guide/#crossrail-place)** is above ground but under cover: a timber lattice roof built over the old North Dock, with a free roof garden planted by hemisphere along the old trade routes, reached straight from the Elizabeth line station. It's open daily and free.
+
+![Ferns, palms and tree ferns along a path under the timber lattice roof of the Crossrail Place roof garden](../../assets/articles/london-in-the-rain/crossrail-place-roof-garden.jpg)
+
+*Crossrail Place roof garden, Canary Wharf.*
 
 The **London Museum Docklands** is free, in a Georgian sugar warehouse on West India Quay. The malls keep shorter hours at weekends, so on a Sunday head for Crossrail Place and the museum.
 
@@ -73,6 +81,10 @@ King's Cross is a cluster of indoor stops within a few minutes of the station; c
 
 The **British Library's Treasures Gallery** is free and holds Magna Carta, the Lindisfarne Gospels and Beatles lyrics scribbled on the backs of envelopes; allow an hour. At **Coal Drops Yard**, the Victorian coal warehouses joined by Thomas Heatherwick's swooping "kissing roof", only the double-height space under the roof is covered; the wider cobbled yard is open to the sky. Our [King's Cross area guide](/articles/kings-cross-area-guide/#granary-square-and-coal-drops-yard) has the detail.
 
+![The glass-walled King's Library tower inside the British Library, beside tiers of reading tables and café seating](../../assets/articles/london-in-the-rain/british-library-kings-library.jpg)
+
+*The King's Library tower, British Library.*
+
 **Lightroom**, a purpose-built 360-degree projection room, shows *David Bowie: You're Not Alone* until 10 January 2027, alongside the Aardman show *Larger Than Life: Starring Wallace & Gromit, Shaun and More*, which runs until 4 January 2027; both are covered in our [immersive experiences guide](/articles/immersive-experiences-london/). **Word on the Water**, the canal-boat bookshop moored at Granary Square, has a wood stove and a roof.
 
 ### The West End: Covent Garden, Soho and the theatre district
@@ -80,6 +92,10 @@ The **British Library's Treasures Gallery** is free and holds Magna Carta, the L
 **Around 200 shows run every night** within about half a mile of Leicester Square; our [London theatre guide](/articles/london-theatre-guide/) covers choosing one and paying less for it.
 
 **Covent Garden's Apple Market** sits under a glass roof added in the 1870s, **Seven Dials Market** fills a former banana warehouse three minutes north, and **Kingly Court** off Carnaby Street is three galleried floors around a courtyard covered enough to work in the rain. Our [Covent Garden](/articles/covent-garden-area-guide/) and [Soho](/articles/soho-area-guide/) guides have both in full.
+
+![Shoppers under the arched glass and iron roof of Covent Garden's market hall, hung with lanterns](../../assets/articles/london-in-the-rain/covent-garden-market-hall.jpg)
+
+*The market hall, Covent Garden.*
 
 **Twist Museum** at Oxford Circus is eighty-plus hands-on illusions about perception, one minute from the station; **The Crystal Maze LIVE Experience** runs at Piccadilly Circus; **The Traitors: Live Experience** puts you at the Round Table in Covent Garden; and the nine **Can-Can tables** at the Piccadilly Theatre's *Moulin Rouge!* sit inside the set. On Soho's eastern edge, **Outernet**, the wraparound 4K screens beside Tottenham Court Road station, is free and needs no ticket. All of these, and more, are in our [immersive experiences guide](/articles/immersive-experiences-london/).
 
@@ -104,6 +120,10 @@ Barbican station is on the Circle, Hammersmith & City and Metropolitan lines; Mo
 The City works on foot, with short outdoor stretches between indoor and covered stops. Go on a weekday: much of it keeps office hours and empties at weekends.
 
 **Leadenhall Market**, an 1881 wrought-iron arcade painted maroon and green, is roofed and free to walk through — it played the streets outside the Leaky Cauldron in the first Harry Potter film. Within five minutes are two free indoor viewpoints, **Horizon 22** and the **[Sky Garden](/articles/sky-garden-guide/)**, a planted terrace at the top of the "Walkie-Talkie", both booked online ahead. The **Roman amphitheatre** under the Guildhall Art Gallery is free and indoors too, a ten-minute walk away. Our [City of London area guide](/articles/city-of-london-area-guide/#leadenhall-and-the-tower-cluster) has the full cluster.
+
+![Leadenhall Market's painted arcade under its glass roof, with tables outside the shops](../../assets/articles/london-in-the-rain/leadenhall-market-arcade.jpg)
+
+*Leadenhall Market.*
 
 **The Crosse Keys**, a Wetherspoons inside a 1913 banking hall on Gracechurch Street, is indoors and cheap.
 
