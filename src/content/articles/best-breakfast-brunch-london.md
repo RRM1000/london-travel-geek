@@ -156,6 +156,16 @@ The **Full English** is £26.50. The rest of the menu runs from **Omelette Arnol
 
 **Breakfast runs from 7.30am on weekdays and 9am at weekends, with a Saturday brunch from 12 to 4** ([book a table](https://www.sevenrooms.com/reservations/mountstrestaurant)).
 
+### 45 Jermyn St., St James's
+
+*££££ · Jermyn Street · Cited by 4 sources*
+
+A dining room and bar at **45 Jermyn Street** in St James's, serving breakfast every day of the week, with a weekend brunch and a Sunday roast added at weekends.
+
+The **Full English** (sausage, bacon, tomato, black pudding, baked beans and eggs any style) is £26.50. Lighter plates run from **boiled eggs and soldiers** (£11.50) and a **bacon sandwich** (£11.75) to avocado on toast (£16.75), with Orkney kippers, rarebits and a **Marmite crumpet with a fried duck egg** in between.
+
+**Breakfast is 7.30–10.45am on weekdays and 8–11.30am at weekends; brunch follows from noon on Saturday and Sunday** ([book a table](https://www.sevenrooms.com/explore/45jermynst/reservations/create/search/)). The terrace is walk-in only.
+
 ### Claridge's, Mayfair
 
 *££££ · hotel dining room · Cited by 4 sources*
@@ -625,7 +635,9 @@ Rooms that two or more independent sources name, in order of how many.
 | **Sunday** | Islington | 5 | Brioche french toast and a courgette fritter at 169 Hemingford Road, and the weekend queue that goes with them. #15 of 15 in Time Out's brunches |
 | **[Corrochio's](http://corrochios.com/)** | Dalston | 4 | A Mexican dining room on Stoke Newington Road doing brunch tortas and chilaquiles with a fried egg dribbling into the refried beans, and margaritas alongside. #1 of 15 in Time Out's brunches |
 | **[Juliet's Quality Foods](https://juliets.london/)** | Tooting | 4 | Hollandaise infused with espresso and a house cornbread built for hand-churned butter, on a busy stretch of Tooting high street |
+| **[Ozone Coffee](https://ozonecoffee.co.uk/pages/locations-shoreditch)** | Shoreditch | 4 | The New Zealand roaster's first London café, at 11 Leonard Street off Old Street roundabout, with a seasonal breakfast and lunch kitchen from 7.30am on weekdays and 8.30am at weekends until 3pm. Weekdays book online; weekends are walk-in only |
 | **[Café Cecilia](https://www.cafececilia.com/)** | Hackney | 3 | Max Rocha's room at Canal Place, Andrews Road, with a Sunday-only breakfast from 9am to 10.30am. #7 of 25 in Time Out's breakfasts |
+| **[Eggslut](https://www.eggslut.com/locations)** | Six sites | 3 | The Los Angeles egg-sandwich counter: the Fairfax (soft scrambled eggs, cheddar, caramelised onions and sriracha mayo in a brioche bun) is the one to order. In Notting Hill (185 Portobello Road), Shoreditch, Fitzrovia, Victoria Market Hall, Canary Wharf and Liverpool Street, all from 8am every day. Walk-in |
 | **[Chet's](https://www.chetsrestaurant.co.uk/)** | Shepherd's Bush | 3 | A Thai-American diner inside The Hoxton hotel on Shepherd's Bush Green, with its own breakfast menu from 7am every day and a separate weekend brunch menu |
 | **[Common Ground](https://www.commongroundlondon.co.uk/)** | Finsbury Park | 3 | A garden, a gently enforced no-laptop policy and a potato latke eggs benedict, at 49 Stroud Green Road |
 | **[Eggbreak](https://eggbreak.com/)** | Notting Hill | 3 | Eggs all day at 30 Uxbridge Street: Turkish eggs with a cheese toastie (£18.50), hot honey French toast (£17.50) and a breakfast burger. Open 8am on weekdays and weekends |
@@ -634,7 +646,13 @@ Rooms that two or more independent sources name, in order of how many.
 | **[Mae + Harvey](http://www.maeandharvey.com/)** | Bow | 3 | A café at 414–416 Roman Road whose kitchen runs 8.30am–3pm on weekdays and 9am–3pm at weekends |
 | **[The Black Penny](https://www.theblackpenny.com/locations/covent-garden)** | Covent Garden | 3 | Two floors in a 19th-century building at 34 Great Queen Street, opening at 8am on weekdays. Tables are held for walk-ins; book for weekend brunch |
 | **[The Dusty Knuckle](https://www.thedustyknuckle.com/dalston-cafe)** | Dalston | 3 | The bakery's own café: weekday breakfast from 9am to 11am is egg and chilli cheese on focaccia (£7.60) or a bacon sarnie (£8.50) |
+| **[The Riding House Café](https://www.riding.house/)** | Fitzrovia, Bloomsbury, Victoria | 3 | An all-day brasserie whose Fitzrovia room at 43–51 Great Titchfield Street opens at 7.30am on weekdays and 9am at weekends: the Full & Proper breakfast is £19 and the malted deep-dish pancakes £18. Books online |
+| **[The Tamil Prince](https://www.thetamilprince.com/)** | Islington | 3 | A pub serving a South Indian breakfast on Saturday and Sunday only, 8.30–10.30am: masala dosa (£9.50), gunpowder idly (£8.50) and medhu vadai, with South Indian filter coffee at £4. #16 of 25 in Time Out's breakfasts. Books online |
+| **[Tashas](https://www.tashascafe.com/locations/london/battersea/)** | Battersea | 3 | The South African café group's London room at 3 Prospect Way, Battersea Power Station, with breakfast served until 2pm: the full fry-up is £22 and the French toast £16. Opens at 9.30am every day |
+| **[Where The Pancakes Are](https://www.wherethepancakesare.com/locations/)** | Borough, Battersea | 3 | Pancakes and Dutch babies in a railway arch on Southwark Bridge Road between Borough Market and Tate Modern, and inside Battersea Power Station. Both open at 8am; half the tables are kept for walk-ins and the rest book online |
 | **[Brickwood](https://www.brickwoodcafes.co.uk/)** | Clapham | 2 | An Antipodean café on Clapham Common South Side, with more of them south of the river in Balham, Battersea and Putney |
+| **[Imad's Syrian Kitchen](https://www.imadssyriankitchen.co.uk/imads-soho)** | Soho | 2 | Syrian breakfast on the top floor of Kingly Court, off Carnaby Street, from 8.30am on weekdays, 9am on Saturday and 11am on Sunday: shawarma benedict on a crumpet (£16), shakshuka (£15.50) and atayef, stuffed pancakes with orange blossom cream cheese (£11). Books online |
+| **[The Barley Mow](https://www.cubitthouse.co.uk/the-barley-mow-mayfair/)** | Mayfair | 2 | A pub at 82 Duke Street with a weekday-only breakfast: the pub breakfast is £14 or £19, an omelette Arnold Bennett £12 and a bacon and egg butty £9 |
 
 ---
 
