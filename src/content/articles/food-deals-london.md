@@ -146,6 +146,7 @@ Offers that run on one named day are below, with the deals that run on a handful
 - 💳 **[Restaurant Discount Cards](/articles/restaurant-discount-cards-london/)**: Tastecard and the other paid memberships, compared
 - 📱 **[Off-Peak Restaurant Apps](/articles/off-peak-restaurant-apps-london/)**: First Table and EatClub, plus Too Good To Go's end-of-day bags at half price or less
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**: good food under £15 with no offer, code or membership at all
+- ☕ **[London Coffee Chains Compared](/articles/coffee-chains-london/)**: the stamp cards, apps and half-price subscriptions at Pret, Costa, Nero and the rest
 - 🍽️ **[Where to Eat in London](/articles/eat-in-london-guide/)**
 - 🎓 **[London Student Discounts](/articles/london-student-discounts/)**: theatre, cinema, gym and travel prices for students
 - 🎟️ **[London Deals This Month](/articles/london-deals-this-month/)**: theatre, museum, day-trip and travel offers for the month ahead

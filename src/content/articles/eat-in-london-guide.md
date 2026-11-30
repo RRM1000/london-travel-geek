@@ -159,6 +159,7 @@ It covers:
 * [**The Best Bakeries in London**](/articles/best-bakeries-london/) — the ones worth queuing for, and which sell out by eleven.
 * [**Breakfast and Brunch**](/articles/best-breakfast-brunch-london/) — From caff fry-ups under £10 to the rooms that need booking weeks ahead.
 * [**The Best Coffee in London**](/articles/best-coffee-london/) — Roasters and counters where the coffee comes first.
+* [**London Coffee Chains Compared**](/articles/coffee-chains-london/) — Pret, Costa, Nero and the rest: loyalty schemes, matcha and plant milk.
 * [**Late-Night Eating**](/articles/late-night-eating-london/) — What is still cooking after midnight, by area.
 
 **Pre-theatre dining** means 60-minute set menus served between 5pm and 6.30pm across the West End. The [Soho](/articles/soho-area-guide/) and [Covent Garden](/articles/covent-garden-area-guide/) area guides list the rooms that run them.
@@ -247,7 +248,7 @@ Full guide: [**Cheap Eats in London**](/articles/cheap-eats-london/) for the fir
 
 **By dish:** [Burgers](/articles/best-burgers-london/) · [Steak](/articles/best-steak-restaurants-london/) · [Barbecue](/articles/best-barbecue-london/) · [Fried chicken](/articles/best-fried-chicken-london/) · [Seafood](/articles/best-seafood-restaurants-london/) · [Fish and chips](/articles/best-fish-and-chips-london/) · [Sunday roast](/articles/best-sunday-roast-london/) · [Sandwiches](/articles/best-sandwiches-london/) · [Ice cream](/articles/best-ice-cream-london/) · [Classic British food](/articles/classic-british-food-london/)
 
-**By time of day:** [Breakfast and brunch](/articles/best-breakfast-brunch-london/) · [Coffee](/articles/best-coffee-london/) · [Hot chocolate](/articles/best-hot-chocolate-london/) · [Bubble tea](/articles/best-bubble-tea-london/) · [Bakeries](/articles/best-bakeries-london/) · [Afternoon tea](/articles/best-afternoon-tea-london/) · [Cocktail bars](/articles/best-cocktail-bars-london/) · [Wine bars](/articles/best-wine-bars-london/) · [Late-night eating](/articles/late-night-eating-london/)
+**By time of day:** [Breakfast and brunch](/articles/best-breakfast-brunch-london/) · [Coffee](/articles/best-coffee-london/) · [Coffee chains](/articles/coffee-chains-london/) · [Hot chocolate](/articles/best-hot-chocolate-london/) · [Bubble tea](/articles/best-bubble-tea-london/) · [Bakeries](/articles/best-bakeries-london/) · [Afternoon tea](/articles/best-afternoon-tea-london/) · [Cocktail bars](/articles/best-cocktail-bars-london/) · [Wine bars](/articles/best-wine-bars-london/) · [Late-night eating](/articles/late-night-eating-london/)
 
 **By dietary rule:** [Kosher](/articles/best-kosher-restaurants-london/) · [Vegetarian and vegan](/articles/best-vegetarian-vegan-restaurants-london/)
 

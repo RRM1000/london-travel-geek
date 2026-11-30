@@ -35396,5 +35396,53 @@
   "offer": "Costa Club members get a free treat from the sweet counter on their birthday.",
   "conditions": "Needs a date of birth on your account and marketing opt-in; redeem up to seven days after your birthday, no purchase needed.",
   "quote": "we’ll add a reward for a free treat from our sweet counter to your account in time for your birthday"
+ },
+ {
+  "name": "Blank Street",
+  "slug": null,
+  "site": "https://blankstreet.com/en-GB",
+  "type": "app-reward",
+  "offer": "Blank Street Rewards: 1 point for every £1 spent, and a discount at checkout once you reach 25 points.",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Order in the app or scan your Wallet in store; points are earned on every drink.",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://blankstreet.com/en-GB/rewards",
+  "checked": "2026-11-30",
+  "quote": "1 point for every £ 1 spent, every time. ... Redeem for a discount at checkout once you earn 25 points."
+ },
+ {
+  "name": "Gail's",
+  "slug": null,
+  "site": "https://gails.com/",
+  "type": "app-reward",
+  "offer": "Gail's loyalty app: one stamp per transaction, two if you spend over £20, and 9 stamps earn a free barista-made drink or a loaf.",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Show the app QR code at the till; the reward voucher expires two months after it is issued; extra shots, whipped cream and pre-packaged drinks are not covered.",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://gails.com/pages/loyalty-terms-and-conditions",
+  "checked": "2026-11-30",
+  "quote": "Earn one stamp for every transaction you make in store, online or through our mobile app. Earn an additional stamp when you spend more than £20 in a single transaction."
+ },
+ {
+  "name": "Black Sheep Coffee",
+  "slug": null,
+  "site": "https://www.blacksheepcoffee.co.uk/",
+  "type": "app-reward",
+  "offer": "Black Sheep app: earn loyalty points and rewards on your orders.",
+  "price": null,
+  "days": null,
+  "times": null,
+  "conditions": "Via the Black Sheep Coffee app.",
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.blacksheepcoffee.co.uk/",
+  "checked": "2026-11-30",
+  "quote": "EARN LOYALTY POINTS & ACCESS GREAT DEALS WITH OUR APP"
  }
 ]

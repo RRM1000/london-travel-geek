@@ -34,6 +34,28 @@
     "dealDrinks": true,
     "dealLoyalty": true
   },
+  "coffee-chains-london": {
+    "dealLabel": "coffee",
+    "dealKeywords": [
+      "coffee",
+      "coffees",
+      "latte",
+      "flat white",
+      "barista",
+      "barista-made",
+      "handmade drink",
+      "hot drinks"
+    ],
+    "dealCuisines": [
+      "coffee"
+    ],
+    "dealStyles": [
+      "coffee"
+    ],
+    "dealDrinks": true,
+    "dealLoyalty": true,
+    "dealChains": true
+  },
   "best-cocktail-bars-london": {
     "dealLabel": "cocktail",
     "dealKeywords": [

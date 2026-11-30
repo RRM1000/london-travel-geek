@@ -375,3 +375,6 @@ Every fish meal comes with chips and homemade tartare sauce. Order **haddock (£
 
 **Book:** [Poppies reservations](https://poppiesfishandchips.co.uk/reservations/)
 
+---
+
+For coffee chains rather than restaurants, see [London coffee chains compared](/articles/coffee-chains-london/).
