@@ -184,7 +184,9 @@ Prices span a wide range.
 * **Brick Lane on a Sunday**: the wider stretch adds Upmarket, Backyard Market and the Truman yards, and **kilo sales** (buy by weight) run regularly. It is the cheapest way in, and the busiest.
 * **Beyond Retro**, **Rokit** and **Blitz**: the reliable chains, in Dalston and Shoreditch.
 * **Charity shops in wealthy postcodes.** Chelsea, Marylebone, Hampstead and Primrose Hill are where the good donations land.
-* **Alfies Antique Market**, Marylebone: twentieth-century design and vintage fashion over five floors, Tuesday to Saturday, 10am–6pm.
+* **Alfies Antique Market**, Marylebone: twentieth-century design and vintage fashion over four floors, Tuesday to Saturday, 10am–6pm.
+
+**[Our vintage shopping guide →](/articles/vintage-shopping-london/)** groups the shops, markets, charity shops and fairs by area, with opening hours.
 
 ![Rails of vintage clothing at a Camden market stall](../../assets/articles/shopping-in-london/camden-vintage-clothing.jpg)
 

@@ -175,6 +175,7 @@ First, the arithmetic almost everyone gets wrong. **VAT is already inside the pr
 ## Continue planning your London trip
 
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)** — every street, market and store worth your time
+- 👗 **[Vintage shopping in London](/articles/vintage-shopping-london/)** — shops, markets, charity shops and fairs, by area
 - 🏬 **[Oxford Street](/articles/oxford-street-guide/)** — the traffic-free stretch, the department stores and the streets off it
 - 🏷️ **[Black Friday in London](/articles/black-friday-london/)** — where to shop on 27 November and which stores open late
 - 🏪 **[The Best Markets in London](/articles/best-london-markets/)** — and what day each one actually runs

@@ -105,7 +105,7 @@ Camden has its own share of the commemorative plaques marking where notable peop
 ### Camden Market and the canal
 **Camden Market opens 10am to 7pm daily**, in three parts along Chalk Farm Road: Camden Lock, the Stables and Hawley Wharf. The cobbled lanes are close to impassable by early afternoon at a weekend; before eleven on a weekday you can see what the stalls are selling.
 
-**[Our Camden Market guide](/articles/camden-market-guide/)** covers it in full: a 3D map of every stall, the food stalls reviewers name most and what to order, the shops worth finding (Cyberdog, the Stables' vintage dealers), toilets and opening hours.
+**[Our Camden Market guide](/articles/camden-market-guide/)** covers it in full: a 3D map of every stall, the food stalls reviewers name most and what to order, the shops worth finding (Cyberdog, the Stables' vintage dealers), toilets and opening hours. For vintage across London, see our [vintage shopping guide](/articles/vintage-shopping-london/).
 
 **The canal is the way out of the crowds.** The **London Waterbus** runs from beside the lock to **Little Venice in 45 minutes** — **£17 adult, £14 child, under-4s free** — through Regent's Park, the grounds of London Zoo and the 248-metre Maida Hill tunnel. Boarding closes five minutes before departure. Walking the towpath the same way is free and takes about an hour.
 

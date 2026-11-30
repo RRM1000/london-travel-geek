@@ -251,7 +251,7 @@ On Sundays the whole stretch becomes a patchwork of markets, including **Upmarke
 
 **The Brick Lane Vintage Market itself runs seven days a week**, in the basement at F Block, 85 Brick Lane: Mon–Fri 11am–6.30pm, Sat 11am–6pm, Sun 10am–6pm. It covers the 1920s to the 1990s, so if you only want the clothes and records, **come on a weekday**.
 
-Go early on a Sunday if you want the vintage, late if you want the food. **[Our Shoreditch and Spitalfields walking route →](/articles/shoreditch-spitalfields-walk/)** strings Columbia Road, Brick Lane, Spitalfields and Petticoat Lane into one numbered walk with the days set out stop by stop.
+Go early on a Sunday if you want the vintage, late if you want the food. **[Our vintage shopping guide →](/articles/vintage-shopping-london/)** lists the shops nearby and across London, with hours. **[Our Shoreditch and Spitalfields walking route →](/articles/shoreditch-spitalfields-walk/)** strings Columbia Road, Brick Lane, Spitalfields and Petticoat Lane into one numbered walk with the days set out stop by stop.
 
 ![A pink-painted entrance lit by vertical neon tubes, signed Huge Vintage Clothing Market Downstairs, on Brick Lane](../../assets/articles/best-london-markets/brick-lane-vintage-market.jpg)
 

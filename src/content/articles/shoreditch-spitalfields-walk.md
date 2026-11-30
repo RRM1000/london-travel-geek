@@ -164,7 +164,7 @@ The listing runs from **the 1920s through to Y2K**: capes, vintage bridal wear, 
 
 ![Rails of vintage clothing and racks of shirts inside the Brick Lane vintage market](../../assets/articles/shoreditch-area-guide/brick-lane-vintage-rails.jpg)
 
-*The Brick Lane Vintage Market.*
+*The Brick Lane Vintage Market. More shops and fairs are in our [vintage shopping guide](/articles/vintage-shopping-london/).*
 
 <div data-stay-strip></div>
 

@@ -146,6 +146,8 @@ The shops are specific: bridal boutiques, and instrument dealers selling violins
 
 **It is a five-minute walk and free.** Baker Street station is three minutes away.
 
+For second-hand, Alfies Antique Market on Church Street has vintage fashion among its dealers, Tuesday to Saturday. Our [vintage shopping guide](/articles/vintage-shopping-london/) has its hours and the charity shops nearby.
+
 ![The green Edwardian shopfront of Daunt Books on Marylebone High Street](../../assets/articles/marylebone-area-guide/daunt-books.jpg)
 
 *Daunt Books. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2417477044), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*

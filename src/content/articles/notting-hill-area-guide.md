@@ -134,7 +134,7 @@ The stalls under and beyond the flyover run on Friday, Saturday and Sunday, and 
 
 ![Rails of second-hand coats, dresses and denim jackets under a white canopy at the vintage market beneath the Westway](../../assets/articles/notting-hill-area-guide/portobello-vintage-under-the-westway.jpg)
 
-**On Saturday this stretch is shoulder to shoulder** between about noon and 4pm. Come Friday if you can.
+**On Saturday this stretch is shoulder to shoulder** between about noon and 4pm. Come Friday if you can. Our [vintage shopping guide](/articles/vintage-shopping-london/) has the shops and charity shops to add on.
 
 ### Westbourne Grove — boutiques and brunch
 The east–west shopping street, with independent fashion, homeware and brunch cafés, and **the reliable answer on any day the market is not running**.

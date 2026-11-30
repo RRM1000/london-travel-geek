@@ -265,7 +265,7 @@ The record shop that opened on Portobello Road in 1974, also a label co-run with
 
 *Units 52–54, Coal Drops Yard · [Beyond Retro](https://www.beyondretro.com/)*
 
-Rack after rack of hand-picked vintage clothing from around the world. Bring your own unwanted clothes: the shop takes vintage and high-street pieces in exchange for store credit.
+Rack after rack of hand-picked vintage clothing from around the world. Bring your own unwanted clothes: the shop takes vintage and high-street pieces in exchange for store credit. Boutique by Shelter, a charity shop, is also in Coal Drops Yard: see our [vintage shopping guide](/articles/vintage-shopping-london/) for both.
 
 ### Lightroom
 

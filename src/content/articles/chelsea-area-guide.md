@@ -189,6 +189,7 @@ Between the King's Road and the river. **St Leonard's Terrace** faces the Royal 
 
 - **[London's historic houses](/articles/historic-houses-london/)** — including the Royal Hospital Chelsea.
 - **[Football stadium tours in London](/articles/football-stadium-tours-london/)** — Stamford Bridge's tour and museum, from £34.
+- **[Vintage shopping in London](/articles/vintage-shopping-london/)** — the Frock Me! vintage fair at Chelsea Old Town Hall on King's Road, one Sunday a month.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="chelsea-area-guide-walking-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="359535,765419,1242361"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

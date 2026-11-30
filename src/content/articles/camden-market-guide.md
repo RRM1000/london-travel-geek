@@ -241,7 +241,7 @@ An antiques dealer in a railway arch, with small decorative pieces, collectables
 
 *Stables, D04 Horse Tunnels · Monday–Friday 11am–6pm, weekends 10.30am–6pm · [Camden Market listing](https://camdenmarket.com/shops/time-tunnel-vintage)*
 
-Second-hand clothing with a focus on motorcycle jackets, denim, military and British youth-culture pieces, in the Horse Tunnels. It has been buying and selling vintage for over 25 years.
+Second-hand clothing with a focus on motorcycle jackets, denim, military and British youth-culture pieces, in the Horse Tunnels. It has been buying and selling vintage for over 25 years. Our [vintage shopping guide](/articles/vintage-shopping-london/) puts it alongside the other shops, markets and charity shops across London.
 
 ### Camden Lock Vinyl
 

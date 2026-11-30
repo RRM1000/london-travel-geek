@@ -131,6 +131,8 @@ Stock runs from the **1920s to the 1990s** — flapper dresses at one end and sh
 
 *The Brick Lane Vintage Market.*
 
+For the vintage shops around it and across London, see our [vintage shopping guide](/articles/vintage-shopping-london/).
+
 ![Market stalls filling Brick Lane beneath the railway bridge, with Banksy's three hanging monkeys stencilled on the concrete above](../../assets/articles/shoreditch-area-guide/brick-lane-market-bridge.jpg)
 
 *Brick Lane, under the railway bridge.*
