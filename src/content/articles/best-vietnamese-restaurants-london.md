@@ -33,7 +33,12 @@ A stretch of Kingsland Road in Shoreditch is known as the Pho Mile.
 
 The two most-named restaurants are on it. **The one judged award went to Peckham, and the bánh mì people argue about comes from a bakery on the Mile, not from one of its restaurants.**
 
-> 💡 **The Short Version:** **Sông Quê Café** on Kingsland Road is named by eight sources, more than anything else. **Lai Rai** in Peckham has the only Michelin Bib Gourmand. **Phở Thúy Tây** near Surrey Quays is the specialist's phở. **Kêu** for bánh mì choice, **Bánh** for the one critics pick. Northern and southern cooking are different — ask which a kitchen does.
+> 💡 **The Short Version.**
+> - **The most cited:** **Sông Quê Café** on Kingsland Road (eight sources), queued for since 2002. No bookings in practice, and the queue moves.
+> - **The Bib Gourmand:** **Lai Rai** in Peckham, the only Vietnamese restaurant in the UK or Ireland with one. Evening service starts at 6pm on weekdays.
+> - **Northern phở:** **Phở Thúy Tây** near Surrey Quays (four sources), where the beef phở takes around twenty hours. Specials run Thursday to Sunday.
+> - **Rice rolls:** **Việt Grill** on Kingsland Road (six sources), for Hanoi-style steamed bánh cuốn.
+> - **South-western cooking:** **Mien Tay** on Kingsland Road and in Battersea, for the Mekong catfish clay pot at £12.
 
 > 📊 **The evidence behind this guide.**
 > **13 independent sources carrying 88 citations** across **48 named venues**. **19 are named by two or more sources; one carries a dated award.**

@@ -27,7 +27,13 @@ faq:
 
 Eating cheaply in London does not mean eating badly, and the places that prove it are market stalls, pizza slice counters and takeaway windows, where you pay for food, not for table service and a rent-heavy dining room. Everything here is here because **the price itself is why you go**: a full meal for less than the cost of two coffees in Soho.
 
-> 💡 **The Short Version:** **ICCO** does a twelve-inch pizza for £3.95. **Kolkati** at Seven Dials does kati rolls for around a fiver. **Michael's Fish Bar** in Leytonstone, voted east London's favourite chippy by local readers, is cash only. **Horn OK Please** at Borough Market is an all-vegetarian stall. And **Kung Fu Noodle** is a proper cooked meal minutes from Leicester Square.
+> 💡 **The Short Version.**
+> - **The pizza:** **ICCO** in Fitzrovia, a twelve-inch marinara for £3.95. Walk-in, and nothing on the board reaches £10.
+> - **The roll:** **Kolkati** at Seven Dials Market, kati rolls for under a fiver for the vegetarian one. Walk-in, counter only.
+> - **The chippy:** **Michael's Fish Bar** in Leytonstone, under £10. Cash only, no seating, closed Sunday.
+> - **The vegetarian stall:** **Horn OK Please** at Borough Market, for samosa chaat. Closed Monday, and market hours only.
+> - **The noodles:** **Kung Fu Noodle** in Chinatown, pulled to order in the window. Walk-in.
+> - **The slice:** **Sarv's Slice** in Ealing (three sources), Detroit-style squares at about £6.75 to £7.95 a slice.
 
 > 📊 **The evidence behind this guide.**
 > **10 sources carrying 169 citations** across **127 named places**. **10 places are named by two or more independent sources.**

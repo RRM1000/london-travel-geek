@@ -30,7 +30,13 @@ London sells dinner and a show in two shapes. In one, a restaurant has a band in
 
 A restaurant with a band lets you book a table for two on a Thursday and pay for what you eat. A dinner show fixes the start time, the menu, often the dress code, and sometimes who you sit with. Every entry says which it is, what the show adds to the bill, and which nights it runs.
 
-> 💡 **The Short Version:** For a band while you eat and nothing extra on the bill, book **Brasserie Zédel**: its house band plays every day and two courses are £16.95. For a jazz gig with dinner at your table, the **606 Club** in Chelsea is £16–£23 a head for the music. **Quaglino's** is the dressed-up one, with a band Monday to Saturday and no music charge. For a full production, **The London Cabaret Club** does three courses and a show from £99.50, and **58th Street** in Peckham does six courses and three sets of jazz. **The Blues Kitchen** is named by more of the sources than anything else on this page, and its nightly music is free. For the cheapest ticket in town, **Dalston Superstore's drag brunch** is £8.
+> 💡 **The Short Version.**
+> - **The most cited:** **The Blues Kitchen** in Camden, Shoreditch and Brixton (nine sources), with live music every night. Entry to the music is free from 9.45pm.
+> - **A band at no extra charge:** **Brasserie Zédel** in Piccadilly, where the house band plays every day. Two courses are £16.95.
+> - **Jazz at your table:** **The 606 Club** in Chelsea, £18 a head for the music Sunday to Thursday and £23 on Friday and Saturday. Book by phone.
+> - **The dressed-up one:** **Quaglino's** in St James's, with a band Monday to Saturday and no music charge.
+> - **A full production:** **The London Cabaret Club** in Holborn, three courses and a show from £99.50, or **58th Street** in Peckham, six courses and three sets of jazz.
+> - **The cheapest ticket:** **Dalston Superstore's** drag brunch, £8 a head including a mimosa or a soft drink, every Saturday and Sunday.
 
 > 📊 **The evidence behind this guide.**
 > **33 independent sources** naming **207 venues**. **64 are named by two or more.**

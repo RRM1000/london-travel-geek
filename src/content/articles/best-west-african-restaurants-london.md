@@ -31,7 +31,12 @@ faq:
 
 The published lists follow the stars and cover thinly the part of the scene the stars came out of: Chishuru began as a three-month pop-up in Brixton Village, won in a cooking competition; The Flygerians started as street food in 2016; Suuyar was a stall on a Peckham street corner before it took a shop. Most of this food is still sold from places like those.
 
-> 💡 **The Short Version:** **Chishuru** in Fitzrovia holds a Michelin star and its chef took Chef of the Year at the 2024 National Restaurant Awards. **Akoko**, four streets away, holds a star too. **Akara** in Borough Yards took a Bib Gourmand in the 2026 guide and is the one to book if a tasting menu is more evening than you want. For Ghanaian, **Waakye Joint** in Tottenham; for Ivorian, **Sikatiô** in Brockley, which a ranked London-wide list puts at number 34 in the city. For a plate under a tenner: **Bola Cuisine** in New Cross.
+> 💡 **The Short Version.**
+> - **The star:** **Chishuru** in Fitzrovia (ten sources), a Michelin star for Nigerian cooking. Set menu only: £55 at lunch, £105 at dinner.
+> - **Also starred:** **Akoko**, four streets away (ten sources). The tasting menu is £130 and takes two and a half hours, and the shorter lunch menu is £65.
+> - **Without a tasting menu:** **Akara** in Borough Yards (nine sources), a Bib Gourmand in the 2026 guide. Ask for a counter seat.
+> - **Nigerian small plates:** **Chuku's** in Tottenham (seven sources). Closed Mondays, and dinner only from Tuesday to Friday, from 5.30pm.
+> - **Ivorian:** **Sikatiô** in Brockley, 34th in The Vittles 99. The plates are for sharing, so go with at least one other person.
 
 > 📊 **The evidence behind this guide.**
 > **15 independent sources carrying 115 citations** across **43 named venues**, and **24 venues are named by two or more independent sources. Five carry a dated award.**

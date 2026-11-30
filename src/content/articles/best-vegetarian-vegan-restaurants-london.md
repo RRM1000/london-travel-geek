@@ -29,7 +29,12 @@ London's vegetarian and vegan restaurants run from a Michelin-starred tasting me
 
 Prices run from a fried chicken shop where nothing costs more than a burger to a tasting menu that books out months ahead.
 
-> 💡 **The Short Version:** **Plates** is the UK's first Michelin-starred vegan restaurant and books months ahead. **Mildreds** has traded on Lexington Street since 1988. **Tofu Vegan** is the most-cited restaurant here, at seven sources. **Diwana** is a lunchtime thali buffet under £15. And **Temple of Seitan** is vegan fried chicken.
+> 💡 **The Short Version.**
+> - **The most cited:** **Tofu Vegan** in Islington (seven sources), regional Chinese cooking built on tofu. It books weeks ahead.
+> - **The Michelin star:** **Plates** in Shoreditch, the first fully vegan restaurant in Britain to win one. It books months ahead.
+> - **The classic:** **Mildreds** on Lexington Street, open since 1988 and now fully vegan. Not every site takes bookings.
+> - **Lunch under £15:** **Diwana Bhel Poori House** in Euston, an all-you-can-eat lunchtime thali buffet. Bring your own wine, with no corkage.
+> - **Fried chicken:** **Temple of Seitan** in Hackney, under £12. Some sites are takeaway only.
 
 > 📊 **The evidence behind this guide.**
 > **9 sources carrying 113 citations** across **66 named restaurants**. **19 restaurants are named by two or more independent sources.**

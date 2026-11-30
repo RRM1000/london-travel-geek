@@ -33,7 +33,13 @@ faq:
 
 This guide is arranged by area.
 
-> 💡 **The Short Version:** **Mangal II** in Dalston and **Antepliler** on Green Lanes are the most-cited. **Gökyüzü** is the large Green Lanes grill, open since 1999. **Zahter** and **Yeni** are the two Soho rooms in the Michelin Guide. **Durak Tantuni** is the pick for a cheap tantuni wrap. And if you only make one trip, make it to Green Lanes rather than the West End.
+> 💡 **The Short Version.**
+> - **The most cited:** **Mangal II** in Dalston and **Antepliler** on Green Lanes (five sources each). Mangal II takes bookings, which most of this list does not.
+> - **The big grill:** **Gökyüzü** on Green Lanes (four sources), open since 1999. The mixed grill feeds six, and the room is walk-in only.
+> - **Modern Turkish in Soho:** **Zahter** and **Yeni**, both in the Michelin Guide. Book.
+> - **Bring your own:** **Mangal 1** in Dalston, a loud, walk-in ocakbaşı with no licence.
+> - **A cheap wrap:** **Durak Tantuni** in Harringay, tantuni rolled in thin flatbread. Walk-in and open late.
+> - **If you make one trip:** go to Green Lanes in Harringay rather than the West End.
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 97 citations** across **53 named restaurants**. **27 restaurants are named by two or more independent sources.**

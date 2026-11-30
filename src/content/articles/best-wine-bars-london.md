@@ -33,7 +33,13 @@ Star Wine List of the Year UK has a named jury and a dated ceremony. It awards *
 
 This guide instead ranks the rooms that independent sources keep naming.
 
-> 💡 **The Short Version:** **Peckham Cellars**, **Bar Crispin** and **Diogenes the Dog** are named by eight sources each. **40 Maltby Street** has the hardest table. **Dan's** takes no bookings at all. **Farm Shop** shuts at 8pm. And at the shop-and-bar hybrids you can drink a bottle at shop price plus corkage — **£12 at The 10 Cases** — which is almost always cheaper than the list.
+> 💡 **The Short Version.**
+> - **The neighbourhood one:** **Peckham Cellars** (eight sources), a shop as well as a bar, so you can drink a bottle at retail price plus corkage.
+> - **Old-world bottles:** **Bar Crispin** in Soho (eight sources), with about 150 bottles. It takes bookings for up to six.
+> - **No Champagne:** **Diogenes the Dog** in Walworth (eight sources), open Tuesday to Sunday.
+> - **The hardest table:** **40 Maltby Street** (seven sources), which takes no reservations. Dinner is Wednesday to Saturday and lunch Thursday to Saturday.
+> - **No bookings:** **Dan's** in Dalston, with a chalkboard that describes wines in plain English.
+> - **The corkage number:** **The 10 Cases** in Covent Garden charges £12 to drink a bottle at shop price, which is almost always cheaper than the list.
 
 > 📊 **The evidence behind this guide.**
 > **15 independent sources carrying 303 citations** across **158 named venues**. **58 are named by two or more sources; one carries a dated award.**
