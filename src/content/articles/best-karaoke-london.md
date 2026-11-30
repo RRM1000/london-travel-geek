@@ -8,6 +8,7 @@ heroImageCredit: "Ewan-M"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victoria,_SW1.jpg"
 publishedAt: 2026-10-08
 updatedAt: 2026-11-28
+fullCheckMonths: 3
 reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london

@@ -4,6 +4,7 @@ seoTitle: "Best Steak Restaurants London 2026: Ranked by Consensus"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-24
 updatedAt: 2026-10-26
+fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

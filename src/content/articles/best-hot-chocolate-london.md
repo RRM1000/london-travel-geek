@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-hot-chocolate-london/italian-bear-chocola
 heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer"
 publishedAt: 2026-09-07
 updatedAt: 2026-10-26
+fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

@@ -18,6 +18,12 @@ const articles = defineCollection({
       description: z.string(),
       publishedAt: z.coerce.date(),
       updatedAt: z.coerce.date().optional(),
+      // The day every venue on a ranked guide was last checked against its own
+      // site (open, hours, prices, booking). updatedAt moves on any edit; this
+      // moves only on a full check. fullCheckMonths is how often one is due
+      // (default 6). scripts/audit-full-checks.mjs lists the overdue guides.
+      lastFullCheck: z.coerce.date().optional(),
+      fullCheckMonths: z.number().int().positive().optional(),
       sites: z.array(z.enum(["london", "toolkit"])),
       canonicalSite: z.enum(["london", "toolkit"]),
       category: z.string(),

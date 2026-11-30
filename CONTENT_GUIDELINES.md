@@ -41,6 +41,7 @@ Every page on the site follows these, whoever writes it: Claude, a Sonnet agent 
 - Never infer a fact from a name. Read the operator's own page.
 - A supplied photo is evidence about the venue. If it contradicts the copy, check the operator and fix the copy.
 - Give every time-bound claim its date and set `reviewBy` in the frontmatter. `npm run audit:dates` finds claims that have lapsed.
+- A ranked guide records `lastFullCheck` in its frontmatter: the day every venue on it was checked against its own site (open, hours, prices, booking, branches). Set it only after a full check, never for a source pass or a single fix. Full checks are due every 6 months, or every 3 where the guide carries `fullCheckMonths: 3` (the busiest guides). `node scripts/audit-full-checks.mjs --due` lists what is overdue.
 - A line that should vanish on a date, such as an offer ending, ends with `{until=YYYY-MM-DD}` (the last day it shows). It comes off the page the next day without a rebuild. Mark its heading line too if the heading would be left empty.
 - Never hand-edit the italic facts strip under a restaurant heading. `scripts/sync-article-facts.mjs` writes it from the Sheet.
 - When checking one page turns up a mistake on another, fix both.

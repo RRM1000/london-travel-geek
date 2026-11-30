@@ -4,6 +4,7 @@ seoTitle: "Best Budget Hotels in London: Under £150 a Night"
 description: "The budget hotels London's lists agree on, each priced on five nights across the year. Most of the central favourites cost more than £150 a night. These are the ones that don't."
 publishedAt: 2026-09-16
 updatedAt: 2026-10-26
+fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

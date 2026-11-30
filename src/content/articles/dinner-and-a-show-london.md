@@ -4,6 +4,7 @@ seoTitle: "Dinner and a Show London 2026: Jazz, Cabaret & Brunch"
 description: "A free house band with a £16.95 prix fixe at Brasserie Zédel, jazz with dinner from £16 at the 606 Club, burlesque at The Maine and Basil Fawlty serving the soup. What the show costs on top of the food, which nights, and what to book."
 publishedAt: 2026-06-21
 updatedAt: 2026-11-09
+fullCheckMonths: 3
 reviewBy: 2026-12-14
 sites: [london]
 canonicalSite: london

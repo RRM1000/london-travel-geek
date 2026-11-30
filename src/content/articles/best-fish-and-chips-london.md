@@ -4,6 +4,7 @@ seoTitle: "Best Fish and Chips London 2026: Ranked by Consensus"
 description: "Not our opinion. Every chippy here is ranked by how many independent guides, awards and reviewers name it — from beef dripping in Bloomsbury to matzo meal in West Hampstead."
 publishedAt: 2026-08-26
 updatedAt: 2026-10-26
+fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

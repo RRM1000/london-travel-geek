@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-fried-chicken-london/butchies-tenders-her
 heroImageAlt: "Buttermilk-fried chicken tenders on a metal tray lined with branded paper, with cheese-covered fries alongside"
 publishedAt: 2026-09-12
 updatedAt: 2026-10-26
+fullCheckMonths: 3
 reviewBy: 2027-01-20
 sites: [london]
 canonicalSite: london
