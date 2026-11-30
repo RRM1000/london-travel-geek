@@ -5,6 +5,9 @@ import fs from "node:fs";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import VenueMap3D from "../../components/VenueMap3D.astro";
 
+// Built but not published yet (Rob, 30 Nov 2026).
+const HELD = new Set(["south-bank", "westfield-stratford-city"]);
+
 export function getStaticPaths() {
   const dir = "data/3d-maps";
   return fs
@@ -14,7 +17,7 @@ export function getStaticPaths() {
       const data = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
       return { params: { slug: data.slug }, props: { data } };
     })
-    .filter((p) => p.props.data.slug && p.props.data.units?.length);
+    .filter((p) => p.props.data.slug && p.props.data.units?.length && !HELD.has(p.props.data.slug));
 }
 
 const { data } = Astro.props as { data: any };
