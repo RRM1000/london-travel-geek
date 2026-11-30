@@ -35,7 +35,12 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 
 This page lists **every Big Bus stop** and the routes of the other operators, then makes the case for and against a tour bus.
 
-> 💡 **The Short Version:** **Never buy at the kerb — booking online saves 13–41%.** **Golden Tours** is cheapest at **£24.78**, and **Big Bus** from **£32** adds a western route to South Kensington and Notting Hill. **Tootbus** at **£35.20** includes six walking tours. The free alternative is **route 11** or **route 24** for **£1.85**.
+> 💡 **The Short Version.**
+> - **Never buy at the kerb:** booking online saves 13 to 41%.
+> - **The cheapest:** **Golden Tours** at £24.78.
+> - **A western route:** **Big Bus**, from £32, adds South Kensington and Notting Hill.
+> - **With walking tours:** **Tootbus** at £35.20 includes six of them.
+> - **The free alternative:** **route 11** or **route 24** for £1.85.
 
 ## What they cost
 

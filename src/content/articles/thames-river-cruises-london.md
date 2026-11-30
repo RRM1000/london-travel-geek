@@ -33,7 +33,13 @@ faq:
 
 **Westminster to Greenwich by narrated boat costs £14.62 to £15 one way online, and City Cruises sells a one-day hop-on hop-off pass for £9.** That pass is cheaper than tapping a card on the commuter Uber Boat. Lunch cruises start at £43 and speedboats at £59.95.
 
-> 💡 **The Short Version:** **Sightseeing:** [Thames River Sightseeing](https://thamesriversightseeing.com/booking-tickets/westminster-to-greenwich-thames-river-sightseeing/) Westminster to Greenwich **from £14.62 online**, about an hour, live commentary from the crew; [City Cruises](https://www.cityexperiences.com/london/city-cruises/river-thames-sightseeing/) **£15 single, £21 return**, online only, or its **£9 one-day pass**. **Cheap and fast:** Uber Boat, **£12.40 by contactless**, no commentary. **Meals:** City Cruises lunch **from £43**, afternoon tea **from £55**, dinner **from £99**, all booked ahead. **Speed:** Thames Rockets **from £59.95** for 50 minutes; **no pregnant passengers**. **Upriver:** one boat a day to Kew, Richmond and Hampton Court, **£27** one way. **Winter:** the big sightseeing boats run all year; last City Cruises sailing to Greenwich drops to **14:40 from 26 October**. **Or book on GetYourGuide:** the Westminster to Greenwich cruise there has **25,506 reviews at 4.5**, from **£17**. Prices September 2026.
+> 💡 **The Short Version.**
+> - **Sightseeing:** [Thames River Sightseeing](https://thamesriversightseeing.com/booking-tickets/westminster-to-greenwich-thames-river-sightseeing/) from Westminster to Greenwich, from £14.62 online, about an hour with live commentary. [City Cruises](https://www.cityexperiences.com/london/city-cruises/river-thames-sightseeing/) is £15 single and £21 return, online only, or £9 for its one-day pass. Uber Boat is cheap and fast at £12.40 by contactless, with no commentary.
+> - **Meals:** City Cruises lunch from £43, afternoon tea from £55 and dinner from £99, all booked ahead.
+> - **Speed:** Thames Rockets from £59.95 for 50 minutes. No pregnant passengers.
+> - **Upriver:** one boat a day to Kew, Richmond and Hampton Court, £27 one way.
+> - **Winter:** the big sightseeing boats run all year, and the last City Cruises sailing to Greenwich drops to 14:40 from 26 October.
+> - **Or book on GetYourGuide:** the Westminster to Greenwich cruise there has 25,506 reviews at 4.5, from £17. Prices September 2026.
 
 ## Which cruise to pick
 

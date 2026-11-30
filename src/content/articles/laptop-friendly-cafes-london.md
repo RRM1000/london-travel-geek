@@ -31,7 +31,13 @@ faq:
     a: "Yes, and keep buying. London x London's advice is a drink or a snack roughly every ninety minutes, and to take calls outside. Lunchtime is when cafés tighten up, so arrive in the morning."
 ---
 
-> 💡 **The Short Version:** The best free desks are not cafés. **[Santander Work Cafés](#santander-work-café-cheapside-and-triton-square)** at Cheapside and Triton Square have free Wi-Fi and co-working space open to anyone. The **[British Library](#british-library-st-pancras)** has free study spaces with plug sockets, and its Reading Rooms are open to anyone who gets a free Reader Pass in person. The **[Barbican](#barbican-centre-and-library)** is open to everyone until 11pm. For a café, **[Caravan at King's Cross](#caravan-kings-cross)** has long shared tables and serves until 10.30pm, and **[Ozone on Leonard Street](#ozone-coffee-roasters-shoreditch)** opens at 7.30am on weekdays. A few cafés ask you not to use a laptop at some tables, so [read the rules](#the-laptop-rules-you-will-meet) before you sit.
+> 💡 **The Short Version.**
+> - **The best free desks are not cafés:** the **[Santander Work Cafés](#santander-work-café-cheapside-and-triton-square)** at Cheapside and Triton Square have free Wi-Fi and co-working space open to anyone.
+> - **Plug sockets:** the **[British Library](#british-library-st-pancras)** has free study spaces, and its Reading Rooms are open to anyone who gets a free Reader Pass in person.
+> - **Late:** the **[Barbican](#barbican-centre-and-library)** is open to everyone until 11pm.
+> - **A café that serves until 10.30pm:** **[Caravan at King's Cross](#caravan-kings-cross)**, with long shared tables.
+> - **An early start:** **[Ozone on Leonard Street](#ozone-coffee-roasters-shoreditch)** opens at 7.30am on weekdays.
+> - **Before you sit:** a few cafés ask you not to use a laptop at some tables, so [read the rules](#the-laptop-rules-you-will-meet).
 
 *Hours and policies are each venue's own as at 19 November 2026. Where a laptop rule comes from a recent report rather than the café itself, the text says so.*
 

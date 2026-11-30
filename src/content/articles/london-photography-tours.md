@@ -33,7 +33,12 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 **Photography on GetYourGuide splits into two kinds: a guide who teaches you to take the pictures, and a photographer who takes pictures of you.** Most of them head for Tower Bridge, Westminster and the Thames.
 
-> 💡 **The Short Version:** To learn, take the **guided photography tour** (**£99**, 3½ hours, in a group of one to three). For a night walk, the **private night photography tour** is **£96** for up to six. To be photographed, the **1-hour London photoshoot** is **£79 a person with 20 edited photos** (5.0 from 89 reviews), and **£30** is the cheapest shoot. The **private shoot with a video-clip option** (**£110** for up to ten, 4.9 from 299 reviews) is the most reviewed.
+> 💡 **The Short Version.**
+> - **To learn:** the **guided photography tour**, £99 for 3½ hours, in a group of one to three.
+> - **A night walk:** the **private night photography tour**, £96 for up to six.
+> - **To be photographed:** the **1-hour London photoshoot**, £79 a person with 20 edited photos, rated 5.0 from 89 reviews.
+> - **The cheapest shoot:** £30.
+> - **The most reviewed:** the **private shoot with a video-clip option**, £110 for up to ten, rated 4.9 from 299 reviews.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. Prices are the lowest adult price and move with the date; some are per group.
 

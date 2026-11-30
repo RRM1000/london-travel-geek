@@ -33,7 +33,13 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 **Every tour on this page is bookable on GetYourGuide.** They fall into four kinds: a guided walk with tastings, a class where you make the food or drink, a tasting at a distillery or brewery, and afternoon tea on a bus.
 
-> 💡 **The Short Version:** For a first visit, take the **Borough Market tour** (**£92**, three hours, 4.8 from 625 reviews). For a cheaper meal on foot, **No Diet Club's East London tour** is **£58**. For a market other than Borough, **Camden Market** has seven street-food tastings (**£92**). For a rainy day, the **Sipsmith distillery tour** (**£30**) and the **scone workshop** (**£29**) are both indoors. For a gift, **make your own gin** and take the bottle home (**£68**). For tea with a view, the **Great British Afternoon Tea Bus Tour** (**£59**) runs a vintage Routemaster.
+> 💡 **The Short Version.**
+> - **For a first visit:** the **Borough Market tour**, £92 for three hours, rated 4.8 from 625 reviews.
+> - **A cheaper meal on foot:** **No Diet Club's East London tour**, £58.
+> - **Another market:** **Camden Market**, with seven street-food tastings for £92.
+> - **A rainy day:** the **Sipsmith distillery tour** (£30) and the **scone workshop** (£29) are both indoors.
+> - **A gift:** **make your own gin** and take the bottle home, £68.
+> - **Tea with a view:** the **Great British Afternoon Tea Bus Tour**, £59, runs a vintage Routemaster.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. Prices are the lowest adult price for the standard option and move with the date.
 

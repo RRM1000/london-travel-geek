@@ -35,7 +35,12 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 **A London helicopter tour costs from £320 a seat for a shared 20-minute flight from Battersea, or from £830 for two people on a private 35-minute flight from Redhill in Surrey.** Both follow the Thames past Parliament, the London Eye and St Paul's. The difference is how much of your time is spent over the city.
 
-> 💡 **The Short Version:** **For the nearest and the quickest,** HeliLondon flies a **shared 20 minutes from London Heliport in Battersea, from £320 a seat**, turning at Tower Bridge. **For more time over the river,** EBG Helicopters flies from **Redhill Aerodrome**: **35 minutes from £830 for two** (maximum three) or **45 minutes from £980 for up to three**, which works out at £277 and £327 a person with three on board. **A whole five-seat helicopter** from Battersea is from £5,621 plus VAT for 30 minutes. **The limits that stop people flying:** a seat limit of 136kg (21 stone) at EBG, no children under 6, and photo ID for everyone. **Cheaper views** are the [London Eye](/articles/london-eye-guide/), the [Shard](/articles/the-shard-guide/) and a [Thames cruise](/articles/thames-river-cruises-london/).
+> 💡 **The Short Version.**
+> - **The nearest and quickest:** HeliLondon flies a shared 20 minutes from London Heliport in Battersea, from £320 a seat, turning at Tower Bridge.
+> - **More time over the river:** EBG Helicopters flies from Redhill Aerodrome, 35 minutes from £830 for two (maximum three) or 45 minutes from £980 for up to three. That works out at £277 and £327 a person with three on board.
+> - **A whole helicopter:** a five-seat helicopter from Battersea is from £5,621 plus VAT for 30 minutes.
+> - **The limits that stop people flying:** a seat limit of 136kg (21 stone) at EBG, no children under 6, and photo ID for everyone.
+> - **Cheaper views:** the [London Eye](/articles/london-eye-guide/), the [Shard](/articles/the-shard-guide/) and a [Thames cruise](/articles/thames-river-cruises-london/).
 
 > ⚠️ **Redhill flights are not in central London.** The 35 and 45 minute flights leave from Redhill Aerodrome in Surrey, about 20 miles south, and the flight time includes the leg in from there. Allow 35 minutes by train from London Bridge plus a short taxi, and arrive 30 minutes before take-off.
 

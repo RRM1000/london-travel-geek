@@ -29,7 +29,12 @@ faq:
     a: "It is the most direct one. The Original Shoreditch Pub Crawl (£25, 4.5 from 57 reviews) has hosts, free entry to five venues and free shots. For a quieter version, a historic pub walk keeps the talking but adds a guide and stops at four pubs rather than five bars."
 ---
 
-> 💡 **The Short Version:** **For meeting people**, take a walk that stops in pubs: [Liquid History's Historic Pubs walk](#historic-pubs-of-central-london--liquid-history-tours) (**£35**, 3½ hours, four pubs) or the [Soho music pubs walk](#soho-music-and-historic-pubs--experience-local) (**£32**). **For no money down**, [Strawberry Tours and Free Tours by Foot](#free-and-tip-based-walks) run tip-based walks daily; you book free and pay what you think it was worth. **For £20**, [London Walks](#london-walks) goes out rain or shine, and its Jack the Ripper walk leaves Tower Hill at 7.30pm every night. **For a day out of London**, the [Cotswolds small-group tour](#cotswolds-small-group-tour) takes no more than 16. Everything here is priced per person, so there is no single supplement.
+> 💡 **The Short Version.**
+> - **For meeting people:** a walk that stops in pubs, either [Liquid History's Historic Pubs walk](#historic-pubs-of-central-london--liquid-history-tours) (£35, 3½ hours, four pubs) or the [Soho music pubs walk](#soho-music-and-historic-pubs--experience-local) (£32).
+> - **For no money down:** [Strawberry Tours and Free Tours by Foot](#free-and-tip-based-walks) run tip-based walks daily. You book free and pay what you think it was worth.
+> - **For £20:** [London Walks](#london-walks) goes out rain or shine, and its Jack the Ripper walk leaves Tower Hill at 7.30pm every night.
+> - **For a day out of London:** the [Cotswolds small-group tour](#cotswolds-small-group-tour) takes no more than 16.
+> - **The price:** everything here is priced per person, so there is no single supplement.
 
 *Prices are the lowest adult price on GetYourGuide or the operator's own site, and review scores are GetYourGuide's, as at 19 November 2026. Prices move with the date.*
 

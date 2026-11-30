@@ -34,7 +34,13 @@ faq:
 
 A free children's meal in London almost always costs you an adult main course at full price, and at ten of Bella Italia's eleven London restaurants it is not available at any price. The big Italian chains' offers are mostly in outer London; in the centre the year-round options are steakhouses, Gordon Ramsay's restaurants and a few Sunday-only deals, and the small print decides whether you get it.
 
-> 💡 **The Short Version:** In central London, **Angus Steakhouse** feeds one child aged 8 or under free with each adult main, daily from 12pm to 5pm, and **Gordon Ramsay's restaurants** give a child of 10 or under a free main when an adult orders two courses. **Preto** lets children up to 10 eat free with an adult rodízio on weekday evenings and all weekend. On Sundays, **The Real Greek** and **Banana Tree** feed children free. **Bella Italia** runs kids eat free Sunday to Thursday outside school holidays, but its terms exclude ten of its eleven London restaurants, leaving only Croydon. **Morrisons Café** runs seven days a week with a £5 adult main, though only one of the ten Morrisons nearest Covent Garden has a café. **Prezzo's £1.99-a-month Kids Club** feeds up to three children free on one adult main. **IKEA charges 95p** for a kids' meal with no adult purchase at all. And if you are staying the night, **Premier Inn** feeds two under-16s free at breakfast.
+> 💡 **The Short Version.**
+> - **Central London:** **Angus Steakhouse** feeds one child aged 8 or under free with each adult main, daily from 12pm to 5pm.
+> - **Gordon Ramsay's restaurants:** a child of 10 or under gets a free main when an adult orders two courses.
+> - **Rodízio:** **Preto** lets children up to 10 eat free with an adult rodízio on weekday evenings and all weekend.
+> - **On Sundays:** **The Real Greek** and **Banana Tree** feed children free.
+> - **Read the terms:** **Bella Italia**'s kids eat free excludes ten of its eleven London restaurants, leaving only Croydon. Only one of the ten Morrisons nearest Covent Garden has a café.
+> - **The cheapest:** **IKEA** charges 95p for a kids' meal with no adult purchase, **Prezzo's £1.99-a-month Kids Club** feeds up to three children free on one adult main, and **Premier Inn** feeds two under-16s free at breakfast.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 

@@ -35,7 +35,12 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 
 **Two operators run RIB speedboat rides on the Thames in London: Thames Rockets, from London Eye Pier from £59.95 for 50 minutes, and Thames RIB Experience, from Tower Millennium Pier from £37 for 20 minutes.** Both sail slowly past the sights, then open up to 35mph or more once they are east of Tower Bridge. A RIB is a rigid inflatable boat: a hard hull with an inflated collar, in an open boat with seats in rows.
 
-> 💡 **The Short Version:** **For the most sightseeing,** Thames Rockets' **Ultimate London Adventure** is **50 minutes from London Eye Pier, from £59.95** (child £49.95, all ages), with a comedian or actor as guide. **For the cheapest,** Thames RIB Experience's **Tower RIB Blast** is **20 minutes from Tower Millennium Pier, £37** (child £33), mostly speed and little commentary. **For the Thames Barrier,** the Thames RIB Experience **Thames Barrier Experience** is **70 minutes from Westminster or Embankment, from £74**, and Thames Rockets' **Thames Barrier Voyage** is **80 minutes from London Eye Pier, from £84.95**. **Nobody who is pregnant can ride,** and a back complaint rules you out or is advised against.
+> 💡 **The Short Version.**
+> - **The most sightseeing:** Thames Rockets' **Ultimate London Adventure**, 50 minutes from London Eye Pier, from £59.95 (child £49.95), with a comedian or actor as guide.
+> - **The cheapest:** Thames RIB Experience's **Tower RIB Blast**, 20 minutes from Tower Millennium Pier, £37 (child £33), mostly speed and little commentary.
+> - **The Thames Barrier, shorter:** Thames RIB Experience's **Thames Barrier Experience**, 70 minutes from Westminster or Embankment, from £74.
+> - **The Thames Barrier, longer:** Thames Rockets' **Thames Barrier Voyage**, 80 minutes from London Eye Pier, from £84.95.
+> - **Who cannot ride:** nobody who is pregnant, and a back complaint rules you out or is advised against.
 
 > ⚠️ **Pregnant passengers cannot ride on either operator, at any stage, and a missed departure is not refunded.** Thames Rockets turns away expectant mothers without exception and asks you to be at the pier 15 minutes before departure. Thames RIB Experience refuses pregnant passengers and anyone with a heart or back complaint, and cannot refund or move a trip you arrive late for.
 

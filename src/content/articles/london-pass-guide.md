@@ -35,7 +35,12 @@ A **2-day adult pass is £149**. The five attractions a first-time visitor actua
 
 **The pass loses by £5.00.** You need a sixth paid attraction in those two days before it starts to pay.
 
-> 💡 **The Short Version:** **London's greatest museums are free**, so a large share of visitors should not buy any pass at all. The **1-day pass at £99** has the highest cost per day. The **child pass is poor value** — attractions charge children half, the pass charges them two-thirds. **Historic Royal Palaces membership at £65** beats the pass outright for anyone whose trip is about the palaces. And Go City's own "price without pass" figures quote **walk-up rates**.
+> 💡 **The Short Version.**
+> - **Free museums:** London's greatest museums are free, so a large share of visitors should not buy any pass at all.
+> - **The 1-day pass:** £99, the highest cost per day.
+> - **Children:** the child pass is poor value. Attractions charge children half, and the pass charges them two-thirds.
+> - **The palaces:** **Historic Royal Palaces membership at £65** beats the pass outright for anyone whose trip is about the palaces.
+> - **The savings claims:** Go City's own "price without pass" figures quote walk-up rates.
 
 > 📘 **How we worked this out (editorial note).**
 > Pass prices are from Go City's own product data on londonpass.com. Attraction prices are from **each attraction's own website**, using the advance price where one exists, because that is what a planning visitor pays.
