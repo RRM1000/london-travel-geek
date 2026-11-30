@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-11-28
+updatedAt: 2026-11-30
 reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
@@ -105,6 +105,7 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 - **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. The **Festive Fayre** has more than 100 artisan producers on 4 to 6 and 11 to 13 December, 10am to 5pm. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
 - **Victoria's Countryside Christmas** at Kensington Palace, 25 November to 3 January, is included in palace admission; the palace is closed Mondays, Tuesdays and 24–26 December. See our [Kensington Palace guide](/articles/kensington-palace-guide/).
 - **The Shard's Advent lights**, free from the street. From 1 to 24 December, the top 20 storeys show a new animated design each evening, every 15 minutes from 4pm, and the festive animations run on to 5 January. London Bridge station is at its foot.
+- **Aldgate in Winter**, Friday 11 December, 12.30pm to 7.30pm, free. A lantern parade, the Christmas tree switch-on in Aldgate Square, live music on an outdoor stage and lantern-making workshops. [Aldgate Connect](https://aldgateconnect.london/aldgateinwinterfestival/)
 
 **Chiswick House's Christmas programme runs 1 November to 24 December**: Father Christmas on selected dates from 28 November, markets at the Duck Pond, and a Georgian-style opera, *The Duchess's Christmas*, in the house on 12 and 13 December.
 

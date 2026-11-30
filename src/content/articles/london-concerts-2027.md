@@ -3,7 +3,7 @@ title: "London Concerts 2027: Every Stadium, Arena and Park Gig Announced"
 seoTitle: "London Concerts 2027: Stadium, Arena and Park Gigs"
 description: "The big London gigs announced for 2027: Harry Styles, Sam Fender, Noah Kahan and Slipknot at Wembley, U2 and Fall Out Boy at Tottenham, Fontaines D.C. at London Stadium, BST Hyde Park, and Olivia Rodrigo's eleven nights at The O2, with dates, on-sale status and how to get home."
 publishedAt: 2026-11-14
-updatedAt: 2026-11-25
+updatedAt: 2026-11-30
 reviewBy: 2026-12-12
 sites: [london]
 canonicalSite: london
@@ -92,6 +92,7 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 25 Mar | **The Jacksons** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/the-jacksons): on sale |
 | 26 Mar | **Sub Focus** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/sub-focus): on sale |
 | 28 Mar | **Ice Nine Kills** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ice-nine-kills): on sale |
+| 31 Mar | **ATEEZ**, Zero to All world tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ateez-2027): on sale soon |
 
 ### April
 
@@ -105,6 +106,7 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 9 Apr | **James Marriott** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/james-marriott): on sale |
 | 21, 22, 24 and 25 Apr | **Teddy Swims** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/teddy-swims): 21 and 22 April sold out; 24 and 25 April on sale |
 | 23 Apr | **Thomas Rhett** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/thomas-rhett): on sale |
+| 26 and 27 Apr | **Steve Lacy** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/steve-lacy): on sale |
 | 28 Apr | **Thirty Seconds to Mars** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/thirty-seconds-to-mars-2027): on sale |
 | 30 Apr, 1, 3 and 4 May | **Gracie Abrams**, The Look at My Life | The O2 | [The O2](https://www.theo2.co.uk/events/detail/gracie-abrams-2027): on sale |
 
@@ -127,6 +129,7 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 1, 2 and 3 June | **Tame Impala**, with Wet Leg | The O2 | [The O2](https://www.theo2.co.uk/events/detail/tame-impala-2027): on sale |
 | 4 June | **Shreya Ghoshal** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/shreya-ghoshal-2027): on sale |
 | 5 June | **David Guetta** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/david-guetta-2027): on sale |
+| 8, 9, 11 and 12 June | **Backstreet Boys**, Into the Millennium | The O2 | [The O2](https://www.theo2.co.uk/events/detail/backstreet-boys-2027): O2 Priority presale from 12pm, Tuesday 1 December 2026 |
 | 21, 22, 24, 25 and 29 June | **SOMBR**, his first UK arena shows | The O2 | [The O2](https://www.theo2.co.uk/events/detail/sombr): on sale |
 | 25 June | **Toto** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/toto-1): on sale |
 | 26 June | **Brad Paisley** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/brad-paisley-2027): on sale |
@@ -154,9 +157,11 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 16 Oct | **S Club** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/s-club): on sale |
 | 19 Oct | **Jean-Michel Jarre**, Oxygène & Beyond | The O2 | [The O2](https://www.theo2.co.uk/events/detail/jean-michel-jarre-2027): on sale |
 | 22 and 23 Oct | **KPop Demon Hunters: Golden World Tour** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/kpop-demon-hunters): on sale since 10am, Friday 20 November 2026 |
+| 24 Oct | **MIKA**, Live in Cartoon Motion | The O2 | [The O2](https://www.theo2.co.uk/events/detail/mika): on sale soon |
 | 27 Oct | **Texas**, White on Blonde at 30 | The O2 | [The O2](https://www.theo2.co.uk/events/detail/texas-2027): on sale |
 | 30 Oct | **Meshuggah** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/meshuggah-1): on sale |
 | 3 Nov | **Billy Ocean** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/billy-ocean-2027): on sale |
+| 13 Nov | **Within Temptation**, Through Fire & Ashes | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/within-temptation-2): on sale 10am, Wednesday 2 December 2026 |
 
 For sport, theatre openings and the other big dates alongside these, see the [major events calendar](/whats-on/big-events/).
 

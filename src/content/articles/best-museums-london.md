@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Great_Russell
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-08-28
-updatedAt: 2026-11-15
+updatedAt: 2026-11-30
 reviewBy: 2026-11-29
 sites: [london]
 canonicalSite: london
@@ -297,6 +297,8 @@ The two buildings are ten minutes apart; do both in a morning.
 The old Museum of London, rehoused in the **Victorian General Market at Smithfield** after a decade-long restoration by Stanton Williams and Asif Khan. Free permanent galleries, DJ nights on Fridays and Saturdays, and a six-metre window looking onto a **live railway line running past the galleries**.
 
 The opening programme, *London Tastes*, runs to August 2027 and is about the city's food. It is open 10am to 6pm Sunday to Thursday and 10am to 11pm on Fridays and Saturdays.
+
+Free audio tours on the Bloomberg Connects app pick ten objects each from the new galleries, chosen and voiced by Damon Albarn, David Olusoga, Ian McKellen, Katherine Parkinson, Sadiq Khan and Sara Pascoe. Bring headphones. [The museum's audio tours page](https://www.londonmuseum.org.uk/smithfield/visit/bloomberg-connects/)
 
 ---
 

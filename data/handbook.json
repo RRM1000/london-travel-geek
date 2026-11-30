@@ -26,7 +26,8 @@
     "Decide what happens to the tube and rail lines guide, which lost 95% of its readers to the fares guide: merge and redirect, or make them clearly different.",
     "Check the best areas to stay guide against the budget hotels prices: it says moving further out saves too little, but the middle typical night further out was £141.50 against £179.50 in central London.",
     "Wire in Trainline links once you have joined its affiliate programme.",
-    "Month guides for May to August 2027 (March and April done 16 Nov); outdoor cinema 2027 season dates in spring."
+    "Month guides for May to August 2027 (March and April done 16 Nov); outdoor cinema 2027 season dates in spring.",
+    "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why."
   ],
   "waitingOnRob": [
     "Breakfast and brunch refresh: go-ahead for the fixes and additions from the 30 Nov review, and whether Hawksmoor still serves breakfast. Booking windows unknown for Nina, Lagana and Tiella (OpenTable); Carbone and Dorian need confirming.",
@@ -88,6 +89,10 @@
     "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-11-30",
+      "what": "Radar items added after checking the venues' own pages: Backstreet Boys (8, 9, 11, 12 June), Steve Lacy (26, 27 Apr), ATEEZ (31 Mar), MIKA (24 Oct) and Within Temptation (13 Nov, OVO Arena Wembley) in the 2027 concerts guide; Aldgate in Winter (11 Dec) in the December guide; the London Museum's free celebrity audio tours in the museums guide. Skipped: Diana Krall (venue page not readable), the Coal Drops Inn pop-up (no operator page), January Blues Festival and the 3 Savile Row Beatles gallery (no opening date yet), chain openings."
+    },
     {
       "date": "2026-11-30",
       "what": "Full-check dates: ranked guides now carry lastFullCheck (set only after every venue is checked against its own site) and fullCheckMonths (3 for the twelve busiest guides, 6 otherwise). node scripts/audit-full-checks.mjs --due lists what is overdue; all 58 are, since none had been recorded. Breakfast and brunch review done (18 facts stale, ~15 well-cited places missing; awaiting Rob). What to book in advance: Lore of the Land, Circolo Popolare and nine more hard-to-book restaurants added."
