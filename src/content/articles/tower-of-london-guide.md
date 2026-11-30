@@ -3,7 +3,7 @@ title: "Tower of London: Tickets, Prices and Opening Hours"
 seoTitle: "Tower of London 2026: Tickets, Prices & Hours"
 description: "Historic Royal Palaces' own 2026 prices for the Tower of London: adult, child and concession tickets, the £1 concession scheme, membership, opening hours, and how to book the Ceremony of the Keys."
 publishedAt: 2026-09-20
-updatedAt: 2026-11-01
+updatedAt: 2026-11-30
 reviewBy: 2026-12-01
 sites:
   - london
@@ -168,6 +168,16 @@ The grounds are cobbled, with steep ramps and narrow spiral stairs. The Jewel Ho
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="tower-of-london-guide-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
+## Eat and walk nearby
+
+**[St Katharine Docks](/articles/eat-outside-london/#st-katharine-docks)**, the marina just east of the Tower past Tower Bridge, is the place to eat afterwards. **The Dickens Inn** has balcony tables in a rebuilt warehouse and opens daily from noon (11am at weekends); **Traders Wine Bar** does cheese and charcuterie boards on a terrace at the water's edge; **Bravas Tapas** does Basque small plates by the water; **The Melusine** is the seafood restaurant. The quaysides are free to walk.
+
+Three of our walks meet here:
+
+- **[City of London: Bank to Tower Bridge](/articles/city-of-london-walk/)** ends at the Tower and St Katharine Docks.
+- **[Wapping to Canary Wharf](/articles/wapping-canary-wharf-walk/)** starts at St Katharine Docks and follows the riverside pubs east.
+- **[South Bank: Westminster to Tower Bridge](/articles/south-bank-walk/)** ends across the river at Tower Bridge.
 
 ## Continue planning your London trip
 

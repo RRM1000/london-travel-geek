@@ -3,6 +3,7 @@ title: "Tower Bridge: Tickets, the Glass Floor, Engine Rooms and Bridge Lift Tim
 seoTitle: "Tower Bridge Tickets, Glass Floor & Lift Times"
 description: "Tower Bridge tickets at £18, the glass floor and Victorian engine rooms, opening hours, how to see a bridge lift, guided tours and the £1 local ticket."
 publishedAt: 2026-11-01
+updatedAt: 2026-11-30
 reviewBy: 2026-12-15
 sites:
   - london
@@ -192,6 +193,7 @@ Our [step-free London guide](/articles/step-free-london/) compares the big attra
 ## What is nearby
 
 - **The [Tower of London](/articles/tower-of-london-guide/)** is next door, with the Crown Jewels and the Yeoman Warder tour.
+- **Eat at [St Katharine Docks](/articles/eat-outside-london/#st-katharine-docks)**, the marina just east of the bridge on the north bank. **The Dickens Inn** has balcony tables in a rebuilt warehouse and opens daily from noon (11am at weekends); **Traders Wine Bar** does cheese and charcuterie boards on a terrace at the water's edge; **Bravas Tapas** does Basque small plates by the water; **The Melusine** is the seafood restaurant. The quaysides are free to walk.
 - **Two walks end or start here:** the [South Bank walk](/articles/south-bank-walk/) finishes at the bridge and the [City of London walk](/articles/city-of-london-walk/) finishes at the Tower and the bridge. The [Wapping to Canary Wharf walk](/articles/wapping-canary-wharf-walk/) starts a few minutes east at St Katharine Docks.
 - **[HMS Belfast](/articles/hms-belfast-guide/)**, the Second World War cruiser moored just upriver, is a few minutes' walk along the south bank.
 - **[The View from The Shard](/articles/the-shard-guide/)** is about a kilometre west along the river at London Bridge, for the same bridge seen from above.
