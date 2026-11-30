@@ -136,7 +136,7 @@ For a hidden bar, the [speakeasy guide](/articles/best-speakeasy-bars-london/) g
 
 Two rules to note: **no confetti**, and **no under-18s at all on Saturdays**. Service charge is 12.5% on food and drink.
 
-**Bloomsbury Lanes has karaoke rooms for 8 to 30 people at £60 to £120 an hour, half price on Mondays, Tuesdays and Sundays** — for twelve, the cheapest private room in central London. **Simmons** runs rooms for up to 25 at Greek Street, Old Street, Liverpool Street and King's Cross. Every other private room, with sizes, prices and closing times, is in our [karaoke guide](/articles/best-karaoke-london/).
+**Bloomsbury Lanes has karaoke rooms for 8 to 30 people at £60 to £120 an hour, half price on Mondays, Tuesdays and Sundays outside the festive period** — for twelve, the cheapest private room in central London. **Simmons** runs rooms for up to 25 at Greek Street, Old Street, Liverpool Street and King's Cross. Every other private room, with sizes, prices and closing times, is in our [karaoke guide](/articles/best-karaoke-london/).
 
 ### Shows
 
