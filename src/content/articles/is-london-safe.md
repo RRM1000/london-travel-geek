@@ -134,5 +134,6 @@ To report an incident on a taxi or minicab journey specifically: dial 999 in an 
 - 🛂 **[The UK ETA Guide](/articles/uk-eta-guide/)** — the £20 permit to sort before you fly, not after you land
 - 📱 **[Travel SIM and eSIM Guide](/articles/travel-sim-esim-guide/)** — mobile data sorted before you land
 - 🏥 **[Healthcare in London for Visitors](/articles/healthcare-for-visitors-london/)** — NHS, A&E and what treatment actually costs
+- 🧭 **[London Travel Guide](/articles/london-travel-guide/)** — a first trip in planning order, from the ETA to day trips
 
 *Crime figures, advisory levels and contact details change; check the source directly for anything urgent.*

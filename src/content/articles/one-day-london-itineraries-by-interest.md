@@ -322,6 +322,8 @@ Three major museums within *five minutes of each other*, all **free**.
 - 🎪 **[Free Things to Do in London](/free/)**
 - 🧳 **[Luggage Storage in London](/articles/luggage-storage-london/)** — for a day trip that starts before a hotel check-in
 
+Staying longer? The [London travel guide](/articles/london-travel-guide/) covers the whole trip, from the ETA to day trips.
+
 ---
 
 *Confirm opening hours, performances, market days and accessibility before travelling.*

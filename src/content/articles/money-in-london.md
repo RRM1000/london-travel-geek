@@ -196,3 +196,4 @@ Restaurant discount schemes and set menus lower the bill before a tip is calcula
 - 🏟️ **[Wembley Stadium Guide](/articles/wembley-stadium-arena-guide/)**, **[Tottenham Hotspur Stadium Guide](/articles/tottenham-hotspur-stadium-travel-guide/)** and **[The O2 Travel Guide](/articles/the-o2-travel-guide/)** — all cashless, all covered in detail
 - 📅 **[Best Time to Visit London](/articles/best-time-to-visit-london/)** — weather, crowds and cost, month by month
 - 🏥 **[Healthcare in London for Visitors](/articles/healthcare-for-visitors-london/)** — what's free on the NHS, what visitors pay, and the current prescription charge
+- 🧭 **[London Travel Guide](/articles/london-travel-guide/)** — a first trip in planning order, from the ETA to day trips

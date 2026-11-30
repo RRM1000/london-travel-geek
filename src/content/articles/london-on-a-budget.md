@@ -214,3 +214,4 @@ Nothing else on the list moves the total much. The museums, the parks, the views
 - 🍻 **[2-for-1 Deals in London](/articles/two-for-one-deals-london/)**: food and cocktails two for one
 - 🎓 **[Student Restaurant Discounts](/articles/student-discounts-london/)**: what UNiDAYS, Student Beans and a student card get you
 - 🎂 **[Birthday Freebies in London](/articles/birthday-freebies-london/)**: the free meals, desserts and drinks for signing up
+- 🧭 **[London Travel Guide](/articles/london-travel-guide/)** — a first trip in planning order, from the ETA to day trips

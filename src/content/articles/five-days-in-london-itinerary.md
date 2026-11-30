@@ -306,6 +306,8 @@ Windsor, Oxford, Cambridge, Bath and Brighton are all reachable, but on five day
 - 🎪 **[Free Things to Do in London](/free/)**
 - 🧳 **[Luggage Storage in London](/articles/luggage-storage-london/)** — where to leave a bag between checking out and flying home
 
+For the planning around the itinerary, from the airport to where to stay, see the [London travel guide](/articles/london-travel-guide/).
+
 ---
 
 *Walking times are TfL's. Attractions close for ceremonies and services at short notice, and hours move around public holidays.*

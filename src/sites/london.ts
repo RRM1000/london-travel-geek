@@ -277,14 +277,17 @@ export const londonSite: SiteConfig = {
       // ninth and answers neither question, so it leaves the panel - it is
       // still in the guides index, in search and in the articles that need it.
       children: [
-        { label: "Start here: which plan fits", href: "/articles/london-itineraries-by-days-and-interests/" },
+        // The travel guide leads (30 Nov 2026): it is the overview that links
+        // to every planning step. The London Pass link made way to keep eight;
+        // the travel guide links to it.
+        { label: "Start here: London travel guide", href: "/articles/london-travel-guide/" },
+        { label: "How many days you need", href: "/articles/london-itineraries-by-days-and-interests/" },
         { label: "One day — plans by interest", href: "/articles/one-day-london-itineraries-by-interest/" },
         { label: "Three days in London", href: "/articles/three-days-in-london-itinerary/" },
         { label: "Five days in London", href: "/articles/five-days-in-london-itinerary/" },
         // Up the list since it lost its home page tile to food deals.
         { label: "Travel SIM & eSIM", href: "/topics/travel-sim-cards/" },
         { label: "London on a budget", href: "/articles/london-on-a-budget/" },
-        { label: "Is the London Pass worth it?", href: "/articles/london-pass-guide/" },
         { label: "All planning guides", href: "/topics/plan-your-trip/" },
       ],
       // Four, like every other rail. Fares and the Underground how-to are both

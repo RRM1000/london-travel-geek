@@ -129,4 +129,6 @@ Nearly every visa-free visitor to the UK, including those from the United States
 
 **Wondering about crime and safety?** Our [is London safe guide](/articles/is-london-safe/) covers the Met's own crime figures, the scams aimed at visitors, and exactly who to call.
 
+Once the ETA is sorted, the [London travel guide](/articles/london-travel-guide/) takes the rest of the trip in planning order.
+
 *Eligible nationalities, prices and rules change: check your own passport at gov.uk/check-uk-visa before you travel.*

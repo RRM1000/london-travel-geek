@@ -207,6 +207,8 @@ Explore our in-depth guides for specific networks, airport transfers, and ticket
 * ✈️ **[London City Airport to Central London](/articles/london-city-airport-to-london/)** – Direct DLR routes.
 * ✈️ **[Southend Airport to London](/articles/southend-airport-to-london/)** – Rail connections to Liverpool Street.
 
+For the rest of a first trip, from the ETA to where to stay, see the [London travel guide](/articles/london-travel-guide/).
+
 ---
 
 *Check real-time routing and service status on [Transport for London](https://tfl.gov.uk/).*

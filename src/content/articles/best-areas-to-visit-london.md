@@ -412,4 +412,4 @@ More in [the best parks and gardens](/articles/best-parks-gardens-london/) and [
 - [London in the rain](/articles/london-in-the-rain/): where to go when the forecast is wet.
 - [London's blue plaques](/articles/london-blue-plaques/) and the [plaques map](/plaques/).
 - [Getting around London](/articles/getting-around-london-transport-guide/).
-
+- The [London travel guide](/articles/london-travel-guide/), for a whole first trip in planning order.

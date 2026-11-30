@@ -240,6 +240,8 @@ Every one of these is free, mapped stop by stop, and says what is open on which 
 - 🛂 **[The UK ETA](/articles/uk-eta-guide/)** — who needs one before flying, and what it costs
 - 🧳 **[Luggage Storage in London](/articles/luggage-storage-london/)** — where to leave a bag between checking out and flying home
 
+For everything around the itinerary, from the ETA and the airport to where to stay, see the [London travel guide](/articles/london-travel-guide/).
+
 ---
 
 *Opening days and transport change around public holidays — check before you travel.*
