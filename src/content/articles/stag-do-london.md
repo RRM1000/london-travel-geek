@@ -42,7 +42,12 @@ faq:
 
 Group-size rules and the cost of the evening once the bar is counted decide a stag weekend. This guide prices it from the operators' own booking pages.
 
-> 💡 **The Short Version:** **Swift refuses stag parties at all three of its bars** and asks you to leave the replica kit at home. **Fairgame is 18-plus at every hour it opens and wants physical ID, not a photo of one.** **F1 Arcade's Sprint Social is £25 a head for three hours** of tournament racing with food. A **private Thames Rockets speedboat for twelve works out at £57.92 each**, under the £59.95 public ticket. And **Flight Club will not take a booking of fewer than six after 4pm from Wednesday to Saturday.**
+> 💡 **The Short Version.**
+> - **Not here:** **Swift** refuses stag parties at all three of its bars and asks you to leave the replica kit at home.
+> - **Photo ID:** **Fairgame** is 18-plus at every hour it opens and wants physical ID, not a photo of one.
+> - **Racing:** **F1 Arcade's Sprint Social** is £25 a head for three hours of tournament racing with food.
+> - **A speedboat:** a private Thames Rockets boat for twelve works out at £57.92 each, under the £59.95 public ticket.
+> - **Group size:** **Flight Club** will not take a booking of fewer than six after 4pm from Wednesday to Saturday.
 
 ## What it costs, at a glance
 

@@ -37,7 +37,13 @@ Two things first, because both catch people out.
 
 > ⏰ **Sunday is a six-hour day.** Any shop **over 280 square metres** can open for only **six hours between 10am and 6pm**. Most of Oxford Street trades **noon to 6pm**, with some department stores open from **11.30am for browsing only**: you can look, you cannot pay. **Small independents and markets are exempt**, so Sunday is the best market day and the worst department store day.
 
-> 💡 **The Short Version:** **Oxford Street** has the high street chains and, from 26 October 2026, a traffic-free stretch. **Regent Street** and **Bond Street** are the architecture and the luxury. **Marylebone High Street** is the pick of the independent streets. **Camden and Brick Lane** are vintage. **Portobello is antiques, but only on Saturday.** **Westfield London** is everything indoors. **For gifts to take home**, see [gifts and souvenirs from London](/articles/london-gifts-souvenirs/).
+> 💡 **The Short Version.**
+> - **The high street chains:** **Oxford Street**, which has been traffic-free in one stretch since 26 October 2026.
+> - **Architecture and luxury:** **Regent Street** and **Bond Street**.
+> - **Independent shops:** **Marylebone High Street** is the pick of the independent streets.
+> - **Vintage and antiques:** **Camden and Brick Lane** are vintage, and Portobello is antiques, but only on Saturday.
+> - **Everything indoors:** **Westfield London**.
+> - **Gifts to take home:** see [gifts and souvenirs from London](/articles/london-gifts-souvenirs/).
 
 ---
 

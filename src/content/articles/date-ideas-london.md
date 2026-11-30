@@ -25,7 +25,7 @@ faq:
     a: "A film in an armchair at the Electric Cinema on Portobello Road, where the front row is double beds sold for two; a seated jazz set at Ronnie Scott's, whose 11.15pm Late Late Show is £12 from Wednesday to Saturday; or Sky Garden, which is under glass and open until 9pm at weekends."
 ---
 
-> 💡 **The Short Version:**
+> 💡 **The Short Version.**
 > - **First date:** a cocktail at [Bar Américain](#bar-américain-soho), then [live blues at Ain't Nothin' But](#aint-nothin-but-soho), free before 9pm on Wednesdays and Thursdays. That is the [three-hour Soho evening](#a-first-date-evening-in-soho-about-100-for-two) below.
 > - **Free:** [Sky Garden](#sky-garden-city-of-london) with a timed ticket, or the [National Gallery on a Friday](#national-gallery-friday-lates-trafalgar-square), open until 9pm.
 > - **Dinner:** [Bouchon Racine](#bouchon-racine-farringdon) in Farringdon, first on Time Out's 2026 list of romantic restaurants and named by the Infatuation and SquareMeal too.

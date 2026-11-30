@@ -33,7 +33,13 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 **Chelsea, Arsenal, Tottenham, West Ham at London Stadium, Wembley and Fulham all run stadium tours.** You walk the tunnel, sit in the dressing room and the dugout and come out pitchside. Each club sells its own tickets, and the main difference between them is what happens on a match day.
 
-> 💡 **The Short Version:** For a tour that includes a club museum, take **Chelsea** (**£34**, 60 minutes, guided) or **Arsenal** (**£34**, self-guided with a handset). For the cheapest, **London Stadium**, West Ham's home, is **£22** for 60 to 75 minutes. For the national stadium, **Wembley** is **£28** for a 90-minute guided tour. **Tottenham** starts at **£25** and lets kids go free with a paying adult. **Fulham's** Craven Cottage tour is **£30** for 75 minutes on GetYourGuide. Book ahead: Chelsea and London Stadium charge more on the day, and Tottenham's standard tour does not run on a fixture day.
+> 💡 **The Short Version.**
+> - **With a club museum:** **Chelsea** (£34, 60 minutes, guided) or **Arsenal** (£34, self-guided with a handset).
+> - **The cheapest:** **London Stadium**, West Ham's home, £22 for 60 to 75 minutes.
+> - **The national stadium:** **Wembley**, £28 for a 90-minute guided tour.
+> - **Children free:** **Tottenham** starts at £25 and lets kids go free with a paying adult. The standard tour does not run on a fixture day.
+> - **Craven Cottage:** **Fulham**, £30 for 75 minutes on GetYourGuide.
+> - **Booking:** book ahead, as Chelsea and London Stadium charge more on the day.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. Where a club sells its own tickets, we link to its page. No club paid to be included. Prices are the adult price for the standard tour, booked in advance, and move with the date.
 

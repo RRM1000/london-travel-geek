@@ -32,7 +32,7 @@ faq:
     a: "Not on anything carried home in luggage. The one route is a shop that ships your purchase to an overseas address, which takes the VAT off at the till. Our tax-free shopping guide lists the shops that do it."
 ---
 
-> 💡 **The Short Version:**
+> 💡 **The Short Version.**
 > - **Under £10:** a **Fortnum & Mason** pocket tin of Royal Blend or Earl Grey tea (£5.95), **Postcard Teas** single-estate tea from £9.50, or a pencil (£6) or pen (£7) from **Papersmiths**.
 > - **£10 to £30:** a **Biscuiteers** gift box (£10.25), **Stanfords** maps from £10.99, a **Benjamin Pollock's** toy theatre (£25 to £30) or **Neal's Yard Dairy** cheese from £13.95.
 > - **£30 and over:** a **Fortnum & Mason** hamper from £40, or a **Liberty** silk scarf from £95.

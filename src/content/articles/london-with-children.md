@@ -27,7 +27,11 @@ faq:
 
 Most of the best of London with children is free: **eight city farms** you can walk into, a museum built entirely around children, and over a thousand fountain jets in the paving at King's Cross. Every big national museum is free at the door too.
 
-> 💡 **The Short Version:** **Young V&A** is free, needs no booking and is built for children. The **city farms** are all free. **Granary Square fountains** are free and best on a hot day. **Babylon Park** in Camden has an indoor rollercoaster, with a 105cm height limit. **Mail Rail** puts you on a train inside real Post Office tunnels.
+> 💡 **The Short Version.**
+> - **Free and built for children:** **Young V&A** needs no booking.
+> - **Free outdoors:** the **city farms**, and the **Granary Square fountains**, which are best on a hot day.
+> - **An indoor rollercoaster:** **Babylon Park** in Camden, with a 105cm height limit.
+> - **On a real train:** **Mail Rail** runs inside real Post Office tunnels.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. Where something is free we mean free at the door. Age suitability is the venues' own guidance, and worth checking: several attractions marketed at families are 12+.

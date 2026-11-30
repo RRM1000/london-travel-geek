@@ -39,7 +39,12 @@ Group-size policy and the real cost of an evening are what sink a hen weekend, a
 
 *Every price and policy below was read off the operator's own website on 3 September 2026.*
 
-> 💡 **The Short Version:** **Swift refuses hen parties at all three of its bars** and runs a 21-and-over door. **Ballie Ballerson** is £8 a head in the ball pit on a Sunday and £16 on a Saturday, with a £300 minimum spend on a booth for 16. **BAM Karaoke Box lets the bride go free in a group of ten.** A **private Thames Rockets speedboat for twelve is £57.92 a head — cheaper than the £59.95 public ticket**. And **Bodean's BBQ, on half the hen-do listicles, has closed.**
+> 💡 **The Short Version.**
+> - **Not here:** **Swift** refuses hen parties at all three of its bars and runs a 21-and-over door.
+> - **The ball pit:** **Ballie Ballerson**, £8 a head on a Sunday and £16 on a Saturday, with a £300 minimum spend on a booth for 16.
+> - **Karaoke:** **BAM Karaoke Box** lets the bride go free in a group of ten.
+> - **A speedboat:** a private Thames Rockets boat for twelve is £57.92 a head, cheaper than the £59.95 public ticket.
+> - **Closed:** Bodean's BBQ, which is on half the hen-do listicles.
 
 ## What it costs, at a glance
 

@@ -39,7 +39,6 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 ---
 
 > 💡 **The Short Version.**
-> A first visit comes down to five areas.
 > - **[Westminster](#westminster):** Big Ben, the Abbey and Whitehall, all within a 15-minute walk. Come early, before the pavements fill.
 > - **[South Bank](#south-bank):** a flat riverside walk from the London Eye to Tower Bridge, with Tate Modern (free) and Borough Market on the way.
 > - **[City of London](#city-of-london):** St Paul's, the Tower and Tower Bridge, plus free skyline views. Go on a weekday; it empties at weekends.

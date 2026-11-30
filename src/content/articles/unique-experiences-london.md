@@ -31,7 +31,13 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 **London has more to do than see: you can drive your own boat round Canary Wharf, slide down a 178-metre tunnel, raft down an Olympic course, or comb the Thames foreshore with an archaeologist.** This guide lists the experiences worth booking, grouped by what you do, with the price, the age limit and the one rule that decides each visit. Eleven of them have their own guide, and those entries point to it.
 
-> 💡 **The Short Version:** **On the water,** a GoBoat for up to eight people is **from £10 a head** at Canary Wharf or Paddington, a **wood-fired hot tub boat** is **from £45 a head** at Canary Wharf, and the Thames Explorer Trust takes you **mudlarking for £30**. **Up high,** the **IFS Cloud Cable Car** is **£13.50 return** and Tower Bridge's glass floor is part of an **£18** ticket. **For adrenaline,** the **Helix slide** is **from £19**, and the **velodrome taster** is **£46**. **To learn something,** book a class on GetYourGuide from £23. **With friends,** try **Mission: Breakout** from **£28 a player** or a **drag brunch** at **£40**. **Book every one in advance:** most are timed sessions that turn latecomers away.
+> 💡 **The Short Version.**
+> - **On the water:** a GoBoat for up to eight people is from £10 a head at Canary Wharf or Paddington, a wood-fired hot tub boat is from £45 a head at Canary Wharf, and the Thames Explorer Trust takes you mudlarking for £30.
+> - **Up high:** the **IFS Cloud Cable Car** is £13.50 return, and Tower Bridge's glass floor is part of an £18 ticket.
+> - **For adrenaline:** the **Helix slide** is from £19, and the **velodrome taster** is £46.
+> - **To learn something:** book a class on GetYourGuide from £23.
+> - **With friends:** **Mission: Breakout** from £28 a player, or a **drag brunch** at £40.
+> - **Booking:** book every one in advance, as most are timed sessions that turn latecomers away.
 
 > ⚠️ **Latecomers are turned away, and most of these refund nothing.** The Lee Valley White Water Centre and VeloPark do not admit or refund late arrivals, and VeloPark wants you 30 minutes before the session. GoBoat asks for 15 minutes and still ends your hire at the booked time. GoBoat's cancellation gives a voucher, not cash, and only up to 48 hours ahead.
 

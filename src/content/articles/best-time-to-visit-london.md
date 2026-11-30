@@ -35,7 +35,12 @@ faq:
 
 There's no single best month to visit London, only trade-offs. The sunniest month gets nearly four times the sunshine of the dullest, and budget hotels cost far more on a Saturday night.
 
-> 💡 **The Short Version:** May, June and September are the best all-rounder months: mild (18-22°C average highs), 150-197 hours of sunshine a month, and outside the school summer holidays. July and August are warmest (23-24°C) and sunniest (192-206 hours) but also busiest: school summer holidays run for most of both months, and Wimbledon, Pride and Notting Hill Carnival all land in the same ten weeks. November to February is quieter, but October to January is the wettest run of the year (57-67mm a month, against 39mm in March) and December has under 8 hours of daylight. Whatever the month, a Saturday hotel night costs the most. If a fixed date decides your trip, work back from the confirmed events below rather than the month.
+> 💡 **The Short Version.**
+> - **The best all-rounder months:** May, June and September. They are mild, with average highs of 18 to 22°C and 150 to 197 hours of sunshine a month, and fall outside the school summer holidays.
+> - **The warmest and busiest:** July and August, at 23 to 24°C and 192 to 206 hours of sunshine. School summer holidays run for most of both months, and Wimbledon, Pride and Notting Hill Carnival all land in the same ten weeks.
+> - **The quietest:** November to February, though October to January is the wettest run of the year, at 57 to 67mm a month against 39mm in March. December has under 8 hours of daylight.
+> - **The hotel night:** whatever the month, a Saturday costs the most.
+> - **If a fixed date decides your trip:** work back from the confirmed events below rather than the month.
 
 ## Weather, month by month
 
