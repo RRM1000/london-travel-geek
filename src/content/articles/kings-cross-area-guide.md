@@ -99,6 +99,7 @@ King's Cross has its own share of the commemorative plaques marking where notabl
 5. **The Regent's Canal towpath** — West to Camden in 30 minutes, past St Pancras Lock and the Camley Street nature reserve.
 6. **St Pancras station** — George Gilbert Scott's Gothic hotel frontage and Barlow's iron trainshed, saved from demolition by John Betjeman, whose statue stands on the upper concourse.
 7. **Camley Street Natural Park** — Two acres of wetland between the canal and the railway. Free.
+8. **clueQuest** — Five escape rooms on Caledonian Road, from £30 a head. It and the other London operators are compared in our [escape rooms guide](/articles/escape-rooms-london/).
 
 ## Key streets and micro-districts
 

@@ -149,7 +149,7 @@ Six rooms in the basement and ground floor of the building that houses Boom Batt
 
 *St Mary Overie Dock, Cathedral Street, SE1 9DE*
 
-A game on a reconstruction of the ship Sir Francis Drake sailed round the world in the 1570s. You are locked on board with ghosts from that voyage and from the replica's own round-the-world journey in the 1970s, and you get a little history as you go. It is run by the Secret Studio team, which also runs a classic game near Brick Lane for groups of up to 27 playing at once.
+A game on a reconstruction of the ship Sir Francis Drake sailed round the world in the 1570s. You are locked on board with ghosts from that voyage and from the replica's own round-the-world journey in the 1970s, and you get a little history as you go.
 
 **The deciding fact is the date.** It runs on **the last Thursday of every month**, so you book for one night. Groups of 3 to 18 play, split into crews of six that start about 15 minutes apart, and you have 60 minutes to escape. The operator discounts many days from the £48 full price. Ages 10 and over are the design target, and under-10s play free (maximum two per crew, minimum age four) as long as three paying players, one of them over 16, are on the crew. **Every player has to understand and read English.** The ship has steep stairs, low ceilings and low light, so it is not accessible for wheelchair users. [Book the Golden Hinde game](https://escapeintime.co.uk/goldenhinde/bookings/).
 
