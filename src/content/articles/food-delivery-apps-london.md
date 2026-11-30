@@ -39,7 +39,12 @@ faq:
     a: "No. Tipping is optional on all three apps, and each says 100% of a tip goes to the rider or courier. Just Eat takes a tip only at checkout; Deliveroo and Uber Eats also let you tip after delivery."
 ---
 
-> 💡 **The Short Version:** **Pick the app that lists the restaurant you want**, then compare the total on the last screen before you pay. **Visitors:** Just Eat is the one that lets you check out as a guest, with no account, paying by card, Apple Pay, Google Pay or PayPal. **Locals who order often:** **Deliveroo Plus** (£4.99 a month) and **Uber One** (£4.99 a month or £49.99 a year) waive delivery on baskets over £10 and £15, and pay back once the fees you skip reach £4.99, which is two orders at a £2.50 fee. **Just Eat+** does the same over £15. **Collecting the order yourself** skips the delivery fee on all three. **Carry photo ID** if there is alcohol in the basket.
+> 💡 **The Short Version.**
+> - **Which app:** pick the one that lists the restaurant you want, then compare the total on the last screen before you pay.
+> - **Visitors:** **Just Eat** lets you check out as a guest, with no account, paying by card, Apple Pay, Google Pay or PayPal.
+> - **Locals who order often:** **Deliveroo Plus** (£4.99 a month) and **Uber One** (£4.99 a month or £49.99 a year) waive delivery on baskets over £10 and £15, and pay back once the fees you skip reach £4.99, which is two orders at a £2.50 fee. **Just Eat+** does the same over £15.
+> - **Collecting it yourself:** this skips the delivery fee on all three.
+> - **Alcohol:** carry photo ID if there is any in the basket.
 
 > ⚠️ **The delivery fee is only part of the bill.** Add the service fee, the small-order fee (charged when the basket is under the restaurant's minimum) and any tip before you compare. Uber Eats also charges a higher delivery fee in bad weather and at busy times.
 

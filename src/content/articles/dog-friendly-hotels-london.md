@@ -33,7 +33,13 @@ The fee for a dog at a London hotel runs from nothing to £100 a stay and the we
 
 The rule most of them share is the one that shapes the trip: **you cannot leave the dog alone in the room.**
 
-> 💡 **The Short Version:** **[Rosewood London](hotel:rosewood-london)** and **[Kimpton Fitzroy London](hotel:kimpton-fitzroy-london)** charge nothing, and Rosewood lets pets into every restaurant and bar. For a Royal Park on the doorstep, **[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** is two minutes from Hyde Park and **[Royal Lancaster London](hotel:royal-lancaster-london)**, at £25 a pet per day, three minutes from Kensington Gardens. On a budget, **[Travelodge](https://www.travelodge.co.uk/about/pet-friendly-hotels/)** takes pets in every room for a cleaning fee, while **Premier Inn and hub take none**. Most of these hotels forbid leaving a dog alone in the room, so plan museums and dinners around it, or book the hotel's sitter.
+> 💡 **The Short Version.**
+> - **Every restaurant and bar:** **[Rosewood London](hotel:rosewood-london)** charges nothing for a dog and lets pets into all of them.
+> - **Also free:** **[Kimpton Fitzroy London](hotel:kimpton-fitzroy-london)**.
+> - **By Hyde Park:** **[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)**, two minutes from the park.
+> - **By Kensington Gardens:** **[Royal Lancaster London](hotel:royal-lancaster-london)**, £25 a pet per day and three minutes from the gardens.
+> - **On a budget:** **[Travelodge](https://www.travelodge.co.uk/about/pet-friendly-hotels/)** takes pets in every room for a cleaning fee. Premier Inn and hub take none.
+> - **Planning:** most of these hotels forbid leaving a dog alone in the room, so plan museums and dinners around it, or book the hotel's sitter.
 
 | Hotel | Area | Fee | Limits | Watch out for |
 | --- | --- | --- | --- | --- |

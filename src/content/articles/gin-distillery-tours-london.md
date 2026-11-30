@@ -33,7 +33,13 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 
 **You can book a gin tasting, a distillery tour or a class where you blend your own bottle at London distilleries.** Each runs by appointment, and every one below has a booking page that takes you straight to dates and prices.
 
-> 💡 **The Short Version:** To make something to take home, book **The Ginstitute** on Portobello Road (**£120**, about three hours, a 70cl bottle of your own blend) or the cheaper **Make Your Own Gin Workshop** on GetYourGuide (**£68**, 2½ hours). For a first distillery tour, **Hayman's** in Balham is **£25** for about 75 minutes and three gins, and **Sipsmith** in Chiswick is **£30** on GetYourGuide. If you only have half an hour in Notting Hill, the **Portobello Road Gin tasting** is **£29**. For whisky instead, **Bimber** in Park Royal is **£40**. The Ginstitute, Hayman's and East London Liquor Company are all **18 and over**.
+> 💡 **The Short Version.**
+> - **Make your own:** **The Ginstitute** on Portobello Road, £120 for about three hours and a 70cl bottle of your own blend, or the cheaper **Make Your Own Gin Workshop** on GetYourGuide, £68 for 2½ hours.
+> - **A first distillery tour:** **Hayman's** in Balham, £25 for about 75 minutes and three gins.
+> - **In Chiswick:** **Sipsmith**, £30 on GetYourGuide.
+> - **Half an hour in Notting Hill:** the **Portobello Road Gin tasting**, £29.
+> - **Whisky instead:** **Bimber** in Park Royal, £40.
+> - **Age:** The Ginstitute, Hayman's and East London Liquor Company are all 18 and over.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. Direct bookings link straight to the distillery's own page. No operator paid to be included. Prices are the adult price for the standard ticket and move with the date.
 

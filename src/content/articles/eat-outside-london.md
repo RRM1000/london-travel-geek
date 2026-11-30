@@ -36,7 +36,13 @@ Two things separate them, and almost nobody prints either. **The first is whethe
 
 Both are settled below, place by place.
 
-> 💡 **The Short Version:** **Coal Drops Yard** is the one that still works in October — its terraces are covered and heated by design, not by patio umbrella. **Canary Wharf** is the largest of them: waterside terraces on Water Street, new steps down to the water at Eden Dock, and three parks you can picnic in. **Exchange Square** at Broadgate is 420 square metres of free lawn on a deck above the railway. **Eccleston Yards** is a single courtyard five minutes from Victoria, and you cannot hear the station from it. For bring-your-own, go to **Battersea Power Station**, which puts out free deck chairs. And **Crossrail Place Roof Garden is indoors**, whatever the name suggests.
+> 💡 **The Short Version.**
+> - **Still works in October:** **Coal Drops Yard**, with terraces covered and heated by design.
+> - **The largest:** **Canary Wharf**, with waterside terraces on Water Street, new steps down to the water at Eden Dock and three parks to picnic in.
+> - **Free lawn:** **Exchange Square** at Broadgate, 420 square metres on a deck above the railway.
+> - **A courtyard:** **Eccleston Yards**, five minutes from Victoria, where you cannot hear the station.
+> - **Bring your own:** **Battersea Power Station**, which puts out free deck chairs.
+> - **Indoors:** **Crossrail Place Roof Garden**, whatever the name suggests.
 
 ## Where they are
 

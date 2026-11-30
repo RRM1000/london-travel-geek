@@ -31,7 +31,12 @@ faq:
 
 London's historic interiors range from royal palaces to a chapel that is the last fragment of a demolished hospital. Several are free.
 
-> 💡 **The Short Version:** **Sir John Soane's Museum** is free and preserved as the architect left it in 1837. **Eltham Palace** is an art deco mansion grafted onto a medieval palace. **The Painted Hall** in Greenwich is often called Britain's Sistine Chapel. **St Dunstan in the East** is a bombed church filled with vines. **Evensong at St Paul's** is free and daily.
+> 💡 **The Short Version.**
+> - **Free:** **Sir John Soane's Museum**, preserved as the architect left it in 1837. Open Wednesday to Sunday, 10am to 5pm.
+> - **Art deco on a medieval palace:** **Eltham Palace**, £17 booked ahead. From early November to mid-February it opens weekends only.
+> - **Britain's Sistine Chapel:** **The Painted Hall** in Greenwich, £19, with under-16s free. Open daily 10am to 5pm.
+> - **A garden in a ruin:** **St Dunstan in the East**, a bombed church filled with vines. Free, and the gates close around dusk.
+> - **Evensong at St Paul's:** free and daily.
 
 *Admission prices and opening times as of November 2026.*
 

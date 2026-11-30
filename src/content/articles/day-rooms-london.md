@@ -31,9 +31,13 @@ faq:
 
 About **245 London hotels** will sell you a room for the afternoon, not the night. You book a window — 10am to 5pm, say — and pay somewhere between **24% and 69% less** than the same room costs overnight.
 
-> 💡 **The Short Version:** You book a **fixed window**, not hours of your choosing, and **10am–5pm is close to a default** — 41 of the 73 London windows open at 10am. Most run **seven or eight hours**, and a longer window costs almost nothing extra, so **always take the longest one on offer**. Check **when it starts** before anything else, and whether it says *payment at the hotel* (most do, so it costs nothing to hold). Landing early? Only **Marlin Waterloo** and, at Heathrow, the **Crowne Plaza T4** and the **Atrium** open at 7am.
->
-> **Three picks:** [Hilton London Paddington](hotel:hilton-london-paddington) (£117 a day, 9am–6pm) · [Treehouse Hotel London](hotel:treehouse-hotel-london) (£169, 10am–5pm) · [The Athenaeum](hotelscom:175165) (£272, 10am–6pm, Piccadilly).
+> 💡 **The Short Version.**
+> - **How the windows work:** you book a fixed window, not hours of your choosing, and 10am to 5pm is close to a default: 41 of the 73 London windows open at 10am. A longer window costs almost nothing extra, so take the longest one on offer.
+> - **Check first:** when the window starts, and whether it says payment at the hotel. Most do, so it costs nothing to hold.
+> - **Landing early:** only **Marlin Waterloo** and, at Heathrow, the **Crowne Plaza T4** and the **Atrium** open at 7am.
+> - **By Paddington:** [Hilton London Paddington](hotel:hilton-london-paddington), £117 a day, 9am to 6pm.
+> - **Mid-price:** [Treehouse Hotel London](hotel:treehouse-hotel-london), £169, 10am to 5pm.
+> - **Piccadilly:** [The Athenaeum](hotelscom:175165), £272, 10am to 6pm.
 
 ## What it actually costs
 
