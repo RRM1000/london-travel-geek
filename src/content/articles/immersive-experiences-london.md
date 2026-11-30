@@ -454,6 +454,7 @@ Live actors who single people out, a drop ride, and London's grimmest history pl
 - 🎬 **[The Best Independent Cinemas in London](/articles/best-cinemas-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🎲 **[Competitive Socialising in London](/articles/competitive-socialising-london/)**
+- 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)**
 - 🗺️ **[Unusual Restaurants in London](/articles/unusual-restaurants-london/)**
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**
 

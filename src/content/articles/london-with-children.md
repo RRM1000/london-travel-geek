@@ -211,6 +211,12 @@ A guided walkthrough on the South Bank with live actors, built sets and a 4D fly
 
 > ⚠️ **The London Dungeon is in the same building.** Merlin recommend it for 12+ and it frightens younger children.
 
+### Escape rooms, King's Cross and Holborn
+
+*From £30 a head · ages 9 and up · King's Cross and Chancery Lane*
+
+For children of about nine and over, **clueQuest** (169–171 Caledonian Road) has spy-themed rooms with no frightening elements, and **Enigma Quests** (86 Fetter Lane) has a wizard-school room. **The deciding fact is the supervision rule.** clueQuest needs one paying adult in the room for any team of under-16s. Enigma Quests wants an adult in the room for under-12s and on the premises for 12 to 15. Both are private bookings, so your family is not mixed with strangers. Prices, rooms and the rules at other operators are in our [escape rooms in London guide](/articles/escape-rooms-london/), including Escape Hunt's outdoor City Hunts, which are free for under-8s with two paying players.
+
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-with-children-harry-potter" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="31392,505308,16403"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>

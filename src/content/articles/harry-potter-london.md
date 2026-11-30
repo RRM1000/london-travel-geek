@@ -204,7 +204,7 @@ The trolley half-buried in a wall at King's Cross, with a member of staff to fli
 
 **Vintry & Mercer**, 20 Garlick Hill, EC4V 2AU, serves The Magic of Afternoon Tea on **Saturdays and Sundays, noon to 5pm**, at **£49.50 per person** — £64.50 with champagne — and a children's version at **£37.50**. It is a magic-themed tea, not Harry Potter: one of the pastries is called Excalibur.
 
-**Enigma Quests**, 86 Fetter Lane, EC4A 1EQ, runs a wizarding-school escape room at **£35 per person for 60 minutes**, private bookings for teams of two to five, with a £35 surcharge on a two-person Saturday booking. Under-11s need an adult in the room with them.
+**Enigma Quests**, 86 Fetter Lane, EC4A 1EQ, runs a wizarding-school escape room at **£35 per person for 60 minutes**, private bookings for teams of two to five, with a £35 surcharge on a two-person Saturday booking. Under-11s need an adult in the room with them. Its other rooms, and the other London operators, are in our [escape rooms in London guide](/articles/escape-rooms-london/).
 
 Two are no longer bookable: the wizarding afternoon tea at the **Great Northern Hotel** by King's Cross, whose restaurant serves a railway-themed tea instead, and **The Potion Room** at Cutter & Squidge in Soho, which is off the menu.
 

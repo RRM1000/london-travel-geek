@@ -106,6 +106,8 @@ The grand hotels run £75 to well over £100 a head, and for twelve people that 
 
 ### Immersive games
 
+**An escape room works for a hen do of three to six per room**, and several operators let a larger party book more than one room and race. Mission: Breakout is from £28 a head, and our [escape rooms in London guide](/articles/escape-rooms-london/) compares it with clueQuest, AIM, Escape London and others on price, group size and age rules, including the horror rooms that suit a Friday night.
+
 **The Crystal Maze LIVE Experience at Piccadilly Circus is from £47** for about 75 minutes on your feet, in teams of up to eight — so a twelve splits into two teams. It also prohibits participation at any stage of pregnancy, and enforces a minimum age of nine.
 
 **Race Across The World: The Experience** is the underrated one: **£35 an adult with no booking fee**, teams of two to eight playing privately, two to three hours and about five kilometres on foot around the City with no public transport allowed. It is a walking tour that does not feel like one, and it costs less than most brunches.

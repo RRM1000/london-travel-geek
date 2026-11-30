@@ -208,7 +208,7 @@ London Walks' Ripper walk is £20 for two hours from Tower Hill, the Ghost Bus i
 
 *Mission: Breakout, 141 to 145 Kentish Town Road, NW1 8PB · from £28 a player*
 
-An escape room built inside South Kentish Town, a Tube station closed in 1924. Three games, Codebreakers, The Lost Passenger and an underground 2099 game, each take three to six players for 60 minutes in private rooms, so you are not matched with strangers. It is from **£28 a player**, opens 10am to 11pm every day, and takes players from 9, with an adult for anyone under 15. **The deciding fact is the group size:** the three rooms run at once, so a group of up to 18 can play together. [Book at Mission: Breakout](https://www.missionbreakout.london/), and see our [competitive socialising guide](/articles/competitive-socialising-london/) for the others.
+An escape room built inside South Kentish Town, a Tube station closed in 1924. Three games, Codebreakers, The Lost Passenger and an underground 2099 game, each take three to six players for 60 minutes in private rooms, so you are not matched with strangers. It is from **£28 a player**, opens 10am to 11pm every day, and takes players from 9, with an adult for anyone under 15. **The deciding fact is the group size:** the three rooms run at once, so a group of up to 18 can play together. [Book at Mission: Breakout](https://www.missionbreakout.london/). Our [escape rooms in London guide](/articles/escape-rooms-london/) compares it with clueQuest, Enigma Quests, AIM and the other operators, and the [competitive socialising guide](/articles/competitive-socialising-london/) covers the darts and golf bars.
 
 ### Drag brunch
 

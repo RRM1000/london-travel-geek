@@ -70,7 +70,7 @@ An escape room built inside **South Kentish Town, an Underground station closed 
 
 Three games run in the station: Codebreakers, The Lost Passenger and UNDER-GROUND 2099. Each lasts **60 minutes** and takes **three to six players**. Rooms are private, so you are never mixed in with strangers. All three can run at once, which caps a single visit at **eighteen people**.
 
-**Prices start at £28 a player**, open Monday to Sunday, 10am to 11pm, including bank holidays. Minimum age is nine and under-15s need an adult with them. Friday nights from 7pm are Fright Night sessions with extra scares, and those are **over-18s only**.
+**Prices start at £28 a player**, open Monday to Sunday, 10am to 11pm, including bank holidays. Minimum age is nine and under-15s need an adult with them. Friday nights from 7pm are Fright Night sessions with extra scares, and those are **over-18s only**. Our [escape rooms in London guide](/articles/escape-rooms-london/) compares Mission: Breakout with clueQuest, Enigma Quests, AIM and the other operators, with prices, group sizes and age rules.
 
 ### The Murdér Express, Bethnal Green
 
@@ -423,6 +423,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 - 🎬 **[London's Best Independent Cinemas](/articles/best-cinemas-london/)**
 - 🏙️ **[Canary Wharf Area Guide](/articles/canary-wharf-area-guide/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
+- 🔐 **[Escape Rooms in London](/articles/escape-rooms-london/)** — prices, group sizes and ages at clueQuest, Enigma Quests, AIM and more
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)**
 
 ---

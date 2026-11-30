@@ -43,6 +43,7 @@ faq:
 | **A film** | Prince Charles Cinema, BFI Southbank | Any night; weekday matinees cheapest |
 | **Laughs** | Angel Comedy (free), The Comedy Store | Every night at Angel Comedy |
 | **Music** | Ronnie Scott's, Wigmore Hall, St Martin-in-the-Fields | Evenings; Friday lunchtimes at St Martin's |
+| **A puzzle game** | Enigma Quests Escape Arcade, clueQuest outdoor missions | Any day; book the arcade |
 | **Cold water** | Parliament Hill Lido, Brockwell Lido | All year |
 | **A day out of town** | Brighton, Oxford, Cambridge, Windsor | Any day; book trains ahead |
 
@@ -157,6 +158,12 @@ A seat in the dark facing a stage is the easiest place in London to be on your o
 - **St Martin-in-the-Fields, Trafalgar Square.** **Friday lunchtime concerts at 1pm**, often young soloists: **£10, or £20 with fish and chips** in the Café in the Crypt, booked in advance. [The lunchtime concerts page](https://www.stmartin-in-the-fields.org/lunchtime-concerts/) lists the rest.
 
 The [live music venues guide](/articles/best-live-music-venues-london/) covers the gig rooms.
+
+---
+
+## A puzzle game for one
+
+Most escape rooms are priced for a team of two or three at least, but two games take a single player. **Enigma Quests' Escape Arcade in Holborn** (86 Fetter Lane, Chancery Lane) is 30 five-minute challenges over an hour, from **£22 a player**, in units of one to four; the team says many of the games work solo and asks you to check which before you book. **clueQuest's outdoor missions** are phone-led walks, Mission Seven Dials in Covent Garden and Mission SUNSCREEN in the City, priced at **£39 a team starting from a team of one**, which you can pause and finish later. Our [escape rooms in London guide](/articles/escape-rooms-london/) has the details.
 
 ---
 

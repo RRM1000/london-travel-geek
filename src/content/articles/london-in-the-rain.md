@@ -159,6 +159,8 @@ London's two Westfield centres are fully roofed malls.
 
 **Bookshops you can lose an hour in**: **Daunt Books** on Marylebone High Street, with its Edwardian galleried room and books arranged by country rather than genre, and **Persephone Books** in Fitzrovia, reprinting forgotten women writers with endpapers taken from period fabrics.
 
+**An escape room** fills an hour for a group of three to six. clueQuest, Enigma Quests and Mission: Breakout are in King's Cross, Holborn and Camden, and Escape Hunt is on Oxford Street. Prices, ages and group sizes are in our [escape rooms in London guide](/articles/escape-rooms-london/).
+
 **BFI Southbank**'s Mediatheque lets you watch archive film free with no ticket at all; our [independent cinemas guide](/articles/best-cinemas-london/) covers the repertory scene.
 
 ---

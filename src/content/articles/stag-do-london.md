@@ -106,7 +106,7 @@ The karting venue that publishes a price and takes a group in central London is 
 
 ### Games you play rather than watch
 
-**Mission: Breakout in Camden is from £28 a player**, and the room is a disused Underground station, South Kentish Town, shut since 1924. Three to six players a game, three games running at once, so **eighteen people is the ceiling**.
+**Mission: Breakout in Camden is from £28 a player**, and the room is a disused Underground station, South Kentish Town, shut since 1924. Three to six players a game, three games running at once, so **eighteen people is the ceiling**. Our [escape rooms in London guide](/articles/escape-rooms-london/) compares the other operators, including No Escape's horror rooms, at £40 a head, and clueQuest, where a larger group can book identical rooms and race.
 
 **THE CUBE at Canary Wharf is £48.65 to £57.69 a head**, and **it is played in fours in a 2v2 format** — so twelve splits into three pods and you are pooled with strangers if the numbers do not divide.
 

@@ -78,7 +78,7 @@ The ticketed exhibition **[Renoir and Love](https://www.nationalgallery.org.uk/e
 
 *15 John Prince's Street, W1G 0AB · crazy golf · £16 a head after 5pm*
 
-Nine holes of indoor crazy golf with street food and a cocktail bar, which gives a nervous date something to do. A round takes 30 to 40 minutes at peak. **Over-18s only from 6pm**, and **tickets are released two months ahead**, with evening slots selling out. Our [competitive socialising guide](/articles/competitive-socialising-london/) covers the darts, shuffleboard and escape rooms; note that Flight Club takes no booking of fewer than six after 4pm on a Friday.
+Nine holes of indoor crazy golf with street food and a cocktail bar, which gives a nervous date something to do. A round takes 30 to 40 minutes at peak. **Over-18s only from 6pm**, and **tickets are released two months ahead**, with evening slots selling out. Our [competitive socialising guide](/articles/competitive-socialising-london/) covers the darts and shuffleboard, and our [escape rooms in London guide](/articles/escape-rooms-london/) covers the games for two, since several operators charge a pair more each; note that Flight Club takes no booking of fewer than six after 4pm on a Friday.
 
 ### A walk with a pub at the end: Hampstead Heath
 
