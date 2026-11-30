@@ -383,6 +383,9 @@ const DRINK_TYPES = new Set(["happy-hour", "bottomless", "byo"]);
 const DRINK = /\b(cocktails?|beers?|pints?|wines?|spritz(es)?|prosecco|lager|drinks|margaritas?|bubbles|mimosas?|martinis?|negronis?|sake|flights?)\b/i;
 // "Multi-cuisine buffet (Chinese, Indian, Mexican...)" is not a deal on any one of them.
 const MIXED = /multi-cuisine|world buffet|world grill/i;
+// dealLoyalty (the coffee page): a coffee chain's own stamp card, app, cup or birthday reward counts,
+// even when its offer says "drink" and gives no figure.
+const LOYALTY = new Set(["app-reward", "loyalty", "byo", "birthday"]);
 const TOPIC_HEAD = 45;
 const VAGUE_BRANCH = /^(selected|select|participating|some|most|various|\d+ )/i;
 const TOPIC_END = /^(what to know|booking|before you go|before you book|faq|frequently asked|tips for|eating this food well|how to use this|what to do with this|planning a)/i;
@@ -427,7 +430,8 @@ export function topicDeals(data, spec, onPage = { slugs: new Set(), names: new S
   };
   const pick = new Map();
   for (const d of data.live) {
-    if (d.card || d.origin === "page" || !/\d|half[- ]price/i.test(`${d.offer} ${d.price ?? ""}`) || listed(d)) continue;
+    const loyal = spec.dealLoyalty && LOYALTY.has(d.type) && /\bfree\b/i.test(d.offer);
+    if (d.card || d.origin === "page" || !(loyal || /\d|half[- ]price/i.test(`${d.offer} ${d.price ?? ""}`)) || listed(d)) continue;
     const row = d.slug ? rows.get(d.slug) : null;
     if (row && row.Status !== "open") continue;
     // What the deal is about: the offer minus its asides, and only its opening words, so "salmon
@@ -444,7 +448,7 @@ export function topicDeals(data, spec, onPage = { slugs: new Set(), names: new S
       || (spec.dealChains && chainNames.has(venue(d.name)))
       || (!!areas && areas.test(`${d.area ?? ""} ${d.branches ?? ""} ${row?.Area ?? ""}`));
     if (!inOffer && !byVenue) continue;
-    if (AREA_SKIP.has(d.type) && !inOffer) continue;
+    if (AREA_SKIP.has(d.type) && !inOffer && !(spec.dealLoyalty && byVenue)) continue;
     // Found through the restaurant alone, the deal has to be on its food, not its bar.
     if (!inOffer && !spec.dealDrinks && (DRINK_TYPES.has(d.type) || DRINK.test(head))) continue;
     const k = host(d.site) || venue(d.name);

@@ -362,7 +362,10 @@
   },
   {
    "name": "Pret A Manger",
-   "url": "https://www.pret.co.uk/"
+   "url": "https://www.pret.co.uk/",
+   "cuisine": [
+    "coffee"
+   ]
   },
   {
    "name": "Hache",

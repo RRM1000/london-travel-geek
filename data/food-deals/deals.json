@@ -35348,5 +35348,53 @@
   "conditions": "ASK Perks app",
   "endDate": "2027-01-03",
   "quote": "Enjoy 2 for 1 desserts from 28th December until 3rd January."
+ },
+ {
+  "name": "Costa",
+  "slug": null,
+  "site": "https://www.costa.co.uk/",
+  "price": null,
+  "days": null,
+  "times": null,
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.costa.co.uk/costa-club",
+  "checked": "2026-11-30",
+  "type": "app-reward",
+  "offer": "Costa Club: a Bean for every barista-made drink, and every 10 Beans earn a free drink.",
+  "conditions": "Scan the app or card when you pay; free-drink rewards expire three months after they are issued; GB stores only, not Northern Ireland.",
+  "quote": "Every 10 beans earns you a free drink"
+ },
+ {
+  "name": "Costa",
+  "slug": null,
+  "site": "https://www.costa.co.uk/",
+  "price": null,
+  "days": null,
+  "times": null,
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.costa.co.uk/costa-club",
+  "checked": "2026-11-30",
+  "type": "byo",
+  "offer": "Bring a reusable cup and get an extra Bean, so five drinks in a reusable cup earn a free one.",
+  "conditions": "Costa Club members; barista-made drinks, hot or cold.",
+  "quote": "after only five drinks in a reusable cup, you’ll earn one for free!"
+ },
+ {
+  "name": "Costa",
+  "slug": null,
+  "site": "https://www.costa.co.uk/",
+  "price": null,
+  "days": null,
+  "times": null,
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.costa.co.uk/costa-club",
+  "checked": "2026-11-30",
+  "type": "birthday",
+  "offer": "Costa Club members get a free treat from the sweet counter on their birthday.",
+  "conditions": "Needs a date of birth on your account and marketing opt-in; redeem up to seven days after your birthday, no purchase needed.",
+  "quote": "we’ll add a reward for a free treat from our sweet counter to your account in time for your birthday"
  }
 ]

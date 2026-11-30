@@ -19,7 +19,11 @@
       "coffee",
       "coffees",
       "latte",
-      "flat white"
+      "flat white",
+      "barista",
+      "barista-made",
+      "handmade drink",
+      "hot drinks"
     ],
     "dealCuisines": [
       "coffee"
@@ -27,7 +31,8 @@
     "dealStyles": [
       "coffee"
     ],
-    "dealDrinks": true
+    "dealDrinks": true,
+    "dealLoyalty": true
   },
   "best-cocktail-bars-london": {
     "dealLabel": "cocktail",
