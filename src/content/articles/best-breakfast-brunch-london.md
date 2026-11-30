@@ -580,11 +580,11 @@ The format is **mezze you assemble yourself**: dips, flatbreads, small plates an
 
 **[Book for weekends](https://megans.co.uk/bookings/)**, particularly the bottomless sittings, which run to a time limit and fill first. Weekday mornings are walk-in and calm.
 
-### Ottolenghi, five sites
+### Ottolenghi, seven London delis
 
 *£££ · the counter* · Cited by 8 sources · #8 of 25 in Time Out's breakfasts
 
-Deli counters piled with salads and cakes, with shared tables; the Good Food Guide singles out the morning trade. [Islington](https://ottolenghi.co.uk/pages/restaurants/islington), Notting Hill, Spitalfields, Chelsea and Marylebone.
+Deli counters piled with salads and cakes, with shared tables; the Good Food Guide singles out the morning trade. [Islington](https://ottolenghi.co.uk/pages/restaurants/islington), Notting Hill, Spitalfields, Chelsea, Marylebone, Hampstead and Richmond.
 
 The **Middle Eastern breakfast (£12.90)** is the one to have: feta, a fried egg, chopped salad and pita. A bread board of croissant or pain au chocolat runs **£7.90**, and granola with yoghurt and fruit salad **£12.60**.
 
