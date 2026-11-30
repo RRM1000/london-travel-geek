@@ -84,7 +84,7 @@ Hackney has its own share of the commemorative plaques marking where notable peo
 ## Top sights and activities
 
 1. **Broadway Market** — Saturdays 09:00 to 17:00, with a smaller market on Sundays 10:00 to 16:00. A single street of food and produce traders between London Fields and the canal. Go before 11:00.
-2. **London Fields Lido** — A heated 50-metre outdoor pool, open all year including winter. Book a session; it fills fast in summer.
+2. **London Fields Lido** — A heated 50-metre outdoor pool, open all year including winter. Book a session; it fills fast in summer. See our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/) for the other lidos.
 3. **London Fields** — The park itself, with a cricket pitch and barbecues permitted in designated areas.
 4. **Victoria Park** — 213 acres east of the canal, opened in 1845 as London's first public park. Boating lake, deer enclosure and a canal-side pub.
 5. **Regent's Canal towpath** — Runs west to Islington and King's Cross, east to Hackney Wick and the Olympic Park. Flat and traffic-free throughout.

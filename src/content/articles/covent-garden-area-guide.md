@@ -95,6 +95,7 @@ Covent Garden has its own share of the commemorative plaques marking where notab
 6. **St Paul's Church (the Actors' Church)** — The portico where Eliza Doolittle is introduced in *Pygmalion*. The garden behind it is a quiet place to sit.
 7. **Neal Street and Monmouth Street** — The main independent shopping streets, running north from the Piazza to Seven Dials.
 8. **The TKTS booth, Leicester Square** — A five-minute walk south. The only ticket booth in the square actually run by the theatre industry, in the clocktower building on the south side, selling mostly same-day tickets at a discount since 1980. Ignore the lookalike shops nearby trading on the same name. A gated-off section of the square usually means a film premiere that evening; [how to see the stars](/articles/film-premieres-london/) covers the free fan-pen places.
+9. **Oasis Sports Centre** — A heated outdoor pool on Endell Street, listed at 25°C and open through the winter, with an outdoor sauna that is free with your swim. Prices and hours are in our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/).
 
 ![The clocktower building of the official TKTS theatre ticket booth in Leicester Square, with people queuing at the "OFFICIAL LONDON THEATRE TICKET BOOTH" window](../../assets/articles/covent-garden-area-guide/tkts-booth-leicester-square.jpg)
 

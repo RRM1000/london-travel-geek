@@ -242,6 +242,8 @@ National Rail's [Christmas and New Year page](https://www.nationalrail.co.uk/tra
 
 **Eating out.** Set lunches, alcohol-free pubs for Dry January and vegan restaurants for Veganuary are on our [January restaurant deals](/articles/january-restaurant-deals-london/) page.
 
+**Swimming.** The Parliament Hill, Brockwell and London Fields lidos and the Ladies' and Men's ponds on Hampstead Heath stay open all winter; see [outdoor swimming in London](/articles/outdoor-swimming-london/) for hours and prices.
+
 **Crowds.** Schools are back by 4 January, and 1 January is the only bank holiday. The attractions that are open are quietest on weekdays after the first weekend.
 
 **Working out which month suits you best?** [Best time to visit London](/articles/best-time-to-visit-london/) compares January against the rest of the year, and [December's guide](/articles/things-to-do-in-london-in-december/) covers the month before. With children, see [London with children](/articles/london-with-children/).

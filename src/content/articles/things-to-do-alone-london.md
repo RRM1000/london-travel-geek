@@ -191,7 +191,7 @@ A market is built for grazing alone: one stall, one plate, move on. **Borough Ma
 
 ## Swim outdoors all year
 
-Lane swimming needs no partner, and both of these pools stay open through the winter.
+Lane swimming needs no partner, and both of these pools stay open through the winter. Our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/) covers the ponds, the heated lidos and the ones that close in winter.
 
 ### Parliament Hill Lido, Hampstead Heath
 

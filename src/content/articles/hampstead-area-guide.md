@@ -159,6 +159,7 @@ A hamlet inside the Heath itself, near North End: a handful of ivy-covered cotta
 - **[The best beer gardens in London](/articles/best-beer-gardens-london/)** — The Spaniards Inn on the edge of the Heath and The Stag in Belsize Park.
 - **[Christmas pubs in London](/articles/christmas-pubs-london/)** — the Holly Bush, the Spaniards Inn and Highgate's Flask and Wrestlers by the fire, with their Christmas menus and prices.
 - **[Saunas and cold plunges in London](/articles/saunas-cold-plunge-london/)** — Parliament Hill Lido has a winter sauna beside the pool, £7 on top of the swim.
+- **[Outdoor swimming in London](/articles/outdoor-swimming-london/)** — the three ponds and the lido against Brockwell, London Fields and the other pools, with winter hours and prices.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="hampstead-area-guide-walking-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="359535,765419,1242361"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

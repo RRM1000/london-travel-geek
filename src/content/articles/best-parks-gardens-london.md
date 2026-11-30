@@ -264,6 +264,7 @@ It is small - a couple of hours is plenty - and **opening is seasonal**, so chec
 * **London Fields Lido** — a heated 50-metre outdoor pool, open all year.
 * **Brockwell Lido** — a 1937 art deco lido in Herne Hill.
 * **Serpentine Lido**, Hyde Park — summer only, in the middle of the park.
+* Our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/) compares them with Parliament Hill, Charlton, Tooting Bec and the lake at Beckenham Place Park, with winter opening and prices.
 
 ---
 
