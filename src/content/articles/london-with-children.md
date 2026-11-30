@@ -171,6 +171,12 @@ In the basement of County Hall beside the London Eye: fourteen zones over three 
 
 Reedbed, lagoon and marsh in a loop of the Thames at Barnes, made out of four disused Victorian reservoirs and now a national nature reserve. Otters, bitterns, kingfishers and a large collection of ducks, geese and swans, plus pond dipping, adventure play areas and hides you can sit in out of the rain. Allow three hours. **Booked online without Gift Aid it is £17.10 for an adult, £11.12 for a junior aged 3 to 17 and £48.11 for a family of two adults and two children; under-3s are free and parking costs nothing.** Open 364 days a year, 10am to 5.30pm in summer and 4.30pm in winter, last admission an hour before closing.
 
+### Cat cafes, Marylebone and White City
+
+*Entry from £12 · children from 6 at Java Whiskers*
+
+Java Whiskers has a Cat Lounge for children aged 6 and over and a Kitten Lounge for those aged 10 and over, with one adult for every two children aged 6 to 15. Lady Dinah's in Greenwich admits nobody under 12. Prices, rules and the other cafes are in our [cat cafes in London guide](/articles/cat-cafes-london/).
+
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-with-children-sea-life-london-aquarium-tickets" data-gyg-partner-id="WWP7I0R" data-gyg-q="SEA LIFE London Aquarium tickets"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>

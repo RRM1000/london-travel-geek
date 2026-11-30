@@ -98,6 +98,7 @@ Greenwich has its own share of the commemorative plaques marking where notable p
 6. **Greenwich Park and the deer** — 183 acres, London's oldest enclosed royal park, with a wild deer herd in The Wilderness.
 7. **Greenwich Market** — Covered, and open **daily, 10am to 5.30pm**, bank holidays included. Arts, crafts, antiques and food under one roof.
 8. **The Greenwich Foot Tunnel** — An 1902 tiled tunnel under the Thames to the Isle of Dogs. Free, open always, and the classic view back at Greenwich from the far side.
+9. **Lady Dinah's Cat Emporium** — A rescue cat cafe on King William Walk, 143 metres from Cutty Sark DLR. Entry from £12, nobody under 12, closed Monday and Tuesday. Hours, rules and booking are in our [cat cafes in London guide](/articles/cat-cafes-london/).
 
 ![The National Maritime Museum's columned entrance, with two giant white anchors standing either side of the doorway](../../assets/articles/greenwich-area-guide/national-maritime-museum.jpg)
 

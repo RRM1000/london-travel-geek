@@ -41,6 +41,7 @@ faq:
 | **An easy first drink** | Bar Américain, Gordon's Wine Bar | Gordon's takes no reservations |
 | **Something to talk about** | National Gallery Friday Lates | Free; open until 9pm on Fridays |
 | **A game to play** | Swingers West End crazy golf | Over-18s only from 6pm |
+| **Something different** | An adults-only evening with cats at Cat-titude, Clapham | £20, 5:30 to 7pm; [more cat cafes](/articles/cat-cafes-london/) |
 | **Dinner somewhere candlelit** | Bouchon Racine, Andrew Edmunds, Noble Rot | Bouchon Racine is closed on Sundays and Mondays |
 | **A view** | Sky Garden, Horizon 22, the London Eye at dusk | Sky Garden tickets come out on Mondays |
 | **Music** | Ronnie Scott's, Ain't Nothin' But | Ain't Nothin' But takes no bookings |

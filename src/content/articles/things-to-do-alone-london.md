@@ -44,6 +44,7 @@ faq:
 | **Laughs** | Angel Comedy (free), The Comedy Store | Every night at Angel Comedy |
 | **Music** | Ronnie Scott's, Wigmore Hall, St Martin-in-the-Fields | Evenings; Friday lunchtimes at St Martin's |
 | **A puzzle game** | Enigma Quests Escape Arcade, clueQuest outdoor missions | Any day; book the arcade |
+| **Time with cats** | Lady Dinah's, Cat-titude, Java Whiskers, Whiskers & Cream | Book a slot; [cat cafes guide](/articles/cat-cafes-london/) |
 | **Cold water** | Parliament Hill Lido, Brockwell Lido | All year |
 | **A day out of town** | Brighton, Oxford, Cambridge, Windsor | Any day; book trains ahead |
 

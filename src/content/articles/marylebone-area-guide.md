@@ -95,6 +95,7 @@ Marylebone has its own share of the commemorative plaques marking where notable 
 5. **Regent's Park** — Ten minutes north. Queen Mary's rose garden, the boating lake, the open-air theatre and London Zoo at the top.
 6. **Wigmore Hall** — A chamber music hall opened in 1901. Sunday morning coffee concerts are the cheap way in.
 7. **The Sherlock Holmes Museum and Madame Tussauds** — Both on Baker Street, both ticketed, both usually with a queue.
+8. **Java Whiskers** — A cat cafe on Great Portland Street with a Cat Lounge and a Kitten Lounge downstairs. Entry from £12, children from 6. See our [cat cafes in London guide](/articles/cat-cafes-london/).
 
 ![The Sherlock Holmes Museum shopfront on Baker Street, with a costumed Victorian policeman standing outside](../../assets/articles/marylebone-area-guide/sherlock-holmes-museum.jpg)
 

@@ -374,6 +374,10 @@ There is also a **Matcha Masterclass** version, which opens with a guided introd
 
 **From £78 a head, £75 for the vegan version**, served **12.30pm to 5.30pm every day** in The Lounge on the ground floor. Marble Arch is the nearest station. Step-free, **dogs are welcome**, and vegetarian, vegan and halal versions are all made to order — say so when you book.
 
+### With cats
+
+Two [cat cafes](/articles/cat-cafes-london/) serve afternoon tea alongside time with their cats: **Lady Dinah's** in Greenwich (£45 a head over 90 minutes) and **Whiskers & Cream** in Holloway (£35 with a 90-minute session). Lady Dinah's admits nobody under 12.
+
 ### And one that moves
 
 The **Routemaster bus tea** and the **Thames cruise** are both further down, in [afternoon tea that moves](#afternoon-tea-that-moves) — they are the two themed teas where the theme is the view out of the window.
