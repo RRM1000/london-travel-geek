@@ -35,7 +35,12 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 **Brigit's Bakery runs most of London's afternoon tea buses**, on vintage Routemasters, and GetYourGuide also sells a Prosecco bus, a Taylor Swift bus, a glass-roofed restaurant bus and several Christmas buses. They all circle the sights, and none lets you hop off.
 
-> 💡 **The Short Version:** For the classic tour, book **Brigit's Bakery** direct (**from £45 adult, £37 child**, 90 minutes, Victoria Coach Station). For fizz in the price, take the **Prosecco bus** (**£49**, 4.4 from 2,156 reviews). For the highest rating among the buses with over 1,000 reviews, take the **Great British Afternoon Tea Bus Tour** (**£59**, 4.7 from 1,141 reviews). For children, take a Brigit's **Paddington**, **Peppa Pig** or **PAW Patrol** bus (**£48** on GetYourGuide). For a sit-down meal with a glass roof, **Bustronome** (**£75**) runs on Tuesdays, Wednesdays and Thursdays.
+> 💡 **The Short Version.**
+> - **The classic:** **Brigit's Bakery**, booked direct, from £45 adult and £37 child. The tour lasts 90 minutes from Victoria Coach Station.
+> - **With fizz:** the **Prosecco bus**, £49, rated 4.4 from 2,156 reviews.
+> - **The highest rating:** the **Great British Afternoon Tea Bus Tour**, £59, rated 4.7 from 1,141 reviews, the best among the buses with over 1,000 reviews.
+> - **With children:** a Brigit's **Paddington**, **Peppa Pig** or **PAW Patrol** bus, £48 on GetYourGuide.
+> - **A sit-down meal under glass:** **Bustronome**, £75, runs on Tuesdays, Wednesdays and Thursdays.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. No operator paid to be included. GetYourGuide prices are the lowest adult price for the standard option and move with the date. Operator prices are from the operator's own site.
 

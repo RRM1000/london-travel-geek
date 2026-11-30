@@ -29,7 +29,12 @@ faq:
     a: "No. Over Christmas the pub says it is unable to take bookings: bar tables are first come, first served and the restaurant is walk-in only. Go early on a weekday for a table."
 ---
 
-> 💡 **The Short Version:** For decorations, go to [the Churchill Arms](#the-churchill-arms-kensington) in Kensington, its front covered in Christmas trees and lights since 12 November 2026; it takes no bookings over Christmas. In the West End, [the Salisbury](#the-salisbury-covent-garden) and [Mr Fogg's Tavern](#mr-foggs-tavern-covent-garden) are both dressed for December, and [the George](#the-george-southwark) in Southwark puts a tree in London's last galleried coaching-inn yard. For a fire and an old room, head for Hampstead and Highgate: [the Holly Bush](#the-holly-bush), [the Spaniards Inn](#the-spaniards-inn), [the Flask](#the-flask) and [the Wrestlers](#the-wrestlers). Christmas Day lunch in these pubs runs from **£76.95 to £225 a head** and must be booked.
+> 💡 **The Short Version.**
+> - **Decorations:** [the Churchill Arms](#the-churchill-arms-kensington) in Kensington, its front covered in Christmas trees and lights since 12 November 2026. It takes no bookings over Christmas.
+> - **In the West End:** [the Salisbury](#the-salisbury-covent-garden) and [Mr Fogg's Tavern](#mr-foggs-tavern-covent-garden), both dressed for December.
+> - **A galleried yard:** [the George](#the-george-southwark) in Southwark puts a tree in London's last galleried coaching-inn yard.
+> - **A fire and an old room:** Hampstead and Highgate, at [the Holly Bush](#the-holly-bush), [the Spaniards Inn](#the-spaniards-inn), [the Flask](#the-flask) and [the Wrestlers](#the-wrestlers).
+> - **Christmas Day lunch:** £76.95 to £225 a head in these pubs, and it must be booked.
 
 *Prices, menus and opening times are each pub's own for Christmas 2026, as at 19 November 2026.*
 

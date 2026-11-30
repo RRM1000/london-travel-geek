@@ -33,7 +33,12 @@ heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 
 **You can book a London cookery class by the evening, the afternoon or the day, and most end with you eating what you made.** They come from cookery schools with their own kitchens and from smaller studios, and the choice is mostly what you want to cook and whether you want a meal out of it.
 
-> 💡 **The Short Version:** For pasta, **Jamie Oliver Cookery School** has a 2-hour **Pasta Master** at **£75** in Islington or on Oxford Street, and **La Cucina Caldesi** runs a full-day pasta workshop in Marylebone for **£180** with lunch and wine. For an evening with the drink included, **Food at 52** in Clerkenwell is **£145** for about three and a half hours with free-flowing wine, and **Pasta Evangelists** on GetYourGuide is **£50** with unlimited Prosecco. For the cheapest booking, the **scone workshop** near Camden Market is **£29** for an hour. For something British, make **pork pies** (**£60**, 3 hours). To learn a skill in a day, **Leiths** teaches pasta, pastry, fish or knife skills from 10am to 2.30pm for **£210**.
+> 💡 **The Short Version.**
+> - **Pasta:** **Jamie Oliver Cookery School** has a 2-hour Pasta Master at £75 in Islington or on Oxford Street, and **La Cucina Caldesi** runs a full-day pasta workshop in Marylebone for £180, with lunch and wine.
+> - **An evening with the drink included:** **Food at 52** in Clerkenwell, £145 for about three and a half hours with free-flowing wine, or **Pasta Evangelists** on GetYourGuide, £50 with unlimited Prosecco.
+> - **The cheapest:** the **scone workshop** near Camden Market, £29 for an hour.
+> - **Something British:** make **pork pies**, £60 for three hours.
+> - **A skill in a day:** **Leiths** teaches pasta, pastry, fish or knife skills from 10am to 2.30pm for £210.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. Where a school sells its own classes, we link to its page. No operator paid to be included. Prices are the adult price for one place and move with the class.
 

@@ -33,14 +33,12 @@ faq:
 
 An aparthotel, or apartment hotel, is a hotel where the room has a kitchen. Whether that is worth it comes down to **how many nights you are staying and how many of you share the room**.
 
-> 💡 **The Short Version:**
->
+> 💡 **The Short Version.**
 > - **A couple, central, a few nights:** a studio at [Wilde Covent Garden](hotel:wilde-aparthotels-covent-garden), off the Strand, with a hob and a dishwasher, or [Native Mayfair](hotel:native-mayfair) on a mews off Grosvenor Square.
 > - **A family who wants two bedrooms:** [Native King's Wardrobe](hotel:native-kings-wardrobe) by St Paul's (two- and three-bedroom apartments up to 114 m²), [Citadines Trafalgar Square](hotelscom:186465) (a 70 m² two-bedroom that sleeps six) or [SACO Holborn](hotel:saco-holborn) (two-bedrooms from 44 to 80 m²).
 > - **A week or more:** [The Chronicle](hotelscom:978187744) off Fetter Lane, where every suite has a washer-dryer.
 > - **Paying less:** [Staycity Greenwich High Road](hotelscom:448739) or [Native Fulham Broadway](hotel:native-fulham-broadway), outside Zone 1.
->
-> The universal trade is that **nobody cleans daily**: weekly is the standard at every operator here. The format pays for itself around the **third or fourth night**, sooner with children.
+> - **Housekeeping:** nobody cleans daily, and weekly is the standard at every operator here. The format pays for itself around the third or fourth night, sooner with children.
 
 ## Aparthotel, serviced apartment or Airbnb
 

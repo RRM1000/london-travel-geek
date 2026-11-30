@@ -27,7 +27,12 @@ faq:
 
 This guide covers the older, narrower list of British dishes a visitor has usually heard named but never seen — a Scotch egg, a Cornish pasty, a plate of pie and mash — with a place in London to try each one.
 
-> 💡 **The Short Version:** For pie, mash and green parsley liquor, go to **[M Manze](https://www.manze.co.uk/)** on Tower Bridge Road, at the same address since 1902; it closes at 5.45pm Monday to Thursday and 3.45pm on Sundays. Buy a pork pie from **[Mrs King's Pork Pies](https://boroughmarket.org.uk/traders/mrs-kings-pork-pies/)** at Borough Market and a sausage roll or steak bake from any **[Greggs](https://www.greggs.com/)**. Four more dishes sit a short walk apart around Covent Garden and the Strand: steak and kidney pudding at **[Rules](https://rules.co.uk/)**, a lamb-and-beef shepherd's pie at **[The Ivy](https://ivycollection.com/restaurants-near-me/the-ivy-london/the-ivy-west-street-covent-garden/)**, Welsh rarebit at the **[J Sheekey](https://j-sheekey.co.uk/)** bar for about £5, and spotted dick at **[Simpson's-in-the-Strand](https://www.simpsonsinthestrand.co.uk/)**.
+> 💡 **The Short Version.**
+> - **Pie and mash:** **[M Manze](https://www.manze.co.uk/)** on Tower Bridge Road, at the same address since 1902, for pie, mash and green parsley liquor. It closes at 5.45pm Monday to Thursday and 3.45pm on Sundays.
+> - **To take away:** a pork pie from **[Mrs King's Pork Pies](https://boroughmarket.org.uk/traders/mrs-kings-pork-pies/)** at Borough Market, and a sausage roll or steak bake from any **[Greggs](https://www.greggs.com/)**.
+> - **Steak and kidney pudding:** **[Rules](https://rules.co.uk/)** in Covent Garden.
+> - **Shepherd's pie and rarebit:** a lamb-and-beef shepherd's pie at **[The Ivy](https://ivycollection.com/restaurants-near-me/the-ivy-london/the-ivy-west-street-covent-garden/)**, and Welsh rarebit at the **[J Sheekey](https://j-sheekey.co.uk/)** bar for about £5.
+> - **Spotted dick:** **[Simpson's-in-the-Strand](https://www.simpsonsinthestrand.co.uk/)**.
 
 > 🍽️ **At a glance.** Afternoon tea, the full English, the Sunday roast and fish and chips are explained here and linked to their own guides. The rest are covered in full: pie and mash, pork pies, sausage rolls, steak bakes and pasties, the Scotch egg, bangers and mash, steak and kidney pudding, shepherd's and cottage pie, Welsh rarebit, sticky toffee pudding, treacle tart, and spotted dick with sherry trifle.
 

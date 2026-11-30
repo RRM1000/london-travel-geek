@@ -35,7 +35,11 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 **Borough Market is free to walk round and closed on Mondays.** A food tour pays for a guide to the stalls, the history and a meal's worth of tastings in about three hours, and every tour below is bookable on GetYourGuide.
 
-> 💡 **The Short Version:** For a first visit with a guide, take the **Secret Food Tours walk** (**£92**, three hours, 4.8 from 625 reviews). For the cheapest full tour, **Borough Market Food Tour with Local Guide** is **£78** (3½ hours, 4.8 from 28 reviews) and also takes in Leadenhall Market. For sweets only, the **doughnuts and tea tour** is **£67** (two hours, 4.7 from 14 reviews). To go on your own, **come Tuesday to Sunday**, eat in Borough Market Kitchen and read the tips at the end of this page. Monday is the one day the market is shut.
+> 💡 **The Short Version.**
+> - **A first visit with a guide:** the **Secret Food Tours walk**, £92 for three hours, rated 4.8 from 625 reviews.
+> - **The cheapest full tour:** **Borough Market Food Tour with Local Guide**, £78 for 3½ hours, rated 4.8 from 28 reviews. It also takes in Leadenhall Market.
+> - **Sweets only:** the **doughnuts and tea tour**, £67 for two hours, rated 4.7 from 14 reviews.
+> - **On your own:** come Tuesday to Sunday and eat in Borough Market Kitchen. Monday is the one day the market is shut.
 
 > 📘 **Booking and prices.** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. GetYourGuide prices are the lowest adult price for the standard option and move with the date. Operator prices come from the operator's own site.
 

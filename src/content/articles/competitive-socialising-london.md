@@ -25,7 +25,13 @@ faq:
     a: "Typically £10–£20 a head for an hour of play, plus drinks. Escape rooms run £25–£35 per person. Immersive experiences with dinner attached are £50 and up."
 ---
 
-> 💡 **The Short Version:** **Mission: Breakout** is an escape room inside a real abandoned Tube station. **Bounce** is £6 a head. **Fairgame** is 18+ at every hour it opens. **Flight Club** will not take a booking of fewer than six after 4pm on a Friday. **THE CUBE** costs up to £57.69 a head and pairs you with strangers. **Junkyard Golf, Swingers City, Bounce Old Street and Bounce Farringdon have all closed.**
+> 💡 **The Short Version.**
+> - **An escape room in a Tube station:** **Mission: Breakout**, inside a real abandoned station.
+> - **The cheapest:** **Bounce**, £6 a head.
+> - **Adults only:** **Fairgame**, 18+ at every hour it opens.
+> - **Group size:** **Flight Club** will not take a booking of fewer than six after 4pm on a Friday.
+> - **Strangers:** **THE CUBE** costs up to £57.69 a head and pairs you with other people.
+> - **Closed:** Junkyard Golf, Swingers City, Bounce Old Street and Bounce Farringdon.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 

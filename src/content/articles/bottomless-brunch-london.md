@@ -37,7 +37,12 @@ faq:
 
 A bottomless brunch is a fixed price for a food dish plus unlimited drinks inside a set window, and in London that window is usually ninety minutes. Check **when the clock starts, and which drinks "bottomless" covers.** At Flight Club it covers the pizza and not the drinks. At Megan's it covers the drinks and not the food.
 
-> 💡 **The Short Version:** **Big Easy** at around £41.50 buys two hours of unlimited drinks *and* unlimited barbecue. **Las Iguanas** at £39.95 gives you two full hours and a main course. **The Breakfast Club's Mayor's Boozy Brunch** at £45 includes cocktails. **No 32 The Old Town** in Clapham is £39. And **Megan's £25 headline is drinks only**: a main meal is compulsory on top.
+> 💡 **The Short Version.**
+> - **Drinks and barbecue:** **Big Easy**, around £41.50 for two hours of unlimited drinks and unlimited barbecue.
+> - **A main course:** **Las Iguanas**, £39.95 for two full hours and a main.
+> - **Cocktails:** **The Breakfast Club's Mayor's Boozy Brunch**, £45.
+> - **In Clapham:** **No 32 The Old Town**, £39.
+> - **Read the small print:** **Megan's** £25 headline is drinks only, and a main meal is compulsory on top.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 
