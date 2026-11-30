@@ -29,7 +29,7 @@ London does two breakfasts: the **Australian brunch** the city imported around 2
 
 > 💡 **The Short Version.**
 > - **The classic:** **The Wolseley**, a grand café in a 1920s car showroom on Piccadilly, from 7am on weekdays.
-> - **The most cited:** **Dishoom** (14 sources), for the bacon naan roll. Any party size can book before 6pm.
+> - **The most cited:** **Dishoom** (14 sources), for the bacon naan roll. Bookable for breakfast.
 > - **The award winner:** **Hide** in Mayfair, Best Breakfast at the FACT Dining Awards London 2026, looking over Green Park.
 > - **The fry-up:** **E Pellicci** in Bethnal Green, family-run since 1900 and #1 in Time Out's greasy spoons. Closed Sundays.
 > - **Brunch:** **Granger & Co** in Notting Hill for ricotta hotcakes. Walk-in only, so arrive before 10am.
