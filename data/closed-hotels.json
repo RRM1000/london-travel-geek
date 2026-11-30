@@ -37,11 +37,10 @@
       "sheetAction": "name and flag are stale. Marriott is still right at group level; the flag is Autograph Collection. Room count should read 207 bedrooms plus 36 signature suites. Website should be https://stpancraslondon.com/ rather than the marriott.com deep link, which sits behind bot protection."
     },
     "the-megaro": {
-      "what": "Trading, but the stored website is dead. themegarohotel.co.uk returns NXDOMAIN - no DNS at all, confirmed 2026-09-08. The operator is now at themegarocollection.com.",
-      "verified": "2026-09-08",
-      "source": "https://themegarocollection.com/hotels/the-megaro/",
-      "sheetAction": "website -> https://themegarocollection.com/hotels/the-megaro/ ; address -> 1 Belgrove Street, WC1H 8AB.",
-      "roomGrades": "Signature Design Room 20-23 sqm, Megaro Essential 23-30 sqm, Megaro XL 35 sqm, Pop Diva Suite 26-34 sqm, Diesel Corner Suite 34 sqm, Megaro Studio Suite 34 sqm."
+      "closed": true,
+      "what": "The Megaro, 1 Belgrove Street WC1H 8AB, is closed. Confirmed by Rob, 30 November 2026.",
+      "verified": "2026-11-30",
+      "sheetAction": "Mark closed/withdrawn so no page can link it."
     },
     "point-a-kings-cross": {
       "what": "Minor. The website field is the generic brand homepage rather than the property page.",

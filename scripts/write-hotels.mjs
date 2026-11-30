@@ -1500,7 +1500,7 @@ const ROWS = [
     source: "Consensus pass 2026-08-20.",
   },
   {
-    ...base, slug: "the-megaro", name: "The Megaro",
+    ...base, slug: "the-megaro", name: "The Megaro", status: "closed", statusChecked: "2026-11-30",
     propertyType: "boutique", style: "Mural-fronted hotel opposite King's Cross",
     brand: "megaro", chainType: "independent", starRating: "4",
     hood: "King's Cross", borough: "Camden", areaGuide: "kings-cross-area-guide",

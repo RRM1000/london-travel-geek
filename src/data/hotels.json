@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-11",
- "count": 219,
+ "count": 218,
  "hotels": [
   {
    "slug": "astor-hyde-park",
@@ -5096,48 +5096,6 @@
     "design"
    ],
    "website": "https://www.thelostpoet.co.uk/"
-  },
-  {
-   "slug": "the-megaro",
-   "name": "The Megaro",
-   "propertyType": "boutique",
-   "style": "Mural-fronted hotel opposite King's Cross",
-   "brand": "megaro",
-   "chainType": "independent",
-   "starRating": "4",
-   "rooms": "40",
-   "area": "King's Cross",
-   "borough": "Camden",
-   "guide": "kings-cross-area-guide",
-   "zone": "1",
-   "district": "North",
-   "address": "Belgrove Street",
-   "postcode": "WC1H 8AB",
-   "lat": 51.529681,
-   "lng": -0.123613,
-   "priceBand": "£££",
-   "typicalFrom": "About £180",
-   "breakfast": "extra",
-   "roomTypes": "Double, suite",
-   "accessibility": "accessible-rooms",
-   "hasLift": "yes",
-   "airCon": "yes",
-   "luggageStorage": "yes",
-   "whyGo": "A 40-room independent recognisable from the street by the giant graffiti-style mural covering its whole facade, individually designed rooms and about as close to St Pancras as a hotel gets outside the Renaissance itself.",
-   "opNote": "Independent and personally run, which shows in the service compared with the chains nearby. Small enough to book out for a Eurostar-timed stay.",
-   "goodFor": [
-    "couples",
-    "solo",
-    "business"
-   ],
-   "lists": [
-    "design",
-    "best-value"
-   ],
-   "website": "https://themegarohotel.co.uk/",
-   "affiliateUrl": "https://www.anrdoezrs.net/links/101875905/type/dlg/https://uk.hotels.com/ho317515/megaro-hotel-london-united-kingdom/",
-   "affiliateNetwork": "cj",
-   "affiliateMerchant": "Hotels.com"
   },
   {
    "slug": "the-mitre-hampton-court",
