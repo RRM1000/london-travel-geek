@@ -4,7 +4,7 @@ seoTitle: "Board Game Cafes in London: Fees, Games and Booking"
 description: "Ten London board game cafés and tabletop bars with each one's table fee, library size, booking rules and age limits, from Draughts in a Waterloo railway arch to a fantasy tavern in Shoreditch."
 publishedAt: 2026-11-30
 updatedAt: 2026-11-30
-reviewBy: 2027-02-28
+reviewBy: 2027-01-02
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -69,7 +69,7 @@ A restaurant and bar with **over 1,000 games** and staff who teach you the rules
 
 *Draughts in Arch 16 of the Leake Street tunnel, Waterloo. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Draughts,_Waterloo,_SE1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-**Admission is £7.95 off-peak (midweek until 4pm) and £9.95 at peak**, which means midweek from 4pm, all day Saturday and Sunday and bank holidays. From 1 December to 1 January peak price applies at every hour. It covers as many games as you like for up to three hours. Under-12s play free, and 13- to 17-year-olds pay £4 off-peak and £5 at peak. Under-18s must have an adult with them and cannot stay after 9pm. Dogs are allowed.
+**Admission is £7.95 off-peak (midweek until 4pm) and £9.95 at peak**, which means midweek from 4pm, all day Saturday and Sunday and bank holidays. From 1 December 2026 to 1 January 2027 peak price applies at every hour. It covers as many games as you like for up to three hours. Under-12s play free, and 13- to 17-year-olds pay £4 off-peak and £5 at peak. Under-18s must have an adult with them and cannot stay after 9pm. Dogs are allowed.
 
 You cannot bring your own food or drink, and the kitchen serves until 10pm. Groups of 15 or more book by email rather than online. [Book on Draughts' site](https://draughtslondon.com/book/). For a night among strangers, Draughts runs a [fortnightly Monday meetup](/articles/meet-people-london/#draughts-waterloo-board-game-meetup).
 

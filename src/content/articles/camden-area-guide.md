@@ -95,7 +95,7 @@ Camden has its own share of the commemorative plaques marking where notable peop
 5. **The Roundhouse** — A former railway engine shed turned venue, where Pink Floyd, Hendrix and The Doors all played. Still a working music and theatre space.
 6. **The Electric Ballroom and the Dublin Castle** — Two surviving live venues. Madness and Blur played early sets at the small Dublin Castle.
 7. **Regent's Park and London Zoo** — Fifteen minutes south-west along the canal, with the zoo's landmark Snowdon Aviary structure visible from the towpath. It no longer holds birds - it was reimagined as **Monkey Valley** and now houses the zoo's monkeys. Tickets, hours and the daily talks are in our [London Zoo guide](/articles/london-zoo-guide/).
-8. **Mission: Breakout** — Three escape rooms on Kentish Town Road, from £28 a head. The other London operators are in our [escape rooms guide](/articles/escape-rooms-london/).
+8. **Mission: Breakout** — Three escape rooms on Kentish Town Road, from £28 a head. The other London operators are in our [escape rooms guide](/articles/escape-rooms-london/). Rogues Quarter on Queen's Crescent, near Kentish Town West, is a board game café with wargaming tables; see our [board game cafés guide](/articles/board-game-cafes-london/).
 
 ![The Regent's Canal towpath running toward Snowdon Aviary at London Zoo, its metal frame visible over the water](../../assets/articles/camden-area-guide/regents-canal-towpath-zoo.jpg)
 
