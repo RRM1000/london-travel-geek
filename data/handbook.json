@@ -92,9 +92,18 @@
     "Confirm: The Vault at Milroy's still open? Left off for want of an operator site: Mannions Prince Arthur, Army & Navy (karaoke), The Blind Pig, Lost Property Office (speakeasy), Sophocles Bakery, Santorini Bayswater (Greek), Logma (fusion).",
     "Events tab in the Google Sheet: mirror the events.json fixes from ltg-dates-1025 (MCM May 2027, Winter Wonderland price, NYE price, Leicester Sq and Southbank start dates, Kew, Parade, Ideal Christmas Show), or the next export-events.mjs run overwrites them. Also unconfirmed: Primrose Hill 10pm close to 8 Nov, the Banksy piranhas at the London Museum, Kew 3.15pm close from 12 Nov, Uber Boat fares from 1 Nov.",
     "Immersive page: has Sherlock: The Game Is Now closed? Is Arcade Arena open? Christmas Day page: Hard Rock Cafe at Piccadilly Circus or Old Park Lane?",
-    "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ)."
+    "From the trim pass: Club Mexicana's current sites; Tootbus family price; Excess Baggage desk hours (Stansted 24h? Gatwick South 05:00?); Hope Carshalton CAMRA count (7 per its site, guide says 5); Southend contactless limit; Kingsway tram tunnel tour still sold?; EES status on the Brussels page; price bands on the French page (Maison François, French House, Bouchon Racine); Jikoni facts line still shows W1U 3DH (Sheet now 3DJ).",
+    "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-11-30",
+      "what": "Six new niche pages, each linked both ways with its hubs and area guides: escape rooms, vintage shopping, Asian supermarkets, outdoor swimming (lidos and ponds, which stay open in winter), board game cafés and cat cafés (separate pages, separate searches)."
+    },
+    {
+      "date": "2026-11-30",
+      "what": "Deals no longer repeated: entry prose that restated the build's Deal box was cut on 12 guides (coffee chains, chains, ramen, seafood, steak and others). scripts/check-deal-duplicates.mjs finds repeats; CONTENT_GUIDELINES has the rule."
+    },
     {
       "date": "2026-11-30",
       "what": "Database first: CONTENT_GUIDELINES now says every place is looked up in the places table before the web. 233 of the 842 placeholder rows the ranked guides linked to now point at their real database rows (address, status, website), so the weekly recheck covers them; 607 are left for the Google status check."
