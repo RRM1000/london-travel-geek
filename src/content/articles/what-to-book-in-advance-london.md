@@ -70,10 +70,12 @@ These open a new day's tables each day, a set number of days ahead. To get a Fri
 | [Brat](/articles/best-steak-restaurants-london/) | Shoreditch | About three months ahead |  |
 | [Lilibet's](/articles/best-seafood-restaurants-london/) | Mayfair | About three months ahead | £50 a head at dinner for a late cancellation; the oyster and grill counters take walk-ins. |
 | [Luca](/articles/best-italian-restaurants-london/) | Clerkenwell | About three months ahead |  |
+| [Osteria Angelina](/articles/best-fusion-restaurants-london/) | Shoreditch | About three months ahead |  |
 | [River Café](/articles/best-italian-restaurants-london/) | Hammersmith | About three months ahead |  |
 | [Row on 5](/articles/special-occasion-restaurants-london/) | Mayfair | Three months ahead | Deposit per person, refunded only with a month's notice. |
 | [Sketch](/articles/special-occasion-restaurants-london/) | Mayfair | About three months ahead | Book the room you want; the Parlour and the bars are walk-in. |
 | [The Harwood Arms](/articles/best-gastropubs-london/) | Fulham | 90 days ahead | £50 a head for a no-show or a cancellation within 24 hours. |
+| [A. Wong](/articles/best-chinese-east-asian-restaurants-london/) | Victoria | About three months ahead |  |
 | [Mildreds](/articles/best-vegetarian-vegan-restaurants-london/) | Soho and branches | About three months ahead | Some tables at every branch are kept for walk-ins. |
 | [Zylia](/articles/best-greek-restaurants-london/) | Covent Garden | About three months ahead |  |
 | [Duck & Waffle](/articles/best-breakfast-brunch-london/) | City of London | Two months ahead | Open 24 hours; card only. |
@@ -86,12 +88,19 @@ These open a new day's tables each day, a set number of days ahead. To get a Fri
 | [Planque](/articles/best-french-restaurants-london/) | Haggerston | 60 days ahead | £50 a head at dinner for cancelling within 24 hours; some seats kept for walk-ins. |
 | [The French House](/articles/best-gastropubs-london/) | Soho | 60 days ahead | Bookings are for the upstairs dining room; the bar is first come, first served. |
 | [Trishna](/articles/best-indian-restaurants-london/) | Marylebone | About two months ahead |  |
+| [Kismet](/articles/best-middle-eastern-restaurants-london/) | London Bridge | About two months ahead |  |
+| [Impala](/articles/eating-alone-london/) | Soho | 56 days ahead | Tables of up to six at dinner and eight at lunch; walk-ins welcome. |
+| [One Club Row](/articles/best-burgers-london/) | Shoreditch | Eight weeks ahead | Closed Mondays. |
 | [BiBi](/articles/best-indian-restaurants-london/) | Mayfair | About eight weeks ahead | £100 a head at dinner for a change or cancellation within 48 hours. |
 | [Donia](/articles/best-filipino-restaurants-london/) | Soho | 42 days ahead | Up to eight people; closed Mondays. |
 | [Circolo Popolare](/articles/most-instagrammable-restaurants-london/) | Fitzrovia | 31 days ahead | The busiest of the Big Mamma group's London rooms. At the end of November 2026 most evenings in the following fortnight had gone to a request list, so book as soon as the date opens. |
+| [Bouchon Racine](/articles/best-french-restaurants-london/) | Farringdon | 30 days ahead | Tables of up to six online. Cancellations and unlisted tables go by phone (020 7253 3368) between 9am and 11am. |
 | [Oma](/articles/best-greek-restaurants-london/) | Borough | 30 days ahead | £60 a head for cancelling with under 72 hours' notice. |
+| [Kid](https://kid.london/reservations) | Soho | 28 days ahead | Online for tables of up to seven. |
 | [Padella (Shoreditch and Soho)](/articles/best-italian-restaurants-london/) | Shoreditch, Soho | Four weeks ahead | The Borough Market branch takes no bookings: join its virtual queue. |
 | [The Canton Arms](/articles/mothers-day-london/) | Stockwell | Four weeks ahead | Some tables are held back for walk-ins. |
+| [The Dover](https://www.sevenrooms.com/reservations/thedoverrestaurant) | Mayfair | About three weeks ahead for dinner, four for lunch |  |
+| [Trattoria Brutto](/articles/best-italian-restaurants-london/) | Farringdon | Two weeks ahead, with a new day released at 9am every morning | Parties of up to six. |
 
 <!-- /booking-windows:rolling -->
 
