@@ -3,7 +3,7 @@ title: "London Food Deals: 2-for-1, Percentage Off, Student Discounts and Offers
 seoTitle: "London Food Deals 2026: 2-for-1, Discounts & Offers"
 description: "Restaurant offers across London: 2-for-1 deals, percentage-off offers, student and Blue Light discounts, deals for each day of the week, BYO nights, app sign-up rewards and birthday freebies, with the days, times and conditions."
 publishedAt: 2026-11-11
-updatedAt: 2026-11-28
+updatedAt: 2026-11-30
 reviewBy: 2026-12-05
 sites:
   - london
@@ -32,7 +32,7 @@ faq:
   - q: "Can I use a Blue Light Card in London restaurants?"
     a: "Yes. Côte, Frankie & Benny's, Las Iguanas and Yo! Sushi give 20% off, Hard Rock Cafe gives 15% off food and non-alcoholic drinks, and Purezza gives Blue Light workers 15% off a full-size pizza on weekdays."
   - q: "Can I bring my own wine to a London restaurant?"
-    a: "At some. Sheba and Macellaio RC charge no corkage, Tayyabs lets you bring your own bottle, Marie's Café charges £1 a head and The Golden Hind £5 a head. Hawksmoor charges £5 a bottle on Mondays, and Chez Bruce, The Laundry, The Harwood Arms and Dinings SW3 waive corkage on set days."
+    a: "At some. Sheba and Macellaio RC charge no corkage, Marie's Café charges £1 a head and The Golden Hind £5 a head. Hawksmoor charges £5 a bottle on Mondays, and Chez Bruce, The Laundry, The Harwood Arms and Dinings SW3 waive corkage on set days."
 ---
 
 London restaurant offers fall into a few types: two meals for the price of one, a percentage off for a card or ID, a set day of the week, and a reward for signing up. **Each carries a condition, usually an app, an ID or a day, and that condition is what decides whether you get it.**

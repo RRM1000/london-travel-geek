@@ -329,33 +329,6 @@
   }
  },
  {
-  "name": "Chuku's",
-  "slug": "chukus",
-  "site": "https://www.chukuslondon.co.uk/",
-  "type": "all-you-can-eat",
-  "offer": "Bottomless sharing plates: unlimited reorders of selected sharing plates",
-  "price": "£30 per person",
-  "days": "Sun 22 and Sun 29 Nov 2026",
-  "times": "12:00–16:00",
-  "conditions": "Advance booking required; all guests at the table must take part; dine-in only; limited tables; Lamb Ayamase excluded; part of the 10th birthday celebration",
-  "branches": "all",
-  "endDate": "2026-11-29",
-  "sourceUrl": "https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-chukus-10th-birthday",
-  "checked": "2026-11-11",
-  "quote": "For two special Sundays, we're bringing you bottomless sharing plates for only £30 per person.",
-  "show": {
-   "all-you-can-eat-london#every-offer-side-by-side": {
-    "pos": 23,
-    "cells": [
-     "Chuku's, Tottenham",
-     "Nigerian tapas",
-     "£30",
-     "–"
-    ]
-   }
-  }
- },
- {
   "name": "Chutneys",
   "slug": null,
   "site": "https://www.chutneyslondon.com",
@@ -665,15 +638,15 @@
   "site": "https://jimmystheo2.co.uk",
   "type": "all-you-can-eat",
   "offer": "Multi-cuisine buffet (Chinese, Indian, Mexican, Italian, salads, dessert) with live cooking stations; diners can return to the buffet as often as they like",
-  "price": "£17 weekday lunch; £23 Mon-Thu dinner; £25 Friday dinner, Saturday and Sunday",
+  "price": "£18 weekday lunch; £24 Mon-Thu dinner; £26 Friday dinner, Saturday and Sunday",
   "days": "Every day",
   "times": "Lunch Mon-Fri 12:00-16:00; Mon-Thu dinner 16:30-22:00; Fri dinner 16:30-22:30; Sat 12:00-22:30; Sun 12:00-22:00",
   "conditions": "Kids 3 and under free, 10 and under half price. Last seating 45 minutes before closing. Two-hour seating (not applied for arrivals after 14:00 at lunch or 20:00 at dinner). Weekday lunch tables vacated by 16:15. Half-term and school holidays use evening prices all day",
   "branches": "The O2, Greenwich",
   "endDate": null,
   "sourceUrl": "https://jimmystheo2.co.uk/prices/",
-  "checked": "2026-11-22",
-  "quote": "LUNCH Monday to Friday – £17.00 (12:00 pm to 4:00 pm)",
+  "checked": "2026-11-30",
+  "quote": "LUNCH Monday to Friday – £18.00 (12:00 pm to 4:00 pm)",
   "style": "other",
   "area": "North Greenwich",
   "show": {
@@ -682,7 +655,7 @@
     "cells": [
      "Jimmy's World Grill, The O2",
      "World buffet",
-     "£17 weekday lunch, £23–25 dinner",
+     "£18 weekday lunch, £24–26 dinner",
      "2 hours"
     ]
    }
@@ -1082,8 +1055,8 @@
   "branches": "Angel, Queensway, Victoria, West End",
   "endDate": null,
   "sourceUrl": "https://www.preto.co.uk/app/uploads/2026/07/Dinner-Menu-Angel.pdf",
-  "checked": "2026-11-24",
-  "quote": "Everything from the salad bar plus our complete rodizio service. A continuous selection of grilled meats, carved tableside by our passadores.",
+  "checked": "2026-11-30",
+  "quote": "turn your table card to green. That's the signal for our passadores to come to you, carving a continuous selection of meats.",
   "style": "rodizio",
   "area": "Angel",
   "show": {
@@ -1246,35 +1219,6 @@
      "Sushi",
      "£25.80–£27.80",
      "90 minutes"
-    ]
-   }
-  }
- },
- {
-  "name": "Sushi Shimai",
-  "slug": null,
-  "site": "https://sushishimai.co.uk",
-  "type": "all-you-can-eat",
-  "offer": "Evening all-you-can-eat sushi and Japanese buffet",
-  "price": "£26.80 per person; £13.40 per child under 120cm",
-  "days": "Evenings (restaurant closed Mondays)",
-  "times": "Evening; restaurant opens 12:00-15:00 and 18:00-22:30 on days listed",
-  "conditions": "Lunchtime dine-in is 50% off the à la carte menu rather than a buffet",
-  "branches": "Herne Hill (24 Milkwood Road)",
-  "endDate": null,
-  "sourceUrl": "https://sushishimai.co.uk/",
-  "checked": "2026-11-22",
-  "quote": "Evening Time (ALL YOU CAN EAT BUFFET) Only £26.80 Per Person, Child £13.40(under 120cm)",
-  "style": "sushi",
-  "area": "Herne Hill",
-  "show": {
-   "all-you-can-eat-london#every-offer-side-by-side": {
-    "pos": 11,
-    "cells": [
-     "Sushi Shimai, Herne Hill",
-     "Sushi",
-     "£26.80",
-     "–"
     ]
    }
   }
@@ -4939,33 +4883,6 @@
   }
  },
  {
-  "name": "Tayyabs",
-  "slug": "tayyabs",
-  "site": "https://www.tayyabs.co.uk/",
-  "type": "byo",
-  "offer": "Bring your own bottle",
-  "price": null,
-  "days": "daily",
-  "times": null,
-  "conditions": null,
-  "branches": "Fieldgate Street",
-  "endDate": null,
-  "sourceUrl": "https://www.tayyabs.co.uk/",
-  "checked": "2026-11-11",
-  "quote": "Bring your own bottle and enjoy!",
-  "show": {
-   "food-deals-london#bring-your-own-bottle": {
-    "pos": 0,
-    "cells": [
-     "[Tayyabs](https://www.tayyabs.co.uk/)",
-     "Bring your own bottle",
-     "Daily",
-     "Fieldgate Street, Whitechapel"
-    ]
-   }
-  }
- },
- {
   "name": "The Golden Hind",
   "slug": "the-golden-hind",
   "site": "https://www.goldenhindrestaurant.com/?utm_source=Google-Maps&utm_medium=Link-Profile&utm_campaign=social_media",
@@ -5094,40 +5011,6 @@
      "[Be At One](https://www.beatone.co.uk/offers/spicy-saturdays)",
      "Spicy Saturdays: £7 margaritas until 6pm",
      "All bars"
-    ]
-   }
-  }
- },
- {
-  "name": "Brasserie Blanc",
-  "slug": null,
-  "site": "https://brasserieblanc.com/",
-  "type": "day-deal",
-  "offer": "Steak Night: a complimentary bottle of wine to share when two steaks are ordered.",
-  "price": "Bavette £25.95 or fillet £36 per person",
-  "days": "Chancery Lane Friday; Southbank Wednesday; Threadneedle Street Friday",
-  "times": null,
-  "conditions": "Any two steaks.",
-  "branches": "Chancery Lane (Fri), Southbank (Wed), Threadneedle Street (Fri)",
-  "endDate": null,
-  "sourceUrl": "https://brasserieblanc.com/brasseries/chancery-lane/",
-  "checked": "2026-11-12",
-  "quote": "Choose Bavette for £25.95 per person or Fillet at £36 per person, and enjoy a complimentary bottle of wine on us when you order any two steaks.",
-  "show": {
-   "food-deals-london#wednesday": {
-    "pos": 7,
-    "cells": [
-     "[Brasserie Blanc](https://brasserieblanc.com/brasseries/southbank/)",
-     "Steak Night: a free bottle of wine to share with two steaks",
-     "Southbank"
-    ]
-   },
-   "food-deals-london#friday": {
-    "pos": 6,
-    "cells": [
-     "[Brasserie Blanc](https://brasserieblanc.com/brasseries/chancery-lane/)",
-     "Steak Night: a free bottle of wine to share with two steaks",
-     "Chancery Lane, Threadneedle Street"
     ]
    }
   }
@@ -9181,40 +9064,6 @@
   }
  },
  {
-  "name": "Chuku's",
-  "slug": "chukus",
-  "site": "https://www.chukuslondon.co.uk/",
-  "type": "other",
-  "offer": "Free dessert for your table when everyone is dining",
-  "price": "free dessert",
-  "days": "Fri 20, Sat 21, Fri 27 and Sat 28 Nov 2026",
-  "times": null,
-  "conditions": "One dessert per table from the regular dessert menu",
-  "branches": "all",
-  "endDate": "2026-11-28",
-  "sourceUrl": "https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-chukus-10th-birthday",
-  "checked": "2026-11-11",
-  "quote": "One complimentary dessert per table when all guests are dining. Guests can choose any dessert from our regular dessert menu.",
-  "show": {
-   "food-deals-london#friday": {
-    "pos": 5,
-    "cells": [
-     "[Chuku's](https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-chukus-10th-birthday)",
-     "Free dessert for the table when everyone is dining",
-     "Friday 27 November 2026 (also Saturday 28 November); one dessert per table from the regular dessert menu. Tottenham"
-    ]
-   },
-   "food-deals-london#saturday": {
-    "pos": 0,
-    "cells": [
-     "[Chuku's](https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-chukus-10th-birthday)",
-     "Free dessert for the table when everyone is dining",
-     "Saturday 28 November 2026 only; one dessert per table. Tottenham"
-    ]
-   }
-  }
- },
- {
   "name": "Harvester",
   "slug": null,
   "site": "https://www.harvester.co.uk/",
@@ -9776,33 +9625,6 @@
   }
  },
  {
-  "slug": null,
-  "days": null,
-  "times": "Lunchtime",
-  "conditions": "Dine-in; the page gives no further terms",
-  "branches": "Herne Hill (24 Milkwood Road)",
-  "endDate": null,
-  "price": null,
-  "checked": "2026-11-22",
-  "name": "Sushi Shimai (lunch 50% off)",
-  "site": "https://sushishimai.co.uk",
-  "type": "percent-off",
-  "offer": "50% off when eating in at lunchtime",
-  "sourceUrl": "https://sushishimai.co.uk/",
-  "quote": "Lunch Time eat in 50% OFF",
-  "show": {
-   "food-deals-london#percentage-off-deals": {
-    "pos": 5,
-    "cells": [
-     "[Sushi Shimai](https://sushishimai.co.uk/)",
-     "50% off the à la carte menu",
-     "Lunchtime",
-     "Dine-in only. Herne Hill"
-    ]
-   }
-  }
- },
- {
   "name": "The Café at Clifton Nurseries",
   "slug": "clifton-nurseries-cafe",
   "site": "https://www.clifton.co.uk/london-nursery-garden-centre/cafe",
@@ -10095,7 +9917,7 @@
   "branches": "Covent Garden",
   "endDate": null,
   "sourceUrl": "https://cdn.prod.website-files.com/6932dc91bcf2019d2c1c5686/6ac353862435ff11b5fc839a_Henri%20Lunch%20and%20Pre%20theatre%2002.10.2026.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "LUNCH & PRE THEATER SET MENU ... 2 COURSE 29£ 3 COURSE 33£",
   "area": "Covent Garden",
   "show": {
@@ -10524,7 +10346,7 @@
   "branches": "Covent Garden",
   "endDate": null,
   "sourceUrl": "https://town.restaurant/wp-content/uploads/TOWN_QuickDinner-Novweb-7.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "Snack + 2 Courses 32 Snack + 3 Courses 38 ... A QUICK DINNER AVAILABLE FOR PARTIES UP TO 4 GUESTS 17:00-18:00",
   "area": "Covent Garden",
   "show": {
@@ -10577,7 +10399,7 @@
   "branches": "King's Road, Chelsea",
   "endDate": null,
   "sourceUrl": "https://muccisrestaurant.co.uk/menu/kitchen.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "Starters 10 / Italian classics 15 / Pasta 20 / Meat & fish 20",
   "show": {
    "restaurant-deals-london#reliable-mid-range-set-lunches": {
@@ -10603,7 +10425,7 @@
   "branches": "Marylebone",
   "endDate": null,
   "sourceUrl": "https://www.2850.co.uk/wp-content/uploads/2026/11/MB-lunch-winter-26-1.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "2 courses for 19.95 / 3 courses for 25.95",
   "area": "Marylebone",
   "show": {
@@ -10622,15 +10444,15 @@
   "slug": "alain-ducasse-dorchester",
   "site": "https://www.dorchestercollection.com/london/the-dorchester/dining/alain-ducasse-at-the-dorchester",
   "type": "set-menu",
-  "offer": "Festive Lunch Hour Menu: three courses including coffee or tea and mineral water",
+  "offer": "Lunch Hour Menu: three courses including coffee or tea and mineral water",
   "price": "£125",
   "days": null,
   "times": null,
-  "conditions": "Festive set lunch; supplements on scallop and lobster dishes; 15% discretionary service",
+  "conditions": "Supplements on the scallop and lobster dishes; 15% discretionary service",
   "branches": null,
   "endDate": null,
   "sourceUrl": "https://www.dorchestercollection.com/media/hlfkpmlj/the-dorchester-alain-ducasse-at-the-dorchester-festive-set-lunch-menu-september26.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "3-COURSE MENU £125"
  },
  {
@@ -10646,7 +10468,7 @@
   "branches": "St James's",
   "endDate": null,
   "sourceUrl": "https://www.arlington.london/wp-content/uploads/2026/09/Classics-Set-Menu-September-2026-V2-2.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "2 courses 29.00 3 courses 34.00",
   "area": "St James's",
   "show": {
@@ -11591,7 +11413,7 @@
   "branches": "Mayfair",
   "endDate": null,
   "sourceUrl": "https://gattopardo.restaurant/wp-content/uploads/2026/06/Il-Gattopardo-Mayfair-Set-Lunch-Menu.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "IL PRANZETTO / 2 COURSES • £34 / 3 COURSES • £38 / Set Lunch Menu",
   "show": {
    "restaurant-deals-london#mayfair-st-james-s-marylebone-and-fitzrovia": {
@@ -12037,7 +11859,7 @@
   "branches": "Soho",
   "endDate": null,
   "sourceUrl": "https://www.meleepere.co.uk/s/SET-MENU-MELE-september-2026.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "TWO OR THREE COURSE SET MENU £19.50 or £23.50",
   "area": "Soho",
   "show": {
@@ -12377,14 +12199,14 @@
   "conditions": null,
   "branches": "all",
   "endDate": null,
-  "sourceUrl": "https://www.prezzo.co.uk/about/offers/",
-  "checked": "2026-11-11",
-  "quote": "Any Pizza or Pasta and a Drink for £11.95 ... Available Monday to Friday, 12pm–3pm",
+  "sourceUrl": "https://www.prezzo.co.uk/about/lunch/",
+  "checked": "2026-11-30",
+  "quote": "Enjoy any pasta or pizza, plus a drink, all for just £11.95.",
   "show": {
    "restaurant-deals-london#chain-and-mini-chain-set-menus": {
     "pos": 6,
     "cells": [
-     "**[Prezzo](https://www.prezzo.co.uk/about/offers/)**",
+     "**[Prezzo](https://www.prezzo.co.uk/about/lunch/)**",
      "£11.95 any pizza or pasta with a drink",
      "Mon–Fri 12–3pm"
     ]
@@ -13019,7 +12841,7 @@
   "branches": "Kensington",
   "endDate": null,
   "sourceUrl": "http://thehollandkensington.co.uk/wp-content/uploads/2026/11/Set-Lunch-4-11-26.pdf",
-  "checked": "2026-11-24",
+  "checked": "2026-11-30",
   "quote": "Set lunch 2 courses for £18 or 3 for £23",
   "area": "Kensington",
   "show": {
@@ -13536,33 +13358,6 @@
      "2-for-1 cocktails",
      "Monday to Friday, 4pm to 6pm",
      "No substitutions or combined discounts; not on match days at Westfield Stratford. London branches"
-    ]
-   }
-  }
- },
- {
-  "name": "Brasserie Blanc",
-  "slug": null,
-  "site": "https://brasserieblanc.com/",
-  "type": "two-for-one",
-  "offer": "2-for-1 on selected beer, cocktails and soft drinks, with money off bottles of wine.",
-  "price": null,
-  "days": "Sunday to Friday (not Sunday at Chancery Lane or Threadneedle Street)",
-  "times": "5pm to 7pm; until 8pm on Thursdays",
-  "conditions": "While stocks last, when two of the same drink are ordered together.",
-  "branches": "Chancery Lane, Southbank, Threadneedle Street",
-  "endDate": null,
-  "sourceUrl": "https://brasserieblanc.com/happy-hour/",
-  "checked": "2026-11-12",
-  "quote": "Enjoy 2-for-1 on selected beer, cocktails and soft drinks with money off bottles of wine.",
-  "show": {
-   "two-for-one-deals-london#deals": {
-    "pos": 15,
-    "cells": [
-     "[Brasserie Blanc](https://brasserieblanc.com/happy-hour/)",
-     "2-for-1 selected beer, cocktails and soft drinks, money off wine",
-     "Sunday to Friday 5pm to 7pm, Thursday to 8pm; not Sundays at Chancery Lane or Threadneedle Street",
-     "Two of the same drink. Chancery Lane, Southbank, Threadneedle Street"
     ]
    }
   }
@@ -35427,5 +35222,131 @@
    ],
    "venueConditions": "Minimum purchase of one beverage per diner"
   }
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "branches": "all",
+  "sourceUrl": "https://www.askitalian.co.uk/offers/",
+  "checked": "2026-11-30",
+  "times": null,
+  "type": "app-reward",
+  "offer": "£20 off a bill of £50 or more, Sunday to Thursday, via the ASK Perks app",
+  "price": "£20 off £50",
+  "days": "Sunday to Thursday",
+  "conditions": "ASK Perks app; minimum spend £50",
+  "endDate": "2026-12-03",
+  "quote": "Enjoy £20 off the bill when you spend £50 or more this November. It’s available to use Sunday - Thursday until 3rd December."
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "branches": "all",
+  "sourceUrl": "https://www.askitalian.co.uk/offers/",
+  "checked": "2026-11-30",
+  "times": null,
+  "type": "kids-eat-free",
+  "offer": "Kids eat free, 1 to 24 December, via the ASK Perks app",
+  "price": "free",
+  "days": "1–24 December 2026",
+  "conditions": "ASK Perks app offer",
+  "endDate": "2026-12-24",
+  "quote": "Kids Eat Free is BACK for Christmas family feasting. Enjoy from 1st December until 24th December."
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "branches": "all",
+  "sourceUrl": "https://www.askitalian.co.uk/offers/",
+  "checked": "2026-11-30",
+  "times": null,
+  "type": "app-reward",
+  "offer": "A free glass of Prosecco, 7 to 13 December, via the ASK Perks app",
+  "price": "free",
+  "days": "7–13 December 2026",
+  "conditions": "ASK Perks app exclusive",
+  "endDate": "2026-12-13",
+  "quote": "GLASS OF PROSECCO Available from 7th December until 13th December. It’s an ASK Perks rewards app exclusive",
+  "show": {
+   "food-deals-london#a-reward-for-joining": {
+    "pos": 14,
+    "cells": [
+     "[ASK Italian](https://www.askitalian.co.uk/offers/)",
+     "A free glass of Prosecco",
+     "7–13 December 2026; ASK Perks app. All restaurants"
+    ]
+   }
+  }
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "branches": "all",
+  "sourceUrl": "https://www.askitalian.co.uk/offers/",
+  "checked": "2026-11-30",
+  "times": null,
+  "type": "app-reward",
+  "offer": "A free Aperol Sproutz, 14 to 20 December, via the ASK Perks app",
+  "price": "free",
+  "days": "14–20 December 2026",
+  "conditions": "ASK Perks app",
+  "endDate": "2026-12-20",
+  "quote": "Available from 14th December until 20th December on the ASK Perks rewards app.",
+  "show": {
+   "food-deals-london#a-reward-for-joining": {
+    "pos": 14,
+    "cells": [
+     "[ASK Italian](https://www.askitalian.co.uk/offers/)",
+     "A free Aperol Sproutz",
+     "14–20 December 2026; ASK Perks app. All restaurants"
+    ]
+   }
+  }
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "branches": "all",
+  "sourceUrl": "https://www.askitalian.co.uk/offers/",
+  "checked": "2026-11-30",
+  "times": null,
+  "type": "app-reward",
+  "offer": "A free Christmas cocktail (Chocolate Martini, Amaretto Spritz, Spiced Berry Bellini or Spiced Berry Lemonade), 21 to 27 December, via the ASK Perks app",
+  "price": "free",
+  "days": "21–27 December 2026",
+  "conditions": "ASK Perks app",
+  "endDate": "2026-12-27",
+  "quote": "Get a free Christmas cocktail from 21st December to 27th December.",
+  "show": {
+   "food-deals-london#a-reward-for-joining": {
+    "pos": 14,
+    "cells": [
+     "[ASK Italian](https://www.askitalian.co.uk/offers/)",
+     "A free Christmas cocktail",
+     "21–27 December 2026; ASK Perks app. All restaurants"
+    ]
+   }
+  }
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "branches": "all",
+  "sourceUrl": "https://www.askitalian.co.uk/offers/",
+  "checked": "2026-11-30",
+  "times": null,
+  "type": "two-for-one",
+  "offer": "2-for-1 desserts, 28 December to 3 January, via the ASK Perks app",
+  "price": null,
+  "days": "28 December 2026 – 3 January 2027",
+  "conditions": "ASK Perks app",
+  "endDate": "2027-01-03",
+  "quote": "Enjoy 2 for 1 desserts from 28th December until 3rd January."
  }
 ]

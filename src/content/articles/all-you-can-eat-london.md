@@ -3,7 +3,7 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2026: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-11-22
+updatedAt: 2026-11-30
 reviewBy: 2026-12-12
 sites:
   - london
@@ -65,12 +65,6 @@ A [buffet menu of over 100 Japanese dishes](https://www.sushicafe.co.uk/), inclu
 *Chinatown · £24.99 at lunch, £29.99 at dinner · every day, 12pm to 11pm*
 
 [Japanese barbecue and sushi](https://www.highyaki.co.uk/all-you-can-eat), with over 50 dishes unlimited. Lunch runs until 3.30pm and dinner starts at 5pm. The restaurant asks you to order only what you can eat.
-
-### Sushi Shimai, Herne Hill
-
-*Herne Hill · £26.80, £13.40 for children under 120cm · evenings, closed Mondays*
-
-[An evening all-you-can-eat sushi and Japanese buffet](https://sushishimai.co.uk/). Lunch is a different deal: 50% off the à la carte menu, not a buffet.
 
 ### YO! Sushi, Bottomless Belt
 
@@ -280,7 +274,7 @@ An [unlimited pan-Asian buffet](https://www.aromabuffet.co.uk/prices) at West 12
 
 ### Jimmy's World Grill and Bar, The O2
 
-*North Greenwich · £17 weekday lunch, £23 Monday to Thursday dinner, £25 Friday dinner and weekends · 2 hours*
+*North Greenwich · £18 weekday lunch, £24 Monday to Thursday dinner, £26 Friday dinner and weekends · 2 hours*
 
 A [multi-cuisine buffet](https://jimmystheo2.co.uk/prices/) of Chinese, Indian, Mexican and Italian dishes, salads and dessert, with live cooking stations. Children aged 3 and under are free and those 10 and under are half price. The two-hour seating does not apply to arrivals after 2pm at lunch or 8pm at dinner. Weekday lunch tables are vacated by 4.15pm, and half-term and school holidays use evening prices all day.
 
@@ -351,12 +345,6 @@ A [Sunday bottomless brunch](https://bocconcinorestaurant.co.uk/soho/menus/botto
 *Vauxhall · Vauxhall · £50 for two · 60 minutes · Monday to Saturday, 11am to 8pm*
 
 [Bottomless Tacos at Streat Latin](https://www.marketplacefoodhall.com/events/streat-latin-experience-bottomless-tacos): 60 minutes of unlimited chicken, beef, chorizo or jackfruit tacos for two people, each with a welcome Jarritos drink and nachos to share. Tacos arrive three per person at a time, it is dine-in only and late arrivals do not extend the slot. Cancellations are refunded with three or more days' notice. A second site is at St Paul's.
-
-### Chuku's, Tottenham
-
-*Tottenham · Seven Sisters · £30 · Sunday 22 and Sunday 29 November 2026, 12pm to 4pm*
-
-[Bottomless sharing plates](https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-chukus-10th-birthday): unlimited reorders of selected Nigerian tapas plates, as part of the restaurant's 10th birthday. Advance booking is required, the whole table must take part, tables are limited and the Lamb Ayamase is excluded.
 
 ---
 

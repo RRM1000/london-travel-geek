@@ -5,7 +5,7 @@ description: "A 24-hour caff with no front door, Whitechapel lamb chops and a fr
 heroImage: "../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg"
 heroImageAlt: "The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk"
 publishedAt: 2026-06-25
-updatedAt: 2026-10-28
+updatedAt: 2026-11-30
 reviewBy: 2026-11-23
 sites: [london]
 canonicalSite: london
@@ -236,7 +236,6 @@ A large, formal dim sum room on Baker Street that stays open later than most.
 
 * **Check before travelling.** Late opening hours change often.
 * **The Night Tube runs Friday and Saturday only**, on the Victoria, Jubilee, Central, Northern, Piccadilly and Windrush lines. Night buses run every night and go further.
-* **Tayyabs is BYO** and there is an off-licence nearby.
 * **Duck & Waffle needs a booking** even in the middle of the night.
 
 ---

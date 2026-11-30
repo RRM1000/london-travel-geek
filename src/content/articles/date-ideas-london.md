@@ -5,6 +5,7 @@ description: "Where to go on a date in London: first-date bars and Friday galler
 heroImage: "../../assets/articles/date-ideas-london/electric-portobello-lamps.jpg"
 heroImageAlt: "Red leather armchairs at the Electric Cinema on Portobello Road, with a lit lamp on a small round table between each pair, under the auditorium's barrel-vaulted ceiling"
 publishedAt: 2026-11-24
+updatedAt: 2026-11-30
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -264,7 +265,6 @@ Offers as at November 2026, with each operator's conditions:
 | **2-for-1 mains** | The Waterway, Little Venice | Sunday evenings with the free Winter Club card; to 31 March 2027, not in December {until=2027-03-31} |
 | **£29.50 for three courses and a drink** | Manzi's, Soho | Evening theatre menu, daily, with a glass of wine, a beer or a soft drink |
 | **£19.50 for two courses** | Blanchette, Soho | Lunch and pre-theatre, Monday to Saturday; a card is needed to book and no-shows are charged £50 a head |
-| **A free bottle of wine** | Brasserie Blanc, including the Southbank | Steak Night: order two steaks; Wednesdays on the Southbank, Fridays at Chancery Lane and Threadneedle Street |
 
 Our [2-for-1 deals](/articles/two-for-one-deals-london/), [happy hour](/articles/happy-hour-london/) and [set lunch and pre-theatre](/articles/restaurant-deals-london/) guides have every current offer.
 
