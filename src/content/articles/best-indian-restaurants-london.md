@@ -582,3 +582,5 @@ Named by the sources but not written up above.
 - 🍜 **[Soho Area Guide](/articles/soho-area-guide/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
 - ⏱️ **[Three Days in London Itinerary](/articles/three-days-in-london-itinerary/)**
+
+For when bookings open at Gymkhana, BiBi and Trishna, and at London's other hard tables, see [what to book in advance in London](/articles/what-to-book-in-advance-london/).

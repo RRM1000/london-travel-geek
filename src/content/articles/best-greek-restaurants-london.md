@@ -28,7 +28,7 @@ faq:
   - q: "Where can I get cheap Greek food in London?"
     a: "At the souvlaki counters. Suvlaki in Soho does wraps for £9.50 to £10, Agora in Borough Market sells pork souvlaki at £5 a skewer, and Pittagoras in Tooting and Hackney Wick, Tony's Pita in Palmers Green, Ealing and Swiss Cottage, and The Souvlaki in Kingston and East Sheen are wrap counters. For a sit-down meal, Lemonia's three-course set dinner is £29.75 from Monday to Thursday."
   - q: "Do I need to book a Greek restaurant in London?"
-    a: "For Oma, yes: tables are released 30 days ahead. Zylia opens bookings 60 days ahead but keeps some space for walk-ins. Agora is mostly walk-in in the evening, and Lagana and Suzi Tros hold tables back for people who turn up. Tsiakkos & Charcoal and Halepi fill up in the evenings, so book those too."
+    a: "For Oma, yes: tables are released 30 days ahead. Zylia takes bookings about three months ahead but keeps some space for walk-ins. Agora is mostly walk-in in the evening, and Lagana and Suzi Tros hold tables back for people who turn up. Tsiakkos & Charcoal and Halepi fill up in the evenings, so book those too."
   - q: "Which Greek restaurants in London are good for vegetarians?"
     a: "Most of them, because a Greek meze table is built on dips, beans and greens. Mazi and Suzi Tros publish separate vegan menus, Vori marks its gigantes, revithada and dolmadakia as vegan, and Opso's spanakorizo (spinach rice with goat's curd) is a main course in its own right."
 ---
@@ -44,7 +44,7 @@ London's Greek restaurants are two cities. One is the modern Greek dining room: 
 
 ## Booking at a glance
 
-* **Weeks ahead:** Oma (tables released 30 days out), Zylia (bookings open 60 days ahead).
+* **Weeks ahead:** Oma (tables released 30 days out), Zylia (bookable about three months ahead).
 * **A few days:** Kima (a small room), Maza, Opso, Pyro, Mazi, Myrtos, Taverna Ermou, Clio, Vori, and Tsiakkos & Charcoal and Halepi for evenings.
 * **Walk-in friendly:** Agora is mostly walk-in from 5pm to 9.30pm; Lagana and Suzi Tros hold tables back; most of Evi's diners walk in.
 * **By phone or email:** Andy's Taverna (email), Retsina (phone), Daphne (phone).
@@ -257,7 +257,7 @@ Opened in 2026 beside the Arcade food hall by Nick Molyviatis, an Athenian who r
 
 Order Karacostas's mother's **taramosalata** (£7), **sheftalia** (£14) and the **wild prawn saganaki** in a spiced tomato, yoghurt and tahini sauce (£18.50). The milk-fed **lamb shoulder kleftiko** is £58 to share.
 
-**Bookings open 60 days ahead,** but The Infatuation says some space is held back for walk-ins.
+**Tables are bookable about three months ahead,** but The Infatuation says some space is held back for walk-ins.
 
 ### Taverna Ermou, Marylebone — an Athens taverna's London branch
 

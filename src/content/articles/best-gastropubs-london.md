@@ -438,3 +438,5 @@ Named by five or six sources each, without a full entry here.
 - 🍷 **[The Best Wine Bars in London](/articles/best-wine-bars-london/)**
 - 🍺 **[The Best Beer Gardens in London](/articles/best-beer-gardens-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
+
+For the day bookings open at The Devonshire, The Harwood Arms and London's other hard tables, see [what to book in advance in London](/articles/what-to-book-in-advance-london/).

@@ -346,3 +346,5 @@ A starred restaurant's lunch is the same kitchen and room as dinner for less.
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🛍️ **[Mayfair Area Guide](/articles/mayfair-area-guide/)**
 - 🎭 **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**
+
+For the day bookings open at each of the hardest tables, see [what to book in advance in London](/articles/what-to-book-in-advance-london/).

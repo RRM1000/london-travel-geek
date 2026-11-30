@@ -22,7 +22,7 @@ faq:
   - q: "Is Indian food the best value for vegetarians in London?"
     a: "Yes. South Indian and Gujarati cooking is vegetarian by tradition rather than by adaptation, so it is neither a compromise nor a premium. Rasa, Saravanaa Bhavan, Diwana and the Borough Market stalls all come in well under £20."
   - q: "Do I need to book vegan restaurants in London?"
-    a: "Plates takes months and Tofu Vegan books weeks ahead on Upper Street. Almost everything else here is walk-in or a few days out. Mildreds does not take bookings at every site."
+    a: "Plates takes months and Tofu Vegan books weeks ahead on Upper Street. Almost everything else here is walk-in or a few days out. Mildreds takes bookings at every branch and keeps some tables back for walk-ins."
 ---
 
 London's vegetarian and vegan restaurants run from a Michelin-starred tasting menu to a lunchtime thali buffet on Drummond Street under £15.

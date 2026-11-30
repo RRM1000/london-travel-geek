@@ -167,3 +167,5 @@ We run a **[dedicated London theatre site](https://www.londontheatregeek.co.uk/)
 - 🍽️ **[Where to Eat in London](/articles/eat-in-london-guide/)**
 - 🏛️ **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**
 - 🌉 **[South Bank Area Guide](/articles/south-bank-area-guide/)**
+
+For the restaurants and sights that also need booking ahead, see [what to book in advance in London](/articles/what-to-book-in-advance-london/).

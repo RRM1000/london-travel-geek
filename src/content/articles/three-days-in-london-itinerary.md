@@ -279,6 +279,8 @@ For maximum walking, base yourself in [Covent Garden](/articles/covent-garden-ar
 
 For the planning around the itinerary, from the airport to where to stay, see the [London travel guide](/articles/london-travel-guide/).
 
+Before you fly, check [what to book in advance in London](/articles/what-to-book-in-advance-london/).
+
 ---
 
 *Walking times are TfL's. Attractions close for ceremonies and services at short notice, and hours move around public holidays.*

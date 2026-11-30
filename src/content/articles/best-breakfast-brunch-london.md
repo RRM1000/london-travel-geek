@@ -174,7 +174,7 @@ A brasserie at **34 Duke Street** with a bar à vins, and a deli counter that op
 
 The breakfast menu has **French toast with vanilla and hazelnut chocolate (£18)**, a **jambon blanc sandwich** with fried eggs, potato rösti and gruyère (£16), eggs Benedict, Royale and Florentine, and porridge with dates, banana and cocoa nibs. Caviar can be added to scrambled eggs.
 
-**Breakfast bookings open two months ahead**, and the terrace and Frank's bar take none ([the venue's site](https://www.maisonfrancois.london/)).
+**Bookings open two months ahead**, breakfast included, and the terrace and Frank's bar take none ([the venue's site](https://www.maisonfrancois.london/)).
 
 ### Pavyllon, Mayfair
 

@@ -22,7 +22,7 @@ faq:
   - q: "Where do I get Korean fried chicken in London?"
     a: "New Malden, if you are serious about it — Chick and Beers, Tongdak and Imone are all within a short walk of each other in London's Korean quarter, out on the south-western edge of the city. In the centre, CheeMc has branches in Elephant and Castle and Soho, and sells its chicken in seven seasonings including a honey butter powder."
   - q: "Do you need to book for fried chicken in London?"
-    a: "Almost never: most of this list is counter service, takeaway or a queue, and BAO Soho on Lexington Street is walk-ins only. The exceptions are Coqfighter and Kricket, which take bookings, and Normah's in Queensway Market, which releases bookings in monthly batches."
+    a: "Almost never: most of this list is counter service, takeaway or a queue, and BAO Soho on Lexington Street is walk-ins only. The exceptions are Coqfighter and Kricket, which take bookings."
   - q: "What is a chicken shop, and are the chains worth it?"
     a: "A chicken shop is the London high-street institution: fried chicken and chips, sold cheap, usually open late. Morley's is the one the serious sources actually name — it started in south London and now runs from Edmonton to Brick Lane, and its spicy wings cost under a pound each. The international chains appear in the videos and on none of the editorial lists."
   - q: "Is Chick'N'Sours still open?"
@@ -53,7 +53,7 @@ Britain's only judged fried chicken competition ran for the first time in Januar
 | **North London** | Chick King (Tottenham) |
 | **South London** | Morley's (everywhere), Maureen's (Brixton) |
 | **New Malden** | Chick and Beers, Tongdak, Imone |
-| **West & north-west** | Normah's (Queensway), The Best Broasted (Willesden) |
+| **West & north-west** | The Best Broasted (Willesden) |
 
 **Price guide:** **£** under £15 a head · **££** £15–£30 · **£££** £35+.
 
@@ -211,7 +211,7 @@ Fried chicken in London means at least six different things.
 
 **South Asian.** **Kricket** in Soho does Keralan fried chicken — thighs marinated in tandoori spices then rolled in masala, flour and buttermilk, served with pickled mooli and curry-leaf mayonnaise. It is a small restaurant that takes bookings.
 
-**Levantine and Malaysian.** **The Best Broasted** in Willesden Green does Syrian broasted chicken with toum, pickles and chips. **Normah's** in Queensway Market does lightly spiced Malaysian wings — **and releases bookings in monthly batches**.
+**Levantine.** **The Best Broasted** in Willesden Green does Syrian broasted chicken with toum, pickles and chips.
 
 ---
 
@@ -219,7 +219,7 @@ Fried chicken in London means at least six different things.
 
 ## What to know
 
-**Almost none of this needs booking**: the list is counters, takeaways and queues, and Bao is walk-ins only. The exceptions are Coqfighter and Kricket, which take bookings, and Normah's, which releases them in monthly batches.
+**Almost none of this needs booking**: the list is counters, takeaways and queues, and Bao is walk-ins only. The exceptions are Coqfighter and Kricket, which take bookings.
 
 **Two venues named in the sources have closed:** Sichuan Fry in Hackney and Kaieteur Kitchen in Elephant and Castle.
 
