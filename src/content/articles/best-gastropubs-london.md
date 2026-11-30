@@ -9,7 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_H
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-14
-updatedAt: 2026-10-26
+updatedAt: 2026-11-30
+lastFullCheck: 2026-11-30
 fullCheckMonths: 3
 reviewBy: 2027-01-05
 sites: [london]
@@ -23,11 +24,11 @@ faq:
   - q: "Does any London pub have a Michelin star?"
     a: "One. The Harwood Arms in Fulham holds a Michelin star, and Michelin describes it as London's only Michelin-starred pub. The Hero in Maida Vale holds a Bib Gourmand, Michelin's award for good cooking at a moderate price."
   - q: "Which London gastropubs don't take bookings?"
-    a: "The Audley in Mayfair is walk-ins only. The Devonshire's downstairs pub and roof terrace are walk-in only, though its upstairs restaurant books. The Knave of Clubs in Shoreditch takes bookings at lunch only, and every evening table is first come, first served. The Eagle in Farringdon only books tables for five to ten people, by phone."
+    a: "The Audley in Mayfair is walk-ins only, and takes cards, not cash. The Devonshire's downstairs pub and roof terrace are walk-in only, though its upstairs restaurant books. The Guinea's pub is walk-ins only too, though its restaurant books. The Eagle in Farringdon only books tables for five to ten people, by phone."
   - q: "Which London gastropubs are closed on Mondays?"
     a: "The Marksman, The Waterman's Arms, The Baring, The Clarence Tavern, The Compton Arms, The Kerfield Arms and The Princess of Shoreditch are all closed on Mondays. The Canton Arms opens its bar on Monday evening but serves no food."
   - q: "What is the cheapest way to eat at a top London gastropub?"
-    a: "Go at lunch on a weekday. The Hero in Maida Vale serves a set lunch Monday to Friday at £25 for two courses or £29 for three. At The Knave of Clubs, the fried chicken is £10 and the Cuban toastie £14. At The Devonshire, the downstairs bar serves snacks and toasties without a booking."
+    a: "Go at lunch on a weekday. The Hero in Maida Vale serves a set lunch Monday to Friday at £25 for two courses or £29 for three. At The Knave of Clubs, the fried chicken is £10 and the Merguez Scotch egg £9. At The Clarence Tavern, the midweek set menu is £21 for two courses or £24 for three. At The Devonshire, the downstairs pub serves bar snacks without a booking."
   - q: "What was the first gastropub?"
     a: "The Eagle on Farringdon Road, which opened in 1991 and is widely credited as the pub that started the gastropub. It still cooks from a blackboard behind the bar that changes daily."
 ---
@@ -38,9 +39,9 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 > - **The most cited:** **The Devonshire** in Soho (17 sources), Gastropub of the Year at the National Restaurant Awards in June 2026. The pub and roof terrace take no bookings.
 > - **The Michelin star:** **The Harwood Arms** in Fulham, London's only Michelin-starred pub. Two courses are £64, and lunch is Friday and Saturday only.
 > - **The set lunch:** **The Hero** in Maida Vale (15 sources), a Bib Gourmand with two courses for £25, Monday to Friday.
-> - **Time Out's number one:** **The Camberwell Arms** (13 sources), cooking over charcoal.
-> - **The Evening Standard's number one:** **The French House** in Soho. Reservations open 60 days ahead, and there is no Sunday service.
-> - **No bookings:** **The Audley** in Mayfair is walk-ins only, from 11am every day.
+> - **Time Out's number one:** **The Camberwell Arms** (13 sources), a restaurant inside a nineteenth-century pub in Camberwell.
+> - **The Evening Standard's number one:** **The French House** in Soho. Reservations open 60 days ahead, and the restaurant is closed on Sunday.
+> - **No bookings:** **The Audley** in Mayfair is walk-ins only and no cash, from 11am every day.
 
 > 📊 **The evidence behind this guide.**
 > **30 independent sources carrying 431 citations** across **126 named venues**. **65 are named by two or more sources; 27 are on a judged list.**
@@ -70,8 +71,8 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 | --- | --- |
 | **Weeks** | The Devonshire's restaurant, The Harwood Arms (opens 90 days ahead), The French House (60 days, card required), The Baring |
 | **A few days to a week** | The Hero, The Parakeet (30 days), Anchor & Hope (30 days), The Clarence Tavern, The Red Lion & Sun |
-| **Book, but tables are held back** | Canton Arms and The Waterman's Arms both keep tables for walk-ins |
-| **Walk-in only** | The Audley, The Devonshire's pub and roof terrace, The Knave of Clubs in the evening, The Guinea's pub, The Eagle for tables under five |
+| **Book, but tables are held back** | Canton Arms, The Waterman's Arms and The Knave of Clubs all keep tables for walk-ins |
+| **Walk-in only** | The Audley, The Devonshire's pub and roof terrace, The Guinea's pub, The Eagle for tables under five |
 
 The real cost at the walk-ins is the wait. At The Devonshire and The Audley, arrive at opening or mid-afternoon.
 
@@ -91,7 +92,7 @@ Two businesses in one building. **Downstairs is a pub run by Oisin Rogers**, who
 
 It was named **Gastropub of the Year at the National Restaurant Awards in June 2026**, where it also placed 18th in the UK Top 100, and it is on Michelin's list of London's best dining pubs. Five video creators have filmed it, more than any other pub here.
 
-**How to get in:** the restaurant books online, with à la carte bookings opening every Thursday at 10.30am for three weeks ahead. The pub downstairs takes no bookings at all, drinks or snacks, and **the roof terrace is walk-in only**, which on a dry day is the realistic way in. Sunday lunch, 12pm to 4pm, is a Sunday lunch menu only.
+**How to get in:** the restaurant books online, with à la carte bookings opening every Thursday at 10.30am for three weeks ahead. The pub downstairs takes no bookings at all, drinks or snacks, and **the roof terrace is walk-in only**, which on a dry day is the realistic way in. Sunday lunch, 12pm to 4pm, is a Sunday lunch menu only; the à la carte returns from 4.15pm.
 
 ### The Camberwell Arms — Time Out's number one
 
@@ -103,7 +104,7 @@ It was named **Gastropub of the Year at the National Restaurant Awards in June 2
 
 **Time Out ranks it first in London; the award puts it 60th, on the extended list rather than the Top 50.** Thirteen sources name it, which is more than name several pubs the award ranks higher.
 
-It cooks over a **charcoal fire** and makes its own charcuterie, bread and ice cream. Time Out picks out the pork loin chop with red cabbage, beer onions on toast with aged Gruyère, and crispy fried pig's head with piccalilli. Blackboards, scrubbed tables and an open kitchen.
+A neighbourhood restaurant inside a nineteenth-century pub, set up in 2014 by chef director Mike Davies, with the bread, ice cream, pickles and smoked fish all made in-house. Time Out picks out the pork loin chop with red cabbage, beer onions on toast with aged Gruyère, and crispy fried pig's head with piccalilli. Blackboards, scrubbed tables and an open kitchen.
 
 A ten-minute walk from Denmark Hill station, on Camberwell Church Street.
 
@@ -115,9 +116,9 @@ A ten-minute walk from Denmark Hill station, on Camberwell Church Street.
 
 *The French House, upstairs.*
 
-Downstairs is a Soho pub that **still serves beer only in halves**. Up the creaking stairs is a tiny red-walled dining room where chef **Neil Borthwick** cooks French bistro food: terrine, steak, goat's cheese on toast with confit garlic, and a Paris-Brest Hot Dinners tells you to save room for.
+Downstairs is a Soho pub that **still serves beer only in halves**. Upstairs is a tiny dining room serving French bistro food, on a menu that changes daily: terrine, steak, goat's cheese on toast with confit garlic, and a Paris-Brest Hot Dinners tells you to save room for.
 
-**The dining room is the hard part.** It seats so few that it runs two sittings a service, takes groups of six at most, needs a card to hold the booking and charges for late cancellation. Reservations open 60 days ahead. **It serves lunch and dinner Monday to Saturday only — no Sunday.** The bar takes no bookings at all.
+**The dining room is the hard part.** It seats so few that it runs two sittings a service, takes groups of six at most, needs a card to hold the booking and charges for late cancellation. Reservations open 60 days ahead. **It serves lunch (noon to 3pm) and dinner (6pm to 9.30pm) Monday to Saturday only — no Sunday.** The bar takes no bookings at all.
 
 ### The Red Lion & Sun, Highgate — third in the country, and easier to book
 
@@ -143,7 +144,7 @@ Landlord Heath Ball runs it with a wine list Hot Dinners calls legendary, and **
 
 The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has been a director since 2009, and head chef Josh Cutress came from there too. **Game is the menu**: the **venison Scotch egg** is the thing to order at the bar, and Time Out's pick in the dining room was roast muntjac with celeriac and pickled pear. On a backstreet off Fulham Broadway.
 
-**Two courses are £64, three £79.** Reservations open 90 days ahead, and **lunch is only on Friday and Saturday**; dinner runs Monday to Saturday, and Sunday brings a roast menu from noon to 8.15pm. You can bring one bottle of wine per person, at £40 corkage.
+**Two courses are £64, three £79.** Reservations open 90 days ahead, and **lunch is only on Friday and Saturday**; dinner runs Monday to Saturday, and Sunday brings a roast menu from noon to 8.15pm. Lunch is also served on Thursday 3, 10 and 17 December 2026. It is closed from 24 to 26 December 2026 and reopens at 4pm on 27 December, and New Year's Eve is a three-course menu at £120. The largest table seats eight, and a card is needed to book. You can bring one bottle of wine per person, at £40 corkage.
 
 ---
 
@@ -151,7 +152,7 @@ The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has 
 
 ## Also strongly backed
 
-### The Hero, Maida Vale — four floors, a Bib Gourmand and a £25 set lunch
+### The Hero, Maida Vale — a Bib Gourmand and a £25 set lunch
 
 *££ · Warwick Avenue · Cited by 15 sources · Michelin Bib Gourmand · #24, Estrella Damm Top 50 Gastropubs 2026 · #16 of 20, Time Out · #17 of 50, Evening Standard · [the pub's site](https://theherow9.com/)*
 
@@ -159,9 +160,9 @@ The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has 
 
 *The ground-floor bar at The Hero.*
 
-**The second most-cited pub in this guide.** A proper pub with fires on the ground floor, a dining room on the first, a grill room and a cocktail bar above, from the group behind The Pelican, The Hart and The Fat Badger.
+**The second most-cited pub in this guide.** A pub on the ground floor, The Grill Room on the first floor cooking meat and fish over an open fire, and The Library cocktail bar on the floors above, from the group behind The Pelican, The Hart and The Fat Badger. It is open noon to 11.30pm Monday to Thursday, to midnight on Friday and Saturday, and to 10pm on Sunday.
 
-Michelin's inspectors mention the chicken and leek pie and the ham, egg and chips downstairs. There is always a pie on.
+Michelin's inspectors mention the chicken and leek pie and the ham, egg and chips downstairs. Pies on the menu include a pork pie with piccalilli at £9 and a chicken and tarragon pie at £56.
 
 **Set lunch:** Monday to Friday, noon to 3pm, **two courses £25 or three for £29**.
 
@@ -185,9 +186,9 @@ Chef-owners **Tom Harris and Jon Rotheram came from St John**, and the plain Bri
 
 *The Sunday roast at The Parakeet.*
 
-A pub at the front and a dining room at the back. Chef **Ben Allen, previously at Brat**, runs a kitchen built around **wood fire**. Hot Dinners rates the steaks and the whole-cooked fish, and the Sunday roast comes off the same fire.
+A pub at the front and a dining room at the back. Chef **Ben Allen, previously at Brat**, runs a kitchen built around **cooking over flame**. Hot Dinners rates the steaks and the whole-cooked fish, and the dining room serves a roast menu all day on Sunday.
 
-Dining tables open **30 days ahead**, and you can book a table in the drinks area too, which most pubs here won't do. A minute from Kentish Town station.
+Dining tables open **30 days ahead**. The dining room serves dinner Monday to Saturday (from 6pm Monday to Thursday, 5.30pm on Friday and Saturday), lunch on Saturday and Sunday, and the pub is open noon to midnight Monday to Saturday. A minute from Kentish Town station.
 
 ### The Cadogan Arms, Chelsea — the award-winning restoration
 
@@ -221,7 +222,7 @@ The workaround is the bar: you can walk in for a drink and **the Dexter cheesebu
 
 *Inside The Audley.*
 
-**Walk-ins only, no reservations, seven days a week from 11am.** A ground-floor pub below the Mount St. Restaurant, with a menu from the same kitchen: a London rarebit, a prawn Marie Rose sandwich, chicken, ham and leek pie, and executive chef Jamie Shears' **Mount St. lobster pie**.
+**Walk-ins only, no reservations, no cash, seven days a week from 11am.** A ground-floor pub below the Mount St. Restaurant, with a menu from the same kitchen: a London rarebit, a prawn Marie Rose sandwich, chicken, ham and leek pie, and executive chef Jamie Shears' **Mount St. lobster pie**.
 
 Food runs noon to 10pm, and to 9pm on Sundays. Harrison Webb included it in his film on London's most expensive pubs.
 
@@ -233,7 +234,7 @@ Food runs noon to 10pm, and to 9pm on Sundays. Harrison Webb included it in his 
 
 *The balcony at The Waterman's Arms.*
 
-The Evening Standard ranks it second in London. Hot Dinners points to **a balcony over the Thames** on a summer day; it has six tables for two, first come first served. The kitchen does whole-animal butchery and cooks on a spit — **piri-piri chicken for two, £50** — alongside plates like celeriac fritters with crab.
+The Evening Standard ranks it second in London. Hot Dinners points to **a balcony over the Thames** on a summer day; it has six tables for two, first come first served. The kitchen does whole-animal butchery and cooks on a spit — **piri-piri chicken for two, £50 on the November 2026 menu** — alongside plates like celeriac fritters with crab.
 
 **Closed Monday. Tuesday and Wednesday it opens at 5.30pm, and on Sunday it closes at 6pm.** It keeps some tables for walk-ins, and children are welcome until 7pm. Same team as The Shaston Arms in Soho.
 
@@ -247,7 +248,7 @@ The Evening Standard ranks it second in London. Hot Dinners points to **a balcon
 
 On The Cut, a few doors from the Young Vic. The menu is European, **vitello tonnato one day, potted shrimps on toast the next**, with puddings Hot Dinners rates. The same team later opened The Clarence Tavern.
 
-**It takes reservations, 30 days in advance.** The pub opens at 4pm on Monday and Tuesday and closes at 5pm on Sunday, and it shuts for its annual holiday from 20 December to 4 January.
+**It takes reservations, 30 days in advance.** The pub opens at 4pm on Monday and Tuesday and closes at 5pm on Sunday, and it closes after lunch on 20 December 2026 and reopens for dinner on 4 January 2027.
 
 ### The Pelican, Notting Hill — the steak that went viral
 
@@ -257,7 +258,7 @@ On The Cut, a few doors from the Young Vic. The menu is European, **vitello tonn
 
 *Small plates at The Pelican.*
 
-A backstreet pub on All Saints Road, and the sibling of The Hero. Secret London calls the room a Scandi take on a British pub, and it runs a small-plates menu built on local produce, with film nights and life drawing.
+A backstreet pub on All Saints Road, and the sibling of The Hero. Secret London calls the room a Scandi take on a British pub, and it runs a menu of small plates, mains and bar snacks, with life-drawing nights.
 
 The most-watched video in this guide is here: **a TikTok of The Pelican's steak with 1.8 million views**. Open until midnight Monday to Saturday.
 
@@ -269,19 +270,19 @@ The most-watched video in this guide is here: **a TikTok of The Pelican's steak 
 
 *Canton Arms, Stockwell. Photo: [Ewan Munro](https://commons.wikimedia.org/wiki/File:Canton_Arms,_South_Lambeth,_SW8_(3838932573).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-An old South Lambeth boozer **ranked eleventh in the country**. The menu changes daily: Dexter beef bourguignon, and whole Salt Marsh lamb shoulders to share at the weekend.
+An old South Lambeth boozer **ranked eleventh in the country**. The menu is written daily, with big pots to share such as beef shin bourguignon and a seven-hour Salt Marsh lamb shoulder.
 
-**It holds some tables back for walk-ins**, so you can try your luck. But the kitchen is **closed all day Monday and on Sunday evening** — the bar stays open.
+**It holds some tables back for walk-ins**, so you can try your luck. But the kitchen is **closed all day Monday and on Sunday evening** — the bar stays open. Bookings open four weeks ahead. The pub closes after lunch on 23 December 2026 and reopens on 5 January 2027.
 
 ### The Drapers Arms, Islington — a pie that funds a charity
 
-*££ · Highbury & Islington · Cited by 8 sources · #14 of 20, Time Out · #14 of 50, Evening Standard · #67, Estrella Damm extended list (51–100) · [book a table](http://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308)*
+*££ · Highbury & Islington · Cited by 8 sources · #14 of 20, Time Out · #14 of 50, Evening Standard · #67, Estrella Damm extended list (51–100) · [book a table](https://www.opentable.co.uk/the-drapers-arms-reservations-london?restref=53308)*
 
 ![The Drapers Arms on a Barnsbury street at night, its Freehouse and Dining Room signs lit above the windows](../../assets/articles/best-gastropubs-london/drapers-arms-islington.jpg)
 
-A Barnsbury pub with a garden and a private dining room, run by landlord **Nick Gibson**, whose wine list has won awards. There is **always a pie on, and it raises money for Action Against Hunger**. Hot Dinners says it is particularly good for fish and vegetarian dishes.
+A Barnsbury pub with a garden and a private dining room, run by landlord **Nick Gibson**. There is **a pie on the menu, and £1 from each goes to Action Against Hunger**. Hot Dinners says it is particularly good for fish and vegetarian dishes.
 
-It sits on a quiet residential street, 13 minutes' walk from Highbury & Islington.
+It sits on a quiet residential street, a short walk from Caledonian Road & Barnsbury station, with the kitchen open noon to 3pm and 6pm to 10.30pm Monday to Saturday and noon to 8.30pm on Sunday.
 
 ### The Baring, Islington — more restaurant than pub
 
@@ -293,7 +294,7 @@ It sits on a quiet residential street, 13 minutes' walk from Highbury & Islingto
 
 **Closed Monday**, and on Sunday it closes at 6pm with food until 4pm. Book ahead for weekends.
 
-### The Knave of Clubs, Shoreditch — rotisserie chicken, and walk-in evenings
+### The Knave of Clubs, Shoreditch — rotisserie chicken, and walk-ins welcome
 
 *££ · Shoreditch High Street · Cited by 8 sources · #43, Estrella Damm Top 50 Gastropubs 2026 · [book lunch](https://www.theknaveofclubs.co.uk/reservations)*
 
@@ -301,9 +302,9 @@ It sits on a quiet residential street, 13 minutes' walk from Highbury & Islingto
 
 *The rotisserie porchetta.*
 
-The rotisserie grill is the centre of the room. **Chickens from butcher Turner & George** are marinated and roasted slowly, alongside rotisserie porchetta with salsa verde. **The fried chicken is £10 and the Cuban toastie £14**, which makes it one of the cheaper ways to eat on this page.
+The rotisserie grill is the centre of the room. **Chickens from butcher Turner & George** are marinated and roasted slowly, alongside rotisserie porchetta with salsa verde. **The Knave fried chicken is £10 and the Merguez Scotch egg £9**, which makes it one of the cheaper ways to eat on this page.
 
-**It takes bookings only at lunch.** Every evening table is first come, first served. Two minutes from Shoreditch High Street.
+**Book online, or walk in: walk-ins are always welcome.** It opens at 5pm on Monday and at noon the rest of the week, with food until 9.30pm (8pm on Sunday), and children are welcome until 7pm. Two minutes from Shoreditch High Street.
 
 ### The Tamil Prince, Islington — a Tamil kitchen in a Barnsbury pub
 
@@ -315,7 +316,7 @@ The rotisserie grill is the centre of the room. **Chickens from butcher Turner &
 
 A Barnsbury pub named after its chef, **Prince Durairaj**, formerly of Roti King, cooking the food of his home state, Tamil Nadu. Time Out orders the **okra fries, chicken lollipops and channa bhatura**; the Evening Standard says get the king prawn and curry leaf varuval and share a half-rack of lamb chops. The Sunday Times' chef guide picked it for **punchy Indian cooking with a cult following**.
 
-Its sibling, **The Tamil Crown** in Angel, is the one on the award list, at #35. The Prince opens for breakfast at 8.30am on Saturday and Sunday. Book ahead.
+Its sibling, **The Tamil Crown** in Angel, is the one on the award list, at #35. The Prince opens for breakfast at 8.30am on Saturday and Sunday. Reservations are for up to six people and open 28 days ahead at 10am.
 
 ### The Eagle, Farringdon — where the gastropub started
 
@@ -339,7 +340,7 @@ Its sibling, **The Tamil Crown** in Angel, is the one on the award list, at #35.
 
 **Tom Conran's pub has been doing oysters and Guinness since 1995**, and it is the seafood pub of this list: plates of oysters, or a whole seafood platter. The Standard describes the Thursday-night saloon bar as a room of every sort of west Londoner.
 
-**The saloon bar kitchen serves every day from noon to 9pm.** The upstairs dining room opens only Wednesday to Sunday, and bookings need a card. Not to be confused with The Cow at Westfield Stratford, a different pub.
+**The saloon bar kitchen serves every day from noon to 9pm.** The upstairs dining room opens Monday to Friday from 5pm to 10pm, Saturday noon to 10pm and Sunday noon to 9pm, and bookings need a card. The saloon bar takes no drinks-only reservations and does not admit children. Not to be confused with The Cow at Westfield Stratford, a different pub.
 
 ### The Compton Arms, Islington — a residency in a tucked-away local
 
@@ -349,9 +350,9 @@ Its sibling, **The Tamil Crown** in Angel, is the one on the award list, at #35.
 
 *The courtyard at The Compton Arms.*
 
-A small pub tucked away in Canonbury whose owner, Nick Stephens, brings in kitchen residencies. Four Legs, now at The Plimsoll, started here; **Rake** is the current one, cooking modern British food **Wednesday to Sunday**. The courtyard at the back is bookable and is the place to be in summer.
+A small pub tucked away in Canonbury whose owner, Nick Stephens, brings in kitchen residencies. Four Legs, now at The Plimsoll, started here, and Belly Ldn, Tiella and Rake have all cooked there since. The pub opens at 3pm Tuesday to Friday and at noon on Saturday and Sunday. The courtyard at the back is bookable and is the place to be in summer.
 
-**Closed Monday.** It takes no bookings for drinks or for more than six diners, and children have to leave by 7pm.
+**Closed Monday.** It takes no bookings for drinks or for more than six diners, and children have to leave by 7pm, though weekend lunches are fine.
 
 ### The Clarence Tavern, Stoke Newington — from the Anchor & Hope team
 
@@ -361,7 +362,7 @@ A small pub tucked away in Canonbury whose owner, Nick Stephens, brings in kitch
 
 *The Clarence Tavern, Stoke Newington.*
 
-On Church Street, from the people behind Anchor & Hope, and on Michelin's dining-pubs list. Mains run from about £23 to £29, with a **chicken, leek and bacon pie to share at £58** and slow-cooked lamb to share at £75. Hot Dinners rates the desserts, the pies and the lunchtime milk buns, which you can take away.
+On Church Street, from the people behind Anchor & Hope, and on Michelin's dining-pubs list. Mains run from £22 to £29, with a **chicken, leek and bacon pie to share at £58** and slow-cooked lamb to share at £75. Hot Dinners rates the desserts and the pies. A midweek set menu is two courses for £21 or three for £24, Tuesday to Friday at lunch and Tuesday and Wednesday at dinner.
 
 **Closed Monday; Tuesday it opens at 3pm.** There is a £25-a-head charge for late cancellations.
 
@@ -384,17 +385,18 @@ An 18th-century Grade II-listed pub on Great Portland Street, sibling to The Cad
 ## By kitchen
 
 - **South Asian kitchens in old pubs:** [The Tamil Prince](#the-tamil-prince-islington--a-tamil-kitchen-in-a-barnsbury-pub), its sibling The Tamil Crown (#35 in the award), and, further out, the Prince of Wales in Southall, which Gary Eats filmed as London's answer to the Birmingham desi pub.
-- **French and European:** [The French House](#the-french-house-soho--the-evening-standards-number-one), [The Baring](#the-baring-islington--more-restaurant-than-pub), [Anchor & Hope](#anchor--hope-waterloo--european-cooking-on-the-cut) and [The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team). The Prince Arthur in Belgravia cooks Basque food; the Prince Arthur in Hackney, Time Out's number three, is a different pub.
-- **Fire and grill:** [The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page), [The Parakeet](#the-parakeet-kentish-town--cooked-over-fire), [The Camberwell Arms](#the-camberwell-arms--time-outs-number-one) and [The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-in-evenings).
-- **Michelin-recognised:** [The Harwood Arms](#the-harwood-arms-fulham--londons-only-michelin-starred-pub) holds a star and [The Hero](#the-hero-maida-vale--four-floors-a-bib-gourmand-and-a-25-set-lunch) a Bib Gourmand. Michelin's dining-pubs list also names The Bull & Last, The Marksman, The Pig and Butcher, The Baring, The Clarence Tavern, The Devonshire, The Holland and The Victoria in East Sheen.
+- **French and European:** [The French House](#the-french-house-soho--the-evening-standards-number-one), [The Baring](#the-baring-islington--more-restaurant-than-pub), [Anchor & Hope](#anchor--hope-waterloo--european-cooking-on-the-cut) and [The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team). The Prince Arthur in Belgravia and the Prince Arthur in Hackney, Time Out's number three, are different pubs.
+- **Fire and grill:** [The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page), [The Parakeet](#the-parakeet-kentish-town--cooked-over-fire) and [The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-ins-welcome).
+- **Michelin-recognised:** [The Harwood Arms](#the-harwood-arms-fulham--londons-only-michelin-starred-pub) holds a star and [The Hero](#the-hero-maida-vale--a-bib-gourmand-and-a-25-set-lunch) a Bib Gourmand. Michelin's dining-pubs list also names The Bull & Last, The Marksman, The Pig and Butcher, The Baring, The Clarence Tavern, The Devonshire, The Holland and The Victoria in East Sheen.
 
 ## Cheapest ways in
 
-- **[The Hero](#the-hero-maida-vale--four-floors-a-bib-gourmand-and-a-25-set-lunch):** set lunch Monday to Friday, two courses £25, three £29.
-- **[The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-in-evenings):** fried chicken £10, Cuban toastie £14.
+- **[The Hero](#the-hero-maida-vale--a-bib-gourmand-and-a-25-set-lunch):** set lunch Monday to Friday, two courses £25, three £29.
+- **[The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-ins-welcome):** fried chicken £10, Merguez Scotch egg £9.
 - **[The Plimsoll](#the-plimsoll-finsbury-park--the-dexter-cheeseburger):** the Dexter cheeseburger at the bar, no booking.
-- **[The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page):** the downstairs bar menu, sausage on a stick and toasties, walk-in.
-- **The Holland** in Kensington and **The Bull & Last** in Highgate both run a set lunch: The Holland's is Wednesday to Saturday, noon to 5pm.
+- **[The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page):** the downstairs pub's bar snacks, walk-in.
+- **[The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team):** midweek set menu, two courses £21, three £24.
+- **The Holland** in Kensington and **The Bull & Last** in Highgate both run a set lunch: The Holland's is Wednesday to Saturday, noon to 5pm, and The Bull & Last's is Monday to Friday at £20 for two courses or £25 for three, except in December.
 
 ## Also on the lists
 
@@ -404,21 +406,21 @@ Named by five or six sources each, without a full entry here.
 | --- | --- | --- | --- |
 | The Bull & Last | Highgate | 6 | #39 in the award and on Michelin's list; a weekday set lunch, and the Scotch egg if it's on |
 | The Holland | Kensington | 6 | On Michelin's list; set lunch Wednesday to Saturday, noon to 5pm |
-| The Shaston Arms | Soho | 6 | Time Out's #5; relaunched in 2025 by The Waterman's Arms team, lunch Tuesday to Saturday |
+| The Shaston Arms | Soho | 6 | Time Out's #5; a sister pub to The Waterman's Arms; lunch Tuesday to Saturday |
 | The Guinea Grill | Mayfair | 6 | A Mayfair steak grill; the pub at the front is walk-in only |
 | The Princess of Shoreditch | Shoreditch | 6 | Black pudding Scotch egg at the bar; closed Monday |
 | The Kerfield Arms | Camberwell | 5 | #25 in the award, The Baring's sibling; closed Monday |
-| The Culpeper | Spitalfields | 5 | Pub lunch downstairs, a dining room upstairs and a rooftop garden |
+| The Culpeper | Spitalfields | 5 | A pub on the ground floor, a restaurant above, five bedrooms and a rooftop garden |
 
 ## New openings
 
-- **[The Shaston Arms](https://www.theshastonarms.co.uk/)**, Soho — relaunched in 2025 by Joe Grossman and former Ducksoup head chef Sam Andrews, and Time Out's number five.
+- **[The Shaston Arms](https://www.theshastonarms.co.uk/)**, Soho — a sister pub to The Waterman's Arms, and Time Out's number five.
 
   ![A quiet corner inside The Shaston Arms, with framed pictures on the wall, a fireplace and leather banquette seating](../../assets/articles/best-gastropubs-london/the-shaston-arms-interior.jpg)
 
   *Inside The Shaston Arms.*
-- **The Golden Tooth**, Newington Green — Time Out's number four, from chef Matthew Scott and sommelier Charlie Carr, formerly of Papi in London Fields.
-- **The Victory**, East Dulwich — Time Out's number seven, with former Noble Rot chef Seán Breen as executive chef.
+- **The Golden Tooth**, Newington Green — Time Out's number four, on Green Lanes.
+- **The Victory**, East Dulwich — Time Out's number seven, on Lordship Lane.
 - **The Angel Inn**, Highgate — the second pub from Heath Ball of The Red Lion & Sun.
 
 ## What to know
