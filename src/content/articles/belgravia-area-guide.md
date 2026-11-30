@@ -135,7 +135,7 @@ This takes about fifteen minutes and is free.
 
 **Four plaques, close together**: Mozart, who composed his first symphony in Belgravia as a child; Mary Shelley; Ian Fleming; and Alfred, Lord Tennyson.
 
-Our [blue plaques guide](/articles/london-blue-plaques/) has the addresses and the order to walk them in.
+Our [blue plaques guide](/articles/london-blue-plaques/) has the addresses and the order to walk them in. For a longer route, the [Chelsea and Belgravia plaques walk](/articles/chelsea-belgravia-plaques-walk/) starts on Cheyne Walk and finishes at Belgrave Square, stop eleven of eleven.
 
 ## Where to eat and drink
 

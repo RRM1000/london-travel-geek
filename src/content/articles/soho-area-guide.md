@@ -210,6 +210,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 Our full daytime route: **eleven numbered stops** over about 3km, from Denmark Street to Chinatown, with a map, a Google Maps walking link and what is shut on which day. It passes the plaques to Marx, Mozart and Baird, Berwick Street market, Kingly Court and the churchyard where Hazlitt is buried, and times the walk so you reach Chinatown for lunch.
 
+The [Harry Potter filming locations walk](/articles/harry-potter-filming-locations-walk/) stops at House of MinaLima on Wardour Street as stop six of nine, between Australia House and Piccadilly Circus.
+
 ### The short version, if you only have an evening
 
 1. **Start:** Tottenham Court Road station, Dean Street exit.

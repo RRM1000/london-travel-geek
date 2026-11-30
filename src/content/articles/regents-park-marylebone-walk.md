@@ -76,7 +76,7 @@ For the rest of the area — where to eat, Chiltern Street, where to stay — se
 
 ![The Sherlock Holmes Museum shopfront on Baker Street, with a costumed Victorian policeman standing outside](../../assets/articles/marylebone-area-guide/sherlock-holmes-museum.jpg)
 
-The statue of Holmes stands outside Baker Street station. The museum is two minutes north up Baker Street, signed **221b**.
+The statue of Holmes stands outside Baker Street station. The museum is two minutes north up Baker Street, signed **221b**. Our [Sherlock Holmes guide](/articles/sherlock-holmes-london/) covers tickets and where the BBC series filmed 221B.
 
 **Open daily 9.30am–6pm** (last entry 5.30pm, closed Christmas Day). **Adults £19, under-16s £14**, five and under free. Wheeled cases are not allowed in, so leave luggage elsewhere if you have come straight from a train.
 
@@ -180,7 +180,7 @@ Turn right along Paddington Street. The south garden is a quiet square of plane 
 
 **A national museum in a townhouse, and free.** Hertford House on Manchester Square holds Frans Hals's *Laughing Cavalier*, Fragonard's *The Swing* and an armoury.
 
-**Open daily 10am–5pm**, closed only 24–26 December. It is the one stop that works in the rain, and it has a restaurant and café in its glazed courtyard.
+**Open daily 10am–5pm**, closed only 24–26 December. It is the one stop that works in the rain, and it has a restaurant and café in its glazed courtyard. Our [best galleries guide](/articles/best-galleries-london/) says to allow about ninety minutes.
 
 ## 11. St Christopher's Place to Bond Street
 

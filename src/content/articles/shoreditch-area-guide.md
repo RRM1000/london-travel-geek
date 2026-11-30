@@ -234,6 +234,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 Our full route for this area: **eleven numbered stops** over 2.6km, with a map, a Google Maps walking link and a day-by-day table of which market runs when. It takes in **Arnold Circus**, the **basement vintage market** that is the only thing here open seven days, and **Christ Church Spitalfields**, whose doors are open to visitors for three hours a week.
 
+The [Banksy walk](/articles/banksy-walk-london/) passes through here too, with the Foundry pair at art'otel Hoxton as stop six and the Pink Car at the Old Truman Brewery as stop seven of eight.
+
 ### The short version, if you only have a morning
 
 1. **Start:** **Columbia Road Flower Market** at 08:30, before the crush.

@@ -113,7 +113,7 @@ The square has **more than 1,000 fountains** set flush into the paving. They are
 
 Kingfisher, Cetti's warbler, reed warbler, reed bunting, emperor dragonfly and common toad have all been recorded here. The Trust has also floated **reedbeds into the canal** along this stretch, visible from the towpath.
 
-Inside there is a visitor centre, accessible toilets, baby-changing and the **Kingfisher Café**, which keeps the reserve's hours.
+Inside there is a visitor centre, accessible toilets, baby-changing and the **Kingfisher Café**, which keeps the reserve's hours. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) covers the reserve, opened in 1985 on a former coal yard.
 
 > ⚠️ **This is the one stop with a clock on it.** It opens **10am to 5pm April to September** and **10am to 4pm October to March**, every day. **Assistance dogs only**, so plan ahead if you are setting out with one.
 

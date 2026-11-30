@@ -206,7 +206,7 @@ Photography is welcome for personal use unless a sign says otherwise, sketching 
 
 ## Nearby
 
-The **National Portrait Gallery** is round the corner, free to enter. Our [best museums in London](/articles/best-museums-london/) and [best galleries in London](/articles/best-galleries-london/) cover both. Trafalgar Square is the end of our [Westminster walk](/articles/westminster-walk/), and Covent Garden and Soho are a short walk north.
+The **National Portrait Gallery** is round the corner, free to enter. Our [best museums in London](/articles/best-museums-london/) and [best galleries in London](/articles/best-galleries-london/) cover both. Trafalgar Square is the end of our [Westminster walk](/articles/westminster-walk/) and of our [Christmas lights walk](/articles/christmas-lights-walk-london/), and Covent Garden and Soho are a short walk north.
 
 ---
 

@@ -319,7 +319,7 @@ That is why these particular hills still have a view when so much else has been 
 
 The official guidance gives a tip most visitors never hear: **stand at the summit for St Paul's, and walk east for the Palace of Westminster.** They are two different vantage points, a short stroll apart.
 
-You can also pick out the BT Tower, The Shard, Canary Wharf, St Pancras and the Broadgate Tower. There is an orientation board.
+You can also pick out the BT Tower, The Shard, Canary Wharf, St Pancras and the Broadgate Tower. There is an orientation board. It is stop six of ten on our [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/), which finishes on Primrose Hill.
 
 ### Kenwood, Hampstead Heath
 

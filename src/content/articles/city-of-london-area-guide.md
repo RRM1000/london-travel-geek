@@ -238,6 +238,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 **Eleven numbered stops** over about 3km and two to three hours, with a map, a Google Maps walking link and a day-by-day breakdown of what is open. It starts at the Bank junction rather than St Paul's, goes inside the Royal Exchange, and takes in **St Dunstan-in-the-East**, the church bombed in 1941 and left as a ruin with a garden planted inside it.
 
+The [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at London Bridge and ends at the Millennium Bridge, which leads back up to St Paul's.
+
 ### The short version, if you only have three hours
 
 1. **Start:** St Paul's station. **St Paul's Cathedral** and Paternoster Square.

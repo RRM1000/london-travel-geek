@@ -172,7 +172,7 @@ Seventy thousand square feet of white-walled gallery in the former Duke of York'
 
 **Open every day, 10am to 6pm**, with last entry to the ground-floor exhibitions at 5.20pm. Re-entry on the same ticket is allowed.
 
-Sloane Square is three minutes away; the gallery is in a courtyard set back from the King's Road.
+Sloane Square is three minutes away; the gallery is in a courtyard set back from the King's Road. It is stop nine of eleven on our [Chelsea and Belgravia plaques walk](/articles/chelsea-belgravia-plaques-walk/).
 
 ---
 
@@ -258,7 +258,7 @@ A single townhouse full of Old Masters, armour and French eighteenth-century fur
 
 Frans Hals's *The Laughing Cavalier* is the famous one; the armoury in the basement is the surprise.
 
-**Entry to the permanent collection is free**, no booking, and it is **doable in ninety minutes** — which almost nothing else here is.
+**Entry to the permanent collection is free**, no booking, and it is **doable in ninety minutes** — which almost nothing else here is. It is stop ten of eleven on our [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/).
 
 It closes only on 24, 25 and 26 December. There are Friday Lates, talks and concerts through the year. Bond Street is five minutes.
 

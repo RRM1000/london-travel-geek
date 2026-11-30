@@ -230,6 +230,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 Our full route for this area: **eleven numbered stops** over about 4km and two to three hours, with a map, a Google Maps walking link for your phone, and a day-by-day breakdown of what is actually open. It is built around the fact that **the guard only changes on Monday, Wednesday and Friday** — at Buckingham Palace and Horse Guards both — and it takes in the **Supreme Court**, which sits opposite Parliament, is free, and is the one door on this square that almost nobody walks through.
 
+The [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) finishes at Green Park, which runs down to Buckingham Palace.
+
 ### The short version, if you only have three hours
 
 1. **Start:** Westminster station, **Exit 4**, at the foot of the Elizabeth Tower.

@@ -255,6 +255,8 @@ Our full route for this area: **eleven numbered stops** over about 3km and two t
 
 The inland route: **eleven stops** over about 3km, through the coaching-inn yards of Borough High Street, the George Inn, Cross Bones, the cathedral, Winchester Palace and the Clink, and the sites of the Rose and the first Globe. **Thursday** is the one day every stop is open.
 
+The [Christmas walk](/articles/christmas-walk-london/) follows the river from Hay's Galleria to the Southbank Centre Winter Market, then crosses to Trafalgar Square.
+
 ### The short version, if you only have two hours
 
 1. **Start:** Westminster station, cross **Westminster Bridge** to the **London Eye**.

@@ -166,6 +166,7 @@ We run a **[dedicated London theatre site](https://www.londontheatregeek.co.uk/)
 - 🎬 **[The Best Cinemas in London](/articles/best-cinemas-london/)**
 - 🍽️ **[Where to Eat in London](/articles/eat-in-london-guide/)**
 - 🏛️ **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**
+- 🚶 **[Covent Garden walk](/articles/covent-garden-walk/)** — starts at the Official London Theatre Ticket Booth in Leicester Square and passes the Royal Opera House at stop nine of eleven.
 - 🌉 **[South Bank Area Guide](/articles/south-bank-area-guide/)**
 
 For the restaurants and sights that also need booking ahead, see [what to book in advance in London](/articles/what-to-book-in-advance-london/).

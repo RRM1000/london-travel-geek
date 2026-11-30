@@ -261,6 +261,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 Harry Potter fans can cross the area on the [Harry Potter filming locations walk](/articles/harry-potter-filming-locations-walk/), which passes Australia House on the Strand, whose banking hall played Gringotts, on its way from Leadenhall Market to Soho.
 
+The [Christmas walk](/articles/christmas-walk-london/) comes here from the South Bank by way of Trafalgar Square and Leicester Square, with Covent Garden as stop nine of ten.
+
 ### The short version, if you only have two hours
 
 1. **Start:** Leicester Square station, Exit 1. Walk east along Cranbourn Street.

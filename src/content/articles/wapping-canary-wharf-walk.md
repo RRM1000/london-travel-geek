@@ -96,7 +96,7 @@ These are homes, so there is nothing to enter. Cut south from here onto Wapping 
 
 **Open noon to 11pm Monday to Saturday and noon to 10.30pm on Sunday. The kitchen runs noon to 4pm and 5pm to 9pm every day, Sunday included.** **It takes bookings for diners only, not for drinks**, up to six people online, and deliberately keeps most tables free for walk-ins.
 
-Inside is one narrow room running back from the bar to a small **riverside terrace**.
+Inside is one narrow room running back from the bar to a small **riverside terrace**. Our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/) covers it with the other Wapping and Limehouse pubs on this walk.
 
 **Next door,** Wapping Old Stairs drop to the foreshore, and at low tide you can still see the post that condemned pirates were chained to, to drown as the tide came up over them.
 

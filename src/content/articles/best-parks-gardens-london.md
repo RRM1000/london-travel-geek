@@ -70,7 +70,7 @@ The Isabella Plantation, a woodland garden inside the park, peaks with the azale
 
 Eight hundred acres of wild-feeling ground, with **three bathing ponds** (men's, women's and mixed), a lido and the protected Parliament Hill view south over the City.
 
-**Kenwood House** at the north end is free and holds a Rembrandt and a Vermeer.
+**Kenwood House** at the north end is free and holds a Rembrandt and a Vermeer. Our [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) takes in Kenwood, the ponds and Parliament Hill in one route.
 
 The ponds cost £5 for an adult (£3 concessions), cashless. The men's and women's ponds stay open through winter; the mixed pond closes for it.
 
@@ -112,7 +112,7 @@ The park is free, but **the children's zoo is ticketed**.
 
 **183 acres and the oldest enclosed royal park in London**, rising steeply from the Old Royal Naval College to the Observatory on the hill, with a deer herd in The Wilderness.
 
-The view from the General Wolfe statue is free and sits outside the Royal Observatory, which has been closed for refurbishment since 2 November 2026.
+The view from the General Wolfe statue is free and sits outside the Royal Observatory, which has been closed for refurbishment since 2 November 2026. The park is the last stop on our [Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/).
 
 ![Greenwich Park in spring, looking down the grass slope over the Old Royal Naval College to Canary Wharf and the O2 under a clear blue sky](../../assets/articles/best-parks-gardens-london/greenwich-park-spring.jpg)
 
@@ -138,7 +138,7 @@ The Round Pond and the Diana Memorial Playground are the family draws.
 
 *Free · the pelicans*
 
-Runs from Buckingham Palace to Horse Guards, with a lake of waterfowl and **a resident colony of pelicans**.
+Runs from Buckingham Palace to Horse Guards, with a lake of waterfowl and **a resident colony of pelicans**. It is stop seven of eleven on our [Westminster walk](/articles/westminster-walk/), between the Churchill War Rooms and Buckingham Palace.
 
 ![A flowerbed of red and pink tulips and wallflowers in St James's Park](../../assets/articles/best-parks-gardens-london/st-james-park-tulips.jpg)
 
@@ -178,7 +178,7 @@ A **Wren church gutted in the Blitz and left as a shell**, now filled with climb
 
 The City of London opened the ruin as a public garden in 1971. The walls and the steeple still stand.
 
-Expect photographers at weekends and in good weather; early morning is quietest. Monument and Tower Hill are both about five minutes away.
+Expect photographers at weekends and in good weather; early morning is quietest. Monument and Tower Hill are both about five minutes away. It is stop seven of eleven on our [City of London walk](/articles/city-of-london-walk/), between the Monument and All Hallows by the Tower.
 
 ![The Gothic window tracery of St Dunstan in the East standing roofless, with ivy growing over the walls and planting along the base](../../assets/articles/best-parks-gardens-london/st-dunstan-in-the-east.jpg)
 
@@ -218,7 +218,7 @@ Grade I listed, spread across islands in the lake, and free to walk round whenev
 
 Two acres of reedbed, pond and woodland on a former coal yard beside the Regent's Canal, run by the **London Wildlife Trust** and opened in 1985.
 
-There is a visitor centre and a cafe, five minutes from King's Cross station, and the train sheds sit directly behind the reserve.
+There is a visitor centre and a cafe, five minutes from King's Cross station, and the train sheds sit directly behind the reserve. It is stop three of ten on our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/).
 
 ---
 
@@ -248,7 +248,7 @@ Founded by the Apothecaries in **1673 to grow medicinal plants**, and still grow
 
 The walls and the river keep it warm enough for olives, grapefruit and pomegranates to fruit outdoors.
 
-It is small - a couple of hours is plenty - and **opening is seasonal**, so check before travelling.
+It is small - a couple of hours is plenty - and **opening is seasonal**, so check before travelling. It is stop three of eleven on our [Chelsea and Belgravia plaques walk](/articles/chelsea-belgravia-plaques-walk/).
 
 ### WWT London Wetland Centre, Barnes
 

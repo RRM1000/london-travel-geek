@@ -205,6 +205,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 Our full route comes down from Fitzroy Square through Savile Row, both arcades, Grosvenor Square, Mount Street and Shepherd Market to Green Park: **eleven numbered stops**, 5.6km, with a map and a Google Maps walking link. The Royal Academy is shut on Mondays; the arcades and Gieves & Hawkes open on Sundays.
 
+Two other walks cross Mayfair. The [Christmas lights walk](/articles/christmas-lights-walk-london/) goes down South Molton Street and Bond Street as stops two and three of ten, and the [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/) ends at Bond Street, after St Christopher's Place.
+
 ### The short version, if you only have two hours
 
 1. **Start:** Green Park station, **Piccadilly North** exit.

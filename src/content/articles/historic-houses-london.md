@@ -111,6 +111,8 @@ The house is **Robert Adam**, and the main room is **the Great Library**, restor
 
 Outside, 112 acres of Humphry Repton landscape running into Hampstead Heath, with a sham bridge built to be looked at.
 
+Our [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) stops here as stop four of ten.
+
 **Free, and booking is optional**: reserve a free day ticket online until 8.45am on the day, otherwise walk up. **House 10am–5pm in summer, 10am–4pm from late October (last entry 3.30pm)**; the grounds open at 7am. **Free 15-minute Spotlight Talks** run Tue, Thu and Sun; paid hour-long Highlight Tours are £10 on the day, Wed, Fri and Sat.
 
 ---

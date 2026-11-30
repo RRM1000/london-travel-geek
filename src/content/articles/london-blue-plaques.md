@@ -271,7 +271,7 @@ It does not combine with any other plaque on this page. Stockwell is about ten m
 * **J.M. Barrie**, Bayswater — lived facing Kensington Gardens, **where Peter Pan is set** and where his statue of the character stands.
 * **Oscar Wilde**, Chelsea — the Tite Street house he was living in when he was arrested.
 * **Bram Stoker**, Chelsea — where *Dracula* was written.
-* **Keats**, Hampstead — Keats House is open, and the garden has a descendant of the plum tree he wrote *Ode to a Nightingale* under.
+* **Keats**, Hampstead — Keats House is open, and the garden has a descendant of the plum tree he wrote *Ode to a Nightingale* under. It is stop eight of ten on our [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/).
 * **Sigmund and Anna Freud**, 20 Maresfield Gardens, Hampstead NW3 5SX — father and daughter on one house, now the Freud Museum, with his actual couch. Anna lived and worked there for 44 years.
 * **George Bernard Shaw and Virginia Woolf**, 29 Fitzroy Square — two literary giants, the same front door, different decades.
 

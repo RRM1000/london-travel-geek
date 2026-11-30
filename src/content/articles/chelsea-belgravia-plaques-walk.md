@@ -94,7 +94,7 @@ Thomas Carlyle lived at 24 Cheyne Row from 1834 until his death in 1881, and the
 
 *The Chelsea Physic Garden.*
 
-Four acres of walled botanic garden behind the street, founded in 1673 by the Society of Apothecaries to grow medicinal plants. It calls itself **London's oldest botanic garden**.
+Four acres of walled botanic garden behind the street, founded in 1673 by the Society of Apothecaries to grow medicinal plants. It calls itself **London's oldest botanic garden**. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) lists it among the ticketed gardens.
 
 It has glasshouses, a rock garden built partly from Icelandic lava, and beds arranged by what the plants are *for* rather than where they come from.
 
@@ -140,7 +140,7 @@ Wren's home for army veterans, founded by Charles II in 1682. Around three hundr
 
 The halfway point. **Sloane Square** has the Royal Court Theatre on one side; **Duke of York Square** off it has the **Saatchi Gallery**, which is **free and open seven days, 10am to 6pm**.
 
-The gallery closes for a few days between exhibitions, so check before you go.
+The gallery closes for a few days between exhibitions, so check before you go. Our [best galleries guide](/articles/best-galleries-london/) covers its exhibitions and last-entry times.
 
 ## 10. Ebury Street and Mozart's first symphony
 

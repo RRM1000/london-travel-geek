@@ -87,7 +87,7 @@ It is busiest **between 11am and 2pm on Saturday**. **Friday mid-morning** is th
 
 Horn OK Please and Gujarati Rasoi both serve vegetarian Indian food.
 
-**8 Southwark Street, SE1 1TL, beside London Bridge station.** Free to enter, and the Borough Market Kitchen section at the back has the seating. **Closed on Mondays**; open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm. It is the lunch stop on our [Bankside and Borough walk](/articles/bankside-borough-walk/), between Cross Bones and Southwark Cathedral. For a guided tasting, see our [Borough Market food tours](/articles/borough-market-tours/), with prices, ratings and the market's December hours.
+**8 Southwark Street, SE1 1TL, beside London Bridge station.** Free to enter, and the Borough Market Kitchen section at the back has the seating. **Closed on Mondays**; open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm. It is the lunch stop on our [Bankside and Borough walk](/articles/bankside-borough-walk/), between Cross Bones and Southwark Cathedral, and a stop on our [South Bank walk](/articles/south-bank-walk/) and [Christmas walk](/articles/christmas-walk-london/). For a guided tasting, see our [Borough Market food tours](/articles/borough-market-tours/), with prices, ratings and the market's December hours.
 
 ![A cheese stall hung with French flags and stacked with whole cheeses under the iron roof of Borough Market](../../assets/articles/best-london-markets/borough-market-cheese-stall.jpg)
 
@@ -227,7 +227,7 @@ A covered market hall of 1887 with market stalls and restaurants, and **a differ
 
 **The Stables**, built as a horse hospital and stables for the canal, holds the antiques and vintage; Camden Lock has the food; Hawley Wharf is the newest section.
 
-**32 Camden Lock Place, NW1 8AL**, five minutes from Camden Town station; Chalk Farm is closer to the Stables. Which part is which, the stalls to eat at and the hours are in our [Camden Market guide](/articles/camden-market-guide/).
+**32 Camden Lock Place, NW1 8AL**, five minutes from Camden Town station; Chalk Farm is closer to the Stables. Which part is which, the stalls to eat at and the hours are in our [Camden Market guide](/articles/camden-market-guide/). Camden Lock and the Stables are the last two stops on our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/).
 
 ### Greenwich Market, Greenwich
 
@@ -239,7 +239,7 @@ A small covered hall of designer-makers, antiques and food stalls, inside the Ma
 
 **It takes half an hour.** The Old Royal Naval College, the Cutty Sark and the park viewpoint are all within ten minutes.
 
-**Cutty Sark DLR is three minutes away.** The market is covered, so it works in the rain.
+**Cutty Sark DLR is three minutes away.** The market is covered, so it works in the rain. It is the lunch stop, stop eight of eleven, on our [Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/).
 
 ---
 
@@ -313,7 +313,7 @@ An **1881 covered market in cream, maroon and green wrought iron**, standing on 
 
 > ⚠️ **It keeps City hours and is quiet at weekends.** The shops, bars and restaurants trade on weekdays, and around six on a weekday evening is when it is fullest. At weekends, pop-up markets run from noon to 5pm: SoLo Craft Fair on the second Saturday of the month (next on 12 December 2026).
 
-**Gracechurch Street EC3V 1LT**, two minutes from Bank or Monument. Free, roofed, and open to walk through at any hour.
+**Gracechurch Street EC3V 1LT**, two minutes from Bank or Monument. Free, roofed, and open to walk through at any hour. It is stop three of eleven on our [City of London walk](/articles/city-of-london-walk/).
 
 ![The cream, maroon and green painted ironwork of Leadenhall Market's arcade, with shopfronts down both sides](../../assets/articles/best-london-markets/leadenhall-market.jpg)
 
@@ -329,7 +329,7 @@ Under the glass roof of Charles Fowler's 1830 market building — **antiques on 
 
 **The performers in the North Hall are classical musicians**; those pitches are balloted separately. Free to watch; they pass a hat.
 
-**Free to walk through, roofed, and open every day.** Covent Garden station is two minutes, but it is **exit-only at busy times** — Leicester Square is often faster.
+**Free to walk through, roofed, and open every day.** Covent Garden station is two minutes, but it is **exit-only at busy times** — Leicester Square is often faster. It is stop eight of eleven on our [Covent Garden walk](/articles/covent-garden-walk/).
 
 ---
 

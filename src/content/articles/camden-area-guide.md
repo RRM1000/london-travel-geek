@@ -222,6 +222,8 @@ Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-t
 
 Our full route into the area, walked the good way round: **ten numbered stops** over about 1.5 miles and an hour, with a map, a Google Maps walking link, and the hours that actually decide the day. It takes in **Camley Street Natural Park**, **St Pancras Lock** and the gasholder frames, then comes into Camden past **Kentish Town Road, Hawley and Hampstead Road locks**.
 
+The [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) finishes on Primrose Hill, stop ten of ten, after Regent's Park Road and Chalcot Square.
+
 ### The short version, if you only have three hours
 
 1. **Start:** **Chalk Farm** station, not Camden Town.

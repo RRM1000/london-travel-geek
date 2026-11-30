@@ -131,7 +131,7 @@ Three things to see:
 
 *Westminster Abbey's west towers.*
 
-The coronation church since 1066.
+The coronation church since 1066. Our [Westminster Abbey guide](/articles/westminster-abbey-guide/) covers tickets and the Coronation Chair.
 
 **Open 9.30am to 3.30pm Monday to Friday and 9.30am to 3pm on Saturday.** On **Sunday it opens for services only**. Admission is **£32 adult, £29 for over-65s and students, £14 for children aged 6 to 17**, and under-6s are free. That covers the Cloisters, College Garden, the Chapter House and the Pyx Chamber; **the Queen's Diamond Jubilee Galleries are £5 more** on a timed ticket bought alongside, and free for children.
 
@@ -159,7 +159,7 @@ This stretch is free and never closed.
 
 Turn left off Whitehall down **King Charles Street** and keep going to the **Clive Steps** at the far end. The entrance is a door in the pavement.
 
-**The underground bunker from which Britain ran the Second World War**, left substantially as it was on the day it closed in 1945 — the Map Room in particular, which was abandoned with the pins still in the wall.
+**The underground bunker from which Britain ran the Second World War**, left substantially as it was on the day it closed in 1945 — the Map Room in particular, which was abandoned with the pins still in the wall. Our [Churchill War Rooms guide](/articles/churchill-war-rooms-guide/) covers tickets and the Map Room.
 
 Open **9.30am to 6pm, last entry 5pm, every day except 24 to 26 December**. Adult tickets are **£34**, with concessions at £30.60 and children at £17; members and under-fives go free. The Imperial War Museums advise you to **allow at least two hours**: the Cabinet War Rooms and the Churchill Museum are two sections under one ticket, and there are security checks on the way in.
 
@@ -173,7 +173,7 @@ There is a **café inside, open daily 10am to 5pm**, in the room the switchboard
 
 *St James's Park, in late April.*
 
-Out of the Clive Steps, across Horse Guards Road, and into St James's Park. **Pedestrian gates are open 5am to midnight** and there is no charge.
+Out of the Clive Steps, across Horse Guards Road, and into St James's Park. **Pedestrian gates are open 5am to midnight** and there is no charge. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) covers the colony of pelicans on the lake.
 
 **Walk to the bridge over the lake.** Buckingham Palace is framed at the western end, and at the eastern end turrets and pinnacles rise above the trees. That is the back of Whitehall.
 

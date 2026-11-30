@@ -147,7 +147,7 @@ Three free options within five minutes of each other. **You would only do one.**
 
 **A church turned into a garden, and free.**
 
-A Wren church, bombed in the Blitz in 1941 and never rebuilt. The City made the tower, outer walls and empty window tracery into a public garden in the 1960s: climbing plants grow up through the window openings, a fountain stands where the nave was, and there is sky where the roof should be.
+A Wren church, bombed in the Blitz in 1941 and never rebuilt. The City made the tower, outer walls and empty window tracery into a public garden in the 1960s: climbing plants grow up through the window openings, a fountain stands where the nave was, and there is sky where the roof should be. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) lists it with the other free gardens.
 
 It is small, on a slope off St Dunstan's Hill, and quiet.
 

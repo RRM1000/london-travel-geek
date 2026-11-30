@@ -150,7 +150,7 @@ If you are not going in, the ship is free to look at from the street, and **the 
 
 *Greenwich Market.*
 
-**Two minutes inland, and the lunch stop.** Covered, open daily 10am to 5.30pm, with crafts, antiques and makers' stalls alongside street food. It closes only on Christmas Day and the first six Mondays of the year.
+**Two minutes inland, and the lunch stop.** Covered, open daily 10am to 5.30pm, with crafts, antiques and makers' stalls alongside street food. It closes only on Christmas Day and the first six Mondays of the year. Our [best markets guide](/articles/best-london-markets/) lists which stalls trade on which day.
 
 **Goddards** has sold pie and mash a few doors away since 1890, to recipes it says have not changed. Weekends are shoulder to shoulder; weekdays have room.
 
@@ -194,7 +194,7 @@ Do these before the hill rather than after. Galleries, exhibitions and what is o
 
 *The view from Greenwich Park.*
 
-**The climb is steeper than it looks**: ten minutes from the museum, and almost all of the walk's height is in it. The park gates are open 6am to 8pm.
+**The climb is steeper than it looks**: ten minutes from the museum, and almost all of the walk's height is in it. The park gates are open 6am to 8pm. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) covers the park's 183 acres and the deer in The Wilderness.
 
 At the top, **the view is free**: the Naval College and Queen's House below, the river, Canary Wharf opposite and the O2 to the right. The **Royal Observatory** at the top, with the Prime Meridian line in the courtyard and Wren's Octagon Room, has been **closed since 2 November 2026** for the First Light refurbishment. Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation)).
 
