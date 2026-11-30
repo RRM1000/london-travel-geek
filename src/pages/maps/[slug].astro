@@ -5,10 +5,10 @@ import fs from "node:fs";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import VenueMap3D from "../../components/VenueMap3D.astro";
 
-// Built but not published yet (Rob, 30 Nov 2026).
-const HELD = new Set(["south-bank", "westfield-stratford-city"]);
-
 export function getStaticPaths() {
+  // Built but not published yet (Rob, 30 Nov 2026). Inside the function: Astro
+  // hoists getStaticPaths, so it cannot see the page's own constants.
+  const HELD = new Set(["south-bank", "westfield-stratford-city"]);
   const dir = "data/3d-maps";
   return fs
     .readdirSync(dir)
