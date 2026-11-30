@@ -28,9 +28,13 @@ We priced 46 budget hotels that London's lists and travellers name, each on the 
 
 Every hotel here is named by independent lists, blogs and travellers, and was kept only if its typical night came to **£150 or less**.
 
-> 💡 **The Short Version:** Only three central London hotels the lists agree on came in at £150 a night or less: **[The Z Hotel Shoreditch](#the-z-hotel-shoreditch)** (£150 typical), **[hub by Premier Inn London Shoreditch](#hub-by-premier-inn-london-shoreditch)** (£131) and **[hub by Premier Inn London King's Cross](#hub-by-premier-inn-london-kings-cross)** (£137). Go further out on a fast train and 19 more do, from **[Kip Hotel](#kip-hotel)** in Hackney (£81) and **[Travelodge London Docklands](#travelodge-london-docklands)** (£81.99) to Time Out's number one, **[Good Hotel London](#good-hotel-london)** (£150). **Book a Sunday if you can**: at the same hotel, the October Saturday cost a median 72% more.
->
-> **Three picks:** [Kip Hotel](hotelscom:581101) (£81 typical, Hackney Downs five minutes) · [The Z Hotel Shoreditch](hotel:z-hotel-shoreditch) (£150 typical, one minute from Old Street) · [Good Hotel London](hotelscom:522619328) (£150 typical, Time Out's number one).
+> 💡 **The Short Version.**
+> - **Cheapest central:** **[hub by Premier Inn London Shoreditch](#hub-by-premier-inn-london-shoreditch)**, £131 typical, with a Sunday in October at £63. Only three central hotels the lists agree on came in at £150 or less.
+> - **Also central:** **[hub by Premier Inn London King's Cross](#hub-by-premier-inn-london-kings-cross)** (£137 typical, six minutes from King's Cross St Pancras) and [The Z Hotel Shoreditch](hotel:z-hotel-shoreditch) (£150 typical, one minute from Old Street).
+> - **Cheapest overall:** [Kip Hotel](hotelscom:581101) in Hackney, £81 typical, five minutes from Hackney Downs.
+> - **Docklands:** **[Travelodge London Docklands](#travelodge-london-docklands)**, £81.99.
+> - **Time Out's number one:** [Good Hotel London](hotelscom:522619328), £150 typical.
+> - **When to book:** a Sunday if you can. At the same hotel, the October Saturday cost a median 72% more.
 
 > 📊 **The evidence behind this guide.**
 > **91 sources carrying 780 citations** across **418 named places to stay**. **170 are named by two or more independent sources.**

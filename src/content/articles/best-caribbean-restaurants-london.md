@@ -31,7 +31,13 @@ Ask the internet where to eat Jamaican food in London and it will answer with Ca
 
 **Much of it is not in restaurants.** The most thorough source in this pass — a food blog with its own photographs — names caterers, food trucks, jerk drums, a tuck shop and a café inside the Peckham bus garage, and roughly two dozen of its entries appear in no magazine.
 
-> 💡 **The Short Version:** **Fish, Wings & Tings** in Brixton Village is named by seven sources, more than anything else. **Limin** on the South Bank is six. **Jam Delish** is entirely vegan and named by five. **Ewart's** in Dalston is barely covered by magazines and heavily covered by everyone else. The best of this scene is as often a counter as a dining room.
+> 💡 **The Short Version.**
+> - **The most cited:** **Fish, Wings & Tings** in Brixton Village (seven sources), for Trinidadian doubles and aloo pie. A market counter, so you eat close to other people.
+> - **On the South Bank:** **Limin** at Gabriel's Wharf (six sources), for freetas and Trini puri. The most central of the well-cited places.
+> - **Vegan:** **Jam Delish** in Islington (five sources), entirely vegan and Time Out's pick for vegan Caribbean. It takes bookings.
+> - **Under the arches:** **Buster Mantis** in Deptford (five sources), half restaurant and half arts space. Closed Monday to Wednesday, and Sunday is the roast only.
+> - **A table, not a counter:** **Ma Petite Jamaica** in Camden and Shoreditch, jerk chicken and rum cocktails. Both rooms are small, so call ahead for more than four.
+> - **Street food:** **Ewart's** in Dalston, jerk chicken from a smoking drum in Gillett Square. Walk-in only, with no tables.
 
 > 📊 **The evidence behind this guide.**
 > **13 independent sources carrying 140 citations** across **82 named venues**. **25 are named by two or more sources.**

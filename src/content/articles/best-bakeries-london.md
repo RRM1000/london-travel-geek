@@ -29,7 +29,13 @@ faq:
 
 Many of London's best bakeries now put other cuisines through French technique: **miso in the escargot, pineapple buns beside the sourdough, baobab in the danish**.
 
-> 💡 **The Short Version:** **Toad** in Camberwell has a weekend queue the Good Food Guide warns about. **Eric's** in East Dulwich makes croissants the Guide calls arguably the best in London, and opens twice a week. **Arôme** does honey butter toast and miso bacon escargots. **E5 Bakehouse** grinds its own flour under the Hackney arches. **Lisboa Patisserie** has been doing pastéis de nata on Golborne Road since 1984. And **Beigel Bake** on Brick Lane is open 24 hours.
+> 💡 **The Short Version.**
+> - **The queue:** **Toad Bakery** in Camberwell (four sources), for sandwiches on its own long-fermented bread. Walk-in, closed Monday, and the weekend queue reaches the corner.
+> - **The croissant:** **Eric's** in East Dulwich, with wholemeal and emmer croissants. Open two days a week only, so check before you travel.
+> - **The bacon croissant:** **Pophams** in Islington (four sources). Walk-in; get there before eleven for the full range.
+> - **The sourdough:** **E5 Bakehouse** under the London Fields arches, grinding its own grain and selling the flour by the bag. The queue is permanent but moves quickly.
+> - **The custard tart:** **Lisboa Patisserie** on Golborne Road, making pastéis de nata since 1984. Order at the counter.
+> - **Any hour:** **Beigel Bake** on Brick Lane, salt beef beigels from a counter open 24 hours.
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 101 citations** across **61 named bakeries**. **16 bakeries are named by two or more independent sources; 10 carry a dated award.**

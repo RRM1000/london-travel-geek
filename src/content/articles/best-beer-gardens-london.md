@@ -33,7 +33,13 @@ faq:
 
 This guide counts how many independent lists name each pub for its garden. For roofs rather than gardens, see the [best rooftop bars](/articles/best-rooftop-bars-london/); for the beer itself, the [best craft beer pubs](/articles/best-craft-beer-pubs-london/).
 
-> 💡 **The Short Version:** **The Duke of Edinburgh** and **The Ship, Wandsworth** are named by 14 sources each, and **People's Park Tavern** by 11. Time Out's number one, **The Faltering Fullback**, has a heated garden and takes no bookings. In winter, **The Crooked Billet** in Clapton has a retractable roof and the **Hope and Anchor** in Brixton is covered and heated. Many gardens close earlier than the pub: The Duke of Edinburgh's at 9.30pm.
+> 💡 **The Short Version.**
+> - **The most cited:** **The Duke of Edinburgh** in Brixton (14 sources, level with The Ship), with a giant projector screen for sport. The garden closes at 9.30pm.
+> - **On the river:** **The Ship** in Wandsworth (14 sources), with a covered and heated pergola and riverside cabins. You can book a table.
+> - **Time Out's number one:** **The Faltering Fullback** in Finsbury Park, a garden of ivy-wrapped decking in levels. It takes no bookings.
+> - **In a park:** **People's Park Tavern** on the edge of Victoria Park (11 sources). In winter, the Greenhaus glasshouse can be booked for four to thirty.
+> - **With a roast:** **The Albion** in Islington (ten sources), over 450 square metres of wisteria-covered garden. Book a table.
+> - **In winter:** **The Crooked Billet** in Clapton has a retractable roof over most of its garden, and the **Hope and Anchor** in Brixton is covered and heated.
 
 > 📊 **The evidence behind this guide.**
 > **19 independent sources carrying 476 citations** across **223 named pubs**. **81 are named by two or more sources.**

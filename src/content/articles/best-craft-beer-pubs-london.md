@@ -31,7 +31,13 @@ CAMRA, the Campaign for Real Ale, doesn't crown one London winner. Its Pub of th
 
 This guide counts across the eleven branches that published a result, the editorial lists that rank taprooms rather than pubs, the independent specialists who walk the beer miles, and the video crawls that go pub to pub.
 
-> 💡 **The Short Version:** There's no single London-wide CAMRA winner — but **The Cockpit** in Chislehurst has taken Bromley's branch award four years running and the Greater London round too in 2026, and **The Hope** in Carshalton has won the Greater London award five times. **Exale Brewing & Taproom** tops Time Out's taproom list; **Cask Pub & Kitchen**, open since 2009, tops Secret London's and calls itself London's original craft beer pub. For a beer mile on foot, **Bermondsey** and **Blackhorse Lane** are the two the sources keep returning to. Most of this list is walk-in — book only where there's a kitchen behind the bar.
+> 💡 **The Short Version.**
+> - **The CAMRA winner:** **The Cockpit** in Chislehurst, Bromley's branch Pub of the Year four years running and the Greater London winner in 2026. There is no hot food, so eat first.
+> - **The five-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year in 2012, 2013, 2016, 2017 and 2019, with seven handpumps. Food stops at 2.45pm.
+> - **The most cited:** **Anspach & Hobday: The Arch House** in Bermondsey (six sources), for its London Black porter. It closes early, around 7pm.
+> - **The taproom:** **Exale Brewing & Taproom** in Walthamstow, top of Time Out's list of 22. Open to 2am on Friday and Saturday.
+> - **The original:** **Cask Pub & Kitchen** in Pimlico, open since 2009 and top of Secret London's list. Open to 11pm Monday to Saturday.
+> - **A beer mile on foot:** **Bermondsey** and **Blackhorse Lane**, the two the sources keep returning to. Most of this list is walk-in; book only where there is a kitchen.
 
 > 📊 **The evidence behind this guide.**
 > **34 independent sources carrying 395 citations** across **325 named pubs, breweries and taprooms**. **48 are named by two or more independent sources; 13 carry a dated CAMRA branch award.**

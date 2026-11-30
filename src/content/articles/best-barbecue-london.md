@@ -31,7 +31,13 @@ faq:
 
 There is no judged award for London barbecue: **the British BBQ Society judges competition cook teams, not restaurants**, and Grillstock, the other name people remember, ceased trading in 2018.
 
-> 💡 **The Short Version:** **Smokestak** is named by nine of fifteen sources, more than anything else. **Acme Fire Cult** is second and leads on vegetables. **Texas Joe's** is the Hill Country one — and is **closed Sunday and Monday**. **Cue Point**, Afghan flavours through Texan technique, is Time Out's number one. Several of the smokehouses are in brewery yards.
+> 💡 **The Short Version.**
+> - **The most cited:** **Smokestak** in Shoreditch (nine of fifteen sources), brisket smoked overnight over English oak. The room is dark and loud.
+> - **Vegetables first:** **Acme Fire Cult** (seven sources), inside the 40FT brewery in Dalston. It takes bookings, which most brewery-yard places do not.
+> - **The Texan:** **Texas Joe's** by London Bridge, Hill Country barbecue, **closed Sunday and Monday**. Lunch is Thursday and Friday only.
+> - **Time Out's number one:** **Cue Point** in Notting Hill, Afghan flavours cooked through Texan technique. Open Tuesday to Saturday, takes bookings, fully halal.
+> - **The fun one:** **Cinder** in St John's Wood and Belsize Park, cooked on a coal-fired Josper grill rather than a smoker. Both sites take bookings.
+> - **For a group:** **Big Easy** in Chelsea, pit-cooked ribs and bargain-price lobster in a loud room with live bands.
 
 > 📊 **The evidence behind this guide.**
 > **15 independent sources carrying 156 citations** across **85 named venues**. **27 are named by two or more sources.**

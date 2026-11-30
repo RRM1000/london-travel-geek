@@ -29,7 +29,13 @@ faq:
 
 Arranged by **what you are buying**: the historic claim, the room, the spectacle, or the tea itself.
 
-> 💡 **The Short Version:** **The Langham** says it is where the ritual began, in 1865. **The Ritz** is named by the most sources (six) and is the most formal. **The Berkeley** serves Cédric Grolet's fruit pastries. **Sketch** is a working art installation. **The Wolseley** and **The Connaught** are the quieter, cheaper options. **One Aldwych** runs a Charlie and the Chocolate Factory tea for children.
+> 💡 **The Short Version.**
+> - **The classic:** **The Langham** in Marylebone, which says afternoon tea began in its Palm Court in 1865. Book weeks ahead for a weekend.
+> - **The most cited:** **The Ritz** (six sources), £95 a head, with an enforced dress code: jacket and tie for men.
+> - **The world's best, officially:** **Jacqueline at The Chancery Rosewood**, which took La Liste's World's Best Afternoon Tea Award in its 2026 Pastry Special Awards.
+> - **The art installation:** **Sketch** in Mayfair, tea in a sunshine-yellow gallery for around £105 a head.
+> - **The cheaper option:** **The Wolseley** on Piccadilly, £46.50 for afternoon tea, and it takes walk-ins.
+> - **With children:** **One Aldwych**, a Charlie and the Chocolate Factory tea at £65 for under-12s. It books up in school holidays.
 
 > 📊 **The evidence behind this guide.**
 > **16 sources carrying 142 citations** across **82 named tea rooms**. **31 tea rooms are named by two or more independent sources, and 22 carry a dated award.**

@@ -33,7 +33,13 @@ faq:
 
 This guide keeps them apart and counts each against its own sources rather than blending them.
 
-> 💡 **The Short Version:** **A. Wong** is the only Chinese restaurant in London with a Michelin star, and it has two. **Tao Tao Ju**, **Plum Valley**, **Four Seasons**, **Murger Han** and **Etles** are the most-cited after it. **Barshu** is the Sichuan entry and **Etles** the Uyghur one. **Xi'an Impression** does a beef bun for £5.
+> 💡 **The Short Version.**
+> - **The award winner:** **A. Wong** in Victoria, the only Chinese restaurant in London with a Michelin star, and it has two. Closed Sunday and Monday, and the evening books months ahead.
+> - **Dim sum:** **Tao Tao Ju** in Chinatown (four sources), baskets made fresh each day, two minutes from Leicester Square.
+> - **Roast duck:** **Four Seasons** on Queensway (four sources), Hong Kong-style. No bookings, so go in the early evening before the duck sells out.
+> - **Quick and cheap:** **Murger Han** in the City (four sources), for the rou jia mo flatbread bun. Walk-in, and more a lunch counter than a dining room.
+> - **Uyghur:** **Etles** in Walthamstow, for hand-pulled laghman noodles and charcoal lamb skewers. Walk-in, and closed Mondays.
+> - **Sichuan:** **Barshu** on Frith Street, for water-boiled beef. Heat levels are marked on the menu.
 
 > 📊 **The evidence behind this guide.**
 > Counted separately for each cuisine: **Chinese — 13 sources, 206 citations across 111 restaurants, 46 named twice or more**; **Thai — 13 sources, 126 citations across 63 restaurants, 18 named twice or more**; **Korean — 9 sources, 118 citations across 74 restaurants, 19 named twice or more**.
