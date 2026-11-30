@@ -148,7 +148,7 @@ Cod, haddock and rock in a light batter with hand-cut chips, plus **jellied eels
 
 Cod and haddock fried in groundnut oil, and **steamed fish with olive oil and oregano for anyone who does not want it fried**, which most chippies will not do. Mushy peas, and homemade fishcakes that regulars order instead of the fillet.
 
-**££, bookable, and BYOB** with a £5 per person corkage fee, so bring a bottle. Open for lunch and dinner every day, closing at 7.30pm on Sunday. A sit-down room rather than a counter, and quieter at lunch than dinner.
+**££, bookable, and BYOB**, so bring a bottle. Open for lunch and dinner every day, closing at 7.30pm on Sunday. A sit-down room rather than a counter, and quieter at lunch than dinner.
 
 ### The Seashell of Lisson Grove, Marylebone
 

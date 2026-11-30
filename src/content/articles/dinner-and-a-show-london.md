@@ -243,7 +243,7 @@ The Kensington branch of the Bombay café chain has live music **on Wednesdays, 
 
 *Angel · 139 Graham Street, N1 · Cited by 2 sources · [book a table](https://www.sevenrooms.com/reservations/plaqueminelock)*
 
-A Cajun and Creole pub with live jazz, blues and brass **on Friday nights, Saturday brunch and dinner, and Sunday brunch** — music from around 8.30pm at dinner and 12.30pm at brunch. The bands are named week by week. The kitchen does shrimp and okra gumbo, po'boys and Eggs Sardou with artichoke, spinach and cornbread at brunch, and a happy hour (4 to 5.45pm, Tuesday to Friday) with £1 oysters. A 13.5% service charge applies.
+A Cajun and Creole pub with live jazz, blues and brass **on Friday nights, Saturday brunch and dinner, and Sunday brunch** — music from around 8.30pm at dinner and 12.30pm at brunch. The bands are named week by week. The kitchen does shrimp and okra gumbo, po'boys and Eggs Sardou with artichoke, spinach and cornbread at brunch. A 13.5% service charge applies.
 
 ![Tables beneath a painted mural of a Louisiana paddle steamer and the Plaquemine Lock building](../../assets/articles/dinner-and-a-show-london/plaquemine-lock.jpg)
 

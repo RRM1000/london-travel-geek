@@ -243,11 +243,7 @@ West Mersea natives, **Dover sole at £31**, **fish pie at £13.50**, and a Blac
 
 *£££ · Tottenham Court Road · Cited by 3 sources*
 
-A two-storey seafood room off Soho Square with the oyster bar spilling into the alley:
-
-* **Oyster Hour** — Poole rock oysters **from £2**, 3pm to 7pm Tuesday to Saturday and **all day Sunday**.
-* **Lunch set menu** — two courses £16, three for £20.
-* **Evening theatre menu** — three courses with a drink, £29.50.
+A two-storey seafood room off Soho Square with the oyster bar spilling into the alley. The lunch set menu is £16 for two courses and £20 for three.
 
 It is **a 2023 opening from the Wolseley Hospitality Group**, not a continuation of the original Manzi's, which closed in Chinatown decades ago. It cooks the classics through a fish lens, so the Wellington is monkfish and the soufflé is smoked haddock.
 

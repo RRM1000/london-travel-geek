@@ -67,7 +67,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** the Brown Sugar Oat Shaken Espresso, or a drink from the matcha section of the menu. The Starbucks app lets you order and pay ahead and pick up in the shop.
 
-**The deal:** Starbucks Rewards pays 10 Stars for every £1 and redeems free items from 150 Stars. Collect 2,500 Stars to reach Gold, which brings free extras and a free drink on your birthday. See [Starbucks' site](https://www.starbucks.co.uk/).
+More on [Starbucks' site](https://www.starbucks.co.uk/).
 
 ### Costa
 
@@ -75,7 +75,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** the Iced Matcha Latte, a cortado, or the breakfast deal: a select breakfast bap, a coffee and a 250ml innocent juice from £7.74 before 11am in participating shops. Costa says price and participation vary by shop, so check before you queue.
 
-**The deal:** Costa Club gives a Bean for every barista-made drink, and every 10 Beans earn a free drink. A reusable cup earns an extra Bean, so five drinks in your own cup earn a free one, and the app lets you swap 2 Beans for a dairy alternative, an extra shot, a drop of syrup or a dash of cream. Free-drink rewards expire three months after they are issued. See [Costa's site](https://www.costa.co.uk/costa-club).
+Members can swap 2 Beans for a dairy alternative, an extra shot, a drop of syrup or a dash of cream, and free-drink rewards expire three months after they are issued. See [Costa's site](https://www.costa.co.uk/costa-club).
 
 ### Caffè Nero
 
@@ -85,7 +85,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **The shops** are the chain's selling point: Nero says its stores have soft leather chairs, café stools and private booths, and invites customers to stay as long as they like.
 
-**The deal:** collect a stamp for each handmade drink on the paper card or the app, and the 10th drink is free in any size. Water and juice do not count, a reusable cup earns a bonus stamp, and the free drink expires 18 months after you earn it. See [Caffè Nero's site](https://www.caffenero.com/uk/help/the-app).
+Water and juice do not count towards the card, and the free drink expires 18 months after you earn it. See [Caffè Nero's site](https://www.caffenero.com/uk/help/the-app).
 
 ## Bakery-café chains
 
@@ -95,7 +95,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** a flat white or an iced matcha, both of which Club Pret names on its page. Pret says its baristas train for twelve weeks before they serve in a shop.
 
-**The deal:** Club Pret is £5 a month for 50% off up to five hot or iced barista-made drinks a day. Pret says a large (16oz) latte or cappuccino is £4.35 in the vast majority of shops, a mocha £4.60 and an americano £4.00, so half price saves about £2.18 on a large latte and the fee is covered by the third. Frappés and smoothies are excluded and redemptions must be 30 minutes apart. Soya, coconut and oat milk are available in all shops at no extra charge. See [Club Pret](https://www.pret.co.uk/en-GB/club-pret).
+Pret says a large (16oz) latte or cappuccino is £4.35 in the vast majority of shops, a mocha £4.60 and an americano £4.00, so Club Pret pays for itself by the third large latte of the month. Frappés and smoothies are excluded, redemptions must be 30 minutes apart, and soya, coconut and oat milk cost nothing extra. See [Club Pret](https://www.pret.co.uk/en-GB/club-pret).
 
 ### Gail's
 
@@ -103,7 +103,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** the white chocolate matcha latte from its new white chocolate range, with a loaf of sourdough to take home. Gail's started with a bakery on Hampstead High Street in 2005 and now has more than 175 bakeries across the UK.
 
-**The deal:** the loyalty app gives one stamp per transaction and a second when you spend over £20 in one go. Nine stamps earn a voucher for a barista-made drink or a loaf, valid for two months, and the reward includes dairy-free milks. Extra shots, whipped cream and pre-packaged drinks are not covered. See [Gail's loyalty terms](https://gails.com/pages/loyalty-terms-and-conditions).
+The voucher is valid for two months and covers dairy-free milks, but not extra shots, whipped cream or pre-packaged drinks. See [Gail's loyalty terms](https://gails.com/pages/loyalty-terms-and-conditions).
 
 ### Paul
 
@@ -135,7 +135,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** a matcha latte. The menu is headed Coffee & Matcha and lists signature matchas hot or iced, including hojicha, toasted s'mores, sticky toffee pudding and shaken vanilla bean versions. Blank Street opened its first shop in 2020 as a coffee cart in Williamsburg, Brooklyn, and now has over 100 shops across the US and UK. London shops include Liverpool Street, Canary Wharf, Angel and Charing Cross Road.
 
-**The deal:** Blank Street Rewards earns 1 point for every £1 spent and redeems a discount at checkout from 25 points. You earn by ordering in the app or scanning your Wallet in the shop. See [Blank Street's site](https://blankstreet.com/en-GB/rewards).
+You earn by ordering in the app or scanning your Wallet in the shop. See [Blank Street's site](https://blankstreet.com/en-GB/rewards).
 
 ### WatchHouse
 
@@ -155,7 +155,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** a flat white in the morning or an Espresso Martini in the evening: Grind began in 2011 when its founders turned a former mobile phone shop in Shoreditch into a café by day and cocktail bar by night. It says it has fourteen London locations. Grind also sells matcha.
 
-**The deal:** Grind Rewards earns 1 point per £1 in store or online, and 55 points buys a free coffee or Espresso Martini in any Grind. At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-restaurant-apps-london/) offers 50% off food at off-peak tables until 9 January 2027, with a £3 booking fee for two at Greenwich breakfast and £6 at lunch and dinner. See [Grind's site](https://grind.co.uk/pages/grind-rewards).
+At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-restaurant-apps-london/) offers 50% off food at off-peak tables until 9 January 2027, with a £3 booking fee for two at Greenwich breakfast and £6 at lunch and dinner. See [Grind's site](https://grind.co.uk/pages/grind-rewards).
 
 ## The specialists
 
@@ -173,7 +173,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 **Order** a hot chocolate: Knoops sells it by cocoa percentage, from 28% to 100% extra dark, plus a matcha latte and a full range of coffee. The 38% oat milk chocolate and the 54% dark and above are vegan.
 
-**The deal:** Knoops Coffee Club takes 50% off selected coffees before midday every day, ordered and collected through the app. The same app gives 1 point per £1 and a free drink at 45 points, and a free small hot or iced chocolate in the week before and after your birthday. Its London stores are Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill. More chocolate shops are in the [best hot chocolate in London](/articles/best-hot-chocolate-london/) guide. See [Knoops' site](https://knoops.com/pages/loyalty-app).
+Knoops also gives a free small hot or iced chocolate in the week before and after your birthday. Its London stores are Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill. More chocolate shops are in the [best hot chocolate in London](/articles/best-hot-chocolate-london/) guide. See [Knoops' site](https://knoops.com/pages/loyalty-app).
 
 ## Matcha in London's chains
 

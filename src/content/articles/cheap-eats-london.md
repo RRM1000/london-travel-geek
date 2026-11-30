@@ -357,7 +357,7 @@ Silk Road closed in August 2023 and reopened eighteen months later in new premis
 
 A Formica greasy spoon serving fry-ups at lunchtime that **becomes a Thai restaurant in the evening**: same room, same tables.
 
-Pad thai, jungle curry and som tum are around £11 a plate, roughly £15 a head for two courses. It is unlicensed and **BYO with £1 corkage**; bring a bottle from the shop up the road.
+Pad thai, jungle curry and som tum are around £11 a plate, roughly £15 a head for two courses. It is unlicensed, so **bring a bottle** from the shop up the road.
 
 ### Murger Han, Euston
 

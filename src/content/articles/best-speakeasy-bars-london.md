@@ -106,7 +106,7 @@ Opium's own directions are "Find our hidden jade door" on Gerrard Street; Time O
 
 *One of Opium's three bars.*
 
-Cocktails run **£15 to £19**. **Classic Hour, 5pm to 7pm every day, puts every classic at £10**, and a pre-theatre deal pairs dim sum with a signature cocktail for £25. Nine sources name it, the most of any award-listed hidden bar, from Time Out and SquareMeal to The Nudge and Secret London.
+Cocktails run **£15 to £19**. **Classic Hour, 5pm to 7pm every day, puts every classic at £10.** Nine sources name it, the most of any award-listed hidden bar, from Time Out and SquareMeal to The Nudge and Secret London.
 
 **Open every day from 5pm until late.** Book through the bar's site.
 

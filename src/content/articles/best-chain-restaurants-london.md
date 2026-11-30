@@ -109,7 +109,7 @@ A **hopper (£6.60)** is a bowl-shaped pancake of fermented rice and coconut bat
 
 Kricket has four London restaurants: Brixton, Canary Wharf, Shoreditch and Soho. Soho, on Denman Street, was the first and has held a Bib Gourmand since its first year. It has two floors: a long marble counter facing the open kitchen upstairs and big communal tables downstairs.
 
-Order the **smoked baingan barta**, smoky aubergine with pickled walnuts and khakhra crackers to scoop it up, and the **duck leg kothu parotta**, shredded duck leg with green beans, peanuts and a black pepper masala. The **£20 thali** (a set platter) is served daily until 4.45pm at Soho, Shoreditch and Canary Wharf, with a choice of chicken mappas or grilled squash makhani.
+Order the **smoked baingan barta**, smoky aubergine with pickled walnuts and khakhra crackers to scoop it up, and the **duck leg kothu parotta**, shredded duck leg with green beans, peanuts and a black pepper masala.
 
 **The counter and communal tables are kept for walk-ins;** book online for everything else.
 
@@ -147,7 +147,7 @@ Tonkotsu has 15 London restaurants, from Soho and Bankside to Peckham, Walthamst
 
 The namesake **Tonkotsu (£15.95)** is a pork-bone broth with lardo, roast pork belly, bamboo shoots, beansprouts and burnt garlic oil. The **Geki Kara (£16.95)** adds scotch bonnet mash for heat, and the **Chilli Chicken (£15.95)** is a chicken-broth bowl. Every ramen comes in a small size for 25% off. More bowls in the [ramen guide](/articles/best-ramen-london/).
 
-**The weekday lunch is £10.50:** a lunch-sized ramen or chilled noodle salad plus a lunch-sized side, Monday to Friday until 5pm, excluding bank holidays. Soho takes bookings and leaves plenty of room for walk-ins.
+Soho takes bookings and leaves plenty of room for walk-ins.
 
 **Book:** [Tonkotsu Soho](https://app.walkup.co/create_booking/vendor/restaurant_000000Bo6urTUyCADsYOiM7Vi1SCO)
 
@@ -262,7 +262,7 @@ Hawksmoor has eight London restaurants: Air Street, Borough, Guildhall, Knightsb
 
 Beef is dry-aged and cooked over charcoal. Order the **cast-iron fillet steak (£39)** with bone marrow and onions, or the **prime rib (£16 per 100g)**, or start with **roasted bone marrow (£12)**. The Sunday roast is in the [roast guide](/articles/best-sunday-roast-london/).
 
-**The set lunch is the way in:** Monday to Saturday, 12pm to 3pm, £21 for a main and a side, £26 for two courses and £30 for three. At Seven Dials the main is a 35-day dry-aged rump steak, and a table is capped at seven people.
+At Seven Dials the set menu's main is a 35-day dry-aged rump steak, and a table is capped at seven people.
 
 **Book:** [Hawksmoor](https://thehawksmoor.com/book-a-table/)
 

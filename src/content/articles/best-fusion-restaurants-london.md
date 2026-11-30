@@ -407,7 +407,7 @@ A modern Argentine restaurant led by chef Jack Godik, whose menu, in its own wor
 
 Off the grill, the **Iberico pork matambre** (£42) and the **Argentine sirloin** (£44); from the Italian side, **gnocchi with parmesan and peas**; and a **cheddar and caramelised onion empanada** (£8.50) to start.
 
-**The set lunch is £19.50 for two courses, Monday to Saturday noon to 4pm**, and the same prices run before and after the theatre. Open until 1am except on Sunday.
+**The set lunch runs Monday to Saturday noon to 4pm**, and the same prices run before and after the theatre. Open until 1am except on Sunday.
 
 ---
 

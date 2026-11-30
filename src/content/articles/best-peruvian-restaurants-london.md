@@ -129,7 +129,7 @@ The London branch of a **Brooklyn restaurant that opened in 2015**, reached thro
 
 The cooking leans **Chifa** — the Cantonese-Peruvian strand — with Nikkei on the edges: **sea bass ceviche in leche de tigre**, cabbage anticuchos glazed in saikyo miso, crispy squid with yuca. The **lomo saltado** is the one to argue about: instead of rice, the beef and chips land on an okonomiyaki-style pancake with a zigzag of kewpie mayonnaise. It is £56.
 
-**Closed Sundays. Oysters are £1 every Monday**, and the lunch set menu (two courses £25, three £29, weekdays noon to 5pm) is the cheaper way in.
+**Closed Sundays.** The lunch set menu (two courses £25, three £29, weekdays noon to 5pm) is the cheaper way in.
 
 ### Señor Ceviche, Soho — ceviche at £11 to £13, in Kingly Court
 

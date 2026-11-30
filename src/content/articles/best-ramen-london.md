@@ -165,7 +165,7 @@ Ivan Orkin, a New Yorker, opened his first ramen shop in Tokyo's Setagaya ward i
 
 The bowls are **Shoyu (£17)** with shoyu-braised pork chashu and roasted tomato, **Tonkotsu (£17)**, **Tori Paitan (£18)** with minced chicken and crispy togarashi chicken, **Spicy Miso Red Chilli (£18)**, **Roasted Garlic Tonkotsu (£18)** and a vegan **Truffled Veggie (£16)**. **Cold Sesame Noodles (£17)** come in a chilled sesame broth with pulled chilli chicken. Small plates include chicken gyoza and buttermilk karaage, and there are pastrami and fried chicken buns.
 
-**Walk-in only, and the weekday lunch is £15.** From 12:00 to 15:00, Monday to Friday, the Shoyu, Tonkotsu and Truffled Veggie bowls drop to £15; adding three chicken gyoza is £1.95, and upgrading to the Tori Paitan or the Spicy Miso Red Chilli is £1. It opens 12:00 to 21:00 on Monday and Tuesday, 12:00 to 22:00 Wednesday to Saturday and 12:00 to 20:00 on Sunday.
+**Walk-in only.** With the weekday lunch bowl, adding three chicken gyoza is £1.95, and upgrading to the Tori Paitan or the Spicy Miso Red Chilli is £1. It opens 12:00 to 21:00 on Monday and Tuesday, 12:00 to 22:00 Wednesday to Saturday and 12:00 to 20:00 on Sunday.
 
 **The venue's site:** [ivanramen.co.uk](https://www.ivanramen.co.uk/)
 
@@ -271,7 +271,7 @@ Tonkotsu opened at 63 Dean Street in 2012, after a pop-up the year before, and n
 
 The namesake **Tonkotsu (£15.95)** is pork broth with lardo, roast pork belly, bamboo shoots, beansprouts and burnt garlic oil. **Geki Kara (£16.95)** is the extra-hot one, with scotch bonnet mash. **Chilli Chicken (£15.95)** and **Kakugiri (£13.95)** are chicken-broth bowls, and the vegan **Japanese Mushroom Miso (£13.95)** uses a konbu and shiitake broth. Every ramen comes in a small size for 25% off the listed price, and every non-vegan bowl has half a soy-marinated egg.
 
-**Weekday lunch is £10.50, Monday to Friday until 17:00, excluding bank holidays:** a lunch-sized ramen or hiyashi (chilled noodle) salad plus a lunch-sized side. Soho takes bookings and leaves space for walk-ins.
+Soho takes bookings and leaves space for walk-ins.
 
 **The venue's site:** [tonkotsu.co.uk](https://tonkotsu.co.uk/locations/soho/)
 

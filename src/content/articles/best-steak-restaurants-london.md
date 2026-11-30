@@ -78,7 +78,7 @@ Ranked by how many independent sources name each one, with the World's 101 Best 
 
 Native-breed beef, dry-aged on the bone and cooked over charcoal rather than in a broiler. **Porterhouse and prime rib, priced by the 100g** (from £14 at Spitalfields in November 2026); order the **bone-marrow gravy** and dripping-cooked chips. The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-london/#hawksmoor-spitalfields).
 
-**££££, so book ahead for dinner.** Several London sites; Spitalfields, Guildhall and Air Street are the ones people name. The seasonal set menu is £30 for two courses and £35 for three, Monday to Saturday from noon to 5pm (November 2026); check each restaurant for timings.
+**££££, so book ahead for dinner.** Several London sites; Spitalfields, Guildhall and Air Street are the ones people name.
 
 ![A thick grilled steak at Hawksmoor, dark and crusted from the charcoal with a pink centre showing in the sliced end, served with crushed potatoes](../../assets/articles/best-steak-restaurants-london/hawksmoor-steak.jpg)
 

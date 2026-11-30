@@ -377,7 +377,7 @@ Started as a Soho market cart in 2012 and now runs across London. It won Pizza R
 
 *££ · Clapton · 126 Upper Clapton Road · Cited by 2 sources · #20 of 21, Time Out · [website](https://www.sodopizza.co.uk/)*
 
-Sourdough bases, natural wine and local craft beer, a short walk from Clapton Pond. Also in Walthamstow and Deptford, with a £10 lunch menu.
+Sourdough bases, natural wine and local craft beer, a short walk from Clapton Pond. Also in Walthamstow and Deptford.
 
 #### Mamma Dough, Brixton
 
