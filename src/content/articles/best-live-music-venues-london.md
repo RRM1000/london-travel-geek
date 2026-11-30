@@ -27,7 +27,12 @@ faq:
 
 London's music rooms are mostly buildings that were something else first — a railway turning shed, a Victorian theatre, a church, a veterans' social club. This guide covers the rooms rather than the listings, arranged by size, because a 20,000-seat arena and a back room behind a Dalston pub are different nights out.
 
-> 💡 **The Short Version:** For a big gig, **O2 Academy Brixton**: the floor slopes towards the stage, so the back sees as well as the front. **The Roundhouse** is a Victorian railway shed and **Union Chapel** a working church with around 250 gigs a year. For jazz, **Ronnie Scott's** runs two shows every evening and a £12 late show Wednesday to Saturday. For a small room, **Cafe OTO** in Dalston is Time Out's pick and **MOTH Club** in Hackney still runs as a veterans' social club by day. For gigs on a particular date, filter [What's On by music](/whats-on/?cat=music).
+> 💡 **The Short Version.**
+> - **A big gig:** **O2 Academy Brixton**, where the floor slopes towards the stage, so the back sees as well as the front.
+> - **Unusual buildings:** **The Roundhouse**, a Victorian railway shed, and **Union Chapel**, a working church with around 250 gigs a year.
+> - **Jazz:** **Ronnie Scott's** runs two shows every evening and a £12 late show Wednesday to Saturday.
+> - **A small room:** **Cafe OTO** in Dalston is Time Out's pick, and **MOTH Club** in Hackney still runs as a veterans' social club by day.
+> - **For a particular date:** filter [What's On by music](/whats-on/?cat=music).
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Capacities are approximate and change with the layout of a given show.

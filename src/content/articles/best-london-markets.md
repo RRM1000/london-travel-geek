@@ -31,7 +31,13 @@ Several markets are also streets worth walking for their own sake: our [best str
 
 **If you are only here to eat**, our [best street food in London](/articles/best-street-food-london/) guide compares every food hall, market and container yard on traders, variety, seating and trading days. The seasonal chalet markets and maker fairs of November and December are in our [London Christmas markets guide](/articles/christmas-markets-london/).
 
-> 💡 **The Short Version:** **Borough** is the big food market, closed Mondays. **Columbia Road** is Sunday only and worth the alarm. **Maltby Street** is the smaller food market, ten minutes from Borough, open Friday evening to Sunday. And **Billingsgate** trades before dawn and closes at 8:30am.
+> 💡 **The Short Version.**
+> - **The big food market:** **Borough**, closed Mondays.
+> - **Sunday only:** **Columbia Road**, worth the alarm.
+> - **The smaller food market:** **Maltby Street**, ten minutes from Borough and open from Friday evening to Sunday.
+> - **Antiques:** **Portobello Road** on Saturday. Friday is a smaller antiques day and better if you want to buy.
+> - **Every day:** **Camden Market**, about 1,000 traders, with most open 10am to 6pm.
+> - **Before dawn:** **Billingsgate** trades early and closes at 8:30am.
 
 ## Where they are
 

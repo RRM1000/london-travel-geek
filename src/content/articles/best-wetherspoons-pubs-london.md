@@ -29,7 +29,13 @@ faq:
 
 **The best Wetherspoons in London are the ones in buildings that were something else: The Crosse Keys, a 1913 banking hall in the City; Hamilton Hall, the old ballroom at Liverpool Street station; and The Ledger Building, a Grade I-listed dock office at Canary Wharf.** Wetherspoon has bought banking halls, ballrooms, cinemas and dock offices, kept the marble and the plasterwork, and put an £8.68 fried breakfast and a £1.89 bottomless coffee underneath.
 
-> 💡 **The Short Version:** Six branches earn a special trip: **The Crosse Keys** (a marble 1913 banking hall), **Hamilton Hall** (the Great Eastern Hotel's old ballroom, and the chain's first pub in central London), **The Liberty Bounds** (Tower Hill), **The Ledger Building** (Grade I-listed, Canary Wharf), **The Rochester Castle** (Stoke Newington, trading since 1991) and **The Mossy Well** (Muswell Hill). Four more sit inside or beside King's Cross/St Pancras, Euston, Paddington and Waterloo, and three of those opened in 2024 or 2025. A pint here runs roughly half what a standard Zone 1 pub charges. Tea and coffee refills are free all day at £1.89.
+> 💡 **The Short Version.**
+> - **The banking hall:** **The Crosse Keys**, a marble 1913 banking hall.
+> - **The old ballroom:** **Hamilton Hall**, the Great Eastern Hotel's old ballroom and the chain's first pub in central London.
+> - **Grade I-listed:** **The Ledger Building** in Canary Wharf.
+> - **Also worth a trip:** **The Liberty Bounds** at Tower Hill, **The Rochester Castle** in Stoke Newington, trading since 1991, and **The Mossy Well** in Muswell Hill.
+> - **At the stations:** four more sit inside or beside King's Cross/St Pancras, Euston, Paddington and Waterloo.
+> - **The price:** a pint costs roughly half what a standard Zone 1 pub charges, and tea and coffee refills are free all day at £1.89.
 
 ## The practical case
 

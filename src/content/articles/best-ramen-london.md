@@ -38,7 +38,7 @@ faq:
     a: "Barikata means very firm noodles. The scale at Kanada-Ya runs from yawa (soft) through futsu (regular) and kata (firm) to barikata. Kaedama is a second portion of noodles for the broth you have left: £2.95 at Kanada-Ya, Hakata Ramen + Bar and Koi Ramen Bar, and £3.50 at Monohon Ramen and Shoryu Ramen. Tonkotsu charges £2 for extra noodles."
 ---
 
-> 💡 **The Short Version:**
+> 💡 **The Short Version.**
 > - **Pork-bone tonkotsu:** **Kanada-Ya** (St Giles and Piccadilly; Origin Tonkotsu £16.60) and **Hakata Ramen + Bar** (Bermondsey; £14.95 with an egg). Of the two, only Kanada-Ya's Piccadilly branch takes bookings.
 > - **House-made noodles and brothless bowls:** **Monohon Ramen** on Old Street makes its noodles and broth in the kitchen every day. Abura Soba is £16. No reservations, and no weekend lunch.
 > - **Chicken broth:** **Ramen Moto** in Fitzrovia (walk-in only, closed Tuesdays) and **Tenmaru** (Fitzrovia and Finsbury Park; Tori Paitan £16.90).

@@ -33,7 +33,12 @@ faq:
 
 The classic is a **salt beef beigel on Brick Lane**, sold at four in the morning at Beigel Bake, open around the clock. The modern sandwich shops, the toastie stalls, the caffs and the market stalls are below.
 
-> 💡 **The Short Version:** **Beigel Bake** on Brick Lane for salt beef, open 24 hours. **Max's Sandwich Shop** for the Ham, Egg 'n' Chips. **Paul Rothe & Son** has been cutting sandwiches into triangles since 1900. **Kappacasein** does the toastie, three days a week only. And **Quo Vadis** in Soho does the smoked eel sandwich.
+> 💡 **The Short Version.**
+> - **Salt beef at any hour:** **Beigel Bake** on Brick Lane, open 24 hours.
+> - **The Ham, Egg 'n' Chips:** **Max's Sandwich Shop** in Stroud Green, £15.95. Closed Monday and Tuesday, and no reservations.
+> - **Triangles since 1900:** **Paul Rothe & Son** on Marylebone Lane. Order the egg mayonnaise with anchovy.
+> - **The toastie:** **Kappacasein**, three days a week only.
+> - **Smoked eel:** **Quo Vadis** in Soho, £18.50. Have it at the bar without booking a table, Monday to Saturday.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Several shops are weekday-only or pre-order-only, so check hours before making a special trip.

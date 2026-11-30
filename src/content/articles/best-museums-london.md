@@ -31,7 +31,13 @@ faq:
 
 London's great museums are free at the door, and most visitors see three of them. The Natural History Museum was the UK's most visited attraction in 2025 with over seven million people through the door — and a mile away, a house preserved exactly as its owner left it in 1837 gets a fraction of that.
 
-> 💡 **The Short Version:** The **British Museum** and **Natural History Museum** are the ones everybody does, and the **V&A** across the road from the second has 145 galleries of art and design; all three are free. Most open around 10am and close between 5pm and 6pm; for an evening visit, go on a Friday, when the British Museum, V&A, National Gallery and Tate Modern stay open late. **Sir John Soane's Museum** is a house left exactly as its owner had it in 1837, and free. **The Wellcome Collection** is a free museum of medical objects. **Young V&A** is the answer with children. The **Postal Museum's Mail Rail** puts you on a train inside real Post Office tunnels. And **V&A East Storehouse** in Stratford will bring almost any object in the collection out for you to look at, free.
+> 💡 **The Short Version.**
+> - **The ones everybody does:** the **British Museum** and **Natural History Museum**, plus the **V&A** across the road from the second, with 145 galleries of art and design. All three are free, and most museums open around 10am and close between 5pm and 6pm.
+> - **An evening visit:** go on a Friday, when the British Museum, V&A, National Gallery and Tate Modern stay open late.
+> - **Free and odd:** **Sir John Soane's Museum**, a house left exactly as its owner had it in 1837, and the **Wellcome Collection**, a museum of medical objects.
+> - **With children:** **Young V&A**.
+> - **Underground:** the **Postal Museum's Mail Rail** puts you on a train inside real Post Office tunnels.
+> - **Ask for an object:** **V&A East Storehouse** in Stratford will bring almost any object in the collection out for you to look at, free.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Visitor figures are ALVA's audited numbers for 2025. Special exhibitions inside free museums are almost always ticketed separately.

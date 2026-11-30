@@ -27,7 +27,12 @@ faq:
 
 London is nearly half green space. Beyond the famous parks are a bombed Wren church filled with climbing plants, a tropical conservatory inside a brutalist fly tower and a set of dinosaur sculptures from 1854. Almost all of it is free.
 
-> 💡 **The Short Version:** **Richmond Park** for the deer and the scale. **Hampstead Heath** for swimming and the Parliament Hill view. **St Dunstan in the East** for a ruined Wren church turned garden, free. **The Barbican Conservatory** for 1,500 plant species under glass, free, on selected dates only. And **the Crystal Palace Dinosaurs**, sculpted in 1854.
+> 💡 **The Short Version.**
+> - **The deer and the scale:** **Richmond Park**, free and 2,500 acres, so pick a gate near what you want. Keep 50 metres from the deer.
+> - **Swimming and a view:** **Hampstead Heath**, with three bathing ponds at £5 for an adult and the Parliament Hill view over the City.
+> - **A ruined Wren church:** **St Dunstan in the East**, free and now a garden. Early morning is quietest.
+> - **Under glass:** **The Barbican Conservatory**, 1,500 plant species. It is free but ticketed, and open on selected dates only.
+> - **The dinosaurs:** **Crystal Palace Dinosaurs**, sculpted in 1854 and free to walk round whenever the park is open.
 
 ## Where they are
 

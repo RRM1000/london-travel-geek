@@ -29,7 +29,12 @@ heroImageAlt: "Mounted Household Cavalry troopers in red tunics and plumed helme
 
 **Every tour on this page is bookable on GetYourGuide.** Each is here on evidence: Tripadvisor's Travellers' Choice awards, the walking-tour lists from Time Out, Visit London and the travel writer Nomadic Matt, and its review score on GetYourGuide. Nothing below is rated under 4.5.
 
-> 💡 **The Short Version:** The strongest award record belongs to **Liquid History Tours' historic pub walk**, Tripadvisor's No. 1 experience in the UK in 2025 and No. 7 in the world in 2026 (**£35**). For a first visit, take a **Blue Badge guide round Westminster** (from about **£30**). The best score from a big pool of reviews is the **Great British Rock and Roll walk**, 5.0 from 2,251. Most themed walks cost **£15–£35** and last **two hours**; food tours run **£58–£92**.
+> 💡 **The Short Version.**
+> - **The award record:** **Liquid History Tours' historic pub walk**, £35 for 3½ hours from St Paul's. Tripadvisor's No. 1 experience in the UK in 2025 and No. 7 in the world in 2026.
+> - **For a first visit:** a **Blue Badge guide round Westminster**, from about £30.
+> - **The best score:** the **Great British Rock and Roll walk**, £32 for two hours, rated 5.0 from 2,251 reviews.
+> - **What to expect:** most themed walks cost £15 to £35 and last two hours.
+> - **Food tours:** £58 to £92.
 
 > 📘 **How we choose these (editorial note).** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. Prices are the lowest adult price for the standard option and move with the date.
 

@@ -37,7 +37,12 @@ The best view in London is free, and it is higher than the one you pay for.
 
 That changes the whole shape of this question. The Shard still has something no free viewpoint offers — an **open-air** deck at that altitude — but it is no longer the highest public view in the city, and anything telling you otherwise is out of date.
 
-> 💡 **The Short Version:** **Horizon 22** is free, ticketed, and the highest public viewpoint in London. **The Garden at 120** is free with no booking at all, which makes it the answer at short notice. **One New Change** gives you St Paul's at eye level for nothing. **Parliament Hill** is the best free panorama. And **Frank's Cafe** in Peckham is the best rooftop bar view, from the top of a car park.
+> 💡 **The Short Version.**
+> - **The highest:** **Horizon 22**, level 58 of 22 Bishopsgate, free with a timed ticket and no time limit once inside. It is fully enclosed behind glass.
+> - **At short notice:** **The Garden at 120**, free with no booking at all. Closed on bank holidays and in high wind.
+> - **St Paul's up close:** **One New Change** roof terrace, free and walk-in, reported open 6am to midnight.
+> - **The free panorama:** **Parliament Hill**, with official vistas to both St Paul's and the Palace of Westminster.
+> - **Rooftop bar:** **Frank's Cafe** in Peckham, from the top of a car park. No bookings, card only, and closed until summer 2027.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Free means free — no minimum spend and no drink required. Every price, opening time and booking rule on this page was checked against the venue's own website on 2 September 2026, and where a venue does not publish a figure we say so rather than repeating one. Booking rules and opening hours at the free viewpoints change often; check on the day.

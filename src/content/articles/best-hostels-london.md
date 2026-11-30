@@ -35,7 +35,12 @@ A hostel bed in Zone 1 starts at about **£11 a night**. Four things decide whet
 
 This guide covers **fifteen London hostels**. One puts a private shower and toilet in every dorm. Another puts a shared bathroom on every room type, private rooms included. Two refuse a dorm bed to anyone over 39.
 
-> 💡 **The Short Version:** **[Wombat's](hotel:wombats-city-hostel-london)** near Tower Bridge is the only hostel here where every dorm has its own shower and toilet, and it sells Quiet Dorms as their own category. **[St Christopher's Village](hotel:st-christophers-village)** at London Bridge has Oasis, a female-only floor with its own bathrooms and key card. **[Generator](hotel:generator-london)** has the lowest from-price and is a party hostel. **[YHA London Central](hotel:yha-london-central)** is the one that takes children on ordinary terms. **[Clink 261](hotel:clink261)** is by King's Cross, with shared bathrooms on every room type.
+> 💡 **The Short Version.**
+> - **Private bathrooms:** **[Wombat's](hotel:wombats-city-hostel-london)** near Tower Bridge, the only hostel here where every dorm has its own shower and toilet. It sells Quiet Dorms as their own category.
+> - **Women travelling alone:** **[St Christopher's Village](hotel:st-christophers-village)** at London Bridge, where Oasis is a female-only floor with its own bathrooms and key card.
+> - **The lowest from-price:** **[Generator](hotel:generator-london)**, which is a party hostel.
+> - **With children:** **[YHA London Central](hotel:yha-london-central)**, which takes them on ordinary terms.
+> - **By King's Cross:** **[Clink 261](hotel:clink261)**, with shared bathrooms on every room type.
 
 > 🛏️ **Not sure a dorm is what you want?** London also has five real [capsule hotels](/articles/pod-hotels-london/) — a sealed berth with a shutter, from about £33 a night at Piccadilly Circus. What you give up is the kitchen, and at three of the five, the front desk.
 
