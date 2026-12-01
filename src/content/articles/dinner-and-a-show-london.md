@@ -235,7 +235,7 @@ A wine bar and kitchen off Wigmore Street that turns into a jazz room **Thursday
 <!-- evidence: Dishoom -->
 *£ · Kensington · 4 Derry Street, W8 · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/dishoomkensington/reservations/create/search)*
 
-The Kensington branch of the Bombay café chain has live music **on Wednesdays, Thursdays and Fridays**. It is the ordinary Dishoom menu, with no cover charge: samosas, chicken ruby, house black daal and the nalli nihari biryani. The Sauce, The Handbook, The Nudge and London The Inside all single out this branch for it. Book an evening table and the music comes with it. It is three minutes from High Street Kensington station.
+The Kensington branch of the Bombay café chain has live music **on Thursday and Friday evenings**. It is the ordinary Dishoom menu, with no cover charge: samosas, chicken ruby, house black daal and the nalli nihari biryani. The Sauce, The Handbook, The Nudge and London The Inside all single out this branch for it. Book an evening table and the music comes with it. It is three minutes from High Street Kensington station.
 
 ![The Art Deco dining room at Dishoom Kensington, with orange leather booths, a chequerboard floor and a mezzanine gallery](../../assets/articles/dinner-and-a-show-london/dishoom-kensington.jpg)
 
