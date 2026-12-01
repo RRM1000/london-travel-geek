@@ -106,7 +106,7 @@ A family-owned room. Three of the five fusion lists in this pass name it. Michel
 
 *Angelina on Dalston Lane.*
 
-There is one menu, a **kondate**, the Japanese idea of composing a meal as a sequence, at **£74**. The October menu runs **bluefin tuna with plum and fig leaf**, **shokupan** milk bread with robiola, umeboshi and pistachio, **wild boar cappellacci with kabocha and furikake**, and **squab kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
+There is one menu, a **kondate**, the Japanese idea of composing a meal as a sequence, at **£74**. The menu of 30 November 2026 runs **bluefin tuna with plum and tarragon**, **shokupan** milk bread with robiola, umeboshi and pistachio, **chicken karaage with Sicilian red prawn** and **duck kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
 
 **Allow about two hours, and add 15% service.** Dinner Monday to Friday, and lunch and dinner on Saturday and Sunday. The kitchen cannot work around soya, allium or chilli allergies.
 
@@ -302,7 +302,7 @@ Order the **elote ribs**, strips of corn on the cob with miso mayo, pecorino and
 
 Chef Mauro's Florentine cooking and Dr Min's Korean heritage, on one vegan menu since 2016. Three YouTube creators filmed visits there between 2018 and 2021.
 
-The dish that sums it up is **toppognocchi**: Korean rice cakes and potato gnocchi in tomato passata with gochujang (£15.50). Also **kimchi pasta** (£18.50), **kimchi kimbap** (£14.50) and a pistachio gelato. The kimchi is sold by the jar.
+The dish that sums it up is **toppognocchi**: Korean rice cakes and potato gnocchi in tomato passata with gochujang. Also **kimchi pasta**, **kimchi kimbap** and a pistachio gelato. The kimchi is sold by the jar.
 
 **Open every day, from 4pm Monday to Wednesday, with no online booking** — phone 07749 799469, or walk in.
 
@@ -340,7 +340,7 @@ Omar Shah's restaurant reworks classic French bistro cooking through a Filipino 
 
 *Belly's scallops 'Bicol Express'.*
 
-Order the **chargrilled scallops "Bicol Express"**, after the coconut-and-chilli stew of southern Luzon; **trout kinilaw**, raw fish firmed in vinegar (£13); the **tempura cod pandesal** in a Filipino milk roll (£17); and the **seafood caldereta** (£33). Mains run £24 to £33.
+Order the **chargrilled scallops "Bicol Express"**, after the coconut-and-chilli stew of southern Luzon; **trout kinilaw**, raw fish firmed in vinegar (£13); the **tempura cod pandesal** in a Filipino milk roll (£17); and the **seafood caldereta** (£33). Mains run £18 to £33.
 
 **Closed Monday and Tuesday.** Walk-ins are taken when there is room, and service is 13.5%.
 
@@ -380,7 +380,7 @@ Opened in 1991 as a members' club by Navin Sharma, and themed on the community c
 
 Order the **garlic mogo** (cassava), then **chilli garlic prawns**, **lamb cutlets** off the grill and a **mixed grill** for the table. There are more than 70 dishes, and a large bar to wait at. All the meat is halal.
 
-**Two evening sittings, from 6pm and from 8pm, and children only in the afternoon, all day Sunday and on bank holidays.** Closed Monday lunchtime.
+**Evening tables come in two sittings, from 6pm and from 8pm, and the first has to hand the table back within two hours.** Families are welcome, with a children's menu and high chairs. Closed Monday lunchtime.
 
 ### Jurkish, Brixton — Jamaican and Turkish
 
@@ -388,9 +388,7 @@ Order the **garlic mogo** (cassava), then **chilli garlic prawns**, **lamb cutle
 
 A kitchen inside the Effra Social pub in Brixton, picked by London On The Inside for its fusion list.
 
-The dishes do what the name says: **curry goat manti**, the Turkish dumplings filled with Jamaican curry goat (£9.95), an **oxtail pide** (£11.95), **plantain hummus** (£8) and a **jerk chicken shish** plate. Pudding is **plantain lokma**, fried plantain doughnuts with pistachio milk sauce.
-
-**Weekday lunch, noon to 4pm, is £10 a box**, or a wrap and a pint for the same money.
+The dishes do what the name says: **curry goat manti**, the Turkish dumplings filled with Jamaican curry goat, an **oxtail pide**, **plantain hummus** and a **jerk chicken shish** plate. Pudding is **plantain lokma**, fried plantain doughnuts with pistachio milk sauce.
 
 ---
 
@@ -415,7 +413,6 @@ Off the grill, the **Iberico pork matambre** (£42) and the **Argentine sirloin*
 ## Cheapest
 
 * **Tangra**, Soho — the Tangra Edit sharing menu is **£32 a head**, and Hakka noodles £10.50. Cited by 4 sources.
-* **Jurkish**, Brixton — weekday lunch boxes **£10**. Cited by 1 source.
 * **Fatt Pundit**, Soho and Covent Garden — momos under £9, a two-course pre-theatre menu £33.50. Cited by 8 sources.
 * **Bombay Chow**, Northwood and Wembley — Indo-Chinese starters from £8.25. Cited by 1 source.
 * **Sucre**, Soho — two courses for **£19.50** at lunch. Cited by 2 sources.
