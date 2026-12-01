@@ -318,7 +318,6 @@ Seventeen thousand square feet of former paper factory on Newington Causeway wit
 
 The top of the multi-storey car park at 95a Rye Lane, floors seven to ten, run by the Bold Tendencies arts organisation. Frank's opened in 2009, designed by Practice Architecture, and it is nothing but a bar and some benches on a roof — and it needs nothing more, because the view runs from the London Eye across to the O2 and Crystal Palace. Entry is first come, first served, so arrive early on a clear evening.
 
-**Peckham Levels, on the floors below, is indoors** — a converted car park with kitchens and studios in it, and a completely different proposition. If you came for sky, keep going up.
 
 📍 More in our **[Peckham area guide](/articles/peckham-area-guide/)**.
 
