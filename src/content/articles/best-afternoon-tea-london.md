@@ -5,7 +5,8 @@ description: "London's afternoon teas compared — where the ritual began, which
 heroImage: "../../assets/articles/best-afternoon-tea-london/the-dorchester.jpg"
 heroImageAlt: "Afternoon tea at the Dorchester: a tiered stand of finger sandwiches and pastries on floral china, with champagne flutes on a pink and gold table setting"
 publishedAt: 2026-09-14
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -22,7 +23,7 @@ faq:
   - q: "Which afternoon tea is best with children?"
     a: "One Aldwych runs a Charlie and the Chocolate Factory tea, and The Ampersand in South Kensington themes its around the museums on its doorstep — fossils and periodic-table biscuits. Both are cheaper than the grand hotels."
   - q: "How much does afternoon tea cost in London?"
-    a: "Roughly £70–£95 at a grand hotel, and £45–£65 at the smaller ones. Champagne usually adds £15–£25. The Wolseley is £46.50 and The Stafford £70."
+    a: "Roughly £70–£110 at a grand hotel, and £45–£65 at the smaller ones. Champagne usually adds £15–£25. The Wolseley is £46.50 and The Stafford £70."
   - q: "How far ahead should I book?"
     a: "The Ritz takes months for weekend sittings. Claridge's, The Savoy and The Langham want weeks. The Jumeirah Carlton Tower serves all afternoon rather than in fixed sittings."
 ---
@@ -196,7 +197,7 @@ The **Crystal Moon Lounge**, under a Baccarat crystal chandelier with a Steinway
 
 The distinguishing feature is the **tea master**, who weighs and infuses each blend to order rather than dropping in a bag: a curated leaf list, then delicate finger sandwiches, warm scones and pastries built to the season.
 
-**£75 Monday to Thursday, £85 Friday to Sunday.**
+**£100 Monday to Thursday, £110 Friday to Sunday**, or £129 and £139 with champagne. Served 12.30pm to 5pm daily.
 
 ![Warm scones with pots of jam, curd and clotted cream on a marble table, beside a silver teapot and a cup of green tea](../../assets/articles/best-afternoon-tea-london/corinthia-london.jpg)
 
