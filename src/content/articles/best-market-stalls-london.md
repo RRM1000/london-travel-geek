@@ -5,7 +5,8 @@ description: "The individual traders, not the markets: which stalls at Borough, 
 heroImage: "../../assets/articles/best-street-food-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Shoppers walking past the Mamma Focaccia and Yorkshire Burrito stalls in Camden Market's West Yard under a blue sky"
 publishedAt: 2026-11-21
-updatedAt: 2026-11-21
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-02-21
 sites: [london]
 canonicalSite: london
@@ -40,7 +41,7 @@ These are the individual traders, not the markets. Every stall below is ranked b
 > *Evidence rebuilt 21 November 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **When to go.**
-> **Borough Market is closed on Mondays until 30 November 2026**, when it moves to seven days a week. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
+> **Borough Market is now open seven days a week**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
 
 ---
 
@@ -82,7 +83,7 @@ Iraqi street food built around kubba, dumplings of spiced meat in a rice or bulg
 
 ## Borough Market
 
-The densest run of named traders in London. Borough is open Tuesday to Sunday until 30 November 2026, then every day. Arrive before noon: by 1pm on a Saturday the popular stalls queue into the walkways.
+The densest run of named traders in London. Borough Market is open every day, 10am to 5pm Monday to Friday, 9am to 5pm on Saturday and 10am to 4pm on Sunday, but many stalls close on Mondays. Arrive before noon: by 1pm on a Saturday the popular stalls queue into the walkways.
 
 ### Richard Haward's Oysters
 
@@ -158,7 +159,7 @@ Argentine empanadas: beef, chicken, chorizo, ham and cheese, and a vegetable one
 
 *Shuk at Borough Market.*
 
-Middle Eastern stuffed pitas: chicken shawarma is The Infatuation's order, and The Tour Guy names the lamb sofrito. The Infatuation says the soft, pillowy pitas are worth the wait, and it is a walk-up counter. Like the rest of Borough, it is closed on Mondays until 30 November 2026.
+Middle Eastern stuffed pitas: chicken shawarma is The Infatuation's order, and The Tour Guy names the lamb sofrito. The Infatuation says the soft, pillowy pitas are worth the wait, and it is a walk-up counter, open Monday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm.
 
 ### Mei Mei
 
@@ -168,7 +169,7 @@ Middle Eastern stuffed pitas: chicken shawarma is The Infatuation's order, and T
 
 *Mei Mei at Borough Market.*
 
-Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops: nasi lemak (coconut rice with sambal, fried anchovies, peanuts and egg) and an ox cheek rendang curry. At £15.50 for the nasi lemak in June 2026 it is the dearest plate in this guide. Mark Wiens and The Tour Guy both stop here. Like the rest of Borough, it is closed on Mondays until 30 November 2026.
+Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops: nasi lemak (coconut rice with sambal, fried anchovies, peanuts and egg) and an ox cheek rendang curry. At £15.50 for the nasi lemak in June 2026 it is the dearest plate in this guide. Mark Wiens and The Tour Guy both stop here. It is closed on Mondays.
 
 ### La Tua Pasta
 
