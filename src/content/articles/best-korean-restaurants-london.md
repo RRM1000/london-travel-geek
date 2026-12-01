@@ -11,6 +11,7 @@ heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-09-07
 updatedAt: 2026-12-01
 reviewBy: 2027-01-26
+lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
