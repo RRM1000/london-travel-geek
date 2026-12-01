@@ -32,7 +32,7 @@ CAMRA, the Campaign for Real Ale, doesn't crown one London winner. Its Pub of th
 This guide counts across the eleven branches that published a result, the editorial lists that rank taprooms rather than pubs, the independent specialists who walk the beer miles, and the video crawls that go pub to pub.
 
 > 💡 **The Short Version.**
-> - **The CAMRA winner:** **The Cockpit** in Chislehurst, Bromley's branch Pub of the Year four years running and the Greater London winner in 2026. There is no hot food, so eat first.
+> - **The CAMRA winner:** **The Cockpit** in Chislehurst, Bromley's branch Pub of the Year four years running and the Greater London winner in 2026. The food is a cheese and charcuterie board, so eat first.
 > - **The five-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year in 2012, 2013, 2016, 2017 and 2019, with seven handpumps. The kitchen closes at 2.45pm.
 > - **The most cited:** **Anspach & Hobday: The Arch House** in Bermondsey (six sources), for its London Black porter. It closes early, around 7pm.
 > - **The taproom:** **Exale Brewing & Taproom** in Walthamstow, top of Time Out's list of 22. Open Thursday to Sunday, to 2am on Friday and Saturday.
@@ -73,9 +73,9 @@ Eleven CAMRA branches, thirteen winning pubs, no round where they meet: each pub
 
 Four Pub of the Year wins running for the Bromley branch, and in 2026 the Greater London round agreed: the branch puts it as "Bromley AND Greater London CAMRA Pub of the Year 2026".
 
-A micropub: **one room, no music, no fruit machines**, with **cask ale poured by gravity straight from the cask rather than through a handpump**, a fine-cider list, local gins and a board of Neal's Yard cheeses and cured charcuterie in place of a kitchen.
+A micropub with **cask ale poured by gravity straight from the cask rather than through a handpump**, a fine-cider list, local gins and a board of Neal's Yard cheeses and cured charcuterie in place of a kitchen.
 
-**Both card and cash work, and there's no hot food** — eat first if you want more than the board. 4 Royal Parade, Chislehurst BR7 6NR.
+**Food is a board of cheeses and charcuterie, not a kitchen.** 4 Royal Parade, Chislehurst BR7 6NR.
 
 **Site:** [thecockpitchislehurst.co.uk](https://thecockpitchislehurst.co.uk)
 
@@ -105,7 +105,7 @@ Closed as a pub in 2021, reopened by new owners in March 2025, and judged the be
 
 A single-room Victorian corner pub on Bermondsey Street and Cluny Mews, refurbished in the traditional style rather than knocked through.
 
-**Open to 10pm on weeknights, 11pm Friday and Saturday.** 244 Bermondsey Street, London SE1 3UH.
+244 Bermondsey Street, London SE1 3UH.
 
 ![Hand & Marigold's corner frontage on Bermondsey Street, with orange picnic benches outside](../../assets/articles/best-craft-beer-pubs-london/hand-and-marigold.jpg)
 
@@ -117,7 +117,7 @@ CAMRA describes it as "a classic story of rags to riches then back to rags and f
 
 The pour is **a constantly changing range of cask ales, keg beers and real ciders**, in a plain room, with toasties, scotch eggs, sausage rolls and Pieminister pies on the food list, and a jazz night that has run since the nineties.
 
-**Closed Mondays; open 4pm to 11pm Tuesday and Wednesday, from 12pm Thursday to Sunday, to 1am on Friday and Saturday and 10pm on Sunday.** 26 Wenlock Road, London N1 7TA.
+**Closed Mondays; open 4pm to 11pm Tuesday and Wednesday, from noon Thursday to Sunday, to 1am on Friday and Saturday and 10pm on Sunday.** 26 Wenlock Road, London N1 7TA.
 
 **Site:** [wenlockarms.com](https://wenlockarms.com)
 
@@ -175,10 +175,10 @@ The kitchen does burgers, and the room is large, not a two-table micropub.
 
 | Branch | Pub | Where | What it is |
 | --- | --- | --- | --- |
-| Bexley | The Robin Hood & Little John | Bexleyheath | A 1830s back-street local; seven real ales and two rotating guests, food Tue–Sat lunchtimes only |
+| Bexley | The Robin Hood & Little John | Bexleyheath | A 1830s back-street local; seven real ales and two rotating guests |
 | Kingston & Leatherhead *(joint)* | The Antelope | Surbiton | Original home of Big Smoke Brew Co.; 10 real ales, 5 ciders, 14 keg lines |
 | Kingston & Leatherhead *(joint)* | Jolly Coopers | Epsom | A working brewpub — cask-conditioned ales brewed on site under the Fuzzchat name |
-| Enfield & Barnet *(2025)* | Ye Olde Mitre Inne | High Barnet | Grade II-listed Greene King house, pub on the site since 1553 — not the Holborn Ye Olde Mitre |
+| Enfield & Barnet *(2025)* | Ye Olde Mitre Inne | High Barnet | Greene King pub on the Great North Road, thought to be the area's oldest coaching house, with food served until 9pm — not the Holborn Ye Olde Mitre |
 | Richmond & Hounslow | The Mitre | Richmond | Free house, 14 handpumps, an ever-changing cask and craft list, build-your-own pizza |
 | West London | The Bear | Paddington | Independent family-owned pub; 6 cask ales and 29 keg lines |
 | West Middlesex *(2025)* | The Dodo Micropub | Hanwell, Ealing | One-room free house, up to 5 changing cask ales on gravity dispense |
@@ -338,7 +338,7 @@ Mostly standing room, and it fills when Borough Market does; go early or late.
 
 ![The Market Porter's green Victorian frontage at Borough Market, with a chalkboard advertising its 6am to 9am early morning opening](../../assets/articles/best-craft-beer-pubs-london/the-market-porter.jpg)
 
-**The Sutton Arms** in Clerkenwell is a small, traditional freehouse with an upstairs dining room, though it closes early, around 7pm most nights.
+**The Sutton Arms** on Great Sutton Street in Clerkenwell is a traditional corner pub.
 
 ![The Sutton Arms' ornate Victorian corner frontage on Great Sutton Street, Clerkenwell](../../assets/articles/best-craft-beer-pubs-london/the-sutton-arms-clerkenwell.jpg)
 
@@ -358,7 +358,7 @@ Holborn's **Ye Olde Mitre** — a completely different pub from the Barnet CAMRA
 
 **The Black Eel, Dalston** opened in October 2025 inside the former F Cooke pie-and-mash shop, run by the same team as Exale. The original tiled pie-and-mash fittings are still up.
 
-**The Three Lords, City of London** — taken on by London Brewing Co in late 2025 and trading under the same roof, listed in some places as Ye Three Lords, now serving the brewery's own range.
+**The Three Lords** on the Minories, in the City of London, is listed in some places as Ye Three Lords.
 
 ---
 
