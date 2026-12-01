@@ -5,8 +5,9 @@ description: "Japanese-Italian, Indo-Chinese, Nikkei, Korean-European and Mexica
 heroImage: "../../assets/articles/unusual-restaurants-london/sushisamba.jpg"
 heroImageAlt: "A high dining room on the 38th floor of Heron Tower, with arched bamboo poles and hanging plants overhead, orange velvet banquettes and floor-to-ceiling windows over London"
 publishedAt: 2026-10-07
-updatedAt: 2026-11-09
-reviewBy: 2027-01-04
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
+reviewBy: 2026-12-22
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -24,7 +25,7 @@ faq:
   - q: "Do I need to book a fusion restaurant in London?"
     a: "For Sollip, yes, and early: tables are released two months ahead on the first of each month. Angelina, Bar des Prés, Chotto Matte and SUSHISAMBA all take online bookings and fill at weekends. Cálong keeps some tables back for walk-ins, Belly takes walk-ins when it has room, and Vegan Yes on Brick Lane runs no online booking at all."
   - q: "Is fusion food in London expensive?"
-    a: "It can be. Sollip's dinner menu is £152 and SUSHISAMBA's set menus start at £95. But Tangra's sharing menu is £32 a head, Bintang's mains are £16 to £19, Fatt Pundit's momos are under £9, and Ayllu's five-course weekday lunch is £29."
+    a: "It can be. Sollip's dinner menu is £152 and SUSHISAMBA's set menus start at £95. But Tangra's sharing menu is £32 a head, Bintang's mains are £16 to £19, Fatt Pundit's momos are under £9, and Ayllu's five-course weekday lunch is £29 (not 23 November to 25 December 2026)."
 ---
 
 **This guide is the narrow version of fusion**: restaurants that put two named cuisines into the same dish and say so on their own menus. A pan-Asian menu with sushi on one page and pad thai on the next is not on it, and the sushi counters are in the [best sushi restaurants guide](/articles/best-sushi-restaurants-london/).
@@ -33,7 +34,7 @@ Some pairings are long established: **Nikkei** came out of Japanese migration to
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Fatt Pundit** (eight of 28 sources), Kolkata's Indo-Chinese cooking. Soho shuts on Sunday and Covent Garden on Monday.
-> - **Japanese-Italian:** **Angelina** in Dalston, a £74 set menu, dinner only on weekdays and lunch at the weekend. **Osteria Angelina** in Spitalfields is the à la carte way in.
+> - **Japanese-Italian:** **Angelina** in Dalston, a £74 set menu, dinner Monday to Friday and lunch and dinner at the weekend. **Osteria Angelina** in Spitalfields is the à la carte way in.
 > - **The Michelin star:** **Sollip** in Bermondsey, Korean-European, with dinner at £152 and lunch at £78. Open Wednesday to Saturday, with tables released on the 1st of each month for two months ahead.
 > - **The Bib Gourmand:** **Cálong** in Stoke Newington, Korean-European at a quarter of Sollip's price. Closed Monday and Tuesday, and it holds some tables for walk-ins.
 > - **Late night:** **Chotto Matte** in Soho, Nikkei cooking, open until 1.30am Monday to Saturday.
@@ -107,7 +108,7 @@ A family-owned room. Three of the five fusion lists in this pass name it. Michel
 
 There is one menu, a **kondate**, the Japanese idea of composing a meal as a sequence, at **£74**. The October menu runs **bluefin tuna with plum and fig leaf**, **shokupan** milk bread with robiola, umeboshi and pistachio, **wild boar cappellacci with kabocha and furikake**, and **squab kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
 
-**Allow about two hours, and add 15% service.** Dinner only on weekdays, lunch at the weekend. The kitchen cannot work around soya, allium or chilli allergies.
+**Allow about two hours, and add 15% service.** Dinner Monday to Friday, and lunch and dinner on Saturday and Sunday. The kitchen cannot work around soya, allium or chilli allergies.
 
 ### Sollip, Bermondsey — Korean-European, with a Michelin star
 
@@ -135,7 +136,7 @@ Joo Young Won, formerly of Galvin at Windows, runs this 30-cover neighbourhood r
 
 Order **JFC**, Joo's fried chicken, which Michelin notes has been on the menu since the first day, then **tofu mandu** dumplings, **kimchi risotto** and **pork jeyuk**, the chilli-marinated stir-fry. The menu is chalked on a blackboard.
 
-**Dinner Wednesday to Saturday, lunch Friday to Sunday, closed Monday and Tuesday.** It always holds some tables back for walk-ins.
+**Dinner Wednesday to Saturday, lunch Friday to Sunday, closed Monday and Tuesday** apart from dinner on Monday 21 and Tuesday 22 December 2026, for a Korean festive menu. It always holds some tables back for walk-ins.
 
 ### Bar des Prés, Mayfair — French-Japanese, Cyril Lignac's London room
 
@@ -167,7 +168,7 @@ Kurt Zdesar founded the group in 2013. A lounge on the ground floor and a dining
 
 *Chotto Matte, Frith Street. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Chotto_Matte,_Soho,_W1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-Order the **Chotto ceviche** (£19), the **sato maki** of sea bass and salmon tartare, flamed at the table, and **black cod aji miso** (£40), the miso glaze sharpened with Peruvian chilli. The Nikkei sharing menu is £68 a head.
+Order the **Chotto ceviche** (£21), the **sato maki** of sea bass and salmon tartare, flamed at the table, and **black cod aji miso** (£44), the miso glaze sharpened with Peruvian chilli. The Nikkei sharing menu is £74.50 a head.
 
 **Open until 1.30am Monday to Saturday and midnight on Sunday.** The weekday express lunch is £29.95, noon to 5pm.
 
@@ -197,7 +198,7 @@ A Japanese-Peruvian restaurant on the lower level beneath Smith's Bar & Grill in
 
 Start with the raw dishes: **lubina clásica ceviche** (£12), **bluefin tuna tataki** (£16) and the **black cod** in orange dashi butter (£31). Tasting menus are £54 and £69 for the whole table.
 
-**The five-course weekday lunch is £29, noon to 3pm.** No sushi between 4pm and 5pm, and live Spanish guitar on Friday and Saturday nights.
+**The five-course weekday lunch is £29, noon to 3pm, but it does not run from 23 November to 25 December 2026.** No sushi between 4pm and 5pm, and live Spanish guitar on Friday and Saturday nights.
 
 ### Fan, Notting Hill — Japanese, Peruvian and Cantonese
 
@@ -259,7 +260,7 @@ The menu is the Hakka canon: **Hakka chilli chicken** (£14.35), **chicken Manch
 
 Its site lists Fatt Pundit among "our other establishments". Northwood is inside a golf club with outdoor seating and parking; Wembley is a few minutes from the stadium.
 
-Order the **Kolkata chilly paneer** (£9.95), **Tai Pai chicken** (£10.65) and **chicken lollipops**, alongside Mumbai chaat and tandoor dishes. All meat is halal.
+Order the **Kolkata chilli paneer** (£11.95), **chicken lollypop** wings with Szechuan chutney (£10.95) and the **Bombay Chow special mogo**, the East African cassava stir-fried in soy (£10.85), alongside Mumbai chaat and tandoor dishes. All meat is halal.
 
 **Northwood opens for breakfast at 8.30am and closes on Mondays.** Wembley opens every day.
 
@@ -291,7 +292,7 @@ Order the **tagliolini with sweet corn, tuna and uni** (£19), the **pappardelle
 
 A brand that started during lockdown on a Brick Lane market and now has its own room at Bow Wharf, cooking Mexican-Korean street food. The Infatuation rated it 7.8.
 
-Order the **elote ribs**, strips of corn on the cob with miso mayo, pecorino and Korean chilli flakes; the **tuna tostada** with oi-muchim, the Korean cucumber salad; and a **spicy pork belly** or **bulgogi beef taco**. The **Gochu-Gang wings** have won at Wing Fest three times.
+Order the **elote ribs**, strips of corn on the cob with miso mayo, pecorino and Korean chilli flakes; the **tuna tostada** with oi-muchim, the Korean cucumber salad; and a **spicy pork belly** or **bulgogi beef taco**. The wings are the award-winners: the brand says it has won 15 awards at Wing Fest.
 
 **Closed Monday and Tuesday; groups of more than four book by email.** Most dishes carry chilli, soy and sesame.
 
@@ -303,7 +304,7 @@ Chef Mauro's Florentine cooking and Dr Min's Korean heritage, on one vegan menu 
 
 The dish that sums it up is **toppognocchi**: Korean rice cakes and potato gnocchi in tomato passata with gochujang (£15.50). Also **kimchi pasta** (£18.50), **kimchi kimbap** (£14.50) and a pistachio gelato. The kimchi is sold by the jar.
 
-**Open every day, no online booking** — phone 07749 799469, or walk in.
+**Open every day, from 4pm Monday to Wednesday, with no online booking** — phone 07749 799469, or walk in.
 
 ---
 
@@ -319,7 +320,7 @@ The dish that sums it up is **toppognocchi**: Korean rice cakes and potato gnocc
 
 *Guacamole, ceviche and tiradito at Los Mochis.*
 
-Order **spicy salmon on crispy rice** (£21), **maguro ceviche** (£26), the **black cod volcano maki** (£26) and a **dynamite prawn taco** (£20). The whole menu is free of gluten, nuts and celery.
+Order **spicy salmon on crispy rice** (£23), **maguro ceviche** (£28), the **black cod volcano maki** (£26) and a **dynamite prawn taco** (£23). The whole menu is free of gluten, nuts and celery.
 
 **The City site stays open until 3am Thursday to Saturday.** Harden's readers warn it is "easy to rack up a large bill", and service is 13.5% in Notting Hill and 15% in the City.
 
@@ -351,7 +352,7 @@ On the same street since 1987, and by its own account London's oldest Filipino r
 
 Order the **oak-smoked chicken inasal** (£16), **spicy beef sisig** (£17.50), **oxtail kare-kare** in peanut sauce (£19) and the **ulek curry** with tofu and aubergine, chicken or prawns. Mains sit between £16 and £19.
 
-**Card only, and closed on Monday.** Weekend brunch runs Saturday morning and all day Sunday.
+**Card only, and closed on Monday.** Brunch runs 11am to 3pm on Saturday and all day Sunday, when it closes at 6pm.
 
 ---
 
@@ -405,7 +406,7 @@ A modern Argentine restaurant led by chef Jack Godik, whose menu, in its own wor
 
 *Sucre's chandeliers.*
 
-Off the grill, the **Iberico pork matambre** (£42) and the **Argentine sirloin** (£44); from the Italian side, **gnocchi with parmesan and peas**; and a **cheddar and caramelised onion empanada** (£8.50) to start.
+Off the grill, the **Iberico pork matambre** (£42) and the **Argentine sirloin** (£44); to start, a **cheddar and caramelised onion empanada** (£8.50) or the **sea bream tiradito** with strawberry and shiso (£15).
 
 **The set lunch runs Monday to Saturday noon to 4pm**, and the same prices run before and after the theatre. Open until 1am except on Sunday.
 
@@ -416,9 +417,9 @@ Off the grill, the **Iberico pork matambre** (£42) and the **Argentine sirloin*
 * **Tangra**, Soho — the Tangra Edit sharing menu is **£32 a head**, and Hakka noodles £10.50. Cited by 4 sources.
 * **Jurkish**, Brixton — weekday lunch boxes **£10**. Cited by 1 source.
 * **Fatt Pundit**, Soho and Covent Garden — momos under £9, a two-course pre-theatre menu £33.50. Cited by 8 sources.
-* **Bombay Chow**, Northwood and Wembley — Indo-Chinese starters £8 to £11. Cited by 1 source.
+* **Bombay Chow**, Northwood and Wembley — Indo-Chinese starters from £8.25. Cited by 1 source.
 * **Sucre**, Soho — two courses for **£19.50** at lunch. Cited by 2 sources.
-* **Ayllu**, Paddington — five courses for **£29** at weekday lunch. Cited by 1 source.
+* **Ayllu**, Paddington — five courses for **£29** at weekday lunch, except 23 November to 25 December 2026. Cited by 1 source.
 * **Lunch is the way into the expensive rooms**: £78 at Sollip against £152 at dinner, £29.95 at Chotto Matte, £29.50 at SUSHISAMBA Covent Garden.
 
 ## Late
