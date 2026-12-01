@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/delicious-tacos-al-pastor-with-fr
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-31
-updatedAt: 2026-11-15
+updatedAt: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -20,22 +20,22 @@ faq:
   - q: "What is the best Mexican restaurant in London?"
     a: "Kol in Marylebone, where Santiago Lastra cooks Mexican technique using no imported produce at all — the constraint is deliberate, and it holds a Michelin star. Cavita, also in Marylebone, is Time Out's pick."
   - q: "Where can I get good cheap tacos in London?"
-    a: "The market stalls. Guacamoles trades from Peckham, Tooting and Hackney Wick markets with hand-pressed tortillas and a seventeen-spice birria. Taquiza in a Rye Lane arch does tacos around £6 on masa made on site. Comalera in Walthamstow presses its own tortillas, and Club Mexicana is entirely vegan and under £15."
+    a: "The market stalls and arches. Guacamoles trades from Peckham, Tooting and Hackney Wick markets with hand-pressed tortillas. Taquiza in a Rye Lane arch charges £6 a taco. Taca Tacos in Deptford Market Yard does six-hour beef birria, Tacos Padre at Borough Market sells three tacos for £11.90, and Club Mexicana is entirely vegan."
   - q: "Is London Mexican food authentic?"
-    a: "The top end is unusually serious about it. Santo Remedio cooks mole negro and the dishes most London Mexicans skip, and Kol works entirely from British produce. The high-street burrito chains are a different thing altogether."
+    a: "The top end is unusually serious about it. Santo Remedio cooks the dishes most London Mexicans skip, and Kol works entirely from British produce. The high-street burrito chains are a different thing altogether."
   - q: "Where do I find good mezcal in London?"
-    a: "Mestizo in Fitzrovia is a mezcaleria with a dining room attached, and the bar is where to sit. Ixchel in Chelsea leans as hard on mezcal as on the kitchen."
+    a: "Kol in Marylebone has an agave-led Mezcaleria bar, with a drinks list built on Mexican spirits and British botanicals. Mestizo on Hampstead Road is a restaurant and tequila bar, open 12pm to 11pm daily. Los Mochis in Notting Hill says it holds one of the most extensive collections of tequila and mezcal in Europe."
   - q: "What is the difference between a taqueria and a Mexican restaurant here?"
-    a: "The tortilla, mostly. A taqueria presses its own; most restaurants buy them in. Comalera is the clearest example of the difference."
+    a: "The tortilla, mostly. A taqueria presses its own; most restaurants buy them in. The kitchen at Zapote says it makes handmade tortillas."
 ---
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Kol** in Marylebone (nine sources), a Michelin star for Mexican technique on British produce only. Closed Sunday and Monday, and it books months ahead.
-> - **Time Out's pick:** **Cavita** in Marylebone. Closed Monday, and it books weeks ahead.
-> - **The dishes others skip:** **Santo Remedio** in Bermondsey (eight sources), for mole negro and grasshopper guacamole. It books weeks ahead.
-> - **Tacos al pastor:** **El Pastor** (seven sources), with sites in Borough, Soho, King's Cross and Battersea. The Soho branch takes walk-ins.
-> - **Cheap tacos:** **Guacamoles** in Peckham, Tooting and Hackney Wick, for birria tacos, and **Comalera** in Walthamstow, open Friday to Sunday only. Both are walk-in and under £15.
-> - **Mezcal:** **Mestizo** in Fitzrovia, with well over a hundred tequilas and mezcals. The bar takes walk-ins.
+> - **The most cited:** **Kol** in Marylebone (nine sources), a Michelin star for Mexican technique on British produce only. Closed Sunday and Monday; reservations open two months ahead, on the last Friday of each month.
+> - **Time Out's pick:** **Cavita** in Marylebone. Closed Monday.
+> - **The dishes others skip:** **Santo Remedio** in Bermondsey (eight sources), for guacamole with grasshoppers on request.
+> - **Tacos al pastor:** **El Pastor** (seven sources), with sites in Borough, Soho, King's Cross and Battersea. The Soho and Borough branches take walk-ins.
+> - **Cheap tacos:** **Guacamoles** in Peckham, Tooting and Hackney Wick, for birria tacos, **Taquiza** on Rye Lane at £6 a taco, and **Tacos Padre** at Borough Market, three tacos for £11.90.
+> - **Mezcal:** **Kol**'s Mezcaleria bar in Marylebone, and **Mestizo** on Hampstead Road, a restaurant and tequila bar open 12pm to 11pm daily.
 
 > 📊 **The evidence behind this guide.**
 > **11 sources carrying 131 citations** across **59 named restaurants**. **22 restaurants are named by two or more independent sources; 1 holds a Michelin star.**
@@ -47,7 +47,7 @@ faq:
 | If you are near… | Where to eat |
 | --- | --- |
 | **Marylebone** | Kol, Cavita |
-| **Fitzrovia** | Cometa, Mestizo |
+| **Fitzrovia & Euston** | Cometa, Mestizo |
 | **Mayfair & Soho** | El Pastor (Brewer Street), Fonda, Club Mexicana (Mercato Mayfair) |
 | **Borough & London Bridge** | El Pastor, Tacos Padre |
 | **Bermondsey** | Santo Remedio |
@@ -55,7 +55,7 @@ faq:
 | **Notting Hill** | Los Mochis |
 | **Shoreditch** | Zapote |
 | **Dalston & Stoke Newington** | Corrochio's |
-| **Peckham & south** | Guacamoles, Taquiza, Taca Tacos, La Chingada (Rotherhithe) |
+| **Peckham & south** | Guacamoles, Taquiza, Taca Tacos |
 | **East London** | Homies on Donkeys (Leytonstone), Comalera (Walthamstow) |
 | **Tooting** | Guacamoles |
 
@@ -67,24 +67,23 @@ In the order this guide covers them, not a ranking.
 
 | Restaurant | Area | Price | Booking | What to order |
 | --- | --- | --- | --- | --- |
-| **Kol** | Marylebone | ££££ | Months ahead; closed Sunday and Monday | Cornish lobster in chilli butter, langoustine tacos |
-| **Cavita** | Marylebone | ££££ | Weeks ahead; closed Monday | Aged mole, cochinita pibil in banana leaf |
-| **Santo Remedio** | Bermondsey | £££ | Weeks ahead | Mole negro, guacamole with grasshoppers |
-| **Cometa** | Fitzrovia | £££ | Weeks ahead; closed Sunday and Monday | Aguachile, tuna tostadas |
-| **Los Mochis** | Notting Hill | ££££ | Ahead, especially weekends | Tuna tostadas, sashimi with chilli and lime |
-| **Mestizo** | Fitzrovia | £££ | A few days; bar takes walk-ins | Mezcal at the bar, mole poblano |
-| **Ixchel** | Chelsea | £££ | Weeks ahead at weekends | Tacos, ceviche and the agave list |
+| **Kol** | Marylebone | ££££ | Two months ahead; closed Sunday and Monday | £165 seven-course menu |
+| **Cavita** | Marylebone | ££££ | Book; closed Monday | Dinner or brunch menu |
+| **Santo Remedio** | Bermondsey | £££ | Book | Guacamole with grasshoppers, mole xiqueño short rib |
+| **Cometa** | Fitzrovia | £££ | Book; closed Sunday and Monday | Prawn ceviche, crab chilpachole rice |
+| **Los Mochis** | Notting Hill | ££££ | Book | Sashimi, ceviche, tiradito, tacos |
+| **Mestizo** | Euston | £££ | Book online | Tequila list, Mexican menu |
+| **Ixchel** | Chelsea | £££ | Walk-ins welcome; closed Monday | Tacos, ceviche, tequila bar; £28 lunch Monday to Friday |
 | **El Pastor** | Borough, Soho, King's Cross, Battersea | ££ | Bookings and walk-ins | Tacos al pastor off the trompo |
-| **Zapote** | Shoreditch | £££ | Takes bookings; £29 three-course lunch Tuesday to Saturday | Scallop aguachile, tacos on heritage corn |
-| **Corrochio's** | Dalston | £££ | A few days; closed Monday | Cochinita pibil, weekend brunch |
-| **La Chingada** | Rotherhithe, Euston | £ | Walk-in | Al pastor, suadero, carnitas |
-| **Fonda** | Mayfair | £££ | Book ahead | Tacos on tortillas pressed on site, ceviche |
-| **Homies on Donkeys** | Leytonstone | £ | Walk-in; closed Sunday and Monday | Al pastor, birria, baja fish |
+| **Zapote** | Shoreditch | £££ | Takes bookings; £29 three-course lunch Tuesday to Saturday | Seafood aguachile, open-fire cooking |
+| **Corrochio's** | Dalston | £££ | Book; closed Monday | Tacos, weekend brunch with birria quesadillas |
+| **Fonda** | Mayfair | £££ | Book | Regional Mexican classics on British produce |
+| **Homies on Donkeys** | Leytonstone | £ | Takes bookings; closed Sunday and Monday | Tacos |
 | **Guacamoles** | Peckham, Tooting, Hackney Wick | £ | Walk-in | Birria tacos with consommé |
-| **Tacos Padre** | Borough Market | ££ | Walk-in; lunch only, closed Monday | Whatever the market gave them that day |
-| **Taquiza** | Peckham | £ | Walk-in; Wednesday to Saturday | Al pastor, carnitas |
-| **Taca Tacos** | Deptford, Peckham | ££ | Walk-in; closed Monday | Six-hour beef birria, baja fish |
-| **Comalera** | Walthamstow | £ | Walk-in; Friday to Sunday only | Tacos on tortillas pressed to order |
+| **Tacos Padre** | Borough Market | ££ | Walk-up; closed Monday | Beef suadero tacos, three for £11.90 |
+| **Taquiza** | Peckham | £ | Takes bookings; Wednesday to Saturday, evenings | Suadero, carnitas en adobo, £6 a taco |
+| **Taca Tacos** | Deptford, Peckham | ££ | Deptford walk-in, Peckham Saturday and Sunday only; closed Monday | Six-hour beef birria |
+| **Comalera** | Walthamstow | £ | Walk-in | Tacos on tortillas pressed to order |
 | **Club Mexicana** | Mayfair, Liverpool Street | ££ | Walk-in | Jackfruit carnitas, vegan al pastor |
 
 ## Mexican in Soho and the West End
@@ -92,9 +91,9 @@ In the order this guide covers them, not a ranking.
 The nearest to Oxford Circus and Piccadilly Circus:
 
 * **El Pastor Soho**, 66–70 Brewer Street, behind a green door: open until 11pm Monday to Saturday and 8pm on Sunday, and it takes walk-ins as well as bookings. [Full entry](#el-pastor-borough).
-* **Fonda**, 12 Heddon Street, off Regent Street: the sit-down option, with a mezcal list. [Full entry](#fonda-mayfair).
+* **Fonda**, 12 Heddon Street, off Regent Street: Santiago Lastra's second restaurant after Kol, serving regional Mexican classics. [Full entry](#fonda-mayfair).
 * **Club Mexicana** at Mercato Mayfair, five minutes from Bond Street: vegan, walk-in. [Full entry](#club-mexicana-mayfair).
-* **Cometa** on Charlotte Street and **Mestizo** on Hampstead Road are ten to fifteen minutes north of Oxford Circus; the [Fitzrovia guide](/articles/fitzrovia-area-guide/) has what else is on Charlotte Street.
+* **Cometa** on Charlotte Street is ten minutes north of Oxford Circus and **Mestizo** on Hampstead Road is a longer walk towards Euston; the [Fitzrovia guide](/articles/fitzrovia-area-guide/) has what else is on Charlotte Street.
 
 ---
 
@@ -106,9 +105,9 @@ The nearest to Oxford Circus and Piccadilly Circus:
 
 **Santiago Lastra cooks Mexican technique using British ingredients, with no imported produce at all.** It holds a Michelin star.
 
-Instead of avocados and imported chillies: **Cornish lobster in a chilli butter**, langoustine tacos, and moles built from British produce fermented and dried in-house. The **tortillas are made from corn nixtamalised on site**.
+Instead of avocados and imported chillies, Lastra cooks with British produce. The restaurant's menu in December 2026 is a **£165 seven-course menu**.
 
-**££££, closed Sunday and Monday, and it books months ahead.** The mezcal bar downstairs takes walk-ins.
+**££££, closed Sunday and Monday.** Reservations for up to six open two months ahead, with new availability released on the last Friday of each month. Next to the dining room, the agave-led Mezcaleria bar serves antojitos and a drinks list of Mexican spirits and British botanicals.
 
 ![A clay bowl of shredded meat with herbs and pickled onion](../../assets/articles/best-mexican-restaurants-london/kol.jpg)
 *A dish at Kol. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/51604595625), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
@@ -123,9 +122,9 @@ Instead of avocados and imported chillies: **Cornish lobster in a chilli butter*
 
 **Time Out's pick for the best Mexican in London.**
 
-Adriana Cavita worked at Pujol in Mexico City. The menu has **mole** aged for months, **cochinita pibil** cooked in banana leaf, and vegetables over a wood fire. Tortillas are pressed from nixtamalised corn.
+Adriana Cavita's restaurant on Wigmore Street serves lunch, dinner and brunch. Maya Hi Fi, its bar, is open Tuesday to Saturday until 12.30am.
 
-**££££, closed Monday, and it books weeks ahead.**
+**££££, closed Monday.** Last booking is 10.30pm.
 
 ### Santo Remedio, Bermondsey
 
@@ -137,9 +136,9 @@ Adriana Cavita worked at Pujol in Mexico City. The menu has **mole** aged for mo
 
 **Edson and Natalie Diaz-Fuentes cook the dishes most London Mexicans skip.**
 
-**Mole negro**, **soft-shell crab tacos**, and **guacamole topped with grasshoppers** — chapulines, toasted and salted, a Oaxacan garnish. The mole takes days to make.
+**Guacamole** with grasshoppers on request (chapulines, toasted and salted, a Oaxacan garnish), tuna tostadas, and a 12-hour slow-cooked **beef short rib in mole xiqueño**, a mix of dried fruits, chilli and nuts.
 
-**£££ and it books weeks ahead.** Bermondsey, over two floors, and the upstairs room is the calmer one.
+**£££.** The riverside London Bridge restaurant, 152 Tooley Street, is open from 5pm on Monday and Tuesday, from 12pm Wednesday to Saturday and 12pm to 9pm on Sunday, with brunch on Saturday and Sunday from 12pm to 4.30pm.
 
 ---
 
@@ -153,11 +152,11 @@ Adriana Cavita worked at Pujol in Mexico City. The menu has **mole** aged for mo
 
 *£££ · 5 min from Goodge Street* · Cited by 3 sources
 
-**Mexican seafood**: tostadas, ceviche and aguachile rather than a meat-led menu.
+**Contemporary Mexican seafood** built on British waters rather than a meat-led menu.
 
-**Aguachile** is the dish to order: raw prawns cured in lime and chilli water, served cold. **Tuna tostadas** and ceviche either side of it.
+Reviews quoted on its own site pick out the **prawn, burnt mandarin and ginger ceviche**, the **crab chilpachole rice** with smoked-eel cream, and the **fried chicken**.
 
-**£££, closed Sunday and Monday, books weeks ahead.** Small, and the counter is the seat to ask for.
+**£££, open Tuesday to Saturday, 12pm to 3pm and 5pm to 11pm.**
 
 ### Los Mochis, Notting Hill
 
@@ -169,11 +168,11 @@ Adriana Cavita worked at Pujol in Mexico City. The menu has **mole** aged for mo
 
 **Sashimi and maki on the same menu as ceviche, tiradito and tacos.** Japanese-Mexican cooking has a lineage on Mexico's Pacific coast, where Japanese immigrants settled around Sinaloa; Los Mochis is a city in that state.
 
-Order across the divide: **tuna tostadas**, sashimi dressed with chilli and lime rather than soy, and tacos built with Japanese cures. The Notting Hill room is the original; a City rooftop site followed.
+The menu runs from **sashimi and maki** to **ceviches, tiraditos and signature tacos**. The Notting Hill room is on Farmer Street; a second site is on the ninth floor of 100 Liverpool Street in the City.
 
-**££££ and it books ahead**, particularly at weekends. Loud, and designed for a night out.
+**££££.** Open Monday to Friday 12pm to 3.30pm and 5pm to midnight, Saturday from 9.30am to midnight and Sunday from 9.30am to 11pm, with last orders at 10.30pm.
 
-### Mestizo, Fitzrovia
+### Mestizo, Euston
 
 ![Mestizo Mexican Restaurant & Tequila Bar in London](../../assets/articles/best-mexican-restaurants-london/mestizo.jpg)
 
@@ -181,25 +180,25 @@ Order across the divide: **tuna tostadas**, sashimi dressed with chilli and lime
 
 *£££ · 4 min from Euston Square* · Cited by 4 sources
 
-**A mezcaleria and dining room** — sit at the bar for the **tequila and mezcal list** rather than at a table, and it runs to well over a hundred bottles.
+**A Mexican restaurant and tequila bar** on Hampstead Road, between Camden and Euston, open 12pm to 11pm every day.
 
-The kitchen does **mole poblano**, cochinita pibil and chiles en nogada in season, but people come for the bar. Ask the staff to walk you through the mezcals.
+Downstairs, a late party room runs from 8pm: entry is free from 7pm to 8pm and £10 a head after that.
 
-**£££, book a few days ahead** for a table; the bar takes walk-ins. Near Warren Street.
+**£££.** Book through its reservations page.
 
 ### Ixchel, Chelsea
 
 *£££ · 7 min from Sloane Square* · Cited by 4 sources
 
-**A Chelsea room that leans as hard on mezcal and the bar as on the kitchen**, named for the Maya goddess.
+**A Mexican restaurant and tequila bar** on King's Road, Chelsea, named for the Maya goddess. Ximena Gayosso Gonzalez is the chef.
 
 ![A table at Ixchel in front of a planter of lit cacti, with a rattan lampshade above](../../assets/articles/best-mexican-restaurants-london/ixchel.jpg)
 
 *Inside Ixchel, Chelsea.*
 
-Tacos, ceviche and grilled meats from the kitchen, and a long agave list at the bar. It is busiest late.
+Tacos, fresh ceviches, quesadillas and seasonal specials, and a three-course set lunch for £28 on selected weekdays.
 
-**£££ and it books weeks ahead** at weekends. Come for the bar and eat while you are there.
+**£££, closed Monday.** Walk-ins are welcome, subject to availability; book for a guaranteed table.
 
 ---
 
@@ -225,9 +224,9 @@ The Stoney Street original served its first taco **on a house-made heirloom corn
 
 *£££ · 70 Leonard Street* · Cited by 3 sources
 
-Chef Yahir Gonzalez, from Aguascalientes, runs **named heritage varieties** of corn — chalqueño cremoso and cónico rojo from Mexico State, bolita blanco from Oaxaca — with some of it grown on his family's ranch in Jalisco.
+Head chef Yahir Gonzalez, born in Aguascalientes, cooks over open fire: **seafood aguachiles**, handmade tortillas, and fire-grilled meats and vegetables, with heritage corn on the menu daily.
 
-The masa is made from scratch daily. The scallop aguachile with Clamato and pomegranate is the dish.
+Lunch and dinner run Tuesday to Saturday, and it opens on Monday for dinner only. Book through SevenRooms.
 
 ![Sliced meat with pineapple on a corn tortilla](../../assets/articles/best-mexican-restaurants-london/zapote.jpg)
 
@@ -241,25 +240,11 @@ The masa is made from scratch daily. The scallop aguachile with Clamato and pome
 
 *£££ · 76 Stoke Newington Road* · Cited by 4 sources
 
-**Founder Daniel grew up in Guadalajara and trained in the Yucatán**, so the cooking is regional rather than pan-Mexican, and **the cocktail bar runs long after the kitchen stops.**
+**Guadalajara-born Daniel Carrillo, known as Chef Corrochio, opened it in 2021** as a taquería, agave spot and late-night bar. **The Cantina bar runs until 2am on Friday and Saturday.**
 
-Yucatecan and Jaliscan dishes: **cochinita pibil**, tacos with salsas, and a weekend brunch. The bar does agave spirits.
+Weekend brunch includes **birria quesadillas** with a michelada. Restaurant hours: Tuesday to Thursday 6pm to 10pm, Friday 6pm to 10.30pm, Saturday 12pm to 3.30pm and 6pm to 10.30pm, Sunday 12pm to 4pm.
 
-**£££, closed Monday, book a few days ahead.**
-
-### La Chingada, Rotherhithe
-
-![La Chingada Mexican Food ( Surrey Quays) in London](../../assets/articles/best-mexican-restaurants-london/la-chingada.jpg)
-
-*La Chingada Mexican Food ( Surrey Quays).*
-
-*£ · 12 Rotherhithe New Road · also Euston* · Cited by 6 sources
-
-**A small taquería in Rotherhithe.**
-
-The taco list is the menu: **al pastor** carved off the trompo, **suadero**, **carnitas**, chorizo and baja prawn. Al pastor is pork marinated in achiote, stacked on the vertical spit and shaved with pineapple.
-
-**£, walk-in.**
+**£££, closed Monday.** Book through its site.
 
 ### Fonda, Mayfair
 
@@ -269,11 +254,11 @@ The taco list is the menu: **al pastor** carved off the trompo, **suadero**, **c
 
 *£££ · 12 Heddon Street* · Cited by 2 sources
 
-A Mayfair *fonda*; the word means a small family eating house, which this is not.
+A Mayfair *fonda*; the word means a family-owned eatery.
 
-**Tacos on nixtamalised corn tortillas**, ceviche, and grilled meats, with a mezcal and tequila list. The tortillas are pressed on site.
+**Regional Mexican classics through Santiago Lastra's lens**, built on British ingredients. Fonda is the second restaurant from the chef behind Kol.
 
-**£££ and it books ahead.**
+**£££.** Open seven days: Monday is dinner only and Sunday is lunch only. Book through its site.
 
 ### Homies on Donkeys, Leytonstone
 
@@ -283,11 +268,11 @@ A Mayfair *fonda*; the word means a small family eating house, which this is not
 
 *££ · 686 High Road · closed Sunday and Monday* · Cited by 5 sources
 
-**A Leytonstone taco counter** with no room to speak of.
+**A modern Mexican taqueria** on Leytonstone High Road.
 
-Tacos on **hand-pressed tortillas**, with al pastor, birria and baja fish among them, and salsas made in-house. It began as a market stall and the counter format never really changed.
+Tacos, with al pastor, birria and baja fish among them.
 
-**£, walk-in, closed Sunday and Monday.**
+**£, takes bookings, closed Sunday and Monday.** Open Tuesday to Thursday 5pm to 10pm, and Friday and Saturday 12pm to 4pm and 5pm to 11pm.
 
 ---
 
@@ -297,7 +282,7 @@ Tacos on **hand-pressed tortillas**, with al pastor, birria and baja fish among 
 
 *£ · three market stalls* · Cited by 4 sources
 
-**Hand-pressed tortillas dipped in birria juice before they hit the griddle**, from a stall that started in Rye Lane Market.
+**Hand-pressed tortillas dipped in birria juice before they hit the griddle**, from market stalls.
 
 **Birria tacos** are the order: slow-cooked beef, the tortilla stained and crisped in the fat and juices, served with a cup of consommé to dip. Three sites now — Peckham, Tooting and Hackney Wick — all counters.
 
@@ -311,11 +296,11 @@ Tacos on **hand-pressed tortillas**, with al pastor, birria and baja fish among 
 
 *££ · Borough Market Kitchen · closed Mondays*
 
-**Corn nixtamalised on site and tortillas pressed to order** at a Borough Market counter. It is named by five sources.
+**A walk-up taqueria in Borough Market Kitchen, on Winchester Walk**, started by chef Nicholas Fitzgerald as a pop-up in 2017 and in the market since late 2019. It is named by five sources.
 
-Nixtamalisation is cooking dried corn in an alkaline solution before grinding it, which gives a tortilla its corn flavour. The taco fillings change daily with what the market has.
+The **beef suadero with salsa roja** is the favourite: three tacos are £11.90. Every taco is gluten free, and the charred cauliflower, crispy potato and smoked celeriac tacos are vegan.
 
-**££, walk-in, closed Monday.** Market hours only — it is shut by evening, so this is lunch.
+**££, walk-up, no bookings.** Open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm; closed Monday.
 
 ![Two tacos on corn tortillas with salsa and coriander](../../assets/articles/best-mexican-restaurants-london/tacos-padre.jpg)
 *Tacos at Tacos Padre, Borough Market. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/50251889493), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
@@ -326,13 +311,13 @@ Nixtamalisation is cooking dried corn in an alkaline solution before grinding it
 
 *TAQUIZA - Cocina Mexicana.*
 
-*£ · Arch 164, 115 Rye Lane · Wednesday to Saturday only* · Cited by 3 sources
+*£ · Arch 166, 115 Rye Lane · Wednesday to Saturday only* · Cited by 3 sources
 
 A Peckham taquería with **a short taco list**.
 
-Tortillas are pressed to order and fillings rotate: al pastor, carnitas and vegetable options. Salsas are made in-house and set out for you to add yourself.
+Every taco is **£6**: suadero (Mexico City-style confit beef), carnitas en adobo, courgette and bean fritters with chilli cheese, and jackfruit tinga. Bottomless brunch on Saturdays, 12pm to 3pm, is £35 and includes 1.5 hours of margaritas and beer.
 
-**£, walk-in.** Busiest in the evening.
+**£, takes bookings.** Open Wednesday to Friday 6pm to 10pm and Saturday 12pm to 3pm and 6pm to 10pm.
 
 ### Taca Tacos — Deptford and Peckham
 
@@ -342,11 +327,11 @@ Tortillas are pressed to order and fillings rotate: al pastor, carnitas and vege
 
 *£ · market yard and sit-down* · Cited by 2 sources
 
-**Six-hour beef birria and crisp baja fish tacos** out of a Deptford railway arch, with margaritas.
+**Six-hour beef birria tacos** out of Deptford Market Yard, with a second site on Rye Lane in Peckham.
 
-The **beef birria taco** is the signature: six hours of slow cooking, the tortilla griddled in the fat, consommé on the side. The **baja fish** taco is the other order — battered, fried and dressed with slaw and chipotle mayo.
+The **beef birria taco** is the signature: beef braised for six hours in chillies and spices, and a birria combo for the full version. A taco of the month changes monthly.
 
-**££, walk-in, closed Monday.** Two sites.
+**££, closed Monday.** Deptford Market Yard is walk-in only, with an email for groups of six or more: Tuesday to Thursday 6pm to 9.30pm, Friday 12pm to 3pm and 5pm to 10pm, Saturday 12pm to 4pm and 6pm to 10pm, Sunday 12pm to 5pm. Peckham, at 200 Rye Lane, is open Saturday 12pm to 10pm and Sunday 12pm to 6pm, and takes bookings on Tock.
 
 ### Comalera, Walthamstow
 
@@ -360,7 +345,7 @@ The **beef birria taco** is the signature: six hours of slow cooking, the tortil
 
 A *comal* is the flat griddle a tortilla is cooked on: masa is pressed and griddled to order. A short list of fillings and salsas made on site.
 
-**£, walk-in, and open Friday to Sunday only** — closed Monday through Thursday, so check the day before travelling.
+**£, walk-in.** Opening days are posted on its Instagram, @comalera.
 
 ### Club Mexicana, Mayfair
 
@@ -383,8 +368,8 @@ The **jackfruit carnitas** and the vegan **al pastor** are the orders. It is lou
 ## What to know
 
 * **Check the tortilla.** Kitchens that press their own say so.
-* **Mezcal is its own spirit, not smoky tequila.** Ask at Mestizo and they will walk you through it.
-* **Kol and Cavita need booking** weeks ahead. Everything else here is a few days or walk-in.
+* **Mezcal is its own spirit, not smoky tequila.** Kol's Mezcaleria bar is the place to start.
+* **Kol and Cavita need booking.** Kol releases reservations two months ahead, on the last Friday of each month.
 * **Service charge** of 12.5% is discretionary and standard.
 
 ---
