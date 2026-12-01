@@ -107,10 +107,6 @@ Order the **mixed grill**. The menu sells charcoal platters that serve three or 
 
 ### The Counter, Soho
 
-![The Counter - Notting Hill in London](../../assets/articles/best-turkish-restaurants-london/the-counter.jpg)
-
-*The Counter - Notting Hill.*
-
 *£££ · Soho · 15 Kingly Street · Cited by 4 sources*
 
 The Counter now trades from Kingly Street in Soho, with a heated terrace and a late-night music room downstairs, Under the Counter.
