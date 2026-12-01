@@ -43,6 +43,8 @@ for (const f of fs.readdirSync(DIR).filter((f) => f.endsWith(".md")).sort()) {
     const prose = kids.slice(h + 1, e).filter((n) => !isBox(n) && !(n.type === "paragraph" && n.children?.[0]?.type === "emphasis")).map(text).join(" ");
     const box = tokens(text(kids[i]));
     const same = [...tokens(prose)].filter((t) => box.has(t));
+    // A "The deal:" paragraph under a box is a repeat even with no price in it (Black Sheep's app points).
+    if (/\bThe deal:/.test(prose)) same.push('"The deal:" paragraph');
     if (same.length) {
       found++;
       console.log(`${slug} | ${head} | repeated: ${same.join(", ")}`);

@@ -126,9 +126,6 @@ The voucher is valid for two months and covers dairy-free milks, but not extra s
 *Ceremonial grade matcha · app points · order ahead*
 
 **Order** the matcha, which Black Sheep says is ceremonial grade, or the robusta-led coffee: the chain says it serves the first specialty-grade robusta on the market. You can order through the app or Uber Eats, Deliveroo and Just Eat.
-
-**The deal:** the Black Sheep app earns loyalty points and rewards on orders. See [Black Sheep's site](https://www.blacksheepcoffee.co.uk/).
-
 ### Blank Street
 
 *Coffee and matcha · 1 point per £1 · from Brooklyn*
@@ -147,7 +144,7 @@ You earn by ordering in the app or scanning your Wallet in the shop. See [Blank 
 
 **Order** a coffee at the original: a 19th-century watch house on Bermondsey Street that seats ten, open 7am to 5pm on weekdays and 8am to 6pm at weekends. WatchHouse opened the first House there in 2014, started roasting in 2020 and now runs both espresso houses and brunch houses. It serves skimmed milk, oat drink and soya milk as alternatives to whole milk.
 
-**The deal:** download the app and every six stamps earn one free coffee. See [WatchHouse's site](https://watchhouse.com/pages/app). More roasters and counters are in the [best coffee in London](/articles/best-coffee-london/) guide.
+More roasters and counters are in the [best coffee in London](/articles/best-coffee-london/) guide.
 
 ### Grind
 
@@ -163,13 +160,17 @@ At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-res
 
 *App points · five visits in two weeks earns a coffee*
 
-**Order** a coffee, juice, sandwich or shake: the JOE app awards points on all of them. Joe & the Juice says five visits in two weeks earn enough points for a coffee.
+**Order** a coffee, juice, sandwich or shake.
 
-**The deal:** Yellow Gold status adds 10% to your points from 15 items a year, and Pink Diamond adds 20% from 50. See [Joe & the Juice's site](https://www.joejuice.com/).
+**Status tiers:** Yellow Gold status adds 10% to your points from 15 items a year, and Pink Diamond adds 20% from 50. See [Joe & the Juice's site](https://www.joejuice.com/).
 
 ### Knoops
 
 *Five London stores · 50% off coffee before midday · hot chocolate by cocoa percentage*
+
+![An iced chocolate in a Knoops cup on a wooden table, with a small Knoops paper cup behind it](../../assets/articles/coffee-chains-london/knoops-iced-chocolate.webp)
+
+*An iced chocolate at Knoops.*
 
 **Order** a hot chocolate: Knoops sells it by cocoa percentage, from 28% to 100% extra dark, plus a matcha latte and a full range of coffee. The 38% oat milk chocolate and the 54% dark and above are vegan.
 

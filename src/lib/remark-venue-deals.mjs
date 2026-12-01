@@ -128,7 +128,7 @@ function dedupe(deals) {
 
 function line(d, title = "") {
   const when = [d.days, d.times].filter(Boolean).join(", ");
-  const cond = (d.conditions ?? "").split(/;\s*/)[0];
+  const cond = (d.conditions ?? "").split(/;\s*/)[0].replace(/\.\s*$/, "");
   let s = d.offer.replace(/\.$/, "");
   const lower = () => `${s.charAt(0).toLowerCase()}${s.slice(1)}`;
   const place = placeOf(title);
