@@ -1,7 +1,7 @@
 ---
 title: "The Best Places to See Autumn Leaves in London, Cross-Referenced Across Every Major List"
 seoTitle: "Best Places to See Autumn Leaves in London 2026"
-description: "Seven of fifteen independent sources name Richmond Park, Kew's own hours cut by two hours the day the clocks go back, and Kew's head of tree collections is worried about autumn 2026."
+description: "Seven of fifteen independent sources name Richmond Park, Kew closing at 3.15pm through the winter, and Kew's head of tree collections is worried about autumn 2026."
 heroImage: "../../assets/articles/best-places-autumn-leaves-london/richmond-park-autumn-reflection.jpg"
 heroImageAlt: "A Japanese maple in scarlet and orange reflected in a still pond in Richmond Park"
 publishedAt: 2026-09-16
