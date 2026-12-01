@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-ice-cream-london/covent-garden-ice-cream-
 heroImageAlt: "A traditional ice cream van painted cream and pink parked beside a red telephone box on the cobbles at Covent Garden, its menu board covered in cones and lollies"
 publishedAt: 2026-08-25
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2026-12-15
 sites: [london]
 canonicalSite: london
@@ -134,9 +135,9 @@ A Florentine company that started in 1932, it now has twelve shops in London.
 
 *78 Holland Park Avenue · also St John's Wood, Gloucester Road, Bromley* · Cited by 2 sources
 
-An Italian family's gelateria, opened in Bromley in 2015 with Leonardo Ragazzi, owner of the Cremeria Funivia parlour in Bologna, and backed by the Italian footballers Gianfranco Zola and Roberto Di Matteo.
+A gelateria that began in Bologna, built on the family recipes of Leonardo Ragazzi. It also serves coffee, pastries and gelato cakes.
 
-Ingredients come from local farms and from Italy. **Pistachio** and **hazelnut** are among the classic flavours, and there are vegan and coeliac-friendly options.
+**Pistachio** and **hazelnut** are the classic flavours to try.
 
 **£, walk-in.**
 
@@ -160,7 +161,7 @@ A South Kensington gelateria that has traded since July 2004, with Bute Street t
 
 ### La Gelatiera, Covent Garden
 
-*27 New Row · also East Village, Stratford and OXO Tower Wharf* · Cited by 3 sources
+*27 New Row · also East Village in Stratford and OXO Tower Wharf* · Cited by 3 sources
 
 A Covent Garden gelateria churning small batches daily, with on-site production at its East Village shop.
 
