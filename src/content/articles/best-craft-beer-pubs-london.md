@@ -4,6 +4,7 @@ seoTitle: "Best Craft Beer Pubs in London 2026: Ranked"
 description: "There's no single London-wide CAMRA Pub of the Year — the branches judge separately. Thirty-four sources, 325 pubs, breweries and taprooms, and the CAMRA branch winners nobody puts on one list."
 publishedAt: 2026-06-08
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -12,7 +13,7 @@ tags: [pubs, beer, craft beer, real ale, nightlife]
 draft: false
 faq:
   - q: "What is the best craft beer pub in London?"
-    a: "There's no single answer. The Cockpit in Chislehurst has won its CAMRA branch's Pub of the Year four years running and took the Greater London round too in 2026. The Hope in Carshalton has won the Greater London award five separate times. On the editorial side, Exale Brewing & Taproom tops Time Out's taproom list and Cask Pub & Kitchen, which says it was London's first craft-beer-focused pub when it opened in 2009, tops Secret London's."
+    a: "There's no single answer. The Cockpit in Chislehurst has won its CAMRA branch's Pub of the Year four years running and took the Greater London round too in 2026. The Hope in Carshalton has won the Greater London award seven times, most recently in 2025. On the editorial side, Exale Brewing & Taproom tops Time Out's taproom list and Cask Pub & Kitchen, which says it was London's first craft-beer-focused pub when it opened in 2009, tops Secret London's."
   - q: "Is there an award for craft beer pubs in London?"
     a: "CAMRA's Pub of the Year is the only judged, dated award that reaches this subject, and it doesn't produce one London winner. The Campaign for Real Ale runs the competition branch by branch — eleven London branches have published a current result — and there's no final round where one branch's pub meets another's. Two branches, Croydon & Sutton and Kingston & Leatherhead, ran theirs as parallel dual winners rather than a single pub, so eleven branches produced thirteen winning pubs between them."
   - q: "What's the difference between cask ale and craft keg beer?"
@@ -20,7 +21,7 @@ faq:
   - q: "Where are London's best brewery taprooms?"
     a: "Two beer miles cover most of it. Bermondsey — the stretch of railway arches south of Tower Bridge — has The Kernel, Anspach & Hobday, Cloudwater and half a dozen more within a fifteen-minute walk of each other. Blackhorse Lane in Walthamstow is the newer beer mile, built around Exale Brewing & Taproom."
   - q: "Do London's craft beer pubs take bookings?"
-    a: "Most don't, and don't need to — a micropub with one room and a handpump is a walk-in by design. The taprooms with a kitchen behind them are the exception: Exale, Hackney Church Brew Co, The Pembury Tavern, Howling Hops and Jolly Coopers in Epsom take bookings online, and The Bear in Paddington and The Dark Horse in Croydon both run a booking page for food."
+    a: "Most don't, and don't need to — a micropub with one room and a handpump is a walk-in by design. The taprooms with a kitchen behind them are the exception: Exale, Hackney Church Brew Co, The Pembury Tavern, Howling Hops and Jolly Coopers in Epsom take bookings online, and The Bear in Paddington runs a booking page for food."
   - q: "Which London pub still pours a pint at 6am?"
     a: "The Market Porter at Borough Market, one of only two pubs left in London with a licence for the old market trading hours — it opens 6am to 9am on weekdays before closing and reopening for the normal evening session."
 heroImage: ../../assets/articles/best-craft-beer-pubs-london/the-market-porter.jpg
@@ -33,8 +34,8 @@ This guide counts across the eleven branches that published a result, the editor
 
 > 💡 **The Short Version.**
 > - **The CAMRA winner:** **The Cockpit** in Chislehurst, Bromley's branch Pub of the Year four years running and the Greater London winner in 2026. The food is a cheese and charcuterie board, so eat first.
-> - **The five-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year in 2012, 2013, 2016, 2017 and 2019, with seven handpumps. The kitchen closes at 2.45pm.
-> - **The most cited:** **Anspach & Hobday: The Arch House** in Bermondsey (six sources), for its London Black porter. It closes early, around 7pm.
+> - **The seven-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year seven times, most recently in 2025, with seven handpumps. Lunch is served to 2.45pm.
+> - **The most cited:** **Anspach & Hobday: The Arch House** in Bermondsey (six sources), for its London Black porter.
 > - **The taproom:** **Exale Brewing & Taproom** in Walthamstow, top of Time Out's list of 22. Open Thursday to Sunday, to 2am on Friday and Saturday.
 > - **The original:** **Cask Pub & Kitchen** in Pimlico, open since 2009 and top of Secret London's list. Open to 11pm Monday to Saturday.
 > - **A beer mile on foot:** **Bermondsey** and **Blackhorse Lane**, the two the sources keep returning to. Most of this list is walk-in; book only where there is a kitchen.
@@ -52,7 +53,6 @@ This guide counts across the eleven branches that published a result, the editor
 | **Hackney & Hackney Wick** | Howling Hops, Beer Merchants Tap, The Pembury Tavern, Hackney Church Brew Co. |
 | **Hoxton & Clerkenwell** | The Wenlock Arms, The Sutton Arms |
 | **Euston & Pimlico** | Euston Tap, Cask Pub & Kitchen |
-| **Gospel Oak & Kentish Town** | The Southampton Arms |
 | **Walthamstow (Blackhorse Beer Mile)** | Exale Brewing & Taproom |
 | **Croydon, Sutton & Wimbledon** | The Hope, The Dark Horse, The Sultan |
 | **Kingston & Epsom** | The Antelope, Jolly Coopers |
@@ -83,15 +83,15 @@ A micropub with **cask ale poured by gravity straight from the cask rather than 
 
 *The cheese and charcuterie board at The Cockpit.*
 
-### The Hope, Carshalton — five-time Greater London champion
+### The Hope, Carshalton — seven-time Greater London champion
 
-*£ · Carshalton, Sutton · Cited by 2 sources · Sutton Borough CAMRA Pub of the Year 2026, and Greater London Pub of the Year 2012, 2013, 2016, 2017 and 2019*
+*£ · Carshalton, Sutton · Cited by 2 sources · Sutton Borough CAMRA Pub of the Year 2026, and Greater London Pub of the Year seven times, most recently 2025*
 
-ShortList picked it for the best beer list in London and CAMRA's Sutton branch named it its 2026 winner, independently of each other. It is a mock-Tudor pub with **seven handpumps for real ale** and, per the branch's own count, more than ten Pub of the Year wins, five of them at Greater London level.
+ShortList picked it for the best beer list in London and CAMRA's Sutton branch named it its 2026 winner, independently of each other. It is a mock-Tudor pub with **seven handpumps for real ale** and, per the branch's own count, more than ten branch Pub of the Year wins, seven of them at Greater London level.
 
 Inside: **no TV, no radio, no muzak**, a warren of small rooms rather than one bar, and home-cooked pub food from the kitchen, with rolls and pork pies as available.
 
-**The kitchen closes at 2.45pm**, with some food until 10pm. The pub opens 12pm to 11pm Monday to Saturday and 12pm to 10.30pm on Sunday. 48 West Street, Carshalton SM5 2PR.
+**Lunch is served from 12pm to 2.45pm**, with hot pot meals until 9.30pm. The pub opens 12pm to 11pm Monday to Saturday and 12pm to 10.30pm on Sunday, and doesn't admit under-14s. 48 West Street, Carshalton SM5 2PR.
 
 **Site:** [hopecarshalton.co.uk](https://www.hopecarshalton.co.uk)
 
@@ -175,14 +175,14 @@ The kitchen does burgers, and the room is large, not a two-table micropub.
 
 | Branch | Pub | Where | What it is |
 | --- | --- | --- | --- |
-| Bexley | The Robin Hood & Little John | Bexleyheath | A 1830s back-street local; seven real ales and two rotating guests |
+| Bexley | The Robin Hood & Little John | Bexleyheath | A local on Lion Road that takes table bookings on its own site |
 | Kingston & Leatherhead *(joint)* | The Antelope | Surbiton | Original home of Big Smoke Brew Co.; 10 real ales, 5 ciders, 14 keg lines |
 | Kingston & Leatherhead *(joint)* | Jolly Coopers | Epsom | A working brewpub — cask-conditioned ales brewed on site under the Fuzzchat name |
 | Enfield & Barnet *(2025)* | Ye Olde Mitre Inne | High Barnet | Greene King pub on the Great North Road, thought to be the area's oldest coaching house, with food served until 9pm — not the Holborn Ye Olde Mitre |
-| Richmond & Hounslow | The Mitre | Richmond | Free house, 14 handpumps, an ever-changing cask and craft list, build-your-own pizza |
+| Richmond & Hounslow | The Mitre | Richmond | Free house, 14 handpumps, Neapolitan-style pizza Wednesday to Sunday |
 | West London | The Bear | Paddington | Independent family-owned pub; 6 cask ales and 29 keg lines |
 | West Middlesex *(2025)* | The Dodo Micropub | Hanwell, Ealing | One-room free house, up to 5 changing cask ales on gravity dispense |
-| Croydon & Sutton *(Croydon side)* | The Dark Horse | Selhurst | Reopened July 2025, independent family pub, three changing cask ales |
+| Croydon & Sutton *(Croydon side)* | The Dark Horse | Selhurst | Reopened July 2025 as an independent family pub with three changing cask ales; 221 Gloucester Road, CR0 2DW, opening at 3pm |
 
 ---
 
@@ -256,9 +256,9 @@ Plenty of seating inside, a beer garden out the back, and a wine and spirits ran
 
 The beer to order is **London Black**, a revival of the old London Porter style, poured on draft at the brewery itself; one reviewer called the draft version "easily the best stout on the [mile]."
 
-A working mixed-fermentation brewery with a taproom: **twelve beers on tap**, an arched ceiling and a bottle shop by the door.
+A mixed-fermentation brewery on the Bermondsey Beer Mile with a taproom and a bottle shop under the arch.
 
-**Open Thursday to Sunday only, and closes early, around 7pm.** 118 Druid Street, London SE1 2HH.
+**Open Thursday to Sunday only.** 118 Druid Street, London SE1 2HH.
 
 **Site:** [anspachandhobday.com/the-arch-house](https://www.anspachandhobday.com/the-arch-house)
 
@@ -281,22 +281,6 @@ If an older write-up sends you to "the arch," that's the pre-2024 site — brewi
 ![The Kernel's taproom bar, with a chalkboard listing porters, lagers and saisons beneath rows of globe pendant lights](../../assets/articles/best-craft-beer-pubs-london/the-kernel-brewery.jpg)
 
 *The Kernel's taproom bar.*
-
-### The Southampton Arms, Gospel Oak — "Ales, Cider, Meat," and nothing else claimed
-
-*£ · Gospel Oak · Cited by 3 sources*
-
-The sign outside says **"Ales, Cider, Meat"**: small-batch beers and ciders from UK independent breweries, a short menu built around meat rolls, and no wine list or cocktail menu. Time Out notes the old piano by the way out to the beer garden and the crackly vinyl on the stereo.
-
-It **takes card as well as cash**, though it was cash-only for years.
-
-**Open from midday daily, closing around 11pm or midnight; no bookings.** 139 Highgate Road, London NW5 1LE.
-
-**Site:** [thesouthamptonarms.co.uk](http://www.thesouthamptonarms.co.uk)
-
-![A row of handpumps at the Southampton Arms, below a sign reading that it is the only dedicated ale and cider house in London selling only beers and ciders from small independent UK breweries](../../assets/articles/best-craft-beer-pubs-london/the-southampton-arms.jpg)
-
-*The bar at the Southampton Arms.*
 
 ### Euston Tap, Euston — a pub in a train station's gatehouse
 
@@ -358,7 +342,7 @@ Holborn's **Ye Olde Mitre** — a completely different pub from the Barnet CAMRA
 
 **The Black Eel, Dalston** opened in October 2025 inside the former F Cooke pie-and-mash shop, run by the same team as Exale. The original tiled pie-and-mash fittings are still up.
 
-**The Three Lords** on the Minories, in the City of London, is listed in some places as Ye Three Lords.
+**Ye Three Lords**, 27 Minories, Aldgate, is a refurbished Victorian pub on two floors, open Monday to Saturday to 11pm, pouring London Brewing Company beer brewed at its sister pub The Bohemia in North Finchley. It is sometimes listed as The Three Lords.
 
 ---
 
@@ -368,11 +352,9 @@ Holborn's **Ye Olde Mitre** — a completely different pub from the Barnet CAMRA
 
 **Most of this list is walk-in.** The CAMRA branch winners above are almost all one-room micropubs; turn up and find a seat if there is one.
 
-**The exception is anywhere with a real kitchen.** Exale, Hackney Church Brew Co, The Pembury Tavern and Howling Hops take table bookings on their own sites. Jolly Coopers in Epsom books online through Dojo; The Bear in Paddington and The Dark Horse in Croydon both run their own booking pages for food.
+**The exception is anywhere with a real kitchen.** Exale, Hackney Church Brew Co, The Pembury Tavern and Howling Hops take table bookings on their own sites. Jolly Coopers in Epsom books dining tables online through Dojo, though its bar is walk-in; The Bear in Paddington runs its own booking page for food.
 
-**Cash-only is rarer than its reputation.** The Southampton Arms took cash only for years and now takes card as well.
-
-**Hours vary more than in a restaurant guide.** Anspach & Hobday's taproom opens Thursday to Sunday and closes around 7pm, The Kernel's between 8pm and 10pm and only Wednesday to Sunday, and The Southampton Arms closes around 11pm or midnight. Check the hours before travelling out to a brewery taproom.
+**Hours vary more than in a restaurant guide.** Anspach & Hobday's taproom opens Thursday to Sunday only, and The Kernel's opens Wednesday to Sunday and closes between 8pm and 10pm. Check the hours before travelling out to a brewery taproom.
 
 **"Real ale" and "craft beer" are not opposites here.** Most of the pubs above pour both, a handpump row and a keg wall side by side.
 
