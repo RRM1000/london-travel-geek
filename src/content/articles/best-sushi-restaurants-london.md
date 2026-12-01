@@ -9,7 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tu
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-04-17
 sites: [london]
 canonicalSite: london
@@ -264,7 +265,7 @@ Nobuhisa Takahashi, previously at Nobu, and his wife Yuko opened in the winter o
 
 The **autumn omakase is £170**, plus 12.5% service, with a sake pairing at £95. It cannot cater for allergies or intolerances.
 
-**Bookings go through a request form only, not phone, email or Instagram. January 2027 opens at noon on Tuesday 1 December.** It opens Wednesday to Sunday at 7.30pm.
+**Bookings go through a request form only, not phone, email or Instagram. Each month opens at noon on the 1st of the month before: January 2027 opens at noon on Tuesday 1 December, and February on Friday 1 January.** It opens Wednesday to Sunday at 7.30pm.
 
 ### Cubé, Mayfair — omakase at a counter or a table
 
