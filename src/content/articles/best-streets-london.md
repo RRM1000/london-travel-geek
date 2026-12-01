@@ -5,7 +5,8 @@ description: "Portobello Road, Carnaby Street and Neal's Yard are named by the m
 heroImage: "../../assets/articles/best-streets-london/portobello-road.jpg"
 heroImageAlt: "Shoppers on Portobello Road below a house painted as a Union Jack, with pastel terraces and shop fronts along the street"
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-22
 sites: [london]
 canonicalSite: london
@@ -73,7 +74,7 @@ A count measures how often a street is written about, and the three kinds of lis
 | **Marylebone** | Sunday, 10am to 2pm | Baker Street or Bond Street | The farmers' market is on the side streets, not the High Street |
 | **Leadenhall Market** | Shops on weekdays | Bank or Monument | The market is open to walk through at any hour |
 
-> ⚠️ **Columbia Road is a Sunday street.** The flower sellers pack up by about 3pm, and the shops behind them largely close with them. On any other day there is nothing to see.
+> ⚠️ **Columbia Road is a Sunday street.** The flower sellers pack up by about 3pm. Some shops open during the week, at various times, but the flower market itself runs on Sunday only.
 
 ---
 
@@ -87,7 +88,7 @@ A count measures how often a street is written about, and the three kinds of lis
 
 *Portobello Road, below the Union Jack house.*
 
-The road changes as you walk north. Antiques are at the Notting Hill Gate end, food and fruit and veg in the middle, and vintage clothes and records under the Westway flyover at the northern end. **Saturday is the full market and the only day the antique arcades open**, and the road fills from end to end. **Friday** is quieter and better if you want to buy, with room to negotiate.
+The road changes as you walk north. Antiques are at the Notting Hill Gate end, food and fruit and veg in the middle, and vintage clothes and records under the Westway flyover at the northern end. **Saturday is the full market and the only day the antique arcades open**, and the road fills from end to end. **Friday** is the second-busiest day, with antiques at the southern end, food in the middle and vintage clothes to the north all trading, and it is less crowded than Saturday.
 
 Condé Nast Traveler describes it as a 19th-century country lane that joined Portobello Farm to Kensal Green. The pastel houses in the photographs are mostly on the streets either side, not on the road itself: our [guide to Notting Hill's colourful houses](/articles/notting-hill-colourful-houses/) says where. Walk it north and take the Tube back from Ladbroke Grove. Our [markets guide](/articles/best-london-markets/) covers the stalls, our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) the hot food stalls on the road and under the Westway, and the [Notting Hill guide](/articles/notting-hill-area-guide/) the area.
 
@@ -111,7 +112,7 @@ The draw in winter is the lights hung across the street. Carnaby's were switched
 
 *Neal's Yard, Covent Garden.*
 
-Seven cobbled streets meet at a sundial monument, and an alley off Short's Gardens opens into Neal's Yard, a small courtyard of painted facades and organic cafés. Monmouth Street and Neal Street are the independent shopping streets running up from the Piazza. Seven Dials Market, a food hall in a former fruit-market warehouse, is free to walk into and open daily, with its own site listing hours from 11am or noon.
+Seven cobbled streets meet at a sundial monument, and an alley off Short's Gardens opens into Neal's Yard, a small courtyard of painted facades and organic cafés. Monmouth Street and Neal Street are the independent shopping streets running up from the Piazza. Seven Dials Market, a food hall in a former fruit-market warehouse, is free to walk into and opens daily at 11am.
 
 **Use Leicester Square or Holborn, not Covent Garden station**, which has no escalators, only lifts and a 193-step spiral staircase. More in our [Covent Garden guide](/articles/covent-garden-area-guide/) and [walking route](/articles/covent-garden-walk/).
 
@@ -285,7 +286,7 @@ Low-rise, largely independent and calm, a few minutes north of Oxford Street: de
 
 *Gieves & Hawkes at No. 1 Savile Row.*
 
-The street of bespoke tailoring: Huntsman is at No. 11 and Gieves & Hawkes at No. 1, where it has been since 1912. You can look at the windows any day, but **two of the three tailors on our Fitzrovia to Mayfair walk are shut at weekends**, and Henry Poole opens on weekdays only. The Beatles' rooftop concert on 30 January 1969 was at No. 3, which is a private building. See the [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/).
+The street of bespoke tailoring: Huntsman is at No. 11 and Gieves & Hawkes at No. 1. You can look at the windows any day, but the tailors keep different hours: **Henry Poole at No. 15 opens Monday to Friday only, 9am to 5.15pm**, and Huntsman opens until 3pm on Saturday and is shut on Sunday. The Beatles' rooftop concert on 30 January 1969 was at No. 3, which is a private building. See the [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/).
 
 ### Jermyn Street — the shirt street
 
@@ -315,7 +316,7 @@ A working Victorian street market running down to the Regent's Canal, with **Lon
 
 *Café tables down Camden Passage, Islington.*
 
-A car-free lane off Upper Street lined with antique, vintage and contemporary shops, outdoor markets and cafés. **Its main market days are Saturday, Sunday and Wednesday**, with other markets on other days; the street's own site says to check before going, since weather can affect openings. See the [Islington guide](/articles/islington-area-guide/).
+A car-free lane off Upper Street lined with antique, vintage and contemporary shops, outdoor markets and cafés. **Its main market days are Saturday, Sunday and Wednesday**, with other markets on other days; the street's own site says to check before going, since weather can affect openings. The markets are due to open most days in December up to Christmas Eve, then close and reopen on 2 January 2027. See the [Islington guide](/articles/islington-area-guide/).
 
 ### Golborne Road — Time Out's second-coolest street in the world
 
@@ -325,7 +326,7 @@ A car-free lane off Upper Street lined with antique, vintage and contemporary sh
 
 *Lisboa Patisserie on Golborne Road. Photo: [Edwardx](https://commons.wikimedia.org/wiki/File:Patisserie_Lisboa,_Golborne_Road,_London_04.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-The short stretch between Portobello Road and Kensal Road. One end is Portuguese, Moroccan and Middle Eastern places to eat, including Café O'Porto, Lisboa Patisserie, Falafel King and the Palestinian Maramia Cafe; the other has the boutiques and a brutalist landmark, Time Out says. **Fruit and veg and hot food stalls trade Monday to Thursday; the bric-a-brac and furniture stalls run Friday and Saturday, and Friday is the busiest day.** In 2025 Time Out ranked Blackstock Road, in north London, 23rd.
+The short stretch between Portobello Road and Kensal Road. One end is Portuguese, Moroccan and Middle Eastern places to eat, including Lisboa Patisserie, Falafel King and the Palestinian Maramia Cafe; the other has the boutiques and a brutalist landmark, Time Out says. **Fruit and veg and hot food stalls trade Monday to Thursday; the bric-a-brac and furniture stalls run Friday and Saturday, and Friday is the busiest day.** In 2025 Time Out ranked Blackstock Road, in north London, 23rd.
 
 ### Exmouth Market — a pedestrianised street at lunchtime
 
