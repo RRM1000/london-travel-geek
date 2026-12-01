@@ -10,7 +10,8 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
 updatedAt: 2026-12-01
-reviewBy: 2027-04-17
+lastFullCheck: 2026-12-01
+reviewBy: 2026-12-07
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -20,13 +21,13 @@ faq:
   - q: "What is the best sushi restaurant in London?"
     a: "Time Out ranks Sushi Tetsu in Clerkenwell first in its list of London's 20 best sushi restaurants: seven seats, one chef, £187 a head. Sushi Kanesaka in Mayfair is the only one of the three restaurants Michelin files under 'Sushi' that holds a star (one, 2026 guide), at £420. Sumi in Notting Hill is named by more sources than anywhere except Sushi Kanesaka."
   - q: "How much does omakase cost in London?"
-    a: "From £51.80 for the lunch omakase at Sushi Kyu in Soho and £89.70 at Cubé in Mayfair, to £170 at Takahashi in South Wimbledon, £230 pre-paid at Juno and Luna, £310 at The Araki and £420 at Sushi Kanesaka. Omakase means the chef chooses every piece; lunch menus run seven to ten pieces of nigiri against 18 or more courses at dinner."
+    a: "From £51.80 for the lunch omakase at Sushi Kyu in Soho (Time Out's figure) and £95 at Cubé in Mayfair, to £170 at Takahashi in South Wimbledon, £230 pre-paid at Juno and Luna, £310 at The Araki and £420 at Sushi Kanesaka. Omakase means the chef chooses every piece; lunch menus run seven to ten pieces of nigiri against 18 or more courses at dinner."
   - q: "Where can I eat sushi in London for under £15?"
-    a: "Sushi Show, the fish supplier's counter on Camden Passage in Angel, sold maki for £6 to £10 in Time Out's July 2026 list. Atari-Ya, another fish supplier, sells nigiri for £2 to £4. Kulu Kulu's conveyor belt in Soho charges £3 to £5.20 a plate. A Reddit reply says Japan Centre reduces its sushi after 8pm."
+    a: "Sushi Show, the fish supplier's counter on Camden Passage in Angel, sold maki for £6 to £10 in Time Out's July 2026 list. Atari-Ya, another fish supplier, had nigiri at £2 to £4 in the same list. Kulu Kulu's conveyor belt in Soho charges £3 to £5.20 a plate. A Reddit reply says Japan Centre reduces its sushi after 8pm."
   - q: "Is there conveyor belt sushi in London?"
     a: "Kulu Kulu on Brewer Street in Soho has run one since 1995, with colour-coded plates and a 45-minute limit, and is shut on Sundays. Moshi Moshi at Liverpool Street station, founded in 1994, says its founder started the kaiten-sushi revolution there, and opens on weekdays only. A Reddit reply says YO! Sushi has stopped running the belt at many sites."
   - q: "Do I need to book sushi in London?"
-    a: "For an omakase counter, yes, and early: Sushi Tetsu releases tables at 12pm each Monday for the following week, Takahashi opens each month's bookings on the 1st of the month before, and ENDO in Chelsea is booked through December. À la carte rooms such as Sushi Atelier, Sumi and Eel Sushi take bookings and walk-ins. Kulu Kulu, Atari-Ya and Sushi Show are walk-in."
+    a: "For an omakase counter, yes, and early: Sushi Tetsu is a seven-seat counter with a waiting list, Takahashi opens each month's bookings on the 1st of the month before, and ENDO in Chelsea opens January and February 2027 at 9am on 7 December, on its own site only. À la carte rooms such as Sushi Atelier, Sumi and Eel Sushi take bookings and walk-ins. Kulu Kulu and Sushi Show are walk-in."
 ---
 
 **Sushi in London is five different meals.** At one end is a seven-seat counter where a chef serves every piece of nigiri to you in turn; at the other is a plate off a conveyor belt for £3. This guide is sorted by how the meal is served, because that settles the price, the booking and the mood before you look at a menu.
@@ -34,11 +35,11 @@ faq:
 It covers restaurants where sushi, sashimi or handrolls are what the kitchen is known for. A Japanese room with a sushi counter among a much longer menu is in a short section near the end, and the [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) covers ramen, izakaya, yakitori and kaiseki.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Sushi Kanesaka** in Mayfair (13 sources), one Michelin star. The omakase is £420 a head plus 15% service, for dinner Tuesday to Saturday.
-> - **Time Out's number one:** **Sushi Tetsu** in Clerkenwell, seven seats and omakase at £187. Tables go on sale at 12pm every Monday for the following week.
+> - **The most cited:** **Sushi Kanesaka** in Mayfair (13 sources), one Michelin star. Time Out puts the omakase at £420 a head before drinks and service, for dinner Tuesday to Saturday.
+> - **Time Out's number one:** **Sushi Tetsu** in Clerkenwell, seven seats and omakase at £187, which Time Out calls one of the most sought-after bookings in the capital.
 > - **À la carte:** **Sumi** in Notting Hill (ten sources), with nigiri by the pair. Monday opens at 5.30pm.
-> - **Omakase for less:** **Sushi Kyu** in Soho, £51.80 at lunch, with ten counter seats. Book.
-> - **By the piece:** **Eel Sushi** in Notting Hill (seven sources), from £4 a piece. Open noon to 10pm daily, and a queue forms from noon.
+> - **Omakase for less:** **Sushi Kyu** in Soho, £51.80 at lunch per Time Out, with ten counter seats. Book.
+> - **By the piece:** **Eel Sushi** in Notting Hill (seven sources), from £4 a piece. Open noon to 10pm daily; the Evening Standard found a queue from noon.
 > - **The conveyor belt:** **Kulu Kulu** in Soho, with plates at £3 to £5.20 and a 45-minute dining policy. Closed Sundays.
 
 > 📊 **The evidence behind this guide.**
@@ -48,12 +49,12 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 
 ## Booking at a glance
 
-* **Weeks ahead:** Sushi Tetsu (tables released at 12pm every Monday for the following week), Takahashi (a month opens on the 1st), ENDO in Chelsea (booked through December), Sushi Kanesaka, The Araki, Maru, Juno and Luna (£230 pre-paid).
+* **Weeks ahead:** Sushi Tetsu (a waiting list), Takahashi (a month opens on the 1st of the month before), ENDO in Chelsea (January and February 2027 open at 9am on 7 December), Sushi Kanesaka, The Araki, Maru, Juno and Luna (£230 pre-paid).
 * **A few days:** Sushi Atelier, Sushi Kyu, Cubé, Mayha, Dinings, Himi, Sasa, Sumi and Kioku.
 * **Book, but walk-ins are taken:** Eel Sushi, Sushi Atelier and Mayha at lunch.
 * **Walk-in counters:** Kulu Kulu and Sushi Show.
 * **By phone:** Eat Tokyo's Soho branch. Ikeda takes no phone bookings, only ResDiary.
-* **Shut Sundays:** Kulu Kulu, Moshi Moshi (shut at weekends), Sushi Atelier, Sushi Kanesaka, Ikeda and Dinings Marylebone.
+* **Shut Sundays:** Kulu Kulu, Moshi Moshi (shut at weekends), Sushi Atelier, Sushi Kanesaka, Maru, Ikeda and Dinings Marylebone.
 
 ## Where they are
 
@@ -63,14 +64,14 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 | **Soho & Carnaby** | Sushi Kyu, Himi, Nanahoshi, Kumori, Miokuru, Kulu Kulu, Eat Tokyo |
 | **Fitzrovia & Marylebone** | Sushi Atelier, Kikuchi, Mayha, Dinings Marylebone |
 | **Covent Garden** | Ukiyo |
-| **Clerkenwell & Angel** | Sushi Tetsu, Sasa, Sushi Show, Zen Mondo |
+| **Clerkenwell & Angel** | Sushi Tetsu, Sasa, Sushi Show |
 | **The City** | Luna, Pham Sushi, Moshi Moshi |
 | **Notting Hill** | Sumi, Eel Sushi, Juno |
 | **Kensington, Chelsea & Belgravia** | Dinings SW3, Yashin Sushi, Yashin Ocean House, Chisou, Sachi, The Fuji Grill, ENDO |
 | **Westminster** | Kioku by Endo |
 | **Battersea** | Kibou |
-| **South London** | Kurisu Omakase (Brixton), Takahashi (South Wimbledon) |
-| **North & west London** | Atari-Ya (Golders Green, Swiss Cottage), Hase-Ya (Ealing), Kampai Kensington |
+| **South London** | Takahashi (South Wimbledon) |
+| **North & west London** | Atari-Ya (Golders Green), Hase-Ya (Ealing), Kampai Kensington |
 
 **Price guide:** **£** under £20 · **££** £20–£50 · **£££** £50–£100 · **££££** £100+, food only.
 
@@ -78,7 +79,7 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 
 ## The winners
 
-Two sources crown different counters. **Time Out's ranked list of 20 puts Sushi Tetsu first and Sushi Kanesaka tenth; Michelin gives a star to Sushi Kanesaka and does not list Sushi Tetsu at all.** Neither is cheap and neither is easy: one is a seven-seat room that releases its tables once a week, the other a 13-seat counter above Park Lane.
+Two sources crown different counters. **Time Out's ranked list of 20 puts Sushi Tetsu first and Sushi Kanesaka eleventh; Michelin gives a star to Sushi Kanesaka and does not list Sushi Tetsu at all.** Neither is cheap and neither is easy: one is a seven-seat room that releases its tables once a week, the other a counter above Park Lane.
 
 ### Sushi Tetsu, Clerkenwell — number one on Time Out's list
 
@@ -92,11 +93,11 @@ Toru Takahashi cuts every piece and his wife Harumi runs the room, at a counter 
 
 It is omakase only, at **£187 a head** (£167 at Saturday lunch), and the Good Food Guide notes a no-photo rule. The Infatuation describes the lone chef nipping, pressing and folding each piece in front of you, a three-hour sitting of marbled tuna and king crab.
 
-**Tables go on sale at 12pm sharp every Monday for the following week, with a waiting list.** Time Out's tip is a midweek solo booking, which is always easier to get. It serves lunch on Tuesday and Wednesday and dinner Tuesday to Saturday.
+**The Infatuation's 2022 review says the online booking opens at 12pm sharp every Monday for the following week, with a waiting list if nothing is free.** Time Out's tip is a midweek solo booking, which is always easier to get. Time Out lists lunch on Tuesday and Wednesday and dinner Tuesday to Saturday.
 
 ### Sushi Kanesaka, Mayfair — the Michelin star
 
-*££££ · 45 Park Lane, W1K 1PN · One Michelin star, 2026 guide · Cited by 13 sources · #10 of 20, Time Out · [book a table](https://www.dorchestercollection.com/london/45-park-lane/dining/sushi-kanesaka)*
+*££££ · 45 Park Lane, W1K 1PN · One Michelin star, 2026 guide · Cited by 13 sources · #11 of 20, Time Out · [book a table](https://www.dorchestercollection.com/london/45-park-lane/dining/sushi-kanesaka)*
 
 ![A pale wooden sushi counter set with red lacquer trays, below a painted blossom frieze.](../../assets/articles/best-sushi-restaurants-london/sushi-kanesaka-mayfair-the-michelin-star.jpg)
 
@@ -104,9 +105,9 @@ It is omakase only, at **£187 a head** (£167 at Saturday lunch), and the Good 
 
 **Named by more sources than any other restaurant here**, from Michelin and the Good Food Guide to eight mastheads and a YouTube creator. It is on Michelin's own 'Sushi' filter with one star, and the counter is cut from a single piece of hinoki cypress.
 
-The omakase is around 18 pieces of nigiri interspersed with steamed abalone or grilled Kobe beef, much of the fish from European waters, at **£420 a head** plus 15% service. Harrison Webb's video set it against £34 of sushi from Japan Centre, and the Good Food Guide's inspectors found the chef skill "even more refined" than at Taku.
+The omakase is around 18 pieces of nigiri interspersed with steamed abalone or grilled Kobe beef, much of the fish from European waters, at **£420 a head** before drinks and service, per Time Out. Harrison Webb's video set it against £34 of sushi from Japan Centre, and the Good Food Guide's inspectors found the chef skill "even more refined" than at Taku.
 
-**It is open for dinner Tuesday to Saturday**, with 13 counter seats and a private room of four. The Good Food Guide notes the room has a no-perfume rule.
+**It is open for dinner Tuesday to Saturday, with sittings at 6pm and 8.30pm, and closed 1 to 21 January 2027.** Its site suits guests aged 12 and over. The Good Food Guide notes the room has a no-perfume rule.
 
 ---
 
@@ -124,9 +125,9 @@ Named by ten sources, from the Good Food Guide and Stylist to Reddit, where one 
 
 Order **toro-taku temaki** and **chef's sashimi** (three types £28), then nigiri by the pair: **akami £12, chutoro £15, otoro £18**. The Infatuation's advice is to stay with raw fish and skip the mains if you want lunch under £100.
 
-**Service is 12.5%, and Monday opens at 5.30pm. A second SUMI opened at 26–27 Devonshire Street, Marylebone, in November 2026.**
+**Service is 12.5%, and Monday opens at 5.30pm. Open seven days. A second SUMI is open at 26–27 Devonshire Street, Marylebone.**
 
-### Maru, Mayfair — twenty courses for ten
+### Maru, Mayfair — around 18 servings, two sittings
 
 *££££ · 18 Shepherd Market, W1J 7QH · Cited by 9 sources · [book a table](https://www.marulondon.com/book-online)*
 
@@ -134,15 +135,15 @@ Order **toro-taku temaki** and **chef's sashimi** (three types £28), then nigir
 
 *The sushi counter at Maru, Shepherd Market. Photo: [Maru London](https://maps.google.com/maps/contrib/115717191225110334303) on Google Maps.*
 
-Michelin files it under 'Sushi' and describes an omakase of around 20 servings, largely British seafood including Cornish, with two dinner sittings. Taiji Maruyama, a third-generation sushi chef who was executive chef at Nobu, cooks for ten guests a night, and Condé Nast Traveller's writer calls it her favourite omakase in London.
+Michelin files it under 'Sushi' and describes an omakase of around 18 servings, largely British seafood including Cornish, with two dinner sittings. Taiji Maruyama is a third-generation sushi chef who was executive chef at Nobu, and Condé Nast Traveller's writer calls it her favourite omakase in London.
 
 The fish is dry-aged, the technique the team first showed at Taka, and the menu changes daily. The entrance is easy to miss.
 
-**You pay when you book, and arrive on time: there are two sittings and each is served together.**
+**You pay when you book, and arrive on time: there are two dinner sittings. Michelin lists it open Wednesday to Friday for dinner and Saturday for lunch and dinner, and closed Sunday to Tuesday.**
 
 ### Eel Sushi, Notting Hill — walk-ins, from £4 a piece
 
-*£££ · 118 Talbot Road, W11 1JR · Cited by 7 sources · [book a table](https://www.sevenrooms.com/reservations/eelsushi)*
+*£££ · 118 Talbot Road, W11 1JR · Cited by 7 sources · #2 of 20, Time Out · [book a table](https://www.sevenrooms.com/reservations/eelsushi)*
 
 Condé Nast Traveller calls it "the coolest restaurant in West London", and the Evening Standard gave it five stars in June 2025. A boxy room clad in Swiss pine across the road from Dorian, with two six-person counters and a window.
 
@@ -160,33 +161,33 @@ Order by the piece: **akami £4, chutoro £6, toro £8, eel £7, scallop £9, lo
 
 **Named in 7 of the 15 Reddit threads, as many as Eat Tokyo and more than any other restaurant**, for sushi that is good, affordable and unintimidating; a poster notes it uses real wasabi root. The Infatuation calls it "the holy grail of sushi: high-quality, affordable, and exciting", and it is the sister of Chisou.
 
-Sets start at **£28 for 13 pieces**, and Time Out lists a **15-piece premium omakase at £62**. A counter faces the chefs and a lower room has banquettes; a one-hour, piece-by-piece counter omakase runs at 6pm Tuesday to Friday.
+Time Out puts **sushi sets at £28 to £34** and a **15-piece premium omakase at £62**. A counter faces the chefs and a lower room has banquettes; a one-hour, piece-by-piece counter omakase runs at 6pm Tuesday to Friday.
 
 **Closed Sunday and Monday**; Tuesday to Friday noon to 3pm and 5.30 to 10pm, Saturday noon to 10pm. Walk-ins are welcome.
 
 ### Sushi Kyu, Soho — ten seats, from £51.80
 
-*££ · 30 Brewer Street, W1F 0SS · Cited by 7 sources · #9 of 20, Time Out · [book a table](https://www.opentable.co.uk/r/sushi-kyu-reservations-london?restref=347577)*
+*££ · 30 Brewer Street, W1F 0SS · Cited by 7 sources · #10 of 20, Time Out · [book a table](https://www.opentable.co.uk/r/sushi-kyu-reservations-london?restref=347577)*
 
 ![Two pieces of nigiri, one topped with caviar, on a wooden board at a counter.](../../assets/articles/best-sushi-restaurants-london/sushi-kyu-soho-ten-seats-from-51-80.jpg)
 
 *Nigiri at Sushi Kyu. Photo: [David Farkas](https://maps.google.com/maps/contrib/110512687917159531322) on Google Maps.*
 
-Opened in 2024 by Takamasa Mogi, who founded Cubé, with chefs he trained, and the Good Food Guide's inspectors list it as a go-to for an omakase that is not £400. Ten counter seats around a plain wooden counter.
+The sister restaurant of Cubé, led by Chef Mogi with chefs trained at Cubé, and the Good Food Guide's inspectors list it as a go-to for an omakase that is not £400. Ten counter seats around a plain wooden counter.
 
-The **omakase is £89**: two appetisers, nine pieces of nigiri, a temaki and dessert. The **lunch omakase is £51.80** (seven pieces) and a **pre-theatre omakase is £59**, served from the early afternoon to the early evening.
+The **omakase is £89**: two appetisers, nine pieces of nigiri, a temaki and dessert. Time Out lists a **lunch omakase at £51.80** (seven pieces), and the **pre-theatre omakase is £59**, served from the early afternoon to the early evening.
 
-**Open daily, noon to 3pm and from 5.30pm.** A Reddit reply says "only 10 seats at the counter", so book.
+**Open daily; Monday to Thursday it shuts from 3pm to 5.30pm, and Friday to Sunday it serves through the afternoon.** A Reddit reply says "only 10 seats at the counter", so book.
 
 ### Tobi Masa, Mayfair — Masa Takayama's London counter
 
 *££££ · The Chancery Rosewood, 30 Grosvenor Square, W1K 6AN · Cited by 7 sources · [book a table](https://www.rosewoodhotels.com/en/the-chancery-london/dining/tobi-masa)*
 
-Masayoshi Takayama's first London restaurant, in the former American embassy, with seven counter seats for omakase and tables for a wider menu. The Week ranks it first on its list of Japanese restaurants.
+Masayoshi Takayama's London restaurant, in the former American embassy, with seven counter seats for omakase and tables for a wider menu. The Week ranks it first on its list of Japanese restaurants.
 
-The omakase is **£295 a guest** on the operator's sample menu: toro tartare with caviar, kampachi sashimi and a fried oyster before a run of nigiri that includes kinmedai, hotate and negi toro. Country & Town House points to the "Masa Pasta" made entirely from fish.
+The omakase opens with toro tartare with caviar, kampachi sashimi and a fried oyster before a run of nigiri that includes kinmedai, hotate and negi toro. Country & Town House points to the "Masa Pasta" made entirely from fish.
 
-**The counter is dinner only, 5.30 to 9.30pm per Luxury London.** The tables take the long à la carte.
+**It opens Tuesday to Saturday from 5.30pm, dinner only, and closes Sunday and Monday.** The tables take the long à la carte.
 
 ### Temaki, Mayfair — handrolls, daily
 
@@ -202,15 +203,15 @@ The rice is "generally excellent", and rolls arrive one at a time across a centr
 
 **Open every day, noon to 3pm and 5pm to 11pm, with the last seating at 10pm.**
 
-### Atari-Ya, Golders Green and Swiss Cottage — a fish wholesaler's cafés
+### Atari-Ya, Golders Green — a fish wholesaler's café
 
-*££ · 626 Finchley Road, NW11 7RR, and 75 Fairfax Road, NW6 4EE · Cited by 6 sources · #12 of 20, Time Out · [the restaurant's site](https://atariya.co.uk/restaurants/)*
+*££ · 626 Finchley Road, NW11 7RR · Cited by 6 sources · [the restaurant's site](https://atariya.co.uk/restaurants/cafe-japan/)*
 
-**A wholesale fish supplier that sells to restaurants, with cafés and shops of its own.** Jonathan Nunn's Vittles column calls the early branches the place he first tried good sushi, eaten on the shop floor among sacks of rice. The Golders Green restaurant trades as Atariya Café Japan; Hot Dinners rates the West Acton shop at 7 Station Parade for takeaway.
+**A wholesale fish supplier that sells to restaurants, with a café and shops of its own.** Jonathan Nunn's Vittles column calls the early branches the place he first tried good sushi, eaten on the shop floor among sacks of rice. The Golders Green restaurant trades as Atariya Café Japan; Hot Dinners rates the West Acton shop at 7 Station Parade for takeaway.
 
-Time Out puts nigiri at **£2 to £4** and handrolls at £3.80 to £7.35, and names the **negitoro** handroll.
+Time Out's July 2026 list put nigiri at **£2 to £4** and handrolls at £3.80 to £7.35, and named the **negitoro** handroll.
 
-**Café Japan in Golders Green is closed Monday and Tuesday, and serves dinner only on Wednesday and Thursday**, and Reddit names it in 3 of its 15 threads for value. The Golders Green restaurant books through ResDiary.
+**Café Japan in Golders Green is closed Monday and Tuesday, and serves dinner only on Wednesday and Thursday**, and Reddit names it in 3 of its 15 threads for value. It books through ResDiary.
 
 ---
 
@@ -220,7 +221,7 @@ Omakase means "I leave it up to you": you sit at a counter, the chef chooses, an
 
 ### The Araki, Mayfair — one menu, £310
 
-*££££ · Unit 4, 12 New Burlington Street, W1S 3BF · Cited by 5 sources · [the restaurant's site](https://the-araki.co.uk/)*
+*££££ · 12 New Burlington Street, W1S 3BH · Cited by 5 sources · [the restaurant's site](https://the-araki.co.uk/)*
 
 ![A cream stone shopfront with The Araki lettering above a glazed door and black railings.](../../assets/articles/best-sushi-restaurants-london/the-araki-mayfair-one-menu-310.jpg)
 
@@ -230,7 +231,7 @@ Mitsuhiro Araki closed his Ginza restaurant, which held three Michelin stars, in
 
 There is **one menu only, £310 a head** including VAT, with no meat and no alternatives, so tell it about dietary restrictions before you book. The London restaurant lost its three stars in 2019, according to The i Paper, and one Reddit reply says it has sunk since while another calls it "the best experience ever".
 
-**Lunch is offered only to parties of four.**
+**Dinner is Tuesday to Saturday at 6pm and 8.30pm. Lunch needs a party of four; smaller parties can call to ask about joining one.**
 
 ### Sushi Amamoto, Mayfair — formerly Taku
 
@@ -246,23 +247,13 @@ The **tasting omakase is £180 over 17 courses at lunch**, and the **prestige om
 
 **Three sittings, Wednesday to Saturday: 12.30pm, 6pm and 8.30pm.**
 
-### Kurisu Omakase, Brixton — eight seats, from £150
-
-*£££ · 58D Atlantic Road, SW9 8PY · Cited by 5 sources*
-
-Chris Restrepo's Thai-Colombian background runs through 18 courses at a counter of eight seats, with torched fish, a crab curry croquette on nam jim and caviar-topped otoro. The Infatuation rates it 9.4, the highest score on its list, and gives the price as from £150.
-
-Reddit splits: "as good as anywhere in London", and "very average if you exclude the entertainment factor".
-
-**Reddit posters say tables and cancellations are released on its Instagram**, and a booking within a week is possible if you are flexible.
-
 ### Takahashi, South Wimbledon — eight guests a night
 
 *£££ · 228 Merton Road, SW19 1EQ · Cited by 5 sources · [book a table](https://www.takahashi-restaurant.co.uk/rsvp)*
 
 Nobuhisa Takahashi, previously at Nobu, and his wife Yuko opened in the winter of 2015 and take **a maximum of eight guests a day**. Michelin describes small otsumami dishes first, then nigiri one piece at a time: chutoro, otoro, hamachi, scallop.
 
-The **autumn omakase is £170**, plus 12.5% service, with a sake pairing at £95. It cannot cater for allergies or intolerances.
+The **omakase is £170** on its autumn menu, plus 12.5% service, with a sake pairing at £95. It cannot cater for allergies or intolerances.
 
 **Bookings go through a request form only, not phone, email or Instagram. Each month opens at noon on the 1st of the month before: January 2027 opens at noon on Tuesday 1 December, and February on Friday 1 January.** It opens Wednesday to Sunday at 7.30pm.
 
@@ -276,7 +267,7 @@ The **autumn omakase is £170**, plus 12.5% service, with a sake pairing at £95
 
 Chef Masa has led it since 2017, and it sits off Bond Street with a ground-floor counter, tables, a basement bar counter and a private room for seven. It is the original of Sushi Kyu, and in Reddit's September 2026 thread one reply puts the omakase at about £100 a head without drinks.
 
-The **lunch omakase is £89.70** and the **dinner omakase £125**: two appetisers, ten kinds of nigiri and a temaki roll. At a table the nigiri arrives as a plate of ten, not piece by piece.
+The **lunch omakase is £95** (a salad, ten kinds of nigiri, a temaki roll and dessert) and the **Cubé omakase £138** (two appetisers, ten kinds of nigiri, a temaki roll and dessert). At a table the nigiri arrives as a plate of ten, not piece by piece.
 
 **Sit at the counter for the piece-by-piece service.**
 
@@ -296,7 +287,7 @@ Hidden in a former store room of Los Mochis, with six seats around a counter and
 
 *Lunch at Mayha. Photo: [zhenyuan yang](https://maps.google.com/maps/contrib/110128651724197088991) on Google Maps.*
 
-A restaurant that moved from Beirut, with a curved wooden counter of eleven seats and the nigiri at the core of the omakase, according to Michelin. **Lunch is £100**, with two starters, a salad, nigiri, a bowl and dessert, from noon to 2.30pm.
+A restaurant that moved from Beirut, with a curved wooden counter of eleven seats and the nigiri at the core of the omakase, according to Michelin. **Lunch is £100**, with two starters, a salad, nigiri, a bowl and dessert, from noon to 2.30pm Tuesday to Saturday.
 
 **Dinner is £200, Tuesday to Saturday, at 6pm and 8.30pm. Walk-ins are welcome at lunchtime.** On Reddit one diner left hungry after the dinner menu; another calls it a special spot.
 
@@ -306,11 +297,11 @@ A restaurant that moved from Beirut, with a curved wooden counter of eleven seat
 
 The second omakase from the team behind Juno, hidden inside Los Mochis above Liverpool Street, with 12 seats and a 12-course menu in a Sosaku style, meaning classic Edomae technique with unexpected ingredients. The Nudge picks it for the skyline.
 
-**£230, paid in advance, with service included.** Tuesday and Wednesday at 7pm and Thursday and Saturday at 6pm and 8.30pm; guests must be 14 or over, and service begins promptly for everyone at once.
+**£230, paid in advance, with service included.** Tuesday and Wednesday at 7pm and Thursday to Saturday at 6pm and 8.30pm; guests must be 14 or over, and service begins promptly for everyone at once. It is closed 23 to 30 December and on 1 January.
 
 ### Kikuchi, Fitzrovia — a sushi bar since 1998
 
-*£££ · Hanway Street, Fitzrovia · Cited by 3 sources*
+*£££ · 14 Hanway Street, W1T 1UD · Cited by 3 sources*
 
 ![Two glazed dishes of tuna, yellowtail, scallop and salmon roe nigiri.](../../assets/articles/best-sushi-restaurants-london/kikuchi-fitzrovia-a-sushi-bar-since-1998.jpg)
 
@@ -320,7 +311,7 @@ The Good Food Guide rated it Very Good in December 2025 and called it an "off-th
 
 The guide gives the **omakase at £130** and a full carte with sushi selections from £50 to £70.
 
-**A Reddit reply says to "clear it with your bank manager first".**
+**Open Monday to Saturday from 6pm, closed Sunday.** A Reddit reply says to "clear it with your bank manager first".
 
 ### Kioku by Endo, Whitehall — nigiri on a rooftop
 
@@ -332,7 +323,7 @@ The guide gives the **omakase at £130** and a full carte with sushi selections 
 
 On the roof of the Old War Office with a terrace facing Big Ben, and menus built on Endo Kazutoshi's memories: nigiri and sashimi by the piece alongside robata dishes and tartare. Hot Dinners calls it easier to get into than Endo's other restaurants.
 
-Order the **akami and chutoro tartare** (£30) and nigiri from the **Chef Endo's tradition** list: **toro, chutoro and akami** among them. The **chef's table is £175 a head** on its sample menu.
+Order the **akami and chutoro tartare** and nigiri from the **Chef Endo's tradition** list: **toro, chutoro and akami** among them. The **chef's table is £175 a head**, on Fridays and Saturdays from 7pm.
 
 **Ask for the terrace in good weather.**
 
@@ -360,11 +351,11 @@ Start with the **sushi-mori omakase (£37)** or the **Shun-no omakase of five pi
 
 *£££ · 22 Harcourt Street, W1H 4HH · Cited by 2 sources · [book a table](https://booking.resdiary.com/widget/FixedSize/Dinings/656)*
 
-**The sister restaurant, not the Chelsea room.** The Infatuation says its counter is "shoehorned into what was once a hallway" and rates it 7.7; Reddit's favourite here is the fish: "great fresh fish, well crafted classics".
+**Not the Chelsea room: this is the original Dinings, under separate management.** Opened in 2006 by ex-Nobu chefs Tomonari Chiba and Keiji Fuku, it has a counter The Infatuation says is "shoehorned into what was once a hallway"; it rates the room 7.7; Reddit's favourite here is the fish: "great fresh fish, well crafted classics".
 
-The omakase is **£120, £160 or £200 a head** for two or more, and nigiri is by the piece, **akami £5.50**, **chutoro £6.80**, **otoro £9.20**, plus 15% service.
+It serves omakase and nigiri by the piece, and adds an optional 15% service charge.
 
-**Closed Sunday and Monday; books one month ahead, with a £30 charge for a late cancellation.**
+**Closed Sunday and Monday; dinner Tuesday to Saturday, and lunch on Friday and Saturday. It books one month ahead, with a £30 a head charge for a late cancellation.**
 
 ### Himi, Soho — an izakaya with serious nigiri
 
@@ -384,7 +375,7 @@ The **lunch taster is £65, Tuesday to Friday**. On Reddit it is about £80 a he
 
 *£££ · 22–23 Woodstock Street, W1C 2AR, and 31 Beauchamp Place, SW3 1NU · Cited by 5 sources · [book Mayfair](https://booking.resdiary.com/widget/Standard/Chisou/68284) · [book Knightsbridge](https://booking.resdiary.com/widget/Standard/ChisouJapaneseRestaurant/68339)*
 
-The elder sister of Sushi Atelier. The Mayfair room puts a sushi bar in the middle of the floor; Knightsbridge is dark wood and mostly tables. The Infatuation rates the Knightsbridge branch 8.4 and recommends inside-out rolls and the soft shell crab.
+Founded in 2002, and the elder sister of Sushi Atelier. The Mayfair room puts a sushi bar in the middle of the floor; Knightsbridge is dark wood and mostly tables. The Infatuation rates the Knightsbridge branch 8.4 and recommends inside-out rolls and the soft shell crab.
 
 Order **omakase sushi, nine pieces at £32.40**, or the **sashimi for two at £63.40**.
 
@@ -400,9 +391,9 @@ Order **omakase sushi, nine pieces at £32.40**, or the **sashimi for two at £6
 
 A family-run restaurant since 2007, now in bigger premises further down St John Street. It is named in 5 of the 15 Reddit threads, one saying "the best value sushi I've had in London" and another that it served brown tuna sashimi. The Infatuation rates it 7.9.
 
-Order the **nigiri omakase: 8 pieces for £24 or 14 pieces for £39**, or the **tuna sanshoku** of akami, chutoro and otoro.
+Order the **nigiri omakase** or the **tuna sanshoku** of akami, chutoro and otoro.
 
-**Open every day, from 5pm on Monday and 1pm on Sunday; there is a £10 a head charge for no-shows.**
+**Open every day, from 5pm on Monday and 1pm on Sunday. The counter omakase seats ten guests a sitting and books through OpenTable Experiences.**
 
 ### Yashin Sushi, Kensington — nigiri with no soy sauce
 
@@ -414,7 +405,7 @@ Order the **nigiri omakase: 8 pieces for £24 or 14 pieces for £39**, or the **
 
 Founded in 2010 by two chefs who trained at Nobu, and The Infatuation says nothing comes with classic soy: ponzu jelly sits on soft toro and burrata miso on sea bass. The counter seats are the draw.
 
-The **dinner omakase is £25 for five pieces, £35 for eight or £45 for eleven**, and the counter-only **"One by One Ten" is £92**. Lunch sets run £16 to £45.
+The **dinner omakase is £35 for eight pieces or £45 for eleven**, and the counter-only **"One by One" menus are £50 for eight pieces and £60 for eleven**. Lunch sets run £16 to £45.
 
 **Open daily, noon to 3pm and 6pm to 11pm.**
 
@@ -424,9 +415,9 @@ The **dinner omakase is £25 for five pieces, £35 for eight or £45 for eleven*
 
 Yashin Sushi's sister, in an Edwardian building, serving unusual cuts of fish head to tail. Time Out calls the omakase sushi "astonishingly reasonable" for the setting.
 
-The **omakase is £30 for eight pieces, £40 for ten or £50 for twelve**, and there is a five-piece plate of otoro at £45. Sunday has a brunch from noon to 4.30pm.
+The **omakase is £30 for eight pieces, £40 for ten or £50 for twelve**, and there is a five-piece plate of otoro at £45. On Sunday it serves lunch from noon to 4.30pm and dinner from 6pm to 10pm.
 
-**Open Monday to Saturday for lunch and dinner.**
+**Open daily: lunch from noon to 3pm and dinner from 6pm to 11pm Monday to Saturday.**
 
 ### Ikeda, Mayfair — old-school, since 1973
 
@@ -438,9 +429,9 @@ The **omakase is £30 for eight pieces, £40 for ten or £50 for twelve**, and t
 
 A family-run Mayfair room open since 1973, with counter seats in front of the chef. The Infatuation notes a note from Paul Simon by the toilets and "supreme assortments" of tuna, yellowtail and octopus.
 
-Pieces cost **£8.40 for salmon, £9 for tuna and £11.25 for yellowtail**, and the **Sushi Ikeda is ten pieces for £69**.
+Order the **Sushi Ikeda**, ten pieces from the finest fish of the day, or a regular assortment.
 
-**Closed Saturday and Sunday and no phone bookings, only ResDiary. Do not wear perfume.**
+**Closed Saturday and Sunday. Lunch and dinner Monday to Thursday (12pm to 2pm, 6pm to 9pm), and Friday 12pm to 1.30pm and 5.30pm to 9pm. No phone bookings, only ResDiary.**
 
 ### Nanahoshi, Soho — twenty seats, a £30 minimum
 
@@ -448,11 +439,11 @@ Pieces cost **£8.40 for salmon, £9 for tuna and £11.25 for yellowtail**, and 
 
 Formerly Jugemu, a quirky hole-in-the-wall with 20 seats where chef Yuya Kikuchi runs his own idiosyncratic service. The Good Food Guide lists it among its inspectors' go-tos; Hot Dinners warns of as many negative reviews of the service as positive ones of the sushi.
 
-The **multi-course omakase is £120**, with à la carte at less, and there are izakaya dishes such as jellyfish salad. Wallpaper* describes the medium fatty salmon belly served without soy or wasabi.
+There is a multi-course omakase and à la carte, with izakaya dishes such as jellyfish salad. Wallpaper* describes the medium fatty salmon belly served without soy or wasabi.
 
-**There is a minimum spend of £30 a head, and walk-ins have been known.**
+**Book ahead: the room has 20 seats.**
 
-### Sachi, Belgravia — the second floor of the Pantechnicon
+### Sachi, Belgravia — a rooftop in the Pantechnicon
 
 *£££ · 19 Motcomb Street, SW1X 8LB · Cited by 3 sources · [book a table](https://www.sevenrooms.com/reservations/sachilondon)*
 
@@ -460,7 +451,7 @@ The Infatuation says it can feel serious at first but is "a very cool, low-key s
 
 Order **nigiri by the pair: akami £11, chutoro £13, otoro £15**, or the **six-piece nigiri platter at £25**.
 
-**Open Monday to Saturday from noon to 11.30pm, and Sunday noon to 6pm.**
+**Weekday set lunch is £32 (Monday to Friday, noon to 3.30pm), weekend brunch runs Saturday noon to 3pm and Sunday noon to 6pm, and the omakase counter has two sittings, at 7pm and 9pm, Tuesday to Sunday.**
 
 ### Kibou, Battersea — families and bottomless sushi
 
@@ -474,7 +465,7 @@ The London branch of a Cheltenham restaurant, with graffiti and pop art on the w
 
 Order the **volcano roll** (salmon, avocado and tobiko) or the **surf-and-turf nigiri** of seared salmon with wagyu and truffle mayonnaise. A weekend bottomless sushi deal started at £34 in Time Out's list.
 
-**Open daily; Time Out says the rolls are not the most authentic.**
+**Open daily, noon to 11pm (10pm on Sunday); Time Out says the rolls are not the most authentic.**
 
 ### NIJŪ, Mayfair — a sushi counter among sharing plates
 
@@ -508,13 +499,13 @@ Sets or the tasting menu are the best way to go, per Hot Dinners, with hand roll
 
 ### Kumori, Soho — a spa-calm handroll bar
 
-*££ · 26 Denman Street, W1D 7HX · Cited by 2 sources · #7 of 20, Time Out*
+*££ · 26 Denman Street, W1D 7HX · Cited by 2 sources · #8 of 20, Time Out*
 
 Time Out says it feels more like an expensive spa than a restaurant: handrolls in a set of three to five or à la carte, plus some torched nigiri, and no omakase. Its tip is the **crispy rice with tuna** and the torched salmon belly and fatty tuna nigiri.
 
 A **set of three handrolls was £24**, and à la carte rolls £9 to £16 in July 2026.
 
-**Time Out lists Monday as evenings only.**
+**Monday opens at 5.30pm. Walk-ins are welcome and reservations are recommended.**
 
 ### Miokuru, Soho — British fish in a cone
 
@@ -536,7 +527,7 @@ A Reddit poster rates the handrolls 10/10 and says they were there with Jay Rayn
 
 ### Kulu Kulu, Soho — the belt since 1995
 
-*£ · 76 Brewer Street, W1F 9TX · Cited by 3 sources · #4 of 20, Time Out*
+*£ · 76 Brewer Street, W1F 9TX · Cited by 3 sources · #5 of 20, Time Out*
 
 ![Plates of sushi rolls travelling along a conveyor belt past the counter.](../../assets/articles/best-sushi-restaurants-london/kulu-kulu-soho-the-belt-since-1995.jpg)
 
@@ -546,11 +537,11 @@ A Soho staple since 1995. You pick plates off the belt, the colour of each marki
 
 A Reddit reply says it is good if not amazing sushi, decent value and with a good range beyond raw fish, and "about the only place you can enter, eat a decent meal, and leave" quickly.
 
-**Closed on Sundays; Monday to Thursday it opens 12 to 2.30pm and 5 to 9.30pm, and Friday and Saturday until 10pm.**
+**Time Out lists it closed on Sundays, open Monday to Thursday 12 to 2.30pm and 5 to 9.30pm, and Friday and Saturday until 10pm.**
 
 ### Moshi Moshi, Liverpool Street station
 
-*££ · Unit 24, Liverpool Street Station, EC2M 7QH, above platform 1 · Cited by 1 source*
+*££ · Unit 24, Liverpool Street Station, EC2M 7PY, above platform 1 · Cited by 1 source*
 
 ![Chefs working behind a counter with a conveyor belt in the foreground.](../../assets/articles/best-sushi-restaurants-london/moshi-moshi-liverpool-street-station.jpg)
 
@@ -558,7 +549,7 @@ A Reddit reply says it is good if not amazing sushi, decent value and with a goo
 
 Its own site says the founder, Caroline Bennett, started "the kaiten-sushi revolution" in 1994 and buys fish with the Slow Fish campaign in mind. A Reddit reply in November 2025 called it "always the best in the area" for reasonable value near Broadgate.
 
-**Monday to Friday only, 11.30am to 10pm; at weekends it is booked for private hire.** Closed on bank holidays and between Christmas and New Year.
+**Monday 11.30am to 3pm and Tuesday to Friday 11.30am to 10pm; weekends are private hire.** Closed on bank holidays and between Christmas and New Year.
 
 ---
 
@@ -566,7 +557,7 @@ Its own site says the founder, Caroline Bennett, started "the kaiten-sushi revol
 
 ### Sushi Show, Angel and Shoreditch — a fish supplier's counter
 
-*£ · 28 Camden Passage, N1 8ED, and 136 Bethnal Green Road, E2 6DG · Cited by 4 sources · #2 of 20, Time Out · [the restaurant's site](https://sushishowlondon.com/)*
+*£ · 28 Camden Passage, N1 8ED, and 136 Bethnal Green Road, E2 6DG · Cited by 4 sources · #3 of 20, Time Out · [the restaurant's site](https://sushishowlondon.com/)*
 
 ![A shopfront with a red awning reading Sushi Show and four green tables outside.](../../assets/articles/best-sushi-restaurants-london/sushi-show-angel-and-shoreditch-a-fish-supplier-s-counter.jpg)
 
@@ -576,7 +567,7 @@ Run by Kaz Tateishi, who has more than 25 years at Billingsgate fish market, and
 
 Order fresh rather than the pre-made trays: **maki £6 to £10**, **sashimi cut in front of you**, and the **natto hosomaki**. The Infatuation says a piece of fatty tuna nigiri "tastes as good" as a Mayfair restaurant's for less.
 
-**Walk-in only; open Tuesday to Saturday noon to 9pm and Sunday noon to 7pm.** Time Out says sushi is marked down at closing.
+**Walk-in only; Time Out lists it open Monday to Saturday noon to 9pm and Sunday noon to 7pm.** Time Out says sushi is marked down at closing.
 
 ### Eat Tokyo, six branches across London
 
@@ -593,15 +584,14 @@ The menu runs from sushi, sashimi and nigiri to chirashi, unagi and bento boxes.
 * **Hase-Ya**, 10 South Ealing Road, W5 4QA — chef Susumu Hasegawa began on a street food stall and built a loyal following; Hot Dinners lists it among its takeaway picks and says to aim for the donburi bowls and nigiri sets. It is next to the Tetote Factory bakery. *Cited by 3 sources*
 * **Pham Sushi**, The Heron, 5 Moor Lane, EC2Y 9AP — The Infatuation says "around £20 for a 12-piece set" with good nigiri, at the foot of the Heron tower with plenty of red leather; add the ebi tempura. The Evening Standard found bento boxes and sets under £20. *Cited by 3 sources*
 * **Japan Centre**, Panton Street — Harrison Webb began his cheap-versus-expensive sushi video here, spending £34 on sushi, sashimi and other bits. A Reddit reply says reductions start after 8pm. *Cited by 2 sources*
-* **Sushinoen**, 2 White Church Lane, E1 7QR — Londoners on Reddit call it "quality" and "great and budget friendly", worth the trip to Whitechapel. Open Monday to Saturday noon to 11pm and Sunday noon to 10.30pm. *Cited by 2 sources*
-* **Zen Mondo**, 326 Upper Street, N1 2XQ — Japanese owner and chefs and a room with handmade ceramics, between an estate agent and a hair salon; The Infatuation says the temaki and chirashi are particularly good. Closed Monday and Tuesday; Wednesday to Friday evenings, and from 11am at weekends. *Cited by 2 sources*
+* **Sushinoen**, 2 White Church Lane, E1 7QR — Londoners on Reddit call it "quality" and "great and budget friendly", worth the trip to Whitechapel. Open Monday to Saturday noon to 11pm and Sunday noon to 10.30pm, closed 3pm to 5pm Monday to Friday. *Cited by 2 sources*
 * **Kampai Kensington**, 127A Hammersmith Road, W14 0QL — a bamboo-walled Japanese-owned room usually full of families, with a sushi bar for solo diners; The Infatuation calls the scallop nigiri "top-tier" and a Reddit reply names the crispy rice with tuna tartare. A second branch is on Archway Road, Highgate. *Cited by 3 sources*
 
 ---
 
 ## Chains
 
-Sources name these rather than rank them, and no operator page is read for them.
+Sources name these rather than rank them.
 
 * **Sticks'n'Sushi** — named by Secret London and by Reddit, where a reply says it is pricey but worth it for a treat and another that the starters beat the sushi. *Cited by 2 sources*
 * **YO! Sushi** — named in 4 of the 15 Reddit threads, and "not terrible but it's not good" is the polite verdict; a reply says the belt has stopped at many branches. *Cited by 1 source*
@@ -616,12 +606,12 @@ Sources name these rather than rank them, and no operator page is read for them.
 
 These are not sushi restaurants first, but sources name their sushi.
 
-* **[The Fuji Grill](https://www.opentable.co.uk/r/the-fuji-grille-london)**, Beaverbrook Town House, 115 Sloane Street, SW1X 9PJ — a 12-course sushi omakase at £100 (6 to 9pm) and counter nigiri; Michelin calls it "something of a hidden gem". *Cited by 5 sources*
+* **[The Fuji Grill](https://www.opentable.co.uk/r/the-fuji-grille-london)**, Beaverbrook Town House, 115 Sloane Street, SW1X 9PJ — a sushi omakase and counter nigiri; Michelin calls it "something of a hidden gem". *Cited by 5 sources*
 * **[Umu](https://www.sevenrooms.com/reservations/umulondon)**, 14–16 Bruton Place, W1J 6LX — starred by Michelin, with Kyoto-style kaiseki at £260, with a sushi table and a 10-piece chef's nigiri at £75 at lunch. *Cited by 4 sources*
-* **[The Aubrey](https://www.sevenrooms.com/reservations/theaubreymolon)**, Mandarin Oriental, 66 Knightsbridge, SW1X 7LA — an izakaya with a ten-seat omakase bar; a seven-course omakase is £175 a head for two or more. *Cited by 5 sources*
-* **[SUSHISAMBA](https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon)**, Heron Tower and Covent Garden — Japanese, Brazilian and Peruvian on the 38th and 39th floors, with a seven-piece nigiri omakase at £35; cards only. *Cited by 5 sources*
+* **[The Aubrey](https://www.sevenrooms.com/reservations/theaubreymolon)**, Mandarin Oriental, 66 Knightsbridge, SW1X 7LA — an izakaya with a private omakase bar for ten, and a seven-course omakase. *Cited by 5 sources*
+* **[SUSHISAMBA](https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon)**, Heron Tower and Covent Garden — Japanese, Brazilian and Peruvian on the 38th and 39th floors, with a nigiri omakase. *Cited by 5 sources*
 * **[Nobu Old Park Lane](https://www.sevenrooms.com/reservations/nobuoldparklane)**, 19 Old Park Lane, W1K 1LB — tuna nigiri £8.50 and a sushi selection £54; Reddit splits between "excellent quality" and "terrible". *Cited by 7 sources*
-* **[Zuma](https://www.sevenrooms.com/reservations/zumalondon)**, 5 Raphael Street, SW7 1DL — a sushi counter beside the robata, with nigiri from £15 a pair. *Cited by 3 sources*
+* **[Zuma](https://www.sevenrooms.com/reservations/zumalondon)**, 5 Raphael Street, SW7 1DL — a sushi counter beside the robata, with nigiri from £12 a pair. *Cited by 3 sources*
 * **[Roka](https://www.sevenrooms.com/reservations/rokachar)**, 37 Charlotte Street, W1T 1RR — a six-nigiri selection at £23.50 in a robata-led room. *Cited by 3 sources*
 
 ---
@@ -634,15 +624,15 @@ These are not sushi restaurants first, but sources name their sushi.
 
 Endo Kazutoshi's restaurant after the fire that closed Endo at the Rotunda in September 2025, with **ten seats** where he cooks in front of guests. House & Garden's writer called the raw scallop possibly the best thing she had eaten.
 
-**Fully booked until the end of November and December, with a waitlist for cancellations.** MOGA, a listening bar, sits upstairs.
+**Bookings for January and February 2027 open at 9am UK time on 7 December, on its website only, with a waiting list for cancellations.** MOGA, a listening bar, sits upstairs.
 
 ---
 
 ## What to know
 
-* **Lunch is the cheap omakase.** Sushi Kyu is £51.80, Cubé £89.70 and Mayha £100, against £125 to £200 at dinner.
+* **Lunch is the cheap omakase.** Sushi Kyu is £51.80, Cubé £95 and Mayha £100, against £89 to £200 at dinner.
 * **Counter seats are the point.** At Cubé the omakase at a table arrives as a plate of ten pieces; at the counter it is served one at a time.
-* **Service charge runs 12.5% to 15%.** Takahashi and Sumi add 12.5%, Kanesaka and Dinings Marylebone 15%.
+* **Service charge runs 12.5% to 15%.** Takahashi and Sumi add 12.5% and Dinings Marylebone 15%.
 * **Pre-payment is common.** Juno and Luna take £230 up front, and Maru takes payment when you book.
 * **Closed days differ.** Sushi Atelier and Dinings Marylebone shut Sunday and Monday, Ikeda Saturday and Sunday, and Takahashi opens Wednesday to Sunday only.
 
