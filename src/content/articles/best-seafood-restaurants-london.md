@@ -5,7 +5,8 @@ description: "Not our opinion. Every restaurant here is ranked by how many indep
 heroImage: "../../assets/articles/best-seafood-restaurants-london/the-seafood-bar-fruits-de-mer.jpg"
 heroImageAlt: "A fruits de mer platter at The Seafood Bar: oysters, mussels, clams, langoustines, a crab claw, smoked salmon and dressed crab on ice"
 publishedAt: 2026-08-29
-updatedAt: 2026-11-21
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -16,13 +17,13 @@ faq:
   - q: "What is the best seafood restaurant in London?"
     a: "J Sheekey in Covent Garden is named by more independent sources than anything else — nine, across five editorial mastheads, two independent specialists and two video reviewers. Scott's in Mayfair is next on seven. Neither holds a Michelin star; the starred fish kitchens are Behind in Hackney and Angler in Moorgate."
   - q: "Where can I eat oysters cheaply in London?"
-    a: "Sam's Riverside in Hammersmith and Manzi's in Soho both run oyster happy hours at £2 an oyster — Manzi's from 3pm to 7pm Tuesday to Saturday and all day Sunday. Seabird in Southwark runs one daily from 3pm to 6pm. Furness Oyster Bar and Richard Haward's at Borough Market sell them to eat standing up, and Maltby Street Market does the same at weekends."
+    a: "Sam's Riverside in Hammersmith and Manzi's in Soho both run oyster happy hours at £2 an oyster — Manzi's from 3pm to 7pm Tuesday to Saturday and all day Sunday. Seabird in Southwark runs one from 3pm to 6pm, Tuesday to Sunday, at £3 an oyster. The Seafood Bar in Soho has one daily at £1.50 an oyster. Furness Oyster Bar and Richard Haward's at Borough Market sell them to eat standing up."
   - q: "Can visitors go to Billingsgate Fish Market?"
-    a: "Yes. It is the UK's largest inland fish market, open to the public Tuesday to Saturday from 4am to 8:30am, ten minutes' walk from Canary Wharf. Children under 12 and dogs are not allowed on the floor."
+    a: "Yes. It is the UK's largest inland fish market, open to the public Tuesday to Saturday from 4am to 8:30am, near Canary Wharf. Children under 12 are not allowed on the market floor, and dogs are not allowed anywhere on site (assistance dogs excepted)."
   - q: "Which London seafood restaurants have a Michelin star?"
     a: "Behind in Hackney, which took its star in January 2021 after roughly twenty days of trading, and Angler on the roof of the South Place Hotel in Moorgate. Wiltons displays a Michelin Guide certificate on its website, which is a listing and not a star."
   - q: "Is London seafood expensive?"
-    a: "The grand rooms are. But Sam's Riverside does two courses for £26.60, Manzi's lunch is £16 for two courses, Sweetings does a fish pie for £13.50, and a Borough Market fish sandwich is around £8."
+    a: "The grand rooms are. But Sam's Riverside does two courses for £26.60 and Manzi's lunch is £16 for two courses."
 ---
 
 London has no coastline, but Cornish day boats, Devon crab, Scottish langoustines and oysters from Essex and Dorset beds reach its menus the morning after they leave the water.
@@ -31,9 +32,9 @@ Seafood here comes three ways: shucked at an **oyster counter**, cooked whole ov
 
 > 💡 **The Short Version.**
 > - **The most cited:** **J Sheekey** in Covent Garden (nine sources), open since 1896. Sit at the counter for oysters and the fish pie.
-> - **Second:** **Scott's** in Mayfair (seven sources), trading since 1851. Under-sixes are admitted only at weekend and holiday lunch.
+> - **Second:** **Scott's** in Mayfair (seven sources), trading since 1851. Under-sixes are admitted only at lunch on Saturday, Sunday, bank holidays and school breaks.
 > - **The oldest:** **Wiltons** in St James's, founded in 1742. It keeps a dress code, serves dinner only on Saturday and is closed Sunday.
-> - **Starred fish kitchens:** **Behind** in London Fields, open Wednesday to Saturday only, and **Angler** in Moorgate. Both book weeks ahead.
+> - **Starred fish kitchens:** **Behind** in London Fields, open Wednesday to Saturday only, and **Angler** in Moorgate.
 > - **Cheap oysters:** **Manzi's** in Soho, Poole rock oysters from £2, 3pm to 7pm Tuesday to Saturday and all day Sunday.
 > - **Before dawn:** **Billingsgate** fish market is open to the public from 4am to 8:30am, and closed Sunday and Monday.
 
@@ -97,11 +98,11 @@ Sit at the counter for half a dozen and the fish pie rather than booking the din
 
 *££££ · Green Park · Cited by 7 sources*
 
-**Trading since 1851** in a Mount Street room with a crustacea counter. The order is oysters — Gillardeau, Lindisfarne Rocks and Jersey Rocks — whole grilled lobster, and Dover sole meunière on the bone. Hot Dinners describes it as a gold-plated celebrity hangout that also happens to be one of London's oldest restaurants.
+**Trading since 1851** in a Mount Street room with a crustacea counter. The order is oysters — Gillardeau and Jersey Rocks among them — a whole lobster mayonnaise, and Dover sole grilled or meunière on the bone. Hot Dinners describes it as a gold-plated celebrity hangout that also happens to be one of London's oldest restaurants.
 
 There is a second site in Richmond with a Thames view, which The Infatuation rates for a long lunch. Sit at the crustacea counter rather than at a table.
 
-Two policies to check before you book: **under-sixes are admitted only at weekend and holiday lunch**, and from May 2026 it takes **assistance dogs only**.
+Two policies to check before you book: **under-sixes are admitted only at lunch on Saturday, Sunday, bank holidays and school breaks**, and from May 2026 it takes **assistance dogs only**.
 
 ![The awnings and frontage of Scott's on Mount Street](../../assets/articles/best-seafood-restaurants-london/scott-s.jpg)
 
@@ -127,13 +128,13 @@ Sit at the oyster bar downstairs unless you want the full dinner.
 
 ### Wright Brothers
 
-*£££ · Borough, Battersea and South Kensington · Cited by 6 sources · Good Food Guide*
+*£££ · Borough Market, Battersea, South Kensington and Covent Garden · Cited by 6 sources · Good Food Guide*
 
-**An oyster bar with fish arriving from Devon daily and a specials board that changes with the boat** — the company started as an oyster supplier and still farms its own in the Duchy of Cornwall's waters.
+**An oyster bar from a company that started in 2002 with a passion for oysters and is now a seafood supplier as well as a restaurant group.**
 
-**Oysters** are the order: native and rock, listed by bed, with a proper shucking counter. Beyond them, whole fish, a **fruits de mer** for the table, and pies in winter.
+**Oysters** are the order, with whole fish and a **fruits de mer** for the table beyond them.
 
-**£££, book a few days ahead.** Borough Market, Soho and Battersea among others; the Borough site is the original.
+**£££.** Borough Market is the original and first opened over 20 years ago; the others are at Battersea Power Station, South Kensington and Covent Garden. Oysters are £1 each from 3pm to 6pm Monday to Wednesday at Borough and Monday to Friday at Battersea.
 
 ![A whole plaice on the bone in a butter and parsley sauce, scattered with brown shrimp and diced cucumber, with a lemon half](../../assets/articles/best-seafood-restaurants-london/wright-brothers-plaice.jpg)
 
@@ -147,19 +148,19 @@ Sit at the oyster bar downstairs unless you want the full dinner.
 
 *£££ · Blackfriars · Cited by 5 sources*
 
-**Fourteen floors up on Blackfriars Road** from the team behind Brooklyn's Maison Premiere — a rooftop room with a terrace and a view south.
+**A rooftop restaurant and terrace on top of The Hoxton Southwark, on Blackfriars Road.**
 
-The proposition is oysters and the view: it claims **London's longest oyster list**, alongside ceviche, whole fish and a Mediterranean-leaning menu. **The oyster happy hour runs daily from 3pm to 6pm and is the cheapest way into the room.**
+The proposition is oysters and the view. **The oyster happy hour runs from 3pm to 6pm and is the cheapest way into the room**: Jersey and Cumbrae oysters are £3 each, and Achill, Carlingford, Loüt Feisser and Gillardeau cost more.
 
-**£££ and it books weeks ahead** for a terrace table. Go at the happy hour and stay for sunset.
+**Closed Monday**, and it takes dining reservations only, with terrace tables not guaranteed. Go at the happy hour and stay for sunset.
 
 ### Wiltons, St James's
 
 *££££ · Green Park · Cited by 4 sources · closed Sundays*
 
-**Founded in 1742** as a shellfish stall near the Haymarket.
+**Founded in 1742** as a shellfish monger's near the Haymarket.
 
-A marble-topped oyster bar, Dover sole meunière and a carving trolley. It keeps a dress code. Saturday is dinner only, and Sunday it shuts.
+A marble-topped oyster bar, Dover sole meunière and a carving trolley. It keeps a dress code (no short-sleeved shirts, shorts, open-toed shoes, sportswear, graphic tees or hooded tops for gentlemen). Lunch is Monday to Friday, dinner is Monday to Saturday, and Sunday it shuts.
 
 > **It does not hold a Michelin star.** What it holds is a Michelin Guide listing.
 
@@ -177,7 +178,7 @@ A marble-topped oyster bar, Dover sole meunière and a carving trolley. It keeps
 
 *£££ · Covent Garden · Cited by 4 sources · Good Food Guide · closed Sundays*
 
-Tiny, chalkboard-only, and the menu changes every day according to what came in. Whole roasted turbot, gurnard, potted shrimp croquettes, Inverawe smoked salmon with Guinness bread.
+Open 12pm to 10pm Monday to Saturday since December 2017. Simply prepared seasonal fish and shellfish: reviews quoted on its site single out the gurnard fillets and the Inverawe smoked salmon with Guinness bread.
 
 An award, two mastheads and a specialist name it. The Infatuation calls it a sanctuary from the Covent Garden crowds.
 
@@ -187,11 +188,11 @@ An award, two mastheads and a specialist name it. The Infatuation calls it a san
 
 *£££ · Tottenham Court Road · Cited by 4 sources*
 
-**A Dutch import** — the family were **Volendam fishmongers from 1984** and opened the first Seafood Bar in Amsterdam in 2012. This is their only London site.
+**A Dutch import** — Fons de Visscher opened his first fish shop in Helmond in 1984 and the first Seafood Bar in Amsterdam in 2012. Dean Street is the only London site.
 
 **The fruits de mer** is a tiered ice platter of oysters, langoustines, crab and prawns, brought out whole. Beyond it, grilled fish, fried plates and a raw bar, in a bright white-tiled room built around the ice counter.
 
-**£££, book a few days ahead.** Dean Street.
+**£££, open daily from 12pm.** It reserves 40% of its tables and keeps 60% for walk-ins, and its oyster happy hour is £1.50 an oyster every day.
 
 ![A round platter of ice holding oysters, mussels, clams, langoustines, a crab claw, smoked salmon and dressed crab, with three dipping sauces in the middle](../../assets/articles/best-seafood-restaurants-london/the-seafood-bar-fruits-de-mer.jpg)
 
@@ -203,13 +204,13 @@ An award, two mastheads and a specialist name it. The Infatuation calls it a san
 
 *Randall & Aubin.*
 
-*£££ · Piccadilly Circus · Cited by 4 sources · no bookings*
+*£££ · Piccadilly Circus · Cited by 4 sources*
 
-**The marble counters of the old butcher's shop are still in place and there is a disco ball over the dining room** — over twenty years on Brewer Street, and **it takes no bookings at all.**
+**Marble dining surfaces and a lively room on Brewer Street**, open since 1996.
 
-Champagne and shellfish is the format: **oysters, lobster, a fruits de mer**, and rotisserie chicken. The music is loud and the seating is stools at high counters.
+Champagne and shellfish is the format: **oysters, lobster, a fruits de mer**, and rotisserie chicken. 
 
-**£££, walk-in only** — put your name down and drink in Soho until they call. Busiest from seven; easiest at five or after ten.
+**£££, bookable on SevenRooms, and it holds tables back for walk-ins every day.** Open from noon daily, to 10:30pm Monday to Thursday and 11:30pm Friday and Saturday.
 
 ---
 
@@ -229,9 +230,9 @@ Several rooms still trading were founded before the First World War.
 
 **At its Queen Victoria Street site since 1889**, with a trading lineage back to 1830. You sit on stools at long marble counters while staff serve from behind.
 
-West Mersea natives, **Dover sole at £31**, **fish pie at £13.50**, and a Black Velvet alongside. The Infatuation calls it "a historical landmark serving seafood to signet rings".
+West Mersea natives, Dover sole and fish pie, and a Black Velvet alongside. The Infatuation calls it "a historical landmark serving seafood to signet rings".
 
-> ⚠️ **Weekday lunch only, 11.30am to 3pm, and no reservations.** There is no dinner service.
+> ⚠️ **Weekday lunch only, and no reservations.** There is no dinner service.
 
 **More:** [sweetingsrestaurant.co.uk](http://www.sweetingsrestaurant.co.uk/) · 39 Queen Victoria Street, EC4N 4SF
 
@@ -245,7 +246,7 @@ West Mersea natives, **Dover sole at £31**, **fish pie at £13.50**, and a Blac
 
 A two-storey seafood room off Soho Square with the oyster bar spilling into the alley. The lunch set menu is £16 for two courses and £20 for three.
 
-It is **a 2023 opening from the Wolseley Hospitality Group**, not a continuation of the original Manzi's, which closed in Chinatown decades ago. It cooks the classics through a fish lens, so the Wellington is monkfish and the soufflé is smoked haddock.
+It is **from the Wolseley Hospitality Group** and welcomes walk-ins at the bar and in the dining room, though booking guarantees a table. The set menus run from seared scallops to whole monkfish tail and fish and chips.
 
 **Site:** [manzis.co.uk](https://manzis.co.uk/) · 1 Bateman's Buildings, W1D 3EN
 
@@ -257,11 +258,11 @@ It is **a 2023 opening from the Wolseley Hospitality Group**, not a continuation
 
 *£££ · Covent Garden · Cited by 3 sources · Good Food Guide*
 
-**A tiny Covent Garden room with about thirty covers**, built entirely around the shucking counter.
+**A small Covent Garden room on Henrietta Street**, built around oysters.
 
-**Oysters** from British and Irish beds, listed and changed daily, with a short menu of whole crab, grilled fish and shellfish around them.
+**Oysters** sourced from around the British Isles and listed daily, with small plates around them such as a Dorset crab thermidor doughnut and whole Dorset brown crab.
 
-**£££, book a few days ahead** — it is small enough that walk-ins rarely work. Henrietta Street, two minutes from the piazza.
+**£££, open for lunch and dinner every day.** Walk-ins are welcome but it strongly recommends booking, and a £20 charge applies to no-shows and late cancellations.
 
 ---
 
@@ -277,11 +278,9 @@ You eat what the trade buys, in the building it is sold from.
 
 *££££ · Sloane Square · Cited by 3 sources*
 
-**A fishmonger's counter with a chef's table behind it.**
+**A fishmonger with a seafood bistro upstairs.** The first-floor dining room, covered terrace and raw bar serve a daily-changing menu of British day-boat fish: whole barbecued fish and small plates, plus sashimi, oysters and caviar at the raw bar.
 
-By day it sells fish; in the evening it turns into a **counter tasting menu built entirely around what did not sell** — raw, cured and lightly cooked plates served to a handful of seats. The Hackney site does the same thing on a larger scale.
-
-**£££ and the counter books weeks ahead.** Pavilion Road, Chelsea.
+**£££.** Open Tuesday to Saturday for lunch (12 to 3pm) and dinner (6 to 9:30pm), and Sunday 12 to 3:30pm. Pavilion Road, Chelsea.
 
 ### Applebee's, Borough Market
 
@@ -291,11 +290,11 @@ By day it sells fish; in the evening it turns into a **counter tasting menu buil
 
 *£££ · London Bridge · Cited by 2 sources · Time Out #3*
 
-**A family-run Borough Market fixture since 1999 that started as a fishmonger and turned into a restaurant**, with **the counter still at the front and live-fire cooking behind it** — you buy fish at the door and eat it at the back.
+**A family-run restaurant that has traded in Borough Market for over 25 years**, with a **chef's counter looking into the open kitchen and grill**, a dining room under the brick arches, high tables and a terrace on Stoney Street.
 
-The grill does whole fish and shellfish over charcoal: **whole seabass, king prawns, scallops in the shell**, plus a fish curry. Market produce means the board changes constantly.
+The menu is British seafood bought direct from British fishermen: **hand-dived scallops**, Dover sole, fish and chips and prawn toast.
 
-**£££, book a few days ahead**, and note it keeps market hours — this is lunch and early evening rather than a late dinner.
+**£££, bookable online, and it holds some tables back for walk-ins.** Open 11:30am to 10pm Monday to Friday (full menu from 12), 11am to 10pm Saturday and 11am to 5pm Sunday.
 
 ### Behind, London Fields
 
@@ -305,11 +304,11 @@ The grill does whole fish and shellfish over charcoal: **whole seabass, king pra
 
 *££££ · London Fields · Cited by 2 sources · Michelin star*
 
-**Andy Beynon's eighteen-seat horseshoe counter took a Michelin star in January 2021 after roughly twenty days of trading.**
+**Andy Beynon's eighteen kitchen-table seats took a Michelin star in January 2021 after roughly twenty days of trading.**
 
-**A surprise tasting menu built entirely around fish**: you are told nothing in advance and the sequence depends on what arrived. Everything is cooked and served by the chefs across the counter, a foot from where you are sitting.
+**A ten-course fish-focused tasting menu at £125 (matching wines £88)**, changing with the season. Each course is served directly by the chefs. Thursday and Friday lunch is a six-course menu at £64.
 
-**££££, open Wednesday to Saturday only** — closed Sunday, Monday and Tuesday — **and it books weeks ahead.**
+**££££, open Wednesday to Saturday only** — closed Sunday, Monday and Tuesday. There is also a wine bar.
 
 ### Angler, Moorgate
 
@@ -319,11 +318,11 @@ The grill does whole fish and shellfish over charcoal: **whole seabass, king pra
 
 *££££ · Moorgate · Cited by 2 sources · Michelin star · Good Food Guide*
 
-**A rooftop dining room at the South Place Hotel** with **an all-seafood tasting menu built around British fish and shellfish**.
+**A rooftop dining room at the South Place Hotel** with an eight-course signature tasting menu and an à la carte, built around British seafood.
 
-The menu is a fixed sequence of British catch treated at fine-dining level: **Cornish turbot, native lobster, Isle of Skye scallops**, with sauces reduced in the classical French manner. There is a terrace for the warmer months.
+The tasting menu runs through dishes such as **native lobster raviolo, hot-smoked chalk stream trout and roast sea bass**, and is not all fish: a saddle of venison sits in it. The rooftop terrace takes walk-ins.
 
-**££££ and it books weeks ahead.** Moorgate. The set lunch is significantly cheaper than the evening tasting menu.
+**££££.** Lunch is Tuesday to Friday, 12pm to 2:15pm; dinner Tuesday to Saturday, 6pm to 9:15pm. Bookings online are for groups of up to ten.
 
 ### Faber, Hammersmith
 
@@ -333,11 +332,11 @@ The menu is a fixed sequence of British catch treated at fine-dining level: **Co
 
 *£££ · Hammersmith · Cited by 3 sources · Time Out #10*
 
-**A light-filled corner room from a pair who ran a seafood pub in the East End first.**
+**A Hammersmith Road wine and seafood restaurant from a team that has run restaurants and pubs for over 17 years.**
 
 **Watch the blackboard** — the menu changes with the catch — and the **chalkstream trout tartare** is the standing recommendation, a farmed British trout raised in chalk-fed rivers and served raw with sharp seasoning. Whole fish and shellfish behind it.
 
-**£££, book a few days ahead.** Hammersmith.
+**£££, open from noon daily.** The Lobster Lunch Club runs 12 to 3pm Monday to Friday.
 
 ### Sam's Riverside, Hammersmith
 
@@ -349,9 +348,9 @@ The menu is a fixed sequence of British catch treated at fine-dining level: **Co
 
 **A Thames-side room by Hammersmith Bridge with a terrace** — Sam Harrison's brasserie.
 
-**Two courses at lunch**, built on whole fish, fish pie and a shellfish counter, in a bright room with the river through the windows. The à la carte runs to Dover sole and crab for anyone spending freely.
+**A set menu of two courses for £26.60 or three for £31.50**, for lunch or an early evening bite, with the river through the windows. Oysters (Jersey Rock and Carlingford Lough) are £2 each at happy hour.
 
-**£££, book a few days ahead** — the terrace goes first, so plan around the weather.
+**£££, book a table online.**
 
 **Fish Market**, in the 18th-century East India Company warehouse off Bishopsgate, has closed.
 
@@ -367,9 +366,9 @@ The menu is a fixed sequence of British catch treated at fine-dining level: **Co
 
 **Named in both The Handbook's survey and a 2026 video review.**
 
-A Mayfair dining room built on British seafood at the luxury end: **native lobster, turbot, caviar service**, plated formally.
+A Mayfair seafood restaurant with worldly flavours: **lobster, crab, oysters and caviar** on the à la carte, and a set lunch (two or three courses) Monday to Friday, 12 to 3pm.
 
-**££££ and it books ahead.**
+**££££.**
 
 ---
 
@@ -381,17 +380,17 @@ Several oyster bars discount in the hours between lunch and dinner.
 
 | Where | When | Price |
 | --- | --- | --- |
-| **Manzi's**, Soho | Tue–Sat 3–7pm, all day Sunday | Poole rocks **from £2** |
+| **Manzi's**, Soho | Tue–Sat 3–7pm, all day Sunday | **£2** each or six for **£9** |
 | **Sam's Riverside**, Hammersmith | Happy hour | Jersey Rock and Carlingford Lough **£2** |
-| **Oyster Boy**, various | Standard | **£2 an oyster, six for £10** |
-| **Seabird**, Southwark | Daily 3–6pm | Happy hour, fourteen floors up |
-| **The Oystermen**, Covent Garden | Afternoons | Bubbles and oysters at the raw bar |
+| **Seabird**, Southwark | Tue–Sun 3–6pm | Jersey and Cumbrae **£3** |
+| **The Seafood Bar**, Soho | Daily | **£1.50** an oyster |
+| **Wright Brothers**, Borough Market and Battersea | Mon–Wed 3–6pm at Borough; Mon–Fri 3–6pm at Battersea | **£1** an oyster |
 
 **And eaten standing up:**
 
 * **Furness Oyster Bar**, Borough Market — 5 Bedale Street. A stall rather than a restaurant, named by both The Infatuation and Luxury London. Grab-and-go.
-* **Richard Haward's Oysters**, Borough Market — wild rather than farmed, from the family's own patch of Mersea seabed.
-* **Maltby Street Market**, Bermondsey — weekends only, in a railway arch.
+* **Richard Haward's Oysters**, Borough Market — Mersea Island oysters from the Haward family, who have cultivated native oysters in the island's creeks since the 1700s.
+* **Maltby Street Market**, Bermondsey — Friday 5:30pm to 9pm, Saturday 10am to 5pm and Sunday 11am to 4pm, under the railway arches.
 
 > **Native oysters run September to April**; rock oysters are year-round. The natives cost more and are the ones the season applies to.
 
@@ -407,11 +406,9 @@ Several oyster bars discount in the hours between lunch and dinner.
 
 *Free to enter · before dawn*
 
-**The UK's largest inland fish market**, open from 4am to 8:30am, ten minutes' walk from the Canary Wharf towers — **the public can buy**.
+**The UK's largest inland fish market**, open to the public Tuesday to Saturday from 4am to 8:30am, by Canary Wharf.
 
-Bring cash, bring a cool bag, and expect to buy in quantity — traders sell by the box rather than the fillet. **The traders' café does a bacon and scallop roll**.
-
-**Free to enter, before dawn, and closed Sunday and Monday.** Wear non-slip closed shoes; the floor is wet throughout, and children under 12 and dogs are not allowed.
+**Free to enter, before dawn, and closed Sunday and Monday.** Wear non-slip footwear (flip-flops and open-toed shoes are not permitted). Children under 12 are not allowed on the market floor, and dogs are not allowed on site, assistance dogs excepted.
 
 ---
 
@@ -424,14 +421,12 @@ Everything else named by two or more independent sources, plus single-source pic
 | **Tollington's** | Finsbury Park | £££ | 1 · Time Out #1 | Time Out's number one — a Spanish-leaning seafood bar in an old chip shop, from the Plimsoll team |
 | **Kima** | Marylebone | ££££ | 1 · Time Out #5 | Greek fin-to-gill cooking with a zero-waste policy; you may end up eating an entire gilt-head bream |
 | **Cometa** | Fitzrovia | £££ | 1 · Time Out #8 | Mexican seafood specifically — tostadas, ceviche, aguachile, and not a taco in sight |
-| **Rick Stein** | Barnes | £££ | 3 · Time Out #17 | The TV chef's only London site, on the Mortlake towpath; the Indonesian seafood curry is the order |
-| **London Shell Co** | Highgate | £££ | 1 | The Paddington barge operation's permanent restaurant and fishmonger; the menu follows the landings |
+| **Rick Stein** | Barnes | £££ | 3 · Time Out #17 | The TV chef's only London site, a riverside restaurant and bar; oyster happy hour 4 to 6pm daily |
+| **London Shell Co** | Highgate | £££ | 1 | A fishmonger and restaurant on Swain's Lane, open since 2023; the menu changes daily with the primary ingredient |
 | **Mandarin Kitchen** | Bayswater | £££ | 1 | Whole lobster over ginger and spring onion noodles |
 | **Sea Garden & Grill** | Tooting | ££ | 1 · Time Out #18 | Small plates of seafood on Tooting Broadway Market |
-| **Dinings SW3** | Chelsea | ££££ | 1 · Time Out #20 | Japanese seafood |
-| **The Grand Duchess** | Paddington | £££ | 1 | A permanently moored restaurant in the basin; Cornish crab flatbreads |
+| **Dinings SW3** | Chelsea | ££££ | 1 · Time Out #20 | Japanese techniques with British seasonal ingredients, from chef-owner Masaki Sugisaki |
 | **Chapel Market Kitchen** | Islington | £££ | 1 | Restaurant and oyster bar buying off the market it sits on |
-| **Lyons** | Crouch End | £££ | 1 | Whole-fish cooking that uses the collars and the offcuts, not just the fillets |
 
 > **Cornerstone in Hackney Wick has closed.**
 
@@ -442,7 +437,7 @@ Everything else named by two or more independent sources, plus single-source pic
 ## What to know
 
 * **Whole fish is priced by weight** and the waiter will show you the fish first. Ask what it will come to before agreeing.
-* **Sweetings is weekday lunch only** and takes no bookings. Wiltons shuts on Sundays. Randall & Aubin takes no bookings at all.
+* **Sweetings is weekday lunch only** and takes no reservations. Wiltons shuts on Sundays. Randall & Aubin takes bookings but holds tables back for walk-ins.
 * **Fish and chips is a separate guide** — a different meal with a different set of sources.
 
 ---
