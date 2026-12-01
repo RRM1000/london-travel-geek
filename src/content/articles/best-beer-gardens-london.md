@@ -58,7 +58,6 @@ This guide counts how many independent lists name each pub for its garden. For r
 | **People's Park Tavern** | Victoria Park | The Greenhaus, a glasshouse for winter drinking |
 | **The Prince** | West Brompton | A retractable roof over the garden and its bar |
 | **The Stag** | Belsize Park | A Garden Room with a retractable roof and a log burner |
-| **The Edinboro Castle** | Camden | A covered garden |
 | **The King's Arms** | Wandsworth | The Moatside, a covered area for up to 60, plus huts |
 | **The Eagle** | Shepherd's Bush | A covered and heated garden, plus covered huts |
 
@@ -95,7 +94,7 @@ An ivy-covered, family-run Irish pub on a residential street near Finsbury Park 
 
 *The Duke of Edinburgh on Ferndale Road. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh_pub_in_Brixton.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden the pub bills as one of South London's biggest and a **giant projector screen** for live sport; commentary is played only indoors. Beers include Brixton Brewery's on tap, cocktails are £11, and there is a happy hour on weekdays from 3pm to 7pm. **The garden closes at 9.30pm every day**, and there is no cover or heating. Tables for two to twenty can be booked with a £25 card hold, charged only if you do not turn up. Under-18s until 7pm Monday to Friday and 5pm at weekends. It opens at 4pm Monday to Thursday, 3pm on Friday and noon at weekends.
+A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden the pub bills as one of South London's biggest and a **giant projector screen** for live sport; commentary is played only indoors. Beers include Brixton Brewery's on tap, cocktails are £11, and there is a happy hour until 7pm on weekdays. **The garden closes at 9.30pm every day**, and there is no cover or heating. Tables for two to twenty can be booked with a £25 card hold, charged only if you do not turn up. Under-18s until 7pm Monday to Friday and 5pm at weekends. It opens at 4pm Monday to Thursday, 3pm on Friday and noon at weekends.
 
 ### The Ship, Wandsworth — on the Thames
 
@@ -157,7 +156,7 @@ A riverside pub on Rainville Road on the stretch of Thames between Hammersmith a
 
 *The Spaniards Inn, Hampstead Heath. Photo: [MANUEL COLLADO COLLADO](https://maps.google.com/maps/contrib/115507816675281499583) on Google Maps.*
 
-A Grade II-listed inn built in 1585 on Spaniards Road, where the road narrows past the old toll house between Hampstead and Highgate, close to Kenwood House. It is linked to Dickens, Keats and the Dick Turpin legend, and serves cask ales and craft beer. The garden is what puts it on these lists. It opens at 10am Tuesday to Saturday, and tables can be booked online or on 020 8731 8406. It is a natural stop on a Heath walk, and stays open over Christmas.
+A Grade II-listed inn built in 1585 on Spaniards Road, where the road narrows past the old toll house between Hampstead and Highgate, close to Kenwood House. It is linked to Dickens, Keats and the Dick Turpin legend, and serves cask ales and craft beer. The garden is what puts it on these lists. Tables can be booked online. It is a natural stop on a Heath walk.
 
 ### Hope and Anchor, Brixton — Tiki huts, heated
 
@@ -203,7 +202,7 @@ An independent pub on Culford Road, named after an island off the north Norfolk 
 
 *Clapton · Cited by 7 sources · #22 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=652fa217c3b8976d37310017)*
 
-A Young's pub on Upper Clapton Road whose refurbished garden now has **a new retractable roof over most of it**, heaters, blankets and an outdoor bar. Several screens and one very large one show Sky and TNT football and live rugby; there are film nights and DJ nights in the garden and a weekly quiz. Pints come from local breweries, and the kitchen serves until 10pm Monday to Saturday. Book a spot through the pub's site.
+A Young's pub on Upper Clapton Road whose refurbished garden now has **a new retractable roof over most of it**, heaters, blankets and an outdoor bar. Several screens and one very large one show Sky and TNT football and live rugby; there are film nights and DJ nights in the garden and a weekly quiz. Pints come from local breweries. Book a spot through the pub's site.
 
 ### The Stag, Belsize Park — cabanas and a Garden Room
 
@@ -237,7 +236,7 @@ A multi-floor pub on Lillie Road whose garden has its own long bar under ivy and
 
 A Young's pub tucked into Canonbury Place, a short walk from Highbury & Islington, with a leafy garden, a garden bar and, in season, the C Shack: Maldon Rock oysters, cider-battered fish and chips and lobster rolls, Thursday to Sunday. Stone & Wood beer and Dusty's ginger beer are poured in the garden. The dining room inside has a fire and looks onto the garden. **The garden and pub are adults only after 6pm.** Groups of up to 30 can enquire about a garden space.
 
-### The Edinboro Castle — Camden, covered
+### The Edinboro Castle — Camden, a garden behind a wooden gate
 
 *Camden · Cited by 6 sources · #21 of 24, Time Out · [book a table](https://www.edinborocastlepub.co.uk/onlinebookingform)*
 
@@ -245,7 +244,7 @@ A Young's pub tucked into Canonbury Place, a short walk from Highbury & Islingto
 
 *The garden at The Edinboro Castle, Mornington Terrace, Camden. Photo: [The Edinboro Castle](https://maps.google.com/maps/contrib/116705079341361303658) on Google Maps.*
 
-A pub on Mornington Terrace between Camden's markets and Regent's Park, with a large garden behind a wooden gate that the pub says is **covered, for rain or shine**, and offers to groups. Inside it is homely and a little eccentric, with what it calls an explorative drinks menu. It is open daily from 11am (noon on Sunday) and through the Christmas holiday, including Christmas Day until 6pm. Book a table online or on 020 7255 9651; garden groups use the enquiry form.
+A pub on Mornington Terrace between Camden's markets and Regent's Park, with a large garden behind a wooden gate that the pub offers to groups. Inside it is homely and a little eccentric, with what it calls an explorative drinks menu. Book a table online; garden groups use the enquiry form.
 
 ### The King's Arms, Wandsworth — the Wandle and a big screen
 
@@ -311,7 +310,9 @@ A live-music pub on Lewisham High Street with a backyard garden that has **cover
 
 *Inside The Black Eel, Kingsland High Street, Dalston. Photo: [Helen Hood](https://maps.google.com/maps/contrib/112351904913334076672) on Google Maps.*
 
-Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop on Kingsland High Street. Out the back is a big leafy garden with a boat turned into seating, open until 10pm; inside are darts, shuffleboard and a karaoke room. **It books only groups of eight (ten outside), except on Sundays**, and when the garden is full it is one in, one out. Card only. **Closed on 3 December and 24 to 26 December 2026.**
+Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop on Kingsland High Street. Out the back is a big leafy garden with a boat turned into seating, open until 10pm; inside are darts, shuffleboard and a karaoke room. **It books only groups of eight (ten outside), except on Sundays**, and when the garden is full it is one in, one out. Card only. **Closed 24 to 26 December 2026.**
+
+**The Black Eel closes at 3pm on 3 December.** {until=2026-12-04}
 
 ### Bank of Friendship and The Chesham Arms — no bookings
 
