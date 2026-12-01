@@ -1,7 +1,7 @@
 ---
 title: "Cheap Eats in London: Places to Eat Well Under £15"
 seoTitle: "Cheap Eats London 2026: Where to Eat Under £15"
-description: "Where to eat well in London on a budget — a £3.95 pizza in Fitzrovia, £5 kati rolls in Covent Garden, and the cash-only chippy east London votes for."
+description: "Where to eat well in London on a budget — a £3.95 pizza in Fitzrovia, kati rolls in Covent Garden, and the cash-only chippy east London votes for."
 heroImage: "../../assets/articles/cheap-eats-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Street food counters in Camden Market, including a focaccia stall and a burrito stall"
 publishedAt: 2026-08-27

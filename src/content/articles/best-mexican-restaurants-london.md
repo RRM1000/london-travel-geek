@@ -345,7 +345,7 @@ The **beef birria taco** is the signature: beef braised for six hours in chillie
 
 A *comal* is the flat griddle a tortilla is cooked on: masa is pressed and griddled to order. A short list of fillings and salsas made on site.
 
-**£, walk-in.** Opening days are posted on its Instagram, @comalera.
+**£, walk-in.** Open Friday and Saturday 1pm to 8pm and Sunday 12pm to 4pm.
 
 ### Club Mexicana, Mayfair
 
