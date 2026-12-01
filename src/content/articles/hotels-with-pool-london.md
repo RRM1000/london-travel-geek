@@ -4,6 +4,7 @@ seoTitle: "London Hotels With a Pool: Rooftop, Family & Spa"
 description: "London hotels with a swimming pool: the length, indoor or rooftop, whether guests swim free, the children's hours and the adults-only limits. Plus the famous 'pools' that are only vitality pools."
 publishedAt: 2026-06-22
 updatedAt: 2026-11-15
+fullCheckMonths: 12
 reviewBy: 2027-03-29
 sites: [london]
 canonicalSite: london

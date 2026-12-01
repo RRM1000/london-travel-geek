@@ -9,7 +9,6 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victo
 publishedAt: 2026-10-08
 updatedAt: 2026-11-30
 lastFullCheck: 2026-11-30
-fullCheckMonths: 3
 reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london

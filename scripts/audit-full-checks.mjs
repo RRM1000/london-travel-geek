@@ -7,7 +7,7 @@
 // because it moves on any edit (the breakfast guide's 22 Nov 2026 update was
 // a source pass that rechecked two venues).
 //
-// Due every `fullCheckMonths` (default 6). The busiest guides carry 3.
+// Due every `fullCheckMonths` (default 6). Main food guides carry 3, hotels and other slow-changing guides 12.
 // A guide with no lastFullCheck has never had one recorded and sorts first.
 //
 //   node scripts/audit-full-checks.mjs          # every ranked guide

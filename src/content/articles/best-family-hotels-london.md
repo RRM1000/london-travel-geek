@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-family-hotels-london/family-reading-in-be
 heroImageAlt: "A father reading a red picture book to two young children on a double bed, seen through an open bedroom door"
 publishedAt: 2026-09-18
 updatedAt: 2026-11-28
+fullCheckMonths: 12
 reviewBy: 2026-12-15
 sites: [london]
 canonicalSite: london

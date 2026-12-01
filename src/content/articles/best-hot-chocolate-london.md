@@ -7,7 +7,6 @@ heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup l
 publishedAt: 2026-09-07
 updatedAt: 2026-11-30
 lastFullCheck: 2026-11-30
-fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
