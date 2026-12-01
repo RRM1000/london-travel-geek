@@ -5,7 +5,8 @@ description: "From a bacon naan roll to a 24-hour fry-up forty floors up — Lon
 heroImage: "../../assets/articles/best-breakfast-brunch-london/the-table-full-english.jpg"
 heroImageAlt: "A full English breakfast of fried eggs, sausage, bacon, beans, grilled tomato and a field mushroom at The Table Cafe in Southwark"
 publishedAt: 2026-08-25
-updatedAt: 2026-11-22
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
