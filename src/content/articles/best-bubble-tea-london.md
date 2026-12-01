@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-bubble-tea-london/happy-lemon-newport-cou
 heroImageAlt: "Happy Lemon's bright yellow shopfront at 24A Newport Court, with Bubble Tea, Fresh Fruit Tea and Rock Salt Cheese painted along the fascia"
 publishedAt: 2026-06-09
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -16,7 +17,7 @@ faq:
   - q: "Where is the best bubble tea in London?"
     a: "Xing Fu Tang on Frith Street in Soho. Time Out ranks it number one, and it's named by 14 of the 25 sources read for this page, more than any other shop still trading. Its speciality is brown sugar pearls, cooked in batches in a big wok through the day, with the sugar on top blowtorched to order."
   - q: "Where is the bubble tea street in London?"
-    a: "Newport Court in Chinatown. Cuppacha, Happy Lemon, Min Tea and Lucky Tea are all within a few doors of each other, with Woo Tea and HEYTEA a couple of minutes away. It's two minutes from Leicester Square station, and most of these shops stay open until about 10:30pm."
+    a: "Newport Court in Chinatown. Cuppacha, Happy Lemon, Min Tea and Lucky Tea are all within a few doors of each other, with Woo Tea and HEYTEA a couple of minutes away. It's two minutes from Leicester Square station, and Happy Lemon is open until 10:30pm (11pm on Fridays and Saturdays)."
   - q: "How much does bubble tea cost in London?"
     a: "Usually £6 to £7.50 a cup at the well-known shops. A large brown sugar milk tea at Xing Fu Tang was £5.95 in June 2026, a golden passion fruit tea at Lucky Tea was £6.50 in August, and a lychee fruit tea at Woo Tea was £7.20. HEYTEA's Coconut Mango Bloom was £6.80 back in 2025. Toppings add to the price."
   - q: "Is The Alley still open in London?"
@@ -24,13 +25,13 @@ faq:
   - q: "Where can I get cheese foam tea in London?"
     a: "Min Tea on Newport Court is the specialist, with a whole cheesy milk tea menu. HEYTEA on Shaftesbury Avenue made cheese foam famous in China and tops its brown sugar milk tea with it. Happy Lemon's rock salt cheese range is two doors from Min Tea."
   - q: "Where can I sit down with a bubble tea in central London?"
-    a: "Most of Chinatown's shops are takeaway counters. Pürcha on Kingsway and Charing Cross Road has proper seating and serves Taiwanese fried chicken. The Whale Tea on Queensway has a few tables and is two minutes from Hyde Park, and The Infatuation suggests taking your cup there."
+    a: "Most of Chinatown's shops are takeaway counters. Pürcha on Kingsway has proper seating and serves Taiwanese fried chicken. The Whale Tea on Queensway has a few tables and is two minutes from Hyde Park, and The Infatuation suggests taking your cup there."
 ---
 
 Four of Time Out's top ten, ranked in March 2026, aren't serving. The Alley, named by more sources than any shop except Xing Fu Tang, has closed its Holborn flagship and is missing from this guide. Every shop here is ranked by how many independent lists, blogs and video reviews name it.
 
 > 🧋 **The short version.**
-> **[Xing Fu Tang](#xing-fu-tang)** in Soho for brown sugar pearls, and it's named by more sources than anywhere else. **[Kissaten](#kissaten)** for honey pearls and Japanese teas. **[T4](#t4)** for a classic milk tea, from four London branches. For choice, go to **Newport Court in Chinatown**, where [Cuppacha](#cuppacha), [Happy Lemon](#happy-lemon), [Min Tea](#min-tea) and [Lucky Tea](#lucky-tea) are a few doors apart and open late.
+> **[Xing Fu Tang](#xing-fu-tang)** in Soho for brown sugar pearls, and it's named by more sources than anywhere else. **[Kissaten](#kissaten)** for honey pearls and Japanese teas. **[T4](#t4)** for a classic milk tea, from dozens of London branches. For choice, go to **Newport Court in Chinatown**, where [Cuppacha](#cuppacha), [Happy Lemon](#happy-lemon), [Min Tea](#min-tea) and [Lucky Tea](#lucky-tea) are a few doors apart and open late.
 
 > 📊 **The evidence behind this guide.**
 > **25 sources carrying 145 citations** across **39 named venues**. **25 venues are named by two or more independent sources.**
@@ -51,7 +52,7 @@ Four of Time Out's top ten, ranked in March 2026, aren't serving. The Alley, nam
 
 **29 Frith Street, W1D 5LG.** A Taiwanese chain. Its speciality is **brown sugar pearls**, which Time Out says are made in hourly batches. The house drink is fresh milk with brown sugar syrup, topped with sugar blowtorched to a crème brûlée crust. Wrap Your Lips Around This calls it the writer's overall favourite for its "soft sweetness and toasted toffee flavour." Four London TikTok creators name it too, one in a video with close to 300,000 views. One paid **£5.95 for a large brown sugar milk tea** in June 2026 and gave it 10/10 for "super soft and chewy" tapioca.
 
-It's a small white shop for takeaway, and **the queue forms at opening time**. There's a gold-leaf version of the brown sugar milk tea and a mango smoothie topped with a panna cotta rabbit. There's a second branch, **XFT City**, at 122 Middlesex Street near Liverpool Street.
+It's a small white shop for takeaway, and **the queue forms at opening time**. There's a gold-leaf version of the brown sugar milk tea and a mango smoothie topped with a panna cotta rabbit.
 
 ### The Whale Tea
 
@@ -63,7 +64,7 @@ It's a small white shop for takeaway, and **the queue forms at opening time**. T
 
 **18 Queensway, W2 3RX**, and **45 Wardour Street, W1D 6PZ** in Chinatown. This is the King's College student magazine's number one: "the store's brown sugar boba is the best in London." Its signature is the Flaming Whale, classic brown sugar boba under fresh cheese cream. The Infatuation likes the plain milk tea boba, which "tastes a little like cereal milk in the best way possible."
 
-The Queensway shop has a couple of tables, and it's open until about 10pm. Hyde Park is at the end of the road, so take the cup to the park.
+The Queensway shop has a couple of tables. Hyde Park is at the end of the road, so take the cup to the park.
 
 > 💡 **Two lists, two winners.** Time Out puts Xing Fu Tang first and doesn't mention The Whale Tea. The Strand puts The Whale Tea first and Xing Fu Tang seventh. Both praise brown sugar boba.
 
@@ -93,7 +94,7 @@ You order on a screen, and there are **long queues at busy times**.
 
 **23 Newport Court, WC2H 7JS.** The bright pink shop on Newport Court has a **queue most days**. The Infatuation orders the mango fruit tea with popping boba, where "the sweetness isn't overpowering." Time Out picks the butterfly pea ombré drinks, which fade from blue to pink in the cup.
 
-It's a takeaway counter, not somewhere to sit, and it's open until about 10:30pm. There's a second branch at 395 Edgware Road in Cricklewood.
+It's a takeaway counter, not somewhere to sit. There's a second branch at 395 Edgware Road in Cricklewood.
 
 ### T4
 
@@ -103,9 +104,8 @@ It's a takeaway counter, not somewhere to sit, and it's open until about 10:30pm
 
 *T4's classic milk tea.*
 
-**4B Praed Street, W2 1JX**, plus **137 Strand**, **Westfield Stratford City** and **Westfield London** in Shepherd's Bush. T4 uses whole tea leaves, never tea bags or powder, and sticks to milk teas rather than fruit. The Infatuation says "no matter which branch you're at, you'll get a great bubble tea," and likes the Oreo potted milk tea best. The Strand orders Earl Grey milk tea with French pudding.
+**4B Praed Street, W2 1JX**, one of dozens of London branches. Others include **137 Strand**, **Westfield Stratford City** and **Westfield London** in Shepherd's Bush. T4 uses whole tea leaves, never tea bags or powder, and sticks to milk teas rather than fruit. The Infatuation says "no matter which branch you're at, you'll get a great bubble tea," and likes the Oreo potted milk tea best. The Strand orders Earl Grey milk tea with French pudding.
 
-The Paddington branch is open until about 8pm.
 
 ### Happy Lemon
 
@@ -117,7 +117,7 @@ The Paddington branch is open until about 8pm.
 
 **24A Newport Court, WC2H 7JS.** Despite the name, The Infatuation prefers the milk teas, especially the Oreo cookies and cream. The **rock salt cheese** topping is the signature, a salty cream cap that the Standard says "sounds odd" but works.
 
-Open until about 10:30pm. The Standard says it's "usually packed" and worth pushing through the crowd for.
+Open until 10:30pm, or 11pm on Fridays and Saturdays. The Standard says it's "usually packed" and worth pushing through the crowd for.
 
 ### HEYTEA
 
@@ -129,7 +129,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 **Unit 2, Wingate House, 93–107 Shaftesbury Avenue, W1D 5DA.** Five London video creators name it. HEYTEA is known for **cheese foam**, a salted cream-cheese layer on cold tea that The Strand compares to cheesecake. The Infatuation's pick is the supreme brown sugar milk tea with a thick cheese foam top.
 
-**It's one of the dearer cups here.** One creator waited 23 minutes and paid £6.80 for a Coconut Mango Bloom (in 2025), and still gave it 8.5 out of 10. Open until about 10pm.
+**It's one of the dearer cups here.** One creator waited 23 minutes and paid £6.80 for a Coconut Mango Bloom (in 2025), and still gave it 8.5 out of 10.
 
 ### Yi Fang Fruit Tea
 
@@ -139,7 +139,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 *The Gray's Inn Road branch.*
 
-**150 Gray's Inn Road, WC1X 8AX.** The **fruit tea** specialist. The Strand says it "dominates the fruit tea scene," and Wrap Your Lips Around This calls it the best fruity bubble tea in London. It's open until about 10pm and has a few tables.
+**150 Gray's Inn Road, WC1X 8AX.** The **fruit tea** specialist. The Strand says it "dominates the fruit tea scene," and Wrap Your Lips Around This calls it the best fruity bubble tea in London. It has a few tables.
 
 > ⚠️ **The Chinatown shop has closed.** The lists that give an address point to 104 Shaftesbury Avenue, which has shut. The Gray's Inn Road branch is still open.
 
@@ -151,7 +151,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 *Woo Tea, Wardour Street.*
 
-**26 Wardour Street, W1D 6QL.** An **oolong** specialist. Wrap Your Lips Around This picks its roasted oolong tea as the best in London: "nutty with a buttery texture, and an almost smoky tone." Squeeze London suggests the purple potato oolong with tapioca. A TikTok reviewer in August 2026 found fresh lychee in her lychee fruit tea but thought **£7.20** was steep. It's a small walk-in counter, open until about 10:30pm.
+**26 Wardour Street, W1D 6QL.** An **oolong** specialist. Wrap Your Lips Around This picks its roasted oolong tea as the best in London: "nutty with a buttery texture, and an almost smoky tone." Squeeze London suggests the purple potato oolong with tapioca. A TikTok reviewer in August 2026 found fresh lychee in her lychee fruit tea but thought **£7.20** was steep. It's a small walk-in counter.
 
 ### Bubble Magik
 
@@ -161,7 +161,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 *Bubble Magik's counter, Ealing.*
 
-**Unit 20, Ealing Broadway Shopping Centre, W5 5JY**, plus a counter on **the fourth floor of Selfridges**. The Infatuation describes a "cupboard-sized" counter where drinks are sealed and shaken by machine, and orders the mango iced tea with passion fruit boba. Wrap Your Lips Around This goes back for the original Assam milk tea. The Ealing counter keeps shopping-centre hours and is open until about 7:30pm.
+**Unit 20, Ealing Broadway Shopping Centre, W5 5JY**, plus a counter on **the fourth floor of Selfridges**. The Infatuation describes a "cupboard-sized" counter where drinks are sealed and shaken by machine, and orders the mango iced tea with passion fruit boba. Wrap Your Lips Around This goes back for the original Assam milk tea. The Ealing counter is open until 7:30pm Monday to Saturday and 6pm on Sundays; the Selfridges counter is open until 10pm on weekdays.
 
 ### Mooboo
 
@@ -171,7 +171,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 *Mooboo, Parkway, Camden.*
 
-**84 Parkway, NW1 7AN** is the central London branch the lists name. Squeeze London counts **over 70 UK shops**, which it calls Britain's biggest bubble tea chain. Order the **taro**, which The Handbook describes as "nutty and sweet" and bright purple. The Camden shop is walk-in and small, and it's open until about 8:30pm.
+**84 Parkway, NW1 7AN** is the central London branch the lists name. Squeeze London counts **over 70 UK shops**, which it calls Britain's biggest bubble tea chain. Order the **taro**, which The Handbook describes as "nutty and sweet" and bright purple. The Camden shop is walk-in and small.
 
 ### Min Tea
 
@@ -181,7 +181,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 *Min Tea, next to Lucky Tea.*
 
-**34 Newport Court, WC2H 7PQ.** The **cheese foam** specialist on Newport Court, with a whole menu of cheesy milk teas. Wrap Your Lips Around This calls it "the cheesiest bubble tea in London." The Infatuation's pick is the cheesy milk tea with Oreo bits. A guest on a London food podcast rates the fruit teas, made by crushing real fruit rather than using syrup. Of the four Newport Court shops here, it stays open latest, until about 10:45pm.
+**34 Newport Court, WC2H 7PQ.** The **cheese foam** specialist on Newport Court, with a whole menu of cheesy milk teas. Wrap Your Lips Around This calls it "the cheesiest bubble tea in London." The Infatuation's pick is the cheesy milk tea with Oreo bits. A guest on a London food podcast rates the fruit teas, made by crushing real fruit rather than using syrup.
 
 ### Lucky Tea
 
@@ -191,7 +191,7 @@ Open until about 10:30pm. The Standard says it's "usually packed" and worth push
 
 *A Lucky Tea fruit tea.*
 
-**35 Newport Court, WC2H 7PQ.** Come here for **slushies and fruit teas** rather than milk tea. The Strand's favourite is the grape slushie, made with real grape pieces and topped with cheese milk foam and crystal boba. A TikTok reviewer touring Chinatown in August 2026 called the golden passion fruit tea (listed at **£6.50**) "the best one we've had". Two London YouTube reviewers include it too. Walk-in only, open until about 10:30pm.
+**35 Newport Court, WC2H 7PQ.** Come here for **slushies and fruit teas** rather than milk tea. The Strand's favourite is the grape slushie, made with real grape pieces and topped with cheese milk foam and crystal boba. A TikTok reviewer touring Chinatown in August 2026 called the golden passion fruit tea (listed at **£6.50**) "the best one we've had". Two London YouTube reviewers include it too. Walk-in only.
 
 ---
 
@@ -213,7 +213,7 @@ Several names the highest-ranking lists recommend have closed:
 
 **Time Out's list was ranked in March 2026, and four of its top ten aren't serving.**
 
-Three chains are open but have moved or lost branches. **Bubbleology**'s Soho bar (the one serving boozy bubble teas) and its Bloomsbury shop have both closed, and its remaining London branch is at **Westfield Stratford City**. Its old Rupert Street site is now [Auntea Jenny](#new-openings). **Yi Fang** moved from Shaftesbury Avenue to [Gray's Inn Road](#yi-fang-fruit-tea). **Ding Tea**'s Angel shop has closed, but its [Hackney branch](#chains-and-their-branches) is open.
+Three chains are open but have moved or lost branches. **Bubbleology**'s Soho bar (the one serving boozy bubble teas) and its Bloomsbury shop have both closed. Its own branch list now has Westfield Stratford City, Westfield London, Angel, Notting Hill and Wood Green in London. Its old Rupert Street site is now [Auntea Jenny](#new-openings). **Yi Fang** moved from Shaftesbury Avenue to [Gray's Inn Road](#yi-fang-fruit-tea). **Ding Tea**'s Angel shop has closed, but its [Hackney branch](#chains-and-their-branches) is open.
 
 ---
 
@@ -233,7 +233,7 @@ Three chains are open but have moved or lost branches. **Bubbleology**'s Soho ba
 
 Most of the shops above are takeaway counters. These have seats:
 
-- 🪑 **Pürcha**, 7 Kingsway (Holborn) and 82 Charing Cross Road. Tea brewed to order with purified mineral water, "plenty of comfy spots to chill out," and Taiwanese fried chicken. *Cited by 2 sources · #10 of 10, Time Out · [purcha.co.uk](https://purcha.co.uk/)*
+- 🪑 **Pürcha**, 7 Kingsway, Holborn. Open daily noon to 9pm. Tea brewed to order with purified mineral water, "plenty of comfy spots to chill out," and Taiwanese fried chicken. *Cited by 2 sources · #10 of 10, Time Out · [purcha.co.uk](https://purcha.co.uk/)*
 - 🪑 **[The Whale Tea](#the-whale-tea)**, Queensway. A couple of tables, with Hyde Park at the end of the road.
 - 🪑 **Cuppo Bubbo**, 167 Herne Hill, SE24. Time Out's number four: a café with more seats than most, arranged around a huge money tree plant. It brews tea to order and makes a rose bubble tea with real petals. *Cited by 1 source · #4 of 10, Time Out · [cuppobubbo.co.uk](https://cuppobubbo.co.uk/)*
 
@@ -253,11 +253,11 @@ Most of the shops above are takeaway counters. These have seats:
 
 Most names here are chains. These are the branches to go to:
 
-- **[Xing Fu Tang](#xing-fu-tang)**: Frith Street is the original. XFT City is at 122 Middlesex Street, near Liverpool Street.
-- **[T4](#t4)**: Paddington, Strand, Westfield Stratford City and Westfield London. They're all much the same, so go to whichever is nearest.
+- **[Xing Fu Tang](#xing-fu-tang)**: Frith Street is its only London shop.
+- **[T4](#t4)**: dozens of London branches, including Paddington, Strand, Westfield Stratford City and Westfield London. They're all much the same, so go to whichever is nearest.
 - **[The Whale Tea](#the-whale-tea)**: Queensway to sit down, Wardour Street if you're in Chinatown.
 - 🏷️ **Gong Cha**: 3 Garrick Street, Covent Garden. The Strand's number two, for milk foam matcha strawberry milk tea. A London food podcast's pick is the QQ passionfruit green tea. The Goodge Street branch has closed. *Cited by 3 sources · #2 of 10, The Strand*
-- 🏷️ **Ding Tea**: the Angel shop has closed. The **Hackney** branch at 206A Mare Street, E8, is open (closed Tuesdays). Hues of Delahaye's pick is the black sesame milk tea. *Cited by 5 sources*
+- 🏷️ **Ding Tea**: the Angel shop has closed. The **Hackney** branch at 206A Mare Street, E8, is open. Hues of Delahaye's pick is the black sesame milk tea. *Cited by 5 sources*
 - 🏷️ **Bobar**: 324C Hackney Road, E2. Named by two London video creators. *Cited by 2 sources · [bobarlondon.com](https://www.bobarlondon.com/)*
 - **[Bubble Magik](#bubble-magik)**: Ealing Broadway, or the fourth floor of Selfridges if you're shopping on Oxford Street.
 - **[Mooboo](#mooboo)**: Parkway in Camden, and dozens more around the country.
@@ -275,7 +275,7 @@ Most names here are chains. These are the branches to go to:
 
 - 🚉 **King's Cross**: **BAO King's Cross**, 4 Pancras Square. BAO's Taiwanese café sells bubble tea from a takeaway counter. There are just two: a plain oolong and a fresh milk tea. The Standard says it's "perfect for a beginner." *Cited by 2 sources · [baolondon.com](https://baolondon.com/restaurant/bao-kings-cross/)*
 - 🚉 **Liverpool Street**: **Jen Tea**, 16 Artillery Passage, E1. A narrow lane five minutes from the station, and a favourite of three London video reviewers. One calls it "very low key and very expensive," and keeps going back. Its cream cheese pearl oolong milk tea is £6.60. *Cited by 3 sources*
-- 🌙 **Late in Chinatown**: **Milksha**, 65 Shaftesbury Avenue, W1D 6LH. Open until about 11pm, the latest on this page. The Strand orders strawberry Yakult with honey pearls. *Cited by 2 sources · [milksha.co.uk](https://www.milksha.co.uk/)*
+- 🌙 **Late in Chinatown**: **Milksha**, 65 Shaftesbury Avenue, W1D 6LH. Open until 10:30pm, and until 11pm on Fridays and Saturdays. The Strand orders strawberry Yakult with honey pearls. *Cited by 2 sources · [milksha.co.uk](https://www.milksha.co.uk/)*
 
 ![A cream cheese pearl oolong milk tea held up in front of Jen Tea's pegboard wall, with the price, £6.60, written on the board behind](../../assets/articles/best-bubble-tea-london/jen-tea-cream-cheese-oolong.jpg)
 
@@ -289,7 +289,7 @@ Most names here are chains. These are the branches to go to:
 
 **No bubble tea shop takes bookings.** You walk in, order at the counter or on a screen, and wait.
 
-- **Newport Court:** four of the shops above are within a few doors of each other, two minutes from Leicester Square, and open until about 10:30pm. If one has a long queue, try the next.
+- **Newport Court:** four of the shops above are within a few doors of each other, two minutes from Leicester Square, and Happy Lemon is open until 10:30pm (11pm on Fridays and Saturdays). If one has a long queue, try the next.
 - **Budget £6 to £7.50 a cup.** Prices reviewers paid or saw on the board in 2026 range from £5.95 at Xing Fu Tang to £7.20 at Woo Tea, and extra toppings cost more.
 - **Expect queues** at Xing Fu Tang (from opening time), HEYTEA, Kissaten and Cuppacha. The Infatuation's advice for Cuppacha is to go on a weekday to avoid the weekend queue.
 - **Choose your sweetness.** Most shops let you pick the sugar level. If you're new to bubble tea, ask for half sugar, because full sugar is very sweet.
