@@ -5,7 +5,7 @@ description: "The best Filipino restaurant in London: Donia, a Bib Gourmand off 
 heroImage: "../../assets/articles/best-filipino-restaurants-london/kamayan-sisig.jpg"
 heroImageAlt: "Sisig served on a black cast-iron sizzling plate: chopped crisp pork with spring onions, a drizzle of mayonnaise, a raw egg yolk set in the centre and a wedge of lime"
 publishedAt: 2026-09-23
-updatedAt: 2026-11-30
+updatedAt: 2026-12-01
 reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
@@ -32,7 +32,7 @@ London now has a Bib Gourmand and a second Filipino kitchen in the Michelin Guid
 The flavour is built on sourness and salt rather than heat: cane vinegar, calamansi, soy and fermented shrimp paste. Almost nothing on these menus is chilli-hot.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Donia** off Carnaby Street (nine sources), a Bib Gourmand in the 2026 Michelin Guide, for the lamb caldereta pie. Closed Mondays, and bookings open 42 days out.
+> - **The most cited:** **Donia** off Carnaby Street (nine sources), a Bib Gourmand in the 2026 Michelin Guide, for the lamb caldereta pie, which has to be pre-ordered on OpenTable. Closed Mondays, and bookings open 42 days out.
 > - **The highest ranked:** **Belly Bistro** in Kentish Town, top of The Infatuation's Filipino list (13th of 25). Closed Monday and Tuesday.
 > - **Five stars:** **Panadera** in Soho and Marylebone (seven sources), five stars from Time Out for its pandesal sandos. No bookings, and the sandos sell out.
 > - **Restaurant, bar and bakery:** **Kasa and Kin** in Soho (eight sources), for beef kare-kare. It takes bookings, and the bakery counter runs 11am to 8pm Monday to Saturday.
@@ -84,7 +84,7 @@ The most-cited Filipino restaurant in London, and the only one holding an award:
 
 The room is on the top floor of Kingly Court, with putty-coloured walls, high beams and paper napkins. Michelin's inspector warns about the acoustics and tells you to bring friends anyway. The **lamb shoulder caldereta pie** turns a tomato-and-liver stew into a lattice-topped pie and is the single dish most often named by the sources. Beside it, crisp **adobo mushroom croquetas**; **prawn and pork dumplings** under a crab salad in a brown butter and lime sauce; **chicken inasal**, marinated in calamansi, lemongrass and annatto and charred until the skin caramelises; and **lechon** — roast suckling pig — under a silky sauce built on Mang Tomas, the bottled liver condiment every Filipino kitchen keeps. The **ube choux** is a tennis-ball-sized bun filled with purple yam ice cream.
 
-**Closed Mondays.** Bookings open 42 days out and cap at eight people, and the room is small enough that a Saturday goes early.
+**Closed Mondays.** Open Tuesday to Saturday, noon to 3pm and 5pm to 10pm, and on Sunday until 8pm. Bookings open 42 days out and cap at eight people, and the room is small enough that a Saturday goes early. The lamb caldereta pie must be pre-ordered through OpenTable.
 
 ### Belly Bistro, Kentish Town
 
@@ -130,7 +130,7 @@ Five stars from Time Out in October 2025, and named by seven of the sources here
 
 A **longanisa roll** puts the sweet, garlicky Filipino sausage inside flaky pastry, and the **chicken adobo pocket** does the same job for the braise. On the sweet side, doughnuts pumped with purple **ube** custard, brown butter cookies, and a **taho** drink — silken tofu, brown sugar syrup and sago pearls — served warm at weekends. Coffee comes from Catalyst.
 
-**No bookings and no table service**, and the sandos sell out. Hopkins Street is the bigger of the two; Picton Place, beside Selfridges, is a counter.
+**No bookings and no table service**, and the sandos sell out. Hopkins Street opens 9am to 5pm on weekdays and Picton Place 8.30am to 5pm; both open 10am to 5pm at weekends. Cards only, no cash, and a select range including the pandesal can be pre-ordered for collection. Hopkins Street is the bigger of the two; Picton Place, beside Selfridges, is a counter.
 
 ### Lutong Pinoy, Earl's Court
 
@@ -166,7 +166,7 @@ A low, single-storey building under the railway arches at the western end of Cab
 
 His **adobo** is chicken thigh in a sauce the colour of dark espresso, thick enough to cling and sweeter than most, with potatoes to soak it up. There are three **sisig** — pork, chicken or beef, chopped and crisped and brought out spitting on an iron plate — plus crab and prawn lumpia, a beef **kaldereta** with olives and gherkins, and **pancit bihon**, thin rice noodles with vegetables. Wine starts at £21 a bottle, and the **Red Horse** lager on the list is 8%.
 
-Small room, close tables. Book if there are more than four of you.
+Small room, close tables. It opens Tuesday from 6pm, Wednesday from 5.30pm and Thursday to Sunday from noon, and is closed Monday. Book ahead for a group; it takes parties of up to ten.
 
 ### Kamayan sa Earl's Court
 
@@ -186,9 +186,9 @@ Off the platter, order **bulalo** — beef shank simmered until the marrow slide
 
 Trading on the same stretch of Kentish Town Road since **1987**, which it says makes it **the oldest Filipino restaurant in London**, and run by the family behind Belly Bistro. It is a small room with a garden behind and the big tables at the back, and it does karaoke.
 
-The **pandesal sliders** are short-rib patties smashed on the grill with **toyomansi** — soy and calamansi — and pushed into the soft rolls, and they eat like a main. There is **beef sisig** on a sizzling plate with chicken chicharrón, onion, chilli and an egg, an oxtail **kare-kare** in thick peanut sauce, and four **silog** plates: garlic fried rice, a fried egg and your choice of cured meat or fried milkfish. All-day Filipino breakfast at weekends.
+The **pandesal sliders** are short-rib patties smashed on the grill with **toyomansi** — soy and calamansi — and pushed into the soft rolls, and they eat like a main. There is **beef sisig** on a sizzling plate with chicken chicharrón, onion, chilli and an egg, an oxtail **kare-kare** in thick peanut sauce, and four **silog** plates: garlic fried rice, a fried egg and your choice of cured meat or fried milkfish. Brunch runs 11am to 3pm on Saturday and all day Sunday.
 
-**Closed Mondays.**
+**Closed Mondays.** Dinner only from 5pm Tuesday to Thursday, open from 11am on Friday and Saturday, and 11am to 6pm on Sunday.
 
 ### Turo Turo, Tooting
 
@@ -198,7 +198,7 @@ The **pandesal sliders** are short-rib patties smashed on the grill with **toyom
 
 ![A green painted shopfront reading Turo Turo, Filipino BBQ and grill, under a red awning, with gold lettering across the windows and folding bistro tables on a black and white tiled pavement](../../assets/articles/best-filipino-restaurants-london/turo-turo-shopfront.jpg)
 
-The cooking is charcoal-led — **thrice-cooked pig's head hash**, ginger wings glazed with fermented shrimp, mushroom and tofu skewers — and there is a **boodle fight** on the menu plus a standalone kamayan supper club. **Brunch runs 11am to 4pm on Saturday and Sunday.**
+The cooking is charcoal-led — **thrice-cooked pig's head hash**, ginger wings glazed with fermented shrimp, mushroom and tofu skewers — and there is a **boodle fight** at £34.50 a head plus service, for a minimum of four with 24 hours' notice, plus a standalone kamayan supper club. **Brunch runs 11am to 4pm on Saturday and Sunday.**
 
 **Closed Monday and Tuesday**, dinner only on Wednesday and Thursday, and open until 7pm on Sunday. Bookings go through WhatsApp or email rather than a form.
 
@@ -212,7 +212,7 @@ A family-run Filipino coffee house and bakery, and the only place on this page p
 
 *Kapihan's bibingka counter.*
 
-It closed in 2021 and came back to Battersea Park Road in January 2023.
+It closed in 2021 and came back to Battersea Park Road in January 2023. The 547 counter opens 7.30am to 3pm on weekdays and 8.30am to 4pm at weekends; a second room at 138 Battersea Park Road, SW11 4LY, opens 7.30am to 4pm on weekdays.
 
 ### Filishack, Peckham, Elephant & Castle and White City
 
@@ -224,7 +224,7 @@ Brothers Jonathan and Justice Cacho have built three sites in four years on one 
 
 *Filishack, Peckham.*
 
-Peckham has been open since 2021, Elephant & Castle since 2024 and White City since 2025. **All three close on Sundays**, and open from 11am the rest of the week.
+Peckham has been open since 2021, Elephant & Castle since 2024 and White City since 2025. **All three close on Sundays**, open from 11am on weekdays and noon on Saturday.
 
 ### Jollibee, Earl's Court, Leicester Square and beyond
 
@@ -268,7 +268,7 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 * **[Bintang](https://www.bintangrestaurant.co.uk/reservations)**, Camden — silog plates and beef sisig. *Cited by 3 sources*
 
 **Bars with a kitchen** — Filipino food built around a drinks list and a late licence.
-* **Apo**, 148 Falcon Road, Battersea — crispy pork belly, grilled tuna steak and prawn sinigang served all day, with comedy nights and live music, and **open until 2am at weekends**. *Cited by 1 source*
+* **Apo**, 148 Falcon Road, Battersea — crispy pork belly, grilled tuna steak and prawn sinigang served all day, with comedy nights and live music, and **open until 11pm on Friday and Saturday**. *Cited by 1 source*
 * **Kilig**, 2 Resolution Way, Deptford — Filipino and Colombian on one menu, from founders Anjelica and Ivan: **tortang talong**, a whole aubergine charred, peeled and flattened into an omelette, alongside BBQ ox cheek arepas and crispy pork belly with a calamansi and fish-sauce dip. *Cited by 1 source*
 
 ---
