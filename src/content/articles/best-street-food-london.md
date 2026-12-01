@@ -3,8 +3,9 @@ title: "The Best Street Food in London: Every Market and Food Hall Compared"
 seoTitle: "Best Street Food in London 2026: Markets & Food Halls"
 description: "Every multi-trader street food venue in London compared on traders, variety, seating, vibe — and, most usefully, which days it actually exists."
 publishedAt: 2026-06-01
-updatedAt: 2026-11-22
-reviewBy: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -16,7 +17,7 @@ faq:
   - q: "Which London street food markets are open on weekdays?"
     a: "The covered food halls — Seven Dials, Arcade, Market Halls, Boxpark, Market Place, Tower Bridge Collective — all trade most days. The outdoor markets are far more restricted: Maltby Street is Friday evening to Sunday, the Southbank Centre Food Market is Friday to Sunday, and Broadway Market is Saturday and Sunday only. Leather Lane and Whitecross Street are weekday lunchtimes only."
   - q: "Is Borough Market open on Mondays?"
-    a: "No. Borough Market is closed on Mondays. It trades Tuesday to Friday 10am–5pm, Saturday 9am–5pm and Sunday 10am–4pm, and seven days a week from 30 November, apart from 25–27 December and 1 January."
+    a: "Yes, since 30 November 2026. It trades seven days a week: 10am–5pm Monday to Friday, 9am–5pm on Saturday and 10am–4pm on Sunday, apart from 25–27 December and 1 January. Many individual stalls still close on Mondays."
   - q: "Where can I sit down to eat street food in London?"
     a: "The covered food halls are built for it — Seven Dials, the Arcades, Market Halls, Boxpark and Tower Bridge Collective all have proper communal seating under a roof. The famous outdoor markets mostly do not: Borough, Maltby Street, Broadway Market and the Southbank Centre are standing-and-walking affairs with a handful of benches."
   - q: "Are London street food markets cash or card?"
@@ -28,7 +29,7 @@ heroImageAlt: "Traders and shoppers under the green ironwork and festoon lights 
 **Covered food halls** — Seven Dials, the Arcades, Market Halls, Boxpark — trade most days, have seating and work in the rain. **Outdoor markets** — Maltby Street, Broadway Market, the Southbank Centre — have better atmosphere and worse seating, and several of them only trade two or three days a week. Turning up on the wrong day wastes a morning, so this guide is built around days.
 
 > 💡 **The Short Version.**
-> - **The biggest:** **Borough Market**, 100-plus stalls by London Bridge, open Tuesday to Sunday and **closed Mondays**.
+> - **The biggest:** **Borough Market**, 100-plus stalls by London Bridge, open every day since 30 November, though many stalls close on Mondays.
 > - **Under cover, in the centre:** **Seven Dials Market** in Covent Garden, 21 traders, open daily.
 > - **At weekends:** **Maltby Street**, ten minutes from Borough, trades only Friday evening, Saturday and Sunday. The **Southbank Centre Food Market** runs Friday to Sunday, and **Broadway Market** in Hackney is Saturday and Sunday.
 > - **On a Monday:** go to a food hall. Seven Dials, Arcade, Market Halls and Mercato Mayfair all trade every day.
@@ -40,15 +41,15 @@ The covered food halls trade every day, so this lists only the markets that do n
 
 | Day | Closed that day | Open, beyond the daily food halls |
 | --- | --- | --- |
-| **Monday** | Borough, Maltby Street, Southbank Centre, Broadway Market, Canopy, Hackney Bridge, Vinegar Yard, Pop Brixton, Peckham Levels, many Brixton Village units | Old Spitalfields, Upmarket, Camden Market, Greenwich Market, and the weekday lunch markets on Leather Lane and Whitecross Street |
-| **Tuesday** | Maltby Street, Southbank Centre, Broadway Market, Canopy, Peckham Levels | Borough reopens; Old Spitalfields, Upmarket, Camden, Leather Lane, Whitecross Street |
+| **Monday** | Maltby Street, Southbank Centre, Broadway Market, Canopy, Hackney Bridge, Vinegar Yard, Pop Brixton, Peckham Levels, many Brixton Village units | Borough (many stalls shut), Old Spitalfields, Upmarket, Camden Market, Greenwich Market, and the weekday lunch markets on Leather Lane and Whitecross Street |
+| **Tuesday** | Maltby Street, Southbank Centre, Broadway Market, Canopy, Peckham Levels | Old Spitalfields, Upmarket, Camden, Leather Lane, Whitecross Street |
 | **Wednesday** | Maltby Street, Southbank Centre, Broadway Market | Borough, plus Canopy Market at King's Cross for street food only |
 | **Thursday** | Maltby Street, Southbank Centre, Broadway Market | Borough, Canopy's street food edition, Camden's Thursday night markets, and antiques day at Old Spitalfields from 8am |
 | **Friday** | Broadway Market | Maltby Street from 5.30pm to 9pm, the Southbank Centre from noon, the full Canopy Market, the Cutty Sark market in Greenwich, hot food stalls on Portobello Road and Acklam Road |
 | **Saturday** | Leather Lane and Whitecross Street | Everything: Borough from 9am, Broadway Market 9am–5pm, Maltby Street 10am–5pm, Brockley Market 10am–2pm, Portobello Road at its fullest |
 | **Sunday** | Leather Lane, Whitecross Street, Market Place St Paul's, the Portobello Road street stalls | Borough 10am–4pm, the Acklam food market under the Westway, Broadway Market 10am–4pm, Maltby Street 11am–4pm, Southbank Centre, Herne Hill Market, Upmarket from 10am |
 
-**Borough trades seven days a week from 30 November**, apart from 25–27 December and 1 January, and the Cutty Sark street food market's last day of 2026 is 29 November.
+**Borough trades seven days a week**, apart from 25–27 December and 1 January, and the Cutty Sark street food market finished for 2026 on 29 November.
 
 > 📊 **How this guide is put together.**
 > Street food has no judged award and only a handful of editorial rankings, so this is **not** a consensus ranking in the way our restaurant guides are. Three independent lists — Time Out, Hot Dinners and DesignMyNight — establish which venues the press agrees are worth naming.
@@ -85,7 +86,7 @@ The covered food halls trade every day, so this lists only the markets that do n
 
 | Venue | Area | Type | Traders | Variety | Seating | Days |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Borough Market** | London Bridge | Market | 100+ stalls and shops | Everything | Scarce | **Closed Mon**, Tue–Sun |
+| **Borough Market** | London Bridge | Market | 100+ stalls and shops | Everything | Scarce | Daily, though many stalls close Mon |
 | **Seven Dials Market** | Covent Garden | Food hall | 21 | Pan-global | Plenty | Daily |
 | **Arcade Food Hall** | Tottenham Court Rd, Covent Garden, Battersea | Food hall | 7–13 per site | Thai, Levantine, Greek Cypriot, Indian, tacos | Plenty | Daily |
 | **Bang Bang Oriental** | Colindale | Food hall | 25+ | Pan-Asian | Plenty, 450 covers | Daily |
@@ -211,7 +212,7 @@ A wholesale market since at least the 12th century, now produce traders and hot 
 
 **Borough Market Kitchen** is the dedicated street food section. Elsewhere it is cheese, fish, charcuterie and produce, plus **Bao Borough** for Taiwanese bao and **Arabica** for shawarma. Horn OK Please and Gujarati Rasoi are vegetarian Indian stalls.
 
-**Closed Mondays.** Tuesday to Friday 10am–5pm, Saturday 9am–5pm, Sunday 10am–4pm, and seven days a week from 30 November, apart from 25–27 December and 1 January. Saturday is heaving; **Tuesday or Wednesday morning has room to move.** Seating is scarce.
+**Open every day since 30 November:** Monday to Friday 10am–5pm, Saturday 9am–5pm, Sunday 10am–4pm, apart from 25–27 December and 1 January. Many stalls, including Kappacasein and Bread Ahead, still close on Mondays. Saturday is heaving; **Tuesday or Wednesday morning has room to move.** Seating is scarce.
 
 ![Crowds moving between produce stalls under the iron roof of Borough Market](../../assets/articles/best-street-food-london/borough-market.jpg)
 
@@ -342,7 +343,7 @@ Standing only, with a two-to-four hour window.
 
 * **Broadway Market Tooting** — 28 restaurants and bars in a covered arcade. **Many units close Monday and open only from late afternoon midweek**; weekends are the reliable time.
 * **Brixton Village and Market Row** — covered arcades of small independent restaurants rather than stalls, so everybody seats their own. **Many close Mondays.**
-* **Greenwich Market** — the covered Georgian hall trades daily; the **Cutty Sark street food market alongside it is Friday to Sunday only, and its last day of 2026 is 29 November.**
+* **Greenwich Market** — the covered Georgian hall trades daily; the **Cutty Sark street food market alongside it is Friday to Sunday only, and finished for 2026 on 29 November.**
 
 ![Stalls under the glass and timber roof of Greenwich Market](../../assets/articles/best-street-food-london/greenwich-market-stalls.jpg)
 
@@ -411,7 +412,7 @@ The rest, A to Z, with the days each one trades.
 ## What to know
 
 * **Check the day, not the hours.** Maltby Street, Broadway Market, the Southbank Centre, Canopy Market and the Cutty Sark market are all part-week only.
-* **Borough is closed on Mondays**, and so are Hackney Bridge, Vinegar Yard and many Brixton Village units.
+* **Many Borough stalls are closed on Mondays**, and so are Hackney Bridge, Vinegar Yard and many Brixton Village units.
 * **Seating.** Borough, Maltby Street, Broadway Market and the Southbank Centre are standing-and-walking. Every food hall on this page has seating.
 * **Take a card.** The Southbank Centre is cash-free across the whole site and most hall traders are card-only.
 * **Eating on your own.** A food hall is the easiest solo meal in London; our [eating alone guide](/articles/eating-alone-london/) has the restaurant counters too.
