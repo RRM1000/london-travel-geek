@@ -247,7 +247,7 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 **Bakeries and cafés** — pandesal, ube and Filipino coffee, open from the morning.
 * **[Panadera](https://www.panaderabakery.com/menu)**, Soho and Marylebone — pandesal sandos, ube drinks and Catalyst coffee. *Cited by 7 sources*
 * **Kapihan**, Battersea — bibingka and Philippine single-origin coffee. *Cited by 3 sources*
-* **Mamasons Dirty Ice Cream**, Kentish Town, Chinatown and Westfield — ube, black coconut and a cheese-flavoured scoop, served as a *bilog* between two halves of toasted pandesal. *Cited by 2 sources*
+* **Mamasons Dirty Ice Cream**, Kentish Town and Chinatown — ube, black coconut and a cheese-flavoured scoop, served as a *bilog* between two halves of toasted pandesal. *Cited by 2 sources*
 
 **Grills** — chicken inasal and skewers over charcoal, usually with garlic rice.
 * **Filishack**, Peckham, Elephant & Castle and White City — inasal in a box. *Cited by 2 sources*
