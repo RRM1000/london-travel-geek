@@ -9,7 +9,8 @@ heroImageSource: "https://www.pexels.com/photo/vibrant-japanese-sushi-bar-interi
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-09-09
-updatedAt: 2026-11-22
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
