@@ -44,7 +44,7 @@ Every page on the site follows these, whoever writes it: Claude, a Sonnet agent 
 - Give every time-bound claim its date and set `reviewBy` in the frontmatter. `npm run audit:dates` finds claims that have lapsed.
 - A ranked guide records `lastFullCheck` in its frontmatter: the day every venue on it was checked against its own site (open, hours, prices, booking, branches). Set it only after a full check, never for a source pass or a single fix. Full checks are due every 6 months by default. Only the main food guides (pizza, burgers, steak, Sunday roast and the like) carry `fullCheckMonths: 3`; hotel guides and others that change slowly, such as dinner and a show, carry `fullCheckMonths: 12`. `node scripts/audit-full-checks.mjs --due` lists what is overdue.
 - A line that should vanish on a date, such as an offer ending, ends with `{until=YYYY-MM-DD}` (the last day it shows). It comes off the page the next day without a rebuild. Mark its heading line too if the heading would be left empty.
-- Never hand-edit the italic facts strip under a restaurant heading. `scripts/sync-article-facts.mjs` writes it from the Sheet.
+- The italic facts strip under a restaurant heading used to be written from the Sheet by `scripts/sync-article-facts.mjs`; that sync is retired (the Sheet is stale), so never run it. Correct a strip by hand, and only from the operator's own site.
 - When checking one page turns up a mistake on another, fix both.
 - A substantive edit (facts, entries, prices, dates, new sections) sets `updatedAt` to that day; cards and headers show it as "Updated". Photo, caption and wording tidies don't. Never move `publishedAt` earlier than the day the page first existed.
 
