@@ -5,6 +5,7 @@ description: "The best Turkish restaurant in London, ranked by how many independ
 publishedAt: 2026-06-02
 updatedAt: 2026-12-01
 reviewBy: 2027-01-26
+lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -18,7 +19,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 draft: false
 faq:
   - q: "What is the best Turkish restaurant in London?"
-    a: "Mangal II in Dalston and Antepliler on Green Lanes are named by more independent guides than anything else — five each. Gökyüzü, also on Green Lanes, and the two modern rooms, The Counter in Notting Hill and Yeni in Soho, are next on four."
+    a: "Mangal II in Dalston and Antepliler on Green Lanes are named by more independent guides than anything else — five each. Gökyüzü, also on Green Lanes, and the two modern rooms, The Counter and Yeni, both in Soho, are next on four."
   - q: "Where is the Turkish food in London?"
     a: "Green Lanes, mostly. Of the twenty-seven Turkish restaurants named by two or more independent guides, nine are on or just off that one road through Harringay and Newington Green. Dalston is the other cluster."
   - q: "What is an ocakbasi?"
@@ -26,7 +27,7 @@ faq:
   - q: "Is there an award for Turkish restaurants in London?"
     a: "No. Harden's lists three Turkish restaurants in London, all in the City. The ranking rests on how many independent guides name each place."
   - q: "Where should I go for a cheap Turkish meal?"
-    a: "Durak Tantuni in Harringay for tantuni wraps, Köfteci Metin on Green Lanes for kofte, and Üstün Lahmacun & Pide Salonu by Newington Green for lahmacun. All three are counter-style and named by two independent guides each."
+    a: "Durak Tantuni on West Green Road for tantuni wraps, Üstün Lahmacun & Pide Salonu by Newington Green for lahmacun (closed Mondays), and Köfteci Metin on Green Lanes for köfte, with mains from £15. All three are named by two independent guides each."
 ---
 
 **The best Turkish restaurants in London are on Green Lanes and in Dalston: Antepliler on Green Lanes and Mangal II in Dalston are the most-cited.** Nine of the twenty-seven restaurants that two or more guides agree on sit on **one road** — Green Lanes, running north through Newington Green, Stoke Newington and Harringay — and a second cluster sits a mile west in Dalston.
@@ -35,10 +36,10 @@ This guide is arranged by area.
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Mangal II** in Dalston and **Antepliler** on Green Lanes (five sources each). Mangal II takes bookings, which most of this list does not.
-> - **The big grill:** **Gökyüzü** on Green Lanes (four sources), open since 1999. The mixed grill feeds six, and the room is walk-in only.
+> - **The big grill:** **Gökyüzü** on Green Lanes (four sources), open since 1999 and serving from 9am to 2am daily. Its mixed grill platters serve three or five.
 > - **Modern Turkish in Soho:** **Zahter** and **Yeni**, both in the Michelin Guide. Book.
-> - **Bring your own:** **Mangal 1** in Dalston, a loud, walk-in ocakbaşı with no licence.
-> - **A cheap wrap:** **Durak Tantuni** in Harringay, tantuni rolled in thin flatbread. Walk-in and open late.
+> - **Bring your own:** **Mangal 1** in Dalston, a loud ocakbaşı with no licence.
+> - **A cheap wrap:** **Durak Tantuni** on West Green Road, tantuni rolled in thin flatbread, open late.
 > - **If you make one trip:** go to Green Lanes in Harringay rather than the West End.
 
 > 📊 **The evidence behind this guide.**
@@ -53,12 +54,12 @@ This guide is arranged by area.
 | **Green Lanes & Harringay** | Antepliler, Gökyüzü, Hala, Köfteci Metin, Durak Tantuni, Diyarbakır Kitchen, Enfes Ocakbaşı, Haringey Corbacisi |
 | **Newington Green & Stoke Newington** | 19 Numara Bos Cirrik 2, Üstün Lahmacun & Pide Salonu, 01 Adana |
 | **Dalston & Kingsland Road** | Mangal II, Mangal 1, Umut 2000 |
-| **Soho** | Zahter, Yeni |
-| **Marylebone** | Ishtar, Yamabahçe |
+| **Soho** | Zahter, Yeni, The Counter |
+| **Marylebone** | Ishtar |
 | **Borough & Fitzrovia** | Kismet, Kibele |
-| **Notting Hill & west** | The Counter, Lokkanta, Fez Mangal |
+| **Notting Hill & west** | Lokkanta, Fez Mangal |
 | **The City** | Haz, Leydi, Baraka |
-| **Elsewhere** | FM Mangal (Camberwell), Dükkan (Hoxton), The Mantl (Knightsbridge), Kibele (Fitzrovia), Mezze Grill (Wembley Park) |
+| **Elsewhere** | FM Mangal (Camberwell), Dükkan (Hoxton), The Mantl (Knightsbridge), Kibele (Fitzrovia), Firin (King's Cross), E. Mono (Kentish Town), Mezze Grill (Wembley Park) |
 
 **Price guide:** **£** under £15 a head · **££** £15–£35 · **£££** £40–£70 · **££££** £90+.
 
@@ -70,11 +71,11 @@ This guide is arranged by area.
 
 *££ · Dalston · Cited by 5 sources*
 
-Joint most-cited in this guide. The Infatuation calls it a classic Turkish restaurant doing things a bit differently; Time Out describes it as refined but endlessly satisfying. Run by the sons of the family behind Mangal 1 down the road.
+Joint most-cited in this guide. The Infatuation calls it a classic Turkish restaurant doing things a bit differently; Time Out describes it as refined but endlessly satisfying. Ali Dirik opened Mangal 1 in 1991 and Mangal II in 1994; his sons Ferhat and Sertaç Dirik run it now.
 
-The ocakbaşı is still the engine — **lamb chops, adana and quail** off the charcoal — but the kitchen plates it as a restaurant, with a **mezze** list and seasonal vegetable dishes. The **lahmacun** is also on the menu.
+The ocakbaşı grill is still the engine, but the menu now reads as a modern restaurant's: **lamb ribs with sour cherry molasses**, **lamb neck with bulgur and smoked yoghurt**, a whole poussin with chilli sauce, muhammara and imam bayıldı, with sourdough pide to start.
 
-**It takes bookings, which most of this list does not**, and it has a wine licence rather than a BYOB policy. **It is not Mangal 1**, which is a hundred yards away.
+**It takes bookings, which most of this list does not**; tables of seven or more must take the set menu. It serves wine, and lunch (sandwiches) runs Thursday and Friday. **It is not Mangal 1**, which is a short walk away.
 
 ![The frontage of Mangal II on Stoke Newington Road in Dalston](../../assets/articles/best-turkish-restaurants-london/mangal-ii-dalston.jpg)
 
@@ -84,9 +85,7 @@ The ocakbaşı is still the engine — **lamb chops, adana and quail** off the c
 
 *££ · Harringay · Cited by 5 sources*
 
-Joint most-cited; Time Out calls it synonymous with Turkish cuisine in the capital. The kitchen is from Gaziantep in the south-east, so order the kebabs and the pistachio dishes.
-
-There is a separate **Antepliler Künefe & Patisserie** further along Green Lanes doing the sweet half of the same tradition — künefe, the shredded-pastry-and-cheese dessert served hot.
+Joint most-cited; Time Out calls it synonymous with Turkish cuisine in the capital. It sits on Grand Parade, with a separate **Antepliler Künefe** a few doors along doing the sweet half — künefe, the shredded-pastry-and-cheese dessert served hot.
 
 ![The Antepliler restaurant frontage on Green Lanes in Harringay](../../assets/articles/best-turkish-restaurants-london/antepliler-green-lanes.jpg)
 
@@ -100,35 +99,35 @@ There is a separate **Antepliler Künefe & Patisserie** further along Green Lane
 
 *££ · Harringay · Cited by 4 sources*
 
-Open since 1999. A large, brightly lit, loud room with the grill running its length, and a queue outside most evenings.
+Open since 1999: the group's first restaurant, now one of six.
 
-Order the **mixed grill**. It arrives on a platter built for four and feeds six, with free bread and salad. Adana, shish, lamb chops and liver all come off the same charcoal.
+Order the **mixed grill**. The menu sells charcoal platters that serve three or five, built from adana, lamb and chicken shish, lamb ribs and chops, wings and doner; lamb liver is sold separately. It serves wine and rakı.
 
-**Walk-in only, open all day and late.** Harringay Green Lanes overground is five minutes; go early evening on a weekday for a quieter room.
+**Open 9am to 2am every day, and it takes bookings** through its site. Harringay Green Lanes overground is five minutes.
 
-### The Counter, Notting Hill
+### The Counter, Soho
 
 ![The Counter - Notting Hill in London](../../assets/articles/best-turkish-restaurants-london/the-counter.jpg)
 
 *The Counter - Notting Hill.*
 
-*£££ · Notting Hill · Cited by 4 sources*
+*£££ · Soho · 15 Kingly Street · Cited by 4 sources*
 
-A chestnut-toned room with exposed brick and an **open ocakbaşı grill as the centrepiece**.
+The Counter now trades from Kingly Street in Soho, with a heated terrace and a late-night music room downstairs, Under the Counter.
 
-The grill does **adana kebab**, lamb chops and **lamb liver skewers**. Around them are a **white chocolate babaganoush**, pistachio muhammara and a **spinach and feta pide**.
+The menu is East Mediterranean sharing plates and a charcoal grill: **adana kebap** made with hand-minced lamb rib, wood-fired chicken, Turkish meatballs, **muhammara** and **babaganoush**, with grilled sea bass and octopus to follow.
 
-The Infatuation calls it fun food in a moody dining room. Book at weekends; it fills.
+**Online booking covers tables of up to six**, and walk-ins are welcome at any time.
 
 ### Yeni, Soho
 
 *£££ · Soho · Cited by 4 sources*
 
-The London offshoot of **Yeni Lokanta in Istanbul**, with a lapis-blue frontage on Beak Street, exposed brick, pastel green tiled tabletops and open shelves of spice jars.
+The London offshoot of **Yeni Lokanta in Istanbul**, at 55 Beak Street.
 
-Modern Turkish sharing plates, not grills, from Anatolian technique, and the menu moves with the season. Listed in the Michelin Guide, as is Zahter.
+Chef-owner Civan Er brings the open-fire cooking of his Istanbul restaurant, Yeni Lokanta, to Beak Street, with an à la carte, a tasting menu and set sharing feasts. Listed in the Michelin Guide, as is Zahter.
 
-**Book.** The room is small.
+**Closed Mondays; book.** The room is small.
 
 ---
 
@@ -150,11 +149,11 @@ Nine of the twenty-seven restaurants here are on or just off this road, which ru
 
 *££ · Harringay · Cited by 2 sources*
 
-**Family-run since 2002.** Time Out calls it an undeniable leader among London's Turkish restaurants. It is smaller than Gökyüzü up the road.
+**Family-run since 2002.** Time Out calls it an undeniable leader among London's Turkish restaurants.
 
-The **chicken wings** are what it is known for, alongside soups. The **gözleme** is a crisp turnover stuffed with cheese and spinach, rolled and griddled to order.
+The charcoal grill does lamb ribs, lamb chops and adana, the pides come out of a stone oven, and the **chicken wings** (plain or peri peri) and the soups are on the menu too. It serves wine and spirits.
 
-Walk-in, all day, and calmer at lunch. Harringay Green Lanes is a few minutes away.
+**It takes bookings.** Harringay Green Lanes is a few minutes away.
 
 ### Köfteci Metin, Green Lanes
 
@@ -162,27 +161,27 @@ Walk-in, all day, and calmer at lunch. Harringay Green Lanes is a few minutes aw
 
 *Kofteci Metin London.*
 
-*£ · Harringay · Cited by 2 sources*
+*££ · Harringay · Cited by 2 sources*
 
-The name translates as "meatball-maker Metin", and that is the menu. **Köfte and very little else** — a specialist rather than a full ocakbaşı.
+**Köfte and very little else** — a specialist rather than a full ocakbaşı. The menu is Ottoman-style köfte (£15 for six pieces), the same with cheese, or a mixed plate, each with grilled tomato, pepper and pide.
 
-The köfte are hand-rolled and grilled to order, served with bread and salad. It is a counter, not a dining room.
+Sides are piyaz (white bean salad), usta salad with goat's cheese and walnut, and cacık. It serves Efes, rakı and Turkish wine.
 
-**Walk-in and cash-friendly**, about fifteen minutes' walk from Turnpike Lane.
+**It takes bookings, and opens at noon every day** (to 10pm Monday, 11pm other days), at 553 Green Lanes.
 
-### Durak Tantuni, Harringay
+### Durak Tantuni, West Green
 
 ![Durak Tantuni in London](../../assets/articles/best-turkish-restaurants-london/durak-tantuni.jpg)
 
 *Durak Tantuni.*
 
-*£ · Harringay · Cited by 2 sources*
+*£ · West Green · Cited by 2 sources*
 
-An all-day and late-night **tantuni house**, serving finely chopped beef cooked on a flat iron plate with cottonseed oil, seasoned hard, and rolled into thin flatbread with tomato, onion and parsley. It comes from Mersin on the southern coast.
+An all-day and late-night **tantuni house** at 390 West Green Road, serving finely chopped beef cooked on a flat iron plate with cottonseed oil, seasoned hard, and rolled into thin flatbread with tomato, onion and parsley. It comes from Mersin on the southern coast.
 
 That is essentially the whole menu. A counter with a handful of seats, with the tantuni assembled in front of you in about ninety seconds.
 
-**Walk-in, cheap, and open late.** Twelve minutes from Turnpike Lane.
+**Cheap and open late.** Twelve minutes from Turnpike Lane.
 
 ### Diyarbakır Kitchen, Harringay
 
@@ -192,11 +191,11 @@ That is essentially the whole menu. A counter with a handful of seats, with the 
 
 *££ · Harringay · Cited by 3 sources*
 
-An ocakbaşı on Grand Parade, named for the Kurdish city in the south-east, and **entirely teetotal**.
+A family-run ocakbaşı on Grand Parade, going since 1991 and open from 9am to 1am every day.
 
-The **lamb ribs** and the carefully spiced **adana köfte** are the two to order. The **lahmacun** is charred and blistered outside with a smoky mince mixture in the middle, and eaten by hand. Drink **ayran**, the salted yoghurt drink.
+The **adana kebab** and the charcoal platters, which include lamb ribs, are the things to order, with **lahmacun** at £6.90. It serves wine, beer and rakı; drink **ayran**, the salted yoghurt drink, if you would rather not.
 
-Walk-in; the menu is broad enough for a mixed group.
+**It takes bookings**; the menu is broad enough for a mixed group.
 
 ### Enfes Ocakbaşı, Harringay
 
@@ -206,11 +205,11 @@ Walk-in; the menu is broad enough for a mixed group.
 
 *££ · Harringay · Cited by 2 sources*
 
-A brightly lit Green Lanes canteen. The Infatuation calls it a grill master, and both sources naming it lead on the meat.
+A Green Lanes ocakbaşı at 485-487 Green Lanes. The Infatuation calls it a grill master, and both sources naming it lead on the meat.
 
-Expect **adana, shish, liver and chops**, each cooked to suit the cut. **Grilled quail** and **lamb liver** are the house specialities. Free bread and salad arrive unasked.
+The kebabs, şiş and ribs come off a charcoal grill at the centre of the kitchen. Bread, hummus, salads and warm pide arrive first.
 
-Loud and walk-in, good for families and groups, and five minutes from Harringay Green Lanes.
+**It takes bookings** through its site, and groups are catered for. It is five minutes from Harringay Green Lanes.
 
 ### Haringey Corbacisi, Green Lanes
 
@@ -222,9 +221,9 @@ Loud and walk-in, good for families and groups, and five minutes from Harringay 
 
 **A no-menu restaurant specialising in soups and stews**: you look at what is in the pots behind the counter and point.
 
-A *çorbacı* is a soup house. Expect lentil soup, tripe soup and slow-cooked stews served over rice, changing with whatever has been made that morning. Nothing is grilled.
+A *çorbacı* is a soup house. Expect soups and slow-cooked stews that change with what has been made that day. Nothing is grilled.
 
-**Cheap, quick and walk-in.** Come at lunch when the pots are full — by late afternoon the choice has thinned to whatever is left.
+**Cheap and quick.** It is at 6-7 Salisbury Promenade on Green Lanes.
 
 ---
 
@@ -238,11 +237,11 @@ A *çorbacı* is a soup house. Expect lentil soup, tripe soup and slow-cooked st
 
 *££ · Stoke Newington · Cited by 3 sources*
 
-An old-school ocakbaşı. Sources write the name as Cirrik, Cirrik 19 Numara Bos and 19 Numara Bos Cirrik; the numeral refers to the branch, and there are several along the same corridor.
+A Turkish restaurant at 194 Stoke Newington High Street. Sources write the name as Cirrik, Cirrik 19 Numara Bos and 19 Numara Bos Cirrik; this branch says it runs independently of the similarly named Cirrik at 34 Stoke Newington Road in Dalston.
 
-It is quieter than the Kingsland Road rooms. Reviewers single out the **kebabs** and, unusually for an ocakbaşı, the falafel.
+Reviewers single out the **kebabs**. It lets you **bring your own wine with no corkage** (wine only; every other drink is bought there), which makes it the BYO option away from Mangal 1.
 
-Walk-in. Pick this over Mangal 1 for a quieter meal.
+Open from 4pm Monday to Thursday and from noon Friday to Sunday. **It takes bookings.**
 
 ### Üstün Lahmacun & Pide Salonu, Newington Green
 
@@ -252,11 +251,11 @@ Walk-in. Pick this over Mangal 1 for a quieter meal.
 
 *£ · Newington Green · Cited by 2 sources*
 
-A tiny dedicated **lahmacun and pide shop** at the Newington Green end of Green Lanes, and a *salonu*, not a restaurant: you eat quickly, often standing.
+A dedicated **lahmacun and pide shop** at 107 Green Lanes, at the Newington Green end, and a *salonu*, not a full restaurant. Its oven chef has over thirty years' experience of traditional Turkish baking.
 
-The dough is kneaded fresh and rolled **to a Rizla-like transparency** before it goes into the wood-burning oven. Minced lamb, tomato, pepper and parsley on top; you squeeze lemon over it, roll it, and eat it with your hands.
+The lahmacun is thin, crisp dough topped with minced meat, vegetables and spices, and there are vegetarian and vegan versions. The pides run from lamb and Turkish sausage to spinach, mushroom and cheese, and it also does Trabzon-style rolled pide, gözleme and wood-fired pizzas.
 
-**Made to order, so there is a short wait.** Walk-in.
+**Open 11am to 10pm, closed Mondays.**
 
 ### 01 Adana, Newington Green
 
@@ -266,11 +265,9 @@ The dough is kneaded fresh and rolled **to a Rizla-like transparency** before it
 
 *££ · Newington Green · Cited by 2 sources*
 
-Named after the **number plate code for Adana**, the southern city that gave the kebab its name. The mixed grill is what the room is for. It is roomy, and you can bring eight people without booking a fortnight ahead.
+An ocakbaşı at 25-27 Green Lanes, named after the **number plate code for Adana**, the southern city that gave the kebab its name. The mixed grill is what the room is for.
 
-The **adana** is the dish to judge it on: hand-minced lamb, seasoned with red pepper, pressed onto a flat skewer and grilled over charcoal. Chops, shish and liver alongside, with the standard bread and salad.
-
-Walk-in, all day.
+The **adana** is the dish to judge it on: hand-minced lamb, seasoned with red pepper, pressed onto a flat skewer and grilled over charcoal.
 
 ---
 
@@ -284,11 +281,11 @@ Walk-in, all day.
 
 *££ · Dalston · Cited by 2 sources*
 
-The original, and a **BYOB ocakbaşı** just off the Dalston strip. The Infatuation calls it a boisterous institution.
+The original, opened in 1991 on Arcola Street, and a **BYOB ocakbaşı** just off the Dalston strip. The Infatuation calls it a boisterous institution.
 
 The dining room is usually packed with groups cracking open bottles they brought, and the **flatbread and salad arrive within seconds** of sitting down. Off the grill: **köfte**, pink **lamb chops**, and the **sweetbreads** that regulars order specifically.
 
-**Bring your own; there is no licence.** Walk-in and loud.
+**Bring your own; there is no licence.** Loud, with a line outside at busy times.
 
 ### Umut 2000, Dalston
 
@@ -302,7 +299,7 @@ An ocakbaşı just off Kingsland Road.
 
 The **lamb ribs** are the dish to order: fat rendering over the charcoal, meat pink and coming off the bone.
 
-**Sit where you can see the grill.** Walk-in.
+**Sit where you can see the grill.**
 
 ---
 
@@ -318,11 +315,11 @@ The **lamb ribs** are the dish to order: fat rendering over the charcoal, meat p
 
 *£££ · Soho · Cited by 3 sources*
 
-Just off Carnaby Street, with an **open kitchen you can watch the chefs work in**, listed in the Michelin Guide, as is Yeni. Modern Anatolian, not grill-house Turkish.
+At 30-32 Foubert's Place, just off Carnaby Street, listed in the Michelin Guide, as is Yeni. Istanbul-style cooking rather than grill-house Turkish: wood-oven pide, meze to share, and fish and skewers from the charcoal grill.
 
-The **charcoal-grilled octopus** is the signature. Starters run to aubergine with yoghurt, stuffed peppers in tomato sauce and a **muhammara** — the walnut and red pepper paste — and the mains to chicken thighs and whole sea bass off the same coals.
+The menu includes **grilled octopus**, a **muhammara** — the walnut and red pepper paste — şakşuka with garlic yoghurt, marinated chicken thigh and whole grilled sea bass.
 
-**Book**, particularly at weekends.
+**Open daily, 11.30am to 10.30pm (9.30pm Sunday).** Walk-ins are welcome; booking is recommended for evenings and weekends.
 
 ### Ishtar, Marylebone
 
@@ -332,25 +329,11 @@ The **charcoal-grilled octopus** is the signature. Starters run to aubergine wit
 
 *£££ · Marylebone · Cited by 2 sources*
 
-A long-running Marylebone room, named after the Sumero-Babylonian goddess.
+A Marylebone room at 10-12 Crawford Street, open since 2004, that now calls its food contemporary Aegean.
 
-Modern Anatolian and Mediterranean, not pure grill house: **hummus**, **kısır** (cracked wheat with finely chopped peppers and spring onion), **patlıcan ezmesi** — the smoky aubergine dip — and **patlıcan soslu**, aubergine sautéed in tomato sauce. Chargrilled meats and fresh fish behind the mezze.
+Not pure grill house: a mezze spread of hummus, smoked aubergine, vine leaves and pastırma, **beef manti** with garlic yoghurt, and a charcoal grill with lamb skewers, spiced lamb köfte, lamb chops and a mixed grill platter. Seafood, steaks and risotto sit alongside.
 
-**Book a few days ahead** for a weekend table. Five minutes from Baker Street.
-
-### Yamabahçe, Marylebone
-
-![Yamabahçe in London](../../assets/articles/best-turkish-restaurants-london/yamabahe.jpg)
-
-*Yamabahçe.*
-
-*££ · Marylebone · Cited by 2 sources*
-
-Between Marylebone and Mayfair, and **priced below its postcode**.
-
-**Pide and lahmacun, not a full grill menu** — the boat-shaped flatbreads baked to order and topped with cheese, egg or minced lamb, and the thin crisp lahmacun you roll up with lemon and parsley. A short mezze list alongside.
-
-Counter-style and quick, suited to lunch or an early dinner. Walk-in.
+**Open daily from noon to 11pm (midnight Friday and Saturday), and it takes bookings.** Five minutes from Baker Street.
 
 ### Dükkan, Hoxton
 
@@ -360,9 +343,7 @@ Counter-style and quick, suited to lunch or an early dinner. Walk-in.
 
 *££ · Hoxton · Cited by 2 sources*
 
-Not a traditional Turkish restaurant, and **open only on certain days**.
-
-The cooking works from Turkish and Anatolian technique rather than the ocakbaşı menu: mezze rebuilt with British produce, on a short changing list.
+Not a traditional Turkish restaurant. The cooking works from Turkish and Anatolian technique rather than the ocakbaşı menu: mezze rebuilt with British produce.
 
 ### The Mantl, Knightsbridge
 
@@ -370,13 +351,13 @@ The cooking works from Turkish and Anatolian technique rather than the ocakbaş�
 
 *The Mantl.*
 
-*££££ · Knightsbridge · Cited by 2 sources*
+*£££ · Knightsbridge · Cited by 2 sources*
 
-Turkish cooking at Knightsbridge prices, themed around a family gathering at a hearth. Time Out has had it at number one.
+Turkish cooking at Knightsbridge prices, a few steps from Harrods. Time Out has ranked it the best Turkish restaurant in London, a placing its menu advertises.
 
-The menu runs the regions: carefully spiced **mezze**, **adana kebab**, open-flame grilled meats and sharing platters, with **mantı** — the small lamb dumplings under garlic yoghurt and burnt butter — and **sarma beyti**, minced lamb wrapped in flatbread and sliced.
+The menu runs from **mezze** and **mantı** — the small lamb and beef dumplings under garlic yoghurt — to a charcoal grill of lamb fillet skewers, **adana**, lamb ribs and a mixed grill, and **sarma beyti**, minced lamb wrapped in lavash with halep sauce. There is a weekday set lunch.
 
-**££££. Book.**
+**Book** through its site.
 
 ---
 
@@ -392,11 +373,11 @@ Harden's lists three Turkish restaurants in London, all in the City.
 
 *££ · City of London · Cited by 2 sources · Harden's*
 
-A small City group that Time Out calls **chic and contemporary**, with branches including Mincing Lane, Plantation Place and Premier Place.
+A City group that Time Out calls **chic and contemporary**, with restaurants at Premier Place, Plantation Place, St Paul's, Bishopsgate and Finsbury Square, plus a sister restaurant, Olea Social, in Covent Garden.
 
-Broad modern Turkish: mezze to start, then **chargrilled kebabs, lamb chops and whole fish** off the grill. Service is pitched at the lunch hour.
+A Mediterranean menu with Turkish roots: a long mezze list, then **charcoal-grilled kebabs, lamb shish and fish**.
 
-Book for weekday lunch; evenings are quieter.
+Book through its site.
 
 ### Leydi, City of London
 
@@ -406,11 +387,11 @@ Book for weekday lunch; evenings are quieter.
 
 *£££ · City of London · Cited by 2 sources · Harden's*
 
-Modern Turkish inside the **Hyde London City hotel**, in a dusty pink, soft-lit room.
+Turkish cooking inside the **Hyde London City hotel**, at 15 Old Bailey. Chef Selin Kiazim, previously of Oklava, runs the kitchen.
 
-All-day mezze is the format and the thing to order: the spreads, the pickles, the warm bread.
+It opens from breakfast until late, with **mezze spreads** and **mangal-grilled meat and fish**. On Saturdays brunch runs until 3pm and the à la carte starts then; on Sundays brunch runs until 3pm and it then closes.
 
-Listed by Harden's and by the Turkish-British press. Book for a long lunch.
+Listed by Harden's.
 
 ### Baraka, City of London
 
@@ -421,7 +402,7 @@ The third of Harden's three City Turkish rooms; no other source in this guide na
 ![Orange Baraka parasols over a planted terrace in front of the restaurant's glass frontage](../../assets/articles/best-turkish-restaurants-london/baraka.jpg)
 *Baraka's terrace.*
 
-Modern Turkish: **mezze, grilled meats and fish**, aimed at the City lunch trade.
+Anatolian cooking at 1 Finsbury Avenue, Broadgate: a menu of **mezze, grilled meats and fish**. It takes bookings, and payment is by card only.
 
 ---
 
@@ -439,7 +420,7 @@ Modern Turkish: **mezze, grilled meats and fish**, aimed at the City lunch trade
 
 A meyhane is a drinking house that feeds you, and the format is **long tables, rakı, and food that keeps arriving** — cold mezze first, then hot, then things off the grill, paced to the drinking rather than to a service. Order the rakı and let the kitchen run it.
 
-**£££ and it books weeks ahead.** Come as a group. It is a minute from Borough Market.
+**£££, and reservations open 60 days ahead.** It holds no tables for walk-ins, serves guests aged 16 and over at dinner, and is reached by stairs, so it is not step-free. It closes from 24 to 28 December 2026 and reopens on 29 December. It is a minute from Borough Market.
 
 Four independent guides name it, all as a *new restaurant* rather than as a Turkish one.
 
@@ -451,22 +432,22 @@ Four independent guides name it, all as a *new restaurant* rather than as a Turk
 
 | Venue | Where | Price | Sources | What it is |
 | --- | --- | --- | --- | --- |
-| **FM Mangal** | Camberwell | ££ | 3 | A longstanding south London favourite, famous for kofte and the bread that comes with it |
-| **Kibele** | Fitzrovia | ££ | 2 | Named after the goddess of fertility and spring |
-| **Firin** | Central | ££ | 2 | A bakery-restaurant, carried by The Infatuation and the Turkish-British press |
-| **E. Mono** | Green Lanes | £ | 2 | Carried by two independent write-ups and no masthead |
-| **Fez Mangal** | Ladbroke Grove | £ | 1 · Time Out | Cafe-style, with a Mayfair branch |
-| **Lokkanta** | Bayswater | ££ | 1 · Time Out | Known for its tiled room |
-| **Mezze Grill** | Wembley Park | ££ | 1 · Time Out | By the station, and built for a pre-gig meal at the stadium or the arena |
+| **FM Mangal** | Camberwell | ££ | 3 | At 54 Camberwell Church Street since 2009, open noon to midnight daily; sarma beyti and imam bayıldı are its house specials. Its first restaurant opened on Upper Street in 1996 |
+| **Kibele** | Fitzrovia | ££ | 2 | A Mediterranean-inspired restaurant on Great Portland Street, with a downstairs lounge of DJs, belly dancers and fire shows |
+| **Firin** | King's Cross | ££ | 2 | A Turkish restaurant at 140 York Way built around an oven, serving pide, lahmacun, meze and clay-pot dishes |
+| **E. Mono** | Kentish Town | £ | 2 | A doner and kebab restaurant and takeaway on Kentish Town Road, open 11am to 11pm daily |
+| **Fez Mangal** | Ladbroke Grove | £ | 1 · Time Out | A Turkish grill at 104 Ladbroke Grove, open noon to 11pm, with a Mayfair branch at 3 Shepherd Market |
+| **Lokkanta** | Bayswater | ££ | 1 · Time Out | A Turkish restaurant on Westbourne Grove with paintings by Turkish artists on the walls; it takes bookings |
+| **Mezze Grill** | Wembley Park | ££ | 1 · Time Out | A Turkish grill on Wembley Park Drive, open since 2017, making its own doner; it takes bookings |
 
 ---
 
 ## What to know
 
 * **Ocakbasi means the charcoal grill is the restaurant.** Sit where you can see it. The bread arrives straight off it.
-* **Most of Green Lanes is walk-in.** Mangal II and the central rooms take bookings; the Harringay grills largely do not, and the queue moves.
+* **Mangal II, Gökyüzü, Hala, Köfteci Metin, Diyarbakır Kitchen, Enfes and the central rooms take bookings**; check the venue's own site before turning up with a group.
 * **Many are BYOB or lightly licensed**, Mangal 1 included. Ask rather than assume.
-* **Green Lanes runs late.** Gökyüzü and Durak Tantuni are both all-day and late-night.
+* **Green Lanes runs late.** Gökyüzü is open from 9am to 2am and Diyarbakır Kitchen from 9am to 1am.
 * **No award covers Turkish restaurants.** Harden's lists three here; the counts measure how many sources agree.
 
 ---

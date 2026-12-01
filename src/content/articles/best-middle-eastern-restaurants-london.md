@@ -21,7 +21,7 @@ faq:
   - q: "What is the best Middle Eastern restaurant in London?"
     a: "Al Waha in Bayswater is the Lebanese room named by the most sources here (four). The Barbary in Neal's Yard cooks around a single horseshoe counter and has held a Michelin Bib Gourmand since 2017, and Akub in Notting Hill cooks Palestinian food from Fadi Kattan."
   - q: "Where do I find the best Turkish food in London?"
-    a: "Dalston and Green Lanes. Mangal II in Dalston is an ocakbaşı the Dirik brothers took over from their father."
+    a: "Dalston and Green Lanes. Mangal II in Dalston is an ocakbaşı opened by Ali Dirik in 1994 and now run by his sons, Ferhat and Sertaç."
   - q: "What is an ocakbaşı?"
     a: "A Turkish charcoal grill where you sit around the fire and watch the cooking. Dalston and Green Lanes have the most in London, and they are typically open very late and cheap for what you get."
   - q: "Where can I eat Middle Eastern food in London cheaply?"
@@ -404,7 +404,7 @@ Falafel is the cheapest option.
 
 **Edgware Road** is the Arab Middle Eastern quarter (Lebanese, Syrian, Egyptian and Iraqi), running north from Marble Arch. Green Valley is the anchor grocer, and **Ranoush Juice** (shawarma to 3am) and the Persian grill **Patogh**, open daily 12pm to 11pm, are the other names locals give.
 
-**Green Lanes** in Harringay is **Turkish and Turkish-Kurdish**, not Arab: **Gökyüzü**, **Antepliler** for Gaziantep kebabs and baklava, and **Yaşar Halim** for the bakery-supermarket. Do not go looking for Lebanese mezze there.
+**Green Lanes** in Harringay is **Turkish and Turkish-Kurdish**, not Arab: **Gökyüzü**, **Antepliler** for kebabs and baklava, and **Yaşar Halim** for the bakery-supermarket. Do not go looking for Lebanese mezze there.
 
 ---
 
