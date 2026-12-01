@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-vietnamese-restaurants-london/song-que-he
 heroImageAlt: "A clay pot of caramel-braised fish topped with sliced red chilli and spring onion, photographed from above on a white plate"
 publishedAt: 2026-06-06
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -24,9 +25,9 @@ faq:
   - q: "What is the difference between northern and southern Vietnamese food?"
     a: "Northern cooking is cleaner and more restrained — Phở Thúy Tây's chef patron serves her Hanoi family's beef phở and does not put hoisin sauce or Thai basil in it. Southern cooking, which most of Kingsland Road serves, is sweeter and herbier. Ask which a kitchen does."
   - q: "Do you need to book a Vietnamese restaurant in London?"
-    a: "Mostly no — this is a walk-in scene, and Sông Quê takes no bookings in practice. Check days rather than times: Eat Vietnam's second Evelyn Street site opens Thursdays to Sundays only, and Phở Thúy Tây runs its specials Thursday to Sunday."
+    a: "Mostly no. Việt Grill and Cây Tre say walk-ins are always welcome, though booking is advisable at busy times; Sông Quê has queued since 2002 and takes bookings by phone. Lai Rai, Hoa Sen and Mien Tay take bookings. Check days rather than times: Green Papaya is closed Mondays, Lai Rai opens in the evening only on weekdays, and Eat Vietnam's second Evelyn Street site is closed on Tuesdays."
   - q: "Where do Vietnamese Londoners actually eat?"
-    a: "Deptford and Rotherhithe as much as Shoreditch. Eat Vietnam on Evelyn Street says 60% of its customers are Vietnamese and its chefs live locally; Phở Thúy Tây reports the same. Both are named by Thuy Hoang, a British-Vietnamese cook."
+    a: "Deptford and Rotherhithe as much as Shoreditch. Eat Vietnam's co-owner told Thuy Hoang, a British-Vietnamese cook, in 2024 that 60% of its customers are Vietnamese and its chefs live locally; she says many of Phở Thúy Tây's customers are Vietnamese too."
 ---
 
 A stretch of Kingsland Road in Shoreditch is known as the Pho Mile.
@@ -34,11 +35,11 @@ A stretch of Kingsland Road in Shoreditch is known as the Pho Mile.
 The two most-named restaurants are on it. **The one judged award went to Peckham, and the bánh mì people argue about comes from a bakery on the Mile, not from one of its restaurants.**
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Sông Quê Café** on Kingsland Road (eight sources), queued for since 2002. No bookings in practice, and the queue moves.
+> - **The most cited:** **Sông Quê Café** on Kingsland Road (eight sources), queued for since 2002. Bookings are by phone.
 > - **The Bib Gourmand:** **Lai Rai** in Peckham, the only Vietnamese restaurant in the UK or Ireland with one. Evening service starts at 6pm on weekdays.
-> - **Northern phở:** **Phở Thúy Tây** near Surrey Quays (four sources), where the beef phở takes around twenty hours. Specials run Thursday to Sunday.
+> - **Northern phở:** **Phở Thúy Tây** near Surrey Quays (four sources), where the beef phở takes around twenty hours.
 > - **Rice rolls:** **Việt Grill** on Kingsland Road (six sources), for Hanoi-style steamed bánh cuốn.
-> - **South-western cooking:** **Mien Tay** on Kingsland Road and in Battersea, for the Mekong catfish clay pot at £12.
+> - **South-western cooking:** **Mien Tay** on Kingsland Road and in Fulham, for the Mekong catfish clay pot.
 
 > 📊 **The evidence behind this guide.**
 > **13 independent sources carrying 88 citations** across **48 named venues**. **19 are named by two or more sources; one carries a dated award.**
@@ -56,7 +57,7 @@ The two most-named restaurants are on it. **The one judged award went to Peckham
 | **Peckham** | Lai Rai |
 | **Deptford** | Eat Vietnam |
 | **Rotherhithe & Surrey Quays** | Phở Thúy Tây |
-| **Battersea** | Mien Tay, Lavender Hill |
+| **Fulham** | Mien Tay, Fulham High Street |
 
 **Price guide:** **£** under £15 a head · **££** £15–£30 · **£££** £35+.
 
@@ -64,7 +65,7 @@ The two most-named restaurants are on it. **The one judged award went to Peckham
 
 ## Kingsland Road, settled
 
-**The two most-cited Vietnamese restaurants in London are both on Kingsland Road:** **Sông Quê Café** and **Việt Grill**. **Bánh**, a bakery a few doors along, is the newcomer critics point at for bánh mì. **Eat Vietnam** in Deptford, **Phở Thúy Tây** in Rotherhithe and **Hoa Sen** on Drury Lane are off the Mile.
+**The two most-cited Vietnamese restaurants in London are both on Kingsland Road:** **Sông Quê Café** and **Việt Grill**. **Bánh**, a bakery further up Kingsland Road in Dalston, is the newcomer critics point at for bánh mì. **Eat Vietnam** in Deptford, **Phở Thúy Tây** in Rotherhithe and **Hoa Sen** on Drury Lane are off the Mile.
 
 The [Shoreditch area guide](/articles/shoreditch-area-guide/) covers the Mile's end of town; Lai Rai sits among the market counters and grocers of the [Peckham area guide](/articles/peckham-area-guide/) on Rye Lane.
 
@@ -78,9 +79,9 @@ The [Shoreditch area guide](/articles/shoreditch-area-guide/) covers the Mile's 
 
 A bright green corner site that has drawn **queues since 2002**, family-run, with recipes from the owner Mrs Ánh Phạm. The cooking is **southern** — sweeter and herbier than the northern style.
 
-Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. **No bookings in practice: the queue is the system**, and it moves. The original is at 134 Kingsland Road, E2 8DY; there is a second Sông Quê at 44 Commercial Street, E1 6LT.
+Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. The original is at 134 Kingsland Road, E2 8DY, open Monday to Friday for lunch and from 5.30pm, and from noon at weekends; bookings are by phone on 020 7613 3222. There is a second Sông Quê at 44 Commercial Street, E1 6LT.
 
-### Việt Grill — Hanoi rice rolls in a designed room
+### Việt Grill — Vietnamese barbecue and Hanoi rice rolls
 
 *££ · Kingsland Road, Hoxton · Cited by 6 sources*
 
@@ -88,17 +89,17 @@ Eight sources name it, including both YouTube channels in this pass and Thuy Hoa
 
 *A seafood noodle soup at Việt Grill.*
 
-From **Hiếu Nguyễn**, who is also behind Cây Tre in Soho and the Kêu bánh mì shops.
+At 58 Kingsland Road since 2006, from **Hieu Bui**, whose group also runs Cây Tre and the Kêu bánh mì shops. Walk-ins are welcome and booking is advisable at busy times.
 
-The order is the **Hanoi-style steamed rice rolls (bánh cuốn)**: soft, with a warm dipping sauce made from meat broth and fish sauce rather than the cold nước chấm most places serve.
+The order is the **Hanoi-style steamed rice rolls (bánh cuốn)**, filled with pork or chicken and topped with pork floss and crispy shallots, from £12.75. The rest of the menu is Vietnamese barbecue cooked over charcoal.
 
 ### Mien Tay — south-western cooking, and it grew
 
-*£ · Kingsland Road and Lavender Hill, Battersea · Cited by 4 sources*
+*£ · 106-108 Kingsland Road and 45 Fulham High Street · Cited by 4 sources*
 
-Specialises in **south-western Vietnamese** food, not the general menu the strip mostly serves, and became popular enough that it **expanded into the building next door** — the Kingsland Road room now runs across 106 and 108 — before opening the Battersea site.
+Specialises in **south-western Vietnamese** food, not the general menu the strip mostly serves, and became popular enough that it **expanded into the building next door** — the Kingsland Road room now runs across 106 and 108 — before opening a Fulham site.
 
-The family are from the Mekong Delta and the menu follows the river: the **Mekong catfish clay pot, £12**, is braised in caramelised palm sugar with shallots and black pepper, and the **chargrilled goat bún chả at £15**. Lemongrass quail is £9. Chef Su Tran cooks, Mrs My Le runs the room, and each site is managed by a different member of the family. **Bookings are by phone**: 020 7739 3841.
+The family are from the Mekong Delta and the menu follows the river: the **Mekong catfish clay pot** is braised in caramelised palm sugar with shallots and black pepper, and the menu runs to goat with galangal and chargrilled quail with honey and garlic. Chef Su Tran cooks, Mrs My Le runs the room, and each site is managed by a different member of the family. **Kingsland Road takes bookings by phone** on 020 7739 3841. **Fulham** opens Tuesday to Sunday, noon to 3pm and 5pm to 10pm, and books online or on 020 7731 0670.
 
 ---
 
@@ -118,7 +119,7 @@ The family are from the Mekong Delta and the menu follows the river: the **Mekon
 
 The name means "little by little", and the menu is built to be ordered plate by plate: **prawn lollies on sugarcane with fragrant young rice, £4 each**, a grilled pork neck skewer with lemongrass and toasted coriander for the same, **beef tartare with lemongrass and salted egg yolk at £14**, mussels in a coconut and lemongrass broth at £18. By day it is a **bánh mì** counter instead — soy-braised pork belly with yolk sauce and pickled mustard greens, £12, with Vietnamese coffee at £5 — but only from noon to 3pm on Friday, Saturday and Sunday.
 
-It is a **split-level room of forty seats** on Rye Lane. **Evening service starts at 6pm on weekdays** and runs all day at the weekend with a break from 4pm to 5pm; groups of seven or more eat a £45-a-head set menu on a two-and-a-half-hour table. [Book a table](https://www.sevenrooms.com/explore/lairai/reservations/create/search/).
+It is a **split-level room of forty seats** on Rye Lane. **Evening service starts at 6pm on weekdays**, it is shut on Mondays, and it runs all day at the weekend with a break from 4pm to 5pm; groups of seven or more eat a £45-a-head set menu on a two-and-a-half-hour table. [Book a table](https://www.sevenrooms.com/explore/lairai/reservations/create/search/).
 
 ### Phở Thúy Tây — northern phở, and a position on it
 
@@ -132,7 +133,7 @@ Chef patron **Thúy Nguyễn's parents ran a phở stand in Hanoi**, and she ope
 
 **The beef phở takes around twenty hours**, and she makes her own chilli sauce for it — declining the southern practice of adding hoisin and Thai basil to the bowl. The menu runs past the familiar into eel, frog's legs and a crab and shrimp-paste vermicelli soup with a snail patty (*bún riêu cua chả ốc*).
 
-**Thursday to Sunday she cooks specials** from whatever she has sourced that week.
+In 2024 she was cooking Thursday-to-Sunday specials from whatever she had sourced that week.
 
 ### Eat Vietnam — where the community eats
 
@@ -142,7 +143,7 @@ Family-run by Bình Lê and Shelly, cooking from the **Vietnamese Midlands and S
 
 Order the **quails marinated in lemongrass** off the charcoal, and the *bánh khọt* — mini coconut pancakes with prawns, eaten wrapped in lettuce with herbs and pickled carrot, then dipped. Time Out names it their pick for Vietnamese barbecue.
 
-**A second site opened a few yards along Evelyn Street and runs Thursdays to Sundays only.**
+The restaurant is open daily, with lunch and dinner. **A second site at 244 Evelyn Street, a few doors along, keeps the same hours but is closed on Tuesdays.**
 
 ### Hoa Sen — Vietnamese and Chinese, on Drury Lane
 
@@ -150,7 +151,7 @@ Order the **quails marinated in lemongrass** off the charcoal, and the *bánh kh
 
 Chef patron **Bình Nguyễn left Hanoi at fourteen** to work in Hong Kong kitchens, and his kitchen fuses the two cuisines deliberately.
 
-The **Lạng Sơn roast duck** is spiced with *hạt*, and there is a fresh papaya salad with beef jerky (*gỏi đu đủ bò khô*). It would sit just as comfortably in our [Chinese and East Asian guide](/articles/best-chinese-east-asian-restaurants-london/).
+The **Lạng Sơn roast duck** is spiced with *hạt*, and there is a fresh papaya salad with beef jerky (*gỏi đu đủ bò khô*). It is open daily from 11am, to 10pm Sunday to Wednesday and 11pm Thursday to Saturday, and takes bookings. It would sit just as comfortably in our [Chinese and East Asian guide](/articles/best-chinese-east-asian-restaurants-london/).
 
 ### Green Papaya — stir-fries and Xi'an noodles in London Fields
 
@@ -172,7 +173,7 @@ One room on Mare Street, which the family will close off entirely for a private 
 
 **Barbecue and grills.** Eat Vietnam in Deptford, for the lemongrass quails off the charcoal.
 
-**Regional and modern rooms.** Hoa Sen on Drury Lane for the Vietnamese-Chinese crossover; Việt Grill for Hanoi rice rolls in a designed room; Lai Rai in Peckham for the version a Michelin jury liked.
+**Regional and modern rooms.** Hoa Sen on Drury Lane for the Vietnamese-Chinese crossover; Việt Grill for Hanoi rice rolls; Lai Rai in Peckham for the version a Michelin jury liked.
 
 **Vegan.** Sen Viet Vegan in Hoxton, which Time Out picks for exactly that.
 
@@ -184,6 +185,6 @@ One room on Mare Street, which the family will close off entirely for a private 
 
 **Ask whether the kitchen cooks northern or southern.** Northern is cleaner and more restrained; southern is sweeter and herbier, and it is what most of Kingsland Road serves. One chef here refuses to put hoisin in her phở.
 
-**Check days, not times.** Eat Vietnam's second Evelyn Street site opens Thursdays to Sundays only, and Phở Thúy Tây's specials run Thursday to Sunday. Both are easy to miss on a Monday.
+**Check days, not times.** Green Papaya and Lai Rai are closed on Mondays, Lai Rai does not open for dinner until 6pm on weekdays, and Eat Vietnam's second Evelyn Street site is closed on Tuesdays.
 
-**Three of these names share one owner.** Việt Grill, Cây Tre and the Kêu shops are all Hiếu Nguyễn's. They are not three independent opinions about where to eat.
+**Three of these names share one owner.** Việt Grill, Cây Tre and the Kêu shops are all part of Hieu Bui's group. They are not three independent opinions about where to eat.
