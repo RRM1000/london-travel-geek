@@ -90,6 +90,10 @@ The room is small and quiet, with cream walls, a low ceiling and pink upholstere
 
 *££££ · Floor 60, 22 Bishopsgate, EC2N 4BQ · One Michelin star, 2026 guide · Cited by 9 sources · [book a table](https://www.opentable.co.uk/r/restaurant-gordon-ramsay-high-reservations-london?restref=364593&lang=en-GB)*
 
+![A dining counter with leather chairs facing floor-to-ceiling windows over the Thames and Canary Wharf.](../../assets/articles/gordon-ramsay-restaurants-london/restaurant-gordon-ramsay-high-22-bishopsgate.jpg)
+
+*The view from the dining counter at Restaurant Gordon Ramsay High, 22 Bishopsgate. Photo: [Restaurant Gordon Ramsay High](https://maps.google.com/maps/contrib/108136728648727540282) on Google Maps.*
+
 **Named by more sources than any other Ramsay restaurant in London**, and new in the 2026 Michelin guide. There are 12 seats at a counter that faces the window, and one menu: a Carte Blanche of around ten courses at £250 a head, cooked by Chef James Goodyear's team. Reviewers describe lobster ravioli with yuzu, Devon duck with morels, scallops in a chamomile velouté and an oyster ice cream.
 
 **Every sitting starts at 7pm, Tuesday to Saturday.** Time Out, which gave it three out of five, calls the whole thing "a numbers game"; ShortList thought it "seriously worth it". Our [best rooftop restaurants](/articles/best-rooftop-restaurants-london/) guide covers the other starred rooms with a view.
@@ -146,6 +150,10 @@ It is a bar as much as a restaurant: **open until 3am Thursday to Saturday and u
 
 *£££ · Floor 59, 22 Bishopsgate, EC2N 4AJ · Cited by 4 sources · [book a table](https://www.gordonramsayrestaurants.com/bread-street-kitchen/bishopsgate/book-a-table/)*
 
+![A high-floor dining room with a green banquette, round tables, a bar and tall windows.](../../assets/articles/gordon-ramsay-restaurants-london/bread-street-kitchen-22-bishopsgate-the-city.jpg)
+
+*The dining room at Bread Street Kitchen, 22 Bishopsgate. Photo: [Bread Street Kitchen & Bar - Bishopsgate](https://maps.google.com/maps/contrib/102679682567829779391) on Google Maps.*
+
 The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekdays, with a full English at £19. Order the 28oz Duroc pork chop at £70 (Foodepedia: "the best pork I've eaten outside of Spain") or the wagyu picanha that City AM found "straightforwardly but brilliantly cooked".
 
 **It stays open until 3am on Thursday and Friday** and to 1am Monday to Wednesday; Sunday it closes at 11pm. From 16 November to 30 December it closes at 2am. The Beef Wellington is also a £115-a-head group menu.
@@ -157,6 +165,10 @@ The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekd
 ### Lucky Cat Mayfair
 
 *£££ · 10 Grosvenor Square, W1K 6JP · Cited by 3 sources · [book a table](https://www.gordonramsayrestaurants.com/lucky-cat/book-a-table/)*
+
+![A dark dining room with navy banquettes, glowing globe lights and an open kitchen at the back.](../../assets/articles/gordon-ramsay-restaurants-london/lucky-cat-mayfair.jpg)
+
+*The dining room at Lucky Cat, Grosvenor Square. Photo: [JF R](https://maps.google.com/maps/contrib/101308928725161797533) on Google Maps.*
 
 The original, opened in 2019 and reviewed harshly at the time. Time Out's three-star review says "the food is excellent"; Country & Town House later titled its review "remains top of its game". The menu is meant to be shared: sushi and sashimi, bao, Gordon's fried chicken with hot Korean miso, robata-grilled meat and fish.
 
@@ -190,6 +202,10 @@ The first Hell's Kitchen in the UK, in the Cumberland Hotel, opened in April 202
 
 *££ · 44 Narrow Street, E14 8DP · Cited by 3 sources · [book a table](https://www.gordonramsayrestaurants.com/bread-street-kitchen/on-the-river/book-a-table-2/)*
 
+![A glass-roofed dining room with leather banquettes and windows over the river.](../../assets/articles/gordon-ramsay-restaurants-london/bread-street-kitchen-limehouse.jpg)
+
+*The conservatory dining room at Bread Street Kitchen, Narrow Street. Photo: [Bread Street Kitchen & Bar - Limehouse](https://maps.google.com/maps/contrib/103735936143114328233) on Google Maps.*
+
 The riverside branch, in the old Narrow building by Limehouse Basin. SquareMeal, The Sauce and Hot Dinners each list it in a round-up of riverside restaurants. Order the **Beef Wellington for two at £130**, with mash and red wine jus (allow 45 minutes), or the steak and ale pie at £21.
 
 **It closes at 9pm Monday to Wednesday, 10pm Thursday to Saturday and 8pm on Sunday.** Our [Wapping to Canary Wharf walk](/articles/wapping-canary-wharf-walk/) passes the door.
@@ -203,6 +219,10 @@ Each of these is recommended by one source at most.
 ### Gordon Ramsay at Sea Containers, South Bank (new in 2026)
 
 *£££ · 20 Upper Ground, SE1 9PD · Cited by 1 source · [restaurant site](https://gordonramsayseacontainers.com/)*
+
+![A dining room with red velvet banquettes, white-topped tables and pendant lights.](../../assets/articles/gordon-ramsay-restaurants-london/gordon-ramsay-at-sea-containers-south-bank-new-in-2026.jpg)
+
+*The dining room at Gordon Ramsay at Sea Containers, Upper Ground. Photo: [Gordon Ramsay at Sea Containers](https://maps.google.com/maps/contrib/115923177344357449599) on Google Maps.*
 
 Open since September 2026 in the Sea Containers hotel, with a terrace on the Thames. The menu covers oysters, Cornish crab tagliolini, whole native lobster, Beef Wellington and Gordon Ramsay fish and chips, and **a Sunday roast is from £34**. It appears on one new-restaurants list; The Times headed its October 2026 review "a proper kitchen nightmare".
 
@@ -219,6 +239,10 @@ A two-floor brasserie off Regent Street with an outdoor terrace, open seven days
 ### Gordon Ramsay Bar & Grill, Mayfair
 
 *£££ · 10-13 Grosvenor Square, W1K 6JP · [book a table](https://www.gordonramsayrestaurants.com/gordon-ramsay-bar-grill/mayfair/book-a-table/)*
+
+![A long dining room with green and red banquettes, marble-topped tables and a bar at the end.](../../assets/articles/gordon-ramsay-restaurants-london/gordon-ramsay-bar-and-grill-mayfair.jpg)
+
+*The dining room at Gordon Ramsay Bar & Grill, Grosvenor Square. Photo: [Gordon Ramsay Bar & Grill](https://maps.google.com/maps/contrib/103775630085359009754) on Google Maps.*
 
 An all-day American-style grill next door to Lucky Cat, open from 7am. The menu runs from salads and burgers to prime rare-breed steaks and market fish. **Gordon's Cuts is a £135-a-head sharing feast for four or more**, with a spread of starters, steaks to share and desserts; a Beef Wellington for two is £130. It closes at 10pm Sunday to Thursday and 10:30pm Friday and Saturday.
 
@@ -256,11 +280,19 @@ Four more branches of the all-day brasserie. The group's **Beef Wellington for t
 
 *£ · 24-28 Charing Cross Road, WC2H 0HX; 26 Cowcross Street, EC1M 6DQ; Entertainment District, Peninsula Square, SE10 0DX · Cited by 1 source*
 
+![A burger topped with grated cheese on a tray of chips, lined with Street Burger paper.](../../assets/articles/gordon-ramsay-restaurants-london/street-burger-charing-cross-road-farringdon-and-the-o2.jpg)
+
+*A burger at Street Burger. Photo: [Miniscalco Marco](https://maps.google.com/maps/contrib/101920930319726181642) on Google Maps.*
+
 MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. **The £17.50 burger-and-fries combo is £20 at The O2.** Farringdon is a minute from the station; the Charing Cross Road branch has no wheelchair-accessible toilet. The O2 closes at 10pm Monday to Wednesday and 11pm Thursday to Saturday.
 
 ### Plane Food, Heathrow Terminal 5
 
 *££ · Terminal 5, Wellington Road, Heathrow · [book a table](https://www.gordonramsayrestaurants.com/plane-food/book-a-table/)*
+
+![A bar with tan leather stools in front of shelves of bottles, with the terminal roof behind.](../../assets/articles/gordon-ramsay-restaurants-london/plane-food-heathrow-terminal-5.jpg)
+
+*The bar at Plane Food, Heathrow Terminal 5. Photo: [Gordon Ramsay Plane Food](https://maps.google.com/maps/contrib/117473573135137015791) on Google Maps.*
 
 On the departures side, open 5am to 9:30pm every day. The all-day menu covers an English breakfast at £19, a Next Level Burger at £18.75, pizzas and sushi. Our [Heathrow layover](/articles/heathrow-layover-london/) guide covers longer stopovers.
 

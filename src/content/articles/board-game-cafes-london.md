@@ -77,6 +77,10 @@ You cannot bring your own food or drink, and the kitchen serves until 10pm. Grou
 
 *Arch 22, Atlantic Road, SW9 8HX · £2 an hour · Brixton*
 
+![Wooden tables and orange chairs in a railway arch beside a tall wall of boxed board games.](../../assets/articles/board-game-cafes-london/otter-chaos-brixton.jpg)
+
+*The game library and tables at Otter Chaos, Atlantic Road. Photo: [joseph McLaughlin](https://maps.google.com/maps/contrib/117034790681915540647) on Google Maps.*
+
 A board game café in a railway arch under Brixton station, with **over 500 games** listed on BoardGameGeek and a kitchen. The library runs from party games to heavy strategy, and the weekly events include a Tuesday game social that suits people arriving alone.
 
 **The table fee is £2 an hour for adults (16 and over) and £5 for three hours.** Children pay £1 an hour or £2.50 for three. It is added to each person's bill. Otter Chaos recommends booking because it cannot predict when it has room for walk-ins. [Book on Otter Chaos's site](https://www.otterchaos.co.uk/booking/).
@@ -86,6 +90,10 @@ It opens at 5pm Monday to Thursday, 2pm on Friday and 11am at weekends, closing 
 ### The Ludoquist, Croydon
 
 *63–67 High Street, CR0 1QE · £8 a head · George Street tram*
+
+![A green corner shopfront with a Ludoquist sign and a Boardgame Cafe window display.](../../assets/articles/board-game-cafes-london/the-ludoquist-croydon.jpg)
+
+*The Ludoquist shopfront, High Street, Croydon. Photo: [The Ludoquist - Board Game Cafe Bar](https://maps.google.com/maps/contrib/110131057250888088351) on Google Maps.*
 
 A café and bar in central Croydon that says it has **over 1,400 games**, the largest library claimed by any café on this page. It serves stone-baked pizzas, craft beer and small-batch coffee.
 
@@ -97,6 +105,10 @@ Online bookings cover up to six people, and larger groups email the café. A boo
 
 *139–145 Deptford High Street, SE8 3NU, and 543 Norwood Road, SE27 9DW · £8.50 for three hours · Deptford and West Norwood*
 
+![A corner pub-style building with a black ground floor and a Badger Badger sign.](../../assets/articles/board-game-cafes-london/badger-badger-deptford-and-west-norwood.jpg)
+
+*Badger Badger, Norwood Road, West Norwood. Photo: [London Pub Map](https://maps.google.com/maps/contrib/110334981126330409959) on Google Maps.*
+
 Two pubs with a kitchen and a dedicated games room, offering **more than 400 games to play at the table** with table service while you play. Each site has a main bar and a games room, and you are placed in whichever has space.
 
 **A session is £8.50 a head for up to three hours, or £4.25 for under-13s**, and you can book back-to-back sessions. Members pay 30% less: membership is £5 a month. You are welcome to bring your own games. [Book on Badger Badger's site](https://www.badgerbadger.org/book-a-table/).
@@ -107,6 +119,10 @@ Walk-ins are accepted where there is space, but online booking closes one hour b
 
 *129 Stoke Newington High Street, N16 0PH · £2 an hour · Rectory Road*
 
+![A shopfront with a pink and black facade and the word Loading on the sign.](../../assets/articles/board-game-cafes-london/loading-bar-stoke-newington.jpg)
+
+*Loading Bar, Stoke Newington High Street. Photo: [Paraphyn](https://maps.google.com/maps/contrib/106226908882004522107) on Google Maps.*
+
 A cocktail bar that has had games since 2010, with **80-plus board games**, an arcade den, table football and consoles from an N64 to three Switches. The menu is built around games.
 
 **Walk in and the first hour is free if you buy something from the bar**, after which a small table charge applies for the board game library. Booking is the other route: every reservation is two hours, at £2 a head per hour (£2.50 on Saturdays), with the booker charged for one person up front and everyone else added to the final bill. [Book on Loading Bar's site](https://loading.bar/location/stoke-newington/).
@@ -116,6 +132,10 @@ It opens at 5pm Monday to Friday until midnight, from noon on Saturday until 1am
 ### Library Pot, Richmond
 
 *86 Kew Road, TW9 2PQ · £6.50 game charge plus £15 minimum spend · Richmond*
+
+![A booth and a table with a mahjong set under leafy garlands.](../../assets/articles/board-game-cafes-london/library-pot-richmond.jpg)
+
+*A table and booth at Library Pot, Kew Road. Photo: [Library Pot, Board Game Cafe & Licensed Restaurant](https://maps.google.com/maps/contrib/116911328646731182391) on Google Maps.*
 
 A licensed restaurant first and a games library second, a five-minute walk from Richmond station. The games are listed by category on its site, with a link to its BoardGameGeek collection.
 
@@ -141,6 +161,10 @@ It is open Tuesday to Sunday. For a big party, phone 020 3417 8260.
 
 *159A Great Dover Street, SE1 4GZ, and 303 Holloway Road, N7 8HS · from £7 a head · Borough and Holloway Road*
 
+![A curved railway arch with tables, a bar counter and shelves of board games.](../../assets/articles/board-game-cafes-london/bad-moon-cafe-borough-and-holloway-road.jpg)
+
+*The arch interior at Bad Moon Cafe, Holloway Road. Photo: [Bad Moon Cafe](https://maps.google.com/maps/contrib/102717016618369392601) on Google Maps.*
+
 A café for tabletop gamers with **over 150 board games** and tables built for Warhammer and Magic: The Gathering. The Holloway Road branch is in a railway arch next to the Holloway Road tube station. The Borough branch is a 10-minute walk from Borough station.
 
 **A board or card game table is £7 a head for up to four hours.** The person booking pays a £7 deposit and everyone else pays on arrival. Wargaming tables are 6x4 feet with terrain, at £10 a head for just under four hours, and smaller skirmish tables for Kill Team and Warcry are £7. [Book Borough](https://www.badmooncafe.co.uk/book-a-table-borough/) or [Holloway Road](https://www.badmooncafe.co.uk/book-a-table-holloway-road/).
@@ -151,6 +175,10 @@ Under-18s must come with an adult aged 18 or over. Both branches open at 2pm Mon
 
 *87–91 Hackney Road, E2 8FE · from £14 a table · Hoxton*
 
+![A stone-effect hall with long wooden tables and red, orange and green banners.](../../assets/articles/board-game-cafes-london/the-arcanist-s-tavern-shoreditch.jpg)
+
+*The gaming hall at the Arcanist's Tavern, Hackney Road. Photo: [Cole L](https://maps.google.com/maps/contrib/108961829950744155732) on Google Maps.*
+
 A candlelit fantasy tavern built for tabletop play, with an Apothecary bar upstairs, themed cocktails and **over 300 board games**. Role-players book custom 8-person booths with built-in dice rollers.
 
 **A table in the Apothecary with library access is £14 for up to two players and £7 for each extra person**, charged on arrival. A TTRPG booth is £21 for up to three players, and a 6x4 foot wargaming table is £18 for up to three. Standard bookings are three hours, with extra time if nobody has the table after you. [Book on the Arcanist's Tavern site](https://arcaniststavern.uk/booking).
@@ -160,6 +188,10 @@ Under-18s must be supervised by a responsible adult. It opens at 2pm Monday to F
 ### Rogues Quarter, Kentish Town
 
 *155–157 Queen's Crescent, NW5 4EA · wargaming table £18 for 4 hours · Kentish Town West*
+
+![Floor-to-ceiling shelves packed with boxed board games and wargames.](../../assets/articles/board-game-cafes-london/rogues-quarter-kentish-town.jpg)
+
+*The game shelves at Rogues Quarter, Queen's Crescent. Photo: [Bryan Connolly](https://maps.google.com/maps/contrib/105542786621383177118) on Google Maps.*
 
 A board game café and bar with **6x4 foot gaming tables for wargamers**, a food and drink menu, Liberty coffee and regular Magic: The Gathering events.
 

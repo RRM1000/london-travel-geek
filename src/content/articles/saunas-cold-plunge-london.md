@@ -81,6 +81,10 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *340 North End Road, SW6 1NB · 228 Upper Richmond Road, SW15 6TG*
 
+![Three wooden cold-plunge tubs against a brick wall, with temperature signs of 5 and 10 degrees.](../../assets/articles/saunas-cold-plunge-london/pulse-club-fulham-and-putney.jpg)
+
+*The cold plunge tubs at Pulse Club, North End Road. Photo: [Jamie Harries](https://maps.google.com/maps/contrib/107162099383922040498) on Google Maps.*
+
 **One big sauna at 85 to 90°C and four cold plunges from 3 to 10°C, in 75-minute sessions with a capped headcount.** Most sessions are free-roam: you move between the heat and the cold at your own pace, enough for three or four rounds. There is no dress code beyond swimwear, which is worn at all times, and the club supplies towels. The minimum age is 16. Sessions are mixed unless the timetable says otherwise, and women-only and silent sessions are on it.
 
 **£17 off-peak (before 5pm on weekdays) and £22 at peak.** A three-session intro pack is £39. Both clubs open 7am to 9pm daily, with a later 11:30am start on Wednesdays at Fulham and Tuesdays at Putney. Putney is two minutes from Putney station and Fulham a short walk from Fulham Broadway. [Book at pulseclubsauna.com](https://www.pulseclubsauna.com/book).
@@ -88,6 +92,10 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 ### Sauna Social Club, Peckham
 
 *Railway arch, Brayards Road, Peckham*
+
+![A railway-arch lounge with floor cushions on tatami mats, low tables and a counter with the club logo.](../../assets/articles/saunas-cold-plunge-london/sauna-social-club-peckham.jpg)
+
+*The lounge at Sauna Social Club, Brayards Road, Peckham. Photo: [Noor Adel](https://maps.google.com/maps/contrib/114426513703257162813) on Google Maps.*
 
 **Two Finnish-style saunas, very hot with water buckets, and four ice baths at different temperatures, then a "listening lounge" with tea and a snack.** On Friday and Saturday nights and every other Sunday, DJs and live musicians play in the lounge and the sound is streamed into the downstairs sauna. Thursday evenings are Aufguss, a German ritual where an in-house Sauna Master pours ice mixed with essential oils over the hot stones to make a burst of steam.
 
@@ -105,6 +113,10 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *Netil Corner, London Fields, E8 · International House, Brixton*
 
+![A timber sauna cabin with two benches and a window looking over the London skyline.](../../assets/articles/saunas-cold-plunge-london/rooftop-saunas-hackney-and-brixton.jpg)
+
+*A sauna cabin at Rooftop Saunas. Photo: [Rooftop Saunas Brixton](https://maps.google.com/maps/contrib/115135788410068469681) on Google Maps.*
+
 **Private aspen cabins, each with its own shower, plus a private cool-down room on the 60- and 90-minute slots, and shared outdoor cold plunges and waterfall buckets on the roof.** The Hackney roof looks over the city between Broadway Market and Victoria Park. You book a cabin for up to four, so you only share the plunges. The site is strictly for over-18s.
 
 **From £11 a head for 30 minutes**, based on four people on a weekday before 4pm; a solo 30-minute slot is £20, and 60 and 90 minutes cost from £16.50 and £22 a head. Evenings and weekends cost half as much again. Bring two towels. You can reschedule or cancel up to 24 hours before. [Hackney bookings](https://rooftopsaunas.com/locations/hackney/) · [Brixton bookings](https://rooftopsaunas.com/locations/brixton/).
@@ -118,6 +130,10 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 ### TEMZ, Teddington and Hampton Court
 
 *The Lensbury, Broom Road, Teddington, TW11 9NU · The Mitre Hotel, Hampton Court Road, East Molesey, KT8 9BN*
+
+![A barrel sauna and two metal cold-plunge tubs on a floating deck on the Thames.](../../assets/articles/saunas-cold-plunge-london/temz-teddington-and-hampton-court.jpg)
+
+*The floating sauna and plunge tubs at TEMZ, on the Thames. Photo: [Tom Curran](https://maps.google.com/maps/contrib/112684359425110392903) on Google Maps.*
 
 **A sauna and an ice bath fixed to a pontoon on the non-tidal Thames, with panoramic river views and the boat rocking gently under you.** The ice bath is kept at 8°C, and most people spend two to three minutes in it before going back to the heat. Changing rooms and showers are on site. Take swimwear, a towel and water, and in winter plenty of layers for afterwards.
 
@@ -162,6 +178,10 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 ### Porchester Spa, Bayswater
 
 *The Porchester Centre, Queensway, W2 5HS*
+
+![A vaulted hall with arches, loungers and a chequered floor.](../../assets/articles/saunas-cold-plunge-london/porchester-spa-bayswater.jpg)
+
+*The relaxation hall at Porchester Spa, Queensway. Photo: [Mal333](https://maps.google.com/maps/contrib/102552929449038277782) on Google Maps.*
 
 **London's oldest spa, in a 1920s building, with two steam rooms, a Turkish bath of three rooms of rising heat, a sauna up to 92°C and a plunge pool.** Everyone Active runs it with Westminster City Council. The facilities are for over-18s, and you bring your own clean towel. The cafe takes card only.
 

@@ -70,6 +70,10 @@ It opens seven days a week, unlike the Tea Rooms, with antiques and vintage home
 
 *101 and 107 Brick Lane, E1 6SE · 225 Camden High Street, NW1 7BU · 42 Shelton Street, WC2H 9HZ · Brick Lane 11am to 7pm daily*
 
+![The Rokit shopfront at number 42 with a lit sign, window displays and a Vintage board.](../../assets/articles/vintage-shopping-london/rokit-brick-lane-camden-and-covent-garden.jpg)
+
+*Rokit, Shelton Street, Covent Garden. Photo: [Nathan Boisclair](https://maps.google.com/maps/contrib/102973375962514717427) on Google Maps.*
+
 **A London chain that has been selling vintage for 40 years, with four shops: the Covent Garden flagship, two on Brick Lane and one in Camden.** Its website sorts stock by decade from the 1940s to the 2000s, with edits for denim, military clothing, leather and designer vintage, so a shop visit suits someone who knows the era or label they are after.
 
 Covent Garden (42 Shelton Street) is open 10am to 7pm daily and Camden 10am to 6pm. It is the easy pick if you want vintage in the West End. Addresses and hours are on [Rokit's stores page](https://www.rokit.co.uk/pages/stores).
@@ -78,6 +82,10 @@ Covent Garden (42 Shelton Street) is open 10am to 7pm daily and Camden 10am to 6
 
 *141 Bethnal Green Road, E2 7DG · Shoreditch High Street · daily 11am to 7pm, Thursday to 8pm*
 
+![A black shopfront with Nordic Poetry on the window, clothes inside and a red bench outside.](../../assets/articles/vintage-shopping-london/nordic-poetry-bethnal-green-road.jpg)
+
+*Nordic Poetry, Bethnal Green Road. Photo: [Joey Paysinger](https://maps.google.com/maps/contrib/104771369170657206207) on Google Maps.*
+
 **An archive designer shop with pink-painted interiors, selling pieces by Vivienne Westwood, Gucci by Tom Ford, Dior, Jean Paul Gaultier and Alexander McQueen.** Time Out says it isn't cheap, so this is a place to look at designer archive pieces rather than to hunt for a bargain. The shop sells online as well, at [nordicpoetry.co.uk](https://nordicpoetry.co.uk/).
 
 ## Dalston and Hackney
@@ -85,6 +93,10 @@ Covent Garden (42 Shelton Street) is open 10am to 7pm daily and Camden 10am to 6
 ### Beyond Retro, Dalston
 
 *92 to 100 Stoke Newington Road, N16 7XB · Dalston Kingsland · Mon to Sat 11am to 7pm, Sun 11am to 6pm*
+
+![A large shop floor with round racks of clothes and stacked yellow baskets.](../../assets/articles/vintage-shopping-london/beyond-retro-dalston.jpg)
+
+*The shop floor at Beyond Retro, Stoke Newington Road, Dalston. Photo: [Arielle Jocktane](https://maps.google.com/maps/contrib/112484942851478356181) on Google Maps.*
 
 **A former sewing factory with over 12,000 pieces by the shop's own count.** Beyond Retro has been selling vintage since 2002 and describes its racks as running from party sequins and 1950s team jackets to 80s band tees and Y2K sportswear. [Beyond Retro's Dalston page](https://www.beyondretro.com/pages/store-locator-dalston) has the hours.
 
@@ -108,11 +120,19 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *Unit 52 to 54, Coal Drops Yard, N1C 4DQ · King's Cross St Pancras · Mon to Wed 10am to 7pm, Thu to Sat 10am to 8pm, Sun 11am to 5pm*
 
+![A high-ceilinged shop with timber roof trusses and racks of clothes.](../../assets/articles/vintage-shopping-london/beyond-retro-coal-drops-yard.jpg)
+
+*The shop floor at Beyond Retro, Coal Drops Yard. Photo: [Adnan Merhabi](https://maps.google.com/maps/contrib/110418768825328450817) on Google Maps.*
+
 **Beyond Retro's other London shop, with over 10,000 pieces by its own count.** It started as a pop-up and is now permanent, five to seven minutes' walk from King's Cross St Pancras by the shop's own directions, which makes it the easy one for anyone arriving or leaving by train. See [Beyond Retro's Coal Drops Yard page](https://www.beyondretro.com/pages/store-locator-coal-drops).
 
 ### Boutique by Shelter, Coal Drops Yard
 
 *Coal Drops Yard, King's Cross · Mon to Sat 10am to 7pm*
+
+![A brick-arched shop with clothes rails along one wall and shelves of shoes.](../../assets/articles/vintage-shopping-london/boutique-by-shelter-coal-drops-yard.jpg)
+
+*Inside Boutique by Shelter, Coal Drops Yard. Photo: [Boutique by Shelter at Coal Drops Yard](https://maps.google.com/maps/contrib/118136006280800713788) on Google Maps.*
 
 **A flagship charity shop for the housing charity Shelter, with an interior by HemingwayDesign.** Shelter describes the stock as designer, vintage and quality high-street clothing at a fraction of the original price. The shop is on the first floor with wheelchair access, and the changing rooms are wheelchair accessible too. Hours and the shop's details are on [Shelter's page for the boutique](https://england.shelter.org.uk/support_us/shops/kings_cross_boutique).
 
@@ -154,6 +174,10 @@ The antiques are at the southern end of the road on Saturday. Our [Notting Hill 
 
 *61 Westbourne Grove, W2 4UA · Bayswater · Mon to Sat 10am to 6pm, Sun 11am to 6pm*
 
+![A shopfront with a yellow Traid sign, curved window frames and mannequins in the windows.](../../assets/articles/vintage-shopping-london/traid-westbourne-grove.jpg)
+
+*Traid, Westbourne Grove. Photo: [Striking Places Photography](https://maps.google.com/maps/contrib/104456057738227883596) on Google Maps.*
+
 **The Traid shop on Westbourne Grove, a street of independent fashion shops and brunch cafés, is a charity shop open seven days a week.** It makes an easy stop between the Portobello stalls and Bayswater, and it takes clothing donations. The [Traid entry above](#traid-dalston-camden-and-westbourne-grove) lists the other shops.
 
 ## Marylebone, Primrose Hill and Pimlico
@@ -162,17 +186,29 @@ The antiques are at the southern end of the road on Saturday. Our [Notting Hill 
 
 *13 to 25 Church Street, NW8 8DT · Edgware Road · Tue to Sat 10am to 6pm*
 
+![A carpeted aisle between glass-fronted stalls of lamps, furniture and glassware.](../../assets/articles/vintage-shopping-london/alfies-antique-market-marylebone.jpg)
+
+*An aisle of stalls at Alfies Antique Market, Church Street. Photo: [Cheryl Soh](https://maps.google.com/maps/contrib/111845919103718262312) on Google Maps.*
+
 **A four-floor, Art Deco-style building with nearly 100 dealers, selling antique jewellery, vintage fashion and accessories, art, textiles, glass and furniture.** Alfies calls itself London's biggest indoor antiques and vintage market. The fashion is one part of a much wider offer, so it suits a mixed browse. It opens Tuesday to Saturday only. [Alfies' site](https://alfiesantiques.com/) lists the dealers. See also our [Marylebone guide](/articles/marylebone-area-guide/).
 
 ### Mary's Living & Giving, Primrose Hill
 
 *109 Regent's Park Road, NW1 8UR · Chalk Farm · Mon to Sat 10am to 6pm, Sun 12pm to 4pm*
 
+![A blue-grey shopfront with dresses in the windows and a chequered tile step.](../../assets/articles/vintage-shopping-london/mary-s-living-and-giving-primrose-hill.jpg)
+
+*Mary's Living & Giving, Regent's Park Road, Primrose Hill. Photo: [Mary's Living & Giving Shop for Save the Children - Primrose Hill](https://maps.google.com/maps/contrib/117680864438311961463) on Google Maps.*
+
 **An upmarket charity shop for Save the Children.** Mary's Living & Giving is a chain of curated shops, and the Primrose Hill branch is the one Time Out's thrift list picks for designer jeans and less common labels. It is on the high street, a short walk from the park. The branch's page is on [Save the Children's site](https://www.savethechildren.org.uk/shop/marys-living-and-giving-shops/primrose-hill), which also lists the other London branches.
 
 ### Retromania, Pimlico
 
 *6 Upper Tachbrook Street, SW1V 1SH · Victoria or Pimlico · Tue to Sun 10am to 6pm*
+
+![A shopfront with a Retromania London sign and dresses hanging at the door.](../../assets/articles/vintage-shopping-london/retromania-pimlico.jpg)
+
+*Retromania, Upper Tachbrook Street, Pimlico. Photo: [Retromania Fara London](https://maps.google.com/maps/contrib/111988846464424393714) on Google Maps.*
 
 **A charity shop for FARA Romania whose speciality, on the charity's own page, is vintage and retro.** Time Out's list describes designer scarves, tailoring and 1950s silk ball gowns, priced fairly rather than cheaply, with the proceeds going to vulnerable children in Romania. Details at [Retromania](https://www.faracharity.org/shop/retromania-london/).
 
@@ -181,6 +217,10 @@ The antiques are at the southern end of the road on Saturday. Our [Notting Hill 
 ### Frock Me! vintage fair
 
 *Chelsea Old Town Hall, King's Road, SW3 5EE · Kensington Town Hall, Hornton Street, W8 7NX · Lindley Hall, Elverton Street, SW1P 2PB · 11am to 5.30pm*
+
+![A grand hall with chandeliers seen from a gallery, filled with clothes rails and shoppers.](../../assets/articles/vintage-shopping-london/frock-me-vintage-fair.jpg)
+
+*A Frock Me! fair at Chelsea Old Town Hall, King's Road. Photo: [Frock Me! Vintage Fair](https://maps.google.com/maps/contrib/113378446587506106872) on Google Maps.*
 
 **A fair of vintage and antique fashion, textiles and jewellery that has run in London for almost 30 years, on one Sunday at a time.** Chelsea has over 60 dealers, Kensington 100 and Victoria 80, by the organiser's count. Every item must be vintage or antique, with no craft or reworked stock.
 

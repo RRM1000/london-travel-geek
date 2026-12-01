@@ -61,6 +61,10 @@ faq:
 
 *£ · New Malden (36 High Street, KT3 4HE), Kingston, Golders Green and the West End · stations New Malden, Kingston, Golders Green, Goodge Street, Leicester Square*
 
+![A glass-fronted shop with a Seoul Plaza sign above a red-brick facade.](../../assets/articles/asian-supermarkets-london/seoul-plaza.jpg)
+
+*Seoul Plaza, Charing Cross Road. Photo: [Seoul Plaza](https://maps.google.com/maps/contrib/113105727101160320383) on Google Maps.*
+
 **The shop chain of Korea Foods, a Korean food importer based in New Malden.** The range runs from chilled kimbap and kimchi to frozen dumplings, rice cakes, instant ramen, gochujang and Korean snacks, with Japanese, Chinese and Thai lines alongside. The New Malden High Street shop is the one to visit if you are making a trip of it: the town has one of the largest Korean communities in Europe, and the restaurants and bakeries are a few doors away (see our [best Korean restaurants](/articles/best-korean-restaurants-london/)). In the centre the nearest are 52 Tottenham Court Road, 65 to 67 Charing Cross Road and Centre Point on New Oxford Street.
 
 Every shop's address and phone number is on [Korea Foods' store page](https://www.koreafoods.co.uk/stores/).
@@ -68,6 +72,10 @@ Every shop's address and phone number is on [Korea Foods' store page](https://ww
 ### Korea Foods, New Malden
 
 *£ · Wyvern Industrial Estate, Beverley Way (KT3 4PH) · 9am to 9pm Monday to Saturday, 11am to 5pm Sunday*
+
+![A supermarket entrance under a Welcome to Korea Foods banner with aisles beyond.](../../assets/articles/asian-supermarkets-london/korea-foods-new-malden.jpg)
+
+*The entrance to Korea Foods, Beverley Way, New Malden. Photo: [Eldar](https://maps.google.com/maps/contrib/110060639934943188599) on Google Maps.*
 
 **The importer's own cash-and-carry shop, listed as "Koreafoods C&C" among its stores.** It sits on an industrial estate off Beverley Way, not on the High Street, so check the address before setting off. Details are on the [store page](https://www.koreafoods.co.uk/stores/).
 
@@ -87,11 +95,19 @@ Every shop's address and phone number is on [Korea Foods' store page](https://ww
 
 *££ · Level -2, Westfield London, White City, W12 7HB · Shepherd's Bush, White City, Wood Lane · 9.30am to 9.30pm Monday to Thursday, 9am to 9.30pm Friday and Saturday, 10am to 9pm Sunday*
 
+![A food hall with a Buns sign, a counter with stools and grocery aisles behind.](../../assets/articles/asian-supermarkets-london/japan-centre-westfield-london.jpg)
+
+*The food hall at Japan Centre, Westfield London. Photo: [周珊如](https://maps.google.com/maps/contrib/110701414207767656560) on Google Maps.*
+
 **A second full-size Japan Centre inside the shopping centre.** The range covers groceries, fresh fish and meat, baked goods, homewares and books, and there is a Mochi Bar for fresh mochi donuts or katsu curry. The deli counters sell sushi, gyoza, buns and tempura to take away. It is the easier choice if you are already at Westfield. [Store page](https://shop.japancentre.com/pages/japan-centre-ichiba).
 
 ### Japan Centre Express shops
 
 *££ · West Acton (7 Station Parade, W3 0DS), North Finchley (595 High Road, N12 0DY), Golders Green (15 to 16 Monkville Parade, NW11 0AL)*
+
+![A bright shop with wooden shelving, a seating area and sake bottles in the foreground.](../../assets/articles/asian-supermarkets-london/japan-centre-express-shops.jpg)
+
+*Inside Japan Centre, Panton Street. Photo: [Japan Centre Flagship Store (Leicester Square)](https://maps.google.com/maps/contrib/113851364063994425218) on Google Maps.*
 
 **Neighbourhood Japanese grocers with fresh sushi, sashimi and hot food counters.** West Acton, by West Acton and North Ealing stations, is open 10am to 6.30pm (7pm on Saturday). Golders Green, by Golders Green station, is open 11am to 8pm every day. The North Finchley shop, by West Finchley and East Finchley, sells fresh fish and the everyday staples. These are the right size for a weekly shop and a dinner of fish; they are not a destination. [Store finder](https://shop.japancentre.com/pages/store-finder).
 
@@ -113,11 +129,19 @@ Every shop's address and phone number is on [Korea Foods' store page](https://ww
 
 *£ · Chinatown (42 to 44 Gerrard Street, W1D 5QG), New Malden (124 to 130 High Street, KT3 4EP), Stratford (33 to 34 The Mall, Stratford Centre, E15 1XD), Colindale (Unit G, 399 Edgware Road, NW9 0FH)*
 
+![A red awning with Loon Fung Supermarket lettering and a delivery at the door.](../../assets/articles/asian-supermarkets-london/loon-fung.jpg)
+
+*Loon Fung, Gerrard Street, Chinatown. Photo: [Loon Fung Chinatown](https://maps.google.com/maps/contrib/105181411112613127619) on Google Maps.*
+
 **Noodles, sauces, dried goods, frozen dumplings and dim sum, snacks and teas.** The Gerrard Street shop is the one in the middle of Chinatown, open 10am to 9pm every day. The New Malden, Stratford and Colindale shops open 10am to 9pm Monday to Saturday; on Sunday New Malden and Colindale are 11am to 5pm and Stratford is 11am to 7pm. Loon Fung also runs cash-and-carry shops in Alperton and Tottenham, open 9am to 7pm Monday to Saturday and 9am to 5pm on Sunday, both with free car parks. See [Loon Fung's stores page](https://www.loonfung.co.uk/new-stores). For what to eat around the Gerrard Street shop, see [the best food in Chinatown](/articles/best-food-chinatown-london/) and our [Soho and Chinatown walk](/articles/soho-chinatown-walk/); for Stratford, see the [Stratford area guide](/articles/stratford-area-guide/).
 
 ### Bang Bang Oriental Foodhall, Colindale
 
 *££ · 399 Edgware Road, NW9 0FH · Colindale (Northern line) · from noon, walk-in only*
+
+![A large food hall hung with red lanterns and a dragon decoration, with long wooden tables.](../../assets/articles/asian-supermarkets-london/bang-bang-oriental-foodhall-colindale.jpg)
+
+*The food hall at Bang Bang Oriental, Edgware Road, Colindale. Photo: [Bang Bang Oriental Foodhall](https://maps.google.com/maps/contrib/100641130801432986098) on Google Maps.*
 
 **A food hall rather than a supermarket, with more than 20 stalls, a Chinese restaurant called Golden Dragon and 450 seats.** Stalls include Malaysian, Vietnamese, Chinese and Balinese grill counters, and you order and pay at each one; some stalls have halal or vegetarian options. Cash and cards are accepted. It does not take bookings, bans outside food and shares a car park with Morrisons that gives three hours free. It is open every bank holiday except Christmas Day. Loon Fung's Colindale shop is in the same building, so it works as lunch followed by shopping. [Bang Bang's site](https://www.bangbangoriental.com/).
 
@@ -140,6 +164,10 @@ Every shop's address and phone number is on [Korea Foods' store page](https://ww
 ### Wing Yip, Croydon and Cricklewood
 
 *£ · 544 Purley Way, Croydon (CR0 4NZ) and 395 Edgware Road, Cricklewood (NW2 6LN) · to 7pm Monday to Saturday, 10am to 4pm Sunday*
+
+![A long supermarket aisle with chilled cabinets and shoppers with trolleys.](../../assets/articles/asian-supermarkets-london/wing-yip-croydon-and-cricklewood.jpg)
+
+*An aisle at Wing Yip, Edgware Road, Cricklewood. Photo: [North London](https://maps.google.com/maps/contrib/100245288283676177963) on Google Maps.*
 
 **A family business since the 1970s that stocks more than 4,500 Oriental products across fresh, frozen, canned and packaged food, cookware and tableware.** Wing Yip says every store is open to the public, with no membership card and free parking, though the car parks are run by a third-party company with its own restrictions, so read the signs. Croydon is on the A23 Purley Way, and the restaurants and businesses in its business centre run independently of the shop. Wing Yip no longer sells online or delivers, so you carry it home. [Locations and hours](https://www.wingyip.com/contact).
 

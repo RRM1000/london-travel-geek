@@ -57,6 +57,10 @@ faq:
 
 *£18 for 90 minutes · 29-30 King William Walk, SE10 9HU · Cutty Sark DLR*
 
+![A cream-painted Georgian house front with Cat Emporium lettering and fairy lights.](../../assets/articles/cat-cafes-london/lady-dinah-s-cat-emporium-greenwich.jpg)
+
+*Lady Dinah's Cat Emporium, King William Walk, Greenwich. Photo: [Jeanette Ariano](https://maps.google.com/maps/contrib/100460676611596724443) on Google Maps.*
+
 **A rescue cat cafe that has been running since 2014, on two floors with cats loose throughout.** You are checked in, briefed on the house rules and shown to a table allocated by the booking system. A cat carer is on shift to introduce the cats by name and show you which toys each one likes. Kittens turn up from time to time and share the room with the adults.
 
 **Tickets are £18 for 90 minutes or £12 for an hour, and drinks and cakes are extra.** On Wednesdays, a 30-minute Whisker Wednesday session is £5 with the kitchen closed and takeaway cups only. The cat-themed afternoon tea over 90 minutes is £45 a head. Open Wednesday 11am to 6pm, Thursday and Friday 12 to 7pm, and Saturday and Sunday 10am to 5pm; **closed Monday and Tuesday**.
@@ -69,6 +73,10 @@ faq:
 
 *From £12 · 105 Great Portland Street, W1W 6QF · Oxford Circus, 8 minutes*
 
+![A wood-panelled cafe with sofas, a low table and plants lit by low sun.](../../assets/articles/cat-cafes-london/java-whiskers-marylebone.jpg)
+
+*The cafe space at Java Whiskers, Great Portland Street. Photo: [Java Whiskers Cat Café Marylebone](https://maps.google.com/maps/contrib/104637966972169045792) on Google Maps.*
+
 **A two-floor townhouse café with a Cat Lounge on the ground floor and a Kitten Lounge downstairs.** It opened in October 2020 as the first of the two Java Whiskers sites. The Cat Lounge is step-free; the Kitten Lounge is not.
 
 **Cat Lounge entry starts at £12 a person, and children pay the same as adults.** Open Sunday to Thursday 10am to 8pm and Friday and Saturday 10am to 9pm. The Cat Lounge takes children from 6 and the Kitten Lounge from 10; children aged 6 to 15 need an adult, one adult for every two children. Groups are capped at six. Students and over-60s get 10% off on weekdays.
@@ -79,6 +87,10 @@ faq:
 
 *From £12 · Westfield London, Ariel Way, W12 7HB · Wood Lane*
 
+![Three cats asleep on two armchairs by a round table on a wooden floor.](../../assets/articles/cat-cafes-london/java-whiskers-white-city.jpg)
+
+*Cats on the armchairs at Java Whiskers, White City. Photo: [Annemarie](https://maps.google.com/maps/contrib/107372191780719822153) on Google Maps.*
+
 **The larger of the two Java Whiskers sites, by Westfield Square, with both a Cat Lounge and a Kitten Lounge.** The rules, ages, prices and rescue partners are the same as at Marylebone. Open Monday to Friday 11am to 6pm, Saturday 10am to 7pm and Sunday 10am to 6pm.
 
 **White City lists student, over-60, Blue Light and carer discounts,** with proof shown on arrival. The Cat Lounge and Kitten Lounge are both here; check which you have booked, as the age limit differs. [Book at Java Whiskers](https://javawhiskers.co.uk/book-visit).
@@ -86,6 +98,10 @@ faq:
 ### Whiskers & Cream, Holloway
 
 *£18 with a drink · 593 Holloway Road, N19 4DJ · Upper Holloway*
+
+![Three cats curled up on grey fluffy beds on a cat tree.](../../assets/articles/cat-cafes-london/whiskers-and-cream-holloway.jpg)
+
+*The cat tree at Whiskers & Cream, Holloway Road. Photo: [Stelly Jimenez](https://maps.google.com/maps/contrib/107363126116037936273) on Google Maps.*
 
 **A café that sells afternoon tea alongside time with its resident cats, which include two Maine Coons.** Every booking is 90 minutes and includes a drink and a cat welfare charge. An 11-and-over ticket is £18 and the afternoon tea version is £35; under-11s pay £15 and £30. Weekday off-peak sessions on selected dates are £15. Beer and wine are served from noon.
 
@@ -96,6 +112,10 @@ faq:
 ### Cat-titude, Clapham Junction
 
 *£18 for 90 minutes · 134 St John's Hill, SW11 1SL · Clapham Junction*
+
+![Two tabby cats asleep on a perch below a painted wall with the Cat-titude logo.](../../assets/articles/cat-cafes-london/cat-titude-clapham-junction.jpg)
+
+*The cat lounge at Cat-titude, St John's Hill. Photo: [I'm a Dad](https://maps.google.com/maps/contrib/112762345551910647950) on Google Maps.*
 
 **A café with a free upstairs, and a paid Cat Lounge downstairs with eight resident cats, a "cat cave" for them to hide in and a cat-proofed garden.** Anyone can use the café for coffee without booking the cats. The lounge sells fixed 90-minute sessions; an adult ticket is £18 and an over-65 ticket £9.50 on weekdays. Open daily 10am to 7pm, with the last walk-in at 5:30pm.
 

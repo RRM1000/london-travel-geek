@@ -52,6 +52,10 @@ Most are named by Hot Dinners, The Infatuation or both for their counters, and t
 
 *26-27 Dean Street, Soho, W1D 3LL · walk-in only*
 
+![A long marble counter with maroon stools facing the open kitchen, set with glasses.](../../assets/articles/eating-alone-london/barrafina-dean-street.jpg)
+
+*The counter at Barrafina, Dean Street. Photo: [Barrafina Dean Street](https://maps.google.com/maps/contrib/113267269789394906706) on Google Maps.*
+
 **Barrafina's Soho restaurant takes no bookings.** Seats go first-come, first-served, and while you wait you can have drinks and small plates at the standing bar or on the heated terrace, which is also first-come. It opens Sunday and Monday 12 to 3pm and 5 to 10pm, and Tuesday to Saturday 12 to 3pm and 5 to 11pm. Hot Dinners says all the Barrafina restaurants are built around the counter, and The Infatuation's Soho counter guide lists this one.
 
 Order from the specials board: the barely-set tortilla, prawns, razor clams and the jamón carved to order, all cooked in front of you. The other Barrafinas, at Adelaide Street, Drury Lane, Coal Drops Yard and Borough Yards, take bookings. The restaurant's own [Dean Street page](https://www.barrafina.com/restaurants/dean-street) has the details, and the rest of the group is in our [Spanish restaurants guide](/articles/best-spanish-restaurants-london/#barrafina).
@@ -60,6 +64,10 @@ Order from the specials board: the barely-set tortilla, prawns, razor clams and 
 
 *58 Brewer Street, W1F 9TL · counter is walk-in*
 
+![A curved steel counter with black stools in front of an open kitchen.](../../assets/articles/eating-alone-london/kiln-soho.jpg)
+
+*The counter at Kiln, Brewer Street. Photo: [Kiln](https://maps.google.com/maps/contrib/110048294783261898346) on Google Maps.*
+
 Hot Dinners says the draw at this Thai grill is the **ground-floor counter that runs the length of the room**, rather than the tables downstairs. The Infatuation says a single seat at the bar is much easier to get than a table in the queue, and calls it the best place to be anyway.
 
 Order the clay-pot glass noodles and the short rib curry; the portions suit one. **The counter is walk-in only and the wait is real. Tables can be booked.** Lunch is cheaper than dinner for the same counter. Kiln's full entry is in our [Thai restaurants guide](/articles/best-thai-restaurants-london/#kiln-soho).
@@ -67,6 +75,10 @@ Order the clay-pot glass noodles and the short rib curry; the portions suit one.
 ### Monohon Ramen, Old Street
 
 *102 Old Street, EC1V 9AY · walk-in only*
+
+![A black bowl of ramen with egg, sliced pork, nori, bean sprouts and spiced mince.](../../assets/articles/eating-alone-london/monohon-ramen-old-street.jpg)
+
+*A bowl of ramen at Monohon, Old Street. Photo: [hybby](https://maps.google.com/maps/contrib/112694351499432312665) on Google Maps.*
 
 A ramen shop that makes its noodles in the kitchen every day. **The counter seats nine in a row**, with a single table for four or five. That suits one diner: no reservations are taken, and the whole party has to be there before anyone is seated.
 
@@ -110,6 +122,10 @@ Order the pici cacio e pepe (£13.50) or the pappardelle with beef shin ragu (£
 
 *34 Rupert Street, W1D 6DN · seats held for walk-ins*
 
+![A long counter with round stools facing an open kitchen under a mirrored ceiling.](../../assets/articles/eating-alone-london/the-palomar-soho.jpg)
+
+*The counter at The Palomar, Rupert Street. Photo: [The Palomar](https://maps.google.com/maps/contrib/106820676809893920595) on Google Maps.*
+
 A Middle Eastern-influenced restaurant with an open kitchen and a Bib Gourmand since 2014. Hot Dinners says the counter is the place to be, and The Infatuation lists it in its Soho counter guide.
 
 Order the kubaneh, a pull-apart Yemeni bread served with tahini and grated tomato. **The restaurant keeps tables for walk-ins.** If nothing is free, it says to wait with a drink and a snack, or at its sister pub The Blue Posts. Reservations open up to a month ahead for groups of up to six. More in our [Middle Eastern restaurants guide](/articles/best-middle-eastern-restaurants-london/).
@@ -139,6 +155,10 @@ Order the flatbread from the oven and the beef short rib. **The restaurant's own
 ### Ukiyo Handroll Bar, Covent Garden
 
 *8 Slingsby Place, WC2E 9AB · counter only, book through OpenTable*
+
+![A pale curved counter with wooden stools seen through the restaurant's glass front.](../../assets/articles/eating-alone-london/ukiyo-handroll-bar-covent-garden.jpg)
+
+*The counter at Ukiyo Handroll Bar, Slingsby Place. Photo: [Ukiyo Hand Roll Bar](https://maps.google.com/maps/contrib/113378813870648049167) on Google Maps.*
 
 A counter-only restaurant for temaki, hand-rolled seaweed cones filled with fish and rice. The chefs work in front of you, and The Infatuation lists it among its places for dining solo.
 
@@ -176,6 +196,10 @@ No booking, no table to fill and no waiting to be seated: you order at a stall a
 
 *Earlham Street, Covent Garden · daily · walk-in*
 
+![A two-storey market hall under a glass roof with seating on the ground floor.](../../assets/articles/eating-alone-london/seven-dials-market-covent-garden.jpg)
+
+*The hall at Seven Dials Market, Earlham Street. Photo: [Seven Dials Market](https://maps.google.com/maps/contrib/104566290498166986741) on Google Maps.*
+
 A covered food hall in a former banana-ripening warehouse, with 21 traders over two floors and two bars. Order a dry-aged smash cheeseburger from **Bleecker**, or sit at **Pick & Cheese**, where plates of British cheese come round on a conveyor belt and you take one at a time. **Weekday lunch is quiet; it is packed between 7pm and 9pm on Friday and Saturday.** More in our [street food guide](/articles/best-street-food-london/#seven-dials-market-covent-garden).
 
 ### Market Halls, Victoria, Oxford Street, Canary Wharf and Paddington
@@ -188,11 +212,19 @@ Eight to eleven kitchens per site around long shared tables. Order roti canai at
 
 *Southwark · usually **closed Mondays** · open daily from 30 November*
 
+![A stall with wooden shelves of olive oil under the market's green ironwork roof.](../../assets/articles/eating-alone-london/borough-market-london-bridge.jpg)
+
+*A stall at Borough Market. Photo: [Marie-Therese Pallut](https://maps.google.com/maps/contrib/115813432286279997018) on Google Maps.*
+
 Hot food stalls among the cheese, fish and produce traders under the railway. Eat a bao from **Bao Borough** or a shawarma from **Arabica** standing up, since seating is scarce, then walk the stalls. **Tuesday or Wednesday morning has room to move; Saturday is heaving.** From 30 November it opens seven days a week, apart from 25 to 27 December and 1 January. Hours and stalls are in our [street food guide](/articles/best-street-food-london/#borough-market-london-bridge).
 
 ### Canopy Market, King's Cross
 
 *Granary Square · **Wednesday to Sunday only***
+
+![Market stalls and a food van under a steel-framed roof, with people seated at tables.](../../assets/articles/eating-alone-london/canopy-market-king-s-cross.jpg)
+
+*Canopy Market, King's Cross. Photo: [Canopy Market](https://maps.google.com/maps/contrib/102546898251450785744) on Google Maps.*
 
 About 20 food traders and a bar under a Victorian goods canopy behind Granary Square. Order oysters shucked to order at **Rocks Oysters**, or fresh pasta, then finish with a **Bread Ahead** doughnut. **Closed Monday and Tuesday**, and covered but open-sided, so sheltered from rain, not from cold. More in our [street food guide](/articles/best-street-food-london/#canopy-market-kings-cross).
 

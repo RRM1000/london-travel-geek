@@ -103,6 +103,10 @@ faq:
 
 *Booked by session · Beckenham Hill Road, BR3 1SY · Beckenham Hill or Beckenham Junction*
 
+![A lake with a swimmer, reeds and trees under a blue sky, with grass in the foreground.](../../assets/articles/outdoor-swimming-london/beckenham-place-park-lake-lewisham.jpg)
+
+*The swimming lake at Beckenham Place Park. Photo: [julien fauqueur](https://maps.google.com/maps/contrib/105690709599290579380) on Google Maps.*
+
 **A purpose-built swimming lake in the middle of a park, which the park's own site calls London's first.** PTP Coaching runs it for pre-booked swimming and paddleboarding. A full lap is about 500 metres, shortened with a rope to about 350 metres in winter and when other activities share the water. Wetsuits are not hired out.
 
 **Check-in uses a Sports Guardian wristband; winter swimmers need their own, at £19.95.** Once the water is below 15°C you must complete a full cold water induction, an hour long with a swim, before you can swim with PTP; a one-off event safety brief does not count. Under-8s cannot swim, 8 to 14-year-olds must pass a competency test and be supervised (one adult for two 8 to 11-year-olds, up to five 12 to 14-year-olds), and from 15 you can book alone. **The deciding fact is the cancellation window:** you can cancel or rebook until 24 hours before. [Book on PTP's booking page](https://booking.sportsguardian.com/ptp-at-beckenham-place-park), or read the [lake FAQ](https://www.ptp.org.uk/fqa) first.
@@ -112,6 +116,10 @@ faq:
 ### Parliament Hill Lido, Gospel Oak
 
 *£5 in winter · Gordon House Road, NW5 1LT · Gospel Oak, 3 minutes*
+
+![A long outdoor pool with lane ropes, steps into the water and a brick building beyond.](../../assets/articles/outdoor-swimming-london/parliament-hill-lido-gospel-oak.jpg)
+
+*The pool at Parliament Hill Lido, Hampstead Heath. Photo: [Linda H](https://maps.google.com/maps/contrib/112473027873941675855) on Google Maps.*
 
 **A 60-metre open-air, unheated, chlorinated pool on the south side of Hampstead Heath, open 365 days a year, with a sauna beside it in winter.** In winter it opens at 7am, last entry 1pm, from 28 September 2026 to 30 April 2027, and it closes in very high winds and thunderstorms. There is no mixed-sex changing, and temperature-controlled showers are not guaranteed because of the age and listed status of the building. Alcohol is not allowed and the lido takes assistance dogs only.
 
@@ -139,6 +147,10 @@ faq:
 
 *£9.95 a swim · Park Road, N8 8JN · Hornsey*
 
+![A blue outdoor pool with lane markings beside a lawn and a tall hedge.](../../assets/articles/outdoor-swimming-london/park-road-lido-hornsey.jpg)
+
+*The pool at Park Road Lido, Hornsey. Photo: [yoni tahan vurman](https://maps.google.com/maps/contrib/110854087847498027174) on Google Maps.*
+
 **An outdoor pool at Haringey's Park Road Leisure Centre, open 8am to 4pm daily.** You book lane swims online in 60-minute slots. An adult outdoor swim is £9.95 and a junior's £5.30, against £7.60 for an adult swim indoors, so it is the dearest way to swim here. **The deciding fact is the slot:** book the outdoor pool on [Haringey's booking page](https://haringeyactivewellbeing.bookings.flow.onl/location/park-road-leisure-centre/outdoor-pools) and look at the [lido timetable](https://www.haringey.gov.uk/leisure-parks-culture/leisure-centres/park-road-leisure-centre-lido/park-road-lido-timetable), because some slots depend on staffing.
 
 ## Heated outdoor pools
@@ -146,6 +158,10 @@ faq:
 ### London Fields Lido, Hackney
 
 *£6.40 a swim · London Fields West Side, E8 3EU · London Fields, 300 metres*
+
+![An outdoor pool lit at dusk with red lane ropes, bunting and a swimmer.](../../assets/articles/outdoor-swimming-london/london-fields-lido-hackney.jpg)
+
+*The pool at London Fields Lido, Hackney. Photo: [Sera](https://maps.google.com/maps/contrib/118197604685843807246) on Google Maps.*
 
 **A floodlit 50-metre pool in London Fields, kept at 24°C all year, with a sunbathing terrace and the Hoxton Beach Café.** It is a short walk from Broadway Market, so a swim fits between the market and a coffee. In the week from 30 November it opened 6:30am to 9pm every day, and the water was shown as 24°C. Lane swimming runs daily, and in summer the terrace hosts outdoor yoga from May to October.
 
@@ -167,11 +183,19 @@ faq:
 
 *£9.85 a swim · High Street, Hampton, TW12 2ST · Hampton*
 
+![A long outdoor pool at dusk with lane ropes, swimmers and canopies along the side.](../../assets/articles/outdoor-swimming-london/hampton-pool-hampton.jpg)
+
+*The main pool at Hampton Pool. Photo: [Suzanne Seyghal Buckingham](https://maps.google.com/maps/contrib/112106318097999188565) on Google Maps.*
+
 **A year-round heated open-air lido on the edge of Bushy Park, with a 36-metre main pool, a learner pool and a gym.** The Hampton Pool Trust runs it, and the site is cashless. The adult day rate for a swim is £9.85, £7.00 for concessions, students aged 16 to 23, seniors from 66 and juniors aged 11 to 15, and £6.50 for a child aged 3 to 10; under-3s are free. **The deciding fact is the app:** some sessions need booking in advance, so check [Hampton Pool's day rates page](https://hamptonpool.co.uk/day-rates/) and its app before you go. Hampton station is on the Shepperton branch line, and the R68 bus stops outside.
 
 ### Oasis, Covent Garden
 
 *£8.10 a swim · 32 Endell Street, WC2H 9AG · Covent Garden or Holborn*
+
+![An outdoor pool with swimmers, surrounded by a terraced brick building and a tower block.](../../assets/articles/outdoor-swimming-london/oasis-covent-garden.jpg)
+
+*The outdoor pool at Oasis Sports Centre, Endell Street. Photo: [julien fauqueur](https://maps.google.com/maps/contrib/105690709599290579380) on Google Maps.*
 
 **A heated outdoor pool in the middle of the West End, at 25°C, with an outdoor sauna that is free with your swim during open hours.** Better runs the Oasis Sports Centre, which also has an indoor pool at 27°C, a gym and a sun terrace upstairs. Its outdoor pool opens 6:30am to 9pm on weekdays and 9:30am to 5:30pm at weekends. A non-member adult swim is £8.10, £5.80 on the Pay&Play card, and under-5s swim free. **The deciding fact is the weekend:** the pool opens three hours later than on weekdays and closes at 5:30pm, so a winter evening swim means a weekday. See [Better's page](https://www.better.org.uk/leisure-centre/london/camden/oasis-sports-centre); our [Covent Garden guide](/articles/covent-garden-area-guide/) covers what is nearby.
 

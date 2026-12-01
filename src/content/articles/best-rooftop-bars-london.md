@@ -102,11 +102,19 @@ A red canvas canopy on timber A-frames, built in 2009 by Practice Architecture o
 
 *St Paul's · 7th floor, Leonardo Royal Hotel · Cited by 10 sources · #7 of 10, Ugo Arinzeh · [book a table](https://www.sevenrooms.com/explore/sabinelondon/reservations/create/search/?venues=sabinestpauls)*
 
+![A rooftop terrace with colourful chairs and tables under a retractable roof, with St Paul's dome behind.](../../assets/articles/best-rooftop-bars-london/sabine-st-paul-s-under-a-retractable-roof.jpg)
+
+*The terrace at Sabine, Godliman Street. Photo: [Sabine Rooftop Bar](https://maps.google.com/maps/contrib/102413098179041690327) on Google Maps.*
+
 A seventh-floor terrace on Carter Lane looking straight at the dome of St Paul's, with **retractable roofs and heating**, so it runs all year. The signature cocktail, Ascent, is £18; Velvet Bloom (Tanqueray, lychee, rose and Champagne) is £16.50. Two rules decide a visit: **after 4pm it is strictly 21 and over**, and every booking from 4pm carries a **£50 a head minimum spend** for two hours, which walk-ins avoid. The operator asks for bookings at least 14 days ahead for Wednesday to Saturday. Winter hours: Monday to Wednesday from 4pm, Thursday to Saturday from noon, closed Sundays, and closed from 24 December until 5 January 2027.
 
 ### 12th Knot — the South Bank, first come on the terrace
 
 *South Bank · top of Sea Containers London · Cited by 10 sources · [book a table](https://www.sevenrooms.com/explore/12thknot/reservations/create/search)*
+
+![A bar with green velvet seating, tall plants and a glass roof.](../../assets/articles/best-rooftop-bars-london/12th-knot-the-south-bank-first-come-on-the-terrace.jpg)
+
+*The bar at 12th Knot, Sea Containers London. Photo: [12th Knot](https://maps.google.com/maps/contrib/108339731463251079467) on Google Maps.*
 
 The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked** and closes at 10pm. The Golden Hour cocktail (Laurent-Perrier, Grey Goose, strawberry, basil) is £23; the Kiya Fizz £18. Indoor tables can be booked for up to 15. Open Tuesday to Saturday from 5pm, over-18s.
 
@@ -118,11 +126,19 @@ Time Out's number one is the **Queen Elizabeth Hall Roof Garden**, which Ugo Ari
 
 *Soho · roof of Broadwick Soho · Cited by 9 sources · #11 of 15, Time Out · [book a table](https://www.sevenrooms.com/reservations/flute)*
 
+![A landscaped rooftop terrace with olive trees, planting and cushioned seating.](../../assets/articles/best-rooftop-bars-london/flute-soho-phones-away.jpg)
+
+*The terrace at Flute, Broadwick Street, Soho. Photo: [Flute Bar](https://maps.google.com/maps/contrib/102531915136820861748) on Google Maps.*
+
 The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls, mirrored ceilings and a palm-frond carpet inside, a landscaped wraparound terrace outside. Cocktails run £19 to £24 (Life on Mars?, with pisco and Midori, is £19; Back to Black, a Hennessy VSOP sour with coconut and saffron, £24). **The menu asks guests not to use their phones.** Open daily from noon to midnight, 12.30am at weekends; tables can be booked up to 60 days ahead, and seven or more go through reservations.
 
 ### Coq d'Argent — the Bank roof, until February 2027
 
 *Bank · roof of No. 1 Poultry · Cited by 9 sources · [venue's site](https://coqdargent.co.uk/)*
+
+![A roof terrace with set tables and parasols among trees and planting, with the City behind.](../../assets/articles/best-rooftop-bars-london/coq-d-argent-the-bank-roof-until-february-2027.jpg)
+
+*The roof terrace at Coq d'Argent, Poultry. Photo: [Coq d'Argent](https://maps.google.com/maps/contrib/115940935511267065976) on Google Maps.*
 
 Landscaped terraces and gardens across the roof of No. 1 Poultry, looking over the Bank of England, beside a Conran-designed restaurant. Cloud Nine (Belvedere, St-Germain, lychee, Prosecco) is £17.50; the White Gold Martini £18. In winter 2026–27 two private rooftop chalets, the Lodge d'Argent, take up to eight for £350 with Champagne, cocktails and alpine sharing plates. **Closed on Sundays, card only, and this is its final winter here**: it moves to One Millennium Bridge in February 2027. Booking is through the widget on its site.
 
@@ -135,6 +151,10 @@ A large terrace on top of the Boundary hotel, entered from Redchurch Street, wit
 ### Wagtail — art deco eaves by Monument
 
 *Monument · 9th and 10th floors, 68 King William Street · Cited by 9 sources · [venue's site](https://etmcollection.co.uk/venue/wagtail-rooftop-bar-restaurant/)*
+
+![Customers sitting on a roof terrace with a view of the Monument and the Shard.](../../assets/articles/best-rooftop-bars-london/wagtail-art-deco-eaves-by-monument.jpg)
+
+*The roof terrace at Wagtail, King William Street. Photo: [Wagtail](https://maps.google.com/maps/contrib/101365206707082497874) on Google Maps.*
 
 A restaurant, bar and two terraces in the eaves of an art deco building by London Bridge, with Tower Bridge, St Paul's, the Shard, the Gherkin and the Walkie Talkie all in view; the ninth-floor terraces look down on the Thames. In winter 2026–27 it has a Grey Goose winter cocktail list, and on 12 December 2026 the La Folie Douce après-ski party takes over the roof (£20). **The tenth floor has no lift**; the ninth is accessible. Under-18s until 5pm with an adult. Bookings for up to twelve through the widget on its page.
 
@@ -190,11 +210,19 @@ A New York-styled restaurant and bar on the roof of the One New Change shopping 
 
 *Southwark · 14th floor, The Hoxton · Cited by 8 sources · #4 of 10, Ugo Arinzeh · [book a table](https://www.sevenrooms.com/reservations/rooftophoxton)*
 
+![A bright restaurant with palm trees, rattan chairs and a bar, beside floor-to-ceiling windows.](../../assets/articles/best-rooftop-bars-london/seabird-oysters-on-the-14th-floor.jpg)
+
+*Inside Seabird, Blackfriars Road. Photo: [Seabird](https://maps.google.com/maps/contrib/111935620262001373544) on Google Maps.*
+
 A seafood restaurant with a marble raw bar at the top of The Hoxton on Blackfriars Road, with Spanish and Portuguese cooking and an oyster happy hour from 3pm to 6pm every day. The Bergamot Martini is £19. **It takes bookings for dining only; drinks bookings start at 9.30pm**, and terrace tables cannot be guaranteed. On Sundays until 6 December 2026, Ronnie Scott's runs live music from 5pm. Closed Mondays, card only. More on the food in the [rooftop restaurants guide](/articles/best-rooftop-restaurants-london/).
 
 ### Queen of Hoxton — a heated yurt on a Shoreditch roof
 
 *Shoreditch · roof of the Queen of Hoxton · Cited by 7 sources · #7 of 15, Time Out · [book a table](https://queenofhoxton.com/bookings/)*
+
+![A decked rooftop with string lights and draped canvas under a night sky, with office towers behind.](../../assets/articles/best-rooftop-bars-london/queen-of-hoxton-a-heated-yurt-on-a-shoreditch-roof.jpg)
+
+*The rooftop at Queen of Hoxton, Curtain Road. Photo: [Queen of Hoxton](https://maps.google.com/maps/contrib/111624838972130418322) on Google Maps.*
 
 A bar and club on Curtain Road whose roof is re-themed every season. In winter 2026–27 it is a **heated yurt with fire pits and fairy lights**, a Gingerbread Old Fashioned and a Banana Bread Daiquiri, Bajan food from BARBS, and outdoor DJ sessions; a pint of San Miguel is £7.20. The roof opens Wednesday to Friday from 5pm and Saturday from 2pm until 10pm, **weather permitting; the operator asks you to call ahead.** Tables for up to 30 can be booked up to 14 days ahead with a £5 a head card hold, and plenty of room is kept for walk-ins. Over-18s.
 
@@ -212,17 +240,29 @@ A landscaped garden under the glass roof at the top of the Walkie Talkie, with t
 
 *Peckham · roof of 133A Rye Lane · Cited by 7 sources · #8 of 15, Time Out · [book a table](https://www.sevenrooms.com/explore/forzawine/reservations/create/search/)*
 
+![People at tables on an open roof terrace looking out over the London skyline.](../../assets/articles/best-rooftop-bars-london/forza-wine-peckham-natural-wine-above-rye-lane.jpg)
+
+*The rooftop at Forza Wine, Rye Lane, Peckham. Photo: [Nathan R](https://maps.google.com/maps/contrib/111340659149497932570) on Google Maps.*
+
 A roof bar and kitchen above Rye Lane with a view back across London, serving natural and low-intervention wine and short cocktails: a Frozen Picante with scotch bonnet is £13, a Plum Negroni £12, spritzes £11. **It is open all year**, with mulled wine and hot toddies at £8 in winter 2026–27 and a £50 a head Christmas sharing menu for tables of four or more from 16 November to 23 December 2026. Open Monday to Saturday from noon to midnight and Sunday to 8pm. Card only.
 
 ### Jin Bo Law Skybar — Aldgate, 14 floors up
 
 *Aldgate · 14th floor, Leonardo Hotel London Aldgate · Cited by 7 sources · [venue's site](https://jinbolaw.co.uk/)*
 
+![A rooftop terrace with white chairs and tables beside a church tower, with City buildings behind.](../../assets/articles/best-rooftop-bars-london/jin-bo-law-skybar-aldgate-14-floors-up.jpg)
+
+*The terrace at Jin Bo Law, Aldgate High Street. Photo: [Jin Bo Law](https://maps.google.com/maps/contrib/101428138221431029320) on Google Maps.*
+
 A terrace bar on top of the hotel at 9 Aldgate High Street, looking at Tower Bridge, the Shard, the Walkie Talkie and the Gherkin. **The terrace is partly covered with outdoor heaters**, and there is an indoor bar. The draw is a cocktail menu built on unusual ingredients, and DJs at weekends; in winter 2026–27 there is a Winter Ball on 28 November and a Christmas party on 19 December 2026. Booking is through the widget on its site, and walk-in tables go first come, first served. **Over-18s with photo ID, and bookings of six or more must be mixed groups.**
 
 ### 1864 Rooftop Bar and Kitchen — igloos on John Lewis
 
 *Oxford Street · 6th floor, John Lewis · Cited by 7 sources · [venue's site](https://1864rooftopbar.co.uk/)*
+
+![A clear dome igloo on a rooftop garden with string lights, lanterns and flowers.](../../assets/articles/best-rooftop-bars-london/1864-rooftop-bar-and-kitchen-igloos-on-john-lewis.jpg)
+
+*An igloo on the roof at 1864 Rooftop Bar, Oxford Street. Photo: [1864 Rooftop Bar & Kitchen, Oxford Street](https://maps.google.com/maps/contrib/107803845441981980077) on Google Maps.*
 
 A terrace on the sixth floor of John Lewis on Oxford Street, planted with wildflowers that give the cocktail list its theme. For the festive season it has three **heated igloos** for four to eight, heated huts for up to five and a garden cabin; igloo packages start at £65 a head with a glass of English sparkling wine. A Red Winter Sour with Johnnie Walker is £14, a Negroni £15. It closes early: 9pm on Mondays, 10pm Tuesday to Saturday and 7pm on Sundays. Cashless. Book through the widget on its site.
 
@@ -246,11 +286,19 @@ A roof garden on the Southbank Centre, reached by the yellow stairs, with trees,
 
 *Liverpool Street · 9th floor, 100 Liverpool Street · Cited by 6 sources · [venue's site](https://www.losmochis.co.uk/lc/rooftop-terrace)*
 
+![A round bar under hanging plants and a timber ceiling.](../../assets/articles/best-rooftop-bars-london/los-mochis-london-city-the-enclosable-terrace.jpg)
+
+*The bar at Los Mochis, Liverpool Street. Photo: [Los Mochis London City](https://maps.google.com/maps/contrib/104135199239526659160) on Google Maps.*
+
 A Mexican-Japanese restaurant, sushi bar and agave lounge on the ninth floor above Broadgate Circle, with a 3,000 sq ft terrace that **can be fully enclosed and heated**, and a line of sight to the dome of St Paul's. The Los Mochis Tommy's, on Patrón Reposado, is £19; the lychee wasabi margarita £21. It opens at 7.30am on weekdays and stays open to 3am Thursday to Saturday, with Tulum Nights every Friday from 9pm. Reservations through the widget on its page.
 
 ### SUSHISAMBA Heron Tower — glass lifts to the 39th floor
 
 *Bishopsgate · 38th and 39th floors, Heron Tower · Cited by 6 sources · [book a table](https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/)*
+
+![A dining room with a canopy of bamboo, hanging plants and glass walls, with round tables below.](../../assets/articles/best-rooftop-bars-london/sushisamba-heron-tower-glass-lifts-to-the-39th-floor.jpg)
+
+*The dining room at SUSHISAMBA, Heron Tower. Photo: [SUSHISAMBA London](https://maps.google.com/maps/contrib/104321619926340133938) on Google Maps.*
 
 Two glass lifts run up the outside of Heron Tower to the restaurant on 38 and the Samba Room bar on 39, with 360-degree views of the City and open-air terraces. **The Tree Terrace, around an orange-tree sculpture, takes no reservations**; walk in. Cocktails run £16 to £19 (a Samba Sour is £17). The Samba Room is open from 5pm, to 3am at weekends, with DJs on Friday nights. The restaurant books up to two months ahead with a deposit. Card only.
 
@@ -264,11 +312,19 @@ A bar on the 11th floor of the Canopy by Hilton on Minories, decorated after the
 
 *London Bridge · six storeys up, Colechurch House · Cited by 6 sources · #8 of 10, Ugo Arinzeh · [venue's site](https://www.londonbridgerooftop.com/)*
 
+![A rooftop with benches on artificial turf, a green wall sign and the Shard behind.](../../assets/articles/best-rooftop-bars-london/london-bridge-rooftop-98-steps-every-table-covered.jpg)
+
+*The roof at London Bridge Rooftop, Colechurch House. Photo: [London Bridge Rooftop Bar](https://maps.google.com/maps/contrib/112508728848911916332) on Google Maps.*
+
 A roof beside London Bridge station with the Shard overhead. **There is no lift: it is 98 steps up.** Every table is under cover, with heaters and blankets, and in winter 2026–27 there are Christmas trees, mulled wine at £5 on Sundays, and an indoor heated darts room. A Mount 75 is £15, an Aperol Spritz £11.50. DJs play house, disco and garage through the week. **It is 18 and over even with an adult**, and bookings are online only.
 
 ### Savage Garden — Tower Hill, terrace weather permitting
 
 *Tower Hill · 12th floor, DoubleTree Tower of London · Cited by 6 sources · [book a table](https://www.sevenrooms.com/reservations/savagegarden)*
+
+![A roof terrace with red parasols and long bar tables, with the Walkie Talkie building behind.](../../assets/articles/best-rooftop-bars-london/savage-garden-tower-hill-terrace-weather-permitting.jpg)
+
+*The terrace at Savage Garden, Pepys Street, Tower Hill. Photo: [Savage Garden Rooftop Bar](https://maps.google.com/maps/contrib/113272477078132188732) on Google Maps.*
 
 A bar on the 12th floor of the DoubleTree on Pepys Street, with the Shard and the Tower of London in view and a resident DJ on Fridays and Saturdays. Inside is scored reflective surfaces, velvet and marble floors. **The outdoor terrace is first come, first served and closes in bad weather**, so in winter this is mostly an indoor bar with a view. Bookings for up to ten carry a £15 a head card guarantee; over-18s after 6pm. Saturday brunch, and a cocktails-and-waffles offer. Cashless.
 
@@ -282,11 +338,19 @@ Three floors at the top of the Novotel on Marsh Wall: a restaurant on 37, a cock
 
 *Oxford Circus · roof of Treehouse London · Cited by 6 sources · [book a table](https://www.sevenrooms.com/explore/thenestlondon/reservations/create/search)*
 
+![A restaurant under a canopy of hanging plants with lounge seating and tall windows.](../../assets/articles/best-rooftop-bars-london/the-nest-at-treehouse-london-oxford-circus.jpg)
+
+*Inside The Nest, Treehouse London. Photo: [The Nest](https://maps.google.com/maps/contrib/100221861652811391538) on Google Maps.*
+
 A music-led cocktail bar on top of the Treehouse hotel on Langham Place, by Oxford Circus, with indoor and outdoor seating given out according to the weather. The Truffle Martini is £18 and a sharing cocktail, the Canopy Breeze, £26. Local DJs play Thursday to Saturday from 8pm. **From 5pm on Thursday to Saturday, groups of one to five are walk-in only, and it is 21 and over from 5pm.** Dogs are welcome on Sundays from noon to 3pm.
 
 ### Stanley's Rooftop Bar — Mayfair, bookings only
 
 *Mayfair · roof of The Chesterfield · Cited by 5 sources · [venue's site](https://www.chesterfieldmayfair.com/dining-and-drinks/stanleys)*
+
+![A rooftop bar counter glowing orange, with stools in front and a retractable glass roof above.](../../assets/articles/best-rooftop-bars-london/stanley-s-rooftop-bar-mayfair-bookings-only.jpg)
+
+*The bar at Stanley's Rooftop Bar, Charles Street, Mayfair. Photo: [Stanley's Rooftop Bar](https://maps.google.com/maps/contrib/103538125049469786685) on Google Maps.*
 
 The roof of The Chesterfield hotel on Charles Street, named after the Red Carnation group's founder, with a **retractable roof, heaters and blankets**, and live music on some winter evenings. The bar menu runs to a native lobster roll, chicken satay and a Neal's Yard cheddar toastie. **It takes no walk-ins**: tables are released four weeks ahead online or on 020 7491 2622. Open from 4pm on Monday and Tuesday and from 11am the rest of the week.
 
@@ -299,6 +363,10 @@ From 13 November 2026 the roof of The Berkeley is given over to **Alpine-style c
 ### Mercer Roof Terrace — St Paul's to the Shard
 
 *Mansion House · roof of Vintry & Mercer · Cited by 5 sources · [venue's site](https://www.vintryandmercer.com/dining-in-the-city/mercer-roof-terrace/)*
+
+![A roof terrace with colourful chairs and wooden tables under retractable shades, with St Paul's Cathedral behind.](../../assets/articles/best-rooftop-bars-london/mercer-roof-terrace-st-paul-s-to-the-shard.jpg)
+
+*The roof terrace at Mercer, Garlick Hill. Photo: [Mercer Roof Terrace](https://maps.google.com/maps/contrib/111305384618181112023) on Google Maps.*
 
 The roof of the Vintry & Mercer hotel on Garlick Hill, between Mansion House and the river, where a warm indoor room opens through floor-to-ceiling glass doors onto a terrace bar with views from St Paul's to the Shard. A Lychee Bloom (gin, lychee, Cocchi Americano, jasmine tea foam) is £15. Drinks Monday to Saturday from noon to 11pm and to 10.30pm on Sunday. Book online through the hotel or on 020 3908 8099. No smoking anywhere on the property.
 

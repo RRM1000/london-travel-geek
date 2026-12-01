@@ -132,11 +132,19 @@ A Georgian pub in the Barnsbury conservation area off Upper Street, with **over 
 
 *London Fields · Cited by 10 sources · [book a table](https://bookings.designmynight.com/book?venue_id=528261990a8efb31363976d4&venue_group=5d67a2510b10836b4f4d2f44&source=partner&locale=en-GB)*
 
+![The Pub on the Park frontage at dusk, with its name lit across the top of the building.](../../assets/articles/best-beer-gardens-london/pub-on-the-park-london-fields.jpg)
+
+*Pub on the Park, Martello Street, London Fields. Photo: [Pub On The Park](https://maps.google.com/maps/contrib/113451543147166757794) on Google Maps.*
+
 Three outdoor decks and a garden on the edge of London Fields, with big umbrellas for rain and twelve screens for football, rugby and darts. The kitchen is run by From the Ashes, an east London barbecue smokehouse: jumbo wings, smoked meats, a burger and Sunday roasts with porchetta or bavette. Choose the sports booking type to sit in view of a screen; on spring and summer Saturdays there is one table per booking, up to ten, and the last booking is 3pm. Kitchen from 5pm on weekdays and noon at weekends.
 
 ### The Crabtree — the quiet stretch of the Thames
 
 *Fulham · Cited by 10 sources · [book a table](https://www.thecrabtreew6.co.uk/book-a-table)*
+
+![The red-brick front of The Crabtree with a turquoise fascia and doors and potted plants outside.](../../assets/articles/best-beer-gardens-london/the-crabtree-the-quiet-stretch-of-the-thames.jpg)
+
+*The Crabtree, Rainville Road, Fulham. Photo: [The Crabtree](https://maps.google.com/maps/contrib/100745197967638995121) on Google Maps.*
 
 A riverside pub on Rainville Road on the stretch of Thames between Hammersmith and Putney bridges, a few minutes from Craven Cottage, so it fills on Fulham match days. The river terrace is for diners and first come, first served; for the garden or bar you contact the pub. The Crabshack barbecue grills **from spring to autumn only**. A bottle of prosecco is £25 on Fridays and there is a quiz on Tuesdays. The Thames Dining Room seats 48 with river views.
 
@@ -144,11 +152,19 @@ A riverside pub on Rainville Road on the stretch of Thames between Hammersmith a
 
 *Hampstead · Cited by 9 sources · #9 of 24, Time Out · [book a table](https://www.thespaniardshampstead.co.uk/onlinebookingform)*
 
+![The white-painted Spaniards Inn with its hanging sign, under a blue sky.](../../assets/articles/best-beer-gardens-london/the-spaniards-inn-on-the-edge-of-hampstead-heath.jpg)
+
+*The Spaniards Inn, Hampstead Heath. Photo: [MANUEL COLLADO COLLADO](https://maps.google.com/maps/contrib/115507816675281499583) on Google Maps.*
+
 A Grade II-listed inn built in 1585 on Spaniards Road, where the road narrows past the old toll house between Hampstead and Highgate, close to Kenwood House. It is linked to Dickens, Keats and the Dick Turpin legend, and serves cask ales and craft beer. The garden is what puts it on these lists. It opens at 10am Tuesday to Saturday, and tables can be booked online or on 020 8731 8406. It is a natural stop on a Heath walk, and stays open over Christmas.
 
 ### Hope and Anchor, Brixton — Tiki huts, heated
 
 *Brixton · Cited by 8 sources · [book a hut](https://bookings.designmynight.com/book?venue_id=59141e6aff52d644a1323b93)*
+
+![Drinkers at tables in a garden of timber huts under string lights.](../../assets/articles/best-beer-gardens-london/hope-and-anchor-brixton-tiki-huts-heated.jpg)
+
+*The beer garden at Hope & Anchor, Acre Lane, Brixton. Photo: [Hope & Anchor](https://maps.google.com/maps/contrib/111951487957366794853) on Google Maps.*
 
 A Young's pub on Acre Lane whose garden is **covered and heated in winter**. It is full of more than ten named and decorated Tiki huts, each with its own TV, seating six to fifteen, plus a Mega Hut for forty; the open tables share the garden screens. It shows all live sport and the pub calls itself a home for prosecco parties. The kitchen serves every day from noon to 9pm. Huts are the thing to book, through the pub's site; they are bookable all year.
 
@@ -156,11 +172,19 @@ A Young's pub on Acre Lane whose garden is **covered and heated in winter**. It 
 
 *Earlsfield · Cited by 8 sources · [book a table](https://bookings.designmynight.com/book?venue_id=512b206fd5d190d2978ca8fa)*
 
+![A timber-clad garden hut with banquette seating, a stove and a table set with an ice bucket.](../../assets/articles/best-beer-gardens-london/the-leather-bottle-earlsfield-huts-and-two-outdoor-bars.jpg)
+
+*One of the garden huts at The Leather Bottle, Garratt Lane, Earlsfield. Photo: [Leather Bottle](https://maps.google.com/maps/contrib/111841295803313772399) on Google Maps.*
+
 A Young's pub on Garratt Lane with a garden it calls huge: seven named huts for 12 to 30 people (the largest, Garratt, has a TV and a fireplace), raised decking, **two outdoor bars**, a burger shack and a front garden on the street. It opens at 10am for brunch and runs Sunday roasts and winter cocktails. Dogs get biscuits and water. Huts and tables book online; on big match nights there is walk-in space with a queue.
 
 ### Big Penny Social — Walthamstow's beer hall
 
 *Walthamstow · Cited by 7 sources · [book a table](https://bookings.designmynight.com/book?venue_id=5ef4accad4ea515dbc2e723b)*
+
+![The high-roofed beer hall with picnic tables and the venue's tall lettering on the walls.](../../assets/articles/best-beer-gardens-london/big-penny-social-walthamstow-s-beer-hall.jpg)
+
+*The beer hall at Big Penny Social, Blackhorse Lane, Walthamstow. Photo: [Lucuma Magazine](https://maps.google.com/maps/contrib/114774532808189721047) on Google Maps.*
 
 The old Truman's Social Club on Blackhorse Lane, now a beer hall that brews its own beer, holds up to 1,400 and has a big sunny garden; it is on the Blackhorse Beer Mile, seven minutes from Blackhorse Road. It is the family pick: children are welcome every day until 7pm. The garden has no winter set-up, but **from 26 November 2026 to 17 January 2027 a curling club runs indoors**, with lanes for two to twelve. Booking strongly recommended Thursday to Saturday; groups up to 60 online.
 
@@ -184,6 +208,10 @@ A Young's pub on Upper Clapton Road whose refurbished garden now has **a new ret
 
 *Belsize Park · Cited by 7 sources · #16 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=693fce67b6c06d14824981f7)*
 
+![A garden with wooden tables, parasols and string lights at dusk, beside a timber building.](../../assets/articles/best-beer-gardens-london/the-stag-belsize-park-cabanas-and-a-garden-room.jpg)
+
+*The garden at The Stag, Fleet Road, Belsize Park. Photo: [Hari Thapasya](https://maps.google.com/maps/contrib/113671196201737401449) on Google Maps.*
+
 A Young's local on Fleet Road, six minutes' walk from Hampstead Heath, with a big garden of cabanas for drinks and sport, and a **Garden Room with a retractable roof and a log burner** that is used as a dining room all year. There are 20 beer lines plus five rotating taps, and a menu of seven seasonal martinis. Quiz on Mondays at 7pm, a DJ on Fridays. Cabanas and the Garden Room book through the pub's site.
 
 ### The Prince, West Brompton — a roof over the garden
@@ -202,17 +230,29 @@ A multi-floor pub on Lillie Road whose garden has its own long bar under ivy and
 
 *Canonbury · Cited by 6 sources · #15 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=57470557426ba17e548b4597)*
 
+![A paved garden with tables, chairs, patio heaters and parasols under trees.](../../assets/articles/best-beer-gardens-london/the-canonbury-tavern-oysters-in-summer.jpg)
+
+*The garden at The Canonbury Tavern, Canonbury Place. Photo: [Canonbury Tavern](https://maps.google.com/maps/contrib/118262759045886203431) on Google Maps.*
+
 A Young's pub tucked into Canonbury Place, a short walk from Highbury & Islington, with a leafy garden, a garden bar and, in season, the C Shack: Maldon Rock oysters, cider-battered fish and chips and lobster rolls, Thursday to Sunday. Stone & Wood beer and Dusty's ginger beer are poured in the garden. The dining room inside has a fire and looks onto the garden. **The garden and pub are adults only after 6pm.** Groups of up to 30 can enquire about a garden space.
 
 ### The Edinboro Castle — Camden, covered
 
 *Camden · Cited by 6 sources · #21 of 24, Time Out · [book a table](https://www.edinborocastlepub.co.uk/onlinebookingform)*
 
+![A garden with round and picnic tables under a large parasol and a timber-clad covered area.](../../assets/articles/best-beer-gardens-london/the-edinboro-castle-camden-covered.jpg)
+
+*The garden at The Edinboro Castle, Mornington Terrace, Camden. Photo: [The Edinboro Castle](https://maps.google.com/maps/contrib/116705079341361303658) on Google Maps.*
+
 A pub on Mornington Terrace between Camden's markets and Regent's Park, with a large garden behind a wooden gate that the pub says is **covered, for rain or shine**, and offers to groups. Inside it is homely and a little eccentric, with what it calls an explorative drinks menu. It is open daily from 11am (noon on Sunday) and through the Christmas holiday, including Christmas Day until 6pm. Book a table online or on 020 7255 9651; garden groups use the enquiry form.
 
 ### The King's Arms, Wandsworth — the Wandle and a big screen
 
 *Wandsworth · Cited by 6 sources · [book a hut](https://bookings.designmynight.com/book?venue_id=59141f1dff52d644b6659934)*
+
+![The brick front of the King's Arms at night, with its sign reading Pub & Garden and lit upper windows.](../../assets/articles/best-beer-gardens-london/the-king-s-arms-wandsworth-the-wandle-and-a-big-screen.jpg)
+
+*The King's Arms, Wandsworth High Street. Photo: [rob biagini](https://maps.google.com/maps/contrib/100514598819136691539) on Google Maps.*
 
 A Young's pub on Wandsworth High Street whose garden runs down to the River Wandle. It has huts with TVs, a Mega Hut for ten to twenty-five, and **the Moatside, a covered area for up to 60** along the river. A very large screen shows live sport, there is a burger shack and a garden bar, and live music in the garden every Saturday. Dogs are very welcome; children until 8pm.
 
@@ -256,11 +296,19 @@ A Fuller's pub on Highgate West Hill whose stable block dates from 1663, with tw
 
 *Lewisham · Cited by 3 sources · #4 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=64538e6390fe670184568613&source=partner)*
 
+![Drinkers at picnic tables in a garden hung with bunting and fairy lights.](../../assets/articles/best-beer-gardens-london/the-fox-and-firkin-lewisham-with-a-railway-carriage.jpg)
+
+*The garden at The Fox & Firkin, Lewisham High Street. Photo: [Fox & Firkin](https://maps.google.com/maps/contrib/110820922058754355349) on Google Maps.*
+
 A live-music pub on Lewisham High Street with a backyard garden that has **covered areas**, a restored 1950s first-class railway carriage for private hire, a pizza van and the Firkin Brewery next door, whose beer it pours. There is live music most nights, reggae to folk to jazz, and the garden is used as a stage. Open until 3am on Friday and Saturday; some events are ticketed and sell out.
 
 ### The Black Eel — Dalston, behind a pie-and-mash shop
 
 *Dalston · Cited by 3 sources · #6 of 24, Time Out · [book for 8 or more](https://bookings.designmynight.com/book?venue_id=68b6fa77d92e20582827a6e9)*
+
+![A long room with a red buttoned banquette, wooden tables and chairs, framed pictures and a skylight.](../../assets/articles/best-beer-gardens-london/the-black-eel-dalston-behind-a-pie-and-mash-shop.jpg)
+
+*Inside The Black Eel, Kingsland High Street, Dalston. Photo: [Helen Hood](https://maps.google.com/maps/contrib/112351904913334076672) on Google Maps.*
 
 Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop on Kingsland High Street. Out the back is a big leafy garden with a boat turned into seating, open until 10pm; inside are darts, shuffleboard and a karaoke room. **It books only groups of eight (ten outside), except on Sundays**, and when the garden is full it is one in, one out. Card only. **Closed on 3 December and 24 to 26 December 2026.**
 

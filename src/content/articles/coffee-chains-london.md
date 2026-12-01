@@ -141,6 +141,10 @@ The voucher is valid for two months and covers dairy-free milks, but not extra s
 
 *An all-day bakery from Denmark*
 
+![A glass counter of Danish pastries including custard danishes, cinnamon swirls and chocolate swirls.](../../assets/articles/coffee-chains-london/ole-and-steen.jpg)
+
+*The pastry counter at Ole & Steen, Strand. Photo: [Dirty Kitty](https://maps.google.com/maps/contrib/113797744231416226120) on Google Maps.*
+
 **Order** coffee with something from the bakery counter; the chain presents itself as an all-day bakery from Denmark. See [Ole & Steen's site](https://oleandsteen.co.uk/).
 
 ## London coffee chains

@@ -206,6 +206,10 @@ It takes no bookings ("first come first served"), is too small for large groups,
 
 *21–23 Shaftesbury Avenue, W1D 7EF · Cited by 7 sources · opened October 2025 · [book a table](https://www.theboxbar.co.uk/bars/london-piccadilly/bookings)*
 
+![A long bar with rows of screens above it showing sport, and shelves of spirits.](../../assets/articles/best-sports-bars-london/box-piccadilly-shaftesbury-avenue-33-screens-over-three-floo.jpg)
+
+*The main bar and screens at BOX Piccadilly, Shaftesbury Avenue. Photo: [B A](https://maps.google.com/maps/contrib/108761171300260912606) on Google Maps.*
+
 The London branch of Box, a sports bar chain from the north of England, opened in October 2025 by Piccadilly Circus: 33 screens across three floors and 7,200 square feet, room for 550 with seats for 250. It is the NFL's official UK sports bar partner and shows NFL Sundays and the Super Bowl, with commentary on key fixtures. Electric darts and shuffleboard are bookable by the hour.
 
 Seven sources name it within a year of opening, level with the most-cited bars. Book for NFL nights and big football; it is open 12pm to midnight on weekdays.
@@ -226,6 +230,10 @@ It keeps space for walk-ins but "strongly recommend[s] booking or showing up ear
 
 *130 Wood Street, EC2V 6DL · Cited by 1 source · opened 5 June 2026 · [book a table](https://www.sidehustlesportsbar.co.uk/book)*
 
+![A long bar lit in orange with a row of TV screens above it and foam fingers on the tables.](../../assets/articles/best-sports-bars-london/the-side-hustle-st-paul-s-opened-june-2026.jpg)
+
+*The bar and screens at The Side Hustle, Wood Street. Photo: [Side Hustle St. Paul's](https://maps.google.com/maps/contrib/109391227229386217706) on Google Maps.*
+
 A City sports bar with "massive screens", wings, and a fixtures list that marks each match "Sound on". Hot Dinners listed it for the 2026 World Cup. Happy hour runs 4pm to 9pm on weekdays.
 
 Check the hours for a late game: it shuts at 10pm on Mondays and 11pm on Tuesdays and Wednesdays, and midnight Thursday to Saturday.
@@ -233,6 +241,10 @@ Check the hours for a late game: it shuts at 10pm on Mondays and 11pm on Tuesday
 ### LaCage, Kensington — Montréal's sports brasserie
 
 *201–203 Kensington High Street, W8 6BA · opened autumn 2026 · [book a table](https://lacage.uk/restaurants/london/booking)*
+
+![A large dining room with banquette seating and several big screens above the bar.](../../assets/articles/best-sports-bars-london/lacage-kensington-montreal-s-sports-brasserie.jpg)
+
+*The dining room and screens at LaCage, Kensington High Street. Photo: [chris smith](https://maps.google.com/maps/contrib/101364746867020046353) on Google Maps.*
 
 The first UK branch of LaCage, a Quebec sports-brasserie chain with more than 35 sites: a sit-down restaurant with live sport on big screens, burgers and sharing plates, and private rooms. It is open from 9am to 11.30pm, and 10am to 10.30pm on Sunday.
 
@@ -423,6 +435,10 @@ A Young's pub on Acre Lane with a large beer garden of more than ten tiki-style 
 
 *72–82 St Thomas Street, SE1 · Cited by 5 sources · [book a table](https://www.vinegaryard.london/reservations)*
 
+![Rows of orange benches on a timber deck with a view of the Shard.](../../assets/articles/best-sports-bars-london/vinegar-yard-london-bridge-the-yard-by-the-station.jpg)
+
+*The yard at Vinegar Yard, St Thomas Street, London Bridge. Photo: [Vinegar Yard](https://maps.google.com/maps/contrib/105766606379676037134) on Google Maps.*
+
 An open-air yard of street food and bars beside London Bridge station that puts up big screens for tournaments; the Evening Standard and Secret London listed it for the Six Nations and the World Cup. In November 2026 it opens Wednesday to Saturday only, so it is closed for Sunday and Monday matches.
 
 ### KERB Sports Bar, Spitalfields — terrace and private rooms
@@ -434,6 +450,10 @@ The KERB street-food people's sports bar, formerly KERB Social Club: big screens
 ### Freight Brixton — the rooftop
 
 *33 Brixton Station Road, SW9 8PB · Cited by 3 sources · [Freight's site](https://www.freightbrixton.com/)*
+
+![A rooftop seating area with orange chairs, round tables and a wall of illuminated round windows.](../../assets/articles/best-sports-bars-london/freight-brixton-the-rooftop.jpg)
+
+*The roof at Freight Brixton, Station Road. Photo: [Freight Brixton](https://maps.google.com/maps/contrib/112252673304564501402) on Google Maps.*
 
 A music and street-food venue by Brixton station, with a rooftop, that calls itself "South London's newest home of sport", screening football and rugby. Former England flanker James Haskell hosted its 2026 Six Nations final-day party, the Evening Standard reported. Freight also runs ticketed club nights and Bongo's Bingo, so check its listings for a clash and book a table for the match.
 

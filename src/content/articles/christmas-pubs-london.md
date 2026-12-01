@@ -90,6 +90,10 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *90 St Martin's Lane, WC2N 4AP · Leicester Square*
 
+![The green and gold front of a pub with carved figures above the door and a Greene King sign.](../../assets/articles/christmas-pubs-london/the-salisbury-covent-garden.jpg)
+
+*The Salisbury, St Martin's Lane. Photo: [Matej Pintur](https://maps.google.com/maps/contrib/107998361844484663880) on Google Maps.*
+
 **A pub of 1899 with etched mirrors, a horseshoe-shaped bar and art nouveau lamps**, two minutes from Leicester Square station. Greene King, which runs it, switched on its Christmas lights on **14 November 2026**, and St Martin's Lane outside has its own string of street lights for December.
 
 **Order the Festive Fayre set menu**: two courses £26.45, three £31.45, with a £5 deposit. Its [Christmas page](https://www.greeneking.co.uk/pubs/greater-london/salisbury/christmas) has the menus and the Christmas Day booking. Our [most beautiful pubs guide](/articles/most-beautiful-pubs-london/) has more on the interior.
@@ -97,6 +101,10 @@ These are the pubs that dress the building itself: trees on the façade, garland
 ### Mr Fogg's Tavern, Covent Garden
 
 *58 St Martin's Lane, WC2N 4EA · Leicester Square*
+
+![A brick-vaulted bar lit by chandeliers and hung with bunting, with a wooden bar at the back.](../../assets/articles/christmas-pubs-london/mr-fogg-s-tavern-covent-garden.jpg)
+
+*The cellar bar at Mr Fogg's Tavern, Covent Garden Market. Photo: [Mr Fogg's Market Tavern](https://maps.google.com/maps/contrib/117284058915987455917) on Google Maps.*
 
 **A Victorian-themed pub with walls and ceilings crowded with memorabilia**, which in December adds wreaths, garlands and baubles inside and pine boughs and lights round the door. The Christmas list runs to festive punches and mulled wine, and the pub holds a **cockney singalong at the piano** every Monday from 7pm to 9pm until 21 December.
 
@@ -106,6 +114,10 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *75–77 Borough High Street, SE1 1NH · London Bridge or Borough*
 
+![A cobbled courtyard with barrel tables in front of a pub with white wooden galleries.](../../assets/articles/christmas-pubs-london/the-george-southwark.jpg)
+
+*The courtyard at The George, Borough High Street. Photo: [George](https://maps.google.com/maps/contrib/117128045194992764703) on Google Maps.*
+
 **London's last galleried coaching inn**, rebuilt after the Southwark fire of 1676 and owned by the National Trust. For Christmas a tree goes up in the cobbled yard under the galleries; Greene King launched its decorations on 14 November 2026 with choirs and snow machines.
 
 **Christmas Day is £76.95 for three courses**, £37.95 for children, with a £10 deposit each. The Festive Fayre menu is £26.45 or £31.45 for two or three courses. The yard is walk-in only; tables inside can be booked. Menus are on [the George's Christmas page](https://www.greeneking.co.uk/pubs/greater-london/george-southwark/christmas); the inn is stop 2 on our [Bankside and Borough walk](/articles/bankside-borough-walk/).
@@ -113,6 +125,10 @@ These are the pubs that dress the building itself: trees on the façade, garland
 ### The Horniman at Hays, London Bridge
 
 *Hay's Galleria, Tooley Street · London Bridge*
+
+![A long bar with beer taps and festive garlands under hanging lights.](../../assets/articles/christmas-pubs-london/the-horniman-at-hays-london-bridge.jpg)
+
+*The bar at The Horniman at Hays, Hay's Galleria. Photo: [Klaus Geikler](https://maps.google.com/maps/contrib/115782693383136062231) on Google Maps.*
 
 **A Nicholson's pub inside Hay's Galleria, hung with baubles, garlands and lights for December**, on the site of a tea dealer's warehouse, with a central staircase, marble counters and an antique wall clock. Winter by the River, the Christmas market at London Bridge City, sets up its stalls outside.
 
@@ -138,6 +154,10 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *145 Fleet Street, EC4A 2BU · Blackfriars or City Thameslink*
 
+![A dark pub doorway with a round hanging sign reading Ye Olde Cheshire Cheese, rebuilt 1667.](../../assets/articles/christmas-pubs-london/ye-olde-cheshire-cheese-fleet-street.jpg)
+
+*Ye Olde Cheshire Cheese, Wine Office Court, Fleet Street. Photo: [hirosenami](https://maps.google.com/maps/contrib/117871501325599422678) on Google Maps.*
+
 **Rebuilt in 1667 after the Great Fire, with an open fire lit in winter.** It is a warren of dark panelled rooms and cellars down an alley off Fleet Street, with sawdust on some floors.
 
 **Order the chophouse food**: steak and kidney pudding, pies, a Sunday roast. It is a Samuel Smith's pub: cheap drink, **cash preferred, no music and no phones**. Walk-in; when the front bar is full there is usually a room free in the cellars. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
@@ -153,6 +173,10 @@ These are the pubs that dress the building itself: trees on the façade, garland
 ### The Mayflower, Rotherhithe
 
 *117 Rotherhithe Street, SE16 4NF · Rotherhithe Overground*
+
+![The white and black timbered front of the pub with its Mayflower sign above a riverside terrace.](../../assets/articles/christmas-pubs-london/the-mayflower-rotherhithe.jpg)
+
+*The Mayflower, Rotherhithe Street. Photo: [David Simkins](https://maps.google.com/maps/contrib/101920568441465485158) on Google Maps.*
 
 **A riverside pub with an open fire, low beams and a candlelit upstairs restaurant**, beside the steps where the Pilgrims' ship sailed in 1620; the mooring point is visible at low tide. It holds candlelit evenings on Sundays.
 
@@ -180,6 +204,10 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 
 *22 Hollymount, NW3 6SG · Hampstead*
 
+![A wooden bar with red-topped stools, beer taps and a chalkboard sign reading The Holly Bush.](../../assets/articles/christmas-pubs-london/the-holly-bush.jpg)
+
+*The bar at The Holly Bush, Holly Mount, Hampstead. Photo: [Boris Richter](https://maps.google.com/maps/contrib/104982863201458040917) on Google Maps.*
+
 **Up a cobbled lane off Heath Street, with dark wood panelling, booths and two wood and coal fires**, and the day's weather chalked on a blackboard. A Fuller's pub.
 
 **The Christmas menu is £62 for three courses** (beetroot-cured salmon, then turkey or venison); Christmas Day is **£150 a head**, starting with a glass of Laurent-Perrier and canapés. It takes table bookings online, and the menus are on [its Christmas page](https://www.hollybushhampstead.co.uk/christmas); book ahead for a December weekend.
@@ -187,6 +215,10 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 ### The Spaniards Inn
 
 *Spaniards Road, NW3 7JJ · Hampstead, then a 25-minute walk or a bus*
+
+![A whitewashed pub with black shutters and an inn sign under a blue sky.](../../assets/articles/christmas-pubs-london/the-spaniards-inn.jpg)
+
+*The Spaniards Inn, Spaniards Road, Hampstead. Photo: [MANUEL COLLADO COLLADO](https://maps.google.com/maps/contrib/115507816675281499583) on Google Maps.*
 
 **A brick and weatherboarded inn on the northern edge of the Heath that claims 1585**, with the old toll house opposite still narrowing the road to one lane. Wood-panelled rooms upstairs and a log fire.
 
@@ -223,6 +255,10 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 ### The White Cross
 
 *Riverside, off Water Lane, TW9 1TH · Richmond*
+
+![A yellow-brick pub with a White Cross sign above a riverside terrace where people sit.](../../assets/articles/christmas-pubs-london/the-white-cross.jpg)
+
+*The White Cross, Water Lane, Richmond. Photo: [Melissa McCann](https://maps.google.com/maps/contrib/110872562374409969117) on Google Maps.*
 
 **A Young's pub on the Richmond riverside, rebuilt in 1780, with a coal fire**, where the Thames comes over the road at the highest tides; there are tide tables on the wall and wellingtons by the door.
 

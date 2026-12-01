@@ -50,6 +50,10 @@ These are the individual traders, not the markets. Every stall below is ranked b
 
 *£ · Borough Market, 1 Stoney Street · Thursday to Saturday · Cited by 6 sources · #8 of 12, Time Out · [Borough Market listing](https://boroughmarket.org.uk/traders/kappacasein/)*
 
+![The open front of the Kappacasein Dairy stall on Stoney Street, beside the Stoney Street by 26 Grains shopfront.](../../assets/articles/best-market-stalls-london/kappacasein.jpg)
+
+*Kappacasein Dairy, Stoney Street, Borough Market. Photo: [Erwin Boogert](https://maps.google.com/maps/contrib/116582231268051415167) on Google Maps.*
+
 A cheese toastie of cheddar, Comté and raclette cheese with leeks and onions, or raclette melted over baby new potatoes with black pepper and cornichons. Both are **£8**, and the London Raclette is Kappacasein's own cheese, made in Bermondsey. It is a stand-up counter on Stoney Street, and The Infatuation calls the toastie "a thing of beauty". **It trades only Thursday and Friday (10am to 5pm) and Saturday (9am to 5pm)**, so a Tuesday visit to Borough finds the shutter down.
 
 ### Oshpaz
@@ -104,6 +108,10 @@ The doughnuts: crème brûlée (£4.75 in June 2026), and sea-salted caramel wit
 
 *££ · Borough Market Kitchen · Tuesday to Sunday · Cited by 3 sources · [Borough Market listing](https://boroughmarket.org.uk/traders/the-black-pig/)*
 
+![The Black Pig stall with a red counter, green awning and a chef working a ceramic grill.](../../assets/articles/best-market-stalls-london/the-black-pig.jpg)
+
+*The Black Pig, Borough Market Kitchen. Photo: [Nadine H](https://maps.google.com/maps/contrib/101637319737931043070) on Google Maps.*
+
 Slow-roast pork sandwiches in doorstop-sized ciabatta. Mark Wiens orders "The Best One" (£13 in June 2026); The Infatuation's pick is the Salsa Verde. It is a single counter in Borough Market Kitchen that The Infatuation calls "perma-busy", and both YouTube films that cover Borough stop here. Open Tuesday to Friday 10am to 5pm, Saturday from 9am and Sunday 10am to 4pm.
 
 ### Gourmet Goat
@@ -136,6 +144,10 @@ Indian vegetarian street food, best known for the moong dal dosa: a crisp lentil
 
 *£ · Stoney Street · Tuesday to Sunday · Cited by 2 sources · [Borough Market listing](https://boroughmarket.org.uk/traders/portena/)*
 
+![Trays of baked empanadas labelled beef, chicken, ham and cheese, vegan, cheese and onion, and spinach and ricotta.](../../assets/articles/best-market-stalls-london/portena.jpg)
+
+*Empanadas at Porteña, Stoney Street. Photo: [Salvatore La Sala](https://maps.google.com/maps/contrib/103091408807660031918) on Google Maps.*
+
 Argentine empanadas: beef, chicken, chorizo, ham and cheese, and a vegetable one. Resy calls the empanada one of the world's best handheld snacks, and The Infatuation calls stopping for a few "essential". It is a walk-up counter on Stoney Street with no seats and no bookings. It keeps the market's longest hours, to 10pm Tuesday to Saturday, so it is one of the few stalls still serving after the market closes; Sunday is 9am to 4pm.
 
 ### Shuk
@@ -161,6 +173,10 @@ Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops:
 ### La Tua Pasta
 
 *£ · Borough Market, and Broadway Market on Saturdays · Cited by 2 sources · [Borough Market listing](https://boroughmarket.org.uk/traders/la-tua-pasta/)*
+
+![The La Tua Pasta counter under its sign, with a menu board and rolling pins hung from the ceiling.](../../assets/articles/best-market-stalls-london/la-tua-pasta.jpg)
+
+*La Tua Pasta, Borough Market. Photo: [Nicolas Gerzenstein](https://maps.google.com/maps/contrib/114559455128615924110) on Google Maps.*
 
 Hot handmade pasta and gnocchi from a business Francesco and Caroline Boggian started in London in 2006, cooked at the counter while you watch, as Visit London points out. The tortelloni were £11 in Mark Wiens's June 2026 visit. It also sells fresh pasta to take home, and its stall at Broadway Market in Hackney trades at weekends.
 
@@ -205,11 +221,19 @@ Ten minutes' walk east of Borough under the railway arches of Ropewalk, and much
 
 *£ · Ropewalk · Friday evening to Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
 
+![The yellow-and-white striped Duck Frites stall with a customer ordering at the counter.](../../assets/articles/best-market-stalls-london/duck-frites.jpg)
+
+*Duck Frites, Maltby Street Market. Photo: [Cloud Ramza](https://maps.google.com/maps/contrib/117065471609691886304) on Google Maps.*
+
 Everything here is duck: chips fried in duck fat and finished with melted raclette, duck arancini, and duck wraps. London x London says to make sure you try the arancini. Secret London lists it in both of its Maltby Street guides. It is a stall on the alley, and you eat standing. Come on Friday evening, when the market opens at 5.30pm, to try it before the weekend crowd.
 
 ### Amen Ethiopian
 
 *£ · Ropewalk · Friday evening to Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
+
+![The Amen Ethiopian Cuisine stall with a green canopy and a wooden counter.](../../assets/articles/best-market-stalls-london/amen-ethiopian.jpg)
+
+*Amen Ethiopian, Maltby Street Market. Photo: [Remy Rachet](https://maps.google.com/maps/contrib/115701455565137057944) on Google Maps.*
 
 Ethiopian stews of sautéed meat, vegetables and lentils, wok-cooked and served on injera or with kocho, a flatbread made from false banana. Secret London's pick is the lentil wat. A plate of several stews together is the order. It is an open stall on the alley, and like everything at Maltby Street it trades only from Friday evening to Sunday afternoon.
 
@@ -244,6 +268,10 @@ Argentinian steak, as steak and chips or in a sandwich. The Infatuation calls it
 ### Funky Chips
 
 *£ · Stables Market, units 705–706 · Cited by 2 sources · [Camden Market listing](https://camdenmarket.com/food-drink/funky-chips)*
+
+![The timber-fronted Funky Chips counter in the Stables Market, with its sign above the serving hatch.](../../assets/articles/best-market-stalls-london/funky-chips.jpg)
+
+*Funky Chips, Stables Market, Camden. Photo: [Rubab Tahir](https://maps.google.com/maps/contrib/114429442499029627082) on Google Maps.*
 
 Fresh-cut chips fried to order in large boxes, then loaded with sauces, spices, cheese, chillies, pickles and crunchy onions. The Infatuation names the masala fries. A box is easily a lunch for one or a side for two. It is a counter in the Stables a few units from Asador; The Infatuation names the two together, steak from one and chips from the other.
 
@@ -284,6 +312,10 @@ Chinese dumplings, with the prawn wontons in chilli oil the dish DesignMyNight's
 ### Stakehaus
 
 *££ · Seven Dials Market, Covent Garden · Cited by 2 sources · #11 of 12, Time Out · [Seven Dials Market listing](https://www.sevendialsmarket.com/vendors/stakehaus/)*
+
+![A steak sub in a glazed bun with a pot of peppercorn sauce and a bucket of fries on a pink tray.](../../assets/articles/best-market-stalls-london/stakehaus.jpg)
+
+*A steak sub and fries at Stakehaus, Seven Dials Market. Photo: [Tawfik Barakat](https://maps.google.com/maps/contrib/106991653015134157593) on Google Maps.*
 
 Steak and fries in a buttered sub roll, made with British beef and finished with peppercorn or a "wild cowboy" sauce, plus truffle and cheese fries and macaroni cheese on the side. Time Out ranks it eleventh of London's twelve best street food stops for a bavette it compares to fine dining. It began as a stall at Camden Market, where Secret London listed it, and now cooks in the banana warehouse at Seven Dials, a few minutes from Covent Garden station.
 

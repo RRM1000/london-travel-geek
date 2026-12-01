@@ -61,6 +61,10 @@ The darts, shuffleboard and crazy golf bars are in our [competitive socialising 
 
 *From £30 a head · King's Cross and Caledonian Road · 5 rooms*
 
+![A reception lounge with orange sofas, a fireplace and teal walls hung with framed pictures.](../../assets/articles/escape-rooms-london/cluequest-king-s-cross.jpg)
+
+*The lounge at clueQuest, Caledonian Road. Photo: [clueQuest - The Live Escape Game](https://maps.google.com/maps/contrib/111417775206204959823) on Google Maps.*
+
 *169–171 Caledonian Road, N1 0SL*
 
 A spy agency run by Mr Q against a villain called Professor BlackSheep, spread over five rooms in a building that also has meeting rooms and a garden patio. Nothing in the rooms is frightening, which is why it works for mixed groups.
@@ -87,6 +91,10 @@ Three rooms built inside **South Kentish Town, an Underground station closed sin
 
 *From £31 a head · Chancery Lane and Farringdon · 3 rooms plus an arcade*
 
+![A metal-panelled game room with a chair, control panels and screens showing a landscape.](../../assets/articles/escape-rooms-london/enigma-quests-holborn.jpg)
+
+*A game room at Enigma Quests, Fetter Lane. Photo: [Helen Ly](https://maps.google.com/maps/contrib/106884712752872233269) on Google Maps.*
+
 *86 Fetter Lane, EC4A 1EQ*
 
 Three rooms for teams of two to five and a second format, the **Escape Arcade**, with a bar and a pizzeria on site. Time Out's escape-room list, updated 19 August 2026, picks Enigma Quests as the best for families.
@@ -100,6 +108,10 @@ Three rooms for teams of two to five and a second format, the **Escape Arcade**,
 ### AIM, Aldgate
 
 *From £31 a head · Aldgate East · 5 rooms*
+
+![A brick and glass shopfront with an AIM sign and an Enter/Escape window graphic.](../../assets/articles/escape-rooms-london/aim-aldgate.jpg)
+
+*The entrance to AIM Escape Rooms, Goodman's Fields. Photo: [adam simpson](https://maps.google.com/maps/contrib/102238191567947256195) on Google Maps.*
 
 *Goodman's Fields, 8 Canter Way, E1 8PS*
 
@@ -160,6 +172,10 @@ A game on a reconstruction of the ship Sir Francis Drake sailed round the world 
 ### Omescape VR, Aldgate and Southbank
 
 *£33 to £40 a head · Whitechapel and Southwark · VR*
+
+![A railway-arch lobby with a white bar, stools and a taped play floor marked with symbols.](../../assets/articles/escape-rooms-london/omescape-vr-aldgate-and-southbank.jpg)
+
+*The lobby and play floor at Omescape VR, Scoresby Street. Photo: [Omescape VR Southbank](https://maps.google.com/maps/contrib/104172979501431755005) on Google Maps.*
 
 *1st Floor, 75 Greenfield Road, E1 1EJ, and Arch 85, Scoresby Street, SE1 0XN*
 

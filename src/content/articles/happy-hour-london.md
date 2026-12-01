@@ -55,6 +55,10 @@ For deals that are about eating rather than drinking, see [restaurant deals](/ar
 
 ### [Manzi's](https://manzis.co.uk/happy-hour/)
 
+![A dining room with green velvet curtains, round marble tables and banquettes under a decorated ceiling.](../../assets/articles/happy-hour-london/manzi-s.jpg)
+
+*Inside Manzi's, Bateman's Buildings, Soho. Photo: [David Simkins](https://maps.google.com/maps/contrib/101920568441465485158) on Google Maps.*
+
 - **When:** Daily 3–7pm, all day Sunday
 - **Deal:** Oysters £2 each or six for £9; martinis and long drinks £10
 - **Where:** Soho · Tottenham Court Road
@@ -143,6 +147,10 @@ A Brazilian steakhouse. The drinks prices apply in the bar and the restaurant; t
 
 ### [Shiro](https://shirosushi.co.uk/events/say-hello-to-shiro-hour/)
 
+![A sushi counter with chefs at work behind a display case of fish.](../../assets/articles/happy-hour-london/shiro.jpg)
+
+*The sushi counter at Shiro, Broadgate. Photo: [Shiro Sushi](https://maps.google.com/maps/contrib/108512887931329952298) on Google Maps.*
+
 - **When:** Monday to Saturday 3–7pm
 - **Deal:** 2-for-1 house wine, Prosecco and Asahi
 - **Where:** Broadgate Circle · Liverpool Street
@@ -166,6 +174,10 @@ A seafood restaurant with a raw bar on the rooftop of The Hoxton Southwark. Clos
 
 ### [The Walrus](https://www.thewalrusbarandhostel.co.uk/barpage1)
 
+![The brick corner building of The Walrus beside a railway bridge, with picnic tables outside.](../../assets/articles/happy-hour-london/the-walrus.jpg)
+
+*The Walrus, Westminster Bridge Road. Photo: [The Walrus Bar & Hostel](https://maps.google.com/maps/contrib/116232517305913781265) on Google Maps.*
+
 - **When:** Thursday to Saturday 5–9pm
 - **Deal:** Selected cocktails £6.50; four shooters £12
 - **Where:** Waterloo · Lambeth North
@@ -173,6 +185,10 @@ A seafood restaurant with a raw bar on the rooftop of The Hoxton Southwark. Clos
 The bar of a hostel on Westminster Bridge Road, and one of the few deals that runs on a Friday and Saturday night.
 
 ### [Belushi's](https://belushis.com/london-bridge)
+
+![A long bar with beer taps and signs for cocktails, gins and tequila.](../../assets/articles/happy-hour-london/belushi-s.jpg)
+
+*The bar at Belushi's, Borough High Street. Photo: [Belushi's London Bridge](https://maps.google.com/maps/contrib/101589955414048915624) on Google Maps.*
 
 - **When:** Monday to Friday 4–7pm
 - **Deal:** Almost every drink £5
@@ -185,6 +201,10 @@ On other nights there are £5 cocktails all day Monday and 2-for-1 cocktails fro
 ## Battersea, Victoria and Tottenham Court Road
 
 ### [Arcade Food Hall](https://www.arcade-london.com/whats-on)
+
+![An open bar facing food stalls with signs for Sitti, Mezze and Pitaa, under paper lanterns.](../../assets/articles/happy-hour-london/arcade-food-hall.jpg)
+
+*The bar and food stalls at Arcade Food Hall, New Oxford Street. Photo: [Arcade Tottenham Court Road](https://maps.google.com/maps/contrib/118296646987074127616) on Google Maps.*
 
 - **When:** Tottenham Court Road 5–7pm and 9pm to close; Battersea Sunday to Friday 3–8pm
 - **Deal:** Cocktails £8
@@ -225,6 +245,10 @@ The alcohol-free price makes it the one for a table where some aren't drinking.
 
 ### [Escocesa](https://www.escocesa.co.uk/menus)
 
+![Four breadcrumbed croquetas topped with orange sauce and herbs on a white plate.](../../assets/articles/happy-hour-london/escocesa.jpg)
+
+*Croquetas at Escocesa, Stoke Newington Church Street. Photo: [Bar Esteban](https://maps.google.com/maps/contrib/111760889308492855379) on Google Maps.*
+
 - **When:** Monday to Friday before 7pm; all day Sunday
 - **Deal:** Oysters half price
 - **Where:** Stoke Newington · Stoke Newington
@@ -233,6 +257,10 @@ Not on Mother's Day, Father's Day or bank holidays.
 
 ### [Hera](https://herarestaurant.co.uk/whats-on/)
 
+![A dining room with orange chairs and a large tree growing through the middle, beside tall windows.](../../assets/articles/happy-hour-london/hera.jpg)
+
+*Inside Hera, Arber Way, Stratford. Photo: [HERA](https://maps.google.com/maps/contrib/110912675195336532369) on Google Maps.*
+
 - **When:** Monday to Friday 4–7pm
 - **Deal:** Drinks from £6; cocktails and spritzes from £8
 - **Where:** Stratford · Stratford
@@ -240,6 +268,10 @@ Not on Mother's Day, Father's Day or bank holidays.
 Mahou, Prosecco, house spirits and wine, or an Aperol or Hugo spritz, on the terrace and at the bar of a Greek restaurant, with mezze to go with them.
 
 ### [Rick Stein, Barnes](https://rickstein.com/restaurants/rick-stein-barnes/)
+
+![A glass-roofed dining room with banquettes and an arched opening through to the river view.](../../assets/articles/happy-hour-london/rick-stein-barnes.jpg)
+
+*The riverside dining room at Rick Stein, Barnes. Photo: [Rick Stein, Barnes](https://maps.google.com/maps/contrib/102694557911973867545) on Google Maps.*
 
 - **When:** Daily 4–6pm
 - **Deal:** Oysters £2
@@ -329,6 +361,10 @@ No substitutions, and off on match days at Westfield Stratford.
 
 ### [Megan's](https://megans.co.uk/offers/)
 
+![A terrace with tables and string lights under an awning, looking along the Thames at dusk.](../../assets/articles/happy-hour-london/megan-s.jpg)
+
+*The terrace at Megan's, Battersea Power Station. Photo: [Pete Vieira-Manley](https://maps.google.com/maps/contrib/116979027087357683745) on Google Maps.*
+
 - **When:** Daily 5–7pm
 - **Deal:** Every cocktail £8
 - **Where:** All branches
@@ -336,6 +372,10 @@ No substitutions, and off on match days at Westfield Stratford.
 Seven days a week.
 
 ### [Simmons](https://www.simmonsbar.co.uk/event/happy-hour/)
+
+![The neon-signed frontage of Simmons on Wardour Street at night.](../../assets/articles/happy-hour-london/simmons.jpg)
+
+*Simmons, Wardour Street, Soho. Photo: [Simmons Bar](https://maps.google.com/maps/contrib/109346423792330920078) on Google Maps.*
 
 - **When:** Sunday to Friday 4–9pm, 3–8pm in the West End
 - **Deal:** 2-for-1 cocktails
@@ -345,6 +385,10 @@ Five hours of 2-for-1 cocktails, £2.50 spirit and mixer, £3 glasses of wine an
 
 ### [Be At One](https://www.beatone.co.uk/offers)
 
+![A bar room with turquoise banquettes, high stools and a red-lit ceiling.](../../assets/articles/happy-hour-london/be-at-one.jpg)
+
+*Inside Be At One, Russell Street. Photo: [Be At One - Russell Street](https://maps.google.com/maps/contrib/114564709979700038628) on Google Maps.*
+
 - **When:** Daily, hours vary by bar
 - **Deal:** 2-for-1 cocktails
 - **Where:** All bars
@@ -353,6 +397,10 @@ Also £6 pints, £5 spirit and mixer and £4 chips and dips. The hours differ fr
 
 ### [MEATliquor](https://meatliquor.com/deals/)
 
+![A tray of burgers, wings and fries on MEATliquor-branded paper beside a drink.](../../assets/articles/happy-hour-london/meatliquor.jpg)
+
+*Burgers and fries at MEATliquor. Photo: [Monika Nazarczuk](https://maps.google.com/maps/contrib/114803063718506770275) on Google Maps.*
+
 - **When:** Monday to Friday 4–7pm
 - **Deal:** Harbour Brewing pints and house wines £5
 - **Where:** All branches
@@ -360,6 +408,10 @@ Also £6 pints, £5 spirit and mixer and £4 chips and dips. The hours differ fr
 A burger chain.
 
 ### [The Real Greek](https://www.therealgreek.com/offers/)
+
+![A long dining room with wooden tables along a row of tall windows.](../../assets/articles/happy-hour-london/the-real-greek.jpg)
+
+*Inside The Real Greek, Long Acre. Photo: [The Real Greek](https://maps.google.com/maps/contrib/117856062269088297010) on Google Maps.*
 
 - **When:** Daily 3–6pm
 - **Deal:** Two glasses of Greek sangria £8.50
@@ -379,6 +431,10 @@ You need the Hall Pass app to unlock either. The £5 pints are at Paddington, Ox
 *Market Halls Paddington.*
 
 ### [Dishoom](https://www.dishoom.com/menu/lunch-set-menu/)
+
+![A dining room with rattan chairs, patterned floor tiles and a wall of framed newspaper cuttings.](../../assets/articles/happy-hour-london/dishoom.jpg)
+
+*Inside Dishoom, Upper St Martin's Lane. Photo: [Dishoom Covent Garden](https://maps.google.com/maps/contrib/113947709142053340285) on Google Maps.*
 
 - **When:** Nightly after 9.30pm, until 30 November 2026
 - **Deal:** Dishoom Margarita, Chai Caffè Martini or Sober Negroni £5
@@ -405,17 +461,29 @@ At the bar only, so take a stool rather than a table.
 
 ### [Frankie & Benny's](https://www.frankieandbennys.com/offers)
 
+![A diner-style room with dark green booths, red-and-cream banquettes and a bar behind.](../../assets/articles/happy-hour-london/frankie-and-benny-s.jpg)
+
+*Inside Frankie & Benny's, Strand. Photo: [Jason Boechler](https://maps.google.com/maps/contrib/103126103168901694503) on Google Maps.*
+
 - **When:** Daily, all day
 - **Deal:** Two cocktails £12
 - **Where:** All branches
 
 ### [Turtle Bay](https://turtlebay.co.uk/)
 
+![A dining room with timber beams, rattan lamps and long tables beside tall windows.](../../assets/articles/happy-hour-london/turtle-bay.jpg)
+
+*Inside Turtle Bay, Jamestown Road, Camden. Photo: [Turtle Bay Camden](https://maps.google.com/maps/contrib/113812926885273341833) on Google Maps.*
+
 - **When:** Daily, all day
 - **Deal:** 2-for-1 cocktails
 - **Where:** All branches
 
 ### [TGI Fridays](https://www.tgifridays.co.uk/)
+
+![A dining room with tan banquettes and a red sign reading In here it's always Friday.](../../assets/articles/happy-hour-london/tgi-fridays.jpg)
+
+*Inside TGI Fridays, The O2. Photo: [Dave Beckers](https://maps.google.com/maps/contrib/113736914626988476253) on Google Maps.*
 
 - **When:** Daily, all day
 - **Deal:** 2-for-1 cocktails and mocktails

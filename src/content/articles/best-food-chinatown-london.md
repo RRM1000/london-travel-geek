@@ -69,6 +69,10 @@ faq:
 
 *£ · 4–6 Old Compton Street · no bookings at this branch · [the venue's site](https://noodleinn.com/locations/)*
 
+![The timber shopfront of Noodle Inn on Old Compton Street with a row of red lanterns and a Biang Biang Mian sign.](../../assets/articles/best-food-chinatown-london/noodle-inn.jpg)
+
+*Noodle Inn, Old Compton Street. Photo: [Joe](https://maps.google.com/maps/contrib/100866946402515829088) on Google Maps.*
+
 **The hand-pulled noodle shop that went viral**, on the corner of Old Compton Street and Charing Cross Road, two minutes from Gerrard Street. Chefs stretch the dough in an open kitchen, and the noodles are made from flour, water and salt.
 
 Order the **biang biang noodles**: belt-wide ribbons dressed in chilli oil, garlic, cumin and Sichuan pepper. Grace Dent's review in the *Guardian* (November 2024) found the queue forming at 11.25am for a noon opening, and put the bill at about £20 a head before drinks. It is a canteen: order, eat, leave.
@@ -106,6 +110,10 @@ Order **beef brisket noodle soup**, or noodles with **crispy pork belly**. The m
 ### Noodle & Beer
 
 *££ · 27 Wardour Street · open until 4am Thursday to Saturday · [book a table](https://www.noodleandbeer.com/reservations)*
+
+![Two bowls of noodles topped with chilli beef and a glass of beer on a marble counter.](../../assets/articles/best-food-chinatown-london/noodle-and-beer.jpg)
+
+*Noodles and beer at Noodle & Beer, Wardour Street. Photo: [Janice Leong](https://maps.google.com/maps/contrib/102974243371151816398) on Google Maps.*
 
 **Chongqing-style noodles over two floors on Wardour Street**, from the team behind the Spitalfields original. The menu is halal.
 
@@ -179,6 +187,10 @@ Our [dim sum guide](/articles/best-dim-sum-london/) compares these with the rest
 
 *££ · 20 Gerrard Street · dim sum all day · [book a table](https://plumvalley.co.uk/reservations/)*
 
+![The black-fronted Plum Valley on Gerrard Street with diners at tables outside.](../../assets/articles/best-food-chinatown-london/plum-valley.jpg)
+
+*Plum Valley, Gerrard Street. Photo: [Plum Valley](https://maps.google.com/maps/contrib/114719608620651349732) on Google Maps.*
+
 A **family-run Gerrard Street room** with dark wood, low lighting and tablecloths, serving **dim sum all day**, until an hour before closing.
 
 **Har gau and siu mai** are £6.10. On weekdays from noon to 3pm, the **lunch combo** of dim sum with rice or noodles is £15.80 a head.
@@ -188,6 +200,10 @@ A **family-run Gerrard Street room** with dark wood, low lighting and tablecloth
 ### Joy King Lau
 
 *££ · 3 Leicester Street · [book a table](https://joykinglau.co.uk/reservation/)*
+
+![Five bamboo steamers of dim sum on a white table.](../../assets/articles/best-food-chinatown-london/joy-king-lau.jpg)
+
+*Dim sum at Joy King Lau, Leicester Street. Photo: [Pat Nguyen](https://maps.google.com/maps/contrib/113109973192892065265) on Google Maps.*
 
 **Cantonese since 1977**, just off Leicester Square, with a long dim sum list at around **£6 a basket**.
 
@@ -216,6 +232,10 @@ Order the **xiao long bao**, Shanghainese soup dumplings, including a spicy pork
 ### Kawan
 
 *££ · 12 Macclesfield Street · walk-in only · [the venue's site](https://www.kawanlondon.co.uk/)*
+
+![A dining room with white tables, red chairs and illuminated signs hanging from the ceiling.](../../assets/articles/best-food-chinatown-london/kawan.jpg)
+
+*Inside Kawan, Macclesfield Street. Photo: [Sunil Newatia](https://maps.google.com/maps/contrib/108079226667636203365) on Google Maps.*
 
 **Uncle Roger's restaurant.** Nigel Ng, the comedian whose Uncle Roger character went viral reviewing other people's fried rice, opened Kawan in Chinatown in 2026. It is a bright two-floor room, with plates printed "leftovers still better than your cooking".
 
@@ -279,6 +299,10 @@ Our [hot pot guide](/articles/best-hot-pot-london/) explains how ordering works 
 
 *££ · 46 Gerrard Street · books by phone · [the venue's site](https://realbeijngfoodhouse.com/)*
 
+![A brass charcoal hot pot steaming on a table among plates of sliced meat, mushrooms and sauces.](../../assets/articles/best-food-chinatown-london/real-beijing-food-house.jpg)
+
+*The charcoal copper hot pot at Real Beijing Food House, Gerrard Street. Photo: [Real Beijing Food House](https://maps.google.com/maps/contrib/114907803565208561239) on Google Maps.*
+
 **Two restaurants in one building.** Downstairs is a northern Chinese menu for sharing. Upstairs is **all-you-can-eat hot pot**, including the Beijing **charcoal copper pot** with thinly sliced lamb, dipped in sesame sauce rather than chilli oil.
 
 **Book by phone on 020 7287 2818**, and say which floor you want. It has halal options.
@@ -286,6 +310,10 @@ Our [hot pot guide](/articles/best-hot-pot-london/) explains how ordering works 
 ### Leong's Legend
 
 *££ · 39 Gerrard Street · [the venue's site](https://chinatown.co.uk/en/brands/leong-s-legend/)*
+
+![Steamers of har gau and soup dumplings beside a bowl of congee.](../../assets/articles/best-food-chinatown-london/leong-s-legend.jpg)
+
+*Dim sum and congee at Leong's Legend, Gerrard Street. Photo: [Foodprints](https://maps.google.com/maps/contrib/108682295088839321358) on Google Maps.*
 
 **Taiwanese cooking** in a lantern-lit room. The basement is where Ronnie Scott's jazz club opened in 1959.
 
@@ -329,6 +357,10 @@ Order an **egg tart** warm from the tray and a **bolo bao**, the sugar-crusted "
 
 *£ · 14 Little Newport Street · queue, takeaway*
 
+![The yellow and red shopfront of Good Friend, with customers outside.](../../assets/articles/best-food-chinatown-london/good-friend.jpg)
+
+*Good Friend, Little Newport Street. Photo: [Paul Mendes](https://maps.google.com/maps/contrib/109292221365962740931) on Google Maps.*
+
 **Taiwanese fried chicken from a yellow shopfront** a minute from Leicester Square.
 
 **Popcorn chicken** is the order, shaken with one of eleven seasonings; plum and chilli is the popular one. The menu also has a flattened whole crispy chicken breast.
@@ -369,6 +401,10 @@ Order a **bilog**: a toasted milk bun stuffed with ice cream. **Ube runs out**, 
 
 *£ · first floor, 3 Macclesfield Street*
 
+![A glass bowl of mango, red bean, taro ice cream and jelly dessert.](../../assets/articles/best-food-chinatown-london/candy-cafe.jpg)
+
+*A mango dessert at Candy Café, Macclesfield Street. Photo: [Candy Cafe](https://maps.google.com/maps/contrib/117104856690251398532) on Google Maps.*
+
 A long-standing family dessert café **up a flight of stairs** on Macclesfield Street, easy to walk past.
 
 Order a **mango dessert** or **tang yuan**, sticky rice balls in hot ginger soup. Brick toast, waffles, bubble tea and noodle bowls are on the menu too, and there is a private karaoke room for up to seven.
@@ -379,6 +415,10 @@ Order a **mango dessert** or **tang yuan**, sticky rice balls in hot ginger soup
 
 *£ · 33 Newport Court · walk-in*
 
+![A cup of matcha soft serve with a wafer beside a matcha bubble tea.](../../assets/articles/best-food-chinatown-london/tsujiri.jpg)
+
+*Matcha soft serve and a matcha drink at Tsujiri, Newport Court. Photo: [P](https://maps.google.com/maps/contrib/115274068120614549362) on Google Maps.*
+
 A **Japanese matcha parlour**: soft serve, sundaes and matcha drinks.
 
 Order the **matcha soft serve**.
@@ -388,6 +428,10 @@ Order the **matcha soft serve**.
 ### Kova
 
 *£ · 20A Newport Court · walk-in*
+
+![A slice of chocolate crêpe cake on a white plate beside a Kova napkin.](../../assets/articles/best-food-chinatown-london/kova.jpg)
+
+*Chocolate crêpe cake at Kova Patisserie. Photo: [SAM](https://maps.google.com/maps/contrib/100257755288305709780) on Google Maps.*
 
 **Japanese and French patisserie** with bubble tea, a few doors from Tsujiri.
 
@@ -422,6 +466,10 @@ Order the **tom yam mama noodles** with squid, pork and prawns, and **chicken sk
 ### Loon Fung
 
 *£ · 42–44 Gerrard Street · 10am to 9pm daily · [the venue's site](https://www.loonfung.co.uk/new-stores)*
+
+![The red Loon Fung supermarket frontage on Gerrard Street with deliveries being unloaded.](../../assets/articles/best-food-chinatown-london/loon-fung.jpg)
+
+*Loon Fung supermarket, Gerrard Street. Photo: [Loon Fung Chinatown](https://maps.google.com/maps/contrib/105181411112613127619) on Google Maps.*
 
 **The big Chinese supermarket on Gerrard Street**: noodles, sauces, frozen dumplings and dim sum, snacks and teas to take home.
 
