@@ -6,7 +6,8 @@ heroImage: "../../assets/articles/best-street-food-london/camden-market-food-sta
 heroImageAlt: "Shoppers walking past the Mamma Focaccia and Yorkshire Burrito stalls in Camden Market's West Yard under a blue sky"
 publishedAt: 2026-11-21
 updatedAt: 2026-12-01
-reviewBy: 2027-02-21
+reviewBy: 2027-01-05
+lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -54,23 +55,23 @@ These are the individual traders, not the markets. Every stall below is ranked b
 
 *Kappacasein Dairy, Stoney Street, Borough Market. Photo: [Erwin Boogert](https://maps.google.com/maps/contrib/116582231268051415167) on Google Maps.*
 
-A cheese toastie of cheddar, Comté and raclette cheese with leeks and onions, or raclette melted over baby new potatoes with black pepper and cornichons. Both are **£8**, and the London Raclette is Kappacasein's own cheese, made in Bermondsey. It is a stand-up counter on Stoney Street, and The Infatuation calls the toastie "a thing of beauty". **It trades only Thursday and Friday (10am to 5pm) and Saturday (9am to 5pm)**, so a Tuesday visit to Borough finds the shutter down.
+A cheese toastie of mixed cheeses, mostly Montgomery's cheddar, between two slices of sourdough with onions and leek, or raclette melted and scraped over baby new potatoes with black pepper and cornichons. Both are **£8**, and the London Raclette is Kappacasein's own cheese, made in Bermondsey. The Infatuation calls the toastie "a thing of beauty". **It trades only Thursday and Friday (10am to 5pm) and Saturday (9am to 5pm)**, so a Tuesday visit to Borough finds the shutter down.
 
 ### Oshpaz
 
-*£ · Seven Dials Market, Covent Garden, and Mercato Metropolitano, Elephant & Castle · British Street Food Awards 2025: People's Choice and Best Vegetarian · [Seven Dials Market listing](https://www.sevendialsmarket.com/vendors/oshpaz-dumplings/)*
+*£ · Seven Dials Market, Covent Garden · British Street Food Awards 2025: People's Choice and Best Vegetarian · [Seven Dials Market listing](https://www.sevendialsmarket.com/vendors/oshpaz-dumplings/)*
 
 ![Customers ordering at the Oshpaz Dumplings counter inside Seven Dials Market](../../assets/articles/best-market-stalls-london/oshpaz.jpg)
 
 *Oshpaz Dumplings at Seven Dials Market.*
 
-Uzbek cooking from Muzaffar Sadykov: steamed manty dumplings, plov rice bowls and shashlik kebabs. The steamed dumplings won Best Vegetarian at the 2025 British Street Food Awards, and the public vote at the same final put Oshpaz first for People's Choice. At Seven Dials it is a counter inside the converted banana warehouse, among more than 20 food traders. **Mercato Metropolitano at Elephant & Castle closes at the end of 2026**, so Seven Dials is the branch to plan around.
+Uzbek cooking from Muzaffar Sadykov: steamed manty dumplings, plov rice bowls and shashlik kebabs. The steamed dumplings won Best Vegetarian at the 2025 British Street Food Awards, and the public vote at the same final put Oshpaz first for People's Choice. At Seven Dials it has a permanent spot in the market's Banana Warehouse, among the other food traders.
 
 ### Joy & Gladness
 
 *£ · Lower Marsh Market, Waterloo · Monday to Wednesday, lunchtime · British Street Food Awards 2026: People's Choice and Spice Award · [Lower Marsh Market listing](https://www.lowermarshmarket.com/current-traders/joy-%26-gladness)*
 
-Jamaican cooking from Chef Bigga, and the stall that won the public vote at the 2026 British Street Food Awards in Sheffield, adding the Spice Award for a slow-cooked, heavily seasoned goat curry. Lower Marsh Market is a weekday lunchtime street market a few minutes' walk from Waterloo station. **Joy & Gladness trades Monday to Wednesday only**, and the market runs from 11am to 3pm and is closed at weekends.
+Jamaican cooking from Chef Bigga, and the stall that won the public vote at the 2026 British Street Food Awards in Sheffield, adding the Spice Award for a slow-cooked, heavily seasoned goat curry. Lower Marsh Market is a weekday lunchtime street market a few minutes' walk from Waterloo station. **Joy & Gladness trades Monday to Wednesday only**, and the market runs from 11am to 3pm and is closed at weekends. It closes for the festive period from 25 December and reopens on 4 January.
 
 ### JUMA
 
@@ -92,7 +93,7 @@ The densest run of named traders in London. Borough Market is open every day, 10
 
 *Richard Haward's Oysters at Borough Market.*
 
-Oysters shucked to order: rocks, Colchester natives and cherrystone clams, picked from the tray at the counter. There are a few seats, and The Infatuation suggests a chilled glass of wine with them. Mark Wiens's June 2026 film spent £41 on a plate of them. **Walk-in only.** Open Tuesday to Friday 10am to 5pm, Saturday from 9am and Sunday to 4pm.
+Oysters shucked to order: rocks, natives and cherrystone clams, picked from the tray at the counter. There are a few seats, and The Infatuation suggests a chilled glass of wine with them. Mark Wiens's June 2026 film spent £41 on a plate of them. **Walk-in only.** Open Tuesday to Friday 10am to 5pm, Saturday from 9am and Sunday to 4pm.
 
 ### Bread Ahead
 
@@ -116,19 +117,19 @@ Slow-roast pork sandwiches in doorstop-sized ciabatta. Mark Wiens orders "The Be
 
 ### Gourmet Goat
 
-*£ · 41 Rochester Walk · Tuesday to Sunday · Cited by 3 sources · [gourmetgoat.co.uk](https://www.gourmetgoat.co.uk/menu)*
+*£ · Rochester Walk · Tuesday to Sunday · Cited by 3 sources · [gourmetgoat.co.uk](https://www.gourmetgoat.co.uk/menu)*
 
 Cypriot street food made with kid goat and rose veal. The order the sources agree on is the kid goat kofta wrap with chilli salsa, **£10.80**; Visit London prefers the slow-roast rose veal salad bowl at the same price, and halloumi fries are £6.90. Chicken (£9.90), halloumi and vegan wraps are cheaper. It is a counter on Rochester Walk. Open Tuesday to Friday 9am to 4.30pm, Saturday to 5pm and Sunday to 4pm.
 
 ### Gujarati Rasoi
 
-*£ · Borough Market, and Broadway Market on Saturdays · Cited by 3 sources · [Borough Market listing](https://boroughmarket.org.uk/traders/gujarati-rasoi/)*
+*£ · Borough Market Kitchen · Tuesday to Sunday · Cited by 3 sources · [Gujarati Rasoi](http://gujaratirasoi.co.uk/pages/markets)*
 
 ![A heated glass cabinet of fried snacks on the Gujarati Rasoi stall in Borough Market](../../assets/articles/best-market-stalls-london/gujarati-rasoi.jpg)
 
 *Gujarati Rasoi.*
 
-Vegetarian food from Gujarat: vegetable samosas, a thali of the day's vegetarian and vegan curries, papdi chaat (crisp wafers under yoghurt, chutney and chickpeas) and pau bhaji, a spiced vegetable mash with buttered rolls. Resy and The Infatuation both send readers to it at Borough, and Secret London lists it among Broadway Market's stalls in Hackney. Broadway Market trades only at weekends, so on a weekday Borough is the place to find it.
+Vegetarian food from Gujarat: vegetable samosas, a thali of the day's vegetarian and vegan curries, papdi chaat (crisp wafers under yoghurt, chutney and chickpeas) and pau bhaji, a spiced vegetable mash with buttered rolls. Resy and The Infatuation both send readers to it at Borough. Its own site says the stall is open Tuesday to Sunday and closed on Mondays.
 
 ### Horn OK Please
 
@@ -148,7 +149,7 @@ Indian vegetarian street food, best known for the moong dal dosa: a crisp lentil
 
 *Empanadas at Porteña, Stoney Street. Photo: [Salvatore La Sala](https://maps.google.com/maps/contrib/103091408807660031918) on Google Maps.*
 
-Argentine empanadas: beef, chicken, chorizo, ham and cheese, and a vegetable one. Resy calls the empanada one of the world's best handheld snacks, and The Infatuation calls stopping for a few "essential". It is a walk-up counter on Stoney Street with no seats and no bookings. It keeps the market's longest hours, to 10pm Tuesday to Saturday, so it is one of the few stalls still serving after the market closes; Sunday is 9am to 4pm.
+Argentine empanadas: beef, chicken, ham and cheese, cheese and onion, spinach and ricotta, and a vegan one. Resy calls the empanada one of the world's best handheld snacks, and The Infatuation calls stopping for a few "essential". It is a walk-up counter on Stoney Street with no bookings. Its own site gives 9am to 10pm Tuesday to Saturday, later than the market itself, and 9am to 4pm on Sunday.
 
 ### Shuk
 
@@ -178,7 +179,7 @@ Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops:
 
 *La Tua Pasta, Borough Market. Photo: [Nicolas Gerzenstein](https://maps.google.com/maps/contrib/114559455128615924110) on Google Maps.*
 
-Hot handmade pasta and gnocchi from a business Francesco and Caroline Boggian started in London in 2006, cooked at the counter while you watch, as Visit London points out. The tortelloni were £11 in Mark Wiens's June 2026 visit. It also sells fresh pasta to take home, and its stall at Broadway Market in Hackney trades at weekends.
+Hot handmade pasta and gnocchi from a business Francesco and Caroline Boggian started in London in 2006, cooked at the counter while you watch, as Visit London points out. The tortelloni were £11 in Mark Wiens's June 2026 visit. The Borough stall is in Borough Market Kitchen, takeaway with a communal seating area, and also sells fresh pasta to take home. Its Broadway Market stall in Hackney trades on Saturdays only, 9am to 4pm.
 
 ### Gelateria 3Bis
 
@@ -208,8 +209,8 @@ A butcher's shop whose sausage roll is the thing to eat on the spot (£7 in June
 
 | Stall | What to order | Cited by | What it is |
 | --- | --- | --- | --- |
-| [Monmouth Coffee Company](https://boroughmarket.org.uk/traders/monmouth-coffee-company/) | filter coffee by the cup | 3 sources | A specialist roaster and café; The Good Food Guide says it is "renowned for good reason". |
-| [The Colombian Coffee Company](https://boroughmarket.org.uk/traders/the-colombian-coffee-company/) | the hot chocolate | 2 sources | A Colombian coffee stall whose hot chocolate is raw cocoa whisked by hand with a wooden molinillo, which The Good Food Guide singles out. |
+| [Monmouth Coffee Company](https://boroughmarket.org.uk/traders/monmouth-coffee-company/) | filter coffee by the cup | 3 sources | A specialist roaster and café on Park Street, open Monday to Saturday 7.30am to 6pm, closed Sunday and card payments only; The Good Food Guide says it is "renowned for good reason". |
+| [The Colombian Coffee Company](https://boroughmarket.org.uk/traders/the-colombian-coffee-company/) | the hot chocolate | 2 sources | A Colombian coffee stall in the Green Market, open Tuesday to Sunday, whose hot chocolate is raw cocoa whisked by hand with a wooden molinillo, which The Good Food Guide singles out. |
 
 ---
 
@@ -283,7 +284,7 @@ Fresh-cut chips fried to order in large boxes, then loaded with sauces, spices, 
 
 *Yorkshire Burrito, Camden Market.*
 
-A Sunday roast rolled inside a giant Yorkshire pudding: a choice of beef, chicken or cauliflower cheese, with roast potatoes and stuffing, and a pot of gravy on the side. Secret London's verdict is "It's a Yorkshire pudding. Rolled up like a burrito." It is a black-and-pink stall in West Yard, open 11am to 6pm Monday to Thursday and to 7pm Friday to Sunday, with a second counter at BOXPARK Camden on the High Street.
+A Sunday roast rolled inside a giant Yorkshire pudding: a choice of beef, chicken or cauliflower cheese, with roast potatoes and stuffing, and a pot of gravy on the side. Secret London's verdict is "It's a Yorkshire pudding. Rolled up like a burrito." The West Yard stall is open daily 11.30am to 8pm, to 8.30pm on Thursday, Saturday and Sunday, and there is a second counter at BOXPARK Camden on the High Street.
 
 ### The Mac Factory
 
@@ -293,7 +294,7 @@ A Sunday roast rolled inside a giant Yorkshire pudding: a choice of beef, chicke
 
 *The Mac Factory.*
 
-Macaroni cheese and nothing else, in six versions including the Nostalgic and a Lobster Mac. Secret London lists it in its Camden guide and Only Scrans closes its Camden food film with it. It is a small walk-up counter, open every day with the rest of Camden's food traders.
+Macaroni cheese and nothing else, in several versions including the Nostalgic Classic, a pesto mac and the Truffled Shroom. Secret London lists it in its Camden guide and Only Scrans closes its Camden food film with it. It is a walk-up counter in West Yard, open 11am to 6pm Monday to Thursday and to 7pm Friday to Sunday.
 
 ---
 
@@ -317,7 +318,7 @@ Chinese dumplings, with the prawn wontons in chilli oil the dish DesignMyNight's
 
 *A steak sub and fries at Stakehaus, Seven Dials Market. Photo: [Tawfik Barakat](https://maps.google.com/maps/contrib/106991653015134157593) on Google Maps.*
 
-Steak and fries in a buttered sub roll, made with British beef and finished with peppercorn or a "wild cowboy" sauce, plus truffle and cheese fries and macaroni cheese on the side. Time Out ranks it eleventh of London's twelve best street food stops for a bavette it compares to fine dining. It began as a stall at Camden Market, where Secret London listed it, and now cooks in the banana warehouse at Seven Dials, a few minutes from Covent Garden station.
+Steak in a buttered sub roll, made with British beef and finished with peppercorn or a "wild cowboy" sauce, with a side of fries. Time Out ranks it eleventh of London's twelve best street food stops for a bavette it compares to fine dining. It cooks in the Banana Warehouse at Seven Dials Market, a few minutes from Covent Garden station.
 
 ---
 
