@@ -65,7 +65,6 @@ You can sit in a 1667 cellar off Fleet Street, a Thames pub that has traded for 
 | **Westminster** | The Cinnamon Club |
 | **Clerkenwell** | Sessions Arts Club |
 | **Canary Wharf** | The Ledger Building |
-| **Chelsea & Barnes** | The Fox & Pheasant, The Bull's Head |
 
 ---
 

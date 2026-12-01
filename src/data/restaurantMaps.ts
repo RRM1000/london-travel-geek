@@ -3934,15 +3934,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       articleAnchor: "#turners-old-star-wapping",
     },
     {
-      name: "The Bull's Head",
-      area: "Barnes",
-      price: "££",
-      station: "Barnes Bridge",
-      latitude: 51.47445,
-      longitude: -0.25057,
-      type: "editorial",
-    },
-    {
       name: "The Grapes",
       area: "Limehouse",
       price: "££",
@@ -3951,15 +3942,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       longitude: -0.032987,
       type: "editorial",
       articleAnchor: "#the-grapes-limehouse",
-    },
-    {
-      name: "The Fox & Pheasant",
-      area: "Chelsea",
-      price: "££",
-      station: "Fulham Broadway",
-      latitude: 51.48207,
-      longitude: -0.188017,
-      type: "editorial",
     },
     {
       name: "The Crosse Keys",
