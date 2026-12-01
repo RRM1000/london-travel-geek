@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-sports-bars-london/greenwood-victoria.jpg
 heroImageAlt: "The Greenwood sports pub entrance and terrace under green awnings in Victoria"
 publishedAt: 2026-11-22
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -47,7 +48,7 @@ faq:
 * **Book online, and name your match:** Sport London's six pubs, BOX Piccadilly, Big Penny Social, Brigadiers, Bloodsports and The Side Hustle. At Famous Three Kings put your game in the Special Requests box; at Pub on the Park choose the sports booking type, or you won't be in view of a screen.
 * **Buy a ticket:** Boxpark sells entry to big screenings through Eventbrite, with no refunds.
 * **Walk in:** Café Kick takes no bookings and is small, so arrive early. Bloodsports keeps space for walk-ins but recommends booking for big fixtures.
-* **Watch the hours:** Vinegar Yard opens Wednesday to Saturday only, and Brigadiers closes between 2.45pm and 5pm Monday to Wednesday.
+* **Watch the hours:** Flat Iron Square is closed on Mondays and Vinegar Yard on Sundays and Mondays. Brigadiers is closed on Sundays and between 2.45pm and 5pm Monday to Wednesday.
 
 ---
 
@@ -77,12 +78,12 @@ BOX Piccadilly and Bloodsports, both opened since 2025, have their entries under
 
 Sport London runs six sports pubs with the same set-up: big screens, a fixtures list on its site, and online booking by match. The NFL lists all six as official UK watch-party bars, and Sport London's own pages list the NFL, F1, cricket (the Ashes, the T20 Blast) and AFL, with "surround sound" for the Aussie rules.
 
-- **Greenwood**, 170 Victoria Street, SW1E 5LB · Cited by 7 sources · 30-plus HD screens and a 150-inch LED wall over two floors, matches shown with the sound on; open Monday to Saturday 11am to midnight. Londonist warns it "gets fearsomely busy on big match days".
-- **Beechwood**, 1A Principal Place, Worship Street, Shoreditch, EC2A 2FA · Cited by 4 sources · #31 of 42, Time Out football pubs · a terrace as well as the screens inside.
-- **Westwood**, Westfield London, Ariel Way, W12 7HB · Cited by 3 sources · a 145-inch LED wall and a terrace.
-- **Redwood**, London Bridge Station, SE1 9SP · Cited by 3 sources · a 145-inch LED wall and a terrace, inside the station.
-- **Goldwood**, 30–32 Old Jewry, Bank, EC2R 8DQ · Cited by 2 sources.
-- **Broadwood**, 25 Old Broad Street, Liverpool Street, EC2N 1HN · Cited by 1 source · "full sound for key fixtures".
+- **Greenwood**, 170 Victoria Street, SW1E 5LB · Cited by 7 sources · 30-plus HD screens and a 150-inch LED wall over two floors, matches shown with the sound on; open 11am to midnight Monday to Saturday and 11am to 11pm on Sunday. Londonist warns it "gets fearsomely busy on big match days".
+- **Beechwood**, 1A Principal Place, Worship Street, Shoreditch, EC2A 2FA · Cited by 4 sources · #31 of 42, Time Out football pubs · a terrace as well as the screens inside; open 11am to 11pm Monday to Saturday.
+- **Westwood**, Westfield London, Ariel Way, W12 7HB · Cited by 3 sources · a 145-inch LED wall and a terrace; closes at 10pm on Saturdays.
+- **Redwood**, London Bridge Station, SE1 9SP · Cited by 3 sources · a 145-inch LED wall and a terrace, inside the station; open until midnight Monday to Saturday.
+- **Goldwood**, 30–32 Old Jewry, Bank, EC2R 8DQ · Cited by 2 sources · open until 1am Wednesday to Friday.
+- **Broadwood**, 25 Old Broad Street, Liverpool Street, EC2N 1HN · Cited by 1 source · "full sound for key fixtures"; it closes at 10pm on Saturdays.
 
 ### Big Penny Social, Walthamstow — a beer hall for 700
 
@@ -104,19 +105,19 @@ It closes at 8pm on Sundays, so a Sunday evening kick-off is out; it is open 12p
 
 *Brigadiers, Bloomberg Arcade.*
 
-An Indian barbecue restaurant that doubles as a sports bar: private rooms for 6 to 25 with their own screens and self-pour beer taps, and a partly covered terrace with screens. On Saturdays a sports menu runs from 12pm to 4pm. Time Out sent darts fans here, the Evening Standard sent rugby and World Cup fans, and The Infatuation lists it for big groups.
+An Indian barbecue restaurant that doubles as a sports bar: private rooms for 6 to 25 with their own screens and self-pour beer taps, and a partly covered, partly heated terrace for 28. On Saturdays a two-course sports menu (£38 a head) runs from 12pm to 4pm, with two hours of free-flowing beer or cocktails as an add-on. Time Out sent darts fans here, the Evening Standard sent rugby and World Cup fans, and The Infatuation lists it for big groups.
 
-It closes between 2.45pm and 5pm Monday to Wednesday, so check a weekday kick-off against the hours.
+It is closed on Sundays and between 2.45pm and 5pm Monday to Wednesday, so check a kick-off against the hours.
 
 ### Belushi's London Bridge — the Dugout
 
-*161–165 Borough High Street, SE1 · Cited by 7 sources · #41 of 42, Time Out football pubs · [Belushi's site](https://belushis.com/london-bridge)*
+*161–165 Borough High Street, SE1 1HR · Cited by 7 sources · #41 of 42, Time Out football pubs · [Belushi's site](https://belushis.com/london-bridge)*
 
 ![The bar counter at Belushi's, with beer taps and painted signs on white tiles](../../assets/articles/best-sports-bars-london/belushis-dugout-london-bridge.jpg)
 
 *Belushi's.*
 
-A bar chain with branches across London; the London Bridge site has the Dugout, a basement sports room seating 125 (250 standing) with multiple screens and two large projectors. It is open until 2am Sunday to Thursday and 3am on Fridays and Saturdays, the latest of any bar here. Londonist's tip: "They're strict with IDs, so bring one."
+A bar chain with branches across London; the London Bridge site has the Dugout, a sports room for up to 300 guests, with HD screens and projectors, surround sound and a DJ booth. It is open until 2am Sunday to Thursday and 3am on Fridays and Saturdays, the latest of any bar here. Happy hour is 4pm to 7pm Monday to Friday, with almost all drinks at £5. Londonist's tip: "They're strict with IDs, so bring one."
 
 ### Boxpark Shoreditch, Wembley and Croydon — ticketed screenings
 
@@ -128,7 +129,7 @@ A bar chain with branches across London; the London Bridge site has the Dugout, 
 
 Food halls built from shipping containers, with big screens over communal tables. Boxpark sells entry tickets for its big screenings through Eventbrite, marks each fixture "Sound on", and shows football, rugby, F1, NFL and boxing. The Evening Standard calls it "the first point of call for many football fans in London"; Boxpark Wembley sits a few hundred feet from the stadium.
 
-Tickets are non-refundable, and Shoreditch takes table bookings only for six or more.
+Tickets are non-refundable.
 
 ### The Faltering Fullback, Finsbury Park — the Irish pub both Time Out lists rank second
 
@@ -138,7 +139,7 @@ Tickets are non-refundable, and Shoreditch takes table bookings only for six or 
 
 *The Faltering Fullback, Finsbury Park.*
 
-A family-run Irish pub on a residential side street off Stroud Green Road, its front covered in vines. Inside it is "cluttered with gimcrack and TVs" (Londonist); out back is a garden on several levels with outdoor screens, and a room called the Sin Bin. The kitchen serves Thai food. It is a regular stop on Arsenal matchday crawls, filmed by the YouTube channel Hannah and Martin on the Globe, and the home pub of London's Limerick GAA community.
+A family-run Irish pub on a residential side street off Stroud Green Road, its front covered in vines. Inside it is "cluttered with gimcrack and TVs" (Londonist); out back is a garden on several levels with outdoor screens, and a room called the Sin Bin. The kitchen serves Thai food, from 5pm to 10pm Monday to Friday and from 2pm at weekends. It is a regular stop on Arsenal matchday crawls, filmed by the YouTube channel Hannah and Martin on the Globe, and the home pub of London's Limerick GAA community.
 
 ### Flat Iron Square, London Bridge — screens inside and out
 
@@ -148,7 +149,7 @@ A family-run Irish pub on a residential side street off Stroud Green Road, its f
 
 *Flat Iron Square, London Bridge.*
 
-A yard of railway arches and street-food stalls under the Shard that calls itself "London's home of sport", with a large heated outdoor screen. Londonist counts 19 screens showing every Sky Sports and TNT Sports game, inside and out; the Evening Standard says it was "outrageously busy" during Euro 2024. The food is from the traders: Greek souvlaki, Korean fried chicken and New York-style pizza slices.
+A yard of railway arches and street-food stalls under the Shard that calls itself "London's home of sport", with a large heated outdoor screen. Londonist counts 19 screens showing every Sky Sports and TNT Sports game, inside and out; the Evening Standard says it was "outrageously busy" during Euro 2024. The food is from the traders: Greek souvlaki, Korean fried chicken and New York-style pizza slices. It is closed on Mondays, open 12pm to 11pm on Tuesdays, 12pm to midnight Wednesday to Saturday and 12pm to 8pm on Sundays.
 
 ---
 
@@ -164,7 +165,7 @@ The Great British Pub Awards' Best Pub to Watch Sport went to pubs in Nantwich (
 
 *The Minories, Tower Hill.*
 
-A pub under the railway arches by Tower Hill, showing Sky Sports and TNT Sports across numerous plasma screens and two large projector screens, plus outdoor screens in a heated beer garden. The TikTok channel Historic Pub Crawls says it has "the most amount of TVs I've ever seen outside of a US sports bar".
+A pub under the railway arches by Tower Hill, showing all major sporting events across numerous plasma screens and two large projector screens, plus outdoor screens in a heated beer garden. It is open 11am to 11pm Sunday to Wednesday, until 1am on Thursdays and Fridays, and 10am to 2am on Saturdays. The TikTok channel Historic Pub Crawls says it has "the most amount of TVs I've ever seen outside of a US sports bar".
 
 ### Directors Box, Canary Wharf — 2023 finalist
 
@@ -174,7 +175,7 @@ A pub under the railway arches by Tower Hill, showing Sky Sports and TNT Sports 
 
 *Directors Box, Canary Wharf.*
 
-A sports bar in the Crossrail Place building at Canary Wharf, with HD screens, Sky Sports, TNT Sports, LaLiga TV and NFL Game Pass, plus a dartboard and pool table. It was the 2023 finalist under its old name.
+A sports bar in the Crossrail Place building at Canary Wharf, with HD screens, Sky Sports, TNT Sports, LaLiga TV and NFL Game Pass, plus a dartboard and pool table. It is open 11am to 11pm, and until 10.30pm on Sundays; during large fixtures it lets in no under-18s after 7pm. It was the 2023 finalist under its old name.
 
 ### The Hercules Pillars, Holborn — Time Out's best football pub
 
@@ -184,7 +185,7 @@ A sports bar in the Crossrail Place building at Canary Wharf, with HD screens, S
 
 *The Hercules Pillars, Holborn.*
 
-A pub on Great Queen Street since 1703, with a gilded Hercules over the bar and Greek-style sculptures, a projector and four HD screens. Its fixtures list marks each match's sound, and many go out "Sound Off", so a quiet pint over the football is possible here. There is a function room for 100.
+A pub on Great Queen Street since 1703, with a gilded Hercules over the bar and Greek-style sculptures, a projector and four HD screens. Its fixtures list marks each match's sound, and many go out "Sound Off", so a quiet pint over the football is possible here. The function room downstairs takes 80 standing or 40 seated. Happy hour is 4pm to 7pm Monday to Friday.
 
 ### Café Kick, Exmouth Market — Time Out's best bar in London, 2026
 
@@ -212,7 +213,7 @@ It takes no bookings ("first come first served"), is too small for large groups,
 
 The London branch of Box, a sports bar chain from the north of England, opened in October 2025 by Piccadilly Circus: 33 screens across three floors and 7,200 square feet, room for 550 with seats for 250. It is the NFL's official UK sports bar partner and shows NFL Sundays and the Super Bowl, with commentary on key fixtures. Electric darts and shuffleboard are bookable by the hour.
 
-Seven sources name it within a year of opening, level with the most-cited bars. Book for NFL nights and big football; it is open 12pm to midnight on weekdays.
+Seven sources name it within a year of opening, level with the most-cited bars. Book for NFL nights and big football. It is open 12pm to midnight Sunday to Friday and 11am to 2am on Saturdays (pre-booking required after midnight). Its site lists a Super Bowl LXI party on 14 February 2027 and a free football meet-up every Monday at 7pm.
 
 ### Bloodsports, Covent Garden — sport and horror films until 2am
 
@@ -224,7 +225,7 @@ Seven sources name it within a year of opening, level with the most-cited bars. 
 
 From the team behind MeatLiquor: 30-plus screens, live sport from around the world on some and cult horror films on others. The nine screens in the main bar never have commentary, but other areas play sound on request when you book. It is open every day from 12pm to 2am.
 
-It keeps space for walk-ins but "strongly recommend[s] booking or showing up early for big fixtures", and authorises your card when you book. The YouTube channel Axl and Sean reviewed it unsponsored in May 2026.
+It keeps space for walk-ins but "strongly recommend[s] booking or showing up early for big fixtures", authorises your card when you book, and charges £10 a head for no-shows and late cancellations. The YouTube channel Axl and Sean reviewed it unsponsored in May 2026.
 
 ### The Side Hustle, St Paul's — opened June 2026
 
@@ -234,9 +235,9 @@ It keeps space for walk-ins but "strongly recommend[s] booking or showing up ear
 
 *The bar and screens at The Side Hustle, Wood Street. Photo: [Side Hustle St. Paul's](https://maps.google.com/maps/contrib/109391227229386217706) on Google Maps.*
 
-A City sports bar with "massive screens", wings, and a fixtures list that marks each match "Sound on". Hot Dinners listed it for the 2026 World Cup. Happy hour runs 4pm to 9pm on weekdays.
+A City sports bar with "massive screens", wings, and a fixtures list that marks each match "Sound on". Hot Dinners listed it for the 2026 World Cup. Happy hour runs 4pm to 7pm on Mondays and Tuesdays.
 
-Check the hours for a late game: it shuts at 10pm on Mondays and 11pm on Tuesdays and Wednesdays, and midnight Thursday to Saturday.
+Check the hours for a late game: it usually shuts at 11pm on Tuesdays and Wednesdays and at midnight Thursday to Saturday, and hours change on fixture days.
 
 ### LaCage, Kensington — Montréal's sports brasserie
 
@@ -246,7 +247,7 @@ Check the hours for a late game: it shuts at 10pm on Mondays and 11pm on Tuesday
 
 *The dining room and screens at LaCage, Kensington High Street. Photo: [chris smith](https://maps.google.com/maps/contrib/101364746867020046353) on Google Maps.*
 
-The first UK branch of LaCage, a Quebec sports-brasserie chain with more than 35 sites: a sit-down restaurant with live sport on big screens, burgers and sharing plates, and private rooms. It is open from 9am to 11.30pm, and 10am to 10.30pm on Sunday.
+The first UK branch of LaCage, a Quebec sports-brasserie chain with more than 35 sites: a sit-down restaurant with live sport on big screens, burgers and sharing plates, and private rooms. It is open 11am to 11.30pm Monday to Wednesday, 9am to 11.30pm Thursday to Saturday, and 9am to 10.30pm on Sunday.
 
 ---
 
@@ -270,7 +271,7 @@ A pub rebuilt in 1902 and now given over to sport, with more than 30 UHD screens
 
 *204 Ferndale Road, SW9 8AG · Cited by 4 sources · #21 of 42, Time Out football pubs · [the pub's site](https://www.dukeofedinburghpub.com/)*
 
-A Brixton pub with a huge beer garden, a projector and seven big screens inside and out. Commentary plays only indoors, never in the garden. Book early: the pub takes card details for groups, charges them only if you don't arrive, and fills bookings first come, first served. It opens at 4pm on Mondays.
+A Brixton pub with a huge beer garden, a projector and seven big screens inside and out. Commentary plays only indoors, never in the garden. Book early: the pub takes card details for groups, charges them only if you don't arrive, and fills bookings first come, first served. It opens at 4pm Monday to Thursday, and the garden closes at 9.30pm unless a screening is on. Children are not allowed after 5pm at weekends or 7pm on weekdays.
 
 #### Pub on the Park, London Fields — three decks over the park
 
@@ -282,7 +283,7 @@ A pub on the edge of London Fields with three decks, screens, heaters and a proj
 
 *116 High Road, Leyton, E15 2BX · Cited by 3 sources · #22 of 42, Time Out football pubs · [fan group bookings](https://leytonstar.co.uk/fan-group-bookings/)*
 
-A big East London pub with a large projector and smaller screens, outdoor screens in spring and summer (Londonist), and a booking page for supporters' groups. It's open until 11pm.
+A big East London pub with a large projector and smaller screens, outdoor screens in spring and summer (Londonist), and a booking page for supporters' groups. It opens at 4pm Monday to Thursday, closes at 11pm Sunday to Thursday and stays open until 1am on Fridays and Saturdays.
 
 #### The Prince, West Brompton — The Loft
 
@@ -360,7 +361,7 @@ Irish-owned and founded in Dublin, with its Covent Garden pub open since 2000: a
 
 *Basement, 70–74 City Road, EC1Y 2BJ · Cited by 2 sources · [book a table](https://www.sevenrooms.com/experiences/daffodilmulligan/gibneys-london-bookings-4936143358803968)*
 
-An Irish bar in the basement under Daffodil Mulligan, with live sport on five big screens, private booths and Irish and local live music Thursday to Saturday. The Evening Standard lists it for Irish rugby fans.
+An Irish bar in the basement under Daffodil Mulligan, with live sport on screens and Irish and local live music Thursday to Saturday. It opens at 4pm Monday to Friday, at noon on Saturdays and at 2pm on Sundays, when it closes at 9pm. The Evening Standard lists it for Irish rugby fans.
 
 ### Scotland and Wales
 
@@ -368,7 +369,7 @@ The Evening Standard sends Scotland fans to **The Orange Tree** in Richmond and 
 
 ### The Netherlands
 
-- **De Hems**, 11 Macclesfield Street, W1D 5BW · Cited by 2 sources · #19 of 42, Time Out football pubs · on the edge of Chinatown, it calls itself "London's one and only authentic Dutch pub", and Time Out sends Netherlands supporters here. Londonist calls it a "bustling multi-level pub"; it is open 11am to midnight Monday to Saturday, and 12pm to 10.30pm on Sunday.
+- **De Hems**, 11 Macclesfield Street, W1D 5BW · Cited by 2 sources · #19 of 42, Time Out football pubs · on the edge of Chinatown, it calls itself "London's one and only authentic Dutch pub", and Time Out sends Netherlands supporters here. Londonist calls it a "bustling multi-level pub".
 
 ### Canada and the USA
 
@@ -376,7 +377,7 @@ The Evening Standard sends Scotland fans to **The Orange Tree** in Richmond and 
 
 *41 Maiden Lane, WC2E 7LJ · Cited by 2 sources · #32 of 42, Time Out football pubs · [the pub's site](https://www.greeneking.co.uk/pubs/greater-london/maple-leaf)*
 
-A Canadian pub open since 1986, with maple leaves, ice hockey shirts and baseball memorabilia on the walls and 14 screens showing Sky Sports and TNT Sports. It shows ice hockey and other North American sports, and football too. Book a table for a big game.
+A Canadian pub open since 1986, with maple leaves, ice hockey shirts and baseball memorabilia on the walls and 14 screens showing Sky Sports and TNT Sports. It shows ice hockey and other North American sports, and football too. Book a table for a big game; under-18s are not allowed after 7pm.
 
 LaCage in Kensington (Montréal) and Passyunk Avenue (Philadelphia) are above.
 
@@ -390,13 +391,13 @@ Sport London shows AFL, with surround sound, at its six pubs.
 
 *425 New Kings Road, SW6 4RN · [book a table](https://www.kingsarms-fulham.co.uk/make-a-booking)*
 
-An official London venue of the Liverpool FC Supporters Club (LFC London), a Wadworth pub showing every available Liverpool match on Sky Sports, TNT Sports and Amazon Prime Video across ten HD screens. Like every UK pub, it does not show Saturday 3pm games.
+An official London venue of the Liverpool FC Supporters Club (LFC London), a Wadworth pub showing every available Liverpool match on Sky Sports, TNT Sports and Amazon Prime Video on screen. It opens at 5pm on Mondays. Like every UK pub, it does not show Saturday 3pm games.
 
 #### The Sporting Page, Chelsea — a Chelsea sports pub
 
 *6 Camera Place, SW10 0BH · Cited by 3 sources · [reservations](https://www.thesportingpage.co.uk/reservations)*
 
-A corner pub on Camera Place that calls itself "your Chelsea sports pub", with screens showing Sky Sports and TNT Sports and a page for Chelsea FC fixtures. Open 11am to 11pm Monday to Saturday and 12pm to 10pm on Sunday.
+A corner pub on Camera Place that calls itself "your Chelsea sports pub", with screens showing Sky Sports and TNT Sports and a page for Chelsea FC fixtures. Open 11am to 11pm Monday to Saturday and 12pm to 10pm on Sunday; the kitchen is closed on Mondays.
 
 For Arsenal, the Hannah and Martin on the Globe matchday crawl starts at the Faltering Fullback. For a ticket to the match itself, see our [Premier League tickets guide](/articles/premier-league-tickets-london/).
 
@@ -429,7 +430,7 @@ Flat Iron Square, the Duke of Edinburgh, Pub on the Park, The Minories and The S
 
 *123 Acre Lane, SW2 5UA · Cited by 3 sources · [the pub's site](https://www.hopeandanchorbrixton.co.uk/)*
 
-A Young's pub on Acre Lane with a large beer garden of more than ten tiki-style huts, showing all live sport; for the November 2026 autumn internationals it is screening every big fixture from 6 to 29 November. DesignMyNight describes the huts as private viewing huts, so book one for a big match. Food is served from 12pm to 9pm, and DJs play on Friday and Saturday nights.
+A Young's pub on Acre Lane with a large beer garden of more than ten tiki-style huts, showing all live sport. DesignMyNight describes the huts as private viewing huts, so book one for a big match. Food is served from 12pm to 9pm, and it stays open until 1am on Fridays and Saturdays, when DJs play.
 
 ### Vinegar Yard, London Bridge — the yard by the station
 
@@ -439,13 +440,13 @@ A Young's pub on Acre Lane with a large beer garden of more than ten tiki-style 
 
 *The yard at Vinegar Yard, St Thomas Street, London Bridge. Photo: [Vinegar Yard](https://maps.google.com/maps/contrib/105766606379676037134) on Google Maps.*
 
-An open-air yard of street food and bars beside London Bridge station that puts up big screens for tournaments; the Evening Standard and Secret London listed it for the Six Nations and the World Cup. In November 2026 it opens Wednesday to Saturday only, so it is closed for Sunday and Monday matches.
+An open-air yard of street food and bars beside London Bridge station that puts up big screens for tournaments; the Evening Standard and Secret London listed it for the Six Nations and the World Cup. It opens Tuesday to Saturday only (from 2pm on Tuesdays and Wednesdays, 12pm Thursday to Saturday), so it is closed for Sunday and Monday matches.
 
 ### KERB Sports Bar, Spitalfields — terrace and private rooms
 
 *SP1A, Old Spitalfields Market, 4 Horner Square, E1 6EW · Cited by 5 sources · [book a table](https://kerbsportsbar.com/book-a-table/)*
 
-The KERB street-food people's sports bar, formerly KERB Social Club: big screens in a clubhouse bar for 50, an upstairs terrace for 120 with air hockey, a pool table and arcade machines, five private rooms with their own screens, and Banjax Burger in the kitchen. Each fixture on its listings has its own booking button. It opens at 4.30pm on weekdays, so a lunchtime kick-off is out.
+The KERB street-food people's sports bar, formerly KERB Social Club: big screens in a clubhouse bar, a terrace, and five private bookable rooms with karaoke, darts, pool tables and screens. Each fixture on its listings has its own booking button. Families are welcome during the day; after 8pm it is 18+.
 
 ### Freight Brixton — the rooftop
 
@@ -469,7 +470,7 @@ A music and street-food venue by Brixton station, with a rooftop, that calls its
 
 For tickets to the match itself rather than a screen, see our guides to [Premier League tickets](/articles/premier-league-tickets-london/), [Wimbledon](/articles/wimbledon-tickets-guide/), [Twickenham](/articles/twickenham-stadium-travel-guide/), [Wembley](/articles/wembley-stadium-arena-guide/) and [Tottenham Hotspur Stadium](/articles/tottenham-hotspur-stadium-travel-guide/).
 
-*Hours, opening dates and booking rules are those on each venue's own site in November 2026.*
+*Hours, opening dates and booking rules are those on each venue's own site in December 2026.*
 
 ---
 
