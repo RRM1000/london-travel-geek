@@ -5,7 +5,8 @@ description: "Not our opinion. Every rooftop and riverside restaurant here is ra
 heroImage: "../../assets/articles/best-rooftop-restaurants-london/coq-dargent-terrace.jpg"
 heroImageAlt: "A rooftop restaurant terrace with white-clothed tables and rattan chairs under furled parasols, climbing greenery along the parapet and City buildings beyond"
 publishedAt: 2026-09-23
-updatedAt: 2026-11-09
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -147,7 +148,7 @@ The kitchen is Mediterranean seafood: dressed crab, fried calamari, whole tiger 
 
 Time Out's number one rooftop restaurant in London, and it is a pub. The roof is a working garden — silver birch and hazel, herbs and vegetables cut for the kitchen below, topped up from the pub's own farm in Deptford — and the menu is built around the grill: baby leeks with romesco, half a chicken with chanterelles and black garlic, a salad of whatever came in that morning.
 
-**The roof is closed until spring 2027.** The pub and the first-floor restaurant stay open: restaurant dinner is 5–10pm Monday to Saturday, and the Sunday roast runs 12–5.30pm. When the roof reopens, rooftop drinks are walk-in only and the space is cleared at 10pm sharp.
+**The roof is closed until spring 2027.** The pub and the first-floor restaurant stay open: restaurant dinner is 6–10pm, and the Sunday roast runs 12–5.30pm. When the roof reopens, rooftop drinks are walk-in only and the space is cleared at 10pm sharp.
 
 ### Forza Wine, Peckham
 
