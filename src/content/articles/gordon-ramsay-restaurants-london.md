@@ -6,7 +6,8 @@ heroImage: "../../assets/articles/special-occasion-restaurants-london/restaurant
 heroImageAlt: "A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid with white cloths for service"
 publishedAt: 2026-11-22
 updatedAt: 2026-12-01
-reviewBy: 2027-03-01
+reviewBy: 2027-01-05
+lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -18,7 +19,7 @@ faq:
   - q: "Which Gordon Ramsay restaurants in London have Michelin stars?"
     a: "Four, all in the 2026 guide: Restaurant Gordon Ramsay in Chelsea (three stars), and one star each for Restaurant Gordon Ramsay High at 22 Bishopsgate, Pétrus in Knightsbridge and Restaurant 1890 at the Savoy. Savoy Grill is listed in the guide without a star."
   - q: "What is the cheapest way to eat at a Gordon Ramsay restaurant in London?"
-    a: "Street Pizza at St Paul's and Battersea sells bottomless pizza for £20 and says there is no need to book. Street Burger sells a burger and fries from £17.50 (£20 at The O2). Lucky Cat in Mayfair has a weekday express lunch at £35 for two courses, and Pétrus has a £65 set lunch from Tuesday to Friday that must be booked in advance. Prices as of 22 November 2026."
+    a: "Street Pizza at St Paul's and Battersea sells bottomless pizza for £20 and says there is no need to book. Street Burger sells a burger and fries from £17.50 (£20 at The O2). Lucky Cat in Mayfair has a weekday express lunch at £35 for two courses, and Pétrus has a £65 set lunch from Tuesday to Friday that must be booked in advance. Prices as of 1 December 2026."
   - q: "Do you need to book a Gordon Ramsay restaurant?"
     a: "For the Michelin-starred rooms, yes: Restaurant Gordon Ramsay High seats 12 people at one 7pm start from Tuesday to Saturday, and Restaurant 1890 has ten tables. Savoy Grill, The River Restaurant, Lucky Cat and Bread Street Kitchen take bookings through Gordon Ramsay Restaurants. Street Pizza says there is no need to book, and the HDN bar at Heddon Street Kitchen is walk-in only."
   - q: "Are all Gordon Ramsay restaurants in London run by Gordon Ramsay?"
@@ -30,7 +31,7 @@ faq:
 Bread Street Kitchen in Southwark has closed and is not included.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Restaurant Gordon Ramsay High** on floor 60 of 22 Bishopsgate (nine sources), which took its first Michelin star in 2026. Twelve counter seats and one menu at £250 a head, with every sitting at 7pm, Tuesday to Saturday.
+> - **The most cited:** **Restaurant Gordon Ramsay High** on floor 60 of 22 Bishopsgate (nine sources), which took its first Michelin star in 2026. Twelve counter seats and one menu (Time Out quotes £250 a head), with every sitting at 7pm, Tuesday to Saturday.
 > - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. Lunch is £125 for three courses.
 > - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
@@ -84,7 +85,7 @@ The flagship opened in 1998 and has held three stars since 2001. Order the lobst
 
 *The dining room on Royal Hospital Road.*
 
-The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. **Lunch is £125 for three courses against £190 à la carte and £225 for the Prestige menu**, on menus dated October 2026. It opens Tuesday to Saturday, lunch from noon and dinner from 6pm, takes card payments only, and Chef de Cuisine Kim Ratcharoen runs the kitchen.
+The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. **Lunch is £125 for three courses against £190 à la carte**, on menus dated October 2026. It opens Tuesday to Saturday, lunch from noon and dinner from 6pm, takes card payments only, and Chef de Cuisine Kim Ratcharoen runs the kitchen.
 
 ### Restaurant Gordon Ramsay High, 22 Bishopsgate
 
@@ -94,7 +95,7 @@ The room is small and quiet, with cream walls, a low ceiling and pink upholstere
 
 *The view from the dining counter at Restaurant Gordon Ramsay High, 22 Bishopsgate. Photo: [Restaurant Gordon Ramsay High](https://maps.google.com/maps/contrib/108136728648727540282) on Google Maps.*
 
-**Named by more sources than any other Ramsay restaurant in London**, and new in the 2026 Michelin guide. There are 12 seats at a counter that faces the window, and one menu: a Carte Blanche of around ten courses at £250 a head, cooked by Chef James Goodyear's team. Reviewers describe lobster ravioli with yuzu, Devon duck with morels, scallops in a chamomile velouté and an oyster ice cream.
+**Named by more sources than any other Ramsay restaurant in London**, and new in the 2026 Michelin guide. There are 12 seats at a counter that faces the window, and one menu: a Carte Blanche of around ten courses, cooked by Chef James Goodyear's team. Time Out quotes £250 a head. Reviewers describe lobster ravioli with yuzu, Devon duck with morels, scallops in a chamomile velouté and an oyster ice cream.
 
 **Every sitting starts at 7pm, Tuesday to Saturday.** Time Out, which gave it three out of five, calls the whole thing "a numbers game"; ShortList thought it "seriously worth it". Our [best rooftop restaurants](/articles/best-rooftop-restaurants-london/) guide covers the other starred rooms with a view.
 
@@ -154,9 +155,9 @@ It is a bar as much as a restaurant: **open until 3am Thursday to Saturday and u
 
 *The dining room at Bread Street Kitchen, 22 Bishopsgate. Photo: [Bread Street Kitchen & Bar - Bishopsgate](https://maps.google.com/maps/contrib/102679682567829779391) on Google Maps.*
 
-The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekdays, with a full English at £19. Order the 28oz Duroc pork chop at £70 (Foodepedia: "the best pork I've eaten outside of Spain") or the wagyu picanha that City AM found "straightforwardly but brilliantly cooked".
+The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekdays, with a full English at £19. Order the 28oz Duroc pork chop at £70 (Foodepedia: "the best pork I've eaten outside of Spain") or the Australian wagyu sirloin at £72.
 
-**It stays open until 3am on Thursday and Friday** and to 1am Monday to Wednesday; Sunday it closes at 11pm. From 16 November to 30 December it closes at 2am. The Beef Wellington is also a £115-a-head group menu.
+**It stays open until 3am from Thursday to Saturday** and to 1am Monday to Wednesday; Sunday it closes at 11pm. From 16 November to 30 December it closes at 2am. The Beef Wellington is also a £115-a-head group menu.
 
 ---
 
@@ -172,7 +173,7 @@ The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekd
 
 The original, opened in 2019 and reviewed harshly at the time. Time Out's three-star review says "the food is excellent"; Country & Town House later titled its review "remains top of its game". The menu is meant to be shared: sushi and sashimi, bao, Gordon's fried chicken with hot Korean miso, robata-grilled meat and fish.
 
-**Lunch Monday to Friday is two courses for £35 or three for £40, from noon to 6pm.** The three tasting menus (£85, £100 and £130) must be ordered by the whole table, and a 15% service charge is added. It closes at 11pm Monday to Wednesday, midnight Thursday to Saturday and 10:30pm on Sunday.
+**The express lunch on the festive menu is two courses for £35 or three for £40, Monday to Friday, noon to 6pm.** The three tasting menus (£85, £100 and £130) must be ordered by the whole table, and a 15% service charge is added. It closes at 11pm Monday to Wednesday, midnight Thursday to Saturday and 10:30pm on Sunday.
 
 ### The River Restaurant, The Savoy
 
@@ -182,7 +183,7 @@ The original, opened in 2019 and reviewed harshly at the time. Time Out's three-
 
 *The raw bar at The River Restaurant.*
 
-The Savoy's all-day seafood room, with a raw bar of oysters and caviar at its centre. The London Economic called it "one of the quietly great hotel restaurants", singling out devilled crab on sourdough crumpets (£25) and fish and chips at £29.50. A **salmon Wellington for two is £70**, and there is a Sunday roast beef.
+The Savoy's all-day seafood room, with a raw bar of oysters and caviar at its centre. The London Economic called it "one of the quietly great hotel restaurants". On the current menu, order the baked crab on toasted brioche (£25) or fish and chips (£30.50). A **salmon Wellington for two is £70**, and there is a Sunday roast beef.
 
 **Breakfast runs from 7am (7:30am at weekends); the kitchen then serves from noon to midnight,** to 11pm on Sunday. Last bookings are taken an hour before closing. Our [seafood restaurants](/articles/best-seafood-restaurants-london/) guide covers the other raw bars.
 
@@ -234,7 +235,7 @@ Open since September 2026 in the Sea Containers hotel, with a terrace on the Tha
 
 *The dining room at Heddon Street Kitchen.*
 
-A two-floor brasserie off Regent Street with an outdoor terrace, open seven days. **The Beef Wellington Experience is £95 a head for two or more**, with a welcome drink, a starter, the Wellington for two and a dessert platter. The HDN bar downstairs is walk-in only, Wednesday to Saturday from 5pm to 2am.
+A two-floor brasserie off Regent Street with an outdoor terrace, open seven days. **The Beef Wellington Experience is £95 a head for two or more**, with a welcome drink, a starter, the Wellington for two and a dessert platter. The HDN bar downstairs is walk-in only, Wednesday to Saturday from 5pm to 1am.
 
 ### Gordon Ramsay Bar & Grill, Mayfair
 
@@ -284,7 +285,7 @@ Four more branches of the all-day brasserie. The group's **Beef Wellington for t
 
 *A burger at Street Burger. Photo: [Miniscalco Marco](https://maps.google.com/maps/contrib/101920930319726181642) on Google Maps.*
 
-MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. **The £17.50 burger-and-fries combo is £20 at The O2.** Farringdon is a minute from the station; the Charing Cross Road branch has no wheelchair-accessible toilet. The O2 closes at 10pm Monday to Wednesday and 11pm Thursday to Saturday.
+MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. **The £17.50 burger-and-fries combo is £20 at The O2.** Farringdon is a minute from the station and closes for the whole festive period, including Christmas Day and New Year's Eve; the Charing Cross Road branch has no wheelchair-accessible toilet. The O2 closes at 10pm Monday to Wednesday and 11pm Thursday to Saturday.
 
 ### Plane Food, Heathrow Terminal 5
 
