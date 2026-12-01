@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-bakeries-london/buns-from-home.jpg"
 heroImageAlt: "The Buns from Home shopfront, cream painted with the name in yellow lowercase lettering above a window counter"
 publishedAt: 2026-08-23
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -16,7 +17,7 @@ faq:
   - q: "What is the best bakery in London?"
     a: "Ten London bakeries made the Good Food Guide's 50 Best British Bakeries 2026. Toad in Camberwell and Pophams in Islington are named by the most sources, four each. Eric's in East Dulwich is the croissant bakery: the Good Food Guide calls its croissants arguably the best in London. E5 Bakehouse in Hackney grinds its own flour on site."
   - q: "Which London bakery has the longest queue?"
-    a: "Toad in Camberwell: the Good Food Guide warns of a lengthy weekend queue. Arôme in Covent Garden and Pophams in Islington are the other reliable queues."
+    a: "Toad in Camberwell: its own FAQ says to allow at least 30 minutes to queue on Fridays and Saturdays."
   - q: "Where do I get the best pastel de nata in London?"
     a: "Lisboa Patisserie on Golborne Road in Notting Hill, trading since 1984. It is cheap, and the queue moves quickly."
   - q: "Are London bakeries expensive?"
@@ -66,14 +67,14 @@ Many of London's best bakeries now put other cuisines through French technique: 
 | **Bloomsbury** | Fortitude Bakehouse |
 | **Hackney & London Fields** | E5 Bakehouse, Dusty Knuckle |
 | **Islington & Newington Green** | Pophams, Jolene |
-| **Highgate & Crouch End** | Tarn, Sourdough Sophia |
+| **Archway & Crouch End** | Tarn, Sourdough Sophia |
 | **Walthamstow** | Lucky Yu, Suba |
 | **Camberwell & East Dulwich** | Toad, Eric's |
 | **Battersea & Crystal Palace** | August, Chatsworth Bakehouse |
 | **Queen's Park & Notting Hill** | Don't Tell Dad, Lisboa Patisserie |
 | **Borough & Bermondsey** | Bread Ahead, Little Bread Pedlar |
 | **Brick Lane** | Beigel Bake |
-| **Everywhere central & west** | Buns from Home (12 branches) |
+| **Everywhere central & west** | Buns from Home (many branches) |
 
 ---
 
@@ -97,15 +98,15 @@ Seven of the ten are new entries: Arôme, August, Chatsworth, Don't Tell Dad, Fr
 
 *The queue · Cited by 4 sources · Good Food Guide 2026*
 
-A small, crowdfunded Camberwell bakery with a weekend queue that regularly reaches the corner.
+An independent bakery at 44 Peckham Road in Camberwell, with a second site in Deptford Market Yard. Fridays and Saturdays get very busy, and the bakery's own FAQ recommends allowing at least 30 minutes to queue.
 
 **Sandwiches and pastries** are the trade: thick fillings on its own long-fermented bread, changing weekly, plus laminated viennoiserie and a rotating list of tarts and buns.
 
-**£, walk-in, closed Monday.** Go in late morning, when the sandwich menu is up and the pastries are not yet gone.
+**£, walk-in, closed Monday.** Most of the counter is out when it opens at 8am, and the weekend specials and sandwiches follow around 10.30am. Arrive before 11am for the best choice, or pre-order for collection at least three working days ahead. There are three small tables outside and no indoor seating.
 
 ### Eric's, East Dulwich
 
-*Open two days a week · Cited by 3 sources · Good Food Guide 2026*
+*Open Thursday to Saturday · Cited by 3 sources · Good Food Guide 2026*
 
 An East Dulwich bakery run by Helen Evans, formerly of Flor, and named on the national fifty.
 
@@ -123,11 +124,11 @@ Order the **laminated pastries**. The croissants are made with wholemeal and emm
 ![Rows of egg custard tarts with glossy yellow filling in fluted pastry cases, on wire racks on a wooden bakery counter](../../assets/articles/best-bakeries-london/arome-bakery.jpg)
 *Egg tarts at Arôme.*
 
-A bakery on Endell Street founded by Singaporean restaurateur Ellen Chew and French-born pâtissier Alix André. It started as a Soho pop-up and has been in Covent Garden since 2020; there is a second branch on Duke Street in Marylebone.
+A bakery café at 9 Mercer Street, founded by Singaporean restaurateur Ellen Chew and French-born pâtissier Alix André. There is a second site at 27 Duke Street in Marylebone, and a Bread & Ice Cream counter at 90–92 Shaftesbury Avenue selling baked goods and soft serve.
 
 Order the **honey butter toast**, a take on Japanese shokupan milk bread, and the **miso bacon escargots**. Also on the counter: hotdog croissants with Japanese BBQ sauce, gula melaka coconut buns, pandan and matcha pastries and egg tarts in a laminated shell.
 
-**£, walk-in.** Expect a queue; go before ten or after three.
+**£, walk-in.** The Mercer Street café has limited seating, and everything is also sold to take away.
 
 ### E5 Bakehouse, Hackney
 
@@ -163,11 +164,11 @@ Head baker Keren Sternberg makes the **brown-butter maple challah doughnuts** an
 
 *Warm all day · Cited by 1 source · Good Food Guide 2026*
 
-Fred's Oxford Circus branch opened in 2025; the original is in Holborn.
+Fred has bakeries at 52–53 Margaret Street, Oxford Circus, and 1 Northington Street, Holborn, with a third coming on Thayer Street in Marylebone. Oxford Circus opens 7.30am to 6pm on weekdays and 8.30am to 6pm at weekends.
 
-**Pastries and coffee** rather than a full bread operation: croissants, buns and filled viennoiserie. The **swirls** and the flavoured croissants are what people queue for.
+**Pastries and coffee** rather than a full bread operation: almond croissants, a pistachio pain au chocolat, a tiramisu croissant, cinnamon rolls and cruffins.
 
-**£, walk-in.** Best before the lunchtime office rush takes what is left.
+**£, walk-in.**
 
 ### Chatsworth Bakehouse, Crystal Palace
 
@@ -242,11 +243,11 @@ The **sandwiches on their own sourdough** are what people queue for: thick-cut a
 
 *Wholesale and retail*
 
-A Bermondsey bakery that supplies restaurants wholesale and has a counter of its own attached.
+A bakery in Arch 4–6, Spa Business Park, Dockley Road, Bermondsey, that supplies restaurants wholesale and has a counter of its own. It also has shops in Primrose Hill and Chalk Farm.
 
 **Sourdough, viennoiserie and cakes** made in the arch behind the shop. The croissants are the counter's strength and the loaves are what the wholesale trade is built on.
 
-**£, walk-in.** Spa Terminus, and open at weekends alongside the other Bermondsey arch producers, which is the way to visit.
+**£, walk-in.** The Bermondsey counter is open Friday to Sunday, 8am to 2pm.
 
 ### Fortitude Bakehouse, Bloomsbury
 
@@ -261,11 +262,11 @@ A Bermondsey bakery that supplies restaurants wholesale and has a counter of its
 
 **£, walk-in.** Tiny, so it fills at lunchtime with people from the surrounding museums and colleges. Quietest mid-afternoon.
 
-### Tarn, Highgate
+### Tarn, Archway
 
 *UK-grown grain · Cited by 1 source*
 
-A bakery and café at 83 Hazellville Road in N19, open Tuesday to Saturday: bread, pastry and a short menu.
+A bakery and café at 83 Hazellville Road, N19, on the Archway side of Highgate, open Tuesday to Saturday: bread, pastry and a short menu.
 
 **Sourdough and laminated pastries** through the morning, with **sandwiches on their own bread** at lunch. The range is short on purpose, and what is there is made that day.
 
@@ -275,7 +276,7 @@ A bakery and café at 83 Hazellville Road in N19, open Tuesday to Saturday: brea
 
 *Cruffins · Cited by 2 sources*
 
-Started as a lockdown home bakery and is now a Crouch End shop with a queue before opening.
+Started as a lockdown home bakery and now has seven London shops. The Crouch End shop is at 4 Topsfield Parade, Tottenham Lane, open Monday to Saturday 8am to 4.30pm and Sunday 9am to 4.30pm.
 
 **Sourdough** is the foundation and the name, with **laminated pastries and filled buns** beside it. The bread is long-fermented and the crust is the selling point.
 
@@ -305,25 +306,25 @@ Five bakeries carried by two or more independent sources.
 
 ## The one that is everywhere
 
-### Peggy Porschen, Belgravia and Chelsea
+### Peggy Porschen, Belgravia
 
 ![The pink Peggy Porschen shopfront on a corner, its windows and doorway framed by dense floral displays](../../assets/articles/best-bakeries-london/peggy-porschen.jpg)
 
-**A pink shopfront framed by floral displays**, redressed seasonally on the corner of Ebury Street. There is usually a queue of people photographing it who do not go in.
+**A pink shopfront framed by floral displays**, redressed seasonally, at 116 Ebury Street, SW1W 9QQ.
 
-The cakes are proper Victoria sponge and layer cakes by the slice, priced for the postcode. **Go on a weekday morning** if you want to sit down; the outside tables fill whenever the sun is out.
+There is a patisserie counter of seasonal cakes and an all-day breakfast and brunch menu, walk-in only, served 8.30am to 3.30pm. Set-menu morning and afternoon teas are bookable. It opens Monday to Thursday 8.30am to 5pm, Friday and Saturday to 6pm, and Sunday 9am to 5.30pm, and takes cards only.
 
-### Buns from Home, twelve branches
+### Buns from Home, many branches
 
 ![The Buns from Home shopfront, cream painted with the name in yellow lowercase lettering above a window counter](../../assets/articles/best-bakeries-london/buns-from-home.jpg)
 
 *Chain · mostly central and west*
 
-Started by a baker called Barney making pastries in his mother's kitchen during lockdown, and now **twelve branches** — Notting Hill, Holland Park, Oxford Circus, Bank, Covent Garden, Marylebone, Sloane Square, Canary Wharf and more.
+Started a month into the first lockdown, when founder Barney baked pastries for neighbours from his mother's kitchen in Notting Hill, and now **a chain across central London** including Charing Cross Road, Leadenhall Market, Canary Wharf, King's Cross station and Camden Market.
 
 The cinnamon buns are large and generously filled, the flavours rotate, and you are rarely more than a few stops from a branch. It is the fallback when Eric's is shut or Toad has sold out.
 
-> ⚠️ **Consistency is the trade-off.** Recent reviews raise stock control and variation between branches. Expect a queue, and expect the best flavours to be gone at peak.
+> ⚠️ **Favourites sell out.** The bakery bakes fresh through the day and says that coming earlier is the best way to get a particular bun.
 
 ---
 
@@ -353,7 +354,7 @@ The other Brick Lane beigel shop a few doors down has a long-running rivalry wit
 
 *Doughnuts*
 
-**The crème brûlée doughnut is blowtorched in front of you.** It started as one Borough Market stall and is now a bakery school and a small chain.
+**The crème brûlée doughnut is blowtorched in front of you.** It started as one Borough Market stall and now has bakeries and baking schools across London, including Borough Market, Leicester Square, South Kensington, King's Cross and Granary Square.
 
 The **doughnuts** are the whole business: filled to order with vanilla custard, salted caramel or seasonal fillings. Bread and pastries alongside, and a **baking school** in the same building.
 
@@ -420,7 +421,7 @@ A **fresh pasta counter** with the pasta made daily and sold by weight, plus a f
 
 ## What to know
 
-* **Check the opening days.** Eric's opens twice a week and Chatsworth four days. Several others close Mondays.
+* **Check the opening days.** Eric's opens Thursday to Saturday and Chatsworth Wednesday to Saturday. Several others close Mondays.
 * **Sourdough is £4.50–£6** for a proper loaf.
 * **The queue is not always the signal.** Toad's queue is widely agreed to be worth it; some central London queues are photography, not baking.
 * **Seven of the ten London entries in the Good Food Guide's 2026 fifty are new**, so a list you read two years ago is out of date.
