@@ -5,7 +5,8 @@ description: "Through a fridge, behind a bookcase, past a detective's desk or do
 heroImage: "../../assets/articles/best-cocktail-bars-london/discount-suit-company-bar-room.jpg"
 heroImageAlt: "A long wooden bar with drawer fronts and iron hooks, bentwood stools, bare brick walls and old ceiling joists, with leather armchairs at the back of the room"
 publishedAt: 2026-10-08
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -20,7 +21,7 @@ faq:
   - q: "Do I need a password for London speakeasies?"
     a: "Only at Barts in Chelsea, which asks for one at its unmarked black door: in its own words, the password is 'whispered only to those in the know'. Everywhere else the trick is finding the door: a fridge at The Mayor of Scaredy Cat Town, a bookcase at The Vault, a repair shop at The Natural Philosopher, a detective agency's front at Evans & Peel."
   - q: "How much is a cocktail in a London speakeasy?"
-    a: "Cocktails cost £13 to £19: £13 at The Natural Philosopher, £13 to £15 at Basement Sate, £14 to £18 at Nightjar and £15 to £19 at Opium. Go early for less: Supermax pours £9 cocktails until 7pm, Opium's classics are £10 from 5pm to 7pm, and Blind Spot gives a free second cocktail from 5pm to 7pm, Tuesday to Thursday."
+    a: "Cocktails cost £13 to £22: £13 at The Natural Philosopher, £13 to £15 at Basement Sate, £15 to £22 at Nightjar and £15 to £19 at Opium. Go early for less: Supermax pours £9 cocktails until 7pm, Nightjar's monthly happy-hour selection is £9 from 6pm to 8pm, Sunday to Thursday, Opium's classics are £10 from 5pm to 7pm, and Blind Spot gives a free second cocktail from 5pm to 7pm, Tuesday to Thursday."
   - q: "Is Cahoots a speakeasy?"
     a: "It is the bar the lists call a speakeasy most often, but its name is lit up over the door in Kingly Court, so this guide does not rank it with the hidden bars. It is a 1940s Underground-station theme bar, and a good one for a group."
 ---
@@ -30,9 +31,9 @@ faq:
 The bars are ranked by how many independent sources name them: judged awards, editorial lists, blogs, YouTube creators and Reddit threads.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Discount Suit Company** in Spitalfields and **Nightjar** on City Road (13 sources each). Book Discount Suit at weekends, and Nightjar has live music every night from 9pm.
+> - **The most cited:** **Discount Suit Company** in Spitalfields and **Nightjar** on City Road (13 sources each). Send Discount Suit a booking enquiry for weekends, and Nightjar has live music every night from 9pm.
 > - **Through the fridge:** **The Mayor of Scaredy Cat Town** (11 sources), behind a fridge door in The Breakfast Club on Artillery Lane. It opens at 5pm, and at noon on Saturday for a boozy brunch.
-> - **The password:** **Barts** in Chelsea, the only bar on the page that asks for one. Closed Monday and Tuesday.
+> - **The password:** **Barts** in Chelsea, the only bar on the page that asks for one. Closed Monday.
 > - **The award-listed:** **Archive & Myth**, No.18 in the Top 50 Cocktail Bars 2026, reached through the Hippodrome Casino. Book a table.
 > - **The old War Office:** **The Spy Bar** at The OWO, where Sotiris Konomi is CLASS Bar Manager of the Year 2026. Open Tuesday to Saturday from 5pm.
 > - **The cheapest way in:** **Opium** in Chinatown, where Classic Hour, 5pm to 7pm every day, puts every classic at £10.
@@ -47,7 +48,7 @@ The bars are ranked by how many independent sources name them: judged awards, ed
 * **Book ahead:** Archive & Myth (you arrive at your booking time through the Magic Mike Live entrance), and Nightjar, which takes walk-ins but recommends booking, especially for the music.
 * **Book or walk in:** The Natural Philosopher, Basement Sate, Supermax, Opium and The Mayor of Scaredy Cat Town. Barts takes walk-ins for its late Speakeasy Sundowners, Thursday to Saturday from 11pm.
 * **Expect a queue:** SOMA Soho holds a few tables for bookings and runs a first-in-line queue for the rest of the night.
-* **Check the day before you go.** The Natural Philosopher opens Thursday to Sunday only, Supermax Wednesday to Saturday, The Spy Bar Tuesday to Saturday, Blind Spot Tuesday to Saturday, and Barts is closed on Mondays and Tuesdays.
+* **Check the day before you go.** The Natural Philosopher opens Wednesday to Saturday only, Supermax Wednesday to Saturday, The Spy Bar Tuesday to Saturday, Blind Spot Tuesday to Saturday, and Barts is closed on Mondays.
 
 ## Where they are
 
@@ -62,7 +63,7 @@ The bars are ranked by how many independent sources name them: judged awards, ed
 | **King's Cross** | Supermax |
 | **Chelsea & Earl's Court** | Barts, Evans & Peel Detective Agency |
 
-**Cocktails** cost £13 to £19, with happy hours from £9 (see Cheapest below).
+**Cocktails** cost £13 to £22, with happy hours from £9 (see Cheapest below).
 
 ---
 
@@ -132,7 +133,7 @@ These five are named most often, across editorial lists, blogs and Reddit alike.
 
 ### Discount Suit Company, Spitalfields — the old tailor's
 
-*££ · 29A Wentworth Street, E1 7TB · #8 of 11, Time Out · Cited by 13 sources · [book a table](https://discountsuitcompany.co.uk/booking-enquiries/)*
+*££ · 29A Wentworth Street, E1 7TB · #8 of 11, Time Out · Cited by 13 sources · [booking enquiry](https://discountsuitcompany.co.uk/booking-enquiries/)*
 
 ![A long wooden bar with drawer fronts and iron hooks, bentwood stools, bare brick walls and old ceiling joists, with leather armchairs at the back of the room](../../assets/articles/best-cocktail-bars-london/discount-suit-company-bar-room.jpg)
 
@@ -142,7 +143,7 @@ These five are named most often, across editorial lists, blogs and Reddit alike.
 
 Inside it is a low room of bare brick and old joists, with classically inspired cocktails to a soundtrack the bar gives as Northern Soul and vintage rock 'n' roll.
 
-**Book, especially at the weekend:** the Reddit verdict is that it "ended getting a bit too busy".
+**Send a booking enquiry for the weekend:** the Reddit verdict is that it "ended getting a bit too busy". It opens at 5pm every day except Saturday, when it opens at 2pm, and closes at midnight Sunday to Wednesday, 1am Thursday and 2am Friday and Saturday.
 
 ### Nightjar, Old Street — the door beside the KFC
 
@@ -152,7 +153,7 @@ Inside it is a low room of bare brick and old joists, with classically inspired 
 
 *Nightjar on City Road. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Nightjar,_Shoreditch,_EC1_-_2026-07-12.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Thirteen sources, level with Discount Suit Company.** The door is a pair of dark wooden doors with a small brass nightjar on them, next to a KFC, and the bar is in the basement. The menu runs by era, pre-Prohibition to modern: a Singapore Sling at £15, a Charlie Chaplin at £14, an El Presidente at £17, and **cocktails at £14 to £18** in all.
+**Thirteen sources, level with Discount Suit Company.** The door is a pair of dark wooden doors with a small brass nightjar on them, next to a KFC, and the bar is in the basement. The menu runs by era, pre-Prohibition to modern: a Singapore Sling at £15, a Charlie Chaplin at £15, an El Presidente at £17, and **cocktails at £15 to £22** in all. **Happy hour, Sunday to Thursday from 6pm to 8pm, puts a monthly selection of cocktails at £9.**
 
 **Live jazz, blues, swing and funk every night from 9pm**, with a cover charge that goes to the musicians. Walk-ins are taken, but Nightjar recommends booking, and groups of up to 20 are accepted Sunday to Thursday only.
 
@@ -182,7 +183,7 @@ Eleven sources name it, more than any other bar that is hidden behind another bu
 
 Cocktails arrive in antique books and cigar boxes, at **£15 to £17**, with alcohol-free versions at £12. At the back is the Agave Garden, covered and heated.
 
-**Closed Monday and Tuesday.** Open from 5pm, until 1am Wednesday, 2am Thursday, 2.30am Friday and Saturday and midnight Sunday. On Thursday to Saturday nights from 11pm the late "Speakeasy Sundowners" take walk-ins who give the password at the door.
+**Closed Monday.** Open from 5pm, until 1am Tuesday and Wednesday, 2am Thursday, 2.30am Friday and Saturday and midnight Sunday. Over-21s only, and the bar asks for smart-casual dress with no sportswear. On Thursday to Saturday nights from 11pm the late "Speakeasy Sundowners" take walk-ins who give the password at the door.
 
 ### Experimental Cocktail Club, Chinatown — upstairs from Gerrard Street
 
@@ -214,7 +215,7 @@ The evening runs from an acoustic set to vinyl to deep house as it gets later. *
 
 **Every house cocktail, classic and freezer martini is £13.** Before 10pm, every day, the Pickleback Sour, Pickle Martini and Pickle Marg are **£10**, and on Thursdays drams from the "odd bins" shelf are £5.
 
-**Open Thursday to Sunday only**: 6pm to 11pm Thursday, 6pm to 1am Friday, 4pm to 1am Saturday, 4pm to 11pm Sunday. Walk-ins are welcome; booking is recommended.
+**Open Wednesday to Saturday only**: 6pm to 11pm Wednesday and Thursday, 6pm to 1am Friday, 4pm to 1am Saturday. Closed Sunday to Tuesday. Walk-ins are welcome; booking is recommended.
 
 #### The Vault at Milroy's, Soho — behind the bookcase
 
@@ -311,9 +312,9 @@ These are named by the same lists, often near the top, but each has its name ove
 *Cahoots in Kingly Court. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Cahoots,_Soho,_W1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 * **[Cahoots](https://www.cahoots.co.uk/underground/)**, Kingly Court — **the most-named "speakeasy" in this pass**, a 1940s Underground station in a former air-raid shelter, with seats in a tube carriage. The sign is lit over the door. Book for a group. Cited by 17 sources.
-* **[Happiness Forgets](https://www.happinessforgets.com/)**, Hoxton Square — a basement cocktail bar at 8-9 Hoxton Square, No.44 in the Top 50 Cocktail Bars 2026, open from 5pm every day. A board on the pavement points the way down. Cited by 9 sources.
-* **[Disrepute](https://www.disrepute.co.uk/)**, Kingly Court — No.45 in the Top 50 Cocktail Bars 2026, with cocktails at £16 to £18 and a 3am close. It calls itself "a hideaway", but its name is lit over the door at 4 Kingly Court. Cited by 7 sources.
-* **[69 Colebrooke Row](https://www.69colebrookerow.com/)**, Angel — Time Out's number one London speakeasy. It calls itself "the Bar with No Name", but the address is printed on the awning over the door. Live piano, house cocktails £15, and booking is advised. Cited by 3 sources.
+* **[Happiness Forgets](https://www.happinessforgets.com/)**, Hoxton Square — a basement cocktail bar at 8-9 Hoxton Square, No.44 in the Top 50 Cocktail Bars 2026, open from 5pm every day. Cited by 9 sources.
+* **[Disrepute](https://www.disrepute.co.uk/)**, Kingly Court — No.45 in the Top 50 Cocktail Bars 2026, with cocktails at £17 to £19 on its current menu and a 3am close Monday to Saturday. It calls itself "a hideaway", but its name is lit over the door at 4 Kingly Court. Cited by 7 sources.
+* **[69 Colebrooke Row](https://www.69colebrookerow.com/)**, Angel — Time Out's number one London speakeasy. It calls itself "the Bar with No Name", but the address is printed on the awning over the door. Live jazz, blues and rock and roll, house cocktails £15, and it is closed on Mondays. Cited by 3 sources.
 
 ![The green double doors of Disrepute at 4 Kingly Court, with DISREPUTE in a lit box sign above them, potted topiary either side and brass rope posts on the cobbles](../../assets/articles/best-speakeasy-bars-london/disrepute-kingly-court.jpg)
 
@@ -331,6 +332,7 @@ These are named by the same lists, often near the top, but each has its name ove
 * **Opium**, Chinatown — **every classic £10 from 5pm to 7pm**, every day. Cited by 9 sources.
 * **The Natural Philosopher**, Bethnal Green — pickle cocktails **£10 before 10pm**, everything else £13. Cited by 6 sources.
 * **Blind Spot**, Covent Garden — **second cocktail free from 5pm to 7pm**, Tuesday to Thursday. Cited by 6 sources.
+* **Nightjar**, Old Street — **a monthly selection at £9, 6pm to 8pm**, Sunday to Thursday. Cited by 13 sources.
 * **Basement Sate**, Soho — the list starts at **£13**. Cited by 4 sources.
 
 ## Late
