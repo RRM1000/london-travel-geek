@@ -5,7 +5,8 @@ description: "Fifteen independent sources and no judged award: what each London 
 heroImage: "../../assets/articles/best-barbecue-london/smokestak-hero.jpg"
 heroImageAlt: "A tray of sliced beef brisket with a black bark and a pink smoke ring, glazed pork ribs and pulled pork, with pickles and a pot of sauce on a wooden table"
 publishedAt: 2026-09-08
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -35,7 +36,7 @@ There is no judged award for London barbecue: **the British BBQ Society judges c
 > - **The most cited:** **Smokestak** in Shoreditch (nine of fifteen sources), brisket smoked overnight over English oak. The room is dark and loud.
 > - **Vegetables first:** **Acme Fire Cult** (seven sources), inside the 40FT brewery in Dalston. It takes bookings, which most brewery-yard places do not.
 > - **The Texan:** **Texas Joe's** by London Bridge, Hill Country barbecue, **closed Sunday and Monday**. Lunch is Thursday and Friday only.
-> - **Time Out's number one:** **Cue Point** in Notting Hill, Afghan flavours cooked through Texan technique. Open Tuesday to Saturday, takes bookings, fully halal.
+> - **Time Out's number one:** **Cue Point** in Notting Hill, Afghan flavours cooked through Texan technique. Open Tuesday to Sunday, takes bookings, fully halal.
 > - **The fun one:** **Cinder** in St John's Wood and Belsize Park, cooked on a coal-fired Josper grill rather than a smoker. Both sites take bookings.
 > - **For a group:** **Big Easy** in Chelsea, pit-cooked ribs and bargain-price lobster in a loud room with live bands.
 
@@ -101,7 +102,7 @@ It sits **inside a working brewery** in Dalston - the Bootyard on Abbot Street, 
 
 **Beef brisket, chicken thighs, pork ribs and mutton shoulder go over oak**. Sides include bacon-wrapped jalapeños and a cakey jalapeño cornbread.
 
-> ⚠️ **Check the day before you go.** It is **closed Sunday and Monday**. Lunch runs **Thursday and Friday only**, noon to 3pm; dinner Tuesday to Friday from 5pm, Saturday from noon, with last food orders at 9.30pm and the bar to 11pm. Booking is recommended.
+> ⚠️ **Check the day before you go.** It is **closed Sunday and Monday**. Lunch runs **Thursday and Friday only**, noon to 3pm; dinner Tuesday to Friday from 5pm, Saturday from noon, all until 10pm. It is at 8-9 Snowsfields, and walk-ins are welcome.
 
 ### Cue Point — Afghan flavours, Texan technique
 
@@ -111,7 +112,7 @@ It sits **inside a working brewery** in Dalston - the Bootyard on Abbot Street, 
 
 Saiq and Moroney also run the business as a training route for refugees: professional catering courses and qualifications, alongside language teaching and trauma therapy.
 
-After years of residencies across the city it now has a permanent home — **The Garden Bar, Grill & Smokehouse, 41 Bramley Road, W10 6SZ**, open Tuesday to Saturday for lunch from noon to 4pm and dinner from 6pm to 10pm, with a Sunday roast served noon to 6pm. **It takes bookings, and the kitchen is fully halal.**
+After years of residencies across the city it now has a permanent home — **The Garden Bar, Grill & Smokehouse, 41 Bramley Road, W10 6SZ**, open Tuesday to Saturday for lunch from noon to 4pm and dinner from 5pm to 10pm, with barbecue roast platters on Sunday from noon to 8pm. **It takes bookings, and the kitchen is fully halal.**
 
 ### Cinder — the one that is fun about it
 
