@@ -3,10 +3,10 @@ title: "The Best Burgers in London, Cross-Referenced Across Every Major List and
 seoTitle: "Best Burgers in London 2026: Ranked Across Every List"
 description: "Not our opinion. Every burger here is ranked by how many independent awards, critics and reviewers name it — and by what the National Burger Awards judges actually cooked against."
 publishedAt: 2026-08-31
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
-reviewBy: 2027-03-17
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -31,7 +31,7 @@ London's burgers come in two shapes: the **smash**, a thin patty pressed hard on
 
 Every restaurant below is ranked by **how many independent awards, critics and reviewers named it**, with the judged award weighted above the press and the press above the listings sites. Where they disagree, it gets its own section.
 
-> 💡 **The Short Version:** **Bleecker** and **The Plimsoll** are level at the top on seven sources each. **Honest Burgers** won the National Burger Awards 2026 with a burger that launched at one branch. **Supernova** in Soho sells two cheeseburgers at £10 each. **Dove** serves a 50-day dry-aged burger with gorgonzola. And **Jupiter Burger** at Netil Market is a hatch with a short menu.
+> 💡 **The Short Version:** **Bleecker** and **The Plimsoll** are level at the top on seven sources each. **Honest Burgers** won the National Burger Awards 2026 with a burger that launched at one branch. **Supernova** in Soho sells two cheeseburgers at £10 each. **Dove** offers a 50-day dry-aged burger with gorgonzola as a supplement course on its private dining menu. And **Jupiter Burger** at Netil Market is a hatch with a short menu.
 
 > 📊 **The evidence behind this guide.**
 > **9 sources carrying 110 citations** across **49 named burgers**. **24 are named by two or more independent sources; 6 carry a dated award.**
@@ -77,7 +77,7 @@ Add a shake (vanilla, cherry, Oreo or chocolate), made with Bleecker's soft serv
 
 ### The Plimsoll, Finsbury Park
 
-*££ · Finsbury Park · 6 min from Finsbury Park · walk-in · Cited by 7 sources · [website](https://www.theplimsoll.co.uk/)*
+*££ · Finsbury Park · 6 min from Finsbury Park · Cited by 7 sources · [website](https://www.theplimsoll.co.uk/)*
 
 ![A close-up of The Plimsoll's cheeseburger: a glossy brioche bun over a crusted beef patty, melted cheese, diced onion, a pickle slice and burger sauce](../../assets/articles/best-burgers-london/the-plimsoll-2.jpg)
 
@@ -245,11 +245,11 @@ A thick, dry-aged patty cooked pink. These are restaurants that make a burger, n
 
 *£££ · Notting Hill · book ahead · Cited by 4 sources*
 
-**A burger on the menu of a Notting Hill restaurant.**
+**A burger from a Notting Hill restaurant, served as a supplement course on its private dining menu.**
 
-The patty is **dry-aged for 50 days and finished with gorgonzola**; reviewers also describe bavette offcuts seared in beef dripping and Lyonnaise onions cooked in butter and champagne. It is very rich, and Dove's own sample menu recommends one between two, at an £18-a-head supplement.
+The patty is **dry-aged for 50 days and finished with gorgonzola**; reviewers also describe bavette offcuts seared in beef dripping and Lyonnaise onions cooked in butter and champagne. It is very rich: Dove's private dining sample menu offers it as a supplement course at £18 a head and recommends one between two guests. The à la carte sample menu on its website lists no burger.
 
-**£££.** Book through SevenRooms, or join the walk-in waitlist. 31 Kensington Park Road, just off Portobello Road, open for dinner Tuesday to Saturday and for lunch Thursday to Sunday.
+**£££.** Book through SevenRooms, or join the walk-in waitlist. 31 Kensington Park Road, just off Portobello Road, open for dinner Tuesday to Saturday and for lunch Thursday to Sunday, and closed 21 to 27 December.
 
 ### Blacklock, Shoreditch and across London
 
@@ -303,7 +303,7 @@ The **Double Miso Bacon Burger** is the one that won (£16.90): two 45-day-aged 
 
 ### Heard, Soho and Borough
 
-*££ · Soho and Borough · Cited by 3 sources*
+*££ · Soho, Borough and Covent Garden · Cited by 3 sources*
 
 ![A Heard burger on a metal tray lined with paper printed with the Heard name: two beef patties under a thick layer of melted cheese and pickles in a dark glossy toasted bun, with a pot of sauce and a cup of chips beside it](../../assets/articles/best-burgers-london/heard.jpg)
 
