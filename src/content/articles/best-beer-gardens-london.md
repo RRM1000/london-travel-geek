@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Beer_garden_of_the_Peo
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-01
 reviewBy: 2027-03-15
 sites: [london]
 canonicalSite: london
@@ -60,6 +60,7 @@ This guide counts how many independent lists name each pub for its garden. For r
 | **The Stag** | Belsize Park | A Garden Room with a retractable roof and a log burner |
 | **The Edinboro Castle** | Camden | A covered garden |
 | **The King's Arms** | Wandsworth | The Moatside, a covered area for up to 60, plus huts |
+| **The Eagle** | Shepherd's Bush | A covered and heated garden, plus covered huts |
 
 Everywhere else the garden is open but uncovered, which in November means a coat. **The Avalon's** back garden, **The Canonbury Tavern's** seafood shack and **The Crabtree's** barbecue are summer only.
 
@@ -94,7 +95,7 @@ An ivy-covered, family-run Irish pub on a residential street near Finsbury Park 
 
 *The Duke of Edinburgh on Ferndale Road. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh_pub_in_Brixton.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden the pub bills as one of South London's biggest and a **giant projector screen** for live sport; commentary is played only indoors. Beers include Brixton Brewery's on tap, cocktails are £11, and there is a happy hour on weekdays from 3pm to 7pm. **The garden closes at 9.30pm every day**, and there is no cover or heating. Tables for two to twenty can be booked with a £25 card hold, charged only if you do not turn up. Under-18s until 7pm Sunday to Thursday and 5pm on Friday and Saturday.
+A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden the pub bills as one of South London's biggest and a **giant projector screen** for live sport; commentary is played only indoors. Beers include Brixton Brewery's on tap, cocktails are £11, and there is a happy hour on weekdays from 3pm to 7pm. **The garden closes at 9.30pm every day**, and there is no cover or heating. Tables for two to twenty can be booked with a £25 card hold, charged only if you do not turn up. Under-18s until 7pm Monday to Friday and 5pm at weekends. It opens at 4pm Monday to Thursday, 3pm on Friday and noon at weekends.
 
 ### The Ship, Wandsworth — on the Thames
 
@@ -104,7 +105,7 @@ A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden t
 
 *The Ship on Jews Row. Photo: [Bill Boaden](https://commons.wikimedia.org/wiki/File:The_Ship,_Wandsworth_-_geograph.org.uk_-_4706098.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-A Young's pub on Jews Row with its outside space in several parts: decking on the river under the Ship sign, riverside cabins with their own screens, a **covered and heated pergola** in front of the outside bar, and a front terrace with heaters and an awning. Burgers come from the Ship Shack (order at the bar and they text you); cocktails are £14.50. **The riverside decking is walk-in only, all year**; the cabins, pergola and front terrace can be booked. Rugby is shown inside and out.
+A Young's pub on Jews Row with its outside space in several parts: decking on the river under the Ship sign, riverside cabins with their own screens, a **covered and heated pergola** in front of the outside bar, and a front terrace with heaters and an awning. Burgers come from the Ship Shack (order at the bar and they text you); cocktails are £14.50. **The riverside decking is walk-in only, all year**; the cabins, pergola and front terrace can be booked. Rugby is shown inside and out. It is over-21s from 5pm on Fridays and 3pm on Saturdays.
 
 ### People's Park Tavern — in Victoria Park
 
@@ -136,7 +137,7 @@ A Georgian pub in the Barnsbury conservation area off Upper Street, with **over 
 
 *Pub on the Park, Martello Street, London Fields. Photo: [Pub On The Park](https://maps.google.com/maps/contrib/113451543147166757794) on Google Maps.*
 
-Three outdoor decks and a garden on the edge of London Fields, with big umbrellas for rain and twelve screens for football, rugby and darts. The kitchen is run by From the Ashes, an east London barbecue smokehouse: jumbo wings, smoked meats, a burger and Sunday roasts with porchetta or bavette. Choose the sports booking type to sit in view of a screen; on spring and summer Saturdays there is one table per booking, up to ten, and the last booking is 3pm. Kitchen from 5pm on weekdays and noon at weekends.
+Three outdoor decks and a garden on the edge of London Fields, with big umbrellas for rain and twelve screens for football, rugby and darts. The kitchen is run by From the Ashes, an east London barbecue smokehouse: jumbo wings, smoked meats, a burger and Sunday roasts with porchetta or bavette. Choose the sports booking type to sit in view of a screen; on spring and summer Saturdays there is one table per booking, up to ten, and the last booking is 3pm. Kitchen from 5pm on Monday and Tuesday and from noon the rest of the week.
 
 ### The Crabtree — the quiet stretch of the Thames
 
@@ -166,7 +167,7 @@ A Grade II-listed inn built in 1585 on Spaniards Road, where the road narrows pa
 
 *The beer garden at Hope & Anchor, Acre Lane, Brixton. Photo: [Hope & Anchor](https://maps.google.com/maps/contrib/111951487957366794853) on Google Maps.*
 
-A Young's pub on Acre Lane whose garden is **covered and heated in winter**. It is full of more than ten named and decorated Tiki huts, each with its own TV, seating six to fifteen, plus a Mega Hut for forty; the open tables share the garden screens. It shows all live sport and the pub calls itself a home for prosecco parties. The kitchen serves every day from noon to 9pm. Huts are the thing to book, through the pub's site; they are bookable all year.
+A Young's pub on Acre Lane whose garden is **covered and heated in winter**. It is full of more than ten named and decorated Tiki huts, each with its own TV, seating six to fifteen, plus a Mega Hut; the open tables share the garden screens. It shows all live sport and the pub calls itself a home for prosecco parties. The kitchen serves every day from noon to 9pm. Huts are the thing to book, through the pub's site; they are bookable all year.
 
 ### The Leather Bottle — Earlsfield, huts and two outdoor bars
 
@@ -202,7 +203,7 @@ An independent pub on Culford Road, named after an island off the north Norfolk 
 
 *Clapton · Cited by 7 sources · #22 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=652fa217c3b8976d37310017)*
 
-A Young's pub on Upper Clapton Road whose refurbished garden now has **a new retractable roof over most of it**, heaters, blankets and an outdoor bar. Several screens and one very large one show Sky and TNT football and the Autumn Nations rugby; there are film nights and DJ nights in the garden and a weekly quiz. Pints come from local breweries, and the kitchen serves until 10pm Monday to Saturday. Book a spot through the pub's site.
+A Young's pub on Upper Clapton Road whose refurbished garden now has **a new retractable roof over most of it**, heaters, blankets and an outdoor bar. Several screens and one very large one show Sky and TNT football and live rugby; there are film nights and DJ nights in the garden and a weekly quiz. Pints come from local breweries, and the kitchen serves until 10pm Monday to Saturday. Book a spot through the pub's site.
 
 ### The Stag, Belsize Park — cabanas and a Garden Room
 
@@ -268,7 +269,7 @@ A Young's pub on Wandsworth High Street whose garden runs down to the River Wand
 
 *The White Swan's riverside terrace. Photo: [Robert Lamb](https://commons.wikimedia.org/wiki/File:View_of_The_White_Swan_pub_on_Riverside_-_geograph.org.uk_-_5039948.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**The Crown and Shuttle** is an East End pub on Shoreditch High Street with a garden reached by steps that closes at 10.30pm; a burger or wings with a pint is £17.50, and bookings go through its enquiry form. **The White Swan** is a 17th-century pub on the Thames at Twickenham, ten minutes' walk from the station; on Twickenham rugby days it opens early and serves no food. **The Magic Garden** on Battersea Park Road is a music pub with a large garden where it hands out blankets and hot water bottles, free gigs on Wednesdays and Thursdays and blues on Sunday afternoons.
+**The Crown and Shuttle** is an East End pub on Shoreditch High Street with a garden reached by steps that closes at 10.30pm; a burger or wings with a pint is £17.50 from noon to 3pm Tuesday to Friday, and bookings go through its enquiry form. **The White Swan** is a 17th-century pub on the Thames at Twickenham, ten minutes' walk from the station; on Twickenham rugby days it opens early and serves no food. **The Magic Garden** on Battersea Park Road is a music pub with a large garden where it hands out blankets and hot water bottles, a pub quiz on Wednesdays, an open jam night on Thursdays and free blues gigs on Sundays.
 
 ### The Eagle, The Avalon and The Castle
 
@@ -278,7 +279,7 @@ A Young's pub on Wandsworth High Street whose garden runs down to the River Wand
 
 *The Castle, Tooting · Tooting · Cited by 5 sources · [book a hut](https://bookings.designmynight.com/book?venue_id=572b22417fb8d7575d00c0d9)*
 
-**The Eagle** on Askew Road, a Young's pub, has two garden huts (one, My Place, fully covered), a party area for sixty and a burger shack; the garden closes at 9pm Sunday to Thursday and 10pm at weekends. **The Avalon** on Balham Hill has a **covered, heated courtyard and front terrace open all year** and hot cocktails in winter; its rear Summer Garden opens April to September only, and outdoor tables are first come unless you are ten or more. **The Castle** on Tooting High Street has seven mini-castle huts with sofas and TVs for ten to thirty-five, used for the Autumn Nations rugby.
+**The Eagle** on Askew Road, a Young's pub, has a covered and heated garden, covered garden huts, a restaurant for up to 70 and a weekend burger shack; the garden closes at 9pm Sunday to Thursday and 10pm at weekends. **The Avalon** on Balham Hill has a **covered, heated courtyard and front terrace open all year** and hot cocktails in winter; its rear Summer Garden opens April to September only, and outdoor tables are first come unless you are ten or more. **The Castle** on Tooting High Street has seven mini-castle huts with sofas and TVs for ten to thirty-five, which it fills for international rugby.
 
 ## Time Out's picks with fewer citations
 
@@ -300,7 +301,7 @@ A Fuller's pub on Highgate West Hill whose stable block dates from 1663, with tw
 
 *The garden at The Fox & Firkin, Lewisham High Street. Photo: [Fox & Firkin](https://maps.google.com/maps/contrib/110820922058754355349) on Google Maps.*
 
-A live-music pub on Lewisham High Street with a backyard garden that has **covered areas**, a restored 1950s first-class railway carriage for private hire, a pizza van and the Firkin Brewery next door, whose beer it pours. There is live music most nights, reggae to folk to jazz, and the garden is used as a stage. Open until 3am on Friday and Saturday; some events are ticketed and sell out.
+A live-music pub on Lewisham High Street with a backyard garden that has **covered areas**, a restored 1950s first-class railway carriage for private hire, a pizza van and the Firkin Brewery next door, whose beer it pours. There is live music most nights, reggae to folk to jazz, and the garden is used as a stage. Family-friendly until 8pm and 18+ after; no table bookings during events, and some events are ticketed.
 
 ### The Black Eel — Dalston, behind a pie-and-mash shop
 
