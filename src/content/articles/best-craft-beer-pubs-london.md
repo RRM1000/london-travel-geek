@@ -3,7 +3,7 @@ title: "The Best Craft Beer Pubs in London, Cross-Referenced Across Every Major 
 seoTitle: "Best Craft Beer Pubs in London 2026: Ranked"
 description: "There's no single London-wide CAMRA Pub of the Year — the branches judge separately. Thirty-four sources, 325 pubs, breweries and taprooms, and the CAMRA branch winners nobody puts on one list."
 publishedAt: 2026-06-08
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -20,7 +20,7 @@ faq:
   - q: "Where are London's best brewery taprooms?"
     a: "Two beer miles cover most of it. Bermondsey — the stretch of railway arches south of Tower Bridge — has The Kernel, Anspach & Hobday, Cloudwater and half a dozen more within a fifteen-minute walk of each other. Blackhorse Lane in Walthamstow is the newer beer mile, built around Exale Brewing & Taproom."
   - q: "Do London's craft beer pubs take bookings?"
-    a: "Most don't, and don't need to — a micropub with one room and a handpump is a walk-in by design. The taprooms with a kitchen behind them are the exception: Jolly Coopers in Epsom books online, and The Bear in Paddington and The Dark Horse in Croydon both run a booking page for food."
+    a: "Most don't, and don't need to — a micropub with one room and a handpump is a walk-in by design. The taprooms with a kitchen behind them are the exception: Exale, Hackney Church Brew Co, The Pembury Tavern, Howling Hops and Jolly Coopers in Epsom take bookings online, and The Bear in Paddington and The Dark Horse in Croydon both run a booking page for food."
   - q: "Which London pub still pours a pint at 6am?"
     a: "The Market Porter at Borough Market, one of only two pubs left in London with a licence for the old market trading hours — it opens 6am to 9am on weekdays before closing and reopening for the normal evening session."
 heroImage: ../../assets/articles/best-craft-beer-pubs-london/the-market-porter.jpg
@@ -33,9 +33,9 @@ This guide counts across the eleven branches that published a result, the editor
 
 > 💡 **The Short Version.**
 > - **The CAMRA winner:** **The Cockpit** in Chislehurst, Bromley's branch Pub of the Year four years running and the Greater London winner in 2026. There is no hot food, so eat first.
-> - **The five-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year in 2012, 2013, 2016, 2017 and 2019, with seven handpumps. Food stops at 2.45pm.
+> - **The five-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year in 2012, 2013, 2016, 2017 and 2019, with seven handpumps. The kitchen closes at 2.45pm.
 > - **The most cited:** **Anspach & Hobday: The Arch House** in Bermondsey (six sources), for its London Black porter. It closes early, around 7pm.
-> - **The taproom:** **Exale Brewing & Taproom** in Walthamstow, top of Time Out's list of 22. Open to 2am on Friday and Saturday.
+> - **The taproom:** **Exale Brewing & Taproom** in Walthamstow, top of Time Out's list of 22. Open Thursday to Sunday, to 2am on Friday and Saturday.
 > - **The original:** **Cask Pub & Kitchen** in Pimlico, open since 2009 and top of Secret London's list. Open to 11pm Monday to Saturday.
 > - **A beer mile on foot:** **Bermondsey** and **Blackhorse Lane**, the two the sources keep returning to. Most of this list is walk-in; book only where there is a kitchen.
 
@@ -89,9 +89,9 @@ A micropub: **one room, no music, no fruit machines**, with **cask ale poured by
 
 ShortList picked it for the best beer list in London and CAMRA's Sutton branch named it its 2026 winner, independently of each other. It is a mock-Tudor pub with **seven handpumps for real ale** and, per the branch's own count, more than ten Pub of the Year wins, five of them at Greater London level.
 
-Inside: **no TV, no muzak, no fruit machines**, a warren of small rooms rather than one bar, and a kitchen limited to soups and sandwiches.
+Inside: **no TV, no radio, no muzak**, a warren of small rooms rather than one bar, and home-cooked pub food from the kitchen, with rolls and pork pies as available.
 
-**Food service stops at 2.45pm** and the pub runs to 11pm most nights. 48 West Street, Carshalton SM5 2PR.
+**The kitchen closes at 2.45pm**, with some food until 10pm. The pub opens 12pm to 11pm Monday to Saturday and 12pm to 10.30pm on Sunday. 48 West Street, Carshalton SM5 2PR.
 
 **Site:** [hopecarshalton.co.uk](https://www.hopecarshalton.co.uk)
 
@@ -115,9 +115,9 @@ A single-room Victorian corner pub on Bermondsey Street and Cluny Mews, refurbis
 
 CAMRA describes it as "a classic story of rags to riches then back to rags and finally riches": a 1994 reinvention as a real ale and jazz pub, a threatened closure, and a second Pub of the Year win. Tweedy Pubs filmed a tour of the pub independently of the award.
 
-The pour is **a constantly changing range of cask ales, keg beers and real ciders**, in a plain room with no kitchen and no food beyond crisps and pork scratchings, and a jazz night that has run since the nineties.
+The pour is **a constantly changing range of cask ales, keg beers and real ciders**, in a plain room, with toasties, scotch eggs, sausage rolls and Pieminister pies on the food list, and a jazz night that has run since the nineties.
 
-**Closed Mondays; open 4pm to 11pm Tuesday and Wednesday, later Thursday to Saturday (1am on Friday and Saturday) and to 10pm on Sunday.** 26 Wenlock Road, London N1 7TA.
+**Closed Mondays; open 4pm to 11pm Tuesday and Wednesday, from 12pm Thursday to Sunday, to 1am on Friday and Saturday and 10pm on Sunday.** 26 Wenlock Road, London N1 7TA.
 
 **Site:** [wenlockarms.com](https://wenlockarms.com)
 
@@ -129,9 +129,9 @@ The pour is **a constantly changing range of cask ales, keg beers and real cider
 
 Its most recent branch win was in 2023. Rebel Atlas's independent guide calls it **"a revered Hop Back pub and south-west London cask beacon"**.
 
-It's the brewery's only tied house in London — a 1950s brick rebuild that CAMRA calls "a remarkably intact survivor of the early post-war period" — pouring **up to eight Hop Back beers**, Summer Lightning among them, plus a wine list, in a community pub with soups, sandwiches and a garden with a conservatory.
+It's the brewery's only tied house in London — a 1950s brick rebuild that CAMRA calls "a remarkably intact survivor of the early post-war period" — pouring **up to eight Hop Back beers**, Summer Lightning among them, plus lagers, ciders and wines, in a community pub with toasted sandwiches and a cheeseboard and a walled garden.
 
-**Open to 11pm Monday to Wednesday and 11.30pm Thursday to Sunday.** 78 Norman Road, South Wimbledon SW19 1BT.
+**Open from 3pm Monday to Friday and 12pm Saturday and Sunday; to 11pm Monday to Wednesday and 11.30pm Thursday to Sunday.** 78 Norman Road, South Wimbledon SW19 1BT.
 
 **Site:** [hopback.co.uk/our-pubs/the-sultan](https://www.hopback.co.uk/our-pubs/the-sultan)
 
@@ -143,7 +143,7 @@ It's the brewery's only tied house in London — a 1950s brick rebuild that CAMR
 
 Time Out's taproom countdown puts it top of 22, calling it **"a fun and friendly taproom"** on the Blackhorse Beer Mile. A former furniture factory with an industrial fit-out, it brews on site on a weekly cycle, across **fourteen taps**.
 
-It is **open to 2am on Friday and Saturday, with a late bar and regular live music**. Food runs to burgers and tacos rather than a kitchen menu.
+It is **open Thursday to Sunday only, to 2am on Friday and Saturday**, with a resident DJ at weekends. Tables can be booked on its site.
 
 Unit 2C Uplands Business Park, Blackhorse Lane, London E17 5QJ.
 
@@ -194,11 +194,11 @@ Nothing here won a branch award, but each is named by three or more independent 
 
 *££ · Bohemia Place, Hackney Central · Cited by 4 sources*
 
-A brewery and taproom in the railway arches of Bohemia Place (Arch 17 and the Barrel Store). Rebel Atlas calls the beer **"brewpub energy under the Overground,"** and the taproom runs **rotating own-brewed keg lines** alongside Hendl rotisserie chicken and buffalo wings.
+A brewery and taproom in the railway arches of Bohemia Place (Arch 17 and the Barrel Store). Rebel Atlas calls the beer **"brewpub energy under the Overground,"** and the taproom runs **rotating own-brewed keg lines** alongside Hendl rotisserie chicken from the in-house kitchen, with Sunday roasts.
 
 Expect it **loud and full on a Friday night**, with big shared wooden tables rather than a pub layout.
 
-**Closed Monday and Tuesday; open 5pm to 11pm Wednesday and Thursday, from 12pm Friday and Saturday, and to 10pm on Sunday.** 17 Bohemia Place, London E8 1DU.
+**Closed Monday and Tuesday; open 5pm to 11pm Wednesday and Thursday, from 12pm Friday and Saturday, and 12pm to 10pm on Sunday.** Tables can be booked on its site. 17 Bohemia Place, London E8 1DU.
 
 **Site:** [hackneychurchbrew.co](https://hackneychurchbrew.co)
 
@@ -212,7 +212,7 @@ A corner pub that's been pulling pints since 1856, now run as the tap house for 
 
 The kitchen belongs to **ACE Pizza**, resident since 2018, and the room keeps its hardwood floors and a bar billiards table rather than going for a taproom fit-out.
 
-**Open from 4pm Monday to Thursday and 12pm Friday to Sunday; to 11pm Sunday to Thursday and midnight Friday and Saturday.** 90 Amhurst Road, London E8 1JH.
+**Open 4pm to 11pm Monday to Thursday, 12pm to midnight Friday and Saturday and 12pm to 11pm on Sunday.** Tables can be booked on the pub's site. 90 Amhurst Road, London E8 1JH.
 
 **Site:** [pemburytavern.co.uk](https://pemburytavern.co.uk)
 
@@ -226,7 +226,7 @@ The kitchen belongs to **ACE Pizza**, resident since 2018, and the room keeps it
 
 A European-style beer hall rather than a traditional pub: long tables, high ceilings, food cooked and eaten in the same room. It fills up fast on a warm evening, close to Victoria Park.
 
-**Open to 11.30pm Sunday to Thursday and 1.30am Friday and Saturday.** 9 White Post Lane, London E9 5EN.
+**Open from midday daily, to 11.30pm Sunday to Thursday and 1.30am Friday and Saturday.** Bookings are taken, and worth making for parties of six or more at weekends. 9 White Post Lane, London E9 5EN.
 
 **Site:** [howlinghops.co.uk](https://www.howlinghops.co.uk)
 
@@ -242,7 +242,7 @@ The taproom of an online bottle shop that ships around a thousand different beer
 
 Plenty of seating inside, a beer garden out the back, and a wine and spirits range alongside the beer.
 
-**Open from 3pm Monday to Wednesday and 12pm Thursday to Sunday; closes at 11pm Monday to Saturday and 10pm on Sunday.** 99 Wallis Road, London E9 5LN.
+**Open from 3pm Monday to Wednesday and 12pm Thursday to Sunday; closes at 11pm Monday to Saturday and 10pm on Sunday.** Tables can be reserved on its site. 99 Wallis Road, London E9 5LN.
 
 **Site:** [beermerchantstap.com](https://beermerchantstap.com)
 
@@ -258,7 +258,7 @@ The beer to order is **London Black**, a revival of the old London Porter style,
 
 A working mixed-fermentation brewery with a taproom: **twelve beers on tap**, an arched ceiling and a bottle shop by the door.
 
-**Closes early, around 7pm.** 118 Druid Street, London SE1 2HH.
+**Open Thursday to Sunday only, and closes early, around 7pm.** 118 Druid Street, London SE1 2HH.
 
 **Site:** [anspachandhobday.com/the-arch-house](https://www.anspachandhobday.com/the-arch-house)
 
@@ -274,7 +274,7 @@ ShortList calls it **"London's most important independent brewery,"** and MyBeer
 
 If an older write-up sends you to "the arch," that's the pre-2024 site — brewing still happens there, but the bar moved next door.
 
-**Open Wednesday to Sunday only: to 10pm Wednesday to Friday, 9pm Saturday and 8pm Sunday.** 132 Spa Road, London SE16 3AE.
+**Open Wednesday to Sunday only: 12pm to 10pm Wednesday to Friday, 11am to 9pm Saturday and 12pm to 8pm Sunday.** Groups of four or more can book; on Saturdays it takes only large bookings of 20 to 30. 132 Spa Road, London SE16 3AE.
 
 **Site:** [thekernelbrewery.com/tap.php](https://www.thekernelbrewery.com/tap.php)
 
@@ -290,7 +290,7 @@ The sign outside says **"Ales, Cider, Meat"**: small-batch beers and ciders from
 
 It **takes card as well as cash**, though it was cash-only for years.
 
-**Open until midnight.** 139 Highgate Road, London NW5 1LE.
+**Open from midday daily, closing around 11pm or midnight; no bookings.** 139 Highgate Road, London NW5 1LE.
 
 **Site:** [thesouthamptonarms.co.uk](http://www.thesouthamptonarms.co.uk)
 
@@ -302,11 +302,11 @@ It **takes card as well as cash**, though it was cash-only for years.
 
 *££ · Euston Road · Cited by 3 sources*
 
-This is the west one of two matching Grade II-listed lodges that once marked the entrance to the old Euston station. It describes itself as **"London's original cask ale, real cider and craft beer tavern,"** and runs **forty-seven draught lines** with no brewery tie. One visitor singled out **London Black**, Anspach & Hobday's porter, as the best stout they'd had in the country.
+This is the west one of two matching Grade II-listed lodges that once marked the entrance to the old Euston station. It has poured beer since 2010, on a rotating cask and keg list with a lean towards **German and Czech beers**. One visitor singled out **London Black**, Anspach & Hobday's porter, as the best stout they'd had in the country.
 
-It's small: one ground-floor room, a smaller room upstairs and heated outside seating, five minutes' walk from the Euston platforms.
+It's small inside: one ground-floor room and a smaller room upstairs, plus a beer garden, opened in 2021, with seating for more than 100. It is five minutes' walk from the Euston platforms.
 
-**Open to 11pm Monday to Saturday and 10pm Sunday.** West Lodge, 190 Euston Road, London NW1 2EF.
+**Open 11am to 11pm Monday to Saturday and 12pm to 10pm Sunday.** West Lodge, 190 Euston Road, London NW1 2EF.
 
 **Site:** [eustontap.com](https://eustontap.com)
 
@@ -320,7 +320,7 @@ Run by Richard Dinwoodie and Mike Hill, the founders of the online retailer Utob
 
 Mostly standing room, and it fills when Borough Market does; go early or late.
 
-**Closes at 10pm.** 14A Winchester Walk, London SE1 9AG.
+**Open to 11pm Monday to Saturday and 10pm on Sunday.** 14A Winchester Walk, London SE1 9AG.
 
 **Site:** [utobeer.co.uk/the-rake](https://www.utobeer.co.uk/the-rake)
 
@@ -334,7 +334,7 @@ Mostly standing room, and it fills when Borough Market does; go early or late.
 
 ## By style: cask, keg or taproom
 
-**Cask, or "real ale"** finishes conditioning in the cask itself and is pulled by handpump, or in a few pubs here, straight off the cask by gravity with no pump at all. Most of the winners above pour it, and The Cockpit and The Dodo Micropub both serve by gravity rather than handpump. **The Market Porter** at Borough Market runs twelve handpumps and opens 6am to 9am on weekdays under an old market trading licence, one of only two pubs in the city with that right; its other hours run to 10.30pm.
+**Cask, or "real ale"** finishes conditioning in the cask itself and is pulled by handpump, or in a few pubs here, straight off the cask by gravity with no pump at all. Most of the winners above pour it, and The Cockpit and The Dodo Micropub both serve by gravity rather than handpump. **The Market Porter** at Borough Market runs twelve handpumps and opens 6am to 9am on weekdays under an old market trading licence, one of only two pubs in the city with that right. It then reopens from 10am to 11pm Monday to Friday, 12pm to 11pm on Saturday and 12pm to 10.30pm on Sunday.
 
 ![The Market Porter's green Victorian frontage at Borough Market, with a chalkboard advertising its 6am to 9am early morning opening](../../assets/articles/best-craft-beer-pubs-london/the-market-porter.jpg)
 
@@ -368,11 +368,11 @@ Holborn's **Ye Olde Mitre** — a completely different pub from the Barnet CAMRA
 
 **Most of this list is walk-in.** The CAMRA branch winners above are almost all one-room micropubs; turn up and find a seat if there is one.
 
-**The exception is anywhere with a real kitchen.** Jolly Coopers in Epsom books online through Dojo; The Bear in Paddington and The Dark Horse in Croydon both run their own booking pages for food.
+**The exception is anywhere with a real kitchen.** Exale, Hackney Church Brew Co, The Pembury Tavern and Howling Hops take table bookings on their own sites. Jolly Coopers in Epsom books online through Dojo; The Bear in Paddington and The Dark Horse in Croydon both run their own booking pages for food.
 
 **Cash-only is rarer than its reputation.** The Southampton Arms took cash only for years and now takes card as well.
 
-**Hours vary more than in a restaurant guide.** Anspach & Hobday's taproom closes around 7pm, The Kernel's between 8pm and 10pm and only Wednesday to Sunday, and The Southampton Arms runs to midnight. Check the hours before travelling out to a brewery taproom.
+**Hours vary more than in a restaurant guide.** Anspach & Hobday's taproom opens Thursday to Sunday and closes around 7pm, The Kernel's between 8pm and 10pm and only Wednesday to Sunday, and The Southampton Arms closes around 11pm or midnight. Check the hours before travelling out to a brewery taproom.
 
 **"Real ale" and "craft beer" are not opposites here.** Most of the pubs above pour both, a handpump row and a keg wall side by side.
 
