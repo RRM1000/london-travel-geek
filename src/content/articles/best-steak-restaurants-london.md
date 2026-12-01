@@ -3,8 +3,8 @@ title: "The Best Steak in London, Cross-Referenced Across Every Major Guide and 
 seoTitle: "Best Steak Restaurants London 2026: Ranked by Consensus"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-24
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-15
 sites: [london]
@@ -76,7 +76,7 @@ Ranked by how many independent sources name each one, with the World's 101 Best 
 
 **British beef dry-aged and grilled over charcoal**, in converted buildings, among them a former brewery at Seven Dials and a former hops warehouse at Borough. Spitalfields, opened in 2006, was the original.
 
-Native-breed beef, dry-aged on the bone and cooked over charcoal rather than in a broiler. **Porterhouse and prime rib, priced by the 100g** (from £14 at Spitalfields in November 2026); order the **bone-marrow gravy** and dripping-cooked chips. The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-london/#hawksmoor-spitalfields).
+Native-breed beef, dry-aged on the bone and cooked over charcoal rather than in a broiler. **Porterhouse and prime rib, priced by the 100g** (bone-in prime rib £14, porterhouse and prime rib £16 at Spitalfields in December 2026); order the **bone-marrow gravy** and dripping-cooked chips. The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-london/#hawksmoor-spitalfields).
 
 **££££, so book ahead for dinner.** Several London sites; Spitalfields, Guildhall and Air Street are the ones people name.
 
@@ -226,7 +226,7 @@ A coal fire and an aged rib chop. **Txuleta comes from old dairy cows rather tha
 
 Tomos Parry cooking over wood in a first-floor room at 4 Redchurch Street. The **whole grilled turbot** is what it is known for, but the beef placed it 17th in the world.
 
-**Site:** [bratrestaurant.com](http://bratrestaurant.com/)
+**Site:** [bratrestaurant.co.uk](https://bratrestaurant.co.uk/)
 
 #### Macellaio RC, South Kensington
 
