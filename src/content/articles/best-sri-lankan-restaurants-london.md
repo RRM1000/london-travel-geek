@@ -119,7 +119,7 @@ The menu comes from Jaffna in the north by way of chef Cynthia Shanmugalingam's 
 
 *Kolamba's dining room.*
 
-**Vaira's jaggery beef**, marinated overnight in palm sugar and spice and cooked slowly the next day, is the dish everyone orders. Beside it, **hot butter cuttlefish**, a pineapple fry with curry leaves and shallots, and **parippu** — red lentils in coconut milk with turmeric, the daily dal of every Sri Lankan household. On weekdays from noon to 4pm Soho serves **Lunch like a Lankan**, a rice and curry bowl with a starter and dessert, £20 for two courses and £25 for three, for groups of up to six. A £30 pre-theatre menu runs Monday to Friday from 4pm to 6pm.
+**Vaira's jaggery beef**, marinated overnight in palm sugar and spice and cooked slowly the next day, is the dish everyone orders. Beside it, **hot butter cuttlefish**, a pineapple fry with curry leaves and shallots, and **parippu** — red lentils in coconut milk with turmeric, the daily dal of every Sri Lankan household. On weekdays from noon to 4pm Soho serves **Lunch like a Lankan**, a rice and curry bowl with a starter and dessert, £20 for two courses and £25 for three, for groups of up to six.
 
 **Soho is open noon to 10pm Monday to Saturday and noon to 9pm Sunday, and the bar counter is kept for walk-ins.** Soho books online for up to 16 (a set menu above nine). Kolamba East, at 12 Blossom Street, takes up to 14 in the main room and up to 26 in its private dining room by enquiry. East also does a Saturday Island Feast, £35 a head for two or more, with unlimited hoppers.
 
