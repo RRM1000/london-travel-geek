@@ -3,8 +3,8 @@ title: "The Best Pizza in London, Cross-Referenced Across Every Major List and R
 seoTitle: "Best Pizza in London 2026: Ranked Across Major Lists"
 description: "Not our opinion. Every pizzeria here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-22
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-15
 sites: [london]
@@ -22,7 +22,7 @@ faq:
   - q: "Do I need to book a pizzeria in London?"
     a: "Mostly no. Paulie's, L'Antica Pizzeria da Michele (which takes no reservations at all), Homeslice at Neal's Yard, Detroit Pizza London, Pizza Pilgrims and Franco Manca all take walk-ins, and Vincenzo's and Breadstall sell by the slice. The exceptions worth planning are Napoli on the Road's Soho tasting menu, which books separately online, and Crisp Pizza, whose pizzeria takes bookings while the pub holds space for walk-ins."
   - q: "Where do I get pizza by the slice in London?"
-    a: "Vincenzo's on Bethnal Green Road sells pizza by the slice from noon, Bad Boy Pizza Society sells slices at Seven Dials Market, and Breadstall runs a pizza slice counter on Berwick Street in Soho, selling by the quarter, half or whole. Paulie's on Commercial Street, Carmela's on Upper Street, Sarv's Slice in Ealing and Sud Italia at Old Spitalfields Market are the others to try."
+    a: "Vincenzo's on Bethnal Green Road sells pizza by the slice from noon, Bad Boy Pizza Society sells slices at Seven Dials Market, and Breadstall runs a pizza slice counter on Berwick Street in Soho, selling by the quarter, half or whole. Paulie's on Commercial Street, Sarv's Slice in Ealing and Voodoo Ray's in Dalston are the others to try."
   - q: "Where can I get vegan pizza in London?"
     a: "Purezza in Camden Town is an entirely vegan pizza restaurant. Rudy's in Soho has plant-based pizzas on its menu, and Alley Cats Pizza in Marylebone lists a vegan pizza, the Vegan 'N' Fire with vegan nduja."
 ---
@@ -93,7 +93,7 @@ The title is decided at a live cook-off, where finalists make their pizza in fro
 
 ### Short Road Pizza, Leyton
 
-*££ · Leyton · William The Fourth, 816 High Road · walk-in · Cited by 4 sources · Winner, National Pizza Awards 2025 · #1 of 21, Time Out · [website](https://shortroadpizza.com/)*
+*££ · Leyton · William The Fourth, 816 High Road · Cited by 4 sources · Winner, National Pizza Awards 2025 · #1 of 21, Time Out · [website](https://shortroadpizza.com/)*
 
 Short Road won the 2025 national title from the back of a Leyton brewery pub. Riccardo Demuru's Short Road Marinara took the title and Time Out's top spot in London: confit garlic purée, spicy chimichurri, fresh stracciatella and Cantabrian anchovies on a Romana base — thin, long-fermented, crisp right to the edge. He took the Alternative Slice Award the same night with a vegan one.
 
@@ -105,13 +105,13 @@ Short Road won the 2025 national title from the back of a Leyton brewery pub. Ri
 
 ### Napoli on the Road, Chiswick
 
-*££ · Chiswick · 8 min from Turnham Green · Cited by 6 sources · #1 in Europe and Top Pizzeria in England, 50 Top Pizza 2026 · #16 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/napoliontheroadsoho/reservations)*
+*££ · Chiswick · 8 min from Turnham Green · Cited by 6 sources · #1 in Europe and Top Pizzeria in England, 50 Top Pizza 2026 · #16 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/napoliontheroad/reservations)*
 
 **A Chiswick pizzeria, first in Europe in the 2026 50 Top Pizza rankings.**
 
 A long-fermented Neapolitan base with **seasonal toppings**. Order the **margherita** first. The pizzeria's own site also lists World's No.1 Pizzeria 2026 from 50 Top Pizza.
 
-**££.** The Chiswick pizzeria is at 9A Devonshire Road. Napoli on the Road also has sites at 140 Wardour Street in Soho and 12 Red Lion Street in Richmond, each with its own booking page, so check which one you are booking.
+**££.** The Chiswick pizzeria is at 9A Devonshire Road, open from 5pm to 10pm Monday to Thursday and noon to 10.15pm Friday to Sunday. Napoli on the Road also has sites at 140 Wardour Street in Soho and 12 Red Lion Street in Richmond, each with its own booking page, so check which one you are booking.
 
 ![A Neapolitan pizza at Napoli on the Road with a puffed, leopard-spotted crust, tomato and mozzarella swirled across the base and fresh basil leaves on top](../../assets/articles/best-pizza-london/napoli-on-the-road.jpg)
 
@@ -141,9 +141,9 @@ Named by many sources, with no single ranking behind them.
 
 *££ · Marylebone · Paddington Street · Cited by 9 sources · #6 of 21, Time Out · #4 of 12, The Infatuation · [book a table](https://www.sevenrooms.com/explore/alleycatsmarylebone/reservations/create/search/)*
 
-The only New York-style pizzeria that Time Out, The Infatuation and Country & Town House all name. Fourteen-inch pies and Southern Italian ingredients.
+The only New York-style pizzeria that Time Out, The Infatuation and Country & Town House all name. Its own site describes an NYC-style pizzeria serving 14-inch pizzas, salads and desserts.
 
-Most sites sell whole pies rather than slices. There are four — 22 Paddington Street in Marylebone, 342 King's Road in Chelsea, 84 Westbourne Grove and 233 Portobello Road — and Portobello Road runs a slice counter alongside the dining menu.
+There are four sites — 22 Paddington Street in Marylebone, 342 King's Road in Chelsea, 84 Westbourne Grove and 233 Portobello Road — each open noon to 11pm every day and each with its own booking page.
 
 ![An Alley Cats pizza cut into slices on a metal tray, tomato sauce and thin melted cheese under dollops of green pesto and a scatter of dried oregano, held up on the pavement outside](../../assets/articles/best-pizza-london/alley-cats-portobello-road.jpg)
 
@@ -151,7 +151,7 @@ Most sites sell whole pies rather than slices. There are four — 22 Paddington 
 
 ### Bad Boy Pizza Society, Covent Garden
 
-*£ · Covent Garden · Seven Dials Market · walk-in · Cited by 8 sources · 3rd, National Pizza Awards 2026 · #3 of 21, Time Out · #6 of 12, The Infatuation · [website](https://badboypizzasoc.com/locations/)*
+*£ · Covent Garden · Seven Dials Market · Cited by 8 sources · 3rd, National Pizza Awards 2026 · #3 of 21, Time Out · #6 of 12, The Infatuation · [website](https://badboypizzasoc.com/locations/)*
 
 Twenty-two-inch New York pies sold by the slice from a counter inside Seven Dials Market, and a two-time National Pizza of the Year winner — 2022 with the Pepperoni Alla Vodka, 2024 with the Sausage Party. It took third in 2026 with the Vodka Sausage.
 
@@ -193,9 +193,9 @@ A **long-fermented, heavily blistered base** with toppings away from the Neapoli
 
 *£ · Shoreditch · 122 Bethnal Green Road · walk-in · Cited by 6 sources · #9 of 21, Time Out · #3 of 12, The Infatuation · [website](https://vincenzospizzas.com/)*
 
-**A Shoreditch counter where New York meets Naples.** A wide pie on a long-fermented dough, Neapolitan under the middle and New York in the proportions, sold by the slice as well as whole.
+**A Shoreditch counter selling New York-style pizza by the slice**, from a founder who learned the slice counters of Manhattan and Brooklyn, then went to Naples. Its own site says "NYC fold meets Italian soul".
 
-The Shoreditch counter is open from noon: to 10pm Monday to Wednesday, to 11pm Thursday to Saturday and to 7.30pm on Sunday. The Bushey branch at 42 High Street is where it started.
+The Shoreditch counter is open from noon: to 10pm Monday to Wednesday, to 11pm Thursday to Saturday and to 7.30pm on Sunday. There is a second branch at 42 High Street, Bushey, open Tuesday to Sunday from 3pm to 9.30pm.
 
 ![A wide New York-style pepperoni pizza on a metal tray at Vincenzo's, cut into slices and covering most of the table, with shakers of chilli flakes and dried oregano beside it](../../assets/articles/best-pizza-london/vincenzos.jpg)
 
@@ -203,9 +203,9 @@ The Shoreditch counter is open from noon: to 10pm Monday to Wednesday, to 11pm T
 
 ### Yard Sale Pizza, Clapton
 
-*££ · Clapton · 105 Lower Clapton Road · walk-in · Cited by 6 sources · 3rd, National Pizza Awards 2025 · #8 of 21, Time Out · [website](https://yardsalepizza.com/shop/clapton/)*
+*££ · Clapton · 105 Lower Clapton Road · Cited by 6 sources · 3rd, National Pizza Awards 2025 · #8 of 21, Time Out · [website](https://yardsalepizza.com/shop/clapton/)*
 
-The Clapton shop opened in May 2014 and is the smallest of the group; **it does delivery and collection only, with dine-in closed**, and is open from 4pm Monday to Thursday and from noon Friday to Sunday. British ingredients and a vegan menu. Paolo Burini's Ragu Pazzo took third in Britain in 2025, and the kitchen reached the 2026 final with The Gaeng Pizza Gang.
+The Clapton shop opened in May 2014 and is the smallest of the group; **it does delivery and collection only, with dine-in closed**, and is open from 4pm Monday to Thursday and from noon Friday to Sunday, closing at 10pm (10.30pm on Friday and Saturday). British ingredients and a vegan menu. Paolo Burini's Ragu Pazzo took third in Britain in 2025, and the kitchen reached the 2026 final with The Gaeng Pizza Gang.
 
 The group has shops across London, from Chiswick and Queen's Park to Bermondsey, Balham and Walthamstow, which are listed on its site.
 
@@ -241,7 +241,7 @@ The London arm of the Naples pizzeria founded in 1870. The menu is deliberately 
 
 *££ · Peckham · 1 min from Queen's Road Peckham · Cited by 2 sources · #48 in Europe, 50 Top Pizza · [book a table](https://conniespizzeria.com/)*
 
-Entered the European ranking at 48 within a year of opening and took the One to Watch award for 2026 with it. It sits in the railway arches directly under Queen's Road Peckham station, in the old Little Kudu site.
+Entered the European ranking at 48 within a year of opening and took the One to Watch award for 2026 with it. It is at 133 Station Passage, in the railway arches under Queen's Road Peckham station, open Monday to Thursday 5pm to 10pm, Friday and Saturday noon to 10pm and Sunday noon to 9pm.
 
 Andrea Asciuti, who founded 081 Pizzeria, calls the style "Bri-talian": a crisp London base built with Italian method.
 
@@ -249,9 +249,9 @@ Andrea Asciuti, who founded 081 Pizzeria, calls the style "Bri-talian": a crisp 
 
 #### Napoli on the Road Soho, Soho
 
-*£££ · Soho · 140 Wardour Street · book weeks ahead · London's first pizza tasting menu · [book a table](https://www.sevenrooms.com/explore/napoliontheroadsoho/reservations)*
+*£££ · Soho · 140 Wardour Street · tasting menu booked online · [book a table](https://www.sevenrooms.com/explore/napoliontheroadsoho/reservations)*
 
-Seven courses, four of them pizza, in a basement under Wardour Street. Around £65 a head, with the wine pairing charged on top. It opens with fritti and works through a white pizza with asparagus and anchovy colatura before the margherita. The ground floor is a separate à la carte restaurant; the tasting menu downstairs books separately.
+The Soho pizzeria at 140 Wardour Street serves an à la carte menu from noon to 10.30pm every day, and children under 10 are welcome until 6pm. The tasting menu is booked separately, on its [own page](https://www.sevenrooms.com/experiences/napoliontheroadsoho/tasting-menu-6264467751878656).
 
 ### New York
 
@@ -259,11 +259,11 @@ Thinner, wider, foldable, often sold by the slice.
 
 #### Spring Street Pizza, Borough
 
-*££ · Borough · Arch 32, Southwark Street · Cited by 4 sources · #4 of 21, Time Out · #9 of 12, The Infatuation · [book a table](https://www.opentable.co.uk/r/spring-street-pizza-southwark)*
+*££ · Borough · Arch 32, Southwark Street · Cited by 4 sources · #4 of 21, Time Out · #9 of 12, The Infatuation · [book a table](https://www.opentable.co.uk/r/spring-street-pizza-reservations-southwark?restref=400773&lang=en-GB)*
 
-Tom Kemble, who held a star at Bonhams, makes eighteen-inch New York slices under a railway arch off O'Meara Street. The dough is a biga fermented past forty-eight hours.
+A pizzeria in Borough led by Michelin-starred chef Tom Kemble, under the railway arches. The 18-inch New York-inspired pizzas start with a house-made biga dough fermented for up to 72 hours.
 
-A few minutes from Borough Market, London Bridge and the Shard.
+Open Tuesday to Saturday noon to 10pm and Sunday noon to 9pm, closed Monday. A few minutes from Borough Market, London Bridge and the Shard.
 
 #### Paulie's, Spitalfields
 
@@ -279,15 +279,15 @@ A chewy base somewhere between New York and Naples, on the Victoria Park village
 
 #### Carmela's Pizzeria, Islington
 
-*££ · Islington · 149A Upper Street · walk-in · Cited by 3 sources · #12 of 21, Time Out · #11 of 12, The Infatuation · [website](https://linktr.ee/Carmelaspizzeria)*
+*££ · Islington · 149A Upper Street · Cited by 3 sources · #12 of 21, Time Out · #11 of 12, The Infatuation · [website](https://linktr.ee/Carmelaspizzeria)*
 
-A softer, foldable New York slice on Upper Street.
+Pizzas inspired by East Coast US pizzerias: a cheese pie rooted in the New York slice and a tomato pie closer to New Haven. It serves whole 13-inch pies only, not slices. Half the room takes bookings, for up to four people online, and the other half is kept for walk-ins.
 
 #### Lauretta's, Bethnal Green
 
 *££ · Bethnal Green · 93 Columbia Road · Cited by 3 sources · #5 of 12, The Infatuation*
 
-Thin, with a puffy crust, on Columbia Road; Sunday lunch coincides with the flower market and the rest of the week is evenings only. Closed Mondays.
+Thin pizza with a puffy crust, at 93 Columbia Road.
 
 #### 67 Sourdough, East Finchley
 
@@ -301,17 +301,17 @@ Detroit squares and Chicago deep dish.
 
 #### Ria's, Notting Hill
 
-*££ · Notting Hill · Cited by 5 sources · #21 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/riasnottinghill/reservations/create/search/?venues=riasnottinghill%2Criassoho)*
+*££ · Notting Hill · 29 All Saints Road · Cited by 5 sources · #21 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/riasnottinghill/reservations/create/search/?venues=riasnottinghill%2Criassoho)*
 
 Thick, crisp-edged Detroit pies, baked in a rectangular steel pan so the cheese caramelises against the sides into what Detroit calls the frico edge. Matched to a natural wine list.
 
-A second site is at 29 Foubert's Place in Soho, with a wine cave downstairs.
+A second site is at 29 Foubert's Place in Soho. Both open noon to 11pm Monday to Saturday and noon to 10pm on Sunday, take bookings for up to five people and keep tables back for walk-ins.
 
 #### Detroit Pizza London, Spitalfields
 
 *££ · Spitalfields · 75 Commercial Street · Cited by 3 sources · [website](https://detroitpizzalondon.com/)*
 
-Baked in blue steel pans so the cheese caramelises against the edge — crunchy corners and a light middle.
+Baked in blue steel pans so the cheese caramelises against the edge — crunchy corners and a light middle. Walk-in, pickup and delivery; open from 4pm on Monday and noon to 10pm Tuesday to Sunday.
 
 ![The dining room at Detroit Pizza London, brick walls hung with framed American memorabilia above a long shared table](../../assets/articles/best-pizza-london/detroit-pizza-london.jpg)
 
@@ -321,25 +321,17 @@ Baked in blue steel pans so the cheese caramelises against the edge — crunchy 
 
 *££ · Soho · 22–25 Dean Street · Cited by 4 sources · #19 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/japescamden/reservations/create/search/)*
 
-Chicago deep dish, in a pan deep enough for a long cheese pull. Also in Greenwich and Camden.
+Chicago deep dish, in a pan deep enough for a long cheese pull, plus the "London Style" pizza the Soho kitchen invented in 2023, which combines the deep dish with Detroit, Sicilian and Grandma styles and a caramelised cheese edge. Also in Greenwich and Camden.
 
 Deep dish is slow to cook, so expect a wait and do not arrive starving.
 
-#### Little Earthquakes, Stoke Newington
-
-*££ · Stoke Newington · The Railway Tavern, 2 St Jude Street · Cited by 3 sources · #18 of 21, Time Out · [website](https://littleearthquakes.co.uk/)*
-
-Neil Rankin of Temper doing deep-dish modelled on the frozen supermarket pizzas he grew up on, and a 2025 National Pizza Awards finalist. A residency, so the pub's hours govern it.
-
-### Neapolitan you can walk into
-
 #### Rudy's Pizza Napoletana, Soho
 
-*££ · Soho · 80 Wardour Street · walk-in · Cited by 6 sources · #7 of 21, Time Out · Highly Commended, PAPA Industry Awards 2025 · [book a table](https://www.rudyspizza.co.uk/book-now)*
+*££ · Soho · 80 Wardour Street · Cited by 6 sources · #7 of 21, Time Out · Highly Commended, PAPA Industry Awards 2025 · [book a table](https://www.rudyspizza.co.uk/book-now)*
 
 Accredited by the Associazione Verace Pizza Napoletana, meaning the dough, the flour and the oven all meet the association's written standard.
 
-A 2025 National Pizza Awards finalist, highly commended behind Pizza Pilgrims for the PAPA Industry Awards' chain of the year that year, with sites including Wardour Street and Tottenham Court Road. Soho takes bookings for small groups and has plant-based pizzas.
+A 2025 National Pizza Awards finalist, highly commended behind Pizza Pilgrims for the PAPA Industry Awards' chain of the year that year, with sites including Wardour Street and Tottenham Court Road. Soho is open from 11.45am to 9.30pm, or 10.30pm on Friday and Saturday, and takes bookings for small groups and larger parties.
 
 #### Zia Lucia, Holloway
 
@@ -351,13 +343,13 @@ Four doughs, each fermented for 48 hours. A 2025 National Pizza Awards finalist.
 
 *££ · Stratford · Cited by 3 sources · #13 of 21, Time Out · [book a table](https://www.berberepizzeria.co.uk/book-here/)*
 
-An Italian group doing sourdough bases with crisp bottoms and a light, fluffy rim, split into halves so a table can order two things. The London pizzeria is in Westfield Stratford.
+An Italian group doing sourdough bases with crisp bottoms and a light, fluffy rim, split into halves so a table can order two things. London sites are in Westfield Stratford, Clapham, Kentish Town, Marylebone and Tottenham Court Road; the last takes no bookings.
 
 #### Homeslice, Covent Garden
 
 *££ · Covent Garden · 2 min from Covent Garden · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/homeslicecity/reservations/create/search/)*
 
-Twenty-inch pizzas sold whole or by the slice, with toppings split across halves. Built for groups rather than couples — two people will struggle and four will do fine. Neal's Yard is the original, and it is walk-in only; the other sites take bookings.
+Twenty-inch pizzas sold whole or by the slice, with toppings split across halves. Built for groups rather than couples — two people will struggle and four will do fine. Neal's Yard is the original, and it is walk-in only; the City site in Bloomberg Arcade takes bookings.
 
 #### Pizza Pilgrims, Soho
 
@@ -377,7 +369,7 @@ Started as a Soho market cart in 2012 and now runs across London. It won Pizza R
 
 *££ · Clapton · 126 Upper Clapton Road · Cited by 2 sources · #20 of 21, Time Out · [website](https://www.sodopizza.co.uk/)*
 
-Sourdough bases, natural wine and local craft beer, a short walk from Clapton Pond. Also in Walthamstow and Deptford.
+Sourdough bases, natural wine and local craft beer, a short walk from Clapton Pond. Clapton is open Tuesday to Sunday from 5pm to 10pm and closed Mondays. Also in Bethnal Green, Deptford, Walthamstow, Hoxton and Hammersmith.
 
 #### Mamma Dough, Brixton
 
@@ -387,9 +379,9 @@ A south London sourdough chain whose head pizzaiolo, Antonio Raspone, took Pizza
 
 #### Santa Maria, Ealing
 
-*££ · Ealing · 7 min from Ealing Broadway · Cited by 2 sources · [book a table](https://booking.resdiary.com/widget/Standard/SantaMariaPaddington/59017)*
+*££ · Ealing · 7 min from Ealing Broadway · Cited by 2 sources · [book a table](https://www.sevenrooms.com/explore/santamariaealing/reservations/create/search/)*
 
-A small Ealing pizzeria built on strict Neapolitan method.
+A Neapolitan pizzeria group with six London sites: Ealing, Paddington, Kew, Islington, Fulham and Fitzrovia. Ealing is at 11 Bond Street.
 
 ![The white frontage of Santa Maria pizzeria at night](../../assets/articles/best-pizza-london/santa-maria.jpg)
 
@@ -421,17 +413,15 @@ Market hours and communal benches rather than a table of your own. Three traders
 
 A pizza kitchen operating inside somebody else's pub, which is how the 2025 National Pizza Awards winner is cooked.
 
-[Short Road Pizza](#short-road-pizza-leyton) · [Crisp Pizza](#crisp-pizza-at-the-marlborough-mayfair) · [Dough Hands](#dough-hands-hackney) · [Little Earthquakes](#little-earthquakes-stoke-newington), plus:
+[Short Road Pizza](#short-road-pizza-leyton) · [Crisp Pizza](#crisp-pizza-at-the-marlborough-mayfair) · [Dough Hands](#dough-hands-hackney), plus:
 
-- **Bing Bong Pizza** — You Call The Shots, 13 Morning Lane, Hackney. Second in Britain in 2025, cooked out of a leopard-print bar. *Cited by 2 sources · 2nd, National Pizza Awards 2025*
-- **Patio Pizza** — The Greyhound, Peckham. *Cited by 1 source · #10 of 12, The Infatuation*
+- **Patio Pizza** — The Greyhound, Peckham, Wednesday to Friday 5pm to 10pm and Saturday and Sunday noon to 10pm. *Cited by 1 source · #10 of 12, The Infatuation*
 
 ## Recent arrivals
 
 - **[Connie's Pizza](https://conniespizzeria.com/)**, Peckham — entered the European top 50 at 48 within a year of opening, and took the 'one to watch' award with it. *Cited by 2 sources · #48 in Europe, 50 Top Pizza*
-- **Bing Bong Pizza**, Hackney — went from a bar pop-up to second in Britain. *Cited by 2 sources · 2nd, National Pizza Awards 2025*
 - **Bad Boy Pizzeria**, Bethnal Green — the market stall's first permanent restaurant, at 419 Bethnal Green Road and closed on Mondays.
-- **Ria's Soho**, 29 Foubert's Place — the Notting Hill Detroit specialist's second site, with a wine cave downstairs.
+- **Ria's Soho**, 29 Foubert's Place — the Notting Hill Detroit specialist's second site.
 
 ---
 
@@ -448,9 +438,9 @@ Named by the sources but not written up above.
 | **[Florencio](https://www.florenciopizza.com/)** | Marylebone | ££ | 2 sources | A light, thin base from a 48-hour ferment. Closed Sunday and Monday |
 | **[Weezie's](https://www.weezieslondon.com/)** | Belgravia | ££ | 1 source | Thin crust, Guinness and a proper wine list, in a courtyard near Victoria |
 | **[Elliot's](https://elliots.london/)** | Borough Market | £££ | 1 source | A wine bar with a pizza on the menu |
-| **[Theo's Pizzeria](https://www.theospizzeria.com/)** | Camberwell | ££ | 2 sources | Neapolitan that made its name on house chilli oil |
-| **['O Ver](https://www.overuk.com/)** | Borough | ££ | 2 sources | Doughs made with filtered Mediterranean sea water instead of salt |
-| **[Made in Italy](https://www.madeinitalygroup.co.uk/)** | Chelsea | ££ | 1 source | Sold by the half-metre on a board, on the King's Road |
+| **[Theo's Pizzeria](https://www.theospizzeria.com/)** | Camberwell | ££ | 2 sources | Neapolitan pizzeria in Camberwell, with sites at Elephant & Castle and Peckham too |
+| **['O Ver](https://www.overuk.com/)** | Borough | ££ | 2 sources | Dough made with sea water, which its site says was a first for an Italian restaurant in London |
+| **[Made in Italy](https://www.madeinitalygroup.co.uk/)** | Chelsea | ££ | 1 source | Pizza restaurant on the King's Road |
 | **Pizza Union** | Various | £ | 2 sources | Fast, cheap Roman-style pizza bars in Aldgate, Holborn, Hoxton, King's Cross and Spitalfields |
 | **[Circolo Popolare](https://www.sevenrooms.com/explore/circolopopolare/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf&tracking=bmg)** | Fitzrovia | ££ | — | Big Mamma's wall-of-bottles room |
 | **[Lardo](http://www.lardo.co.uk/book)** | London Fields | ££ | — | Pizza and pasta |
@@ -473,9 +463,9 @@ Named by the sources but not written up above.
 * **Almost nothing here needs booking.** Paulie's, L'Antica Pizzeria da Michele, Homeslice at Neal's Yard, Detroit Pizza London, Pizza Pilgrims and Franco Manca all take walk-ins, and Vincenzo's and Breadstall sell by the slice.
 * **Book the Napoli on the Road Soho tasting menu** separately from the à la carte restaurant.
 * **Crisp Pizza is two venues in one.** The pub holds space for walk-ins; the pizzeria takes [bookings](https://www.sevenrooms.com/explore/crispmayfair/reservations) and is open from 4pm to 10pm every day.
-* **Residencies keep shorter hours than their pubs.** Short Road, Dough Hands, Little Earthquakes and Bing Bong all stop serving well before the bar closes.
+* **Residencies keep shorter hours than their pubs.** Short Road, Dough Hands and Patio Pizza all stop serving well before the bar closes.
 * **Market stalls trade on market hours.** Bad Boy at Seven Dials and Sud Italia at Old Spitalfields both close when the market does.
-* **Some of the best ones close early in the week.** Florencio is shut Sunday and Monday, Lauretta's is shut Monday, 67 Sourdough opens Wednesday to Sunday, and Ace Pizza and Bad Boy Pizzeria are shut on Mondays.
+* **Some of the best ones close early in the week.** Florencio is shut Sunday and Monday, Spring Street Pizza is shut Monday, 67 Sourdough opens Wednesday to Sunday, and Ace Pizza and Bad Boy Pizzeria are shut on Mondays.
 * **Pizza Pilgrims and Franco Manca** take bookings at most sites and keep room for walk-ins. They are covered with the other London mini-chains in the [chain restaurants guide](/articles/best-chain-restaurants-london/).
 * **Service charge** of 12.5% is discretionary and standard on London restaurant bills, though counters and stalls generally do not add it.
 
