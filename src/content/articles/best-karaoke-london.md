@@ -7,8 +7,8 @@ heroImageAlt: "The glass front of BAM Karaoke Box on Victoria Street, with green
 heroImageCredit: "Ewan-M"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victoria,_SW1.jpg"
 publishedAt: 2026-10-08
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london
@@ -66,7 +66,7 @@ Prices come in three shapes: **per person per hour**, **for the room by the hour
 | **BAO KTV** | 2–23 | No room fee; £35 a head minimum on food and drink | Restaurant hours | Six rooms across five BAO restaurants, with a KTV menu of sharing platters |
 | **Moyagi** | 6–30 | £22–£30 a head per 1h45 session | 3am (Fri–Sat) | Japanese-styled boutique rooms off one corridor in Marylebone |
 | **All Star Lanes** | up to 14 | £10–£12 a head an hour | Varies by site | Booths beside the bowling lanes at four sites |
-| **Rowans** | up to 18 a booth | £28–£80 a room an hour | 2.30am (Fri–Sat) | Six glass-fronted booths in a bowling alley that opened in 1913 |
+| **Rowans** | 12–15 a booth | £28–£80 a room an hour | 2.30am (Fri–Sat) | Six glass-fronted booths in a bowling alley that opened in 1913 |
 | **The Star of Bethnal Green** | 6–18 | £4–£13 a head an hour | 2am (Fri–Sat) | Five themed rooms above a Bethnal Green pub |
 | **Bloomsbury Lanes** | 8–30 | £60–£120 a room an hour; half price Sun–Tue outside the festive period | — | Five rooms beside the lanes under the Tavistock Hotel |
 | **Bunga 90** | 6–10 | A room for 90 min; price varies by room and day | 3am (Fri–Sat) | A 1990s-themed bar with three rooms and karaoke at the bar |
@@ -111,7 +111,7 @@ Only Time Out ranks London's karaoke, and its number one, Rowans in Finsbury Par
 
 **Named by 14 of the 24 sources, more than any other venue here**, from Time Out and Londonist to two YouTube channels and Reddit. It opened on Poland Street in 2005, and calls itself London's first dedicated private karaoke venue. Each soundproofed room has two microphones and a "Thirsty?" button that brings cocktails and sharing plates to the door.
 
-Soho has nine rooms for two to 15; Holborn, the biggest, has ten rooms, an LED dance floor and DJs at weekends, with one room for 30. **Every booking is two or three hours, at £8 a head an hour off-peak and £11 to £14 at peak**, which starts at 7pm on weekdays. Holborn runs to 3am Thursday to Saturday and is closed Sunday and Monday.
+Soho has nine rooms for two to 15; Holborn, the biggest, has ten rooms, an LED dance floor and DJs at weekends, with one room for 30. **Every booking is two or three hours, at £8 a head an hour off-peak and £11 to £14 at peak**, which starts at 7pm on weekdays and 5pm on Saturday. Holborn runs to 3am Thursday to Saturday and is closed Sunday and Monday.
 
 **Students get 50% off karaoke, food and selected drinks** on Mondays at Liverpool Street and Wednesdays at Holborn, as long as one person in the group shows a student card. The offer is paused from 26 November to 23 December 2026. Details on [Lucky Voice's student night page](https://www.luckyvoice.com/student-night).
 
@@ -153,7 +153,7 @@ A Swedish karaoke brand behind Oxford Circus. Private rooms open off one corrido
 
 *A karaoke room at Moyagi.*
 
-Rooms take six to 30, with 200,000 songs, a host and drinks served to the room; an izakaya-inspired cocktail bar in the same building is open to people who are not singing. **A session is 1 hour 45 minutes at £22 to £30 a head**, cheapest early on Wednesday or Sunday and dearest late on Thursday to Saturday, and food and drink are extra.
+Rooms take six to 30, with 200,000 songs, a host and drinks served to the room, and the age limit is 21; an izakaya-inspired cocktail bar in the same building is open to people who are not singing. **A session is 1 hour 45 minutes at £22 to £30 a head**, cheapest early on Wednesday or Sunday and dearest late on Thursday to Saturday, and food and drink are extra.
 
 **Closed Monday and Tuesday. You pay when you book, and Friday and Saturday slots usually go weeks ahead**, by Moyagi's own account. Free cancellation ends 72 hours before.
 
@@ -175,7 +175,7 @@ A 1950s-styled bowling chain with American diner food, where the karaoke booths 
 
 **Time Out's number one**, and its pick for "getting messy": a bowling alley open since 1913 with "a private-ish karaoke booth (glass windows mean everyone can see you, even if they can't hear you)". There are six booths, together taking groups of up to 50, beside the lanes, pool tables and a dance floor.
 
-**The room is charged by the hour, not by the head: £28 on weekday daytimes, £38 at weekend daytimes, £50 Sunday to Thursday evenings and £80 on Friday and Saturday evenings**, when bookings are capped at two hours. A 50% deposit holds it. Open until 2.30am on Friday and Saturday.
+**The room is charged by the hour, not by the head: £28 on weekday daytimes, £38 at weekend daytimes, £50 Sunday to Thursday evenings and £80 on Friday and Saturday evenings**, when bookings are capped at two hours. A 50% deposit holds it, and the balance is paid on arrival with the centre's admission fee (£1, or £5 on Friday and Saturday evenings). Open until 2.30am on Friday and Saturday; only over-21s are admitted after 7pm, with photo ID.
 
 ---
 
@@ -267,7 +267,7 @@ The same group's City pub, with five private karaoke rooms: the Disco and Star R
 
 ### Karaoke Box, Soho and Mayfair
 
-*Soho: 18 Frith Street, W1D 4RF · Mayfair: Basement, 14 Maddox Street, W1S 1PQ · Cited by 5 sources · #14 of 14, Time Out · [book a room](https://karaokebox.co.uk/book.php)*
+*Soho: 18 Frith Street, W1D 4RQ · Mayfair: Basement, 14 Maddox Street, W1S 1PQ · Cited by 5 sources · #14 of 14, Time Out · [book a room](https://karaokebox.co.uk/book.php)*
 
 By its own account the UK's first private karaoke booths, open on Frith Street, next door to Ronnie Scott's, since 1997; the Mayfair basement on Maddox Street followed in 2010. **Time Out's entry was the Smithfield branch, which has closed**; the two West End sites carry on under the same management.
 
@@ -275,7 +275,7 @@ By its own account the UK's first private karaoke booths, open on Frith Street, 
 
 *A room at Karaoke Box, Soho.*
 
-Mayfair has seven rooms. Rooms are charged for the room, with the price set by room and session when you book, in two- or three-hour bookings. **Soho is open until 3am Thursday to Saturday; Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.** Both close 24 to 26 December 2026 and on 1 January 2027.
+Soho has eight private rooms and Mayfair ten, and both take walk-ins when a room is free. Rooms are charged for the room, with the price set by room and session when you book, in two- or three-hour bookings. **Soho is open until 3am Thursday to Saturday; Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.** Both close 24 to 26 December 2026 and on 1 January 2027.
 
 ---
 
@@ -293,7 +293,7 @@ A Korean restaurant with private rooms for four to 30 and lyrics in English, Kor
 
 *Jihwaja on Kennington Lane.*
 
-**Rooms are priced by size and time: £35 an hour for up to four at lunch, £45 in the evening, rising to £180 an hour for 26 to 30**, with 10% added on Thursday and Friday nights and all day at weekends. Open until 3am on Friday and Saturday and 1am on Thursday; Sunday is evenings only. A £50 deposit secures a booking.
+**Rooms are priced by size and time: £35 an hour for up to four at lunch, £45 in the evening, rising to £180 an hour for 26 to 30**, with 10% added on Thursday and Friday nights and all day at weekends, and December prices differ. A booking is a three-hour slot: up to an hour for eating, then two hours of karaoke. Open until 3am on Friday and Saturday and 1am on Thursday; Sunday is evenings only. A £50 deposit secures a booking.
 
 ### Plum Valley, Chinatown — four rooms above the dim sum
 
@@ -343,13 +343,13 @@ A Korean barbecue restaurant with one wood-clad karaoke room underneath for up t
 
 *The Black Eel, Dalston. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Black_Eel,_Dalston,_E8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Time Out's number three**: Exale Brewery's pub in the Grade II-listed F Cooke pie and mash shop, with the karaoke room at the top of the building. The pub's own page lists a leopard-print carpet, a stage and 140,000 songs for up to 25. **It is up a flight of stairs**, and prices are set in the booking system.
+**Time Out's number three**: Exale Brewery's pub in the Grade II-listed F Cooke pie and mash shop, with a karaoke party room that has a leopard-print carpet, a stage and 140,000 songs, for up to 25. **It is up a flight of stairs**, and the pub prices it by enquiry rather than online. **It closes at 3pm on 3 December** for a private event. {until=2026-12-04}
 
 ### The Cocktail Club, Shoreditch
 
 *29 Sclater Street, E1 6HT · Cited by 3 sources · [karaoke packages](https://www.thecocktailclub.com/bars/shoreditch/occasions/karaoke)*
 
-A cocktail bar off Brick Lane with one private karaoke room. **The room is £10 a head an hour**, and packages from £15 a head add a glass of prosecco and a cocktail. Condé Nast Traveller lists jam-jar daiquiris and espresso martinis among the drinks sent to the room. The bar is open until 12.30am Sunday to Thursday and 1.30am on Friday and Saturday, and the room books through the form on the karaoke page.
+A cocktail bar off Brick Lane with one private karaoke room. **The room is £10 a head an hour for a minimum of ten guests**, and packages from £15 a head add a glass of prosecco and a cocktail. Condé Nast Traveller lists jam-jar daiquiris and espresso martinis among the drinks sent to the room. The bar is open until 12.30am Sunday to Thursday and 1.30am on Friday and Saturday, and the room books through the form on the karaoke page.
 
 ### The Blues Kitchen, Shoreditch, Brixton and Camden
 
@@ -371,7 +371,7 @@ A late-night bar chain with happy hours and private karaoke rooms in several bra
 
 *111 Long Lane, SE1 4PH · Cited by 3 sources · [the bar's site](https://theoldschoolyard.com/)*
 
-A school-themed cocktail bar with five karaoke rooms downstairs for two to 20. **Two-hour sessions start at 5.45pm, 8pm and 10.15pm** (Saturday also 3.30pm). Choose a fixed price, £20 a head for up to eight (charged for at least four and never more than seven, so £80 to £140) or a flat £166.70 on Tuesday and Wednesday and £225 Thursday to Saturday for nine or more, or a drinks minimum spend of £200 for up to eight and £250 (Tuesday and Wednesday) or £300 (Thursday to Saturday) for nine or more. Bookings are online only.
+A school-themed cocktail bar, open Tuesday to Saturday from 5.30pm, with five karaoke rooms downstairs for two to 20. **Two-hour sessions start at 5.45pm, 8pm and 10.15pm** (Saturday also 3.30pm). Choose a fixed price, £20 a head for up to eight (charged for at least four and never more than seven, so £80 to £140) or a flat £166.70 on Tuesday and Wednesday and £225 Thursday to Saturday for nine or more, or a drinks minimum spend of £200 for up to eight and £250 (Tuesday and Wednesday) or £300 (Thursday to Saturday) for nine or more. Bookings are online only.
 
 ### Molly Mc's, Waterloo — singing rooms in an Irish pub
 
@@ -405,9 +405,8 @@ A two-floor nightclub with private karaoke suites, where a pre-booked suite come
 
 ### More rooms named by two sources
 
-* **[Colours Hoxton](https://colourshoxton.com/karaoke-shoreditch-london/)**, 2–4 Hoxton Square — one room for up to 30, £50 an hour Monday to Thursday and £75 Friday and Saturday. Cited by 2 sources.
-* **[Boom Battle Bar](https://boombattlebar.com/uk/london-oxford-street/battleground/karaoke/)**, Oxford Street and other sites — Boom Box karaoke booths with 100,000 songs, £33 a head; minimum six people Thursday to Saturday. Cited by 2 sources.
-* **[Peckham Levels](https://peckhamlevels.org/karaoke/)**, 95a Rye Lane — one private room with 80,000 songs, booked in one- or two-hour slots at a per-head rate. Cited by 2 sources.
+* **[Colours Hoxton](https://colourshoxton.com/karaoke-shoreditch-london/)**, 2–4 Hoxton Square — one room for up to 30, £50 an hour Tuesday to Thursday and £75 Friday and Saturday; closed Sunday and Monday. Cited by 2 sources.
+* **[Boom Battle Bar](https://boombattlebar.com/uk/london-oxford-street/battleground/karaoke/)**, Oxford Street and other sites — Boom Box karaoke booths for two to 20 with 100,000 songs, 55-minute sessions at £9 to £16 a head; minimum six people Thursday to Saturday. Cited by 2 sources.
 * **[HUCKSTER](https://hucksterlondon.co.uk/karaoke/)**, 4 Kingdom Street, Paddington — private karaoke rooms for up to 45, with a table for drinks afterwards. Cited by 2 sources.
 * **[Bow Street Tavern](https://www.bowstreettavern.com/karaoke)**, Covent Garden — a Young's pub with its karaoke room on the fourth floor and a rooftop bar. Cited by 2 sources.
 
