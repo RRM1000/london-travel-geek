@@ -5,7 +5,7 @@ description: "The ten London bakeries named among Britain's best for 2026, the q
 heroImage: "../../assets/articles/best-bakeries-london/buns-from-home.jpg"
 heroImageAlt: "The Buns from Home shopfront, cream painted with the name in yellow lowercase lettering above a window counter"
 publishedAt: 2026-08-23
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -22,7 +22,7 @@ faq:
   - q: "Are London bakeries expensive?"
     a: "A good sourdough loaf runs £4.50–£6 and a pastry £3.50–£5, so a pastry and a coffee is £6–£8."
   - q: "When should I go to a London bakery?"
-    a: "Early. The best sell out, often by early afternoon at weekends, and Eric's opens only twice a week. Bread is usually out by mid-morning; pastries go first."
+    a: "Early. The best sell out, often by early afternoon at weekends, and Eric's opens only Thursday to Saturday. Bread is usually out by mid-morning; pastries go first."
   - q: "Which London bakeries do gluten-free?"
     a: "Very few do it well, because dedicated sourdough bakeries cannot avoid flour contamination. Ask directly."
 ---
@@ -31,7 +31,7 @@ Many of London's best bakeries now put other cuisines through French technique: 
 
 > 💡 **The Short Version.**
 > - **The queue:** **Toad Bakery** in Camberwell (four sources), for sandwiches on its own long-fermented bread. Walk-in, closed Monday, and the weekend queue reaches the corner.
-> - **The croissant:** **Eric's** in East Dulwich, with wholemeal and emmer croissants. Open two days a week only, so check before you travel.
+> - **The croissant:** **Eric's** in East Dulwich, with wholemeal and emmer croissants. Open Thursday to Saturday only, and the full pastry range is Friday and Saturday.
 > - **The bacon croissant:** **Pophams** in Islington (four sources). Walk-in; get there before eleven for the full range.
 > - **The sourdough:** **E5 Bakehouse** under the London Fields arches, grinding its own grain and selling the flour by the bag. The queue is permanent but moves quickly.
 > - **The custard tart:** **Lisboa Patisserie** on Golborne Road, making pastéis de nata since 1984. Order at the counter.
@@ -114,7 +114,7 @@ Order the **laminated pastries**. The croissants are made with wholemeal and emm
 **£, walk-in, and go early.** By late morning the pastry case is picked over; by early afternoon it is largely gone.
 
 
-> ⚠️ **Open twice a week only.** Check which days before travelling.
+> ⚠️ **Open Thursday to Saturday only.** Thursday is bread and sandwiches, without the full pastry range; Friday and Saturday have both, from 8am and 9am until sold out.
 
 ### Arôme Bakery, Covent Garden
 
@@ -226,7 +226,7 @@ The **bacon and maple croissant** is the dish Pophams is known for, and the lami
 
 **Sourdough** from that flour is the foundation, with pastries and a short seasonal menu alongside.
 
-**£ at the counter.** Newington Green is the original; there are sites in Portobello and Redchurch Street. Walk-in for bread, book for a table.
+**£ at the counter.** Newington Green is the original; there are sites on Redchurch Street, Colebrooke Row in Islington and Hornsey Road. Walk-in for bread, book for a table.
 
 ### Dusty Knuckle, Dalston
 
@@ -265,11 +265,11 @@ A Bermondsey bakery that supplies restaurants wholesale and has a counter of its
 
 *UK-grown grain · Cited by 1 source*
 
-A Highgate bakery and café: bread, pastry and a short menu.
+A bakery and café at 83 Hazellville Road in N19, open Tuesday to Saturday: bread, pastry and a short menu.
 
 **Sourdough and laminated pastries** through the morning, with **sandwiches on their own bread** at lunch. The range is short on purpose, and what is there is made that day.
 
-**£, walk-in.** A few minutes from Highgate station and close enough to the Heath to build a walk around it.
+**£, walk-in.** Open Tuesday 8.30am to 2pm and Wednesday to Saturday 8am to 3pm.
 
 ### Sourdough Sophia, Crouch End
 
