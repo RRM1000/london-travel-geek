@@ -5,7 +5,8 @@ description: "Duck pressed at your table, unapologetic bourgeois cooking above a
 heroImage: "../../assets/articles/best-french-restaurants-london/l-escargot.jpg"
 heroImageAlt: "The green awnings and frontage of L'Escargot on Greek Street"
 publishedAt: 2026-09-10
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
