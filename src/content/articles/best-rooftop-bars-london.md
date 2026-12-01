@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_Sk
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
-updatedAt: 2026-11-28
+updatedAt: 2026-12-01
 reviewBy: 2027-02-15
 sites: [london]
 canonicalSite: london
@@ -86,7 +86,7 @@ This guide counts how many independent lists name each bar. For a roof where the
 
 *The entrance on Westgate Street. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Netil360,_Hackney,_E8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-The roof of Netil House, a block of studios off Mare Street, a few minutes from London Fields. The food is 12-inch Neapolitan pizza from dough fermented for 48 hours, ordered at the counter; drinks are local beer, natural wine and cocktails. Most tables seat up to ten and are shared, with no time limit. DJs play soul, hip-hop, house and disco on Fridays and Saturdays, and there is jazz on Thursdays. In winter the covered areas have heaters and a covered tent goes up for bigger groups. **Over-18s only, closed Sunday to Tuesday, and there is no lift**: the operator says the roof is not wheelchair accessible. Entry is free and bookings are limited.
+The roof of Netil House, a block of studios off Mare Street, a few minutes from London Fields. The food is 12-inch Neapolitan pizza from dough fermented for 48 hours, ordered at the counter; drinks are local beer, natural wine and cocktails. Most tables seat up to ten and are shared, with no time limit. DJs play soul, hip-hop, house and disco on Fridays and Saturdays, and there is jazz on Thursdays. In winter the covered areas have heaters and a covered tent goes up for bigger groups. **Over-18s only, open Thursday to Saturday, and there is no lift**: the operator says the roof is not wheelchair accessible. Hours are Thursday 6pm to 11pm, Friday 6pm to 12.30am and Saturday 3pm to 12.30am. Entry is free and bookings are limited.
 
 ### Frank's Cafe — the Peckham car park, summer only
 
@@ -96,7 +96,7 @@ The roof of Netil House, a block of studios off Mare Street, a few minutes from 
 
 *Frank's Cafe on the car park roof. Photo: [Ian Taylor](https://commons.wikimedia.org/wiki/File:Frank's_Caf%C3%A9,_Peckham_-_geograph.org.uk_-_6238619.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-A red canvas canopy on timber A-frames, built in 2009 by Practice Architecture on the top deck of the Peckham multi-storey on Rye Lane, as part of the Bold Tendencies summer art programme. Cocktails were £10 in 2026: a South East Negroni, a spicy mango margarita, a frozen piña colada. Seating is picnic benches on bare concrete with the City and the Shard on the horizon. **It is a summer bar: the 2026 season ran from 15 May to 12 September**, and 2027 dates are not yet out. No reservations, card only, and Peckham Rye station has no step-free access.
+A red canvas canopy on timber A-frames, built in 2009 by Practice Architecture on the top deck of the Peckham multi-storey on Rye Lane, as part of the Bold Tendencies summer art programme. Cocktails were £10 in 2026: a South East Negroni, a spicy mango margarita, a frozen piña colada. Seating is picnic benches on bare concrete with the City and the Shard on the horizon. **It is a summer bar: the 2026 season ran from 15 May to 12 September**, Wednesday to Sunday from 11am to 11pm, and 2027 dates are not yet out. No reservations, card only, and Peckham Rye station has no step-free access.
 
 ### Sabine — St Paul's under a retractable roof
 
@@ -106,7 +106,7 @@ A red canvas canopy on timber A-frames, built in 2009 by Practice Architecture o
 
 *The terrace at Sabine, Godliman Street. Photo: [Sabine Rooftop Bar](https://maps.google.com/maps/contrib/102413098179041690327) on Google Maps.*
 
-A seventh-floor terrace on Carter Lane looking straight at the dome of St Paul's, with **retractable roofs and heating**, so it runs all year. The signature cocktail, Ascent, is £18; Velvet Bloom (Tanqueray, lychee, rose and Champagne) is £16.50. Two rules decide a visit: **after 4pm it is strictly 21 and over**, and every booking from 4pm carries a **£50 a head minimum spend** for two hours, which walk-ins avoid. The operator asks for bookings at least 14 days ahead for Wednesday to Saturday. Winter hours: Monday to Wednesday from 4pm, Thursday to Saturday from noon, closed Sundays, and closed from 24 December until 5 January 2027.
+A seventh-floor terrace on Carter Lane looking straight at the dome of St Paul's, with **retractable roofs and heating**, so it runs all year. The signature cocktail, Ascent, is £18; Velvet Bloom (Tanqueray, lychee, rose and Champagne) is £16.50. Two rules decide a visit: **after 4pm it is strictly 21 and over**, and every booking from 4pm carries a **£50 a head minimum spend** for two hours, which walk-ins avoid. The operator asks for bookings at least 14 days ahead for Wednesday to Saturday. Winter hours to 1 March 2027: Monday to Wednesday 4pm to 11.30pm, Thursday to Saturday noon to 11.30pm, closed Sundays, and closed from 24 December until 5 January 2027.
 
 ### 12th Knot — the South Bank, first come on the terrace
 
@@ -116,7 +116,7 @@ A seventh-floor terrace on Carter Lane looking straight at the dome of St Paul's
 
 *The bar at 12th Knot, Sea Containers London. Photo: [12th Knot](https://maps.google.com/maps/contrib/108339731463251079467) on Google Maps.*
 
-The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked** and closes at 10pm. The Golden Hour cocktail (Laurent-Perrier, Grey Goose, strawberry, basil) is £23; the Kiya Fizz £18. Indoor tables can be booked for up to 15. Open Tuesday to Saturday from 5pm, over-18s.
+The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked** and closes at 10pm. The Golden Hour cocktail (Laurent-Perrier, Grey Goose, strawberry, basil) is £23; the Kiya Fizz £18. Indoor tables can be booked for up to 15. Open Tuesday to Wednesday 5pm to midnight and Thursday to Saturday 5pm to 12.30am, over-18s. **It is closed on 1 to 4 and 8 to 11 December for a private event.**
 
 ## Named by nine sources
 
@@ -130,7 +130,7 @@ Time Out's number one is the **Queen Elizabeth Hall Roof Garden**, which Ugo Ari
 
 *The terrace at Flute, Broadwick Street, Soho. Photo: [Flute Bar](https://maps.google.com/maps/contrib/102531915136820861748) on Google Maps.*
 
-The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls, mirrored ceilings and a palm-frond carpet inside, a landscaped wraparound terrace outside. Cocktails run £19 to £24 (Life on Mars?, with pisco and Midori, is £19; Back to Black, a Hennessy VSOP sour with coconut and saffron, £24). **The menu asks guests not to use their phones.** Open daily from noon to midnight, 12.30am at weekends; tables can be booked up to 60 days ahead, and seven or more go through reservations.
+The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls, mirrored ceilings and a palm-frond carpet inside, a landscaped wraparound terrace outside. Cocktails run £19 to £24 (Life on Mars?, with pisco and Midori, is £19; Back to Black, a Hennessy VSOP sour with coconut and saffron, £24). **The menu asks guests not to use their phones.** Open daily from noon to midnight, to 12.30am on Fridays and Saturdays; tables can be booked up to 60 days ahead, and seven or more go through reservations.
 
 ### Coq d'Argent — the Bank roof, until February 2027
 
@@ -140,7 +140,7 @@ The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls,
 
 *The roof terrace at Coq d'Argent, Poultry. Photo: [Coq d'Argent](https://maps.google.com/maps/contrib/115940935511267065976) on Google Maps.*
 
-Landscaped terraces and gardens across the roof of No. 1 Poultry, looking over the Bank of England, beside a Conran-designed restaurant. Cloud Nine (Belvedere, St-Germain, lychee, Prosecco) is £17.50; the White Gold Martini £18. In winter 2026–27 two private rooftop chalets, the Lodge d'Argent, take up to eight for £350 with Champagne, cocktails and alpine sharing plates. **Closed on Sundays, card only, and this is its final winter here**: it moves to One Millennium Bridge in February 2027. Booking is through the widget on its site.
+Landscaped terraces and gardens across the roof of No. 1 Poultry, looking over the Bank of England, beside a Conran-designed restaurant. Cloud Nine (Belvedere, St-Germain, lychee, Prosecco) is £17.50; the White Gold Martini £18. In winter 2026–27 two private rooftop chalets, the Lodge d'Argent, take up to eight for £350 with Champagne, cocktails and alpine sharing plates. **Closed on Sundays except the festive Sunday lunches in December, and this is its final winter here**: it moves to One Millennium Bridge in February 2027. Booking is through the widget on its site.
 
 ### Boundary Shoreditch — Redchurch Street
 
@@ -172,7 +172,7 @@ An open-air roof eleven floors above King's Cross, on the former Camden Town Hal
 
 *Strand · 10th floor, ME London · Cited by 9 sources · #3 of 10, Ugo Arinzeh · [book a table](https://radiorooftop.com/reservation/)*
 
-The roof of the ME London hotel on the corner of the Strand and Aldwych, with an indoor dining room and **heated outdoor patios**, open every day. The cocktails lean on sous-vide infusions: Far East Side (sake, tequila, St-Germain) is £19, The Two Fridas £20, and there is a Yuzu Negroni. DJs play South African, Afro and deep house Thursday to Saturday, when it stays open to 1.30am. **From 5pm it is strictly 21 and over, and sportswear is turned away.** Happy hour Monday to Wednesday, 4pm to 7pm.
+The roof of the ME London hotel on the corner of the Strand and Aldwych, with an indoor dining room and **heated outdoor patios**, open every day: noon to midnight Sunday to Wednesday, noon to 1.30am Thursday to Saturday. The cocktails lean on sous-vide infusions: Far East Side (sake, tequila, St-Germain) is £19, The Two Fridas £20, and there is a Yuzu Negroni. DJs play South African, Afro and deep house Thursday to Saturday. **From 5pm it is strictly 21 and over, and sportswear is turned away.** Happy hour Monday to Wednesday, 4pm to 7pm.
 
 ### Aviary — Finsbury Square
 
@@ -204,7 +204,7 @@ A pub on Commercial Street with a 1,400 sq ft garden on the roof, about 500 sq f
 
 *The roof terrace of One New Change, which Madison shares. Photo: [Txllxt TxllxT](https://commons.wikimedia.org/wiki/File:London_-_New_Change_-_One_New_Change_2010_by_Jean_Nouvel_-_View_West_on_St_Paul's_Cathedral_1697_by_Sir_Christopher_Wren_III.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-A New York-styled restaurant and bar on the roof of the One New Change shopping centre, with the dome of St Paul's in the middle of the view and a lift to every floor. The terrace has umbrellas and heaters but the operator says it is not fully weatherproof. Of the cocktails, a spiced pineapple daiquiri is £16 and an Old Fashioned twist with Dalmore 12 £19. **It is 21 and over, takes no drinks bookings for fewer than ten, and a £20 entry fee may apply at peak times.** Closed earlier on Sundays, at 10pm.
+A New York-styled restaurant and bar on the roof of the One New Change shopping centre, with the dome of St Paul's in the middle of the view and a lift to every floor. The terrace has umbrellas and heaters but the operator says it is not fully weatherproof. Of the cocktails, a spiced pineapple daiquiri is £16 and an Old Fashioned twist with Dalmore 12 £19. **It is 21 and over (children are welcome in the restaurant with a guardian until 3pm), takes no drinks bookings for fewer than ten, and a £20 entry fee may apply at peak times.** Closed earlier on Sundays, at 10pm.
 
 ### Seabird — oysters on the 14th floor
 
@@ -224,7 +224,7 @@ A seafood restaurant with a marble raw bar at the top of The Hoxton on Blackfria
 
 *The rooftop at Queen of Hoxton, Curtain Road. Photo: [Queen of Hoxton](https://maps.google.com/maps/contrib/111624838972130418322) on Google Maps.*
 
-A bar and club on Curtain Road whose roof is re-themed every season. In winter 2026–27 it is a **heated yurt with fire pits and fairy lights**, a Gingerbread Old Fashioned and a Banana Bread Daiquiri, Bajan food from BARBS, and outdoor DJ sessions; a pint of San Miguel is £7.20. The roof opens Wednesday to Friday from 5pm and Saturday from 2pm until 10pm, **weather permitting; the operator asks you to call ahead.** Tables for up to 30 can be booked up to 14 days ahead with a £5 a head card hold, and plenty of room is kept for walk-ins. Over-18s.
+A bar and club on Curtain Road whose roof is re-themed every season. In winter 2026–27 it is a **heated yurt with fire pits and fairy lights**, a Gingerbread Old Fashioned and a Banana Bread Daiquiri, Bajan food from BARBS, and outdoor DJ sessions; a pint of San Miguel is £7.20. The roof opens Wednesday to Friday from 5pm to 10pm and Saturday from 2pm to 10pm, **weather permitting; the operator asks you to call ahead.** Tables for up to 30 can be booked with £5 a head taken at booking, and plenty of room is kept for walk-ins. Over-18s.
 
 ### The Sky Garden — free, behind glass
 
@@ -248,13 +248,13 @@ A roof bar and kitchen above Rye Lane with a view back across London, serving na
 
 ### Jin Bo Law Skybar — Aldgate, 14 floors up
 
-*Aldgate · 14th floor, Leonardo Hotel London Aldgate · Cited by 7 sources · [venue's site](https://jinbolaw.co.uk/)*
+*Aldgate · 14th floor, Hotel Saint · Cited by 7 sources · [venue's site](https://jinbolaw.co.uk/)*
 
 ![A rooftop terrace with white chairs and tables beside a church tower, with City buildings behind.](../../assets/articles/best-rooftop-bars-london/jin-bo-law-skybar-aldgate-14-floors-up.jpg)
 
 *The terrace at Jin Bo Law, Aldgate High Street. Photo: [Jin Bo Law](https://maps.google.com/maps/contrib/101428138221431029320) on Google Maps.*
 
-A terrace bar on top of the hotel at 9 Aldgate High Street, looking at Tower Bridge, the Shard, the Walkie Talkie and the Gherkin. **The terrace is partly covered with outdoor heaters**, and there is an indoor bar. The draw is a cocktail menu built on unusual ingredients, and DJs at weekends; in winter 2026–27 there is a Winter Ball on 28 November and a Christmas party on 19 December 2026. Booking is through the widget on its site, and walk-in tables go first come, first served. **Over-18s with photo ID, and bookings of six or more must be mixed groups.**
+A terrace bar on top of the hotel at 9 Aldgate High Street, looking at Tower Bridge, the Shard, the Walkie Talkie and the Gherkin. **The terrace is partly covered with outdoor heaters**, and there is an indoor bar. The draw is a cocktail menu built on unusual ingredients, and DJs at weekends; in winter 2026–27 there is a Christmas party on 19 December and a New Year's Eve party on 31 December 2026. Booking is through the widget on its site, and walk-in tables go first come, first served. It opens from noon Wednesday to Sunday and from 5pm on Monday and Tuesday. **Over-18s with photo ID.**
 
 ### 1864 Rooftop Bar and Kitchen — igloos on John Lewis
 
@@ -290,7 +290,7 @@ A roof garden on the Southbank Centre, reached by the yellow stairs, with trees,
 
 *The bar at Los Mochis, Liverpool Street. Photo: [Los Mochis London City](https://maps.google.com/maps/contrib/104135199239526659160) on Google Maps.*
 
-A Mexican-Japanese restaurant, sushi bar and agave lounge on the ninth floor above Broadgate Circle, with a 3,000 sq ft terrace that **can be fully enclosed and heated**, and a line of sight to the dome of St Paul's. The Los Mochis Tommy's, on Patrón Reposado, is £19; the lychee wasabi margarita £21. It opens at 7.30am on weekdays and stays open to 3am Thursday to Saturday, with Tulum Nights every Friday from 9pm. Reservations through the widget on its page.
+A Mexican-Japanese restaurant, sushi bar and agave lounge on the ninth floor above Broadgate Circle, with a 3,000 sq ft terrace that **can be fully enclosed and heated**, and a line of sight to the dome of St Paul's. The Los Mochis Tommy's, on Patrón Reposado, is £19; the lychee wasabi margarita £21. It opens at 7.30am on weekdays and 11am at weekends, and stays open to 3am Thursday to Saturday, with Tulum Nights on the terrace every Friday from 9pm. Reservations through the widget on its page.
 
 ### SUSHISAMBA Heron Tower — glass lifts to the 39th floor
 
@@ -306,7 +306,7 @@ Two glass lifts run up the outside of Heron Tower to the restaurant on 38 and th
 
 *Aldgate · 11th floor, Canopy by Hilton London City · Cited by 6 sources · [book a table](https://www.sevenrooms.com/reservations/florattica)*
 
-A bar on the 11th floor of the Canopy by Hilton on Minories, decorated after the Spitalfields silk weavers. In winter 2026–27 its terrace has the **Winter Buds: heated private igloos** with their own music and a bell for the waiter, two for up to six and one for ten, running since 1 November 2026. A cocktail afternoon tea is served in them on weekdays from 4pm at £60 a head. Apothecary (vermouth, elderflower vodka, liquorice) is £18. DJs on Friday and Saturday.
+A bar on the 11th floor of the Canopy by Hilton on Minories, decorated after the Spitalfields silk weavers. In winter 2026–27 its terrace has the **Winter Buds: heated private igloos** with their own music and a bell for the waiter, two for up to six and one for ten, bookable since 26 October 2026. A cocktail afternoon tea is served in them on weekdays from 4pm to 6pm, and indoors or in the igloos at weekends from noon to 4pm, at £60 a head. Apothecary (vermouth, elderflower vodka, liquorice) is £18. DJs on Friday and Saturday.
 
 ### London Bridge Rooftop — 98 steps, every table covered
 
@@ -316,7 +316,7 @@ A bar on the 11th floor of the Canopy by Hilton on Minories, decorated after the
 
 *The roof at London Bridge Rooftop, Colechurch House. Photo: [London Bridge Rooftop Bar](https://maps.google.com/maps/contrib/112508728848911916332) on Google Maps.*
 
-A roof beside London Bridge station with the Shard overhead. **There is no lift: it is 98 steps up.** Every table is under cover, with heaters and blankets, and in winter 2026–27 there are Christmas trees, mulled wine at £5 on Sundays, and an indoor heated darts room. A Mount 75 is £15, an Aperol Spritz £11.50. DJs play house, disco and garage through the week. **It is 18 and over even with an adult**, and bookings are online only.
+A roof beside London Bridge station with the Shard overhead. **There is no lift: it is 98 steps up.** Every table is under cover, with heaters and blankets, and in winter 2026–27 there are Christmas trees, mulled wine at £5 on Sundays, and an indoor heated darts room. A Mount 75 is £15, an Aperol Spritz £11.50. DJs play house, disco and garage through the week. Winter hours are Monday 4pm to 11pm, Tuesday to Thursday 1pm to 11pm, Friday 4pm to midnight, Saturday noon to midnight and Sunday noon to 10pm. **It is 18 and over even with an adult**; online booking is recommended, and walk-ins get in when there is space.
 
 ### Savage Garden — Tower Hill, terrace weather permitting
 
@@ -326,7 +326,7 @@ A roof beside London Bridge station with the Shard overhead. **There is no lift:
 
 *The terrace at Savage Garden, Pepys Street, Tower Hill. Photo: [Savage Garden Rooftop Bar](https://maps.google.com/maps/contrib/113272477078132188732) on Google Maps.*
 
-A bar on the 12th floor of the DoubleTree on Pepys Street, with the Shard and the Tower of London in view and a resident DJ on Fridays and Saturdays. Inside is scored reflective surfaces, velvet and marble floors. **The outdoor terrace is first come, first served and closes in bad weather**, so in winter this is mostly an indoor bar with a view. Bookings for up to ten carry a £15 a head card guarantee; over-18s after 6pm. Saturday brunch, and a cocktails-and-waffles offer. Cashless.
+A bar on the 12th floor of the DoubleTree on Pepys Street, with the Shard and the Tower of London in view and a resident DJ on Fridays and Saturdays. Inside is scored reflective surfaces, velvet and marble floors. **The outdoor terrace is first come, first served and closes in bad weather**, so in winter this is mostly an indoor bar with a view. Bookings carry a £15 a head card guarantee, charged only for no-shows or cancellations within 24 hours; over-18s after 6pm. Saturday brunch, and a cocktails-and-waffles offer. Cashless.
 
 ### Bōkan — Canary Wharf, indoors in winter
 
@@ -342,7 +342,7 @@ Three floors at the top of the Novotel on Marsh Wall: a restaurant on 37, a cock
 
 *Inside The Nest, Treehouse London. Photo: [The Nest](https://maps.google.com/maps/contrib/100221861652811391538) on Google Maps.*
 
-A music-led cocktail bar on top of the Treehouse hotel on Langham Place, by Oxford Circus, with indoor and outdoor seating given out according to the weather. The Truffle Martini is £18 and a sharing cocktail, the Canopy Breeze, £26. Local DJs play Thursday to Saturday from 8pm. **From 5pm on Thursday to Saturday, groups of one to five are walk-in only, and it is 21 and over from 5pm.** Dogs are welcome on Sundays from noon to 3pm.
+A music-led cocktail bar on top of the Treehouse hotel on Langham Place, by Oxford Circus, with indoor and outdoor seating given out according to the weather. The Truffle Martini is £18 and a sharing cocktail, the Canopy Breeze, £26. Open Monday to Saturday noon to 1am and Sunday noon to 11pm. Local DJs play Thursday to Saturday from 8pm. **From 5pm on Thursday to Saturday, groups of one to five are walk-in only, and it is 21 and over from 5pm.** Dogs are welcome on Sundays from noon to 3pm.
 
 ### Stanley's Rooftop Bar — Mayfair, bookings only
 
@@ -358,7 +358,7 @@ The roof of The Chesterfield hotel on Charles Street, named after the Red Carnat
 
 *Knightsbridge · roof of The Berkeley · Cited by 5 sources · [book a cabin](https://www.maybourne.com/en/hotels/the-berkeley/booking/restaurants-bars?noOfGuests=2&venue=berkeleyrooftopcabins&category=DINNER)*
 
-From 13 November 2026 the roof of The Berkeley is given over to **Alpine-style cabins for up to six**, reached by lift from the lobby, with a £90 a head sharing menu: mulled wine on arrival, raclette, truffle dauphinoise and chocolate fondue. Each cabin has a bell to ring for Champagne. A Honey Ginger French 75 is £28, mulled wine £16. In winter this is a booked sitting rather than a drop-in bar; sittings start at noon, 3pm, 6pm and 9pm.
+From 13 November 2026 the roof of The Berkeley is given over to **Alpine-style cabins for up to six**, reached by lift from the lobby, with a £90 a head sharing menu: mulled wine on arrival, raclette, truffle dauphinoise and chocolate fondue. Each cabin has a bell to ring for Champagne. A Honey Ginger French 75 is £28, mulled wine £16. In winter this is a booked sitting rather than a drop-in bar: 3pm, 6pm and 9pm daily, plus noon from Tuesday to Sunday.
 
 ### Mercer Roof Terrace — St Paul's to the Shard
 
@@ -373,7 +373,7 @@ The roof of the Vintry & Mercer hotel on Garlick Hill, between Mansion House and
 ## Also named
 
 - **[Forza Wine at the National Theatre](https://www.sevenrooms.com/reservations/forzawinenationaltheatre)**, South Bank — a wraparound terrace on the theatre with a £5 Negroni from noon to 5pm, Monday to Thursday. *Cited by 4 sources.*
-- **[The Fire Garden at Ham Yard Hotel](https://ticketing.designmynight.com/events/652bf821e0d2e74a88399e7b/tickets/selection?item-ids=652bf821e0d2e74a88399e7b)**, Soho — a heated roof terrace with a fire pit, 12 November to 23 December 2026; the £19 ticket includes a Smoky Gimlet and s'mores. *Cited by 4 sources.*
+- **[The Fire Garden at Ham Yard Hotel](https://ticketing.designmynight.com/events/652bf821e0d2e74a88399e7b/tickets/selection?item-ids=652bf821e0d2e74a88399e7b)**, Soho — a heated roof terrace with a fire pit, 12 November to 23 December 2026, Thursday to Saturday in November and Tuesday to Saturday in December; the £19 ticket includes a Smoky Gimlet and s'mores. *Cited by 4 sources.*
 - **[Roof East](https://www.roofeast.com/)**, Stratford — bars, bowls, batting cages and a cinema on floors 7 and 8 of a car park, free to enter; closed until spring 2027. *Cited by 6 sources.*
 
 ## Cheapest
