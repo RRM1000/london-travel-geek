@@ -5,7 +5,8 @@ description: "Not our opinion. Every restaurant here is ranked by how many indep
 heroImage: "../../assets/articles/best-sri-lankan-restaurants-london/hoppers-frith-street.jpg"
 heroImageAlt: "The blue-painted shopfront of Hoppers at 49 Frith Street in Soho, with a cream awning and a menu case beside the door"
 publishedAt: 2026-06-11
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-03-22
 sites: [london]
 canonicalSite: london
@@ -22,7 +23,7 @@ faq:
   - q: "Where do I eat Sri Lankan food in London cheaply?"
     a: "Tooting High Street, where Jaffna House, Apollo Banana Leaf and Kothu sit within a few hundred metres of each other, and all three come in under £20 a head. Karapincha's counters at Canary Wharf station, Old Spitalfields Market and Mercato Metropolitano are cheaper still, and the curry counter at the back of Best Foods Supermarket in Walthamstow is the cheapest thing on this page."
   - q: "Do I need to book?"
-    a: "For Rambutan, yes, weeks out. Hoppers Soho takes bookings for two to four people and runs a virtual queue for everyone else — you leave your details and walk away. Kolamba keeps its bar counter for walk-ins. Every counter and market stall here is walk-in only."
+    a: "Rarely. Rambutan describes itself as mostly walk-in and takes online bookings with a £25 per person no-show fee. Hoppers Soho books online for up to 12, keeps some tables for walk-ins and texts you from a waitlist when it is full. Kolamba keeps its bar counter for walk-ins, and ADOH! welcomes them. Every counter and market stall here is walk-in only."
   - q: "Where is the Sri Lankan food in London, geographically?"
     a: "Four clusters. Tooting in the south, Wembley and the Rayners Lane end of Harrow in the north-west, Croydon, and a Sri Lankan and South Indian overlap in East Ham."
 ---
@@ -32,8 +33,8 @@ Sri Lankan food in London splits in two: the central restaurants in Soho, Covent
 **Sri Lankan often gets filed under South Indian**, and they are not the same cooking: Sri Lanka runs on grated coconut, tamarind, smoked goraka fruit and dried Maldive fish, and its core dishes have no equivalent across the water. Where a kitchen cooks both, this guide says so.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Hoppers** (19 sources), a Michelin Bib Gourmand in the 2026 guide. Soho takes bookings for two to four and runs a virtual queue for everyone else.
-> - **The Good Food Guide's higher rating:** **Rambutan** in Borough Market (12 sources), cooking over an open wood fire. Counter seats are the ones to want, and it books weeks out.
+> - **The most cited:** **Hoppers** (19 sources), a Michelin Bib Gourmand in the 2026 guide. Soho books online for up to 12, keeps some tables for walk-ins and texts you when a waitlisted table is ready.
+> - **The Good Food Guide's higher rating:** **Rambutan** in Borough Market (12 sources), cooking over an open wood fire. Mostly walk-in, with online bookings and a £25 per person no-show fee.
 > - **A Soho dinner you can book:** **Kolamba** (13 sources), a Good Food Guide Local Gem. The bar counter is kept for walk-ins.
 > - **The northern repertoire:** **Jaffna House** in Tooting (12 sources), trading since 1991 and cheap. Walk in, or book on its site.
 > - **The station counter:** **Karapincha** inside Canary Wharf station, for kothu roti. Walk-in only, on office hours.
@@ -53,7 +54,6 @@ Sri Lankan food in London splits in two: the central restaurants in Soho, Covent
 | **King's Cross, Marylebone & Shoreditch** | Hoppers, Kolamba East |
 | **Tooting** | Jaffna House, Apollo Banana Leaf, Kothu |
 | **Canary Wharf** | Karapincha |
-| **Victoria** | Dammika's |
 | **Farringdon** | Machan Kitchen |
 | **Wembley & Ealing** | Palm Beach, Papaya |
 | **Harrow & Rayners Lane** | Trinco Bay, Gana, Kothu, Sambal Express |
@@ -65,11 +65,11 @@ Sri Lankan food in London splits in two: the central restaurants in Soho, Covent
 
 ### How far ahead to book
 
-* **Weeks ahead:** Rambutan. It is a small room beside Borough Market and the counter goes first.
-* **A few days:** Kolamba Soho and Kolamba East, ADOH!, Colombo Kitchen, Virundhu, Dammika's.
-* **Bookable, rarely needed:** Apollo Banana Leaf, Kothu, Trinco Bay, Jaffna House, Palm Beach, Papaya.
-* **Walk-in only:** every counter and stall — Karapincha's three, Best Foods Supermarket, and Colombo Kitchen's stall at St James's Courtyard.
-* **Both at once:** Hoppers Soho takes reservations for two to four people and runs a virtual queue for everyone else. You leave your name and phone number and go for a drink; they call when the table is ready.
+* **Mostly walk-in:** Rambutan, which also takes online bookings, with a £25 per person no-show fee.
+* **A few days:** Kolamba Soho and Kolamba East, ADOH!, Colombo Kitchen, Virundhu.
+* **Bookable, rarely needed:** Apollo Banana Leaf, Kothu (by phone), Trinco Bay, Jaffna House, Palm Beach, Papaya.
+* **Walk-in only:** every counter and stall — Karapincha's three and Best Foods Supermarket.
+* **Both at once:** Hoppers Soho books online for up to 12 and keeps some tables for walk-ins. When it is full you join the waitlist and they text you when your table is ready.
 
 ---
 
@@ -81,21 +81,21 @@ Three restaurants are rated by the MICHELIN Guide or the Good Food Guide.
 
 *££ · Soho · 4 min from Tottenham Court Road · Cited by 19 sources · MICHELIN Bib Gourmand, 2026 guide · Time Out's number one London chain, August 2026*
 
-Nineteen independent sources name it, against thirteen for the next one (Kolamba), and it is the only one here holding a dated award. The Soho original opened on Frith Street in 2015 and the room is styled on a toddy shop, the palm-wine shacks on Sri Lanka's coconut plantations: terracotta tiles, a rattan ceiling, poster art, and tables close enough to hear each other.
+Nineteen independent sources name it, against thirteen for the next one (Kolamba), and it is the only one here holding a dated award. The Soho original opened on Frith Street in 2015 and takes its inspiration from village toddy shops, the palm-wine shacks of Sri Lanka and South India, plus home kitchens and roadside stalls. The room is small and lively, and not wheelchair accessible.
 
 ![An overhead spread on a dark wooden table: a plate of red-spiced devilled meat with curry leaves and green chilli, a bowl of curry-leaf crisps, two clay pots of sambol, and a folded godhamba roti with a pot of curry sauce](../../assets/articles/best-sri-lankan-restaurants-london/hoppers-devilled-and-roti.jpg)
 
 *Devilled meats and roti at Hoppers.*
 
-Order the **egg hopper**, a fermented rice-and-coconut batter swirled round a curved pan until it is lacy at the rim, with an egg set into the base. Then **mutton rolls with chilli ketchup** — shredded lamb in mashed potato, crumbed and deep-fried — and the **black pork kari**, a dry curry darkened with goraka, a smoked sour fruit that gives it a tang no other spice does. The lamb shoulder buriani feeds a table.
+Order the **egg hopper**, a fermented rice-and-coconut batter swirled round a curved pan until it is lacy at the rim, with an egg set into the base. Then **mutton rolls with chilli ketchup** — shredded lamb in mashed potato, crumbed and deep-fried — and the **black pork kari**, a dry curry darkened with goraka, a smoked sour fruit that gives it a tang no other spice does. The lamb shoulder buriani, £24.60 on the Soho menu, is built for sharing.
 
-**Four London sites: Soho, Marylebone, King's Cross and Shoreditch.** The Bib Gourmand is for Soho. Soho takes bookings for parties of two to four and runs a virtual queue for everyone else; the other three are easier to book.
+**Four London sites: Soho, Marylebone, King's Cross and Shoreditch.** Hoppers says it has held the Bib Gourmand since its first year. Soho books online only, up to 12 guests and up to three months ahead, with a card held against no-shows. Some tables are kept for walk-ins; when they are full you join a waitlist and get a text. Soho is open noon to 3pm and 5pm to 10pm Monday to Wednesday, noon to 10.45pm Thursday to Saturday and noon to 9pm Sunday.
 
 **Book:** [Hoppers Soho](https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/) · [King's Cross](https://www.sevenrooms.com/explore/hopperskingcross/reservations/create/search/) · [Shoreditch](https://www.sevenrooms.com/explore/hoppersshoreditch/reservations/create/search/) · [Marylebone](https://www.sevenrooms.com/explore/hopperstchristopher/reservations/create/search/)
 
 ### Rambutan, Borough Market
 
-*££ · Borough · 3 min from London Bridge · book weeks ahead · Cited by 12 sources · Good Food Guide: Very Good · In the 2026 MICHELIN Guide*
+*££ · Borough · 3 min from London Bridge · mostly walk-in · Cited by 12 sources · Good Food Guide: Very Good · In the 2026 MICHELIN Guide*
 
 **The Good Food Guide rates it above Hoppers**, Very Good against Good, and calls its cooking inventive; Michelin gives Hoppers the Bib and lists Rambutan without one.
 
@@ -105,7 +105,7 @@ Order the **egg hopper**, a fermented rice-and-coconut batter swirled round a cu
 
 The menu comes from Jaffna in the north by way of chef Cynthia Shanmugalingam's mother's kitchen, cooked over an **aduppu** — an open wood fire — behind the counter. Order the **gundu dosas**, golden fritter-balls served with coriander sambol, and the **Jaffna crab curry**, a whole Dorset crab you take apart with your hands. Northern prawns come cooked in the shell in tamarind, with roti to mop up.
 
-**Counter seats are the ones to want, and it books weeks out.** Stoney Street, in the middle of Borough Market.
+**Mostly walk-in, and you will get an estimated wait if there is a queue.** Online bookings carry a £25 per person no-show fee, and there is no phone. Open noon to 10.15pm Monday to Saturday and noon to 9pm Sunday, at 10 Stoney Street, Borough Market.
 
 **Book:** [Reserve a table](https://rambutanlondon.com/bookings/)
 
@@ -119,9 +119,9 @@ The menu comes from Jaffna in the north by way of chef Cynthia Shanmugalingam's 
 
 *Kolamba's dining room.*
 
-**Vaira's jaggery beef**, marinated overnight in palm sugar and spice and cooked slowly the next day, is the dish everyone orders. Beside it, **hot butter cuttlefish**, a pineapple fry with curry leaves and shallots, and **parippu** — red lentils in coconut milk with turmeric, the daily dal of every Sri Lankan household. At weekends Soho serves a **rice and curry feast at £26 a head, noon to 4pm**.
+**Vaira's jaggery beef**, marinated overnight in palm sugar and spice and cooked slowly the next day, is the dish everyone orders. Beside it, **hot butter cuttlefish**, a pineapple fry with curry leaves and shallots, and **parippu** — red lentils in coconut milk with turmeric, the daily dal of every Sri Lankan household. On weekdays from noon to 4pm Soho serves **Lunch like a Lankan**, a rice and curry bowl with a starter and dessert, £20 for two courses and £25 for three, for groups of up to six. A £30 pre-theatre menu runs Monday to Friday from 4pm to 6pm.
 
-**Open noon to 10pm, to 9pm on Sunday. The bar counter is kept for walk-ins.** Kolamba East on Blossom Street is the bigger room and takes groups up to 26; Soho takes up to 16.
+**Soho is open noon to 10pm Monday to Saturday and noon to 9pm Sunday, and the bar counter is kept for walk-ins.** Soho books online for up to 16 (a set menu above nine). Kolamba East, at 12 Blossom Street, takes up to 14 in the main room and up to 26 in its private dining room by enquiry. East also does a Saturday Island Feast, £35 a head for two or more, with unlimited hoppers.
 
 **Book:** [Kolamba Soho](https://www.sevenrooms.com/explore/kolambacarnabystreet/reservations/create/search) · [Kolamba East](https://www.sevenrooms.com/explore/kolambaeast/reservations/create/search/)
 
@@ -137,15 +137,15 @@ No award, but the widest agreement after the three above.
 
 *£ · Tooting · 2 min from Tooting Broadway · Cited by 12 sources*
 
-**Trading on Tooting High Street since 1991 and named by twelve sources**, level with Rambutan. The dining room is plain and full.
+**Trading on Tooting High Street since 1991 and named by twelve sources**, level with Rambutan. It opened as a café for the Sri Lankan community and the menu now runs to Indian dishes as well.
 
 ![A table of dishes: an egg hopper, a bowl-shaped pancake with a lacy rim and a fried egg set into the base; a steel plate of rice with dal, a dark green curry, green beans, a diced vegetable curry and a ring-shaped lentil vadai; a steel bowl of kottu; and a stack of flatbreads on chilli-print plates](../../assets/articles/best-sri-lankan-restaurants-london/jaffna-house-egg-hopper-and-rice-plate.jpg)
 
 *An egg hopper and rice plate at Jaffna House.*
 
-The **Jaffna special chicken curry** is the order — boneless chicken in a sharp, tomato-heavy northern sauce — with an **egg hopper** and **katta sambol**, a fierce dried-chilli and Maldive-fish relish that is not a chutney and is not sweet. Also: mutton biriyani, fried string hoppers, and **pittu**, rice flour and coconut steamed in a bamboo tube until it comes out as a crumbly log.
+The **chicken curry** from the Jaffna special curries list (£9.75) is the order, with an **egg hopper** and **katta sambol**, a fierce dried-chilli and Maldive-fish relish that is not a chutney and is not sweet. Also: mutton biriyani, fried string hoppers, and **pittu**, rice flour and coconut steamed in a bamboo tube until it comes out as a crumbly log. On Fridays there is a twelve-item thaali for £11.45.
 
-**£, and the takeaway trade is as busy as the dining room.** Walk in, or book on the site.
+**£, and takeaway prices are lower than eat-in.** Walk in, or book on the site or by phone on 020 8672 7786.
 
 **Book:** [Reserve a table](https://jaffna-house.co.uk/reservations.html)
 
@@ -157,7 +157,7 @@ A few hundred metres down the same high street, and the kitchen calls itself **S
 
 Order the **mutton kothu roti**: godamba roti chopped on a hot plate with two metal blades, tossed with mutton, egg, onion and spice until it is a clattering heap, served with curry sauce on the side. The **Ceylon chicken curry** and the **chilli masala dosa** are the other two. Prices are low and the menu is long.
 
-**£, and worth booking at the weekend.** Seven sources name it and one calls it the best Sri Lankan restaurant in south London.
+**£, BYOB, and the kitchen opens for dinner only Monday to Thursday (5.30pm to 10.30pm), with lunch as well Friday to Sunday.** It takes bookings on its site. Seven sources name it and one calls it the best Sri Lankan restaurant in south London. It is at 190 Tooting High Street.
 
 **Site:** [apollobananaleaf.uk](https://apollobananaleaf.uk/)
 
@@ -173,17 +173,7 @@ Twin sisters Vasanthini and Dharshini Perumal, from Kandy, started as market tra
 
 **Chicken kothu roti** is the signature; the vegetable version comes with pineapple pirattal, a sweet-hot fried relish. **String hoppers in prawn curry** and **egg hoppers in chicken curry** are the sit-down orders. Because the curries are built on coconut milk rather than dairy, most of the vegetarian menu is vegan.
 
-**£, no bookings, and the Canary Wharf unit keeps office hours** — it is a station kitchen, not an evening restaurant.
-
-### Dammika's, Victoria
-
-*££ · Victoria · 6 min from Victoria · Cited by 7 sources*
-
-**A small white-tablecloth room on Lower Grosvenor Place**, five minutes from the station, on the site of Sekara.
-
-The **chicken lamprais** is why people come: rice boiled in stock, then a meat curry, aubergine pickle, caramelised seeni sambol, a fish cutlet and a boiled egg all folded into a banana leaf and baked, a Dutch Burgher dish. Around it, **kiri hodi** — a mild coconut gravy loosened with green chilli and egg — cuttlefish fry and chicken rolls. Lion lager and EGB stout are imported rather than substituted.
-
-**££, and small enough that a Friday walk-in is a gamble.**
+**£, walk-in, and the Canary Wharf unit keeps office hours: 7am to 8pm Monday to Friday, closed at weekends.** It is a station kitchen, not an evening restaurant. Old Spitalfields is open 11am to 6pm Monday to Wednesday and 11am to 7pm Thursday to Sunday.
 
 ### Colombo Kitchen, Putney and Worcester Park
 
@@ -197,7 +187,7 @@ Sylvia Perera, from Negombo on the west coast, runs **two rooms with a live hopp
 
 The **lamprais is served at weekends only, Saturday and Sunday, at both sites**. Otherwise: **hot butter prawns** in a beer batter, a **Ceylon chicken curry** with real heat, **aubergine moju** — fried aubergine pickled sweet-sour with mustard and vinegar — and a cashew curry.
 
-**££, two sites: 240 Upper Richmond Road in Putney and 25–27 Central Road in Worcester Park.** There is a third Colombo Kitchen: a street food stall in St James's Courtyard off Piccadilly.
+**££, two sites: 240 Upper Richmond Road in Putney (open Wednesday and Thursday 5pm to 10pm, Friday to Sunday noon to 10pm) and 25–27 Central Road in Worcester Park (open Wednesday to Friday 5pm to 10pm, Saturday and Sunday noon to 10pm). Both are closed Monday and Tuesday.**
 
 **Site:** [colombokitchen.co.uk](https://www.colombokitchen.co.uk/)
 
@@ -213,7 +203,7 @@ Kolamba's siblings doing **Colombo street food instead of home cooking** — pla
 
 **Crab kothu** and **mutton rolls** are the orders, plus **isso vadai**, a lentil fritter with whole prawns pressed into the top that is sold off carts on Galle Face Green and, by ADOH!'s account, nowhere else in London. Devilled sausages, chilli prawn toast and a salted jaggery soft serve to finish. The fried chicken with a curry-leaf waffle is the one dish the sources argue about.
 
-**££, Maiden Lane, and walk-ins get counter seats.** Book for a table.
+**££, Maiden Lane. Walk-ins are welcome, groups of up to 14 can book online, and it is open from 11.30am (to 10pm Monday to Thursday, 10.30pm Friday and Saturday, 9pm Sunday).**
 
 **Book:** [Reserve a table](https://www.sevenrooms.com/explore/adoh/reservations/create/search/)
 
@@ -221,7 +211,7 @@ Kolamba's siblings doing **Colombo street food instead of home cooking** — pla
 
 *£ · Tooting · 3 min from Tooting Broadway · Cited by 4 sources*
 
-Started at food markets in the Midlands and now three London rooms — **114 Tooting High Street, plus Harrow and Croydon** — with booths at the back and a bar.
+Started at food markets in the Midlands and now three London rooms — **114 Tooting High Street, 385 Alexandra Avenue in Harrow and 48–50 South End in Croydon** — with booths at the back and a bar.
 
 ![A domed mound of kothu on a long white plate — roti shredded fine on the griddle, scattered with chopped red onion and cut spring onion and topped with a slice of boiled egg — beside a small black pot of thin curry sauce](../../assets/articles/best-sri-lankan-restaurants-london/kothu-roti-and-curry-sauce.jpg)
 
@@ -229,7 +219,7 @@ Started at food markets in the Midlands and now three London rooms — **114 Too
 
 The **mutton kothu roti** is the signature, and **you pick the heat**. The **string hopper set** is the quieter order, and the **cheesy mutton rolls** — deep-fried, slow-cooked lamb, molten cheese — are the thing regulars add at the end. King prawn poriyal and devilled kingfish are the two dishes to order if you want to see what the kitchen can do.
 
-**£ and walk-in.** There is a full bar as well as a kitchen.
+**£, with a full bar. Tooting is open 11am to 11pm daily; Harrow is closed Mondays and Croydon Tuesdays.** Walk in, or book by phone; over eight, call the branch.
 
 **Site:** [kothurestaurant.co.uk](https://kothurestaurant.co.uk/)
 
@@ -246,7 +236,7 @@ Seafood, tamarind sourness and fenugreek rather than coconut richness — the fo
 - **[Rambutan](#rambutan-borough-market)**, Borough Market — Jaffna crab curry over an open fire. *Cited by 12 sources*
 - **[Jaffna House](#jaffna-house-tooting)**, Tooting — the name is the region. *Cited by 12 sources*
 - **Gana**, Rayners Lane — a Harrow room cooking Jaffna-style: **kool**, a thick shellfish soup from the northern coast, and **vendhaya kuzhambu**, a fenugreek curry whose bitterness is mellowed with coconut milk. Hoppers come in red or white rice. *Cited by 3 sources*
-- **Trinco Bay**, Rayners Lane — on the same Village Way parade as Gana, named for Trincomalee on the north-east coast. A whole menu section of **devils**: chicken, prawn, kingfish, mutton, squid and seafood, stir-fried fierce and sour with chilli and onion. All meat is halal. *Cited by 3 sources* · **[trincobay.co.uk](https://trincobay.co.uk/)**
+- **Trinco Bay**, Rayners Lane — on the same Village Way parade as Gana, named for Trincomalee on the north-east coast. The menu leans on **devils**, Sri Lankan stir-fries cooked fierce and sour with chilli and onion. Open 5pm to 10pm Wednesday and Thursday, 5pm to 10.30pm Friday, 11.30am to 11pm Saturday and 11.30am to 10pm Sunday. *Cited by 3 sources* · **[trincobay.co.uk](https://trincobay.co.uk/)**
 
 > ⚠️ **Trinco Bay is closed Monday and Tuesday.**
 
@@ -256,23 +246,22 @@ Coconut milk, pol sambol — grated coconut pounded with chilli, lime and Maldiv
 
 - **[Kolamba](#kolamba-soho-and-shoreditch)**, Soho and Shoreditch — named for the city. *Cited by 13 sources*
 - **[Colombo Kitchen](#colombo-kitchen-putney-and-worcester-park)**, Putney and Worcester Park — west-coast cooking from Negombo. *Cited by 6 sources*
-- **Machan Kitchen**, Farringdon — exposed brick, bamboo and masks on Farringdon Road, doing jackfruit cutlets, cashew nut curry and parippu dhal in portions built for sharing. *Cited by 1 source* · **[machankitchen.co.uk](https://machankitchen.co.uk/)**
+- **Machan Kitchen**, Farringdon — exposed brick, bamboo and masks on Farringdon Road, doing jackfruit cutlets, cashew nut curry and parippu dhal in portions built for sharing. Open noon to 2.30pm and 5.30pm to 10.30pm Monday to Saturday, noon to 9pm Sunday. *Cited by 1 source* · **[machankitchen.co.uk](https://machankitchen.co.uk/)**
 
 ### Sri Lankan Muslim
 
 Buriani built on whole spice rather than tomato, godamba roti slapped thin on the griddle, and deep-fried short eats.
 
-- **[Hoppers](#hoppers-soho)** — the **lamb shoulder buriani** is the Moor dish on a mainstream menu, and the chicken and lamb on the menu are halal. *Cited by 19 sources*
-- **[Trinco Bay](#jaffna-and-the-tamil-north)**, Rayners Lane — fully halal. *Cited by 3 sources*
+- **[Hoppers](#hoppers-soho)** — the **lamb shoulder buriani** is the Moor dish on a mainstream menu. *Cited by 19 sources*
+- **Virundhu**, Eastcote — says its meat is halal. *Cited by 4 sources*
 - **Sambal Express**, Harrow — a Sri Lankan grocer and takeaway group trading since 2008, with delis alongside the restaurant and click-and-collect through its own app. Pittu, vadai and varuval, and the mutton rolls are what readers wrote in to Time Out about. *Cited by 2 sources*
 
 ### Dutch Burgher lamprais
 
 One dish: rice cooked in stock with a meat curry, aubergine pickle, seeni sambol, a fish cutlet and an egg, wrapped in a banana leaf and baked so the leaf perfumes everything inside it.
 
-- **[Dammika's](#dammikas-victoria)**, Victoria — chicken lamprais, on the menu daily. *Cited by 7 sources*
 - **[Colombo Kitchen](#colombo-kitchen-putney-and-worcester-park)**, Putney and Worcester Park — **weekends only, Saturday and Sunday**, at both sites. *Cited by 6 sources*
-- **Virundhu**, Eastcote — a family dining room on Field End Road cooking the chef's own family recipes, with the lamprais built out on a banana leaf: green jackfruit curry, aubergine pickle, seeni sambol, egg and fish cutlet. Finish with **watalappan**, a set custard of coconut milk, egg and palm jaggery, scented with cardamom and nutmeg. Open to 10.30pm midweek and 11.30pm Friday and Saturday. *Cited by 4 sources* · **[virundhurestaurant.com](https://www.virundhurestaurant.com/)**
+- **Virundhu**, Eastcote — a family dining room on Field End Road cooking the chef's own family recipes, with the lamprais built out on a banana leaf: green jackfruit curry, aubergine pickle, seeni sambol, egg and fish cutlet. Finish with **watalappan**, a set custard of coconut milk, egg and palm jaggery, scented with cardamom and nutmeg. Open noon to 10.30pm Monday to Thursday, to 11.30pm Friday and Saturday and to 10pm Sunday. *Cited by 4 sources* · **[virundhurestaurant.com](https://www.virundhurestaurant.com/)**
 
 ---
 
@@ -280,7 +269,7 @@ One dish: rice cooked in stock with a meat curry, aubergine pickle, seeni sambol
 
 Everything here comes in under £20 a head.
 
-- **Best Foods Supermarket**, Walthamstow — a corner shop on Forest Road with a hot Sri Lankan counter behind the grocery racks: trays of smoky aubergine and mutton curry, spiced chicken samosas, crisp mutton rolls, string hoppers. Grab-and-go, no seats. *Cited by 2 sources*
+- **Best Foods Supermarket**, Walthamstow — a corner shop at 154 Forest Road with a hot Sri Lankan counter behind the grocery racks: trays of smoky aubergine and mutton curry, spiced chicken samosas, crisp mutton rolls, string hoppers. Grab-and-go, no seats. *Cited by 2 sources*
 - **[Jaffna House](#jaffna-house-tooting)**, Tooting — on Tooting High Street since 1991. *Cited by 12 sources*
 - **[Apollo Banana Leaf](#apollo-banana-leaf-tooting)**, Tooting — a long menu and nothing on it expensive. *Cited by 7 sources*
 - **[Karapincha](#karapincha-canary-wharf-and-two-markets)** — kothu roti at market-stall prices in three places. *Cited by 7 sources*
@@ -293,7 +282,7 @@ Counters and single-dish kitchens, for when you have twenty minutes.
 
 - **[Karapincha](#karapincha-canary-wharf-and-two-markets)**, Canary Wharf station — inside the ticket hall. Kothu is cooked to order and takes about five minutes.
 - **[ADOH!](#adoh-covent-garden)**, Covent Garden — short eats at the counter without a booking.
-- **[Hoppers](#hoppers-soho)**, Soho — a hopper and a mutton roll at the bar, though the virtual queue decides how quick it is.
+- **[Hoppers](#hoppers-soho)**, Soho — a hopper and a mutton roll at the bar, though a full house means the waitlist decides how quick it is.
 - **Best Foods Supermarket**, Walthamstow — everything is already made; you point at it.
 
 ---
@@ -307,8 +296,7 @@ Named traders only: the hall is the address, not the restaurant.
 | **Karapincha** | Old Spitalfields Market, E1 | Kothu roti chopped to order on the hot plate. The sisters traded markets for years before they had restaurants, and this is still the original format |
 | **Karapincha** | Mercato Metropolitano, Elephant & Castle, SE1 | A curry plate you build yourself — slow-cooked beef, aubergine moju — which suits a hall where everyone shares a table |
 | **Karapincha** | Unit 14, Canary Wharf station, E14 | The chicken kothu. A hot Sri Lankan lunch inside a Tube station |
-| **Colombo Kitchen** | St James's Courtyard, off Piccadilly | Hoppers and kottu off a live pan. Sylvia Perera ran this stall before she had either restaurant and still runs it |
-| **Best Foods Supermarket** | 156–158 Forest Road, Walthamstow, E17 | Mutton rolls and curry by the tray from a counter behind the grocery racks. The cheapest Sri Lankan food in this guide |
+| **Best Foods Supermarket** | 154 Forest Road, Walthamstow, E17 | Mutton rolls and curry by the tray from a counter behind the grocery racks. The cheapest Sri Lankan food in this guide |
 
 None of these takes a booking, and none of them is a dinner. Check hours before travelling; a stall keeps the market's hours.
 
@@ -316,7 +304,7 @@ None of these takes a booking, and none of them is a dinner. Check hours before 
 
 ## What has changed
 
-**Kolamba East** opened on Blossom Street, by Spitalfields, in the summer of 2024, with a longer menu and a private dining room. **ADOH!** followed in Covent Garden, the same owners doing street food rather than home cooking.
+**Kolamba East** is on Blossom Street, by Spitalfields, with a private dining room. **ADOH!** is in Covent Garden, doing Colombo street food rather than home cooking.
 
 **Paradise Soho has closed.** It was Dom Fernando's restaurant on Rupert Street.
 
@@ -331,12 +319,10 @@ Named by one or two sources, or further out from the centre.
 | **Adchaya** | South Wimbledon | £ | Merton High Street, fast and very cheap; seafood kothu and keerai puttu with fried fish |
 | **Everest Curry King** | Lewisham | £ | A Loampit Hill canteen with a long vegetarian menu, and bring your own bottle |
 | **Watch Me** | Wimbledon | £ | Family-run on Morden Road, across Sri Lankan and South Indian; string hoppers with sambol |
-| **Serendip Flavours** | Bow | £ | A railway arch doing collection and delivery only, built around chicken lamprais |
-| **Tharshini's** | Tooting | £ | A halal Sri Lankan takeaway |
+| **Tharshini's** | Tooting | £ | A Sri Lankan takeaway on Mitcham Road |
 | **Sambal Kitchen & Diner** | South Harrow | £ | A café beside the Sambal Express grocer, doing Sri Lankan dosas, poriyal and Moor biryani |
 | **Malar Spice** | Wembley | £ | High Road, cooking for the Tamil community rather than for visitors |
 | **Spicyelon** | Carshalton | £ | Wrythe Lane |
-| **Veechu** | London | ££ | Sri Lankan fusion: cheese kothu, and hoppers served as a dessert |
 
 ---
 
@@ -346,9 +332,9 @@ Named by one or two sources, or further out from the centre.
 * **Sambol is not chutney.** Pol sambol is grated coconut pounded with chilli, lime and dried Maldive fish; katta sambol drops the coconut and doubles the chilli. Both are seasoning, not a side.
 * **Heat is real.** Coconut milk does not make it milder. Kothu and Apollo Banana Leaf both let you pick a level; most kitchens do not ask.
 * **Vegetarians and vegans.** The curries are built on coconut milk rather than dairy, so a vegetarian menu is usually vegan already. Check the Maldive fish, which turns up in sambols and in dhal.
-* **Hoppers runs several London restaurants,** and the [chain restaurants guide](/articles/best-chain-restaurants-london/) has what to order and how to get a table at each.
+* **Hoppers runs four London restaurants,** and the [chain restaurants guide](/articles/best-chain-restaurants-london/) has what to order and how to get a table at each.
 * **Arrack is the island's spirit**, distilled from coconut flower sap. Hoppers and Kolamba both pour it.
-* **Halal:** Trinco Bay and Tharshini's are fully halal, and Hoppers serves halal chicken and lamb. Elsewhere, ask — it varies by dish as well as by kitchen.
+* **Halal:** Virundhu says its meat is halal, and Kolamba and ADOH! mark halal dishes on their menus. Elsewhere, ask — it varies by dish as well as by kitchen.
 
 ---
 
