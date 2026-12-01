@@ -78,7 +78,7 @@ Peckham has its own share of the commemorative plaques marking where notable peo
 1. **Rye Lane** — The high street, and the reason to come. African and Caribbean grocers, fabric shops, butchers and market stalls, busiest on a Saturday.
 2. **Frank's Cafe** — A bar on the top deck of a multi-storey car park with an unobstructed view north to the City. **Free to walk up, no ticket**, and seasonal: roughly mid-May to mid-September, Wednesday to Sunday.
 3. **The Bussey Building** — A former cricket bat factory turned arts and nightlife complex, off Rye Lane in Copeland Park. Bars, a rooftop and studios.
-4. **Peckham Levels** — **The same car park**, on the floors below Frank's: studios, workspace and a bar. Open year round unlike Frank's, **Wednesday to Sunday**, and the old floor of independent food traders is gone.
+4. **Peckham Levels** — **The same car park**, on the floors below Frank's: studios and workspace. Its bar, café and food hall are being refurbished ahead of Level Six London, which opens on the sixth floor in March 2027.
 5. **The South London Gallery** — A free contemporary art gallery on Peckham Road with a garden and a second site in a former fire station opposite.
 6. **Peckham Rye Park and Common** — Large, local, and where the area goes at the weekend.
 7. **Peckhamplex** — A cinema where every ticket is **£6.99** (£7.59 with the booking fee), in the same car park building.

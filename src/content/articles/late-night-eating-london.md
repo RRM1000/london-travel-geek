@@ -231,7 +231,7 @@ A large, formal dim sum room on Baker Street that stays open later than most.
 * **Chinatown** — the late noodle and roast-meat places are open past 1am and priced for the people who work in them.
 * **Food halls.** **Seven Dials Market** trades to 11pm Wednesday to Saturday and **Arcade Food Hall** at Battersea to 11pm on Thursdays and Fridays, both with a dozen counters.
 
-> ⚠️ **Mercato Metropolitano at Elephant & Castle trades only to the end of 2026** before the Borough Triangle redevelopment. It is open to midnight on Thursdays and 1am on Fridays and Saturdays.
+> ⚠️ **Mercato Metropolitano at Elephant & Castle is open until late 2026**, according to its own site. It is open to midnight on Thursdays and 1am on Fridays and Saturdays.
 
 ---
 
