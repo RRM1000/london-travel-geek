@@ -10,6 +10,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-10-08
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -20,23 +21,23 @@ faq:
   - q: "What is the best Greek restaurant in London?"
     a: "Oma in Borough Market is named by more sources than anything else here, 17 of 36, and is the only Greek restaurant in London with a Michelin star, held since February 2025. Time Out's ranked list puts Tsiakkos & Charcoal in Maida Vale first and Oma second. Andy's Taverna in Camden, open since 1967, is the answer Londoners give most often on Reddit."
   - q: "Is there a Michelin-starred Greek restaurant in London?"
-    a: "One: Oma, above Agora at 2-4 Bedale Street by Borough Market. It won its star in February 2025 and keeps it in the 2026 guide. Agora, the souvla bar on the ground floor, holds a Bib Gourmand, Michelin's mark for good cooking at moderate prices."
+    a: "One: Oma, above Agora on Bedale Street by Borough Market. It won its star in February 2025 and keeps it in the 2026 guide. Agora, the souvla bar on the ground floor, holds a Bib Gourmand, Michelin's mark for good cooking at moderate prices."
   - q: "Where do Greek Cypriots eat in London?"
     a: "Palmers Green, Southgate and Wood Green in north London, where the Cypriot community settled from the 1970s. Paneri Taverna on Wood Green High Road does the mix kebab, Nissi on Aldermans Hill is the sit-down meze restaurant, and Dionysus in Southgate grills souvlaki and sheftalia over charcoal. In town, the older Cypriot tavernas are Daphne and Andy's in Camden, Halepi and Aphrodite in Bayswater, and Tsiakkos & Charcoal in Maida Vale."
   - q: "What is the difference between Greek and Greek Cypriot food?"
     a: "They share most of the menu, but Cypriot cooking leans on its own staples: sheftalia (pork sausages wrapped in caul fat), halloumi, kleftiko (lamb slow-baked with bay), koupes (bulgur shells stuffed with meat) and lountza (smoked pork loin). Zylia's chef told Condé Nast Traveller that Greeks use more oregano and Cypriots more red mint."
   - q: "Where can I get cheap Greek food in London?"
-    a: "At the souvlaki counters. Suvlaki in Soho does wraps for £9.50 to £10, Agora in Borough Market sells pork souvlaki at £5 a skewer, and Pittagoras in Tooting and Hackney Wick, Tony's Pita in Palmers Green, Ealing and Swiss Cottage, and The Souvlaki in Kingston and East Sheen are wrap counters. For a sit-down meal, Lemonia's three-course set dinner is £29.75 from Monday to Thursday."
+    a: "At the souvlaki counters. Suvlaki in Soho does takeaway wraps for £9.50 to £10, Agora in Borough Market sells pork souvlaki at £5 a skewer, and Pittagoras in Tooting, Hackney Wick, London Fields and Canary Wharf, Tony's Pita in Palmers Green, Ealing and Swiss Cottage, and The Souvlaki in Kingston and East Sheen are wrap counters. For a sit-down meal, Lemonia's three-course set dinner is £29.75 from Monday to Thursday."
   - q: "Do I need to book a Greek restaurant in London?"
-    a: "For Oma, yes: tables are released 30 days ahead. Zylia takes bookings about three months ahead but keeps some space for walk-ins. Agora is mostly walk-in in the evening, and Lagana and Suzi Tros hold tables back for people who turn up. Tsiakkos & Charcoal and Halepi fill up in the evenings, so book those too."
+    a: "For Oma, yes: tables are released 30 days ahead. Agora is mostly walk-in in the evening, and Zylia, Lagana and Suzi Tros hold tables back for people who turn up. Tsiakkos & Charcoal and Halepi fill up in the evenings, so book those too."
   - q: "Which Greek restaurants in London are good for vegetarians?"
-    a: "Most of them, because a Greek meze table is built on dips, beans and greens. Mazi and Suzi Tros publish separate vegan menus, Vori marks its gigantes, revithada and dolmadakia as vegan, and Opso's spanakorizo (spinach rice with goat's curd) is a main course in its own right."
+    a: "Most of them, because a Greek meze table is built on dips, beans and greens. Mazi and Suzi Tros publish separate vegan menus, Vori marks its gigantes, revithada and dolmadakia as vegan, and Opso's menu runs to feta kataifi, a roast cauliflower and a dakos salad of olive-oil rusks, tomato and feta."
 ---
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Oma** in Borough Market (17 sources), the only Greek restaurant in London with a Michelin star. Tables are released 30 days ahead.
 > - **The walk-in:** **Agora**, Oma's souvla bar downstairs and a Bib Gourmand, is mostly walk-in between 5pm and 9.30pm.
-> - **Time Out's number one:** **Tsiakkos & Charcoal** in Maida Vale, for the house meze at £35 a head. Groups of eight or more book by email.
+> - **Time Out's number one:** **Tsiakkos & Charcoal** in Maida Vale, for the house meze, £40 a head for groups of eight or more, who book by email.
 > - **The Reddit pick:** **Andy's Taverna** in Camden, open since 1967. Reservations are by email.
 > - **Modern Greek:** **Opso** in Marylebone, with a £35 set lunch Monday to Friday.
 > - **Greek seafood:** **Kima**, across Paddington Street from Opso, with a two-course lunch at £35 on Thursday and Friday.
@@ -50,12 +51,12 @@ London's Greek restaurants are two cities. One is the modern Greek dining room: 
 
 ## Booking at a glance
 
-* **Weeks ahead:** Oma (tables released 30 days out), Zylia (bookable about three months ahead).
+* **Weeks ahead:** Oma (tables released 30 days out).
 * **A few days:** Kima (a small room), Maza, Opso, Pyro, Mazi, Myrtos, Taverna Ermou, Clio, Vori, and Tsiakkos & Charcoal and Halepi for evenings.
-* **Walk-in friendly:** Agora is mostly walk-in from 5pm to 9.30pm; Lagana and Suzi Tros hold tables back.
+* **Walk-in friendly:** Agora is mostly walk-in from 5pm to 9.30pm; Zylia, Lagana and Suzi Tros hold tables back, and Aphrodite reserves only some of its tables.
 * **By phone or email:** Andy's Taverna (email), Retsina (phone), Daphne (phone).
 * **Counters, no booking needed:** Suvlaki, Pittagoras, Tony's Pita, The Souvlaki, Paneri Taverna, Dionysus.
-* **Check the day before the hour.** Vori is shut on Monday; Maza and Zephyr serve dinner only, and Peckham Bazaar opens only in the evening on weekdays.
+* **Check the day before the hour.** Vori and Pyro are shut on Monday, Tsiakkos & Charcoal on Sunday and Monday, and Aphrodite on Sunday. Kima serves lunch only from Thursday to Saturday, and Peckham Bazaar and Retsina open only in the evening on weekdays.
 
 ## Where they are
 
@@ -89,7 +90,7 @@ The judges and the one ranked list crown different restaurants. Michelin gives i
 
 ### Oma, Borough Market — the only Greek restaurant in London with a Michelin star
 
-*£££ · 2-4 Bedale Street, SE1 9AL · One Michelin star, 2026 guide · #73, National Restaurant Awards 2026 · #2 of 17, Time Out · Cited by 17 sources · [book a table](https://www.sevenrooms.com/reservations/oma)*
+*£££ · 3 Bedale Street, SE1 9AL · One Michelin star, 2026 guide · #73, National Restaurant Awards 2026 · #2 of 17, Time Out · Cited by 17 sources · [book a table](https://www.sevenrooms.com/reservations/oma)*
 
 **Named by 17 of the 36 sources, more than any other restaurant on this page.** David Carter, who also owns Smokestak and Manteca, opened it in spring 2024 on the first floor above Agora. Michelin gave it a star in February 2025, the first for a Greek restaurant in London.
 
@@ -97,9 +98,9 @@ The judges and the one ranked list crown different restaurants. Michelin gives i
 
 *Oma's dining room.*
 
-The menu is Greek with the Levant and the Balkans mixed in. Start with the dips at £6.50 each (tarama with carob rusk; hummus with hot honey), then the **spanakopita gratin** with malawach flatbread (£15), and the **oxtail giouvetsi** with bone marrow (£34). There is a raw-fish counter and a charcoal grill in the middle of the room, and a covered terrace over the market.
+The menu is Greek with the Levant and the Balkans mixed in. Start with the spreads at £7 each (tarama with carob rusk; hummus with hot honey), then the **spanakopita gratin** with malawach flatbread (£15), and the **oxtail giouvetsi** with bone marrow (£34). There is a section of raw bluefin tuna dishes, from tartare at £14, and a covered, heated terrace.
 
-A Reddit regular calls it Greek "inspired", "with very little to do with actual Greek cuisine". **Tables are released 30 days ahead, for up to eight; a late cancellation may cost £60 a head.**
+A Reddit regular calls it Greek "inspired", "with very little to do with actual Greek cuisine". **Tables are released 30 days ahead, for up to eight; cancel with less than 72 hours' notice and it may cost £60 a head.**
 
 ### Agora, Borough Market — Oma's souvla bar, with a Bib Gourmand
 
@@ -111,23 +112,23 @@ The ground floor of Oma's building, built around a rotisserie spit, with counter
 
 *Skewers at Agora.*
 
-Order skewers by the piece: **pork souvlaki with oregano** (£5 each), slow-grilled chicken thigh (£6), then the **Middle White pork belly** from the spit (£15) and **lamb adana** with garlic yoghurt (£11.50). Dips are £5, and the sesame koulouri pita £3.50. It is loud, and the queue forms early.
+Order skewers by the piece: **pork souvlaki with oregano** (£5 each), slow-grilled chicken thigh (£7), then the **Middle White pork belly** from the spit (£17) and the **lamb adana** flatbread with garlic yoghurt (£12.50). Spreads are £6, and the sesame koulouri pita £4.
 
-**Mostly walk-in between 5pm and 9.30pm.** Bookings are released 14 days ahead, and only for two or more at weekday lunch or four or more at dinner and weekends.
+**Mostly walk-in between 5pm and 9.30pm.** A limited number of bookings is released 14 days ahead.
 
 ### Tsiakkos & Charcoal, Maida Vale — Time Out's number one
 
 *££ · 5 Marylands Road, W9 2DU · #1 of 17, Time Out · Cited by 10 sources · [book on its site](https://www.tsiakkos.co.uk/)*
 
-A Greek-Cypriot taverna on a residential street in Maida Vale, with fairy lights, plastic foliage and a covered garden room at the back. Everything grilled is cooked over charcoal in the open kitchen by the door.
+A family-run Greek-Cypriot taverna on a residential street in Maida Vale, with fairy lights, plastic foliage and a covered garden room at the back. Everything grilled is cooked over charcoal in the open kitchen at the front. It opens Tuesday to Friday from 6pm and on Saturday from 1pm, and is shut on Sunday and Monday.
 
 ![The covered garden room at Tsiakkos & Charcoal, with checked tablecloths, wooden folding chairs, a whitewashed brick wall, a hedge-covered wall and strings of fairy lights under a glazed roof](../../assets/articles/best-greek-restaurants-london/tsiakkos-garden-room.jpg)
 
 *The garden room at Tsiakkos & Charcoal.*
 
-There is one thing to order: **the house meze**, which Time Out puts at £35 a head and The Infatuation calls "one of the best-value feasts in London": tahini-rich houmous, a garlicky tzatziki and Greek salad, then whole sea bass from the grill and kleftiko from the oven. A sibling, Tsiakkos N1, opened in Islington in 2023.
+There is one thing to order: **the house meze**, which Time Out put at £35 a head and The Infatuation calls "one of the best-value feasts in London": tahini-rich houmous, a garlicky tzatziki and Greek salad, then whole sea bass from the grill and kleftiko from the oven.
 
-**Groups of eight or more get the house meze only, and book by email.** Reddit's advice for everyone else: book ahead.
+**Groups of eight or more book by email, and the restaurant offers its house meze at £40 a head.** Reddit's advice for everyone else: book ahead.
 
 ---
 
@@ -143,7 +144,7 @@ Opened in 2014. Athinorama, the Athens listings magazine, counts it among the fi
 
 *Brunch at Opso.*
 
-From the all-day menu: **feta kataifi** (£16), **giouvarlakia** lamb and beef dumplings in egg-and-lemon sauce (£18), **spanakorizo**, oven-baked spinach rice with goat's curd (£23), and the **moussakas** (£27). Georgina Hayden goes for brunch and the strapatsada eggs.
+From the all-day menu: **feta kataifi** (£16), **giouvarlakia** lamb and beef dumplings in egg-and-lemon sauce (£22), the **dakos** Greek salad with olive-oil rusks and barrel-aged feta (£23), and the **moussakas** (£27). Georgina Hayden goes for brunch and the strapatsada eggs.
 
 **The set lunch is £35 a head, Monday to Friday.** Brunch runs at weekends from 10am.
 
@@ -157,9 +158,9 @@ Opso's sister across the road, opened in 2023 by Andreas Labridis and chef Nikos
 
 *Kima on Paddington Street.*
 
-**Whole fish on charcoal is £110 a kilo farmed and £130 wild.** Around it: **kakavia** fish soup (£21), red mullet giouvetsi (£45) and a feta sour from the cocktail list.
+**Whole fish on charcoal is £110 a kilo farmed and £130 wild.** Around it: **kakavia** fish soup (£14), the sea bream shank (£28) and a feta sour from the cocktail list (£17).
 
-**A two-course lunch is £35 on Thursday and Friday,** the cheapest way in.
+**A two-course lunch is £35 on Thursday and Friday,** the cheapest way in. Dinner runs Tuesday to Saturday from 5pm, and Sunday evening.
 
 ### Pyro, Borough — Greek cooking over open fire
 
@@ -173,7 +174,7 @@ The first restaurant of Yiannis Mexis, who cooked at The Ledbury, Hide and Pétr
 
 Start with the **spanakopita pastel de nata** (£5) and the **potato pita from the hearth** (£3.50) with dips, then a souvlaki skewer of pork pluma with prunes (£11) or the **Dorset lamb cooked over alder wood** with lamb-fat flatbreads.
 
-**The three-course set lunch is £45.**
+**The three-course set lunch is £45.** The restaurant is open Tuesday to Saturday for lunch and dinner and on Sunday from noon to 5pm, and shut on Monday. Groups of up to nine can book; the courtyard is for walk-ins.
 
 ### Andy's Taverna, Camden — Reddit's first answer, since 1967
 
@@ -187,7 +188,7 @@ A small family taverna off Camden High Street that opened in 1967. Asked for the
 
 Hot Dinners' must-orders are the **dolmades** and **moussaka**, with the **fish meze** for seafood eaters; Time Out adds pork afelia and sheftalia. The portions are large and the room is small. The YouTuber Michael's Bites was "extremely disappointed".
 
-**Reservations are by email.** Reddit's tip is the lunch menu.
+**Reservations are by email.** The restaurant opens from noon to 10.30pm. Reddit's tip is the lunch menu.
 
 ### Mazi, Notting Hill — modern Greek since 2012, with a garden
 
@@ -201,7 +202,7 @@ Christina Mouratoglou and Adrien Carré opened Mazi in 2012. A small, busy room 
 
 Michelin singles out the **spiced lamb rump** and the **loukoumades**, honey doughnuts; Time Out the **feta tempura** with lemon marmalade. There are separate vegan and gluten-free menus.
 
-**Tables are held for two hours,** and a booking over 15 minutes late is cancelled. The same owners run Suzi Tros two doors along and Maza in Mayfair.
+**Tables are held for two hours,** and a booking over 15 minutes late is cancelled. The set lunch, Monday to Friday, is £24.95 for two courses and £29.95 for three. The same owners run Suzi Tros two doors along and Maza in Mayfair.
 
 ### Lemonia, Primrose Hill — the neighbourhood taverna since 1979
 
@@ -215,7 +216,7 @@ A family-run Greek restaurant in a former pub, open since 1979, with a vine-hung
 
 The Standard's picks are the **sheftalia**, calamari and Greek salad; Hot Dinners says vegetarians do especially well. One Reddit regular says it has gone downhill, after paying £25.50 for three sheftalia.
 
-**A three-course set dinner is £29.75, Monday to Thursday,** and a daily set lunch runs on weekdays.
+**A three-course set dinner is £29.75, Monday to Thursday,** for parties of up to eight, and a special lunch of the day runs on weekdays. It is open every day.
 
 ---
 
@@ -235,7 +236,7 @@ Asimakis Chaniotis spent 13 years at Pied à Terre before opening this in 2025, 
 
 Order the **taramosalata** with trout roe and dill oil (£11), **tirokafteri**, and the **lamb moussaka** (£24).
 
-**Lunch is two courses for £25 or three for £29.**
+**Lunch, Monday to Friday from noon to 5pm, is two courses for £25 or three for £29.** The restaurant opens daily from noon to 11pm.
 
 ### Maza, Mayfair — the Mazi team's 1980s Athens taverna
 
@@ -249,7 +250,7 @@ The third restaurant from Mazi's founders, opened in early 2026 in a low-ceiling
 
 The Infatuation's orders are **Grandmama's meatballs** and the **chicken souvlaki**, then the baklava and pistachio ice-cream sandwich. Condé Nast Traveller singles out the maza itself, an ancient barley bread.
 
-**Dinner only: from 6pm to midnight Monday to Saturday, and to 11pm on Sunday.**
+**Dinner is from 6pm to midnight Monday to Saturday; lunch runs from noon to 4pm, and on Sunday the restaurant is open from noon to 10pm.**
 
 ### Zylia, Covent Garden — a new Greek-Cypriot taverna
 
@@ -261,9 +262,9 @@ Opened in 2026 beside the Arcade food hall by Nick Molyviatis, an Athenian who r
 
 *Zylia on Bedford Street.*
 
-Order Karacostas's mother's **taramosalata** (£7), **sheftalia** (£14) and the **wild prawn saganaki** in a spiced tomato, yoghurt and tahini sauce (£18.50). The milk-fed **lamb shoulder kleftiko** is £58 to share.
+Order Karacostas's mother's **taramosalata**, **sheftalia** and the **wild prawn saganaki** in a spiced tomato, yoghurt and tahini sauce. The milk-fed **lamb shoulder kleftiko** is for sharing.
 
-**Tables are bookable about three months ahead,** but The Infatuation says some space is held back for walk-ins.
+**Book online,** but The Infatuation says some space is held back for walk-ins.
 
 ### Taverna Ermou, Marylebone — an Athens taverna's London branch
 
@@ -287,7 +288,7 @@ The Pachamama group's first Greek restaurant, a bright room on Portobello Road w
 
 Luxury London's picks are the **crispy potato terrine** and the **Greek salad** with thick wedges of feta; Hot Dinners says the crudo is strong. The Infatuation notes South American touches, such as a whole grilled fish with amarillo chilli butter.
 
-**Dinner only, from 6pm.**
+**Lunch is daily from noon to 4pm; dinner is from 6pm to 11pm, and to 10pm on Sunday.** Online booking is for up to five guests; larger tables email the restaurant.
 
 ### Vori, Holland Park — the Hungry Donkey brothers' taverna
 
@@ -299,9 +300,9 @@ Opened in January 2023 by Markos, Alexandros and Stefanos Tsimikalis, who ran Hu
 
 *Inside Vori.*
 
-From the charcoal: **pork suvlaki skewers** (£24), **octopus with Santorini fava** (£28) and paidakia, lamb chops (£38). Hot Dinners recommends the **koulouri** with thyme-honey butter at weekend brunch.
+From the charcoal: **pork suvlaki skewers** (£24), **octopus with Santorini fava** (£28) and paidakia, lamb chops (£39).
 
-**Closed Monday.** A weekday suvlaki lunch runs from Tuesday to Friday.
+**Closed Monday.** A weekday suvlaki lunch runs from Tuesday to Friday, and brunch is on Saturday and Sunday from 9am. Online booking is for up to 10 guests.
 
 ### Lagana, Shoreditch — flatbreads and crayons on the tablecloths
 
@@ -311,7 +312,7 @@ The Pachamama group's casual Greek restaurant, opened in 2025 on the old Pachama
 
 Order a flatbread (Condé Nast Traveller had the **prawn saganaki** one), the smoked **chicken thigh** with lemon sauce, and the **salted caramel cheesecake**.
 
-**Tables are held back for walk-ins,** and 4.30pm bookings are easy to get.
+**The Infatuation says tables are held back for walk-ins,** and that 4.30pm bookings are easy to get.
 
 ### Estiatorio Milos, St James's — Greek seafood at Mayfair prices
 
@@ -331,7 +332,7 @@ From the family behind Roka and Zuma, opened in 2017. Bare brick, glass-fronted 
 
 Time Out's pick is the **kopanisti**, a barrel-aged feta dip with Florina peppers, from the wooden meze trays; Luxury London's is the **Greek-style rosti** with egg and black truffle.
 
-**From Thursday to Saturday, the Living Room serves dinner from 6.30pm with dancing from 10.30pm to 1am, smart dress required.**
+**The restaurant is open to 1am on Friday and Saturday, and the Living Room, a club room behind a secret door, opens from midweek with a DJ.**
 
 ### Suzi Tros, Notting Hill — northern Greek food, two doors from Mazi
 
@@ -351,17 +352,17 @@ A modern Greek restaurant below a block of flats, named after one of Zeus's daug
 
 From the menu: **taramasalata with bottarga**, fresh sea urchin, charred homemade **loukaniko** sausage, and a **monkfish kebab** with wild greens. Michelin singles out a deconstructed red prawn saganaki and suckling pig.
 
-**Michelin calls the wine list "fairly priced",** with Greek bottles to the fore.
+**Michelin calls the wine list "fairly priced",** with Greek bottles to the fore. Open every day for lunch and dinner; walk-ins are welcome, and on Sundays there is a £45 spit-roast souvla lunch.
 
 ### Bottarga, Chelsea — Pachamama's Greek room on the King's Road
 
 *£££ · 383 King's Road, SW10 0LP · Cited by 2 sources · [book a table](https://bottarga.london/reservations)*
 
-The Pachamama group's second Greek restaurant, in a small, dark room on the King's Road with a covered, heated terrace. The Infatuation rates it 8.3.
+The Pachamama group's second Greek restaurant, in a small, dark room on the King's Road with a terrace. The Infatuation rates it 8.3.
 
 The Infatuation's formula: **raw yellowtail** or a whole grilled **sea bass**, the cucumber dip, and the **lamb belly**.
 
-**For a same-week table, The Infatuation's advice is to phone and ask for the bar or the terrace,** or try a Monday.
+**For a same-week table, The Infatuation's advice is to phone and ask for the bar or the terrace,** or try a Monday. It serves lunch from noon to 3.30pm and dinner from 6pm to 10.30pm.
 
 ### Hera, Stratford — chandeliers at Stratford Cross
 
@@ -371,7 +372,7 @@ A big room on the far side of Stratford Cross, with chandeliers, a lot of greene
 
 Time Out's orders are the **melitzanosalata** with honey and balsamic, fried **calamari**, and orzo with prawns and mussels, but it says the best thing on the table, "as basic as it sounds", is the **Greek salad**.
 
-**Cookout reports a Greek night with live music on the last Friday of each month.**
+**A Greek night with live music and dancers runs on the last Friday of each month.** Hera is open daily from 11am to 11pm.
 
 ### Gaia, Mayfair — the Dubai import
 
@@ -379,15 +380,15 @@ Time Out's orders are the **melitzanosalata** with honey and balsamic, fried **c
 
 The London branch, opened in 2023, of a Greek-Mediterranean group from Dubai, Monaco and Doha, cooked by Izu Ani and Orestis Kotefas. Time Out gave it four stars; Cookout calls it Greek cooking "as a luxury restaurant experience", with gemista, octopus and fava alongside bluefin tuna with caviar and a sea bream **ceviche**. There is a bar on the first floor.
 
-**Book online; the dress code is smart elegant, with no shorts or sportswear.**
+**Book online; the dress code is smart elegant, with no shorts, sportswear or beachwear.**
 
 ### Bacchanalia, Mayfair — Richard Caring's Greco-Roman fantasy
 
-*££££ · 1-3 Mount Street, W1K 3NA · Cited by 2 sources · [the restaurant's site](https://bacchanalia.co.uk/)*
+*££££ · 1 Mount Street, W1K 3NA · Cited by 2 sources · [the restaurant's site](https://bacchanalia.co.uk/)*
 
 Richard Caring's huge room of hand-painted ceiling murals and Damien Hirst statues. The food is Greek-led: Athinorama names chef Athinagoras Kostakos and his meatballs with smoked yoghurt and slow-cooked lamb with thyme.
 
-**Two courses from the set menu are £36,** the cheap way to see it.
+**Two courses from the set menu are £39, or three for £44, Monday to Friday from noon to 4.30pm,** the cheap way to see it.
 
 ### Fenix, Mayfair — from Manchester to Piccadilly
 
@@ -395,7 +396,7 @@ Richard Caring's huge room of hand-painted ceiling murals and Damien Hirst statu
 
 The London branch of a Manchester restaurant, opened in March 2026 under chandeliers on Piccadilly. Luxury London's picks are the Athenian tartare, langoustine orzo and wagyu stifado. Grace Dent was split: "big, bright, brash, dumbed down", but "the tartare is very good indeed".
 
-**There is an all-day set menu,** which Dent and Luxury London both point to as the way in.
+**There is a set lunch menu,** which Dent and Luxury London both point to as the way in. Fenix is open daily from noon to 1am.
 
 ---
 
@@ -415,7 +416,7 @@ Time Out's orders are the **koubes**, deep-fried bulgur shells stuffed with lamb
 
 ### Halepi, Bayswater — the charcoal grill by the door since the 1960s
 
-*££ · 18 Leinster Terrace, W2 3ET · Cited by 4 sources*
+*££ · 18 Leinster Terrace, W2 3ET · Cited by 4 sources · phone 020 7262 1070*
 
 A family-owned Greek-Cypriot taverna north of Hyde Park, where, Hot Dinners says, owner Kosta tends a custom-built grill at the front, much as it has been since the 1960s. A Greek-Cypriot UFC fighter took the YouTuber Dilan Kurt there in 2026 because his family had eaten there for years.
 
@@ -431,7 +432,7 @@ Opened by a Cypriot chef and his wife in 1988, with every wall covered in plates
 
 On the menu: **kleftiko** (£27), **souvla**, spit-roast lamb (£28), and meze for two or more at £30 a head vegetarian, £40 meat or £50 fish. Eater's must-order is the homemade smoked taramasalata.
 
-**It is a small room; the restaurant recommends booking.**
+**It is shut on Sunday and open noon to 11pm the rest of the week.** Only some tables can be reserved, to leave room for walk-ins, and a late cancellation or no-show costs £10 a head.
 
 ### Retsina, Belsize Park — 30 years of meze
 
@@ -441,7 +442,7 @@ A family-run Greek restaurant open for more than 30 years, more formal than most
 
 Order one of the **meze feasts**, or the **kleftiko**; Time Out adds avgolemono soup and grilled octopus.
 
-**Bookings by phone,** and it does takeaway on the same number.
+**Bookings by phone,** and it does takeaway on the same number. It opens at 5pm on weekdays and at noon on Saturday and Sunday.
 
 ### Alexander the Great, Camden — Reddit's Camden alternative
 
@@ -451,11 +452,11 @@ A Greek taverna a few minutes from Camden Town station, with a private dining ro
 
 Reddit's orders are the **mixed meze** for a group and the **sheftalia**. House wine is £20.95 a bottle.
 
-**Weekday lunch runs from noon to 3pm.**
+**A two-course weekday lunch runs from noon to 3pm.** The restaurant is open daily.
 
 ### Attica, Clerkenwell — the Kolossi Grill, restored
 
-*££ · Rosebery Avenue, EC1R 4RR · Cited by 2 sources*
+*££ · 56-60 Rosebery Avenue, EC1R 4RR · Cited by 2 sources*
 
 The Kolossi Grill opened in 1966 near Exmouth Market and fed generations of Guardian and Observer journalists. New owners, involved with the nearby Sekforde pub, took over the lease and renamed it Attica: the mock-Palladian front is now painted deep blue, the wood panelling cream, and the tables are marble under a canopy of fairy-lit twigs. Jay Rayner reviewed it in 2023.
 
@@ -467,11 +468,11 @@ Rayner's orders were the **tarama**, **prawns saganaki** baked with feta and che
 
 *£££ · 119 Consort Road, SE15 3RU · #11 of 17, Time Out · Cited by 3 sources · [book a table](https://www.peckhambazaar.com/book-now)*
 
-Run by chef John Gionleka, who has Albanian roots, and cooking across the Balkans with Greek dishes prominent; Time Out files it as Balkan. Athinorama counts it among the restaurants that put modern Greek cooking on London's map. A summer terrace and Greek wines.
+Run by chef John Gionleka, who has Albanian roots, and cooking across the Balkans with Greek dishes prominent; Time Out files it as Balkan. Athinorama counts it among the restaurants that put modern Greek cooking on London's map. A covered patio with heaters, and Greek wines.
 
 Athinorama's two dishes that "have been on the menu since day one" are the **courgette fritters** with kohlrabi tarator and **grilled octopus** with potato salad and taramas.
 
-**Dinner only on weekdays, from 6pm;** lunch on Saturday and Sunday.
+**Dinner only on weekdays, from 6pm;** lunch on Saturday (noon to 4pm) and Sunday (noon to 7.30pm).
 
 ### The Life Goddess, Bloomsbury and Soho — a Greek deli with 100 wines
 
@@ -513,7 +514,7 @@ Order the **mezedakia**, small dishes, and Hayden's favourite, the **fish meze**
 
 *£ · 44 High Street, Southgate, N14 6EB · Cited by 2 sources · [the restaurant's site](https://www.dionysus.co.uk/)*
 
-Dionysus began in the West End in the 1950s, as its own site puts it, and closed there in 2009; the sign came back in Southgate. A Reddit reply says the pittas are "exactly as they are in Cyprus", and Eater London picks the grilled loukaniko and pastourma.
+Dionysus is a West End souvlaki house that moved north to Southgate. A Reddit reply says the pittas are "exactly as they are in Cyprus", and Eater London picks the grilled loukaniko and pastourma.
 
 The **mixed souvlaki** in Cypriot pitta is the order; the menu also runs to kleftiko, louvi (black-eyed beans with greens) and makaronia tou fournou.
 
@@ -529,7 +530,7 @@ Named by one source each, mostly Eater London's 2020 and 2022 maps.
 | **Wilton Patisserie** | Cypriot café-bakery, tahinopita and Greek coffee | 49-53 Chase Side, Southgate, N14 |
 | **Lefteris Bakery** | Sesame village bread and halloumi bread | 23 Green Lanes, N13 |
 | **Taste of Cyprus** | Bakery; Eater rated its dessert pastries above Aroma's | 34 Green Lanes, N13 |
-| **Babinondas** | Big meze taverna for Cypriot family parties | 598 Green Lanes, Winchmore Hill, N13 |
+| **Babinondas** | Big meze taverna for Cypriot family parties | 598 Green Lanes, Palmers Green, N13 |
 | **The Blue Olive** | Family taverna with a takeaway counter | Cockfosters Road, Barnet, EN4 |
 
 ---
@@ -542,23 +543,23 @@ Named by one source each, mostly Eater London's 2020 and 2022 maps.
 
 A small room off Frith Street, from two founders from Athens. Time Out says the meat is threaded on site daily and cooked over charcoal on a robata grill.
 
-**Wraps are £9.50 to £10,** skewer plates £11 to £12. Open until 9.30pm, and 10.30pm on Friday and Saturday.
+**Takeaway wraps are £9.50 to £10, and £12 to £13 eating in;** skewer plates are £11 to £12. Open from noon to 9.30pm, and to 10.30pm on Friday and Saturday. Tables can be booked on OpenTable, but it works mainly on a walk-in basis.
 
 ### Pittagoras, Tooting and Hackney Wick — gyros from a Kefalonian family
 
-*£ · Tooting Broadway Market and Colour Factory, Hackney Wick · Cited by 2 sources · [the restaurant's site](https://www.pittagoras.co.uk/)*
+*£ · Tooting Broadway Market, Colour Factory in Hackney Wick, London Fields and Canary Wharf · Cited by 2 sources · [the restaurant's site](https://www.pittagoras.co.uk/)*
 
-A gyros counter in Tooting Broadway Market, with a second site at the Colour Factory in Hackney Wick; its co-founder Ilias is the third generation of a Kefalonian restaurant family. MyLondon called the wraps "some of the best Greek wraps and dishes in London".
+A gyros counter in Tooting Broadway Market, with sites at the Colour Factory in Hackney Wick, London Fields and Canary Wharf; its co-founder Ilias is the third generation of a Kefalonian restaurant family. MyLondon called the wraps "some of the best Greek wraps and dishes in London".
 
 Order the **chicken gyros wrap**, with chips inside, or a souvlaki platter.
 
-**Market tables, a cold Mythos, open from 11am every day.**
+**Open from 11am every day,** with Tooting shutting at 6pm on Monday.
 
 ### Tony's Pita, Palmers Green, Ealing and Swiss Cottage — the kebab-award winner
 
 *£ · 378 Green Lanes, N13; 29 Bond Street, Ealing, W5; and Swiss Cottage · Cited by 2 sources · [the restaurant's site](https://www.tonyspita.co.uk/)*
 
-Opened in Swiss Cottage in 2018 by Tony Shyti, who learned to cook in Greek restaurants as a teenager. MyLondon reported in 2023 that it had won Best Greek Restaurant at the British Kebab Awards three years running. A Reddit reply recommends the Ealing branch "for cheap takeaway (souvlaki wraps etc)".
+Opened in Swiss Cottage (4 New College Parade, Finchley Road) in December 2018 by Tony Shyti, who learned to cook in Greek restaurants as a teenager. MyLondon reported in 2023 that it had won Best Greek Restaurant at the British Kebab Awards three years running. A Reddit reply recommends the Ealing branch "for cheap takeaway (souvlaki wraps etc)".
 
 **A small chain;** the three above are the branches the sources name.
 
@@ -570,7 +571,7 @@ Started on a stall in Kingston market by Valentinos Varelas and Sandy Tsagdi, wh
 
 Order a **chicken gyros wrap** with oregano fries, or a souvlaki box.
 
-**Most of its trade is delivery and takeaway.**
+**It takes orders online through its own site.**
 
 ---
 
@@ -580,15 +581,15 @@ Order a **chicken gyros wrap** with oregano fries, or a souvlaki box.
 * **Suvlaki**, Soho — wraps £9.50 to £10. Cited by 2 sources.
 * **Paneri Taverna**, Wood Green — the mix kebab in Cypriot pitta. Cited by 4 sources.
 * **Lemonia**, Primrose Hill — three courses for **£29.75**, Monday to Thursday dinner. Cited by 7 sources.
-* **Myrtos**, South Kensington — two courses for **£25** at lunch. Cited by 6 sources.
+* **Myrtos**, South Kensington — two courses for **£25** at weekday lunch. Cited by 6 sources.
 * **Kima**, Marylebone — two courses for **£35** on Thursday and Friday lunch. Cited by 9 sources.
 * **Opso**, Marylebone — set lunch **£35**, Monday to Friday. Cited by 10 sources.
-* **Bacchanalia**, Mayfair — two courses for **£36**. Cited by 2 sources.
+* **Bacchanalia**, Mayfair — two courses for **£39**, weekday lunch. Cited by 2 sources.
 
 ## Late
 
 * **Maza**, Mayfair — until midnight Monday to Saturday. Cited by 6 sources.
-* **Meraki**, Fitzrovia — dancing until 1am Thursday to Saturday. Cited by 3 sources.
+* **Meraki**, Fitzrovia — open until 1am on Friday and Saturday. Cited by 3 sources.
 * **Zephyr**, Notting Hill — the bar downstairs runs late Wednesday to Sunday. Cited by 5 sources.
 
 ## Recent arrivals
