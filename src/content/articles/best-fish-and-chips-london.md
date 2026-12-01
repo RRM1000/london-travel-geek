@@ -3,8 +3,8 @@ title: "The Best Fish and Chips in London, Cross-Referenced Across Every Major G
 seoTitle: "Best Fish and Chips London 2026: Ranked by Consensus"
 description: "Not our opinion. Every chippy here is ranked by how many independent guides, awards and reviewers name it — from beef dripping in Bloomsbury to matzo meal in West Hampstead."
 publishedAt: 2026-08-26
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-26
 sites: [london]
@@ -27,15 +27,15 @@ faq:
     a: "Fish coated in matzo meal instead of batter — a Jewish north London tradition. Nautilus in West Hampstead is the place to try it, and the crust is lighter and crisper than batter."
 ---
 
-Every shop below is placed by how many independent awards, critics and reviewers name it. Two things came out of the numbers: **the most-cited chippy in London does not appear on Time Out's list at all**, and **the two shops with an actual award are not the two everybody writes about**.
+Every shop below is placed by how many independent awards, critics and reviewers name it. Two things came out of the numbers: **the most-cited chippy in London is only fifteenth on Time Out's list**, and **the two shops with an actual award are not the two everybody writes about**.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Poppies** in Spitalfields (eight sources), done out as a fifties chip shop and trading since 1952. It has an online booking page.
+> - **The most cited:** **Poppies** in Spitalfields (eight sources), done out as a fifties chip shop and trading since 1952. Its site has a Book a Table button.
 > - **Beef dripping:** **The Fryer's Delight** in Bloomsbury (seven sources), still frying in dripping, so nothing on the menu is vegetarian. Walk-in.
 > - **The awards:** **Brockley's Rock** was the only London shop among the National Fish and Chip Awards 2026 final ten for Takeaway of the Year, and **Stones** in Acton is on the 40-shop shortlist. Stones is closed Monday.
-> - **The Time Out number one:** **Michael's Fish Bar** in Leytonstone, a takeaway counter with no seating. Cash only, closed Sunday.
+> - **The Time Out number one:** **Michael's Fish Bar** in Leytonstone, a takeaway counter with no seating. Cash only.
 > - **Matzo meal:** **Nautilus** in West Hampstead, frying in matzo meal rather than batter. A sit-down room with about 48 seats.
-> - **The big portion:** **Masters Superfish** near Waterloo, where the small is usually the right order. Closed Sunday and Monday.
+> - **The big portion:** **Masters Superfish** near Waterloo, buying fish from Billingsgate daily, and named on Time Out's list at number four.
 
 > 📊 **The evidence behind this guide.**
 > **13 sources carrying 137 citations** across **57 named chippies**. **23 are named by two or more independent sources; 2 carry a dated award.**
@@ -66,7 +66,7 @@ Every shop below is placed by how many independent awards, critics and reviewers
 | **Shoreditch & Spitalfields** | Poppies, Shoreditch Fish and Chips |
 | **Hackney & Dalston** | Sutton & Sons, Faulkners |
 | **North London** | Nautilus (West Hampstead), Toff's (Muswell Hill), Micky's Chippy (Stoke Newington) |
-| **South London** | Ken's Fish Bar (Herne Hill), Fish Lounge (Clapham), Brockley's Rock (Brockley) |
+| **South London** | Ken's Fish Bar (Herne Hill), Fish Lounge (Brixton Hill), Brockley's Rock (Brockley) |
 | **Greenwich** | The Golden Chippy |
 | **East London** | Michael's Fish Bar (Leytonstone) |
 | **West London** | Stones (Acton), The Golden Chip of Hanwell |
@@ -81,11 +81,11 @@ The **National Fish and Chip Awards**, run by the National Federation of Fish Fr
 
 ### Brockley's Rock, Brockley
 
-*££ · Brockley Road, SE4 · Cited by 4 sources · National Fish and Chip Awards 2026 shortlist*
+*££ · 317 Brockley Road, SE4 · Cited by 4 sources · National Fish and Chip Awards 2026 shortlist*
 
 **The only London chippy in the UK top ten.** The National Federation of Fish Friers named its ten Takeaway of the Year finalists in November 2025 and Brockley's Rock was the single London entry, against three from Yorkshire and two from Scotland. It did not win the title.
 
-On Brockley Road since 2011, on the site of a run-down Chinese takeaway. MSC-certified cod and a homemade tartare sauce it is known locally for. The award judges also weigh the schools, raffles and food banks it supports.
+On Brockley Road for more than 14 years, with MSC-certified cod, hand-cut chips, and gluten-free and vegan options. It is open noon to 10pm Monday to Saturday and 2pm to 10pm on Sunday, with a click and collect menu on its site.
 
 ![A large battered fillet and thick-cut chips on a white plate at Brockley's Rock, with a lemon wedge, a side salad and tartare sauce](../../assets/articles/best-fish-and-chips-london/brockleys-rock.jpg)
 
@@ -93,9 +93,9 @@ On Brockley Road since 2011, on the site of a run-down Chinese takeaway. MSC-cer
 
 ### Stones Fish and Chips, Acton
 
-*££ · Horn Lane, W3 · Cited by 3 sources · National Fish and Chip Awards 2026 shortlist*
+*££ · 331 Horn Lane, W3 · Cited by 3 sources · National Fish and Chip Awards 2026 shortlist*
 
-**On the 40-shop National Fish and Chip Awards 2026 shortlist**, and a UK top-three finalist in two further categories.
+**On the 40-shop National Fish and Chip Awards 2026 shortlist.**
 
 Its **cod and haddock are MSC-certified**, from Norway and Iceland, in a light batter. The chips are double-cooked UK-grown potatoes, fried in sunflower oil that is filtered daily.
 
@@ -111,13 +111,13 @@ Its **cod and haddock are MSC-certified**, from Norway and Iceland, in a light b
 
 ### Poppies Fish and Chips, Spitalfields
 
-*££ · Spitalfields · 9 min from Aldgate East · Cited by 8 sources*
+*££ · Spitalfields · 9 min from Aldgate East · Cited by 8 sources · #15, Time Out*
 
-**Trading since 1952 and done out as a fifties chip shop**: jukebox, staff in period uniform, formica. Four sites: Spitalfields, Camden, Soho, and 152–154 Portobello Road in Notting Hill, the one to know if you are doing Portobello Market and want lunch without leaving the street.
+**Trading since 1952 and done out as a nostalgic chip shop**: a jukebox, newspaper cuttings, model aeroplanes and wartime memorabilia. Four sites: Spitalfields, Camden, Soho, and 152–154 Portobello Road in Notting Hill, the one to know if you are doing Portobello Market and want lunch without leaving the street.
 
-Cod, haddock and rock in a light batter with hand-cut chips, plus **jellied eels, cockles, whelks and pie and mash**, which most shops dropped decades ago and this one kept.
+Haddock, cod, skate, rock, plaice and wild halibut, all with chips and homemade tartare sauce, plus **jellied eels** and a hot seafood platter. A regular haddock is £20.99 and a regular cod £21.99.
 
-**££**, and the website has an online booking page. Eight sources name it, the most of any chippy in the guide.
+**££**, open 11am to 10pm most days and to 11pm Thursday to Saturday at Spitalfields, with a Book a Table button on its site. Eight sources name it, the most of any chippy in the guide.
 
 ![The Poppie's Fish & Chips shopfront in Spitalfields, gold lettering on a blue fascia over a navy awning](../../assets/articles/best-fish-and-chips-london/poppies-spitalfields.jpg)
 *Poppies in Spitalfields.*
@@ -130,9 +130,9 @@ Cod, haddock and rock in a light batter with hand-cut chips, plus **jellied eels
 
 *£ · Bloomsbury · 6 min from Holborn · Cited by 7 sources · #6, Time Out*
 
-**Formica tables, beef dripping, and a room that has not been redecorated in decades.**
+**Formica-topped tables, long benches and beef dripping.**
 
-**Fried in beef dripping rather than vegetable oil**, which gives a heavier, savoury batter. Cod, haddock, plaice and skate, with chips, pies and a saveloy for anyone who wants one. Trading since 1958.
+**Fried in beef dripping rather than vegetable oil**, which gives a heavier, savoury batter. Cod, haddock, plaice, rock and skate, with chips, pies and a saveloy for anyone who wants one. Trading since 1958, with fish and chips from £9.50.
 
 **£, walk-in.** Not vegetarian-friendly: the dripping is in everything, including the chips.
 
@@ -144,11 +144,11 @@ Cod, haddock and rock in a light batter with hand-cut chips, plus **jellied eels
 
 *££ · Marylebone · 5 min from Bond Street · Cited by 7 sources · #12, Time Out*
 
-**Open since 1914**, with the **original art deco fryer still standing in the room**, no longer used.
+**Open since 1914**, in a sit-down room on Marylebone Lane.
 
 Cod and haddock fried in groundnut oil, and **steamed fish with olive oil and oregano for anyone who does not want it fried**, which most chippies will not do. Mushy peas, and homemade fishcakes that regulars order instead of the fillet.
 
-**££, bookable, and BYOB**, so bring a bottle. Open for lunch and dinner every day, closing at 7.30pm on Sunday. A sit-down room rather than a counter, and quieter at lunch than dinner.
+**££, bookable, and BYOB**: bring a bottle for a £5 a head corkage fee, with a minimum order of a main and a side. Open noon to 3.30pm and 6pm to 10.30pm Monday to Saturday, and noon to 7.30pm on Sunday.
 
 ### The Seashell of Lisson Grove, Marylebone
 
@@ -174,9 +174,9 @@ Seven fresh, halal fish, among them cod, haddock, skate wing and Dover sole, in 
 
 **Claims a lineage back to 1871**, which would make it the oldest chippy in London, with two floors of seating and an **al fresco area on a Covent Garden side street**.
 
-Large fillets of cod, haddock and plaice in a thick, well-browned batter with chunky chips, a bigger, heavier plate than the Marylebone chippies serve.
+Fish delivered daily and fried to a traditional recipe, with big portions and chips fried in peanut oil.
 
-**££, and it takes bookings.** In the middle of the tourist route, so go early or late; the queue at 7pm is not worth it.
+**££, and it takes bookings.** Open noon to 9pm Monday to Thursday, noon to 10pm Friday and Saturday, and noon to 8pm on Sunday.
 
 ### Golden Union Fish Bar, Soho
 
@@ -184,9 +184,9 @@ Large fillets of cod, haddock and plaice in a thick, well-browned batter with ch
 
 **The Soho option**, for fish and chips inside the theatre district.
 
-Open since 2008, with fish cooked to order from sustainable sources, homemade tartare sauce and **mushy peas**, and pies and fishcakes made on the premises. A small sit-down room behind the counter.
+Open since 2008, with fish cooked to order from sustainable sources, homemade tartare sauce and **mushy peas**, and pies and fishcakes made on the premises. There is a jukebox in the dining room, and plant-based fish and chips on the menu.
 
-**££, and it takes reservations**; a 12.5% service charge is added. Two minutes from most of the Shaftesbury Avenue theatres, so eat here before a show.
+**££, and it takes reservations.** Open 11.30am to 9pm Monday to Thursday and Sunday, and to 10pm on Friday and Saturday, so it works before a show.
 
 ![A long battered fillet and chips on a plate at Golden Union, with a lemon wedge, chopped parsley and a pot of tartare sauce on the table](../../assets/articles/best-fish-and-chips-london/golden-union.jpg)
 
@@ -202,9 +202,9 @@ Open since 2008, with fish cooked to order from sustainable sources, homemade ta
 
 **Five minutes from Waterloo**, buying from Billingsgate daily and frying several kinds of fish rather than just cod and haddock.
 
-**Prawns and bread and butter arrive unasked while you wait**, the house tradition. The **mushy peas** are the ones people write about, and the cod comes in a batter that shatters. **Portions are large enough that the small is usually the right order.**
+Time Out describes a canteen-like room, and praises a bottomless pile of crisp whitebait and **mushy peas** served piping hot.
 
-**££, walk-in, closed Sunday and Monday.** A sit-down room.
+**££**, a sit-down room.
 
 ### Toff's, Muswell Hill
 
@@ -217,7 +217,7 @@ Open since 2008, with fish cooked to order from sustainable sources, homemade ta
 
 Fish is bought daily and fried to order in a light batter in sunflower oil, with **grilled fish (£1.50 extra) and fish fried in egg and matzo** alongside. Cod, haddock, plaice, skate and halibut, with chips.
 
-**££, and it takes bookings**, with a dining room upstairs as well as the takeaway counter. Open 11.30am to 10pm Monday to Saturday and noon to 9pm on Sunday. Busiest on a Friday evening.
+**££, and it takes bookings**, with a dining room upstairs as well as the takeaway counter. Open 11.30am to 10pm Monday to Saturday and noon to 9pm on Sunday. 
 
 ---
 
@@ -225,12 +225,12 @@ Fish is bought daily and fried to order in a light batter in sunflower oil, with
 
 ## Time Out's list and the citation counts barely overlap
 
-Time Out ranks eighteen London chippies, and its number one is **Michael's Fish Bar** in Leytonstone, a cash-only counter with no seating that only one other source names. Its number two, **Fish Lounge** in Clapham, is not in any award. And **Poppies**, the most-cited chippy in the city, does not appear on its list at all.
+Time Out ranks eighteen London chippies, and its number one is **Michael's Fish Bar** in Leytonstone, a cash-only counter with no seating that only one other source names. Its number two, **Fish Lounge** on Brixton Hill, is not in any award. And **Poppies**, the most-cited chippy in the city, is fifteenth.
 
 | Time Out rank | Chippy | Cited by |
 | --- | --- | --- |
 | **#1** | Michael's Fish Bar, Leytonstone | 2 sources |
-| **#2** | Fish Lounge, Clapham | 5 sources |
+| **#2** | Fish Lounge, Brixton | 5 sources |
 | **#3** | The Seashell of Lisson Grove, Marylebone | 5 sources |
 | **#4** | Masters Superfish, Waterloo | 4 sources |
 | **#5** | Rock & Sole Plaice, Covent Garden | 5 sources |
@@ -239,6 +239,7 @@ Time Out ranks eighteen London chippies, and its number one is **Michael's Fish 
 | **#8** | Sutton & Sons, Hackney | 5 sources |
 | **#10** | Micky's Chippy, Stoke Newington | 3 sources |
 | **#11** | Faulkners, Dalston | 1 source |
+| **#15** | Poppies, Spitalfields | 8 sources |
 
 Where the two rankings line up (The Fryer's Delight and The Seashell) you can be fairly confident.
 
@@ -260,23 +261,23 @@ Everything here comes in under £12.
 
 Flaky batter, thick chips, and **a takeaway counter, not a restaurant**, with no seating at all.
 
-**CASH ONLY, under £10, closed Sunday.** Bring notes and eat it walking; there is no card machine.
+**CASH ONLY and under £10.** Time Out priced a small fish and chips at £8. Bring notes and eat it walking.
 
 > ⚠️ **Cash only, and no seating.** It is a takeaway counter, not a restaurant.
 
-### Fish Lounge, Clapham
+### Fish Lounge, Brixton Hill
 
 ![Fish Lounge in London](../../assets/articles/best-fish-and-chips-london/fish-lounge.jpg)
 
 *Fish Lounge.*
 
-*£ · Clapham · 16 min from Brixton · Cited by 5 sources · #2, Time Out*
+*£ · 99 Brixton Hill · Cited by 5 sources · #2, Time Out*
 
-**A Clapham chip shop with three guides behind it**; Time Out puts it second in London.
+**A Brixton Hill chip shop that Time Out puts second in London**, praising its delicate batter and thick chips.
 
-Fish bought fresh and fried to order in a crisp, light batter, with hand-cut chips. The menu runs beyond cod and haddock into **sea bass, salmon and grilled options**.
+Each piece of fish is delicately battered and the chips are thick. The menu runs beyond cod and haddock into **rock, skate and plaice, pies including Jamaican patties, battered sausages, burgers and chicken**.
 
-**£, walk-in, closed Sunday and Monday.** A small counter with limited seating; most people take it away.
+**£**, eat in or take away.
 
 ### Ken's Fish Bar, Herne Hill
 
@@ -284,13 +285,13 @@ Fish bought fresh and fried to order in a crisp, light batter, with hand-cut chi
 
 *Ken’s Fish Bar.*
 
-*£ · Camberwell · 6 min from North Dulwich · Cited by 4 sources · #7, Time Out*
+*£ · 131 Half Moon Lane · 6 min from North Dulwich · Cited by 4 sources · #7, Time Out*
 
-**A south London chippy that three separate guides single out** over better-known names.
+**A south London chippy that three separate guides single out** over better-known names, and a local favourite since 1984 according to Time Out.
 
-Cod and haddock in a crisp batter, chips, and the standard sides. No restaurant menu, no grilled options.
+Fluffy chips and crisply battered cod, and it appeared on *Somebody Feed Phil*.
 
-**£, walk-in, closed Sunday.** A full portion still leaves change from a tenner in most weeks. A few minutes from the station and the Sunday market, so combine the two.
+**£.** On Half Moon Lane between Herne Hill and North Dulwich, a few minutes from the Sunday market.
 
 ### Micky's Chippy, Stoke Newington
 
@@ -298,13 +299,13 @@ Cod and haddock in a crisp batter, chips, and the standard sides. No restaurant 
 
 *Micky's Chippy.*
 
-*£ · Stoke Newington · walk-in · Cited by 3 sources · #10, Time Out*
+*£ · 2 Pellerin Road, Stoke Newington · Cited by 3 sources · #10, Time Out*
 
 **The Stoke Newington chippy that turns up on every north London list**, a few doors from one of the better pubs in the area.
 
-Cod and haddock fried to order in a light batter with thick chips. A counter operation with a handful of seats.
+Time Out says it delivers excellent fish and chips every time, and ties it to the Army & Navy pub, its London Pub of the Year 2024.
 
-**£, under £12, walk-in, closed Sunday.** Take it to the pub down the road; most people do.
+**£.** A takeaway chippy on Pellerin Road, close to that pub.
 
 ### Kennedy's, Clerkenwell
 
@@ -318,7 +319,7 @@ Cod and haddock fried to order in a light batter with thick chips. A counter ope
 
 The **steak and Guinness pie** is the signature and the thing to order, with chips and gravy. Fish and chips is on the menu and is good; the pie is why three sources name it.
 
-**£**, a spacious open-plan restaurant on Goswell Road that takes bookings, with a takeaway menu too. A regular cod or haddock is £9.95.
+**£**, a spacious open-plan restaurant at 184–186 Goswell Road, with a takeaway menu too. A regular cod or haddock is £9.95. Open 11am to 10pm Monday to Saturday and noon to 9pm on Sunday.
 
 ### The Golden Chip of Hanwell, Hanwell
 
@@ -328,7 +329,7 @@ The **steak and Guinness pie** is the signature and the thing to order, with chi
 
 *£ · 33 Boston Road · 9 min from Hanwell · walk-in · Cited by 1 source*
 
-Two brothers, a west London high street, and fish delivered from Scotland daily and fried in small batches to order. The batter shatters rather than coating thick and greasy, and the trade-off for small batches is that you wait on a Friday night.
+A west London high street chippy with fish fried in small batches to order, which means a wait on a Friday night.
 
 Hanwell is a straightforward run on the Elizabeth line from Paddington or Tottenham Court Road.
 
@@ -352,7 +353,7 @@ Hanwell is a straightforward run on the Elizabeth line from Paddington or Totten
 
 Everything comes **coated in matzo meal, in matzo and egg, or grilled**. The **halibut** is the order, expensive and worth it; plaice, cod and haddock behind it. Portions are generous, and the fried fish is good cold the next day.
 
-**££, walk-in, and a sit-down restaurant as much as a takeaway**, with around 48 seats. Nothing else on this page fries this way.
+**££, and a sit-down restaurant as much as a takeaway**, open all day, with mini portions for children. Nothing else on this page fries this way.
 
 ### Sutton & Sons, Hackney
 
@@ -366,13 +367,13 @@ Everything comes **coated in matzo meal, in matzo and egg, or grilled**. The **h
 
 Fish comes from the day boats, fried in batter with hand-cut chips. On the vegan menu, **banana blossom "fish"**, vegan scampi and battered sausage. Five sources name the group.
 
-**££.** Three restaurants, in Stoke Newington, Islington (Essex Road) and Hackney Central (Graham Road), all open noon to 10pm most days. Book by phoning the branch you want.
+**££.** Three restaurants, in Stoke Newington (90 High Street), Islington (356 Essex Road) and Hackney Central (218 Graham Road), all open noon to 10pm, to 10.30pm on Friday and Saturday. The Essex Road branch currently has a takeaway menu only, with bench seating. Book by phoning the branch you want.
 
 ### The Mayfair Chippy, Mayfair
 
 *£££ · Mayfair · 4 min from Bond Street · Cited by 2 sources · #14, Time Out*
 
-**Fish and chips as a restaurant dish rather than a takeaway**, with oysters, crab and mussels alongside. Trading since 2015, with an **AA rosette**, which no other shop in this guide has. There is a second restaurant in Knightsbridge. There is a second restaurant in Knightsbridge.
+**Fish and chips as a restaurant dish rather than a takeaway**, with oysters, crab and mussels alongside. Trading since 2015, with an **AA rosette**, which no other shop in this guide has. There is a second restaurant at 138 Brompton Road in Knightsbridge.
 
 The **Mayfair Classic** is the order: a large battered fillet with chips, mushy peas, tartare sauce and a pot of curry sauce, plated rather than wrapped. Shellfish and a wine list either side of it.
 
@@ -390,9 +391,9 @@ The **Mayfair Classic** is the order: a large battered fillet with chips, mushy 
 
 *££ · 62 Greenwich High Road · Cited by 3 sources · open until 11pm*
 
-**A Greenwich chip shop with a large following on review sites rather than in the food press**: fresh fish daily, thick hand-cut chips, and a sit-down room behind the counter.
+**A Greenwich chip shop with a large following on review sites rather than in the food press**, with fresh fish delivered daily.
 
-Cod and chips is the order, fried to order in a crisp batter, with generous portions. **Halal preparation is available on request**, which very few chippies offer.
+Cod and chips is the order. **Halal options are available on request**, which very few chippies offer.
 
 **Open 11am–11pm Monday to Saturday and noon–11pm on Sundays**, late enough for after an evening at the Cutty Sark or the market, both about ten minutes' walk away.
 
@@ -404,11 +405,11 @@ Cod and chips is the order, fried to order in a crisp batter, with generous port
 
 *££ · Dalston · 424–426 Kingsland Road · Cited by 1 source · #11, Time Out*
 
-A **Kingsland Road institution** and one of the last of the old east London chippies still trading in its original form, in a sit-down dining room.
+A **Kingsland Road institution**, founded in the early 1980s according to Time Out, in a sit-down dining room.
 
-Cod, haddock, plaice, skate and rock in a light batter, with **matzo-meal and grilled options** alongside. Chips are thick and the portions are large.
+Cod, haddock, rock, plaice, skate and wild halibut fried in groundnut oil, plus grilled salmon, tuna and sea bass and Turkish wraps. A cod or haddock fillet is £13.90.
 
-**££, and it takes bookings.** Table service, which is unusual for a chippy.
+**££, and it takes bookings.**
 
 ---
 
@@ -420,11 +421,11 @@ Everything else the sources carry, in descending order of how many name it.
 
 | Chippy | Where | Price | Sources | What it is |
 | --- | --- | --- | --- | --- |
-| **Oliver's Fish & Chips** | Belsize Park | ££ | 4 | Haverstock Hill, frying in vegetable oil with no meat or shellfish on the premises; closed Mondays; named by four sources but on no ranked list |
-| **Fishcotheque** | Waterloo | ££ | 3 | On Waterloo Road, trading since 1972, and filmed by two video channels |
-| **Hobson's Fish & Chips** | Bayswater, Soho, Charing Cross and Leicester Square | ££ | 2 | Four branches; the family ran Oliver's in Belsize Park before taking on the Bayswater site |
-| **Seventeen** | Balham | ££ | 2 | A modern chippy on Chestnut Grove with lighter frying and carefully sourced fish |
-| **Shoreditch Fish and Chips** | Shoreditch | ££ | 1 | A 1960s-styled shop near Brick Lane doing the traditional version, sauces included in the price |
+| **Oliver's Fish & Chips** | Belsize Park | ££ | 4 | 95 Haverstock Hill, frying in vegetable oil with no meat or shellfish on the premises; closed Mondays; named by four sources but on no ranked list |
+| **Fishcotheque** | Waterloo | ££ | 3 | At 79A Waterloo Road, and filmed by two video channels |
+| **Hobson's Fish & Chips** | Bayswater, Soho, Charing Cross and Leicester Square | ££ | 2 | Four branches, open noon to 11pm daily; the family ran Oliver's in Belsize Park before taking on the Bayswater site |
+| **Seventeen** | Balham | ££ | 2 | A chippy at 17 Chestnut Grove |
+| **Shoreditch Fish and Chips** | Shoreditch | ££ | 1 | A traditional chippy at 117 Redchurch Street |
 
 ---
 

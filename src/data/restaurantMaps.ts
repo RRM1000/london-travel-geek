@@ -1483,13 +1483,13 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
     },
     {
       name: "Toff's",
-      area: "Highgate",
+      area: "Muswell Hill",
       price: "££",
       station: "Highgate",
       latitude: 51.58948,
       longitude: -0.144465,
       type: "editorial",
-      articleAnchor: "#toffs-highgate",
+      articleAnchor: "#toffs-muswell-hill",
     },
     {
       name: "Rock & Sole Plaice",
@@ -1533,13 +1533,13 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
     },
     {
       name: "Fish Lounge",
-      area: "Clapham",
+      area: "Brixton Hill",
       price: "£",
       station: "Brixton",
       latitude: 51.454694,
       longitude: -0.119305,
       type: "streetfood",
-      articleAnchor: "#fish-lounge-clapham",
+      articleAnchor: "#fish-lounge-brixton-hill",
     },
     {
       name: "The Mayfair Chippy",
@@ -1821,13 +1821,13 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
     },
     {
       name: "Fish Lounge",
-      area: "Clapham",
+      area: "Brixton Hill",
       price: "£",
       station: "Brixton",
       latitude: 51.454694,
       longitude: -0.119305,
       type: "streetfood",
-      articleAnchor: "#fish-lounge-clapham",
+      articleAnchor: "#fish-lounge-brixton-hill",
     },
     {
       name: "Shree Krishna Vada Pav",
