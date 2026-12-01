@@ -61,7 +61,7 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 | **Battersea & Clapham Junction** | Kapihan, Apo |
 | **South London** | Filishack (Peckham), Turo Turo and Ading Ysa's Kitchen (Tooting), Kilig (Deptford) |
 | **West London** | Filishack (White City) |
-| **Covent Garden** | Bongbongs Manila Kanteen (Seven Dials Market), Jollibee (Leicester Square) |
+| **Covent Garden** | Jollibee (Leicester Square) |
 
 **Price guide:** **£** under £15 · **££** £15–£30 · **£££** £30–£50 · **££££** £55+.
 
@@ -127,7 +127,7 @@ Five stars from Time Out in October 2025, and named by seven of the sources here
 
 *Panadera's sando and pastry.*
 
-A **longanisa roll** puts the sweet, garlicky Filipino sausage inside flaky pastry, and the **chicken adobo pocket** does the same job for the braise. On the sweet side, doughnuts pumped with purple **ube** custard, brown butter cookies, and a **taho** drink — silken tofu, brown sugar syrup and sago pearls — served warm at weekends. Coffee comes from Catalyst.
+The sando range runs from corned beef hash and panko aubergine to chicken and mushroom and ube toast, with breakfast sandos served until noon. Drinks include an ube latte, a Milo mocha, a calamansi cooler and ube and matcha specials. Coffee comes from Catalyst.
 
 **No bookings and no table service**, and the sandos sell out. Hopkins Street opens 9am to 5pm on weekdays and Picton Place 8.30am to 5pm; both open 10am to 5pm at weekends. Cards only, no cash, and a select range including the pandesal can be pre-ordered for collection. Hopkins Street is the bigger of the two; Picton Place, beside Selfridges, is a counter.
 
@@ -159,7 +159,7 @@ Small room, close tables. It opens Tuesday from 6pm, Wednesday from 5.30pm and T
 
 *££ · 12 Kenway Road, SW5 0RR · Cited by 4 sources · [book a table](https://kamayansaearlscourt.co.uk/#book-a-table)*
 
-Next door to Lutong Pinoy and a separate business, doing the same feast at a lower price: the daily **boodle fight is £15.99 a head** for a minimum of four, and it comes with your choice of starters, four mains, jasmine rice, salad and soup.
+Next door to Lutong Pinoy and a separate business, doing the same feast: the daily **boodle fight** is for a minimum of four, and it comes with your choice of starters, four mains, jasmine rice, salad and soup.
 
 ![A banana leaf running down the middle of a table, laid with mounds of rice, spring rolls, onion rings, tomato and cucumber slices, grilled prawns, split fried fish, a whole fried fish under pickled papaya and a flat golden omelette, with diners' hands at the edge of the frame](../../assets/articles/best-filipino-restaurants-london/kamayan-boodle-fight.jpg)
 
@@ -191,7 +191,7 @@ The cooking is charcoal-led — **thrice-cooked pig's head hash**, ginger wings 
 
 ### Kapihan, Battersea
 
-*£ · 547 Battersea Park Road, SW11 3BL · Cited by 3 sources*
+*£ · 547 Battersea Park Road, SW11 3BL, and 138 Battersea Park Road, SW11 4LY · Cited by 3 sources*
 
 A family-run Filipino coffee house and bakery, and the only place on this page pouring **single-origin coffee grown in the Philippines**. *Kapihan* means a place to drink coffee, and the baking is built around **bibingka**, a coconut rice cake baked in a banana leaf and gluten free — the classic, plus seasonal versions running from chocolate churro and black forest to ube and blueberry, and a savoury one with roasted oyster mushroom and cheese.
 
@@ -239,12 +239,12 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 * **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — home cooking since 1996. *Cited by 5 sources*
 
 **Kamayan feasts** — banana leaves down the table and no cutlery. All three want four people and a phone call.
-* **[Kamayan sa Earl's Court](https://kamayansaearlscourt.co.uk/#book-a-table)** — £15.99 a head, daily. *Cited by 4 sources*
+* **[Kamayan sa Earl's Court](https://kamayansaearlscourt.co.uk/#book-a-table)** — a daily boodle fight for four or more. *Cited by 4 sources*
 * **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — milkfish, inasal and pork belly. *Cited by 5 sources*
 * **[Turo Turo](https://www.turoturo.co.uk/boodlefight)**, Tooting — plus a separate kamayan supper club. *Cited by 3 sources*
 
 **Bakeries and cafés** — pandesal, ube and Filipino coffee, open from the morning.
-* **[Panadera](https://www.panaderabakery.com/menu)**, Soho and Marylebone — the longanisa roll and the adobo pocket. *Cited by 7 sources*
+* **[Panadera](https://www.panaderabakery.com/menu)**, Soho and Marylebone — pandesal sandos, ube drinks and Catalyst coffee. *Cited by 7 sources*
 * **Kapihan**, Battersea — bibingka and Philippine single-origin coffee. *Cited by 3 sources*
 * **Mamasons Dirty Ice Cream**, Kentish Town, Chinatown and Westfield — ube, black coconut and a cheese-flavoured scoop, served as a *bilog* between two halves of toasted pandesal. *Cited by 2 sources*
 
@@ -269,7 +269,6 @@ Every one of these will feed you for under £16.
 * **Kapihan**, Battersea — bibingka and Philippine coffee. *Cited by 3 sources*
 * **Spoon & Rice**, Boxpark Wembley, Boxpark Croydon and Willesden Green — grilled chicken, pork belly or adobo over rice with a house garlic sauce. Halal chicken cooked separately. *Cited by 1 source*
 * **Mamasons Dirty Ice Cream**, three sites — ube in a toasted bread roll for the price of a scoop. *Cited by 2 sources*
-* **Kamayan sa Earl's Court** — the boodle fight is £15.99 a head for a minimum of four, with starters, four mains, rice, salad and soup. *Cited by 4 sources*
 
 ## Quickest, if you have twenty minutes
 
@@ -277,13 +276,11 @@ Every one of these will feed you for under £16.
 * **Filishack** — built as a takeaway; three sites, all closed Sundays. *Cited by 2 sources*
 * **Jollibee** — a till and a tray, though Leicester Square queues at weekends. *Cited by 5 sources*
 * **Spoon & Rice** — Boxpark counters, 11am to 9.30pm seven days. *Cited by 1 source*
-* **Bongbongs Manila Kanteen**, Seven Dials Market — rice boxes under £15 at a market stall. *Cited by 1 source*
 
 ## Street food, market stalls and counters
 
 Much Filipino cooking in London starts as a residency, a market unit or a counter inside somebody else's hall.
 
-* **Bongbongs Manila Kanteen**, Seven Dials Market, Covent Garden — from **BBQ Dreamz**, who won £350,000 on BBC Two's *My Million Pound Menu* and later changed the name. Rice boxes under £15, a longanisa sausage box, and a pancake filled with 24-hour sous-vide crispy pork or sizzling sisig mushrooms for vegetarians. *Cited by 1 source*
 * **Ading Ysa's Kitchen**, Tooting Broadway Market — a market counter doing sisig, prawn sinigang and an ube pie that most people find it for. Five minutes from Turo Turo. *Cited by 1 source*
 * **Spoon & Rice**, Boxpark Wembley and Boxpark Croydon, plus a shop on Willesden High Road — grilled chicken thigh, pork belly or adobo over rice, doused in a house garlic sauce. Open seven days, 11am to 9.30pm. *Cited by 1 source*
 * **Filishack**, Peckham Hill Street — a Peckham Square shack that grew into three sites without changing the menu. *Cited by 2 sources*
@@ -302,7 +299,6 @@ You can walk the whole thing in ten minutes. **Lutong Pinoy** at 10 Kenway Road 
 * **Panadera** opened its Soho flagship on Hopkins Street in 2025 and now runs Soho and Marylebone; the Kentish Town original closed in January 2025.
 * **Filishack** added White City in 2025, its third site in four years.
 * **Ramo Ramen**, the Filipino-Japanese ramen shop on Brewer Street in Soho, closed after service on 27 September 2026. Its owners say it will be back.
-* **Mama's Kubo** on Finchley Road, which four of the sources here name, has been closed for refurbishment since 12 January 2026. Do not make the trip yet.
 
 ## What to know
 
