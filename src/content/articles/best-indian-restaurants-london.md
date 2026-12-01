@@ -4,6 +4,7 @@ seoTitle: "Best Indian Restaurants in London 2026, Ranked"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-11
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -12,15 +13,15 @@ tags: [restaurants, Indian restaurants, Indian food, vegetarian restaurants, din
 draft: false
 faq:
   - q: "What is the best Indian restaurant in London?"
-    a: "Gymkhana, on the evidence. It holds two Michelin stars — the only Indian kitchen in Britain that does — it is a British Indian Good Food Guide London Icon, and eleven independent sources name it, more than any other Indian restaurant in the city. Trishna is the easier answer for most people: one star, half the price, and named by nine sources."
+    a: "Gymkhana, on the evidence. It holds two Michelin stars — the only Indian kitchen in Britain that does — it is a British Indian Good Food Guide London Icon, and eleven independent sources name it, more than any other Indian restaurant in the city. Trishna is the easier answer for most people: one star, a three-course lunch at £50, and named by nine sources."
   - q: "How far ahead should I book?"
-    a: "Gymkhana takes months. BiBi, Veeraswamy, Jamavar, Benares, Tamarind, Quilon, Oudh 1722, Darjeeling Express and Jikoni all want weeks. Dishoom takes any party size before 6pm but only groups of six or more after that, and Shree Krishna Vada Pav and every market stall here are walk-in only."
+    a: "Book Gymkhana as soon as you know your dates. BiBi, Veeraswamy, Jamavar, Benares, Tamarind, Quilon, Oudh 1722, Darjeeling Express and Jikoni all want weeks; Veeraswamy opens its book three months ahead and the Tamil Prince opens 28 days ahead at 10am. Dishoom takes any party size before 6pm but only groups of six or more after that, and Shree Krishna Vada Pav and every market stall here are walk-in only."
   - q: "Where do I eat Indian food in London cheaply?"
-    a: "Shree Krishna Vada Pav in Fitzrovia and Rasa in Stoke Newington both come in under £20 a head, as do the Borough Market and Seven Dials stalls. All are walk-in."
+    a: "Shree Krishna Vada Pav in Fitzrovia and the Borough Market and Seven Dials stalls (Horn OK Please, Gujarati Rasoi, Kolkati) are the cheapest, all walk-in. Rasa in Stoke Newington is a sit-down Keralan kitchen where curries cost £8 to £9. Kricket in Soho serves a £20 thali daily from midday to 4.45pm."
   - q: "Is Brick Lane still worth visiting for a curry?"
     a: "For the street and its history, yes. For the food, the consensus among London food writers has moved east to Whitechapel and out to Southall, Tooting and East Ham. Note that Brick Lane's kitchens are largely Bangladeshi and Whitechapel's are Pakistani — both are their own traditions rather than sub-types of Indian cooking."
   - q: "Which Indian restaurants in London are fully vegetarian?"
-    a: "Rasa in Stoke Newington, Shree Krishna Vada Pav and Horn OK Please at Borough Market are entirely vegetarian. Every other restaurant on this page has a substantial marked vegetarian menu — Indian cooking is the one cuisine in London where that is reliably true."
+    a: "Rasa in Stoke Newington, Shree Krishna Vada Pav, and Horn OK Please and Gujarati Rasoi at Borough Market are entirely vegetarian. Every other restaurant on this page has a substantial marked vegetarian menu — Indian cooking is the one cuisine in London where that is reliably true."
 heroImage: "../../assets/articles/best-indian-restaurants-london/best-indian-restaurants-london.jpg"
 heroImageAlt: "A table of Indian curries and accompaniments at a Brick Lane restaurant"
 heroImageCredit: "Phil Venditti"
@@ -34,12 +35,12 @@ London's Indian restaurants cover many regional cuisines under one word: game ov
 This guide starts with the restaurants that won something — the stars and the icons — then arranges the rest **by what each kitchen cooks**.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Gymkhana** in Mayfair (eleven sources), two Michelin stars. Book months ahead.
-> - **The Michelin-starred value:** **Trishna** in Marylebone (nine sources), Konkan and Kerala seafood with one star. The set lunch costs a fraction of dinner; book weeks ahead.
+> - **The most cited:** **Gymkhana** in Mayfair (eleven sources), two Michelin stars. Book as soon as you know your dates.
+> - **The Michelin-starred value:** **Trishna** in Marylebone (nine sources), coastal Indian seafood with one star. The three-course lunch is £50; book weeks ahead.
 > - **For a group:** **Brigadiers** in the City (eight sources), an Indian army mess-style bar that is loud and right for six or more.
 > - **A central meal with no plan:** **Dishoom** in Covent Garden, where most tables are held for walk-ins. Any party size can book before 6pm.
-> - **Small plates:** **Kricket** in Soho, where the counter seats are walk-in.
-> - **Vegetarian and cheap:** **Rasa** in Stoke Newington, an entirely vegetarian Keralan kitchen, and **Shree Krishna Vada Pav** in Fitzrovia. Both come in under £20 a head.
+> - **Small plates:** **Kricket** in Soho, where the counter seats are walk-in and a thali costs £20 at lunch.
+> - **Vegetarian and cheap:** **Rasa** in Stoke Newington, an entirely vegetarian Keralan kitchen with curries at £8 to £9, and **Shree Krishna Vada Pav** in Fitzrovia, a counter.
 
 > 📊 **The evidence behind this guide.**
 > **22 sources carrying 242 citations** across **103 named restaurants**. **43 restaurants are named by two or more independent sources; 42 carry a dated award.**
@@ -70,7 +71,7 @@ This guide starts with the restaurants that won something — the stars and the 
 | **Soho, Piccadilly & Covent Garden** | Veeraswamy, Kricket, Hoppers, Darjeeling Express, Dishoom, Kolkati |
 | **Westminster & St James's Park** | Quilon, The Cinnamon Club |
 | **Marylebone** | Trishna, Jikoni |
-| **Knightsbridge & Chelsea** | Amaya, Kutir, Vatavaran |
+| **Knightsbridge & Chelsea** | Amaya, Kutir |
 | **The City & Borough** | Brigadiers, Oudh 1722, Horn OK Please, Gujarati Rasoi |
 | **Bloomsbury & Fitzrovia** | Colonel Saab, Shree Krishna Vada Pav |
 | **Further out** | Kokum (East Dulwich), Rasa (Stoke Newington), Babur (Brockley), Empire Empire (Notting Hill), The Tamil Prince (Islington) |
@@ -85,11 +86,11 @@ Every restaurant in this section holds a current Michelin star, a British Indian
 
 ### Gymkhana, Mayfair
 
-*££££ · Mayfair · 3 min from Green Park · book months ahead · Cited by 11 sources · 2 Michelin stars · London Icon 2025*
+*££££ · Mayfair · 3 min from Green Park · book as soon as you know your dates · Cited by 11 sources · 2 Michelin stars · London Icon 2025*
 
-The only Indian kitchen in Britain with two stars, and the most-cited Indian restaurant here: eleven independent sources, including six of the year's food videos. The room is modelled on the colonial-era gymkhana clubs, with ceiling fans and dark wood. The kitchen leans on game and grilling, and the wild boar biryani is the order.
+The only Indian kitchen in Britain with two stars, and the most-cited Indian restaurant here: eleven independent sources, including six of the year's food videos. The room takes its cue from the clubs of colonial India and is split over two levels: ground-floor booths suit lunch, the red basement is more intimate. The Michelin Guide singles out the tandoori masala lamb chops, the kid goat methi keema and the dal maharani. Open daily for lunch and dinner.
 
-**Book as far ahead as the window allows**, which means months rather than weeks.
+**Gymkhana manages its own bookings**, so book as soon as you know your dates.
 
 ![A full table at Gymkhana: a biryani sealed under a browned pastry lid, seekh kebabs with green chutney, a curry in a copper handi and a whole spiced cauliflower, on patterned china](../../assets/articles/best-indian-restaurants-london/gymkhana.jpg)
 
@@ -107,11 +108,11 @@ The only Indian kitchen in Britain with two stars, and the most-cited Indian res
 
 *Soft-shell crab at Trishna.*
 
-**Michelin-starred cooking from India's south-west coast** — the Konkan and Kerala coastline rather than the Punjabi repertoire of British Indian food.
+**Michelin-starred cooking from India's coast** rather than the Punjabi repertoire of British Indian food.
 
-Seafood. The **hariyali bream** is the signature — whole fish in a green herb marinade — and the **butter pepper garlic crab** is the other standing order. Coastal spicing: coconut, curry leaf, tamarind, and far less cream than a curry house.
+Seafood leads the à la carte: **hariyali bream** in green chilli and coriander, **nandu varuval** (masala-fried soft-shell crab) and Dorset brown crab with coconut oil, pepper, garlic and curry leaf.
 
-**£££ and it books weeks ahead.** The set lunch costs a fraction of dinner and comes from the same kitchen.
+**£££ and it books weeks ahead.** The lunch and early-evening tasting menu is £50 for three courses and £55 for four (November 2026 menu), served 12 to 2.15pm and 5 to 6.15pm.
 
 ### Jamavar, Mayfair
 
@@ -123,9 +124,9 @@ Seafood. The **hariyali bream** is the signature — whole fish in a green herb 
 
 **Named for the handwoven Kashmiri shawl**, and cooking across the whole subcontinent rather than one region.
 
-The menu moves from Kashmiri to Keralan: **rogan josh**, coastal seafood, and a **biryani** sealed under pastry and opened at the table.
+The menu moves from Kashmir to Kerala: **Malabar prawns**, **laal maas** (Rajasthani lamb shank), **gosht nalli nihari** and a **dum nali biryani** of Hampshire lamb. The Michelin Guide also picks out the stone bass tikka and the gucchi lababdar.
 
-**££££ and it books weeks ahead.** Mount Street, within walking distance of Amaya and Benares.
+**££££ and it books weeks ahead.** A three- or four-course lunch and early-evening menu runs daily at £47 to £54 (from September 2026). 8 Mount Street, within walking distance of Amaya and Benares.
 
 ### Veeraswamy, Piccadilly
 
@@ -133,16 +134,16 @@ The menu moves from Kashmiri to Keralan: **rogan josh**, coastal seafood, and a 
 
 **Open since 1926 and the oldest surviving Indian restaurant in Britain**, above Regent Street.
 
-The **dum biryani** is the signature: rice and meat sealed under a pastry lid and steamed, cracked open at the table. Around it, dishes from across India in a room of chandeliers and colour.
+The menu changes monthly and runs from Anglo-Indian classics such as mulligatawny and country captain to a Hyderabad lamb biryani (£39) and a crab biryani (£42), served in an ornate first-floor room over Regent Street.
 
-**££££ and it books weeks ahead.** The entrance is easy to miss — it is on Swallow Street, up a lift.
+**££££ and it books weeks ahead.** Tables of up to eight can book three months in advance.
 
 ![Brass karahis of prawn and chicken curry on the table at Veeraswamy, with a dish of garlic and coriander naan and a glass of red wine](../../assets/articles/best-indian-restaurants-london/veeraswamy.jpg)
 
 *Veeraswamy's dining room.*
 
 
-> ⚠️ **Check the rules before you book.** Veeraswamy runs a smart-casual dress code, age guidance for evening service, and a minimum spend at dinner outside the [pre-theatre menu](https://www.veeraswamy.com/whats-on/pre-theatre-and-post-theatre-dining/).
+> ⚠️ **Check the rules before you book.** Veeraswamy asks men to wear full-length trousers, admits children over 10 only (over 6 at weekend lunch), and sets a £60 minimum spend a head at dinner, outside the [pre-theatre menu](https://www.veeraswamy.com/whats-on/pre-theatre-and-post-theatre-dining/).
 
 ### Benares, Mayfair
 
@@ -152,11 +153,11 @@ The **dum biryani** is the signature: rice and meat sealed under a pastry lid an
 
 *The dining room at Benares.*
 
-**Named Best Fine Dining Restaurant in London at the Asian Curry Awards**, on Berkeley Square for two decades.
+**Named Best Fine Dining Restaurant in London at the Asian Curry Awards**, on Berkeley Square since 2003.
 
 British produce through Indian technique, a **tasting menu** that changes seasonally, and a bar.
 
-**££££ and it books weeks ahead.** Up a flight of stairs off Berkeley Square.
+**££££ and it books weeks ahead.** Minimum spend £50 a head; smart casual, no shorts or flip-flops; children under 7 are seated by 7pm.
 
 ### Amaya, Knightsbridge
 
@@ -166,11 +167,11 @@ British produce through Indian technique, a **tasting menu** that changes season
 
 *The dining room at Amaya, looking towards the grill.*
 
-**An open kitchen of tawa, sigri and tandoor in Belgravia, with a Michelin star for grilling rather than saucing.**
+**An open kitchen of tawa, sigri and tandoor in Halkin Arcade, Belgravia, Michelin-starred since 2006.**
 
-Three cooking methods, all visible from the tables: the **tawa** griddle, the **sigri** charcoal grill and the **tandoor** clay oven. Order the **tandoori lamb chops** and the griddled scallops; there is barely a curry on the menu.
+Three grilling methods: the **tawa** griddle, the **sigri** charcoal grill and the **tandoor** clay oven. Order the **seafood platter**, its signature dish (£39 a head, minimum two), or the smoked chilli Welsh lamb chops; curries and biryanis are a short section at the end.
 
-**££££ and it books weeks ahead.** Ask for a table facing the kitchen.
+**££££ and it books weeks ahead.** Dinner carries a £60 minimum spend a head; lunch has none.
 
 ### Quilon, Westminster
 
@@ -180,7 +181,7 @@ Three cooking methods, all visible from the tables: the **tawa** griddle, the **
 
 *The dining room at Quilon.*
 
-Kerala and the Malabar coast: appam, coconut, curry leaf, and seafood treated as the main event. Quilon has held its star since 2008. Order the Mangalorean chicken.
+Cooking from India's south-west coast, from Karwar to Kerala, with seafood as the main event; Quilon has been at St James' Court since 1999. Order the Manglorean chicken (kori gassi) or the prawn masala. Open Tuesday to Sunday, closed Monday; lunch is Wednesday to Sunday.
 
 It sits inside the St James' Court hotel, a short walk from Buckingham Palace and Westminster Abbey.
 
@@ -192,11 +193,11 @@ It sits inside the St James' Court hotel, a short walk from Buckingham Palace an
 
 *££££ · Westminster · 7 min from St. James's Park · Cited by 3 sources · London Icon 2025*
 
-**Inside the Grade II listed old Westminster Library**, with the bookshelves and gallery still in place, close enough to Parliament that it fills with MPs and lobbyists whenever the House is sitting.
+**Inside the Grade II listed former Westminster Library**, a stone's throw from the Houses of Parliament and Westminster Abbey.
 
-Vivek Singh's cooking applies Indian technique to British produce: **game, venison and grouse in season**, with a wine list built to match. It also serves breakfast.
+Vivek Singh's kitchen pairs Indian spicing with seasonal British produce, and game is a long-standing strength: the October 2026 dinner menu has char-grilled Balmoral Estate venison loin at £40. Saturday brings a £45 jazz brunch, 12 to 2.30pm.
 
-**££££, closed Sunday, and it books weeks ahead.** Great Smith Street, two minutes from Westminster Abbey.
+**££££ and it books weeks ahead.** 30-32 Great Smith Street; the building has no street-level access, so ask the restaurant if you need step-free entry.
 
 ![A plate at The Cinnamon Club: slices of spiced meat cooked pink, fanned over wilted greens with a spiced sauce pooled beside them](../../assets/articles/best-indian-restaurants-london/cinnamon-club.jpg)
 
@@ -210,11 +211,11 @@ Vivek Singh's cooking applies Indian technique to British produce: **game, venis
 
 *Grilled meats at Ambassadors Clubhouse.*
 
-**A Mayfair room built around the food of undivided Punjab** — the region split between India and Pakistan in 1947 — from the JKS group, and styled as a 1920s Bombay gentlemen's club.
+**A Mayfair room built around the food of undivided Punjab** — the region split between India and Pakistan in 1947 — from the JKS group, themed on North India's grand party mansions.
 
-Punjabi and north Indian cooking: **tandoori meats, rich gravies, breads off the grill**, and a **butter chicken**. Two floors and a bar with a cocktail list.
+Punjabi cooking: **tandoori masala lamb chops** (£69 for a rack), **BBQ butter chicken chops** (£28), a whole sea bream off the sigri and a **masaledar lamb biryani**, with a tequila- and mezcal-led cocktail list.
 
-**Book weeks ahead.** Heddon Street, and louder than the Mayfair rooms around it.
+**Book weeks ahead.** 25 Heddon Street; lunch is served daily, 12 to 3pm.
 
 ---
 
@@ -232,7 +233,7 @@ No star, but named by many sources.
 
 *Lamb chops at Brigadiers.*
 
-Modelled on an Indian army mess bar: several large rooms, barbecue over coals, a serious whisky list and live sport on the screens. It is loud, which makes it right for a group of six or more and wrong for a quiet conversation. Order the **tandoori lamb chops** first. TOPJAW's best-curry list, voted by 200 chefs and industry figures they interviewed, put it top.
+Modelled on an Indian army mess bar: several large rooms seating up to 140, Indian barbecue from tandoors, charcoal grills and rotisseries, beer and whisky, live sport on the screens, and pool and card games. It is loud, which makes it right for a group of six or more and wrong for a quiet conversation. Order the **tandoori lamb chops** first. Closed Sunday; Monday to Wednesday it serves lunch and dinner, Thursday to Saturday it is open from noon to 10.30pm. TOPJAW's best-curry list, voted by 200 chefs and industry figures they interviewed, put it top.
 
 ▶ **In the videos:** [TOPJAW opens here](https://www.youtube.com/watch?v=AHUnqeRroYk&t=0s), and so does [Harrison Webb](https://www.youtube.com/watch?v=6mDJrJFvllo&t=0s).
 
@@ -246,9 +247,7 @@ Modelled on an Indian army mess bar: several large rooms, barbecue over coals, a
 
 *The counter at BiBi, facing the grill.*
 
-Chet Sharma's room. The menu works through regional Indian dishes with fine-dining technique and British produce, and the drinks list was built alongside the food.
-
-It is small and the seating is scheduled, so settle allergies, deposits and timings when you book.
+Chet Sharma's restaurant, named after his grandmothers. The menu is printed daily on compostable paper and works through regional Indian dishes with fine-dining technique and British produce. It seats 34 inside, 16 on the terrace and 14 at the kitchen counter. Open for dinner Monday to Saturday; it closes 24 to 28 December.
 
 ▶ **In the videos:** [TOPJAW visits from 7:20](https://www.youtube.com/watch?v=AHUnqeRroYk&t=440s).
 
@@ -260,7 +259,7 @@ It is small and the seating is scheduled, so settle allergies, deposits and timi
 
 *££ · Covent Garden · 3 min from Covent Garden · Cited by 7 sources · British Indian Good Food Guide 2025*
 
-**The Irani cafés of old Bombay recreated as an all-day room.** Covent Garden was the first, in 2010.
+**The Irani cafés of old Bombay recreated as an all-day room**, open from 8am (9am on Sunday) to 11pm, or midnight on Friday and Saturday.
 
 The **bacon naan roll** — smoked streaky bacon, cream cheese and chilli-tomato jam in fresh naan — is the breakfast order. At dinner, the **black daal**, cooked for twenty-four hours, and the **chicken ruby**.
 
@@ -281,21 +280,21 @@ The **bacon naan roll** — smoked streaky bacon, cream cheese and chilli-tomato
 
 *A thali at Darjeeling Express.*
 
-**Asma Khan's kitchen, staffed entirely by women** — most of whom had never cooked professionally before she hired them — **cooking the food of Calcutta and the royal Mughlai tradition she grew up in.**
+**Asma Khan's all-female kitchen**, which her site describes as a homage to the matriarchs of home kitchens, serving **Indian food from the heart**.
 
-The **Calcutta biryani** is the dish: rice with meat and **a whole potato**, which Bengali biryani has and other regional versions do not. Around it, Bengali fish, puchka and home cooking.
+Her **biryani** is the dish she is known for, and the restaurant runs a biryani supper club on set dates.
 
-**£££, closed Sunday, and it books weeks ahead.** 36–40 Rupert Street, Soho.
+**£££ and it books weeks ahead.** 36–40 Rupert Street, Soho. Lunch Monday to Saturday 12 to 2.15pm, pre-theatre 3 to 5pm, dinner from 6pm Monday to Wednesday and 5pm Thursday to Saturday; closed Sunday.
 
 ### Kricket, Soho
 
 *££ · Soho · 1 min from Piccadilly Circus · Cited by 5 sources · British Indian Good Food Guide 2025*
 
-**Started in a Brixton shipping container and grew into several sites**, doing Indian cooking as **small plates rather than curries**.
+**Soho was Kricket's first permanent restaurant; Brixton, Canary Wharf and Shoreditch followed**, all doing Indian cooking as **small plates rather than curries**. Soho holds a Michelin Bib Gourmand.
 
-The **Keralan fried chicken** with curry leaf mayonnaise is the signature. Beside it, **bhel puri**, samphire pakoras and a **smoked haddock kedgeree**, ordered four or five at a time across the table.
+The **Keralan fried chicken** with curry leaf mayonnaise is the signature. The Michelin Guide also points to the Goan sausage croquettes and the Karnatakan pork neck, and says the menu leans towards southern India.
 
-**££, and the counter seats are walk-in.** Soho is the busiest site; Brixton and White City are easier. Book for a table.
+**££, and the counter seats and communal tables are walk-in.** Open 12pm to 10.30pm, 9pm on Sunday. Brixton, Canary Wharf and Shoreditch suit larger groups; Soho has no step-free access.
 
 ![Two small plates at Kricket — roast pumpkin in a makhani sauce with crumbled cheese and pumpkin seeds, and a dal — beside a bowl of cumin rice, with the printed menu visible underneath](../../assets/articles/best-indian-restaurants-london/kricket.jpg)
 
@@ -309,11 +308,11 @@ The **Keralan fried chicken** with curry leaf mayonnaise is the signature. Besid
 
 *A dish at Oudh 1722.*
 
-**Two-Michelin-star chef Aktar Islam cooking the Awadhi food of Lucknow** — biryanis and kebabs — **across three floors of a Victorian townhouse near London Bridge.**
+**Aktar Islam, who earned two Michelin stars at Opheem in Birmingham, cooking the Awadhi food of Lucknow** — biryanis and kebabs — **across three floors of a Grade II-listed Victorian building near London Bridge.**
 
-Awadhi cooking is slow and perfumed rather than hot: **dum biryani** sealed and steamed, **galouti kebab**, a very soft minced-lamb kebab, and breads off the tandoor.
+Awadhi cooking is known for melting kebabs, saffron-scented biryanis and slow-cooked curries rather than heat. The Michelin Guide singles out the **machhli qaliya**, a monkfish curry.
 
-**££££, closed Monday, and it books weeks ahead.** The ground floor is the bar; the dining rooms are above it.
+**££££ and it books weeks ahead.** Dinner only on Monday and Tuesday, lunch and dinner Wednesday to Saturday, and Sunday from noon to 5pm. The ground and first floors are dining rooms; Bar 1722 is upstairs.
 
 ### Kutir, Chelsea
 
@@ -323,11 +322,11 @@ Awadhi cooking is slow and perfumed rather than hot: **dum biryani** sealed and 
 
 *A table of dishes at Kutir.*
 
-**A Chelsea townhouse done as an Indian hunting lodge**, with a menu built around game and the outdoors; a *kutir* is a cottage or hut.
+**A Chelsea townhouse themed as "a small cottage in the middle of nowhere"**, inspired by India's heritage and wildlife; a *kutir* is a cottage or hut.
 
-**Game** — venison, partridge and grouse in season — cooked with Indian spicing. Rohit Ghai holds a Michelin star elsewhere. Tasting menus alongside the à la carte.
+Rohit Ghai's regularly changing seasonal menu reflects regions across India, with game among the dishes. Alongside the à la carte there is a lunch set menu, a tasting menu and a vegan tasting menu.
 
-**£££ and it books ahead.** Lincoln Street, off the King's Road.
+**£££ and it books ahead.** 10 Lincoln Street, off the King's Road; open daily 1pm to 10pm, with a 15% service charge.
 
 ### The Tamil Prince, Islington
 
@@ -337,11 +336,11 @@ Awadhi cooking is slow and perfumed rather than hot: **dum biryani** sealed and 
 
 *The Tamil Crown's Sunday roast — see the [Sunday roast guide](/articles/best-sunday-roast-london/).*
 
-**A Victorian pub with a Tamil kitchen in it.** Prince Durairaj cooks the food of Tamil Nadu and Sri Lanka in an Islington pub with the carpet and the bar intact.
+**A classic London pub with a Tamil kitchen in it.** Its site describes a kitchen and bar built to be enjoyed side by side, in Islington.
 
-The **Chettinad chicken** and the **lamb kari dosa** are the orders, with heat that is not moderated, and breads and sambals alongside. The Sunday roast comes with masala gravy.
+Weekend breakfast runs 8.30am to 10.30am, and there is a separate à la carte menu.
 
-**££, and it books weeks ahead** — it is small. Sibling to The Tamil Crown, also in Islington; two separate pubs, not two names for one.
+**££.** Reservations open 28 days ahead at 10am, for parties of up to six. Open 12 to 3pm and 5 to 10pm on weekdays, and from 11am to 10pm on Saturday and Sunday. Sibling to The Tamil Crown, also in Islington; two separate venues, not two names for one.
 
 ---
 
@@ -355,9 +354,9 @@ Grouped by what the kitchen cooks.
 
 #### Rasa, Stoke Newington
 
-*£ · Stoke Newington · book days ahead · Cited by 2 sources · British Indian Good Food Guide 2025*
+*£ · Stoke Newington · book on OpenTable or Dojo · Cited by 2 sources · British Indian Good Food Guide 2025*
 
-The same coast as Quilon at under £20 a head. An entirely vegetarian Keralan kitchen behind a pink shopfront on Stoke Newington Church Street, built on coconut, curry leaf and mustard seed rather than cream and tomato.
+The same coast as Quilon at a fraction of the price: curries are £8 to £9, a masala dosa £11 and the vegetarian feast £27 a head. An entirely vegetarian Keralan kitchen at 55 Stoke Newington Church Street, which its site says twice won Time Out's Best Vegetarian Restaurant. Dinner only Monday to Friday, lunch and dinner at weekends.
 
 ![A bowl of aubergine curry in a steel dish](../../assets/articles/best-indian-restaurants-london/rasa.jpg)
 
@@ -371,7 +370,7 @@ The same coast as Quilon at under £20 a head. An entirely vegetarian Keralan ki
 
 *A table at Hoppers.*
 
-Sri Lankan and Tamil cooking built around the hopper — a fermented rice-and-coconut pancake cooked in a bowl-shaped pan — with fast service and confident heat. Karan Gokani's kitchen.
+Sri Lankan and South Indian cooking built around the hopper, a bowl-shaped pancake of fermented rice and coconut batter, crisp at the edges and soft in the middle. Founded by Karan Gokani with JKS Restaurants, with four London sites: Soho, Marylebone, King's Cross and Shoreditch.
 
 #### Kokum, East Dulwich
 
@@ -381,7 +380,7 @@ Sri Lankan and Tamil cooking built around the hopper — a fermented rice-and-co
 
 *A table of dishes at Kokum.*
 
-Named for the sour coastal fruit used along India's western shore, and the menu follows it: Goan and Konkani seafood, tamarind and coconut, very little cream.
+Named for the sour coastal fruit used along India's western shore. An all-day Indian kitchen and bar at 58-60 East Dulwich Road, with an Indian Sunday roast served all day. Closed Monday.
 
 **Book:** [Reserve a table](https://order.kokumlondon.com/reservations)
 
@@ -395,21 +394,11 @@ Named for the sour coastal fruit used along India's western shore, and the menu 
 
 *The dining room at Kanishka.*
 
-Atul Kochhar cooking the north-eastern states — Assam, Nagaland, Sikkim. The flavours run smokier and more fermented than a curry.
+Atul Kochhar's pan-Indian menu, with particular emphasis on North-East India. Dishes include an Anglo-Indian chicken tikka pie, pan-fried salmon with raisin chutney and Devon crab bonda. Open Monday to Saturday for lunch and dinner, and Sunday from noon to 4pm.
 
 **7 minutes from Benares.**
 
 **Book:** [Reserve a table](https://www.sevenrooms.com/explore/kanishka/reservations/create/search/)
-
-#### Vatavaran, Knightsbridge
-
-*£££ · Knightsbridge · Cited by 2 sources*
-
-![The dining room at Vatavaran in Knightsbridge with an undulating backlit gold bar and warm velvet armchairs](../../assets/articles/best-indian-restaurants-london/vatavaran.jpg)
-
-*The bar and dining room at Vatavaran.*
-
-Cooking from the Himalayan foothills. Named by both the Good Food Guide and Time Out.
 
 ### Mughlai, Punjabi and the modern rooms
 
@@ -417,7 +406,7 @@ Cooking from the Himalayan foothills. Named by both the Good Food Guide and Time
 
 *£££ · Notting Hill · 8 min from Westbourne Park · Cited by 3 sources*
 
-Modelled on the Bombay dining rooms of the 1970s, from the group behind Gymkhana and Trishna: velvet, brass and mirrored panels. The food is north Indian and unfussy.
+A Notting Hill restaurant on All Saints Road that calls itself a celebration of food, art and music, with jukeboxes, polaroids and murals. The menu is Punjabi: classic curries, nashtas, biryanis, kebabs and tikkas, with small-batch biodynamic wines. Open daily; Monday is dinner only.
 
 ▶ **In the videos:** [Harrison Webb visits from 18:15](https://www.youtube.com/watch?v=6mDJrJFvllo&t=1095s).
 
@@ -435,13 +424,13 @@ Modelled on the Bombay dining rooms of the 1970s, from the group behind Gymkhana
 
 *The dining room at Colonel Saab, in the old Holborn Town Hall.*
 
-The old Holborn Town Hall, filled with the owner's family collection of Indian antiques: carved doors, brass, textiles. Took Newcomer of the Year at the Asian Curry Awards.
+The old Holborn Town Hall at 193-197 High Holborn, with a second restaurant on William IV Street by Trafalgar Square. Took Newcomer of the Year at the Asian Curry Awards. Holborn serves lunch, dinner and a weekday afternoon tea, and opens for dinner only on Sunday.
 
 #### Tamarind, Mayfair
 
 *££££ · Mayfair · 5 min from Green Park · book weeks ahead · Cited by 2 sources · British Indian Good Food Guide 2025*
 
-One of the first two Indian restaurants anywhere in the world to win a Michelin star — it and Zaika were awarded jointly in 2001. Still a Mayfair basement doing tandoor cooking.
+Its own site calls it the first Indian restaurant in London to receive a Michelin star. Tandoor cooking at 20 Queen Street, over two floors with the open kitchen on the lower ground floor. Open daily for lunch and dinner.
 
 **6 minutes from Benares.**
 
@@ -459,7 +448,7 @@ One of the first two Indian restaurants anywhere in the world to win a Michelin 
 
 *Raan, a slow-roasted leg of lamb, at Babur.*
 
-A south-east London restaurant open for thirty years, in the Good Food Guide as well as the British Indian Good Food Guide top 100.
+A south-east London restaurant at 119 Brockley Rise, open since 1985, with two AA rosettes and a Sunday buffet; in the Good Food Guide as well as the British Indian Good Food Guide top 100.
 
 #### Jikoni, Marylebone
 
@@ -469,7 +458,7 @@ A south-east London restaurant open for thirty years, in the Good Food Guide as 
 
 *Jikoni on Blandford Street.*
 
-Ravinder Bhogal cooks across her Kenyan, Indian and British background without picking one.
+Ravinder Bhogal's menus draw on immigrant cuisine across South Asia, the Far East, the Middle East, East Africa and Britain. Dinner Tuesday to Sunday from 5.30pm, lunch Wednesday to Friday and weekend brunch.
 
 **1 minute from Trishna.**
 
@@ -479,13 +468,13 @@ Ravinder Bhogal cooks across her Kenyan, Indian and British background without p
 
 ## Cheap and quick
 
-Everything here comes in under £20 a head, and apart from Rasa none of it takes a booking.
+Counter and stall food, and apart from Rasa none of it takes a booking.
 
-- **Shree Krishna Vada Pav**, Fitzrovia — vada pav, a spiced potato fritter in a soft bun with chutneys, from a counter. *Cited by 3 sources*
+- **Shree Krishna Vada Pav**, Fitzrovia — vada pav, a spiced potato fritter in a soft bun with chutneys, from a counter at 38 Eastcastle Street. *Cited by 3 sources*
 - **[Rasa](#rasa-stoke-newington)**, Stoke Newington — Keralan vegetarian. *Cited by 2 sources*
-- **Horn OK Please**, Borough Market — an all-vegetarian stall whose samosa chaat is built in front of you: the samosas crushed under hot chickpea curry, then yoghurt, then tamarind. Eat it standing up; it does not survive being carried.
-- **Gujarati Rasoi**, Borough Market — mother-and-son Gujarati cooking a few steps away: thalis, bhajia and dhal, gently sweet where Horn OK Please is sharp.
-- **Kolkati**, Seven Dials Market — kati rolls the Kolkata way: paratha cooked with egg through it, wrapped around spiced chicken or paneer with pickled onion and lime.
+- **Horn OK Please**, Borough Market — a vegetarian stall whose samosa chaat is a large vegetable samosa smashed and topped with masala chickpeas, chutneys and yoghurt, garnished with sev. Closed Monday.
+- **Gujarati Rasoi**, Borough Market — a mother-and-son stall serving homestyle vegetarian and vegan Gujarati street food and curries from Borough Market Kitchen, off Winchester Walk. Closed Monday.
+- **Kolkati**, Seven Dials Market — kati rolls, the Kolkata street-food wrap of paratha around a spiced filling. Open seven days.
 
 Dishoom, Hoppers and Kricket each run several London restaurants. The [chain restaurants guide](/articles/best-chain-restaurants-london/) has what to order and how to get a table at each.
 
@@ -515,22 +504,22 @@ Named by the sources but not written up above.
 
 | Restaurant | Area | Price | Cited by | What it is |
 | --- | --- | --- | --- | --- |
-| **Gunpowder** | Spitalfields | ££ | 3 sources | Sharing plates |
-| **The Tamil Crown** | Islington | ££ | 2 sources | A Tamil kitchen inside a Victorian pub. Sibling to The Tamil Prince |
-| **Tamila** | Clapham | ££ | 2 sources | Tamil home cooking, picked up by both the Good Food Guide and Time Out |
-| **Bombay Bustle** | Mayfair | £££ | 2 sources | Bombay tiffin-culture cooking from the Jamavar group |
-| **Pahli Hill** | Fitzrovia | £££ | 2 sources | Bombay small plates, with a basement bar that runs later than the dining room |
-| **Kahani** | Chelsea | £££ | 2 sources | Peter Joseph's kitchen, in the BIGFG top 100 |
-| **Heritage** | Dulwich | £££ | 2 sources | Modern Indian |
-| **Shiuli** | Twickenham | £££ | 2 sources | Contemporary Indian from a two-Michelin-star chef, well outside the centre |
+| **Gunpowder** | Spitalfields | ££ | 3 sources | Sharing plates, 3 to 4 a head; also in Soho. Closed Sunday at Spitalfields |
+| **The Tamil Crown** | Islington | ££ | 2 sources | A Tamil kitchen on Elia Street, from the team behind The Tamil Prince |
+| **Tamila** | Clapham | ££ | 2 sources | Tamil curry houses from the Tamil Prince team, in Clapham, Soho and King's Cross |
+| **Bombay Bustle** | Mayfair | £££ | 2 sources | Mumbai family recipes and street food at 29 Maddox Street, off Regent Street |
+| **Pahli Hill** | Fitzrovia | £££ | 2 sources | Bombay cooking at 79-81 Mortimer Street |
+| **Kahani** | Chelsea | £££ | 2 sources | Michelin-starred chef Peter Joseph's grill-and-tandoor kitchen on Wilbraham Place, in the BIGFG top 100. Dinner only Monday to Wednesday |
+| **Heritage** | Dulwich | £££ | 2 sources | Modern Indian from chef-patron Dayashankar Sharma, at 101 Rosendale Road, West Dulwich |
+| **Shiuli** | Twickenham | £££ | 2 sources | Contemporary Indian from Alfred Prasad, who held a Michelin star at Tamarind for 13 years; well outside the centre |
 | **Masala Zone** | Piccadilly | ££ | 2 sources | Thalis and street-food plates, from the Amaya group |
 | **Fatt Pundit** | Covent Garden | ££ | 2 sources | Kolkata's Indian-Chinese Hakka cooking; the rest of London's Indo-Chinese kitchens are in our [fusion guide](/articles/best-fusion-restaurants-london/) |
-| **Thecha** | — | ££ | 2 sources | Maharashtrian cooking named for the chilli-and-garlic relish |
-| **Udaya Kerala** | East Ham | ££ | 2 sources | Appam, coastal fish and coconut |
-| **Hyderabadi Spice** | East Ham | ££ | 2 sources | Hyderabadi biryani |
-| **Madhu's** | Southall | ££ | 2 sources | Kenyan-Punjabi cooking |
-| **Shankeys** | Homerton | ££ | 2 sources | Named by both The Infatuation and Time Out |
-| **Asher's Africana** | Wembley | ££ | 2 sources | East African Indian cooking |
+| **Thecha** | Canary Wharf | ££ | 2 sources | Maharashtrian cooking, from Kolhapur to the Konkan coast, at Its Thecha on Westferry Circus |
+| **Udaya Kerala** | East Ham | ££ | 2 sources | Keralan curries and seafood, open since 1999 |
+| **Hyderabadi Spice** | Manor Park | ££ | 2 sources | Fresh dum biryani and haleem, open since 2008 |
+| **Madhu's** | Southall | ££ | 2 sources | Punjabi cooking with Kenyan influences. Closed Tuesday |
+| **Shankeys** | Homerton | ££ | 2 sources | Indian-Irish cooking in a former bookmaker's on Well Street, named by both The Infatuation and Time Out |
+| **Asher's Africana** | Wembley | ££ | 2 sources | On Ealing Road |
 
 [See all Indian restaurants →](/restaurants/cuisine/indian) · [See all Pakistani restaurants →](/restaurants/cuisine/pakistani)
 
@@ -538,10 +527,10 @@ Named by the sources but not written up above.
 
 ## Booking and dietary essentials
 
-* **Book months ahead** for Gymkhana. **Weeks ahead** for BiBi, Veeraswamy, Jamavar, Benares, Tamarind, Quilon, Oudh 1722, Darjeeling Express and Jikoni.
+* **Book as soon as you know your dates** for Gymkhana. **Weeks ahead** for BiBi, Veeraswamy, Jamavar, Benares, Tamarind, Quilon, Oudh 1722, Darjeeling Express and Jikoni.
 * **You cannot book at all** at Shree Krishna Vada Pav or any of the market stalls.
 * **Dishoom takes any party size before 6pm**, and groups of six or more after it. It holds most tables for walk-ins regardless.
-* **Fully vegetarian:** Rasa, Shree Krishna Vada Pav and Horn OK Please. Everywhere else here has a substantial marked vegetarian menu.
+* **Fully vegetarian:** Rasa, Shree Krishna Vada Pav, Horn OK Please and Gujarati Rasoi. Everywhere else here has a substantial marked vegetarian menu.
 * **Halal** preparation varies by branch and by dish even within one restaurant. Confirm directly with the venue.
 * **Service charge** of 12.5% is discretionary and standard on London restaurant bills.
 
