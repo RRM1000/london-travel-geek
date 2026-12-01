@@ -6,7 +6,8 @@ heroImage: "../../assets/articles/best-rooftop-restaurants-london/coq-dargent-te
 heroImageAlt: "A rooftop restaurant terrace with white-clothed tables and rattan chairs under furled parasols, climbing greenery along the parapet and City buildings beyond"
 publishedAt: 2026-09-23
 updatedAt: 2026-12-01
-reviewBy: 2027-01-04
+reviewBy: 2026-12-31
+lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -16,11 +17,11 @@ faq:
   - q: "Which London rooftop restaurant has the best food?"
     a: "Five restaurants with a roof terrace, a riverside table or a skyline hold a Michelin star in the 2026 guide. Brooklands by Claude Bosi at The Peninsula has two. Angler on the roof of the South Place Hotel, The River Café beside the Thames at Hammersmith, OMA above Borough Market and Restaurant Gordon Ramsay High at 22 Bishopsgate each have one. No other venue in this guide holds a star, and that includes the towers everyone can name."
   - q: "What happens at a London rooftop restaurant if it rains?"
-    a: "It depends entirely on the roof, and almost no list tells you. Alto by San Carlo at Selfridges, Angler and Stanley's at The Chesterfield have roofs that close over the terrace, so the booking survives the forecast. Boundary Shoreditch has a glass orangery, Coq d'Argent, Smiths of Smithfield and The Rooftop St James run heaters, and Aviary puts up igloos in winter. Rick Stein's riverside courtyard in Barnes says outright that it may have to close in bad weather."
+    a: "It depends entirely on the roof, and almost no list tells you. Alto by San Carlo at Selfridges and Angler have roofs that close over the terrace, so the booking survives the forecast. Boundary Shoreditch has a glass orangery, Coq d'Argent and Smiths of Smithfield run heaters, and Aviary puts up igloos in winter. Rick Stein's riverside courtyard in Barnes says outright that it may have to close in bad weather."
   - q: "Which London rooftops are seasonal?"
-    a: "Frank's Cafe on the roof of Peckham's multi-storey car park is summer only: its 2026 season ran 15 May to 12 September, Wednesday to Sunday, with no reservations. The Culpeper's roof garden in Spitalfields is closed until spring 2027. The Devonshire's third-floor terrace in Soho is seasonal and takes no bookings at all. Towpath on the Regent's Canal takes no bookings either."
+    a: "Frank's Cafe on the roof of Peckham's multi-storey car park is summer only: it opens May to September, Wednesday to Sunday, with no reservations, and is closed until May 2027. The Culpeper's roof garden in Spitalfields is closed until spring 2027. Towpath on the Regent's Canal is closed for the winter and returns in March. JOIA's rooftop above Battersea Power Station is closed for the winter season, though its restaurant is open. The Devonshire's third-floor terrace in Soho is seasonal and takes no bookings at all."
   - q: "Do you have to book a table to get onto a London rooftop?"
-    a: "Often the opposite. Several of the best roofs hold their outdoor seats for walk-ins and take bookings only for the indoor restaurant: The Devonshire, The Culpeper's rooftop drinks, Rick Stein Barnes's courtyard and Peggy Jean's terrace in Richmond all work that way. Where the roof is the restaurant — Seabird, Angler, Coq d'Argent, Brooklands — you book like anywhere else."
+    a: "Often the opposite. Several of the best roofs hold their outdoor seats for walk-ins and take bookings only for the indoor restaurant: The Devonshire and Rick Stein Barnes's courtyard work that way. Peggy Jean's terrace in Richmond can be booked like its indoor tables, in parties of up to six. Where the roof is the restaurant — Seabird, Angler, Coq d'Argent, Brooklands — you book like anywhere else."
   - q: "Is Sky Garden free, and do you need to eat there?"
     a: "Sky Garden is free with a timed ticket booked in advance, so eating at Darwin Brasserie or Fenchurch is a choice rather than the price of entry. The same is true one tower over: Horizon 22 at 22 Bishopsgate is a free viewing platform on Level 58, which is two floors below the Michelin-starred restaurant in the same building."
   - q: "Which riverside restaurants in London are actually good?"
@@ -34,9 +35,9 @@ Five of these restaurants hold a Michelin star in the 2026 guide. The rest do no
 Several of these are bars that serve food, and several are not rooftops at all but sealed rooms high in a building. Both are marked below.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Seabird** in Southwark (nine sources, level with The River Café), on the 14th floor looking north to St Paul's. The oyster happy hour runs 3pm to 6pm daily.
-> - **The Michelin-starred terrace:** **Brooklands by Claude Bosi** at the top of The Peninsula has two stars and a terrace for 26. If the weather turns, staff move you inside.
-> - **All year:** **Angler** in Moorgate, one Michelin star, with a heated terrace and a roof that retracts.
+> - **The most cited:** **Seabird** in Southwark (nine sources, level with The River Café), on the 14th floor looking north to St Paul's. The oyster happy hour runs 3pm to 6pm; it is closed on Mondays.
+> - **The Michelin-starred terrace:** **Brooklands by Claude Bosi** at the top of The Peninsula has two stars and a terrace for 26, with dinner Tuesday to Saturday. If the weather turns, staff move you inside.
+> - **All year:** **Angler** in Moorgate, one Michelin star, with a terrace whose roof retracts and, this winter, a Laurent-Perrier terrace with blankets that takes walk-ins.
 > - **By the river:** **The River Café** in Hammersmith (nine sources), open since 1987. Book summer lunch on the terrace.
 > - **Time Out's number one:** **The Culpeper** in Spitalfields, a pub with a herb garden on the roof. The roof is closed until spring 2027, but the pub and restaurant stay open.
 > - **Free:** **Sky Garden** is free with a timed ticket, so you never have to buy a meal for the view.
@@ -51,11 +52,11 @@ Several of these are bars that serve food, and several are not rooftops at all b
 | If you are near… | Rooftops | On the water |
 | --- | --- | --- |
 | **The City & Liverpool Street** | Angler, Coq d'Argent, SUSHISAMBA, Aviary, Wagtail, Mercer Roof Terrace, Madison | Hawksmoor Wood Wharf (Canary Wharf), Bōkan (Canary Wharf) |
-| **Soho & Leicester Square** | The Devonshire, Yasmin, 8 at The Londoner, 1 Leicester Square Rooftop | — |
+| **Soho & Leicester Square** | The Devonshire, 8 at The Londoner, 1 Leicester Square Rooftop | — |
 | **Mayfair & Belgravia** | Brooklands by Claude Bosi, Shanghai Me, Alto by San Carlo (Oxford Street) | — |
 | **South Bank & Southwark** | Seabird, Forza Wine at the National Theatre, Aqua Shard | Skylon, OXO Tower, Sea Containers, Swan at the Globe |
 | **Borough & London Bridge** | OMA | Le Pont de la Tour, Emilia's Crafted Pasta (Tower Bridge) |
-| **Shoreditch & Spitalfields** | The Culpeper, Boundary Shoreditch, Llama Inn, KASO | — |
+| **Shoreditch & Spitalfields** | The Culpeper, Boundary Shoreditch, KASO | — |
 | **Hackney & the Lea** | The Marksman (Hackney Road) | Barge East, Crate Brewery, Cafe Cecilia, Towpath |
 | **West London** | — | The River Café, Sam's Riverside, Rick Stein Barnes, Canal (Maida Hill), Darcie & May Green (Paddington) |
 | **South London** | Forza Wine (Peckham), Frank's Cafe (Peckham), FM Mangal (Camberwell), JOIA (Battersea) | Wright Brothers (Battersea Power Station) |
@@ -81,19 +82,19 @@ Two Michelin stars, first awarded in 2024 and held in the 2025 and 2026 guides. 
 
 *The dining room at Brooklands.*
 
-The cooking is Claude Bosi's: turbot with wild sea leeks, Cornish squid with artichoke, Lake District lamb with mint and pastrami. Time Out notes that if the weather turns, staff move you back inside.
+Dinner is Tuesday to Saturday, 6pm to 9.30pm. The cooking is Claude Bosi's: turbot with wild sea leeks, Cornish squid with artichoke, Lake District lamb with mint and pastrami. Time Out notes that if the weather turns, staff move you back inside.
 
 ### Angler, Moorgate
 
 *£££ · Moorgate · rooftop of the South Place Hotel · Cited by 4 sources · One Michelin star, 2026 — a thirteenth consecutive year · [book a table](https://anglerrestaurant.com/book-a-table/)*
 
-A star every year since 2014, and the answer to the rain question: **the terrace is heated and its roof retracts**, so an outdoor table in October is a real booking. Inside, slanted windows run down one side under a mirrored ceiling.
+A star every year since 2014, and the answer to the rain question: **the terrace roof retracts**, so an outdoor table in October is a real booking. This winter the terrace is the Laurent-Perrier Winter Terrace, with blankets for cooler evenings, and walk-ins are welcome. Inside, slanted windows run down one side under a mirrored ceiling.
 
 ![Angler's dining room: a row of outward-slanting windows down one side, white-clothed tables with purple armchairs, and a faceted mirrored ceiling running the length of the room](../../assets/articles/best-rooftop-restaurants-london/angler-dining-room.jpg)
 
 *The dining room at Angler.*
 
-It is seafood-led — mains around £48, a tasting menu at £155 — from day boats and named suppliers around the British Isles, under head chef Craig Johnston, who won the Roux Scholarship in 2025. Tables are taken for up to ten; larger groups go through the events team. Dogs are welcome throughout the hotel, Angler included.
+It is seafood-led — mains around £48, a tasting menu at £155 — from day boats and named suppliers around the British Isles, under head chef Craig Johnston, who won the Roux Scholarship in 2025. Lunch is Tuesday to Friday, noon to 2.15pm; dinner is Tuesday to Saturday, 6pm to 9.15pm; the terrace runs noon to 9.15pm Tuesday to Saturday and noon to 9pm on Monday and Sunday, for drinks only. Tables are taken for up to ten; larger groups go through the events team.
 
 ### The River Café, Hammersmith
 
@@ -105,7 +106,7 @@ Nine sources name it, more than any other restaurant on the water here, and it i
 
 *The open kitchen at The River Café.*
 
-Order the chargrilled squid with chilli and rocket, and the Chocolate Nemesis. The Good Food Guide marks it ££££, the only London waterside entry it rates that high. Book summer lunch on the terrace.
+Order the chargrilled squid with chilli and rocket, and the Chocolate Nemesis. The Good Food Guide marks it ££££, the only London waterside entry it rates that high. Lunch runs noon to 3pm every day and dinner 6pm to 9.30pm Monday to Saturday; online bookings are for up to eight people. Book summer lunch on the terrace.
 
 ### OMA, Borough
 
@@ -113,7 +114,7 @@ Order the chargrilled squid with chilli and rocket, and the Chocolate Nemesis. T
 
 Time Out's own entry says it is "stretching the definition of rooftop here": this is a first-floor terrace over Borough Market, not a roof.
 
-The cooking is Greek by way of the Ionian islands, the Levant and the Balkans: grilled fish over coals, and a pool of labneh under crisp salt cod XO that Time Out calls the best £6 in London. The star arrived in 2025 and was held in 2026. Book well ahead; the terrace is a small part of a busy restaurant.
+The cooking is Greek by way of the Ionian islands, the Levant and the Balkans: grilled fish over coals, and a pool of labneh under crisp salt cod XO that Time Out calls the best £6 in London. The star arrived in 2025 and was held in 2026. It is open daily; Monday and Tuesday close between 3pm and 5.30pm. Book well ahead; the terrace is a small part of a busy restaurant.
 
 ### Restaurant Gordon Ramsay High, Liverpool Street
 
@@ -139,7 +140,7 @@ The most-cited rooftop in London, at nine independent sources across mastheads, 
 
 *The dining room at Seabird.*
 
-The kitchen is Mediterranean seafood: dressed crab, fried calamari, whole tiger prawns with aioli, whole market fish off the grill, and an oyster list the restaurant claims is London's longest. The creator who rated it dish by dish put the whole market fish and the Gillardeau oysters at the top. **Oyster happy hour runs daily 3–6pm**, a cheaper way to sit up there.
+The kitchen is Mediterranean seafood: dressed crab, fried calamari, whole tiger prawns with aioli, whole market fish off the grill, and an oyster list the restaurant claims is London's longest. The creator who rated it dish by dish put the whole market fish and the Gillardeau oysters at the top. **Oyster happy hour runs 3–6pm**, a cheaper way to sit up there. **Seabird is closed on Mondays**, and on Sundays it closes at 7pm.
 
 ### The Culpeper, Spitalfields
 
@@ -147,11 +148,11 @@ The kitchen is Mediterranean seafood: dressed crab, fried calamari, whole tiger 
 
 Time Out's number one rooftop restaurant in London, and it is a pub. The roof is a working garden — silver birch and hazel, herbs and vegetables cut for the kitchen below, topped up from the pub's own farm in Deptford — and the menu is built around the grill: baby leeks with romesco, half a chicken with chanterelles and black garlic, a salad of whatever came in that morning.
 
-**The roof is closed until spring 2027.** The pub and the first-floor restaurant stay open: restaurant dinner is 6–10pm, and the Sunday roast runs 12–5.30pm. When the roof reopens, rooftop drinks are walk-in only and the space is cleared at 10pm sharp.
+**The roof is closed until spring 2027.** The pub and the first-floor restaurant stay open: the restaurant serves lunch Monday to Saturday and dinner in the evening, and the Sunday roast runs 12–5.30pm. When the roof reopens it is open noon to 10pm, and its site says it takes food bookings only, with no walk-ins for drinks.
 
 ### Forza Wine, Peckham
 
-*££ · Peckham · top floor of Market Peckham, Rye Lane · Cited by 5 sources · #2 of 15, Time Out · [its site](https://forzawine.com/)*
+*££ · Peckham · The Rooftop, 133A Rye Lane · Cited by 5 sources · #2 of 15, Time Out · [its site](https://forzawine.com/)*
 
 A wine bar on the roof of a Rye Lane shopping centre where the food is why the queue forms. Small plates, Italian-leaning: cauliflower fritti with aioli, which has never left the menu; butterflied mackerel with fennel, mustard and dill; hake croquettes with tartare. Time Out's tip is the group order — the entire menu plus four Custardos for £130, which works out at around ten dishes.
 
@@ -159,13 +160,13 @@ A wine bar on the roof of a Rye Lane shopping centre where the food is why the q
 
 *The terrace at Forza Wine, Peckham.*
 
-The room is a low, wide box with a terrace along the front. There is a second Forza on top of the National Theatre, below.
+The room is a low, wide box with a terrace along the front. It is open Monday to Saturday noon to midnight (kitchen to 10.30pm) and Sunday noon to 8pm. There is a second Forza at the National Theatre, below.
 
 ### Forza Wine at the National Theatre, South Bank
 
 *££ · South Bank · top floor of the National Theatre · Cited by 4 sources · #8 of 15, Time Out · [its site](https://forzawine.com/)*
 
-The central sibling of the Peckham original, on top of the National Theatre with a wraparound terrace seating 70 and the river directly below. Same style of menu — golden cauliflower fritti, bitter leaves under an anchovy dressing, lamb shoulder with salsa verde, burrata with beetroot — and a wine list that leans orange and low-intervention.
+The central sibling of the Peckham original, on top of the National Theatre with a wraparound terrace seating 70 and the river directly below. Open Monday to Saturday, noon to midnight (kitchen to 10.30pm). Same style of menu — golden cauliflower fritti, bitter leaves under an anchovy dressing, lamb shoulder with salsa verde, burrata with beetroot — and a wine list that leans orange and low-intervention.
 
 **In summer a second, walk-ins-only terrace called Forza Taps runs just beneath it**, with wine on tap and a snack menu. Use it if the main terrace is full.
 
@@ -173,9 +174,9 @@ The central sibling of the Peckham original, on top of the National Theatre with
 
 *££ · Shoreditch · 2–4 Boundary Street E2 · Cited by 5 sources · #12 of 15, Time Out · [book a table](https://www.sevenrooms.com/reservations/boundarylondon?venues=boundaryrooftop,boundarybrasserie)*
 
-Alongside the open garden — shrubs, trees, the City skyline to the west — there is a **heated glass orangery**, so it is a year-round booking rather than a summer one.
+Alongside the open garden — shrubs, trees, the City skyline to the west — there is a **glass orangery restaurant**, so a wet day does not cancel the booking.
 
-The food is grill-led Mediterranean: chermoula prawns with sesame mayonnaise, lamb köfte, octopus with sundried tomato, a vegan moussaka. On seasonal hours it opens noon to 11pm every day; the rooftop is 18+ and dogs are not permitted.
+The food is grill-led Mediterranean: chermoula prawns with sesame mayonnaise, lamb köfte, octopus with sundried tomato, a vegan moussaka. On its seasonal hours the rooftop opens Tuesday to Saturday, noon to 11pm; it is 18+, cashless, and dogs are not permitted.
 
 ### Coq d'Argent, Bank
 
@@ -187,7 +188,7 @@ Eighty feet above the junction at Bank, with a formal French menu and a roof gar
 
 *The dining room at Coq d'Argent.*
 
-It is open year-round, with heaters and wool blankets through the winter, and takes bookings for groups up to 12. Weekday lunch and dinner, weekend brunch and Saturday dinner.
+It has heaters and blankets through the winter and takes bookings for groups up to 12. It is open noon to midnight Monday to Saturday and closed on Sundays. **This is its last Christmas at 1 Poultry: it is closed 1 to 11 January 2027 and moves to One Millennium Bridge in February 2027.**
 
 ### Smiths of Smithfield, Farringdon
 
@@ -199,15 +200,15 @@ The roof is the top floor of a four-floor, Young's-owned building with three sep
 
 *The rooftop terrace at Smiths of Smithfield.*
 
-**The No.3 rooftop is the seafood kitchen**; The Grill, with two AA rosettes, is downstairs. Order oysters and whole fish up here. One thing ruins a plan: **the whole building is private hire only on Sundays**, and food stops at 9.30pm the rest of the week.
+**The No.3 rooftop is the seafood kitchen**; The Grill, with two AA rosettes, is downstairs. Order oysters and whole fish up here. One thing ruins a plan: **the opening times list Sunday as private hire only**, with the ground floor serving brunch from 9am and a roast from 12pm since 22 November 2026. Rooftop food runs from noon to 9.30pm Monday to Friday and from 10am to 9.30pm on Saturday.
 
 ### Aviary, Finsbury Square
 
 *££ · Moorgate · roof of the Montcalm Royal London House, Finsbury Square · Cited by 6 sources · #5 of 10, Ugo Arinzeh · [its site](https://etmcollection.co.uk/venue/aviary-rooftop-restaurant-terrace-bar/)*
 
-A wide open-air terrace with **heated igloos through the colder months**. Inside is a full dining room, so a downpour does not cancel the booking.
+A wide open-air terrace with **heated igloos through the colder months**. Inside is a full dining room, so a downpour does not cancel the booking. The 10th-floor rooftop closes at 10pm daily.
 
-The cooking is contemporary British and charcoal-led — prime cuts through a Bertha oven, responsibly sourced fish — and it serves from breakfast through to late.
+The cooking is contemporary British and charcoal-led — prime cuts through a Bertha oven, responsibly sourced fish — and it serves from 6.30am on weekdays and 7am at weekends.
 
 ### The Marksman, Hackney Road
 
@@ -219,7 +220,7 @@ Third on Time Out's rooftop ranking, though it is a first-floor terrace above a 
 
 *The Marksman, Hackney Road.*
 
-You can eat the full gastropub menu outside. The two-course Sunday lunch is £38, three for £42. Go early on a bright day.
+You can eat the full gastropub menu outside. The Sunday lunch is two courses for £42 or three for £48. It opens Tuesday to Sunday, at 4pm on Tuesday and Wednesday. Go early on a bright day.
 
 ### The Devonshire, Soho
 
@@ -231,7 +232,7 @@ Forty covers on the third floor, and **the roof terrace takes no bookings at all
 
 *The bar at The Devonshire.*
 
-People queue for the kitchen — Guinness poured downstairs, a grill and a pie counter upstairs, a bacon sandwich made with pork reared by Brett Graham of The Ledbury. Sunday lunch is £29.50. Children are welcome in the restaurant at any time but not in the pub after 5pm on weekdays or at all at weekends.
+People queue for the kitchen — Guinness poured downstairs, a grill and a pie counter upstairs, a bacon sandwich made with pork reared by Brett Graham of The Ledbury. The pub is open 11am to 11pm Monday to Saturday and 11am to 10pm on Sunday, and Sunday lunch is the only lunch menu from noon to 4pm. Children are welcome in the restaurant at any time but not in the pub after 5pm on weekdays or at all at weekends.
 
 ---
 
@@ -243,26 +244,27 @@ Rain decides a booking in London. There are four kinds of shelter.
 
 | Shelter | What it means in October | Where |
 | --- | --- | --- |
-| **Roof that closes** | The booking holds whatever the forecast says | [Alto by San Carlo](#alto-by-san-carlo-oxford-street), [Angler](#angler-moorgate), Stanley's at The Chesterfield |
+| **Roof that closes** | The booking holds whatever the forecast says | [Alto by San Carlo](#alto-by-san-carlo-oxford-street), [Angler](#angler-moorgate) |
 | **Glass room beside the terrace** | You move indoors and keep the view | [Boundary Shoreditch](#boundary-shoreditch-shoreditch), [Mercer Roof Terrace](#also-named-briefly), [Smiths of Smithfield](#smiths-of-smithfield-farringdon), [SUSHISAMBA](#where-you-are-paying-for-the-view) |
-| **Heaters, blankets or igloos** | Cold is solved, rain is not | [Coq d'Argent](#coq-dargent-bank), [Aviary](#aviary-finsbury-square), The Rooftop St James, [Peggy Jean](#peggy-jean-richmond), [Rick Stein Barnes](#rick-stein-barnes-barnes) |
+| **Heaters, blankets or igloos** | Cold is solved, rain is not | [Coq d'Argent](#coq-dargent-bank), [Aviary](#aviary-finsbury-square), [Peggy Jean](#peggy-jean-richmond), [Rick Stein Barnes](#rick-stein-barnes-barnes) |
 | **Open air, nothing over it** | A forecast-dependent evening | [The Marksman](#the-marksman-hackney-road), [The Devonshire](#the-devonshire-soho), [Frank's Cafe](#the-cheap-ones), La'Yam above Holborn station |
 
 ### Alto by San Carlo, Oxford Street
 
 *££ · Oxford Street · roof of Selfridges · Cited by 3 sources · [its site](https://sancarlo.co.uk/restaurants/london/alto-selfridges/)*
 
-The main restaurant and bar sit under a **fully retractable roof**, with a separate open-air terrace and lounge beside it, so the same booking works in July and in January.
+The main restaurant and bar sit under a **fully retractable roof**, with a separate open-air terrace and lounge beside it, so the same booking works in July and in January. It is open noon to 11pm Monday to Saturday and noon to 9pm on Sunday.
 
 The kitchen is San Carlo's Italian menu, from pizza and pasta through to grilled fish, with mains around £20. Pick it when the forecast is bad and you still want to eat outside.
 
 ### The ones that close for months
 
-- **[Frank's Cafe](#the-cheap-ones)**, Peckham — the 2026 season ran **15 May to 12 September**, Wednesday to Sunday, 11am to 11pm. Card only, and no table reservations. *Cited by 3 sources*
+- **[Frank's Cafe](#the-cheap-ones)**, Peckham — open **May to September**, Wednesday to Sunday, 11am to 11pm, and closed now until May 2027. Card only, and no table reservations. *Cited by 3 sources*
 - **[The Culpeper](#the-culpeper-spitalfields)**, Spitalfields — the roof garden is closed until spring 2027. *Cited by 5 sources · #1 of 15, Time Out*
 - **[The Devonshire](#the-devonshire-soho)**, Soho — Time Out describes the third floor as a seasonal terrace, and it never takes bookings. *Cited by 4 sources*
-- **[Towpath](#towpath-haggerston)**, Haggerston — canal-side café, no bookings. *Cited by 6 sources · #2 of 16, Time Out*
+- **[Towpath](#towpath-haggerston)**, Haggerston — canal-side café, closed for the winter and back in March 2027. *Cited by 6 sources · #2 of 16, Time Out*
 - **Forza Taps**, South Bank — the summer-only walk-in terrace a level below [Forza Wine at the National Theatre](#forza-wine-at-the-national-theatre-south-bank).
+- **[JOIA](#also-named-briefly)**, Battersea — the rooftop is closed for the winter season; the restaurant on the 15th floor stays open. *Cited by 4 sources*
 - **Kioku by Endo**, Whitehall — the sixth-floor terrace at The OWO opens for the summer season; the dining room runs all year. *Cited by 2 sources · #10 of 15, Time Out*
 
 ---
@@ -275,7 +277,7 @@ London's sources treat the Thames and the canals as one subject for restaurants,
 
 *£££ · Tower Bridge · Butlers Wharf · Cited by 7 sources · #10 of 16, Time Out · [book a table](https://lepontdelatour.co.uk/book-a-table/)*
 
-Seven sources name it, and only The River Café has more. A long outdoor terrace faces Tower Bridge, which lifts for river traffic in front of the tables. It has been trading on the spot for over thirty years.
+Seven sources name it, and only The River Café has more. A long outdoor terrace faces Tower Bridge, which lifts for river traffic in front of the tables. It has been trading on the spot for thirty years, and its winter terrace has fire pits. It is open noon to 10pm Monday to Saturday and noon to 9pm on Sunday.
 
 ![The terrace at Le Pont de la Tour on Butlers Wharf: an awning carrying the restaurant's name and a Tower Bridge motif, cast-iron café tables on the promenade, clipped box in long zinc planters, and a flower-dressed white bicycle propped against them](../../assets/articles/best-rooftop-restaurants-london/le-pont-de-la-tour-terrace.jpg)
 
@@ -295,15 +297,15 @@ There is an outdoor terrace and a private room for 18. Note the sibling: **Sam's
 
 *££ · Barnes · Tideway Yard, beside the Thames · Cited by 7 sources · #14 of 16, Time Out · [book a table](https://www.rickstein.com/book-a-table/barnes)*
 
-The London outpost of the Padstow group, on a quiet stretch of the river. Cornish lobster, Indonesian seafood curry and daily fish specials off the board; three courses at £35, a children's menu at £7.50, and an oyster happy hour in the Riverside Bar.
+The London outpost of the Padstow group, on a quiet stretch of the river. Cornish lobster, Indonesian seafood curry and daily fish specials off the board; three courses at £35, a children's menu at £7.50, and an oyster happy hour in the Riverside Bar from 4pm to 6pm every day.
 
-**The Riverside Bar takes no bookings** — walk in from 10.30am for coffee, or later for oysters and small plates — and **the courtyard is walk-in only too**, with heaters and blankets but a warning that it may close in bad weather.
+**The Riverside Bar takes no bookings** — walk in from 10.30am for coffee, or later for oysters and small plates — and **the courtyard is walk-in only too**, with heaters on some tables and blankets, and a warning that it may close in bad weather.
 
 ### Scott's Richmond, Richmond
 
 *£££ · Richmond · 4 Whittaker Avenue, on the riverside · Cited by 6 sources · #6 of 16, Time Out · [its site](https://scotts-richmond.com/)*
 
-The Mayfair seafood restaurant's second site, opened in 2022 on the Richmond waterfront and named by six sources. Oysters, crab, caviar and champagne, in a room with a central bar and a terrace over the Thames.
+The Mayfair seafood restaurant's second site, opened in 2022 on the Richmond waterfront and named by six sources. Oysters, crab, caviar and champagne, in a room with a central bar and a terrace over the Thames. It is open noon to 12.30am Monday to Saturday and noon to 8pm on Sunday.
 
 If the terrace is full, The Infatuation advises asking for a window table when you book; the curtains are drawn back onto the river all afternoon.
 
@@ -311,13 +313,13 @@ If the terrace is full, The Infatuation advises asking for a window table when y
 
 *££ · Richmond · The Boat, Bridge Boathouses, Riverside TW9 1TH · Cited by 6 sources · [book a table](https://booking.resdiary.com/widget/ThreeMonth/PeggyJean/34655)*
 
-A restored Jesus College Oxford barge moored on the Richmond bank, run by the Daisy Green group. The menu is Australian all-day, brunch then fire-cooked plates in the evening, with coffee from 9am.
+A restored Oxford college barge moored on the Richmond bank, run by the Daisy Green group. It is open Wednesday to Sunday from 9am, serving brunch, then lunch and dinner, and is closed on Mondays and Tuesdays.
 
 ![The top deck of the Peggy Jean barge at Richmond: scalloped pink and cream parasols over curved rattan banquettes and marble tables, two domed wood-fired ovens lettered "Peggy" and "Jean", and the Thames with moored boats and Richmond Bridge behind](../../assets/articles/best-rooftop-restaurants-london/peggy-jean-top-deck.jpg)
 
 *The top deck, Peggy Jean.*
 
-**The indoor rooms take bookings and the terrace does not**; the terrace is covered by umbrellas and heated in cooler months; and the boat sits on a working pontoon on tidal water with open edges and several levels, so children need holding onto and prams have to be folded at the entrance.
+**Seated bookings are for up to six, on the terrace as well as indoors**; the terrace is under umbrellas and heated when it turns cold; and the boat sits on a working pontoon on tidal water with open edges and several levels, so children need an adult with them at all times and prams are stored at the entrance. Dogs are allowed on the terrace, on a lead, but not inside.
 
 ### Towpath, Haggerston
 
@@ -329,7 +331,7 @@ Four small units cut into the canal wall, with almost all the seating outdoors o
 
 *Towpath, on the Regent's Canal.*
 
-**No bookings at all — just turn up.** Midweek is the version where you get a table.
+**Towpath is closed for the winter and returns in March 2027.** When it is open there are no bookings at all: you just turn up, and midweek is when you get a table.
 
 ### OXO Tower Restaurant, South Bank
 
@@ -337,7 +339,7 @@ Four small units cut into the canal wall, with almost all the seating outdoors o
 
 Rooftop and riverside at once: eight floors up on the south bank, with the river and St Paul's filling the glass. Three rooms share the floor — the restaurant, the cheaper brasserie and the bar — and the brasserie is the one to book if you want the view more than the tasting menu.
 
-The Fallow team has taken it on and, per Time Out, will formally take over in 2027.
+The Fallow team has taken it on and, per Time Out, will formally take over in 2027. The restaurant, brasserie and bar all trade now.
 
 ### Hawksmoor Wood Wharf, Canary Wharf
 
@@ -345,13 +347,13 @@ The Fallow team has taken it on and, per Time Out, will formally take over in 20
 
 The third London entry on The Good Food Guide's waterside list, and the only steakhouse on this page. It sits on the dock at Wood Wharf with tables at the water's edge: dry-aged British beef over charcoal, bone-in prime rib for two, and Sunday roast.
 
-The waterside seats go first in summer.
+It is open from 11.45am Monday to Saturday and 11.30am on Sunday, and the waterside seats go first in summer.
 
 ### Skylon, South Bank
 
 *££ · South Bank · first floor, Royal Festival Hall · Cited by 3 sources · #16 of 16, Time Out · [book a table](https://skylon-restaurant.co.uk/book-a-table/)*
 
-A wall of glass across the first floor of the Royal Festival Hall, looking over the river to Charing Cross and Westminster. Modern British with a pre-theatre menu — trout in champagne sauce, crab and prawn linguine — and a bar at one end for people who only want the window.
+A wall of glass across the first floor of the Royal Festival Hall, looking over the river to Charing Cross and Westminster. Modern British with a pre-theatre menu — trout in champagne sauce, crab and prawn linguine — and a bar at one end for people who only want the window. It is open noon to 11pm Monday to Friday, 11.30am to midnight on Saturday and noon to 8pm on Sunday.
 
 ### Swan at Shakespeare's Globe, Bankside
 
@@ -359,20 +361,20 @@ A wall of glass across the first floor of the Royal Festival Hall, looking over 
 
 Attached to Shakespeare's Globe on Bankside, with windows straight onto the river and St Paul's lit up on the far side after dark. The upstairs restaurant runs a River View menu of seasonal British cooking — fish from UK waters only, meat from Cumbrian smallholdings, a Sunday roast and a theatrical afternoon tea — while the ground-floor bar does fish and chips, small plates and Guinness for people who have not booked.
 
-**Dinner service stops at 9.30pm, and the last Sunday sitting is 7pm**, which is early if you are eating after a performance. Ask for a window seat when you reserve.
+**Dinner service stops at 9.30pm, and the last Sunday sitting is 7pm**, which is early if you are eating after a performance. It is closed on 25 and 26 December 2026. Ask for a window seat when you reserve.
 
 ### Also on the water
 
 Linked names, one line each, all named by two or more independent sources.
 
-- **[Sea Containers](https://gordonramsayseacontainers.com/)**, South Bank — the hotel's ground-floor restaurant, now Gordon Ramsay at Sea Containers, open all day with a terrace on the river walk. *Cited by 3 sources*
-- **[Emilia's Crafted Pasta](https://www.emiliaspasta.com/book-a-table/)**, St Katharine Docks — a short, handmade pasta menu overlooking the yachts in the dock, and the only entry by Tower Bridge in the ££ band. *Cited by 3 sources*
-- **[Barge East](https://reservations.bargeeast.com/)**, Hackney Wick — a century-old Dutch barge on the Lea with a garden, a treehouse and a canoe hire station next to it. *Cited by 4 sources · Whitepost Lane E9 5EN*
-- **[Darcie & May Green](https://www.daisygreenfood.com/)**, Paddington — two barges painted by Sir Peter Blake, moored on the Grand Union outside the station, with a 50-metre upper deck. *Cited by 4 sources · #9 of 16, Time Out*
+- **[Sea Containers](https://gordonramsayseacontainers.com/)**, South Bank — now Gordon Ramsay at Sea Containers, open daily from breakfast to dinner, with a river terrace. *Cited by 3 sources*
+- **[Emilia's Crafted Pasta](https://www.emiliaspasta.com/book-a-table/)**, St Katharine Docks — a short, handmade pasta menu with a front terrace overlooking the docks, and the only entry by Tower Bridge in the ££ band. *Cited by 3 sources*
+- **[Barge East](https://reservations.bargeeast.com/)**, Hackney Wick — a 125-year-old Dutch barge on the Lea, with a floating restaurant open Thursday to Sunday, a riverside garden and terrace open Saturday and Sunday on its winter hours, and curling in the garden. *Cited by 4 sources · White Post Lane E9 5EN*
+- **[Darcie & May Green](https://www.daisygreenfood.com/)**, Paddington — two narrowboats painted by Sir Peter Blake, moored in Paddington Basin, with a rooftop terrace and open daily from 9am. *Cited by 4 sources · #9 of 16, Time Out*
 - **[Crate Brewery](https://www.cratebrewery.com/)**, Hackney Wick — pizza and the brewery's own beer on benches at the water's edge; arrive early on a hot day. *Cited by 5 sources · #11 of 16, Time Out*
-- **[Cafe Cecilia](https://www.cafececilia.com/)**, London Fields — a small British-Irish room hugging the Regent's Canal; best first thing at the weekend. *Cited by 2 sources · 32 Andrews Road E8 4QF*
+- **[Cafe Cecilia](https://www.cafececilia.com/)**, London Fields — a small British-Irish room at Canal Place on the Regent's Canal, open Wednesday to Sunday for lunch and dinner, with breakfast on Sundays from 9am. *Cited by 2 sources · 32 Andrews Road E8 4FX*
 - **[Canal](https://www.instagram.com/canal.london/)**, Maida Hill — modern European on the Grand Union at Woodfield Road, with the terrace right on the water. *Cited by 3 sources*
-- **[The Cheese Barge](https://www.thecheesebar.com/experiences/the-cheese-barge)**, Paddington — a purpose-built barge doing British cheese and toasties on Sheldon Square. *Cited by 3 sources*
+- **[The Cheese Barge](https://www.thecheesebar.com/experiences/the-cheese-barge)**, Paddington — a 96ft double-decker barge doing British cheese and toasties on Sheldon Square, open daily from noon; its roof terrace runs April to October and cannot be pre-booked. *Cited by 3 sources*
 - **[Bingham Riverhouse](hotel:bingham-riverhouse)**, Richmond — a Georgian townhouse hotel with a dining room and garden above the towpath. *Cited by 2 sources*
 - **[Wright Brothers](https://thewrightbrothers.co.uk/pages/battersea-seafood-restaurant)**, Battersea Power Station — oysters and a Josper oven by the water at Circus West. *Cited by 2 sources · #4 of 16, Time Out*
 
@@ -382,14 +384,14 @@ Linked names, one line each, all named by two or more independent sources.
 
 None of these holds a Michelin star; most are named by lists that sort restaurants by height.
 
-- **[Aqua Shard](https://www.sevenrooms.com/explore/aquashard/reservations/create/search/)**, London Bridge — **Level 31 of The Shard**, floor-to-ceiling glass, no outdoor space. The Express Lunch starts at £35 and the Twilight menu at £45; the Peter Pan afternoon tea is £70 a head. *Cited by 1 source*
+- **[Aqua Shard](https://www.sevenrooms.com/explore/aquashard/reservations/create/search/)**, London Bridge — **Level 31 of The Shard**, floor-to-ceiling glass, no outdoor space. The Express Lunch is Monday to Friday from £39, and the Peter Pan afternoon tea is from £70 a head. *Cited by 1 source*
 - **[SUSHISAMBA](https://www.sushisamba.com/locations/london-heron-tower)**, Liverpool Street — floors 38 and 39 of the Heron Tower, with an indoor dining room and **two genuine outdoor terraces**, which most towers do not have. Japanese-Brazilian-Peruvian; large plates around £50. *Cited by 5 sources*
 - **[Darwin Brasserie](https://skygarden.london/restaurants/darwin-brasserie/)** and **Fenchurch**, Sky Garden — the two restaurants inside the Walkie-Talkie's public garden. **Sky Garden itself is free with a timed ticket** ([how to get one](/articles/sky-garden-guide/)), so eating here is a choice, not an entry fee. *Cited by 2 sources*
 - **Shanghai Me**, Park Lane — the 28th floor of the Hilton, art deco throughout, and Time Out is direct about the drawback: "you won't be able to get outside or onto a balcony". *Cited by 4 sources · #11 of 15, Time Out*
-- **[Duck & Waffle](https://duckandwaffle.com/)**, Liverpool Street — the 40th floor of the same Heron Tower, open around the clock. Sealed windows. *Cited by 1 source*
-- **[Radio Rooftop](https://radiorooftop.com/)**, Strand — on top of ME London at 336–337 Strand, modern Asian sharing plates, with a sightline to the London Eye. Ranked third of ten by the one creator here who ranked them. *Cited by 4 sources*
+- **[Duck & Waffle](https://duckandwaffle.com/)**, Liverpool Street — the 40th floor of the same Heron Tower, open 24 hours a day, with sealed windows. *Cited by 1 source*
+- **[Radio Rooftop](https://radiorooftop.com/)**, Strand — on top of ME London at 336–337 Strand, modern Asian sharing plates, with heated outdoor patios and a sightline to the London Eye, open noon to midnight Sunday to Wednesday and to 1.30am Thursday to Saturday. Ranked third of ten by the one creator here who ranked them. *Cited by 4 sources*
 - **[Madison](https://www.madisonlondon.net/)**, St Paul's — on the roof of One New Change with St Paul's filling the view; a steakhouse menu with indoor seating and several terraces. Two courses £45. *Cited by 3 sources*
-- **[Hutong](https://hutong.co.uk/)**, London Bridge — northern Chinese on Level 33 of The Shard. Named by Secret London's rooftop 20 despite having no roof. *Cited by 1 source*
+- **[Hutong](https://hutong.co.uk/)**, London Bridge — northern Chinese on Level 33 of The Shard, open daily for dinner. Named by Secret London's rooftop 20 despite having no roof. *Cited by 1 source*
 
 > ⚠️ **A bar with a view is not a restaurant.** Pergola on the Wharf, Savage Garden, Skylight, Queen of Hoxton and Netil 360 are drinking terraces with a food offer attached, left out because you cannot book a table to eat a meal at a set time.
 
@@ -402,7 +404,7 @@ Time Out's rooftop ranking is topped by pubs: its number one is a Spitalfields p
 [The Culpeper](#the-culpeper-spitalfields) · [The Marksman](#the-marksman-hackney-road) · [The Devonshire](#the-devonshire-soho), plus:
 
 - **[The Lighterman](https://www.thelighterman.co.uk/)**, King's Cross — a first-floor wraparound terrace over Granary Square with the canal on one side; Time Out's own note is that "it's not technically on the roof, but it's as good as". *Cited by 4 sources · #14 of 15, Time Out*
-- **[FM Mangal](https://www.fmmangal.co.uk/)**, Camberwell — a Turkish grill on Camberwell Church Street with a tiny balcony on the roof. Charcoal platters and the house lamb special. Mains around £15. *#5 of 15, Time Out*
+- **[FM Mangal](https://www.fmmangal.co.uk/)**, Camberwell — a Turkish grill at 54 Camberwell Church Street with a tiny balcony on the roof, open noon to midnight daily. Charcoal platters and mains around £15. *#5 of 15, Time Out*
 
 > ⚠️ **The roof keeps different hours from the bar.** The Culpeper's roof is closed until spring 2027 and clears its terrace at 10pm sharp when open, The Devonshire's third floor is seasonal, and The Marksman's twenty seats go on a bright day before the pub is busy.
 
@@ -410,13 +412,13 @@ Time Out's rooftop ranking is topped by pubs: its number one is a Spitalfields p
 
 ## The cheap ones
 
-Everything here is **£**, under £15 a head, and none of it takes a booking.
+Everything here is **£**, under £15 a head. Frank's Cafe and Towpath take no bookings.
 
-- **Frank's Cafe**, Peckham — the roof of a multi-storey car park, run as part of the Bold Tendencies art season. **Summer only: the 2026 season ran 15 May to 12 September, Wednesday to Sunday, 11am–11pm; card only; no reservations.** Cocktails, draught beer and a short menu cooked to order, with the whole of central London on the horizon. *Cited by 3 sources* · [Bold Tendencies](https://boldtendencies.com/franks-cafe/)
+- **Frank's Cafe**, Peckham — the roof of a multi-storey car park, run as part of the Bold Tendencies art season. **Summer only: it opens May to September, Wednesday to Sunday, 11am–11pm, and is closed until May 2027; card only; no reservations.** Cocktails, draught beer and a short menu cooked to order, with the whole of central London on the horizon. *Cited by 3 sources* · [Bold Tendencies](https://boldtendencies.com/franks-cafe/)
 - **[Towpath](#towpath-haggerston)**, Haggerston — canal-side eggs, sandwiches and cake; no bookings. *Cited by 6 sources · #2 of 16, Time Out*
 - **[Crate Brewery](#also-on-the-water)**, Hackney Wick — pizza and own-brewed beer on benches by the Lea. *Cited by 5 sources*
 - **[Pear Tree Cafe](https://www.peartreecafe.co.uk/)**, Battersea — a lakeside café in Battersea Park. *Cited by 2 sources*
-- **[Market Halls Victoria](https://markethalls.co.uk/locations/victoria/)** — a food hall with a roof terrace above Terminus Place, at street-food prices, a minute from Victoria station. *Cited by 2 sources*
+- **[Market Halls Victoria](https://markethalls.co.uk/locations/victoria/)** — a food hall of nine kitchens at 191 Victoria Street with a roof terrace, open from 8am daily. *Cited by 2 sources*
 
 ## Recent arrivals
 
@@ -435,22 +437,19 @@ Named by the sources but without a full entry.
 | Venue | Area | Price | Cited by | What it is |
 | --- | --- | --- | --- | --- |
 | **[Mercer Roof Terrace](https://www.vintryandmercer.com/mercer-roof-terrace)** | Bank | ££ | 4 sources | Indoor room with floor-to-ceiling glass doors onto an open terrace, on the Vintry & Mercer hotel. Three courses £35 |
-| **[Bōkan](https://bokanlondon.co.uk/)** | Canary Wharf | £££ | 4 sources | Three floors at the top of the Novotel — the 37th is the restaurant, the 38th and 39th are bars. Two courses £49 |
-| **[JOIA](https://www.joiabattersea.co.uk/)** | Battersea | £££ | 4 sources | Portuguese cooking by two-Michelin-starred Henrique Sá Pessoa, on the 15th floor above Battersea Power Station |
+| **[Bōkan](https://bokanlondon.co.uk/)** | Canary Wharf | £££ | 4 sources | Three floors at the top of the Novotel — the 37th is the restaurant (closed Sunday and Monday), the 38th and 39th are bars. Two courses £49 |
+| **[JOIA](https://www.joiabattersea.co.uk/)** | Battersea | £££ | 4 sources | Portuguese cooking by two-Michelin-starred Henrique Sá Pessoa, on the 15th floor above Battersea Power Station; the rooftop is closed for the winter season |
 | **[Kitty Hawk](https://etmcollection.co.uk/venue/kitty-hawk/)** | Trafalgar Square | ££ | 4 sources | Modern British on the Page8 Hotel roof, with indoor dining and terraces over the square |
 | **[Wagtail](https://etmcollection.co.uk/venue/wagtail-rooftop-bar-restaurant/)** | Monument | ££ | 3 sources | A ninth-floor dining room and a tenth-floor terrace in a 1920s building, with Tower Bridge and the Gherkin in view |
-| **[8 at The Londoner](https://www.thelondoner.com/restaurants-bars/8-at-the-londoner)** | Leicester Square | ££ | 3 sources | Izakaya-style Japanese on the eighth floor, split between a bar, a garden and a terrace |
-| **[1 Leicester Square Rooftop](https://1leicestersquarerooftop.com/)** | Leicester Square | ££ | 3 sources | Nine floors up with floor-to-ceiling windows, open from breakfast to late |
+| **[8 at The Londoner](https://www.thelondoner.com/restaurants-bars/8-at-the-londoner)** | Leicester Square | ££ | 3 sources | Izakaya-style Japanese on the eighth floor, split between a bar, a garden and a terrace; open Tuesday to Saturday from 5pm |
+| **[1 Leicester Square Rooftop](https://1leicestersquarerooftop.com/)** | Leicester Square | ££ | 3 sources | Nine floors up with floor-to-ceiling windows, open from 6.30am on weekdays to late |
 | **[Los Mochis London City](https://www.losmochis.co.uk/lc/london-city)** | Liverpool Street | £££ | 3 sources | Japanese-Mexican on the roof at 100 Liverpool Street |
-| **[Aqua Kyoto](https://aquakyoto.co.uk/)** | Regent Street | £££ | 3 sources | Japanese, sharing a Regent Street roof terrace with its Spanish sibling Aqua Nueva |
-| **[KASO](https://www.onehundredshoreditch.com/eat-drink/kaso-rooftop/)** | Shoreditch | ££ | 2 sources | Eastern Mediterranean on One Hundred Shoreditch, grill and pita around £20 |
-| **[The Rooftop St James](https://www.therooftopstjames.com/)** | Trafalgar Square | ££ | 2 sources | Seventh floor of The Trafalgar St James; heaters make it a year-round terrace |
-| **[Kioku by Endo](https://kiokulondon.com/)** | Whitehall | £££ | 2 sources | Sixth floor of The OWO, Endo Kazutoshi's Japanese-Mediterranean menu; terrace in summer only |
-| **Miradora** | Leicester Square | ££ | 2 sources | A rooftop tequileria and restaurant above Leicester Square |
+| **[Aqua Kyoto](https://aquakyoto.co.uk/)** | Regent Street | £££ | 3 sources | Japanese, with a rooftop terrace on Regent Street, open daily from noon |
+| **[KASO](https://www.onehundredshoreditch.com/eat-drink/kaso-rooftop/)** | Shoreditch | ££ | 2 sources | Eastern Mediterranean on One Hundred Shoreditch, open Thursday to Saturday from 5pm; grill and pita around £20 |
+| **Kioku by Endo** | Whitehall | £££ | 2 sources | Sixth floor of The OWO, Endo Kazutoshi's Japanese-Mediterranean menu; terrace in summer only |
 | **[The Orrery](https://www.orrery-restaurant.co.uk/)** | Marylebone | £££ | 2 sources | A long first-floor room on Marylebone High Street with a roof terrace above it |
 | **[Tattu](https://tattu.co.uk/soho/)** | Tottenham Court Road | £££ | 2 sources | Contemporary Chinese with a terrace, in the Now Building at Outernet |
-| **Sabine Rooftop Bar** | Aldgate | ££ | 2 sources | A small Aldgate roof, seventh of ten in the one ranked video in this guide |
-| **[Roe](https://roerestaurant.co.uk/)** | Canary Wharf | ££ | 2 sources | The Fallow team's Wood Wharf restaurant, on the dock rather than above it |
+| **[Roe](https://roerestaurant.co.uk/)** | Canary Wharf | ££ | 2 sources | The Fallow team's Wood Wharf restaurant, on the dock rather than above it; open from 7.30am on weekdays |
 | **[Gaucho Richmond](https://gauchorestaurants.com/restaurants/richmond/)** | Richmond | £££ | 3 sources | Argentinian steak in a converted riverside building on the Richmond bank |
 
 ---
@@ -459,11 +458,12 @@ Named by the sources but without a full entry.
 
 * **Five hold a Michelin star and nothing else does.** Brooklands (two), Angler, The River Café, OMA and Restaurant Gordon Ramsay High.
 * **Book weeks ahead** for Brooklands, The River Café, OMA and Restaurant Gordon Ramsay High — twelve seats at the last one.
-* **Several roofs cannot be booked at all.** The Devonshire's terrace, The Marksman's twenty seats, Frank's Cafe, Towpath, Rick Stein Barnes's courtyard and Riverside Bar, The Culpeper's rooftop drinks and Forza Taps are all walk-in. At the rest, the indoor room takes the booking and the terrace is first come, first served — Peggy Jean works exactly that way.
-* **Check the roof before you check the forecast.** Only Alto by San Carlo, Angler and Stanley's have a roof that closes over the terrace. Boundary's orangery and the glass rooms at Smiths, Mercer and SUSHISAMBA keep you dry beside the view. Heaters solve cold, not rain.
-* **Some of it closes for the winter.** Frank's Cafe is summer only (its 2026 season ended on 12 September); The Culpeper's roof is closed until spring 2027; Kioku's terrace is summer only; Towpath is mostly outdoors, so it is a dry-weather visit.
+* **Several roofs cannot be booked at all.** The Devonshire's terrace, The Marksman's twenty seats, Frank's Cafe, Towpath, Rick Stein Barnes's courtyard and Riverside Bar and Forza Taps are all walk-in. The Culpeper's roof takes food bookings only when it reopens, and Peggy Jean's terrace can be booked in parties of up to six.
+* **Check the roof before you check the forecast.** Only Alto by San Carlo and Angler have a roof that closes over the terrace. Boundary's orangery and the glass rooms at Smiths, Mercer and SUSHISAMBA keep you dry beside the view. Heaters solve cold, not rain.
+* **Some of it closes for the winter.** Frank's Cafe is summer only and is closed until May 2027; The Culpeper's roof is closed until spring 2027; Towpath is closed until March 2027; JOIA's rooftop is closed for the winter season; Kioku's terrace is summer only.
+* **Coq d'Argent is leaving 1 Poultry.** It is open until Christmas and closed 1 to 11 January 2027, then moves to One Millennium Bridge in February 2027.
 * **You never have to buy a meal for the view.** [Sky Garden](/articles/sky-garden-guide/) is free with a timed ticket, and Horizon 22 on Level 58 of 22 Bishopsgate is a free viewing platform two floors below a Michelin-starred restaurant.
-* **A cheaper way onto a good roof** is the oyster happy hour at Seabird, 3–6pm daily, or Frank's Cafe in season.
+* **A cheaper way onto a good roof** is the oyster happy hour at Seabird, 3–6pm (not Mondays), or Frank's Cafe in season (May to September).
 * **Two family notes.** Children are not allowed in The Devonshire's pub after 5pm on weekdays or at all at weekends, though they are welcome in the restaurant; and Peggy Jean sits on a working pontoon on tidal water with open edges, so children need supervising and prams have to be folded at the entrance.
 * **Service charge** of 12.5% is discretionary and standard on London restaurant bills.
 
