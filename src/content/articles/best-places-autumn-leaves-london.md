@@ -5,8 +5,9 @@ description: "Seven of fifteen independent sources name Richmond Park, Kew's own
 heroImage: "../../assets/articles/best-places-autumn-leaves-london/richmond-park-autumn-reflection.jpg"
 heroImageAlt: "A Japanese maple in scarlet and orange reflected in a still pond in Richmond Park"
 publishedAt: 2026-09-16
-updatedAt: 2026-11-09
-reviewBy: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
+reviewBy: 2027-09-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
