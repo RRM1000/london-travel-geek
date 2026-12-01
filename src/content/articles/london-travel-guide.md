@@ -21,8 +21,8 @@ faq:
     a: "Four for a first visit. Three covers the landmarks; the fourth stops the trip being a checklist. Plan no more than two ticketed sights a day: Historic Royal Palaces asks you to allow three hours at the Tower of London alone."
   - q: "Do I need a visa or an ETA to visit London?"
     a: "Visa-free visitors, including those from the US, Canada, Australia and the EU, need a UK ETA before they fly. It costs £20 per person from gov.uk/eta or the official UK ETA app, lasts two years or until the passport expires, and every traveller needs their own, babies included. British and Irish citizens never need one."
-  - q: "What is the cheapest way from Heathrow to central London?"
-    a: "The Piccadilly line at £5.90, which runs direct to South Kensington, the West End and King's Cross. The Elizabeth line costs £15.50 and is faster; Heathrow Express takes 15 minutes but only reaches Paddington."
+  - q: "What is the best way from Heathrow to central London?"
+    a: "The Elizabeth line, at £15.50: air-conditioned trains reach Tottenham Court Road in 37 minutes and run on to the City without a change. The Piccadilly line is cheaper at £5.90 but much slower; Heathrow Express takes 15 minutes but only reaches Paddington."
   - q: "Do I need an Oyster card in London?"
     a: "No. A contactless bank card or phone pays the same fares and caps as Oyster. Tap the same card or device every time and travel in Zones 1 and 2 stops costing anything after £8.90 a day."
   - q: "Where should I stay in London for a first visit?"
@@ -40,7 +40,7 @@ London rewards planning in the right order. The flight and the room decide most 
 > - **Before you fly:** most visa-free visitors need a **£20 UK ETA**, from gov.uk/eta or the official app only. [The ETA →](/articles/uk-eta-guide/)
 > - **How long:** **four days** for a first visit, and no more than two ticketed sights a day. [Itinerary planner →](/articles/london-itineraries-by-days-and-interests/)
 > - **Where to stay:** **Covent Garden** or the **South Bank** for a first visit; **Bloomsbury** for less money. [Best areas to stay →](/articles/best-areas-to-stay-in-london/)
-> - **Getting in:** from Heathrow, the **Piccadilly line at £5.90**; from Gatwick, **Southern to Victoria at £10.70** off-peak.
+> - **Getting in:** from Heathrow, the **Elizabeth line at £15.50**, 37 minutes to Tottenham Court Road; from Gatwick, **Southern to Victoria at £10.70** off-peak.
 > - **Getting around:** tap a contactless card or phone. Travel in Zones 1 and 2 **caps at £8.90 a day**. [Fares →](/articles/london-public-transport-costs-and-fares/)
 > - **Money:** contactless almost everywhere, but carry **£20–£40** in cash. Always pay in pounds. [Money →](/articles/money-in-london/)
 > - **What's free:** the British Museum, the Natural History Museum, the V&A, the National Gallery and Tate Modern. [Free things to do →](/free/)
@@ -79,7 +79,7 @@ The area you most want to see is often a poor place to sleep, because a base com
 
 | Arriving at | Cheapest way in | Fastest way in |
 | --- | --- | --- |
-| [Heathrow](/articles/heathrow-airport-to-london/) | Piccadilly line, £5.90, direct to South Kensington, the West End and King's Cross | Heathrow Express, 15 minutes to Paddington; the Elizabeth line, £15.50, reaches the West End and the City without a change |
+| [Heathrow](/articles/heathrow-airport-to-london/) | Piccadilly line, £5.90, direct to South Kensington, the West End and King's Cross, but much slower than the Elizabeth line | Heathrow Express, 15 minutes to Paddington; the Elizabeth line, £15.50, reaches the West End and the City without a change |
 | [Gatwick](/articles/gatwick-airport-to-london/) | Southern to Victoria, £10.70 off-peak, 32–40 minutes; Thameslink to London Bridge and St Pancras at the same fare | Gatwick Express, £24.10, saves one to nine minutes |
 | [Stansted](/articles/stansted-airport-to-london/) | Coach from £5 booked ahead, 50–100 minutes | Stansted Express to Liverpool Street |
 | [Luton](/articles/luton-airport-to-london/) | Coach from £6, up to 90 minutes | Luton Airport Express and the DART shuttle to St Pancras in 32 minutes |
