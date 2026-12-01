@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_H
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-14
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-05
 sites: [london]
@@ -71,8 +71,8 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 | --- | --- |
 | **Weeks** | The Devonshire's restaurant, The Harwood Arms (opens 90 days ahead), The French House (60 days, card required), The Baring |
 | **A few days to a week** | The Hero, The Parakeet (30 days), Anchor & Hope (30 days), The Clarence Tavern, The Red Lion & Sun |
-| **Book, but tables are held back** | Canton Arms, The Waterman's Arms and The Knave of Clubs all keep tables for walk-ins |
-| **Walk-in only** | The Audley, The Devonshire's pub and roof terrace, The Guinea's pub, The Eagle for tables under five |
+| **Book, but tables are held back** | Canton Arms and The Waterman's Arms both keep tables for walk-ins |
+| **Walk-in only** | The Audley, The Devonshire's pub and roof terrace, The Guinea's pub, The Eagle for tables under five, The Knave of Clubs in the evening (lunch books) |
 
 The real cost at the walk-ins is the wait. At The Devonshire and The Audley, arrive at opening or mid-afternoon.
 
@@ -160,7 +160,7 @@ The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has 
 
 *The ground-floor bar at The Hero.*
 
-**The second most-cited pub in this guide.** A pub on the ground floor, The Grill Room on the first floor cooking meat and fish over an open fire, and The Library cocktail bar on the floors above, from the group behind The Pelican, The Hart and The Fat Badger. It is open noon to 11.30pm Monday to Thursday, to midnight on Friday and Saturday, and to 10pm on Sunday.
+**The second most-cited pub in this guide.** A pub on the ground floor, a dining room on the floors above (formerly the Grill) and The Library cocktail bar at the top, from Public House Group, which also runs The Pelican, The Hart and The Fat Badger. It is open noon to 11.30pm Monday to Thursday, to midnight on Friday and Saturday, and to 10pm on Sunday.
 
 Michelin's inspectors mention the chicken and leek pie and the ham, egg and chips downstairs. Pies on the menu include a pork pie with piccalilli at £9 and a chicken and tarragon pie at £56.
 
@@ -188,7 +188,7 @@ Chef-owners **Tom Harris and Jon Rotheram came from St John**, and the plain Bri
 
 A pub at the front and a dining room at the back. Chef **Ben Allen, previously at Brat**, runs a kitchen built around **cooking over flame**. Hot Dinners rates the steaks and the whole-cooked fish, and the dining room serves a roast menu all day on Sunday.
 
-Dining tables open **30 days ahead**. The dining room serves dinner Monday to Saturday (from 6pm Monday to Thursday, 5.30pm on Friday and Saturday), lunch on Saturday and Sunday, and the pub is open noon to midnight Monday to Saturday. A minute from Kentish Town station.
+Dining tables open **30 days ahead**. The dining room serves dinner Monday to Saturday (from 6pm Monday to Thursday, 5.30pm on Friday and Saturday), lunch on Saturday and Sunday, and, in December only, lunch Tuesday to Friday from noon to 2.30pm. The pub is open noon to midnight Monday to Saturday. A minute from Kentish Town station.
 
 ### The Cadogan Arms, Chelsea — the award-winning restoration
 
@@ -304,7 +304,7 @@ It sits on a quiet residential street, a short walk from Caledonian Road & Barns
 
 The rotisserie grill is the centre of the room. **Chickens from butcher Turner & George** are marinated and roasted slowly, alongside rotisserie porchetta with salsa verde. **The Knave fried chicken is £10 and the Merguez Scotch egg £9**, which makes it one of the cheaper ways to eat on this page.
 
-**Book online, or walk in: walk-ins are always welcome.** It opens at 5pm on Monday and at noon the rest of the week, with food until 9.30pm (8pm on Sunday), and children are welcome until 7pm. Two minutes from Shoreditch High Street.
+**Lunch books online, for up to 16 people; in the evening every table is walk-in, first come first served.** It opens at 5pm on Monday and at noon the rest of the week, with food until 9.30pm (8pm on Sunday), and children are welcome until 7pm. Two minutes from Shoreditch High Street.
 
 ### The Tamil Prince, Islington — a Tamil kitchen in a Barnsbury pub
 
@@ -350,7 +350,7 @@ Its sibling, **The Tamil Crown** in Angel, is the one on the award list, at #35.
 
 *The courtyard at The Compton Arms.*
 
-A small pub tucked away in Canonbury whose owner, Nick Stephens, brings in kitchen residencies. Four Legs, now at The Plimsoll, started here, and Belly Ldn, Tiella and Rake have all cooked there since. The pub opens at 3pm Tuesday to Friday and at noon on Saturday and Sunday. The courtyard at the back is bookable and is the place to be in summer.
+A small pub tucked away in Canonbury whose owner, Nick Stephens, brings in kitchen residencies. Four Legs, now at The Plimsoll, started here, and Belly Ldn, Tiella and Rake have all cooked there since. The pub's site says the next kitchen residency is still to be announced (December 2026), so check what is cooking before going for dinner. The pub opens at 3pm Tuesday to Friday and at noon on Saturday and Sunday. The courtyard at the back is bookable and is the place to be in summer.
 
 **Closed Monday.** It takes no bookings for drinks or for more than six diners, and children have to leave by 7pm, though weekend lunches are fine.
 
@@ -362,7 +362,7 @@ A small pub tucked away in Canonbury whose owner, Nick Stephens, brings in kitch
 
 *The Clarence Tavern, Stoke Newington.*
 
-On Church Street, from the people behind Anchor & Hope, and on Michelin's dining-pubs list. Mains run from £22 to £29, with a **chicken, leek and bacon pie to share at £58** and slow-cooked lamb to share at £75. Hot Dinners rates the desserts and the pies. A midweek set menu is two courses for £21 or three for £24, Tuesday to Friday at lunch and Tuesday and Wednesday at dinner.
+On Church Street, from the people behind Anchor & Hope, and on Michelin's dining-pubs list. Mains run from £22 to £29, with a **chicken, leek and bacon pie to share at £58** and slow-cooked lamb to share at £75. Hot Dinners rates the desserts and the pies. A midweek set menu is two courses for £21 or three for £24, Wednesday to Friday at lunch and Tuesday and Wednesday at dinner.
 
 **Closed Monday; Tuesday it opens at 3pm.** There is a £25-a-head charge for late cancellations.
 
@@ -393,7 +393,7 @@ An 18th-century Grade II-listed pub on Great Portland Street, sibling to The Cad
 
 - **[The Hero](#the-hero-maida-vale--a-bib-gourmand-and-a-25-set-lunch):** set lunch Monday to Friday, two courses £25, three £29.
 - **[The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-ins-welcome):** fried chicken £10, Merguez Scotch egg £9.
-- **[The Plimsoll](#the-plimsoll-finsbury-park--the-dexter-cheeseburger):** the Dexter cheeseburger at the bar, no booking.
+- **[The Plimsoll](#the-plimsoll-finsbury-park--the-dexter-cheeseburger):** the Dexter cheeseburger at the bar, which Hot Dinners says you can walk in for.
 - **[The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page):** the downstairs pub's bar snacks, walk-in.
 - **[The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team):** midweek set menu, two courses £21, three £24.
 - **The Holland** in Kensington and **The Bull & Last** in Highgate both run a set lunch: The Holland's is Wednesday to Saturday, noon to 5pm, and The Bull & Last's is Monday to Friday at £20 for two courses or £25 for three, except in December.
