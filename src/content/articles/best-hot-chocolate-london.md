@@ -5,9 +5,9 @@ description: "Eight venues named by two or more independent sources, with what e
 heroImage: "../../assets/articles/best-hot-chocolate-london/italian-bear-chocolate-hero.webp"
 heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer"
 publishedAt: 2026-09-07
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
-reviewBy: 2027-01-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
+reviewBy: 2026-12-30
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -70,9 +70,9 @@ Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can b
 
 *Dark Sugars' hot chocolate.*
 
-**141 Brick Lane, E1 6SB.** The cup arrives buried under chocolate shavings. The shop lists seven hot chocolates: Classic, Pitch Black, White, Vegan, Cinnamon, Chilli and Wild Strawberry. The founder sources Ghanaian cocoa, and Pitch Black is the one the shop describes as thick.
+**141 Brick Lane, E1 6SB.** The cup arrives buried under chocolate shavings. The shop lists seven hot chocolates: Classic, Pitch Black, White, Vegan, Cinnamon, Chilli and Wild Strawberry. The founder sources African cocoa, and Pitch Black is the one the shop describes as thick.
 
-Open 10am to 8pm every day. **It is busy at weekends**, when Brick Lane's markets run.
+Open 10am to 8pm every day, and closed on 25 December. **It is busy at weekends**, when Brick Lane's markets run. A second shop at 9 Nelson Road, Greenwich, SE10 9JB, opens 10am to 10pm.
 
 ### Chin Chin Dessert Club
 
@@ -82,9 +82,9 @@ Open 10am to 8pm every day. **It is busy at weekends**, when Brick Lane's market
 
 *The blowtorched marshmallow at Chin Chin.*
 
-**54 Greek Street, W1D 3DS.** The signature Chin Chin hot chocolate comes with gooey marshmallow fluff, and there is a vegan hot chocolate too. The same kitchen makes liquid-nitrogen ice cream.
+**54 Greek Street, W1D 3DS.** The signature Chin Chin hot chocolate comes with gooey marshmallow fluff, which is also one of the toppings on its ice cream menu.
 
-Small and built for a queue rather than a sit-down. **It opens at 1pm** (1pm to 10pm Monday to Saturday, 1pm to 8pm Sunday). The Seven Dials Market branch does not list hot chocolate.
+Small and built for a queue rather than a sit-down. **It opens at 1pm** (1pm to 10pm Monday to Saturday, 1pm to 8pm Sunday).
 
 ### Knoops
 
@@ -102,15 +102,13 @@ This store is open 8am to 11.30pm Monday to Thursday, 8am to midnight Friday and
 
 *£ · Chinatown · 2 min from Leicester Square · Cited by 3 sources*
 
-**32 Newport Court, WC2H 7PQ.** The ube hot cocoa, made with purple yam so it arrives violet. Filipino ice cream is the main business, and the shop is walk-in only.
-
-A narrow Chinatown shopfront with almost nowhere to sit. **It opens late**: noon to 10pm most days, to 10.30pm on Friday and 11pm on Saturday, which suits after a show or a late dinner in Chinatown. There is a second shop at 91 Kentish Town Road.
+**32 Newport Court, WC2H 7PQ.** The ube hot cocoa, made with purple yam so it arrives violet. Filipino ice cream is the main business. It is a Chinatown shop with no bookings; the second shop is at 91 Kentish Town Road.
 
 ### Andrea's Hot Chocolate
 
 *£ · Columbia Road · 10 min from Hoxton · Cited by 2 sources · [andreacacao.com](http://andreacacao.com/)*
 
-**The Courtyard, behind Milagros Mexican shop, 61 Columbia Road, E2 7RG.** A small family business making drinking chocolate to a Colombian recipe, from Criollo cacao shipped from a family farm in Oaxaca, Mexico. It trades at Columbia Road, where the flower market runs, on **Sundays 10am to 4pm**. It also trades on Sundays 10am to 4pm in Victoria Park, between Bonner Gate and Gore Road, and on Saturdays 10am to 4pm in Lloyd Park, Walthamstow.
+**The Courtyard, behind Milagros Mexican shop, 61 Columbia Road, E2 7RG.** A small family business making drinking chocolate to a Colombian recipe, from Criollo cacao shipped from a family farm in Oaxaca, Mexico. It trades at Columbia Road, where the flower market runs, on **Sundays 10am to 4pm**. It also trades on Sundays 10am to 4pm in Victoria Park, between Bonner Gate and Gore Road, and on Saturdays 10am to 4pm in Lloyd Park, Walthamstow (its stall schedule in December 2026).
 
 **Weekends only; nothing Monday to Friday.**
 
@@ -122,7 +120,7 @@ A narrow Chinatown shopfront with almost nowhere to sit. **It opens late**: noon
 
 *Melt's chocolate counter.*
 
-**59 Ledbury Road, W11 2AA.** A Notting Hill chocolatier that makes and sells its own chocolates, with a second site at 6 Clarendon Road, W11 3AA. Its hot chocolate is sold as melt blocks in dark, milk and vegan versions, and a set of four is £12.99. Boxed chocolates, slabs and hampers are the main business.
+**59 Ledbury Road, W11 2AA.** A Notting Hill chocolatier that makes and sells its own chocolates, with a second site at 6 Clarendon Road, W11 3AA. Its hot chocolate is sold as melt blocks: a set of four is £12.99 in December 2026, with a vegan dark version and a blonde caddy at the same price. Boxed chocolates, slabs and hampers are the main business.
 
 ### Badiani
 
@@ -132,7 +130,7 @@ A narrow Chinatown shopfront with almost nowhere to sit. **It opens late**: noon
 
 *Badiani's hot chocolate.*
 
-**2 Mercer Walk, WC2H 9QP.** A Florentine gelateria trading since 1932, whose hot chocolate comes out thick and dessert-like.
+**2 Mercer Walk, WC2H 9QP.** A Florentine gelato maker trading since 1932, named by two sources for its hot chocolate.
 
 **It is a counter with no bookings.** It opens at 1pm Monday to Friday, 12pm on Saturday and 12.30pm on Sunday, and closes at 8pm Monday to Thursday and Sunday and 10pm on Friday and Saturday.
 
@@ -160,7 +158,7 @@ A small cup at the places on this page mostly sits in a **£4 to £6** band, whi
 - 💷 **[Knoops](#knoops)** — from **£4.20** at 28%, or **£3** for a child's size
 - 💷 **[Italian Bear Chocolate](#italian-bear-chocolate)** — **£4.90** for a small cup
 
-The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 72 St John Street, Farringdon, serves a chocolate afternoon tea with unlimited hot chocolate, tea or coffee at **£27 a head**, on Tuesdays, Fridays and selected weekends.
+The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 72 St John Street, Farringdon, serves a chocolate afternoon tea with unlimited hot chocolate, tea or coffee at **£27 a head**, on Tuesdays, Fridays and selected weekends. It is an over-18s venue, and its festive chocolate afternoon tea and Christmas cocktails run from 24 November to 30 December 2026.
 
 ---
 
