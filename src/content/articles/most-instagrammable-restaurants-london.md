@@ -3,8 +3,9 @@ title: "The Most Instagrammable Restaurants in London, Ranked by How Many Lists 
 seoTitle: "Most Instagrammable Restaurants London 2026: Ranked"
 description: "The rooms London's guides keep naming — a Mayfair Greco-Roman fantasy with Damien Hirst marbles, a townhouse of rooms with egg-pod lavatories, a courthouse atrium — and which ones cook as well as they photograph."
 publishedAt: 2026-07-03
-updatedAt: 2026-10-26
-reviewBy: 2027-01-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
+reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
 heroImage: "../../assets/articles/most-instagrammable-restaurants-london/circolo-popolare-room.jpg"
@@ -18,11 +19,11 @@ faq:
   - q: "Which Instagrammable restaurant in London is cheapest?"
     a: "Bar Douro in Borough, at ££. It is a narrow Portuguese counter lined in hand-painted azulejo tiles. Circolo Popolare, Ave Mario, Gloria and Bancone are also ££."
   - q: "Is Sky Garden free?"
-    a: "Entry to the garden itself is free with a booked time slot, released on a rolling window and taken quickly. The restaurants inside it are not free and are booked separately."
+    a: "Entry to the garden itself is free with a booked time slot. Free tickets are released weekly, up to three weeks ahead. The restaurants inside it are not free and are booked separately."
   - q: "Do these restaurants serve good food?"
     a: "Some do and some do not, and this page ranks the room, not the kitchen. Spring at Somerset House and Sessions Arts Club are cited as often for the cooking as the setting. The Ivy Chelsea Garden is a chain, and Sky Garden is a viewing platform with restaurants in it."
   - q: "How far ahead do I need to book?"
-    a: "Sessions Arts Club runs months out. Bacchanalia, Sketch, Bob Bob Ricard, NoMad London, Spring and Isabel are weeks. Bar Douro, Sucre, Tattu, Dalloway Terrace and The Ivy Chelsea Garden are usually days. Sky Garden needs a free timed slot booked in advance even if you are not eating."
+    a: "Sessions Arts Club runs months out. Bacchanalia, Sketch, Bob Bob Ricard, NoMad London, Spring and Isabel are weeks. Bar Douro, Sucre, Tattu, Dalloway Terrace and The Ivy Chelsea Garden are usually days; The Ivy Chelsea Garden takes bookings by phone only. Sky Garden needs a free timed slot booked in advance even if you are not eating."
 ---
 
 > 📌 **The short version.**
@@ -56,7 +57,7 @@ faq:
 | If you are near… | Where to go |
 | --- | --- |
 | **Mayfair** | Bacchanalia, Sketch, Brasserie of Light, Isabel |
-| **Fitzrovia & Tottenham Court Road** | Circolo Popolare, Tattu |
+| **Fitzrovia & Tottenham Court Road** | Circolo Popolare, Tattu (rooftop on Denmark Street) |
 | **Covent Garden & the Strand** | Ave Mario, NoMad London, Spring, Bancone |
 | **Soho** | Bob Bob Ricard, Sucre |
 | **Shoreditch & Clerkenwell** | Gloria, Sessions Arts Club |
@@ -83,7 +84,7 @@ No award exists for a restaurant interior, so this is agreement rather than a wi
 
 A Greco-Roman fantasy on Mount Street: marble sculptures by Damien Hirst, hand-painted ceiling murals by Gary Myatt and an interior by Martin Brudnizki.
 
-The cooking is Greek and southern Italian: grilled fish, mezze, pasta.
+The cooking is Greek and Mediterranean: grilled Greek sausage, salmon tartare, chicken cacciatore and a tiramisu the restaurant calls renowned. **A two-course £39 set menu runs Monday to Friday, 12pm to 4.30pm (groups of up to six), the cheapest way in.** Open from 12pm daily, to 12.30am Monday to Saturday and midnight on Sunday.
 
 ### Sketch, Mayfair
 
@@ -94,18 +95,18 @@ The cooking is Greek and southern Italian: grilled fish, mezze, pasta.
 
 **Sketch is several rooms**, in a Georgian townhouse at **9 Conduit Street, W1S 2XG**. Book the room you have seen a photograph of, not the address.
 
-- **The Gallery** is the room people mean, and **it is no longer pink**: the pink velvet and David Shrigley drawings were replaced in 2022 by India Mahdavi's yellow-and-copper redesign around artworks by Yinka Shonibare, though many photographs online show the old version. It serves **afternoon tea and dinner**; afternoon tea is the easiest booking and the cheapest way in.
-- **The Glade** is the room in the photograph above: a woodland painted across every wall, with bottles on floating wooden shelves. Breakfast, lunch and afternoon tea by day, a bar at night.
-- **The Parlour** is the casual one, open all day.
-- **The Lecture Room & Library** is Pierre Gagnaire's fine-dining room, with **three Michelin stars** in the 2026 guide, a tasting menu at a much higher price and a booking that needs months.
-- **The East Bar** at the back is a small round room under a domed ceiling, beside the pods.
+- **The Gallery** is the room people mean, and **it is no longer pink**: the pink velvet and David Shrigley drawings were replaced in 2022 by India Mahdavi's yellow-and-copper redesign around artworks by Yinka Shonibare, though many photographs online show the old version. It serves **afternoon tea** (from 12pm Monday to Thursday, 11am Friday to Sunday) **and dinner** (from 5.30pm); afternoon tea is the easiest booking and the cheapest way in.
+- **The Glade** is the room in the photograph above: a woodland painted across every wall, with bottles on floating wooden shelves. Breakfast from 8am (9am at weekends), lunch or afternoon tea from 12pm to 3pm, and a bar in the evening.
+- **The Parlour** is the casual one, open 9am to 6pm every day, then a bar.
+- **The Lecture Room & Library** is Pierre Gagnaire's fine-dining room, with **three Michelin stars** in the 2026 guide, a tasting menu at a much higher price and a booking that needs months. It serves lunch on Friday and Saturday and dinner Tuesday to Saturday.
+- **The East Bar & Pods** is open Thursday to Saturday from 6pm to 2am, walk-in only with priority to diners.
 
 ![The Gallery at Sketch since its 2022 redesign, long yellow velvet banquettes and white-clothed tables under a gilded ceiling, with artworks on copper-coloured walls](../../assets/articles/most-instagrammable-restaurants-london/sketch-gallery.jpg)
 *The Gallery, at Sketch.*
 
-**The lavatories** are egg-shaped pods in an atrium up the staircase from the Gallery, under a stained-glass dome, with birdsong playing.
+**The lavatories** are egg-shaped pods in an atrium up the staircase from the Gallery, under a stained-glass dome.
 
-> 💡 **The pods are free.** You do not need a booking, a table or a drink to walk up and photograph them.
+> 💡 **The pods belong to the East Bar.** Sketch lists "East Bar & Pods" as open Thursday to Saturday evenings on a walk-in basis, with priority to diners.
 
 ![The white egg-shaped lavatory pods at Sketch under a ceiling of coloured glass panels, with a large paper-flower installation between them](../../assets/articles/most-instagrammable-restaurants-london/sketch-pods.jpg)
 *The lavatory pods, at Sketch.*
@@ -119,11 +120,9 @@ The cooking is Greek and southern Italian: grilled fish, mezze, pasta.
 
 Big Mamma's Sicilian room hangs fairy lights from a canopy of foliage over walls stacked floor to ceiling with bottles. It is ££ against ££££ for the other two most-cited rooms.
 
-**Order the truffle pasta**, finished tableside in a wheel of pecorino, or the **giant lemon meringue pie**, about the size of a football. Pizza and regional southern Italian otherwise. Portions are large.
+**Order the Gran Carbonara**, spaghetti served in a wheel of pecorino and meant for sharing, or the **lemon pie**, a lemon tart under Italian meringue. Neapolitan pizza and Sicilian cooking otherwise. It is open for lunch and dinner seven days a week.
 
-**It is loud.**
-
-**Book weeks ahead**; walk-ins queue. 40–41 Rathbone Place, W1T 1HX, three minutes from Tottenham Court Road. Its sibling **Ave Mario** in Covent Garden has a hall of mirrors and duomo-striped walls.
+**Book ahead**, though some tables are held for walk-ins. 40–41 Rathbone Place, W1T 1HX, three minutes from Tottenham Court Road. Its sibling **Ave Mario** in Covent Garden has a hall of mirrors and duomo-striped walls.
 
 ---
 
@@ -138,11 +137,11 @@ Big Mamma's Sicilian room hangs fairy lights from a canopy of foliage over walls
 ![The main hall at Ave Mario, black-and-white striped walls and arches under globe chandeliers, with red velvet booths and walls of bottles behind](../../assets/articles/most-instagrammable-restaurants-london/ave-mario-room.jpg)
 *The main hall at Ave Mario.*
 
-A Studio Kiki room with duomo-striped walls, a hall of mirrors and a bar holding 3,500 bottles. Same group as Circolo Popolare. The lavatories are a mirrored infinity room.
+A Florentine palazzo with six-metre ceilings, striped walls and a bar decorated with 3,500 bottles, with a retro 1980s room downstairs. Same group as Circolo Popolare.
 
-**Order the pasta here, not the pizza.** The **cacio e pepe**, finished in the cheese wheel, and the **carbonara**.
+**Order the Gran Carbonara**, served in a 4kg pecorino wheel, or the 35-day aged beef sirloin with salsa verde.
 
-**It has several rooms over two floors.** Ask for the main hall if the interior is why you are coming.
+**It has two floors.** The palazzo is the main room and the 1980s one is downstairs; ask for the one in the pictures when you book.
 
 **15 Henrietta Street, WC2E 8QG**, five minutes from Embankment. Books weeks ahead.
 
@@ -153,11 +152,11 @@ A Studio Kiki room with duomo-striped walls, a hall of mirrors and a bar holding
 ![Damien Hirst's crystal-covered Pegasus sculpture suspended above the dining room at Brasserie of Light, blue booths and yellow chairs below](../../assets/articles/most-instagrammable-restaurants-london/brasserie-of-light-pegasus.jpg)
 *The Pegasus, at Brasserie of Light.*
 
-Built around **a 24-foot crystal-encrusted Damien Hirst Pegasus**, in Art Deco mirror and brass inside Selfridges. Four sources name it and every one leads on the sculpture.
+Built around **a 24-foot crystal-encrusted Damien Hirst Pegasus** that soars over the diners, inside Selfridges. Four sources name it and every one leads on the sculpture.
 
-**The menu is brasserie classics**: a seafood counter with oysters and shellfish platters, **steak tartare**, **truffle chicken** and salads.
+**The menu is modern European**: six rock oysters with mignonette, **tuna tartare**, **lobster spaghetti** and **miso black cod**.
 
-**It is on the first floor of Selfridges** and keeps the store's hours.
+**It is open all day**: from 8am Monday to Friday and 9am at weekends, to 11.30pm Monday to Thursday, midnight Friday and Saturday and 10.30pm on Sunday.
 
 **A few days' notice is usually enough.** 400 Oxford Street, W1A 1AB, three minutes from Bond Street.
 
@@ -165,13 +164,13 @@ Built around **a 24-foot crystal-encrusted Damien Hirst Pegasus**, in Art Deco m
 
 *£££ · Bloomsbury · 2 min from Tottenham Court Road · Cited by 4 sources · book a few days ahead*
 
-A covered terrace at The Bloomsbury Hotel whose floral installation **changes with the season**, from wisteria in spring to dried autumn foliage. Check what is up before travelling for a specific photograph.
+A botanical terrace at The Bloomsbury Hotel whose installation **changes with the season**, from wisteria in spring to dried autumn foliage. Check what is up before travelling for a specific photograph; in December 2026 it is dressed for Christmas.
 
 ![Dalloway Terrace dressed in dried autumn foliage in copper, cream and gold across the walls and ceiling, with marble tables and rattan chairs](../../assets/articles/most-instagrammable-restaurants-london/dalloway-terrace-autumn.jpg)
 ![The same terrace in summer, green climbing plants and blue flowers on the walls over the same marble tables and rattan chairs](../../assets/articles/most-instagrammable-restaurants-london/dalloway-terrace-summer.jpg)
 *Dalloway Terrace, in two seasons.*
 
-**It is an all-day room.** Breakfast, then **afternoon tea**, then a short brasserie menu; the terrace is heated and covered.
+**It is an all-day room.** Open from 12pm Monday to Friday and 11am at weekends, to 11.30pm: lunch, **afternoon tea** and dinner of modern European cooking with British ingredients. The festive afternoon tea is £78 with a glass of champagne (December 2026).
 
 **Two minutes from Tottenham Court Road and about five from the [British Museum](/articles/british-museum-guide/).**
 
@@ -186,26 +185,22 @@ A covered terrace at The Bloomsbury Hotel whose floral installation **changes wi
 
 Big Mamma's 1970s Capri pastiche: hand-painted plates, a blossom tree in the middle of the room, and striped banquettes.
 
-**Order the carbonara**, made in a hollowed pecorino wheel at the table, and the **lemon meringue** for pudding.
+**Order the Mafaldine al Tartufo per due**, truffle pasta for two served in a giant pecorino wheel, and the **lemon pie**, topped with 15cm of meringue.
 
-**It is two different rooms on two floors.** The ground floor is the bright Capri room with the blossom tree; the basement is a darker 1970s room with a mirrored ceiling. Ask for the ground-floor room if you want the room in the pictures.
-
-54–56 Great Eastern Street, EC2A 3QR, eight minutes from Old Street. Books weeks ahead.
+**Book ahead**, though some tables are held for walk-ins. 54–56 Great Eastern Street, EC2A 3QR, eight minutes from Old Street. Books weeks ahead.
 
 ### Jacuzzi, Kensington
 
 *£££ · Kensington · 1 min from High Street Kensington · Cited by 3 sources · book weeks ahead*
 
-A four-floor Sicilian palazzo on Kensington High Street under a **retractable glass roof**, crammed with Roman statues, Murano glass chandeliers and greenery.
+A four-floor Italian palazzo on Kensington High Street, filled with Roman statues, Murano glass and greenery.
 
 ![The dining room at Jacuzzi, red curved booths and white tables around indoor trees, under Murano glass chandeliers hung with fairy lights](../../assets/articles/most-instagrammable-restaurants-london/jacuzzi-room.jpg)
 *The main room at Jacuzzi.*
 
-**Plan around the roof.** It opens in warm weather; otherwise it is a covered atrium. Ask when you book if the open roof is what you came for.
+**Order the pasta**: the mafaldine with fresh truffle, or the tagliarini with crab and lemon-thyme butter. The **Tigramisù** is the house tiramisu.
 
-**Order the seafood**: the raw bar and the fritto misto, or the pasta.
-
-**Also Big Mamma**, one of four rooms on this page from that group. **High Street Kensington**, one minute from the station.
+**Also Big Mamma**, one of four rooms on this page from that group. 94 Kensington High Street, one minute from High Street Kensington station. Tables are held for walk-ins.
 
 ### Sessions Arts Club, Clerkenwell
 
@@ -218,7 +213,7 @@ A four-floor Sicilian palazzo on Kensington High Street under a **retractable gl
 
 It is also one of the few here where the kitchen is cited as often as the interior.
 
-**The cooking is short, seasonal small plates** and the menu changes often, so there is no dish to name in advance.
+**The cooking is short, seasonal small plates** and the menu changes often, so there is no dish to name in advance. Lunch is Tuesday to Saturday from 12pm, Sunday lunch runs 12pm to 4.30pm and dinner is Monday to Saturday from 5.30pm.
 
 **Book months ahead.** The entrance is easy to miss from Clerkenwell Green. 24 Clerkenwell Green, EC1R 0NA, three minutes from Farringdon.
 
@@ -230,7 +225,7 @@ It is also one of the few here where the kitchen is cited as often as the interi
 
 **Four of the twenty-three rooms named by two or more sources belong to one group.**
 
-Big Mamma has six London sites. Ranked by how many of this page's sources name each:
+Big Mamma has seven London sites, Edmondo in the City having opened on 6 November 2026. Ranked by how many of this page's sources name each:
 
 | Room | Where | Named by |
 | --- | --- | --- |
@@ -240,47 +235,48 @@ Big Mamma has six London sites. Ranked by how many of this page's sources name e
 | **Jacuzzi** | Kensington | 3 sources |
 | **Carlotta** | Marylebone | 1 source |
 | **Barbarella** | Canary Wharf | *named by none of them* |
+| **Edmondo** | Bank | *named by none of them* |
 
-**Carlotta** on Marylebone High Street is the group's Italian-American room — plush, retro, red leather booths, pasta alla vodka and whole roasted fish. One source names it.
+**Carlotta** on Marylebone High Street is the group's Italian-American room, with a Rosso Levanto marble bar, a terrace and a velvet curtain at the door. Order the spaghetti and meatballs with 'nduja, the fettuccine alfredo with truffle for two or the sole meunière. One source names it.
 
 ![The dining room at Carlotta, deep red leather booths and small tables in front of ruched cream curtains, with framed boxing posters and photographs on the walls](../../assets/articles/most-instagrammable-restaurants-london/carlotta-room.jpg)
 *Carlotta, Marylebone.*
 
-**Barbarella** in Canary Wharf is a 1970s Italian fantasy that none of the seven guides name. It is listed here rather than ranked.
+**Barbarella** in Canary Wharf is a 1970s retro-futuristic fantasy of Cinecittà that none of the seven guides name, with a one-metre truffle spaghettone and a 1.2kg T-bone. It is listed here rather than ranked.
 
 ## By setting
 
-**Inside a building that was something else first.** Sessions Arts Club, an eighteenth-century courthouse. **NoMad London**, a three-storey glass atrium in the former Bow Street Magistrates Court, opposite the Royal Opera House and a working court until 2006. *££££ · Covent Garden · 3 min from Covent Garden · Cited by 2 sources.*
+**Inside a building that was something else first.** Sessions Arts Club, an eighteenth-century courthouse. **NoMad London**, a glass atrium in the former Bow Street Magistrates Court, opposite the Royal Opera House and a working court until 2006. *££££ · Covent Garden · 3 min from Covent Garden · Cited by 2 sources.*
 
 ![The glass-roofed atrium at NoMad London seen from an upper gallery, hanging lanterns and palms over the tables and a central bar](../../assets/articles/most-instagrammable-restaurants-london/nomad-london-atrium.jpg)
 *The atrium at NoMad London.*
 
-**Under glass.** **Petersham Nurseries** in Richmond serves lunch inside a working plant nursery, surrounded by what is for sale. *££££ · Richmond · 29 min from Richmond · Cited by 2 sources.*
+**Under glass.** **Petersham Nurseries** in Richmond has a greenhouse restaurant under a canopy of bougainvillea, vines and jasmine. It is closed Mondays, serves lunch Tuesday to Sunday and dinner Thursday to Saturday, and holds a Michelin Green Star. *££££ · Richmond · 29 min from Richmond · Cited by 2 sources.*
 
 ![Inside a glasshouse at Petersham Nurseries, a table made from a tree stump laden with pumpkins and heather, among hanging plants and potted flowers](../../assets/articles/most-instagrammable-restaurants-london/petersham-nurseries-glasshouse.jpg)
 *Inside the glasshouses at Petersham Nurseries.*
 
-**Winter Garden** at The Landmark sits under an eight-storey glass atrium with full-height palms — named by one source here, and better known for its afternoon tea. *££££ · Marylebone · 3 min from Marylebone.*
+**Winter Garden** at The Landmark sits under an eight-storey glass atrium with full-height palms — named by one source here, and better known for its afternoon tea. Breakfast is 7am to 11am, with walk-ins on weekdays and residents only at weekends. *££££ · Marylebone · 3 min from Marylebone.*
 
 ![The eight-storey glass-roofed atrium of the Landmark London, with full-grown palm trees rising above the tables](../../assets/articles/most-instagrammable-restaurants-london/winter-garden.jpg)
 *Winter Garden, at The Landmark.*
 
-**Rooms with a view.** **Seabird** on the South Bank is a rooftop with a long London panorama. *£££ · South Bank · 2 min from Southwark · Cited by 2 sources.*
+**Rooms with a view.** **Seabird** on the South Bank is a rooftop restaurant at The Hoxton Southwark with a long London panorama. It takes reservations for dining only; drinks reservations start from 9.30pm. *£££ · South Bank · 2 min from Southwark · Cited by 2 sources.*
 
 ![The rooftop dining room at Seabird, rattan chairs, palms and woven pendant lamps in front of floor-to-ceiling windows over the city](../../assets/articles/most-instagrammable-restaurants-london/seabird-room.jpg)
 *Seabird's rooftop dining room.*
 
-**[Sky Garden](/articles/sky-garden-guide/)** is a planted dome on top of 20 Fenchurch Street with restaurants inside it. **Entry to the garden is free with a booked timed slot**; the restaurants are separate and are not. *£££ · City of London · 3 min from Monument · Cited by 2 sources.*
+**[Sky Garden](/articles/sky-garden-guide/)** is a planted dome on top of 20 Fenchurch Street with restaurants inside it. **Entry to the garden is free with a booked timed slot**, released weekly up to three weeks ahead; the restaurants (Fenchurch and Darwin Brasserie) are separate and are not. *£££ · City of London · 3 min from Monument · Cited by 2 sources.*
 
 ![Terraced tropical planting inside the glass dome of Sky Garden, with visitors at the windows looking out over east London](../../assets/articles/most-instagrammable-restaurants-london/sky-garden.jpg)
 *The garden inside Sky Garden.*
 
-**Gardens at street level.** **The Ivy Chelsea Garden** has a walled garden behind the King's Road, dressed seasonally, with a conservatory for the months it is too cold to sit out. *£££ · Chelsea · 14 min from South Kensington · Cited by 2 sources.*
+**Gardens at street level.** **The Ivy Chelsea Garden** has a walled garden behind the King's Road with floral surroundings and al fresco tables. It opens from 8.30am and takes bookings by phone only. *£££ · Chelsea · 14 min from South Kensington · Cited by 2 sources.*
 
 ![The walled garden at The Ivy Chelsea Garden, café tables under a green scalloped umbrella surrounded by potted plants and climbers](../../assets/articles/most-instagrammable-restaurants-london/ivy-chelsea-garden.jpg)
 *The Ivy Chelsea Garden's walled garden.*
 
-**Basements.** **Sucre** in Soho is lit by cut-glass chandeliers over an open fire kitchen. *£££ · Soho · 5 min from Oxford Circus · Cited by 2 sources.*
+**Fire kitchens.** **Sucre** in Soho cooks Argentinian open-fire dishes in a restored 310-year-old building on Great Marlborough Street, under cut-glass chandeliers, with the Fierro bar downstairs. *£££ · Soho · 5 min from Oxford Circus · Cited by 2 sources.*
 
 ![The long dining room at Sucre, clusters of glass chandeliers over leather chairs and banquettes, with the open kitchen lit at the far end](../../assets/articles/most-instagrammable-restaurants-london/sucre-room.jpg)
 *Sucre's chandeliers.*
@@ -301,13 +297,13 @@ Big Mamma has six London sites. Ranked by how many of this page's sources name e
 ![The counter at Bar Douro, faced in blue-and-white azulejo tiles with leather bar stools, under a slatted ceiling with a tiled panel on the back wall](../../assets/articles/most-instagrammable-restaurants-london/bar-douro-counter.jpg)
 *The tiled counter at Bar Douro.*
 
-A narrow Portuguese counter, tiled floor to ceiling in hand-painted azulejos, under a slatted shack-like ceiling, at ££.
+A Portuguese counter in a railway arch, tiled floor to ceiling in azulejos, under a slatted shack-like ceiling, at ££.
 
-**Order the petiscos**: the **presunto**, the **bacalhau**, the **pastéis de nata** made on site, and a glass of something from the Douro.
+**Order the petiscos**: the **pataniscas de bacalhau** (salt cod fritters), the **bacalhau à brás**, the **presunto** from acorn-fed black pig, and a **pastel de nata** with cinnamon ice cream to finish.
 
-**You eat sitting at the counter**, so it suits two people, not a group.
+**Closed Mondays.** Kitchen hours are Tuesday to Friday 12pm to 3.15pm and 5pm to 10pm, Saturday 12pm to 10pm and Sunday 12pm to 9pm.
 
-**A few days' notice is enough.** It is in a railway arch off Southwark Bridge Road, five minutes from Borough.
+**A few days' notice is enough.** It is in Flat Iron Square off Southwark Bridge Road, five minutes from Borough.
 
 ---
 
@@ -325,16 +321,16 @@ Where the cooking does match the room: **Spring** at Somerset House, **Sessions 
 
 *££££ · Somerset House · 4 min from Temple · Cited by 2 sources · book weeks ahead*
 
-Skye Gyngell's dining room in the New Wing of Somerset House — a nineteenth-century drawing room in blonde wood and blush, under a porcelain petal installation by Valeria Nascimento.
+Skye Gyngell's dining room in the New Wing of Somerset House, with white columns and clusters of white globe lights.
 
 ![The dining room at Spring in Somerset House, white-clothed tables and tan leather chairs between white columns, under clusters of white globe lights](../../assets/articles/most-instagrammable-restaurants-london/spring-room.jpg)
 *Spring's dining room.*
 
-**The cooking is seasonal and Italian-influenced**, built around produce from a single Sussex farm, so the menu changes constantly.
+**The cooking is seasonal and produce-driven**, so the menu changes constantly. Lunch is Tuesday to Friday, 12pm to 2.30pm, and dinner Tuesday to Saturday, 5.30pm to 9.30pm.
 
-> 💡 **The Scratch menu is the way in.** An early-evening set menu made from the day's trimmings and surplus, served before the main service starts.
+> 💡 **The Scratch menu is the way in.** A three-course menu at £40 (December 2026) made from ingredients that would otherwise go to waste, served Tuesday to Saturday from 5.30pm to 6.15pm and limited to 30 guests a night.
 
-**Somerset House, Lancaster Place, WC2R 1LA**, four minutes from Temple — and the courtyard outside is free, with fountains in summer and a rink in winter.
+**Somerset House, Lancaster Place, WC2R 1LA**, four minutes from Temple. Somerset House is open to everyone from 8am to 11pm every day, so the courtyard outside is free to walk through.
 
 ---
 
@@ -344,12 +340,12 @@ Skye Gyngell's dining room in the New Wing of Somerset House — a nineteenth-ce
 
 Rooms carried by two sources each:
 
-- **Bob Bob Ricard**, Soho — booth-only Golden Age of Travel interior with a press-for-champagne button at every table. *££££ · 5 min from Piccadilly Circus.*
-- **Isabel**, Mayfair — a Beaux-Arts dining room off Albemarle Street, with a bar downstairs that runs late. *££££ · 4 min from Green Park.*
-- **Tattu**, Fitzrovia — a Joyce Wang Studio room built as a Chinese courtyard around a full-size cherry blossom tree. The only venue here named by two editorial sources and no blog. *£££ · 3 min from Tottenham Court Road.*
-- **Joia**, Battersea — Portuguese cooking high in the Art'otel with floor-to-ceiling glass. *££££ · 2 min from Battersea Power Station.*
-- **Bancone**, Covent Garden — golden light over curved marble pasta counters. *££ · 3 min from Charing Cross.*
-- **Sticks'n'Sushi**, Battersea — Danish-Japanese. *£££ · 2 min from Battersea Power Station.*
+- **Bob Bob Ricard**, Soho — an all-booth restaurant with a press-for-champagne button at every table. Reservations are for full meals only. *££££ · 5 min from Piccadilly Circus.*
+- **Isabel**, Mayfair — Latin and Mediterranean cooking in a 1905 Beaux-Arts building on Albemarle Street, with a bar open from 12pm to 3am. *££££ · 4 min from Green Park.*
+- **Tattu**, Denmark Street rooftop — a room inspired by the traditional Chinese courtyard house, with cherry blossom trees over the tables. Open from 12pm daily. The only venue here named by two editorial sources and no blog. *£££ · 3 min from Tottenham Court Road.*
+- **Joia**, Battersea — modern Portuguese cooking by Henrique Sá Pessoa on the 15th floor of the art'otel, overlooking Battersea Power Station. Dinner is Monday to Saturday; lunch is Thursday to Saturday. *££££ · 2 min from Battersea Power Station.*
+- **Bancone**, Covent Garden — hand-made fresh pasta at curved marble counters; a Michelin Bib Gourmand every year from 2020 to 2026. *££ · 3 min from Charing Cross.*
+- **Sticks'n'Sushi**, Battersea — Danish-Japanese, at 6 Electric Boulevard, outside the south entrance of Battersea Power Station. *£££ · 2 min from Battersea Power Station.*
 
 ![The press-for-champagne button in a brass plate on a marble wall at Bob Bob Ricard, with a hand holding a glass of rosé champagne beside it](../../assets/articles/most-instagrammable-restaurants-london/bob-bob-ricard-champagne-button.jpg)
 *The press-for-champagne button, at Bob Bob Ricard.*
@@ -374,6 +370,6 @@ Two other guides are worth reading alongside this one: [unusual restaurants](/ar
 
 ## What to know
 
-**Seasonal rooms change.** Dalloway Terrace and The Ivy Chelsea Garden are dressed to the season.
+**Seasonal rooms change.** Dalloway Terrace changes its installation with the season; in December 2026 it is dressed for Christmas.
 
 **One room, several rooms.** At Sketch, the Gallery, the Lecture Room and the lavatory pods are all "Sketch" to a source.
