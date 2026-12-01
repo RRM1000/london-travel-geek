@@ -106,9 +106,9 @@ Picks for each of the main areas, with the price band from our hotel guides:
 
 **By coach.** Long-distance coaches use Victoria Coach Station on Buckingham Palace Road, which has pay lockers and a luggage office. Coaches are the cheapest way between cities: National Express to Bath is from £5.40 one way, against 1h15 by train from Paddington.
 
-![The purple upholstered interior of a Heathrow Express carriage, with a screen showing London Paddington as the next stop](../../assets/articles/london-travel-guide/heathrow-express-interior.jpg)
+![An Elizabeth line train at the platform at Tottenham Court Road, with glass platform doors along a long, curved, pale-tiled tunnel and purple roundel signs](../../assets/articles/london-travel-guide/elizabeth-line-tottenham-court-road.jpg)
 
-*Inside a Heathrow Express train. Photo: [Mx. Granger](https://commons.wikimedia.org/wiki/File:Heathrow_Express_train_interior.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
+*The Elizabeth line at Tottenham Court Road. Photo: [ShoreditchHighStreet](https://commons.wikimedia.org/wiki/File:Eastbound_Elizabeth_line_platform_Tottenham_Court_Road.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 Arriving early or leaving late, use [luggage storage](/articles/luggage-storage-london/) at the main stations. If you're only changing planes at Heathrow, [a Heathrow layover](/articles/heathrow-layover-london/) says when it's worth going into town.
 
