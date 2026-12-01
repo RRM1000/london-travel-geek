@@ -10,6 +10,7 @@ heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-09-09
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -18,25 +19,25 @@ tags: [restaurants, Japanese restaurants, sushi, ramen, omakase, dining]
 draft: false
 faq:
   - q: "What is the best Japanese restaurant in London?"
-    a: "Depends on the format. Sushi Tetsu in Clerkenwell has seven seats and sells out within minutes of release. The Araki in Mayfair is around £310. Sushi Atelier in Fitzrovia is the value counter, named by three sources."
+    a: "Depends on the format. Sushi Tetsu in Clerkenwell has seven seats. The Araki in Mayfair is £310 a head. Sushi Atelier in Fitzrovia is the value counter, named by three sources."
   - q: "How much does omakase cost in London?"
-    a: "From about £60 at Sushi Atelier to around £310 at The Araki. Sushi Kanesaka inside 45 Park Lane and Sushi Tetsu sit between. Omakase means the chef chooses."
+    a: "The Araki's omakase is £310 a head (December 2026). Sushi Atelier runs a one-hour omakase on Tuesday to Friday evenings at 6pm. Sushi Kanesaka inside 45 Park Lane and Sushi Tetsu are the other counters. Omakase means the chef chooses."
   - q: "Where can I eat Japanese food in London cheaply?"
-    a: "Jin Kichi in Hampstead does charcoal yakitori. Marugame Udon is a canteen where you watch the noodles being cut, and Tonkotsu does ramen across London. The ramen and udon come in under £20."
+    a: "Jin Kichi in Hampstead does charcoal yakitori. Marugame Udon is a canteen with bowls from £4.95, Tonkotsu has a weekday set lunch at £10.50 and Koya Ko's udon starts at £9.80 (December 2026)."
   - q: "What is the difference between izakaya and a sushi restaurant?"
-    a: "An izakaya is a Japanese pub: small plates and grilled skewers, ordered across the table. Zuma and Roka are the London examples here. A sushi counter is a fixed progression served by one chef in front of you."
+    a: "An izakaya is a Japanese pub: small plates and grilled skewers, ordered across the table. Zuma, Roka and The Aubrey are the London examples here. A sushi counter is a fixed progression served by one chef in front of you."
   - q: "Do I need to book Japanese restaurants in London?"
-    a: "For any omakase counter, yes, and often weeks ahead — Sushi Tetsu releases tables in batches and they go in minutes. Ramen shops and Marugame are walk-in."
+    a: "For any omakase counter, yes. Sushi Atelier, Umu, Zuma and Roka take online bookings too. Monohon and Kanada-Ya's St Giles shop take no bookings, and Marugame is a walk-in canteen; Tonkotsu and Kanada-Ya's Piccadilly shop take bookings."
 ---
 
 Japanese food in London splits by **format**, not by price. A seven-seat sushi counter, a charcoal yakitori grill, an izakaya built for drinking and a ramen shop are four different evenings.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Dinings SW3** in Chelsea (five sources), izakaya-scale plates and a courtyard. It books weeks ahead.
-> - **The hardest seat:** **Sushi Tetsu** in Clerkenwell has seven seats, and its booking windows sell out within minutes.
-> - **The value omakase:** **Sushi Atelier** in Fitzrovia, from about £60. Closed Sunday and Monday, and it books weeks ahead.
-> - **Robata grill:** **Roka** in Fitzrovia, where the black cod comes on a hoba leaf, and **Zuma** in Knightsbridge. Both book weeks ahead.
-> - **Kaiseki and yakitori:** **Umu** in Mayfair, one Michelin star and closed Sunday, and **Jin Kichi** in Hampstead, closed Monday. Book both weeks ahead.
+> - **The most cited:** **Dinings SW3** in Chelsea (five sources), izakaya-scale plates and a garden terrace. Book a table on its site.
+> - **The smallest room:** **Sushi Tetsu** in Clerkenwell has seven seats.
+> - **The value omakase:** **Sushi Atelier** in Fitzrovia, named by three sources. A one-hour omakase runs Tuesday to Friday at 6pm. Closed Sunday and Monday.
+> - **Robata grill:** **Roka** in Fitzrovia, where the robata sits at the heart of the room, and **Zuma** in Knightsbridge, where the black cod comes wrapped in a hoba leaf.
+> - **Kaiseki and yakitori:** **Umu** in Mayfair, one Michelin star and closed Sunday, and **Jin Kichi** in Hampstead, closed Monday. Book both.
 > - **Sushi and ramen:** each has its own guide: [the best sushi restaurants](/articles/best-sushi-restaurants-london/) and [the best ramen](/articles/best-ramen-london/).
 
 > 📊 **The evidence behind this guide.**
@@ -50,7 +51,7 @@ Japanese food in London splits by **format**, not by price. A seven-seat sushi c
 | --- | --- |
 | **Mayfair & Green Park** | The Araki, Sushi Kanesaka, Umu, Nobu Old Park Lane |
 | **Knightsbridge** | Zuma, The Aubrey |
-| **Fitzrovia & Marylebone** | Roka, Sushi Atelier, Nobu Portman Square, TOKii |
+| **Fitzrovia** | Roka, Sushi Atelier |
 | **Clerkenwell** | Sushi Tetsu |
 | **Soho & Piccadilly** | Engawa |
 | **Chelsea & Kensington** | Dinings SW3, Akira at Japan House |
@@ -73,11 +74,11 @@ Omakase means the chef chooses: you sit at the counter and courses arrive in seq
 
 *££££ · seven seats, two people running it* · Cited by 3 sources
 
-**Seven seats at a pale hinoki counter in a Clerkenwell alley**, run by Toru Takahashi and his wife Harumi, and only them. He cures, cuts and serves; she runs the room.
+**Seven seats at a counter in Jerusalem Passage, Clerkenwell**, run by Toru Takahashi and his wife Harumi. He prepares the sushi; she hosts.
 
-Edomae omakase: nigiri served one piece at a time, the rice at body temperature, the fish aged to Takahashi's timing. He tells you what each piece is and when to eat it.
+Edomae omakase: nigiri served piece by piece, in the style of Tokyo's old sushi houses.
 
-**Booking opens in windows and sells out within minutes**, so set a reminder. ££££, and there is no walk-in list.
+**Reservations are online through SevenRooms.** ££££.
 
 ![The plain frontage of Sushi Tetsu in Clerkenwell](../../assets/articles/best-japanese-restaurants-london/sushi-tetsu.jpg)
 *Sushi Tetsu, Clerkenwell. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/7670311580), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -88,27 +89,27 @@ Edomae omakase: nigiri served one piece at a time, the rice at body temperature,
 
 *The Araki.*
 
-*££££ · around £310 · two sittings a night* · Cited by 2 sources
+*££££ · £310 a head · two sittings a night* · Cited by 2 sources
 
-**A no-choice menu at around £310**, served in two sittings a night to a handful of people.
+**One omakase menu at £310 a head (December 2026)**, served at a nine-seat counter in two sittings, 6pm and 8.30pm.
 
-Edomae sushi: nigiri only, aged and cured to the chef's timing, served piece by piece across a counter with no substitutions and no à la carte.
+Mitsuhiro Araki ran a three-Michelin-star restaurant in Ginza, Tokyo, before opening here in 2015. The sushi is Edomae, the Tokyo style, served at the chef's counter with no à la carte. Tell the restaurant about dietary restrictions when you book; there is no meat and no alternative menu.
 
-**Tuesday to Saturday only, two sittings a night, closed Sunday and Monday, and it books months ahead.** ££££.
+**Dinner Tuesday to Saturday, closed Sunday and Monday.** Lunch is offered to parties of four or more. ££££.
 
 ### Sushi Kanesaka, Mayfair
 
-*££££ · 45 Park Lane · thirteen covers · One Michelin star, 2026 guide* · Cited by 4 sources
+*££££ · 45 Park Lane · One Michelin star, 2026 guide* · Cited by 4 sources
 
-**Thirteen covers inside 45 Park Lane** — nine at the counter, four in a private room — doing **omakase only**, brought over from the Tokyo original, which opened here in July 2023.
+**Chef Shinji Kanesaka's London outpost, in a hidden first-floor room at 45 Park Lane**, doing **omakase only**.
 
 ![The hinoki counter at Sushi Kanesaka, laid with red lacquer trays](../../assets/articles/best-japanese-restaurants-london/sushi-kanesaka.jpg)
 
 *The counter at Sushi Kanesaka.*
 
-**No à la carte.** The chef sets the sequence and the pace: nigiri on fish flown in and aged on site, rice seasoned to the Tokyo house style, served one piece at a time across the hinoki counter.
+**No à la carte.** The menu runs to around eighteen pieces: nigiri, with dishes such as steamed abalone or grilled Kobe beef between them. Much of the seafood is from European waters and the rice is from Yamagata. The counter is a single piece of hinoki cypress.
 
-**££££, closed Sunday and Monday, and it books weeks ahead.** Ask for the nine counter seats rather than the four-seat private room.
+**££££, dinner Tuesday to Saturday, closed Sunday and Monday.** The restaurant takes its own bookings.
 
 ### Sushi Atelier, Fitzrovia
 
@@ -116,13 +117,13 @@ Edomae sushi: nigiri only, aged and cured to the chef's timing, served piece by 
 
 *Sushi Atelier 🇯🇵🍣.*
 
-*£££ · 7 min from Oxford Circus · the value pick* · Cited by 3 sources
+*£££ · 114 Great Portland Street · the value pick* · Cited by 3 sources
 
-**Omakase from about £60, named by three sources for its value** — the same counter format as the Mayfair rooms at a fraction of the price.
+**Omakase at a sushi counter, named by three sources for its value** — the same counter format as the Mayfair rooms, with an à la carte menu alongside.
 
-Omakase nigiri with the rice at body temperature and a chef who talks you through each piece. There is an à la carte if you want to spend less.
+A one-hour omakase runs Tuesday to Friday at 6pm, served piece by piece at the counter. The à la carte has nigiri topped with ponzu jelly, rolls filled with yellowtail and truffle mayonnaise, sashimi and ceviche.
 
-**£££, closed Sunday and Monday, book weeks ahead.** Seven minutes from Oxford Circus.
+**£££. Open Tuesday to Saturday, closed Sunday and Monday.** Book on its site, or phone 020 7636 4455. A short walk from Oxford Circus.
 
 ### Kurisu Omakase, Brixton
 
@@ -132,11 +133,11 @@ Omakase nigiri with the rice at body temperature and a chef who talks you throug
 
 *££££ · eighteen courses* · Cited by 1 source
 
-**Eighteen courses in Brixton**, where chef Chris Restrepo runs Japanese technique through his Thai-Colombian background.
+**Eighteen courses in Brixton**, where chef Chris Restrepo runs Japanese technique through his Thai-Colombian background. It is held inside Ichiban Sushi, the neighbourhood restaurant on Atlantic Road.
 
-The structure is omakase but the seasoning is not: Japanese cures and knife work meeting South American and Thai flavours, served to a small counter.
+The structure is omakase but the seasoning is not: Japanese cooking meeting Thai and Colombian flavours, served at an eight-person counter.
 
-**££££, open Tuesday to Friday only** — closed Saturday, Sunday and Monday — and it books weeks ahead.
+**££££, and you reserve through its SevenRooms page.**
 
 ---
 
@@ -152,7 +153,7 @@ The structure is omakase but the seasoning is not: Japanese cures and knife work
 
 Kaiseki follows a set order of preparations — raw, simmered, grilled, steamed — built around what is in season. Expect charcoal-grilled fish, dashi and vegetables.
 
-**££££, closed Sunday, and it books weeks ahead.** Seven minutes from Green Park.
+**££££, closed Sunday.** Lunch Tuesday to Saturday, dinner Monday to Saturday. Book on its site; walk-in space is limited. Seven minutes from Green Park.
 
 ![The wooden frontage and doorway of Umu in Mayfair](../../assets/articles/best-japanese-restaurants-london/umu.jpg)
 *Umu, Mayfair. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2570835137), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -163,27 +164,27 @@ Kaiseki follows a set order of preparations — raw, simmered, grilled, steamed 
 
 *Engawa.*
 
-*££££ · 2 min from Piccadilly Circus* · Cited by 2 sources
+*£££ · Ham Yard, Soho · courses from £38* · Cited by 2 sources
 
-**Built around certified Kobe beef**, with sushi and sashimi alongside.
+**Built around wagyu**, with sushi and sashimi alongside, in a 29-seat room in Ham Yard.
 
-Kobe is served several ways across a set menu: seared on a hot stone at the table, as sukiyaki, and in sushi.
+A5 wagyu sirloin comes on a hot stone or a plate, from £80; A5 Kobe sirloin is from £160; wagyu sukiyaki is from £44. Set courses start at £38 for the Sakura course and £115 for the Kuromatsu, which adds wagyu steak (December 2026).
 
-**££££, closed Monday, books weeks ahead.** Two minutes from Piccadilly Circus.
+**Closed Monday.** Book on its site. Two minutes from Piccadilly Circus.
 
 ### Dinings SW3, Chelsea
 
-*££££ · izakaya plates and a courtyard* · Cited by 5 sources
+*££££ · izakaya plates and a garden terrace* · Cited by 5 sources
 
-**The most-cited Japanese room in this guide, with five sources** — izakaya-scale plates with sushi-counter finish, and **a courtyard**.
+**The most-cited Japanese room in this guide, with five sources** — izakaya-scale plates with sushi-counter finish, a sushi counter, and **a garden terrace**.
 
 ![The courtyard at Dinings SW3, tables under white parasols against a screen of bamboo](../../assets/articles/best-japanese-restaurants-london/dinings-sw3.jpg)
 
 *The courtyard at Dinings SW3.*
 
-The format is small plates rather than a set sequence: **tar tar chips** (spicy tuna on crisp discs), seared scallops, black cod, and nigiri from the same kitchen.
+The format is small plates rather than a set sequence: **tar-tar chips** (toro tuna, salmon or seared wagyu on a crisp disc, £7 to £7.50 a piece), grilled hand-dived scallop, amazake-marinated black cod at £40, and nigiri from the same kitchen (December 2026).
 
-**££££ and it books weeks ahead.** Ask for the courtyard in summer.
+**££££.** Lunch Wednesday to Sunday, dinner daily, card only, and a three-course £35 set lunch. The terrace is for the warmer months.
 
 ---
 
@@ -195,11 +196,11 @@ The Japanese pub format — small plates and grilled skewers, ordered across the
 
 *££££ · 5 min from Goodge Street* · Cited by 1 source
 
-**The robata grill sits in the middle of the room and everything comes off it.** Open since 2003, with every table arranged to look at the fire.
+**The robata grill sits at the heart of the room.** The first Roka opened here on Charlotte Street in 2004, with a flaming grill at its centre.
 
-The signature is **black cod on a hoba leaf**, grilled over charcoal and served on the leaf it cooked on. Around it, robata-grilled lamb, skewers and a sushi counter, ordered as small plates across the table.
+The black cod is marinated in yuzu miso (£39.50 in December 2026). Around it, robata lamb cutlets with Korean spices, angus beef fillet and a sushi and sashimi menu, ordered as small plates across the table.
 
-**££££ and it books weeks ahead.** Five minutes from Goodge Street. Ask for a counter seat at the grill.
+**££££.** Book on its site. Five minutes from Goodge Street.
 
 ![The corner frontage of Roka on Charlotte Street](../../assets/articles/best-japanese-restaurants-london/roka.jpg)
 *Roka, Fitzrovia. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/3694773151), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -212,11 +213,11 @@ The signature is **black cod on a hoba leaf**, grilled over charcoal and served 
 
 *££££ · 2 min from Knightsbridge* · Cited by 2 sources
 
-Opened in 2002 as an **informal, izakaya-inspired Japanese restaurant** and since opened in cities worldwide.
+An **izakaya-inspired Japanese restaurant**, opened in London in 2008 by chef Rainer Becker and since opened in cities worldwide.
 
-Three kitchens work at once: **robata grill**, sushi counter and main kitchen, and the menu is built to be ordered across all three. The **miso-marinated black cod** and the robata-grilled lamb chops are the dishes to order.
+The room is arranged around an open kitchen with **sushi and robata counters**, and the menu is built to be ordered across both. The **black cod wrapped in hoba leaf** and the robata-grilled lamb chops (two chops, £34 in December 2026) are the dishes to order.
 
-**££££ and it books weeks ahead.** Two minutes from Knightsbridge. It is loud.
+**££££.** Book on its site; the bar takes walk-ins. Two minutes from Knightsbridge.
 
 ### The Aubrey, Knightsbridge
 
@@ -226,11 +227,11 @@ Three kitchens work at once: **robata grill**, sushi counter and main kitchen, a
 
 *££££ · inside the Mandarin Oriental* · Cited by 2 sources
 
-**A Ginza-style night out inside the Mandarin Oriental**, closer to a bar than a hotel dining room.
+**A Ginza-style night out inside the Mandarin Oriental**, closer to a late-night bar than a hotel dining room, with over 250 pieces of Japanese-inspired art on the walls.
 
-Izakaya plates and robata off the grill, alongside a cocktail and sake list. The **wagyu skewers** and the sushi are the food to order.
+Izakaya dishes served nightly alongside a cocktail and sake list, and a seven-course omakase on the menu.
 
-**££££ and it books weeks ahead.** Go late.
+**££££.** Dinner only, 5pm to 1am Sunday to Thursday and to 2am Friday and Saturday. Go late.
 
 ### Jin Kichi, Hampstead
 
@@ -240,7 +241,7 @@ Izakaya plates and robata off the grill, alongside a cocktail and sake list. The
 
 **Yakitori** is the order: skewers grilled over binchōtan charcoal, using the whole bird — thigh, skin, liver, heart, tail — rather than just breast. Sushi and sashimi alongside, and a short list of izakaya plates.
 
-**£££, closed Monday, and book weeks ahead** because it is small. Two minutes from Hampstead station.
+**£££. Open Tuesday to Sunday**, lunch and dinner, and closed Monday. Book, because it is small. Two minutes from Hampstead station.
 
 ![Salmon roe over grated daikon in a ceramic bowl](../../assets/articles/best-japanese-restaurants-london/jin-kichi.jpg)
 *Jin Kichi, Hampstead. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/3955871266), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -259,11 +260,11 @@ Izakaya plates and robata off the grill, alongside a cocktail and sake list. The
 
 *££££ · the original* · Cited by 2 sources
 
-The original London Nobu, **co-founded by Nobu Matsuhisa with Robert De Niro**.
+The original London Nobu, from **chef Nobu Matsuhisa and his business partner Robert De Niro**.
 
-**Black cod with miso** is the dish, marinated for three days and grilled until it flakes. Yellowtail with jalapeño and the new-style sashimi are the other originals.
+**Black cod with miso** is the dish (£55 in December 2026), marinated in Den miso for a few days, baked and finished under the salamander. Yellowtail with jalapeño (£29) and new-style sashimi are the other originals.
 
-**££££ and it books weeks ahead.** Old Park Lane is the first London room.
+**££££.** Book on its site.
 
 ### SUSHISAMBA, City of London and Covent Garden
 
@@ -273,11 +274,11 @@ The original London Nobu, **co-founded by Nobu Matsuhisa with Robert De Niro**.
 
 *££££ · 39th floor* · Cited by 2 sources
 
-**An orange tree growing through an open-air terrace on the 39th floor** of Heron Tower, reached by a glass lift up the outside of the building.
+**An orange tree sculpture on the west terrace of the 38th and 39th floors** of Heron Tower, reached by two panoramic glass lifts.
 
-Japanese-Peruvian-Brazilian cooking: **sushi and robata** alongside ceviche and churrasco skewers. Order across all of them.
+Japanese-Brazilian-Peruvian cooking: **sushi and robata** alongside seviche and Brazilian churrasco. Order across all of them.
 
-**££££ and it books weeks ahead.** Ask for a terrace table specifically. A second site on the Opera Terrace in Covent Garden runs along the east side of the market and looks over the piazza.
+**££££.** The Heron Tower site is open daily from midday to 1.30am. A second site on the Opera Terrace in Covent Garden runs along the east side of the market and looks over the piazza.
 
 ### Los Mochis, Notting Hill
 
@@ -289,9 +290,9 @@ Japanese-Peruvian-Brazilian cooking: **sushi and robata** alongside ceviche and 
 
 **Sashimi and maki on the same menu as ceviche, tiradito and tacos**, in Japanese-Mexican cooking.
 
-Order across the divide: **tuna tostadas**, sashimi dressed with chilli and lime, and tacos built with Japanese cures. The Notting Hill room is the original; a City rooftop site followed.
+The Notting Hill site has a rooftop terrace and an agaveria and lounge, and a six-seat omakase, Juno, tucked inside. A second site is on the 9th floor of 100 Liverpool Street in the City.
 
-**££££ and it books ahead**, particularly at weekends. Loud, and built for a night out rather than a quiet dinner.
+**££££.** Open daily; weekend breakfast from 9.30am on Saturday and Sunday. Book on its site.
 
 ---
 
@@ -307,11 +308,11 @@ The ramen shops are covered in full, by broth style and with prices and booking 
 
 *£ · no bookings* · Cited by 4 sources
 
-**Tonkotsu ramen** from a shop founded in Yukuhashi, Japan, in 2009. The St Giles High Street branch takes **no bookings**; the Piccadilly branch does.
+**Tonkotsu ramen** from a chain that began in Yukuhashi, Japan. The St Giles High Street branch takes **no bookings**; the Piccadilly branch does.
 
-Order the **tonkotsu ramen**: pork-bone broth boiled until it turns opaque, thin Hakata-style noodles cooked to your stated firmness, and chāshū on top. Ask for the noodles *barikata* if you like them firm.
+Order the **tonkotsu ramen**: pork-bone broth boiled for up to eighteen hours until creamy, thin noodles and chāshū on top.
 
-**£, walk-in only at St Giles.**
+**£, walk-in only at St Giles.** Open daily, to 10pm Sunday to Wednesday and 10.30pm Thursday to Saturday.
 
 ### Monohon Ramen, Old Street
 
@@ -325,7 +326,7 @@ Order the **tonkotsu ramen**: pork-bone broth boiled until it turns opaque, thin
 
 The core bowls are **shouyu tonkotsu** (soy seasoning in a creamy pork-bone soup) and a spicy version, with soupless **abura soba** and mazemen on the menu too.
 
-**£, walk-in only.** Old Street.
+**£, no reservations.** Old Street. Open Monday to Friday for lunch and dinner, and Saturday and Sunday for dinner only.
 
 ### Koya Ko, Hackney
 
@@ -335,11 +336,11 @@ The core bowls are **shouyu tonkotsu** (soy seasoning in a creamy pork-bone soup
 
 *£ · udon* · Cited by 2 sources
 
-**Hand-cut udon rather than ramen**, in a broth made to order.
+**Udon rather than ramen**, made fresh with dashi at the heart of the bowl.
 
-The udon is made in-house and cut by hand. The classic order is **kake udon**, hot dashi and nothing else. **Kamatama**, the raw-egg version, and a walnut miso are the two to try after it.
+The classic order is **kake udon**, plain noodles in fish or vegan dashi, at £9.80 (December 2026). The Kitsune (sweet tofu and spring onion) is £13.50 and the tempura prawn £14.90.
 
-**£, walk-in.** Koya Ko, at 10–12 Broadway Market Mews, is the casual sister of Koya's Soho and City restaurants, and has none of the Soho queue.
+**£.** Koya Ko, at 10–12 Broadway Market Mews, is the more casual, fast-paced little sister of Koya Soho and City, with room for standing while you eat. Open daily to 10pm.
 
 ### Cocoro, Bloomsbury
 
@@ -347,13 +348,13 @@ The udon is made in-house and cut by hand. The classic order is **kake udon**, h
 
 *Cocoro.*
 
-*££ · Japanese home cooking* · Cited by 2 sources
+*££ · Japanese, all-day menu* · Cited by 2 sources
 
-Neither sushi counter nor ramen shop: **everyday Japanese home cooking**.
+Neither sushi counter nor ramen shop: a broad **everyday Japanese menu** on Coptic Street.
 
-**Donburi and set meals** are the format: rice bowls topped with grilled fish, katsu or beef, with miso soup and pickles. Sushi, **sukiyaki** and **tonkotsu ramen** are on the menu too.
+**Donburi** are the core: rice bowls with chicken katsu at £15, teriyaki or char siu, served with miso soup. **Tonkotsu ramen** is £14.50, and there are sushi combos and izakaya plates too (December 2026).
 
-**££, walk-in.** Lunch sets are the cheapest way in.
+**££.** Open daily, 11.30am to 3pm and 5pm to 9.30pm. Book through its website.
 
 ---
 
@@ -361,32 +362,30 @@ Neither sushi counter nor ramen shop: **everyday Japanese home cooking**.
 
 ## Everyday and best value
 
-#### Under £15
+#### Cheap and quick (prices December 2026)
 
-* **Kanada-Ya**, Covent Garden — eighteen-hour tonkotsu ramen.
-* **Koya Ko**, Hackney — hand-cut udon on Broadway Market Mews.
-* **Marugame Udon** — a canteen where you walk the line watching the noodles being cut, under £12, with sites across London.
-* **Monohon** and **Tonkotsu** — ramen at around the same money.
+* **Kanada-Ya**, Covent Garden — tonkotsu ramen from a broth boiled for up to eighteen hours.
+* **Koya Ko**, Hackney — udon from £9.80 on Broadway Market Mews.
+* **Marugame Udon** — a canteen where you take a tray down the line and pick tempura from the bar, bowls from £4.95, with sites across London.
+* **Tonkotsu** — a weekday set lunch of a lunch-sized ramen or noodle salad and a lunch-sized side for £10.50, Monday to Friday until 5pm, excluding bank holidays.
+* **Monohon** — ramen with noodles made in house.
 
 #### Markets and food halls
 
-* **Seven Dials Market**, Covent Garden — Japanese counters in a two-floor food hall, for one dish without committing to a restaurant.
-* **Arcade Food Hall** at Centre Point and Battersea Power Station carries several Japanese and Japanese-adjacent counters, generally around £10–£14 a dish.
-* **Japan Centre**, Panton Street — a food shop as much as a restaurant, with a bento and onigiri counter and a Japanese supermarket behind it. For its other branches and the other Japanese grocers, see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
+* **Seven Dials Market**, Covent Garden — Sukoshi, a sushi counter, and Matchado, a matcha bar, among its 21 traders. Mainly walk-in.
+* **Japan Centre**, Panton Street — a Japanese food shop and supermarket by Leicester Square. For the other Japanese grocers, see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
 
 #### Worth the money rather than cheap
 
 * **Jin Kichi**, Hampstead — charcoal yakitori.
-* **Cocoro** — home-style set meals.
-* **Akira at Japan House**, Kensington — bento and donburi on produce sourced directly from Japan.
-* **Lunch sets** at the omakase counters cost a fraction of dinner.
+* **Cocoro** — donburi and ramen from £14.50.
+* **Akira at Japan House**, Kensington — an izakaya on the first floor, with a bento box at lunch. Closed Monday.
 
 ---
 
 ## What to know
 
-* **Book omakase weeks ahead.** Sushi Tetsu releases in batches; set a reminder.
-* **Lunch is cheaper** at most counters here, from the same kitchen.
+* **Book omakase.** The counters seat a handful of people.
 * **Izakaya is for sharing** and ordering in waves, not for a starter and a main.
 * **Cheap Japanese food in London means ramen and udon.**
 * **Service charge** is typically 12.5% and discretionary.
