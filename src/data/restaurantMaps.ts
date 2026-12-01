@@ -4040,7 +4040,7 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       latitude: 51.539809,
       longitude: -0.056976,
       type: "editorial",
-      articleAnchor: "#facing-heaven-hackney--sichuan",
+      articleAnchor: "#facing-heaven-hackney--chinese",
     },
     {
       name: "Jam Delish",
@@ -4070,7 +4070,7 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       latitude: 51.459907,
       longitude: -0.129859,
       type: "editorial",
-      articleAnchor: "#en-root-clapham-and-peckham--indian-and-east-african",
+      articleAnchor: "#en-root-clapham-and-peckham--indian",
     },
     {
       name: "Purezza",
@@ -4145,22 +4145,12 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
     {
       name: "Rasa",
       area: "Stoke Newington",
-      price: "£",
+      price: "££",
       station: "Stoke Newington",
       latitude: 51.562071,
       longitude: -0.076376,
       type: "editorial",
       articleAnchor: "#rasa-stoke-newington",
-    },
-    {
-      name: "Saravanaa Bhavan",
-      area: "Leicester Square",
-      price: "£",
-      station: "Leicester Square",
-      latitude: 51.510023,
-      longitude: -0.128658,
-      type: "editorial",
-      articleAnchor: "#saravanaa-bhavan-leicester-square",
     },
     {
       name: "Horn OK Please",

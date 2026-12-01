@@ -87,7 +87,7 @@ it, written out. What breaks a budget is buying six ticketed attractions at
 * Michael's Fish Bar, Leytonstone — the cheapest good chippy (cash only)
 * Horn OK Please and Gujarati Rasoi, Borough Market
 * Temple of Seitan — vegan fried chicken at chicken-shop prices
-* Diwana, Euston — an all-you-can-eat vegetarian thali, and **bring your own wine**
+* Diwana, Euston — an all-you-can-eat vegetarian buffet at £14.95, on Friday lunchtime and at weekends
 
 **Tips that actually save money**
 * **Markets beat restaurants.** Seven Dials, Borough and Old Spitalfields are all in the sightseeing core, and our [markets guide](/articles/best-london-markets/) covers which trade on which days. [Street food](/articles/best-street-food-london/), [sandwiches](/articles/best-sandwiches-london/) and [bakeries](/articles/best-bakeries-london/) are where the cheap eating actually is.
