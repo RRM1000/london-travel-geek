@@ -380,6 +380,63 @@ const heroSlides = [
     </div>
   </section>
 
+  <!-- ================================================== what's on -->
+  <!-- Links, not listings: the six weekly picks needed a fresh listings file for
+       every build, and the What's On pages already do that job in full. -->
+  <section class="section home-links" aria-label="What's on in London">
+    <div class="container">
+      <SectionHeading
+        eyebrow="What's on"
+        title="On in London"
+        description="Gigs, plays and exhibitions this week, the dates worth planning a trip around, and what costs nothing."
+      />
+      <ul class="home-links__list">
+        {whatsOnLinks.map((link) => (
+          <li>
+            <a class="home-link" href={link.href}>
+              <Image src={link.image} alt="" widths={[400, 640]} sizes="(max-width: 48rem) 100vw, 18rem" loading="lazy" />
+              <span class="home-link__body">
+                <span class="home-link__title">{link.title}<span aria-hidden="true"> →</span></span>
+                <span class="home-link__text">{link.text}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================================================ category rows -->
+  {featuredCategories.slice(0, 2).map((category) => (
+    <section class="section category-row" aria-label={category.label}>
+      <div class="container">
+        <SectionHeading
+          eyebrow="Browse by topic"
+          title={category.label}
+          description={`${category.count} guides.`}
+        />
+        <div class="grid grid--3">
+          {category.items.map((article) => (
+            <ArticleCard
+              label={article.data.category}
+              title={article.data.title}
+              description={article.data.description}
+              href={`/articles/${article.id}/`}
+              image={article.data.heroImage}
+              imageAlt={article.data.heroImageAlt}
+              tags={article.data.tags}
+            />
+          ))}
+        </div>
+        <p class="section__more">
+          <a href={categoryHref(category.label)}>
+            All {category.count} {category.label.toLowerCase()} guides<span aria-hidden="true"> →</span>
+          </a>
+        </p>
+      </div>
+    </section>
+  ))}
+
   <!-- ================================================== deals this week -->
   {weekDeals.length > 0 && (
     <section class="section home-deals" aria-label="London deals ending soon">
@@ -411,6 +468,68 @@ const heroSlides = [
       </script>
     </section>
   )}
+
+  <!-- ======================================= remaining category rows -->
+  {featuredCategories.slice(2).map((category) => (
+    <section class="section category-row" aria-label={category.label}>
+      <div class="container">
+        <SectionHeading
+          eyebrow="Browse by topic"
+          title={category.label}
+          description={`${category.count} guides.`}
+        />
+        <div class="grid grid--3">
+          {category.items.map((article) => (
+            <ArticleCard
+              label={article.data.category}
+              title={article.data.title}
+              description={article.data.description}
+              href={`/articles/${article.id}/`}
+              image={article.data.heroImage}
+              imageAlt={article.data.heroImageAlt}
+              tags={article.data.tags}
+            />
+          ))}
+        </div>
+        <p class="section__more">
+          <a href={categoryHref(category.label)}>
+            All {category.count} {category.label.toLowerCase()} guides<span aria-hidden="true"> →</span>
+          </a>
+        </p>
+      </div>
+    </section>
+  ))}
+
+  <!-- ======================================================== latest -->
+  <section id="articles" class="section">
+    <div class="container">
+      <SectionHeading
+        eyebrow="Plan with confidence"
+        title="Latest London guides"
+        description="The three most recent guides. Everything else is browsable by topic above."
+      />
+      <div class="grid grid--3">
+        {hasArticles ? (
+          latestArticles.slice(0, 3).map((article) => (
+            <ArticleCard
+              label={article.data.category}
+              title={article.data.title}
+              description={article.data.description}
+              href={`/articles/${article.id}/`}
+              image={article.data.heroImage}
+              imageAlt={article.data.heroImageAlt}
+              tags={article.data.tags}
+            />
+          ))
+        ) : (
+          Array.from({ length: 3 }).map(() => <ArticleCard empty />)
+        )}
+      </div>
+      <p class="section__more">
+        <a href="/guides/">Browse all guides<span aria-hidden="true"> →</span></a>
+      </p>
+    </div>
+  </section>
 
   <!-- ==================================================== start here -->
   <section class="section start-here">
@@ -507,94 +626,6 @@ const heroSlides = [
           </div>
         </a>
       </div>
-    </div>
-  </section>
-
-  <!-- ================================================== what's on -->
-  <!-- Links, not listings: the six weekly picks needed a fresh listings file for
-       every build, and the What's On pages already do that job in full. -->
-  <section class="section home-links" aria-label="What's on in London">
-    <div class="container">
-      <SectionHeading
-        eyebrow="What's on"
-        title="On in London"
-        description="Gigs, plays and exhibitions this week, the dates worth planning a trip around, and what costs nothing."
-      />
-      <ul class="home-links__list">
-        {whatsOnLinks.map((link) => (
-          <li>
-            <a class="home-link" href={link.href}>
-              <Image src={link.image} alt="" widths={[400, 640]} sizes="(max-width: 48rem) 100vw, 18rem" loading="lazy" />
-              <span class="home-link__body">
-                <span class="home-link__title">{link.title}<span aria-hidden="true"> →</span></span>
-                <span class="home-link__text">{link.text}</span>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-
-  <!-- ================================================ category rows -->
-  {featuredCategories.map((category) => (
-    <section class="section category-row" aria-label={category.label}>
-      <div class="container">
-        <SectionHeading
-          eyebrow="Browse by topic"
-          title={category.label}
-          description={`${category.count} guides.`}
-        />
-        <div class="grid grid--3">
-          {category.items.map((article) => (
-            <ArticleCard
-              label={article.data.category}
-              title={article.data.title}
-              description={article.data.description}
-              href={`/articles/${article.id}/`}
-              image={article.data.heroImage}
-              imageAlt={article.data.heroImageAlt}
-              tags={article.data.tags}
-            />
-          ))}
-        </div>
-        <p class="section__more">
-          <a href={categoryHref(category.label)}>
-            All {category.count} {category.label.toLowerCase()} guides<span aria-hidden="true"> →</span>
-          </a>
-        </p>
-      </div>
-    </section>
-  ))}
-
-  <!-- ======================================================== latest -->
-  <section id="articles" class="section">
-    <div class="container">
-      <SectionHeading
-        eyebrow="Plan with confidence"
-        title="Latest London guides"
-        description="The three most recent guides. Everything else is browsable by topic above."
-      />
-      <div class="grid grid--3">
-        {hasArticles ? (
-          latestArticles.slice(0, 3).map((article) => (
-            <ArticleCard
-              label={article.data.category}
-              title={article.data.title}
-              description={article.data.description}
-              href={`/articles/${article.id}/`}
-              image={article.data.heroImage}
-              imageAlt={article.data.heroImageAlt}
-              tags={article.data.tags}
-            />
-          ))
-        ) : (
-          Array.from({ length: 3 }).map(() => <ArticleCard empty />)
-        )}
-      </div>
-      <p class="section__more">
-        <a href="/guides/">Browse all guides<span aria-hidden="true"> →</span></a>
-      </p>
     </div>
   </section>
 
