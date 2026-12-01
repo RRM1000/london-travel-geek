@@ -1,7 +1,7 @@
 ---
 title: "Late-Night Eating in London: Where to Eat After Midnight"
 seoTitle: "Late Night Food London 2026: Open After Midnight"
-description: "A 24-hour caff with no front door, Whitechapel lamb chops and a fry-up forty floors up — where London feeds you late."
+description: "A caff open 24 hours since 1953, Whitechapel lamb chops and a fry-up forty floors up — where London feeds you late."
 heroImage: "../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg"
 heroImageAlt: "The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk"
 publishedAt: 2026-06-25
@@ -14,7 +14,7 @@ tags: [restaurants, late night, cheap eats, nightlife, dining]
 draft: false
 faq:
   - q: "Where can I eat after midnight in London?"
-    a: "Duck & Waffle in the City is open 24 hours, forty floors up. The Polo Bar opposite Liverpool Street has no front door, because it has traded around the clock since 1953. Tayyabs and Original Lahore Kebab House in Whitechapel both run late, as does Ranoush Juice on Edgware Road."
+    a: "Duck & Waffle in the City is open 24 hours, forty floors up. The Polo Bar opposite Liverpool Street has traded around the clock since 1953. Tayyabs and Original Lahore Kebab House in Whitechapel both run late, as does Ranoush Juice on Edgware Road."
   - q: "Is London good for late-night food?"
     a: "Most kitchens close by 10pm. The reliable late options cluster in the City, Whitechapel, Edgware Road, Chinatown and Dalston."
   - q: "Where can I eat cheaply late at night in London?"
@@ -29,7 +29,7 @@ Most London kitchens stop at 10pm, and by midnight the options narrow to a handf
 
 > 💡 **The Short Version.**
 > - **Any hour:** **Duck & Waffle**, open 24 hours and forty floors up.
-> - **No front door to shut:** **The Polo Bar**, trading 24 hours since 1953.
+> - **The 24-hour caff:** **The Polo Bar**, trading around the clock since 1953.
 > - **Lamb chops:** **Tayyabs** in Whitechapel, serving until 11.30pm.
 > - **A £10 shawarma:** **Ranoush** on Edgware Road.
 > - **Pizza by the slice:** **Voodoo Ray's**, until 2am on Fridays and Saturdays.
@@ -88,9 +88,9 @@ The signature dish — confit duck leg, fried duck egg and mustard maple syrup o
 
 ### Polo Bar, Liverpool Street
 
-*££ · no front door*
+*££ · open 24 hours*
 
-Open 24 hours since 1953, run by the same family, and **it has no front door**. On Christmas Day a sheet of plywood goes over the entrance.
+**Open 24 hours a day since 1953**, opposite Liverpool Street station.
 
 **This is the cheap 24-hour option**, four minutes from Duck & Waffle. A fry-up here costs a fraction of a plate forty floors up.
 
