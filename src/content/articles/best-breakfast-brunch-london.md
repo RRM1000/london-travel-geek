@@ -44,8 +44,8 @@ London does two breakfasts: the **Australian brunch** the city imported around 2
 > 📅 **Booking, at a glance.**
 > **Book weeks ahead:** Duck & Waffle (the window tables especially), Hide, Fallow, Akub.
 > **Book a few days ahead, and always for a weekend:** The Wolseley, Berners Tavern, Bistrotheque, Carmel, Mr Bao, The Laundry, Inis, Megan's.
-> **Bookable but rarely needed at breakfast:** Dishoom takes any party size before 6pm, and mornings barely queue. Caravan and The Good Egg both book online and both usually have a weekday morning table.
-> **Walk-in only — turn up and wait:** Granger & Co, Milk, The Table Café, Esters, Ginger & White, Kaffeine, Prufrock, WatchHouse, Beany Green, The Breakfast Club.
+> **Bookable but rarely needed at breakfast:** Dishoom takes any party size before 6pm, and mornings barely queue. Caravan and The Good Egg both book online and both usually have a weekday morning table. The Table Café books through its own site.
+> **Walk-in only — turn up and wait:** Granger & Co, Milk, Esters, Ginger & White, Kaffeine, Prufrock, WatchHouse, Beany Green, The Breakfast Club.
 > *The queue is the real cost at the walk-ins: Granger & Co before 10am or around 3pm gets you straight in, and Milk rarely runs past half an hour.*
 
 ## Where they are
@@ -307,28 +307,15 @@ The group's brunch menu has a **shakshouka (£16.40)**, **sweetcorn fritters wit
 
 ### The Table Café, Southwark
 
-*££ · 5 min from Southwark · no bookings · 2 sites* · Cited by 4 sources · #14 of 15 in Time Out's brunches and #25 of 25 in its breakfasts
+*££ · 5 min from Southwark · bookable · 2 sites* · Cited by 4 sources · #14 of 15 in Time Out's brunches and #25 of 25 in its breakfasts
 
 An independent on Southwark Street **since 2005**, using seasonal British ingredients. A second site is on Battersea Rise.
 
 The **Borough Full English** is the main dish, with eggs benedict variations, sweet and savoury waffles, pancakes and a vegan pancake stack. Its prices: **big breakfasts £11–13, breakfast bruschetta £9.50, pancakes and waffles £8–9.**
 
-**The terrace runs seven days and takes no bookings.**
+**Southwark opens 8am to 4pm Monday to Friday and 9am to 4pm at weekends, and both sites take bookings** ([book a table](https://thetablecafe.com/book/)).
 
 ![A full English breakfast of fried eggs, sausage, bacon, beans, grilled tomato and a field mushroom](../../assets/articles/best-breakfast-brunch-london/the-table-full-english.jpg)
-
-### Hawksmoor, several sites
-
-*£££ · a separate breakfast menu · 7 London sites*
-
-The steakhouse group's full English is made from its own butchery.
-
-**Breakfast for two is £36** and arrives as a shared spread: a **smoked bacon chop**, sausages, black pudding, **short-rib bubble and squeak**, **grilled bone marrow**, trotter baked beans, fried eggs, grilled mushrooms, roast tomatoes, **HP gravy** and unlimited toast.
-
-> ⚠️ **Breakfast is not served at every branch, or every day.** Guildhall has run it on weekdays and Air Street on Saturdays, but the schedule moves. Check the specific site ([book a table](https://www.opentable.com/booking/experiences-availability?rid=11335&restref=11335&experienceId=682033)) before travelling for it.
-
-![A Hawksmoor breakfast of fried eggs, black pudding, sausages, mushrooms and bone marrow in a cast iron pan](../../assets/articles/best-breakfast-brunch-london/hawksmoor-breakfast.jpg)
-*The breakfast for two. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/5652623969), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ---
 
@@ -550,13 +537,13 @@ The original Koya udon bar at **50 Frith Street**, open since 2010. Its breakfas
 
 The Burnt group's Poyser Street site is a **café, restaurant and working bakery under one railway arch**, with the bakery visible from the tables.
 
-The brunch menu includes a **crab and 'nduja herby omelette** with brown crab aioli and fried bread, and **aloo gobi fried eggs** under a coriander salsa. The bakery counter changes daily and runs to things like a **Welsh rarebit custard danish** and kimchi loaves. Coffee is **Climpson & Sons**.
+The brunch menu includes a **crab and 'nduja herby omelette** with brown crab aioli and fried bread, and **aloo gobi fried eggs** under a coriander salsa. The bakery counter changes daily, and the coffee is **Climpson & Sons**.
 
 ![A brunch plate of spiced scrambled eggs with roasted tomato halves and sautéed greens at Burnt Arches](../../assets/articles/best-breakfast-brunch-london/burnt-arches-brunch-plate.jpg)
 
 *Burnt Arches' spiced eggs.*
 
-**278 Poyser Street, E2. Closed Mondays**, open for coffee and brunch daily otherwise, with dinner four nights a week. The other Burnt sites are in Shepherd's Bush and inside RADA.
+**278 Poyser Street, E2. Closed Mondays.** Breakfast and brunch run 8am to 4pm Tuesday to Saturday and 9am to 4pm on Sunday, with dinner from 6pm to 11pm Thursday to Saturday ([book a table](https://booking.resdiary.com/widget/Standard/BurntPoyserStreet/69052)). The other Burnt sites are in Shepherd's Bush and inside RADA.
 
 ---
 
