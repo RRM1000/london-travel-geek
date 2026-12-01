@@ -330,11 +330,11 @@ A **glass-walled kitchen on Gerrard Street** where the xiao long bao are folded 
 
 *Xiao long bao.*
 
-**Xiao long bao folded to eighteen pleats behind glass** — the Taiwanese chain Ken Hom put in the New York Times' world top ten, and this was its first London site.
+**Xiao long bao folded to eighteen pleats behind glass** — the Taiwanese chain Ken Hom put in the New York Times' world top ten. It has five London sites: Covent Garden on Henrietta Street, Centre Point on St Giles Square, Canary Wharf in Crossrail Place, the fourth floor of Selfridges and, from 1 December 2026, King's Cross at 1 Lewis Cubitt Walk.
 
 The **xiao long bao** are the proposition: thin skins, hot soup inside, eaten with black vinegar and ginger. Truffle and crab versions cost more. Noodles and greens fill out the rest.
 
-**£££ and it books weeks ahead; walk-in queues are long at peak.** Centre Point is the larger of the two sites and has a bar lounge, which is where to wait.
+**£££. Book online for parties of six or seven, depending on the site; Din Tai Fung holds some tables for walk-ins,** who may wait. More in the [chain restaurants guide](/articles/best-chain-restaurants-london/).
 
 ---
 
