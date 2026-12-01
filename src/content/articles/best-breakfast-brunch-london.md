@@ -156,6 +156,10 @@ The **Fallow Full** — smoked bacon, black pudding, sausage, herbed mushrooms, 
 
 *££ · first floor of The Audley · Cited by 8 sources · #24 of 25 in Time Out's breakfasts*
 
+![The dining room at Mount St. Restaurant, with red chairs, a patterned marble floor and paintings on cream walls](../../assets/articles/best-breakfast-brunch-london/mount-st-restaurant.jpg)
+
+*The dining room at Mount St. Restaurant, The Audley. Photo: [Mount St. Restaurant](https://maps.google.com/maps/contrib/101199449016145885208) on Google Maps.*
+
 A first-floor dining room above The Audley pub at **41–43 Mount Street**, between Grosvenor Square and Hyde Park, hung with commissioned art. Executive chef **Jamie Shears** cooks London classics with produce from the restaurant's own farm, Durslade in Somerset.
 
 The **Full English** is £26.50. The rest of the menu runs from **Omelette Arnold Bennett** (£22.50), a **Stepney kipper** (£18) and a London rarebit (£14) to an **Oscietra caviar omelette** at £48.
@@ -176,6 +180,10 @@ The **Full English** (sausage, bacon, tomato, black pudding, baked beans and egg
 
 *££££ · hotel dining room · Cited by 4 sources*
 
+![Claridge's Restaurant, with green leather banquettes, tables laid in white and a large flower arrangement under art deco ceiling lights](../../assets/articles/best-breakfast-brunch-london/claridges-restaurant.jpg)
+
+*Claridge's Restaurant, Brook Street. Photo: [Claridge's Restaurant](https://maps.google.com/maps/contrib/110567896887175819927) on Google Maps.*
+
 Breakfast at the hotel is served in the Foyer & Reading Room, the jade-and-white dining room at the centre of Claridge's.
 
 The **English breakfast (£45)** is Cacklebean eggs any style with bacon, sausage, Stornoway black pudding, grilled tomato, baked beans and roasted mushroom, with pastries, toast, juice and tea or coffee. The **Japanese (£55)** is seared Scottish salmon, tamagoyaki, miso soup, natto and umeboshi. A la carte, the **omelette Arnold Bennett** is £32.
@@ -195,6 +203,10 @@ The breakfast menu has **French toast with vanilla and hazelnut chocolate (£18)
 ### Pavyllon, Mayfair
 
 *££££ · Four Seasons Park Lane · Cited by 4 sources*
+
+![Breakfast plates at Pavyllon: fried eggs with tomato, a pastry and a green dish on blue-rimmed plates](../../assets/articles/best-breakfast-brunch-london/pavyllon-breakfast.jpg)
+
+*Breakfast at Pavyllon, Four Seasons Park Lane. Photo: [Pavyllon London](https://maps.google.com/maps/contrib/113986683624224198964) on Google Maps.*
 
 **Yannick Alléno's** French restaurant inside the Four Seasons Hotel at Park Lane.
 
@@ -243,8 +255,9 @@ Coffee is **an exclusive roast with Assembly** in Brixton, with Plot Roasting al
 
 **No bookings**, and the queue moves: even at weekends you are unlikely to wait more than half an hour.
 
-![The frontage of Milk café in Balham with pavement tables](../../assets/articles/best-breakfast-brunch-london/milk.jpg)
-*Milk, Balham. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/28220076190), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+![A fried chicken burger topped with grated cheese on a tray at Milk](../../assets/articles/best-breakfast-brunch-london/milk-balham-burger.jpg)
+
+*A burger at Milk, Balham. Photo: [Isabella Bedingham](https://maps.google.com/maps/contrib/115716885523580646279) on Google Maps.*
 
 ### Beany Green, Little Venice
 
@@ -262,6 +275,10 @@ Walk-in; the terrace is first-come, and the indoor room is small.
 
 *££ · off Greek Street · Cited by 5 sources*
 
+![The pale wood dining room at Milk Beach Soho, with palms, rattan lamps and tall windows](../../assets/articles/best-breakfast-brunch-london/milk-beach-soho.jpg)
+
+*The dining room at Milk Beach, Soho. Photo: [Milk Beach Soho](https://maps.google.com/maps/contrib/103747054730397952673) on Google Maps.*
+
 A modern Australian restaurant down a passageway off Greek Street, in Ilona Rose House. Its coffee comes from Album Coffee Roasters, which the founders started in 2022.
 
 The **ricotta hotcakes with honeycomb butter and banana (£15)** are the sweet order. The savoury side has a chilli scramble with stracciatella on sourdough (£15), a Cornish crab scramble (£17.50) and Granny Elly's banana bread with coffee jam (£5).
@@ -271,6 +288,10 @@ The **ricotta hotcakes with honeycomb butter and banana (£15)** are the sweet o
 ### Peggy Jean, Richmond
 
 *££ · a barge on the Thames · Cited by 4 sources*
+
+![A brunch spread at Peggy Jean: smoked salmon on toast, eggs and avocado, juices and cocktails, with boats on the river behind](../../assets/articles/best-breakfast-brunch-london/peggy-jean-brunch.jpg)
+
+*Brunch at Peggy Jean, Richmond riverside. Photo: [Peggy Jean at Riverside Green](https://maps.google.com/maps/contrib/112782664284488851889) on Google Maps.*
 
 A restored barge at Riverside Green in Richmond, from the Daisy Green group that also runs Beany Green. It has a terrace on the water and is not suited to children without close supervision, because it sits on a working pontoon on tidal water.
 
@@ -334,9 +355,9 @@ Coffee is **Square Mile**, with a rotating guest espresso and filter.
 
 **23–25 Leather Lane**, with a coffee training school attached. Spacious, bright and functional.
 
-![The Leather Lane frontage of Prufrock Coffee, with red pavement tables outside and the counter visible through the window](../../assets/articles/best-breakfast-brunch-london/prufrock-coffee-leather-lane.jpg)
+![Two flat whites with latte art on a wooden table at Prufrock](../../assets/articles/best-breakfast-brunch-london/prufrock-flat-whites.jpg)
 
-*Prufrock's pavement tables.*
+*Flat whites at Prufrock, Leather Lane. Photo: [Johnny Horth](https://maps.google.com/maps/contrib/116609568970800715978) on Google Maps.*
 
 Food includes **veggie eggs benedict with soft poached eggs and bitter greens**, and a dense coconut and almond cake among the counter bakes.
 
@@ -400,8 +421,9 @@ Weekend brunch pulls dishes from the main bistro carte alongside the breakfast o
 
 **Saturday and Sunday, and reservations are essential ([the venue's site](https://www.bistrotheque.com/))**.
 
-![The brick exterior of a converted warehouse in Bethnal Green](../../assets/articles/best-breakfast-brunch-london/bistrotheque.jpg)
-*Bistrotheque, Bethnal Green. Photo: [Ewan-M](https://commons.wikimedia.org/w/index.php?curid=187564628), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+![A plate of tartare topped with an egg yolk on a white plate at Bistrotheque](../../assets/articles/best-breakfast-brunch-london/bistrotheque-plate.jpg)
+
+*A plate at Bistrotheque, Bethnal Green. Photo: [BISTROTHEQUE](https://maps.google.com/maps/contrib/106624747873245070749) on Google Maps.*
 
 ### Carmel, Queen's Park
 
