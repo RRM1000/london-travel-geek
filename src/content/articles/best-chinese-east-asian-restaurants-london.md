@@ -10,6 +10,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-08-27
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -18,15 +19,15 @@ tags: [restaurants, Chinese restaurants, dim sum, Thai restaurants, Korean resta
 draft: false
 faq:
   - q: "What is the best Chinese restaurant in London?"
-    a: "A. Wong in Victoria is the only Chinese restaurant in London holding a Michelin star, and it holds two. Andrew Wong works through the regional cooking of the whole country, and the dim sum lunch is the cheaper way in. Five other restaurants are named by four independent sources each: Tao Tao Ju, Plum Valley, Four Seasons, Murger Han and Etles."
+    a: "A. Wong in Victoria holds two Michelin stars. Andrew Wong works through the regional cooking of the whole country, and the lunchtime dim sum menu is the cheaper way in. Five other restaurants are named by four independent sources each: Tao Tao Ju, Plum Valley, Four Seasons, Murger Han and Etles."
   - q: "Is Chinatown worth eating in?"
-    a: "Yes, if you pick carefully. Tao Tao Ju and Plum Valley are the two most-cited Chinatown rooms, Barshu sits on its edge doing Sichuan, and Dumplings' Legend is the xiao long bao standby. Fifteen Chinatown addresses in this guide are named by two or more independent sources."
+    a: "Yes, if you pick carefully. Tao Tao Ju and Plum Valley are the two most-cited Chinatown rooms, Barshu sits on its edge doing Sichuan, and Dumplings' Legend is the soup dumpling standby. Fifteen Chinatown addresses in this guide are named by two or more independent sources."
   - q: "Where do I get the best dim sum in London?"
-    a: "Tao Tao Ju in Chinatown is the most-cited, with dim sum made fresh on site daily. Dim Sum Library in Covent Garden and Dim Sum & Duck at King's Cross are next on three sources each. Yauatcha City in Broadgate is open from noon to midnight Monday to Saturday, and Dragon Castle at Elephant and Castle does it at about half the central price."
+    a: "Tao Tao Ju in Chinatown is the most-cited, with dim sum made fresh on site daily. Dim Sum Library in Covent Garden and Dim Sum & Duck at King's Cross are next on three sources each. Yauatcha City in Broadgate is open from noon to midnight Monday to Wednesday and to 1am Thursday to Saturday, and closed on Sunday."
   - q: "What is the difference between the Chinese regions on this page?"
     a: "Sichuan is numbing and chilli-heavy, from the peppercorn rather than the chilli alone. Shaanxi means hand-pulled biang biang noodles and the flatbread sandwich called a rou jia mo. Cantonese is the roast meats and dim sum most British menus are built on. Uyghur cooking, from the far north-west, is closer to Central Asia — cumin, lamb and hand-pulled noodles. Hunan is hotter than Sichuan but without the numbing."
   - q: "Where can I eat East Asian food in London cheaply?"
-    a: "Kung Fu Noodle in Chinatown pulls noodles to order. Xi'an Impression does a beef bun for around £5 and is BYOB. Chinatown Bakery is named by three sources and sells egg tarts at bakery prices."
+    a: "Kung Fu Noodle on Shaftesbury Avenue does hand-pulled noodles. Xi'an Impression in Holloway is a small Shaanxi noodle room. Chinatown Bakery is named by three sources and sells egg tarts and pineapple buns from Newport Place, open daily 10.30am to 9pm."
 ---
 
 "Chinese food" in London covers a two-starred kitchen in Victoria working through the whole country, a Sichuan room on Frith Street numbing your mouth with peppercorns, hand-pulled Shaanxi noodles in Holloway, Uyghur lamb skewers in Walthamstow and Cantonese roast duck in Bayswater. They are regional cooking from a country the size of Europe, not variations on one cuisine.
@@ -34,12 +35,12 @@ faq:
 This guide keeps them apart and counts each against its own sources rather than blending them.
 
 > 💡 **The Short Version.**
-> - **The award winner:** **A. Wong** in Victoria, the only Chinese restaurant in London with a Michelin star, and it has two. Closed Sunday and Monday, and the evening books months ahead.
-> - **Dim sum:** **Tao Tao Ju** in Chinatown (four sources), baskets made fresh each day, two minutes from Leicester Square.
-> - **Roast duck:** **Four Seasons** on Queensway (four sources), Hong Kong-style. Go in the early evening before the duck sells out.
-> - **Quick and cheap:** **Murger Han** in the City (four sources), for the rou jia mo flatbread bun. Walk-in, and more a lunch counter than a dining room.
-> - **Uyghur:** **Etles** in Walthamstow, for hand-pulled laghman noodles and charcoal lamb skewers. Walk-in, and closed Mondays.
-> - **Sichuan:** **Barshu** on Frith Street, for water-boiled beef. Heat levels are marked on the menu.
+> - **The award winner:** **A. Wong** in Victoria, with two Michelin stars. Closed Sunday and Monday; lunch is à la carte dim sum, dinner a single 30-course menu.
+> - **Dim sum:** **Tao Tao Ju** in Chinatown (four sources), handmade on site each day and cooked to order, two minutes from Leicester Square.
+> - **Roast duck:** **Four Seasons** on Queensway (four sources), Hong Kong-style, the original site from 1990. Open daily from noon.
+> - **Quick and cheap:** **Murger Han** in the City (four sources), for the rou jia mo flatbread bun. Four London sites, open daily until 10pm, with reservations on its site.
+> - **Uyghur:** **Etles** in Walthamstow, for hand-pulled laghman noodles and lamb skewers. Closed Mondays, and it takes bookings on its site.
+> - **Sichuan:** **Barshu** on Frith Street, for mapo tofu and dan dan noodles, on the Frith Street corner since 2006.
 
 > 📊 **The evidence behind this guide.**
 > Counted separately for each cuisine: **Chinese — 13 sources, 206 citations across 111 restaurants, 46 named twice or more**; **Thai — 13 sources, 126 citations across 63 restaurants, 18 named twice or more**; **Korean — 9 sources, 118 citations across 74 restaurants, 19 named twice or more**.
@@ -55,12 +56,12 @@ This guide keeps them apart and counts each against its own sources rather than 
 | **Mayfair & Belgravia** | Kai Mayfair, Canton Blue |
 | **Victoria & Pimlico** | A. Wong, Hunan, Shan Shui Social |
 | **Covent Garden** | Din Tai Fung |
-| **The City & Aldgate** | Murger Han, Dream Xi'an |
+| **The City & Tower Hill** | Murger Han, Dream Xi'an |
 | **Queensway & Paddington** | Mandarin Kitchen, Gold Mine |
 | **King's Cross & Bloomsbury** | Master Wei |
 | **North London** | Xi'an Impression (Holloway), Etles (Walthamstow) |
 | **Shoreditch & Hackney** | Facing Heaven |
-| **South London** | Dragon Castle, Silk Road (Camberwell) |
+| **South London** | Silk Road (Camberwell) |
 | **Colindale** | Bang Bang Oriental food hall |
 
 **Price guide:** **£** under £15 · **££** £15–£35 · **£££** £40–£70 · **££££** £90+.
@@ -71,35 +72,35 @@ This guide keeps them apart and counts each against its own sources rather than 
 
 ### A. Wong, Victoria
 
-*££££ · 7 min from Victoria · Cited by 4 sources · Two Michelin stars, 2026*
+*££££ · 70 Wilton Road, a minute's walk from Victoria station · Tuesday dinner, Wednesday to Saturday lunch and dinner · Cited by 4 sources · Two Michelin stars, 2026*
 
 ![A. Wong's dining room with purple and burgundy velvet chairs, a green marble bar and a bronze guardian lion statue](../../assets/articles/best-chinese-east-asian-restaurants-london/a-wong-dining-room.jpg)
 
 *A. Wong's dining room.*
 
-**The only Chinese restaurant in London holding a Michelin star, and it holds two.** Andrew Wong works through the regional cooking of the whole country rather than the Cantonese repertoire London expects, and the tasting menu is organised as a journey across provinces.
+**Two Michelin stars.** Andrew Wong works through the regional cooking of the whole country rather than the Cantonese repertoire London expects. Dinner is "The Collections of China", a 30-course menu in which each movement pays homage to a region.
 
-**The two services differ.** Dim sum at lunch is far cheaper than the evening tasting menu: the same kitchen for a fraction of the outlay.
+**The two services differ.** Lunch has an à la carte dim sum menu, with single pieces from £4.50 to £16 on its site on 1 December 2026, and a dim sum tasting menu. There is no à la carte in the evening.
 
-**££££, closed Sunday and Monday, and the evening books months ahead.** Seven minutes from Victoria.
+**££££, closed Sunday and Monday, and open for dinner only on Tuesday.** Book on its site; cancelling or changing within 72 hours carries a charge.
 
 ### Tao Tao Ju, Chinatown
 
-*£££ · 2 min from Leicester Square · Cited by 4 sources*
+*£££ · 15 Lisle Street · open daily from noon · Cited by 4 sources*
 
 ![Three siu mai dumplings with pink pork and shrimp filling topped with a red dot, one lifted by chopsticks from a bamboo steamer](../../assets/articles/best-chinese-east-asian-restaurants-london/tao-tao-ju-siu-mai.jpg)
 
 *Steamed siu mai.*
 
-Steamed and grilled dim sum in towering bamboo baskets, **made fresh on site each day** rather than bought in frozen. It is the most-cited dim sum room in this guide.
+Dim sum **handmade on site each day and cooked fresh to order**, never pre-made or reheated, according to the restaurant. It is the most-cited dim sum room in this guide.
 
-Order across both cooking methods: the steamed **har gau** and **siu mai**, then the grilled and fried baskets. The dining room is quieter and smarter than the street outside suggests.
+The restaurant names **har gau**, **xiao long bao**, **cheung fun** and chicken feet as its favourites. It also has a vegan set menu.
 
-**£££**, and two minutes from Leicester Square. Good for a group or a date.
+**£££**, two minutes from Leicester Square. Book online for up to ten; some tables are held for walk-ins.
 
 ### Plum Valley, Chinatown
 
-*£££ · Gerrard Street · Cited by 4 sources*
+*£££ · 20 Gerrard Street · open 12pm to 11pm (midnight Friday and Saturday) · Cited by 4 sources*
 
 ![Plum Valley's black shopfront on Gerrard Street, with pink neon signage, a wreath and a dim sum menu board outside](../../assets/articles/best-chinese-east-asian-restaurants-london/plum-valley-shopfront.jpg)
 
@@ -107,13 +108,13 @@ Order across both cooking methods: the steamed **har gau** and **siu mai**, then
 
 The black-fronted Gerrard Street room, family-run, named by every masthead in these sources and by three separate video creators.
 
-**More than sixty handmade dim sum options**, made fresh daily by a dedicated team of dim sum chefs, in a smarter setting than most of Chinatown.
+**Freshly steamed dim sum all day**, from noon until late, from chefs from Guangzhou, alongside Sichuan dishes and a large vegetarian menu. It has private karaoke rooms for groups of six to thirty-plus.
 
 **£££**, three minutes from Leicester Square.
 
 ### Four Seasons, Bayswater
 
-*££ · 84 Queensway · also Chinatown and Colindale · Cited by 4 sources*
+*££ · 84 Queensway · open 12pm to 11pm (11.30pm Friday and Saturday) · also Chinatown and Colindale · Cited by 4 sources*
 
 ![Four Seasons' red shopfront at 84 Queensway, with gold lettering and a menu board in the window](../../assets/articles/best-chinese-east-asian-restaurants-london/four-seasons-shopfront.jpg)
 
@@ -121,13 +122,13 @@ The black-fronted Gerrard Street room, family-run, named by every masthead in th
 
 **Hong Kong-style roast duck.** The Queensway room is the original; the business started here in 1990 before it reached Chinatown.
 
-The **roast duck** hangs in the window and is carved to order, served over rice or on its own with plum sauce. It is what to order.
+The **roast duck** is on show as you walk past, and it is what to order. The restaurant also lists barbecue pork, roast pork, salt and pepper squid and pak choi.
 
-**££**, open from noon to 11pm (11.30pm on Friday and Saturday), and it takes reservations. Go early evening before the duck sells out.
+**££**, and it takes reservations online. The other sites are 12 Gerrard Street and 23 Wardour Street in Chinatown, and a counter in the Bang Bang Oriental food hall at Colindale.
 
 ### Murger Han, City of London
 
-*££ · Cited by 4 sources*
+*££ · open daily, Mayfair from 11.30am and the other sites from 8am, until 10pm · Cited by 4 sources*
 
 ![A rou jia mo flatbread bun split open to show shredded, spiced meat filling, in a wire basket](../../assets/articles/best-chinese-east-asian-restaurants-london/murger-han-rou-jia-mo.jpg)
 
@@ -137,11 +138,11 @@ Shaanxi cooking from China's north-west, named for the **murger** — *rou jia m
 
 Alongside it, **hand-pulled noodles** made to order, cold liangpi noodles and cumin-heavy lamb — the Muslim-influenced cooking of Xi'an.
 
-**££, walk-in, and quick** — this is a lunch counter more than a dining room. There are two sites; the Euston one on Eversholt Street is the original.
+**££.** There are four sites — Euston, Mayfair, the City and Elephant & Castle — and each takes reservations on the Murger Han site. The Euston one on Eversholt Street, opened in 2014, is the original.
 
 ### Etles, Walthamstow — Uyghur
 
-*££ · 235 Hoe Street · closed Mondays · Cited by 4 sources*
+*££ · 235 Hoe Street · Tuesday to Sunday, 11.30am to 9.30pm · closed Mondays · Cited by 4 sources*
 
 ![Six lamb skewers, grilled and charred, arranged on a rectangular plate with metal skewer handles](../../assets/articles/best-chinese-east-asian-restaurants-london/etles-lamb-skewers.jpg)
 
@@ -149,9 +150,9 @@ Alongside it, **hand-pulled noodles** made to order, cold liangpi noodles and cu
 
 **Uyghur cooking from Xinjiang**, a Turkic-Muslim tradition from China's far west.
 
-The signatures are **hand-pulled laghman noodles**, cut and stretched to order and served under cumin-heavy lamb, and the **lamb skewers** grilled over charcoal with cumin and chilli. There is polo — the Uyghur rice pilaf — and thin-skinned lamb dumplings. The food is closer to Central Asian cooking than to anything in Chinatown.
+The signatures are **hand-pulled laghman noodles** in stir-fried and sauced versions, and **lamb skewers** seasoned with fiery spices. There is lamb polo — the Uyghur rice pilaf with carrots and sultanas — and steamed manta dumplings with lamb and onions. The food is closer to Central Asian cooking than to anything in Chinatown.
 
-Walk-in, cheap and family-run. Take the Victoria line to the end.
+Bookings are taken on its site. Take the Victoria line to the end.
 
 ---
 
@@ -169,23 +170,23 @@ Most of London's Chinese food is Cantonese. These are Sichuan, Shaanxi, Hunan an
 
 Opened in **2006**, on the corner of Frith Street and Romilly Street, on the edge of Chinatown rather than in it.
 
-The signature is **water-boiled beef** — a misleading name for beef poached in a bath of chilli oil and Sichuan peppercorn — alongside dry-fried green beans and the numbing-hot dishes the region is built on. **Heat levels are marked on the menu.**
+Its site lists **mapo tofu** and **dan dan noodles**, a Sichuan hot pot, roast sea bass and chicken in a pile of chillies, all built on the "numbing and hot" combination of dried chillies and Sichuan peppercorns.
 
-**£££**, and two minutes from Leicester Square. Good for a group sharing a full spread.
+**£££**, two minutes from Leicester Square. Open Sunday to Thursday until 10pm and Friday and Saturday until 10.30pm; book on its site.
 
 ### Xi'an Impression, Holloway — Shaanxi
 
-*£ · 117 Benwell Road · BYOB · no bookings · Cited by 3 sources*
+*£ · 117 Benwell Road · Cited by 3 sources*
 
 ![A bowl of cold liangpi noodles topped with julienned cucumber, in a blue and white patterned dish](../../assets/articles/best-chinese-east-asian-restaurants-london/xian-impression-liangpi-noodles.jpg)
 
 *Liangpi cold noodles.*
 
-**Shaanxi cooking from China's north-west**, in a small room opposite the Emirates Stadium.
+**Shaanxi cooking from China's north-west**, in a small room near the Emirates Stadium.
 
 **Liangpi cold noodles** are the signature: chewy, hand-cut, dressed in chilli oil and vinegar and eaten cold. Beside them, hand-pulled **biang biang noodles** — one enormous belt-wide noodle per bowl — and the **Xi'an burger**, the same rou jia mo bun that Murger Han is named for.
 
-Tiny, cash-friendly, walk-in. Impossible to get into on a match day, and easy on any other.
+A small room. Guirong Wei, who also runs Master Wei, is its co-owner.
 
 ### Master Wei, Bloomsbury — Shaanxi
 
@@ -195,25 +196,25 @@ Tiny, cash-friendly, walk-in. Impossible to get into on a match day, and easy on
 
 *Biang biang noodles.*
 
-The same tradition from **Guirong Wei**, who opened Xi'an Impression. This is her own place, in Bloomsbury.
+The same tradition from **Guirong Wei**, co-owner of Xi'an Impression. This is her own place, in Bloomsbury; it won Best Newcomer at the 2019 Observer Food Monthly awards and has a second branch on Hammersmith Road.
 
 **Biang biang noodles** and **liangpi** again, plus dumplings in chilli oil and the cumin lamb that anchors Shaanxi menus. The room is small and the noodles are pulled to order.
 
-Walk-in, and a short walk from Holborn or Russell Square.
+It takes bookings on its site, and is a short walk from Holborn or Russell Square.
 
 ### Hunan, Pimlico
 
-*££££ · 6 min from Sloane Square · Cited by 3 sources*
+*££££ · 51 Pimlico Road · lunch and dinner, Monday to Saturday · Cited by 3 sources*
 
 ![Two stuffed king prawns wrapped around a herb filling, on a white plate marked Hunan](../../assets/articles/best-chinese-east-asian-restaurants-london/hunan-stuffed-prawns.jpg)
 
 *A dish at Hunan.*
 
-**No menu at all.** You tell them what you dislike and dishes keep arriving until you say stop. It has run this way for decades.
+**You do not choose.** The set format is a leave-it-to-us tasting meal, and the restaurant has been on Pimlico Road since 1982.
 
-The cooking is **Hunanese** rather than Sichuan, which means chilli heat without the numbing peppercorn — sharper, more sour, and served as a long procession of small plates. Expect fifteen to twenty dishes.
+The cooking is **Hunanese** rather than Sichuan, which means chilli heat without the numbing peppercorn, and its site says the meal draws on Taiwan and Sichuan too. Lunch is twelve courses at £69.80 a head; dinner is at least eighteen courses at £119.80 or more (prices on its site, 1 December 2026).
 
-**Book, and go hungry.** Tell them your budget as well as your dislikes when you sit down — the format has no other brake on it.
+**Book on its site.** It asks to be told of severe allergies in advance, and recommends arriving by 1pm at lunch and 9pm at dinner.
 
 ### Noodle & Beer, Chinatown — Sichuan
 
@@ -223,13 +224,13 @@ The cooking is **Hunanese** rather than Sichuan, which means chilli heat without
 
 Sichuan cooking with **hot food served until 4am on Friday and Saturday**, and the bar open to 4am from Thursday.
 
-Chilli-oil noodles, dry pot and skewers to eat with beer. Loud and bright, and the menu is halal.
+Chongqing and Sichuan noodles to eat with beer. The menu is halal.
 
-**Books online for one or two; larger groups walk in.**
+**Books online for parties of up to two; larger groups walk in.** Open 12pm to 11pm Sunday to Wednesday, and 12pm to 4am Thursday to Saturday.
 
 ### Rasa Sayang, Chinatown — Malaysian-Peranakan
 
-*££ · 5 Macclesfield Street · Cited by 3 sources*
+*££ · 5 Macclesfield Street · open daily, 12pm to 10pm (11.30am on Saturday, 9pm on Sunday) · Cited by 3 sources*
 
 ![An overhead shot of a table with nasi lemak, fried egg, prawn crackers and cucumber on one side, and Singapore chilli crab with mantou buns on the other](../../assets/articles/best-chinese-east-asian-restaurants-london/rasa-sayang-nasi-lemak-and-chilli-crab.jpg)
 
@@ -237,37 +238,37 @@ Chilli-oil noodles, dry pot and skewers to eat with beer. Loud and bright, and t
 
 **Peranakan cooking** — Chinese technique married to Malay spicing, from the Straits communities of Malaysia and Singapore — and its menu is **halal**.
 
-**Nasi lemak** — coconut rice with sambal, anchovies, peanuts and egg — and **Singapore chilli crab** are the dishes to order, with char kway teow and Hainanese chicken rice behind them.
+**Singapore chilli crab** and **Hainanese chicken rice** head its site, with beef rendang, Singapore laksa and roast duck behind them.
 
-Walk-in, cheap and busy at lunch. The menu is not Cantonese.
+It takes bookings online, and walk-ins are welcome if your slot is gone. The menu is not Cantonese.
 
 ### Mandarin Kitchen, Queensway — Cantonese seafood
 
-*£££ · 14–16 Queensway · Cited by 1 source*
+*£££ · 14–16 Queensway · open daily from noon to 11.15pm (11pm Sunday) · Cited by 1 source*
 
 ![A whole lobster in its shell piled with noodles, spring onion and coriander, on a white plate](../../assets/articles/best-chinese-east-asian-restaurants-london/mandarin-kitchen-lobster-noodles.jpg)
 
 *The lobster noodles.*
 
-Order the **lobster noodles**: a whole lobster over ginger and spring onion noodles, served in the shell.
+Order the **lobster noodles**: a whole lobster over ginger and spring onion noodles, served in the shell. The restaurant has served them since 1978 and has been run by the Cheung family throughout.
 
-Beyond it, a Cantonese seafood menu — steamed fish, razor clams, salt-and-pepper squid.
+Beyond it, a menu of chicken, duck, beef and seafood. Lobster is sold at seasonal price.
 
-**Book at weekends.** Not cheap once the lobster arrives.
+**Book by phone**; the restaurant asks for all bookings to be made that way.
 
 ### Gold Mine, Queensway — Cantonese roasts
 
-*££ · walk-in · Cited by 1 source*
+*££ · 100–102 Queensway · open daily from noon · Cited by 1 source*
 
 ![Sliced roast duck with dark lacquered skin, arranged on an oval white plate](../../assets/articles/best-chinese-east-asian-restaurants-london/gold-mine-roast-duck.jpg)
 
 *The roast duck.*
 
-Roast duck hanging in the window and carved to order, **cheaper than Chinatown for the same thing**. Two independent creators as well as the mastheads name it.
+Roast duck, roast meats and dim sum, open since 2006. Two independent creators as well as the mastheads name it.
 
-The **roast duck** is the order, on rice or on its own; roast pork and char siu hang beside it. A small room on Queensway with a queue at peak and fast turnover, and the carving happens in front of you.
+The **roast duck** is the order, with char siu and crispy pork beside it. Dim sum is served throughout the day.
 
-**Duck sells out — go early evening.** Walk-in, cash-friendly, and about two minutes from Bayswater.
+**It takes reservations on its site**, and opens to 11pm Monday to Thursday, 11.15pm Friday and Saturday and 9.30pm on Sunday. It has a second site at 45 Wardour Street in Chinatown, and three private karaoke rooms on Queensway.
 
 ---
 
@@ -277,7 +278,7 @@ The **roast duck** is the order, on rice or on its own; roast pork and char siu 
 
 [**The Best Dim Sum in London**](/articles/best-dim-sum-london/) compares the rooms in full, with the trolley rooms and the booking-required ones separated out.
 
-The short version: **A. Wong** in Victoria is the two-starred lunch; **Royal China** in Marylebone and **Yauatcha City** in Broadgate are the mid-range rooms; **Dumplings' Legend** and **Joy King Lau** are the Chinatown standbys; and **Pearl Liang** is near Paddington.
+The short version: **A. Wong** in Victoria is the two-starred lunch; **Royal China** on Baker Street and **Yauatcha City** in Broadgate are the mid-range rooms; **Dumplings' Legend** and **Joy King Lau** are the Chinatown standbys; and **Pearl Liang** is near Paddington.
 
 ---
 ## The Chinatown institutions
@@ -290,37 +291,37 @@ The short version: **A. Wong** in Victoria is the two-starred lunch; **Royal Chi
 
 *Wonton soup.*
 
-Around **five hundred covers** over several floors, and known for decades for its **brusque service**.
+A big Wardour Street dining room, known for fast, no-nonsense service.
 
-The menu is large: **roast meats over rice**, wonton soup and single-plate Cantonese cooking. Cash was the rule for years.
+The menu is large: **roast meats over rice**, wonton soup and single-plate Cantonese cooking.
 
-**£, walk-in, fast, and loud.** Three minutes from Piccadilly Circus.
+**£, walk-in and fast.** Three minutes from Piccadilly Circus.
 
 ### Chinatown Bakery, Newport Place
 
-*£ · Cited by 3 sources*
+*£ · 7–9 Newport Place · open daily 10.30am to 9pm · also 25 Wardour Street · Cited by 3 sources*
 
 ![A queue of customers outside Chinatown Bakery's brown and orange shopfront on Newport Place](../../assets/articles/best-chinese-east-asian-restaurants-london/chinatown-bakery-queue.jpg)
 
-**Egg tarts, bolo bao and taiyaki made in the window** on Newport Place, at bakery prices. There is usually a queue.
+**Egg tarts and bolo bao**, a Hong Kong-style bakery whose Newport Place shop is where the brand began in 2012. Its site counts more than eighty sweet and savoury items across its two shops.
 
-Order the **egg tart**, served warm from the tray. **Bolo bao** is the sugar-crusted pineapple bun, which contains no pineapple. The taiyaki are made to order in fish-shaped irons.
+Order the **egg tart**. **Bolo bao** is the sugar-crusted pineapple bun, which contains no pineapple. Roast pork buns and pandan cakes sit beside them.
 
 **£, walk-in.**
 
 ### Dumplings' Legend, Chinatown
 
-*££ · 15–16 Gerrard Street · Cited by 2 sources*
+*££ · 15–16 Gerrard Street · open daily from 11.30am, to 2am Thursday to Saturday · Cited by 2 sources*
 
 ![Staff in white uniforms and caps folding dumplings behind a glass-walled kitchen counter, with stacks of bamboo steamers](../../assets/articles/best-chinese-east-asian-restaurants-london/dumplings-legend-glass-kitchen.jpg)
 
 *The glass-walled kitchen at Dumplings' Legend.*
 
-A **glass-walled kitchen on Gerrard Street** where the xiao long bao are folded in front of the queue.
+A **glass-walled kitchen on Gerrard Street** where the dumplings are folded in view of the street.
 
-**Xiao long bao** are the signature: Shanghainese soup dumplings, pleated by hand and steamed to order, and there are forty-odd other dim sum options behind them. The cooking is Shanghainese rather than Cantonese.
+The soup dumplings are what it is known for, behind steamed, boiled and pan-fried dumplings and a menu of regional dishes.
 
-**££, walk-in**, three minutes from Leicester Square. Go at an odd hour to avoid the window queue.
+**££, walk-in**, three minutes from Leicester Square.
 
 ### Din Tai Fung, Covent Garden
 
@@ -350,25 +351,25 @@ These are separate cuisines, each with its own guide.
 ---
 ## Best value
 
-* **Xi'an Impression**, Holloway — a **£5** Xi'an beef bun, and BYOB. *Cited by 3 sources*
-* **Chinatown Bakery**, Newport Place — egg tarts and bolo bao at bakery prices. *Cited by 3 sources*
-* **Bun House**, Chinatown — steamed bao from a shopfront. *Cited by 3 sources*
+* **Xi'an Impression**, Holloway — Shaanxi noodles and the Xi'an burger in a small room. *Cited by 3 sources*
+* **Chinatown Bakery**, Newport Place — egg tarts and bolo bao by the piece. *Cited by 3 sources*
+* **Bun House**, Chinatown — steamed buns at 26–27 Lisle Street. Walk-in only, open daily from noon. *Cited by 3 sources*
 
   ![Two large steamed bao stamped with a red character, in a bamboo steamer](../../assets/articles/best-chinese-east-asian-restaurants-london/bun-house-steamed-bao.jpg)
 
   *Steamed bao at Bun House.*
 
-* **Kung Fu Noodle**, Chinatown — noodles pulled to order in the window. *Cited by 2 sources*
+* **Kung Fu Noodle**, Shaftesbury Avenue — hand-pulled noodles. *Cited by 2 sources*
 
   ![A large bowl of beef noodle soup with hand-pulled noodles, herbs and chopped spring onion](../../assets/articles/best-chinese-east-asian-restaurants-london/kung-fu-noodle-noodle-soup.jpg)
 
   *Noodles pulled to order.*
-* **Kung Fu Burger**, Shaftesbury Avenue — a kiosk with no seating doing a shredded pork belly bun under a tenner. Cash only. *Cited by 2 sources*
-* **Master Wei**, Bloomsbury — biang biang noodles around **£10** from the chef behind Xi'an Impression. *Cited by 3 sources*
+* **Kung Fu Burger**, 104 Shaftesbury Avenue — Chinese-style burgers. *Cited by 2 sources*
+* **Master Wei**, Bloomsbury — biang biang noodles from the chef behind Xi'an Impression. *Cited by 3 sources*
 
 ### Food halls and supermarkets
 
-* **Bang Bang Oriental**, Colindale — an Asian food hall with a **Four Seasons counter** serving the same roast duck as the Queensway restaurant for less.
+* **Bang Bang Oriental**, Colindale — an Asian food hall with a **Four Seasons counter** serving the restaurant's roast duck. The hall opens 12pm to 9.30pm Sunday to Thursday and to 10pm Friday and Saturday.
 
   ![Inside Bang Bang Oriental food hall, with a large dragon and red lanterns hanging above rows of tables](../../assets/articles/best-chinese-east-asian-restaurants-london/bang-bang-oriental-food-hall.jpg)
 * **Chinatown's supermarkets** — Loon Fung and See Woo sell roast meats by weight over the counter. Half a roast duck to take away costs a fraction of a sit-down plate.
@@ -384,27 +385,27 @@ Everything else the Chinese sources carry by two or more independent publication
 
 | Venue | Where | Price | Sources | What it is |
 | --- | --- | --- | --- | --- |
-| **Silk Road** | Camberwell | £ | 2 | Xinjiang cooking in south London — big plate chicken, hand-cut noodles |
-| **Facing Heaven** | Hackney | ££ | 2 | Sichuan in a Hackney railway arch |
-| **Golden Phoenix** | Chinatown | ££ | 2 | Dim sum through the day, quieter than its neighbours |
-| **Chinese Tapas House** | Chinatown | ££ | 2 | Small plates rather than a banquet |
-| **The Eight** | Chinatown | ££ | 2 | Cantonese, on Gerrard Street |
-| **Orient London** | Chinatown | £££ | 2 | Four floors, dim sum trolleys at weekends |
-| **Dream Xi'an** | Aldgate | ££ | 2 | Shaanxi again, on the eastern edge of the City |
-| **Shan Shui Social** | Victoria | £££ | 2 | Cantonese in Nova, near A. Wong |
+| **Silk Road** | Camberwell | £ | 2 | Family-run Xinjiang cooking in south London, open since 2008 |
+| **Facing Heaven** | Hackney | ££ | 2 | Regional Chinese cooking in London Fields; dinner Tuesday to Saturday |
+| **Golden Phoenix** | Chinatown | ££ | 2 | Daily dim sum menu, roast duck and BBQ pork on Gerrard Street |
+| **Chinese Tapas House** | Chinatown | ££ | 2 | Small plates on Little Newport Street rather than a banquet |
+| **The Eight** | Chinatown | ££ | 2 | Hong Kong-style café on Shaftesbury Avenue |
+| **Orient London** | Chinatown | £££ | 2 | Dim sum menu until 4.45pm on Wardour Street; no weekend bookings before 5.30pm |
+| **Dream Xi'an** | Tower Hill | ££ | 2 | Biang biang noodles and Shaanxi cooking, open daily |
+| **Shan Shui Social** | Victoria | £££ | 2 | Regional Chinese dishes from Sichuan to Guangdong, themed on 1920s Shanghai |
 | **Canton Blue** | Belgravia | ££££ | 2 | The Peninsula hotel's Cantonese room |
-| **Kai Mayfair** | Mayfair | ££££ | 2 | Formerly held a star; still on two guides' lists |
-| **Yi-Ban** | Royal Docks | ££ | 2 | Dim sum by the water at the ExCeL end of the DLR |
-| **Pochawa Grill** | Chinatown | £££ | 2 | Korean barbecue on the Chinatown grid |
+| **Kai Mayfair** | Mayfair | ££££ | 2 | Nanyang cooking on South Audley Street; its site cites 15 years of Michelin stars |
+| **Yi-Ban** | Royal Docks | ££ | 2 | Waterfront Chinese restaurant open since 2003 |
+| **Pochawa Grill** | Chinatown | £££ | 2 | Korean barbecue and soju cocktails at 29 Wardour Street |
 
 ---
 
 ## What to know
 
-* **Dim sum is a lunch service** at most traditional halls, finishing around 5pm. Yauatcha City and Dragon Castle are the exceptions.
+* **Dim sum is a lunch service** at most traditional halls, finishing around 5pm. Yauatcha City, Plum Valley and Gold Mine are the exceptions.
 * **Chinatown is best approached with a list.** Fifteen of its addresses are named by two or more independent sources.
 * **Chinatown is not the whole story.** The most-cited Chinese cooking is spread from Victoria to Walthamstow, and several rooms here are nowhere near Gerrard Street.
-* **Only A. Wong on this page holds a Michelin star**, and it has two. The counts show agreement between sources, not a verdict.
+* **A. Wong holds two Michelin stars.** The counts show agreement between sources, not a verdict.
 * **Service charge** of 12.5% is discretionary and standard.
 
 ---
