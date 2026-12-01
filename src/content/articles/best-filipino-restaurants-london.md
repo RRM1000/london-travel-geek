@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-filipino-restaurants-london/kamayan-sisig
 heroImageAlt: "Sisig served on a black cast-iron sizzling plate: chopped crisp pork with spring onions, a drizzle of mayonnaise, a raw egg yolk set in the centre and a wedge of lime"
 publishedAt: 2026-09-23
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-03-31
 sites: [london]
 canonicalSite: london
@@ -22,7 +23,7 @@ faq:
   - q: "Do I need to book a Filipino restaurant in London?"
     a: "For Donia and Belly Bistro, yes, days ahead and certainly for a weekend — both are small and both take online reservations. Kasa and Kin, Bintang and Kamayan sa Earl's Court all take bookings and usually have space. Panadera, Filishack, Jollibee and the market counters are walk-in only."
   - q: "What is a kamayan or boodle fight?"
-    a: "A feast laid out on banana leaves down the middle of the table — mounds of rice with grilled pork, chicken inasal, prawns, milkfish and lumpia tipped over the top — eaten with your hands and no cutlery. Lutong Pinoy, Kamayan sa Earl's Court and Turo Turo all run one, usually for a minimum of four people and from around £16 a head."
+    a: "A feast laid out on banana leaves down the middle of the table — mounds of rice with grilled pork, chicken inasal, prawns, milkfish and lumpia tipped over the top — eaten with your hands and no cutlery. Kamayan sa Earl's Court and Turo Turo both run one. Turo Turo's costs £34.50 a head plus service, for a minimum of four people with 24 hours' notice."
 ---
 
 **The best Filipino restaurant in London is Donia, off Carnaby Street, which holds a Bib Gourmand in the 2026 Michelin Guide.** Belly Bistro in Kentish Town, Panadera in Soho and Marylebone, and the banana-leaf feasts of Earl's Court are the others to know.
@@ -36,7 +37,8 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 > - **The highest ranked:** **Belly Bistro** in Kentish Town, top of The Infatuation's Filipino list (13th of 25). Closed Monday and Tuesday.
 > - **Five stars:** **Panadera** in Soho and Marylebone (seven sources), five stars from Time Out for its pandesal sandos. No bookings, and the sandos sell out.
 > - **Restaurant, bar and bakery:** **Kasa and Kin** in Soho (eight sources), for beef kare-kare. It takes bookings, and the bakery counter runs 11am to 8pm Monday to Saturday.
-> - **The feast:** **Lutong Pinoy** in Earl's Court, serving banana-leaf kamayan feasts since 1996. Ring ahead, as the whole table is cooked to order.
+> - **The feast:** **Kamayan sa Earl's Court**, which serves a banana-leaf boodle fight for groups and takes bookings.
+> - **Home cooking:** **Lutong Pinoy** in Earl's Court, open since 1996, for lechon, kare-kare and grilled milkfish.
 
 > 📊 **The evidence behind this guide.**
 > **26 sources carrying 85 citations** across **28 named venues**. **17 venues are named by two or more independent sources; one holds a dated award, Donia's Bib Gourmand in the 2026 Michelin Guide.**
@@ -44,10 +46,10 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 > *Evidence rebuilt 22 September 2026 · [How we rank →](/how-we-rank/)*
 
 > 📅 **Booking, at a glance.**
-> **Book days ahead, and always for a weekend:** Donia (real-time availability up to 42 days out, maximum eight people) and Belly Bistro, which has 35 seats.
+> **Book days ahead, and always for a weekend:** Donia (real-time availability up to 42 days out, maximum eight people) and Belly Bistro.
 > **Bookable and usually available:** Kasa and Kin, Bintang, Turo Turo, Kamayan sa Earl's Court, Cirilo.
 > **Walk-in only:** Panadera, Filishack, Jollibee, Mamasons, Spoon & Rice and the market counters.
-> *For a kamayan feast, ring ahead whatever the booking policy — the whole table is cooked to order and most kitchens want four people and a day's notice.*
+> *For a kamayan feast, Turo Turo wants four people and 24 hours' notice, and a kamayan elsewhere is worth a phone call first.*
 
 ## Where they are
 
@@ -75,7 +77,7 @@ Two restaurants here carry a judged verdict rather than a write-up, and the two 
 
 *£££ · top floor of Kingly Court, off Carnaby Street · nearest Tube Oxford Circus · Cited by 9 sources · #18 of 25, The Infatuation · Bib Gourmand, 2026 Michelin Guide · [book a table](https://www.doniarestaurant.com/reservations)*
 
-The most-cited Filipino restaurant in London, and the only one holding an award: a **Bib Gourmand in the 2026 Michelin Guide**, which is Michelin's mark for good cooking at a moderate price. It comes from the group that also runs Panadera and Mamasons.
+The most-cited Filipino restaurant in London, and the only one holding an award: a **Bib Gourmand in the 2026 Michelin Guide**, which is Michelin's mark for good cooking at a moderate price.
 
 ![A round choux bun dusted heavily with icing sugar and topped with a piped white cream rosette and a dark glossy disc, on a white plate](../../assets/articles/best-filipino-restaurants-london/donia-choux.jpg)
 
@@ -89,7 +91,7 @@ The room is on the top floor of Kingly Court, with putty-coloured walls, high be
 
 *£££ · 157 Kentish Town Road · Cited by 5 sources · #13 of 25, The Infatuation · in the 2026 Michelin Guide · [book a table](https://www.bellylondon.com/reservations)*
 
-The highest-ranked Filipino restaurant in London on the one list that publishes an order, and the only entry here cooking French bistro technique through a Filipino lens. It is **Omar Shah's**, and it seats 35 at white tablecloths with a wood fire at the back. Time Out gave it five stars in September 2025 and called it the best new restaurant in Kentish Town in years; Michelin added it to the 2026 guide and tagged it an inspectors' favourite.
+The highest-ranked Filipino restaurant in London on the one list that publishes an order, and the only entry here cooking French bistro technique through a Filipino lens. It is **Omar Shah's**, and it cooks over a wood fire. Time Out gave it five stars in September 2025 and called it the best new restaurant in Kentish Town in years; Michelin added it to the 2026 guide and tagged it an inspectors' favourite.
 
 ![Two scallop shells set on a bed of dried white beans, each holding scallop in a pale coconut sauce with red chilli rings, coriander and drops of green and orange oil](../../assets/articles/best-filipino-restaurants-london/belly-bistro-scallops.jpg)
 
@@ -139,11 +141,11 @@ Founded in **1996 by Mario Malata** — *lutong pinoy* means home cooking — an
 
 ![A banana leaf laid over a table, holding a clay pot of golden broth, a bowl of squash and green beans in a thick sauce, a whole fried fish and grilled pork belly on mounds of rice, grilled prawns, spring rolls, three dipping sauces, a charred aubergine and raw okra](../../assets/articles/best-filipino-restaurants-london/lutong-pinoy-kamayan.jpg)
 
-*The kamayan feast at Lutong Pinoy.*
+*A banana-leaf spread at Lutong Pinoy.*
 
-The reason to come is the **kamayan** feast: banana leaves down the length of the table, mounds of garlic rice, and grilled milkfish, pork belly, chicken inasal, prawns, lumpia and a beef-and-tripe stew tipped over the top, eaten with your hands. Follow it with **halo-halo** — shaved ice, evaporated milk, ube, caramel custard, sweetened beans and jackfruit in a tall glass, to be stirred hard before the first spoonful.
+The menu runs through the regions of the Philippines: crisp deep-fried **lechon**, **lumpia** spring rolls, creamy **kare-kare**, **sinigang** broth, **daing na bangus** (fried milkfish) and **inihaw na bangus** (grilled milkfish stuffed with tomato, onion and garlic), and **tocino**, sweet cured pork. Finish with the **halo-halo special**, shaved ice with evaporated milk, ube, caramel custard, sweetened beans and jackfruit in a tall glass, stirred hard before the first spoonful.
 
-They also sell **bilao**, the big woven trays Filipino families order for a party. Ring ahead for the feast; the whole table is cooked to order.
+They also sell **bilao**, the big woven trays Filipino families order for a party, and fiesta platters.
 
 ### Cirilo Filipino Kainan, Cable Street
 
@@ -159,23 +161,23 @@ Small room, close tables. It opens Tuesday from 6pm, Wednesday from 5.30pm and T
 
 *££ · 12 Kenway Road, SW5 0RR · Cited by 4 sources · [book a table](https://kamayansaearlscourt.co.uk/#book-a-table)*
 
-Next door to Lutong Pinoy and a separate business, doing the same feast: the daily **boodle fight** is for a minimum of four, and it comes with your choice of starters, four mains, jasmine rice, salad and soup.
+Next door to Lutong Pinoy and a separate business. Its site shows a **boodle fight** on banana leaves, and it takes bookings and orders for collection.
 
 ![A banana leaf running down the middle of a table, laid with mounds of rice, spring rolls, onion rings, tomato and cucumber slices, grilled prawns, split fried fish, a whole fried fish under pickled papaya and a flat golden omelette, with diners' hands at the edge of the frame](../../assets/articles/best-filipino-restaurants-london/kamayan-boodle-fight.jpg)
 
 *The boodle fight at Kamayan sa Earl's Court.*
 
-Off the platter, order **bulalo** — beef shank simmered until the marrow slides out of the bone, in a clear broth with corn and cabbage — or **crispy pata**, a whole pork knuckle deep-fried until the skin blisters. There is sisig, adobo and halo-halo, and a collection service if you want a tray to take home.
+Off the platter, the menu has sizzling pork **sisig**, **kare-kare** with bagoong, beef **caldereta**, silog breakfast plates with garlic rice and a fried egg, pancit canton and bihon, and **halo-halo** piled with ube ice cream.
 
 ### Bintang, Camden
 
 *££ · 93 Kentish Town Road, NW1 8NY · Cited by 3 sources · [book a table](https://www.bintangrestaurant.co.uk/reservations)*
 
-Trading on the same stretch of Kentish Town Road since **1987**, which it says makes it **the oldest Filipino restaurant in London**, and run by the family behind Belly Bistro. It is a small room with a garden behind and the big tables at the back, and it does karaoke.
+Trading on the same stretch of Kentish Town Road since **1987**, which it says makes it **the oldest Filipino restaurant in London**, and part of the Maginhawa Group, which also runs Belly Bistro and Mamasons. The big tables are at the back, there is outdoor seating in the Barrio Garden, and it does karaoke.
 
-The **pandesal sliders** are short-rib patties smashed on the grill with **toyomansi** — soy and calamansi — and pushed into the soft rolls, and they eat like a main. There is **beef sisig** on a sizzling plate with chicken chicharrón, onion, chilli and an egg, an oxtail **kare-kare** in thick peanut sauce, and four **silog** plates: garlic fried rice, a fried egg and your choice of cured meat or fried milkfish. Brunch runs 11am to 3pm on Saturday and all day Sunday.
+The **pandesal slider** is a beef patty in a pandesal bun with American cheese, toyomansi onions and bagoong aioli. There is **beef sisig** on a sizzling plate with chicharon, chilli and soy, an oxtail **kare-kare** (£19) in thick peanut sauce, and on the brunch menu four **silog** plates: garlic fried rice, a fried egg and your choice of laing, milkfish, longanisa or chicken tocino. Brunch runs 11am to 3pm on Saturday and all day Sunday.
 
-**Closed Mondays.** Dinner only from 5pm Tuesday to Thursday, open from 11am on Friday and Saturday, and 11am to 6pm on Sunday.
+**Closed Mondays.** Dinner only from 5pm to 9.30pm Tuesday to Thursday, open from 11am to 10pm on Friday and Saturday, and 11am to 6pm on Sunday. Cards only, and bookings go through OpenTable.
 
 ### Turo Turo, Tooting
 
@@ -236,11 +238,10 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 
 **Kainan and carinderia** — a family canteen cooking what a Filipino household eats on a weekday.
 * **Cirilo Filipino Kainan**, Cable Street — adobo, sisig and a £21 bottle of wine. *Cited by 5 sources*
-* **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — home cooking since 1996. *Cited by 5 sources*
+* **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — home cooking since 1996, plus bilao party trays. *Cited by 5 sources*
 
-**Kamayan feasts** — banana leaves down the table and no cutlery. All three want four people and a phone call.
-* **[Kamayan sa Earl's Court](https://kamayansaearlscourt.co.uk/#book-a-table)** — a daily boodle fight for four or more. *Cited by 4 sources*
-* **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — milkfish, inasal and pork belly. *Cited by 5 sources*
+**Kamayan feasts** — banana leaves down the table and no cutlery. Turo Turo wants four people and 24 hours' notice.
+* **[Kamayan sa Earl's Court](https://kamayansaearlscourt.co.uk/#book-a-table)** — a boodle fight on banana leaves. *Cited by 4 sources*
 * **[Turo Turo](https://www.turoturo.co.uk/boodlefight)**, Tooting — plus a separate kamayan supper club. *Cited by 3 sources*
 
 **Bakeries and cafés** — pandesal, ube and Filipino coffee, open from the morning.
@@ -255,7 +256,7 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 
 **Bars with a kitchen** — Filipino food built around a drinks list and a late licence.
 * **Apo**, 148 Falcon Road, Battersea — crispy pork belly, grilled tuna steak and prawn sinigang served all day, with comedy nights and live music, and **open until 11pm on Friday and Saturday**. *Cited by 1 source*
-* **Kilig**, 2 Resolution Way, Deptford — Filipino and Colombian on one menu, from founders Anjelica and Ivan: **tortang talong**, a whole aubergine charred, peeled and flattened into an omelette, alongside BBQ ox cheek arepas and crispy pork belly with a calamansi and fish-sauce dip. *Cited by 1 source*
+* **Kilig**, Deptford Arches, 2 Resolution Way — Filipino and Colombian on one menu, from founders Anjelica and Ivan: arepas filled with burnt coconut pork or mushrooms, a crispy **kare-kare** chicken thigh, and chargrilled **sinigang** pork ribs. Open Wednesday to Saturday, from 6pm on Wednesday and Thursday and 5pm on Friday and Saturday, with a £25 Saturday lunch set menu. *Cited by 1 source*
 
 ---
 
@@ -281,7 +282,7 @@ Every one of these will feed you for under £16.
 
 Much Filipino cooking in London starts as a residency, a market unit or a counter inside somebody else's hall.
 
-* **Ading Ysa's Kitchen**, Tooting Broadway Market — a market counter doing sisig, prawn sinigang and an ube pie that most people find it for. Five minutes from Turo Turo. *Cited by 1 source*
+* **Ading Ysa's Kitchen**, Tooting Broadway Market — a market counter doing sisig (£13.50), prawn or pork sinigang and an ube pie with ice cream (£5.50). It is closed Monday. Five minutes from Turo Turo. *Cited by 1 source*
 * **Spoon & Rice**, Boxpark Wembley and Boxpark Croydon, plus a shop on Willesden High Road — grilled chicken thigh, pork belly or adobo over rice, doused in a house garlic sauce. Open seven days, 11am to 9.30pm. *Cited by 1 source*
 * **Filishack**, Peckham Hill Street — a Peckham Square shack that grew into three sites without changing the menu. *Cited by 2 sources*
 
@@ -289,9 +290,9 @@ Much Filipino cooking in London starts as a residency, a market unit or a counte
 
 Three streets (Earl's Court Road, Kenway Road and Hogarth Road) hold more Filipino businesses than the rest of central London put together. The community goes back to the 1970s, when Britain recruited nurses and care workers from the Philippines.
 
-You can walk the whole thing in ten minutes. **Lutong Pinoy** at 10 Kenway Road and **Kamayan sa Earl's Court** at 12 Kenway Road are next door to each other and are two separate businesses, both doing banana-leaf feasts. **Jollibee** is a few minutes away on Earl's Court Road, and it was the chain's first branch in Britain. The Filipino supermarkets between them sell Red Horse beer and frozen lumpia.
+You can walk the whole thing in ten minutes. **Lutong Pinoy** at 10 Kenway Road and **Kamayan sa Earl's Court** at 12 Kenway Road are next door to each other and are two separate businesses: Lutong Pinoy cooks home-style Filipino dishes and sells party trays, and Kamayan advertises banana-leaf boodle fights. **Jollibee** is a few minutes away on Earl's Court Road, and it was the chain's first branch in Britain. The Filipino supermarkets between them sell Red Horse beer and frozen lumpia.
 
-> ⚠️ **Ring before you go for a feast.** A kamayan is cooked for the whole table at once, most kitchens want a minimum of four people, and turning up as a pair on a Saturday means ordering off the à la carte instead.
+> ⚠️ **Ring before you go for a feast.** A kamayan is cooked for the whole table at once, Turo Turo wants a minimum of four people and 24 hours' notice, and turning up as a pair on a Saturday means ordering off the à la carte instead.
 
 ## New and changed since 2025
 
