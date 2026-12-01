@@ -3,7 +3,8 @@ title: "Dinner and a Show in London: Jazz Suppers, Cabaret Dinners, Drag Brunche
 seoTitle: "Dinner and a Show London 2026: Jazz, Cabaret & Brunch"
 description: "A free house band with a £16.95 prix fixe at Brasserie Zédel, jazz with dinner from £16 at the 606 Club, burlesque at The Maine and Basil Fawlty serving the soup. What the show costs on top of the food, which nights, and what to book."
 publishedAt: 2026-06-21
-updatedAt: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2026-12-14
 sites: [london]
@@ -187,7 +188,7 @@ A 15% service charge is added to every bill. Walk-ins are taken but booking is a
 
 *££ · St James's · 16 Bury Street, SW1Y · Cited by 7 sources · [book a table](https://quaglinos-restaurant.co.uk/#book)*
 
-A big St James's dining room with live music **Monday to Saturday**: a duo, trio or quartet from 7pm to 10.30pm, and on Fridays and Saturdays the house band takes over from 9.30pm to past midnight. The acts rotate weekly and are listed day by day. There is **no music charge**. The menu is grand brasserie: prawn cocktail at £18, turbot at £48, poulet sauté at £32, Chateaubriand for two at £65 a head.
+A big St James's dining room with live music **Monday to Saturday evenings**: a duo, trio or quartet from 7pm to 10.30pm, and on Fridays and Saturdays the house band takes over from 9.30pm to past midnight. Sundays have a brunch quartet in the afternoon. The acts rotate weekly and are listed day by day. There is **no music charge**. The menu is grand brasserie: prawn cocktail at £18, turbot at £48, poulet sauté at £32, Chateaubriand for two at £65 a head.
 
 ![A singer and band perform on the stage at Quaglino's while diners eat at candlelit tables in front](../../assets/articles/dinner-and-a-show-london/quaglinos.jpg)
 
