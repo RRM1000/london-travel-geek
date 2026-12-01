@@ -60,7 +60,6 @@ Japanese food in London splits by **format**, not by price. A seven-seat sushi c
 | **Hackney** | Koya Ko (Broadway Market) |
 | **Islington & north** | Jin Kichi (Hampstead), Monohon Ramen |
 | **Covent Garden** | Kanada-Ya |
-| **South London** | Kurisu Omakase (Brixton) |
 
 **Price guide:** **£** under £20 · **££** £20–£45 · **£££** £50–£90 · **££££** £120+.
 
@@ -124,20 +123,6 @@ Mitsuhiro Araki ran a three-Michelin-star restaurant in Ginza, Tokyo, before ope
 A one-hour omakase runs Tuesday to Friday at 6pm, served piece by piece at the counter. The à la carte has nigiri topped with ponzu jelly, rolls filled with yellowtail and truffle mayonnaise, sashimi and ceviche.
 
 **£££. Open Tuesday to Saturday, closed Sunday and Monday.** Book on its site, or phone 020 7636 4455. A short walk from Oxford Circus.
-
-### Kurisu Omakase, Brixton
-
-![Kurisu Omakase in London](../../assets/articles/best-japanese-restaurants-london/kurisu-omakase.jpg)
-
-*Kurisu Omakase.*
-
-*££££ · eighteen courses* · Cited by 1 source
-
-**Eighteen courses in Brixton**, where chef Chris Restrepo runs Japanese technique through his Thai-Colombian background. It is held inside Ichiban Sushi, the neighbourhood restaurant on Atlantic Road.
-
-The structure is omakase but the seasoning is not: Japanese cooking meeting Thai and Colombian flavours, served at an eight-person counter.
-
-**££££, and you reserve through its SevenRooms page.**
 
 ---
 
