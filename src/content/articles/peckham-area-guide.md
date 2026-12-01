@@ -194,7 +194,7 @@ This is a selection; see the [full restaurant list](/articles/eat-in-london-guid
 | **Artusi** | Seasonal Italian | ££ | A Bellenden Road neighbourhood restaurant with a short changing menu |
 | **Bà Ba** | Vietnamese | ££ | The Nguyen family's southern Vietnamese room on Peckham Rye, renamed from Bánh Bánh in 2026 |
 | **Mr Bao** | Taiwanese | ££ | Gua bao and Taiwanese small plates |
-| **Guacamoles** | Birria tacos | £ | Tortillas pressed to order and dipped in birria juice, in Rye Lane Market |
+| **Guacamoles** | Birria tacos | £ | Hand-made tortillas, in Rye Lane Indoor Market |
 | **Old Spike** | Coffee | £ | Trains and employs people who have experienced homelessness; the Peckham Rye site is a cafe, the roastery has moved to Brixton |
 
 **Two things on or near Rye Lane.** **Lai Rai** has the only Michelin Bib Gourmand for Vietnamese cooking in the UK and Ireland, awarded in February 2026, which makes [Vietnamese food in London](/articles/best-vietnamese-restaurants-london/) more than Kingsland Road. And **Peckham Cellars** on Queens Road is one of three [wine bars](/articles/best-wine-bars-london/) named by more independent sources than any other in the city, with a shop alongside the bar, so the same bottle is usually cheaper off the shelf than off the list.

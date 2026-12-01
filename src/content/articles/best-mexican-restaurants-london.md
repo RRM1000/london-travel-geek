@@ -1,7 +1,7 @@
 ---
 title: "The Best Mexican Restaurants in London"
 seoTitle: "Best Mexican Restaurants London 2026: Tacos and Beyond"
-description: "Mexican technique on entirely British ingredients, grasshopper guacamole in Bermondsey, and a Walthamstow stall pressing its own tortillas."
+description: "Mexican technique on entirely British ingredients, grasshopper guacamole in Bermondsey, and a Walthamstow kitchen cooking chilaquiles and quesadillas de comal."
 heroImage: "../../assets/articles/best-mexican-restaurants-london/best-mexican-restaurants-london.jpg"
 heroImageAlt: "Tacos al pastor topped with onion and coriander, with lime wedges alongside"
 heroImageCredit: "Abner Velázquez"
@@ -10,7 +10,8 @@ heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-31
 updatedAt: 2026-12-01
-reviewBy: 2027-01-26
+lastFullCheck: 2026-12-01
+reviewBy: 2026-12-31
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -20,7 +21,7 @@ faq:
   - q: "What is the best Mexican restaurant in London?"
     a: "Kol in Marylebone, where Santiago Lastra cooks Mexican technique using no imported produce at all — the constraint is deliberate, and it holds a Michelin star. Cavita, also in Marylebone, is Time Out's pick."
   - q: "Where can I get good cheap tacos in London?"
-    a: "The market stalls and arches. Guacamoles trades from Peckham, Tooting and Hackney Wick markets with hand-pressed tortillas. Taquiza in a Rye Lane arch charges £6 a taco. Taca Tacos in Deptford Market Yard does six-hour beef birria, Tacos Padre at Borough Market sells three tacos for £11.90, and Club Mexicana is entirely vegan."
+    a: "The market stalls and arches. Guacamoles trades from Peckham, Tooting and Hackney Wick markets with hand-made tortillas. Taquiza in a Rye Lane arch charges £6 a taco. Taca Tacos in Deptford Market Yard does six-hour beef birria, Tacos Padre at Borough Market sells three tacos for £11.90, and Club Mexicana is entirely vegan."
   - q: "Is London Mexican food authentic?"
     a: "The top end is unusually serious about it. Santo Remedio cooks the dishes most London Mexicans skip, and Kol works entirely from British produce. The high-street burrito chains are a different thing altogether."
   - q: "Where do I find good mezcal in London?"
@@ -79,11 +80,11 @@ In the order this guide covers them, not a ranking.
 | **Corrochio's** | Dalston | £££ | Book; closed Monday | Tacos, weekend brunch with birria quesadillas |
 | **Fonda** | Mayfair | £££ | Book | Regional Mexican classics on British produce |
 | **Homies on Donkeys** | Leytonstone | £ | Takes bookings; closed Sunday and Monday | Tacos |
-| **Guacamoles** | Peckham, Tooting, Hackney Wick | £ | Walk-in | Birria tacos with consommé |
+| **Guacamoles** | Peckham, Tooting, Hackney Wick | £ | Walk-in | Birria tacos, pozole |
 | **Tacos Padre** | Borough Market | ££ | Walk-up; closed Monday | Beef suadero tacos, three for £11.90 |
 | **Taquiza** | Peckham | £ | Takes bookings; Wednesday to Saturday, evenings | Suadero, carnitas en adobo, £6 a taco |
 | **Taca Tacos** | Deptford, Peckham | ££ | Deptford walk-in, Peckham Saturday and Sunday only; closed Monday | Six-hour beef birria |
-| **Comalera** | Walthamstow | £ | Walk-in | Tacos on tortillas pressed to order |
+| **Comalera** | Walthamstow | £ | Walk-in | Chilaquiles, quesadillas de comal; £5 to £8 a dish |
 | **Club Mexicana** | Mayfair, Liverpool Street | ££ | Walk-in | Jackfruit carnitas, vegan al pastor |
 
 ## Mexican in Soho and the West End
@@ -282,15 +283,15 @@ Tacos, with al pastor, birria and baja fish among them.
 
 *£ · three market stalls* · Cited by 4 sources
 
-**Hand-pressed tortillas dipped in birria juice before they hit the griddle**, from market stalls.
+**Hand-made tortillas with birria, carnitas, prawn and beef tongue fillings**, from market stalls.
 
-**Birria tacos** are the order: slow-cooked beef, the tortilla stained and crisped in the fat and juices, served with a cup of consommé to dip. Three sites now — Peckham, Tooting and Hackney Wick — all counters.
+**Birria tacos** are the order, and the **pozole**, a Mexican hominy stew, is the alternative when you want a bowl. The Peckham stall is in Rye Lane Indoor Market, at 48 Rye Lane, and its menu is gluten free. Three sites — Peckham, Tooting and Hackney Wick — all counters.
 
 ![Three birria tacos on a plate with a cup of consomme, guacamole and a lime wedge](../../assets/articles/best-mexican-restaurants-london/guacamoles.jpg)
 
-*Birria tacos at Guacamoles.*
+*Birria tacos with consommé at Guacamoles.*
 
-**£, walk-in.** Order the consommé.
+**£, walk-in.**
 
 ### Tacos Padre, Borough Market
 
@@ -341,9 +342,9 @@ The **beef birria taco** is the signature: beef braised for six hours in chillie
 
 *£ · 2 min from St James Street · walk-in* · Cited by 3 sources
 
-**A Walthamstow stall pressing its own tortillas.**
+**A small kitchen inside Crate St James in Walthamstow, named for the tortilla griddle.**
 
-A *comal* is the flat griddle a tortilla is cooked on: masa is pressed and griddled to order. A short list of fillings and salsas made on site.
+A *comal* is the flat griddle a tortilla is cooked on. Founder Sarai cooks a menu of five dishes: the **chilaquiles** (tortilla chips in red salsa, with sour cream, queso fresco and an egg if you ask) and the **quesadillas de comal** are the orders. Tamales appear as specials, announced on its Instagram. Dishes cost £5 to £8.
 
 **£, walk-in.** Open Friday and Saturday 1pm to 8pm and Sunday 12pm to 4pm.
 
