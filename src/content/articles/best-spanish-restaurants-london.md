@@ -227,7 +227,7 @@ From the Salt Yard group, so the **courgette flowers with goat's cheese and hone
 
 ### Parrillan, King's Cross
 
-*£££ · Coal Drops Yard · grill at the table* · Cited by 2 sources
+*£££ · Coal Drops Yard · grill at the table · closed for the winter, reopens March 2027* · Cited by 2 sources
 
 **You get your own small charcoal grill at the table and cook the skewers yourself.**
 
