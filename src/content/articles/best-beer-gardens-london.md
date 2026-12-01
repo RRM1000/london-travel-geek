@@ -10,6 +10,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-03-15
 sites: [london]
 canonicalSite: london
@@ -26,7 +27,7 @@ faq:
   - q: "Which London pub gardens show live sport?"
     a: "The Duke of Edinburgh has a giant projector screen in the garden, The Crooked Billet and The King's Arms both have big garden screens, and the huts at the Hope and Anchor, The Leather Bottle and The Castle in Tooting each have their own TV."
   - q: "Which London beer gardens are by the river?"
-    a: "The Ship in Wandsworth and The Crabtree in Fulham are on the Thames, The White Swan sits on the riverside at Twickenham, and The King's Arms in Wandsworth backs onto the River Wandle."
+    a: "The Ship in Wandsworth and The Crabtree in Fulham are on the Thames, and The White Swan sits on the riverside at Twickenham."
 ---
 
 **The most-named beer gardens in London are The Duke of Edinburgh in Brixton and The Ship in Wandsworth, with People's Park Tavern in Victoria Park next. Time Out's number one is The Faltering Fullback in Finsbury Park.**
@@ -57,7 +58,7 @@ This guide counts how many independent lists name each pub for its garden. For r
 | **The Avalon** | Balham | A covered, heated courtyard and front terrace; the back garden is shut October to March |
 | **People's Park Tavern** | Victoria Park | The Greenhaus, a glasshouse for winter drinking |
 | **The Prince** | West Brompton | A retractable roof over the garden and its bar |
-| **The Stag** | Belsize Park | A Garden Room with a retractable roof and a log burner |
+| **The Stag** | Belsize Park | An all-year Garden Room for dining and drinks |
 | **The King's Arms** | Wandsworth | The Moatside, a covered area for up to 60, plus huts |
 | **The Eagle** | Shepherd's Bush | A covered and heated garden, plus covered huts |
 
@@ -94,7 +95,7 @@ An ivy-covered, family-run Irish pub on a residential street near Finsbury Park 
 
 *The Duke of Edinburgh on Ferndale Road. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Duke_of_Edinburgh_pub_in_Brixton.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden the pub bills as one of South London's biggest and a **giant projector screen** for live sport; commentary is played only indoors. Beers include Brixton Brewery's on tap, cocktails are £11, and there is a happy hour until 7pm on weekdays. **The garden closes at 9.30pm every day**, and there is no cover or heating. Tables for two to twenty can be booked with a £25 card hold, charged only if you do not turn up. Under-18s until 7pm Monday to Friday and 5pm at weekends. It opens at 4pm Monday to Thursday, 3pm on Friday and noon at weekends.
+A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden the pub bills as one of South London's biggest and a **giant projector screen** for live sport; commentary is played only indoors. Beers include Brixton Brewery's on tap, cocktails are £11, and there is a happy hour until 7pm on weekdays. **The garden closes at 9.30pm every day.** Tables for two to twenty can be booked with a £25 card hold, charged only if you do not turn up. Under-18s until 7pm Monday to Friday and 5pm at weekends. It opens at 4pm Monday to Thursday, 3pm on Friday and noon at weekends.
 
 ### The Ship, Wandsworth — on the Thames
 
@@ -104,7 +105,7 @@ A 1930s pub on Ferndale Road, a short walk from Brixton station, with a garden t
 
 *The Ship on Jews Row. Photo: [Bill Boaden](https://commons.wikimedia.org/wiki/File:The_Ship,_Wandsworth_-_geograph.org.uk_-_4706098.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-A Young's pub on Jews Row with its outside space in several parts: decking on the river under the Ship sign, riverside cabins with their own screens, a **covered and heated pergola** in front of the outside bar, and a front terrace with heaters and an awning. Burgers come from the Ship Shack (order at the bar and they text you); cocktails are £14.50. **The riverside decking is walk-in only, all year**; the cabins, pergola and front terrace can be booked. Rugby is shown inside and out. It is over-21s from 5pm on Fridays and 3pm on Saturdays.
+A Young's pub on Jews Row with its outside space in several parts: decking on the river under the Ship sign, riverside cabins with their own screens, a **covered and heated pergola** in front of the outside bar, and a front terrace with heaters and an awning. Burgers come from the Ship Shack (order at the bar and they text you); cocktails are about £15. **The riverside decking is walk-in only, all year**; the cabins, pergola and front terrace can be booked. Rugby is shown inside and out. It is over-21s from 5pm on Fridays and 3pm on Saturdays.
 
 ### People's Park Tavern — in Victoria Park
 
@@ -126,7 +127,7 @@ A pub on the edge of Victoria Park in Hackney with long rows of picnic tables on
 
 *The Albion on Thornhill Road. Photo: [Ewan Munro](https://commons.wikimedia.org/wiki/File:Albion,_Barnsbury,_N1_%284229553468%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-A Georgian pub in the Barnsbury conservation area off Upper Street, with **over 450 square metres of wisteria-covered garden** reached through French windows from the dining room, and log fires and panelling inside. It is a roast pub: 45-day dry-aged sirloin is £29, slow-roast lamb shoulder £27. The garden is used through the year but has no heating, and it closes at 9.45pm. Tables book through SevenRooms with a card; cancel within 48 hours and it is £25 a head.
+A Georgian pub in the Barnsbury conservation area off Upper Street, with **over 450 square metres of wisteria-covered garden** reached through French windows from the dining room, and log fires and panelling inside. It is a roast pub: dry-aged Scotch beef rump is £29, slow-roast lamb shoulder £27. The garden closes at 9.45pm. Tables book through SevenRooms with a card; cancel within 48 hours and it is £25 a head.
 
 ### Pub on the Park — London Fields
 
@@ -202,7 +203,7 @@ An independent pub on Culford Road, named after an island off the north Norfolk 
 
 *Clapton · Cited by 7 sources · #22 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=652fa217c3b8976d37310017)*
 
-A Young's pub on Upper Clapton Road whose refurbished garden now has **a new retractable roof over most of it**, heaters, blankets and an outdoor bar. Several screens and one very large one show Sky and TNT football and live rugby; there are film nights and DJ nights in the garden and a weekly quiz. Pints come from local breweries. Book a spot through the pub's site.
+A Young's pub on Upper Clapton Road whose refurbished garden now has **a new retractable roof over most of it**, heaters, blankets and an outdoor bar. Several screens and one very large one show Sky and TNT football and live rugby; there are film nights and DJ nights in the garden and a weekly quiz. Pints come from local breweries, and the kitchen runs until 10pm Monday to Saturday. Book a spot through the pub's site.
 
 ### The Stag, Belsize Park — cabanas and a Garden Room
 
@@ -212,7 +213,7 @@ A Young's pub on Upper Clapton Road whose refurbished garden now has **a new ret
 
 *The garden at The Stag, Fleet Road, Belsize Park. Photo: [Hari Thapasya](https://maps.google.com/maps/contrib/113671196201737401449) on Google Maps.*
 
-A Young's local on Fleet Road, six minutes' walk from Hampstead Heath, with a big garden of cabanas for drinks and sport, and a **Garden Room with a retractable roof and a log burner** that is used as a dining room all year. There are 20 beer lines plus five rotating taps, and a menu of seven seasonal martinis. Quiz on Mondays at 7pm, a DJ on Fridays. Cabanas and the Garden Room book through the pub's site.
+A Young's local on Fleet Road, six minutes' walk from Hampstead Heath, with a big garden of cabanas for drinks and sport, and a **Garden Room** for dining and drinks that is open all year. There are 20 beer lines plus five rotating taps, and a menu of seven seasonal martinis. Quiz on Mondays at 7pm, a DJ on Fridays. Cabanas and the Garden Room book through the pub's site.
 
 ### The Prince, West Brompton — a roof over the garden
 
@@ -246,7 +247,7 @@ A Young's pub tucked into Canonbury Place, a short walk from Highbury & Islingto
 
 A pub on Mornington Terrace between Camden's markets and Regent's Park, with a large garden behind a wooden gate that the pub offers to groups. Inside it is homely and a little eccentric, with what it calls an explorative drinks menu. Book a table online; garden groups use the enquiry form.
 
-### The King's Arms, Wandsworth — the Wandle and a big screen
+### The King's Arms, Wandsworth — huts and a big screen
 
 *Wandsworth · Cited by 6 sources · [book a hut](https://bookings.designmynight.com/book?venue_id=59141f1dff52d644b6659934)*
 
@@ -254,7 +255,7 @@ A pub on Mornington Terrace between Camden's markets and Regent's Park, with a l
 
 *The King's Arms, Wandsworth High Street. Photo: [rob biagini](https://maps.google.com/maps/contrib/100514598819136691539) on Google Maps.*
 
-A Young's pub on Wandsworth High Street whose garden runs down to the River Wandle. It has huts with TVs, a Mega Hut for ten to twenty-five, and **the Moatside, a covered area for up to 60** along the river. A very large screen shows live sport, there is a burger shack and a garden bar, and live music in the garden every Saturday. Dogs are very welcome; children until 8pm.
+A Young's pub on Wandsworth High Street. The garden has huts with TVs, a Mega Hut for ten to twenty-five, and **the Moatside, a covered area for up to 60**. A very large screen shows live sport, there is a burger shack, and live music plays in the garden every Saturday. Dogs are very welcome; children until 8pm.
 
 ### The Crown and Shuttle, The White Swan and The Magic Garden
 
@@ -268,7 +269,7 @@ A Young's pub on Wandsworth High Street whose garden runs down to the River Wand
 
 *The White Swan's riverside terrace. Photo: [Robert Lamb](https://commons.wikimedia.org/wiki/File:View_of_The_White_Swan_pub_on_Riverside_-_geograph.org.uk_-_5039948.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**The Crown and Shuttle** is an East End pub on Shoreditch High Street with a garden reached by steps that closes at 10.30pm; a burger or wings with a pint is £17.50 from noon to 3pm Tuesday to Friday, and bookings go through its enquiry form. **The White Swan** is a 17th-century pub on the Thames at Twickenham, ten minutes' walk from the station; on Twickenham rugby days it opens early and serves no food. **The Magic Garden** on Battersea Park Road is a music pub with a large garden where it hands out blankets and hot water bottles, a pub quiz on Wednesdays, an open jam night on Thursdays and free blues gigs on Sundays.
+**The Crown and Shuttle** is an East End pub on Shoreditch High Street with a garden reached by steps that closes at 10.30pm; a burger or wings with a pint is £17.50 from noon to 3pm Tuesday to Friday, and bookings go through its enquiry form. **The White Swan** is a 17th-century pub on the Thames at Twickenham, ten minutes' walk from the station and about twenty from Twickenham Stadium. **The Magic Garden** on Battersea Park Road is a music pub with a large garden where it hands out blankets and hot water bottles, a pub quiz on Wednesdays, an open jam night on Thursdays and free blues gigs on Sundays.
 
 ### The Eagle, The Avalon and The Castle
 
@@ -290,17 +291,7 @@ A Young's pub on Wandsworth High Street whose garden runs down to the River Wand
 
 *The Flask's front terrace in winter. Photo: [Jim Osley](https://commons.wikimedia.org/wiki/File:%22The_Flask%22_public_house,_Highgate_-_geograph.org.uk_-_5215230.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-A Fuller's pub on Highgate West Hill whose stable block dates from 1663, with two 17th-century horseboxes still inside; the main pub is from the 1720s, with its shutter-window bar and bullseye glass. The front terrace of benches sits on a cobbled forecourt, and there is a garden as well. Cask ales and a real fire inside. The only cover outside is a smoking shelter. Food Monday to Saturday until 10pm; book through the panel on its site.
-
-### The Fox & Firkin — Lewisham, with a railway carriage
-
-*Lewisham · Cited by 3 sources · #4 of 24, Time Out · [book a table](https://bookings.designmynight.com/book?venue_id=64538e6390fe670184568613&source=partner)*
-
-![Drinkers at picnic tables in a garden hung with bunting and fairy lights.](../../assets/articles/best-beer-gardens-london/the-fox-and-firkin-lewisham-with-a-railway-carriage.jpg)
-
-*The garden at The Fox & Firkin, Lewisham High Street. Photo: [Fox & Firkin](https://maps.google.com/maps/contrib/110820922058754355349) on Google Maps.*
-
-A live-music pub on Lewisham High Street with a backyard garden that has **covered areas**, a restored 1950s first-class railway carriage for private hire, a pizza van and the Firkin Brewery next door, whose beer it pours. There is live music most nights, reggae to folk to jazz, and the garden is used as a stage. Family-friendly until 8pm and 18+ after; no table bookings during events, and some events are ticketed.
+A Fuller's pub on Highgate West Hill that has stood on this spot since at least 1663; the present buildings date from the early 18th century. The front terrace of benches sits on a cobbled forecourt, and there is a garden as well. Cask ales and a real fire inside. The only cover outside is a smoking shelter. Food Monday to Saturday until 10pm; book through the panel on its site.
 
 ### The Black Eel — Dalston, behind a pie-and-mash shop
 
