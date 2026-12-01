@@ -57,7 +57,7 @@ The classic is a **salt beef beigel on Brick Lane**, sold at four in the morning
 | **Notting Hill** | Secret Sandwich Shop |
 | **Dalston & Hackney** | The Dusty Knuckle, Bánh |
 | **Stroud Green** | Max's Sandwich Shop |
-| **Westminster & Southwark** | Regency Café, Terry's Café |
+| **Southwark** | Terry's Café |
 | **Shepherd's Bush** | Sam Sandwiches, Mr Falafel |
 | **South London** | Chatsworth Bakehouse, Milk (Balham) |
 
@@ -239,16 +239,6 @@ Fergus Henderson's **bacon sandwich** on soft white bread.
 
 > ⚠️ **There is no breakfast service.** The earliest seating is **noon**, every day: lunch runs to 3pm, a bar menu fills 3pm to 5pm, and supper starts at 5.30pm on weekdays and 6pm at weekends. The menu changes daily, so check the bacon sandwich is on before making a special trip.
 
-### Regency Café, Westminster
-
-*17–19 Regency Street · Mon–Sat, closed Sundays*
-
-The 1946 black-tiled frontage, the order shouted across the room, and a **set breakfast at £9.99** — one egg, two bacon, sausage, beans or tomatoes, toast or bread, and tea or coffee. It has appeared in *Layer Cake* and *Pride* among others.
-
-**Monday to Saturday 7am to 3.30pm, closed Sunday.** There is usually a queue out of the door by nine on a Saturday, but it moves. The café has been run by **Fevzi and Zafer Gungor** since late 2024.
-
-17–19 Regency Street, SW1P 4BY, ten minutes from Westminster or Pimlico.
-
 ### Terry's Café, Southwark
 
 *156–158 Great Suffolk Street SE1 1PE · daily 7.30am–3pm*
@@ -350,7 +340,7 @@ Six **bánh mì** on the menu — char siu pork, pâté, pork belly — on the s
 * **Beigel Bake**, Brick Lane — **smoked salmon and cream cheese at £4.50**, salt beef at £7.50, twenty-four hours a day.
 * **Tongue & Brisket** — **£8** for home-cured salt beef.
 * **Kappacasein**, Borough Market — **£8** for the toastie, Thursday to Saturday.
-* **The caffs.** Regency Café's set breakfast is **£9.99**; Terry's and Scotti's are cheaper still for a bacon roll. These are full meals, not snacks.
+* **The caffs.** Terry's and Scotti's do a bacon roll for a few pounds. These are full meals, not snacks.
 * **Markets.** **Borough Market**, **Shepherd's Bush Market** (Sam Sandwiches and Mr Falafel, both enormous and both cheap) and **Old Spitalfields** are where the value is concentrated.
 * **Go at the right time.** Porterford's hot counter stops at 2pm and Secret Sandwich Shop closes at 3pm.
 
@@ -362,5 +352,5 @@ For the rest, our [complete guide to eating in London](/articles/eat-in-london-g
 
 ## What to know
 
-* **Check the trading days before you travel.** Kappacasein is Thursday to Saturday. Secret Sandwich Shop closes at 3pm. Chatsworth Bakehouse is open Wednesday to Saturday only, with pre-orders collected from 120a. Porterford is weekdays only and Regency is closed on Sunday.
+* **Check the trading days before you travel.** Kappacasein is Thursday to Saturday. Secret Sandwich Shop closes at 3pm. Chatsworth Bakehouse is open Wednesday to Saturday only, with pre-orders collected from 120a. Porterford is weekdays only.
 * **Cash is still a thing here.** The beigel shops and several of the caffs are cash-friendly in a way the rest of London stopped being. Carry some.

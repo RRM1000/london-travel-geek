@@ -189,7 +189,6 @@ South along the river from Parliament towards Tate Britain, and much the quietes
 | Spot | Style | Price | Why go |
 | --- | --- | --- | --- |
 | **The Cinnamon Club** | Fine-dining Indian | £££ | In the old Westminster Public Library; book ahead |
-| **Regency Cafe** | Traditional cafe | £ | 1940s tiled interior, full English, cash-friendly queues |
 | **The Red Lion** | Historic pub | £ | Whitehall pub used by MPs; division bell on the wall |
 | **Tate Britain Cafe** | Museum cafe | ££ | Fifteen minutes south along the river, and much calmer |
 | **Seven Dials or Soho** | Anything | — | Walk north for dinner |
@@ -249,7 +248,7 @@ The [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) finishes at G
 2. **Not booking the Churchill War Rooms.** Timed slots sell out well in advance.
 3. **Photographing Big Ben from directly underneath.** Cross to the far side of the bridge; you cannot fit the tower in from the station side.
 4. **Standing at the Palace railings for the Guard.** By 10:30 you will see nothing. Watch from the Victoria Memorial steps, or go to Horse Guards instead — but only Monday, Wednesday or Friday if you want the full ceremony rather than the shorter inspection.
-5. **Eating beside Westminster Bridge.** The restaurants immediately around the bridge are poor value. Walk to Regency Cafe or head north.
+5. **Eating beside Westminster Bridge.** The restaurants immediately around the bridge are poor value. Head north instead.
 6. **Taking the Tube one stop to Waterloo.** Walking across the bridge takes ten minutes and is the better experience.
 
 ## Where to stay

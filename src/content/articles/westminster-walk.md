@@ -276,7 +276,7 @@ Where to eat depends on where you are on the route.
 
 **The Supreme Court café — the start of the walk.** Free to walk into, weekdays only: sandwiches, cakes and coffee, fifty metres from Parliament Square.
 
-If you have a Churchill War Rooms ticket, its café runs **10am to 5pm daily** and is inside the security line, so it only works if you are going in anyway. For the sit-down restaurants — the Cinnamon Club, the Regency Cafe, the Whitehall pubs — the [area guide covers them](/articles/westminster-area-guide/#where-to-eat-and-drink).
+If you have a Churchill War Rooms ticket, its café runs **10am to 5pm daily** and is inside the security line, so it only works if you are going in anyway. For the sit-down restaurants — the Cinnamon Club, the Whitehall pubs — the [area guide covers them](/articles/westminster-area-guide/#where-to-eat-and-drink).
 
 <div data-stay-strip></div>
 

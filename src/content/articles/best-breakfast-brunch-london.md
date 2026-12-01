@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-breakfast-brunch-london/the-table-full-en
 heroImageAlt: "A full English breakfast of fried eggs, sausage, bacon, beans, grilled tomato and a field mushroom at The Table Cafe in Southwark"
 publishedAt: 2026-08-25
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
@@ -16,11 +17,11 @@ faq:
   - q: "Where is the best breakfast in London?"
     a: "The Wolseley on Piccadilly, in a 1920s car showroom, serves breakfast from 7am on weekdays. Dishoom's bacon naan roll is the dish people queue for. Hide, in Mayfair, won the Breakfast category at the FACT Dining Awards London 2026. For a view, Duck & Waffle is forty floors up and open around the clock."
   - q: "Where can I get breakfast very early or very late in London?"
-    a: "Duck & Waffle in the City serves 24 hours. The Polo Bar opposite Liverpool Street has traded 24 hours since 1953 and has no front door. Both do a fry-up at any hour."
+    a: "Duck & Waffle in the City serves 24 hours. The Polo Bar opposite Liverpool Street has traded 24 hours since 1953. Both do a fry-up at any hour."
   - q: "Do I need to book brunch in London?"
     a: "At weekends, yes for the popular rooms — Granger & Co, Caravan and The Wolseley all fill. Dishoom takes bookings before 6pm for any party size. Most independent cafés are walk-in and the queue moves."
   - q: "Where can I get a cheap breakfast in London?"
-    a: "Wetherspoons open at 8am and serve a cooked breakfast for a few pounds, and with around 37 branches in central London there is usually one nearby. The Crosse Keys (a former banking hall) and Hamilton Hall (a former hotel ballroom) are the two in notable buildings. Ginger & White in Hampstead does a proper bacon sandwich and flat white, and Beany Green sits on the Little Venice towpath."
+    a: "Wetherspoons serve a cooked breakfast for a few pounds from opening time, between 7am and 9am at the central branches. The Crosse Keys (a former banking hall) and Hamilton Hall (a former hotel ballroom) are two in notable buildings. Ginger & White in Hampstead does a proper bacon sandwich and flat white, and Beany Green sits on the Little Venice towpath."
   - q: "What is the difference between London brunch and a full English?"
     a: "Brunch here mostly means the Australian import — smashed avocado, ricotta hotcakes, flat whites — which arrived with Granger & Co and Caravan. A full English is the traditional fry-up, and the best ones are in cafés and pubs rather than brunch rooms."
 ---
@@ -44,8 +45,8 @@ London does two breakfasts: the **Australian brunch** the city imported around 2
 > 📅 **Booking, at a glance.**
 > **Book weeks ahead:** Duck & Waffle (the window tables especially), Hide, Fallow, Akub.
 > **Book a few days ahead, and always for a weekend:** The Wolseley, Berners Tavern, Bistrotheque, Carmel, Mr Bao, The Laundry, Inis, Megan's.
-> **Bookable but rarely needed at breakfast:** Dishoom takes any party size before 6pm, and mornings barely queue. Caravan and The Good Egg both book online and both usually have a weekday morning table. The Table Café books through its own site.
-> **Walk-in only — turn up and wait:** Granger & Co, Milk, Esters, Ginger & White, Kaffeine, Prufrock, WatchHouse, Beany Green, The Breakfast Club.
+> **Bookable but rarely needed at breakfast:** Dishoom takes any party size before 6pm, and mornings barely queue. Caravan and The Good Egg both book online and both usually have a weekday morning table. The Table Café and The Breakfast Club book through their own sites.
+> **Walk-in only — turn up and wait:** Granger & Co, Milk, Esters, Ginger & White, Kaffeine, Prufrock, WatchHouse, Beany Green.
 > *The queue is the real cost at the walk-ins: Granger & Co before 10am or around 3pm gets you straight in, and Milk rarely runs past half an hour.*
 
 ## Where they are
@@ -85,11 +86,11 @@ The menu runs from viennoiserie and classic egg dishes through to a full English
 
 ### Dishoom, Covent Garden
 
-*££ · 3 min from Covent Garden · 7 London sites* · Cited by 14 sources · #14 of 25 in Time Out's breakfasts
+*££ · 3 min from Covent Garden · 8 London sites* · Cited by 14 sources · #14 of 25 in Time Out's breakfasts
 
 The original, opened in **2010** by cousins Shamil and Kavi Thakrar, modelled on the **Irani cafés of 1960s Bombay**: sepia photographs, ceiling fans, marble-topped tables, bentwood chairs.
 
-The **bacon naan roll** is smoked streaky bacon, cream cheese, chilli-tomato jam and herbs in a fresh naan, and there is a double version at £9. Beside it, **akuri** (soft eggs with chilli, coriander and ginger), the Big Bombay, and chai poured from a height.
+The **bacon naan roll** is smoked streaky bacon, cream cheese, chilli-tomato jam and herbs in a fresh naan, at £11.70, and there is a double version at £13.90. Beside it, **akuri** (soft eggs with chilli, coriander and ginger), the Big Bombay, and chai poured from a height.
 
 <div class="photo-row">
 
@@ -99,7 +100,7 @@ The **bacon naan roll** is smoked streaky bacon, cream cheese, chilli-tomato jam
 
 </div>
 
-**Breakfast and lunch barely queue, unlike the evenings**, and any party size can book before 6pm ([book a table](https://www.sevenrooms.com/explore/dishoom/reservations/create/search?venues=dishoombattersea%2Cdishoomcarnaby%2Cdishoomcanarywharf%2Cdishoomcoventgarden%2Cdishoomkensington%2Cdishoomkingscross%2Cdishoomshoreditch%2Cdishoombirmingham%2Cdishoomedinburgh%2Cdishoomglasgow%2Cdishoomleeds%2Cdishoommanche)). Dishoom Borough, the eighth London site, opened on 21 October 2026.
+**Breakfast and lunch barely queue, unlike the evenings**; breakfast runs 8am–11.45am on weekdays and 9am–11.45am at weekends, and any party size can book before 6pm ([book a table](https://www.sevenrooms.com/explore/dishoom/reservations/create/search?venues=dishoombattersea%2Cdishoomcarnaby%2Cdishoomcanarywharf%2Cdishoomcoventgarden%2Cdishoomkensington%2Cdishoomkingscross%2Cdishoomshoreditch%2Cdishoombirmingham%2Cdishoomedinburgh%2Cdishoomglasgow%2Cdishoomleeds%2Cdishoommanche)). Dishoom Borough, the eighth London site, opened on 21 October 2026.
 
 
 ### Duck & Waffle, City of London
@@ -126,7 +127,7 @@ The dish it is named for is **two waffles stacked with a confit duck leg and a f
 
 Smoked salmon and scrambled egg on sourdough, **brioche French toast**, eggs Florentine and a full English, with lighter fruit and pastry options. The signature flourish is a **Bloody Mary trolley** wheeled to the table with three different twists to choose from.
 
-Breakfast runs daily, with brunch on Saturday and a Sunday lunch. **[Book](https://www.opentable.com/booking/restref/availability?restref=96693) for weekends**; on a weekday morning you can usually walk in.
+Breakfast runs daily from 7am, to 10.30am on weekdays and 11am at weekends, with brunch on Saturday and a Sunday lunch. **[Book](https://www.opentable.com/booking/restref/availability?restref=96693) for weekends**; on a weekday morning you can usually walk in.
 
 ### Hide, Mayfair
 
@@ -146,11 +147,11 @@ It won **Best Breakfast** at the FACT Dining Awards London 2026, where a panel o
 
 ![Brunch at Fallow on a marble counter: a croissant sandwich, an egg-topped muffin and mushrooms on toast](../../assets/articles/best-breakfast-brunch-london/fallow.jpg)
 
-The St James's Market kitchen from two ex-Dinner chefs, cooking nose-to-tail. The dinner menu is known for a **smoked cod's head with sriracha butter** and ex-dairy-cow steak, and breakfast follows the same approach.
+The St James's Market kitchen from two ex-Dinner chefs, cooking nose-to-tail. The dinner menu is known for a **smoked cod's head with sriracha butter** and ex-dairy-cow steak.
 
-The **Fallow Full** — smoked bacon, black pudding, sausage, herbed mushrooms, fried eggs, tomatoes and sourdough — sits alongside a **Black Pudding Benedict**, Turkish eggs, wild mushrooms on toast, and the **corn ribs with kombu seasoning** from the dinner menu. Rye sourdough with Longman's butter, and a granola with London honey.
+The **Fallow Full** (£24) — smoked bacon, black pudding, sausage, herbed mushrooms, fried eggs, tomatoes and sourdough — sits alongside a **Black Pudding Benedict** on a honey waffle (£16, or £26 as a main), croissant royales, wild mushrooms on toast and a granola with London honey.
 
-**52 Haymarket**, a few minutes from Piccadilly Circus. Book ([book a table](https://www.sevenrooms.com/explore/fallowstjames/reservations/create/search?venues=roe%2Cfallowstjames%2Cfowl)); it is a restaurant rather than a café, and it fills.
+**52 Haymarket**, a few minutes from Piccadilly Circus. Breakfast is served Monday to Friday, 7.30am–10.30am, with a Saturday brunch from 9am; on Sunday the restaurant opens at 11.30am. Book ([book a table](https://www.sevenrooms.com/explore/fallowstjames/reservations/create/search?venues=roe%2Cfallowstjames%2Cfowl)); it is a restaurant rather than a café, and it fills.
 
 ### Mount St. Restaurant, Mayfair
 
@@ -164,7 +165,7 @@ A first-floor dining room above The Audley pub at **41–43 Mount Street**, betw
 
 The **Full English** is £26.50. The rest of the menu runs from **Omelette Arnold Bennett** (£22.50), a **Stepney kipper** (£18) and a London rarebit (£14) to an **Oscietra caviar omelette** at £48.
 
-**Breakfast runs from 7.30am on weekdays and 9am at weekends, with a Saturday brunch from 12 to 4** ([book a table](https://www.sevenrooms.com/reservations/mountstrestaurant)).
+**Breakfast runs 7.30am–10.30am on weekdays and 9am–10.45am at weekends. Brunch is Saturdays only, 12.30pm–3.30pm** ([book a table](https://www.sevenrooms.com/reservations/mountstrestaurant)).
 
 ### 45 Jermyn St., St James's
 
@@ -198,7 +199,7 @@ A brasserie at **34 Duke Street** with a bar à vins, and a deli counter that op
 
 The breakfast menu has **French toast with vanilla and hazelnut chocolate (£18)**, a **jambon blanc sandwich** with fried eggs, potato rösti and gruyère (£16), eggs Benedict, Royale and Florentine, and porridge with dates, banana and cocoa nibs. Caviar can be added to scrambled eggs.
 
-**Bookings open two months ahead**, breakfast included, and the terrace and Frank's bar take none ([the venue's site](https://www.maisonfrancois.london/)).
+Breakfast starts at 7am Monday to Thursday and 9am on Friday and Saturday; on Sunday the doors open at noon. **Bookings open two months ahead**, breakfast included, and the terrace and Frank's bar take none ([the venue's site](https://www.maisonfrancois.london/)).
 
 ### Pavyllon, Mayfair
 
@@ -226,19 +227,19 @@ The **Mayfair Muffin** (£28) is a Cumberland sausage, cheddar, pommes Anna and 
 
 Bill Granger opened his Sydney brunch café in Notting Hill in 2011. It is the original and the **smallest of the four** London sites.
 
-The **ricotta hotcakes with fresh banana and honeycomb butter (£19)** are the signature dish. The menu also has soft scrambled eggs, a shrimp burger and avocado dishes.
+The **ricotta hotcakes with fresh banana and honeycomb butter (£19)** are the signature dish. The menu also has scrambled eggs on sourdough (£14.50), avocado on toast (£14) and sweetcorn fritters (£21).
 
-**No bookings, seven days a week, and there is a queue.** Come before 10am or around 3pm and you will walk in; arrive at 11 on a Saturday and you will not.
+**Open from 7am Monday to Saturday and 8am on Sunday; breakfast is not bookable (the site takes bookings from 5pm), and there is a queue.** Come before 10am or around 3pm and you will walk in; arrive at 11 on a Saturday and you will not.
 
 ### Caravan, Clerkenwell
 
-*£ · Exmouth Market · 7 London sites · its own roastery* · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/caravanrestaurants/reservations/create/search?venues=caravankingscross,caravancanarywharf,caravancity,caravancoventgarden,caravanexmouthmarket,caravanfitzrovia,caravanbankside,vardochelsea,caravanmanchester)
+*£ · Exmouth Market · 9 London sites · its own roastery* · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/caravanrestaurants/reservations/create/search?venues=caravankingscross,caravancanarywharf,caravancity,caravancoventgarden,caravanexmouthmarket,caravanfitzrovia,caravanbankside,vardochelsea,caravanmanchester)
 
 The Exmouth Market room, opened by New Zealanders in 2010, with an all-day menu drawing on cuisines from around the world and its own roasted coffee.
 
-It is now a **seven-site London group**: Bankside, Canary Wharf, the City, Exmouth Market, Fitzrovia, King's Cross and Vardo in Chelsea.
+It is now a **nine-site London group**: Canary Wharf, the City, Covent Garden, Exmouth Market, Fitzrovia, King's Cross, London Bridge, the Southbank Centre and Vardo in Chelsea. Exmouth Market opens at 8am Monday to Saturday and 9am on Sunday.
 
-The coffee is roasted at **Lamb Works** in Islington. Brunch dishes include jalapeño cornbread with a fried egg, chorizo and potato hash, and vanilla pancakes with date molasses.
+The coffee is roasted at **Lamb Works** in Islington. Brunch dishes include sage and onion cornbread with a fried egg and smashed avocado (£15), chorizo and potato hash (£16.50) and vanilla pancakes with poached cherries (£14).
 
 ![Bacon, avocado and rocket on toast](../../assets/articles/best-breakfast-brunch-london/caravan.jpg)
 *Caravan, Exmouth Market. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/5624757340), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -251,9 +252,9 @@ On **Hildreth Street Market since 2012**, opened by **Julian Porter and Lauren J
 
 The dish to order is the **Convict Gloucester** — an Old Spot pork patty on an English muffin with streaky bacon, scrambled eggs, Lincolnshire Poacher and the **hangover sauce** the place is known for. Beside it the **Sweet Maria**, the banana bread, a secret-recipe granola, and poached eggs under a burnt butter hollandaise.
 
-Coffee is **an exclusive roast with Assembly** in Brixton, with Plot Roasting also on the bar. Porter and Johns also run Fields on Clapham Common, but Milk has no second site.
+Coffee comes from roasters including **Assembly** in Brixton and **Plot** in Woolwich, and the baking from Milk Run, its sister bakery in Tooting Bec.
 
-**No bookings**, and the queue moves: even at weekends you are unlikely to wait more than half an hour.
+**No bookings and card only**, and the queue moves: even at weekends you are unlikely to wait more than half an hour.
 
 ![A fried chicken burger topped with grated cheese on a tray at Milk](../../assets/articles/best-breakfast-brunch-london/milk-balham-burger.jpg)
 
@@ -267,7 +268,7 @@ Coffee is **an exclusive roast with Assembly** in Brixton, with Plot Roasting al
 
 Part of the Australian **Daisy Green** group, on the canal towpath at Paddington Basin, with a large terrace beside the narrowboats.
 
-**Breakfast is served all day, every day.** The award-winning **banana bread sandwich** is the dish to order, with buttermilk blueberry pancakes and a smashed avocado sandwich behind it.
+**Open from 8am Monday to Friday and 8.30am at weekends; the brunch menu runs until 4pm every day.** The award-winning **banana bread sandwich** is the dish to order, with buttermilk blueberry pancakes and a smashed avocado sandwich behind it.
 
 Walk-in; the terrace is first-come, and the indoor room is small.
 
@@ -331,7 +332,7 @@ Coffee is **Square Mile**, with a rotating guest espresso and filter.
 
 **The menu changes weekly.** Expect **espresso-drizzled pancakes with mascarpone and berries**, **smashed avocado on sourdough**, and sandwiches made on site — smoked salmon with chive cream cheese, breaded brie with roasted aubergine — alongside a pastry case that sells out by early afternoon.
 
-**Mon–Fri 7.30am–5pm, Saturday 8.30am–5pm, Sunday 9am–5pm.** It fills with office workers, so it is calmest before 9am and after 3pm. Counter service.
+It fills with office workers, so it is calmest before 9am and after 3pm. Counter service.
 
 ![A slice of tart with a green salad on a wooden counter](../../assets/articles/best-breakfast-brunch-london/kaffeine.jpg)
 *Kaffeine, Great Titchfield Street. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/3859693639), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -348,7 +349,7 @@ Coffee is **Square Mile**, with a rotating guest espresso and filter.
 
 Food includes **veggie eggs benedict with soft poached eggs and bitter greens**, and a dense coconut and almond cake among the counter bakes.
 
-Weekday mornings it fills with people working, and there are power sockets. Leather Lane's street market runs outside at lunchtime.
+Open 7.30am–4.30pm Monday to Friday, 8am–5pm on Saturday and 9am–5pm on Sunday. Weekday mornings it fills with people working, and there are power sockets. Leather Lane's street market runs outside at lunchtime.
 
 ### WatchHouse, Bermondsey
 
@@ -450,7 +451,7 @@ The **hash brown bao** is the one to order: crispy rösti, shiitake mushrooms, c
 
 *Jikoni's dining room. Photo: [Anthony O'Neil](https://commons.wikimedia.org/wiki/File:Jikoni_Restaurant_-_geograph.org.uk_-_7173716.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-The autumn 2026 brunch menu had a **prawn toast Scotch egg** (£14), a **Goan sausage roll** with pineapple ketchup (£14), curry-leaf creamed corn on cornbread with a fried egg (£16.50) and a buckwheat dosa with pumpkin thoran (£16.50).
+The November 2026 brunch menu has a **prawn toast Scotch egg** (£14), a **Goan sausage roll** with pineapple ketchup (£14), curry-leaf creamed corn on cornbread with a fried egg (£16.50) and a buckwheat dosa with pumpkin thoran (£16.50).
 
 **Brunch is Saturday and Sunday only, 10am to 3pm** ([the venue's site](https://www.jikonilondon.com/)).
 
@@ -466,7 +467,7 @@ The autumn 2026 brunch menu had a **prawn toast Scotch egg** (£14), a **Goan sa
 
 The Williamsburg original's first site outside New York, and the **hazelnut and brown butter pancakes** are the reason to come.
 
-Prices: avocado toast **£12.80**, cheddar scramble **£17.50**, shakshuka **£15.50**, an egg sandwich **£13.80**, and chia pudding at **£8** if you want the cheap way in.
+Prices: avocado toast **£13.50**, cheddar scramble **£19.20**, shakshuka **£16.80**, an egg sandwich **£14.30**, and chia pudding at **£8.50** if you want the cheap way in. Notting Hill opens 9am–4.30pm Monday to Friday and 8.30am–6pm at weekends.
 
 ![A breakfast sandwich with egg and cheese on a brioche bun](../../assets/articles/best-breakfast-brunch-london/sunday-in-brooklyn.jpg)
 
@@ -474,13 +475,13 @@ Prices: avocado toast **£12.80**, cheddar scramble **£17.50**, shakshuka **£1
 
 ### TAB x TAB, Westbourne Grove
 
-*Daily · last food orders 3pm* · Cited by 2 sources
+*Daily · Mon–Fri 8.30am–3pm, Sat–Sun 9am–3.30pm* · Cited by 2 sources
 
 An independent at **14–16 Westbourne Grove** with a short menu of specialty coffee and tea, brunch, baked goods and cocktails.
 
 The **oat flat white made with Ozone coffee** is what it is known for, alongside good matcha and **single-origin filter from a guest roaster that changes monthly**, so the brew list is different every few weeks. On the food side: **avocado toast, vegan pancakes, creamy mushrooms and scrambled eggs on toast, eggs Benedict and Royale**, plus a **halal chicken katsu sando** and **berry French toast**.
 
-Counter service; it fills mid-morning at weekends and is calm on a weekday.
+Walk-ins are welcome and tables can be booked; it fills mid-morning at weekends and is calm on a weekday.
 
 ![A flat white in a ceramic cup on a wooden tray](../../assets/articles/best-breakfast-brunch-london/tab-x-tab.jpg)
 *Tab x Tab, Bayswater. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/36652781816), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
@@ -493,7 +494,7 @@ An all-day bistro a minute from Brixton station, in a converted laundry.
 
 Order the **toasted banana bread with honeycomb butter** or the **courgette and cheddar cornbread** with black bean and tomato salsa under a green goddess dressing. There are eggs and bigger plates behind both.
 
-**Brunch runs 10am to 3pm on Saturdays**, and the kitchen is open all day the rest of the week. Book at weekends ([the venue's site](https://www.thelaundrybrixton.com/)).
+**Open from 8.30am Monday to Friday and 10am at weekends (to 6pm on Sunday)**, and the kitchen serves food all day. Booking is advisable, though some tables are always kept for walk-ins ([the venue's site](https://www.thelaundrybrixton.com/)).
 
 ### Inis, Fish Island
 
@@ -549,7 +550,7 @@ The brunch menu includes a **crab and 'nduja herby omelette** with brown crab ai
 
 ## Chains and mini-chains worth the visit
 
-Three chains are covered in full above: **[Granger & Co](#granger--co-notting-hill)** (four London sites), **[Dishoom](#dishoom-covent-garden)** (eight) and **[Caravan](#caravan-clerkenwell)** (seven). The rest are below. For lunch and dinner at Dishoom, Hawksmoor and others, see the [chain restaurants guide](/articles/best-chain-restaurants-london/).
+Three chains are covered in full above: **[Granger & Co](#granger--co-notting-hill)** (four London sites), **[Dishoom](#dishoom-covent-garden)** (eight) and **[Caravan](#caravan-clerkenwell)** (nine). The rest are below. For lunch and dinner at Dishoom, Hawksmoor and others, see the [chain restaurants guide](/articles/best-chain-restaurants-london/).
 
 ### Brother Marcus, eight London sites
 
@@ -575,7 +576,7 @@ Started as one café in Soho in 2005, American-diner in spirit.
 
 *Pancakes and a full breakfast.*
 
-Covent Garden, Hackney Wick, London Bridge and Croydon among others. **The queues are real at weekends** and most sites do not take bookings — go on a weekday or go early.
+Angel, Hackney Wick, Hoxton, London Bridge, Seven Dials, Spitalfields, St Pancras and three in Soho. **The queues are real at weekends**; tables can be booked through the site, and a weekday or an early start is quicker.
 
 ### Megan's, many sites
 
@@ -585,7 +586,7 @@ Flower-covered frontages, Mediterranean all-day food and a bottomless brunch.
 
 The format is **mezze you assemble yourself**: dips, flatbreads, small plates and little grills. The house things are the **posh kebabs**, the espresso martini and the **half-baked cookie dough**, and the brunch menu runs the usual eggs alongside bowls and grills.
 
-**Twenty-two sites, ten of them in London** — Parsons Green, Battersea, Clapham Old Town, Balham, Wandsworth, Wimbledon, Dulwich, Chiswick, Kensington and Islington, with the rest along the Thames and out through Surrey and the home counties.
+**Twenty-one sites, nine of them in London** — Parsons Green, Battersea Power Station, Balham, Wandsworth, Wimbledon, Dulwich, Chiswick, High Street Kensington and Islington — with more in Richmond, Twickenham, Kingston and Surbiton, and the rest along the Thames and out through Surrey, Berkshire, Hertfordshire and Oxford.
 
 **[Book for weekends](https://megans.co.uk/bookings/)**, particularly the bottomless sittings, which run to a time limit and fill first. Weekday mornings are walk-in and calm.
 
@@ -605,11 +606,10 @@ Counter service and communal seating, so it suits one or two people better than 
 
 ## Cheap, and open early
 
-**Across the thirteen caffs one specialist has priced, a full English runs from £6.50 to £18.50.** The sub-£10 caffs are in Newham, Leytonstone, Pimlico, Hammersmith and Liverpool Street. Central London caffs otherwise cluster around £11–£13, and the modern brunch rooms start around £13 for a plate of eggs.
+**Across the caffs one specialist has priced, a full English runs from £8.70 to £18.50.** The sub-£10 caffs are in Leytonstone, Pimlico, Hammersmith and Liverpool Street. Central London caffs otherwise cluster around £11–£13, and the modern brunch rooms start around £13 for a plate of eggs.
 
 #### Under £10
 
-* **Cosy Café**, Newham — **£6.50**, the cheapest of the thirteen priced. *Cited by 1 source*
 * **Astral Café**, Pimlico — **£8.70**. *Cited by 1 source*
 * **George's Café**, Leytonstone — **£8.80**. *Cited by 1 source*
 * **The Ritz Café**, Hammersmith — **£8.90**, British-Turkish, open from 6.30am and every breakfast comes with tea. *Cited by 3 sources*
@@ -618,7 +618,6 @@ Counter service and communal seating, so it suits one or two people better than 
 
 #### The caffs
 
-* **Regency Café**, Westminster — a **set breakfast at £9.99**. Open since 1946, black-tiled, with orders shouted across the room. Monday to Saturday 7am to 3.30pm, Sunday 9am to 3pm. *Cited by 9 sources · #2 of 8 in Time Out's greasy spoons*
 * **Terry's Café**, Southwark — the Standard is **£15.50** and the Works **£18.50** with Cumberland sausage, bubble and squeak and black pudding. Daily 7.30am–3pm. Home-cured bacon, and a family running it since 1982. *Cited by 11 sources · #4 of 8 in Time Out's greasy spoons*
 * **E Pellicci**, Bethnal Green — Grade II listed and family-run since 1900. Cash-friendly, closed Sundays. *Cited by 12 sources · #1 of 8 in Time Out's greasy spoons and #6 of 25 in its breakfasts*
 * **The Electric Café**, West Norwood. *Cited by 3 sources · #5 of 8 in Time Out's greasy spoons*
@@ -628,8 +627,8 @@ Counter service and communal seating, so it suits one or two people better than 
 
 #### Pubs and odd hours
 
-* **Wetherspoons**: a cooked breakfast from 8am for a few pounds. **There are around 37 branches in central London**, and roughly 800 across the UK; Westminster has eight, Camden seven, Southwark six, the City four. Four are in notable buildings: **The Crosse Keys** (a 1913 banking hall), **Hamilton Hall** (the Great Eastern Hotel's former ballroom), **The Ledger Building** (an 1802 West India Dock office) and **The Montagu Pyke** (a former cinema). The breakfast menu is the same in all of them.
-* **Polo Bar**, Liverpool Street — a fry-up at any hour, run by the Inzani family since 1953. **It has no front door**; on Christmas Day, the only day it closes, they nail plywood over the entrance.
+* **Wetherspoons**: a cooked breakfast from opening time for a few pounds. Three are in notable buildings: **The Crosse Keys** (a 1913 banking hall, open from 8am on weekdays), **Hamilton Hall** (the Great Eastern Hotel's former ballroom, from 7am) and **The Ledger Building** (an 1802 West India Dock office, from 9am).
+* **Polo Bar**, Liverpool Street — a fry-up at any hour, open 24 hours a day since 1953.
 * **The Attendant**, Fitzrovia — brunch inside a Victorian public lavatory, with the urinals as the counter.
 
 #### Markets and bakeries
@@ -648,7 +647,7 @@ Rooms that two or more independent sources name, in order of how many.
 | --- | --- | --- | --- |
 | **[The Good Egg](https://the-good-egg-neighbourhood-restaurant-stoke-newington.resos.com/booking)** | Stoke Newington | 5 | Middle Eastern street food across separate brekky and brunch menus on Church Street, with a second London room inside Eat17 in Walthamstow. Books online |
 | **Sunday** | Islington | 5 | Brioche french toast and a courgette fritter at 169 Hemingford Road, and the weekend queue that goes with them. #15 of 15 in Time Out's brunches |
-| **[Corrochio's](http://corrochios.com/)** | Dalston | 4 | A Mexican dining room on Stoke Newington Road doing brunch tortas and chilaquiles with a fried egg dribbling into the refried beans, and margaritas alongside. #1 of 15 in Time Out's brunches |
+| **[Corrochio's](http://corrochios.com/)** | Dalston | 4 | A Mexican dining room on Stoke Newington Road doing brunch tortas and chilaquiles with a fried egg dribbling into the refried beans, and margaritas alongside. Brunch is Saturday from noon and Sunday from noon to 4pm. #1 of 15 in Time Out's brunches |
 | **[Juliet's Quality Foods](https://juliets.london/)** | Tooting | 4 | Hollandaise infused with espresso and a house cornbread built for hand-churned butter, on a busy stretch of Tooting high street |
 | **[Ozone Coffee](https://ozonecoffee.co.uk/pages/locations-shoreditch)** | Shoreditch | 4 | The New Zealand roaster's first London café, at 11 Leonard Street off Old Street roundabout, with a seasonal breakfast and lunch kitchen from 7.30am on weekdays and 8.30am at weekends until 3pm. Weekdays book online; weekends are walk-in only |
 | **[Café Cecilia](https://www.cafececilia.com/)** | Hackney | 3 | Max Rocha's room at Canal Place, Andrews Road, with a Sunday-only breakfast from 9am to 10.30am. #7 of 25 in Time Out's breakfasts |
