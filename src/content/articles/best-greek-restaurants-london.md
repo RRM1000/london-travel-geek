@@ -52,10 +52,10 @@ London's Greek restaurants are two cities. One is the modern Greek dining room: 
 
 * **Weeks ahead:** Oma (tables released 30 days out), Zylia (bookable about three months ahead).
 * **A few days:** Kima (a small room), Maza, Opso, Pyro, Mazi, Myrtos, Taverna Ermou, Clio, Vori, and Tsiakkos & Charcoal and Halepi for evenings.
-* **Walk-in friendly:** Agora is mostly walk-in from 5pm to 9.30pm; Lagana and Suzi Tros hold tables back; most of Evi's diners walk in.
+* **Walk-in friendly:** Agora is mostly walk-in from 5pm to 9.30pm; Lagana and Suzi Tros hold tables back.
 * **By phone or email:** Andy's Taverna (email), Retsina (phone), Daphne (phone).
 * **Counters, no booking needed:** Suvlaki, Pittagoras, Tony's Pita, The Souvlaki, Paneri Taverna, Dionysus.
-* **Check the day before the hour.** Evi's is shut on Sunday and Monday, Vori on Monday; Maza and Zephyr serve dinner only, and Peckham Bazaar opens only in the evening on weekdays.
+* **Check the day before the hour.** Vori is shut on Monday; Maza and Zephyr serve dinner only, and Peckham Bazaar opens only in the evening on weekdays.
 
 ## Where they are
 
@@ -76,7 +76,7 @@ London's Greek restaurants are two cities. One is the modern Greek dining room: 
 | **Shoreditch** | Lagana |
 | **Stratford** | Hera |
 | **Palmers Green, Southgate & Wood Green** | Paneri Taverna, Nissi, Dionysus, Tony's Pita |
-| **South London** | Evi's (East Dulwich), Peckham Bazaar (Peckham), Pittagoras (Tooting) |
+| **South London** | Peckham Bazaar (Peckham), Pittagoras (Tooting) |
 | **West & south-west London** | The Souvlaki (Kingston, East Sheen), Tony's Pita (Ealing) |
 
 **Price guide:** **£** under £20 a head · **££** £20–£40 · **£££** £40–£80 · **££££** £80+, food only.
@@ -412,16 +412,6 @@ A Greek-Cypriot restaurant on three floors: floral booths and black-and-white ph
 Time Out's orders are the **koubes**, deep-fried bulgur shells stuffed with lamb, then spanakopita and lamb souvlaki; Stylist's is **afelia**, pork in red wine.
 
 **Book by phone.**
-
-### Evi's, East Dulwich — the souvlaki stall that became a taverna
-
-*££ · 18 North Cross Road, SE22 9EU · Cited by 5 sources · [book a table](https://www.evisrestaurant.com/book)*
-
-Evi Peroulaki and Conor Mills ran the street-food stall Souvlaki Street before opening this candlelit neighbourhood room off Lordship Lane, with booths at the back. The Infatuation says most people "stumble in as walk-ins".
-
-From the grill: **hoirina kalamakia**, pork skewers with fennel (£16), and **paidakia**, Yorkshire lamb chops (£18). The Infatuation's tip is the **courgette fritters**. Every wine is Greek, retsina included.
-
-**Card only. Closed Sunday and Monday;** lunch is served Thursday to Saturday only.
 
 ### Halepi, Bayswater — the charcoal grill by the door since the 1960s
 
