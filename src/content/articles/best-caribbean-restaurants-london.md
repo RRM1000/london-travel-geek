@@ -3,7 +3,7 @@ title: "The Best Caribbean Restaurants in London, Cross-Referenced Across Every 
 seoTitle: "Best Caribbean Restaurants in London 2026, Ranked"
 description: "Thirteen independent sources across 82 venues. Trinidadian, Jamaican, Guyanese and where each one is."
 heroImage: "../../assets/articles/best-caribbean-restaurants-london/fish-wings-tings-hero.jpg"
-heroImageAlt: "The counter at Fish, Wings & Tings in Brixton Village, yellow and green signage above an open kitchen with two chefs working, and a chalkboard listing jerk chicken, rotis and cod fish fritters"
+heroImageAlt: "The yellow and green shopfront of Fish, Wings & Tings in Brixton Village, with two chefs working in the open kitchen behind the window and a chalkboard listing jerk chicken, rotis and cod fish fritters"
 publishedAt: 2026-06-02
 updatedAt: 2026-12-01
 reviewBy: 2027-01-26
@@ -16,13 +16,13 @@ faq:
   - q: "What is the best Caribbean restaurant in London?"
     a: "Fish, Wings & Tings in Brixton Village is named by seven independent sources, more than anything else — Brian Danclair's Trinidadian restaurant, open since 2012. Limin, now at Victoria and Spitalfields, follows at six, Buster Mantis in Deptford and Jam Delish in Islington at five each."
   - q: "Is Caribbean food in London mostly Jamaican?"
-    a: "Jamaican is the largest strand, but the best-cited places are disproportionately Trinidadian. Fish, Wings & Tings and Limin are both Trinidadian, Roti Joupa and Roti Stop do Trinidad's roti, and Umana Yana in Herne Hill is Guyanese."
+    a: "Jamaican is the largest strand, but the best-cited places are disproportionately Trinidadian. Fish, Wings & Tings and Limin are both Trinidadian, Roti Joupa does Trinidad's roti, and Umana Yana in Herne Hill is Guyanese."
   - q: "Where is the best jerk chicken in London?"
     a: "Ewart's in Dalston: four sources name it and only one is a magazine, the rest being a food blog and two YouTube channels. Maureen's on Railton Road in Brixton runs as a Jamaican home kitchen and is a takeaway operation rather than a dining room. Ma Petite Jamaica in Camden and Shoreditch is the easiest sit-down version, and it takes bookings."
   - q: "Where do I get Trinidadian doubles and roti in London?"
     a: "Limin does doubles at £12 — a soft flatbread with spiced chickpeas, tamarind and cucumber — at Market Place Food Hall in Victoria and at its Spitalfields Market stall. Fish, Wings & Tings in Brixton Village does rotis filled with curried chicken, mutton, prawn or vegetables. Roti Joupa has branches in Stratford, Finsbury Park and Shepherd's Bush and is Time Out's pick for Trinidadian cooking."
   - q: "Is there good vegan Caribbean food in London?"
-    a: "Yes. Jam Delish in Islington is entirely vegan and named by five sources — BBQ jerk plantain, buttermilk oyster mushrooms with spicy plantain ketchup, and a curry 'goat' made without goat. Veg and Tings in Brixton Village is the plant-based sister to Fish, Wings & Tings."
+    a: "Yes. Jam Delish in Islington is entirely vegan and named by five sources — BBQ jerk plantain, buttermilk oyster mushrooms with spicy plantain ketchup, and a curry 'goat' made without goat. Veg and Tings in Brixton Village is a plant-based Caribbean menu, open Tuesday to Sunday."
   - q: "Are the best Caribbean places in London restaurants or takeaways?"
     a: "Both. The most thorough source in this pass names caterers, food trucks, jerk drums, a Jamaican tuck shop and a café inside the Peckham bus garage — roughly two dozen places no magazine covers."
 ---
@@ -36,7 +36,7 @@ Ask the internet where to eat Jamaican food in London and it will answer with Ca
 > - **Victoria and Spitalfields:** **Limin** (six sources), for doubles, curry goat and BBQ jerk chicken. Its Gabriel's Wharf site on the South Bank closed in September 2026.
 > - **Vegan:** **Jam Delish** in Islington (five sources), entirely vegan and Time Out's pick for vegan Caribbean. It takes bookings.
 > - **Under the arches:** **Buster Mantis** in Deptford (five sources), half restaurant and half arts space. Closed Monday to Wednesday, and Sunday is the roast only.
-> - **A table, not a counter:** **Ma Petite Jamaica** in Camden and Shoreditch, jerk chicken and rum cocktails. Both rooms are small, so call ahead for more than four.
+> - **A table, not a counter:** **Ma Petite Jamaica** in Camden and Shoreditch, jerk chicken and rum cocktails.
 > - **Street food:** **Ewart's** in Dalston, jerk chicken from a smoking drum in Gillett Square. Walk-in only, with no tables.
 
 > 📊 **The evidence behind this guide.**
@@ -66,23 +66,23 @@ Brixton and Peckham carry most of this list. The [Peckham area guide](/articles/
 
 ## The most-cited
 
-### Fish, Wings & Tings — a Brixton Village counter, since 2012
+### Fish, Wings & Tings — a Brixton Village kitchen, since 2012
 
 *£ · Brixton Village, Coldharbour Lane, SW9 8PR · Cited by 7 sources*
 
-![The counter at Fish, Wings & Tings in Brixton Village, yellow and green signage above an open kitchen with two chefs working, and a chalkboard listing jerk chicken, rotis and cod fish fritters](../../assets/articles/best-caribbean-restaurants-london/fish-wings-tings.jpg)
+![The yellow and green shopfront of Fish, Wings & Tings in Brixton Village, with two chefs working in the open kitchen behind the window and a chalkboard listing jerk chicken, rotis and cod fish fritters](../../assets/articles/best-caribbean-restaurants-london/fish-wings-tings.jpg)
 
-*The counter, in Brixton Village.*
+*The shopfront, in Brixton Village.*
 
 **Brian Danclair**, born in Trinidad, opened it in 2012. Seven sources name it, more than anything else in this pass, and two of them are YouTube channels rather than magazines.
 
 The cooking is **Trinidad and Tobago street food** reworked as sit-down plates. Order a **roti** — curried chicken, mutton, prawn or boneless fish, with potatoes, chickpeas and pumpkin — or **jerk chicken** with tamarind barbecue sauce, rice and peas. **Reggae wings** with pineapple and mango chutney and **cod fish fritters** come as small plates. It takes bookings.
 
-Danclair runs two more in the same market: **Danclair's Kitchen**, named by four sources, which opened in August 2021 and serves sharing plates from the Caribbean, Europe and the Americas, and **Veg and Tings**, a plant-based Caribbean menu that is open Tuesday to Sunday, 10am to 10pm, and closed Monday.
+The same market also has **Danclair's Kitchen**, named by four sources, which opened in August 2021 and serves sharing plates from the Caribbean, Europe and the Americas, and **Veg and Tings**, a plant-based Caribbean menu that is open Tuesday to Sunday, 10am to 10pm, and closed Monday.
 
 ### Limin — from a 2018 pop-up to Victoria and Spitalfields
 
-*££ · Gabriel's Wharf, South Bank · Cited by 6 sources*
+*££ · Market Place Food Hall, Victoria Place Shopping Centre, SW1W 9SJ, and 2A Lamb Street, Spitalfields Market, E1 6EA · Cited by 6 sources · [limin.co.uk](https://limin.co.uk)*
 
 ![A wooden table shot from above covered in Caribbean dishes - grilled corn, wings, a curry, fried plantain, macaroni pie, fritters and small bowls of sauces - with a dozen hands reaching across it](../../assets/articles/best-caribbean-restaurants-london/limin-spread.jpg)
 
@@ -124,7 +124,7 @@ It takes bookings, which most of this page does not, and is **closed Monday**. T
 
 Two sites built on **jerk chicken and rum cocktails** with sweet potato and pumpkin fritters alongside: **4 Inverness Street, Camden** and **130–132 Curtain Road, Shoreditch**. It bills itself as London's first Caribbean diner. Both book online, and Saturday and Sunday bring a two-course bottomless brunch from 1pm with 90 minutes of rum punch or prosecco.
 
-**The one to pick if you want a table rather than a counter.** Camden is open 1pm to 9pm Monday to Thursday, 1pm to 11pm Friday and 12pm to 11pm at weekends; Shoreditch opens at 5pm Monday to Friday (to 11pm, midnight on Friday) and 12pm to 11pm at weekends, with the kitchen closing half an hour earlier (as listed on 1 December 2026). Both rooms are small, so a group of more than four should call ahead.
+**The one to pick if you want a table rather than a counter.** Camden is open 1pm to 9pm Monday to Thursday, 1pm to 11pm Friday and 12pm to 11pm at weekends; Shoreditch opens at 5pm Monday to Friday (to 11pm, midnight on Friday) and 12pm to 11pm at weekends, with the kitchen closing half an hour earlier (as listed on 1 December 2026).
 
 ### Ewart's — the one the magazines have missed
 
@@ -150,7 +150,7 @@ The fried chicken is what people write about: drumsticks and thighs, golden and 
 
 The range runs from **channa-packed baras** through rotis The Infatuation calls newborn-sized to wedges of **macaroni pie** with sweet tamarind sauce poured over.
 
-**It is a takeaway operation, walk-in only**, with nowhere to linger. **Roti Stop**, named by four sources as well, is the other name to know for the same food.
+**It is a takeaway operation**, with nowhere to linger; the site takes online orders.
 
 ---
 
@@ -160,7 +160,7 @@ The range runs from **channa-packed baras** through rotis The Infatuation calls 
 
 Every one of the serious guides writes "Caribbean" in the title and then separates the islands inside.
 
-**Trinidadian** is disproportionately well represented at the top of the list — Fish, Wings & Tings, Limin, Roti Joupa and Roti Stop are all Trinidadian.
+**Trinidadian** is disproportionately well represented at the top of the list — Fish, Wings & Tings, Limin and Roti Joupa are all Trinidadian.
 
 **Jamaican** is the largest strand by volume: Ma Petite Jamaica for a dining room, Ewart's and Maureen's for jerk, Buster Mantis for a family kitchen with a Jamaican connection.
 
