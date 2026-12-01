@@ -1,9 +1,15 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "inProgress": [],
   "nextUp": [
+    {
+      "what": "Places rows the full checks found missing are being added (Taquiza, the Dark Horse, a dozen rooftop bars and about 30 more)."
+    },
+    {
+      "what": "Sunday roast database-led recheck (last full check 3 Nov; due 3 Feb 2027)."
+    },
     {
       "what": "1 Dec, from 8am, on Rob's go: Google Places status check of the ~2,200 places on our pages (ids free; status is Place Details Pro, 5,000 free a month, then $17 per 1,000). Capped at 2,300."
     },
@@ -96,6 +102,18 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-01",
+      "what": "Full checks on 52 of the 58 best-of guides, one agent per guide: database first, then each operator's own site. Only the four hotel guides and dinner-and-a-show are left (12-monthly, by Rob's call). The main food guides (pizza, burgers, steak, Sunday roast, fish and chips, fried chicken, gastropubs, hot pot) carry fullCheckMonths: 3; hotels and dinner-and-a-show 12; everything else 6. node scripts/audit-full-checks.mjs lists what is due."
+    },
+    {
+      "date": "2026-12-01",
+      "what": "Closures removed in the checks include Little Earthquakes, Big Brother Hot Pot, Pot Pot, Xiong Qi, Dammika's, Saravanaa Bhavan Leicester Square, Berber & Q Haggerston, Vatavaran, Zen Mondo, Kurisu Omakase, Yamabahçe, Regency Café, Cosy Café, the Southampton Arms, Piscos Dalston, the Fox & Firkin, Peckham Levels (refurbishment to March 2027), Big Easy Chelsea, Rainbow Cook Out and Naija High Street. House rule now: a food hygiene rating of 0 or 1 in the last year takes a venue out; a pre-2025 hygiene entry with no site counts only if rated 4 or 5 and alone at the address."
+    },
+    {
+      "date": "2026-12-01",
+      "what": "Geek Sites Traffic dashboard has a 1-day period (most recent full day against the same weekday a week earlier). London travel guide upgraded (about 3,700 words, nine photos, Elizabeth line from Heathrow); /guides/ retitled 'All guides by topic' so it stops competing for 'london travel guide'."
+    },
     {
       "date": "2026-11-30",
       "what": "Six new niche pages, each linked both ways with its hubs and area guides: escape rooms, vintage shopping, Asian supermarkets, outdoor swimming (lidos and ponds, which stay open in winter), board game cafés and cat cafés (separate pages, separate searches)."
