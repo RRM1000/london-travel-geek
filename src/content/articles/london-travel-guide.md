@@ -92,6 +92,10 @@ Eurostar arrives at St Pancras, which is on six Tube lines. Arriving early or le
 
 Don't buy a paper ticket or a Travelcard. Tap a contactless bank card or phone on the yellow reader, and tap the same one every time, because the cap only counts journeys made on one card or device.
 
+![A red District line train pulling into the platform at Westminster station, with Ealing Broadway on its destination board and passengers waiting beside the Way out sign](../../assets/articles/london-travel-guide/district-line-westminster.jpg)
+
+*A District line train at Westminster. Photo: [4300streetcar](https://commons.wikimedia.org/wiki/File:District_Line_train_at_Westminster_April_2025.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 - **Fares:** a bus costs **£1.85**, and the bus-only cap is £5.55 a day. A Zone 1 Tube single is £3.10 at peak. Everything in Zones 1 and 2 caps at **£8.90 a day**. Under-11s travel free. [Fares and caps →](/articles/london-public-transport-costs-and-fares/)
 - **Oyster:** you don't need one if you have contactless. [When an Oyster still makes sense →](/articles/oyster-card-guide-london/)
 - **The Tube:** [how to use the Underground](/articles/how-to-use-the-london-underground/), and [which lines are air-conditioned and which are crowded](/articles/london-tube-and-rail-lines-guide/). Check the [live Tube status](/tube-status/) before you set off.
@@ -127,6 +131,10 @@ Four days is right for a first visit. Plan two ticketed sights a day at most, st
 - **[Covent Garden](/articles/covent-garden-area-guide/):** the piazza, the street performers and the [West End theatres](/articles/london-theatre-guide/).
 - **[South Kensington](/articles/south-kensington-area-guide/):** the [Natural History Museum](/articles/natural-history-museum-guide/), the [V&A](/articles/v-and-a-guide/) and the [Science Museum](/articles/science-museum-guide/), all free and 400 metres apart.
 
+![The stone ramparts and White Tower of the Tower of London viewed across the River Thames under a clear blue sky](../../assets/articles/london-travel-guide/tower-of-london-thames.jpg)
+
+*The Tower of London from across the Thames. Photo: [Bob Collowan](https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
+
 After those five, try [Greenwich](/articles/greenwich-area-guide/), [Camden](/articles/camden-area-guide/), [Notting Hill](/articles/notting-hill-area-guide/), [Shoreditch](/articles/shoreditch-area-guide/) or [Richmond](/articles/richmond-area-guide/).
 
 **Free:** most of the big museums and galleries cost nothing. Start with [the best museums](/articles/best-museums-london/), [the best galleries](/articles/best-galleries-london/), [the best free views](/articles/best-views-london/) and [the best parks](/articles/best-parks-gardens-london/). [The free list](/free/) has hundreds more.
@@ -138,6 +146,10 @@ After those five, try [Greenwich](/articles/greenwich-area-guide/), [Camden](/ar
 ## Eating and drinking
 
 [Where to eat in London](/articles/eat-in-london-guide/) is the starting point. It links to a ranked guide for each cuisine, from [pizza](/articles/best-pizza-london/) to [Indian](/articles/best-indian-restaurants-london/), and you can search every restaurant we list by area and price in [the restaurant finder](/restaurants/). For the British classics, see [Classic British Food](/articles/classic-british-food-london/), [the best Sunday roasts](/articles/best-sunday-roast-london/), [fish and chips](/articles/best-fish-and-chips-london/) and [afternoon tea](/articles/best-afternoon-tea-london/). For pubs, start with [historic pubs](/articles/historic-pubs-dining-rooms-london/).
+
+![An aisle in Borough Market under strings of festoon lights and the green iron roof, with a jam and preserves stall on the left and the Food & Forest nut stall on the right](../../assets/articles/london-travel-guide/borough-market.jpg)
+
+*Borough Market, on the South Bank.*
 
 To spend less, [Cheap Eats](/articles/cheap-eats-london/) covers meals under £15, and [restaurant deals](/articles/restaurant-deals-london/) covers set lunches, which are often half the evening price for the same kitchen. [London Deals](/articles/london-deals/) has this month's offers.
 
