@@ -81,4 +81,6 @@ Every page on the site follows these, whoever writes it: Claude, a Sonnet agent 
 - Heroes are landscape, at least 1.3:1; the build enforces it. Portrait shots go in the body.
 - A photo promoted to hero also stays beside its entry in the list.
 - Every placed photo is checked by eye against its caption before it ships.
+- Every new page ships with photos. A listicle needs many: one per entry where possible. An information page (a travel guide, a how-to) needs fewer, about two or three spread through the sections, plus the hero.
+- Source photos free first: Rob's own library (`Pictures\London Travel Geek`), photos already on the site, Wikimedia Commons and other openly licensed sources. Only if none of those has a good one, ask Rob before using the Google Places API, every time, saying how many photos and for which venues, even when the monthly free allowance would cover it.
 - A photo caption is a very brief synopsis, a few words naming the place, dish or room ("The carne cruda.", "A room at The Langham."), or no caption at all. It never describes literally what the photo shows: no dates, no "in a previous year", no inventory of what is in the frame; the alt text does that. Photo credits stay, word for word. If an old photo would mislead, leave it out.
