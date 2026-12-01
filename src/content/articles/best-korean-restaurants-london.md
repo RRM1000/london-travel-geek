@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/cooking-meat-on-fire-on-table-wit
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-09-07
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -22,22 +22,22 @@ faq:
   - q: "What is the best Korean restaurant in London?"
     a: "Miga in Hackney was Time Out's best London restaurant of 2025, a family kitchen that moved from New Malden in 2024. In New Malden itself, Jin Go Gae uses real charcoal rather than gas, which is why purists go there."
   - q: "Where can I do Korean barbecue in central London?"
-    a: "Olle in Soho has table grills in the West End. Pochawa Grill in Chinatown is a neon-pink Korean pub where you grill at the table."
+    a: "Olle on Shaftesbury Avenue has a grill built into every table. Pochawa Grill on Wardour Street is a Korean pub where you grill at the table."
   - q: "What is the difference between charcoal and gas Korean barbecue?"
     a: "Charcoal gives a smokier result and is what traditional grills use. Most London restaurants use gas because it is easier to manage indoors. Jin Go Gae in New Malden is the notable charcoal holdout."
   - q: "Is Korean food in London expensive?"
-    a: "Barbecue runs £30–£45 a head, which is not cheap. Stews and rice dishes are far less — kimchi jjigae or bibimbap is usually £12–£16, and New Malden is cheaper than central London across the board."
+    a: "Barbecue is the expensive end, because meat is ordered by the portion and most grills set a minimum of two portions per table. Stews and rice dishes such as kimchi jjigae or bibimbap cost far less, and New Malden is cheaper than central London across the board."
 ---
 
 **New Malden has one of the largest Korean communities in Europe**, around 10,000 people in the town itself and up to 20,000 across the surrounding area, and three of its streets have the grills, supermarkets and bakeries to match. It is about thirty minutes from Waterloo. Central London has a growing list too, and Time Out named a Hackney kitchen its best London restaurant of 2025.
 
 > 💡 **The Short Version.**
-> - **Real charcoal:** **Jin Go Gae** on Burlington Road in New Malden (four sources), grilling galbi and pork belly at the table. Book a few days ahead for a weekend.
-> - **Family-run:** **Imone** in New Malden (four sources), for the seafood and spring onion pancake. Book a few days ahead, and not Imone BBQ next door, which is a separate grill room.
-> - **Since 1988:** **You Me** on Burlington Road, for the stews rather than the barbecue. Walk-in and cheap.
-> - **Fried chicken:** **Chick and Beers** on Burlington Road (four sources). Walk-in, closed Monday.
-> - **Cheap and central:** **Seoul Bakery** in Bloomsbury, for kimchi fried rice and seafood pancake. It is cash-friendly.
-> - **Vegan:** **Mukbap** in Shoreditch, entirely vegan Korean cooking. Closed Monday; book a few days ahead.
+> - **Real charcoal:** **Jin Go Gae** on Burlington Road in New Malden (four sources), grilling marinated meat at the table. Arrive soon after the doors open, when the room fills.
+> - **Family-run:** **Imone** in New Malden (four sources), for the seafood and spring onion pancake, and stews with rice. Closed Wednesday. Not Imone BBQ next door, which is a separate grill room.
+> - **Since 1988:** **You Me** on Burlington Road, for handmade jajangmyeon, black bean noodles.
+> - **Fried chicken:** **Chick and Beers** on Burlington Road (four sources). Open Tuesday to Sunday from 4.30pm.
+> - **Cheap and central:** **Seoul Bakery** in Bloomsbury, for cheap Korean food and a K-pop shop under one roof.
+> - **Vegan:** **Mukbap** in Shoreditch, entirely vegan Korean cooking in a room of about fifteen seats. Closed Monday.
 
 > 📊 **The evidence behind this guide.**
 > **9 sources carrying 118 citations** across **74 named restaurants**. **19 restaurants are named by two or more independent sources; 2 hold a Michelin star.**
@@ -67,7 +67,7 @@ faq:
 | **Bloomsbury** | Seoul Bakery |
 | **Shoreditch** | Mukbap |
 | **Finsbury Park** | Dotori |
-| **Soho & Chinatown** | Olle, Chung'dam, Pochawa Grill |
+| **Soho & Chinatown** | Olle, Chung'dam, Pochawa Grill, Assa |
 | **Hackney** | Miga |
 | **Canary Wharf** | Sagye |
 
@@ -87,9 +87,9 @@ The restaurants run along **three streets** rather than one: New Malden High Str
 
 *£££ · charcoal, not gas* · Cited by 4 sources
 
-**Real charcoal rather than gas.** Table barbecue is the format: **galbi** (marinated short rib) and pork belly grilled in front of you, with the **banchan** spread of kimchi, pickles and namul arriving unasked and refilled free. The stews are worth ordering too.
+**Real charcoal rather than gas.** Table barbecue is the format: marinated pork and other meats grilled in front of you over charcoal, with **banchan**, the spread of small side dishes. Order the **gae jang**, raw crab marinated in a spicy sauce.
 
-**£££, book a few days ahead** for a weekend table.
+**£££, and it fills fast:** the room is busy within about ten minutes of the doors opening.
 
 ![Seafood grilling on a sunken table grill at Jin Go Gae - squid, a razor clam, mussels and a whole prawn with sliced garlic, ringed by banchan, pickled vegetables and a bowl of kimchi](../../assets/articles/best-korean-restaurants-london/jin-go-gae-seafood-grill.jpg)
 
@@ -104,11 +104,11 @@ The restaurants run along **three streets** rather than one: New Malden High Str
 
 *Bulgogi and banchan at Imone.*
 
-**A small family-run room on New Malden High Street**, strong on seafood and with **halal chicken options**.
+**A family-run restaurant at 169 New Malden High Street**, cooking Korean comfort food: stone-bowl dishes, stews and street snacks.
 
-Order **haemul pajeon**, the seafood and spring onion pancake, cooked crisp at the edges, and the stews built on squid and prawn rather than pork. The banchan changes with what has been made that day.
+Order the **savoury spring onion and calamari pancake**, a **jjigae** stew with rice (kimchi, soft tofu or bean paste) or a **dolsot bibimbap** in a hot stone bowl.
 
-**££, book a few days ahead.** The room is small.
+**££, closed Wednesday.** Open Monday, Tuesday, Thursday and Friday for lunch and dinner (12 to 3pm, 5 to 10.30pm) and 12 to 9.30pm at the weekend. It takes reservations through its own site.
 
 
 > Note that **Imone BBQ next door is a separate, newer venue** — a dedicated grill room. Easy to book the wrong one.
@@ -117,25 +117,23 @@ Order **haemul pajeon**, the seafood and spring onion pancake, cooked crisp at t
 
 *££ · trading since 1988*
 
-A plain room with no English-first menu, serving the Korean community.
+A long-running room at 96 Burlington Road, a few minutes from New Malden station, and a Korean-community favourite.
 
-Grilled meats at the table and a long list of **jjigae**, the stews that arrive still boiling, with **banchan** refilled without asking. Order the stews rather than the barbecue.
-
-**Walk-in, cheap.** Burlington Road, a few minutes from New Malden station, and busiest at weekends.
+It is known for handmade **jajangmyeon**, black bean noodles cut at the table with scissors, and has been making them since at least 1988. The dining room also has table grills.
 
 ### Cah Chi, Kingston Road
 
-*££ · long-standing local favourite* · Cited by 2 sources
+*££ · barbecue since 1995* · Cited by 2 sources
 
 ![Marinated and plain beef cooking on a domed table grill at Cah Chi, with a wooden box of three kimchis, a bowl of purple rice, dipping sauces and a bowl of spring onion salad](../../assets/articles/best-korean-restaurants-london/cah-chi-table-grill.jpg)
 
 *Table grill at Cah Chi.*
 
-One of the **oldest Korean restaurants in New Malden**, family-run and plainer than the newer grills.
+A **family-run Korean barbecue restaurant at 79-81 Kingston Road**, cooking for the neighbourhood since 1995. Every table has its own grill, and the beef and pork are dry-aged for 7 to 14 days. There is a minimum of two portions per table.
 
-Order **sundubu jjigae** (soft tofu stew, arriving still boiling) and **jeon**, the savoury pancakes. The **yukhoe** beef tartare is also on the menu. Barbecue is available but is not the draw.
+Off the grill, order **sundubu jjigae** (soft tofu stew), **pajeon** (seafood and spring onion pancake) or the **beef tartare** with sugar pear.
 
-**Closed Mondays;** open Tuesday to Sunday for lunch and dinner. Cheap, and a short bus or walk from New Malden station.
+**Closed Mondays;** open Tuesday to Sunday for lunch and dinner. Walk-ins are welcome, and you can book online or by phone to hold a table.
 
 ### Seoul Matjib, Burlington Road
 
@@ -143,7 +141,7 @@ Order **sundubu jjigae** (soft tofu stew, arriving still boiling) and **jeon**, 
 
 **Tteokbokki** is the signature: cylindrical rice cakes in a sweet-hot gochujang sauce. Fried snacks and stews alongside.
 
-**££, walk-in, closed Monday.** Small, plain and quick, a snack shop as much as a restaurant.
+**££, closed Monday.** It takes bookings through its own site. Open late, until 12.30am Tuesday to Saturday.
 
 ### Chick and Beers, Burlington Road
 
@@ -155,15 +153,15 @@ Order **sundubu jjigae** (soft tofu stew, arriving still boiling) and **jeon**, 
 
 **Family-owned Korean fried chicken**, fried, rested, then fried again so the shell stays crisp under sauce. Order it plain and in the **yangnyeom** sweet-hot glaze to compare the two.
 
-**££, walk-in, closed Monday.**
+**££, closed Monday.** Open Tuesday to Sunday from 4.30pm, and from 1.15pm on Saturday. Burlington Road, number 282.
 
 ### Tongdak, Kingston Road
 
 *£ · fried chicken* · Cited by 1 source
 
-**A New Malden chicken specialist**, double-fried like its neighbours, in plain, soy-garlic and **yangnyeom** versions, with pickled radish to cut the fat. A takeaway counter more than a dining room.
+**A New Malden chicken specialist** at 95A Kingston Road, double-fried like its neighbours. The menu runs from a plain fried original to garlic soy and **yangnyeom**, and a whole chicken costs £23.90 to £27.90 (£14.90 to £16.90 for a half).
 
-**££, walk-in.** Order ahead by phone at peak times.
+**££, open daily 12 to 10pm.** Call-in orders are pickup only.
 
 ---
 
@@ -173,35 +171,35 @@ Order **sundubu jjigae** (soft tofu stew, arriving still boiling) and **jeon**, 
 
 ### Olle, Soho
 
-*£££ · 3 min from Leicester Square* · Cited by 3 sources
+*£££ · 86-88 Shaftesbury Avenue* · Cited by 3 sources
 
 ![Heavily marbled raw beef laid out on a domed grill at Olle, with a boat-shaped tray of kimchi and pickled cucumber, a plate of egg fried rice and a plate of fried chicken](../../assets/articles/best-korean-restaurants-london/olle-marbled-beef.jpg)
 
 *Marbled beef at Olle.*
 
-**Table grills in Soho.** Charcoal barbecue at the table: **marinated galbi**, pork belly and brisket cooked in front of you, with **banchan** and lettuce leaves to wrap it in. The kitchen also runs stews and **bibimbap** for anyone not grilling.
+**Table grills on Shaftesbury Avenue.** Every table has its own grill, including the lower-ground Grill Room, and you cook the meat yourself or let the staff do it. Off the grill, the kitchen runs **kimchi jjigae**, **bossam** (boiled pork wrapped in lettuce) and a **dolsot bibimbap** topped with beef tartare.
 
-**£££, book a few days ahead**, three minutes from Leicester Square.
+**£££, book by phone** (020 7287 1979); groups of eight or more email, with a £20 to £50 deposit. Tables are held for 1 hour 30 minutes.
 
 ### Pochawa Grill, Chinatown
 
-*£££ · 3 min from Piccadilly Circus* · Cited by 2 sources
+*£££ · 29 Wardour Street* · Cited by 2 sources
 
 ![A table at Pochawa Grill under pink and blue neon, an extractor hood over the grill, a steel platter of raw marinated beef and rolled pork belly, and a bowl of kimchi fried rice topped with a fried egg](../../assets/articles/best-korean-restaurants-london/pochawa-grill-table.jpg)
 
 *Pochawa Grill, Chinatown.*
 
-**A neon-pink Korean pub in Chinatown**, a *pojangmacha* (street-tent drinking spot) rebuilt indoors. You grill at the table and eat the drinking food that goes with it: **fried chicken, tteokbokki** and stews, alongside soju and beer. Loud, bright and busy until late.
+**A neon-lit Korean pub at 29 Wardour Street**, a *pojangmacha* (street-tent drinking spot) rebuilt indoors. You grill at the table and drink soju cocktails with it. Loud, bright and open late: until midnight Friday and Saturday.
 
-**£££, book a few days ahead** at weekends. Best as a group.
+**£££, with a reservation page on its site.** Lunch menu Monday to Friday, 11.30am to 3pm. Best as a group.
 
 ### Chung'dam, Soho
 
-*££££ · 2 min from Leicester Square* · Cited by 2 sources
+*££££ · 35-36 Greek Street* · Cited by 2 sources
 
-**The upmarket option**, named for Seoul's Cheongdam-dong district. Order the **pyeonbaek steam box**: a three-tiered wooden steamer of prawns, mussels and brisket cooked over hot stones and opened in front of you. Table barbecue and a wine and soju list behind it.
+**The upmarket option**, named for Seoul's Cheongdam-dong district. Order the **three-tier pyeonbaek steam box**: sliced brisket and ribeye, mixed seafood and seasonal vegetables steamed in hinoki wood. Table barbecue behind it, and beef tartare made with BMS9+ wagyu.
 
-**££££, closed Sunday, and it books weeks ahead.**
+**££££, closed Sunday.** Open Monday to Thursday 12 to 3pm and 5.30pm to midnight, Friday and Saturday 12 to midnight. It takes reservations by message on its site, at least 48 hours ahead.
 
 ---
 
@@ -215,25 +213,25 @@ A family-run kitchen that **moved from New Malden to Hackney in 2024** and was n
 
 The dish to order is the **yukhwe beef tartare with crisp Asian pear**: raw beef, sesame and egg yolk. Behind it come the family's stews, pancakes and banchan.
 
-**£££, closed Monday, and it books months ahead.** Small room.
+**£££, closed Monday.** Dinner only, Tuesday to Sunday, booked through SevenRooms. Small room.
 
 ### Sagye, Canary Wharf
 
 *£££ · 13 min from Mudchute*
 
-**Korean cooking on the Isle of Dogs**, a mile south of the Canary Wharf towers.
+**Korean cooking on the Isle of Dogs**, in Orion Point on Crews Street, a mile south of the Canary Wharf towers. A second branch is at The Boulevard, Imperial Wharf, SW6.
 
-**Kimchi jjigae** is the order, served for a big table and portioned between bowls. Grills and banchan around it.
+The menu runs to **bulgogi** (chicken, pork or the squid-and-pork osam), **bibimbap**, **jajangmyeon**, kimchi pancake and Korean fried chicken.
 
-**£££, book a few days ahead.**
+**£££, book on its site.** Cancel more than six hours ahead or pay £20 a head. Open weekdays for lunch (12 to 3pm) and dinner (5 to 10.30pm), and 12 to 10.30pm at the weekend.
 
 ---
 
 ### Seoul Bakery, Bloomsbury
 
-*£ · 14 Great Russell Street · cash-friendly* · Cited by 2 sources
+*£ · 14 Great Russell Street* · Cited by 2 sources
 
-Tiny, graffiti-covered and plastered in K-pop memorabilia, with **cheap Korean food** for the students from the university buildings around it. Order kimchi fried rice and seafood pancake.
+A small, popular room that is part Korean canteen and part K-pop shop, a short walk from the British Museum. **Cheap Korean food**, with mains around £6, and expect a queue at busy times.
 
 ![A dolsot bibimbap in a hot stone bowl](../../assets/articles/best-korean-restaurants-london/bibimbap-soho.jpg)
 
@@ -241,11 +239,11 @@ Tiny, graffiti-covered and plastered in K-pop memorabilia, with **cheap Korean f
 
 ### Mukbap, Shoreditch
 
-*££ · 91 Worship Street · walk-in only* · Cited by 2 sources
+*££ · 91 Worship Street* · Cited by 2 sources
 
-**Entirely vegan Korean cooking.** The menu is **kimchi made without shrimp paste**, jjigae stews, japchae glass noodles and **bibimbap**, plus mock-meat versions of the barbecue dishes.
+**Entirely vegan Korean cooking**, run by a mother and son. The menu has plant-based versions of **bibimbap** (with spicy "pork" or "beef"), **tteokbokki**, kimchi pancake and **japchae** glass noodles.
 
-**££, closed Monday, book a few days ahead.** The only place in this guide where a vegan can order across the whole menu.
+**££, closed Monday.** The room seats about fifteen, so there can be a queue. The only place in this guide where a vegan can order across the whole menu.
 
 ### Dotori, Finsbury Park
 
@@ -255,15 +253,15 @@ A tiny Finsbury Park room serving **Korean and Japanese food side by side**.
 
 On the Korean side: **bibimbap** in a hot stone bowl, where the rice crisps against the bowl, **japchae**, and kimchi jjigae. On the Japanese: katsu, udon and donburi.
 
-**££, and tiny, with a queue at most hours.** No bookings for small tables; go early or late.
+**££, tiny, cash only and walk-in only.**
 
 ### Assa, Soho
 
 *££ · 23 Romilly Street* · Cited by 2 sources
 
-**The budae jjigae, or army stew, is the order.** It dates from after the Korean War and still contains **spam, hot dogs, instant noodles and processed cheese** in a gochujang broth. Grills and stews alongside.
+**The budae jjigae, or army stew, is the order.** It dates from after the Korean War, and its menu lists it as mixed meat and sausage in a kimchi broth. Other hot pots, stews and rice dishes alongside.
 
-**££, walk-in.** St Giles rather than Soho proper, and plain inside. Share the army stew.
+**££, open daily noon to 11pm.** Reserve by phone on 020 7734 9050. Share the army stew.
 
 ---
 
@@ -273,15 +271,14 @@ On the Korean side: **bibimbap** in a hot stone bowl, where the rice crisps agai
 
 #### The cheapest good meals
 
-* **Seoul Bakery**, Bloomsbury, a tiny room with cheap Korean food.
+* **Seoul Bakery**, Bloomsbury, a small room with mains around £6.
 * **Dotori**, Finsbury Park: cash only and walk-in only.
-* **Chick and Beers** or **Tongdak**, New Malden: fried chicken feeds two for the price of one barbecue cover. Our [fried chicken guide](/articles/best-fried-chicken-london/) sets the Korean double-fry against the other fried chicken in London.
-* **Stews and rice dishes**: kimchi jjigae, sundubu and bibimbap run roughly £12–£16 almost everywhere, including at the barbecue restaurants.
+* **Chick and Beers** or **Tongdak**, New Malden: fried chicken is a cheaper table than barbecue. Our [fried chicken guide](/articles/best-fried-chicken-london/) sets the Korean double-fry against the other fried chicken in London.
+* **Stews and rice dishes**: kimchi jjigae, sundubu and bibimbap are the cheaper way into a barbecue restaurant, and Imone and Cah Chi both serve stews with rice.
 
 #### Supermarkets and food halls
 
-* **The New Malden Korean supermarkets**: H Mart and the smaller independents along the High Street sell prepared banchan, kimbap and marinated meat to take away, at a fraction of restaurant prices. Seoul Plaza has shops in New Malden, Kingston, Golders Green and the West End; see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
-* **Seven Dials Market** and **Arcade Food Hall** in central London both carry Korean counters if you want a single dish without committing to a full table.
+* **The New Malden Korean supermarkets**: H Mart on Leigh Close and the smaller independents on the High Street sell prepared banchan, kimbap and marinated meat to take away, at a fraction of restaurant prices. Seoul Plaza has shops in New Malden, Kingston, Golders Green and the West End; see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
 
 #### General rules
 
@@ -292,7 +289,7 @@ On the Korean side: **bibimbap** in a hot stone bowl, where the rice crisps agai
 
 ## What to know
 
-* **Barbecue is £30–£45 a head** with drinks. The stews are half that.
+* **Barbecue is ordered by the portion**, and most grills ask for a minimum of two portions per table. The stews cost much less.
 * **Charcoal** is smokier than gas, and only a handful of London grills still use it.
 * **Banchan are free and refillable** — the small side dishes that arrive unasked. Ask for more of the ones you like.
 * **Soju is stronger than it tastes** and is usually ordered by the bottle for the table.
