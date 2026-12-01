@@ -5,7 +5,8 @@ description: "The most beautiful pubs in London: The Churchill Arms for its flow
 heroImage: "../../assets/articles/most-beautiful-pubs-london/churchill-arms-flowers.jpg"
 heroImageAlt: "The Churchill Arms on Kensington Church Street, its whole frontage covered in hanging flower baskets and Union flags, with a crowd drinking outside"
 publishedAt: 2026-07-14
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -36,7 +37,7 @@ This guide counts both. For pubs here mainly for their age and stories, see our 
 > 💡 **The Short Version.**
 > - **The most cited:** **The Churchill Arms** in Kensington (seven sources), for the flowers outside. Go early for a photograph without the crowd on the pavement.
 > - **Marble and mosaic:** **The Blackfriar** (six sources), friars in bronze and mosaic, with CAMRA's three stars. Open seven days.
-> - **Tiles and mirrors:** **The Princess Louise** in Holborn (six sources), on Historic England's list of the ten best gin palaces. Open noon to 11pm daily.
+> - **Tiles and mirrors:** **The Princess Louise** in Holborn (six sources), on Historic England's list of the ten best gin palaces. Open daily, noon to 11pm (10.30pm on Sunday).
 > - **Pre-Raphaelite paintings:** **The Viaduct Tavern** opposite the Old Bailey, closed Sunday and shut at 8pm on Saturday.
 > - **On Hampstead's cobbles:** **The Holly Bush** (five sources), with oak panelling and a log fire. It takes table bookings online.
 > - **The newest winner:** **The Blue Stoops** in Kensington, a former wine bar that won CAMRA's 2026 conversion award.
@@ -66,7 +67,7 @@ This guide counts both. For pubs here mainly for their age and stories, see our 
 | --- | --- |
 | **Closed on Sunday** | The Viaduct Tavern, Ye Olde Mitre |
 | **Close early on Sunday** | Red Lion, Duke of York Street, and Cittie of Yorke, both at 6pm |
-| **Evenings only on weekdays** | The Black Lion in Kilburn from 4pm Monday to Friday; The Salisbury in Harringay from 5pm Monday to Thursday |
+| **Evenings only on weekdays** | The Black Lion in Kilburn from 4pm Monday to Friday; The Salisbury in Harringay from 4pm Monday to Thursday |
 | **Open seven days** | The Blackfriar, The Princess Louise, The Punch Tavern, The Argyll Arms, The Churchill Arms |
 
 A weekday afternoon is the time to see the City rooms without a crowd.
@@ -131,7 +132,7 @@ Seconds from Oxford Circus and, according to Historic England, **little changed 
 
 *The snob screens.*
 
-Trading since 1856. Its glass-and-timber snob screens split the bar into separate compartments, each with its own door to the street, and you have to duck through low doorways to move between them. Colourful original tiles and a mosaic floor; the old basement coal store is now seating.
+Trading since 1856. Its glass-and-timber snob screens split the bar into separate compartments, each reached through a small door. Colourful original tiles and a mosaic floor; the brick cellar is now private hire rooms.
 
 A Young's pub, **open seven days** and serving a Sunday roast. [The Warrington](#further-out-and-worth-the-trip), another three-star interior, is a few streets away.
 
@@ -179,9 +180,9 @@ Open every day, to midnight on Saturday. Right by Tottenham Court Road station.
 
 *The skylight over the entrance passage.*
 
-Rebuilt between 1893 and 1897 by the architects Saville and Martin, who also did The Flying Horse. **A tiled entrance passage under a barrel-vaulted skylight** leads into a bar with its mosaic floor, cut-glass mirrors, painted panels and a pink marble bar counter still there, according to Discover Britain. It was named after *Punch* magazine, whose staff drank here.
+Rebuilt between 1894 and 1897 by the architects Saville and Martin, who also did The Flying Horse. **A tiled entrance passage under a barrel-vaulted skylight** leads into a bar with its mosaic floor, cut-glass mirrors, painted panels and a pink marble bar counter still there, according to Discover Britain. It was named after *Punch* magazine, whose staff drank here.
 
-Open seven days, and there is a cocktail bar hidden upstairs.
+Open seven days, with a list of more than 90 gins.
 
 ---
 
@@ -211,7 +212,7 @@ Inside, the ceilings are hung with wartime memorabilia, pots and tankards, and C
 
 Tucked up Holly Mount, a cobbled lane in Hampstead village, and Secret London's runner-up for the most-photographed pub in London. Architectour Guide describes the inside as **oak-panelled rooms with etched glass, a log fire** and a slightly ramshackle feel, with more seating upstairs.
 
-It takes table bookings online and serves traditional seasonal food. An easy pairing with a walk on the Heath and [The Spaniards Inn](#the-spaniards-inn-hampstead--on-the-edge-of-the-heath).
+It takes table bookings online and serves refined pub classics built on seasonal ingredients. An easy pairing with a walk on the Heath and [The Spaniards Inn](#the-spaniards-inn-hampstead--on-the-edge-of-the-heath).
 
 ### The Spaniards Inn, Hampstead — on the edge of the Heath
 
@@ -259,7 +260,7 @@ Both are on CAMRA's three-star register and both are mostly famous for their age
 
 *The Dickens Inn.*
 
-The other big flower display on the lists: three tiers of wooden balconies hung with baskets, overlooking the marina at St Katharine Docks. A converted warehouse with a tavern bar on the ground floor and a grill restaurant above. Open daily from noon, and from 11am at weekends.
+The other big flower display on the lists: three tiers of wooden balconies hung with baskets, overlooking the marina at St Katharine Docks. A converted warehouse with a tavern bar on the ground floor and the Poplars grill restaurant on the top floor. Open daily: from noon Monday to Wednesday and from 10am Thursday to Sunday. The tavern takes bookings only for groups of 15 or more, so walk in; Poplars, the top-floor restaurant with a balcony over the marina, takes bookings.
 
 ---
 
@@ -279,7 +280,7 @@ CAMRA's Pub Design Awards, run with Historic England, judge new work — restora
 
 A Grade II*-listed pub from 1898, and **the 2023 winner of Historic England's conservation award**: CAMRA's judges describe a rich ceiling, the original bar counter and island back bar, a screen, etched and cut glass and a very decorative cornice.
 
-It serves **contemporary Indian food** during the week and a roast on Sunday. **Weekdays it opens at 4pm.** Opposite the Kiln Theatre, two minutes from Kilburn station.
+Its food comes from charcoal ovens, with many dishes influenced by north Indian cuisine, and there is a Sunday roast menu. **Weekdays it opens at 4pm.** Opposite the Kiln Theatre, two minutes from Kilburn station.
 
 ### The Cadogan Arms and The George — the refurbishments
 
@@ -289,7 +290,7 @@ It serves **contemporary Indian food** during the week and a roast on Sunday. **
 
 *The Cadogan Arms, King's Road.*
 
-Two pubs from the same owners, recognised in the same year. **The Cadogan Arms** on the King's Road won the 2023 Refurbishment Award for recreating the building's lost early Georgian details and timber panelling. **The George** on Great Portland Street was highly commended for its restored bar, where the judges picked out a five-bay back-fitting of etched and gilded mirrors and painted tiles of hunting dogs and a stag. Both are also in our [gastropubs guide](/articles/best-gastropubs-london/) for their kitchens. The George serves food all day, every day; The Cadogan Arms stays open until 1am on Friday and Saturday.
+Two pubs from the same owners, recognised in the same year. **The Cadogan Arms** on the King's Road won the 2023 Refurbishment Award for recreating the building's lost early Georgian details and timber panelling. **The George** on Great Portland Street was highly commended for its restored bar, where the judges picked out a five-bay back-fitting of etched and gilded mirrors and painted tiles of hunting dogs and a stag. Both are also in our [gastropubs guide](/articles/best-gastropubs-london/) for their kitchens. The George serves food all day; The Cadogan Arms stays open until 1am on Friday and Saturday.
 
 ![A row of arched, etched and gilded mirror bays behind the bar at The George, Fitzrovia, with a diamond-patterned tiled floor in front](../../assets/articles/most-beautiful-pubs-london/the-george-fitzrovia-etched-mirror-back-bar.jpg)
 
@@ -303,7 +304,7 @@ Two pubs from the same owners, recognised in the same year. **The Cadogan Arms**
 
 *The Blue Stoops' ceramic bar front.*
 
-**A pub in the building that used to be the Kensington Wine Rooms**, and the 2026 conversion winner. CAMRA's judges point to the half-height partitions and glazed screens that break up the room, new fixed seating, and a ceramic bar front carrying the old Allsopp's brewery trademark. It is the Allsopp's brewery's pub, open every day from noon, at 127–129 Kensington Church Street — **a short walk up the same street from The Churchill Arms**.
+**A pub in the building that used to be the Kensington Wine Rooms**, and the 2026 conversion winner. CAMRA's judges point to the half-height partitions and glazed screens that break up the room, new fixed seating, and a ceramic bar front carrying the old Allsopp's brewery trademark. It is the Allsopp's brewery's pub, card payments only, at 127–129 Kensington Church Street — **a short walk up the same street from The Churchill Arms**.
 
 ### Also recognised
 
@@ -323,7 +324,7 @@ Two pubs from the same owners, recognised in the same year. **The Cadogan Arms**
 
   *The Warrington's tiled columns.*
 
-- **The Salisbury**, Harringay — Historic England's pick for elaborate wrought-iron screens, tiled lobbies and mosaics, and a billiard room under a vine-painted glass roof. Opens at 5pm Monday to Thursday. *Cited by 2 sources.*
+- **The Salisbury**, Harringay — Historic England's pick for elaborate wrought-iron screens, tiled lobbies and mosaics, and a billiard room under a vine-painted glass roof. Opens at 4pm Monday to Thursday. *Cited by 2 sources.*
 
   ![The Salisbury's ornate red-brick and terracotta corner tower on Green Lanes, Harringay, lit at dusk with its name spelled out across the facade](../../assets/articles/most-beautiful-pubs-london/the-salisbury-harringay-exterior-dusk.jpg)
 
@@ -335,7 +336,7 @@ Two pubs from the same owners, recognised in the same year. **The Cadogan Arms**
 
   *The Queens, Crouch End.*
 
-- **The Palm Tree**, Bow — standing alone in a park off Grove Road, with a gold oval bar, flock wallpaper and boxing photos, according to Nuff, which says it is cash only and has jazz Thursday to Sunday. *Cited by 2 sources.*
+- **The Palm Tree**, Bow — standing alone in a park off Grove Road, with a gold oval bar, flock wallpaper and boxing photos, according to Nuff. CAMRA lists it as cash only, with live music at weekends. *Cited by 2 sources.*
 
   ![The Palm Tree's brick corner exterior in Bow, with a carved stone name plaque and a Truman's brewery eagle emblem](../../assets/articles/most-beautiful-pubs-london/the-palm-tree-bow-exterior.jpg)
 
@@ -346,7 +347,7 @@ Two pubs from the same owners, recognised in the same year. **The Cadogan Arms**
 ## One-offs
 
 - **The Champion**, Fitzrovia — its "Victorian" stained glass and mahogany are, as the beer historians Boak & Bailey found, a **1954 design by the architects Sylvia and John Reid**.
-- **St James Tavern**, Soho — a Victorian pub rebuilt in 1896, with theatre-themed tiles made for it by Doulton in the 1930s.
+- **St James Tavern**, Soho — a pub rebuilt in 1896–97, with tiled panels of Shakespearean scenes by Doulton of Lambeth.
 - **Mr Fogg's Tavern**, Covent Garden — a new pub made to look like a Victorian one and crammed with curiosities. *Cited by 2 sources.*
 
 ![Stained glass at The Champion depicting the jockey Fred Archer and the tennis champion William Renshaw, with their names and dates lettered beneath](../../assets/articles/most-beautiful-pubs-london/the-champion-stained-glass-archer-renshaw.jpg)
