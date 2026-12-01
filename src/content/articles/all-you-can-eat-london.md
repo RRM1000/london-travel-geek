@@ -82,11 +82,19 @@ The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is
 
 *Liverpool Street · from £39 · Saturday and Sunday, all day*
 
+![A sushi counter with chefs behind a glass fish case and wooden stools in front.](../../assets/articles/all-you-can-eat-london/shiro-liverpool-street.jpg)
+
+*The sushi counter at Shiro, Broadgate. Photo: [Shiro Sushi](https://maps.google.com/maps/contrib/108512887931329952298) on Google Maps.*
+
 [Weekend brunch with unlimited sushi](https://shirosushi.co.uk/events/shiro-brunch/). A bottomless drinks package is an add-on.
 
 ### Akatuki, Covent Garden
 
 *Covent Garden · £48, £68 or £88 · Friday to Sunday, 12pm to 3.30pm*
+
+![A dining room with brown banquette seating and a backlit screen wall with the Akatuki sign.](../../assets/articles/all-you-can-eat-london/akatuki-covent-garden.jpg)
+
+*The dining room at Akatuki, Covent Garden. Photo: [Akatuki Covent Garden](https://maps.google.com/maps/contrib/100458910363021922122) on Google Maps.*
 
 [All-you-can-eat sushi and a Japanese lunch buffet](https://akatuki.co.uk/japanese-buffet-london), cooked to order and brought to the table: rolls, salmon sashimi, prawn and mussels, ribeye steak, seafood udon, yakisoba and dessert, plus one sashimi platter. The £48 tier includes a glass of Prosecco or the Cocktail of the Day, £68 adds a premium main and £88 adds bottomless Prosecco. Last booking is 3.30pm; online booking covers up to 10 people.
 
@@ -100,6 +108,10 @@ The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is
 
 *Mayfair · Hyde Park Corner · Saturdays*
 
+![Miso-glazed black cod on a bamboo leaf on a white rectangular plate.](../../assets/articles/all-you-can-eat-london/nobu-old-park-lane-mayfair.jpg)
+
+*Black cod with miso at Nobu. Photo: [Nobu London Old Park Lane](https://maps.google.com/maps/contrib/112139939301525401238) on Google Maps.*
+
 [Saturday brunch](https://www.noburestaurants.com/london-old-park-lane/home) with an unlimited sushi and sashimi buffet (Yellowtail Jalapeño, Sea Bass Ponzu, nigiri, cut rolls, Lobster Ceviche, Toro and Caviar hand rolls), a main dish such as Black Cod Miso, and a dessert buffet.
 
 ---
@@ -110,11 +122,19 @@ The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is
 
 *Royal Wharf · Silver £32, Gold £45 · 90 minutes · Tuesdays, 5pm to 10pm*
 
+![The Keonbae frontage with a terrace of planters beneath a modern apartment block.](../../assets/articles/all-you-can-eat-london/keonbae-royal-wharf.jpg)
+
+*Keonbae at Royal Wharf. Photo: [Wendy Lam-Vechi](https://maps.google.com/maps/contrib/108103346542664300698) on Google Maps.*
+
 [Unlimited Korean barbecue and hot dishes](https://www.keonbae.com/buffet), with sushi and dessert, in two tiers. Everyone on a table must buy the same tier. Children up to 14 are half price and under-3s are free. A 12.5% discretionary service charge applies, and food left over costs £10 a head.
 
 ### Keonbae, Kidbrooke
 
 *Kidbrooke · £35 · 90 minutes · Wednesdays, 5pm to 10pm*
+
+![Black trays of raw pork, beef and prawns beside a table grill.](../../assets/articles/all-you-can-eat-london/keonbae-kidbrooke.jpg)
+
+*Barbecue meats at Keonbae, Kidbrooke. Photo: [Ranita W.](https://maps.google.com/maps/contrib/100553983615761928490) on Google Maps.*
 
 [Unlimited Korean barbecue](https://www.keonbae.com/buffet), hot food, sushi, a cold bar and dessert. Children up to 14 are £17.50 and under-3s are free. The service charge and the £10 no-waste charge are the same as at Royal Wharf.
 
@@ -122,17 +142,29 @@ The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is
 
 *Euston · £38 on weekdays, £40 at weekends · Tuesday to Sunday, barbecue 5pm to 10pm*
 
+![A wooden table with a built-in grill surrounded by plates of side dishes and marinated meat.](../../assets/articles/all-you-can-eat-london/113-k-bbq-and-karaoke-euston.jpg)
+
+*A table grill at 113 K-BBQ & Karaoke. Photo: [Jialang Xu](https://maps.google.com/maps/contrib/105424993648965762587) on Google Maps.*
+
 A [Korean barbecue buffet sold with karaoke](https://113ktv.co.uk/menu/). Closed Mondays; reserve by email or phone.
 
 ### Kalbi, Clerkenwell
 
 *Clerkenwell*
 
+![A white plate of raw marinated beef and ribeye ready for the table grill.](../../assets/articles/all-you-can-eat-london/kalbi-clerkenwell.jpg)
+
+*Beef for the grill at Kalbi. Photo: [Kalbi Korean restaurant](https://maps.google.com/maps/contrib/103651480677102511778) on Google Maps.*
+
 A [Korean barbecue buffet](https://www.kalbi.co.uk/) on Rosebery Avenue.
 
 ### Sanshun, Hammersmith
 
 *Hammersmith · every day*
+
+![A table with a built-in grill, trays of raw meat, a bowl of rice and kitchen scissors.](../../assets/articles/all-you-can-eat-london/sanshun-hammersmith.jpg)
+
+*A barbecue table at Sanshun, Hammersmith. Photo: [Phil Stone](https://maps.google.com/maps/contrib/107830755438531122900) on Google Maps.*
 
 [Hot pot and Korean barbecue](https://sanshun.co.uk/) in one buffet: beef, pork, lamb, seafood and chicken to grill, plus sushi, bibimbap and desserts. Closed on 24 and 25 December.
 
@@ -144,17 +176,29 @@ A [Korean barbecue buffet](https://www.kalbi.co.uk/) on Rosebery Avenue.
 
 *Fitzrovia · £33.99 · Monday to Wednesday all day; Thursday to Sunday only if you pay and leave before 6pm or sit after 9pm*
 
+![A hot pot table with a divided pot ringed by sliced meats and side dishes.](../../assets/articles/all-you-can-eat-london/da-long-yi-fitzrovia.jpg)
+
+*Hot pot at Da Long Yi. Photo: [Kiki Zhao](https://maps.google.com/maps/contrib/101362363636497091904) on Google Maps.*
+
 [All-you-can-eat Sichuan hot pot](https://www.dalongyi.uk/all-you-can-eat-mobile): pick a broth, then unlimited meats, seafood, vegetables and hot pot favourites. Walk-ins only; the restaurant is open Sunday to Thursday 12pm to 11pm and Friday and Saturday to 11.30pm, with last orders an hour before closing. Children aged 3 to 10 are £18.99, and prices exclude service charge.
 
 ### FeiEr Cottage, Westminster
 
 *Westminster · £38, £20 for children under 9 · 120 minutes · every day*
 
+![A round booth table set with a hot pot and plates under a hanging hood.](../../assets/articles/all-you-can-eat-london/feier-cottage-westminster.jpg)
+
+*A hot pot table at FeiEr Cottage. Photo: [Fei Er Cottage | Chinese Restaurant](https://maps.google.com/maps/contrib/102299911852568006182) on Google Maps.*
+
 [Unlimited hot pot](https://www.feier-restaurant.co.uk/unlimited-hot-pot) for two hours: a choice of broths, thin-sliced meats, vegetables, dumplings, fish balls and sauces. Weekdays it runs 11am to 4pm and 5pm to 10pm; weekends 12pm to 10pm. The same price and time limit apply to its [unlimited dim sum](https://www.feier-restaurant.co.uk/unlimited-dimsum), listed under dim sum below.
 
 ### DAIU, Wembley
 
 *Wembley · £35, £25 for children · 2 hours · every day*
+
+![A buffet counter with trays of sliced meat, hot pots and sauces.](../../assets/articles/all-you-can-eat-london/daiu-wembley.jpg)
+
+*The buffet counter at DAIU, Wembley. Photo: [Hester Gao](https://maps.google.com/maps/contrib/115075225587253612150) on Google Maps.*
 
 A [buffet with hot pot and barbecue cooked at the table](https://daiu.co.uk/wembley/). The child price applies to under-13s and under 150cm, measured at reception. Last admittance is 90 minutes before closing, drinks are extra and there is a 5% discretionary service charge. DAIU also has branches in Bexleyheath, Croydon, Ilford and Wimbledon; the price here is from the Wembley page.
 
@@ -168,11 +212,19 @@ Rodízio means waiters circulate with skewers of grilled meat and carve it onto 
 
 *Angel · £18.95 weekday lunch, £35.95 dinner · Monday to Friday lunch*
 
+![A salad bar with bowls of salads, pickles and cheeses below a blue-tiled wall.](../../assets/articles/all-you-can-eat-london/preto-angel.jpg)
+
+*The salad bar at Preto, Angel. Photo: [Sha la la](https://maps.google.com/maps/contrib/108132297651394232365) on Google Maps.*
+
 A [continuous rodízio](https://www.preto.co.uk/app/uploads/2026/07/Dinner-Menu-Angel.pdf) of beef, pork, chicken and lamb carved at the table, with the salad bar and hot sides. The salad bar and hot sides alone are £27.95 at dinner. Children up to 10 are £9.95, and one child up to 10 eats free with each full-paying adult on weekdays from 4pm and all weekend. A 12.5% discretionary service charge applies. Preto also has branches in Queensway, Victoria and the West End; the prices are from the Angel menu.
 
 ### Picanha Steakhouse, Tooting
 
 *Tooting · £29.99 · Tuesday to Thursday and Saturday lunch*
+
+![A neon Picanha Brazilian Steakhouse sign above a lit restaurant window.](../../assets/articles/all-you-can-eat-london/picanha-steakhouse-tooting.jpg)
+
+*Picanha Steakhouse on Tooting High Street. Photo: [Picanha Steakhouse](https://maps.google.com/maps/contrib/110891803863700814619) on Google Maps.*
 
 A [Brazilian rodízio](https://www.picanhasteakhouse.co.uk/) with unlimited picanha and spit-roasted beef, chicken and pork carved at the table, plus a salad and sides bar. The £29.99 Premium rodízio deal runs Tuesday to Thursday and at Saturday lunch; outside it the Premium is £31.99. Closed Mondays.
 
@@ -180,17 +232,29 @@ A [Brazilian rodízio](https://www.picanhasteakhouse.co.uk/) with unlimited pica
 
 *North Greenwich · £48 dinner · every day*
 
+![A Rodizio Rico shopfront with glass doors under a Brazilian grill sign.](../../assets/articles/all-you-can-eat-london/rodizio-rico-the-o2.jpg)
+
+*Rodizio Rico at The O2. Photo: [Andy Martin](https://maps.google.com/maps/contrib/101832575045909613341) on Google Maps.*
+
 [Grilled meats carved at the table](https://rodiziorico.com/rodizio-rico-london.html) plus a hot dish and salad buffet. Prices are £34 for weekday lunch, £38 for Saturday lunch, £43 on Sunday all day and £48 at dinner. A December price list runs until 26 December 2026, with a one-price dinner of £39.10 (£44.10 with dessert) every day. Children aged 5 to 12 are £20.50 and under-5s are free; a vegetarian rodízio is £34 at dinner.
 
 ### Fogo de Chão, Bishopsgate
 
 *Bishopsgate · £54 at lunch, £68 at dinner*
 
+![A long dining room with leather banquettes, plants and globe lights.](../../assets/articles/all-you-can-eat-london/fogo-de-chao-bishopsgate.jpg)
+
+*The dining room at Fogo de Chão, Bishopsgate. Photo: [Fogo de Chão Bishopsgate - Original from Brazil](https://maps.google.com/maps/contrib/115403046259215115053) on Google Maps.*
+
 [Brazilian churrasco in the rodízio style](https://fogodechao.uk/location/london-bishopsgate/): continuous tableside service of grilled cuts, priced by session. Happy hour runs 3pm to 7pm daily in Bar Fogo and the restaurant.
 
 ### Braza London, Romford
 
 *Romford (Havering)*
+
+![Rows of skewered meat roasting over open flames on a charcoal grill.](../../assets/articles/all-you-can-eat-london/braza-london-romford.jpg)
+
+*The charcoal grill at Braza, Romford. Photo: [Braza Churrascaria Rodizio](https://maps.google.com/maps/contrib/105418467002340832737) on Google Maps.*
 
 [Brazilian charcoal-grilled meats](https://brazalondon.com/) with an unlimited buffet of hot sides and salads, on Arcade Place.
 
@@ -214,6 +278,10 @@ A [Brazilian rodízio](https://www.picanhasteakhouse.co.uk/) with unlimited pica
 
 *Broadgate Circle · £49 · Friday and Saturday, noon to 4pm*
 
+![Three pan-fried dumplings on a white plate with a chilli dipping sauce.](../../assets/articles/all-you-can-eat-london/yauatcha-city-broadgate.jpg)
+
+*Dumplings at Yauatcha City. Photo: [Yauatcha City](https://maps.google.com/maps/contrib/101979278843054315726) on Google Maps.*
+
 The [Infinite Yum Cha Brunch](https://hakkasangroup.com/venues/yauatcha-city-london/infinite-yum-cha-brunch/) is unlimited rounds of steamed, fried and baked dim sum and bao, then a main course, a side and a dessert.
 
 ---
@@ -230,11 +298,19 @@ A [vegetarian Indian buffet](https://www.chutneyslondon.com/) seven days a week 
 
 *Euston · Euston Square · £14.95 · Friday 12pm to 2.30pm, Saturday and Sunday 12pm to 4pm*
 
+![A green-fronted restaurant with outdoor tables and a Vegetarian Indian sign.](../../assets/articles/all-you-can-eat-london/diwana-bhel-poori-house-euston.jpg)
+
+*Diwana Bhel Poori House on Drummond Street. Photo: [Diwana Bhel Poori House](https://maps.google.com/maps/contrib/103688030881968986521) on Google Maps.*
+
 An [all-you-can-eat vegetarian Indian buffet](https://www.diwanalondon.com/) on Drummond Street, three days a week.
 
 ### Indian Veg, Islington
 
 *Islington · Angel · daily, noon to 11.30pm*
+
+![A green shopfront covered in signs, one reading eat as much as you like.](../../assets/articles/all-you-can-eat-london/indian-veg-islington.jpg)
+
+*Indian Veg on Chapel Market. Photo: [Esoteric Angel](https://maps.google.com/maps/contrib/109732450658597909345) on Google Maps.*
 
 A [daily vegetarian buffet](https://theindianveg.wordpress.com/menu/) at the Chapel Market restaurant. The menu changes constantly.
 
@@ -247,6 +323,10 @@ A [Sunday buffet](https://www.babur.info/menus/sunday-buffet) of classic Indian 
 ### Royal Nawaab, Perivale
 
 *Perivale · £29.99, £13.99 for children aged 4 to 10*
+
+![A glass-fronted buffet station with trays of salads, chutneys and pickles.](../../assets/articles/all-you-can-eat-london/royal-nawaab-perivale.jpg)
+
+*A buffet station at Royal Nawaab, Perivale. Photo: [Muhammad Umer Mustafa](https://maps.google.com/maps/contrib/100698842819159869954) on Google Maps.*
 
 A [buffet of over 120 dishes](https://royalnawaab.com/perivale/) at shared stations, Indian and Pakistani, from slow-cooked curries to fresh naan, in the Hoover Building on Western Avenue. Drinks are extra and prices rise on bank holidays and festive days. The restaurant says it cannot cater for food allergies and advises allergy sufferers not to book.
 
@@ -264,17 +344,29 @@ The [weekend buffet brunch](https://bombayb.co.uk/menu.htm) at Bombay Brasserie 
 
 *Soho · £9.95 to eat in*
 
+![Steel hot buffet trays of noodles, chicken and vegetables with a plate being filled.](../../assets/articles/all-you-can-eat-london/mr-wu-soho.jpg)
+
+*The hot buffet at Mr Wu, Soho. Photo: [Salim Rahim](https://maps.google.com/maps/contrib/105016309193361155637) on Google Maps.*
+
 An [eat-as-much-as-you-like Chinese buffet](https://mrwugroup.com/) on Wardour Street. Takeaway is £5 a box; group bookings are by phone.
 
 ### Hong Kong Buffet, Chinatown
 
 *Chinatown*
 
+![Steel buffet trays of broccoli, courgette, noodles and fried snacks with serving tongs.](../../assets/articles/all-you-can-eat-london/hong-kong-buffet-chinatown.jpg)
+
+*The buffet at Hong Kong Buffet, Lisle Street. Photo: [Paul Tulett](https://maps.google.com/maps/contrib/108061362473402421385) on Google Maps.*
+
 A [Chinese buffet at one set price](https://www.hongkongbuffet.org.uk/) on Lisle Street, with a rotating menu of rice and noodles, meat, seafood and vegetable dishes.
 
 ### Aroma Buffet, Shepherd's Bush
 
 *Shepherd's Bush · £18 weekday lunch, £28 at dinner and weekends*
+
+![The Aroma Buffet sign on a slatted wooden screen with red lanterns and orchids.](../../assets/articles/all-you-can-eat-london/aroma-buffet-shepherd-s-bush.jpg)
+
+*Aroma Buffet at West 12 Shopping Centre. Photo: [Aroma Buffet W12 | Shepherds Bush](https://maps.google.com/maps/contrib/114646350578656882973) on Google Maps.*
 
 An [unlimited pan-Asian buffet](https://www.aromabuffet.co.uk/prices) at West 12 Shopping Centre. Lunch is Monday and Friday only, 12pm to 3pm; dinner runs Monday to Friday 5pm to 10pm, Saturday 12pm to 10.30pm and Sunday 12pm to 10pm. Children are £9.50 under 150cm (£15 at dinner) and £3.50 under 90cm. Last entrance is 2.15pm at lunch and 9.15pm at dinner, and tables are vacated at the close of each session.
 
@@ -288,11 +380,19 @@ A [multi-cuisine buffet](https://jimmystheo2.co.uk/prices/) of Chinese, Indian, 
 
 *Wembley · £26.99 Monday to Friday evenings, £29.99 Saturday, Sunday and bank holidays · 1 hour 45 minutes*
 
+![A buffet counter under copper heat lamps with pizzas, roast meat and curries.](../../assets/articles/all-you-can-eat-london/jrc-global-buffet-wembley.jpg)
+
+*The buffet at JRC Global Buffet, Wembley. Photo: [Ken Wang](https://maps.google.com/maps/contrib/103285775230917205178) on Google Maps.*
+
 A [global buffet](https://jrc-globalbuffet.com/restaurants/wembley/) with an evening sitting Monday to Friday and all-day sessions at the weekend. The child price is £14.99 for under-13s and under 150cm, measured at reception. Last admittance is 90 minutes before closing, and there is a 5% discretionary service charge. Croydon and Ilford list the same prices.
 
 ### Cosmo, Romford
 
 *Romford (Havering) · £21.99 to £23.99 depending on the day*
+
+![A chef in black flames a hotplate at a live cooking station.](../../assets/articles/all-you-can-eat-london/cosmo-romford.jpg)
+
+*A live cooking station at Cosmo, Romford. Photo: [COSMO World Buffet Romford](https://maps.google.com/maps/contrib/109554091748236247034) on Google Maps.*
 
 A [world buffet with live cooking stations](https://www.cosmo-restaurants.co.uk/restaurants/romford/) at The Brewery. Monday to Thursday dinner is £21.99, Friday £22.99, and Saturday, Sunday and bank holidays £23.99. Children under 155cm are £11.99. A 3% discretionary service charge applies, and last entrance is 60 minutes before closing.
 
@@ -310,17 +410,29 @@ The ball-pit bar's bottomless brunch includes 120 minutes of unlimited pizza and
 
 *Liverpool Street · 90 minutes · weekdays from 3pm, all day Saturday*
 
+![Several pizzas, burrata and arancini on a wooden table seen from above.](../../assets/articles/all-you-can-eat-london/pizza-pilgrims-liverpool-street.jpg)
+
+*Pizzas at Pizza Pilgrims. Photo: [Pizza Pilgrims Liverpool Street](https://maps.google.com/maps/contrib/113559917381149676435) on Google Maps.*
+
 A [bottomless pizza and drinks package](https://www.pizzapilgrims.co.uk/pizza-party/) at the Liverpool Street pizzeria: 1.5 hours of Neapolitan pizzas (Margherita, Mushroom and Truffle, Double Pepperoni and Spicy Honey, Nduja and Marinara, with halal and vegan options) plus prosecco, beer, soft drinks and cocktails. Tickets are bought in advance.
 
 ### PizzaLuxe
 
 *London branches · £39.95 · 90 minutes · every day, 12pm to 7pm*
 
+![A glass-fronted PizzaLuxe restaurant with outdoor tables.](../../assets/articles/all-you-can-eat-london/pizzaluxe.jpg)
+
+*PizzaLuxe at Principal Place. Photo: [PizzaLuxe Pizza Restaurant & Bar Principal Place](https://maps.google.com/maps/contrib/107181037415880602417) on Google Maps.*
+
 [Ninety minutes of unlimited Roman-style pizzas](https://pizzaluxe.com/bottomless-brunch/) with dough balls, plus an Italian spritz, draught beer, mocktails or soft drinks. A birthday guest is free when five friends celebrate together; ID is required.
 
 ### Bocconcino, Soho
 
 *Soho · from £49 · 90 minutes · Sundays*
+
+![Tagliatelle on a hand-painted plate on a wooden table.](../../assets/articles/all-you-can-eat-london/bocconcino-soho.jpg)
+
+*Pasta at Bocconcino, Soho. Photo: [Bocconcino Soho](https://maps.google.com/maps/contrib/108441309676405009940) on Google Maps.*
 
 A [Sunday bottomless brunch](https://bocconcinorestaurant.co.uk/soho/menus/bottomlessbrunchsunday) of unlimited pasta and pizza with a charcuterie board and bottomless bubbles. Truffle pizza and truffle tagliatelle carry supplements, and the Aperol or Limoncello spritz version costs more.
 
@@ -338,11 +450,19 @@ A [Sunday bottomless brunch](https://bocconcinorestaurant.co.uk/soho/menus/botto
 
 *Covent Garden · Covent Garden · £29.50 · 75 minutes · Wednesdays*
 
+![Plates of cheese under glass domes travelling on a conveyor belt.](../../assets/articles/all-you-can-eat-london/pick-and-cheese-covent-garden.jpg)
+
+*The cheese belt at Pick & Cheese. Photo: [V](https://maps.google.com/maps/contrib/112020008451855967449) on Google Maps.*
+
 [Bottomless Plates](https://www.pickandcheese.com/news/bottomless-plates): unlimited plates of cheese, charcuterie and pickles from the conveyor belt, all day. Yellow dessert plates and off-belt dishes are not included, and booking is recommended.
 
 ### Inamo, Soho and Covent Garden
 
 *Soho and Covent Garden · 90 minutes · daily*
+
+![A slate of sushi rolls on a table with a projected pattern.](../../assets/articles/all-you-can-eat-london/inamo-soho-and-covent-garden.jpg)
+
+*Sushi at Inamo, Covent Garden. Photo: [Jupiter Hadley](https://maps.google.com/maps/contrib/114110452304739273989) on Google Maps.*
 
 [Unlimited Asian tapas and sushi](https://www.inamo-restaurant.com/in-house-vouchers/unlimited-tapas/) from a long menu, ordered from the interactive table. It must be pre-booked and pre-paid with a voucher bought at least four hours ahead, for up to 25 guests (20 at peak times). Free-flowing wine or Asahi beer can be added, and some dishes carry a supplement.
 
@@ -360,6 +480,10 @@ A [Sunday bottomless brunch](https://bocconcinorestaurant.co.uk/soho/menus/botto
 
 *Canary Wharf, Covent Garden, Chelsea and Westfield Stratford · from £28.50 · weekly specials*
 
+![A wooden table seen from above spread with ribs, chicken, burgers, wings and sides.](../../assets/articles/all-you-can-eat-london/big-easy.jpg)
+
+*A barbecue spread at Big Easy. Photo: [Big Easy Bar.B.Q & Crabshack - Covent Garden](https://maps.google.com/maps/contrib/108182974634588205173) on Google Maps.*
+
 Big Easy runs a different unlimited deal on four days:
 
 - **Monday, £28.50.** The [Big Pig Gig](https://www.bigeasy.co.uk/daily-specials/monday): unlimited barbecue ribs, chicken and Carolina pulled pork with slaw, beans and cornbread, plus a stein of beer, glass of house wine, bubbles, thick shake or soft drink.
@@ -371,11 +495,19 @@ Big Easy runs a different unlimited deal on four days:
 
 *Hackney Wick · Mondays*
 
+![Glazed chicken wings with sesame and sauce beside curly fries and loaded fries.](../../assets/articles/all-you-can-eat-london/randy-s-wing-bar-hackney-wick.jpg)
+
+*Wings at Randy's Wing Bar. Photo: [Shaun Garrett](https://maps.google.com/maps/contrib/108287203353468809582) on Google Maps.*
+
 [All You Can Eat Mondays](https://randyswingbar.co.uk/) at the wing bar.
 
 ### BrewDog, Canary Wharf, Paddington and Waterloo
 
 *Canary Wharf, Paddington, Waterloo · £18.95 · 90 minutes · Wednesdays*
+
+![Trays of wings and fries with beers on a wooden table in front of a TV.](../../assets/articles/all-you-can-eat-london/brewdog-canary-wharf-paddington-and-waterloo.jpg)
+
+*Wings and beer at BrewDog. Photo: [BrewDog Waterloo](https://maps.google.com/maps/contrib/104957791053357017200) on Google Maps.*
 
 [Wings Wednesday](https://brewdog.com/uk/wings-wednesday) is ninety minutes of unlimited chicken wings, or beer-battered cauliflower, for £18.95 a head. It has to be pre-booked, and a leaderboard records how many wings each table has eaten when the time runs out.
 
@@ -383,11 +515,19 @@ Big Easy runs a different unlimited deal on four days:
 
 *London branches · £18 · 90 minutes · Monday to Wednesday from 3pm*
 
+![A dining room with red leather banquettes, brick walls and a neon sign.](../../assets/articles/all-you-can-eat-london/dirty-bones.jpg)
+
+*The dining room at Dirty Bones, Soho. Photo: [Dirty Bones Soho](https://maps.google.com/maps/contrib/102951757004301370174) on Google Maps.*
+
 [WingsDay](https://dirty-bones.com/wingsday) is ninety minutes of bottomless chicken wings for £18 a head, Monday to Wednesday from 3pm. Sides are charged on top.
 
 ### Belushi's, London Bridge
 
 *London Bridge · £17.50 · Wednesdays*
+
+![A bar with beer taps and a back wall of spirits under hand-painted signs.](../../assets/articles/all-you-can-eat-london/belushi-s-london-bridge.jpg)
+
+*The bar at Belushi's, London Bridge. Photo: [Belushi's London Bridge](https://maps.google.com/maps/contrib/101589955414048915624) on Google Maps.*
 
 Belushi's runs [bottomless wings](https://belushis.com/london-bridge) all day on Wednesdays for £17.50 a head.
 
@@ -399,17 +539,29 @@ Belushi's runs [bottomless wings](https://belushis.com/london-bridge) all day on
 
 *London branches · £17 booked online, £19.95 walk-in, curries £4 more · 90 minutes · Sunday to Friday*
 
+![Noodle dishes, fritters, prawn crackers and two cocktails on a table seen from above.](../../assets/articles/all-you-can-eat-london/banana-tree-bottomless-bowls.jpg)
+
+*Small plates at Banana Tree, Covent Garden. Photo: [Fabiana Maria Lavezzi](https://maps.google.com/maps/contrib/100983995349166487351) on Google Maps.*
+
 [Bottomless Bowls](https://bananatree.co.uk/bottomless-bowls) is unlimited rounds of the chain's Southeast Asian small plates: Bang Bang Broccoli, sweetcorn fritters, Firecracker and Korean barbecue wings, chicken dumplings, edamame and prawn crackers. For £4 a head more you add bottomless curries, including beef rendang, Thai chicken massaman and sweet and sour chicken, with jasmine rice and salt and pepper chips. Dishes come three at a time for every two people, and you finish a round before ordering the next. The whole table has to take the curry upgrade, tables are capped at eight, and it doesn't run on Saturdays. The last Friday booking is 3.30pm ([terms](https://bananatree.co.uk/terms-and-conditions)).
 
 ### Thai Square, Covent Garden
 
 *Covent Garden · £30 · 90 minutes · every day, to 31 December 2026*
 
+![A dining room with a blossom-covered tree trunk and wooden tables and chairs.](../../assets/articles/all-you-can-eat-london/thai-square-covent-garden.jpg)
+
+*The dining room at Thai Square, Covent Garden. Photo: [Thai Square Covent Garden](https://maps.google.com/maps/contrib/104076884282024585445) on Google Maps.*
+
 A [pre-theatre all-you-can-eat Thai menu](https://thaisq.com/promotions/allyoucaneat/) valid from 1 October to 31 December 2026: starters, mains and desserts cooked to order and served at the table, not a buffet. The whole table must take part, with a maximum of two dishes per person per round and 12 guests per booking. It is dine-in only; tell the server your showtime on arrival. Unlimited drinks are a £15 upgrade, and children under 12 have separate pricing.
 
 ### Ayllu, Paddington
 
 *Paddington Central · £37 food only, £55 with free-flowing drinks · 90 minutes · Saturday and Sunday*
+
+![A wooden board of tuna sashimi, nigiri and sushi rolls.](../../assets/articles/all-you-can-eat-london/ayllu-paddington.jpg)
+
+*Sushi at Ayllu, Paddington. Photo: [Ayllu Paddington](https://maps.google.com/maps/contrib/107530119653872465833) on Google Maps.*
 
 The [Samba Bottomless Brunch](https://www.ayllu.co.uk/news-offers/bottomless-brunch) is 90 minutes of unlimited Nikkei (Japanese-Peruvian) sharing plates (ceviche, sushi rolls, appetisers, mains and dessert) with a live samba show. The whole table must choose the same package.
 

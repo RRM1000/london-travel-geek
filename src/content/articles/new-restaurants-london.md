@@ -52,6 +52,10 @@ Hot Dinners Club members get 50% off food and a welcome drink at dinner on 30 No
 
 *Knightsbridge · 10–12 William Street, SW1X 9HL · Knightsbridge · opened 27 November 2026 · [book a table](https://www.sevenrooms.com/explore/osteriapanzano/reservations/create/search/)*
 
+![Yellowfin tuna tartare layered over avocado with a crunchy topping, on a pool of yellow sauce.](../../assets/articles/new-restaurants-london/osteria-panzano-belgravia.jpg)
+
+*Yellowfin tuna tartare at Osteria Panzano. Photo: [Osteria Panzano](https://maps.google.com/maps/contrib/105349266773848202726) on Google Maps.*
+
 Arjun Waney, the restaurateur behind Zuma, La Petite Maison and COYA, has opened his first Italian restaurant in the old Noura site, cooking Tuscan dishes with some produce from his own Tuscan estate. The opening menu includes cacio e pepe with black truffle, yellowfin tuna tartare and roast turbot, with whole fish and T-bone steaks from the grill ([Hot Dinners](https://www.hot-dinners.com/2026102115462/Gastroblog/Latest-news/osteria-manzano-arjun-waney-tuscan-italian-restaurant-belgravia)). A cheese and charcuterie shop sits alongside the restaurant. Bookings are open.
 
 ### Ralphie's, Belgravia
@@ -64,11 +68,19 @@ Tom Booton ran the kitchen at The Dorchester's Grill; this is his first restaura
 
 *Covent Garden · 1A Earlham Street, WC2H 9LL · Leicester Square · opened 23 November 2026 · [website](https://www.schofieldsbar.com/)*
 
+![Two staff in white jackets stand outside the navy-blue Schofield's frontage on a cobbled street.](../../assets/articles/new-restaurants-london/schofield-s-covent-garden.jpg)
+
+*Schofield's on Earlham Street. Photo: [SCHOFIELD'S BAR LONDON](https://maps.google.com/maps/contrib/111597865994859292570) on Google Maps.*
+
 Brothers Joe and Daniel Schofield's Manchester bar has topped the UK's Top 50 Cocktail Bars list three times, and this is its London sibling, mostly below ground in the old Chick 'n' Sours site. The Manchester list is the guide to what is poured: their own versions of classic cocktails, from a Penicillin and a Hawaiian Stone Sour to the Negroni and the Manhattan, with cheese and charcuterie as the food ([Hot Dinners](https://www.hot-dinners.com/2026082815329/Gastroblog/Latest-news/schofields-bar-opening-london-covent-garden)). Schofield's lists its bars as closed from 23 to 26 December and from 1 to 7 January.
 
 ### Braai Bird, Nunhead
 
 *Nunhead · 57 Nunhead Lane, SE15 3TR · Nunhead or Peckham Rye · opened 21 November 2026 · [Instagram](https://www.instagram.com/braaibird/)*
+
+![A table covered with rotisserie chicken, chips, rice, sauces and sides.](../../assets/articles/new-restaurants-london/braai-bird-nunhead.jpg)
+
+*Rotisserie chicken with sauces and sides at Braai Bird. Photo: [Braai Bird](https://maps.google.com/maps/contrib/105876140542214736929) on Google Maps.*
 
 Patrick Williams and Amy Corbin moved Kudu to Marylebone and have reopened their old Kudu Grill site as a rotisserie chicken restaurant. The birds are roasted over wood and come with South African sauces, Monkey Gland and Cape Malay among them, plus chips, big sharing plates and South African wine ([Hot Dinners](https://www.hot-dinners.com/2026092115380/Gastroblog/Latest-news/braai-bird-kudu-rotisserie-chicken-nunhead-south-london-restaurant)). The room is a light update of Kudu Grill's, hung with work by South African artists. Hours and bookings are posted on its Instagram.
 
@@ -76,11 +88,19 @@ Patrick Williams and Amy Corbin moved Kudu to Marylebone and have reopened their
 
 *Borough Yards · 4 Dirty Lane, SE1 9PA · London Bridge · opened 19 November 2026 · walk-in only · [website](https://www.cervecerialosprimos.co.uk/)*
 
+![Plates of empanadas, olives, small sandwiches and croquettes with three glasses of beer on a steel counter.](../../assets/articles/new-restaurants-london/cerveceria-los-primos-london-bridge.jpg)
+
+*Tapas and beer at Cervecería Los Primos. Photo: [Cervecería Los Primos](https://maps.google.com/maps/contrib/109315821013830144069) on Google Maps.*
+
 The Harts Group, who run Barrafina, replaced their Parrillan at Borough Yards with a Spanish neighbourhood bar. The day's tapas sit on a steel-topped counter: tortilla, chorizo cooked in cider, fried crispy pig's ears, tuna empanadas, bomba stuffed with txistorra sausage and egg or chorizo bocadillos, with beer, wine, cider and vermouth on tap ([Hot Dinners](https://www.hot-dinners.com/2026093015405/Gastroblog/Latest-news/los-primos-spanish-bar-borough-yards-opening)). It takes no bookings.
 
 ### B. Penhale, Smithfield
 
 *Smithfield · 57 West Smithfield, EC1A 9DS · Farringdon or Barbican · opened 16 November 2026 · [book a table](https://live.tebi.co/ecom/reservations/122130_c5c01a86c3f31b6e702f16991bc7f3a66679054528e97bf52dfb124577889f31)*
+
+![A chef in whites stands in front of the B. Penhale shopfront, which has a brown awning and gold lettering.](../../assets/articles/new-restaurants-london/b-penhale-smithfield.jpg)
+
+*B. Penhale on West Smithfield. Photo: [B. Penhale](https://maps.google.com/maps/contrib/105778564205937510181) on Google Maps.*
 
 The team behind Camille in Borough Market cook British and Irish food here, in the old Club Gascon dining room across the road from the meat market. Chef Elliot Hashtroudi named it after his grandmother, who had links to the market. [Hot Dinners lists](https://www.hot-dinners.com/2026091615369/Gastroblog/Latest-news/b-penhale-smithfield-farringdon-camille-team-restaurant) stout-battered oysters with bone marrow and horseradish, smoked jellied eel and turbot with shrimp sauce and laverbread, then a separate course of tea and biscuits served in antique teapots. The 60-seat dining room takes bookings; a small bar at the front keeps space for walk-ins, with its own chalkboard menu.
 
@@ -94,11 +114,19 @@ Max and Noel Venning opened Berryman's two doors from Three Sheets, the Dalston 
 
 *Highbury · 81 Blackstock Road, N4 2JW · Arsenal or Finsbury Park · opened 9 November 2026 · [website](https://www.thedustyknuckle.com/)*
 
+![A cinnamon bun and a heart-patterned latte on a round orange table.](../../assets/articles/new-restaurants-london/dusty-knuckle-blackstock-road.jpg)
+
+*A cinnamon bun and coffee at The Dusty Knuckle. Photo: [Ayona](https://maps.google.com/maps/contrib/105560078362813152771) on Google Maps.*
+
 The Dusty Knuckle is a social enterprise bakery whose potato sourdough has a following across north London, and its Blackstock Road shop is a café as well as a bakery ([Hot Dinners](https://www.hot-dinners.com/2026060115325/Gastroblog/Latest-news/dusty-knuckle-finsbury-park-blackstock-road)). It sells bread, pastries, coffee, slices, toasties and soup, with breakfast sandwiches at weekends. It is open from 8am to 4.30pm every day, so come before the afternoon.
 
 ### Bar Douro, Soho
 
 *Soho · 10 Greek Street, W1D 4DH · Tottenham Court Road · opened 4 November 2026 · [book a table](https://bardouro.co.uk/book-a-table-soho)*
+
+![A dining room with marble-topped tables, wooden chairs and a blue-and-white tiled bar at the back.](../../assets/articles/new-restaurants-london/bar-douro-soho.jpg)
+
+*The dining room at Bar Douro, Soho. Photo: [Bar Douro Soho](https://maps.google.com/maps/contrib/103519740839941521049) on Google Maps.*
 
 Bar Douro's third restaurant, after London Bridge and the City, took over the address that was the restaurant 10 Greek Street. The Soho branch specialises in vaca velha, beef from cattle at least six years old, from northern Portuguese breeds including Maronesa, Minhota and Mirandesa. [Hot Dinners reports](https://www.hot-dinners.com/2026080415270/Gastroblog/Latest-news/bar-douro-soho-opening-greek-street) the group's regular dishes alongside it, croquetes de alheira and bacalhau à brás among them, with a wine list drawn from all over Portugal. The Maronesa beef is not always on; when it is, it comes as a vaca velha ribeye.
 
@@ -112,6 +140,10 @@ Florence Knight, who cooked at Polpetto and Sessions Arts Club, runs the rooftop
 
 *Covent Garden · 24 Henrietta Street, WC2E 8ND · Covent Garden · opened 27 October 2026 · [book a table](https://www.sevenrooms.com/explore/lennys/reservations/create/search)*
 
+![A red-painted shopfront with black double doors on a paved street.](../../assets/articles/new-restaurants-london/lenny-s-covent-garden.jpg)
+
+*Lenny's on Henrietta Street. Photo: [Lenny’s Apizza](https://maps.google.com/maps/contrib/110826522750612517025) on Google Maps.*
+
 Max Lewis ran Lenny's Apizza as a residency in the Bedford Tavern in Finsbury Park until earlier in 2026, and now has a permanent pizzeria with MJMK, the group behind Casa do Frango. New Haven pizza, or "apizza" (say "ah-beetz"), comes from Connecticut: it stays in the oven longer for a charred, chewy crust, with more tomato and less cheese than most pies. Order the tomato pie, or The Lenny, half tomato, garlic and pecorino and half mozzarella ([Hot Dinners](https://www.hot-dinners.com/2026072815255/Gastroblog/Latest-news/lennys-apizza-permanent-covent-garden-pizzeria-restaurant)). It opens at noon daily and stays open to 11.30pm Tuesday to Saturday. For more pizza, see [the best pizza in London](/articles/best-pizza-london/).
 
 ### The Talli Queen, Shepherd's Bush
@@ -124,11 +156,19 @@ Chef Avi Shashidhara, who launched the kitchen at Pahli Hill Bandra Bhai, has tu
 
 *Borough · The Hop Exchange, SE1 9AB · London Bridge · opened 21 October 2026 · [Dishoom Borough](https://www.dishoom.com/borough/)*
 
+![A table seen from above spread with curries, biryani, naan, grilled fish and chutneys.](../../assets/articles/new-restaurants-london/dishoom-borough-london-bridge.jpg)
+
+*A table of dishes at Dishoom. Photo: [Natalie Lima](https://maps.google.com/maps/contrib/105504670540865001182) on Google Maps.*
+
 London's eighth Dishoom fills two floors of the West Wing of the Hop Exchange, with a dining veranda at the back ([Hot Dinners](https://www.hot-dinners.com/2025102714595/Gastroblog/Latest-news/dishoom-borough-market-london-bridge-plans)). The menu is the Bombay café one: a bacon naan roll at breakfast, house black daal, chicken ruby and biryani at dinner. Dishoom is mostly walk-in: anyone can book during the day, but after 6pm only groups of six or more can, and in the evening and at weekends the queue runs 30 minutes to an hour, with free chai while you wait.
 
 ### Bubala, Covent Garden
 
 *Covent Garden · 14 Garrick Street, WC2E 9BJ · Leicester Square or Covent Garden · opened 19 October 2026 · [website](https://www.bubala.co.uk/)*
+
+![A brick building with tall arched windows and a hanging sign reading Bubala.](../../assets/articles/new-restaurants-london/bubala-covent-garden.jpg)
+
+*Bubala on Garrick Street. Photo: [Bubala Covent Garden](https://maps.google.com/maps/contrib/102232755575289871144) on Google Maps.*
 
 Bubala's fourth restaurant, and its largest, at about 90 seats with 30 more outside, cooks the same vegetarian Middle Eastern food as the Spitalfields original ([Hot Dinners](https://www.hot-dinners.com/2026052715092/Gastroblog/Latest-news/bubala-covent-garden-vegetarian-restaurant-opening)). Order the confit potato latkes with toum, a whipped garlic sauce, and the halloumi with chamomile and fennel honey, with bread and hummus with burnt butter. It takes bookings through its site. More meat-free places are in [the best vegetarian and vegan restaurants](/articles/best-vegetarian-vegan-restaurants-london/).
 
@@ -139,6 +179,10 @@ Bubala's fourth restaurant, and its largest, at about 90 seats with 30 more outs
 ### The Poet, Smithfield
 
 *Smithfield · House 5, London Museum, General Market, Farringdon Street, EC4A 4AZ · Farringdon · opens 30 November 2026 · [website](https://www.thepoetsmithfield.com/)*
+
+![A halved Scotch egg with an orange yolk on a small plate beside a glass of beer.](../../assets/articles/new-restaurants-london/the-poet-smithfield.jpg)
+
+*A Scotch egg and a beer at The Poet. Photo: [The Poet](https://maps.google.com/maps/contrib/112829466355734770274) on Google Maps.*
 
 The team behind Sune in Hackney (Spencer Large, Honey Spencer and Charlie Sims) open a corner pub in the museum's buildings, with Charlie Tayler, formerly of Aulis, cooking. The ground floor is a pub with a Scampi Fries Scotch egg; the first-floor dining room serves lamb shank suet pudding, côte de boeuf with hash brown chips and gentleman's relish, and whole Dover sole meunière ([Hot Dinners](https://www.hot-dinners.com/2026091815375/Gastroblog/Latest-news/the-poet-pub-sune-team-smithfield-london-museum)). A "vertical chicken" menu runs one bird across several courses, from a pretzel with chicken fat butter to a pudding made with chicken fat. Envoi, the ten-seat chef's table, and Shambles, the attic cocktail bar, follow in 2027.
 
@@ -151,6 +195,10 @@ The Taiwanese dumpling chain, which already has restaurants at Selfridges and Ce
 ### Homer Lobster, Soho
 
 *Soho · 5 D'Arblay Street, W1F 8DL · Oxford Circus or Tottenham Court Road · opens 1 December 2026 · [website](https://homerfoodgroup.com/homer-lobster)*
+
+![Lobster rolls and sandwiches in branded boxes with crisps and a bottle of lemonade.](../../assets/articles/new-restaurants-london/homer-lobster-soho.jpg)
+
+*Lobster rolls and sandwiches from Homer Lobster. Photo: [Homer Lobster - Soho](https://maps.google.com/maps/contrib/105627895678631724865) on Google Maps.*
 
 Homer Lobster started in Paris and ran a two-week pop-up on the South Bank in 2025 before taking this Soho shop, next door to Crème. The order is the lobster and crayfish roll; the other sandwiches include a crab roll, a tuna melt made with belly tuna, salmon pastrami and a lobster grilled cheese, and any of them can be topped with caviar ([Hot Dinners](https://www.hot-dinners.com/2026062615156/Gastroblog/Latest-news/homer-lobster-opening-london-soho)). More are in [the best sandwiches in London](/articles/best-sandwiches-london/).
 
@@ -223,6 +271,10 @@ The wine-led French restaurant, opened in 2015 as a sister to Le Taillevent in P
 Big Kid's ice cream hatch on Kingly Street, known for flavours such as Marmite on toast, traded for the last time on 28 November 2026 after its landlord served notice, and its Whippies soft-serve shop in Seven Dials Market has already shut ([Broadsheet](https://www.broadsheet.com/london/food-and-drink/big-kid-ice-cream-closing)). See [the best ice cream in London](/articles/best-ice-cream-london/) for the rest.
 
 ### Brooklands by Claude Bosi, Belgravia
+
+![A dining room with round white-clothed tables, a sculpted ceiling and windows over the city at dusk.](../../assets/articles/new-restaurants-london/brooklands-by-claude-bosi-belgravia.jpg)
+
+*The dining room at Brooklands, The Peninsula. Photo: [Brooklands by Claude Bosi](https://maps.google.com/maps/contrib/106263225482387354420) on Google Maps.*
 
 Claude Bosi's two-Michelin-star restaurant on the roof of The Peninsula closes in January 2027; Bosi returns to Michelin House in South Kensington, the former Bibendum, in spring 2027 ([Time Out](https://www.timeout.com/london/news/claude-bosi-brooklands-peninsula-closing-january-2027-110926)). Book now for a last meal.
 
