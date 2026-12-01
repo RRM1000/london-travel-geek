@@ -213,7 +213,7 @@ Several names the highest-ranking lists recommend have closed:
 
 **Time Out's list was ranked in March 2026, and four of its top ten aren't serving.**
 
-Three chains are open but have moved or lost branches. **Bubbleology**'s Soho bar (the one serving boozy bubble teas) and its Bloomsbury shop have both closed. Its own branch list now has Westfield Stratford City, Westfield London, Angel, Notting Hill and Wood Green in London. Its old Rupert Street site is now [Auntea Jenny](#new-openings). **Yi Fang** moved from Shaftesbury Avenue to [Gray's Inn Road](#yi-fang-fruit-tea). **Ding Tea**'s Angel shop has closed, but its [Hackney branch](#chains-and-their-branches) is open.
+Three chains are open but have moved or lost branches. **Bubbleology**'s Soho bar (the one serving boozy bubble teas) and its Bloomsbury shop have both closed. Its own branch list now has Westfield Stratford City, Westfield London, Angel, Notting Hill and Wood Green in London. Its old Rupert Street site is now [Auntea Jenny](#new-openings). **Yi Fang** moved from Shaftesbury Avenue to [Gray's Inn Road](#yi-fang-fruit-tea). **Ding Tea**'s Angel shop has closed, but its [Lewisham branch](#chains-and-their-branches) is open.
 
 ---
 
@@ -257,7 +257,7 @@ Most names here are chains. These are the branches to go to:
 - **[T4](#t4)**: dozens of London branches, including Paddington, Strand, Westfield Stratford City and Westfield London. They're all much the same, so go to whichever is nearest.
 - **[The Whale Tea](#the-whale-tea)**: Queensway to sit down, Wardour Street if you're in Chinatown.
 - 🏷️ **Gong Cha**: 3 Garrick Street, Covent Garden. The Strand's number two, for milk foam matcha strawberry milk tea. A London food podcast's pick is the QQ passionfruit green tea. The Goodge Street branch has closed. *Cited by 3 sources · #2 of 10, The Strand*
-- 🏷️ **Ding Tea**: the Angel shop has closed. The **Hackney** branch at 206A Mare Street, E8, is open. Hues of Delahaye's pick is the black sesame milk tea. *Cited by 5 sources*
+- 🏷️ **Ding Tea**: the Angel shop has closed. The **Lewisham** branch at 52 Lewisham High Street, SE13, is open. Hues of Delahaye's pick is the black sesame milk tea. *Cited by 5 sources*
 - 🏷️ **Bobar**: 324C Hackney Road, E2. Named by two London video creators. *Cited by 2 sources · [bobarlondon.com](https://www.bobarlondon.com/)*
 - **[Bubble Magik](#bubble-magik)**: Ealing Broadway, or the fourth floor of Selfridges if you're shopping on Oxford Street.
 - **[Mooboo](#mooboo)**: Parkway in Camden, and dozens more around the country.
