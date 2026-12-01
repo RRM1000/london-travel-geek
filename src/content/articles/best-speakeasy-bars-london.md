@@ -153,7 +153,7 @@ Inside it is a low room of bare brick and old joists, with classically inspired 
 
 *Nightjar on City Road. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Nightjar,_Shoreditch,_EC1_-_2026-07-12.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Thirteen sources, level with Discount Suit Company.** The door is a pair of dark wooden doors with a small brass nightjar on them, next to a KFC, and the bar is in the basement. The menu runs by era, pre-Prohibition to modern: a Singapore Sling at £15, a Charlie Chaplin at £15, an El Presidente at £17, and **cocktails at £15 to £22** in all. **Happy hour, Sunday to Thursday from 6pm to 8pm, puts a monthly selection of cocktails at £9.**
+**Thirteen sources, level with Discount Suit Company.** The door is a pair of dark wooden doors with a small brass nightjar on them, next to a KFC, and the bar is in the basement. The menu runs by era, pre-Prohibition to modern: a Singapore Sling at £15, a Charlie Chaplin at £15, an El Presidente at £17, and **cocktails at £15 to £22** in all.
 
 **Live jazz, blues, swing and funk every night from 9pm**, with a cover charge that goes to the musicians. Walk-ins are taken, but Nightjar recommends booking, and groups of up to 20 are accepted Sunday to Thursday only.
 
