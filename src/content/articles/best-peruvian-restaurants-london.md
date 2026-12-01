@@ -6,6 +6,7 @@ heroImage: "../../assets/articles/best-peruvian-restaurants-london/lima-dining-r
 heroImageAlt: "A Peruvian dining room hung with a dense ceiling installation of pink, blue and cream threads, with terracotta pendant lamps and woven rattan chairs below"
 publishedAt: 2026-09-22
 updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -36,7 +37,7 @@ There is **Nikkei** — the Japanese-Peruvian cooking that came out of Japanese 
 > 💡 **The Short Version.**
 > - **The most cited:** **Coya** in Mayfair (seven of 13 sources), priced for a night out. Bookings go through SevenRooms.
 > - **Time Out's number one:** **Lima** in Fitzrovia, the only Peruvian restaurant Greater London has starred. Closed Sundays, with a £27 two-course lunch Monday to Saturday.
-> - **What Peruvian Londoners eat:** **Tierra Peru** in Islington (six sources). Bookings are by phone, and it opens at 5pm Monday to Wednesday.
+> - **What Peruvian Londoners eat:** **Tierra Peru** in Islington (six sources). Phone 020 7354 5586 to book. It opens at 5pm Monday to Wednesday and at noon Thursday to Sunday.
 > - **Nikkei:** **Ayllu** in Paddington, open until midnight on Fridays and Saturdays. The weekend samba brunch comes with shows and a DJ.
 > - **Criollo:** **Sabor Peruano** at Elephant and Castle, on Newington Butts. Phone 020 7701 5431.
 > - **Soho ceviche bar:** **Señor Ceviche** in Kingly Court, open daily from noon.
@@ -56,7 +57,6 @@ There is **Nikkei** — the Japanese-Peruvian cooking that came out of Japanese 
 | **Shoreditch & Hoxton** | Llama Inn, Lima Shoreditch, Darkest Peru |
 | **Islington & Angel** | Tierra Peru, Mr LoBo |
 | **Hackney & Broadway Market** | Chakana |
-| **Dalston** | Piscos Dalston |
 | **Paddington** | Ayllu |
 | **Notting Hill** | Fan |
 | **The City** | Coya Angel Court, Sushisamba |
@@ -73,7 +73,7 @@ There is **Nikkei** — the Japanese-Peruvian cooking that came out of Japanese 
 
 ## The winners
 
-**Time Out's ranked twenty puts Lima first**; **Coya is named by more independent sources than anything else on this page, seven of thirteen**; and the only Peruvian voice in the set — a Peruvian cook who runs her own buffets in London — goes to **Tierra Peru**, an Islington dining room that started as a Camden market stall. Lima is the one with the Michelin history, Coya is a night out, Tierra Peru is a Wednesday.
+**Time Out's ranked twenty puts Lima first**; **Coya is named by more independent sources than anything else on this page, seven of thirteen**; and the only Peruvian voice in the set — a Peruvian cook who runs her own buffets in London — goes to **Tierra Peru**, an Islington dining room run by two brothers from Huánuco, open since 2010. Lima is the one with the Michelin history, Coya is a night out, Tierra Peru is a Wednesday.
 
 ### Lima, Fitzrovia — the only Peruvian restaurant London has starred
 
@@ -103,7 +103,7 @@ Order Peruvian rather than around it: the **ceviches and tiraditos** that its me
 
 *££ · 164 Essex Road, N1 8LY · #4 of 20, Time Out · Cited by 6 sources · [the restaurant's site](https://www.tierraperu.co.uk/)*
 
-A **Camden market stall that became a restaurant**, run by two brothers. Six sources name it, including the only Peruvian voice in this pass: Cecilia Tupac, a Peruvian cook based in London, filmed a visit in August 2026 and called it the best Peruvian restaurant in the city, "not just me saying so but a lot of Peruvians".
+Run by **two brothers from Huánuco in central Peru**, and open on Essex Road since 2010. Six sources name it, including the only Peruvian voice in this pass: Cecilia Tupac, a Peruvian cook based in London, filmed a visit in August 2026 and called it the best Peruvian restaurant in the city, "not just me saying so but a lot of Peruvians".
 
 ![A small, full restaurant with white walls, black pendant lamps, Peruvian textile cushions on the banquette and a dense gallery wall of framed photographs, every table occupied](../../assets/articles/best-peruvian-restaurants-london/tierra-peru-dining-room.jpg)
 
@@ -111,7 +111,7 @@ A **Camden market stall that became a restaurant**, run by two brothers. Six sou
 
 The menu covers the cuisine rather than picking a lane: **ceviche and shots of leche de tigre**, **ají de gallina** — shredded chicken in a creamy yellow chilli sauce over rice — **lomo saltado**, **arroz chaufa**, and **alfajores** filled with dulce de leche. The chef's picks are cordero huanuqueño, lamb rubbed in the Andean herb huacatay, and picante chalaco, a spicy seafood stew. Inca Kola and chicha morada, the purple-corn drink, are both on.
 
-**It is loud and full on a Tuesday, and bookings are by phone: 020 7354 5586.** Open from 5pm Monday to Wednesday.
+**Phone 020 7354 5586 to book.** It opens at 5pm Monday to Wednesday and at noon Thursday to Sunday, closing at 10pm every day. Main courses run from £21 to £30, with a £50 bento box and a £65 sharing platter for two.
 
 ---
 
@@ -135,25 +135,25 @@ The menu is ceviches, anticuchos from the grill and plates to share, and it chan
 
 *££ · Kingly Court, Carnaby, W1B 5PW · #7 of 20, Time Out · Cited by 4 sources · [book a table](https://www.opentable.co.uk/r/senor-ceviche-peruvian-restaurant-soho-reservations-london?restref=541500)*
 
-Grew out of **Don Ceviche, a pop-up run by chef Harry Edmeades**, and now occupies a bright first-floor corner of Kingly Court with an open kitchen and a ceviche counter you can watch.
+On the first floor of Kingly Court, a Nikkei Peruvian restaurant and pisco bar that does lunch, dinner, cocktails and a weekend bottomless brunch.
 
 ![A table of Peruvian small plates — sweet potato fries, charred corn, a bowl of ceviche, fried tequeños, salmon tiradito and three foam-topped pisco sours — on a painted wooden table against a pink banquette, with a menu card reading Señor Ceviche Lunes Special](../../assets/articles/best-peruvian-restaurants-london/senor-ceviche-table-pisco-sours.jpg)
 
 *Señor Ceviche's Monday deal.*
 
-Order **sea bream in tiger's milk**, salmon tiradito with piquillo peppers, **pachamanca pork ribs**, beef heart anticuchos with anticuchera salsa and **tequeños**, which are wonton wrappers fried around chicken and caramelised onion. Chocolate mousse with cancha, the toasted corn kernels, for pudding.
+The **Barranco Banquet** shows the range: **tequeños**, ceviche, aji amarillo and yoghurt baked skate wing, a whole roast pork shoulder marinated in aji panca, and a dulce de leche crème brûlée.
 
-**Open every day, from noon: to 10.30pm Monday to Wednesday, 11pm Thursday to Saturday and 9pm on Sunday.** The Barranco Banquet is £45 a head with a pisco sour, 11 dishes to share, and needs 48 hours' notice; cancel with under 48 hours' notice and it is £10 a head. The weekend bottomless brunch is the loud one.
+**Open every day, from noon: to 10.30pm Monday to Wednesday, 11pm Thursday to Saturday and 9pm on Sunday.** The Barranco Banquet is £45 a head with a pisco sour and 11 dishes to share; groups of eight or more have to take it, it needs 48 hours' notice, and cancelling with less is charged at £10 a head.
 
 ### Chotto Matte, Soho — Nikkei at scale
 
 *£££ · 11–13 Frith Street, W1D 4RB · #19 of 20, Time Out · Cited by 3 sources · [book a table](https://www.sevenrooms.com/reservations/chottomattelondon)*
 
-An international group with six sites; Soho is the flagship, opened in 2013. Black-and-white floors, murals and purple seating, with live Latin music in the Bar & Lounge every Thursday, 7pm to 10pm.
+A group with restaurants in London, Manchester, Toronto, San Francisco and Riyadh; Soho is the flagship, opened in 2013. Black-and-white floors, murals and purple seating, with live Latin music in the Bar & Lounge every Thursday, 7pm to 10pm.
 
 Order the **Chotto ceviche**, the **black cod with ají miso** — the Peruvian chilli paste standing in for the usual sweet miso — and the **yellowtail "Nikkei sashimi"**. **Unlimited Nikkei starters and sushi run daily noon to 5pm for £39.95 a head**, 45 minutes at the table, and Chotto Hour, 5pm to 7pm Sunday to Friday, is cocktails at £7 and wine and beer at £5.
 
-**Open daily from noon, to midnight on Sundays.** Friday and Saturday nights in the bar are walk-in only.
+**Open daily from noon: to 1.30am Monday to Saturday, to midnight on Sundays.** Reservations for the Bar & Lounge are taken Sunday to Thursday; Friday and Saturday are walk-in only.
 
 ### Sabor Peruano, Elephant and Castle — the criollo benchmark
 
@@ -165,7 +165,7 @@ The Infatuation's line: **"Outside it's a canteen, but inside it gives 1960s ban
 
 *Sabor Peruano's criollo cooking.*
 
-The cooking is criollo with the Chinese-Peruvian staples: **lomo saltado**, beef stir-fried with tomato, onion and chips, and **arroz chaufa**, Peruvian fried rice. Its site also lists **ceviche de pescado**, **chicharrones de cerdo**, **causa**, **seco norteño**, tamales and, for afterwards, **picarones** and lúcuma ice cream.
+The cooking is criollo with the Chinese-Peruvian staples: **lomo saltado**, beef stir-fried with tomato, onion and chips, and **arroz chaufa**, Peruvian fried rice.
 
 **Phone 020 7701 5431.**
 
@@ -173,21 +173,21 @@ The cooking is criollo with the Chinese-Peruvian staples: **lomo saltado**, beef
 
 *££££ · Heron Tower, 110 Bishopsgate, EC2N 4AY · #20 of 20, Time Out · Cited by 3 sources · [the restaurant's site](https://www.sushisamba.com/locations/london-heron-tower)*
 
-Japanese, Brazilian and Peruvian on one menu, at the top of Heron Tower with an orange tree growing through the open-air terrace. Time Out's verdict: not the most authentic, "a hell of a lot of fun".
+Japanese, Brazilian and Peruvian on one menu, at the top of Heron Tower with an orange tree sculpture on the terrace. Time Out's verdict: not the most authentic, "a hell of a lot of fun".
 
 Order the Peruvian half deliberately rather than letting the sushi carry the table: the **anticuchos** and the **seviches**, the two Peruvian sections of a menu that also runs Japanese tempura and sushi and Brazilian churrasco. Harden's readers rate the food and object to the price and the pace — "they churn out huge numbers of covers".
 
-**Heron Tower is open noon to 1:30am daily, last booking 11:30pm, and the terraces are on the 38th and 39th floors; ask for a terrace table when you book**, and read our [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) if the sushi side is what you are actually after. A ground-floor Covent Garden site has the food without the view.
+**Heron Tower is open noon to 1:30am daily, last booking 11:30pm, and the restaurant is on the 38th and 39th floors**, and read our [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) if the sushi side is what you are actually after. A ground-floor Covent Garden site has the food without the view.
 
 ### Chakana, Hackney — the chef who won Lima its star
 
-*£££ · 41 Broadway Market, E8 4PH · #13 of 20, Time Out · Cited by 2 sources · [book a table](https://chakana-restaurant.co.uk/booking)*
+*£££ · 41 Broadway Market, E8 4PH · #13 of 20, Time Out · Cited by 2 sources · [book a table](https://chakana-restaurant.co.uk/london)*
 
 Named for the Andean cross, the chakana. The kitchen is run by **Robert Ortiz, the chef who won Lima its Michelin star**, in a Broadway Market shopfront rather than a Fitzrovia dining room.
 
 Order the **crab causa**, white crab meat over chilled yellow potato with rocoto pepper and avocado, and the **lomo saltado** (£24). Plates to share are £8 to £14 and mains £18 to £24 on the spring 2026 menu.
 
-**Closed Mondays. Tuesday to Friday it is dinner only, from 6pm; Saturday opens at 1.30pm and Sunday at 2pm, closing at 9pm.** Bookings are on its site.
+**Closed Mondays. Tuesday to Thursday it is dinner only, from 6pm; Friday and Saturday close at 11.30pm and Sunday at 9pm.** Bookings are on its London page.
 
 ---
 
@@ -219,7 +219,7 @@ A menu **built entirely on Nikkei**. Sleek, minimal, lit blue, with an open kitc
 
 *Bamboo Mat's hamachi tiradito.*
 
-The order is the **hamachi tiradito** to start and the **sashimi platter for two** — sea bass, salmon, tuna, octopus and pine prawns with shiso ponzu and salsa huacatay, the Andean-herb sauce that makes it Peruvian rather than Japanese. Tasting menus run £38 to £71 a head, and the lunch menu, Monday to Friday noon to 5pm, has a £14.50 lazy sushi bowl and an £18 bento box.
+The order is the **hamachi tiradito** (£15.50), yellowtail kingfish with yuzu truffle soy, daikon and ají amarillo, and the **sea bass ceviche** (£13) in a mango and passion fruit tiger's milk, with the **Bamboo Maki** (£23) of nobashi shrimp and bluefin tuna to follow. Tasting menus run £38 to £71 a head, and the lunch menu, Monday to Friday noon to 5pm, has a £14.50 lazy sushi bowl and an £18 bento box.
 
 **Open daily at both sites**, with a second restaurant at 1 North Lane in Canary Wharf; the Stratford room is five minutes from the station.
 
@@ -241,15 +241,15 @@ Criollo is Peru's creole home cooking — potatoes, rice, slow-cooked meat, char
 
 *£ · 101 Murray Grove, N1 7QP · #3 of 20, Time Out · Cited by 1 source · [the café's site](https://www.darkest-peru.uk/)*
 
-**London's first Peruvian café**, run by Pedro Tello, a Peruvian architect who missed the food he grew up with. One long blackboard of coffees, cakes and sandwiches, all on a crusty roll.
+**London's first Peruvian café**, founded in 2025 by Pedro Tello, a Peruvian architect with a passion for food. Peruvian coffee, cakes, pastries and sandwiches on a roll.
 
 ![A crusty white roll filled with stir-fried beef, red onion and tomato on a black plate, beside a shot glass of pale sauce and a pile of diced beetroot, carrot, potato and peas in mayonnaise](../../assets/articles/best-peruvian-restaurants-london/darkest-peru-lomito-sandwich.jpg)
 
 *Darkest Peru's lomito.*
 
-Breakfast is the **salchicha**: home-made pork sausage smashed and folded through scrambled egg with garlic, paprika and achiote oil. Lunch is the **lomito**, stir-fried beef in a bap — lomo saltado as a sandwich. Coffee is Peruvian, and there is a guanábana smoothie.
+Breakfast is the **salchicha**: smashed sausage with scrambled egg, achiote oil and cassava bits. Lunch is the **lomito**, stir-fried beef with onion and tomato in a roll — lomo saltado as a sandwich. Coffee is Peruvian, and there is a guanábana smoothie.
 
-**Open Tuesday to Saturday 8.30am to 5.30pm and Sunday 9am to 4pm; closed Mondays.** Private dining is BYOB, from £45 a head.
+**Open Tuesday to Saturday 8.30am to 5.30pm and Sunday 9am to 4pm; closed Mondays.** The café can be hired for up to 12 guests: £45 a head, bring your own drink.
 
 ### Maka, Oval — causa, and wings worth ordering twice
 
@@ -273,9 +273,9 @@ The drinks list is the other reason to come: **the Chicha Sour** folds purple-co
 
 ### El Alquimista, Greenwich — Peruvian plated French
 
-*£££ · 2 Stockwell Street, SE10 9JN · #11 of 20, Time Out · Cited by 1 source*
+*£££ · 2 Stockwell Street, SE10 9JN · #11 of 20, Time Out · Cited by 1 source · [the restaurant's site](https://elalquimista.co.uk/)*
 
-Peru-born chef **Walter Pineda** cooks his own cuisine through French technique in a guava-pink dining room by the theatre. Start with the **sea bream ceviche** with sweet potato and parsnip purée, or a **causa** layered with beetroot and goat's cheese; the autumn menu then leans on British produce, from rabbit and halibut to lamb with a chimichurri. Peruvian wine as well as pisco.
+Peru-born chef **Walter Pineda** cooks Peruvian cuisine with the elegance of British seasonal produce; his career took in Le Pont de la Tour and Maze by Gordon Ramsay. Start with the **sea bream ceviche** with sweet potato and parsnip purée, or a **causa** layered with beetroot and goat's cheese; the autumn menu then leans on British produce, from rabbit and halibut to lamb with a chimichurri. The bar stocks Peruvian pisco and the wine list has Peruvian bottles.
 
 **Two courses and a drink for £39 before the theatre, Tuesday to Friday, 5pm to 6.30pm.** Closed Mondays, and Tuesday to Thursday it opens at 5pm, Friday and Saturday at noon and Sunday noon to 6pm. Mains on the autumn 2026 menu run £31.50 to £45.75.
 
@@ -289,8 +289,6 @@ Peru-born chef **Walter Pineda** cooks his own cuisine through French technique 
 
 *Jarana's pollo a la brasa.*
 
-Before it, **papas a la huancaína**: potato medallions at room temperature under a sauce of queso fresco, ají amarillo and garlic. The menu changes almost weekly and mixes Chifa, Nikkei and criollo, so ask what has just come on.
-
 
 ---
 
@@ -302,21 +300,21 @@ The third format: rooms built around a curing counter and a spirits list rather 
 
 *£££ · 36 Monmouth Street, WC2H 9HA · #17 of 20, Time Out · Cited by 1 source · [book a table](https://www.eatcrudo.com/reservations)*
 
-Opened by Maria and Carlos as a stand-alone ceviche restaurant: the curing counter is what the menu is built around, with oysters, a whole grilled bream and small plates filling in behind it. Start with the sea bass, add **Andean octopus with purple confit potatoes and panca chilli**, and order the pastel de choclo — a savoury corn cake with feta, pickled shallots and sweet potato purée.
+Began in 2018 as a Venezuelan street-food stall at Brick Lane and Archway markets, then turned to ceviche. The Seven Dials restaurant serves Latin American sharing plates, ceviche and raw dishes, tacos and pisco sours; the menu runs from snacks and a ceviche and raw section to cocina latina, sharing plates and sides. The room is tiny and takes walk-ins, but the restaurant asks you to book ahead.
 
 ![An overhead spread of ceviches in cloudy and orange marinades, a whole grilled bream under shaved onion salad, oysters on ice, scallops in yellow sauce and pork belly on orange purée, on a wooden table](../../assets/articles/best-peruvian-restaurants-london/crudo-ceviche-spread.jpg)
 
 *Crudo's ceviche spread.*
 
-**Open seven days: 5pm to 10pm Monday to Thursday, noon to 10.30pm Friday and Saturday, noon to 10pm Sunday.** A second Crudo is on Old Street.
+**Open seven days: 5pm to 10pm Monday to Thursday, noon to 10.30pm Friday and Saturday, noon to 10pm Sunday.** There is a pre-theatre menu, and a second Crudo is on Old Street.
 
 ### Monmouth Kitchen, Seven Dials — Peruvian and Italian on one menu
 
 *£££ · 20 Mercer Street, WC2H 9HD · Cited by 2 sources · [the restaurant's site](https://www.monmouthkitchen.com/)*
 
-A hotel dining room two minutes from Covent Garden station that runs Peruvian and Italian small plates side by side rather than blending them, with a lounge bar and a terrace. The **avocado and corn salad with blackberry dressing** is the dish London x London singles out, and the vegan menu is longer than most Peruvian kitchens bother with.
+A hotel dining room in Seven Dials that runs Peruvian and Italian small plates side by side rather than blending them, with a lounge bar and terrace. On the à la carte the Peruvian side is **pollo a la brasa** with ají verde sauce, **anticucho chicken skewers** and **lamb cutlets in red anticucho**, beside hardshell tacos, pizzas and pasta; a vegan mushroom and spinach risotto and vegan gnocchi are marked on the menu.
 
-**All-day dining runs Wednesday to Saturday only.** The rest of the week it is breakfast and the lounge bar.
+**All-day dining runs Wednesday to Saturday only, noon to 10.30pm.** The rest of the week it is breakfast and the lounge bar, which is open noon to 10pm daily.
 
 ---
 
@@ -334,7 +332,6 @@ Most of Peruvian London's budget end is south and east of the West End.
 * **Darkest Peru**, Hoxton — a sandwich and a Peruvian coffee, no booking, no table needed. Cited by 1 source.
 * **Chan Chan**, Rye Lane Market, Peckham — counter service in a market stall. Cited by 1 source.
 * **Lima Limón**, Market Row, Brixton — a market kitchen with a handful of seats. Cited by 1 source.
-* **Piscos Dalston**, Stoke Newington Road — a small criollo dining room, picked by the YouTube channel Randomly Food in December 2025 as its Peruvian stop in a five-cuisine day across London. Cited by 1 source.
 
 ## Market stalls
 
@@ -368,7 +365,7 @@ The Peruvian cooking is five minutes south, at **Sabor Peruano** on Newington Bu
 * **Book online:** Coya, Lima, Llama Inn, Chakana, Señor Ceviche, Ayllu, Chotto Matte, Crudo and Mr LoBo all link to a booking page.
 * **Phone, not a website:** Tierra Peru takes bookings on 020 7354 5586.
 * **Walk in:** Darkest Peru, Chan Chan, Lima Limón.
-* **Check the day, not the hour.** Chakana, Mr LoBo, El Alquimista and Darkest Peru close Mondays, and Lima closes Sundays. Chakana opens at 6pm Tuesday to Friday, Monmouth Kitchen does all-day food Wednesday to Saturday only, and Fan's £39 day menu is not valid on Friday or Saturday evenings.
+* **Check the day, not the hour.** Chakana, Mr LoBo, El Alquimista and Darkest Peru close Mondays, and Lima closes Sundays. Chakana opens at 6pm Tuesday to Thursday, Monmouth Kitchen does all-day food Wednesday to Saturday only, and Fan's £39 day menu is not valid on Friday or Saturday evenings.
 
 ---
 
