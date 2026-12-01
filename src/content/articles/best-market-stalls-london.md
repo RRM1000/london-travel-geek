@@ -6,7 +6,6 @@ heroImage: "../../assets/articles/best-street-food-london/camden-market-food-sta
 heroImageAlt: "Shoppers walking past the Mamma Focaccia and Yorkshire Burrito stalls in Camden Market's West Yard under a blue sky"
 publishedAt: 2026-11-21
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-02-21
 sites: [london]
 canonicalSite: london

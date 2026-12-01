@@ -4,7 +4,6 @@ seoTitle: "Best Street Food in London 2026: Markets & Food Halls"
 description: "Every multi-trader street food venue in London compared on traders, variety, seating, vibe — and, most usefully, which days it actually exists."
 publishedAt: 2026-06-01
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london

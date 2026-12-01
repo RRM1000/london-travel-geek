@@ -4,7 +4,6 @@ seoTitle: "Best Turkish Restaurant in London: Green Lanes First"
 description: "The best Turkish restaurant in London, ranked by how many independent guides name it. Mangal II and Antepliler lead, and most are on one road in north London."
 publishedAt: 2026-06-02
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

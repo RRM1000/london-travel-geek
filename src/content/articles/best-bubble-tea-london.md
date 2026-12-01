@@ -6,7 +6,6 @@ heroImage: "../../assets/articles/best-bubble-tea-london/happy-lemon-newport-cou
 heroImageAlt: "Happy Lemon's bright yellow shopfront at 24A Newport Court, with Bubble Tea, Fresh Fruit Tea and Rock Salt Cheese painted along the fascia"
 publishedAt: 2026-06-09
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

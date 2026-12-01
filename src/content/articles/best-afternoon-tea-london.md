@@ -6,7 +6,6 @@ heroImage: "../../assets/articles/best-afternoon-tea-london/the-dorchester.jpg"
 heroImageAlt: "Afternoon tea at the Dorchester: a tiered stand of finger sandwiches and pastries on floral china, with champagne flutes on a pink and gold table setting"
 publishedAt: 2026-09-14
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london

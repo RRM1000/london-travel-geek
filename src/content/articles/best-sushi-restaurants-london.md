@@ -10,7 +10,6 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-04-17
 sites: [london]
 canonicalSite: london

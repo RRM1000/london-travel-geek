@@ -6,7 +6,6 @@ heroImage: "../../assets/articles/best-spanish-restaurants-london/copita.jpg"
 heroImageAlt: "The dark frontage and pavement tables of Copita on d'Arblay Street in Soho"
 publishedAt: 2026-08-24
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

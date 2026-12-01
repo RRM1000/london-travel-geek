@@ -6,7 +6,6 @@ heroImage: "../../assets/articles/best-rooftop-restaurants-london/coq-dargent-te
 heroImageAlt: "A rooftop restaurant terrace with white-clothed tables and rattan chairs under furled parasols, climbing greenery along the parapet and City buildings beyond"
 publishedAt: 2026-09-23
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london

@@ -6,7 +6,6 @@ heroImage: "../../assets/articles/best-vietnamese-restaurants-london/song-que-he
 heroImageAlt: "A clay pot of caramel-braised fish topped with sliced red chilli and spring onion, photographed from above on a white plate"
 publishedAt: 2026-06-06
 updatedAt: 2026-12-01
-lastFullCheck: 2026-12-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
