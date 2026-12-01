@@ -9,7 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lantern_heaven_on_Gerr
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-08-27
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -36,7 +37,7 @@ This guide keeps them apart and counts each against its own sources rather than 
 > 💡 **The Short Version.**
 > - **The award winner:** **A. Wong** in Victoria, the only Chinese restaurant in London with a Michelin star, and it has two. Closed Sunday and Monday, and the evening books months ahead.
 > - **Dim sum:** **Tao Tao Ju** in Chinatown (four sources), baskets made fresh each day, two minutes from Leicester Square.
-> - **Roast duck:** **Four Seasons** on Queensway (four sources), Hong Kong-style. No bookings, so go in the early evening before the duck sells out.
+> - **Roast duck:** **Four Seasons** on Queensway (four sources), Hong Kong-style. Go in the early evening before the duck sells out.
 > - **Quick and cheap:** **Murger Han** in the City (four sources), for the rou jia mo flatbread bun. Walk-in, and more a lunch counter than a dining room.
 > - **Uyghur:** **Etles** in Walthamstow, for hand-pulled laghman noodles and charcoal lamb skewers. Walk-in, and closed Mondays.
 > - **Sichuan:** **Barshu** on Frith Street, for water-boiled beef. Heat levels are marked on the menu.
@@ -123,7 +124,7 @@ The black-fronted Gerrard Street room, family-run, named by every masthead in th
 
 The **roast duck** hangs in the window and is carved to order, served over rice or on its own with plum sauce. It is what to order.
 
-**££ and no bookings** — turn up, expect to wait, and go early evening before the duck sells out.
+**££**, open from noon to 11pm (11.30pm on Friday and Saturday), and it takes reservations. Go early evening before the duck sells out.
 
 ### Murger Han, City of London
 
@@ -217,11 +218,11 @@ The cooking is **Hunanese** rather than Sichuan, which means chilli heat without
 
 ### Noodle & Beer, Chinatown — Sichuan
 
-*££ · 27 Wardour Street · kitchen to 4am · Cited by 2 sources*
+*££ · 27 Wardour Street · hot food to 4am Friday and Saturday · Cited by 2 sources*
 
 ![Noodle and Beer's red shopfront at 27 Wardour Street, with round paper lanterns visible through the window](../../assets/articles/best-chinese-east-asian-restaurants-london/noodle-and-beer-shopfront.jpg)
 
-Sichuan cooking with **a kitchen that runs to 4am from Thursday to Saturday**.
+Sichuan cooking with **hot food served until 4am on Friday and Saturday**, and the bar open to 4am from Thursday.
 
 Chilli-oil noodles, dry pot and skewers to eat with beer. Loud and bright, and the menu is halal.
 
