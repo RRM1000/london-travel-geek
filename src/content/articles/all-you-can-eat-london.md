@@ -478,7 +478,7 @@ A [Sunday bottomless brunch](https://bocconcinorestaurant.co.uk/soho/menus/botto
 
 ### Big Easy
 
-*Canary Wharf, Covent Garden, Chelsea and Westfield Stratford · from £28.50 · weekly specials*
+*Canary Wharf, Covent Garden and Westfield Stratford · from £28.50 · weekly specials*
 
 ![A wooden table seen from above spread with ribs, chicken, burgers, wings and sides.](../../assets/articles/all-you-can-eat-london/big-easy.jpg)
 

@@ -62,7 +62,7 @@ Sorted by price. Per minute is the price divided by the drinking window.
 
 ## The best bottomless brunches in London
 
-**Big Easy**: the weekend Boozy Brunch is £35.50 for **unlimited** home-smoked barbecue — ribs, chicken, pulled pork, cornbread, beans and slaw — with one drink included, and £5 to £6 more upgrades that drink to unlimited Prosecco, beer, frozen mojito or wine for two hours. It runs Saturday and Sunday until 4pm, with a maximum table of twelve and a last seating at 3.45pm. You pick one drink and stay with it, and drinks orders stop fifteen minutes before your two hours are up. Canary Wharf, Covent Garden and Chelsea.
+**Big Easy**: the weekend Boozy Brunch is £35.50 for **unlimited** home-smoked barbecue — ribs, chicken, pulled pork, cornbread, beans and slaw — with one drink included, and £5 to £6 more upgrades that drink to unlimited Prosecco, beer, frozen mojito or wine for two hours. It runs Saturday and Sunday until 4pm, with a maximum table of twelve and a last seating at 3.45pm. You pick one drink and stay with it, and drinks orders stop fifteen minutes before your two hours are up. Canary Wharf and Covent Garden.
 
 **Las Iguanas** gives two hours where most rivals give ninety minutes. For £39.95 you get a main dish and a choice of twenty-five drinks including cocktails, beer, fizz and spirits, at £0.33 a minute. It is pre-booking only with no walk-ins, and the whole table has to take part. **The one trap:** bottomless brunch is not available at the company's event locations on event days, including the Royal Festival Hall on the South Bank, The O2 and Wembley. Check the date before you book the South Bank one.
 
