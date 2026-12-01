@@ -22,7 +22,7 @@ faq:
   - q: "Do I need to book a Filipino restaurant in London?"
     a: "For Donia and Belly Bistro, yes, days ahead and certainly for a weekend — both are small and both take online reservations. Kasa and Kin, Bintang and Kamayan sa Earl's Court all take bookings and usually have space. Panadera, Filishack, Jollibee and the market counters are walk-in only."
   - q: "What is a kamayan or boodle fight?"
-    a: "A feast laid out on banana leaves down the middle of the table — mounds of rice with grilled pork, chicken inasal, prawns, milkfish and lumpia tipped over the top — eaten with your hands and no cutlery. Lutong Pinoy, Kamayan sa Earl's Court, Rapsa and Turo Turo all run one, usually for a minimum of four people and from around £16 a head."
+    a: "A feast laid out on banana leaves down the middle of the table — mounds of rice with grilled pork, chicken inasal, prawns, milkfish and lumpia tipped over the top — eaten with your hands and no cutlery. Lutong Pinoy, Kamayan sa Earl's Court and Turo Turo all run one, usually for a minimum of four people and from around £16 a head."
 ---
 
 **The best Filipino restaurant in London is Donia, off Carnaby Street, which holds a Bib Gourmand in the 2026 Michelin Guide.** Belly Bistro in Kentish Town, Panadera in Soho and Marylebone, and the banana-leaf feasts of Earl's Court are the others to know.
@@ -45,7 +45,7 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 
 > 📅 **Booking, at a glance.**
 > **Book days ahead, and always for a weekend:** Donia (real-time availability up to 42 days out, maximum eight people) and Belly Bistro, which has 35 seats.
-> **Bookable and usually available:** Kasa and Kin, Bintang, Turo Turo, Kamayan sa Earl's Court, Rapsa, Cirilo.
+> **Bookable and usually available:** Kasa and Kin, Bintang, Turo Turo, Kamayan sa Earl's Court, Cirilo.
 > **Walk-in only:** Panadera, Filishack, Jollibee, Mamasons, Spoon & Rice and the market counters.
 > *For a kamayan feast, ring ahead whatever the booking policy — the whole table is cooked to order and most kitchens want four people and a day's notice.*
 
@@ -57,7 +57,6 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 | **Marylebone** | Panadera (Picton Place) |
 | **Kentish Town & Camden** | Belly Bistro, Bintang, Mamasons |
 | **Earl's Court** | Lutong Pinoy, Kamayan sa Earl's Court, Jollibee |
-| **Shoreditch & Hoxton** | Rapsa |
 | **East End** | Cirilo Filipino Kainan (Cable Street) |
 | **Battersea & Clapham Junction** | Kapihan, Apo |
 | **South London** | Filishack (Peckham), Turo Turo and Ading Ysa's Kitchen (Tooting), Kilig (Deptford) |
@@ -146,18 +145,6 @@ The reason to come is the **kamayan** feast: banana leaves down the length of th
 
 They also sell **bilao**, the big woven trays Filipino families order for a party. Ring ahead for the feast; the whole table is cooked to order.
 
-### Rapsa, Hoxton and Archway
-
-*££ · 100–102 Hoxton Street, N1 6SG, and Play Archway, 141 Junction Road, N19 5PX · Cited by 5 sources*
-
-Chef **Francis Puyat** comes from a coastal town in Occidental Mindoro and builds the menu around **kinilaw**, the Philippine technique of firming raw fish in vinegar or citrus instead of heat — here applied to poke bowls with daikon, avocado and sriracha mayo. The **lumpia** are wrapped around pork and atchara, a pickled green papaya relish.
-
-![An oval plate of kinilaw: slices of raw pink fish in a milky dressing with red onion, cucumber, diced mango, micro herbs and a drizzle of orange chilli oil](../../assets/articles/best-filipino-restaurants-london/rapsa-kinilaw.jpg)
-
-*Rapsa's kinilaw.*
-
-The event is the **boodle fight** on the last Sunday of the month, 5pm to 8pm: a whole roast lechon and everything around it, on banana leaves, £20 to £30 a head. Weekend brunch goes bottomless, and the Hoxton room has the longer menu of the two.
-
 ### Cirilo Filipino Kainan, Cable Street
 
 *££ · 4 Cable Street, E1 8JG · Cited by 5 sources · [Tower Hamlets Slice's review](https://towerhamletsslice.co.uk/whitechapel/cirilo-filipino-cable-street-restaurant-review/)*
@@ -230,7 +217,7 @@ Peckham has been open since 2021, Elephant & Castle since 2024 and White City si
 
 *£ · 180 Earl's Court Road, SW5 9QG, and 22 Leicester Square, WC2H 7LE · Cited by 5 sources*
 
-The Philippines' own fast-food chain; **the Earl's Court branch was the first it opened in Britain**. Five of the sources here name it, as many as name Rapsa, Cirilo or Lutong Pinoy.
+The Philippines' own fast-food chain; **the Earl's Court branch was the first it opened in Britain**. Five of the sources here name it, as many as name Cirilo or Lutong Pinoy.
 
 ![A red Jollibee tray holding two boxes of fried chicken, a bowl of spaghetti under red sauce and melted cheese, pots of gravy and mayonnaise, two cups of purple soft serve and branded drinks cups](../../assets/articles/best-filipino-restaurants-london/jollibee-chickenjoy-tray.jpg)
 
@@ -251,10 +238,9 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 * **Cirilo Filipino Kainan**, Cable Street — adobo, sisig and a £21 bottle of wine. *Cited by 5 sources*
 * **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — home cooking since 1996. *Cited by 5 sources*
 
-**Kamayan feasts** — banana leaves down the table and no cutlery. All four want four people and a phone call.
+**Kamayan feasts** — banana leaves down the table and no cutlery. All three want four people and a phone call.
 * **[Kamayan sa Earl's Court](https://kamayansaearlscourt.co.uk/#book-a-table)** — £15.99 a head, daily. *Cited by 4 sources*
 * **[Lutong Pinoy](https://www.lutongpinoyuk.com/)**, Earl's Court — milkfish, inasal and pork belly. *Cited by 5 sources*
-* **Rapsa**, Hoxton — last Sunday of the month, with a whole lechon, £20–£30. *Cited by 5 sources*
 * **[Turo Turo](https://www.turoturo.co.uk/boodlefight)**, Tooting — plus a separate kamayan supper club. *Cited by 3 sources*
 
 **Bakeries and cafés** — pandesal, ube and Filipino coffee, open from the morning.
