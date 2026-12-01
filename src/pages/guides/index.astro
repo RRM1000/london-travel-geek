@@ -23,13 +23,14 @@ const breadcrumbs = [{ label: "Home", href: "/" }, { label: "All guides" }];
 ---
 
 <BaseLayout
-  title="All London travel guides"
+  title="All guides by topic"
   description="Browse every London Travel Geek guide by topic, from airports and transport to areas, itineraries, food and travel SIMs."
   breadcrumbs={breadcrumbs}
 >
   <section class="archive container">
     <Breadcrumbs items={breadcrumbs} />
     <SectionHeading eyebrow="All guides" title="Browse every London guide" description="Explore practical guides by topic, or browse the complete collection below." />
+    <p class="archive__start"><a href="/articles/london-travel-guide/">New to London? Start with the London travel guide &rarr;</a></p>
 
     <nav class="archive__topics" aria-label="Guide topics">
       {categories.map(([category, entries]) => (
@@ -58,6 +59,7 @@ const breadcrumbs = [{ label: "Home", href: "/" }, { label: "All guides" }];
 
 <style>
   .archive { padding-block: var(--space-7); }
+  .archive__start { margin: 0 0 var(--space-5); font-weight: 600; }
   .archive__topics { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-block: var(--space-5) var(--space-7); }
   .archive__topics a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 0.8rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: 0.86rem; font-weight: 750; text-decoration: none; }
   .archive__topics a:hover { border-color: var(--accent); color: var(--accent); }
