@@ -5,7 +5,8 @@ description: "Every Gordon Ramsay restaurant open in London, from three Michelin
 heroImage: "../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg"
 heroImageAlt: "A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid with white cloths for service"
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
