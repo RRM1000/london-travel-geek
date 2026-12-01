@@ -5,7 +5,8 @@ description: "Aged Galician beef over coals, a standing-room sherry bar with a h
 heroImage: "../../assets/articles/best-spanish-restaurants-london/copita.jpg"
 heroImageAlt: "The dark frontage and pavement tables of Copita on d'Arblay Street in Soho"
 publishedAt: 2026-08-24
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -77,7 +78,7 @@ Downstairs is a counter and a tapas menu; **upstairs is El Asador**, where the *
 
 The menu works through Extremadura, Asturias and the Canaries. Expect **suckling lamb**, unfamiliar cuts cooked over fire, and vegetable dishes given the same weight as the meat.
 
-**££££, closed Monday, and it books weeks ahead.**
+**££££, open Monday dinner and Sunday lunch only, and it books weeks ahead.**
 
 ---
 
@@ -233,7 +234,7 @@ From the Salt Yard group, so the **courgette flowers with goat's cheese and hone
 
 Skewers arrive raw and you grill them over the coals in front of you: **prawns, ibérico pork, vegetables**, cooked to your own timing. Sides and pintxos come from the kitchen. From the Barrafina family.
 
-**£££, closed Sunday and Monday, and it books weeks ahead.** Coal Drops Yard, on a terrace — the better tables are outside.
+**£££.** Coal Drops Yard, on a terrace, where the better tables are outside. It closes for the winter and reopens in March 2027; its Borough Yards branch has closed for good.
 
 ### Lobos, Soho and Borough
 
