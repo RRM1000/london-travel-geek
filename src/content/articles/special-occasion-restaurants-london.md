@@ -89,7 +89,7 @@ Smyth was the first British woman to run a three-star kitchen, and the cooking i
 
 *££££ · Park Lane*
 
-Classical French haute cuisine, including the **Table Lumière** — a private table for six ringed by a curtain of fibre optics.
+Classical French haute cuisine, including the **Table Lumière** — a private table for two to seven guests ringed by a curtain of 4,500 optical fibres.
 
 **Ask about the Table Lumière specifically when you book**; it is not offered by default.
 
