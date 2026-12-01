@@ -148,7 +148,7 @@ Haddock, cod, skate, rock, plaice and wild halibut, all with chips and homemade 
 
 Cod and haddock fried in groundnut oil, and **steamed fish with olive oil and oregano for anyone who does not want it fried**, which most chippies will not do. Mushy peas, and homemade fishcakes that regulars order instead of the fillet.
 
-**££, bookable, and BYOB**: bring a bottle for a £5 a head corkage fee, with a minimum order of a main and a side. Open noon to 3.30pm and 6pm to 10.30pm Monday to Saturday, and noon to 7.30pm on Sunday.
+**££, bookable, and BYOB**, with a minimum order of a main and a side. Open noon to 3.30pm and 6pm to 10.30pm Monday to Saturday, and noon to 7.30pm on Sunday.
 
 ### The Seashell of Lisson Grove, Marylebone
 

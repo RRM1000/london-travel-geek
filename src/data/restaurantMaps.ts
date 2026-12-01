@@ -1452,16 +1452,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       articleAnchor: "#the-golden-hind-marylebone",
     },
     {
-      name: "Fish Central",
-      area: "Clerkenwell",
-      price: "££",
-      station: "Old Street",
-      latitude: 51.52754,
-      longitude: -0.097318,
-      type: "editorial",
-      articleAnchor: "#fish-central-clerkenwell",
-    },
-    {
       name: "The Seashell of Lisson Grove",
       area: "Marylebone",
       price: "££",
