@@ -205,7 +205,7 @@ Forty-plus independents across 17,000 square feet: Nigerian **jollof rice and su
 
 ### Borough Market, London Bridge
 
-*100+ stalls · **closed Mondays** · Cited by 2 sources*
+*100+ stalls · open daily, many stalls closed Mondays · Cited by 2 sources*
 
 A wholesale market since at least the 12th century, now produce traders and hot food side by side under the railway.
 
