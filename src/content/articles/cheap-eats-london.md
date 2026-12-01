@@ -5,8 +5,9 @@ description: "Where to eat well in London on a budget — a £3.95 pizza in Fitz
 heroImage: "../../assets/articles/cheap-eats-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Street food counters in Camden Market, including a focaccia stall and a burrito stall"
 publishedAt: 2026-08-27
-updatedAt: 2026-11-01
-reviewBy: 2027-01-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -20,20 +21,20 @@ faq:
   - q: "Is street food cheaper than a restaurant in London?"
     a: "Usually. Most of the cheapest good food here comes from market stalls and counters, which have no table service or rent-heavy room to pay for."
   - q: "Which cheap London restaurants are vegetarian?"
-    a: "Horn OK Please, Gujarati Rasoi and Hullabaloo are entirely vegetarian, and Saravanaa Bhavan and Shree Krishna Vada Pav are too."
+    a: "Horn OK Please, Gujarati Rasoi, Hullabaloo, Govinda's, Indian Veg, Sagar and Shree Krishna Vada Pav are all vegetarian."
   - q: "Do I need cash for cheap eats in London?"
-    a: "Rarely, but Michael's Fish Bar in Leytonstone is cash-only. Everywhere else on this page takes cards. Market stalls all take contactless."
+    a: "Rarely, but Michael's Fish Bar in Leytonstone is cash-only, so bring notes."
 ---
 
 Eating cheaply in London does not mean eating badly, and the places that prove it are market stalls, pizza slice counters and takeaway windows, where you pay for food, not for table service and a rent-heavy dining room. Everything here is here because **the price itself is why you go**: a full meal for less than the cost of two coffees in Soho.
 
 > 💡 **The Short Version.**
 > - **The pizza:** **ICCO** in Fitzrovia, a twelve-inch marinara for £3.95. Walk-in, and nothing on the board reaches £10.
-> - **The roll:** **Kolkati** at Seven Dials Market, kati rolls for under a fiver for the vegetarian one. Walk-in, counter only.
-> - **The chippy:** **Michael's Fish Bar** in Leytonstone, under £10. Cash only, no seating, closed Sunday.
-> - **The vegetarian stall:** **Horn OK Please** at Borough Market, for samosa chaat. Closed Monday, and market hours only.
-> - **The noodles:** **Kung Fu Noodle** in Chinatown, pulled to order in the window. Walk-in.
-> - **The slice:** **Sarv's Slice** in Ealing (three sources), Detroit-style squares at about £6.75 to £7.95 a slice.
+> - **The roll:** **Kolkati** at Seven Dials Market, kati rolls, open every day. Walk-in, counter only.
+> - **The chippy:** **Michael's Fish Bar** in Leytonstone. Cash only, no seating.
+> - **The vegetarian stall:** **Horn OK Please** at Borough Market, for samosa chaat. Closed Monday.
+> - **The noodles:** **Kung Fu Noodle** in Chinatown, hand-pulled or knife-cut Gansu noodles. Walk-in.
+> - **The slice:** **Sarv's Slice** in Ealing (three sources), Detroit-style squares at £6.50 to £7.95 a slice (menu, 1 December 2026).
 
 > 📊 **The evidence behind this guide.**
 > **10 sources carrying 169 citations** across **127 named places**. **10 places are named by two or more independent sources.**
@@ -63,7 +64,7 @@ Eating cheaply in London does not mean eating badly, and the places that prove i
 | --- | --- |
 | **Fitzrovia & Tottenham Court Road** | ICCO, PaStation, Shree Krishna Vada Pav, The Attendant |
 | **Soho & Piccadilly** | Breadstall, Govinda's |
-| **Covent Garden & Leicester Square** | Kolkati, Bad Boy Pizza Society, Saravanaa Bhavan, Sagar |
+| **Covent Garden & Leicester Square** | Kolkati, Bad Boy Pizza Society, Sagar |
 | **Chinatown** | Kung Fu Noodle |
 | **Waterloo & Lower Marsh** | Marie's Café |
 | **Euston** | Murger Han |
@@ -74,12 +75,12 @@ Eating cheaply in London does not mean eating badly, and the places that prove i
 | **Canary Wharf** | The Ledger Building |
 | **Spitalfields & Shoreditch** | Sud Italia |
 | **North & East London** | Voodoo Ray's (Dalston), Micky's Chippy (Stoke Newington), Michael's Fish Bar (Leytonstone), Comalera (Walthamstow), Indian Veg (Islington) |
-| **South London** | Ken's Fish Bar (Herne Hill), Fish Lounge (Clapham), Silk Road (Camberwell) |
+| **South London** | Ken's Fish Bar (Herne Hill), Fish Lounge (Brixton Hill), Silk Road (Camberwell) |
 | **Greenwich & West** | Hullabaloo, Sarv's Slice (Ealing) |
 
 ---
 
-## Under a fiver
+## The cheapest
 
 ### ICCO, Fitzrovia
 
@@ -89,11 +90,11 @@ Eating cheaply in London does not mean eating badly, and the places that prove i
 
 *£3.95 · 46 Goodge Street · 2 min from Goodge Street* · Cited by 2 italian sources
 
-**A twelve-inch pizza from £3.95**, made to order and eaten in. It has traded since 1999 and calls itself "the People's Pizzeria".
+**A twelve-inch pizza from £3.95**, on a menu priced for in-store orders (checked 1 December 2026). It has traded since 1999 and calls itself "the People's Pizzeria".
 
-**The £3.95 is the marinara**, which has no cheese: tomato, garlic and oregano. Toppings push the price up but nothing on the board reaches double figures.
+**The £3.95 is the marinara**, which has no cheese: tomato sauce, garlic oil and oregano. The margherita is £6.50 and the dearest pizza on the board is £9.50.
 
-**Under £10, walk-in, counter-style and busy in the evenings.** There is a second site in Camden.
+**Under £10, walk-in.** Fitzrovia opens until 11pm Sunday to Wednesday and midnight Thursday to Saturday. There are also sites on Greek Street in Soho and in Camden.
 
 ### Kolkati, Covent Garden
 
@@ -103,11 +104,11 @@ Eating cheaply in London does not mean eating badly, and the places that prove i
 
 *£ · Seven Dials Market · 3 min from Covent Garden · walk-in*
 
-**Kati rolls the Kolkata way**, on a **paratha cooked with egg through it**.
+**Kati rolls the Kolkata way**: a spiced filling rolled in paratha.
 
-The paratha is wrapped round spiced chicken or paneer with **pickled onion and lime**, and eaten standing.
+The founders found the dish on Park Street in Kolkata, opened their first permanent site at KERB Camden Market in 2016, and sell hot kati rolls at Seven Dials Market every day.
 
-**£, walk-in, counter only.** Under a fiver for the vegetarian roll and not much more for the chicken.
+**£, walk-in, counter only.**
 
 ### Shree Krishna Vada Pav, Fitzrovia
 
@@ -117,11 +118,11 @@ The paratha is wrapped round spiced chicken or paneer with **pickled onion and l
 
 *£ · 4 min from Oxford Circus · walk-in* · Cited by 1 source
 
-**Vada pav — the Mumbai potato-fritter roll — done cheaply**, from a counter, not a dining room.
+**Vada pav, the Mumbai potato-fritter roll**, from a vegetarian counter.
 
-A **vada pav** is a spiced potato fritter in a soft bun with dry garlic chutney, Mumbai's street sandwich. **Pav bhaji** and misal pav alongside, all under a fiver.
+A **vada pav** is a spiced potato fritter in a soft bun with chutneys, Mumbai's street sandwich. The menu also has samosa pav and **misal pav**, a spicy yellow pea curry topped with crisp gram-flour strands and served with a buttered bap.
 
-**£, walk-in, counter only.** Several London sites.
+**£, walk-in.** Several London sites.
 
 ---
 
@@ -135,11 +136,11 @@ A **vada pav** is a spiced potato fritter in a soft bun with dry garlic chutney,
 
 *£ · Borough Market · 4 min from London Bridge · walk-in*
 
-**Samosa chaat built to order**: the samosas **crushed under chickpea curry, yoghurt and tamarind while still hot**.
+**Samosa chaat**: a large vegetable samosa smashed and topped with **masala chickpeas, chutneys, yoghurt and sev**.
 
-An all-vegetarian Borough Market stall, named for the slogan painted on the back of Indian lorries. **Pav bhaji and dosa** alongside the chaat, served in boxes.
+An all-vegetarian Borough Market stall, named for the slogan on the back of vehicles in India. **Moong dal dosa, dosa chaat, bhel and an egg kati roll** alongside.
 
-**£, walk-in, closed Monday, market hours only**: this is lunch.
+**£, walk-in. Closed Monday**; open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm.
 
 ### Gujarati Rasoi, Borough
 
@@ -149,11 +150,11 @@ An all-vegetarian Borough Market stall, named for the slogan painted on the back
 
 *£ · Borough Market · 4 min from London Bridge · walk-in*
 
-**Mother-and-son Gujarati cooking from family recipes**: thalis, bhajia and dhal.
+**Mother-and-son Gujarati cooking from family recipes**, sold as street fare and curries.
 
-The **thali** is several small dishes, rice, bread and dal on one tray. Ask about **undhiyu** in season.
+Everything is vegetarian or vegan, made from fresh ingredients and whole spices, at Borough Market Kitchen.
 
-**£, walk-in, closed Monday, market hours.**
+**£, walk-in. Closed Monday**; open Tuesday to Sunday.
 
 ### Bad Boy Pizza Society, Covent Garden
 
@@ -163,11 +164,11 @@ The **thali** is several small dishes, rice, bread and dal on one tray. Ask abou
 
 *£ · Seven Dials Market · 2 min from Covent Garden · walk-in* · Cited by 8 pizza sources
 
-**Twenty-two-inch New York pies sold by the slice** from a counter inside Seven Dials Market — and, unusually for a market stall, **a two-time National Pizza of the Year winner**.
+**New York-style pizza from a counter inside Seven Dials Market.**
 
-New York style means a wide, foldable slice with a thin base and a crisp edge. A serious lunch costs a few pounds.
+New York style means a wide, foldable slice with a thin base and a crisp edge.
 
-**£, walk-in, and it trades on Seven Dials Market hours rather than its own.** The brand also runs residencies at Vinegar Yard and The Railway in Tulse Hill, and opened its first permanent restaurant on Bethnal Green Road in August 2025.
+**£, walk-in, or book a table on its site.** Seven Dials is open 12pm to 10pm Monday to Saturday and 12pm to 8pm on Sunday. The brand also has sites at Vinegar Yard in London Bridge, the Village Underground rooftop in Shoreditch, The Railway in Tulse Hill and a pizzeria on Bethnal Green Road.
 
 ### Sud Italia, Spitalfields
 
@@ -177,11 +178,11 @@ New York style means a wide, foldable slice with a thin base and a crisp edge. A
 
 *£ · Old Spitalfields Market · 8 min from Aldgate East · walk-in* · Cited by 1 source
 
-**Wood-fired pizza from a stall in Old Spitalfields Market**, baked in a mobile oven, not reheated.
+**Neapolitan pizza from a stall in Old Spitalfields Market**, with dough matured for 24 to 36 hours.
 
-A short Neapolitan list: **margherita and marinara** off a fermented dough, blistered in ninety seconds and handed over folded in paper.
+The menu runs from **marinara and margherita** to 'nduja and a pumpkin-cream zucca, and it sells pizza a portafoglio, folded like a wallet to eat by hand.
 
-**£, walk-in, and it trades on market hours only.**
+**£, walk-in.** A second site is at 72 Aubert Park, Arsenal.
 
 ### Comalera, Walthamstow
 
@@ -191,11 +192,11 @@ A short Neapolitan list: **margherita and marinara** off a fermented dough, blis
 
 *£ · 2 min from St James Street · walk-in* · Cited by 3 mexican sources
 
-**A Walthamstow stall pressing its own tortillas.**
+**A Walthamstow stall named for the tortilla griddle.**
 
-A *comal* is the flat griddle a tortilla is cooked on: the masa is pressed and griddled to order, not bought in packs. A short list of fillings, salsas made on site.
+A *comal* is the flat griddle a tortilla is cooked on. Comalera describes its food as Mexican home and street favourites.
 
-**£, walk-in, and open Friday to Sunday only.**
+**£, walk-in. Open Friday and Saturday 1pm to 8pm and Sunday 12pm to 4pm.**
 
 ### Hullabaloo, Greenwich
 
@@ -203,13 +204,13 @@ A *comal* is the flat griddle a tortilla is cooked on: the masa is pressed and g
 
 *Hullabaloo.*
 
-*£ · Greenwich Market · 4 min from Cutty Sark · walk-in*
+*10 Greenwich Church Street · 4 min from Cutty Sark · bookable on its site*
 
-**A permanent stall in Greenwich Market** doing vegetarian and vegan Indian street food. Our [street food guide](/articles/best-street-food-london/) compares every market and food hall.
+**A North Indian restaurant in Greenwich Market**, which lists it for vegan and vegetarian dishes. Our [street food guide](/articles/best-street-food-london/) compares every market and food hall.
 
-**Dosa, chaat and curries** served in boxes, cooked to order. Everything is vegetarian and much of it vegan.
+Its own site sells it as a place for a shared feast of spiced curries and signature drinks, with a loyalty scheme and deals pages.
 
-**£, walk-in, market hours.** Greenwich Market is covered, so it works in the rain.
+**Open daily 11.30am to 10.45pm**, walk-in or booked on its site.
 
 ---
 
@@ -223,13 +224,13 @@ A *comal* is the flat griddle a tortilla is cooked on: the masa is pressed and g
 
 *PaStation.*
 
-*£ · 1 min from Tottenham Court Road · walk-in* · Cited by 1 source
+*Mains from £11.95 · 76 Tottenham Court Road · takeaway and delivery* · Cited by 1 source
 
-**Fresh pasta under a tenner in generous portions**, near Tottenham Court Road.
+**Fresh pasta from £11.95**, a minute from Tottenham Court Road station.
 
-Pasta is made on site and cooked to order at a counter: **cacio e pepe, ragù, carbonara**.
+Handmade pasta and pinsa, a Roman-style oval pizza, cooked to order: **amatriciana is £11.95 and carbonara £12.95** on its online menu (1 December 2026).
 
-**Under £10, walk-in, counter service.** Busiest at lunch.
+**Takeaway and delivery**, with collection ready in about ten minutes. Open until 2am Thursday to Saturday, 1am Tuesday, Wednesday and Sunday, and midnight Monday.
 
 ### Breadstall, Soho
 
@@ -239,11 +240,11 @@ Pasta is made on site and cooked to order at a counter: **cacio e pepe, ragù, c
 
 *£ · Berwick Street · 5 min from Piccadilly Circus · walk-in* · Cited by 7 pizza sources
 
-**A pizza slice counter on Berwick Street**: **slow-fermented dough with a crisp bottom and a puffed, almost naan-like crust.**
+**A pizza slice shop on Berwick Street**, using a **biga pre-ferment** (a starter of flour, water and yeast) for a crisp base and a light crust.
 
-Slices are cut from trays and reheated to order. Toppings change through the day.
+It calls its pizza neither Neapolitan nor New York style, just "our style". The list includes margherita, pepperoni, a "New York" vodka, spicy pepperoni and chicken parm, plus seasonal specials.
 
-**£, walk-in, standing only.** A second site trades in Battersea.
+**£, walk-in.** Slice shops in Soho and Battersea.
 
 ### Voodoo Ray's, Dalston
 
@@ -253,11 +254,11 @@ Slices are cut from trays and reheated to order. Toppings change through the day
 
 *£ · walk-in · late* · Cited by 2 late-night sources
 
-**Enormous New York slices sold until the small hours.**
+**New York-style slices, served until 2am on Fridays and Saturdays.**
 
-**Slices, not whole pizzas**: a quarter of a twenty-two-inch pie, sold late.
+**Slices are £4.90 to £5.50** and whole 22-inch pies £29.50 to £36 (menu, 1 December 2026).
 
-**£, walk-in, and it serves well past midnight at weekends.** Dalston is the original; there are sites in Peckham and Shoreditch.
+**£, walk-in or eat in.** Open Monday to Wednesday 5pm to 10pm, Thursday to 11pm, Friday 5pm to 2am, Saturday 1pm to 2am and Sunday 1pm to 10pm. 95 Kingsland High Street.
 
 ### Sarv's Slice, Ealing
 
@@ -267,9 +268,9 @@ Slices are cut from trays and reheated to order. Toppings change through the day
 
 *£ · Filmworks Walk · 7 min from Ealing Broadway · walk-in* · Cited by 3 sources
 
-Detroit-style squares and Neapolitan rounds from a family-run counter in the Filmworks development beside Ealing Broadway station.
+Detroit-style pizza from a counter in the Filmworks development beside Ealing Broadway station.
 
-The dough is **cold-fermented for 72 hours**; the Detroit slice has a lacy fried-cheese edge where it meets the pan. Slices run about £6.75–£7.95 and whole pizzas £22.50–£28, with vegan, vegetarian and halal options across the menu.
+Detroit style is a thick, square pizza baked in a pan, so the cheese crisps against the edge. The dough is slow-fermented and every pizza serves two. **Slices are £6.50 to £7.95 and whole pizzas £21 to £28** (menu, 1 December 2026), with vegan, vegetarian and halal options.
 
 ### The Attendant, Fitzrovia
 
@@ -279,11 +280,11 @@ The dough is **cold-fermented for 72 hours**; the Detroit slice has a lacy fried
 
 *£ · 7 min from Goodge Street · walk-in*
 
-**Built inside a restored Victorian public lavatory**, with **the original porcelain urinals turned into the counter you sit at**.
+**Built inside a restored Victorian public convenience**, the original site of Attendant Coffee Roasters.
 
-Coffee is the main trade, with **sandwiches, salads and brunch plates** alongside.
+Coffee is the main trade.
 
-**£, walk-in.** Foley Street, down a staircase from the pavement. Small, so it fills at lunch.
+**£, walk-in, no reservations.** 27A Foley Street.
 
 ---
 
@@ -299,25 +300,11 @@ The chains with a cheap lunch, such as Tonkotsu's £10.50 weekday ramen, Franco 
 
 *£ · walk-in* · Cited by 2 chinese sources
 
-**Noodles pulled to order in the window**, the dough stretched, folded and slapped against the counter in full view.
+**Hand-pulled or knife-cut noodles**, cooking the food of Gansu province in north-west China, from the sister restaurant of Noodle Inn.
 
-Hand-pulled noodles in beef broth are the order, with dan dan noodles and dumplings alongside. A bowl costs less than a sandwich in most of central London.
+You choose hand-pulled or knife-cut noodles for each bowl. Our [Chinatown food guide](/articles/best-food-chinatown-london/) has more on the area.
 
-**£, walk-in.** The queue moves because the cooking takes minutes.
-
-### Saravanaa Bhavan, Leicester Square
-
-![Arya Bhavan Central London - South Indian Pure Vegetarian Restaurant in London](../../assets/articles/cheap-eats-london/saravanaa-bhavan.jpg)
-
-*Arya Bhavan Central London - South Indian Pure Vegetarian Restaurant.*
-
-*£ · walk-in*
-
-**The London outpost of the Chennai vegetarian chain**, which runs hundreds of restaurants worldwide.
-
-**The masala dosa** is a fermented rice-and-lentil crepe, crisp and nearly a foot across, with spiced potato inside and sambar and chutneys to dip. Idli, vada and thalis alongside.
-
-**£, walk-in.** Leicester Square, busiest at lunch.
+**£, walk-in.** 64 Shaftesbury Avenue.
 
 ### Hiba Express, Holborn
 
@@ -325,13 +312,13 @@ Hand-pulled noodles in beef broth are the order, with dan dan noodles and dumpli
 
 *Hiba Express.*
 
-*£ · 2 min from Holborn · walk-in* · Cited by 2 Middle Eastern sources
+*£ · 113 High Holborn · 2 min from Holborn · walk-in* · Cited by 2 Middle Eastern sources
 
-**A Lebanese counter doing wraps and grills at a fraction of what the surrounding offices charge.**
+**A family-run Palestinian and Lebanese restaurant on High Holborn**, with shawarma grilling slowly on the spit.
 
-**Chicken and lamb shawarma** carved off the spit into flatbread with garlic sauce and pickles, plus falafel wraps and mixed grills over rice. Everything is made to order at the counter.
+The menu has **shawarma**, freshly cooked chicken and lamb dishes with salads, and many vegetarian, vegan and gluten-free dishes.
 
-**£, walk-in, counter service.** Queues out the door between noon and two; go either side.
+**£, walk-in; booking is recommended but not required.** Takeaway orders go through its site.
 
 ### Silk Road, Camberwell
 
@@ -339,13 +326,11 @@ Hand-pulled noodles in beef broth are the order, with dan dan noodles and dumpli
 
 *Silk Road.*
 
-*£ · 47 Camberwell Church Street · walk-in* · Cited by 2 sources
+*£ · 47 Camberwell Church Street · bookable on its site* · Cited by 2 sources
 
-Xinjiang cooking from China's far north-west — cumin, chilli and hand-cut noodles — and **only three items on the menu cost more than £8**.
+Xinjiang cooking from China's far north-west, from a family business that first opened in 2008, with **hand-pulled noodle dishes at £11 to £12** and cold dishes from about £4 (menu, 1 December 2026).
 
-The **big plate chicken** is the order: bone-in chicken in a green chilli broth, poured over ribbon noodles, easily enough for two. The cumin and chilli lamb skewers are the other thing to get.
-
-Silk Road closed in August 2023 and reopened eighteen months later in new premises next door; listings giving number 49 are out of date.
+The **big plate chicken** is a Xinjiang stew of chicken on the bone with potato and green chilli, served with belt noodles; a smaller middle plate is also on the menu. Lamb skewers are sold by the stick.
 
 ### Marie's Café, Waterloo
 
@@ -353,11 +338,11 @@ Silk Road closed in August 2023 and reopened eighteen months later in new premis
 
 *Marie's Café, Waterloo.*
 
-*£ · 90 Lower Marsh · BYO, £1 corkage · cash preferred*
+*£ · 90 Lower Marsh · BYO, £1 corkage*
 
-A Formica greasy spoon serving fry-ups at lunchtime that **becomes a Thai restaurant in the evening**: same room, same tables.
+A small, simple Thai restaurant on Lower Marsh that **also serves a traditional English breakfast**. It opens at 7am Monday to Friday and stays open until 10.30pm; on Saturday it is open 7am to 4pm and 5pm to 10.30pm, and it is closed Sunday.
 
-Pad thai, jungle curry and som tum are around £11 a plate, roughly £15 a head for two courses. It is unlicensed, so **bring a bottle** from the shop up the road.
+Its own menu lists pad thai with chicken, beef or pork at £6.50, stir-fries from £5.50 and som tum at £5.50 (1 December 2026). **Bring your own bottle**; corkage is charged per person.
 
 ### Murger Han, Euston
 
@@ -367,9 +352,9 @@ Pad thai, jungle curry and som tum are around £11 a plate, roughly £15 a head 
 
 *£ · 62 Eversholt Street · also Mayfair, the City and Elephant & Castle* · Cited by 1 source
 
-A **Xi'an** specialist built around the *murger*, a chopped pork bun, and **biang biang noodles**, hand-pulled ribbons wide enough to need folding.
+A **Xi'an** specialist that says its 2014 Euston opening was London's first Xi'an restaurant. Its Chinese name lists its staples: *liangpi* cold noodles and *roujiamo*, a meat-filled bun.
 
-Four branches; Euston is the one to use if you are passing through.
+Four branches, open 8am to 10pm daily at Euston, the City and Elephant & Castle (Mayfair opens at 11.30am), each with reservations through its site.
 
 ### Govinda's, Soho
 
@@ -377,11 +362,11 @@ Four branches; Euston is the one to use if you are passing through.
 
 *Govinda's Soho Street.*
 
-*£ · Soho Street · canteen service · vegetarian* · Cited by 2 sources
+*£ · 9-10 Soho Street · vegetarian · walk-ins welcome* · Cited by 2 sources
 
-Run by the Hare Krishna temple it shares a building with, and serving Soho since 1979. Canteen queue, tray, and a **rotating thali** of curries, breads, soup and a dessert.
+Part of the Radha Krishna Temple, which sits above the restaurant, and serving Soho since 1979. The **signature thali** is rice, dal, seasonal vegetables, fresh bread, salad and something sweet.
 
-Entirely vegetarian and largely vegan.
+Entirely vegetarian, with vegan dishes. Open 7.30am to 10pm Monday to Saturday and until 9pm on Sunday; walk-ins are seated at the next free table. A second restaurant is on Theobald's Road in Holborn.
 
 ### Indian Veg, Islington
 
@@ -391,11 +376,11 @@ Entirely vegetarian and largely vegan.
 
 *£ · 92-93 Chapel Market · all-you-can-eat* · Cited by 2 sources
 
-**An all-you-can-eat North Indian vegetarian buffet**, in a room **papered floor to ceiling with hand-made posters about vegetarianism**.
+**An all-you-can-eat North Indian vegetarian buffet**, in a room **covered in posters about vegetarianism**.
 
-**The buffet is the whole offer**: a dozen or so curries, rice, dal and breads, refilled, for a single low price.
+**The buffet is the whole offer**, at £7.95 on its own site (1 December 2026), and the dishes change constantly.
 
-**£, walk-in, no bookings.** Chapel Market.
+**£, walk-in. Open daily noon to 11.30pm.**
 
 ### Paolina Thai Cuisine, King's Cross
 
@@ -405,11 +390,11 @@ Entirely vegetarian and largely vegan.
 
 *£ · 181 King's Cross Road · BYO · closed Sundays* · Cited by 2 thai sources
 
-**Dishes from £5.95, bring your own bottle, family-run**, serving the central Thai canteen repertoire.
+**Dishes from £5.95, bring your own bottle, family-run.**
 
-**Pad thai, green and red curry, pad krapow** with a fried egg on rice, and tom yum, cooked to order in a plain room.
+Curries, pad thai and noodle soups in a small, cosy room with a partly open kitchen.
 
-**Under £10, BYO with no corkage, closed Sundays, walk-in.**
+**Open Monday to Saturday 12pm to 2.45pm and 6pm to 9.30pm; closed Sundays.**
 
 ### Sagar, Covent Garden
 
@@ -419,23 +404,23 @@ Entirely vegetarian and largely vegan.
 
 *£ · 31 Catherine Street · also Panton Street, Fitzrovia, Hammersmith, Harrow* · Cited by 1 source
 
-South Indian **Udupi** cooking — the strict vegetarian tradition from coastal Karnataka — and the **masala dosa** is what to order: a crisp fermented rice crêpe with spiced potato inside and sambar and chutneys alongside.
+South Indian **Udupi-inspired** vegetarian and vegan cooking, and the **masala dosa** is what to order: a crisp fermented rice crêpe with spiced potato inside and sambar and chutneys alongside.
 
-Five branches, all sit-down; the Covent Garden one is a few minutes from the theatres. Entirely vegetarian.
+Five branches, all sit-down; the Covent Garden one is a few minutes from the theatres. Open 12pm to 11pm Monday to Saturday and 12pm to 10pm Sunday. A weekday lunch special (12pm to 3pm, eat-in only) is a masala dosa with rice, vegetable curry, raita, sambar, chutney and a dessert.
 
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cheap-eats-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-## Salt beef, and the sandwich that undercuts everything
+## Salt beef
 
 ### Tongue & Brisket, Leather Lane
 
 *£ · 24-26 Leather Lane · also Goodge Street and Wardour Street* · Cited by 2 sources
 
-Home-cured salt beef, carved to order, piled into a sandwich — and the **classic salt beef is £8**, or £10 for the large. The Reuben is £9.50, and ox tongue the same as the beef.
+Home-cured, hand-carved salt beef piled into a sandwich, with Reubens and roast classics on the menu. Prices are on its online ordering page.
 
-**Wardour Street runs to 8pm Monday to Friday and is the only one open Sundays**; Leather Lane closes by 6.30pm and is shut on Sundays.
+**Wardour Street is open until 8pm Monday to Saturday and is the only one open on Sundays (11am to 6.30pm).** Leather Lane closes at 4pm Monday to Friday and 3pm on Saturday, and is shut on Sundays.
 
 ![Stalls along Leather Lane street market in Hatton Garden](../../assets/articles/cheap-eats-london/leather-lane-market.jpg)
 
@@ -443,7 +428,7 @@ Home-cured salt beef, carved to order, piled into a sandwich — and the **class
 
 ---
 
-## Fish and chips under £12
+## Fish and chips
 
 ### Michael's Fish Bar, Leytonstone
 
@@ -455,9 +440,9 @@ Home-cured salt beef, carved to order, piled into a sandwich — and the **class
 
 **The chippy east London locals vote for**: 61% of Leytonstoner readers picked it.
 
-**Cod and haddock in a flaky batter with thick chips**, fried to order. A takeaway counter with no seating.
+A takeaway counter with no seating.
 
-**CASH ONLY, under £10, closed Sunday.**
+**Cash only.**
 
 > ⚠️ **Cash only.** There is no card machine and no dining room.
 
@@ -465,9 +450,9 @@ Home-cured salt beef, carved to order, piled into a sandwich — and the **class
 
 *£ · 6 min from Holborn · walk-in* · Cited by 7 fish and chips sources
 
-The most-cited chippy in London. It still fries in **beef dripping** rather than vegetable oil.
+Cited by seven fish and chips sources, more than any other chippy here. It has fried in **beef dripping** since 1958.
 
-Formica tables, and a counter for takeaway. Under £12 for the lot.
+Fish is £9.50 and regular chips £3.10, so £12.60 together; a pie is £3.90 (menu, 1 December 2026).
 
 ![The frontage of The Fryer's Delight on Theobald's Road in Holborn](../../assets/articles/cheap-eats-london/the-fryers-delight-holborn.jpg)
 
@@ -481,25 +466,25 @@ Formica tables, and a counter for takeaway. Under £12 for the lot.
 
 *£ · 6 min from North Dulwich · walk-in* · Cited by 4 fish and chips sources
 
-**A south London chippy that three separate guides single out over better-known names.**
+**A family-run chippy between Herne Hill and Dulwich, frying since 1984.**
 
-**Cod and haddock in a crisp batter, with chips**, and the standard sides. No grilled options.
+Fish and chips from 131 Half Moon Lane.
 
-**£, walk-in, closed Sunday.** Herne Hill, a few minutes from the station and the Sunday market; a full portion leaves change from a tenner.
+**£, walk-in.**
 
-### Fish Lounge, Clapham
+### Fish Lounge, Brixton Hill
 
 ![Fish Lounge in London](../../assets/articles/cheap-eats-london/fish-lounge.jpg)
 
 *Fish Lounge.*
 
-*£ · 16 min from Brixton · walk-in* · Cited by 5 fish and chips sources
+*£ · 99 Brixton Hill · walk-in* · Cited by 5 fish and chips sources
 
-**A Clapham chip shop with three guides behind it**; Time Out has placed it second in London.
+**A Brixton Hill chip shop with five sources behind it**; Time Out has placed it second in London.
 
-Fish bought fresh and **fried to order in a crisp, light batter with hand-cut chips**. The menu runs beyond cod and haddock into **sea bass, salmon and grilled options**.
+The menu runs beyond cod and haddock into **rock, skate and plaice, pies including Jamaican patties, battered sausages, burgers and chicken**.
 
-**£, walk-in, closed Sunday and Monday.** Limited seating; most people take it away.
+**£, eat in or take away.**
 
 ### Micky's Chippy, Stoke Newington
 
@@ -509,19 +494,17 @@ Fish bought fresh and **fried to order in a crisp, light batter with hand-cut ch
 
 *£ · walk-in* · Cited by 1 source
 
-**The Stoke Newington chippy that turns up on every north London list.**
+**A chippy at 2 Pellerin Road in Stoke Newington**, which Time Out ranks tenth among London's chip shops.
 
-**Cod and haddock fried to order in a light batter with thick chips.** A counter operation with a handful of seats.
-
-**£, under £12, walk-in, closed Sunday.**
+**£, walk-in.**
 
 ---
 
 ## Wetherspoons, and why they earn a mention
 
-Four London Wetherspoons are in buildings people would pay to look at, and each opens early enough for a cooked breakfast.
+Four London Wetherspoons are in buildings people would pay to look at, and and each opens in the morning.
 
-Order at the bar or through the app. No table service, no music, no booking.
+Order at the bar or through the app.
 
 ### The Crosse Keys, City of London
 
@@ -556,7 +539,7 @@ Order at the bar or through the app. No table service, no music, no booking.
 
 *The Ledger Building.*
 
-*£ · 4 Hertsmere Road, West India Quay*
+*£ · 4 Hertsmere Road, West India Quay · from 9am*
 
 **An 1800 dock building on West India Quay that once held the West India Docks ledgers**, with a colonnaded front and a quayside terrace.
 
@@ -584,11 +567,11 @@ Cooked breakfast from 8am, burgers and curries in a large multi-level room a min
 
 ## Eating cheaply in London: what actually helps
 
-* **Markets beat restaurants.** Seven Dials, Borough, Old Spitalfields and Greenwich all sit inside the sightseeing core and all have stalls under £10.
+* **Markets beat restaurants.** Seven Dials, Borough, Old Spitalfields and Greenwich all sit inside the sightseeing core and all have food stalls.
 * **Lunch is cheaper than dinner** at the same places — many central restaurants run set lunches at half their evening price.
 * **Counters have no service charge.** The discretionary 12.5% on a London restaurant bill does not apply at a stall or takeaway window.
 * **Tap water is free and must be provided** by any licensed premises. Ask for it rather than buying bottled.
-* **Cash only** at Michael's Fish Bar. Everywhere else here takes cards.
+* **Cash only** at Michael's Fish Bar.
 
 ---
 
@@ -598,7 +581,7 @@ Cooked breakfast from 8am, burgers and curries in a large multi-level room a min
 
 - 🇳🇬 **[The Best West African Restaurants in London](/articles/best-west-african-restaurants-london/)** — Bola Cuisine in New Cross, under a tenner
 - 🥥 **[The Best Sri Lankan Restaurants in London](/articles/best-sri-lankan-restaurants-london/)**
-- 🇵🇭 **[The Best Filipino Restaurants in London](/articles/best-filipino-restaurants-london/)** — a pandesal sando or a £15.99-a-head boodle fight, for four or more
+- 🇵🇭 **[The Best Filipino Restaurants in London](/articles/best-filipino-restaurants-london/)** — a pandesal sando or a boodle fight, for four or more
 - 🇵🇪 **[The Best Peruvian Restaurants in London](/articles/best-peruvian-restaurants-london/)** — market plates from £2.50 in Brixton
 - 🍣 **[The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/)** — nigiri from £2 at Atari-Ya, plates from £3 on the Kulu Kulu belt and Sushi Show maki at £6 to £10
 - 🇬🇷 **[The Best Greek Restaurants in London](/articles/best-greek-restaurants-london/)** — souvlaki wraps and £5 skewers in Borough Market

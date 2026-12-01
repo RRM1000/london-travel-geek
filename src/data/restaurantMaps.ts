@@ -1830,16 +1830,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       articleAnchor: "#shree-krishna-vada-pav-fitzrovia",
     },
     {
-      name: "Saravanaa Bhavan",
-      area: "Leicester Square",
-      price: "£",
-      station: "Leicester Square",
-      latitude: 51.510023,
-      longitude: -0.128658,
-      type: "editorial",
-      articleAnchor: "#saravanaa-bhavan-leicester-square",
-    },
-    {
       name: "Horn OK Please",
       area: "Borough",
       price: "£",
