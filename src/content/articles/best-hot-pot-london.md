@@ -3,10 +3,10 @@ title: "The Best Hot Pot in London, and How to Order One if You Never Have"
 seoTitle: "Best Hot Pot in London: Where to Eat, What It Costs"
 description: "The best hot pot (hotpot) in London: Haidilao is named by seven of 17 sources, Shu Xiang Ge and Tian Fu lead the independents. Budget £25 to £40 a head."
 publishedAt: 2026-09-06
-updatedAt: 2026-11-30
-lastFullCheck: 2026-11-30
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 fullCheckMonths: 3
-reviewBy: 2027-01-26
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -22,11 +22,11 @@ faq:
   - q: "Which is the best hot pot restaurant in London?"
     a: "No judged award exists for hot pot, so there is no winner in the sense a Michelin star would mean. Haidilao is named by more independent sources than anything else in London — seven of the seventeen read for this page — and Happy Lamb by six. Among the independents, Shu Xiang Ge and Tian Fu are the most widely named at five each."
   - q: "Is Haidilao worth it?"
-    a: "For a first hot pot, probably yes, and not for the food. It takes bookings, holds tables back for walk-ins, gives you an apron and a bag for your coat, has a picture menu on a tablet and staff who will talk you through the order. You are paying for the scaffolding. Once you know the format, the independents give you more dinner for the money."
+    a: "For a first hot pot, probably yes, and not for the food. It takes bookings, gives you an apron and a bag for your coat, has a picture menu on a tablet and staff who will talk you through the order. You are paying for the scaffolding. Once you know the format, the independents give you more dinner for the money."
   - q: "What is malatang, and how is it different from hot pot?"
     a: "Malatang is hot pot's single-serving descendant. Instead of a shared pot, you take a basket to a chilled counter, fill it with whatever you want, and it is weighed, priced and cooked into one bowl for you. There is no sharing and no negotiating over the spice level. Aim for 400 to 500 grams of ingredients per person."
   - q: "Is there halal hot pot in London?"
-    a: "Yes. Niu Hot Pot in Spitalfields has a halal section on its ordering sheet, Real Beijing in Chinatown offers halal options, and Simmer Huang at Canary Wharf is halal throughout. Ordinary hot pot menus lean heavily on pork and pork blood, so check before you order."
+    a: "Yes. Niu Hot Pot in Spitalfields has a halal section on its ordering sheet, Real Beijing in Chinatown offers halal options, and Simmer Huang at Canary Wharf has halal simmer pots alongside pork ones. Ordinary hot pot menus lean heavily on pork and pork blood, so check before you order."
 ---
 
 **The best hot pot in London for a first time is Haidilao, named by seven of seventeen independent sources; Shu Xiang Ge and Tian Fu are the most-named independents.** Budget £25 to £40 a head.
@@ -42,7 +42,7 @@ At a hot pot you cook your own dinner at the table. A pot of broth arrives alrea
 > *Evidence rebuilt 3 September 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **How far ahead to book.**
-> **A few days, and always at weekends:** Haidilao, Shu Xiang Ge, Da Long Yi, Happy Lamb, Dragon Inn Club, Niu Hot Pot. **Bookable but rarely needed:** Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Water House, Laoma, Simmer Huang, Muyang. **Walk in:** the malatang counters — Mr Wang, Yangguofu, Pot Pot, Mealtime, Mao Master. Haidilao's own booking page says some tables are always held back for walk-ins, so a queue is not a closed door.
+> **A few days, and always at weekends:** Haidilao, Shu Xiang Ge, Da Long Yi, Happy Lamb, Dragon Inn Club. **Bookable but rarely needed:** Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Water House, Laoma, Simmer Huang, Muyang. **No online booking:** Niu Hot Pot, whose site asks you to speak to the restaurant team in person. **Walk in:** the malatang counters — Mr Wang, Yangguofu, Mealtime, Mao Master.
 
 ## How ordering actually works
 
@@ -64,7 +64,7 @@ At a hot pot you cook your own dinner at the table. A pot of broth arrives alrea
 
 Save the noodles for the end and drink some of the soup off a clear base before you leave; that is what a Chaoshan or Cantonese pot is for.
 
-**What it costs.** Two figures move independently: the broth, typically a few pounds and more for a split pot or a luxury base, and the ingredients, priced by the plate. Most London hot pot restaurants land between £20 and £40 a head before drinks, with the Chinatown and Pimlico rooms above that and the buffets below. A table of four ordering sensibly at a mid-range Sichuan pot is a £120 to £160 dinner. Leong's Legend in Chinatown runs an all-you-can-eat pot at around £25 a head, and a single-bowl malatang feeds one person for well under £15.
+**What it costs.** Two figures move independently: the broth, typically a few pounds and more for a split pot or a luxury base, and the ingredients, priced by the plate. Most London hot pot restaurants land between £20 and £40 a head before drinks, with the Chinatown and Pimlico rooms above that and the buffets below. A table of four ordering sensibly at a mid-range Sichuan pot is a £120 to £160 dinner. Da Long Yi's all-you-can-eat pot is £33.99 a head, and a single-bowl malatang feeds one person for well under £15.
 
 ## Where they are
 
@@ -85,12 +85,12 @@ Save the noodles for the end and drink some of the soup off a clear base before 
 
 | If you are near… | Where to go |
 | --- | --- |
-| **Chinatown and Leicester Square** | Haidilao, Shu Xiang Ge, Leong's Legend, Yangguofu Malatang, Real Beijing, Nan Hotpot, Pot Pot Malatang, Xiong Qi |
+| **Chinatown and Leicester Square** | Haidilao, Shu Xiang Ge, Leong's Legend, Yangguofu Malatang, Real Beijing, Nan Hotpot |
 | **Holborn, Bloomsbury and King's Cross** | Happy Lamb, Shujie Hotpot, Laoma, Mao Master |
 | **Fitzrovia** | Da Long Yi, Teo Hot Pot, Ning's Fresh Beef Hotpot, Mealtime Malatang |
 | **Aldgate and Spitalfields** | Hotto Potto, Mr Wang Hot Pot, Niu Hot Pot |
 | **Poplar, Limehouse and the Isle of Dogs** | Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Simmer Huang |
-| **Further out** | Tian Fu and Muyang (Shepherd's Bush), Crystal China (Bermondsey), Water House (Rotherhithe), Dragon Inn Club (Pimlico), Big Brother (Bayswater), Little Sichuan (Swiss Cottage), Shu La La (Holloway) |
+| **Further out** | Tian Fu and Muyang (Shepherd's Bush), Crystal China (Bermondsey), Water House (Rotherhithe), Dragon Inn Club (Pimlico), Little Sichuan (Swiss Cottage), Shu La La (Holloway) |
 
 **Price guide:** **£** under £20 a head · **££** £20–£40 · **£££** £40–£60.
 
@@ -107,9 +107,9 @@ Save the noodles for the end and drink some of the soup off a clear base before 
 
 **The most-cited hot pot in London**, named by seven of the seventeen sources read for this page, and the one to start with if you have never done this. Sichuan broths (mala, tomato, mushroom, pork bone) with wagyu slices, prawn paste, tripe and duck blood if you want it, and noodles stretched by hand at the table.
 
-On arrival you get an apron, a hair tie and a fabric bag so your coat does not smell of chilli oil. There is a tablet menu with pictures, a large sauce counter with printed recipes, and free snacks, board games and manicures for anyone waiting.
+On arrival you get an apron, a hair tie and a fabric bag so your coat does not smell of chilli oil. There is a tablet menu with pictures, a large sauce counter with printed recipes, and free snacks and manicures for anyone waiting.
 
-**You do not have to stand in the queue.** Tables are always held back for walk-ins, and when you put your name down the staff text you when the table is ready.
+**You can book.** The O2 branch takes reservations online and opens at 11.30am on weekdays and 11am at weekends.
 
 **There are two London branches, and the second one is the tip.** The original is at the Trocadero off Piccadilly Circus; the other is **inside The O2**, and it is quieter except on arena nights.
 
@@ -145,7 +145,7 @@ It claims to be London's first dedicated Sichuan hot pot restaurant, and has mov
 
 *££ · Shepherd's Bush · Cited by 5 sources · book a few days ahead*
 
-A West London Sichuanese that the guides keep sending people to, with offal taken seriously: intestine, tripe, blood tofu and ox tongue, alongside lamb and beef. Buffet or à la carte, which is unusual; most places make you choose a format when you book.
+A West London Sichuanese that the guides keep sending people to, with offal taken seriously: intestine, tripe, blood tofu and ox tongue, alongside lamb and beef.
 
 The stir-fry menu is rated as highly as the pot, so it works for someone who does not want to cook their own dinner. A neighbourhood restaurant rather than a night out.
 
@@ -173,7 +173,7 @@ The signature broth is beef tallow, dried chillies, Sichuan peppercorns and more
 
 The dish to order is the Volcano Beef: marbled beef built into a cone over crushed ice with chilli oil poured down the middle, which cooks in seconds. The room off Berners Street is warmer and softer-lit than most.
 
-There is also an all-you-can-eat pot, **walk-ins only**, at **£33.99** in November 2026 (children £18.99, service charge extra): Monday to Wednesday all day, and Thursday to Sunday if you pay and leave before 6pm or sit after 9pm.
+There is also an all-you-can-eat pot, **walk-ins only**, at **£33.99** in December 2026 (children £18.99, service charge extra): Monday to Wednesday all day, and Thursday to Sunday if you pay and leave before 6pm or sit after 9pm.
 
 ### Super Three, Poplar
 
@@ -231,7 +231,7 @@ Broadsheet's rule of thumb is 400 to 500 grams of ingredients per person, which 
 
 *£ · Chinatown · Cited by 2 sources · walk in*
 
-The other malatang place, in the old Wing Wing site on Charing Cross Road. The group has more than seven thousand restaurants worldwide, and this was its first central London site after years of a Hammersmith-only presence in Britain.
+The other malatang place, at 47-49 Charing Cross Road.
 
 There are over a hundred things to put in the basket: sliced meat, fish, tofu in every form, fresh ramen noodles, mini youtiao, pak choi and gai lan. The herbal beef bone broth is creamy, lightly spiced and not oily, and a chef quoted by Broadsheet skips the sauce station when she orders it. Two floors, and quicker than it looks at lunchtime.
 
@@ -271,11 +271,11 @@ A neighbourhood canteen; both sources that name it are Chinese-language guides. 
 
 *NIU HOT POT.*
 
-*££ · Spitalfields · Cited by 1 source · book a few days ahead*
+*££ · Spitalfields · Cited by 1 source · no online booking*
 
 Chaoshan beef, the third great hot pot tradition, where the broth deliberately stays out of the way. The menu is organised by cut rather than by dish (sirloin, short rib, rump, brisket, hand-cut omasum, ox aorta, hand-made beef balls), and each has its own cooking time measured in seconds. A mala pot would drown the beef, so people order the beef bone clear soup or the spring water base.
 
-There is a congee base served with two live crabs, a halal section on the ordering sheet, charcoal skewers, and a private karaoke room. Teo Hot Pot in Fitzrovia does the same Chaoshan thing at a higher price.
+There is a congee base served with two live crabs, a halal section on the ordering sheet, charcoal skewers, and a private karaoke room. It opens noon to 10.30pm Monday to Saturday and noon to 10pm on Sunday; the site says to ask the restaurant team in person about tables. Teo Hot Pot in Fitzrovia does the same Chaoshan thing at a higher price.
 
 ### Shan Shui Jian, Limehouse
 
@@ -299,7 +299,7 @@ The London branch, opened in 2014, of a chain founded in Beijing in 2001. The la
 
 Not quite hot pot. A simmer pot arrives with the ingredients already stacked in the pan, cooking down dry, and once you have eaten the top layers the staff pour broth in and it becomes a hot pot for the second half of the meal.
 
-It is halal throughout, one of the few places in London where a mixed group can eat this format without editing the order. Baltimore Wharf, a walk from Canary Wharf proper.
+The simmer pots come in halal and pork versions and the menu is only partly halal, so a mixed group should say so when booking. Baltimore Wharf, a walk from Canary Wharf proper. It opens daily from noon to 3pm and 5pm to 11pm and takes bookings online.
 
 ### Dragon Inn Club, Pimlico
 
@@ -309,7 +309,7 @@ It is halal throughout, one of the few places in London where a mixed group can 
 
 *£££ · Pimlico · Cited by 2 sources · book a few days ahead*
 
-A Sichuan restaurant on Upper Tachbrook Street, between Victoria and Pimlico, with hot pot set menus (classic, vegetarian, a set for two and a Peking duck set) and an express lunch menu. Sources single out the fish maw and chicken soup base, the most expensive broth in this guide, and the coconut chicken base.
+A Sichuan restaurant at 16-18 Upper Tachbrook Street, between Victoria and Pimlico, with hot pot set menus (classic at £35 a head for two or more, vegetarian at £32, a set for two and a Peking duck set) and an express lunch menu. The Dragon Special pots, at £39.80 for a single pot, include a coconut corn-fed chicken base and sea bass with preserved vegetables, and premium fish maw is a £38 extra (prices from its menus, December 2026). It opens daily at noon and takes bookings online.
 
 It draws a mix of students and office tables from around Victoria. The Sichuan stir-fry side of the menu is good too.
 
@@ -321,7 +321,7 @@ It draws a mix of students and office tables from around Victoria. The Sichuan s
 
 *££ · Shepherd's Bush · Cited by 2 sources · book a few days ahead*
 
-One pot per person rather than one for the table: the mini hot pot, which it claims to have brought to London first. You get your own broth and your own spice level at a shared table.
+One pot per person rather than one for the table: the mini hot pot. You get your own broth and your own spice level at a shared table.
 
 Order the hand-made fish balls, with black fungus, quail eggs and rice cake; the menu runs on into pig intestine, trotters and bamboo. Barbecue alongside. A short walk from Tian Fu.
 
@@ -345,7 +345,7 @@ Useful when you want the taste on a weeknight, or for a mixed group where somebo
 
 *££ · Chinatown · Cited by 2 sources · book a few days ahead*
 
-A Taiwanese snack house hung with Water Margin murals, where the all-you-can-eat hot pot runs around **£25 a head**, among the cheapest sit-down pots in Chinatown, and in the Chinese-language guides for the better part of a decade.
+A Taiwanese snack house at 39 Gerrard Street where hot pot sits alongside the Taiwanese and Sichuan menu, and in the Chinese-language guides for the better part of a decade. Open daily from noon to 11pm, Sundays to 10pm.
 
 The Taiwanese menu is the other half of the reason to come: xiao long bao, braised pork rice, oyster omelette. Small and busy; the hot pot is simpler than the Sichuan rooms up the street.
 
@@ -359,8 +359,6 @@ The buffet rooms are where London's students eat.
 
 - **Laoma** — King's Cross Road. All-you-can-eat hot pot, free soft drinks and no service charge. Mostly students from the surrounding streets. *£ · Cited by 1 source*
 - **Water House Restaurant** — Albion Street, Rotherhithe. Buffet hot pot with broths most places do not offer: old duck, old chicken and mutton alongside the usual mala and clear. Chuanchuan skewers and a Hunanese menu too. *££ · Cited by 1 source*
-- **Big Brother Hot Pot** — Bishop's Bridge Road, Bayswater. All-you-can-eat hot pot and all-you-can-eat grilled meat at the same table, on a Mongolian base. *££ · Cited by 1 source*
-- **Pot Pot Malatang** — Newport Court, Chinatown. A basket, a chilled counter and a set of scales: the cheapest way into the format for one person in the centre of town. *£ · Cited by 1 source*
 - **Little Sichuan** — Northways Parade, Swiss Cottage. A Finchley Road parade Sichuanese that customers from Sichuan vouch for; order the mala base. *££ · Cited by 2 sources*
 
 ## For one person
@@ -377,7 +375,6 @@ Hot pot is built for groups. Three options, in order of how easy they make it.
 - **Teo Hot Pot**, Fitzrovia — Chaoshan beef at the smart end: hand-cut cuts cooked seconds at a time in a light broth. *£££ · Cited by 1 source*
 - **Ning's Fresh Beef Hotpot**, Fitzrovia — grass-fed beef in a delicate Cantonese-Teochew soup base, where the broth is a poaching liquid rather than a sauce. *££ · Cited by 1 source*
 - **Shu La La**, Holloway — dry spicy hot pot in scarlet oil, heavy on the peppercorn. The numbing end rather than the soupy end. *££ · Cited by 1 source*
-- **Xiong Qi Hot Pot**, Leicester Square — a group option a minute from the square, with suggested cooking times posted on the wall and staff who will tell a beginner what goes in when. Sixth in Red Scarf's 2023 UK poll. *££ · Cited by 1 source*
 - **Feng Wei Shi Tang** — copper pot upstairs, the northern repertoire downstairs; Red Scarf vouches for its instant-boiled lamb. Two London branches. *££ · Cited by 1 source*
 
 ---
@@ -388,7 +385,7 @@ Five of the best-known names here (Haidilao, Happy Lamb, Da Long Yi, Yangguofu a
 
 **What the chains do better.** They take bookings, which most independents handle badly or not at all. They open late. They give you a picture menu on a tablet, printed cooking times, an apron and a bag for your coat, and their staff are trained to walk a first-timer through the order. For four people who have never eaten hot pot, a chain removes every way the evening can go wrong.
 
-**Where the independents win.** Specificity and price. No chain in London serves a charcoal copper pot, a lamb spine, a Chaoshan menu sorted by cut, or a Hainanese coconut chicken broth. The independents are also cheaper: the Poplar and Isle of Dogs rooms will feed four for what two spend in Chinatown.
+**Where the independents win.** Specificity and price. No chain in London serves a charcoal copper pot, a lamb spine, a Chaoshan menu sorted by cut, or a Hainanese coconut chicken broth. 
 
 **Sichuan Folk on Brick Lane shut in 2025.**
 
@@ -406,7 +403,7 @@ For the same regional cooking served conventionally, our [Chinese and East Asian
 * **Two sets of chopsticks**: one for raw, one for eating.
 * **Your clothes will smell of it.** The better-ventilated rooms are the chains.
 * **Not all hot pot is spicy.** Beijing copper pot, Mongolian lamb and Chaoshan beef are all clear-broth traditions.
-* **Halal is available** at Niu Hot Pot, Real Beijing and Simmer Huang, but assume nothing elsewhere: pork and pork blood are standard.
+* **Halal is available** at Niu Hot Pot, Real Beijing and, on part of the menu, Simmer Huang, but assume nothing elsewhere: pork and pork blood are standard.
 
 ---
 

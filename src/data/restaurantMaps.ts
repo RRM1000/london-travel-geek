@@ -600,14 +600,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       type: "editorial",
     },
     {
-      name: "Big Brother Hot Pot",
-      area: "Bayswater",
-      price: "££",
-      latitude: 51.516426,
-      longitude: -0.187086,
-      type: "editorial",
-    },
-    {
       name: "Laoma",
       area: "King's Cross",
       price: "££",
@@ -658,14 +650,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       longitude: -0.082183,
       type: "editorial",
       articleAnchor: "#crystal-china-bermondsey",
-    },
-    {
-      name: "Pot Pot Malatang",
-      area: "Chinatown",
-      price: "£",
-      latitude: 51.511881,
-      longitude: -0.129043,
-      type: "editorial",
     },
   ],
   "korean-london": [
