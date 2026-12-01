@@ -5,7 +5,8 @@ description: "Thirteen independent sources, one Michelin Bib Gourmand, and wheth
 heroImage: "../../assets/articles/best-vietnamese-restaurants-london/song-que-hero.jpg"
 heroImageAlt: "A clay pot of caramel-braised fish topped with sliced red chilli and spring onion, photographed from above on a white plate"
 publishedAt: 2026-06-06
-updatedAt: 2026-10-26
+updatedAt: 2026-12-01
+lastFullCheck: 2026-12-01
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -78,7 +79,7 @@ The [Shoreditch area guide](/articles/shoreditch-area-guide/) covers the Mile's 
 
 A bright green corner site that has drawn **queues since 2002**, family-run, with recipes from the owner Mrs Ánh Phạm. The cooking is **southern** — sweeter and herbier than the northern style.
 
-Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. **No bookings in practice: the queue is the system**, and it moves.
+Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. **No bookings in practice: the queue is the system**, and it moves. The original is at 134 Kingsland Road, E2 8DY; there is a second Sông Quê at 44 Commercial Street, E1 6LT.
 
 ### Việt Grill — Hanoi rice rolls in a designed room
 
