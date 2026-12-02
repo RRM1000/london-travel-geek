@@ -1,0 +1,98 @@
+---
+// One "Share" button, no third-party scripts. On a phone it opens the
+// system share sheet (WhatsApp, Messages, Mail...); where the browser has no
+// share sheet (most desktops) it copies the link instead. Sends a GA4
+// "share" event either way, so we can see whether anyone uses it.
+interface Props {
+  title: string;
+  /** Where on the page it sits, reported with the event. */
+  placement: "top" | "end";
+  /** Optional lead-in shown beside the button. */
+  label?: string;
+}
+const { title, placement, label } = Astro.props;
+---
+
+<div class:list={["share", `share--${placement}`]}>
+  {label && <span class="share__label">{label}</span>}
+  <button type="button" class="share__button" data-share data-share-title={title} data-share-placement={placement}>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+    <span class="share__text">Share</span>
+  </button>
+</div>
+
+<script>
+  function track(params: Record<string, string>) {
+    const g = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+    if (typeof g === "function") g("event", "share", params);
+  }
+
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-share]")) {
+    const text = button.querySelector<HTMLElement>(".share__text");
+    button.addEventListener("click", async () => {
+      const url = location.origin + location.pathname;
+      const title = button.dataset.shareTitle ?? document.title;
+      const placement = button.dataset.sharePlacement ?? "";
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, url });
+          track({ method: "native", placement, item_id: location.pathname });
+        } catch {
+          // The reader closed the share sheet.
+        }
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+        track({ method: "copy", placement, item_id: location.pathname });
+        if (text) {
+          text.textContent = "Link copied";
+          setTimeout(() => (text.textContent = "Share"), 2000);
+        }
+      } catch {
+        window.prompt("Copy this link:", url);
+      }
+    });
+  }
+</script>
+
+<style>
+  .share {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .share--end {
+    margin-block: var(--space-6, 2.5rem) 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .share__label {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  .share__button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.85rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 750;
+    cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .share__button:hover,
+  .share__button:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+</style>

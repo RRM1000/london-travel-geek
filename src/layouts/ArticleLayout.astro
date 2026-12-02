@@ -33,6 +33,7 @@ import ListHotels from "../components/ListHotels.astro";
 import PublicToiletsMap from "../components/PublicToiletsMap.astro";
 import CombineWith from "../components/CombineWith.astro";
 import ArticleFaq from "../components/ArticleFaq.astro";
+import ShareButton from "../components/ShareButton.astro";
 import { activeSite } from "../sites";
 import { categoryHref, countTags, formatTag, MIN_TAG_GUIDES, tagHref, tagToSlug } from "../lib/taxonomy";
 
@@ -347,6 +348,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
             {shownTags.map((tag) => <li><a href={tagHref(tag)}>{formatTag(tag)}</a></li>)}
           </ul>
         )}
+        <ShareButton title={title} placement="top" />
       </div>
 
       <div class="article__grid">
@@ -435,6 +437,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
         )}
         {closingHtml && <Fragment set:html={closingHtml} />}
         <ArticleFaq items={faq} />
+        <ShareButton title={title} placement="end" label="Planning this with someone? Send them this guide." />
       </div>
       {/* On pages with ads the column does not pin: Mediavine puts its sticky
           sidebar unit at the end of this column, and asked for nothing else in
