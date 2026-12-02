@@ -199,7 +199,7 @@ Six places across the price range, each from our ranked guides:
 
 *Borough Market, on the South Bank.*
 
-To spend less, [Cheap Eats](/articles/cheap-eats-london/) covers meals under £15, and [restaurant deals](/articles/restaurant-deals-london/) covers set lunches, which are often half the evening price for the same kitchen. [London Deals](/articles/london-deals/) has this month's offers.
+To spend less, [Cheap Eats](/articles/cheap-eats-london/) covers meals under £15, and [restaurant deals](/articles/restaurant-deals-london/) covers set lunches, which are often half the evening price for the same kitchen. [London Deals](/articles/london-deals/) lists dated offers with their end dates.
 
 ## Evenings
 
@@ -240,7 +240,7 @@ To spend less, [Cheap Eats](/articles/cheap-eats-london/) covers meals under £1
 
 ## Budget
 
-A careful day in London costs about **£32** and a comfortable one about **£150**, before the room. [London on a budget](/articles/london-on-a-budget/) breaks down both. The savings that matter most are:
+A careful day in London costs about **£32** and a comfortable one about **£150**, before the room. [London on a budget](/articles/london-on-a-budget/) breaks down both. The biggest savings are:
 
 - **The room:** stay on a Sunday night, or in a smaller room in Zone 1 rather than a bigger one in Zone 3.
 - **Transport:** it caps itself at £8.90 a day.

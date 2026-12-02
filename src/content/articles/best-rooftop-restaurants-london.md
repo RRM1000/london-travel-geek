@@ -37,7 +37,7 @@ Several of these are bars that serve food, and several are not rooftops at all b
 > 💡 **The Short Version.**
 > - **The most cited:** **Seabird** in Southwark (nine sources, level with The River Café), on the 14th floor looking north to St Paul's. The oyster happy hour runs 3pm to 6pm; it is closed on Mondays.
 > - **The Michelin-starred terrace:** **Brooklands by Claude Bosi** at the top of The Peninsula has two stars and a terrace for 26, with dinner Tuesday to Saturday. If the weather turns, staff move you inside.
-> - **All year:** **Angler** in Moorgate, one Michelin star, with a terrace whose roof retracts and, this winter, a Laurent-Perrier terrace with blankets that takes walk-ins.
+> - **All year:** **Angler** in Moorgate, one Michelin star, with a terrace whose roof retracts and, for winter 2026-27, a Laurent-Perrier terrace with blankets that takes walk-ins.
 > - **By the river:** **The River Café** in Hammersmith (nine sources), open since 1987. Book summer lunch on the terrace.
 > - **Time Out's number one:** **The Culpeper** in Spitalfields, a pub with a herb garden on the roof. The roof is closed until spring 2027, but the pub and restaurant stay open.
 > - **Free:** **Sky Garden** is free with a timed ticket, so you never have to buy a meal for the view.
@@ -88,7 +88,7 @@ Dinner is Tuesday to Saturday, 6pm to 9.30pm. The cooking is Claude Bosi's: turb
 
 *£££ · Moorgate · rooftop of the South Place Hotel · Cited by 4 sources · One Michelin star, 2026 — a thirteenth consecutive year · [book a table](https://anglerrestaurant.com/book-a-table/)*
 
-A star every year since 2014, and the answer to the rain question: **the terrace roof retracts**, so an outdoor table in October is a real booking. This winter the terrace is the Laurent-Perrier Winter Terrace, with blankets for cooler evenings, and walk-ins are welcome. Inside, slanted windows run down one side under a mirrored ceiling.
+A star every year since 2014, and the answer to the rain question: **the terrace roof retracts**, so an outdoor table in October is a real booking. For winter 2026-27 the terrace is the Laurent-Perrier Winter Terrace, with blankets for cooler evenings, and walk-ins are welcome. Inside, slanted windows run down one side under a mirrored ceiling.
 
 ![Angler's dining room: a row of outward-slanting windows down one side, white-clothed tables with purple armchairs, and a faceted mirrored ceiling running the length of the room](../../assets/articles/best-rooftop-restaurants-london/angler-dining-room.jpg)
 
@@ -188,7 +188,7 @@ Eighty feet above the junction at Bank, with a formal French menu and a roof gar
 
 *The dining room at Coq d'Argent.*
 
-It has heaters and blankets through the winter and takes bookings for groups up to 12. It is open noon to midnight Monday to Saturday and closed on Sundays. **This is its last Christmas at 1 Poultry: it is closed 1 to 11 January 2027 and moves to One Millennium Bridge in February 2027.**
+It has heaters and blankets through the winter and takes bookings for groups up to 12. It is open noon to midnight Monday to Saturday and closed on Sundays. **It leaves 1 Poultry after Christmas 2026: it is closed 1 to 11 January 2027 and moves to One Millennium Bridge in February 2027.**
 
 ### Smiths of Smithfield, Farringdon
 

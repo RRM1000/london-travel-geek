@@ -41,7 +41,7 @@ These are the individual traders, not the markets. Every stall below is ranked b
 > *Evidence rebuilt 21 November 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **When to go.**
-> **Borough Market is now open seven days a week**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
+> **Borough Market opens seven days a week**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
 
 ---
 

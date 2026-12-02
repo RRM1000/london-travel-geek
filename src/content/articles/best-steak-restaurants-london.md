@@ -272,7 +272,7 @@ Named by the sources but not written up above.
 | **Chelsea Grill** | Chelsea | £££ | 1 source · #55, World's 101 | Grill on King's Road: meat butchered, aged and grilled in-house, for sharing |
 | **Sucre** | Soho | £££ | 2 sources | Argentinian open-fire cooking in a restored building on Great Marlborough Street |
 | **Gaucho** | Various | £££ | 2 sources | The Argentine chain, with sites across London |
-| **Daffodil Mulligan** | Old Street | £££ | 2 sources | Richard Corrigan's Irish restaurant; its grill has been out of action since a kitchen fire on 6 November 2026, so the menu is shorter for now |
+| **Daffodil Mulligan** | Old Street | £££ | 2 sources | Richard Corrigan's Irish restaurant; its grill has been out of action since a kitchen fire on 6 November 2026, so the menu is shorter while it is repaired |
 | **Karv Steakhouse** | Lower Clapton | ££ | 1 source | Live-fire cooking; serves halal and non-halal diners |
 | **Smiths of Smithfield** | Farringdon | £££ | 1 source | The Grill floor of the Charterhouse Street restaurant; closed Sundays except for private hire |
 | **Brutto** | Clerkenwell | ££ | — | A Florentine trattoria on Greenhill Rents, Bib Gourmand 2022 to 2026; bookings through OpenTable |

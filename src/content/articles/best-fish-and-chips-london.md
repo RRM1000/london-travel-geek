@@ -367,7 +367,7 @@ Everything comes **coated in matzo meal, in matzo and egg, or grilled**. The **h
 
 Fish comes from the day boats, fried in batter with hand-cut chips. On the vegan menu, **banana blossom "fish"**, vegan scampi and battered sausage. Five sources name the group.
 
-**££.** Three restaurants, in Stoke Newington (90 High Street), Islington (356 Essex Road) and Hackney Central (218 Graham Road), all open noon to 10pm, to 10.30pm on Friday and Saturday. The Essex Road branch currently has a takeaway menu only, with bench seating. Book by phoning the branch you want.
+**££.** Three restaurants, in Stoke Newington (90 High Street), Islington (356 Essex Road) and Hackney Central (218 Graham Road), all open noon to 10pm, to 10.30pm on Friday and Saturday. The Essex Road branch has a takeaway menu only, with bench seating. Book by phoning the branch you want.
 
 ### The Mayfair Chippy, Mayfair
 

@@ -219,7 +219,7 @@ The day decides between two options.
 
 - **SushiSamba** (££££) — Japanese, Brazilian and Peruvian on the 38th and 39th floors of the Heron Tower, with what it calls the highest outdoor dining terraces in Europe. Two minutes from stop 5. Book the **Heron Tower** one; there is a second in Covent Garden.
 - **Duck & Waffle** (£££) — the 40th floor of the same tower, **open 24 hours**, so the one address in the Square Mile with no weekend problem.
-- **Coq d'Argent** (££££) — rooftop French with terraces on top of No.1 Poultry, looking down on the Bank of England. Right at stop 1, so it works at the start. It leaves No.1 Poultry after this Christmas (closed 1 to 11 January 2027) and reopens at One Millennium Bridge in February 2027.
+- **Coq d'Argent** (££££) — rooftop French with terraces on top of No.1 Poultry, looking down on the Bank of England. Right at stop 1, so it works at the start. It leaves No.1 Poultry after Christmas 2026 (closed 1 to 11 January 2027) and reopens at One Millennium Bridge in February 2027.
 
 For the rest of the City's eating, see the [area guide](/articles/city-of-london-area-guide/#where-to-eat-and-drink).
 

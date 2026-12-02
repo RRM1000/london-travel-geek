@@ -209,7 +209,7 @@ Finger sandwiches, then **scones with Devonshire clotted cream** and a spread of
 
 **Twenty-nine loose-leaf teas** on the list, and the pairing option is the distinguishing feature — you can take the tea with Champagne, sake, Alsatian wine, beer or a **sparkling tea** flight.
 
-Served 12pm to 7.30pm daily. This season it runs a festive "A Christmas Wish" tea, with a Peter Pan-inspired children's tea. Knightsbridge tube is two minutes; ask for a table on the park side when booking.
+Served 12pm to 7.30pm daily. For Christmas 2026 it runs a festive "A Christmas Wish" tea, with a Peter Pan-inspired children's tea. Knightsbridge tube is two minutes; ask for a table on the park side when booking.
 
 ![A tiered stand of pastries on gold-rimmed china in the Rosebery Lounge, with a gold teapot and green velvet chairs behind](../../assets/articles/best-afternoon-tea-london/rosebery-lounge.jpg)
 
@@ -324,7 +324,7 @@ Tea is served in the **Grill Room**, the Louis XVI room the hotel has kept behin
 
 It holds an **Award of Excellence in the Afternoon Tea Awards 2026**, and two video reviewers featured it that year: Insider Food made it the first of three stops in a day spent looking for the best in the city, and Harrison Webb used it as the expensive half of a test against a £15 tea in Richmond.
 
-Served daily from noon to 5.30pm with live piano. This season it is a festive tea by head pastry chef Maxence Blondelle, in the Grill Room or the Domino Room. Smart casual.
+Served daily from noon to 5.30pm with live piano. For Christmas 2026 it is a festive tea by head pastry chef Maxence Blondelle, in the Grill Room or the Domino Room. Smart casual.
 
 
 ---

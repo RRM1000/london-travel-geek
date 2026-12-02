@@ -87,7 +87,7 @@ In 2025 this became **the first fully vegan restaurant in Britain to win a Miche
 
 The cooking treats vegetables with fine-dining technique, not as a substitution exercise.
 
-Tables are released in booking windows each season, and reservations are currently open until 27 February 2027. Dinner is in two sittings, an early one at 5.30pm to 6pm and a later one at 8.30pm to 9pm. It cannot take children under 10, cannot cater for nut, soy or allium allergies, and is not wheelchair accessible.
+Tables are released in seasonal booking windows; the one open in December 2026 runs to 27 February 2027. Dinner is in two sittings, an early one at 5.30pm to 6pm and a later one at 8.30pm to 9pm. It cannot take children under 10, cannot cater for nut, soy or allium allergies, and is not wheelchair accessible.
 
 ![A laminated pastry spiral served on a small wooden board at Plates, with a quenelle of green butter in a wooden pot alongside](../../assets/articles/best-vegetarian-vegan-restaurants-london/plates.jpg)
 

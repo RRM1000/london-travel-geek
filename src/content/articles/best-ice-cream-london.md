@@ -85,7 +85,7 @@ Opened in 2010 by Victor Hugo and the chef Jacob Kenedy, across the road from Ke
 
 **Ricotta and sour cherry**, made with amarena cherries and fresh Sicilian ricotta, is the flavour people describe years later, and the bitter chocolate sorbet has its own following.
 
-The vegan sorbets are marked on the menu with an asterisk. The list changes; this winter it includes bitter chocolate, pistachio, persimmon and blood orange.
+The vegan sorbets are marked on the menu with an asterisk. The list changes; in winter 2026 it includes bitter chocolate, pistachio, persimmon and blood orange.
 
 Open from noon, to **midnight on Fridays and Saturdays**, and to 11pm Sunday to Thursday.
 

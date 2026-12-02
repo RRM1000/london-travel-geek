@@ -13,7 +13,7 @@ tags: [pubs, beer, craft beer, real ale, nightlife]
 draft: false
 faq:
   - q: "What is the best craft beer pub in London?"
-    a: "There's no single answer. The Cockpit in Chislehurst has won its CAMRA branch's Pub of the Year four years running and took the Greater London round too in 2026. The Hope in Carshalton has won the Greater London award seven times, most recently in 2025. On the editorial side, Exale Brewing & Taproom tops Time Out's taproom list and Cask Pub & Kitchen, which says it was London's first craft-beer-focused pub when it opened in 2009, tops Secret London's."
+    a: "There's no single answer. The Cockpit in Chislehurst has won its CAMRA branch's Pub of the Year four years running and took the Greater London round too in 2026. The Hope in Carshalton has won the Greater London award seven times, the seventh in 2025. On the editorial side, Exale Brewing & Taproom tops Time Out's taproom list and Cask Pub & Kitchen, which says it was London's first craft-beer-focused pub when it opened in 2009, tops Secret London's."
   - q: "Is there an award for craft beer pubs in London?"
     a: "CAMRA's Pub of the Year is the only judged, dated award that reaches this subject, and it doesn't produce one London winner. The Campaign for Real Ale runs the competition branch by branch — eleven London branches have published a current result — and there's no final round where one branch's pub meets another's. Two branches, Croydon & Sutton and Kingston & Leatherhead, ran theirs as parallel dual winners rather than a single pub, so eleven branches produced thirteen winning pubs between them."
   - q: "What's the difference between cask ale and craft keg beer?"
@@ -34,7 +34,7 @@ This guide counts across the eleven branches that published a result, the editor
 
 > 💡 **The Short Version.**
 > - **The CAMRA winner:** **The Cockpit** in Chislehurst, Bromley's branch Pub of the Year four years running and the Greater London winner in 2026. The food is a cheese and charcuterie board, so eat first.
-> - **The seven-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year seven times, most recently in 2025, with seven handpumps. Lunch is served to 2.45pm.
+> - **The seven-time champion:** **The Hope** in Carshalton, Greater London Pub of the Year seven times, the seventh in 2025, with seven handpumps. Lunch is served to 2.45pm.
 > - **The most cited:** **Anspach & Hobday: The Arch House** in Bermondsey (six sources), for its London Black porter.
 > - **The taproom:** **Exale Brewing & Taproom** in Walthamstow, top of Time Out's list of 22. Open Thursday to Sunday, to 2am on Friday and Saturday.
 > - **The original:** **Cask Pub & Kitchen** in Pimlico, open since 2009 and top of Secret London's list. Open to 11pm Monday to Saturday.
@@ -85,7 +85,7 @@ A micropub with **cask ale poured by gravity straight from the cask rather than 
 
 ### The Hope, Carshalton — seven-time Greater London champion
 
-*£ · Carshalton, Sutton · Cited by 2 sources · Sutton Borough CAMRA Pub of the Year 2026, and Greater London Pub of the Year seven times, most recently 2025*
+*£ · Carshalton, Sutton · Cited by 2 sources · Sutton Borough CAMRA Pub of the Year 2026, and Greater London Pub of the Year seven times, the seventh in 2025*
 
 ShortList picked it for the best beer list in London and CAMRA's Sutton branch named it its 2026 winner, independently of each other. It is a mock-Tudor pub with **seven handpumps for real ale** and, per the branch's own count, more than ten branch Pub of the Year wins, seven of them at Greater London level.
 
