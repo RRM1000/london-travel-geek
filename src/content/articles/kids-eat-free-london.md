@@ -3,7 +3,7 @@ title: "Kids Eat Free in London: Every Restaurant Deal and Its Small Print"
 seoTitle: "Kids Eat Free London 2026: Every Deal"
 description: "Every kids-eat-free and kids-eat-for-£1 offer with a London branch: the exact terms, the adult spend you have to make, the age limits, and the ten central London Bella Italia branches excluded by name."
 publishedAt: 2026-09-05
-updatedAt: 2026-11-23
+updatedAt: 2026-12-02
 reviewBy: 2026-12-18
 sites:
   - london
@@ -113,6 +113,12 @@ One free kids' meal, with a drink and an ice cream or sorbet, for every £15 an 
 *All branches · Sundays*
 
 A free kids' main, drink and dessert for each full-price adult main, every Sunday, up to six guests a table. Not at the O2 branch on event days, and not on delivery or takeaway.
+
+### [The Pembury Tavern](https://www.pemburytavern.co.uk/events/)
+
+*Hackney, Amhurst Road · Sundays 12–9pm*
+
+The Five Points Brewing Company's pub, with ACE Pizza in the kitchen, between Hackney Downs and Hackney Central stations. Kids eat free all day on Sundays, from 12pm to 9pm; the pub does not publish an age limit, so ask when you book.
 
 ---
 
