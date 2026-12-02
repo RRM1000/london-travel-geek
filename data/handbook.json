@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "inProgress": [],
   "nextUp": [
     {
@@ -102,6 +102,10 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-02",
+      "what": "Share button on every guide (86d627f4): top and end of the article, phone share sheet or copy-link, GA4 \"share\" event with method and placement. Review after a month of data. Not pushed."
+    },
     {
       "date": "2026-12-01",
       "what": "Full checks on 52 of the 58 best-of guides, one agent per guide: database first, then each operator's own site. Only the four hotel guides and dinner-and-a-show are left (12-monthly, by Rob's call). The main food guides (pizza, burgers, steak, Sunday roast, fish and chips, fried chicken, gastropubs, hot pot) carry fullCheckMonths: 3; hotels and dinner-and-a-show 12; everything else 6. node scripts/audit-full-checks.mjs lists what is due."
