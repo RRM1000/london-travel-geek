@@ -41,7 +41,6 @@ heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
 |---|---|---|---|
 | Sun 3 Jan | **PDC World Darts Championship** final night; the tournament starts on 11 December 2026 and moves into the Great Hall for the first time | Alexandra Palace | [Alexandra Palace](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/): sold by ballot, which has closed; resale only on See Tickets Fan-to-Fan |
 | Sun 10 to Sun 17 Jan | **The Masters snooker**, the world's top 16 players, in the West Hall | Alexandra Palace | [World Snooker Tour](https://www.wst.tv/tickets/masters-tickets-2027/): on sale |
-| Fri 29 Jan, 20:00 | **London Broncos v Wigan Warriors**, Super League round one, the Broncos' first top-flight match since 2024 | Cherry Red Records Stadium, Wimbledon | [London Broncos](https://www.londonbroncos.com/): sold by the club |
 
 ## February and March
 
@@ -148,4 +147,4 @@ For Wembley, [where to stay near Wembley Stadium](/articles/where-to-stay-near-w
 - ⚽ **[Football Stadium Tours in London](/articles/football-stadium-tours-london/)**: Wembley, Tottenham, Arsenal and the rest on a non-match day
 - 🗓️ **[What's On in London](/whats-on/)**
 
-*Dates and ticket status as at 14 November 2026; Army v Navy and the London Broncos as at 4 December 2026. Kick-off times and fixtures can move for television, so check the organiser's page before you book.*
+*Dates and ticket status as at 14 November 2026; Army v Navy as at 4 December 2026. Kick-off times and fixtures can move for television, so check the organiser's page before you book.*
