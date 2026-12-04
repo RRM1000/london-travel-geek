@@ -9,7 +9,7 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Aerial_view_of_Twickenh
 heroImageLicense: "CC BY 4.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/4.0
 publishedAt: 2026-07-23
-updatedAt: 2026-11-28
+updatedAt: 2026-12-04
 reviewBy: 2026-12-28
 sites: [london]
 canonicalSite: london
@@ -183,10 +183,11 @@ Twickenham Stadium has been **Allianz Stadium** since September 2024. It hosts E
 | **Sun 14 Feb 2027** | England v France, Six Nations | 15:10 | — |
 | **Sat 20 Feb 2027** | England v Italy, Six Nations | 16:40 | — |
 | **Sat 13 Mar 2027** | England v Scotland, Six Nations | 16:40 | — |
+| **Sat 1 May 2027** | Army v Navy, men's match, with the women's match at 16:45 | 14:00 | — |
 
 *Crowd figures are Richmond Council's.* On a concert night everything here applies, but the crowd leaves later, closer to the last train. The big 2027 gigs elsewhere in London are in our [London concerts 2027](/articles/london-concerts-2027/) guide.
 
-**Tickets.** Each match day has its own page on the stadium's site. The Six Nations games: [France](https://allianzstadiumtwickenham.com/england-v-france-guinness-mens-six-nations-2027), [Italy](https://allianzstadiumtwickenham.com/england-v-italy-guinness-mens-six-nations-2027) and [Scotland](https://allianzstadiumtwickenham.com/england-v-scotland-guinness-mens-six-nations-2027).
+**Tickets.** Each match day has its own page on the stadium's site. The Six Nations games: [France](https://allianzstadiumtwickenham.com/england-v-france-guinness-mens-six-nations-2027), [Italy](https://allianzstadiumtwickenham.com/england-v-italy-guinness-mens-six-nations-2027) and [Scotland](https://allianzstadiumtwickenham.com/england-v-scotland-guinness-mens-six-nations-2027). Army v Navy has its [own page](https://allianzstadiumtwickenham.com/army-v-navy-2027).
 
 ---
 

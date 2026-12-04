@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Great_Russell
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-08-28
-updatedAt: 2026-11-30
-reviewBy: 2026-11-29
+updatedAt: 2026-12-04
+reviewBy: 2027-01-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -302,6 +302,8 @@ The two buildings are ten minutes apart; do both in a morning.
 
 The old Museum of London, rehoused in the **Victorian General Market at Smithfield** after a decade-long restoration by Stanton Williams and Asif Khan. Free permanent galleries, DJ nights on Fridays and Saturdays, and a six-metre window looking onto a **live railway line running past the galleries**.
 
+The **Goldsmiths' Gallery** is free and shows the Cheapside Hoard, a cache of jewellery and gemstones buried for about 250 years ([museum's galleries page](https://www.londonmuseum.org.uk/smithfield/free-galleries/)).
+
 The opening programme, *London Tastes*, runs to August 2027 and is about the city's food. It is open 10am to 6pm Sunday to Thursday and 10am to 11pm on Fridays and Saturdays.
 
 Free audio tours on the Bloomberg Connects app pick ten objects each from the new galleries, chosen and voiced by Damon Albarn, David Olusoga, Ian McKellen, Katherine Parkinson, Sadiq Khan and Sara Pascoe. Bring headphones. [The museum's audio tours page](https://www.londonmuseum.org.uk/smithfield/visit/bloomberg-connects/)
@@ -355,6 +357,8 @@ Real Tube carriages and horse buses you can climb into, a 1938 stock car, and th
 *The Horniman's stuffed walrus.*
 
 A Victorian tea trader's collection, most famous for **a walrus stuffed by taxidermists who had never seen one** and therefore filled it until the skin was smooth; it is now the museum's mascot.
+
+> 🗓️ **The walrus is off view until 5 February 2027.** The Natural History Gallery has been closed for three years. It reopens that day as the Nature Gallery, with the walrus among more than 2,300 objects. Details are on the [Horniman's site](https://www.horniman.ac.uk/event/nature-gallery/).
 
 Beyond the walrus there is a serious anthropology collection, a musical instrument gallery, and sixteen acres of gardens with a bandstand and a view north across the whole city.
 

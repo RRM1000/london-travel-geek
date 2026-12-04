@@ -3,7 +3,7 @@ title: "The Beatles in London: Everything a Fan Can Actually Do"
 seoTitle: "Beatles London 2026: Abbey Road, Tours & Prices"
 description: "The Abbey Road crossing is free. A two-hour Beatles walking tour costs from £20. The rooftop concert plaque went up at 3 Savile Row in 2019. Prices, addresses and a costed Liverpool day trip."
 publishedAt: 2026-09-17
-updatedAt: 2026-10-26
+updatedAt: 2026-12-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -23,7 +23,7 @@ faq:
   - q: "How much does a Beatles walking tour in London cost?"
     a: "From £17 for a two-hour walk through Soho and Mayfair, though that one has only a handful of reviews so far. The best-reviewed option is £20 for a two-hour walk called 'In My Life' with guide Richard Porter, 4.6 from 272 reviews. A pricier £49 version adds Trident Studios, where 'Hey Jude' was recorded, to Abbey Road and Savile Row."
   - q: "Can you go inside 3 Savile Row, where the Beatles played their last gig?"
-    a: "No. It's private premises, and Apple Corps' recording studio there closed in 1975. A blue plaque went up on the façade on 5 April 2019, with Westminster Council's permission, marking the rooftop concert of 30 January 1969, the band's last live performance. You view it from the pavement."
+    a: "No. It's private premises, and Apple Corps' recording studio there closed in 1975. A blue plaque went up on the façade on 5 April 2019, with Westminster Council's permission, marking the rooftop concert of 30 January 1969, the band's last live performance. You view it from the pavement. Westminster approved plans on 24 November 2026 to open the building as a Beatles exhibition in 2027."
   - q: "Is the Beatles Store on Baker Street run by Apple Corps?"
     a: "No. It's an independent shop, Come Together Ltd, unaffiliated with the band's company. It's at 231/233 Baker Street, open daily 10am to 6.30pm, a minute from the Tube station, and it does carry a large range of Beatles merchandise."
   - q: "What's the best way to get from London to Liverpool for the Cavern Club and the Beatles Story?"
@@ -108,6 +108,8 @@ The **Official Abbey Road Shop** is on site, open **Monday to Saturday, 9.30am�
 **3 Savile Row, Mayfair.** On **30 January 1969**, the Beatles played their **last live performance** on the roof of this building, then the headquarters of their own Apple Corps and Apple Studio. The studio closed in May 1975, and the building today is private.
 
 A **blue plaque** was mounted on the façade on **5 April 2019**, the concert's 50th-anniversary year.
+
+**It is due to become an attraction in 2027.** Westminster City Council's planning committee approved Apple Corps' plans on **24 November 2026** to turn the building into a seven-floor Beatles exhibition, with archive material, a fan store, a recreation of the Let It Be studio in the basement and an experience on the roof. No opening date or ticket price has been announced ([NME](https://www.nme.com/news/music/the-beatles-new-london-3-savile-row-plans-approved-by-council-with-truly-immersive-experience-planned-for-rooftop-3976908)).
 
 ![The Georgian brick and white stucco front of 3 Savile Row, with a round blue plaque mounted between two upper-floor windows](../../assets/articles/beatles-london/3-savile-row-facade.jpg)
 
@@ -209,7 +211,7 @@ Or replace the Liverpool leg with the **£199 packaged day tour**.
 
 **94 Baker Street and Mason's Yard** are not worth a special trip: an office block with a plaque, and a yard where nothing marks the gallery.
 
-**Apple Corps runs no shops, tours or attractions in London.** The Beatles Store, the Cavern Club and the Beatles Story are independent businesses.
+**Apple Corps runs no shops, tours or attractions in London until the 3 Savile Row exhibition opens in 2027.** The Beatles Store, the Cavern Club and the Beatles Story are independent businesses.
 
 ## Continue planning your London trip
 

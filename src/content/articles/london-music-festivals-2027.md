@@ -1,9 +1,9 @@
 ---
 title: "London Music Festivals 2027: Dates, Line-ups and Getting There"
 seoTitle: "London Festivals 2027: Dates, Line-ups, Tickets"
-description: "London festivals 2027 with dates: Field Day, Mighty Hoopla, BST Hyde Park (Bon Jovi, Muse, Raye), Kaleidoscope, All Points East, what is on sale, age rules."
+description: "London festivals 2027 with dates: Field Day, Mighty Hoopla, BST Hyde Park (Bon Jovi, Muse, The Strokes, Raye), Kaleidoscope, All Points East, what is on sale, age rules."
 publishedAt: 2026-06-12
-updatedAt: 2026-11-28
+updatedAt: 2026-12-04
 reviewBy: 2026-12-14
 sites: [london]
 canonicalSite: london
@@ -12,9 +12,9 @@ tags: [festivals, music festivals, BST Hyde Park, All Points East, LIDO, Brockwe
 draft: false
 faq:
   - q: "When are London's music festivals in 2027?"
-    a: "Country to Country at The O2 on 12 to 14 March; GALA in Peckham Rye Park on 28 to 30 May; four in Brockwell Park, Field Day on Saturday 29 May, Cross the Tracks on Sunday 30 May, City Splash on Monday 31 May and Mighty Hoopla on 5 and 6 June; Meltdown at the Southbank Centre on 10 to 20 June, curated by FKA twigs; Hampton Court Palace Festival on 15 to 27 June; Embrace LDN in Finsbury Park on 2 to 4 July; Kaleidoscope at Alexandra Palace on Saturday 10 July; and Rock N Roll Circus in Gunnersbury Park on 22 to 25 July 2027. BST Hyde Park has announced Bon Jovi on Thursday 24 June, Muse on Saturday 26 June and Raye on Saturday 10 July and Sunday 11 July, and All Points East has announced Phoebe Bridgers on Friday 27 August; the rest of both line-ups are still to come. In 2026 BST ran nine shows between 27 June and 12 July, and All Points East ran over two weekends, 21 to 23 and 28 to 30 August."
+    a: "Country to Country at The O2 on 12 to 14 March; GALA in Peckham Rye Park on 28 to 30 May; four in Brockwell Park, Field Day on Saturday 29 May, Cross the Tracks on Sunday 30 May, City Splash on Monday 31 May and Mighty Hoopla on 5 and 6 June; Meltdown at the Southbank Centre on 10 to 20 June, curated by FKA twigs; Hampton Court Palace Festival on 15 to 27 June; Embrace LDN in Finsbury Park on 2 to 4 July; Kaleidoscope at Alexandra Palace on Saturday 10 July; and Rock N Roll Circus in Gunnersbury Park on 22 to 25 July 2027. BST Hyde Park has announced Bon Jovi on Thursday 24 June, Muse on Saturday 26 June, The Strokes on Friday 2 July, Billie Eilish on Saturday 3 July and Raye on Saturday 10 July and Sunday 11 July, and All Points East has announced The Chemical Brothers on Friday 20 August and Phoebe Bridgers on Friday 27 August; the rest of both line-ups are still to come. In 2026 BST ran nine shows between 27 June and 12 July, and All Points East ran over two weekends, 21 to 23 and 28 to 30 August."
   - q: "Can I buy 2027 festival tickets yet?"
-    a: "For some. Reading (26 to 29 August 2027) is on sale from £296 for a weekend without camping, with a £20 deposit. Boomtown (11 to 15 August) starts at £325 with a public transport ticket. Truck's third tier starts at £182 including fees, and Cambridge Folk Festival's full festival ticket starts at £170. BST Hyde Park's Bon Jovi (24 June) and Muse (26 June) shows are on sale, and Raye's first show (10 July) has sold out, with an extra date on 11 July on sale soon; BST and All Points East prices move with demand, so read the current figure on each show's page. Mighty Hoopla went on general sale on 3 November, with £20 deposits, and Hampton Court Palace Festival's first four concerts are on sale. All three days of Embrace LDN in Finsbury Park have sold out."
+    a: "For some. Reading (26 to 29 August 2027) is on sale from £296 for a weekend without camping, with a £20 deposit. Boomtown (11 to 15 August) starts at £325 with a public transport ticket. Truck's third tier starts at £182 including fees, and Cambridge Folk Festival's full festival ticket starts at £170. BST Hyde Park's Bon Jovi (24 June), Muse (26 June) and The Strokes (2 July, general sale from 10am on 4 December 2026) shows are on sale, as is Raye's extra date on 11 July, while Raye's first show (10 July) has sold out and Billie Eilish (3 July) has sold out apart from a few Great Oak Roof Garden tickets; BST and All Points East prices move with demand, so read the current figure on each show's page. Mighty Hoopla went on general sale on 3 November, with £20 deposits, and Hampton Court Palace Festival's first four concerts are on sale. All three days of Embrace LDN in Finsbury Park have sold out."
   - q: "Which London festivals can children go to?"
     a: "Cross the Tracks and City Splash are all ages; at City Splash under-18s need an adult over 26, and child tickets were £20 for under-10s in 2026. BST Hyde Park sells Child + Guardian tickets for ages 2 to 9, and under-2s go free. Kaleidoscope at Alexandra Palace has child tickets for 5 to 15s and lets parents leave and come back between 4pm and 8.30pm. All Points East set its age limit show by show in 2026, from 12+ to 16+. Field Day, Mighty Hoopla, Junction 2, Boomtown and Lovebox are 18+."
   - q: "What can I take into BST Hyde Park or All Points East?"
@@ -25,7 +25,7 @@ heroImage: "../../assets/articles/london-music-festivals-2027/all-points-east-ju
 heroImageAlt: "Jungle on the main stage at All Points East in Victoria Park at night, white light beams over a packed crowd"
 ---
 
-> 💡 **The Short Version:** These London festivals have **2027 dates**: **Country to Country** at The O2 (12–14 March); **GALA** in Peckham Rye Park (28–30 May); four in **Brockwell Park** around the late May bank holiday, **Field Day** (29 May), **Cross the Tracks** (30 May), **City Splash** (31 May) and **Mighty Hoopla** (5–6 June); **Meltdown** at the Southbank Centre (10–20 June, curated by FKA twigs); **Hampton Court Palace Festival** (15–27 June); **Embrace LDN** in Finsbury Park (2–4 July, sold out); **Kaleidoscope** at Alexandra Palace (10 July); and **Rock N Roll Circus** in Gunnersbury Park (22–25 July). **BST Hyde Park** has announced **Bon Jovi** (24 June), **Muse** (26 June) and **Raye** (10 and 11 July), and **All Points East** has announced **Phoebe Bridgers** (27 August); the rest of both line-ups are still to come. Within a train ride, **Reading** (26–29 August), **Boomtown** (11–15 August), **Love Supreme** (2–4 July), **Henley** (7–11 July) and **Cambridge Folk Festival** (ends 1 August) have set their dates, and several are already on sale. Still to come in 2026: the **EFG London Jazz Festival** (until 22 November).
+> 💡 **The Short Version:** These London festivals have **2027 dates**: **Country to Country** at The O2 (12–14 March); **GALA** in Peckham Rye Park (28–30 May); four in **Brockwell Park** around the late May bank holiday, **Field Day** (29 May), **Cross the Tracks** (30 May), **City Splash** (31 May) and **Mighty Hoopla** (5–6 June); **Meltdown** at the Southbank Centre (10–20 June, curated by FKA twigs); **Hampton Court Palace Festival** (15–27 June); **Embrace LDN** in Finsbury Park (2–4 July, sold out); **Kaleidoscope** at Alexandra Palace (10 July); and **Rock N Roll Circus** in Gunnersbury Park (22–25 July). **BST Hyde Park** has announced **Bon Jovi** (24 June), **Muse** (26 June), **The Strokes** (2 July), **Billie Eilish** (3 July) and **Raye** (10 and 11 July), and **All Points East** has announced **The Chemical Brothers** (20 August) and **Phoebe Bridgers** (27 August); the rest of both line-ups are still to come. Within a train ride, **Reading** (26–29 August), **Boomtown** (11–15 August), **Love Supreme** (2–4 July), **Henley** (7–11 July) and **Cambridge Folk Festival** (ends 1 August) have set their dates, and several are already on sale. Still to come in 2026: the **EFG London Jazz Festival** (until 22 November).
 
 Looking for 2027 stadium and arena concerts rather than festivals? See [London Concerts 2027](/articles/london-concerts-2027/). If the food is the draw, see [London food festivals 2027](/articles/london-food-festivals-2027/).
 
@@ -41,7 +41,7 @@ Looking for 2027 stadium and arena concerts rather than festivals? See [London C
 | Mighty Hoopla | Brockwell Park, SE24 | **5–6 June** | 30–31 May |
 | Meltdown | Southbank Centre | **10–20 June** | 11–21 June |
 | Hampton Court Palace Festival | Hampton Court Palace | **15–27 June** | 10–20 June |
-| BST Hyde Park | Hyde Park | **24 June** (Bon Jovi), **26 June** (Muse), **3 July** (Billie Eilish) and **10 and 11 July** (Raye); rest not yet announced | 27 June – 12 July |
+| BST Hyde Park | Hyde Park | **24 June** (Bon Jovi), **26 June** (Muse), **2 July** (The Strokes), **3 July** (Billie Eilish) and **10 and 11 July** (Raye); rest not yet announced | 27 June – 12 July |
 | Embrace LDN | Finsbury Park | **2–4 July**, sold out | First edition |
 | Kaleidoscope | Alexandra Palace Park | **10 July** | 11 July |
 | Wireless | Not yet announced | Not yet announced | — |
@@ -49,7 +49,7 @@ Looking for 2027 stadium and arena concerts rather than festivals? See [London C
 | Rock N Roll Circus | Gunnersbury Park | **22–25 July** | First London edition |
 | Junction 2 | Boston Manor Park | Summer, dates not yet announced | 25–26 July and 2 August |
 | BBC Proms | Royal Albert Hall | Not yet announced | 17 July – 12 September |
-| All Points East | Victoria Park | **27 August** (Phoebe Bridgers); rest not yet announced | 21–23 and 28–30 August |
+| All Points East | Victoria Park | **20 August** (The Chemical Brothers) and **27 August** (Phoebe Bridgers); rest not yet announced | 21–23 and 28–30 August |
 | LIDO | Lido Field, Victoria Park | Not yet announced | 31 August |
 | The Great Escape | Brighton | **From 12 May** | May |
 | Love Supreme | Glynde, East Sussex | **2–4 July** | 3–5 July |
@@ -73,7 +73,7 @@ Looking for 2027 stadium and arena concerts rather than festivals? See [London C
 
 ### Field Day, Brockwell Park
 
-**Saturday 29 May 2027.** [Field Day](https://www.fielddayfestivals.com/) is electronic and dance music. The 2026 edition, on 23 May, included **Joy Orbison**, **Floating Points (live)**, **Honey Dijon**, **Andy C** playing a jungle set and **MJ Cole (live)**. **18+ only**, with ID checked at the gate. In 2026 it ran 12pm to 10.30pm, with last entry at 8pm. The site takes sign-ups for the next ticket release. [Tickets on Skiddle](https://www.skiddle.com/festivals/field-day/).
+**Saturday 29 May 2027.** [Field Day](https://www.fielddayfestivals.com/) is electronic and dance music. **Overmono** (live) and **fakemink** are the first 2027 names. The 2026 edition, on 23 May, included **Joy Orbison**, **Floating Points (live)**, **Honey Dijon**, **Andy C** playing a jungle set and **MJ Cole (live)**. **18+ only**, with ID checked at the gate. In 2026 it ran 12pm to 10.30pm, with last entry at 8pm. General admission is £54.95 to £98.45, depending on tier. [Tickets on Skiddle](https://www.skiddle.com/festivals/field-day/).
 
 ### Cross the Tracks, Brockwell Park
 
@@ -115,7 +115,7 @@ Looking for 2027 stadium and arena concerts rather than festivals? See [London C
 
 *The Great Oak Stage, Hyde Park.*
 
-**Thursday 24 June 2027: Bon Jovi, on sale. Saturday 26 June 2027: Muse, on sale. Saturday 3 July 2027: Billie Eilish, BST presale opened at 10am on Tuesday 24 November 2026 and general sale is at 10am on Thursday 26 November. Saturday 10 July 2027: Raye, sold out. Sunday 11 July 2027: Raye, extra date, on sale soon.** [American Express presents BST Hyde Park](https://www.bst-hydepark.com/) is a run of one-headliner days on the Great Oak Stage. [Muse](https://www.bst-hydepark.com/events/muse-sat-26-june) play with Nothing But Thieves and CHVRCHES. [Raye](https://www.bst-hydepark.com/events/raye-sat-10-july), who won the 2026 Mercury Prize, plays her first BST show with special guest **Sienna Spiro**. Prices move with demand, so read the figure on each show's page. The rest of the 2027 line-up is still to come. In 2026 there were nine shows over three weekends, **27 June to 12 July**: **Garth Brooks** (65,000 people, his first UK show in almost 30 years), **ATEEZ**, **Maroon 5**, **Mumford & Sons**, **Duran Duran**, **Pitbull**, and **Lewis Capaldi** on two nights. Between the weekends, BST's **Open House** fills the site with free events.
+**Thursday 24 June 2027: Bon Jovi, on sale. Saturday 26 June 2027: Muse, on sale. Friday 2 July 2027: The Strokes, general sale from 10am on Friday 4 December 2026. Saturday 3 July 2027: Billie Eilish, sold out apart from a few Great Oak Roof Garden tickets, with a waitlist. Saturday 10 July 2027: Raye, sold out. Sunday 11 July 2027: Raye, extra date, on sale.** [American Express presents BST Hyde Park](https://www.bst-hydepark.com/) is a run of one-headliner days on the Great Oak Stage. [Muse](https://www.bst-hydepark.com/events/muse-sat-26-june) play with Nothing But Thieves and CHVRCHES. [Raye](https://www.bst-hydepark.com/events/raye-sat-10-july), who won the 2026 Mercury Prize, plays her first BST show with special guest **Sienna Spiro**. Prices move with demand, so read the figure on each show's page. The rest of the 2027 line-up is still to come. In 2026 there were nine shows over three weekends, **27 June to 12 July**: **Garth Brooks** (65,000 people, his first UK show in almost 30 years), **ATEEZ**, **Maroon 5**, **Mumford & Sons**, **Duran Duran**, **Pitbull**, and **Lewis Capaldi** on two nights. Between the weekends, BST's **Open House** fills the site with free events.
 
 Every show is **standing only**. You can bring one bag no bigger than A4 and no chairs, and apart from an unopened bottle of water of up to 500ml, no food or drink. The bars and food stalls are cashless. Children aged **2 to 9** come in on a Child + Guardian ticket, sold as a pair, and **under-2s are free**. Shows finish by **10.30pm**, or **10pm on Sundays**. The stations are Hyde Park Corner, Knightsbridge, Green Park and Bond Street (Elizabeth line). Check for Piccadilly line closures before you go; in 2026 the whole line shut on the first weekend, closing Hyde Park Corner and Knightsbridge.
 
@@ -137,7 +137,7 @@ Every show is **standing only**. You can bring one bag no bigger than A4 and no 
 
 ### Rock N Roll Circus, Gunnersbury Park
 
-**Thursday 22 – Sunday 25 July 2027, on sale.** [Rock N Roll Circus](https://rocknrollcircus.co.uk/london) puts bands and circus acts on the same bill in a big top, and comes to London for the first time in 2027. **Madness** headline Saturday 24 July, with **Fat Freddy's Drop**, **Big Special**, **The Wailers** and **Hollie Cook**; the Thursday, Friday and Sunday line-ups are still to come. Acton Town (District and Piccadilly lines) is the nearest Tube station.
+**Thursday 22 – Sunday 25 July 2027, on sale.** [Rock N Roll Circus](https://rocknrollcircus.co.uk/london) puts bands and circus acts on the same bill in a big top, and comes to London for the first time in 2027. **Royal Blood** headline Friday 23 July and **Madness** headline Saturday 24 July, with **Fat Freddy's Drop**, **Big Special**, **The Wailers** and **Hollie Cook**; the Thursday and Sunday headliners are still to be announced. Acton Town (District and Piccadilly lines) is the nearest Tube station.
 
 ### Junction 2, Boston Manor Park
 
@@ -157,7 +157,7 @@ Every show is **standing only**. You can bring one bag no bigger than A4 and no 
 
 *All Points East, Victoria Park.*
 
-**Late August. First 2027 day: Friday 27 August.** [All Points East](https://www.allpointseastfestival.com/) runs headline days in Victoria Park, with a free programme, In The Neighbourhood, in the week between. **Phoebe Bridgers** headlines on 27 August with Caroline Polachek, Kelsey Lu, Danielle Ponder and jasmine.4.t. Tickets are on sale on the [festival's site](https://www.allpointseastfestival.com/tickets/): general admission, Primary Entry and VIP Garden tickets are listed there, and prices move with demand. The rest of the 2027 line-up is still to come. In 2026 it ran six days over two weekends: **Jorja Smith + Tems** (21 August), **Lorde** (22 August), **Outbreak Fest** with Deftones and IDLES (23 August), **Tyler, The Creator** (28 and 29 August) and **Twenty One Pilots** (30 August).
+**Late August. First 2027 days: Friday 20 and Friday 27 August.** [All Points East](https://www.allpointseastfestival.com/) runs headline days in Victoria Park, with a free programme, In The Neighbourhood, in the week between. **The Chemical Brothers** headline on 20 August with The Streets, The Avalanches and Kelly Lee Owens; general admission starts at £74.95 plus booking fee. **Phoebe Bridgers** headlines on 27 August with Caroline Polachek, Kelsey Lu, Danielle Ponder and jasmine.4.t. Tickets are on sale on the [festival's site](https://www.allpointseastfestival.com/tickets/): general admission, Primary Entry and VIP Garden tickets are listed there, and prices move with demand. The rest of the 2027 line-up is still to come. In 2026 it ran six days over two weekends: **Jorja Smith + Tems** (21 August), **Lorde** (22 August), **Outbreak Fest** with Deftones and IDLES (23 August), **Tyler, The Creator** (28 and 29 August) and **Twenty One Pilots** (30 August).
 
 **Age limits change by day.** In 2026 they ran from **12+** at Twenty One Pilots to **16+** for Lorde and Tyler, The Creator, with under-18s accompanied by an adult. Gates opened at 2pm on most days and closed at 8.30pm. You can bring one A4 bag, no chairs, and no food or drink apart from an empty reusable bottle or unopened water of up to 500ml. There's no cloakroom and the site is cashless. Stations and the Night Tube are under [getting home late](#getting-home-late) below. [Tickets on Skiddle](https://www.skiddle.com/festivals/all-points-east/).
 
@@ -256,4 +256,4 @@ Each of these has a station about **90 minutes or less by train from central Lon
 - 🌤️ **[The Best Time to Visit London](/articles/best-time-to-visit-london/)**
 - 🏨 **[Best Areas to Stay in London](/articles/best-areas-to-stay-in-london/)**
 
-*Dates and prices as at 9 November 2026, BST Hyde Park as at 19 November 2026. Festivals change prices by ticket tier, so check the booking page.*
+*Dates and prices as at 9 November 2026, BST Hyde Park, All Points East and Field Day as at 4 December 2026. Festivals change prices by ticket tier, so check the booking page.*

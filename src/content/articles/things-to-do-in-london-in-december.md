@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-11-30
+updatedAt: 2026-12-04
 reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
@@ -45,7 +45,7 @@ The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and car
 | Wed 2 Dec | Spurs v Fulham, Chelsea v Crystal Palace and Brentford v Arsenal, 8pm | Ticketed |
 | Thu 3 Dec | Trafalgar Square tree lit; Royal Ballet's Nutcracker opens; Kew adults-only evening | Tree free |
 | Fri 4 Dec | Bayeux Late at the British Museum; Hampton Court Festive Fayre starts | Late free |
-| Sat 5 Dec | Regent Street traffic-free all day (Festive Mile); Spurs v Arsenal; London Palladium panto opens; England Women v Ukraine at Wembley, 5.30pm | Street free; rest ticketed |
+| Sat 5 Dec | Regent Street traffic-free, events 2pm to 9pm (Festive Mile); Spurs v Arsenal; London Palladium panto opens; England Women v Ukraine at Wembley, 5.30pm | Street free; rest ticketed |
 | Wed 9 Dec | Alexandra Palace Festive Skate opens | Ticketed |
 | Thu 10 Dec | Carols by Candlelight at the Tower; A Celebration of Christmas at St Paul's | £30; paid |
 | Fri 11 Dec | PDC World Darts begins at Alexandra Palace | Ticketed |
@@ -158,7 +158,7 @@ These open in November and run into the new year or spring.
 
 ### The London Museum at Smithfield
 
-**The London Museum's new home in Smithfield's Victorian General Market opens its permanent galleries on Saturday 28 November, and they are free.** December is its first full month, and free tickets for 28 November to 31 December can be [booked on the museum's site](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/); walk-ups are welcome. It is open 10am to 6pm Sunday to Thursday and 10am to 11pm on Fridays and Saturdays. Inside are the Cheapside Hoard of Elizabethan and Jacobean jewellery, the Lord Mayor's Coach and a six-metre window onto the Thameslink line. The temporary exhibition space in the Poultry Market opens in 2028.
+**The London Museum's new home in Smithfield's Victorian General Market opened its permanent galleries on Saturday 28 November 2026, and they are free.** December is its first full month, and free tickets for 28 November to 31 December can be [booked on the museum's site](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/); walk-ups are welcome. It is open 10am to 6pm Sunday to Thursday and 10am to 11pm on Fridays and Saturdays. Inside are the Cheapside Hoard of Elizabethan and Jacobean jewellery, the Lord Mayor's Coach and a six-metre window onto the Thameslink line. The temporary exhibition space in the Poultry Market opens in 2028.
 
 ### The Royal Observatory, Greenwich
 

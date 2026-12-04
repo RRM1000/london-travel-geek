@@ -3,8 +3,8 @@ title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
-updatedAt: 2026-11-28
-reviewBy: 2026-11-30
+updatedAt: 2026-12-04
+reviewBy: 2026-12-06
 sites:
   - london
 canonicalSite: london
@@ -91,7 +91,7 @@ Oxford Street's lights went on on Monday 9 November 2026. It is traffic-free fro
 | **Chelsea** | King's Road part-pedestrianised for a festival day; Sloane Street's lights run the length of the boulevard |
 | **Canary Wharf** | No switch-on ceremony — the whole estate becomes a themed winter village from October (its ice rink is taking a break for 2026) |
 
-**Trafalgar Square's tree is the one fixed date**: the lighting ceremony is **Thursday 3 December 2026**. It's a Norway spruce from the City of Oslo, dressed only in vertical strings of white lights, not baubles.
+**Trafalgar Square's tree** was lit on **Thursday 3 December 2026** and stays until just before Twelfth Night. It's a Norway spruce from the City of Oslo, dressed only in vertical strings of white lights, not baubles.
 
 TfL periodically closes Oxford Circus station's entrances when crowds build on Saturday evenings in December; Bond Street and Tottenham Court Road are the backups.
 
@@ -135,7 +135,7 @@ Oxford Street, Regent Street and Knightsbridge carry the best lights and the mos
 
 ### The cheap way: on foot
 
-**Oxford Street between Orchard Street and Great Portland Street has been closed to all traffic, buses included, since 26 October 2026**, so its lights are a free walk of nearly a kilometre, from Selfridges past Oxford Circus to Great Portland Street. Carry on down Regent Street and you have the two biggest displays for nothing. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the closure and the shops.
+**Oxford Street between Orchard Street and Great Portland Street has been closed to all traffic, buses included, since 26 October 2026**, so its lights are a free walk of nearly a kilometre, from Selfridges past Oxford Circus to Great Portland Street. Carry on down Regent Street and you have the two biggest displays for nothing; on **Saturday 5 December 2026** Regent Street is also closed to traffic for its Festive Mile, with events from **2pm to 9pm** ([Regent Street](https://www.regentstreetonline.com/news/regent-street-festive-mile)). Our [Oxford Street guide](/articles/oxford-street-guide/) covers the closure and the shops.
 
 ### The tour: a decorated vintage Routemaster
 
@@ -329,7 +329,7 @@ Almost nothing opens on 25 December, no transport runs, and what does open is a 
 
 ## Good to know
 
-**TfL runs no services at all on Christmas Day** ([TfL](https://tfl.gov.uk/christmas-travel)) — no Tube, buses, Overground, DLR, Elizabeth line, trams or river boats. The only transport running is taxis and private hire, Santander Cycles, rental e-scooters in some boroughs, coaches, Dial-a-Ride for registered members and a few bus routes run by other operators. **On New Year's Eve most TfL services run through the night**, with some central stations closed or exit-only at short notice to prevent overcrowding and some central buses on diversion. The Congestion Charge does not apply from Christmas Day to Friday 1 January 2027. **Boxing Day is reduced, not closed** — Tube and buses typically run to a Sunday timetable from around 7am, with the Elizabeth line historically closed altogether. Check [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel) for the exact 2026 detail; TfL lists planned closures over the period on the Central, District, Hammersmith & City, Elizabeth, Mildmay, Suffragette and Windrush lines.
+**TfL runs no services at all on Christmas Day** ([TfL](https://tfl.gov.uk/christmas-travel)) — no Tube, buses, Overground, DLR, Elizabeth line, trams or river boats. The only transport running is taxis and private hire, Santander Cycles, rental e-scooters in some boroughs, coaches, Dial-a-Ride for registered members and a few bus routes run by other operators. **On New Year's Eve most TfL services run through the night**, with some central stations closed or exit-only at short notice to prevent overcrowding and some central buses on diversion. The Congestion Charge does not apply from Christmas Day to Friday 1 January 2027. **Boxing Day is reduced, not closed** — Tube and buses typically run to a Sunday timetable from around 7am, with the Elizabeth line historically closed altogether. Check [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel) for the exact 2026 detail; TfL lists planned closures over the period on the Central, District, Hammersmith & City, Piccadilly, Elizabeth, Mildmay, Suffragette, Weaver and Windrush lines.
 
 **RMT Tube drivers strike for 24 hours from noon on Thursday 17 December and Saturday 19 December 2026** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)), with five more dates in January and February 2027. Check TfL Go before you travel on those days.
 

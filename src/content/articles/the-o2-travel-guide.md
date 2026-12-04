@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:1_-_panoramio_(42).jpg
 heroImageLicense: "CC BY 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 publishedAt: 2026-06-07
-updatedAt: 2026-11-15
-reviewBy: 2027-01-04
+updatedAt: 2026-12-04
+reviewBy: 2026-12-05
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -234,6 +234,8 @@ The **Design District**, 16 low-rise studio buildings by eight architects, sits 
 **Pet Shop Boys play The O2 arena on Friday 9 and Saturday 10 July 2027** in *Dreamworld MAX: The Greatest Hits Live*, with Saint Etienne and Boy Harsher as guests on both nights, as part of the arena's 20th anniversary. General sale is at **10am on Friday 13 November 2026**, after presales at 10am on Wednesday 11 November, and the links are on the [band's site](https://www.petshopboys.co.uk/).
 
 **alt-J play The O2 arena on Wednesday 14 July 2027** on their *Then Again* tour, ten years after their 2017 headline show there; doors open at 6.30pm. **KPop Demon Hunters: Golden World Tour** follows on **Friday 22 and Saturday 23 October 2027**: the Netflix film's animated girl group HUNTR/X on stage with live performers and stunts, with an evening show on the Friday and a matinee and an evening show on the Saturday. Both went on general sale at **10am on Friday 20 November 2026** through AXS, from The O2's [alt-J](https://www.theo2.co.uk/events/detail/alt-j-2027) and [KPop Demon Hunters](https://www.theo2.co.uk/events/detail/kpop-demon-hunters) pages.
+
+**Backstreet Boys play The O2 arena on ten nights between Tuesday 8 and Sunday 20 June 2027** (8, 9, 11, 12, 13, 15, 16, 18, 19 and 20 June) in *Into the Millennium - Homecoming: Live in London*, with 19 and 20 June added as extra dates. General sale is at **12pm on Friday 4 December 2026** through AXS, from The O2's [Backstreet Boys page](https://www.theo2.co.uk/events/detail/backstreet-boys-2027). Under-14s are not permitted on the standing floor.
 
 **Outlet Shopping at The O2** wraps around the dome with over 60 discount and outlet stores, on its own hours separate from the arena's.
 

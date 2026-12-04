@@ -3,7 +3,7 @@ title: "Soho Guide: Chinatown, Carnaby Street and After Dark"
 seoTitle: "Soho Guide: Chinatown, Carnaby Street & Nightlife"
 description: "Soho is two places depending on when you arrive: a working media district with quiet streets and good coffee by day, a crowded nightlife district after six. Chinatown, Carnaby Street, Old Compton Street and where to eat late."
 publishedAt: 2026-08-03
-updatedAt: 2026-11-09
+updatedAt: 2026-12-04
 reviewBy: 2027-01-04
 sites:
   - london
@@ -149,6 +149,8 @@ Broadwick Street has the **John Snow pump replica**, marking where Snow traced t
 North–south restaurant streets running parallel through the middle of Soho.
 
 **Ronnie Scott's** has been on Frith Street since 1965: two sets a night, booked well ahead. **Bar Italia**, directly across the street, has been open since 1949 and trades nearly around the clock. The private members' clubs are on Dean Street and Greek Street, unmarked and not for walking into; our [members' clubs guide](/articles/private-members-clubs-london/) covers what the Groucho and Soho House cost to join and which Soho House bedrooms take non-members.
+
+**St Moritz**, the Swiss-themed basement club on Wardour Street that has run since 1960, closed after its owner died in March 2026 and soft-launched again on 4 December 2026 under a new owner, [Ali Asku](https://www.timeout.com/london/news/st-moritz-soho-nightclub-reopening-120326). The club keeps its own entrance; a restaurant called Meyhane runs alongside it as a separate venue.
 
 **Book ahead.** These two streets fill from about 7pm and tables go days in advance, particularly at weekends.
 

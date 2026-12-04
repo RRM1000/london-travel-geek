@@ -3,7 +3,7 @@ title: "Notting Hill Area Guide: Portobello Road, Pastel Streets and Carnival"
 seoTitle: "Notting Hill Guide: Portobello Market & Best Streets"
 description: "A complete Notting Hill guide: when Portobello Road Market actually runs, which streets have the pastel houses, where to eat, and how long to spend."
 publishedAt: 2026-08-21
-updatedAt: 2026-11-01
+updatedAt: 2026-12-04
 reviewBy: 2027-01-26
 sites:
   - london
@@ -149,6 +149,8 @@ It crosses Portobello Road about halfway along, which makes it the natural pivot
 North of the Westway, a Portuguese and Moroccan neighbourhood with pastelarias selling custard tarts and a handful of antique dealers, with far fewer visitors.
 
 Fruit and veg and hot food stalls trade Monday to Thursday. The bric-a-brac and furniture stalls run Friday and Saturday, and Friday is Golborne's busiest day.
+
+Jones's Crumpets opened its first permanent café at 44 Golborne Road in December 2026, open Thursday to Sunday, 8am to 4pm. It is mostly grab-and-go, with a few window seats, and serves larger topped crumpets, including one with a warm cheese and Marmite sauce, per [The Upcoming](https://www.theupcoming.co.uk/2026/12/03/joness-crumpets-opens-first-permanent-cafe-in-notting-hill/).
 
 It is ten minutes north of the busy stretch. Westbourne Park is the nearest station.
 

@@ -3,7 +3,7 @@ title: "London Sporting Events 2027: The Big Dates Month by Month, and How to Ge
 seoTitle: "London Sporting Events 2027: Dates and Tickets"
 description: "The big London sporting dates of 2027: Six Nations at Twickenham, the Carabao Cup and FA Cup finals at Wembley, a two-day London Marathon, the Boat Race, Queen's, Wimbledon's 150th Championships and two Ashes Tests, with how each one sells its tickets."
 publishedAt: 2026-11-14
-updatedAt: 2026-11-16
+updatedAt: 2026-12-04
 reviewBy: 2026-12-12
 sites: [london]
 canonicalSite: london
@@ -41,6 +41,7 @@ heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
 |---|---|---|---|
 | Sun 3 Jan | **PDC World Darts Championship** final night; the tournament starts on 11 December 2026 and moves into the Great Hall for the first time | Alexandra Palace | [Alexandra Palace](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/): sold by ballot, which has closed; resale only on See Tickets Fan-to-Fan |
 | Sun 10 to Sun 17 Jan | **The Masters snooker**, the world's top 16 players, in the West Hall | Alexandra Palace | [World Snooker Tour](https://www.wst.tv/tickets/masters-tickets-2027/): on sale |
+| Fri 29 Jan, 20:00 | **London Broncos v Wigan Warriors**, Super League round one, the Broncos' first top-flight match since 2024 | Cherry Red Records Stadium, Wimbledon | [London Broncos](https://www.londonbroncos.com/): sold by the club |
 
 ## February and March
 
@@ -68,6 +69,7 @@ England's other two Six Nations games are away: Ireland on Friday 5 February and
 
 | Date | Event | Venue | Tickets |
 |---|---|---|---|
+| Sat 1 May, 14:00 | **Army v Navy**, the annual match between the services, with the women's match at 16:45 | Allianz Stadium Twickenham | [Allianz Stadium](https://allianzstadiumtwickenham.com/army-v-navy-2027): on sale |
 | Sat 15 May | **Women's FA Cup final** | Wembley Stadium | [The FA](https://www.thefa.com/competitions/the-womens-fa-cup/round-dates): on sale once the finalists are known |
 | Sat 15 May, 16:45 | **England v France**, Women's Six Nations, final round | Allianz Stadium Twickenham | [England Rugby](https://www.englandrugby.com/tickets): on sale from £20 |
 | Sat 22 May | **FA Cup final** | Wembley Stadium | [The FA](https://www.thefa.com/competitions/thefacup/round-dates): on sale once the finalists are known |
@@ -146,4 +148,4 @@ For Wembley, [where to stay near Wembley Stadium](/articles/where-to-stay-near-w
 - ⚽ **[Football Stadium Tours in London](/articles/football-stadium-tours-london/)**: Wembley, Tottenham, Arsenal and the rest on a non-match day
 - 🗓️ **[What's On in London](/whats-on/)**
 
-*Dates and ticket status as at 14 November 2026. Kick-off times and fixtures can move for television, so check the organiser's page before you book.*
+*Dates and ticket status as at 14 November 2026; Army v Navy and the London Broncos as at 4 December 2026. Kick-off times and fixtures can move for television, so check the organiser's page before you book.*

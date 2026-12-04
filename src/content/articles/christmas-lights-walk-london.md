@@ -5,8 +5,8 @@ description: "The 2026 Christmas lights on Oxford Street, Regent Street, Carnaby
 heroImage: "../../assets/articles/christmas-lights-walk-london/regent-street-spirit-bus-23.jpg"
 heroImageAlt: "A Spirit of Christmas angel spanning Regent Street at dusk, with a red number 23 double-decker bus in the road below"
 publishedAt: 2026-09-26
-updatedAt: 2026-11-22
-reviewBy: 2026-12-03
+updatedAt: 2026-12-04
+reviewBy: 2026-12-06
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -39,7 +39,7 @@ The displays run in a line about 5km long from Selfridges to Trafalgar Square, a
 
 It is **about 5km, 70 minutes of walking**, and two to two and a half hours with stops. Start at dusk.
 
-> 💡 **The Short Version:** Start at **Selfridges at about 4.30pm**, when it is dark. **Every street on this walk is lit for 2026 except Trafalgar Square, whose tree goes on on Thursday 3 December**; before that, finish at Covent Garden. **Oxford Street is Harry Potter themed and traffic-free** from Selfridges to Great Portland Street since **26 October 2026**, so its lights are walked from the roadway. **Regent Street is closed to traffic all day on Saturday 5 December** for the Festive Mile. **Go Monday to Wednesday, or on Sunday after 6pm** when the big shops have shut.
+> 💡 **The Short Version:** Start at **Selfridges at about 4.30pm**, when it is dark. **Every stop on this walk is lit for 2026**, including the Trafalgar Square tree, lit on Thursday 3 December. **Oxford Street is Harry Potter themed and traffic-free** from Selfridges to Great Portland Street since **26 October 2026**, so its lights are walked from the roadway. **Regent Street is closed to traffic all day on Saturday 5 December** for the Festive Mile. **Go Monday to Wednesday, or on Sunday after 6pm** when the big shops have shut.
 
 ## The route
 
@@ -159,7 +159,7 @@ Walk back up to Piccadilly Circus and bear left into the curve of Regent Street.
 - **How long they have been here:** Regent Street has put up Christmas lights **every year since 1954**.
 - **When they are on:** on a timer every day from early evening.
 - **When they switched on:** **Thursday 5 November** in 2026, with a traffic-free evening and in-store events; 6 November in 2025 and 7 November in 2024. 2026 is the Spirits' tenth anniversary, and the street has added new details to them.
-- **The Festive Mile:** Regent Street is closed to traffic all day on **Saturday 5 December**, so you can walk the road under the Spirits.
+- **The Festive Mile:** Regent Street is closed to traffic on **Saturday 5 December 2026**, with the street's events running **2pm to 9pm**, so you can walk the road under the Spirits ([Regent Street](https://www.regentstreetonline.com/news/regent-street-festive-mile)).
 - **The photo:** the Crown Estate's own advice is to stand on the pedestrian island in the middle of the street, under a Spirit.
 
 Look left down **Swallow Street** and right along **Glasshouse Street** and into **Quadrant Arcade** as you pass: the Spirits carry on into each of them.
@@ -232,7 +232,7 @@ Every Thursday since 12 November Covent Garden has run **Festive Thursdays**, wi
 
 From the Piazza take King Street and New Row to St Martin's Lane, and follow it south past the Coliseum to Trafalgar Square, about nine minutes. **St Martin's Lane has its own lights**, on from Tuesday 3 November 2026 until 6 January 2027, with a [switch-on event](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november) on the day they were lit.
 
-**The tree is lit at a ceremony on Thursday 3 December 2026.** It is a Norwegian spruce, sent by Oslo every year. It is dressed in the Norwegian way, with **vertical strings of white lights** and no baubles, and stays until just before Twelfth Night.
+**The tree was lit at a ceremony on Thursday 3 December 2026.** It is a Norwegian spruce, sent by Oslo every year. It is dressed in the Norwegian way, with **vertical strings of white lights** and no baubles, and stays until just before Twelfth Night.
 
 **The Christmas market is already open** on the North Terrace in front of the National Gallery: chalets, churros and a Festive Bar. Its dates are in our [Christmas markets guide](/articles/christmas-markets-london/#trafalgar-square-christmas-market).
 
@@ -242,7 +242,6 @@ From the Piazza take King Street and New Row to St Martin's Lane, and follow it 
 
 The free [National Gallery](/articles/national-gallery-guide/) faces the square and is open until 21:00 on Fridays, so a Friday walk can end indoors.
 
-> ⚠️ **Walking before 3 December, there is no tree to see yet.** Finish at Covent Garden instead: Leicester Square station is five minutes west of the Piazza.
 
 ## Also lit, off the route
 
@@ -286,7 +285,7 @@ A 4.30pm start at Selfridges in December puts you at Covent Garden at about 6.30
 
 **The case for Sunday evening.** The big shops on Oxford Street and Regent Street close by 6pm on Sundays. The lights stay on and the pavements thin out. Seven Dials Market is open until 9pm and Bar Cicoria until 9.15pm.
 
-**The one event left is the Trafalgar Square tree lighting on Thursday 3 December**, the most crowded night of the walk's last stop. For the lights, choose another night. **Saturday 5 December** brings the Festive Mile on Regent Street.
+**The one event left is the Festive Mile on Regent Street on Saturday 5 December**, when the street is traffic-free from 2pm to 9pm.
 
 ## Rather ride?
 
