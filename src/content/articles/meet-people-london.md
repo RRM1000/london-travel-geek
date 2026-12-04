@@ -3,7 +3,7 @@ title: "How to Meet People in London: Run Clubs, Language Nights and Dinners wit
 seoTitle: "Meet People in London: Run Clubs, Socials & Meetups"
 description: "Where a solo traveller or newcomer can meet people in London: free run clubs with a pint after, a £2 language exchange, a board-game night for people who come alone, dinners with strangers and a nightly pub crawl, with days, times and prices."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-28
+updatedAt: 2026-12-04
 reviewBy: 2026-12-08
 sites: [london]
 canonicalSite: london
@@ -29,7 +29,7 @@ faq:
     a: "Everything on this page happens in a pub, café, park or climbing wall with other people around. Meet in the public venue rather than getting a lift there, tell someone where you are going, keep your drink with you, and get home on the Tube, Night Tube or a licensed black cab or booked minicab rather than one that stops for you in the street."
 ---
 
-> 💡 **The Short Version:** The easiest way to meet people in London is to pick something that runs every week and is built for people who come alone. **Free:** [London City Runners](#london-city-runners-bermondsey) (Tuesday and Thursday 6.15pm, Bermondsey, a pub after), [London Social Runners](#london-social-runners-south-bank-and-kensington) (Wednesday 7pm, South Bank), [parkrun](#parkrun-every-saturday-at-9am) (Saturday 9am, everywhere) and the [Thursday quiz at Belushi's](#belushis-london-bridge-the-hostel-bar-anyone-can-use). **A few pounds:** a [£2 language exchange](#languages-in-london) and an [£8 board-game meetup](#draughts-waterloo-board-game-meetup). **Booked for you:** [Timeleft](#timeleft-dinners-drinks-and-walks-with-strangers) puts you at a dinner table with strangers. **A big night out:** the [London Pub Crawl](#london-pub-crawl-west-end) leaves Leicester Square at 8pm five nights a week, from £17.50.
+> 💡 **The Short Version:** The easiest way to meet people in London is to pick something that runs every week and is built for people who come alone. **Free:** [London City Runners](#london-city-runners-bermondsey) (Tuesday and Thursday 6.15pm, Bermondsey, a pub after), [London Social Runners](#london-social-runners-south-bank-and-kensington) (Wednesday 7pm, South Bank), [parkrun](#parkrun-every-saturday-at-9am) (Saturday 9am, everywhere) and the [Thursday quiz at Belushi's](#belushis-london-bridge-the-hostel-bar-anyone-can-use). **A few pounds:** a [£2 language exchange](#languages-in-london) and an [£8 board-game meetup](#draughts-waterloo-board-game-meetup). **Booked for you:** [Timeleft](#timeleft-dinners-drinks-and-walks-with-strangers) and [Siena Society](#siena-society-a-thursday-dinner-with-strangers) put you at a dinner table with strangers; Siena's seat is free until 15 January 2027 for anyone on their own this winter. **A big night out:** the [London Pub Crawl](#london-pub-crawl-west-end) leaves Leicester Square at 8pm five nights a week, from £17.50.
 
 *Days, times and prices are each organiser's own, as at 19 November 2026.*
 
@@ -47,6 +47,7 @@ faq:
 | **Thursday** | [London City Runners](#london-city-runners-bermondsey) | Marquis of Wellington, Bermondsey | Free |
 | **Thursday** | [Pub quiz](#belushis-london-bridge-the-hostel-bar-anyone-can-use) | Belushi's, London Bridge | Free |
 | **Thursday** | [Timeleft drinks](#timeleft-dinners-drinks-and-walks-with-strangers) | Soho | Membership + your drinks |
+| **Thursday** | [Siena Society dinner](#siena-society-a-thursday-dinner-with-strangers) | Restaurants across London | £9.99 + your meal; free seat until 15 Jan |
 | **Friday** | [Language exchange](#languages-in-london) | The Catherine Eddowes, Aldgate | £2 |
 | **Saturday** | [parkrun](#parkrun-every-saturday-at-9am) | Parks across London | Free |
 | **Saturday & Sunday** | [Day hikes](#outdooraholics-day-hikes-out-of-london) | Leave from London stations | £31 to £36 with train |
@@ -152,6 +153,14 @@ For a bed with a social bar attached, our [London hostels guide](/articles/best-
 - **Walks**, Sundays at 3pm in Chelsea
 
 **Booking needs a Timeleft membership**, a subscription that covers every event while it is active; the app shows the price before you pay, and you pay for your own meal. Upcoming dates are on [Timeleft's London page](https://timeleft.com/london/).
+
+### Siena Society: a Thursday dinner with strangers
+
+*Restaurants across London · Thursday 7.30pm · £9.99 a seat, plus your own food and drink*
+
+**A dinner club for making friends, where most guests arrive alone.** A short quiz asks your age, your languages and what you like to talk about; Siena seats people of a similar age who share a language, books the restaurant and emails you the address on the Wednesday. You say "Siena" at the door and sit down with the table for about two hours. Afterwards you pick anyone you would like to see again, and if they pick you too and book the same Thursday, you are seated together. The next dinners are on 10 and 17 December 2026 and 7 and 21 January 2027.
+
+**Until 15 January 2027 a seat is free for anyone spending the winter on their own:** email hi@sienasociety.com and Siena replies with a code to book any dinner. You still pay for your meal, and there is no dinner on 24 or 31 December. Booking closes at 23:59 on the Tuesday before each dinner; book on [Siena Society's winter page](https://sienasociety.com/winter).
 
 If you would rather eat alone and talk to the chef, our guide to [eating alone in London](/articles/eating-alone-london/) lists the counters that take one.
 
