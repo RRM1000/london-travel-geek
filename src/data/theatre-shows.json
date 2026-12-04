@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-04",
  "shows": [
   {
    "slug": "a-christmas-carol-2026",
@@ -2072,21 +2072,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "little-wimmin",
-   "name": "Little Wimmin",
-   "venue": "Soho Theatre Walthamstow",
-   "venueSlug": "soho-theatre-walthamstow",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-12-02",
-   "closing": "2026-12-03",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "love",
    "name": "Love",
    "venue": "Almeida Theatre",
@@ -2979,7 +2964,7 @@
    "location": "Off-West End",
    "genre": "Play",
    "popularity": null,
-   "firstPreview": "2026-12-02",
+   "firstPreview": "2026-12-04",
    "pressNight": "2026-12-10",
    "opening": "2026-12-02",
    "closing": "2027-01-23",
