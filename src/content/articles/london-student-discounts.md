@@ -3,7 +3,7 @@ title: "London Student Discounts: Theatre, Cinema, Travel and More"
 seoTitle: "London Student Discounts: Theatre, Cinema & Travel"
 description: "Every student and under-25 discount worth having in London: £5 to £10 theatre seats, £4 cinema tickets, 30% off Travelcards with an 18+ Student Oyster, half-price karaoke and the restaurant offers."
 publishedAt: 2026-11-24
-updatedAt: 2026-11-24
+updatedAt: 2026-12-04
 reviewBy: 2027-01-15
 sites:
   - london
@@ -62,7 +62,7 @@ These are free to join. Each theatre releases the cheap seats for its own shows,
 | [Menier Chocolate Factory](https://www.menierchocolatefactory.com/memberships/) | Under 25 | Choc Chip membership, £20 a year: £25 tickets for any production, booked by phone |
 | [Young Lyric](https://lyric.co.uk/participate/young-lyric/) | 25 and under, living in ten west London boroughs | Two £5 tickets per Main House run at the Lyric Hammersmith |
 
-**The Almeida also stages free performances for 25s and under**, one per production, with a festival of events around it. The next is *Desire Under the Elms* on 3 December 2026 {until=2026-12-03}, then *Three and a Bit* on 18 February, *Love* on 29 April and *Beyond Caring* on 13 May 2027. Sign up to the Almeida's 16-25 emails to hear when tickets are released.
+**The Almeida also stages free performances for 25s and under**, one per production, with a festival of events around it. The next is *Three and a Bit* on 18 February 2027, then *Love* on 29 April and *Beyond Caring* on 13 May 2027. Sign up to the Almeida's 16-25 emails to hear when tickets are released.
 
 ### West End musicals at student prices
 
@@ -91,7 +91,7 @@ Three West End shows run their own schemes as well:
 - **[Into the Woods](https://www.noelcowardtheatre.co.uk/whats-on/into-the-woods):** £25 seats for anyone 29 or under at the Noël Coward Theatre, Monday to Thursday, with photo ID.
 - **[Witness for the Prosecution](https://witnesscountyhall.com/tickets/ticket-information):** £29.50 tickets for under-26s on Thursday matinees and Tuesday to Thursday evenings, until 28 January 2027 {until=2027-01-28}.
 
-**[ABBA Voyage](https://abbavoyage.com/ticketing-information/sixteen-to-twentyfive/) sells £35 Dance Floor tickets to 16 to 25s**, released in batches; the January 2027 dates went on sale on 11 November 2026.
+**[ABBA Voyage](https://abbavoyage.com/ticketing-information/sixteen-to-twentyfive/) sells £35 Dance Floor tickets to 16 to 25s**, general admission and released in batches.
 
 For lotteries, rush tickets and day seats, which anyone can use, see London Theatre Geek's [cheap theatre tickets guide](https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets).
 

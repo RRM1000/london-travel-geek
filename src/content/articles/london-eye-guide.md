@@ -3,7 +3,7 @@ title: "London Eye Ticket Prices, Fast Track and Sunset Timing"
 seoTitle: "London Eye Price: From £29 Online, £39 at the Gate"
 description: "London Eye price: an adult ticket is from £29 online and £39 at the gate, a child from £26. What Fast Track adds, the sunset slot to book and the bundles."
 publishedAt: 2026-09-19
-updatedAt: 2026-11-14
+updatedAt: 2026-12-04
 reviewBy: 2027-01-11
 sites:
   - london
@@ -76,7 +76,7 @@ The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing
 
 Online tickets need a timed entry slot. If you arrive late, staff fit you into the next boarding group, which can mean a long wait on peak afternoons.
 
-**Opening hours:** 10:00 to 20:30 at weekends, in school and bank holidays and from May to September; shorter on winter weekdays, such as 11:00 to 18:00 in early November 2026. Entry stops 30 to 45 minutes before closing. The wheel is closed on 25 December and throughout January for annual maintenance. The [opening hours page](https://www.londoneye.com/plan-your-visit/before-you-visit/opening-hours/) has your date.
+**Opening hours:** 10:00 to 20:30 at weekends, in school and bank holidays and from May to September; shorter on quieter winter weekdays. On Friday 4 December 2026 it opened 10:00 to 20:30. Entry stops 30 to 45 minutes before closing. The wheel is closed on 25 December and throughout January for annual maintenance. The [opening hours page](https://www.londoneye.com/plan-your-visit/before-you-visit/opening-hours/) has your date.
 
 Current dates, slots and entry times:
 

@@ -5,8 +5,8 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-11-19
-reviewBy: 2026-12-15
+updatedAt: 2026-12-04
+reviewBy: 2027-01-02
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -14,7 +14,7 @@ tags: [things to do, London events, January, New Year, seasonal, London experien
 draft: false
 faq:
   - q: "What is on in London in January 2027?"
-    a: "The London New Year's Day Parade is on Friday 1 January, 1pm to 4.30pm, and Hyde Park Winter Wonderland, Christmas at Kew and the World Darts Championship all finish on Sunday 3 January. The Masters snooker is at Alexandra Palace from 10 to 17 January, MimeLondon runs at the Barbican, Southbank Centre, Sadler's Wells East and The Place from 12 January, and London Art Fair is at the Business Design Centre from 19 to 24 January. Official London Theatre's New Year Sale launches on 5 January."
+    a: "The London New Year's Day Parade is on Friday 1 January, 1pm to 4.30pm, and Hyde Park Winter Wonderland, Christmas at Kew and the World Darts Championship all finish on Sunday 3 January. The Masters snooker is at Alexandra Palace from 10 to 17 January, MimeLondon runs at the Barbican, Southbank Centre, Sadler's Wells East and The Place from 12 January, and London Art Fair is at the Business Design Centre from 19 to 24 January. Official London Theatre's New Year Sale launches on 5 January, with tickets on sale from 10am that day."
   - q: "Is the London New Year's Day Parade free to watch?"
     a: "Yes. The organiser says the general public can watch free-standing along Piccadilly, Regent Street, St James's, Pall Mall, Trafalgar Square and Whitehall. It runs from 1pm to 4.30pm on Friday 1 January 2027. Covered grandstand and VIP seats, and a new Fun Zone at Waterloo Place with fold-out chairs, are ticketed through Ticketmaster."
   - q: "When does Winter Wonderland close in 2027?"
@@ -139,7 +139,7 @@ Each show is booked through its own venue, linked from the [MimeLondon site](htt
 
 ### The New Year Sale
 
-**Official London Theatre's New Year Sale launches on 5 January**, with special offers, exclusive ticket prices and dining deals across West End shows. The Society of London Theatre runs it, and the [New Year Sale page](https://officiallondontheatre.com/new-year-sale/) is where the offers appear. Our [London theatre guide](/articles/london-theatre-guide/) covers choosing a show, and [London deals this month](/articles/london-deals-this-month/) has the other theatre, museum, rail and day-trip offers.
+**Official London Theatre's New Year Sale launches on Tuesday 5 January, with tickets on sale from 10am**, with special offers, exclusive ticket prices and dining deals across West End shows. The Society of London Theatre runs it, and the [New Year Sale page](https://officiallondontheatre.com/new-year-sale/) is where the offers appear. Our [London theatre guide](/articles/london-theatre-guide/) covers choosing a show, and [London deals this month](/articles/london-deals-this-month/) has the other theatre, museum, rail and day-trip offers.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="things-to-do-in-london-in-january-west-end-theatre" data-gyg-partner-id="WWP7I0R" data-gyg-q="West End theatre"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

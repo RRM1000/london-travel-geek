@@ -5,7 +5,7 @@ description: "London's sports bars and pubs with screens, ranked by how many ind
 heroImage: "../../assets/articles/best-sports-bars-london/greenwood-victoria.jpg"
 heroImageAlt: "The Greenwood sports pub entrance and terrace under green awnings in Victoria"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-31
 sites: [london]
@@ -93,7 +93,7 @@ Sport London runs six sports pubs with the same set-up: big screens, a fixtures 
 
 *Big Penny Social, Walthamstow.*
 
-A beer hall near Blackhorse Road station with a capacity of 700 and tables bookable for groups of up to 60. The NFL held its official Super Bowl LX party here in February 2026, and it opens Time Out's list for watching the PDC World Darts Championship. The Evening Standard writes of "booming sound" and "a mix of families" on match days.
+A beer hall near Blackhorse Road station with a capacity of 700 and tables bookable for groups of up to 60. The NFL's official Super Bowl LX party was held here in February 2026, and the bar opens Time Out's list for watching the PDC World Darts Championship. The Evening Standard writes of "booming sound" and "a mix of families" on match days.
 
 It closes at 8pm on Sundays, so a Sunday evening kick-off is out; it is open 12pm to 11pm Monday to Thursday and until 1am on Fridays and Saturdays.
 

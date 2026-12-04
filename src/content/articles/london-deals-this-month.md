@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftes
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
-updatedAt: 2026-11-27
-reviewBy: 2026-12-20
+updatedAt: 2026-12-04
+reviewBy: 2027-01-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -89,15 +89,15 @@ The big Christmas pages carry the prices and dates, so this is where to start:
 - **Oxford Street's lights** are a free walk: the stretch from Orchard Street to Great Portland Street has been closed to all traffic since 26 October 2026 ([Oxford Street guide](/articles/oxford-street-guide/)).
 - **[New Year's Eve in London](/articles/new-years-eve-london/)** has the free and ticketed options.
 
-## Sales that ran in January 2026
+## January sales to watch for
 
-These ran in January 2026, on these terms. Watch the operators' sites after Christmas:
+These operators ran a sale in the first weeks of January 2026 and announce the next one close to the date. Their sites carry the terms once it is live:
 
-| Operator | January 2026 |
-| --- | --- |
-| [Thames River Sightseeing](https://thamesriversightseeing.com/blog/london-thames-river-cruise-january-sale-2026/) | 40% off cruises with code TRSJAN40, booked by 31 January 2026 for travel to 31 March |
-| [Thames RIB Experience](https://thamesribexperience.com/january-sale-2026/) | 30% off speedboat trips and gift vouchers, on sale 6 to 19 January 2026 |
-| [Great British Rail Sale](https://www.gov.uk/government/news/all-aboard-for-savings-the-great-british-rail-sale-returns) | Over 50% off many advance and off-peak fares, on sale 6 to 12 January 2026 for travel 13 January to 25 March |
+| Operator | Usual timing | January 2026 terms |
+| --- | --- | --- |
+| [Thames River Sightseeing](https://thamesriversightseeing.com/) | January | 40% off cruises with a promo code, for travel into March. Its current offer is 25% off with code WTRSXMAS25, booked by 31 December 2026 for travel by 30 June 2027 |
+| [Thames RIB Experience](https://thamesribexperience.com/) | The first half of January | 30% off speedboat trips and gift vouchers |
+| [Great British Rail Sale](https://www.gov.uk/government/news/all-aboard-for-savings-the-great-british-rail-sale-returns) | The first half of January | Over 50% off many advance and off-peak fares, for travel from mid-January into late March |
 
 ## Eating out in December 2026
 

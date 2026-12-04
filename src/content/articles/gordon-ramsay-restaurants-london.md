@@ -5,7 +5,7 @@ description: "Every Gordon Ramsay restaurant open in London, from three Michelin
 heroImage: "../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg"
 heroImageAlt: "A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid with white cloths for service"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 reviewBy: 2027-01-05
 lastFullCheck: 2026-12-01
 sites: [london]
@@ -32,7 +32,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Restaurant Gordon Ramsay High** on floor 60 of 22 Bishopsgate (nine sources), which took its first Michelin star in 2026. Twelve counter seats and one menu (Time Out quotes £250 a head), with every sitting at 7pm, Tuesday to Saturday.
-> - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. Lunch is £125 for three courses.
+> - **The three stars:** **Restaurant Gordon Ramsay** in Chelsea, the only three-star. The festive lunch menu is £175 for three courses.
 > - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
 > - **A cheaper lunch:** **Pétrus** has a £65 set lunch, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
@@ -85,7 +85,7 @@ The flagship opened in 1998 and has held three stars since 2001. Order the lobst
 
 *The dining room on Royal Hospital Road.*
 
-The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. **Lunch is £125 for three courses against £190 à la carte**, on menus dated October 2026. It opens Tuesday to Saturday, lunch from noon and dinner from 6pm, takes card payments only, and Chef de Cuisine Kim Ratcharoen runs the kitchen.
+The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. **The festive lunch menu, dated 1 December 2026, is £175 for three courses against £190 à la carte** on the menu dated 8 October 2026. It is open Tuesday to Saturday, lunch from noon and dinner from 6pm, takes card payments only, and Chef de Cuisine Kim Ratcharoen runs the kitchen.
 
 ### Restaurant Gordon Ramsay High, 22 Bishopsgate
 
@@ -268,7 +268,7 @@ Four more branches of the all-day brasserie. The group's **Beef Wellington for t
 | **Pétrus** | Set lunch | £65 | Tuesday to Friday, pre-booked only |
 | **Restaurant 1890** | Lunch | £95 | Saturday only, 12:30pm to 1:30pm |
 | **Savoy Grill** | Pre-theatre menu, November 2026 festive version | £62 for two courses, £68 for three | Monday to Friday, noon to 5:45pm |
-| **Restaurant Gordon Ramsay** | Set lunch | £125, against £190 à la carte | Lunch from noon; card payments only |
+| **Restaurant Gordon Ramsay** | Festive lunch menu | £175, against £190 à la carte | Lunch from noon; card payments only |
 | **Bread Street Kitchen The City or Limehouse** | Beef Wellington for two | £130 | Allow 45 minutes for the kitchen |
 
 ### Street Pizza, St Paul's and Battersea

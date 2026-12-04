@@ -3,8 +3,8 @@ title: "The Best Chain Restaurants in London: Mini-Chains Worth Booking, by Cuis
 seoTitle: "Best Chain Restaurants in London 2026: Where to Eat"
 description: "London's best chain and mini-chain restaurants by cuisine, from Dishoom and Hoppers to Padella and Hawksmoor, with what to order, prices and whether you can walk in."
 publishedAt: 2026-10-31
-updatedAt: 2026-11-09
-reviewBy: 2026-12-02
+updatedAt: 2026-12-04
+reviewBy: 2027-06-04
 sites:
   - london
 canonicalSite: london
@@ -168,7 +168,7 @@ Order the **roti canai**, two pieces of flaky roti served with a kari to dip: dh
 
 *£££ · Covent Garden · 5 min from Covent Garden · book weeks ahead*
 
-Din Tai Fung has four London restaurants: Covent Garden on Henrietta Street, Centre Point on St Giles Square, Canary Wharf in Crossrail Place and the fourth floor of Selfridges. A fifth, at 1 Lewis Cubitt Walk in King's Cross, opens on 1 December 2026.
+Din Tai Fung has four London restaurants: Covent Garden on Henrietta Street, Centre Point on St Giles Square, Canary Wharf in Crossrail Place and the fourth floor of Selfridges. A fifth, at 1 Lewis Cubitt Walk in King's Cross, opened on 1 December 2026.
 
 The main order is the **xiao long bao**, soup dumplings that Din Tai Fung folds by hand with at least 18 pleats; the menu says each passes through six preparation stations over 40 minutes. The pork version comes in fives or tens. Other fillings are crab and pork, truffle and pork, chilli crab and pork, beef and chicken, plus a vegan mushroom and truffle one. Add the **chilli crab and pork buns**, **Taiwanese fried chicken** or **egg fried rice**. More dumplings in the [dim sum guide](/articles/best-dim-sum-london/).
 

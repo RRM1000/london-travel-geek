@@ -5,7 +5,7 @@ description: "Seven of fifteen independent sources name Richmond Park, Kew closi
 heroImage: "../../assets/articles/best-places-autumn-leaves-london/richmond-park-autumn-reflection.jpg"
 heroImageAlt: "A Japanese maple in scarlet and orange reflected in a still pond in Richmond Park"
 publishedAt: 2026-09-16
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-30
 sites: [london]
@@ -273,7 +273,7 @@ Most years the earliest trees turn from September, most of London peaks in Octob
 | **September** | In 2026 the most drought-stressed trees dropped leaves early without full colour, a "false autumn" per Kew. In a normal year the Grass Garden and the first golds and reds are the highlights. |
 | **Late September–early November** | The deer rut runs in Richmond and Bushy Parks. |
 | **October** | Kew says autumn leaves are at their most colourful across the Gardens in October. In 2026 different trees were on very different timetables, so there was no clear peak date. |
-| **Last Sunday of October** | Clocks go back at 2am (25 October in 2026). Daylight shortens at once, and Kew's closing time falls through the winter: 3.15pm from 12 November 2026. |
+| **Last Sunday of October** | Clocks go back at 2am (25 October in 2026). Daylight shortens at once, and Kew's gates shut earlier through the winter: at 3.15pm from 12 November 2026. |
 | **November** | Kew names ginkgo, swamp cypress by the Palm House Pond and American smoke-trees near Victoria Gate as at their strongest in November. |
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-places-autumn-leaves-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
@@ -282,7 +282,7 @@ Most years the earliest trees turn from September, most of London peaks in Octob
 
 - **Check the park's own update before a special trip.** In a year like 2026, with trees on very different timetables, a plan built around "late October" can be a week too late for some species and too early for others.
 - **Weekday mornings are quietest everywhere on this list.** St James's Park's Blue Bridge, the Isabella Plantation and Kynance Mews all draw a weekend photography crowd; at 8am on a weekday they are usually empty.
-- **Plan visits for the middle of the day** once the clocks go back: from 12 November 2026 Kew closes at 3.15pm with last entry at 2.30pm.
+- **Plan visits for the middle of the day** once the clocks go back: from 12 November 2026 Kew's gates shut at 3.15pm, with last entry at 2.30pm.
 
 ## Just outside London
 

@@ -3,8 +3,8 @@ title: "Natural History Museum London: Tickets, Dinosaurs, Route & Tips"
 seoTitle: "Natural History Museum London: Free Tickets & Route"
 description: "How to visit the Natural History Museum: the free entry ticket, which of the three entrances to use, a two-to-three-hour route, cafés, cloakrooms, step-free access and 2026–2027 exhibition prices."
 publishedAt: 2026-10-28
-updatedAt: 2026-11-02
-reviewBy: 2026-12-28
+updatedAt: 2026-12-04
+reviewBy: 2027-02-22
 sites:
   - london
 canonicalSite: london
@@ -39,12 +39,12 @@ faq:
 > - **Three entrances.** Cromwell Road opens into Hintze Hall under the blue whale skeleton, Exhibition Road into Earth Hall and the *Stegosaurus*, and Queen's Gate beside the Dinosaurs gallery. From South Kensington station, the subway tunnel leads to the Subway Gate, a step-free way into the Central Entrance.
 > - **Start with the dinosaurs,** then Hintze Hall, then the escalator through the Earth sculpture to the earthquake simulator.
 > - **Fern,** a full-size bronze *Diplodocus*, stands in the free gardens beside the museum.
-> - **Two paid exhibitions.** **Wildlife Photographer of the Year** runs 16 October 2026 to 11 July 2027 (adults £17–£21). **Jurassic Oceans: Monsters of the Deep** runs to 3 January 2027 (adults £15–£17.50).
+> - **Two paid exhibitions.** **Wildlife Photographer of the Year** runs 16 October 2026 to 11 July 2027 (adults £17–£21). **Jurassic Oceans: Monsters of the Deep** runs to 21 February 2027 (adults £15–£17.50).
 > - **Audio guides are free** on the museum's own site. If you would rather have reserved entry and an audio tour in one booking, <a href="https://www.getyourguide.com/activity/-t1396447?partner_id=WWP7I0R&amp;cmp=natural-history-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells one</a>.
 
 Alfred Waterhouse's terracotta building on Cromwell Road, opened in 1881, was the UK's most visited attraction in 2025, with 7,116,929 visits according to the [Association of Leading Visitor Attractions](https://www.alva.org.uk/details.cfm?p=423). It holds 80 million specimens.
 
-*Prices and opening times as of November 2026.*
+*Prices and hours as of 4 December 2026.*
 
 ---
 
@@ -150,7 +150,7 @@ Temporary exhibitions need their own ticket, booked on the museum's [What's On p
 | Exhibition | Dates | Adult | Child (4–17) | What it covers |
 | --- | --- | ---: | ---: | --- |
 | **[Wildlife Photographer of the Year](https://ticketing.nhm.ac.uk/events/EXH-WPY62)** (62nd) | 16 Oct 2026 – 11 Jul 2027 | £17 / £19 / £21 | £8.50 / £9.50 / £10.50 | 100 images from the competition, from polar landscapes to tropical rainforests. Off-peak (£17) is Tuesday to Thursday in term time; peak (£21) is weekends in school holidays; every other day is £19. Tickets are for a set date and cannot be refunded or exchanged. |
-| **[Jurassic Oceans: Monsters of the Deep](https://ticketing.nhm.ac.uk/events/EXH-JUROC)** | 22 May 2026 – 3 Jan 2027 | £15 / £17.50 | £7.50 / £8.75 | Pliosaurs, ichthyosaurs and mosasaurs, with real fossils. You can touch a mosasaur tooth, shark's skin and fossil poo. Entry is 10:00 to 16:30 daily and the recommended age is 8 and over. Off-peak (£15) is Monday to Friday outside school and bank holidays; weekends, school holidays and bank holidays are £17.50. |
+| **[Jurassic Oceans: Monsters of the Deep](https://ticketing.nhm.ac.uk/events/EXH-JUROC)** | 22 May 2026 – 21 Feb 2027 | £15 / £17.50 | £7.50 / £8.75 | Pliosaurs, ichthyosaurs and mosasaurs, with real fossils. You can touch a mosasaur tooth, shark's skin and fossil poo. Entry is 10:00 to 16:30 daily and the recommended age is 8 and over. Off-peak (£15) is Monday to Friday outside school and bank holidays; weekends, school holidays and bank holidays are £17.50. |
 
 Jobseekers, students and disabled adults pay £13.60, £15.20 or £16.80 for Wildlife Photographer of the Year and £12 or £14 for Jurassic Oceans. A disabled visitor's companion is free, and the free companion ticket is booked in advance with the exhibition ticket. Members enter both exhibitions free.
 
@@ -181,7 +181,7 @@ For a sit-down meal outside, see the restaurants in our [South Kensington area g
 ### Step-free access, wheelchairs and quiet spaces
 
 - **Entrances:** use the Central Entrance (steep ramp) or the Subway Gate from the station tunnel. The East Entrance has steps in its lobby, then a lift to the galleries.
-- **Lifts:** the building has lifts and step-free access to most areas, but some lifts are out of service. As of 2 November 2026, a number of Darwin Centre lifts and the Mammals Hall lift are out of order. The lift status is in the maintenance works section of the [museum's facilities page](https://www.nhm.ac.uk/visit/facilities.html), and it is worth checking before you travel.
+- **Lifts:** the building has lifts and step-free access to most areas, but some lifts are out of service. As of 4 December 2026, a number of Darwin Centre lifts are out of order. The lift status is in the maintenance works section of the [museum's facilities page](https://www.nhm.ac.uk/visit/facilities.html), and it is worth checking before you travel.
 - **Wheelchairs and stools:** manual wheelchairs are free to borrow from the cloakrooms, first come, first served, and cannot be reserved. Folding stools are free from the cloakrooms too.
 - **Fast-track entry:** staff can fast-track entry for anyone with access requirements. They do not ask for ID or proof of disability.
 - **Changing Places:** a Changing Places toilet is on the ground floor. If it is out of order, the Hintze Hall information desk will give you access to a second one in the Nature Activity Centre.

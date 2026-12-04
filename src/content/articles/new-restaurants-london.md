@@ -3,7 +3,8 @@ title: "New Restaurants in London: What Opened in October and November 2026, and
 seoTitle: "New Restaurants in London: December 2026 Openings"
 description: "London's new restaurants, bars and cafés: Tom Booton's Ralphie's, Lenny's New Haven pizza, Dishoom Borough, Wright Brothers Covent Garden, Din Tai Fung King's Cross, and the closures."
 publishedAt: 2026-11-24
-reviewBy: 2026-12-22
+updatedAt: 2026-12-04
+reviewBy: 2026-12-09
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -13,7 +14,7 @@ heroImage: "../../assets/articles/new-restaurants-london/old-compton-street-soho
 heroImageAlt: "Diners at pavement tables under the flower-covered blue awnings of Old Compton Brasserie on Old Compton Street in Soho, early evening"
 faq:
   - q: "What are the new restaurants in London for December 2026?"
-    a: "Din Tai Fung opens its King's Cross dumpling restaurant on 1 December 2026, Homer Lobster brings its Paris lobster rolls to Soho the same day, Caravan opens at the Southbank Centre on 3 December and Big Has opens Liman, a Turkish Cypriot grill, on Green Lanes on 3 December. Santo Cielo's Holborn sandwich shop opens on 8 December and The Hero's Return pub at Battersea Power Station on 16 December."
+    a: "Din Tai Fung opens its King's Cross dumpling restaurant in December 2026, Homer Lobster brings its Paris lobster rolls to Soho the same month, Caravan opened at the Southbank Centre on 3 December and Big Has opens Liman, a Turkish Cypriot grill, on Green Lanes in December. Santo Cielo's Holborn sandwich shop opens on 8 December and The Hero's Return pub at Battersea Power Station on 16 December."
   - q: "Which new London restaurants opened in November 2026?"
     a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
@@ -24,9 +25,9 @@ faq:
 
 **November 2026.** London's new restaurants, bars and cafés from mid-October to the end of November 2026, the openings dated for December and January, and the notable closures. Each entry says what to order and whether you can book.
 
-> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** brings its soup dumplings to King's Cross on 1 December. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
+> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** brings its soup dumplings to King's Cross in December. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
 
-*Opening dates as announced by the restaurants and the trade press up to 24 November 2026. The page is refreshed at the end of each month.*
+*Opening dates as announced by the restaurants and the trade press up to 4 December 2026. The page is refreshed at the end of each month.*
 
 ---
 
@@ -45,8 +46,6 @@ The London Museum opened in Smithfield's old General Market on 28 November, and 
 *Covent Garden · 45 Great Queen Street, WC2B 5AA · Holborn or Covent Garden · opened 28 November 2026 · [book a table](https://www.sevenrooms.com/explore/wrightbrotherscoventgarden/reservations/create/search/)*
 
 The oyster merchants who started in Borough Market 20 years ago have taken over the two-storey former Margot, and have closed their South Kensington restaurant after eleven years. Kevin Gratton, who worked with Mark Hix for years, writes the menu: butter-grilled oysters with black winter truffle, ink-braised cuttlefish with sea aster, fruits de mer platters and a new oyster gelato with olive oil and caviar ([Hot Dinners](https://www.hot-dinners.com/2026110415503/Gastroblog/Latest-news/wright-brothers-opening-in-covent-garden)). For oysters and a glass without a full meal, sit at the scallop-tiled counter bar at the back.
-
-Hot Dinners Club members get 50% off food and a welcome drink at dinner on 30 November and 1 December 2026, through [Hot Dinners' soft-launch offer](https://www.hot-dinners.com/Offers/Hot-Dinners-Restaurant-Offers/wright-brothers-covent-garden-restaurant-offer); the club is a paid membership. {until=2026-12-01}
 
 ### Osteria Panzano, Belgravia
 
@@ -174,11 +173,11 @@ Bubala's fourth restaurant, and its largest, at about 90 seats with 30 more outs
 
 ---
 
-## Opening in late November and December 2026
+## Opened and opening in December 2026
 
 ### The Poet, Smithfield
 
-*Smithfield · House 5, London Museum, General Market, Farringdon Street, EC4A 4AZ · Farringdon · opens 30 November 2026 · [website](https://www.thepoetsmithfield.com/)*
+*Smithfield · House 5, London Museum, General Market, Farringdon Street, EC4A 4AZ · Farringdon · opened 30 November 2026 · [website](https://www.thepoetsmithfield.com/)*
 
 ![A halved Scotch egg with an orange yolk on a small plate beside a glass of beer.](../../assets/articles/new-restaurants-london/the-poet-smithfield.jpg)
 
@@ -188,13 +187,13 @@ The team behind Sune in Hackney (Spencer Large, Honey Spencer and Charlie Sims) 
 
 ### Din Tai Fung, King's Cross
 
-*King's Cross · 1 Lewis Cubitt Walk, N1C 4DL · King's Cross St Pancras · opens 1 December 2026 · [website](https://dintaifung-uk.com/)*
+*King's Cross · 1 Lewis Cubitt Walk, N1C 4DL · King's Cross St Pancras · opens December 2026 · [website](https://dintaifung-uk.com/)*
 
 The Taiwanese dumpling chain, which already has restaurants at Selfridges and Centre Point, seats 180 in the old Babel Beerhouse corner opposite Lightroom, with a terrace. Xiao long bao, soup dumplings filled with crab, pork, chicken or beef, are folded in a small kitchen in front of the diners, and the menu runs on to Shanghainese drunken chicken, noodles and salted egg yolk custard lava buns ([Hot Dinners](https://www.hot-dinners.com/2026090215338/Gastroblog/Latest-news/din-tai-fung-kings-cross-opening-london)). For more dumplings, see [the best dim sum in London](/articles/best-dim-sum-london/).
 
 ### Homer Lobster, Soho
 
-*Soho · 5 D'Arblay Street, W1F 8DL · Oxford Circus or Tottenham Court Road · opens 1 December 2026 · [website](https://homerfoodgroup.com/homer-lobster)*
+*Soho · 5 D'Arblay Street, W1F 8DL · Oxford Circus or Tottenham Court Road · opens December 2026 · [website](https://homerfoodgroup.com/homer-lobster)*
 
 ![Lobster rolls and sandwiches in branded boxes with crisps and a bottle of lemonade.](../../assets/articles/new-restaurants-london/homer-lobster-soho.jpg)
 
@@ -204,13 +203,13 @@ Homer Lobster started in Paris and ran a two-week pop-up on the South Bank in 20
 
 ### Caravan, Southbank Centre
 
-*South Bank · Festival Terrace, Southbank Centre, Belvedere Road, SE1 8XX · Waterloo or Embankment · opens 3 December 2026 · [book a table](https://www.sevenrooms.com/explore/caravansouthbank/reservations/create/search/)*
+*South Bank · Festival Terrace, Southbank Centre, Belvedere Road, SE1 8XX · Waterloo or Embankment · opened 3 December 2026 · [book a table](https://www.sevenrooms.com/explore/caravansouthbank/reservations/create/search/)*
 
-Caravan's eighth London restaurant, in the old Ping Pong space, is its largest, with several dining rooms, two rebuilt railway arches, a cocktail bar, a listening lounge and a terrace ([Hot Dinners](https://www.hot-dinners.com/2026082415315/Gastroblog/Latest-news/caravan-opening-southbank-centre)). The all-day menu is the group's familiar one of small plates, pizzas and bowls, with larger dishes such as a Dingley Dell pork schnitzel with fried egg and a chargrilled lamb Barnsley chop. It is a short walk from the Royal Festival Hall and the National Theatre, and bookings are open from 3 December.
+Caravan's eighth London restaurant, in the old Ping Pong space, is its largest, with several dining rooms, two rebuilt railway arches, a cocktail bar, a listening lounge and a terrace ([Hot Dinners](https://www.hot-dinners.com/2026082415315/Gastroblog/Latest-news/caravan-opening-southbank-centre)). The all-day menu is the group's familiar one of small plates, pizzas and bowls, with larger dishes such as a Dingley Dell pork schnitzel with fried egg and a chargrilled lamb Barnsley chop. It is a short walk from the Royal Festival Hall and the National Theatre, and bookings are open.
 
 ### Liman, Palmers Green
 
-*Palmers Green · 91 Green Lanes, N13 4TD · Palmers Green or Bowes Park · opens 3 December 2026 · [Instagram](https://www.instagram.com/limanlondon/)*
+*Palmers Green · 91 Green Lanes, N13 4TD · Palmers Green or Bowes Park · opens December 2026 · [Instagram](https://www.instagram.com/limanlondon/)*
 
 Hasan Semay, the YouTuber and BBC judge known as Big Has, opens a Turkish Cypriot grill and fry shop with his cousin and uncle on the stretch of Green Lanes where he grew up. A coal-fired mangal and Cypriot-style döner are at the centre of the menu, with kebabs, whole grilled sea bass, sheftalia, the caul-wrapped Cypriot sausage, and Cypriot chips; he aims for a meal under £25 a head ([Hot Dinners](https://www.hot-dinners.com/2026111315524/Gastroblog/Latest-news/big-has-restaurant-green-lanes-london)). Liman sells no alcohol, so bring your own.
 

@@ -5,7 +5,7 @@ description: "Lunar New Year in Chinatown from 6 February, England v France at T
 heroImage: "../../assets/articles/soho-chinatown-walk/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Newport Place in Chinatown, with market-stall canopies below and red-brick buildings behind"
 publishedAt: 2026-11-14
-updatedAt: 2026-11-19
+updatedAt: 2026-12-04
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -155,4 +155,4 @@ One evening pick a day, each at a different venue.
 
 <div data-submit-event></div>
 
-*Updated 19 November 2026.*
+*Updated 4 December 2026.*

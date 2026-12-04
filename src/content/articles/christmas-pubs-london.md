@@ -3,7 +3,7 @@ title: "Christmas Pubs in London: The Decorated Ones, the Fireside Ones and When
 seoTitle: "Christmas Pubs in London: Decorated & Fireside Pubs"
 description: "London's most Christmassy pubs, from the Churchill Arms and its tree-covered front to fireside pubs in Hampstead, Highgate, Richmond, Isleworth, Greenwich and Epping Forest, with Christmas Day prices and booking rules for 2026."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-04
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -36,7 +36,7 @@ faq:
 > - **A fire and an old room:** Hampstead and Highgate, at [the Holly Bush](#the-holly-bush), [the Spaniards Inn](#the-spaniards-inn), [the Flask](#the-flask) and [the Wrestlers](#the-wrestlers).
 > - **Christmas Day lunch:** £76.95 to £225 a head in these pubs, and it must be booked.
 
-*Prices, menus and opening times are each pub's own for Christmas 2026, as at 19 November 2026.*
+*Prices, menus and opening times are each pub's own for Christmas 2026, correct as of 19 November 2026.*
 
 ## Where they are
 
@@ -94,7 +94,7 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *The Salisbury, St Martin's Lane. Photo: [Matej Pintur](https://maps.google.com/maps/contrib/107998361844484663880) on Google Maps.*
 
-**A pub of 1899 with etched mirrors, a horseshoe-shaped bar and art nouveau lamps**, two minutes from Leicester Square station. Greene King, which runs it, switched on its Christmas lights on **14 November 2026**, and St Martin's Lane outside has its own string of street lights for December.
+**A pub of 1899 with etched mirrors, a horseshoe-shaped bar and art nouveau lamps**, two minutes from Leicester Square station. Greene King, the pub's owner, turned on its Christmas lights on **14 November 2026**, and St Martin's Lane outside has its own string of street lights for December.
 
 **Order the Festive Fayre set menu**: two courses £26.45, three £31.45, with a £5 deposit. Its [Christmas page](https://www.greeneking.co.uk/pubs/greater-london/salisbury/christmas) has the menus and the Christmas Day booking. Our [most beautiful pubs guide](/articles/most-beautiful-pubs-london/) has more on the interior.
 

@@ -5,7 +5,7 @@ description: "Fifteen independent sources across 158 wine bars. Which ones the c
 heroImage: "../../assets/articles/best-wine-bars-london/diogenes-the-dog.jpg"
 heroImageAlt: "Floor-to-ceiling wine racks packed with bottles along a bare brick wall at Diogenes the Dog, with a small round table and bar stools on a wooden floor"
 publishedAt: 2026-07-06
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 reviewBy: 2027-01-26
 lastFullCheck: 2026-12-01
 sites: [london]
@@ -121,9 +121,11 @@ The restaurant sits in the warehouse of the importer **Gergovie Wines**, and the
 
 *££ · 41A Farringdon Street, EC4A · Cited by 7 sources*
 
-Wine shop, bar and importer at once.
+Wine shop, bar and importer at once, in the Victorian arches beneath the Holborn Viaduct, a site that served as a wine cellar for more than 150 years. By day the vaults are the importer's office, warehouse and shop; at night they become a candle-lit wine bar. The list changes constantly and mixes the wines it imports from small, mostly organic and low-intervention growers with bottles from other importers, plus a little old Bordeaux, Burgundy, Port and Madeira.
 
-**Book and the table is yours for the whole evening.** Space is always kept for walk-ins, groups of up to 15 can be seated, and bookings for six or more go by email.
+The food is built for the glass: boards of cheese (from Mons) and charcuterie (from Cobble Lane Cured), plus mortadella, duck rillette, sardine pâté and a raclette toastie, with bread from St. John's Bakery.
+
+**Book and the table is yours for the whole evening.** Space is always kept for walk-ins, but it gets busy, especially midweek; groups of up to 15 can be seated, and bookings for six or more go by email.
 
 ### Noble Rot — walk-in bars attached to restaurants
 
@@ -133,7 +135,7 @@ Wine shop, bar and importer at once.
 
 *Noble Rot.*
 
-Three branches, and they are best understood as **wine-led restaurants, not wine bars**: the dining rooms run on bookings. **Bloomsbury and Mayfair both keep dedicated bar spaces that are walk-in only**, so you can drink there without a reservation.
+Three branches, and they are best understood as **wine-led restaurants, not wine bars**: the dining rooms run on bookings, and the Soho branch has no bar at all. **Bloomsbury and Mayfair both keep dedicated bar spaces that are walk-in only**, so you can drink there without a reservation. In Bloomsbury the wine bar is the front room of a Lamb's Conduit Street townhouse, open for drinks from noon to 11pm Monday to Saturday and closed on Sundays, with a bar food menu from 4pm to 9.30pm and a terrace that is also walk-in only. Mayfair's two bars and part of its terrace keep space back for walk-ins too, and dogs are welcome in the bars and on the terraces at both.
 
 ### Half Cut Market — restaurant, wine bar and shop on York Way
 
@@ -155,7 +157,7 @@ Two halves: a bistrot à vin serving modern Franco-European food, and a *cave à
 
 *£–££ · 2–4 Tottenham Road, Dalston, N1 4BZ · Cited by 5 sources*
 
-**No reservations**: its own advice is to rock up early. It spills out onto the street when the weather allows. Star Wine List records that bottles are sold at retail prices as well as for drinking on site.
+A candlelit room of mismatched vintage wooden furniture, where groups of friends sit or lean with a glass, and a dog-friendly neighbourhood bar from the founder of Natty Boy Wines. **Order from the chalkboard**, which describes each wine in plain terms, a "summery white" or an "easy red", so nobody needs the vocabulary; bar snacks sit alongside. **No reservations**: its own advice is to rock up early, and it spills out onto the street when the weather allows. Star Wine List records that bottles are sold at retail prices as well as for drinking on site. Time Out also points to Sidepiece, a 15-seat restaurant next door.
 
 ### Bar Levan — natural wine, thirty seconds from the station
 

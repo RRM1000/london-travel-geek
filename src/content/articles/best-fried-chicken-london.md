@@ -5,7 +5,7 @@ description: "One judged championship, the sources that name each place, and the
 heroImage: "../../assets/articles/best-fried-chicken-london/butchies-tenders-hero.jpg"
 heroImageAlt: "Buttermilk-fried chicken tenders on a metal tray lined with branded paper, with cheese-covered fries alongside"
 publishedAt: 2026-09-12
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-20
@@ -28,7 +28,7 @@ faq:
   - q: "What is a chicken shop, and are the chains worth it?"
     a: "A chicken shop is the London high-street institution: fried chicken and chips, sold cheap, usually open late. Morley's is the one the serious sources actually name — it started in Sydenham, south London, and now runs from Edmonton to Brick Lane. The international chains appear in the videos and on none of the editorial lists."
   - q: "Is Chick'N'Sours still open?"
-    a: "Yes. The Big Chill at King's Cross is open every day from midday. There is a second kitchen at Corner Corner in Canada Water, Friday to Sunday from midday, and a third at the Crown & Castle pub in Dalston."
+    a: "Yes. Its own site lists one place to eat in: the Corner Corner food hall in Canada Water, open Thursday to Saturday from noon to 10pm and Sunday from noon to 8pm, and closed Monday to Wednesday. The brand also cooks in other venues as residencies and runs delivery kitchens across London."
 ---
 
 Ask who fries the best chicken in London and you get two answers that do not overlap.
@@ -39,7 +39,7 @@ Britain's only judged fried chicken competition ran for the first time in Januar
 > - **The champion:** **20Ft Fried Chicken** on Holles Street, which won the Fried Chicken Championships 2026 with its hot chicken burger. It also has a counter at Market Halls Paddington.
 > - **The Chinatown counter:** **Good Friend** on Little Newport Street, for popcorn chicken shaken with up to twelve seasoning powders. There is nearly always a queue, and it moves fast.
 > - **Joint second:** **Butchies** in Shoreditch (eight sources), where Time Out says the tenders are the better order than the sandwich.
-> - **Also joint second:** **Chick'N'Sours** at the Big Chill in King's Cross (seven sources), open every day from midday.
+> - **Also joint second:** **Chick'N'Sours** at Corner Corner in Canada Water (seven sources), open Thursday to Sunday.
 > - **The chicken shop:** **Morley's** (eight sources), for the spicy wings, with branches from Edmonton to Brick Lane.
 > - **Worth the journey:** **Chick King** in Tottenham, with nothing to book and nowhere to sit.
 
@@ -56,7 +56,7 @@ Britain's only judged fried chicken competition ran for the first time in Januar
 | **Soho & Oxford Street** | Bao, Kricket, Manna (Arcade Food Hall), 20Ft (Holles Street), CheeMc Soho |
 | **Covent Garden** | Lucky's Hot Chicken (Seven Dials Market) |
 | **Shoreditch** | Butchies, Smoking Goat |
-| **King's Cross** | Chick'N'Sours (Big Chill) |
+| **Canada Water** | Chick'N'Sours (Corner Corner) |
 | **Elephant & Castle** | CheeMc, La Barra |
 | **North London** | Chick King (Tottenham) |
 | **South London** | Morley's (everywhere) |
@@ -81,17 +81,17 @@ The **Fried Chicken Championships** was held in January 2026: four judges, five 
 
 *20Ft Fried Chicken, off Oxford Street.*
 
-### Chick'N'Sours — joint second, and it is at the Big Chill
+### Chick'N'Sours — joint second, and it is in a Canada Water food hall
 
 *£–££ · King's Cross · Joint second, Fried Chicken Championships 2026 · Cited by 7 sources*
 
 ![A spread of Chick'N'Sours dishes on a wooden board - a fried chicken sandwich, hot-sauced wings, seasoned fries, watermelon salad and dipping sauces](../../assets/articles/best-fried-chicken-london/chick-n-sours-spread.jpg)
 
-*Chick'N'Sours, at the Big Chill.*
+*A Chick'N'Sours spread.*
 
-**Go to the Big Chill at King's Cross**, a three-floor bar with a roof terrace, open every day from midday.
+**Go to Corner Corner in Canada Water**, a food hall with a bar, live music, outdoor seating and a working vertical farm. Chick'N'Sours serves fried chicken and sour cocktails there, with cocktails on tap; it is eat-in only and walk-ins are welcome. The spread in our photo is a fried chicken sandwich, wings in hot sauce, seasoned fries and a watermelon salad.
 
-There are also kitchens at Corner Corner in Canada Water (Friday to Sunday, from midday) and the Crown & Castle pub in Dalston (walk-ins only).
+**It is open Thursday to Saturday from noon to 10pm and Sunday from noon to 8pm, and closed Monday to Wednesday.** The brand also cooks in other venues as residencies and runs delivery kitchens across London, but its own site lists Corner Corner as the place to visit.
 
 ### Butchies — joint second, and the tenders beat the burger
 
@@ -139,9 +139,9 @@ Walk up to the counter. **The market's hours are its hours**, and our [Shoreditc
 
 *£ · Branches across London · Cited by 8 sources*
 
-It started in Sydenham, south London, and now runs from **Edmonton to Finsbury Park to Brick Lane**.
+It started in Sydenham, south London, and now runs from **Edmonton to Finsbury Park to Brick Lane**. Eater dates the company to 1985 and counts more than 30 franchises, mostly south of the river.
 
-**The spicy wings are the order**, fried in a peppery spice mix.
+A branch is a chicken shop with red neon signage, a brightly lit interior and late opening hours, according to Eater, and the draw is price: cheap fried chicken and sticky barbecue ribs. **The spicy wings are the order**, fried in a peppery spice mix, and the one Time Out says it keeps coming back for. It is a takeaway rather than a restaurant, so it suits a late order or a cheap meal on the way home.
 
 ### Chick King — Tottenham, and worth the journey
 

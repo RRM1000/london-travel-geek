@@ -3,8 +3,8 @@ title: "National Gallery: Free Entry, Opening Hours, Renoir and Van Eyck"
 seoTitle: "National Gallery London 2026: Exhibitions, Hours, Tips"
 description: "The National Gallery is free, with a free ticket for fast-track entry. Renoir and Van Eyck prices, opening hours, where the famous paintings hang and what to do about bags."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-28
-reviewBy: 2026-11-29
+updatedAt: 2026-12-04
+reviewBy: 2027-01-16
 sites:
   - london
 canonicalSite: london
@@ -58,7 +58,7 @@ faq:
 
 > ⚠️ **Rooms 7, 8, 16, 17, 17a, 30 and 31 are closed for building work, and some paintings have moved.** Look up the painting you are crossing the building for on the gallery's site, which lists its current room, before you set off.
 
-*Opening hours, prices and room numbers are as the gallery listed them on 15 November 2026.*
+*Hours, prices and room numbers are as the gallery listed them on 4 December 2026.*
 
 ---
 

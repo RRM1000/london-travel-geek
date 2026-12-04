@@ -5,7 +5,7 @@ description: "Thirteen independent sources, one Michelin Bib Gourmand, and wheth
 heroImage: "../../assets/articles/best-vietnamese-restaurants-london/song-que-hero.jpg"
 heroImageAlt: "A clay pot of caramel-braised fish topped with sliced red chilli and spring onion, photographed from above on a white plate"
 publishedAt: 2026-06-06
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-31
 sites: [london]
@@ -79,7 +79,9 @@ The [Shoreditch area guide](/articles/shoreditch-area-guide/) covers the Mile's 
 
 A bright green corner site that has drawn **queues since 2002**, family-run, with recipes from the owner Mrs Ánh Phạm. The cooking is **southern** — sweeter and herbier than the northern style.
 
-Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. The original is at 134 Kingsland Road, E2 8DY, open Monday to Friday for lunch and from 5.30pm, and from noon at weekends; bookings are by phone on 020 7613 3222. There is a second Sông Quê at 44 Commercial Street, E1 6LT.
+Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. The restaurant's own list of its famous dishes is the place to start: **the crispy pancake with prawn and chicken**, served with salad and herbs to wrap; **the hot and spicy beef and pork noodle soup**; **the phở combination of rare steak, well-done flank, tendon and tripe**; **grilled beef wrapped in betel leaf**; **grilled pork chops**; and **the stewed fish pot**, the clay pot in the photograph above.
+
+The original is at 134 Kingsland Road, E2 8DY. Lunch is noon to 3pm and dinner 5.30pm to 11pm Monday to Friday, noon to 11pm on Saturday and noon to 10.30pm on Sunday. **Bookings are by phone on 020 7613 3222.** There is a second Sông Quê at 44 Commercial Street, E1 6LT.
 
 ### Việt Grill — Vietnamese barbecue and Hanoi rice rolls
 

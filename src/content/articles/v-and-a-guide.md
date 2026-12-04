@@ -3,8 +3,8 @@ title: "V&A South Kensington: Free Entry, Opening Hours, Exhibitions & Highlight
 seoTitle: "V&A Museum London 2026: Hours, Exhibitions, What to See"
 description: "How to visit the V&A in South Kensington: free entry and when to book, Friday late opening, paid exhibition dates and prices, the Cast Courts, Raphael Cartoons and Jewellery galleries, cafés, cloakrooms and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-28
-reviewBy: 2026-12-27
+updatedAt: 2026-12-04
+reviewBy: 2027-01-11
 sites:
   - london
 canonicalSite: london
@@ -45,7 +45,7 @@ faq:
 
 > ⚠️ **The Fashion and South Asia galleries are closed.** The Fashion Gallery (Room 40) reopens in autumn 2028 and the South Asia gallery, home to Tippoo's Tiger, in spring 2028. If either is why you are coming, pick another gallery on the day.
 
-*Prices, opening times and event dates as of 15 November 2026.*
+*Prices, hours and event dates as of 4 December 2026.*
 
 ---
 

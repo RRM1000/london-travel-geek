@@ -3,8 +3,8 @@ title: "Black Friday in London 2026: Where to Shop, Late Hours and Deals"
 seoTitle: "Black Friday London 2026: Deals, Shops & Late Hours"
 description: "Black Friday is Friday 27 November 2026. Where to shop in London, which stores open late, how to get to Bicester Village and the outlets, when the crowds peak and the theatre deals already on sale."
 publishedAt: 2026-11-08
-updatedAt: 2026-11-28
-reviewBy: 2026-12-17
+updatedAt: 2026-12-04
+reviewBy: 2026-12-08
 sites:
   - london
 canonicalSite: london
@@ -28,9 +28,9 @@ faq:
   - q: "Is Oxford Street too busy on Black Friday?"
     a: "It is busy, and Oxford Street's own advice is to arrive after 9.30am, when most shops have just opened at 10am and the rush-hour crowd has gone. From 26 October 2026 the stretch between Orchard Street and Great Portland Street is traffic-free, so there is more room on the street itself. The shops are where the queues form."
   - q: "Is Bicester Village cheaper on Black Friday?"
-    a: "Yes. Its Black Friday runs from 12 to 30 November 2026 with up to 50% off the original retail price on selected lines, against its everyday up to 40%. Brioni, Givenchy, JACQUEMUS and McQueen list up to 70%, and The Cosmetics Company Store and The North Face take up to 25% and 20% off the Village's own prices. The Village is under an hour from London Marylebone by train."
+    a: "Yes. Its Black Friday event ran from 12 to 30 November 2026 with up to 50% off the original retail price on selected lines, against its everyday up to 40%. Brioni, Givenchy, JACQUEMUS and McQueen list up to 70%, and The Cosmetics Company Store and The North Face take up to 25% and 20% off the Village's own prices. The Village is under an hour from London Marylebone by train."
   - q: "What are the London Designer Outlet Black Friday deals?"
-    a: "London Designer Outlet at Wembley Park lists adidas at 30% off a £70 spend, 40% at £120 and 50% at £220, Calvin Klein at 30% off a £50 spend, Clarks with everything reduced by up to 50%, Puma at 30% off everything and Tommy Hilfiger at up to 40% off, mostly until 30 November 2026. It opens 9am to 9pm on Friday 27 and Saturday 28 November."
+    a: "London Designer Outlet at Wembley Park lists adidas at 30% off a £70 spend, 40% at £120 and 50% at £220, Calvin Klein at 30% off a £50 spend, Clarks with everything reduced by up to 50%, Puma at 30% off everything and Tommy Hilfiger at up to 40% off, mostly to 30 November 2026. It was open 9am to 9pm on Friday 27 and Saturday 28 November."
   - q: "Are there hotel Black Friday deals in London?"
     a: "The Hoxton takes 25% off stays of two nights or more at its four London hotels, booked direct by 1 December 2026 for stays from 7 December 2026 to 19 April 2027, so it suits a later trip rather than Black Friday weekend."
   - q: "Can I get VAT back on Black Friday purchases in London?"

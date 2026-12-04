@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Chinese_Lanterns,_Lisl
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-04
 reviewBy: 2027-02-19
 sites: [london]
 canonicalSite: london
@@ -41,7 +41,7 @@ faq:
 > - **Snacks:** buns at **Bun House**, egg tarts at **Chinatown Bakery**, popcorn chicken at **Good Friend** and ube ice cream at **Mamasons**.
 > - **Cash only:** **Wong Kei**.
 
-*Prices, menus and opening times are each venue's own, as at 19 November 2026.*
+*Prices, menus and opening times are each venue's own, correct as of 19 November 2026.*
 
 ## What to order where
 

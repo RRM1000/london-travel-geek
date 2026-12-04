@@ -5,8 +5,8 @@ description: "Valentine's Day 2027 is a Sunday. The romantic restaurants and whe
 heroImage: "../../assets/articles/special-occasion-restaurants-london/duck-and-waffle-sunset-view.jpg"
 heroImageAlt: "A curved leather booth and a table laid for dinner at Duck & Waffle, with the sun setting over London through floor-to-ceiling windows forty floors up"
 publishedAt: 2026-11-14
-updatedAt: 2026-11-19
-reviewBy: 2027-01-15
+updatedAt: 2026-12-04
+reviewBy: 2027-01-19
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -29,7 +29,7 @@ Valentine's Day 2027 falls on a **Sunday**, the same afternoon England play Fran
 
 > 💡 **The Short Version:** **Sunday 14 February 2027, sunset about 5.13pm.** For dinner, book the room rather than the menu: **Clos Maggiore**'s conservatory, **Duck & Waffle** forty floors up (bookings open two months ahead, so mid-December), **Rules** or **Sketch**. For the view, **Sky Garden is free**, with Valentine's week released on **Monday 18 January**; the **London Eye's Cupid's Pod** is a private capsule for two. **Thames dinner cruises** leave Westminster Pier at 7.45pm. **England play France at Twickenham at 3.10pm the same day**, so expect full trains between Waterloo, Clapham Junction and Richmond.
 
-*Dates, prices and times as at 19 November 2026.*
+*Dates, prices and times as at 4 December 2026.*
 
 | When | What |
 | --- | --- |

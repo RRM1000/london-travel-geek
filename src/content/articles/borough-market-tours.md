@@ -3,8 +3,8 @@ title: "Borough Market Food Tours: Prices, Tastings and Opening Hours"
 seoTitle: "Borough Market Food Tours: Prices, Tastings, Hours"
 description: "Every Borough Market food tour sold on GetYourGuide, with prices, ratings, tastings and group sizes, plus the market's own opening days, what it is like on a Monday, the three areas of the market and how to eat round it without a guide."
 publishedAt: 2026-11-09
-updatedAt: 2026-11-10
-reviewBy: 2027-02-01
+updatedAt: 2026-12-04
+reviewBy: 2027-01-03
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -14,7 +14,7 @@ faq:
   - q: "How much does a Borough Market food tour cost?"
     a: "£78 to £100 a person for a three-hour group tour, and £36 to £67 for a two-hour sweet-treats tour. The most reviewed is the Secret Food Tours walk at £92, rated 4.8 from 625 reviews on GetYourGuide. Private tours cost £329 to £390 for the group."
   - q: "What days is Borough Market open?"
-    a: "Tuesday to Sunday, and closed on Mondays. Hours are 10am to 5pm Tuesday to Friday, 9am to 5pm on Saturday and 10am to 4pm on Sunday. The market opens seven days a week from Monday 30 November 2026 until the end of December, with closures on Christmas Day, Boxing Day, 27 December and New Year's Day."
+    a: "Tuesday to Sunday, and closed on Mondays. Hours are 10am to 5pm Tuesday to Friday, 9am to 5pm on Saturday and 10am to 4pm on Sunday. From Monday 30 November to Thursday 31 December 2026 it is open seven days a week, 10am to 5pm Monday to Friday, 9am to 5pm on Saturday and 10am to 4pm on Sunday, except 10am to 3pm on 31 December. It is closed on Christmas Day, Boxing Day, Sunday 27 December and New Year's Day 2027, and normal hours return on Saturday 2 January 2027."
   - q: "Is Borough Market free to enter?"
     a: "Yes. Access is free and open to everyone, and you pay only for what you eat or buy."
   - q: "How long does a Borough Market food tour last?"

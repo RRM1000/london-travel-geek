@@ -5,8 +5,8 @@ description: "Lunar New Year 2027 is Saturday 6 February, the Year of the Fire G
 heroImage: "../../assets/articles/soho-area-guide/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red lanterns strung over a crowded Wardour Street in Chinatown, with Four Seasons Chinese restaurant on the left"
 publishedAt: 2026-11-14
-updatedAt: 2026-11-19
-reviewBy: 2027-01-15
+updatedAt: 2026-12-04
+reviewBy: 2027-02-07
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -29,7 +29,7 @@ Lunar New Year falls on **Saturday 6 February 2027**, and Chinatown marks it wit
 
 > 💡 **The Short Version:** **Lunar New Year is Saturday 6 February 2027, the Year of the Fire Goat.** The festival traditionally runs **15 days, to the Lantern Festival on 20 February**. The big day is a **Sunday parade** of lions and dragons from Trafalgar Square up Charing Cross Road to Shaftesbury Avenue, starting at **10am** in 2026, with lion dances through Chinatown from noon and stage shows until 5.30pm. It is free. Arrive before 10am for a kerbside spot, and eat early or book: **Four Seasons** and **Shu Xiang Ge** take bookings, **Dumplings' Legend** and **Wong Kei** are walk-in. Use **Tottenham Court Road** or **Covent Garden** rather than Leicester Square. Greenwich's **National Maritime Museum** has a free Lunar New Year day on **Saturday 13 February**.
 
-*Dates and times as at 19 November 2026.*
+*Dates and times as at 4 December 2026. Chinatown London lists the festival as 6 to 20 February 2027.*
 
 | Date | What |
 | --- | --- |

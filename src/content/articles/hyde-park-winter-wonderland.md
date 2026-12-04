@@ -3,8 +3,8 @@ title: "Hyde Park Winter Wonderland: Every Price, Ride and Show for 2026"
 seoTitle: "Hyde Park Winter Wonderland 2026: Prices & Tickets"
 description: "Hyde Park Winter Wonderland 2026-27: every attraction price, the £1 tickets, the new K-Pop circus, free live music, and the quietest times to go."
 publishedAt: 2026-09-01
-updatedAt: 2026-11-28
-reviewBy: 2026-12-18
+updatedAt: 2026-12-04
+reviewBy: 2027-01-04
 sites:
   - london
 canonicalSite: london
@@ -18,9 +18,9 @@ tags:
 draft: false
 faq:
   - q: "How much does it cost to get into Hyde Park Winter Wonderland?"
-    a: "Advance entry is £1 off-peak, £5.50 standard or £8.25 peak, and those prices include booking fees. The £1 slots run Monday to Thursday throughout November. Everyone needs a ticket, including children aged two and under. Spend £25 or more online in one transaction on rides, attractions, passes or food meal deals and your entry becomes free — every further £25 unlocks another free entry ticket."
+    a: "Advance entry is £5.50 standard or £8.25 peak in December, and those prices include booking fees. The £1 off-peak slots ran Monday to Thursday in November. Everyone needs a ticket, including children aged two and under. Spend £25 or more online in one transaction on rides, attractions, passes or food meal deals and your entry becomes free — every further £25 unlocks another free entry ticket."
   - q: "When is Hyde Park Winter Wonderland quietest?"
-    a: "The organisers say Monday to Wednesday daytime, and mornings before noon on any day. Late November and early December are quieter than the fortnight around Christmas. Off-peak pricing applies then too: a family on the Giant Wheel pays £26.40 off-peak against £39.60 at peak."
+    a: "The organisers say Monday to Wednesday daytime, and mornings before noon on any day. Early December is quieter than the fortnight around Christmas. The band follows your entry slot, so a quieter slot makes attractions cheaper too: a family on the Giant Wheel pays £26.40 off-peak against £39.60 at peak."
   - q: "Is the live music at Winter Wonderland free?"
     a: "Yes. Every band, DJ and acoustic set on every stage is included in your entry ticket. Thirty-one acts are booked for 2026-27 across the Bavarian Hall, the Fire Pit Stage, the ice rink bandstand, the Market Square bandstand and the new Après-Ski Party Resort."
   - q: "What is new at Winter Wonderland for 2026?"
@@ -31,20 +31,19 @@ heroImage: "../../assets/articles/hyde-park-winter-wonderland/aerial-night.jpg"
 heroImageAlt: "An aerial night view over Hyde Park Winter Wonderland showing the illuminated fairground, the green ice rink, the big top and the Euro Coaster"
 ---
 
-**Hyde Park Winter Wonderland runs from Thursday 19 November 2026 to Sunday 3 January 2027**, every day except Christmas Day. The operator counts **150-plus attractions, rides and shows** on site. Entry starts at £1. Almost everything inside costs extra.
+**Hyde Park Winter Wonderland is open until Sunday 3 January 2027**, every day except Christmas Day. It opened on 19 November 2026. The operator counts **150-plus attractions, rides and shows** on site. Entry is £5.50 or £8.25 in advance in December. Almost everything inside costs extra.
 
-Half a million £1 tickets get people through the gate; the ice rink is £19.25 at peak, the circus £19.80, and a two-person ice-sculpting station £78.65. This guide lists every published price.
+The £1 off-peak entry slots ran Monday to Thursday in November. The ice rink is £19.25 at peak, the circus £19.80, and a two-person ice-sculpting station £78.65. This guide lists every published price.
 
 > 💡 **The Short Version.**
-> - **Dates:** Thursday 19 November 2026 to Sunday 3 January 2027. **Closed Christmas Day only.**
-> - **1 December:** closed to the public until 2pm for Winter Wishes, a free low-sensory morning for invited groups.
+> - **Dates:** open until Sunday 3 January 2027. **Closed Christmas Day only.**
 > - **Hours:** closes **10pm** every night, **last entry 21:30**. Most days open 10am, but a long list of quieter dates open at 11am or noon.
-> - **Entry:** everyone needs a timed ticket, under-2s included (free). **£1 / £5.50 / £8.25** in advance, booking fees included, on the [official tickets page](https://hydeparkwinterwonderland.com/tickets-guide/) and through [London Box Office](https://www.londonboxoffice.co.uk/hyde-park-winter-wonderland-tickets). More on the door, and no re-entry.
+> - **Entry:** everyone needs a timed ticket, under-2s included (free). **£5.50 / £8.25** in advance, booking fees included, on the [official tickets page](https://hydeparkwinterwonderland.com/tickets-guide/) and through [London Box Office](https://www.londonboxoffice.co.uk/hyde-park-winter-wonderland-tickets). More on the door, and no re-entry.
 > - **Booking:** everything is on sale, and advance prices stop at 23:59 the day before. On the day costs more: the adult ice rink is £14.65 off-peak and £21.25 peak at the door, against £12.65 and £19.25 in advance.
-> - **Entry price by band:** **£1** off-peak (Monday to Thursday through November), **£5.50** standard, **£8.25** peak.
+> - **Entry price by band:** **£1** off-peak (Monday to Thursday in November only), **£5.50** standard, **£8.25** peak.
 > - **Prices to expect:** Aeronaut Starflyer **£8.80** (fast-track £12.10), Munich Looping £12.00, Giant Wheel adult £8.80 to £12.10, ice rink adult £12.65 to £19.25, circus adult £13.75 to £19.80. [Every ride and attraction price is below](#everything-that-costs-money-inside).
 > - **The money trick:** spend **£25 online in one transaction** and entry is free.
-> - **Quietest:** Monday to Wednesday daytime in November, which is also the cheapest. In December the cheapest entry is £5.50 standard, sold across many weekday mornings and afternoons; peak slots fall mostly later in the day and at weekends.
+> - **Quietest:** Monday to Wednesday daytime, and mornings before noon on any day. In December the cheapest entry is £5.50 standard, sold across many weekday mornings and afternoons; peak slots fall mostly later in the day and at weekends.
 > - **Free inside:** Santa's Grotto, all live music, the Christmas Market, the light arches, every bar to walk into.
 > - **Everything else costs**, including every ride.
 
@@ -60,10 +59,6 @@ Half a million £1 tickets get people through the gate; the ice rink is £19.25 
 
 ## Getting in
 
-### Winter Wishes: the free low-sensory morning
-
-The fourth Winter Wishes morning is on **Tuesday 1 December 2026**, when the event is closed to the public until 2pm. Invited groups who would otherwise find it hard to attend get free entry and unrestricted access to more than 100 rides and attractions, at reduced capacity with reduced lighting and sound, low-sensory skating on the Ice Rink, and audio guides in the Magical Ice Kingdom.
-
 ### Entry is ticketed, timed, and one-way
 
 Everybody needs an entry ticket. **Children aged two and under are free but still need one.** Entry runs in **one-hour arrival slots** from 10:00 through to a final 20:00–21:30 slot, and once you are in you can stay until close.
@@ -72,7 +67,7 @@ Everybody needs an entry ticket. **Children aged two and under are free but stil
 
 | Band | Advance price | When it applies |
 | --- | --- | --- |
-| **Off-peak** | **£1.00** | Monday to Thursday throughout November |
+| **Off-peak** | **£1.00** | Monday to Thursday in November only |
 | **Standard** | **£5.50** | Many mornings and afternoons |
 | **Peak** | **£8.25** | Weekends, and most later slots |
 
@@ -86,9 +81,6 @@ Every date opens at **10am** and closes at **10pm**, except these:
 
 | Dates | Opens |
 | --- | --- |
-| 30 November | 12pm |
-| 1 December (Winter Wishes) | 2pm |
-| 2 December | 12pm |
 | 3–4 December | 11am |
 | 7–11 December | 11am |
 | 14–18 December | 11am |
@@ -113,7 +105,7 @@ Four gates, and they are a long walk apart once you are inside.
 
 ## Everything that costs money inside
 
-All prices below are **advance** prices; the three columns are off-peak / standard / peak. The band follows your *entry* slot, so a quiet weekday in November makes the attractions cheaper too, often by a third.
+All prices below are **advance** prices; the three columns are off-peak / standard / peak. The band follows your *entry* slot, so a quiet weekday makes the attractions cheaper too, often by a third.
 
 ### The Ice Rink
 
@@ -361,7 +353,7 @@ Gracy's VIP and the Bavarian Hall both seat a **minimum of ten**. Venues can be 
 
 ### The organisers' own answer
 
-**Quietest:** Monday to Wednesday during the day; and Thursday, Friday, Saturday and Sunday mornings before noon. Late November or early December, not the final weeks of the year.
+**Quietest:** Monday to Wednesday during the day; and Thursday, Friday, Saturday and Sunday mornings before noon. Early December, not the final weeks of the year.
 
 **Busiest:** Thursday and Friday evenings, and the whole weekend, plus the entire school-holiday stretch from around 18 December. Expect queues to get in as well as queues for rides.
 
@@ -376,7 +368,7 @@ The band follows your entry slot, so an off-peak arrival puts every attraction y
 | Family at the circus | £41.80 | £66.00 | **+58%** |
 | Family at the Magical Ice Kingdom | £32.00 | £49.60 | **+55%** |
 
-**A Monday or Tuesday afternoon in the last week of November is the cheapest, quietest slot.** Entry costs £1 and the attractions cost a third less.
+**A weekday afternoon in early December, before the school holidays start around 18 December, is the cheapest, quietest slot.** Entry is £5.50 against £8.25 at peak.
 
 The trade-off is daylight, and the lighting is much of the appeal. A mid-afternoon slot gets you the quiet and the dusk.
 
@@ -438,7 +430,7 @@ If an attraction is closed, the operator **reserves the right to offer a refund 
 
 Two limitations from the operator: **there are no accessible fast-track options on most rides**, because separate queue lines are not possible; and you must be able to take part in an evacuation — possibly stairs, at height, in low light — or be accompanied by someone who can ensure it. Accessible parking guidance is on 020 8233 5400.
 
-**Accessible Sessions run on set dates**, at lower capacity with reduced music, sound and lighting: the Ice Rink on Monday 30 November at 4pm and Monday 28 December at 11am; Bar Ice on Sunday 13 December at 10:30am.
+**Accessible Sessions run on set dates**, at lower capacity with reduced music, sound and lighting: the Ice Rink on Monday 28 December at 11am; Bar Ice on Sunday 13 December at 10:30am.
 
 ---
 

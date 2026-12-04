@@ -5,7 +5,7 @@ description: "Thirteen independent sources across 82 venues. Trinidadian, Jamaic
 heroImage: "../../assets/articles/best-caribbean-restaurants-london/fish-wings-tings-hero.jpg"
 heroImageAlt: "The yellow and green shopfront of Fish, Wings & Tings in Brixton Village, with two chefs working in the open kitchen behind the window and a chalkboard listing jerk chicken, rotis and cod fish fritters"
 publishedAt: 2026-06-02
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -126,7 +126,7 @@ It takes bookings, which most of this page does not, and is **closed Monday**. T
 
 Two sites built on **jerk chicken and rum cocktails** with sweet potato and pumpkin fritters alongside: **4 Inverness Street, Camden** and **130–132 Curtain Road, Shoreditch**. It bills itself as London's first Caribbean diner. Both book online, and Saturday and Sunday bring a two-course bottomless brunch from 1pm with 90 minutes of rum punch or prosecco.
 
-**The one to pick if you want a table rather than a counter.** Camden is open 1pm to 9pm Monday to Thursday, 1pm to 11pm Friday and 12pm to 11pm at weekends; Shoreditch opens at 5pm Monday to Friday (to 11pm, midnight on Friday) and 12pm to 11pm at weekends, with the kitchen closing half an hour earlier (as listed on 1 December 2026).
+**The one to pick if you want a table rather than a counter.** Camden is open 1pm to 9pm Monday to Thursday, 1pm to 11pm Friday and 12pm to 11pm at weekends; Shoreditch opens at 5pm Monday to Friday (to 11pm, midnight on Friday) and 12pm to 11pm at weekends, with the kitchen closing half an hour earlier (correct as of 1 December 2026).
 
 ### Ewart's — the one the magazines have missed
 

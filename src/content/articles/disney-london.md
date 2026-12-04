@@ -3,7 +3,7 @@ title: "Disney in London: The Shows, Shops and Experiences a Disney and Pixar Fa
 seoTitle: "Disney in London 2026: Shows, Shops and Experiences"
 description: "The Lion King from £38, or £29.50 on a Monday. Secret Cinema's Pirates of the Caribbean, Mundo Pixar at Wembley, Disney On Ice, two Disney Stores and the Greenwich college where Jack Sparrow was filmed."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-04
 reviewBy: 2027-01-04
 sites:
   - london
@@ -86,7 +86,7 @@ The Disney Channel film on stage, a short walk from Wembley Park station. Mid-ra
 
 *Previews from 14 April 2027 · on sale to 2 October 2027 · ages 6+, no under-4s · Catherine Street, WC2B 5JF, Covent Garden*
 
-The stage version of the 20th Century Studios film, sold through Disney's own box office. From 6 May 2027 it plays Monday to Saturday at 7pm, with 2pm matinees on Wednesday and Saturday. It takes over the theatre that *Hercules* played until 5 September 2026. [Book The Greatest Showman](https://www.disneytickets.co.uk/the-greatest-showman-musical-tickets).
+The stage version of the 20th Century Studios film, sold through Disney's own box office. From 6 May 2027 it plays Monday to Saturday at 7pm, with 2pm matinees on Wednesday and Saturday. It follows *Hercules*, which ran in the theatre until 5 September 2026. [Book The Greatest Showman](https://www.disneytickets.co.uk/the-greatest-showman-musical-tickets).
 
 ### Disney Princess – The Concert, Royal Festival Hall
 

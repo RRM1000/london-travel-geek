@@ -5,8 +5,8 @@ description: "London's outdoor Christmas ice rinks for 2026-27: Somerset House, 
 heroImage: "../../assets/articles/ice-skating-london/somerset-house-rink.jpg"
 heroImageAlt: "Skaters on the Somerset House ice rink on an overcast day, in front of the domed courtyard front with large white SKATE letters along its roofline and a marquee down the right"
 publishedAt: 2026-09-27
-updatedAt: 2026-11-28
-reviewBy: 2026-12-18
+updatedAt: 2026-12-04
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -83,7 +83,7 @@ Every outdoor rink skates in the rain, and none refunds for bad weather unless t
 
 **Eat and drink:** coffee and hot chocolate from Department of Coffee & Social Affairs, croissants, sausage rolls and sandwiches from Deelight Bakery, and mulled wine, hot toddies and festive cocktails.
 
-**Dates:** **Friday 20 November 2026 to Sunday 3 January 2027**. Sessions last up to **45 minutes**; arrive 30 to 40 minutes early.
+**Dates:** open until **Sunday 3 January 2027**. Sessions last up to **45 minutes**; arrive 30 to 40 minutes early.
 
 **Price and booking:**
 

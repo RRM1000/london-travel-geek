@@ -3,8 +3,8 @@ title: "London Restaurant Deals: Set Lunch and Pre-Theatre Menus"
 seoTitle: "London Restaurant Deals 2026: Set Lunch & Pre-Theatre"
 description: "Fixed-price menus across London — set lunch, pre-theatre and early evening — from £9.95 to Michelin-starred, with prices, the days and times they run, and what the same food costs at dinner."
 publishedAt: 2026-07-20
-updatedAt: 2026-11-22
-reviewBy: 2026-11-30
+updatedAt: 2026-12-04
+reviewBy: 2027-01-02
 sites:
   - london
 canonicalSite: london
@@ -66,7 +66,7 @@ Fine dining at set-lunch prices; ★ marks Michelin stars.
 ![The frontage of Chez Bruce beside Wandsworth Common](../../assets/articles/best-french-restaurants-london/chez-bruce.jpg)
 *Chez Bruce, Wandsworth. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2879798210), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Trinity is about a third off** the same four courses at dinner, and Gordon Ramsay's £125 lunch compares with £225 for the Prestige menu.
+**Trinity is about a third off** the same four courses at dinner, and Gordon Ramsay's £175 festive lunch (December 2026) compares with £225 for the Prestige menu.
 
 ![A small dining room at Restaurant Gordon Ramsay, with pink upholstered chairs and round tables laid for service](../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg)
 *The dining room at Restaurant Gordon Ramsay, Chelsea.*

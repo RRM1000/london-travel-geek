@@ -3,7 +3,7 @@ title: "Eating Alone in London: Counters, Bars and Restaurants That Suit a Table
 seoTitle: "Eating Alone in London: Counters That Take Solo Diners"
 description: "London restaurants where one person sits at a counter or bar, with what to order and how each takes a solo diner: walk-in only, a queue, a booking for one, or a seat held back."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-04
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -26,7 +26,7 @@ faq:
   - q: "What time should I arrive to get a counter seat?"
     a: "Go when the doors open, or in the gap between services. Impala's lunch is the easier time to get in as one. Sweetings serves lunch only, from 11.30am to 3pm on weekdays, and queues form before noon."
   - q: "How much does a solo meal at a London counter cost?"
-    a: "Padella's pasta runs from £9.50 to £16.50 on its menu on 19 November 2026, and Monohon's ramen starts at £15.50. Kiln's counter is cheaper at lunch than at dinner."
+    a: "Padella's menu on 19 November 2026 priced pasta from £9.50 to £16.50, and Monohon's ramen started at £15.50. Kiln's counter is cheaper at lunch than at dinner."
 ---
 
 > 💡 **The Short Version:** London's counters are the easy way to eat as one: you sit facing the kitchen and nobody is left with an empty chair opposite. **Walk in** at [Barrafina on Dean Street](#barrafina-dean-street), [Kiln](#kiln-soho), [Monohon](#monohon-ramen-old-street) or [Sweetings](#sweetings-the-city) (lunch only). **Book for one** at [Impala](#impala-soho), which seats tables of 1 to 6 at dinner. **Phone or walk in** at [Bocca di Lupo](#bocca-di-lupo-soho), whose online counter booking starts at two. **Queue** at [Padella in Borough](#padella-borough-market), and **go early** anywhere with a counter, because those seats go first. With no booking at all, **order at a stall** in a [food hall or market](#food-halls-and-markets).

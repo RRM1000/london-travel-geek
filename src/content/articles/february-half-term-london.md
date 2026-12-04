@@ -5,8 +5,8 @@ description: "London's February half term is 15 to 19 February 2027 for most sta
 heroImage: "../../assets/articles/best-museums-london/science-museum-ground-floor-gallery.jpg"
 heroImageAlt: "A black Victorian steam locomotive in the foreground with vintage cars and a biplane suspended overhead in the Science Museum's main hall, and a family looking at a display case"
 publishedAt: 2026-11-14
-updatedAt: 2026-11-14
-reviewBy: 2027-01-15
+updatedAt: 2026-12-04
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -127,4 +127,4 @@ Everything else on in the month, from the Six Nations to London Fashion Week and
 
 <div data-submit-event></div>
 
-*Updated 14 November 2026.*
+*Updated 4 December 2026.*

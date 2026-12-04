@@ -3,8 +3,8 @@ title: "Tate Modern: Free Entry, Exhibitions, Opening Hours and the Level 10 Vie
 seoTitle: "Tate Modern London: Exhibitions, Hours & What to See"
 description: "How to visit Tate Modern: free entry, 2026–2027 exhibition dates and prices, the Tarek Atoui Turbine Hall commission, late opening on Fridays and Saturdays, the free displays by level and the Level 10 view."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-28
-reviewBy: 2026-12-28
+updatedAt: 2026-12-04
+reviewBy: 2027-01-04
 sites:
   - london
 canonicalSite: london
@@ -44,7 +44,7 @@ faq:
 
 Tate Modern fills the former Bankside Power Station on the south bank, opposite St Paul's. It is two buildings: the Natalie Bell Building, the old power station with the Turbine Hall in the middle, and the stepped Blavatnik Building behind it. Both are free to enter. The collection is arranged by theme rather than by date.
 
-*Opening times, prices and exhibition dates as of 15 November 2026.*
+*Hours, prices and exhibition dates as of 4 December 2026.*
 
 ---
 

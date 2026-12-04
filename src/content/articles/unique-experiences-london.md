@@ -3,7 +3,7 @@ title: "Unique Experiences in London: Boats, Climbs, Classes and Other Things to
 seoTitle: "Unique Things to Do in London: Experiences to Book"
 description: "Unique things to do in London that you take part in rather than look at: self-drive boats, a roof climb, a tunnel slide, Olympic rapids, guided mudlarking, classes and drag brunch, with prices, age limits and how to book."
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-04
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -14,7 +14,7 @@ faq:
   - q: "What are the most unusual things to do in London?"
     a: "Guided mudlarking on the Thames foreshore (£30 for two hours with the Thames Explorer Trust), the Helix tunnel slide around the ArcelorMittal Orbit (from £19 plus a £5 booking fee), a harnessed walk over the roof of the Tottenham Hotspur Stadium and an escape room in a closed Tube station are four that need no skill (prices November 2026). Each is a booked, timed session."
   - q: "How much do experiences in London cost?"
-    a: "From £7 for a one-way cable car crossing of the Thames, £10 a head for a full self-drive GoBoat, £30 for a guided mudlarking tour and £46 for a velodrome taster, up to about £55 a head for white water rafting on a full raft (November 2026). Roof climbs and the Helix slide sit between £19 and £44."
+    a: "From £7 for a one-way cable car crossing of the Thames, £10 a head for a full self-drive GoBoat, £30 for a guided mudlarking tour and £46 for a velodrome taster, about £55 a head for white water rafting on a full raft (4 December 2026). Roof climbs and the Helix slide sit between £19 and £44."
   - q: "Which London experiences need booking ahead?"
     a: "Almost all of them. Helix tickets sell out and entry on the day is not guaranteed, GoBoat is often fully booked and has no waiting list, the Lee Valley White Water Centre and VeloPark refuse latecomers without a refund, and Thames Explorer Trust mudlarking tours sell out on the best low tides."
   - q: "Can you go mudlarking in London without a permit?"

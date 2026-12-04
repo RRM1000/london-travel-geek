@@ -5,7 +5,7 @@ description: "Eight venues named by two or more independent sources, with what e
 heroImage: "../../assets/articles/best-hot-chocolate-london/italian-bear-chocolate-hero.webp"
 heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer"
 publishedAt: 2026-09-07
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-30
 sites: [london]
@@ -17,7 +17,7 @@ faq:
   - q: "Where is the best hot chocolate in London?"
     a: "Italian Bear Chocolate on Broadwick Street is named by more independent sources than anywhere else — nine of the twelve read for this page — with Dark Sugars on Brick Lane on eight and Chin Chin in Soho on six."
   - q: "How much does a hot chocolate cost in London?"
-    a: "A small cup is about £4 to £6 at the places worth going to, and £5 to £7 for a regular. At Knoops in November 2026 a small cup runs from £4.20 (28%) to £5.60 (100%) and a regular from £5.30 to £6.70. Italian Bear's small cup is £4.90, regular £6.50 and large £7.50. The outlier is The Chocolate Cocktail Club in Farringdon, whose chocolate afternoon tea with unlimited hot chocolate is £27 a head."
+    a: "A small cup is about £4 to £6 at the places worth going to, and £5 to £7 for a regular. At Knoops in November 2026 a small cup cost from £4.20 (28%) to £5.60 (100%) and a regular from £5.30 to £6.70. Italian Bear's small cup is £4.90, regular £6.50 and large £7.50. The outlier is The Chocolate Cocktail Club in Farringdon, whose chocolate afternoon tea with unlimited hot chocolate is £27 a head."
   - q: "Where can you get a thick, spoonable hot chocolate in London?"
     a: "Italian Bear Chocolate on Broadwick Street, which serves the thick Italian style in milk, dark or a mix of the two, dense enough that a spoon is the sensible tool."
   - q: "Which London hot chocolate suits children?"

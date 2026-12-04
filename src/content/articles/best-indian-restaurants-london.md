@@ -3,7 +3,7 @@ title: "The Best Indian Restaurants in London, Cross-Referenced Across Every Maj
 seoTitle: "Best Indian Restaurants in London 2026, Ranked"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-11
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -126,7 +126,7 @@ Seafood leads the à la carte: **hariyali bream** in green chilli and coriander,
 
 The menu moves from Kashmir to Kerala: **Malabar prawns**, **laal maas** (Rajasthani lamb shank), **gosht nalli nihari** and a **dum nali biryani** of Hampshire lamb. The Michelin Guide also picks out the stone bass tikka and the gucchi lababdar.
 
-**££££ and it books weeks ahead.** A three- or four-course lunch and early-evening menu runs daily at £47 to £54 (from September 2026). 8 Mount Street, within walking distance of Amaya and Benares.
+**££££ and it books weeks ahead.** A three- or four-course lunch menu is served daily from noon to 2.30pm at £50 or £55 (from 1 November 2026). 8 Mount Street, within walking distance of Amaya and Benares.
 
 ### Veeraswamy, Piccadilly
 

@@ -3,7 +3,7 @@ title: "Dinner and a Show in London: Jazz Suppers, Cabaret Dinners, Drag Brunche
 seoTitle: "Dinner and a Show London 2026: Jazz, Cabaret & Brunch"
 description: "A free house band with a £16.95 prix fixe at Brasserie Zédel, jazz with dinner from £16 at the 606 Club, burlesque at The Maine and Basil Fawlty serving the soup. What the show costs on top of the food, which nights, and what to book."
 publishedAt: 2026-06-21
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 fullCheckMonths: 12
 reviewBy: 2026-12-14
 sites: [london]
@@ -476,7 +476,7 @@ GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t5275?partn
 * **Age limits vary widely.** Jazz Cafe, INCA, The Maine, The Piano Works and the drag brunches are 18+. Sarastro is over-14s from 7pm Thursday to Saturday, Boisdale's evening music 13+, the Thames cruises 13+. The London Cabaret Club takes children from 7, Mamma Mia! The Party and The Murdér Express from 5.
 * **Keep quiet in the jazz clubs.** Ronnie Scott's and the PizzaExpress rooms are listening rooms; to talk over the music, choose a restaurant from the second section.
 * **Dress up for the shows.** 58th Street asks for "1930s luxe", The London Cabaret Club for "smart elegance", INCA and The Maine for "smart elegant". The jazz clubs are smart casual, and the 606 turns away shorts.
-* **November is jazz month.** The EFG London Jazz Festival runs 13 to 22 November 2026; [our festival guide](/articles/london-jazz-festival/) has what is on where. {until=2026-11-22}
+* **November is jazz month.** The EFG London Jazz Festival is held across the city every November; [our festival guide](/articles/london-jazz-festival/) has what is on where.
 
 For a pre-theatre meal before a separate show, [our theatre guide](/articles/london-theatre-guide/) has the timings. For a celebration where the room counts for more than the entertainment, try [our special occasion restaurants](/articles/special-occasion-restaurants-london/), and for rooms where the building is the show, [London's most unusual restaurants](/articles/unusual-restaurants-london/).
 

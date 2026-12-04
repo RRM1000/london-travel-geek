@@ -5,7 +5,7 @@ description: "London's afternoon teas compared — where the ritual began, which
 heroImage: "../../assets/articles/best-afternoon-tea-london/the-dorchester.jpg"
 heroImageAlt: "Afternoon tea at the Dorchester: a tiered stand of finger sandwiches and pastries on floral china, with champagne flutes on a pink and gold table setting"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
@@ -67,7 +67,7 @@ Arranged by **what you are buying**: the historic claim, the room, the spectacle
 | **Kensington** | The Milestone, The Ampersand |
 | **Bloomsbury** | Rosewood London |
 
-**Price guide:** **£££** under £90 · **££££** £90 and over. Prices are each operator's own, read on 1 December 2026. Many hotels run a festive menu until early January.
+**Price guide:** **£££** under £90 · **££££** £90 and over. Many hotels serve a festive menu into early January. Prices are each operator's own, correct as of 1 December 2026.
 
 ---
 

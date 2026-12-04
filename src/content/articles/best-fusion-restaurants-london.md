@@ -5,7 +5,7 @@ description: "Japanese-Italian, Indo-Chinese, Nikkei, Korean-European and Mexica
 heroImage: "../../assets/articles/unusual-restaurants-london/sushisamba.jpg"
 heroImageAlt: "A high dining room on the 38th floor of Heron Tower, with arched bamboo poles and hanging plants overhead, orange velvet banquettes and floor-to-ceiling windows over London"
 publishedAt: 2026-10-07
-updatedAt: 2026-12-01
+updatedAt: 2026-12-04
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-22
 sites: [london]
@@ -106,7 +106,7 @@ A family-owned room. Three of the five fusion lists in this pass name it. Michel
 
 *Angelina on Dalston Lane.*
 
-There is one menu, a **kondate**, the Japanese idea of composing a meal as a sequence, at **£74**. The menu of 30 November 2026 runs **bluefin tuna with plum and tarragon**, **shokupan** milk bread with robiola, umeboshi and pistachio, **chicken karaage with Sicilian red prawn** and **duck kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
+There is one menu, a **kondate**, the Japanese idea of composing a meal as a sequence, at **£74**. The menu of 30 November 2026 listed **bluefin tuna with plum and tarragon**, **shokupan** milk bread with robiola, umeboshi and pistachio, **chicken karaage with Sicilian red prawn** and **duck kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
 
 **Allow about two hours, and add 15% service.** Dinner Monday to Friday, and lunch and dinner on Saturday and Sunday. The kitchen cannot work around soya, allium or chilli allergies.
 

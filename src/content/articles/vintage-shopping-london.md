@@ -3,8 +3,8 @@ title: "Vintage Shopping in London: Shops, Markets, Fairs and Charity Shops by A
 seoTitle: "Vintage Shopping in London: Shops, Markets & Fairs"
 description: "Where to buy vintage and second-hand clothes in London, grouped by area so you can plan a morning: Brick Lane, Dalston, King's Cross, Portobello, Marylebone, charity shops and the Frock Me! fairs, with opening hours."
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
-reviewBy: 2027-02-28
+updatedAt: 2026-12-04
+reviewBy: 2026-12-07
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -33,7 +33,7 @@ faq:
 > - **Curated charity shops:** [Boutique by Shelter](#boutique-by-shelter-coal-drops-yard), [Mary's Living & Giving](#marys-living--giving-primrose-hill) and [Retromania](#retromania-pimlico).
 > - **A fair of 60 dealers:** [Frock Me!](#frock-me-vintage-fair) at Chelsea Old Town Hall, next on Sunday 6 December 2026.
 
-*Opening hours and fair dates are each operator's own, as at 30 November 2026.*
+*Opening hours are each shop's and market's own; fair dates are the organiser's.*
 
 ## Where to start
 

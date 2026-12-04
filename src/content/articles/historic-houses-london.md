@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Kenwood-House-JBU_03.j
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 publishedAt: 2026-09-12
-updatedAt: 2026-11-28
-reviewBy: 2026-11-27
+updatedAt: 2026-12-04
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -38,7 +38,7 @@ London's historic interiors range from royal palaces to a chapel that is the las
 > - **A garden in a ruin:** **St Dunstan in the East**, a bombed church filled with vines. Free, and the gates close around dusk.
 > - **Evensong at St Paul's:** free and daily.
 
-*Admission prices and opening times as of November 2026.*
+*Admission prices and hours as of 4 December 2026.*
 
 ## Where they are
 
@@ -159,7 +159,7 @@ Queen Victoria's birthplace and childhood home, where **the rooms she grew up in
 
 **Parts are shut.** The **Queen's State Apartments are closed until spring 2027** for re-presentation, and the **King's Gallery closes from 18 November until spring 2027** for roof repairs.
 
-**Open Wednesday to Sunday in winter, 10am–4pm, last entry 3pm**; closed Monday and Tuesday. Adults pay £13.00 from 18 November (£16.00 from 25 November to 3 January, with Victoria's Countryside Christmas). Our [Kensington Palace guide](/articles/kensington-palace-guide/) has the detail. **£1 tickets** are available to anyone on Universal Credit and several other benefits, up to four per household. Free 15-minute talks and a free audio guide come with admission, and there are **free BSL tours Wednesday to Sunday**, booked ahead.
+**Open Wednesday to Sunday in winter, 10am–4pm, last entry 3pm**; closed Monday and Tuesday. Adults pay £16.00 until 3 January 2027, which includes Victoria's Countryside Christmas, and £13.00 from 6 January to 24 March 2027. Our [Kensington Palace guide](/articles/kensington-palace-guide/) has the detail. **£1 tickets** are available to anyone on Universal Credit and several other benefits, up to four per household. Free 15-minute talks and a free audio guide come with admission, and there are **free BSL tours Wednesday to Sunday**, booked ahead.
 
 ![The statue of Queen Victoria outside the red-brick frontage of Kensington Palace](../../assets/articles/historic-houses-london/victoria-and-kensington-palace.jpg)
 

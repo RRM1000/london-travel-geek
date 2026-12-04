@@ -1,10 +1,10 @@
 ---
 title: "New Year's Eve in London: Fireworks Tickets, the Parade and Getting Home"
 seoTitle: "New Year's Eve London 2026: Fireworks and Tickets"
-description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 went on sale in two batches; the second and final batch went on sale at noon on 20 November. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
+description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 were released in two batches, and the final batch is on sale through Ticketmaster. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
 publishedAt: 2026-09-04
-updatedAt: 2026-11-28
-reviewBy: 2026-12-18
+updatedAt: 2026-12-04
+reviewBy: 2027-01-02
 sites:
   - london
 canonicalSite: london
@@ -20,13 +20,13 @@ heroImage: "../../assets/articles/new-years-eve-london/thames-fireworks.jpg"
 heroImageAlt: "Fireworks bursting in red and blue over the Thames at night, with the London Eye, the Golden Jubilee Bridges and the Elizabeth Tower lit below"
 faq:
   - q: "Do you need a ticket for the London New Year's Eve fireworks?"
-    a: "Yes. The Mayor of London's display is a paid, ticketed event with six fenced viewing areas along the Thames. City Hall says you cannot attend without a ticket, and people without one will not be allowed into the viewing areas. The display returns on 31 December 2026. Tickets were released in two batches, and the second and final batch went on sale at 12 noon on Friday 20 November 2026."
+    a: "Yes. The Mayor of London's display is a paid, ticketed event with six fenced viewing areas along the Thames. City Hall says you cannot attend without a ticket, and people without one will not be allowed into the viewing areas. The display returns on 31 December 2026. Tickets were released in two batches, and City Hall says the final batch is on sale."
   - q: "How much are London New Year's Eve fireworks tickets?"
     a: "For 31 December 2026, City Hall prices a Category A ticket (Blue, Pink and White areas) at £55, or £35 for anyone with a London billing postcode, and Category B (Red, Green and Orange) at £40, or £20 for Londoners, plus a booking fee. City Hall says the prices are unchanged from the 2025 event. The event returned at £15 in 2022."
   - q: "Can you watch the London fireworks for free?"
     a: "No. The Royal Parks say there are no official viewing areas for the display in any Royal Park. In 2025 Primrose Hill was fenced and locked from 8pm on 30 December until 6am on 1 January, Greenwich Park's gates shut at about 6pm, and the east side of St James's Park closed at 5pm. Most 'free viewpoint' advice online predates those closures."
   - q: "How do you get tickets for the BBC New Year's Eve show 2026?"
-    a: "The Big NYE Party with Steps & Blue is recorded on 25 November 2026 at BBC Television Centre, and free audience tickets were allocated by random draw through BBC Shows and Tours. The draw closed at 11.59pm on 18 November. It is shown on BBC One and iPlayer, hosted by Rylan and Michelle Visage; the BBC has not yet published a broadcast time."
+    a: "The Big NYE Party with Steps & Blue was recorded on 25 November 2026 at BBC Television Centre, with free audience tickets allocated by random draw through BBC Shows and Tours. The audience draw has closed, so the show is one to watch at home. It is shown on BBC One and iPlayer, hosted by Rylan and Michelle Visage."
   - q: "Is public transport free on New Year's Eve in London?"
     a: "No. Free travel ended after 31 December 2019, when TfL last ran it from 23:45 to 04:30. In November 2021 TfL said the pandemic's effect on its finances meant it could not offer free travel on New Year's Eve, and it has not returned. You pay as normal — touch in and out with contactless or Oyster."
   - q: "Is the London New Year's Day Parade free to watch?"
@@ -35,9 +35,9 @@ faq:
     a: "1pm to 4.30pm on Friday 1 January 2027, with all grandstands opening at 12 noon. The route runs from just off Piccadilly near Green Park station, along Regent Street St James's, Pall Mall, past Trafalgar Square and down Whitehall to finish at Parliament Square."
 ---
 
-**London's New Year's Eve fireworks are ticketed, paid and fenced, and they sell out.** [City Hall's page for the 2026 display](https://www.london.gov.uk/events/london-new-years-eve-2026) confirms the fireworks return on Thursday 31 December, running 8pm to 12.30am. **The second and final batch of tickets went on sale at 12 noon on Friday 20 November 2026.**
+**London's New Year's Eve fireworks are ticketed, paid and fenced, and they sell out.** [City Hall's page for the 2026 display](https://www.london.gov.uk/events/london-new-years-eve-2026) confirms the fireworks return on Thursday 31 December, running 8pm to 12.30am. **The final batch of tickets is on sale.**
 
-> 💡 **The Short Version:** The fireworks are **not free and not open access** — six fenced viewing areas, tickets only, through Ticketmaster. **The second and final batch of tickets went on sale at 12 noon on Friday 20 November**. The 2026 prices are **£40 to £55**, with a **£20 discount** for London postcodes. There are **no free viewpoints in any Royal Park** — Primrose Hill is locked overnight. **Travel is not free**; that ended after 2019. The **London Parade on 1 January is confirmed, free to watch standing, 1pm to 4.30pm**.
+> 💡 **The Short Version:** The fireworks are **not free and not open access** — six fenced viewing areas, tickets only, through Ticketmaster. **The final batch of tickets is on sale**. The 2026 prices are **£40 to £55**, with a **£20 discount** for London postcodes. There are **no free viewpoints in any Royal Park** — Primrose Hill is locked overnight. **Travel is not free**; that ended after 2019. The **London Parade on 1 January is confirmed, free to watch standing, 1pm to 4.30pm**.
 
 ---
 
@@ -45,12 +45,12 @@ faq:
 
 | What | Where it stands |
 | --- | --- |
-| Mayor's Thames fireworks, 31 Dec 2026 | Confirmed by City Hall, 8pm to 12.30am. Second and final batch of tickets on sale from 12 noon on Friday 20 November |
-| Fireworks tickets | £55 / £35 (Category A) and £40 / £20 (Category B); up to 4 per buyer; released in two batches, the second and final one at 12 noon on 20 November |
+| Mayor's Thames fireworks, 31 Dec 2026 | Confirmed by City Hall, 8pm to 12.30am. Tickets released in two batches; the final batch is on sale through Ticketmaster |
+| Fireworks tickets | £55 / £35 (Category A) and £40 / £20 (Category B); up to 4 per buyer; released in two batches, with the final batch on sale |
 | London Parade, 1 Jan 2027 | Confirmed. 1pm to 4.30pm, tickets on sale since 1 July 2026 |
 | TfL Christmas and New Year travel | Overview published for 24 December to 3 January: most services run through the night on New Year's Eve, with a fuller plan to follow |
-| Royal Parks closure notice | Not issued. The 2025 notices went out on 23 September and 10 December |
-| BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; audience recorded 25 November, draw closed 18 November |
+| Royal Parks closures | In 2025 the notices went out on 23 September and 10 December; the closures that followed are in the table below |
+| BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; recorded 25 November |
 | Thames boat parties | On sale, from £240 per person for 31 December 2026; the Jewel of London's Silver VIP balcony and the Sapphire of London family cruise are sold out |
 | Hotel dinners | On sale, such as The Ritz's gala dinner at £1,500 a head |
 | Hyde Park Winter Wonderland | Confirmed. 19 November 2026 to 3 January 2027, open on 31 December until 10pm |
@@ -106,7 +106,7 @@ The only legitimate resale route is **Ticketmaster's Fan-to-Fan platform, at fac
 
 **The Londoner discount is worth £20 a ticket**, applied at checkout against your card's billing address. Enter the postcode without spaces and in capitals, and be ready to prove it on the night; mismatched bookings have been cancelled without warning.
 
-**When does it go on sale?** Tickets were released in two batches. **The second and final batch went on sale at 12 noon on Friday 20 November 2026**, through the link on [City Hall's 2026 event page](https://www.london.gov.uk/events/london-new-years-eve-2026).
+**When can you buy?** Tickets were released in two batches, and **the final batch is on sale**, through the link on [City Hall's 2026 event page](https://www.london.gov.uk/events/london-new-years-eve-2026).
 
 ---
 
@@ -134,9 +134,9 @@ For a view of London rather than of the fireworks, our guide to the [best views 
 
 ## The BBC's New Year's Eve show
 
-**The Big NYE Party with Steps & Blue** is BBC One's New Year's Eve show for 2026, also on iPlayer. [The BBC announced it on 16 November](https://www.bbc.co.uk/mediacentre/2026/steps-blue-new-years-eve-bbc/): Steps and Blue share the bill for the first time, hosted by Rylan and Michelle Visage, with a set built from their biggest hits, including Steps' "Tragedy" and Blue's "All Rise". It is a BBC Studios Music production, and the BBC has not yet published a broadcast time.
+**The Big NYE Party with Steps & Blue** is BBC One's New Year's Eve show for 2026, also on iPlayer. [The BBC announced it on 16 November](https://www.bbc.co.uk/mediacentre/2026/steps-blue-new-years-eve-bbc/): Steps and Blue share the bill for the first time, hosted by Rylan and Michelle Visage, with a set built from their biggest hits, including Steps' "Tragedy" and Blue's "All Rise". It is a BBC Studios Music production for BBC One and iPlayer.
 
-It is not the fireworks. The audience recording is on **25 November 2026 at BBC Television Centre in Shepherd's Bush**, a standing audience with a New Year's Eve party dress code and no filming or photos allowed. Audience tickets were free by random draw through [BBC Shows and Tours](https://www.bbc.co.uk/showsandtours/shows/the-big-nye-party-25nov26), maximum two per applicant, and the draw closed at 11.59pm on 18 November. Unsuccessful applicants stay on a waiting list in case tickets are released, and every guest needs original photo ID matching the name on the ticket.
+It is not the fireworks. The audience recording took place on **25 November 2026 at BBC Television Centre in Shepherd's Bush**, with a standing audience, a New Year's Eve party dress code and free tickets by random draw through [BBC Shows and Tours](https://www.bbc.co.uk/showsandtours/shows/the-big-nye-party-25nov26). The programme goes out on BBC One and iPlayer for New Year's Eve.
 
 ---
 
@@ -264,4 +264,3 @@ Or book a table for 7pm, walk home and have a lie-in; our [cocktail bars](/artic
 
 ---
 
-*Anything labelled "2025" is a guide only — check the official page before you buy.*

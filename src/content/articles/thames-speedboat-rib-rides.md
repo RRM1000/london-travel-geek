@@ -3,7 +3,7 @@ title: "Thames Speedboat and RIB Rides in London: Operators, Prices and Rules"
 seoTitle: "Thames Speedboat Rides London: Prices and Rules"
 description: "Two operators run Thames RIB speedboat rides in London. Thames Rockets leaves London Eye Pier from £59.95, Thames RIB Experience leaves Tower, Westminster and Embankment from £37. Routes, lengths, 35-knot top speeds and who is not allowed on board."
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-04
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -12,7 +12,7 @@ tags: [Thames speedboats, RIB rides, Thames Rockets, Thames RIB Experience, Tham
 draft: false
 faq:
   - q: "How much is a speedboat ride on the Thames?"
-    a: "From £37 for 20 minutes with Thames RIB Experience from Tower Millennium Pier, and from £59.95 for 50 minutes with Thames Rockets from London Eye Pier (November 2026). Longer Thames Barrier runs cost from £74 (70 minutes, Thames RIB Experience) and from £84.95 (80 minutes, Thames Rockets). Child fares are about £4 to £20 lower."
+    a: "From £37 for 20 minutes with Thames RIB Experience from Tower Millennium Pier, and from £59.95 for 50 minutes with Thames Rockets from London Eye Pier (4 December 2026). Longer Thames Barrier trips cost from £74 (70 minutes, Thames RIB Experience) and from £84.95 (80 minutes, Thames Rockets). Child fares are about £4 to £20 lower."
   - q: "How fast do the Thames speedboats go?"
     a: "Thames Rockets quotes 35mph and Thames RIB Experience quotes 35 knots, which is about 40mph. Both sail slowly through central London for the sightseeing and open up downriver of Tower Bridge. Thames RIB Experience says its boats are licensed by the Port of London Authority to exceed the river's 12-knot speed restriction."
   - q: "Where do the Thames RIB speedboats leave from?"

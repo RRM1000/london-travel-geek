@@ -3,7 +3,7 @@ title: "The Bayeux Tapestry at the British Museum: Tickets, Dates and What's on 
 seoTitle: "Bayeux Tapestry, British Museum: Tickets and Dates"
 description: "The Bayeux Tapestry is in Room 30 of the British Museum until 11 July 2027. Tickets to 31 March are sold out and April to July goes on sale in early 2027. Prices, member booking, the route through the room and the scenes to look for."
 publishedAt: 2026-11-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-04
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -37,7 +37,7 @@ faq:
 
 > 💡 **The Short Version:**
 > - **Where and when:** Room 30 of the British Museum, from 10 September 2026 to **11 July 2027**, on loan from France. Open Sunday to Wednesday 10:00 to 18:00 and Thursday to Saturday 10:00 to 21:00.
-> - **Tickets to 31 March 2027 are sold out.** April to July 2027 goes on sale in **early 2027**; members who joined by 16 September 2026 get a priority window in January. Sign up to the museum's newsletter to hear when.
+> - **Tickets to 31 March 2027 are sold out.** Members who joined by 16 September 2026 get a priority window in January 2027; April to July 2027 tickets go on sale in **early 2027**. Sign up to the museum's newsletter to hear when.
 > - **Adults £33**, £27 off-peak, £25 super off-peak. Under-16s are free with an adult, up to four per adult. A booking takes up to ten tickets and only the booker can use them.
 > - **The visit takes about 40 minutes**, one way and timed, with no photos. Allow one to two hours for the queues.
 > - **Can't get in?** The museum's [online experience](https://www.britishmuseum.org/bayeux-tapestry-online-experience) has every scene in zoomable high resolution, free. The rest of the museum is free too; our [British Museum guide](/articles/british-museum-guide/) covers it.

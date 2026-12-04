@@ -3,8 +3,8 @@ title: "Madame Tussauds London: Tickets, Combos, Queues and What's Inside"
 seoTitle: "Madame Tussauds London Tickets: Prices, Combos, Tips"
 description: "Madame Tussauds London tickets are from £27 online and £39 at the door. Fast Track, the London Eye and five-attraction combos, the Merlin Annual Pass, the rail third off, queues and the zones inside."
 publishedAt: 2026-11-15
-updatedAt: 2026-11-15
-reviewBy: 2026-12-07
+updatedAt: 2026-12-04
+reviewBy: 2026-12-24
 sites:
   - london
 canonicalSite: london
@@ -25,7 +25,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are Madame Tussauds London tickets?"
-    a: "From £27 for an adult and £24 for a child aged 2 to 15 booked online, against £39 and £35 at the door (November 2026). Under-2s go free. Online prices rise on busy dates, so book early."
+    a: "From £27 for an adult and £24 for a child aged 2 to 15 booked online, against £39 and £35 at the door (4 December 2026). Under-2s go free. Online prices rise on busy dates, so book early."
   - q: "Is Fast Track worth it at Madame Tussauds?"
     a: "Flexi Fast Track is from £37 online (£49 at the door) and buys a separate entrance plus entry at any time on your chosen day. It pays at weekends and in school holidays, the busiest days by Madame Tussauds' own account; on a weekday in term time a standard timed ticket is enough."
   - q: "How long does Madame Tussauds take?"
@@ -41,7 +41,7 @@ faq:
 Madame Tussauds London is the original of the waxworks chain, on Marylebone Road since 1884, behind a green copper dome two minutes from Baker Street. Inside are more than 150 figures across eight themed zones, a black-cab dark ride through London's history and a 4D cinema.
 
 > 💡 **The Short Version:**
-> - **The price:** An adult ticket is **from £27 online** and **£39 at the door**; a child aged 2 to 15 is **from £24 online** and **£35 at the door**; under-2s go free (November 2026). Online prices rise with demand.
+> - **The price:** An adult ticket is **from £27 online** and **£39 at the door**; a child aged 2 to 15 is **from £24 online** and **£35 at the door**; under-2s go free (4 December 2026). Online prices rise with demand.
 > - **Combos:** Tussauds plus the London Eye is **from £49**; all five Merlin London attractions (Tussauds, the Eye, SEA LIFE, the London Dungeon and Shrek's Adventure) are **from £59**. You get seven days to use the rest.
 > - **Queues:** weekends and school holidays are busiest. Flexi Fast Track (**from £37 online**) has its own entrance; otherwise book an early-morning or late-afternoon slot.
 > - **Allow two hours.** Last entry is two hours before closing: 16:00 on most days in November and December 2026.
@@ -222,7 +222,7 @@ Next door, the [Sherlock Holmes Museum](/articles/sherlock-holmes-london/) is at
 - **Carers** go free with proof such as a Blue Badge, PIP or DLA letter, or an Access Card.
 - **Step-free travel:** Madame Tussauds points to Marylebone station, whose platforms are step-free from the street. Our [step-free London guide](/articles/step-free-london/) has the Tube stations with lifts.
 
-*Prices and opening times as listed by Madame Tussauds London, November 2026.*
+*Prices and hours as listed by Madame Tussauds London, 4 December 2026.*
 
 ---
 
