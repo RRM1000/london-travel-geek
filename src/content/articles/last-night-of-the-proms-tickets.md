@@ -102,3 +102,4 @@ More London nights the public can get into, from award-ceremony red carpets to p
 - 🎬 **[How to See Stars at a London Film Premiere](/articles/film-premieres-london/)** — fan pens, ballots and ticketed premieres
 - 🍂 **[Things to Do in London in September](/articles/things-to-do-in-london-in-september/)** — the Last Night and the rest of the month
 - 🏛️ **[South Kensington Area Guide](/articles/south-kensington-area-guide/)** — the Royal Albert Hall and the museums round it
+- 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts

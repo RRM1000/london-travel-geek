@@ -539,6 +539,6 @@ The bookings lean soul, funk and covers, and the room is a restaurant that hosts
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🌙 **[Late-Night Eating in London](/articles/late-night-eating-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🍜 **[Soho Area Guide](/articles/soho-area-guide/)**

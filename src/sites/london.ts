@@ -64,7 +64,7 @@ export const londonSite: SiteConfig = {
         { label: "What's on", href: "/whats-on/" },
         // In for Shopping (23 Nov 2026): the home page no longer lists events, so the nav has to reach them.
         { label: "Big events this year", href: "/whats-on/big-events/" },
-        { label: "Free things to do", href: "/free/" },
+        { label: "Free things to do", href: "/articles/free-things-to-do-london/" },
         { label: "Best museums", href: "/articles/best-museums-london/" },
         { label: "Hidden London", href: "/articles/hidden-london-secret-places/" },
         { label: "London with children", href: "/articles/london-with-children/" },

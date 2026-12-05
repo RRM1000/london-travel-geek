@@ -224,5 +224,6 @@ For Wembley, our [where to stay near Wembley Stadium](/articles/where-to-stay-ne
 - 🏟️ **[London Stadium Travel Guide](/articles/london-stadium-travel-guide/)**
 - 🏟️ **[The O2 Travel Guide](/articles/the-o2-travel-guide/)**
 - 🏉 **[Twickenham Stadium Travel Guide](/articles/twickenham-stadium-travel-guide/)**
+- 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts
 
 *Dates and on-sale status as at 14 November 2026. New dates are announced every week and sell-outs change daily, so check the venue's page before you book.*

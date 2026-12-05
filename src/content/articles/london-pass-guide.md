@@ -377,7 +377,7 @@ The baseline, and for most readers the answer. Book in advance, on the attractio
 
 ## Continue planning your London trip
 
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - ⚓ **[Cutty Sark and the National Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/)** — Greenwich tickets and discounts.
 - 👀 **[The Best Views in London](/articles/best-views-london/)**

@@ -262,7 +262,7 @@ Postman's Park, St Dunstan in the East, Leadenhall Market, Colville Place, Neal'
 
 ## Continue planning your London trip
 
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)** — bars behind fridges, bookcases and unmarked doors
 - 🎨 **[London's Street Art and Banksys](/articles/london-street-art/)**
 - 🎬 **[London Filming Locations](/articles/london-filming-locations/)**

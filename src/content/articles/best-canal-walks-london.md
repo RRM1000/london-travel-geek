@@ -236,7 +236,7 @@ There is a third, **Eyre's Tunnel**, at just 53 yards near Lisson Grove — shor
 - 🏘️ **[Camden Area Guide](/articles/camden-area-guide/)**
 - 🚉 **[King's Cross Area Guide](/articles/kings-cross-area-guide/)**
 - 🕵️ **[Hidden London](/articles/hidden-london-secret-places/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)**
 
 ---

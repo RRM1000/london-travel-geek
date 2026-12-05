@@ -34,10 +34,10 @@ almost entirely bed, dinner and how many ticketed attractions you buy.
 
 This page is what things cost and how to pay less for them. The other half —
 everything in London that charges nothing at all — is
-**[free things to do in London](/free/)**, which is a longer list than most
+**[free things to do in London](/articles/free-things-to-do-london/)**, which is a longer list than most
 people expect.
 
-> 💡 **The Short Version:** A careful day in London is about **£32** and a comfortable one about **£150**. **Transport caps at £8.90**, so you cannot overspend on it. **Set lunch** at a good restaurant is routinely half the evening price for the same kitchen. **ICCO** does a twelve-inch pizza for **£3.95**. A **dorm bed** near King's Cross starts about **£11** and a **capsule at Piccadilly Circus** about **£33**. And the sightseeing can cost nothing — [the free list](/free/) runs to hundreds of entries.
+> 💡 **The Short Version:** A careful day in London is about **£32** and a comfortable one about **£150**. **Transport caps at £8.90**, so you cannot overspend on it. **Set lunch** at a good restaurant is routinely half the evening price for the same kitchen. **ICCO** does a twelve-inch pizza for **£3.95**. A **dorm bed** near King's Cross starts about **£11** and a **capsule at Piccadilly Circus** about **£33**. And the sightseeing can cost nothing — [the free list](/articles/free-things-to-do-london/) runs to hundreds of entries.
 
 *Prices checked September 2026. Fares and caps are TfL's published 2026 rates; meal prices are from the operators' own menus. No paid placements.*
 
@@ -63,7 +63,7 @@ transport in London unless you take taxis or buy paper tickets.
 **Seeing things is the line most people get wrong in both directions.** London
 gives away more than almost any city — every national museum, the highest
 viewing floor, a seat in a courtroom — so a full day of good sightseeing can
-cost nothing. [Free things to do in London](/free/) is the whole of
+cost nothing. [Free things to do in London](/articles/free-things-to-do-london/) is the whole of
 it, written out. What breaks a budget is buying six ticketed attractions at
 £30 each when two would have been the memorable ones.
 
@@ -166,7 +166,7 @@ Accommodation is the line that breaks most London budgets, and the one cheap opt
 ## The three lines that break a budget
 
 1. **Accommodation.** The one unavoidable expense, and Zone 2 with good transport beats Zone 1 every time.
-2. **Paid attractions.** The Tower, the Shard, Madame Tussauds and the Eye cost £25 or more each. Pick two, not six — and check [what is free](/free/) before you pick at all.
+2. **Paid attractions.** The Tower, the Shard, Madame Tussauds and the Eye cost £25 or more each. Pick two, not six — and check [what is free](/articles/free-things-to-do-london/) before you pick at all.
 3. **Drinking.** A pint is £6–£8 in central London. Wetherspoons and the outer zones are roughly half that.
 
 Nothing else on the list moves the total much. The museums, the parks, the views, the walking and the markets are where London is generous, and no amount of careful planning saves you as much as choosing the right bed and buying two tickets instead of six.
@@ -181,7 +181,7 @@ Nothing else on the list moves the total much. The museums, the parks, the views
 - ⚽ **[Premier League Tickets in London](/articles/premier-league-tickets-london/)** — top-flight football needs a paid membership, but London’s lower-league clubs sell to anyone from £20
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)** — and [tax-free shopping](/articles/tax-free-shopping-london/), including why you cannot claim the VAT back
 - 🎁 **[Gifts and Souvenirs from London](/articles/london-gifts-souvenirs/)** — tea from £5.95, and the museum shops that need no ticket
-- 🎪 **[Free Things to Do in London](/free/)** — the other half of this page: every national museum, the highest viewing floor in the city, and a seat in the public gallery at the Old Bailey
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)** — the other half of this page: every national museum, the highest viewing floor in the city, and a seat in the public gallery at the Old Bailey
 - 🧭 **[Solo Travel in London](/articles/solo-travel-london/)** — hostels, capsules and what a day costs when nobody splits the bill
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🏷️ **[London Deals This Month](/articles/london-deals-this-month/)** — the dated theatre, attraction, rail and day-trip offers for the month ahead
@@ -215,3 +215,5 @@ Nothing else on the list moves the total much. The museums, the parks, the views
 - 🎓 **[Student Restaurant Discounts](/articles/student-discounts-london/)**: what UNiDAYS, Student Beans and a student card get you
 - 🎂 **[Birthday Freebies in London](/articles/birthday-freebies-london/)**: the free meals, desserts and drinks for signing up
 - 🧭 **[London Travel Guide](/articles/london-travel-guide/)** — a first trip in planning order, from the ETA to day trips
+- ⚖️ **[Watching a Trial in London](/articles/watch-a-trial-london/)**: the Old Bailey, Supreme Court and Royal Courts of Justice, with the ID, phone and bag rules
+- 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts

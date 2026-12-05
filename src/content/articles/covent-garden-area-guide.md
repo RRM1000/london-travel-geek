@@ -283,6 +283,8 @@ The [Christmas walk](/articles/christmas-walk-london/) comes here from the South
 4. **Eating on the Piazza itself.** Restaurants there charge a premium for the location. Walk two minutes to Seven Dials or Monmouth Street.
 5. **Taking a taxi within the West End.** Traffic is slow enough that walking is usually faster.
 
+The Royal Opera House sells £30 tickets to 16 to 25 year olds through Young RBO, and English National Opera is on St Martin's Lane; our guide to [cheap ballet, opera and classical music](/articles/cheap-ballet-opera-classical-london/) has the schemes.
+
 ## Where to stay
 
 Central, well connected and expensive. Good if you are here for theatre and want to walk home after a show.

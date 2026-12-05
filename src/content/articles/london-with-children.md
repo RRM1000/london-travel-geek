@@ -356,7 +356,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 - 🎄 **[Christmas Shows and Pantomimes in London](/articles/christmas-shows-london/)** - pantos, Nutcrackers and shows for under-fives, with age guidance
 - ⚽ **[Premier League Tickets in London](/articles/premier-league-tickets-london/)** — under-12s get in for £5 at Charlton against £39 for a junior Premier League seat
 - 🏛️ **[Houses of Parliament Tours](/articles/houses-of-parliament-tour-guide/)** — the family audio tour, one child free per paying adult, on Saturdays and in recess.
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🖼️ **[National Gallery Guide](/articles/national-gallery-guide/)** — the free Welcome Space at weekends and Canvas Quest, a hide-and-seek game for ages 7 and over
 - ⚓ **[Cutty Sark and the National Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/)** — the Ahoy! gallery for under-7s, the Cove playground and the ship.

@@ -115,7 +115,7 @@ faq:
 - **A bed** starts at about £11 in a dorm near King's Cross and £33 in a capsule at Piccadilly Circus.
 - **Set lunches** at good restaurants are routinely half the evening price for the same kitchen.
 - **The 2for1 attraction offers with a National Rail ticket need two people.** There is no single-visitor version ([2for1 guide](/articles/national-rail-2for1-london-attractions/)).
-- **Most of the big museums are free**, and [the free list](/free/) runs to hundreds of entries.
+- **Most of the big museums are free**, and [the free list](/articles/free-things-to-do-london/) runs to hundreds of entries.
 
 ## The solo guides
 

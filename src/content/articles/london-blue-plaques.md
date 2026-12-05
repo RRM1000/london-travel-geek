@@ -378,7 +378,7 @@ For the full breakdown of the schemes, the colours and the rules, see our **[gui
 - 🗺️ **[Every plaque in London on one map](/plaques/)**
 - 🎬 **[London Filming Locations](/articles/london-filming-locations/)**
 - 🏰 **[Historic Houses in London](/articles/historic-houses-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 📚 **[Bloomsbury Area Guide](/articles/bloomsbury-area-guide/)**
 - 🌳 **[Hampstead Area Guide](/articles/hampstead-area-guide/)**
 - 🛍️ **[Mayfair Area Guide](/articles/mayfair-area-guide/)**

@@ -3,6 +3,16 @@
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)scripts/db' ':(exclude)supabase' ':(exclude)Open database viewer.cmd'",
   "redirects": [
     {
+      "source": "/free",
+      "destination": "/articles/free-things-to-do-london/",
+      "permanent": true
+    },
+    {
+      "source": "/free/",
+      "destination": "/articles/free-things-to-do-london/",
+      "permanent": true
+    },
+    {
       "source": "/ads.txt",
       "destination": "https://adstxt.mediavine.com/sites/1f35f700-ab2d-4ad3-a29d-2c56589e4ac1/ads.txt",
       "permanent": true

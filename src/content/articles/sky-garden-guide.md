@@ -245,6 +245,6 @@ Four other high viewpoints are within a short walk or a Tube stop. Our [best vie
 - 🍹 **[The Best Rooftop Bars in London](/articles/best-rooftop-bars-london/)** — the Sky Garden against the other roofs, and which are open in winter
 - 🌿 **[Unusual Restaurants in London](/articles/unusual-restaurants-london/)** — Darwin Brasserie among the rooms that are worth eating in for the setting.
 - 🏰 **[Tower of London Guide](/articles/tower-of-london-guide/)** — tickets and hours for the fortress you look down on from the terrace.
-- 💷 **[London on a Budget](/articles/london-on-a-budget/)** and **[Free Things to Do in London](/free/)** — the free viewpoints, museums and walks.
+- 💷 **[London on a Budget](/articles/london-on-a-budget/)** and **[Free Things to Do in London](/articles/free-things-to-do-london/)** — the free viewpoints, museums and walks.
 - 🛏️ **[Where to Stay in the City of London](/articles/where-to-stay-city-of-london/)** — hotels within a short walk of Fenchurch Street.
 - ♿ **[Step-Free London](/articles/step-free-london/)** — lifts and level access at the Sky Garden and the other big sights.

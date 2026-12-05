@@ -172,7 +172,7 @@ Walk east from there to the **Woolwich Ferry**, which is free, takes vehicles an
 - 🛶 **[Best Canal Walks in London](/articles/best-canal-walks-london/)**
 - 🚇 **[Canary Wharf to Greenwich Under the River](/articles/canary-wharf-greenwich-walk/)**
 - 🥾 **[The Hampstead Heath to Primrose Hill Walk](/articles/hampstead-heath-primrose-hill-walk/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 👀 **[The Best Views in London](/articles/best-views-london/)**
 - 🍺 **[Historic Pubs and Dining Rooms in London](/articles/historic-pubs-dining-rooms-london/)**
 - ⛵ **[Greenwich Area Guide](/articles/greenwich-area-guide/)**

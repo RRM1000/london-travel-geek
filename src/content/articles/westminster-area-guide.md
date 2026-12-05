@@ -251,6 +251,8 @@ The [Fitzrovia to Mayfair walk](/articles/fitzrovia-mayfair-walk/) finishes at G
 5. **Eating beside Westminster Bridge.** The restaurants immediately around the bridge are poor value. Head north instead.
 6. **Taking the Tube one stop to Waterloo.** Walking across the bridge takes ten minutes and is the better experience.
 
+The Supreme Court on Parliament Square lets visitors sit in on hearings from Monday to Friday; see [how to watch a trial in London](/articles/watch-a-trial-london/).
+
 ## Where to stay
 
 Convenient for sightseeing, quiet at night, and short on evening life — most of Westminster empties after office hours.

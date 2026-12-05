@@ -376,7 +376,7 @@ Every English monarch since 1066 has been crowned here, and more than three thou
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🎨 **[The Best Art Galleries in London](/articles/best-galleries-london/)**
 - 🍺 **[Historic Pubs and Dining Rooms in London](/articles/historic-pubs-dining-rooms-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 👑 **[Westminster Area Guide](/articles/westminster-area-guide/)**
 - ⛵ **[Greenwich Area Guide](/articles/greenwich-area-guide/)**
 - ⚓ **[Cutty Sark and the National Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/)** — the free Queen's House and the ship.

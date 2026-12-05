@@ -189,7 +189,7 @@ You pay once a year for a bundle of free tickets plus a standing discount. They 
 - 🎞️ **[BFI London Film Festival: Dates and Tickets](/articles/london-film-festival/)**
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)**
 - 🏷️ **[London Deals This Month](/articles/london-deals-this-month/)** — theatre sales, cheap fares and attraction offers, refreshed monthly
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 
 ---
 

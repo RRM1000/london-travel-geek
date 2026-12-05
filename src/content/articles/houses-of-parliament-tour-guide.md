@@ -285,3 +285,4 @@ The **Jubilee Café** is in the converted stable block just off Westminster Hall
 - ♿ **[Step-Free London](/articles/step-free-london/)**: accessible routes to the major sights.
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)**: free sights across central London.
 - 🛏️ **[Where to Stay in Westminster](/articles/where-to-stay-westminster/)**: hotels within walking distance of Parliament.
+- ⚖️ **[Watching a Trial in London](/articles/watch-a-trial-london/)**: the Old Bailey, Supreme Court and Royal Courts of Justice, with the ID, phone and bag rules

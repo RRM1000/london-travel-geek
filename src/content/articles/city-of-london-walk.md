@@ -258,12 +258,13 @@ The route is **step-free on pavements throughout** and never more than five minu
 - **[Shoreditch and Spitalfields](/articles/shoreditch-spitalfields-walk/)** — Spitalfields is a short walk north of Bank, where this one starts.
 - **[Bankside and Borough](/articles/bankside-borough-walk/)** — finishes at St Paul's over the Millennium Bridge, ten minutes west of Bank along Cheapside, so walk it first and start this one after.
 - **[The Harry Potter filming locations walk](/articles/harry-potter-filming-locations-walk/)** — starts at Leadenhall Market, stop 3 here, and runs to Westminster by way of the Leaky Cauldron door, the Millennium Bridge and Gringotts.
+- **[Watching a trial at the Old Bailey](/articles/watch-a-trial-london/)** — the public gallery a few minutes from St Paul's, with the ID and phone rules.
 
 ## What to do with the rest of the day
 
 - **[The City of London area guide](/articles/city-of-london-area-guide/)** — St Paul's, Smithfield, the Roman amphitheatre under the Guildhall, and where to stay.
 - **[Sky Garden guide](/articles/sky-garden-guide/)** — how to get a free ticket for the glasshouse on the Walkie-Talkie, and the ways in without one.
-- **[Free things to do in London](/free/)** — nine of these eleven stops cost nothing.
+- **[Free things to do in London](/articles/free-things-to-do-london/)** — nine of these eleven stops cost nothing.
 - **[London's best markets](/articles/best-london-markets/)** — where Leadenhall sits among them, and which days the others run.
 - **[Thames walks](/articles/london-walks-along-the-thames/)** — pick up the river path at Tower Bridge and keep going.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

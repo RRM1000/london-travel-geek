@@ -60,7 +60,7 @@ London Theatre Geek keeps the [current West End offers](https://www.londontheatr
 
 ## Museums and exhibitions in December 2026
 
-The national museums are free all year; see [free things to do in London](/free/). The paid exhibitions have these cuts in December:
+The national museums are free all year; see [free things to do in London](/articles/free-things-to-do-london/). The paid exhibitions have these cuts in December:
 
 - **Renoir and Love, [National Gallery](/articles/national-gallery-guide/)**: **pay what you wish, from £1, every Friday evening to 15 January 2027**. Otherwise £20 off-peak Sunday to Thursday, £25 on Friday and Saturday, £15 from 5pm to 6pm Sunday to Thursday, and free for under-18s. The exhibition closes on 31 January 2027 ([National Gallery](https://www.nationalgallery.org.uk/exhibitions/renoir-and-love)).
 - **Frida: The Making of an Icon, [Tate Modern](/articles/tate-modern-guide/)**: runs to 3 January 2027, with **£5 tickets for 16 to 25s** through Tate Collective (see the table below). Tate Modern is open until 9pm on Fridays and Saturdays ([Tate](https://www.tate.org.uk/visit/tate-modern)).
@@ -163,7 +163,7 @@ Every student and under-25 scheme for theatre, cinema, gyms and travel is in our
 - 🎟️ **[National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/)** — which train tickets count, and the blackout dates
 - 🎬 **[Cinema Deals in London](/articles/cinema-deals-london/)** — the free screenings, the under-25 prices and the subscriptions
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🗺️ **[Day Trips from London](/articles/day-trips-from-london/)**
 
 ---

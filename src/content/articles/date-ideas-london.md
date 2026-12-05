@@ -253,7 +253,7 @@ Opened in 1911, with **98 leather armchairs**, sofas across the back row and **d
 - **Live music and comedy:** [Ain't Nothin' But](#aint-nothin-but-soho) before its cover charge starts, and Angel Comedy every night.
 - **Columbia Road** on a Sunday morning, for flowers you can carry home.
 
-Our [free things to do](/free/) page has the full list.
+Our [free things to do](/articles/free-things-to-do-london/) page has the full list.
 
 ### Deals that make dinner cheaper
 

@@ -334,7 +334,7 @@ The route also works in reverse. We run it north because it finishes at the free
 - **[Houses of Parliament tours and Big Ben](/articles/houses-of-parliament-tour-guide/)** — the paid tours, the 334-step Big Ben climb and the free ways in, for stop 2.
 - **[The best walking tours in London](/articles/best-walking-tours-london/)** — the same ground with a guide, from a Blue Badge walk round the Abbey to the Changing of the Guard.
 - **[The South Bank walk](/articles/south-bank-walk/)** — starts on the far side of Westminster Bridge and runs east to Tower Bridge. The two make a full day.
-- **[Free things to do in London](/free/)** — nine of these eleven stops cost nothing.
+- **[Free things to do in London](/articles/free-things-to-do-london/)** — nine of these eleven stops cost nothing.
 - **[The best views in London](/articles/best-views-london/)** — including the Westminster Cathedral tower, a detour on this page.
 - **[Thames walks](/articles/london-walks-along-the-thames/)** — pick up the river at Westminster Pier and keep going in either direction.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

@@ -270,5 +270,5 @@ Walked in reverse it still works, but it ends at a station, not a lunch.
 - **[The King's Cross area guide](/articles/kings-cross-area-guide/)** — the British Library, Platform 9¾, Keystone Crescent and where to stay.
 - **[The Camden area guide](/articles/camden-area-guide/)** — which of the five markets is which, the boat trips, and Primrose Hill.
 - **[The best canal walks in London](/articles/best-canal-walks-london/)** — the other four sections of the Regent's Canal, including the two tunnels with no towpath.
-- **[Free things to do in London](/free/)** — every stop on this walk costs nothing.
+- **[Free things to do in London](/articles/free-things-to-do-london/)** — every stop on this walk costs nothing.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

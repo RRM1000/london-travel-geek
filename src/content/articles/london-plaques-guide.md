@@ -172,4 +172,4 @@ A guided walk will take you to the plaques worth the detour.
 - 🗺️ **[Every plaque in London on one map](/plaques/)**
 - 🎨 **[London Street Art](/articles/london-street-art/)**
 - 🕵️ **[Hidden London](/articles/hidden-london-secret-places/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**

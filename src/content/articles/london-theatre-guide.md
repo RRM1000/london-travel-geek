@@ -160,7 +160,7 @@ We run a **[dedicated London theatre site](https://www.londontheatregeek.co.uk/)
 ## Continue planning your London trip
 
 - 🏰 **[Disney in London](/articles/disney-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🎤 **[The Best Cabaret in London](/articles/best-cabaret-london/)**
 - 🏆 **[Olivier Awards Tickets](/articles/olivier-awards-tickets/)** — the free green-carpet places and how to get one
 - 🎬 **[The Best Cinemas in London](/articles/best-cinemas-london/)**
@@ -168,5 +168,6 @@ We run a **[dedicated London theatre site](https://www.londontheatregeek.co.uk/)
 - 🏛️ **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**
 - 🚶 **[Covent Garden walk](/articles/covent-garden-walk/)** — starts at the Official London Theatre Ticket Booth in Leicester Square and passes the Royal Opera House at stop nine of eleven.
 - 🌉 **[South Bank Area Guide](/articles/south-bank-area-guide/)**
+- 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts
 
 For the restaurants and sights that also need booking ahead, see [what to book in advance in London](/articles/what-to-book-in-advance-london/).

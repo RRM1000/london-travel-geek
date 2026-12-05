@@ -244,4 +244,5 @@ If none of these suits, there are more guides to browse:
 - **Beyond the studio:** [Harry Potter in London](/articles/harry-potter-london/) covers the filming locations and shops.
 - **By occasion:** [date ideas](/articles/date-ideas-london/), [a hen do](/articles/hen-do-london/), [a stag do](/articles/stag-do-london/), [things to do alone](/articles/things-to-do-alone-london/) and [the best comedy clubs](/articles/best-comedy-clubs-london/).
 - **When it pours:** [London in the rain](/articles/london-in-the-rain/).
+- **Courtrooms and concerts:** [watch a trial](/articles/watch-a-trial-london/) at the Old Bailey or the Supreme Court, or [see ballet, opera and classical music cheaply](/articles/cheap-ballet-opera-classical-london/).
 

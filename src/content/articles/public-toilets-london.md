@@ -189,7 +189,7 @@ Fitzrovia's **Attendant** coffee shop trades from a Victorian gentleman's conven
 - 🛶 **[Best Canal Walks in London](/articles/best-canal-walks-london/)**
 - 🚇 **[Getting Around London: Transport Guide](/articles/getting-around-london-transport-guide/)**
 - ♿ **[Step-Free London](/articles/step-free-london/)** — accessible stations, Changing Places toilets and attraction access
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏥 **[Healthcare in London for Visitors](/articles/healthcare-for-visitors-london/)** — NHS, A&E and pharmacies, for visitors
 
 ---

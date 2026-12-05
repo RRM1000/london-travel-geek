@@ -312,5 +312,5 @@ The route is **flat and short**, and no point on it is more than about six minut
 - **[The South Bank walk](/articles/south-bank-walk/)** — cross Waterloo Bridge from Somerset House and pick it up at the halfway point.
 - **[The London theatre guide](/articles/london-theatre-guide/)** — how the West End, off-West End and fringe differ, and how day seats actually work.
 - **[London's best markets](/articles/best-london-markets/)** — where the Apple Market and Jubilee sit among them, and which days the others run.
-- **[Free things to do in London](/free/)** — ten of these eleven stops cost nothing.
+- **[Free things to do in London](/articles/free-things-to-do-london/)** — ten of these eleven stops cost nothing.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

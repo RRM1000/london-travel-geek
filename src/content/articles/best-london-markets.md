@@ -375,7 +375,7 @@ Check the difference before you plan a morning around one.
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — Borough, Camden and Spitalfields with a guide and tastings
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🧭 **[Camden Market Guide](/articles/camden-market-guide/)** — the Lock, the Stables and Hawley Wharf, and the stalls to eat at
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)**

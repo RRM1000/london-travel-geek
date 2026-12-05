@@ -303,7 +303,7 @@ Windsor, Oxford, Cambridge, Bath and Brighton are all reachable, but on five day
 - 🏘️ **[Best London Areas to Visit](/articles/best-areas-to-visit-london/)**
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 👀 **[The Best Views in London](/articles/best-views-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🧳 **[Luggage Storage in London](/articles/luggage-storage-london/)** — where to leave a bag between checking out and flying home
 
 For the planning around the itinerary, from the airport to where to stay, see the [London travel guide](/articles/london-travel-guide/).

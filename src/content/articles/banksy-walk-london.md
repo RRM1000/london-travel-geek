@@ -279,6 +279,6 @@ Only the two museum detours and the places to eat have opening hours.
 
 - **[Banksy and London street art](/articles/london-street-art/)** — every surviving Banksy in London, the 2024 animals and the indoor collections.
 - **[The Shoreditch area guide](/articles/shoreditch-area-guide/)** — the murals on Rivington, Redchurch and Hanbury Streets, which change month to month.
-- **[Free things to do in London](/free/)** — every Banksy on this route costs nothing.
+- **[Free things to do in London](/articles/free-things-to-do-london/)** — every Banksy on this route costs nothing.
 - **[London's best markets](/articles/best-london-markets/)** — where Brick Lane and the Truman Brewery markets sit among the rest.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

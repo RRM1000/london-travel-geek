@@ -258,6 +258,8 @@ The [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at Lond
 3. **Surfacing at the wrong Bank exit.** A dozen exits across a large junction; check which one you want first.
 4. **Walking to Canary Wharf.** It is much further than it looks. Take the DLR from Bank.
 
+The public galleries at the Old Bailey are free, and our guide to [watching a trial in London](/articles/watch-a-trial-london/) has the photo ID, phone and bag rules. For free lunchtime music, St Bride's and St Lawrence Jewry are in [our cheap classical music guide](/articles/cheap-ballet-opera-classical-london/).
+
 ## Where to stay
 
 Transport links are good, and the area is quiet at night.

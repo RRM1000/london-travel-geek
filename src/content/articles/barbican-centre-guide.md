@@ -136,5 +136,6 @@ The Barbican runs **captioned**, **BSL-interpreted**, **audio-described** and **
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the Conservatory, the British Library and other places to go on your own
 - ☔ **[London in the Rain](/articles/london-in-the-rain/)**
 - 💻 **[Laptop-Friendly Cafés in London](/articles/laptop-friendly-cafes-london/)**: where to work, with hours and laptop rules, and the free alternatives
+- 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts
 
 *Prices and opening hours correct as of November 2026. The listings are read from the Barbican's box office and refresh daily.*

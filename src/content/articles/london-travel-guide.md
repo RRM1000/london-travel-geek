@@ -43,7 +43,7 @@ London rewards planning in the right order. The flight and the room decide most 
 > - **Getting in:** from Heathrow, the **Elizabeth line at £15.50**, 37 minutes to Tottenham Court Road; from Gatwick, **Southern to Victoria at £10.70** off-peak.
 > - **Getting around:** tap a contactless card or phone. Travel in Zones 1 and 2 **caps at £8.90 a day**. [Fares →](/articles/london-public-transport-costs-and-fares/)
 > - **Money:** contactless almost everywhere, but carry **£20–£40** in cash. Always pay in pounds. [Money →](/articles/money-in-london/)
-> - **What's free:** the British Museum, the Natural History Museum, the V&A, the National Gallery and Tate Modern. [Free things to do →](/free/)
+> - **What's free:** the British Museum, the Natural History Museum, the V&A, the National Gallery and Tate Modern. [Free things to do →](/articles/free-things-to-do-london/)
 
 ## When to go
 
@@ -176,7 +176,7 @@ The best free ones are the [Natural History Museum](/articles/natural-history-mu
 
 After those five, try [Greenwich](/articles/greenwich-area-guide/), [Camden](/articles/camden-area-guide/), [Notting Hill](/articles/notting-hill-area-guide/), [Shoreditch](/articles/shoreditch-area-guide/) or [Richmond](/articles/richmond-area-guide/).
 
-**Free:** most of the big museums and galleries cost nothing. Start with [the best museums](/articles/best-museums-london/), [the best galleries](/articles/best-galleries-london/), [the best free views](/articles/best-views-london/) and [the best parks](/articles/best-parks-gardens-london/). [The free list](/free/) has hundreds more.
+**Free:** most of the big museums and galleries cost nothing. Start with [the best museums](/articles/best-museums-london/), [the best galleries](/articles/best-galleries-london/), [the best free views](/articles/best-views-london/) and [the best parks](/articles/best-parks-gardens-london/). [The free list](/articles/free-things-to-do-london/) has hundreds more.
 
 **Paid:** before you buy a pass, read [whether the London Pass pays](/articles/london-pass-guide/). It often loses money, because the best museums are free. The [2FOR1 rail offer](/articles/national-rail-2for1-london-attractions/) halves the price of many attractions instead. [Unique experiences](/articles/unique-experiences-london/) covers the things you book, from speedboats to climbing the O2, and [immersive experiences](/articles/immersive-experiences-london/) covers the shows you walk through.
 

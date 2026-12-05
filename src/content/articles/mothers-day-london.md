@@ -118,7 +118,7 @@ Served on the hotel's **jade-and-white striped china** with smoked Scottish salm
 
 - **[Columbia Road Flower Market](https://www.columbiaroad.info/)** in Bethnal Green trades every Sunday from **8am until about 3pm**, so it is open on Mothering Sunday.
 - **[Sky Garden](/articles/sky-garden-guide/)** is free with a timed ticket. Tickets come out every Monday morning, three weeks ahead, a week at a time, so **the week of 1 to 7 March is released on Monday 8 February 2027**.
-- Our guide to [free things to do in London](/free/) has the museums and viewpoints that need no ticket.
+- Our guide to [free things to do in London](/articles/free-things-to-do-london/) has the museums and viewpoints that need no ticket.
 
 ## More for the season
 

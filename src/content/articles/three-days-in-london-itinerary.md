@@ -222,7 +222,7 @@ Day 3 is free. Almost all the cost sits on Days 1 and 2.
 
 **Before you buy a [London Pass](/articles/london-pass-guide/)**, check it against this list. On a three-day plan with two big paid sights and a free Day 3, it usually loses.
 
-More free options: [free things to do in London](/free/) and [London on a budget](/articles/london-on-a-budget/).
+More free options: [free things to do in London](/articles/free-things-to-do-london/) and [London on a budget](/articles/london-on-a-budget/).
 
 ---
 
@@ -274,7 +274,7 @@ For maximum walking, base yourself in [Covent Garden](/articles/covent-garden-ar
 - 🚇 **[Getting Around London](/articles/getting-around-london-transport-guide/)**
 - 👀 **[The Best Views in London](/articles/best-views-london/)**
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🧳 **[Luggage Storage in London](/articles/luggage-storage-london/)** — where to leave a bag between checking out and flying home
 
 For the planning around the itinerary, from the airport to where to stay, see the [London travel guide](/articles/london-travel-guide/).

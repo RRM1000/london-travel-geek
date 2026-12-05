@@ -343,7 +343,7 @@ Cinema in London runs from £4.99 to nearly £19 for the same film.
 
 - 💷 **[The Best Cinema Deals in London](/articles/cinema-deals-london/)**
 - 🎬 **[London Filming Locations](/articles/london-filming-locations/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🎵 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: cinema, comedy and gallery lates for one
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**

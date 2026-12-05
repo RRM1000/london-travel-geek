@@ -187,7 +187,7 @@ London's two Westfield centres are fully roofed malls.
 - 💷 **[The Best Cinema Deals in London](/articles/cinema-deals-london/)**
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)**
 - 💳 **[Tax-Free Shopping in London](/articles/tax-free-shopping-london/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🫖 **[The Best Afternoon Tea in London](/articles/best-afternoon-tea-london/)**
 - 🍝 **[Cookery Classes in London](/articles/cookery-classes-london/)** — pasta, pies and scones, cooked and eaten indoors
 - 🥃 **[Gin Distillery Tours in London](/articles/gin-distillery-tours-london/)** — tastings and tours by appointment

@@ -594,7 +594,7 @@ The other two sites are **133A Rye Lane, Peckham SE15 4BQ** and **Manette Street
 - 🚁 **[London Helicopter Tours](/articles/london-helicopter-tours/)** — the Thames from the air, from £320 a seat
 - 🔺 **[The View from The Shard](/articles/the-shard-guide/)** — tickets, discounts, winter hours and the View Guarantee
 - 🌇 **[The Best Rooftop and Riverside Restaurants in London](/articles/best-rooftop-restaurants-london/)** — the same roofs, sorted by whether the kitchen is any good
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 📷 **[Photography Tours and Photoshoots in London](/articles/london-photography-tours/)** — a night walk or a photographer at Tower Bridge, with prices
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🌳 **[London's Parks and Gardens](/articles/best-parks-gardens-london/)**

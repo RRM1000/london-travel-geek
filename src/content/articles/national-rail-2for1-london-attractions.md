@@ -184,7 +184,7 @@ Our [transport costs guide](/articles/london-public-transport-costs-and-fares/) 
 - 🏷️ **[London Deals This Month](/articles/london-deals-this-month/)** — theatre sales, cheap fares and attraction offers, updated monthly
 - 🎫 **[How Much Does London Transport Cost?](/articles/london-public-transport-costs-and-fares/)**
 - 🚇 **[Getting Around London](/articles/getting-around-london-transport-guide/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏰 **[Historic Houses in London](/articles/historic-houses-london/)**
 - 🌳 **[The Best Parks and Gardens in London](/articles/best-parks-gardens-london/)**
 - 💷 **[Is the London Pass Worth It?](/articles/london-pass-guide/)**

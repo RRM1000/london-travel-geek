@@ -267,5 +267,5 @@ Walked in reverse it finishes by Charlotte Street at dinner time.
 - **[The Mayfair area guide](/articles/mayfair-area-guide/)** — Cork Street's galleries, Handel Hendrix House, and where to eat.
 - **[The Fitzrovia area guide](/articles/fitzrovia-area-guide/)** — the restaurant list for the evening.
 - **[The Westminster area guide](/articles/westminster-area-guide/)** — Buckingham Palace is on the far side of Green Park.
-- **[Free things to do in London](/free/)** — what else costs nothing.
+- **[Free things to do in London](/articles/free-things-to-do-london/)** — what else costs nothing.
 - **[The best areas to visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for, how long it takes and the best day to go.

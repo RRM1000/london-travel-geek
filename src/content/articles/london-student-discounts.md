@@ -161,3 +161,4 @@ Restaurant student discounts are mostly 20% to 30% off food, and many run Sunday
 - [London on a budget](/articles/london-on-a-budget/) — free museums, cheap travel and where to save.
 - [Cinema deals in London](/articles/cinema-deals-london/) — subscriptions, 2-for-1 and the cheap days.
 - [Student restaurant discounts](/articles/student-discounts-london/) — every restaurant offer, by day.
+- 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts

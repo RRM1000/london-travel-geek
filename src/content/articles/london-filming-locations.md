@@ -543,7 +543,7 @@ To be inside a production as a visitor, take free studio audience tickets instea
 
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎨 **[London's Street Art and Banksys](/articles/london-street-art/)**
-- 🎪 **[Free Things to Do in London](/free/)**
+- 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏛️ **[Historic Houses in London](/articles/historic-houses-london/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
 - 🎭 **[Covent Garden Area Guide](/articles/covent-garden-area-guide/)**
