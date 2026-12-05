@@ -77,6 +77,8 @@ BFI at £4 has no day-of-week restriction and a full repertory programme. Pictur
 
 ## The cheapest tickets in London
 
+Looking for a screening worth paying full price for? Our monthly guide to [special film screenings in London](/articles/special-film-screenings-london/) covers the 70mm shows, Q&As and all-nighters.
+
 | Cinema | Price | Conditions |
 | --- | --- | --- |
 | **Genesis**, Mile End | **£4.99** | Monday to Wednesday — adults, children, students and over-60s alike |

@@ -156,6 +156,8 @@ Membership is **£25 a year**: £3 off standard tickets for you and a friend, on
 
 ## The ones that still project film
 
+For the 70mm and 35mm prints, Q&As and all-nighters on in January 2027, see our guide to [special film screenings in London](/articles/special-film-screenings-london/).
+
 <div data-stay-strip></div>
 
 ### Close-Up, Shoreditch

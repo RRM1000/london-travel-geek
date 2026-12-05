@@ -224,6 +224,8 @@ Festival screenings have a high no-show rate, particularly weekday matinees and 
 
 ## After the festival
 
+The BFI's year-round programme, including the London Short Film Festival's Q&As at BFI Southbank in January, is in our monthly guide to [special film screenings in London](/articles/special-film-screenings-london/).
+
 Most of the festival's venues screen all year, and several are worth a trip on an ordinary week. Our [London cinemas guide](/articles/best-cinemas-london/) covers the independents, the repertory programmes and the two screens that show 70mm.
 
 ## A practical plan for the next festival

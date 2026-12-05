@@ -35,6 +35,8 @@ faq:
 
 ## Tickets: the fee, and how to skip it
 
+The Barbican's cinema programme in January includes a silent film with live music on 31 January; see our [special film screenings in London](/articles/special-film-screenings-london/).
+
 Booking online or by phone costs **£4 per transaction**, or **£1.50** for cinema, the Art Gallery and The Pit, a studio theatre. It's charged once per booking however many tickets are in it; a basket with several events pays the highest single fee. In person there's no fee at all: the **Ticket and Information Desk on Level G** is open **10:00 to 19:30 every day** (12:00 to 19:30 on bank holidays).
 
 - **Young Barbican.** Free for anyone aged **16 to 29**, and signing up takes a minute. It gives discounted tickets **from £6** for films, exhibitions, concerts and shows, for you and one friend in the same age range, **20% off at Barbican Kitchen** and 10% off in the shop. [Sign up on the Barbican's site](https://www.barbican.org.uk/join-support/young-barbican).

@@ -101,6 +101,8 @@ Dates and hours for the chalet markets are in our [Christmas markets guide](/art
 
 ## Festivals and fairs
 
+The London Short Film Festival runs from 22 to 31 January, with filmmaker Q&As across London's cinemas. Our guide to [special film screenings in London](/articles/special-film-screenings-london/) has the dates, plus 70mm prints and all-night marathons.
+
 ### Winter Lights, Canary Wharf — 19 to 30 January
 
 **Canary Wharf's free light-art trail runs from Tuesday 19 to Saturday 30 January, 5pm to 10pm every evening, with no booking.** Temporary light installations and sculptures are spread among the docks, squares and towers, alongside the estate's permanent artworks. The 2027 theme is RE(IMAGINE), and the artist line-up is announced in January. Stewards hand out paper maps on the night. Weekends are the busiest; a weekday evening is quieter. The [Canary Wharf guide](/articles/canary-wharf-area-guide/) has where to eat before or after.

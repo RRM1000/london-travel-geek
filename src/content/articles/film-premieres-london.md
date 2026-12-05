@@ -144,6 +144,8 @@ The TKTS booth, the Society of London Theatre's official discount ticket booth, 
 
 ## Finding the next one
 
+For screenings you can simply book, such as 70mm prints, Q&As and live-music nights, see [special film screenings in London](/articles/special-film-screenings-london/).
+
 - **Applause Store**: register interest on every premiere listing, and on the BAFTA red carpet listing.
 - **The film's official accounts**: the place to catch a studio ballot.
 - **The big December releases**: *Avengers: Doomsday* opens in UK cinemas on 16 December 2026. *Dune: Part Three* has UK previews from 15 December and opens on 18 December. Follow both films' accounts for a London premiere date.

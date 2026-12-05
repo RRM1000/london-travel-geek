@@ -188,6 +188,8 @@ All five are open-air and summer-only.
 
 ## Before you go
 
+For film nights indoors in January, see [special film screenings in London](/articles/special-film-screenings-london/).
+
 **Book the winter rooftops by the evening**: each date is a separate ticket, and Kitchen at Holmes sells only in pairs.
 
 **For summer**, Rooftop Cinema Club says it returns in spring 2027. In 2026, Adventure Cinema's Kew shows were on sale by March and the Barbican announced its programme in May.
