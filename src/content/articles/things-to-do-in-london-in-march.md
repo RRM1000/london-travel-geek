@@ -123,6 +123,8 @@ The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes
 
 **Closed.** The **Royal Observatory** in Greenwich is shut for refurbishment; the [Meridian Courtyard reopens in summer 2027](https://www.rmg.co.uk/royal-observatory/transformation), with tickets on sale from January.
 
+**Blossom.** The Royal Parks put cherry blossom at its best from March to April; see our [spring blossom guide](/articles/spring-blossom-london/) for where.
+
 **Crowds.** There is no half term in March, so the first three weeks are quiet at the family attractions until the Easter holidays start on the 26th. The Twickenham and Wembley weekends fill the trains in and out.
 
 **Getting around.** Our [getting around London guide](/articles/getting-around-london-transport-guide/) covers the Tube and the alternatives, and [London transport costs](/articles/london-public-transport-costs-and-fares/) has the fares and caps.

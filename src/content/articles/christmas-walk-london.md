@@ -265,6 +265,7 @@ The route is flat. The one climb is the stairs up to the Golden Jubilee footbrid
 
 ## More Christmas guides
 
+- 🎄 **[Carol services and Evensong](/articles/carol-services-evensong-london/)**: which church services are free, ticketed or balloted
 - 🍽️ **[Christmas Day restaurants](/articles/christmas-day-restaurants-london/)**: where to eat on the 25th
 - 🎡 **[Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/)**: every price, ride and show
 - 🎆 **[New Year's Eve](/articles/new-years-eve-london/)**: fireworks tickets, the parade and getting home

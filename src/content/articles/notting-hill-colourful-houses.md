@@ -184,7 +184,7 @@ Some residents have painted their houses deliberately drab in response to the at
 
 **Timing:** London's cherry blossom is usually at its best from late March to mid April, and the peak lasts one to two weeks. It moves by a fortnight either way depending on the winter. Magnolias come slightly earlier on these streets, and wisteria follows in late April and May.
 
-For blossom with room to stand, the [parks and gardens guide](/articles/best-parks-gardens-london/) covers where else in London to find it.
+For blossom with room to stand, see our [spring blossom guide](/articles/spring-blossom-london/), which covers the Royal Parks, Richmond Park's azaleas and the wisteria, as well as the [parks and gardens guide](/articles/best-parks-gardens-london/).
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="notting-hill-colourful-houses-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

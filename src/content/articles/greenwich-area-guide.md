@@ -153,6 +153,8 @@ The climb behind the Maritime Museum is steeper than it looks: allow ten minutes
 
 **The view from the top is free.** The Queen's House and the Naval College are below, with the river, Canary Wharf opposite and the O2 to the right.
 
+In spring the park's cherry trees flower around Ranger's House; see our [spring blossom guide](/articles/spring-blossom-london/).
+
 **The Royal Observatory at the summit is closed from 2 November 2026** for the First Light refurbishment, due to finish by spring 2028. The Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation)). Before it closed, the ticket bought the **Prime Meridian line**, Wren's Octagon Room and the Great Equatorial Telescope.
 
 **The Peter Harrison Planetarium is closed for renovation.** Royal Museums Greenwich runs a replacement 30-minute live show downstairs at the National Maritime Museum as part of Astronomers Take Over: £18 adult and £16 child with the planetarium, £8 without. [Science events in London](/articles/science-events-london/) covers that and the rest of the city's dated science programme.

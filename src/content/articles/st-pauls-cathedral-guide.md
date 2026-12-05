@@ -176,6 +176,8 @@ Services are free to attend, with no ticket and, for most, no booking. About thi
 
 Advent services, carol services and concerts run through December. The Advent Carol Services on 28 and 29 November 2026 are free. Family Carols on 19 December and the 16:00 carol services on 23 and 24 December need tickets, and Handel's *Messiah* on 2 December and *A Celebration of Christmas* on 10 December are paid concerts. Our [Christmas in London guide](/articles/christmas-in-london/) covers the rest.
 
+Our [carol services and Evensong guide](/articles/carol-services-evensong-london/) compares St Paul's with Westminster Abbey, Southwark Cathedral and St Martin-in-the-Fields.
+
 ---
 
 ## Bags, security and photography

@@ -301,6 +301,7 @@ Among the London parks only Kew charges, and buying online there is cheaper than
 ## Continue planning your London trip
 
 - 🌳 **[The Best Parks and Gardens in London](/articles/best-parks-gardens-london/)**
+- 🌸 **[Spring Blossom in London](/articles/spring-blossom-london/)** — cherry, azaleas, bluebells and wisteria, March to May
 - 🍂 **[Things to Do in London in October](/articles/things-to-do-in-london-in-october/)**
 - 🚶 **[The Hampstead Heath to Primrose Hill Walk](/articles/hampstead-heath-primrose-hill-walk/)**
 - 🦌 **[Richmond Area Guide](/articles/richmond-area-guide/)**

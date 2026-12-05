@@ -155,6 +155,8 @@ General admission does not include the **Shrine of St Edward the Confessor**. It
 
 You don't have to pay the £32 entrance fee to hear the Abbey's choir. Choral Evensong is free to attend, sung by the Choir of Westminster Abbey or the Lay Vicars of Westminster Abbey.
 
+Other London choirs sing Evensong too; our [carol services and Evensong guide](/articles/carol-services-evensong-london/) compares them.
+
 ### Evensong times
 - **Tuesday, Thursday and Friday:** 17:00. Saturday 7 November 2026 is also at 17:00.
 - **Sunday:** 15:00.

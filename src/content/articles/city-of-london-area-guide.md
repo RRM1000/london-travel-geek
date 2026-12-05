@@ -254,7 +254,7 @@ The [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at Lond
 ## Common mistakes to avoid
 
 1. **Coming at the weekend without a food plan.** One New Change and Borough Market are the fallbacks.
-2. **Paying to enter St Paul's just to see inside.** Evensong is free, usually at 5pm Monday to Saturday and 3pm on Sunday, with seats under the dome.
+2. **Paying to enter St Paul's just to see inside.** Evensong is free, usually at 5pm Monday to Saturday and 3pm on Sunday, with seats under the dome; our [carol services and Evensong guide](/articles/carol-services-evensong-london/) covers the Temple Church and other choirs.
 3. **Surfacing at the wrong Bank exit.** A dozen exits across a large junction; check which one you want first.
 4. **Walking to Canary Wharf.** It is much further than it looks. Take the DLR from Bank.
 

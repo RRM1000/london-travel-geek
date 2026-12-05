@@ -117,6 +117,8 @@ April 2027 starts in the second week of the Easter school holidays and ends with
 
 **Closed.** The **Royal Observatory** in Greenwich is shut for refurbishment until the [Meridian Courtyard reopens in summer 2027](https://www.rmg.co.uk/royal-observatory/transformation).
 
+**Blossom.** Bluebells, tulips and the azaleas at the Isabella Plantation come in April and May; see our [spring blossom guide](/articles/spring-blossom-london/).
+
 **Getting around.** Our [getting around London guide](/articles/getting-around-london-transport-guide/) covers the Tube and the alternatives, and [London transport costs](/articles/london-public-transport-costs-and-fares/) has the fares and caps.
 
 **Choosing your month?** [Best time to visit London](/articles/best-time-to-visit-london/) compares April with the rest of the year, and [March's guide](/articles/things-to-do-in-london-in-march/) covers the month before, with the Easter weekend and the clocks going forward.

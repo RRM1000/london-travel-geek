@@ -72,6 +72,8 @@ The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and car
 
 The Trafalgar Square tree is lit on **Thursday 3 December**, and carol groups sing beneath it on most evenings until Christmas, with no ticket and a collection for charity. Sunset on the 3rd is at 3.56pm. The [Christmas lights walk](/articles/christmas-lights-walk-london/) ends here, and the daytime [Christmas walk](/articles/christmas-walk-london/) from London Bridge reaches it at dusk.
 
+For the church services and which of them are ticketed, see our [carol services guide](/articles/carol-services-evensong-london/).
+
 ### Carols at the Royal Albert Hall — 19 to 24 December
 
 **The Hall runs 15 carol performances over six days.** Saturday 19th and Sunday 20th have 3pm and 7.30pm concerts, Monday 21st to Wednesday 23rd add an 11am one, and Thursday 24th has 11am and 3pm. A relaxed Friendship Matinee is at 11am on Sunday 20th. The audience sings. Tickets are on the [Hall's carols page](https://www.royalalberthall.com/tickets/events/2026/carols-at-the-royal-albert-hall). Earlier in the month the Hall has Sir John Rutter's Christmas Celebration on Friday 4th, Christmas with the Royal Choral Society on Monday 7th and Jamie Cullum on the 10th and 11th.

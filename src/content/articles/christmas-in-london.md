@@ -270,6 +270,8 @@ It is a concert, not a service, and secular in feel. **Tickets go on sale in the
 
 **The other free option is a parish church.** Most London churches hold a carol service in the fortnight before Christmas with no ticket and a collection at the end. Look at what is on near where you are staying.
 
+Our [carol services guide](/articles/carol-services-evensong-london/) lists which cathedral and church services need a ticket or a ballot at Christmas 2026, and which have seats.
+
 **In the shopping streets**, carol singers turn up through December at **Covent Garden**, **Leadenhall Market**, **Burlington Arcade** and the **Southbank Centre's** winter market, unscheduled and unticketed.
 
 ### Carols in the concert halls

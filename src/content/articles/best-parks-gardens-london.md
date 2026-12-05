@@ -60,6 +60,8 @@ For where to look, the autumn rut and the 50-metre rule, see our [guide to the d
 
 The Isabella Plantation, a woodland garden inside the park, peaks with the azaleas in late April and May.
 
+Our [spring blossom guide](/articles/spring-blossom-london/) covers the Isabella Plantation, the cherry trees in the Royal Parks and the wisteria on Hampstead Heath.
+
 **It is big enough to need a plan.** Pick a gate near what you want: Pembroke Lodge for the protected view to St Paul's, Isabella for the planting.
 
 > ⚠️ **Keep 50 metres from the deer**, especially in the September–November rut and the May–July birthing season.
