@@ -1,0 +1,285 @@
+{
+  "answers": {
+    "arrive": "2027-01-19",
+    "depart": "2027-01-22",
+    "interests": [
+      "film-harry-potter",
+      "family",
+      "shopping"
+    ],
+    "budget": "mid",
+    "children": "teens",
+    "pace": "packed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "area",
+      "area": "kings-cross"
+    }
+  },
+  "plan": {
+    "title": "Four days in London, 19 to 22 January 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for Harry Potter and film, family days out and shopping. Sights are chosen for teenagers. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-19",
+        "weekday": "Tuesday",
+        "areas": [
+          "South Kensington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "natural-history-museum",
+            "title": "Natural History Museum",
+            "area": "South Kensington",
+            "text": "Free entry; allow about three hours; open 10:00 to 17:50; book ahead; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/natural-history-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "science-museum",
+            "title": "Science Museum",
+            "area": "South Kensington",
+            "text": "Free entry; allow about three hours; open 10:00 to 18:00; booking is required; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/science-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "v-and-a",
+            "title": "V&A South Kensington",
+            "area": "South Kensington",
+            "text": "A museum in South Kensington. Free entry; allow about two and a half hours; open 10:00 to 17:45; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/v-and-a-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "wright-brothers-battersea",
+            "title": "Wright Brothers",
+            "area": "Battersea",
+            "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "battersea-power-station",
+            "title": "Battersea Power Station",
+            "area": "Battersea",
+            "text": "Free entry; allow about two hours; open 10:00 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/battersea-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-20",
+        "weekday": "Wednesday",
+        "areas": [
+          "Camden",
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "camden-market",
+            "title": "Camden Market",
+            "area": "Camden",
+            "text": "Free entry; allow about two hours; open 10:00 to 19:00; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/camden-market-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "babylon-park",
+            "title": "Babylon Park",
+            "area": "Camden",
+            "text": "Allow about two hours; open 10:00 to 21:00; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "platform-9-and-three-quarters",
+            "title": "Platform 9¾, King's Cross",
+            "area": "King's Cross",
+            "text": "Free entry; allow about half an hour; suits teenagers; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "poppies-fish-and-chips",
+            "title": "Poppies Fish and Chips",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-01-21",
+        "weekday": "Thursday",
+        "areas": [
+          "Leavesden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "warner-bros-studio-tour-london",
+            "title": "Warner Bros. Studio Tour London - The Making of Harry Potter",
+            "area": "Leavesden",
+            "text": "Allow about four hours on site plus the journey; book a timed slot; adults £61; check opening times before you go. This is the whole day.",
+            "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-studio-tour/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Harry Potter Warner Bros Studio Tour with Transfers",
+              "url": "https://www.getyourguide.com/activity/-t31392?partner_id=WWP7I0R"
+            }
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": "2027-01-22",
+        "weekday": "Friday",
+        "areas": [
+          "Greenwich"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "cutty-sark",
+            "title": "Cutty Sark",
+            "area": "Greenwich",
+            "text": "A museum in Greenwich. Allow about an hour; open 10:00 to 17:00; book ahead; adults £22; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/cutty-sark-national-maritime-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Entrance Ticket to the Cutty Sark",
+              "url": "https://www.getyourguide.com/activity/-t98235?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "old-royal-naval-college",
+            "title": "The Painted Hall, Old Royal Naval College",
+            "area": "Greenwich",
+            "text": "A palace in Greenwich. Allow about an hour; open 10:00 to 17:00; book ahead; adults £19.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "up-at-the-o2",
+            "title": "Up at The O2",
+            "area": "Greenwich",
+            "text": "Allow about two hours; book a timed slot; suits teenagers; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/up-at-the-o2/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Warner Bros. Studio Tour London - The Making of Harry Potter",
+        "why": "Entry is by timed ticket. You are there on Thursday 21 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-studio-tour/"
+      },
+      {
+        "title": "Up at The O2",
+        "why": "Entry is by timed ticket. You are there on Friday 22 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/up-at-the-o2/"
+      },
+      {
+        "title": "Science Museum",
+        "why": "Booking is required. You are there on Tuesday 19 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/science-museum-guide/"
+      },
+      {
+        "title": "Natural History Museum",
+        "why": "Booking ahead is recommended. You are there on Tuesday 19 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/natural-history-museum-guide/"
+      },
+      {
+        "title": "Cutty Sark",
+        "why": "Booking ahead is recommended. You are there on Friday 22 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/cutty-sark-national-maritime-museum-guide/"
+      },
+      {
+        "title": "The Painted Hall, Old Royal Naval College",
+        "why": "Booking ahead is recommended. You are there on Friday 22 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:01.958Z",
+    "version": 1
+  }
+}

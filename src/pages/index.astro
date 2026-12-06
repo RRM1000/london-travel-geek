@@ -24,6 +24,7 @@ const whatsOnLinks = [
 ];
 import ArticleCard from "../components/ArticleCard.astro";
 import SectionHeading from "../components/SectionHeading.astro";
+import PlannerBox from "../components/PlannerBox.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { activeSite } from "../sites";
 import { categoryHref } from "../lib/taxonomy";
@@ -379,6 +380,9 @@ const heroSlides = [
       </ul>
     </div>
   </section>
+
+  <!-- ============================================== trip planner -->
+  <div class="container"><PlannerBox /></div>
 
   <!-- ================================================== what's on -->
   <!-- Links, not listings: the six weekly picks needed a fresh listings file for

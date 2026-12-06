@@ -1,0 +1,225 @@
+{
+  "answers": {
+    "arrive": "2027-02-13",
+    "depart": "2027-02-15",
+    "interests": [
+      "sport",
+      "nightlife"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "suggest",
+      "hotelBudget": "mid"
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 13 to 15 February 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport and nightlife. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-02-13",
+        "weekday": "Saturday",
+        "areas": [
+          "Soho"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "photographers-gallery",
+            "title": "The Photographers' Gallery",
+            "area": "Soho",
+            "text": "Allow about an hour; open 10:30 to 18:00; book ahead; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-59",
+            "title": "Chinese New Year in London",
+            "area": "Soho",
+            "text": "Festival at Trafalgar Square, Shaftesbury Avenue and Chinatown. On until 20 February 2027; check the start time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "soho-chinatown-walk",
+            "title": "Soho and Chinatown walk",
+            "area": "Soho",
+            "text": "On foot, about three hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-02-14",
+        "weekday": "Sunday",
+        "areas": [
+          "Fulham",
+          "Twickenham Stadium"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "craven-cottage-stadium-tour",
+            "title": "Craven Cottage stadium tour",
+            "area": "Fulham",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "harwood-arms",
+            "title": "The Harwood Arms",
+            "area": "Fulham",
+            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-10756",
+            "title": "England v France, Six Nations",
+            "area": "Twickenham Stadium",
+            "text": "Match at Twickenham Stadium. On 14 February; book ahead; check the kick-off time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-02-15",
+        "weekday": "Monday",
+        "areas": [
+          "Islington",
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "emirates-stadium-tour",
+            "title": "Emirates Stadium tour",
+            "area": "Islington",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Emirates Stadium Entry Ticket and Audio Guide",
+              "url": "https://www.getyourguide.com/activity/-t45135?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-tamil-prince",
+            "title": "The Tamil Prince",
+            "area": "Islington",
+            "text": "Pub in Islington. Price band ££. Nearest station: Caledonian Road & Barnsbury.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "coal-drops-yard",
+            "title": "Coal Drops Yard",
+            "area": "King's Cross",
+            "text": "Free entry; allow about an hour; open 11:00 to 19:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "kings-cross-camden-canal-walk",
+            "title": "King's Cross to Camden canal walk",
+            "area": "King's Cross",
+            "text": "On foot, about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Craven Cottage stadium tour",
+        "why": "Entry is by timed ticket. You are there on Sunday 14 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "Emirates Stadium tour",
+        "why": "Entry is by timed ticket. You are there on Monday 15 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "England v France, Six Nations",
+        "why": "Tickets are needed. You are there on Sunday 14 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/"
+      },
+      {
+        "title": "The Photographers' Gallery",
+        "why": "Booking ahead is recommended. You are there on Saturday 13 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Pilgrm",
+        "area": "Paddington",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho2233812704/the-pilgrm-hotel-london-united-kingdom/",
+        "priceNote": "About £150"
+      },
+      {
+        "name": "Native Hyde Park",
+        "area": "Paddington",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/h5297150.Hotel-Information",
+        "priceNote": "mid-range price band"
+      },
+      {
+        "name": "Wilde Aparthotels London Paddington",
+        "area": "Paddington",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/h70033061.Hotel-Information",
+        "priceNote": "mid-range price band"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:19:02.083Z",
+    "version": 1
+  }
+}

@@ -1,0 +1,77 @@
+---
+// "Plan my trip" box for the foot of articles and area guides, and the home page.
+// Same card language as NewsletterBox: --ink ground, --bg text, amber button.
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+---
+
+<section class:list={["planner-box", { "planner-box--compact": compact }]} aria-label="Plan my trip">
+  <div>
+    <p class="eyebrow">Free trip planner</p>
+    <h2>Plan my trip to London</h2>
+    <p>
+      Give us your dates, interests and budget. We email a day-by-day itinerary built from our own
+      guides, with the attractions that need booking ahead flagged.
+    </p>
+  </div>
+  <a class="button" href="/plan-my-trip/">Plan my trip</a>
+</section>
+
+<style>
+  .planner-box {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: var(--space-4);
+    margin-block: var(--space-6);
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border-radius: var(--card-radius);
+    background: var(--ink);
+    color: var(--bg);
+  }
+
+  .planner-box > div {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .planner-box .eyebrow {
+    color: var(--highlight);
+  }
+
+  .planner-box h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+    color: var(--bg);
+  }
+
+  .planner-box > div > p:last-child {
+    max-width: 35rem;
+    margin: 0;
+    color: color-mix(in srgb, var(--bg) 78%, transparent);
+  }
+
+  .planner-box > .button {
+    justify-self: end;
+    border-color: var(--highlight);
+    background: var(--highlight);
+    color: var(--ink);
+  }
+
+  .planner-box--compact {
+    grid-template-columns: 1fr;
+  }
+
+  @media (max-width: 48rem) {
+    .planner-box {
+      grid-template-columns: 1fr;
+    }
+
+    .planner-box > .button {
+      justify-self: start;
+    }
+  }
+</style>

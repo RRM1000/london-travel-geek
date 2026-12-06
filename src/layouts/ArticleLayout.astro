@@ -5,6 +5,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "./BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import RelatedGuides from "../components/RelatedGuides.astro";
+import PlannerBox from "../components/PlannerBox.astro";
 import TableOfContents from "../components/TableOfContents.astro";
 import SidebarActivities from "../components/SidebarActivities.astro";
 import SidebarHotels from "../components/SidebarHotels.astro";
@@ -469,6 +470,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
       </aside>
     </div>
     </div>
+    <div class="container"><PlannerBox /></div>
     <RelatedGuides articles={relatedArticles} />
   </article>
 

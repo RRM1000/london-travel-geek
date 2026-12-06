@@ -1,0 +1,350 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+// A reader's own itinerary. Static page: the script reads ?id=, fetches the plan from the
+// newsletter edge function (GET /trip) and draws it. Private by link, so never indexed.
+const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/trip";
+---
+
+<BaseLayout title="Your London trip plan" description="Your day-by-day London itinerary." noindex>
+  <article class="trip container" id="trip" data-endpoint={ENDPOINT}>
+    <p class="eyebrow">London Travel Geek</p>
+    <h1 id="trip-title">Your London trip plan</h1>
+    <p class="trip__status" id="trip-status" role="status">Loading your plan...</p>
+    <div id="trip-body" hidden></div>
+    <p class="trip__foot" id="trip-foot" hidden>
+      Some links on this page are affiliate links: if you book through them we may earn a commission, at no extra cost to you.
+      <a href="/plan-my-trip/">Plan another trip</a>.
+    </p>
+  </article>
+
+  <script is:inline>
+    (function () {
+      var root = document.getElementById("trip");
+      var statusEl = document.getElementById("trip-status");
+      var bodyEl = document.getElementById("trip-body");
+      var params = new URLSearchParams(location.search);
+      var id = (params.get("id") || "").trim();
+
+      var el = function (tag, cls, text) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text != null) n.textContent = text;
+        return n;
+      };
+      // Only http(s) links are drawn as links, whatever the stored plan says.
+      var safe = function (u) { return /^https?:\/\//i.test(String(u || "")) ? u : null; };
+      var link = function (text, url, sponsored) {
+        var href = safe(url);
+        if (!href) return el("span", "", text);
+        var a = el("a", "", text);
+        a.href = href;
+        var own = /^https?:\/\/(www\.)?londontravelgeek\.co\.uk\//i.test(href) || href.indexOf(location.origin) === 0;
+        if (!own) a.rel = sponsored ? "sponsored nofollow noopener" : "noopener";
+        return a;
+      };
+      var fmtDate = function (iso) {
+        if (!iso) return "";
+        return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+          .format(new Date(iso + "T12:00:00Z"));
+      };
+      var LABEL = { morning: "Morning", lunch: "Lunch", afternoon: "Afternoon", dinner: "Dinner", evening: "Evening" };
+
+      function message(text, withLink) {
+        statusEl.textContent = text;
+        statusEl.hidden = false;
+        if (withLink) {
+          statusEl.appendChild(document.createTextNode(" "));
+          var a = el("a", "", "Plan a trip");
+          a.href = "/plan-my-trip/";
+          statusEl.appendChild(a);
+          statusEl.appendChild(document.createTextNode("."));
+        }
+      }
+
+      function shareBlock(plan) {
+        var wrap = el("div", "trip__share");
+        var btn = el("button", "button button--secondary trip__sharebtn", "Share this plan");
+        btn.type = "button";
+        var note = el("span", "trip__sharenote", "");
+        btn.addEventListener("click", async function () {
+          var url = location.href;
+          if (navigator.share) {
+            try { await navigator.share({ title: plan.title || "My London trip", url: url }); } catch (e) {}
+            return;
+          }
+          try { await navigator.clipboard.writeText(url); note.textContent = "Link copied"; }
+          catch (e) { note.textContent = "Copy the address from your browser's bar"; }
+        });
+        wrap.appendChild(btn);
+        wrap.appendChild(note);
+        return wrap;
+      }
+
+      function render(plan) {
+        document.getElementById("trip-title").textContent = plan.title || "Your London trip plan";
+        bodyEl.textContent = "";
+        if (plan.intro) bodyEl.appendChild(el("p", "trip__intro", plan.intro));
+        bodyEl.appendChild(shareBlock(plan));
+
+        if (plan.bookNow && plan.bookNow.length) {
+          var box = el("section", "trip__book");
+          box.appendChild(el("h2", "", "Book these now"));
+          var ul = el("ul");
+          plan.bookNow.forEach(function (b) {
+            var li = el("li");
+            li.appendChild(link(b.title, b.url, true));
+            if (b.why) li.appendChild(document.createTextNode(": " + b.why));
+            ul.appendChild(li);
+          });
+          box.appendChild(ul);
+          bodyEl.appendChild(box);
+        }
+
+        (plan.days || []).forEach(function (day) {
+          var sec = el("section", "trip__day");
+          var h = el("h2", "", "Day " + day.n);
+          var when = [day.weekday, fmtDate(day.date)].filter(Boolean).join(", ");
+          if (when) h.appendChild(el("span", "trip__when", when));
+          sec.appendChild(h);
+          if (day.areas && day.areas.length) sec.appendChild(el("p", "trip__areas", day.areas.join(" and ")));
+          var list = el("ol", "trip__slots");
+          (day.slots || []).forEach(function (s) {
+            var li = el("li", "trip__slot");
+            li.appendChild(el("span", "trip__slotlabel", LABEL[s.slot] || s.slot));
+            var main = el("div", "trip__slotmain");
+            var t = el("p", "trip__slottitle");
+            t.appendChild(link(s.title, s.url, false));
+            main.appendChild(t);
+            if (s.text) main.appendChild(el("p", "trip__slottext", s.text));
+            var tags = el("p", "trip__tags");
+            if (s.bookAhead) tags.appendChild(el("span", "trip__tag trip__tag--book", "Book ahead"));
+            if (s.checkTimes) tags.appendChild(el("span", "trip__tag", "Check opening times"));
+            if (tags.childNodes.length) main.appendChild(tags);
+            if (s.tour && safe(s.tour.url)) {
+              var tp = el("p", "trip__tour");
+              tp.appendChild(document.createTextNode("Or go with a guide: "));
+              tp.appendChild(link(s.tour.title, s.tour.url, true));
+              main.appendChild(tp);
+            }
+            li.appendChild(main);
+            list.appendChild(li);
+          });
+          sec.appendChild(list);
+          bodyEl.appendChild(sec);
+        });
+
+        if (plan.hotels && plan.hotels.length) {
+          var hs = el("section", "trip__hotels");
+          hs.appendChild(el("h2", "", "Where to stay"));
+          var hl = el("ul");
+          plan.hotels.forEach(function (h) {
+            var li = el("li");
+            li.appendChild(link(h.name, h.url, true));
+            var meta = [h.area, h.priceNote].filter(Boolean).join(" · ");
+            if (meta) li.appendChild(el("span", "trip__hotelmeta", meta));
+            hl.appendChild(li);
+          });
+          hs.appendChild(hl);
+          bodyEl.appendChild(hs);
+        }
+
+        statusEl.hidden = true;
+        bodyEl.hidden = false;
+        document.getElementById("trip-foot").hidden = false;
+      }
+
+      if (!/^[a-f0-9]{32}$/i.test(id)) {
+        message("This page needs the link from your itinerary email.", true);
+        return;
+      }
+
+      // DEV ONLY: on localhost, ?dev=/path.json loads a local fixture instead of calling the function.
+      var url = root.dataset.endpoint + "?id=" + encodeURIComponent(id);
+      var dev = params.get("dev");
+      if (dev && /^\/[\w./-]+\.json$/.test(dev) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) url = dev;
+
+      fetch(url, { headers: { accept: "application/json" } })
+        .then(function (r) {
+          if (r.status === 404) { message("We can't find that plan. Check you copied the whole link.", true); return null; }
+          if (!r.ok) throw new Error("status " + r.status);
+          return r.json();
+        })
+        .then(function (plan) { if (plan) render(plan); })
+        .catch(function () { message("The plan didn't load. Check your connection and reload the page."); });
+    })();
+  </script>
+</BaseLayout>
+
+<style is:global>
+  .trip {
+    max-width: 44rem;
+    padding-block: var(--space-6);
+  }
+
+  .trip h1 {
+    margin-top: 0.5rem;
+  }
+
+  .trip__status {
+    margin-top: var(--space-3);
+    color: var(--muted);
+  }
+
+  .trip__status[hidden],
+  .trip [hidden] {
+    display: none;
+  }
+
+  .trip__intro {
+    margin-top: var(--space-3);
+    font-size: 1.05rem;
+  }
+
+  .trip__share {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: var(--space-3);
+  }
+
+  .trip__sharenote {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .trip__book,
+  .trip__hotels {
+    margin-top: var(--space-4);
+    padding: var(--space-3);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--card-radius);
+    background: color-mix(in srgb, var(--highlight) 14%, var(--bg));
+  }
+
+  .trip__book h2,
+  .trip__hotels h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.3rem;
+  }
+
+  .trip__book ul,
+  .trip__hotels ul {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  .trip__book li,
+  .trip__hotels li {
+    margin-top: 0.4rem;
+  }
+
+  .trip a {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .trip .button {
+    color: var(--ink);
+    font-weight: 650;
+  }
+
+  .trip__hotelmeta {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .trip__day {
+    margin-top: var(--space-5);
+  }
+
+  .trip__day h2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.75rem;
+    margin: 0;
+    font-size: clamp(1.4rem, 5vw, 1.8rem);
+  }
+
+  .trip__when {
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+
+  .trip__areas {
+    margin: 0.2rem 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .trip__slots {
+    display: grid;
+    gap: 0.75rem;
+    margin: var(--space-2) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .trip__slot {
+    display: grid;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.85rem;
+  }
+
+  .trip__slotlabel {
+    color: var(--accent-deep);
+    font-size: 0.78rem;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .trip__slotmain p {
+    margin: 0;
+  }
+
+  .trip__slottitle {
+    font-size: 1.1rem;
+  }
+
+  .trip__slottext {
+    margin-top: 0.25rem;
+  }
+
+  .trip__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+  }
+
+  .trip__tag {
+    padding: 0.15rem 0.55rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    font-size: 0.8rem;
+  }
+
+  .trip__tag--book {
+    border-color: var(--highlight);
+    background: color-mix(in srgb, var(--highlight) 30%, transparent);
+  }
+
+  .trip__tour {
+    margin-top: 0.4rem;
+    font-size: 0.95rem;
+  }
+
+  .trip__foot {
+    margin-top: var(--space-5);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>

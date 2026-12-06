@@ -8,6 +8,10 @@
 //   GET  /newsletter/unsubscribe?t=...   -> redirect to the site page /newsletter/unsubscribe/?t=..., which has a
 //                                           button; a GET never unsubscribes, because mail scanners open links
 //   POST /newsletter/unsubscribe?t=...   unsubscribes (the page button, and RFC 8058 one-click mail clients)
+//   POST /newsletter/plan                {email, website, source, lists[], consent, answers: TripAnswers}
+//                                        builds the itinerary (../_shared/itinerary), stores it in trips.plan,
+//                                        emails it once through Brevo, returns {id}
+//   GET  /newsletter/trip?id=<public_id> the stored plan as JSON, or 404
 //
 // Secrets (Supabase dashboard > Edge Functions > Secrets):
 //   BREVO_API_KEY      required to send
@@ -15,8 +19,14 @@
 //   SENDER_NAME        default "London Travel Geek"
 //   BREVO_LIST_IDS     optional JSON, e.g. {"weekend":3,"on-sale":4}; confirmed contacts are added
 //   SITE_URL           default https://www.londontravelgeek.co.uk
-// SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase.
+// SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY and SUPABASE_DB_URL are provided by Supabase (the last is
+// how the itinerary engine runs its read-only SQL).
 import { createClient } from "jsr:@supabase/supabase-js@2";
+import postgres from "npm:postgres@3";
+import type { Interest, Plan, TripAnswers } from "../_shared/itinerary/types.ts";
+import { buildPlan } from "../_shared/itinerary/engine.ts";
+import { renderEmail } from "../_shared/itinerary/render.ts";
+import { loadPlannerData } from "../_shared/itinerary/data.ts";
 
 const SITE = Deno.env.get("SITE_URL") ?? "https://www.londontravelgeek.co.uk";
 const FN = `${Deno.env.get("SUPABASE_URL")}/functions/v1/newsletter`;
@@ -83,12 +93,26 @@ async function subscribe(req: Request) {
   const source = String(b.source ?? "").slice(0, 200) || null;
   const consent = String(b.consent ?? "").slice(0, 500) || null;
 
+  const row = await upsertSubscriber(email, lists, interests, source, consent);
+  if (!row) return json(req, { ok: false, error: "save" }, 500);
+  if (row.status === "confirmed") return json(req, { ok: true, status: "confirmed" });
+
+  const sent = await sendConfirm(row);
+  if (sent === "failed") return json(req, { ok: false, error: "send" }, 502);
+  return json(req, { ok: true, status: "pending" });
+}
+
+// Create the subscriber, or merge the new lists and interests into the existing row. A previously
+// unsubscribed address goes back to pending, so it must confirm again.
+async function upsertSubscriber(
+  email: string, lists: string[], interests: string[], source: string | null, consent: string | null,
+) {
   const { data: existing } = await db.from("subscribers").select("*").eq("email", email).maybeSingle();
   let row = existing;
   if (!row) {
     const { data, error } = await db.from("subscribers")
       .insert({ email, lists, interests, source, consent_text: consent }).select("*").single();
-    if (error) return json(req, { ok: false, error: "save" }, 500);
+    if (error) return null;
     row = data;
   } else {
     const merged = {
@@ -101,11 +125,13 @@ async function subscribe(req: Request) {
     const { data } = await db.from("subscribers").update(merged).eq("id", row.id).select("*").single();
     row = data ?? row;
   }
-  if (row.status === "confirmed") return json(req, { ok: true, status: "confirmed" });
+  return row;
+}
 
-  // One confirmation email per address per 10 minutes, so the form can't be used to flood someone.
+// The double opt-in email. One per address per 10 minutes, so the form can't be used to flood someone.
+async function sendConfirm(row: Record<string, any>): Promise<"sent" | "throttled" | "failed"> {
   const last = row.confirm_sent_at ? Date.parse(row.confirm_sent_at) : 0;
-  if (Date.now() - last < 10 * 60 * 1000) return json(req, { ok: true, status: "pending" });
+  if (Date.now() - last < 10 * 60 * 1000) return "throttled";
 
   const confirmUrl = `${FN}/confirm?t=${row.confirm_token}`;
   const unsubUrl = `${FN}/unsubscribe?t=${row.unsubscribe_token}`;
@@ -113,7 +139,7 @@ async function subscribe(req: Request) {
   try {
     const sent = await brevo("/smtp/email", {
       sender: { email: SENDER, name: Deno.env.get("SENDER_NAME") ?? "London Travel Geek" },
-      to: [{ email }],
+      to: [{ email: row.email }],
       subject: "Confirm your email for London Travel Geek",
       htmlContent: html,
       textContent: text,
@@ -127,9 +153,157 @@ async function subscribe(req: Request) {
     );
   } catch (e) {
     console.error(String(e), `sender=${SENDER}`);
-    return json(req, { ok: false, error: "send" }, 502);
+    return "failed";
   }
-  return json(req, { ok: true, status: "pending" });
+  return "sent";
+}
+
+// ---- Trip planner: POST /plan and GET /trip -------------------------------------------------
+const INTERESTS = ["museums", "art", "science", "history-royalty", "theatre", "food-markets", "nightlife", "shopping",
+  "parks-walks", "film-harry-potter", "sport", "views", "free", "family"];
+const oneOf = <T extends string>(v: unknown, allowed: readonly T[]): T | null =>
+  typeof v === "string" && (allowed as readonly string[]).includes(v) ? v as T : null;
+const isoDay = (v: unknown): string | null => {
+  if (typeof v !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return null;
+  const d = new Date(`${v}T12:00:00Z`);
+  return Number.isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== v ? null : v;
+};
+const londonToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+const dayNumber = (iso: string) => Math.round(Date.parse(`${iso}T12:00:00Z`) / 86400000);
+
+// Checks the form's answers and returns a TripAnswers, or null if anything is off.
+function parseAnswers(a: unknown): TripAnswers | null {
+  if (!a || typeof a !== "object") return null;
+  const x = a as Record<string, unknown>;
+  const interests = clean(x.interests, INTERESTS) as Interest[];
+  const budget = oneOf(x.budget, ["shoestring", "mid", "treat"] as const);
+  const children = oneOf(x.children, ["none", "under5", "5to11", "teens"] as const);
+  const pace = oneOf(x.pace, ["relaxed", "packed"] as const);
+  if (!interests.length || !budget || !children || !pace || typeof x.firstVisit !== "boolean") return null;
+
+  const out: TripAnswers = { interests, budget, children, pace, firstVisit: x.firstVisit, stay: { kind: "unknown" } };
+  if (x.arrive || x.depart) {
+    const arrive = isoDay(x.arrive), depart = isoDay(x.depart);
+    if (!arrive || !depart || arrive < londonToday() || depart < arrive) return null;
+    const days = dayNumber(depart) - dayNumber(arrive) + 1;
+    if (days > 7) return null;
+    out.arrive = arrive;
+    out.depart = depart;
+  } else {
+    const days = Number(x.days);
+    if (!Number.isInteger(days) || days < 1 || days > 7) return null;
+    out.days = days;
+  }
+
+  const s = x.stay as Record<string, unknown> | undefined;
+  if (s && s.kind === "area") {
+    if (typeof s.area !== "string" || !/^[a-z0-9-]{2,40}$/.test(s.area)) return null;
+    out.stay = { kind: "area", area: s.area };
+  } else if (s && s.kind === "suggest") {
+    const hotelBudget = oneOf(s.hotelBudget, ["budget", "mid", "luxury"] as const);
+    if (!hotelBudget) return null;
+    out.stay = { kind: "suggest", hotelBudget };
+  }
+  return out;
+}
+
+// Runs the engine's read-only SQL straight against the database (SUPABASE_DB_URL is provided by Supabase).
+let sqlClient: ReturnType<typeof postgres> | undefined;
+const query = async (text: string, params: unknown[] = []) => {
+  sqlClient ??= postgres(Deno.env.get("SUPABASE_DB_URL")!, { max: 1, prepare: false });
+  return [...await sqlClient.unsafe(text, params as never[])] as Record<string, any>[];
+};
+
+async function plan(req: Request) {
+  let b: Record<string, unknown>;
+  try { b = await req.json(); } catch { return json(req, { ok: false, error: "bad request" }, 400); }
+  if (b.website) return json(req, { ok: true }); // honeypot
+  const email = String(b.email ?? "").trim().toLowerCase();
+  if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i.test(email)) return json(req, { ok: false, error: "email" }, 400);
+  const answers = parseAnswers(b.answers);
+  if (!answers) return json(req, { ok: false, error: "answers" }, 400);
+
+  const lists = clean(b.lists, LISTS);
+  const source = String(b.source ?? "").slice(0, 200) || "plan-my-trip";
+  const consent = lists.length ? String(b.consent ?? "").slice(0, 500) || null : null;
+
+  // The itinerary is sent because they asked for it. Marketing lists are different: only those ticked
+  // are added, and each goes through double opt-in exactly as /subscribe does.
+  let row: Record<string, any> | null;
+  if (lists.length) {
+    row = await upsertSubscriber(email, lists, answers.interests, source, consent);
+  } else {
+    const { data: existing } = await db.from("subscribers").select("*").eq("email", email).maybeSingle();
+    row = existing;
+    if (!row) {
+      const { data } = await db.from("subscribers").insert({ email, lists: [], interests: [], source }).select("*").single();
+      row = data;
+    }
+  }
+  if (!row) return json(req, { ok: false, error: "save" }, 500);
+
+  // One plan per address per 10 minutes, so the form can't be used to flood someone's inbox.
+  const since = new Date(Date.now() - 10 * 60 * 1000).toISOString();
+  const { data: recent } = await db.from("trips").select("id").eq("subscriber_id", row.id).gte("created_at", since).limit(1);
+  if (recent?.length) return json(req, { ok: false, error: "wait" }, 429);
+  // At most three plans per address a day, and 200 plans a day overall (Brevo's free plan sends 300).
+  const dayAgo = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
+  const { count: mine } = await db.from("trips").select("id", { count: "exact", head: true }).eq("subscriber_id", row.id).gte("created_at", dayAgo);
+  if ((mine ?? 0) >= 3) return json(req, { ok: false, error: "wait" }, 429);
+  const { count: all } = await db.from("trips").select("id", { count: "exact", head: true }).gte("created_at", dayAgo);
+  if ((all ?? 0) >= 200) return json(req, { ok: false, error: "busy" }, 503);
+
+  const days = answers.arrive && answers.depart ? dayNumber(answers.depart) - dayNumber(answers.arrive) + 1 : answers.days;
+  const { data: trip, error } = await db.from("trips").insert({
+    subscriber_id: row.id, arrive: answers.arrive ?? null, depart: answers.depart ?? null, days, answers,
+  }).select("id,public_id").single();
+  if (error || !trip) return json(req, { ok: false, error: "save" }, 500);
+
+  let built: Plan;
+  try {
+    built = buildPlan(answers, await loadPlannerData(query), londonToday());
+    const { error: upErr } = await db.from("trips").update({ plan: built }).eq("id", trip.id);
+    if (upErr) throw new Error(upErr.message);
+  } catch (e) {
+    console.error("plan build", String(e));
+    await db.from("trips").delete().eq("id", trip.id);
+    return json(req, { ok: false, error: "build" }, 500);
+  }
+
+  if (lists.length && row.status !== "confirmed") await sendConfirm(row);
+
+  const unsubUrl = `${FN}/unsubscribe?t=${row.unsubscribe_token}`;
+  const mail = renderEmail(built, { tripUrl: `${SITE}/my-trip/?id=${trip.public_id}`, unsubscribeUrl: unsubUrl });
+  try {
+    const sent = await brevo("/smtp/email", {
+      sender: { email: SENDER, name: Deno.env.get("SENDER_NAME") ?? "London Travel Geek" },
+      to: [{ email }],
+      subject: mail.subject,
+      htmlContent: mail.html,
+      textContent: mail.text,
+      headers: { "List-Unsubscribe": `<${unsubUrl}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
+      tags: ["itinerary"],
+    });
+    await db.from("email_sends").upsert(
+      { subscriber_id: row.id, kind: "itinerary", ref: trip.public_id, provider_id: sent.messageId ?? null },
+      { onConflict: "subscriber_id,kind,ref" },
+    );
+  } catch (e) {
+    console.error(String(e), `sender=${SENDER}`);
+    // The plan exists and its page works, so hand back the id with the failure.
+    return json(req, { ok: false, error: "send", id: trip.public_id }, 502);
+  }
+  return json(req, { ok: true, id: trip.public_id });
+}
+
+async function trip(req: Request, id: string) {
+  if (!/^[a-f0-9]{32}$/.test(id)) return json(req, { ok: false, error: "not found" }, 404);
+  const { data } = await db.from("trips").select("plan").eq("public_id", id).maybeSingle();
+  if (!data?.plan) return json(req, { ok: false, error: "not found" }, 404);
+  return new Response(JSON.stringify(data.plan), {
+    status: 200,
+    headers: { ...cors(req), "content-type": "application/json", "cache-control": "private, max-age=60" },
+  });
 }
 
 async function confirm(token: string) {
@@ -165,6 +339,8 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
   try {
     if (route === "subscribe" && req.method === "POST") return await subscribe(req);
+    if (route === "plan" && req.method === "POST") return await plan(req);
+    if (route === "trip" && req.method === "GET") return await trip(req, url.searchParams.get("id") ?? "");
     if (route === "confirm" && req.method === "GET") return await confirm(token);
     if (route === "unsubscribe") {
       if (req.method !== "POST") return redirect(`/newsletter/unsubscribe/?t=${encodeURIComponent(token)}`);

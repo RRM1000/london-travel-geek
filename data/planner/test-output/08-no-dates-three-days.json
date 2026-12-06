@@ -1,0 +1,262 @@
+{
+  "answers": {
+    "days": 3,
+    "interests": [
+      "museums",
+      "history-royalty",
+      "theatre"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Three days in London",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums, history and royalty and theatre. You gave no dates, so check each place's opening days and hours before you go. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Bloomsbury",
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "british-museum",
+            "title": "British Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about three hours; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
+            "area": "Westminster",
+            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "national-gallery",
+            "title": "National Gallery",
+            "area": "Westminster",
+            "text": "Free entry; allow about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/national-gallery-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "west-end-show",
+            "title": "A West End show",
+            "area": "West End",
+            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
+            "url": "https://www.londontheatregeek.co.uk/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "buckingham-palace-state-rooms",
+            "title": "Buckingham Palace State Rooms",
+            "area": "Westminster",
+            "text": "Allow about two and a half hours; book a timed slot; adults £35; open 8 July to 26 September 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Buckingham Palace & Changing of the Guard Experience",
+              "url": "https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "westminster-abbey",
+            "title": "Westminster Abbey",
+            "area": "Westminster",
+            "text": "A church in Westminster. Allow about two hours; book ahead; adults £32; closed Sundays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "houses-of-parliament-tour",
+            "title": "Houses of Parliament",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; closed Sundays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "blacklock",
+            "title": "Blacklock",
+            "area": "Soho",
+            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "west-end-show",
+            "title": "A West End show",
+            "area": "West End",
+            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
+            "url": "https://www.londontheatregeek.co.uk/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "the City",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tower-of-london",
+            "title": "Tower of London",
+            "area": "the City",
+            "text": "A castle in the City. Allow about three hours; book ahead; adults £38.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Tower of London and Crown Jewels Exhibition Ticket",
+              "url": "https://www.getyourguide.com/activity/-t21253?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; book ahead; adults £27; closed Sundays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Buckingham Palace State Rooms",
+        "why": "Entry is by timed ticket. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/"
+      },
+      {
+        "title": "Houses of Parliament",
+        "why": "Entry is by timed ticket. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
+      },
+      {
+        "title": "A West End show",
+        "why": "Tickets are needed. It is on day 1.",
+        "url": "https://www.londontheatregeek.co.uk/"
+      },
+      {
+        "title": "British Museum",
+        "why": "Booking ahead is recommended. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
+      },
+      {
+        "title": "Churchill War Rooms",
+        "why": "Booking ahead is recommended. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      },
+      {
+        "title": "Westminster Abbey",
+        "why": "Booking ahead is recommended. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/"
+      },
+      {
+        "title": "Tower of London",
+        "why": "Booking ahead is recommended. It is on day 3.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/"
+      },
+      {
+        "title": "St Paul's Cathedral",
+        "why": "Booking ahead is recommended. It is on day 3.",
+        "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:02.101Z",
+    "version": 1
+  }
+}

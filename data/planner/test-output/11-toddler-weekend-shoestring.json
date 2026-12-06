@@ -1,0 +1,114 @@
+{
+  "answers": {
+    "arrive": "2027-01-09",
+    "depart": "2027-01-10",
+    "interests": [
+      "family",
+      "parks-walks"
+    ],
+    "budget": "shoestring",
+    "children": "under5",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Two days in London, 9 to 10 January 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for family days out and parks and walks. Sights are chosen for children under 5. Free and cheap places come first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-09",
+        "weekday": "Saturday",
+        "areas": [
+          "Battersea",
+          "Vauxhall"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "battersea-park",
+            "title": "Battersea Park",
+            "area": "Battersea",
+            "text": "Free entry; allow about 90 minutes; suits children under 5.",
+            "url": "https://www.londontravelgeek.co.uk/articles/battersea-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "common-breads",
+            "title": "Common Breads",
+            "area": "Victoria",
+            "text": "Middle Eastern food in Victoria. Price band £. Nearest station: London Victoria.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-middle-eastern-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "vauxhall-city-farm",
+            "title": "Vauxhall City Farm",
+            "area": "Vauxhall",
+            "text": "A zoo in Vauxhall. Free entry; allow about 90 minutes; open 10:30 to 16:00; last entry 15:45; suits children under 5.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-with-children/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-10",
+        "weekday": "Sunday",
+        "areas": [
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "camley-street-natural-park",
+            "title": "Camley Street Natural Park",
+            "area": "King's Cross",
+            "text": "Free entry; allow about an hour; open 10:00 to 16:00; suits children under 5.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "caravan-coffee",
+            "title": "Caravan",
+            "area": "Clerkenwell",
+            "text": "Cafe in Clerkenwell. Price band £. Nearest station: Farringdon.",
+            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "granary-square-fountains",
+            "title": "Granary Square Fountains",
+            "area": "King's Cross",
+            "text": "Free entry; allow about an hour; suits children under 5.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-with-children/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:02.204Z",
+    "version": 1
+  }
+}

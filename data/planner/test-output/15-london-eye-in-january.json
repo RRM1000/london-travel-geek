@@ -1,0 +1,130 @@
+{
+  "answers": {
+    "arrive": "2027-01-12",
+    "depart": "2027-01-13",
+    "interests": [
+      "views",
+      "family"
+    ],
+    "budget": "mid",
+    "children": "5to11",
+    "pace": "relaxed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Two days in London, 12 to 13 January 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for views and family days out. Sights are chosen for children aged 5 to 11. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-12",
+        "weekday": "Tuesday",
+        "areas": [
+          "Greenwich",
+          "Canary Wharf"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "cutty-sark",
+            "title": "Cutty Sark",
+            "area": "Greenwich",
+            "text": "A museum in Greenwich. Allow about an hour; open 10:00 to 17:00; book ahead; adults £22; suits children aged 5 to 11.",
+            "url": "https://www.londontravelgeek.co.uk/articles/cutty-sark-national-maritime-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Entrance Ticket to the Cutty Sark",
+              "url": "https://www.getyourguide.com/activity/-t98235?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "trafalgar-tavern",
+            "title": "The Trafalgar Tavern",
+            "area": "Greenwich",
+            "text": "Pub in Greenwich. Price band ££. Nearest station: Maze Hill.",
+            "url": "https://www.londontravelgeek.co.uk/articles/most-beautiful-pubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "mudchute-park-and-farm",
+            "title": "Mudchute Park and Farm",
+            "area": "Canary Wharf",
+            "text": "A zoo in Canary Wharf. Free entry; allow about two hours; suits children aged 5 to 11; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-with-children/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-13",
+        "weekday": "Wednesday",
+        "areas": [
+          "Kew",
+          "Gunnersbury"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "kew-gardens",
+            "title": "Kew Gardens",
+            "area": "Kew",
+            "text": "Allow about four hours; open 10:00 to 15:15; book ahead; adults £17; suits children aged 5 to 11.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kew-gardens-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "napoli-on-the-road",
+            "title": "Napoli on the Road",
+            "area": "Chiswick",
+            "text": "Italian food in Chiswick. Price band ££. Nearest station: Turnham Green.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "gunnersbury-park",
+            "title": "Gunnersbury Park and Museum",
+            "area": "Gunnersbury",
+            "text": "Free entry; allow about two hours; suits children aged 5 to 11; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-parks-gardens-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Cutty Sark",
+        "why": "Booking ahead is recommended. You are there on Tuesday 12 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/cutty-sark-national-maritime-museum-guide/"
+      },
+      {
+        "title": "Kew Gardens",
+        "why": "Booking ahead is recommended. You are there on Wednesday 13 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/kew-gardens-guide/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:02.310Z",
+    "version": 1
+  }
+}

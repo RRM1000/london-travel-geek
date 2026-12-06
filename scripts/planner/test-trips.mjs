@@ -1,0 +1,93 @@
+// Runs the fixture trips through the itinerary engine against live (read-only) database data.
+// Run from the main checkout, which holds work/.env and pg:
+//   cd C:\Users\rober\Projects\london-travel-geek
+//   node C:\Users\rober\Projects\ltg-review\scripts\planner\test-trips.mjs [--only=<name part>] [--sync-hotels]
+// Writes <name>.json (the plan), <name>.html (the email) and <name>.txt into data/planner/test-output/.
+import fs from "node:fs";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
+
+const REPO = "C:/Users/rober/Projects/ltg-review";
+const IT = `${REPO}/supabase/functions/_shared/itinerary`;
+const OUT = `${REPO}/data/planner/test-output`;
+const args = process.argv.slice(2);
+const only = (args.find((a) => a.startsWith("--only=")) ?? "").slice(7);
+
+if (args.includes("--sync-hotels")) {
+  const src = JSON.parse(fs.readFileSync(`${REPO}/src/data/hotels.json`, "utf8")).hotels;
+  const keep = ["slug", "name", "propertyType", "area", "guide", "zone", "lat", "lng", "priceBand", "typicalFrom", "website", "hotelsUrl", "affiliateUrl", "affiliateMerchant", "goodFor", "accessibility"];
+  const hotels = src.map((h) => Object.fromEntries(keep.filter((k) => h[k] !== undefined).map((k) => [k, h[k]])));
+  fs.writeFileSync(`${IT}/hotels.json`, JSON.stringify({ generated: new Date().toISOString().slice(0, 10), hotels }) + "\n");
+  console.log(`hotels.json synced: ${hotels.length} hotels`);
+  if (args.length === 1) process.exit(0);
+}
+
+const { connect } = await import(pathToFileURL(`${REPO}/scripts/db/lib.mjs`).href);
+const { loadPlannerData } = await import(pathToFileURL(`${IT}/data.ts`).href);
+const { buildPlan } = await import(pathToFileURL(`${IT}/engine.ts`).href);
+const { renderEmail } = await import(pathToFileURL(`${IT}/render.ts`).href);
+
+const client = await connect();
+const data = await loadPlannerData(async (sql, params) => (await client.query(sql, params)).rows);
+await client.end();
+console.log(`data: ${data.attractions.length} attractions, ${data.events.length} events, ${data.food.length} food, ${data.hotels.length} hotels, ${data.tours.length} tours`);
+
+const fx = JSON.parse(fs.readFileSync(`${REPO}/scripts/planner/fixtures/trips.json`, "utf8"));
+fs.mkdirSync(OUT, { recursive: true });
+
+const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const byslug = new Map(data.attractions.map((a) => [a.slug, a]));
+const BANNED = /hidden gem|best-kept secret|must-visit|a real treat|corpus|needs verifying|unconfirmed|confirm before publishing|could not|did not render|\bgoogle\b|\bTODO\b|undefined|\bnull\b/i;
+const BANNED_CS = /\bNaN\b/;
+let failures = 0;
+
+for (const t of fx.trips) {
+  if (only && !t.name.includes(only)) continue;
+  const problems = [];
+  const plan = buildPlan(t.answers, data, fx.today);
+  const mail = renderEmail(plan, { tripUrl: "https://www.londontravelgeek.co.uk/my-trip/?id=TEST", unsubscribeUrl: "https://www.londontravelgeek.co.uk/newsletter/unsubscribe/?token=TEST" });
+
+  const n = plan.days.length;
+  const perDay = t.answers.pace === "relaxed" ? 2 : 3;
+  let dayTrips = 0;
+  const seen = new Set();
+  for (const d of plan.days) {
+    const daytime = d.slots.filter((s) => s.slot === "morning" || s.slot === "afternoon");
+    if (daytime.length > perDay) problems.push(`day ${d.n}: ${daytime.length} daytime items, pace allows ${perDay}`);
+    if (!d.slots.length) problems.push(`day ${d.n}: empty`);
+    for (const s of d.slots) {
+      if (!s.url || !/^https?:/.test(s.url)) problems.push(`day ${d.n}: ${s.slug} has no url`);
+      if (BANNED.test(s.text) || BANNED.test(s.title) || BANNED_CS.test(s.text) || BANNED_CS.test(s.text)) problems.push(`day ${d.n}: banned wording in ${s.slug}: ${s.text}`);
+      if (s.tour && (!/partner_id=WWP7I0R/.test(s.tour.url) || /F71L4IS/.test(s.tour.url))) problems.push(`day ${d.n}: tour link ${s.tour.url}`);
+      if (s.kind === "food") continue;
+      if (seen.has(s.slug) && s.slug !== "west-end-show") problems.push(`day ${d.n}: ${s.slug} repeated`);
+      seen.add(s.slug);
+      const a = byslug.get(s.slug);
+      if (!a) continue;
+      if (a.area?.startsWith("other:") && s.slot === "morning" && d.slots.filter((x) => x.kind !== "food").length === 1) dayTrips++;
+      if (d.date) {
+        const wd = WD[new Date(d.date + "T00:00:00Z").getUTCDay()];
+        if ((a.closed_days ?? []).includes(wd)) problems.push(`day ${d.n}: ${s.slug} is closed ${wd}s`);
+        const h = a.hours?.[wd.slice(0, 3).toLowerCase()];
+        if (h === "closed") problems.push(`day ${d.n}: ${s.slug} hours say closed on ${wd}`);
+        if (!h && !s.checkTimes && !(a.indoor === "no" && ["walk", "park", "landmark"].includes(a.kind))) problems.push(`day ${d.n}: ${s.slug} has no hours but checkTimes is false`);
+        if (a.slug === "london-eye" && d.date.slice(5, 7) === "01") problems.push("London Eye scheduled in January");
+        if (a.slug === "buckingham-palace-state-rooms" && (d.date < "2027-07-08" || d.date > "2027-09-26")) problems.push("State Rooms scheduled out of season");
+      }
+    }
+  }
+  if (n < 3 && dayTrips > 0) problems.push("day trip on a trip shorter than three days");
+  if (dayTrips > 1) problems.push(`${dayTrips} day trips`);
+  for (const h of plan.hotels) if (/booking\.com|expedia\.|agoda|tripadvisor|trivago/.test(h.url)) problems.push(`hotel ${h.name} links to another booking site`);
+  if (t.answers.stay.kind === "suggest" && plan.hotels.length < 3) problems.push(`only ${plan.hotels.length} hotels`);
+  if (t.answers.stay.kind !== "suggest" && plan.hotels.length) problems.push("hotels given when not asked for");
+
+  fs.writeFileSync(`${OUT}/${t.name}.json`, JSON.stringify({ answers: t.answers, plan }, null, 2) + "\n");
+  fs.writeFileSync(`${OUT}/${t.name}.html`, mail.html);
+  fs.writeFileSync(`${OUT}/${t.name}.txt`, `Subject: ${mail.subject}\n\n${mail.text}\n`);
+  const items = plan.days.map((d) => d.slots.filter((s) => s.kind !== "food").length).join("/");
+  console.log(`${problems.length ? "FAIL" : "ok  "} ${t.name}: ${n} days, items/day ${items}, bookNow ${plan.bookNow.length}, hotels ${plan.hotels.length}`);
+  for (const p of problems) { console.log(`     - ${p}`); failures++; }
+}
+console.log(failures ? `${failures} problems` : "all rule checks passed");
+process.exit(failures ? 1 : 0);

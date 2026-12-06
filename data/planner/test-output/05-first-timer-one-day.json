@@ -1,0 +1,113 @@
+{
+  "answers": {
+    "arrive": "2027-01-16",
+    "depart": "2027-01-16",
+    "interests": [
+      "history-royalty",
+      "views"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "One day in London, 16 January 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-16",
+        "weekday": "Saturday",
+        "areas": [
+          "the City",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tower-bridge-exhibition",
+            "title": "Tower Bridge Exhibition",
+            "area": "the City",
+            "text": "Allow about 90 minutes; open 09:30 to 18:00; last entry 17:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Tower Bridge Entry Ticket",
+              "url": "https://www.getyourguide.com/activity/-t439425?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; open 08:30 to 16:30; book ahead; adults £27.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 21:00. Exhibition on: Ana Mendieta, until 17 January 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "el-pastor",
+            "title": "El Pastor",
+            "area": "Borough",
+            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "the-view-from-the-shard",
+            "title": "The View from The Shard",
+            "area": "South Bank",
+            "text": "A viewpoint in South Bank. Allow about an hour; open 10:00 to 22:00; book a timed slot; adults £28.",
+            "url": "https://www.londontravelgeek.co.uk/articles/the-shard-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "The View from The Shard",
+        "why": "Entry is by timed ticket. You are there on Saturday 16 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/the-shard-guide/"
+      },
+      {
+        "title": "Tower Bridge Exhibition",
+        "why": "Booking ahead is recommended. You are there on Saturday 16 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/"
+      },
+      {
+        "title": "St Paul's Cathedral",
+        "why": "Booking ahead is recommended. You are there on Saturday 16 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:01.979Z",
+    "version": 1
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "answers": {
+    "arrive": "2027-07-20",
+    "depart": "2027-07-22",
+    "interests": [
+      "history-royalty",
+      "parks-walks"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 20 to 22 July 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for history and royalty and parks and walks. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-07-20",
+        "weekday": "Tuesday",
+        "areas": [
+          "Bloomsbury",
+          "the City"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "british-museum",
+            "title": "British Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about three hours; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; book ahead; adults £27; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-07-21",
+        "weekday": "Wednesday",
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "buckingham-palace-state-rooms",
+            "title": "Buckingham Palace State Rooms",
+            "area": "Westminster",
+            "text": "Allow about two and a half hours; book a timed slot; adults £35; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Buckingham Palace & Changing of the Guard Experience",
+              "url": "https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "blacklock",
+            "title": "Blacklock",
+            "area": "Soho",
+            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "changing-of-the-guard",
+            "title": "Changing of the Guard, Buckingham Palace",
+            "area": "Westminster",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-07-22",
+        "weekday": "Thursday",
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
+            "area": "Westminster",
+            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Churchill War Rooms Ticket with Political London Audio",
+              "url": "https://www.getyourguide.com/activity/-t926494?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "houses-of-parliament-tour",
+            "title": "Houses of Parliament",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Buckingham Palace State Rooms",
+        "why": "Entry is by timed ticket. You are there on Wednesday 21 July.",
+        "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/"
+      },
+      {
+        "title": "Houses of Parliament",
+        "why": "Entry is by timed ticket. You are there on Thursday 22 July.",
+        "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
+      },
+      {
+        "title": "British Museum",
+        "why": "Booking ahead is recommended. You are there on Tuesday 20 July.",
+        "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
+      },
+      {
+        "title": "St Paul's Cathedral",
+        "why": "Booking ahead is recommended. You are there on Tuesday 20 July.",
+        "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      },
+      {
+        "title": "Churchill War Rooms",
+        "why": "Booking ahead is recommended. You are there on Thursday 22 July.",
+        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:02.334Z",
+    "version": 1
+  }
+}

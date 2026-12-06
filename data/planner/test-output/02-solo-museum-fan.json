@@ -1,0 +1,231 @@
+{
+  "answers": {
+    "arrive": "2027-01-12",
+    "depart": "2027-01-14",
+    "interests": [
+      "museums",
+      "art",
+      "history-royalty"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 12 to 14 January 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums, art and history and royalty. Book the one sight in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-12",
+        "weekday": "Tuesday",
+        "areas": [
+          "King's Cross",
+          "Bloomsbury"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
+            "area": "King's Cross",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00. Exhibition on: Agatha Christie: A World of Mystery, until 20 June 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "foundling-museum",
+            "title": "Foundling Museum",
+            "area": "Bloomsbury",
+            "text": "Allow about 90 minutes; open 10:00 to 17:00; adults £13.50.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bloomsbury-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "london-silver-vaults",
+            "title": "The London Silver Vaults",
+            "area": "Bloomsbury",
+            "text": "A market in Bloomsbury. Free entry; allow about an hour; open 09:00 to 17:20.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-13",
+        "weekday": "Wednesday",
+        "areas": [
+          "Kensington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "leighton-house",
+            "title": "Leighton House",
+            "area": "Kensington",
+            "text": "A museum in Kensington. Allow about an hour; open 10:00 to 17:30; last entry 16:30.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "design-museum",
+            "title": "The Design Museum",
+            "area": "Kensington",
+            "text": "Free entry; allow about two hours; open 10:00 to 17:00. Exhibition on: PLATFORM: Simone Brewster, until 31 January 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-37",
+            "title": "Amar Kanwar",
+            "area": "Kensington",
+            "text": "Exhibition at Serpentine North. On until 31 January 2027; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kensington-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "camberwell-arms",
+            "title": "The Camberwell Arms",
+            "area": "Camberwell",
+            "text": "Pub in Camberwell. Price band ££. Nearest station: Denmark Hill. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "south-london-gallery",
+            "title": "South London Gallery",
+            "area": "Peckham",
+            "text": "Free entry; allow about an hour; open 12:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-01-14",
+        "weekday": "Thursday",
+        "areas": [
+          "Bloomsbury",
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "sir-john-soanes-museum",
+            "title": "Sir John Soane's Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about 90 minutes; open 10:00 to 17:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "national-portrait-gallery",
+            "title": "National Portrait Gallery",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; check opening times before you go. Exhibition on: Tim Walker's Fairyland: Love and Legends, until 7 February 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "banksy-walk-london",
+            "title": "Banksy walk through central London",
+            "area": "Westminster",
+            "text": "On foot, about three and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/banksy-walk-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "blacklock",
+            "title": "Blacklock",
+            "area": "Soho",
+            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "photographers-gallery",
+            "title": "The Photographers' Gallery",
+            "area": "Soho",
+            "text": "Allow about an hour; open 10:30 to 20:00; book ahead; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "The Photographers' Gallery",
+        "why": "Booking ahead is recommended. You are there on Thursday 14 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:01.864Z",
+    "version": 1
+  }
+}

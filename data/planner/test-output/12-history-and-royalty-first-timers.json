@@ -1,0 +1,278 @@
+{
+  "answers": {
+    "arrive": "2027-01-26",
+    "depart": "2027-01-28",
+    "interests": [
+      "history-royalty",
+      "views"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "area",
+      "area": "westminster"
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 26 to 28 January 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-26",
+        "weekday": "Tuesday",
+        "areas": [
+          "the City",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tower-bridge-exhibition",
+            "title": "Tower Bridge Exhibition",
+            "area": "the City",
+            "text": "Allow about 90 minutes; open 09:30 to 18:00; last entry 17:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Tower Bridge Entry Ticket",
+              "url": "https://www.getyourguide.com/activity/-t439425?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; open 08:30 to 16:30; book ahead; adults £27.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 18:00. Exhibition on: Light and Magic: The Birth of Art Photography, until 21 February 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-27",
+        "weekday": "Wednesday",
+        "areas": [
+          "the City",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tower-of-london",
+            "title": "Tower of London",
+            "area": "the City",
+            "text": "A castle in the City. Allow about three hours; open 09:00 to 16:30; book ahead; adults £38.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Tower of London and Crown Jewels Exhibition Ticket",
+              "url": "https://www.getyourguide.com/activity/-t21253?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "sky-garden",
+            "title": "Sky Garden",
+            "area": "the City",
+            "text": "A viewpoint in the City. Free entry; allow about an hour; open 10:00 to 18:00; book a timed slot.",
+            "url": "https://www.londontravelgeek.co.uk/articles/sky-garden-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "the-view-from-the-shard",
+            "title": "The View from The Shard",
+            "area": "South Bank",
+            "text": "A viewpoint in South Bank. Allow about an hour; open 10:00 to 18:00; book a timed slot; adults £28.",
+            "url": "https://www.londontravelgeek.co.uk/articles/the-shard-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "wright-brothers-battersea",
+            "title": "Wright Brothers",
+            "area": "Battersea",
+            "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "battersea-power-station",
+            "title": "Battersea Power Station",
+            "area": "Battersea",
+            "text": "Free entry; allow about two hours; open 10:00 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/battersea-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-01-28",
+        "weekday": "Thursday",
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "westminster-abbey",
+            "title": "Westminster Abbey",
+            "area": "Westminster",
+            "text": "A church in Westminster. Allow about two hours; open 09:30 to 16:30; book ahead; adults £32.",
+            "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Westminster Abbey Entrance Ticket",
+              "url": "https://www.getyourguide.com/activity/-t399163?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "houses-of-parliament-tour",
+            "title": "Houses of Parliament",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
+            "area": "Westminster",
+            "text": "A museum in Westminster. Allow about two hours; open 09:30 to 18:00; last entry 17:00; book ahead; adults £34.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
+            "area": "King's Cross",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Sky Garden",
+        "why": "Entry is by timed ticket. You are there on Wednesday 27 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/sky-garden-guide/"
+      },
+      {
+        "title": "The View from The Shard",
+        "why": "Entry is by timed ticket. You are there on Wednesday 27 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/the-shard-guide/"
+      },
+      {
+        "title": "Houses of Parliament",
+        "why": "Entry is by timed ticket. You are there on Thursday 28 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
+      },
+      {
+        "title": "Tower Bridge Exhibition",
+        "why": "Booking ahead is recommended. You are there on Tuesday 26 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/"
+      },
+      {
+        "title": "St Paul's Cathedral",
+        "why": "Booking ahead is recommended. You are there on Tuesday 26 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      },
+      {
+        "title": "Tower of London",
+        "why": "Booking ahead is recommended. You are there on Wednesday 27 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/"
+      },
+      {
+        "title": "Westminster Abbey",
+        "why": "Booking ahead is recommended. You are there on Thursday 28 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/"
+      },
+      {
+        "title": "Churchill War Rooms",
+        "why": "Booking ahead is recommended. You are there on Thursday 28 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:02.245Z",
+    "version": 1
+  }
+}

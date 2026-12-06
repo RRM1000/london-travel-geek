@@ -1,0 +1,408 @@
+{
+  "answers": {
+    "arrive": "2027-02-02",
+    "depart": "2027-02-06",
+    "interests": [
+      "theatre",
+      "museums",
+      "art"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "suggest",
+      "hotelBudget": "mid"
+    }
+  },
+  "plan": {
+    "title": "Five days in London, 2 to 6 February 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for theatre, museums and art. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-02-02",
+        "weekday": "Tuesday",
+        "areas": [
+          "the City"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "guildhall-art-gallery-roman-amphitheatre",
+            "title": "Guildhall Art Gallery and London's Roman Amphitheatre",
+            "area": "the City",
+            "text": "Free entry; allow about 90 minutes; open 10:00 to 17:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-43",
+            "title": "Robert Ryman: The Real Thing",
+            "area": "the City",
+            "text": "Exhibition at Barbican Art Gallery. On until 28 February 2027; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "bank-of-england-museum",
+            "title": "Bank of England Museum",
+            "area": "the City",
+            "text": "Free entry; allow about an hour; open 10:00 to 17:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "west-end-show",
+            "title": "A West End show",
+            "area": "West End",
+            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
+            "url": "https://www.londontheatregeek.co.uk/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-02-03",
+        "weekday": "Wednesday",
+        "areas": [
+          "South Bank",
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "event",
+            "slug": "event-44",
+            "title": "Nan Goldin: You Never Did Anything Wrong",
+            "area": "South Bank",
+            "text": "Exhibition at Hayward Gallery. On until 14 March 2027; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "household-cavalry-museum",
+            "title": "Household Cavalry Museum",
+            "area": "Westminster",
+            "text": "Allow about an hour; open 10:00 to 17:00; adults £11.",
+            "url": "https://www.londontravelgeek.co.uk/articles/one-day-london-itineraries-by-interest/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "national-portrait-gallery",
+            "title": "National Portrait Gallery",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; check opening times before you go. Exhibition on: Tim Walker's Fairyland: Love and Legends, until 7 February 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "west-end-show",
+            "title": "A West End show",
+            "area": "West End",
+            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
+            "url": "https://www.londontheatregeek.co.uk/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-02-04",
+        "weekday": "Thursday",
+        "areas": [
+          "Bloomsbury",
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "sir-john-soanes-museum",
+            "title": "Sir John Soane's Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about 90 minutes; open 10:00 to 17:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "foundling-museum",
+            "title": "Foundling Museum",
+            "area": "Bloomsbury",
+            "text": "Allow about 90 minutes; open 10:00 to 17:00; adults £13.50.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bloomsbury-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
+            "area": "King's Cross",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00. Exhibition on: Agatha Christie: A World of Mystery, until 20 June 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": "2027-02-05",
+        "weekday": "Friday",
+        "areas": [
+          "Mayfair",
+          "Fitzrovia"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "royal-academy-of-arts",
+            "title": "Royal Academy of Arts",
+            "area": "Mayfair",
+            "text": "A gallery in Mayfair. Allow about two hours; open 10:00 to 21:00. Exhibition on: Peggy Guggenheim in London: The Making of a Collector, until 14 March 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "all-saints-margaret-street",
+            "title": "All Saints, Margaret Street",
+            "area": "Fitzrovia",
+            "text": "A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "cartoon-museum",
+            "title": "The Cartoon Museum",
+            "area": "Fitzrovia",
+            "text": "Allow about an hour; open 10:30 to 17:30; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "blacklock",
+            "title": "Blacklock",
+            "area": "Soho",
+            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "photographers-gallery",
+            "title": "The Photographers' Gallery",
+            "area": "Soho",
+            "text": "Allow about an hour; open 10:30 to 20:00; book ahead; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "date": "2027-02-06",
+        "weekday": "Saturday",
+        "areas": [
+          "Westminster",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tate-britain",
+            "title": "Tate Britain",
+            "area": "Westminster",
+            "text": "A gallery in Westminster. Free entry; allow about two hours; open 10:00 to 18:00. Exhibition on: The 90s: Art and Fashion, until 14 February 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "imperial-war-museum-london",
+            "title": "Imperial War Museum London",
+            "area": "South Bank",
+            "text": "Free entry; allow about three hours; open 10:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/imperial-war-museum-london-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "leake-street-arches",
+            "title": "Leake Street Tunnel",
+            "area": "South Bank",
+            "text": "Free entry; allow about half an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-street-art/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "ye-olde-cheshire-cheese",
+            "title": "Ye Olde Cheshire Cheese",
+            "area": "City of London",
+            "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "london-museum",
+            "title": "London Museum",
+            "area": "the City",
+            "text": "Free entry; allow about two hours; open 10:00 to 23:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Robert Ryman: The Real Thing",
+        "why": "Tickets are needed. You are there on Tuesday 2 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/"
+      },
+      {
+        "title": "A West End show",
+        "why": "Tickets are needed. You are there on Tuesday 2 February.",
+        "url": "https://www.londontheatregeek.co.uk/"
+      },
+      {
+        "title": "Nan Goldin: You Never Did Anything Wrong",
+        "why": "Tickets are needed. You are there on Wednesday 3 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
+      },
+      {
+        "title": "Guildhall Art Gallery and London's Roman Amphitheatre",
+        "why": "Booking ahead is recommended. You are there on Tuesday 2 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "The Photographers' Gallery",
+        "why": "Booking ahead is recommended. You are there on Friday 5 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "London Museum",
+        "why": "Booking ahead is recommended. You are there on Saturday 6 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Strand Palace",
+        "area": "Covent Garden",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho114409/the-strand-palace-hotel-london-united-kingdom/",
+        "priceNote": "About £140"
+      },
+      {
+        "name": "The Z Hotel Covent Garden",
+        "area": "Covent Garden",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho3609810144/",
+        "priceNote": "About £130"
+      },
+      {
+        "name": "SACO Holborn",
+        "area": "Holborn",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho535360/",
+        "priceNote": "mid-range price band"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:19:02.467Z",
+    "version": 1
+  }
+}

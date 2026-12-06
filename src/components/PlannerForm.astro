@@ -1,0 +1,490 @@
+---
+// The trip form. Its fields map one-to-one onto TripAnswers in
+// supabase/functions/_shared/itinerary/types.ts, and the lists onto LISTS in the
+// newsletter edge function. Plain HTML plus a small inline script; the POST goes
+// to the edge function, which builds the plan and emails it.
+import { getCollection } from "astro:content";
+
+const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/plan";
+
+// Area choices come from our area guides, so a new guide adds an option.
+const areas = (await getCollection("articles"))
+  .filter((a) => !a.data.draft && a.data.sites.includes("london") && a.id.endsWith("-area-guide") && a.data.area)
+  .map((a) => ({ value: a.id.replace(/-area-guide$/, ""), name: a.data.area!.name }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+
+const interests = [
+  ["museums", "Museums"],
+  ["art", "Art galleries"],
+  ["science", "Science and technology"],
+  ["history-royalty", "History and royalty"],
+  ["theatre", "Theatre"],
+  ["food-markets", "Food and markets"],
+  ["nightlife", "Nightlife"],
+  ["shopping", "Shopping"],
+  ["parks-walks", "Parks and walks"],
+  ["film-harry-potter", "Harry Potter and film"],
+  ["sport", "Sport"],
+  ["views", "Views"],
+  ["free", "Free things"],
+  ["family", "Family activities"],
+];
+
+const lists = [
+  ["countdown", "Pre-trip countdown", "Three emails before your dates: what to book, events that week, and travel disruption the day before."],
+  ["weekend", "This weekend in London", "Weekly, on Thursdays."],
+  ["on-sale", "On sale this week", "Shows and events whose tickets are going on sale."],
+  ["deals", "London deals", "Monthly."],
+  ["new-guides", "New guides", "A monthly round-up of what we published."],
+];
+
+const CONSENT =
+  "Send me the itinerary once, and the emails I have ticked. I can unsubscribe from any email, and each list asks me to confirm first.";
+---
+
+<form class="planner" id="planner-form" novalidate data-endpoint={ENDPOINT} data-consent={CONSENT}>
+  <fieldset class="planner__group">
+    <legend>When are you going?</legend>
+    <div class="planner__choices planner__choices--row">
+      <label class="planner__choice"><input type="radio" name="when" value="dates" checked /> <span>I have dates</span></label>
+      <label class="planner__choice"><input type="radio" name="when" value="days" /> <span>I only know how many days</span></label>
+    </div>
+    <div class="planner__row" id="when-dates">
+      <label class="planner__field">Arrive
+        <input type="date" name="arrive" id="arrive" autocomplete="off" />
+      </label>
+      <label class="planner__field">Leave
+        <input type="date" name="depart" id="depart" autocomplete="off" />
+      </label>
+    </div>
+    <div class="planner__row" id="when-days">
+      <label class="planner__field">Number of days
+        <select name="days" id="days">
+          {[1, 2, 3, 4, 5, 6, 7].map((n) => <option value={n} selected={n === 3}>{n} {n === 1 ? "day" : "days"}</option>)}
+        </select>
+      </label>
+    </div>
+    <p class="planner__hint">Plans cover one to seven days. With dates, we skip anything that is shut on the day.</p>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>What are you into? <span class="planner__note">Tick as many as you like</span></legend>
+    <div class="planner__chips">
+      {interests.map(([value, label]) => (
+        <label class="planner__chip"><input type="checkbox" name="interests" value={value} /> <span>{label}</span></label>
+      ))}
+    </div>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Budget</legend>
+    <div class="planner__choices">
+      <label class="planner__choice"><input type="radio" name="budget" value="shoestring" /> <span>Shoestring: free sights, cheap eats</span></label>
+      <label class="planner__choice"><input type="radio" name="budget" value="mid" checked /> <span>Mid: a mix of paid and free</span></label>
+      <label class="planner__choice"><input type="radio" name="budget" value="treat" /> <span>Treat: paying for the best experience</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Children</legend>
+    <div class="planner__choices">
+      <label class="planner__choice"><input type="radio" name="children" value="none" checked /> <span>No children</span></label>
+      <label class="planner__choice"><input type="radio" name="children" value="under5" /> <span>Under 5</span></label>
+      <label class="planner__choice"><input type="radio" name="children" value="5to11" /> <span>5 to 11</span></label>
+      <label class="planner__choice"><input type="radio" name="children" value="teens" /> <span>Teenagers</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Pace</legend>
+    <div class="planner__choices">
+      <label class="planner__choice"><input type="radio" name="pace" value="relaxed" checked /> <span>Relaxed: two things a day</span></label>
+      <label class="planner__choice"><input type="radio" name="pace" value="packed" /> <span>Packed: three things and an evening</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Is this your first visit to London?</legend>
+    <div class="planner__choices planner__choices--row">
+      <label class="planner__choice"><input type="radio" name="firstVisit" value="yes" checked /> <span>Yes</span></label>
+      <label class="planner__choice"><input type="radio" name="firstVisit" value="no" /> <span>No, I have been before</span></label>
+    </div>
+    <p class="planner__hint">First-timers get the headline sights. Repeat visitors get fewer of them.</p>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Where are you staying?</legend>
+    <div class="planner__choices">
+      <label class="planner__choice"><input type="radio" name="stay" value="unknown" checked /> <span>Don't know yet</span></label>
+      <label class="planner__choice"><input type="radio" name="stay" value="area" /> <span>I know the area</span></label>
+      <label class="planner__choice"><input type="radio" name="stay" value="suggest" /> <span>Suggest hotels</span></label>
+    </div>
+    <div class="planner__row" id="stay-area" hidden>
+      <label class="planner__field">Area
+        <select name="stayArea" id="stayArea">
+          {areas.map((a) => <option value={a.value}>{a.name}</option>)}
+        </select>
+      </label>
+    </div>
+    <div class="planner__row" id="stay-hotel" hidden>
+      <label class="planner__field">Hotel budget
+        <select name="hotelBudget" id="hotelBudget">
+          <option value="budget">Budget</option>
+          <option value="mid" selected>Mid-range</option>
+          <option value="luxury">Luxury</option>
+        </select>
+      </label>
+    </div>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Where should we send it?</legend>
+    <label class="planner__field">Email address
+      <input type="email" name="email" id="email" inputmode="email" autocomplete="email" required maxlength="254" />
+    </label>
+    <p class="planner__hint">We email your plan once, with a link to a page you can open on your phone.</p>
+    <div class="planner__trap" aria-hidden="true">
+      <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="planner__group">
+    <legend>Want more emails? <span class="planner__note">Optional, and separate from your plan</span></legend>
+    <div class="planner__choices">
+      {lists.map(([value, label, hint]) => (
+        <label class="planner__choice planner__choice--list">
+          <input type="checkbox" name="lists" value={value} />
+          <span><strong>{label}</strong><small>{hint}</small></span>
+        </label>
+      ))}
+    </div>
+    <p class="planner__hint">Each list we add you to asks you to confirm by email first. Every email has an unsubscribe link. <a href="/privacy/#emails">What we keep and why</a>.</p>
+  </fieldset>
+
+  <p class="planner__error" id="planner-error" role="alert" hidden></p>
+  <button type="submit" class="button planner__submit" id="planner-submit">Email me my plan</button>
+</form>
+
+<div class="planner__done" id="planner-done" role="status" hidden>
+  <h2>Your plan is on its way</h2>
+  <p id="planner-done-text">Check your inbox for an email from London Travel Geek. It can take a minute or two to arrive.</p>
+  <p><a class="button" id="planner-done-link" href="/my-trip/">Open my plan now</a></p>
+  <p class="planner__hint" id="planner-done-lists" hidden>You ticked at least one list, so we have sent a separate email asking you to confirm. Nothing else is sent until you do.</p>
+</div>
+
+<script is:inline>
+  (function () {
+    var form = document.getElementById("planner-form");
+    if (!form) return;
+    var $ = function (id) { return document.getElementById(id); };
+    var err = $("planner-error");
+    var submit = $("planner-submit");
+
+    // London's calendar date, so "today" is right for a visitor in another time zone.
+    var today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+    var addDays = function (iso, n) {
+      var d = new Date(iso + "T12:00:00Z");
+      d.setUTCDate(d.getUTCDate() + n);
+      return d.toISOString().slice(0, 10);
+    };
+    $("arrive").min = today;
+    $("depart").min = today;
+
+    var radio = function (name) {
+      var el = form.querySelector('input[name="' + name + '"]:checked');
+      return el ? el.value : "";
+    };
+    var show = function (id, on) { $(id).hidden = !on; };
+
+    function syncWhen() {
+      var dates = radio("when") === "dates";
+      show("when-dates", dates);
+      show("when-days", !dates);
+    }
+    function syncStay() {
+      var s = radio("stay");
+      show("stay-area", s === "area");
+      show("stay-hotel", s === "suggest");
+    }
+    form.addEventListener("change", function (e) {
+      var n = e.target && e.target.name;
+      if (n === "when") syncWhen();
+      if (n === "stay") syncStay();
+      if (n === "arrive") {
+        var a = $("arrive").value;
+        if (a) {
+          $("depart").min = a;
+          $("depart").max = addDays(a, 6);
+          if ($("depart").value && ($("depart").value < a || $("depart").value > addDays(a, 6))) $("depart").value = "";
+        }
+      }
+    });
+    syncWhen();
+    syncStay();
+
+    var fail = function (msg, field) {
+      err.textContent = msg;
+      err.hidden = false;
+      if (field) field.focus();
+      err.scrollIntoView({ block: "center", behavior: "smooth" });
+    };
+
+    form.addEventListener("submit", async function (ev) {
+      ev.preventDefault();
+      err.hidden = true;
+
+      var answers = {
+        interests: Array.prototype.map.call(form.querySelectorAll('input[name="interests"]:checked'), function (i) { return i.value; }),
+        budget: radio("budget"),
+        children: radio("children"),
+        pace: radio("pace"),
+        firstVisit: radio("firstVisit") === "yes",
+      };
+      if (!answers.interests.length) return fail("Tick at least one interest so we know what to plan around.", form.querySelector('input[name="interests"]'));
+
+      if (radio("when") === "dates") {
+        var a = $("arrive").value, d = $("depart").value;
+        if (!a || !d) return fail("Choose an arrival and a departure date, or switch to the number of days.", a ? $("depart") : $("arrive"));
+        if (d < a) return fail("The departure date is before the arrival date.", $("depart"));
+        if (d > addDays(a, 6)) return fail("Plans cover up to seven days. Shorten the trip or choose fewer dates.", $("depart"));
+        answers.arrive = a;
+        answers.depart = d;
+      } else {
+        answers.days = Number($("days").value);
+      }
+
+      var stay = radio("stay");
+      answers.stay = stay === "area" ? { kind: "area", area: $("stayArea").value }
+        : stay === "suggest" ? { kind: "suggest", hotelBudget: $("hotelBudget").value }
+        : { kind: "unknown" };
+
+      var email = $("email").value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail("Enter a valid email address.", $("email"));
+
+      var lists = Array.prototype.map.call(form.querySelectorAll('input[name="lists"]:checked'), function (i) { return i.value; });
+      var body = {
+        email: email,
+        website: form.elements.website.value,
+        source: "plan-my-trip",
+        lists: lists,
+        consent: lists.length ? form.dataset.consent : "",
+        answers: answers,
+      };
+
+      submit.disabled = true;
+      submit.textContent = "Building your plan...";
+      try {
+        var r = await fetch(form.dataset.endpoint, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(body),
+        });
+        var data = {};
+        try { data = await r.json(); } catch (e) {}
+        if (r.ok && data.id) {
+          form.hidden = true;
+          $("planner-done-link").href = "/my-trip/?id=" + encodeURIComponent(data.id);
+          if (lists.length) $("planner-done-lists").hidden = false;
+          $("planner-done").hidden = false;
+          $("planner-done").scrollIntoView({ block: "start", behavior: "smooth" });
+          return;
+        }
+        if (data.error === "email") return fail("That email address doesn't look right.", $("email"));
+        if (data.error === "busy") return fail("The planner has had a lot of requests today. Please try again tomorrow.");
+        if (r.status === 429) return fail("We have already sent plans to that address recently. Check your inbox and spam folder, or try again later.");
+        if (data.id) {
+          // The plan was built but the email failed: the page still works.
+          form.hidden = true;
+          $("planner-done-text").textContent = "Your plan is ready, but the email didn't go out. Open it here and bookmark the page.";
+          $("planner-done-link").href = "/my-trip/?id=" + encodeURIComponent(data.id);
+          $("planner-done").hidden = false;
+          return;
+        }
+        fail("Something went wrong building your plan. Check your answers and try again.");
+      } catch (e) {
+        fail("That didn't go through. Check your connection and press the button again.");
+      } finally {
+        submit.disabled = false;
+        submit.textContent = "Email me my plan";
+      }
+    });
+  })();
+</script>
+
+<style>
+  .planner {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .planner__group {
+    display: grid;
+    gap: var(--space-2);
+    min-width: 0;
+    margin: 0;
+    padding: var(--space-3);
+    border: 1px solid var(--line);
+    border-radius: var(--card-radius);
+    background: var(--surface, var(--bg));
+  }
+
+  .planner__group legend {
+    padding-inline: 0.35rem;
+    font-weight: 750;
+    font-size: 1.05rem;
+  }
+
+  .planner__note {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 400;
+  }
+
+  .planner__hint {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .planner__hint a {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .planner__choices {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .planner__choices--row {
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  }
+
+  .planner__choice,
+  .planner__chip {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    padding: 0.6rem 0.75rem;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 0.75rem;
+    cursor: pointer;
+    line-height: 1.3;
+  }
+
+  .planner__choice input,
+  .planner__chip input {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.1rem;
+    accent-color: var(--accent);
+  }
+
+  .planner__choice:has(input:checked),
+  .planner__chip:has(input:checked) {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+  }
+
+  .planner__choice--list small {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .planner__chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+    gap: 0.5rem;
+  }
+
+  .planner__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: var(--space-2);
+  }
+
+  .planner__row[hidden] {
+    display: none;
+  }
+
+  .planner__field {
+    display: grid;
+    gap: 0.3rem;
+    font-weight: 650;
+    font-size: 0.95rem;
+  }
+
+  .planner__field input,
+  .planner__field select {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.55rem 0.75rem;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 0.6rem;
+    background: var(--bg);
+    color: var(--ink);
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 400;
+  }
+
+  .planner__trap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .planner__error {
+    margin: 0;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: var(--accent-deep);
+    font-weight: 650;
+  }
+
+  .planner__error[hidden],
+  .planner[hidden],
+  .planner__done[hidden],
+  .planner__hint[hidden] {
+    display: none;
+  }
+
+  .planner__submit {
+    width: 100%;
+  }
+
+  .planner__submit:disabled {
+    opacity: 0.7;
+    cursor: progress;
+  }
+
+  .planner__done {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    border: 1px solid var(--line);
+    border-radius: var(--card-radius);
+  }
+
+  .planner__done h2 {
+    margin: 0;
+  }
+
+  .planner__done p {
+    margin: 0;
+  }
+
+  @media (min-width: 40rem) {
+    .planner__submit {
+      width: auto;
+      justify-self: start;
+    }
+  }
+</style>

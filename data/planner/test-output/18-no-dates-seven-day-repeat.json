@@ -1,0 +1,347 @@
+{
+  "answers": {
+    "days": 7,
+    "interests": [
+      "museums",
+      "art",
+      "parks-walks"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Seven days in London",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums, art and parks and walks. You gave no dates, so check each place's opening days and hours before you go. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Westminster",
+          "Fitzrovia"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "walk",
+            "slug": "banksy-walk-london",
+            "title": "Banksy walk through central London",
+            "area": "Westminster",
+            "text": "On foot, about three and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/banksy-walk-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "cartoon-museum",
+            "title": "The Cartoon Museum",
+            "area": "Fitzrovia",
+            "text": "Allow about an hour; adults £12; closed Mondays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Hampstead"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "kenwood-house",
+            "title": "Kenwood House",
+            "area": "Hampstead",
+            "text": "A museum in Hampstead. Free entry; allow about 90 minutes; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "spaniards-inn",
+            "title": "The Spaniards Inn",
+            "area": "Hampstead",
+            "text": "Pub in Hampstead. Price band ££. Nearest station: Golders Green.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "hampstead-heath",
+            "title": "Hampstead Heath",
+            "area": "Hampstead",
+            "text": "A park in Hampstead. Free entry; allow about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Kensington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "serpentine-galleries",
+            "title": "Serpentine Galleries",
+            "area": "Kensington",
+            "text": "A gallery in Kensington. Free entry; allow about an hour; book ahead; closed Mondays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "harwood-arms",
+            "title": "The Harwood Arms",
+            "area": "Fulham",
+            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "design-museum",
+            "title": "The Design Museum",
+            "area": "Kensington",
+            "text": "Free entry; allow about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Shoreditch"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "walk",
+            "slug": "shoreditch-spitalfields-walk",
+            "title": "Shoreditch and Spitalfields walk",
+            "area": "Shoreditch",
+            "text": "On foot, about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-marksman",
+            "title": "The Marksman",
+            "area": "Hackney",
+            "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "dennis-severs-house",
+            "title": "Dennis Severs' House",
+            "area": "Shoreditch",
+            "text": "A museum in Shoreditch. Allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Bloomsbury",
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "foundling-museum",
+            "title": "Foundling Museum",
+            "area": "Bloomsbury",
+            "text": "Allow about 90 minutes; adults £13.50; closed Mondays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bloomsbury-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "kings-cross-camden-canal-walk",
+            "title": "King's Cross to Camden canal walk",
+            "area": "King's Cross",
+            "text": "On foot, about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Kew",
+          "Gunnersbury"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "kew-gardens",
+            "title": "Kew Gardens",
+            "area": "Kew",
+            "text": "Allow about four hours; book ahead; adults £17.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kew-gardens-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "napoli-on-the-road",
+            "title": "Napoli on the Road",
+            "area": "Chiswick",
+            "text": "Italian food in Chiswick. Price band ££. Nearest station: Turnham Green.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "gunnersbury-park",
+            "title": "Gunnersbury Park and Museum",
+            "area": "Gunnersbury",
+            "text": "Free entry; allow about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-parks-gardens-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Kensington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "leighton-house",
+            "title": "Leighton House",
+            "area": "Kensington",
+            "text": "A museum in Kensington. Allow about an hour; last entry 16:30; closed Tuesdays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-pelican",
+            "title": "The Pelican",
+            "area": "Notting Hill",
+            "text": "Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "holland-park",
+            "title": "Holland Park and Kyoto Garden",
+            "area": "Kensington",
+            "text": "Free entry; allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-places-autumn-leaves-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Kenwood House",
+        "why": "Booking ahead is recommended. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
+      },
+      {
+        "title": "Serpentine Galleries",
+        "why": "Booking ahead is recommended. It is on day 3.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "Kew Gardens",
+        "why": "Booking ahead is recommended. It is on day 6.",
+        "url": "https://www.londontravelgeek.co.uk/articles/kew-gardens-guide/"
+      }
+    ],
+    "hotels": [],
+    "generatedAt": "2026-12-06T14:19:02.389Z",
+    "version": 1
+  }
+}
