@@ -20,6 +20,8 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 
 const SITE = Deno.env.get("SITE_URL") ?? "https://www.londontravelgeek.co.uk";
 const FN = `${Deno.env.get("SUPABASE_URL")}/functions/v1/newsletter`;
+// Tolerates a secret pasted with spaces, quotes or a display name; events@ is the verified sender.
+const SENDER = ((Deno.env.get("SENDER_EMAIL") ?? "").match(/[^\s<>"'@]+@[^\s<>"'@]+\.[a-z]{2,}/i)?.[0]) ?? "events@londontravelgeek.co.uk";
 const LISTS = ["countdown", "weekend", "on-sale", "deals", "new-guides"];
 const ORIGINS = [SITE, "https://londontravelgeek.co.uk", "http://localhost:4400", "http://localhost:4321"];
 
@@ -110,7 +112,7 @@ async function subscribe(req: Request) {
   const { html, text } = confirmEmail(confirmUrl, unsubUrl);
   try {
     const sent = await brevo("/smtp/email", {
-      sender: { email: Deno.env.get("SENDER_EMAIL"), name: Deno.env.get("SENDER_NAME") ?? "London Travel Geek" },
+      sender: { email: SENDER, name: Deno.env.get("SENDER_NAME") ?? "London Travel Geek" },
       to: [{ email }],
       subject: "Confirm your email for London Travel Geek",
       htmlContent: html,
@@ -124,7 +126,7 @@ async function subscribe(req: Request) {
       { onConflict: "subscriber_id,kind,ref" },
     );
   } catch (e) {
-    console.error(String(e));
+    console.error(String(e), `sender=${SENDER}`);
     return json(req, { ok: false, error: "send" }, 502);
   }
   return json(req, { ok: true, status: "pending" });
