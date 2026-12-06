@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Email confirmed" description="Your email address is confirmed for London Travel Geek." noindex>
+  <article class="legal container">
+    <p class="eyebrow">London Travel Geek</p>
+    <h1 id="nl-title">You're confirmed</h1>
+    <p id="nl-body">
+      Thanks. Your email address is confirmed, and you'll get the emails you chose. Every email has a
+      link to stop them.
+    </p>
+    <p><a href="/">Back to London Travel Geek</a></p>
+  </article>
+  <script is:inline>
+    if (new URLSearchParams(location.search).has("error")) {
+      document.getElementById("nl-title").textContent = "That link has expired";
+      document.getElementById("nl-body").textContent =
+        "We couldn't match that confirmation link. Sign up again and we'll send a fresh one.";
+    }
+  </script>
+</BaseLayout>

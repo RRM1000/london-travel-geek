@@ -1,0 +1,42 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+// The newsletter edge function. A GET on an unsubscribe link lands here; only the button's POST
+// unsubscribes, because mail scanners open every link in an email.
+const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/unsubscribe";
+---
+
+<BaseLayout title="Unsubscribe" description="Stop emails from London Travel Geek." noindex>
+  <article class="legal container">
+    <p class="eyebrow">London Travel Geek</p>
+    <h1 id="nl-title">Stop our emails?</h1>
+    <p id="nl-body">Press the button and you won't get any more emails from London Travel Geek.</p>
+    <p><button type="button" id="nl-go" class="legal__button">Unsubscribe</button></p>
+    <p><a href="/">Back to London Travel Geek</a></p>
+  </article>
+  <script is:inline define:vars={{ ENDPOINT }}>
+    const t = new URLSearchParams(location.search).get("t") || "";
+    const title = document.getElementById("nl-title");
+    const body = document.getElementById("nl-body");
+    const btn = document.getElementById("nl-go");
+    const expired = () => {
+      title.textContent = "That link has expired";
+      body.textContent = "We couldn't match that unsubscribe link. Use the link in your most recent email from us.";
+      btn.hidden = true;
+    };
+    if (!t) expired();
+    btn.addEventListener("click", async () => {
+      btn.disabled = true;
+      try {
+        const r = await fetch(ENDPOINT + "?t=" + encodeURIComponent(t), { method: "POST" });
+        if (!r.ok) return expired();
+        title.textContent = "You're unsubscribed";
+        body.textContent = "You won't get any more emails from London Travel Geek.";
+        btn.hidden = true;
+      } catch {
+        btn.disabled = false;
+        body.textContent = "That didn't go through. Check your connection and press the button again.";
+      }
+    });
+  </script>
+</BaseLayout>

@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 // Update this page, and the date, whenever the site adds a tracker, an
 // affiliate programme, an embed or a form.
-const UPDATED = "1 November 2026";
+const UPDATED = "6 December 2026";
 ---
 
 <BaseLayout
@@ -21,8 +21,9 @@ const UPDATED = "1 November 2026";
 
     <h2>What we collect</h2>
     <p>
-      There are no accounts, comments, newsletters or forms, so we never ask
-      for your name or email address.
+      There are no accounts or comments. We only ask for an email address if
+      you sign up for a trip plan or a newsletter (see
+      <a href="#emails">trip plans and newsletters</a>).
     </p>
     <p>
       We use <strong>Google Analytics</strong> to count visits: which pages are
@@ -32,6 +33,21 @@ const UPDATED = "1 November 2026";
       sets two cookies, <code>_ga</code> and <code>_ga_YDK7Q2D8E8</code>, which
       last up to two years. Google signals and ad personalisation are switched
       off, so none of it is used for advertising.
+    </p>
+
+    <h2 id="emails">Trip plans and newsletters</h2>
+    <p>
+      If you sign up, we keep your email address, the newsletters you chose,
+      the interests you ticked and, for a trip plan, the dates and answers you
+      gave, so we can send what you asked for. We send nothing until you press
+      the link in our confirmation email. Every email has a link to stop them,
+      which works straight away.
+    </p>
+    <p>
+      The list is stored in our database at <strong>Supabase</strong>, and the
+      emails are sent by <strong>Brevo</strong>, which records whether an
+      email was delivered, opened or clicked. Your address is used for nothing
+      else and is never sold or shared. Email us and we will delete it.
     </p>
 
     <h2 id="analytics">Turning analytics off</h2>
