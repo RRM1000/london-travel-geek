@@ -86,7 +86,18 @@
             "bookAhead": true,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "sky-garden",
+          "title": "Sky Garden",
+          "area": "the City",
+          "text": "instead of Tower Bridge Exhibition. A viewpoint in the City. Free entry; allow about an hour; open 11:00 to 21:00; book a timed slot.",
+          "url": "https://www.londontravelgeek.co.uk/articles/sky-garden-guide/",
+          "bookAhead": true,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -107,7 +118,14 @@
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:01.979Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:17.758Z",
     "version": 1
   }
 }

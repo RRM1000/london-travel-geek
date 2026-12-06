@@ -149,7 +149,18 @@
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "madame-tussauds-london",
+          "title": "Madame Tussauds London",
+          "area": "Marylebone",
+          "text": "instead of Camden Market. Allow about two and a half hours; book a timed slot; adults £27; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/madame-tussauds-london-guide/",
+          "bookAhead": true,
+          "checkTimes": true
+        }
       },
       {
         "n": 3,
@@ -243,7 +254,18 @@
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "national-maritime-museum",
+          "title": "National Maritime Museum",
+          "area": "Greenwich",
+          "text": "instead of Up at The O2. Free entry; allow about two hours; open 10:00 to 17:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/cutty-sark-national-maritime-museum-guide/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -279,7 +301,14 @@
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:01.958Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:17.741Z",
     "version": 1
   }
 }

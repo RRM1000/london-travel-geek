@@ -56,6 +56,12 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
       t.push(`  ${s.url}`);
       if (s.tour) t.push(`  Tour option on GetYourGuide: ${s.tour.title} ${s.tour.url}`);
     }
+    if (d.rainSwap) t.push(`If it rains: ${d.rainSwap.title} ${d.rainSwap.text} ${d.rainSwap.url}`);
+    t.push("");
+  }
+  if (plan.tips?.length) {
+    t.push("GOOD TO KNOW");
+    for (const x of plan.tips) t.push(`- ${x.title}. ${x.text} ${x.url}`);
     t.push("");
   }
   if (plan.hotels.length) {
@@ -94,6 +100,12 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
       h.push(`<p style="margin:0 0 ${s.tour ? 4 : 14}px;">${esc(s.text)}</p>`);
       if (s.tour) h.push(`<p style="margin:0 0 14px;font-size:14px;">Tour option: ${a(s.tour.url, s.tour.title)} (GetYourGuide)</p>`);
     }
+    if (d.rainSwap) h.push(`<p style="margin:0 0 14px;font-size:14px;color:#4b5563;">If it rains: ${a(d.rainSwap.url, d.rainSwap.title)} ${esc(d.rainSwap.text)}</p>`);
+  }
+  if (plan.tips?.length) {
+    h.push(`<h2 style="${sans}font-size:18px;margin:24px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:4px;">Good to know</h2><ul style="margin:0 0 16px;padding-left:18px;">`);
+    for (const x of plan.tips) h.push(`<li style="margin:0 0 8px;"><strong>${esc(x.title)}.</strong> ${esc(x.text)} ${a(x.url, "More")}</li>`);
+    h.push(`</ul>`);
   }
   if (plan.hotels.length) {
     h.push(`<h2 style="${sans}font-size:18px;margin:24px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:4px;">Where to stay</h2><ul style="margin:0 0 16px;padding-left:18px;">`);

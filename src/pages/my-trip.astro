@@ -107,11 +107,14 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
           var when = [day.weekday, fmtDate(day.date)].filter(Boolean).join(", ");
           if (when) h.appendChild(el("span", "trip__when", when));
           sec.appendChild(h);
-          if (day.areas && day.areas.length) sec.appendChild(el("p", "trip__areas", day.areas.join(" and ")));
+          if (day.areas && day.areas.length) sec.appendChild(el("p", "trip__areas", day.areas.length > 1 ? day.areas.slice(0, -1).join(", ") + " and " + day.areas[day.areas.length - 1] : day.areas[0]));
           var list = el("ol", "trip__slots");
+          var afternoons = 0;
           (day.slots || []).forEach(function (s) {
             var li = el("li", "trip__slot");
-            li.appendChild(el("span", "trip__slotlabel", LABEL[s.slot] || s.slot));
+            var label = LABEL[s.slot] || s.slot;
+            if (s.slot === "afternoon" && afternoons++ > 0) label = "Late afternoon";
+            li.appendChild(el("span", "trip__slotlabel", label));
             var main = el("div", "trip__slotmain");
             var t = el("p", "trip__slottitle");
             t.appendChild(link(s.title, s.url, false));
@@ -131,8 +134,30 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
             list.appendChild(li);
           });
           sec.appendChild(list);
+          if (day.rainSwap && day.rainSwap.title) {
+            var rp = el("p", "trip__rain");
+            rp.appendChild(document.createTextNode("If it rains: "));
+            rp.appendChild(link(day.rainSwap.title, day.rainSwap.url, false));
+            rp.appendChild(document.createTextNode(" " + (day.rainSwap.text || "")));
+            sec.appendChild(rp);
+          }
           bodyEl.appendChild(sec);
         });
+
+        if (plan.tips && plan.tips.length) {
+          var ts = el("section", "trip__hotels trip__tips");
+          ts.appendChild(el("h2", "", "Good to know"));
+          var tl = el("ul");
+          plan.tips.forEach(function (t) {
+            var li = el("li");
+            li.appendChild(el("strong", "", t.title + ". "));
+            li.appendChild(document.createTextNode(t.text + " "));
+            if (safe(t.url)) li.appendChild(link("More", t.url, false));
+            tl.appendChild(li);
+          });
+          ts.appendChild(tl);
+          bodyEl.appendChild(ts);
+        }
 
         if (plan.hotels && plan.hotels.length) {
           var hs = el("section", "trip__hotels");
@@ -312,6 +337,12 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
 
   .trip__slottitle {
     font-size: 1.1rem;
+  }
+
+  .trip__rain {
+    margin: 0.6rem 0 0;
+    font-size: 0.9rem;
+    color: var(--ink-muted, inherit);
   }
 
   .trip__slottext {

@@ -24,12 +24,15 @@ export interface Slot {
   tour?: { title: string; url: string };   // GYG, partner_id=WWP7I0R
 }
 
-export interface PlanDay { n: number; date: string|null; weekday: string|null; areas: string[]; slots: Slot[]; }
+export interface PlanDay { n: number; date: string|null; weekday: string|null; areas: string[]; slots: Slot[];
+  rainSwap?: Slot;   // best indoor sight nearby; text reads "instead of <Y>. ..."; render as "If it rains: <title> <text>"
+}
 
 export interface Plan {
   title: string; intro: string;
   days: PlanDay[];
   bookNow: { title: string; why: string; url: string }[];
   hotels: { name: string; area: string; url: string; priceNote: string }[];
+  tips?: { title: string; text: string; url: string }[];
   generatedAt: string; version: 1;
 }

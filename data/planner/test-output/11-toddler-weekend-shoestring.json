@@ -23,34 +23,67 @@
         "date": "2027-01-09",
         "weekday": "Saturday",
         "areas": [
-          "Battersea",
-          "Vauxhall"
+          "Kensington",
+          "Chelsea"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "battersea-park",
-            "title": "Battersea Park",
-            "area": "Battersea",
-            "text": "Free entry; allow about 90 minutes; suits children under 5.",
-            "url": "https://www.londontravelgeek.co.uk/articles/battersea-area-guide/",
+            "slug": "kensington-gardens",
+            "title": "Kensington Gardens",
+            "area": "Kensington",
+            "text": "A park in Kensington. Free entry; allow about 90 minutes; open 06:00 to 16:30; suits children under 5.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kensington-area-guide/",
             "bookAhead": false,
             "checkTimes": false
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "common-breads",
-            "title": "Common Breads",
-            "area": "Victoria",
-            "text": "Middle Eastern food in Victoria. Price band £. Nearest station: London Victoria.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-middle-eastern-restaurants-london/",
+            "slug": "oddonos",
+            "title": "Oddono's",
+            "area": "South Kensington",
+            "text": "Ice Cream food in South Kensington. Price band £. Nearest station: South Kensington.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-ice-cream-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
+            "kind": "walk",
+            "slug": "chelsea-belgravia-plaques-walk",
+            "title": "Chelsea and Belgravia blue plaques walk",
+            "area": "Chelsea",
+            "text": "On foot, about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "natural-history-museum",
+          "title": "Natural History Museum",
+          "area": "South Kensington",
+          "text": "instead of Kensington Gardens. Free entry; allow about three hours; open 10:00 to 17:50; book ahead.",
+          "url": "https://www.londontravelgeek.co.uk/articles/natural-history-museum-guide/",
+          "bookAhead": true,
+          "checkTimes": false
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-01-10",
+        "weekday": "Sunday",
+        "areas": [
+          "Vauxhall",
+          "the City"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
             "kind": "attraction",
             "slug": "vauxhall-city-farm",
             "title": "Vauxhall City Farm",
@@ -59,56 +92,53 @@
             "url": "https://www.londontravelgeek.co.uk/articles/london-with-children/",
             "bookAhead": false,
             "checkTimes": false
-          }
-        ]
-      },
-      {
-        "n": 2,
-        "date": "2027-01-10",
-        "weekday": "Sunday",
-        "areas": [
-          "King's Cross"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "attraction",
-            "slug": "camley-street-natural-park",
-            "title": "Camley Street Natural Park",
-            "area": "King's Cross",
-            "text": "Free entry; allow about an hour; open 10:00 to 16:00; suits children under 5.",
-            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
-            "bookAhead": false,
-            "checkTimes": false
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "caravan-coffee",
-            "title": "Caravan",
-            "area": "Clerkenwell",
-            "text": "Cafe in Clerkenwell. Price band £. Nearest station: Farringdon.",
-            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "granary-square-fountains",
-            "title": "Granary Square Fountains",
-            "area": "King's Cross",
-            "text": "Free entry; allow about an hour; suits children under 5.",
-            "url": "https://www.londontravelgeek.co.uk/articles/london-with-children/",
+            "kind": "walk",
+            "slug": "harry-potter-filming-locations-walk",
+            "title": "Harry Potter filming locations walk",
+            "area": "the City",
+            "text": "On foot, about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "young-v-and-a",
+          "title": "Young V&A",
+          "area": "Bethnal Green",
+          "text": "instead of Vauxhall City Farm. A museum in Bethnal Green. Free entry; allow about two hours; open 10:00 to 17:45.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:02.204Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:17.987Z",
     "version": 1
   }
 }

@@ -179,7 +179,7 @@ function parseAnswers(a: unknown): TripAnswers | null {
   const budget = oneOf(x.budget, ["shoestring", "mid", "treat"] as const);
   const children = oneOf(x.children, ["none", "under5", "5to11", "teens"] as const);
   const pace = oneOf(x.pace, ["relaxed", "packed"] as const);
-  if (!interests.length || !budget || !children || !pace || typeof x.firstVisit !== "boolean") return null;
+  if (!budget || !children || !pace || typeof x.firstVisit !== "boolean") return null;
 
   const out: TripAnswers = { interests, budget, children, pace, firstVisit: x.firstVisit, stay: { kind: "unknown" } };
   if (x.arrive || x.depart) {

@@ -71,7 +71,18 @@
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "all-saints-margaret-street",
+          "title": "All Saints, Margaret Street",
+          "area": "Fitzrovia",
+          "text": "instead of Soho and Chinatown walk. A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       },
       {
         "n": 2,
@@ -165,16 +176,27 @@
           },
           {
             "slot": "afternoon",
-            "kind": "walk",
-            "slug": "kings-cross-camden-canal-walk",
-            "title": "King's Cross to Camden canal walk",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
             "area": "King's Cross",
-            "text": "On foot, about an hour.",
-            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "london-silver-vaults",
+          "title": "The London Silver Vaults",
+          "area": "Bloomsbury",
+          "text": "instead of Emirates Stadium tour. A market in Bloomsbury. Free entry; allow about an hour; open 09:00 to 17:20.",
+          "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -201,16 +223,16 @@
     ],
     "hotels": [
       {
-        "name": "The Pilgrm",
-        "area": "Paddington",
-        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho2233812704/the-pilgrm-hotel-london-united-kingdom/",
-        "priceNote": "About £150"
-      },
-      {
         "name": "Native Hyde Park",
         "area": "Paddington",
         "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/h5297150.Hotel-Information",
         "priceNote": "mid-range price band"
+      },
+      {
+        "name": "The Pilgrm",
+        "area": "Paddington",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho2233812704/the-pilgrm-hotel-london-united-kingdom/",
+        "priceNote": "About £150"
       },
       {
         "name": "Wilde Aparthotels London Paddington",
@@ -219,7 +241,14 @@
         "priceNote": "mid-range price band"
       }
     ],
-    "generatedAt": "2026-12-06T14:19:02.083Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:17.870Z",
     "version": 1
   }
 }

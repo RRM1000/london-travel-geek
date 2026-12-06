@@ -214,7 +214,18 @@
             "bookAhead": true,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "wallace-collection",
+          "title": "The Wallace Collection",
+          "area": "Marylebone",
+          "text": "instead of Banksy walk through central London. A museum in Marylebone. Free entry; allow about two hours; open 10:00 to 17:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -225,7 +236,14 @@
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:01.864Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:17.651Z",
     "version": 1
   }
 }

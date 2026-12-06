@@ -402,7 +402,24 @@
         "priceNote": "mid-range price band"
       }
     ],
-    "generatedAt": "2026-12-06T14:19:02.467Z",
+    "tips": [
+      {
+        "title": "Go midweek for cheaper seats",
+        "text": "Tuesday, Wednesday and Thursday evenings are the best value, midweek matinees are the quietest houses, and Saturday evening carries the highest prices. January and February cost less than the rest of the year. Your Tuesday 2 February, Wednesday 3 February and Thursday 4 February evenings are the cheaper nights.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "TKTS on the day",
+        "text": "The official TKTS booth is on the south side of Leicester Square, open Monday to Saturday 10.30am to 6pm and Sunday 11am to 4pm. Discounted seats are also sold online at officiallondontheatre.com/todays-tickets. The shops nearby with similar signage are unrelated.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "Day seats, rush tickets and lotteries",
+        "text": "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
+        "url": "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:18.205Z",
     "version": 1
   }
 }

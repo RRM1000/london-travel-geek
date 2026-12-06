@@ -83,7 +83,18 @@
             "bookAhead": true,
             "checkTimes": true
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Canopy Market. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
         "n": 2,
@@ -118,17 +129,6 @@
           },
           {
             "slot": "afternoon",
-            "kind": "walk",
-            "slug": "shoreditch-spitalfields-walk",
-            "title": "Shoreditch and Spitalfields walk",
-            "area": "Shoreditch",
-            "text": "On foot, about two and a half hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
             "kind": "attraction",
             "slug": "brick-lane-market",
             "title": "Brick Lane Market",
@@ -137,8 +137,30 @@
             "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
             "bookAhead": false,
             "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "billingsgate-market",
+          "title": "Billingsgate Fish Market",
+          "area": "Canary Wharf",
+          "text": "instead of Broadway Market. Free entry; allow about an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
         "n": 3,
@@ -193,7 +215,18 @@
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "all-saints-margaret-street",
+          "title": "All Saints, Margaret Street",
+          "area": "Fitzrovia",
+          "text": "instead of Marylebone Farmers' Market. A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -209,7 +242,14 @@
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:02.280Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:18.044Z",
     "version": 1
   }
 }

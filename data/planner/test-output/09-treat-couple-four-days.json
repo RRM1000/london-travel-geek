@@ -74,7 +74,18 @@
             "bookAhead": true,
             "checkTimes": true
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "british-museum",
+          "title": "British Museum",
+          "area": "Bloomsbury",
+          "text": "instead of Camden Market. Free entry; allow about three hours; open 10:00 to 17:00; book ahead.",
+          "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+          "bookAhead": true,
+          "checkTimes": false
+        }
       },
       {
         "n": 2,
@@ -191,7 +202,18 @@
             "bookAhead": true,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Borough Market. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
         "n": 4,
@@ -234,7 +256,18 @@
             "bookAhead": true,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "old-spitalfields-market",
+          "title": "Old Spitalfields Market",
+          "area": "Shoreditch",
+          "text": "instead of Tower Bridge Exhibition. Free entry; allow about an hour; open 10:00 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -289,7 +322,29 @@
         "priceNote": "upmarket price band"
       }
     ],
-    "generatedAt": "2026-12-06T14:19:02.149Z",
+    "tips": [
+      {
+        "title": "Go midweek for cheaper seats",
+        "text": "Tuesday, Wednesday and Thursday evenings are the best value, midweek matinees are the quietest houses, and Saturday evening carries the highest prices. January and February cost less than the rest of the year. Your Wednesday 20 January and Thursday 21 January evenings are the cheaper nights.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "TKTS on the day",
+        "text": "The official TKTS booth is on the south side of Leicester Square, open Monday to Saturday 10.30am to 6pm and Sunday 11am to 4pm. Discounted seats are also sold online at officiallondontheatre.com/todays-tickets. The shops nearby with similar signage are unrelated.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "Day seats, rush tickets and lotteries",
+        "text": "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
+        "url": "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets"
+      },
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:17.936Z",
     "version": 1
   }
 }

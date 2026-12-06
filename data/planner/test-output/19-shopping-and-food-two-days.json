@@ -61,7 +61,18 @@
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "burlington-arcade",
+          "title": "Burlington Arcade",
+          "area": "Mayfair",
+          "text": "instead of Berwick Street Market. Free entry; allow about half an hour; open 08:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       },
       {
         "n": 2,
@@ -86,31 +97,49 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "miga",
-            "title": "Miga",
-            "area": "Hackney",
-            "text": "Korean food in Hackney. Price band £££. Nearest station: Cambridge Heath.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-korean-restaurants-london/",
+            "slug": "hawksmoor",
+            "title": "Hawksmoor",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-steak-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
-            "kind": "walk",
-            "slug": "shoreditch-spitalfields-walk",
-            "title": "Shoreditch and Spitalfields walk",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
             "area": "Shoreditch",
-            "text": "On foot, about two and a half hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
+            "text": "Free entry; allow about an hour; open 10:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "brick-lane-vintage-market",
+          "title": "Brick Lane Vintage Market",
+          "area": "Shoreditch",
+          "text": "instead of Broadway Market. Free entry; allow about an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       }
     ],
     "bookNow": [],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:02.403Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:18.145Z",
     "version": 1
   }
 }

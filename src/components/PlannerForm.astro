@@ -68,7 +68,7 @@ const CONSENT =
   </fieldset>
 
   <fieldset class="planner__group">
-    <legend>What are you into? <span class="planner__note">Tick as many as you like</span></legend>
+    <legend>What are you into? <span class="planner__note">Tick as many as you like, or none for a general plan</span></legend>
     <div class="planner__chips">
       {interests.map(([value, label]) => (
         <label class="planner__chip"><input type="checkbox" name="interests" value={value} /> <span>{label}</span></label>
@@ -240,7 +240,6 @@ const CONSENT =
         pace: radio("pace"),
         firstVisit: radio("firstVisit") === "yes",
       };
-      if (!answers.interests.length) return fail("Tick at least one interest so we know what to plan around.", form.querySelector('input[name="interests"]'));
 
       if (radio("when") === "dates") {
         var a = $("arrive").value, d = $("depart").value;

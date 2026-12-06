@@ -301,6 +301,17 @@ function eventMinutes(e: any): number {
 
 function bandOf(a: TripAnswers) { return a.children === "none" ? null : a.children; }
 
+const BIG_PARKS = new Set(["kew-gardens", "richmond-park", "hampstead-heath", "hyde-park", "regents-park", "green-park", "st-jamess-park", "kensington-gardens", "greenwich-park", "battersea-park"]);
+const EASY_WALKS = new Set(["hampstead-heath-primrose-hill-walk", "regents-park-marylebone-walk", "kings-cross-camden-canal-walk", "regents-canal-towpath"]);
+
+// With no interests ticked the plan is a general one: spread across these groups rather than one type.
+const GROUPS: Record<string, string> = {
+  museum: "museum", gallery: "museum", aquarium: "museum", zoo: "family",
+  landmark: "landmark", viewpoint: "landmark", church: "landmark", palace: "landmark", castle: "landmark", experience: "landmark", tour: "landmark", sport: "landmark",
+  market: "market", park: "outdoors", garden: "outdoors", walk: "outdoors",
+};
+const groupOf = (c: Cand) => GROUPS[c.raw?.kind] ?? "landmark";
+
 function scoreCand(c: Cand, ans: TripAnswers): number {
   let s = 0;
   const wanted = ans.interests;
@@ -330,6 +341,12 @@ function scoreCand(c: Cand, ans: TripAnswers): number {
     if (c.interests.has("family")) s += 1.5;
     if (c.minutes > 240) s -= 1;
   } else if (c.interests.has("family") && !wanted.includes("family")) s -= 1.5;
+  if (wanted.includes("parks-walks") && BIG_PARKS.has(c.slug)) s += 1.5;
+  if (c.slug === "harry-potter-filming-locations-walk" && wanted.includes("film-harry-potter")) s += 2;
+  if (c.kind === "walk" && ans.children === "under5") {
+    if (EASY_WALKS.has(c.slug)) s += 2;
+    if (c.minutes > 180) s -= 2;
+  }
   // A dated event is only available now, but only when it matches what they asked for.
   if (c.isEvent) s += hits > 0 ? 1.5 : -3;
   return s;
@@ -725,6 +742,10 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const bookNow: Plan["bookNow"] = [];
   const bookSeen = new Set<string>();
   let showNights = 0;
+  let walksPicked = 0;
+  const dayInfo: { n: number; iso: string | null; picks: { c: Cand; slot: string }[]; skip: boolean }[] = [];
+  const noInterests = ans.interests.length === 0;
+  const groupCount: Record<string, number> = {};
 
   for (const i of tripDays) {
     const iso = dayIso(i);
@@ -750,6 +771,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       areas.push(c.area);
       usedForHotels.push(c);
       days.push({ n: i + 1, date: iso, weekday: iso ? WD_FULL[weekdayOf(iso)] : null, areas, slots });
+      dayInfo.push({ n: i + 1, iso, picks: [{ c, slot: "morning" }], skip: true });
       continue;
     }
 
@@ -772,25 +794,68 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       return cen ? km(cen, x.c) : (home ? km(home, x.c) * 0.3 : 0);
     };
     const scarcity = (c: Cand) => (dates && n > 1 && openDaysCount(c) <= Math.ceil(n / 2) ? 1.2 : 0);
-    while (picks.length < dayLimit) {
-      let best: Pick | null = null, bestV = -Infinity;
-      for (const x of open) {
-        if (picks.some((p) => p.c.slug === x.c.slug)) continue;
-        if (x.c.kind === "walk" && picks.some((p) => p.c.kind === "walk")) continue;
-        if (picks.some((p) => overlaps(p.c, x.c))) continue;
-        if (!fits(x)) continue;
-        const d = near(x);
-        if (picks.length > 0 && picks.some((p) => km(p.c, x.c) > (picks.length === 1 ? 4 : 3.5))) continue;
-        if (new Set([...picks.map((p) => p.c.areaSlug), x.c.areaSlug]).size > 2) continue;
-        if (matchCand && km(matchCand, x.c) > 9) continue;
-        const sameKind = picks.some((p) => p.c.raw?.kind && p.c.raw.kind === x.c.raw?.kind);
-        const v = x.c.score - (sameKind ? 1.2 : 0) - (matchCand ? km(matchCand, x.c) * 0.4 : 0) + (picks.length === 0 ? scarcity(x.c) + (x.c.bookAhead ? 0.6 : 0) : 0) - d * (picks.length ? 1.1 : 1) + (x.av.check ? -0.4 : 0.2);
-        if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && x.c.slug < best.c.slug)) { bestV = v; best = x; }
+    const walkWanted = interestSet.has("parks-walks");
+    const walkOk = (c: Cand) => c.kind !== "walk" || walkWanted || walksPicked < 1;
+    const clustered = (list: Pick[], x: Pick) => {
+      if (list.some((p) => km(p.c, x.c) > (list.length === 1 ? 4 : 3.5))) return false;
+      return new Set([...list.map((p) => p.c.areaSlug), x.c.areaSlug]).size <= 2;
+    };
+    const fill = () => {
+      while (picks.length < dayLimit) {
+        let best: Pick | null = null, bestV = -Infinity;
+        for (const x of open) {
+          if (picks.some((p) => p.c.slug === x.c.slug)) continue;
+          if (x.c.kind === "walk" && picks.some((p) => p.c.kind === "walk")) continue;
+          if (!walkOk(x.c)) continue;
+          if (picks.some((p) => overlaps(p.c, x.c))) continue;
+          if (!fits(x)) continue;
+          const d = near(x);
+          if (picks.length > 0 && !clustered(picks, x)) continue;
+          if (matchCand && km(matchCand, x.c) > 9) continue;
+          const sameKind = picks.some((p) => p.c.raw?.kind && p.c.raw.kind === x.c.raw?.kind);
+          const mix = noInterests ? (picks.some((p) => groupOf(p.c) === groupOf(x.c)) ? 1.5 : 0) + 0.5 * (groupCount[groupOf(x.c)] ?? 0) : 0;
+          const v = x.c.score - mix - (sameKind ? 1.2 : 0) - (matchCand ? km(matchCand, x.c) * 0.4 : 0) + (picks.length === 0 ? scarcity(x.c) + (x.c.bookAhead ? 0.6 : 0) : 0) - d * (picks.length ? 1.1 : 1) + (x.av.check ? -0.4 : 0.2);
+          if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && x.c.slug < best.c.slug)) { bestV = v; best = x; }
+        }
+        if (!best) break;
+        picks.push(best);
       }
-      if (!best) break;
-      picks.push(best);
+    };
+    fill();
+    // A reader who asked for parks and walks gets one of our walks every ordinary day.
+    if (walkWanted && !matchCand && !picks.some((p) => p.c.kind === "walk")) {
+      const walks = open.filter((x) => x.c.kind === "walk" && !overlaps(picks[0]?.c ?? x.c, x.c));
+      const pen = (x: Pick) => x.c.score - (picks.length ? km(centroid(picks.map((p) => p.c))!, x.c) * 0.8 : 0) - (home ? km(home, x.c) * 0.3 : 0);
+      const ranked = walks.sort((p, q) => pen(q) - pen(p) || p.c.slug.localeCompare(q.c.slug));
+      let done = false;
+      // 1. a walk near the day's sights: add it, or swap it for the weakest sight
+      for (const w of ranked) {
+        const trial = (list: Pick[]) => list.every((p) => canSlot(p.c, iso, 0) || true) && clustered(list.filter((p) => p !== list[list.length - 1]), list[list.length - 1]) && arrange(list, iso) !== null;
+        if (picks.length < dayLimit) {
+          const list = [...picks, w];
+          if (trial(list) && list.reduce((t, p) => t + p.c.minutes, 0) <= minutesCap) { picks.push(w); done = true; break; }
+        } else {
+          const order = [...picks].sort((p, q) => p.c.score - q.c.score);
+          for (const out of order) {
+            if (out.c.bookAhead && out.c.timed) continue;
+            const rest = picks.filter((p) => p !== out);
+            const list = [...rest, w];
+            if (trial(list) && list.reduce((t, p) => t + p.c.minutes, 0) <= minutesCap) { picks.splice(0, picks.length, ...list); done = true; break; }
+          }
+          if (done) break;
+        }
+      }
+      // 2. nothing near: build the day around the best walk instead
+      if (!done && ranked.length) {
+        const w = ranked.sort((p, q) => q.c.score - (home ? km(home, q.c) * 0.3 : 0) - (p.c.score - (home ? km(home, p.c) * 0.3 : 0)))[0];
+        picks.splice(0, picks.length, w);
+        fill();
+      }
     }
     const ordered = arrange(picks, iso) ?? picks;
+    for (const p of ordered) groupCount[groupOf(p.c)] = (groupCount[groupOf(p.c)] ?? 0) + 1;
+    dayInfo.push({ n: i + 1, iso, picks: ordered.map((p, k) => ({ c: p.c, slot: k === 0 ? "morning" : "afternoon" })), skip: !!matchCand });
+    walksPicked += ordered.filter((p) => p.c.kind === "walk").length;
     const slotNames: ("morning" | "afternoon")[] = ordered.map((_, k) => (k === 0 ? "morning" : "afternoon"));
     ordered.forEach((p, k) => {
       used.add(p.c.slug);
@@ -891,6 +956,71 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     if (eveningCand) usedForHotels.push(eveningCand);
   }
 
+  // --- rainy-day swaps: the best open indoor sight near the day, for its most outdoor item
+  const planned = new Set(days.flatMap((d) => d.slots.map((x) => x.slug)));
+  const outdoorRank = (c: Cand) => (c.indoor === "no" ? 2 : c.indoor === "mixed" ? 1 : 0);
+  let anyOutdoor = false;
+  for (const di of dayInfo) {
+    const items = di.picks.filter((p) => !p.c.isEvent);
+    const y = [...items].sort((a, b) => outdoorRank(b.c) - outdoorRank(a.c))[0];
+    if (!y || outdoorRank(y.c) === 0) continue;
+    anyOutdoor = true;
+    if (di.skip) continue;
+    const day = days.find((d) => d.n === di.n)!;
+    const cen = centroid(di.picks.map((p) => p.c));
+    if (!cen) continue;
+    const k = Math.max(0, di.picks.indexOf(y));
+    let best: { c: Cand; av: Avail } | null = null, bestV = -Infinity;
+    for (const c of base) {
+      if (c.indoor !== "yes" || c.kind === "walk" || c.dayTrip || planned.has(c.slug)) continue;
+      if (di.picks.some((p) => overlaps(p.c, c))) continue;
+      const d = km(cen, c);
+      if (d > 5) continue;
+      const av = availC(c, di.iso);
+      if (!av.ok || !canSlot(c, di.iso, Math.min(k, 1))) continue;
+      const v = c.score - d * 0.8 + (av.check ? -0.4 : 0.2);
+      if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && c.slug < best.c.slug)) { bestV = v; best = { c, av }; }
+    }
+    if (!best) continue;
+    planned.add(best.c.slug);
+    const c = best.c;
+    const facts = slotText(c, { check: best.av.check, undatedClosed: "", hours: hoursFact(c.raw, di.iso), undated: !di.iso });
+    day.rainSwap = {
+      slot: (y.slot === "morning" ? "morning" : "afternoon"), kind: c.kind, slug: c.slug, title: c.title, area: c.area,
+      text: `instead of ${y.c.title}. ${facts}`, url: c.url, bookAhead: c.bookAhead, checkTimes: best.av.check,
+    };
+  }
+
+  // --- tips: sourced from our theatre guide, Theatre Geek and the rain guide
+  const tips: NonNullable<Plan["tips"]> = [];
+  if (interestSet.has("theatre")) {
+    const guide = `${SITE}/articles/london-theatre-guide/`;
+    const best = (dates ?? []).filter((d) => [2, 3, 4].includes(weekdayOf(d))).map((d) => longDate(d));
+    const dated = best.length ? ` Your ${listWords(best)} ${best.length === 1 ? "evening is" : "evenings are"} the cheaper nights.` : "";
+    tips.push({
+      title: "Go midweek for cheaper seats",
+      text: `Tuesday, Wednesday and Thursday evenings are the best value, midweek matinees are the quietest houses, and Saturday evening carries the highest prices. January and February cost less than the rest of the year.${dated}`,
+      url: guide,
+    });
+    tips.push({
+      title: "TKTS on the day",
+      text: "The official TKTS booth is on the south side of Leicester Square, open Monday to Saturday 10.30am to 6pm and Sunday 11am to 4pm. Discounted seats are also sold online at officiallondontheatre.com/todays-tickets. The shops nearby with similar signage are unrelated.",
+      url: guide,
+    });
+    tips.push({
+      title: "Day seats, rush tickets and lotteries",
+      text: "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
+      url: "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets",
+    });
+  }
+  if (anyOutdoor) {
+    tips.push({
+      title: "If it rains",
+      text: "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+      url: `${SITE}/articles/london-in-the-rain/`,
+    });
+  }
+
   // --- book-now list: timed and required first, then the rest, each once
   const rank = (s: Slot, d: PlanDay) => {
     const a = (data.attractions ?? []).find((x: any) => x.slug === s.slug);
@@ -911,7 +1041,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const title = tripTitle(n, dates);
   const wanted = ans.interests.map((i) => INTEREST_LABEL[i]).filter(Boolean);
   const intro: string[] = [];
-  intro.push(`${relaxed ? "Two sights a day" : "Three sights and an evening a day"}, each day built around one or two neighbouring areas${wanted.length ? `, picked for ${listWords(wanted)}` : ""}.`);
+  intro.push(`${relaxed ? "Two sights a day" : "Three sights and an evening a day"}, each day built around one or two neighbouring areas${wanted.length ? `, picked for ${listWords(wanted)}` : ans.firstVisit ? ", with a mix of London's main sights" : ", with a mix of sights from across London"}.`);
   const extra: string[] = [];
   if (ans.children !== "none") extra.push(`Sights are chosen for ${CHILD_LABEL[ans.children]}.`);
   if (ans.budget === "shoestring") extra.push("Free and cheap places come first.");
@@ -922,6 +1052,6 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
 
   return {
     title, intro: [...intro, ...extra].join(" "),
-    days, bookNow, hotels, generatedAt: new Date().toISOString(), version: 1,
+    days, bookNow, hotels, ...(tips.length ? { tips } : {}), generatedAt: new Date().toISOString(), version: 1,
   };
 }

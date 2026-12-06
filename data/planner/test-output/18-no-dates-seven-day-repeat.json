@@ -23,8 +23,63 @@
         "date": null,
         "weekday": null,
         "areas": [
+          "Hampstead",
+          "Camden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "hampstead-heath",
+            "title": "Hampstead Heath",
+            "area": "Hampstead",
+            "text": "A park in Hampstead. Free entry; allow about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "spaniards-inn",
+            "title": "The Spaniards Inn",
+            "area": "Hampstead",
+            "text": "Pub in Hampstead. Price band ££. Nearest station: Golders Green.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "regents-canal-towpath",
+            "title": "Regent's Canal towpath",
+            "area": "Camden",
+            "text": "A walk in Camden. On foot, about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-canal-walks-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "keats-house",
+          "title": "Keats House",
+          "area": "Hampstead",
+          "text": "instead of Hampstead Heath. A museum in Hampstead. Allow about an hour.",
+          "url": "https://www.londontravelgeek.co.uk/articles/hampstead-area-guide/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 2,
+        "date": null,
+        "weekday": null,
+        "areas": [
           "Westminster",
-          "Fitzrovia"
+          "Mayfair"
         ],
         "slots": [
           {
@@ -52,18 +107,29 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "cartoon-museum",
-            "title": "The Cartoon Museum",
-            "area": "Fitzrovia",
-            "text": "Allow about an hour; adults £12; closed Mondays.",
-            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
+            "slug": "green-park",
+            "title": "Green Park",
+            "area": "Mayfair",
+            "text": "Free entry; allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-places-autumn-leaves-london/",
             "bookAhead": false,
             "checkTimes": true
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "cartoon-museum",
+          "title": "The Cartoon Museum",
+          "area": "Fitzrovia",
+          "text": "instead of Banksy walk through central London. Allow about an hour; adults £12.",
+          "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
-        "n": 2,
+        "n": 3,
         "date": null,
         "weekday": null,
         "areas": [
@@ -84,33 +150,45 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "spaniards-inn",
-            "title": "The Spaniards Inn",
+            "slug": "the-holly-bush",
+            "title": "The Holly Bush",
             "area": "Hampstead",
-            "text": "Pub in Hampstead. Price band ££. Nearest station: Golders Green.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "text": "Pub in Hampstead. Price band ££. Nearest station: Hampstead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/most-beautiful-pubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "hampstead-heath",
-            "title": "Hampstead Heath",
+            "kind": "walk",
+            "slug": "hampstead-heath-primrose-hill-walk",
+            "title": "Hampstead Heath to Primrose Hill walk",
             "area": "Hampstead",
-            "text": "A park in Hampstead. Free entry; allow about two and a half hours.",
+            "text": "On foot, about four and a half hours.",
             "url": "https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/",
             "bookAhead": false,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "burgh-house",
+          "title": "Burgh House",
+          "area": "Hampstead",
+          "text": "instead of Hampstead Heath to Primrose Hill walk. A museum in Hampstead. Allow about an hour.",
+          "url": "https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
-        "n": 3,
+        "n": 4,
         "date": null,
         "weekday": null,
         "areas": [
-          "Kensington"
+          "Kensington",
+          "Notting Hill"
         ],
         "slots": [
           {
@@ -127,29 +205,40 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "harwood-arms",
-            "title": "The Harwood Arms",
-            "area": "Fulham",
-            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
-            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "slug": "the-pelican",
+            "title": "The Pelican",
+            "area": "Notting Hill",
+            "text": "Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "design-museum",
-            "title": "The Design Museum",
-            "area": "Kensington",
-            "text": "Free entry; allow about two hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "kind": "walk",
+            "slug": "notting-hill-colourful-houses",
+            "title": "Notting Hill colourful houses walk",
+            "area": "Notting Hill",
+            "text": "On foot, about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/notting-hill-colourful-houses/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "design-museum",
+          "title": "The Design Museum",
+          "area": "Kensington",
+          "text": "instead of Notting Hill colourful houses walk. Free entry; allow about two hours.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
-        "n": 4,
+        "n": 5,
         "date": null,
         "weekday": null,
         "areas": [
@@ -189,159 +278,149 @@
             "bookAhead": false,
             "checkTimes": true
           }
-        ]
-      },
-      {
-        "n": 5,
-        "date": null,
-        "weekday": null,
-        "areas": [
-          "Bloomsbury",
-          "King's Cross"
         ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "attraction",
-            "slug": "foundling-museum",
-            "title": "Foundling Museum",
-            "area": "Bloomsbury",
-            "text": "Allow about 90 minutes; adults £13.50; closed Mondays.",
-            "url": "https://www.londontravelgeek.co.uk/articles/bloomsbury-area-guide/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "kings-cross-camden-canal-walk",
-            "title": "King's Cross to Camden canal walk",
-            "area": "King's Cross",
-            "text": "On foot, about an hour.",
-            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ]
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "whitechapel-gallery",
+          "title": "Whitechapel Gallery",
+          "area": "Whitechapel",
+          "text": "instead of Shoreditch and Spitalfields walk. Free entry; allow about an hour.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
         "n": 6,
         "date": null,
         "weekday": null,
         "areas": [
-          "Kew",
-          "Gunnersbury"
+          "Wapping"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "attraction",
-            "slug": "kew-gardens",
-            "title": "Kew Gardens",
-            "area": "Kew",
-            "text": "Allow about four hours; book ahead; adults £17.",
-            "url": "https://www.londontravelgeek.co.uk/articles/kew-gardens-guide/",
-            "bookAhead": true,
-            "checkTimes": true
+            "kind": "walk",
+            "slug": "wapping-to-canary-wharf-walk",
+            "title": "Wapping to Canary Wharf riverside pub walk",
+            "area": "Wapping",
+            "text": "On foot, about three hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/wapping-canary-wharf-walk/",
+            "bookAhead": false,
+            "checkTimes": false
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "napoli-on-the-road",
-            "title": "Napoli on the Road",
-            "area": "Chiswick",
-            "text": "Italian food in Chiswick. Price band ££. Nearest station: Turnham Green.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "slug": "forty-maltby-street",
+            "title": "40 Maltby Street",
+            "area": "Bermondsey",
+            "text": "British food in Bermondsey. Price band ££. Nearest station: Bermondsey.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "gunnersbury-park",
-            "title": "Gunnersbury Park and Museum",
-            "area": "Gunnersbury",
-            "text": "Free entry; allow about two hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-parks-gardens-london/",
+            "slug": "st-katharine-docks",
+            "title": "St Katharine Docks",
+            "area": "Wapping",
+            "text": "Free entry; allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/wapping-canary-wharf-walk/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "brunel-museum",
+          "title": "Brunel Museum",
+          "area": "Rotherhithe",
+          "text": "instead of Wapping to Canary Wharf riverside pub walk. Allow about an hour.",
+          "url": "https://www.londontravelgeek.co.uk/articles/wapping-area-guide/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       },
       {
         "n": 7,
         "date": null,
         "weekday": null,
         "areas": [
-          "Kensington"
+          "South Bank"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "attraction",
-            "slug": "leighton-house",
-            "title": "Leighton House",
-            "area": "Kensington",
-            "text": "A museum in Kensington. Allow about an hour; last entry 16:30; closed Tuesdays.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "kind": "walk",
+            "slug": "bankside-and-borough-walk",
+            "title": "Bankside and Borough walk",
+            "area": "South Bank",
+            "text": "On foot, about three hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-pelican",
-            "title": "The Pelican",
-            "area": "Notting Hill",
-            "text": "Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "slug": "el-pastor",
+            "title": "El Pastor",
+            "area": "Borough",
+            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "holland-park",
-            "title": "Holland Park and Kyoto Garden",
-            "area": "Kensington",
-            "text": "Free entry; allow about an hour.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-places-autumn-leaves-london/",
+            "slug": "clink-prison-museum",
+            "title": "The Clink Prison Museum",
+            "area": "South Bank",
+            "text": "Allow about an hour; adults £10.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
             "bookAhead": false,
             "checkTimes": true
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "london-mithraeum",
+          "title": "London Mithraeum",
+          "area": "the City",
+          "text": "instead of Bankside and Borough walk. A museum in the City. Free entry; allow about half an hour; book ahead.",
+          "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/",
+          "bookAhead": true,
+          "checkTimes": true
+        }
       }
     ],
     "bookNow": [
       {
         "title": "Kenwood House",
-        "why": "Booking ahead is recommended. It is on day 2.",
+        "why": "Booking ahead is recommended. It is on day 3.",
         "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
       },
       {
         "title": "Serpentine Galleries",
-        "why": "Booking ahead is recommended. It is on day 3.",
+        "why": "Booking ahead is recommended. It is on day 4.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
-      },
-      {
-        "title": "Kew Gardens",
-        "why": "Booking ahead is recommended. It is on day 6.",
-        "url": "https://www.londontravelgeek.co.uk/articles/kew-gardens-guide/"
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:02.389Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:18.131Z",
     "version": 1
   }
 }

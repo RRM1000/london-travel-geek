@@ -23,20 +23,24 @@
         "date": "2027-07-20",
         "weekday": "Tuesday",
         "areas": [
-          "Bloomsbury",
-          "the City"
+          "the City",
+          "Westminster"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "british-museum",
-            "title": "British Museum",
-            "area": "Bloomsbury",
-            "text": "Free entry; allow about three hours; book ahead; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; book ahead; adults £27; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "tour": {
+              "title": "London: St Paul's Cathedral Entry Ticket",
+              "url": "https://www.getyourguide.com/activity/-t19600?partner_id=WWP7I0R"
+            }
           },
           {
             "slot": "lunch",
@@ -51,23 +55,35 @@
           },
           {
             "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "st-pauls-cathedral",
-            "title": "St Paul's Cathedral",
-            "area": "the City",
-            "text": "A church in the City. Allow about two hours; book ahead; adults £27; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
-            "bookAhead": true,
-            "checkTimes": true
+            "kind": "walk",
+            "slug": "westminster-walk",
+            "title": "Westminster walk",
+            "area": "Westminster",
+            "text": "On foot, about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/westminster-walk/",
+            "bookAhead": false,
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "churchill-war-rooms",
+          "title": "Churchill War Rooms",
+          "area": "Westminster",
+          "text": "instead of Westminster walk. A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+          "bookAhead": true,
+          "checkTimes": true
+        }
       },
       {
         "n": 2,
         "date": "2027-07-21",
         "weekday": "Wednesday",
         "areas": [
-          "Westminster"
+          "Westminster",
+          "South Bank"
         ],
         "slots": [
           {
@@ -98,39 +114,47 @@
           },
           {
             "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "changing-of-the-guard",
-            "title": "Changing of the Guard, Buckingham Palace",
-            "area": "Westminster",
-            "text": "Free entry; allow about an hour; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "kind": "walk",
+            "slug": "south-bank-walk",
+            "title": "South Bank walk: Westminster to Tower Bridge",
+            "area": "South Bank",
+            "text": "On foot, about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "westminster-abbey",
+          "title": "Westminster Abbey",
+          "area": "Westminster",
+          "text": "instead of South Bank walk: Westminster to Tower Bridge. A church in Westminster. Allow about two hours; book ahead; adults £32; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/",
+          "bookAhead": true,
+          "checkTimes": true
+        }
       },
       {
         "n": 3,
         "date": "2027-07-22",
         "weekday": "Thursday",
         "areas": [
-          "Westminster"
+          "Westminster",
+          "Soho"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "churchill-war-rooms",
-            "title": "Churchill War Rooms",
+            "slug": "houses-of-parliament-tour",
+            "title": "Houses of Parliament",
             "area": "Westminster",
-            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
             "bookAhead": true,
-            "checkTimes": true,
-            "tour": {
-              "title": "London: Churchill War Rooms Ticket with Political London Audio",
-              "url": "https://www.getyourguide.com/activity/-t926494?partner_id=WWP7I0R"
-            }
+            "checkTimes": true
           },
           {
             "slot": "lunch",
@@ -145,16 +169,27 @@
           },
           {
             "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "houses-of-parliament-tour",
-            "title": "Houses of Parliament",
-            "area": "Westminster",
-            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
-            "bookAhead": true,
-            "checkTimes": true
+            "kind": "walk",
+            "slug": "soho-chinatown-walk",
+            "title": "Soho and Chinatown walk",
+            "area": "Soho",
+            "text": "On foot, about three hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+            "bookAhead": false,
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "british-museum",
+          "title": "British Museum",
+          "area": "Bloomsbury",
+          "text": "instead of Soho and Chinatown walk. Free entry; allow about three hours; book ahead; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+          "bookAhead": true,
+          "checkTimes": true
+        }
       }
     ],
     "bookNow": [
@@ -169,23 +204,20 @@
         "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
       },
       {
-        "title": "British Museum",
-        "why": "Booking ahead is recommended. You are there on Tuesday 20 July.",
-        "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
-      },
-      {
         "title": "St Paul's Cathedral",
         "why": "Booking ahead is recommended. You are there on Tuesday 20 July.",
         "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
-      },
-      {
-        "title": "Churchill War Rooms",
-        "why": "Booking ahead is recommended. You are there on Thursday 22 July.",
-        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:19:02.334Z",
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T14:28:18.084Z",
     "version": 1
   }
 }
