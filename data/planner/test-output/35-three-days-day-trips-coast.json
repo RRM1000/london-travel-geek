@@ -1,0 +1,173 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-01-26",
+    "depart": "2027-01-28",
+    "interests": [
+      "day-trips",
+      "museums"
+    ],
+    "subs": {
+      "day-trips": [
+        "coast"
+      ]
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 26 to 28 January 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips and museums. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-26",
+        "weekday": "Tuesday",
+        "areas": [
+          "South Bank",
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "event",
+            "slug": "event-44",
+            "title": "Nan Goldin: You Never Did Anything Wrong",
+            "area": "South Bank",
+            "text": "Exhibition at Hayward Gallery. On until 14 March 2027; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
+            "area": "King's Cross",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00. Exhibition on: Agatha Christie: A World of Mystery, until 20 June 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-27",
+        "weekday": "Wednesday",
+        "areas": [
+          "Brighton"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "brighton-and-the-seven-sisters",
+            "title": "Brighton and the Seven Sisters",
+            "area": "Brighton",
+            "text": "Allow most of a day on site; getting there: under an hour by direct train from Victoria or London Bridge to Brighton, with the Seven Sisters a bus ride further on; check opening times before you go. This is the whole day.",
+            "url": "https://www.londontravelgeek.co.uk/articles/brighton-seven-sisters-day-trip/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "tour": {
+              "title": "Day tours from London: Brighton and the Seven Sisters",
+              "url": "https://www.getyourguide.com/s/?q=Brighton%20and%20the%20Seven%20Sisters%20day%20trip%20from%20London&partner_id=WWP7I0R"
+            }
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-01-28",
+        "weekday": "Thursday",
+        "areas": [
+          "Bloomsbury",
+          "the City"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "dickens-museum",
+            "title": "Charles Dickens Museum",
+            "area": "Bloomsbury",
+            "text": "Allow about an hour; open 10:00 to 17:00; last entry 16:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "ye-olde-cheshire-cheese",
+            "title": "Ye Olde Cheshire Cheese",
+            "area": "City of London",
+            "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-43",
+            "title": "Robert Ryman: The Real Thing",
+            "area": "the City",
+            "text": "Exhibition at Barbican Art Gallery. On until 28 February 2027; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Nan Goldin: You Never Did Anything Wrong",
+        "why": "Tickets are needed. You are there on Tuesday 26 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
+      },
+      {
+        "title": "Robert Ryman: The Real Thing",
+        "why": "Tickets are needed. You are there on Thursday 28 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/"
+      },
+      {
+        "title": "Charles Dickens Museum",
+        "why": "Booking ahead is recommended. You are there on Thursday 28 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 26 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.373Z",
+    "version": 1
+  }
+}

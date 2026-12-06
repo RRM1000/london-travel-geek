@@ -405,17 +405,31 @@
   "brick-lane-vintage-market": {
     "free": true,
     "price_band": "free",
-    "adult_price_gbp": 0
+    "adult_price_gbp": 0,
+    "shop_tags": [
+      "vintage"
+    ]
   },
   "burlington-arcade": {
     "free": true,
     "price_band": "free",
-    "adult_price_gbp": 0
+    "adult_price_gbp": 0,
+    "kind": "shopping",
+    "shop_tags": [
+      "luxury",
+      "specialist"
+    ],
+    "interests": [
+      "shopping"
+    ]
   },
   "camden-passage": {
     "free": true,
     "price_band": "free",
-    "adult_price_gbp": 0
+    "adult_price_gbp": 0,
+    "shop_tags": [
+      "antiques"
+    ]
   },
   "chapel-market": {
     "free": true,
@@ -430,7 +444,16 @@
   "coal-drops-yard": {
     "free": true,
     "price_band": "free",
-    "adult_price_gbp": 0
+    "adult_price_gbp": 0,
+    "kind": "shopping",
+    "shop_tags": [
+      "malls",
+      "specialist",
+      "vintage"
+    ],
+    "interests": [
+      "shopping"
+    ]
   },
   "covent-garden-piazza": {
     "free": true,
@@ -470,7 +493,10 @@
   "london-silver-vaults": {
     "free": true,
     "price_band": "free",
-    "adult_price_gbp": 0
+    "adult_price_gbp": 0,
+    "shop_tags": [
+      "antiques"
+    ]
   },
   "peckham-rye-park": {
     "free": true,
@@ -593,5 +619,112 @@
     "notes": "Hours vary by date.",
     "source_url": "https://www.thedungeons.com/london/",
     "checked_on": "2026-12-06"
+  },
+  "harry-potter-filming-locations-walk": {
+    "interests": [
+      "family",
+      "parks-walks",
+      "free",
+      "harry-potter"
+    ]
+  },
+  "platform-9-and-three-quarters": {
+    "interests": [
+      "family",
+      "free",
+      "first-timer",
+      "harry-potter"
+    ]
+  },
+  "warner-bros-studio-tour-london": {
+    "interests": [
+      "family",
+      "first-timer",
+      "harry-potter",
+      "film"
+    ]
+  },
+  "leadenhall-market": {
+    "interests": [
+      "shopping",
+      "free",
+      "food-markets",
+      "first-timer",
+      "harry-potter",
+      "film"
+    ]
+  },
+  "millennium-bridge": {
+    "interests": [
+      "views",
+      "free",
+      "harry-potter",
+      "film"
+    ]
+  },
+  "highclere-castle": {
+    "interests": [
+      "history-royalty",
+      "film"
+    ],
+    "seasonal": "selected dates only",
+    "booking": "required",
+    "checked_on": "2026-12-06",
+    "source_url": "https://www.highclerecastle.co.uk/"
+  },
+  "old-royal-naval-college": {
+    "interests": [
+      "history-royalty",
+      "art",
+      "free",
+      "first-timer",
+      "film"
+    ]
+  },
+  "somerset-house": {
+    "interests": [
+      "art",
+      "free",
+      "history-royalty",
+      "film"
+    ]
+  },
+  "trafalgar-square": {
+    "interests": [
+      "free",
+      "first-timer",
+      "film"
+    ]
+  },
+  "selfridges": {
+    "hours": null,
+    "notes": "Open late most evenings; Christmas and January hours differ from the rest of the year."
+  },
+  "bicester-village": {
+    "shop_tags": [
+      "luxury",
+      "malls"
+    ]
+  },
+  "brick-lane-market": {
+    "shop_tags": [
+      "vintage"
+    ]
+  },
+  "camden-market": {
+    "shop_tags": [
+      "vintage"
+    ]
+  },
+  "portobello-road-market": {
+    "shop_tags": [
+      "vintage",
+      "antiques"
+    ]
+  },
+  "old-spitalfields-market": {
+    "shop_tags": [
+      "vintage"
+    ]
   }
 }

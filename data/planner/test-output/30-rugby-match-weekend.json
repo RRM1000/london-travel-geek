@@ -1,0 +1,222 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-02-19",
+    "depart": "2027-02-21",
+    "interests": [
+      "sport"
+    ],
+    "subs": {
+      "sport": [
+        "rugby"
+      ]
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 19 to 21 February 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-02-19",
+        "weekday": "Friday",
+        "areas": [
+          "Twickenham",
+          "Richmond"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "twickenham-stadium-tour-and-world-rugby-museum",
+            "title": "Twickenham Stadium Tour and World Rugby Museum",
+            "area": "Twickenham",
+            "text": "Allow about two hours; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-white-cross-richmond",
+            "title": "The White Cross",
+            "area": "Richmond",
+            "text": "Pub in Richmond. Price band ££. Nearest station: Richmond.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "ham-house",
+            "title": "Ham House and Garden",
+            "area": "Richmond",
+            "text": "A palace in Richmond. Allow about two and a half hours; adults £18; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bridgerton-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-02-20",
+        "weekday": "Saturday",
+        "areas": [
+          "Fulham",
+          "Twickenham Stadium"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "craven-cottage-stadium-tour",
+            "title": "Craven Cottage stadium tour",
+            "area": "Fulham",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "harwood-arms",
+            "title": "The Harwood Arms",
+            "area": "Fulham",
+            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-10757",
+            "title": "England v Italy, Six Nations",
+            "area": "Twickenham Stadium",
+            "text": "Match at Twickenham Stadium. On 20 February; book ahead; check the kick-off time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-02-21",
+        "weekday": "Sunday",
+        "areas": [
+          "Islington",
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "emirates-stadium-tour",
+            "title": "Emirates Stadium tour",
+            "area": "Islington",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Emirates Stadium Entry Ticket and Audio Guide",
+              "url": "https://www.getyourguide.com/activity/-t45135?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-tamil-prince",
+            "title": "The Tamil Prince",
+            "area": "Islington",
+            "text": "Pub in Islington. Price band ££. Nearest station: Caledonian Road & Barnsbury.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "coal-drops-yard",
+            "title": "Coal Drops Yard",
+            "area": "King's Cross",
+            "text": "A shopping centre, specialist shops and vintage shops in King's Cross. Allow about an hour; open 11:00 to 17:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "kings-cross-camden-canal-walk",
+            "title": "King's Cross to Camden canal walk",
+            "area": "King's Cross",
+            "text": "On foot, about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "british-library",
+          "title": "The British Library",
+          "area": "King's Cross",
+          "text": "instead of King's Cross to Camden canal walk. A museum in King's Cross. Free entry; allow about 90 minutes; open 11:00 to 17:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Twickenham Stadium Tour and World Rugby Museum",
+        "why": "Entry is by timed ticket. You are there on Friday 19 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/"
+      },
+      {
+        "title": "Craven Cottage stadium tour",
+        "why": "Entry is by timed ticket. You are there on Saturday 20 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "Emirates Stadium tour",
+        "why": "Entry is by timed ticket. You are there on Sunday 21 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "England v Italy, Six Nations",
+        "why": "Tickets are needed. You are there on Saturday 20 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/"
+      },
+      {
+        "title": "The Harwood Arms",
+        "why": "Bookings open 90 days ahead, so a table for Saturday 20 February is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.260Z",
+    "version": 1
+  }
+}

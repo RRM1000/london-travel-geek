@@ -1,0 +1,180 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-03-20",
+    "depart": "2027-03-22",
+    "interests": [
+      "museums",
+      "sport"
+    ],
+    "subs": {
+      "museums": [
+        "science"
+      ],
+      "sport": [
+        "football"
+      ]
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 20 to 22 March 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums and sport. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-03-20",
+        "weekday": "Saturday",
+        "areas": [
+          "Islington",
+          "Tottenham Hotspur Stadium"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "emirates-stadium-tour",
+            "title": "Emirates Stadium tour",
+            "area": "Islington",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Emirates Stadium Entry Ticket and Audio Guide",
+              "url": "https://www.getyourguide.com/activity/-t45135?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "xian-impression",
+            "title": "Xi'an Impression",
+            "area": "Highbury",
+            "text": "Chinese food in Highbury. Price band ££. Nearest station: Holloway Road.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chinese-east-asian-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-10759",
+            "title": "Saracens v Harlequins, The Showdown 7",
+            "area": "Tottenham Hotspur Stadium",
+            "text": "Match at Tottenham Hotspur Stadium. On 20 March; book ahead; check the kick-off time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-03-21",
+        "weekday": "Sunday",
+        "areas": [
+          "Paddington",
+          "Wembley Stadium"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "fleming-museum",
+            "title": "Alexander Fleming Laboratory Museum",
+            "area": "Paddington",
+            "text": "Allow about half an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/paddington-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "pizza-pilgrims",
+            "title": "Pizza Pilgrims",
+            "area": "Soho",
+            "text": "Italian food in Soho. Price band ££. Nearest station: Bond Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-10760",
+            "title": "Carabao Cup final",
+            "area": "Wembley Stadium",
+            "text": "Match at Wembley Stadium. On 21 March; book ahead; check the kick-off time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-03-22",
+        "weekday": "Monday",
+        "areas": [
+          "Bletchley"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "bletchley-park",
+            "title": "Bletchley Park",
+            "area": "Bletchley",
+            "text": "Allow about five hours on site; getting there: London Northwestern runs direct from London Euston to Bletchley, typically about 50 minutes; book ahead; check opening times before you go. This is the whole day.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bletchley-park-day-trip/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "Day tours from London: Bletchley",
+              "url": "https://www.getyourguide.com/s/?q=Bletchley%20day%20trip%20from%20London&partner_id=WWP7I0R"
+            }
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Emirates Stadium tour",
+        "why": "Entry is by timed ticket. You are there on Saturday 20 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "Saracens v Harlequins, The Showdown 7",
+        "why": "Tickets are needed. You are there on Saturday 20 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/"
+      },
+      {
+        "title": "Carabao Cup final",
+        "why": "Tickets are needed. You are there on Sunday 21 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/"
+      },
+      {
+        "title": "Bletchley Park",
+        "why": "Booking ahead is recommended. You are there on Monday 22 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/bletchley-park-day-trip/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.240Z",
+    "version": 1
+  }
+}

@@ -23,11 +23,36 @@ const interests = [
   ["nightlife", "Nightlife"],
   ["shopping", "Shopping"],
   ["parks-walks", "Parks and walks"],
-  ["film-harry-potter", "Harry Potter and film"],
+  ["film", "Film and cinema"],
+  ["harry-potter", "Harry Potter"],
+  ["day-trips", "Day trips out of London"],
   ["sport", "Sport"],
   ["views", "Views"],
   ["free", "Free things"],
   ["family", "Family activities"],
+];
+
+// Optional narrowing under a ticked interest. Values are the contract's TripAnswers.subs values.
+const cuisines = ["italian", "chinese", "japanese", "indian", "korean", "thai", "vietnamese", "middle-eastern", "turkish", "greek", "mexican", "spanish", "french", "caribbean", "british"];
+const cap = (s: string) => s.replace(/(^|-)([a-z])/g, (_m, d, c) => (d ? " " : "") + c.toUpperCase());
+const subGroups: Array<{ interest: string; label: string; options: string[][] }> = [
+  { interest: "food-markets", label: "Food and markets", options: [
+    ...cuisines.map((c) => [`cuisine:${c}`, cap(c)]),
+    ["street-food", "Street food"], ["pubs", "Pubs"], ["markets", "Markets"],
+  ] },
+  { interest: "shopping", label: "Shopping", options: [
+    ["high-street", "High street"], ["luxury", "Luxury and designer"], ["department-stores", "Department stores"],
+    ["vintage", "Vintage"], ["malls", "Shopping centres"], ["antiques", "Antiques"],
+  ] },
+  { interest: "film", label: "Film and cinema", options: [
+    ["screenings", "Screenings"], ["filming-locations", "Filming locations"], ["studio-tours", "Studio tours"],
+  ] },
+  { interest: "day-trips", label: "Day trips out of London", options: [
+    ["castles-palaces", "Castles and palaces"], ["cities", "Cities: Oxford, Cambridge, Bath"], ["coast", "Seaside"],
+    ["theme-parks", "Theme parks"], ["film", "Harry Potter studio tour"],
+  ] },
+  { interest: "museums", label: "Museums", options: [["art", "Art"], ["science", "Science"], ["history", "History"]] },
+  { interest: "sport", label: "Sport", options: [["football", "Football"], ["rugby", "Rugby"], ["tennis", "Tennis"], ["cricket", "Cricket"]] },
 ];
 
 const lists = [
@@ -74,6 +99,27 @@ const CONSENT =
         <label class="planner__chip"><input type="checkbox" name="interests" value={value} /> <span>{label}</span></label>
       ))}
     </div>
+    {subGroups.map((g) => (
+      <div class="planner__subs" data-subs-for={g.interest} hidden>
+        {g.interest === "day-trips" && (
+          <div class="planner__daytrips">
+            <p class="planner__subtitle">How many day trips?</p>
+            <div class="planner__choices planner__choices--row planner__choices--count">
+              {[1, 2, 3].map((n) => (
+                <label class="planner__choice" data-trips={n}><input type="radio" name="dayTrips" value={n} checked={n === 1} /> <span>{n}</span></label>
+              ))}
+            </div>
+            <p class="planner__hint">Each day trip takes a whole day. We never put two on consecutive days.</p>
+          </div>
+        )}
+        <p class="planner__subtitle">{g.label}: narrow it down <span class="planner__note planner__note--inline">(optional)</span></p>
+        <div class="planner__chips planner__chips--sub">
+          {g.options.map(([value, label]) => (
+            <label class="planner__chip planner__chip--sub"><input type="checkbox" name={`subs-${g.interest}`} value={value} /> <span>{label}</span></label>
+          ))}
+        </div>
+      </div>
+    ))}
   </fieldset>
 
   <fieldset class="planner__group">
@@ -219,8 +265,43 @@ const CONSENT =
         }
       }
     });
+    // Sub-chips appear under a ticked interest and are cleared when it is unticked.
+    function syncSubs() {
+      Array.prototype.forEach.call(form.querySelectorAll("[data-subs-for]"), function (box) {
+        var parent = form.querySelector('input[name="interests"][value="' + box.getAttribute("data-subs-for") + '"]');
+        var on = !!(parent && parent.checked);
+        box.hidden = !on;
+        if (!on) Array.prototype.forEach.call(box.querySelectorAll('input[type="checkbox"]'), function (i) { i.checked = false; });
+      });
+    }
+    // Trip length in days, from the dates or the day count; 0 while dates are incomplete.
+    function tripDays() {
+      if (radio("when") === "dates") {
+        var a = $("arrive").value, d = $("depart").value;
+        if (!a || !d || d < a) return 0;
+        return Math.round((Date.parse(d + "T12:00:00Z") - Date.parse(a + "T12:00:00Z")) / 86400000) + 1;
+      }
+      return Number($("days").value) || 0;
+    }
+    // One day trip is always offered; 2 or 3 only fit if they can sit on non-consecutive days.
+    function syncTrips() {
+      var days = tripDays(), max = 3;
+      if (days) max = Math.max(1, Math.min(3, days - 1));
+      Array.prototype.forEach.call(form.querySelectorAll("[data-trips]"), function (lab) {
+        var n = Number(lab.getAttribute("data-trips")), ok = n <= max;
+        lab.hidden = !ok;
+        if (!ok && lab.querySelector("input").checked) form.querySelector('input[name="dayTrips"][value="' + max + '"]').checked = true;
+      });
+    }
+    form.addEventListener("change", function (e) {
+      var n = e.target && e.target.name;
+      if (n === "interests") syncSubs();
+      if (n === "when" || n === "arrive" || n === "depart" || n === "days") syncTrips();
+    });
     syncWhen();
     syncStay();
+    syncSubs();
+    syncTrips();
 
     var fail = function (msg, field) {
       err.textContent = msg;
@@ -240,6 +321,13 @@ const CONSENT =
         pace: radio("pace"),
         firstVisit: radio("firstVisit") === "yes",
       };
+      var subs = {};
+      answers.interests.forEach(function (k) {
+        var picked = Array.prototype.map.call(form.querySelectorAll('input[name="subs-' + k + '"]:checked'), function (i) { return i.value; });
+        if (picked.length) subs[k] = picked;
+      });
+      if (Object.keys(subs).length) answers.subs = subs;
+      if (answers.interests.indexOf("day-trips") !== -1) answers.dayTrips = Number(radio("dayTrips")) || 1;
 
       if (radio("when") === "dates") {
         var a = $("arrive").value, d = $("depart").value;
@@ -392,6 +480,53 @@ const CONSENT =
     display: block;
     color: var(--muted);
     font-size: 0.85rem;
+  }
+
+  .planner__subs {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: var(--space-2);
+    padding: var(--space-2);
+    border-left: 3px solid var(--accent);
+    border-radius: 0.5rem;
+    background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+
+  .planner__subs[hidden] {
+    display: none;
+  }
+
+  .planner__subtitle {
+    margin: 0;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .planner__daytrips {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .planner__choices--count {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .planner__choice[hidden] {
+    display: none;
+  }
+
+  .planner__note--inline {
+    display: inline;
+  }
+
+  .planner__chips.planner__chips--sub {
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  }
+
+  .planner__chip.planner__chip--sub {
+    min-height: 2.5rem;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.95rem;
   }
 
   .planner__chips {

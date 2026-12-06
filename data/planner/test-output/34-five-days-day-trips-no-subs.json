@@ -1,0 +1,284 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-01-19",
+    "depart": "2027-01-23",
+    "interests": [
+      "day-trips"
+    ]
+  },
+  "plan": {
+    "title": "Five days in London, 19 to 23 January 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-19",
+        "weekday": "Tuesday",
+        "areas": [
+          "Chelsea"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "chelsea-physic-garden",
+            "title": "Chelsea Physic Garden",
+            "area": "Chelsea",
+            "text": "Allow about 90 minutes; open 11:00 to 16:00; book ahead; adults £10.",
+            "url": "https://www.londontravelgeek.co.uk/articles/chelsea-area-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "ixchel",
+            "title": "Ixchel",
+            "area": "Chelsea",
+            "text": "Mexican food in Chelsea. Price band £££. Nearest station: Sloane Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "saatchi-gallery",
+            "title": "Saatchi Gallery",
+            "area": "Chelsea",
+            "text": "Free entry; allow about 90 minutes; open 10:00 to 18:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "peter-jones-sloane-square",
+          "title": "Peter Jones, Sloane Square",
+          "area": "Chelsea",
+          "text": "instead of Chelsea Physic Garden. Department stores in Chelsea. Allow about 90 minutes; open 10:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-department-stores/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-01-20",
+        "weekday": "Wednesday",
+        "areas": [
+          "Covent Garden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "courtauld-gallery",
+            "title": "The Courtauld Gallery",
+            "area": "Covent Garden",
+            "text": "Allow about 90 minutes; open 10:00 to 18:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "rokit-covent-garden",
+          "title": "Rokit, Covent Garden",
+          "area": "Covent Garden",
+          "text": "instead of Somerset House. Vintage shops in Covent Garden. Allow about an hour; open 10:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      },
+      {
+        "n": 3,
+        "date": "2027-01-21",
+        "weekday": "Thursday",
+        "areas": [
+          "Bath"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "bath",
+            "title": "Bath",
+            "area": "Bath",
+            "text": "Allow most of a day on site; getting there: Great Western runs direct from London Paddington to Bath Spa in 1 hour 15 minutes; check opening times before you go. This is the whole day.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bath-day-trip/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "tour": {
+              "title": "Day tours from London: Bath",
+              "url": "https://www.getyourguide.com/s/?q=Bath%20day%20trip%20from%20London&partner_id=WWP7I0R"
+            }
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": "2027-01-22",
+        "weekday": "Friday",
+        "areas": [
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "old-operating-theatre",
+            "title": "Old Operating Theatre Museum",
+            "area": "South Bank",
+            "text": "Allow about an hour; open 10:30 to 17:00; adults £10.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "el-pastor",
+            "title": "El Pastor",
+            "area": "Borough",
+            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "southwark-cathedral",
+            "title": "Southwark Cathedral",
+            "area": "South Bank",
+            "text": "A church in South Bank. Allow about half an hour; open 08:30 to 17:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "date": "2027-01-23",
+        "weekday": "Saturday",
+        "areas": [
+          "Hackney"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "broadway-market",
+            "title": "Broadway Market",
+            "area": "Hackney",
+            "text": "Free entry; allow about an hour; open 09:00 to 17:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-marksman",
+            "title": "The Marksman",
+            "area": "Hackney",
+            "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "london-fields-lido",
+            "title": "London Fields Lido",
+            "area": "Hackney",
+            "text": "Allow about 90 minutes; open 06:30 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/outdoor-swimming-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "beyond-retro-dalston",
+          "title": "Beyond Retro, Dalston",
+          "area": "Hackney",
+          "text": "instead of Broadway Market. Vintage shops in Hackney. Allow about 90 minutes; open 11:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#beyond-retro-dalston/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Chelsea Physic Garden",
+        "why": "Booking ahead is recommended. You are there on Tuesday 19 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/chelsea-area-guide/"
+      },
+      {
+        "title": "Saatchi Gallery",
+        "why": "Booking ahead is recommended. You are there on Tuesday 19 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "The Courtauld Gallery",
+        "why": "Booking ahead is recommended. You are there on Wednesday 20 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Wednesday 20 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.357Z",
+    "version": 1
+  }
+}

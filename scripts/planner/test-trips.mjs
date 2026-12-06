@@ -27,9 +27,22 @@ const { loadPlannerData } = await import(pathToFileURL(`${IT}/data.ts`).href);
 const { buildPlan } = await import(pathToFileURL(`${IT}/engine.ts`).href);
 const { renderEmail } = await import(pathToFileURL(`${IT}/render.ts`).href);
 
+const fx0 = JSON.parse(fs.readFileSync(`${REPO}/scripts/planner/fixtures/trips.json`, "utf8"));
 const client = await connect();
 const data = await loadPlannerData(async (sql, params) => (await client.query(sql, params)).rows);
 await client.end();
+// The lead reloads the attractions table from the merged files; until then apply the retag from overrides.json here.
+// Shopping destinations (data/attractions/S.json) are not in the DB until the lead reloads it. When S.json exists, use the
+// merged attractions.json as the attraction list (run scripts/attractions/merge.mjs first); otherwise add the fixture's fake rows.
+if (fs.existsSync(`${REPO}/data/attractions/S.json`)) {
+  data.attractions = JSON.parse(fs.readFileSync(`${REPO}/data/attractions/attractions.json`, "utf8"));
+  console.log(`attractions read from attractions.json: ${data.attractions.length} rows, ${data.attractions.filter((a) => a.kind === "shopping").length} shopping`);
+} else if (!data.attractions.some((a) => a.kind === "shopping")) {
+  data.attractions.push(...(fx0.fakeShopping ?? []));
+  console.log(`added ${(fx0.fakeShopping ?? []).length} fake shopping rows from the fixtures`);
+}
+const ov = JSON.parse(fs.readFileSync(`${REPO}/data/attractions/overrides.json`, "utf8"));
+for (const a of data.attractions) if (ov[a.slug]?.interests) a.interests = ov[a.slug].interests;
 console.log(`data: ${data.attractions.length} attractions, ${data.events.length} events, ${data.food.length} food, ${data.hotels.length} hotels, ${data.tours.length} tours`);
 
 const fx = JSON.parse(fs.readFileSync(`${REPO}/scripts/planner/fixtures/trips.json`, "utf8"));
@@ -52,7 +65,7 @@ for (const t of fx.trips) {
   let dayTrips = 0;
   const seen = new Set();
   for (const d of plan.days) {
-    const daytime = d.slots.filter((s) => s.slot === "morning" || s.slot === "afternoon");
+    const daytime = d.slots.filter((s) => (s.slot === "morning" || s.slot === "afternoon") && s.kind !== "food");
     if (daytime.length > perDay) problems.push(`day ${d.n}: ${daytime.length} daytime items, pace allows ${perDay}`);
     if (!d.slots.length) problems.push(`day ${d.n}: empty`);
     for (const s of d.slots) {
@@ -70,14 +83,17 @@ for (const t of fx.trips) {
         if ((a.closed_days ?? []).includes(wd)) problems.push(`day ${d.n}: ${s.slug} is closed ${wd}s`);
         const h = a.hours?.[wd.slice(0, 3).toLowerCase()];
         if (h === "closed") problems.push(`day ${d.n}: ${s.slug} hours say closed on ${wd}`);
-        if (!h && !s.checkTimes && !(a.indoor === "no" && ["walk", "park", "landmark"].includes(a.kind))) problems.push(`day ${d.n}: ${s.slug} has no hours but checkTimes is false`);
+        if (!h && !s.checkTimes && !(a.indoor === "no" && ["walk", "park", "landmark", "shopping"].includes(a.kind))) problems.push(`day ${d.n}: ${s.slug} has no hours but checkTimes is false`);
         if (a.slug === "london-eye" && d.date.slice(5, 7) === "01") problems.push("London Eye scheduled in January");
         if (a.slug === "buckingham-palace-state-rooms" && (d.date < "2027-07-08" || d.date > "2027-09-26")) problems.push("State Rooms scheduled out of season");
       }
     }
   }
-  if (n < 3 && dayTrips > 0) problems.push("day trip on a trip shorter than three days");
-  if (dayTrips > 1) problems.push(`${dayTrips} day trips`);
+  if (n < 3 && dayTrips > 0 && !t.answers.dayTrips && !t.answers.interests.includes("day-trips")) problems.push("day trip on a trip shorter than three days");
+  const allowed = t.answers.dayTrips ? Math.min(t.answers.dayTrips, n - 1) : 1;
+  if (dayTrips > allowed) problems.push(`${dayTrips} day trips, allowed ${allowed}`);
+  const dtDays = plan.days.filter((d) => d.slots.length === 1 && byslug.get(d.slots[0].slug)?.area?.startsWith("other:")).map((d) => d.n);
+  if (dtDays.some((v, i) => i && v - dtDays[i - 1] < 2)) problems.push("day trips on consecutive days");
   for (const h of plan.hotels) if (/booking\.com|expedia\.|agoda|tripadvisor|trivago/.test(h.url)) problems.push(`hotel ${h.name} links to another booking site`);
   if (t.answers.stay.kind === "suggest" && plan.hotels.length < 3) problems.push(`only ${plan.hotels.length} hotels`);
   if (t.answers.stay.kind !== "suggest" && plan.hotels.length) problems.push("hotels given when not asked for");

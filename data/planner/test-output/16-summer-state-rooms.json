@@ -50,7 +50,7 @@
             "area": "Soho",
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -207,6 +207,11 @@
         "title": "St Paul's Cathedral",
         "why": "Booking ahead is recommended. You are there on Tuesday 20 July.",
         "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 20 July.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -217,7 +222,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:18.084Z",
+    "generatedAt": "2026-12-06T15:02:22.913Z",
     "version": 1
   }
 }

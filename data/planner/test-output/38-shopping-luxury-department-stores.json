@@ -1,0 +1,156 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-01-19",
+    "depart": "2027-01-21",
+    "interests": [
+      "shopping"
+    ],
+    "subs": {
+      "shopping": [
+        "luxury",
+        "department-stores"
+      ]
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 19 to 21 January 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping. Book the one sight in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-19",
+        "weekday": "Tuesday",
+        "areas": [
+          "Knightsbridge"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "harvey-nichols-knightsbridge",
+            "title": "Harvey Nichols, Knightsbridge",
+            "area": "Knightsbridge",
+            "text": "Department stores and luxury shopping in Knightsbridge. Allow about 90 minutes; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-department-stores/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "harrods",
+            "title": "Harrods",
+            "area": "Knightsbridge",
+            "text": "Department stores and luxury shopping in Knightsbridge. Allow about two and a half hours; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-department-stores/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-01-20",
+        "weekday": "Wednesday",
+        "areas": [
+          "Bicester"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "bicester-village",
+            "title": "Bicester Village",
+            "area": "Bicester",
+            "text": "Allow about four hours on site; getting there: the Chiltern train from London Marylebone takes about 56 minutes. This is the whole day.",
+            "url": "https://www.londontravelgeek.co.uk/articles/bicester-village-day-trip/",
+            "bookAhead": false,
+            "checkTimes": false,
+            "tour": {
+              "title": "Day tours from London: Bicester Village",
+              "url": "https://www.getyourguide.com/s/?q=Bicester%20Village%20day%20trip%20from%20London&partner_id=WWP7I0R"
+            }
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-01-21",
+        "weekday": "Thursday",
+        "areas": [
+          "Mayfair"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "selfridges",
+            "title": "Selfridges",
+            "area": "Mayfair",
+            "text": "Department stores and luxury shopping in Mayfair. Allow about two and a half hours; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide#selfridges/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-george-fitzrovia",
+            "title": "The George",
+            "area": "Fitzrovia",
+            "text": "Pub in Fitzrovia. Price band ££. Nearest station: Oxford Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "john-lewis-oxford-street",
+            "title": "John Lewis, Oxford Street",
+            "area": "Mayfair",
+            "text": "Department stores in Mayfair. Allow about 90 minutes; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide#john-lewis/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 19 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.420Z",
+    "version": 1
+  }
+}

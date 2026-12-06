@@ -43,7 +43,7 @@
             "area": "Soho",
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -199,6 +199,11 @@
         "title": "Churchill War Rooms",
         "why": "Booking ahead is recommended. You are there on Friday 15 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Wednesday 13 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -209,7 +214,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:18.262Z",
+    "generatedAt": "2026-12-06T15:02:23.055Z",
     "version": 1
   }
 }

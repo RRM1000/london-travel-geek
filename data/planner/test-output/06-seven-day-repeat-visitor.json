@@ -27,17 +27,17 @@
         "date": "2027-01-24",
         "weekday": "Sunday",
         "areas": [
-          "Hackney",
-          "Shoreditch"
+          "Shoreditch",
+          "Wapping"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "columbia-road-flower-market",
-            "title": "Columbia Road Flower Market",
-            "area": "Hackney",
-            "text": "Free entry; allow about an hour; open 08:00 to 15:00.",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 17:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
             "bookAhead": false,
             "checkTimes": false
@@ -45,11 +45,11 @@
           {
             "slot": "afternoon",
             "kind": "walk",
-            "slug": "shoreditch-spitalfields-walk",
-            "title": "Shoreditch and Spitalfields walk",
-            "area": "Shoreditch",
-            "text": "On foot, about two and a half hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
+            "slug": "wapping-to-canary-wharf-walk",
+            "title": "Wapping to Canary Wharf riverside pub walk",
+            "area": "Wapping",
+            "text": "On foot, about three hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/wapping-canary-wharf-walk/",
             "bookAhead": false,
             "checkTimes": false
           },
@@ -69,7 +69,7 @@
             "kind": "event",
             "slug": "event-101",
             "title": "Club NVRLND",
-            "area": "South Bank",
+            "area": "south-bank",
             "text": "Immersive show at Waterloo. On until 31 January 2027; book ahead; check the start time.",
             "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
             "bookAhead": true,
@@ -77,15 +77,15 @@
           }
         ],
         "rainSwap": {
-          "slot": "morning",
+          "slot": "afternoon",
           "kind": "attraction",
-          "slug": "barbican-conservatory",
-          "title": "Barbican Conservatory",
-          "area": "the City",
-          "text": "instead of Columbia Road Flower Market. A garden in the City. Free entry; allow about an hour; booking is required; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/barbican-centre-guide/",
-          "bookAhead": true,
-          "checkTimes": true
+          "slug": "whitechapel-gallery",
+          "title": "Whitechapel Gallery",
+          "area": "Whitechapel",
+          "text": "instead of Wapping to Canary Wharf riverside pub walk. Free entry; allow about an hour; open 11:00 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": false
         }
       },
       {
@@ -93,54 +93,53 @@
         "date": "2027-01-25",
         "weekday": "Monday",
         "areas": [
-          "the City",
-          "Wapping"
+          "Shoreditch"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "event",
-            "slug": "event-43",
-            "title": "Robert Ryman: The Real Thing",
-            "area": "the City",
-            "text": "Exhibition at Barbican Art Gallery. On until 28 February 2027; book ahead; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/",
-            "bookAhead": true,
+            "kind": "attraction",
+            "slug": "brick-lane-market",
+            "title": "Brick Lane Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "forty-maltby-street",
-            "title": "40 Maltby Street",
-            "area": "Bermondsey",
-            "text": "British food in Bermondsey. Price band ££. Nearest station: Bermondsey.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
+            "slug": "the-marksman",
+            "title": "The Marksman",
+            "area": "Hackney",
+            "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "afternoon",
             "kind": "walk",
-            "slug": "wapping-to-canary-wharf-walk",
-            "title": "Wapping to Canary Wharf riverside pub walk",
-            "area": "Wapping",
-            "text": "On foot, about three hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/wapping-canary-wharf-walk/",
+            "slug": "shoreditch-spitalfields-walk",
+            "title": "Shoreditch and Spitalfields walk",
+            "area": "Shoreditch",
+            "text": "On foot, about two and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
             "bookAhead": false,
             "checkTimes": false
           }
         ],
         "rainSwap": {
-          "slot": "afternoon",
+          "slot": "morning",
           "kind": "attraction",
-          "slug": "leadenhall-market",
-          "title": "Leadenhall Market",
+          "slug": "guildhall-art-gallery-roman-amphitheatre",
+          "title": "Guildhall Art Gallery and London's Roman Amphitheatre",
           "area": "the City",
-          "text": "instead of Wapping to Canary Wharf riverside pub walk. Free entry; allow about half an hour; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-          "bookAhead": false,
-          "checkTimes": true
+          "text": "instead of Brick Lane Market. Free entry; allow about 90 minutes; open 10:00 to 17:00; book ahead.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": true,
+          "checkTimes": false
         }
       },
       {
@@ -155,22 +154,22 @@
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "old-spitalfields-market",
-            "title": "Old Spitalfields Market",
+            "slug": "redchurch-street",
+            "title": "Redchurch Street",
             "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "text": "Specialist shops in Shoreditch. Allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-independent-streets/",
             "bookAhead": false,
-            "checkTimes": false
+            "checkTimes": true
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "los-mochis-city",
-            "title": "Los Mochis London City",
-            "area": "Liverpool Street",
-            "text": "Japanese food in Liverpool Street. Price band £££. Nearest station: Liverpool Street.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "slug": "poppies-fish-and-chips",
+            "title": "Poppies Fish and Chips",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -189,13 +188,13 @@
         "rainSwap": {
           "slot": "afternoon",
           "kind": "attraction",
-          "slug": "whitechapel-gallery",
-          "title": "Whitechapel Gallery",
-          "area": "Whitechapel",
-          "text": "instead of Bankside and Borough walk. Free entry; allow about an hour; open 11:00 to 18:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Bankside and Borough walk. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
           "bookAhead": false,
-          "checkTimes": false
+          "checkTimes": true
         }
       },
       {
@@ -203,29 +202,28 @@
         "date": "2027-01-27",
         "weekday": "Wednesday",
         "areas": [
-          "Shoreditch",
           "the City"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "brick-lane-market",
-            "title": "Brick Lane Market",
-            "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "slug": "broadgate",
+            "title": "Broadgate",
+            "area": "the City",
+            "text": "A shopping centre in the City. Allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#malls-and-centres/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "poppies-fish-and-chips",
-            "title": "Poppies Fish and Chips",
-            "area": "Spitalfields",
-            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
+            "slug": "los-mochis-city",
+            "title": "Los Mochis London City",
+            "area": "Liverpool Street",
+            "text": "Japanese food in Liverpool Street. Price band £££. Nearest station: Liverpool Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -242,14 +240,14 @@
           }
         ],
         "rainSwap": {
-          "slot": "morning",
+          "slot": "afternoon",
           "kind": "attraction",
-          "slug": "guildhall-art-gallery-roman-amphitheatre",
-          "title": "Guildhall Art Gallery and London's Roman Amphitheatre",
-          "area": "the City",
-          "text": "instead of Brick Lane Market. Free entry; allow about 90 minutes; open 10:00 to 17:00; book ahead.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-          "bookAhead": true,
+          "slug": "london-silver-vaults",
+          "title": "The London Silver Vaults",
+          "area": "Bloomsbury",
+          "text": "instead of City of London walk. A market in Bloomsbury. Free entry; allow about an hour; open 09:00 to 17:20.",
+          "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+          "bookAhead": false,
           "checkTimes": false
         }
       },
@@ -258,139 +256,28 @@
         "date": "2027-01-28",
         "weekday": "Thursday",
         "areas": [
-          "South Bank",
-          "Covent Garden"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "event",
-            "slug": "event-44",
-            "title": "Nan Goldin: You Never Did Anything Wrong",
-            "area": "South Bank",
-            "text": "Exhibition at Hayward Gallery. On until 14 March 2027; book ahead; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
-            "bookAhead": true,
-            "checkTimes": true
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "covent-garden-walk",
-            "title": "Covent Garden walk",
-            "area": "Covent Garden",
-            "text": "On foot, about two hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ],
-        "rainSwap": {
-          "slot": "afternoon",
-          "kind": "attraction",
-          "slug": "royal-academy-of-arts",
-          "title": "Royal Academy of Arts",
-          "area": "Mayfair",
-          "text": "instead of Covent Garden walk. A gallery in Mayfair. Allow about two hours; open 10:00 to 18:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
-          "bookAhead": false,
-          "checkTimes": false
-        }
-      },
-      {
-        "n": 6,
-        "date": "2027-01-29",
-        "weekday": "Friday",
-        "areas": [
-          "the City",
-          "Soho"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "attraction",
-            "slug": "postmans-park",
-            "title": "Postman's Park",
-            "area": "the City",
-            "text": "Free entry; allow about half an hour.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-parks-gardens-london/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "soho-chinatown-walk",
-            "title": "Soho and Chinatown walk",
-            "area": "Soho",
-            "text": "On foot, about three hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ],
-        "rainSwap": {
-          "slot": "morning",
-          "kind": "attraction",
-          "slug": "national-portrait-gallery",
-          "title": "National Portrait Gallery",
-          "area": "Westminster",
-          "text": "instead of Postman's Park. Allow about 90 minutes; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-          "bookAhead": false,
-          "checkTimes": true
-        }
-      },
-      {
-        "n": 7,
-        "date": "2027-01-30",
-        "weekday": "Saturday",
-        "areas": [
-          "Hackney",
           "the City"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "broadway-market",
-            "title": "Broadway Market",
-            "area": "Hackney",
-            "text": "Free entry; allow about an hour; open 09:00 to 17:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "slug": "one-new-change",
+            "title": "One New Change",
+            "area": "the City",
+            "text": "A shopping centre and high-street shops in the City. Allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#malls-and-centres/",
             "bookAhead": false,
-            "checkTimes": false
+            "checkTimes": true
           },
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-marksman",
-            "title": "The Marksman",
-            "area": "Hackney",
-            "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "slug": "brigadiers",
+            "title": "Brigadiers",
+            "area": "City of London",
+            "text": "Indian food in City of London. Price band £££. Nearest station: Cannon Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -407,15 +294,125 @@
           }
         ],
         "rainSwap": {
-          "slot": "morning",
+          "slot": "afternoon",
           "kind": "attraction",
-          "slug": "brick-lane-vintage-market",
-          "title": "Brick Lane Vintage Market",
-          "area": "Shoreditch",
-          "text": "instead of Broadway Market. Free entry; allow about an hour; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/",
+          "slug": "national-portrait-gallery",
+          "title": "National Portrait Gallery",
+          "area": "Westminster",
+          "text": "instead of Harry Potter filming locations walk. Allow about 90 minutes; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
           "bookAhead": false,
           "checkTimes": true
+        }
+      },
+      {
+        "n": 6,
+        "date": "2027-01-29",
+        "weekday": "Friday",
+        "areas": [
+          "Shoreditch",
+          "Canary Wharf"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "brick-lane-vintage-market",
+            "title": "Brick Lane Vintage Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "prospect-of-whitby",
+            "title": "The Prospect of Whitby",
+            "area": "Wapping",
+            "text": "Pub in Wapping. Price band ££. Nearest station: Wapping.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "canary-wharf-to-greenwich-walk",
+            "title": "Canary Wharf to Greenwich walk",
+            "area": "Canary Wharf",
+            "text": "On foot, about three and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/canary-wharf-greenwich-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "billingsgate-market",
+          "title": "Billingsgate Fish Market",
+          "area": "Canary Wharf",
+          "text": "instead of Canary Wharf to Greenwich walk. Free entry; allow about an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 7,
+        "date": "2027-01-30",
+        "weekday": "Saturday",
+        "areas": [
+          "Covent Garden",
+          "Soho"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "rokit-covent-garden",
+            "title": "Rokit, Covent Garden",
+            "area": "Covent Garden",
+            "text": "Vintage shops in Covent Garden. Allow about an hour; open 10:00 to 19:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "soho-chinatown-walk",
+            "title": "Soho and Chinatown walk",
+            "area": "Soho",
+            "text": "On foot, about three hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "royal-academy-of-arts",
+          "title": "Royal Academy of Arts",
+          "area": "Mayfair",
+          "text": "instead of Soho and Chinatown walk. A gallery in Mayfair. Allow about two hours; open 10:00 to 21:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
+          "bookAhead": false,
+          "checkTimes": false
         }
       }
     ],
@@ -426,14 +423,9 @@
         "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
       },
       {
-        "title": "Robert Ryman: The Real Thing",
-        "why": "Tickets are needed. You are there on Monday 25 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/"
-      },
-      {
-        "title": "Nan Goldin: You Never Did Anything Wrong",
-        "why": "Tickets are needed. You are there on Thursday 28 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Saturday 30 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -444,7 +436,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:17.829Z",
+    "generatedAt": "2026-12-06T15:02:22.675Z",
     "version": 1
   }
 }

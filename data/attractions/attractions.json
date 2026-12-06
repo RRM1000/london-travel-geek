@@ -78,6 +78,55 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Edgware Road",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "closed",
+      "tue": "10:00-18:00",
+      "wed": "10:00-18:00",
+      "thu": "10:00-18:00",
+      "fri": "10:00-18:00",
+      "sat": "10:00-18:00",
+      "sun": "closed"
+    },
+    "closed_days": [
+      "Monday",
+      "Sunday"
+    ],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://alfiesantiques.com/",
+    "source_url": "https://alfiesantiques.com/",
+    "checked_on": "2026-12-06",
+    "notes": "Four floors and nearly 100 dealers at 13-25 Church Street: twentieth-century design, antique jewellery and vintage fashion",
+    "slug": "alfies-antique-market",
+    "name": "Alfies Antique Market",
+    "area": "marylebone",
+    "lat": 51.52419,
+    "lng": -0.16885,
+    "guide": "vintage-shopping-london#alfies-antique-market-marylebone",
+    "shop_tags": [
+      "antiques",
+      "vintage"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "all-hallows-by-the-tower",
     "name": "All Hallows by the Tower",
     "kind": "church",
@@ -604,6 +653,52 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Battersea Power Station",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 120,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-20:00",
+      "tue": "10:00-20:00",
+      "wed": "10:00-20:00",
+      "thu": "10:00-20:00",
+      "fri": "10:00-20:00",
+      "sat": "10:00-20:00",
+      "sun": "12:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://batterseapowerstation.co.uk/",
+    "source_url": "https://batterseapowerstation.co.uk/",
+    "checked_on": "2026-12-06",
+    "notes": "Shops inside the Power Station, on the Northern line. Cafes, bars and restaurants keep different hours",
+    "slug": "battersea-power-station-shops",
+    "name": "Battersea Power Station shops",
+    "area": "battersea",
+    "lat": 51.48177,
+    "lng": -0.14458,
+    "guide": "shopping-in-london#malls-and-centres",
+    "shop_tags": [
+      "malls",
+      "high-street"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "berwick-street-market",
     "name": "Berwick Street Market",
     "kind": "market",
@@ -639,6 +734,96 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "King's Cross St Pancras",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-19:00",
+      "tue": "10:00-19:00",
+      "wed": "10:00-19:00",
+      "thu": "10:00-20:00",
+      "fri": "10:00-20:00",
+      "sat": "10:00-20:00",
+      "sun": "11:00-17:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.beyondretro.com/pages/store-locator-coal-drops",
+    "source_url": "https://www.beyondretro.com/pages/store-locator-coal-drops",
+    "checked_on": "2026-12-06",
+    "notes": "Over 10,000 pieces by the shop's own count, five to seven minutes' walk from King's Cross St Pancras",
+    "slug": "beyond-retro-coal-drops-yard",
+    "name": "Beyond Retro, Coal Drops Yard",
+    "area": "kings-cross",
+    "lat": 51.5356,
+    "lng": -0.1255,
+    "guide": "vintage-shopping-london#beyond-retro-coal-drops-yard",
+    "shop_tags": [
+      "vintage"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Dalston Kingsland",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "11:00-19:00",
+      "tue": "11:00-19:00",
+      "wed": "11:00-19:00",
+      "thu": "11:00-19:00",
+      "fri": "11:00-19:00",
+      "sat": "11:00-19:00",
+      "sun": "11:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.beyondretro.com/pages/store-locator-dalston",
+    "source_url": "https://www.beyondretro.com/pages/store-locator-dalston",
+    "checked_on": "2026-12-06",
+    "notes": "A former sewing factory with over 12,000 pieces by the shop's own count",
+    "slug": "beyond-retro-dalston",
+    "name": "Beyond Retro, Dalston",
+    "area": "hackney",
+    "lat": 51.5533,
+    "lng": -0.07452,
+    "guide": "vintage-shopping-london#beyond-retro-dalston",
+    "shop_tags": [
+      "vintage"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "bicester-village",
     "name": "Bicester Village",
     "kind": "day-trip",
@@ -650,10 +835,10 @@
       "shopping"
     ],
     "visit_minutes": 240,
-    "price_band": null,
+    "price_band": "free",
     "adult_price_gbp": null,
     "price_note": null,
-    "free": null,
+    "free": true,
     "children": null,
     "hours": {
       "mon": "09:00-19:00",
@@ -661,13 +846,13 @@
       "wed": "09:00-19:00",
       "thu": "09:00-21:00",
       "fri": "09:00-19:00",
-      "sat": null,
+      "sat": "09:00-19:00",
       "sun": "10:00-19:00"
     },
     "closed_days": [],
-    "closed_dates": null,
+    "closed_dates": [],
     "seasonal": null,
-    "booking": null,
+    "booking": "none",
     "timed_entry": null,
     "indoor": "mixed",
     "headline": false,
@@ -675,9 +860,14 @@
     "operator_url": "https://www.thebicestercollection.com/bicester-village/en/visit/opening-hours",
     "source_url": "https://www.thebicestercollection.com/bicester-village/en",
     "checked_on": "2026-12-06",
-    "notes": "Village hours from the operator's page data; Saturday not listed in the text read.",
+    "notes": "Village hours from the operator's page data; Saturday not listed in the text read. | Designer outlet reached from London Marylebone in 56 minutes on Chiltern Railways; Oyster and contactless are not valid on the train",
     "_from": [
-      "C"
+      "C",
+      "S"
+    ],
+    "shop_tags": [
+      "luxury",
+      "malls"
     ]
   },
   {
@@ -799,6 +989,43 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Green Park",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Luxury spine of Cartier, Tiffany, Chanel and Louis Vuitton. Sotheby's viewing exhibitions on New Bond Street are free to walk into",
+    "slug": "bond-street",
+    "name": "Old and New Bond Street",
+    "area": "mayfair",
+    "lat": 51.50984,
+    "lng": -0.14172,
+    "guide": "shopping-in-london#bond-street-mayfair-and-the-arcades",
+    "shop_tags": [
+      "luxury"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "borough-market",
     "name": "Borough Market",
     "kind": "market",
@@ -891,6 +1118,9 @@
       "A",
       "B",
       "C"
+    ],
+    "shop_tags": [
+      "vintage"
     ]
   },
   {
@@ -925,6 +1155,9 @@
     "notes": null,
     "_from": [
       "C"
+    ],
+    "shop_tags": [
+      "vintage"
     ]
   },
   {
@@ -1061,6 +1294,43 @@
       "A",
       "B",
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Liverpool Street",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": "https://www.broadgate.co.uk/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Shops and restaurants around a covered circle among the City offices; busiest at weekday lunchtime and very quiet at the weekend",
+    "slug": "broadgate",
+    "name": "Broadgate",
+    "area": "city-of-london",
+    "lat": 51.5188,
+    "lng": -0.08395,
+    "guide": "shopping-in-london#malls-and-centres",
+    "shop_tags": [
+      "malls"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -1354,14 +1624,13 @@
   {
     "slug": "burlington-arcade",
     "name": "Burlington Arcade",
-    "kind": "landmark",
+    "kind": "shopping",
     "area": "mayfair",
     "lat": 51.50901,
     "lng": -0.1402,
     "station": "Green Park",
     "interests": [
-      "shopping",
-      "free"
+      "shopping"
     ],
     "visit_minutes": 30,
     "price_band": "free",
@@ -1379,9 +1648,9 @@
       "sun": "11:00-18:00"
     },
     "closed_days": [],
-    "closed_dates": null,
+    "closed_dates": [],
     "seasonal": null,
-    "booking": null,
+    "booking": "none",
     "timed_entry": null,
     "indoor": "yes",
     "headline": false,
@@ -1389,9 +1658,14 @@
     "operator_url": "https://www.burlingtonarcade.com/",
     "source_url": "https://www.burlingtonarcade.com/",
     "checked_on": "2026-12-06",
-    "notes": null,
+    "notes": "Opened 1819 and still patrolled by Beadles in top hats; watches, jewellery and luggage",
     "_from": [
-      "C"
+      "C",
+      "S"
+    ],
+    "shop_tags": [
+      "luxury",
+      "specialist"
     ]
   },
   {
@@ -1525,6 +1799,9 @@
       "A",
       "B",
       "C"
+    ],
+    "shop_tags": [
+      "vintage"
     ]
   },
   {
@@ -1559,6 +1836,9 @@
     "notes": null,
     "_from": [
       "C"
+    ],
+    "shop_tags": [
+      "antiques"
     ]
   },
   {
@@ -1762,6 +2042,44 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Oxford Circus",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Fourteen pedestrian streets of independent and mid-market brands; Kingly Court behind it is three galleried floors of food",
+    "slug": "carnaby-street",
+    "name": "Carnaby Street",
+    "area": "soho",
+    "lat": 51.51301,
+    "lng": -0.13867,
+    "guide": "shopping-in-london#carnaby-and-soho",
+    "shop_tags": [
+      "high-street",
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "cartoon-museum",
     "name": "The Cartoon Museum",
     "kind": "museum",
@@ -1810,6 +2128,44 @@
     "notes": "Open to 20:00 on the last Thursday of the month. Under-18s free.",
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Leicester Square",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 30,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Pedestrian lane of antiquarian and specialist booksellers off Charing Cross Road",
+    "slug": "cecil-court",
+    "name": "Cecil Court",
+    "area": "covent-garden",
+    "lat": 51.51071,
+    "lng": -0.12834,
+    "guide": "shopping-in-london#books-records-and-specialists",
+    "shop_tags": [
+      "specialist",
+      "antiques"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -1938,6 +2294,43 @@
     "notes": null,
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Tottenham Court Road",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Foyles, the Cecil Court antiquarian booksellers and, nearby, the Soho record shops Sister Ray and Reckless",
+    "slug": "charing-cross-road",
+    "name": "Charing Cross Road",
+    "area": "soho",
+    "lat": 51.51427,
+    "lng": -0.13008,
+    "guide": "shopping-in-london#books-records-and-specialists",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -2346,14 +2739,13 @@
   {
     "slug": "coal-drops-yard",
     "name": "Coal Drops Yard",
-    "kind": "landmark",
+    "kind": "shopping",
     "area": "kings-cross",
     "lat": 51.53568,
     "lng": -0.12394,
     "station": "King's Cross St Pancras",
     "interests": [
-      "shopping",
-      "free"
+      "shopping"
     ],
     "visit_minutes": 60,
     "price_band": "free",
@@ -2375,9 +2767,9 @@
       "sun": "11:00-17:00"
     },
     "closed_days": [],
-    "closed_dates": null,
+    "closed_dates": [],
     "seasonal": null,
-    "booking": null,
+    "booking": "none",
     "timed_entry": null,
     "indoor": "mixed",
     "headline": false,
@@ -2385,9 +2777,15 @@
     "operator_url": "https://www.coaldropsyard.com/",
     "source_url": "https://www.coaldropsyard.com/",
     "checked_on": "2026-12-06",
-    "notes": "Shop hours; individual retailers vary.",
+    "notes": "Shop hours; individual retailers vary. | Small, design-led shops in restored Victorian coal warehouses; shop hours vary, so check the retailer",
     "_from": [
-      "C"
+      "C",
+      "S"
+    ],
+    "shop_tags": [
+      "malls",
+      "specialist",
+      "vintage"
     ]
   },
   {
@@ -2806,6 +3204,55 @@
       "A",
       "B",
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Baker Street",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "09:00-20:00",
+      "tue": "09:00-20:00",
+      "wed": "09:00-20:00",
+      "thu": "09:00-20:00",
+      "fri": "09:00-20:00",
+      "sat": "09:00-20:00",
+      "sun": "11:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "25 December",
+      "26 December",
+      "1 January"
+    ],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.dauntbooks.co.uk/shops/marylebone/",
+    "source_url": "https://www.dauntbooks.co.uk/shops/marylebone/",
+    "checked_on": "2026-12-06",
+    "notes": "Travel-led bookshop in a galleried Edwardian room",
+    "slug": "daunt-books-marylebone",
+    "name": "Daunt Books, Marylebone",
+    "area": "marylebone",
+    "lat": 51.52044,
+    "lng": -0.15225,
+    "guide": "shopping-in-london#the-independent-streets",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -3291,6 +3738,45 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Green Park",
+    "interests": [
+      "shopping",
+      "first-timer"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.fortnumandmason.com/piccadilly",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Food and edible gifts on Piccadilly; tea starts at £5.95 for a pocket tin",
+    "slug": "fortnum-and-mason",
+    "name": "Fortnum & Mason",
+    "area": "mayfair",
+    "lat": 51.50819,
+    "lng": -0.13814,
+    "guide": "shopping-in-london#the-department-stores",
+    "shop_tags": [
+      "department-stores",
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "foundling-museum",
     "name": "Foundling Museum",
     "kind": "museum",
@@ -3338,6 +3824,43 @@
     "notes": "The page also shows a 16:00 closure on one day.",
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Tottenham Court Road",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.foyles.co.uk/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Bookshop at 107 Charing Cross Road",
+    "slug": "foyles-charing-cross-road",
+    "name": "Foyles, Charing Cross Road",
+    "area": "soho",
+    "lat": 51.51427,
+    "lng": -0.13008,
+    "guide": "shopping-in-london#books-records-and-specialists",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -3872,6 +4395,48 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Oxford Circus",
+    "interests": [
+      "shopping",
+      "family"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": {
+      "under5": "good",
+      "5to11": "good",
+      "teens": "ok"
+    },
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.hamleys.com/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Toys over seven floors on Regent Street",
+    "slug": "hamleys",
+    "name": "Hamleys",
+    "area": "mayfair",
+    "lat": 51.51289,
+    "lng": -0.13995,
+    "guide": "shopping-in-london#regent-street-and-piccadilly",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "hampstead-heath",
     "name": "Hampstead Heath",
     "kind": "park",
@@ -4096,6 +4661,45 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Knightsbridge",
+    "interests": [
+      "shopping",
+      "first-timer"
+    ],
+    "visit_minutes": 150,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.harrods.com/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Go for the food halls and the building. Loosely enforced dress code: no visible sportswear or ripped clothing",
+    "slug": "harrods",
+    "name": "Harrods",
+    "area": "other:knightsbridge",
+    "lat": 51.49921,
+    "lng": -0.16299,
+    "guide": "shopping-in-london#the-department-stores",
+    "shop_tags": [
+      "department-stores",
+      "luxury"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "harry-potter-filming-locations-walk",
     "name": "Harry Potter filming locations walk",
     "kind": "walk",
@@ -4104,10 +4708,10 @@
     "lng": -0.083395,
     "station": "Monument",
     "interests": [
-      "film-harry-potter",
       "family",
       "parks-walks",
-      "free"
+      "free",
+      "harry-potter"
     ],
     "visit_minutes": 120,
     "price_band": "free",
@@ -4130,6 +4734,95 @@
     "notes": "Street route; the stops on it keep their own opening hours.",
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Tottenham Court Road",
+    "interests": [
+      "shopping",
+      "film-harry-potter",
+      "family"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": {
+      "under5": "ok",
+      "5to11": "good",
+      "teens": "good"
+    },
+    "hours": {
+      "mon": "10:00-21:00",
+      "tue": "10:00-21:00",
+      "wed": "10:00-21:00",
+      "thu": "10:00-21:00",
+      "fri": "10:00-21:00",
+      "sat": "10:00-21:00",
+      "sun": "12:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://harrypottershop.co.uk/pages/harry-potter-shop-oxford-street",
+    "source_url": "https://harrypottershop.co.uk/pages/harry-potter-shop-oxford-street",
+    "checked_on": "2026-12-06",
+    "notes": "Two floors themed as Diagon Alley at The Ribbon, 134-140 Oxford Street. Browsing from 11.30am on Sunday, and the queue may close earlier than opening time when busy",
+    "slug": "harry-potter-shop-oxford-street",
+    "name": "Harry Potter Shop, Oxford Street",
+    "area": "fitzrovia",
+    "lat": 51.5164,
+    "lng": -0.1357,
+    "guide": "oxford-street-guide#harry-potter-shop",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Knightsbridge",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.harveynichols.com/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Fashion-led and less crowded than Harrods",
+    "slug": "harvey-nichols-knightsbridge",
+    "name": "Harvey Nichols, Knightsbridge",
+    "area": "other:knightsbridge",
+    "lat": 51.50154,
+    "lng": -0.15972,
+    "guide": "shopping-in-london#the-department-stores",
+    "shop_tags": [
+      "department-stores",
+      "luxury"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -4215,7 +4908,7 @@
     "station": "Paddington",
     "interests": [
       "history-royalty",
-      "film-harry-potter"
+      "film"
     ],
     "visit_minutes": 240,
     "price_band": null,
@@ -4230,14 +4923,14 @@
     "hours": null,
     "closed_days": null,
     "closed_dates": null,
-    "seasonal": null,
-    "booking": null,
+    "seasonal": "selected dates only",
+    "booking": "required",
     "timed_entry": null,
     "indoor": "mixed",
     "headline": false,
     "guide": "downton-abbey-highclere-castle-day-trip",
     "operator_url": "https://www.highclerecastle.co.uk/visit",
-    "source_url": null,
+    "source_url": "https://www.highclerecastle.co.uk/",
     "checked_on": "2026-12-06",
     "notes": null,
     "_from": [
@@ -4600,6 +5293,44 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "North Greenwich",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 120,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.iconoutlet.co.uk/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Outlet stores wrapped around the inside of The O2, a straight run on the Jubilee line. Check what is on at the arena before you go",
+    "slug": "icon-outlet-the-o2",
+    "name": "Icon Outlet at The O2",
+    "area": "greenwich",
+    "lat": 51.50306,
+    "lng": 0.00437,
+    "guide": "shopping-in-london#the-two-outlets",
+    "shop_tags": [
+      "malls",
+      "high-street"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "ifs-cloud-cable-car",
     "name": "IFS Cloud Cable Car",
     "kind": "experience",
@@ -4768,6 +5499,91 @@
     "notes": null,
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Piccadilly Circus",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "The shirt street: Turnbull & Asser, New & Lingwood and Bates the hatter",
+    "slug": "jermyn-street",
+    "name": "Jermyn Street",
+    "area": "mayfair",
+    "lat": 51.50855,
+    "lng": -0.13647,
+    "guide": "shopping-in-london#bond-street-mayfair-and-the-arcades",
+    "shop_tags": [
+      "luxury",
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Oxford Circus",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-20:00",
+      "tue": "10:00-20:00",
+      "wed": "10:00-20:00",
+      "thu": "10:00-21:00",
+      "fri": "10:00-20:00",
+      "sat": "10:00-20:00",
+      "sun": "11:30-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "1 January"
+    ],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.johnlewis.com/our-shops/oxford-street",
+    "source_url": "https://www.johnlewis.com/our-shops/oxford-street",
+    "checked_on": "2026-12-06",
+    "notes": "Price-matches. Rooftop bar and kitchen on the roof",
+    "slug": "john-lewis-oxford-street",
+    "name": "John Lewis, Oxford Street",
+    "area": "mayfair",
+    "lat": 51.51544,
+    "lng": -0.14522,
+    "guide": "oxford-street-guide#john-lewis",
+    "shop_tags": [
+      "department-stores"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -5127,6 +5943,44 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Sloane Square",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 120,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Homeware shops, with the free Saatchi Gallery at the Sloane Square end",
+    "slug": "kings-road",
+    "name": "King's Road",
+    "area": "chelsea",
+    "lat": 51.48591,
+    "lng": -0.17268,
+    "guide": "shopping-in-london#the-independent-streets",
+    "shop_tags": [
+      "specialist",
+      "high-street"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "leadenhall-market",
     "name": "Leadenhall Market",
     "kind": "market",
@@ -5136,10 +5990,11 @@
     "station": "Monument",
     "interests": [
       "shopping",
-      "film-harry-potter",
       "free",
       "food-markets",
-      "first-timer"
+      "first-timer",
+      "harry-potter",
+      "film"
     ],
     "visit_minutes": 30,
     "price_band": "free",
@@ -5414,6 +6269,53 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Oxford Circus",
+    "interests": [
+      "shopping",
+      "first-timer"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-20:00",
+      "tue": "10:00-20:00",
+      "wed": "10:00-20:00",
+      "thu": "10:00-20:00",
+      "fri": "10:00-20:00",
+      "sat": "10:00-20:00",
+      "sun": "12:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.libertylondon.com/",
+    "source_url": "https://www.libertylondon.com/",
+    "checked_on": "2026-12-06",
+    "notes": "Mock-Tudor building on Great Marlborough Street made from the timbers of two ships; fabric, scarves and haberdashery",
+    "slug": "liberty",
+    "name": "Liberty",
+    "area": "mayfair",
+    "lat": 51.51376,
+    "lng": -0.14027,
+    "guide": "shopping-in-london#regent-street-and-piccadilly",
+    "shop_tags": [
+      "department-stores",
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "lift-109-battersea-power-station",
     "name": "Lift 109, Battersea Power Station",
     "kind": "viewpoint",
@@ -5563,6 +6465,59 @@
     "notes": null,
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Wembley Park",
+    "interests": [
+      "shopping",
+      "family"
+    ],
+    "visit_minutes": 180,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": {
+      "under5": "good",
+      "5to11": "good",
+      "teens": "ok"
+    },
+    "hours": {
+      "mon": "10:00-20:00",
+      "tue": "10:00-20:00",
+      "wed": "10:00-20:00",
+      "thu": "10:00-20:00",
+      "fri": "10:00-20:00",
+      "sat": "10:00-20:00",
+      "sun": "11:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "25 December"
+    ],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": "https://www.londondesigneroutlet.com/",
+    "source_url": "https://www.londondesigneroutlet.com/opening-times/",
+    "checked_on": "2026-12-06",
+    "notes": "Around 50 stores at 30-70% off list price, a nine-screen cinema and a free covered play park. Check what is on at Wembley Stadium and Arena before you go; some stores keep different hours",
+    "slug": "london-designer-outlet",
+    "name": "London Designer Outlet",
+    "area": "other:wembley",
+    "lat": 51.55651,
+    "lng": -0.28389,
+    "guide": "shopping-in-london#the-two-outlets",
+    "shop_tags": [
+      "malls",
+      "high-street"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -5899,6 +6854,9 @@
     "notes": "Shortened hours 09:00-15:00 on Christmas Eve and New Year's Eve.",
     "_from": [
       "B"
+    ],
+    "shop_tags": [
+      "antiques"
     ]
   },
   {
@@ -6176,6 +7134,44 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Baker Street",
+    "interests": [
+      "shopping",
+      "food-markets"
+    ],
+    "visit_minutes": 120,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Daunt Books, La Fromagerie and Cadenhead's whisky, with a Sunday farmers' market behind the street",
+    "slug": "marylebone-high-street",
+    "name": "Marylebone High Street",
+    "area": "marylebone",
+    "lat": 51.52138,
+    "lng": -0.15191,
+    "guide": "shopping-in-london#the-independent-streets",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "millennium-bridge",
     "name": "Millennium Bridge",
     "kind": "landmark",
@@ -6185,8 +7181,9 @@
     "station": "St Paul's",
     "interests": [
       "views",
-      "film-harry-potter",
-      "free"
+      "free",
+      "harry-potter",
+      "film"
     ],
     "visit_minutes": 15,
     "price_band": "free",
@@ -6636,8 +7633,8 @@
       "history-royalty",
       "art",
       "free",
-      "film-harry-potter",
-      "first-timer"
+      "first-timer",
+      "film"
     ],
     "visit_minutes": 60,
     "price_band": "££",
@@ -6723,6 +7720,48 @@
       "A",
       "B",
       "C"
+    ],
+    "shop_tags": [
+      "vintage"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "St Paul's",
+    "interests": [
+      "shopping",
+      "views"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": "https://www.onenewchange.com/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Mid-market shops and a free roof terrace with a close view of St Paul's Cathedral",
+    "slug": "one-new-change",
+    "name": "One New Change",
+    "area": "city-of-london",
+    "lat": 51.51386,
+    "lng": -0.09505,
+    "guide": "shopping-in-london#malls-and-centres",
+    "shop_tags": [
+      "malls",
+      "high-street"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -6759,6 +7798,45 @@
     "notes": null,
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Oxford Circus",
+    "interests": [
+      "shopping",
+      "first-timer"
+    ],
+    "visit_minutes": 120,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": "https://www.oxfordstreet.co.uk/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "The stretch between Orchard Street and Great Portland Street has been traffic-free, buses included, since 26 October 2026. Most shops trade noon to 6pm on Sunday",
+    "slug": "oxford-street",
+    "name": "Oxford Street",
+    "area": "mayfair",
+    "lat": 51.51566,
+    "lng": -0.14177,
+    "guide": "shopping-in-london#oxford-street-and-the-big-three",
+    "shop_tags": [
+      "high-street",
+      "department-stores"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -6953,6 +8031,53 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Sloane Square",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-19:00",
+      "tue": "10:00-19:00",
+      "wed": "10:00-19:00",
+      "thu": "10:00-19:00",
+      "fri": "10:00-19:00",
+      "sat": "10:00-19:00",
+      "sun": "11:30-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "1 January"
+    ],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.johnlewis.com/our-shops/peter-jones",
+    "source_url": "https://www.johnlewis.com/our-shops/peter-jones",
+    "checked_on": "2026-12-06",
+    "notes": "John Lewis in Sloane Square",
+    "slug": "peter-jones-sloane-square",
+    "name": "Peter Jones, Sloane Square",
+    "area": "chelsea",
+    "lat": 51.49225,
+    "lng": -0.15906,
+    "guide": "shopping-in-london#the-department-stores",
+    "shop_tags": [
+      "department-stores"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "petticoat-lane-market",
     "name": "Petticoat Lane Market",
     "kind": "market",
@@ -7041,10 +8166,10 @@
     "lng": -0.1239137,
     "station": "King's Cross",
     "interests": [
-      "film-harry-potter",
       "family",
       "free",
-      "first-timer"
+      "first-timer",
+      "harry-potter"
     ],
     "visit_minutes": 30,
     "price_band": "free",
@@ -7115,6 +8240,10 @@
     "_from": [
       "A",
       "C"
+    ],
+    "shop_tags": [
+      "vintage",
+      "antiques"
     ]
   },
   {
@@ -7380,6 +8509,81 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Shoreditch High Street",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Design, denim and skincare shops",
+    "slug": "redchurch-street",
+    "name": "Redchurch Street",
+    "area": "shoreditch",
+    "lat": 51.52445,
+    "lng": -0.07463,
+    "guide": "shopping-in-london#the-independent-streets",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Piccadilly Circus",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "John Nash curve from Piccadilly Circus to Oxford Circus, mid-to-premium brands including Apple and Burberry",
+    "slug": "regent-street",
+    "name": "Regent Street",
+    "area": "mayfair",
+    "lat": 51.51348,
+    "lng": -0.14085,
+    "guide": "shopping-in-london#regent-street-and-piccadilly",
+    "shop_tags": [
+      "high-street",
+      "luxury"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "regents-canal-towpath",
     "name": "Regent's Canal towpath",
     "kind": "walk",
@@ -7543,6 +8747,51 @@
       "A",
       "B",
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Covent Garden",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-19:00",
+      "tue": "10:00-19:00",
+      "wed": "10:00-19:00",
+      "thu": "10:00-19:00",
+      "fri": "10:00-19:00",
+      "sat": "10:00-19:00",
+      "sun": "10:00-19:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.rokit.co.uk/pages/stores",
+    "source_url": "https://www.rokit.co.uk/pages/stores",
+    "checked_on": "2026-12-06",
+    "notes": "The chain's flagship at 42 Shelton Street, selling vintage for 40 years; the easy pick for vintage in the West End",
+    "slug": "rokit-covent-garden",
+    "name": "Rokit, Covent Garden",
+    "area": "covent-garden",
+    "lat": 51.51402,
+    "lng": -0.12456,
+    "guide": "vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden",
+    "shop_tags": [
+      "vintage"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -7892,6 +9141,45 @@
     ]
   },
   {
+    "kind": "shopping",
+    "station": "Bond Street",
+    "interests": [
+      "shopping",
+      "first-timer"
+    ],
+    "visit_minutes": 150,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.selfridges.com/GB/en/features/info/stores/london/",
+    "source_url": "https://www.selfridges.com/GB/en/features/info/stores/london/",
+    "checked_on": "2026-12-06",
+    "notes": "Open late most evenings; Christmas and January hours differ from the rest of the year.",
+    "slug": "selfridges",
+    "name": "Selfridges",
+    "area": "mayfair",
+    "lat": 51.51518,
+    "lng": -0.15239,
+    "guide": "oxford-street-guide#selfridges",
+    "shop_tags": [
+      "department-stores",
+      "luxury"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
     "slug": "serpentine-galleries",
     "name": "Serpentine Galleries",
     "kind": "gallery",
@@ -7943,6 +9231,43 @@
     "_from": [
       "A",
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Covent Garden",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 90,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": null,
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Small brands along seven radiating streets, and Neal's Yard Dairy for cheese",
+    "slug": "seven-dials",
+    "name": "Seven Dials and Neal Street",
+    "area": "covent-garden",
+    "lat": 51.51525,
+    "lng": -0.12679,
+    "guide": "shopping-in-london#the-independent-streets",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -8299,7 +9624,8 @@
     "interests": [
       "art",
       "free",
-      "history-royalty"
+      "history-royalty",
+      "film"
     ],
     "visit_minutes": 60,
     "price_band": "free",
@@ -8561,6 +9887,44 @@
     "notes": "Free entry Tuesday to Sunday; winter hours 10:00-16:00 (October to March), summer 10:00-16:30.",
     "_from": [
       "B"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Bond Street",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "mixed",
+    "headline": false,
+    "operator_url": "https://www.stchristophersplace.com/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Pedestrian lane off the north side of Oxford Street with smaller, pricier shops and pavement tables; it comes out on Wigmore Street",
+    "slug": "st-christophers-place",
+    "name": "St Christopher's Place",
+    "area": "marylebone",
+    "lat": 51.51562,
+    "lng": -0.15036,
+    "guide": "oxford-street-guide#st-christophers-place",
+    "shop_tags": [
+      "specialist",
+      "luxury"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -8900,6 +10264,43 @@
     "notes": "Operator pages are rendered by script, so times and price are not filled",
     "_from": [
       "A"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Covent Garden",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 30,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": null,
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.stanfords.co.uk/",
+    "source_url": null,
+    "checked_on": "2026-12-06",
+    "notes": "Maps and travel books, at Mercer Walk in Covent Garden",
+    "slug": "stanfords-covent-garden",
+    "name": "Stanfords",
+    "area": "covent-garden",
+    "lat": 51.51301,
+    "lng": -0.12535,
+    "guide": "shopping-in-london#books-records-and-specialists",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -9722,7 +11123,8 @@
     "station": "Charing Cross",
     "interests": [
       "free",
-      "first-timer"
+      "first-timer",
+      "film"
     ],
     "visit_minutes": 30,
     "price_band": "free",
@@ -10236,9 +11638,10 @@
     "lng": -0.4183,
     "station": "Watford Junction",
     "interests": [
-      "film-harry-potter",
       "family",
-      "first-timer"
+      "first-timer",
+      "harry-potter",
+      "film"
     ],
     "visit_minutes": 240,
     "price_band": "£££",
@@ -10306,6 +11709,51 @@
     "notes": null,
     "_from": [
       "C"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Piccadilly Circus",
+    "interests": [
+      "shopping"
+    ],
+    "visit_minutes": 60,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "09:00-21:00",
+      "tue": "09:00-21:00",
+      "wed": "09:00-21:00",
+      "thu": "09:00-21:00",
+      "fri": "09:00-21:00",
+      "sat": "09:00-21:00",
+      "sun": "12:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.waterstones.com/bookshops/piccadilly",
+    "source_url": "https://www.waterstones.com/bookshops/piccadilly",
+    "checked_on": "2026-12-06",
+    "notes": "Bills itself as the largest bookshop in Europe, with a café on the lower ground floor",
+    "slug": "waterstones-piccadilly",
+    "name": "Waterstones Piccadilly",
+    "area": "mayfair",
+    "lat": 51.50899,
+    "lng": -0.13588,
+    "guide": "shopping-in-london#books-records-and-specialists",
+    "shop_tags": [
+      "specialist"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {
@@ -10398,6 +11846,101 @@
     "_from": [
       "A",
       "B"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Shepherd's Bush",
+    "interests": [
+      "shopping",
+      "family"
+    ],
+    "visit_minutes": 180,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-21:00",
+      "tue": "10:00-21:00",
+      "wed": "10:00-21:00",
+      "thu": "10:00-21:00",
+      "fri": "10:00-21:00",
+      "sat": "10:00-21:00",
+      "sun": "12:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.westfield.com/en/united-kingdom/london",
+    "source_url": "https://www.westfield.com/en/united-kingdom/london",
+    "checked_on": "2026-12-06",
+    "notes": "Primark to Louis Vuitton, plus The Village for luxury. Under the Sunday trading rule the big units open for six hours only",
+    "slug": "westfield-london",
+    "name": "Westfield London",
+    "area": "other:shepherds-bush",
+    "lat": 51.50785,
+    "lng": -0.22181,
+    "guide": "shopping-in-london#malls-and-centres",
+    "shop_tags": [
+      "malls",
+      "high-street",
+      "luxury"
+    ],
+    "_from": [
+      "S"
+    ]
+  },
+  {
+    "kind": "shopping",
+    "station": "Stratford",
+    "interests": [
+      "shopping",
+      "family"
+    ],
+    "visit_minutes": 180,
+    "price_band": "free",
+    "adult_price_gbp": null,
+    "price_note": null,
+    "free": true,
+    "children": null,
+    "hours": {
+      "mon": "10:00-21:00",
+      "tue": "10:00-21:00",
+      "wed": "10:00-21:00",
+      "thu": "10:00-21:00",
+      "fri": "10:00-21:00",
+      "sat": "09:00-21:00",
+      "sun": "12:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [],
+    "seasonal": null,
+    "booking": "none",
+    "timed_entry": null,
+    "indoor": "yes",
+    "headline": false,
+    "operator_url": "https://www.westfield.com/en/united-kingdom/stratfordcity",
+    "source_url": "https://www.westfield.com/en/united-kingdom/stratfordcity",
+    "checked_on": "2026-12-06",
+    "notes": "Next to the Olympic Park and generally less crowded than Shepherd's Bush",
+    "slug": "westfield-stratford-city",
+    "name": "Westfield Stratford City",
+    "area": "stratford",
+    "lat": 51.54306,
+    "lng": -0.00642,
+    "guide": "shopping-in-london#malls-and-centres",
+    "shop_tags": [
+      "malls",
+      "high-street"
+    ],
+    "_from": [
+      "S"
     ]
   },
   {

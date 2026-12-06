@@ -29,12 +29,21 @@ export async function loadPlannerData(query: Query, opts: { hotels?: any[] } = {
 
   // Recommended, dated events only: the major-events layer, exhibitions, markets, sport.
   // Conventions are trade shows, so they stay out. Theatre runs are not in this layer.
+  // Film screenings (the film-screenings sub-option) come from the same table; their venues are matched to a
+  // place by name when the event row has no place id.
   const events = (await query(
     `select e.id, e.name, e.type, e.venue_name, e.starts_on, e.ends_on, e.url, e.attributes,
-            p.lat, p.lng, p.area as place_area
+            coalesce(p.lat, v.lat) as lat, coalesce(p.lng, v.lng) as lng, p.area as place_area
        from events e left join places p on p.id = e.place_id
-      where e.recommended and e.type <> 'exhibition-convention'
+       left join lateral (select lat, lng from places q
+                           where p.lat is null and q.lat is not null
+                             and lower(q.name) = lower(case when e.venue_name = 'Barbican Arts Centre' then 'Barbican Centre'
+                                       when e.venue_name = 'Lord''s' then 'Lord''s MCC Cricket Museum'
+                                       else e.venue_name end)
+                           limit 1) v on true
+      where ((e.recommended and e.type <> 'exhibition-convention') or e.type = 'film')
         and coalesce(e.ends_on, e.starts_on) >= current_date
+        and (e.starts_on is null or e.starts_on <= current_date + 400)
       order by e.starts_on nulls first, e.id`,
   )).map((r) => ({ ...r, id: String(r.id), starts_on: iso(r.starts_on), ends_on: iso(r.ends_on), lat: num(r.lat), lng: num(r.lng) }));
 
@@ -42,13 +51,14 @@ export async function loadPlannerData(query: Query, opts: { hotels?: any[] } = {
   // so a shoestring trip has something to point at. Open places only.
   const places = await query(
     `select p.id, p.slug, p.name, p.category, p.area, p.lat, p.lng, p.price_band, p.website,
-            p.booking_url, p.nearest_station, p.typical_spend, p.recommended,
+            p.booking_url, p.nearest_station, p.typical_spend, p.recommended, p.subcategory,
+            p.attributes->'bookingWindow' as booking_window, p.attributes->>'Booking Requirements' as booking_req,
             r.cuisine, r.score,
             (select a.url from place_articles a
               where a.place_id = p.id and not a.draft and a.kind = 'entry' and a.article_slug !~ 'hotel|where-to-stay|aparthotel'
               order by (a.kind = 'entry') desc, a.updated_at desc limit 1) as article_url
        from places p left join place_rankings r on r.place_id = p.id
-      where p.status = 'open' and p.lat is not null and p.category in ('restaurant','cafe','pub','bar')
+      where p.status = 'open' and p.lat is not null and p.category in ('restaurant','cafe','pub','bar','street_food')
         and (p.recommended or exists (select 1 from deals d where d.place_id = p.id
               and d.type in ('set-menu','day-deal','price-hook','meal-deal','kids-eat-free','pre-theatre')
               and (d.ends_on is null or d.ends_on >= current_date)))`,

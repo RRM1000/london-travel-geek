@@ -18,14 +18,92 @@
   },
   "plan": {
     "title": "Four days in London, 19 to 22 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for Harry Potter and film, family days out and shopping. Sights are chosen for teenagers. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for film, Harry Potter, family days out and shopping. Sights are chosen for teenagers. Book the sights in the Book now list first.",
     "days": [
       {
         "n": 1,
         "date": "2027-01-19",
         "weekday": "Tuesday",
         "areas": [
-          "South Kensington"
+          "Camden",
+          "Fitzrovia"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "london-zoo",
+            "title": "ZSL London Zoo",
+            "area": "Camden",
+            "text": "Allow about four hours; open 10:00 to 16:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-zoo-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "camden-market",
+            "title": "Camden Market",
+            "area": "Camden",
+            "text": "Free entry; allow about two hours; open 10:00 to 19:00; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/camden-market-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "harry-potter-shop-oxford-street",
+            "title": "Harry Potter Shop, Oxford Street",
+            "area": "Fitzrovia",
+            "text": "Specialist shops in Fitzrovia. Allow about an hour; open 10:00 to 21:00; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide#harry-potter-shop/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "purezza-camden",
+            "title": "Purezza",
+            "area": "Camden Town",
+            "text": "British food in Camden Town. Children under 10 eat a free mini pizza. Nearest station: Camden Town. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "babylon-park",
+            "title": "Babylon Park",
+            "area": "Camden",
+            "text": "Allow about two hours; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "platform-9-and-three-quarters",
+          "title": "Platform 9¾, King's Cross",
+          "area": "King's Cross",
+          "text": "instead of ZSL London Zoo. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-london/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-01-20",
+        "weekday": "Wednesday",
+        "areas": [
+          "South Kensington",
+          "Knightsbridge"
         ],
         "slots": [
           {
@@ -53,13 +131,13 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "v-and-a",
-            "title": "V&A South Kensington",
-            "area": "South Kensington",
-            "text": "A museum in South Kensington. Free entry; allow about two and a half hours; open 10:00 to 17:45; suits teenagers.",
-            "url": "https://www.londontravelgeek.co.uk/articles/v-and-a-guide/",
+            "slug": "harrods",
+            "title": "Harrods",
+            "area": "Knightsbridge",
+            "text": "Department stores and luxury shopping in Knightsbridge. Allow about two and a half hours; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-department-stores/",
             "bookAhead": false,
-            "checkTimes": false
+            "checkTimes": true
           },
           {
             "slot": "dinner",
@@ -86,83 +164,6 @@
         ]
       },
       {
-        "n": 2,
-        "date": "2027-01-20",
-        "weekday": "Wednesday",
-        "areas": [
-          "Camden",
-          "King's Cross"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "attraction",
-            "slug": "camden-market",
-            "title": "Camden Market",
-            "area": "Camden",
-            "text": "Free entry; allow about two hours; open 10:00 to 19:00; suits teenagers.",
-            "url": "https://www.londontravelgeek.co.uk/articles/camden-market-guide/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "babylon-park",
-            "title": "Babylon Park",
-            "area": "Camden",
-            "text": "Allow about two hours; open 10:00 to 21:00; suits teenagers.",
-            "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "platform-9-and-three-quarters",
-            "title": "Platform 9¾, King's Cross",
-            "area": "King's Cross",
-            "text": "Free entry; allow about half an hour; suits teenagers; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "poppies-fish-and-chips",
-            "title": "Poppies Fish and Chips",
-            "area": "Spitalfields",
-            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
-            "kind": "attraction",
-            "slug": "old-spitalfields-market",
-            "title": "Old Spitalfields Market",
-            "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ],
-        "rainSwap": {
-          "slot": "morning",
-          "kind": "attraction",
-          "slug": "madame-tussauds-london",
-          "title": "Madame Tussauds London",
-          "area": "Marylebone",
-          "text": "instead of Camden Market. Allow about two and a half hours; book a timed slot; adults £27; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/madame-tussauds-london-guide/",
-          "bookAhead": true,
-          "checkTimes": true
-        }
-      },
-      {
         "n": 3,
         "date": "2027-01-21",
         "weekday": "Thursday",
@@ -176,7 +177,7 @@
             "slug": "warner-bros-studio-tour-london",
             "title": "Warner Bros. Studio Tour London - The Making of Harry Potter",
             "area": "Leavesden",
-            "text": "Allow about four hours on site plus the journey; book a timed slot; adults £61; check opening times before you go. This is the whole day.",
+            "text": "Allow about four hours on site; getting there: train from London Euston to Watford Junction, 18 to 21 minutes, then the free shuttle bus; book a timed slot; adults £61; check opening times before you go. This is the whole day.",
             "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-studio-tour/",
             "bookAhead": true,
             "checkTimes": true,
@@ -201,7 +202,7 @@
             "slug": "cutty-sark",
             "title": "Cutty Sark",
             "area": "Greenwich",
-            "text": "A museum in Greenwich. Allow about an hour; open 10:00 to 17:00; book ahead; adults £22; suits teenagers.",
+            "text": "A museum in Greenwich. Allow about an hour; open 10:00 to 17:00; last entry 16:15; book ahead; adults £22; suits teenagers.",
             "url": "https://www.londontravelgeek.co.uk/articles/cutty-sark-national-maritime-museum-guide/",
             "bookAhead": true,
             "checkTimes": false,
@@ -235,22 +236,22 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "slug": "all-star-lanes",
+            "title": "All Star Lanes",
+            "area": "Stratford",
+            "text": "American food in Stratford. Price band ££. Nearest station: Stratford International. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-karaoke-london/",
             "bookAhead": false,
             "checkTimes": true
           },
           {
             "slot": "evening",
             "kind": "attraction",
-            "slug": "tate-modern",
-            "title": "Tate Modern",
-            "area": "South Bank",
-            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 21:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "slug": "westfield-stratford-city",
+            "title": "Westfield Stratford City",
+            "area": "Stratford",
+            "text": "A shopping centre and high-street shops in Stratford. Allow about three hours; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#malls-and-centres/",
             "bookAhead": false,
             "checkTimes": false
           }
@@ -281,12 +282,17 @@
       },
       {
         "title": "Science Museum",
-        "why": "Booking is required. You are there on Tuesday 19 January.",
+        "why": "Booking is required. You are there on Wednesday 20 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/science-museum-guide/"
       },
       {
-        "title": "Natural History Museum",
+        "title": "ZSL London Zoo",
         "why": "Booking ahead is recommended. You are there on Tuesday 19 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-zoo-guide/"
+      },
+      {
+        "title": "Natural History Museum",
+        "why": "Booking ahead is recommended. You are there on Wednesday 20 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/natural-history-museum-guide/"
       },
       {
@@ -308,7 +314,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:17.741Z",
+    "generatedAt": "2026-12-06T15:02:22.602Z",
     "version": 1
   }
 }

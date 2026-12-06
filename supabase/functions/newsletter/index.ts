@@ -160,7 +160,18 @@ async function sendConfirm(row: Record<string, any>): Promise<"sent" | "throttle
 
 // ---- Trip planner: POST /plan and GET /trip -------------------------------------------------
 const INTERESTS = ["museums", "art", "science", "history-royalty", "theatre", "food-markets", "nightlife", "shopping",
-  "parks-walks", "film-harry-potter", "sport", "views", "free", "family"];
+  "parks-walks", "film", "harry-potter", "day-trips", "sport", "views", "free", "family"];
+// Optional narrowing per ticked interest (TripAnswers.subs). Anything else is dropped.
+const CUISINES = ["italian", "chinese", "japanese", "indian", "korean", "thai", "vietnamese", "middle-eastern", "turkish",
+  "greek", "mexican", "spanish", "french", "caribbean", "british"];
+const SUBS: Record<string, string[]> = {
+  "food-markets": [...CUISINES.map((c) => `cuisine:${c}`), "street-food", "pubs", "markets"],
+  shopping: ["high-street", "luxury", "department-stores", "vintage", "malls", "antiques"],
+  film: ["screenings", "filming-locations", "studio-tours"],
+  "day-trips": ["castles-palaces", "cities", "coast", "theme-parks", "film"],
+  museums: ["art", "science", "history"],
+  sport: ["football", "rugby", "tennis", "cricket"],
+};
 const oneOf = <T extends string>(v: unknown, allowed: readonly T[]): T | null =>
   typeof v === "string" && (allowed as readonly string[]).includes(v) ? v as T : null;
 const isoDay = (v: unknown): string | null => {
@@ -175,7 +186,10 @@ const dayNumber = (iso: string) => Math.round(Date.parse(`${iso}T12:00:00Z`) / 8
 function parseAnswers(a: unknown): TripAnswers | null {
   if (!a || typeof a !== "object") return null;
   const x = a as Record<string, unknown>;
-  const interests = clean(x.interests, INTERESTS) as Interest[];
+  // An old stored or cached form may still send "film-harry-potter": it means both.
+  const rawInterests = (Array.isArray(x.interests) ? x.interests : []).flatMap((i) =>
+    i === "film-harry-potter" ? ["film", "harry-potter"] : [i]);
+  const interests = [...new Set(clean(rawInterests, INTERESTS))] as Interest[];
   const budget = oneOf(x.budget, ["shoestring", "mid", "treat"] as const);
   const children = oneOf(x.children, ["none", "under5", "5to11", "teens"] as const);
   const pace = oneOf(x.pace, ["relaxed", "packed"] as const);
@@ -193,6 +207,23 @@ function parseAnswers(a: unknown): TripAnswers | null {
     const days = Number(x.days);
     if (!Number.isInteger(days) || days < 1 || days > 7) return null;
     out.days = days;
+  }
+
+  // Sub-options only count under an interest that is ticked, and only the values listed above.
+  if (x.subs && typeof x.subs === "object" && !Array.isArray(x.subs)) {
+    const subs: Record<string, string[]> = {};
+    for (const [k, v] of Object.entries(x.subs as Record<string, unknown>)) {
+      if (!(interests as string[]).includes(k) || !SUBS[k]) continue;
+      const picked = [...new Set(clean(v, SUBS[k]))];
+      if (picked.length) subs[k] = picked;
+    }
+    if (Object.keys(subs).length) out.subs = subs as TripAnswers["subs"];
+  }
+
+  // How many day trips: a whole number from 0 to 3, nothing else.
+  if (x.dayTrips !== undefined && x.dayTrips !== null) {
+    if (typeof x.dayTrips !== "number" || !Number.isInteger(x.dayTrips) || x.dayTrips < 0 || x.dayTrips > 3) return null;
+    (out as TripAnswers & { dayTrips?: number }).dayTrips = x.dayTrips;
   }
 
   const s = x.stay as Record<string, unknown> | undefined;

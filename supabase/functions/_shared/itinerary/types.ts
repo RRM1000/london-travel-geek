@@ -1,9 +1,14 @@
-export type Interest = "museums"|"art"|"science"|"history-royalty"|"theatre"|"food-markets"|"nightlife"|"shopping"|"parks-walks"|"film-harry-potter"|"sport"|"views"|"free"|"family";
+export type Interest = "museums"|"art"|"science"|"history-royalty"|"theatre"|"food-markets"|"nightlife"|"shopping"|"parks-walks"|"film"|"harry-potter"|"sport"|"views"|"free"|"family"|"day-trips";
 
+// Old stored trips may still carry "film-harry-potter"; the engine reads it as both "film" and "harry-potter".
 export interface TripAnswers {
   arrive?: string; depart?: string;   // ISO dates; or days alone
   days?: number;                       // 1-7
   interests: Interest[];
+  dayTrips?: 0|1|2|3;                             // how many day trips they want; the day-trips chip and subs say what kind
+  // day-trips: castles-palaces | cities | coast | theme-parks | film
+  // shopping: high-street | luxury | department-stores | vintage | malls | antiques | markets
+  subs?: Partial<Record<Interest, string[]>>;   // optional sub-options per ticked interest; they only add weight
   budget: "shoestring"|"mid"|"treat";
   children: "none"|"under5"|"5to11"|"teens";
   pace: "relaxed"|"packed";

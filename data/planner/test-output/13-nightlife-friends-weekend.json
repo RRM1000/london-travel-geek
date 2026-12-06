@@ -24,23 +24,12 @@
         "date": "2027-01-29",
         "weekday": "Friday",
         "areas": [
-          "King's Cross",
-          "Soho"
+          "Soho",
+          "Marylebone"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "attraction",
-            "slug": "canopy-market",
-            "title": "Canopy Market",
-            "area": "King's Cross",
-            "text": "Free entry; allow about an hour; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
             "kind": "walk",
             "slug": "soho-chinatown-walk",
             "title": "Soho and Chinatown walk",
@@ -62,6 +51,17 @@
             "checkTimes": true
           },
           {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "marylebone-high-street",
+            "title": "Marylebone High Street",
+            "area": "Marylebone",
+            "text": "Specialist shops in Marylebone. Allow about two hours; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-independent-streets/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
             "slot": "dinner",
             "kind": "food",
             "slug": "seabird",
@@ -77,7 +77,7 @@
             "kind": "event",
             "slug": "event-101",
             "title": "Club NVRLND",
-            "area": "South Bank",
+            "area": "south-bank",
             "text": "Immersive show at Waterloo. On until 31 January 2027; book ahead; check the start time.",
             "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
             "bookAhead": true,
@@ -87,13 +87,13 @@
         "rainSwap": {
           "slot": "morning",
           "kind": "attraction",
-          "slug": "leadenhall-market",
-          "title": "Leadenhall Market",
-          "area": "the City",
-          "text": "instead of Canopy Market. Free entry; allow about half an hour; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "slug": "all-saints-margaret-street",
+          "title": "All Saints, Margaret Street",
+          "area": "Fitzrovia",
+          "text": "instead of Soho and Chinatown walk. A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
           "bookAhead": false,
-          "checkTimes": true
+          "checkTimes": false
         }
       },
       {
@@ -153,10 +153,10 @@
         "rainSwap": {
           "slot": "morning",
           "kind": "attraction",
-          "slug": "billingsgate-market",
-          "title": "Billingsgate Fish Market",
-          "area": "Canary Wharf",
-          "text": "instead of Broadway Market. Free entry; allow about an hour; check opening times before you go.",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Broadway Market. Free entry; allow about half an hour; check opening times before you go.",
           "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
           "bookAhead": false,
           "checkTimes": true
@@ -190,7 +190,7 @@
             "area": "Soho",
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -219,11 +219,11 @@
         "rainSwap": {
           "slot": "morning",
           "kind": "attraction",
-          "slug": "all-saints-margaret-street",
-          "title": "All Saints, Margaret Street",
-          "area": "Fitzrovia",
-          "text": "instead of Marylebone Farmers' Market. A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+          "slug": "john-lewis-oxford-street",
+          "title": "John Lewis, Oxford Street",
+          "area": "Mayfair",
+          "text": "instead of Marylebone Farmers' Market. Department stores in Mayfair. Allow about 90 minutes; open 11:30 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide#john-lewis/",
           "bookAhead": false,
           "checkTimes": false
         }
@@ -239,6 +239,11 @@
         "title": "The Photographers' Gallery",
         "why": "Booking ahead is recommended. You are there on Sunday 31 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Sunday 31 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -249,7 +254,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:18.044Z",
+    "generatedAt": "2026-12-06T15:02:22.872Z",
     "version": 1
   }
 }

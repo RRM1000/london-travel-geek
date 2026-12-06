@@ -17,7 +17,7 @@
   },
   "plan": {
     "title": "Three days in London, 12 to 14 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums, art and history and royalty. Book the one sight in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums, art and history and royalty. Book the sights in the Book now list first.",
     "days": [
       {
         "n": 1,
@@ -67,9 +67,9 @@
             "slug": "the-devonshire",
             "title": "The Devonshire",
             "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -90,7 +90,8 @@
         "date": "2027-01-13",
         "weekday": "Wednesday",
         "areas": [
-          "Kensington"
+          "Kensington",
+          "kensington"
         ],
         "slots": [
           {
@@ -120,7 +121,7 @@
             "kind": "event",
             "slug": "event-37",
             "title": "Amar Kanwar",
-            "area": "Kensington",
+            "area": "kensington",
             "text": "Exhibition at Serpentine North. On until 31 January 2027; check opening times before you go.",
             "url": "https://www.londontravelgeek.co.uk/articles/kensington-area-guide/",
             "bookAhead": false,
@@ -233,6 +234,11 @@
         "title": "The Photographers' Gallery",
         "why": "Booking ahead is recommended. You are there on Thursday 14 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 12 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -243,7 +249,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:17.651Z",
+    "generatedAt": "2026-12-06T15:02:22.533Z",
     "version": 1
   }
 }

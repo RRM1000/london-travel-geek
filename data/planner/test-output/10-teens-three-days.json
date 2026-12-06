@@ -92,7 +92,7 @@
         "weekday": "Thursday",
         "areas": [
           "Bloomsbury",
-          "South Bank"
+          "Camden"
         ],
         "slots": [
           {
@@ -109,22 +109,22 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "borough-market",
-            "title": "Borough Market",
-            "area": "South Bank",
-            "text": "Free entry; allow about 90 minutes; open 10:00 to 17:00; suits teenagers.",
-            "url": "https://www.londontravelgeek.co.uk/articles/borough-market-tours/",
+            "slug": "wellcome-collection",
+            "title": "Wellcome Collection",
+            "area": "Bloomsbury",
+            "text": "A museum in Bloomsbury. Free entry; allow about 90 minutes; open 10:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
             "bookAhead": false,
             "checkTimes": false
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "tate-modern",
-            "title": "Tate Modern",
-            "area": "South Bank",
-            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 18:00; suits teenagers. Exhibition on: Light and Magic: The Birth of Art Photography, until 21 February 2027.",
-            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "slug": "camden-market",
+            "title": "Camden Market",
+            "area": "Camden",
+            "text": "Free entry; allow about two hours; open 10:00 to 19:00; suits teenagers.",
+            "url": "https://www.londontravelgeek.co.uk/articles/camden-market-guide/",
             "bookAhead": false,
             "checkTimes": false
           },
@@ -134,19 +134,19 @@
             "slug": "the-devonshire",
             "title": "The Devonshire",
             "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
             "slot": "evening",
             "kind": "attraction",
-            "slug": "british-library",
-            "title": "The British Library",
-            "area": "King's Cross",
-            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "slug": "harry-potter-shop-oxford-street",
+            "title": "Harry Potter Shop, Oxford Street",
+            "area": "Fitzrovia",
+            "text": "Specialist shops in Fitzrovia. Allow about an hour; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide#harry-potter-shop/",
             "bookAhead": false,
             "checkTimes": false
           }
@@ -154,11 +154,11 @@
         "rainSwap": {
           "slot": "afternoon",
           "kind": "attraction",
-          "slug": "old-operating-theatre",
-          "title": "Old Operating Theatre Museum",
-          "area": "South Bank",
-          "text": "instead of Borough Market. Allow about an hour; open 10:30 to 17:00; adults £10.",
-          "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+          "slug": "british-library",
+          "title": "The British Library",
+          "area": "King's Cross",
+          "text": "instead of Camden Market. A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
           "bookAhead": false,
           "checkTimes": false
         }
@@ -169,7 +169,7 @@
         "weekday": "Friday",
         "areas": [
           "Westminster",
-          "Covent Garden"
+          "South Bank"
         ],
         "slots": [
           {
@@ -201,13 +201,13 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "covent-garden-piazza",
-            "title": "Covent Garden Piazza and Apple Market",
-            "area": "Covent Garden",
-            "text": "Free entry; allow about 90 minutes; suits teenagers; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-area-guide/",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 21:00; suits teenagers. Exhibition on: Light and Magic: The Birth of Art Photography, until 21 February 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           },
           {
             "slot": "dinner",
@@ -231,18 +231,7 @@
             "bookAhead": true,
             "checkTimes": false
           }
-        ],
-        "rainSwap": {
-          "slot": "afternoon",
-          "kind": "attraction",
-          "slug": "household-cavalry-museum",
-          "title": "Household Cavalry Museum",
-          "area": "Westminster",
-          "text": "instead of Covent Garden Piazza and Apple Market. Allow about an hour; open 10:00 to 17:00; adults £11.",
-          "url": "https://www.londontravelgeek.co.uk/articles/one-day-london-itineraries-by-interest/",
-          "bookAhead": false,
-          "checkTimes": false
-        }
+        ]
       }
     ],
     "bookNow": [
@@ -270,6 +259,11 @@
         "title": "London Museum",
         "why": "Booking ahead is recommended. You are there on Friday 29 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Thursday 28 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -280,7 +274,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:17.970Z",
+    "generatedAt": "2026-12-06T15:02:22.797Z",
     "version": 1
   }
 }

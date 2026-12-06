@@ -133,9 +133,9 @@
             "slug": "the-devonshire",
             "title": "The Devonshire",
             "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -156,34 +156,12 @@
         "date": "2027-02-04",
         "weekday": "Thursday",
         "areas": [
-          "Bloomsbury",
-          "King's Cross"
+          "King's Cross",
+          "Mayfair"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "attraction",
-            "slug": "sir-john-soanes-museum",
-            "title": "Sir John Soane's Museum",
-            "area": "Bloomsbury",
-            "text": "Free entry; allow about 90 minutes; open 10:00 to 17:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "foundling-museum",
-            "title": "Foundling Museum",
-            "area": "Bloomsbury",
-            "text": "Allow about 90 minutes; open 10:00 to 17:00; adults £13.50.",
-            "url": "https://www.londontravelgeek.co.uk/articles/bloomsbury-area-guide/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
             "kind": "attraction",
             "slug": "british-library",
             "title": "The British Library",
@@ -194,45 +172,12 @@
             "checkTimes": false
           },
           {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
+            "slot": "afternoon",
             "kind": "attraction",
-            "slug": "somerset-house",
-            "title": "Somerset House",
-            "area": "Covent Garden",
-            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ]
-      },
-      {
-        "n": 4,
-        "date": "2027-02-05",
-        "weekday": "Friday",
-        "areas": [
-          "Mayfair",
-          "Fitzrovia"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "attraction",
-            "slug": "royal-academy-of-arts",
-            "title": "Royal Academy of Arts",
+            "slug": "handel-hendrix-house",
+            "title": "Handel Hendrix House",
             "area": "Mayfair",
-            "text": "A gallery in Mayfair. Allow about two hours; open 10:00 to 21:00. Exhibition on: Peggy Guggenheim in London: The Making of a Collector, until 14 March 2027.",
+            "text": "A museum in Mayfair. Allow about an hour; open 10:00 to 17:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
             "bookAhead": false,
             "checkTimes": false
@@ -240,22 +185,11 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "all-saints-margaret-street",
-            "title": "All Saints, Margaret Street",
-            "area": "Fitzrovia",
-            "text": "A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "cartoon-museum",
-            "title": "The Cartoon Museum",
-            "area": "Fitzrovia",
-            "text": "Allow about an hour; open 10:30 to 17:30; adults £12.",
-            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
+            "slug": "royal-academy-of-arts",
+            "title": "Royal Academy of Arts",
+            "area": "Mayfair",
+            "text": "A gallery in Mayfair. Allow about two hours; open 10:00 to 18:00. Exhibition on: Peggy Guggenheim in London: The Making of a Collector, until 14 March 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
             "bookAhead": false,
             "checkTimes": false
           },
@@ -284,9 +218,9 @@
         ]
       },
       {
-        "n": 5,
-        "date": "2027-02-06",
-        "weekday": "Saturday",
+        "n": 4,
+        "date": "2027-02-05",
+        "weekday": "Friday",
         "areas": [
           "Westminster",
           "South Bank"
@@ -328,6 +262,72 @@
           {
             "slot": "dinner",
             "kind": "food",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "date": "2027-02-06",
+        "weekday": "Saturday",
+        "areas": [
+          "Fitzrovia",
+          "Covent Garden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "cartoon-museum",
+            "title": "The Cartoon Museum",
+            "area": "Fitzrovia",
+            "text": "Allow about an hour; open 10:30 to 17:30; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "all-saints-margaret-street",
+            "title": "All Saints, Margaret Street",
+            "area": "Fitzrovia",
+            "text": "A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "walk",
+            "slug": "covent-garden-walk",
+            "title": "Covent Garden walk",
+            "area": "Covent Garden",
+            "text": "On foot, about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
             "slug": "ye-olde-cheshire-cheese",
             "title": "Ye Olde Cheshire Cheese",
             "area": "City of London",
@@ -347,7 +347,18 @@
             "bookAhead": true,
             "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "wallace-collection",
+          "title": "The Wallace Collection",
+          "area": "Marylebone",
+          "text": "instead of Covent Garden walk. A museum in Marylebone. Free entry; allow about two hours; open 10:00 to 17:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
@@ -373,13 +384,18 @@
       },
       {
         "title": "The Photographers' Gallery",
-        "why": "Booking ahead is recommended. You are there on Friday 5 February.",
+        "why": "Booking ahead is recommended. You are there on Thursday 4 February.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
       },
       {
         "title": "London Museum",
         "why": "Booking ahead is recommended. You are there on Saturday 6 February.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Wednesday 3 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [
@@ -396,10 +412,10 @@
         "priceNote": "About £130"
       },
       {
-        "name": "SACO Holborn",
-        "area": "Holborn",
-        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho535360/",
-        "priceNote": "mid-range price band"
+        "name": "Wilde Aparthotels Covent Garden",
+        "area": "Covent Garden",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho691561/wilde-aparthotels-by-staycity-covent-garden-london-united-kingdom/",
+        "priceNote": "About £185"
       }
     ],
     "tips": [
@@ -417,9 +433,14 @@
         "title": "Day seats, rush tickets and lotteries",
         "text": "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
         "url": "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets"
+      },
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:18.205Z",
+    "generatedAt": "2026-12-06T15:02:23.035Z",
     "version": 1
   }
 }

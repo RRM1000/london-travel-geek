@@ -101,7 +101,7 @@
             "area": "Soho",
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -410,6 +410,11 @@
         "title": "Serpentine Galleries",
         "why": "Booking ahead is recommended. It is on day 4.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -420,7 +425,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:18.131Z",
+    "generatedAt": "2026-12-06T15:02:22.959Z",
     "version": 1
   }
 }

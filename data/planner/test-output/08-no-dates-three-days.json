@@ -41,17 +41,6 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "churchill-war-rooms",
-            "title": "Churchill War Rooms",
-            "area": "Westminster",
-            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34.",
-            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
-            "bookAhead": true,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
             "slug": "national-gallery",
             "title": "National Gallery",
             "area": "Westminster",
@@ -61,14 +50,25 @@
             "checkTimes": true
           },
           {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "houses-of-parliament-tour",
+            "title": "Houses of Parliament",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; closed Sundays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
             "slot": "dinner",
             "kind": "food",
             "slug": "the-devonshire",
             "title": "The Devonshire",
             "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -95,16 +95,16 @@
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "buckingham-palace-state-rooms",
-            "title": "Buckingham Palace State Rooms",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
             "area": "Westminster",
-            "text": "Allow about two and a half hours; book a timed slot; adults £35; open 8 July to 26 September 2027.",
-            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
             "bookAhead": true,
             "checkTimes": true,
             "tour": {
-              "title": "London: Buckingham Palace & Changing of the Guard Experience",
-              "url": "https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R"
+              "title": "London: Churchill War Rooms Ticket with Political London Audio",
+              "url": "https://www.getyourguide.com/activity/-t926494?partner_id=WWP7I0R"
             }
           },
           {
@@ -121,11 +121,11 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "houses-of-parliament-tour",
-            "title": "Houses of Parliament",
+            "slug": "buckingham-palace-state-rooms",
+            "title": "Buckingham Palace State Rooms",
             "area": "Westminster",
-            "text": "Allow about 90 minutes; book a timed slot; adults £31; closed Sundays.",
-            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
+            "text": "Allow about two and a half hours; book a timed slot; adults £35; open 8 July to 26 September 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
             "bookAhead": true,
             "checkTimes": true
           },
@@ -226,14 +226,14 @@
     ],
     "bookNow": [
       {
+        "title": "Houses of Parliament",
+        "why": "Entry is by timed ticket. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
+      },
+      {
         "title": "Buckingham Palace State Rooms",
         "why": "Entry is by timed ticket. It is on day 2.",
         "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/"
-      },
-      {
-        "title": "Houses of Parliament",
-        "why": "Entry is by timed ticket. It is on day 2.",
-        "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
       },
       {
         "title": "A West End show",
@@ -247,7 +247,7 @@
       },
       {
         "title": "Churchill War Rooms",
-        "why": "Booking ahead is recommended. It is on day 1.",
+        "why": "Booking ahead is recommended. It is on day 2.",
         "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
       },
       {
@@ -264,6 +264,11 @@
         "title": "St Paul's Cathedral",
         "why": "Booking ahead is recommended. It is on day 3.",
         "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -289,7 +294,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:17.889Z",
+    "generatedAt": "2026-12-06T15:02:22.724Z",
     "version": 1
   }
 }

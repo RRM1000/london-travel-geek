@@ -1,0 +1,193 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-01-22",
+    "depart": "2027-01-24",
+    "interests": [
+      "shopping"
+    ],
+    "subs": {
+      "shopping": [
+        "vintage",
+        "antiques",
+        "markets"
+      ]
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 22 to 24 January 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-01-22",
+        "weekday": "Friday",
+        "areas": [
+          "Bloomsbury",
+          "Islington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "london-silver-vaults",
+            "title": "The London Silver Vaults",
+            "area": "Bloomsbury",
+            "text": "A market in Bloomsbury. Free entry; allow about an hour; open 09:00 to 17:20.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-eagle-farringdon",
+            "title": "The Eagle",
+            "area": "Clerkenwell",
+            "text": "Pub in Clerkenwell. Price band ££. Nearest station: Farringdon.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "camden-passage",
+            "title": "Camden Passage",
+            "area": "Islington",
+            "text": "A market in Islington. Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/islington-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "alfies-antique-market",
+          "title": "Alfies Antique Market",
+          "area": "Marylebone",
+          "text": "instead of Camden Passage. Antiques and vintage shops in Marylebone. Allow about 90 minutes; open 10:00 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#alfies-antique-market-marylebone/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-01-23",
+        "weekday": "Saturday",
+        "areas": [
+          "Shoreditch"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "brick-lane-vintage-market",
+            "title": "Brick Lane Vintage Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "poppies-fish-and-chips",
+            "title": "Poppies Fish and Chips",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-01-24",
+        "weekday": "Sunday",
+        "areas": [
+          "Notting Hill",
+          "Shepherds Bush"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "portobello-road-market",
+            "title": "Portobello Road Market",
+            "area": "Notting Hill",
+            "text": "Free entry; allow about 90 minutes; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-pelican",
+            "title": "The Pelican",
+            "area": "Notting Hill",
+            "text": "Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "westfield-london",
+            "title": "Westfield London",
+            "area": "Shepherds Bush",
+            "text": "A shopping centre, high-street shops and luxury shopping in Shepherds Bush. Allow about three hours; open 12:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#malls-and-centres/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "daunt-books-marylebone",
+          "title": "Daunt Books, Marylebone",
+          "area": "Marylebone",
+          "text": "instead of Portobello Road Market. Specialist shops in Marylebone. Allow about an hour; open 11:00 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-independent-streets/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      }
+    ],
+    "bookNow": [],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.173Z",
+    "version": 1
+  }
+}

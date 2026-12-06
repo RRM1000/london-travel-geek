@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "One day in London, 18 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums and history and royalty. Book the one sight in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums and history and royalty. Book the sights in the Book now list first.",
     "days": [
       {
         "n": 1,
@@ -46,7 +46,7 @@
             "area": "Soho",
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -68,10 +68,15 @@
         "title": "British Museum",
         "why": "Booking ahead is recommended. You are there on Monday 18 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Monday 18 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T14:28:18.053Z",
+    "generatedAt": "2026-12-06T15:02:22.881Z",
     "version": 1
   }
 }

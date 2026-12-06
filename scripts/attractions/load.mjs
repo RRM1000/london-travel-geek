@@ -24,10 +24,11 @@ if (bad.length) { console.error("rows missing required fields:", bad.map((r) => 
 
 const cols = ["slug", "name", "kind", "area", "lat", "lng", "station", "interests", "visit_minutes", "price_band",
   "adult_price_gbp", "price_note", "free", "children", "hours", "closed_days", "closed_dates", "seasonal", "booking",
-  "timed_entry", "indoor", "headline", "guide", "operator_url", "source_url", "checked_on", "notes"];
+  "timed_entry", "indoor", "headline", "guide", "operator_url", "source_url", "checked_on", "notes", "shop_tags"];
 const vals = rows.map((r) => ({
   ...r,
   interests: r.interests ?? [],
+  shop_tags: r.shop_tags ?? [],
   free: !!r.free,
   headline: !!r.headline,
   closed_days: days(r.closed_days),

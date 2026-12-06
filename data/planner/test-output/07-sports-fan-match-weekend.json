@@ -24,19 +24,20 @@
         "date": "2027-02-13",
         "weekday": "Saturday",
         "areas": [
+          "soho",
           "Soho"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "attraction",
-            "slug": "photographers-gallery",
-            "title": "The Photographers' Gallery",
-            "area": "Soho",
-            "text": "Allow about an hour; open 10:30 to 18:00; book ahead; adults £12.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-            "bookAhead": true,
-            "checkTimes": false
+            "kind": "event",
+            "slug": "event-59",
+            "title": "Chinese New Year in London",
+            "area": "soho",
+            "text": "Festival at Trafalgar Square, Shaftesbury Avenue and Chinatown. On until 20 February 2027; check the start time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
           },
           {
             "slot": "lunch",
@@ -46,18 +47,7 @@
             "area": "Soho",
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "event",
-            "slug": "event-59",
-            "title": "Chinese New Year in London",
-            "area": "Soho",
-            "text": "Festival at Trafalgar Square, Shaftesbury Avenue and Chinatown. On until 20 February 2027; check the start time.",
-            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -70,16 +60,27 @@
             "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
             "bookAhead": false,
             "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "rokit-covent-garden",
+            "title": "Rokit, Covent Garden",
+            "area": "Covent Garden",
+            "text": "Vintage shops in Covent Garden. Allow about an hour; open 10:00 to 19:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden/",
+            "bookAhead": false,
+            "checkTimes": false
           }
         ],
         "rainSwap": {
           "slot": "afternoon",
           "kind": "attraction",
-          "slug": "all-saints-margaret-street",
-          "title": "All Saints, Margaret Street",
-          "area": "Fitzrovia",
-          "text": "instead of Soho and Chinatown walk. A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+          "slug": "waterstones-piccadilly",
+          "title": "Waterstones Piccadilly",
+          "area": "Mayfair",
+          "text": "instead of Soho and Chinatown walk. Specialist shops in Mayfair. Allow about an hour; open 09:00 to 21:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#books-records-and-specialists/",
           "bookAhead": false,
           "checkTimes": false
         }
@@ -112,7 +113,7 @@
             "area": "Fulham",
             "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
             "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -169,7 +170,7 @@
             "slug": "coal-drops-yard",
             "title": "Coal Drops Yard",
             "area": "King's Cross",
-            "text": "Free entry; allow about an hour; open 11:00 to 19:00.",
+            "text": "A shopping centre, specialist shops and vintage shops in King's Cross. Allow about an hour; open 11:00 to 19:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
             "bookAhead": false,
             "checkTimes": false
@@ -216,9 +217,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/"
       },
       {
-        "title": "The Photographers' Gallery",
-        "why": "Booking ahead is recommended. You are there on Saturday 13 February.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Saturday 13 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      },
+      {
+        "title": "The Harwood Arms",
+        "why": "Bookings open 90 days ahead, so a table for Sunday 14 February is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/"
       }
     ],
     "hotels": [
@@ -235,10 +241,10 @@
         "priceNote": "About £150"
       },
       {
-        "name": "Wilde Aparthotels London Paddington",
-        "area": "Paddington",
-        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/h70033061.Hotel-Information",
-        "priceNote": "mid-range price band"
+        "name": "Zedwell Underground Hotel Park Lane",
+        "area": "Mayfair",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho3951567264/zedwell-underground-hotel-park-lane/",
+        "priceNote": "£90–£207 a Cocoon 2"
       }
     ],
     "tips": [
@@ -248,7 +254,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:17.870Z",
+    "generatedAt": "2026-12-06T15:02:22.706Z",
     "version": 1
   }
 }

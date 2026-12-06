@@ -24,72 +24,16 @@
         "date": "2027-01-15",
         "weekday": "Friday",
         "areas": [
-          "Soho",
-          "Covent Garden"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "attraction",
-            "slug": "berwick-street-market",
-            "title": "Berwick Street Market",
-            "area": "Soho",
-            "text": "Free entry; allow about half an hour; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "hoppers-soho",
-            "title": "Hoppers",
-            "area": "Soho",
-            "text": "Sri Lankan food in Soho. Price band £££. Nearest station: Tottenham Court Road.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "covent-garden-walk",
-            "title": "Covent Garden walk",
-            "area": "Covent Garden",
-            "text": "On foot, about two hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ],
-        "rainSwap": {
-          "slot": "morning",
-          "kind": "attraction",
-          "slug": "burlington-arcade",
-          "title": "Burlington Arcade",
-          "area": "Mayfair",
-          "text": "instead of Berwick Street Market. Free entry; allow about half an hour; open 08:00 to 19:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
-          "bookAhead": false,
-          "checkTimes": false
-        }
-      },
-      {
-        "n": 2,
-        "date": "2027-01-16",
-        "weekday": "Saturday",
-        "areas": [
-          "Hackney",
           "Shoreditch"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "broadway-market",
-            "title": "Broadway Market",
-            "area": "Hackney",
-            "text": "Free entry; allow about an hour; open 09:00 to 17:00.",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
             "bookAhead": false,
             "checkTimes": false
@@ -108,25 +52,80 @@
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "old-spitalfields-market",
-            "title": "Old Spitalfields Market",
+            "slug": "redchurch-street",
+            "title": "Redchurch Street",
             "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; open 10:00 to 18:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "text": "Specialist shops in Shoreditch. Allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-independent-streets/",
             "bookAhead": false,
-            "checkTimes": false
+            "checkTimes": true
           }
         ],
         "rainSwap": {
-          "slot": "morning",
+          "slot": "afternoon",
           "kind": "attraction",
           "slug": "brick-lane-vintage-market",
           "title": "Brick Lane Vintage Market",
           "area": "Shoreditch",
-          "text": "instead of Broadway Market. Free entry; allow about an hour; check opening times before you go.",
+          "text": "instead of Redchurch Street. Free entry; allow about an hour; check opening times before you go.",
           "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/",
           "bookAhead": false,
           "checkTimes": true
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-01-16",
+        "weekday": "Saturday",
+        "areas": [
+          "Covent Garden",
+          "Soho"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "rokit-covent-garden",
+            "title": "Rokit, Covent Garden",
+            "area": "Covent Garden",
+            "text": "Vintage shops in Covent Garden. Allow about an hour; open 10:00 to 19:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "hoppers-soho",
+            "title": "Hoppers",
+            "area": "Soho",
+            "text": "Sri Lankan food in Soho. Price band £££. Nearest station: Tottenham Court Road.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "berwick-street-market",
+            "title": "Berwick Street Market",
+            "area": "Soho",
+            "text": "Free entry; allow about half an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "waterstones-piccadilly",
+          "title": "Waterstones Piccadilly",
+          "area": "Mayfair",
+          "text": "instead of Berwick Street Market. Specialist shops in Mayfair. Allow about an hour; open 09:00 to 21:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#books-records-and-specialists/",
+          "bookAhead": false,
+          "checkTimes": false
         }
       }
     ],
@@ -139,7 +138,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T14:28:18.145Z",
+    "generatedAt": "2026-12-06T15:02:22.976Z",
     "version": 1
   }
 }

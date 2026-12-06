@@ -5,7 +5,7 @@
 import fs from "node:fs";
 
 const dir = "data/attractions";
-const parts = ["A", "B", "C"].filter((p) => fs.existsSync(`${dir}/${p}.json`));
+const parts = ["A", "B", "C", "S"].filter((p) => fs.existsSync(`${dir}/${p}.json`));
 const ovPath = `${dir}/overrides.json`;
 const overrides = fs.existsSync(ovPath) ? JSON.parse(fs.readFileSync(ovPath, "utf8")) : {};
 const aliases = overrides._aliases ?? {};   // duplicate slug -> the slug it merges into

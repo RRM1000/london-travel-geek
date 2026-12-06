@@ -88,6 +88,140 @@
     {
       "name": "22-repeat-visitor-no-interests-2-days",
       "answers": { "arrive": "2027-01-21", "depart": "2027-01-22", "interests": [], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" } }
+    },
+    {
+      "name": "23-italian-and-pubs",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-21", "interests": [ "food-markets" ], "subs": { "food-markets": [ "cuisine:italian", "pubs" ] } }
+    },
+    {
+      "name": "24-korean-street-food-markets",
+      "answers": { "budget": "shoestring", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "food-markets" ], "subs": { "food-markets": [ "cuisine:korean", "street-food", "markets" ] } }
+    },
+    {
+      "name": "25-afternoon-tea-treat",
+      "answers": { "budget": "treat", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-14", "depart": "2027-01-15", "interests": [ "food-markets" ], "subs": { "food-markets": [ "afternoon-tea" ] } }
+    },
+    {
+      "name": "26-vintage-antiques-markets",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-22", "depart": "2027-01-24", "interests": [ "shopping" ], "subs": { "shopping": [ "vintage", "antiques", "markets" ] } }
+    },
+    {
+      "name": "27-film-screenings-and-locations",
+      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-12", "depart": "2027-01-14", "interests": [ "film" ], "subs": { "film": [ "screenings", "filming-locations" ] } }
+    },
+    {
+      "name": "28-harry-potter-studio-tour",
+      "answers": { "budget": "mid", "children": "5to11", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-22", "interests": [ "harry-potter", "film" ], "subs": { "film": [ "studio-tours" ] } }
+    },
+    {
+      "name": "29-science-museums-football",
+      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-03-20", "depart": "2027-03-22", "interests": [ "museums", "sport" ], "subs": { "museums": [ "science" ], "sport": [ "football" ] } }
+    },
+    {
+      "name": "30-rugby-match-weekend",
+      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-02-19", "depart": "2027-02-21", "interests": [ "sport" ], "subs": { "sport": [ "rugby" ] } }
+    },
+    {
+      "name": "31-cricket-and-tennis-summer",
+      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-06-28", "depart": "2027-06-30", "interests": [ "sport" ], "subs": { "sport": [ "cricket", "tennis" ] } }
+    },
+    {
+      "name": "32-old-stored-film-harry-potter",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-21", "interests": [ "film-harry-potter" ] }
+    },
+    {
+      "name": "33-hard-to-book-dinners",
+      "answers": { "budget": "treat", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-12", "depart": "2027-01-14", "interests": [ "food-markets", "theatre" ] }
+    },
+    {
+      "name": "34-five-days-day-trips-no-subs",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-23", "interests": [ "day-trips" ] }
+    },
+    {
+      "name": "35-three-days-day-trips-coast",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "day-trips", "museums" ], "subs": { "day-trips": [ "coast" ] } }
+    },
+    {
+      "name": "36-five-days-two-city-day-trips",
+      "answers": { "arrive": "2027-01-19", "depart": "2027-01-23", "interests": [ "day-trips", "history-royalty" ], "dayTrips": 2, "subs": { "day-trips": [ "cities" ] }, "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" } }
+    },
+    {
+      "name": "37-three-days-three-day-trips-asked",
+      "answers": { "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "day-trips" ], "dayTrips": 3, "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" } }
+    },
+    {
+      "name": "38-shopping-luxury-department-stores",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-21", "interests": [ "shopping" ], "subs": { "shopping": [ "luxury", "department-stores" ] } }
+    },
+    {
+      "name": "39-shopping-high-street-first-timer",
+      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" }, "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "shopping", "museums" ], "subs": { "shopping": [ "high-street" ] } }
+    }
+  ],
+  "fakeShopping": [
+    {
+      "slug": "example-shopping-street",
+      "name": "Example Shopping Street",
+      "kind": "shopping",
+      "area": "mayfair",
+      "lat": 51.5154,
+      "lng": -0.1419,
+      "station": null,
+      "interests": [ "shopping"
+      ],
+      "visit_minutes": 120,
+      "price_band": "free",
+      "adult_price_gbp": null,
+      "price_note": null,
+      "free": true,
+      "children": null,
+      "hours": null,
+      "closed_days": [],
+      "closed_dates": [],
+      "seasonal": null,
+      "booking": "none",
+      "timed_entry": null,
+      "indoor": "no",
+      "headline": false,
+      "guide": "best-london-markets",
+      "operator_url": null,
+      "source_url": null,
+      "checked_on": "2026-12-06",
+      "notes": null,
+      "shop_tags": [ "high-street", "luxury"
+      ]
+    },
+    {
+      "slug": "example-department-store",
+      "name": "Example Department Store",
+      "kind": "shopping",
+      "area": "mayfair",
+      "lat": 51.5142,
+      "lng": -0.1445,
+      "station": null,
+      "interests": [ "shopping"
+      ],
+      "visit_minutes": 120,
+      "price_band": "free",
+      "adult_price_gbp": null,
+      "price_note": null,
+      "free": true,
+      "children": null,
+      "hours": { "mon": "10:00-20:00", "tue": "10:00-20:00", "wed": "10:00-20:00", "thu": "10:00-20:00", "fri": "10:00-20:00", "sat": "10:00-20:00", "sun": "12:00-18:00" },
+      "closed_days": [],
+      "closed_dates": [],
+      "seasonal": null,
+      "booking": "none",
+      "timed_entry": null,
+      "indoor": "yes",
+      "headline": false,
+      "guide": "best-london-markets",
+      "operator_url": null,
+      "source_url": null,
+      "checked_on": "2026-12-06",
+      "notes": null,
+      "shop_tags": [ "department-stores"
+      ]
     }
   ]
 }

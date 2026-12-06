@@ -123,7 +123,7 @@ function parseHours(h: any, wd: number): { open: number; close: number } | "clos
 }
 
 const openAccess = (a: any) =>
-  !a.hours && !!a.free && a.indoor === "no" && a.booking !== "required" && ["walk", "park", "landmark"].includes(a.kind);
+  !a.hours && !!a.free && a.indoor === "no" && a.booking !== "required" && ["walk", "park", "landmark", "shopping"].includes(a.kind);
 
 function closedWeekdays(a: any): number[] {
   const out = new Set<number>();
@@ -136,6 +136,7 @@ function closedWeekdays(a: any): number[] {
  *  or so seasonally that a blind pick would often fail. */
 function availability(a: any, iso: string | null): Avail {
   const seasonal: string = String(a.seasonal ?? "").toLowerCase();
+  if (seasonal.includes("selected dates")) return { ok: false, check: true, why: "selected dates only" };
   const cw = closedWeekdays(a);
   if (!iso) {
     if (cw.length >= 3) return { ok: false, check: true, why: "opens too few days to pick blind" };
@@ -220,7 +221,7 @@ export function prettyArea(slug: string): string {
 const INTEREST_LABEL: Record<string, string> = {
   museums: "museums", art: "art", science: "science", "history-royalty": "history and royalty", theatre: "theatre",
   "food-markets": "food and markets", nightlife: "nightlife", shopping: "shopping", "parks-walks": "parks and walks",
-  "film-harry-potter": "Harry Potter and film", sport: "sport", views: "views", free: "free things", family: "family days out",
+  "day-trips": "day trips", film: "film", "harry-potter": "Harry Potter", sport: "sport", views: "views", free: "free things", family: "family days out",
 };
 const BAND_RANK: Record<string, number> = { "£": 1, "££": 2, "£££": 3, "££££": 4 };
 const KIND_WORD: Record<string, string> = {
@@ -236,7 +237,7 @@ interface Cand {
   minutes: number; free: boolean; price: number | null; interests: Set<string>;
   headline: boolean; firstTimer: boolean; children: Record<string, string> | null;
   timed: boolean; booking: string; bookAhead: boolean; indoor: string;
-  raw: any; isEvent: boolean; ev?: any; dayTrip: boolean; url: string; score: number; note?: string;
+  raw: any; shop?: string[]; isEvent: boolean; ev?: any; dayTrip: boolean; url: string; score: number; note?: string;
   fixedDate?: string; eveningOnly?: boolean;
 }
 
@@ -255,6 +256,8 @@ function attractionCand(a: any): Cand | null {
   const booking = a.booking ?? "none";
   const timed = a.timed_entry === true;
   const tags = new Set<string>((a.interests ?? []).map(String));
+  if (a.kind === "shopping") tags.add("shopping");
+  if (tags.has("film-harry-potter")) { tags.add("film"); tags.add("harry-potter"); }
   const fromCentre = km(CENTRE, a);
   return {
     slug: a.slug, title: a.name, kind: a.kind === "walk" ? "walk" : "attraction",
@@ -262,7 +265,7 @@ function attractionCand(a: any): Cand | null {
     minutes: a.visit_minutes ?? 90, free: !!a.free, price: a.adult_price_gbp ?? null, interests: tags,
     headline: !!a.headline, firstTimer: tags.has("first-timer"), children: a.children ?? null,
     timed, booking, bookAhead: timed || booking === "required" || booking === "recommended",
-    indoor: a.indoor ?? "mixed", raw: a, isEvent: false, dayTrip: fromCentre > DAY_TRIP_KM,
+    indoor: a.indoor ?? "mixed", raw: a, shop: Array.isArray(a.shop_tags) ? a.shop_tags.map(String) : [], isEvent: false, dayTrip: fromCentre > DAY_TRIP_KM,
     url: a.guide ? guideUrl(a.guide) : (a.operator_url ?? SITE + "/"), score: 0, note: lastEntryOf(a.notes) ?? undefined,
   };
 }
@@ -276,9 +279,10 @@ function eventInterests(e: any): string[] {
   if (t === "seasonal") { out.add("food-markets"); out.add("shopping"); out.add("family"); }
   if (t === "festival") { out.add("nightlife"); out.add("food-markets"); }
   if (t === "concert" || t === "immersive-theatre" || t === "dining-experience") { out.add("nightlife"); out.add("theatre"); }
-  if (t === "secret-cinema") { out.add("film-harry-potter"); out.add("nightlife"); }
+  if (t === "secret-cinema") { out.add("film"); out.add("nightlife"); }
+  if (t === "film") out.add("film");
   if (t === "ceremony") out.add("history-royalty");
-  if (/harry potter|wizard/.test(n)) out.add("film-harry-potter");
+  if (/harry potter|wizard/.test(n)) out.add("harry-potter");
   if (/christmas|winter wonderland|ice rink|skate/.test(n)) out.add("family");
   return [...out];
 }
@@ -301,12 +305,62 @@ function eventMinutes(e: any): number {
 
 function bandOf(a: TripAnswers) { return a.children === "none" ? null : a.children; }
 
+// ---------------------------------------------------------------- sub-options
+// Sub-options only add weight. Each is served by data we hold; the rest are dropped (see the report).
+const SUB_SLUGS: Record<string, string[]> = {
+  "sport:football": ["emirates-stadium-tour", "stamford-bridge-stadium-tour", "craven-cottage-stadium-tour", "tottenham-hotspur-stadium-tour", "london-stadium-tour", "wembley-stadium-tour"],
+  "sport:rugby": ["twickenham-stadium-tour-and-world-rugby-museum"],
+  "sport:tennis": ["wimbledon-lawn-tennis-museum"],
+  "shopping:vintage": ["brick-lane-vintage-market"],
+  "shopping:antiques": ["camden-passage", "london-silver-vaults"],
+  "film:studio-tours": ["warner-bros-studio-tour-london"],
+  "day-trips:castles-palaces": ["blenheim-palace", "hever-castle", "leeds-castle", "warwick-castle", "windsor-castle"],
+  "day-trips:cities": ["oxford", "cambridge", "bath", "canterbury", "stratford-upon-avon", "liverpool-beatles"],
+  "day-trips:coast": ["brighton-and-the-seven-sisters", "whitstable"],
+  "day-trips:theme-parks": ["chessington-world-of-adventures", "legoland-windsor", "paultons-park", "thorpe-park"],
+  "day-trips:film": ["warner-bros-studio-tour-london"],
+};
+const SPORT_EVENT_RE: Record<string, RegExp> = {
+  football: /football|fa cup|carabao|premier league|\b(arsenal|chelsea|spurs|tottenham|west ham|fulham|crystal palace|brentford|millwall)\b/i,
+  rugby: /rugby|six nations|saracens|harlequins|twickenham/i,
+  tennis: /tennis|wimbledon|queen's|davis cup/i,
+  cricket: /cricket|test match|ashes|t20|\bodi\b|lord's|oval/i,
+};
+const subsOf = (ans: TripAnswers, k: string): string[] => ((ans.subs ?? {}) as Record<string, string[]>)[k] ?? [];
+function subBoost(c: Cand, ans: TripAnswers): number {
+  let b = 0;
+  const has = (k: Interest) => ans.interests.includes(k);
+  if (has("museums")) for (const sub of subsOf(ans, "museums")) {
+    if (sub === "art" && c.interests.has("art")) b += 1.5;
+    if (sub === "science" && c.interests.has("science")) b += 1.5;
+    if (sub === "history" && c.interests.has("history-royalty")) b += 1.5;
+  }
+  if (has("sport")) for (const sub of subsOf(ans, "sport")) {
+    if (SUB_SLUGS["sport:" + sub]?.includes(c.slug)) b += 3;
+    if (c.isEvent && SPORT_EVENT_RE[sub]?.test(c.title + " " + (c.ev?.venue_name ?? ""))) b += 3;
+  }
+  if (has("shopping")) for (const sub of subsOf(ans, "shopping")) {
+    if (sub === "markets" && c.raw?.kind === "market") b += 2;
+    if (c.shop?.includes(sub)) b += 3;
+    if (SUB_SLUGS["shopping:" + sub]?.includes(c.slug)) b += 3;
+  }
+  if (has("food-markets") && subsOf(ans, "food-markets").includes("markets") && c.raw?.kind === "market") b += 2;
+  if (has("day-trips")) for (const sub of subsOf(ans, "day-trips")) {
+    if (SUB_SLUGS["day-trips:" + sub]?.includes(c.slug)) b += 3;
+  }
+  if (has("film")) for (const sub of subsOf(ans, "film")) {
+    if (sub === "filming-locations" && c.interests.has("film") && c.raw?.kind !== "tour") b += 2;
+    if (SUB_SLUGS["film:" + sub]?.includes(c.slug)) b += 3;
+  }
+  return b;
+}
+
 const BIG_PARKS = new Set(["kew-gardens", "richmond-park", "hampstead-heath", "hyde-park", "regents-park", "green-park", "st-jamess-park", "kensington-gardens", "greenwich-park", "battersea-park"]);
 const EASY_WALKS = new Set(["hampstead-heath-primrose-hill-walk", "regents-park-marylebone-walk", "kings-cross-camden-canal-walk", "regents-canal-towpath"]);
 
 // With no interests ticked the plan is a general one: spread across these groups rather than one type.
 const GROUPS: Record<string, string> = {
-  museum: "museum", gallery: "museum", aquarium: "museum", zoo: "family",
+  museum: "museum", gallery: "museum", aquarium: "museum", zoo: "family", shopping: "market",
   landmark: "landmark", viewpoint: "landmark", church: "landmark", palace: "landmark", castle: "landmark", experience: "landmark", tour: "landmark", sport: "landmark",
   market: "market", park: "outdoors", garden: "outdoors", walk: "outdoors",
 };
@@ -315,7 +369,7 @@ const groupOf = (c: Cand) => GROUPS[c.raw?.kind] ?? "landmark";
 function scoreCand(c: Cand, ans: TripAnswers): number {
   let s = 0;
   const wanted = ans.interests;
-  const hit = (i: Interest) => (i === "free" ? c.free : c.interests.has(i));
+  const hit = (i: Interest) => (i === "free" ? c.free : i === "day-trips" ? c.dayTrip : c.interests.has(i));
   const hits = wanted.filter(hit).length;
   if (hits > 0) s += 3 + (hits - 1) * 1.2;
   else if (wanted.length > 0) s -= 1.5;
@@ -342,7 +396,8 @@ function scoreCand(c: Cand, ans: TripAnswers): number {
     if (c.minutes > 240) s -= 1;
   } else if (c.interests.has("family") && !wanted.includes("family")) s -= 1.5;
   if (wanted.includes("parks-walks") && BIG_PARKS.has(c.slug)) s += 1.5;
-  if (c.slug === "harry-potter-filming-locations-walk" && wanted.includes("film-harry-potter")) s += 2;
+  if (c.slug === "harry-potter-filming-locations-walk" && wanted.includes("harry-potter")) s += 2;
+  s += subBoost(c, ans);
   if (c.kind === "walk" && ans.children === "under5") {
     if (EASY_WALKS.has(c.slug)) s += 2;
     if (c.minutes > 180) s -= 2;
@@ -424,10 +479,21 @@ function hoursText(min: number): string {
 }
 const money = (n: number) => (Number.isInteger(n) ? `£${n}` : `£${n.toFixed(2)}`);
 
-const EVENING_TYPES = new Set(["sport", "sporting-event", "concert", "immersive-theatre", "secret-cinema", "dining-experience"]);
+const EVENING_TYPES = new Set(["sport", "sporting-event", "concert", "immersive-theatre", "secret-cinema", "dining-experience", "film"]);
+const MATCH_TYPES = new Set(["sport", "sporting-event", "concert"]);
+const SHOP_PHRASE: Record<string, string> = {
+  "high-street": "high-street shops", luxury: "luxury shopping", "department-stores": "department stores", vintage: "vintage shops",
+  malls: "a shopping centre", antiques: "antiques", specialist: "specialist shops",
+};
+function shopPhrase(tags: string[], area: string): string | null {
+  const ph = tags.map((t) => SHOP_PHRASE[t]).filter(Boolean);
+  if (!ph.length) return null;
+  const text = listWords(ph);
+  return `${text.charAt(0).toUpperCase()}${text.slice(1)} in ${area}.`;
+}
 const EVENT_WORD: Record<string, string> = {
   exhibition: "Exhibition", installation: "Installation", sport: "Match", "sporting-event": "Match", seasonal: "Seasonal event",
-  festival: "Festival", concert: "Concert", ceremony: "Ceremony", "immersive-theatre": "Immersive show",
+  film: "Screening", festival: "Festival", concert: "Concert", ceremony: "Ceremony", "immersive-theatre": "Immersive show",
   "secret-cinema": "Film event", "dining-experience": "Dining event",
 };
 
@@ -435,7 +501,10 @@ function slotText(c: Cand, o: { check: boolean; undatedClosed: string; exNote?: 
   const lead: string[] = [];
   const kindWord = KIND_WORD[c.raw?.kind];
   const nameLc = c.title.toLowerCase();
-  if (c.isEvent) {
+  const shopLead = c.raw?.kind === "shopping" ? shopPhrase(c.shop ?? [], c.area) : null;
+  if (shopLead) {
+    lead.push(shopLead);
+  } else if (c.isEvent) {
     const e = c.ev;
     lead.push(`${EVENT_WORD[e.type] ?? "Event"}${e.venue_name ? ` at ${e.venue_name}` : ""}.`);
   } else if (kindWord && !nameLc.includes(kindWord)) {
@@ -447,7 +516,7 @@ function slotText(c: Cand, o: { check: boolean; undatedClosed: string; exNote?: 
     if (e.ends_on && e.starts_on && e.starts_on !== e.ends_on) facts.push(`on until ${dayMonth(e.ends_on)} ${parseISO(e.ends_on)!.y}`);
     else if (e.starts_on) facts.push(`on ${dayMonth(e.starts_on)}`);
   } else {
-    facts.push(c.kind === "walk" ? `on foot, ${hoursText(c.minutes)}` : c.free ? `free entry; allow ${hoursText(c.minutes)}` : `allow ${hoursText(c.minutes)}`);
+    facts.push(c.kind === "walk" ? `on foot, ${hoursText(c.minutes)}` : c.free && c.raw?.kind !== "shopping" ? `free entry; allow ${hoursText(c.minutes)}` : `allow ${hoursText(c.minutes)}`);
   }
   if (o.hours) facts.push(o.hours);
   if (c.note) facts.push(c.note);
@@ -480,20 +549,30 @@ function pickFood(foods: any[], near: Pt, ans: TripAnswers, used: Set<string>, m
   const titles = dayTitles.map(normName);
   const sights = new Set(sightNames);
   let best: any = null, bestScore = -Infinity;
-  const cats = meal === "evening" ? ["bar", "pub"] : ["restaurant", "cafe", "pub"];
+  const fsubs = subsOf(ans, "food-markets");
+  const cats = meal === "evening" ? ["bar", "pub"] : ["restaurant", "cafe", "pub", ...(fsubs.includes("street-food") ? ["street_food"] : [])];
+  const cuisines = fsubs.filter((x) => x.startsWith("cuisine:")).map((x) => x.slice(8).replace(/-/g, " "));
   const budgetDeals = ans.budget === "shoestring" || ans.children !== "none";
   for (const f of foods) {
     if (used.has(f.id) || !cats.includes(f.category) || !hasPt(f)) continue;
     const fn = normName(f.name);
     if (sights.has(fn) || titles.some((t) => t.includes(fn) || fn.includes(t))) continue;
     if (!(f.article_url || f.website)) continue;
-    if (meal !== "evening" && f.category === "pub" && ans.budget === "treat") continue;
+    if (meal !== "evening" && f.category === "pub" && ans.budget === "treat" && !subsOf(ans, "food-markets").includes("pubs")) continue;
     if (ans.children !== "none" && (f.category === "bar" || (f.category === "pub" && meal === "evening"))) continue;
     const d = km(near, f);
     if (d > 2.5) continue;
     let s = bandFit(f.price_band, ans.budget) - d * 1.2 + Math.min(f.score ?? 0, 60) / 12 + (f.article_url ? 1 : 0);
     if (budgetDeals && f.deals?.length) s += ans.budget === "shoestring" ? 3 : 1;
     if (ans.interests.includes("food-markets") && f.category !== "pub") s += 0.5;
+    if (ans.interests.includes("food-markets")) {
+      if (cuisines.length) {
+        const tags = [f.cuisine, f.subcategory].filter(Boolean).flatMap((x: string) => String(x).split(",")).map((x: string) => x.trim().toLowerCase().replace(/[-_]/g, " "));
+        if (cuisines.some((c) => tags.includes(c))) s += 4.5;
+      }
+      if (fsubs.includes("pubs") && f.category === "pub") s += 3;
+      if (fsubs.includes("street-food") && f.category === "street_food") s += 3;
+    }
     if (s > bestScore) { bestScore = s; best = f; }
   }
   return best;
@@ -531,11 +610,27 @@ function dealLine(f: any, ans: TripAnswers, iso: string | null, meal: string): s
   return `${offer}${/^free$/i.test(price) ? "" : `: ${price}`}${when ? ` (${when})` : ""}.`;
 }
 
+/** When a hard-to-book restaurant opens its tables, from places.attributes bookingWindow. null when there is nothing to say. */
+function bookingWhy(f: any, iso: string | null, today: string, meal: string): string | null {
+  const w = f.booking_window;
+  const req = String(f.booking_req ?? "");
+  if (!w || typeof w !== "object" || /no bookings|walk-ins only|virtual queue|can't book|cannot book/i.test(req)) return null;
+  if (meal === "dinner" && /after 6pm|after 6 pm/i.test(req)) return null;
+  const opens = String(w.opens ?? "").replace(/\.$/, "");
+  if (!opens) return null;
+  const lower = opens.charAt(0).toLowerCase() + opens.slice(1);
+  if (w.kind === "rolling" && Number(w.days) > 0 && iso) {
+    const open = addDays(iso, -Number(w.days));
+    if (open <= today) return `Bookings open ${lower}, so a table for ${longDate(iso)} is already bookable: book now.`;
+    return `Bookings open ${lower}, so book on ${longDate(open)} for ${longDate(iso)}.`;
+  }
+  return `Bookings open ${lower}.${iso ? ` Your meal is on ${longDate(iso)}.` : ""}`;
+}
 function foodSlot(f: any, meal: "lunch" | "dinner" | "evening", ans: TripAnswers, iso: string | null): Slot {
   const cuisine = f.cuisine ? String(f.cuisine) : null;
   const area = f.area ? String(f.area) : "";
-  const what = f.category === "pub" ? "pub" : f.category === "bar" ? "bar" : f.category === "cafe" ? "cafe" : "restaurant";
-  const lead = cuisine && f.category !== "pub" && f.category !== "bar"
+  const what = f.category === "pub" ? "pub" : f.category === "bar" ? "bar" : f.category === "cafe" ? "cafe" : f.category === "street_food" ? "street food" : "restaurant";
+  const lead = f.category === "street_food" ? `Street food${area ? ` in ${area}` : ""}.` : cuisine && f.category !== "pub" && f.category !== "bar"
     ? `${cuisine} ${what === "cafe" ? "cafe" : "food"}${area ? ` in ${area}` : ""}.`
     : `${what[0].toUpperCase()}${what.slice(1)}${area ? ` in ${area}` : ""}.`;
   const bits: string[] = [];
@@ -565,6 +660,30 @@ function tourFor(slug: string, tours: any[]): { title: string; url: string } | n
   return { title: String(t.title), url: `https://www.getyourguide.com/activity/-t${t.provider_id}?partner_id=${GYG_PARTNER}` };
 }
 const STUDIO_TOUR = { title: "London: Harry Potter Warner Bros Studio Tour with Transfers", url: `https://www.getyourguide.com/activity/-t31392?partner_id=${GYG_PARTNER}` };
+// One line per day trip, each taken from the guide the trip links to. A trip with no line here keeps "plus the journey".
+const GETTING_THERE: Record<string, string> = {
+  bath: "Great Western runs direct from London Paddington to Bath Spa in 1 hour 15 minutes",
+  "bicester-village": "the Chiltern train from London Marylebone takes about 56 minutes",
+  "blenheim-palace": "Chiltern from London Marylebone to Oxford Parkway, then the S7 bus",
+  "bletchley-park": "London Northwestern runs direct from London Euston to Bletchley, typically about 50 minutes",
+  "brighton-and-the-seven-sisters": "under an hour by direct train from Victoria or London Bridge to Brighton, with the Seven Sisters a bus ride further on",
+  cambridge: "the fast Great Northern train from King's Cross takes 49 minutes",
+  canterbury: "Southeastern's high-speed line from St Pancras reaches Canterbury West in 54 to 58 minutes",
+  "chessington-world-of-adventures": "train from London Waterloo to Chessington South, 36 minutes, then a 10-minute walk",
+  "hever-castle": "Southern from London Bridge or Victoria to Hever station, then about a mile on foot",
+  "leeds-castle": "Southeastern from London Victoria to Bearsted or Hollingbourne in 70 to 75 minutes, then a 5-minute taxi",
+  "legoland-windsor": "train from Paddington to Windsor & Eton Central changing at Slough, 28 to 38 minutes, then the 702 or 703 bus",
+  "liverpool-beatles": "Avanti West Coast from London Euston to Liverpool Lime Street takes just over two hours",
+  oxford: "train from Paddington takes 55 minutes",
+  "paultons-park": "direct train from Waterloo to Southampton Central, about 1 hour 20 minutes on the fastest trains, then the X7 bus",
+  rye: "no direct train: Southeastern high-speed from St Pancras to Ashford, then the Marshlink line",
+  "stratford-upon-avon": "Chiltern from London Marylebone with a change at Leamington Spa",
+  "thorpe-park": "train from London Waterloo to Staines, 34 to 38 minutes, then the 950 bus",
+  "warwick-castle": "Chiltern runs direct from London Marylebone to Warwick, then a 15-minute walk",
+  whitstable: "the fastest trains from London St Pancras take around 1 hour 15 minutes",
+  "warner-bros-studio-tour-london": "train from London Euston to Watford Junction, 18 to 21 minutes, then the free shuttle bus",
+};
+
 function dayTripTour(c: Cand, tours: any[]): { title: string; url: string } | null {
   const direct = tourFor(c.slug, tours);
   if (direct) return direct;
@@ -642,7 +761,11 @@ function listWords(xs: string[]): string {
 const CHILD_LABEL: Record<string, string> = { under5: "children under 5", "5to11": "children aged 5 to 11", teens: "teenagers" };
 
 export function buildPlan(answers: TripAnswers, data: PlannerData, today: string = new Date().toISOString().slice(0, 10)): Plan {
-  const ans: TripAnswers = { ...answers, interests: [...new Set(answers.interests ?? [])] };
+  // Old stored trips carry "film-harry-potter"; it means both new interests.
+  const expand = (xs: string[]) => [...new Set(xs.flatMap((i) => (i === "film-harry-potter" ? ["film", "harry-potter"] : [i])))] as Interest[];
+  const subsIn: Record<string, string[]> = { ...((answers.subs ?? {}) as Record<string, string[]>) };
+  if (subsIn["film-harry-potter"]) { subsIn.film = [...(subsIn.film ?? []), ...subsIn["film-harry-potter"]]; delete subsIn["film-harry-potter"]; }
+  const ans: TripAnswers = { ...answers, interests: expand(answers.interests ?? []), subs: subsIn as TripAnswers["subs"] };
   const { dates, n } = resolveDates(ans, today);
   const relaxed = ans.pace === "relaxed";
   const daytimeSlots = relaxed ? 2 : 3;
@@ -664,6 +787,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     if (!end) continue;
     if (tripFirst && tripLast && ((start && start > tripLast) || end < tripFirst)) continue;
     if (!dates && start && start > addDays(today, 120)) continue;
+    if (e.type === "film" && !subsOf(ans, "film").includes("screenings")) continue;
     const ints = eventInterests(e);
     if (!ints.length) continue;
     const key = normName(e.venue_name ?? "");
@@ -682,12 +806,12 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       || /required|recommended/i.test(String(e.attributes?.["Booking Required"] ?? ""));
     const c: Cand = {
       slug: `event-${e.id}`, title: String(e.name), kind: "event", areaSlug: gslug || areaSlug(e.place_area ?? ""),
-      area: prettyArea(e.place_area || (gslug.endsWith("-guide") && !/area-guide$/.test(String(guide)) ? "" : gslug) || String(e.venue_name ?? "").split(",")[0]), lat: pt.lat, lng: pt.lng, minutes: eventMinutes(e), free: false, price: null,
+      area: ((x: string) => (/[A-Zs']/.test(x) ? x : prettyArea(x)))(e.place_area || (/area-guide$/.test(String(guide)) ? gslug : "") || String(e.venue_name ?? "").split(",")[0]), lat: pt.lat, lng: pt.lng, minutes: eventMinutes(e), free: false, price: null,
       interests: new Set(ints), headline: false, firstTimer: false, children: null, timed: false, booking: bookAhead ? "recommended" : "none",
       bookAhead, indoor: "mixed", raw: { kind: "event" }, isEvent: true, ev: e, dayTrip: false,
       url: guide ? (e.attributes?.guide ? guideUrl(String(guide)) : guideUrl(String(guide))) : (e.url || `${SITE}/whats-on/`), score: 0,
     };
-    if (EVENING_TYPES.has(e.type)) { c.eveningOnly = true; if (single) c.fixedDate = start; fixedEvents.push(c); } else eventPool.push(c);
+    if (EVENING_TYPES.has(e.type) && !((e.type === "sport" || e.type === "sporting-event") && !single)) { c.eveningOnly = true; if (single) c.fixedDate = start; fixedEvents.push(c); } else eventPool.push(c);
   }
 
   // Exhibitions raise the sight they are in when they match the reader's interests.
@@ -722,16 +846,39 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const used = new Set<string>();
   const dayIso = (i: number) => (dates ? dates[i] : null);
   const tripDays = Array.from({ length: n }, (_, i) => i);
-  let dayTripDay = -1; let dayTripPick: Cand | null = null;
-  const dayTripAllowed = n >= 3 && (n >= 4 || !ans.firstVisit || interestSet.has("film-harry-potter"));
+  const dayTripsWanted = interestSet.has("day-trips");
+  const requested = ([0, 1, 2, 3].includes(Number(ans.dayTrips)) ? Number(ans.dayTrips) : 0);
+  const dayTripPlan = new Map<number, Cand>();
+  let dayTripNote: string | null = null;
+  // A given count is planned exactly (capped so a London day remains). Otherwise the old rules, at most one.
+  const dayTripAllowed = requested > 0 ? n >= 2 : dayTripsWanted ? n >= 2 : n >= 3 && (n >= 4 || !ans.firstVisit || interestSet.has("harry-potter") || subsOf(ans, "film").includes("studio-tours"));
+  const kindGroup = (c: Cand) => Object.keys(SUB_SLUGS).filter((k) => k.startsWith("day-trips:") && SUB_SLUGS[k].includes(c.slug) && k !== "day-trips:film").map((k) => k.slice(10))[0] ?? "other";
   if (dayTripAllowed) {
-    const dts = pool.filter((c) => c.dayTrip && c.score >= 4.5).sort((a, b) => b.score - a.score || a.slug.localeCompare(b.slug));
-    const prefer = n >= 4 ? Math.floor(n / 2) : 1;
-    const order = [...tripDays].sort((x, y) => Math.abs(x - prefer) - Math.abs(y - prefer));
-    search: for (const c of dts) for (const i of order) {
-      const av = availC(c, dayIso(i));
-      if (av.ok) { dayTripDay = i; dayTripPick = c; break search; }
+    // Ranked by sub-options and interests (both in the score), spread across kinds when there is more than one.
+    const dts = pool.filter((c) => c.dayTrip && (requested > 0 || dayTripsWanted || c.score >= 4.5)).sort((x, y) => y.score - x.score || x.slug.localeCompare(y.slug));
+    const matchDates = new Set(fixedEvents.filter((c) => MATCH_TYPES.has(c.ev.type) && c.fixedDate && c.score > 1).map((c) => c.fixedDate));
+    const wantCount = requested > 0 ? Math.min(requested, n - 1) : 1;
+    const chosenGroups: string[] = [];
+    for (let k = 0; k < wantCount; k++) {
+      const prefer = wantCount === 1 ? (n >= 4 ? Math.floor(n / 2) : 1) : Math.min(n - 2, Math.max(1, Math.round(((k + 1) * n) / (wantCount + 1)) - 1));
+      const order = [...tripDays].sort((x, y) => Math.abs(x - prefer) - Math.abs(y - prefer) || x - y);
+      const ranked = dts
+        .filter((c) => ![...dayTripPlan.values()].some((p) => p.slug === c.slug))
+        .map((c) => ({ c, v: c.score - 3 * chosenGroups.filter((g) => g === kindGroup(c)).length }))
+        .sort((x, y) => y.v - x.v || x.c.slug.localeCompare(y.c.slug));
+      search: for (const { c } of ranked) {
+        for (const i of order) {
+          if (dayTripPlan.has(i) || dayTripPlan.has(i - 1) || dayTripPlan.has(i + 1)) continue;   // never on consecutive days
+          if (dates && matchDates.has(dates[i])) continue;
+          if (availC(c, dayIso(i)).ok) { dayTripPlan.set(i, c); chosenGroups.push(kindGroup(c)); break search; }
+        }
+      }
     }
+  }
+  if (requested > 0 && dayTripPlan.size < requested) {
+    const word = ["no", "One", "Two", "Three"][requested];
+    const got = dayTripPlan.size;
+    dayTripNote = `${word} day trip${requested === 1 ? "" : "s"} didn't fit ${NUM_WORDS[n] ?? n} day${n === 1 ? "" : "s"} with these dates; we planned ${got === 0 ? "none, so every day is in London" : NUM_WORDS[got]}.`;
   }
 
   const londonPool = pool.filter((c) => !c.dayTrip);
@@ -739,6 +886,13 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const days: PlanDay[] = [];
   const usedForHotels: Cand[] = [];
   const foodUsed = new Set<string>();
+  const foodBook = new Map<string, string>();
+  const mkFood = (f: any, meal: "lunch" | "dinner", a: TripAnswers, iso: string | null): Slot => {
+    const slot = foodSlot(f, meal, a, iso);
+    const why = bookingWhy(f, iso, today, meal);
+    if (why) { slot.bookAhead = true; foodBook.set(slot.slug + "@" + (iso ?? meal), why); slot.text = slot.text.replace(" Book ahead for dinner.", ""); }
+    return slot;
+  };
   const bookNow: Plan["bookNow"] = [];
   const bookSeen = new Set<string>();
   let showNights = 0;
@@ -753,13 +907,14 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     const areas: string[] = [];
 
     // ---- a day trip takes the whole day
-    if (i === dayTripDay && dayTripPick) {
-      const c = dayTripPick;
+    if (dayTripPlan.has(i)) {
+      const c = dayTripPlan.get(i)!;
       used.add(c.slug);
       const av = availC(c, iso);
       const tour = dayTripTour(c, data.tours ?? []);
       const note = null as string | null;
-      const facts = [`Allow ${hoursText(c.minutes)} on site plus the journey`];
+      const how = GETTING_THERE[c.slug];
+      const facts = [how ? `Allow ${hoursText(c.minutes)} on site; getting there: ${how}` : `Allow ${hoursText(c.minutes)} on site plus the journey`];
       if (c.raw.timed_entry === true) facts.push("book a timed slot"); else if (c.booking === "required") facts.push("booking is required"); else if (c.booking === "recommended") facts.push("book ahead");
       if (!c.free && c.price) facts.push(`adults ${money(c.price)}`);
       if (av.check) facts.push("check opening times before you go");
@@ -776,8 +931,8 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     }
 
     // ---- a fixed-date event (a match, a one-night concert) is the main event of its day
-    const todays = iso ? fixedEvents.filter((c) => c.score > 1 && !used.has(c.slug) && availC(c, iso).ok).sort((a, b) => (b.fixedDate === iso ? 1 : 0) - (a.fixedDate === iso ? 1 : 0) || b.score - a.score || a.slug.localeCompare(b.slug)) : [];
-    const matchCand = todays.length && todays[0].fixedDate === iso ? todays[0] : null;
+    const todays = iso ? fixedEvents.filter((c) => c.score > 1 && !used.has(c.slug) && availC(c, iso).ok).sort((a, b) => (MATCH_TYPES.has(b.ev.type) && b.fixedDate === iso ? 1 : 0) - (MATCH_TYPES.has(a.ev.type) && a.fixedDate === iso ? 1 : 0) || b.score - a.score || a.slug.localeCompare(b.slug)) : [];
+    const matchCand = todays.length && todays[0].fixedDate === iso && MATCH_TYPES.has(todays[0].ev.type) ? todays[0] : null;
     const dayLimit = matchCand ? 1 : daytimeSlots;
 
     // ---- an anchored set of daytime picks
@@ -813,8 +968,10 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
           if (picks.length > 0 && !clustered(picks, x)) continue;
           if (matchCand && km(matchCand, x.c) > 9) continue;
           const sameKind = picks.some((p) => p.c.raw?.kind && p.c.raw.kind === x.c.raw?.kind);
+          const shopBoost = interestSet.has("shopping") && (x.c.raw?.kind === "shopping" || (x.c.shop?.length ?? 0) > 0)
+            ? (picks.some((p) => p.c.raw?.kind === "shopping") ? (x.c.raw?.kind === "shopping" ? -1.5 : 0) : 3.5) : 0;
           const mix = noInterests ? (picks.some((p) => groupOf(p.c) === groupOf(x.c)) ? 1.5 : 0) + 0.5 * (groupCount[groupOf(x.c)] ?? 0) : 0;
-          const v = x.c.score - mix - (sameKind ? 1.2 : 0) - (matchCand ? km(matchCand, x.c) * 0.4 : 0) + (picks.length === 0 ? scarcity(x.c) + (x.c.bookAhead ? 0.6 : 0) : 0) - d * (picks.length ? 1.1 : 1) + (x.av.check ? -0.4 : 0.2);
+          const v = x.c.score + shopBoost - mix - (sameKind ? 1.8 : 0) - (matchCand ? km(matchCand, x.c) * 0.4 : 0) + (picks.length === 0 ? scarcity(x.c) + (x.c.bookAhead ? 0.6 : 0) : 0) - d * (picks.length ? 1.1 : 1) + (x.av.check ? -0.4 : 0.2);
           if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && x.c.slug < best.c.slug)) { bestV = v; best = x; }
         }
         if (!best) break;
@@ -939,11 +1096,11 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     const after = slots.filter((s) => s.slot === "afternoon");
     if (meal === "lunch") {
       final.push(...morning);
-      if (f) { foodUsed.add(f.id); final.push(foodSlot(f, "lunch", ans, iso)); }
+      if (f) { foodUsed.add(f.id); final.push(mkFood(f, "lunch", ans, iso)); }
       final.push(...after);
     } else {
       final.push(...morning, ...after);
-      if (f) { foodUsed.add(f.id); final.push(foodSlot(f, "dinner", ans, iso)); }
+      if (f) { foodUsed.add(f.id); final.push(mkFood(f, "dinner", ans, iso)); }
       if (evening) final.push(evening);
     }
     if (meal === "lunch" && evening) final.push(evening);
@@ -1013,6 +1170,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       url: "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets",
     });
   }
+  if (dayTripNote) tips.push({ title: "Day trips", text: dayTripNote, url: `${SITE}/articles/day-trips-from-london/` });
   if (anyOutdoor) {
     tips.push({
       title: "If it rains",
@@ -1024,15 +1182,17 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   // --- book-now list: timed and required first, then the rest, each once
   const rank = (s: Slot, d: PlanDay) => {
     const a = (data.attractions ?? []).find((x: any) => x.slug === s.slug);
-    return (a?.timed_entry === true ? 0 : a?.booking === "required" ? 1 : s.kind === "event" ? 2 : 3) * 100 + d.n;
+    return (a?.timed_entry === true ? 0 : a?.booking === "required" ? 1 : s.kind === "event" ? 2 : s.kind === "food" ? 4 : 3) * 100 + d.n;
   };
   const cand: { s: Slot; d: PlanDay }[] = [];
-  for (const d of days) for (const s of d.slots) if (s.bookAhead && s.kind !== "food") cand.push({ s, d });
+  for (const d of days) for (const s of d.slots) if (s.bookAhead && (s.kind !== "food" || foodBook.has(s.slug + "@" + (d.date ?? s.slot)))) cand.push({ s, d });
   cand.sort((x, y) => rank(x.s, x.d) - rank(y.s, y.d));
   for (const { s, d } of cand) {
     if (bookSeen.has(s.slug)) continue;
     bookSeen.add(s.slug);
     const a = (data.attractions ?? []).find((x: any) => x.slug === s.slug);
+    const fwhy = s.kind === "food" ? foodBook.get(s.slug + "@" + (d.date ?? s.slot)) : undefined;
+    if (fwhy) { bookNow.push({ title: s.title, why: fwhy, url: s.url }); continue; }
     const why = a?.timed_entry === true ? "Entry is by timed ticket" : a?.booking === "required" ? "Booking is required" : s.kind === "event" ? "Tickets are needed" : "Booking ahead is recommended";
     bookNow.push({ title: s.title, why: d.date ? `${why}. You are there on ${longDate(d.date)}.` : `${why}. It is on day ${d.n}.`, url: s.url });
   }

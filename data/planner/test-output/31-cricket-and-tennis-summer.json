@@ -1,0 +1,218 @@
+{
+  "answers": {
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    },
+    "arrive": "2027-06-28",
+    "depart": "2027-06-30",
+    "interests": [
+      "sport"
+    ],
+    "subs": {
+      "sport": [
+        "cricket",
+        "tennis"
+      ]
+    }
+  },
+  "plan": {
+    "title": "Three days in London, 28 to 30 June 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport. Book the sights in the Book now list first.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-06-28",
+        "weekday": "Monday",
+        "areas": [
+          "Wimbledon"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "wimbledon-lawn-tennis-museum",
+            "title": "Wimbledon Lawn Tennis Museum",
+            "area": "Wimbledon",
+            "text": "Allow about two hours; book ahead; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/wimbledon-tickets-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "dalchini",
+            "title": "Dalchini",
+            "area": "Wimbledon",
+            "text": "Indian food in Wimbledon. Price band ££. Nearest station: Wimbledon Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fusion-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-06-29",
+        "weekday": "Tuesday",
+        "areas": [
+          "Fulham",
+          "West Brompton"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "craven-cottage-stadium-tour",
+            "title": "Craven Cottage stadium tour",
+            "area": "Fulham",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "harwood-arms",
+            "title": "The Harwood Arms",
+            "area": "Fulham",
+            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "brompton-cemetery",
+            "title": "Brompton Cemetery",
+            "area": "West Brompton",
+            "text": "A park in West Brompton. Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-places-autumn-leaves-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "stamford-bridge-stadium-tour",
+            "title": "Stamford Bridge stadium tour",
+            "area": "Fulham",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "carlyles-house",
+          "title": "Carlyle's House",
+          "area": "Chelsea",
+          "text": "instead of Brompton Cemetery. A museum in Chelsea. Allow about an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 3,
+        "date": "2027-06-30",
+        "weekday": "Wednesday",
+        "areas": [
+          "Lord's",
+          "St John's Wood"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "event",
+            "slug": "event-10772",
+            "title": "England v Australia, second Ashes Test",
+            "area": "Lord's",
+            "text": "Match at Lord's. On until 4 July 2027; book ahead; check the start time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "tsiakkos-and-charcoal",
+            "title": "Tsiakkos & Charcoal",
+            "area": "Maida Vale",
+            "text": "Greek food in Maida Vale. Price band ££. Nearest station: Westbourne Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "abbey-road-crossing",
+            "title": "Abbey Road crossing",
+            "area": "St John's Wood",
+            "text": "Free entry; allow about half an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/beatles-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "alfies-antique-market",
+          "title": "Alfies Antique Market",
+          "area": "Marylebone",
+          "text": "instead of Abbey Road crossing. Antiques and vintage shops in Marylebone. Allow about 90 minutes; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#alfies-antique-market-marylebone/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Craven Cottage stadium tour",
+        "why": "Entry is by timed ticket. You are there on Tuesday 29 June.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "Stamford Bridge stadium tour",
+        "why": "Entry is by timed ticket. You are there on Tuesday 29 June.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "England v Australia, second Ashes Test",
+        "why": "Tickets are needed. You are there on Wednesday 30 June.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/"
+      },
+      {
+        "title": "Wimbledon Lawn Tennis Museum",
+        "why": "Booking ahead is recommended. You are there on Monday 28 June.",
+        "url": "https://www.londontravelgeek.co.uk/articles/wimbledon-tickets-guide/"
+      },
+      {
+        "title": "The Harwood Arms",
+        "why": "Bookings open 90 days ahead, so book on Wednesday 31 March for Tuesday 29 June.",
+        "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-06T15:02:23.280Z",
+    "version": 1
+  }
+}
