@@ -45,6 +45,8 @@ London rewards planning in the right order. The flight and the room decide most 
 > - **Money:** contactless almost everywhere, but carry **£20–£40** in cash. Always pay in pounds. [Money →](/articles/money-in-london/)
 > - **What's free:** the British Museum, the Natural History Museum, the V&A, the National Gallery and Tate Modern. [Free things to do →](/articles/free-things-to-do-london/)
 
+> 🗺️ **Want a plan for your own dates?** [Our free trip planner](/plan-my-trip/) builds a day-by-day itinerary from your dates, interests, budget and children, leaves out anything shut on your days, and emails it to you.
+
 ## When to go
 
 May, June and September are the best all-round months: average highs of 18–22°C and no school summer holidays. July and August are the warmest and sunniest, and the busiest, with Wimbledon, Pride and Notting Hill Carnival in the same ten weeks. November to February is quieter and cheaper but dark, with under 8 hours of daylight in December. December makes up for it with [Winter Wonderland](/articles/hyde-park-winter-wonderland/), the [Christmas markets](/articles/christmas-markets-london/) and the [lights](/articles/christmas-lights-walk-london/).

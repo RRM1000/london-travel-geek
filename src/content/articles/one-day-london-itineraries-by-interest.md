@@ -34,6 +34,8 @@ These thirteen plans do the second. **Each is grouped tightly enough that you ba
 
 > 💡 **The Short Version:** **First-timers** walk Westminster to the South Bank. **Theatre** stays in Covent Garden all day. **Museums** pick one district, never two. **Families** do one museum and a park. **Food** follows the markets. **Low-walking** uses the river, which is flat and level-boarding. And seven more below, including a day that costs nothing, a day that never goes outside, and a day built entirely around Sunday.
 
+> 🗺️ **Want a plan for your own dates?** [Our free trip planner](/plan-my-trip/) builds a day-by-day itinerary from your dates, interests, budget and children, leaves out anything shut on your days, and emails it to you.
+
 ## Which day is yours
 
 | If you want | Go to | Roughly |

@@ -186,6 +186,7 @@ export const londonSite: SiteConfig = {
         // to every planning step. The London Pass link made way to keep eight;
         // the travel guide links to it.
         { label: "Start here: London travel guide", href: "/articles/london-travel-guide/" },
+        { label: "Free trip planner", href: "/plan-my-trip/" },
         { label: "How many days you need", href: "/articles/london-itineraries-by-days-and-interests/" },
         { label: "One day — plans by interest", href: "/articles/one-day-london-itineraries-by-interest/" },
         { label: "Three days in London", href: "/articles/three-days-in-london-itinerary/" },
@@ -193,7 +194,6 @@ export const londonSite: SiteConfig = {
         // Up the list since it lost its home page tile to food deals.
         { label: "Travel SIM & eSIM", href: "/topics/travel-sim-cards/" },
         { label: "London on a budget", href: "/articles/london-on-a-budget/" },
-        { label: "All planning guides", href: "/topics/plan-your-trip/" },
       ],
       // Four, like every other rail. Fares and the Underground how-to are both
       // one click on from the guide that leads this list, and the airport run
@@ -222,6 +222,7 @@ export const londonSite: SiteConfig = {
   footerNavigation: [
     { label: "About", href: "/#about" },
     { label: "All guides", href: "/guides/" },
+    { label: "Plan my trip", href: "/plan-my-trip/" },
     { label: "Privacy", href: "/privacy/" },
     { label: "RSS Feed", href: "/rss.xml" },
   ],

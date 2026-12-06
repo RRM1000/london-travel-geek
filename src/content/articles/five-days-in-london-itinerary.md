@@ -33,6 +33,8 @@ Walking times are [TfL's](https://tfl.gov.uk/plan-a-journey/), which run slower 
 
 > 💡 **The Short Version:** **Day 1** Westminster and the West End — the Abbey (£32, shut to sightseers on Sundays) and the Churchill War Rooms (£34, timed entry only). **Day 2** the Tower (£38) on an afternoon slot, Tower Bridge, then the City and a free view from Sky Garden or Horizon 22. **Day 3** the South Bank end to end, Borough Market to the London Eye. **Day 4** Greenwich by river — £11.40 by contactless, 56 to 60 minutes from Westminster. **Day 5** one district and nothing else — a free museum morning and the neighbourhood around it, or a market day in the east.
 
+> 🗺️ **Want a plan for your own dates?** [Our free trip planner](/plan-my-trip/) builds a day-by-day itinerary from your dates, interests, budget and children, leaves out anything shut on your days, and emails it to you.
+
 ## Book these before you leave
 
 | Book | How far ahead | What it costs, and why it sells out |

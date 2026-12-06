@@ -35,6 +35,8 @@ This plan groups by geography. Days 1 and 2 are walkable end to end. Every walki
 
 > 💡 **The Short Version:** **Day 1** is Westminster and the West End on foot — the Abbey (£32, and shut to sightseers on Sundays), the Churchill War Rooms (£34, timed entry), St James's Park, Buckingham Palace and the free National Gallery, ending at a show or in Soho. **Day 2** is the Tower (£38, allow two to three hours) then the South Bank as one continuous river walk to the London Eye. **Day 3** is one free museum district — South Kensington or Bloomsbury, never both. Book the Tower, the Abbey, the War Rooms and any show before you fly.
 
+> 🗺️ **Want a plan for your own dates?** [Our free trip planner](/plan-my-trip/) builds a day-by-day itinerary from your dates, interests, budget and children, leaves out anything shut on your days, and emails it to you.
+
 ## Book these before you leave
 
 | Book | How far ahead | What it costs, and why it sells out |

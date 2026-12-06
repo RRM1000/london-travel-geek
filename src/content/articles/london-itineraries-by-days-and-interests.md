@@ -31,6 +31,8 @@ A London itinerary works when it groups nearby places together and leaves room f
 
 > 💡 **The Short Version:** **Four days** for a first visit — three covers the landmarks, the fourth stops it being a checklist. **Two ticketed sights a day is the ceiling**; Historic Royal Palaces asks you to allow three hours at the Tower alone. **One booking needs a diary entry**: Ceremony of the Keys tickets go at 13:00 on the first working day of the month before. **A day costs £36–£54 without a paid attraction and £65–£92 with one**, on top of your room. And **Westminster Abbey is quietest before midday while the Tower is quieter after it**, so the Abbey goes first.
 
+> 🗺️ **Want a plan for your own dates?** [Our free trip planner](/plan-my-trip/) builds a day-by-day itinerary from your dates, interests, budget and children, leaves out anything shut on your days, and emails it to you.
+
 ---
 
 ## How many days does London actually need?
