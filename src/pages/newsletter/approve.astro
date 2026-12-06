@@ -1,0 +1,104 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+// Where the editor's "Approve and send" link lands. A GET here only reads the draft; the button's POST approves it,
+// because mail scanners open every link in an email. The token in the address is the only secret, and an edition
+// can be approved once. The public function is mailer-approve (deployed without a JWT, like the newsletter function).
+const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/mailer-approve";
+---
+
+<BaseLayout title="Approve an email" description="Review and approve a London Travel Geek edition." noindex>
+  <article class="legal container">
+    <p class="eyebrow">London Travel Geek</p>
+    <h1 id="ap-title">Approve this email?</h1>
+    <p id="ap-body">Loading the draft.</p>
+    <form id="ap-form" hidden>
+      <p><strong id="ap-subject"></strong></p>
+      <p id="ap-meta"></p>
+      <p><label for="ap-intro">Intro. Edit it here before you approve; the rest of the email is as in your preview.</label></p>
+      <p><textarea id="ap-intro" rows="6" maxlength="1500"></textarea></p>
+      <p><button type="submit" id="ap-go" class="ap-button">Approve and send</button></p>
+    </form>
+    <p><a href="/">Back to London Travel Geek</a></p>
+  </article>
+
+  <script is:inline define:vars={{ ENDPOINT }}>
+    const t = new URLSearchParams(location.search).get("t") || "";
+    const $ = (id) => document.getElementById(id);
+    const title = $("ap-title"), body = $("ap-body"), form = $("ap-form"), btn = $("ap-go");
+    const gone = (heading, text) => { title.textContent = heading; body.textContent = text; body.hidden = false; form.hidden = true; };
+    const expired = () => gone("That link has expired", "We couldn't match that link. Use the link in the most recent review email.");
+    const kinds = { weekend: "This weekend in London", "on-sale": "On sale this week" };
+
+    async function load() {
+      if (!/^[a-f0-9]{64}$/.test(t)) return expired();
+      try {
+        const r = await fetch(ENDPOINT + "?t=" + encodeURIComponent(t));
+        if (!r.ok) return expired();
+        const d = await r.json();
+        if (d.status !== "draft") {
+          return gone(d.status === "sent" ? "Already sent" : "Already approved",
+            d.status === "sent" ? "This edition has gone out to everyone on the list." : "This edition is approved and is being sent. A link works once.");
+        }
+        body.hidden = true;
+        $("ap-subject").textContent = d.subject;
+        $("ap-meta").textContent = (kinds[d.kind] || d.kind) + ", week of " + d.weekOf + ". It goes to " + d.recipients + " confirmed " + (d.recipients === 1 ? "subscriber" : "subscribers") + ".";
+        $("ap-intro").value = d.intro;
+        form.hidden = false;
+      } catch {
+        body.textContent = "That didn't load. Check your connection and reload the page.";
+      }
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      btn.disabled = true;
+      try {
+        const r = await fetch(ENDPOINT + "?t=" + encodeURIComponent(t), {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ intro: $("ap-intro").value }),
+        });
+        if (r.status === 409) return gone("Already approved", "This edition was approved already. A link works once.");
+        if (!r.ok) throw new Error(String(r.status));
+        gone("Approved", "The edition is on its way. Up to 250 emails go out at once; if the list is larger, the rest follow on the next daily run.");
+      } catch {
+        btn.disabled = false;
+        body.hidden = false;
+        body.textContent = "That didn't go through. Check your connection and press the button again.";
+      }
+    });
+    load();
+  </script>
+</BaseLayout>
+
+<style>
+  .ap-button {
+    padding: 0.6rem 1.1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--chrome);
+    color: var(--chrome-text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ap-button:hover,
+  .ap-button:focus-visible {
+    background: var(--accent);
+    color: var(--surface);
+  }
+  .ap-button:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  #ap-intro {
+    width: 100%;
+    font: inherit;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--muted);
+    border-radius: 6px;
+    background: var(--surface);
+    color: inherit;
+  }
+</style>
