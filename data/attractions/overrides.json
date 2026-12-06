@@ -1,0 +1,597 @@
+{
+  "_aliases": {
+    "london-museum-smithfield": "london-museum",
+    "battersea-power-station-chimney-lift": "lift-109-battersea-power-station",
+    "changing-of-the-guard-buckingham-palace": "changing-of-the-guard",
+    "changing-the-guard-buckingham-palace": "changing-of-the-guard",
+    "leake-street-tunnel": "leake-street-arches",
+    "london-stadium-tours": "london-stadium-tour",
+    "platform-9-three-quarters": "platform-9-and-three-quarters",
+    "v-and-a-south-kensington": "v-and-a",
+    "hampstead-heath-to-primrose-hill-walk": "hampstead-heath-primrose-hill-walk",
+    "uber-boat-by-thames-clippers": "thames-clippers",
+    "painted-hall-old-royal-naval-college": "old-royal-naval-college",
+    "the-beatles-story": "liverpool-beatles"
+  },
+  "amsterdam": null,
+  "paris": null,
+  "bruges": null,
+  "brussels": null,
+  "disneyland-paris": null,
+  "edinburgh": null,
+  "royal-observatory-greenwich": null,
+  "british-museum": {
+    "hours": {
+      "mon": "10:00-17:00",
+      "tue": "10:00-17:00",
+      "wed": "10:00-17:00",
+      "thu": "10:00-17:00",
+      "fri": "10:00-20:30",
+      "sat": "10:00-17:00",
+      "sun": "10:00-17:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "24-26 December"
+    ],
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0,
+    "booking": "recommended",
+    "source_url": "https://www.britishmuseum.org/visit",
+    "checked_on": "2026-12-06"
+  },
+  "hampton-court-palace": {
+    "hours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "10:00-16:30",
+      "thu": "10:00-16:30",
+      "fri": "10:00-16:30",
+      "sat": "10:00-16:30",
+      "sun": "10:00-16:30"
+    },
+    "closed_days": [
+      "Monday",
+      "Tuesday"
+    ],
+    "adult_price_gbp": 33,
+    "price_band": "£££",
+    "price_note": "adult, excluding donation",
+    "booking": "recommended",
+    "notes": "Winter hours: last admission 2 hours before closing. Magic Garden closed in winter.",
+    "source_url": "https://www.hrp.org.uk/hampton-court-palace/visit/",
+    "checked_on": "2026-12-06"
+  },
+  "kensington-palace": {
+    "hours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "10:00-16:00",
+      "thu": "10:00-16:00",
+      "fri": "10:00-16:00",
+      "sat": "10:00-16:00",
+      "sun": "10:00-16:00"
+    },
+    "closed_days": [
+      "Monday",
+      "Tuesday"
+    ],
+    "adult_price_gbp": 16,
+    "price_band": "££",
+    "price_note": "adult, from, excluding donation",
+    "booking": "recommended",
+    "notes": "Last entry 15:00. The Queen's State Apartments are closed until spring 2027 and the King's Gallery is closed for roof repairs.",
+    "source_url": "https://www.hrp.org.uk/kensington-palace/visit/",
+    "checked_on": "2026-12-06"
+  },
+  "kew-gardens": {
+    "hours": {
+      "mon": "10:00-15:15",
+      "tue": "10:00-15:15",
+      "wed": "10:00-15:15",
+      "thu": "10:00-15:15",
+      "fri": "10:00-15:15",
+      "sat": "10:00-15:15",
+      "sun": "10:00-15:15"
+    },
+    "closed_days": [],
+    "adult_price_gbp": 17,
+    "price_band": "££",
+    "price_note": "adult online, standard price outside peak",
+    "booking": "recommended",
+    "notes": "Winter hours, last entry 14:30.",
+    "source_url": "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets",
+    "checked_on": "2026-12-06"
+  },
+  "london-eye": {
+    "hours": null,
+    "closed_dates": [
+      "25 December",
+      "throughout January (annual maintenance)"
+    ],
+    "seasonal": "closed throughout January for annual maintenance",
+    "notes": "10:00-20:30 at weekends, school and bank holidays and May to September; shorter on winter weekdays. Entry stops 30-45 minutes before closing.",
+    "source_url": "https://www.londoneye.com/plan-your-visit/before-you-visit/opening-hours/",
+    "checked_on": "2026-12-06"
+  },
+  "the-view-from-the-shard": {
+    "hours": {
+      "mon": "closed",
+      "tue": "closed",
+      "wed": "10:00-18:00",
+      "thu": "10:00-18:00",
+      "fri": "10:00-18:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-18:00"
+    },
+    "closed_days": [
+      "Monday",
+      "Tuesday"
+    ],
+    "notes": "January 2027 hours. Monday and Tuesday closures apply in January.",
+    "source_url": "https://www.theviewfromtheshard.com/opening-times/",
+    "checked_on": "2026-12-06"
+  },
+  "houses-of-parliament-tour": {
+    "hours": {
+      "mon": null,
+      "tue": null,
+      "wed": null,
+      "thu": null,
+      "fri": null,
+      "sat": "tours",
+      "sun": null
+    },
+    "closed_days": [
+      "Sunday"
+    ],
+    "adult_price_gbp": 31,
+    "price_band": "£££",
+    "price_note": "self-guided audio tour, booked ahead; guided tour from £40",
+    "booking": "recommended",
+    "notes": "Tours run on Saturdays all year, and Monday to Saturday during parliamentary recess.",
+    "source_url": "https://www.parliament.uk/visiting/visiting-and-tours/",
+    "checked_on": "2026-12-06"
+  },
+  "buckingham-palace-state-rooms": {
+    "seasonal": "open 8 July to 26 September 2027",
+    "adult_price_gbp": 35,
+    "price_band": "£££",
+    "price_note": "adult, booked in advance (summer 2027)",
+    "booking": "recommended",
+    "notes": "Outside the summer opening the only way in is an Exclusive Guided Tour on selected dates.",
+    "source_url": "https://www.rct.uk/visit/buckingham-palace",
+    "checked_on": "2026-12-06"
+  },
+  "tower-bridge-exhibition": {
+    "hours": {
+      "mon": "09:30-18:00",
+      "tue": "09:30-18:00",
+      "wed": "09:30-18:00",
+      "thu": "09:30-18:00",
+      "fri": "09:30-18:00",
+      "sat": "09:30-18:00",
+      "sun": "09:30-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "24-26 December"
+    ],
+    "notes": "Last entry 17:00.",
+    "source_url": "https://www.towerbridge.org.uk/plan-your-visit",
+    "checked_on": "2026-12-06"
+  },
+  "london-zoo": {
+    "hours": {
+      "mon": "10:00-16:00",
+      "tue": "10:00-16:00",
+      "wed": "10:00-16:00",
+      "thu": "10:00-16:00",
+      "fri": "10:00-16:00",
+      "sat": "10:00-16:00",
+      "sun": "10:00-16:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "25 December"
+    ],
+    "notes": "24 October 2026 to 12 February 2027 hours; last entry 15:00.",
+    "booking": "recommended",
+    "source_url": "https://www.londonzoo.org/plan-your-visit/opening-times",
+    "checked_on": "2026-12-06"
+  },
+  "imperial-war-museum-london": {
+    "hours": {
+      "mon": "10:00-18:00",
+      "tue": "10:00-18:00",
+      "wed": "10:00-18:00",
+      "thu": "10:00-18:00",
+      "fri": "10:00-18:00",
+      "sat": "10:00-18:00",
+      "sun": "10:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "24-26 December"
+    ],
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0,
+    "booking": "none",
+    "source_url": "https://www.iwm.org.uk/visits/iwm-london",
+    "checked_on": "2026-12-06"
+  },
+  "london-transport-museum": {
+    "hours": {
+      "mon": "10:00-18:00",
+      "tue": "10:00-18:00",
+      "wed": "10:00-18:00",
+      "thu": "10:00-18:00",
+      "fri": "10:00-18:00",
+      "sat": "10:00-18:00",
+      "sun": "10:00-18:00"
+    },
+    "closed_days": [],
+    "notes": "Last entry 17:00. Open 362 days a year.",
+    "source_url": "https://www.ltmuseum.co.uk/visit",
+    "checked_on": "2026-12-06"
+  },
+  "postal-museum-mail-rail": {
+    "hours": {
+      "mon": "closed",
+      "tue": "10:00-17:00",
+      "wed": "10:00-17:00",
+      "thu": "10:00-17:00",
+      "fri": "10:00-17:00",
+      "sat": "10:00-17:00",
+      "sun": "10:00-17:00"
+    },
+    "closed_days": [
+      "Monday"
+    ],
+    "closed_dates": [
+      "24-26 December"
+    ],
+    "notes": "Last Mail Rail ride 16:00.",
+    "source_url": "https://www.postalmuseum.org/visit-us/",
+    "checked_on": "2026-12-06"
+  },
+  "westminster-abbey": {
+    "closed_days": [
+      "Sunday"
+    ],
+    "adult_price_gbp": 32,
+    "price_band": "£££",
+    "price_note": "adult",
+    "notes": "Sunday is for worship only. Last entry 15:30 on weekdays and 15:00 on Saturday.",
+    "source_url": "https://www.westminster-abbey.org/visit-us/opening-times-and-prices",
+    "checked_on": "2026-12-06"
+  },
+  "chelsea-physic-garden": {
+    "hours": {
+      "mon": "11:00-16:00",
+      "tue": "11:00-16:00",
+      "wed": "11:00-16:00",
+      "thu": "11:00-16:00",
+      "fri": "11:00-16:00",
+      "sat": null,
+      "sun": "11:00-16:00"
+    },
+    "closed_days": [],
+    "adult_price_gbp": 10,
+    "price_band": "£",
+    "price_note": "adult without donation; £11 with",
+    "booking": "recommended",
+    "notes": "Last entry 30 minutes before closing.",
+    "source_url": "https://www.chelseaphysicgarden.co.uk/visit/opening-times-and-tickets/",
+    "checked_on": "2026-12-06"
+  },
+  "cartoon-museum": {
+    "hours": {
+      "mon": "closed",
+      "tue": "10:30-17:30",
+      "wed": "10:30-17:30",
+      "thu": "10:30-17:30",
+      "fri": "10:30-17:30",
+      "sat": "10:30-17:30",
+      "sun": "12:00-16:00"
+    },
+    "closed_days": [
+      "Monday"
+    ],
+    "closed_dates": [
+      "21 December 2026 to 13 January 2027"
+    ],
+    "seasonal": null,
+    "adult_price_gbp": 12,
+    "price_band": "£",
+    "price_note": "adult annual pass",
+    "free": false,
+    "booking": "none",
+    "notes": "Open to 20:00 on the last Thursday of the month. Under-18s free.",
+    "source_url": "https://www.cartoonmuseum.org/visit-us",
+    "checked_on": "2026-12-06"
+  },
+  "borough-market": {
+    "hours": {
+      "mon": "closed",
+      "tue": "10:00-17:00",
+      "wed": "10:00-17:00",
+      "thu": "10:00-17:00",
+      "fri": "10:00-17:00",
+      "sat": "09:00-17:00",
+      "sun": "10:00-16:00"
+    },
+    "closed_days": [
+      "Monday"
+    ],
+    "closed_dates": [
+      "25-27 December",
+      "1 January"
+    ],
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0,
+    "booking": "none",
+    "notes": "Open on Mondays through December. Busiest on Saturday afternoons.",
+    "guide": "borough-market-tours",
+    "source_url": "https://boroughmarket.org.uk/",
+    "checked_on": "2026-12-06"
+  },
+  "shakespeares-globe": {
+    "adult_price_gbp": 31,
+    "price_band": "£££",
+    "price_note": "guided tour, adult, includes £3 booking fee; under-16s £14",
+    "booking": "required",
+    "timed_entry": true,
+    "visit_minutes": 90,
+    "notes": "Guided tours run daily at set times around performances.",
+    "source_url": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/",
+    "checked_on": "2026-12-06"
+  },
+  "stonehenge": {
+    "hours": {
+      "mon": "09:30-17:00",
+      "tue": "09:30-17:00",
+      "wed": "09:30-17:00",
+      "thu": "09:30-17:00",
+      "fri": "09:30-17:00",
+      "sat": "09:30-17:00",
+      "sun": "09:30-17:00"
+    },
+    "adult_price_gbp": 27.03,
+    "price_band": "££",
+    "price_note": "adult, booked online by midnight the day before, without donation; £31.80 on the day",
+    "booking": "recommended",
+    "timed_entry": false,
+    "notes": "Tickets are valid all day.",
+    "source_url": "https://www.english-heritage.org.uk/visit/places/stonehenge/prices-and-opening-times/",
+    "checked_on": "2026-12-06"
+  },
+  "windsor-castle": {
+    "adult_price_gbp": 32,
+    "price_band": "£££",
+    "price_note": "adult, booked in advance (2026 price; 2027 up to £1 more); £36 on the day",
+    "booking": "recommended",
+    "source_url": "https://www.rct.uk/visit/windsor-castle",
+    "checked_on": "2026-12-06"
+  },
+  "madame-tussauds-london": {
+    "adult_price_gbp": 27,
+    "price_band": "££",
+    "price_note": "adult, from, booked online",
+    "booking": "recommended",
+    "timed_entry": true,
+    "notes": "Last entry two hours before closing. The Spirit of London ride is closed 4 to 15 January 2027.",
+    "source_url": "https://www.madametussauds.com/london/",
+    "checked_on": "2026-12-06"
+  },
+  "battersea-power-station": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "berwick-street-market": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "billingsgate-market": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "brick-lane-vintage-market": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "burlington-arcade": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "camden-passage": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "chapel-market": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "chinatown": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "coal-drops-yard": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "covent-garden-piazza": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "cross-bones-graveyard": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "crossrail-place-roof-garden": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "hays-galleria": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "island-gardens": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "king-henrys-mound": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "little-venice": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "london-silver-vaults": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "peckham-rye-park": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "petticoat-lane-market": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "southbank-centre-book-market": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "st-katharine-docks": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "victoria-park": {
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0
+  },
+  "london-museum-docklands": {
+    "hours": {
+      "mon": "10:00-17:00",
+      "tue": "10:00-17:00",
+      "wed": "10:00-17:00",
+      "thu": "10:00-17:00",
+      "fri": "10:00-17:00",
+      "sat": "10:00-17:00",
+      "sun": "10:00-17:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "24-26 December"
+    ],
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0,
+    "source_url": "https://www.londonmuseum.org.uk/visit/",
+    "checked_on": "2026-12-06"
+  },
+  "london-museum": {
+    "hours": {
+      "mon": "10:00-18:00",
+      "tue": "10:00-18:00",
+      "wed": "10:00-18:00",
+      "thu": "10:00-18:00",
+      "fri": "10:00-23:00",
+      "sat": "10:00-23:00",
+      "sun": "10:00-18:00"
+    },
+    "closed_days": [],
+    "closed_dates": [
+      "24-26 December"
+    ],
+    "source_url": "https://www.londonmuseum.org.uk/visit/",
+    "checked_on": "2026-12-06",
+    "free": true,
+    "price_band": "free",
+    "adult_price_gbp": 0,
+    "booking": "recommended",
+    "price_note": "free general admission ticket, booked online"
+  },
+  "horniman-museum": {
+    "hours": {
+      "mon": "10:00-17:30",
+      "tue": "10:00-17:30",
+      "wed": "10:00-17:30",
+      "thu": "10:00-17:30",
+      "fri": "10:00-17:30",
+      "sat": "10:00-17:30",
+      "sun": "10:00-17:30"
+    },
+    "notes": "Butterfly House 10:30-16:00. Gardens open from 07:15 (08:00 on Sundays).",
+    "source_url": "https://www.horniman.ac.uk/",
+    "checked_on": "2026-12-06"
+  },
+  "dulwich-picture-gallery": {
+    "hours": {
+      "mon": "closed",
+      "tue": "09:30-17:00",
+      "wed": "09:30-17:00",
+      "thu": "09:30-17:00",
+      "fri": "09:30-17:00",
+      "sat": "09:30-17:00",
+      "sun": "09:30-17:00"
+    },
+    "closed_days": [
+      "Monday"
+    ],
+    "adult_price_gbp": 10,
+    "price_band": "£",
+    "price_note": "collection ticket with donation; exhibition tickets from £16",
+    "booking": "recommended",
+    "notes": "Also open on Monday 4 and 11 January 2027, and until 19:00 on 7, 8, 9 and 15 January. Under-18s free.",
+    "source_url": "https://www.dulwichpicturegallery.org.uk/visit-us/",
+    "checked_on": "2026-12-06"
+  },
+  "sea-life-london-aquarium": {
+    "adult_price_gbp": 28,
+    "price_band": "££",
+    "price_note": "adult, from, booked online",
+    "booking": "recommended",
+    "timed_entry": true,
+    "notes": "Hours vary by date; last entry an hour before closing.",
+    "source_url": "https://www.visitsealife.com/london/",
+    "checked_on": "2026-12-06"
+  },
+  "london-dungeon": {
+    "adult_price_gbp": 27,
+    "price_band": "££",
+    "price_note": "adult, from, booked online",
+    "booking": "recommended",
+    "timed_entry": true,
+    "notes": "Hours vary by date.",
+    "source_url": "https://www.thedungeons.com/london/",
+    "checked_on": "2026-12-06"
+  }
+}
