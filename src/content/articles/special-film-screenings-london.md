@@ -33,10 +33,10 @@ faq:
 
 > 💡 **The Short Version.**
 > - **Biggest picture:** [The Odyssey in 70mm](#the-odyssey-in-70mm-prince-charles-cinema) at the Prince Charles on seven dates from 15 to 31 January, and [2001: A Space Odyssey in 70mm](#2001-a-space-odyssey-in-70mm-prince-charles-cinema) on 3, 8 and 9 January.
-> - **Q&As:** the [London Short Film Festival](#london-short-film-festival-22-to-31-january) runs from 22 to 31 January with filmmaker Q&As at BFI Southbank, the Garden Cinema, the Rio and the ICA, and the Garden has a [director Q&A](#broken-vein-with-a-live-q-a-garden-cinema) on 22 January.
+> - **Q&As:** the [London Short Film Festival](#london-short-film-festival-22-to-31-january) runs from 22 to 31 January with filmmaker Q&As at BFI Southbank, the Garden Cinema, the Rio and the ICA, and the Garden has a [director Q&A](#broken-vein-with-a-live-q-a-garden-cinema) on 22 January. BFI Southbank has [Ildikó Enyedi](#silent-friend-preview-with-director-ildiko-enyedi-bfi-southbank) on 5 January and [script supervisor Angela Allen](#angela-allen-the-woman-who-saw-everything-with-angela-allen-bfi-southbank) on 14 January.
 > - **A season:** [David Cronenberg](#david-cronenberg-mind-body-reality-bfi-southbank-and-bfi-imax) at BFI Southbank from 1 January, with *Videodrome* and *The Fly* on the BFI IMAX screen and a live podcast recording on 13 January.
 > - **All-night:** two [marathons](#sing-alongs-and-all-nighters) at the Prince Charles on Saturday 30 January, plus the Rocky Horror sing-along on 29 January.
-> - **Live music:** Buster Keaton's [The General](#the-general-with-live-music-barbican) at the Barbican on 31 January, with a live electronic score. The Royal Albert Hall's [films with a live orchestra](#films-in-concert-royal-albert-hall) run until 31 December, then return on 29 March.
+> - **Live music:** Hitchcock's [The Lodger](#the-lodger-on-35mm-with-live-piano-bfi-southbank) with live piano at BFI Southbank on 17 January, and Buster Keaton's [The General](#the-general-with-live-music-barbican) at the Barbican on 31 January, with a live electronic score. The Royal Albert Hall's [films with a live orchestra](#films-in-concert-royal-albert-hall) run until 31 December, then return on 29 March.
 > - **Book early:** BFI and Barbican members book before everyone else. The Prince Charles lets anyone book anything in its programme now.
 
 *Dates, times and prices are each cinema's or festival's own, as at 5 December 2026. This is the January 2027 edition; the February edition replaces it.*
@@ -46,12 +46,20 @@ faq:
 | If you are near… | Screenings | When |
 | --- | --- | --- |
 | **Leicester Square** | Prince Charles Cinema: 70mm, 35mm, sing-alongs, marathons | Throughout January |
-| **Waterloo & South Bank** | BFI Southbank: David Cronenberg season, a live podcast recording, London Short Film Festival Q&As; BFI IMAX: Cronenberg on the big screen | From 1 January |
+| **Waterloo & South Bank** | BFI Southbank: director Q&As and previews, The Lodger with live piano, the Cronenberg and Merle Oberon seasons, London Short Film Festival Q&As; BFI IMAX: Cronenberg on the big screen | From 1 January |
 | **Holborn & Covent Garden** | Garden Cinema: Broken Vein Q&A, festival Q&As | 22 and 24 January |
 | **Barbican & Moorgate** | Barbican Cinema 1: silent film with live music, a panel screening, the Planets with film | 23 and 31 January |
 | **Dalston** | Rio Cinema: festival late-night shorts with Q&As | 24 to 30 January |
 | **The Mall** | ICA: Pascale Bodet season | 3 to 24 January |
 | **South Kensington** | Royal Albert Hall: films with a live orchestra | 12 and 28 to 31 December, then 29 March |
+
+## Still in December at BFI Southbank
+
+- **Dune in Conversation, Friday 11 December at 6.15pm.** Denis Villeneuve, Timothée Chalamet, Hans Zimmer and producers Mary Parent, Tanya Lapointe and Cale Boyter talk about the series and show a first look at *Dune: Part Three*. 75 minutes; £35, concessions £30. Tickets go on sale on Monday 7 December at 11am to BFI Patrons, 12pm to Members and 4pm to everyone else, two per person during priority booking.
+- **Paper Tiger preview with director James Gray, Monday 7 December at 8.30pm.** Adam Driver and Miles Teller as brothers drawn into a job for the Russian mob in 1980s New York. £17, concessions £14. Few seats are left.
+- **Far North on 35mm with director Asif Kapadia, Sunday 13 December at 3pm.** His 2007 Arctic drama with Michelle Yeoh and Sean Bean. Few seats are left.
+
+Richard Curtis's *Love Actually* Q&A on 15 December has sold out.
 
 ## 70mm and 35mm
 
@@ -75,7 +83,27 @@ A 70mm print uses film about twice the width of the usual 35mm. The Prince Charl
 
 ## Q&As and introductions
 
-BFI and Barbican members book first for these, and most festival Q&As are with the filmmakers.
+BFI and Barbican members book first for these, and most festival Q&As are with the filmmakers. BFI Southbank lists every preview, talk and Q&A on its [previews and events page](https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=events&BOparam::WScontent::loadArticle::context_id=); these are the January ones worth crossing London for.
+
+### Silent Friend preview with director Ildikó Enyedi, BFI Southbank
+
+**Tony Leung and Léa Seydoux star as scientists in three stories set in 1908, 1972 and 2020, all around one ginkgo tree in a German university's grounds.** Tuesday 5 January at 5.40pm, ahead of its release, with a Q&A with Enyedi afterwards. The film runs 147 minutes and was shot on digital, 16mm and 35mm. Tickets are £17, concessions £14, and BFI Members pay £2.50 less. **Decider:** a long film plus the Q&A, so allow over three hours.
+
+### Angela Allen: The Woman Who Saw Everything, with Angela Allen, BFI Southbank
+
+**A preview of David Thompson's documentary about the script supervisor who kept continuity on more than 100 films, from The Third Man and The African Queen to The Dirty Dozen, with Allen herself on stage afterwards.** Thursday 14 January at 6.15pm (80 minutes before the Q&A). **Decider:** a single screening.
+
+### All of a Sudden preview, BFI Southbank
+
+**Ryusuke Hamaguchi's new film, about a French care home director and a Japanese theatre director; Virginie Efira and Tao Okamoto shared Best Actress at Cannes for it.** Sunday 24 January at 2pm, ahead of its release. It runs 196 minutes, in French and Japanese with English subtitles. Tickets are £17, concessions £14. **Decider:** the 2pm start, with the film finishing after 5pm.
+
+### Mark Kermode Live in 3D, BFI Southbank
+
+**The critic's monthly live show in NFT1: an evening of reviews of new and upcoming releases, film news and audience questions, with surprise guests from the film industry.** The January show is on Monday 11 January at 6.30pm, and it has sold out, as has the 14 December show. Tickets are £22.50, concessions £19.50, and BFI Members pay £2.50 less. Dates are on the [BFI's Kermode page](https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=kermode-live-jan-2027). **Decider:** the December show sold out during Members' priority booking, so for the next date, BFI membership (from £44) is the way in.
+
+### Woman with a Movie Camera Summit, BFI Southbank
+
+**A day of more than 20 talks, Q&As, panels and workshops with women and non-binary filmmakers and creatives, from 11am on Saturday 30 January.** A summit pass costs £18, concessions £15, and £6 for 25 and Unders. The same evening the strand previews *Everytime*, Germany's entry for the 2027 Academy Awards. **Decider:** one pass covers the whole day.
 
 ### Broken Vein with a live Q&A, Garden Cinema
 
@@ -123,6 +151,10 @@ The Prince Charles's sing-along price is £16 for members and £18.50 for non-me
 
 ## Live music with film
 
+### The Lodger on 35mm with live piano, BFI Southbank
+
+**Hitchcock's 1927 silent thriller, his first classic suspense film, from a restored 35mm print with Cyrus Gabrysch at the piano.** Sunday 17 January at 3.15pm, introduced by Bryony Dixon, the BFI National Archive's silent film curator, as part of a season marking the film's centenary. Ivor Novello plays a lodger suspected of being a Ripper-style killer in fog-bound London. 92 minutes. **Decider:** the one show with both the intro and live accompaniment.
+
 ### The General with live music, Barbican
 
 **Buster Keaton's 1926 Civil War train chase, with a live electronic score by Haiku Salut.** Sunday 31 January at 3pm in Cinema 1 (75 minutes). Tickets are £17 including a £1.50 fee, or £12.40 for Barbican members, with student, unwaged and over-65 tickets at £16. It is part of MimeLondon 2027. The Barbican is a 7-minute walk from Barbican station, and Moorgate or Farringdon are the step-free options. **Decider:** members pay no booking fee.
@@ -139,7 +171,11 @@ The Prince Charles's sing-along price is £16 for members and £18.50 for non-me
 
 ### David Cronenberg: Mind, Body, Reality, BFI Southbank and BFI IMAX
 
-**More than 20 of Cronenberg's films from 1 January to 16 March 2027, with January given to his "mutated identities" and "diseased realities".** That means *The Brood*, *Shivers*, *Dead Ringers*, *Naked Lunch*, *Spider*, *Cosmopolis*, *Videodrome*, *eXistenZ* and *Crimes of the Future* at BFI Southbank, and *Crash*, *The Fly*, *Videodrome* and *Dead Ringers* on BFI IMAX's screen at Waterloo, the biggest in the UK. The events around it: the horror podcast *The Evolution of Horror* records live on Wednesday 13 January, with host Mike Muncer, director Prano Bailey-Bond, make-up and effects artist Dan Martin and critic Jamie Graham; a Cronenberg Sip and Paint on Thursday 21 January, paint and a drink included; and a free introductory talk on Monday 11 January for BFI 25 and Under members. Details are on the [BFI's season announcement](https://www.bfi.org.uk/news/major-new-david-cronenberg-season-announced-bfi). BFI Southbank is a short walk from Waterloo. **Decider:** the talk and the podcast recording are one-off events, and BFI Members book before general sale.
+**More than 20 of Cronenberg's films from 1 January to 16 March 2027, with January given to his "mutated identities" and "diseased realities".** That means *The Brood*, *Shivers*, *Dead Ringers*, *Naked Lunch*, *Spider*, *Cosmopolis*, *Videodrome*, *eXistenZ* and *Crimes of the Future* at BFI Southbank, and *Crash*, *The Fly*, *Videodrome* and *Dead Ringers* on BFI IMAX's screen at Waterloo, the biggest in the UK. The events around it: the horror podcast *The Evolution of Horror* records live on Wednesday 13 January, with host Mike Muncer, director Prano Bailey-Bond, make-up and effects artist Dan Martin and critic Jamie Graham; a Cronenberg Sip and Paint on Thursday 21 January, paint and a drink included; and a free introductory talk on Monday 11 January for BFI 25 and Under members. Details are on the [BFI's season announcement](https://www.bfi.org.uk/news/major-new-david-cronenberg-season-announced-bfi). BFI Southbank is a short walk from Waterloo. **Decider:** the talk and the podcast recording are one-off events, and BFI Members book before general sale. The pick of the screenings is *Videodrome* in its director's cut on Wednesday 13 January at 8.45pm, introduced by season curator Mike Muncer straight after his podcast recording.
+
+### Merle Oberon, BFI Southbank
+
+**A season on the Hollywood star whom her biographer Mayukh Sen calls Hollywood's first South Asian star, with Sen introducing several screenings.** *Wuthering Heights* (1939), with Oberon as Cathy opposite Laurence Olivier, on Sunday 10 January at 3pm. Sen gives an illustrated talk, *Love, Queenie*, followed by a discussion with filmmaker Michelle Williams Gamaker and a book signing, on Tuesday 12 January at 6.15pm; tickets are £6.50. **Decider:** the talk is booked in person at the box office or by phone on 020 7928 3232, not online.
 
 ### Pascale Bodet, ICA
 
