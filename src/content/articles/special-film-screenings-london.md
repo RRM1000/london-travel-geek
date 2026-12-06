@@ -36,7 +36,7 @@ faq:
 > - **Q&As:** the [London Short Film Festival](#london-short-film-festival-22-to-31-january) runs from 22 to 31 January with filmmaker Q&As at BFI Southbank, the Garden Cinema, the Rio and the ICA, and the Garden has a [director Q&A](#broken-vein-with-a-live-q-a-garden-cinema) on 22 January.
 > - **A season:** [David Cronenberg](#david-cronenberg-mind-body-reality-bfi-southbank-and-bfi-imax) at BFI Southbank from 1 January, with *Videodrome* and *The Fly* on the BFI IMAX screen and a live podcast recording on 13 January.
 > - **All-night:** two [marathons](#sing-alongs-and-all-nighters) at the Prince Charles on Saturday 30 January, plus the Rocky Horror sing-along on 29 January.
-> - **Live music:** Buster Keaton's [The General](#the-general-with-live-music-barbican) at the Barbican on 31 January, with a live electronic score.
+> - **Live music:** Buster Keaton's [The General](#the-general-with-live-music-barbican) at the Barbican on 31 January, with a live electronic score. The Royal Albert Hall's [films with a live orchestra](#films-in-concert-royal-albert-hall) run until 31 December, then return on 29 March.
 > - **Book early:** BFI and Barbican members book before everyone else. The Prince Charles lets anyone book anything in its programme now.
 
 *Dates, times and prices are each cinema's or festival's own, as at 5 December 2026. This is the January 2027 edition; the February edition replaces it.*
@@ -51,6 +51,7 @@ faq:
 | **Barbican & Moorgate** | Barbican Cinema 1: silent film with live music, a panel screening, the Planets with film | 23 and 31 January |
 | **Dalston** | Rio Cinema: festival late-night shorts with Q&As | 24 to 30 January |
 | **The Mall** | ICA: Pascale Bodet season | 3 to 24 January |
+| **South Kensington** | Royal Albert Hall: films with a live orchestra | 12 and 28 to 31 December, then 29 March |
 
 ## 70mm and 35mm
 
@@ -129,6 +130,10 @@ The Prince Charles's sing-along price is £16 for members and £18.50 for non-me
 ### Symphonic Cinema: The Planets, Barbican
 
 **The London Symphony Orchestra plays Holst's *The Planets* while film-maker Lucas van Woerkum shapes his new film *LOSS* in real time among the musicians.** Two concerts on Sunday 31 January, each about an hour, conducted by Matteo dal Maso. The film stars Emma Thompson and Greg Wise, and this is its UK premiere. Tickets from £19. **Decider:** two performances on the one day, so there is a choice of time.
+
+### Films in Concert, Royal Albert Hall
+
+**The whole film on a big screen above the stage, with an orchestra playing the score live and the dialogue subtitled.** The Hall's Christmas run finishes before January: *Home Alone 2: Lost in New York* on Saturday 12 December (2.30pm and 7.30pm), *How to Train Your Dragon 2* on Monday 28 December (3pm and 7.30pm), *Pirates of the Caribbean: The Curse of the Black Pearl* with the Academy of St Martin in the Fields on Tuesday 29 December, *Casino Royale* on Wednesday 30 December and *La La Land* on New Year's Eve, all three at 1pm and 6pm. The Royal Philharmonic Concert Orchestra plays the rest. There are none in January or February. The next is *Wallace & Gromit: Vengeance Most Fowl* on Monday 29 March 2027 (2pm and 7pm), then the London Symphony Orchestra plays the original *Star Wars* trilogy from 29 April to 2 May. Each runs about two and a half hours with a 25-minute interval, and under-15s must come with an adult. Dates are on the Hall's [Films in Concert page](https://www.royalalberthall.com/tickets/series/films-in-concert/). The Hall is on Kensington Gore, a walk from South Kensington. **Decider:** Friends of the Hall, from £60 a year, book before general sale.
 
 ## Seasons
 
