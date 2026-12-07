@@ -89,7 +89,8 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
 
         if (plan.bookNow && plan.bookNow.length) {
           var box = el("section", "trip__book");
-          box.appendChild(el("h2", "", "Book these now"));
+          box.appendChild(el("h2", "", "Book these before you go"));
+          box.appendChild(el("p", "trip__book-note", "These sell out or need a timed ticket. Each line says when you are there, or when bookings open."));
           var ul = el("ul");
           plan.bookNow.forEach(function (b) {
             var li = el("li");

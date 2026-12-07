@@ -209,6 +209,11 @@ const CONSENT =
 
   <p class="planner__error" id="planner-error" role="alert" hidden></p>
   <button type="submit" class="button planner__submit" id="planner-submit">Email me my plan</button>
+  <div class="planner__progress" id="planner-progress" hidden>
+    <div class="planner__bar"><span id="planner-bar"></span></div>
+    <p class="planner__step" id="planner-step" role="status" aria-live="polite"></p>
+    <p class="planner__hint">This takes up to half a minute. Keep this page open.</p>
+  </div>
 </form>
 
 <div class="planner__done" id="planner-done" role="status" hidden>
@@ -360,6 +365,13 @@ const CONSENT =
 
       submit.disabled = true;
       submit.textContent = "Building your plan...";
+      var steps = ["Checking opening times for your dates", "Grouping sights that are close together", "Finding places to eat nearby", "Adding what to book ahead", "Writing your email"];
+      var prog = $("planner-progress"), bar = $("planner-bar"), step = $("planner-step"), k = 0;
+      prog.hidden = false;
+      step.textContent = steps[0] + "...";
+      bar.style.width = "0%";
+      requestAnimationFrame(function () { requestAnimationFrame(function () { bar.style.width = "92%"; }); });
+      var ticker = setInterval(function () { if (k < steps.length - 1) step.textContent = steps[++k] + "..."; }, 6000);
       try {
         var r = await fetch(form.dataset.endpoint, {
           method: "POST",
@@ -391,6 +403,8 @@ const CONSENT =
       } catch (e) {
         fail("That didn't go through. Check your connection and press the button again.");
       } finally {
+        clearInterval(ticker);
+        prog.hidden = true;
         submit.disabled = false;
         submit.textContent = "Email me my plan";
       }
@@ -586,12 +600,47 @@ const CONSENT =
   .planner__error[hidden],
   .planner[hidden],
   .planner__done[hidden],
+  .planner__progress[hidden],
   .planner__hint[hidden] {
     display: none;
   }
 
   .planner__submit {
     width: 100%;
+  }
+
+  .planner__progress {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .planner__bar {
+    height: 0.5rem;
+    border-radius: 999px;
+    background: var(--line);
+    overflow: hidden;
+  }
+
+  .planner__bar span {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--accent);
+    transition: width 30s cubic-bezier(0.2, 0.6, 0.3, 1);
+  }
+
+  .planner__step {
+    margin: 0;
+    font-weight: 650;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .planner__bar span {
+      transition: none;
+      width: 92%;
+      opacity: 0.6;
+    }
   }
 
   .planner__submit:disabled {
