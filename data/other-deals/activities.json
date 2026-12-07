@@ -13,7 +13,7 @@
     "area": "Bloomsbury",
     "endDate": null,
     "sourceUrl": "https://bloomsburybowling.com/karaoke",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Half-price sessions on Mondays, Tuesdays, and Sundays (excluding the festive period).",
     "note": null
   },
@@ -31,7 +31,7 @@
     "area": "Finsbury Park",
     "endDate": null,
     "sourceUrl": "https://rowans.co.uk/karaoke/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Mon – Fri (10.30 am – 6 pm) £28 per hour",
     "note": null
   },
@@ -49,27 +49,9 @@
     "area": "King's Cross",
     "endDate": null,
     "sourceUrl": "https://starofkings.co.uk/whats-on/open-karaoke/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Every Friday! Free Entry!",
     "note": null
-  },
-  {
-    "name": "The Old Queen's Head",
-    "category": "karaoke",
-    "site": "https://theoldqueenshead.com/",
-    "type": "off-peak",
-    "offer": "Free hire of the private karaoke room, with its own host, Sunday to Tuesday",
-    "price": "Free",
-    "days": "Sunday to Tuesday",
-    "times": null,
-    "conditions": "Room for up to 15",
-    "branches": "Islington",
-    "area": "Islington",
-    "endDate": "2026-11-30",
-    "sourceUrl": "https://theoldqueenshead.com/parties-group-bookings/",
-    "checked": "2026-11-30",
-    "quote": "Free hire Sunday to Tuesday in Oct and Nov.",
-    "note": "Runs to the end of November only."
   },
   {
     "name": "Lucky Voice",
@@ -85,7 +67,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.luckyvoice.com/student-night",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "50% off karaoke, food and selected drinks",
     "note": "The page also lists Waterloo (Tuesdays) and Islington (Thursdays), both marked closed in the site's own menu, so they are left out. Offer is paused 26 Nov – 23 Dec."
   },
@@ -103,7 +85,7 @@
     "area": "Soho",
     "endDate": null,
     "sourceUrl": "https://www.luckyvoice.com/soho-offers",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Calling all public service workers! As a thank you for all your hard work in the community, enjoy 50% off karaoke room hire on Sunday - Wednesday every week.",
     "note": null
   },
@@ -121,7 +103,7 @@
     "area": "Soho",
     "endDate": null,
     "sourceUrl": "https://www.luckyvoice.com/soho-offers",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Calling all retail workers! As a thank you for all your hard work, enjoy 50% off karaoke room hire Sunday - Tuesday every week.",
     "note": null
   },
@@ -139,7 +121,7 @@
     "area": "Soho",
     "endDate": null,
     "sourceUrl": "https://www.luckyvoice.com/soho-offers",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Live or work in Soho? Enjoy 50% off room hire every Wednesday!",
     "note": null
   },
@@ -157,7 +139,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/tenpin-tuesday/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "50% off bowling and selected drinks* every Tuesday",
     "note": "Branch list is Tenpin's London-area locations from its menu; the deal page does not exclude any."
   },
@@ -175,7 +157,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Friday Frenzy Online only 20 % off bowling, food & selected drinks",
     "note": null
   },
@@ -193,7 +175,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Escape Rooms Tuesday Deal 50 % off a game every Tuesday From only £13. 50*",
     "note": "Which London Tenpin centres have escape rooms was not checked."
   },
@@ -211,7 +193,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Escape Room Monday Deal 1 Game for 4 people every Monday From only £17. 50*",
     "note": "Which London Tenpin centres have escape rooms was not checked."
   },
@@ -229,7 +211,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Escape Room Wednesday Deal 1 Game for up to 6 people people on Wednesdays From only £75 *",
     "note": null
   },
@@ -247,7 +229,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Escape Room Student Deal 15 % off a game Mon to Fri starting From only £22. 95*",
     "note": null
   },
@@ -265,7 +247,7 @@
     "area": "Outer London",
     "endDate": null,
     "sourceUrl": "https://www.tenpin.co.uk/deals/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Escape Rooms Christmas Deal 50 % off a game over the festive season From only £13. 50*",
     "note": "No end date given on the deals page."
   },
@@ -283,7 +265,7 @@
     "area": "Stoke Newington",
     "endDate": null,
     "sourceUrl": "https://www.castle-climbing.co.uk/prices",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "**Off-peak rate is available for concessions: Monday - Friday from 8am to 5pm (excludes bank holidays).",
     "note": null
   },
@@ -301,7 +283,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.allstarlanes.co.uk/offers-events/2-games-offers-from-15",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "White City & Stratford 2 games for £15 – All day Monday & Tuesday and before 4pm Wednesday – Friday",
     "note": "Only the £25 price runs during half term. Rejected on 23 Nov for having no price; the operator page now prints the prices."
   },
@@ -319,7 +301,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.allstarlanes.co.uk/offers-events/bowling-lates",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Join us after 9pm Sunday to Thursday and enjoy a game of bowling for just £10 per person .",
     "note": null
   },
@@ -337,7 +319,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.allstarlanes.co.uk/offers-events/student-offer",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Enjoy 25% off your total bill – from bowling and karaoke to delicious food and drinks.",
     "note": null
   },
@@ -355,7 +337,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.puttshack.com/uk/uk_students/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "This offer entitles all Student card holders to buy one get one free players Monday – Wednesday.",
     "note": null
   },
@@ -373,7 +355,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.puttshack.com/uk/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Special Offer 50% Off your 2nd game! Yep, that’s right, enjoy your rematch for half price.",
     "note": "No end date or venue limits given."
   },
@@ -391,7 +373,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.puttshack.com/uk/whats-on/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Lunch, Sip & Swing Weekdays, 1–3pm: mini golf, one flatbread and a soft drink. £19.95",
     "note": "The same page lists Taco Tuesday, Wing Wednesday and Flatbread Friday, 5–9pm, at £24.50 each."
   },
@@ -409,7 +391,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.puttshack.com/uk/whats-on/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Taco Tuesday Tuesdays, 5–9pm: mini golf, one taco and a drink.* £24.50",
     "note": null
   },
@@ -427,7 +409,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://lane7.com/venue/london-camden/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "GO ALL IN. UNLIMITED PLAYTIME FROM £18",
     "note": "Homepage: \"For a limited time only, go balls deep with all of our activities from just £18pp.\" Off-peak packages on the Camden page: bowling plus one game from £13."
   },
@@ -445,7 +427,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://boombattlebar.com/uk/discounts/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "The BOOM BATTLE BAR student discount includes: – 25% off game bookings – 2-for-1 cocktails* – Save 25% on all other drinks*",
     "note": null
   },
@@ -463,7 +445,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://boombattlebar.com/uk/discounts/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Your BOOM BATTLE BAR Blue Light Discount includes: – 15% off game bookings",
     "note": null
   },
@@ -481,7 +463,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://escapehunt.com/uk/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Get 10% off Mon-Thurs bookings pre 12pm with code EHEARLYBIRD.",
     "note": null
   },
@@ -499,8 +481,26 @@
     "area": "Marylebone",
     "endDate": null,
     "sourceUrl": "https://moyagi.com/london/pricing",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "WED | SUN Early | 5PM–7PM £ 22 Late | 7PM–00AM £ 26",
+    "note": null
+  },
+  {
+    "name": "The Old Queen's Head",
+    "category": "karaoke",
+    "site": "https://theoldqueenshead.com/",
+    "type": "off-peak",
+    "offer": "First hour free in the private karaoke room on Sundays",
+    "price": "First hour free",
+    "days": "Sundays",
+    "times": null,
+    "conditions": "Room for up to 15, with its own host; book ahead",
+    "branches": "Islington",
+    "area": "Islington",
+    "endDate": null,
+    "sourceUrl": "https://theoldqueenshead.com/parties-group-bookings/",
+    "checked": "2026-12-07",
+    "quote": "Your own private karaoke room for up to 15 mates, plus your own host serving you drinks and pizza. Sundays - first hour free",
     "note": null
   }
 ]

@@ -3,7 +3,7 @@ title: "London Restaurant Deals: Set Lunch and Pre-Theatre Menus"
 seoTitle: "London Restaurant Deals 2026: Set Lunch & Pre-Theatre"
 description: "Fixed-price menus across London — set lunch, pre-theatre and early evening — from £9.95 to Michelin-starred, with prices, the days and times they run, and what the same food costs at dinner."
 publishedAt: 2026-07-20
-updatedAt: 2026-12-04
+updatedAt: 2026-12-07
 reviewBy: 2027-01-02
 sites:
   - london
@@ -84,7 +84,7 @@ Fine dining at set-lunch prices; ★ marks Michelin stars.
 
 **Brasserie Zédel** charges £16.95 for two courses in an Art Deco basement off Piccadilly Circus. It runs at dinner too, so it is a fixed price, not a lunchtime saving.
 
-**Hera in Stratford** is the cheapest sit-down lunch on this page after Franco Manca: £13.90 for two courses with sides, in a Greek restaurant by Stratford station.
+**Hera in Stratford** is the cheapest sit-down lunch on this page after Franco Manca: £13.90 for two courses with sides, in a Greek restaurant by Stratford station. It is off in December 2026, and on bank holidays and match days.
 
 **Bingham Riverhouse** in Richmond includes the wine: three courses at £40 come with a carafe of organic Vinho Verde to share between two, in a dining room over the Thames.
 

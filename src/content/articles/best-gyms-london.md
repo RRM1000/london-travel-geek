@@ -5,7 +5,7 @@ description: "London gym chains compared on monthly price, joining fee, contract
 heroImage: "../../assets/articles/best-gyms-london/uk-fitness-club.jpg"
 heroImageAlt: "UK Fitness Club's East Ham gym floor under blue light: neon chevrons across a black ceiling, a long row of cross-trainers down the right and resistance machines along the left"
 publishedAt: 2026-09-11
-updatedAt: 2026-10-26
+updatedAt: 2026-12-07
 reviewBy: 2026-11-30
 sites: [london]
 canonicalSite: london
@@ -289,10 +289,6 @@ SoulCycle trades from one studio at 3–4 Great Marlborough Street, W1F 7HH. Dig
 Join at **Brixton for £54**, take a job near **Baker Street at £120**, use the club by your office more often for two months, and Fitness First reserves the right to move your membership, and your monthly payment, onto the dearer club.
 
 Fitness First also charges a settlement fee to leave a minimum term early, defined as the total discount you received for committing, with its own worked example of £15 × 3 = £45 after three months of a twelve-month term. Free exit applies only for medical reasons, job loss, or moving more than five miles from your home club. Paying monthly costs more than the sticker price: "If you pay by monthly Direct Debit an additional charge for credit will be included in the membership fee."
-
-### The discount that ends mid-contract
-
-**Gymbox's 50% off ends after six months.** Its wording: "Get 50% off your first six months when you join. Your membership will then automatically go to the full price in **April 2027**." A Farringdon sign-up pays £54 a month for six months, then £108 for the remaining six months of a contract they cannot leave.
 
 ### "Open 24/7", except where it isn't
 

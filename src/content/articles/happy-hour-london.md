@@ -3,7 +3,7 @@ title: "Happy Hour in London: Drink and Food Deals by Area"
 seoTitle: "Happy Hour London 2026: Food and Drink Deals by Area"
 description: "London happy hours by area, with the days, times and prices as each venue lists them: £2 oysters, £5 pints, 2-for-1 cocktails and half-price dim sum, from Soho to Battersea."
 publishedAt: 2026-11-11
-updatedAt: 2026-11-22
+updatedAt: 2026-12-07
 reviewBy: 2026-12-11
 sites:
   - london
@@ -23,7 +23,7 @@ faq:
   - q: "Where can I get a happy hour deal with food as well as drinks?"
     a: "Ping Pong halves the price of drinks and dim sum on over thirty items, Kricket sells a snack and a drink for £10, and Manzi's and Rick Stein in Barnes sell oysters at £2 each."
   - q: "Are there happy hours at the weekend?"
-    a: "Yes, but fewer. Manzi's, Rick Stein, Seabird, Kricket, Hakata, Megan's, Market Halls, The Real Greek and Arcade run on Saturdays and Sundays, and Simmons keeps its 2-for-1 cocktails on Saturdays. Bread Street Kitchen, Nightjar, Sucre and Escocesa add Sundays."
+    a: "Yes, but fewer. Manzi's, Rick Stein, Seabird, Kricket, Market Halls, The Real Greek and Arcade run on Saturdays and Sundays, and Simmons keeps its 2-for-1 cocktails on Saturdays. Bread Street Kitchen, Nightjar, Sucre and Escocesa add Sundays."
 heroImage: "../../assets/articles/best-cocktail-bars-london/best-cocktail-bars-london.jpg"
 heroImageAlt: "A bartender pouring a measure of spirit into a steel jigger behind a bar, with bottles blurred in the background"
 ---
@@ -265,7 +265,7 @@ Not on Mother's Day, Father's Day or bank holidays.
 - **Deal:** Drinks from £6; cocktails and spritzes from £8
 - **Where:** Stratford · Stratford
 
-Mahou, Prosecco, house spirits and wine, or an Aperol or Hugo spritz, on the terrace and at the bar of a Greek restaurant, with mezze to go with them.
+Mahou, Prosecco, house spirits and wine, or an Aperol or Hugo spritz, on the terrace and at the bar of a Greek restaurant, with mezze to go with them. Not in the main dining room, and not in December 2026.
 
 ### [Rick Stein, Barnes](https://rickstein.com/restaurants/rick-stein-barnes/)
 
@@ -326,17 +326,6 @@ Two of the same drink. Regular beer only, not frozen, and not with percentage di
 ![Inside a Shoryu Ramen branch, with a bar counter, a taiko drum and a brick wall](../../assets/articles/best-ramen-london/shoryu-ramen.jpg)
 *Inside Shoryu Ramen.*
 
-### [Hakata Ramen + Bar](https://www.hakata.co.uk/november-happy-hour)
-
-- **When:** Monday to Friday 5–7pm; Saturday and Sunday 4–6pm
-- **Deal:** Two of the same cocktail £14; sake flight £12
-- **Where:** All branches
-
-Listed as the November 2026 happy hour. The Japanese flight is £12.25.
-
-![Customers outside the grey shopfront of Hakata Ramen + Bar on Bermondsey Street](../../assets/articles/best-ramen-london/hakata-ramen-bar.jpg)
-*Hakata Ramen + Bar on Bermondsey Street.*
-
 ### [Patty & Bun](https://www.pattyandbun.co.uk/offers)
 
 - **When:** Monday to Friday 4–7pm
@@ -358,18 +347,6 @@ No substitutions, and off on match days at Westfield Stratford.
 
 ![The Big Easy Bar-B-Q and Crabshack sign under the timber lattice roof of Crossrail Place, rising out of the dock at Canary Wharf](../../assets/articles/best-barbecue-london/big-easy-crossrail-place.jpg)
 *Big Easy at Crossrail Place, Canary Wharf.*
-
-### [Megan's](https://megans.co.uk/offers/)
-
-![A terrace with tables and string lights under an awning, looking along the Thames at dusk.](../../assets/articles/happy-hour-london/megan-s.jpg)
-
-*The terrace at Megan's, Battersea Power Station. Photo: [Pete Vieira-Manley](https://maps.google.com/maps/contrib/116979027087357683745) on Google Maps.*
-
-- **When:** Daily 5–7pm
-- **Deal:** Every cocktail £8
-- **Where:** All branches
-
-Seven days a week.
 
 ### [Simmons](https://www.simmonsbar.co.uk/event/happy-hour/)
 
@@ -429,18 +406,6 @@ You need the Hall Pass app to unlock either. The £5 pints are at Paddington, Ox
 
 ![The upper floor of Market Halls Paddington, with food counters on one side and long tables along a glass wall](../../assets/articles/best-street-food-london/market-halls-paddington.jpg)
 *Market Halls Paddington.*
-
-### [Dishoom](https://www.dishoom.com/menu/lunch-set-menu/)
-
-![A dining room with rattan chairs, patterned floor tiles and a wall of framed newspaper cuttings.](../../assets/articles/happy-hour-london/dishoom.jpg)
-
-*Inside Dishoom, Upper St Martin's Lane. Photo: [Dishoom Covent Garden](https://maps.google.com/maps/contrib/113947709142053340285) on Google Maps.*
-
-- **When:** Nightly after 9.30pm, until 30 November 2026
-- **Deal:** Dishoom Margarita, Chai Caffè Martini or Sober Negroni £5
-- **Where:** All branches
-
-The only other late deal on this page is Arcade at Tottenham Court Road, from 9pm.
 
 ### [Hard Rock Cafe](https://cafe.hardrock.com/london/)
 

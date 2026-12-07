@@ -3,7 +3,7 @@ title: "London Food Deals: 2-for-1, Percentage Off, Student Discounts and Offers
 seoTitle: "London Food Deals 2026: 2-for-1, Discounts & Offers"
 description: "Restaurant offers across London: 2-for-1 deals, percentage-off offers, student and Blue Light discounts, deals for each day of the week, BYO nights, app sign-up rewards and birthday freebies, with the days, times and conditions."
 publishedAt: 2026-11-11
-updatedAt: 2026-11-30
+updatedAt: 2026-12-07
 reviewBy: 2026-12-05
 sites:
   - london
@@ -71,7 +71,7 @@ London restaurant offers fall into a few types: two meals for the price of one, 
 
 {deals list=food-deals-london#percentage-off-deals}
 
-Black Friday restaurant and food offers are on our [Black Friday in London](/articles/black-friday-london/) page. Franco Manca's student 20% is on the [student discounts page](/articles/student-discounts-london/). Carluccio's, Homies on Donkeys, CRATE Brewery and Prezzo run theirs on a single day and are in the [day-by-day tables](#deals-by-day-of-the-week).
+Black Friday restaurant and food offers are on our [Black Friday in London](/articles/black-friday-london/) page. Franco Manca's student 20% is on the [student discounts page](/articles/student-discounts-london/). Homies on Donkeys, CRATE Brewery and Prezzo run theirs on a single day and are in the [day-by-day tables](#deals-by-day-of-the-week).
 
 ---
 

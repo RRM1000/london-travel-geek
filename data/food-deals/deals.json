@@ -1135,7 +1135,7 @@
   "branches": "Angel, Queensway, Victoria, West End",
   "endDate": null,
   "sourceUrl": "https://www.preto.co.uk/app/uploads/2026/07/Dinner-Menu-Angel.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "turn your table card to green. That's the signal for our passadores to come to you, carving a continuous selection of meats.",
   "style": "rodizio",
   "area": "Angel",
@@ -1378,13 +1378,13 @@
   "offer": "Sunday buffet, eat as much as you like.",
   "price": "£15.95 adults / £8.95 children under 12",
   "days": "Sunday",
-  "times": "12.30pm to 5pm",
+  "times": "1pm to 5pm",
   "conditions": null,
   "branches": "all",
   "endDate": null,
   "sourceUrl": "https://www.starofindialeytonstone.com/",
-  "checked": "2026-12-02",
-  "quote": "ADULT £15.95 CHILD £8.95 (UNDER 12) SUNDAY BUFFET EAT AS MUCH AS YOU LIKE 12.30-5:00pm"
+  "checked": "2026-12-07",
+  "quote": "Every Sunday 1-5pm Sunday buffet Eat as much as you like from 1pm to 5pm. Adults £15.95, children under 12 £8.95."
  },
  {
   "name": "Sushi Cafe",
@@ -1582,48 +1582,6 @@
     ]
    }
   }
- },
- {
-  "name": "ASK Italian",
-  "slug": null,
-  "site": "https://www.askitalian.co.uk/",
-  "type": "app-reward",
-  "offer": "Free Amaretto Spritz when you dine in this November, via the ASK Perks app",
-  "price": "free",
-  "days": null,
-  "times": null,
-  "conditions": "Download the ASK Perks app; dine in",
-  "branches": "all",
-  "endDate": "2026-11-30",
-  "sourceUrl": "https://www.askitalian.co.uk/",
-  "checked": "2026-11-11",
-  "quote": "Get a free Amaretto Spritz when you dine in this November. ... Download the app to get the offer.",
-  "show": {
-   "food-deals-london#a-reward-for-joining": {
-    "pos": 14,
-    "cells": [
-     "[ASK Italian](https://www.askitalian.co.uk/)",
-     "A free Amaretto Spritz",
-     "Until 30 November 2026; download the ASK Perks app; dine in. All restaurants"
-    ]
-   }
-  }
- },
- {
-  "name": "ASK Italian",
-  "slug": null,
-  "site": "https://www.askitalian.co.uk/",
-  "branches": "all",
-  "sourceUrl": "https://www.askitalian.co.uk/offers/",
-  "checked": "2026-11-30",
-  "times": null,
-  "type": "app-reward",
-  "offer": "£20 off a bill of £50 or more, Sunday to Thursday, via the ASK Perks app",
-  "price": "£20 off £50",
-  "days": "Sunday to Thursday",
-  "conditions": "ASK Perks app; minimum spend £50",
-  "endDate": "2026-12-03",
-  "quote": "Enjoy £20 off the bill when you spend £50 or more this November. It’s available to use Sunday - Thursday until 3rd December."
  },
  {
   "name": "ASK Italian",
@@ -6218,32 +6176,6 @@
   "slug": null,
   "site": "https://brasserieblanc.com/",
   "type": "day-deal",
-  "offer": "Moules Mondays: a pot of moules marinière, frites and a glass of Pionnier.",
-  "price": "£23.50",
-  "days": "Monday",
-  "times": "all day",
-  "conditions": null,
-  "branches": "Chancery Lane, Southbank, Threadneedle Street",
-  "endDate": null,
-  "sourceUrl": "https://brasserieblanc.com/brasseries/chancery-lane/",
-  "checked": "2026-11-12",
-  "quote": "Available all day, every Monday, Moules Mondays offer a stunning pot of moules marinière, crispy frites and a glass of Pionnier is waiting for you for just £23.50.",
-  "show": {
-   "food-deals-london#monday": {
-    "pos": 5,
-    "cells": [
-     "[Brasserie Blanc](https://brasserieblanc.com/brasseries/chancery-lane/)",
-     "Moules Mondays: moules marinière, frites and a glass of wine for £23.50",
-     "Chancery Lane, Southbank, Threadneedle Street"
-    ]
-   }
-  }
- },
- {
-  "name": "Brasserie Blanc",
-  "slug": null,
-  "site": "https://brasserieblanc.com/",
-  "type": "day-deal",
   "offer": "Charcuterie & Wine Night: a sharing charcuterie board with a drink pairing.",
   "price": null,
   "days": "Chancery Lane Thursday; Southbank Friday; Threadneedle Street Thursday",
@@ -6286,33 +6218,6 @@
   "sourceUrl": "https://catfordtavern.com/",
   "checked": "2026-12-02",
   "quote": "Start the week right with 50% off our entire food menu every Monday."
- },
- {
-  "name": "CRATE Brewery",
-  "slug": "crate-brewery",
-  "site": "https://www.cratebrewery.com/",
-  "type": "day-deal",
-  "offer": "£5 Margherita pizzas for Crate Perks members",
-  "price": "£5",
-  "days": "Mon–Wed",
-  "times": "12:00–16:00",
-  "conditions": "Crate Perks membership; excludes bank holidays",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.cratebrewery.com/pages/perks",
-  "checked": "2026-11-11",
-  "quote": "Ongoing £5 Margherita pizzas, Mon-Weds 12-4pm. Excludes Bank Holidays.",
-  "show": {
-   "food-deals-london#deals-that-run-on-several-weekdays": {
-    "pos": 1,
-    "cells": [
-     "[CRATE Brewery](https://www.cratebrewery.com/pages/perks)",
-     "£5 Margherita pizzas",
-     "Monday to Wednesday, noon to 4pm",
-     "Crate Perks membership; excludes bank holidays. Hackney Wick"
-    ]
-   }
-  }
  },
  {
   "name": "Crown",
@@ -6465,32 +6370,6 @@
      "£5 tacos and quesadillas, with an £8 Tommy's Margarita",
      "Monday to Friday, 3pm to 5pm",
      "King's Road, Chelsea"
-    ]
-   }
-  }
- },
- {
-  "name": "Ixchel",
-  "slug": "ixchel",
-  "site": "https://www.ixchellondon.com/",
-  "type": "day-deal",
-  "offer": "Ritual de Carne: 400g cut of grass-fed meat",
-  "price": "£45 for 400g",
-  "days": "Wed",
-  "times": "17:30–22:00",
-  "conditions": null,
-  "branches": "King's Road, Chelsea",
-  "endDate": null,
-  "sourceUrl": "https://www.ixchellondon.com/whats-on",
-  "checked": "2026-11-11",
-  "quote": "Every Wednesday ... indulging in an exclusive cut of the finest, grass fed meat from our local butcher at a £45 for 400g.",
-  "show": {
-   "food-deals-london#wednesday": {
-    "pos": 3,
-    "cells": [
-     "[Ixchel](https://www.ixchellondon.com/whats-on)",
-     "Ritual de Carne: a 400g cut of grass-fed meat for £45",
-     "5.30pm to 10pm. King's Road, Chelsea"
     ]
    }
   }
@@ -7049,32 +6928,6 @@
   "sourceUrl": "https://www.tavernonthehill.co.uk/",
   "checked": "2026-12-02",
   "quote": "burger, fries and a East London Brewing can for £16.50."
- },
- {
-  "name": "Temper",
-  "slug": null,
-  "site": "https://temperrestaurant.com/",
-  "type": "day-deal",
-  "offer": "Taco Tuesday: tacos and margaritas at a set price.",
-  "price": "£9.50 tacos, £9.50 margaritas",
-  "days": "Tuesday",
-  "times": "from 5pm",
-  "conditions": "Walk in from 5pm or book.",
-  "branches": "Soho and City",
-  "endDate": null,
-  "sourceUrl": "https://temperrestaurant.com/taco-tuesday",
-  "checked": "2026-11-12",
-  "quote": "Every Tuesday 5PM Soho & City £9.50 tacos £9.50 margaritas",
-  "show": {
-   "food-deals-london#tuesday": {
-    "pos": 6,
-    "cells": [
-     "[temper](https://temperrestaurant.com/taco-tuesday)",
-     "Taco Tuesday: £9.50 tacos and £9.50 margaritas from 5pm",
-     "Walk in or book. Soho and City"
-    ]
-   }
-  }
  },
  {
   "name": "The Avalon",
@@ -9431,32 +9284,6 @@
   "quote": "Happy hour every day, 4 to 6pm, with half-price Tommy's and frozen margaritas."
  },
  {
-  "name": "Dishoom",
-  "slug": null,
-  "site": "https://www.dishoom.com/",
-  "type": "happy-hour",
-  "offer": "Dishoom Margarita, Chai Caffè Martini or Sober Negroni for a fiver",
-  "price": "£5 per drink",
-  "days": "nightly",
-  "times": "after 21:30",
-  "conditions": null,
-  "branches": "all",
-  "endDate": "2026-11-30",
-  "sourceUrl": "https://www.dishoom.com/menu/lunch-set-menu/",
-  "checked": "2026-11-11",
-  "quote": "£5 Tipples Nightly in November — Sip the Dishoom Margarita, Chai Caffè Martini or Sober Negroni for a most agreeable fiver, every night after 9.30pm.",
-  "show": {
-   "happy-hour-london#every-happy-hour-at-a-glance": {
-    "pos": 32,
-    "cells": [
-     "**Dishoom**, All branches",
-     "Nightly after 9.30pm, until 30 November 2026",
-     "Dishoom Margarita, Chai Caffè Martini or Sober Negroni £5"
-    ]
-   }
-  }
- },
- {
   "name": "Famous Three Kings",
   "slug": null,
   "site": "https://famousthreekings.co.uk/",
@@ -9576,48 +9403,6 @@
   }
  },
  {
-  "name": "Hakata Ramen + Bar",
-  "slug": "hakata-ramen-bar",
-  "site": "https://www.hakata.co.uk/",
-  "type": "happy-hour",
-  "offer": "Any 2 of the same cocktail for £14",
-  "price": "£14 for 2 cocktails",
-  "days": "Mon–Sun",
-  "times": "Mon–Fri 17:00–19:00; Sat–Sun 16:00–18:00",
-  "conditions": "Two of the same cocktail; November Happy Hour",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.hakata.co.uk/november-happy-hour",
-  "checked": "2026-11-11",
-  "quote": "Choose any 2 of the same cocktail from the menu below for only £14.00",
-  "show": {
-   "happy-hour-london#every-happy-hour-at-a-glance": {
-    "pos": 23,
-    "cells": [
-     "**Hakata Ramen + Bar**, All branches",
-     "Monday to Friday 5–7pm; Saturday and Sunday 4–6pm",
-     "Two of the same cocktail £14; sake flight £12"
-    ]
-   }
-  }
- },
- {
-  "name": "Hakata Ramen + Bar",
-  "slug": "hakata-ramen-bar",
-  "site": "https://www.hakata.co.uk/",
-  "type": "happy-hour",
-  "offer": "KANPAI sake flight or Japanese flight",
-  "price": "£12.00 / £12.25",
-  "days": "Mon–Sun",
-  "times": "Mon–Fri 17:00–19:00; Sat–Sun 16:00–18:00",
-  "conditions": "November Happy Hour",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.hakata.co.uk/november-happy-hour",
-  "checked": "2026-11-11",
-  "quote": "sake Happy Hour! 5:00pm – 7:00pm // Monday – Friday ... KANPAI Flight only £12.00"
- },
- {
   "name": "Hard Rock Cafe",
   "slug": null,
   "site": "https://cafe.hardrock.com/london/",
@@ -9647,17 +9432,17 @@
   "slug": "hera-stratford",
   "days": "Monday to Friday",
   "times": "4pm to 7pm",
-  "conditions": null,
+  "conditions": "Terrace and bar area only, not the main dining room. Not available in December",
   "branches": "Stratford (4 Arber Way)",
   "endDate": null,
   "price": "Drinks from £6; cocktails and spritzes from £8",
-  "checked": "2026-11-22",
+  "checked": "2026-12-07",
   "name": "Hera (happy hour)",
   "site": "https://herarestaurant.co.uk",
   "type": "happy-hour",
   "offer": "Happy hour on the terrace and bar: Mahou, Prosecco, house spirits and house wine, or upgrade to a classic cocktail, Aperol Spritz or Hugo Spritz, with Greek snacks and mezze",
-  "sourceUrl": "https://herarestaurant.co.uk/whats-on/",
-  "quote": "Head to HERA’s Terrace and Bar for Happy Hour, available every Monday to Friday from 4pm until 7pm.",
+  "sourceUrl": "https://herarestaurant.co.uk/wp-content/uploads/2026/11/HERA-Happy-Hour-menu.pdf",
+  "quote": "HAPPY HOUR Monday - Friday, 4pm-7pm __ Only available at HERA's Terrace and Bar area __ Offer not available in main dining area MAHOU DRINKS Spanish pale lager __ £6",
   "show": {
    "happy-hour-london#every-happy-hour-at-a-glance": {
     "pos": 17,
@@ -10008,32 +9793,6 @@
      "**MEATliquor**, All branches",
      "Monday to Friday 4–7pm",
      "Pints and house wine £5"
-    ]
-   }
-  }
- },
- {
-  "name": "Megan's",
-  "slug": null,
-  "site": "https://megans.co.uk/",
-  "type": "happy-hour",
-  "offer": "£8 cocktails",
-  "price": "£8 per cocktail",
-  "days": "daily",
-  "times": "17:00–19:00",
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://megans.co.uk/offers/",
-  "checked": "2026-11-11",
-  "quote": "Join us for Happy Hour, every day 5-7pm to enjoy £8 for all cocktails",
-  "show": {
-   "happy-hour-london#every-happy-hour-at-a-glance": {
-    "pos": 26,
-    "cells": [
-     "**Megan's**, All branches",
-     "Daily 5–7pm",
-     "Every cocktail £8"
     ]
    }
   }
@@ -12221,22 +11980,6 @@
   "quote": "LUNCH CLUB: Burger, Pint & Fries for £14.95"
  },
  {
-  "name": "Cafe piazza",
-  "slug": null,
-  "site": "https://cafepiazza.london/",
-  "type": "meal-deal",
-  "offer": "A free hot beverage with every breakfast.",
-  "price": "Free hot drink",
-  "days": "Monday to Friday",
-  "times": "9am to 11.45am",
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://cafepiazza.london/offers/",
-  "checked": "2026-12-02",
-  "quote": "Free hot beverage with every breakfast Offer valid Monday to Friday 9AM –11:45AM"
- },
- {
   "name": "Café Rouge",
   "slug": null,
   "site": "https://www.caferouge.com/",
@@ -12529,22 +12272,6 @@
     ]
    }
   }
- },
- {
-  "name": "Star of India",
-  "slug": null,
-  "site": "https://www.starofindialeytonstone.com/",
-  "type": "nhs-blue-light",
-  "offer": "15% discount for emergency services workers (police, NHS, fire fighters).",
-  "price": "15% off",
-  "days": null,
-  "times": null,
-  "conditions": "Not in conjunction with any other offers",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.starofindialeytonstone.com/",
-  "checked": "2026-12-02",
-  "quote": "FOR THOSE WHO WORK IN THE EMERGENCY SERVICES (POLICE, NHS, FIRE FIGHTER) Not in conjunction with any other offers 15% DISCOUNT"
  },
  {
   "name": "Venerdi",
@@ -34209,32 +33936,6 @@
   }
  },
  {
-  "name": "Carluccio's",
-  "slug": null,
-  "site": "https://www.carluccios.com/",
-  "type": "percent-off",
-  "offer": "50% off Sunday roasts with an emailed voucher",
-  "price": null,
-  "days": "Sun",
-  "times": null,
-  "conditions": "Register for an email voucher; T&Cs apply",
-  "branches": "all",
-  "endDate": "2026-11-30",
-  "sourceUrl": "https://www.carluccios.com/",
-  "checked": "2026-11-11",
-  "quote": "receive an email voucher for 50% off our Sunday Roasts, valid until 30th November 2026. (T&C's apply)",
-  "show": {
-   "food-deals-london#sunday": {
-    "pos": 0,
-    "cells": [
-     "[Carluccio's](https://www.carluccios.com/)",
-     "50% off Sunday roasts, until 30 November 2026",
-     "Register for an email voucher; T&Cs apply. All branches"
-    ]
-   }
-  }
- },
- {
   "name": "Corner Corner",
   "slug": "corner-corner",
   "site": "https://cornercorner.com/",
@@ -34938,12 +34639,12 @@
   "price": "£30.95",
   "days": "Sun–Thu",
   "times": null,
-  "conditions": "Not on bank holidays, special days or in the festive season; tell staff your show time",
+  "conditions": "A valid same-day theatre ticket must be shown; tell staff your show time. Not on Fridays, Saturdays, bank holidays, special days or in the festive season. Dessert £5 extra",
   "branches": "Islington (Upper Street)",
   "endDate": null,
-  "sourceUrl": "https://ladivina.co.uk/whats-on-islington.php",
-  "checked": "2026-11-11",
-  "quote": "Pre-Theatre Menu: 2 Courses + Drink £30.95. ... Available Sunday to Thursday only.",
+  "sourceUrl": "https://ladivina.co.uk/pre-theatre-dining-islington.php",
+  "checked": "2026-12-07",
+  "quote": "2 Courses + Drink £30.95pp Starter + Main + one drink ... Available Sunday to Thursday only. Not available on Fridays or Saturdays. Ticket: A valid same-day theatre ticket must be presented",
   "show": {
    "restaurant-deals-london#pre-theatre-and-early-evening": {
     "pos": 26,
@@ -35136,7 +34837,7 @@
   "branches": "Covent Garden",
   "endDate": null,
   "sourceUrl": "https://cdn.prod.website-files.com/6932dc91bcf2019d2c1c5686/6ac353862435ff11b5fc839a_Henri%20Lunch%20and%20Pre%20theatre%2002.10.2026.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "LUNCH & PRE THEATER SET MENU ... 2 COURSE 29£ 3 COURSE 33£",
   "area": "Covent Garden",
   "show": {
@@ -35601,33 +35302,6 @@
   "quote": "We’re delighted to offer ticket holders for Six The Musical , Wicked and Hamilton a 15% saving on pre-theatre dining at any of our welcoming bars and restaurants."
  },
  {
-  "name": "Town",
-  "slug": null,
-  "site": "https://town.restaurant/",
-  "type": "pre-theatre",
-  "offer": "A Quick Dinner: a snack plus two or three courses",
-  "price": "£32 for snack and two courses; £38 for snack and three",
-  "days": "Mon–Sat",
-  "times": "17:00-18:00",
-  "conditions": "Tables of up to 4",
-  "branches": "Covent Garden",
-  "endDate": null,
-  "sourceUrl": "https://town.restaurant/wp-content/uploads/TOWN_QuickDinner-Novweb-7.pdf",
-  "checked": "2026-11-30",
-  "quote": "Snack + 2 Courses 32 Snack + 3 Courses 38 ... A QUICK DINNER AVAILABLE FOR PARTIES UP TO 4 GUESTS 17:00-18:00",
-  "area": "Covent Garden",
-  "show": {
-   "restaurant-deals-london#pre-theatre-and-early-evening": {
-    "pos": 17,
-    "cells": [
-     "**[Town](https://town.restaurant/)**, Covent Garden",
-     "£32 snack and 2 courses, £38 with 3",
-     "Mon–Sat 5–6pm. Up to four"
-    ]
-   }
-  }
- },
- {
   "name": "Vagabond Wines",
   "slug": "brand-vagabondwines",
   "site": "https://www.vagabondwines.co.uk/",
@@ -35682,7 +35356,7 @@
   "branches": "King's Road, Chelsea",
   "endDate": null,
   "sourceUrl": "https://muccisrestaurant.co.uk/menu/kitchen.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "Starters 10 / Italian classics 15 / Pasta 20 / Meat & fish 20",
   "show": {
    "restaurant-deals-london#reliable-mid-range-set-lunches": {
@@ -35708,7 +35382,7 @@
   "branches": "Marylebone",
   "endDate": null,
   "sourceUrl": "https://www.2850.co.uk/wp-content/uploads/2026/11/MB-lunch-winter-26-1.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "2 courses for 19.95 / 3 courses for 25.95",
   "area": "Marylebone",
   "show": {
@@ -35735,7 +35409,7 @@
   "branches": null,
   "endDate": null,
   "sourceUrl": "https://www.dorchestercollection.com/media/hlfkpmlj/the-dorchester-alain-ducasse-at-the-dorchester-festive-set-lunch-menu-september26.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "3-COURSE MENU £125"
  },
  {
@@ -35751,7 +35425,7 @@
   "branches": "St James's",
   "endDate": null,
   "sourceUrl": "https://www.arlington.london/wp-content/uploads/2026/09/Classics-Set-Menu-September-2026-V2-2.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "2 courses 29.00 3 courses 34.00",
   "area": "St James's",
   "show": {
@@ -36366,32 +36040,6 @@
   }
  },
  {
-  "name": "Chucs Mayfair",
-  "slug": "chucs-mayfair",
-  "site": "https://www.chucsrestaurants.com/restaurant/mayfair/",
-  "type": "set-menu",
-  "offer": "Set menu, two or three courses",
-  "price": "£30 for 2 courses, £35 for 3",
-  "days": null,
-  "times": null,
-  "conditions": "Up to four guests",
-  "branches": "Belgravia",
-  "endDate": null,
-  "sourceUrl": "https://www.chucsrestaurants.com/restaurant/mayfair/",
-  "checked": "2026-11-11",
-  "quote": "Enjoy two courses for £30 or three courses for £35. Available at our Belgravia Restaurant for up to four guests.",
-  "show": {
-   "restaurant-deals-london#mayfair-st-james-s-marylebone-and-fitzrovia": {
-    "pos": 5,
-    "cells": [
-     "**[Chucs](https://www.chucsrestaurants.com/restaurant/mayfair/)**, Mayfair",
-     "£30 / 2, £35 / 3",
-     "Up to four"
-    ]
-   }
-  }
- },
- {
   "name": "Chutney Mary",
   "slug": null,
   "site": null,
@@ -36890,17 +36538,17 @@
   "slug": null,
   "days": "Monday to Friday",
   "times": "11.00am to 3.30pm",
-  "conditions": null,
+  "conditions": "Not on bank holidays or match days. Not available in December",
   "branches": "Stratford (4 Arber Way)",
   "endDate": null,
   "price": "£13.90",
-  "checked": "2026-11-22",
+  "checked": "2026-12-07",
   "name": "Hera (Office Lunch)",
   "site": "https://herarestaurant.co.uk",
   "type": "set-menu",
   "offer": "Express lunch menu: a two-course meal with starter, main and sides",
-  "sourceUrl": "https://herarestaurant.co.uk/whats-on/",
-  "quote": "The best lunch deal in Stratford, our Office Lunch is available for £13.90.",
+  "sourceUrl": "https://herarestaurant.co.uk/wp-content/uploads/2026/05/HERA-Lunch-Menu-April-2026.pdf",
+  "quote": "LUNCH MENU Monday - Friday, 11am-3:30pm Excluding Bank Holiday and Match Days 13.90 per person The HERA express lunch menu. A two course meal.",
   "show": {
    "restaurant-deals-london#reliable-mid-range-set-lunches": {
     "pos": 0,
@@ -36968,7 +36616,7 @@
   "branches": "Mayfair",
   "endDate": null,
   "sourceUrl": "https://gattopardo.restaurant/wp-content/uploads/2026/06/Il-Gattopardo-Mayfair-Set-Lunch-Menu.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "IL PRANZETTO / 2 COURSES • £34 / 3 COURSES • £38 / Set Lunch Menu",
   "show": {
    "restaurant-deals-london#mayfair-st-james-s-marylebone-and-fitzrovia": {
@@ -37039,15 +36687,15 @@
   "site": "https://izgarafinchley.co.uk/",
   "type": "set-menu",
   "offer": "Weekday lunch of two courses.",
-  "price": "From £15.90",
+  "price": "£15.90 for two courses; lunch mains from £10.90",
   "days": "Monday to Friday",
   "times": "12pm to 4pm",
   "conditions": null,
   "branches": "all",
   "endDate": null,
-  "sourceUrl": "https://izgarafinchley.co.uk/",
-  "checked": "2026-12-02",
-  "quote": "Weekday Lunch 2 courses from £15.90 Mon – Fri | 12pm – 4pm"
+  "sourceUrl": "https://izgarafinchley.co.uk/wp-content/uploads/2026/11/Izgara_Finchley_Lunch_Menu_Service_Charge_Print_Ready_A4.pdf",
+  "checked": "2026-12-07",
+  "quote": "LUNCH FROM £10.90 Finchley Monday-Friday 12:00-16:00 ... MAKE IT A TWO-COURSE LUNCH FOR ONLY £15.90"
  },
  {
   "name": "Jamavar",
@@ -37568,32 +37216,6 @@
   }
  },
  {
-  "name": "Megan's",
-  "slug": null,
-  "site": "https://megans.co.uk/",
-  "type": "set-menu",
-  "offer": "Two courses for £18",
-  "price": "£18 for 2 courses",
-  "days": "Mon–Fri",
-  "times": "17:00–19:00",
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://megans.co.uk/offers/",
-  "checked": "2026-11-11",
-  "quote": "Make weekday evenings more Megan’s with 2 courses for just £18, Monday–Friday from 5–7pm.",
-  "show": {
-   "restaurant-deals-london#chain-and-mini-chain-set-menus": {
-    "pos": 17,
-    "cells": [
-     "**[Megan's](https://megans.co.uk/offers/)**",
-     "£18 / 2 courses",
-     "Mon–Fri 5–7pm"
-    ]
-   }
-  }
- },
- {
   "name": "Mele e Pere",
   "slug": null,
   "site": "https://www.meleepere.co.uk/",
@@ -37606,7 +37228,7 @@
   "branches": "Soho",
   "endDate": null,
   "sourceUrl": "https://www.meleepere.co.uk/s/SET-MENU-MELE-september-2026.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "TWO OR THREE COURSE SET MENU £19.50 or £23.50",
   "area": "Soho",
   "show": {
@@ -38716,32 +38338,6 @@
   }
  },
  {
-  "name": "The Dickens Inn",
-  "slug": "dickens-inn",
-  "site": "https://www.dickensinn.co.uk/",
-  "type": "set-menu",
-  "offer": "Set lunch: two or three courses",
-  "price": "£19.95 for 2 courses / £23.95 for 3",
-  "days": null,
-  "times": null,
-  "conditions": null,
-  "branches": "Poplars restaurant at The Dickens Inn, St Katharine Docks",
-  "endDate": null,
-  "sourceUrl": "https://www.dickensinn.co.uk/food-drink/poplars",
-  "checked": "2026-11-16",
-  "quote": "2 courses – £19.95 | 3 courses – £23.95",
-  "show": {
-   "restaurant-deals-london#the-city-east-and-north-london": {
-    "pos": 2,
-    "cells": [
-     "**[The Dickens Inn](https://www.dickensinn.co.uk/food-drink/poplars)**, St Katharine Docks",
-     "£19.95 / 2, £23.95 / 3",
-     "Poplars restaurant"
-    ]
-   }
-  }
- },
- {
   "name": "The Gore London",
   "slug": "the-gore-london",
   "site": "https://collezione.starhotels.com/en/our-hotels/the-gore-london/",
@@ -38780,7 +38376,7 @@
   "branches": "Kensington",
   "endDate": null,
   "sourceUrl": "http://thehollandkensington.co.uk/wp-content/uploads/2026/11/Set-Lunch-4-11-26.pdf",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "quote": "Set lunch 2 courses for £18 or 3 for £23",
   "area": "Kensington",
   "show": {
@@ -39191,32 +38787,6 @@
      "**[Zapote](https://zapote.co.uk/)**, Shoreditch",
      "£29 three-course menú del día",
      "Tue–Sat lunch"
-    ]
-   }
-  }
- },
- {
-  "name": "Zizzi",
-  "slug": null,
-  "site": "https://www.zizzi.co.uk/",
-  "type": "set-menu",
-  "offer": "Two Dine for £25: share a pizza, 2 sides and 2 soft drinks",
-  "price": "£25 for two",
-  "days": "Mon–Fri",
-  "times": "until 17:00",
-  "conditions": "T&Cs apply",
-  "branches": "all",
-  "endDate": "2026-12-03",
-  "sourceUrl": "https://www.zizzi.co.uk/offers",
-  "checked": "2026-11-21",
-  "quote": "Available Monday to Friday until 5PM until 3rd December 2026.",
-  "show": {
-   "restaurant-deals-london#chain-and-mini-chain-set-menus": {
-    "pos": 11,
-    "cells": [
-     "**[Zizzi](https://www.zizzi.co.uk/offers)**",
-     "Two Dine for £25: a pizza to share, two sides and two soft drinks",
-     "Mon–Fri until 5pm, until 3 December 2026"
     ]
    }
   }
@@ -40108,41 +39678,6 @@
   "sourceUrl": "https://www.haydennottinghill.com/",
   "checked": "2026-12-02",
   "quote": "Two-for-one cocktails only for £12!"
- },
- {
-  "slug": null,
-  "days": "Wednesday",
-  "times": "From 6pm to close",
-  "conditions": "Served in the lobby; the orange wine on pour changes regularly",
-  "branches": "Holborn (199-206 High Holborn)",
-  "endDate": null,
-  "price": null,
-  "checked": "2026-11-22",
-  "name": "The Hoxton, Holborn (Orange Wednesdays)",
-  "site": "https://thehoxton.com",
-  "type": "two-for-one",
-  "offer": "2-4-1 on orange wine or an Orange Wine Old Fashioned in the hotel lobby, served with popcorn",
-  "sourceUrl": "https://thehoxton.com/london/holborn/whats-on/orange-wednesdays/",
-  "quote": "Every Wednesday, head to the lobby at The Hoxton, Holborn for 2-4-1 on Orange Wine or an Orange Wine Old Fashioned, served with a side of popcorn.",
-  "show": {
-   "food-deals-london#wednesday": {
-    "pos": 4,
-    "cells": [
-     "[The Hoxton, Holborn](https://thehoxton.com/london/holborn/whats-on/orange-wednesdays/)",
-     "Orange Wednesdays: 2-for-1 on orange wine or an Orange Wine Old Fashioned, with popcorn",
-     "From 6pm to close; see [2-for-1 deals](/articles/two-for-one-deals-london/). High Holborn"
-    ]
-   },
-   "two-for-one-deals-london#deals": {
-    "pos": 11,
-    "cells": [
-     "[The Hoxton, Holborn](https://thehoxton.com/london/holborn/whats-on/orange-wednesdays/)",
-     "2-for-1 on orange wine or an Orange Wine Old Fashioned, served with popcorn (Orange Wednesdays)",
-     "Wednesday, from 6pm to close",
-     "Served in the lobby; the orange wine on pour changes regularly. High Holborn"
-    ]
-   }
-  }
  },
  {
   "name": "The Lauriston Pub",

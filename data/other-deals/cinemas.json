@@ -72,24 +72,6 @@
     "note": null
   },
   {
-    "name": "Odeon",
-    "category": "cinema",
-    "site": "https://www.odeon.co.uk/",
-    "type": "other",
-    "offer": "Free £20 Amazon e-voucher for new myLIMITLESS and myLIMITLESS Plus subscribers",
-    "price": null,
-    "days": null,
-    "times": null,
-    "conditions": "Use promo code BF2026 when signing up",
-    "branches": null,
-    "area": null,
-    "endDate": "2026-11-30",
-    "sourceUrl": "https://www.odeon.co.uk/memberships/",
-    "checked": "2026-11-24",
-    "quote": "You can get a FREE £20 Amazon e-voucher when you sign up with our limited-time Black Friday offer.* Use promo code BF2026 and sign up by 30 November 2026 .",
-    "note": null
-  },
-  {
     "name": "Vue",
     "category": "cinema",
     "site": "https://www.myvue.com/",
@@ -103,7 +85,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.myvue.com/offers",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "With tickets from £2.49 when booked online, there's something for all the family at Vue.",
     "note": null
   },
@@ -121,7 +103,7 @@
     "area": null,
     "endDate": "2027-07-19",
     "sourceUrl": "https://www.myvue.com/offers/meerkat-movies",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Enjoy 2 for 1 cinema tickets: Tuesdays or Wednesdays. Participating cinemas. 2 standard tickets, cheapest free. App only. Ends 19 July 2027.",
     "note": "comparethemarket.com refused our requests, so the list of other participating chains was not read."
   },
@@ -139,7 +121,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.myvue.com/offers/priority-from-o2",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "two Vue tickets for £9 or four for £18 for any film, on any day, at any Vue location in the UK.",
     "note": null
   },
@@ -157,7 +139,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.myvue.com/offers/sky-cinema",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "These can be used for any standard Sunday-Thursday screenings at all Vue cinemas in the UK or Ireland.",
     "note": null
   },
@@ -175,7 +157,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.myvue.com/offers/vitality",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Get active with Vitality Health and Life Insurance and get a cinema ticket to use any day of the week!",
     "note": null
   },
@@ -193,7 +175,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.myvue.com/offers/vue-members",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Once you've collected 10, you'll be rewarded with a totally free film ticket.",
     "note": null
   },
@@ -211,7 +193,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.cineworld.co.uk/unlimited/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "we do have a referral offer where you and your friend can get 1 month free off Unlimited when they sign up!",
     "note": "Group prices load by script and were not in the fetched page, so the £12.99–£22.99 range is not re-verified."
   },
@@ -229,7 +211,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.everymancinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Everyman and Everyicon members can bring a guest for free every Monday, Tuesday , Wednesday and Thursday* (excluding Bank Holidays, Special Events, and Baby Club).",
     "note": "Price and benefits read from the page's own data file (page-data/membership/page-data.json)."
   },
@@ -247,7 +229,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.everymancinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Everyicon: £350 a year / £31 per month",
     "note": null
   },
@@ -265,7 +247,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.everymancinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Everywhere: £680 a year / £59 a month",
     "note": null
   },
@@ -283,7 +265,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.picturehouses.com/u25",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "For just £6 .99 all day from Monday to Thursday, you can catch all the latest big-screen brilliance.",
     "note": null
   },
@@ -301,7 +283,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.picturehouses.com/membership",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "WEEKDAY SAVER Great for weekday movie nights All cinemas except Picturehouse Central",
     "note": null
   },
@@ -319,7 +301,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.picturehouses.com/membership",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "All cinemas except Picturehouse Central Monthly or annual payment £9.99 / month",
     "note": "Tier name (Classic) did not appear in the fetched text."
   },
@@ -337,7 +319,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.picturehouses.com/membership",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Includes Picturehouse Central £15.99 / month",
     "note": "Tier name (Premium West End) did not appear in the fetched text."
   },
@@ -355,7 +337,7 @@
     "area": "Brixton",
     "endDate": null,
     "sourceUrl": "https://www.picturehouses.com/cinema/the-ritzy",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Start the week the right way with cheaper cinema tickets on Mondays.",
     "note": "The page gives no Happy Mondays price; the £7.99 in best-cinemas-london.md was not re-verified."
   },
@@ -373,7 +355,7 @@
     "area": "Leicester Square",
     "endDate": null,
     "sourceUrl": "https://princecharlescinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Membership costs £15 per year or £60 for a Lifetime Membership.",
     "note": null
   },
@@ -391,7 +373,7 @@
     "area": "Leicester Square",
     "endDate": null,
     "sourceUrl": "https://princecharlescinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "£8 / £11 - Weekday Matinee",
     "note": null
   },
@@ -409,7 +391,7 @@
     "area": "Leicester Square",
     "endDate": null,
     "sourceUrl": "https://princecharlescinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Annual 1UP and Lifetime 1UP Memberships cost £20 and £100 respectively, allowing members to purchase 2 discounted tickets per performance with a single membership.",
     "note": null
   },
@@ -427,7 +409,7 @@
     "area": "Whitechapel / Mile End",
     "endDate": null,
     "sourceUrl": "https://genesiscinema.co.uk/pricing",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Monday, Tuesday and Wednesday Thursday Friday - Sunday Adults £4.99 £7.75 £12.00",
     "note": null
   },
@@ -445,7 +427,7 @@
     "area": "Peckham",
     "endDate": null,
     "sourceUrl": "https://www.peckhamplex.london/cinema/information",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "ALL TICKETS £6.99 PLUS A 60P PER TICKET BOOKING FEE (Total ticket price £7.59)",
     "note": null
   },
@@ -463,7 +445,7 @@
     "area": "South Bank",
     "endDate": null,
     "sourceUrl": "https://www.bfi.org.uk/join-our-25-under-scheme",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "£4 tickets. Book in advance for all regular screenings.",
     "note": null
   },
@@ -481,7 +463,7 @@
     "area": "South Bank",
     "endDate": null,
     "sourceUrl": "https://www.bfi.org.uk/become-a-bfi-member",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Enjoy our cheapest membership, paper-free, for only £44 a year.",
     "note": null
   },
@@ -499,7 +481,7 @@
     "area": "City of London",
     "endDate": null,
     "sourceUrl": "https://www.barbican.org.uk/whats-on/series/magic-mondays-ps7-cinema-deal",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Every Monday, you can enjoy a £7 ticket for all of the latest films showing in our cinemas.",
     "note": null
   },
@@ -517,7 +499,7 @@
     "area": "City of London",
     "endDate": null,
     "sourceUrl": "https://www.barbican.org.uk/join-support/young-barbican",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "£6 Young Barbican cinema tickets",
     "note": null
   },
@@ -535,7 +517,7 @@
     "area": "Covent Garden",
     "endDate": null,
     "sourceUrl": "https://www.thegardencinema.co.uk/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Enjoy membership benefits for just £25 per year",
     "note": null
   },
@@ -553,7 +535,7 @@
     "area": "Clapton",
     "endDate": null,
     "sourceUrl": "https://thecastlecinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "£6.75 Mondays tickets £7 Tue-Fri daytime tickets bring a friend for free! (Tue-Fri before 2pm, exclusions apply)",
     "note": null
   },
@@ -571,7 +553,7 @@
     "area": "Dalston",
     "endDate": null,
     "sourceUrl": "https://riocinema.org.uk/Rio.dll/Page?p=1745&m=m",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Members can bring a friend to a film for free every single Wednesday!",
     "note": null
   },
@@ -589,7 +571,7 @@
     "area": "East Finchley",
     "endDate": null,
     "sourceUrl": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Page?p=1597&m=m",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "£5-priced tickets for main features and selected special events",
     "note": null
   },
@@ -607,7 +589,7 @@
     "area": "East Finchley",
     "endDate": null,
     "sourceUrl": "https://www.phoenixcinema.co.uk/PhoenixCinemaLondon.dll/Page?p=1597&m=m",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "3 free tickets for main features and selected special events (1 free ticket per visit per screening)",
     "note": null
   },
@@ -625,7 +607,7 @@
     "area": "Kensal Rise",
     "endDate": null,
     "sourceUrl": "https://thelexicinema.co.uk/TheLexiCinema.dll/Page?p=4&m=m&sp=1",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Mondays (excluding Bank Holidays) All Tickets £8",
     "note": null
   },
@@ -643,7 +625,7 @@
     "area": "Kensal Rise",
     "endDate": null,
     "sourceUrl": "https://thelexicinema.co.uk/TheLexiCinema.dll/Page?p=4&m=m&sp=1",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "OFF-PEAK EVENINGS – Tue/Wed/Thu from 5pm Standard £13",
     "note": null
   },
@@ -661,7 +643,7 @@
     "area": "Kensal Rise",
     "endDate": null,
     "sourceUrl": "https://thelexicinema.co.uk/TheLexiCinema.dll/Page?p=1&m=m",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Buddy Movie Tuesdays: Members can bring a friend for free on Tuesdays**.",
     "note": null
   },
@@ -679,7 +661,7 @@
     "area": "Oxford Circus",
     "endDate": null,
     "sourceUrl": "https://www.regentstreetcinema.com/ticket-prices/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "SUNDAY CINEMA SAVINGS - Enjoy off peak ticket prices every Sunday at Regent Street Cinema, for all guests.",
     "note": null
   },
@@ -697,7 +679,7 @@
     "area": "Oxford Circus",
     "endDate": null,
     "sourceUrl": "https://www.regentstreetcinema.com/ticket-prices/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "Over 55s pay just £5 per cinema ticket every Monday afternoon at 1pm for our Regency Senior screening.",
     "note": null
   },
@@ -715,7 +697,7 @@
     "area": "Oxford Circus",
     "endDate": null,
     "sourceUrl": "https://www.regentstreetcinema.com/membership/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "£25 for a year 2 free film tickets annually*",
     "note": "£2 off for member and plus one is stated on https://www.regentstreetcinema.com/ticket-prices/."
   },
@@ -733,7 +715,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.ceacard.co.uk/",
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "quote": "The scheme allows a Cardholder to be accompanied by someone, free of charge, when they purchase the applicable full price ticket",
     "note": "£6.50 fee shown on https://www.ceacard.co.uk/apply (\"Payment of £6.50\")."
   }
