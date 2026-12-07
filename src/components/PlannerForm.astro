@@ -220,7 +220,9 @@ const CONSENT =
       {lists.map(([value, label, hint]) => (
         <label class="planner__choice planner__choice--list">
           <input type="checkbox" name="lists" value={value} />
-          <span><strong>{label}</strong><small>{hint}</small></span>
+          <span><strong>{label}</strong><small>{hint}</small>{value === "countdown" && (
+            <small class="planner__needs-dates" id="countdown-needs-dates" hidden>Needs your dates: choose "I have dates" above.</small>
+          )}</span>
         </label>
       ))}
     </div>
@@ -327,6 +329,14 @@ const CONSENT =
         lab.hidden = !ok;
         if (!ok && lab.querySelector("input").checked) form.querySelector('input[name="dayTrips"][value="' + max + '"]').checked = true;
       });
+      // The countdown emails count down to the arrival date, so they need dates.
+      var cd = form.querySelector('input[name="lists"][value="countdown"]');
+      if (cd) {
+        var noDates = radio("when") !== "dates";
+        cd.disabled = noDates;
+        if (noDates) cd.checked = false;
+        $("countdown-needs-dates").hidden = !noDates;
+      }
     }
     form.addEventListener("change", function (e) {
       var n = e.target && e.target.name;
@@ -526,6 +536,19 @@ const CONSENT =
     display: block;
     color: var(--muted);
     font-size: 0.85rem;
+  }
+
+  .planner__choice--list small.planner__needs-dates {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .planner__choice--list small[hidden] {
+    display: none;
+  }
+
+  .planner__choice--list:has(input:disabled) {
+    opacity: 0.7;
   }
 
   .planner__subs {

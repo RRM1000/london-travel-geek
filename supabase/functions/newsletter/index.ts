@@ -96,7 +96,8 @@ async function subscribe(req: Request) {
   if (b.website) return json(req, { ok: true }); // honeypot: bots fill the hidden field
   const email = String(b.email ?? "").trim().toLowerCase();
   if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i.test(email)) return json(req, { ok: false, error: "email" }, 400);
-  const lists = clean(b.lists, LISTS);
+  // The countdown needs a trip with dates, which only /plan carries.
+  const lists = clean(b.lists, LISTS).filter((l) => l !== "countdown");
   const interests = clean(b.interests);
   const source = String(b.source ?? "").slice(0, 200) || null;
   const consent = String(b.consent ?? "").slice(0, 500) || null;
@@ -271,7 +272,8 @@ async function plan(req: Request) {
   const answers = parseAnswers(b.answers);
   if (!answers) return json(req, { ok: false, error: "answers" }, 400);
 
-  const lists = clean(b.lists, LISTS);
+  // The countdown runs off the arrival date, so a plan by number of days can't join it.
+  const lists = clean(b.lists, LISTS).filter((l) => l !== "countdown" || !!answers.arrive);
   const source = String(b.source ?? "").slice(0, 200) || "plan-my-trip";
   const consent = lists.length ? String(b.consent ?? "").slice(0, 500) || null : null;
 
