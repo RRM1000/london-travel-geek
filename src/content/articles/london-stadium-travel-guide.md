@@ -131,7 +131,7 @@ The Gold Top accessible car park reopens roughly 20–30 minutes after the final
 
 ## Match days, athletics and a very different kind of event
 
-**Football** is the frequent case: a roughly two-hour window with the hold-and-release egress described above. Away supporters have their own turnstile allocation and up to 19 wheelchair-accessible spaces in the visitors' section. West Ham's next Championship home game is against Middlesbrough on Tuesday 8 December 2026.
+**Football** is the frequent case: a roughly two-hour window with the hold-and-release egress described above. Away supporters have their own turnstile allocation and up to 19 wheelchair-accessible spaces in the visitors' section. West Ham publish their home fixtures on [whufc.com](https://www.whufc.com/).
 
 **Athletics** happens once a year: the Novuna London Athletics Meet ran on 18 July 2026 and returns on **17 July 2027**. It's a long afternoon-into-evening session, not a 90-minute match.
 
