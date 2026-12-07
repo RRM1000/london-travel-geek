@@ -114,7 +114,7 @@ Greenwich has its own share of the commemorative plaques marking where notable p
 
 They are **not walkable from one another** in any sensible way. If you have a concert ticket, you want **North Greenwich** on the Jubilee line. If you want Greenwich's sights (the Royal Observatory is closed from 2 November 2026), you want **Cutty Sark** on the DLR. Arriving at the wrong one costs you half an hour.
 
-What is at North Greenwich: **The O2** arena, with the [**Up at The O2** roof climb](/articles/up-at-the-o2/) over the dome; the **IFS Cloud Cable Car** across the river to the Royal Docks, where contactless is accepted and the crossing counts as a TfL journey; and the **Design District**, a cluster of small studios and a good canteen.
+What is at North Greenwich: **The O2** arena, with the [**Up at The O2** roof climb](/articles/up-at-the-o2/) over the dome; the [**London Cable Car**](/articles/ifs-cloud-cable-car-guide/) (formerly the IFS Cloud Cable Car) across the river to the Royal Docks, where contactless is accepted and the crossing counts as a TfL journey; and the **Design District**, a cluster of small studios and a good canteen.
 
 ![The red brick and glass domed rotunda entrance to the Greenwich Foot Tunnel beside the Thames](../../assets/articles/greenwich-area-guide/greenwich-foot-tunnel-rotunda.jpg)
 
@@ -155,7 +155,7 @@ The climb behind the Maritime Museum is steeper than it looks: allow ten minutes
 
 In spring the park's cherry trees flower around Ranger's House; see our [spring blossom guide](/articles/spring-blossom-london/).
 
-**The Royal Observatory at the summit is closed from 2 November 2026** for the First Light refurbishment, due to finish by spring 2028. The Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation)). Before it closed, the ticket bought the **Prime Meridian line**, Wren's Octagon Room and the Great Equatorial Telescope.
+**The Royal Observatory at the summit is closed from 2 November 2026** for the First Light refurbishment, due to finish by spring 2028. The Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation)). Before it closed, the ticket bought the **Prime Meridian line**, Wren's Octagon Room and the Great Equatorial Telescope. Our [Royal Observatory guide](/articles/royal-observatory-greenwich-guide/) has the details.
 
 **The Peter Harrison Planetarium is closed for renovation.** Royal Museums Greenwich runs a replacement 30-minute live show downstairs at the National Maritime Museum as part of Astronomers Take Over: £18 adult and £16 child with the planetarium, £8 without. [Science events in London](/articles/science-events-london/) covers that and the rest of the city's dated science programme.
 

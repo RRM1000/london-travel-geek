@@ -136,7 +136,7 @@ A short walk from the station car park, on **Monro Way (SE10 0EJ)**, a 19-space 
 
 ### The cable car
 
-The gondola to the Royal Docks is still sold and signed in places as the **IFS Cloud Cable Car**; TfL's site now calls it the **London Cable Car**. It is a single crossing of the Thames from Greenwich Peninsula Terminal (a couple of minutes from North Greenwich station) to the Royal Docks Terminal, taking up to **10 minutes**, with cars every 30 seconds.
+The gondola to the Royal Docks is still sold and signed in places as the **IFS Cloud Cable Car**; TfL's site now calls it the **London Cable Car**, and our [London Cable Car guide](/articles/ifs-cloud-cable-car-guide/) covers it as a ride in its own right. It is a single crossing of the Thames from Greenwich Peninsula Terminal (a couple of minutes from North Greenwich station) to the Royal Docks Terminal, taking up to **10 minutes**, with cars every 30 seconds.
 
 ![A purple cable car cabin on its cable above the Thames, with riverside tower blocks on the left and the white roof of The O2 on the right at dusk](../../assets/articles/the-o2-travel-guide/ifs-cloud-cable-car-greenwich.jpg)
 
@@ -153,7 +153,7 @@ At Christmas it runs 09:00–21:00 on 21–23 and 26–30 December, 10:00–18:0
 
 Booked online, a one-way adult ticket starts at **£7** and a round trip at **£13.50** (children roughly half price); contactless and Oyster pay-as-you-go are also accepted. **O2 ticket holders get 50% off a walk-up fare** on the day of their event.
 
-> ⚠️ **It closes before most shows end.** Sunday to Thursday it shuts at 21:00, and even on Saturday it is closed by 23:00. A typical evening concert, comedy show or fight card finishes inside that window on most nights, so the cable car is a way to arrive for a show, not to get home. It is step-free at both terminals, with lifts and boarding staff, though only single battery-powered wheelchairs up to 80cm wide can travel.
+> ⚠️ **It closes before most shows end.** Sunday to Thursday it shuts at 21:00, and even on Saturday it is closed by 23:00. A typical evening concert, comedy show or fight card finishes inside that window on most nights, so the cable car is a way to arrive for a show, not to get home. It is step-free at both terminals, and the cabins take most wheelchairs and mobility scooters up to 300kg and 700mm by 1300mm.
 
 <div data-stay-strip></div>
 
@@ -277,7 +277,7 @@ Our [luggage storage guide](/articles/luggage-storage-london/) covers the citywi
 
 ## Step-free access, Blue Badge parking and accessible booking
 
-**Getting there:** North Greenwich station has low-level ticket machines, wheelchair-accessible gates (with a dedicated gate to the right of the barriers), an induction loop, step-free access to every platform via lifts, and step-free bus stops. The cable car terminals are step-free with lifts and boarding staff, though only single battery-powered wheelchairs up to 80cm wide can travel on it. North Greenwich Pier is step-free and wheelchair accessible, with accessible toilets on the larger boats.
+**Getting there:** North Greenwich station has low-level ticket machines, wheelchair-accessible gates (with a dedicated gate to the right of the barriers), an induction loop, step-free access to every platform via lifts, and step-free bus stops. The cable car terminals are step-free, and the cabins take most wheelchairs, including powered wheelchairs and mobility scooters, up to 300kg and 700mm by 1300mm. North Greenwich Pier is step-free and wheelchair accessible, with accessible toilets on the larger boats.
 
 **Parking:** Blue Badge bays are available in all of The O2's own car parks (from about £21 pre-booked), or **free with no time limit** at the dedicated 19-space Blue Badge car park on Monro Way. An accessible drop-off point for cars and coaches sits about 150m from the main entrance, clearly signposted.
 
@@ -316,3 +316,4 @@ Our [luggage storage guide](/articles/luggage-storage-london/) covers the citywi
 - 💰 **[Money in London: Cash, Cards and ATMs](/articles/money-in-london/)** — including which London venues take no cash at all
 - 🎟️ **[Exhibitions and Conventions in London](/articles/exhibitions-conventions-london/)** — what's on next door at ExCeL, across the cable car
 - 🧗 **[Up at The O2](/articles/up-at-the-o2/)** — climb prices, age and weight limits, and what to wear.
+- 🚡 **[London Cable Car guide](/articles/ifs-cloud-cable-car-guide/)** — tickets, the glass-floor cabins and night rides from beside the O2.

@@ -196,7 +196,7 @@ Do these before the hill rather than after. Galleries, exhibitions and what is o
 
 **The climb is steeper than it looks**: ten minutes from the museum, and almost all of the walk's height is in it. The park gates are open 6am to 8pm. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) covers the park's 183 acres and the deer in The Wilderness.
 
-At the top, **the view is free**: the Naval College and Queen's House below, the river, Canary Wharf opposite and the O2 to the right. The **Royal Observatory** at the top, with the Prime Meridian line in the courtyard and Wren's Octagon Room, has been **closed since 2 November 2026** for the First Light refurbishment. Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation)).
+At the top, **the view is free**: the Naval College and Queen's House below, the river, Canary Wharf opposite and the O2 to the right. The **Royal Observatory** at the top, with the Prime Meridian line in the courtyard and Wren's Octagon Room, has been **closed since 2 November 2026** for the First Light refurbishment. Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([Royal Museums Greenwich](https://www.rmg.co.uk/royal-observatory/transformation)). Our [Royal Observatory guide](/articles/royal-observatory-greenwich-guide/) covers what is inside and what to do meanwhile.
 
 ---
 

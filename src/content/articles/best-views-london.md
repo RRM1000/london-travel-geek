@@ -369,7 +369,7 @@ The 94-metre figure and the specific landmark list are not published by Alexandr
 
 The classic Greenwich composition down through the Old Royal Naval College to the Queen's House, with St Paul's and Tower Bridge beyond and The Monument just to the right of the bridge. Royal Parks puts the free panorama specifically **at the top of the Grand Ascent**, behind the Wolfe statue.
 
-> ⚠️ **This view is free and outside the Observatory.** The designated viewpoint is the terrace by the General Wolfe statue, on the public path. Do not pay for the panorama. The Royal Observatory is **closed from 2 November 2026** for the First Light refurbishment, and Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027, with tickets on sale in January.
+> ⚠️ **This view is free and outside the Observatory.** The designated viewpoint is the terrace by the General Wolfe statue, on the public path. Do not pay for the panorama. The Royal Observatory is **closed from 2 November 2026** for the First Light refurbishment, and Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027, with tickets on sale in January; our [Royal Observatory guide](/articles/royal-observatory-greenwich-guide/) has the timetable.
 
 **The park is not open all night.** Pedestrian gates open at 6am, vehicle gates at 7am, and both close at dusk, which in December means the hill is shut by mid-afternoon. Check the day's closing time rather than assuming a park is a park.
 
@@ -467,7 +467,7 @@ Island Gardens and Cutty Sark DLR stations sit at either end of the tunnel. Towe
 
 *£7 single, £13.50 return, or £2 a crossing with a multi-trip ticket · 90 metres*
 
-Up to ninety metres above the Thames between Greenwich Peninsula and the Royal Docks, in a ten-minute crossing. Officially the **IFS Cloud Cable Car**, which is why searching for the Emirates one gets you nowhere.
+Up to ninety metres above the Thames between Greenwich Peninsula and the Royal Docks, in a ten-minute crossing. TfL now calls it the **London Cable Car**; it was the IFS Cloud Cable Car until 2026 and the Emirates Air Line before that. Our [London Cable Car guide](/articles/ifs-cloud-cable-car-guide/) has the tickets, the glass-floor cabins and Christmas hours.
 
 **The tip that makes it worth doing:** a **£20 multi-journey ticket gives ten one-way trips** — £2 a crossing — valid twelve months, and sold **only at the two terminal ticket offices**, never online. At the £7 walk-up fare it is a short ride over a stretch of river with no famous landmarks; at £2 it is a bargain. Booking online at least seven days ahead also takes up to 30% off selected off-peak returns.
 

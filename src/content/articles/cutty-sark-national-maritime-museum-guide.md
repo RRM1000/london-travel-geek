@@ -79,7 +79,7 @@ Current dates and entry times:
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="98235" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-> ⚠️ **The Royal Observatory is shut.** It was open until 2 November 2026 and is temporarily closed while First Light, a refurbishment of the whole site, runs to spring 2028. RMG says the Meridian Courtyard reopens in summer 2027, with tickets on sale from January. Until then, don't plan a Greenwich day around the Prime Meridian line or the Observatory's planetarium; the National Maritime Museum has the astronomers (see below).
+> ⚠️ **The Royal Observatory is shut.** It was open until 2 November 2026 and is temporarily closed while First Light, a refurbishment of the whole site, runs to spring 2028. RMG says the Meridian Courtyard reopens in summer 2027, with tickets on sale from January. Until then, don't plan a Greenwich day around the Prime Meridian line or the Observatory's planetarium; the National Maritime Museum has the astronomers (see below). Our [Royal Observatory guide](/articles/royal-observatory-greenwich-guide/) has the reopening timetable.
 
 ### Discounts
 
@@ -259,6 +259,8 @@ Staying overnight? [ibis London Greenwich](hotelscom:179227) is a few minutes fr
 ## Continue planning your London trip
 
 - 🏛️ **[Greenwich Area Guide](/articles/greenwich-area-guide/)**: the market, the Painted Hall, the park and what to do while the Observatory is closed.
+- 🔭 **[Royal Observatory Greenwich](/articles/royal-observatory-greenwich-guide/)**: the closure, what reopens in summer 2027 and the planetarium shows meanwhile.
+- 🚡 **[London Cable Car](/articles/ifs-cloud-cable-car-guide/)**: across the Thames from North Greenwich, open into the evening.
 - 🚶 **[Canary Wharf to Greenwich Walk](/articles/canary-wharf-greenwich-walk/)**: under the river by the foot tunnel, ending at Cutty Sark.
 - 🛏️ **[Where to Stay in Greenwich](/articles/where-to-stay-greenwich/)**: hotels by the DLR and the park.
 - 🚤 **[How to Use London River Boats](/articles/how-to-use-london-river-boats/)**: Uber Boat tickets and timings to Greenwich Pier.
