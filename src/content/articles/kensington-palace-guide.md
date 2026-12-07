@@ -78,7 +78,7 @@ An audio guide is included in the price, in English, French, German, Italian, Ja
 ### Discounts that apply
 
 - **National Rail 2FOR1.** A second adult goes free when you show a valid National Rail ticket, paid at the door. It excludes 1–6 January, 28 March–12 April, 18 July–31 August and 19–31 December, so it does nothing for the Christmas fortnight. Our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) lists the other attractions.
-- **The London Pass.** Holders show their physical pass or the QR code in the app at the admissions desk. Our [London Pass guide](/articles/london-pass-guide/) works out when it pays.
+- **The London Pass.** Holders show their physical pass or the QR code in the app at the admissions desk. Our [London Pass guide](/articles/london-pass-guide/) works out when it pays; you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=kensington-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Historic Royal Palaces membership.** From £65 a year, free entry here and at the Tower of London, Hampton Court Palace, Banqueting House and Kew Palace. Members just show their card or confirmation email on most days; a few event days need a free pre-booked ticket. Members also get 10% off in the cafés, shops and the Orangery.
 - **Art Fund National Art Pass.** Free entry from 11 November 2026 to 24 March 2027.
 - **£1 tickets.** Anyone on Universal Credit, Working Tax Credit, Pension Credit, Employment and Support Allowance, Income Support or Jobseeker's Allowance can buy £1 tickets for up to four people in the household. One person shows the documents. If a date shows none, it has sold out.

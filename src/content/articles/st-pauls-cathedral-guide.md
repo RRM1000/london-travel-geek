@@ -87,7 +87,7 @@ A disabled visitor and one carer or companion get free tickets, booked ahead or 
 
 ### Discounts
 
-- **London Pass:** covers Monday to Saturday sightseeing. Bring the pass; there is nothing to book. Our [London Pass guide](/articles/london-pass-guide/) works out whether it pays.
+- **London Pass:** covers Monday to Saturday sightseeing. Bring the pass; there is nothing to book. Our [London Pass guide](/articles/london-pass-guide/) works out whether it pays; you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=st-pauls-cathedral-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **National Rail 2FOR1:** two Monday to Saturday tickets for the price of one adult ticket, bookable online only. Pick "National Rail Days Out - Two Visitors", quantity one, and show your train tickets to London for both visitors. It cannot be combined with another offer, and it excludes group tickets, tours and special events. The [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) lists the other attractions.
 - **£1 tickets:** for UK visitors on Universal Credit, Pension Credit or Employment and Support Allowance, for one adult and up to four children aged 6 to 17. Book online up to three months ahead, or buy at the door with proof of benefit.
 - **National Art Pass:** 50% off walk-up adult, concession and child tickets.

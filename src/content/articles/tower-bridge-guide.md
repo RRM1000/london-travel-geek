@@ -89,7 +89,7 @@ The [Tower Bridge entry ticket on GetYourGuide](https://www.getyourguide.com/act
 
 ### Passes and offers
 
-- **London Pass or London Explorer Pass:** book a slot through the Go City reservations portal, using your pass order number. Tell staff you have a pass on arrival; admission is subject to availability. Our [London Pass guide](/articles/london-pass-guide/) works out whether the pass pays.
+- **London Pass or London Explorer Pass:** book a slot through the Go City reservations portal, using your pass order number. Tell staff you have a pass on arrival; admission is subject to availability. Our [London Pass guide](/articles/london-pass-guide/) works out whether the pass pays; you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=tower-bridge-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **National Rail 2FOR1:** two entries for the price of one full-price adult ticket. At checkout scroll to the bottom of the ticket types and add "National Rail Days Out - Two Visitors", quantity one for two people. Bring both e-tickets and a valid National Rail ticket for each visitor, or you pay the difference. Our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) lists the other attractions.
 - **Family Activities Pass:** take part in a family activity on the second Saturday of a month or in UK school holidays and you can come back to a family activity free within six months, with photo ID.
 - **Guides:** Blue Badge and City of London guides are admitted free with proof of accreditation.

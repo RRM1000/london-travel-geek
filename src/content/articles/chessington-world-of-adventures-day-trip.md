@@ -55,7 +55,7 @@ It is a park for families with children of about 3 to 12. Only one ride needs 1.
 
 - **Book online, for a weekday in term time.**
 - **Travelling by train as a group?** The [Days Out Guide](https://www.daysoutguide.co.uk/chessington-world-of-adventures-resort) takes **a third off the online advance price for up to six people** with one National Rail ticket, from £23 a head. Oyster and contactless do not count, so this only pays if you buy a rail ticket. It is valid in the main season only, and the terms exclude the Zoo Days and the winter event. Rules in our [National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/) guide.
-- **Already have a London Pass?** Chessington is one of the out-of-town attractions on it, and it has to be reserved in advance; our [London Pass guide](/articles/london-pass-guide/) says whether the pass pays for itself.
+- **Already have a London Pass?** Chessington is one of the out-of-town attractions on it, and it has to be reserved in advance; our [London Pass guide](/articles/london-pass-guide/) says whether the pass pays for itself. If you decide it does, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Going twice, or to Thorpe Park as well?** The Chessington Annual Pass is from £64. The **Merlin Essential Pass, £139**, covers both parks, [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/) and the London Eye, but is barred on busy days, including 19 and 26 to 27 December 2026; the £239 Gold Pass adds free parking.
 
 ## Booking through GetYourGuide

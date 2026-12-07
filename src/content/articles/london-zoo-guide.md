@@ -96,7 +96,7 @@ ZSL says it doesn't run many deals. These are the ones on its own [offers page](
 | Discount | What you get | How it works |
 | :--- | :--- | :--- |
 | **[National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/)** | Two in for the price of one; the cheaper ticket is free | Book through the [Days Out Guide's London Zoo page](https://www.daysoutguide.co.uk/london-zoo), no code needed. Show your zoo tickets and a valid National Rail ticket for each of you at the gate |
-| **The London Pass / Go City Explorer Pass** | Entry included | Show the pass at admissions; no booking. See our [London Pass guide](/articles/london-pass-guide/) |
+| **The London Pass / Go City Explorer Pass** | Entry included | Show the pass at admissions; no booking. See our [London Pass guide](/articles/london-pass-guide/), or buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=london-zoo-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a> |
 | **Blue Peter badge** | Free entry for a child aged 5–15 with a full-paying adult | **Gate only**: the adult ticket must be bought on arrival, one adult per badge-holder |
 | **Universal Credit tickets** | Reduced-price entry for up to six people in a household | For Universal Credit, Pension Credit, New Style ESA or New Style JSA. Online in advance only, with proof of a qualifying payment within a month of the visit |
 | **Blue Light Card / Defence Discount Service** | Discount on dated tickets | Claim through the card scheme's own site; show the card at the gate |

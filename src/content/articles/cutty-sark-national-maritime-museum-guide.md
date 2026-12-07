@@ -86,7 +86,7 @@ Current dates and entry times:
 - **National Rail 2FOR1:** Cutty Sark is one of the attractions in the scheme when you travel to London by train. Download the voucher from [Days Out Guide's Cutty Sark page](https://www.daysoutguide.co.uk/cutty-sark); our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) has the validity rules.
 - **Art Pass, Museums Association, English Heritage:** all three memberships get a reduced Cutty Sark ticket. RMG's ticket page says the National Art Pass gives half-price admission to its sites and temporary exhibitions.
 - **Max Card:** 10% off, applied through the link on RMG's Cutty Sark page.
-- **London Pass:** Cutty Sark is a £22 attraction, which rarely tips a sightseeing pass into profit. The [London Pass guide](/articles/london-pass-guide/) does the arithmetic.
+- **London Pass:** Cutty Sark is a £22 attraction, which rarely tips a sightseeing pass into profit. The [London Pass guide](/articles/london-pass-guide/) does the arithmetic; if it works for your list, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=cutty-sark-national-maritime-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Membership:** an individual Royal Museums Greenwich Membership is £48 by Direct Debit or £58 as a one-off payment; a family Membership is from £56 or £66. It gives free unlimited entry to Cutty Sark and to exhibitions at the National Maritime Museum. Family Members also get Ahoy! free.
 
 ### Combination tickets since the Observatory closed

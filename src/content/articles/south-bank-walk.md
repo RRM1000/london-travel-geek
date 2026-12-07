@@ -237,7 +237,7 @@ For the full picture — the chains that fill the gaps, and the restaurants wort
 
 **What never closes:** the river path itself, Westminster and Tower Bridges, the Undercroft, Leake Street, and the views. The walk works on a wet Monday in January; it just needs a different lunch.
 
-> 💡 **A London Pass covers four stops on this walk.** Three of its inclusions sit on the route, the **London Eye** at stop one, the **County Hall attractions** at stop two and **HMS Belfast** at stop ten, plus Tower Bridge's high walkways at the finish. Two of those in a day is roughly the break-even point. Our [London Pass guide](/articles/london-pass-guide/) works through whether it is worth it for the way you travel.
+> 💡 **A London Pass covers four stops on this walk.** Three of its inclusions sit on the route, the **London Eye** at stop one, the **County Hall attractions** at stop two and **HMS Belfast** at stop ten, plus Tower Bridge's high walkways at the finish. Two of those in a day is roughly the break-even point. Our [London Pass guide](/articles/london-pass-guide/) works through whether it is worth it for the way you travel, and you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=south-bank-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 
 **On time of day:** walking west to east, the morning sun is in your face and the afternoon sun is behind you. Tate Modern's late opening on Friday and Saturday also suits a later start.
 

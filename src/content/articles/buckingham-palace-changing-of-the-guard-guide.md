@@ -110,7 +110,7 @@ Three separate Royal Collection Trust venues sit at Buckingham Palace: the **Sta
 | **State Rooms** (summer) | Early July to late September (8 Jul–26 Sep in 2027) | **£35.00** adv / £39.00 day | **£23.00** adv / £26.00 day | **£17.50** adv / £19.50 day | Timed entry in 15-min slots; includes multimedia guide and garden exit walk. Under-5s free. |
 | **East Wing Guided Tour** (winter) | **Until 31 Jan 2027** | **£100.00** | **£100.00** | **£100.00** | Pre-booked guided tour of the East Wing while the State Rooms are closed for winter. |
 | **The King's Gallery** | Daily **10:00–17:30** (last entry 16:15) during exhibitions | **£22.00** (2026) / £24.00 (2027) | **£14.00** (2026) / £15.50 (2027) | **£11.00** (2026) / £12.00 (2027) | Advance timed booking required. |
-| **The Royal Mews** | Closed for winter; reopens **4 Mar 2027**, Thu–Mon **10:00–17:00** (last entry 16:00) | **£18.00** | **£12.00** | **£9.00** | Includes multimedia guide and free 45-min warder tour. Included on [The London Pass](/articles/london-pass-guide/). |
+| **The Royal Mews** | Closed for winter; reopens **4 Mar 2027**, Thu–Mon **10:00–17:00** (last entry 16:00) | **£18.00** | **£12.00** | **£9.00** | Includes multimedia guide and free 45-min warder tour. Included on [The London Pass](/articles/london-pass-guide/), which you can buy as <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=buckingham-palace-changing-of-the-guard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>. |
 
 ### Two ways to cut the cost
 

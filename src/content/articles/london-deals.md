@@ -56,7 +56,7 @@ The offers ending soonest come first, then deals that run every day. Click one f
 ## Days out and attractions
 
 - 🚆 **[National Rail 2-for-1](/articles/national-rail-2for1-london-attractions/)**: a free second entry at the Tower of London, Kew and Westminster Abbey with a train ticket.
-- 🎟️ **[Is the London Pass worth it?](/articles/london-pass-guide/)**: which itineraries it pays on and which it loses on.
+- 🎟️ **[Is the London Pass worth it?](/articles/london-pass-guide/)**: which itineraries it pays on and which it loses on. If it suits yours, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=london-deals" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - 🧭 **[London on a budget](/articles/london-on-a-budget/)**: what a careful day and a comfortable day cost, and how to pay less for each part.
 
 ## Gyms, spas, cinemas and games

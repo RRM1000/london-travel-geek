@@ -122,7 +122,7 @@ For a London trip alone, the five-attraction ticket at £59 is cheaper. The pass
 
 ### The London Pass
 
-Madame Tussauds is on the London Pass from Go City, and the pass still needs a booked Tussauds slot. Whether a pass beats buying tickets depends on how many sights you fit in a day: our [London Pass guide](/articles/london-pass-guide/) does the arithmetic.
+Madame Tussauds is on the London Pass from Go City, and the pass still needs a booked Tussauds slot. Whether a pass beats buying tickets depends on how many sights you fit in a day: our [London Pass guide](/articles/london-pass-guide/) does the arithmetic. You can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=madame-tussauds-london-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 
 ### One third off by train
 

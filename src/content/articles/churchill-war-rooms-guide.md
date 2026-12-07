@@ -184,7 +184,7 @@ IWM says the quietest time is the afternoon, after 3pm, though school and tour g
 - ⚓ **[HMS Belfast Guide](/articles/hms-belfast-guide/)** — IWM's Second World War cruiser on the Thames, with the same membership.
 - 🖼️ **[Best Museums in London](/articles/best-museums-london/)** — 17 compared, most of them free.
 - 🎖️ **[Imperial War Museum London Guide](/articles/imperial-war-museum-london-guide/)** — the free IWM museum in Lambeth, with the First World War, Second World War and Holocaust galleries.
-- 🎟️ **[The London Pass Guide](/articles/london-pass-guide/)** — which London attractions are included and how to calculate whether the pass pays off.
+- 🎟️ **[The London Pass Guide](/articles/london-pass-guide/)** — which London attractions are included and how to calculate whether the pass pays off. For the other sights the pass does cover, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=churchill-war-rooms-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** — money-saving booking rules and free museums across Central London.
 - 🚇 **[Getting Around London: Transport Guide](/articles/getting-around-london-transport-guide/)** — Tube fares, contactless payments, and bus navigation.
 - ♿ **[Step-Free London](/articles/step-free-london/)** — the lift into the bunker, the 68cm pinch point, and step-free routes across the city.

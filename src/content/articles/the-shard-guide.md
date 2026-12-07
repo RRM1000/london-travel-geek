@@ -109,7 +109,7 @@ Read the [full terms](https://www.theviewfromtheshard.com/view-guarantee/) befor
 ## Discounts that apply
 
 - **National Rail 2FOR1.** Two entries for the price of one full-price general ticket for visitors travelling by train. It is booked on the Shard's own site 24 hours ahead and is listed until 31 December 2026. The [Days Out Guide](https://www.daysoutguide.co.uk/) issues the offer, and our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) explains how vouchers work.
-- **The London Pass (Go City).** Entry is included, and holders reserve a slot through Go City. Whether it pays depends on what else you visit: our [London Pass guide](/articles/london-pass-guide/) does the sums.
+- **The London Pass (Go City).** Entry is included, and holders reserve a slot through Go City. Whether it pays depends on what else you visit: our [London Pass guide](/articles/london-pass-guide/) does the sums. You can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 - **Mastercard Priceless.** The VIP ticket in the table above is for cardholders only.
 - **GetYourGuide.** The <a href="https://www.getyourguide.com/activity/-t24625?partner_id=WWP7I0R&amp;cmp=the-shard-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">View from The Shard listing on GetYourGuide</a> lets you compare dates and prices against the official booking page; check its cancellation terms before you buy.
 - **Free entry.** A carer for a registered disabled visitor goes in free, standard entry only, and Blue Badge Guides go in free with their badge and no booking.
