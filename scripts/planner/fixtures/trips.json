@@ -3,159 +3,894 @@
   "trips": [
     {
       "name": "01-family-of-four-3-days-jan",
-      "answers": { "arrive": "2027-01-05", "depart": "2027-01-07", "interests": [ "family", "museums", "science", "parks-walks" ], "budget": "mid", "children": "5to11", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "area", "area": "south-kensington" } }
+      "answers": {
+        "arrive": "2027-01-05",
+        "depart": "2027-01-07",
+        "interests": [
+          "family",
+          "museums",
+          "science",
+          "parks-walks"
+        ],
+        "budget": "mid",
+        "children": "5to11",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "area",
+          "area": "south-kensington"
+        }
+      }
     },
     {
       "name": "02-solo-museum-fan",
-      "answers": { "arrive": "2027-01-12", "depart": "2027-01-14", "interests": [ "museums", "art", "history-royalty" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-12",
+        "depart": "2027-01-14",
+        "interests": [
+          "museums",
+          "art",
+          "history-royalty"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "03-shoestring-couple-weekend",
-      "answers": { "arrive": "2027-01-08", "depart": "2027-01-10", "interests": [ "free", "parks-walks", "food-markets" ], "budget": "shoestring", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "suggest", "hotelBudget": "budget" } }
+      "answers": {
+        "arrive": "2027-01-08",
+        "depart": "2027-01-10",
+        "interests": [
+          "free",
+          "parks-walks",
+          "food-markets"
+        ],
+        "budget": "shoestring",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "suggest",
+          "hotelBudget": "budget"
+        }
+      }
     },
     {
       "name": "04-harry-potter-fans-teens",
-      "answers": { "arrive": "2027-01-19", "depart": "2027-01-22", "interests": [ "film-harry-potter", "family", "shopping" ], "budget": "mid", "children": "teens", "pace": "packed", "firstVisit": true, "stay": { "kind": "area", "area": "kings-cross" } }
+      "answers": {
+        "arrive": "2027-01-19",
+        "depart": "2027-01-22",
+        "interests": [
+          "film-harry-potter",
+          "family",
+          "shopping"
+        ],
+        "budget": "mid",
+        "children": "teens",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "area",
+          "area": "kings-cross"
+        }
+      }
     },
     {
       "name": "05-first-timer-one-day",
-      "answers": { "arrive": "2027-01-16", "depart": "2027-01-16", "interests": [ "history-royalty", "views" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-16",
+        "depart": "2027-01-16",
+        "interests": [
+          "history-royalty",
+          "views"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "06-seven-day-repeat-visitor",
-      "answers": { "arrive": "2027-01-24", "depart": "2027-01-30", "interests": [ "art", "parks-walks", "food-markets", "shopping", "nightlife" ], "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "area", "area": "shoreditch" } }
+      "answers": {
+        "arrive": "2027-01-24",
+        "depart": "2027-01-30",
+        "interests": [
+          "art",
+          "parks-walks",
+          "food-markets",
+          "shopping",
+          "nightlife"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "area",
+          "area": "shoreditch"
+        }
+      }
     },
     {
       "name": "07-sports-fan-match-weekend",
-      "answers": { "arrive": "2027-02-13", "depart": "2027-02-15", "interests": [ "sport", "nightlife" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "suggest", "hotelBudget": "mid" } }
+      "answers": {
+        "arrive": "2027-02-13",
+        "depart": "2027-02-15",
+        "interests": [
+          "sport",
+          "nightlife"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "suggest",
+          "hotelBudget": "mid"
+        }
+      }
     },
     {
       "name": "08-no-dates-three-days",
-      "answers": { "days": 3, "interests": [ "museums", "history-royalty", "theatre" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "days": 3,
+        "interests": [
+          "museums",
+          "history-royalty",
+          "theatre"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "09-treat-couple-four-days",
-      "answers": { "arrive": "2027-01-20", "depart": "2027-01-23", "interests": [ "theatre", "food-markets", "shopping", "views" ], "budget": "treat", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "suggest", "hotelBudget": "luxury" } }
+      "answers": {
+        "arrive": "2027-01-20",
+        "depart": "2027-01-23",
+        "interests": [
+          "theatre",
+          "food-markets",
+          "shopping",
+          "views"
+        ],
+        "budget": "treat",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "suggest",
+          "hotelBudget": "luxury"
+        }
+      }
     },
     {
       "name": "10-teens-three-days",
-      "answers": { "arrive": "2027-01-27", "depart": "2027-01-29", "interests": [ "sport", "science", "museums", "shopping" ], "budget": "mid", "children": "teens", "pace": "packed", "firstVisit": true, "stay": { "kind": "area", "area": "paddington" } }
+      "answers": {
+        "arrive": "2027-01-27",
+        "depart": "2027-01-29",
+        "interests": [
+          "sport",
+          "science",
+          "museums",
+          "shopping"
+        ],
+        "budget": "mid",
+        "children": "teens",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "area",
+          "area": "paddington"
+        }
+      }
     },
     {
       "name": "11-toddler-weekend-shoestring",
-      "answers": { "arrive": "2027-01-09", "depart": "2027-01-10", "interests": [ "family", "parks-walks" ], "budget": "shoestring", "children": "under5", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-09",
+        "depart": "2027-01-10",
+        "interests": [
+          "family",
+          "parks-walks"
+        ],
+        "budget": "shoestring",
+        "children": "under5",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "12-history-and-royalty-first-timers",
-      "answers": { "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "history-royalty", "views" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": true, "stay": { "kind": "area", "area": "westminster" } }
+      "answers": {
+        "arrive": "2027-01-26",
+        "depart": "2027-01-28",
+        "interests": [
+          "history-royalty",
+          "views"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "area",
+          "area": "westminster"
+        }
+      }
     },
     {
       "name": "13-nightlife-friends-weekend",
-      "answers": { "arrive": "2027-01-29", "depart": "2027-01-31", "interests": [ "nightlife", "food-markets" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "area", "area": "soho" } }
+      "answers": {
+        "arrive": "2027-01-29",
+        "depart": "2027-01-31",
+        "interests": [
+          "nightlife",
+          "food-markets"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "area",
+          "area": "soho"
+        }
+      }
     },
     {
       "name": "14-monday-single-day",
-      "answers": { "arrive": "2027-01-18", "depart": "2027-01-18", "interests": [ "museums", "history-royalty" ], "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-18",
+        "depart": "2027-01-18",
+        "interests": [
+          "museums",
+          "history-royalty"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "15-london-eye-in-january",
-      "answers": { "arrive": "2027-01-12", "depart": "2027-01-13", "interests": [ "views", "family" ], "budget": "mid", "children": "5to11", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-12",
+        "depart": "2027-01-13",
+        "interests": [
+          "views",
+          "family"
+        ],
+        "budget": "mid",
+        "children": "5to11",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "16-summer-state-rooms",
-      "answers": { "arrive": "2027-07-20", "depart": "2027-07-22", "interests": [ "history-royalty", "parks-walks" ], "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-07-20",
+        "depart": "2027-07-22",
+        "interests": [
+          "history-royalty",
+          "parks-walks"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "17-christmas-week-family",
-      "answers": { "arrive": "2026-12-23", "depart": "2026-12-28", "interests": [ "free", "family" ], "budget": "shoestring", "children": "5to11", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2026-12-23",
+        "depart": "2026-12-28",
+        "interests": [
+          "free",
+          "family"
+        ],
+        "budget": "shoestring",
+        "children": "5to11",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "18-no-dates-seven-day-repeat",
-      "answers": { "days": 7, "interests": [ "museums", "art", "parks-walks" ], "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" } }
+      "answers": {
+        "days": 7,
+        "interests": [
+          "museums",
+          "art",
+          "parks-walks"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "19-shopping-and-food-two-days",
-      "answers": { "arrive": "2027-01-15", "depart": "2027-01-16", "interests": [ "shopping", "food-markets" ], "budget": "treat", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "area", "area": "covent-garden" } }
+      "answers": {
+        "arrive": "2027-01-15",
+        "depart": "2027-01-16",
+        "interests": [
+          "shopping",
+          "food-markets"
+        ],
+        "budget": "treat",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "area",
+          "area": "covent-garden"
+        }
+      }
     },
     {
       "name": "20-theatre-lover-five-days",
-      "answers": { "arrive": "2027-02-02", "depart": "2027-02-06", "interests": [ "theatre", "museums", "art" ], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "suggest", "hotelBudget": "mid" } }
+      "answers": {
+        "arrive": "2027-02-02",
+        "depart": "2027-02-06",
+        "interests": [
+          "theatre",
+          "museums",
+          "art"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "suggest",
+          "hotelBudget": "mid"
+        }
+      }
     },
     {
       "name": "21-first-timer-no-interests-3-days",
-      "answers": { "arrive": "2027-01-13", "depart": "2027-01-15", "interests": [], "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-13",
+        "depart": "2027-01-15",
+        "interests": [],
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "22-repeat-visitor-no-interests-2-days",
-      "answers": { "arrive": "2027-01-21", "depart": "2027-01-22", "interests": [], "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-21",
+        "depart": "2027-01-22",
+        "interests": [],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "23-italian-and-pubs",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-21", "interests": [ "food-markets" ], "subs": { "food-markets": [ "cuisine:italian", "pubs" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-19",
+        "depart": "2027-01-21",
+        "interests": [
+          "food-markets"
+        ],
+        "subs": {
+          "food-markets": [
+            "cuisine:italian",
+            "pubs"
+          ]
+        }
+      }
     },
     {
       "name": "24-korean-street-food-markets",
-      "answers": { "budget": "shoestring", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "food-markets" ], "subs": { "food-markets": [ "cuisine:korean", "street-food", "markets" ] } }
+      "answers": {
+        "budget": "shoestring",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-26",
+        "depart": "2027-01-28",
+        "interests": [
+          "food-markets"
+        ],
+        "subs": {
+          "food-markets": [
+            "cuisine:korean",
+            "street-food",
+            "markets"
+          ]
+        }
+      }
     },
     {
       "name": "25-afternoon-tea-treat",
-      "answers": { "budget": "treat", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-14", "depart": "2027-01-15", "interests": [ "food-markets" ], "subs": { "food-markets": [ "afternoon-tea" ] } }
+      "answers": {
+        "budget": "treat",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-14",
+        "depart": "2027-01-15",
+        "interests": [
+          "food-markets"
+        ],
+        "subs": {
+          "food-markets": [
+            "afternoon-tea"
+          ]
+        }
+      }
     },
     {
       "name": "26-vintage-antiques-markets",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-22", "depart": "2027-01-24", "interests": [ "shopping" ], "subs": { "shopping": [ "vintage", "antiques", "markets" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-22",
+        "depart": "2027-01-24",
+        "interests": [
+          "shopping"
+        ],
+        "subs": {
+          "shopping": [
+            "vintage",
+            "antiques",
+            "markets"
+          ]
+        }
+      }
     },
     {
       "name": "27-film-screenings-and-locations",
-      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-12", "depart": "2027-01-14", "interests": [ "film" ], "subs": { "film": [ "screenings", "filming-locations" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-12",
+        "depart": "2027-01-14",
+        "interests": [
+          "film"
+        ],
+        "subs": {
+          "film": [
+            "screenings",
+            "filming-locations"
+          ]
+        }
+      }
     },
     {
       "name": "28-harry-potter-studio-tour",
-      "answers": { "budget": "mid", "children": "5to11", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-22", "interests": [ "harry-potter", "film" ], "subs": { "film": [ "studio-tours" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "5to11",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-19",
+        "depart": "2027-01-22",
+        "interests": [
+          "harry-potter",
+          "film"
+        ],
+        "subs": {
+          "film": [
+            "studio-tours"
+          ]
+        }
+      }
     },
     {
       "name": "29-science-museums-football",
-      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-03-20", "depart": "2027-03-22", "interests": [ "museums", "sport" ], "subs": { "museums": [ "science" ], "sport": [ "football" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-03-20",
+        "depart": "2027-03-22",
+        "interests": [
+          "museums",
+          "sport"
+        ],
+        "subs": {
+          "museums": [
+            "science"
+          ],
+          "sport": [
+            "football"
+          ]
+        }
+      }
     },
     {
       "name": "30-rugby-match-weekend",
-      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-02-19", "depart": "2027-02-21", "interests": [ "sport" ], "subs": { "sport": [ "rugby" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-02-19",
+        "depart": "2027-02-21",
+        "interests": [
+          "sport"
+        ],
+        "subs": {
+          "sport": [
+            "rugby"
+          ]
+        }
+      }
     },
     {
       "name": "31-cricket-and-tennis-summer",
-      "answers": { "budget": "mid", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-06-28", "depart": "2027-06-30", "interests": [ "sport" ], "subs": { "sport": [ "cricket", "tennis" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-06-28",
+        "depart": "2027-06-30",
+        "interests": [
+          "sport"
+        ],
+        "subs": {
+          "sport": [
+            "cricket",
+            "tennis"
+          ]
+        }
+      }
     },
     {
       "name": "32-old-stored-film-harry-potter",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-21", "interests": [ "film-harry-potter" ] }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-19",
+        "depart": "2027-01-21",
+        "interests": [
+          "film-harry-potter"
+        ]
+      }
     },
     {
       "name": "33-hard-to-book-dinners",
-      "answers": { "budget": "treat", "children": "none", "pace": "packed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-12", "depart": "2027-01-14", "interests": [ "food-markets", "theatre" ] }
+      "answers": {
+        "budget": "treat",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-12",
+        "depart": "2027-01-14",
+        "interests": [
+          "food-markets",
+          "theatre"
+        ]
+      }
     },
     {
       "name": "34-five-days-day-trips-no-subs",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-23", "interests": [ "day-trips" ] }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-19",
+        "depart": "2027-01-23",
+        "interests": [
+          "day-trips"
+        ]
+      }
     },
     {
       "name": "35-three-days-day-trips-coast",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "day-trips", "museums" ], "subs": { "day-trips": [ "coast" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-26",
+        "depart": "2027-01-28",
+        "interests": [
+          "day-trips",
+          "museums"
+        ],
+        "subs": {
+          "day-trips": [
+            "coast"
+          ]
+        }
+      }
     },
     {
       "name": "36-five-days-two-city-day-trips",
-      "answers": { "arrive": "2027-01-19", "depart": "2027-01-23", "interests": [ "day-trips", "history-royalty" ], "dayTrips": 2, "subs": { "day-trips": [ "cities" ] }, "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-19",
+        "depart": "2027-01-23",
+        "interests": [
+          "day-trips",
+          "history-royalty"
+        ],
+        "dayTrips": 2,
+        "subs": {
+          "day-trips": [
+            "cities"
+          ]
+        },
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "37-three-days-three-day-trips-asked",
-      "answers": { "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "day-trips" ], "dayTrips": 3, "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" } }
+      "answers": {
+        "arrive": "2027-01-26",
+        "depart": "2027-01-28",
+        "interests": [
+          "day-trips"
+        ],
+        "dayTrips": 3,
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     },
     {
       "name": "38-shopping-luxury-department-stores",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": false, "stay": { "kind": "unknown" }, "arrive": "2027-01-19", "depart": "2027-01-21", "interests": [ "shopping" ], "subs": { "shopping": [ "luxury", "department-stores" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-19",
+        "depart": "2027-01-21",
+        "interests": [
+          "shopping"
+        ],
+        "subs": {
+          "shopping": [
+            "luxury",
+            "department-stores"
+          ]
+        }
+      }
     },
     {
       "name": "39-shopping-high-street-first-timer",
-      "answers": { "budget": "mid", "children": "none", "pace": "relaxed", "firstVisit": true, "stay": { "kind": "unknown" }, "arrive": "2027-01-26", "depart": "2027-01-28", "interests": [ "shopping", "museums" ], "subs": { "shopping": [ "high-street" ] } }
+      "answers": {
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        },
+        "arrive": "2027-01-26",
+        "depart": "2027-01-28",
+        "interests": [
+          "shopping",
+          "museums"
+        ],
+        "subs": {
+          "shopping": [
+            "high-street"
+          ]
+        }
+      }
+    },
+    {
+      "name": "40-theatre-lovers-musicals-four-nights",
+      "answers": {
+        "arrive": "2027-02-09",
+        "depart": "2027-02-12",
+        "interests": [
+          "theatre",
+          "food-markets"
+        ],
+        "subs": {
+          "theatre": [
+            "musicals"
+          ]
+        },
+        "loves": [
+          "theatre"
+        ],
+        "budget": "mid",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "area",
+          "area": "covent-garden"
+        }
+      }
+    },
+    {
+      "name": "41-theatre-liked-plays-five-days",
+      "answers": {
+        "arrive": "2027-03-02",
+        "depart": "2027-03-06",
+        "interests": [
+          "theatre",
+          "art",
+          "history-royalty"
+        ],
+        "subs": {
+          "theatre": [
+            "plays"
+          ],
+          "art": [
+            "modern"
+          ]
+        },
+        "budget": "mid",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
+    },
+    {
+      "name": "42-history-palaces-loved",
+      "answers": {
+        "days": 3,
+        "interests": [
+          "history-royalty",
+          "views"
+        ],
+        "subs": {
+          "history-royalty": [
+            "palaces"
+          ],
+          "views": [
+            "free"
+          ]
+        },
+        "loves": [
+          "history-royalty"
+        ],
+        "budget": "treat",
+        "children": "none",
+        "pace": "packed",
+        "firstVisit": true,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
+    },
+    {
+      "name": "43-parks-gardens-water",
+      "answers": {
+        "days": 2,
+        "interests": [
+          "parks-walks"
+        ],
+        "subs": {
+          "parks-walks": [
+            "gardens",
+            "water"
+          ]
+        },
+        "budget": "shoestring",
+        "children": "none",
+        "pace": "relaxed",
+        "firstVisit": false,
+        "stay": {
+          "kind": "unknown"
+        }
+      }
     }
   ],
   "fakeShopping": [
@@ -167,7 +902,8 @@
       "lat": 51.5154,
       "lng": -0.1419,
       "station": null,
-      "interests": [ "shopping"
+      "interests": [
+        "shopping"
       ],
       "visit_minutes": 120,
       "price_band": "free",
@@ -188,7 +924,9 @@
       "source_url": null,
       "checked_on": "2026-12-06",
       "notes": null,
-      "shop_tags": [ "high-street", "luxury"
+      "shop_tags": [
+        "high-street",
+        "luxury"
       ]
     },
     {
@@ -199,7 +937,8 @@
       "lat": 51.5142,
       "lng": -0.1445,
       "station": null,
-      "interests": [ "shopping"
+      "interests": [
+        "shopping"
       ],
       "visit_minutes": 120,
       "price_band": "free",
@@ -207,7 +946,15 @@
       "price_note": null,
       "free": true,
       "children": null,
-      "hours": { "mon": "10:00-20:00", "tue": "10:00-20:00", "wed": "10:00-20:00", "thu": "10:00-20:00", "fri": "10:00-20:00", "sat": "10:00-20:00", "sun": "12:00-18:00" },
+      "hours": {
+        "mon": "10:00-20:00",
+        "tue": "10:00-20:00",
+        "wed": "10:00-20:00",
+        "thu": "10:00-20:00",
+        "fri": "10:00-20:00",
+        "sat": "10:00-20:00",
+        "sun": "12:00-18:00"
+      },
       "closed_days": [],
       "closed_dates": [],
       "seasonal": null,
@@ -220,7 +967,8 @@
       "source_url": null,
       "checked_on": "2026-12-06",
       "notes": null,
-      "shop_tags": [ "department-stores"
+      "shop_tags": [
+        "department-stores"
       ]
     }
   ]

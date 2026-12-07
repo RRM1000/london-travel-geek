@@ -5,6 +5,7 @@
 // edge function cannot read the site's source tree.
 import type { PlannerData } from "./types.ts";
 import hotelsFile from "./hotels.json" with { type: "json" };
+import showsFile from "./shows.json" with { type: "json" };
 
 export type Query = (sql: string, params?: unknown[]) => Promise<any[]>;
 
@@ -84,5 +85,6 @@ export async function loadPlannerData(query: Query, opts: { hotels?: any[] } = {
     .map((t) => ({ ...t, rating: num(t.rating) }));
 
   const hotels = opts.hotels ?? (hotelsFile as any).hotels;
-  return { attractions, events, food, hotels, tours };
+  const shows = (showsFile as any).shows;
+  return { attractions, events, food, hotels, tours, shows };
 }

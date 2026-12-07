@@ -319,7 +319,23 @@ const SUB_SLUGS: Record<string, string[]> = {
   "day-trips:coast": ["brighton-and-the-seven-sisters", "whitstable"],
   "day-trips:theme-parks": ["chessington-world-of-adventures", "legoland-windsor", "paultons-park", "thorpe-park"],
   "day-trips:film": ["warner-bros-studio-tour-london"],
+  "art:old-masters": ["national-gallery", "wallace-collection", "dulwich-picture-gallery", "courtauld-gallery", "kenwood-house", "queens-house-greenwich", "royal-academy-of-arts"],
+  "art:modern": ["tate-modern", "saatchi-gallery", "serpentine-galleries", "whitechapel-gallery", "south-london-gallery", "moco-museum-london", "design-museum", "photographers-gallery"],
+  "art:british": ["tate-britain", "national-portrait-gallery", "guildhall-art-gallery-roman-amphitheatre", "leighton-house", "sir-john-soanes-museum"],
+  "art:street-art": ["banksy-walk-london", "leake-street-arches", "shoreditch-spitalfields-walk"],
+  "history-royalty:palaces": ["buckingham-palace-state-rooms", "kensington-palace", "hampton-court-palace", "tower-of-london", "eltham-palace", "ham-house", "old-royal-naval-college", "windsor-castle", "changing-of-the-guard", "ceremony-of-the-keys", "household-cavalry-museum", "blenheim-palace"],
+  "history-royalty:military": ["churchill-war-rooms", "imperial-war-museum-london", "hms-belfast", "national-maritime-museum", "household-cavalry-museum", "cutty-sark", "bletchley-park", "royal-hospital-chelsea"],
+  "history-royalty:churches": ["westminster-abbey", "st-pauls-cathedral", "southwark-cathedral", "westminster-cathedral", "st-dunstan-in-the-east", "christ-church-spitalfields", "all-hallows-by-the-tower", "st-stephen-walbrook", "st-mary-le-bow", "brompton-oratory"],
+  "history-royalty:ancient": ["british-museum", "london-mithraeum", "guildhall-art-gallery-roman-amphitheatre", "london-museum", "roman-baths-bath", "stonehenge"],
+  "history-royalty:literary": ["dickens-museum", "keats-house", "carlyles-house", "sherlock-holmes-museum", "shakespeares-globe", "british-library", "stratford-upon-avon"],
+  "parks-walks:gardens": ["kew-gardens", "chelsea-physic-garden", "barbican-conservatory", "isabella-plantation", "crossrail-place-roof-garden", "st-dunstan-in-the-east", "the-garden-at-120"],
+  "parks-walks:water": ["regents-canal-towpath", "little-venice", "kings-cross-camden-canal-walk", "south-bank-walk", "wapping-to-canary-wharf-walk", "canary-wharf-to-greenwich-walk", "london-waterbus", "st-katharine-docks"],
+  "parks-walks:swimming": ["brockwell-lido", "london-fields-lido", "parliament-hill-lido", "tooting-bec-lido", "hampstead-heath-bathing-ponds"],
+  "views:free": ["sky-garden", "the-garden-at-120", "horizon-22", "the-lookout-8-bishopsgate", "primrose-hill", "parliament-hill", "king-henrys-mound", "alexandra-palace", "one-new-change", "oxo-tower-viewing-gallery", "greenwich-park"],
+  "views:paid": ["the-view-from-the-shard", "london-eye", "arcelormittal-orbit", "lift-109-battersea-power-station", "the-monument", "tower-bridge-exhibition", "up-at-the-o2", "ifs-cloud-cable-car", "the-dare-skywalk"],
 };
+const SHOW_GENRE: Record<string, string> = { musicals: "Musical", plays: "Play", comedy: "Entertainment", dance: "Dance" };
+const SHOW_WORD: Record<string, string> = { Musical: "musical", Play: "play", Entertainment: "show", Dance: "dance show" };
 const SPORT_EVENT_RE: Record<string, RegExp> = {
   football: /football|fa cup|carabao|premier league|\b(arsenal|chelsea|spurs|tottenham|west ham|fulham|crystal palace|brentford|millwall)\b/i,
   rugby: /rugby|six nations|saracens|harlequins|twickenham/i,
@@ -348,6 +364,14 @@ function subBoost(c: Cand, ans: TripAnswers): number {
   if (has("day-trips")) for (const sub of subsOf(ans, "day-trips")) {
     if (SUB_SLUGS["day-trips:" + sub]?.includes(c.slug)) b += 3;
   }
+  for (const k of ["art", "history-royalty", "parks-walks", "views"] as Interest[]) {
+    if (!has(k)) continue;
+    for (const sub of subsOf(ans, k)) if (SUB_SLUGS[k + ":" + sub]?.includes(c.slug)) b += 3;
+  }
+  if (has("parks-walks")) for (const sub of subsOf(ans, "parks-walks")) {
+    if (sub === "big-parks" && BIG_PARKS.has(c.slug)) b += 3;
+    if (sub === "walks" && c.kind === "walk") b += 3;
+  }
   if (has("film")) for (const sub of subsOf(ans, "film")) {
     if (sub === "filming-locations" && c.interests.has("film") && c.raw?.kind !== "tour") b += 2;
     if (SUB_SLUGS["film:" + sub]?.includes(c.slug)) b += 3;
@@ -372,6 +396,8 @@ function scoreCand(c: Cand, ans: TripAnswers): number {
   const hit = (i: Interest) => (i === "free" ? c.free : i === "day-trips" ? c.dayTrip : c.interests.has(i));
   const hits = wanted.filter(hit).length;
   if (hits > 0) s += 3 + (hits - 1) * 1.2;
+  // Top-priority interests weigh more.
+  if (!c.dayTrip && (ans.loves ?? []).some((i) => wanted.includes(i) && hit(i))) s += 2.5;
   else if (wanted.length > 0) s -= 1.5;
   // First visit: the big sights matter. Repeat visit: they are the places they have already been.
   if (ans.firstVisit) { if (c.headline) s += 3.5; if (c.firstTimer) s += 1.5; }
@@ -647,6 +673,36 @@ function foodSlot(f: any, meal: "lunch" | "dinner" | "evening", ans: TripAnswers
   };
 }
 
+// ---------------------------------------------------------------- theatre
+const POP_RANK: Record<string, number> = { High: 3, Medium: 2, Low: 1 };
+/** An evening at the theatre: up to three shows running that night from Theatre Geek's list, the ticked kinds first. */
+function showEvening(shows: any[], iso: string | null, subs: string[], used: Set<string>, today: string): Slot {
+  const genres = subs.map((s) => SHOW_GENRE[s]).filter(Boolean);
+  const night = iso ?? today;
+  const on = shows.filter((s) => s.from && s.from <= night && (!s.to || s.to >= (iso ? night : addDays(today, 60))) && !used.has(s.slug)
+    && (!genres.length || genres.includes(s.genre)));
+  on.sort((a, b) => (POP_RANK[b.popularity] ?? 0) - (POP_RANK[a.popularity] ?? 0)
+    || (a.location === "West End" ? 0 : 1) - (b.location === "West End" ? 0 : 1) || a.name.localeCompare(b.name));
+  const pick = on.slice(0, 3);
+  for (const s of pick) used.add(s.slug);
+  const tg = "https://www.londontheatregeek.co.uk";
+  if (!pick.length) {
+    return {
+      slot: "evening", kind: "event", slug: "west-end-show", title: "A West End show", area: "West End",
+      text: "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
+      url: tg + "/", bookAhead: true, checkTimes: false,
+    };
+  }
+  const [first, ...rest] = pick;
+  const kind = genres.length === 1 ? SHOW_WORD[genres[0]] : "show";
+  const others = rest.length ? ` Also on ${iso ? "that night" : "now"}: ${rest.map((s) => `${s.name} at the ${s.venue.replace(/^The /, "")}`).join(" and ")}.` : "";
+  return {
+    slot: "evening", kind: "event", slug: "show-" + first.slug, title: first.name, area: first.venue,
+    text: `A ${first.genre === "Entertainment" ? "show" : SHOW_WORD[first.genre] ?? kind} at the ${first.venue.replace(/^The /, "")}.${others} Compare seats and prices on London Theatre Geek${iso && [5, 6].includes(weekdayOf(iso)) ? ", and book ahead: weekend nights sell first" : ""}.`,
+    url: `${tg}/shows/${first.slug}`, bookAhead: true, checkTimes: true,
+  };
+}
+
 // ---------------------------------------------------------------- tours
 
 const TOUR_ALIAS: Record<string, string> = {
@@ -806,7 +862,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       || /required|recommended/i.test(String(e.attributes?.["Booking Required"] ?? ""));
     const c: Cand = {
       slug: `event-${e.id}`, title: String(e.name), kind: "event", areaSlug: gslug || areaSlug(e.place_area ?? ""),
-      area: ((x: string) => (/[A-Zs']/.test(x) ? x : prettyArea(x)))(e.place_area || (/area-guide$/.test(String(guide)) ? gslug : "") || String(e.venue_name ?? "").split(",")[0]), lat: pt.lat, lng: pt.lng, minutes: eventMinutes(e), free: false, price: null,
+      area: ((x: string) => (/[A-Z]/.test(x) ? x : prettyArea(x)))(e.place_area || (/area-guide$/.test(String(guide)) ? gslug : "") || String(e.venue_name ?? "").split(",")[0]), lat: pt.lat, lng: pt.lng, minutes: eventMinutes(e), free: false, price: null,
       interests: new Set(ints), headline: false, firstTimer: false, children: null, timed: false, booking: bookAhead ? "recommended" : "none",
       bookAhead, indoor: "mixed", raw: { kind: "event" }, isEvent: true, ev: e, dayTrip: false,
       url: guide ? (e.attributes?.guide ? guideUrl(String(guide)) : guideUrl(String(guide))) : (e.url || `${SITE}/whats-on/`), score: 0,
@@ -896,6 +952,9 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   const bookNow: Plan["bookNow"] = [];
   const bookSeen = new Set<string>();
   let showNights = 0;
+  // Theatre nights: one, or two on a trip of five days or more; three when theatre is a top priority.
+  const showNightCap = (ans.loves ?? []).includes("theatre") ? Math.min(3, n) : n >= 5 ? 2 : 1;
+  const showsUsed = new Set<string>();
   let walksPicked = 0;
   const dayInfo: { n: number; iso: string | null; picks: { c: Cand; slot: string }[]; skip: boolean }[] = [];
   const noInterests = ans.interests.length === 0;
@@ -1055,13 +1114,9 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
         text: slotText(c, { check: true, undatedClosed: "", undated: false }).replace("check the start time", c.ev.type === "sport" || c.ev.type === "sporting-event" ? "check the kick-off time" : "check the start time"),
         url: c.url, bookAhead: true, checkTimes: true,
       };
-    } else if (interestSet.has("theatre") && showNights < 2 && (!iso || (weekdayOf(iso) !== 0 && iso.slice(5) !== "12-25"))) {
+    } else if (interestSet.has("theatre") && showNights < showNightCap && (!iso || (weekdayOf(iso) !== 0 && iso.slice(5) !== "12-25"))) {
       showNights++;
-      evening = {
-        slot: "evening", kind: "event", slug: "west-end-show", title: "A West End show", area: "West End",
-        text: "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-        url: "https://www.londontheatregeek.co.uk/", bookAhead: true, checkTimes: false,
-      };
+      evening = showEvening(data.shows ?? [], iso, subsOf(ans, "theatre"), showsUsed, today);
     } else if (!relaxed) {
       const cen = centroid(ordered.map((p) => p.c)) ?? home ?? CENTRE;
       const lateOk = pool

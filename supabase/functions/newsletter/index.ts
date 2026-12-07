@@ -179,6 +179,11 @@ const SUBS: Record<string, string[]> = {
   "day-trips": ["castles-palaces", "cities", "coast", "theme-parks", "film"],
   museums: ["art", "science", "history"],
   sport: ["football", "rugby", "tennis", "cricket"],
+  art: ["old-masters", "modern", "british", "street-art"],
+  theatre: ["musicals", "plays", "comedy", "dance"],
+  "history-royalty": ["palaces", "military", "churches", "ancient", "literary"],
+  "parks-walks": ["big-parks", "gardens", "walks", "water", "swimming"],
+  views: ["free", "paid"],
 };
 const oneOf = <T extends string>(v: unknown, allowed: readonly T[]): T | null =>
   typeof v === "string" && (allowed as readonly string[]).includes(v) ? v as T : null;
@@ -227,6 +232,10 @@ function parseAnswers(a: unknown): TripAnswers | null {
     }
     if (Object.keys(subs).length) out.subs = subs as TripAnswers["subs"];
   }
+
+  // Top priorities: only interests that are ticked.
+  const loves = [...new Set(clean(x.loves, interests as string[]))] as Interest[];
+  if (loves.length) out.loves = loves;
 
   // How many day trips: a whole number from 0 to 3, nothing else.
   if (x.dayTrips !== undefined && x.dayTrips !== null) {

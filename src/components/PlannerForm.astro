@@ -52,6 +52,18 @@ const subGroups: Array<{ interest: string; label: string; options: string[][] }>
     ["theme-parks", "Theme parks"], ["film", "Harry Potter studio tour"],
   ] },
   { interest: "museums", label: "Museums", options: [["art", "Art"], ["science", "Science"], ["history", "History"]] },
+  { interest: "art", label: "Art galleries", options: [
+    ["old-masters", "Old masters"], ["modern", "Modern and contemporary"], ["british", "British art and portraits"], ["street-art", "Street art"],
+  ] },
+  { interest: "theatre", label: "Theatre", options: [["musicals", "Musicals"], ["plays", "Plays"], ["comedy", "Comedy and entertainment"], ["dance", "Dance and ballet"]] },
+  { interest: "history-royalty", label: "History and royalty", options: [
+    ["palaces", "Palaces and castles"], ["military", "War and military"], ["churches", "Churches and cathedrals"],
+    ["ancient", "Roman and ancient"], ["literary", "Writers and literature"],
+  ] },
+  { interest: "parks-walks", label: "Parks and walks", options: [
+    ["big-parks", "Big parks"], ["gardens", "Gardens"], ["walks", "Our walking routes"], ["water", "Canals and the river"], ["swimming", "Lidos and wild swimming"],
+  ] },
+  { interest: "views", label: "Views", options: [["free", "Free viewpoints"], ["paid", "Paid attractions"]] },
   { interest: "sport", label: "Sport", options: [["football", "Football"], ["rugby", "Rugby"], ["tennis", "Tennis"], ["cricket", "Cricket"]] },
 ];
 
@@ -98,6 +110,14 @@ const CONSENT =
       {interests.map(([value, label]) => (
         <label class="planner__chip"><input type="checkbox" name="interests" value={value} /> <span>{label}</span></label>
       ))}
+    </div>
+    <div class="planner__loves" id="planner-loves" hidden>
+      <p class="planner__subtitle">Any must-dos? <span class="planner__note planner__note--inline">(optional) Star the ones that matter most and the plan gives them more time. Starring theatre plans up to three show nights.</span></p>
+      <div class="planner__chips planner__chips--sub">
+        {interests.map(([value, label]) => (
+          <label class="planner__chip planner__chip--sub planner__chip--love" data-love-for={value} hidden><input type="checkbox" name="loves" value={value} /> <span>★ {label}</span></label>
+        ))}
+      </div>
     </div>
     {subGroups.map((g) => (
       <div class="planner__subs" data-subs-for={g.interest} hidden>
@@ -278,6 +298,15 @@ const CONSENT =
         box.hidden = !on;
         if (!on) Array.prototype.forEach.call(box.querySelectorAll('input[type="checkbox"]'), function (i) { i.checked = false; });
       });
+      var anyLove = false;
+      Array.prototype.forEach.call(form.querySelectorAll("[data-love-for]"), function (lab) {
+        var parent = form.querySelector('input[name="interests"][value="' + lab.getAttribute("data-love-for") + '"]');
+        var on = !!(parent && parent.checked);
+        lab.hidden = !on;
+        if (!on) lab.querySelector("input").checked = false;
+        if (on) anyLove = true;
+      });
+      $("planner-loves").hidden = !anyLove;
     }
     // Trip length in days, from the dates or the day count; 0 while dates are incomplete.
     function tripDays() {
@@ -333,6 +362,8 @@ const CONSENT =
       });
       if (Object.keys(subs).length) answers.subs = subs;
       if (answers.interests.indexOf("day-trips") !== -1) answers.dayTrips = Number(radio("dayTrips")) || 1;
+      var loves = Array.prototype.map.call(form.querySelectorAll('input[name="loves"]:checked'), function (i) { return i.value; });
+      if (loves.length) answers.loves = loves;
 
       if (radio("when") === "dates") {
         var a = $("arrive").value, d = $("depart").value;
@@ -504,6 +535,17 @@ const CONSENT =
     border-left: 3px solid var(--accent);
     border-radius: 0.5rem;
     background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+
+  .planner__loves {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .planner__loves[hidden],
+  .planner__chip--love[hidden] {
+    display: none;
   }
 
   .planner__subs[hidden] {

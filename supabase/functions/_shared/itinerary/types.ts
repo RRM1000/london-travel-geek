@@ -9,6 +9,7 @@ export interface TripAnswers {
   // day-trips: castles-palaces | cities | coast | theme-parks | film
   // shopping: high-street | luxury | department-stores | vintage | malls | antiques | markets
   subs?: Partial<Record<Interest, string[]>>;   // optional sub-options per ticked interest; they only add weight
+  loves?: Interest[];                            // ticked interests marked top priority: more weight, and more theatre nights
   budget: "shoestring"|"mid"|"treat";
   children: "none"|"under5"|"5to11"|"teens";
   pace: "relaxed"|"packed";
@@ -16,7 +17,7 @@ export interface TripAnswers {
   stay: { kind: "area"; area: string } | { kind: "unknown" } | { kind: "suggest"; hotelBudget: "budget"|"mid"|"luxury" };
 }
 
-export interface PlannerData { attractions: any[]; events: any[]; food: any[]; hotels: any[]; tours: any[]; }
+export interface PlannerData { attractions: any[]; events: any[]; food: any[]; hotels: any[]; tours: any[]; shows?: any[]; }
 
 export interface Slot {
   slot: "morning"|"afternoon"|"evening"|"lunch"|"dinner";
