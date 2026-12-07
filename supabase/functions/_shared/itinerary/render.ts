@@ -84,7 +84,7 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
   const a = (url: string, label: string, style = `color:${C.link};font-weight:600;`) =>
     `<a href="${esc(url)}"${rel(url)} style="${style}">${esc(label)}</a>`;
   const h: string[] = [];
-  h.push(`<p style="margin:0 0 6px;font-size:17px;">${esc(plan.intro)}</p>`);
+  h.push(`<p class="m-lg" style="margin:0 0 6px;font-size:17px;">${esc(plan.intro)}</p>`);
   h.push(button(links.tripUrl, "Open this plan on your phone", rel(links.tripUrl)));
   if (plan.bookNow.length) {
     h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 8px;"><tr><td style="background:#fff6e6;border-left:4px solid ${C.highlight};border-radius:10px;padding:14px 16px;">`);
@@ -99,7 +99,7 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
     h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0;border:1px solid ${C.line};border-radius:12px;border-collapse:separate;">`);
     h.push(`<tr><td style="background:${C.chrome};border-radius:11px 11px 0 0;padding:12px 16px;">`
       + `<p style="${SANS}font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#ff8a80;margin:0;">Day ${d.n}${when ? ` · ${esc(when)}` : ""}</p>`
-      + `<p style="${SERIF}font-size:20px;font-weight:700;color:#ffffff;margin:2px 0 0;">${esc(areas.charAt(0).toUpperCase() + areas.slice(1))}</p></td></tr>`);
+      + `<p class="m-xl" style="${SERIF}font-size:20px;font-weight:700;color:#ffffff;margin:2px 0 0;">${esc(areas.charAt(0).toUpperCase() + areas.slice(1))}</p></td></tr>`);
     const lab = labelsFor(d);
     const last = d.slots.length - 1;
     for (const [k, sl] of d.slots.entries()) {
@@ -107,7 +107,7 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
       const round = k === last && !d.rainSwap ? "border-radius:0 0 11px 11px;" : "";
       h.push(`<tr><td style="padding:14px 16px;${border}${round}">`
         + `<p style="${SANS}font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:${C.accent};margin:0 0 2px;">${lab[k]}</p>`
-        + `<p style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc(sl.area)}</span></p>`
+        + `<p class="m-lg" style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc(sl.area)}</span></p>`
         + `<p style="margin:0;">${esc(sl.text)}</p>`
         + (sl.tour ? `<p style="${SANS}margin:8px 0 0;font-size:14px;">Tour option: ${a(sl.tour.url, sl.tour.title)} (GetYourGuide)</p>` : "")
         + (sl.alt ? `<p style="${SANS}margin:8px 0 0;font-size:14px;color:${C.inkSoft};"><strong>Backup:</strong> ${a(sl.alt.url, sl.alt.title)}. ${esc(sl.alt.text)}</p>` : "")

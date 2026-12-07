@@ -31,7 +31,7 @@ export function renderEdition(ed: StoredEdition, o: RenderOptions): Mail {
   for (const s of sections) {
     if (s.title) { h.push(h2(s.title)); t.push(s.title.toUpperCase()); }
     for (const it of s.items) {
-      h.push(`<p style="margin:0 0 2px;font-size:17px;font-weight:700;">${link(it.url, it.title)}</p>`);
+      h.push(`<p class="m-lg" style="margin:0 0 2px;font-size:17px;font-weight:700;">${link(it.url, it.title)}</p>`);
       if (it.when) h.push(`<p style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;color:#6b7280;margin:0 0 2px;">${esc(it.when)}</p>`);
       if (it.text) h.push(p(esc(it.text), it.ticketUrl ? "margin-bottom:4px;" : ""));
       if (it.ticketUrl) h.push(p(`${link(it.ticketUrl, it.ticketLabel ? `Tickets: ${it.ticketLabel}` : "Tickets")}`, "font-size:14px;"));
