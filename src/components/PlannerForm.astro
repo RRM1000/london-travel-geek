@@ -108,17 +108,17 @@ const CONSENT =
     <legend>What are you into? <span class="planner__note">Tick as many as you like, or none for a general plan</span></legend>
     <div class="planner__chips">
       {interests.map(([value, label]) => (
-        <label class="planner__chip"><input type="checkbox" name="interests" value={value} /> <span>{label}</span></label>
+        <span class="planner__pick">
+          <label class="planner__chip"><input type="checkbox" name="interests" value={value} /> <span>{label}</span></label>
+          <label class="planner__star" data-love-for={value} hidden title="Must do">
+            <input type="checkbox" name="loves" value={value} />
+            <span aria-hidden="true">★</span>
+            <span class="planner__sr">Must do: {label}</span>
+          </label>
+        </span>
       ))}
     </div>
-    <div class="planner__loves" id="planner-loves" hidden>
-      <p class="planner__subtitle">Any must-dos? <span class="planner__note planner__note--inline">(optional) Star the ones that matter most and the plan gives them more time. Starring theatre plans up to three show nights.</span></p>
-      <div class="planner__chips planner__chips--sub">
-        {interests.map(([value, label]) => (
-          <label class="planner__chip planner__chip--sub planner__chip--love" data-love-for={value} hidden><input type="checkbox" name="loves" value={value} /> <span>★ {label}</span></label>
-        ))}
-      </div>
-    </div>
+    <p class="planner__hint planner__starhint" id="planner-loves" hidden>Tap the ★ on anything you can't miss and the plan gives it more time. Starring theatre plans up to three show nights.</p>
     {subGroups.map((g) => (
       <div class="planner__subs" data-subs-for={g.interest} hidden>
         {g.interest === "day-trips" && (
@@ -303,6 +303,7 @@ const CONSENT =
         var parent = form.querySelector('input[name="interests"][value="' + lab.getAttribute("data-love-for") + '"]');
         var on = !!(parent && parent.checked);
         lab.hidden = !on;
+        lab.parentNode.classList.toggle("planner__pick--on", on);
         if (!on) lab.querySelector("input").checked = false;
         if (on) anyLove = true;
       });
@@ -537,15 +538,67 @@ const CONSENT =
     background: color-mix(in srgb, var(--accent) 5%, transparent);
   }
 
-  .planner__loves {
-    display: grid;
-    gap: 0.5rem;
-    margin-top: 1rem;
+  .planner__pick {
+    position: relative;
+    display: block;
   }
 
-  .planner__loves[hidden],
-  .planner__chip--love[hidden] {
+  .planner__pick--on .planner__chip {
+    padding-right: 2.75rem;
+  }
+
+  .planner__star {
+    position: absolute;
+    top: 50%;
+    right: 0.4rem;
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 999px;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .planner__star[hidden] {
     display: none;
+  }
+
+  .planner__star:hover {
+    color: var(--accent);
+  }
+
+  .planner__star input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+
+  .planner__star:has(input:checked) {
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+  }
+
+  .planner__star:has(input:focus-visible) {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .planner__sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .planner__starhint {
+    margin-top: 0.75rem;
   }
 
   .planner__subs[hidden] {
