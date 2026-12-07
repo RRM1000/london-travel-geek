@@ -9,6 +9,7 @@
 //
 // ARTICLE LAYOUT, like /whats-on/ and /stay/, for the hero and the sidebar.
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import NewsletterSignup from "../../components/NewsletterSignup.astro";
 import heroImage from "../../assets/articles/london-theatre-guide/tkts-booth-leicester-square.jpg";
 import listingsJson from "../../data/listings.json";
 import theatreData from "../../data/theatre-shows.json";
@@ -95,6 +96,8 @@ const headings = [
     {shows.length
       ? <div class="wo__results" set:html={html} />
       : <p class="wo__status">Nothing is waiting to go on sale in the listings right now. Everything we list is on the <a href="/whats-on/">What's On page</a>.</p>}
+
+    <NewsletterSignup source="on-sale" />
 
     <h2 id="presales">Presales, and what they are</h2>
     <p>

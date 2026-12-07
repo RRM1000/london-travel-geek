@@ -17,6 +17,7 @@
 // theatre guide covers those.
 import { createHash } from "node:crypto";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import NewsletterSignup from "../../components/NewsletterSignup.astro";
 import heroImage from "../../assets/articles/best-live-music-venues-london/royal-albert-hall.jpg";
 import listingsJson from "../../data/listings.json";
 import { LABEL, addDays, upcoming, listHtml, firstRunDayOf, type Listings } from "../../lib/whats-on";
@@ -180,6 +181,8 @@ import { EVENTS_EMAIL } from "../../lib/remark-submit-event.mjs";
         happens in your browser. The listings above are the next {PAGE}.
       </p>
     </noscript>
+
+    <NewsletterSignup source="whats-on" />
 
     <h2 id="plan-the-night">Plan the night</h2>
     <ul>

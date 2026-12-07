@@ -1,0 +1,202 @@
+---
+// A stand-alone sign-up for the weekly emails, for readers who are not planning a trip.
+// Posts to the newsletter edge function's /subscribe route, which runs the same double
+// opt-in as the planner form. The list values must match LISTS in that function.
+interface Props {
+  source: string;
+  variant?: "page" | "footer";
+}
+const { source, variant = "page" } = Astro.props;
+
+const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/subscribe";
+const CONSENT = "Send me the London Travel Geek emails I have ticked. I can unsubscribe from any email, and each list asks me to confirm first.";
+const lists = [
+  ["weekend", "This weekend in London", "Thursdays: what is on from Friday to Sunday."],
+  ["on-sale", "On sale this week", "Mondays: shows and events whose tickets are about to go on sale."],
+];
+const id = `nl-${variant}`;
+---
+
+<form class={`nl nl--${variant}`} id={id} novalidate data-endpoint={ENDPOINT} data-consent={CONSENT} data-source={source}>
+  <p class="nl__title">{variant === "footer" ? "Get the weekly emails" : "Get this in your inbox."}</p>
+  <div class="nl__choices">
+    {lists.map(([value, label, hint]) => (
+      <label class="nl__choice">
+        <input type="checkbox" name="lists" value={value} checked />
+        <span><strong>{label}</strong>{variant === "page" && <small>{hint}</small>}</span>
+      </label>
+    ))}
+  </div>
+  <div class="nl__row">
+    <label class="nl__field">
+      <span class="nl__label">Email address</span>
+      <input type="email" name="email" inputmode="email" autocomplete="email" required maxlength="254" />
+    </label>
+    <button type="submit" class="button nl__submit">Sign up</button>
+  </div>
+  <div class="nl__trap" aria-hidden="true">
+    <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+  </div>
+  <p class="nl__msg" role="status" aria-live="polite" hidden></p>
+  <p class="nl__hint">We email you a link to confirm first. Every email has an unsubscribe link. <a href="/privacy/#emails">What we keep and why</a>.</p>
+</form>
+
+<script is:inline define:vars={{ id }}>
+  (function () {
+    var form = document.getElementById(id);
+    if (!form) return;
+    var msg = form.querySelector(".nl__msg");
+    var btn = form.querySelector(".nl__submit");
+    function say(text, bad) {
+      msg.textContent = text;
+      msg.hidden = false;
+      msg.classList.toggle("nl__msg--bad", !!bad);
+    }
+    form.addEventListener("submit", async function (ev) {
+      ev.preventDefault();
+      var email = form.elements.email.value.trim();
+      var lists = Array.prototype.map.call(form.querySelectorAll('input[name="lists"]:checked'), function (i) { return i.value; });
+      if (!lists.length) return say("Tick at least one email.", true);
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return say("Enter a valid email address.", true);
+      btn.disabled = true;
+      try {
+        var r = await fetch(form.dataset.endpoint, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            email: email,
+            lists: lists,
+            website: form.elements.website.value,
+            source: form.dataset.source,
+            consent: form.dataset.consent,
+          }),
+        });
+        var data = {};
+        try { data = await r.json(); } catch (e) {}
+        if (r.ok && data.ok) {
+          form.querySelector(".nl__row").hidden = true;
+          form.querySelector(".nl__choices").hidden = true;
+          return say(data.status === "confirmed"
+            ? "Done. You are already confirmed, so the emails you ticked will start with the next edition."
+            : "Check your inbox: we have sent a link to confirm. Nothing is sent until you click it.");
+        }
+        if (data.error === "email") return say("That email address doesn't look right.", true);
+        say("Something went wrong. Please try again in a minute.", true);
+      } catch (e) {
+        say("Something went wrong. Please try again in a minute.", true);
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  })();
+</script>
+
+<style>
+  .nl {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .nl--page {
+    margin-block: 2rem;
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+
+  .nl__title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+  .nl--footer .nl__title {
+    font-size: 0.95rem;
+  }
+
+  .nl__choices {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  .nl__choice {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    cursor: pointer;
+  }
+
+  .nl__choice input {
+    margin-top: 0.25rem;
+  }
+
+  .nl__choice small {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .nl--footer .nl__choice small,
+  .nl--footer .nl__hint {
+    color: inherit;
+    opacity: 0.8;
+  }
+
+  .nl__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: end;
+  }
+
+  .nl__field {
+    display: grid;
+    flex: 1 1 14rem;
+    gap: 0.3rem;
+    font-weight: 650;
+    font-size: 0.9rem;
+  }
+
+  .nl__field input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 0.5rem;
+    font: inherit;
+    font-weight: 400;
+    background: var(--surface);
+    color: var(--ink);
+  }
+
+  .nl__msg {
+    margin: 0;
+    font-weight: 650;
+  }
+
+  .nl__msg--bad {
+    color: var(--accent-deep);
+  }
+
+  .nl--footer .nl__msg--bad {
+    color: inherit;
+  }
+
+  .nl__hint {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .nl__hint a {
+    color: inherit;
+  }
+
+  .nl__trap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>

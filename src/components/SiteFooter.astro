@@ -1,6 +1,7 @@
 ---
 import type { SiteConfig } from "../sites";
 import SiteLogo from "./SiteLogo.astro";
+import NewsletterSignup from "./NewsletterSignup.astro";
 
 interface Props {
   site: SiteConfig;
@@ -19,6 +20,7 @@ const topicLinks = site.navigation.map(({ label, href }) => ({ label, href }));
       <div class="footer__brand">
         <SiteLogo site={site} variant="dark" />
         <p>{site.description}</p>
+        {site.id === "london" && <NewsletterSignup source="footer" variant="footer" />}
       </div>
       <nav class="footer__col" aria-label="Footer topics">
         <p class="footer__heading">Explore</p>

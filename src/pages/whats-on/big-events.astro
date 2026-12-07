@@ -4,6 +4,7 @@
 // every listings refresh. Filtering happens in the browser; everything is in
 // the HTML, so search engines and no-JS readers see the whole list.
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import NewsletterSignup from "../../components/NewsletterSignup.astro";
 import heroImage from "../../assets/articles/best-live-music-venues-london/royal-albert-hall.jpg";
 import { GROUPS, loadMajorEvents, monthKey, monthName, shortDay, whenText } from "../../lib/major-events.mjs";
 import "../../styles/whats-on.css";
@@ -101,6 +102,7 @@ const headings = [
       </section>
     ))}
     <p class="wo__status" id="bigev-none" hidden>Nothing matches those filters.</p>
+    <NewsletterSignup source="big-events" />
   </div>
 </ArticleLayout>
 
