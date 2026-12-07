@@ -139,9 +139,9 @@ Where a site sells cheaper in advance than at the door, both are shown.
 | **[Madame Tussauds](/articles/madame-tussauds-london-guide/)** | from £27.00 | from £24.00 | **£39 / £35 walk-up**; dynamic pricing |
 | **[Tower Bridge](/articles/tower-bridge-guide/)** | £18.00 | £9.00 | Child 5–15; under 5 free but needs a ticket |
 | **[Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/)** | £22.00 | £11.00 | |
-| **Royal Observatory Greenwich** | — | — | Temporarily closed for refurbishment |
+| **[Royal Observatory](/articles/royal-observatory-greenwich-guide/) Greenwich** | — | — | Temporarily closed for refurbishment |
 | **[Kew Gardens](/articles/kew-gardens-guide/)** | £25.00–£28.00 | £2.00–£4.00 | £25 online, £28 at the gate; child flat rate |
-| **London Transport Museum** | £27.00 | **Free** | Under-18s free |
+| **[London Transport Museum](/articles/london-transport-museum-guide/)** | £27.00 | **Free** | Under-18s free |
 | **The Monument** | £7.00 | £3.50 | 311 steps |
 | **[Churchill War Rooms](/articles/churchill-war-rooms-guide/)** | £34 | — | **Not on the pass** |
 

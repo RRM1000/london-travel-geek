@@ -80,7 +80,7 @@ Half term puts most of London's state-school children on holiday in the same wee
 ### Museums built for children
 
 - **Young V&A**, Bethnal Green: free, no booking, three galleries with nearly everything meant to be handled, from a sensory area for babies to design benches for teenagers.
-- **London Transport Museum**, Covent Garden: under-18s go free, but still need a booked ticket, and you can climb into most of the buses and trains.
+- **[London Transport Museum](/articles/london-transport-museum-guide/)**, Covent Garden: under-18s go free, but still need a booked ticket, and you can climb into most of the buses and trains.
 - **The Postal Museum and Mail Rail**: a 15-minute ride through the Post Office's own tunnels, adults £20.50, children £11. The queue for the train reaches 45 minutes in school holidays.
 
 All three, and the city farms, are in our [London with children guide](/articles/london-with-children/).

@@ -48,7 +48,7 @@ London's great museums are free at the door, and most visitors see three of them
 | --- | --- |
 | **Bloomsbury and Holborn** | British Museum, Wellcome Collection, Sir John Soane's, Grant Museum, Petrie Museum, Foundling Museum, Postal Museum |
 | **South Kensington** | Natural History Museum, Science Museum, V&A |
-| **Westminster & Trafalgar Square** | National Gallery, National Portrait Gallery, Tate Britain, Churchill War Rooms |
+| **Westminster & Trafalgar Square** | National Gallery, National Portrait Gallery, Tate Britain, [Churchill War Rooms](/articles/churchill-war-rooms-guide/) |
 | **South Bank & Bankside** | Tate Modern, Imperial War Museum |
 | **The City** | Bank of England Museum, London's Roman Amphitheatre |
 | **Covent Garden** | London Transport Museum |
@@ -147,7 +147,7 @@ The national collection of international modern art inside Giles Gilbert Scott's
 
 The permanent collection is free and arranged thematically rather than chronologically. **Special exhibitions are ticketed.**
 
-**The Blavatnik Building has a free upper-level view** across the river to St Paul's. Our [Tate Modern guide](/articles/tate-modern-guide/) has the current exhibitions, opening hours and a route by level.
+**The Blavatnik Building has a free upper-level view** across the river to [St Paul's](/articles/st-pauls-cathedral-guide/). Our [Tate Modern guide](/articles/tate-modern-guide/) has the current exhibitions, opening hours and a route by level.
 
 <div data-stay-strip></div>
 
@@ -165,7 +165,7 @@ The First and Second World War galleries are the core and run chronologically fr
 
 *The naval guns outside the Imperial War Museum.*
 
-IWM's Second World War cruiser, [HMS Belfast](/articles/hms-belfast-guide/), is moored on the Thames near Tower Bridge and charges for entry.
+IWM's Second World War cruiser, [HMS Belfast](/articles/hms-belfast-guide/), is moored on the Thames near [Tower Bridge](/articles/tower-bridge-guide/) and charges for entry.
 
 > ⚠️ **The Holocaust Galleries are not recommended for under-14s**, and the museum says so at the entrance. Plan around it if you are bringing children.
 

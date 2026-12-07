@@ -40,10 +40,10 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 
 > 💡 **The Short Version.**
 > - **[Westminster](#westminster):** Big Ben, the Abbey and Whitehall, all within a 15-minute walk. Come early, before the pavements fill.
-> - **[South Bank](#south-bank):** a flat riverside walk from the London Eye to Tower Bridge, with Tate Modern (free) and Borough Market on the way.
-> - **[City of London](#city-of-london):** St Paul's, the Tower and Tower Bridge, plus free skyline views. Go on a weekday; it empties at weekends.
+> - **[South Bank](#south-bank):** a flat riverside walk from the [London Eye](/articles/london-eye-guide/) to [Tower Bridge](/articles/tower-bridge-guide/), with Tate Modern (free) and Borough Market on the way.
+> - **[City of London](#city-of-london):** [St Paul's](/articles/st-pauls-cathedral-guide/), the Tower and Tower Bridge, plus free skyline views. Go on a weekday; it empties at weekends.
 > - **[Covent Garden](#covent-garden):** the piazza, street performers and the West End theatres. Weekday mornings are calm.
-> - **[South Kensington](#south-kensington):** the Natural History Museum, the V&A and the Science Museum, all free and 400 metres apart. Arrive at 10:00.
+> - **[South Kensington](#south-kensington):** the [Natural History Museum](/articles/natural-history-museum-guide/), the V&A and the [Science Museum](/articles/science-museum-guide/), all free and 400 metres apart. Arrive at 10:00.
 
 London is a set of neighbourhoods that are each walkable end to end and a short Tube ride or a longer walk apart. Which ones suit a trip depends on what you want to do, how long you have, and the day of the week: Columbia Road Flower Market runs on Sundays only, Borough Market is closed on Mondays and Portobello Road is at its fullest on Saturdays.
 
@@ -55,7 +55,7 @@ If you would rather choose by street than by area, our [best streets in London](
 | Area | Best for | Time to allow | Nearest station | What it's like |
 | --- | --- | --- | --- | --- |
 | **[Westminster](/articles/westminster-area-guide/)** | Sights | Half a day; a full day with the Abbey and War Rooms | Westminster | Parliament, the Abbey, Whitehall and St James's Park within a 15-minute walk; crowded all day and quiet after the offices close |
-| **[South Bank](/articles/south-bank-area-guide/)** | Sights, food, markets, wet weather | Half a day | Waterloo | A flat riverside path from the London Eye to Tower Bridge, past Tate Modern, Shakespeare's Globe and Borough Market |
+| **[South Bank](/articles/south-bank-area-guide/)** | Sights, food, markets, wet weather | Half a day | Waterloo | A flat riverside path from the London Eye to Tower Bridge, past Tate Modern, [Shakespeare's Globe](/articles/shakespeares-globe-guide/) and Borough Market |
 | **[City of London](/articles/city-of-london-area-guide/)** | Sights, views | A full day with the Tower and St Paul's | St Paul's or Bank | Roman street plan, Wren churches and glass towers; a crush on weekdays and nearly empty at weekends |
 | **[Covent Garden](/articles/covent-garden-area-guide/)** | Theatre, shopping, families | Half a day | Leicester Square | A cobbled piazza with licensed street performers, surrounded by West End theatres; very busy on Saturday afternoons |
 | **[Soho](/articles/soho-area-guide/)** | Food, nightlife | An evening, or half a day with Chinatown | Tottenham Court Road | A working media district by day; restaurants, bars and Chinatown fill from about 18:00, and there are no major sights |
@@ -72,7 +72,7 @@ If you would rather choose by street than by area, our [best streets in London](
 | **[Hackney](/articles/hackney-area-guide/)** | Markets, parks, canals | Half a day | London Fields (Overground) | Residential London with a Saturday market, a lido and no Tube station |
 | **[Wapping](/articles/wapping-area-guide/)** | Quiet river walks, historic pubs | Two to three hours | Wapping (Overground) | Cobbled warehouse streets and old river pubs, quiet almost all the time |
 | **[Bermondsey](/articles/bermondsey-area-guide/)** | Food, markets, breweries | Half a day | London Bridge | Railway arches, warehouse conversions and a weekend food market |
-| **[Greenwich](/articles/greenwich-area-guide/)** | Sights, parks, families | A full day | Cutty Sark (DLR) | A maritime village below a hill with a park, a market and a view across to Canary Wharf |
+| **[Greenwich](/articles/greenwich-area-guide/)** | Sights, parks, families | A full day | [Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/) (DLR) | A maritime village below a hill with a park, a market and a view across to Canary Wharf |
 | **[Richmond](/articles/richmond-area-guide/)** | Parks, wildlife | A full day | Richmond | A Georgian riverside town with a 2,500-acre deer park behind it |
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-areas-to-visit-london-walking-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="359535,765419,1242361"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
@@ -83,7 +83,7 @@ If you would rather choose by street than by area, our [best streets in London](
 
 *Zone 1 · Westminster · half a day, or a full day with the Abbey and War Rooms · best before 09:00*
 
-The Elizabeth Tower and the Palace of Westminster, Westminster Abbey, the Churchill War Rooms, Whitehall and Trafalgar Square are all within a 15-minute walk. Photograph the tower from the far end of Westminster Bridge: from the station side you cannot fit it in. St James's Park, with its pelicans, is the break between monuments.
+The Elizabeth Tower and the Palace of Westminster, [Westminster Abbey](/articles/westminster-abbey-guide/), the [Churchill War Rooms](/articles/churchill-war-rooms-guide/), Whitehall and Trafalgar Square are all within a 15-minute walk. Photograph the tower from the far end of Westminster Bridge: from the station side you cannot fit it in. St James's Park, with its pelicans, is the break between monuments.
 
 It is crowded all day and quiet at night, when the offices empty and little replaces them. The Churchill War Rooms sell out their timed slots, so book before you travel. The guard changes at Buckingham Palace at 11am on Mondays, Wednesdays and Fridays.
 
@@ -107,7 +107,7 @@ Read the [South Bank area guide](/articles/south-bank-area-guide/), or walk the 
 
 *Zone 1 · St Paul's, Bank, Tower Hill · a full day with the Tower and St Paul's · weekdays for open pubs, Sunday morning for empty streets*
 
-St Paul's (528 steps to the Golden Gallery; Evensong is free), the Tower of London, Tower Bridge (free to walk across), Leadenhall Market, a stretch of Roman wall beside Tower Hill station and the Temple of Mithras under Bloomberg's building (free, pre-booked). The roof terrace at One New Change gives a close view of St Paul's dome at no cost.
+St Paul's (528 steps to the Golden Gallery; Evensong is free), the [Tower of London](/articles/tower-of-london-guide/), Tower Bridge (free to walk across), Leadenhall Market, a stretch of Roman wall beside Tower Hill station and the Temple of Mithras under Bloomberg's building (free, pre-booked). The roof terrace at One New Change gives a close view of St Paul's dome at no cost.
 
 About half a million people work in the Square Mile and about 8,000 live in it. On a weekday it is a crush; on a Sunday morning the medieval lanes are silent and much of it is shut. The Bank of England Museum is free and opens on weekdays only.
 
@@ -121,7 +121,7 @@ Read the [City of London area guide](/articles/city-of-london-area-guide/), or w
 
 *Zone 1 · Leicester Square or Holborn · half a day · weekday mornings before 11am*
 
-The cobbled Piazza and its market halls, licensed street performers, Seven Dials and Neal's Yard, the Royal Opera House (its terrace bar, Bar Cicoria, takes walk-ins from midday) and the London Transport Museum. The area is the West End theatre district, with a theatre on almost every corner.
+The cobbled Piazza and its market halls, licensed street performers, Seven Dials and Neal's Yard, the Royal Opera House (its terrace bar, Bar Cicoria, takes walk-ins from midday) and the [London Transport Museum](/articles/london-transport-museum-guide/). The area is the West End theatre district, with a theatre on almost every corner.
 
 On a Saturday afternoon the Piazza is close to impassable. Skip Covent Garden station, which has lifts and stairs only; Leicester Square, four minutes away, is quicker.
 
@@ -183,7 +183,7 @@ Read the [Mayfair area guide](/articles/mayfair-area-guide/), or walk [Fitzrovia
 
 Marylebone High Street has independent shops and delis, and Daunt Books shelves its main room by country. The Wallace Collection, in a Manchester Square townhouse, is free and open daily 10.00 to 17.00, with Old Masters and a large armour collection. Regent's Park is ten minutes north. Marylebone Lane curves because it follows the course of the buried River Tyburn.
 
-It is a village street four minutes north of Oxford Street, and most of it shuts by early evening. Baker Street, with 221B and Madame Tussauds, is the busiest and least pleasant part.
+It is a village street four minutes north of Oxford Street, and most of it shuts by early evening. Baker Street, with 221B and [Madame Tussauds](/articles/madame-tussauds-london-guide/), is the busiest and least pleasant part.
 
 ![A row of medieval helmets and shields mounted along a wall in the Wallace Collection](../../assets/articles/marylebone-area-guide/wallace-collection.jpg)
 
@@ -195,7 +195,7 @@ Read the [Marylebone area guide](/articles/marylebone-area-guide/), or walk [Bak
 
 *Zone 1–2 · High Street Kensington · half a day · first thing in the morning*
 
-Kensington Gardens (265 acres) hold Kensington Palace, the Sunken Garden, the Albert Memorial and the two Serpentine galleries. Holland Park has the Kyoto Garden, with a waterfall, koi and peacocks. The Design Museum's permanent gallery is free, and Leighton House has an Arab Hall lined with tiles from Damascus.
+Kensington Gardens (265 acres) hold [Kensington Palace](/articles/kensington-palace-guide/), the Sunken Garden, the Albert Memorial and the two Serpentine galleries. Holland Park has the Kyoto Garden, with a waterfall, koi and peacocks. The Design Museum's permanent gallery is free, and Leighton House has an Arab Hall lined with tiles from Damascus.
 
 The palace is ticketed; the gardens around it are free. Both parks close at dusk. The Kyoto Garden is small and busy from mid-morning, so allow 20 minutes and go early. Kensington adjoins South Kensington and covers similar ground, so give each its own half day.
 
@@ -309,7 +309,7 @@ Read the [Bermondsey area guide](/articles/bermondsey-area-guide/).
 
 The Cutty Sark and the Painted Hall are ticketed. The National Maritime Museum and the Queen's House are free, Greenwich Market trades daily, and the Greenwich Foot Tunnel runs under the Thames to Island Gardens. The view from Observatory Hill over the Old Royal Naval College to Canary Wharf is free.
 
-The Royal Observatory and the Prime Meridian line have been closed for refurbishment since 2 November 2026; Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027. The hill view stays free. North Greenwich, the stop for The O2, is two miles away and a different place: for the sights, use Cutty Sark. By Uber Boat, Greenwich is about 25 minutes from Tower Bridge.
+The [Royal Observatory](/articles/royal-observatory-greenwich-guide/) and the Prime Meridian line have been closed for refurbishment since 2 November 2026; Royal Museums Greenwich says the Meridian Courtyard reopens in summer 2027. The hill view stays free. North Greenwich, the stop for The O2, is two miles away and a different place: for the sights, use Cutty Sark. By Uber Boat, Greenwich is about 25 minutes from Tower Bridge.
 
 ![Greenwich Park looking down over the Old Royal Naval College to the Thames, Canary Wharf and the O2](../../assets/articles/greenwich-area-guide/greenwich-park-view.jpg)
 
