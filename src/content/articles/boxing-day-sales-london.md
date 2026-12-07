@@ -87,11 +87,11 @@ Every place in the table is closed on Christmas Day.
 
 *Oxford Street at Christmas. Photo: [Anthony O'Neil](https://commons.wikimedia.org/wiki/File:Christmas_Decorations_-_geograph.org.uk_-_4780275.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**The traffic-free stretch between Orchard Street and Great Portland Street** puts Selfridges, Primark Marble Arch and most of the big flagships on one walk. **Selfridges opens at 9am** and stays open to 10pm, the latest of the department stores. John Lewis, at the Oxford Circus end, is shut all day. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the stretch, the department stores and the streets off it.
+**The traffic-free stretch between Orchard Street and Great Portland Street** puts Selfridges, Primark Marble Arch and most of the big flagships on one walk. **Selfridges opens at 9am** and stays open to 10pm, the latest of the department stores; our [Selfridges guide](/articles/selfridges-guide/) has its floors and restaurants. John Lewis, at the Oxford Circus end, is shut all day. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the stretch, the department stores and the streets off it.
 
 ### Regent Street, Liberty and Covent Garden
 
-**Liberty, on Great Marlborough Street, opens 10am to 8pm on Boxing Day** and 11am to 8pm on New Year's Day. Regent Street, Carnaby and Covent Garden set hours shop by shop, so check the one you want. Covent Garden's Piazza has its snowfall on the hour from noon to 9pm until 31 December.
+**[Liberty](/articles/liberty-london-guide/), on Great Marlborough Street, opens 10am to 8pm on Boxing Day** and 11am to 8pm on New Year's Day. Regent Street, Carnaby and Covent Garden set hours shop by shop, so check the one you want. Covent Garden's Piazza has its snowfall on the hour from noon to 9pm until 31 December.
 
 ### Knightsbridge
 

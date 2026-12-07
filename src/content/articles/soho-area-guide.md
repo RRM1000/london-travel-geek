@@ -126,7 +126,7 @@ By day it is coffee and outside tables; from about 9pm it is shoulder to shoulde
 ### Carnaby Street and Kingly Court
 Pedestrian shopping to the west, and **a district of lanes rather than one street**. Carnaby is the name people know, but the surrounding lanes hold most of the shops.
 
-**Liberty**, the mock-Tudor department store on the corner of Great Marlborough Street, was built in the 1920s from the timbers of two Royal Navy ships and is free to walk into. Its silk scarves start at £95, and House of MinaLima at 157 Wardour Street sells illustrated classics at £28 to £35; both are in our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
+**Liberty**, the mock-Tudor department store on the corner of Great Marlborough Street, was built in the 1920s from the timbers of two Royal Navy ships and is free to walk into; our [Liberty guide](/articles/liberty-london-guide/) goes floor by floor. Its silk scarves start at £95, and House of MinaLima at 157 Wardour Street sells illustrated classics at £28 to £35; both are in our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
 
 **Come for Kingly Court**: three galleried floors around an open courtyard, almost entirely food and drink, and covered enough to use in the rain.
 

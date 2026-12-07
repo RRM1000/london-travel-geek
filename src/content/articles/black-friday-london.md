@@ -142,7 +142,7 @@ The [Uber Boat code](#attractions-passes-and-tours) below gets you there by rive
 
 ### Department stores
 
-**[John Lewis's Black Friday sale](https://www.johnlewis.com/black-friday/c6000670128)** is on, with **20% off menswear** and **20% off Dior beauty** among the offers on 19 November, and the store price-matches other retailers on the same item. **[Liberty](https://www.libertylondon.com/uk/department/featured/promotion-event/)** lists **up to 30% off, plus up to 20% off beauty**, for Black Friday. Selfridges runs its own sale instead, covered [below](#selfridges).
+**[John Lewis's Black Friday sale](https://www.johnlewis.com/black-friday/c6000670128)** is on, with **20% off menswear** and **20% off Dior beauty** among the offers on 19 November, and the store price-matches other retailers on the same item. **[Liberty](/articles/liberty-london-guide/)** [lists](https://www.libertylondon.com/uk/department/featured/promotion-event/) **up to 30% off, plus up to 20% off beauty**, for Black Friday. Selfridges runs its own sale instead, covered [below](#selfridges).
 
 ## Where to shop
 
@@ -158,7 +158,7 @@ The [Uber Boat code](#attractions-passes-and-tours) below gets you there by rive
 
 ### Selfridges
 
-**Selfridges does not run a sale called Black Friday.** It runs its own seasonal sale over the same weeks instead, which the [Evening Standard](https://www.standard.co.uk/shopping/esbest/fashion/black-friday-luxury-fashion-deals-b1301473.html) reports took up to 40% off in 2025. As of 17 November its [Designer Sale page](https://www.selfridges.com/GB/en/cat/on_sale/) was already listing offers brand by brand, so the discounts are on before the Friday, and each brand sets its own.
+**Selfridges does not run a sale called Black Friday.** Our [Selfridges guide](/articles/selfridges-guide/) covers the store itself. It runs its own seasonal sale over the same weeks instead, which the [Evening Standard](https://www.standard.co.uk/shopping/esbest/fashion/black-friday-luxury-fashion-deals-b1301473.html) reports took up to 40% off in 2025. As of 17 November its [Designer Sale page](https://www.selfridges.com/GB/en/cat/on_sale/) was already listing offers brand by brand, so the discounts are on before the Friday, and each brand sets its own.
 
 The store is on the north side of Oxford Street, about three minutes' walk west of Bond Street station (Central, Jubilee and Elizabeth lines). It is open **10am to 10pm Monday to Saturday** and **11.30am to 6pm on Sunday**, according to its [Oxford Street store page](https://www.selfridges.com/GB/en/features/info/stores/london/), which makes it the latest-opening big shop on this page. Visitors from abroad pay no VAT if Selfridges ships the purchase to an address outside the UK; [Tax-free shopping](#tax-free-shopping) below explains why that is the only route.
 

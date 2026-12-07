@@ -69,7 +69,7 @@ Two things first, because both catch people out.
 
 Oxford Street is where to see the high street chains in a single walk, and it has three department stores:
 
-* **Selfridges**: fashion, beauty, and a food hall, with an entrance on Duke Street.
+* **Selfridges**: fashion, beauty, and a food hall, with an entrance on Duke Street. Our [Selfridges guide](/articles/selfridges-guide/) goes floor by floor.
 * **John Lewis**: where Londoners buy things they intend to keep. It price-matches.
 * **Marks & Spencer**: the Marble Arch store, at the western end.
 
@@ -81,7 +81,7 @@ Oxford Street is where to see the high street chains in a single walk, and it ha
 
 Regent Street curves from Piccadilly Circus to Oxford Circus in one continuous sweep designed by John Nash, and the Crown Estate owns the whole street.
 
-It is mid-to-premium rather than luxury. **Liberty**, just off it on Great Marlborough Street, is the essential stop: a mock-Tudor building made from the timbers of two ships, with haberdashery, fabric and scarf departments. **Hamleys** is toys over seven floors. **Apple, Burberry, & Other Stories and Lululemon** are along the street itself.
+It is mid-to-premium rather than luxury. **Liberty**, just off it on Great Marlborough Street, is the essential stop: a mock-Tudor building made from the timbers of two ships, with haberdashery, fabric and scarf departments; our [Liberty guide](/articles/liberty-london-guide/) has the floors and prices. **Hamleys** is toys over seven floors. **Apple, Burberry, & Other Stories and Lululemon** are along the street itself.
 
 ![The mock-Tudor facade of Liberty on Great Marlborough Street, with shoppers outside the entrance](../../assets/articles/shopping-in-london/liberty-great-marlborough-street.jpg)
 

@@ -86,7 +86,7 @@ Two stores, one beyond each end of the closure. [499-517 Oxford Street](https://
 
 ### Selfridges
 
-400 Oxford Street, and the store the closure starts beside. It opened in March 1909 and is open **10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday**, according to its own [London store page](https://www.selfridges.com/GB/en/features/info/stores/london/). Its 2026 Christmas windows show scenes from Mexico City, Bangkok and Copenhagen, and the in-store Snow Show is Broadway-themed, as described on [Oxford Street's Christmas page](https://www.oxfordstreet.co.uk/christmas/). The windows now face a pedestrian street.
+400 Oxford Street, and the store the closure starts beside. It opened in March 1909 and is open **10am to 10pm Monday to Saturday and 11.30am to 6pm on Sunday**, according to its own [London store page](https://www.selfridges.com/GB/en/features/info/stores/london/). Its 2026 Christmas windows show scenes from Mexico City, Bangkok and Copenhagen, and the in-store Snow Show is Broadway-themed, as described on [Oxford Street's Christmas page](https://www.oxfordstreet.co.uk/christmas/). The windows now face a pedestrian street. Our [Selfridges guide](/articles/selfridges-guide/) covers the floors, restaurants and Christmas hours.
 
 ![The columned stone front of Selfridges on Oxford Street, floodlit at night](../../assets/articles/oxford-street-guide/selfridges-oxford-street.jpg)
 
