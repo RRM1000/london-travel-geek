@@ -213,9 +213,9 @@ High ropes strung through the plane trees in Battersea Park. Two courses run her
 
 *From £21 online · recommended ages 6–12 · Waterloo*
 
-A guided walkthrough on the South Bank with live actors, built sets and a 4D flying bus ride, finishing in a DreamWorks play area with characters from Kung Fu Panda and Madagascar. **The operator recommends it for ages 6 to 12, and says a tour lasts about an hour on top of a queue that typically runs 10 to 30 minutes and can reach an hour when busy.** There is no age limit as such, under-2s go free, and anyone 15 or under must be with an adult over 18. Standard tickets start at £21 online. There are witches in it and a couple of deliberate jump moments, so a cautious five-year-old will find it a lot. Closing time is often 3pm, so check before building an afternoon on it.
+A guided walkthrough on the South Bank with live actors, built sets and a 4D flying bus ride, finishing in a DreamWorks play area with characters from Kung Fu Panda and Madagascar. **The operator recommends it for ages 6 to 12, and says a tour lasts about an hour on top of a queue that typically runs 10 to 30 minutes and can reach an hour when busy.** There is no age limit as such, under-2s go free, and anyone 15 or under must be with an adult over 18. Standard tickets start at £21 online. There are witches in it and a couple of deliberate jump moments, so a cautious five-year-old will find it a lot. Closing time is often 3pm, so check before building an afternoon on it. Our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours.
 
-> ⚠️ **The London Dungeon is in the same building.** Merlin recommend it for 12+ and it frightens younger children.
+> ⚠️ **The London Dungeon is in the same building.** Merlin recommend it for 12+ and it frightens younger children; our [London Dungeon guide](/articles/london-dungeon-guide/) sets out the age rules.
 
 ### Escape rooms, King's Cross and Holborn
 

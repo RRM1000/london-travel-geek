@@ -262,7 +262,7 @@ Our [step-free London guide](/articles/step-free-london/) has the stations with 
 
 ## Nearby
 
-The aquarium is the start of the South Bank. The [London Eye](/articles/london-eye-guide/) boards on the riverside outside, and the London Dungeon and Shrek's Adventure are in the same building. Across Westminster Bridge are Parliament and Big Ben; our [Westminster area guide](/articles/westminster-area-guide/) covers that side.
+The aquarium is the start of the South Bank. The [London Eye](/articles/london-eye-guide/) boards on the riverside outside, and the [London Dungeon](/articles/london-dungeon-guide/) and [Shrek's Adventure](/articles/shreks-adventure-london-guide/) are in the same building. Across Westminster Bridge are Parliament and Big Ben; our [Westminster area guide](/articles/westminster-area-guide/) covers that side.
 
 Our [South Bank walk](/articles/south-bank-walk/) starts at Westminster Bridge and follows the river past the Southbank Centre and Tate Modern to Tower Bridge. The [South Bank area guide](/articles/south-bank-area-guide/) has the food, theatres and streets behind the river, and [where to stay on the South Bank](/articles/where-to-stay-south-bank/) the hotels.
 

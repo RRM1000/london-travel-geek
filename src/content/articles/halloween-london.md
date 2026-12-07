@@ -259,7 +259,7 @@ A 75-minute comedy-horror ride around London's landmarks on a converted 1960s Ro
 
 Two more, though neither fell on Halloween night itself in 2026: **Serial Killers: The Blood and Tears Walk**, a look at the Ripper and nine other London murder cases, runs Wednesday to Friday only, so the closest date is Friday 30 October; and London Walks' own **Haunted London** walk runs Sundays only, landing on 1 November.
 
-**The London Dungeon** has a Jack the Ripper scene among its scare-actor sets, and its 2026 Halloween show, **Curse of the Mummy**, ran **17 October to 1 November 2026**, included in a standard ticket — from **£27** adult and **£22** child (5–15) online, or £35 and £29 on the door. [See the listing](https://www.thedungeons.com/london/whats-inside/events/halloween/).
+**[The London Dungeon](/articles/london-dungeon-guide/)** has a Jack the Ripper scene among its scare-actor sets, and its 2026 Halloween show, **Curse of the Mummy**, ran **17 October to 1 November 2026**, included in a standard ticket — from **£27** adult and **£22** child (5–15) online, or £35 and £29 on the door. [See the listing](https://www.thedungeons.com/london/whats-inside/events/halloween/).
 
 ---
 

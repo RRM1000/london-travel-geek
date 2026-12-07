@@ -65,8 +65,8 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **House of Dreamers** | Custom House | see below | No · **to January** |
 | **Timewalk** | Custom House | see below | No |
 | **Outernet** | Tottenham Court Rd | **Free** | No |
-| **The London Dungeon** | Waterloo | £27 | You may be picked on |
-| **Shrek's Adventure!** | Waterloo | £21 | Gently |
+| **[The London Dungeon](/articles/london-dungeon-guide/)** | Waterloo | £27 | You may be picked on |
+| **[Shrek's Adventure!](/articles/shreks-adventure-london-guide/)** | Waterloo | £21 | Gently |
 | **Bubble Planet** | Wembley | £19.90 | Yes — bring socks |
 | **Paddington Bear Experience** | Waterloo | £34 | Gently |
 | **COME ALIVE!** | Earls Court | £58 | **In the pre-show, yes** |
@@ -391,7 +391,7 @@ Three of these are on the same block at County Hall in Waterloo. Bubble Planet i
 
 *Shrek's Adventure from £21 · Paddington Bear Experience from £34*
 
-**Shrek's Adventure** has live actors and a DreamWorks 4D flying-bus ride. **The Paddington Bear Experience** puts you on the train to 32 Windsor Gardens to help the Browns prepare for the Marmalade Day Festival, with themed rooms, puzzles and character meets for under-10s. Paddington takes only one wheelchair user per hour, on quarter-past slots, so book well ahead.
+**Shrek's Adventure** has live actors and a DreamWorks 4D flying-bus ride; our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours. **The Paddington Bear Experience** puts you on the train to 32 Windsor Gardens to help the Browns prepare for the Marmalade Day Festival, with themed rooms, puzzles and character meets for under-10s. Paddington takes only one wheelchair user per hour, on quarter-past slots, so book well ahead.
 
 ![Shrek and Fiona on a screen in front of a Beware Ogre sign at Shrek's Adventure](../../assets/articles/immersive-experiences-london/shreks-adventure-and-the-paddington-bear-experience.jpg)
 
@@ -417,7 +417,7 @@ Under-2s go free and need no ticket, and every visitor under 17 must be with an 
 
 *From £27*
 
-Live actors who single people out, a drop ride, and London's grimmest history played for laughs, with Jack the Ripper and Sweeney Todd as set pieces. Expect to be picked on. Younger or shy children find it frightening rather than fun, unlike the two attractions beside it. There is an adults-only after-hours strand, and combined tickets with other County Hall attractions are cheaper per venue. Wheelchair timeslots and BSL tours are bookable.
+Live actors who single people out, a drop ride, and London's grimmest history played for laughs, with Jack the Ripper and Sweeney Todd as set pieces. Expect to be picked on. Younger or shy children find it frightening rather than fun, unlike the two attractions beside it. There is an adults-only after-hours strand, and combined tickets with other County Hall attractions are cheaper per venue. Wheelchair timeslots and BSL tours are bookable. Our [London Dungeon guide](/articles/london-dungeon-guide/) has every scene in order with the Dungeon's own scary scores.
 
 ![The London Dungeon entrance at County Hall, between two carved hooded stone figures](../../assets/articles/immersive-experiences-london/the-london-dungeon.jpg)
 

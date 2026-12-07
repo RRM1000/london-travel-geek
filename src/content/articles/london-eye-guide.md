@@ -178,8 +178,8 @@ If the Eye is one stop of several, there are two ways to save:
 ### 1. Merlin multi-attraction combination tickets
 Merlin sells combined tickets for the Eye and several of its other attractions. Three are a few minutes' walk away on the South Bank; the fourth is across town:
 - **[SEA LIFE London Aquarium](/articles/sea-life-london-aquarium-guide/)** (inside County Hall, next to the wheel entrance)
-- **The London Dungeon** (inside County Hall)
-- **Shrek's Adventure! London** (inside County Hall)
+- **[The London Dungeon](/articles/london-dungeon-guide/)** (inside County Hall)
+- **[Shrek's Adventure! London](/articles/shreks-adventure-london-guide/)** (inside County Hall)
 - **[Madame Tussauds London](/articles/madame-tussauds-london-guide/)** (on Marylebone Road, near Baker Street tube)
 
 Every multi-attraction ticket gives you 7 days to visit the rest and can be rescheduled free up to three times. The main ones:

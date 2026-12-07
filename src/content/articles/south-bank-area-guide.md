@@ -117,7 +117,7 @@ For Q&As and festival screenings at BFI Southbank, see [special film screenings 
 
 *County Hall, across the river.*
 
-The Edwardian block beside the Eye holds **[SEA LIFE London](/articles/sea-life-london-aquarium-guide/), the London Dungeon and Shrek's Adventure**, all Merlin-run and all indoors. Our [SEA LIFE guide](/articles/sea-life-london-aquarium-guide/) has the aquarium's prices, zones and quiet times.
+The Edwardian block beside the Eye holds **[SEA LIFE London](/articles/sea-life-london-aquarium-guide/), the [London Dungeon](/articles/london-dungeon-guide/) and [Shrek's Adventure](/articles/shreks-adventure-london-guide/)**, all Merlin-run and all indoors. Our [SEA LIFE guide](/articles/sea-life-london-aquarium-guide/) has the aquarium's prices, zones and quiet times.
 
 Buying them one at a time is the expensive way. Merlin's **5-Attraction Pass** covers all three plus the **[London Eye](/articles/london-eye-guide/)** and **Madame Tussauds** in Marylebone, **from £59 against £132 booked separately**, valid 7 days from your Eye visit. Two attractions are cheaper booked direct; from the third it pays. Our [London Eye guide](/articles/london-eye-guide/) has 2026 pricing.
 
