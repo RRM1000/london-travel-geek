@@ -15,7 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-export const kinds = ["weekend", "on-sale"];
+export const kinds = ["weekend", "on-sale", "deals", "new-guides"];
 
 export async function run(kind, c) {
   const { REPO, args, query, write } = c;
@@ -26,9 +26,14 @@ export async function run(kind, c) {
 
   const real = content.londonToday();
   const nextDow = (dow) => content.addDays(real, (dow - new Date(`${real}T12:00:00Z`).getUTCDay() + 7) % 7);
-  const date = typeof args.date === "string" ? args.date : nextDow(kind === "weekend" ? 4 : 1);
+  const monthly = kind === "deals" || kind === "new-guides";
+  const date = typeof args.date === "string" ? args.date : monthly ? real : nextDow(kind === "weekend" ? 4 : 1);
   const fetchJson = async (u) => { const r = await fetch(u, { headers: { "user-agent": "londontravelgeek.co.uk mailer preview" } }); if (!r.ok) throw new Error(`${u} ${r.status}`); return r.json(); };
-  const ed = kind === "weekend" ? await content.buildWeekend(query, date) : await content.buildOnSale(fetchJson, date);
+  const monthlyMod = monthly ? await mod("mailer/monthly-content.ts") : null;
+  const ed = kind === "weekend" ? await content.buildWeekend(query, date)
+    : kind === "deals" ? await monthlyMod.buildDeals(query, date)
+    : kind === "new-guides" ? await monthlyMod.buildGuides(query, date)
+    : await content.buildOnSale(fetchJson, date);
 
   const unsub = "https://www.londontravelgeek.co.uk/newsletter/unsubscribe/?t=PREVIEW";
   const approve = `https://www.londontravelgeek.co.uk/newsletter/approve/?t=${"0".repeat(64)}`;

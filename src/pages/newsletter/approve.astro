@@ -28,7 +28,7 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/mailer-a
     const title = $("ap-title"), body = $("ap-body"), form = $("ap-form"), btn = $("ap-go");
     const gone = (heading, text) => { title.textContent = heading; body.textContent = text; body.hidden = false; form.hidden = true; };
     const expired = () => gone("That link has expired", "We couldn't match that link. Use the link in the most recent review email.");
-    const kinds = { weekend: "This weekend in London", "on-sale": "On sale this week" };
+    const kinds = { weekend: "This weekend in London", "on-sale": "On sale this week", deals: "London deals", "new-guides": "New guides" };
 
     async function load() {
       if (!/^[a-f0-9]{64}$/.test(t)) return expired();

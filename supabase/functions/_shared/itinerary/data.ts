@@ -57,9 +57,7 @@ export async function loadPlannerData(query: Query, opts: { hotels?: any[] } = {
               order by (a.kind = 'entry') desc, a.updated_at desc limit 1) as article_url
        from places p left join place_rankings r on r.place_id = p.id
       where p.status = 'open' and p.lat is not null and p.category in ('restaurant','cafe','pub','bar','street_food')
-        and (p.recommended or exists (select 1 from deals d where d.place_id = p.id
-              and d.type in ('set-menu','day-deal','price-hook','meal-deal','kids-eat-free','pre-theatre')
-              and (d.ends_on is null or d.ends_on >= current_date)))`,
+        and p.recommended`,
   );
   const deals = await query(
     `select place_id, type, offer, price, days, times, conditions, branches

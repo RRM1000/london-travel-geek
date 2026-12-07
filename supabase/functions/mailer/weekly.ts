@@ -18,13 +18,14 @@
 // The email_sends guard (kind = weekend | on-sale, ref = the edition's week_of) means nobody gets an edition twice.
 import type { Route } from "./ctx.ts";
 import { buildOnSale, buildWeekend, londonToday, type Edition } from "./weekly-content.ts";
+import { buildDeals, buildGuides } from "./monthly-content.ts";
 import { renderEdition, type StoredEdition } from "./weekly-render.ts";
 import { londonHour } from "../_shared/mail/dates.ts";
 import { SITE, button, esc, p } from "../_shared/mail/layout.ts";
 import { sendMail, unsubscribeUrlFor } from "../_shared/mail/brevo.ts";
 import { runBudget, sendOnce } from "../_shared/mail/log.ts";
 
-const KINDS = ["weekend", "on-sale"] as const;
+const KINDS = ["weekend", "on-sale", "deals", "new-guides"] as const;
 type Kind = (typeof KINDS)[number];
 const isKind = (k: unknown): k is Kind => (KINDS as readonly string[]).includes(String(k));
 const TOKEN = /^[a-f0-9]{64}$/;
@@ -65,7 +66,7 @@ async function alreadySent(db: Row, kind: Kind, ref: string): Promise<Set<number
 const draft: Route = {
   handler: async ({ url, db, query, json }) => {
     const kind = url.searchParams.get("kind");
-    if (!isKind(kind)) return json({ ok: false, error: "kind must be weekend or on-sale" }, 400);
+    if (!isKind(kind)) return json({ ok: false, error: "kind must be weekend, on-sale, deals or new-guides" }, 400);
     if (wrongHour(url)) return json({ ok: true, skipped: "not the London hour" });
     const force = url.searchParams.get("force") === "1";
     const dry = url.searchParams.get("dry") === "1";
@@ -74,6 +75,8 @@ const draft: Route = {
 
     let ed: Edition;
     if (kind === "weekend") ed = await buildWeekend(query, today);
+    else if (kind === "deals") ed = await buildDeals(query, today);
+    else if (kind === "new-guides") ed = await buildGuides(query, today);
     else ed = await buildOnSale((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`${u} ${r.status}`); return r.json(); }), today);
     if (dry) return json({ ok: true, dry: true, edition: ed });
 

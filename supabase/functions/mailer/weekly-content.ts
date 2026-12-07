@@ -29,8 +29,8 @@ export interface EditionSection {
   more?: { text: string; url: string };
 }
 export interface Edition {
-  kind: "weekend" | "on-sale";
-  weekOf: string;        // the Friday of the weekend, or the Monday of the on-sale week
+  kind: "weekend" | "on-sale" | "deals" | "new-guides";
+  weekOf: string;        // the Friday of the weekend, the Monday of the on-sale week, or the 1st for a monthly
   subject: string;
   intro: string;
   sections: EditionSection[];

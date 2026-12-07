@@ -69,12 +69,12 @@
             "title": "Seabird",
             "area": "South Bank",
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/happy-hour-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
               "title": "Ye Olde Cheshire Cheese",
-              "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
               "area": "City of London",
               "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner."
             }
@@ -135,7 +135,7 @@
             "checkTimes": true,
             "alt": {
               "title": "Dishoom",
-              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
               "area": "Covent Garden",
               "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner."
             }
@@ -183,7 +183,7 @@
             "title": "Bancone",
             "area": "Covent Garden",
             "text": "Italian food in Covent Garden. Price band ££. Nearest station: Charing Cross.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
@@ -423,7 +423,7 @@
         "text": "Starts near your Day 5 (Saturday) plan in the City. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
       }
     ],
-    "generatedAt": "2026-12-07T09:59:24.272Z",
+    "generatedAt": "2026-12-07T12:12:01.273Z",
     "version": 1
   }
 }

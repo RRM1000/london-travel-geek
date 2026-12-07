@@ -45,11 +45,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "place-168541",
-            "title": "Khao Thai Restaurant",
-            "area": "",
-            "text": "Restaurant. Nearest station: Twickenham.",
-            "url": "https://khaothai.co.uk",
+            "slug": "the-white-cross-richmond",
+            "title": "The White Cross",
+            "area": "Richmond",
+            "text": "Pub in Richmond. Price band ££. Nearest station: Richmond.",
+            "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -93,7 +93,7 @@
             "title": "River Café",
             "area": "Hammersmith",
             "text": "Italian food in Hammersmith. Price band ££££. Nearest station: Hammersmith (District and Piccadilly lines).",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/special-occasion-restaurants-london/",
             "bookAhead": true,
             "checkTimes": true,
             "alt": {
@@ -211,7 +211,7 @@
       {
         "title": "River Café",
         "why": "Bookings open about three months ahead, so a table for Saturday 20 February is already bookable: book now.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/"
+        "url": "https://www.londontravelgeek.co.uk/articles/special-occasion-restaurants-london/"
       }
     ],
     "hotels": [],
@@ -229,7 +229,7 @@
         "text": "Starts near your Day 3 (Sunday) plan in Islington and King's Cross. About an hour on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
       }
     ],
-    "generatedAt": "2026-12-07T09:59:23.987Z",
+    "generatedAt": "2026-12-07T12:12:01.075Z",
     "version": 1
   }
 }

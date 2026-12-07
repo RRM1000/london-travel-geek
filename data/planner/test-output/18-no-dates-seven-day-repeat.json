@@ -105,7 +105,7 @@
             "checkTimes": true,
             "alt": {
               "title": "Blacklock",
-              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-sunday-roast-london/",
               "area": "Soho",
               "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus."
             }
@@ -160,7 +160,7 @@
             "title": "The Spaniards Inn",
             "area": "Hampstead",
             "text": "Pub in Hampstead. Price band ££. Nearest station: Golders Green.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -275,7 +275,7 @@
             "title": "The Marksman",
             "area": "Hackney",
             "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-sunday-roast-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
@@ -455,7 +455,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-07T09:59:23.747Z",
+    "generatedAt": "2026-12-07T12:12:00.866Z",
     "version": 1
   }
 }

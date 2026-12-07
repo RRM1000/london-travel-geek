@@ -76,12 +76,12 @@
             "title": "Seabird",
             "area": "South Bank",
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/happy-hour-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
               "title": "Ye Olde Cheshire Cheese",
-              "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
               "area": "City of London",
               "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner."
             }
@@ -163,7 +163,7 @@
             "checkTimes": true,
             "alt": {
               "title": "Blacklock",
-              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-sunday-roast-london/",
               "area": "Soho",
               "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner."
             }
@@ -241,7 +241,7 @@
             "title": "Poppies Fish and Chips",
             "area": "Spitalfields",
             "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
@@ -431,7 +431,7 @@
         "text": "Starts near your Day 4 (Friday) plan in King's Cross and Marylebone. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
       }
     ],
-    "generatedAt": "2026-12-07T09:59:24.233Z",
+    "generatedAt": "2026-12-07T12:12:01.247Z",
     "version": 1
   }
 }

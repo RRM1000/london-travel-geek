@@ -4,13 +4,13 @@ import { callout, esc, h2, isAffiliate, linker, p, shell, small, textShell, with
 import { orderSections, type EditionSection } from "./weekly-content.ts";
 
 export interface StoredEdition {
-  kind: "weekend" | "on-sale";
+  kind: "weekend" | "on-sale" | "deals" | "new-guides";
   subject: string;
   intro: string;
   sections: EditionSection[];
 }
 
-const TITLE: Record<StoredEdition["kind"], string> = { weekend: "This weekend in London", "on-sale": "On sale this week" };
+const TITLE: Record<StoredEdition["kind"], string> = { weekend: "This weekend in London", "on-sale": "On sale this week", deals: "London deals", "new-guides": "New guides" };
 
 export interface RenderOptions {
   interests?: string[];       // the reader's; their sections come first

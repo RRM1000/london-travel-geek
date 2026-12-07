@@ -119,15 +119,9 @@
             "title": "Ye Olde Cheshire Cheese",
             "area": "City of London",
             "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink.",
-            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
             "bookAhead": false,
-            "checkTimes": true,
-            "alt": {
-              "title": "The Conductor",
-              "url": "https://www.theconductorbar.co.uk/",
-              "area": "",
-              "text": "Restaurant. Nearest station: City Thameslink."
-            }
+            "checkTimes": true
           },
           {
             "slot": "afternoon",
@@ -180,7 +174,7 @@
         "text": "Starts near your Day 3 (Thursday) plan in Bloomsbury and the City. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
       }
     ],
-    "generatedAt": "2026-12-07T09:59:24.097Z",
+    "generatedAt": "2026-12-07T12:12:01.159Z",
     "version": 1
   }
 }

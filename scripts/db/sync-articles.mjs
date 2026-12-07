@@ -50,7 +50,7 @@ const articles = files.map((f) => {
   return {
     slug: f.replace(/\.mdx?$/, ""), title: fm.title || f, category: fm.category || null,
     tags: Array.isArray(fm.tags) ? fm.tags : [], draft: fm.draft === "true",
-    published_at: date(fm.publishedAt), updated_at: date(fm.updatedAt), body, faq,
+    published_at: date(fm.publishedAt), updated_at: date(fm.updatedAt), body, faq, description: fm.description || null,
   };
 });
 
@@ -151,17 +151,17 @@ for (const a of articles) {
 // --- write ---
 await client.query("begin");
 await client.query(
-  `insert into articles (slug, title, category, tags, draft, url, published_at, updated_at, last_checked, topic)
-   select slug, title, category, tags::text[], draft, url, published_at, updated_at, last_checked, topic
-   from unnest($1::text[], $2::text[], $3::text[], $4::text[], $5::bool[], $6::text[], $7::date[], $8::date[], $9::date[], $10::text[])
-     as t(slug, title, category, tags, draft, url, published_at, updated_at, last_checked, topic)
+  `insert into articles (slug, title, category, tags, draft, url, published_at, updated_at, last_checked, topic, description)
+   select slug, title, category, tags::text[], draft, url, published_at, updated_at, last_checked, topic, description
+   from unnest($1::text[], $2::text[], $3::text[], $4::text[], $5::bool[], $6::text[], $7::date[], $8::date[], $9::date[], $10::text[], $11::text[])
+     as t(slug, title, category, tags, draft, url, published_at, updated_at, last_checked, topic, description)
    on conflict (slug) do update set title = excluded.title, category = excluded.category, tags = excluded.tags,
      draft = excluded.draft, url = excluded.url, published_at = excluded.published_at, updated_at = excluded.updated_at,
-     last_checked = excluded.last_checked, topic = excluded.topic`,
+     last_checked = excluded.last_checked, topic = excluded.topic, description = excluded.description`,
   [articles.map((a) => a.slug), articles.map((a) => a.title), articles.map((a) => a.category),
    articles.map((a) => "{" + a.tags.map((t) => JSON.stringify(t)).join(",") + "}"), articles.map((a) => a.draft),
    articles.map((a) => SITE + a.slug + "/"), articles.map((a) => a.published_at), articles.map((a) => a.updated_at),
-   articles.map(() => today), articles.map((a) => a.topic)]);
+   articles.map(() => today), articles.map((a) => a.topic), articles.map((a) => a.description)]);
 await client.query("delete from articles where not (slug = any($1::text[]))", [articles.map((a) => a.slug)]);
 await client.query("delete from article_places where article_slug = any($1::text[])", [articles.map((a) => a.slug)]);
 for (let i = 0; i < links.length; i += 5000) {

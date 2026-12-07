@@ -68,7 +68,7 @@
             "title": "Seabird",
             "area": "South Bank",
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/happy-hour-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
@@ -200,12 +200,12 @@
             "title": "Pizza Pilgrims",
             "area": "Soho",
             "text": "Italian food in Soho. Price band ££. Nearest station: Bond Street.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
               "title": "The George",
-              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/christmas-pubs-london/",
               "area": "Fitzrovia",
               "text": "Pub in Fitzrovia. Price band ££. Nearest station: Oxford Circus."
             }
@@ -278,7 +278,7 @@
         "text": "Starts near your Day 3 (Sunday) plan in Marylebone. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
       }
     ],
-    "generatedAt": "2026-12-07T09:59:23.660Z",
+    "generatedAt": "2026-12-07T12:12:00.793Z",
     "version": 1
   }
 }

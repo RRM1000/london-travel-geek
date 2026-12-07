@@ -105,12 +105,12 @@
             "title": "Dishoom",
             "area": "Covent Garden",
             "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true,
             "alt": {
               "title": "Blacklock",
-              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-sunday-roast-london/",
               "area": "Soho",
               "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus."
             }
@@ -215,7 +215,7 @@
         "text": "Starts near your Day 3 (Thursday) plan in Battersea and South Kensington. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
       }
     ],
-    "generatedAt": "2026-12-07T09:59:24.183Z",
+    "generatedAt": "2026-12-07T12:12:01.216Z",
     "version": 1
   }
 }
