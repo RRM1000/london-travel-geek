@@ -287,17 +287,24 @@ console.log({ toPark, toStation, parkMin: mins(toPark), stationMin: mins(toStati
 // ---- labels ----
 const labels = [];
 const nodeOf = (n, floor) => { const l = locs.find((x) => x.name === n); const nd = l?.nodes.find((x) => !floor || floorLevel[x.map] === floor) ?? l?.nodes[0]; return nd ? nodes[nd.id].map(r6) : null; };
-for (const n of ["Turbine Hall A", "Turbine Hall B"]) { const p = nodeOf(n, "GF"); if (p) labels.push({ text: n, kind: "area", point: p, height: 36 }); }
+for (const n of ["Turbine Hall A", "Turbine Hall B"]) { const p = nodeOf(n, "GF"); if (p) labels.push({ text: n, kind: "area", point: p, height: 10 }); }
 const crb = units.find((u) => u.name === "Control Room B");
-if (crb) labels.push({ text: "Control Room B", kind: "area", point: crb.point, height: 4 });
-labels.push({ text: "Chimney Lift", kind: "area", point: nw.centre, height: 124 });
+if (crb) labels.push({ text: "Control Room B", kind: "area", point: crb.point, height: 4, view: "levels" });
+labels.push({ text: "Chimney Lift", kind: "area", point: nw.centre, height: 140 });
 labels.push({ text: "River Thames", kind: "water", point: [-0.1440, 51.4840] });
 const chelsea = osm.find((e) => e.id === 5079987);
 if (chelsea) labels.push({ text: "Chelsea Bridge", kind: "bridge", point: cen(ring(chelsea)) });
 const gros = osm.find((e) => e.id === 125623853);
 if (gros) { const r = ring(gros); labels.push({ text: "Grosvenor Railway Bridge", kind: "bridge", point: r[Math.floor(r.length / 2)] }); }
-labels.push({ text: `Battersea Power Station station (Northern line), about ${mins(toStation)} min walk`, kind: "station", point: station });
-labels.push({ text: `Battersea Park, about ${mins(toPark)} min walk`, kind: "pointer", dir: "left", point: queensCircus, href: "/articles/battersea-area-guide/" });
+// The station pointer also sits partway along the way there; the station itself carries its own marker.
+const blvd = locCentre("Boulevard Entrance");
+const stationPtr = [r6(blvd[0] + (station[0] - blvd[0]) * 0.6), r6(blvd[1] + (station[1] - blvd[1]) * 0.6)];
+labels.push({ text: `Tube (Northern line), about ${mins(toStation)} min walk`, kind: "pointer", dir: "down", point: stationPtr });
+// The park pointer sits partway along the way there, so it stays inside the opening view; its arrow is a
+// compass direction and turns with the map.
+const westEnt = locCentre("West Entrances");
+const parkPtr = [r6(westEnt[0] + (queensCircus[0] - westEnt[0]) * 0.35), r6(westEnt[1] + (queensCircus[1] - westEnt[1]) * 0.35)];
+labels.push({ text: `Battersea Park, about ${mins(toPark)} min walk`, kind: "pointer", dir: "down-left", point: parkPtr, href: "/articles/battersea-area-guide/" });
 
 const data = {
   slug: "battersea-power-station",
@@ -313,7 +320,7 @@ const data = {
   facades: true,
   interior3d: shellRing,
   // Open looking at the Power Station from the river, as most photographs of it are taken.
-  home: { centre: PS, span: 420, azimuth: 195 },
+  home: { centre: [PS[0], r6(PS[1] - 0.0006)], span: 420, azimuth: 195 },
   levels,
   outlines,
   units,

@@ -23,7 +23,7 @@ interface Unit {
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
-interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park" | "station"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string; /** Metres above the street, for a label on something tall (a chimney top). */ height?: number }
+interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park" | "station"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string; /** Show in one view only: "3d" (true-height) or "levels" (a single level). */ view?: "3d" | "levels"; /** Metres above the street, for a label on something tall (a chimney top). */ height?: number }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
 /** A point with a height in metres: [lon, lat, h]. */
 type LonLatH = [number, number, number];
@@ -307,6 +307,19 @@ export function mountVenueMap(root: HTMLElement) {
   const ctx = data.context;
   // Area, bridge and station labels claim their screen space before shop names are placed.
   const ctxReserved: { o: CSS2DObject; half: number }[] = [];
+  // Labels shown in one view only (labels[].view): "3d" in the true-height view, "levels" on a single level.
+  const viewLabels: { o: CSS2DObject; view: "3d" | "levels" }[] = [];
+  // Pointer arrows give a compass direction (up = north); they turn with the map so they keep pointing the right way.
+  const pointers: { el: HTMLElement; text: string; bearing: number }[] = [];
+  const ARROW8 = ["↑", "↗", "→", "↘", "↓", "↙", "←", "↖"];
+  const BEARING: Record<string, number> = { up: 0, "up-right": 45, right: 90, "down-right": 135, down: 180, "down-left": 225, left: 270, "up-left": 315 };
+  let pointerAz = NaN;
+  const turnPointers = (azRad: number) => {
+    const az = Math.round((azRad * 180) / Math.PI / 45) * 45;
+    if (az === pointerAz) return;
+    pointerAz = az;
+    for (const p of pointers) p.el.textContent = `${ARROW8[(((Math.round((p.bearing + az) / 45)) % 8) + 8) % 8]} ${p.text}`;
+  };
   if (ctx) {
     const flat = (colour: string) => new THREE.MeshBasicMaterial({ color: colour, side: THREE.DoubleSide });
     const ROAD: Record<ContextRoad["kind"], { w: number; fill: string; edge: string }> = {
@@ -400,6 +413,8 @@ export function mountVenueMap(root: HTMLElement) {
       const text = l.kind === "pointer" ? `${ARROWS[l.dir ?? "up"]} ${l.text}` : l.text;
       const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.height ?? (l.kind === "area" ? 9 : l.kind === "park" ? 3 : 1), l.href);
       ctxReserved.push({ o, half: text.length * (l.kind === "area" ? 4.6 : 3.4) + 12 });
+      if (l.view) viewLabels.push({ o, view: l.view });
+      if (l.kind === "pointer") pointers.push({ el: o.element as HTMLElement, text: l.text, bearing: BEARING[l.dir ?? "up"] });
     }
   }
 
@@ -1008,6 +1023,7 @@ export function mountVenueMap(root: HTMLElement) {
   const levelShown = (id: string) => activeLevel === "all" ? stackIndex.has(id) : activeLevel === id;
 
   function applyState() {
+    for (const v of viewLabels) v.o.visible = (v.view === "3d") === (activeLevel === "all");
     for (const l of levels) {
       const lg = levelGroups.get(l.id)!;
       // In the true-height view, malls below the street hide, and water draws on the street level only,
@@ -1061,7 +1077,7 @@ export function mountVenueMap(root: HTMLElement) {
     const taken: number[][] = [];
     for (const c of ctxReserved) {
       c.o.getWorldPosition(tmp).project(camera);
-      if (tmp.z < 1) { const x = ((tmp.x + 1) / 2) * w, y = ((1 - tmp.y) / 2) * h; taken.push([x - c.half, y - 13, x + c.half, y + 13]); }
+      if (tmp.z < 1 && c.o.visible) { const x = ((tmp.x + 1) / 2) * w, y = ((1 - tmp.y) / 2) * h; taken.push([x - c.half, y - 13, x + c.half, y + 13]); }
     }
     const queue = [selected, hovered, ...byArea].filter((r, i, a): r is UnitRec => !!r && a.indexOf(r) === i);
     for (const r of queue) {
@@ -1619,6 +1635,7 @@ export function mountVenueMap(root: HTMLElement) {
     }
     for (const sp of spins) sp.g.rotation.z = -((now / 1000) / sp.period) * Math.PI * 2;
     needle.style.transform = `rotate(${controls.getAzimuthalAngle()}rad)`;
+    turnPointers(controls.getAzimuthalAngle());
     if (labelsDirty) updateLabels();
     renderer.render(scene, camera);
     labels.render(scene, camera);
