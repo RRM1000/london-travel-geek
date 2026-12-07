@@ -11,11 +11,16 @@ import PlannerForm from "../components/PlannerForm.astro";
     <p class="eyebrow">Free trip planner</p>
     <h1>Plan my London trip</h1>
     <p class="plan__lede">
-      Answer a few questions and we email a day-by-day itinerary for one to seven days. Each day sits
-      in one or two neighbouring areas, so you are not crossing London three times before dinner.
+      Answer a few questions and we email a day-by-day itinerary for one to seven days. Each day keeps
+      to one or two neighbouring areas, so you spend your time there rather than travelling between them.
+    </p>
+    <p class="plan__more">
+      The plan is built from the places our guides recommend: sights, restaurants, walks, markets,
+      events and hotels, each with its opening days and booking rules. The more you tell us, the closer
+      it fits. <strong>Give us your dates</strong> and it adds the exhibitions, shows and events on
+      while you are here, and leaves out anything closed on the day you would visit.
     </p>
     <ul class="plan__points">
-      <li>Attractions that are shut on your dates are left out.</li>
       <li><strong>What to book ahead, and when.</strong> Many sights sell timed tickets and the busiest restaurants fill weeks ahead. Your plan lists each one at the top, with the day you visit and, for restaurants that release tables on a set day, the date bookings open for your meal.</li>
       <li>Add a stay area, or ask for hotels, and we suggest three at your budget.</li>
     </ul>
@@ -37,6 +42,10 @@ import PlannerForm from "../components/PlannerForm.astro";
     margin-top: var(--space-3);
     color: var(--muted);
     font-size: 1.1rem;
+  }
+
+  .plan__more {
+    margin-top: var(--space-3);
   }
 
   .plan__points {
