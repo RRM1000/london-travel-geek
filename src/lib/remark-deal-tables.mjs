@@ -592,7 +592,11 @@ export function weekDeals(max = 6) {
     const slug = Object.entries(other?.pages ?? {}).find(([, s]) => s.categories.includes(d.category))?.[0];
     return slug ? `/articles/${slug}/` : "/articles/london-deals/";
   };
-  const item = (d, href, when) => ({ name: d.name.replace(/\s*\(.*\)\s*$/, ""), text: offer(d), when, href, until: d.endDate ?? null });
+  // The link carries #deal=<venue>, which ArticleLayout turns into a jump to that venue's row.
+  const item = (d, href, when) => {
+    const name = d.name.replace(/\s*\(.*\)\s*$/, "");
+    return { name, text: offer(d), when, href: `${href}#deal=${encodeURIComponent(name)}`, until: d.endDate ?? null };
+  };
   const ends = (iso) => `Until ${new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/London" }).replace(",", "")}`;
   const dated = [
     ...data.live.filter((d) => !d.card && d.origin !== "page").map((d) => [d, foodHref(d)]),

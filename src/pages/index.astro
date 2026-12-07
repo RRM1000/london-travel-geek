@@ -437,12 +437,12 @@ const heroSlides = [
         <SectionHeading
           eyebrow="Deals"
           title="London deals ending soon"
-          description="Restaurant, gym and day-out offers ending soon, and the ones that run every day."
+          description="Offers at named restaurants, bars and gyms, with the date each one ends. Tap a card to see its conditions."
         />
         <div class="grid grid--3">
           {weekDeals.map((d) => (
             <div class="home-deals__item" data-until={d.until ?? undefined}>
-              <ArticleCard label={d.when} title={d.name} description={d.text} href={d.href} image={d.image} imageAlt={d.image ? d.name : ""} monogram={initials(d.name)} cta="See the deal" />
+              <ArticleCard label={d.when} title={d.name} description={d.text} href={d.href} image={d.image} imageAlt={d.image ? d.name : ""} monogram={initials(d.name)} cta="Conditions and dates" />
             </div>
           ))}
         </div>

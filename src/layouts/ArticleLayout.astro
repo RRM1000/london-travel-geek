@@ -485,6 +485,29 @@ const hasAds = !isAdFree(Astro.url.pathname);
         });
       } catch (e) {}
     })();
+    // A link ending #deal=<name> (the home page and the deals hub's "ending soon" cards) scrolls
+    // to that venue's row in the page's deal tables and highlights it.
+    (function () {
+      try {
+        var m = location.hash.match(/^#deal=(.+)$/);
+        if (!m) return;
+        var norm = function (s) { return s.toLowerCase().replace(/[’']/g, "").replace(/\s+/g, " ").trim(); };
+        var want = norm(decodeURIComponent(m[1]));
+        var hit = null;
+        // Table rows first; a list item only if no table has the venue. Never the "ending soon"
+        // list the reader came from.
+        [].slice.call(document.querySelectorAll("article tr")).concat([].slice.call(document.querySelectorAll("article li"))).forEach(function (el) {
+          if (hit || el.closest(".week-deals, .deals-ending, nav")) return;
+          var first = el.tagName === "TR" ? el.querySelector("td") : el.querySelector("strong, a");
+          if (first && norm(first.textContent).indexOf(want) === 0) hit = el;
+        });
+        if (!hit) return;
+        hit.style.background = "color-mix(in srgb, var(--accent, #d33) 14%, transparent)";
+        hit.style.outline = "2px solid color-mix(in srgb, var(--accent, #d33) 55%, transparent)";
+        hit.style.scrollMarginTop = "6rem";
+        setTimeout(function () { hit.scrollIntoView({ block: "center" }); }, 50);
+      } catch (e) {}
+    })();
   </script>
 
   <script>
