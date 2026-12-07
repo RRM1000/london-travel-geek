@@ -131,10 +131,24 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
               tp.appendChild(link(s.tour.title, s.tour.url, true));
               main.appendChild(tp);
             }
+            if (s.alt && s.alt.title && safe(s.alt.url)) {
+              var ap = el("p", "trip__tour");
+              ap.appendChild(document.createTextNode("Backup: "));
+              ap.appendChild(link(s.alt.title, s.alt.url, false));
+              ap.appendChild(document.createTextNode(". " + (s.alt.text || "")));
+              main.appendChild(ap);
+            }
             li.appendChild(main);
             list.appendChild(li);
           });
           sec.appendChild(list);
+          if (day.walk && day.walk.title) {
+            var wp = el("p", "trip__rain trip__walk");
+            wp.appendChild(document.createTextNode("Or try a walk: "));
+            wp.appendChild(link(day.walk.title, day.walk.url, false));
+            wp.appendChild(document.createTextNode(". " + (day.walk.text || "")));
+            sec.appendChild(wp);
+          }
           if (day.rainSwap && day.rainSwap.title) {
             var rp = el("p", "trip__rain");
             rp.appendChild(document.createTextNode("If it rains: "));

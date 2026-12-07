@@ -1091,16 +1091,27 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     const meal: "lunch" | "dinner" = evening ? "dinner" : "lunch";
     const mealNear = meal === "dinner" && eveningCand ? eveningCand : centroid(ordered.map((p) => p.c)) ?? (matchCand ? matchCand : null) ?? home ?? CENTRE;
     const f = iso?.slice(5) === "12-25" ? null : pickFood(data.food ?? [], mealNear as Pt, ans, foodUsed, meal, [...ordered.map((p) => p.c.title), ...(eveningCand ? [eveningCand.title] : [])], sightNorm);
+    // A second choice nearby, so a full or closed restaurant doesn't end the plan. Same scoring, so ticked
+    // cuisines still lead, but never the main pick and never a place planned elsewhere in the trip.
+    const withAlt = (slot: Slot, main: any, m: "lunch" | "dinner"): Slot => {
+      const b = pickFood(data.food ?? [], mealNear as Pt, ans, foodUsed, m, [...ordered.map((p) => p.c.title), ...(eveningCand ? [eveningCand.title] : []), main.name], sightNorm);
+      if (b) {
+        foodUsed.add(b.id);
+        const bs = foodSlot(b, m, ans, iso);
+        slot.alt = { title: bs.title, url: bs.url, area: bs.area, text: bs.text };
+      }
+      return slot;
+    };
     const final: Slot[] = [];
     const morning = slots.filter((s) => s.slot === "morning");
     const after = slots.filter((s) => s.slot === "afternoon");
     if (meal === "lunch") {
       final.push(...morning);
-      if (f) { foodUsed.add(f.id); final.push(mkFood(f, "lunch", ans, iso)); }
+      if (f) { foodUsed.add(f.id); final.push(withAlt(mkFood(f, "lunch", ans, iso), f, "lunch")); }
       final.push(...after);
     } else {
       final.push(...morning, ...after);
-      if (f) { foodUsed.add(f.id); final.push(mkFood(f, "dinner", ans, iso)); }
+      if (f) { foodUsed.add(f.id); final.push(withAlt(mkFood(f, "dinner", ans, iso), f, "dinner")); }
       if (evening) final.push(evening);
     }
     if (meal === "lunch" && evening) final.push(evening);
@@ -1145,6 +1156,32 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     day.rainSwap = {
       slot: (y.slot === "morning" ? "morning" : "afternoon"), kind: c.kind, slug: c.slug, title: c.title, area: c.area,
       text: `instead of ${y.c.title}. ${facts}`, url: c.url, bookAhead: c.bookAhead, checkTimes: best.av.check,
+    };
+  }
+
+  // --- one of our walking routes near each day, offered as an option on days that don't include a walk
+  const walkUsed = new Set(days.flatMap((d) => d.slots.filter((x) => x.kind === "walk").map((x) => x.slug)));
+  for (const di of dayInfo) {
+    if (di.skip) continue;
+    const day = days.find((d) => d.n === di.n);
+    if (!day || day.slots.some((x) => x.kind === "walk")) continue;
+    const cen = centroid(di.picks.map((p) => p.c));
+    if (!cen) continue;
+    let best: Cand | null = null, bestV = -Infinity;
+    for (const c of base) {
+      if (c.kind !== "walk" || c.dayTrip || walkUsed.has(c.slug) || !c.url.includes("/articles/")) continue;
+      if (ans.children === "under5" && !EASY_WALKS.has(c.slug)) continue;
+      const d = km(cen, c);
+      if (d > 1.6) continue;
+      const v = -d + (c.headline ? 0.3 : 0);
+      if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && c.slug < best.slug)) { bestV = v; best = c; }
+    }
+    if (!best) continue;
+    walkUsed.add(best.slug);
+    day.walk = {
+      slot: "afternoon", kind: "walk", slug: best.slug, title: best.title, area: best.area,
+      text: `Our step-by-step walking route nearby, ${hoursText(best.minutes)} on foot, with a map. Swap it in for a sight, or add it if you have time.`,
+      url: best.url, bookAhead: false, checkTimes: false,
     };
   }
 

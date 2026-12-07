@@ -27,10 +27,12 @@ export interface Slot {
   bookAhead: boolean;      // timed entry or booking required/recommended
   checkTimes: boolean;     // hours unknown for that day
   tour?: { title: string; url: string };   // GYG, partner_id=WWP7I0R
+  alt?: { title: string; url: string; area: string; text: string };   // food only: a second choice nearby
 }
 
 export interface PlanDay { n: number; date: string|null; weekday: string|null; areas: string[]; slots: Slot[];
   rainSwap?: Slot;   // best indoor sight nearby; text reads "instead of <Y>. ..."; render as "If it rains: <title> <text>"
+  walk?: Slot;       // optional: one of our walking routes starting near the day, on days without a walk
 }
 
 export interface Plan {
