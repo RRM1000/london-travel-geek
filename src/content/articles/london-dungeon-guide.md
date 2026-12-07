@@ -104,7 +104,7 @@ Bought on [the Dungeon's multi-attraction page](https://www.thedungeons.com/lond
 
 *Prices from the London Dungeon's multi-attraction page, 7 December 2026.*
 
-Merlin puts the five at up to £184 bought separately at the door. Every combination that includes the Dungeon carries its rules: no under-5s, and under-16s with an adult. The **London Eye is closed for maintenance from 11 to 23 January 2027**, so a combo used then has to fit the Eye in before or after.
+Merlin puts the five at up to £184 bought separately at the door. Every combination that includes the Dungeon carries its rules: no under-5s, and under-16s with an adult. The **London Eye is closed for maintenance from 11 to 24 January 2027**, so a combo used then has to fit the Eye in before or after.
 
 The five-attraction pass on GetYourGuide covers the Dungeon, the London Eye, Madame Tussauds, SEA LIFE and Shrek's Adventure:
 

@@ -98,7 +98,7 @@ Bought on [Shrek's Adventure's multi-attraction page](https://www.shreksadventur
 
 *Prices from Shrek's Adventure's multi-attraction page, 7 December 2026.*
 
-Merlin puts the five at up to £184 bought separately at the door. Two of the five may not suit the family: the **London Dungeon does not admit under-5s** and recommends 12 and over. The **London Eye is closed for maintenance from 11 to 23 January 2027**, so a combo used then has to fit the Eye in before or after.
+Merlin puts the five at up to £184 bought separately at the door. Two of the five may not suit the family: the **London Dungeon does not admit under-5s** and recommends 12 and over. The **London Eye is closed for maintenance from 11 to 24 January 2027**, so a combo used then has to fit the Eye in before or after.
 
 The five-attraction pass on GetYourGuide covers Shrek's Adventure, the London Eye, Madame Tussauds, SEA LIFE and the London Dungeon:
 
