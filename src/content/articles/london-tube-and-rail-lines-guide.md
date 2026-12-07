@@ -286,7 +286,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
   </tbody>
 </table>
 
-The Circle, District, Hammersmith & City and Metropolitan lines use modern S-stock trains with walk-through carriages and air-conditioning. The deep-level lines generally use forced ventilation, not passenger air-conditioning. The Piccadilly line's air-conditioned replacement trains are expected between December 2026 and June 2027, so for now you get the older stock.
+The Circle, District, Hammersmith & City and Metropolitan lines use modern S-stock trains with walk-through carriages and air-conditioning. The deep-level lines generally use forced ventilation, not passenger air-conditioning. The Piccadilly line's air-conditioned replacement trains are expected between December 2026 and June 2027; until they arrive, the line runs its 1973 trains, which have no air-conditioning.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-tube-and-rail-lines-guide-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
