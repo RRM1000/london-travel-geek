@@ -177,6 +177,7 @@ First, the arithmetic almost everyone gets wrong. **VAT is already inside the pr
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)** — every street, market and store worth your time
 - 👗 **[Vintage shopping in London](/articles/vintage-shopping-london/)** — shops, markets, charity shops and fairs, by area
 - 🏬 **[Oxford Street](/articles/oxford-street-guide/)** — the traffic-free stretch, the department stores and the streets off it
+- 🛍️ **[London department stores compared](/articles/london-department-stores-compared/)** — Harrods, Selfridges, Liberty, Fortnum & Mason, Harvey Nichols and John Lewis side by side
 - 🏷️ **[Black Friday in London](/articles/black-friday-london/)** — where to shop on 27 November and which stores open late
 - 🏪 **[The Best Markets in London](/articles/best-london-markets/)** — and what day each one actually runs
 - ✈️ **[Heathrow to Central London](/articles/heathrow-airport-to-london/)** — every route, and what each costs

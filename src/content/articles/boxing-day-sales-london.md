@@ -99,7 +99,7 @@ Every place in the table is closed on Christmas Day.
 
 *Harrods at dusk. Photo: [Photo2023](https://commons.wikimedia.org/wiki/File:Harrods_2018.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-**Harrods and Harvey Nichols** are five minutes' walk apart on Brompton Road, both by Knightsbridge station on the Piccadilly line. Harrods' winter sale took up to 60% off selected lines in 2025; Harvey Nichols' online sale is already at up to 50%.
+**[Harrods](/articles/harrods-guide/) and Harvey Nichols** are five minutes' walk apart on Brompton Road, both by Knightsbridge station on the Piccadilly line. Harrods' winter sale took up to 60% off selected lines in 2025; Harvey Nichols' online sale is already at up to 50%.
 
 ### Westfield London and Westfield Stratford City
 
@@ -150,6 +150,7 @@ Our [December guide](/articles/things-to-do-in-london-in-december/#transport) ha
 - 🏷️ **[All London deals](/articles/london-deals/)**: food, theatre, days out, gyms and spas, with the offers ending soonest at the top
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy
 - 🏬 **[Oxford Street](/articles/oxford-street-guide/)**: the traffic-free stretch, the department stores and the streets off it
+- 🛍️ **[London department stores compared](/articles/london-department-stores-compared/)**: Harrods, Selfridges, Liberty and the rest side by side, and which two to pair in a day
 - 🎄 **[Things to do in December](/articles/things-to-do-in-london-in-december/)**: Christmas Day, Boxing Day and the days between
 - 🎆 **[New Year's Eve in London](/articles/new-years-eve-london/)**: the fireworks, free viewpoints and getting home
 - ❄️ **[Things to do in January](/articles/things-to-do-in-london-in-january/)**: the month after, with the [January restaurant deals](/articles/january-restaurant-deals-london/)

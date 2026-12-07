@@ -111,7 +111,7 @@ Old Bond Street at the Piccadilly end, New Bond Street running north to Oxford S
 
 **It is a weekday street.** The galleries and auction houses keep office hours and close at weekends, when only the shops are open. Bond Street station is at the north end, Green Park at the south.
 
-**Postcard Teas at 9 Dering Street**, off New Bond Street, sells single-estate tea from £9.50 and is closed on Sundays. It, Charbonnel et Walker in the Royal Arcade, and Fortnum & Mason and Hatchards on Piccadilly are in our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
+**Postcard Teas at 9 Dering Street**, off New Bond Street, sells single-estate tea from £9.50 and is closed on Sundays. It, Charbonnel et Walker in the Royal Arcade, and [Fortnum & Mason](/articles/fortnum-and-mason-guide/) and Hatchards on Piccadilly are in our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
 
 ### The arcades and Piccadilly
 

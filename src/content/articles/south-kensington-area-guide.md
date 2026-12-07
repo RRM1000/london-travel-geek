@@ -153,7 +153,7 @@ There are French bakeries, cafés and a bookshop; Bute Street is a short pedestr
 
 North-east along the Brompton Road towards **Harrods and Harvey Nichols** — about ten minutes on foot from the museums. The **Brompton Oratory** stands on the way, next to the V&A: a vast Italianate Catholic church, free to enter.
 
-Harrods is free to walk into; the food halls are the draw.
+Harrods is free to walk into; the food halls are the draw. Our [Harrods guide](/articles/harrods-guide/) has the hours and the afternoon tea.
 
 **Ten minutes on foot.** The 14 and 74 buses run the same route.
 

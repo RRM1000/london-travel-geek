@@ -309,6 +309,7 @@ Our [UK SIM and eSIM guide](/articles/travel-sim-esim-guide/) has every network'
 - 🏷️ **[All London deals](/articles/london-deals/)**: food, theatre, days out, gyms and spas, with the offers ending soonest at the top
 - 🛍️ **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy
 - 🏬 **[Oxford Street](/articles/oxford-street-guide/)**: the traffic-free stretch, the department stores and the streets off it
+- 🛍️ **[London department stores compared](/articles/london-department-stores-compared/)**: Harrods, Selfridges, Liberty and the rest side by side, and which two to pair in a day
 - 💷 **[Tax-free shopping in London](/articles/tax-free-shopping-london/)**: why there is no VAT refund, and what still works
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)**: markets, lights and Winter Wonderland
 - 🎭 **[London theatre guide](/articles/london-theatre-guide/)**: how to pick a show and pay less for it

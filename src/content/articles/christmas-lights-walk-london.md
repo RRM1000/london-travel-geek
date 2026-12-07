@@ -129,7 +129,7 @@ Walk the full length, New Bond Street into Old Bond Street, down to Piccadilly. 
 
 At the bottom, turn left along **Piccadilly**, past Burlington Arcade, the Royal Academy and Fortnum & Mason, to Piccadilly Circus. Keep going across the Circus and into **Regent Street St James's**, the lower stretch of Regent Street running south.
 
-**Fortnum & Mason** is lit red for Christmas, with 2026 down its corner.
+**[Fortnum & Mason](/articles/fortnum-and-mason-guide/)** is lit red for Christmas, with 2026 down its corner.
 
 ![Fortnum & Mason's Piccadilly store lit red at dusk, with garlanded windows and the numbers 2026 lit down its corner](../../assets/articles/christmas-lights-walk-london/fortnum-and-mason.jpg)
 

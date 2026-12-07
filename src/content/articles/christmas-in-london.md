@@ -123,7 +123,7 @@ These are paid, walk-through experiences.
 
 **Book Somerset House early:** prices vary through the run and the lowest go to early bookers. **Not running in 2026:** the **Natural History Museum's** rink has closed for good, **Canary Wharf's** is taking a break for the season, and there is no **Tower of London** rink.
 
-For grottos, **Hamleys'** Regent Street grotto is **£75 to £195** for 2026 on [Hamleys' booking page](https://www.hamleys.com/santas-grotto). **Harrods'** famous grotto has been discontinued with no plans to reopen. **Selfridges** doesn't run a formal grotto — Santa and his elves roam the shop floor for free instead; its windows and Snow Show are in our [Selfridges guide](/articles/selfridges-guide/). Outside the centre, **[Chessington World of Adventures](/articles/chessington-world-of-adventures-day-trip/)**, in Zone 6, puts Father Christmas's grotto in a Christmas Village on selected dates from 21 November to 24 December 2026, with park entry from £32; [theme parks near London](/articles/theme-parks-near-london/) has the other parks' Christmas dates.
+For grottos, **Hamleys'** Regent Street grotto is **£75 to £195** for 2026 on [Hamleys' booking page](https://www.hamleys.com/santas-grotto). **[Harrods'](/articles/harrods-guide/)** famous grotto has been discontinued with no plans to reopen. **Selfridges** doesn't run a formal grotto — Santa and his elves roam the shop floor for free instead; its windows and Snow Show are in our [Selfridges guide](/articles/selfridges-guide/). Outside the centre, **[Chessington World of Adventures](/articles/chessington-world-of-adventures-day-trip/)**, in Zone 6, puts Father Christmas's grotto in a Christmas Village on selected dates from 21 November to 24 December 2026, with park entry from £32; [theme parks near London](/articles/theme-parks-near-london/) has the other parks' Christmas dates.
 
 ---
 
@@ -305,7 +305,7 @@ Hotels run festive tea menus, usually from early November to the first week of J
 
 **The Winter Garden at The Landmark** is a glass atrium eight storeys high with full-grown palms, decorated for the season, with a pianist and a harpist.
 
-**Fortnum & Mason's** Diamond Jubilee Salon is four floors above the food hall, so tea and Christmas shopping are the same trip. Fortnum's Christmas hampers, [Liberty's](/articles/liberty-london-guide/) Christmas Shop and the Royal Mews Christmas Shop are in our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
+**[Fortnum & Mason's](/articles/fortnum-and-mason-guide/)** Diamond Jubilee Salon is four floors above the food hall, so tea and Christmas shopping are the same trip. Fortnum's Christmas hampers, [Liberty's](/articles/liberty-london-guide/) Christmas Shop and the Royal Mews Christmas Shop are in our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
 
 **The Ritz** has five sittings a day and an enforced dress code, in the Palm Court. Book months out for December.
 

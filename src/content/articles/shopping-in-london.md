@@ -139,9 +139,11 @@ The arcades are the part people miss:
 | **John Lewis**, Oxford Street | Where Londoners buy things to keep | ££ |
 | **Peter Jones**, Sloane Square | John Lewis, in Sloane Square | ££ |
 
-**On Harrods:** it is enormous and crowded, and the fashion floors are priced for a different customer. **Go for the food halls.** There is a loosely enforced dress code: no visible sportswear or ripped clothing.
+**On Harrods:** it is enormous and crowded, and the fashion floors are priced for a different customer. **Go for the food halls.** Harrods says sportswear, trainers included, is allowed in its restaurants; our [Harrods guide](/articles/harrods-guide/) has the hours, The Georgian's afternoon tea and the bag rules.
 
-**Save Fortnum & Mason for last**, because it solves presents for everybody in one building.
+**Save [Fortnum & Mason](/articles/fortnum-and-mason-guide/) for last**, because it solves presents for everybody in one building.
+
+Our [London department stores compared](/articles/london-department-stores-compared/) sets Harrods, Selfridges, Liberty, Fortnum's, Harvey Nichols and John Lewis side by side: price, food hall, afternoon tea, late opening and the nearest station.
 
 ---
 

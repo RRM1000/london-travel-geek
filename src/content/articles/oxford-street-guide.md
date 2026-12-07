@@ -106,7 +106,7 @@ Two stores, one beyond each end of the closure. [499-517 Oxford Street](https://
 
 ### John Lewis
 
-300 Oxford Street. Open **10am to 8pm Monday, Tuesday, Wednesday, Friday and Saturday, 10am to 9pm Thursday and 11.30am to 6pm Sunday**; the [Christmas hours](#christmas-opening-hours) are below. John Lewis says the refurbished store has a new 300-seat restaurant and a sports department. The 1864 Rooftop Bar & Kitchen is on the roof, and its festive igloos take bookings for dinners and parties.
+300 Oxford Street. Open **10am to 8pm Monday, Tuesday, Wednesday, Friday and Saturday, 10am to 9pm Thursday and 11.30am to 6pm Sunday**; the [Christmas hours](#christmas-opening-hours) are below. John Lewis says the refurbished store has a new 300-seat restaurant and a sports department. The 1864 Rooftop Bar & Kitchen is on the roof, and its festive igloos take bookings for dinners and parties. Our [department stores comparison](/articles/london-department-stores-compared/) sets John Lewis and Selfridges against Harrods, Liberty, Fortnum & Mason and Harvey Nichols.
 
 ![A wall of fairy-lit greenery along the front of John Lewis, under red banners for the Christmas Shop, with shoppers on the pavement](../../assets/articles/oxford-street-guide/john-lewis-christmas-shop.jpg)
 

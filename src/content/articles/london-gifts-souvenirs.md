@@ -52,7 +52,7 @@ faq:
 ![The spiral staircase at Fortnum & Mason seen from above, with a flower display at its base and shoppers on the steps](../../assets/articles/london-gifts-souvenirs/fortnum-and-mason-staircase.jpg)
 *The staircase at Fortnum & Mason. Photo: [Mark from Brighton](https://commons.wikimedia.org/wiki/File:Inside_Fortnum_%26_Mason_-_London_(48128427876).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-Gift wrapping is £5 an item on the third floor, where the shop also arranges international delivery. Hampers are in the [£30 and over](#30-and-over) section. The fourth-floor Diamond Jubilee Tea Salon is in our [afternoon tea guide](/articles/best-afternoon-tea-london/), and Fortnum's Christmas opening hours are in the Christmas section below.
+Gift wrapping is £5 an item on the third floor, where the shop also arranges international delivery. Hampers are in the [£30 and over](#30-and-over) section. The store's hours, floors and Christmas opening are in our [Fortnum & Mason guide](/articles/fortnum-and-mason-guide/). The fourth-floor Diamond Jubilee Tea Salon is in our [afternoon tea guide](/articles/best-afternoon-tea-london/), and Fortnum's Christmas opening hours are in the Christmas section below.
 
 ### Postcard Teas
 
@@ -184,7 +184,7 @@ For Harry Potter fans, the official Harry Potter Shop at King's Cross station an
 
 *Brompton Road, Knightsbridge · Harrods tea and biscuit tins*
 
-The Food Halls on the ground floor of [Harrods](https://www.harrods.com/), by Knightsbridge station, are the part of the store to head for if you want a gift. They are a run of grand food rooms selling chocolate, tea, biscuits and hampers, and the one to take home is Harrods' own tea or biscuits in a tin printed with the shop's frontage. If Harrods ships a purchase to an overseas address, the VAT comes off at the till, which is covered in the [tax-free shopping guide](/articles/tax-free-shopping-london/).
+The Food Halls on the ground floor of [Harrods](https://www.harrods.com/), by Knightsbridge station, are the part of the store to head for if you want a gift. They are a run of grand food rooms selling chocolate, tea, biscuits and hampers, and the one to take home is Harrods' own tea or biscuits in a tin printed with the shop's frontage. Our [Harrods guide](/articles/harrods-guide/) has the hours and the Christmas hampers. If Harrods ships a purchase to an overseas address, the VAT comes off at the till, which is covered in the [tax-free shopping guide](/articles/tax-free-shopping-london/).
 
 For the rest, Fortnum & Mason, Postcard Teas, Neal's Yard Dairy, Biscuiteers and Twinings are in the price sections above.
 
