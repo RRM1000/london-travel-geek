@@ -124,31 +124,22 @@ const heroTitle =
     ? "A Geek's Guide to London."
     : "Clear answers for smoother journeys.";
 
-// Six live offers, ending soonest first, from the deals data at build time. Each tile carries its
-// end date, so remark-until's script hides it in the browser the day it finishes.
-// A card shows the venue's own photo when the assets have one (dishoom-*.jpg). Without one it shows the
-// venue's initials, never a stand-in photo: a picture of another place reads as that venue.
-const photoLoaders = import.meta.glob<{ default: ImageMetadata }>("../assets/articles/**/*.{jpg,jpeg,png,webp}");
-const photoPaths = Object.keys(photoLoaders);
-const brandKey = (n: string) =>
-  n.toLowerCase().replace(/^the\s+/, "").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-const usedPhotos = new Set<string>();
-const dealPhoto = (d: { name: string }) => {
-  const key = brandKey(d.name);
-  const p = photoPaths.find((x) => {
-    const b = x.split("/").pop() ?? "";
-    return !usedPhotos.has(x) && (b.startsWith(key + "-") || b.startsWith(key + "."));
-  });
-  if (p) usedPhotos.add(p);
-  return p;
+// Six live offers, ending soonest first, from the deals data at build time. Each row carries its
+// end date, so the script below hides it in the browser the day it finishes. Each row names the
+// page it opens on; the link jumps to the deal's own row there (#deal=, see ArticleLayout).
+const DEAL_PAGE_NAMES: Record<string, string> = {
+  "food-deals-london": "London food deals",
+  "restaurant-deals-london": "Restaurant deals",
+  "bottomless-brunch-london": "Bottomless brunch",
+  "happy-hour-london": "Happy hours",
+  "london-deals": "All London deals",
 };
-const initials = (n: string) =>
-  n.replace(/^the\s+/i, "").split(/[\s&-]+/).filter((w) => /^[A-Za-z0-9]/.test(w)).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
-const weekDeals = await Promise.all(
-  getWeekDeals(6)
-    .map((d) => ({ ...d, photo: dealPhoto(d) }))
-    .map(async (d) => ({ ...d, image: d.photo ? (await photoLoaders[d.photo]()).default : undefined })),
-);
+const dealPage = (href: string) => {
+  const slug = href.match(/\/articles\/([a-z0-9-]+)/)?.[1] ?? "";
+  const title = articles.find((a) => a.id === slug)?.data.title ?? "London deals";
+  return DEAL_PAGE_NAMES[slug] ?? title.split(/[:(]/)[0].trim();
+};
+const weekDeals = getWeekDeals(6).map((d) => ({ ...d, page: dealPage(d.href) }));
 
 const topicTiles = [
   { label: "Eat & Drink", href: "/topics/food-and-drink/", image: eatHero },
@@ -437,15 +428,22 @@ const heroSlides = [
         <SectionHeading
           eyebrow="Deals"
           title="London deals ending soon"
-          description="Offers at named restaurants, bars and gyms, with the date each one ends. Tap a card to see its conditions."
+          description="Offers at named restaurants, bars and gyms, soonest to end first. Each one opens on the guide that lists it, with the full conditions."
         />
-        <div class="grid grid--3">
+        <ul class="home-deals__list">
           {weekDeals.map((d) => (
-            <div class="home-deals__item" data-until={d.until ?? undefined}>
-              <ArticleCard label={d.when} title={d.name} description={d.text} href={d.href} image={d.image} imageAlt={d.image ? d.name : ""} monogram={initials(d.name)} cta="Conditions and dates" />
-            </div>
+            <li class="home-deals__item" data-until={d.until ?? undefined}>
+              <a class="home-deal" href={d.href}>
+                <span class={d.until ? "home-deal__when home-deal__when--ends" : "home-deal__when"}>{d.when}</span>
+                <span class="home-deal__body">
+                  <strong class="home-deal__name">{d.name}</strong>
+                  <span class="home-deal__offer">{d.text}</span>
+                </span>
+                <span class="home-deal__page">See it on {d.page}<span aria-hidden="true"> →</span></span>
+              </a>
+            </li>
           ))}
-        </div>
+        </ul>
         <p class="home-deals__more"><a href="/articles/london-deals/">All London deals<span aria-hidden="true"> →</span></a></p>
       </div>
       <script is:inline>
@@ -933,6 +931,82 @@ const heroSlides = [
   }
 
   /* ---------------------------------------------------- deals ending soon --- */
+  .home-deals__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+    gap: 0 var(--space-6, 2rem);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .home-deal {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    grid-template-areas: "when body" "when page";
+    gap: 0.35rem var(--space-3, 1rem);
+    align-items: start;
+    height: 100%;
+    padding: var(--space-3, 1rem) 0.25rem;
+    border-bottom: 1px solid var(--line);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .home-deal__when {
+    grid-area: when;
+    justify-self: start;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: var(--surface-strong);
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .home-deal__when--ends {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: var(--accent);
+  }
+
+  .home-deal__body {
+    grid-area: body;
+    display: grid;
+    gap: 0.15rem;
+  }
+
+  .home-deal__name {
+    font-family: var(--display);
+    font-size: 1.15rem;
+    line-height: 1.25;
+  }
+
+  .home-deal__offer {
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  .home-deal__page {
+    grid-area: page;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .home-deal:hover .home-deal__name,
+  .home-deal:focus-visible .home-deal__name {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  @media (max-width: 30rem) {
+    .home-deal {
+      grid-template-columns: 1fr;
+      grid-template-areas: "when" "body" "page";
+    }
+  }
+
   .home-deals__more {
     margin: var(--space-4, 1.25rem) 0 0;
     font-weight: 600;
