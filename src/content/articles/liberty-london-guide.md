@@ -25,7 +25,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What time does Liberty London open?"
-    a: "In December 2026 Liberty opens 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday, with browsing only until noon on Sunday. Outside the Christmas period it is 10am to 8pm Monday to Saturday and noon to 6pm on Sunday."
+    a: "In December 2026 Liberty opens 10am to 9pm Monday to Saturday and 11.30am to 6pm on Sunday, with browsing only until noon on Sunday."
   - q: "Is Liberty open on Boxing Day?"
     a: "Yes, 10am to 8pm on Saturday 26 December 2026. Christmas Eve is 9am to 5pm, Christmas Day is closed, New Year's Eve is 10am to 8pm and New Year's Day is 11am to 8pm."
   - q: "Is Liberty made from old ships?"
@@ -61,8 +61,6 @@ For the streets around it, see our [Soho guide](/articles/soho-area-guide/). The
 | :--- | :--- |
 | Monday to Saturday, December 2026 | 10am–9pm |
 | Sunday, December 2026 | 11.30am–6pm (browsing only until noon) |
-| Monday to Saturday, rest of the year | 10am–8pm |
-| Sunday, rest of the year | Noon–6pm |
 | Bank holidays | 10am–8pm; closed Easter Sunday |
 
 ### Christmas and New Year 2026
