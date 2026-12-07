@@ -21,7 +21,7 @@
   },
   "plan": {
     "title": "Three days in London, 19 to 21 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping. Book the one sight in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping. Book the place in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -45,13 +45,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
-            "checkTimes": true
+            "slug": "the-berkeley-tea",
+            "title": "The Berkeley",
+            "area": "Knightsbridge",
+            "text": "British food in Knightsbridge. Price band ££££. Nearest station: Hyde Park Corner.",
+            "url": "https://www.maybourne.com/en/hotels/the-berkeley?utm_source=google&utm_medium=organic&utm_campaign=local",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Sale e Pepe",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Knightsbridge",
+              "text": "Italian food in Knightsbridge. Price band £££. Nearest station: Knightsbridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -113,13 +119,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-george-fitzrovia",
-            "title": "The George",
-            "area": "Fitzrovia",
-            "text": "Pub in Fitzrovia. Price band ££. Nearest station: Oxford Circus.",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
-            "checkTimes": true
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "The George",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Fitzrovia",
+              "text": "Pub in Fitzrovia. Price band ££. Nearest station: Oxford Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -138,7 +150,7 @@
     "bookNow": [
       {
         "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 19 January.",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Thursday 21 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
@@ -150,7 +162,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.420Z",
+    "walks": [
+      {
+        "title": "Christmas lights walk: Oxford Street to Trafalgar Square",
+        "url": "https://www.londontravelgeek.co.uk/articles/christmas-lights-walk-london/",
+        "text": "Starts near your Day 3 (Thursday) plan in Mayfair. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.156Z",
     "version": 1
   }
 }

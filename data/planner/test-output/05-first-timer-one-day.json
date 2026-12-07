@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "One day in London, 16 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -73,7 +73,13 @@
             "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Seabird",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+              "area": "South Bank",
+              "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -125,7 +131,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.619Z",
+    "walks": [
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 1 (Saturday) plan in the City and South Bank. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.480Z",
     "version": 1
   }
 }

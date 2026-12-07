@@ -18,7 +18,7 @@
   },
   "plan": {
     "title": "Five days in London, 2 to 6 February 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for theatre, museums and art. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for theatre, museums and art. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -70,18 +70,24 @@
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "El Pastor",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+              "area": "Borough",
+              "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
-            "slug": "west-end-show",
-            "title": "A West End show",
-            "area": "West End",
-            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-            "url": "https://www.londontheatregeek.co.uk/",
+            "slug": "show-cabaret",
+            "title": "Cabaret",
+            "area": "Playhouse Theatre (Kit Kat Club)",
+            "text": "A musical at the Playhouse Theatre (Kit Kat Club). Also on that night: Disney's The Lion King at the Lyceum Theatre and Hadestown at the Lyric Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/cabaret",
             "bookAhead": true,
-            "checkTimes": false
+            "checkTimes": true
           }
         ]
       },
@@ -136,18 +142,24 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
-            "slug": "west-end-show",
-            "title": "A West End show",
-            "area": "West End",
-            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-            "url": "https://www.londontheatregeek.co.uk/",
+            "slug": "show-hamilton",
+            "title": "Hamilton",
+            "area": "Victoria Palace Theatre",
+            "text": "A musical at the Victoria Palace Theatre. Also on that night: Harry Potter and the Cursed Child - One Part at the Palace Theatre and Les Misérables at the Sondheim Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/hamilton",
             "bookAhead": true,
-            "checkTimes": false
+            "checkTimes": true
           }
         ]
       },
@@ -196,23 +208,29 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "blacklock",
-            "title": "Blacklock",
-            "area": "Soho",
-            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "slug": "all-star-lanes",
+            "title": "All Star Lanes",
+            "area": "Stratford",
+            "text": "American food in Stratford. Price band ££. Nearest station: Stratford International. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-karaoke-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Berberè",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Stratford",
+              "text": "Italian food in Stratford. Price band ££. Nearest station: Stratford International. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "attraction",
-            "slug": "photographers-gallery",
-            "title": "The Photographers' Gallery",
-            "area": "Soho",
-            "text": "Allow about an hour; open 10:30 to 20:00; book ahead; adults £12.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-            "bookAhead": true,
+            "slug": "v-and-a-east-storehouse",
+            "title": "V&A East Storehouse",
+            "area": "Stratford",
+            "text": "A museum in Stratford. Free entry; allow about two hours; open 10:00 to 22:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
+            "bookAhead": false,
             "checkTimes": false
           }
         ]
@@ -238,6 +256,17 @@
             "checkTimes": false
           },
           {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-cinnamon-club",
+            "title": "The Cinnamon Club",
+            "area": "Westminster",
+            "text": "Indian food in Westminster. Price band ££££. Nearest station: St. James's Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
             "slot": "afternoon",
             "kind": "attraction",
             "slug": "imperial-war-museum-london",
@@ -258,28 +287,6 @@
             "url": "https://www.londontravelgeek.co.uk/articles/london-street-art/",
             "bookAhead": false,
             "checkTimes": true
-          },
-          {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
-            "kind": "attraction",
-            "slug": "somerset-house",
-            "title": "Somerset House",
-            "area": "Covent Garden",
-            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
-            "bookAhead": false,
-            "checkTimes": false
           }
         ]
       },
@@ -288,19 +295,19 @@
         "date": "2027-02-06",
         "weekday": "Saturday",
         "areas": [
-          "Fitzrovia",
-          "Covent Garden"
+          "Soho",
+          "Fitzrovia"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "cartoon-museum",
-            "title": "The Cartoon Museum",
-            "area": "Fitzrovia",
-            "text": "Allow about an hour; open 10:30 to 17:30; adults £12.",
-            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
-            "bookAhead": false,
+            "slug": "photographers-gallery",
+            "title": "The Photographers' Gallery",
+            "area": "Soho",
+            "text": "Allow about an hour; open 10:30 to 18:00; book ahead; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
             "checkTimes": false
           },
           {
@@ -316,49 +323,44 @@
           },
           {
             "slot": "afternoon",
-            "kind": "walk",
-            "slug": "covent-garden-walk",
-            "title": "Covent Garden walk",
-            "area": "Covent Garden",
-            "text": "On foot, about two hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+            "kind": "attraction",
+            "slug": "cartoon-museum",
+            "title": "The Cartoon Museum",
+            "area": "Fitzrovia",
+            "text": "Allow about an hour; open 10:30 to 17:30; adults £12.",
+            "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-area-guide/",
             "bookAhead": false,
             "checkTimes": false
           },
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "ye-olde-cheshire-cheese",
-            "title": "Ye Olde Cheshire Cheese",
-            "area": "City of London",
-            "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "slug": "the-cow-stratford",
+            "title": "The Cow",
+            "area": "Stratford",
+            "text": "Pub in Stratford. Price band ££. Nearest station: Stratford International.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Barge East",
+              "url": "https://www.londontravelgeek.co.uk/articles/unusual-restaurants-london/",
+              "area": "Hackney Wick",
+              "text": "British food in Hackney Wick. Price band £££. Nearest station: Hackney Wick. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "attraction",
-            "slug": "london-museum",
-            "title": "London Museum",
-            "area": "the City",
-            "text": "Free entry; allow about two hours; open 10:00 to 23:00; book ahead.",
+            "slug": "v-and-a-east-museum",
+            "title": "V&A East Museum",
+            "area": "Stratford",
+            "text": "Free entry; allow about two hours; open 10:00 to 22:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
-            "bookAhead": true,
+            "bookAhead": false,
             "checkTimes": false
           }
-        ],
-        "rainSwap": {
-          "slot": "afternoon",
-          "kind": "attraction",
-          "slug": "wallace-collection",
-          "title": "The Wallace Collection",
-          "area": "Marylebone",
-          "text": "instead of Covent Garden walk. A museum in Marylebone. Free entry; allow about two hours; open 10:00 to 17:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-          "bookAhead": false,
-          "checkTimes": false
-        }
+        ]
       }
     ],
     "bookNow": [
@@ -368,14 +370,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/"
       },
       {
-        "title": "A West End show",
+        "title": "Cabaret",
         "why": "Tickets are needed. You are there on Tuesday 2 February.",
-        "url": "https://www.londontheatregeek.co.uk/"
+        "url": "https://www.londontheatregeek.co.uk/shows/cabaret"
       },
       {
         "title": "Nan Goldin: You Never Did Anything Wrong",
         "why": "Tickets are needed. You are there on Wednesday 3 February.",
         "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
+      },
+      {
+        "title": "Hamilton",
+        "why": "Tickets are needed. You are there on Wednesday 3 February.",
+        "url": "https://www.londontheatregeek.co.uk/shows/hamilton"
       },
       {
         "title": "Guildhall Art Gallery and London's Roman Amphitheatre",
@@ -384,13 +391,8 @@
       },
       {
         "title": "The Photographers' Gallery",
-        "why": "Booking ahead is recommended. You are there on Thursday 4 February.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
-      },
-      {
-        "title": "London Museum",
         "why": "Booking ahead is recommended. You are there on Saturday 6 February.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/"
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
       },
       {
         "title": "The Devonshire",
@@ -400,22 +402,22 @@
     ],
     "hotels": [
       {
+        "name": "SACO Holborn",
+        "area": "Holborn",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho535360/",
+        "priceNote": "mid-range price band"
+      },
+      {
         "name": "Strand Palace",
         "area": "Covent Garden",
         "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho114409/the-strand-palace-hotel-london-united-kingdom/",
         "priceNote": "About £140"
       },
       {
-        "name": "The Z Hotel Covent Garden",
-        "area": "Covent Garden",
-        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho3609810144/",
-        "priceNote": "About £130"
-      },
-      {
-        "name": "Wilde Aparthotels Covent Garden",
-        "area": "Covent Garden",
-        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho691561/wilde-aparthotels-by-staycity-covent-garden-london-united-kingdom/",
-        "priceNote": "About £185"
+        "name": "The Chronicle by Supercity Aparthotels",
+        "area": "Holborn",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho978187744/the-chronicle-by-supercity-aparthotels-london-united-kingdom/",
+        "priceNote": "upmarket price band"
       }
     ],
     "tips": [
@@ -433,14 +435,26 @@
         "title": "Day seats, rush tickets and lotteries",
         "text": "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
         "url": "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets"
-      },
-      {
-        "title": "If it rains",
-        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
-        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.035Z",
+    "walks": [
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in the City. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in South Bank and Westminster. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in King's Cross and Mayfair. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.805Z",
     "version": 1
   }
 }

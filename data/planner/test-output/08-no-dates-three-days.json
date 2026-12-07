@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Three days in London",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums, history and royalty and theatre. You gave no dates, so check each place's opening days and hours before you go. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums, history and royalty and theatre. You gave no dates, so check each place's opening days and hours before you go. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -69,18 +69,24 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
-            "slug": "west-end-show",
-            "title": "A West End show",
-            "area": "West End",
-            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-            "url": "https://www.londontheatregeek.co.uk/",
+            "slug": "show-cabaret",
+            "title": "Cabaret",
+            "area": "Playhouse Theatre (Kit Kat Club)",
+            "text": "A musical at the Playhouse Theatre (Kit Kat Club). Also on now: Disney's The Lion King at the Lyceum Theatre and Hadestown at the Lyric Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/cabaret",
             "bookAhead": true,
-            "checkTimes": false
+            "checkTimes": true
           }
         ]
       },
@@ -108,6 +114,23 @@
             }
           },
           {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "bancone",
+            "title": "Bancone",
+            "area": "Covent Garden",
+            "text": "Italian food in Covent Garden. Price band ££. Nearest station: Charing Cross.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "50 Kalò",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Trafalgar Square",
+              "text": "Italian food in Trafalgar Square. Price band ££. Nearest station: Charing Cross."
+            }
+          },
+          {
             "slot": "afternoon",
             "kind": "attraction",
             "slug": "westminster-abbey",
@@ -128,28 +151,6 @@
             "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
             "bookAhead": true,
             "checkTimes": true
-          },
-          {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "blacklock",
-            "title": "Blacklock",
-            "area": "Soho",
-            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
-            "kind": "event",
-            "slug": "west-end-show",
-            "title": "A West End show",
-            "area": "West End",
-            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-            "url": "https://www.londontheatregeek.co.uk/",
-            "bookAhead": true,
-            "checkTimes": false
           }
         ]
       },
@@ -180,13 +181,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "seabird",
-            "title": "Seabird",
-            "area": "South Bank",
-            "text": "British food in South Bank. Price band £££. Nearest station: Southwark.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "slug": "el-pastor",
+            "title": "El Pastor",
+            "area": "Borough",
+            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Mallow",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+              "area": "Borough",
+              "text": "British food in Borough. Price band ££. Nearest station: London Bridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -214,11 +221,11 @@
         "rainSwap": {
           "slot": "morning",
           "kind": "attraction",
-          "slug": "london-mithraeum",
-          "title": "London Mithraeum",
+          "slug": "sky-garden",
+          "title": "Sky Garden",
           "area": "the City",
-          "text": "instead of Tower of London. A museum in the City. Free entry; allow about half an hour; book ahead.",
-          "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/",
+          "text": "instead of Tower of London. A viewpoint in the City. Free entry; allow about an hour; book a timed slot.",
+          "url": "https://www.londontravelgeek.co.uk/articles/sky-garden-guide/",
           "bookAhead": true,
           "checkTimes": true
         }
@@ -236,9 +243,9 @@
         "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/"
       },
       {
-        "title": "A West End show",
+        "title": "Cabaret",
         "why": "Tickets are needed. It is on day 1.",
-        "url": "https://www.londontheatregeek.co.uk/"
+        "url": "https://www.londontheatregeek.co.uk/shows/cabaret"
       },
       {
         "title": "British Museum",
@@ -294,7 +301,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.724Z",
+    "walks": [
+      {
+        "title": "Covent Garden walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+        "text": "Starts near your Day 1 plan in Bloomsbury and Westminster. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 2 plan in Westminster. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 3 plan in the City and South Bank. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.556Z",
     "version": 1
   }
 }

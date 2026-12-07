@@ -20,7 +20,7 @@
   },
   "plan": {
     "title": "Seven days in London, 24 to 30 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for art, parks and walks, food and markets, shopping and nightlife. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for art, parks and walks, food and markets, shopping and nightlife. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -62,14 +62,20 @@
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Anchor & Hope",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Waterloo",
+              "text": "Pub in Waterloo. Price band ££. Nearest station: Waterloo East. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
             "slug": "event-101",
             "title": "Club NVRLND",
-            "area": "south-bank",
+            "area": "South Bank",
             "text": "Immersive show at Waterloo. On until 31 January 2027; book ahead; check the start time.",
             "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
             "bookAhead": true,
@@ -110,13 +116,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-marksman",
-            "title": "The Marksman",
-            "area": "Hackney",
-            "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
-            "checkTimes": true
+            "slug": "brat",
+            "title": "Brat",
+            "area": "Shoreditch",
+            "text": "British food in Shoreditch. Price band £££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-steak-restaurants-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Smoking Goat",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-fried-chicken-london/",
+              "area": "Shoreditch",
+              "text": "Thai food in Shoreditch. Price band £££. Nearest station: Shoreditch High Street."
+            }
           },
           {
             "slot": "afternoon",
@@ -165,11 +177,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "poppies-fish-and-chips",
-            "title": "Poppies Fish and Chips",
-            "area": "Spitalfields",
-            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
+            "slug": "los-mochis-city",
+            "title": "Los Mochis London City",
+            "area": "Liverpool Street",
+            "text": "Japanese food in Liverpool Street. Price band £££. Nearest station: Liverpool Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -219,13 +231,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "los-mochis-city",
-            "title": "Los Mochis London City",
-            "area": "Liverpool Street",
-            "text": "Japanese food in Liverpool Street. Price band £££. Nearest station: Liverpool Street.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "slug": "poppies-fish-and-chips",
+            "title": "Poppies Fish and Chips",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Hotto Potto",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-hot-pot-london/",
+              "area": "Aldgate",
+              "text": "Chinese food in Aldgate. Price band ££. Nearest station: Aldgate East."
+            }
           },
           {
             "slot": "afternoon",
@@ -273,13 +291,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "brigadiers",
-            "title": "Brigadiers",
-            "area": "City of London",
-            "text": "Indian food in City of London. Price band £££. Nearest station: Cannon Street.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+            "slug": "el-pastor",
+            "title": "El Pastor",
+            "area": "Borough",
+            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Mallow",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+              "area": "Borough",
+              "text": "British food in Borough. Price band ££. Nearest station: London Bridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -328,11 +352,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "prospect-of-whitby",
-            "title": "The Prospect of Whitby",
-            "area": "Wapping",
-            "text": "Pub in Wapping. Price band ££. Nearest station: Wapping.",
-            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "slug": "super-three-poplar",
+            "title": "Super Three",
+            "area": "Poplar",
+            "text": "Chinese food in Poplar. Price band ££. Nearest station: All Saints.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-hot-pot-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -389,7 +413,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -423,6 +453,11 @@
         "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
       },
       {
+        "title": "Brat",
+        "why": "Bookings open about three months ahead, so a table for Monday 25 January is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-steak-restaurants-london/"
+      },
+      {
         "title": "The Devonshire",
         "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Saturday 30 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
@@ -436,7 +471,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.675Z",
+    "generatedAt": "2026-12-07T09:59:23.519Z",
     "version": 1
   }
 }

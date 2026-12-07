@@ -22,7 +22,7 @@
   },
   "plan": {
     "title": "Five days in London, 19 to 23 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips and history and royalty. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips and history and royalty. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -46,13 +46,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "ye-olde-cheshire-cheese",
-            "title": "Ye Olde Cheshire Cheese",
-            "area": "City of London",
-            "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink.",
-            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "El Pastor",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+              "area": "Borough",
+              "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -114,13 +120,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "el-pastor",
-            "title": "El Pastor",
+            "slug": "mallow-borough",
+            "title": "Mallow",
             "area": "Borough",
-            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+            "text": "British food in Borough. Price band ££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Akara",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-west-african-restaurants-london/",
+              "area": "Borough",
+              "text": "West African food in Borough. Price band £££. Nearest station: London Bridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -182,13 +194,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
-            "checkTimes": true
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Happy Lamb Hot Pot",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-hot-pot-london/",
+              "area": "Holborn",
+              "text": "Chinese food in Holborn. Price band ££. Nearest station: Holborn."
+            }
           },
           {
             "slot": "afternoon",
@@ -214,11 +232,6 @@
         "title": "Charles Dickens Museum",
         "why": "Booking ahead is recommended. You are there on Saturday 23 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
-      },
-      {
-        "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Saturday 23 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -229,7 +242,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.392Z",
+    "walks": [
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in the City. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Bankside and Borough walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in South Bank. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 5 (Saturday) plan in Bloomsbury. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.116Z",
     "version": 1
   }
 }

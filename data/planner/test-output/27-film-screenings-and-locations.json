@@ -21,7 +21,7 @@
   },
   "plan": {
     "title": "Three days in London, 12 to 14 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for film. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for film. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -74,7 +74,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Blacklock",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "area": "Soho",
+              "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -112,22 +118,22 @@
           {
             "slot": "morning",
             "kind": "attraction",
+            "slug": "courtauld-gallery",
+            "title": "The Courtauld Gallery",
+            "area": "Covent Garden",
+            "text": "Allow about 90 minutes; open 10:00 to 18:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
             "slug": "somerset-house",
             "title": "Somerset House",
             "area": "Covent Garden",
             "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "covent-garden-walk",
-            "title": "Covent Garden walk",
-            "area": "Covent Garden",
-            "text": "On foot, about two hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
             "bookAhead": false,
             "checkTimes": false
           },
@@ -145,13 +151,19 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "blacklock",
-            "title": "Blacklock",
-            "area": "Soho",
-            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Hoppers",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+              "area": "Soho",
+              "text": "Sri Lankan food in Soho. Price band £££. Nearest station: Tottenham Court Road. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -168,12 +180,12 @@
         "rainSwap": {
           "slot": "afternoon",
           "kind": "attraction",
-          "slug": "courtauld-gallery",
-          "title": "The Courtauld Gallery",
+          "slug": "rokit-covent-garden",
+          "title": "Rokit, Covent Garden",
           "area": "Covent Garden",
-          "text": "instead of Covent Garden walk. Allow about 90 minutes; open 10:00 to 18:00; book ahead.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-          "bookAhead": true,
+          "text": "instead of Somerset House. Vintage shops in Covent Garden. Allow about an hour; open 10:00 to 19:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden/",
+          "bookAhead": false,
           "checkTimes": false
         }
       },
@@ -221,13 +233,19 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
-            "bookAhead": false,
-            "checkTimes": true
+            "slug": "the-french-house",
+            "title": "The French House",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band £££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-french-restaurants-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Kolamba",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-sri-lankan-restaurants-london/",
+              "area": "Soho",
+              "text": "Sri Lankan food in Soho. Pre-theatre menu of Sri Lankan dishes for sharing at Kolamba Soho: £30 per person (Monday to Friday, 4pm to 6pm). Nearest station: Oxford Circus. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -276,6 +294,11 @@
         "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-area-guide/"
       },
       {
+        "title": "The Courtauld Gallery",
+        "why": "Booking ahead is recommended. You are there on Wednesday 13 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
+      },
+      {
         "title": "Queen's House",
         "why": "Booking ahead is recommended. You are there on Thursday 14 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/"
@@ -289,6 +312,11 @@
         "title": "The Devonshire",
         "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 12 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      },
+      {
+        "title": "The French House",
+        "why": "Bookings open 60 days ahead, so a table for Thursday 14 January is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-french-restaurants-london/"
       }
     ],
     "hotels": [],
@@ -299,7 +327,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.208Z",
+    "walks": [
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in the City and South Bank. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Covent Garden and Fitzrovia. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.939Z",
     "version": 1
   }
 }

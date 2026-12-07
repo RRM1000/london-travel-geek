@@ -1,0 +1,158 @@
+{
+  "answers": {
+    "days": 2,
+    "interests": [
+      "parks-walks"
+    ],
+    "subs": {
+      "parks-walks": [
+        "gardens",
+        "water"
+      ]
+    },
+    "budget": "shoestring",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Two days in London",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for parks and walks. Free and cheap places come first. You gave no dates, so check each place's opening days and hours before you go.",
+    "days": [
+      {
+        "n": 1,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Canary Wharf"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "walk",
+            "slug": "canary-wharf-to-greenwich-walk",
+            "title": "Canary Wharf to Greenwich walk",
+            "area": "Canary Wharf",
+            "text": "On foot, about three and a half hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/canary-wharf-greenwich-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-ledger-building",
+            "title": "The Ledger Building",
+            "area": "Canary Wharf",
+            "text": "Pub in Canary Wharf. Price band £. Nearest station: West India Quay.",
+            "url": "https://www.londontravelgeek.co.uk/articles/cheap-eats-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Maureen's Pie & Mash",
+              "url": "http://www.maureenspieandmash.co.uk/",
+              "area": "Isle of Dogs",
+              "text": "British food in Isle of Dogs. Price band £. Nearest station: Langdon Park."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "crossrail-place-roof-garden",
+            "title": "Crossrail Place Roof Garden",
+            "area": "Canary Wharf",
+            "text": "Free entry; allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/canary-wharf-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "london-museum-docklands",
+          "title": "London Museum Docklands",
+          "area": "Canary Wharf",
+          "text": "instead of Canary Wharf to Greenwich walk. Free entry; allow about two hours.",
+          "url": "https://www.londontravelgeek.co.uk/articles/canary-wharf-area-guide/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 2,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "King's Cross"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "walk",
+            "slug": "kings-cross-camden-canal-walk",
+            "title": "King's Cross to Camden canal walk",
+            "area": "King's Cross",
+            "text": "On foot, about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "purezza-camden",
+            "title": "Purezza",
+            "area": "Camden Town",
+            "text": "Vegan food in Camden Town. Children under 10 eat a free mini pizza. Nearest station: Camden Town.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Andy's Taverna",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+              "area": "Camden Town",
+              "text": "Greek food in Camden Town. Price band ££. Nearest station: Camden Town."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "camley-street-natural-park",
+            "title": "Camley Street Natural Park",
+            "area": "King's Cross",
+            "text": "Free entry; allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "beyond-retro-coal-drops-yard",
+          "title": "Beyond Retro, Coal Drops Yard",
+          "area": "King's Cross",
+          "text": "instead of King's Cross to Camden canal walk. Vintage shops in King's Cross. Allow about an hour.",
+          "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#beyond-retro-coal-drops-yard/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      }
+    ],
+    "bookNow": [],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.314Z",
+    "version": 1
+  }
+}

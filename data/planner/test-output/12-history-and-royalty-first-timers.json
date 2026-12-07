@@ -17,7 +17,7 @@
   },
   "plan": {
     "title": "Three days in London, 26 to 28 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -68,22 +68,28 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
-            "checkTimes": true
+            "slug": "wright-brothers-battersea",
+            "title": "Wright Brothers",
+            "area": "Battersea",
+            "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Gracey's Pizza",
+              "url": "https://graceyspizza.com/",
+              "area": "Battersea",
+              "text": "Italian food in Battersea. Price band ££. Nearest station: Battersea Power. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "attraction",
-            "slug": "somerset-house",
-            "title": "Somerset House",
-            "area": "Covent Garden",
-            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "slug": "battersea-power-station",
+            "title": "Battersea Power Station",
+            "area": "Battersea",
+            "text": "Free entry; allow about two hours; open 10:00 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/battersea-area-guide/",
             "bookAhead": false,
             "checkTimes": false
           }
@@ -125,6 +131,23 @@
             }
           },
           {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "forty-maltby-street",
+            "title": "40 Maltby Street",
+            "area": "Bermondsey",
+            "text": "British food in Bermondsey. Price band ££. Nearest station: Bermondsey.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Legare",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Shad Thames",
+              "text": "Italian food in Shad Thames. Price band ££. Nearest station: Tower Hill."
+            }
+          },
+          {
             "slot": "afternoon",
             "kind": "attraction",
             "slug": "sky-garden",
@@ -144,28 +167,6 @@
             "text": "A viewpoint in South Bank. Allow about an hour; open 10:00 to 18:00; book a timed slot; adults £28.",
             "url": "https://www.londontravelgeek.co.uk/articles/the-shard-guide/",
             "bookAhead": true,
-            "checkTimes": false
-          },
-          {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "wright-brothers-battersea",
-            "title": "Wright Brothers",
-            "area": "Battersea",
-            "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
-            "kind": "attraction",
-            "slug": "battersea-power-station",
-            "title": "Battersea Power Station",
-            "area": "Battersea",
-            "text": "Free entry; allow about two hours; open 10:00 to 20:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/battersea-area-guide/",
-            "bookAhead": false,
             "checkTimes": false
           }
         ],
@@ -205,6 +206,23 @@
             }
           },
           {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "50 Kalò",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Trafalgar Square",
+              "text": "Italian food in Trafalgar Square. Price band ££. Nearest station: Charing Cross."
+            }
+          },
+          {
             "slot": "afternoon",
             "kind": "attraction",
             "slug": "houses-of-parliament-tour",
@@ -224,28 +242,6 @@
             "text": "A museum in Westminster. Allow about two hours; open 09:30 to 18:00; last entry 17:00; book ahead; adults £34.",
             "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
             "bookAhead": true,
-            "checkTimes": false
-          },
-          {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
-            "kind": "attraction",
-            "slug": "british-library",
-            "title": "The British Library",
-            "area": "King's Cross",
-            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
-            "bookAhead": false,
             "checkTimes": false
           }
         ]
@@ -294,7 +290,7 @@
       },
       {
         "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 26 January.",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Thursday 28 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
@@ -306,7 +302,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.844Z",
+    "walks": [
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in the City and South Bank. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Christmas walk: London Bridge to Leicester Square",
+        "url": "https://www.londontravelgeek.co.uk/articles/christmas-walk-london/",
+        "text": "Starts near your Day 2 (Wednesday) plan in the City and South Bank. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Westminster. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.640Z",
     "version": 1
   }
 }

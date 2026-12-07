@@ -2,11 +2,11 @@ Subject: Your London itinerary: five days, 19 to 23 January 2027
 
 Five days in London, 19 to 23 January 2027
 
-Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the sights in the Book now list first.
+Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the places in the list below before you travel.
 
 Open this plan on your phone: https://www.londontravelgeek.co.uk/my-trip/?id=TEST
 
-BOOK NOW
+BOOK THESE BEFORE YOU GO
 - Chelsea Physic Garden: Booking ahead is recommended. You are there on Tuesday 19 January. https://www.londontravelgeek.co.uk/articles/chelsea-area-guide/
 - Saatchi Gallery: Booking ahead is recommended. You are there on Tuesday 19 January. https://www.londontravelgeek.co.uk/articles/best-galleries-london/
 - The Courtauld Gallery: Booking ahead is recommended. You are there on Wednesday 20 January. https://www.londontravelgeek.co.uk/articles/best-galleries-london/
@@ -19,6 +19,7 @@ Morning: Chelsea Physic Garden (Chelsea)
 Lunch: Ixchel (Chelsea)
   Mexican food in Chelsea. Price band £££. Nearest station: Sloane Square.
   https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/
+  Backup: Kutir. Indian food in Chelsea. Price band £££. Nearest station: Sloane Square. https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/
 Afternoon: Saatchi Gallery (Chelsea)
   Free entry; allow about 90 minutes; open 10:00 to 18:00; book ahead.
   https://www.londontravelgeek.co.uk/articles/best-galleries-london/
@@ -31,6 +32,7 @@ Morning: The Courtauld Gallery (Covent Garden)
 Lunch: The Devonshire (Soho)
   Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.
   https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
+  Backup: Dishoom. Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/
 Afternoon: Somerset House (Covent Garden)
   Free entry; allow about an hour; open 08:00 to 23:00.
   https://www.londontravelgeek.co.uk/articles/london-filming-locations/
@@ -49,6 +51,7 @@ Morning: Old Operating Theatre Museum (South Bank)
 Lunch: El Pastor (Borough)
   Mexican food in Borough. Price band ££. Nearest station: London Bridge.
   https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/
+  Backup: Seabird. British food in South Bank. Price band £££. Nearest station: Southwark. https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/
 Afternoon: Southwark Cathedral (South Bank)
   A church in South Bank. Allow about half an hour; open 08:30 to 17:00.
   https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/
@@ -60,10 +63,16 @@ Morning: Broadway Market (Hackney)
 Lunch: The Marksman (Hackney)
   Pub in Hackney. Price band ££. Nearest station: Hoxton.
   https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
+  Backup: Planque. Modern European food in Haggerston. Price band £££. Nearest station: Haggerston. https://www.londontravelgeek.co.uk/articles/best-french-restaurants-london/
 Afternoon: London Fields Lido (Hackney)
   Allow about 90 minutes; open 06:30 to 21:00.
   https://www.londontravelgeek.co.uk/articles/outdoor-swimming-london/
 If it rains: Beyond Retro, Dalston instead of Broadway Market. Vintage shops in Hackney. Allow about 90 minutes; open 11:00 to 19:00. https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#beyond-retro-dalston/
+
+FANCY A WALK INSTEAD?
+- Chelsea and Belgravia blue plaques walk. Starts near your Day 1 (Tuesday) plan in Chelsea. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside. https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/
+- Covent Garden walk. Starts near your Day 2 (Wednesday) plan in Covent Garden. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside. https://www.londontravelgeek.co.uk/articles/covent-garden-walk/
+- Bankside and Borough walk. Starts near your Day 4 (Friday) plan in South Bank. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside. https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/
 
 GOOD TO KNOW
 - If it rains. Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby. https://www.londontravelgeek.co.uk/articles/london-in-the-rain/

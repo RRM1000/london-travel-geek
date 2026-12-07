@@ -13,7 +13,7 @@
   },
   "plan": {
     "title": "Three days in London, 13 to 15 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, with a mix of London's main sights. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, with a mix of London's main sights. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -44,7 +44,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -93,13 +99,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "el-pastor",
-            "title": "El Pastor",
-            "area": "Borough",
-            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
+            "slug": "forty-maltby-street",
+            "title": "40 Maltby Street",
+            "area": "Bermondsey",
+            "text": "British food in Bermondsey. Price band ££. Nearest station: Bermondsey.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Legare",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Shad Thames",
+              "text": "Italian food in Shad Thames. Price band ££. Nearest station: Tower Hill."
+            }
           },
           {
             "slot": "afternoon",
@@ -157,7 +169,13 @@
             "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Kricket",
+              "url": "https://www.londontravelgeek.co.uk/articles/happy-hour-london/",
+              "area": "Soho",
+              "text": "Indian food in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -214,7 +232,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.055Z",
+    "walks": [
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 1 (Wednesday) plan in Bloomsbury and Covent Garden. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Christmas walk: London Bridge to Leicester Square",
+        "url": "https://www.londontravelgeek.co.uk/articles/christmas-walk-london/",
+        "text": "Starts near your Day 2 (Thursday) plan in the City and South Bank. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Banksy walk through central London",
+        "url": "https://www.londontravelgeek.co.uk/articles/banksy-walk-london/",
+        "text": "Starts near your Day 3 (Friday) plan in Westminster. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.823Z",
     "version": 1
   }
 }

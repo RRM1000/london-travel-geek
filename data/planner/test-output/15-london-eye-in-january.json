@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Two days in London, 12 to 13 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for views and family days out. Sights are chosen for children aged 5 to 11. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for views and family days out. Sights are chosen for children aged 5 to 11. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -51,7 +51,13 @@
             "text": "Pub in Greenwich. Price band ££. Nearest station: Maze Hill.",
             "url": "https://www.londontravelgeek.co.uk/articles/most-beautiful-pubs-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Wandercrust",
+              "url": "http://www.wandercrust.com/",
+              "area": "Greenwich",
+              "text": "Restaurant in Greenwich. Price band ££. Nearest station: Maze Hill."
+            }
           },
           {
             "slot": "afternoon",
@@ -98,17 +104,6 @@
             "checkTimes": false
           },
           {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "napoli-on-the-road",
-            "title": "Napoli on the Road",
-            "area": "Chiswick",
-            "text": "Italian food in Chiswick. Price band ££. Nearest station: Turnham Green.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
             "slot": "afternoon",
             "kind": "attraction",
             "slug": "gunnersbury-park",
@@ -153,7 +148,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.892Z",
+    "generatedAt": "2026-12-07T09:59:23.677Z",
     "version": 1
   }
 }

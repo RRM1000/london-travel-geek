@@ -17,7 +17,7 @@
   },
   "plan": {
     "title": "Three days in London, 29 to 31 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for nightlife and food and markets. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for nightlife and food and markets. Book the place in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -30,11 +30,11 @@
         "slots": [
           {
             "slot": "morning",
-            "kind": "walk",
-            "slug": "soho-chinatown-walk",
-            "title": "Soho and Chinatown walk",
+            "kind": "attraction",
+            "slug": "chinatown",
+            "title": "Chinatown",
             "area": "Soho",
-            "text": "On foot, about three hours.",
+            "text": "Free entry; allow about an hour.",
             "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
             "bookAhead": false,
             "checkTimes": false
@@ -70,14 +70,20 @@
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Anchor & Hope",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Waterloo",
+              "text": "Pub in Waterloo. Price band ££. Nearest station: Waterloo East. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
             "slug": "event-101",
             "title": "Club NVRLND",
-            "area": "south-bank",
+            "area": "South Bank",
             "text": "Immersive show at Waterloo. On until 31 January 2027; book ahead; check the start time.",
             "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
             "bookAhead": true,
@@ -87,12 +93,12 @@
         "rainSwap": {
           "slot": "morning",
           "kind": "attraction",
-          "slug": "all-saints-margaret-street",
-          "title": "All Saints, Margaret Street",
-          "area": "Fitzrovia",
-          "text": "instead of Soho and Chinatown walk. A church in Fitzrovia. Allow about half an hour; open 11:00 to 19:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
-          "bookAhead": false,
+          "slug": "photographers-gallery",
+          "title": "The Photographers' Gallery",
+          "area": "Soho",
+          "text": "instead of Chinatown. Allow about an hour; open 10:30 to 20:00; book ahead; adults £12.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": true,
           "checkTimes": false
         }
       },
@@ -108,6 +114,34 @@
           {
             "slot": "morning",
             "kind": "attraction",
+            "slug": "london-fields-lido",
+            "title": "London Fields Lido",
+            "area": "Hackney",
+            "text": "Allow about 90 minutes; open 06:30 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/outdoor-swimming-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "facing-heaven",
+            "title": "Facing Heaven",
+            "area": "Hackney",
+            "text": "Chinese food in Hackney. Price band ££. Nearest station: London Fields.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Miga",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-korean-restaurants-london/",
+              "area": "Hackney",
+              "text": "Korean food in Hackney. Price band £££. Nearest station: Cambridge Heath."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
             "slug": "broadway-market",
             "title": "Broadway Market",
             "area": "Hackney",
@@ -115,28 +149,6 @@
             "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
             "bookAhead": false,
             "checkTimes": false
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "the-marksman",
-            "title": "The Marksman",
-            "area": "Hackney",
-            "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "brick-lane-market",
-            "title": "Brick Lane Market",
-            "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-            "bookAhead": false,
-            "checkTimes": true
           },
           {
             "slot": "afternoon",
@@ -156,7 +168,7 @@
           "slug": "leadenhall-market",
           "title": "Leadenhall Market",
           "area": "the City",
-          "text": "instead of Broadway Market. Free entry; allow about half an hour; check opening times before you go.",
+          "text": "instead of London Fields Lido. Free entry; allow about half an hour; check opening times before you go.",
           "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
           "bookAhead": false,
           "checkTimes": true
@@ -167,8 +179,7 @@
         "date": "2027-01-31",
         "weekday": "Sunday",
         "areas": [
-          "Marylebone",
-          "Soho"
+          "Marylebone"
         ],
         "slots": [
           {
@@ -185,33 +196,39 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
+            "slug": "pizza-pilgrims",
+            "title": "Pizza Pilgrims",
             "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
-            "checkTimes": true
+            "text": "Italian food in Soho. Price band ££. Nearest station: Bond Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "The George",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Fitzrovia",
+              "text": "Pub in Fitzrovia. Price band ££. Nearest station: Oxford Circus."
+            }
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "photographers-gallery",
-            "title": "The Photographers' Gallery",
-            "area": "Soho",
-            "text": "Allow about an hour; open 11:00 to 18:00; book ahead; adults £12.",
+            "slug": "wallace-collection",
+            "title": "The Wallace Collection",
+            "area": "Marylebone",
+            "text": "A museum in Marylebone. Free entry; allow about two hours; open 10:00 to 17:00.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
-            "bookAhead": true,
+            "bookAhead": false,
             "checkTimes": false
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "chinatown",
-            "title": "Chinatown",
-            "area": "Soho",
-            "text": "Free entry; allow about an hour.",
-            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+            "slug": "daunt-books-marylebone",
+            "title": "Daunt Books, Marylebone",
+            "area": "Marylebone",
+            "text": "Specialist shops in Marylebone. Allow about an hour; open 11:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-independent-streets/",
             "bookAhead": false,
             "checkTimes": false
           }
@@ -219,11 +236,11 @@
         "rainSwap": {
           "slot": "morning",
           "kind": "attraction",
-          "slug": "john-lewis-oxford-street",
-          "title": "John Lewis, Oxford Street",
-          "area": "Mayfair",
-          "text": "instead of Marylebone Farmers' Market. Department stores in Mayfair. Allow about 90 minutes; open 11:30 to 18:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/oxford-street-guide#john-lewis/",
+          "slug": "sherlock-holmes-museum",
+          "title": "The Sherlock Holmes Museum",
+          "area": "Marylebone",
+          "text": "instead of Marylebone Farmers' Market. Allow about an hour; open 09:30 to 18:00; last admission 17:30; adults £19.",
+          "url": "https://www.londontravelgeek.co.uk/articles/sherlock-holmes-london/",
           "bookAhead": false,
           "checkTimes": false
         }
@@ -234,16 +251,6 @@
         "title": "Club NVRLND",
         "why": "Tickets are needed. You are there on Friday 29 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
-      },
-      {
-        "title": "The Photographers' Gallery",
-        "why": "Booking ahead is recommended. You are there on Sunday 31 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/"
-      },
-      {
-        "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Sunday 31 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -254,7 +261,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.872Z",
+    "walks": [
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 1 (Friday) plan in Soho and Marylebone. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Shoreditch and Spitalfields walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
+        "text": "Starts near your Day 2 (Saturday) plan in Hackney and Shoreditch. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Christmas lights walk: Oxford Street to Trafalgar Square",
+        "url": "https://www.londontravelgeek.co.uk/articles/christmas-lights-walk-london/",
+        "text": "Starts near your Day 3 (Sunday) plan in Marylebone. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.660Z",
     "version": 1
   }
 }

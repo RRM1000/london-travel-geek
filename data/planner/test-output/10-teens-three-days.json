@@ -19,7 +19,7 @@
   },
   "plan": {
     "title": "Three days in London, 27 to 29 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport, science, museums and shopping. Sights are chosen for teenagers. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport, science, museums and shopping. Sights are chosen for teenagers. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -71,7 +71,13 @@
             "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Gracey's Pizza",
+              "url": "https://graceyspizza.com/",
+              "area": "Battersea",
+              "text": "Italian food in Battersea. Price band ££. Nearest station: Battersea Power. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -137,7 +143,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Hoppers",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+              "area": "Soho",
+              "text": "Sri Lankan food in Soho. Price band £££. Nearest station: Tottenham Court Road. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -154,12 +166,12 @@
         "rainSwap": {
           "slot": "afternoon",
           "kind": "attraction",
-          "slug": "british-library",
-          "title": "The British Library",
-          "area": "King's Cross",
-          "text": "instead of Camden Market. A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
-          "bookAhead": false,
+          "slug": "st-pauls-cathedral",
+          "title": "St Paul's Cathedral",
+          "area": "the City",
+          "text": "instead of Camden Market. A church in the City. Allow about two hours; open 08:30 to 16:30; book ahead; adults £27.",
+          "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+          "bookAhead": true,
           "checkTimes": false
         }
       },
@@ -212,13 +224,19 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "slug": "ye-olde-cheshire-cheese",
+            "title": "Ye Olde Cheshire Cheese",
+            "area": "City of London",
+            "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Brutto",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Clerkenwell",
+              "text": "Italian food in Clerkenwell. Price band ££. Nearest station: Farringdon. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -274,7 +292,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.797Z",
+    "walks": [
+      {
+        "title": "Fitzrovia to Mayfair walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-mayfair-walk/",
+        "text": "Starts near your Day 2 (Thursday) plan in Bloomsbury and Camden. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 3 (Friday) plan in Westminster and South Bank. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.606Z",
     "version": 1
   }
 }

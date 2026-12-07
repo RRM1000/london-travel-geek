@@ -19,7 +19,7 @@
   },
   "plan": {
     "title": "Three days in London, 5 to 7 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for family days out, museums, science and parks and walks. Sights are chosen for children aged 5 to 11. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for family days out, museums, science and parks and walks. Sights are chosen for children aged 5 to 11. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -99,13 +99,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "mazi",
-            "title": "Mazi",
-            "area": "Notting Hill",
-            "text": "Greek food in Notting Hill. Price band £££. Nearest station: Notting Hill Gate.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+            "slug": "jacuzzi",
+            "title": "Jacuzzi",
+            "area": "Kensington",
+            "text": "Italian food in Kensington. Price band £££. Nearest station: High Street Kensington.",
+            "url": "https://www.londontravelgeek.co.uk/articles/most-instagrammable-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Milestone Hotel",
+              "url": "https://milestonehotel.com/?utm_source=google&utm_medium=local&utm_campaign=hotel-the-milestone-hotel-and-residences",
+              "area": "Kensington",
+              "text": "British food in Kensington. Price band £££. Nearest station: High Street Kensington."
+            }
           },
           {
             "slot": "afternoon",
@@ -154,13 +160,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "slug": "el-pastor",
+            "title": "El Pastor",
+            "area": "Borough",
+            "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Mallow",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+              "area": "Borough",
+              "text": "British food in Borough. Price band ££. Nearest station: London Bridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -212,7 +224,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.492Z",
+    "generatedAt": "2026-12-07T09:59:23.388Z",
     "version": 1
   }
 }

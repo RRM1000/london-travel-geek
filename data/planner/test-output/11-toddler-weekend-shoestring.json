@@ -96,11 +96,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "slug": "padella",
+            "title": "Padella",
+            "area": "Borough",
+            "text": "Italian food in Borough. Price band £. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -138,7 +138,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.812Z",
+    "generatedAt": "2026-12-07T09:59:23.619Z",
     "version": 1
   }
 }

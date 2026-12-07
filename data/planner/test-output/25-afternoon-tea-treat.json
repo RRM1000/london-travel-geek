@@ -20,67 +20,12 @@
   },
   "plan": {
     "title": "Two days in London, 14 to 15 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for food and markets. Meals lean towards the dearer end. Book the one sight in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for food and markets. Meals lean towards the dearer end.",
     "days": [
       {
         "n": 1,
         "date": "2027-01-14",
         "weekday": "Thursday",
-        "areas": [
-          "South Bank",
-          "Shoreditch"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "walk",
-            "slug": "bankside-and-borough-walk",
-            "title": "Bankside and Borough walk",
-            "area": "South Bank",
-            "text": "On foot, about three hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "oma",
-            "title": "Oma",
-            "area": "Borough",
-            "text": "Greek food in Borough. Price band ££££. Nearest station: London Bridge.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
-            "bookAhead": true,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "old-spitalfields-market",
-            "title": "Old Spitalfields Market",
-            "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; open 08:00 to 18:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ],
-        "rainSwap": {
-          "slot": "morning",
-          "kind": "attraction",
-          "slug": "leadenhall-market",
-          "title": "Leadenhall Market",
-          "area": "the City",
-          "text": "instead of Bankside and Borough walk. Free entry; allow about half an hour; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-          "bookAhead": false,
-          "checkTimes": true
-        }
-      },
-      {
-        "n": 2,
-        "date": "2027-01-15",
-        "weekday": "Friday",
         "areas": [
           "Greenwich"
         ],
@@ -105,7 +50,13 @@
             "text": "French food in Greenwich. Price band £££. Nearest station: Cutty Sark for Maritime Greenwich.",
             "url": "http://www.champagneplusfromage.co.uk/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Peninsula Restaurant",
+              "url": "https://www.peninsula-london.co.uk/greenwich",
+              "area": "Greenwich Peninsula",
+              "text": "Restaurant in Greenwich Peninsula. Price band ££££. Nearest station: Greenwich."
+            }
           },
           {
             "slot": "afternoon",
@@ -130,15 +81,69 @@
           "bookAhead": false,
           "checkTimes": true
         }
-      }
-    ],
-    "bookNow": [
+      },
       {
-        "title": "Oma",
-        "why": "Bookings open 30 days ahead, so book on Tuesday 15 December for Thursday 14 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/"
+        "n": 2,
+        "date": "2027-01-15",
+        "weekday": "Friday",
+        "areas": [
+          "Shoreditch"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "hawksmoor",
+            "title": "Hawksmoor",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-steak-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Smoking Goat",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-fried-chicken-london/",
+              "area": "Shoreditch",
+              "text": "Thai food in Shoreditch. Price band £££. Nearest station: Shoreditch High Street."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "brick-lane-market",
+            "title": "Brick Lane Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Brick Lane Market. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
       }
     ],
+    "bookNow": [],
     "hotels": [],
     "tips": [
       {
@@ -147,7 +152,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.149Z",
+    "walks": [
+      {
+        "title": "Harry Potter filming locations walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
+        "text": "Starts near your Day 2 (Friday) plan in Shoreditch. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.894Z",
     "version": 1
   }
 }

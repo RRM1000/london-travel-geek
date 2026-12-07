@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "One day in London, 18 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums and history and royalty. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums and history and royalty. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -47,7 +47,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -76,7 +82,14 @@
       }
     ],
     "hotels": [],
-    "generatedAt": "2026-12-06T15:02:22.881Z",
+    "walks": [
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 1 (Monday) plan in Bloomsbury and Westminster. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.667Z",
     "version": 1
   }
 }

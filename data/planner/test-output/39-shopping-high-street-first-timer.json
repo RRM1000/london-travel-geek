@@ -21,7 +21,7 @@
   },
   "plan": {
     "title": "Three days in London, 26 to 28 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping and museums. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping and museums. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -107,7 +107,13 @@
             "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Blacklock",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "area": "Soho",
+              "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -145,12 +151,12 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "ixchel",
-            "title": "Ixchel",
+            "slug": "restaurant-gordon-ramsay",
+            "title": "Restaurant Gordon Ramsay",
             "area": "Chelsea",
-            "text": "Mexican food in Chelsea. Price band £££. Nearest station: Sloane Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
-            "bookAhead": false,
+            "text": "British food in Chelsea. Price band ££££. Nearest station: Sloane Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/gordon-ramsay-restaurants-london/",
+            "bookAhead": true,
             "checkTimes": true
           },
           {
@@ -177,6 +183,11 @@
         "title": "The Devonshire",
         "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 26 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      },
+      {
+        "title": "Restaurant Gordon Ramsay",
+        "why": "Bookings open four months ahead, so a table for Thursday 28 January is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/gordon-ramsay-restaurants-london/"
       }
     ],
     "hotels": [],
@@ -187,7 +198,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.437Z",
+    "walks": [
+      {
+        "title": "Fitzrovia to Mayfair walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-mayfair-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in Camden and Mayfair. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Bloomsbury and Westminster. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Chelsea and Belgravia blue plaques walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Battersea and South Kensington. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.183Z",
     "version": 1
   }
 }

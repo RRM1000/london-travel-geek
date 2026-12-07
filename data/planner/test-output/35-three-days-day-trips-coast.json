@@ -21,7 +21,7 @@
   },
   "plan": {
     "title": "Three days in London, 26 to 28 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips and museums. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips and museums. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -46,12 +46,12 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
+            "slug": "happy-lamb-holborn",
+            "title": "Happy Lamb Hot Pot",
+            "area": "Holborn",
+            "text": "Chinese food in Holborn. Price band ££. Nearest station: Holborn.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-hot-pot-london/",
+            "bookAhead": false,
             "checkTimes": true
           },
           {
@@ -121,7 +121,13 @@
             "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink.",
             "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Conductor",
+              "url": "https://www.theconductorbar.co.uk/",
+              "area": "",
+              "text": "Restaurant. Nearest station: City Thameslink."
+            }
           },
           {
             "slot": "afternoon",
@@ -152,11 +158,6 @@
         "title": "Charles Dickens Museum",
         "why": "Booking ahead is recommended. You are there on Thursday 28 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
-      },
-      {
-        "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 26 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -167,7 +168,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.373Z",
+    "walks": [
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in South Bank and King's Cross. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "City of London walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/city-of-london-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Bloomsbury and the City. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.097Z",
     "version": 1
   }
 }

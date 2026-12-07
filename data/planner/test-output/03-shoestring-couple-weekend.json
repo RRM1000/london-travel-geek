@@ -43,11 +43,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Lunch set menu: £16 per person (Swift Vitality) (Mon–Fri, 12:00–17:00). Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "slug": "anchor-and-hope",
+            "title": "Anchor & Hope",
+            "area": "Waterloo",
+            "text": "Pub in Waterloo. Price band ££. Nearest station: Waterloo East.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -98,11 +98,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "franco-manca",
-            "title": "Franco Manca",
-            "area": "Soho",
-            "text": "Italian food in Soho. Price band £. Nearest station: Oxford Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
+            "slug": "alexander-the-great-camden",
+            "title": "Alexander the Great",
+            "area": "Camden Town",
+            "text": "Greek food in Camden Town. Price band ££. Nearest station: Mornington Crescent.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -153,13 +153,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "kolamba",
-            "title": "Kolamba",
-            "area": "Soho",
-            "text": "Sri Lankan food in Soho. Price band ££. Nearest station: Oxford Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-sri-lankan-restaurants-london/",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Fallow",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-sunday-roast-london/",
+              "area": "Piccadilly",
+              "text": "British food in Piccadilly. Price band £££. Nearest station: Piccadilly Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -214,7 +220,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.567Z",
+    "generatedAt": "2026-12-07T09:59:23.445Z",
     "version": 1
   }
 }

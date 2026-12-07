@@ -17,27 +17,27 @@
   },
   "plan": {
     "title": "Three days in London, 13 to 15 February 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport and nightlife. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport and nightlife. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
         "date": "2027-02-13",
         "weekday": "Saturday",
         "areas": [
-          "soho",
+          "Mayfair",
           "Soho"
         ],
         "slots": [
           {
             "slot": "morning",
-            "kind": "event",
-            "slug": "event-59",
-            "title": "Chinese New Year in London",
-            "area": "soho",
-            "text": "Festival at Trafalgar Square, Shaftesbury Avenue and Chinatown. On until 20 February 2027; check the start time.",
-            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "kind": "attraction",
+            "slug": "royal-academy-of-arts",
+            "title": "Royal Academy of Arts",
+            "area": "Mayfair",
+            "text": "A gallery in Mayfair. Allow about two hours; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mayfair-area-guide/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           },
           {
             "slot": "lunch",
@@ -48,42 +48,37 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "soho-chinatown-walk",
-            "title": "Soho and Chinatown walk",
-            "area": "Soho",
-            "text": "On foot, about three hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
-            "bookAhead": false,
-            "checkTimes": false
+            "checkTimes": true,
+            "alt": {
+              "title": "Blacklock",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "area": "Soho",
+              "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "rokit-covent-garden",
-            "title": "Rokit, Covent Garden",
-            "area": "Covent Garden",
-            "text": "Vintage shops in Covent Garden. Allow about an hour; open 10:00 to 19:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/vintage-shopping-london#rokit-brick-lane-camden-and-covent-garden/",
+            "slug": "waterstones-piccadilly",
+            "title": "Waterstones Piccadilly",
+            "area": "Mayfair",
+            "text": "Specialist shops in Mayfair. Allow about an hour; open 09:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#books-records-and-specialists/",
             "bookAhead": false,
             "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "event",
+            "slug": "event-59",
+            "title": "Chinese New Year in London",
+            "area": "Soho",
+            "text": "Festival at Trafalgar Square, Shaftesbury Avenue and Chinatown. On until 20 February 2027; check the start time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
           }
-        ],
-        "rainSwap": {
-          "slot": "afternoon",
-          "kind": "attraction",
-          "slug": "waterstones-piccadilly",
-          "title": "Waterstones Piccadilly",
-          "area": "Mayfair",
-          "text": "instead of Soho and Chinatown walk. Specialist shops in Mayfair. Allow about an hour; open 09:00 to 21:00.",
-          "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#books-records-and-specialists/",
-          "bookAhead": false,
-          "checkTimes": false
-        }
+        ]
       },
       {
         "n": 2,
@@ -108,13 +103,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "harwood-arms",
-            "title": "The Harwood Arms",
-            "area": "Fulham",
-            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
-            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "slug": "river-cafe",
+            "title": "River Café",
+            "area": "Hammersmith",
+            "text": "Italian food in Hammersmith. Price band ££££. Nearest station: Hammersmith (District and Piccadilly lines).",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Crabtree",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+              "area": "",
+              "text": "Pub. Nearest station: Hammersmith (District and Piccadilly lines)."
+            }
           },
           {
             "slot": "afternoon",
@@ -156,11 +157,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-tamil-prince",
-            "title": "The Tamil Prince",
+            "slug": "sunday-barnsbury",
+            "title": "Sunday",
             "area": "Islington",
-            "text": "Pub in Islington. Price band ££. Nearest station: Caledonian Road & Barnsbury.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "text": "British food in Islington. Price band ££. Nearest station: Caledonian Road & Barnsbury.",
+            "url": "http://www.facebook.com/sundaybarnsbury",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -222,9 +223,9 @@
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       },
       {
-        "title": "The Harwood Arms",
-        "why": "Bookings open 90 days ahead, so a table for Sunday 14 February is already bookable: book now.",
-        "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/"
+        "title": "River Café",
+        "why": "Bookings open about three months ahead, so a table for Sunday 14 February is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/"
       }
     ],
     "hotels": [
@@ -241,10 +242,10 @@
         "priceNote": "About £150"
       },
       {
-        "name": "Zedwell Underground Hotel Park Lane",
-        "area": "Mayfair",
-        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho3951567264/zedwell-underground-hotel-park-lane/",
-        "priceNote": "£90–£207 a Cocoon 2"
+        "name": "Zedwell Knightsbridge",
+        "area": "Knightsbridge",
+        "url": "https://www.anrdoezrs.net/links/101875905/type/dlg/sid/trip-planner/https://uk.hotels.com/ho3603629376/zedwell-knightsbridge/",
+        "priceNote": "£89–£257 a Cocoon 2"
       }
     ],
     "tips": [
@@ -254,7 +255,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.706Z",
+    "walks": [
+      {
+        "title": "Covent Garden walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+        "text": "Starts near your Day 1 (Saturday) plan in Mayfair and Soho. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "King's Cross to Camden canal walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+        "text": "Starts near your Day 3 (Monday) plan in Islington and King's Cross. About an hour on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.542Z",
     "version": 1
   }
 }

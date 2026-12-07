@@ -2,11 +2,11 @@ Subject: Your London itinerary: seven days
 
 Seven days in London
 
-Two sights a day, each day built around one or two neighbouring areas, picked for museums, art and parks and walks. You gave no dates, so check each place's opening days and hours before you go. Book the sights in the Book now list first.
+Two sights a day, each day built around one or two neighbouring areas, picked for museums, art and parks and walks. You gave no dates, so check each place's opening days and hours before you go. Book the places in the list below before you travel.
 
 Open this plan on your phone: https://www.londontravelgeek.co.uk/my-trip/?id=TEST
 
-BOOK NOW
+BOOK THESE BEFORE YOU GO
 - Kenwood House: Booking ahead is recommended. It is on day 3. https://www.londontravelgeek.co.uk/articles/historic-houses-london/
 - Serpentine Galleries: Booking ahead is recommended. It is on day 4. https://www.londontravelgeek.co.uk/articles/best-galleries-london/
 - The Devonshire: Bookings open every Thursday at 10.30am, for three weeks ahead. https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
@@ -15,9 +15,9 @@ DAY 1 - HAMPSTEAD AND CAMDEN
 Morning: Hampstead Heath (Hampstead)
   A park in Hampstead. Free entry; allow about two and a half hours.
   https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/
-Lunch: The Spaniards Inn (Hampstead)
-  Pub in Hampstead. Price band ££. Nearest station: Golders Green.
-  https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/
+Lunch: The Parakeet (Kentish Town)
+  Pub in Kentish Town. Price band ££. Nearest station: Kentish Town.
+  https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
 Afternoon: Regent's Canal towpath (Camden)
   A walk in Camden. On foot, about two and a half hours.
   https://www.londontravelgeek.co.uk/articles/best-canal-walks-london/
@@ -30,6 +30,7 @@ Morning: Banksy walk through central London (Westminster)
 Lunch: The Devonshire (Soho)
   Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.
   https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
+  Backup: Blacklock. British food in Soho. Price band ££. Nearest station: Piccadilly Circus. https://www.londontravelgeek.co.uk/articles/best-burgers-london/
 Afternoon: Green Park (Mayfair)
   Free entry; allow about an hour.
   https://www.londontravelgeek.co.uk/articles/best-places-autumn-leaves-london/
@@ -39,9 +40,9 @@ DAY 3 - HAMPSTEAD
 Morning: Kenwood House (Hampstead)
   A museum in Hampstead. Free entry; allow about 90 minutes; book ahead.
   https://www.londontravelgeek.co.uk/articles/historic-houses-london/
-Lunch: The Holly Bush (Hampstead)
-  Pub in Hampstead. Price band ££. Nearest station: Hampstead.
-  https://www.londontravelgeek.co.uk/articles/most-beautiful-pubs-london/
+Lunch: The Spaniards Inn (Hampstead)
+  Pub in Hampstead. Price band ££. Nearest station: Golders Green.
+  https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/
 Afternoon: Hampstead Heath to Primrose Hill walk (Hampstead)
   On foot, about four and a half hours.
   https://www.londontravelgeek.co.uk/articles/hampstead-heath-primrose-hill-walk/
@@ -51,9 +52,10 @@ DAY 4 - KENSINGTON AND NOTTING HILL
 Morning: Serpentine Galleries (Kensington)
   A gallery in Kensington. Free entry; allow about an hour; book ahead; closed Mondays.
   https://www.londontravelgeek.co.uk/articles/best-galleries-london/
-Lunch: The Pelican (Notting Hill)
-  Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.
-  https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
+Lunch: Halepi (Bayswater)
+  Greek food in Bayswater. Price band ££. Nearest station: Queensway.
+  https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/
+  Backup: Normah's. Malaysian food in Queensway. Price band ££. Nearest station: Queensway. http://normahs.co.uk/
 Afternoon: Notting Hill colourful houses walk (Notting Hill)
   On foot, about two hours.
   https://www.londontravelgeek.co.uk/articles/notting-hill-colourful-houses/
@@ -66,6 +68,7 @@ Morning: Shoreditch and Spitalfields walk (Shoreditch)
 Lunch: The Marksman (Hackney)
   Pub in Hackney. Price band ££. Nearest station: Hoxton.
   https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
+  Backup: The Knave of Clubs. Pub in Shoreditch. Price band ££. Nearest station: Shoreditch High Street. https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/
 Afternoon: Dennis Severs' House (Shoreditch)
   A museum in Shoreditch. Allow about an hour.
   https://www.londontravelgeek.co.uk/articles/shoreditch-area-guide/
@@ -78,6 +81,7 @@ Morning: Wapping to Canary Wharf riverside pub walk (Wapping)
 Lunch: 40 Maltby Street (Bermondsey)
   British food in Bermondsey. Price band ££. Nearest station: Bermondsey.
   https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/
+  Backup: Legare. Italian food in Shad Thames. Price band ££. Nearest station: Tower Hill. https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/
 Afternoon: St Katharine Docks (Wapping)
   Free entry; allow about an hour.
   https://www.londontravelgeek.co.uk/articles/wapping-canary-wharf-walk/
@@ -90,6 +94,7 @@ Morning: Bankside and Borough walk (South Bank)
 Lunch: El Pastor (Borough)
   Mexican food in Borough. Price band ££. Nearest station: London Bridge.
   https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/
+  Backup: Mallow. British food in Borough. Price band ££. Nearest station: London Bridge. https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/
 Afternoon: The Clink Prison Museum (South Bank)
   Allow about an hour; adults £10.
   https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/

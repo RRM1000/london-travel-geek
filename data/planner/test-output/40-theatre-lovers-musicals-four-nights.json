@@ -1,0 +1,437 @@
+{
+  "answers": {
+    "arrive": "2027-02-09",
+    "depart": "2027-02-12",
+    "interests": [
+      "theatre",
+      "food-markets"
+    ],
+    "subs": {
+      "theatre": [
+        "musicals"
+      ]
+    },
+    "loves": [
+      "theatre"
+    ],
+    "budget": "mid",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": false,
+    "stay": {
+      "kind": "area",
+      "area": "covent-garden"
+    }
+  },
+  "plan": {
+    "title": "Four days in London, 9 to 12 February 2027",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for theatre and food and markets. Book the places in the list below before you travel.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-02-09",
+        "weekday": "Tuesday",
+        "areas": [
+          "South Bank",
+          "Covent Garden"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "shakespeares-globe",
+            "title": "Shakespeare's Globe Exhibition and Tour",
+            "area": "South Bank",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "somerset-house",
+            "title": "Somerset House",
+            "area": "Covent Garden",
+            "text": "Free entry; allow about an hour; open 08:00 to 23:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/london-filming-locations/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "st-pauls-church-covent-garden",
+            "title": "St Paul's Church, Covent Garden (the Actors' Church)",
+            "area": "Covent Garden",
+            "text": "Allow about half an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Ye Olde Cheshire Cheese",
+              "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+              "area": "City of London",
+              "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "show-cabaret",
+            "title": "Cabaret",
+            "area": "Playhouse Theatre (Kit Kat Club)",
+            "text": "A musical at the Playhouse Theatre (Kit Kat Club). Also on that night: Disney's The Lion King at the Lyceum Theatre and Hadestown at the Lyric Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/cabaret",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Shakespeare's Globe Exhibition and Tour. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 2,
+        "date": "2027-02-10",
+        "weekday": "Wednesday",
+        "areas": [
+          "Soho"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "event",
+            "slug": "event-59",
+            "title": "Chinese New Year in London",
+            "area": "Soho",
+            "text": "Festival at Trafalgar Square, Shaftesbury Avenue and Chinatown. On until 20 February 2027; check the start time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "chinatown",
+            "title": "Chinatown",
+            "area": "Soho",
+            "text": "Free entry; allow about an hour.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "berwick-street-market",
+            "title": "Berwick Street Market",
+            "area": "Soho",
+            "text": "Free entry; allow about half an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/soho-area-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Blacklock",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "area": "Soho",
+              "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "show-hamilton",
+            "title": "Hamilton",
+            "area": "Victoria Palace Theatre",
+            "text": "A musical at the Victoria Palace Theatre. Also on that night: Les Misérables at the Sondheim Theatre and Mamma Mia! at the Novello Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/hamilton",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "waterstones-piccadilly",
+          "title": "Waterstones Piccadilly",
+          "area": "Mayfair",
+          "text": "instead of Chinatown. Specialist shops in Mayfair. Allow about an hour; open 09:00 to 21:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#books-records-and-specialists/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      },
+      {
+        "n": 3,
+        "date": "2027-02-11",
+        "weekday": "Thursday",
+        "areas": [
+          "Shoreditch",
+          "Whitechapel"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 08:00 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "brick-lane-market",
+            "title": "Brick Lane Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "whitechapel-gallery",
+            "title": "Whitechapel Gallery",
+            "area": "Whitechapel",
+            "text": "Free entry; allow about an hour; open 11:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "poppies-fish-and-chips",
+            "title": "Poppies Fish and Chips",
+            "area": "Spitalfields",
+            "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Smoking Goat",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-fried-chicken-london/",
+              "area": "Shoreditch",
+              "text": "Thai food in Shoreditch. Price band £££. Nearest station: Shoreditch High Street. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "show-moulin-rouge-the-musical",
+            "title": "Moulin Rouge! The Musical",
+            "area": "Piccadilly Theatre",
+            "text": "A musical at the Piccadilly Theatre. Also on that night: Operation Mincemeat at the Fortune Theatre and Sinatra The Musical at the Aldwych Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/moulin-rouge-the-musical",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "christ-church-spitalfields",
+          "title": "Christ Church Spitalfields",
+          "area": "Shoreditch",
+          "text": "instead of Brick Lane Market. Allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 4,
+        "date": "2027-02-12",
+        "weekday": "Friday",
+        "areas": [
+          "King's Cross",
+          "Marylebone"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "canopy-market",
+            "title": "Canopy Market",
+            "area": "King's Cross",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
+            "area": "King's Cross",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 18:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "marylebone-high-street",
+            "title": "Marylebone High Street",
+            "area": "Marylebone",
+            "text": "Specialist shops in Marylebone. Allow about two hours; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#the-independent-streets/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "all-star-lanes",
+            "title": "All Star Lanes",
+            "area": "Stratford",
+            "text": "American food in Stratford. Price band ££. Nearest station: Stratford International. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-karaoke-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Berberè",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Stratford",
+              "text": "Italian food in Stratford. Price band ££. Nearest station: Stratford International. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "event-100",
+            "title": "Phantom Peak",
+            "area": "Stratford",
+            "text": "Immersive show at Westfield Stratford City. On 12 February; book ahead; check the start time.",
+            "url": "https://www.londontravelgeek.co.uk/articles/stratford-area-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "wellcome-collection",
+          "title": "Wellcome Collection",
+          "area": "Bloomsbury",
+          "text": "instead of Canopy Market. A museum in Bloomsbury. Free entry; allow about 90 minutes; open 10:00 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-museums-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Shakespeare's Globe Exhibition and Tour",
+        "why": "Entry is by timed ticket. You are there on Tuesday 9 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
+      },
+      {
+        "title": "Cabaret",
+        "why": "Tickets are needed. You are there on Tuesday 9 February.",
+        "url": "https://www.londontheatregeek.co.uk/shows/cabaret"
+      },
+      {
+        "title": "Hamilton",
+        "why": "Tickets are needed. You are there on Wednesday 10 February.",
+        "url": "https://www.londontheatregeek.co.uk/shows/hamilton"
+      },
+      {
+        "title": "Moulin Rouge! The Musical",
+        "why": "Tickets are needed. You are there on Thursday 11 February.",
+        "url": "https://www.londontheatregeek.co.uk/shows/moulin-rouge-the-musical"
+      },
+      {
+        "title": "Phantom Peak",
+        "why": "Tickets are needed. You are there on Friday 12 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/stratford-area-guide/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Wednesday 10 February.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "Go midweek for cheaper seats",
+        "text": "Tuesday, Wednesday and Thursday evenings are the best value, midweek matinees are the quietest houses, and Saturday evening carries the highest prices. January and February cost less than the rest of the year. Your Tuesday 9 February, Wednesday 10 February and Thursday 11 February evenings are the cheaper nights.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "TKTS on the day",
+        "text": "The official TKTS booth is on the south side of Leicester Square, open Monday to Saturday 10.30am to 6pm and Sunday 11am to 4pm. Discounted seats are also sold online at officiallondontheatre.com/todays-tickets. The shops nearby with similar signage are unrelated.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "Day seats, rush tickets and lotteries",
+        "text": "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
+        "url": "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets"
+      },
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "walks": [
+      {
+        "title": "Covent Garden walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Soho. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Harry Potter filming locations walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Shoreditch and Whitechapel. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Fitzrovia to Mayfair walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-mayfair-walk/",
+        "text": "Starts near your Day 4 (Friday) plan in King's Cross and Marylebone. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.233Z",
+    "version": 1
+  }
+}

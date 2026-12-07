@@ -20,7 +20,7 @@
   },
   "plan": {
     "title": "Three days in London, 19 to 21 February 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -45,11 +45,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-white-cross-richmond",
-            "title": "The White Cross",
-            "area": "Richmond",
-            "text": "Pub in Richmond. Price band ££. Nearest station: Richmond.",
-            "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+            "slug": "place-168541",
+            "title": "Khao Thai Restaurant",
+            "area": "",
+            "text": "Restaurant. Nearest station: Twickenham.",
+            "url": "https://khaothai.co.uk",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -89,13 +89,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "harwood-arms",
-            "title": "The Harwood Arms",
-            "area": "Fulham",
-            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
-            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "slug": "river-cafe",
+            "title": "River Café",
+            "area": "Hammersmith",
+            "text": "Italian food in Hammersmith. Price band ££££. Nearest station: Hammersmith (District and Piccadilly lines).",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Crabtree",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+              "area": "",
+              "text": "Pub. Nearest station: Hammersmith (District and Piccadilly lines)."
+            }
           },
           {
             "slot": "afternoon",
@@ -137,11 +143,22 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-tamil-prince",
-            "title": "The Tamil Prince",
+            "slug": "sunday-barnsbury",
+            "title": "Sunday",
             "area": "Islington",
-            "text": "Pub in Islington. Price band ££. Nearest station: Caledonian Road & Barnsbury.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "text": "British food in Islington. Price band ££. Nearest station: Caledonian Road & Barnsbury.",
+            "url": "http://www.facebook.com/sundaybarnsbury",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "canopy-market",
+            "title": "Canopy Market",
+            "area": "King's Cross",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -155,17 +172,6 @@
             "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-area-guide/",
             "bookAhead": false,
             "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
-            "kind": "walk",
-            "slug": "kings-cross-camden-canal-walk",
-            "title": "King's Cross to Camden canal walk",
-            "area": "King's Cross",
-            "text": "On foot, about an hour.",
-            "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
-            "bookAhead": false,
-            "checkTimes": false
           }
         ],
         "rainSwap": {
@@ -174,7 +180,7 @@
           "slug": "british-library",
           "title": "The British Library",
           "area": "King's Cross",
-          "text": "instead of King's Cross to Camden canal walk. A museum in King's Cross. Free entry; allow about 90 minutes; open 11:00 to 17:00.",
+          "text": "instead of Canopy Market. A museum in King's Cross. Free entry; allow about 90 minutes; open 11:00 to 17:00.",
           "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
           "bookAhead": false,
           "checkTimes": false
@@ -203,9 +209,9 @@
         "url": "https://www.londontravelgeek.co.uk/articles/twickenham-stadium-travel-guide/"
       },
       {
-        "title": "The Harwood Arms",
-        "why": "Bookings open 90 days ahead, so a table for Saturday 20 February is already bookable: book now.",
-        "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/"
+        "title": "River Café",
+        "why": "Bookings open about three months ahead, so a table for Saturday 20 February is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/"
       }
     ],
     "hotels": [],
@@ -216,7 +222,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.260Z",
+    "walks": [
+      {
+        "title": "King's Cross to Camden canal walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+        "text": "Starts near your Day 3 (Sunday) plan in Islington and King's Cross. About an hour on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.987Z",
     "version": 1
   }
 }

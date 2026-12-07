@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Three days in London, 12 to 14 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for food and markets and theatre. Meals lean towards the dearer end. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for food and markets and theatre. Meals lean towards the dearer end. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -40,17 +40,6 @@
           },
           {
             "slot": "afternoon",
-            "kind": "walk",
-            "slug": "bankside-and-borough-walk",
-            "title": "Bankside and Borough walk",
-            "area": "South Bank",
-            "text": "On foot, about three hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "afternoon",
             "kind": "attraction",
             "slug": "old-spitalfields-market",
             "title": "Old Spitalfields Market",
@@ -61,6 +50,17 @@
             "checkTimes": false
           },
           {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "brick-lane-market",
+            "title": "Brick Lane Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": true
+          },
+          {
             "slot": "dinner",
             "kind": "food",
             "slug": "seabird",
@@ -69,14 +69,20 @@
             "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Oma",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+              "area": "Borough",
+              "text": "Greek food in Borough. Price band ££££. Nearest station: London Bridge. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
             "slug": "event-101",
             "title": "Club NVRLND",
-            "area": "south-bank",
+            "area": "South Bank",
             "text": "Immersive show at Waterloo. On until 31 January 2027; book ahead; check the start time.",
             "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/",
             "bookAhead": true,
@@ -89,7 +95,7 @@
           "slug": "leadenhall-market",
           "title": "Leadenhall Market",
           "area": "the City",
-          "text": "instead of Bankside and Borough walk. Free entry; allow about half an hour; check opening times before you go.",
+          "text": "instead of Brick Lane Market. Free entry; allow about half an hour; check opening times before you go.",
           "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
           "bookAhead": false,
           "checkTimes": true
@@ -145,18 +151,24 @@
             "text": "French food in Greenwich. Price band £££. Nearest station: Cutty Sark for Maritime Greenwich.",
             "url": "http://www.champagneplusfromage.co.uk/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Peninsula Restaurant",
+              "url": "https://www.peninsula-london.co.uk/greenwich",
+              "area": "Greenwich Peninsula",
+              "text": "Restaurant in Greenwich Peninsula. Price band ££££. Nearest station: Greenwich. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "event",
-            "slug": "west-end-show",
-            "title": "A West End show",
-            "area": "West End",
-            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-            "url": "https://www.londontheatregeek.co.uk/",
+            "slug": "show-cabaret",
+            "title": "Cabaret",
+            "area": "Playhouse Theatre (Kit Kat Club)",
+            "text": "A musical at the Playhouse Theatre (Kit Kat Club). Also on that night: Disney's The Lion King at the Lyceum Theatre and Hadestown at the Lyric Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/cabaret",
             "bookAhead": true,
-            "checkTimes": false
+            "checkTimes": true
           }
         ],
         "rainSwap": {
@@ -201,28 +213,6 @@
             "url": "https://www.londontravelgeek.co.uk/articles/best-parks-gardens-london/",
             "bookAhead": false,
             "checkTimes": true
-          },
-          {
-            "slot": "dinner",
-            "kind": "food",
-            "slug": "napoli-on-the-road",
-            "title": "Napoli on the Road",
-            "area": "Chiswick",
-            "text": "Italian food in Chiswick. Price band ££. Nearest station: Turnham Green. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "evening",
-            "kind": "event",
-            "slug": "west-end-show",
-            "title": "A West End show",
-            "area": "West End",
-            "text": "Pick a show and a seat on London Theatre Geek, which lists what is on and where to sit. Book ahead for weekends.",
-            "url": "https://www.londontheatregeek.co.uk/",
-            "bookAhead": true,
-            "checkTimes": false
           }
         ],
         "rainSwap": {
@@ -255,9 +245,9 @@
         "url": "https://www.londontravelgeek.co.uk/articles/south-bank-area-guide/"
       },
       {
-        "title": "A West End show",
+        "title": "Cabaret",
         "why": "Tickets are needed. You are there on Wednesday 13 January.",
-        "url": "https://www.londontheatregeek.co.uk/"
+        "url": "https://www.londontheatregeek.co.uk/shows/cabaret"
       },
       {
         "title": "Queen's House",
@@ -288,7 +278,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.328Z",
+    "walks": [
+      {
+        "title": "Harry Potter filming locations walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in South Bank and Shoreditch. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.043Z",
     "version": 1
   }
 }

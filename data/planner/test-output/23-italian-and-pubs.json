@@ -21,67 +21,12 @@
   },
   "plan": {
     "title": "Three days in London, 19 to 21 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for food and markets. Book the one sight in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for food and markets. Book the place in the list below before you travel.",
     "days": [
       {
         "n": 1,
         "date": "2027-01-19",
         "weekday": "Tuesday",
-        "areas": [
-          "South Bank",
-          "Shoreditch"
-        ],
-        "slots": [
-          {
-            "slot": "morning",
-            "kind": "walk",
-            "slug": "bankside-and-borough-walk",
-            "title": "Bankside and Borough walk",
-            "area": "South Bank",
-            "text": "On foot, about three hours.",
-            "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
-            "bookAhead": false,
-            "checkTimes": false
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "legare",
-            "title": "Legare",
-            "area": "Shad Thames",
-            "text": "Italian food in Shad Thames. Price band ££. Nearest station: Tower Hill.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
-            "bookAhead": false,
-            "checkTimes": true
-          },
-          {
-            "slot": "afternoon",
-            "kind": "attraction",
-            "slug": "old-spitalfields-market",
-            "title": "Old Spitalfields Market",
-            "area": "Shoreditch",
-            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-            "bookAhead": false,
-            "checkTimes": false
-          }
-        ],
-        "rainSwap": {
-          "slot": "morning",
-          "kind": "attraction",
-          "slug": "leadenhall-market",
-          "title": "Leadenhall Market",
-          "area": "the City",
-          "text": "instead of Bankside and Borough walk. Free entry; allow about half an hour; check opening times before you go.",
-          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
-          "bookAhead": false,
-          "checkTimes": true
-        }
-      },
-      {
-        "n": 2,
-        "date": "2027-01-20",
-        "weekday": "Wednesday",
         "areas": [
           "Greenwich"
         ],
@@ -106,7 +51,13 @@
             "text": "Pub in Greenwich. Price band ££. Nearest station: Maze Hill.",
             "url": "https://www.londontravelgeek.co.uk/articles/most-beautiful-pubs-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Wandercrust",
+              "url": "http://www.wandercrust.com/",
+              "area": "Greenwich",
+              "text": "Restaurant in Greenwich. Price band ££. Nearest station: Maze Hill."
+            }
           },
           {
             "slot": "afternoon",
@@ -133,6 +84,66 @@
         }
       },
       {
+        "n": 2,
+        "date": "2027-01-20",
+        "weekday": "Wednesday",
+        "areas": [
+          "Shoreditch"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "old-spitalfields-market",
+            "title": "Old Spitalfields Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; open 10:00 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "paulies",
+            "title": "Paulie's",
+            "area": "Spitalfields",
+            "text": "Italian food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Gloria",
+              "url": "https://www.londontravelgeek.co.uk/articles/most-instagrammable-restaurants-london/",
+              "area": "Shoreditch",
+              "text": "Italian food in Shoreditch. Price band ££. Nearest station: Old Street."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "brick-lane-market",
+            "title": "Brick Lane Market",
+            "area": "Shoreditch",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "leadenhall-market",
+          "title": "Leadenhall Market",
+          "area": "the City",
+          "text": "instead of Brick Lane Market. Free entry; allow about half an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
+        }
+      },
+      {
         "n": 3,
         "date": "2027-01-21",
         "weekday": "Thursday",
@@ -150,17 +161,6 @@
             "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
             "url": "https://www.londontravelgeek.co.uk/articles/gin-distillery-tours-london/",
             "bookAhead": true,
-            "checkTimes": true
-          },
-          {
-            "slot": "lunch",
-            "kind": "food",
-            "slug": "napoli-on-the-road",
-            "title": "Napoli on the Road",
-            "area": "Chiswick",
-            "text": "Italian food in Chiswick. Price band ££. Nearest station: Turnham Green.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
-            "bookAhead": false,
             "checkTimes": true
           },
           {
@@ -203,7 +203,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.104Z",
+    "walks": [
+      {
+        "title": "Harry Potter filming locations walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Shoreditch. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.860Z",
     "version": 1
   }
 }

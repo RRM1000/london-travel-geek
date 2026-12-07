@@ -21,7 +21,7 @@
   },
   "plan": {
     "title": "Three days in London, 28 to 30 June 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for sport. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -78,12 +78,12 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "harwood-arms",
-            "title": "The Harwood Arms",
+            "slug": "tamini-lebanese-bakery",
+            "title": "Ta'mini Lebanese Bakery",
             "area": "Fulham",
-            "text": "Pub in Fulham. Price band £££. Nearest station: Fulham Broadway.",
-            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
-            "bookAhead": true,
+            "text": "Middle Eastern food in Fulham. Price band £. Nearest station: Parsons Green.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-middle-eastern-restaurants-london/",
+            "bookAhead": false,
             "checkTimes": true
           },
           {
@@ -144,11 +144,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "tsiakkos-and-charcoal",
-            "title": "Tsiakkos & Charcoal",
-            "area": "Maida Vale",
-            "text": "Greek food in Maida Vale. Price band ££. Nearest station: Westbourne Park.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+            "slug": "the-seashell-of-lisson-grove",
+            "title": "The Seashell of Lisson Grove",
+            "area": "Marylebone",
+            "text": "British food in Marylebone. Price band ££. Nearest station: Marylebone.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -197,11 +197,6 @@
         "title": "Wimbledon Lawn Tennis Museum",
         "why": "Booking ahead is recommended. You are there on Monday 28 June.",
         "url": "https://www.londontravelgeek.co.uk/articles/wimbledon-tickets-guide/"
-      },
-      {
-        "title": "The Harwood Arms",
-        "why": "Bookings open 90 days ahead, so book on Wednesday 31 March for Tuesday 29 June.",
-        "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/"
       }
     ],
     "hotels": [],
@@ -212,7 +207,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.280Z",
+    "walks": [
+      {
+        "title": "Regent's Park and Marylebone walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/regents-park-marylebone-walk/",
+        "text": "Starts near your Day 3 (Wednesday) plan in Lord's and St John's Wood. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.004Z",
     "version": 1
   }
 }

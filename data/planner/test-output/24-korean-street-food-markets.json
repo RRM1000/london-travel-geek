@@ -22,26 +22,25 @@
   },
   "plan": {
     "title": "Three days in London, 26 to 28 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for food and markets. Free and cheap places come first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for food and markets. Free and cheap places come first. Book the place in the list below before you travel.",
     "days": [
       {
         "n": 1,
         "date": "2027-01-26",
         "weekday": "Tuesday",
         "areas": [
-          "Greenwich",
-          "Canary Wharf"
+          "Greenwich"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "greenwich-market",
-            "title": "Greenwich Market",
+            "slug": "queens-house-greenwich",
+            "title": "Queen's House",
             "area": "Greenwich",
-            "text": "Free entry; allow about an hour; open 10:00 to 17:30.",
+            "text": "A gallery in Greenwich. Free entry; allow about an hour; open 10:00 to 17:00; book ahead.",
             "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/",
-            "bookAhead": false,
+            "bookAhead": true,
             "checkTimes": false
           },
           {
@@ -53,30 +52,36 @@
             "text": "Street food in Greenwich. Price band £. Nearest station: Cutty Sark for Maritime Greenwich.",
             "url": "https://www.londontravelgeek.co.uk/articles/cheap-eats-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Wandercrust",
+              "url": "http://www.wandercrust.com/",
+              "area": "Greenwich",
+              "text": "Restaurant in Greenwich. Price band ££. Nearest station: Maze Hill."
+            }
           },
           {
             "slot": "afternoon",
             "kind": "attraction",
-            "slug": "billingsgate-market",
-            "title": "Billingsgate Fish Market",
-            "area": "Canary Wharf",
-            "text": "Free entry; allow about an hour; check opening times before you go.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+            "slug": "greenwich-market",
+            "title": "Greenwich Market",
+            "area": "Greenwich",
+            "text": "Free entry; allow about an hour; open 10:00 to 17:30.",
+            "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": false
           }
         ],
         "rainSwap": {
-          "slot": "morning",
+          "slot": "afternoon",
           "kind": "attraction",
-          "slug": "queens-house-greenwich",
-          "title": "Queen's House",
-          "area": "Greenwich",
-          "text": "instead of Greenwich Market. A gallery in Greenwich. Free entry; allow about an hour; open 10:00 to 17:00; book ahead.",
-          "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/",
-          "bookAhead": true,
-          "checkTimes": false
+          "slug": "billingsgate-market",
+          "title": "Billingsgate Fish Market",
+          "area": "Canary Wharf",
+          "text": "instead of Greenwich Market. Free entry; allow about an hour; check opening times before you go.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-london-markets/",
+          "bookAhead": false,
+          "checkTimes": true
         }
       },
       {
@@ -107,7 +112,13 @@
             "text": "Street food in Spitalfields. Price band £. Nearest station: Shoreditch High Street.",
             "url": "https://www.londontravelgeek.co.uk/articles/cheap-eats-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Vegan Yes",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-fusion-restaurants-london/",
+              "area": "Brick Lane",
+              "text": "Korean food in Brick Lane. Price band ££. Nearest station: Aldgate East."
+            }
           },
           {
             "slot": "afternoon",
@@ -161,7 +172,13 @@
             "text": "Indian food in Covent Garden. Lunch set menu: £16 per person (Swift Vitality) (Mon–Fri, 12:00–17:00). Nearest station: Leicester Square.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Bad Boy Pizza Society",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Covent Garden",
+              "text": "Street food in Covent Garden. Price band £. Nearest station: Covent Garden."
+            }
           },
           {
             "slot": "afternoon",
@@ -188,7 +205,13 @@
         }
       }
     ],
-    "bookNow": [],
+    "bookNow": [
+      {
+        "title": "Queen's House",
+        "why": "Booking ahead is recommended. You are there on Tuesday 26 January.",
+        "url": "https://www.londontravelgeek.co.uk/articles/greenwich-area-guide/"
+      }
+    ],
     "hotels": [],
     "tips": [
       {
@@ -197,7 +220,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.128Z",
+    "walks": [
+      {
+        "title": "Harry Potter filming locations walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Shoreditch. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Covent Garden walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Soho. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.881Z",
     "version": 1
   }
 }

@@ -1,0 +1,429 @@
+{
+  "answers": {
+    "arrive": "2027-03-02",
+    "depart": "2027-03-06",
+    "interests": [
+      "theatre",
+      "art",
+      "history-royalty"
+    ],
+    "subs": {
+      "theatre": [
+        "plays"
+      ],
+      "art": [
+        "modern"
+      ]
+    },
+    "budget": "mid",
+    "children": "none",
+    "pace": "relaxed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Five days in London, 2 to 6 March 2027",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for theatre, art and history and royalty. Book the places in the list below before you travel.",
+    "days": [
+      {
+        "n": 1,
+        "date": "2027-03-02",
+        "weekday": "Tuesday",
+        "areas": [
+          "the City",
+          "South Bank"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; open 08:30 to 16:30; book ahead; adults £27.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: St Paul's Cathedral Entry Ticket",
+              "url": "https://www.getyourguide.com/activity/-t19600?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 18:00. Exhibition on: Gathering Ground, until 7 March 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Ye Olde Cheshire Cheese",
+              "url": "https://www.londontravelgeek.co.uk/articles/historic-pubs-dining-rooms-london/",
+              "area": "City of London",
+              "text": "Pub in City of London. Price band ££. Nearest station: City Thameslink. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "show-harry-potter-and-the-cursed-child-one-part",
+            "title": "Harry Potter and the Cursed Child - One Part",
+            "area": "Palace Theatre",
+            "text": "A play at the Palace Theatre. Also on that night: Oh, Mary! at the Trafalgar Theatre and The Play That Goes Wrong at the Duchess Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/harry-potter-and-the-cursed-child-one-part",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": "2027-03-03",
+        "weekday": "Wednesday",
+        "areas": [
+          "Bloomsbury",
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "british-museum",
+            "title": "British Museum",
+            "area": "Bloomsbury",
+            "text": "Free entry; allow about three hours; open 10:00 to 17:00; book ahead. Exhibition on: The Bayeux Tapestry, until 11 July 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "national-gallery",
+            "title": "National Gallery",
+            "area": "Westminster",
+            "text": "Free entry; allow about two hours; open 10:00 to 18:00. Exhibition on: Van Eyck: The Portraits, until 11 April 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/national-gallery-guide/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
+            "area": "Soho",
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square. Book ahead for dinner."
+            }
+          },
+          {
+            "slot": "evening",
+            "kind": "event",
+            "slug": "show-austentatious",
+            "title": "Austentatious",
+            "area": "Vaudeville Theatre",
+            "text": "A play at the Vaudeville Theatre. Also on that night: The Mousetrap at the St Martin's Theatre and The Hunger Games on Stage at the Troubadour Canary Wharf Theatre. Compare seats and prices on London Theatre Geek.",
+            "url": "https://www.londontheatregeek.co.uk/shows/austentatious",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "date": "2027-03-04",
+        "weekday": "Thursday",
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
+            "area": "Westminster",
+            "text": "A museum in Westminster. Allow about two hours; open 09:30 to 18:00; last entry 17:00; book ahead; adults £34.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Churchill War Rooms Ticket with Political London Audio",
+              "url": "https://www.getyourguide.com/activity/-t926494?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "bancone",
+            "title": "Bancone",
+            "area": "Covent Garden",
+            "text": "Italian food in Covent Garden. Price band ££. Nearest station: Charing Cross.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "50 Kalò",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Trafalgar Square",
+              "text": "Italian food in Trafalgar Square. Price band ££. Nearest station: Charing Cross."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "westminster-abbey",
+            "title": "Westminster Abbey",
+            "area": "Westminster",
+            "text": "A church in Westminster. Allow about two hours; open 09:30 to 16:30; book ahead; adults £32.",
+            "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "date": "2027-03-05",
+        "weekday": "Friday",
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "houses-of-parliament-tour",
+            "title": "Houses of Parliament",
+            "area": "Westminster",
+            "text": "Allow about 90 minutes; book a timed slot; adults £31; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "kricket",
+            "title": "Kricket",
+            "area": "Soho",
+            "text": "Indian food in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/happy-hour-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Imperial Treasure",
+              "url": "http://www.imperialtreasure.com/",
+              "area": "St James's",
+              "text": "Restaurant in St James's. Price band ££££. Nearest station: Piccadilly Circus."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "changing-of-the-guard",
+            "title": "Changing of the Guard, Buckingham Palace",
+            "area": "Westminster",
+            "text": "Free entry; allow about an hour; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "afternoon",
+          "kind": "attraction",
+          "slug": "v-and-a",
+          "title": "V&A South Kensington",
+          "area": "South Kensington",
+          "text": "instead of Changing of the Guard, Buckingham Palace. A museum in South Kensington. Free entry; allow about two and a half hours; open 10:00 to 22:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/v-and-a-guide/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      },
+      {
+        "n": 5,
+        "date": "2027-03-06",
+        "weekday": "Saturday",
+        "areas": [
+          "the City"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tower-of-london",
+            "title": "Tower of London",
+            "area": "the City",
+            "text": "A castle in the City. Allow about three hours; open 09:00 to 16:30; book ahead; adults £38.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/",
+            "bookAhead": true,
+            "checkTimes": false,
+            "tour": {
+              "title": "London: Tower of London and Crown Jewels Exhibition Ticket",
+              "url": "https://www.getyourguide.com/activity/-t21253?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "forty-maltby-street",
+            "title": "40 Maltby Street",
+            "area": "Bermondsey",
+            "text": "British food in Bermondsey. Price band ££. Nearest station: Bermondsey.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Legare",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Shad Thames",
+              "text": "Italian food in Shad Thames. Price band ££. Nearest station: Tower Hill."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "tower-bridge-exhibition",
+            "title": "Tower Bridge Exhibition",
+            "area": "the City",
+            "text": "Allow about 90 minutes; open 09:30 to 18:00; last entry 17:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/",
+            "bookAhead": true,
+            "checkTimes": false
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "whitechapel-gallery",
+          "title": "Whitechapel Gallery",
+          "area": "Whitechapel",
+          "text": "instead of Tower of London. Free entry; allow about an hour; open 11:00 to 18:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Houses of Parliament",
+        "why": "Entry is by timed ticket. You are there on Friday 5 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/houses-of-parliament-tour-guide/"
+      },
+      {
+        "title": "Harry Potter and the Cursed Child - One Part",
+        "why": "Tickets are needed. You are there on Tuesday 2 March.",
+        "url": "https://www.londontheatregeek.co.uk/shows/harry-potter-and-the-cursed-child-one-part"
+      },
+      {
+        "title": "Austentatious",
+        "why": "Tickets are needed. You are there on Wednesday 3 March.",
+        "url": "https://www.londontheatregeek.co.uk/shows/austentatious"
+      },
+      {
+        "title": "St Paul's Cathedral",
+        "why": "Booking ahead is recommended. You are there on Tuesday 2 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      },
+      {
+        "title": "British Museum",
+        "why": "Booking ahead is recommended. You are there on Wednesday 3 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/british-museum-guide/"
+      },
+      {
+        "title": "Churchill War Rooms",
+        "why": "Booking ahead is recommended. You are there on Thursday 4 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      },
+      {
+        "title": "Westminster Abbey",
+        "why": "Booking ahead is recommended. You are there on Thursday 4 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/"
+      },
+      {
+        "title": "Tower of London",
+        "why": "Booking ahead is recommended. You are there on Saturday 6 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/"
+      },
+      {
+        "title": "Tower Bridge Exhibition",
+        "why": "Booking ahead is recommended. You are there on Saturday 6 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/"
+      },
+      {
+        "title": "The Devonshire",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Wednesday 3 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "Go midweek for cheaper seats",
+        "text": "Tuesday, Wednesday and Thursday evenings are the best value, midweek matinees are the quietest houses, and Saturday evening carries the highest prices. January and February cost less than the rest of the year. Your Tuesday 2 March, Wednesday 3 March and Thursday 4 March evenings are the cheaper nights.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "TKTS on the day",
+        "text": "The official TKTS booth is on the south side of Leicester Square, open Monday to Saturday 10.30am to 6pm and Sunday 11am to 4pm. Discounted seats are also sold online at officiallondontheatre.com/todays-tickets. The shops nearby with similar signage are unrelated.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-theatre-guide/"
+      },
+      {
+        "title": "Day seats, rush tickets and lotteries",
+        "text": "Day seats are a few cheap seats released at the box office on the morning of the performance, rush tickets are the same idea through an app, and lotteries are a free ballot. None is guaranteed, and which shows run them changes constantly.",
+        "url": "https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets"
+      },
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "walks": [
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Bloomsbury and Westminster. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Westminster. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Wapping to Canary Wharf riverside pub walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/wapping-canary-wharf-walk/",
+        "text": "Starts near your Day 5 (Saturday) plan in the City. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.272Z",
+    "version": 1
+  }
+}

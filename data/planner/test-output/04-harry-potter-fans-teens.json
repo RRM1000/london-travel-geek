@@ -18,7 +18,7 @@
   },
   "plan": {
     "title": "Four days in London, 19 to 22 January 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for film, Harry Potter, family days out and shopping. Sights are chosen for teenagers. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for film, Harry Potter, family days out and shopping. Sights are chosen for teenagers. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -68,10 +68,16 @@
             "slug": "purezza-camden",
             "title": "Purezza",
             "area": "Camden Town",
-            "text": "British food in Camden Town. Children under 10 eat a free mini pizza. Nearest station: Camden Town. Book ahead for dinner.",
+            "text": "Vegan food in Camden Town. Children under 10 eat a free mini pizza. Nearest station: Camden Town. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Andy's Taverna",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+              "area": "Camden Town",
+              "text": "Greek food in Camden Town. Price band ££. Nearest station: Camden Town."
+            }
           },
           {
             "slot": "evening",
@@ -148,7 +154,13 @@
             "text": "British food in Battersea. Price band £££. Nearest station: Battersea Power. Book ahead for dinner.",
             "url": "https://www.londontravelgeek.co.uk/articles/new-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Gracey's Pizza",
+              "url": "https://graceyspizza.com/",
+              "area": "Battersea",
+              "text": "Italian food in Battersea. Price band ££. Nearest station: Battersea Power. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
@@ -236,22 +248,28 @@
           {
             "slot": "dinner",
             "kind": "food",
-            "slug": "all-star-lanes",
-            "title": "All Star Lanes",
-            "area": "Stratford",
-            "text": "American food in Stratford. Price band ££. Nearest station: Stratford International. Book ahead for dinner.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-karaoke-london/",
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark. Book ahead for dinner.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Anchor & Hope",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Waterloo",
+              "text": "Pub in Waterloo. Price band ££. Nearest station: Waterloo East. Book ahead for dinner."
+            }
           },
           {
             "slot": "evening",
             "kind": "attraction",
-            "slug": "westfield-stratford-city",
-            "title": "Westfield Stratford City",
-            "area": "Stratford",
-            "text": "A shopping centre and high-street shops in Stratford. Allow about three hours; open 10:00 to 21:00.",
-            "url": "https://www.londontravelgeek.co.uk/articles/shopping-in-london#malls-and-centres/",
+            "slug": "tate-modern",
+            "title": "Tate Modern",
+            "area": "South Bank",
+            "text": "A gallery in South Bank. Free entry; allow about two hours; open 10:00 to 21:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tate-modern-guide/",
             "bookAhead": false,
             "checkTimes": false
           }
@@ -314,7 +332,14 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.602Z",
+    "walks": [
+      {
+        "title": "Fitzrovia to Mayfair walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/fitzrovia-mayfair-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in Camden and Fitzrovia. About three and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.469Z",
     "version": 1
   }
 }

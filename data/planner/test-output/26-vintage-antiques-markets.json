@@ -22,7 +22,7 @@
   },
   "plan": {
     "title": "Three days in London, 22 to 24 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for shopping. Book the place in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -53,7 +53,13 @@
             "text": "Pub in Clerkenwell. Price band ££. Nearest station: Farringdon.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Quality Chop House",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-steak-restaurants-london/",
+              "area": "Clerkenwell",
+              "text": "British food in Clerkenwell. Price band £££. Nearest station: Farringdon."
+            }
           },
           {
             "slot": "afternoon",
@@ -107,7 +113,13 @@
             "text": "British food in Spitalfields. Price band ££. Nearest station: Shoreditch High Street.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Knave of Clubs",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Shoreditch",
+              "text": "Pub in Shoreditch. Price band ££. Nearest station: Shoreditch High Street."
+            }
           },
           {
             "slot": "afternoon",
@@ -145,13 +157,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-pelican",
-            "title": "The Pelican",
+            "slug": "orasay",
+            "title": "Dove",
             "area": "Notting Hill",
-            "text": "Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": false,
-            "checkTimes": true
+            "text": "British food in Notting Hill. Price band £££. Nearest station: Ladbroke Grove.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Vori",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+              "area": "Holland Park",
+              "text": "Greek food in Holland Park. Price band £££. Nearest station: Holland Park."
+            }
           },
           {
             "slot": "afternoon",
@@ -178,7 +196,13 @@
         }
       }
     ],
-    "bookNow": [],
+    "bookNow": [
+      {
+        "title": "Dove",
+        "why": "Bookings open about four months ahead, so a table for Sunday 24 January is already bookable: book now.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/"
+      }
+    ],
     "hotels": [],
     "tips": [
       {
@@ -187,7 +211,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.173Z",
+    "walks": [
+      {
+        "title": "King's Cross to Camden canal walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/kings-cross-camden-canal-walk/",
+        "text": "Starts near your Day 1 (Friday) plan in Bloomsbury and Islington. About an hour on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Shoreditch and Spitalfields walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/shoreditch-spitalfields-walk/",
+        "text": "Starts near your Day 2 (Saturday) plan in Shoreditch. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Notting Hill colourful houses walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/notting-hill-colourful-houses/",
+        "text": "Starts near your Day 3 (Sunday) plan in Notting Hill and Shepherds Bush. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.911Z",
     "version": 1
   }
 }

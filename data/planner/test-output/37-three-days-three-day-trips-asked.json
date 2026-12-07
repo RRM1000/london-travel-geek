@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Three days in London, 26 to 28 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -46,7 +46,13 @@
             "text": "Mexican food in Chelsea. Price band £££. Nearest station: Sloane Square.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Kutir",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+              "area": "Chelsea",
+              "text": "Indian food in Chelsea. Price band £££. Nearest station: Sloane Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -119,13 +125,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
-            "checkTimes": true
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Happy Lamb Hot Pot",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-hot-pot-london/",
+              "area": "Holborn",
+              "text": "Chinese food in Holborn. Price band ££. Nearest station: Holborn."
+            }
           },
           {
             "slot": "afternoon",
@@ -156,11 +168,6 @@
         "title": "Charles Dickens Museum",
         "why": "Booking ahead is recommended. You are there on Thursday 28 January.",
         "url": "https://www.londontravelgeek.co.uk/articles/historic-houses-london/"
-      },
-      {
-        "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Thursday 28 January.",
-        "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
     "hotels": [],
@@ -176,7 +183,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.408Z",
+    "walks": [
+      {
+        "title": "Chelsea and Belgravia blue plaques walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in Chelsea. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 3 (Thursday) plan in Bloomsbury. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.137Z",
     "version": 1
   }
 }

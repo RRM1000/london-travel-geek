@@ -15,7 +15,7 @@
   },
   "plan": {
     "title": "Five days in London, 19 to 23 January 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for day trips. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -45,7 +45,13 @@
             "text": "Mexican food in Chelsea. Price band £££. Nearest station: Sloane Square.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Kutir",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+              "area": "Chelsea",
+              "text": "Indian food in Chelsea. Price band £££. Nearest station: Sloane Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -99,7 +105,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Dishoom",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+              "area": "Covent Garden",
+              "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -178,7 +190,13 @@
             "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Seabird",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+              "area": "South Bank",
+              "text": "British food in South Bank. Price band £££. Nearest station: Southwark."
+            }
           },
           {
             "slot": "afternoon",
@@ -221,7 +239,13 @@
             "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Planque",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-french-restaurants-london/",
+              "area": "Haggerston",
+              "text": "Modern European food in Haggerston. Price band £££. Nearest station: Haggerston."
+            }
           },
           {
             "slot": "afternoon",
@@ -278,7 +302,24 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.357Z",
+    "walks": [
+      {
+        "title": "Chelsea and Belgravia blue plaques walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/",
+        "text": "Starts near your Day 1 (Tuesday) plan in Chelsea. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Covent Garden walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/covent-garden-walk/",
+        "text": "Starts near your Day 2 (Wednesday) plan in Covent Garden. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Bankside and Borough walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/bankside-borough-walk/",
+        "text": "Starts near your Day 4 (Friday) plan in South Bank. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.084Z",
     "version": 1
   }
 }

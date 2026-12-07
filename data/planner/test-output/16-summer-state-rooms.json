@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Three days in London, 20 to 22 July 2027",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for history and royalty and parks and walks. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for history and royalty and parks and walks. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -45,12 +45,12 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-devonshire",
-            "title": "The Devonshire",
-            "area": "Soho",
-            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
-            "bookAhead": true,
+            "slug": "seabird",
+            "title": "Seabird",
+            "area": "South Bank",
+            "text": "British food in South Bank. Price band £££. Nearest station: Southwark.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-rooftop-bars-london/",
+            "bookAhead": false,
             "checkTimes": true
           },
           {
@@ -104,13 +104,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "blacklock",
-            "title": "Blacklock",
+            "slug": "the-devonshire",
+            "title": "The Devonshire",
             "area": "Soho",
-            "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
-            "bookAhead": false,
-            "checkTimes": true
+            "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Fallow",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-sunday-roast-london/",
+              "area": "Piccadilly",
+              "text": "British food in Piccadilly. Price band £££. Nearest station: Piccadilly Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -165,7 +171,13 @@
             "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Bancone",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Covent Garden",
+              "text": "Italian food in Covent Garden. Price band ££. Nearest station: Charing Cross."
+            }
           },
           {
             "slot": "afternoon",
@@ -210,7 +222,7 @@
       },
       {
         "title": "The Devonshire",
-        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Tuesday 20 July.",
+        "why": "Bookings open every Thursday at 10.30am, for three weeks ahead. Your meal is on Wednesday 21 July.",
         "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/"
       }
     ],
@@ -222,7 +234,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.913Z",
+    "generatedAt": "2026-12-07T09:59:23.699Z",
     "version": 1
   }
 }

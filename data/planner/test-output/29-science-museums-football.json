@@ -24,7 +24,7 @@
   },
   "plan": {
     "title": "Three days in London, 20 to 22 March 2027",
-    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums and sport. Book the sights in the Book now list first.",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for museums and sport. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -59,7 +59,13 @@
             "text": "Chinese food in Highbury. Price band ££. Nearest station: Holloway Road.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-chinese-east-asian-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Zia Lucia",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
+              "area": "Holloway",
+              "text": "Italian food in Holloway. Price band ££. Nearest station: Drayton Park."
+            }
           },
           {
             "slot": "afternoon",
@@ -97,13 +103,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "pizza-pilgrims",
-            "title": "Pizza Pilgrims",
-            "area": "Soho",
-            "text": "Italian food in Soho. Price band ££. Nearest station: Bond Street.",
+            "slug": "crisp-at-the-marlborough",
+            "title": "Crisp Pizza at The Marlborough",
+            "area": "Mayfair",
+            "text": "Pub in Mayfair. Price band ££. Nearest station: Marble Arch.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-pizza-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Cafe Helen",
+              "url": "https://www.londontravelgeek.co.uk/articles/late-night-eating-london/",
+              "area": "Edgware Road",
+              "text": "Middle Eastern food in Edgware Road. Price band ££. Nearest station: Edgware Road."
+            }
           },
           {
             "slot": "afternoon",
@@ -123,31 +135,99 @@
         "date": "2027-03-22",
         "weekday": "Monday",
         "areas": [
-          "Bletchley"
+          "Fulham",
+          "Kensington"
         ],
         "slots": [
           {
             "slot": "morning",
             "kind": "attraction",
-            "slug": "bletchley-park",
-            "title": "Bletchley Park",
-            "area": "Bletchley",
-            "text": "Allow about five hours on site; getting there: London Northwestern runs direct from London Euston to Bletchley, typically about 50 minutes; book ahead; check opening times before you go. This is the whole day.",
-            "url": "https://www.londontravelgeek.co.uk/articles/bletchley-park-day-trip/",
+            "slug": "craven-cottage-stadium-tour",
+            "title": "Craven Cottage stadium tour",
+            "area": "Fulham",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
             "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "stamford-bridge-stadium-tour",
+            "title": "Stamford Bridge stadium tour",
+            "area": "Fulham",
+            "text": "Allow about 90 minutes; book a timed slot; check opening times before you go.",
+            "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "leighton-house",
+            "title": "Leighton House",
+            "area": "Kensington",
+            "text": "A museum in Kensington. Allow about an hour; open 10:00 to 17:30; last entry 16:30.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+            "bookAhead": false,
+            "checkTimes": false
+          },
+          {
+            "slot": "dinner",
+            "kind": "food",
+            "slug": "the-eagle-farringdon",
+            "title": "The Eagle",
+            "area": "Clerkenwell",
+            "text": "Pub in Clerkenwell. Price band ££. Nearest station: Farringdon.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "bookAhead": false,
             "checkTimes": true,
-            "tour": {
-              "title": "Day tours from London: Bletchley",
-              "url": "https://www.getyourguide.com/s/?q=Bletchley%20day%20trip%20from%20London&partner_id=WWP7I0R"
+            "alt": {
+              "title": "Dim Sum & Duck",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-dim-sum-london/",
+              "area": "King's Cross",
+              "text": "Chinese food in King's Cross. Price band ££. Nearest station: London King's Cross."
             }
+          },
+          {
+            "slot": "evening",
+            "kind": "attraction",
+            "slug": "british-library",
+            "title": "The British Library",
+            "area": "King's Cross",
+            "text": "A museum in King's Cross. Free entry; allow about 90 minutes; open 09:30 to 20:00.",
+            "url": "https://www.londontravelgeek.co.uk/articles/things-to-do-alone-london/",
+            "bookAhead": false,
+            "checkTimes": false
           }
-        ]
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "design-museum",
+          "title": "The Design Museum",
+          "area": "Kensington",
+          "text": "instead of Craven Cottage stadium tour. Free entry; allow about two hours; open 10:00 to 17:00.",
+          "url": "https://www.londontravelgeek.co.uk/articles/best-galleries-london/",
+          "bookAhead": false,
+          "checkTimes": false
+        }
       }
     ],
     "bookNow": [
       {
         "title": "Emirates Stadium tour",
         "why": "Entry is by timed ticket. You are there on Saturday 20 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "Craven Cottage stadium tour",
+        "why": "Entry is by timed ticket. You are there on Monday 22 March.",
+        "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
+      },
+      {
+        "title": "Stamford Bridge stadium tour",
+        "why": "Entry is by timed ticket. You are there on Monday 22 March.",
         "url": "https://www.londontravelgeek.co.uk/articles/football-stadium-tours-london/"
       },
       {
@@ -159,11 +239,6 @@
         "title": "Carabao Cup final",
         "why": "Tickets are needed. You are there on Sunday 21 March.",
         "url": "https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/"
-      },
-      {
-        "title": "Bletchley Park",
-        "why": "Booking ahead is recommended. You are there on Monday 22 March.",
-        "url": "https://www.londontravelgeek.co.uk/articles/bletchley-park-day-trip/"
       }
     ],
     "hotels": [],
@@ -174,7 +249,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:23.240Z",
+    "generatedAt": "2026-12-07T09:59:23.969Z",
     "version": 1
   }
 }

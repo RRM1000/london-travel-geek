@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Six days in London, 23 to 28 December 2026",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for free things and family days out. Sights are chosen for children aged 5 to 11. Free and cheap places come first. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for free things and family days out. Sights are chosen for children aged 5 to 11. Free and cheap places come first. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -46,7 +46,13 @@
             "text": "Ice Cream food in South Kensington. Price band £. Nearest station: South Kensington.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-ice-cream-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Bombay Restaurant",
+              "url": "https://www.londontravelgeek.co.uk/articles/all-you-can-eat-london/",
+              "area": "",
+              "text": "Restaurant. Price band ££. Nearest station: Gloucester Road."
+            }
           },
           {
             "slot": "afternoon",
@@ -84,13 +90,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "dishoom",
-            "title": "Dishoom",
-            "area": "Covent Garden",
-            "text": "Indian food in Covent Garden. Lunch set menu: £16 per person (Swift Vitality) (Mon–Fri, 12:00–17:00). Nearest station: Leicester Square.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
+            "slug": "the-fryers-delight",
+            "title": "The Fryer's Delight",
+            "area": "Bloomsbury",
+            "text": "British food in Bloomsbury. Price band £. Nearest station: Holborn.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-fish-and-chips-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Noble Rot",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
+              "area": "Bloomsbury",
+              "text": "British food in Bloomsbury. Price band £££. Nearest station: Russell Square."
+            }
           },
           {
             "slot": "afternoon",
@@ -122,7 +134,7 @@
         "weekday": "Friday",
         "areas": [
           "Battersea",
-          "South Bank"
+          "Kensington"
         ],
         "slots": [
           {
@@ -138,12 +150,12 @@
           },
           {
             "slot": "afternoon",
-            "kind": "walk",
-            "slug": "south-bank-walk",
-            "title": "South Bank walk: Westminster to Tower Bridge",
-            "area": "South Bank",
-            "text": "On foot, about two and a half hours; suits children aged 5 to 11.",
-            "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+            "kind": "attraction",
+            "slug": "kensington-gardens",
+            "title": "Kensington Gardens",
+            "area": "Kensington",
+            "text": "A park in Kensington. Free entry; allow about 90 minutes; suits children aged 5 to 11.",
+            "url": "https://www.londontravelgeek.co.uk/articles/kensington-area-guide/",
             "bookAhead": false,
             "checkTimes": false
           }
@@ -197,13 +209,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "franco-manca",
-            "title": "Franco Manca",
-            "area": "Soho",
-            "text": "Italian food in Soho. Price band £. Nearest station: Oxford Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
+            "slug": "dishoom",
+            "title": "Dishoom",
+            "area": "Covent Garden",
+            "text": "Indian food in Covent Garden. Price band ££. Nearest station: Leicester Square.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-breakfast-brunch-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Franco Manca",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-chain-restaurants-london/",
+              "area": "Soho",
+              "text": "Italian food in Soho. Price band £. Nearest station: Oxford Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -241,13 +259,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "kolamba",
-            "title": "Kolamba",
-            "area": "Soho",
-            "text": "Sri Lankan food in Soho. Price band ££. Nearest station: Oxford Circus.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-sri-lankan-restaurants-london/",
+            "slug": "sale-e-pepe",
+            "title": "Sale e Pepe",
+            "area": "Knightsbridge",
+            "text": "Italian food in Knightsbridge. Weekday prix fixe menu, three courses: £38 for 3 courses (Mon–Fri, 12:00–16:00). Nearest station: Knightsbridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Ishbilia",
+              "url": "http://www.ishbilia.com/",
+              "area": "Knightsbridge",
+              "text": "Middle Eastern food in Knightsbridge. Price band £££. Nearest station: Knightsbridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -304,7 +328,19 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.941Z",
+    "walks": [
+      {
+        "title": "Chelsea and Belgravia blue plaques walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/chelsea-belgravia-plaques-walk/",
+        "text": "Starts near your Day 3 (Friday) plan in Battersea and Kensington. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Soho and Chinatown walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/soho-chinatown-walk/",
+        "text": "Starts near your Day 5 (Sunday) plan in Bloomsbury and Westminster. About three hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:23.725Z",
     "version": 1
   }
 }

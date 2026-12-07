@@ -1,0 +1,269 @@
+{
+  "answers": {
+    "days": 3,
+    "interests": [
+      "history-royalty",
+      "views"
+    ],
+    "subs": {
+      "history-royalty": [
+        "palaces"
+      ],
+      "views": [
+        "free"
+      ]
+    },
+    "loves": [
+      "history-royalty"
+    ],
+    "budget": "treat",
+    "children": "none",
+    "pace": "packed",
+    "firstVisit": true,
+    "stay": {
+      "kind": "unknown"
+    }
+  },
+  "plan": {
+    "title": "Three days in London",
+    "intro": "Three sights and an evening a day, each day built around one or two neighbouring areas, picked for history and royalty and views. Meals lean towards the dearer end. You gave no dates, so check each place's opening days and hours before you go. Book the places in the list below before you travel.",
+    "days": [
+      {
+        "n": 1,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Westminster"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "buckingham-palace-state-rooms",
+            "title": "Buckingham Palace State Rooms",
+            "area": "Westminster",
+            "text": "Allow about two and a half hours; book a timed slot; adults £35; open 8 July to 26 September 2027.",
+            "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Buckingham Palace & Changing of the Guard Experience",
+              "url": "https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "the-ritz-afternoon-tea",
+            "title": "The Ritz",
+            "area": "Piccadilly",
+            "text": "British food in Piccadilly. Price band ££££. Nearest station: Green Park.",
+            "url": "https://www.londontravelgeek.co.uk/articles/mothers-day-london/",
+            "bookAhead": false,
+            "checkTimes": true,
+            "alt": {
+              "title": "Quilon",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-indian-restaurants-london/",
+              "area": "Westminster",
+              "text": "Indian food in Westminster. Price band ££££. Nearest station: St. James's Park."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "westminster-abbey",
+            "title": "Westminster Abbey",
+            "area": "Westminster",
+            "text": "A church in Westminster. Allow about two hours; book ahead; adults £32; closed Sundays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "churchill-war-rooms",
+            "title": "Churchill War Rooms",
+            "area": "Westminster",
+            "text": "A museum in Westminster. Allow about two hours; last entry 17:00; book ahead; adults £34.",
+            "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "the City"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "tower-bridge-exhibition",
+            "title": "Tower Bridge Exhibition",
+            "area": "the City",
+            "text": "Allow about 90 minutes; last entry 17:00; book ahead.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "tour": {
+              "title": "London: Tower Bridge Entry Ticket",
+              "url": "https://www.getyourguide.com/activity/-t439425?partner_id=WWP7I0R"
+            }
+          },
+          {
+            "slot": "lunch",
+            "kind": "food",
+            "slug": "oma",
+            "title": "Oma",
+            "area": "Borough",
+            "text": "Greek food in Borough. Price band ££££. Nearest station: London Bridge.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
+            "bookAhead": true,
+            "checkTimes": true,
+            "alt": {
+              "title": "Sollip",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-fusion-restaurants-london/",
+              "area": "London Bridge",
+              "text": "Korean food in London Bridge. Price band ££££. Nearest station: London Bridge."
+            }
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "tower-of-london",
+            "title": "Tower of London",
+            "area": "the City",
+            "text": "A castle in the City. Allow about three hours; book ahead; adults £38.",
+            "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "st-pauls-cathedral",
+            "title": "St Paul's Cathedral",
+            "area": "the City",
+            "text": "A church in the City. Allow about two hours; book ahead; adults £27; closed Sundays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          }
+        ],
+        "rainSwap": {
+          "slot": "morning",
+          "kind": "attraction",
+          "slug": "sky-garden",
+          "title": "Sky Garden",
+          "area": "the City",
+          "text": "instead of Tower Bridge Exhibition. A viewpoint in the City. Free entry; allow about an hour; book a timed slot.",
+          "url": "https://www.londontravelgeek.co.uk/articles/sky-garden-guide/",
+          "bookAhead": true,
+          "checkTimes": true
+        }
+      },
+      {
+        "n": 3,
+        "date": null,
+        "weekday": null,
+        "areas": [
+          "Hampton Court",
+          "Teddington"
+        ],
+        "slots": [
+          {
+            "slot": "morning",
+            "kind": "attraction",
+            "slug": "hampton-court-palace",
+            "title": "Hampton Court Palace",
+            "area": "Hampton Court",
+            "text": "Allow about five hours; book ahead; adults £33; closed Mondays and Tuesdays.",
+            "url": "https://www.londontravelgeek.co.uk/articles/hampton-court-palace-guide/",
+            "bookAhead": true,
+            "checkTimes": true
+          },
+          {
+            "slot": "afternoon",
+            "kind": "attraction",
+            "slug": "bushy-park",
+            "title": "Bushy Park",
+            "area": "Teddington",
+            "text": "Free entry; allow about two hours.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-places-autumn-leaves-london/",
+            "bookAhead": false,
+            "checkTimes": true
+          }
+        ]
+      }
+    ],
+    "bookNow": [
+      {
+        "title": "Buckingham Palace State Rooms",
+        "why": "Entry is by timed ticket. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/buckingham-palace-changing-of-the-guard-guide/"
+      },
+      {
+        "title": "Westminster Abbey",
+        "why": "Booking ahead is recommended. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/westminster-abbey-guide/"
+      },
+      {
+        "title": "Churchill War Rooms",
+        "why": "Booking ahead is recommended. It is on day 1.",
+        "url": "https://www.londontravelgeek.co.uk/articles/churchill-war-rooms-guide/"
+      },
+      {
+        "title": "Tower Bridge Exhibition",
+        "why": "Booking ahead is recommended. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-bridge-guide/"
+      },
+      {
+        "title": "Tower of London",
+        "why": "Booking ahead is recommended. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/tower-of-london-guide/"
+      },
+      {
+        "title": "St Paul's Cathedral",
+        "why": "Booking ahead is recommended. It is on day 2.",
+        "url": "https://www.londontravelgeek.co.uk/articles/st-pauls-cathedral-guide/"
+      },
+      {
+        "title": "Hampton Court Palace",
+        "why": "Booking ahead is recommended. It is on day 3.",
+        "url": "https://www.londontravelgeek.co.uk/articles/hampton-court-palace-guide/"
+      },
+      {
+        "title": "Oma",
+        "why": "Bookings open 30 days ahead.",
+        "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/"
+      }
+    ],
+    "hotels": [],
+    "tips": [
+      {
+        "title": "If it rains",
+        "text": "Part of your plan is outdoors. Our London in the rain guide lists the areas that work when it is wet, with the theatre, cinema and immersive shows nearby.",
+        "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
+      }
+    ],
+    "walks": [
+      {
+        "title": "South Bank walk: Westminster to Tower Bridge",
+        "url": "https://www.londontravelgeek.co.uk/articles/south-bank-walk/",
+        "text": "Starts near your Day 1 plan in Westminster. About two and a half hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      },
+      {
+        "title": "Harry Potter filming locations walk",
+        "url": "https://www.londontravelgeek.co.uk/articles/harry-potter-filming-locations-walk/",
+        "text": "Starts near your Day 2 plan in the City. About two hours on foot, step by step with a map; swap it in for a sight if you'd rather be outside."
+      }
+    ],
+    "generatedAt": "2026-12-07T09:59:24.286Z",
+    "version": 1
+  }
+}

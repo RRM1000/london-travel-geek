@@ -16,7 +16,7 @@
   },
   "plan": {
     "title": "Seven days in London",
-    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums, art and parks and walks. You gave no dates, so check each place's opening days and hours before you go. Book the sights in the Book now list first.",
+    "intro": "Two sights a day, each day built around one or two neighbouring areas, picked for museums, art and parks and walks. You gave no dates, so check each place's opening days and hours before you go. Book the places in the list below before you travel.",
     "days": [
       {
         "n": 1,
@@ -41,11 +41,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "spaniards-inn",
-            "title": "The Spaniards Inn",
-            "area": "Hampstead",
-            "text": "Pub in Hampstead. Price band ££. Nearest station: Golders Green.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
+            "slug": "the-parakeet",
+            "title": "The Parakeet",
+            "area": "Kentish Town",
+            "text": "Pub in Kentish Town. Price band ££. Nearest station: Kentish Town.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -102,7 +102,13 @@
             "text": "Pub in Soho. Price band ££. Nearest station: Piccadilly Circus.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": true,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Blacklock",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-burgers-london/",
+              "area": "Soho",
+              "text": "British food in Soho. Price band ££. Nearest station: Piccadilly Circus."
+            }
           },
           {
             "slot": "afternoon",
@@ -150,11 +156,11 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-holly-bush",
-            "title": "The Holly Bush",
+            "slug": "spaniards-inn",
+            "title": "The Spaniards Inn",
             "area": "Hampstead",
-            "text": "Pub in Hampstead. Price band ££. Nearest station: Hampstead.",
-            "url": "https://www.londontravelgeek.co.uk/articles/most-beautiful-pubs-london/",
+            "text": "Pub in Hampstead. Price band ££. Nearest station: Golders Green.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-beer-gardens-london/",
             "bookAhead": false,
             "checkTimes": true
           },
@@ -205,13 +211,19 @@
           {
             "slot": "lunch",
             "kind": "food",
-            "slug": "the-pelican",
-            "title": "The Pelican",
-            "area": "Notting Hill",
-            "text": "Pub in Notting Hill. Price band ££. Nearest station: Westbourne Park.",
-            "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+            "slug": "halepi",
+            "title": "Halepi",
+            "area": "Bayswater",
+            "text": "Greek food in Bayswater. Price band ££. Nearest station: Queensway.",
+            "url": "https://www.londontravelgeek.co.uk/articles/best-greek-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Normah's",
+              "url": "http://normahs.co.uk/",
+              "area": "Queensway",
+              "text": "Malaysian food in Queensway. Price band ££. Nearest station: Queensway."
+            }
           },
           {
             "slot": "afternoon",
@@ -265,7 +277,13 @@
             "text": "Pub in Hackney. Price band ££. Nearest station: Hoxton.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "The Knave of Clubs",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-gastropubs-london/",
+              "area": "Shoreditch",
+              "text": "Pub in Shoreditch. Price band ££. Nearest station: Shoreditch High Street."
+            }
           },
           {
             "slot": "afternoon",
@@ -319,7 +337,13 @@
             "text": "British food in Bermondsey. Price band ££. Nearest station: Bermondsey.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-wine-bars-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Legare",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-italian-restaurants-london/",
+              "area": "Shad Thames",
+              "text": "Italian food in Shad Thames. Price band ££. Nearest station: Tower Hill."
+            }
           },
           {
             "slot": "afternoon",
@@ -373,7 +397,13 @@
             "text": "Mexican food in Borough. Price band ££. Nearest station: London Bridge.",
             "url": "https://www.londontravelgeek.co.uk/articles/best-mexican-restaurants-london/",
             "bookAhead": false,
-            "checkTimes": true
+            "checkTimes": true,
+            "alt": {
+              "title": "Mallow",
+              "url": "https://www.londontravelgeek.co.uk/articles/best-vegetarian-vegan-restaurants-london/",
+              "area": "Borough",
+              "text": "British food in Borough. Price band ££. Nearest station: London Bridge."
+            }
           },
           {
             "slot": "afternoon",
@@ -425,7 +455,7 @@
         "url": "https://www.londontravelgeek.co.uk/articles/london-in-the-rain/"
       }
     ],
-    "generatedAt": "2026-12-06T15:02:22.959Z",
+    "generatedAt": "2026-12-07T09:59:23.747Z",
     "version": 1
   }
 }
