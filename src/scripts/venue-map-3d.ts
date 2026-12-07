@@ -23,14 +23,18 @@ interface Unit {
 }
 interface Facility { type: string; name: string; level: string; point: LonLat }
 interface ContextRoad { name?: string; kind: "main" | "street" | "lane" | "pedestrian" | "path" | "towpath"; line: LonLat[]; bridge?: boolean }
-interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park" | "station"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string }
+interface ContextLabel { text: string; kind: "area" | "bridge" | "pointer" | "water" | "park" | "station"; point: LonLat; dir?: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right"; href?: string; /** Metres above the street, for a label on something tall (a chimney top). */ height?: number }
 /** Streets, bridges and railway round the venue, from OpenStreetMap, so a reader can get their bearings. */
 /** A point with a height in metres: [lon, lat, h]. */
 type LonLatH = [number, number, number];
 type Material3D = "slate" | "brick" | "glass";
 /** Buildings and structures drawn in the 3D view only. Heights are metres above the venue's main level. */
 /** colour, material and roof come from OpenStreetMap's building:colour, building:material and roof:colour. */
-interface ContextBuilding { name?: string; polygon: LonLat[]; height: number; base?: number; colour?: string; material?: string; roof?: string }
+interface ContextBuilding { name?: string; polygon: LonLat[]; height: number; base?: number; colour?: string; material?: string; roof?: string; /** Drawn translucent, so the floors and shops inside show through. */ seeThrough?: boolean }
+/** A tall round chimney: a slightly tapering fluted column with a darker cap ring. A lift, when given, is a glass
+ *  shaft rising inside it from `from` to the top and a glass cab standing on the rim up to `top`; the chimney is
+ *  then drawn translucent so the shaft shows. */
+interface Chimney { centre: LonLat; radius: number; height: number; base?: number; colour?: string; lift?: { from: number; top: number } }
 interface ContextSurface { kind: Material3D; strip: [LonLatH[], LonLatH[]] }
 interface ContextTri { kind: Material3D; pts: [LonLatH, LonLatH, LonLatH] }
 /** Vertical walls round a ring; a ring point's third value, when given, is the wall top there. */
@@ -47,7 +51,7 @@ interface VenueContext {
   /** Parks, gardens and grass, drawn flat under the streets on every view. */
   parks?: { kind: "park" | "grass" | "wood"; polygon: LonLat[]; holes?: LonLat[][] }[];
   buildings?: ContextBuilding[]; surfaces?: ContextSurface[]; tris?: ContextTri[]; walls?: ContextWall[]; gasholders?: Gasholder[];
-  wheels?: Wheel[];
+  wheels?: Wheel[]; chimneys?: Chimney[];
 }
 interface VenueData {
   slug: string; name: string; levels: Level[]; outlines: Outline[];
@@ -58,6 +62,12 @@ interface VenueData {
   allName?: string;
   /** Draw buildings with window façades (glass towers, brick, stone) instead of plain blocks. */
   facades?: boolean;
+  /** "all": open on the all-levels (true-height 3D) view instead of the busiest level. */
+  defaultView?: "all";
+  /** Outline of a building drawn see-through: shops inside it stay visible in the true-height view, at their floor's height. */
+  interior3d?: LonLat[];
+  /** Opening view: where it looks, how many metres it takes in, and the bearing it looks from (degrees; 0 = from the south, 180 = from the north). */
+  home?: { centre: LonLat; span?: number; azimuth?: number };
 }
 
 export const CATEGORY_COLOURS: Record<string, string> = {
@@ -388,7 +398,7 @@ export function mountVenueMap(root: HTMLElement) {
     for (const l of ctx.labels ?? []) {
       const ARROWS: Record<string, string> = { up: "\u2191", down: "\u2193", left: "\u2190", right: "\u2192", "up-left": "\u2196", "up-right": "\u2197", "down-left": "\u2199", "down-right": "\u2198" };
       const text = l.kind === "pointer" ? `${ARROWS[l.dir ?? "up"]} ${l.text}` : l.text;
-      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.kind === "area" ? 9 : l.kind === "park" ? 3 : 1, l.href);
+      const o = ctxLabel(text, `vm-ctx--${l.kind}`, l.point, l.height ?? (l.kind === "area" ? 9 : l.kind === "park" ? 3 : 1), l.href);
       ctxReserved.push({ o, half: text.length * (l.kind === "area" ? 4.6 : 3.4) + 12 });
     }
   }
@@ -399,7 +409,7 @@ export function mountVenueMap(root: HTMLElement) {
   massGroup.visible = false;
   scene.add(massGroup, footGroup);
   const spins: { g: THREE.Group; period: number }[] = [];
-  if (ctx && (ctx.buildings?.length || ctx.surfaces?.length || ctx.walls?.length || ctx.gasholders?.length || ctx.wheels?.length)) {
+  if (ctx && (ctx.buildings?.length || ctx.surfaces?.length || ctx.walls?.length || ctx.gasholders?.length || ctx.wheels?.length || ctx.chimneys?.length)) {
     const MAT: Record<Material3D, THREE.Material> = {
       slate: new THREE.MeshStandardMaterial({ color: "#6d737a", roughness: 0.62, metalness: 0.1, side: THREE.FrontSide }),
       brick: new THREE.MeshStandardMaterial({ color: "#b47c5a", roughness: 0.95, side: THREE.DoubleSide }),
@@ -562,9 +572,10 @@ export function mountVenueMap(root: HTMLElement) {
       pm.dispose();
       const BAY = { glass: 3, brick: 3.2, stone: 3.4 }, FLOOR = { glass: 4, brick: 3.4, stone: 3.6 };
       type Kind = keyof typeof BAY;
-      const walls = new Map<Kind, { pos: number[]; uv: number[]; col: number[] }>();
+      const walls = new Map<string, { kind: Kind; see: boolean; pos: number[]; uv: number[]; col: number[] }>();
       const roofs: THREE.BufferGeometry[] = [];
       const roofCols: number[] = [];
+      const seeRoofs: THREE.BufferGeometry[] = [];
       const white = new THREE.Color("#ffffff");
       const tint = (css: string | undefined, k: Kind) => {
         if (!css) return white;
@@ -575,8 +586,9 @@ export function mountVenueMap(root: HTMLElement) {
         const mat = (b.material ?? "").toLowerCase();
         // A stated stone or concrete wins over height, so Tower Bridge is not drawn as an office tower.
         const kind: Kind = mat.includes("brick") ? "brick" : /stone|granite|concrete|masonry|plaster/.test(mat) ? "stone" : mat.includes("glass") || mat.includes("metal") || mat.includes("steel") || b.height >= 40 ? "glass" : "stone";
-        if (!walls.has(kind)) walls.set(kind, { pos: [], uv: [], col: [] });
-        const w = walls.get(kind)!;
+        const wkey = kind + (b.seeThrough ? "|see" : "");
+        if (!walls.has(wkey)) walls.set(wkey, { kind, see: !!b.seeThrough, pos: [], uv: [], col: [] });
+        const w = walls.get(wkey)!;
         const col = tint(kind === "brick" ? undefined : b.colour, kind);
         const pts = b.polygon.map(proj);
         if (pts.length > 2 && pts[0].distanceTo(pts[pts.length - 1]) < 0.01) pts.pop();
@@ -603,11 +615,12 @@ export function mountVenueMap(root: HTMLElement) {
         const roof = slab(b.polygon, 0.01);
         roof.translate(0, y1 - 0.01, 0);
         const rg = strip(roof.toNonIndexed());
+        if (b.seeThrough) { seeRoofs.push(rg); continue; }
         const rc = new THREE.Color(b.roof ? b.roof : kind === "brick" ? "#6f6a66" : "#a7abae");
         for (let i = 0; i < rg.getAttribute("position").count; i++) roofCols.push(rc.r, rc.g, rc.b);
         roofs.push(rg);
       }
-      for (const [kind, w] of walls) {
+      for (const { kind, see, ...w } of walls.values()) {
         const g = new THREE.BufferGeometry();
         g.setAttribute("position", new THREE.Float32BufferAttribute(w.pos, 3));
         g.setAttribute("uv", new THREE.Float32BufferAttribute(w.uv, 2));
@@ -616,9 +629,19 @@ export function mountVenueMap(root: HTMLElement) {
         const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({
           map: facadeTexture(kind), vertexColors: true,
           roughness: kind === "glass" ? 0.22 : 0.9, metalness: kind === "glass" ? 0.45 : 0,
-          ...(kind === "glass" ? { envMap: env, envMapIntensity: 0.9 } : {}), side: THREE.FrontSide,
+          ...(kind === "glass" ? { envMap: env, envMapIntensity: 0.9 } : {}), side: see ? THREE.DoubleSide : THREE.FrontSide,
+          ...(see ? { transparent: true, opacity: 0.45, depthWrite: false } : {}),
         }));
-        m.castShadow = m.receiveShadow = true;
+        m.castShadow = !see;
+        m.receiveShadow = true;
+        if (see) m.renderOrder = 8;
+        massGroup.add(m);
+      }
+      // See-through roofs: a faint tinted plane, so the floors below read through it.
+      if (seeRoofs.length) {
+        const m = new THREE.Mesh(mergeGeometries(seeRoofs), new THREE.MeshStandardMaterial({ color: "#7a5a48", roughness: 0.9, transparent: true, opacity: 0.18, depthWrite: false, side: THREE.DoubleSide }));
+        m.geometry.computeVertexNormals();
+        m.renderOrder = 8;
         massGroup.add(m);
       }
       if (roofs.length) {
@@ -700,6 +723,63 @@ export function mountVenueMap(root: HTMLElement) {
     }
   }
 
+  // Chimneys: white fluted columns tapering slightly, with a darker ring under the rim.
+  if (ctx?.chimneys?.length) {
+    const cv = document.createElement("canvas");
+    cv.width = 256; cv.height = 8;
+    const c2 = cv.getContext("2d")!;
+    for (let x = 0; x < 256; x++) {
+      // One flute per 16 px: a shaded hollow between two lit ridges.
+      const k = Math.cos(((x % 16) / 16) * Math.PI * 2);
+      const l = 86 + k * 7;
+      c2.fillStyle = `hsl(40, 12%, ${l}%)`;
+      c2.fillRect(x, 0, 1, 8);
+    }
+    const tex = new THREE.CanvasTexture(cv);
+    tex.wrapS = THREE.RepeatWrapping;
+    tex.repeat.set(2, 1);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    for (const ch of ctx.chimneys) {
+      const c = proj(ch.centre), base = ch.base ?? 0, h = ch.height - base;
+      const lift = ch.lift;
+      const body = new THREE.Mesh(
+        new THREE.CylinderGeometry(ch.radius * 0.9, ch.radius, h, 48, 1, true),
+        new THREE.MeshStandardMaterial({
+          map: tex, color: ch.colour ?? "#ffffff", roughness: 0.7, side: THREE.DoubleSide,
+          ...(lift ? { transparent: true, opacity: 0.5, depthWrite: false } : {}),
+        }),
+      );
+      body.position.set(c.x, base + h / 2, c.y);
+      body.castShadow = !lift;
+      if (lift) body.renderOrder = 9;
+      // A darker band just under the rim, and the rim itself.
+      const capR = ch.radius * 0.9;
+      const band = new THREE.Mesh(new THREE.CylinderGeometry(capR + 0.15, capR + 0.15, 2.2, 48, 1, true), new THREE.MeshStandardMaterial({ color: "#8d8780", roughness: 0.8, side: THREE.DoubleSide }));
+      band.position.set(c.x, ch.height - 2.6, c.y);
+      const rim = new THREE.Mesh(new THREE.TorusGeometry(capR, 0.35, 6, 48), new THREE.MeshStandardMaterial({ color: "#6f6a64", roughness: 0.8 }));
+      rim.rotation.x = Math.PI / 2;
+      rim.position.set(c.x, ch.height, c.y);
+      massGroup.add(body, band, rim);
+      if (lift) {
+        const glass = new THREE.MeshStandardMaterial({ color: "#bfe1f0", roughness: 0.1, metalness: 0.3, transparent: true, opacity: 0.75 });
+        const shaft = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, ch.height - lift.from, 16), new THREE.MeshStandardMaterial({ color: "#3d4954", roughness: 0.5, metalness: 0.4 }));
+        shaft.position.set(c.x, lift.from + (ch.height - lift.from) / 2, c.y);
+        const cabH = Math.max(2.5, lift.top - ch.height);
+        const cab = new THREE.Mesh(new THREE.CylinderGeometry(capR * 0.55, capR * 0.55, cabH, 32), glass);
+        cab.position.set(c.x, lift.top - cabH / 2, c.y);
+        const roof = new THREE.Mesh(new THREE.CylinderGeometry(capR * 0.6, capR * 0.6, 0.4, 32), new THREE.MeshStandardMaterial({ color: "#e9ecee", roughness: 0.35, metalness: 0.6 }));
+        roof.position.set(c.x, lift.top + 0.2, c.y);
+        shaft.castShadow = cab.castShadow = true;
+        massGroup.add(shaft, cab, roof);
+      }
+      // On a single level: the chimney seen from above, a ring.
+      const ring = new THREE.RingGeometry(ch.radius * 0.75, ch.radius, 40);
+      ring.rotateX(-Math.PI / 2);
+      ring.translate(c.x, -0.85, c.y);
+      footGroup.add(new THREE.Mesh(ring, new THREE.MeshBasicMaterial({ color: "#b9b3aa", side: THREE.DoubleSide })));
+    }
+  }
+
   // Observation wheels: rim, cables, capsules and hub turning on an A-frame.
   for (const w of ctx?.wheels ?? []) {
     const pa = proj(w.a), pb = proj(w.b), pl = proj(w.land);
@@ -756,8 +836,19 @@ export function mountVenueMap(root: HTMLElement) {
   // ---- units ----
   interface UnitRec {
     unit: Unit; slug: string; mesh: THREE.Mesh; top: THREE.MeshStandardMaterial; side: THREE.MeshStandardMaterial;
-    edges: THREE.LineSegments; base: string; label: CSS2DObject; centre: THREE.Vector3; height: number; area: number;
+    edges: THREE.LineSegments; base: string; label: CSS2DObject; centre: THREE.Vector3; height: number; area: number; inside: boolean;
   }
+  // Shops inside a see-through building (interior3d) stay on show in the true-height view.
+  const interior = data.interior3d?.map(proj) ?? null;
+  const inInterior = (p: THREE.Vector2) => {
+    if (!interior) return false;
+    let c = false;
+    for (let i = 0, j = interior.length - 1; i < interior.length; j = i++) {
+      const a = interior[i], b = interior[j];
+      if (a.y > p.y !== b.y > p.y && p.x < ((b.x - a.x) * (p.y - a.y)) / (b.y - a.y) + a.x) c = !c;
+    }
+    return c;
+  };
   const unitRecs: UnitRec[] = [];
   const meshToRec = new Map<THREE.Object3D, UnitRec>();
   const slugSeen = new Map<string, number>();
@@ -814,7 +905,7 @@ export function mountVenueMap(root: HTMLElement) {
     const n = (slugSeen.get(slug) ?? 0) + 1;
     slugSeen.set(slug, n);
     if (n > 1) slug = `${slug}-${slugify(u.level)}`;
-    const rec: UnitRec = { unit: u, slug, mesh, top, side, edges, base, label, centre: new THREE.Vector3(centre.x, 0, centre.y), height, area };
+    const rec: UnitRec = { unit: u, slug, mesh, top, side, edges, base, label, centre: new THREE.Vector3(centre.x, 0, centre.y), height, area, inside: inInterior(centre) };
     unitRecs.push(rec);
     meshToRec.set(mesh, rec);
   }
@@ -860,9 +951,11 @@ export function mountVenueMap(root: HTMLElement) {
   const box = new THREE.Box3();
   for (const r of unitRecs) if (stackIndex.has(r.unit.level)) box.expandByObject(r.mesh);
   if (box.isEmpty()) box.setFromCenterAndSize(new THREE.Vector3(), new THREE.Vector3(100, 10, 100));
-  const centre0 = box.getCenter(new THREE.Vector3()).setY(0);
+  // A map can name where its opening view looks (home.centre) and how much it takes in (home.span, metres).
+  const homeAt = data.home ? proj(data.home.centre) : null;
+  const centre0 = homeAt ? new THREE.Vector3(homeAt.x, 0, homeAt.y) : box.getCenter(new THREE.Vector3()).setY(0);
   const size = box.getSize(new THREE.Vector3());
-  const span = Math.max(size.x, size.z, 60);
+  const span = data.home?.span ?? Math.max(size.x, size.z, 60);
   controls.minDistance = 12;
   controls.maxDistance = span * 3;
   sun.position.set(centre0.x - span * 0.4, span * 0.9, centre0.z + span * 0.25);
@@ -888,14 +981,17 @@ export function mountVenueMap(root: HTMLElement) {
     return fit * (activeLevel === "all" ? 0.75 : 0.62) * (camera.aspect < 1 ? 1.3 : 1);
   };
   const levelY = () => (activeLevel === "all" && !realStack ? (stacked.length - 1) * LEVEL_GAP * 0.4 : 0);
-  const home = (dur?: number) => flyTo(centre0.clone().setY(levelY()), fitDistance(), 0, dur);
+  const homeAz = ((data.home?.azimuth ?? 0) * Math.PI) / 180;
+  const home = (dur?: number) => flyTo(centre0.clone().setY(levelY()), fitDistance(), homeAz, dur);
   controls.addEventListener("start", () => { anim = null; hideHint(); });
 
   // ---- state ----
   // Open on the level with the most units; the stacked view hides lower floors under upper ones.
   const unitCount = (id: string) => data.units.filter((u) => u.level === id).length;
   const mainLevel = stacked.length > 1 ? [...stacked].sort((a, b) => unitCount(b.id) - unitCount(a.id))[0].id : stacked[0]?.id ?? "all";
-  let activeLevel: string = mainLevel;
+  // A map can open on its true-height 3D view instead (defaultView "all").
+  const startLevel = data.defaultView === "all" && (stacked.length > 1 || realStack) ? "all" : mainLevel;
+  let activeLevel: string = startLevel;
   const activeCats = new Set<string>();
   const amenitiesOn = new Set(AMENITIES.filter((a) => a.on).flatMap((a) => a.types));
   let selected: UnitRec | null = null;
@@ -934,7 +1030,7 @@ export function mountVenueMap(root: HTMLElement) {
       r.top.emissiveIntensity = isSel ? 0.25 : 0;
       r.edges.visible = on;
       // The true-height view shows buildings from outside; a shop appears only when chosen.
-      r.mesh.visible = !(realStack && activeLevel === "all") || isSel;
+      r.mesh.visible = !(realStack && activeLevel === "all") || isSel || r.inside;
       r.mesh.castShadow = on;
       r.mesh.scale.y = isSel ? 1.3 : 1;
       r.label.position.y = r.height * r.mesh.scale.y + 1.2;
@@ -943,7 +1039,8 @@ export function mountVenueMap(root: HTMLElement) {
     for (const fr of facRecs) {
       const always = !AMENITIES.some((a) => a.types.includes(fr.f.type));
       fr.obj.visible = levelShown(fr.f.level) && (always || amenitiesOn.has(fr.f.type) || fr === selectedFac)
-        && (activeLevel !== "all" || ["entrance", "station", "toilets"].includes(fr.f.type))
+        // With a see-through building (interior3d) toilets on three floors would stack up in the 3D view; they show per level.
+        && (activeLevel !== "all" || ["entrance", "station", ...(data.interior3d ? [] : ["toilets"])].includes(fr.f.type))
         && !(realStack && activeLevel === "all" && streetLevel && fr.f.type === "station" && fr.f.level !== streetLevel);
       fr.el.classList.toggle("is-selected", fr === selectedFac);
     }
@@ -1358,7 +1455,7 @@ export function mountVenueMap(root: HTMLElement) {
       }
       case "reset":
         select(null); search.value = ""; root.classList.remove("has-query");
-        setLevel(mainLevel, false); home();
+        setLevel(startLevel, false); home();
         break;
       case "fullscreen":
         if (document.fullscreenElement) document.exitFullscreen(); else root.requestFullscreen?.();
@@ -1477,7 +1574,7 @@ export function mountVenueMap(root: HTMLElement) {
   resize();
   {
     // Start wide and swoop in.
-    const offset = new THREE.Vector3().setFromSphericalCoords(fitDistance() * 1.5, TILT, -0.5);
+    const offset = new THREE.Vector3().setFromSphericalCoords(fitDistance() * 1.5, TILT, homeAz - 0.5);
     camera.position.copy(centre0).add(offset);
     controls.target.copy(centre0);
     controls.update();
