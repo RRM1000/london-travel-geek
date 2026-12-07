@@ -38,7 +38,7 @@ faq:
   - q: "What is the nearest tube to Battersea Power Station?"
     a: "Battersea Power Station station on the Northern line, which opened in September 2021. Take a train on the Charing Cross branch; it runs via Nine Elms. Battersea Park rail station is a ten-minute walk, and Uber Boat by Thames Clippers stops at Battersea Power Station Pier."
   - q: "How far is Battersea Park from Battersea Power Station?"
-    a: "About fifteen minutes on foot, west along the riverside past Chelsea Bridge."
+    a: "About ten minutes on foot, west to the park's corner at Queen's Circus by Chelsea Bridge."
 ---
 
 > 💡 **The Short Version:**
@@ -47,7 +47,7 @@ faq:
 > - **Explore it in 3D:** the [3D map below](#explore-it-in-3d) shows the building, the chimneys and the lift.
 > - **This winter:** the Glide ice rink on the riverbank until 3 January 2027, Santa's Workshop until 24 December, and Christmas huts in Malaysia Square until 3 January.
 > - **Getting there:** Battersea Power Station station on the Northern line (Charing Cross branch), or the river bus to Battersea Power Station Pier.
-> - **Next door:** Arches Lane under the railway, the Circus West Village riverside, and Battersea Park fifteen minutes' walk west.
+> - **Next door:** Arches Lane under the railway, the Circus West Village riverside, and Battersea Park about ten minutes' walk west.
 
 > ⚠️ **The Chimney Lift is closed on Christmas Day, and on 11, 12, 18 and 19 January 2027.** It closes at 16:30 on 24 and 31 December. There is no cloakroom, so bags bigger than 32 x 15 x 45 cm stay behind.
 
@@ -168,7 +168,7 @@ The Power Station lists more than 50 places to eat and drink. These are the ones
 
 **Power Station Park** is the lawn between the north entrance and the river, with deckchairs in summer. **Malaysia Square** is outside the south entrance, where the Christmas tree stands, and **Electric Boulevard** runs south from it to the tube station.
 
-**Battersea Park** is fifteen minutes' walk west, along the river and past Chelsea Bridge: 200 acres with a boating lake, a small children's zoo and the Peace Pagoda on the riverside. Our [Battersea area guide](/articles/battersea-area-guide/) covers the park and the rest of the neighbourhood.
+**Battersea Park** is about ten minutes' walk west, to its corner at Queen's Circus by Chelsea Bridge: 200 acres with a boating lake, a small children's zoo and the Peace Pagoda on the riverside. Our [Battersea area guide](/articles/battersea-area-guide/) covers the park and the rest of the neighbourhood.
 
 ![The boating lake in Battersea Park, with trees reflected in the water](../../assets/articles/battersea-power-station/battersea-park-boating-lake.jpg)
 
