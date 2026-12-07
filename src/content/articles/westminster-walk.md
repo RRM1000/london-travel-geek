@@ -33,7 +33,7 @@ faq:
 
 Much of Westminster is free if you walk through the right doors: the Supreme Court opposite Parliament, the public galleries of the House of Commons, a bridge in St James's Park with views of both Buckingham Palace and Whitehall's turrets, and Horse Guards Parade, which you can stand on.
 
-It runs **Westminster Bridge to Trafalgar Square**, west through the park to Buckingham Palace and back east along The Mall. About **4km, two to three hours** with stops, flat the whole way. Nine of the eleven stops cost nothing.
+It runs **Westminster Bridge to Trafalgar Square**, west through the park to Buckingham Palace and back east along The Mall. About **4km, two to three hours** with stops, flat the whole way. Nine of the eleven stops cost nothing. The [London Eye](/articles/london-eye-guide/) is across the bridge from the start.
 
 Downing Street and The Mall are ranked in our [best streets in London](/articles/best-streets-london/).
 

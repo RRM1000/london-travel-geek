@@ -203,7 +203,7 @@ To watch the match, the Greenwood at 170 Victoria Street has more than 30 screen
 
 **By Tube.** **Westminster** station sits directly beneath the bridge on the Jubilee, District and Circle lines. **St James's Park** is better for Buckingham Palace and the park. **Charing Cross** puts you at Trafalgar Square, at the top of Whitehall.
 
-**Best exit.** From Westminster station, take **Exit 4** and you emerge at the foot of the Elizabeth Tower. **Exit 1** puts you on the bridge for the walk to the London Eye.
+**Best exit.** From Westminster station, take **Exit 4** and you emerge at the foot of the Elizabeth Tower. **Exit 1** puts you on the bridge for the walk to the London Eye; our [London Eye guide](/articles/london-eye-guide/) has the quietest times and the tickets.
 
 **By river.** Westminster Pier is right by the bridge, with Uber Boat services east to Tower Bridge and Greenwich. Often more pleasant than the Tube — see the [river boats guide](/articles/how-to-use-london-river-boats/).
 
