@@ -49,6 +49,8 @@ heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offerin
 
 ## When Black Friday starts and ends
 
+The next sale is Boxing Day: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours on 26 December and the January sales.
+
 **Many shops start their Black Friday sales earlier in November.** Oxford Street's [Black Friday guide](https://www.oxfordstreet.co.uk/whats-happening/how-to-shop-black-friday-like-a-pro/) says shoppers can find deals there for most of November, and that some retailers cut prices further for Black Friday and Cyber Monday. Its [itinerary for the day](https://www.oxfordstreet.co.uk/whats-happening/plan-your-black-friday-on-oxford-street/) describes it as a whole weekend that ends on Cyber Monday, which is **30 November**. It also notes that John Lewis and Currys price-match other retailers on the same item.
 
 Covent Garden's shops run on a Thursday schedule: its [Festive Thursdays](https://www.coventgarden.london/experience/christmas-in-covent-garden/festive-thursdays) run every Thursday from 12 November to 24 December.

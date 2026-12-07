@@ -1,0 +1,155 @@
+---
+title: "Boxing Day Sales in London 2026: Opening Hours, the January Sales and Getting There"
+seoTitle: "Boxing Day Sales London 2026: Hours, Shops & Trains"
+description: "Boxing Day is Saturday 26 December 2026. Westfield and Bicester Village open at 8am, Selfridges at 9am, and John Lewis stays shut. The opening hours, the January sales, Bicester Village's Extraordinary Sale, and what runs on the Tube and trains that day."
+publishedAt: 2026-12-07
+updatedAt: 2026-12-07
+reviewBy: 2026-12-27
+sites:
+  - london
+canonicalSite: london
+category: "Things to do"
+tags:
+  - Boxing Day
+  - January sales
+  - shopping
+  - sales
+  - Oxford Street
+  - Bicester Village
+  - Christmas
+  - money saving
+draft: false
+faq:
+  - q: "When is Boxing Day 2026?"
+    a: "Saturday 26 December 2026. Because it falls on a Saturday, the bank holiday moves to Monday 28 December, so most shops keep longer weekday hours that Monday too."
+  - q: "What time do the shops open on Boxing Day in London?"
+    a: "Westfield London and Westfield Stratford City open at 8am and close at 10pm, as does Primark Marble Arch. Bicester Village opens at 8am, Selfridges and London Designer Outlet at 9am, and Liberty, Brent Cross and Battersea Power Station at 10am."
+  - q: "Is John Lewis open on Boxing Day?"
+    a: "No. John Lewis on Oxford Street is closed on 25 and 26 December and on New Year's Day. It reopens on Sunday 27 December from 11.30am to 6pm, and runs 10am to 9pm on Monday 28 December."
+  - q: "Does the Tube run on Boxing Day?"
+    a: "Yes, on a revised Sunday timetable, and buses run as normal. The Elizabeth line and the Liberty, Lioness, Weaver and Suffragette lines of the Overground have no service at all on 26 December, and there is no Night Tube that night."
+  - q: "Do trains run on Boxing Day?"
+    a: "Mostly not. National Rail says most operators run no service on 26 December. Only Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express run a limited one. Chiltern's covers Marylebone to Wembley Stadium and Bicester Village."
+  - q: "When does the Bicester Village sale start?"
+    a: "Its Extraordinary Sale runs from 10 December 2026 to 17 January 2027, with up to 60% off the original retail price on selected lines in the boutiques taking part. The Village opens 8am to 9pm on Boxing Day."
+  - q: "Can I get the VAT back on sale shopping in London?"
+    a: "No. The VAT refund for visitors ended in Great Britain on 1 January 2021. The one tax-free route is a shop shipping your purchase to an address outside the UK, which Selfridges, Harrods and some Bicester Village boutiques do."
+heroImage: "../../assets/articles/boxing-day-sales-london/selfridges-oxford-street-sale-signs-boxing-day-2017.jpg"
+heroImageAlt: "Selfridges on Oxford Street at night, with red SALE panels in its ground-floor windows framed by curtains of fairy lights"
+heroImageCredit: "Anthony O'Neil"
+heroImageSource: "https://commons.wikimedia.org/wiki/File:Christmas_at_Selfridge's_-_geograph.org.uk_-_5658527.jpg"
+heroImageLicense: "CC BY-SA 2.0"
+heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
+---
+
+> 💡 **The Short Version:** **Boxing Day is Saturday 26 December 2026**, and the bank holiday moves to **Monday 28 December**. The earliest doors are **Westfield London, Westfield Stratford City and Bicester Village at 8am**, then **Selfridges at 9am**; **[John Lewis on Oxford Street is closed](#opening-hours-on-boxing-day-and-new-years-day)**. Many sales are already on: **[Bicester Village's Extraordinary Sale](#when-the-sales-start)** runs from 10 December to 17 January with up to 60% off. **[The Tube runs a Sunday service but the Elizabeth line does not run at all](#getting-there-on-boxing-day)**, and most National Rail trains are off, so a day out from outside London needs planning.
+
+*Hours, dates and offers as listed by the shops, TfL and the train operators on 7 December 2026.*
+
+> ⚠️ **No Elizabeth line, and almost no National Rail, on Saturday 26 December.** The Tube runs a Sunday timetable, but trains into London from most of England do not run at all. Chiltern runs a limited service from Marylebone to Wembley and Bicester Village. Details are [below](#getting-there-on-boxing-day).
+
+## When the sales start
+
+**There is no single start date.** Most shops cut prices in stages from early December, and the deepest cuts land on Boxing Day and run into January. What is published so far:
+
+- **[Bicester Village's Extraordinary Sale](https://www.thebicestercollection.com/bicester-village/en/offers/the-extraordinary-sale/)** runs from **10 December 2026 to 17 January 2027**, with up to 60% off the original retail price on selected lines in the boutiques taking part. Members scan their membership code at the till.
+- **[Harvey Nichols' online sale](https://www.harveynichols.com/sale/)** is already on, with up to 50% off.
+- **[Selfridges](https://www.selfridges.com/GB/en/cat/sale/)** is already running brand-by-brand reductions online, such as up to 40% off Zadig & Voltaire.
+- **Tommy Hilfiger at [London Designer Outlet](https://www.londondesigneroutlet.com/)** takes up to 60% off from 3 to 31 December, and Puma up to 50% off its outlet prices.
+- **Harrods** took up to 60% off selected lines in its 2025 winter sale.
+
+Black Friday's offers ended on 30 November; our [Black Friday guide](/articles/black-friday-london/) covers that sale.
+
+## Opening hours on Boxing Day and New Year's Day
+
+Every place in the table is closed on Christmas Day.
+
+| Shop or centre | 24 Dec | 26 Dec | 27 Dec | 1 Jan |
+|---|---|---|---|---|
+| [Selfridges](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) | 9am–5.30pm | **9am–10pm** | 11.30am–6pm | 10am–9pm |
+| [John Lewis, Oxford Street](https://www.johnlewis.com/our-shops/oxford-street) | 10am–6pm | **Closed** | 11.30am–6pm | Closed |
+| [Liberty](https://www.libertylondon.com/uk/sale/) | 9am–5pm | **10am–8pm** | 11.30am–6pm | 11am–8pm |
+| [Westfield London](https://www.westfield.com/en/united-kingdom/london/news/christmas-and-new-year-opening-hours/139594) | 10am–6pm | **8am–10pm** | 12pm–6pm | 12pm–9pm |
+| [Westfield Stratford City](https://www.westfield.com/en/united-kingdom/stratfordcity/news/christmas-and-new-year-opening-hours/139595) | 10am–6pm | **8am–10pm** | 12pm–6pm | 12pm–9pm |
+| [Brent Cross](https://www.brentcross.co.uk/opening-hours) | 10am–6pm | **10am–8pm** | 11am–6pm | 12pm–6pm |
+| [Bicester Village](https://www.thebicestercollection.com/bicester-village/en/visit/christmas) | 9am–5pm | **8am–9pm** | 9am–8pm | 10am–8pm |
+| [London Designer Outlet](https://www.londondesigneroutlet.com/opening-times/) | 10am–4pm | **9am–9pm** | 10am–7pm | 11am–8pm |
+
+**On Monday 28 December**, the bank holiday, Selfridges opens 9am to 10pm, John Lewis and both Westfields 10am to 9pm, Bicester Village 8am to 9pm and London Designer Outlet 10am to 8pm.
+
+**The rest of Oxford Street** is in [Oxford Street's festive hours guide](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/), which lists each store. On Boxing Day, Primark Marble Arch and Mango open 8am to 10pm, Uniqlo 10am to 9pm and Abercrombie & Fitch 9am to 10pm. IKEA at Tottenham Court Road is closed, as is John Lewis. **Harrods** publishes its Christmas hours on its [plan your visit page](https://www.harrods.com/en-gb/c/plan-your-visit).
+
+## Where to shop
+
+### Oxford Street
+
+![Oxford Street on a wet December night under strings of white Christmas lights, with a sale sign in a shop window on the right](../../assets/articles/boxing-day-sales-london/oxford-street-night-sale-window-december-2015.jpg)
+
+*Oxford Street at Christmas. Photo: [Anthony O'Neil](https://commons.wikimedia.org/wiki/File:Christmas_Decorations_-_geograph.org.uk_-_4780275.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
+**The traffic-free stretch between Orchard Street and Great Portland Street** puts Selfridges, Primark Marble Arch and most of the big flagships on one walk. **Selfridges opens at 9am** and stays open to 10pm, the latest of the department stores. John Lewis, at the Oxford Circus end, is shut all day. Our [Oxford Street guide](/articles/oxford-street-guide/) covers the stretch, the department stores and the streets off it.
+
+### Regent Street, Liberty and Covent Garden
+
+**Liberty, on Great Marlborough Street, opens 10am to 8pm on Boxing Day** and 11am to 8pm on New Year's Day. Regent Street, Carnaby and Covent Garden set hours shop by shop, so check the one you want. Covent Garden's Piazza has its snowfall on the hour from noon to 9pm until 31 December.
+
+### Knightsbridge
+
+![Harrods in Knightsbridge at dusk, its terracotta facade and dome outlined in thousands of lights](../../assets/articles/boxing-day-sales-london/harrods-knightsbridge-lit-at-dusk-january-2018.jpg)
+
+*Harrods at dusk. Photo: [Photo2023](https://commons.wikimedia.org/wiki/File:Harrods_2018.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+**Harrods and Harvey Nichols** are five minutes' walk apart on Brompton Road, both by Knightsbridge station on the Piccadilly line. Harrods' winter sale took up to 60% off selected lines in 2025; Harvey Nichols' online sale is already at up to 50%.
+
+### Westfield London and Westfield Stratford City
+
+**Both open 8am to 10pm on Boxing Day**, the longest day of any London centre. **Westfield London** is at White City, on the Central line; the Central line is closed west of White City that day, but White City itself is served, and Wood Lane on the Hammersmith & City and Circle lines is open. **Westfield Stratford City** is next to Stratford station, served by the Jubilee and Central lines and the DLR on Boxing Day; the Elizabeth line and Overground there do not run.
+
+### Battersea Power Station and Brent Cross
+
+**Battersea Power Station** opens 10am to 9pm on Boxing Day and 10am to 8pm on New Year's Day, with its own tube station on the Northern line. Our [Battersea Power Station guide](/articles/battersea-power-station-guide/) covers its shops, restaurants and the Chimney Lift. **Brent Cross**, in north-west London, opens 10am to 8pm.
+
+### Bicester Village and the outlets
+
+**Bicester Village opens 8am to 9pm on Boxing Day**, with its Extraordinary Sale on. **Chiltern runs a limited service from London Marylebone** that day, from about 8am to 9pm. The last train from Marylebone to Bicester Village is the 19:20, and the last back are the 20:29 and a non-stop 21:06 ([Chiltern](https://www.chilternrailways.co.uk/26th-december-2026)). Oyster and contactless are not valid on that line, so buy a ticket. Our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the trip on a normal day.
+
+**London Designer Outlet** at Wembley Park opens 9am to 9pm, reached by the Jubilee and Metropolitan lines to Wembley Park, or Chiltern to Wembley Stadium. **Outlet Shopping at The O2** is at North Greenwich on the Jubilee line; our [shopping guide](/articles/shopping-in-london/) compares the two.
+
+## Getting there on Boxing Day
+
+**The Tube, DLR and trams run on a revised Sunday timetable on 26 December, and buses run.** There is no Night Tube on Christmas Eve or Boxing Day. On 26 December ([TfL](https://tfl.gov.uk/christmas-travel)):
+
+- **No service at all:** the Elizabeth line, and the Liberty, Lioness, Weaver and Suffragette lines of the Overground.
+- **Part closed:** the Central line west of White City to Ealing Broadway and Northolt; the Mildmay line between Willesden Junction and Richmond; the Windrush line south of Surrey Quays and between Sydenham and Crystal Palace.
+- **Closed 26 to 28 December:** the Waterloo & City line.
+
+**National Rail runs almost nothing in England on Boxing Day.** Its [Christmas page](https://www.nationalrail.co.uk/travel-information/christmas/) lists a limited service only from Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express. Trains return on Sunday 27 December, but with major engineering work:
+
+- **London Paddington:** no Elizabeth line or trains to Reading and Heathrow from 27 to 30 December, and disruption to the west of England and South Wales until 3 January.
+- **London Liverpool Street to Shenfield:** no Greater Anglia trains from 27 December to 3 January.
+- **London Waterloo:** a reduced timetable on 27 and 28 December.
+
+Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the full Christmas rail closures, and the [transport guide](/articles/getting-around-london-transport-guide/) covers the usual routes.
+
+> ⚠️ **Tube drivers strike for 24 hours from noon on Thursday 17 December and from noon on Saturday 19 December, and again from noon on Monday 4 and Wednesday 6 January** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Each strike ends at noon the next day. Check TfL Go before you leave.
+
+## Tax-free shopping
+
+**Visitors cannot claim the 20% VAT back on shopping in London**; the refund ended in Great Britain on 1 January 2021. The sale price is therefore the only saving, unless the shop ships your purchase abroad. Selfridges and Harrods do that at the till, as do some Bicester Village boutiques. Our [tax-free shopping guide](/articles/tax-free-shopping-london/) has the shipping costs and what your home country will charge on arrival.
+
+<div data-stay-strip></div>
+
+## Staying over
+
+**With no Elizabeth line and almost no trains on Boxing Day**, a night in central London on 25 or 26 December saves the journey in. Our area guides carry the hotel links: [Soho and the West End](/articles/where-to-stay-soho-west-end/) for Oxford Street, Regent Street and Covent Garden on foot, [Marylebone](/articles/where-to-stay-marylebone/) for Selfridges and the Chiltern trains, [South Kensington](/articles/where-to-stay-south-kensington/) for Knightsbridge and Harrods, and [budget hotels](/articles/best-budget-hotels-london/) for the cheaper end.
+
+---
+
+## Continue planning your London trip
+
+- 🏷️ **[All London deals](/articles/london-deals/)**: food, theatre, days out, gyms and spas, with the offers ending soonest at the top
+- 🛍️ **[Shopping in London](/articles/shopping-in-london/)**: every street, market and store, by what you want to buy
+- 🏬 **[Oxford Street](/articles/oxford-street-guide/)**: the traffic-free stretch, the department stores and the streets off it
+- 🎄 **[Things to do in December](/articles/things-to-do-in-london-in-december/)**: Christmas Day, Boxing Day and the days between
+- 🎆 **[New Year's Eve in London](/articles/new-years-eve-london/)**: the fireworks, free viewpoints and getting home
+- ❄️ **[Things to do in January](/articles/things-to-do-in-london-in-january/)**: the month after, with the [January restaurant deals](/articles/january-restaurant-deals-london/)

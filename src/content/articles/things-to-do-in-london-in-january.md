@@ -75,7 +75,7 @@ Check your train before you travel: the Paddington, Liverpool Street and Charing
 
 ## The last of Christmas
 
-Most of the festive attractions run to the first weekend, so plan them for 1 to 3 January.
+Most of the festive attractions run to the first weekend, so plan them for 1 to 3 January. The winter sales run into January too: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the dates, including Bicester Village's sale to 17 January.
 
 ### Winter Wonderland — to Sunday 3 January
 

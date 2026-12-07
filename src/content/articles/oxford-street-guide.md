@@ -241,7 +241,7 @@ Both run north from the east end of Oxford Street. Rathbone Place is where Fitzr
 
 ## Christmas opening hours
 
-John Lewis publishes its hours on its [store page](https://www.johnlewis.com/our-shops/oxford-street), and the Photographers' Gallery on its [visit page](https://thephotographersgallery.org.uk/visit).
+The rest of the street's Boxing Day and New Year's Day hours are in our [Boxing Day sales guide](/articles/boxing-day-sales-london/). John Lewis publishes its hours on its [store page](https://www.johnlewis.com/our-shops/oxford-street), and the Photographers' Gallery on its [visit page](https://thephotographersgallery.org.uk/visit).
 
 | Date | John Lewis |
 | --- | --- |

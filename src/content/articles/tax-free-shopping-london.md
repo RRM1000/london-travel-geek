@@ -163,7 +163,7 @@ First, the arithmetic almost everyone gets wrong. **VAT is already inside the pr
 ## Ways to spend less anyway
 
 * **Bicester Village.** Direct from **London Marylebone in 56 minutes** on Chiltern Railways, and the station is a **two-minute walk** from the Village. **Oyster and contactless are not valid** on that line, so buy a ticket; there is a Bicester kiosk at Marylebone, open 08:45–16:30 daily. Our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the coach and the trips as well.
-* **The sales.** Late December into January, and late June into July — deeper than the year-round outlet discounts, and no shipping to arrange.
+* **The sales.** Late December into January, and late June into July — deeper than the year-round outlet discounts, and no shipping to arrange. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the winter dates and hours.
 * **Black Friday.** Sales run to Cyber Monday, 30 November 2026. Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the theatre deals.
 
 ---

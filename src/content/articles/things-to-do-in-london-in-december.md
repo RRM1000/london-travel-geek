@@ -214,7 +214,7 @@ National Rail's [Christmas page](https://www.nationalrail.co.uk/travel-informati
 
 > ⚠️ **The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December**, and the National Gallery is also closed on 1 January.
 
-Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace close on **25 December only**. Hampton Court's Wilderness garden is open free on **26 December** with no ticket. St Paul's holds its Christmas Day services at 11am and 3pm, and the Peter Pan Cup is at 9am. For a meal out, see [Christmas Day restaurants](/articles/christmas-day-restaurants-london/); book early.
+Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace close on **25 December only**. Hampton Court's Wilderness garden is open free on **26 December** with no ticket. St Paul's holds its Christmas Day services at 11am and 3pm, and the Peter Pan Cup is at 9am. For a meal out, see [Christmas Day restaurants](/articles/christmas-day-restaurants-london/); book early. For the shops on 26 December, see our [Boxing Day sales guide](/articles/boxing-day-sales-london/).
 
 ## New Year's Eve
 
