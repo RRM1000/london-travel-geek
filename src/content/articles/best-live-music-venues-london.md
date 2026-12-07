@@ -5,8 +5,8 @@ description: "A Victorian railway turning shed, a veterans' club with a gold tin
 heroImage: "../../assets/articles/best-live-music-venues-london/jazz-cafe-camden.jpg"
 heroImageAlt: "The Jazz Cafe in Camden, its white stucco frontage lettered London's Famous Jazz Venue"
 publishedAt: 2026-08-26
-updatedAt: 2026-11-19
-reviewBy: 2026-11-23
+updatedAt: 2026-12-07
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -294,7 +294,7 @@ The room takes about 200, the ceiling is low, and the bookings run from guitar b
 
 **Tickets are cheap and go quickly**, and it is a five-minute walk from Hackney Central. Go on a weeknight if you want to be able to move.
 
-> ⚠️ **Go while you can.** MOTH Club is fighting two planning applications for flats next door and has been since 2025. Hackney Council refused the first in March 2026, citing the developer's failure to show the flats would not restrict the club; **a second application on the adjoining plot is still undecided**. The petition passed 30,000 signatures.
+> 💡 **MOTH Club has won its fight over the flats next door.** Hackney Council refused the first planning application in March 2026, citing the developer's failure to show the flats would not restrict the club, and refused the second, on the adjoining plot, in October 2026. A petition against the plans passed 30,000 signatures.
 
 <div data-venue-listings="MOTH Club" data-compact></div>
 
@@ -532,7 +532,7 @@ The bookings lean soul, funk and covers, and the room is a restaurant that hosts
 ## Continue planning your London trip
 
 - 🎷 **[Dinner and a Show in London](/articles/dinner-and-a-show-london/)**
-- 🎺 **[EFG London Jazz Festival 2026](/articles/london-jazz-festival/)**
+- 🎺 **[EFG London Jazz Festival](/articles/london-jazz-festival/)**
 - 🎪 **[London Music Festivals 2027](/articles/london-music-festivals-2027/)**: BST Hyde Park, All Points East, Brockwell Park and the ones a train ride away
 - 🏟️ **[London Concerts 2027](/articles/london-concerts-2027/)**: the stadium and arena gigs, from Harry Styles at Wembley to Olivia Rodrigo's eleven nights at The O2
 - 🎸 **[The Beatles in London](/articles/beatles-london/)**

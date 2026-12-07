@@ -4,7 +4,7 @@ seoTitle: "Tower of London 2026: Tickets, Prices & Hours"
 description: "Historic Royal Palaces' own 2026 prices for the Tower of London: adult, child and concession tickets, the £1 concession scheme, membership, opening hours, and how to book the Ceremony of the Keys."
 publishedAt: 2026-09-20
 updatedAt: 2026-11-30
-reviewBy: 2026-12-01
+reviewBy: 2027-01-11
 sites:
   - london
 canonicalSite: london

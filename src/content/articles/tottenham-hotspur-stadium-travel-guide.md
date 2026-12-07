@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/tottenham-hotspur-stadium-travel-guide/tottenh
 heroImageAlt: "An aerial view of Tottenham Hotspur Stadium's curved glass and steel exterior, its retractable roof open, surrounded by the residential streets of N17"
 publishedAt: 2026-07-18
 updatedAt: 2026-11-15
-reviewBy: 2026-11-30
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"

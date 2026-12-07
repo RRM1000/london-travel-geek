@@ -3,8 +3,8 @@ title: "The Ideal Home Show 2027: Tickets, Prices and What's On at Olympia"
 seoTitle: "Ideal Home Show 2027: Dates, Tickets & Prices"
 description: "The Ideal Home Show 2027 runs 2–11 April at Olympia London. Every ticket type and price, what is in the show, the quietest time to go, and how to get to Kensington (Olympia) by Tube and Overground."
 publishedAt: 2026-06-18
-updatedAt: 2026-10-26
-reviewBy: 2026-11-30
+updatedAt: 2026-12-07
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -108,7 +108,7 @@ Two hotels sit inside the Olympia complex, a minute's walk from the show's doors
 
 ## The Ideal Christmas Show
 
-**The Ideal Christmas Show** is a separate event from the same organiser, Media 10, in Olympia's Grand Hall on **26–29 November 2026**: Thursday 10am–8pm, Friday to Sunday 10am–6pm. Tickets are from £16, with a VIP upgrade. It is a Christmas shopping and entertainment day with over 400 brands, festive workshops, live music and a Santa's Grotto, not a home-improvement show.
+**The Ideal Christmas Show** is a separate event from the same organiser, Media 10, held in Olympia's Grand Hall each November. It is a Christmas shopping and entertainment day with festive workshops, live music and a Santa's Grotto, not a home-improvement show, and it does not affect these April dates.
 
 ## Continue planning your visit
 

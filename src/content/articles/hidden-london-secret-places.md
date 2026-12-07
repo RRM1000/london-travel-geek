@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/hidden-london-secret-places/st-dunstan-in-the-
 heroImageAlt: "The Gothic window tracery of St Dunstan in the East standing roofless, ivy growing over the walls and planting along the base"
 publishedAt: 2026-09-02
 updatedAt: 2026-11-15
-reviewBy: 2026-12-01
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"

@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/canary-wharf-greenwich-walk/greenwich-hill-vie
 heroImageAlt: "The view from Greenwich Park over the Old Royal Naval College and the Thames to Canary Wharf's towers, with both ends of the walk in one frame"
 publishedAt: 2026-09-13
 updatedAt: 2026-11-28
-reviewBy: 2026-11-26
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "London areas"

@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/best-gyms-london/uk-fitness-club.jpg"
 heroImageAlt: "UK Fitness Club's East Ham gym floor under blue light: neon chevrons across a black ceiling, a long row of cross-trainers down the right and resistance machines along the left"
 publishedAt: 2026-09-11
 updatedAt: 2026-12-07
-reviewBy: 2026-11-30
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"

@@ -4,7 +4,7 @@ seoTitle: "Brighton & Seven Sisters Day Trip from London"
 description: "Brighton is under an hour from Victoria or London Bridge, and the Seven Sisters chalk cliffs are a bus ride on from there. The Pier, the Royal Pavilion, the Lanes and the i360, then Birling Gap by the 12, 12A or 12X — compared against GetYourGuide's escorted day trips."
 publishedAt: 2026-06-19
 updatedAt: 2026-11-28
-reviewBy: 2026-11-19
+reviewBy: 2026-12-23
 sites: [london]
 canonicalSite: london
 category: "Day trips"

@@ -3,8 +3,8 @@ title: "Day Trips from London: What They Cost and How Long They Take"
 seoTitle: "Day Trips from London: Times, Fares and Costs"
 description: "Windsor, Oxford, Cambridge, Bath, Stonehenge, the Cotswolds and the Harry Potter Studio Tour compared, with real fares, journey times, entry prices and closure days."
 publishedAt: 2026-07-13
-updatedAt: 2026-11-28
-reviewBy: 2026-11-26
+updatedAt: 2026-12-07
+reviewBy: 2026-12-28
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -39,7 +39,7 @@ The good day trips from London are about an hour away, and the money is in the e
 > - **Where a coach tour beats the train:** **Stonehenge** and **the Cotswolds**.
 > - **Or book a tour:** <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided day trips from £66</a> cover the transport and the ticket in one booking.
 
-> ⚠️ **Paddington is closed to Great Western trains from Sunday 27 December 2026 to Sunday 3 January 2027, which cuts the Windsor, Oxford, Bath and Cotswolds trains, and the same applies on Saturday 28 and Sunday 29 November.** The detail for each is on its guide, and on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
+> ⚠️ **Paddington is closed to Great Western trains from Sunday 27 December 2026 to Sunday 3 January 2027, which cuts the Windsor, Oxford, Bath and Cotswolds trains.** The detail for each is on its guide, and on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
 
 ## The day trips, compared
 

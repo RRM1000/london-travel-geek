@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/where-to-stay-south-kensington/exhibition-road
 heroImageAlt: "Crowded café terraces under navy parasols outside Brindisa and Comptoir Libanais on Exhibition Road, by South Kensington station, on a sunny evening"
 publishedAt: 2026-06-04
 updatedAt: 2026-11-01
-reviewBy: 2026-12-01
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Stay"

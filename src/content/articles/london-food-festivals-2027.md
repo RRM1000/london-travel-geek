@@ -3,8 +3,8 @@ title: "London Food Festivals 2027: Dates, Tickets and What to Eat"
 seoTitle: "London Food Festivals 2027: Dates and Tickets"
 description: "London food festivals in 2027 with dates: Chinese New Year in Chinatown, London Coffee Festival, Foodies Festival at Syon Park, Vegan Life Live, plus Taste of London and Meatopia."
 publishedAt: 2026-11-25
-updatedAt: 2026-11-28
-reviewBy: 2026-12-07
+updatedAt: 2026-12-07
+reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -20,7 +20,7 @@ faq:
   - q: "Which London food festivals are good for children?"
     a: "Foodies Festival at Syon Park has a kids' cookery school and a family ticket for two adults and two children at £59. Pub in the Park in Marlow has a Family Sunday Brunch on 16 May with a family ticket at £50, and children aged 12 and under go free to all its sessions. The London Vegan Fayre admits under-16s free. Meatopia sells child tickets in limited numbers, and its Thursday session is 18+."
   - q: "Where are the vegan food festivals in London?"
-    a: "Vegan Life Live is at Alexandra Palace from 22 to 24 October 2027, with tickets at £20 for a day, £30 for two days and £40 for all three. The London Vegan Fayre, run by VegfestUK, is at Kensington Town Hall on Saturday 5 December 2026, and the organiser lists Saturday 4 December for 2027."
+    a: "Vegan Life Live is at Alexandra Palace from 22 to 24 October 2027, with tickets at £20 for a day, £30 for two days and £40 for all three. The London Vegan Fayre, run by VegfestUK, was at Kensington Town Hall on Saturday 5 December 2026, and the organiser lists Saturday 4 December for 2027."
   - q: "Are there beer festivals in London in 2027?"
     a: "Yes; our London beer festivals 2027 page covers them."
 heroImage: "../../assets/articles/london-food-festivals-2027/meatopia-tobacco-dock.jpg"
@@ -111,17 +111,7 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 
 ### London Vegan Fayre, Kensington Town Hall
 
-**Saturday 4 December 2027, 10am to 6pm, as listed by the organiser.** [VegfestUK](https://www.vegfest.co.uk/london-vegan-fayre-26/) runs the London Vegan Fayre, a one-day show of vegan traders, talks and food. The 2026 edition is on **Saturday 5 December** at Kensington Town Hall, Hornton Street, W8, 10am to 6pm, with tickets at £8 plus booking fee online, £10 on the door, children under 16 free and no dogs.
-
-## Still to come in 2026
-
-### Eat & Drink Festival Christmas, Olympia
-
-**Thursday 26 – Sunday 29 November 2026.** The food section of the [Ideal Christmas Show](https://www.theidealchristmasshow.co.uk/eat-drink-festival) at Olympia: a Festive Food Hall of independent producers, a Christmas Market of chutneys, breads, cheeses, cured meats and seafood, and festive cocktail bars. It is built for hamper shopping. For outdoor food markets in winter, see our [Christmas markets guide](/articles/christmas-markets-london/).
-
-### London Vegan Fayre
-
-**Saturday 5 December 2026.** See the entry above.
+**Saturday 4 December 2027, 10am to 6pm, as listed by the organiser.** [VegfestUK](https://www.vegfest.co.uk/london-vegan-fayre-26/) runs the London Vegan Fayre, a one-day show of vegan traders, talks and food. The 2026 edition was on **Saturday 5 December** at Kensington Town Hall, Hornton Street, W8, 10am to 6pm, with tickets at £8 plus booking fee online, £10 on the door, children under 16 free and no dogs.
 
 ## What to know before you go
 

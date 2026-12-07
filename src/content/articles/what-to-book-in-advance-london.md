@@ -5,7 +5,7 @@ description: "Ikoyi releases its tables at noon on the 1st of the month, The Dev
 heroImage: "../../assets/articles/what-to-book-in-advance-london/river-cafe-open-kitchen.jpg"
 heroImageAlt: "The River Café dining room in Hammersmith, with white-clothed tables on a blue floor, a red wood-fired oven and a large clock above the open kitchen"
 publishedAt: 2026-11-30
-updatedAt: 2026-11-30
+updatedAt: 2026-12-07
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -14,7 +14,7 @@ tags: [planning, booking, restaurants, first time, things to do]
 draft: false
 faq:
   - q: "Which London restaurants are hardest to book?"
-    a: "The ones that release tables on a set day. Ikoyi releases the next two months at noon on the 1st of each month, Sollip on the 1st, Kol on the last Friday of each month, and The Devonshire every Thursday at 10.30am for three weeks ahead. ENDO Chelsea opens in two-month blocks: January and February 2027 go on sale at 9am on 7 December 2026."
+    a: "The ones that release tables on a set day. Ikoyi releases the next two months at noon on the 1st of each month, Sollip on the 1st, Kol on the last Friday of each month, and The Devonshire every Thursday at 10.30am for three weeks ahead. ENDO Chelsea sells two-month blocks on its own site; January and February 2027 are fully booked, with a waiting list."
   - q: "How far ahead should I book a London restaurant?"
     a: "Check when its bookings open, then book that day. Most of the sought-after rooms run a rolling window of 30 days to three months: Oma 30 days, Donia 42, The French House, Planque and Chishuru 60, The Harwood Arms 90, Restaurant Gordon Ramsay four months."
   - q: "Which famous London restaurants don't take bookings?"
@@ -47,7 +47,7 @@ These are the hardest tables in London. Bookings open at a fixed time, and the b
 | [Sollip](/articles/best-fusion-restaurants-london/) | Bermondsey | The 1st of each month, for two months ahead |  |
 | [Kol](/articles/best-mexican-restaurants-london/) | Marylebone | The last Friday of each month, for two months ahead | Online bookings for up to six. |
 | [The Devonshire](/articles/best-gastropubs-london/) | Soho | Every Thursday at 10.30am, for three weeks ahead | Bookings are for the upstairs dining room; the pub and the roof terrace are walk-in. |
-| [ENDO Chelsea](/articles/best-sushi-restaurants-london/) | Chelsea | In two-month blocks: January and February 2027 open at 9am on 7 December 2026 | Website only, paid in advance, with a waiting list. |
+| [ENDO Chelsea](/articles/best-sushi-restaurants-london/) | Chelsea | In two-month blocks; January and February 2027 are fully booked, with a waiting list | Website only, paid in advance, with a waiting list. |
 | [Plates](/articles/best-vegetarian-vegan-restaurants-london/) | Old Street | In seasonal blocks announced by newsletter; the book is open to 27 February 2027 | Deposit at booking; no walk-ins. |
 
 <!-- /booking-windows:release -->

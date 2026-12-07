@@ -3,8 +3,8 @@ title: "Oxford Street, Traffic-Free: The Shops, the Food and the Streets Off It"
 seoTitle: "Oxford Street London: Traffic-Free Guide & Shops 2026"
 description: "Oxford Street has been traffic-free between Orchard Street and Great Portland Street since 26 October 2026. Where the closure runs, what happens to buses and bikes, which end to use, the shops worth the trip, where to eat and the side streets to turn into."
 publishedAt: 2026-10-31
-updatedAt: 2026-11-28
-reviewBy: 2026-12-01
+updatedAt: 2026-12-07
+reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -218,7 +218,7 @@ Reached by Harewood Place from the south side, near John Lewis. The Elizabeth li
 
 ### Ramillies Street
 
-**The Photographers' Gallery**, at 16-18 Ramillies Street, is off the south side just east of Oxford Circus. Open **10.30am to 6pm Monday to Wednesday and Saturday, 10.30am to 8pm Thursday and Friday, and 11am to 6pm Sunday**. Admission is £14, or £12 booked online, and it is free after 5pm on the first Friday of the month: **6 November** and **4 December 2026**. Thursday evenings are its quieter time. It is closed from 24 December 2026 to 1 January 2027.
+**The Photographers' Gallery**, at 16-18 Ramillies Street, is off the south side just east of Oxford Circus. Open **10.30am to 6pm Monday to Wednesday and Saturday, 10.30am to 8pm Thursday and Friday, and 11am to 6pm Sunday**. Admission is £14, or £12 booked online, and it is free after 5pm on the first Friday of the month, next on **5 February 2027**. Thursday evenings are its quieter time. It is closed from 24 December 2026 to 1 January 2027.
 
 ### Carnaby Street and Kingly Court
 
@@ -226,7 +226,7 @@ Reached by Harewood Place from the south side, near John Lewis. The Elizabeth li
 
 *Kingly Court. Photo: SisterLondon, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kingly_Court.jpg).*
 
-South of Oxford Circus, about five minutes' walk. Carnaby Street is pedestrian shopping, and **Kingly Court** off it is three floors of restaurants around a courtyard, covered through the winter. The courtyard is busiest from 6pm to 8pm, and most of its restaurants take bookings. Carnaby's Christmas lights go on Wednesday 4 November 2026; the [Soho guide](/articles/soho-area-guide/) and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) cover the streets beyond.
+South of Oxford Circus, about five minutes' walk. Carnaby Street is pedestrian shopping, and **Kingly Court** off it is three floors of restaurants around a courtyard, covered through the winter. The courtyard is busiest from 6pm to 8pm, and most of its restaurants take bookings. Carnaby's Christmas lights have been on since 4 November 2026; the [Soho guide](/articles/soho-area-guide/) and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) cover the streets beyond.
 
 ### Rathbone Place and Berners Street
 
@@ -238,7 +238,6 @@ Both run north from the east end of Oxford Street. Rathbone Place is where Fitzr
 - **Late-opening shops.** Selfridges is open to 10pm Monday to Saturday. John Lewis stays open until 9pm on Thursdays.
 - **Evenings for the lights.** Our [Christmas lights walk](/articles/christmas-lights-walk-london/) has the dates and the quietest nights, and [Christmas in London](/articles/christmas-in-london/) has the other displays.
 - **Oxford Circus on busy Saturdays.** TfL can close the station's entrances when crowds build; Bond Street and Tottenham Court Road are the alternatives.
-- **Black Friday sales, to Cyber Monday on 30 November 2026.** Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the crowd advice for the weekend.
 
 ## Christmas opening hours
 
@@ -246,7 +245,6 @@ John Lewis publishes its hours on its [store page](https://www.johnlewis.com/our
 
 | Date | John Lewis |
 | --- | --- |
-| Thursday 26 to Saturday 28 November 2026 | 10am to 9pm |
 | Monday 7 to Wednesday 23 December | 10am to 9pm (Sundays 11.30am to 6pm) |
 | Thursday 24 December | 10am to 6pm |
 | Friday 25 and Saturday 26 December | Closed |
@@ -266,7 +264,6 @@ Oxford Street is the border between three areas. [Where to stay in Soho and the 
 ## Carry on
 
 - **[Shopping in London](/articles/shopping-in-london/)**: Regent Street, Bond Street, the markets and the arcades.
-- **[Black Friday in London](/articles/black-friday-london/)**: where to shop on 27 November, which stores open late and the theatre deals.
 - **[Christmas lights walk](/articles/christmas-lights-walk-london/)**: starts at Selfridges and finishes at Trafalgar Square.
 - **[Best areas to visit in London](/articles/best-areas-to-visit-london/)**: the neighbourhoods compared by what each is for.
 - **[London in November](/articles/things-to-do-in-london-in-november/)**: the lights switch-ons and the rest of the month.

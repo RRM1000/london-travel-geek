@@ -5,8 +5,8 @@ description: "Every Christmas show in London for 2026: the pantomimes from the P
 heroImage: "../../assets/articles/christmas-shows-london/old-vic-christmas-carol-lanterns.jpg"
 heroImageAlt: "Hundreds of lit lanterns hanging above the audience at the Old Vic, with musicians in top hats and long coats playing on a wooden stage between the seats"
 publishedAt: 2026-09-22
-updatedAt: 2026-11-28
-reviewBy: 2026-12-04
+updatedAt: 2026-12-07
+reviewBy: 2026-12-11
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -14,7 +14,7 @@ tags: [Christmas, pantomime, Nutcracker, A Christmas Carol, The Snowman, theatre
 draft: false
 faq:
   - q: "Which London panto is best for young children?"
-    a: "Stratford East's Robin Hood and the Merry Mandem is rated suitable for all ages, and the Lyric Hammersmith's Cinderella has a relaxed performance on 1 December. The London Palladium's Cinderella is the one to think twice about with small children: the theatre says its humour includes innuendo and it isn't tailored for young children, and nobody under four is admitted."
+    a: "Stratford East's Robin Hood and the Merry Mandem is rated suitable for all ages, and the Lyric Hammersmith's Cinderella has a captioned performance on 16 December. The London Palladium's Cinderella is the one to think twice about with small children: the theatre says its humour includes innuendo and it isn't tailored for young children, and nobody under four is admitted."
   - q: "What's the cheapest Christmas show in London?"
     a: "Little Angel Theatre in Islington charges £8.50 for every seat at its 4.45pm Thursday shows of The Snowflake and its 4.45pm Wednesday shows of Scruff's Christmas Adventure. Among the pantos, the Lyric Hammersmith and the Hackney Empire both start at £10."
   - q: "Is there a Nutcracker in London at Christmas 2026?"
@@ -25,7 +25,7 @@ faq:
     a: "1 hour 40 minutes, including a 20-minute interval. The 2026 production is new, directed and choreographed by Will Tuckett, running from 21 November 2026 to 3 January 2027, from £18 plus a £4 transaction fee."
 ---
 
-> 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £18**, 90 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** opens at the Royal Opera House on **3 December**, and English National Ballet's at the Coliseum on **17 December**. The Old Vic's **A Christmas Carol**, for **eight and over**, is running now. For three to eight-year-olds, **Wundrful World of Christmas** at ExCeL is a timed walk-through to Santa's grotto until **24 December**. Every Christmas show we list is at the bottom of the page.
+> 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £18**, 90 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** is at the Royal Opera House from **3 December**, and English National Ballet's at the Coliseum on **17 December**. The Old Vic's **A Christmas Carol**, for **eight and over**, is running now. For three to eight-year-olds, **Wundrful World of Christmas** at ExCeL is a timed walk-through to Santa's grotto until **24 December**. Every Christmas show we list is at the bottom of the page.
 
 ## Pantomimes
 
@@ -49,7 +49,7 @@ faq:
 
 ### Cinderella, Lyric Hammersmith
 
-**14 November 2026 – 3 January 2027, £10 to £56.** Written by Joel Horwood and directed by Robin Belfield. Young Lyric members get two £5 tickets, and under-16s pay £30 in Band B and £20 in Band C. Children under 18 months don't need a ticket. Access performances: **relaxed** 1 December at 10am, **audio described** 10 December, **BSL** 11 December, **captioned** 16 December. [Dates and tickets](https://lyric.co.uk/shows/cinderella-2026/).
+**14 November 2026 – 3 January 2027, £10 to £56.** Written by Joel Horwood and directed by Robin Belfield. Young Lyric members get two £5 tickets, and under-16s pay £30 in Band B and £20 in Band C. Children under 18 months don't need a ticket. Access performances: **audio described** 10 December, **BSL** 11 December, **captioned** 16 December. [Dates and tickets](https://lyric.co.uk/shows/cinderella-2026/).
 
 ### Jack and the Beanstalk, Hackney Empire
 
@@ -129,10 +129,6 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 
 ## Christmas concerts and carols
 
-### Handel's Messiah, Cadogan Hall
-
-**Sunday 6 December 2026, 6pm, from £19.50 including the fee.** The English Chamber Orchestra and the VOCES8 Foundation Choir, directed by Nicholas Kraemer. About **2 hours 40 minutes including an interval**, for **ages seven and over**. [Dates and tickets](https://cadoganhall.com/whats-on/handels-messiah/).
-
 ### Bach Collegium Japan: Handel's Messiah, Barbican Hall
 
 **Tuesday 15 December 2026, 7pm, from £24 including the fee.** Masato Suzuki conducts. [Dates and tickets](https://www.barbican.org.uk/whats-on/2026/event/bach-collegium-japan-handels-messiah).
@@ -148,10 +144,6 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 ### West End Musical Christmas, Lyric Theatre
 
 **One night only: Monday 14 December 2026, 7.30pm, from £20.** A surprise cast of West End performers, a live band and dancers, with the audience singing along. About **two hours including an interval**, suitable for all ages. [Dates and tickets](https://thelyrictheatre.co.uk/tickets/west-end-musical-christmas-3/).
-
-### The Muppet Christmas Carol in Concert, Eventim Apollo
-
-**Saturday 28 November 2026, a 2pm matinee.** The film shown on screen while an orchestra plays the score live, at Hammersmith. [Dates and tickets](https://www.eventimapollo.com/events/the-muppet-christmas-carol/).
 
 ## Nutcrackers
 
@@ -179,7 +171,7 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 
 *The Peacock Theatre's entrance.*
 
-**21 November 2026 – 3 January 2027, from £18** plus a £4 transaction fee. A **new production** for 2026, Will Tuckett's staging of Raymond Briggs's story. **1 hour 40 minutes including a 20-minute interval.** Suitable for all ages; children **two and over** need a ticket. Family tickets are **£150 for three** and **£200 for four**. **Relaxed** 2 December, **audio described** 12 December. [Dates and tickets](https://www.sadlerswells.com/whats-on/the-snowman-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/the-snowman-tickets).
+**21 November 2026 – 3 January 2027, from £18** plus a £4 transaction fee. A **new production** for 2026, Will Tuckett's staging of Raymond Briggs's story. **1 hour 40 minutes including a 20-minute interval.** Suitable for all ages; children **two and over** need a ticket. Family tickets are **£150 for three** and **£200 for four**. **Audio described** 12 December. [Dates and tickets](https://www.sadlerswells.com/whats-on/the-snowman-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/the-snowman-tickets).
 
 ### Wundrful World of Christmas, ExCeL London
 

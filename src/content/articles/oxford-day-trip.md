@@ -3,8 +3,8 @@ title: "Oxford from London: The Day Trip, Priced and Timed"
 seoTitle: "Oxford Day Trip from London: Trains, Colleges, Costs"
 description: "An Off-Peak return to Oxford is £37.70 and the coach is £28 and runs all night. Which colleges charge, when they shut their halls, and what the free museums cost you — nothing."
 publishedAt: 2026-09-21
-updatedAt: 2026-10-26
-reviewBy: 2026-11-30
+updatedAt: 2026-12-07
+reviewBy: 2026-12-13
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -37,7 +37,7 @@ Oxford is 55 minutes from Paddington and small enough to cross on foot in twenty
 
 > 💡 **The Short Version:** **Train from Paddington, 55 minutes**, Off-Peak return **£37.70**, Advance singles from **£18**. **Oxford Tube coach from Victoria, £28 return**, every 10 minutes, **24 hours a day**. **Christ Church £22.95** on a term weekday (its Great Hall shuts 12–2pm for student lunch), **New College £12**, **Magdalen £10**, **Trinity £7**, **Merton £5**. **Lincoln, Keble and St John's are free**, all afternoons only. The **Ashmolean, Pitt Rivers and Natural History Museum are free**. **Punting is £25–£35 an hour**, or £50 per half hour with someone else doing the work. Driving means a **£5 congestion charge** — park and ride instead, **£3 for the car and up to five people**. **Or book a guide:** the <a href="https://www.getyourguide.com/activity/-t29999?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£27 walking tour</a> includes one college's entry.
 
-> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, or on Saturday 28 and Sunday 29 November, for the Dolphin Junction upgrade.** Diverted Bristol and South Wales trains run to and from Euston and cannot be used at Oxford, Didcot Parkway or Reading; on 28 and 29 November, Chiltern Railways trains run between Marylebone and Oxford. Details on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/) and [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
+> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Diverted Bristol and South Wales trains run to and from Euston and cannot be used at Oxford, Didcot Parkway or Reading. Details on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/) and [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
 
 **Most coach days pair Oxford with places that have no station.** The Cotswolds is the clearest case: there is no railway between the villages and the buses largely stop on Sundays. [The Cotswolds from London](/articles/cotswolds-day-trip/) sets out which villages you can reach yourself, and one starts at this end: the X52 runs from Oxford through Witney to Burford and on to Cheltenham. [Cambridge](/articles/cambridge-day-trip/) needs no coach: an Off-Peak return from King's Cross is £32.40 and the fast train takes 49 minutes, so give it a day of its own.
 
@@ -294,7 +294,7 @@ A working shape:
 
 **Last departures back**, on a weekday: Oxford to Paddington at **23:06**, arriving 00:12, with a **00:10** service arriving 01:16. Oxford to Marylebone, last direct at **22:44**, arriving 00:16. **The Oxford Tube has no last coach**, so take it if you want dinner in Oxford.
 
-> ⚠️ **Check the closures before you book a college.** Christ Church, Magdalen, New College and Merton each publish dated closure lists. Full-day closures ahead include Merton on Saturday 7 November, New College on Saturday 12 December and Christ Church on 25 December. Balliol caps groups at eight in term, and New College closes on Mondays from 1 November to 8 March.
+> ⚠️ **Check the closures before you book a college.** Christ Church, Magdalen, New College and Merton each publish dated closure lists. Full-day closures ahead include New College on Saturday 12 December and Christ Church on 25 December. Balliol caps groups at eight in term, and New College closes on Mondays from 1 November to 8 March.
 
 ## Continue planning your trip
 

@@ -9,9 +9,9 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tu
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-01
+updatedAt: 2026-12-07
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-07
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -27,7 +27,7 @@ faq:
   - q: "Is there conveyor belt sushi in London?"
     a: "Kulu Kulu on Brewer Street in Soho has run one since 1995, with colour-coded plates and a 45-minute limit, and is shut on Sundays. Moshi Moshi at Liverpool Street station, founded in 1994, says its founder started the kaiten-sushi revolution there, and opens on weekdays only. A Reddit reply says YO! Sushi has stopped running the belt at many sites."
   - q: "Do I need to book sushi in London?"
-    a: "For an omakase counter, yes, and early: Sushi Tetsu is a seven-seat counter with a waiting list, Takahashi opens each month's bookings on the 1st of the month before, and ENDO in Chelsea opens January and February 2027 at 9am on 7 December, on its own site only. À la carte rooms such as Sushi Atelier, Sumi and Eel Sushi take bookings and walk-ins. Kulu Kulu and Sushi Show are walk-in."
+    a: "For an omakase counter, yes, and early: Sushi Tetsu is a seven-seat counter with a waiting list, Takahashi opens each month's bookings on the 1st of the month before, and ENDO in Chelsea sells two-month blocks on its own site only, and January and February 2027 are fully booked, with a waiting list. À la carte rooms such as Sushi Atelier, Sumi and Eel Sushi take bookings and walk-ins. Kulu Kulu and Sushi Show are walk-in."
 ---
 
 **Sushi in London is five different meals.** At one end is a seven-seat counter where a chef serves every piece of nigiri to you in turn; at the other is a plate off a conveyor belt for £3. This guide is sorted by how the meal is served, because that settles the price, the booking and the mood before you look at a menu.
@@ -49,7 +49,7 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 
 ## Booking at a glance
 
-* **Weeks ahead:** Sushi Tetsu (a waiting list), Takahashi (a month opens on the 1st of the month before), ENDO in Chelsea (January and February 2027 open at 9am on 7 December), Sushi Kanesaka, The Araki, Maru, Juno and Luna (£230 pre-paid).
+* **Weeks ahead:** Sushi Tetsu (a waiting list), Takahashi (a month opens on the 1st of the month before), ENDO in Chelsea (two-month blocks; January and February 2027 are fully booked, with a waiting list), Sushi Kanesaka, The Araki, Maru, Juno and Luna (£230 pre-paid).
 * **A few days:** Sushi Atelier, Sushi Kyu, Cubé, Mayha, Dinings, Himi, Sasa, Sumi and Kioku.
 * **Book, but walk-ins are taken:** Eel Sushi, Sushi Atelier and Mayha at lunch.
 * **Walk-in counters:** Kulu Kulu and Sushi Show.
@@ -255,7 +255,7 @@ Nobuhisa Takahashi, previously at Nobu, and his wife Yuko opened in the winter o
 
 The **omakase is £170** on its autumn menu, plus 12.5% service, with a sake pairing at £95. It cannot cater for allergies or intolerances.
 
-**Bookings go through a request form only, not phone, email or Instagram. Each month opens at noon on the 1st of the month before: January 2027 opens at noon on Tuesday 1 December, and February on Friday 1 January.** It opens Wednesday to Sunday at 7.30pm.
+**Bookings go through a request form only, not phone, email or Instagram. Each month opens at noon on the 1st of the month before: February 2027 opens at noon on Friday 1 January, and March on Monday 1 February.** It opens Wednesday to Sunday at 7.30pm.
 
 ### Cubé, Mayfair — omakase at a counter or a table
 
@@ -624,7 +624,7 @@ These are not sushi restaurants first, but sources name their sushi.
 
 Endo Kazutoshi's restaurant after the fire that closed Endo at the Rotunda in September 2025, with **ten seats** where he cooks in front of guests. House & Garden's writer called the raw scallop possibly the best thing she had eaten.
 
-**Bookings for January and February 2027 open at 9am UK time on 7 December, on its website only, with a waiting list for cancellations.** MOGA, a listening bar, sits upstairs.
+**Bookings are on its website only. January and February 2027 are fully booked, with a waiting list for cancellations.** MOGA, a listening bar, sits upstairs.
 
 ---
 

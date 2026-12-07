@@ -3,8 +3,8 @@ title: "Vintage Shopping in London: Shops, Markets, Fairs and Charity Shops by A
 seoTitle: "Vintage Shopping in London: Shops, Markets & Fairs"
 description: "Where to buy vintage and second-hand clothes in London, grouped by area so you can plan a morning: Brick Lane, Dalston, King's Cross, Portobello, Marylebone, charity shops and the Frock Me! fairs, with opening hours."
 publishedAt: 2026-11-30
-updatedAt: 2026-12-04
-reviewBy: 2026-12-07
+updatedAt: 2026-12-07
+reviewBy: 2027-02-05
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -20,7 +20,7 @@ faq:
   - q: "Which days is the Portobello Road vintage market open?"
     a: "The vintage clothing stalls under and beyond the Westway flyover, towards Ladbroke Grove, run on Friday, Saturday and Sunday. Friday has more room than Saturday, when the stretch is crowded between about noon and 4pm. Saturday is the antiques day at the southern end of the road."
   - q: "When is the next vintage fair in London?"
-    a: "Frock Me! holds its next fair on Sunday 6 December 2026 at Chelsea Old Town Hall on King's Road, 11am to 5.30pm, with over 60 dealers. Further dates are 7 February, 14 March (Kensington Town Hall), 11 April, 9 May and 6 June 2027 (Victoria). Tickets were £8 for adults in 2026."
+    a: "Frock Me! holds its next fair on Sunday 7 February 2027 at Chelsea Old Town Hall on King's Road, 11am to 5.30pm, with over 60 dealers. Further dates are 14 March (Kensington Town Hall), 11 April, 9 May and 6 June 2027 (Victoria). Tickets were £8 for adults in 2026."
   - q: "Can tourists get the VAT back on vintage clothes in London?"
     a: "No. Visitors have not been able to claim VAT back on shopping in Great Britain since 1 January 2021, whether the item is new or second-hand. Our guide to tax-free shopping in London covers the one exception, shops that post your purchase to an address abroad."
 ---
@@ -31,7 +31,7 @@ faq:
 > - **Archive designer:** [Nordic Poetry](#nordic-poetry-bethnal-green-road) on Bethnal Green Road.
 > - **A market with fresh air:** the [Portobello Road stalls](#portobello-road-north-and-the-westway) under the Westway, Friday to Sunday.
 > - **Curated charity shops:** [Boutique by Shelter](#boutique-by-shelter-coal-drops-yard), [Mary's Living & Giving](#marys-living--giving-primrose-hill) and [Retromania](#retromania-pimlico).
-> - **A fair of 60 dealers:** [Frock Me!](#frock-me-vintage-fair) at Chelsea Old Town Hall, next on Sunday 6 December 2026.
+> - **A fair of 60 dealers:** [Frock Me!](#frock-me-vintage-fair) at Chelsea Old Town Hall, next on Sunday 7 February 2027.
 
 *Opening hours are each shop's and market's own; fair dates are the organiser's.*
 
@@ -226,7 +226,6 @@ The antiques are at the southern end of the road on Saturday. Our [Notting Hill 
 
 | Date | Where |
 | --- | --- |
-| Sunday 6 December 2026 | Chelsea Old Town Hall |
 | Sunday 7 February 2027 | Chelsea Old Town Hall |
 | Sunday 14 March 2027 | Kensington Town Hall |
 | Sunday 11 April 2027 | Chelsea Old Town Hall |

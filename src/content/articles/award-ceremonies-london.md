@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:British_Academy_Film_A
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
 publishedAt: 2026-10-03
-updatedAt: 2026-11-21
-reviewBy: 2026-12-01
+updatedAt: 2026-12-07
+reviewBy: 2027-01-25
 sites:
   - london
 canonicalSite: london
@@ -41,7 +41,7 @@ faq:
 
 Most London award nights are invitation, industry or trade events, and the public watches the broadcast. A handful open the doors in four ways: **tickets on public sale**, **free fan pens outside the venue**, **a members' ballot**, and **standing on the street**. This guide gives each event's way in, its price at face value, and the one thing that stops a booking.
 
-> 💡 **The Short Version:** Tickets are on public sale for the **National Television Awards** (from £25), the **Fashion Awards** (from £30), the **WhatsOnStage Awards** and the **UK Music Video Awards** (£250 plus VAT in 2026). The **Royal Variety Performance** sells to anyone, once a year; the 2026 show on 20 November sold out. The **BAFTAs** and the **Olivier Awards** give out **free fan-pen places outside the venue**, through Applause Store, and not the ceremony itself. The **Festival of Remembrance** is a **Royal British Legion members' ballot**. The **BRIT Awards, MOBO Awards and Mercury Prize** have **left London**.
+> 💡 **The Short Version:** Tickets are on public sale for the **National Television Awards** (from £25), the **WhatsOnStage Awards** and the **UK Music Video Awards** (£250 plus VAT in 2026). The **Royal Variety Performance** sells to anyone, once a year; the 2026 show on 20 November sold out. The **BAFTAs** and the **Olivier Awards** give out **free fan-pen places outside the venue**, through Applause Store, and not the ceremony itself. The **Festival of Remembrance** is a **Royal British Legion members' ballot**. The **BRIT Awards, MOBO Awards and Mercury Prize** have **left London**.
 
 *Prices are face value, before the booking fees each seller adds. Dates are for the editions named.*
 
@@ -49,12 +49,12 @@ Most London award nights are invitation, industry or trade events, and the publi
 
 ## Every event and how to get in
 
-These are the events with a route for the public, in calendar order from late November 2026. Two have their own page: the [National Television Awards](/articles/national-television-awards-tickets/) and the [Olivier Awards](/articles/olivier-awards-tickets/). The [BAFTA red carpet](/articles/bafta-red-carpet/), [film premieres](/articles/film-premieres-london/) and the [Last Night of the Proms](/articles/last-night-of-the-proms-tickets/) do too.
+These are the events with a route for the public, in calendar order from December 2026. Two have their own page: the [National Television Awards](/articles/national-television-awards-tickets/) and the [Olivier Awards](/articles/olivier-awards-tickets/). The [BAFTA red carpet](/articles/bafta-red-carpet/), [film premieres](/articles/film-premieres-london/) and the [Last Night of the Proms](/articles/last-night-of-the-proms-tickets/) do too.
 
 | Event | Month | Venue | Way in | Price | When to book, and restrictions |
 | --- | --- | --- | --- | --- | --- |
 | [Film premieres](/articles/film-premieres-london/) | Through the year | Leicester Square cinemas and others | Free fan-pen places through Applause Store | Free. Resellers quote £1,999 to £4,000 for a place, and are not an official route | Photo ID for every guest at most premieres. Places are over-allocated |
-| Fashion Awards | Mon 30 Nov 2026 | Royal Albert Hall | General admission on [Ticketmaster](https://www.ticketmaster.co.uk/the-fashion-awards-2026-london-30-11-2026/event/1F00647AABAF5B9F) | From £30 | Red-carpet access comes only with a hospitality package, by email |
+| Fashion Awards | Late Nov or Dec 2027 (2026: Mon 30 Nov) | Royal Albert Hall in 2026 | General admission through the [Fashion Awards tickets page](https://www.fashionawards.com/tickets) | From £30 in 2026 | Red-carpet access comes only with a hospitality package, by email |
 | [EE BAFTA Film Awards](/articles/bafta-red-carpet/) | Feb 2027 | Royal Festival Hall in 2026 | Free fan-pen places by application through Applause Store | Free | Fan pens only, not the ceremony. Age 12 and over, under 18s with an adult |
 | WhatsOnStage Awards | Sun 28 Feb 2027, 6.30pm | London Palladium | Tickets on public sale through LW Theatres | Seats priced on the LW Theatres page; Headliner Lounge £80 a person | Under 4s not admitted; 15 and under need an adult |
 | [Olivier Awards](/articles/olivier-awards-tickets/) | Apr 2027 (2026: Sun 12 Apr) | Royal Albert Hall | Free green-carpet fan pens through Applause Store | Free | Pens are outside, with no shelter and no chairs. Age 5 and over |
@@ -79,7 +79,6 @@ These are the events with a route for the public, in calendar order from late No
 
 Dates are the next confirmed ones. Where the 2027 date is not out, the 2026 date is shown as a guide.
 
-- **November 2026:** the Fashion Awards are on Monday 30 November.
 - **February 2027:** the BAFTA Film Awards, with a register-interest page for the 2027 fan pens on Applause Store (in 2026 applications closed on 8 February for the ceremony on 22 February). The BRITs are in Manchester on Saturday 27 February. The WhatsOnStage Awards are at the Palladium on Sunday 28 February.
 - **April 2027:** the Olivier Awards. The 2026 ceremony was on Sunday 12 April.
 - **May 2027:** the BAFTA Television Awards (2026: Sunday 10 May). The Ivor Novello Awards are on Thursday 20 May, an industry event. The Last Night of the Proms ballot opened on 16 May in 2026 and the Festival of Remembrance ballot on 27 May.
@@ -108,7 +107,7 @@ Several of the free ways in run through one agency, **Applause Store**, which is
 
 ### The Fashion Awards
 
-**Monday 30 November 2026, Royal Albert Hall.** General admission starts at **£30** on [Ticketmaster](https://www.ticketmaster.co.uk/the-fashion-awards-2026-london-30-11-2026/event/1F00647AABAF5B9F), linked from the [Fashion Awards tickets page](https://www.fashionawards.com/tickets), and gets you into the ceremony.
+**Late November or December; the 2026 ceremony was on Monday 30 November at the Royal Albert Hall.** General admission started at **£30** through the [Fashion Awards tickets page](https://www.fashionawards.com/tickets) and got you into the ceremony.
 
 **The red carpet comes only with hospitality.** The British Fashion Council sells red-carpet access only with its hospitality packages, which are tables, club and boxes, by email to fashionawards@britishfashioncouncil.com.
 

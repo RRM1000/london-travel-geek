@@ -3,8 +3,8 @@ title: "British Museum: Free Entry, Opening Hours and the Bayeux Tapestry"
 seoTitle: "British Museum Guide: Tickets, Hours & Bayeux Tapestry"
 description: "The British Museum is free, with a free timed ticket for busy days. Where the Bayeux Tapestry tickets stand, the entrances, opening hours, and what to see in one or two hours."
 publishedAt: 2026-10-07
-updatedAt: 2026-11-25
-reviewBy: 2026-11-29
+updatedAt: 2026-12-07
+reviewBy: 2026-12-10
 sites:
   - london
 canonicalSite: london
@@ -89,9 +89,9 @@ From the Main entrance, go straight into the Great Court, along its left-hand si
 
 The audio guide is free in the British Museum Audio app: download it before you come, and bring your own headphones.
 
-### The free Bayeux events
+### Friday late openings
 
-**[Bayeux Late: reimagining the Bayeux Tapestry](https://www.britishmuseum.org/events/bayeux-late-reimagining-bayeux-tapestry), Friday 4 December, 17:30 to 20:30,** is free to drop into, for ages 18 and over, in the Great Court and galleries. It sits alongside the exhibition without including it.
+Fridays are late nights, with the Great Court open until 20:30. Free Late events sit alongside the Bayeux exhibition without including it, so check the museum's events listing for the next one.
 
 ---
 
@@ -231,7 +231,7 @@ Also on the museum's one-hour trail: Hoa Hakananai'a, the basalt statue from Rap
 
 The museum publishes [planned gallery closures](https://www.britishmuseum.org/visit#gallery-information). The dated ones:
 
-- **Reading Room:** 29 November 2026 (12:00 to 17:00) and 9 December (16:00 to 17:00).
+- **Reading Room:** 9 December 2026 (16:00 to 17:00).
 - **Rooms 33, 33a and 33b (China and South Asia, Amaravati, Chinese jade):** 30 November to 11 December 2026.
 - **Room 4 (Rosetta Stone), Rooms 6a and 9:** 11 to 22 January 2027.
 - **Rooms 2 and 2a (Collecting the world, Waddesdon Bequest):** 25 January to 5 February 2027. **Room 1 (Enlightenment):** 25 January to 12 February.
@@ -246,8 +246,7 @@ The museum publishes [planned gallery closures](https://www.britishmuseum.org/vi
 
 ## Paid exhibitions and free extras
 
-- **Korea** runs from 1 October 2026 to 31 January 2027 in **Room 35**, off the Great Court on Level 1, and takes about an hour. It draws on works from the National Museum of Korea and includes 23 National Treasures and Treasures. Adults pay £20, or £18 off-peak; students, 16 to 18s, jobseekers and disabled visitors pay £16 to £18; seniors pay £9 after 12:00 on Mondays; under-16s are free with an adult. [Book Korea](https://ticketing.britishmuseum.org/events/korea/?view=%5Bcalendar%5D) on the museum's ticketing site. The exhibition is closed 1 and 2 December while some light-sensitive works are swapped for others, so what you see after 3 December differs from before. The museum recommends midweek visits in the middle of the run for quieter rooms. The Audio app carries a £4 exhibition guide.
-- **[Korea Late with JUNG Festival](https://www.britishmuseum.org/events/korea-late-jung-festival)** is on Friday 6 November, 17:15 to 20:15, free to drop into, for ages 16 and over, in the Great Court, the Clore Centre for Education and Room 67.
+- **Korea** runs from 1 October 2026 to 31 January 2027 in **Room 35**, off the Great Court on Level 1, and takes about an hour. It draws on works from the National Museum of Korea and includes 23 National Treasures and Treasures. Adults pay £20, or £18 off-peak; students, 16 to 18s, jobseekers and disabled visitors pay £16 to £18; seniors pay £9 after 12:00 on Mondays; under-16s are free with an adult. [Book Korea](https://ticketing.britishmuseum.org/events/korea/?view=%5Bcalendar%5D) on the museum's ticketing site. The museum recommends midweek visits in the middle of the run for quieter rooms. The Audio app carries a £4 exhibition guide.
 - **Multiplied Wonders: Italian Renaissance Woodcuts** is free, in Rooms 90 and 90a, from 8 October 2026 to 21 March 2027. Rooms 90 and 90a are shut on Friday evenings.
 
 An exhibition ticket also covers the permanent collection that day.
@@ -304,7 +303,7 @@ The garden squares, Lamb's Conduit Street and the small free museums of Bloomsbu
 - ♿ **[Step-Free London](/articles/step-free-london/)** — the British Museum's lifts and entrances alongside the other big sights.
 - 🌧️ **[London in the Rain](/articles/london-in-the-rain/)** — the museum as an all-day indoor plan.
 - 🍂 **[Things to Do in London in November](/articles/things-to-do-in-london-in-november/)** — the Bayeux Tapestry and the rest of the city's November events.
-- 🗓️ **[Things to Do in London in December](/articles/things-to-do-in-london-in-december/)** — Bayeux Late on 4 December and the Christmas closures.
+- 🗓️ **[Things to Do in London in December](/articles/things-to-do-in-london-in-december/)** — what is on in the month and the Christmas closures.
 - 🗓️ **[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)** — the Korea exhibition's last weeks and the sold-out Bayeux Tapestry.
 - 🗺️ **[Three Days in London Itinerary](/articles/three-days-in-london-itinerary/)** — where the museum fits into a Zone 1 plan.
 - 🏰 **[Tower of London Guide](/articles/tower-of-london-guide/)** and **[Westminster Abbey Guide](/articles/westminster-abbey-guide/)** — the two historic sights most visitors pair with it.
