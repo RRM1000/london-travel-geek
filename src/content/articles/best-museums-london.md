@@ -74,7 +74,7 @@ London's great museums are free at the door, and most visitors see three of them
 | **Sir John Soane's Museum** | Holborn | Free | Wednesday to Sunday 10am–5pm | The Picture Room's hinged walls |
 | **Young V&A** | Bethnal Green | Free | Daily 10am–5.45pm | Play, Imagine and Design galleries for under-14s |
 | **V&A East Storehouse** | Stratford | Free | Daily 10am–6pm, Thursday and Saturday to 10pm | Order an Object, and the David Bowie Centre |
-| **London Transport Museum** | Covent Garden | Ticketed; lasts a year | Daily 10am–6pm, last entry 5pm | Tube carriages and buses to climb into |
+| **London Transport Museum** | Covent Garden | Ticketed; lasts a year | Daily 10am–6pm, last entry 5.15pm | Tube carriages and buses to climb into |
 | **Postal Museum and Mail Rail** | Mount Pleasant | Ticketed | Tuesday to Sunday 10am–5pm; last Mail Rail 4pm | The train through the Post Office tunnels |
 
 *Hours as published by each museum, November 2026. Most close 24–26 December.*
@@ -346,7 +346,7 @@ A **miniature train ride through the actual tunnels** of the Post Office's own u
 
 Real Tube carriages and horse buses you can climb into, a 1938 stock car, and the poster archive — a century of commissioned design, alongside the Johnston typeface that has been on every roundel since 1916. It sits in the old flower market on the Covent Garden piazza.
 
-**It is ticketed, unlike most on this page, but the ticket lasts a year**, and the shop is open to anyone without a ticket. The [gifts and souvenirs guide](/articles/london-gifts-souvenirs/) lists it with the other museum shops that need no admission ticket.
+**It is ticketed, unlike most on this page, but the ticket lasts a year**, and the shop is open to anyone without a ticket. Our [London Transport Museum guide](/articles/london-transport-museum-guide/) explains the annual pass and the galleries in order. The [gifts and souvenirs guide](/articles/london-gifts-souvenirs/) lists it with the other museum shops that need no admission ticket.
 
 ### Horniman Museum and Gardens, Forest Hill
 

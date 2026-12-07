@@ -141,7 +141,7 @@ Next door to each other on Exhibition Road, **and both free**. The Natural Histo
 
 *Adult £27 for a year, under-18s free · daily 10am–6pm · Covent Garden*
 
-Real Tube carriages, trams, trolleybuses and horse-drawn omnibuses under the iron roof of the old Covent Garden flower market, and **you can climb into most of them**. There is a stamp trail, a play zone for under-fives and a Tube driving simulator upstairs. **Children and under-18s go free, and the £27 adult ticket is an annual pass, not a day ticket**: it covers unlimited return visits for twelve months. An off-peak version is £22.50 for weekday afternoons in term time. Free tickets for children still need booking. Open every day 10.00 to 18.00, last entry 17.00.
+Real Tube carriages, trams, trolleybuses and horse-drawn omnibuses under the iron roof of the old Covent Garden flower market, and **you can climb into most of them**. There is a stamp trail, the All Aboard play zone for children up to seven and a Tube driving simulator upstairs. **Children and under-18s go free, and the £27 adult ticket is an annual pass, not a day ticket**: it covers unlimited return visits for twelve months. An off-peak version is £22.50 for weekday afternoons in term time. Free tickets for children still need booking. Open every day 10.00 to 18.00, last entry 17.15, and closed 24 to 26 December 2026. Our [London Transport Museum guide](/articles/london-transport-museum-guide/) has the rest.
 
 ---
 
@@ -331,7 +331,7 @@ An ice show following the search for Tinker Bell through scenes from *Coco*, *Mo
 
 ### Theatre for under-eights
 
-**Room on the Broom** (Lyric Theatre, 27 November 2026 to 3 January 2027, from £10, ages three and over, 60 minutes with no interval, [tickets](https://thelyrictheatre.co.uk/tickets/room-on-the-broom-live-on-stage/)), **Peppa Pig's Big Family Show!** (Theatre Royal Haymarket, 4 December 2026 to 3 January 2027, from £10, about 1 hour 20 minutes, [tickets](https://trh.co.uk/whatson/peppa-pigs-big-family-show/)) and **Pinocchio** (Shakespeare's Globe, 28 November 2026 to 3 January 2027, for ages five and over, half-price seats for under-16s, [tickets](https://www.shakespearesglobe.com/whats-on/pinocchio/)) are the three to book first. Pantomimes, Nutcrackers and the shows at Little Angel and the Unicorn are in our [Christmas shows guide](/articles/christmas-shows-london/).
+**Room on the Broom** (Lyric Theatre, 27 November 2026 to 3 January 2027, from £10, ages three and over, 60 minutes with no interval, [tickets](https://thelyrictheatre.co.uk/tickets/room-on-the-broom-live-on-stage/)), **Peppa Pig's Big Family Show!** (Theatre Royal Haymarket, 4 December 2026 to 3 January 2027, from £10, about 1 hour 20 minutes, [tickets](https://trh.co.uk/whatson/peppa-pigs-big-family-show/)) and **Pinocchio** ([Shakespeare's Globe](/articles/shakespeares-globe-guide/), 28 November 2026 to 3 January 2027, for ages five and over, half-price seats for under-16s, [tickets](https://www.shakespearesglobe.com/whats-on/pinocchio/)) are the three to book first. Pantomimes, Nutcrackers and the shows at Little Angel and the Unicorn are in our [Christmas shows guide](/articles/christmas-shows-london/).
 
 ---
 

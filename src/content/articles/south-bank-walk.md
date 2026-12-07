@@ -152,7 +152,7 @@ The **Millennium Bridge** is worth walking to the middle of and no further: the 
 
 Next along the bank is **Shakespeare's Globe**, a 1997 reconstruction of the 1599 theatre.
 
-> ⚠️ **You cannot walk into the Globe.** The theatre opens for **guided tours and performances only**. The shop and the Swan bar are open to anyone, and the exterior is free. The playing season runs roughly April to October; tours run year-round.
+> ⚠️ **You cannot walk into the Globe.** The theatre opens for **guided tours and performances only**. The shop and the Swan bar are open to anyone, and the exterior is free. Tours run year-round; our [Shakespeare's Globe guide](/articles/shakespeares-globe-guide/) has the times, the £5 standing tickets and the winter shows.
 
 ![The thatched, white and timber-framed exterior of Shakespeare's Globe seen from the street, with production banners on the wall](../../assets/articles/south-bank-walk/shakespeares-globe.jpg)
 

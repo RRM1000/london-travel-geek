@@ -91,7 +91,7 @@ Covent Garden has its own share of the commemorative plaques marking where notab
 2. **The street performers** — Three licensed pitches. The West Piazza in front of St Paul's Church takes the big circle acts, the lower courtyard has classical musicians, and the North Hall runs smaller sets.
 3. **Seven Dials and Neal's Yard** — Seven cobbled streets meeting at a sundial monument. The alley off Short's Gardens opens into Neal's Yard, a small courtyard of painted facades and organic cafes.
 4. **The Royal Opera House** — Worth entering even without a ticket: the Paul Hamlyn Hall and the terrace bar are open to the public during the day, with a view over the Piazza.
-5. **London Transport Museum** — Real Tube carriages, old buses and the original poster archive; a good one for children.
+5. **[London Transport Museum](/articles/london-transport-museum-guide/)** — Real Tube carriages, old buses and the original poster archive; a good one for children.
 6. **St Paul's Church (the Actors' Church)** — The portico where Eliza Doolittle is introduced in *Pygmalion*. The garden behind it is a quiet place to sit.
 7. **Neal Street and Monmouth Street** — The main independent shopping streets, running north from the Piazza to Seven Dials.
 8. **The TKTS booth, Leicester Square** — A five-minute walk south. The only ticket booth in the square actually run by the theatre industry, in the clocktower building on the south side, selling mostly same-day tickets at a discount since 1980. Ignore the lookalike shops nearby trading on the same name. A gated-off section of the square usually means a film premiere that evening; [how to see the stars](/articles/film-premieres-london/) covers the free fan-pen places.

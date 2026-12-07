@@ -227,7 +227,7 @@ Real Tube carriages, old buses and the original poster archive.
 
 > ⚠️ **The ticket is not a day ticket.** An adult pays **£27** and gets an **Annual Pass** — unlimited visits for twelve months. **Children and under-18s go free.** Concessions are **£25**, local residents **£21.60**, and Universal or Pension Credit holders **£5**. There is also an **Off Peak Annual Pass at £22.50** which only admits you on weekdays after 2pm in term time and the summer holidays. Whichever you buy, you also need a **free timed entry ticket** for the day itself, and you can only hold one at a time.
 
-The museum recommends the **afternoon** for a quieter visit, roughly when this walk reaches it.
+The museum recommends the **afternoon** for a quieter visit, roughly when this walk reaches it. Our [London Transport Museum guide](/articles/london-transport-museum-guide/) takes the galleries in order and has the Christmas closure.
 
 ## 11. Somerset House
 

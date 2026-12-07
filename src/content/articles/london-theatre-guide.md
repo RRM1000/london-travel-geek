@@ -99,6 +99,7 @@ All take planning and none is guaranteed:
 - **Lotteries** — a ballot for a small number of very cheap seats, free to enter
 - **Returns** — ask at the box office shortly before curtain, especially for a sold-out run
 - **Twickets** — resale at face value or less, unlike the sites that charge multiples
+- **Standing** — [Shakespeare's Globe](/articles/shakespeares-globe-guide/) sells £5 and £10 standing places in its open-air yard
 
 **Which shows run which scheme changes constantly**, so check on the day. Our theatre site tracks it: **[Cheap London Theatre Tickets](https://www.londontheatregeek.co.uk/guides/cheap-theatre-tickets)**.
 

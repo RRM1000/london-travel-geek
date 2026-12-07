@@ -193,7 +193,7 @@ The Globe you can visit is a reconstruction, opened in 1997 after a campaign Sam
 
 > ⚠️ **The theatre opens for tours and performances only.** The **guided tour costs £31 for adults and £14 for under-16s**, runs daily and takes about an hour and a half, including the exhibition. [Book on the Globe's site](https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/). Standing tickets in the yard for performances are **£5 or £10**. The shop on New Globe Walk (10am–5pm daily) and the **Swan** bar and restaurant are open to anyone.
 
-The Globe also runs its own **Shakespeare's Walking Tour** of Bankside, 90 minutes at **£25**.
+The Globe also runs its own **Shakespeare's Walking Tour** of Bankside, 90 minutes at **£25**. Our [Shakespeare's Globe guide](/articles/shakespeares-globe-guide/) has the tour times, the £5 standing tickets and what's on in both theatres.
 
 ## 10. Tate Modern
 
