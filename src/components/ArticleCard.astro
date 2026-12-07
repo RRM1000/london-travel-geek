@@ -13,6 +13,8 @@ interface Props {
   imageAlt?: string;
   tags?: string[];
   cta?: string;
+  /** What the image panel shows when there is no photo; defaults to the label's first two letters. */
+  monogram?: string;
 }
 
 const {
@@ -25,6 +27,7 @@ const {
   imageAlt = "",
   tags = [],
   cta = "Read article",
+  monogram,
 } = Astro.props;
 
 const TagElement = empty ? "div" : "a";
@@ -41,7 +44,7 @@ const TagElement = empty ? "div" : "a";
         loading="lazy"
       />
     ) : (
-      <span class="article-card__monogram">{label.slice(0, 2).toUpperCase()}</span>
+      <span class="article-card__monogram">{monogram ?? label.slice(0, 2).toUpperCase()}</span>
     )}
   </div>
   <div class="article-card__body">
