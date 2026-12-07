@@ -243,7 +243,7 @@ What you get is the Millennium Bridge axis, Tate Modern, the river and the City 
 
 *£18 adult · daily 9.30am–6pm, last entry 5pm · glass floors 43.5m up*
 
-Glass floors set into the high-level walkways, and the Victorian engine rooms below. The height is modest and the machinery is not. From the walkways you get the **Tower of London** below, **St Paul's** west, Canary Wharf east and Shooter's Hill beyond it.
+Glass floors set into the high-level walkways, and the Victorian engine rooms below. The height is modest and the machinery is not. From the walkways you get the **[Tower of London](/articles/tower-of-london-guide/)** below, **St Paul's** west, Canary Wharf east and Shooter's Hill beyond it.
 
 **There is lift access** to both the walkways and the engine rooms. This is not a stairs-only climb, which people assume from the Victorian frontage.
 
@@ -347,7 +347,7 @@ Royal Parks publishes no height, no postcode and no nearest station for the hill
 
 *Free · open day and night, all year*
 
-Looking south to St Paul's, the London Eye, the BT Tower, The Shard, Canary Wharf and St Pancras, from a paved terrace the length of the palace front.
+Looking south to St Paul's, the [London Eye](/articles/london-eye-guide/), the BT Tower, The Shard, Canary Wharf and St Pancras, from a paved terrace the length of the palace front.
 
 **The park is open around the clock, every day of the year**, and the terrace is simply part of it — no gate, no ticket, no closing time. That makes this the most reliable late-night free viewpoint in north London, and the one that does not close at 10pm on summer weekends the way Primrose Hill does.
 
@@ -455,7 +455,7 @@ That phrase is why the view survives. It is a planning instruction — nothing m
 
 The **Canaletto view**: Wren and Hawksmoor's King William and Queen Anne wings framing the **Queen's House** dead on axis, with Greenwich Park and the **Old Royal Observatory** rising behind, composed exactly as Canaletto painted it in 1751. It is protected as Townscape View 24, not a River Prospect, and it is free.
 
-**The best thing here is the walk to it.** The **Greenwich Foot Tunnel** runs under the river from the Cutty Sark, and it is the correct way to arrive: you go down on one bank and come up facing the College from across the water.
+**The best thing here is the walk to it.** The **Greenwich Foot Tunnel** runs under the river from the [Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/), and it is the correct way to arrive: you go down on one bank and come up facing the College from across the water.
 
 > 💡 **The lifts run 24 hours.** The refurbishment delivered four new ones, and the Royal Borough of Greenwich reports better than 99.8% availability at both ends. The spiral stairs, roughly ninety steps, are the fallback, not the default.
 

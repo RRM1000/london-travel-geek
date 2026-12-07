@@ -46,7 +46,7 @@ Most of the best of London with children is free: **eight city farms** you can w
 | **King's Cross** | Granary Square fountains, Word on the Water |
 | **Camden & Regent's Park** | Babylon Park, London Zoo, Kentish Town City Farm |
 | **Battersea** | Children's Zoo, Go Ape, the [Chimney Lift](/articles/battersea-power-station-guide/) |
-| **South Bank** | SEA LIFE, Shrek's Adventure, London Eye |
+| **South Bank** | SEA LIFE, Shrek's Adventure, [London Eye](/articles/london-eye-guide/) |
 | **Greenwich & east** | [Cutty Sark and the Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/) (Ahoy! gallery and the Cove playground), Mudchute Farm, foot tunnel, the [London Cable Car](/articles/ifs-cloud-cable-car-guide/) from North Greenwich |
 
 ---
@@ -263,7 +263,7 @@ Thirty minutes, one slow rotation in a sealed pod with no way off once the door 
 
 *Abbey £32 adult, £14 child (6–17) · Palace £35 and £17.50 · Westminster*
 
-Neither is designed for children. **Westminster Abbey is £32 for an adult and £14 for a child aged 6 to 17, under-6s free, with general sightseeing from 9.30am to 3.30pm**; hours shift around services, and Sunday is for worship, not visits. **Buckingham Palace's State Rooms open only in summer, cost £35 for an adult and £17.50 for a child aged 5 to 17 booked in advance (summer 2027), and under-5s go free.** For most families the version worth having is the free one outside: **Changing the Guard costs nothing to watch**, happens on the forecourt and along the Mall, and does not run every day, so check the schedule.
+Neither is designed for children. **[Westminster Abbey](/articles/westminster-abbey-guide/) is £32 for an adult and £14 for a child aged 6 to 17, under-6s free, with general sightseeing from 9.30am to 3.30pm**; hours shift around services, and Sunday is for worship, not visits. **Buckingham Palace's State Rooms open only in summer, cost £35 for an adult and £17.50 for a child aged 5 to 17 booked in advance (summer 2027), and under-5s go free.** For most families the version worth having is the free one outside: **Changing the Guard costs nothing to watch**, happens on the forecourt and along the Mall, and does not run every day, so check the schedule.
 
 ### Madame Tussauds
 
@@ -288,7 +288,7 @@ The draw is photographs beside waxworks, plus a short dark ride at the end. **Bo
 ## What to know
 
 * **Book the free timed ticket** at the national museums where one is offered.
-* **Under-5s go free almost everywhere that charges**: the Tower of London, Tower Bridge, Buckingham Palace. Under-3s at London Zoo and the Wetland Centre; under-2s at the London Eye, SEA LIFE, Shrek's and Madame Tussauds.
+* **Under-5s go free almost everywhere that charges**: the [Tower of London](/articles/tower-of-london-guide/), Tower Bridge, Buckingham Palace. Under-3s at London Zoo and the Wetland Centre; under-2s at the London Eye, SEA LIFE, Shrek's and Madame Tussauds.
 * **Check age and height guidance.** The London Dungeon is 12+; Shrek's Adventure is recommended for 6–12; Babylon Park's rollercoaster and drop tower need 105cm; Go Ape needs 1.2m at six or 1.4m at ten.
 * **Buggies are not always welcome.** Mail Rail bans them below ground, SEA LIFE has a buggy bay only at weekends and on peak dates, and Young V&A and the British Museum both have somewhere to park one.
 * **Under-11s travel free** on the Tube, DLR and Elizabeth line with a fare-paying adult, and free on buses and trams at any time.

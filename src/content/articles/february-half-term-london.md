@@ -29,7 +29,7 @@ faq:
 
 Half term puts most of London's state-school children on holiday in the same week, and it lands in 2027 alongside Chinatown's Lunar New Year celebrations, two England rugby internationals and a Tube strike. The free museums are the obvious answer, and the queue is the price.
 
-> 💡 **The Short Version:** **February half term is Monday 15 to Friday 19 February 2027** for most London state schools. **Book the free entry ticket** for the Natural History Museum and the Science Museum, which can queue in school holidays. The **Harry Potter studio tour** sells out its school-holiday dates first, so book it now. The Southbank Centre's **Imagine** festival for under-12s runs every February half term, much of it free. **RMT Tube drivers strike from noon on Wednesday 17 February.** **Under-11s travel free** with a paying adult, and a **National Rail ticket gets a second person into the Tower of London or Kew free** with [2FOR1](/articles/national-rail-2for1-london-attractions/).
+> 💡 **The Short Version:** **February half term is Monday 15 to Friday 19 February 2027** for most London state schools. **Book the free entry ticket** for the Natural History Museum and the [Science Museum](/articles/science-museum-guide/), which can queue in school holidays. The **Harry Potter studio tour** sells out its school-holiday dates first, so book it now. The Southbank Centre's **Imagine** festival for under-12s runs every February half term, much of it free. **RMT Tube drivers strike from noon on Wednesday 17 February.** **Under-11s travel free** with a paying adult, and a **National Rail ticket gets a second person into the [Tower of London](/articles/tower-of-london-guide/) or Kew free** with [2FOR1](/articles/national-rail-2for1-london-attractions/).
 
 ## The dates
 
@@ -97,7 +97,7 @@ The free museums are the default, which is why they queue. Other indoor options:
 
 - **Babylon Park** in Camden: three indoor levels with a rollercoaster in the basement, which needs a height of 105cm.
 - **Indoor ice rinks**: the outdoor Christmas rinks have closed, but Alexandra Palace's rink is open all year at £11.75 off-peak with skates, and under-8s must be accompanied on the ice. Queens in Bayswater and Lee Valley Ice Centre are the others; see the [ice skating guide](/articles/ice-skating-london/).
-- **Covered neighbourhoods**: Battersea Power Station, the Barbican and King's Cross let you move between places without going outside.
+- **Covered neighbourhoods**: [Battersea Power Station](/articles/battersea-power-station-guide/), the Barbican and King's Cross let you move between places without going outside.
 
 Our [London in the rain guide](/articles/london-in-the-rain/) maps the areas that stay dry.
 
@@ -107,7 +107,7 @@ Our [London in the rain guide](/articles/london-in-the-rain/) maps the areas tha
 
 **Travel.** Under-11s travel free on buses and trams at any time, and on the Tube, DLR and Elizabeth line with a fare-paying adult. Children aged 11 to 15 pay half the adult fare for up to 14 days once TfL staff add the **Young Visitor discount** to an Oyster card; the child has to be there. Our [transport costs guide](/articles/london-public-transport-costs-and-fares/) has the fares and caps.
 
-**2FOR1 with a train ticket.** Two people arriving on National Rail tickets get a second entry free at the Tower of London, Kew Gardens, Westminster Abbey and more than a hundred other attractions, with an eVoucher. Oyster and contactless journeys don't count, and with an adult and a child ticket it is the cheaper one that comes off. The rules are in our [2FOR1 guide](/articles/national-rail-2for1-london-attractions/).
+**2FOR1 with a train ticket.** Two people arriving on National Rail tickets get a second entry free at the Tower of London, [Kew Gardens](/articles/kew-gardens-guide/), [Westminster Abbey](/articles/westminster-abbey-guide/) and more than a hundred other attractions, with an eVoucher. Oyster and contactless journeys don't count, and with an adult and a child ticket it is the cheaper one that comes off. The rules are in our [2FOR1 guide](/articles/national-rail-2for1-london-attractions/).
 
 **Kids eat free.** Several chains run kids-eat-free only in school holidays, and the offers appear a week or two before half term. Bella Italia's runs every day in school holidays, but its terms exclude ten of its eleven London restaurants. Morrisons Café runs every day, and Premier Inn feeds two under-16s free at breakfast. Every current deal is in our [kids eat free guide](/articles/kids-eat-free-london/).
 
@@ -118,7 +118,7 @@ Our [London in the rain guide](/articles/london-in-the-rain/) maps the areas tha
 Connecting rooms sell out first at the hotels that offer them, so book early for half term. Three options from our [best family hotels guide](/articles/best-family-hotels-london/):
 
 - **The Ampersand Hotel**, South Kensington: a Science Family Suite themed on the museum next door, three minutes from the Natural History Museum. [Hotels.com](hotel:the-ampersand-hotel)
-- **London Marriott Hotel County Hall**, South Bank: family rooms with two double beds beside the London Eye, and a 25-metre pool free to guests, where under-16s swim with an adult. [Hotels.com](hotel:marriott-county-hall)
+- **London Marriott Hotel County Hall**, South Bank: family rooms with two double beds beside the [London Eye](/articles/london-eye-guide/), and a 25-metre pool free to guests, where under-16s swim with an adult. [Hotels.com](hotel:marriott-county-hall)
 - **The Drey**, Earl's Court: bunk-bed rooms for four and six, two stops from South Kensington. It has no restaurant, so plan breakfast elsewhere. [Hotels.com](hotelscom:3807684064)
 
 ## More for February

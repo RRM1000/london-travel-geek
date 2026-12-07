@@ -31,7 +31,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 ---
 
-A **2-day adult pass is £149**. The five attractions a first-time visitor actually names — [Tower of London](/articles/tower-of-london-guide/), Westminster Abbey, [St Paul's](/articles/st-pauls-cathedral-guide/), the London Eye, [Tower Bridge](/articles/tower-bridge-guide/) — come to **£144.00** booked direct at the prices those attractions charge on their own websites.
+A **2-day adult pass is £149**. The five attractions a first-time visitor actually names — [Tower of London](/articles/tower-of-london-guide/), [Westminster Abbey](/articles/westminster-abbey-guide/), [St Paul's](/articles/st-pauls-cathedral-guide/), the [London Eye](/articles/london-eye-guide/), [Tower Bridge](/articles/tower-bridge-guide/) — come to **£144.00** booked direct at the prices those attractions charge on their own websites.
 
 **The pass loses by £5.00.** You need a sixth paid attraction in those two days before it starts to pay.
 
@@ -56,8 +56,8 @@ A **2-day adult pass is £149**. The five attractions a first-time visitor actua
 * [British Museum](/articles/british-museum-guide/)
 * National Gallery
 * National Portrait Gallery
-* Natural History Museum
-* Science Museum
+* [Natural History Museum](/articles/natural-history-museum-guide/)
+* [Science Museum](/articles/science-museum-guide/)
 * V&A
 * Tate Modern and Tate Britain
 * Imperial War Museum
@@ -132,7 +132,7 @@ Where a site sells cheaper in advance than at the door, both are shown.
 | **[St Paul's Cathedral](/articles/st-pauls-cathedral-guide/)** | £27.00 | £10.50 | £29.70 / £11.55 with donation |
 | **Windsor Castle** | £32.00 | £16.00 | **£36.00 / £18.00 on the day** |
 | **Buckingham Palace State Rooms** | £35.00 | £17.50 | **£39.00 / £19.50 on the day** (summer 2027 prices); open 8 July to 26 September 2027; **not on the pass** |
-| **Hampton Court Palace** | £30.00 | £15.00 | £33.00 / £16.50 at weekends and bank holidays; from 28 November, Winter Palace prices are £33.00 / £16.50 weekdays and £36.00 / £18.00 at weekends |
+| **[Hampton Court Palace](/articles/hampton-court-palace-guide/)** | £30.00 | £15.00 | £33.00 / £16.50 at weekends and bank holidays; from 28 November, Winter Palace prices are £33.00 / £16.50 weekdays and £36.00 / £18.00 at weekends |
 | **[Kensington Palace](/articles/kensington-palace-guide/)** | £13.00 from 18 November | £6.50 | £14.30 / £7.20 with donation; £16.00 / £8.00 from 25 November to 3 January |
 | **The Royal Mews** | £18.00 | £9.00 | Advance price |
 | **London Eye** | from £29.00 | from £26.00 | **£39 / £35 walk-up**; dynamic pricing |
@@ -140,10 +140,10 @@ Where a site sells cheaper in advance than at the door, both are shown.
 | **[Tower Bridge](/articles/tower-bridge-guide/)** | £18.00 | £9.00 | Child 5–15; under 5 free but needs a ticket |
 | **[Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/)** | £22.00 | £11.00 | |
 | **Royal Observatory Greenwich** | — | — | Temporarily closed for refurbishment |
-| **Kew Gardens** | £25.00–£28.00 | £2.00–£4.00 | £25 online, £28 at the gate; child flat rate |
+| **[Kew Gardens](/articles/kew-gardens-guide/)** | £25.00–£28.00 | £2.00–£4.00 | £25 online, £28 at the gate; child flat rate |
 | **London Transport Museum** | £27.00 | **Free** | Under-18s free |
 | **The Monument** | £7.00 | £3.50 | 311 steps |
-| **Churchill War Rooms** | £34 | — | **Not on the pass** |
+| **[Churchill War Rooms](/articles/churchill-war-rooms-guide/)** | £34 | — | **Not on the pass** |
 
 > ⚠️ **The View from The Shard is not in this table because its price depends on the date and time.** Go City values it at £32. The operator lists standard tickets from £28; our [Shard guide](/articles/the-shard-guide/) has the details and our [views guide](/articles/best-views-london/) compares the alternatives.
 
@@ -269,7 +269,7 @@ In September 2026 the All-Inclusive pass carried 113 attractions against the Exp
 ## What is missing
 
 * **Churchill War Rooms** — £34, not on the pass.
-* **Warner Bros Studio Tour — The Making of Harry Potter** — not on the pass. The pass includes a Harry Potter *walking tour* of London, which is a different thing.
+* **[Warner Bros Studio Tour — The Making of Harry Potter](/articles/harry-potter-studio-tour/)** — not on the pass. The pass includes a Harry Potter *walking tour* of London, which is a different thing.
 * **The Underground and buses.** Go City's FAQ: its passes "don't include public transport". You still need contactless or Oyster.
 * **Westminster Abbey's Queen's Diamond Jubilee Galleries.** The Abbey's own site states these are not included with a Go City pass and must be bought on arrival.
 
@@ -329,13 +329,13 @@ On a single short trip, half price at St Paul's and Kensington saves **£25.85**
 
 ### Merlin Annual Pass
 
-**From £139 per person.** Covers the London Eye, Madame Tussauds, SEA LIFE London and Shrek's Adventure, plus 20-plus UK attractions. Pre-booking required at all of them.
+**From £139 per person.** Covers the London Eye, Madame Tussauds, [SEA LIFE London](/articles/sea-life-london-aquarium-guide/) and [Shrek's Adventure](/articles/shreks-adventure-london-guide/), plus 20-plus UK attractions. Pre-booking required at all of them.
 
 The London Eye and Madame Tussauds booked direct come to **£56.00**. £139 only works if you do all four London sites and expect to return during the year.
 
 ### Merlin's 5-Attraction Pass — the one that does pay, from three attractions
 
-Not to be confused with the annual pass above. This is a single ticket to **five Merlin attractions — Madame Tussauds, SEA LIFE London, the London Dungeon, Shrek's Adventure and the London Eye**. It used to be sold as Merlin's Magical London. You book a London Eye time first, then have **7 days to visit the other four**, with free rescheduling.
+Not to be confused with the annual pass above. This is a single ticket to **five Merlin attractions — Madame Tussauds, SEA LIFE London, the [London Dungeon](/articles/london-dungeon-guide/), Shrek's Adventure and the London Eye**. It used to be sold as Merlin's Magical London. You book a London Eye time first, then have **7 days to visit the other four**, with free rescheduling.
 
 **From £59 online.** Booked separately, at the cheapest price each sells for, the five come to **£132**:
 

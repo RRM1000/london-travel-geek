@@ -159,7 +159,7 @@ Royal Lancaster's own site names the room to book: "Classic Family rooms... two 
 
 *The pool at London Marriott Hotel County Hall.*
 
-Mumsnet's review describes "big, airy family rooms with two double beds" in the same riverside building as the London Eye, plus a 25-metre pool in the hotel's health club, The Club at County Hall, free to guests from 7am to 9pm; there is no lifeguard, so children under 16 swim with an adult. Kids Are A Trip singles out the Executive Double Double, which sleeps four, and a two-bedroom suite for five. Marcie in Mommyland, writing from friends' reports rather than her own stay, warns that "some rooms are far from the elevators" in this converted historic building, and there is no direct step-free route to every room, so request a room near the lifts at booking, not at check-in. Big Ben and the Houses of Parliament are across the river.
+Mumsnet's review describes "big, airy family rooms with two double beds" in the same riverside building as the [London Eye](/articles/london-eye-guide/), plus a 25-metre pool in the hotel's health club, The Club at County Hall, free to guests from 7am to 9pm; there is no lifeguard, so children under 16 swim with an adult. Kids Are A Trip singles out the Executive Double Double, which sleeps four, and a two-bedroom suite for five. Marcie in Mommyland, writing from friends' reports rather than her own stay, warns that "some rooms are far from the elevators" in this converted historic building, and there is no direct step-free route to every room, so request a room near the lifts at booking, not at check-in. Big Ben and the Houses of Parliament are across the river.
 
 ### Park Plaza County Hall
 
@@ -209,7 +209,7 @@ Brown's own site lists an Interconnecting Family Room and a Two Bedroom Family S
 
 *A room at DoubleTree by Hilton London Kensington.*
 
-Family Hotel Expert, who stayed, describes a split-level family room: "a bedroom at the top and a lounge on the ground floor with a sofa bed which staff will transform into the second bedroom in the evening," plus a small children's play area next to the restaurant and a private garden. It was Crowne Plaza London Kensington until a rebrand, and Santorini Dave's older Q&A answers still use the old name. The Natural History Museum and Science Museum are a short walk away. There is no pool. The room has one proper bedroom, so it suits younger children happy in a ground-floor sofa bed more than teenagers who want a door of their own.
+Family Hotel Expert, who stayed, describes a split-level family room: "a bedroom at the top and a lounge on the ground floor with a sofa bed which staff will transform into the second bedroom in the evening," plus a small children's play area next to the restaurant and a private garden. It was Crowne Plaza London Kensington until a rebrand, and Santorini Dave's older Q&A answers still use the old name. The [Natural History Museum](/articles/natural-history-museum-guide/) and [Science Museum](/articles/science-museum-guide/) are a short walk away. There is no pool. The room has one proper bedroom, so it suits younger children happy in a ground-floor sofa bed more than teenagers who want a door of their own.
 
 ### The Ampersand Hotel
 
@@ -229,7 +229,7 @@ The Ampersand's own site names the Science Family Suite, "thoughtfully created f
 
 *A family room at Hilton London Metropole.*
 
-Family Hotel Expert, who stayed, confirms "interconnecting rooms and great family rooms which are large and well appointed," plus an indoor heated pool and a children's breakfast section with doughnuts and hot chocolate. Family Traveller's older listing adds that the largest rooms have two queen beds and a sofa bed, sleeping up to five. It sits on the busy Edgware Road, an easy walk to Hyde Park, Oxford Street and Madame Tussauds, and two minutes from Edgware Road station. It is a large conference hotel rather than a boutique one, so it suits a family who wants the pool and space over a quieter address.
+Family Hotel Expert, who stayed, confirms "interconnecting rooms and great family rooms which are large and well appointed," plus an indoor heated pool and a children's breakfast section with doughnuts and hot chocolate. Family Traveller's older listing adds that the largest rooms have two queen beds and a sofa bed, sleeping up to five. It sits on the busy Edgware Road, an easy walk to Hyde Park, Oxford Street and [Madame Tussauds](/articles/madame-tussauds-london-guide/), and two minutes from Edgware Road station. It is a large conference hotel rather than a boutique one, so it suits a family who wants the pool and space over a quieter address.
 
 ### Royal Garden Hotel, Kensington
 
@@ -239,7 +239,7 @@ Family Hotel Expert, who stayed, confirms "interconnecting rooms and great famil
 
 *The Royal Garden Hotel, Kensington Gardens.*
 
-Mumsnet's review: "deluxe options can sleep two adults and two children under twelve, cots are available, and interconnecting rooms can be guaranteed." A Globetotting review, carried by Kids Are A Trip, singles out free Micro Scooters for Hyde Park and Kensington Gardens next door, plus a "flicks and food" package of unlimited in-room movies and food delivery. Family Hotel Expert adds tepees in the room and an activity pack at check-in. Kensington Gardens and the Diana Memorial Playground are on the doorstep, and Kensington Palace is five minutes away. There is no pool. Ask for the deluxe room grade; the entry-level rooms here are not sized for a family of four.
+Mumsnet's review: "deluxe options can sleep two adults and two children under twelve, cots are available, and interconnecting rooms can be guaranteed." A Globetotting review, carried by Kids Are A Trip, singles out free Micro Scooters for Hyde Park and Kensington Gardens next door, plus a "flicks and food" package of unlimited in-room movies and food delivery. Family Hotel Expert adds tepees in the room and an activity pack at check-in. Kensington Gardens and the Diana Memorial Playground are on the doorstep, and [Kensington Palace](/articles/kensington-palace-guide/) is five minutes away. There is no pool. Ask for the deluxe room grade; the entry-level rooms here are not sized for a family of four.
 
 ### The Georgian House Hotel
 

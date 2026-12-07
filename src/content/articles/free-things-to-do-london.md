@@ -127,7 +127,7 @@ Five viewpoints charge nothing and the highest is among them. [The best views in
 
 *Free · level 35 · tickets released every Monday, three weeks ahead*
 
-**Planted terraces under a glass roof, with the Shard opposite.** Slots last an hour and you must arrive within 15 minutes of yours. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules and the walk-in restaurant route.
+**Planted terraces under a glass roof, with [the Shard](/articles/the-shard-guide/) opposite.** Slots last an hour and you must arrive within 15 minutes of yours. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules and the walk-in restaurant route.
 
 ### Tate Modern, level 10
 

@@ -166,7 +166,7 @@ Accommodation is the line that breaks most London budgets, and the one cheap opt
 ## The three lines that break a budget
 
 1. **Accommodation.** The one unavoidable expense, and Zone 2 with good transport beats Zone 1 every time.
-2. **Paid attractions.** The Tower, the Shard, Madame Tussauds and the Eye cost £25 or more each. Pick two, not six — and check [what is free](/articles/free-things-to-do-london/) before you pick at all.
+2. **Paid attractions.** The Tower, [the Shard](/articles/the-shard-guide/), [Madame Tussauds](/articles/madame-tussauds-london-guide/) and the Eye cost £25 or more each. Pick two, not six — and check [what is free](/articles/free-things-to-do-london/) before you pick at all.
 3. **Drinking.** A pint is £6–£8 in central London. Wetherspoons and the outer zones are roughly half that.
 
 Nothing else on the list moves the total much. The museums, the parks, the views, the walking and the markets are where London is generous, and no amount of careful planning saves you as much as choosing the right bed and buying two tickets instead of six.

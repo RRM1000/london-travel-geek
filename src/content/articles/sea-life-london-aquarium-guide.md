@@ -109,7 +109,7 @@ The five-attraction pass on GetYourGuide:
 
 ### The Merlin Annual Pass
 
-The pass covers SEA LIFE, the London Eye, Madame Tussauds, the London Dungeon and Shrek's Adventure, plus Merlin's theme parks. Passholders must still book a timeslot or they will not be let in. Our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) sets out the three tiers and their exclusion dates.
+The pass covers SEA LIFE, the London Eye, Madame Tussauds, the London Dungeon and Shrek's Adventure, plus Merlin's theme parks. Passholders must still book a timeslot or they will not be let in. Our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) sets out the three tiers and their exclusion dates. Our [London Pass guide](/articles/london-pass-guide/) sets the Merlin five-attraction ticket against the London Pass.
 
 ### One third off by train
 
