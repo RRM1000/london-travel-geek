@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Albert_Embank
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-05
-updatedAt: 2026-11-01
+updatedAt: 2026-12-07
 reviewBy: 2026-12-20
 sites: [london]
 canonicalSite: london
@@ -238,6 +238,8 @@ Turn off The Mall onto the gravel and you are on **Horse Guards Parade**, which 
 
 **Straight across Whitehall is the Banqueting House**, the only surviving fragment of the old Whitehall Palace, with a Rubens ceiling painted for Charles I and the site of his execution in 1649 outside it. After its summer season it opens to the general public only on **Sunday 20 December**. It is **£10 adult and free for children aged 5 to 15**, and pre-booking is recommended. Dates are on the [Banqueting House visiting page](https://www.hrp.org.uk/banqueting-house/visit/).
 
+**Next door to the Banqueting House is Gwydyr House**, where Banksy painted his tribute to Michael Caine in December 2026: two CCTV cameras on the brick for eyes, with a nose and a smile sprayed beneath. It is free to see from the pavement. Our guide to [Michael Caine's London](/articles/michael-caine-london/) has the rest of his city.
+
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="westminster-walk-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## 11. Trafalgar Square and the National Gallery
@@ -326,11 +328,12 @@ The route also works in reverse. We run it north because it finishes at the free
 - **[Fitzrovia to Mayfair](/articles/fitzrovia-mayfair-walk/)** — finishes at Green Park, across the Mall from Buckingham Palace.
 - **[The Christmas lights walk](/articles/christmas-lights-walk-london/)** — ends at the Trafalgar Square tree, as this one does; walked in reverse it takes you through Covent Garden, Soho and Regent Street after dark, November to early January.
 - **[The Christmas walk](/articles/christmas-walk-london/)** — passes the Trafalgar Square tree at its sixth stop, between the Southbank Centre's market and Leicester Square, from late November to early January.
-- **[The Banksy route](/articles/banksy-walk-london/)** — starts at the Blind Patriotism statue on Waterloo Place, five minutes west of Trafalgar Square, and passes ten originals on the way to Stoke Newington.
+- **[The Banksy route](/articles/banksy-walk-london/)** — starts at the Michael Caine tribute on Gwydyr House, next to the Banqueting House at stop 10, and passes eleven originals on the way to Stoke Newington.
 
 ## What to do with the rest of the day
 
 - **[The Westminster area guide](/articles/westminster-area-guide/)** — the Cathedral, Millbank and Tate Britain, where to eat, and where to stay.
+- **[Michael Caine's London](/articles/michael-caine-london/)** — the Banksy on Gwydyr House, Admiralty Arch from *The Ipcress File*, and his birthplace plaque in Rotherhithe.
 - **[Houses of Parliament tours and Big Ben](/articles/houses-of-parliament-tour-guide/)** — the paid tours, the 334-step Big Ben climb and the free ways in, for stop 2.
 - **[The best walking tours in London](/articles/best-walking-tours-london/)** — the same ground with a guide, from a Blue Badge walk round the Abbey to the Changing of the Guard.
 - **[The South Bank walk](/articles/south-bank-walk/)** — starts on the far side of Westminster Bridge and runs east to Tower Bridge. The two make a full day.

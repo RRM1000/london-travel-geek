@@ -146,25 +146,25 @@ export const routeConnections: Record<string, RouteConnection[]> = {
       label: "Shoreditch and Spitalfields: Columbia Road to Petticoat Lane",
       where: "The Old Truman Brewery",
       detail:
-        "Stop 7 of this route is in Ely's Yard, beside stop 5 of that one. Break off there for Brick Lane and Spitalfields. 11 stops, 2.6km.",
+        "Stop 8 of this route is in Ely's Yard, beside stop 5 of that one. Break off there for Brick Lane and Spitalfields. 11 stops, 2.6km.",
     },
   ],
   "shoreditch-spitalfields-walk": [
     {
       slug: "banksy-walk-london",
-      label: "The Banksy route: Waterloo Place to Stoke Newington",
+      label: "The Banksy route: Whitehall to Stoke Newington",
       where: "The Old Truman Brewery",
       detail:
-        "Its stop 7, the Pink Car in Ely's Yard, is beside stop 5. Ten original Banksys, with one Tube ride and one Overground train. 8 stops.",
+        "Its stop 8, the Pink Car in Ely's Yard, is beside stop 5. Eleven original Banksys, with one Tube ride and one Overground train. 9 stops.",
     },
   ],
   "westminster-walk": [
     {
       slug: "banksy-walk-london",
-      label: "The Banksy route: Waterloo Place to Stoke Newington",
+      label: "The Banksy route: Whitehall to Stoke Newington",
       where: "Trafalgar Square",
       detail:
-        "Starts at Waterloo Place, five minutes west of where this one ends. Ten original Banksys, 8 stops.",
+        "Starts at Banksy's Michael Caine tribute on Gwydyr House, Whitehall, five minutes south of where this one ends. Eleven original Banksys, 9 stops.",
     },
     {
       slug: "covent-garden-walk",

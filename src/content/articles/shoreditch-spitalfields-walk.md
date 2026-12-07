@@ -310,7 +310,7 @@ The walk is **flat and paved throughout** and never more than about five minutes
 ## Carry on walking
 
 - **[City of London: Bank to Tower Bridge](/articles/city-of-london-walk/)** — starts at Bank, a short walk south of Spitalfields.
-- **[The Banksy route](/articles/banksy-walk-london/)** — its stop 7, the Pink Car in Ely's Yard, is beside stop 5 here and the ninth original Banksy on the way from Waterloo Place.
+- **[The Banksy route](/articles/banksy-walk-london/)** — its stop 8, the Pink Car in Ely's Yard, is beside stop 5 here and the tenth original Banksy on the way from Whitehall.
 
 ## What to do with the rest of the day
 

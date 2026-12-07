@@ -186,7 +186,7 @@ Every one of these is free, mapped stop by stop, and says what is open on which 
 - **[Fitzrovia to Mayfair](/articles/fitzrovia-mayfair-walk/)** — Fitzroy Square to Savile Row, the arcades and Green Park
 - **[Wapping to Canary Wharf](/articles/wapping-canary-wharf-walk/)** — four historic riverside pubs, the Ornamental Canal and Limehouse Basin
 - **[Canary Wharf to Greenwich](/articles/canary-wharf-greenwich-walk/)** — under the river through the foot tunnel
-- **[The Banksy route](/articles/banksy-walk-london/)** — ten surviving originals, St James's to Stoke Newington
+- **[The Banksy route](/articles/banksy-walk-london/)** — eleven surviving originals, Whitehall to Stoke Newington
 
 [All walks →](/tags/walks/) · [Thames walks](/articles/london-walks-along-the-thames/) · [Canal walks](/articles/best-canal-walks-london/) · [Guided walking tours](/articles/best-walking-tours-london/)
 

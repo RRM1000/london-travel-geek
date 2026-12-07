@@ -1,22 +1,22 @@
 ---
-title: "The London Banksy Route: Ten Originals from St James's to Stoke Newington"
-seoTitle: "Banksy Walking Route London: Map of 10 Originals"
-description: "A numbered route past ten original Banksys still standing in London, from the 2026 statue on Waterloo Place to the 2001 Royal Family in Stoke Newington — on foot, with one Tube ride and one Overground train where the walk would otherwise drag."
+title: "The London Banksy Route: Eleven Originals from Whitehall to Stoke Newington"
+seoTitle: "Banksy Walking Route London: Map of 11 Originals"
+description: "A numbered route past eleven original Banksys still standing in London, from the December 2026 Michael Caine tribute on Whitehall to the 2001 Royal Family in Stoke Newington — on foot, with one Tube ride and one Overground train where the walk would otherwise drag."
 heroImage: "../../assets/articles/banksy-walk-london/blind-patriotism-waterloo-place.jpg"
 heroImageAlt: "Banksy's Blind Patriotism statue on its plinth on Waterloo Place, a flag blowing across the figure's face, with a crowd photographing it from behind green barriers"
 publishedAt: 2026-09-14
-updatedAt: 2026-10-26
-reviewBy: 2027-02-01
+updatedAt: 2026-12-07
+reviewBy: 2026-12-21
 sites: [london]
 canonicalSite: london
 category: "London areas"
-tags: [Banksy, street art, walks, free things to do, Shoreditch, City of London, Stoke Newington]
+tags: [Banksy, street art, walks, free things to do, Michael Caine, Westminster, Shoreditch, City of London, Stoke Newington]
 draft: false
 faq:
   - q: "Is there a walking route to see Banksy in London?"
-    a: "Yes. This route passes ten original Banksys at eight stops: Blind Patriotism on Waterloo Place, the Stargazing Children at Centre Point, the Cannon Street rat, the two Basquiat murals in the Beech Street tunnel, the I Love London rat on Chiswell Street, the two Foundry pieces on art'otel Hoxton, the Pink Car off Brick Lane and the Royal Family in Stoke Newington. Most of it is on foot, with the Central line from Tottenham Court Road to Bank and the Weaver line from Liverpool Street to Stoke Newington covering the two longest gaps."
+    a: "Yes. This route passes eleven original Banksys at nine stops: the Michael Caine tribute on Gwydyr House in Whitehall, Blind Patriotism on Waterloo Place, the Stargazing Children at Centre Point, the Cannon Street rat, the two Basquiat murals in the Beech Street tunnel, the I Love London rat on Chiswell Street, the two Foundry pieces on art'otel Hoxton, the Pink Car off Brick Lane and the Royal Family in Stoke Newington. Most of it is on foot, with the Central line from Tottenham Court Road to Bank and the Weaver line from Liverpool Street to Stoke Newington covering the two longest gaps."
   - q: "How long does the Banksy route take?"
-    a: "About three and a half hours with time at each stop. The Tube ride from Centre Point to the Cannon Street rat takes about 27 minutes door to door, and the Overground leg from the Pink Car to the Royal Family about 47 minutes, both by TfL's own journey planner. Stop at the Pink Car and it is closer to two and a half hours."
+    a: "About three and three-quarter hours with time at each stop. The Tube ride from Centre Point to the Cannon Street rat takes about 27 minutes door to door, and the Overground leg from the Pink Car to the Royal Family about 47 minutes, both by TfL's own journey planner. Stop at the Pink Car and it is closer to two and three-quarter hours."
   - q: "Is the Banksy route free?"
     a: "Every Banksy on the route is free, outdoors and on a public street, passage or yard. You pay only the Tube and Overground fares for the two rides, and for the London Transport Museum if you take that detour. The London Museum, which shows Banksy's piranhas, is free to enter."
   - q: "Where are Banksy's piranhas now?"
@@ -24,18 +24,18 @@ faq:
   - q: "Can you see the 2024 Banksy animals on this route?"
     a: "No. Only three of the nine animals Banksy painted in August 2024 are still in place — the elephants in Chelsea, the pelicans in Walthamstow and the rhino in Charlton — and none of them is near this route. The monkeys on Brick Lane, which would have been on it, were removed by Transport for London in December 2024."
   - q: "Are the Banksys on this route damaged?"
-    a: "Some are. The Cannon Street rat is faded, the Pink Car is weathered, and the Stargazing Children at Centre Point has been damaged with paint. The Basquiat pair, the I Love London rat, the Foundry pieces and the Royal Family are in much better condition, and Blind Patriotism is a statue behind fencing rather than paint on a wall."
+    a: "Some are. The Cannon Street rat is faded, the Pink Car is weathered, and the Stargazing Children at Centre Point has been damaged with paint. The Basquiat pair, the I Love London rat, the Foundry pieces and the Royal Family are in much better condition, and Blind Patriotism is a statue behind fencing rather than paint on a wall. The Michael Caine tribute, painted in December 2026, is the newest, on the wall of a government building."
 ---
 
 **Every stop on this route is a Banksy still in place in 2026.**
 
-It runs from **Waterloo Place in St James's to Stoke Newington**, past **ten original Banksys at eight stops**: a 2026 statue, a 2025 mural, three rats spanning twenty years, two tributes to Basquiat, two stencils rescued from a demolished nightclub, a pink car in a perspex box, and one of the earliest pieces he painted in London.
+It runs from **Whitehall to Stoke Newington**, past **eleven original Banksys at nine stops**: a December 2026 tribute to Michael Caine, a 2026 statue, a 2025 mural, three rats spanning twenty years, two tributes to Basquiat, two stencils rescued from a demolished nightclub, a pink car in a perspex box, and one of the earliest pieces he painted in London.
 
-**Two legs are ridden:** the Central line from Centre Point to the City, and the Overground from Liverpool Street to Stoke Newington. Everything else is on foot. Allow **about three and a half hours**.
+**Two legs are ridden:** the Central line from Centre Point to the City, and the Overground from Liverpool Street to Stoke Newington. Everything else is on foot. Allow **about three and three-quarter hours**.
 
 For every surviving Banksy in London, including the ones this route does not reach, see our [guide to Banksy and London street art](/articles/london-street-art/).
 
-> 💡 **The Short Version:** Go on a **Sunday** and start at **Blind Patriotism** on Waterloo Place at about 11am. Walk to **Centre Point**, take the **Central line from Tottenham Court Road to Bank**, and eat at **The Oyster Shed** by the Cannon Street rat. Walk up through the Barbican to Shoreditch and the **Pink Car** off Brick Lane, then take the **Weaver line from Liverpool Street to Stoke Newington** for the **Royal Family**. Short on time? Stop at the Pink Car.
+> 💡 **The Short Version:** Go on a **Sunday** and start at **Banksy's Michael Caine tribute** on Whitehall at about 10.45am, then walk to **Blind Patriotism** on Waterloo Place and on to **Centre Point**. Take the **Central line from Tottenham Court Road to Bank**, and eat at **The Oyster Shed** by the Cannon Street rat. Walk up through the Barbican to Shoreditch and the **Pink Car** off Brick Lane, then take the **Weaver line from Liverpool Street to Stoke Newington** for the **Royal Family**. Short on time? Stop at the Pink Car.
 
 ## The route
 
@@ -43,7 +43,7 @@ For every surviving Banksy in London, including the ones this route does not rea
   <summary>
     <span>Map of the route, numbered in order</span>
   </summary>
-  <div class="restaurant-map" data-route-map="banksy-walk-london" role="region" aria-label="Numbered map of the Banksy route from Waterloo Place to Stoke Newington">
+  <div class="restaurant-map" data-route-map="banksy-walk-london" role="region" aria-label="Numbered map of the Banksy route from Whitehall to Stoke Newington">
     <p>Loading the map…</p>
   </div>
   <div class="restaurant-map-legend" aria-label="Map key">
@@ -55,33 +55,50 @@ For every surviving Banksy in London, including the ones this route does not rea
   </noscript>
 </details>
 
-*The dashed line joins the stops in order. From 2 to 3 and from 7 to 8 you are on a train, so across those two legs it is a straight line rather than a street route.*
+*The dashed line joins the stops in order. From 3 to 4 and from 8 to 9 you are on a train, so across those two legs it is a straight line rather than a street route.*
 
 **Put it on your phone in three parts:**
 
-- **[Part 1: Waterloo Place to Centre Point →](https://www.google.com/maps/dir/?api=1&origin=51.506878,-0.132431&destination=51.51611,-0.130139&travelmode=walking)** on foot.
+- **[Part 1: Whitehall to Centre Point →](https://www.google.com/maps/dir/?api=1&origin=51.504156,-0.125828&destination=51.51611,-0.130139&waypoints=51.506878,-0.132431&travelmode=walking)** on foot, through stop 2.
 - **[Centre Point to the Cannon Street rat →](https://www.google.com/maps/dir/?api=1&origin=51.51611,-0.130139&destination=51.509389,-0.090914&travelmode=transit)** by Tube.
-- **[Part 2: Cannon Street to the Pink Car →](https://www.google.com/maps/dir/?api=1&origin=51.509389,-0.090914&destination=51.521055,-0.073417&waypoints=51.520855,-0.094043%7C51.521038,-0.091486%7C51.526219,-0.083246&travelmode=walking)** on foot, through stops 4, 5 and 6.
+- **[Part 2: Cannon Street to the Pink Car →](https://www.google.com/maps/dir/?api=1&origin=51.509389,-0.090914&destination=51.521055,-0.073417&waypoints=51.520855,-0.094043%7C51.521038,-0.091486%7C51.526219,-0.083246&travelmode=walking)** on foot, through stops 5, 6 and 7.
 - **[Part 3: The Pink Car to the Royal Family →](https://www.google.com/maps/dir/?api=1&origin=51.521055,-0.073417&destination=51.561867,-0.080576&travelmode=transit)** by Overground.
 
 | # | Stop | Banksys | Cost | Getting there |
 | --- | --- | --- | --- | --- |
-| **1** | Waterloo Place | Blind Patriotism | Free | Start, near Piccadilly Circus |
-| **2** | Centre Point | Stargazing Children | Free | Walk, 15 min |
+| **1** | Gwydyr House, Whitehall | The Michael Caine tribute | Free | Start, near Westminster and Charing Cross |
+| **2** | Waterloo Place | Blind Patriotism | Free | Walk, 9 min |
+| **3** | Centre Point | Stargazing Children | Free | Walk, 15 min |
 | **+** | London Transport Museum | The Croydon clock rat | **Ticket** | Detour, before the Tube |
-| **3** | Steelyard Passage | The Cannon Street rat | Free | **Central line** to Bank, about 27 min door to door |
-| **4** | Beech Street tunnel | The Basquiat pair | Free | Walk, 25 min |
+| **4** | Steelyard Passage | The Cannon Street rat | Free | **Central line** to Bank, about 27 min door to door |
+| **5** | Beech Street tunnel | The Basquiat pair | Free | Walk, 25 min |
 | **+** | London Museum, Smithfield | The piranhas | Free | Detour, 11 min |
-| **5** | Chiswell Street | The I Love London rat | Free | Walk, 3 min |
-| **6** | art'otel Hoxton | The Foundry pair | Free | Walk, 15 min |
-| **7** | Ely's Yard, Old Truman Brewery | The Pink Car | Free | Walk, 15 min |
-| **8** | Stoke Newington Church Street | The Royal Family | Free | **Weaver line** to Stoke Newington, about 47 min door to door |
+| **6** | Chiswell Street | The I Love London rat | Free | Walk, 3 min |
+| **7** | art'otel Hoxton | The Foundry pair | Free | Walk, 15 min |
+| **8** | Ely's Yard, Old Truman Brewery | The Pink Car | Free | Walk, 15 min |
+| **9** | Stoke Newington Church Street | The Royal Family | Free | **Weaver line** to Stoke Newington, about 47 min door to door |
 
 ---
 
-## 1. Blind Patriotism, Waterloo Place
+## 1. The Michael Caine tribute, Whitehall
 
-**The newest Banksy in London, and the only one that is a statue.** A man in a business suit steps off his plinth while the flag he is carrying blows back across his face, so he is walking off the edge blind.
+**Two CCTV cameras on a brick wall of Gwydyr House serve as the eyes**, above a sprayed U-shaped nose and a smile with a slight smirk: a face that resembles Michael Caine, who died on 1 December 2026, aged 93. Banksy claimed it on Instagram on **Monday 7 December 2026** with the caption "R.I.P. Michael Caine".
+
+Gwydyr House is the Wales Office, a Grade II* listed mansion of 1772 on Whitehall, next door to the Banqueting House. **The piece is small and easy to walk past**: look for the two cameras.
+
+**It is on a government building**, and the Banksy judge on the Royal Courts of Justice was removed in 2025, so see it while you can. Free, from the pavement, at any hour.
+
+![The corner of Gwydyr House on Whitehall, its name carved in a stone band below a Whitehall SW1 street sign on the brick wall](../../assets/articles/banksy-walk-london/gwydyr-house-whitehall.jpg)
+
+*Gwydyr House, Whitehall. Photo: [Steph Gray](https://commons.wikimedia.org/wiki/File:Wales_Office,_Gwydyr_House,_Whitehall.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+
+For his birthplace plaque, Langan's and the *Alfie* and *Ipcress File* locations, see our guide to [Michael Caine's London](/articles/michael-caine-london/).
+
+**To stop 2:** north up Whitehall and west to Waterloo Place, about nine minutes.
+
+## 2. Blind Patriotism, Waterloo Place
+
+**The only Banksy in London that is a statue.** A man in a business suit steps off his plinth while the flag he is carrying blows back across his face, so he is walking off the edge blind.
 
 It went up overnight on **29 April 2026**, outside the Athenaeum club, and Banksy confirmed it was his the next day.
 
@@ -93,9 +110,9 @@ It is a few minutes from Piccadilly Circus and impossible to miss.
 
 *Blind Patriotism, on Waterloo Place.*
 
-**To stop 2:** north up Regent Street St James's and through Soho to Centre Point, about fifteen minutes.
+**To stop 3:** north up Regent Street St James's and through Soho to Centre Point, about fifteen minutes.
 
-## 2. Stargazing Children, Centre Point
+## 3. Stargazing Children, Centre Point
 
 **Two children lying on their backs on the pavement, one pointing up at the sky**, stencilled at the foot of Centre Point in **December 2025**. The same image appeared on Queen's Mews in Bayswater the same week.
 
@@ -107,7 +124,7 @@ The Centre Point version is on **St Giles Square**, at the junction of New Oxfor
 
 *The Stargazing Children, after the paint attack.*
 
-**To stop 3: take the Tube.** Walking is about 45 minutes with nothing to see. Walk to **Tottenham Court Road** and take the **Central line eastbound to Bank**, four stops: **about 27 minutes door to door**, with six minutes to the station, seven on the train and fourteen from Bank down Cousin Lane to the river.
+**To stop 4: take the Tube.** Walking is about 45 minutes with nothing to see. Walk to **Tottenham Court Road** and take the **Central line eastbound to Bank**, four stops: **about 27 minutes door to door**, with six minutes to the station, seven on the train and fourteen from Bank down Cousin Lane to the river.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="banksy-walk-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -125,7 +142,7 @@ TfL took the door away to protect it. Since **August 2025** it has been fixed to
 
 *The London Transport Museum, Covent Garden Piazza.*
 
-## 3. The Cannon Street rat
+## 4. The Cannon Street rat
 
 **One of the last of Banksy's early London rats**, stencilled in **Steelyard Passage**, the lit footpath that takes the Thames Path underneath Cannon Street station.
 
@@ -133,11 +150,11 @@ It is **small and faded**, with no sign or frame, and easy to walk past, so look
 
 **Go at the weekend if you can**: the passage is a commuter route on weekdays and almost empty on a Sunday morning.
 
-**To stop 4:** north through Bank and Moorgate to the Barbican, about 25 minutes.
+**To stop 5:** north through Bank and Moorgate to the Barbican, about 25 minutes.
 
 <div data-stay-strip></div>
 
-## 4. The Basquiat pair, Beech Street
+## 5. The Basquiat pair, Beech Street
 
 **Two murals painted in 2017** for the Barbican's Basquiat exhibition. One reworks Basquiat's crown as a ferris wheel. The other shows a figure in Basquiat's own style being searched by the police, a few metres from the gallery that was showing his work.
 
@@ -153,19 +170,19 @@ It is **small and faded**, with no sign or frame, and easy to walk past, so look
 
 *The police search mural, at Beech Street.*
 
-**To stop 5:** out of the tunnel's eastern end and along Chiswell Street, three minutes.
+**To stop 6:** out of the tunnel's eastern end and along Chiswell Street, three minutes.
 
 ## The detour: the piranhas at the London Museum
 
 **From 28 November 2026, one of the 2024 animals is back on show.** Banksy's piranhas — a shoal painted on the glass of a City of London police sentry box, so it read as an aquarium — appeared on Ludgate Hill in August 2024 and have been in storage since.
 
-They are on display at the **new London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 4 and 5.
+They are on display at the **new London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 5 and 6.
 
 ![The Victorian market building at Smithfield with its green-domed corner tower, on a clear morning](../../assets/articles/banksy-walk-london/london-museum-smithfield.jpg)
 
 *Smithfield, the London Museum's new home.*
 
-## 5. The I Love London rat, Chiswell Street
+## 6. The I Love London rat, Chiswell Street
 
 A rat wearing a medallion holds up a placard that says **I Love London**, on the wall at **52 Chiswell Street**.
 
@@ -177,11 +194,11 @@ It has a plastic cover and has still been attacked several times; the panel unde
 
 *The I Love London rat, on Chiswell Street.*
 
-**To stop 6:** north-east to the Old Street end of Great Eastern Street, about fifteen minutes.
+**To stop 7:** north-east to the Old Street end of Great Eastern Street, about fifteen minutes.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="banksy-walk-london-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-## 6. The Foundry pair, art'otel Hoxton
+## 7. The Foundry pair, art'otel Hoxton
 
 **A giant rat and a television being thrown out of a window**, both painted in **2004** on the back wall of The Foundry, the bar that stood on this corner.
 
@@ -189,9 +206,9 @@ They were salvaged when the site was demolished and mounted on the **art'otel Lo
 
 They are on the outside of the hotel at **1–3 Rivington Street**, on the Great Eastern Street corner. **You do not need to go in.** The rat is holding a knife and fork.
 
-**To stop 7:** east across Shoreditch High Street to Brick Lane and south to the Truman Brewery, about fifteen minutes.
+**To stop 8:** east across Shoreditch High Street to Brick Lane and south to the Truman Brewery, about fifteen minutes.
 
-## 7. The Pink Car, Old Truman Brewery
+## 8. The Pink Car, Old Truman Brewery
 
 **An old pink car sealed in a perspex box** in **Ely's Yard**, the yard behind the Old Truman Brewery. It sits next to another old car by the street artist D*Face.
 
@@ -203,9 +220,9 @@ They are on the outside of the hotel at **1–3 Rivington Street**, on the Great
 
 *The Old Truman Brewery's bridge, over Brick Lane.*
 
-**To stop 8: take the Overground.** Walk to **Liverpool Street** and take the **Weaver line to Stoke Newington**, then walk up to Church Street. It is **about 47 minutes door to door**: 18 minutes to Liverpool Street, 13 on the train and 16 from Stoke Newington station.
+**To stop 9: take the Overground.** Walk to **Liverpool Street** and take the **Weaver line to Stoke Newington**, then walk up to Church Street. It is **about 47 minutes door to door**: 18 minutes to Liverpool Street, 13 on the train and 16 from Stoke Newington station.
 
-## 8. The Royal Family, Stoke Newington
+## 9. The Royal Family, Stoke Newington
 
 **One of Banksy's earliest London works.** A mock royal family waves from a balcony halfway up the side of a building on **Stoke Newington Church Street**, where it has been since 2001.
 
@@ -223,13 +240,13 @@ It is free and visible from the pavement at any hour. Stoke Newington station, o
 
 ## Where to eat
 
-**The Oyster Shed, at stop 3.** A Young's pub at **1 Angel Lane**, right by Steelyard Passage. Open **Monday to Saturday 10am to 11pm** with food from noon to 10pm, and **Sunday 11am to 5pm** with food from noon to 4pm.
+**The Oyster Shed, at stop 4.** A Young's pub at **1 Angel Lane**, right by Steelyard Passage. Open **Monday to Saturday 10am to 11pm** with food from noon to 10pm, and **Sunday 11am to 5pm** with food from noon to 4pm.
 
 ![A plate of oysters with lemon and two pints on an outdoor table by the Thames, with London Bridge and the Shard across the river](../../assets/articles/banksy-walk-london/oyster-shed-river-terrace.jpg)
 
 *The Oyster Shed, by the river.*
 
-**Upmarket and Ely's Yard, at stop 7.** **Upmarket, at 83 Brick Lane**, is the Truman Brewery's food hall, with more than forty street food traders. It is open **every day, 11am to 6pm Monday to Saturday and 10am to 6pm on Sunday**. The food trucks in Ely's Yard, next to the Pink Car, also trade **seven days a week**. Eat here before the train if you are going on to Stoke Newington.
+**Upmarket and Ely's Yard, at stop 8.** **Upmarket, at 83 Brick Lane**, is the Truman Brewery's food hall, with more than forty street food traders. It is open **every day, 11am to 6pm Monday to Saturday and 10am to 6pm on Sunday**. The food trucks in Ely's Yard, next to the Pink Car, also trade **seven days a week**. Eat here before the train if you are going on to Stoke Newington.
 
 ![Street food stalls under strings of bunting inside Upmarket at the Old Truman Brewery, with the Upmarket sign hanging at the entrance](../../assets/articles/banksy-walk-london/upmarket-brick-lane.jpg)
 
@@ -255,29 +272,30 @@ For the rest of Brick Lane and Spitalfields, see the [Shoreditch area guide](/ar
 
 Only the two museum detours and the places to eat have opening hours.
 
-**Blind Patriotism is waiting on a council decision**, and the Stargazing Children was damaged within months of appearing, so see the one you most want soon.
+**Blind Patriotism is waiting on a council decision**, the Michael Caine tribute is on a government building, and the Stargazing Children was damaged within months of appearing, so see the one you most want soon.
 
-**On time of day:** on a Sunday, leave Waterloo Place at about 11am. The Tube gets you to Steelyard Passage around noon, when the Oyster Shed's Sunday kitchen opens. After lunch you are through the empty City and at the Pink Car by about 2pm, an hour before Brick Lane's street market packs up at 3pm, and in Stoke Newington by about 3pm.
+**On time of day:** on a Sunday, start on Whitehall at about 10.45am and leave Waterloo Place at about 11am. The Tube gets you to Steelyard Passage around noon, when the Oyster Shed's Sunday kitchen opens. After lunch you are through the empty City and at the Pink Car by about 2pm, an hour before Brick Lane's street market packs up at 3pm, and in Stoke Newington by about 3pm.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="banksy-walk-london-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Getting there and back
 
-**Start:** Piccadilly Circus (Bakerloo, Piccadilly) is a few minutes from Waterloo Place; Charing Cross is about ten. **Finish:** Stoke Newington, on the Weaver line back to Liverpool Street.
+**Start:** Westminster (Circle, District, Jubilee) is about 300 metres from Gwydyr House, and Charing Cross (Bakerloo, Northern) about 400 metres. To start at stop 2 instead, Piccadilly Circus is a few minutes from Waterloo Place. **Finish:** Stoke Newington, on the Weaver line back to Liverpool Street.
 
-**The easy place to stop is stop 7**, a few minutes' walk from Shoreditch High Street station, with nine of the ten works seen and the food nearby. Stoke Newington adds 47 minutes.
+**The easy place to stop is stop 8**, a few minutes' walk from Shoreditch High Street station, with ten of the eleven works seen and the food nearby. Stoke Newington adds 47 minutes.
 
 **Paying for the rides:** tap in and out with the same contactless card or phone on both the Tube and the Overground. Our [guide to London fares](/articles/london-public-transport-costs-and-fares/) explains the daily cap.
 
 ## Carry on walking
 
-- **[Shoreditch and Spitalfields](/articles/shoreditch-spitalfields-walk/)** — its stop 5 is the Old Truman Brewery, beside the Pink Car at stop 7. Break off there for Brick Lane, Christ Church and Spitalfields Market.
-- **[Westminster: the bridge to Trafalgar Square](/articles/westminster-walk/)** — finishes five minutes from Waterloo Place, so walk it first and start this one straight after.
-- **[The City of London](/articles/city-of-london-walk/)** — starts at Bank, where the Central line drops you before stop 3.
+- **[Shoreditch and Spitalfields](/articles/shoreditch-spitalfields-walk/)** — its stop 5 is the Old Truman Brewery, beside the Pink Car at stop 8. Break off there for Brick Lane, Christ Church and Spitalfields Market.
+- **[Westminster: the bridge to Trafalgar Square](/articles/westminster-walk/)** — passes Gwydyr House at Horse Guards and finishes at Trafalgar Square, five minutes from stop 1, so walk it first and start this one straight after.
+- **[The City of London](/articles/city-of-london-walk/)** — starts at Bank, where the Central line drops you before stop 4.
 
 ## What to do with the rest of the day
 
 - **[Banksy and London street art](/articles/london-street-art/)** — every surviving Banksy in London, the 2024 animals and the indoor collections.
+- **[Michael Caine's London](/articles/michael-caine-london/)** — the story behind stop 1, with his birthplace plaque in Rotherhithe, Langan's Brasserie and the *Alfie* and *Ipcress File* locations.
 - **[The Shoreditch area guide](/articles/shoreditch-area-guide/)** — the murals on Rivington, Redchurch and Hanbury Streets, which change month to month.
 - **[Free things to do in London](/articles/free-things-to-do-london/)** — every Banksy on this route costs nothing.
 - **[London's best markets](/articles/best-london-markets/)** — where Brick Lane and the Truman Brewery markets sit among the rest.

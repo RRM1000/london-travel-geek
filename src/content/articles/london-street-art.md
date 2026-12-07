@@ -1,7 +1,7 @@
 ---
 title: "Banksy and London Street Art: What's Still There"
 seoTitle: "Banksy in London 2026: What Survives + Street Art Map"
-description: "Fifteen Banksys still standing and the ones that are gone, a walking route past the central London ones, the Banksy pieces you can see indoors, where the city's other street art actually is, and where to buy a print."
+description: "Sixteen Banksys still standing and the ones that are gone, a walking route past the central London ones, the Banksy pieces you can see indoors, where the city's other street art actually is, and where to buy a print."
 heroImage: "../../assets/articles/london-street-art/london-street-art.jpg"
 heroImageAlt: "A large painted mural covering a brick wall on Bacon Street off Brick Lane"
 heroImageCredit: "Fred Romero"
@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Bacon_Street.
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-03
-updatedAt: 2026-10-26
-reviewBy: 2027-01-25
+updatedAt: 2026-12-07
+reviewBy: 2026-12-21
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,7 +18,7 @@ tags: [street art, Banksy, free things to do, things to do, Shoreditch]
 draft: false
 faq:
   - q: "Where can I see Banksy in London?"
-    a: "Fifteen works are still viewable as originals. Ten of them fit on one route from Waterloo Place to Stoke Newington, walking with one Tube ride and one Overground train: Blind Patriotism, the 2026 statue; the Stargazing Children at Centre Point; the Cannon Street and Chiswell Street rats; two 2017 Basquiat tributes in the Beech Street tunnel; two 2004 stencils rescued from The Foundry on art'otel Hoxton; the Pink Car at the Old Truman Brewery; and the 2001 Royal Family in Stoke Newington. Of the 2024 animal series only the Chelsea elephants, the Walthamstow pelicans and the Charlton rhino remain in place, and the piranhas are on show at the London Museum."
+    a: "Sixteen works are still viewable as originals. Eleven of them fit on one route from Whitehall to Stoke Newington, walking with one Tube ride and one Overground train: the Michael Caine tribute on Gwydyr House, painted in December 2026; Blind Patriotism, the 2026 statue; the Stargazing Children at Centre Point; the Cannon Street and Chiswell Street rats; two 2017 Basquiat tributes in the Beech Street tunnel; two 2004 stencils rescued from The Foundry on art'otel Hoxton; the Pink Car at the Old Truman Brewery; and the 2001 Royal Family in Stoke Newington. Of the 2024 animal series only the Chelsea elephants, the Walthamstow pelicans and the Charlton rhino remain in place, and the piranhas are on show at the London Museum."
   - q: "Are Banksy works still in place?"
     a: "Some. Six of the nine 2024 animals have been removed, stolen, dismantled or swapped for a replica, and the Royal Courts of Justice mural was scrubbed off within two days. This guide marks which are gone."
   - q: "Where is the best street art in London?"
@@ -35,11 +35,11 @@ Most Banksy maps of London send you to walls where the work no longer exists. Pi
 
 Brick Lane, where much of the second half sits, is also ranked in our [best streets in London](/articles/best-streets-london/).
 
-**Fifteen Banksys are still viewable as originals in situ**: the Cannon Street rat, the I Love London rat on Chiswell Street, the two Basquiat tributes, the two Foundry pieces now on the front of art'otel Hoxton, the Pink Car at the Old Truman Brewery, the Bermondsey fishing boy, the Royal Family in Stoke Newington, the Chelsea elephants, the Walthamstow pelicans, the Charlton rhino, the Finsbury Park tree, the Stargazing Children at Centre Point, and Blind Patriotism at Waterloo Place. Everything else has been removed, stolen, boarded over, scrubbed off or replaced with a replica.
+**Sixteen Banksys are still viewable as originals in situ**: the Cannon Street rat, the I Love London rat on Chiswell Street, the two Basquiat tributes, the two Foundry pieces now on the front of art'otel Hoxton, the Pink Car at the Old Truman Brewery, the Bermondsey fishing boy, the Royal Family in Stoke Newington, the Chelsea elephants, the Walthamstow pelicans, the Charlton rhino, the Finsbury Park tree, the Stargazing Children at Centre Point, Blind Patriotism at Waterloo Place, and the Michael Caine tribute on Whitehall. Everything else has been removed, stolen, boarded over, scrubbed off or replaced with a replica.
 
-> 💡 **The Short Version:** **Ten of the fifteen are on one route**. Our [Banksy route](/articles/banksy-walk-london/) runs from **Blind Patriotism** at Waterloo Place to the **Royal Family** in Stoke Newington in about three and a half hours, with one Tube ride and one Overground train. The **2024 animal series** left work across the city, though six of the nine have gone. **Leake Street** is legal graffiti under Waterloo and repainted constantly. **Shoreditch** is the densest area.
+> 💡 **The Short Version:** **Eleven of the sixteen are on one route**. Our [Banksy route](/articles/banksy-walk-london/) runs from the **Michael Caine tribute** on Whitehall, painted in December 2026, to the **Royal Family** in Stoke Newington in about three and three-quarter hours, with one Tube ride and one Overground train. The **2024 animal series** left work across the city, though six of the nine have gone. **Leake Street** is legal graffiti under Waterloo and repainted constantly. **Shoreditch** is the densest area.
 
-*Status of each work as of October 2026.*
+*Status of each work as of 7 December 2026.*
 
 ## Where they are
 
@@ -53,11 +53,11 @@ Brick Lane, where much of the second half sits, is also ranked in our [best stre
 | **Walthamstow** | Banksy's pelicans |
 | **Charlton** | Banksy's rhinoceros |
 | **Bermondsey** | Banksy's fishing boy, on the Thames Path |
-| **Trafalgar Square** | Blind Patriotism, the 2026 statue |
+| **Trafalgar Square and Whitehall** | Blind Patriotism, the 2026 statue, and the Michael Caine tribute |
 | **Hackney Wick** | Large-scale murals along the canal |
 | **Brixton** | The Bowie mural, locally listed |
 
-**[See ten of them in one day →](/articles/banksy-walk-london/)** Eight stops from Waterloo Place to Stoke Newington, with a map, the Tube and Overground legs, and what you can see at each. The short version is at the bottom of this page.
+**[See eleven of them in one day →](/articles/banksy-walk-london/)** Nine stops from Whitehall to Stoke Newington, with a map, the Tube and Overground legs, and what you can see at each. The short version is at the bottom of this page.
 
 **For every Banksy ever recorded in London**, including the ones that have gone, [Banksy Map](https://banksymap.com/explore/london-map/) plots them all with photographs.
 
@@ -73,7 +73,7 @@ One of Banksy's **earliest surviving London rats**, stencilled in **Steelyard Pa
 
 **Free and on a public riverside path.** There is no marker or protective perspex. It is **small and faded**, so walk the passage slowly.
 
-It is a few minutes from Cannon Street station, and easy to combine with the Basquiat pair at the Barbican and the I Love London rat on Chiswell Street, about half an hour's walk north. These are stops 3 to 5 of our [Banksy walk](/articles/banksy-walk-london/).
+It is a few minutes from Cannon Street station, and easy to combine with the Basquiat pair at the Barbican and the I Love London rat on Chiswell Street, about half an hour's walk north. These are stops 4 to 6 of our [Banksy walk](/articles/banksy-walk-london/).
 
 **Go on a weekend if you want the street to yourself.** The City is crowded at 8.30 on a weekday and deserted on a Sunday.
 
@@ -176,6 +176,14 @@ Banksy put up nine animal works across London over nine days in August 2024. **S
 ---
 
 ## Later work, and what happened to it
+
+### The Michael Caine tribute, Whitehall
+
+*Free · December 2026 · in place*
+
+Two CCTV cameras on a brick wall of **Gwydyr House**, the Wales Office on Whitehall, serve as the eyes, with a sprayed U-shaped nose and a smile beneath them: a face that resembles Michael Caine, who died on 1 December 2026. Banksy claimed it on Instagram on **7 December 2026** with the caption "R.I.P. Michael Caine".
+
+It is small and easy to miss, and it is on a government building, so go soon. Westminster station is about 300 metres away. It is the first stop on our [Banksy route](/articles/banksy-walk-london/), and our guide to [Michael Caine's London](/articles/michael-caine-london/) has the rest of his city.
 
 ### Blind Patriotism, Waterloo Place
 
@@ -431,18 +439,19 @@ Banksy has not sold new work through a London gallery since Pictures on Walls wo
 
 ## The best Banksy route
 
-**Ten of the fifteen surviving Banksys fit into one day**, on foot with two train rides where walking would drag. The full stop-by-stop version, with a map, is our [Banksy route](/articles/banksy-walk-london/).
+**Eleven of the sixteen surviving Banksys fit into one day**, on foot with two train rides where walking would drag. The full stop-by-stop version, with a map, is our [Banksy route](/articles/banksy-walk-london/).
 
-1. **Blind Patriotism**, Waterloo Place — start near Piccadilly Circus.
-2. **Stargazing Children**, Centre Point — walk, 15 minutes.
-3. **Take the Central line** from Tottenham Court Road to Bank — about 27 minutes door to door to the **Cannon Street rat** in Steelyard Passage.
-4. **The Basquiat pair**, Beech Street tunnel — walk, 25 minutes. Detour 11 minutes to the **piranhas** at the London Museum.
-5. **The I Love London rat**, Chiswell Street — 3 minutes.
-6. **The Foundry pair**, art'otel Hoxton — 15 minutes.
-7. **The Pink Car**, Ely's Yard off Brick Lane — 15 minutes. Eat here.
-8. **Take the Weaver line** from Liverpool Street to Stoke Newington — about 47 minutes door to door to the **Royal Family** on Stoke Newington Church Street.
+1. **The Michael Caine tribute**, Gwydyr House, Whitehall — start near Westminster or Charing Cross.
+2. **Blind Patriotism**, Waterloo Place — walk, 9 minutes.
+3. **Stargazing Children**, Centre Point — walk, 15 minutes.
+4. **Take the Central line** from Tottenham Court Road to Bank — about 27 minutes door to door to the **Cannon Street rat** in Steelyard Passage.
+5. **The Basquiat pair**, Beech Street tunnel — walk, 25 minutes. Detour 11 minutes to the **piranhas** at the London Museum.
+6. **The I Love London rat**, Chiswell Street — 3 minutes.
+7. **The Foundry pair**, art'otel Hoxton — 15 minutes.
+8. **The Pink Car**, Ely's Yard off Brick Lane — 15 minutes. Eat here.
+9. **Take the Weaver line** from Liverpool Street to Stoke Newington — about 47 minutes door to door to the **Royal Family** on Stoke Newington Church Street.
 
-**About three and a half hours**, or two and a half if you stop at the Pink Car. Go on a Sunday, when the City is empty and Brick Lane's market is on.
+**About three and three-quarter hours**, or two and three-quarter if you stop at the Pink Car. Go on a Sunday, when the City is empty and Brick Lane's market is on.
 
 **Not on it, and why:** the Chelsea elephants, the Walthamstow pelicans and the Charlton rhino are each in a different direction, so they are separate trips. The Bermondsey fishing boy is too faded to be worth the detour. The Finsbury Park tree is out of the way, and only worth it between November and March, when the cherry is bare.
 

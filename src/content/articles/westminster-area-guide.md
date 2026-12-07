@@ -3,7 +3,8 @@ title: "Westminster Area Guide: Big Ben, the Abbey and Whitehall"
 seoTitle: "Westminster Guide: Big Ben, Westminster Abbey & Timings"
 description: "A complete Westminster guide: the best view of Big Ben, what to book ahead, Abbey opening days, the Churchill War Rooms and how to avoid the worst crowds."
 publishedAt: 2026-08-04
-updatedAt: 2026-11-01
+updatedAt: 2026-12-07
+reviewBy: 2026-12-21
 sites:
   - london
 canonicalSite: london
@@ -137,6 +138,8 @@ The government spine running north from Parliament Square to Trafalgar Square, a
 **There is also a free dismounted inspection at 4pm every day**, which takes about ten minutes and draws no crowd at all.
 
 **You can walk straight onto the parade ground**, which is not obvious from the street — go through the archway.
+
+**Gwydyr House, next door to the Banqueting House, has a Banksy.** Two CCTV cameras on its brick wall serve as the eyes of a tribute to Michael Caine, with a sprayed nose and smile beneath, painted in December 2026 after his death. It is free to see from the pavement; our guide to [Michael Caine's London](/articles/michael-caine-london/) has the plaque, the restaurant and the film locations that go with it.
 
 ![Mounted Household Cavalry on parade at Horse Guards, Whitehall](../../assets/articles/westminster-area-guide/horse-guards-parade.jpg)
 

@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:English_Heritage_Blue_
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-06-28
-updatedAt: 2026-10-26
+updatedAt: 2026-12-07
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -350,7 +350,7 @@ People famous worldwide, whatever their London connection. Every name below is a
 
 ## Not every plaque is an English Heritage plaque
 
-Not every blue disc is official: the official scheme, with the councils that ran it before English Heritage, accounts for about a quarter of the plaques on [our map of London](/plaques/). The City of London Corporation, the Nubian Jak Community Trust, the Heritage Foundation and several boroughs all use blue too, and a few genuine English Heritage plaques are brown, black or stone.
+Not every blue disc is official: the official scheme, with the councils that ran it before English Heritage, accounts for about a quarter of the plaques on [our map of London](/plaques/). The City of London Corporation, the Nubian Jak Community Trust, the Heritage Foundation and several boroughs all use blue too, and a few genuine English Heritage plaques are brown, black or stone. Michael Caine's plaque on Lower Road in Rotherhithe, where he was born, is a Southwark Council one, chosen by a public vote and unveiled by Caine in 2003; it is in our guide to [Michael Caine's London](/articles/michael-caine-london/).
 
 **The quick test:** if it commemorates a shop, a band, an event, a building or somebody still alive, it is not an English Heritage plaque.
 

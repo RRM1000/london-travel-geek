@@ -5,8 +5,8 @@ description: "Gringotts is a working high commission, Sherlock's flat is on the 
 heroImage: "../../assets/articles/best-london-markets/leadenhall-market.jpg"
 heroImageAlt: "The cream, maroon and green painted ironwork of Leadenhall Market's arcade under its glass roof, with shopfronts and lanterns down both sides"
 publishedAt: 2026-06-24
-updatedAt: 2026-11-28
-reviewBy: 2027-02-01
+updatedAt: 2026-12-07
+reviewBy: 2026-12-21
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -373,6 +373,20 @@ There is also a free, self-guided **Paddington Bear trail** around Paddington st
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-filming-locations-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
+## Michael Caine
+
+### Admiralty Arch — The Mall
+
+*Free · open at all times*
+
+In **The Ipcress File (1965)** Caine's Harry Palmer arrives at headquarters on **The Mall, with Admiralty Arch** behind him, and walks in through a door into Admiralty House from Admiralty Place. The BFI says both are little changed.
+
+![Admiralty Arch at the end of The Mall, seen down the red road between two rows of plane trees](../../assets/articles/michael-caine-london/admiralty-arch.jpg)
+
+*Admiralty Arch, from The Mall. Photo: [Captain Galaxy](https://commons.wikimedia.org/wiki/File:Admiralty_Arch_from_The_Mall,_London_-_August_2022.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+**Free and always open**, two minutes from Charing Cross. Banksy's December 2026 tribute to Caine is a few minutes south on Whitehall; our guide to [Michael Caine's London](/articles/michael-caine-london/) adds the *Alfie* spots on the Embankment, Huntsman on Savile Row and his birthplace plaque.
+
 ## Blockbusters
 
 ### The Old Royal Naval College — Greenwich
@@ -543,6 +557,7 @@ To be inside a production as a visitor, take free studio audience tickets instea
 
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🎨 **[London's Street Art and Banksys](/articles/london-street-art/)**
+- 🎬 **[Michael Caine's London](/articles/michael-caine-london/)**
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🏛️ **[Historic Houses in London](/articles/historic-houses-london/)**
 - 🏙️ **[City of London Area Guide](/articles/city-of-london-area-guide/)**
