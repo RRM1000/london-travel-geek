@@ -1,5 +1,5 @@
 ---
-title: "Liberty London: the Tudor Store, Opening Hours, Liberty Prints, Fabrics and Afternoon Tea"
+title: "Liberty London: the Tudor-Revival Store, Opening Hours, Liberty Prints, Fabrics and Afternoon Tea"
 seoTitle: "Liberty London: Store Guide, Hours, Prints & Tea"
 description: "Liberty on Great Marlborough Street floor by floor: the 1924 building made from two warships' timbers, the scarf hall, Tana Lawn fabric and haberdashery, Seventy Five restaurant, Christmas 2026 hours and how tax works for visitors."
 publishedAt: 2026-12-07
