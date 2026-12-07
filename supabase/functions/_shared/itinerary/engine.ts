@@ -571,7 +571,8 @@ function bandFit(band: string | null, budget: TripAnswers["budget"]): number {
   return [0, -2, 0, 1.5, 2][r];
 }
 
-function pickFood(foods: any[], near: Pt, ans: TripAnswers, used: Set<string>, meal: "lunch" | "dinner" | "evening", dayTitles: string[] = [], sightNames: string[] = []): any | null {
+function pickFood(foods: any[], near: Pt | Pt[], ans: TripAnswers, used: Set<string>, meal: "lunch" | "dinner" | "evening", dayTitles: string[] = [], sightNames: string[] = [], maxKm = 2.5): any | null {
+  const anchors = Array.isArray(near) ? near : [near];
   const titles = dayTitles.map(normName);
   const sights = new Set(sightNames);
   let best: any = null, bestScore = -Infinity;
@@ -586,8 +587,8 @@ function pickFood(foods: any[], near: Pt, ans: TripAnswers, used: Set<string>, m
     if (!(f.article_url || f.website)) continue;
     if (meal !== "evening" && f.category === "pub" && ans.budget === "treat" && !subsOf(ans, "food-markets").includes("pubs")) continue;
     if (ans.children !== "none" && (f.category === "bar" || (f.category === "pub" && meal === "evening"))) continue;
-    const d = km(near, f);
-    if (d > 2.5) continue;
+    const d = Math.max(...anchors.map((a) => km(a, f)));
+    if (d > maxKm) continue;
     let s = bandFit(f.price_band, ans.budget) - d * 1.2 + Math.min(f.score ?? 0, 60) / 12 + (f.article_url ? 1 : 0);
     if (budgetDeals && f.deals?.length) s += ans.budget === "shoestring" ? 3 : 1;
     if (ans.interests.includes("food-markets") && f.category !== "pub") s += 0.5;
@@ -1144,12 +1145,22 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     // ---- one meal: dinner when there is an evening plan, lunch otherwise
     const dayPts = [...ordered.map((p) => p.c), ...(eveningCand ? [eveningCand] : [])];
     const meal: "lunch" | "dinner" = evening ? "dinner" : "lunch";
-    const mealNear = meal === "dinner" && eveningCand ? eveningCand : centroid(ordered.map((p) => p.c)) ?? (matchCand ? matchCand : null) ?? home ?? CENTRE;
-    const f = iso?.slice(5) === "12-25" ? null : pickFood(data.food ?? [], mealNear as Pt, ans, foodUsed, meal, [...ordered.map((p) => p.c.title), ...(eveningCand ? [eveningCand.title] : [])], sightNorm);
+    // Lunch goes between the last morning sight and the first afternoon one, within a short walk of both;
+    // dinner goes next to the evening plan. Only if nothing fits is the net widened, to the nearer side.
+    const mornC = ordered.filter((_, k) => slotNames[k] === "morning").map((p) => p.c);
+    const aftC = ordered.filter((_, k) => slotNames[k] !== "morning").map((p) => p.c);
+    const lunchAnchors: Pt[] = [...(mornC.length ? [mornC[mornC.length - 1]] : []), ...(aftC.length ? [aftC[0]] : [])];
+    const mealAnchors: Pt[] = meal === "dinner" && eveningCand ? [eveningCand]
+      : lunchAnchors.length ? lunchAnchors : [(matchCand ?? home ?? CENTRE) as Pt];
+    const dayTitlesHere = [...ordered.map((p) => p.c.title), ...(eveningCand ? [eveningCand.title] : [])];
+    const pickMeal = (m: "lunch" | "dinner", extra: string[] = []) =>
+      pickFood(data.food ?? [], mealAnchors, ans, foodUsed, m, [...dayTitlesHere, ...extra], sightNorm, 1.5)
+      ?? pickFood(data.food ?? [], mealAnchors.length > 1 ? [mealAnchors[mealAnchors.length - 1]] : mealAnchors, ans, foodUsed, m, [...dayTitlesHere, ...extra], sightNorm, 2);
+    const f = iso?.slice(5) === "12-25" ? null : pickMeal(meal);
     // A second choice nearby, so a full or closed restaurant doesn't end the plan. Same scoring, so ticked
     // cuisines still lead, but never the main pick and never a place planned elsewhere in the trip.
     const withAlt = (slot: Slot, main: any, m: "lunch" | "dinner"): Slot => {
-      const b = pickFood(data.food ?? [], mealNear as Pt, ans, foodUsed, m, [...ordered.map((p) => p.c.title), ...(eveningCand ? [eveningCand.title] : []), main.name], sightNorm);
+      const b = pickFood(data.food ?? [], [main as Pt, ...mealAnchors], ans, foodUsed, m, [...dayTitlesHere, main.name], sightNorm, 1.2);
       if (b) {
         foodUsed.add(b.id);
         const bs = foodSlot(b, m, ans, iso);
@@ -1216,6 +1227,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
 
   // --- one of our walking routes near each day, offered as an option on days that don't include a walk
   const walkUsed = new Set(days.flatMap((d) => d.slots.filter((x) => x.kind === "walk").map((x) => x.slug)));
+  const walkOffers: { day: PlanDay; c: Cand; d: number }[] = [];
   for (const di of dayInfo) {
     if (di.skip) continue;
     const day = days.find((d) => d.n === di.n);
@@ -1232,11 +1244,16 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
       if (v > bestV + 1e-9 || (Math.abs(v - bestV) < 1e-9 && best && c.slug < best.slug)) { bestV = v; best = c; }
     }
     if (!best) continue;
-    walkUsed.add(best.slug);
+    walkOffers.push({ day, c: best, d: km(cen, best) });
+  }
+  const walkCap = Math.max(0, (days.length >= 5 ? 2 : 1) - days.filter((d) => d.slots.some((x) => x.kind === "walk")).length);
+  for (const { day, c } of walkOffers.sort((a, b) => a.d - b.d || a.day.n - b.day.n)) {
+    if (walkUsed.has(c.slug) || days.filter((d) => d.walk).length >= walkCap) continue;
+    walkUsed.add(c.slug);
     day.walk = {
-      slot: "afternoon", kind: "walk", slug: best.slug, title: best.title, area: best.area,
-      text: `Our step-by-step walking route nearby, ${hoursText(best.minutes)} on foot, with a map. Swap it in for a sight, or add it if you have time.`,
-      url: best.url, bookAhead: false, checkTimes: false,
+      slot: "afternoon", kind: "walk", slug: c.slug, title: c.title, area: c.area,
+      text: `Our step-by-step walking route nearby, ${hoursText(c.minutes)} on foot, with a map. Swap it in for a sight, or add it if you have time.`,
+      url: c.url, bookAhead: false, checkTimes: false,
     };
   }
 
