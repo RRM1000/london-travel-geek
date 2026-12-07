@@ -3,8 +3,8 @@ title: "London Beer Festivals 2027: Dates, Prices and Which to Pick"
 seoTitle: "London beer festivals 2027: dates, prices, tickets"
 description: "London beer and cider festivals with dates: London Craft Beer Festival in Southwark Park, Dulwich in May, Ealing, Pig's Ear, plus CAMRA entry rules and prices."
 publishedAt: 2026-11-25
-updatedAt: 2026-11-28
-reviewBy: 2026-12-07
+updatedAt: 2026-12-07
+reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -12,11 +12,11 @@ tags: [beer festivals, craft beer, real ale, cider, CAMRA, Pig's Ear, London Cra
 draft: false
 faq:
   - q: "When are London's beer festivals in 2027?"
-    a: "The Dulwich Beer & Cider Festival runs Thursday 27 to Saturday 29 May at Dulwich Hamlet FC, and the London Craft Beer Festival runs Friday 16 and Saturday 17 July in Southwark Park. Dates have not been announced yet for the Ealing Beer Festival (8 to 11 July in 2026, in Walpole Park), the London Regional Cider Festival (25 April in 2026), the Kingston Beer & Cider Festival or the Bromley CAMRA Beer and Cider Festival. The Pig's Ear festival in Clapton runs 1 to 5 December 2026, with 2027 still to come."
+    a: "The Dulwich Beer & Cider Festival runs Thursday 27 to Saturday 29 May at Dulwich Hamlet FC, and the London Craft Beer Festival runs Friday 16 and Saturday 17 July in Southwark Park. Dates have not been announced yet for the Ealing Beer Festival (8 to 11 July in 2026, in Walpole Park), the London Regional Cider Festival (25 April in 2026), the Kingston Beer & Cider Festival or the Bromley CAMRA Beer and Cider Festival. The Pig's Ear festival in Clapton ran 1 to 5 December 2026, and its 2027 dates have not been announced."
   - q: "Is there a Great British Beer Festival at Olympia in 2027?"
     a: "CAMRA's site says the Great British Beer Festival, which filled Olympia every August with around 900 beers, is on a break, and it lists no 2027 dates. CAMRA says there are more than a hundred of its other festivals around the country every year, and London's are on this page."
   - q: "Do CAMRA members get into London beer festivals free?"
-    a: "At CAMRA-run festivals, yes, with a valid membership card, though you usually pay for a glass. At the Dulwich festival members pay £2 for the glass and non-members £5 including a glass. At Pig's Ear in 2026 members go in free with a free glass, and non-members pay £5, or £2 on the Saturday. At Ealing in 2026 members paid £3 for a glass and programme against £10 for everyone else. The London Craft Beer Festival is not a CAMRA event, so there is no member discount."
+    a: "At CAMRA-run festivals, yes, with a valid membership card, though you usually pay for a glass. At the Dulwich festival members pay £2 for the glass and non-members £5 including a glass. At Pig's Ear in 2026 members went in free with a free glass, and non-members paid £5, or £2 on the Saturday. At Ealing in 2026 members paid £3 for a glass and programme against £10 for everyone else. The London Craft Beer Festival is not a CAMRA event, so there is no member discount."
   - q: "Can I take children or a dog to a London beer festival?"
     a: "It depends on the festival. The London Craft Beer Festival is strictly over 18s, babies and toddlers included, and no dogs are allowed except assistance dogs. Pig's Ear admits no under-18s and only assistance dogs. Ealing let under-18s in free in 2026 if an adult over 18 accompanied them."
   - q: "What is the difference between a CAMRA festival and the London Craft Beer Festival?"
@@ -29,7 +29,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** Two London beer festivals have **2027 dates**: the **Dulwich Beer & Cider Festival** at Dulwich Hamlet FC (Thursday 27 – Saturday 29 May) and the **London Craft Beer Festival** in Southwark Park (Friday 16 – Saturday 17 July), where the ticket price covers all your beer. The rest have no 2027 dates yet: the **Ealing Beer Festival** (8–11 July in 2026), the **London Regional Cider Festival** (25 April in 2026), the **Kingston** and **Bromley** CAMRA festivals, and **Pig's Ear** in Clapton, which runs **1–5 December 2026**. **CAMRA's Great British Beer Festival at Olympia is taking a break** and has no 2027 edition. At CAMRA's real ale festivals, members get in free or pay only for a glass.
+> 💡 **The Short Version:** Two London beer festivals have **2027 dates**: the **Dulwich Beer & Cider Festival** at Dulwich Hamlet FC (Thursday 27 – Saturday 29 May) and the **London Craft Beer Festival** in Southwark Park (Friday 16 – Saturday 17 July), where the ticket price covers all your beer. The rest have no 2027 dates yet: the **Ealing Beer Festival** (8–11 July in 2026), the **London Regional Cider Festival** (25 April in 2026), the **Kingston** and **Bromley** CAMRA festivals, and **Pig's Ear** in Clapton, which ran **1–5 December 2026**. **CAMRA's Great British Beer Festival at Olympia is taking a break** and has no 2027 edition. At CAMRA's real ale festivals, members get in free or pay only for a glass.
 
 Looking for permanent places to drink instead? See our guides to [craft beer pubs](/articles/best-craft-beer-pubs-london/) and [beer gardens](/articles/best-beer-gardens-london/).
 
@@ -37,7 +37,7 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 
 | Festival | Where | 2027 | Run by |
 |---|---|---|---|
-| Pig's Ear | Round Chapel, Clapton, E5 | 2027 to come; **1–5 December 2026** | East London & City CAMRA |
+| Pig's Ear | Round Chapel, Clapton, E5 | 2027 to come; ran 1–5 December 2026 | East London & City CAMRA |
 | White Horse old ale festival | Parsons Green, SW6 | **11–17 January** | The pub |
 | Star & Garter | Bromley, BR1 | **4–7 February** | The pub |
 | London Regional Cider Festival | Walworth, SE17 | 2027 to come; 25 April in 2026 | South East London CAMRA |
@@ -49,9 +49,9 @@ Looking for permanent places to drink instead? See our guides to [craft beer pub
 
 ### Pig's Ear, Round Chapel, Clapton
 
-**Tuesday 1 – Saturday 5 December 2026. 2027 dates to come.** East London & City CAMRA's [Pig's Ear](http://www.pigsear.org.uk/) fills the Round Chapel, 1D Glenarm Road, E5 0LY, with over 200 cask and keykeg beers (keykeg is keg beer served cold and fizzy from a bag inside the keg), international beers and 24 ciders. Food is on every day. Hours are noon to 10.30pm Tuesday to Thursday, 11pm on Friday and 9pm on Saturday.
+**Ran Tuesday 1 – Saturday 5 December 2026. 2027 dates to come.** East London & City CAMRA's [Pig's Ear](http://www.pigsear.org.uk/) fills the Round Chapel, 1D Glenarm Road, E5 0LY, with over 200 cask and keykeg beers (keykeg is keg beer served cold and fizzy from a bag inside the keg), international beers and 24 ciders. In 2026 food was on every day, and hours were noon to 10.30pm Tuesday to Thursday, 11pm on Friday and 9pm on Saturday.
 
-**Entry:** free for CAMRA members with a valid card; **£5** for everyone else, **£2 on the Saturday**. The glass is free and should be returned. No under-18s, assistance dogs only; the hall is wheelchair accessible with an accessible toilet. Hackney Central and Hackney Downs Overground stations are the nearest; see our [Hackney area guide](/articles/hackney-area-guide/) for the rest of the neighbourhood.
+**Entry in 2026:** free for CAMRA members with a valid card; **£5** for everyone else, **£2 on the Saturday**. The glass was free and returnable. No under-18s, assistance dogs only; the hall is wheelchair accessible with an accessible toilet. Hackney Central and Hackney Downs Overground stations are the nearest; see our [Hackney area guide](/articles/hackney-area-guide/) for the rest of the neighbourhood.
 
 ![The Round Chapel in Lower Clapton, a curved stone Victorian chapel with arched windows and steps up to its doors](../../assets/articles/london-beer-festivals-2027/round-chapel-clapton.jpg)
 
@@ -136,4 +136,4 @@ There are three sessions: **Friday night, 5.30pm to 10.30pm**, **Saturday aftern
 - 🍻 **[Bermondsey Area Guide](/articles/bermondsey-area-guide/)**
 - 🗓️ **[What's On in London](/whats-on/)**
 
-*Dates and prices as at 25 November 2026. Festival prices change by ticket tier, so check the booking page.*
+*Dates and prices as at 7 December 2026. Festival prices change by ticket tier, so check the booking page.*

@@ -3,8 +3,8 @@ title: "London Tube and Rail Lines: Which to Take and What to Expect"
 seoTitle: "London Tube Lines and Map: Which Are Cool or Crowded"
 description: "The official Tube map, then each Underground line plus the Elizabeth line, DLR and Overground: which are air-conditioned, which crowd, and the exit to use."
 publishedAt: 2026-08-05
-updatedAt: 2026-11-28
-reviewBy: 2026-11-30
+updatedAt: 2026-12-07
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london
@@ -29,7 +29,7 @@ The Elizabeth line, Overground, DLR, Thameslink and trams take the same Oyster c
 
 Oyster and contactless work on every line covered here. For the National Rail exceptions and the Elizabeth line boundary at West Drayton, see the [Oyster card and contactless guide](/articles/oyster-card-guide-london/). New to the network? [How to Use the London Underground](/articles/how-to-use-the-london-underground/) explains touching in and out, fare zones and interchanges. For what a journey costs, see the [2026 fares guide](/articles/london-public-transport-costs-and-fares/).
 
-> ⚠️ **No Elizabeth line or Heathrow Express trains run to or from Heathrow** on Saturday 28 and Sunday 29 November, or from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only train service to the airport on those dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). **On 28 and 29 November the whole Elizabeth line is shut between Heathrow or Maidenhead and Abbey Wood or Shenfield**, so it does not run through central London either; use the Central line between Ealing Broadway, the West End, Liverpool Street and Stratford ([TfL status](https://tfl.gov.uk/tube-dlr-overground/status/)).
+> ⚠️ **No Elizabeth line or Heathrow Express trains run to or from Heathrow** from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only train service to the airport on those dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)).
 
 ## Official London rail and Tube map
 
@@ -138,7 +138,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
         </ul>
       </td>
       <td data-label="Visitor likelihood">Very likely &mdash; Heathrow, the Museum Quarter and the West End.</td>
-      <td data-label="Useful to know">Direct to Heathrow but awkward with luggage at busy times. Air-conditioned replacement trains are due to begin entering service during 2026.</td>
+      <td data-label="Useful to know">Direct to Heathrow but awkward with luggage at busy times. Air-conditioned replacement trains are expected between December 2026 and June 2027, according to TfL.</td>
     </tr>
     <tr>
       <td data-label="Underground line">Jubilee</td>
@@ -286,7 +286,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
   </tbody>
 </table>
 
-The Circle, District, Hammersmith & City and Metropolitan lines use modern S-stock trains with walk-through carriages and air-conditioning. The deep-level lines generally use forced ventilation, not passenger air-conditioning. Piccadilly line fleet replacement begins in 2026, so which train you get depends on the rollout.
+The Circle, District, Hammersmith & City and Metropolitan lines use modern S-stock trains with walk-through carriages and air-conditioning. The deep-level lines generally use forced ventilation, not passenger air-conditioning. The Piccadilly line's air-conditioned replacement trains are expected between December 2026 and June 2027, so for now you get the older stock.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-tube-and-rail-lines-guide-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

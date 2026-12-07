@@ -3,8 +3,8 @@ title: "Science in London: The Lectures, Lates and Days the Engines Run"
 seoTitle: "Science Events in London: Lectures, Lates and Expos"
 description: "A Royal Institution Discourse is £20 and starts at 7.30pm without an introduction. Gresham College has been free since 1597. And the Victorian beam engines at Crossness, Kempton and Kew Bridge only turn on published dates."
 publishedAt: 2026-07-21
-updatedAt: 2026-11-28
-reviewBy: 2026-12-07
+updatedAt: 2026-12-07
+reviewBy: 2026-12-12
 sites:
   - london
 canonicalSite: london
@@ -43,7 +43,7 @@ A Discourse at the Royal Institution begins at **7.30pm sharp with no introducti
 
 Everything below is science in London that happens **on a date, with a way to book**: lectures, museum lates, planetarium shows, observatory nights, the October expo at ExCeL, and the Victorian pumping engines that only turn over on published dates. For the permanent collections — the Science Museum, the Natural History Museum, the Grant Museum, Wellcome — our [best museums in London guide](/articles/best-museums-london/) is the one you want.
 
-> 💡 **The Short Version:** **[Gresham College](https://www.gresham.ac.uk/whats-on) has been free since 1597** and still is, in Holborn and online — but it oversells every lecture, so arrive 30 minutes early. **[Royal Institution](https://www.rigb.org/whats-on) Discourses are £20 or £15**, free to Ri Members, on selected Fridays; ordinary evening talks are £16 or £10. The **[Royal Society](https://royalsociety.org/science-events-and-lectures/public/) prize lectures are free**, and the YouTube stream needs no booking at all. **[New Scientist Live](https://live.newscientist.com/)** runs each October at ExCeL. The **[Peter Harrison Planetarium is closed](https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over)** — the replacement show is at the National Maritime Museum, £18 adult. **[Hampstead Observatory](https://www.hampsteadscience.ac.uk/observatory.html) is free** but runs evening sessions from **October to April only**, clear-sky only, with tickets live at 10am on the day. And four Victorian pumping stations still run their engines under steam on specific dates — **[Crossness](https://crossness.org.uk/visit/) on 6 December**, **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/) on 29–31 December**, **[Kew Bridge](https://waterandsteam.org.uk/whats-on-new) on the last weekend of most months**, and **[Markfield](https://www.mbeam.org/visit) on 12 December**.
+> 💡 **The Short Version:** **[Gresham College](https://www.gresham.ac.uk/whats-on) has been free since 1597** and still is, in Holborn and online — but it oversells every lecture, so arrive 30 minutes early. **[Royal Institution](https://www.rigb.org/whats-on) Discourses are £20 or £15**, free to Ri Members, on selected Fridays; ordinary evening talks are £16 or £10. The **[Royal Society](https://royalsociety.org/science-events-and-lectures/public/) prize lectures are free**, and the YouTube stream needs no booking at all. **[New Scientist Live](https://live.newscientist.com/)** runs each October at ExCeL. The **[Peter Harrison Planetarium is closed](https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over)** — the replacement show is at the National Maritime Museum, £18 adult. **[Hampstead Observatory](https://www.hampsteadscience.ac.uk/observatory.html) is free** but runs evening sessions from **October to April only**, clear-sky only, with tickets live at 10am on the day. And four Victorian pumping stations still run their engines under steam on specific dates — **[Crossness](https://crossness.org.uk/visit/) on its Steaming Days**, **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/) on 29–31 December**, **[Kew Bridge](https://waterandsteam.org.uk/whats-on-new) on the last weekend of most months**, and **[Markfield](https://www.mbeam.org/visit) on 12 December**.
 
 ---
 
@@ -55,8 +55,6 @@ Every date and price below is the organiser's own.
 
 | Date | Price | What is on |
 | --- | --- | --- |
-| **Sat 28–Sun 29 Nov** | £15 adult, £5 child | November Steam Up, London Museum of Water & Steam, Brentford |
-| **Sun 6 Dec** | £20.37 | Crossness Christmas Steaming Day, Thamesmead |
 | **Tue 8 Dec** | Free | See Christmas Differently: a panel on cutting Christmas's carbon and waste, chaired by Mark Miodownik, the Royal Society, 6.30pm |
 | **Sat 12 Dec** | Free | Markfield's last steaming day of 2026, engine running 12.30 and 2.30 |
 | **Tue 29–Thu 31 Dec** | £12 and £15 | New Year's steaming at Kempton and the London Museum of Water & Steam |
@@ -173,7 +171,7 @@ Four Victorian pumping stations around London still put steam into their origina
 
 | Site | Price | Nearest station | What runs, and when |
 | --- | --- | --- | --- |
-| **[Crossness](https://crossness.org.uk/visit/)**, Thamesmead SE2 9AQ | £20.37 adult, £7.19 child 5–17 | Abbey Wood, Elizabeth line | The beam engine **Prince Consort** in the cast-iron Octagon, on Steaming Days only. **6 Dec** is the festive Steaming Day, 10am–3pm. Guided tours run on other dates but the engine does not turn |
+| **[Crossness](https://crossness.org.uk/visit/)**, Thamesmead SE2 9AQ | £20.37 adult, £7.19 child 5–17 | Abbey Wood, Elizabeth line | The beam engine **Prince Consort** in the cast-iron Octagon, on Steaming Days only, 10am–3pm. Guided tours run on other dates but the engine does not turn |
 | **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/)**, Hanworth TW13 6XH | £12 adult, under-18s free | Kempton Park, 15 min | The **Sir William Prescott** triple-expansion engine, which the museum calls the largest working one in the world. Next steaming days **29–31 Dec**, 10.30am–4pm; the November weekend is cancelled. Static Sundays, March to October, are £7 |
 | **[London Museum of Water & Steam](https://waterandsteam.org.uk/whats-on-new)**, Brentford TW8 0EN | £15 adult, £5 child on Steam Ups; £12/£4 otherwise | Kew Bridge | Steam Ups on the last weekend of most months: **28–29 Nov**, **29–31 Dec**. The Waddon, the Triple, Dancer's End and the Easton and Amos run every half hour from about 11.30 |
 | **[Markfield](https://www.mbeam.org/visit)**, Tottenham N15 4RB | Free | Tottenham Hale or South Tottenham, 10 min | An 1886 engine built to lift Tottenham's sewage, in a riverside park. Open the second and fourth Sunday of most months, 10am–3.30pm. **Sat 12 Dec is the last steaming day of 2026**, engine running 12.30 and 2.30 |

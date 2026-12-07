@@ -9,8 +9,8 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Lutyens_Midland_Bank.JP
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/3.0
 publishedAt: 2026-09-24
-updatedAt: 2026-10-26
-reviewBy: 2026-12-01
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Stay"
@@ -20,7 +20,7 @@ faq:
   - q: "Is the City of London a good area to stay in?"
     a: "Yes, for transport and for weekend prices. Liverpool Street and Farringdon are on the Elizabeth line with direct trains to Heathrow, Bank has five lines plus the DLR, and St Paul's and the Tower of London are both inside the Square Mile. The drawback is the evening: the City is an office district, so many of its pubs and restaurants keep weekday hours. For nightlife, Shoreditch is ten minutes' walk north of Liverpool Street."
   - q: "Are City of London hotels cheaper at weekends?"
-    a: "Often, because they are priced for business travellers from Monday to Thursday. South Place Hotel's November Nights offer, for Friday to Sunday stays in November 2026, is from £345 with breakfast and 50% off dining and drinks in the hotel. Price a Friday and Saturday against a Tuesday before you book, and check the City against the West End for the same weekend."
+    a: "Often, because they are priced for business travellers from Monday to Thursday. Price a Friday and Saturday against a Tuesday before you book, and check the City against the West End for the same weekend."
   - q: "Is the City of London dead at weekends?"
     a: "The office streets are, and some places close outright: the Bank of England Museum shuts at weekends and the Jamaica Wine House, a pub off Cornhill since 1652, opens Monday to Friday only. Tower Hill stays busy with visitors, Old Spitalfields Market trades daily, and Leadenhall Market's pubs and restaurants open through the weekend, with free pop-up markets from 12 to 5pm on set Saturdays and Sundays."
   - q: "What is the cheapest place to stay in the City of London?"
@@ -42,7 +42,7 @@ The range runs from a **£60 Z room on Fleet Street** and a hostel in St Paul's 
 
 ## Weekdays, weekends and the price
 
-**Hotel prices follow the offices.** South Place Hotel's November Nights offer, for Friday to Sunday stays in November 2026, is from £345 with breakfast and 50% off dining and drinks in the hotel. Price a Friday and Saturday against a Tuesday, and against the West End for the same weekend.
+**Hotel prices follow the offices.** Weekend rates are often lower than midweek ones. Price a Friday and Saturday against a Tuesday, and against the West End for the same weekend.
 
 **What closes.** The Bank of England Museum and the Jamaica Wine House, a pub off Cornhill since 1652, open Monday to Friday only. St Paul's Cathedral is open for sightseeing Monday to Saturday; on Sundays it is open for services.
 
@@ -184,7 +184,7 @@ The former Midland Bank headquarters, built in 1924 by Sir Edwin Lutyens (nickna
 
 *£££ · 3 South Place, EC2M 2AF · Liverpool Street 5 min, Moorgate 6 min · [check prices](hotel:south-place-hotel)*
 
-A five-star built for the City's working week, with a November Nights offer for **Friday to Sunday stays in November 2026: from £345 with breakfast and 50% off dining and drinks in the hotel**, non-refundable. Angler and the all-day Bluebird City are the two restaurants. The glass bath pictured below comes only with the One Bedroom and Presidential Suites.
+A five-star built for the City's working week. Angler and the all-day Bluebird City are the two restaurants. The glass bath pictured below comes only with the One Bedroom and Presidential Suites.
 
 <div class="photo-row">
 

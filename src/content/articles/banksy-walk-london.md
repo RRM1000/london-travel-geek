@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/banksy-walk-london/blind-patriotism-waterloo-p
 heroImageAlt: "Banksy's Blind Patriotism statue on its plinth on Waterloo Place, a flag blowing across the figure's face, with a crowd photographing it from behind green barriers"
 publishedAt: 2026-09-14
 updatedAt: 2026-10-26
-reviewBy: 2026-11-29
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "London areas"

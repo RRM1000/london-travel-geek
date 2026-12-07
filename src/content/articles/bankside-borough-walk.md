@@ -5,8 +5,8 @@ description: "A numbered walking route from London Bridge to the Millennium Brid
 heroImage: "../../assets/articles/bankside-borough-walk/the-george-inn.jpg"
 heroImageAlt: "The two tiers of cream wooden galleries on the George Inn, off Borough High Street, over a cobbled yard set with barrel tables, stools and picnic tables under green umbrellas"
 publishedAt: 2026-09-26
-updatedAt: 2026-11-28
-reviewBy: 2026-11-27
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -16,7 +16,7 @@ faq:
   - q: "What is the best walking route around Bankside and Borough?"
     a: "Start at London Bridge station, walk south down Borough High Street through the old inn yards to the George Inn, cut west to Cross Bones, then come back north through Borough Market to Southwark Cathedral and follow Clink Street and Park Street west to the Globe, Tate Modern and the Millennium Bridge. It is about 3km: an hour of walking, and two and a half to three hours with stops."
   - q: "What day is best for a Bankside and Borough walk?"
-    a: "Thursday. It is the only day every stop can be seen: Borough Market is open, the Cross Bones garden opens from 12 to 2pm, the Rose runs its guided tours, and the Old Operating Theatre by the station is open. Avoid Monday, when Borough Market is closed all day and the Cross Bones garden and the Rose are shut too."
+    a: "Thursday. It is the only day every stop can be seen: Borough Market is open, the Cross Bones garden opens from 12 to 2pm, the Rose ran its guided tours on Thursdays in autumn 2026, and the Old Operating Theatre by the station is open. Avoid Monday, when Borough Market is closed all day and the Cross Bones garden and the Rose are shut too."
   - q: "Can you go inside Cross Bones Graveyard?"
     a: "Only at set times. Volunteer wardens open the garden on Wednesdays, Thursdays and Fridays and on the first Saturday of each month, 12 to 2pm. The ribbon-covered gates on Redcross Way are on the street and can be seen at any hour, and a vigil is held there at 7pm on the 23rd of every month."
   - q: "Is the George Inn really London's last galleried inn?"
@@ -33,7 +33,7 @@ The route runs from **London Bridge station to the Millennium Bridge**: eleven n
 
 For hotels, restaurants and the rest of the riverside, see the [South Bank area guide](/articles/south-bank-area-guide/). [Bermondsey](/articles/bermondsey-area-guide/) starts on the other side of London Bridge station.
 
-> 💡 **The Short Version:** Start at **London Bridge** and walk south down Borough High Street first, into the yards of the old coaching inns and the **George**, London's last galleried inn. **Thursday** is the day everything is open: the **Cross Bones** garden opens Wednesday to Friday, 12–2pm, and the **Rose** opens only for Thursday tours. **Not on a Monday**: Borough Market is closed. The **Globe** opens for tours and performances only, and the **first Globe** is a free outline on Park Street, four minutes away.
+> 💡 **The Short Version:** Start at **London Bridge** and walk south down Borough High Street first, into the yards of the old coaching inns and the **George**, London's last galleried inn. **Thursday** is the day everything is open: the **Cross Bones** garden opens Wednesday to Friday, 12–2pm, and the **Rose** opens only for guided tours, which ran on Thursdays in autumn 2026. **Not on a Monday**: Borough Market is closed. The **Globe** opens for tours and performances only, and the **first Globe** is a free outline on Park Street, four minutes away.
 
 ## The route
 
@@ -64,7 +64,7 @@ For hotels, restaurants and the rest of the riverside, see the [South Bank area 
 | **5** | Southwark Cathedral | **Free** | Daily |
 | **6** | The Golden Hinde | £6 | Daily |
 | **7** | Winchester Palace & the Clink | Palace free; Clink £10 | Palace always; Clink daily |
-| **8** | The first Globe & the Rose | Site free; Rose £12 | Rose **Thursday tours only** |
+| **8** | The first Globe & the Rose | Site free; Rose £12 | Rose **guided tours only** |
 | **9** | Shakespeare's Globe | Tour £31 | Tours and performances only |
 | **10** | Tate Modern | **Free** | Daily, late Fri–Sat |
 | **11** | The Millennium Bridge | Free | Always |
@@ -177,7 +177,7 @@ Across Southwark Bridge Road, at **56 Park Street**, is **the Rose**. Philip Hen
 
 *The Rose, underwater.*
 
-> ⚠️ **The Rose opens by guided tour only, on set dates.** The autumn 2026 series ran on Thursdays to 26 November. Tours last about 45 minutes and cost **£12, or £8 for concessions**; they are free to Southwark residents and up to four under-16s with an adult. Booking is required: [book here](https://www.trybooking.com/uk/GTZW). On other days, 56 Park Street is shut.
+> ⚠️ **The Rose opens by guided tour only, on set dates.** The autumn 2026 series ran on Thursdays to 26 November, and the next dates are listed on the booking page. Tours last about 45 minutes and cost **£12, or £8 for concessions**; they are free to Southwark residents and up to four under-16s with an adult. Booking is required: [book here](https://www.trybooking.com/uk/GTZW). On other days, 56 Park Street is shut.
 
 Rose Alley, beside it, leads back to the river. Turn left.
 
@@ -253,7 +253,7 @@ For restaurants worth booking further inland, see the [South Bank area guide](/a
 | **Monday** | **Borough Market closed**, Cross Bones garden and the Rose shut, Old Operating Theatre closed. Everything else runs. Eat at the George |
 | **Tuesday** | Market open. Cross Bones gates only; Rose and Old Operating Theatre shut |
 | **Wednesday** | Market open and the **Cross Bones garden 12–2pm**. Rose and Old Operating Theatre shut |
-| **Thursday** | **Everything:** market, Cross Bones garden 12–2pm, **Rose tours**, Old Operating Theatre |
+| **Thursday** | **Everything:** market, Cross Bones garden 12–2pm, Old Operating Theatre, and the **Rose** on tour dates |
 | **Friday** | Market, Cross Bones garden 12–2pm, Old Operating Theatre. **Tate open until 9pm** |
 | **Saturday** | Market from 9am and at its busiest in the afternoon. Cross Bones garden only on the **first Saturday** of the month. Rose shut. Tate until 9pm |
 | **Sunday** | Market 10am–4pm. Cross Bones garden and the Rose shut. Services limit the cathedral outside 12.30–3pm and 4–5pm |

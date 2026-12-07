@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Christmas_lights_in_Re
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-10-07
-updatedAt: 2026-11-21
-reviewBy: 2026-11-30
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -34,6 +34,8 @@ faq:
 ---
 
 November opened with fireworks and ceremony, then ten days of jazz, with Christmas lights, rinks and markets switching on in stages. The month ends with Black Friday, the rugby finals at Twickenham and the new London Museum. The clocks went back on 25 October, and the sun sets before 4.40pm all month.
+
+Planning a December trip? [Things to Do in London in December](/articles/things-to-do-in-london-in-december/) covers the Christmas run and what closes over the holiday.
 
 > 💡 **The Short Version:** The **EFG London Jazz Festival** runs 13 to 22 November, and **Hyde Park Winter Wonderland** has been open since **19 November**. **Tube drivers strike for 24 hours from noon on Thursday 26 November.** **Black Friday is Friday 27th**, the **Nations Championship finals** fill Twickenham from **27 to 29 November**, and the **London Museum** opens free in Smithfield on **Saturday 28 November**, the same weekend the Elizabeth line is closed. The **Bayeux Tapestry** is sold out to 31 March 2027. Bonfire Night, Remembrance, Diwali and the Lord Mayor's Show were earlier in the month.
 
@@ -197,6 +199,6 @@ TfL updates these as the dates get closer, so check our [live tube status page](
 
 ## Looking ahead to December
 
-The Trafalgar Square Christmas tree is lit on **3 December**, and the British Museum's free **Bayeux Late: reimagining the Bayeux Tapestry** is on **4 December**. Our [December guide](/articles/things-to-do-in-london-in-december/) has the carols, pantos, Christmas Day closures and Boxing Day football. For the rest of the Christmas run see [Christmas in London](/articles/christmas-in-london/), and for New Year, [New Year's Eve in London](/articles/new-years-eve-london/).
+Our [December guide](/articles/things-to-do-in-london-in-december/) has the carols, pantos, Christmas Day closures and Boxing Day football. For the rest of the Christmas run see [Christmas in London](/articles/christmas-in-london/), and for New Year, [New Year's Eve in London](/articles/new-years-eve-london/).
 
 <div data-submit-event></div>

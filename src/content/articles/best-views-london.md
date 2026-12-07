@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB062_R
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-26
-updatedAt: 2026-11-28
-reviewBy: 2026-11-26
+updatedAt: 2026-12-07
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -168,8 +168,6 @@ The thing almost nobody mentions: **there are paid walk-in slots** at management
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1100481" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ![The Sky Garden sign on the planted wall at street level](../../assets/articles/best-views-london/sky-garden-sign.jpg)
-
-> ⚠️ **One visitor lift is out of service (September 2026).** Sky Garden has cut visitor capacity while it is fixed and warns that some ticket holders may not get in at their booked time.
 
 ### The Lookout at 8 Bishopsgate, City of London
 

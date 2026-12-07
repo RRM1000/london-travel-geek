@@ -3,8 +3,8 @@ title: "Brussels from London: The Eurostar, the Grand-Place and the Atomium Ques
 seoTitle: "Brussels Day Trip from London: Eurostar Fares and Times"
 description: "St Pancras to Brussels-Midi takes as little as 1h51 on Eurostar, from around £51 in Standard booked ahead. Arrive 75 minutes early for UK exit and EU entry checks, and the last realistic return gives you eight to eleven hours for the Grand-Place, the comic-strip walls and the Atomium question."
 publishedAt: 2026-06-16
-updatedAt: 2026-10-26
-reviewBy: 2026-11-30
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -26,7 +26,7 @@ faq:
   - q: "What time do you need to arrive at the station for the Eurostar to Brussels?"
     a: "Eurostar recommends arriving at St Pancras 75 minutes before departure for Standard and Plus, and 45 minutes for Premier, with the ticket gate closing 30 minutes before (15 for Premier). Coming back, Brussels-Midi follows the same pattern: UK and EU checks happen there before you board, so there is nothing left to do on arrival at St Pancras."
   - q: "Do UK travellers need a passport for the Eurostar to Brussels, and what about ETIAS?"
-    a: "Yes, a passport, not a driving licence or ID card, issued within the last 10 years and valid for at least 3 months after you leave the Schengen area. The EU's Entry/Exit System (EES) — a passport scan, a photo and, on your first crossing, fingerprints — has applied to this route since 12 October 2025 and is done at self-service kiosks in St Pancras before the ticket gates, at no cost. ETIAS, a separate travel authorisation costing €20, has not launched: the UK government's own guidance says the EU expects to start it from autumn 2026, with no date confirmed yet, so no UK traveller needs to apply for anything."
+    a: "Yes, a passport, not a driving licence or ID card, issued within the last 10 years and valid for at least 3 months after you leave the Schengen area. The EU's Entry/Exit System (EES) — a passport scan, a photo and, on your first crossing, fingerprints — has applied to this route since 12 October 2025 and is done at self-service kiosks in St Pancras before the ticket gates, at no cost. ETIAS, a separate travel authorisation costing €20, has not launched: the EU dropped its planned launch date for the end of 2026 and has not set a new one, so no UK traveller needs to apply for anything."
   - q: "Is the Atomium worth the detour on a day trip to Brussels?"
     a: "It depends on your hours. The Atomium sits at Heysel, a direct 15-minute Metro line 6 ride from Brussels-Midi with no change. It works if you arrive on one of the earlier trains and can spend 90 minutes to two hours there and back, plus the ticket queue. On a tighter afternoon, drop it."
   - q: "Can you visit Bruges or Ghent from Brussels on the same trip?"
@@ -92,7 +92,7 @@ UK exit, Belgian entry and EU biometric registration all happen at St Pancras be
 
 **The EU's Entry/Exit System (EES)** has applied to this route since **12 October 2025** and replaced the manual passport stamp in full on 10 April 2026. It means a passport scan, a photo and, on your first crossing, fingerprints, done at self-service kiosks in three zones of St Pancras before the ticket gates. It's free, needs no advance booking, and your digital record lasts three years.
 
-**ETIAS isn't live yet.** The UK government's guidance says the EU expects to start it from autumn 2026, with the date still to be announced, so there is nothing to apply for today and any site charging for one is not official.
+**ETIAS isn't live yet.** The EU dropped its planned launch date for the last quarter of 2026 and has not set a new one, so there is nothing to apply for today and any site charging for one is not official.
 
 **Luggage:** one handbag or daypack plus two further items, none over 85cm at their widest point, for Standard and Plus — three bags plus the daypack for Premier.
 

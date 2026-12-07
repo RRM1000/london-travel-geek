@@ -5,8 +5,8 @@ description: "The 2026 Christmas lights on Oxford Street, Regent Street, Carnaby
 heroImage: "../../assets/articles/christmas-lights-walk-london/regent-street-spirit-bus-23.jpg"
 heroImageAlt: "A Spirit of Christmas angel spanning Regent Street at dusk, with a red number 23 double-decker bus in the road below"
 publishedAt: 2026-09-26
-updatedAt: 2026-12-04
-reviewBy: 2026-12-06
+updatedAt: 2026-12-07
+reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -16,7 +16,7 @@ faq:
   - q: "When were the Oxford Street Christmas lights switched on in 2026?"
     a: "Monday 9 November 2026, at a Harry Potter event on the newly pedestrianised street. The 2026 theme is a tie-in with HBO Max: displays of the Hogwarts houses hang among the Sky Full of Stars lights, and a Harry Potter Christmas tree stands in Hanover Square. From Monday 26 October 2026 the street is traffic-free from Orchard Street, by Selfridges, to Great Portland Street."
   - q: "When were the Regent Street Christmas lights switched on in 2026?"
-    a: "Thursday 5 November 2026, with the street closed to traffic for the evening and in-store events along it. The Spirits of Christmas angels, hung since 2016, return for their tenth anniversary with new details. Regent Street is closed to traffic all day on Saturday 5 December for the Festive Mile. The lights went on 6 November in 2025 and 7 November in 2024."
+    a: "Thursday 5 November 2026, with the street closed to traffic for the evening and in-store events along it. The Spirits of Christmas angels, hung since 2016, return for their tenth anniversary with new details. The lights went on 6 November in 2025 and 7 November in 2024."
   - q: "When were London's other Christmas lights switched on in 2026?"
     a: "Leicester Square on Sunday 1 November 2026 and St Martin's Lane on Tuesday 3 November, both lit until 6 January 2027. Carnaby Street on Wednesday 4 November, with a 90s theme. Marylebone Village on Wednesday 11 November. Bond Street and Covent Garden, including Seven Dials, on Thursday 12 November: Bond Street was traffic-free from 4pm to 8pm, and Covent Garden's 'Theatre of Christmas' switch-on began at 4pm with a show at 5pm. The Trafalgar Square tree is lit on Thursday 3 December."
   - q: "What is the best walking route to see the Christmas lights in London?"
@@ -24,7 +24,7 @@ faq:
   - q: "What time should I go to see the Christmas lights in London?"
     a: "After dark. In December the sun sets just before 4pm and it is fully dark by about 4.30pm. Starting at Selfridges around 4.30pm puts you at Covent Garden by about 6.30pm."
   - q: "When are the London Christmas lights least crowded?"
-    a: "Monday to Wednesday evenings after 6.30pm, once the commuters have gone. Sunday evening after 6pm is the other quiet window: the big shops have closed by then, the lights stay on and the crowds thin out. Saturday afternoons and evenings in December are the busiest, and Regent Street's traffic-free Festive Mile on Saturday 5 December will draw a crowd."
+    a: "Monday to Wednesday evenings after 6.30pm, once the commuters have gone. Sunday evening after 6pm is the other quiet window: the big shops have closed by then, the lights stay on and the crowds thin out. Saturday afternoons and evenings in December are the busiest."
   - q: "Are London's Christmas lights free to see?"
     a: "Yes. Every display on this walk is on a public street or square and costs nothing. The only spending is optional: a drink at the Royal Opera House terrace bar over Covent Garden, or dinner at Kingly Court or Seven Dials Market."
   - q: "How long do London's Christmas lights stay up?"
@@ -39,7 +39,7 @@ The displays run in a line about 5km long from Selfridges to Trafalgar Square, a
 
 It is **about 5km, 70 minutes of walking**, and two to two and a half hours with stops. Start at dusk.
 
-> 💡 **The Short Version:** Start at **Selfridges at about 4.30pm**, when it is dark. **Every stop on this walk is lit for 2026**, including the Trafalgar Square tree, lit on Thursday 3 December. **Oxford Street is Harry Potter themed and traffic-free** from Selfridges to Great Portland Street since **26 October 2026**, so its lights are walked from the roadway. **Regent Street is closed to traffic all day on Saturday 5 December** for the Festive Mile. **Go Monday to Wednesday, or on Sunday after 6pm** when the big shops have shut.
+> 💡 **The Short Version:** Start at **Selfridges at about 4.30pm**, when it is dark. **Every stop on this walk is lit for 2026**, including the Trafalgar Square tree, lit on Thursday 3 December. **Oxford Street is Harry Potter themed and traffic-free** from Selfridges to Great Portland Street since **26 October 2026**, so its lights are walked from the roadway. **Go Monday to Wednesday, or on Sunday after 6pm** when the big shops have shut.
 
 ## The route
 
@@ -159,7 +159,6 @@ Walk back up to Piccadilly Circus and bear left into the curve of Regent Street.
 - **How long they have been here:** Regent Street has put up Christmas lights **every year since 1954**.
 - **When they are on:** on a timer every day from early evening.
 - **When they switched on:** **Thursday 5 November** in 2026, with a traffic-free evening and in-store events; 6 November in 2025 and 7 November in 2024. 2026 is the Spirits' tenth anniversary, and the street has added new details to them.
-- **The Festive Mile:** Regent Street is closed to traffic on **Saturday 5 December 2026**, with the street's events running **2pm to 9pm**, so you can walk the road under the Spirits ([Regent Street](https://www.regentstreetonline.com/news/regent-street-festive-mile)).
 - **The photo:** the Crown Estate's own advice is to stand on the pedestrian island in the middle of the street, under a Spirit.
 
 Look left down **Swallow Street** and right along **Glasshouse Street** and into **Quadrant Arcade** as you pass: the Spirits carry on into each of them.
@@ -284,8 +283,6 @@ A 4.30pm start at Selfridges in December puts you at Covent Garden at about 6.30
 | **Sunday** | Busy until the big shops shut; **quiet after 6pm** |
 
 **The case for Sunday evening.** The big shops on Oxford Street and Regent Street close by 6pm on Sundays. The lights stay on and the pavements thin out. Seven Dials Market is open until 9pm and Bar Cicoria until 9.15pm.
-
-**The one event left is the Festive Mile on Regent Street on Saturday 5 December**, when the street is traffic-free from 2pm to 9pm.
 
 ## Rather ride?
 

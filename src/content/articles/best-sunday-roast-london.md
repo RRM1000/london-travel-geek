@@ -6,7 +6,7 @@ publishedAt: 2026-08-20
 updatedAt: 2026-12-07
 lastFullCheck: 2026-11-03
 fullCheckMonths: 3
-reviewBy: 2026-12-01
+reviewBy: 2026-12-20
 sites: [london]
 canonicalSite: london
 category: "Food and drink"

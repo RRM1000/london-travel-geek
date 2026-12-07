@@ -10,7 +10,7 @@ heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-06-24
 updatedAt: 2026-10-26
-reviewBy: 2026-12-05
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"

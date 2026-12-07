@@ -5,8 +5,8 @@ description: "A numbered walk from Hampstead village over the Heath to Kenwood H
 heroImage: "../../assets/articles/hampstead-heath-primrose-hill-walk/hampstead-heath-pond-north-end.jpg"
 heroImageAlt: "A duckweed-covered pond fringed with reeds in a wooded corner of Hampstead Heath"
 publishedAt: 2026-09-02
-updatedAt: 2026-11-28
-reviewBy: 2026-11-10
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -69,7 +69,7 @@ For the rest of the area, see the [Hampstead area guide](/articles/hampstead-are
 | **7** | The Mixed Pond | Free to pass; £5 to swim | Swimming **April–October** only |
 | **8** | Keats House | Ticketed; garden free | **Wed, Thu, Fri and Sun**, 11am–1pm and 2–5pm |
 | **9** | Regent's Park Road and Chalcot Square | Free | Always |
-| **10** | Primrose Hill | Free | Always, except 10pm–6am Fri–Sun nights in summer and every night 30 Oct–9 Nov 2026 |
+| **10** | Primrose Hill | Free | Always, except 10pm–6am Fri–Sun nights in summer |
 
 ---
 
@@ -153,7 +153,7 @@ Two plaques are a minute apart. **Friedrich Engels** lived at 122 Regent's Park 
 
 At 64 metres Primrose Hill is lower than Parliament Hill, with central London straight ahead, Hampstead and Belsize Park behind you, and a William Blake quotation engraved in the paving at the summit.
 
-The Royal Parks keep it **open 24 hours on weekdays**. From **3 April to 8 November 2026** it is **locked from 10pm to 6am on Friday, Saturday and Sunday nights**, and every night from **30 October to 9 November 2026**.
+The Royal Parks keep it **open 24 hours on weekdays**. In summer it is **locked from 10pm to 6am on Friday, Saturday and Sunday nights**; in 2026 that ran from 3 April to 8 November.
 
 Regent's Park is across Prince Albert Road at the bottom if you want to keep walking.
 

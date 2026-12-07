@@ -10,7 +10,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
 updatedAt: 2026-12-01
-reviewBy: 2026-12-06
+reviewBy: 2026-12-23
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london

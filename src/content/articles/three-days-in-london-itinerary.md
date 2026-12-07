@@ -3,8 +3,8 @@ title: "Three Days in London: A First-Time Itinerary That Works"
 seoTitle: "Three Days in London Itinerary: Hours & Prices"
 description: "A three-day London plan with opening hours, prices and TfL walking times between every stop, and the closures that wreck a day: the Abbey on Sundays and Borough Market on Mondays."
 publishedAt: 2026-08-06
-updatedAt: 2026-11-01
-reviewBy: 2026-12-01
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "London itineraries"
@@ -22,7 +22,7 @@ faq:
   - q: "Which London museums are free?"
     a: "The British Museum, the National Gallery, Tate Modern, the V&A, the Natural History Museum, the Science Museum and the British Library's Treasures Gallery are all free to enter. Only temporary exhibitions charge. The Natural History Museum and Science Museum ask you to book a free ticket; the others take walk-ups."
   - q: "What is shut on which day in London?"
-    a: "Westminster Abbey is closed to sightseers on Sundays and St Paul's does no sightseeing on Sundays either. Borough Market is closed on Mondays. The Science Museum is closed on 11 November 2026."
+    a: "Westminster Abbey is closed to sightseers on Sundays and St Paul's does no sightseeing on Sundays either. Borough Market is closed on Mondays."
 heroImage: "../../assets/articles/three-days-in-london-itinerary/three-days-in-london-itinerary.jpg"
 heroImageAlt: "A panorama of the Thames with the London Eye, Westminster Bridge and Parliament"
 heroImageCredit: "Diliff"

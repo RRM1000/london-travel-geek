@@ -5,7 +5,8 @@ description: "Mothering Sunday is 7 March 2027. The Ritz's Mother's Day lunch, S
 heroImage: "../../assets/articles/mothers-day-london/tea-at-the-ritz.jpg"
 heroImageAlt: "A two-tier stand at The Ritz with finger sandwiches below and monogrammed pastries above, between two glasses of champagne"
 publishedAt: 2026-11-24
-reviewBy: 2027-01-15
+updatedAt: 2026-12-07
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -17,20 +18,20 @@ faq:
   - q: "How much is Mother's Day lunch at The Ritz?"
     a: "From £260 per adult and £140 per child for Sunday 7 March 2027: three courses in The Ritz Restaurant with a glass of Barons de Rothschild Prestige Cuvée Ritz Champagne, live entertainment and a gift for every mother. Full payment is taken when you book, and men need a jacket and tie."
   - q: "When should I book a Mother's Day Sunday roast in London?"
-    a: "The day the pub's booking window reaches 7 March. The Harwood Arms in Fulham opens tables 90 days ahead, so from about 7 December 2026; the Canton Arms in Stockwell books four weeks ahead, so from 7 February 2027, and keeps tables back for walk-ins."
+    a: "The day the pub's booking window reaches 7 March. The Harwood Arms in Fulham opens tables 90 days ahead, so tables for 7 March are open now; the Canton Arms in Stockwell books four weeks ahead, so from 7 February 2027, and keeps tables back for walk-ins."
   - q: "Is there anything free to do in London on Mother's Day?"
     a: "Columbia Road Flower Market trades on Sundays from 8am to about 3pm. Sky Garden is free with a timed ticket, released every Monday three weeks ahead, so the week of 1 to 7 March comes out on Monday 8 February 2027."
 ---
 
 **Mothering Sunday 2027 is Sunday 7 March**, three weeks before Easter. The Ritz has published its Mother's Day lunch, and the restaurants and pubs below open their tables for the day on the dates in the table.
 
-> 💡 **The Short Version:** **Sunday 7 March 2027.** **The Ritz** has published its **Mother's Day lunch: from £260 a head, £140 for children**, with Champagne, live music and a gift for every mother, paid in full when you book. For a **Sunday roast**, book on the day the pub's window opens: **the Harwood Arms** from about **7 December**, **the Canton Arms** from **7 February**. **Afternoon tea** is **£95 at The Ritz and Claridge's** and **£84 at Fortnum & Mason**, or **from £50 on a City Cruises boat** from Tower Millennium Pier. **Côte** served a Mother's Day set menu at **£32.50 for two courses** in 2026. **Columbia Road Flower Market** is on, as every Sunday, from 8am.
+> 💡 **The Short Version:** **Sunday 7 March 2027.** **The Ritz** has published its **Mother's Day lunch: from £260 a head, £140 for children**, with Champagne, live music and a gift for every mother, paid in full when you book. For a **Sunday roast**, book on the day the pub's window opens: **the Harwood Arms**, open now, **the Canton Arms** from **7 February**. **Afternoon tea** is **£95 at The Ritz and Claridge's** and **£84 at Fortnum & Mason**, or **from £50 on a City Cruises boat** from Tower Millennium Pier. **Côte** served a Mother's Day set menu at **£32.50 for two courses** in 2026. **Columbia Road Flower Market** is on, as every Sunday, from 8am.
 
 *Dates, prices and menus as published on 24 November 2026.*
 
 | When | What |
 | --- | --- |
-| About Mon 7 Dec 2026 | The Harwood Arms' 90-day booking window reaches 7 March |
+| Opened 7 Dec 2026 | The Harwood Arms' 90-day booking window reached 7 March |
 | Early January 2027 | Duck & Waffle's two-month booking window reaches 7 March |
 | Sun 7 Feb 2027 | The Canton Arms' four-week booking window reaches 7 March |
 | Mon 8 Feb 2027 | Sky Garden releases free tickets for 1 to 7 March |
@@ -66,7 +67,7 @@ These are from our [Sunday roast guide](/articles/best-sunday-roast-london/), wh
 
 *£££ · Walham Grove · Michelin-starred pub*
 
-**London's only Michelin-starred pub**, with **wild venison** from the deer land run by one of its directors. Roasts run **all day Sunday until 8.15pm**. **Tables open 90 days ahead**, which puts 7 March in reach from about 7 December 2026, and **a no-show costs £50 a head** ([The Harwood Arms](https://harwoodarms.com/)).
+**London's only Michelin-starred pub**, with **wild venison** from the deer land run by one of its directors. Roasts run **all day Sunday until 8.15pm**. **Tables open 90 days ahead**, which puts 7 March in reach now, and **a no-show costs £50 a head** ([The Harwood Arms](https://harwoodarms.com/)).
 
 ### The Canton Arms, Stockwell
 

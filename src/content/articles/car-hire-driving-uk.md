@@ -3,8 +3,8 @@ title: "Hiring a Car in the UK: Licence Rules, Costs and Driving Out of London"
 seoTitle: "UK Car Hire for London Visitors: Rules and Costs"
 description: "What you need to hire a car in the UK as a visitor: which licences are accepted, the age limits and surcharges, the excess and deposit, and every charge London adds."
 publishedAt: 2026-09-13
-updatedAt: 2026-10-26
-reviewBy: 2026-11-26
+updatedAt: 2026-12-07
+reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
 category: "Getting around London"
@@ -272,7 +272,7 @@ A **Penalty Charge Notice** is a civil parking or traffic fine issued by a counc
 
 ## Fuel and charging
 
-**Petrol is £1.746 a litre and diesel £1.993** — UK averages for the week commencing 19 October 2026, published by the government on 20 October. A 45-litre tank of petrol is about £79, and bringing the car back short adds Hertz's £25 refuelling charge.
+**Petrol is £1.575 a litre and diesel £1.900** — UK averages for the week commencing 30 November 2026, published by the government. A 45-litre tank of petrol is about £71, and bringing the car back short adds Hertz's £25 refuelling charge.
 
 **Check which one your car takes before you reach the pump.** Petrol handles are green, diesel black, and misfuelling is an explicit exclusion in both the Hertz and Europcar damage products — you pay the whole bill however much cover you bought.
 

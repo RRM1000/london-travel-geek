@@ -4,7 +4,7 @@ seoTitle: "Best Cabaret London 2026: Venues Still Open"
 description: "London's biggest cabaret operator has collapsed. Every venue here is open, and the closed ones are named."
 publishedAt: 2026-09-01
 updatedAt: 2026-11-19
-reviewBy: 2026-11-30
+reviewBy: 2026-12-16
 sites: [london]
 canonicalSite: london
 category: "Things to do"

@@ -5,8 +5,8 @@ description: "A caff open 24 hours since 1953, Whitechapel lamb chops and a fry-
 heroImage: "../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg"
 heroImageAlt: "The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk"
 publishedAt: 2026-06-25
-updatedAt: 2026-11-30
-reviewBy: 2026-11-23
+updatedAt: 2026-12-07
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -231,7 +231,7 @@ A large, formal dim sum room on Baker Street that stays open later than most.
 * **Chinatown** — the late noodle and roast-meat places are open past 1am and priced for the people who work in them.
 * **Food halls.** **Seven Dials Market** trades to 11pm Wednesday to Saturday and **Arcade Food Hall** at Battersea to 11pm on Thursdays and Fridays, both with a dozen counters.
 
-> ⚠️ **Mercato Metropolitano at Elephant & Castle is open until late 2026**, according to its own site. It is open to midnight on Thursdays and 1am on Fridays and Saturdays.
+> ⚠️ **Mercato Metropolitano at Elephant & Castle is running a Christmas market in December 2026**, with more than 40 traders. The site is due to close ahead of redevelopment, so do not plan a 2027 late dinner around it.
 
 ---
 
@@ -247,7 +247,7 @@ A large, formal dim sum room on Baker Street that stays open later than most.
 
 ## Continue planning your London trip
 
-- 🎺 **[EFG London Jazz Festival 2026](/articles/london-jazz-festival/)** — 13–22 November, and Ronnie Scott's puts a band on stage at midnight
+- 🎺 **[EFG London Jazz Festival](/articles/london-jazz-festival/)** — every November, and Ronnie Scott's puts a band on stage at midnight
 - 🛡️ **[Is London Safe?](/articles/is-london-safe/)** — getting home at night, and who to call
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🛵 **[Food Delivery Apps in London](/articles/food-delivery-apps-london/)** — Deliveroo, Uber Eats and Just Eat, for when you would rather eat in
