@@ -26,6 +26,7 @@ import postgres from "npm:postgres@3";
 import type { Interest, Plan, TripAnswers } from "../_shared/itinerary/types.ts";
 import { buildPlan } from "../_shared/itinerary/engine.ts";
 import { renderEmail } from "../_shared/itinerary/render.ts";
+import { button, frame } from "../_shared/mail/brand.ts";
 import { loadPlannerData } from "../_shared/itinerary/data.ts";
 
 const SITE = Deno.env.get("SITE_URL") ?? "https://www.londontravelgeek.co.uk";
@@ -70,15 +71,22 @@ async function brevo(path: string, body: unknown, method = "POST") {
 }
 
 function confirmEmail(confirmUrl: string, unsubUrl: string) {
-  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#f6f3ee;font-family:Arial,Helvetica,sans-serif;color:#1d1d1b">
-<table role="presentation" width="100%" style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:8px"><tr><td style="padding:28px">
-<p style="margin:0 0 6px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8a5a2b">London Travel Geek</p>
-<h1 style="margin:0 0 16px;font-size:22px">Confirm your email</h1>
-<p style="margin:0 0 20px;font-size:16px;line-height:1.5">Press the button to confirm this address. Nothing is sent until you do.</p>
-<p style="margin:0 0 24px"><a href="${confirmUrl}" style="display:inline-block;background:#1d1d1b;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:bold">Confirm my email</a></p>
-<p style="margin:0;font-size:13px;line-height:1.5;color:#6b6b6b">If you didn't sign up on londontravelgeek.co.uk, ignore this email and you won't hear from us. <a href="${unsubUrl}" style="color:#6b6b6b">Remove this address</a>.</p>
-</td></tr></table></body></html>`;
-  const text = `Confirm your email for London Travel Geek:\n${confirmUrl}\n\nIf you didn't sign up, ignore this email. Remove this address: ${unsubUrl}\n`;
+  const html = frame({
+    title: "Confirm your email",
+    eyebrow: "One more step",
+    preheader: "Press the button to confirm. Nothing is sent until you do.",
+    body: `<p style="margin:0 0 18px;font-size:17px;">Press the button to confirm this address. Nothing is sent until you do.</p>`
+      + button(confirmUrl, "Confirm my email")
+      + `<p style="margin:0;font-size:14px;color:#5a6a7d;">If you didn't sign up on londontravelgeek.co.uk, ignore this email and you won't hear from us.</p>`,
+    unsubscribeUrl: unsubUrl,
+    unsubscribeLabel: "Remove this address",
+    campaign: "confirm",
+  });
+  const text = `Confirm your email for London Travel Geek:
+${confirmUrl}
+
+If you didn't sign up, ignore this email. Remove this address: ${unsubUrl}
+`;
   return { html, text };
 }
 

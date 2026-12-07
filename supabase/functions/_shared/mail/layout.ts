@@ -24,8 +24,7 @@ export const DISCLOSURE =
 export const esc = (s: unknown) =>
   String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-const SANS = "font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;";
-const SERIF = "font-family:Georgia,'Times New Roman',serif;color:#1d2433;";
+import { C, SANS, button as brandButton, frame, heading } from "./brand.ts";
 
 export const isAffiliate = (url: string) => /anrdoezrs\.net|getyourguide\.com|awin1\.com|tkqlhce\.com/.test(url);
 const isOwn = (url: string) => {
@@ -54,27 +53,30 @@ export const finalUrl = (url: string, campaign: string) => withUtm(url, campaign
 
 /** A link builder for one email kind. Returns the <a> HTML. */
 export function linker(campaign: string) {
-  return (url: string, label: string, style = "color:#0b5cab;") => {
+  return (url: string, label: string, style = `color:${C.link};font-weight:600;`) => {
     const rel = isAffiliate(url) ? ' rel="sponsored nofollow noopener"' : ' rel="noopener"';
     return `<a href="${esc(withUtm(url, campaign))}"${rel} style="${style}">${esc(label)}</a>`;
   };
 }
 
-export const h2 = (text: string) =>
-  `<h2 style="${SANS}font-size:18px;margin:24px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:4px;">${esc(text)}</h2>`;
+export const h2 = (text: string) => heading(text);
 export const h3 = (text: string) =>
-  `<p style="${SANS}font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#6b7280;margin:14px 0 4px;">${esc(text)}</p>`;
+  `<p style="${SANS}font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:${C.accent};margin:18px 0 6px;">${esc(text)}</p>`;
 /** A paragraph; html is already escaped by the caller. */
 export const p = (html: string, extra = "") => `<p style="margin:0 0 12px;${extra}">${html}</p>`;
-export const small = (html: string) => `<p style="${SANS}font-size:13px;color:#4b5563;margin:0 0 10px;">${html}</p>`;
+export const small = (html: string) => `<p style="${SANS}font-size:14px;color:${C.muted};margin:0 0 10px;">${html}</p>`;
 /** A bullet list; each item is already-escaped HTML. */
 export const ul = (items: string[]) =>
-  items.length ? `<ul style="margin:0 0 16px;padding-left:18px;">${items.map((i) => `<li style="margin:0 0 8px;">${i}</li>`).join("")}</ul>` : "";
+  items.length ? `<ul style="margin:0 0 16px;padding-left:20px;">${items.map((i) => `<li style="margin:0 0 10px;">${i}</li>`).join("")}</ul>` : "";
 /** A tinted box with a bold heading that ends in a full stop and a body. tone: "amber" | "blue" | "red". */
 export function callout(heading: string, innerHtml: string, tone: "amber" | "blue" | "red" = "amber") {
-  const c = { amber: ["#fff7e0", "#e0a800"], blue: ["#eaf3fc", "#0b5cab"], red: ["#fdecea", "#c0392b"] }[tone];
-  return `<div style="background:${c[0]};border-left:4px solid ${c[1]};padding:12px 14px;margin:0 0 20px;"><p style="${SANS}font-weight:700;margin:0 0 6px;">${esc(heading)}</p>${innerHtml}</div>`;
+  const c = { amber: ["#fff6e6", C.highlight], blue: ["#eef3fa", C.link], red: ["#fdeeec", C.accent] }[tone];
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:6px 0 22px;"><tr><td style="background:${c[0]};border-left:4px solid ${c[1]};border-radius:10px;padding:14px 16px;"><p style="${SANS}font-size:15px;font-weight:800;color:${C.ink};margin:0 0 8px;">${esc(heading)}</p>${innerHtml}</td></tr></table>`;
 }
+
+/** The main call to action: a red pill button. */
+export const button = (url: string, label: string, campaign?: string) =>
+  brandButton(campaign ? withUtm(url, campaign) : url, label, isAffiliate(url) ? ' rel="sponsored nofollow noopener"' : ' rel="noopener"');
 
 export interface ShellOptions {
   title: string;
@@ -82,24 +84,20 @@ export interface ShellOptions {
   body: string;                 // inner HTML, built from the helpers above
   unsubscribeUrl: string;
   affiliate?: boolean;          // print the affiliate disclosure
+  eyebrow?: string;             // small red label above the title
 }
 
 /** The full HTML document. */
 export function shell(o: ShellOptions): string {
-  const pre = o.preheader
-    ? `<div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:#f4f1ea;">${esc(o.preheader)}</div>`
-    : "";
-  return [
-    `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(o.title)}</title></head>`,
-    `<body style="margin:0;padding:0;background:#f4f1ea;">${pre}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f1ea;"><tr><td align="center" style="padding:16px 8px;">`,
-    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:6px;"><tr><td style="padding:24px 20px;${SERIF}font-size:16px;line-height:1.5;">`,
-    `<p style="${SANS}font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;color:#6b7280;">London Travel Geek</p>`,
-    `<h1 style="font-size:26px;line-height:1.2;margin:0 0 12px;">${esc(o.title)}</h1>`,
-    o.body,
-    o.affiliate ? `<p style="${SANS}font-size:12px;color:#6b7280;margin:24px 0 0;">${esc(DISCLOSURE)}</p>` : "",
-    `<p style="${SANS}font-size:12px;color:#6b7280;margin:${o.affiliate ? 8 : 24}px 0 0;">You are getting this because you asked for it on londontravelgeek.co.uk. <a href="${esc(o.unsubscribeUrl)}" style="color:#6b7280;">Unsubscribe</a></p>`,
-    `</td></tr></table></td></tr></table></body></html>`,
-  ].join("\n");
+  return frame({
+    title: o.title,
+    eyebrow: o.eyebrow,
+    preheader: o.preheader,
+    body: o.body,
+    footerNote: o.affiliate ? esc(DISCLOSURE) : undefined,
+    unsubscribeUrl: o.unsubscribeUrl,
+    campaign: o.body.match(/utm_campaign=([a-z0-9-]+)/)?.[1],
+  });
 }
 
 /** The plain-text twin: lines are joined, then the footer is added. */

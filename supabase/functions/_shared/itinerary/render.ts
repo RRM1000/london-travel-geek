@@ -1,5 +1,6 @@
 // Turns a Plan into the itinerary email: subject, HTML (inline styles, table layout) and plain text.
 import type { Plan, Slot } from "./types.ts";
+import { C, SANS, SERIF, button, frame, heading } from "../mail/brand.ts";
 
 const LABEL: Record<Slot["slot"], string> = {
   morning: "Morning", afternoon: "Afternoon", evening: "Evening", lunch: "Lunch", dinner: "Dinner",
@@ -43,7 +44,7 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
   t.push(plan.title, "", plan.intro, "");
   t.push(`Open this plan on your phone: ${links.tripUrl}`, "");
   if (plan.bookNow.length) {
-    t.push("BOOK NOW");
+    t.push("BOOK THESE BEFORE YOU GO");
     for (const b of plan.bookNow) t.push(`- ${b.title}: ${b.why} ${b.url}`);
     t.push("");
   }
@@ -73,48 +74,64 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
   if (links.unsubscribeUrl) t.push("", `Unsubscribe: ${links.unsubscribeUrl}`);
   t.push("", "London Travel Geek, www.londontravelgeek.co.uk");
 
-  // ---------- html
-  const font = "font-family:Georgia,'Times New Roman',serif;color:#1d2433;";
-  const sans = "font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;";
-  const a = (url: string, label: string) => `<a href="${esc(url)}"${rel(url)} style="color:#0b5cab;">${esc(label)}</a>`;
+  // ---------- html (brand frame from ../mail/brand.ts)
+  const a = (url: string, label: string, style = `color:${C.link};font-weight:600;`) =>
+    `<a href="${esc(url)}"${rel(url)} style="${style}">${esc(label)}</a>`;
   const h: string[] = [];
-  h.push(`<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(plan.title)}</title></head>`);
-  h.push(`<body style="margin:0;padding:0;background:#f4f1ea;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f1ea;"><tr><td align="center" style="padding:16px 8px;">`);
-  h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:6px;"><tr><td style="padding:24px 20px;${font}font-size:16px;line-height:1.5;">`);
-  h.push(`<p style="${sans}font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px;color:#6b7280;">London Travel Geek</p>`);
-  h.push(`<h1 style="font-size:26px;line-height:1.2;margin:0 0 12px;">${esc(plan.title)}</h1>`);
-  h.push(`<p style="margin:0 0 16px;">${esc(plan.intro)}</p>`);
-  h.push(`<p style="margin:0 0 24px;">${a(links.tripUrl, "Open this plan on your phone")}</p>`);
+  h.push(`<p style="margin:0 0 6px;font-size:17px;">${esc(plan.intro)}</p>`);
+  h.push(button(links.tripUrl, "Open this plan on your phone", rel(links.tripUrl)));
   if (plan.bookNow.length) {
-    h.push(`<div style="background:#fff7e0;border-left:4px solid #e0a800;padding:12px 14px;margin:0 0 24px;">`);
-    h.push(`<p style="${sans}font-weight:700;margin:0 0 6px;">Book now.</p><ul style="margin:0;padding-left:18px;">`);
-    for (const b of plan.bookNow) h.push(`<li style="margin:0 0 6px;">${a(b.url, b.title)}: ${esc(b.why)}</li>`);
-    h.push(`</ul></div>`);
+    h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 8px;"><tr><td style="background:#fff6e6;border-left:4px solid ${C.highlight};border-radius:10px;padding:14px 16px;">`);
+    h.push(`<p style="${SANS}font-size:15px;font-weight:800;color:${C.ink};margin:0 0 4px;">Book these before you go.</p>`);
+    h.push(`<p style="${SANS}font-size:14px;color:${C.muted};margin:0 0 8px;">They sell out or need a timed ticket. Each line says when you are there, or when bookings open.</p><ul style="margin:0;padding-left:20px;">`);
+    for (const b of plan.bookNow) h.push(`<li style="margin:0 0 8px;">${a(b.url, b.title)}: ${esc(b.why)}</li>`);
+    h.push(`</ul></td></tr></table>`);
   }
   for (const d of plan.days) {
-    h.push(`<h2 style="${sans}font-size:18px;margin:24px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:4px;">${esc(dayHeading(d))}</h2>`);
+    const when = d.date ? `${d.weekday} ${dayMonthYear(d.date)}` : "";
+    const areas = d.areas.length > 1 ? `${d.areas.slice(0, -1).join(", ")} and ${d.areas[d.areas.length - 1]}` : (d.areas[0] ?? "");
+    h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0;border:1px solid ${C.line};border-radius:12px;border-collapse:separate;">`);
+    h.push(`<tr><td style="background:${C.chrome};border-radius:11px 11px 0 0;padding:12px 16px;">`
+      + `<p style="${SANS}font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#ff8a80;margin:0;">Day ${d.n}${when ? ` · ${esc(when)}` : ""}</p>`
+      + `<p style="${SERIF}font-size:20px;font-weight:700;color:#ffffff;margin:2px 0 0;">${esc(areas.charAt(0).toUpperCase() + areas.slice(1))}</p></td></tr>`);
     const lab = labelsFor(d);
-    for (const [k, s] of d.slots.entries()) {
-      h.push(`<p style="margin:0 0 2px;${sans}font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#6b7280;">${lab[k]}</p>`);
-      h.push(`<p style="margin:0 0 2px;font-size:17px;font-weight:700;">${a(s.url, s.title)}<span style="font-weight:400;color:#6b7280;font-size:14px;"> ${esc(s.area)}</span></p>`);
-      h.push(`<p style="margin:0 0 ${s.tour ? 4 : 14}px;">${esc(s.text)}</p>`);
-      if (s.tour) h.push(`<p style="margin:0 0 14px;font-size:14px;">Tour option: ${a(s.tour.url, s.tour.title)} (GetYourGuide)</p>`);
+    const last = d.slots.length - 1;
+    for (const [k, sl] of d.slots.entries()) {
+      const border = k ? `border-top:1px solid ${C.line};` : "";
+      const round = k === last && !d.rainSwap ? "border-radius:0 0 11px 11px;" : "";
+      h.push(`<tr><td style="padding:14px 16px;${border}${round}">`
+        + `<p style="${SANS}font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:${C.accent};margin:0 0 2px;">${lab[k]}</p>`
+        + `<p style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc(sl.area)}</span></p>`
+        + `<p style="margin:0;">${esc(sl.text)}</p>`
+        + (sl.tour ? `<p style="${SANS}margin:8px 0 0;font-size:14px;">Tour option: ${a(sl.tour.url, sl.tour.title)} (GetYourGuide)</p>` : "")
+        + `</td></tr>`);
     }
-    if (d.rainSwap) h.push(`<p style="margin:0 0 14px;font-size:14px;color:#4b5563;">If it rains: ${a(d.rainSwap.url, d.rainSwap.title)} ${esc(d.rainSwap.text)}</p>`);
+    if (d.rainSwap) {
+      h.push(`<tr><td style="padding:12px 16px;background:#eef3fa;border-top:1px solid ${C.line};border-radius:0 0 11px 11px;${SANS}font-size:14px;color:${C.inkSoft};"><strong>If it rains:</strong> ${a(d.rainSwap.url, d.rainSwap.title)}. ${esc(d.rainSwap.text)}</td></tr>`);
+    }
+    h.push(`</table>`);
   }
   if (plan.tips?.length) {
-    h.push(`<h2 style="${sans}font-size:18px;margin:24px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:4px;">Good to know</h2><ul style="margin:0 0 16px;padding-left:18px;">`);
-    for (const x of plan.tips) h.push(`<li style="margin:0 0 8px;"><strong>${esc(x.title)}.</strong> ${esc(x.text)} ${a(x.url, "More")}</li>`);
+    h.push(heading("Good to know"));
+    h.push(`<ul style="margin:0 0 16px;padding-left:20px;">`);
+    for (const x of plan.tips) h.push(`<li style="margin:0 0 10px;"><strong style="color:${C.ink};">${esc(x.title)}.</strong> ${esc(x.text)} ${a(x.url, "More")}</li>`);
     h.push(`</ul>`);
   }
   if (plan.hotels.length) {
-    h.push(`<h2 style="${sans}font-size:18px;margin:24px 0 8px;border-bottom:1px solid #e5e7eb;padding-bottom:4px;">Where to stay</h2><ul style="margin:0 0 16px;padding-left:18px;">`);
-    for (const x of plan.hotels) h.push(`<li style="margin:0 0 6px;"><strong>${esc(x.name)}</strong>, ${esc(x.area)}: ${esc(x.priceNote)}. ${a(x.url, landing(x.url) === "Hotels.com" ? "Hotels.com" : "Hotel website")}</li>`);
+    h.push(heading("Where to stay"));
+    h.push(`<ul style="margin:0 0 16px;padding-left:20px;">`);
+    for (const x of plan.hotels) h.push(`<li style="margin:0 0 10px;"><strong style="color:${C.ink};">${esc(x.name)}</strong>, ${esc(x.area)}: ${esc(x.priceNote)}. ${a(x.url, landing(x.url) === "Hotels.com" ? "Hotels.com" : "Hotel website")}</li>`);
     h.push(`</ul>`);
   }
-  h.push(`<p style="${sans}font-size:12px;color:#6b7280;margin:24px 0 0;">${esc(disclosure)}</p>`);
-  if (links.unsubscribeUrl) h.push(`<p style="${sans}font-size:12px;color:#6b7280;margin:8px 0 0;"><a href="${esc(links.unsubscribeUrl)}" style="color:#6b7280;">Unsubscribe</a></p>`);
-  h.push(`</td></tr></table></td></tr></table></body></html>`);
+  const html = frame({
+    title: plan.title,
+    eyebrow: "Your London plan",
+    preheader: plan.intro.slice(0, 120),
+    body: h.join("\n"),
+    footerNote: esc(disclosure),
+    unsubscribeUrl: links.unsubscribeUrl,
+    campaign: "itinerary",
+  });
 
-  return { subject, html: h.join("\n"), text: t.join("\n") };
+  return { subject, html, text: t.join("\n") };
 }

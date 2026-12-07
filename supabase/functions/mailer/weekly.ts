@@ -20,7 +20,7 @@ import type { Route } from "./ctx.ts";
 import { buildOnSale, buildWeekend, londonToday, type Edition } from "./weekly-content.ts";
 import { renderEdition, type StoredEdition } from "./weekly-render.ts";
 import { londonHour } from "../_shared/mail/dates.ts";
-import { SITE, esc, p } from "../_shared/mail/layout.ts";
+import { SITE, button, esc, p } from "../_shared/mail/layout.ts";
 import { sendMail, unsubscribeUrlFor } from "../_shared/mail/brevo.ts";
 import { runBudget, sendOnce } from "../_shared/mail/log.ts";
 
@@ -104,7 +104,7 @@ const draft: Route = {
       banner: {
         heading: "Draft for your review.",
         html: p(`This goes to ${count ?? 0} confirmed ${count === 1 ? "subscriber" : "subscribers"} on the ${esc(kind)} list. Open the link to edit the intro, then approve it. Nothing is sent until you do. `) +
-          p(`<a href="${esc(approveUrl)}" style="display:inline-block;background:#1d1d1b;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:bold;">Approve and send</a>`),
+          button(approveUrl, "Approve and send"),
         text: `This goes to ${count ?? 0} confirmed subscribers on the ${kind} list. Open the link to edit the intro, then approve it. Nothing is sent until you do.\nApprove and send: ${approveUrl}`,
       },
     });

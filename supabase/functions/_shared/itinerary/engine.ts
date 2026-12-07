@@ -1207,7 +1207,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
   if (ans.budget === "shoestring") extra.push("Free and cheap places come first.");
   else if (ans.budget === "treat") extra.push("Meals lean towards the dearer end.");
   if (!dates) extra.push("You gave no dates, so check each place's opening days and hours before you go.");
-  if (bookNow.length) extra.push(`Book ${bookNow.length === 1 ? "the one sight" : "the sights"} in the Book now list first.`);
+  if (bookNow.length) extra.push(`Book ${bookNow.length === 1 ? "the place" : "the places"} in the list below before you travel.`);
   const hotels = pickHotels(ans, data.hotels ?? [], base, usedForHotels);
 
   return {

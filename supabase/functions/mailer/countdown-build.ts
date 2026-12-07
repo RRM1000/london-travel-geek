@@ -14,7 +14,7 @@ import { areaSlug, prettyArea } from "../_shared/itinerary/engine.ts";
 import windowsFile from "../_shared/mail/booking-windows.json" with { type: "json" };
 import { addDays, dateRange, dayMonth, diffDays, eachDay, longDate, parseISO, pgArray, MONTHS } from "../_shared/mail/dates.ts";
 import { closedReason, firstWorkingDay } from "../_shared/mail/closures.ts";
-import { SITE, callout, esc, h2, h3, landing, linker, p, shell, small, textShell, textUrl, ul } from "../_shared/mail/layout.ts";
+import { SITE, button, callout, esc, h2, h3, landing, linker, p, shell, small, textShell, textUrl, ul } from "../_shared/mail/layout.ts";
 import type { Mail } from "../_shared/mail/layout.ts";
 
 export type Kind = "countdown-30" | "countdown-7" | "countdown-1";
@@ -95,6 +95,7 @@ class Doc {
   /** [html link, text link] for the same target. */
   a(url: string, label: string): Line { return { html: this.link(url, label), text: `${label} (${textUrl(url, this.campaign)})` }; }
   para(html: string, text: string) { this.html.push(p(html)); this.text.push(text, ""); }
+  cta(url: string, label: string) { this.html.push(button(url, label, this.campaign)); this.text.push(`${label}: ${textUrl(url, this.campaign)}`, ""); }
   heading(t: string) { this.html.push(h2(t)); this.text.push(t.toUpperCase()); }
   sub(t: string) { this.html.push(h3(t)); this.text.push(t); }
   note(html: string, text: string) { this.html.push(small(html)); this.text.push(text, ""); }
@@ -177,8 +178,7 @@ async function build30(t: TripRow, d: Deps): Promise<Mail | null> {
     `Your London trip starts on ${esc(longDate(t.arrive))}, ${esc(daysWord(daysOut))} from now. These are the bookings worth making first.`,
     `Your London trip starts on ${longDate(t.arrive)}, ${daysWord(daysOut)} from now. These are the bookings worth making first.`,
   );
-  const plink = doc.a(planUrl(t), "Open your plan");
-  doc.para(plink.html, plink.text);
+  doc.cta(planUrl(t), "Open your plan");
 
   // 1. The plan's book-now list, restaurants recomputed from today.
   const slots = allSlots(plan);
@@ -329,8 +329,7 @@ async function build7(t: TripRow, d: Deps): Promise<Mail | null> {
     `Your London trip starts on ${esc(longDate(t.arrive))}${t.depart !== t.arrive ? ` and ends on ${esc(longDate(t.depart))}` : ""}. Here is what is on while you are here.`,
     `Your London trip starts on ${longDate(t.arrive)}${t.depart !== t.arrive ? ` and ends on ${longDate(t.depart)}` : ""}. Here is what is on while you are here.`,
   );
-  const plink = doc.a(planUrl(t), "Open your plan");
-  doc.para(plink.html, plink.text);
+  doc.cta(planUrl(t), "Open your plan");
   const baseLen = doc.html.length;
 
   // Events: recommended, dated, overlapping the trip, matching what was ticked.
@@ -483,8 +482,7 @@ async function build1(t: TripRow, d: Deps): Promise<Mail | null> {
     `Your London trip starts tomorrow, ${esc(longDate(t.arrive))}.`,
     `Your London trip starts tomorrow, ${longDate(t.arrive)}.`,
   );
-  const plink = doc.a(planUrl(t), "Open your plan");
-  doc.para(plink.html, plink.text);
+  doc.cta(planUrl(t), "Open your plan");
 
   // Weather: Open-Meteo, free, no key. Left out when the source does not answer.
   const wx = await fetchJson(`https://api.open-meteo.com/v1/forecast?latitude=51.5074&longitude=-0.1278&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FLondon&start_date=${days[0]}&end_date=${days[days.length - 1]}`);
