@@ -261,7 +261,7 @@ A glass lift that rises **109 metres up inside the north-west chimney** of Batte
 
 The hours are **10am–6pm Monday to Wednesday and Sunday, 10am–8pm Thursday to Saturday**.
 
-**Renamed from Lift 109** — the signage still uses the old name.
+**Renamed from Lift 109** — the signage still uses the old name. Our [Battersea Power Station guide](/articles/battersea-power-station-guide/) has the rest of the building and what's on there.
 
 ### Up at The O2, Greenwich
 

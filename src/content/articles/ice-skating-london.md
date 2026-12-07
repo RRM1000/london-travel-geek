@@ -113,7 +113,7 @@ The palace itself, from the Tudor kitchens to the maze, is in our [Hampton Court
 
 **Not one rectangle but three linked rinks and a 200-metre skate trail** along the Thames, laid out in front of the power station with a 30ft tree in the middle. Vintage fairground rides and a churros stand sit alongside.
 
-**Eat and drink:** the Glass House bar looks over the ice and is free to walk into, skating or not. For the rest of the power station's restaurants, see our [Battersea area guide](/articles/battersea-area-guide/).
+**Eat and drink:** the Glass House bar looks over the ice and is free to walk into, skating or not. For the rest of the power station's restaurants and the Chimney Lift, see our [Battersea Power Station guide](/articles/battersea-power-station-guide/).
 
 **Dates and hours:** **Friday 6 November 2026 to Sunday 3 January 2027**. Sessions last about **45 minutes**; arrive 40 minutes early. On weekday mornings early in the season, Extended Skate sessions let you stay on until 2.40pm (6 to 20 November) or 1.40pm (23 November to 4 December). The last session is 9pm on Christmas Eve and Boxing Day and 8pm on New Year's Day. **Christmas Day is closed**, and **New Year's Eve** adds a New Year's Skate from 11pm to 12.15am.
 

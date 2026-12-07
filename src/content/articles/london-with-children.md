@@ -45,7 +45,7 @@ Most of the best of London with children is free: **eight city farms** you can w
 | **Bethnal Green** | Young V&A, Spitalfields City Farm |
 | **King's Cross** | Granary Square fountains, Word on the Water |
 | **Camden & Regent's Park** | Babylon Park, London Zoo, Kentish Town City Farm |
-| **Battersea** | Children's Zoo, Go Ape, Lift 109 |
+| **Battersea** | Children's Zoo, Go Ape, the [Chimney Lift](/articles/battersea-power-station-guide/) |
 | **South Bank** | SEA LIFE, Shrek's Adventure, London Eye |
 | **Greenwich & east** | [Cutty Sark and the Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/) (Ahoy! gallery and the Cove playground), Mudchute Farm, foot tunnel |
 

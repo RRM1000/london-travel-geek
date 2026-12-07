@@ -85,8 +85,8 @@ Battersea has its own share of the commemorative plaques marking where notable p
 
 ## Top sights and activities
 
-1. **Battersea Power Station** — Free to enter. **Turbine Hall A** is restored 1930s art deco; **Turbine Hall B** is 1950s, plainer and more industrial.
-2. **The Chimney Lift** — A glass lift 109 metres up inside the north-west chimney, opening at the top for a 360-degree view. **Renamed from Lift 109**. Adult tickets from £16 online against £24 on the day.
+1. **Battersea Power Station** — Free to enter. **Turbine Hall A** is restored 1930s art deco; **Turbine Hall B** is 1950s, plainer and more industrial. Our [Battersea Power Station guide](/articles/battersea-power-station-guide/) covers the halls, the restaurants, what's on and a 3D map of the building.
+2. **The Chimney Lift** — A glass lift 109 metres up inside the north-west chimney, opening at the top for a 360-degree view. **Renamed from Lift 109**. Adult tickets from £16 online against £24 on the day, or <a href="https://www.getyourguide.com/activity/-t517553?partner_id=WWP7I0R&amp;cmp=battersea-area-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">book on GetYourGuide</a>.
 3. **Battersea Park** — 200 acres with a boating lake, a Grade II* listed Victorian layout, and a riverside path facing Chelsea.
 4. **The Peace Pagoda** — A Buddhist monument given to London in 1985, built by monks to mark 40 years since Hiroshima and Nagasaki. On the riverside path, with a resident monk.
 5. **Albert Bridge** — Cast-iron, painted pink and green, and still signed asking troops to break step. **Closed to motor traffic since February 2026** after a crack was found in a cast-iron component; **pedestrians and cyclists still cross**, and reopening to vehicles is promised for 2027.
