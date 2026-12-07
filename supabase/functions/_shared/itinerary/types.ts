@@ -33,7 +33,6 @@ export interface Slot {
 
 export interface PlanDay { n: number; date: string|null; weekday: string|null; areas: string[]; slots: Slot[];
   rainSwap?: Slot;   // best indoor sight nearby; text reads "instead of <Y>. ..."; render as "If it rains: <title> <text>"
-  walk?: Slot;       // optional: one of our walking routes starting near the day, on days without a walk
 }
 
 export interface Plan {
@@ -42,5 +41,6 @@ export interface Plan {
   bookNow: { title: string; why: string; url: string }[];
   hotels: { name: string; area: string; url: string; priceNote: string }[];
   tips?: { title: string; text: string; url: string }[];
+  walks?: { title: string; text: string; url: string }[];   // our walking routes near the plan, offered as alternatives
   generatedAt: string; version: 1;
 }

@@ -1010,7 +1010,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     };
     const scarcity = (c: Cand) => (dates && n > 1 && openDaysCount(c) <= Math.ceil(n / 2) ? 1.2 : 0);
     const walkWanted = interestSet.has("parks-walks");
-    const walkOk = (c: Cand) => c.kind !== "walk" || walkWanted || walksPicked < 1;
+    const walkOk = (c: Cand) => c.kind !== "walk" || walkWanted;
     const clustered = (list: Pick[], x: Pick) => {
       if (list.some((p) => km(p.c, x.c) > (list.length === 1 ? 4 : 3.5))) return false;
       return new Set([...list.map((p) => p.c.areaSlug), x.c.areaSlug]).size <= 2;
@@ -1225,7 +1225,7 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     };
   }
 
-  // --- one of our walking routes near each day, offered as an option on days that don't include a walk
+  // --- our walking routes near the plan, listed at the end as alternatives (never in the day itself)
   const walkUsed = new Set(days.flatMap((d) => d.slots.filter((x) => x.kind === "walk").map((x) => x.slug)));
   const walkOffers: { day: PlanDay; c: Cand; d: number }[] = [];
   for (const di of dayInfo) {
@@ -1246,16 +1246,20 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
     if (!best) continue;
     walkOffers.push({ day, c: best, d: km(cen, best) });
   }
-  const walkCap = Math.max(0, (days.length >= 5 ? 2 : 1) - days.filter((d) => d.slots.some((x) => x.kind === "walk")).length);
+  const walks: NonNullable<Plan["walks"]> = [];
+  const walkDays = new Set<number>();
   for (const { day, c } of walkOffers.sort((a, b) => a.d - b.d || a.day.n - b.day.n)) {
-    if (walkUsed.has(c.slug) || days.filter((d) => d.walk).length >= walkCap) continue;
+    if (walks.length >= 3 || walkUsed.has(c.slug) || walkDays.has(day.n)) continue;
     walkUsed.add(c.slug);
-    day.walk = {
-      slot: "afternoon", kind: "walk", slug: c.slug, title: c.title, area: c.area,
-      text: `Our step-by-step walking route nearby, ${hoursText(c.minutes)} on foot, with a map. Swap it in for a sight, or add it if you have time.`,
-      url: c.url, bookAhead: false, checkTimes: false,
-    };
+    walkDays.add(day.n);
+    const when = `Day ${day.n}${day.weekday ? ` (${day.weekday})` : ""}`;
+    const where = day.areas.length ? ` in ${listWords(day.areas)}` : "";
+    walks.push({
+      title: c.title, url: c.url,
+      text: `Starts near your ${when} plan${where}. About ${hoursText(c.minutes).replace(/^about /, "")} on foot, step by step with a map; swap it in for a sight if you'd rather be outside.`,
+    });
   }
+  walks.sort((a, b) => a.text.localeCompare(b.text, "en", { numeric: true }));
 
   // --- tips: sourced from our theatre guide, Theatre Geek and the rain guide
   const tips: NonNullable<Plan["tips"]> = [];
@@ -1321,6 +1325,6 @@ export function buildPlan(answers: TripAnswers, data: PlannerData, today: string
 
   return {
     title, intro: [...intro, ...extra].join(" "),
-    days, bookNow, hotels, ...(tips.length ? { tips } : {}), generatedAt: new Date().toISOString(), version: 1,
+    days, bookNow, hotels, ...(tips.length ? { tips } : {}), ...(walks.length ? { walks } : {}), generatedAt: new Date().toISOString(), version: 1,
   };
 }

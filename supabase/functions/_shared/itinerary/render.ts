@@ -58,8 +58,12 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
       if (s.tour) t.push(`  Tour option on GetYourGuide: ${s.tour.title} ${s.tour.url}`);
       if (s.alt) t.push(`  Backup: ${s.alt.title}. ${s.alt.text} ${s.alt.url}`);
     }
-    if (d.walk) t.push(`Or try a walk: ${d.walk.title}. ${d.walk.text} ${d.walk.url}`);
     if (d.rainSwap) t.push(`If it rains: ${d.rainSwap.title} ${d.rainSwap.text} ${d.rainSwap.url}`);
+    t.push("");
+  }
+  if (plan.walks?.length) {
+    t.push("FANCY A WALK INSTEAD?");
+    for (const x of plan.walks) t.push(`- ${x.title}. ${x.text} ${x.url}`);
     t.push("");
   }
   if (plan.tips?.length) {
@@ -100,7 +104,7 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
     const last = d.slots.length - 1;
     for (const [k, sl] of d.slots.entries()) {
       const border = k ? `border-top:1px solid ${C.line};` : "";
-      const round = k === last && !d.rainSwap && !d.walk ? "border-radius:0 0 11px 11px;" : "";
+      const round = k === last && !d.rainSwap ? "border-radius:0 0 11px 11px;" : "";
       h.push(`<tr><td style="padding:14px 16px;${border}${round}">`
         + `<p style="${SANS}font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:${C.accent};margin:0 0 2px;">${lab[k]}</p>`
         + `<p style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc(sl.area)}</span></p>`
@@ -109,13 +113,16 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
         + (sl.alt ? `<p style="${SANS}margin:8px 0 0;font-size:14px;color:${C.inkSoft};"><strong>Backup:</strong> ${a(sl.alt.url, sl.alt.title)}. ${esc(sl.alt.text)}</p>` : "")
         + `</td></tr>`);
     }
-    if (d.walk) {
-      h.push(`<tr><td style="padding:12px 16px;background:#eef7ee;border-top:1px solid ${C.line};${d.rainSwap ? "" : "border-radius:0 0 11px 11px;"}${SANS}font-size:14px;color:${C.inkSoft};"><strong>Or try a walk:</strong> ${a(d.walk.url, d.walk.title)}. ${esc(d.walk.text)}</td></tr>`);
-    }
     if (d.rainSwap) {
       h.push(`<tr><td style="padding:12px 16px;background:#eef3fa;border-top:1px solid ${C.line};border-radius:0 0 11px 11px;${SANS}font-size:14px;color:${C.inkSoft};"><strong>If it rains:</strong> ${a(d.rainSwap.url, d.rainSwap.title)}. ${esc(d.rainSwap.text)}</td></tr>`);
     }
     h.push(`</table>`);
+  }
+  if (plan.walks?.length) {
+    h.push(heading("Fancy a walk instead?"));
+    h.push(`<ul style="margin:0 0 16px;padding-left:20px;">`);
+    for (const x of plan.walks) h.push(`<li style="margin:0 0 10px;"><strong>${a(x.url, x.title, `color:${C.ink};font-weight:700;`)}</strong>. ${esc(x.text)}</li>`);
+    h.push(`</ul>`);
   }
   if (plan.tips?.length) {
     h.push(heading("Good to know"));
