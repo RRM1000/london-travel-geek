@@ -1,11 +1,8 @@
 // Loads everything the itinerary engine reads. Read-only.
 // `query(sql, params)` returns rows: Deno passes a Supabase wrapper, Node passes pg.
-// Hotels come from a trimmed copy of src/data/hotels.json kept beside this file
-// (regenerate with `node scripts/planner/test-trips.mjs --sync-hotels`), because an
-// edge function cannot read the site's source tree.
+// Hotels and theatre shows come from the planner_assets table, copied from src/data by
+// scripts/planner/sync-assets.mjs, because an edge function cannot read the site's source tree.
 import type { PlannerData } from "./types.ts";
-import hotelsFile from "./hotels.json" with { type: "json" };
-import showsFile from "./shows.json" with { type: "json" };
 
 export type Query = (sql: string, params?: unknown[]) => Promise<any[]>;
 
@@ -84,7 +81,11 @@ export async function loadPlannerData(query: Query, opts: { hotels?: any[] } = {
   const tours = (await query("select slug, provider, provider_id, title, rating, review_count from tours where provider = 'getyourguide'"))
     .map((t) => ({ ...t, rating: num(t.rating) }));
 
-  const hotels = opts.hotels ?? (hotelsFile as any).hotels;
-  const shows = (showsFile as any).shows;
+  const assets = new Map<string, any>();
+  for (const r of await query("select key, data from planner_assets where key in ('hotels', 'shows')")) {
+    assets.set(r.key, typeof r.data === "string" ? JSON.parse(r.data) : r.data);
+  }
+  const hotels = opts.hotels ?? assets.get("hotels") ?? [];
+  const shows = assets.get("shows") ?? [];
   return { attractions, events, food, hotels, tours, shows };
 }

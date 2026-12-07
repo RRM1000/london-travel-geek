@@ -13,14 +13,7 @@ const OUT = `${REPO}/data/planner/test-output`;
 const args = process.argv.slice(2);
 const only = (args.find((a) => a.startsWith("--only=")) ?? "").slice(7);
 
-if (args.includes("--sync-hotels")) {
-  const src = JSON.parse(fs.readFileSync(`${REPO}/src/data/hotels.json`, "utf8")).hotels;
-  const keep = ["slug", "name", "propertyType", "area", "guide", "zone", "lat", "lng", "priceBand", "typicalFrom", "website", "hotelsUrl", "affiliateUrl", "affiliateMerchant", "goodFor", "accessibility"];
-  const hotels = src.map((h) => Object.fromEntries(keep.filter((k) => h[k] !== undefined).map((k) => [k, h[k]])));
-  fs.writeFileSync(`${IT}/hotels.json`, JSON.stringify({ generated: new Date().toISOString().slice(0, 10), hotels }) + "\n");
-  console.log(`hotels.json synced: ${hotels.length} hotels`);
-  if (args.length === 1) process.exit(0);
-}
+// Hotels and shows now live in planner_assets: run scripts/planner/sync-assets.mjs after changing src/data.
 
 const { connect } = await import(pathToFileURL(`${REPO}/scripts/db/lib.mjs`).href);
 const { loadPlannerData } = await import(pathToFileURL(`${IT}/data.ts`).href);
