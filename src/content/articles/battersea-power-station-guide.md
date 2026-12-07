@@ -45,7 +45,7 @@ faq:
 > - **Free to enter:** both turbine halls, more than 50 places to eat and drink, the shops and the riverside. Open **10:00 to 20:00 Monday to Saturday, 12:00 to 18:00 on Sunday**.
 > - **The Chimney Lift** takes you 109 metres up the north-west chimney: **from £16 online** for adults against £24 on the day, **from £12** for children. Allow 45 to 50 minutes. [Book on the Chimney Lift's site](https://thechimneylift.co.uk/tickets/) or <a href="https://www.getyourguide.com/activity/-t517553?partner_id=WWP7I0R&amp;cmp=battersea-power-station-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">book on GetYourGuide</a>.
 > - **Explore it in 3D:** the [3D map below](#explore-it-in-3d) shows the building, the chimneys and the lift.
-> - **This winter:** the Glide ice rink on the riverbank until 3 January 2027, Santa's Workshop until 24 December, and Christmas huts in Malaysia Square until 3 January.
+> - **Winter 2026–27:** the Glide ice rink on the riverbank until 3 January 2027, Santa's Workshop until 24 December, and Christmas huts in Malaysia Square until 3 January.
 > - **Getting there:** Battersea Power Station station on the Northern line (Charing Cross branch), or the river bus to Battersea Power Station Pier.
 > - **Next door:** Arches Lane under the railway, the Circus West Village riverside, and Battersea Park about ten minutes' walk west.
 
