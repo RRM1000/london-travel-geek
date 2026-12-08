@@ -235,7 +235,8 @@
     "closed_days": [],
     "notes": "Last entry 17:00. Open 362 days a year.",
     "source_url": "https://www.ltmuseum.co.uk/visit",
-    "checked_on": "2026-12-06"
+    "checked_on": "2026-12-06",
+    "guide": "london-transport-museum-guide"
   },
   "postal-museum-mail-rail": {
     "hours": {
@@ -348,7 +349,8 @@
     "visit_minutes": 90,
     "notes": "Guided tours run daily at set times around performances.",
     "source_url": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/",
-    "checked_on": "2026-12-06"
+    "checked_on": "2026-12-06",
+    "guide": "shakespeares-globe-guide"
   },
   "stonehenge": {
     "hours": {
@@ -390,7 +392,8 @@
   "battersea-power-station": {
     "free": true,
     "price_band": "free",
-    "adult_price_gbp": 0
+    "adult_price_gbp": 0,
+    "guide": "battersea-power-station-guide"
   },
   "berwick-street-market": {
     "free": true,
@@ -618,7 +621,8 @@
     "timed_entry": true,
     "notes": "Hours vary by date.",
     "source_url": "https://www.thedungeons.com/london/",
-    "checked_on": "2026-12-06"
+    "checked_on": "2026-12-06",
+    "guide": "london-dungeon-guide"
   },
   "harry-potter-filming-locations-walk": {
     "interests": [
@@ -698,7 +702,8 @@
   },
   "selfridges": {
     "hours": null,
-    "notes": "Open late most evenings; Christmas and January hours differ from the rest of the year."
+    "notes": "Open late most evenings; Christmas and January hours differ from the rest of the year.",
+    "guide": "selfridges-guide"
   },
   "bicester-village": {
     "shop_tags": [
@@ -726,5 +731,26 @@
     "shop_tags": [
       "vintage"
     ]
+  },
+  "lift-109-battersea-power-station": {
+    "guide": "battersea-power-station-guide"
+  },
+  "harrods": {
+    "guide": "harrods-guide"
+  },
+  "fortnum-and-mason": {
+    "guide": "fortnum-and-mason-guide"
+  },
+  "liberty": {
+    "guide": "liberty-london-guide"
+  },
+  "ifs-cloud-cable-car": {
+    "guide": "ifs-cloud-cable-car-guide"
+  },
+  "shreks-adventure-london": {
+    "guide": "shreks-adventure-london-guide"
+  },
+  "oxford-street": {
+    "guide": "oxford-street-guide"
   }
 }

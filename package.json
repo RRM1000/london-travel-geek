@@ -22,6 +22,7 @@
     "analytics:pull": "node scripts/pull-analytics.mjs",
     "analytics:report": "node scripts/pull-analytics.mjs --report",
     "audit:links": "node scripts/audit-links.mjs",
+    "audit:planner": "node scripts/planner/check-guides.mjs",
     "audit:counts": "node scripts/audit-counts.mjs",
     "audit:pins": "node scripts/audit-area-pins.mjs",
     "audit:weekly": "node scripts/audit.mjs --weekly",

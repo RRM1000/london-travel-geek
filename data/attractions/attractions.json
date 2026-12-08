@@ -642,7 +642,7 @@
     "timed_entry": null,
     "indoor": "mixed",
     "headline": false,
-    "guide": "battersea-area-guide",
+    "guide": "battersea-power-station-guide",
     "operator_url": "https://batterseapowerstation.co.uk/",
     "source_url": "https://batterseapowerstation.co.uk/",
     "checked_on": "2026-12-06",
@@ -3767,7 +3767,7 @@
     "area": "mayfair",
     "lat": 51.50819,
     "lng": -0.13814,
-    "guide": "shopping-in-london#the-department-stores",
+    "guide": "fortnum-and-mason-guide",
     "shop_tags": [
       "department-stores",
       "specialist"
@@ -4690,7 +4690,7 @@
     "area": "other:knightsbridge",
     "lat": 51.49921,
     "lng": -0.16299,
-    "guide": "shopping-in-london#the-department-stores",
+    "guide": "harrods-guide",
     "shop_tags": [
       "department-stores",
       "luxury"
@@ -5359,7 +5359,7 @@
     "timed_entry": null,
     "indoor": "no",
     "headline": false,
-    "guide": "best-views-london",
+    "guide": "ifs-cloud-cable-car-guide",
     "operator_url": "https://tfl.gov.uk/modes/london-cable-car/",
     "source_url": "https://tfl.gov.uk/modes/london-cable-car/",
     "checked_on": "2026-12-06",
@@ -6306,7 +6306,7 @@
     "area": "mayfair",
     "lat": 51.51376,
     "lng": -0.14027,
-    "guide": "shopping-in-london#regent-street-and-piccadilly",
+    "guide": "liberty-london-guide",
     "shop_tags": [
       "department-stores",
       "specialist"
@@ -6344,7 +6344,7 @@
     "timed_entry": null,
     "indoor": "mixed",
     "headline": false,
-    "guide": "best-views-london",
+    "guide": "battersea-power-station-guide",
     "operator_url": "https://batterseapowerstation.co.uk/",
     "source_url": null,
     "checked_on": "2026-12-06",
@@ -6550,7 +6550,7 @@
     "timed_entry": true,
     "indoor": "yes",
     "headline": false,
-    "guide": "immersive-experiences-london",
+    "guide": "london-dungeon-guide",
     "operator_url": "https://www.thedungeons.com/london/",
     "source_url": "https://www.thedungeons.com/london/",
     "checked_on": "2026-12-06",
@@ -6936,7 +6936,7 @@
     "timed_entry": null,
     "indoor": "yes",
     "headline": false,
-    "guide": "best-museums-london",
+    "guide": "london-transport-museum-guide",
     "operator_url": "https://www.ltmuseum.co.uk/",
     "source_url": "https://www.ltmuseum.co.uk/visit",
     "checked_on": "2026-12-06",
@@ -7830,7 +7830,7 @@
     "area": "mayfair",
     "lat": 51.51566,
     "lng": -0.14177,
-    "guide": "shopping-in-london#oxford-street-and-the-big-three",
+    "guide": "oxford-street-guide",
     "shop_tags": [
       "high-street",
       "department-stores"
@@ -9170,7 +9170,7 @@
     "area": "mayfair",
     "lat": 51.51518,
     "lng": -0.15239,
-    "guide": "oxford-street-guide#selfridges",
+    "guide": "selfridges-guide",
     "shop_tags": [
       "department-stores",
       "luxury"
@@ -9300,7 +9300,7 @@
     "timed_entry": true,
     "indoor": "mixed",
     "headline": false,
-    "guide": "south-bank-area-guide",
+    "guide": "shakespeares-globe-guide",
     "operator_url": "https://www.shakespearesglobe.com/visit/exhibition-and-tour/",
     "source_url": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/",
     "checked_on": "2026-12-06",
@@ -9426,7 +9426,7 @@
     "timed_entry": null,
     "indoor": "yes",
     "headline": false,
-    "guide": "london-with-children",
+    "guide": "shreks-adventure-london-guide",
     "operator_url": "https://www.shreksadventure.com/",
     "source_url": "https://www.shreksadventure.com/",
     "checked_on": "2026-12-06",
