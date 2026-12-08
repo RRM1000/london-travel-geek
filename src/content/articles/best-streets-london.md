@@ -90,7 +90,7 @@ A count measures how often a street is written about, and the three kinds of lis
 
 The road changes as you walk north. Antiques are at the Notting Hill Gate end, food and fruit and veg in the middle, and vintage clothes and records under the Westway flyover at the northern end. **Saturday is the full market and the only day the antique arcades open**, and the road fills from end to end. **Friday** is the second-busiest day, with antiques at the southern end, food in the middle and vintage clothes to the north all trading, and it is less crowded than Saturday.
 
-Condé Nast Traveler describes it as a 19th-century country lane that joined Portobello Farm to Kensal Green. The pastel houses in the photographs are mostly on the streets either side, not on the road itself: our [guide to Notting Hill's colourful houses](/articles/notting-hill-colourful-houses/) says where. Walk it north and take the Tube back from Ladbroke Grove. Our [markets guide](/articles/best-london-markets/) covers the stalls, our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) the hot food stalls on the road and under the Westway, and the [Notting Hill guide](/articles/notting-hill-area-guide/) the area.
+Condé Nast Traveler describes it as a 19th-century country lane that joined Portobello Farm to Kensal Green. The pastel houses in the photographs are mostly on the streets either side, not on the road itself: our [guide to Notting Hill's colourful houses](/articles/notting-hill-colourful-houses/) says where. Walk it north and take the Tube back from Ladbroke Grove. Our [Portobello Road Market guide](/articles/portobello-road-market-guide/) covers the stalls and which day each part trades, our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) the hot food stalls on the road and under the Westway, and the [Notting Hill guide](/articles/notting-hill-area-guide/) the area.
 
 ### Carnaby Street — a pedestrianised shopping street
 
@@ -192,7 +192,7 @@ Regent Street curves from Piccadilly Circus to Oxford Circus in one continuous s
 
 Flower sellers line a Victorian street, with more than 60 independent shops, cafés and galleries in the terraces behind. The market runs **every Sunday, 8am to about 3pm**, according to the street's own site. Arrive at 8am for the best stock and room to move, or after 2pm when sellers cut prices. Between 10am and 1pm the street is too crowded to carry a plant.
 
-Do not bring a pushchair. The shops open late on four Wednesdays before Christmas, 5pm to 9pm, with mulled wine: 25 November and 2, 9 and 16 December 2026. See the [markets guide](/articles/best-london-markets/) and [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
+Do not bring a pushchair. The shops open late on four Wednesdays before Christmas, 5pm to 9pm, with mulled wine: 25 November and 2, 9 and 16 December 2026. Our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/) names the shops and cafés; see also the [markets guide](/articles/best-london-markets/) and [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
 
 ---
 

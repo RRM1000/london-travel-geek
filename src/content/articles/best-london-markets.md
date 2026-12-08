@@ -87,7 +87,7 @@ It is busiest **between 11am and 2pm on Saturday**. **Friday mid-morning** is th
 
 Horn OK Please and Gujarati Rasoi both serve vegetarian Indian food.
 
-**8 Southwark Street, SE1 1TL, beside London Bridge station.** Free to enter, and the Borough Market Kitchen section at the back has the seating. **Closed on Mondays**; open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm. It is the lunch stop on our [Bankside and Borough walk](/articles/bankside-borough-walk/), between Cross Bones and Southwark Cathedral, and a stop on our [South Bank walk](/articles/south-bank-walk/) and [Christmas walk](/articles/christmas-walk-london/). For a guided tasting, see our [Borough Market food tours](/articles/borough-market-tours/), with prices, ratings and the market's December hours.
+**8 Southwark Street, SE1 1TL, beside London Bridge station.** Free to enter, and the Borough Market Kitchen section at the back has the seating. **Closed on Mondays**; open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm. It is the lunch stop on our [Bankside and Borough walk](/articles/bankside-borough-walk/), between Cross Bones and Southwark Cathedral, and a stop on our [South Bank walk](/articles/south-bank-walk/) and [Christmas walk](/articles/christmas-walk-london/). Our [Borough Market guide](/articles/borough-market-guide/) goes stall by stall through its three areas, and for a guided tasting, see our [Borough Market food tours](/articles/borough-market-tours/).
 
 ![A cheese stall hung with French flags and stacked with whole cheeses under the iron roof of Borough Market](../../assets/articles/best-london-markets/borough-market-cheese-stall.jpg)
 
@@ -147,7 +147,7 @@ Flower sellers line a Victorian street, with about sixty independent shops in th
 
 **Do not drive or bring a pushchair.** The street is narrow and closed to traffic.
 
-**E2 7RG.** Hoxton is the nearest station at about five minutes; Bethnal Green and Old Street are both around fifteen.
+**E2 7RG.** Hoxton is the nearest station at about five minutes; Bethnal Green and Old Street are both around fifteen. The shops to find, Ezra Street's cafés and the Christmas late openings are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
 
 ### Mercato Battersea, Nine Elms
 
@@ -183,11 +183,11 @@ Antiques on Saturday, and a different market on the other days of the week.
 
 ![A dense crowd filling Portobello Road between market stalls and pastel shopfronts](../../assets/articles/best-london-markets/portobello-road-market-crowd.jpg)
 
-**It is a mile and a half long.** Antiques are at the Notting Hill Gate end, food in the middle, and vintage and the Westway arches at the northern end towards Ladbroke Grove. Our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) covers the food stalls and the Acklam food market under the Westway.
+**It is about a mile long.** Antiques are at the Notting Hill Gate end, food in the middle, and vintage and the Westway arches at the northern end towards Ladbroke Grove. Our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) covers the food stalls and the Acklam food market under the Westway.
 
 ![A covered stall of second-hand records and prints under the Westway, with browsers going through the crates](../../assets/articles/best-london-markets/portobello-green-record-stall.jpg)
 
-**Walk it north and get the Tube back.** Notting Hill Gate to Ladbroke Grove is the natural direction, with a station at each end.
+**Walk it north and get the Tube back.** Notting Hill Gate to Ladbroke Grove is the natural direction, with a station at each end. Our [Portobello Road Market guide](/articles/portobello-road-market-guide/) goes through it day by day, with the arcades, the stalls to find and Golborne Road.
 
 <div data-stay-strip></div>
 
@@ -378,4 +378,5 @@ Check the difference before you plan a morning around one.
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🧭 **[Camden Market Guide](/articles/camden-market-guide/)** — the Lock, the Stables and Hawley Wharf, and the stalls to eat at
+- 💐 **[Columbia Road Flower Market Guide](/articles/columbia-road-flower-market-guide/)** — Sunday hours, the shops and Ezra Street, and when to go
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)**

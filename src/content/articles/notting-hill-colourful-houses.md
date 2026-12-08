@@ -33,7 +33,7 @@ Portobello Road, Golborne Road, Lancaster Road and Elgin Crescent also appear in
 
 This guide is a route through the eleven streets that have the colour, in walking order, from Notting Hill Gate to Ladbroke Grove. It also covers where the cherry blossom is in spring. For the market, the antique arcades, Golborne Road and where to eat, see our [Notting Hill area guide](/articles/notting-hill-area-guide/); the two work on the same day.
 
-> 💡 **The Short Version:** Start at **Hillgate Place**, two minutes from Notting Hill Gate and the prettiest street, with a fraction of the crowd. **Lancaster Road** has the strongest colours and the most photographers. **Lansdowne Road** and **Elgin Crescent** are the grand pale stucco version. **Portobello Road** itself is shopfronts, not houses: go there for [the market](/articles/best-london-markets/), not the colour.
+> 💡 **The Short Version:** Start at **Hillgate Place**, two minutes from Notting Hill Gate and the prettiest street, with a fraction of the crowd. **Lancaster Road** has the strongest colours and the most photographers. **Lansdowne Road** and **Elgin Crescent** are the grand pale stucco version. **Portobello Road** itself is shopfronts, not houses: go there for [the market](/articles/portobello-road-market-guide/), not the colour.
 
 ## The route
 

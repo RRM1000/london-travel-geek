@@ -153,7 +153,7 @@ Our [London department stores compared](/articles/london-department-stores-compa
 
 | Market | What for | Days |
 | --- | --- | --- |
-| **Portobello Road** | **Antiques** | **Antiques Saturday only.** General market Mon–Wed and Fri; **Thursday half day, closes 1pm**; no street market Sunday |
+| **Portobello Road** | **Antiques** | **Antiques Saturday only.** Fruit and veg Mon–Thu, the full market Fri–Sat; [our guide](/articles/portobello-road-market-guide/); no street market Sunday |
 | **Camden Market** | Vintage, gifts, food | **Daily, 10am–7pm** |
 | **Old Spitalfields** | Design, prints, vintage | Daily; themed days, busiest Sunday |
 | **Brick Lane / Truman Brewery** | Vintage, records | **Sunday** is full strength |
@@ -167,7 +167,7 @@ Our [London department stores compared](/articles/london-department-stores-compa
 
 *Leadenhall Market.*
 
-**Portobello's antiques are Saturday only.** Arrive before 10am: by midday the northern end is impassable. The rest of the week it is a general market.
+**Portobello's antiques are Saturday only** (our [Portobello Road Market guide](/articles/portobello-road-market-guide/) has the rest of the week). Arrive before 10am: by midday the northern end is impassable. The rest of the week it is a general market.
 
 ![Stalls and browsing shoppers under the roof at Old Spitalfields Market](../../assets/articles/shopping-in-london/old-spitalfields-market.jpg)
 

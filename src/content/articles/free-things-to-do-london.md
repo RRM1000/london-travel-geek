@@ -200,7 +200,7 @@ For free views outdoors, climb **Primrose Hill** or **Parliament Hill**, or stan
 *St Dunstan in the East, a garden inside a ruin.*
 
 - **Granary Square, King's Cross:** pavement fountains and a canal-side bank of steps, with no closing time. See the [King's Cross guide](/articles/kings-cross-area-guide/).
-- **Columbia Road Flower Market:** Sundays from 8am until about 3pm, free to walk, on a street of independent shops. More [markets](/articles/best-london-markets/) are in our guide.
+- **[Columbia Road Flower Market](/articles/columbia-road-flower-market-guide/):** Sundays from 8am until about 3pm, free to walk, on a street of independent shops. More [markets](/articles/best-london-markets/) are in our guide.
 - **Street art and plaques:** the [Banksy walk](/articles/banksy-walk-london/), [London street art](/articles/london-street-art/) and [blue plaques](/articles/london-blue-plaques/) are self-guided and free.
 
 If you would rather have a guide, our [walking tours](/articles/best-walking-tours-london/) guide covers the paid ones, and some companies run tip-based free tours that book on their own sites.

@@ -162,7 +162,7 @@ Weekends here are packed, so a weekday is the time for browsing. Our [Camden Mar
 
 *Portobello Road under and beyond the Westway · Ladbroke Grove · Fri to Sun*
 
-**Past Lancaster Road, Portobello Road changes from antiques to vintage clothing, records and street food, under the Westway flyover and along the road beyond it.** The stalls run Friday, Saturday and Sunday. Friday has more room than Saturday, when the stretch is shoulder to shoulder between about noon and 4pm. Come out at Ladbroke Grove and walk south, so you reach the vintage end first and the crowds thin as you go.
+**Past Lancaster Road, Portobello Road changes from antiques to vintage clothing, records and street food, under the Westway flyover and along the road beyond it.** The stalls run Friday, Saturday and Sunday. Friday has more room than Saturday, when the stretch is shoulder to shoulder between about noon and 4pm. Come out at Ladbroke Grove and walk south, so you reach the vintage end first and the crowds thin as you go. Our [Portobello Road Market guide](/articles/portobello-road-market-guide/#portobello-green-and-the-westway) covers the Portobello Green market day by day.
 
 ![Rails of coats, dresses and denim jackets under a white canopy at the vintage stalls beneath the Westway](../../assets/articles/vintage-shopping-london/portobello-vintage-westway.jpg)
 

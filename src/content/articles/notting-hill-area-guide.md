@@ -88,7 +88,7 @@ Notting Hill has its own share of the commemorative plaques marking where notabl
 
 ## Top sights and activities
 
-1. **Portobello Road Market** — Stalls stretch for about a mile. The character changes as you walk north: antiques at the southern end near Notting Hill Gate, then fruit and veg, then vintage clothing under the Westway flyover, then Golborne Road's bric-a-brac and food.
+1. **[Portobello Road Market](/articles/portobello-road-market-guide/)** — Stalls stretch for about a mile. The character changes as you walk north: antiques at the southern end near Notting Hill Gate, then fruit and veg, then vintage clothing under the Westway flyover, then Golborne Road's bric-a-brac and food.
 2. **The antique arcades** — Most visitors walk straight past them. Admiral Vernon, Portobello Studios and Roger's Arcade are indoor warrens of dealer stalls selling silver, jewellery, maps and militaria. Open Saturdays only, most from 7am to about 4pm.
 3. **The colourful houses** — Not on Portobello Road, which is where most people look for them. **Lancaster Road**, just north of Ladbroke Grove station, is the rainbow row from the postcards and the easiest to combine with the market. **Hillgate Village**, by Notting Hill Gate at the opposite end, is much quieter. Our [colourful houses walking route](/articles/notting-hill-colourful-houses/) covers all eleven streets.
 4. **The Churchill Arms** — An 18th-century pub buried under thousands of flowers in summer and around 90 Christmas trees in December, serving Thai food in its back conservatory. Worth the detour on Kensington Church Street.

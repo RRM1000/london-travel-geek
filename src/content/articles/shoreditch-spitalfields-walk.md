@@ -84,7 +84,7 @@ There is no midweek version. Six days a week Columbia Road is a quiet Victorian 
 
 **Go at 8am or after 2pm.** Early gets you room to move and the pick of the stock. The last hour is when traders cut prices rather than cart stock home. Between about ten and one you are wedged in a crowd, unable to carry a plant.
 
-**The shops open too.** The street has more than 60 independent shops, cafés and galleries, which open on Sunday because the market does. Some also trade during the week, which helps if you want the street without the crush.
+**The shops open too.** The street has more than 60 independent shops, cafés and galleries, which open on Sunday because the market does. Some also trade during the week, which helps if you want the street without the crush. Our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/) names them, with the coffee and cake in Ezra Street.
 
 > ⚠️ **If you are not walking on a Sunday, start at stop 2 instead.** Midweek Columbia Road is a residential street. Arnold Circus is six minutes' walk south.
 

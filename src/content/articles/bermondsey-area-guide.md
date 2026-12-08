@@ -73,7 +73,7 @@ heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/2.0
 
 Bermondsey's railway viaducts now hold breweries, the leather warehouses are flats, and a narrow alley under the arches holds Maltby Street Market on Friday evenings and weekends.
 
-It sits immediately east of Borough Market. Our [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at London Bridge station and covers Borough's inn yards, the market and Shakespeare's Bankside. The Shard's viewing gallery is beside the station: see [The View from The Shard](/articles/the-shard-guide/).
+It sits immediately east of [Borough Market](/articles/borough-market-guide/). Our [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at London Bridge station and covers Borough's inn yards, the market and Shakespeare's Bankside. The Shard's viewing gallery is beside the station: see [The View from The Shard](/articles/the-shard-guide/).
 
 Bermondsey Street and Shad Thames are in our [best streets in London](/articles/best-streets-london/) ranking.
 

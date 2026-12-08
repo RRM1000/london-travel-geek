@@ -166,6 +166,8 @@ Then **Borough Market**.
 
 > ⚠️ **Borough Market is closed on Mondays.** Tuesday to Friday **10am–5pm**, Saturday **9am–5pm**, Sunday **10am–4pm**. A Monday walk gets all the way to stop nine before finding out. The market's own guidance is that visitor numbers are high on Saturday afternoon.
 
+Our [Borough Market guide](/articles/borough-market-guide/) has the stalls to queue for and the days each one trades.
+
 ![Crowds under the green ironwork and glass roof of Borough Market, a roast chicken wrap counter on the left with a queue at it](../../assets/articles/south-bank-walk/borough-market.jpg)
 
 *Borough Market.*

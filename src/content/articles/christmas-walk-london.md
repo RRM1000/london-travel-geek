@@ -106,7 +106,7 @@ Borough Market is across Cathedral Street.
 - **Seven days a week**: Monday to Friday 10am to 5pm, Saturday 9am to 5pm, Sunday 10am to 4pm.
 - **Wednesday 23 December** to 6pm; **Christmas Eve** 8am to 3pm; **closed 25, 26 and 27 December**; **31 December** 10am to 3pm; **closed New Year's Day**.
 
-Saturday from 11am to 2pm is the crush. The stall-by-stall detail is in our [best London markets](/articles/best-london-markets/) guide.
+Saturday from 11am to 2pm is the crush. Our [Borough Market guide](/articles/borough-market-guide/) has the stalls to queue for and which of them open on a December Monday.
 
 Go north up Cathedral Street to the Golden Hinde, then west along Clink Street past the ruined Winchester Palace to the river at Bankside.
 

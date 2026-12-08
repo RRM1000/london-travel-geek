@@ -257,7 +257,7 @@ Read the [Hampstead area guide](/articles/hampstead-area-guide/), or walk [the H
 
 *Zone 1 · Liverpool Street or Shoreditch High Street (Overground) · half a day, or a full Sunday · Sunday*
 
-Columbia Road Flower Market runs on Sundays from 8am to about 3pm. Old Spitalfields Market trades daily under its Victorian roof, the Truman Brewery on Brick Lane holds several markets, and the Brick Lane Vintage Market, in a basement at 85 Brick Lane, is open seven days. Street art covers Hanbury Street and Chance Street.
+[Columbia Road Flower Market](/articles/columbia-road-flower-market-guide/) runs on Sundays from 8am to about 3pm. Old Spitalfields Market trades daily under its Victorian roof, the Truman Brewery on Brick Lane holds several markets, and the Brick Lane Vintage Market, in a basement at 85 Brick Lane, is open seven days. Street art covers Hanbury Street and Chance Street.
 
 From Monday to Wednesday most markets are shut and the area is quiet. On a Sunday, go to Columbia Road at 8am for room to move, or in the last hour for cut prices, then walk south through Brick Lane to Spitalfields.
 

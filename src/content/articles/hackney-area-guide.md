@@ -188,7 +188,7 @@ To watch the match outdoors, Pub on the Park has three decks over London Fields 
 
 **Best time:** Saturday morning, before 11:00.
 
-**Combine it:** Columbia Road Flower Market is Sunday morning and twenty minutes south-west — an easy weekend pairing with Shoreditch.
+**Combine it:** [Columbia Road Flower Market](/articles/columbia-road-flower-market-guide/) is Sunday morning and twenty minutes south-west — an easy weekend pairing with Shoreditch.
 
 Comparing neighbourhoods? [Best areas to visit in London](/articles/best-areas-to-visit-london/) sets them side by side by what each is best for, how long it takes and the best day to go.
 

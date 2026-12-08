@@ -165,7 +165,7 @@ Ninety seconds west of Tate's door, **Bankside Gallery**, home of the Royal Wate
 
 Inland from the river: Borough Market, Southwark Cathedral and the Victorian streets around Stoney Street.
 
-**Borough Market is closed on Mondays.** Tuesday to Friday 10am–5pm, Saturday 9am–5pm, Sunday 10am–4pm. Saturday is the busiest day; Tuesday or Wednesday morning has room to move. Borough Market Kitchen is the hot street food section.
+**Borough Market is closed on Mondays.** Tuesday to Friday 10am–5pm, Saturday 9am–5pm, Sunday 10am–4pm. Saturday is the busiest day; Tuesday or Wednesday morning has room to move. Borough Market Kitchen is the hot street food section. Our [Borough Market guide](/articles/borough-market-guide/) has the stalls to queue for and the days each one trades.
 
 **Southwark Cathedral is free** and open 9am–6pm Monday to Saturday, 8.30am–5pm Sunday — a thousand years of building beside a market, with a churchyard, a herb garden and a resident cat. There is an hourly pause for prayer on the half hour, about two minutes, when visitors are asked to stand still.
 

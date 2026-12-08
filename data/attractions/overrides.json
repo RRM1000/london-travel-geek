@@ -336,7 +336,7 @@
     "adult_price_gbp": 0,
     "booking": "none",
     "notes": "Open on Mondays through December. Busiest on Saturday afternoons.",
-    "guide": "borough-market-tours",
+    "guide": "borough-market-guide",
     "source_url": "https://boroughmarket.org.uk/",
     "checked_on": "2026-12-06"
   },
@@ -725,7 +725,8 @@
     "shop_tags": [
       "vintage",
       "antiques"
-    ]
+    ],
+    "guide": "portobello-road-market-guide"
   },
   "old-spitalfields-market": {
     "shop_tags": [
@@ -761,5 +762,8 @@
   },
   "royal-academy-of-arts": {
     "guide": "royal-academy-of-arts-guide"
+  },
+  "columbia-road-flower-market": {
+    "guide": "columbia-road-flower-market-guide"
   }
 }

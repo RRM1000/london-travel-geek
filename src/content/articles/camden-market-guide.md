@@ -286,6 +286,9 @@ Records leaning to Motown, Bob Marley and other classics, with music on the ster
 - 🎭 **[Camden Area Guide](/articles/camden-area-guide/)** — Primrose Hill, the music venues and where to eat away from the market
 - 🛒 **[London's Best Markets](/articles/best-london-markets/)** — Borough, Portobello, Columbia Road and the rest, compared
 - 🌮 **[The Best Street Food in London](/articles/best-street-food-london/)** — every market and food hall, with the days they trade
+- 🧀 **[Borough Market Guide](/articles/borough-market-guide/)** — London Bridge's food market, stall by stall, and the days each trades
+- 🪑 **[Portobello Road Market Guide](/articles/portobello-road-market-guide/)** — antiques on Saturday, vintage under the Westway, and what trades on the other days
+- 💐 **[Columbia Road Flower Market Guide](/articles/columbia-road-flower-market-guide/)** — Bethnal Green's Sunday flower market, its shops and when to go
 - 🥪 **[The Best Market Stalls in London](/articles/best-market-stalls-london/)** — the individual traders the sources name most
 - 🚶 **[King's Cross to Camden by Canal](/articles/kings-cross-camden-canal-walk/)** — the towpath walk that ends at Camden Lock
 - 🌳 **[Hampstead Heath and Primrose Hill Walk](/articles/hampstead-heath-primrose-hill-walk/)** — ends at Chalk Farm, the station for the Stables

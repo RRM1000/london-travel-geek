@@ -262,7 +262,7 @@ An antiques market with food on two fronts. On Portobello Road itself, in the mi
 
 **BAO Kusina** sells bao on Saturdays and Sundays, and **Falafel Point** trades Monday to Saturday.
 
-**Saturday is the full market and the day to go.** The market's own site gives trading days of Monday to Sunday, 8am to 7pm. Our [best streets guide](/articles/best-streets-london/#portobello-road--antiques-on-saturday) covers the road itself.
+**Saturday is the full market and the day to go.** The market's own site gives trading days of Monday to Sunday, 8am to 7pm, and our [Portobello Road Market guide](/articles/portobello-road-market-guide/) sets out what trades on each. Our [best streets guide](/articles/best-streets-london/#portobello-road--antiques-on-saturday) covers the road itself.
 
 ### Old Spitalfields Market, Spitalfields
 

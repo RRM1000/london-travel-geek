@@ -41,7 +41,7 @@ These are the individual traders, not the markets. Every stall below is ranked b
 > *Evidence rebuilt 21 November 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **When to go.**
-> **Borough Market opens seven days a week**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
+> **Borough Market opens Tuesday to Sunday, and every day through December**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
 
 ---
 
@@ -83,7 +83,7 @@ Iraqi street food built around kubba, dumplings of spiced meat in a rice or bulg
 
 ## Borough Market
 
-The densest run of named traders in London. Borough Market is open every day, 10am to 5pm Monday to Friday, 9am to 5pm on Saturday and 10am to 4pm on Sunday, but many stalls close on Mondays. Arrive before noon: by 1pm on a Saturday the popular stalls queue into the walkways.
+The densest run of named traders in London. Borough Market is open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm, and on Mondays too in December, when many stalls still stay shut. Arrive before noon: by 1pm on a Saturday the popular stalls queue into the walkways. Our [Borough Market guide](/articles/borough-market-guide/) maps the market's three areas and has its Christmas hours.
 
 ### Richard Haward's Oysters
 

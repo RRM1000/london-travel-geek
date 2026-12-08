@@ -170,7 +170,7 @@ North-east, a residential street for six days of the week and, on **Sunday from 
 
 **Go at 8am** and you can move, talk to the growers and photograph the street. **Go in the last hour** and the traders cut prices to avoid carting stock home. The middle of the day is shoulder to shoulder.
 
-The **shops along the street are open on Sunday too**: independent ceramics, prints, vintage and bakeries. It is fifteen minutes' walk north-east of Brick Lane.
+The **shops along the street are open on Sunday too**: independent ceramics, prints, vintage and bakeries. It is fifteen minutes' walk north-east of Brick Lane. Our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/) names the shops, the cafés in Ezra Street and the Christmas late openings.
 
 ![The Truman Brewery chimney and clock tower rising over Brick Lane](../../assets/articles/shoreditch-area-guide/truman-brewery.jpg)
 

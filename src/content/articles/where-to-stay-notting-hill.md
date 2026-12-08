@@ -47,7 +47,7 @@ The Central line runs under the whole strip, stopping at Notting Hill Gate, Quee
 
 **Notting Hill Gate and Pembridge** is the main road and the streets just north of it. The station is here, Portobello Road starts at its top end, and The Laslett, Ruby Zoe and The Lost Poet are all within five minutes of the platforms.
 
-**Portobello and the Ladbroke estate** is the grid of garden squares either side of Portobello Road. It is residential and quiet at night; the market fills the road on Fridays and Saturdays. The Portobello Hotel is here.
+**Portobello and the Ladbroke estate** is the grid of garden squares either side of Portobello Road. It is residential and quiet at night; [the market](/articles/portobello-road-market-guide/) fills the road on Fridays and Saturdays. The Portobello Hotel is here.
 
 **Westbourne Grove and the Bayswater squares** runs east from Portobello to Queensway: Prince's Square, Kensington Gardens Square and Hereford Road. This is where the hostels, the studios and the small independent hotels are, three to six minutes from Bayswater station.
 
