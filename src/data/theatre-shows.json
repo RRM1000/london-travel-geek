@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "shows": [
   {
    "slug": "a-christmas-carol-2026",
@@ -647,21 +647,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "chris-cantrill-rewilding",
-   "name": "Chris Cantrill: Rewilding",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-11-23",
-   "pressNight": null,
-   "opening": "2026-11-23",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "christmas-carol-goes-wrong",
    "name": "Christmas Carol Goes Wrong",
    "venue": "Wyndham's Theatre",
@@ -827,6 +812,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "damage-control",
+   "name": "Damage Control",
+   "venue": "Kiln Theatre",
+   "venueSlug": "kiln-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-05-05",
+   "pressNight": null,
+   "opening": "2027-05-05",
+   "closing": "2027-06-12",
+   "bookingFrom": "2026-12-05",
+   "priorityFrom": null
+  },
+  {
    "slug": "dear-santa-bac",
    "name": "Dear Santa",
    "venue": "Battersea Arts Centre",
@@ -951,7 +951,7 @@
    "name": "Dirty Dancing",
    "venue": "Prince Edward Theatre",
    "venueSlug": "prince-edward-theatre",
-   "location": "Off-West End",
+   "location": "West End",
    "genre": "Musical",
    "popularity": "High",
    "firstPreview": null,
@@ -1007,21 +1007,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "dogstar",
-   "name": "Dogstar",
-   "venue": "Hampstead Theatre",
-   "venueSlug": "hampstead-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-10-30",
-   "pressNight": "2026-11-09",
-   "opening": "2026-10-30",
-   "closing": "2026-12-05",
-   "bookingFrom": "2026-07-10",
-   "priorityFrom": null
-  },
-  {
    "slug": "driftweed",
    "name": "Driftweed",
    "venue": "Hampstead Theatre",
@@ -1041,27 +1026,12 @@
    "name": "Ebony Scrooge",
    "venue": "Sadler's Wells East",
    "venueSlug": "sadlers-wells-east",
-   "location": "West End",
+   "location": "Off-West End",
    "genre": "Dance",
    "popularity": null,
    "firstPreview": null,
    "pressNight": null,
-   "opening": "2026-11-24",
-   "closing": "2027-01-03",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "ebony-scrooge-zoonation",
-   "name": "Ebony Scrooge - ZooNation",
-   "venue": "Sadler's Wells East",
-   "venueSlug": "sadlers-wells-east",
-   "location": "West End",
-   "genre": "Dance",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-24",
+   "opening": "2026-12-05",
    "closing": "2027-01-03",
    "bookingFrom": null,
    "priorityFrom": null
@@ -1247,21 +1217,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "gianni-schicchi-or-where-theres-a-will",
-   "name": "Gianni Schicchi (or Where There’s A Will)",
-   "venue": "Park Theatre",
-   "venueSlug": "park-theatre",
-   "location": "Off-West End",
-   "genre": "Musical",
-   "popularity": null,
-   "firstPreview": "2027-04-14",
-   "pressNight": "2027-04-20",
-   "opening": "2027-04-14",
-   "closing": "2027-05-08",
-   "bookingFrom": "2026-10-08",
-   "priorityFrom": null
-  },
-  {
    "slug": "giraffe-soho-theatre",
    "name": "Giraffe",
    "venue": "Soho Theatre",
@@ -1319,21 +1274,6 @@
    "opening": "2027-03-01",
    "closing": null,
    "bookingFrom": "2027-01-01",
-   "priorityFrom": null
-  },
-  {
-   "slug": "goblin",
-   "name": "Goblin",
-   "venue": "Park Theatre",
-   "venueSlug": "park-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-17",
-   "pressNight": "2026-11-18",
-   "opening": "2026-11-17",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -1787,21 +1727,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "jonathan-oldfield-exquisite-corpse",
-   "name": "Jonathan Oldfield: Exquisite Corpse",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-30",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "josh-sharp-an-hour-of-crowd-work-in-the-round",
    "name": "Josh Sharp: An Hour of Crowd Work in the Round",
    "venue": "Soho Theatre",
@@ -1843,21 +1768,6 @@
    "pressNight": null,
    "opening": "2026-11-06",
    "closing": "2027-02-14",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "julius-caesar-remixed",
-   "name": "Julius Caesar Remixed",
-   "venue": "Omnibus Theatre",
-   "venueSlug": "omnibus-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-11",
-   "pressNight": null,
-   "opening": "2026-11-11",
-   "closing": "2026-12-05",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1986,7 +1896,7 @@
    "name": "Latency",
    "venue": "White Bear Theatre",
    "venueSlug": "white-bear-theatre",
-   "location": "Off-West End",
+   "location": "Fringe",
    "genre": "Play",
    "popularity": null,
    "firstPreview": null,
@@ -2219,21 +2129,6 @@
    "opening": "2026-12-14",
    "closing": "2027-01-09",
    "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "million-dollar-quartet",
-   "name": "Million Dollar Quartet",
-   "venue": "The Arts at Marble Arch",
-   "venueSlug": "the-arts-at-marble-arch",
-   "location": "Off-West End",
-   "genre": "Musical",
-   "popularity": null,
-   "firstPreview": "2026-09-04",
-   "pressNight": "2026-09-15",
-   "opening": "2026-09-04",
-   "closing": "2026-12-06",
-   "bookingFrom": "2026-08-07",
    "priorityFrom": null
   },
   {
@@ -2492,21 +2387,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "nero-the-musical",
-   "name": "Nero",
-   "venue": "Southwark Playhouse Elephant",
-   "venueSlug": "southwark-playhouse-elephant",
-   "location": "Off-West End",
-   "genre": "Musical",
-   "popularity": null,
-   "firstPreview": "2026-11-02",
-   "pressNight": null,
-   "opening": "2026-11-02",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "nevermore",
    "name": "Nevermore",
    "venue": "Charing Cross Theatre",
@@ -2747,21 +2627,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "paul-foot-the-future",
-   "name": "Paul Foot: The Future",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-11-23",
-   "pressNight": null,
-   "opening": "2026-11-23",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "pink-rabbit",
    "name": "Pink Rabbit",
    "venue": "Soho Theatre",
@@ -2867,21 +2732,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "relative-motion",
-   "name": "Relative Motion",
-   "venue": "Southwark Playhouse Borough",
-   "venueSlug": "southwark-playhouse-borough",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-11",
-   "pressNight": "2026-11-17",
-   "opening": "2026-11-11",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "rent",
    "name": "Rent",
    "venue": "Tom Stoppard Theatre",
@@ -2894,21 +2744,6 @@
    "opening": "2026-09-26",
    "closing": null,
    "bookingFrom": "2026-05-19",
-   "priorityFrom": null
-  },
-  {
-   "slug": "revolver-soho-theatre",
-   "name": "REVOLVER",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-24",
-   "pressNight": null,
-   "opening": "2026-11-24",
-   "closing": "2026-12-05",
-   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -2964,7 +2799,7 @@
    "location": "Off-West End",
    "genre": "Play",
    "popularity": null,
-   "firstPreview": "2026-12-04",
+   "firstPreview": "2026-12-07",
    "pressNight": "2026-12-10",
    "opening": "2026-12-02",
    "closing": "2027-01-23",
@@ -3771,7 +3606,7 @@
    "name": "The Patron Saint Soho",
    "venue": "White Bear Theatre",
    "venueSlug": "white-bear-theatre",
-   "location": "Off-West End",
+   "location": "Fringe",
    "genre": "Play",
    "popularity": null,
    "firstPreview": null,
