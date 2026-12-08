@@ -127,7 +127,7 @@ Walk the full length, New Bond Street into Old Bond Street, down to Piccadilly. 
 
 *Chanel, New Bond Street.*
 
-At the bottom, turn left along **Piccadilly**, past Burlington Arcade, the Royal Academy and Fortnum & Mason, to Piccadilly Circus. Keep going across the Circus and into **Regent Street St James's**, the lower stretch of Regent Street running south.
+At the bottom, turn left along **Piccadilly**, past Burlington Arcade, the [Royal Academy](/articles/royal-academy-of-arts-guide/) and Fortnum & Mason, to Piccadilly Circus. Keep going across the Circus and into **Regent Street St James's**, the lower stretch of Regent Street running south.
 
 **[Fortnum & Mason](/articles/fortnum-and-mason-guide/)** is lit red for Christmas, with 2026 down its corner.
 

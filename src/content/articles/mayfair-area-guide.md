@@ -119,7 +119,7 @@ Four covered Victorian shopping arcades within a few hundred metres — **Burlin
 
 **Burlington Arcade opened in 1819** and is the oldest of the four. It is open Monday to Friday 8am to 7pm, Saturday 9am to 7pm and Sunday 11am to 6pm. **Beadles** in top hats and frock coats still patrol it and enforce the original rules: **no running, no whistling, no singing, and no opening an umbrella inside.** They will stop you, politely.
 
-**The Royal Academy** is through the courtyard next door. It is **closed on Mondays**, open Tuesday to Thursday and Sunday 10am to 6pm, and Friday 10am to 9pm. Until 31 January 2027 it also opens until 9pm on Saturdays for *Painting the French Riviera*. The free Fine Rooms open 11am to 4pm (until 9pm on Fridays and Saturdays) until early 2027. The courtyard, the shop and parts of the building are free to enter; exhibitions are ticketed.
+**[The Royal Academy](/articles/royal-academy-of-arts-guide/)** is through the courtyard next door. It is **closed on Mondays**, open Tuesday to Thursday and Sunday 10am to 6pm, and Friday 10am to 9pm. Until 31 January 2027 it also opens until 9pm on Saturdays for *Painting the French Riviera*. The free Fine Rooms open 11am to 4pm (until 9pm on Fridays and Saturdays) until early 2028, except from 4 to 22 January 2027. The courtyard, the shop and parts of the building are free to enter; exhibitions are ticketed.
 
 **Cecconi's at 5A Burlington Gardens** is the all-day Italian at the back of the arcade, and it takes bookings. Most of Mayfair at this end does not do walk-ins well.
 

@@ -187,7 +187,7 @@ For how it compares with the Ritz, Claridge's and Harrods' Georgian, see our [af
 
 ## Nearby
 
-**The Royal Academy** is across Piccadilly, **Hatchards** bookshop a few doors along and **Burlington Arcade** just beyond. **Jermyn Street**, with its shirtmakers, runs behind the store, and **St James's Park** and **Buckingham Palace** are ten minutes' walk south. A <a href="https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R&amp;cmp=fortnum-and-mason-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided walk past St James's Palace to the Changing of the Guard</a> covers that stretch. Our [Mayfair area guide](/articles/mayfair-area-guide/) covers the streets north of Piccadilly.
+**[The Royal Academy](/articles/royal-academy-of-arts-guide/)** is across Piccadilly, **Hatchards** bookshop a few doors along and **Burlington Arcade** just beyond. **Jermyn Street**, with its shirtmakers, runs behind the store, and **St James's Park** and **Buckingham Palace** are ten minutes' walk south. A <a href="https://www.getyourguide.com/activity/-t530998?partner_id=WWP7I0R&amp;cmp=fortnum-and-mason-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided walk past St James's Palace to the Changing of the Guard</a> covers that stretch. Our [Mayfair area guide](/articles/mayfair-area-guide/) covers the streets north of Piccadilly.
 
 **Liberty** and **Selfridges** are a walk up Regent Street; see the [department stores compared](/articles/london-department-stores-compared/) for doing two in one day. For hotels in walking distance, see [where to stay in Mayfair](/articles/where-to-stay-mayfair/).
 

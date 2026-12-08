@@ -248,7 +248,7 @@ Turn off The Mall onto the gravel and you are on **Horse Guards Parade**, which 
 
 North up Whitehall for four hundred metres and the road opens into the square.
 
-**The National Gallery is free and open daily, 10am to 6pm, and until 9pm on Fridays.** It closes on 24 to 26 December and 1 January. The **main free entrance is the Sainsbury Wing**; you can book a free general admission ticket for fast-track entry or simply walk up. Only the temporary exhibitions are ticketed. Our [National Gallery guide](/articles/national-gallery-guide/) has the current exhibitions and the rooms for the famous paintings. Some rooms can be shut for building work, so a specific painting is not guaranteed.
+**The National Gallery is free and open daily, 10am to 6pm, and until 9pm on Fridays.** It closes on 24 to 26 December and 1 January. The **main free entrance is the Sainsbury Wing**; you can book a free general admission ticket for fast-track entry or simply walk up. Only the temporary exhibitions are ticketed. Our [National Gallery guide](/articles/national-gallery-guide/) has the current exhibitions and the rooms for the famous paintings. Some rooms can be shut for building work, so a specific painting is not guaranteed. The free [National Portrait Gallery](/articles/national-portrait-gallery-guide/) is round the back on St Martin's Place, open until 21:00 on Fridays and Saturdays.
 
 Outside, **the Fourth Plinth** in the north-west corner carries a rotating contemporary commission. The work on it now is **Teresa Margolles's *Mil Veces un Instante* (A thousand times an Instant)**.
 
@@ -333,6 +333,7 @@ The route also works in reverse. We run it north because it finishes at the free
 ## What to do with the rest of the day
 
 - **[The Westminster area guide](/articles/westminster-area-guide/)** — the Cathedral, Millbank and Tate Britain, where to eat, and where to stay.
+- **[Tate Britain](/articles/tate-britain-guide/)** — free British art and the Turner galleries, about fifteen minutes south of Parliament along Millbank.
 - **[Michael Caine's London](/articles/michael-caine-london/)** — the Banksy on Gwydyr House, Admiralty Arch from *The Ipcress File*, and his birthplace plaque in Rotherhithe.
 - **[Houses of Parliament tours and Big Ben](/articles/houses-of-parliament-tour-guide/)** — the paid tours, the 334-step Big Ben climb and the free ways in, for stop 2.
 - **[The best walking tours in London](/articles/best-walking-tours-london/)** — the same ground with a guide, from a Blue Badge walk round the Abbey to the Changing of the Guard.

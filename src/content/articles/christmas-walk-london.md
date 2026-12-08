@@ -157,7 +157,7 @@ The evening concerts are the reason to end the walk near here: finish at the pub
 
 ## 8. Leicester Square
 
-Five minutes west, past the National Portrait Gallery and up Charing Cross Road.
+Five minutes west, past the [National Portrait Gallery](/articles/national-portrait-gallery-guide/) and up Charing Cross Road.
 
 **Chalets in the gardens around Skate Leicester Square**, Underbelly's ice rink, from **31 October 2026 to 3 January 2027**, every day except Christmas Day. The square's **star-shaped lights** are on until 6 January. The market is free. [Skating sessions](https://skateleicestersquare.co.uk/tickets/ice-skating/) last 45 minutes and **start at £10**; under-3s are not allowed on the ice, and children under 12 must skate with an adult. Some tickets are kept back for walk-ins each day, and the box office takes cards only.
 

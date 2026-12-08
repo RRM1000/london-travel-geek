@@ -199,7 +199,7 @@ Tate Modern is on **Bankside, SE1 9TG**.
 - **Millennium Bridge from St Paul's:** walk south across the bridge from the cathedral to Tate's north riverside front. See our [St Paul's Cathedral guide](/articles/st-pauls-cathedral-guide/).
 - **Blackfriars** (District, Circle, Thameslink) is 300 metres from the station's south exit.
 - **Southwark** (Jubilee line) is about 600 metres away. **London Bridge** is about 1,100 metres and **Waterloo** about 1,280 metres.
-- **Boat:** Thames Clippers' RB2 "Tate to Tate" runs every 30 minutes between Millbank Pier, by Tate Britain, and Bankside Pier. See our [river boats guide](/articles/how-to-use-london-river-boats/).
+- **Boat:** Thames Clippers' RB2 "Tate to Tate" runs every 30 minutes between Millbank Pier, by [Tate Britain](/articles/tate-britain-guide/), and Bankside Pier. See our [river boats guide](/articles/how-to-use-london-river-boats/).
 - **Bus:** routes 40, 63 and 100 stop on Blackfriars Bridge Road, 381 on Southwark Street and 344 on Southwark Bridge Road.
 - **Cycling:** bike racks are on Holland Street and New Globe Walk, with Santander Cycles docks on New Globe Walk and Sumner Street.
 - **Taxi and coach:** drop-off is on Holland Street for taxis and Southwark Street for coaches. Tate has no car parking.
@@ -222,6 +222,7 @@ Tate Modern is on **Bankside, SE1 9TG**.
 
 ## Continue planning your London trip
 
+- 🎨 **[Royal Academy of Arts Guide](/articles/royal-academy-of-arts-guide/)**: the paid exhibitions on Piccadilly and the free Fine Rooms.
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🚶 **[The South Bank: Westminster to Tower Bridge](/articles/south-bank-walk/)**: the riverside walk that passes Tate Modern at stop 7.
 - 🚶 **[Bankside and Borough Walk](/articles/bankside-borough-walk/)**: from Tate Modern to Borough Market, Southwark Cathedral and the George Inn.

@@ -73,7 +73,7 @@ heroImageAlt: "Covent Garden Piazza and the market halls seen from above, with p
 
 Covent Garden is a former fruit and vegetable market turned pedestrian district, with a cobbled Piazza, glass-roofed market halls and a theatre on almost every corner. Our [London theatre guide](/articles/london-theatre-guide/) explains how the West End, off-West End and fringe differ, and covers curtain times and getting home.
 
-Soho is eight minutes west and the [British Museum](/articles/british-museum-guide/) twelve minutes north. The [National Gallery](/articles/national-gallery-guide/) on Trafalgar Square is within ten minutes' walk.
+Soho is eight minutes west and the [British Museum](/articles/british-museum-guide/) twelve minutes north. The [National Gallery](/articles/national-gallery-guide/) and the [National Portrait Gallery](/articles/national-portrait-gallery-guide/) on Trafalgar Square are within ten minutes' walk.
 
 Neal's Yard and Seven Dials are ranked in our [best streets in London](/articles/best-streets-london/).
 

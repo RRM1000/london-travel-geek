@@ -66,7 +66,7 @@ London's great museums are free at the door, and most visitors see three of them
 | **Science Museum** | South Kensington | Free; Wonderlab ticketed | Daily 10am–6pm | Stephenson's Rocket, Apollo 10, Wonderlab with children |
 | **V&A South Kensington** | South Kensington | Free | Daily 10am–5.45pm, Fridays to 10pm | The Cast Courts, fashion and jewellery |
 | **Tate Modern** | Bankside | Free | Sunday to Thursday 10am–6pm, Friday and Saturday to 9pm | The Turbine Hall and the view from the Blavatnik Building |
-| **Tate Britain** | Millbank | Free | Daily 10am–6pm | The national collection of British art |
+| **[Tate Britain](/articles/tate-britain-guide/)** | Millbank | Free | Daily 10am–6pm | The national collection of British art |
 | **National Gallery** | Trafalgar Square | Free | Daily 10am–6pm, Fridays to 9pm | Sunflowers, the Fighting Temeraire, the Arnolfini Portrait |
 | **National Portrait Gallery** | Trafalgar Square | Free | Daily 10.30am–6pm, Friday and Saturday to 9pm | The Tudor portraits |
 | **Imperial War Museum** | Lambeth | Free, no booking | Daily 10am–6pm | The Spitfire in the atrium, the Holocaust Galleries |
@@ -185,7 +185,7 @@ The **Portrait Gallery round the corner** reopened in 2023 after a three-year re
 
 *Inside the National Portrait Gallery.*
 
-**Both are free and open late**: the National Gallery until 9pm on Fridays, the National Portrait Gallery until 9pm on Fridays and Saturdays. Our [National Gallery guide](/articles/national-gallery-guide/) has the exhibitions, prices and the rooms for the famous paintings.
+**Both are free and open late**: the National Gallery until 9pm on Fridays, the National Portrait Gallery until 9pm on Fridays and Saturdays. Our [National Gallery guide](/articles/national-gallery-guide/) has the exhibitions, prices and the rooms for the famous paintings, and our [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/) does the same for the Portrait Gallery.
 
 
 ![The blue whale skeleton suspended in the vaulted Hintze Hall of the Natural History Museum](../../assets/articles/best-museums-london/natural-history-museum-hintze-hall.jpg)

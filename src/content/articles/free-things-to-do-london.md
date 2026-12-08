@@ -67,6 +67,12 @@ London's national museums charge no entry. What costs money is a special exhibit
 
 **Trafalgar Square's gallery has the Van Gogh *Sunflowers* and Turner's *The Fighting Temeraire* in free rooms.** Friday evening is the quietest time for the famous paintings. Room 1 has a free display, *Yinka Shonibare and Thomas Gainsborough: A Conversation*, to 7 February 2027. Wheeled luggage is not allowed and the cloakroom charges £3 an item. See the [National Gallery guide](/articles/national-gallery-guide/).
 
+### National Portrait Gallery
+
+*Free · Sunday to Thursday 10:30 to 18:00, Friday and Saturday to 21:00 · closed 24 to 26 December*
+
+**The Tudor portraits, including the Ditchley portrait of Elizabeth I, are in the free rooms on Floor 3.** A free admission ticket is recommended to guarantee entry; the main entrance is on Ross Place. Gillian Wearing's *Spiritual Family* (to 10 January 2027) and Issy Wood's self-portraits (to 28 February 2027) are free displays on Floor 1. See the [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/).
+
 ### Natural History Museum
 
 *Free · daily 10:00 to 17:50, last entry 17:30 · closed 24 to 26 December*
@@ -91,11 +97,18 @@ London's national museums charge no entry. What costs money is a special exhibit
 
 **The Turbine Hall is free, as is the permanent collection; special exhibitions are paid.** The free tenth-floor viewing level is covered under [views](#free-views). The [Tate Modern guide](/articles/tate-modern-guide/) has the rest.
 
+### Tate Britain
+
+*Free · daily 10:00 to 18:00 · closed 24 to 26 December*
+
+**Five hundred years of British art and nine rooms of Turner, with no booking.** Millais's *Ophelia* and Sargent's *Carnation, Lily, Lily, Rose* are in the free rooms, and Zineb Sedira's commission fills the Duveen Galleries free to 17 January 2027. The Millbank entrance is closed until 2027, so use the Manton Entrance on Atterbury Street. See the [Tate Britain guide](/articles/tate-britain-guide/).
+
 ### More free museums, in a line each
 
 - **[Imperial War Museum London](/articles/imperial-war-museum-london-guide/):** free, no booking, daily 10:00 to 18:00. The Holocaust Galleries are not recommended for under-14s.
 - **[National Maritime Museum and the Queen's House, Greenwich](/articles/cutty-sark-national-maritime-museum-guide/):** both free, daily 10:00 to 17:00. Only the Cutty Sark charges.
 - **Wallace Collection, Manchester Square:** permanent collection free, daily 10:00 to 17:00, closed 24, 25 and 26 December. A Marylebone town house full of French paintings and armour, and quiet.
+- **[Royal Academy of Arts, Piccadilly](/articles/royal-academy-of-arts-guide/):** the John Madejski Fine Rooms show the RA's own collection free, with no booking: Tuesday to Thursday and Sunday 11:00 to 16:00, Friday and Saturday until 21:00. Closed Mondays, and from 4 to 22 January 2027. The main exhibitions are ticketed.
 - **Sir John Soane's Museum, Holborn:** free, Wednesday to Sunday 10:00 to 17:00, no booking, so expect to wait for admission. It is closed Monday and Tuesday, and from 4 to 12 January 2027 for conservation work. More in our [hidden London guide](/articles/hidden-london-secret-places/).
 - **[The Barbican](/articles/barbican-centre-guide/):** the Conservatory is free but ticketed, with day tickets released from 9.30am on each open day to 3 January 2027.
 

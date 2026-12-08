@@ -98,7 +98,7 @@ Westminster has its own share of the commemorative plaques marking where notable
 3. **Churchill War Rooms** — The underground bunker left largely as it was in 1945, with the map room untouched. Book timed entry well ahead.
 4. **Changing the Guard** — At Buckingham Palace at 10.45 on **Monday, Wednesday and Friday** (soldiers gather from 10.00; arrive by 10:15 for a view that isn't three rows deep; it can be cancelled in wet weather as late as 10.45). **Horse Guards** on Whitehall is smaller and far less crowded, but only runs the full mounted ceremony on **Monday, Wednesday and Friday at 11:00** — other days get a shorter inspection instead. There is also a free inspection **every day at 16:00** that almost nobody times a visit around. Our [Buckingham Palace and Changing of the Guard guide](/articles/buckingham-palace-changing-of-the-guard-guide/) has the full schedule and where to stand.
 5. **St James's Park** — The best park in central London, with the pelicans and the view from the blue bridge back towards Whitehall.
-6. **Trafalgar Square and the National Gallery** — At the top of Whitehall. The gallery is free; our [National Gallery guide](/articles/national-gallery-guide/) has the exhibitions, hours and rooms.
+6. **Trafalgar Square and the National Gallery** — At the top of Whitehall. The gallery is free; our [National Gallery guide](/articles/national-gallery-guide/) has the exhibitions, hours and rooms. The free [National Portrait Gallery](/articles/national-portrait-gallery-guide/) is round the back, open until 21:00 on Fridays and Saturdays.
 7. **Westminster Cathedral** — Not the Abbey. A striped Byzantine-style Catholic cathedral ten minutes south, with a lift up its tower for one of the cheapest good views in London.
 
 ![Mounted Household Cavalry troopers in red tunics and plumed helmets riding past Buckingham Palace's gates](../../assets/articles/westminster-area-guide/changing-the-guard.jpg)
@@ -179,7 +179,7 @@ Victoria station is five minutes further west.
 
 South along the river from Parliament towards Tate Britain, and much the quietest walk in Westminster — most visitors turn north at Parliament and never come this way.
 
-**Tate Britain is free and open daily 10am to 6pm.** It holds the national collection of British art and **the largest collection of Turner anywhere**, in the purpose-built Clore Gallery — if Turner is why you came to London's galleries, this is the building rather than the National.
+**Tate Britain is free and open daily 10am to 6pm.** It holds the national collection of British art and **the largest collection of Turner anywhere**, in the purpose-built Clore Gallery — if Turner is why you came to London's galleries, this is the building rather than the National. Our [Tate Britain guide](/articles/tate-britain-guide/) has the exhibitions, the entrance and where the famous paintings hang.
 
 **The Tate Boat runs from the pier outside to Tate Modern every 20 to 30 minutes during gallery hours**, taking about eighteen minutes, and it accepts contactless. It is a river bus rather than a tour and it is the best way to travel between the two.
 

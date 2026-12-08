@@ -206,7 +206,7 @@ Photography is welcome for personal use unless a sign says otherwise, sketching 
 
 ## Nearby
 
-The **National Portrait Gallery** is round the corner, free to enter. Our [best museums in London](/articles/best-museums-london/) and [best galleries in London](/articles/best-galleries-london/) cover both. Trafalgar Square is the end of our [Westminster walk](/articles/westminster-walk/) and of our [Christmas lights walk](/articles/christmas-lights-walk-london/), and Covent Garden and Soho are a short walk north.
+The **[National Portrait Gallery](/articles/national-portrait-gallery-guide/)** is round the corner, free to enter, and the [Royal Academy](/articles/royal-academy-of-arts-guide/) is about 15 minutes' walk west on Piccadilly. Our [best museums in London](/articles/best-museums-london/) and [best galleries in London](/articles/best-galleries-london/) cover both. Trafalgar Square is the end of our [Westminster walk](/articles/westminster-walk/) and of our [Christmas lights walk](/articles/christmas-lights-walk-london/), and Covent Garden and Soho are a short walk north.
 
 ---
 
@@ -215,6 +215,8 @@ The **National Portrait Gallery** is round the corner, free to enter. Our [best 
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)** — the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🏛️ **[Best Museums in London](/articles/best-museums-london/)** — the other free national museums and the small ones nearby.
 - 🖼️ **[Best Galleries in London](/articles/best-galleries-london/)** — Tate Modern, Tate Britain and the Wallace Collection compared.
+- 🎨 **[Tate Britain Guide](/articles/tate-britain-guide/)** — British art from the Tudors to now, with the largest collection of Turner, free on Millbank.
+- 👑 **[National Portrait Gallery Guide](/articles/national-portrait-gallery-guide/)**: the free portrait collection round the corner, open until 21:00 on Fridays and Saturdays.
 - 🏺 **[British Museum Guide](/articles/british-museum-guide/)** — the free museum a few minutes' walk north-east.
 - 🚶 **[Westminster Walk](/articles/westminster-walk/)** — Westminster Bridge to Trafalgar Square on foot.
 - 🏙️ **[Westminster Area Guide](/articles/westminster-area-guide/)** — what else is around the top of Whitehall.

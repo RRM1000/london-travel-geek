@@ -156,7 +156,7 @@ Turn right along Burlington Gardens and enter **Burlington Arcade** from its nor
 
 **Open 8am to 7pm on weekdays, 9am to 7pm on Saturdays and 11am to 6pm on Sundays.**
 
-Out on Piccadilly, turn left into the courtyard of **Burlington House**, home of the **Royal Academy**. The courtyard and the **John Madejski Fine Rooms** are free; the main exhibitions are ticketed. Backpacks and large bags cannot go into the galleries.
+Out on Piccadilly, turn left into the courtyard of **Burlington House**, home of the **[Royal Academy](/articles/royal-academy-of-arts-guide/)**. The courtyard and the **John Madejski Fine Rooms** are free; the main exhibitions are ticketed. Backpacks and large bags cannot go into the galleries.
 
 > ⚠️ **The RA is closed on Mondays.** It opens Tuesday to Sunday from 10am, until 6pm except on Fridays and Saturdays, when it stays open until 9pm. The free Fine Rooms open Tuesday to Sunday, 11am to 4pm. The back entrance on Burlington Gardens is shut until autumn 2027 while the Collection Gallery is expanded, so go in from Piccadilly.
 

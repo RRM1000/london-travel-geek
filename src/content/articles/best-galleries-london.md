@@ -49,8 +49,8 @@ London's galleries divide into the national collections that cost nothing, the c
 | --- | --- |
 | **Bankside & South Bank** | Tate Modern, Hayward Gallery |
 | **Trafalgar Square** | National Gallery, National Portrait Gallery |
-| **Westminster** | Tate Britain |
-| **Mayfair & Marylebone** | Royal Academy, Wallace Collection |
+| **Westminster** | [Tate Britain](/articles/tate-britain-guide/) |
+| **Mayfair & Marylebone** | [Royal Academy](/articles/royal-academy-of-arts-guide/), Wallace Collection |
 | **Strand** | The Courtauld |
 | **Kensington & Hyde Park** | Serpentine Galleries, Design Museum, Leighton House |
 | **Bermondsey** | White Cube |
@@ -106,7 +106,7 @@ It is arranged by period rather than by artist: Tudors at the top, the twentieth
 
 **Free to everyone, with a charge for some temporary exhibitions.** Booking a free admission ticket in advance is recommended to guarantee entry rather than required. Last entry is 5.30pm, or 8.30pm on Friday and Saturday.
 
-**St Martin's Place WC2H 0HE**, and every entrance is step-free.
+**St Martin's Place WC2H 0HE**, and every entrance is step-free. Our [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/) has the exhibitions, prices and the rooms for the Tudor portraits.
 
 ### Tate Britain, Westminster
 
@@ -122,7 +122,7 @@ The national collection of British art — five hundred years of it, from Tudor 
 
 **The Tate Boat runs from the pier outside to Tate Modern every 30 minutes.** It is a river bus rather than a tour, takes about 18 minutes and accepts contactless.
 
-**Millbank SW1P 4RG.** Pimlico is five minutes' walk and Westminster about fifteen along the river.
+**Millbank SW1P 4RG.** Pimlico is five minutes' walk and Westminster about fifteen along the river. The Millbank entrance is closed until 2027, so go in by the Manton Entrance on Atterbury Street. Our [Tate Britain guide](/articles/tate-britain-guide/) has the exhibitions and the rooms for *Ophelia* and the Turners.
 
 ---
 
@@ -416,6 +416,8 @@ Headset reconstructions you **walk through rather than watch** — the Colosseum
 - 🖼️ **[London Exhibitions 2027](/articles/london-exhibitions-2027/)**: the year's big museum and gallery shows month by month, with prices and how each one books.
 - 🏛️ **[The Best Museums in London](/articles/best-museums-london/)**
 - 🙋 **[Things to Do Alone in London](/articles/things-to-do-alone-london/)**: the Friday lates and the quiet rooms for one
+- 👑 **[National Portrait Gallery Guide](/articles/national-portrait-gallery-guide/)**: Tim Walker, Peter Blake and the Tudor rooms, free to enter
+- 🎨 **[Royal Academy of Arts Guide](/articles/royal-academy-of-arts-guide/)**: Painting the French Riviera, Peggy Guggenheim, Rembrandt and the free Fine Rooms
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 👀 **[The Best Views in London](/articles/best-views-london/)**
 - 🏰 **[Historic Houses in London](/articles/historic-houses-london/)**

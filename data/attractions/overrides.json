@@ -752,5 +752,14 @@
   },
   "oxford-street": {
     "guide": "oxford-street-guide"
+  },
+  "national-portrait-gallery": {
+    "guide": "national-portrait-gallery-guide"
+  },
+  "tate-britain": {
+    "guide": "tate-britain-guide"
+  },
+  "royal-academy-of-arts": {
+    "guide": "royal-academy-of-arts-guide"
   }
 }

@@ -39,10 +39,10 @@ faq:
 | 31 Jan | **Korea**, with 23 National Treasures and Treasures from the National Museum of Korea | [British Museum](/articles/british-museum-guide/) | Adults £20, £18 off-peak; under-16s free |
 | 28 Feb | **Robert Ryman: The Real Thing** | Barbican Art Gallery | [Barbican](https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing): £20.50 including the booking fee |
 | 14 Mar | **Nan Goldin: You Never Did Anything Wrong**, four recent films and archive photographs | Hayward Gallery | [Southbank Centre](https://www.southbankcentre.co.uk/whats-on/nan-goldin-you-never-did-anything-wrong/): £19; closed Mondays |
-| 14 Mar | **Peggy Guggenheim in London** | Royal Academy | [Royal Academy](https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london): £17 |
+| 14 Mar | **Peggy Guggenheim in London** | [Royal Academy](/articles/royal-academy-of-arts-guide/) | [Royal Academy](https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london): £17 |
 | 4 Apr | **Es Devlin: Other Worlds** | Design Museum | [Design Museum](https://designmuseum.org/exhibitions/es-devlin-other-worlds): adults from £17.09; book a time slot online, with a few tickets held at the desk when online slots sell out |
 | 11 Apr | **Van Eyck: The Portraits**, all of Jan van Eyck's portraits together | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits): £18 with an audio guide; under-18s free; booked timed tickets |
-| 11 Apr | **Vanessa Bell & Duncan Grant: Inside Bloomsbury** | Tate Britain | [Tate](https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant): £20, concessions £19 |
+| 11 Apr | **Vanessa Bell & Duncan Grant: Inside Bloomsbury** | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant): £20, concessions £19 |
 | 11 Apr | **Tarek Atoui: Hold**, the Hyundai Commission in the Turbine Hall | [Tate Modern](/articles/tate-modern-guide/) | Free |
 | 18 Apr | **Queen Elizabeth II: Her Life in Style** | The King's Gallery, Buckingham Palace | [Royal Collection Trust](https://www.rct.uk/event/queen-elizabeth-ii-her-life-in-style): adults £24 in 2027, 18 to 24s £15.50, children £12 |
 | 25 Apr | **Becoming America: How Science Shaped a Nation** | [Science Museum](/articles/science-museum-guide/) | [Science Museum](https://www.sciencemuseum.org.uk/see-and-do/becoming-america): free, with a booked ticket |
@@ -58,7 +58,7 @@ faq:
 |---|---|---|---|
 | 2 Feb to 9 May | **Jacqueline Marval: When in Paris**, the French painter behind one of the earliest known female nude self-portraits | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/jacqueline-marval/): adults from £20 with donation; 10% off when booked online |
 | 11 Feb to 18 Apr | **Pierre Alechinsky: In Paperland**, his first major UK show at a public gallery in over six decades | Serpentine South | [Serpentine](https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/): free |
-| 11 Feb to 23 May | **Peter Blake: Pop Art Life**, portraits across his media, found objects included | National Portrait Gallery | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): £19 Monday to Thursday, £21 Friday to Sunday |
+| 11 Feb to 23 May | **Peter Blake: Pop Art Life**, portraits across his media, found objects included | [National Portrait Gallery](/articles/national-portrait-gallery-guide/) | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): £19 Monday to Thursday, £21 Friday to Sunday |
 | 16 Feb to 13 June | **Sahara Longe**, a display of new paintings responding to Van Dyck | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/): included in gallery admission |
 | 25 Feb to 27 June | **Monet: Painting Time**, Tate Modern's first exhibition devoted to Monet alone | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/monet): £26, concessions £25, £5 for 16 to 25s on Tate Collective; on sale now. Open to 9pm on Fridays and Saturdays, 8pm on Sundays |
 
@@ -67,11 +67,11 @@ faq:
 | Date | Exhibition | Venue | Tickets |
 |---|---|---|---|
 | 4 Mar to 30 May | **Catharina van Hemessen: Signature Works**, the first UK show of the 16th-century Antwerp painter, in Room 1 | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen): free |
-| 11 Mar to 13 June | **Mary Cassatt: Radical Impressionist**, the first UK retrospective of the American painter | National Portrait Gallery | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): not yet on sale |
+| 11 Mar to 13 June | **Mary Cassatt: Radical Impressionist**, the first UK retrospective of the American painter | [National Portrait Gallery](/articles/national-portrait-gallery-guide/) | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): not yet on sale |
 | From 13 Mar | **Punk to Pop**, music and fashion from 1972 to 1985 | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/punk-to-pop): tickets available soon |
 | 16 Mar to 22 Aug | **Matt Copson**, his first major UK solo show: laser animation, sculpture, animatronics and sound | Serpentine North | [Serpentine](https://www.serpentinegalleries.org/whats-on/matt-copson/): free |
 | 18 Mar to 1 Aug | **German Expressionism: Modern Painting 1900–1918**, 50 works, in the Sainsbury Wing | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918): price not yet published |
-| 26 Mar to 22 Aug | **Sonia Boyce**, Tate's first survey of her forty-year career | Tate Britain | [Tate](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce): price to be confirmed |
+| 26 Mar to 22 Aug | **Sonia Boyce**, Tate's first survey of her forty-year career | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce): price to be confirmed |
 
 ## April
 
@@ -86,7 +86,7 @@ faq:
 
 | Date | Exhibition | Venue | Tickets |
 |---|---|---|---|
-| 20 May to 10 Oct | **Thomas Gainsborough**, 120 paintings and drawings for the 300th anniversary of his birth, his first major survey in over 20 years | Tate Britain | [Tate](https://www.tate.org.uk/whats-on/tate-britain/thomas-gainsborough): price to be confirmed |
+| 20 May to 10 Oct | **Thomas Gainsborough**, 120 paintings and drawings for the 300th anniversary of his birth, his first major survey in over 20 years | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/thomas-gainsborough): price to be confirmed |
 | 22 May to 5 Sept | **Collected**, more than 40 works gathered together for the first time, Picasso's Weeping Woman among them | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/collected): pay what you wish |
 | 25 May to 5 Sept | **David Shrigley**, a new exhibition inspired by Dutch and Flemish 17th-century painting | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/david-shrigley/): not yet on sale; Friends book first |
 | 26 May to 5 Sept | **Adrian Piper, I'm This Space: Selected Works 1967–2027** | Serpentine South | [Serpentine](https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/): free |
@@ -113,7 +113,7 @@ faq:
 | 24 Sept 2027 to Jan 2028 | **Serpentine x The FLAG Foundation Prize: Gozo Yoshimasu**, the Japanese poet | Serpentine North | [Serpentine](https://www.serpentinegalleries.org/whats-on/serpentine-x-the-flag-foundation-prize-gozo-yoshimasu/): free |
 | 30 Sept 2027 to 5 Mar 2028 | **Lynda Benglis** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/lynda-benglis): price to be confirmed |
 | 2 Oct 2027 to 30 Jan 2028 | **Piero della Francesca**, in the Sainsbury Wing | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca): price not yet published |
-| 7 Oct 2027 to 20 Feb 2028 | **David Hockney**, more than 200 works on love and friendship across seven decades, planned with the artist before his death in June 2026 for what would have been his 90th birthday | Tate Britain | [Tate](https://www.tate.org.uk/whats-on/tate-britain/david-hockney): on sale in spring 2027 |
+| 7 Oct 2027 to 20 Feb 2028 | **David Hockney**, more than 200 works on love and friendship across seven decades, planned with the artist before his death in June 2026 for what would have been his 90th birthday | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/david-hockney): on sale in spring 2027 |
 | 12 Oct 2027 to 19 Mar 2028 | **Caroline Walker**, a display of new paintings made at the gallery | Dulwich Picture Gallery | [Dulwich](https://www.dulwichpicturegallery.org.uk/whats-on/caroline-walker/): included in gallery admission |
 | 14 Oct 2027 to 9 Jan 2028 | **Frank Auerbach**, the first major exhibition since his death, on his portraits | National Portrait Gallery | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): not yet on sale |
 
@@ -123,7 +123,7 @@ faq:
 |---|---|---|---|
 | 4 Nov 2027 to 6 Feb 2028 | **Winston Taylor Photo Portrait Prize 2027** | National Portrait Gallery | [National Portrait Gallery](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition): not yet on sale |
 | 11 Nov 2027 to 16 Apr 2028 | **Edvard Munch**, his "soul paintings", organised with the MUNCH museum | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/edvard-munch): price to be confirmed |
-| 18 Nov 2027 to 23 Apr 2028 | **The Tudors**, Tate's first show of Tudor art in 30 years | Tate Britain | [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-tudors): price to be confirmed |
+| 18 Nov 2027 to 23 Apr 2028 | **The Tudors**, Tate's first show of Tudor art in 30 years | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-tudors): price to be confirmed |
 
 Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, free, with the artist to be named during the year ([Tate](https://www.tate.org.uk/whats-on/tate-modern/hyundai-commission-2027)). The **London Museum** opened its new home in Smithfield on **28 November 2026**, with free entry and booking recommended for the first weeks ([London Museum](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/)).
 
