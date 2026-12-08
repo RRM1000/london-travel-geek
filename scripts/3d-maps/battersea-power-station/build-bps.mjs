@@ -298,6 +298,8 @@ const crb = units.find((u) => u.name === "Control Room B");
 if (crb) labels.push({ text: "Control Room B", kind: "area", point: crb.point, height: 4, view: "levels" });
 labels.push({ text: "Chimney Lift", kind: "area", point: nw.centre, height: 140 });
 labels.push({ text: "River Thames", kind: "water", point: [-0.1440, 51.4840] });
+// The river-bus pier, at TfL's position for stop 930GBSP (Uber Boat by Thames Clippers).
+labels.push({ text: "Uber Boat pier", kind: "area", point: [-0.144158, 51.483498], height: 3, href: "/articles/how-to-use-london-river-boats/" });
 const chelsea = osm.find((e) => e.id === 5079987);
 if (chelsea) labels.push({ text: "Chelsea Bridge", kind: "bridge", point: cen(ring(chelsea)) });
 const gros = osm.find((e) => e.id === 125623853);
@@ -326,8 +328,8 @@ const data = {
   facades: true,
   interior3d: shellRing,
   // Open looking at the Power Station from the river, as most photographs of it are taken.
-  // Centred west of the Power Station so Arches Lane, under the railway, is in the first view.
-  home: { centre: [r6(PS[0] - 0.0011), r6(PS[1] - 0.0003)], span: 420, azimuth: 195 },
+  // Centred west of the Power Station so Arches Lane, under the railway, and the pier are in the first view.
+  home: { centre: [r6(PS[0] - 0.0006), r6(PS[1] - 0.0001)], span: 500, azimuth: 195 },
   levels,
   outlines,
   units,
