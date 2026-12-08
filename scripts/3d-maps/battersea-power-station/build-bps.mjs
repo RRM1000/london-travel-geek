@@ -225,6 +225,7 @@ for (const e of osm) {
   const line = ring(e); if (!line.some(inBox)) continue;
   rail.push({ line: line.map(([x, y]) => [r5(x), r5(y)]), ...(t.bridge && t.bridge !== "no" ? { bridge: true } : {}) });
 }
+const unitPts = units.map((u) => u.point ?? cen(u.polygon));
 const psIds = new Set([shell.id, ...partWays.map((e) => e.id)]);
 const buildings = [...psBuildings];
 for (const e of osm) {
@@ -232,13 +233,18 @@ for (const e of osm) {
   if (e.type !== "way" || !e.geometry || psIds.has(e.id) || !(t.building || t["building:part"])) continue;
   if (t.building === "roof" || t.location === "underground" || (t.layer && parseInt(t.layer, 10) < 0)) continue;
   const r = ring(e); if (!closed(r) || !inBox(cen(r))) continue;
+  // Only the buildings the estate's shops, restaurants and hotel are in: the rest of Nine Elms
+  // hid the estate behind it (Rob, 8 Dec 2026). They draw see-through so the units inside show.
+  if (!unitPts.some((p) => inRing(p, r))) continue;
   // A building with parts is drawn as its parts.
   if (t.building && osm.some((p) => p !== e && p.type === "way" && T(p)["building:part"] && p.geometry && inRing(cen(ring(p)), r))) continue;
   const base = parseFloat(t.min_height) || (parseFloat(t["building:min_level"]) || 0) * 3.4;
   // Far from the Power Station, fewer decimals keep the file small; 5 decimals is still about a metre.
   const far = M(cen(r), PS) > 220;
-  // Without OSM height or levels, 12 m is an estimate (about four storeys).
-  buildings.push({ height: Math.round(Math.max(H(t, 12), base + 3) * 10) / 10, base: Math.round(base * 10) / 10, polygon: far ? r.map(([x, y]) => [r5(x), r5(y)]) : r, ...(t["building:colour"] ? { colour: t["building:colour"] } : {}), ...(t["building:material"] ? { material: t["building:material"] } : {}), ...(t["roof:colour"] ? { roof: t["roof:colour"] } : {}) });
+  // OSM gives storeys; 3.1 m a storey for these flats and offices (3.4 m read Pearce House's 18 storeys as 61 m);
+  // four storeys where OSM gives neither.
+  const h = parseFloat(t.height) || (parseFloat(t["building:levels"]) || 4) * 3.1;
+  buildings.push({ seeThrough: true, height: Math.round(Math.max(h, base + 3) * 10) / 10, base: Math.round(base * 10) / 10, polygon: far ? r.map(([x, y]) => [r5(x), r5(y)]) : r, ...(t["building:colour"] ? { colour: t["building:colour"] } : {}), ...(t["building:material"] ? { material: t["building:material"] } : {}), ...(t["roof:colour"] ? { roof: t["roof:colour"] } : {}) });
 }
 const parks = [];
 for (const e of osm) {
@@ -320,7 +326,8 @@ const data = {
   facades: true,
   interior3d: shellRing,
   // Open looking at the Power Station from the river, as most photographs of it are taken.
-  home: { centre: [PS[0], r6(PS[1] - 0.0006)], span: 420, azimuth: 195 },
+  // Centred west of the Power Station so Arches Lane, under the railway, is in the first view.
+  home: { centre: [r6(PS[0] - 0.0011), r6(PS[1] - 0.0003)], span: 420, azimuth: 195 },
   levels,
   outlines,
   units,

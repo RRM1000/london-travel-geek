@@ -852,6 +852,8 @@ export function mountVenueMap(root: HTMLElement) {
   interface UnitRec {
     unit: Unit; slug: string; mesh: THREE.Mesh; top: THREE.MeshStandardMaterial; side: THREE.MeshStandardMaterial;
     edges: THREE.LineSegments; base: string; label: CSS2DObject; centre: THREE.Vector3; height: number; area: number; inside: boolean;
+    /** On a map with a see-through interior (Battersea): outside it and under no opaque building (a railway arch, a shop in a see-through block): shown and named in the true-height view. */
+    open: boolean;
   }
   // Shops inside a see-through building (interior3d) stay on show in the true-height view.
   const interior = data.interior3d?.map(proj) ?? null;
@@ -864,6 +866,16 @@ export function mountVenueMap(root: HTMLElement) {
     }
     return c;
   };
+  const ringHas = (ring: THREE.Vector2[], p: THREE.Vector2) => {
+    let c = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const a = ring[i], b = ring[j];
+      if (a.y > p.y !== b.y > p.y && p.x < ((b.x - a.x) * (p.y - a.y)) / (b.y - a.y) + a.x) c = !c;
+    }
+    return c;
+  };
+  const opaque = (ctx?.buildings ?? []).filter((b) => !b.seeThrough).map((b) => b.polygon.map(proj));
+  const underOpaque = (p: THREE.Vector2) => opaque.some((r) => ringHas(r, p));
   const unitRecs: UnitRec[] = [];
   const meshToRec = new Map<THREE.Object3D, UnitRec>();
   const slugSeen = new Map<string, number>();
@@ -920,7 +932,7 @@ export function mountVenueMap(root: HTMLElement) {
     const n = (slugSeen.get(slug) ?? 0) + 1;
     slugSeen.set(slug, n);
     if (n > 1) slug = `${slug}-${slugify(u.level)}`;
-    const rec: UnitRec = { unit: u, slug, mesh, top, side, edges, base, label, centre: new THREE.Vector3(centre.x, 0, centre.y), height, area, inside: inInterior(centre) };
+    const rec: UnitRec = { unit: u, slug, mesh, top, side, edges, base, label, centre: new THREE.Vector3(centre.x, 0, centre.y), height, area, inside: inInterior(centre), open: !!interior && !inInterior(centre) && !underOpaque(centre) };
     unitRecs.push(rec);
     meshToRec.set(mesh, rec);
   }
@@ -1046,7 +1058,7 @@ export function mountVenueMap(root: HTMLElement) {
       r.top.emissiveIntensity = isSel ? 0.25 : 0;
       r.edges.visible = on;
       // The true-height view shows buildings from outside; a shop appears only when chosen.
-      r.mesh.visible = !(realStack && activeLevel === "all") || isSel || r.inside;
+      r.mesh.visible = !(realStack && activeLevel === "all") || isSel || r.inside || r.open;
       r.mesh.castShadow = on;
       r.mesh.scale.y = isSel ? 1.3 : 1;
       r.label.position.y = r.height * r.mesh.scale.y + 1.2;
@@ -1086,7 +1098,7 @@ export function mountVenueMap(root: HTMLElement) {
       if (r.mesh.parent!.visible && (forced || catMatch(r))) {
         r.label.getWorldPosition(tmp);
         // In the true-height view the shops are inside their buildings: only the chosen one is named.
-        const near = activeLevel !== "all" || (!realStack && camera.position.distanceTo(tmp) < AUTO_LABEL_DIST);
+        const near = activeLevel !== "all" || (!realStack && camera.position.distanceTo(tmp) < AUTO_LABEL_DIST) || (realStack && r.open && camera.position.distanceTo(tmp) < AUTO_LABEL_DIST * 2.5);
         if (forced || near) {
           tmp.project(camera);
           if (tmp.z < 1 && Math.abs(tmp.x) < 1.02 && Math.abs(tmp.y) < 1.02) {
