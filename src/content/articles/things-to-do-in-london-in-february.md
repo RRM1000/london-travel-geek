@@ -110,7 +110,6 @@ Gates open three and a half hours before an England international. Near the stat
 
 ### Closing in February
 
-- **Nicole Eisenman**, a free display at the Royal Academy, to **5 February**.
 - **Tim Walker's Fairyland: Love and Legends**, National Portrait Gallery, to **7 February**: £23 Monday to Thursday, £25 Friday to Sunday.
 - **Yinka Shonibare and Thomas Gainsborough: A Conversation**, National Gallery, free, to **7 February**.
 - **The 90s: Art and Fashion**, Tate Britain, to **14 February**: curated by Edward Enninful, with Juergen Teller and Corinne Day's photographs beside Damien Hirst, Sarah Lucas, Vivienne Westwood and Alexander McQueen, £22. It stays open until 10pm on Friday 12 February for Late at Tate Britain. [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-90s).
