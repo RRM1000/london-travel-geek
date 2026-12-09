@@ -3,7 +3,7 @@ title: "Thames River Cruises in London: Which to Book and What They Cost"
 seoTitle: "Thames River Cruises London 2026: Prices & Routes"
 description: "Every kind of Thames cruise compared on price, piers and commentary. Westminster to Greenwich from £14.62 online, a £9 City Cruises day pass, lunch from £43, dinner from £99, speedboats from £59.95 and the seasonal boat to Kew and Hampton Court."
 publishedAt: 2026-06-15
-updatedAt: 2026-11-15
+updatedAt: 2026-12-09
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -189,7 +189,7 @@ Going one way by boat and back by train makes the day workable: [Kew Gardens](/a
 - **Thames River Sightseeing:** 21:00 to 00:30 from Westminster, moored near Big Ben for the fireworks, £172 a head for adults and children. **Fully booked**; places may free up in December.
 - **City Cruises Celestial:** from Tower Pier, family-friendly, £390 adult, £345 for ages 5 to 17.
 - **City Cruises Gala Dinner:** from Tower Pier, 18 and over, £629.
-- **Thames Rockets:** 90 minutes on a 12-seat open speedboat, £449.
+- **Thames Rockets:** 90 minutes on a 12-seat open speedboat. **Sold out** for 31 December 2026.
 
 Party boats and the rest of the night are in our [New Year's Eve in London guide](/articles/new-years-eve-london/).
 

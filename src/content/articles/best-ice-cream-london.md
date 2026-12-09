@@ -5,7 +5,7 @@ description: "London's best gelaterias, the Clapham queue that stretches to the 
 heroImage: "../../assets/articles/best-ice-cream-london/covent-garden-ice-cream-van.jpg"
 heroImageAlt: "A traditional ice cream van painted cream and pink parked beside a red telephone box on the cobbles at Covent Garden, its menu board covered in cones and lollies"
 publishedAt: 2026-08-25
-updatedAt: 2026-12-01
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-15
 sites: [london]
@@ -126,6 +126,8 @@ Open noon to 10pm in winter (mid October to mid March), with a **winter break fr
 **Order the Buontalenti.** Cream, milk, sugar and eggs, nothing else, named after the Renaissance architect credited with inventing gelato.
 
 A Florentine company that started in 1932, it now has twelve shops in London.
+
+**The Covent Garden shop, on Mercer Walk, opens at 1pm Monday to Friday, noon on Saturday and 12.30pm on Sunday, and stays open until 10pm on Fridays and Saturdays (8pm other days).**
 
 ![Badiani tubs of gelato with branded wafer discs, the pale cream Buontalenti in the centre of the group](../../assets/articles/best-ice-cream-london/badiani.jpg)
 

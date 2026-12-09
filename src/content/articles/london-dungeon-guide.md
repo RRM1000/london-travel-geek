@@ -194,7 +194,7 @@ The tour is only in English, with no audio guides; much of the show is in the jo
 | Saturdays 9, 16 and 23 January | 10:00–16:00 |
 | Saturday 30 January | 10:00–17:00 |
 
-*Hours as of 7 December 2026, from [the London Dungeon's opening hours page](https://www.thedungeons.com/london/plan-your-visit/before-you-visit/opening-hours/). It has your date.*
+*Hours from [the London Dungeon's opening hours page](https://www.thedungeons.com/london/plan-your-visit/before-you-visit/opening-hours/). It has your date.*
 
 The Dungeon admits no one after its published closing time. Your ticket time is when you may enter the building and join the queue for a tour, not when the tour starts, and you will not be let in before it. If you miss the 15-minute window, staff will try to fit you in, but on busy days they may not manage it.
 

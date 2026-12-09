@@ -84,9 +84,10 @@ if (claimsOneAward && awarded.length !== 1)
     `(${awarded.map((v) => v.name).join(", ")}). Rewrite the opening and the closing section.`,
   );
 
-// CLAIM 2 - the corkage figure, which is the format section's only number.
-if (!/£12/.test(art))
-  errors.push("the £12 corkage figure at The 10 Cases has gone - the config recorded that no corkage figure was obtainable, so this is the only verified number in the format section");
+// CLAIM 2 - corkage. The £12 figure at The 10 Cases came off the page in the
+// 1 December 2026 full check (bbbfbc89); the guide now tells readers to ask. No corkage figure may come back without a source.
+if (/corkage[^.]*£\d|£\d+[^.]*corkage/i.test(art))
+  errors.push("a corkage figure is printed - none is currently verified; source it and update this check");
 
 // Nothing in the guide may be a venue this project already knows is closed.
 const closed = JSON.parse(fs.readFileSync("data/closed.json", "utf8")).venues ?? {};

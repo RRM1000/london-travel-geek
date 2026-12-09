@@ -134,10 +134,10 @@ for (const r of rows) {
 
 // ---- dated facts: Kew's numbers must stay internally consistent -----------
 const kewPeak = body.match(/£25 online, £28 at the gate/);
-const kewOff = body.match(/£17 online from 1 November/);
+const kewOff = body.match(/off-peak pricing, £17 online or £20 at the gate, applies from 1 November 2026/);
 if (!kewPeak) errors.push("Kew peak price sentence not found or reworded");
 if (!kewOff) errors.push("Kew off-peak price sentence not found or reworded");
-const kewHoursCut = body.match(/10am–6pm, last entry 5pm, through 24 October, then \*\*10am–4pm, last entry 3pm, from the 25th\.\*\*/);
+const kewHoursCut = body.match(/from 12 November 2026 to 3 January 2027 the Gardens are open 10am to 3\.15pm, last entry 2\.30pm/);
 if (!kewHoursCut) errors.push("Kew's clocks-change hours sentence not found or reworded - this is the article's central dated claim");
 
 if (/PENDING|TODO|XXX/.test(body)) errors.push("the article still carries a placeholder marker");

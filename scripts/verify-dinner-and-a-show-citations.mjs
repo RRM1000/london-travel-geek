@@ -102,9 +102,9 @@ if (/no award body/i.test(art) && awarded.length)
 
 // CLAIM 2 - the most-cited venue named in the Short Version.
 const top = [...venues].sort((a, b) => b.sourceCount - a.sourceCount);
-// The Short Version reads "**The Blues Kitchen** is named by more of the
-// sources than anything else" - the bold name sits directly before the claim.
-const mc = art.match(/\*\*([^*]+)\*\*\s+is named by more of the sources than anything else/);
+// The Short Version is a bulleted list whose "**The most cited:**" line names
+// the venue in bold straight after the label.
+const mc = art.match(/\*\*The most cited:\*\*\s+\*\*([^*]+)\*\*/);
 if (!mc) errors.push("the Short Version no longer names the most-cited venue in the expected form");
 else {
   const rec = evByNorm[resolve(mc[1])];

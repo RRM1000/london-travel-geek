@@ -192,7 +192,9 @@ Regent Street curves from Piccadilly Circus to Oxford Circus in one continuous s
 
 Flower sellers line a Victorian street, with more than 60 independent shops, cafés and galleries in the terraces behind. The market runs **every Sunday, 8am to about 3pm**, according to the street's own site. Arrive at 8am for the best stock and room to move, or after 2pm when sellers cut prices. Between 10am and 1pm the street is too crowded to carry a plant.
 
-Do not bring a pushchair. The shops open late on four Wednesdays before Christmas, 5pm to 9pm, with mulled wine: 25 November and 2, 9 and 16 December 2026. Our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/) names the shops and cafés; see also the [markets guide](/articles/best-london-markets/) and [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
+The shops open late on the Wednesdays before Christmas, 5pm to 9pm, with mulled wine; the last two of 2026 are 9 and 16 December. {until=2026-12-16}
+
+Do not bring a pushchair. Our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/) names the shops and cafés; see also the [markets guide](/articles/best-london-markets/) and [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/).
 
 ---
 

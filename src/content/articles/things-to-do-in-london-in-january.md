@@ -5,7 +5,7 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-04
+updatedAt: 2026-12-09
 reviewBy: 2027-01-02
 sites: [london]
 canonicalSite: london
@@ -43,7 +43,7 @@ New Year's Day opens with the Parade, and Winter Wonderland and the Christmas tr
 | Mon 4 Jan | RMT Tube strike from noon | — |
 | Tue 5 Jan | Official London Theatre's New Year Sale launches | Offers vary |
 | Wed 6 Jan | RMT Tube strike from noon | — |
-| Sat 9 Jan | FA Cup third round | Ticketed |
+| Sat 9 Jan | FA Cup third round, including Chelsea v Man Utd, 8 to 11 January | Ticketed |
 | Sun 10 Jan | Masters snooker begins; last day of Somerset House's rink | Ticketed |
 | Tue 12 Jan | MimeLondon opens at the Barbican | Ticketed |
 | Wed 13 Jan | Last night of the Royal Ballet's Nutcracker | Ticketed |
@@ -205,11 +205,11 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 
 ### FA Cup third round — Saturday 9 January
 
-The third round proper is the weekend of **Saturday 9 January**, when the Premier League clubs enter. The ties are set by the draw once the second round, on 5 December, has been played.
+The third round proper is the weekend of **Saturday 9 January**, with ties spread from Friday 8 to Monday 11 January, and the Premier League clubs enter. [The draw](https://www.thefa.com/news/2026/dec/07/emirates-fa-cup-third-round-proper-2026-27-draw-made-20260712) gives London six home ties: **Chelsea v Manchester United**, Fulham v Brighton, Brentford v Hull City, Charlton v Rotherham, Leyton Orient v Chesterfield and Barnet v York City. Arsenal, Spurs, Crystal Palace, West Ham, Millwall and QPR are all away. The exact days and kick-offs follow once the broadcasters choose their games.
 
 ### Premier League in London
 
-These are the home games of London's six Premier League clubs, with the League's listed kick-offs; broadcasters move some of them.
+These are the home games of London's six Premier League clubs, with the kick-offs after the broadcasters' picks for January; Brentford v Man Utd has moved to Monday 1 February at 8pm.
 
 | Date | London home games |
 | --- | --- |
@@ -217,9 +217,13 @@ These are the home games of London's six Premier League clubs, with the League's
 | Sun 3 Jan, 2pm | Chelsea v Newcastle |
 | Tue 5 Jan, 7.30pm | Arsenal v Brentford |
 | Wed 6 Jan, 7.30pm | Crystal Palace v Chelsea; Fulham v Spurs |
-| Sat 16 Jan, 3pm | Brentford v Brighton; Chelsea v Sunderland; Spurs v Leeds |
-| Sat 23 Jan, 3pm | Arsenal v Newcastle; Crystal Palace v Spurs; Fulham v Aston Villa |
-| Sat 30 Jan, 3pm | Brentford v Man Utd; Chelsea v Nott'm Forest; Spurs v Sunderland |
+| Sat 16 Jan, 3pm | Chelsea v Sunderland |
+| Sun 17 Jan, 4.30pm | Spurs v Leeds |
+| Mon 18 Jan, 8pm | Brentford v Brighton |
+| Sat 23 Jan | Fulham v Aston Villa, 3pm; Arsenal v Newcastle, 5.30pm |
+| Sun 24 Jan, 2pm | Crystal Palace v Spurs |
+| Sat 30 Jan, 5.30pm | Chelsea v Nott'm Forest |
+| Sun 31 Jan, 2pm | Spurs v Sunderland |
 
 The route to a ticket is in our [Premier League tickets guide](/articles/premier-league-tickets-london/).
 
@@ -229,10 +233,12 @@ The route to a ticket is in our [Premier League tickets guide](/articles/premier
 
 **Network Rail's engineering runs through the first weekend of the year.**
 
-- **London Paddington:** major work at Dolphin Junction near Slough changes services to Heathrow, the West of England, South Wales and the Thames Valley from 27 December to Sunday 3 January.
-- **Liverpool Street to Shenfield:** no Greater Anglia trains run, and Elizabeth line services are affected, from 27 December to Sunday 3 January.
+- **London Paddington:** major work at Dolphin Junction near Slough changes services to Heathrow, the West of England, South Wales and the Thames Valley from 27 December to Sunday 3 January. From 1 to 3 January there is no Elizabeth line west of West Drayton; for Heathrow, take the Piccadilly line.
+- **Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Stratford and Romford, from 27 December to Sunday 3 January.
 - **London Charing Cross:** engineering work affects trains on 27 and 28 December and from 1 to 3 January.
 - **Redhill:** engineering work affects trains through the town from 20 December to 3 January.
+
+TfL also closes the **Waterloo & City line** from 31 December to 3 January, and runs **no Piccadilly line between Rayners Lane and Uxbridge** until 3 January; use the Metropolitan.
 
 National Rail's [Christmas and New Year page](https://www.nationalrail.co.uk/travel-information/christmas/) lists every route and its [engineering works calendar](https://www.nationalrail.co.uk/engineering-works/) shows the rest of the month. Our [London Underground guide](/articles/how-to-use-the-london-underground/) covers the lines.
 

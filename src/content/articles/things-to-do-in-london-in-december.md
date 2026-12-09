@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-12-04
+updatedAt: 2026-12-09
 reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
@@ -18,17 +18,17 @@ tags: [things to do, London events, December, Christmas, seasonal, London experi
 draft: false
 faq:
   - q: "What is on in London in December 2026?"
-    a: "The Trafalgar Square Christmas tree is lit on Thursday 3 December, the same night the Royal Ballet's Nutcracker opens at Covent Garden. The London Palladium's Cinderella panto starts on 5 December, the PDC World Darts Championship runs at Alexandra Palace from 11 December to 3 January, and Carols at the Royal Albert Hall run from 19 to 24 December. Christmas Day shuts most of the city, Boxing Day has Premier League football at Fulham and Spurs, and the Mayor's New Year's Eve fireworks are on Thursday 31 December."
+    a: "The Trafalgar Square Christmas tree has been lit since Thursday 3 December, the Royal Ballet's Nutcracker runs at Covent Garden to 13 January and the London Palladium's Cinderella panto to 10 January. The PDC World Darts Championship runs at Alexandra Palace from 11 December to 3 January, and Carols at the Royal Albert Hall run from 19 to 24 December. Christmas Day shuts most of the city, Boxing Day has Premier League football at Fulham and Spurs, and the Mayor's New Year's Eve fireworks are on Thursday 31 December."
   - q: "Can you still get tickets for the Bayeux Tapestry in December 2026?"
-    a: "No. Every ticket from 10 September 2026 to 31 March 2027 has sold out, and the next release is in 2027. The British Museum is also closed on 24, 25 and 26 December. A free evening event, Bayeux Late, is on Friday 4 December."
+    a: "No. Every ticket from 10 September 2026 to 31 March 2027 has sold out, and the next release is in 2027. The British Museum is also closed on 24, 25 and 26 December."
   - q: "When is the Trafalgar Square Christmas tree lit in 2026?"
     a: "Thursday 3 December. Carol groups sing beneath it on most evenings until Christmas, with no ticket."
   - q: "Are the Tube, buses and trains running on Christmas Day and Boxing Day in London?"
-    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 London Paddington is closed from Christmas Day, with Great Western Railway trains unable to use it until Monday 4 January. Tube drivers also strike for 24 hours from noon on Thursday 17 and Saturday 19 December."
+    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 London Paddington is closed from Christmas Day, with Great Western Railway trains unable to use it until Monday 4 January. Tube drivers also strike for 24 hours from noon on Thursday 17 and Saturday 19 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
   - q: "What is closed in London on Christmas Day 2026?"
     a: "The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December, and the National Gallery is also closed on 1 January. Hyde Park Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace shut on Christmas Day only. St Paul's holds a Choral Eucharist at 11am and a Festal Evensong at 3pm, both free."
   - q: "Which Premier League games are in London on Boxing Day 2026?"
-    a: "Saturday 26 December has Fulham v Brighton at Craven Cottage and Spurs v Bournemouth at the Tottenham Hotspur Stadium, both listed for 3pm. Crystal Palace v Arsenal at Selhurst Park follows on Sunday 27th at 7pm. The kick-off times are the Premier League's listed slots, and broadcasters move some games."
+    a: "Saturday 26 December has Fulham v Brighton at Craven Cottage and Spurs v Bournemouth at the Tottenham Hotspur Stadium, both at 3pm. Crystal Palace v Arsenal at Selhurst Park follows on Sunday 27th at 7pm."
   - q: "How do you get into the carol services at St Paul's Cathedral and Westminster Abbey?"
     a: "St Paul's carol services on 19, 23 and 24 December are free with a ticket allocated by ballot; the Advent, Midnight and Christmas Day services need no ticket. Westminster Abbey released free tickets for its Advent and Christmas services on Monday 16 and Wednesday 18 November, and its Christmas concert on Saturday 19 December is £16 to £51 plus a booking fee."
   - q: "When does it get dark in London in December?"
@@ -37,23 +37,19 @@ faq:
 
 The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and carols fill the run to Christmas Eve. Christmas Day closes most of the city, and the football and the darts carry the days to New Year's Eve. The sun sets before 4pm all month.
 
-> 💡 **The Short Version:** **The Trafalgar Square tree is lit on Thursday 3 December**, the night the Royal Ballet's **Nutcracker** opens. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace from **11 December**. **Christmas Day has no TfL service**, **London Paddington is closed from Christmas Day**, with the Elizabeth line and Heathrow Express back on New Year's Eve and Great Western trains on 4 January, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the second and final batch of **New Year's Eve fireworks** tickets went on sale at **12 noon on Friday 20 November**.
+> 💡 **The Short Version:** **The Trafalgar Square tree is lit**, with carols beneath it most evenings, and the Royal Ballet's **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace from **11 December**, and Tube drivers strike from noon on **17 and 19 December**. **Christmas Day has no TfL service**, **London Paddington is closed from Christmas Day**, with the Elizabeth line and Heathrow Express back on New Year's Eve and Great Western trains on 4 January, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the final batch of **New Year's Eve fireworks** tickets is on sale.
 
 | Date | What | Cost |
 | --- | --- | --- |
-| Tue 1 Dec | Matthew Bourne's Cinderella opens at Sadler's Wells | Ticketed |
-| Wed 2 Dec | Spurs v Fulham, Chelsea v Crystal Palace and Brentford v Arsenal, 8pm | Ticketed |
-| Thu 3 Dec | Trafalgar Square tree lit; Royal Ballet's Nutcracker opens; Kew adults-only evening | Tree free |
-| Fri 4 Dec | Bayeux Late at the British Museum; Hampton Court Festive Fayre starts | Late free |
-| Sat 5 Dec | Regent Street traffic-free, events 2pm to 9pm (Festive Mile); Spurs v Arsenal; London Palladium panto opens; England Women v Ukraine at Wembley, 5.30pm | Street free; rest ticketed |
-| Wed 9 Dec | Alexandra Palace Festive Skate opens | Ticketed |
-| Thu 10 Dec | Carols by Candlelight at the Tower; A Celebration of Christmas at St Paul's | £30; paid |
-| Fri 11 Dec | PDC World Darts begins at Alexandra Palace | Ticketed |
-| Sat 19 Dec | Carols at the Royal Albert Hall begin; Christmas with the Choir of Westminster Abbey, 7pm | Ticketed |
-| Mon 21 Dec | Shortest day: sunrise 8.01am, sunset 3.55pm | — |
-| Thu 24 Dec | Last Carols at the Royal Albert Hall; Midnight Eucharist at St Paul's, 11pm | Ticketed; free |
-| Fri 25 Dec | Peter Pan Cup swim, Serpentine, 9am; no TfL service | Club members race |
-| Sat 26 Dec | Fulham v Brighton and Spurs v Bournemouth, 3pm | Ticketed |
+| Wed 9 Dec | Alexandra Palace Festive Skate opens | Ticketed {until=2026-12-09} |
+| Thu 10 Dec | Carols by Candlelight at the Tower; A Celebration of Christmas at St Paul's | £30; paid {until=2026-12-10} |
+| Fri 11 Dec | PDC World Darts begins at Alexandra Palace | Ticketed {until=2026-12-11} |
+| Thu 17 Dec | RMT Tube strike from noon, and again from noon on Sat 19 Dec | — {until=2026-12-20} |
+| Sat 19 Dec | Carols at the Royal Albert Hall begin; Christmas with the Choir of Westminster Abbey, 7pm | Ticketed {until=2026-12-19} |
+| Mon 21 Dec | Shortest day: sunrise 8.01am, sunset 3.55pm | — {until=2026-12-21} |
+| Thu 24 Dec | Last Carols at the Royal Albert Hall; Midnight Eucharist at St Paul's, 11pm | Ticketed; free {until=2026-12-24} |
+| Fri 25 Dec | Peter Pan Cup swim, Serpentine, 9am; no TfL service | Club members race {until=2026-12-25} |
+| Sat 26 Dec | Fulham v Brighton and Spurs v Bournemouth, 3pm | Ticketed {until=2026-12-26} |
 | Thu 31 Dec | Mayor's New Year's Eve fireworks, 8pm to 12.30am | £20 to £55 |
 
 <div data-big-events="2026-12"></div>
@@ -64,7 +60,7 @@ The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and car
 
 **You cannot buy a ticket for a December visit.** Every ticket from 10 September 2026 to 31 March 2027 is gone, and the next release is in 2027. Tickets are on the [British Museum's Bayeux Tapestry page](https://www.britishmuseum.org/exhibitions/bayeux-tapestry). The room is open Sunday to Wednesday 10am to 6pm and Thursday to Saturday 10am to 9pm.
 
-**Bayeux Late is free on Friday 4 December**: an evening of digital art and technology inspired by the artistry of 1066, on the [museum's events page](https://www.britishmuseum.org/events/bayeux-late-reimagining-bayeux-tapestry). The museum is closed on 24, 25 and 26 December. Tickets, prices and the route through Room 30 are in our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/), and the rest of the museum is in our [British Museum guide](/articles/british-museum-guide/).
+The museum is closed on 24, 25 and 26 December. Tickets, prices and the route through Room 30 are in our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/), and the rest of the museum is in our [British Museum guide](/articles/british-museum-guide/).
 
 ## The tree, the carols and the churches
 
@@ -76,11 +72,11 @@ For the church services and which of them are ticketed, see our [carol services 
 
 ### Carols at the Royal Albert Hall — 19 to 24 December
 
-**The Hall runs 15 carol performances over six days.** Saturday 19th and Sunday 20th have 3pm and 7.30pm concerts, Monday 21st to Wednesday 23rd add an 11am one, and Thursday 24th has 11am and 3pm. A relaxed Friendship Matinee is at 11am on Sunday 20th. The audience sings. Tickets are on the [Hall's carols page](https://www.royalalberthall.com/tickets/events/2026/carols-at-the-royal-albert-hall). Earlier in the month the Hall has Sir John Rutter's Christmas Celebration on Friday 4th, Christmas with the Royal Choral Society on Monday 7th and Jamie Cullum on the 10th and 11th.
+**The Hall runs 15 carol performances over six days.** Saturday 19th and Sunday 20th have 3pm and 7.30pm concerts, Monday 21st to Wednesday 23rd add an 11am one, and Thursday 24th has 11am and 3pm. A relaxed Friendship Matinee is at 11am on Sunday 20th. The audience sings. Tickets are on the [Hall's carols page](https://www.royalalberthall.com/tickets/events/2026/carols-at-the-royal-albert-hall). Before the carols, Jamie Cullum plays the Hall on the 10th and 11th.
 
 ### St Paul's Cathedral
 
-**Most services are free and need no ticket; the carol services that fill are balloted.** The ticketed events are Handel's Messiah on Wednesday 2nd (6.30pm to 9pm; **£35** under the dome, **£20** in the nave) and A Celebration of Christmas on Thursday 10th (6.30pm to 8pm; nave seats **£30**). **Family Carols on Saturday 19th (11am) and the 4pm Christmas Carol Services on Wednesday 23rd and Thursday 24th are free but need a ticket, allocated by ballot** (details on the page below), and any tickets not claimed are released to the public.
+**Most services are free and need no ticket; the carol services that fill are balloted.** The ticketed event is A Celebration of Christmas on Thursday 10th (6.30pm to 8pm; nave seats **£30**). **Family Carols on Saturday 19th (11am) and the 4pm Christmas Carol Services on Wednesday 23rd and Thursday 24th are free but need a ticket, allocated by ballot** (details on the page below), and any tickets not claimed are released to the public.
 
 Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5pm), the Blessing of the Crib with the lighting of the Christmas trees on Sunday 20th (3pm), the **Midnight Eucharist** on Thursday 24th (11pm), and on Christmas Day the Choral Eucharist at 11am and Festal Evensong at 3pm. Doors open an hour before, queues form outside, seating is unreserved, there is no cloakroom and bags over 450 x 300 x 250mm are not allowed. Details are on [St Paul's Christmas page](https://www.stpauls.co.uk/christmas).
 
@@ -102,9 +98,9 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 
 ### Light trails
 
-- **Christmas at Kew**, to 3 January. A ticketed 3km trail through the gardens, with timed entry and last entry between 7pm and 8pm (up to an hour earlier on Christmas Eve). **Adults-only evenings are on 3 and 9 December.** It is closed on Christmas Day. [Kew's page](https://www.kew.org/kew-gardens/whats-on/christmas) has dates; our [Kew guide](/articles/kew-gardens-guide/) covers the daytime gardens.
+- **Christmas at Kew**, to 3 January. A ticketed 3km trail through the gardens, with timed entry and last entry between 7pm and 8pm (up to an hour earlier on Christmas Eve). It is closed on Christmas Day. [Kew's page](https://www.kew.org/kew-gardens/whats-on/christmas) has dates; our [Kew guide](/articles/kew-gardens-guide/) covers the daytime gardens.
 - **Chelsea Winter Village & Illuminations**, at the Royal Hospital Chelsea, 25 November to Monday 28 December, closed on Christmas Day. Gates are open from 4.30pm and the trail closes at 10pm; adults from £18. [chelseawintervillage.com](https://www.chelseawintervillage.com/).
-- **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. The **Festive Fayre** has more than 100 artisan producers on 4 to 6 and 11 to 13 December, 10am to 5pm. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
+- **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. The **Festive Fayre** has more than 100 artisan producers on 11 to 13 December, 10am to 5pm. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
 - **Victoria's Countryside Christmas** at Kensington Palace, 25 November to 3 January, is included in palace admission; the palace is closed Mondays, Tuesdays and 24–26 December. See our [Kensington Palace guide](/articles/kensington-palace-guide/).
 - **The Shard's Advent lights**, free from the street. From 1 to 24 December, the top 20 storeys show a new animated design each evening, every 15 minutes from 4pm, and the festive animations run on to 5 January. London Bridge station is at its foot.
 - **Aldgate in Winter**, Friday 11 December, 12.30pm to 7.30pm, free. A lantern parade, the Christmas tree switch-on in Aldgate Square, live music on an outdoor stage and lantern-making workshops. [Aldgate Connect](https://aldgateconnect.london/aldgateinwinterfestival/)
@@ -141,7 +137,7 @@ The Conservatory is open to visitors on listed dates from 13 November to 3 Janua
 
 **Christmas films on a roof**: JOIA at Battersea Power Station shows one every night to 24 December after dinner, and Kitchen at Holmes in Marylebone runs Thursday to Sunday to 20 December with a cheese fondue, in two-person huts. Both are from £75 a head; the dates are in our [outdoor cinema guide](/articles/outdoor-cinema-london/).
 
-**Matthew Bourne's Cinderella opens at Sadler's Wells on 1 December**, set in the Blitz. **Cirque Alice**, an acrobatic Alice in Wonderland, is at the Royal Festival Hall from 12 December to 3 January. **Christmas Carol Goes Wrong** opens at Wyndham's Theatre on 18 December. **Dune: Part Three** is in IMAX 70mm at the Science Museum until 3 February 2027, with tickets at [£18 to £23](https://www.sciencemuseum.org.uk/see-and-do/dune-part-three); the film is in UK cinemas from 18 December. Our [Christmas shows guide](/articles/christmas-shows-london/) lists the rest with prices, running times and age guidance, and the [London theatre guide](/articles/london-theatre-guide/) covers everything that isn't Christmas.
+**Matthew Bourne's Cinderella**, set in the Blitz, is at Sadler's Wells to 17 January. **Cirque Alice**, an acrobatic Alice in Wonderland, is at the Royal Festival Hall from 12 December to 3 January. **Christmas Carol Goes Wrong** opens at Wyndham's Theatre on 18 December. **Dune: Part Three** is in IMAX 70mm at the Science Museum until 3 February 2027, with tickets at [£18 to £23](https://www.sciencemuseum.org.uk/see-and-do/dune-part-three); the film is in UK cinemas from 18 December. Our [Christmas shows guide](/articles/christmas-shows-london/) lists the rest with prices, running times and age guidance, and the [London theatre guide](/articles/london-theatre-guide/) covers everything that isn't Christmas.
 
 <div data-stay-strip></div>
 
@@ -170,14 +166,15 @@ These open in November and run into the new year or spring.
 
 ### Premier League over Christmas
 
-Six London clubs are in the Premier League in 2026-27: Arsenal, Brentford, Chelsea, Crystal Palace, Fulham and Spurs. These are the home games, with the Premier League's listed kick-offs; broadcasters move some of them.
+Six London clubs are in the Premier League in 2026-27: Arsenal, Brentford, Chelsea, Crystal Palace, Fulham and Spurs. These are the home games, with the kick-offs after the broadcasters' picks.
 
 | Date | London home games |
 | --- | --- |
-| Wed 2 Dec, 8pm | Spurs v Fulham; Chelsea v Crystal Palace; Brentford v Arsenal |
-| Sat 5 Dec, 3pm | Spurs v Arsenal; Chelsea v Liverpool; Brentford v Man City |
-| Sat 12 Dec, 3pm | Arsenal v Bournemouth; Crystal Palace v Man Utd; Fulham v Brentford |
-| Sat 19 Dec, 3pm | Arsenal v Man Utd; Brentford v Newcastle; Chelsea v Aston Villa |
+| Sat 12 Dec, 3pm | Fulham v Brentford {until=2026-12-12} |
+| Sun 13 Dec | Arsenal v Bournemouth, 2pm; Crystal Palace v Man Utd, 7pm {until=2026-12-13} |
+| Sat 19 Dec, 12.30pm | Brentford v Newcastle {until=2026-12-19} |
+| Sun 20 Dec, 4.30pm | Arsenal v Man Utd {until=2026-12-20} |
+| Mon 21 Dec, 8pm | Chelsea v Aston Villa {until=2026-12-21} |
 | **Sat 26 Dec, 3pm** | **Fulham v Brighton (Craven Cottage); Spurs v Bournemouth (Tottenham Hotspur Stadium)** |
 | Sun 27 Dec, 7pm | Crystal Palace v Arsenal |
 | Tue 29 Dec, 7.30pm | Spurs v Brighton |
@@ -199,7 +196,12 @@ The Serpentine Swimming Club's Christmas morning handicap is a 100-yard swim in 
 
 ### Transport
 
-**TfL runs no service on most of its network on Christmas Day.** Its plan for 24 December to 3 January is at [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel).
+**TfL runs no service on most of its network on Christmas Day.** Its plan for 24 December to 3 January is at [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel):
+
+- **Christmas Eve:** services start to reduce from 6pm and most finish early; buses start to reduce from 11.30pm, with no night buses.
+- **Christmas Day:** only taxis, private hire, Santander Cycles, coaches and a few buses run by other operators.
+- **Boxing Day:** the Tube runs a reduced service, but the Elizabeth line and four Overground lines do not run at all, and there is no Night Tube. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/#getting-there-on-boxing-day) lists every closure that day.
+- **Black cabs** add £4 to every fare from 8pm on 24 December to 6am on 27 December, and again from 8pm on 31 December to 6am on 2 January.
 
 **National Rail runs almost nothing in England on Christmas Day and Boxing Day**, and Network Rail uses the days after for engineering:
 
@@ -218,13 +220,11 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 
 ## New Year's Eve
 
-**The Mayor's fireworks on Thursday 31 December run 8pm to 12.30am, and tickets were released through Ticketmaster in two batches**: the first at noon on Friday 23 October, **the second and final one at 12 noon on Friday 20 November** ([City Hall](https://www.london.gov.uk/events/london-new-years-eve-2026)). Category A (Blue, Pink and White areas) is £55, or £35 with a London postcode; Category B (Red, Green and Orange) is £40, or £20. You can buy up to four tickets. Winter Wonderland is open on New Year's Eve until 10pm. Viewing areas, free viewpoints, getting home and the 1 January Parade are in our [New Year's Eve guide](/articles/new-years-eve-london/).
+**The Mayor's fireworks on Thursday 31 December run 8pm to 12.30am, and the final batch of tickets is on sale through Ticketmaster** ([City Hall](https://www.london.gov.uk/events/london-new-years-eve-2026)); Ticketmaster's face-value resale opened on 7 December. Category A (Blue, Pink and White areas) is £55, or £35 with a London postcode; Category B (Red, Green and Orange) is £40, or £20. You can buy up to four tickets. Winter Wonderland is open on New Year's Eve until 10pm. Viewing areas, free viewpoints, getting home and the 1 January Parade are in our [New Year's Eve guide](/articles/new-years-eve-london/).
 
 ## Practical: December in London
 
 **Winter rooftops.** The Fire Garden on the Ham Yard Hotel roof runs to 23 December, with a fire pit and a £19 ticket, and The Berkeley's roof has Alpine cabins for up to six. Our [rooftop bars guide](/articles/best-rooftop-bars-london/) has the rest that are open in winter 2026–27.
-
-**A beer festival.** Pig's Ear fills the Round Chapel in Clapton from **1 to 5 December**: free for CAMRA members, £5 for everyone else (£2 on the Saturday), with over 200 cask and keykeg beers. The dates for 2027's festivals are in our [London beer festivals guide](/articles/london-beer-festivals-2027/).
 
 **Weather.** The Met Office's Heathrow average for the month (1991 to 2020) is a daily high of **8.8C** and a low of **3.1C**, with **57.0mm of rain**, **7.2 air-frost days** and **53 hours of sunshine**, the least of any month. December has more days of frost than any other month. Our [London in the rain guide](/articles/london-in-the-rain/) has the indoor fallbacks.
 

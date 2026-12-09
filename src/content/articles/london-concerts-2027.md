@@ -97,7 +97,7 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 26 Mar | **Sub Focus** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/sub-focus): on sale |
 | 28 Mar | **Ice Nine Kills** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ice-nine-kills): on sale |
 | 31 Mar and 1 Apr | **ATEEZ**, Zero to All world tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ateez-2027): on sale from 10am, Friday 11 December 2026 |
-| 31 Mar | **BABYMONSTER**, CHOOM world tour | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/babymonster): on sale from Wednesday 9 December 2026 |
+| 31 Mar | **BABYMONSTER**, CHOOM world tour | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/babymonster): on sale |
 
 ### April
 

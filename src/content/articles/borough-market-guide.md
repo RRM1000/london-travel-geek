@@ -3,8 +3,8 @@ title: "Borough Market Guide: The Stalls to Queue For, Opening Days and How to F
 seoTitle: "Borough Market guide: best stalls, hours and Mondays"
 description: "Borough Market explained: Borough Market Kitchen, Three Crown Square and the Green Market, the stalls to queue for and what to order, which days they trade, Mondays, December 2026 hours, toilets and quiet times."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
-reviewBy: 2027-01-02
+updatedAt: 2026-12-09
+reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -31,7 +31,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** Borough Market, beside London Bridge station, is **free to enter** and open **Tuesday to Sunday** (closed on Mondays, except through December 2026). The hot food is in **Borough Market Kitchen**, at the west end; the produce traders fill **Three Crown Square** and the **Green Market**. Queue first for **[Kappacasein](#kappacasein)**'s cheese toastie, the stall named by more sources than any other in London, which **trades only Thursday to Saturday**, then **[JUMA](#juma)**'s Iraqi kubba. Come **before noon, ideally on a Thursday or Friday**; Saturday afternoon is the market's peak.
+> 💡 **The Short Version:** Borough Market, beside London Bridge station, is **free to enter** and open **Tuesday to Sunday** (closed on Mondays, except through December 2026). The hot food is in **Borough Market Kitchen**, at the west end; the produce traders fill **Three Crown Square** and the **Green Market**. Queue first for **[Kappacasein](#kappacasein)**'s cheese toastie, named by six sources, more than any other market stall in London, which **trades only Thursday to Saturday**, then **[JUMA](#juma)**'s Iraqi kubba. Come **before noon, ideally on a Thursday or Friday**; Saturday afternoon is the market's peak.
 
 To eat round it with a guide instead, our [Borough Market food tours guide](/articles/borough-market-tours/) compares every tour with prices and ratings. For the streets around it, from Southwark Cathedral to Shakespeare's Bankside, see our [South Bank area guide](/articles/south-bank-area-guide/#borough-and-southwark).
 
@@ -69,7 +69,7 @@ The street-food section, with counters round communal tables. Most stalls here t
 
 *Borough Market Kitchen · Tuesday to Sunday · named by five sources · [Borough Market listing](https://boroughmarket.org.uk/traders/kubba/)*
 
-Iraqi cooking from chef Philip Juma, built round **kubba**: dumplings of spiced meat in a rice or bulgur shell, fried or braised. There is also fattoush, a mixed grill and vegan specials such as bamia, an okra stew. Everything is halal. It is the second most-named market stall in London after Kappacasein.
+Iraqi cooking from chef Philip Juma, built round **kubba**: handmade stuffed dumplings, fried or braised, in several shapes and fillings. There is also fattoush, and vegan specials such as bamia, an okra stew. Everything is halal. It is the second most-named market stall in London after Kappacasein.
 
 #### The Black Pig
 
@@ -137,7 +137,7 @@ Cypriot street food made with kid goat and rose veal. The order is the **kid goa
 
 #### Bread Ahead
 
-*Cathedral Street and Three Crown Square · Tuesday to Sunday · named by four sources · [Borough Market listing](https://boroughmarket.org.uk/traders/bread-ahead/)*
+*Cathedral Street and Three Crown Square · Tuesday to Sunday · named by four sources · [Borough Market listing](https://boroughmarket.org.uk/traders/bread-ahead-bakery-school/)*
 
 The **doughnuts**, from a dedicated doughnut stall in front of the glass-fronted bakery on Cathedral Street: crème brûlée (£4.75 in June 2026) or salted caramel with honeycomb. A second stall is in Three Crown Square. Open Tuesday to Saturday 9am to 5pm and Sunday 10am to 4pm.
 
@@ -149,7 +149,7 @@ A butcher's counter whose **sausage roll** (£7 in June 2026) is the thing to ea
 
 #### Furness Fish Markets
 
-*Three Crown Square · Tuesday to Sunday · [Borough Market listing](https://boroughmarket.org.uk/traders/furness-fish-market/)*
+*Three Crown Square · Tuesday to Sunday · [Borough Market listing](https://boroughmarket.org.uk/traders/furness-fish-markets/)*
 
 A family-run fishmonger best known for **potted shrimps** from Morecambe Bay, boiled with spices and sealed in butter, with day-boat fish and oysters on ice at the front of the stall. Open Tuesday to Saturday 9am to 5pm and Sunday to 4pm.
 
@@ -238,7 +238,7 @@ The market's [festive opening page](https://boroughmarket.org.uk/events/bank-hol
 
 ## If you would rather have a guide
 
-A three-hour food tour pays for a guide, the market's history and a meal's worth of tastings. The most reviewed is Secret Food Tours' Borough Market and London Bridge walk, with six British dishes, a drink and a dessert, rated 4.8 from 625 reviews on GetYourGuide. Our [Borough Market food tours guide](/articles/borough-market-tours/) compares it with the rest, including the market's own official tours.
+A three-hour food tour pays for a guide, the market's history and a meal's worth of tastings. The most reviewed is Secret Food Tours' Borough Market and London Bridge walk, with six British dishes, a drink and a dessert, rated 4.8 from more than 600 reviews on GetYourGuide. Our [Borough Market food tours guide](/articles/borough-market-tours/) compares it with the rest, including the market's own official tours.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="67794" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

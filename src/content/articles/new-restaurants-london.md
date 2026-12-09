@@ -14,7 +14,7 @@ heroImage: "../../assets/articles/new-restaurants-london/old-compton-street-soho
 heroImageAlt: "Diners at pavement tables under the flower-covered blue awnings of Old Compton Brasserie on Old Compton Street in Soho, early evening"
 faq:
   - q: "What are the new restaurants in London for December 2026?"
-    a: "Din Tai Fung opens its King's Cross dumpling restaurant in December 2026, Homer Lobster brings its Paris lobster rolls to Soho the same month, Caravan opened at the Southbank Centre on 3 December and Big Has opens Liman, a Turkish Cypriot grill, on Green Lanes in December. Santo Cielo's Holborn sandwich shop opens on 8 December and The Hero's Return pub at Battersea Power Station on 16 December."
+    a: "Din Tai Fung opens its King's Cross dumpling restaurant in December 2026, Homer Lobster brings its Paris lobster rolls to Soho the same month, Caravan opened at the Southbank Centre on 3 December and Big Has opens Liman, a Turkish Cypriot grill, on Green Lanes in December. Santo Cielo's Holborn sandwich shop opened on 8 December and The Hero's Return pub at Battersea Power Station on 16 December."
   - q: "Which new London restaurants opened in November 2026?"
     a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
@@ -215,9 +215,9 @@ Hasan Semay, the YouTuber and BBC judge known as Big Has, opens a Turkish Cyprio
 
 ### Santo Cielo, Holborn
 
-*Holborn · Unit 2, Sicilian Avenue, WC1A 2QD · Holborn · opens Tuesday 8 December 2026 · [website](https://santocielo.co.uk/)*
+*Holborn · Unit 2, Sicilian Avenue, WC1A 2QD · Holborn · opened Tuesday 8 December 2026 · [website](https://santocielo.co.uk/)*
 
-The Exmouth Market sandwich shop opens a second counter, with the bread baked behind it. The sandwiches are made on schiacciata, a flat Tuscan bread softer than focaccia: the Santo Special has prosciutto crudo, burrata, basil pesto, truffle honey and pecorino, and the Pronto Pistachio mortadella, stracciatella and pistachio pesto ([Hot Dinners](https://www.hot-dinners.com/2026111815534/Gastroblog/Latest-news/santo-cielo-italian-sandwiches-holborn-london-opening)). Hot Dinners expects queues on opening day; joining the waitlist on Santo Cielo's site gets a welcome gift that day.
+The Exmouth Market sandwich shop has opened a second counter, with the bread baked behind it. The sandwiches are made on schiacciata, a flat Tuscan bread softer than focaccia: the Santo Special has prosciutto crudo, burrata, basil pesto, truffle honey and pecorino, and the Pronto Pistachio mortadella, stracciatella and pistachio pesto ([Hot Dinners](https://www.hot-dinners.com/2026111815534/Gastroblog/Latest-news/santo-cielo-italian-sandwiches-holborn-london-opening)).
 
 ### The Hero's Return, Battersea Power Station
 

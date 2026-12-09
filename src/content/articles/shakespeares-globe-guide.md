@@ -34,14 +34,14 @@ faq:
   - q: "How long does the Globe tour take?"
     a: "About an hour and a half: 50 minutes with a guide in the theatre plus self-guided time in the exhibition. Add about 30 minutes for the Golden Hinde if you book the combined ticket."
   - q: "Is the Globe open in winter?"
-    a: "Yes. Tours run daily from 8 December 2026 to 31 January 2027 except 25 and 26 December. The open-air Globe Theatre has the musical Pinocchio until 3 January 2027, and the indoor, candlelit Sam Wanamaker Playhouse has Julius Caesar, The Animals Come to the Table and, from 15 January, The Seagull."
+    a: "Yes. Tours run daily to 31 January 2027 except 25 and 26 December. The open-air Globe Theatre has the musical Pinocchio until 3 January 2027, and the indoor, candlelit Sam Wanamaker Playhouse has Julius Caesar, The Animals Come to the Table and, from 15 January, The Seagull."
   - q: "What happens at the Globe if it rains?"
     a: "Tours and performances go ahead in all weather because the Globe Theatre has no roof over the yard. Umbrellas are not allowed inside; rain ponchos are sold outside the entrances and blankets and cushions can be hired. The Sam Wanamaker Playhouse is indoors."
 ---
 
 > 💡 **The Short Version:**
 > - **What it is:** a reconstruction of Shakespeare's 1599 open-air playhouse, opened on Bankside in 1997, 1,570 capacity with 700 standing in the yard. The site also has the Sam Wanamaker Playhouse, an indoor theatre lit by candles.
-> - **The tour:** **£28 for an adult and £14 for under-16s, plus £3 per order** (7 December 2026). [Book the Globe Theatre Guided Tour on the Globe's site](https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/).
+> - **The tour:** **£28 for an adult and £14 for under-16s, plus £3 per order**. [Book the Globe Theatre Guided Tour on the Globe's site](https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/).
 > - **Allow 90 minutes:** 50 minutes with a guide inside the theatre, then the exhibition at your own pace.
 > - **A play:** standing in the yard is **£5 or £10**; gallery seats run from £29 to about £90. In winter 2026–27 the Globe Theatre has the musical *Pinocchio* until 3 January 2027, and the Playhouse has *Julius Caesar* and two new productions.
 > - **What decides a visit:** you cannot walk in. The theatres open only for tours and performances, so book a slot. On days with a matinee, tours stop around lunchtime.
@@ -141,12 +141,12 @@ The theatres open only at tour and performance times. The rest of the site keeps
 
 | What | Open |
 | :--- | :--- |
-| **Guided tours** | Daily from 8 December 2026 to 31 January 2027, except 25 and 26 December |
+| **Guided tours** | Daily to 31 January 2027, except 25 and 26 December |
 | **Box office** | Monday to Friday 11am–6pm, Saturday 10am–6pm, Sunday 10am–5pm |
 | **Shop** (New Globe Walk) | Daily 10am–5pm |
 | **Swan bar and restaurant** | Monday to Saturday 12pm–8.45pm, Sunday 11.30am–8.45pm |
 
-*Hours as of 7 December 2026, from [the Globe's opening hours page](https://www.shakespearesglobe.com/visit/opening-hours/) and tour calendar.*
+*Hours from [the Globe's opening hours page](https://www.shakespearesglobe.com/visit/opening-hours/) and tour calendar.*
 
 > ⚠️ **On matinee days, tours stop at lunchtime.** On Saturday 12 December 2026, with a *Pinocchio* matinee, tour slots ran from 10am to 12.30pm. On a weekday in January with no matinee, such as 12 January 2027, they ran every half hour from 9.30am to 4.30pm. Check the date on the tour page before you plan the day around it.
 

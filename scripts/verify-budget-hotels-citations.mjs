@@ -165,7 +165,7 @@ for (const m of nightRows) {
   check(`${m[1]} further out`, m[4], money(median(on("outer"))));
 }
 
-const sunday = body.match(/It was the cheapest of the five nights at (\d+) of the (\d+) hotels, and at the same hotel the October Saturday, six days later, cost a median (\d+)% more\. At (\d+) hotels it cost double or more\./);
+const sunday = body.match(/It was the cheapest of the five nights at (\d+) of the (\d+) hotels, and the October Saturday, six days later, cost a median (\d+)% more at the same hotel\. At (\d+) hotels it cost double or more\./);
 if (!sunday) errors.push("the Sunday finding was not found or was reworded");
 else {
   const cheapestSunday = withVerdict.filter((p) => {

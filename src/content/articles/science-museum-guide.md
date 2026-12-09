@@ -4,7 +4,7 @@ seoTitle: "Science Museum London 2026: Tickets, Hours, What to See"
 description: "How to visit the Science Museum: the free timed ticket, Wonderlab, Power Up and IMAX prices, opening hours and Christmas closures, the galleries worth the walk, Lates, food, lockers and step-free access."
 publishedAt: 2026-11-15
 updatedAt: 2026-12-04
-reviewBy: 2026-12-09
+reviewBy: 2026-12-14
 sites:
   - london
 canonicalSite: london
@@ -68,7 +68,7 @@ Day-pass prices fall if you book at least a day ahead, and the earliest and late
 
 **Opening hours:** daily 10:00 to 18:00, last entry 17:15. Galleries begin closing 30 minutes before the museum does, so a 16:00 arrival gives you about an hour. The museum is closed on 24, 25 and 26 December and keeps the same hours in school holidays.
 
-**Short closures to know about:** Wonderlab closes at 16:00 on Tuesday 8 December 2026 and is shut from Monday 11 to Friday 15 January 2027. Information Age opens at 11:00 on Sunday 13 December 2026 and Saturday 27 February 2027. The museum is building new galleries, so expect some noise and a few diverted routes.
+**Short closures to know about:** Wonderlab is shut from Monday 11 to Friday 15 January 2027. Information Age opens at 11:00 on Sunday 13 December 2026 and Saturday 27 February 2027. The museum is building new galleries, so expect some noise and a few diverted routes.
 
 For a guided audio route with timed entry, <a href="https://www.getyourguide.com/activity/-t1535577?partner_id=WWP7I0R&amp;cmp=science-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells one</a>. Check live availability below:
 

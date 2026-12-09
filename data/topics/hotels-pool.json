@@ -322,6 +322,16 @@
       "operatorUrl": "https://www.mandarinoriental.com/en/london/hyde-park/wellness/fitness"
     },
     {
+      "name": "Raffles London at The OWO",
+      "evidenceKey": "Raffles London at the OWO",
+      "group": "spa",
+      "area": "Westminster",
+      "postcode": "SW1A 2BX",
+      "station": "Embankment",
+      "pool": "20m indoor pool and vitality pool in the Guerlain Spa, 6.30am-9pm weekdays and 8am-8pm weekends; family swim for hotel guests 8-10am and 4-6pm",
+      "link": "hotel:raffles-london-owo"
+    },
+    {
       "name": "Pan Pacific London",
       "evidenceKey": "pan pacific london",
       "group": "spa",

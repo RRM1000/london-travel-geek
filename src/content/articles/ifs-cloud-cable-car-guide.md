@@ -144,7 +144,7 @@ Next to the Greenwich Peninsula terminal, the London Cable Car Experience is a f
 | 31 December | 09:00–22:30 |
 | 1 January 2027 | 09:00–21:00 |
 
-From 2 January 2027 the usual hours apply. *Hours from [TfL's London Cable Car opening hours page](https://tfl.gov.uk/help-with-travel/ways-to-travel/cable-car-location-opening-hours), 7 December 2026.*
+From 2 January 2027 the usual hours apply. *Hours from [TfL's London Cable Car opening hours page](https://tfl.gov.uk/help-with-travel/ways-to-travel/cable-car-location-opening-hours).*
 
 > ⚠️ **It closes before most O2 shows end.** The cable car is a way to arrive for a concert, not to get home: on most nights it shuts at 21:00. Our [O2 travel guide](/articles/the-o2-travel-guide/) has the routes back.
 

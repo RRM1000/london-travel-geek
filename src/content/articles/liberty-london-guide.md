@@ -75,7 +75,7 @@ For the streets around it, see our [Soho guide](/articles/soho-area-guide/). The
 | Thursday 31 December | 10am–8pm |
 | Friday 1 January 2027 | 11am–8pm |
 
-*From [Liberty's opening hours page](https://www.libertylondon.com/uk/department/our-store/directions-and-opening-hours/), 7 December 2026.*
+*From [Liberty's opening hours page](https://www.libertylondon.com/uk/department/our-store/directions-and-opening-hours/).*
 
 Anything bought from 1 November 2026 can be returned until **31 January 2027**.
 
@@ -189,7 +189,7 @@ The streets around the store are lit too: Carnaby Street is a minute away throug
 
 ## The sales
 
-Liberty ran Black Friday offers of up to 30% off, with up to 20% off beauty, and its reductions are listed on its [sale page](https://www.libertylondon.com/uk/sale/). On Boxing Day the store opens 10am to 8pm. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours across London that day, and the [Black Friday guide](/articles/black-friday-london/) covers the November offers.
+Liberty ran Black Friday offers of up to 30% off, with up to 20% off beauty. On Boxing Day the store opens 10am to 8pm. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours across London that day, and the [Black Friday guide](/articles/black-friday-london/) covers the November offers.
 
 ---
 

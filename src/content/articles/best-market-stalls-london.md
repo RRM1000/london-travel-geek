@@ -97,7 +97,7 @@ Oysters shucked to order: rocks, natives and cherrystone clams, picked from the 
 
 ### Bread Ahead
 
-*£ · Cathedral Street and Three Crown Square · Tuesday to Sunday · Cited by 4 sources · [Borough Market listing](https://boroughmarket.org.uk/traders/bread-ahead/)*
+*£ · Cathedral Street and Three Crown Square · Tuesday to Sunday · Cited by 4 sources · [Borough Market listing](https://boroughmarket.org.uk/traders/bread-ahead-bakery-school/)*
 
 ![A Bread Ahead doughnut topped with a shard of honeycomb on a blue plate](../../assets/articles/best-market-stalls-london/bread-ahead.jpg)
 

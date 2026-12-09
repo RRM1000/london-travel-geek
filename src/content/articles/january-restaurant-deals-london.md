@@ -5,7 +5,7 @@ description: "Where to eat and drink for less in London in January 2027: set lun
 heroImage: "../../assets/articles/january-restaurant-deals-london/the-gate.jpg"
 heroImageAlt: "Three crisp-fried golden cubes on a bed of quinoa with a green herb sauce and micro leaves, on a long white plate at The Gate"
 publishedAt: 2026-11-24
-updatedAt: 2026-12-04
+updatedAt: 2026-12-09
 reviewBy: 2027-01-02
 sites: [london]
 canonicalSite: london
@@ -27,7 +27,7 @@ London's standing restaurant offers run through January: set lunches, weekday di
 
 > 💡 **The Short Version:** The **set lunches** keep running through January, from **£12.50 for a pizza and a soft drink at Franco Manca** to **£16 for two courses at Manzi's**. **The Waterway** in Little Venice gives **15% off food Tuesday to Friday** and **2-4-1 mains on Sunday evenings** with its free Winter Club card, which works again from 1 January after its December break. **Mildreds** pours a **free carafe of house wine** with its sharing menu Monday to Wednesday from 5pm. For **Dry January**, **The Lucky Saint** is a Marylebone pub run by an alcohol-free brewer, and **Purezza** sells **two alcohol-free spritzes for £14** on weekdays until 7pm. For **Veganuary**, **Mildreds**, **Purezza** and **Temple of Seitan** are vegan every day of the year. **The West End New Year Sale launches on Tuesday 5 January** with dining deals alongside the theatre seats.
 
-*Offers as at 4 December 2026.*
+*Offers as at 9 December 2026.*
 
 > 🧭 **Plan the rest of January:** [Things to do in London in January](/articles/things-to-do-in-london-in-january/) · [London deals this month](/articles/london-deals-this-month/) (theatre, museums and trains) · [Food deals by day of the week](/articles/food-deals-london/)
 
@@ -67,7 +67,7 @@ A restaurant and bar on the canal at Little Venice. **Sign up for the free [Wint
 
 *££ · Latin American chain · from £39.95*
 
-The festive brunch ends on 30 December, and the **classic bottomless brunch, from £39.95, is bookable from 1 January 2027**: a brunch dish and two hours of unlimited cocktails, mocktails, beer and fizz ([Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)). The mocktails count as the drinks, so a Dry January table pays the same price as everyone else. For a cheaper weekday meal, its [£10 meal deal](https://www.iguanas.co.uk/offers) is a main course with a soft drink or a mocktail. More packages are compared on our [bottomless brunch page](/articles/bottomless-brunch-london/).
+The festive brunch ends on 30 December, and the **classic bottomless brunch, from £39.95, is bookable from 1 January 2027**: a brunch dish and two hours of unlimited cocktails, mocktails, beer and fizz ([Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)). The mocktails count as the drinks, so a Dry January table pays the same price as everyone else. For a cheaper weekday meal, its [£10 meal deal](https://www.iguanas.co.uk/offers) is a main course with a soft drink or a mocktail, Monday to Friday until 5pm. More packages are compared on our [bottomless brunch page](/articles/bottomless-brunch-london/).
 
 ### The West End New Year Sale
 
@@ -87,7 +87,7 @@ The festive brunch ends on 30 December, and the **classic bottomless brunch, fro
 
 Three chains put their mocktails into a 2-for-1 cocktail offer:
 
-- **[Slug & Lettuce](https://www.slugandlettuce.co.uk/offers/2-for-1-cocktails)**: 2-for-1 on cocktails and mocktails every day, **when you order two of the same drink**. Its bottomless brunch has an alcohol-free version.
+- **[Slug & Lettuce](https://www.slugandlettuce.co.uk/offers/2-for-1-cocktails)**: 2-for-1 on cocktails and mocktails every day, **when you order two of the same drink** (on Mondays and Tuesdays you can mix them). Its bottomless brunch has an alcohol-free version.
 - **[TGI Fridays](https://www.tgifridays.co.uk/)**: 2-for-1 cocktails and mocktails, all day.
 - **[Banana Tree](https://bananatree.co.uk/)**: 2-for-1 on cocktails, mocktails included, at its Southeast Asian restaurants.
 
@@ -127,7 +127,7 @@ Every 2-for-1 offer in London, with its branch and condition, is on our [2-for-1
 
 ### Cheap vegan options with a student card
 
-- **[Pizza Pilgrims](https://www.pizzapilgrims.co.uk/student-offer/)**: a Margherita or Nduja pizza, both also made vegan, for **£7.50**, dine-in with valid student ID.
+- **[Pizza Pilgrims](https://www.pizzapilgrims.co.uk/student-offer/)**: a Margherita or Nduja pizza, both also made vegan, for **£7.50**, dine-in with valid student ID, at the Euston and Shoreditch pizzerias in London.
 - **[Greggs](https://www.greggs.com/legals/promotions-and-offers)**: students get a free vegan sausage roll, among other choices, with a full Sandwich Deal.
 
 ## More ways to pay less

@@ -3,7 +3,7 @@ title: "Boxing Day Sales in London 2026: Opening Hours, the January Sales and Ge
 seoTitle: "Boxing Day Sales London 2026: Hours, Shops & Trains"
 description: "Boxing Day is Saturday 26 December 2026. Westfield and Bicester Village open at 8am, Selfridges at 9am, and John Lewis stays shut. The opening hours, the January sales, Bicester Village's Extraordinary Sale, and what runs on the Tube and trains that day."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-09
 reviewBy: 2026-12-27
 sites:
   - london
@@ -23,7 +23,7 @@ faq:
   - q: "When is Boxing Day 2026?"
     a: "Saturday 26 December 2026. Because it falls on a Saturday, the bank holiday moves to Monday 28 December, so most shops keep longer weekday hours that Monday too."
   - q: "What time do the shops open on Boxing Day in London?"
-    a: "Westfield London and Westfield Stratford City open at 8am and close at 10pm, as does Primark Marble Arch. Bicester Village opens at 8am, Selfridges and London Designer Outlet at 9am, and Liberty, Brent Cross and Battersea Power Station at 10am."
+    a: "Westfield London and Westfield Stratford City open at 8am and close at 10pm, as does Primark Marble Arch. Bicester Village opens at 8am, Selfridges and London Designer Outlet at 9am, and Liberty and Brent Cross at 10am."
   - q: "Is John Lewis open on Boxing Day?"
     a: "No. John Lewis on Oxford Street is closed on 25 and 26 December and on New Year's Day. It reopens on Sunday 27 December from 11.30am to 6pm, and runs 10am to 9pm on Monday 28 December."
   - q: "Does the Tube run on Boxing Day?"
@@ -44,7 +44,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 > 💡 **The Short Version:** **Boxing Day is Saturday 26 December 2026**, and the bank holiday moves to **Monday 28 December**. The earliest doors are **Westfield London, Westfield Stratford City and Bicester Village at 8am**, then **Selfridges at 9am**; **[John Lewis on Oxford Street is closed](#opening-hours-on-boxing-day-and-new-years-day)**. Many sales are already on: **[Bicester Village's Extraordinary Sale](#when-the-sales-start)** runs from 10 December to 17 January with up to 60% off. **[The Tube runs a Sunday service but the Elizabeth line does not run at all](#getting-there-on-boxing-day)**, and most National Rail trains are off, so a day out from outside London needs planning.
 
-*Hours, dates and offers as listed by the shops, TfL and the train operators on 7 December 2026.*
+*Hours, dates and offers as listed by the shops, TfL and the train operators on 9 December 2026.*
 
 > ⚠️ **No Elizabeth line, and almost no National Rail, on Saturday 26 December.** The Tube runs a Sunday timetable, but trains into London from most of England do not run at all. Chiltern runs a limited service from Marylebone to Wembley and Bicester Village. Details are [below](#getting-there-on-boxing-day).
 
@@ -68,7 +68,7 @@ Every place in the table is closed on Christmas Day.
 |---|---|---|---|---|
 | [Selfridges](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/) | 9am–5.30pm | **9am–10pm** | 11.30am–6pm | 10am–9pm |
 | [John Lewis, Oxford Street](https://www.johnlewis.com/our-shops/oxford-street) | 10am–6pm | **Closed** | 11.30am–6pm | Closed |
-| [Liberty](https://www.libertylondon.com/uk/sale/) | 9am–5pm | **10am–8pm** | 11.30am–6pm | 11am–8pm |
+| [Liberty](https://www.libertylondon.com/uk/information-hub) | 9am–5pm | **10am–8pm** | 11.30am–6pm | 11am–8pm |
 | [Westfield London](https://www.westfield.com/en/united-kingdom/london/news/christmas-and-new-year-opening-hours/139594) | 10am–6pm | **8am–10pm** | 12pm–6pm | 12pm–9pm |
 | [Westfield Stratford City](https://www.westfield.com/en/united-kingdom/stratfordcity/news/christmas-and-new-year-opening-hours/139595) | 10am–6pm | **8am–10pm** | 12pm–6pm | 12pm–9pm |
 | [Brent Cross](https://www.brentcross.co.uk/opening-hours) | 10am–6pm | **10am–8pm** | 11am–6pm | 12pm–6pm |
@@ -103,11 +103,11 @@ Every place in the table is closed on Christmas Day.
 
 ### Westfield London and Westfield Stratford City
 
-**Both open 8am to 10pm on Boxing Day**, the longest day of any London centre. **Westfield London** is at White City, on the Central line; the Central line is closed west of White City that day, but White City itself is served, and Wood Lane on the Hammersmith & City and Circle lines is open. **Westfield Stratford City** is next to Stratford station, served by the Jubilee and Central lines and the DLR on Boxing Day; the Elizabeth line and Overground there do not run.
+**Both open 8am to 10pm on Boxing Day**, the longest day of any London centre. **Westfield London** is at White City, on the Central line; the Central line is closed west of White City that day, but White City itself is served, and Wood Lane on the Hammersmith & City and Circle lines is open. The Overground to Shepherd's Bush does not run. **Westfield Stratford City** is next to Stratford station, served by the Jubilee and Central lines and the DLR on Boxing Day; the Elizabeth line and Overground there do not run.
 
 ### Battersea Power Station and Brent Cross
 
-**Battersea Power Station** opens 10am to 9pm on Boxing Day and 10am to 8pm on New Year's Day, with its own tube station on the Northern line. Our [Battersea Power Station guide](/articles/battersea-power-station-guide/) covers its shops, restaurants and the Chimney Lift. **Brent Cross**, in north-west London, opens 10am to 8pm.
+**Battersea Power Station** has its own tube station on the Northern line, and its shops set their own hours. Our [Battersea Power Station guide](/articles/battersea-power-station-guide/) covers its shops, restaurants and the Chimney Lift. **Brent Cross**, in north-west London, opens 10am to 8pm.
 
 ### Bicester Village and the outlets
 
@@ -120,18 +120,19 @@ Every place in the table is closed on Christmas Day.
 **The Tube, DLR and trams run on a revised Sunday timetable on 26 December, and buses run.** There is no Night Tube on Christmas Eve or Boxing Day. On 26 December ([TfL](https://tfl.gov.uk/christmas-travel)):
 
 - **No service at all:** the Elizabeth line, and the Liberty, Lioness, Weaver and Suffragette lines of the Overground.
-- **Part closed:** the Central line west of White City to Ealing Broadway and Northolt; the Mildmay line between Willesden Junction and Richmond; the Windrush line south of Surrey Quays and between Sydenham and Crystal Palace.
+- **Part closed:** the Central line west of White City to Ealing Broadway and Northolt; the Mildmay line between Willesden Junction and Richmond or Shepherd's Bush; the Windrush line south of Surrey Quays and between Sydenham and Crystal Palace; the Piccadilly line between Rayners Lane and Uxbridge; the District line between Earl's Court and Kensington Olympia.
+- **East London:** no Hammersmith & City line between Moorgate and Barking, no District line between East Ham and Barking, and no c2c trains, from 26 to 29 December.
 - **Closed 26 to 28 December:** the Waterloo & City line.
 
 **National Rail runs almost nothing in England on Boxing Day.** Its [Christmas page](https://www.nationalrail.co.uk/travel-information/christmas/) lists a limited service only from Chiltern, Merseyrail, London Overground, ScotRail, Southern and Stansted Express. Trains return on Sunday 27 December, but with major engineering work:
 
-- **London Paddington:** no Elizabeth line or trains to Reading and Heathrow from 27 to 30 December, and disruption to the west of England and South Wales until 3 January.
-- **London Liverpool Street to Shenfield:** no Greater Anglia trains from 27 December to 3 January.
+- **London Paddington:** no Elizabeth line, Heathrow Express or GWR trains between Paddington and Heathrow or Reading from 27 to 30 December (use the Piccadilly line for Heathrow), then no Elizabeth line west of West Drayton until 3 January, with disruption to the west of England and South Wales until then.
+- **London Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Stratford and Romford, from 27 December to 3 January.
 - **London Waterloo:** a reduced timetable on 27 and 28 December.
 
 Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the full Christmas rail closures, and the [transport guide](/articles/getting-around-london-transport-guide/) covers the usual routes.
 
-> ⚠️ **Tube drivers strike for 24 hours from noon on Thursday 17 December and from noon on Saturday 19 December, and again from noon on Monday 4 and Wednesday 6 January** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Each strike ends at noon the next day. Check TfL Go before you leave.
+> ⚠️ **Tube drivers strike for 24 hours from noon on Thursday 17 December and from noon on Saturday 19 December, and again from noon on Monday 4 and Wednesday 6 January** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Each strike ends at noon the next day. Check TfL Go before you leave. {until=2027-01-07}
 
 ## Tax-free shopping
 

@@ -299,7 +299,7 @@ The day decides between three options.
 
 ## Getting there and back
 
-**Start:** Hoxton (London Overground) is the closest station to Columbia Road, about five minutes; Bethnal Green (Central) and Old Street (Northern) are around fifteen. **Finish:** Liverpool Street (Elizabeth line, Central, Circle, Metropolitan, Hammersmith & City and rail) five minutes from Petticoat Lane, or Aldgate East (District, Hammersmith & City).
+**Start:** Hoxton (London Overground) is the closest station to Columbia Road, 7 to 10 minutes' walk; Bethnal Green (Central) and Old Street (Northern) are around fifteen. **Finish:** Liverpool Street (Elizabeth line, Central, Circle, Metropolitan, Hammersmith & City and rail) five minutes from Petticoat Lane, or Aldgate East (District, Hammersmith & City).
 
 **Shoreditch High Street (Overground)** is beside stop 3 and the way to join halfway if you skip Columbia Road.
 

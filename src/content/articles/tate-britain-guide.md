@@ -3,7 +3,7 @@ title: "Tate Britain: Free Entry, Exhibitions, Opening Hours and Where the Turne
 seoTitle: "Tate Britain London: Exhibitions, Hours & What to See"
 description: "How to visit Tate Britain: free entry with no booking, the Manton Entrance on Atterbury Street, The 90s and Bell and Grant exhibition prices, Sonia Boyce and Gainsborough in 2027, and the rooms for Ophelia and the Turners."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-09
 reviewBy: 2027-01-17
 sites:
   - london
@@ -36,7 +36,7 @@ faq:
 
 Tate Britain holds the national collection of British art from 1500 to the present, in the gallery on Millbank that Henry Tate, a sugar refiner, paid £80,000 towards and that opened in 1897. The collection rooms are arranged by date on the main floor, from Tudor portraits to the present, with Turner in a wing of his own.
 
-*Hours, prices and exhibition dates as of 8 December 2026.*
+*Hours, prices and exhibition dates as of 9 December 2026.*
 
 ---
 
@@ -94,7 +94,7 @@ The Clore Gallery is the Turner wing, entered from the main floor. Two of his be
 
 ### The Duveen Galleries commission
 
-The Duveen Galleries, the long sculpture halls through the middle of the building, were the first galleries in England built for sculpture. Tate commissions a contemporary artist to make a new work for the space. **Zineb Sedira: When Words Fall Silent, Cinema Speaks** is the 2026 commission, free, to **17 January 2027**: an installation built around a café and a cinema, drawing on Algerian family archives and film history.
+The Duveen Galleries, the long sculpture halls through the middle of the building, were the first galleries in England built for sculpture. Tate commissions a contemporary artist to make a new work for the space. **Zineb Sedira: When Words Fall Silent, Cinema Speaks** is the 2026 commission, free, to **17 January 2027**: an installation built around a café and a cinema, drawing on Algerian family archives and film history. {until=2027-01-17}
 
 Its closing night, **Café Alger**, is on **Saturday 16 January 2027, 18:30 to 21:00**, with a lecture-performance on Algerian film archives by Nabil Djedouani, a set by the DJ Cheb Mimo and a tasting of North African wines. It is free, with a ticket from the [event page](https://www.tate.org.uk/whats-on/tate-britain/zineb-sedira/cafe-alger). {until=2027-01-16}
 
@@ -108,17 +108,17 @@ An exhibition ticket covers that exhibition; the rest of the gallery stays free.
 
 | Exhibition | Dates | Adult | Concession | What it covers |
 | --- | --- | ---: | ---: | --- |
-| **[The 90s: Art and Fashion](https://www.tate.org.uk/whats-on/tate-britain/the-90s)** | to 14 Feb 2027 | £22 | £20 | Curated by Edward Enninful: photographs by Juergen Teller, David Sims and Corinne Day beside work by Steve McQueen, Damien Hirst and Sarah Lucas, and clothes by Vivienne Westwood, Alexander McQueen and John Galliano. Main floor. |
-| **[Vanessa Bell & Duncan Grant: Inside Bloomsbury](https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant)** | to 11 Apr 2027 | £20 | £19 | Over 300 works by the two Bloomsbury Group painters, from portraits to painted furniture, ceramics and textiles, with their studio moved from Charleston, their Sussex home, and rebuilt in the gallery. Lower floor. |
+| **[The 90s: Art and Fashion](https://www.tate.org.uk/whats-on/tate-britain/the-90s)** | to 14 Feb 2027 | £22 | £20 | Curated by Edward Enninful: photographs by Juergen Teller, David Sims and Corinne Day beside work by Steve McQueen, Damien Hirst and Sarah Lucas, and clothes by Vivienne Westwood, Alexander McQueen and John Galliano. Main floor. {until=2027-02-14} |
+| **[Vanessa Bell & Duncan Grant: Inside Bloomsbury](https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant)** | to 11 Apr 2027 | £20 | £19 | Over 300 works by the two Bloomsbury Group painters, from portraits to painted furniture, ceramics and textiles, with their studio moved from Charleston, their Sussex home, and rebuilt in the gallery. Lower floor. {until=2027-04-11} |
 
-- **The 90s** stays open until **21:00 on Fridays and Saturdays from 22 January 2027**, and until **22:00 on Friday 12 February 2027** for Late at Tate Britain. It contains strong language, references to drug use and flashing lights in one room.
+- **The 90s** stays open until **21:00 on Fridays and Saturdays from 22 January 2027**, and until **22:00 on Friday 12 February 2027** for Late at Tate Britain. It contains strong language, references to drug use and flashing lights in one room. {until=2027-02-14}
 - **Bell and Grant** has one room with sexually explicit content.
 - **Audio guides** for both are £5, added when you book and played on your own phone and headphones.
 - **Relaxed Hours**, a quieter session, run 10:00 to 11:00 on the third Wednesday of each month for The 90s and for Bell and Grant (the last for Bell and Grant on 17 March 2027).
 
 Two more exhibitions open in the first half of 2027:
 
-- **[Sonia Boyce](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce)**, 26 March to 22 August 2027: Tate's first survey of her forty-year career, including her early pastel drawings and the Devotional series. Boyce won the Golden Lion at the 2022 Venice Biennale. Tickets are on sale.
+- **[Sonia Boyce](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce)**, 26 March to 22 August 2027: Tate's first survey of her forty-year career, including her early pastel drawings and the Devotional series. Boyce won the Golden Lion at the 2022 Venice Biennale. Tickets are on sale at £18, or £17 for concessions.
 - **[Thomas Gainsborough](https://www.tate.org.uk/whats-on/tate-britain/thomas-gainsborough)**, 20 May to 10 October 2027: 120 paintings and drawings for the 300th anniversary of his birth, his first major survey in over 20 years.
 
 **David Hockney** follows from 7 October 2027 and **The Tudors** from 18 November 2027; our [London Exhibitions 2027](/articles/london-exhibitions-2027/) guide lists the year's shows across the city.

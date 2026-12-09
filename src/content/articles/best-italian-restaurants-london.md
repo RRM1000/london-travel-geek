@@ -5,7 +5,7 @@ description: "Not our opinion. Every restaurant here is ranked by how many indep
 heroImage: "../../assets/articles/best-italian-restaurants-london/bocca-di-lupo.jpg"
 heroImageAlt: "The frontage of Bocca di Lupo on Archer Street in Soho"
 publishedAt: 2026-08-30
-updatedAt: 2026-12-01
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-29
 sites: [london]
@@ -106,7 +106,9 @@ Three Italian restaurants in London hold a Michelin star in the 2026 guide.
 
 **Angela Hartnett's Mayfair dining room**, starred within four months of opening in 2008 and holding it since. British-Italian cooking from British produce, with **hand-made pasta** and a set-price menu.
 
-**Book ahead**, on Queen Street.
+The menu is priced by the number of courses, from **three for £95 to six for £155**; order the **hand-rolled gnocchi** or the **anolini in brodo**, small filled pasta in a beef and veal broth.
+
+**Book ahead** online, on Queen Street. Booking takes card details, and a fee may apply for a no-show or a cancellation within 48 hours.
 
 ![A slice of pink-cooked loin in red jus with pea puree, on a white plate with leaves and shaved onion](../../assets/articles/best-italian-restaurants-london/murano.jpg)
 *Murano's set-price menu.*
@@ -261,13 +263,17 @@ Open daily; Monday is dinner only and Sunday closes at 4pm.
 
 **A neighbourhood restaurant in the warehouse streets by Tower Bridge**, with a regularly changing menu of seasonal antipasti and pasta built on British produce. The wine list is drawn from small Italian producers.
 
-**Monday is dinner only and Sunday closes at 4pm.** A stone's throw from Tower Bridge.
+The menu changes every week and carries four fresh pastas, such as **fettuccine with fennel sausage and cavolo nero ragù** (£23 in December 2026) or **pumpkin and ricotta ravioli** with brown butter and sage.
+
+**Monday is dinner only and Sunday closes at 4pm. Book on OpenTable; at dinner, children must be over 16.** A stone's throw from Tower Bridge.
 
 ### Noci, Islington — pasta-led
 
 *££ · 4 min from Angel · Cited by 4 sources*
 
 **A pasta-led menu of fresh pasta and Italian wine**, in a dining room overlooking Islington Green.
+
+Order the **cacio e pepe** on paccheri or the **beef shin and Chianti ragù** with pappardelle.
 
 **It takes bookings.** Islington is the original; there are sites in Shoreditch, Battersea and Richmond. Islington has a pasta-and-wine deal at £20 from 5:30pm, Monday to Friday.
 
@@ -325,7 +331,7 @@ Five London restaurants from the same French-Italian group, each with its own th
 
 A wine bar at the **National Theatre** with a wraparound terrace, no theatre ticket required. It serves seasonal, Italian-ish sharing plates rather than a full menu, and the wine is natural and low-intervention.
 
-**The National Theatre bar books online.** Forza Wine also has sites in Soho and Peckham.
+**The National Theatre bar books online and opens Monday to Saturday, noon to midnight, with the kitchen serving until 10.30pm; it is closed on Sundays.** Forza Wine also has sites in Soho and Peckham.
 
 ![Two hands clinking cocktail glasses on a rooftop terrace at sunset, with the London skyline behind](../../assets/articles/best-italian-restaurants-london/forza-wine-golden-hour-terrace.jpg)
 *Forza Wine's terrace.*
@@ -335,6 +341,8 @@ A wine bar at the **National Theatre** with a wraparound terrace, no theatre tic
 *£££ · 3 min from Knightsbridge · Cited by 3 sources*
 
 **A Knightsbridge trattoria open since 1974**, a two-minute walk from Harrods and Harvey Nichols. The cooking is the classic Italian repertoire, and the sister restaurant Sale e Pepe Mare at The Langham cooks seafood.
+
+Order the **vitello alla Milanese**, a pan-fried 600g bone-in veal chop (£80), or the **bucatini cacio e pepe** (£23 as a starter); every pasta comes in starter and main portions. It is card only, and 15% service is added. The weekday lunch is **three courses for £38**, Monday to Friday from noon to 4pm, and the desserts come from a daily display.
 
 **Book online.** Pavilion Road.
 

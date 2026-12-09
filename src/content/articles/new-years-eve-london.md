@@ -3,8 +3,8 @@ title: "New Year's Eve in London: Fireworks Tickets, the Parade and Getting Home
 seoTitle: "New Year's Eve London 2026: Fireworks and Tickets"
 description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 were released in two batches, and the final batch is on sale through Ticketmaster. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
 publishedAt: 2026-09-04
-updatedAt: 2026-12-04
-reviewBy: 2027-01-02
+updatedAt: 2026-12-09
+reviewBy: 2026-12-18
 sites:
   - london
 canonicalSite: london
@@ -26,7 +26,7 @@ faq:
   - q: "Can you watch the London fireworks for free?"
     a: "No. The Royal Parks say there are no official viewing areas for the display in any Royal Park. In 2025 Primrose Hill was fenced and locked from 8pm on 30 December until 6am on 1 January, Greenwich Park's gates shut at about 6pm, and the east side of St James's Park closed at 5pm. Most 'free viewpoint' advice online predates those closures."
   - q: "How do you get tickets for the BBC New Year's Eve show 2026?"
-    a: "The Big NYE Party with Steps & Blue was recorded on 25 November 2026 at BBC Television Centre, with free audience tickets allocated by random draw through BBC Shows and Tours. The audience draw has closed, so the show is one to watch at home. It is shown on BBC One and iPlayer, hosted by Rylan and Michelle Visage."
+    a: "The Big NYE Party with Steps & Blue was recorded on 25 November 2026 at BBC Television Centre, with free audience tickets allocated by random draw through BBC Shows and Tours. The audience draw has closed, so the show is one to watch at home: BBC One and iPlayer from 11.30pm on 31 December, hosted by Rylan and Michelle Visage."
   - q: "Is public transport free on New Year's Eve in London?"
     a: "No. Free travel ended after 31 December 2019, when TfL last ran it from 23:45 to 04:30. In November 2021 TfL said the pandemic's effect on its finances meant it could not offer free travel on New Year's Eve, and it has not returned. You pay as normal — touch in and out with contactless or Oyster."
   - q: "Is the London New Year's Day Parade free to watch?"
@@ -37,7 +37,7 @@ faq:
 
 **London's New Year's Eve fireworks are ticketed, paid and fenced, and they sell out.** [City Hall's page for the 2026 display](https://www.london.gov.uk/events/london-new-years-eve-2026) confirms the fireworks return on Thursday 31 December, running 8pm to 12.30am. **The final batch of tickets is on sale.**
 
-> 💡 **The Short Version:** The fireworks are **not free and not open access** — six fenced viewing areas, tickets only, through Ticketmaster. **The final batch of tickets is on sale**. The 2026 prices are **£40 to £55**, with a **£20 discount** for London postcodes. There are **no free viewpoints in any Royal Park** — Primrose Hill is locked overnight. **Travel is not free**; that ended after 2019. The **London Parade on 1 January is confirmed, free to watch standing, 1pm to 4.30pm**.
+> 💡 **The Short Version:** The fireworks are **not free and not open access** — six fenced viewing areas, tickets only, through Ticketmaster. **The final batch of tickets is on sale**. The 2026 prices are **£40 to £55**, with a **£20 discount** for London postcodes. There are **no free viewpoints in any Royal Park** — Primrose Hill is locked overnight. **Travel is not free**; that ended after 2019, but most TfL services run all night and no Tube strike is called for 31 December. The **London Parade on 1 January is confirmed, free to watch standing, 1pm to 4.30pm**.
 
 ---
 
@@ -48,11 +48,12 @@ faq:
 | Mayor's Thames fireworks, 31 Dec 2026 | Confirmed by City Hall, 8pm to 12.30am. Tickets released in two batches; the final batch is on sale through Ticketmaster |
 | Fireworks tickets | £55 / £35 (Category A) and £40 / £20 (Category B); up to 4 per buyer; released in two batches, with the final batch on sale |
 | London Parade, 1 Jan 2027 | Confirmed. 1pm to 4.30pm, tickets on sale since 1 July 2026 |
-| TfL Christmas and New Year travel | Overview published for 24 December to 3 January: most services run through the night on New Year's Eve, with a fuller plan to follow |
+| TfL Christmas and New Year travel | Overview published for 24 December to 3 January: most services run through the night on New Year's Eve, with more detail to follow |
+| Tube strikes | None called for 31 December or 1 January. The next RMT walkouts start at midday on 4 and 6 January 2027 {until=2027-01-06} |
 | Royal Parks closures | In 2025 the notices went out on 23 September and 10 December; the closures that followed are in the table below |
-| BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; recorded 25 November |
-| Thames boat parties | On sale, from £240 per person for 31 December 2026; the Jewel of London's Silver VIP balcony and the Sapphire of London family cruise are sold out |
-| Hotel dinners | On sale, such as The Ritz's gala dinner at £1,500 a head |
+| BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; BBC One from 23:30 on 31 December |
+| Thames boat parties | On sale, from £240 per person for 31 December 2026; the Jewel of London's Silver VIP balcony, the Sapphire of London family cruise and Thames Rockets' speedboats are sold out |
+| Dinners and parties | On sale, such as The Ritz's gala dinner at £1,500 a head and Sky Garden's dinner-and-party packages from £465 |
 | Hyde Park Winter Wonderland | Confirmed. 19 November 2026 to 3 January 2027, open on 31 December until 10pm |
 
 ---
@@ -102,7 +103,7 @@ The **Orange area on Albert Embankment is the only accessible viewing area**. Ci
 
 Tickets come from **Ticketmaster and nowhere else**; a ticket from a secondary marketplace may be refused at the gate, especially given the photo-ID check on the lead booker.
 
-The only legitimate resale route is **Ticketmaster's Fan-to-Fan platform, at face value**, and it opens late: in 2025 on Monday 8 December, six weeks after tickets first went on sale.
+The only legitimate resale route is **Ticketmaster's Fan-to-Fan platform, at face value**. City Hall opened it at 10am on Monday 7 December 2026, so tickets returned by buyers who cannot go reappear there.
 
 **The Londoner discount is worth £20 a ticket**, applied at checkout against your card's billing address. Enter the postcode without spaces and in capitals, and be ready to prove it on the night; mismatched bookings have been cancelled without warning.
 
@@ -136,32 +137,33 @@ For a view of London rather than of the fireworks, our guide to the [best views 
 
 **The Big NYE Party with Steps & Blue** is BBC One's New Year's Eve show for 2026, also on iPlayer. [The BBC announced it on 16 November](https://www.bbc.co.uk/mediacentre/2026/steps-blue-new-years-eve-bbc/): Steps and Blue share the bill for the first time, hosted by Rylan and Michelle Visage, with a set built from their biggest hits, including Steps' "Tragedy" and Blue's "All Rise". It is a BBC Studios Music production for BBC One and iPlayer.
 
-It is not the fireworks. The audience recording took place on **25 November 2026 at BBC Television Centre in Shepherd's Bush**, with a standing audience, a New Year's Eve party dress code and free tickets by random draw through [BBC Shows and Tours](https://www.bbc.co.uk/showsandtours/shows/the-big-nye-party-25nov26). The programme goes out on BBC One and iPlayer for New Year's Eve.
+It is not the fireworks. The audience recording took place on **25 November 2026 at BBC Television Centre in Shepherd's Bush**, with free tickets by random draw through BBC Shows and Tours. [BBC One's schedule](https://www.bbc.co.uk/schedules/p00fzl6p/2026/12/31) has it in two parts on Thursday 31 December: **23:30 to midnight, then 00:15 to 00:45**. In between, BBC One shows the fireworks live from midnight to 00:15.
 
 ---
 
 ## Everything else happening that night
 
-The Ritz's black-tie gala dinner in the Ritz Restaurant on Thursday 31 December 2026 is [£1,500 per adult and £750 per child](https://www.theritzlondon.com/new-years-eve-ritz-restaurant/), or £975 per adult in its William Kent House. [The Londoner](https://www.thelondoner.com/festive-season/new-years-eve) on Leicester Square has dinner sittings at Whitcomb's and on its eighth-floor rooftop, where a table for the countdown carries a £450 minimum spend per guest.
+The Ritz's black-tie gala dinner in the Ritz Restaurant on Thursday 31 December 2026 is [£1,500 per adult and £750 per child](https://www.theritzlondon.com/christmas-at-the-ritz/new-years-eve/new-years-eve-ritz-restaurant/), or £975 per adult in its William Kent House. [The Londoner](https://www.thelondoner.com/festive-season/new-years-eve) on Leicester Square has dinner sittings at Whitcomb's and on its eighth-floor rooftop, where a table for the countdown carries a £450 minimum spend per guest.
+
+[Sky Garden](https://skygarden.london/whats-on/new-years-eve-2027/), the free glasshouse viewing floor at the top of 20 Fenchurch Street in the City, turns into a ticketed party on 31 December, with DJs, a live band and 360-degree views as the fireworks go up over the river. The dinner packages include the party: five courses at [Fenchurch](https://www.sevenrooms.com/experiences/fenchurch/new-years-eve-at-fenchurch-6169624586076160) on level 37 from £745 a head, or at [Darwin Brasserie](https://www.sevenrooms.com/experiences/darwinbrasserie/new-years-eve-at-darwin-brasserie-5152569166512128) on level 35 from £465. The bar-table package has sold out. Our [Sky Garden guide](/articles/sky-garden-guide/) covers ordinary visits.
 
 Boat parties on sale for 31 December 2026 (the sightseeing and dinner boats' New Year sailings are in our [Thames river cruises guide](/articles/thames-river-cruises-london/)):
 
 | Operator and vessel | Price per person | Boarding | Age |
 | --- | --- | --- | --- |
 | London Party Boats — Jewel of London | £240 standard | 20:15 at Bankside Pier, back by 01:30 | 21 and over |
-| London Party Boats — Pearl of London | £250 standard | 19:30 at Bankside Pier | 18 and over |
+| London Party Boats — Pearl of London | £250 standard | 19:30 at Bankside Pier, back by 01:00 | 18 and over |
 | London Party Boats — Emerald of London | £240, drinks only, no food | 21:15 at Festival Pier, back by 01:30 | Family, ages 5 and up |
-| Thames Rockets — open-top speedboat | £549 | 23:00 at Bankside Pier, back at 00:30 | 12 seats per boat |
 
-[London Party Boats](https://www.londonpartyboats.co.uk/events/new-year-s-eve-on-the-thames/230) tickets on the Jewel and Pearl include a welcome Prosecco, unlimited beer, wine, Prosecco by the glass and soft drinks, and a buffet; standard tickets are standing and the outdoor decks are unheated. The Emerald family cruise has no meal, only bar snacks to buy, so eat first. The Jewel of London's Silver VIP balcony package (£350 a head, sold in pairs) and the Sapphire of London family cruise are sold out. [Thames Rockets](https://www.thamesrockets.com/new-years-eve-2026/) is 90 minutes on a 12-seat open boat, out for midnight and back by half past, or £4,499 for a private charter.
+[London Party Boats](https://www.londonpartyboats.co.uk/tickets/new-year-s-eve-on-the-thames/230) tickets on the Jewel and Pearl include a welcome Prosecco, unlimited beer, wine, Prosecco by the glass and soft drinks, and a buffet; standard tickets are standing and the outdoor decks are unheated. The Emerald family cruise has no meal, only bar snacks to buy, so eat first. The Jewel of London's Silver VIP balcony package (£350 a head, sold in pairs) and the Sapphire of London family cruise are sold out; the Gold VIP balcony, with a window table, is £400 a head in pairs. [Thames Rockets](https://www.thamesrockets.com/new-years-eve-2026/)' 90-minute open speedboat trip for midnight has sold out.
 
-**If you do not want to spend £240 on a boat**, watch the display on BBC One, book an early dinner somewhere not doing a set menu (our [late-night eating guide](/articles/late-night-eating-london/) helps), or find a pub that has simply extended its licence rather than one selling a package. [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) is open on 31 December from 11am to 10pm; the £1 entry slots run Monday to Thursday in November only.
+**If you do not want to spend £240 on a boat**, watch the display on BBC One, book an early dinner somewhere not doing a set menu (our [late-night eating guide](/articles/late-night-eating-london/) helps), or find a pub that has simply extended its licence rather than one selling a package. [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) is open on 31 December from 11am to 10pm.
 
 For the run-up rather than the night itself — markets, lights, ice rinks and carols — see our guide to [Christmas in London](/articles/christmas-in-london/).
 
 ### A club night at Troxy
 
-**DnB Allstars NYE: London, Thursday 31 December 2026, doors 9pm, last entry 11pm, 18 and over.** A drum and bass night in the main room of Troxy in Limehouse, with a countdown to 2027. Tickets use fixed tier pricing: the cheapest tier goes on sale first and the next opens when it sells out. The limit is eight per person, and a VIP package adds queue jump and booths over the dancefloor. [Dates and tickets](https://troxy.co.uk/event/dnb-allstars-nye-london/).
+**DnB Allstars NYE: London, Thursday 31 December 2026, doors 9pm, last entry 11pm, runs to 4am, 18 and over.** A drum and bass night in the main room of Troxy in Limehouse, with a countdown to 2027. Tickets use fixed tier pricing: the cheapest tier goes on sale first and the next opens when it sells out. The limit is eight per person, and a VIP package adds queue jump and booths over the dancefloor. [Dates and tickets](https://troxy.co.uk/event/dnb-allstars-nye-london/).
 
 ### Shows on the night
 
@@ -198,20 +200,31 @@ For a free spot, follow the organisers' own advice. **Green Park and the Piccadi
 
 ## Transport: what runs, and what it costs
 
-[TfL's Christmas and New Year page](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel) covers 24 December 2026 to 3 January 2027 and says the vast majority of services will be open, with the full plan still to come. On New Year's Eve **most TfL services run through the night**, central London will be busy, and some stations may be closed or exit-only at short notice. **Christmas Day is the exception**: only taxis, private hire, Santander Cycles, coaches and some buses run by other operators are available.
+[TfL's Christmas and New Year page](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel) covers 24 December 2026 to 3 January 2027 and says the vast majority of services will be open, with more detail on New Year to follow. On New Year's Eve **most TfL services run through the night**, central London will be busy, and some stations may be closed or exit-only at short notice. **Christmas Day is the exception**: only taxis, private hire, Santander Cycles, coaches and some buses run by other operators are available.
 
 **Travel is not free.** Free travel from 23:45 to 04:30 last ran on **31 December 2019** and has not returned.
 
 | Thing | The position for 2026/27 |
 | --- | --- |
 | Free travel after midnight | £0 of it. Last offered on 31 December 2019 |
-| All-night services | TfL: most services run through the night on 31 December, apart from planned closures on the Central, District, Hammersmith & City, Elizabeth, Mildmay, Suffragette and Windrush lines over the festive period |
+| All-night services | TfL: most services run through the night on 31 December, with the planned closures listed below |
+| Strikes | None called for 31 December or 1 January. RMT Tube walkouts start at midday on 4 and 6 January 2027 {until=2027-01-06} |
 | Night Tube | Normally Friday and Saturday only, on 6 lines. 31 Dec 2026 is a Thursday |
 | Central London buses | Some on diversion because of road closures; contingency closures can start from 12:00 |
 | Vehicle access to the event area | Restricted from 14:00 on 31 Dec until about 06:00 on 1 Jan, per City Hall's 2026 notice |
+| Black cabs | £4 extra on every fare from 20:00 on 31 December to 06:00 on 2 January |
 | Congestion Charge | Not charged from 25 December 2026 to 1 January 2027 inclusive. The ULEZ is off on Christmas Day only |
 
 The Night Tube (Central, Jubilee, Northern, Piccadilly, Victoria and Windrush) runs on Friday and Saturday nights only, and **New Year's Eve 2026 is a Thursday**. TfL's overview says only that most services run all night, so check TfL Go on the day for your line.
+
+TfL's planned closures for the night of 31 December into 1 January:
+
+- **Elizabeth line:** no service between West Drayton and Reading (31 December to 2 January), or between Stratford and Romford (27 December to 3 January).
+- **Waterloo & City line:** closed from 31 December to 3 January.
+- **Windrush line:** no service between Surrey Quays and New Cross from 20:45 on 31 December to 10:30 on 1 January; use New Cross Gate.
+- **Metropolitan line:** no service between Baker Street and Aldgate from 02:00 to 09:00 on 1 January; use the Circle or Hammersmith & City.
+- **Piccadilly line:** no service between Rayners Lane and Uxbridge; use the Metropolitan.
+- **District line:** no service between Earl's Court and Kensington Olympia.
 
 Central stations near the river get closed at short notice when they fill up, so pick your exit station in advance, and **decide which side of the river you want to be on afterwards**: with five bridges shut you cannot change your mind at 00:20. Our guides to [getting around London](/articles/getting-around-london-transport-guide/) and [what transport costs](/articles/london-public-transport-costs-and-fares/) cover the fares side.
 

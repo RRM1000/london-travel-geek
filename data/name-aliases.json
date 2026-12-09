@@ -3,6 +3,7 @@
   "howToUse": "Key is the alias as a source wrote it, value is the canonical name - normally the name the Restaurants v2 row uses, so the evidence record matches the sheet. Matching is on the same loose normalisation build-evidence.mjs uses, so case, accents, 'The' and punctuation do not matter.",
   "whyNotJustLooserMatching": "The normaliser is deliberately dumb. Making it clever enough to see 'Crisp Pizza' and 'Crisp Pizza at The Marlborough' as one venue would also collapse Pizza Union and Pizza Pilgrims. An explicit list is checkable; a fuzzy rule is not.",
   "aliases": {
+    "Freej Swalieh": "Freej Swaileh",
     "805": "805 Restaurants",
     "Crisp Pizza": "Crisp Pizza at The Marlborough",
     "Crisp": "Crisp Pizza at The Marlborough",

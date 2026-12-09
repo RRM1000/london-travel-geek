@@ -89,10 +89,15 @@ if (norm(top[0].name) !== "portobelloroad" || top[1].sourceCount >= top[0].sourc
 const sc = (n) => lookup(n)?.byTopic[TOPIC].sourceCount;
 const lead = art.match(/named by more sources than any other street, (\d+)/);
 if (!lead || +lead[1] !== sc("Portobello Road")) errors.push(`Short Version: Portobello Road count should read ${sc("Portobello Road")}`);
-if (!art.includes(`**Carnaby Street** and **Neal's Yard** follow with ${sc("Carnaby Street")} each`) || sc("Carnaby Street") !== sc("Neal's Yard"))
-  errors.push(`Short Version: Carnaby Street and Neal's Yard should be level on ${sc("Carnaby Street")}/${sc("Neal's Yard")}`);
-if (!art.includes(`**Kynance Mews** and **Oxford Street** with ${sc("Kynance Mews")}`) || sc("Kynance Mews") !== sc("Oxford Street"))
-  errors.push(`Short Version: Kynance Mews and Oxford Street should be level on ${sc("Kynance Mews")}/${sc("Oxford Street")}`);
+// The Short Version is a bulleted list: each street's line carries its own "(N sources)".
+const svCount = (label) => {
+  const re = new RegExp(`\\*\\*${label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\*\\*[^\\n(]*\\((\\d+) sources\\)`);
+  const mm = art.match(re);
+  return mm ? +mm[1] : null;
+};
+for (const [label, name] of [["Carnaby Street", "Carnaby Street"], ["Neal's Yard", "Neal's Yard"], ["Kynance Mews", "Kynance Mews"], ["Oxford Street", "Oxford Street"]]) {
+  if (svCount(label) !== sc(name)) errors.push(`Short Version: ${name} should read (${sc(name)} sources), article has ${svCount(label)}`);
+}
 // Ordering of the ten: nothing outside the first section may beat the tenth.
 const tenth = sc("Columbia Road");
 const firstTen = new Set(["Portobello Road", "Carnaby Street", "Neal's Yard", "Kynance Mews", "Oxford Street", "Brick Lane", "Bond Street", "King's Road", "Regent Street", "Columbia Road"].map(norm));

@@ -76,7 +76,7 @@ For the street itself, the traffic-free stretch and the other big shops, see our
 | Thursday 31 December | 9am–8pm |
 | Friday 1 January 2027 | 10am–9pm |
 
-*December hours from [Selfridges' Christmas opening hours page](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/), 7 December 2026. New Year's Day from [Oxford Street's festive hours list](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/).*
+*December hours from [Selfridges' Christmas opening hours page](https://www.selfridges.com/GB/en/stores/christmas-opening-hours-london/). New Year's Day from [Oxford Street's festive hours list](https://www.oxfordstreet.co.uk/whats-happening/festive-opening-hours/).*
 
 Selfridges runs a **Quiet Hour every Wednesday from 10am to 11am**, with the music turned down or off and screens switched off where possible, for shoppers with autism, sensory sensitivities or anxiety.
 

@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/vibrant-japanese-sushi-bar-interi
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-09-09
-updatedAt: 2026-12-01
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -41,7 +41,7 @@ Japanese food in London splits by **format**, not by price. A seven-seat sushi c
 > - **Sushi and ramen:** each has its own guide: [the best sushi restaurants](/articles/best-sushi-restaurants-london/) and [the best ramen](/articles/best-ramen-london/).
 
 > 📊 **The evidence behind this guide.**
-> **12 sources carrying 163 citations** across **116 named restaurants**. **27 restaurants are named by two or more independent sources; 5 hold a Michelin star.**
+> **12 sources carrying 163 citations** across **113 named restaurants**. **28 restaurants are named by two or more independent sources; 5 hold a Michelin star.**
 > **Built on:** the Michelin Guide; The Infatuation, Time Out and Country & Town House; ramen, omakase and izakaya specialists.
 > *Evidence rebuilt 30 August 2026 · [How we rank →](/how-we-rank/)*
 

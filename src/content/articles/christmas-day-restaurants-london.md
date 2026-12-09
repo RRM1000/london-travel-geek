@@ -3,8 +3,8 @@ title: "Christmas Dinner in London: Where to Eat on Christmas Day"
 seoTitle: "Christmas Day Restaurants London 2026: What It Costs"
 description: "Almost nothing opens on 25 December, and no transport runs to get you there. What actually opens, what the price bands buy, and why booking is non-refundable."
 publishedAt: 2026-09-05
-updatedAt: 2026-11-19
-reviewBy: 2026-12-14
+updatedAt: 2026-12-09
+reviewBy: 2026-12-26
 sites:
   - london
 canonicalSite: london
@@ -23,7 +23,7 @@ faq:
   - q: "How much is Christmas dinner at a restaurant in London?"
     a: "Roughly £45 to £670 a head. Chains and pubs sit around £45 to £90, hotel dining rooms and rooftops around £110 to £180, and the grand hotels run from £275 upwards. The Ritz is the top of the market on 25 December 2026: lunch is £670 per adult and £365 per child, dinner £460 and £300."
   - q: "Does the Tube run on Christmas Day?"
-    a: "No. TfL runs no services at all on 25 December — no Tube, buses, Overground, DLR, Elizabeth line, trams or river boats. Santander Cycles, e-scooter hire, black cabs and private hire are the only ways to move, and taxi fares are far higher than usual. Book somewhere you can walk to."
+    a: "No. TfL runs no services on 25 December: no Tube, TfL buses, Overground, DLR, Elizabeth line, trams or river boats. Black cabs, private hire, Santander Cycles, e-scooter hire, coaches and a few bus routes run by other operators are what moves, and black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December. Book somewhere you can walk to."
   - q: "When should I book Christmas dinner in London?"
     a: "As early as you can. DesignMyNight's booking data puts the average Christmas Day reservation at about 59 days ahead, which for 2026 means 27 October, and the best-known rooms go earlier than that. The Ritz takes bookings a year out."
   - q: "Can you cancel a Christmas Day restaurant booking?"
@@ -38,7 +38,7 @@ Here is what actually opens, what each price band buys, and the two constraints 
 
 ## Book near where you are sleeping
 
-**TfL runs no services at all on 25 December**: no Tube, buses, Overground, DLR, Elizabeth line, trams or river boats. What moves is black cabs, private hire, Santander Cycles and rental e-scooters, and cab fares are well above normal, assuming you can get one.
+**TfL runs no services on 25 December**: no Tube, TfL buses, Overground, DLR, Elizabeth line, trams or river boats ([TfL](https://tfl.gov.uk/christmas-travel)). What moves is black cabs, private hire, Santander Cycles, rental e-scooters, coaches and a few bus routes run by other operators. **Black cabs add £4 to every fare** from 8pm on Christmas Eve to 6am on 27 December, and minicab firms may add their own surcharge.
 
 **Pick somewhere within walking distance of where you are staying, then choose the menu.** Most of what opens is in Mayfair, Westminster, the West End and along the South Bank, which is walkable from a lot of central hotels. See the [getting around guide](/articles/getting-around-london-transport-guide/) for how the rest of the festive week works.
 
@@ -76,9 +76,9 @@ Dated to Friday 25 December 2026 and bookable:
 
 | Where | Price | Notes |
 | --- | --- | --- |
-| **[The Ritz](https://www.theritzlondon.com/christmas-day-lunch-restaurant/)**, Piccadilly — lunch | **£670** adult, **£365** child to age 15 | Six courses in the Ritz Restaurant, with live entertainment and Father Christmas. Full non-refundable prepayment to confirm. |
-| **[The Ritz](https://www.theritzlondon.com/christmas-day-dinner/)**, Piccadilly — dinner | **£460** adult, **£300** child to age 15 | Four courses in the Ritz Restaurant. Full non-refundable prepayment to confirm. |
-| **[Whitcomb's at The Londoner](https://www.thelondoner.com/festive-season/festive-dining)**, Leicester Square | From **£175** adult, **£80** child | Five courses, with a three-course children's menu. Lunch 12.30pm to 4pm, dinner 6pm to 10pm. |
+| **[The Ritz](https://www.theritzlondon.com/christmas-at-the-ritz/christmas-day-celebrations/christmas-day-lunch-restaurant/)**, Piccadilly — lunch | **£670** adult, **£365** child to age 15 | Six courses in the Ritz Restaurant, with live entertainment and Father Christmas. Full non-refundable prepayment to confirm. |
+| **[The Ritz](https://www.theritzlondon.com/christmas-at-the-ritz/christmas-day-celebrations/christmas-day-dinner/)**, Piccadilly — dinner | **£460** adult, **£300** child to age 15 | Four courses in the Ritz Restaurant. Full non-refundable prepayment to confirm. |
+| **[Whitcomb's at The Londoner](https://www.thelondoner.com/festive-season/festive-dining)**, Leicester Square | **£175** adult, **£80** child | Five courses, with a three-course children's menu. Lunch 12.30pm to 4pm, dinner 6pm to 10pm. |
 | **[Aqua Shard](https://aquashard.co.uk/menus/festive-menus/christmas-day-menu/)**, The Shard, London Bridge | **£200** adult, **£100** under-12s; window table **£250** | Three courses, with a 20% discretionary service charge added. A glass of Laurent-Perrier is £25 extra, and included at a window table. |
 | **[Hutong](https://hutong.co.uk/events/christmas/)**, Level 33 of The Shard, London Bridge | **£175** per person | Five courses of Northern Chinese food, 12pm to 8.30pm. |
 | **[Hard Rock Cafe](https://cafe.hardrock.com/london/)**, Piccadilly Circus | Set price, shown when you book | A Christmas Day buffet, booked through OpenTable from the cafe's own site. |
@@ -141,4 +141,4 @@ A few serve it on 25 December itself, at a premium. [The Ritz](https://www.theri
 - 🎭 **[Christmas shows and pantomimes](/articles/christmas-shows-london/)**: every panto, Nutcracker and festive show
 - ⛸️ **[Ice skating](/articles/ice-skating-london/)**: every outdoor Christmas rink, with dates and prices
 - 🎆 **[New Year's Eve](/articles/new-years-eve-london/)**: fireworks tickets, the parade and getting home
-**[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)** — when the Christmas season ends and what is open on New Year's Day
+- 🗓️ **[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)** — when the Christmas season ends and what is open on New Year's Day

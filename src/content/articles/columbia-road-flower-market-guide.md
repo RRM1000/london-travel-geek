@@ -3,8 +3,8 @@ title: "Columbia Road Flower Market Guide: Sunday Hours, the Shops and When to G
 seoTitle: "Columbia Road Flower Market: hours, shops and tips"
 description: "Columbia Road Flower Market explained: Sunday hours, when to go for bargains and when for room to move, the shops and cafés along the road and in Ezra Street, getting there, and how to pair it with Brick Lane and Spitalfields."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
-reviewBy: 2026-12-10
+updatedAt: 2026-12-09
+reviewBy: 2026-12-17
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -12,15 +12,15 @@ tags: [Columbia Road, flower market, markets, Bethnal Green, Shoreditch, Ezra St
 draft: false
 faq:
   - q: "What are Columbia Road Flower Market's opening hours?"
-    a: "Sundays only. The flower traders sell from 8am to about 2pm, and the street's shops stay open until about 3pm, some until 4pm or 5pm. The traders set up from 5.30am. There is no market on any other day."
+    a: "Sundays only, from 8am to about 3pm, for both the flower stalls and the street's shops; a few shops stay open until 4pm or 5pm. There is no market on any other day."
   - q: "What is the best time to go to Columbia Road Flower Market?"
-    a: "8am to 9am for the widest choice and room to move, or after 2pm for the cheapest prices, when traders cut them rather than load unsold stock back on the van. Between about 10.30am and 1.30pm the street is packed."
+    a: "8am to 9am for the widest choice and room to move, or from about 2pm for the cheapest prices, when traders cut them rather than load unsold stock back on the van. Between about 10.30am and 1.30pm the street is packed."
   - q: "Is Columbia Road Flower Market open at Christmas?"
-    a: "The market trades every Sunday, and in December the stalls sell Christmas trees. The shops also open late on the Wednesdays before Christmas, 5pm to 9pm with mulled wine; the last two in 2026 are 9 and 16 December."
+    a: "The market trades every Sunday, and in December the stalls sell Christmas trees. On the Wednesdays before Christmas the shops also open late, 5pm to 9pm, with mulled wine."
   - q: "Do Columbia Road flower stalls take cards?"
-    a: "Many do, but some stalls are cash only, so bring notes as well as a card."
+    a: "Some do, but some stalls are cash only, so bring notes as well as a card."
   - q: "Which station is nearest to Columbia Road Flower Market?"
-    a: "Hoxton, on the Overground's Windrush line, about seven minutes' walk. Liverpool Street, Old Street, Shoreditch High Street and Bethnal Green are around 20 minutes on foot. Buses 26, 55 and 8 stop nearby."
+    a: "Hoxton, on the Overground's Windrush line, 7 to 10 minutes' walk. Liverpool Street, Old Street, Shoreditch High Street and Bethnal Green are around 20 minutes on foot. Buses 8, 26, 55 and 388 stop nearby."
 heroImage: "../../assets/articles/columbia-road-flower-market-guide/columbia-road-sunday-crowds.jpg"
 heroImageAlt: "Sunday crowds on Columbia Road between flower stalls and the Royal Oak pub, with a trader carrying trays of plants"
 heroImageCredit: "Jim Osley"
@@ -29,7 +29,9 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 
-> 💡 **The Short Version:** Columbia Road Flower Market is **Sunday only**. The flower stalls trade **from 8am to about 2pm**, and the shops along the street stay open until about 3pm. Come **at 8am** for the pick of the stock and room to move, or **around 2pm**, as the stalls pack up, for the lowest prices; between about 10.30am and 1.30pm you shuffle rather than walk. Duck into **[Ezra Street](#ezra-street-and-the-courtyard)** for coffee, cake and lunch, bring some cash, and walk **15 minutes south to [Brick Lane](#brick-lane-and-spitalfields)**, whose Sunday street market runs until 3pm. In December the stalls sell Christmas trees, and the shops open late on **Wednesday 9 and 16 December 2026**.
+> 💡 **The Short Version:** Columbia Road Flower Market is **Sunday only**. The flower stalls and the shops along the street trade **from 8am to about 3pm**. Come **at 8am** for the pick of the stock and room to move, or **from about 2pm**, as the stalls start to pack up, for the lowest prices; between about 10.30am and 1.30pm you shuffle rather than walk. Duck into **[Ezra Street](#ezra-street-and-the-courtyard)** for coffee, cake and lunch, bring some cash, and walk **15 minutes south to [Brick Lane](#brick-lane-and-spitalfields)**, whose Sunday street market runs until 3pm. In December the stalls sell Christmas trees.
+>
+> The shops also open late, 5pm to 9pm, on **Wednesday 9 and 16 December 2026**. {until=2026-12-16}
 
 How Columbia Road compares with Borough, Portobello and London's other markets is in our [London markets guide](/articles/best-london-markets/). For the rest of the neighbourhood, see our [Shoreditch area guide](/articles/shoreditch-area-guide/).
 
@@ -59,13 +61,6 @@ The calls are part of it. Traders shout their multi-buy offers over the crowd ("
 
 *Bedding plants on a Columbia Road stall. Photo: [Jim Osley](https://commons.wikimedia.org/wiki/File:Shoreditch_,_Columbia_Road_flower_market_(4)_-_geograph.org.uk_-_7489064.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-Some of the traders on the market's own list:
-
-- **A.E. Harnett & Sons**: fourth-generation growers from Stock in Essex, selling plants and flowers they grow themselves.
-- **JD Succulents & Cacti**: a mother-and-daughter stall of small succulents and cacti.
-- **Leahurst Nurseries**: plants grown from seed, cuttings and division at a family nursery in north London.
-- **Rainforest Relics**: driftwood sculptures and wooden pieces for the garden and home.
-- **The Flower Stall**: cut flowers, bought mostly at the Dutch auction, from a trader who also runs a stall in Bishop's Stortford.
 
 ## The shops worth finding
 
@@ -165,33 +160,35 @@ An independent pub just off Columbia Road, a pub since 1825, with a Sunday roast
 
 | | Hours |
 | --- | --- |
-| Flower stalls | Sunday, 8am to about 2pm |
-| Shops | Sunday until about 3pm, some to 4pm or 5pm; some also open during the week |
+| Flower stalls | Sunday, 8am to about 3pm |
+| Shops | Sunday, 8am to about 3pm, a few to 4pm or 5pm; some also open during the week |
 | Other days | No market |
 
-**The market runs every Sunday, whatever the weather.** The traders start setting up at 5.30am.
+**The market runs every Sunday, whatever the weather.**
 
 - **8am to 9am**: the widest choice and room to move. Come now if you use a wheelchair or have a pushchair.
 - **10.30am to 1.30pm**: the peak. The street is shoulder to shoulder and too crowded to carry a large plant.
-- **After 2pm**: the cheapest, as traders pack up and cut prices rather than take stock home. Choice is thinner.
+- **From about 2pm**: the cheapest, as traders start to pack up and cut prices rather than take stock home. Choice is thinner, and some stalls sell out.
 
 ### Christmas 2026
 
-In December the stalls fill with **Christmas trees and wreaths**, and the market trades every Sunday. On **Christmas Wednesdays** the shops on Columbia Road and in the Ezra Street courtyard open from **5pm to 9pm** with mulled wine; the last two of 2026 are **Wednesday 9 and 16 December**. The road is closed for them, and there are no carols or entertainment. The flower stalls do not trade on Wednesdays. For the rest of the season, see our [Christmas markets guide](/articles/christmas-markets-london/).
+In December the stalls fill with **Christmas trees and wreaths**, and the market trades every Sunday. For the rest of the season, see our [Christmas markets guide](/articles/christmas-markets-london/).
+
+On **Christmas Wednesdays** the shops on Columbia Road and in the Ezra Street courtyard open from **5pm to 9pm** with mulled wine; the last two of 2026 are **Wednesday 9 and 16 December**. The road is closed for them, and there are no carols or entertainment. The flower stalls do not trade on Wednesdays. {until=2026-12-16}
 
 ## Getting there
 
-- **Hoxton** (Overground, Windrush line) is nearest, about seven minutes' walk.
+- **Hoxton** (Overground, Windrush line) is nearest, 7 to 10 minutes' walk.
 - **Liverpool Street, Old Street, Shoreditch High Street and Bethnal Green** are around 20 minutes on foot.
-- **Buses** 26, 55 and 8 stop nearby.
-- **On foot along the Regent's Canal** is the market's own favourite way in; see our [canal walks guide](/articles/best-canal-walks-london/).
-- **By car**: the market points drivers to parking at Mulberry School on Gosset Street, E2 6NW, entered from Warner Place or Turin Street. The surrounding streets are heavily enforced.
+- **Buses** 8, 26, 55 and 388 stop nearby.
+- **By bike**: there is a Santander Cycles docking station on Columbia Road.
+- **By car**: Tower Hamlets Council sets aside 33 free one-hour parking bays for market visitors on Sundays, which can be booked ahead; pay with RingGo or the number on the sign. Other bays around the road have Sunday restrictions, so check the signs.
 
 ## Cash, toilets and practicalities
 
 - **Bring cash.** Many stalls take cards, but some are cash only.
-- **Toilets** are in the pubs and cafés, for customers.
-- **Bring a bag**: you carry what you buy back through the crowd.
+- **Toilets**: there are public toilets on Ezra Street, two minutes from the stalls.
+- **Bring a bag**: you carry what you buy back through the crowd. For a big plant, Pedal Me delivers by cargo bike from the market; book with its team on the street on Sundays.
 - **Pushchairs and wheelchairs**: between 10.30am and 1.30pm the street is too crowded for either. Come early.
 
 ## Columbia Road on other days

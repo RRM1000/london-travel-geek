@@ -5,7 +5,7 @@ description: "Easter falls in March in 2027, with Good Friday on 26 March and th
 heroImage: "../../assets/articles/best-galleries-london/tate-modern-bankside.jpg"
 heroImageAlt: "The brick chimney and long riverside frontage of Tate Modern under a cloudy sky, with a banner along the top reading Tate Modern, free and open to all"
 publishedAt: 2026-11-16
-updatedAt: 2026-11-16
+updatedAt: 2026-12-09
 reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
@@ -94,7 +94,7 @@ The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes
 - **Punk to Pop**, V&A South Kensington, **from 13 March**. Music and fashion from 1972 to 1985, made by a generation of artists working in punk's do-it-yourself spirit. Tickets are listed as available soon on the [V&A's page](https://www.vam.ac.uk/exhibitions/punk-to-pop).
 - **Matt Copson**, Serpentine North, **16 March to 22 August**, free. [Serpentine](https://www.serpentinegalleries.org/whats-on/matt-copson/).
 - **German Expressionism: Modern Painting 1900–1918**, National Gallery, Sainsbury Wing, **18 March to 1 August**. Fifty works from the years before the First World War scattered the movement's artists. Members go free; the [National Gallery](https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918) has not yet put a price on it.
-- **Sonia Boyce**, Tate Britain, **26 March to 22 August**. Tate's first survey of her forty-year career: installation, photography, collage, film and the early pastel drawings. Price to be confirmed on [Tate's page](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce).
+- **Sonia Boyce**, Tate Britain, **26 March to 22 August**. Tate's first survey of her forty-year career: installation, photography, collage, film and the early pastel drawings. £18, concessions £17, on [Tate's page](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce).
 
 ### Closing in March
 

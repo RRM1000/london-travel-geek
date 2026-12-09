@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftes
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
-updatedAt: 2026-12-04
-reviewBy: 2027-01-01
+updatedAt: 2026-12-09
+reviewBy: 2026-12-15
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,9 +18,9 @@ tags: [December, deals, money saving, budget travel, theatre tickets, things to 
 draft: false
 faq:
   - q: "What West End theatre offers are on in December 2026?"
-    a: "Official London Theatre's Special Offers page lists the current ones, each with its own book-by date. On 25 November 2026 they included Jack and the Beanstalk, Sherlock Holmes and the 12 Days of Christmas and Peppa Pig's Big Family Show! (best seats for £20 for performances 4 to 18 December), all to book by 18 December. ATG Tickets takes £20 off Wicked for Monday to Friday performances from 5 January to 31 March 2027 if you book by 11.59pm on 14 December 2026."
+    a: "Official London Theatre's Special Offers page lists the current ones, each with its own book-by date. On 9 December 2026 they included Jack and the Beanstalk at Hackney Empire (up to 56% off selected performances), and Sherlock Holmes and the 12 Days of Christmas and Peppa Pig's Big Family Show! (best seats for £20 for performances 4 to 18 December), both to book by 18 December. ATG Tickets takes £20 off Wicked for Monday to Friday performances from 5 January to 31 March 2027 if you book by 11.59pm on 14 December 2026."
   - q: "What are the cheapest things to do in London in December?"
-    a: "The national museums are free, Sky Garden is free with a booked ticket, and the Southbank Centre, Leicester Square and King's Cross winter markets cost nothing to walk into. The National Gallery's Renoir and Love exhibition is pay what you wish (from £1) on Friday evenings to 15 January 2027, and the Louvre in Paris is free after 6pm on Friday 4 December."
+    a: "The national museums are free, Sky Garden is free with a booked ticket, and the Southbank Centre, Leicester Square and King's Cross winter markets cost nothing to walk into. The National Gallery's Renoir and Love exhibition is pay what you wish (from £1) on Friday evenings to 15 January 2027."
   - q: "Are the Tube and trains running on Christmas Day in London?"
     a: "No. TfL runs no services on Christmas Day, and National Rail runs almost nothing in England on Christmas Day or Boxing Day. In 2026 London Paddington is also closed from Christmas Day. Our things to do in London in December guide has the full list of closures and engineering work."
   - q: "Are the theme parks near London open in December?"
@@ -31,7 +31,7 @@ faq:
 
 **December 2026.** London's December deals are the Christmas show offers with a book-by date, a handful of museum and exhibition cuts, train and coach fares for the festive weeks, and a long list of what shuts on 24 to 26 December.
 
-> 💡 **The Short Version:** In December 2026, **Christmas show offers on [Official London Theatre](https://officiallondontheatre.com/special-offers/) close on 4 and 18 December**, and **Wicked is £20 off a ticket** for Monday to Friday performances from 5 January to 31 March if you **book by 14 December**. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel from 16 December, **LNER has £12 London to Leeds fares** on two weekday services, and **National Express has 100,000 coach tickets at £7 or less** for travel to 11 January. **The Science Museum and the other big museums are shut on 24, 25 and 26 December, and no TfL services run on Christmas Day.**
+> 💡 **The Short Version:** In December 2026, **Christmas show offers on [Official London Theatre](https://officiallondontheatre.com/special-offers/) close on 18 December**, and **Wicked is £20 off a ticket** for Monday to Friday performances from 5 January to 31 March if you **book by 14 December**. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel from 30 December, **LNER has £12 London to Leeds fares** on two weekday services, and **National Express has 100,000 coach tickets at £7 or less** for travel to 11 January. **The Science Museum and the other big museums are shut on 24, 25 and 26 December, and no TfL services run on Christmas Day.**
 
 ---
 
@@ -39,18 +39,16 @@ faq:
 
 ## Theatre in December 2026
 
-Official London Theatre is run by the Society of London Theatre. Its [Special Offers page](https://officiallondontheatre.com/special-offers/) lists the offers with their book-by dates, and its Today's Offers share stock with the TKTS booth in Leicester Square, with no booking fees. On 25 November 2026 these ended in December:
+Official London Theatre is run by the Society of London Theatre. Its [Special Offers page](https://officiallondontheatre.com/special-offers/) lists the offers with their book-by dates, and its Today's Offers share stock with the TKTS booth in Leicester Square, with no booking fees. On 9 December 2026 these were listed:
 
 - **Peppa Pig's Big Family Show!**, Theatre Royal Haymarket: **best seats for £20** for performances 4 to 18 December, booked by 18 December.
-- **Jack and the Beanstalk**, Hackney Empire: **up to 40% off** selected performances, booked by 18 December.
+- **Jack and the Beanstalk**, Hackney Empire: **up to 56% off** selected performances.
 - **Sherlock Holmes and the 12 Days of Christmas**, Alexandra Palace: **up to 51% off** selected performances, booked by 18 December.
-- **Potted Panto**, Apollo Theatre: **savings on Premium and Band A seats** for selected performances, booked by 4 December.
-- **The Smartest Giant in Town**: **from £10** for performances 14 to 20 December, booked by 18 December.
+- **The Smartest Giant in Town**: **up to 55% off**, from £10, for performances 14 to 20 December, booked by 18 December.
 
 Most of these are in our [Christmas shows guide](/articles/christmas-shows-london/), with dates, ages and venues.
 
 - **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)**, Apollo Victoria: **£20 off a ticket** on selected seats for Monday to Friday performances from **5 January to 31 March 2027**, booked by 11.59pm on **14 December 2026** through the [ATG Tickets latest-deals page](https://www.atgtickets.com/offers/latest-deals/).
-- **London Theatre Direct's Black Friday sale**, booked by **7 December 2026**, covers January and February 2027 performances: **[Hamilton](https://www.londontheatregeek.co.uk/shows/hamilton)** from £55 (usually £73) Tuesday to Thursday, 4 January to 11 February; **[Harry Potter and the Cursed Child](https://www.londontheatregeek.co.uk/shows/harry-potter-and-the-cursed-child-one-part)** from £33 (usually £55) Tuesday to Thursday, 5 January to 18 March, except 16 to 18 February; **[Matilda](https://www.londontheatregeek.co.uk/shows/matilda-the-musical)** from £35 at all performances 5 January to 11 February; **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)** from £25 on selected performances to 28 January; and **[Dirty Dancing](https://www.londontheatregeek.co.uk/shows/dirty-dancing)** from £40 Monday to Thursday, 19 January to 18 March, except 15 to 18 February. The rest of the sale is in our [Black Friday guide](/articles/black-friday-london/#theatre-tickets) ([London Theatre Direct](https://www.londontheatredirect.com/)).
 - **Royal Court Theatre, £15 Mondays**: every seat in both theatres is £15 on a Monday, sold online only from 9am on the day, two per booking ([Royal Court](https://royalcourttheatre.com/visit/box-office-ticketing/ways-to-save/)).
 - **Donmar Warehouse, £20 tickets for 16 to 35s**: register an account with your date of birth and join the 35 and under list ([Donmar](https://www.donmarwarehouse.com/your-visit/tickets/35-and-under-20-tickets/)).
 
@@ -66,7 +64,6 @@ The national museums are free all year; see [free things to do in London](/artic
 - **Frida: The Making of an Icon, [Tate Modern](/articles/tate-modern-guide/)**: runs to 3 January 2027, with **£5 tickets for 16 to 25s** through Tate Collective (see the table below). Tate Modern is open until 9pm on Fridays and Saturdays ([Tate](https://www.tate.org.uk/visit/tate-modern)).
 - **National Art Pass**: half price at major exhibitions and free entry to more than 250 places, including £10 off-peak at Renoir and Love. It is a paid annual membership ([Art Fund](https://www.artfund.org/national-art-pass)).
 - **[Science Museum](/articles/science-museum-guide/)**: **50% off IMAX documentaries** with a Wonderlab or Power Up ticket for the same day, and £5 day tickets for Universal Credit holders. The museum is open daily 10am to 6pm except 24 to 26 December ([Science Museum](https://www.sciencemuseum.org.uk/visitor-discounts-free-days-offers-savings)).
-- **Bayeux Late, [British Museum](/articles/bayeux-tapestry-british-museum/)**: a free evening of digital art and technology inspired by the tapestry on **Friday 4 December**; details on the [museum's events page](https://www.britishmuseum.org/events/bayeux-late-reimagining-bayeux-tapestry). The museum is closed on 24, 25 and 26 December.
 
 ## Attractions and river trips in December 2026
 
@@ -103,7 +100,7 @@ These operators ran a sale in the first weeks of January 2026 and announce the n
 
 Our [food deals in London](/articles/food-deals-london/) page has every restaurant offer by day of the week, and the [restaurant deals](/articles/restaurant-deals-london/), [2-for-1 deals](/articles/two-for-one-deals-london/) and [cheap eats](/articles/cheap-eats-london/) pages go deeper. For the day itself, see [Christmas Day restaurants](/articles/christmas-day-restaurants-london/) and [Christmas pubs](/articles/christmas-pubs-london/).
 
-- **[Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)**: the classic bottomless brunch, two hours of unlimited drinks with a brunch dish, is **from £39.95**.
+- **[Las Iguanas](https://www.iguanas.co.uk/bottomless-brunch)**: the festive bottomless brunch, two hours of unlimited drinks with a brunch dish, is **from £43.95** every day to 30 December; the classic version, from £39.95, is bookable from 1 January 2027.
 
 Students should check the [student restaurant discounts](/articles/student-discounts-london/), and families [where kids eat free](/articles/kids-eat-free-london/).
 
@@ -122,16 +119,15 @@ The cinema subscriptions and 2-for-1 codes are in [cinema deals](/articles/cinem
 - **[Roman Baths, Bath](/articles/bath-day-trip/)**: **visit between 1 November and 31 December 2026, then go back between 1 January and 28 February 2027 for £1**, which includes the Coins, Kings and Conquests exhibition that opens on 8 January. The £1 code comes in the booking confirmation for the first visit ([Roman Baths](https://www.romanbaths.co.uk/visit-november-or-december-and-come-back-1-pound)).
 - **[Dover Castle](/articles/canterbury-dover-day-trip/)**: **20% off if you arrive by train, bus or bike**, and up to 15% off booked early ([English Heritage](https://www.english-heritage.org.uk/visit/places/dover-castle/)). [Stonehenge](/articles/stonehenge-day-trip/) has the same up to 15% for booking early ([English Heritage](https://www.english-heritage.org.uk/visit/places/stonehenge/)).
 - **Warwick Castle**: **up to 46% off** general admission online, valid for 90 days ([Warwick Castle](https://www.warwick-castle.com/offers/discount-offers/)).
-- **[Bicester Village](/articles/bicester-village-day-trip/)**: up to 40% off original retail prices every day, up to 70% on selected brands ([Bicester Village](https://www.thebicestercollection.com/bicester-village/en/offers/)).
+- **[Bicester Village](/articles/bicester-village-day-trip/)**: up to 40% off original retail prices every day, up to 70% on selected brands ([Bicester Village](https://www.thebicestercollection.com/bicester-village/en/offers/)), and **up to 60% off in its Extraordinary Sale from 10 December 2026 to 17 January 2027**; our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the other sales and the trains.
 - **[Evan Evans Tours](https://evanevanstours.com/en-gb/our-tours/special-offers)**: lower prices on selected dates for its Stonehenge, Windsor, Oxford and Bicester trips, shown on the date picker with no code.
 - **[Bruges](/articles/bruges-day-trip/)**: the free Winter Glow festival runs from 20 November 2026 to 31 January 2027 ([Visit Bruges](https://www.visitbruges.be/en)).
-- **[Paris](/articles/paris-day-trip/)**: the Louvre is free for everyone after 6pm on the first Friday of the month, which is **Friday 4 December**; it is closed on 25 December ([Louvre](https://www.louvre.fr/en/visit/hours-admission)).
 
 ## Getting there and around in December 2026
 
 > ⚠️ **No TfL services run on Christmas Day**, and National Rail runs almost nothing in England on Christmas Day or Boxing Day. London Paddington is closed from Christmas Day, so Great Western trains cannot use it until Monday 4 January. [TfL's Christmas travel page](https://tfl.gov.uk/christmas-travel) has the plan for 24 December to 3 January; the engineering work is in our [December guide](/articles/things-to-do-in-london-in-december/).
 
-- **Eurostar**: **Standard tickets from £39 each way** on a return between London and Paris, Brussels, Lille, Amsterdam or Rotterdam, for travel from 16 December 2026 to 9 March 2027, as listed on 25 November 2026 ([Eurostar](https://www.eurostar.com/uk-en/find-lowest-fares)). [Eurostar Snap](https://snap.eurostar.com/uk-en) sells Standard seats at **up to 50% off** seven days before departure; you pick a time slot and Eurostar picks the train.
+- **Eurostar**: **Standard tickets from £39 each way** on a return between London and Paris, Brussels, Lille, Amsterdam or Rotterdam, for travel from 30 December 2026 to 23 March 2027, as listed on 9 December 2026 ([Eurostar](https://www.eurostar.com/uk-en/find-lowest-fares)). [Eurostar Snap](https://snap.eurostar.com/uk-en) sells Standard seats at **up to 50% off** seven days before departure; you pick a time slot and Eurostar picks the train.
 - **LNER**: a **£12 London to Leeds fare** on an early-bird and a night-owl service each weekday, the 04:40 York to King's Cross from £14 Monday to Thursday (£9.30 with a Railcard), and selected Newcastle, Durham, Darlington and Northallerton services under £20, announced on 18 November 2026 ([LNER](https://www.lner.co.uk/news/lner-extends-new-super-low-fares-to-more-destinations-on-its-route/)). Advance tickets booked four weeks ahead save up to 45% ([LNER](https://www.lner.co.uk/)). See our [Edinburgh day trip](/articles/edinburgh-day-trip/).
 - **National Express**: **100,000 tickets at £7 or less**, for travel to 11 January 2027, with London to Bristol from £5 one way. There is no booking fee when logged in ([National Express](https://www.nationalexpress.com/en/offers/cheap-coach-tickets)).
 - **Railcards** take a third off adult fares; the 16-25 and Two Together cards are £35 a year, and the Family & Friends card gives 60% off children aged 5 to 15 ([Railcard](https://www.railcard.co.uk/)).
@@ -168,4 +164,4 @@ Every student and under-25 scheme for theatre, cinema, gyms and travel is in our
 
 ---
 
-*Prices and dates as listed by each operator between 23 and 25 November 2026.*
+*Prices and dates as listed by each operator between 23 November and 9 December 2026.*

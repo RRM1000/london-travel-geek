@@ -1,7 +1,7 @@
 ---
 title: "London Deals This Month: January 2027 Theatre Sales, Cheap Tickets, Trains and Day Trips"
 seoTitle: "London Deals This Month: Food, Theatre & Days Out"
-description: "London deals for January 2027: the West End New Year Sale from 5 January, £20 off Wicked, pay-what-you-wish Renoir, £1 Roman Baths returns, £39 Eurostar and £19 LNER fares, plus what closes for the month."
+description: "London deals for January 2027: the West End New Year Sale from 5 January, pay-what-you-wish Renoir, £1 Roman Baths returns, £39 Eurostar and £19 LNER fares, plus what closes for the month."
 heroImage: "../../assets/articles/london-deals-this-month/shaftesbury-avenue-theatres.jpg"
 heroImageAlt: "Shaftesbury Avenue at night, with the Lyric and Apollo theatre signs lit up, Hadestown posters outside the Lyric, a crowd in winter coats on the pavement and a red double-decker bus"
 heroImageCredit: "Bryn Holmes"
@@ -30,7 +30,7 @@ faq:
 
 **January 2027.** London's January deals fall into three kinds: sales with a 2027 date already set, offers that run all year, and sales that ran in January 2026 and may come back.
 
-> 💡 **The Short Version:** In January 2027, **the West End New Year Sale launches on the 5th** at [Official London Theatre](https://officiallondontheatre.com/sale/). **Wicked is £20 off a ticket** on selected seats for Monday to Friday performances from 5 January to 31 March, if you **book by 14 December 2026**. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel to 14 February, and **LNER's £19 London to Newcastle fares come back from 4 January**. Under-30s and anyone on Universal Credit get the deepest cuts: **£1 at Hampton Court Palace**, **£5 at Tate exhibitions** for 16 to 25s. **LEGOLAND, Chessington and Thorpe Park are shut for most of the month.**
+> 💡 **The Short Version:** In January 2027, **the West End New Year Sale launches on the 5th** at [Official London Theatre](https://officiallondontheatre.com/sale/). **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel to 23 March, and **LNER's £19 London to Newcastle fares come back from 4 January**. Under-30s and anyone on Universal Credit get the deepest cuts: **£1 at Hampton Court Palace**, **£5 at Tate exhibitions** for 16 to 25s. **LEGOLAND, Chessington and Thorpe Park are shut for most of the month.**
 
 ---
 
@@ -40,7 +40,6 @@ faq:
 
 **Official London Theatre's New Year Sale launches on 5 January 2027**, with special offers, exclusive ticket prices and dining deals. The show list and closing date go up on the [New Year Sale page](https://officiallondontheatre.com/sale/), which has a mailing list for first notice. The Society of London Theatre runs it; in 2026 it priced selected shows at £10, £20, £30, £40, £50 or £60.
 
-- **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)**, Apollo Victoria: **£20 off a ticket** on selected seats for Monday to Friday performances from **5 January to 31 March 2027**, booked by 11.59pm on **14 December 2026** through the [ATG Tickets latest-deals page](https://www.atgtickets.com/offers/latest-deals/).
 - **Official London Theatre's [Special Offers page](https://officiallondontheatre.com/special-offers/)** collects the current discounts on West End shows, each with its own book-by date. On 23 November 2026 the lowest was [Into the Woods](https://www.londontheatregeek.co.uk/shows/into-the-woods-noel-coward) from £23, up to 52% off.
 - **Royal Court Theatre, £15 Mondays**: every seat in both theatres is £15 on a Monday, sold online only from 9am on the day, two per booking ([Royal Court](https://royalcourttheatre.com/visit/box-office-ticketing/ways-to-save/)).
 - **Donmar Warehouse, £20 tickets for 16 to 35s**: register an account with your date of birth and join the 35 and under list ([Donmar](https://www.donmarwarehouse.com/your-visit/tickets/35-and-under-20-tickets/)).
@@ -113,7 +112,7 @@ Every current gym deal is in our [London gyms guide](/articles/best-gyms-london/
 
 ## Getting there and around in January 2027
 
-- **Eurostar**: **Standard tickets from £39 each way** on a return between London and Paris, Brussels, Lille, Amsterdam or Rotterdam, for travel from 2 December 2026 to 14 February 2027, as listed on 12 November 2026 ([Eurostar](https://www.eurostar.com/uk-en/find-lowest-fares)). [Eurostar Snap](https://snap.eurostar.com/uk-en) sells Standard seats at **up to 50% off** seven days before departure; you pick a time slot and Eurostar picks the train.
+- **Eurostar**: **Standard tickets from £39 each way** on a return between London and Paris, Brussels, Lille, Amsterdam or Rotterdam, for travel from 30 December 2026 to 23 March 2027, as listed on 9 December 2026 ([Eurostar](https://www.eurostar.com/uk-en/find-lowest-fares)). [Eurostar Snap](https://snap.eurostar.com/uk-en) sells Standard seats at **up to 50% off** seven days before departure; you pick a time slot and Eurostar picks the train.
 - **LNER**: the **£19 London to Newcastle fare** (£12.60 with a Railcard, £9.50 for a child) comes back on selected trains **from 4 January 2027**, and the 04:40 York to King's Cross is from £14 Monday to Thursday ([LNER](https://www.lner.co.uk/news/lner-extends-new-super-low-fares-to-more-destinations-on-its-route/)). Advance tickets booked four weeks ahead save up to 45%; King's Cross to Edinburgh on Monday 4 January 2027 is from £34.40 ([LNER](https://www.lner.co.uk/)). See our [Edinburgh day trip](/articles/edinburgh-day-trip/).
 - **National Express**: **100,000 tickets at £7 or less**, for travel to 11 January 2027, with London to Cheltenham from £5 one way. A Coachcard takes a third off, and there is no booking fee when logged in ([National Express](https://www.nationalexpress.com/en/offers/cheap-coach-tickets)).
 - **Railcards** take a third off adult fares; the 16-25 and Two Together cards are £35 a year, and the Family & Friends card gives 60% off children aged 5 to 15 ([Railcard](https://www.railcard.co.uk/)).

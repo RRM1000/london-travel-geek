@@ -3,8 +3,8 @@ title: "Portobello Road Market Guide: What Trades on Which Day, the Antiques and
 seoTitle: "Portobello Road Market: days, antiques and food"
 description: "Portobello Road Market day by day: when the antique arcades open, the fruit and veg, Portobello Green under the Westway and Golborne Road, the stalls and shops to find, the food, Christmas 2026 hours and the walk down from Notting Hill Gate."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
-reviewBy: 2026-12-25
+updatedAt: 2026-12-09
+reviewBy: 2026-12-23
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -97,7 +97,7 @@ The red shopfront of **Alice's**, at 86 Portobello Road on the corner of Denbigh
 
 ### Andy Morant Toys
 
-*Stall 5, Portobello Road · Saturdays, 6.30am to 5pm · [andymoranttoys.co.uk](https://andymoranttoys.co.uk/)*
+*Stall 5, Portobello Road · Saturdays, 6.30am to 5.30pm · [andymoranttoys.co.uk](https://andymoranttoys.co.uk/)*
 
 Old **lead toy soldiers**, civilians and animals, some more than 120 years old, and diecast cars by Dinky, Corgi and Matchbox. About 2,000 figures are out on a Saturday, everything is priced, and children are allowed to touch.
 
@@ -209,11 +209,11 @@ A record shop established in 1974, for **jazz, reggae, soul, blues and music fro
 
 *A fruit and veg stall on Golborne Road. Photo: [David Anstiss](https://commons.wikimedia.org/wiki/File:Part_of_Golborne_Road_market_-_geograph.org.uk_-_3774470.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-At the top, the market turns into Golborne Road, at the centre of London's largest Moroccan and Portuguese communities, with Trellick Tower above it. **Monday to Thursday** it has fruit and veg and hot food, with North African and Caribbean street food all week and Moroccan fish grills. **On Friday and Saturday** the flea market comes out: boxes of bric-a-brac, vintage clothes, homeware and furniture, and **Friday is its busiest day**. The Portuguese bakeries are covered in our [best streets guide](/articles/best-streets-london/#golborne-road--time-outs-second-coolest-street-in-the-world).
+At the top, the market turns into Golborne Road, the centre of the area's Moroccan and Portuguese communities, with Trellick Tower above it. **Monday to Thursday** it has fruit and veg and hot food, with North African and Caribbean street food all week and Moroccan fish grills. **On Friday and Saturday** the flea market comes out: boxes of bric-a-brac, vintage clothes, homeware and furniture, and **Friday is its busiest day**. The Portuguese bakeries are covered in our [best streets guide](/articles/best-streets-london/#golborne-road--time-outs-second-coolest-street-in-the-world).
 
 ### Maramia Café
 
-*48 Golborne Road, and a second café on Portobello Road · [maramia.com](https://www.maramia.com/)*
+*48 Golborne Road, and a second café on Portobello Road · takes bookings · [book a table](https://www.maramia.com/reservation/)*
 
 Home-style **Palestinian food** since 2005: falafel made to order, and a Palestinian cheesecake served warm with syrup to finish. It is a sit-down café with colourful Arabic furnishings, at the top of the market.
 
@@ -222,7 +222,7 @@ Home-style **Palestinian food** since 2005: falafel made to order, and a Palesti
 - **Notting Hill Gate** (Central, Circle and District lines) is about ten minutes' walk from the antiques end, down Pembridge Road.
 - **Ladbroke Grove** (Circle and Hammersmith & City lines) is about five minutes from the market and two from Portobello Green.
 - **Westbourne Park** (same lines) is the closest station to Golborne Road.
-- **Buses**: the 7 runs from Oxford Street and the 52 from Westminster; the 23, 28, 31, 70 and 328 also stop near the road.
+- **Buses**: the 7 runs from Oxford Street and the 52 from Westminster; the 49, 52 and 452 come up from Chelsea.
 - **By car**: most of the market is pedestrianised on Fridays and Saturdays, so don't plan to drive along it.
 
 ## Practicalities
@@ -230,7 +230,7 @@ Home-style **Palestinian food** since 2005: falafel made to order, and a Palesti
 - **It is free** to walk the market.
 - **Step-free**: the road has no steep slopes, but some of the old shops, such as Chloe Alberry, are not step-free.
 - **A place to sit**: Tavistock Gardens, reached through Tavistock Crescent off the road, has space to sit and a children's play area. The Electric Cinema and Maramia are the indoor stops.
-- **Farmers' market**: on Saturdays the Notting Hill Farmers' Market trades from 10am to 2pm at Fox Primary School on Edge Street, W8, a few minutes from Notting Hill Gate station, and most of its stalls take cards. It is run by [London Farmers' Markets](https://www.lfm.org.uk/markets/notting-hill/), separately from Portobello.
+- **Farmers' market**: on Saturdays the Notting Hill Farmers' Market trades from 10am to 2pm at Fox Primary School on Edge Street, W8, a few minutes from Notting Hill Gate station, and most of its stalls take cards. It is run by [London Farmers' Markets](https://www.lfm.org.uk/markets/notting-hill/), separately from Portobello. It adds a pre-Christmas market on Tuesday 22 December 2026, 10am to 1pm. {until=2026-12-22}
 
 ## Tours that include Portobello Road
 

@@ -23,6 +23,22 @@ const STATIC_ROUTES = new Set([
 ]);
 const DYNAMIC_PREFIXES = ["/topics/", "/tags/", "/guides/", "/restaurants/"];
 
+// Every page in src/pages is a route too, so a new page (such as /plan-my-trip/)
+// counts without being added by hand. A [param] segment makes its folder a prefix.
+(function addPageRoutes(dir, base) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (e.isDirectory()) {
+      if (e.name.startsWith("[")) DYNAMIC_PREFIXES.push(`${base}/`);
+      else addPageRoutes(path.join(dir, e.name), `${base}/${e.name}`);
+      continue;
+    }
+    const m = e.name.match(/^(.+)\.(astro|md|mdx|html)$/);
+    if (!m) continue;
+    if (m[1].startsWith("[")) { if (base) DYNAMIC_PREFIXES.push(`${base}/`); continue; }
+    STATIC_ROUTES.add(m[1] === "index" ? `${base}/` : `${base}/${m[1]}/`);
+  }
+})("src/pages", "");
+
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".md"));
 const articles = new Map();
 

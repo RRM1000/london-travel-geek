@@ -147,7 +147,7 @@ Flower sellers line a Victorian street, with about sixty independent shops in th
 
 **Do not drive or bring a pushchair.** The street is narrow and closed to traffic.
 
-**E2 7RG.** Hoxton is the nearest station at about five minutes; Bethnal Green and Old Street are both around fifteen. The shops to find, Ezra Street's cafés and the Christmas late openings are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
+**E2 7RG.** Hoxton is the nearest station, 7 to 10 minutes' walk; Bethnal Green and Old Street are both around fifteen. The shops to find, Ezra Street's cafés and the Christmas late openings are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
 
 ### Mercato Battersea, Nine Elms
 

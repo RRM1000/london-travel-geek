@@ -50,7 +50,7 @@ faq:
 
 The Royal Academy was founded in 1768 by 40 artists and architects, with Joshua Reynolds as its first president; his statue stands in the courtyard. It is still run by artists, the Royal Academicians, who are elected by their peers, and it takes no revenue funding from the government.
 
-*Hours, prices and exhibition dates are as the RA listed them on 8 December 2026.*
+*Hours, prices and exhibition dates are as the RA listed them on 9 December 2026.*
 
 ---
 
@@ -58,9 +58,9 @@ The Royal Academy was founded in 1768 by 40 artists and architects, with Joshua 
 
 | Exhibition | Dates | Where | Price |
 | --- | --- | --- | --- |
-| **Painting the French Riviera** | 2 October 2026 to 31 January 2027 | Main Galleries | £24 to £26, or £26.50 to £28.60 with a donation |
-| **Peggy Guggenheim in London: The Making of a Collector** | 21 November 2026 to 14 March 2027 | Sackler Wing | £17 |
-| **SEQUENCE**, RA Schools students | 20 November 2026 to 10 January 2027 | Weston Studio | Free, no booking |
+| **Painting the French Riviera** | 2 October 2026 to 31 January 2027 | Main Galleries | £24 to £26, or £26.50 to £28.60 with a donation {until=2027-01-31} |
+| **Peggy Guggenheim in London: The Making of a Collector** | 21 November 2026 to 14 March 2027 | Sackler Wing | £17 {until=2027-03-14} |
+| **SEQUENCE**, RA Schools students | 20 November 2026 to 10 January 2027 | Weston Studio | Free, no booking {until=2027-01-10} |
 | **Rembrandt: Radical Printmaker** | 9 April to 19 September 2027 | Sackler Wing | £17, or £19.50 with a donation |
 
 Tickets are sold on each [exhibition page](https://www.royalacademy.org.uk/exhibitions-and-events). Under-16s go free to all RA exhibitions. Visitors aged 25 and under get half-price tickets to every exhibition once they sign up online, which is free. Disabled visitors pay a reduced rate and a companion or carer goes free: book one concession ticket and one free companion ticket. Friends of the RA go free to both current exhibitions and can bring a family member as a guest.

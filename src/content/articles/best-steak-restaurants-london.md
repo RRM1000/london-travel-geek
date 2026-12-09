@@ -3,7 +3,7 @@ title: "The Best Steak in London, Cross-Referenced Across Every Major Guide and 
 seoTitle: "Best Steak Restaurants London 2026: Ranked by Consensus"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-24
-updatedAt: 2026-12-04
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-15
@@ -160,7 +160,7 @@ The beef is simply cooked, but the dish the room is known for is a side: **confi
 
 *££££ · 4 min from Oxford Circus · Cited by 4 sources*
 
-The Maddox Street flagship, open since 2008, with a sister in the City. **USDA Prime from Nebraska and grass-fed British Angus cross sit on the same daily specials list**, The Cut, so you can compare them in one sitting: £18 and £13.50 per 100g in a November 2026 sample. The Mayfair site is open 5pm to 11pm on Monday, noon to 11pm Tuesday to Saturday, and closed on Sunday.
+The Maddox Street flagship, open since 2008, with a sister in the City. **USDA Prime from Nebraska and grass-fed British Angus cross sit on the same daily specials list**, The Cut, so you can compare them in one sitting: £18 and £13.50 per 100g in a November 2026 sample. Off the à la carte, a **350g USDA Prime ribeye is £69** and a 250g Irish grass-fed fillet £38; béarnaise, peppercorn and Stilton sauces are £2.50 each. The Mayfair site is open 5pm to 11pm on Monday, noon to 11pm Tuesday to Saturday, and closed on Sunday.
 
 ![A grilled steak with a bowl of chips](../../assets/articles/best-steak-restaurants-london/goodman.jpg)
 

@@ -51,12 +51,12 @@ The gallery is on St Martin's Place, behind the National Gallery, just off Trafa
 
 ## Tickets and what's on
 
-General admission is free. The gallery recommends [booking a free admission ticket](https://my.npg.org.uk/events?k=general%20admission) to guarantee entry and get updates before your visit. Exhibitions are ticketed separately, with off-peak prices Monday to Thursday and peak prices Friday to Sunday; the second figure on each ticket adds a donation.
+General admission is free. The gallery recommends [booking a free admission ticket](https://my.npg.org.uk/events?k=general%20admission) to guarantee entry and get updates before your visit. Exhibitions are ticketed separately, with off-peak prices Monday to Thursday and peak prices Friday to Sunday. The prices below are without the optional donation the gallery adds at checkout.
 
 | Exhibition | Dates | Where | Price |
 | --- | --- | --- | --- |
-| **Tim Walker's Fairyland: Love and Legends** | 9 October 2026 to 7 February 2027 | Floor 0 | £23 Monday to Thursday, £25 Friday to Sunday |
-| **Winston Taylor Photo Portrait Prize 2026** | 5 November 2026 to 17 January 2027 | Floor 2 | £10 Monday to Thursday, £12 Friday to Sunday |
+| **Tim Walker's Fairyland: Love and Legends** | 9 October 2026 to 7 February 2027 | Floor 0 | £23 Monday to Thursday, £25 Friday to Sunday {until=2027-02-07} |
+| **Winston Taylor Photo Portrait Prize 2026** | 5 November 2026 to 17 January 2027 | Floor 2 | £10 Monday to Thursday, £12 Friday to Sunday {until=2027-01-17} |
 | **Peter Blake: Pop Art Life** | 11 February to 23 May 2027 | | £19 Monday to Thursday, £21 Friday to Sunday |
 | **Mary Cassatt: Radical Impressionist** | 11 March to 13 June 2027 | | Tickets not yet on sale |
 | **Herbert Smith Freehills Kramer Portrait Award 2027** | 24 June to 10 October 2027 | | Free |
@@ -83,9 +83,9 @@ The annual photography prize, formerly the Taylor Wessing: 56 works chosen from 
 
 ### Free displays
 
-- **Gillian Wearing: Spiritual Family**, Room 31, Floor 1, to 10 January 2027: four works from Wearing's self-portrait series.
-- **Artist Focus: Issy Wood: Self-Portraits**, Room 32, Floor 1, to 28 February 2027.
-- **Common Ground**, Studio Gallery, Floor -2, to 31 January 2027: a display made in response to the gallery's 19th-century cartes-de-visite, the small photographic portraits Victorians swapped like calling cards.
+- **Gillian Wearing: Spiritual Family**, Room 31, Floor 1, to 10 January 2027: four works from Wearing's self-portrait series. {until=2027-01-10}
+- **Artist Focus: Issy Wood: Self-Portraits**, Room 32, Floor 1, to 28 February 2027. {until=2027-02-28}
+- **Common Ground**, Studio Gallery, Floor -2, to 31 January 2027: a display made in response to the gallery's 19th-century cartes-de-visite, the small photographic portraits Victorians swapped like calling cards. {until=2027-01-31}
 
 ---
 
@@ -112,7 +112,7 @@ The annual photography prize, formerly the Taylor Wessing: 56 works chosen from 
 
 ## Tours
 
-The gallery's own free tours are the cheapest way to have the collection explained (see [Tours and audio](#tours-and-audio) below). GetYourGuide sells independent guided tours of the gallery for readers who want a booked slot with a private option: the [National Portrait Gallery Guided Tour](https://www.getyourguide.com/activity/-t1138506?partner_id=WWP7I0R&cmp=national-portrait-gallery-guide) is 90 minutes from £30, covering British history from the Tudors to the early 20th century, rated 4.9 from 25 reviews. Book at least 10 hours ahead; cancellation is free.
+The gallery's own free tours are the cheapest way to have the collection explained (see [Tours and audio](#tours-and-audio) below). GetYourGuide sells independent guided tours of the gallery for readers who want a booked slot with a private option: the [National Portrait Gallery Guided Tour](https://www.getyourguide.com/activity/-t1138506?partner_id=WWP7I0R&cmp=national-portrait-gallery-guide) is 90 minutes from £30, covering British history from the Tudors to the early 20th century. Book at least 10 hours ahead; cancellation is free.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1138506" data-gyg-locale-code="en-GB" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -134,7 +134,7 @@ The collection hangs in date order. Start at the top and work down:
 
 The gallery rotates its pictures, partly to rest light-sensitive works on paper and photographs, so a drawing or photograph you have seen online may be in store. Each portrait's page on the [gallery's collection site](https://www.npg.org.uk/collections/) says whether it is on display and in which room. Those below are listed there as on display in December 2026.
 
-![A skylit gallery with dark blue walls hung with 18th-century portraits in gilt frames, and a figure in armour in a glass case in the middle of the room](../../assets/articles/national-portrait-gallery-guide/national-portrait-gallery-floor-3-room-10.jpg)
+![A skylit gallery with dark blue walls hung with 18th-century portraits in gilt frames, and a carved figure in a red coat and wig in a glass case in the middle of the room](../../assets/articles/national-portrait-gallery-guide/national-portrait-gallery-floor-3-room-10.jpg)
 
 *Room 10, Floor 3. Photo: [APK](https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery,_London,_Floor_3,_Room_10.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 

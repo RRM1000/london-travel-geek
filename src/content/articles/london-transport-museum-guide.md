@@ -135,7 +135,7 @@ Details are on the Museum's [Next stop, Christmas page](https://www.ltmuseum.co.
 | **Tuk Tuk café** | Daily 10:30–16:30 |
 | **24, 25 and 26 December 2026** | Closed |
 
-*Hours as of 7 December 2026, from [the Museum's opening times page](https://www.ltmuseum.co.uk/visit/opening-times). It is open 362 days a year, so 27 December to 31 January follows the daily hours above.*
+*Hours from [the Museum's opening times page](https://www.ltmuseum.co.uk/visit/opening-times). It is open 362 days a year, so 27 December to 31 January follows the daily hours above.*
 
 > ⚠️ **Closed 24 to 26 December 2026.** It reopens on 27 December.
 

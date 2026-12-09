@@ -101520,38 +101520,6 @@
       }
     ]
   },
-  "kuyafernando": {
-    "name": "Kuya Fernando",
-    "topics": [
-      "filipino"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
-    "hasAward": false,
-    "byTopic": {
-      "filipino": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
-        "tierCount": 2,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Eater London",
-        "url": "https://london.eater.com/maps/best-filipino-restaurants-london-where-to-eat-filipino-food",
-        "quote": "Doubling as a restaurant and grocery store... arroz caldo, ginger-infused rice served with Filipino fried chicken and a boiled egg"
-      },
-      {
-        "tier": "C",
-        "source": "London x London",
-        "url": "https://www.londonxlondon.com/filipino-restaurants-london/",
-        "quote": "the Pork Lechon Kawali... slow-roasted pork belly, complete with the perfect crispy crackling, garlic rice, and lechon sauce"
-      }
-    ]
-  },
   "lutobymarysanpablo": {
     "name": "Luto by Mary San Pablo",
     "topics": [
@@ -123534,8 +123502,8 @@
       "new-openings",
       "sushi"
     ],
-    "sourceCount": 8,
-    "tierSpread": "A1 B4 C2 E1",
+    "sourceCount": 9,
+    "tierSpread": "A1 B5 C2 E1",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -123558,8 +123526,8 @@
         "hasAward": false
       },
       "sushi": {
-        "sourceCount": 7,
-        "tierSpread": "A1 B3 C2 E1",
+        "sourceCount": 8,
+        "tierSpread": "A1 B4 C2 E1",
         "tierCount": 4,
         "hasAward": true
       }
@@ -123580,6 +123548,12 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-japanese-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
+        "quote": "#2 of 20, listed as Eel Sushi Bar (list re-read 9 December 2026)."
       },
       {
         "tier": "B",
@@ -123930,7 +123904,7 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
-        "quote": "#3 of 20. Seventh-floor Stratford room with woodfire-smoked starters; chef's sushi selection (8 pieces) £45 to £53; Wednesday live tuna carving."
+        "quote": "#4 of 20. Seventh-floor Stratford room with woodfire-smoked starters; chef's sushi selection (8 pieces) £45 to £53; Wednesday live tuna carving."
       },
       {
         "tier": "E",
@@ -223225,7 +223199,7 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
-        "quote": "#7 of 20. Soho handroll bar; set of three handrolls £24, a la carte rolls £9 to £16."
+        "quote": "#8 of 20. Soho handroll bar; set of three handrolls £24, a la carte rolls £9 to £16."
       },
       {
         "tier": "C",
@@ -260264,7 +260238,7 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
-        "quote": "#9 of 20. Ten-seat Soho counter; omakase £51.80 lunch, £74.80 dinner, £49 pre-theatre."
+        "quote": "#10 of 20. Ten-seat Soho counter; omakase £51.80 lunch, £74.80 dinner, £49 pre-theatre."
       },
       {
         "tier": "B",
@@ -260395,7 +260369,7 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
-        "quote": "#4 of 20. Soho conveyor belt since 1995, 45-minute dining policy, plates £3 to £5.20; closed Sundays."
+        "quote": "#5 of 20. Soho conveyor belt since 1995, 45-minute dining policy, plates £3 to £5.20; closed Sundays."
       },
       {
         "tier": "C",
@@ -260433,67 +260407,13 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
-        "quote": "#5 of 20. Izakaya with sashimi omakase £42; branches Shoreditch, Angel and Victoria."
+        "quote": "#6 of 20. Izakaya with sashimi omakase £42; branches Shoreditch, Angel and Victoria."
       },
       {
         "tier": "E",
         "source": "Reddit",
         "url": "https://www.reddit.com/r/LondonFood/comments/1x5kzwm/any_cheap_takeaway_sushi_shops/",
         "quote": "'Sanjugo 100%'; the asker agrees it is a sit-down dinner rather than quick takeaway."
-      }
-    ]
-  },
-  "atariya": {
-    "name": "Atari-Ya",
-    "topics": [
-      "sushi"
-    ],
-    "sourceCount": 6,
-    "tierSpread": "B1 C4 E1",
-    "tierCount": 3,
-    "hasAward": false,
-    "byTopic": {
-      "sushi": {
-        "sourceCount": 6,
-        "tierSpread": "B1 C4 E1",
-        "tierCount": 3,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-sushi-bars",
-        "quote": "#12 of 20. Wholesale fish supplier's cafes in Swiss Cottage and Golders Green; nigiri £2 to £4, handrolls £3.80 to £7.35."
-      },
-      {
-        "tier": "C",
-        "source": "Vittles",
-        "url": "https://www.vittlesmagazine.com/p/vittles-reviews-the-timeless-allure",
-        "quote": "Jonathan Nunn: 'the fish supplier turned sushi bar where I first tried good sushi'; at the pioneering branches you ate on the shop floor among wholesale bags of rice."
-      },
-      {
-        "tier": "C",
-        "source": "Hot Dinners",
-        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-sushi-takeaway-london-grab-and-go",
-        "quote": "The West Acton shop (7 Station Parade) is the pick for takeaway; sashimi from the fishmonger counter."
-      },
-      {
-        "tier": "C",
-        "source": "Secret London",
-        "url": "https://secretldn.com/best-sushi-london/",
-        "quote": "Hendon is the pick for sushi; also Golders Green on Finchley Road."
-      },
-      {
-        "tier": "C",
-        "source": "Washoku Guide",
-        "url": "https://washoku-guide.com/cities/london/sushi"
-      },
-      {
-        "tier": "E",
-        "source": "Reddit",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1x5kzwm/any_cheap_takeaway_sushi_shops/"
       }
     ]
   },
@@ -261028,6 +260948,54 @@
         "tier": "B",
         "source": "The Week",
         "url": "https://theweek.com/arts-life/food-drink/956549/best-japanese-restaurants-london"
+      },
+      {
+        "tier": "E",
+        "source": "Reddit",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1x5kzwm/any_cheap_takeaway_sushi_shops/"
+      }
+    ]
+  },
+  "atariya": {
+    "name": "Atari-Ya",
+    "topics": [
+      "sushi"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "C4 E1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "sushi": {
+        "sourceCount": 5,
+        "tierSpread": "C4 E1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Vittles",
+        "url": "https://www.vittlesmagazine.com/p/vittles-reviews-the-timeless-allure",
+        "quote": "Jonathan Nunn: 'the fish supplier turned sushi bar where I first tried good sushi'; at the pioneering branches you ate on the shop floor among wholesale bags of rice."
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-sushi-takeaway-london-grab-and-go",
+        "quote": "The West Acton shop (7 Station Parade) is the pick for takeaway; sashimi from the fishmonger counter."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-sushi-london/",
+        "quote": "Hendon is the pick for sushi; also Golders Green on Finchley Road."
+      },
+      {
+        "tier": "C",
+        "source": "Washoku Guide",
+        "url": "https://washoku-guide.com/cities/london/sushi"
       },
       {
         "tier": "E",

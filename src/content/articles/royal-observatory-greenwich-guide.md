@@ -57,7 +57,7 @@ RMG lists the closure as the **whole site, from 2 November 2026, long term**. Fi
 
 | Date | What happens |
 | :--- | :--- |
-| 2 November 2026 | The whole site closes |
+| 2 November 2026 | The whole site closed |
 | January 2027 | Tickets go on sale for the Meridian Courtyard |
 | Summer 2027 | The Meridian Courtyard, with the Prime Meridian line, reopens |
 | Spring 2028 | First Light is complete |

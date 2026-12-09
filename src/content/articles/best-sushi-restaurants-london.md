@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tu
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-07
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
@@ -39,7 +39,7 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 > - **Time Out's number one:** **Sushi Tetsu** in Clerkenwell, seven seats and omakase at £187, which Time Out calls one of the most sought-after bookings in the capital.
 > - **À la carte:** **Sumi** in Notting Hill (ten sources), with nigiri by the pair. Monday opens at 5.30pm.
 > - **Omakase for less:** **Sushi Kyu** in Soho, £51.80 at lunch per Time Out, with ten counter seats. Book.
-> - **By the piece:** **Eel Sushi** in Notting Hill (seven sources), from £4 a piece. Open noon to 10pm daily; the Evening Standard found a queue from noon.
+> - **By the piece:** **Eel Sushi** in Notting Hill (eight sources), from £4 a piece. Open noon to 10pm daily; the Evening Standard found a queue from noon.
 > - **The conveyor belt:** **Kulu Kulu** in Soho, with plates at £3 to £5.20 and a 45-minute dining policy. Closed Sundays.
 
 > 📊 **The evidence behind this guide.**
@@ -143,7 +143,7 @@ The fish is dry-aged, the technique the team first showed at Taka, and the menu 
 
 ### Eel Sushi, Notting Hill — walk-ins, from £4 a piece
 
-*£££ · 118 Talbot Road, W11 1JR · Cited by 7 sources · #2 of 20, Time Out · [book a table](https://www.sevenrooms.com/reservations/eelsushi)*
+*£££ · 118 Talbot Road, W11 1JR · Cited by 8 sources · #2 of 20, Time Out · [book a table](https://www.sevenrooms.com/reservations/eelsushi)*
 
 Condé Nast Traveller calls it "the coolest restaurant in West London", and the Evening Standard gave it five stars in June 2025. A boxy room clad in Swiss pine across the road from Dorian, with two six-person counters and a window.
 
@@ -205,7 +205,7 @@ The rice is "generally excellent", and rolls arrive one at a time across a centr
 
 ### Atari-Ya, Golders Green — a fish wholesaler's café
 
-*££ · 626 Finchley Road, NW11 7RR · Cited by 6 sources · [the restaurant's site](https://atariya.co.uk/restaurants/cafe-japan/)*
+*££ · 626 Finchley Road, NW11 7RR · Cited by 5 sources · [the restaurant's site](https://atariya.co.uk/restaurants/cafe-japan/)*
 
 **A wholesale fish supplier that sells to restaurants, with a café and shops of its own.** Jonathan Nunn's Vittles column calls the early branches the place he first tried good sushi, eaten on the shop floor among sacks of rice. The Golders Green restaurant trades as Atariya Café Japan; Hot Dinners rates the West Acton shop at 7 Station Parade for takeaway.
 

@@ -25,7 +25,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What time does Harrods open?"
-    a: "10am to 9pm Monday to Saturday, and 11.30am to 6pm on Sunday, when the first half hour is for browsing only and the tills open at noon (Harrods' plan your visit page, 25 November 2026). Check the same page for Christmas and New Year hours."
+    a: "10am to 9pm Monday to Saturday, and 11.30am to 6pm on Sunday, when the first half hour is for browsing only and the tills open at noon. Check the same page for Christmas and New Year hours."
   - q: "Does Harrods have a dress code?"
     a: "Harrods says it has no specific dress code for any of its restaurants, and that sportswear, including trainers, shorts and tracksuits, is allowed. It keeps the right to refuse entry to anyone it does not consider appropriately dressed."
   - q: "How much is afternoon tea at Harrods?"

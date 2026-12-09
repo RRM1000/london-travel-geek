@@ -177,7 +177,7 @@ Teenagers and adults who want to be scared have the [London Dungeon](/articles/l
 | From 4 January: Saturdays | 10:00–16:00 |
 | Tuesdays and Wednesdays, 5 to 27 January | Closed |
 
-*Hours as of 7 December 2026, from [Shrek's Adventure's opening hours page](https://www.shreksadventure.com/plan-your-visit/before-you-visit/opening-hours/). It has your date.*
+*Hours from [Shrek's Adventure's opening hours page](https://www.shreksadventure.com/plan-your-visit/before-you-visit/opening-hours/). It has your date.*
 
 Your ticket time is when you may enter and join the queue, not when the tour starts. If you miss the 15-minute window, entry depends on space that day.
 
