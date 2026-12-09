@@ -43,11 +43,13 @@ The flower market began as a Saturday market and moved to Sunday as the area's J
 
 Behind the stalls are more than 60 independent shops, cafés and galleries: garden shops, ceramics, gifts, vintage, a perfumer, bakeries and pubs. Most open on Sunday because the market does.
 
-**Ezra Street** runs off the south side of Columbia Road, halfway along. It is a cobbled lane with a courtyard, and it is where the cafés and places to sit are.
+**Ezra Street** runs off the north side of Columbia Road, beside the Royal Oak. It is a cobbled lane with a courtyard, and it is where the cafés and places to sit are.
 
 ![Flower and plant stalls under white and blue gazebos on Columbia Road, with shoppers walking along the road beside them](../../assets/articles/columbia-road-flower-market-guide/columbia-road-flower-stalls.jpg)
 
 *Flower stalls on Columbia Road. Photo: [Bex Walton](https://commons.wikimedia.org/wiki/File:Columbia_Road_Flower_Market_2026-06-07.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+{venue map columbia-road}
 
 ## What the stalls sell
 

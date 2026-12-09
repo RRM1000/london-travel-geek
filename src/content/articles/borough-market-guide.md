@@ -53,6 +53,10 @@ Borough Market is at **8 Southwark Street, SE1 1TL**, under the railway viaduct 
 
 The public areas are all on one level, with no steps or lifts, but there are cobbles in places and the passages run from 1.5 to 4 metres wide, so a Saturday afternoon is slow going with a pushchair or wheelchair. The **Borough Market Store**, just inside the main entrance, is step-free and is where to ask for help.
 
+The map shows the three areas, the railway viaducts overhead and the shops, stalls and restaurants in and round the market. Our picks are starred; tap one to jump to its entry.
+
+{venue map borough-market}
+
 ## Where to eat
 
 The stalls below are the ones the sources name most, from our [market stalls guide](/articles/best-market-stalls-london/#borough-market), which counts how many independent critics, guides and food channels name each trader. Hours are the traders' own listings on the market's site. **None takes bookings**, and most close on Mondays.
