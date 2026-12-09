@@ -343,7 +343,7 @@ Almost nothing opens on 25 December, no transport runs, and what does open is a 
 
 Our [December guide](/articles/things-to-do-in-london-in-december/) has the detail. The last days of the season, to 10 January, are in our [January guide](/articles/things-to-do-in-london-in-january/).
 
-**Shopping on the same trip?** Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the theatre deals.
+**Shopping on the same trip?** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours on 26 December and the January sales.
 
 **Deciding whether December is worth it against the rest of the year?** [Best Time to Visit London](/articles/best-time-to-visit-london/) sets its weather, crowds and cost against every other month.
 

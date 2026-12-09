@@ -71,7 +71,7 @@ London restaurant offers fall into a few types: two meals for the price of one, 
 
 {deals list=food-deals-london#percentage-off-deals}
 
-Black Friday restaurant and food offers are on our [Black Friday in London](/articles/black-friday-london/) page. Franco Manca's student 20% is on the [student discounts page](/articles/student-discounts-london/). Homies on Donkeys, CRATE Brewery and Prezzo run theirs on a single day and are in the [day-by-day tables](#deals-by-day-of-the-week).
+Franco Manca's student 20% is on the [student discounts page](/articles/student-discounts-london/). Homies on Donkeys, CRATE Brewery and Prezzo run theirs on a single day and are in the [day-by-day tables](#deals-by-day-of-the-week).
 
 ---
 

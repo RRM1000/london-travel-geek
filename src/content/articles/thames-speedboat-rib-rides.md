@@ -84,7 +84,6 @@ Prices are the operators' own "from" figures in November 2026 and rise on peak d
 - **Blasts from Tower Millennium Pier** put speed ahead of commentary. **Tower RIB Blast** is 20 minutes of Docklands to Canary Wharf and back, **£37** adult and £33 child. **Ultimate Tower RIB Blast** and **Tower Beast Ride** are 40 minutes to the Thames Flood Barrier, £57 adult and £52 child.
 - **Experiences from Westminster or Embankment Pier** open with guided commentary on the landmarks. **Canary Wharf Experience** is 45 minutes at £57, and the **Thames Barrier Experience** is 70 minutes at £74 adult and £61 child.
 - **Private hire only:** the 60-minute **Ultimate Spy Experience** with a James Bond theme and the 35-minute transfers between Tower and Westminster or Embankment are for a whole boat of 12, from £525.
-- **Black Friday:** 30% off trips and gift vouchers is available to book by 30 November 2026 for travel by 31 March 2027.
 
 **The rules:** pregnant passengers and anyone with a heart or back complaint cannot travel. There is a **minimum weight of 15kg**, no maximum age or weight, and lifejackets fit all sizes. Children under 14 must be with an adult over 18. Passengers aged 14 to 17 can ride without an adult with parental consent. Disabled passengers travel with a carer and must be able to step into the boat. Bags no bigger than hand luggage go under the seat, as there is no storage at the piers. Changes need seven days' notice and cost £35 per booking.
 

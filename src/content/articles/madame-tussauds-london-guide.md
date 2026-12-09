@@ -110,11 +110,11 @@ On GetYourGuide, the <a href="https://www.getyourguide.com/activity/-t432130?par
 
 The pass covers Madame Tussauds, the London Eye, SEA LIFE, the London Dungeon and Shrek's Adventure, plus Merlin's theme parks: Alton Towers, Thorpe Park, Chessington, LEGOLAND Windsor and Warwick Castle among them. Passholders must still [pre-book a Tussauds slot](https://www.madametussauds.com/london/tickets-prices/other-options/annual-pass-pre-book/).
 
-| Pass | Full price | Black Friday price, to 6 December 2026 | Exclusion dates |
-| :--- | :--- | :--- | :--- |
-| **Essential** | £139 | £99 | Up to 40 days a year, including 19 and 26–27 December 2026 |
-| **Gold** | £239 | £169 | Alton Towers fireworks only |
-| **Platinum** | £299 | £229 | None |
+| Pass | Price | Exclusion dates |
+| :--- | :--- | :--- |
+| **Essential** | £139 | Up to 40 days a year, including 19 and 26–27 December 2026 |
+| **Gold** | £239 | Alton Towers fireworks only |
+| **Platinum** | £299 | None |
 
 *Prices from [Madame Tussauds' annual passes page](https://www.madametussauds.com/london/tickets-prices/ways-to-visit/annual-passes/), November 2026.*
 

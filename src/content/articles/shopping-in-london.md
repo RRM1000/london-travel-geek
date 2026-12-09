@@ -281,13 +281,13 @@ The percentages are off list price rather than off what the item last sold for, 
 
 **Shop on a weekday morning.** Saturday afternoon on Oxford Street has the same shops as a weekday, with more people in them.
 
-**Black Friday sales run to Cyber Monday, 30 November 2026.** Our [Black Friday guide](/articles/black-friday-london/) has Bicester Village and the outlets, and how to avoid the crowds.
+**The next sales are on Boxing Day, 26 December 2026, followed by the January sales.** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours, and our [Black Friday guide](/articles/black-friday-london/) has Bicester Village and the outlets, and how to avoid the crowds.
 
 ---
 
 ## Continue planning your London trip
 
-- 🏷️ **[Black Friday in London](/articles/black-friday-london/)** — late hours, the outlets and the deals on 27 November
+- 🏷️ **[Black Friday in London](/articles/black-friday-london/)** — late hours and the outlets; the next one is 26 November 2027
 - 🏪 **[The Best Markets in London](/articles/best-london-markets/)** — every market, and what day it runs
 - 🍽️ **[The Best Street Food in London](/articles/best-street-food-london/)** — the food halls, compared
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** — including a day that costs nothing

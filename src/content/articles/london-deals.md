@@ -73,7 +73,7 @@ The offers ending soonest come first, then deals that run every day. Click one f
 
 ## Seasonal
 
-- 🛍️ **[Black Friday in London](/articles/black-friday-london/)**: which shops open late, the outlets, and the theatre deals already on sale.
+- 🛍️ **[Black Friday in London](/articles/black-friday-london/)**: which shops open late and where to shop; the next one is 26 November 2027.
 - 🥂 **[January restaurant deals](/articles/january-restaurant-deals-london/)**: set lunches, Dry January drinks and Veganuary offers for January 2027.
 - 🥞 **[Pancake Day in London](/articles/pancake-day-london/)**: the City pancake races on Tuesday 9 February 2027, and My Old Dutch's £7.50 Monday.
 - 💐 **[Mother's Day in London](/articles/mothers-day-london/)**: The Ritz's Mother's Day lunch, roasts and afternoon tea for Sunday 7 March 2027.

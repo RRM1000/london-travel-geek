@@ -164,7 +164,7 @@ First, the arithmetic almost everyone gets wrong. **VAT is already inside the pr
 
 * **Bicester Village.** Direct from **London Marylebone in 56 minutes** on Chiltern Railways, and the station is a **two-minute walk** from the Village. **Oyster and contactless are not valid** on that line, so buy a ticket; there is a Bicester kiosk at Marylebone, open 08:45–16:30 daily. Our [Bicester Village guide](/articles/bicester-village-day-trip/) covers the coach and the trips as well.
 * **The sales.** Late December into January, and late June into July — deeper than the year-round outlet discounts, and no shipping to arrange. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the winter dates and hours.
-* **Black Friday.** Sales run to Cyber Monday, 30 November 2026. Our [Black Friday guide](/articles/black-friday-london/) has the outlets and the theatre deals.
+* **Boxing Day and the January sales.** Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours on 26 December and when the January sales start.
 
 ---
 
@@ -178,7 +178,7 @@ First, the arithmetic almost everyone gets wrong. **VAT is already inside the pr
 - 👗 **[Vintage shopping in London](/articles/vintage-shopping-london/)** — shops, markets, charity shops and fairs, by area
 - 🏬 **[Oxford Street](/articles/oxford-street-guide/)** — the traffic-free stretch, the department stores and the streets off it
 - 🛍️ **[London department stores compared](/articles/london-department-stores-compared/)** — Harrods, Selfridges, Liberty, Fortnum & Mason, Harvey Nichols and John Lewis side by side
-- 🏷️ **[Black Friday in London](/articles/black-friday-london/)** — where to shop on 27 November and which stores open late
+- 🏷️ **[Black Friday in London](/articles/black-friday-london/)** — where to shop and which stores open late; the next one is 26 November 2027
 - 🏪 **[The Best Markets in London](/articles/best-london-markets/)** — and what day each one actually runs
 - ✈️ **[Heathrow to Central London](/articles/heathrow-airport-to-london/)** — every route, and what each costs
 - 🚆 **[Gatwick to London](/articles/gatwick-airport-to-london/)** — the fast train against the cheap coach
