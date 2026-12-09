@@ -33,7 +33,7 @@ heroImage: "../../assets/articles/black-friday-london/black-friday-sale-window.j
 heroImageAlt: "A Calvin Klein shop window with a red Black Friday poster offering up to 50% off, beside three mannequins in winter jackets"
 ---
 
-> 💡 **The Short Version:** **Black Friday 2026 has finished.** It was Friday 27 November, and the shop and outlet offers ended with Cyber Monday on 30 November. **The next sale is Boxing Day, Saturday 26 December**, then the January sales: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours and the start dates, and our [London deals page](/articles/london-deals-this-month/) has the offers running now. **Black Friday 2027 is Friday 26 November**, and the shops below are where to be on the day.
+> 💡 **The Short Version:** **Black Friday 2026 has finished.** It was Friday 27 November; the shop and outlet offers ended with Cyber Monday on 30 November, and the theatre ticket sales on 7 December. **The next sale is Boxing Day, Saturday 26 December**, then the January sales: our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the hours and the start dates, and our [London deals page](/articles/london-deals-this-month/) has the offers running now. **Black Friday 2027 is Friday 26 November**, and the shops below are where to be on the day.
 
 *Updated 9 December 2026.*
 

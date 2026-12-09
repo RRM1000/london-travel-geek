@@ -58,7 +58,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 - **Tommy Hilfiger at [London Designer Outlet](https://www.londondesigneroutlet.com/)** takes up to 60% off from 3 to 31 December, and Puma up to 50% off its outlet prices.
 - **Harrods** took up to 60% off selected lines in its 2025 winter sale.
 
-Black Friday's offers ended on 30 November; our [Black Friday guide](/articles/black-friday-london/) covers that sale.
+Black Friday's shop offers ended on 30 November and its theatre sales on 7 December; our [Black Friday guide](/articles/black-friday-london/) covers that sale.
 
 ## Opening hours on Boxing Day and New Year's Day
 
