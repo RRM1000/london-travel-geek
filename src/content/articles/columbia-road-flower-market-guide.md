@@ -49,8 +49,6 @@ Behind the stalls are more than 60 independent shops, cafés and galleries: gard
 
 *Flower stalls on Columbia Road. Photo: [Bex Walton](https://commons.wikimedia.org/wiki/File:Columbia_Road_Flower_Market_2026-06-07.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-{venue map columbia-road}
-
 ## What the stalls sell
 
 Cut flowers, dried flowers, house plants, succulents and cacti, herbs, bulbs, bedding plants, shrubs and small trees. Stock follows the seasons: herbs from spring, and in December Christmas trees, wreaths and foliage.
