@@ -5,7 +5,7 @@ description: "One judged championship, the sources that name each place, and the
 heroImage: "../../assets/articles/best-fried-chicken-london/butchies-tenders-hero.jpg"
 heroImageAlt: "Buttermilk-fried chicken tenders on a metal tray lined with branded paper, with cheese-covered fries alongside"
 publishedAt: 2026-09-12
-updatedAt: 2026-12-04
+updatedAt: 2026-12-10
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-20
@@ -36,6 +36,7 @@ Ask who fries the best chicken in London and you get two answers that do not ove
 Britain's only judged fried chicken competition ran for the first time in January 2026 and gave the title to **20Ft Fried Chicken**, a West End operation that appears on **no editorial list**. The place named by more independent sources than anything else in the city is **Good Friend**, a Taiwanese counter in Chinatown that has never won anything.
 
 > 💡 **The Short Version.**
+> **The best fried chicken in London has two answers: 20Ft Fried Chicken off Oxford Street won Britain's only judged fried chicken championship, and Good Friend in Chinatown is the place the most independent sources name.** For chicken tenders, go to Butchies.
 > - **The champion:** **20Ft Fried Chicken** on Holles Street, which won the Fried Chicken Championships 2026 with its hot chicken burger. It also has a counter at Market Halls Paddington.
 > - **The Chinatown counter:** **Good Friend** on Little Newport Street, for popcorn chicken shaken with up to twelve seasoning powders. There is nearly always a queue, and it moves fast.
 > - **Joint second:** **Butchies** in Shoreditch (eight sources), where Time Out says the tenders are the better order than the sandwich.
@@ -55,8 +56,8 @@ Britain's only judged fried chicken competition ran for the first time in Januar
 | **Chinatown & Leicester Square** | Good Friend |
 | **Soho & Oxford Street** | Bao, Kricket, Manna (Arcade Food Hall), 20Ft (Holles Street), CheeMc Soho |
 | **Covent Garden** | Lucky's Hot Chicken (Seven Dials Market) |
-| **Shoreditch** | Butchies, Smoking Goat |
-| **Canada Water** | Chick'N'Sours (Corner Corner) |
+| **Shoreditch & Spitalfields** | Butchies, Smoking Goat, Fortune Fried Chicken (Old Spitalfields Market), Coqfighter (Liverpool Street) |
+| **East London** | Chick'N'Sours (Corner Corner, Canada Water), Morley's (Brick Lane), Butchies and Coqfighter (Canary Wharf) |
 | **Elephant & Castle** | CheeMc, La Barra |
 | **North London** | Chick King (Tottenham) |
 | **South London** | Morley's (everywhere) |
@@ -75,7 +76,7 @@ The **Fried Chicken Championships** was held in January 2026: four judges, five 
 
 *£ · Holles Street, W1 · 2 min from Oxford Circus · Champion, Fried Chicken Championships 2026*
 
-**It won on the 20Ft Hot Chicken Burger.** None of the seven mastheads or two blogs we collected names it. It trades from a joint kitchen with Black Bear Burger at Market Halls Oxford Street on Holles Street, just behind Oxford Street, and from the same pairing at Market Halls Paddington.
+**It won on the 20Ft Hot Chicken Burger,** and no editorial list names it. It trades from a joint kitchen with Black Bear Burger at Market Halls Oxford Street on Holles Street, just behind Oxford Street, and from the same pairing at Market Halls Paddington.
 
 ![Fried chicken tenders on branded chicken shop paper beside crinkle-cut fries and a rice bowl under a thick orange sauce, on a metal tray](../../assets/articles/best-fried-chicken-london/20ft-fried-chicken.jpg)
 
@@ -103,7 +104,7 @@ The **Fried Chicken Championships** was held in January 2026: four judges, five 
 
 Tied with Chick'N'Sours on points, and it won the championship's Bloggers' Choice Award with its kimchi honey butter tenders. It is known for buttermilk-fried **chicken sandwiches**, but Time Out says **the tenders are the better order**. Besides Shoreditch (22 Rivington Street), there are kitchens at Market Halls Canary Wharf and Market Halls Victoria.
 
-They arrive with house BBQ sauce as standard. Order extra dips; skip the blue cheese, which Time Out describes as watery.
+They arrive with house BBQ sauce as standard. Order extra dips; skip the blue cheese, which Time Out describes as watery. For chicken tenders in London, this is the one to try first: Time Out rates them above the sandwich, and the kimchi honey butter tenders won the championship's Bloggers' Choice Award.
 
 ### Fortune Fried Chicken — third place, in a market stall
 

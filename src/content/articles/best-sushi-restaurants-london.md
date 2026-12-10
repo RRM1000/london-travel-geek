@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tu
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-04
 sites: [london]
@@ -30,11 +30,8 @@ faq:
     a: "For an omakase counter, yes, and early: Sushi Tetsu is a seven-seat counter with a waiting list, Takahashi opens each month's bookings on the 1st of the month before, and ENDO in Chelsea sells two-month blocks on its own site only, and January and February 2027 are fully booked, with a waiting list. À la carte rooms such as Sushi Atelier, Sumi and Eel Sushi take bookings and walk-ins. Kulu Kulu and Sushi Show are walk-in."
 ---
 
-**Sushi in London is five different meals.** At one end is a seven-seat counter where a chef serves every piece of nigiri to you in turn; at the other is a plate off a conveyor belt for £3. This guide is sorted by how the meal is served, because that settles the price, the booking and the mood before you look at a menu.
-
-It covers restaurants where sushi, sashimi or handrolls are what the kitchen is known for. A Japanese room with a sushi counter among a much longer menu is in a short section near the end, and the [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) covers ramen, izakaya, yakitori and kaiseki.
-
 > 💡 **The Short Version.**
+> **The best sushi in London: Sushi Tetsu in Clerkenwell is Time Out's number one, Sushi Kanesaka in Mayfair holds the Michelin star and is named by the most sources, and Sumi in Notting Hill is the best-backed room where you order à la carte. For the best omakase in London under £100, go to Sushi Kyu in Soho or Cubé in Mayfair.**
 > - **The most cited:** **Sushi Kanesaka** in Mayfair (13 sources), one Michelin star. Time Out puts the omakase at £420 a head before drinks and service, for dinner Tuesday to Saturday.
 > - **Time Out's number one:** **Sushi Tetsu** in Clerkenwell, seven seats and omakase at £187, which Time Out calls one of the most sought-after bookings in the capital.
 > - **À la carte:** **Sumi** in Notting Hill (ten sources), with nigiri by the pair. Monday opens at 5.30pm.
@@ -46,6 +43,10 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 > **29 independent sources carrying 369 citations** across **140 named restaurants**. **79 restaurants are named by two or more independent sources.**
 > **Built on:** Michelin, the Good Food Guide and Harden's; lists from Time Out, The Infatuation, Condé Nast Traveller, Hot Dinners and others; YouTube and Reddit.
 > *Evidence built 17 October 2026 · [How we rank →](/how-we-rank/)*
+
+**Sushi in London is five different meals.** At one end is a seven-seat counter where a chef serves every piece of nigiri to you in turn; at the other is a plate off a conveyor belt for £3. This guide is sorted by how the meal is served, because that settles the price, the booking and the mood before you look at a menu.
+
+It covers restaurants where sushi, sashimi or handrolls are what the kitchen is known for. A Japanese room with a sushi counter among a much longer menu is in a short section near the end, and the [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) covers ramen, izakaya, yakitori and kaiseki.
 
 ## Booking at a glance
 
@@ -215,9 +216,23 @@ Time Out's July 2026 list put nigiri at **£2 to £4** and handrolls at £3.80 t
 
 ---
 
-## Omakase counters
+## The best omakase in London
 
 Omakase means "I leave it up to you": you sit at a counter, the chef chooses, and the pieces arrive one at a time. Lunch menus are cheaper and shorter. Maru, Sushi Kyu and Tobi Masa are described above.
+
+| Omakase | Price a head | Seats | The deciding fact |
+| --- | --- | --- | --- |
+| [Sushi Kyu](#sushi-kyu-soho--ten-seats-from-5180), Soho | £51.80 lunch (Time Out), £89 | 10 | Open daily |
+| [Cubé](#cubé-mayfair--omakase-at-a-counter-or-a-table), Mayfair | £95 lunch, £138 | Counter and tables | Sit at the counter for piece-by-piece service |
+| [Mayha](#mayha-marylebone--eleven-seats-with-a-lunch-you-can-walk-into), Marylebone | £100 lunch, £200 dinner | 11 | Walk-ins welcome at lunch |
+| [Kikuchi](#kikuchi-fitzrovia--a-sushi-bar-since-1998), Fitzrovia | £130 (Good Food Guide) | Counter | Closed Sunday |
+| [Takahashi](#takahashi-south-wimbledon--eight-guests-a-night), South Wimbledon | £170 plus service | 8 a night | Each month's bookings open on the 1st of the month before |
+| [Sushi Amamoto](#sushi-amamoto-mayfair--formerly-taku), Mayfair | £180 lunch, £380 | 16 | Wednesday to Saturday only |
+| [Sushi Tetsu](#sushi-tetsu-clerkenwell--number-one-on-time-outs-list), Clerkenwell | £187 (£167 Saturday lunch) | 7 | Time Out's number one; a waiting list |
+| [Juno](#juno-notting-hill--six-seats-at-the-back-of-a-mexican-restaurant), Notting Hill | £230, paid when you book | 6 | Over-14s only |
+| [Luna Omakase](#luna-omakase-the-city--twelve-seats-on-the-ninth-floor), the City | £230, paid when you book | 12 | Ninth-floor skyline view |
+| [The Araki](#the-araki-mayfair--one-menu-310), Mayfair | £310 | 9 at the counter | One menu, no meat, no alternatives |
+| [Sushi Kanesaka](#sushi-kanesaka-mayfair--the-michelin-star), Mayfair | £420 (Time Out) | Counter | One Michelin star, 2026 guide; closed 1 to 21 January 2027 |
 
 ### The Araki, Mayfair — one menu, £310
 

@@ -3,7 +3,7 @@ title: "The Best Fish and Chips in London, Cross-Referenced Across Every Major G
 seoTitle: "Best Fish and Chips London 2026: Ranked by Consensus"
 description: "Not our opinion. Every chippy here is ranked by how many independent guides, awards and reviewers name it — from beef dripping in Bloomsbury to matzo meal in West Hampstead."
 publishedAt: 2026-08-26
-updatedAt: 2026-12-01
+updatedAt: 2026-12-10
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-26
@@ -30,6 +30,7 @@ faq:
 Every shop below is placed by how many independent awards, critics and reviewers name it. Two things came out of the numbers: **the most-cited chippy in London is only fifteenth on Time Out's list**, and **the two shops with an actual award are not the two everybody writes about**.
 
 > 💡 **The Short Version.**
+> **The best fish and chips in London, on the evidence: Poppies in Spitalfields is the most recommended, The Fryer's Delight in Bloomsbury is the one still frying in beef dripping, and Golden Union in Soho is one of the six finalists for Restaurant of the Year at the National Fish and Chip Awards 2027.**
 > - **The most cited:** **Poppies** in Spitalfields (eight sources), done out as a fifties chip shop and trading since 1952. Its site has a Book a Table button.
 > - **Beef dripping:** **The Fryer's Delight** in Bloomsbury (seven sources), still frying in dripping, so nothing on the menu is vegetarian. Walk-in.
 > - **The awards:** **Brockley's Rock** was the only London shop among the National Fish and Chip Awards 2026 final ten for Takeaway of the Year, and **Stones** in Acton is on the 40-shop shortlist. Stones is closed Monday.
@@ -78,6 +79,8 @@ Every shop below is placed by how many independent awards, critics and reviewers
 ## The two with an award
 
 The **National Fish and Chip Awards**, run by the National Federation of Fish Friers, is the only national award for the category. Its Takeaway of the Year category runs a forty-shop shortlist down to twenty, then ten, then a winner announced each February. Two of the forty shops on the 2026 shortlist were in London, and one of them made the final ten. The Scrap Box in York took the title at the ceremony on 25 February 2026.
+
+**The 2027 awards are under way.** [Golden Union](#golden-union-fish-bar-soho) in Soho is one of six finalists for Restaurant of the Year, named by the National Federation of Fish Friers on 8 December 2026. For Takeaway of the Year 2027, three London shops made the shortlist of 40 (Chipping Wharf in Bow, Fish! Kitchen at Borough Market and Skipjacks in Harrow), and none reached the final ten. Both winners are announced on 24 February 2027.
 
 ### Brockley's Rock, Brockley
 
@@ -182,7 +185,7 @@ Fish delivered daily and fried to a traditional recipe, with big portions and ch
 
 *££ · Soho · 6 min from Oxford Circus · Cited by 5 sources · #17, Time Out*
 
-**The Soho option**, for fish and chips inside the theatre district.
+**The Soho option**, for fish and chips inside the theatre district, and **one of six finalists for Restaurant of the Year at the National Fish and Chip Awards 2027**, the only one in London. The winner is announced on 24 February 2027.
 
 Open since 2008, with fish cooked to order from sustainable sources, homemade tartare sauce and **mushy peas**, and pies and fishcakes made on the premises. There is a jukebox in the dining room, and plant-based fish and chips on the menu.
 
@@ -440,7 +443,7 @@ Several of London's best fish and chips are served in dining rooms rather than c
 * **Ask for scraps.** The loose bits of fried batter, free at most counters, and never listed on a menu.
 * **Most chippies close one day a week**, usually Sunday or Monday, and some close between lunch and dinner.
 * **Cash only** at Michael's Fish Bar.
-* **A citation count is not an award.** Only two shops on this page have been judged by anyone, and neither is one of the famous ones.
+* **A citation count is not an award.** Only three shops on this page have been through the National Fish and Chip Awards judging: Brockley's Rock, Stones and Golden Union.
 
 ---
 

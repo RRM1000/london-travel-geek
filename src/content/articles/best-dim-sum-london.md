@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/assorted-dim-sum-in-bamboo-steame
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-25
-updatedAt: 2026-10-26
+updatedAt: 2026-12-10
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -29,16 +29,14 @@ faq:
     a: "Three to four plates per person. Har gau (prawn dumplings) and siu mai are the standards every kitchen is judged on. Xiao long bao are Shanghainese rather than Cantonese — Dumplings' Legend folds them in front of the queue."
 ---
 
-**The best dim sum in London is at Royal China on Baker Street, with A. Wong in Victoria for a two-Michelin-starred lunch. In Chinatown, Tao Tao Ju is the refined room and Joy King Lau the trolley-era one.**
-
-**Most dim sum halls stop serving around 5pm.** It is a lunch, not a dinner.
-
 > 💡 **The Short Version.**
+> **The best dim sum in London is at Royal China on Baker Street, with A. Wong in Victoria for a two-Michelin-starred lunch. The best dim sum in Chinatown: Tao Tao Ju for the refined room, Orient London for the longest menu, and Joy King Lau for trolley-era dim sum.**
 > - **The benchmark:** **Royal China** on Baker Street. No bookings at weekend lunch, so expect a queue, though tables turn fast.
 > - **The cheap way into two stars:** **A. Wong** in Victoria. Dim sum is served at lunch only, Wednesday to Saturday, from £5 a piece. Closed Sunday and Monday.
 > - **The refined end of Chinatown:** **Tao Tao Ju**, two minutes from Leicester Square.
 > - **Half the price:** **Dragon Castle** in Walworth, a Cantonese banqueting room serving dim sum through the day.
 > - **Open late:** **Yauatcha City** in Broadgate, noon to midnight Monday to Wednesday and to 1am Thursday to Saturday. Closed Sundays.
+> - **Timing:** most dim sum halls stop serving the full menu in the late afternoon (Orient London at 4:45pm). It is a lunch, not a dinner.
 
 > 📘 **No paid placements.**
 
@@ -58,8 +56,10 @@ faq:
 
 | If you are near… | Where to eat |
 | --- | --- |
-| **Chinatown & Leicester Square** | Tao Tao Ju, Plum Valley, Joy King Lau, Dumplings' Legend, Orient London |
-| **Soho** | BaoziInn |
+| **Chinatown & Leicester Square** | Tao Tao Ju, Orient London, Plum Valley, Joy King Lau, Dumplings' Legend, BaoziInn |
+| **St James's** | Imperial Treasure |
+| **King's Cross** | Dim Sum & Duck |
+| **Royal Docks** | Yi-Ban |
 | **The City** | Yauatcha City |
 | **Marylebone** | Royal China |
 | **Victoria** | A. Wong |
@@ -77,9 +77,9 @@ faq:
 
 *£££ · 8 min from Bond Street · no bookings at peak*
 
-A black-and-gold banquet hall on Baker Street where weekend dim sum runs at high volume.
+A black-and-gold banquet hall at 24–26 Baker Street where weekend dim sum runs at high volume. Order har gau, then the char siu cheung fun (rice noodle rolls with barbecued pork), the turnip cake and a plate of crispy chilli beef, the last three being the dishes The Infatuation singles out.
 
-**No bookings at weekend lunch**: expect a queue down Baker Street, though tables turn fast. Loud, built for groups and families.
+**No bookings at weekend lunch**: expect a queue down Baker Street, though tables turn fast. Loud, built for groups and families. It opens at noon Monday to Saturday and 11am on Sunday. The group also runs a Royal China in Chinatown and one at Canary Wharf.
 
 ![Four har gau prawn dumplings in a bamboo steamer, their pleated translucent wrappers showing the prawn inside](../../assets/articles/best-dim-sum-london/royal-china-har-gau.jpg)
 
@@ -105,7 +105,17 @@ The only **two-Michelin-starred Chinese restaurant in Europe**. Andrew Wong cook
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-dim-sum-london-london-chinatown-food-tour" data-gyg-partner-id="WWP7I0R" data-gyg-q="London Chinatown food tour"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-## Chinatown
+## The best dim sum in Chinatown
+
+Chinatown's dim sum rooms sit within three minutes of each other on Gerrard Street, Lisle Street and the edge of Wardour Street, so if one has a queue, walk to the next. Tao Tao Ju (above) is the refined one.
+
+### Orient London
+
+*£££ · 15 Wardour Street, by the Chinatown gate*
+
+A menu of around 70 dim sum, served until 4:45pm, after which only a steamed platter is available. Order the XO fried turnip cake, the mixed cheung fun and the roast pork puffs, the three The Infatuation picks out.
+
+**Bookings are not taken before 5:30pm on Saturday, Sunday and bank holidays**, so weekend dim sum is walk-in. It opens at noon Monday to Thursday and 11:30am on Sunday ([the restaurant's site](https://www.orientlondon.com/)).
 
 ### Plum Valley
 
@@ -135,13 +145,15 @@ Northern Chinese street food in a room done out in **Communist-era poster kitsch
 
 **££, on Romilly Street, a few minutes' walk north of Chinatown across Shaftesbury Avenue.**
 
+## Beyond Chinatown
+
 ### Dim Sum & Duck, King's Cross
 
 *££ · Cantonese · walk-in*
 
 Handmade dumplings and roast meats hanging in the window, on King's Cross Road.
 
-The name is the menu: dim sum, and Cantonese roast duck carved to order. Cheaper and less polished than Chinatown.
+The name is the menu: dim sum, and Cantonese roast duck carved to order. Order the prawn and chive dumplings, the char siu cheung fun and a plate of beef ho fun. Cheaper and less polished than Chinatown, and The Infatuation puts it near the top of its London dim sum list.
 
 ### Yauatcha City, Broadgate
 
@@ -156,6 +168,12 @@ The Broadgate branch of Yauatcha (the Soho original is closed for refurbishment 
 A Cantonese dining room over the Royal Albert Dock with **City Airport's runway through the window**.
 
 **Dim sum is served until 4.30pm only, and it closes on Thursdays.** Book a few days ahead. It's six minutes from Royal Albert on the DLR.
+
+### Imperial Treasure, St James's
+
+*££££ · 9 Waterloo Place, SW1*
+
+A formal Cantonese dining room off Pall Mall, and the dim sum room on this page for a business lunch. The cheapest way in is the **dim sum set lunch at £40 a head**, served at lunch Monday to Friday, with a glass of wine or a cocktail for £8 more until 3pm (prices December 2026). It closes on 24 and 25 December 2026.
 
 ## Best value
 
@@ -208,6 +226,17 @@ Dim sum in a **bar-led room** rather than a banquet hall, open into the evening:
 *Xiao long bao at Din Tai Fung.*
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-dim-sum-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
+## What to order at dim sum
+
+| Dish | Where it is the order | What it is |
+| --- | --- | --- |
+| **Har gau** | Royal China, Dragon Castle | Prawn dumplings in a translucent, pleated wheat-starch wrapper; the test of a kitchen |
+| **Siu mai** | Dragon Castle, Pearl Liang | Open-topped pork and prawn dumplings in a yellow wrapper |
+| **Cheung fun** | Tao Tao Ju, Orient London, Royal China | Steamed rice noodle rolls around prawn, barbecued pork or fried dough, in sweet soy |
+| **Char siu bao** | Dragon Castle | Fluffy steamed buns filled with barbecued pork |
+| **Turnip cake** | Royal China, Orient London (XO fried) | Pan-fried slabs of steamed radish and rice flour with dried shrimp and sausage |
+| **Xiao long bao** | Din Tai Fung, Dumplings' Legend | Shanghainese soup dumplings; bite a hole and drink the broth first |
 
 ## What to know
 
