@@ -5,7 +5,7 @@ description: "London's February half term is 15 to 19 February 2027 for most sta
 heroImage: "../../assets/articles/best-museums-london/science-museum-ground-floor-gallery.jpg"
 heroImageAlt: "A black Victorian steam locomotive in the foreground with vintage cars and a biplane suspended overhead in the Science Museum's main hall, and a family looking at a display case"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-04
+updatedAt: 2026-12-10
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -15,6 +15,8 @@ draft: false
 faq:
   - q: "When is February half term 2027 in London?"
     a: "Monday 15 to Friday 19 February 2027 for most London state schools. Camden, Lambeth, Lewisham and Royal Greenwich all publish those dates, with pupils back on Monday 22 February. Academies, free schools and independent schools set their own, so check with the school."
+  - q: "What is on for families in London in February half term 2027?"
+    a: "The Southbank Centre's Imagine festival for under-12s, much of it free; a free Lunar New Year day at the National Maritime Museum in Greenwich on Saturday 13 February, 10am to 4pm, with lion dances and lantern and shadow-puppet workshops; Chinatown's New Year celebrations, which run to 20 February; Hogwarts House Spirit at the Harry Potter studio tour; and the free museums, of which Young V&A is built for children."
   - q: "Is there a Tube strike in February half term 2027?"
     a: "Yes. RMT Tube drivers strike for 24 hours from noon on Wednesday 17 February 2027, in the middle of half term, and again from noon on 23 and 25 February. Plan Wednesday afternoon and Thursday morning around buses or somewhere walkable."
   - q: "Do you need to book the Natural History Museum in half term?"
@@ -38,6 +40,7 @@ Half term puts most of London's state-school children on holiday in the same wee
 | Date | What happens |
 | --- | --- |
 | Sat 13 to Sun 21 Feb | The nine days most families have off |
+| Sat 13 Feb | Free Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm |
 | Sun 14 Feb | Valentine's Day; England v France at Twickenham, 3.10pm |
 | Wed 17 Feb | RMT Tube strike from noon to noon on Thursday 18 February |
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm; Chinatown's New Year celebrations end that day |
@@ -75,7 +78,7 @@ Half term puts most of London's state-school children on holiday in the same wee
 
 ### Lunar New Year in Chinatown
 
-**Chinatown London's Chinese New Year celebrations run from 6 to 20 February 2027**, so the lanterns are still up in half term. The [Chinese New Year guide](/articles/chinese-new-year-london/) has the details.
+**Chinatown London's Chinese New Year celebrations run from 6 to 20 February 2027**, so the lanterns are still up in half term. On **Saturday 13 February**, the first day of the holiday, the **National Maritime Museum in Greenwich** holds a free Lunar New Year day from 10am to 4pm: lion dances outside in the East Colonnades, puppet shows and martial arts, and workshops in lantern making, shadow puppets, lion dancing and fan dancing. Activities have capacity limits, so expect to queue. The [Chinese New Year guide](/articles/chinese-new-year-london/) has the details.
 
 ### Museums built for children
 
@@ -127,4 +130,4 @@ Everything else on in the month, from the Six Nations to London Fashion Week and
 
 <div data-submit-event></div>
 
-*Updated 4 December 2026.*
+*Updated 10 December 2026.*

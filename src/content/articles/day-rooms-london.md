@@ -5,7 +5,7 @@ description: "About 245 London hotels sell a room for the day, not the night: fi
 heroImage: "../../assets/articles/day-rooms-london/london-hotel-room-daytime.jpg"
 heroImageAlt: "A London hotel room with a double bed, a patterned throw, teal bedside tables and lamps lit either side of an upholstered headboard"
 publishedAt: 2026-09-23
-updatedAt: 2026-10-26
+updatedAt: 2026-12-10
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -13,6 +13,8 @@ category: "Stay"
 tags: [where to stay, hotels, planning, Heathrow]
 draft: false
 faq:
+  - q: "What is a day hotel?"
+    a: "An ordinary hotel that sells a room for part of a day, not a night: you book a fixed window such as 10am to 5pm, get the same room, bathroom and usually the same facilities as an overnight guest, and leave by the end of the window. In London you book them through Dayuse or HotelsByDay, or direct with YOTELAIR at Gatwick."
   - q: "Can you book a hotel room for just a few hours in London?"
     a: "Yes, and about 245 London hotels do it. You book a window rather than a night — typically 10am to 5pm or 9am to 6pm — and pay between 24% and 69% less than the overnight rate. Dayuse is the main platform, HotelsByDay the other, and YOTELAIR at Gatwick sells its cabins by the hour direct with a four-hour minimum."
   - q: "How much is a day room in London?"
@@ -29,7 +31,7 @@ faq:
     a: "Most windows open at 9am or 10am, which is no help if you land at six. The early ones: Marlin Waterloo sells from 7am, and at Heathrow both Crowne Plaza T4 and the Atrium open at 7am. Evening windows also exist — 4pm to 10pm or 11pm at several — for the reverse problem of a midnight flight."
 ---
 
-About **245 London hotels** will sell you a room for the afternoon, not the night. You book a window — 10am to 5pm, say — and pay somewhere between **24% and 69% less** than the same room costs overnight.
+About **245 London hotels** will sell you a room for the afternoon, not the night: a day hotel, or day room. You book a window — 10am to 5pm, say — and pay somewhere between **24% and 69% less** than the same room costs overnight.
 
 > 💡 **The Short Version.**
 > - **How the windows work:** you book a fixed window, not hours of your choosing, and 10am to 5pm is close to a default: 41 of the 73 London windows open at 10am. A longer window costs almost nothing extra, so take the longest one on offer.
@@ -81,6 +83,10 @@ Window length barely affects the price. Across the London listings a nine-hour w
 If a hotel sells both 10am–3pm and 10am–5pm, **take the longer one**. It is usually the same price or a few pounds more.
 
 A low headline price can be poor value: MSM Arena's £52 buys three hours, which works out dearer per hour than the Mandeville. **Divide by the hours before you compare.**
+
+### Where to book a day hotel in London
+
+[Dayuse](https://www.dayuse.co.uk/s/united-kingdom/england/greater-london/london) has the larger London list, and every rate on this page is from it. [HotelsByDay](https://www.hotelsbyday.com/en/hotels/united-kingdom/london) is the other platform with a London list. YOTELAIR at Gatwick books direct on [YOTEL's site](https://www.yotel.com/en/hotels/yotelair-london-gatwick).
 
 ### Filtering for the window you need
 

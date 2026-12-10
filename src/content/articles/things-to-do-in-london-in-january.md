@@ -5,7 +5,7 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-09
+updatedAt: 2026-12-10
 reviewBy: 2027-01-02
 sites: [london]
 canonicalSite: london
@@ -21,6 +21,8 @@ faq:
     a: "Sunday 3 January 2027, which is also a Family Fun Day. It is open every day until then except Christmas Day, and it closes at 10pm each evening, so the last night is a Sunday. Entry needs a timed ticket."
   - q: "Can you still get tickets for the Bayeux Tapestry in January 2027?"
     a: "No. Every ticket from 10 September 2026 to 31 March 2027 has sold out. Tickets for April to July 2027, when the display ends, are due for release in early 2027 on the British Museum's Bayeux Tapestry page."
+  - q: "What are some unusual things to do in London in January 2027?"
+    a: "MimeLondon's wordless theatre, from a juggler working with chains, needles and volcanic stones at the Barbican Pit (12 to 16 January) to a trapeze duet at The Place (19 to 23 January); Buster Keaton's The General with live music by Haiku Salut at the Barbican on 31 January; Canary Wharf's free Winter Lights trail, 19 to 30 January, 5pm to 10pm; and the last nights of the World Darts Championship at Alexandra Palace, to 3 January."
   - q: "Is London's Chinese New Year in January 2027?"
     a: "No. Lunar New Year falls on Saturday 6 February 2027, so Chinatown's celebrations are in February, not January."
   - q: "When is the London Art Fair in 2027?"

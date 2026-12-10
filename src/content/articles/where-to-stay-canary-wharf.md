@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:West_India_Quay_cranes
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-13
-updatedAt: 2026-11-15
+updatedAt: 2026-12-10
 reviewBy: 2027-03-25
 sites: [london]
 canonicalSite: london
@@ -17,6 +17,10 @@ category: "Stay"
 tags: [where to stay, hotels, aparthotels, Canary Wharf, Docklands, West India Quay, Wood Wharf, Isle of Dogs, Elizabeth line, planning]
 draft: false
 faq:
+  - q: "What are the best hotels in Canary Wharf?"
+    a: "It depends on what the trip needs. Canary Riverside Plaza on Westferry Circus has rooms from 37 square metres, Thames views and a free 20-metre pool. Locke London Canary Wharf is the pick for a kitchen and a washer-dryer, five minutes from the Jubilee. Novotel London Canary Wharf has an indoor pool and the Bōkan bars on its top floors. For a work trip, TRIBE and the London Marriott are a few minutes from the Jubilee and the Elizabeth line respectively. On a budget, Point A includes breakfast when booked direct, and the Premier Inn is a minute from Westferry DLR."
+  - q: "Where are the places to stay in Canary Wharf?"
+    a: "In five clusters: West India Quay (the Marriott, its apartments and Point A), Westferry (the Premier Inn), the estate itself (Canary Riverside Plaza), Wood Wharf (TRIBE and Locke) and Marsh Wall across South Dock (Novotel, Hilton, Britannia and Cove Landmark Pinnacle). Limehouse and Blackwall, one or two DLR stops away, add a Holiday Inn Express and the Radisson Blu."
   - q: "Is Canary Wharf a good area to stay in London?"
     a: "Yes, if you value fast trains over old streets. The Elizabeth line reaches Liverpool Street in seven minutes and Heathrow in about 48 without a change, and the Jubilee reaches Westminster in 11 and The O2 in two. The hotels are modern and air-conditioned, and several are aparthotels with kitchens. It is a purpose-built business district: the older malls keep short Sunday hours, and the places that stay busy at weekends are at Wood Wharf and West India Quay."
   - q: "Are Canary Wharf hotels cheaper at weekends?"
@@ -42,7 +46,7 @@ Canary Wharf is a business district on the Isle of Dogs with three railways unde
 > - **On a budget:** **[Premier Inn Canary Wharf (Westferry)](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-canary-wharf-westferry.html)** is a minute from Westferry DLR, **[Point A](hotelscom:h9080289)** includes breakfast when you book direct, and **[Travelodge London Docklands Central](https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel)** at East India was £34.99 on a Sunday in October.
 > - **When to book:** Sunday is the cheap night, not Saturday. A Novotel double was £165 on Sunday 11 October and £227 on Saturday 17 October.
 
-## Canary Wharf hotels at a glance
+## The best hotels in Canary Wharf, at a glance
 
 | Hotel | Type | Part | Price | Station | Parking | Know before booking |
 | --- | --- | --- | --- | --- | --- | --- |

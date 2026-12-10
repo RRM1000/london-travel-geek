@@ -5,7 +5,7 @@ description: "Valentine's Day 2027 is a Sunday. The romantic restaurants and whe
 heroImage: "../../assets/articles/special-occasion-restaurants-london/duck-and-waffle-sunset-view.jpg"
 heroImageAlt: "A curved leather booth and a table laid for dinner at Duck & Waffle, with the sun setting over London through floor-to-ceiling windows forty floors up"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-04
+updatedAt: 2026-12-10
 reviewBy: 2027-01-19
 sites: [london]
 canonicalSite: london
@@ -18,9 +18,11 @@ faq:
   - q: "How far ahead should I book a Valentine's dinner in London?"
     a: "As far ahead as the restaurant allows. Duck & Waffle takes reservations up to two months ahead, so its Valentine's tables open in mid-December. Sketch's Gallery books weeks ahead and the River Café's terrace months ahead."
   - q: "Can you get a private London Eye pod for two?"
-    a: "Yes. Cupid's Pod is a private capsule for two adults aged 18 and over, with a 30-minute rotation. After booking, a London Eye executive contacts you to arrange add-ons such as Champagne, flowers, truffles and a photographer. Food and drink cannot be brought on board, and pods cannot be decorated."
+    a: "Yes. Cupid's Pod is a private capsule for two adults aged 18 and over, with a 30-minute rotation, at £750 a pod; a second rotation straight after adds £650. After booking, a London Eye executive contacts you to arrange add-ons such as Champagne, flowers, truffles and a photographer. Food and drink cannot be brought on board, and pods cannot be decorated."
   - q: "What is free to do in London on Valentine's Day?"
     a: "Sky Garden is free with a timed ticket; slots for the week of 8 to 14 February are released on the morning of Monday 18 January. The Garden at 120 needs no ticket at all, and Waterloo Bridge at dusk gives you Westminster one way and St Paul's the other."
+  - q: "What else is on in London on Valentine's weekend 2027?"
+    a: "Lunar New Year falls the weekend before, and Chinatown's New Year fortnight runs through Valentine's weekend. On Saturday 13 February the National Maritime Museum in Greenwich holds a free Lunar New Year day, 10am to 4pm. Pancake Day is Tuesday 9 February, with races at Guildhall Yard and Leadenhall Market, and half term for most London state schools is 15 to 19 February, so family attractions are busier from that weekend."
   - q: "Does the Six Nations affect travel on Valentine's Day 2027?"
     a: "In south-west London, yes. England v France kicks off at Allianz Stadium, Twickenham, at 3.10pm on Sunday 14 February, and the stadium holds 82,000. Trains from Waterloo to Twickenham run via Clapham Junction and Richmond, so allow extra time on that line before kick-off and in the two to three hours after."
 ---
@@ -29,7 +31,7 @@ Valentine's Day 2027 falls on a **Sunday**, the same afternoon England play Fran
 
 > 💡 **The Short Version:** **Sunday 14 February 2027, sunset about 5.13pm.** For dinner, book the room rather than the menu: **Clos Maggiore**'s conservatory, **Duck & Waffle** forty floors up (bookings open two months ahead, so mid-December), **Rules** or **Sketch**. For the view, **Sky Garden is free**, with Valentine's week released on **Monday 18 January**; the **London Eye's Cupid's Pod** is a private capsule for two. **Thames dinner cruises** leave Westminster Pier at 7.45pm. **England play France at Twickenham at 3.10pm the same day**, so expect full trains between Waterloo, Clapham Junction and Richmond.
 
-*Dates, prices and times as at 4 December 2026.*
+*Dates, prices and times as at 10 December 2026.*
 
 | When | What |
 | --- | --- |
@@ -94,7 +96,7 @@ Three storeys of planted terraces under a glass roof on top of the Walkie-Talkie
 
 ### The London Eye: Cupid's Pod or Champagne
 
-The **[Cupid's Pod](https://ticketing.londoneye.com/en/tickets/london-eye-cupids-pod)** is a private capsule for two adults (18 and over) for a **30-minute rotation**, priced at **£750 a pod** on the November 2026 dates. After booking, a London Eye executive contacts you to add a host, Champagne, flowers, truffles or a photographer; you cannot bring your own food or drink, and the pod cannot be decorated. The Eye says most Cupid's Pods are booked for proposals, and the staff keep them secret.
+The **[Cupid's Pod](https://ticketing.londoneye.com/en/tickets/london-eye-cupids-pod)** is a private capsule for two adults (18 and over) for a **30-minute rotation**, priced at **£750 a pod** on every date on sale in December 2026, with a second rotation straight after for **£650**. After booking, a London Eye executive contacts you to add a host, Champagne, flowers, truffles or a photographer; you cannot bring your own food or drink, and the pod cannot be decorated. The Eye says most Cupid's Pods are booked for proposals, and the staff keep them secret.
 
 The cheaper option is the shared **[Champagne Experience](https://ticketing.londoneye.com/en/tickets/london-eye-champagne-experience)**: a glass of Moët & Chandon in the Eye Lounge before boarding, a second glass on the flight, and Fast Track boarding. It was **£49 a person** on November 2026 dates. Our [London Eye guide](/articles/london-eye-guide/) covers the standard tickets.
 
@@ -133,6 +135,10 @@ More free viewpoints are in our [best views in London](/articles/best-views-lond
 
 > ⚠️ **England v France is at Twickenham at 3.10pm on Sunday 14 February.** Allianz Stadium holds 82,000, and trains from Waterloo to Twickenham run via Clapham Junction and Richmond. Match-day shuttle buses start three hours before kick-off, and the crowd takes two to three hours to clear afterwards, so trains through Richmond are busiest from about noon and again into the evening. Our [Twickenham Stadium guide](/articles/twickenham-stadium-travel-guide/) has the details.
 
+## The rest of Valentine's weekend
+
+- **Saturday 13 February:** the National Maritime Museum's free [Lunar New Year day](/articles/chinese-new-year-london/) in Greenwich, 10am to 4pm, with lion dances in the East Colonnades. Chinatown's New Year decorations and menus run all fortnight.
+- **Half term** for most London state schools is Monday 15 to Friday 19 February, so museums and family attractions are busier from Valentine's weekend on: our [February half-term guide](/articles/february-half-term-london/) has what to book.
 ## Where to stay for a romantic weekend
 
 - **Covent Garden** puts you a walk from Clos Maggiore, Rules and the theatres: [where to stay in Covent Garden](/articles/where-to-stay-covent-garden/).

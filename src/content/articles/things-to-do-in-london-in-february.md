@@ -5,7 +5,7 @@ description: "Lunar New Year in Chinatown from 6 February, England v France at T
 heroImage: "../../assets/articles/soho-chinatown-walk/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Newport Place in Chinatown, with market-stall canopies below and red-brick buildings behind"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-04
+updatedAt: 2026-12-10
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -27,6 +27,10 @@ faq:
     a: "Thursday 18 to Monday 22 February 2027, according to the British Fashion Council. The catwalk shows are for buyers, press and invited guests; the official schedule on londonfashionweek.co.uk also lists designers' pop-ups and exhibitions."
   - q: "Can you still ice skate in London in February?"
     a: "Only indoors. The outdoor Christmas rinks all close in the first days of January. Alexandra Palace, Queens in Bayswater, Lee Valley Ice Centre in Leyton and Streatham are open all year; Alexandra Palace is £11.75 off-peak with skates included."
+  - q: "Is February a good time to visit London?"
+    a: "For prices and queues outside half term, yes. February had the fewest overseas visits to Great Britain of January to June 2024 in the ONS's monthly figures, the free museums are quietest outside 13 to 21 February, and the month has Lunar New Year, two England home games at Twickenham, Fashion Week and new exhibitions at Tate Modern and the National Portrait Gallery. The trade is the weather: an average high of 9C and sunset before 5.40pm all month."
+  - q: "Is the London Art Fair in February?"
+    a: "No, it is in January: London Art Fair 2027 is at the Business Design Centre in Islington from 20 to 24 January, with a preview evening on 19 January. Our January guide has the details."
   - q: "What is the weather like in London in February?"
     a: "Heathrow's 1991 to 2020 average for February is a high of 9.0C and a low of 2.6C, with 45mm of rain, 6.2 days of air frost and 76 hours of sunshine. Sunset moves from 4.49pm on 1 February to 5.38pm on the 28th."
 ---
@@ -39,11 +43,12 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 | --- | --- | --- |
 | Wed 3 to Sat 6 Feb | MimeLondon's last show, Plexus Polaire's *A Doll's House*, at the Barbican Theatre | Ticketed |
 | Fri 5 Feb | Ireland v England, Six Nations, in Dublin, 8.10pm | Away game |
-| Sat 6 Feb | Lunar New Year; the Lantern Festival follows on 20 Feb | Free |
+| Sat 6 Feb | Lunar New Year; Chinatown's celebrations run to 20 Feb | Free |
 | Sun 7 Feb | Tim Walker's Fairyland closes at the National Portrait Gallery | £23 to £25 |
 | Tue 9 Feb | Shrove Tuesday ([Pancake Day](/articles/pancake-day-london/)); Inter-Livery Pancake Race, Guildhall Yard, 12pm | Free |
 | Thu 11 Feb | Peter Blake: Pop Art Life opens at the National Portrait Gallery | £19 to £21 |
 | Fri 12 Feb | Late at Tate Britain, with The 90s open until 10pm | £22 |
+| Sat 13 Feb | Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm | Free |
 | Sun 14 Feb | Valentine's Day; England v France at Twickenham, 3.10pm; The 90s closes at Tate Britain | Ticketed |
 | Mon 15 to Fri 19 Feb | Half term for most London state schools | — |
 | Wed 17 Feb | RMT Tube strike from noon | — |
@@ -59,7 +64,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 
 ## Lunar New Year — from Saturday 6 February
 
-**Lunar New Year's Day falls on Saturday 6 February 2027**, the start of the Year of the Goat. [Chinatown London](https://chinatown.co.uk/en/experience/whats-on/chinese-new-year-in-chinatown/) covers the neighbourhood's celebrations, and the festival traditionally lasts 15 days, to the Lantern Festival on **20 February**, so the lanterns and the New Year menus overlap half term. Our [Chinese New Year in London guide](/articles/chinese-new-year-london/) covers the celebrations in full, and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) ends among the lanterns in Newport Place. For the other food festivals of the year, see [London food festivals 2027](/articles/london-food-festivals-2027/).
+**Lunar New Year's Day falls on Saturday 6 February 2027**, the start of the Year of the Goat. [Chinatown London](https://chinatown.co.uk/en/experience/whats-on/chinese-new-year-in-chinatown/) covers the neighbourhood's celebrations, and the festival traditionally lasts 15 days, to the Lantern Festival on **20 February**, so the lanterns and the New Year menus overlap half term; Chinatown London lists its celebrations as 6 to 20 February. On **Saturday 13 February** the **National Maritime Museum** in Greenwich holds a free [Lunar New Year day](https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027), 10am to 4pm, with lion dances in the East Colonnades and workshops in lantern making and shadow puppets. Our [Chinese New Year in London guide](/articles/chinese-new-year-london/) covers the celebrations in full, and the [Soho and Chinatown walk](/articles/soho-chinatown-walk/) ends among the lanterns in Newport Place. For the other food festivals of the year, see [London food festivals 2027](/articles/london-food-festivals-2027/).
 
 ## Pancake Day — Tuesday 9 February
 
@@ -116,6 +121,8 @@ Gates open three and a half hours before an England international. Near the stat
 - **Light and Magic: The Birth of Art Photography**, Tate Modern, to **21 February**, £20.
 - **Robert Ryman: The Real Thing**, Barbican Art Gallery, to **28 February**: square paintings made mostly in white paint, £20.50 including the booking fee. [Barbican](https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing).
 
+**London Art Fair is not a February event**: the 2027 fair is at the Business Design Centre in Islington from 20 to 24 January, with a preview on the 19th. Our [January guide](/articles/things-to-do-in-london-in-january/) has the tickets.
+
 ### Still running
 
 **Van Eyck: The Portraits** at the National Gallery runs to 11 April, **Peggy Guggenheim in London** at the Royal Academy to 14 March, and **Vanessa Bell & Duncan Grant: Inside Bloomsbury** at Tate Britain to 11 April. The British Museum's free **Multiplied wonders: Italian Renaissance woodcuts** runs to 21 March. The **Bayeux Tapestry** at the British Museum is sold out to 31 March; tickets for April to July are due for release in early 2027 on the [British Museum's page](https://www.britishmuseum.org/exhibitions/bayeux-tapestry), and our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/) has the prices. **Rooms 6b, 7 and 8 at the British Museum are closed from 8 to 19 February.** The free museums are in our [best museums guide](/articles/best-museums-london/), and the year's openings are in [London exhibitions 2027](/articles/london-exhibitions-2027/).
@@ -154,4 +161,4 @@ One evening pick a day, each at a different venue.
 
 <div data-submit-event></div>
 
-*Updated 4 December 2026.*
+*Updated 10 December 2026.*
