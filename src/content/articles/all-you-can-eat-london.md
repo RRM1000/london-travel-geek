@@ -3,8 +3,8 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2026: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-11-30
-reviewBy: 2026-12-12
+updatedAt: 2026-12-10
+reviewBy: 2026-12-14
 sites:
   - london
 canonicalSite: london
@@ -26,6 +26,10 @@ faq:
     a: "Sushi Cafe in Battersea charges £25.80 a head from Sunday to Thursday for a menu of over 100 Japanese dishes with a 90-minute limit. Highyaki in Chinatown charges £24.99 at lunch and £29.99 at dinner. YO! Sushi's Bottomless Belt is £34.95 for 60 minutes on Thursdays. Akatuki in Covent Garden has a Friday-to-Sunday lunch from £48."
   - q: "How much is all-you-can-eat Korean BBQ in London?"
     a: "Keonbae's Royal Wharf branch charges £32 for its Silver tier and £45 for Gold on Tuesdays, with a 90-minute table limit. Its Kidbrooke branch charges £35 on Wednesdays. 113 K-BBQ & Karaoke in Euston charges £38 on weekdays and £40 at weekends."
+  - q: "Where can I get all-you-can-eat dim sum in London?"
+    a: "FeiEr Cottage in Westminster serves unlimited dim sum every day for £38 a head (£20 for under-9s) with a two-hour limit. Ping Pong's Lazy Sumday is £29.95 at four London restaurants on Sundays and bank holiday Mondays. Yauatcha City's Infinite Yum Cha brunch is £49 on Fridays and Saturdays, noon to 4pm."
+  - q: "Where can I get unlimited hot pot in London?"
+    a: "Da Long Yi in Fitzrovia charges £33.99, walk-ins only; from Thursday to Sunday you must pay and leave before 6pm or sit after 9pm. FeiEr Cottage in Westminster is £38 for two hours. Sanshun in Hammersmith combines hot pot and Korean barbecue for £36 Monday to Thursday and £38 Friday to Sunday, and DAIU in Wembley is £35."
   - q: "What is rodízio?"
     a: "A Brazilian steakhouse format where waiters carry skewers of grilled meat from table to table and carve onto your plate until you signal that you have had enough. A salad and hot-food bar sits alongside. Preto, Rodizio Rico, Fogo de Chão and Picanha Steakhouse all serve it in London."
   - q: "What is the cheapest all-you-can-eat buffet in London?"
@@ -39,22 +43,42 @@ All-you-can-eat in London is a fixed price for as much food as you can order ins
 > 💡 **The Short Version.**
 > - **The lowest price:** **Mr Wu** in Soho, a Chinese buffet at £9.95 to eat in.
 > - **Vegetarian Indian:** **Chutneys** and **Diwana Bhel Poori House** in Euston, both £14.95.
-> - **The longest limit:** two hours, at **FeiEr Cottage** (hot pot or dim sum, £38), **DAIU** and **Jimmy's World Grill**.
-> - **Hot pot:** **Da Long Yi** in Fitzrovia, £28.99, with walk-ins welcome.
+> - **Dim sum and dumplings:** **FeiEr Cottage** in Westminster, £38 for two hours every day; **Ping Pong**, £29.95 on Sundays.
+> - **Hot pot:** **Da Long Yi** in Fitzrovia, £33.99, walk-ins only; **Sanshun** in Hammersmith adds Korean barbecue to the pot from £36.
+> - **Korean barbecue:** **Keonbae**, from £32 at Royal Wharf on Tuesdays and £35 at Kidbrooke on Wednesdays, 90 minutes.
 > - **Sushi:** **Sushi Cafe** in Battersea, £25.80 for 90 minutes.
 > - **Rodízio:** **Preto**, with an £18.95 weekday lunch.
+> - **The longest limit:** two hours, at **FeiEr Cottage**, **DAIU** and **Jimmy's World Grill**.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
 
 > ⚠️ **Many of these run on one day only.** Keonbae is Tuesday or Wednesday, Big Easy changes its offer each weekday, Las Iguanas and Pick & Cheese are single weekdays and YO! Sushi's Bottomless Belt is Thursday afternoon and evening. Check the day before you travel.
 
-*Prices and times as listed by each restaurant, November 2026.*
+*Prices and times as listed by each restaurant, December 2026.*
 
 ---
 
 ## Every offer, side by side
 
 {deals list=all-you-can-eat-london#every-offer-side-by-side}
+
+---
+
+## All you can eat near you, by area
+
+| Area | Where | Style and price |
+|---|---|---|
+| Soho and Chinatown | Mr Wu; Highyaki; Hong Kong Buffet; Inamo | Chinese buffet £9.95; Japanese barbecue and sushi from £24.99; Asian tapas |
+| Covent Garden | Akatuki; Thai Square; Pick & Cheese | Sushi lunch from £48; Thai £30; cheese belt £29.50 |
+| Westminster and Fitzrovia | FeiEr Cottage; Da Long Yi | Dim sum or hot pot £38; hot pot £33.99 |
+| Euston and Islington | Chutneys; Diwana; 113 K-BBQ; Indian Veg; Preto Angel | Vegetarian Indian £14.95; Korean barbecue £38; rodízio lunch £18.95 |
+| The City and Liverpool Street | Yauatcha City; Shiro; Fogo de Chão | Dim sum brunch £49; sushi brunch from £39; churrasco from £54 |
+| Hammersmith and Shepherd's Bush | Sanshun; Aroma Buffet | Hot pot and Korean barbecue from £36; pan-Asian buffet from £18 |
+| Battersea and Tooting | Sushi Cafe; Picanha Steakhouse | Sushi £25.80; rodízio £29.99 |
+| East London | Keonbae Royal Wharf; Jimmy's and Rodizio Rico at The O2; Randy's Wing Bar | Korean barbecue £32; world buffet from £18; rodízio; wings on Mondays |
+| South-east London | Keonbae Kidbrooke; Babur, Forest Hill | Korean barbecue £35; Sunday Indian buffet £27.95 |
+| Wembley and Perivale | DAIU; JRC Global Buffet; Royal Nawaab | Hot pot and barbecue £35; world buffet £26.99; Indian and Pakistani buffet £29.99 |
+| Romford | Cosmo; Braza | World buffet from £22.99; Brazilian grill |
 
 ---
 
@@ -80,7 +104,7 @@ The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is
 
 ### Shiro, Liverpool Street
 
-*Liverpool Street · from £39 · Saturday and Sunday, all day*
+*Liverpool Street · from £39 · Saturday and Sunday, 11.30am to 5pm*
 
 ![A sushi counter with chefs behind a glass fish case and wooden stools in front.](../../assets/articles/all-you-can-eat-london/shiro-liverpool-street.jpg)
 
@@ -130,13 +154,13 @@ The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is
 
 ### Keonbae, Kidbrooke
 
-*Kidbrooke · £35 · 90 minutes · Wednesdays, 5pm to 10pm*
+*Kidbrooke · Silver £35, Gold £45 · 90 minutes · Wednesdays, 5pm to 10pm*
 
 ![Black trays of raw pork, beef and prawns beside a table grill.](../../assets/articles/all-you-can-eat-london/keonbae-kidbrooke.jpg)
 
 *Barbecue meats at Keonbae, Kidbrooke. Photo: [Ranita W.](https://maps.google.com/maps/contrib/100553983615761928490) on Google Maps.*
 
-[Unlimited Korean barbecue](https://www.keonbae.com/buffet), hot food, sushi, a cold bar and dessert. Children up to 14 are £17.50 and under-3s are free. The service charge and the £10 no-waste charge are the same as at Royal Wharf.
+[Unlimited Korean barbecue](https://www.keonbae.com/buffet), hot food, sushi, a cold bar and dessert, in the same two tiers. Children up to 14 are £17.50 (Silver) or £22.50 (Gold) and under-3s are free. The service charge and the £10 no-waste charge are the same as at Royal Wharf.
 
 ### 113 K-BBQ & Karaoke, Euston
 
@@ -160,13 +184,13 @@ A [Korean barbecue buffet](https://www.kalbi.co.uk/) on Rosebery Avenue.
 
 ### Sanshun, Hammersmith
 
-*Hammersmith · every day*
+*Hammersmith · £36 Monday to Thursday, £38 Friday to Sunday · 1 hour 45 minutes when booked · every day*
 
 ![A table with a built-in grill, trays of raw meat, a bowl of rice and kitchen scissors.](../../assets/articles/all-you-can-eat-london/sanshun-hammersmith.jpg)
 
 *A barbecue table at Sanshun, Hammersmith. Photo: [Phil Stone](https://maps.google.com/maps/contrib/107830755438531122900) on Google Maps.*
 
-[Hot pot and Korean barbecue](https://sanshun.co.uk/) in one buffet: beef, pork, lamb, seafood and chicken to grill, plus sushi, bibimbap and desserts. Closed on 24 and 25 December.
+[Hot pot and Korean barbecue](https://sanshun.co.uk/) in one buffet: beef, pork, lamb, seafood and chicken to grill, plus sushi, bibimbap and desserts. Children under 16 and under 150cm are £25, measured at reception. Monday to Thursday it opens 4.30pm to 9.30pm, Friday to 10.30pm, Saturday noon to 10.30pm and Sunday noon to 9.30pm. Last entrance is an hour before closing. Closed on 24 and 25 December.
 
 ---
 
@@ -174,13 +198,13 @@ A [Korean barbecue buffet](https://www.kalbi.co.uk/) on Rosebery Avenue.
 
 ### Da Long Yi, Fitzrovia
 
-*Fitzrovia · £33.99 · Monday to Wednesday all day; Thursday to Sunday only if you pay and leave before 6pm or sit after 9pm*
+*Fitzrovia · £33.99 · Monday to Wednesday all day; Thursday to Sunday only if you pay and leave before 6pm (last seating 4.30pm) or sit after 9pm*
 
 ![A hot pot table with a divided pot ringed by sliced meats and side dishes.](../../assets/articles/all-you-can-eat-london/da-long-yi-fitzrovia.jpg)
 
 *Hot pot at Da Long Yi. Photo: [Kiki Zhao](https://maps.google.com/maps/contrib/101362363636497091904) on Google Maps.*
 
-[All-you-can-eat Sichuan hot pot](https://www.dalongyi.uk/all-you-can-eat-mobile): pick a broth, then unlimited meats, seafood, vegetables and hot pot favourites. Walk-ins only; the restaurant is open Sunday to Thursday 12pm to 11pm and Friday and Saturday to 11.30pm, with last orders an hour before closing. Children aged 3 to 10 are £18.99, and prices exclude service charge.
+[All-you-can-eat Sichuan hot pot](https://www.dalongyi.uk/all-you-can-eat-hot-pot): pick a broth, then over 40 items of meat, seafood, vegetables and hot pot favourites, as much as you like. Walk-ins only; the restaurant is open Sunday to Thursday 12pm to 11pm and Friday and Saturday to 11.30pm, with last orders an hour before closing. Children aged 3 to 10 and under 140cm are £18.99, and prices exclude service charge.
 
 ### FeiEr Cottage, Westminster
 
@@ -388,13 +412,13 @@ A [global buffet](https://jrc-globalbuffet.com/restaurants/wembley/) with an eve
 
 ### Cosmo, Romford
 
-*Romford (Havering) · £21.99 to £23.99 depending on the day*
+*Romford (Havering) · £22.99 to £24.99 depending on the day*
 
 ![A chef in black flames a hotplate at a live cooking station.](../../assets/articles/all-you-can-eat-london/cosmo-romford.jpg)
 
 *A live cooking station at Cosmo, Romford. Photo: [COSMO World Buffet Romford](https://maps.google.com/maps/contrib/109554091748236247034) on Google Maps.*
 
-A [world buffet with live cooking stations](https://www.cosmo-restaurants.co.uk/restaurants/romford/) at The Brewery. Monday to Thursday dinner is £21.99, Friday £22.99, and Saturday, Sunday and bank holidays £23.99. Children under 155cm are £11.99. A 3% discretionary service charge applies, and last entrance is 60 minutes before closing.
+A [world buffet with live cooking stations](https://www.cosmo-restaurants.co.uk/restaurants/romford/) at The Brewery. Monday to Thursday dinner is £22.99, Friday £23.99, and Saturday, Sunday and bank holidays £24.99. Children under 155cm are £11.99. A 3% discretionary service charge applies, and last entrance is 60 minutes before closing.
 
 ---
 
@@ -442,7 +466,7 @@ A [Sunday bottomless brunch](https://bocconcinorestaurant.co.uk/soho/menus/botto
 
 ### Las Iguanas, Tapas Tuesdays
 
-*Most branches · from £17 (£20 at Royal Festival Hall) · 90 minutes · Tuesdays*
+*Most branches · from £17.95 · 90 minutes · Tuesdays, plus 24, 26 and 27 December 2026*
 
 [Ninety minutes of unlimited tapas](https://www.iguanas.co.uk/bottomless-tapas) from the Bottomless Tapas menu. Pre-booking is essential, it is dine-in only and the whole table must take part. Dishes arrive at most three per two people at a time, and sides and desserts are extra. It may not run on some days at event locations (The O2, Wembley, Royal Festival Hall).
 
@@ -503,13 +527,13 @@ Big Easy runs a different unlimited deal on four days:
 
 ### BrewDog, Canary Wharf, Paddington and Waterloo
 
-*Canary Wharf, Paddington, Waterloo · £18.95 · 90 minutes · Wednesdays*
+*Canary Wharf, Paddington, Waterloo · from £17.95 · 90 minutes · Wednesdays*
 
 ![Trays of wings and fries with beers on a wooden table in front of a TV.](../../assets/articles/all-you-can-eat-london/brewdog-canary-wharf-paddington-and-waterloo.jpg)
 
 *Wings and beer at BrewDog. Photo: [BrewDog Waterloo](https://maps.google.com/maps/contrib/104957791053357017200) on Google Maps.*
 
-[Wings Wednesday](https://brewdog.com/uk/wings-wednesday) is ninety minutes of unlimited chicken wings, or beer-battered cauliflower, for £18.95 a head. It has to be pre-booked, and a leaderboard records how many wings each table has eaten when the time runs out.
+[Wings Wednesday](https://brewdog.com/uk/wings-wednesday) is ninety minutes of unlimited buttermilk chicken wings, or beer-battered cauliflower, from £17.95 a head. It has to be pre-booked, and a leaderboard records how many wings each table has eaten when the time runs out.
 
 ### Dirty Bones
 
@@ -519,7 +543,7 @@ Big Easy runs a different unlimited deal on four days:
 
 *The dining room at Dirty Bones, Soho. Photo: [Dirty Bones Soho](https://maps.google.com/maps/contrib/102951757004301370174) on Google Maps.*
 
-[WingsDay](https://dirty-bones.com/wingsday) is ninety minutes of bottomless chicken wings for £18 a head, Monday to Wednesday from 3pm. Sides are charged on top.
+[WingsDay](https://dirty-bones.com/wingsday) is ninety minutes of bottomless chicken wings for £18 a head, Monday to Wednesday from 3pm. Everyone at the table must take part, tables are capped at 12, and sides are charged on top.
 
 ### Belushi's, London Bridge
 
@@ -543,7 +567,7 @@ Belushi's runs [bottomless wings](https://belushis.com/london-bridge) all day on
 
 *Small plates at Banana Tree, Covent Garden. Photo: [Fabiana Maria Lavezzi](https://maps.google.com/maps/contrib/100983995349166487351) on Google Maps.*
 
-[Bottomless Bowls](https://bananatree.co.uk/bottomless-bowls) is unlimited rounds of the chain's Southeast Asian small plates: Bang Bang Broccoli, sweetcorn fritters, Firecracker and Korean barbecue wings, chicken dumplings, edamame and prawn crackers. For £4 a head more you add bottomless curries, including beef rendang, Thai chicken massaman and sweet and sour chicken, with jasmine rice and salt and pepper chips. Dishes come three at a time for every two people, and you finish a round before ordering the next. The whole table has to take the curry upgrade, tables are capped at eight, and it doesn't run on Saturdays. The last Friday booking is 3.30pm ([terms](https://bananatree.co.uk/terms-and-conditions)).
+[Bottomless Bowls](https://bananatree.co.uk/bottomless-bowls) is unlimited rounds of the chain's Southeast Asian small plates: Bang Bang Broccoli, sweetcorn fritters, Firecracker and Korean barbecue wings, chicken dumplings, edamame and prawn crackers. For £4 a head more you add bottomless curries, including beef rendang, Thai chicken massaman and sweet and sour chicken, with jasmine rice and salt and pepper chips. Dishes come three at a time for every two people, and you finish a round before ordering the next. The whole table has to take the curry upgrade, tables are capped at eight, and it doesn't run on Saturdays. It isn't offered at the Maida Vale branch, and the last Friday sitting is 3.30pm ([terms](https://bananatree.co.uk/terms-and-conditions)).
 
 ### Thai Square, Covent Garden
 
@@ -563,7 +587,7 @@ A [pre-theatre all-you-can-eat Thai menu](https://thaisq.com/promotions/allyouca
 
 *Sushi at Ayllu, Paddington. Photo: [Ayllu Paddington](https://maps.google.com/maps/contrib/107530119653872465833) on Google Maps.*
 
-The [Samba Bottomless Brunch](https://www.ayllu.co.uk/news-offers/bottomless-brunch) is 90 minutes of unlimited Nikkei (Japanese-Peruvian) sharing plates (ceviche, sushi rolls, appetisers, mains and dessert) with a live samba show. The whole table must choose the same package.
+The [Samba Bottomless Brunch](https://www.ayllu.co.uk/news-offers/bottomless-brunch) is 90 minutes of unlimited Nikkei (Japanese-Peruvian) sharing plates (ceviche, sushi rolls, appetisers, mains and dessert) with a live samba show. It runs Saturday 11am to 4pm and Sunday noon to 4pm, with the last booking at 3.15pm, and the 90 minutes start from the booked time. The whole table must choose the same package.
 
 {deals more=all-you-can-eat heading=More all-you-can-eat offers}
 

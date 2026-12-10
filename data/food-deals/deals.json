@@ -307,22 +307,22 @@
   "site": "https://brewdog.com/",
   "type": "all-you-can-eat",
   "offer": "Wings Wednesday: 90 minutes of unlimited chicken wings or beer-battered cauliflower",
-  "price": "£18.95 per person",
+  "price": "From £17.95 per person",
   "days": "Wed",
   "times": null,
   "conditions": "Pre-booked only",
   "branches": "Canary Wharf, Paddington, Waterloo",
   "endDate": null,
   "sourceUrl": "https://brewdog.com/uk/wings-wednesday",
-  "checked": "2026-11-21",
-  "quote": "Wings Wednesday is £18.95 per person at the following locations: Canary Wharf, Paddington, Outpost, Waterloo",
+  "checked": "2026-12-10",
+  "quote": null,
   "show": {
    "all-you-can-eat-london#every-offer-side-by-side": {
     "pos": 16,
     "cells": [
      "BrewDog, Wings Wednesday",
      "Wings",
-     "£18.95",
+     "From £17.95",
      "90 min"
     ]
    }
@@ -363,14 +363,14 @@
   "site": "https://www.cosmo-restaurants.co.uk",
   "type": "all-you-can-eat",
   "offer": "All-you-can-eat world buffet with live cooking stations",
-  "price": "£21.99 to £23.99 per adult depending on the day; £11.99 for children under 155cm",
+  "price": "£22.99 to £24.99 per adult depending on the day; £11.99 for children under 155cm",
   "days": "Every day",
-  "times": "Mon-Thu 16:30-21:30 (£21.99); Fri 13:00-22:00 (£22.99); Sat 12:00-22:30 (£23.99); Sun and bank holidays 12:00-21:30 (£23.99)",
+  "times": "Mon-Thu dinner £22.99; Fri £23.99; Sat, Sun and bank holidays £24.99",
   "conditions": "Infants 3 and under £3 at dinner. 3% discretionary service charge. Last entrance 60 minutes before closing. Times and prices may differ in school holidays and festive periods",
   "branches": "Romford (The Brewery)",
   "endDate": null,
   "sourceUrl": "https://www.cosmo-restaurants.co.uk/restaurants/romford/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-10",
   "quote": "With its vast seating area and live cooking stations, the all you can eat menu at our Romford restaurant is proving to be a hit with families and foodies alike.",
   "style": "other",
   "area": "Romford",
@@ -380,7 +380,7 @@
     "cells": [
      "Cosmo, Romford",
      "World buffet",
-     "£21.99–£23.99",
+     "£22.99–£24.99",
      "–"
     ]
    }
@@ -820,9 +820,9 @@
   "site": "https://www.iguanas.co.uk/",
   "type": "all-you-can-eat",
   "endDate": null,
-  "checked": "2026-11-12",
+  "checked": "2026-12-10",
   "offer": "Tapas Tuesdays: 90 minutes of unlimited tapas dishes from the Bottomless Tapas menu. Sides and desserts are not included.",
-  "price": "From £17 per person (£20 per person at Royal Festival Hall)",
+  "price": "From £17.95 per person",
   "days": "Every Tuesday",
   "times": null,
   "conditions": "90-minute limit; pre-booking essential; dine in only; whole table must take part; maximum 3 dishes per 2 people served at one time; sides and desserts extra",
@@ -845,7 +845,7 @@
     "cells": [
      "Las Iguanas, Tuesdays",
      "Tapas",
-     "From £17",
+     "From £17.95",
      "90 minutes"
     ]
    }
@@ -1281,14 +1281,14 @@
   "site": "https://sanshun.co.uk",
   "type": "all-you-can-eat",
   "offer": "All-you-can-eat Asian hot pot and Korean barbecue buffet: beef, pork, lamb, seafood and chicken to grill, plus sushi, bibimbap and desserts",
-  "price": null,
+  "price": "£36 Monday to Thursday, £38 Friday to Sunday; children under 16 and under 150cm £25",
   "days": "Every day",
   "times": null,
   "conditions": "Closed 24 and 25 December",
   "branches": "Hammersmith (100 King Street)",
   "endDate": null,
   "sourceUrl": "https://sanshun.co.uk/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-10",
   "quote": "Book your table today and be part of the UK’s first Asian Hotpot & Korean BBQ Buffet — Only At Sanshun.",
   "style": "korean-bbq",
   "area": "Hammersmith"

@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/roast-beef-sandwiches-19585043/"
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-26
-updatedAt: 2026-10-26
+updatedAt: 2026-12-10
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -19,6 +19,8 @@ draft: false
 faq:
   - q: "What is the best sandwich in London?"
     a: "Three come up again and again: Max's Sandwich Shop in Stroud Green for the Ham, Egg 'n' Chips, Paul Rothe & Son in Marylebone for the egg mayo, and Secret Sandwich Shop in Notting Hill for the Japanese-style egg salad. For a classic, the salt beef beigel on Brick Lane."
+  - q: "Where can I get a good pastrami sandwich in London?"
+    a: "Paul Rothe & Son on Marylebone Lane, a family deli trading since 1900, makes pastrami with Swiss cheese, mustard and pickle. For the salt beef version of the same idea, Tongue & Brisket's Reuben is £9.50 at its Leather Lane, Goodge Street and Wardour Street branches."
   - q: "What is the difference between the two Brick Lane beigel shops?"
     a: "Go by the colour of the shopfront, not the street number. The yellow one is the Beigel Shop, which claims beigel trade at the address since 1855 and sells bacon and rainbow beigels. The white one is Beigel Bake, opened in 1974 by the brother of the man next door after a falling-out, and it stays strictly traditional. Both are open 24 hours, every day."
   - q: "Where is the best cheese toastie in London?"
@@ -34,7 +36,9 @@ faq:
 The classic is a **salt beef beigel on Brick Lane**, sold at four in the morning at Beigel Bake, open around the clock. The modern sandwich shops, the toastie stalls, the caffs and the market stalls are below.
 
 > 💡 **The Short Version.**
+> - **The best sandwiches in London, by how often they are named:** the Ham, Egg 'n' Chips at **Max's Sandwich Shop**, the egg mayonnaise at **Paul Rothe & Son** and the egg salad sando at **Secret Sandwich Shop**, with the salt beef beigel on Brick Lane as the classic. [The table below](#the-best-sandwiches-in-london-by-what-you-want) sorts them by what you want.
 > - **Salt beef at any hour:** **Beigel Bake** on Brick Lane, open 24 hours.
+> - **Pastrami:** **Paul Rothe & Son**, pastrami with Swiss cheese, mustard and pickle. **Tongue & Brisket** does a Reuben for £9.50.
 > - **The Ham, Egg 'n' Chips:** **Max's Sandwich Shop** in Stroud Green, £15.95. Closed Monday and Tuesday, and no reservations.
 > - **Triangles since 1900:** **Paul Rothe & Son** on Marylebone Lane. Order the egg mayonnaise with anchovy.
 > - **The toastie:** **Kappacasein**, three days a week only.
@@ -47,12 +51,11 @@ The classic is a **salt beef beigel on Brick Lane**, sold at four in the morning
 
 | If you are near… | Where to eat |
 | --- | --- |
-| **Brick Lane & Spitalfields** | Beigel Bake, The Beigel Shop, St John Bread and Wine |
-| **Soho** | Quo Vadis, Crunch, I Camisa & Son, Lina Stores |
-| **Spitalfields** | St John Bread and Wine, Crunch |
+| **Brick Lane & Spitalfields** | Beigel Bake, The Beigel Shop, St John Bread and Wine, Crunch |
+| **Soho** | Quo Vadis, Crunch, Tongue & Brisket (Wardour Street), I Camisa & Son, Lina Stores |
 | **Marylebone** | Paul Rothe & Son |
 | **Borough Market** | Kappacasein, The Black Pig |
-| **Farringdon & Clerkenwell** | The Three Compasses, Scotti's Snack Bar, Tongue & Brisket |
+| **Farringdon & Clerkenwell** | The Three Compasses, Scotti's Snack Bar, Tongue & Brisket (Leather Lane) |
 | **The City** | Porterford Butchers |
 | **Notting Hill** | Secret Sandwich Shop |
 | **Dalston & Hackney** | The Dusty Knuckle, Bánh |
@@ -60,6 +63,19 @@ The classic is a **salt beef beigel on Brick Lane**, sold at four in the morning
 | **Southwark** | Terry's Café |
 | **Shepherd's Bush** | Sam Sandwiches, Mr Falafel |
 | **South London** | Chatsworth Bakehouse, Milk (Balham) |
+
+## The best sandwiches in London, by what you want
+
+| You want | Go to | Order | Before you go |
+| --- | --- | --- | --- |
+| Salt beef at 4am | Beigel Bake, Brick Lane | Salt beef beigel, £7.50 | Open 24 hours, every day |
+| Pastrami | Paul Rothe & Son, Marylebone | Pastrami, Swiss cheese, mustard and pickle | A deli counter on Marylebone Lane since 1900 |
+| Salt beef on a Sunday | Tongue & Brisket, Wardour Street | Salt beef, £8, or the Reuben, £9.50 | The only branch open on Sundays, 11am to 6.30pm |
+| A chef's sandwich | Max's Sandwich Shop, Stroud Green | Ham, Egg 'n' Chips, £15.95 | Closed Monday and Tuesday, and no reservations |
+| A Japanese sando | Secret Sandwich Shop, Notting Hill | Egg salad on milk bread, about £8.80 | Closes at 3pm every day |
+| A cheese toastie | Kappacasein, Borough Market | The toastie, £8 | Thursday to Saturday only |
+| A sit-down sandwich | Quo Vadis, Soho | Smoked eel sandwich, £18.50 | Eat it at the bar without booking, Monday to Saturday |
+| Vegetarian | Shree Krishna Vada Pav, Harrow | Vada pav | Everything on the menu is vegetarian |
 
 ---
 
@@ -143,7 +159,7 @@ At **72 Watling Street, EC4M 9BJ**, two minutes from Mansion House.
 
 A fourth-generation family delicatessen that has been on Marylebone Lane **since 1900**, cutting sandwiches into triangles.
 
-**Egg mayonnaise with anchovy** is the order. The pastrami, cheese and pickle on rye and the roast beef with mango chutney are the alternatives.
+**Egg mayonnaise with anchovy** is the order. The pastrami, cheese and pickle and the roast beef with mango chutney are the alternatives.
 
 ### Secret Sandwich Shop, Notting Hill
 

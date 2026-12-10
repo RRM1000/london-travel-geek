@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_H
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-01
+updatedAt: 2026-12-10
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-05
@@ -21,6 +21,10 @@ draft: false
 faq:
   - q: "What is the best gastropub in London?"
     a: "The Devonshire in Soho is named by 17 of the 30 sources in this guide, more than any other pub, and it is number one in the UK in the 2026 Estrella Damm Top 50 Gastropubs. The critics do not all agree, though: Time Out ranks The Camberwell Arms first and the Evening Standard ranks The French House first."
+  - q: "Which London pubs are in the 2026 Top 50 Gastropubs?"
+    a: "Thirteen London pubs made the top 50 of the 2026 Estrella Damm list: The Devonshire (1), The Red Lion & Sun (3), Canton Arms (11), The Baring (17), The Marksman (23), The Hero of Maida (24), The Kerfield Arms (25), The Waterman's Arms (33), The Tamil Crown (35), The Harwood Arms (36), The Bull & Last (39), The Knave of Clubs (43) and The French House (47)."
+  - q: "What is the best gastropub in central London?"
+    a: "The Devonshire in Soho, number one in the UK in the 2026 Estrella Damm Top 50. Also central: The French House in Soho (47th, and the Evening Standard's number one), The Audley in Mayfair, The George in Fitzrovia and The Eagle in Farringdon, which opened in 1991 as the first gastropub."
   - q: "Does any London pub have a Michelin star?"
     a: "One. The Harwood Arms in Fulham holds a Michelin star, and Michelin describes it as London's only Michelin-starred pub. The Hero in Maida Vale holds a Bib Gourmand, Michelin's award for good cooking at a moderate price."
   - q: "Which London gastropubs don't take bookings?"
@@ -42,6 +46,7 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 > - **Time Out's number one:** **The Camberwell Arms** (13 sources), a restaurant inside a nineteenth-century pub in Camberwell.
 > - **The Evening Standard's number one:** **The French House** in Soho. Reservations open 60 days ahead, and the restaurant is closed on Sunday.
 > - **No bookings:** **The Audley** in Mayfair is walk-ins only and no cash, from 11am every day.
+> - **Central London:** The Devonshire and The French House in Soho, The Audley in Mayfair, The George in Fitzrovia and The Eagle in Farringdon. Every London pub in the 2026 Top 50 is [in the table below](#the-london-pubs-in-the-2026-top-50-gastropubs).
 
 > 📊 **The evidence behind this guide.**
 > **30 independent sources carrying 431 citations** across **126 named venues**. **65 are named by two or more sources; 27 are on a judged list.**
@@ -75,6 +80,28 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 | **Walk-in only** | The Audley, The Devonshire's pub and roof terrace, The Guinea's pub, The Eagle for tables under five, The Knave of Clubs in the evening (lunch books) |
 
 The real cost at the walk-ins is the wait. At The Devonshire and The Audley, arrive at opening or mid-afternoon.
+
+## The London pubs in the 2026 Top 50 Gastropubs
+
+The [Estrella Damm Top 50 Gastropubs](https://www.top50gastropubs.com/list/1-50) ranks pubs across the whole UK. These are the London pubs in its 2026 top 50.
+
+| Rank | Pub | Area |
+| --- | --- | --- |
+| 1 | [The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page) | Soho |
+| 3 | [The Red Lion & Sun](#the-red-lion--sun-highgate--third-in-the-country-and-easier-to-book) | Highgate |
+| 11 | [Canton Arms](#canton-arms-stockwell--the-one-that-keeps-tables-for-walk-ins) | Stockwell |
+| 17 | [The Baring](#the-baring-islington--more-restaurant-than-pub) | Islington |
+| 23 | [The Marksman](#the-marksman-hackney--st-john-alumni-and-a-brown-butter-tart) | Hackney |
+| 24 | [The Hero of Maida](#the-hero-maida-vale--a-bib-gourmand-and-a-25-set-lunch) | Maida Vale |
+| 25 | The Kerfield Arms | Camberwell |
+| 33 | [The Waterman's Arms](#the-watermans-arms-barnes--a-river-balcony-and-a-spit-roast) | Barnes |
+| 35 | The Tamil Crown | Islington |
+| 36 | [The Harwood Arms](#the-harwood-arms-fulham--londons-only-michelin-starred-pub) | Fulham |
+| 39 | The Bull & Last | Highgate |
+| 43 | [The Knave of Clubs](#the-knave-of-clubs-shoreditch--rotisserie-chicken-and-walk-ins-welcome) | Shoreditch |
+| 47 | [The French House](#the-french-house-soho--the-evening-standards-number-one) | Soho |
+
+London pubs ranked 51 to 100 include [The Camberwell Arms](#the-camberwell-arms--time-outs-number-one) (60), [The Parakeet](#the-parakeet-kentish-town--cooked-over-fire) (61), [Anchor & Hope](#anchor--hope-waterloo--european-cooking-on-the-cut) (64), [The Pelican](#the-pelican-notting-hill--the-steak-that-went-viral) (65), [The Drapers Arms](#the-drapers-arms-islington--a-pie-that-funds-a-charity) (67), The Fat Badger (75), [The Eagle](#the-eagle-farringdon--where-the-gastropub-started) (77), [The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team) (78), The Lady Mildmay (83) and The Blue Stoops (88).
 
 ---
 

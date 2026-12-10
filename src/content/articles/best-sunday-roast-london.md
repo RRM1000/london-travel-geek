@@ -3,7 +3,7 @@ title: "The Best Sunday Roast in London, Cross-Referenced Across Every Guide, Aw
 seoTitle: "Best Sunday Roast London 2026: Pubs Ranked by Consensus"
 description: "Not our opinion. Every pub here is ranked by how many independent guides, awards and reviewers name it — and by where it actually placed."
 publishedAt: 2026-08-20
-updatedAt: 2026-12-07
+updatedAt: 2026-12-10
 lastFullCheck: 2026-11-03
 fullCheckMonths: 3
 reviewBy: 2026-12-20
@@ -27,6 +27,8 @@ faq:
     a: "Smith's Bar & Grill in Paddington serves 90 minutes of unlimited small plates, roasts and puddings for £42 a head every Sunday, 12pm to 9pm. Bottomless drinks add £18 a head, and the whole table has to take the same package. Blacklock's gravy is unlimited at all five of its London sites."
   - q: "Which Sunday roasts work for a large group?"
     a: "Blacklock's All In is beef, lamb and pork for £28 a head, for two or more, at five London sites. Hawksmoor's Sunday Feasting adds £9.50 a head of trimmings to a sharing cut. The Devonshire has a £60 feasting menu for tables of eight to fourteen, and everything on The Camberwell Arms' Sunday menu is served to share."
+  - q: "Hawksmoor or Blacklock for a Sunday roast?"
+    a: "Blacklock is cheaper: beef rump is £27 against £29.50 for Hawksmoor's dry-aged rump, and its All In puts beef, lamb and pork on the table for £28 a head. Gravy top-ups are free and it seats until 8pm. Hawksmoor's roast is beef only, with a £35 sirloin and sharing cuts such as prime rib, and it is guaranteed only until 5pm."
   - q: "Is a Michelin-starred Sunday roast worth it?"
     a: "The Harwood Arms in Fulham is London's only Michelin-starred pub. Sunday is £64 for two courses or £79 for three, with the roast carved for two to share: Jersey beef sirloin, bacon-wrapped deer shoulder, pork belly or cod. That is roughly double a good neighbourhood pub. It serves all day Sunday and books up to 90 days ahead."
   - q: "Is there an award for the best Sunday roast in London?"
@@ -40,7 +42,7 @@ A Sunday roast is a joint of meat with a Yorkshire pudding, roast potatoes and g
 > - **Third in the country:** **The Red Lion & Sun** in Highgate, with a £15 children's roast. Garden tables are booked by phone 48 hours ahead.
 > - **Walk-ins welcome:** **Canton Arms** in Stockwell keeps tables back for walk-ins. Sunday lunch stops at 3.45pm.
 > - **The Michelin star:** **The Harwood Arms** in Fulham, £64 for two courses, with roasts until 8.15pm. Tables open 90 days ahead.
-> - **For a group:** **Blacklock** (five sources, all video), where the All In is beef, lamb and pork together at £28 a head for two or more.
+> - **For a group:** **Blacklock** (five sources, all video), where the All In is beef, lamb and pork together at £28 a head for two or more. Against Hawksmoor, it is the cheaper roast and seats later; [the comparison is below](#hawksmoor-or-blacklock-for-a-sunday-roast).
 > - **Bottomless:** **Smith's Bar & Grill** in Paddington, 90 minutes of unlimited small plates, roasts and puddings for £42 a head.
 
 > 📊 **The evidence behind this guide.**
@@ -357,6 +359,23 @@ The Sunday roasts are **all £32**: dairy cow rump, roast chicken, rolled pork b
 
 ---
 
+## Hawksmoor or Blacklock for a Sunday roast?
+
+The two central London roasts people weigh against each other, as each lists them for December 2026.
+
+| | Blacklock | Hawksmoor |
+| --- | --- | --- |
+| **Beef** | 55-day-aged rump, £27 | Dry-aged rump £29.50, sirloin £35 |
+| **Other roasts** | Lamb leg £26, pork loin £25, cauliflower £18 | Beef only, plus a vegetarian roast |
+| **For the table** | All In: beef, lamb and pork, £28 a head for two or more | Sunday Feasting: a blackboard sharing cut such as prime rib, plus £9.50 a head for the trimmings |
+| **Gravy** | Free top-ups | Bone-marrow and onion gravy |
+| **Last orders** | Last table 8pm | Roast guaranteed until 5pm |
+| **Sites** | Five in London | Eight in London |
+
+Pick Blacklock for a cheaper table, more than one meat and a late lunch. Pick Hawksmoor for a bigger cut of beef, or a group of up to 14 at Spitalfields.
+
+---
+
 ## New Sunday roasts
 
 The strongest of Hot Dinners' September 2026 round-up of new Sunday lunches, and two launches since.
@@ -423,7 +442,7 @@ Venues the sources back that did not earn a full entry. Names link to a booking 
 | **[The Golden Tooth](https://www.goldentooth.co.uk/)** | Green Lanes | ££ | 1 · Time Out #8 | From the team behind Papi: Dexter picanha, pork loin, hogget belly or poussin, with the kitchen open until 7pm on Sundays |
 | **[Clapton Country Club](https://www.claptoncountryclub.co.uk/sunday-roast-bookings)** | Clapton | ££ | 1 | Sunday lunch with live jazz in an old tram shed: chicken £26.80, rib-eye £30.80. A £46 festive menu replaces it on 6, 13 and 20 December |
 | **[The Parakeet](https://theparakeetpub.com/the-dining-room/)** | Kentish Town | ££ | Estrella Damm #61 | A Kentish Town Road pub that cooks over flame: hay-smoked chicken £26.50, roast beef £28.50, in the dining room until 7pm |
-| **[The Hero of Maida](https://www.sevenrooms.com/explore/thehero/reservations/create/search/?venues=thehero%2Cthepelicanw11%2Cthehartuk%2Cthefatbadger)** | Maida Vale | ££ | Estrella Damm #24 | Ranked but not covered by any roast list here |
+| **[The Hero of Maida](https://www.sevenrooms.com/explore/thehero/reservations/create/search/?venues=thehero%2Cthepelicanw11%2Cthehartuk%2Cthefatbadger)** | Maida Vale | ££ | Estrella Damm #24 · Michelin Bib Gourmand | A Shirland Road pub since 1878, with the dining room upstairs. The kitchen serves until 10pm on Sundays, and the menu runs to beef rump with peppercorn sauce at £30 and a chicken and tarragon pie at £56. Bookings up to 10; dogs in the ground-floor pub only. [More in the gastropubs guide](/articles/best-gastropubs-london/) |
 | **[The Kerfield Arms](https://www.sevenrooms.com/explore/thekerfieldarms/reservations/create/search/)** | Camberwell | ££ | Estrella Damm #25 | The higher-ranked Camberwell pub, and the less famous one: grilled Highland rump with Yorkshire pudding £29, Highland sirloin for two £78. Kitchen 12pm to 4pm |
 | **[The Knave of Clubs](https://www.sevenrooms.com/explore/theknaveofclubs/reservations/create/search)** | Shoreditch | ££ | Estrella Damm #43 | A Bethnal Green Road pub with a rotisserie Sunday lunch since October; see the new openings above |
 | **[Anchor & Hope](https://www.sevenrooms.com/explore/theanchorandhope/reservations/create/search)** | Waterloo | ££ | Estrella Damm #64 | On The Cut by the Young Vic since 2003. Sunday lunch is joints to share, such as lamb shoulder for two (£80), until 3.15pm. Closed from 20 December after lunch until 4 January |
