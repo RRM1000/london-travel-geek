@@ -5,7 +5,7 @@ description: "Every London Christmas market with its 2026 dates and opening hour
 heroImage: "../../assets/articles/christmas-markets-london/trafalgar-square-festive-bar.jpg"
 heroImageAlt: "The lit Festive Bar chalet and a crowd at the Trafalgar Square Christmas market at night, under strings of lights in front of the National Gallery's portico and dome"
 publishedAt: 2026-09-27
-updatedAt: 2026-11-28
+updatedAt: 2026-12-09
 reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
@@ -23,6 +23,8 @@ faq:
     a: "Almost all do. The Southbank Centre's market is cash-free, so a card or phone is the only way to pay there. At Kingston most traders take both, but the organisers prefer cards. Winter Wonderland takes contactless at every bar, stall and ride."
   - q: "Are London's Christmas markets open on Christmas Day?"
     a: "No. Leicester Square, Winter by the River, Kingston, Greenwich Market, Winter Wonderland and Borough Market all close on 25 December, and Borough also shuts on 26 and 27 December and New Year's Day."
+  - q: "Where is the Christmas market at Tottenham Court Road?"
+    a: "Tod's Festive Feast is at Outernet London on Charing Cross Road (WC2H 8LH), beside Tottenham Court Road station. It is a street-food market rather than a gift market, free to walk in, and open daily except Christmas Day until 3 January 2027."
   - q: "What is the difference between a Christmas market and London's regular markets?"
     a: "A Christmas market is a seasonal set of wooden chalets that exists for about six weeks, such as Southbank, Trafalgar Square or Kingston. Borough, Greenwich, Spitalfields and Camden trade all year and simply dress up for December. For the year-round markets, see our guide to London's best markets."
 ---
@@ -43,7 +45,7 @@ London's Christmas markets come in three kinds: the chalet markets that go up fo
 | **Trafalgar Square** | North Terrace, WC2 | November to early January each year | Free | The tree is only lit from 3 December |
 | **Leicester Square** | Leicester Square, WC2 | 31 Oct 2026 – 3 Jan 2027 | Free; the rink is ticketed | Enclosed, and crowded in the evenings |
 | **Covent Garden** | The Piazza and Market Building, WC2 | Lights on 12 Nov 2026 | Free | No chalet market: you get the decorations and the everyday market halls |
-| **Tod's Festive Feast** | Outside Tottenham Court Road station, WC2 | Until 3 Jan 2027 | Free to walk in | A food market with few decorations and no gift chalets; closed 25 Dec |
+| **Tod's Festive Feast** | Outernet, Charing Cross Road, WC2H 8LH (by Tottenham Court Road station) | Until 3 Jan 2027 | Free to walk in | A food market with few decorations and no gift chalets; closed 25 Dec |
 | **Borough Market** | Southwark Street, SE1 | Daily from 30 Nov 2026 | Free | Closed 25–27 Dec and 1 Jan; shuts at 5pm |
 | **Winter by the River** | London Bridge City, SE1 | 10 Nov 2026 – 3 Jan 2027 | Free; curling is paid | Closed Christmas Day; 5pm close on Christmas Eve |
 | **Winter Wonderland market** | Hyde Park, W2 | 19 Nov 2026 – 3 Jan 2027 | Entry ticket from £1 | Everyone needs a timed ticket, even just for the market |
@@ -139,7 +141,7 @@ Friday and Saturday evenings are the fullest; a weekday lunchtime gets the same 
 
 ### Tod's Festive Feast, Tottenham Court Road
 
-**A Christmas market made up entirely of street-food traders**, run by the food creator Eating with Tod outside Tottenham Court Road station, by the Outernet screens. It sells hot food and drink rather than gifts. Tod started it in 2025 because he was tired of the same generic food at every other Christmas market ([Hot Dinners](https://www.hot-dinners.com/2025111714653/Gastroblog/Latest-news/eating-with-tod-festive-feast-outernet)), so the stalls are London restaurants and street-food traders chosen for original dishes you won't find at the other markets.
+**A Christmas market made up entirely of street-food traders**, run by the food creator Eating with Tod at **Outernet London, Charing Cross Road, WC2H 8LH**, the plaza with the giant screens beside Tottenham Court Road station. It sells hot food and drink rather than gifts. Tod started it in 2025 because he was tired of the same generic food at every other Christmas market ([Hot Dinners](https://www.hot-dinners.com/2025111714653/Gastroblog/Latest-news/eating-with-tod-festive-feast-outernet)), so the stalls are London restaurants and street-food traders chosen for original dishes you won't find at the other markets.
 
 **Go for the food, not for Christmas.** Apart from fairy lights along the chalet roofs it has few decorations and no gift stalls, so it feels like a street-food market. As a place to eat it is very good.
 
