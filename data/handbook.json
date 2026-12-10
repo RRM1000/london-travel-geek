@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "inProgress": [],
   "nextUp": [
     {
@@ -102,6 +102,10 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-10",
+      "what": "Search Console page-2 pass (commits 67053e61 to 94f457f9): 34 pages ranking 8 to 30 improved in content, not titles - fares, 2-for-1, luggage, SIMs, pod/capsule hotels, aparthotels, O2 hotels, dog-friendly, day hotels, Canary Wharf, Gordon Ramsay, hot pot, Filipino, breakfast, fish and chips, fried chicken, dim sum, sushi, Sunday roast, gastropubs, sandwiches, all-you-can-eat, Christmas markets, film premieres, Lunar New Year, Valentine's, February, half-term, January, concerts 2027. Build passes. Not pushed."
+    },
     {
       "date": "2026-12-02",
       "what": "Share button on every guide (86d627f4): top and end of the article, phone share sheet or copy-link, GA4 \"share\" event with method and placement. Review after a month of data. Not pushed."
