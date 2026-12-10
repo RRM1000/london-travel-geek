@@ -1,6 +1,21 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-10",
  "shows": [
+  {
+   "slug": "32-peak-street",
+   "name": "32 Peak Street",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-07-02",
+   "pressNight": null,
+   "opening": "2027-07-02",
+   "closing": "2027-07-31",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
   {
    "slug": "a-christmas-carol-2026",
    "name": "A Christmas Carol",
@@ -407,6 +422,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "before-the-coffee-gets-cold",
+   "name": "Before The Coffee Gets Cold",
+   "venue": "Lyric Hammersmith",
+   "venueSlug": "lyric-hammersmith",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-06-17",
+   "closing": "2027-07-17",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "berlin",
    "name": "Berlin",
    "venue": "Kiln Theatre",
@@ -714,7 +744,7 @@
    "location": "Off-West End",
    "genre": "Play",
    "popularity": null,
-   "firstPreview": "2026-11-09",
+   "firstPreview": "2026-11-02",
    "pressNight": "2026-11-10",
    "opening": "2026-11-02",
    "closing": "2027-01-13",
@@ -1022,6 +1052,21 @@
    "priorityFrom": "2026-11-12"
   },
   {
+   "slug": "dwelling",
+   "name": "Dwelling",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-03",
+   "closing": "2027-04-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "ebony-scrooge",
    "name": "Ebony Scrooge",
    "venue": "Sadler's Wells East",
@@ -1033,6 +1078,36 @@
    "pressNight": null,
    "opening": "2026-12-05",
    "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "eddari",
+   "name": "Eddari",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-08-05",
+   "pressNight": null,
+   "opening": "2027-08-05",
+   "closing": "2027-09-04",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "elf-lyons-is-the-woman-on-the-edge",
+   "name": "Elf Lyons is The Woman on the Edge",
+   "venue": "Soho Theatre Walthamstow",
+   "venueSlug": "soho-theatre-walthamstow",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-27",
+   "closing": "2027-02-06",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1967,6 +2042,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "lilith",
+   "name": "LILITH",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-06-23",
+   "pressNight": null,
+   "opening": "2027-06-23",
+   "closing": "2027-07-24",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "little-dancer",
    "name": "Little Dancer",
    "venue": "Theatre Royal Haymarket",
@@ -1995,6 +2085,21 @@
    "closing": "2027-05-22",
    "bookingFrom": "2026-10-27",
    "priorityFrom": "2026-10-20"
+  },
+  {
+   "slug": "luna-gale",
+   "name": "Luna Gale",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-16",
+   "closing": "2027-05-22",
+   "bookingFrom": null,
+   "priorityFrom": null
   },
   {
    "slug": "madonna-on-the-rocks",
@@ -2096,7 +2201,7 @@
    "popularity": null,
    "firstPreview": null,
    "pressNight": null,
-   "opening": "2026-12-01",
+   "opening": "2026-12-08",
    "closing": "2027-01-17",
    "bookingFrom": null,
    "priorityFrom": null
@@ -2293,6 +2398,21 @@
    "pressNight": null,
    "opening": "2027-03-10",
    "closing": "2027-04-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "murder-in-the-cathedral",
+   "name": "Murder in the Cathedral",
+   "venue": "Apollo Theatre",
+   "venueSlug": "apollo-theatre",
+   "location": "West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-11",
+   "closing": "2027-04-18",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2567,6 +2687,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "one-man-two-guvnors",
+   "name": "One Man, Two Guvnors",
+   "venue": "Menier Chocolate Factory",
+   "venueSlug": "menier-chocolate-factory",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-06",
+   "closing": "2027-05-15",
+   "bookingFrom": "2026-12-09",
+   "priorityFrom": "2026-12-01"
+  },
+  {
    "slug": "operation-mincemeat",
    "name": "Operation Mincemeat",
    "venue": "Fortune Theatre",
@@ -2623,6 +2758,21 @@
    "pressNight": null,
    "opening": "2026-08-08",
    "closing": "2027-01-02",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "peppa-pigs-big-family-show",
+   "name": "Peppa Pigs Big Family Show",
+   "venue": "Theatre Royal Haymarket",
+   "venueSlug": "theatre-royal-haymarket",
+   "location": "West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-04",
+   "closing": "2027-01-03",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2687,6 +2837,21 @@
    "priorityFrom": "2026-11-12"
   },
   {
+   "slug": "potted-panto",
+   "name": "Potted Panto",
+   "venue": "Apollo Theatre",
+   "venueSlug": "apollo-theatre",
+   "location": "West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-06",
+   "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "pride",
    "name": "Pride",
    "venue": "Bridge Theatre",
@@ -2717,6 +2882,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "private-peaceful",
+   "name": "Private Peaceful",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-05-18",
+   "pressNight": null,
+   "opening": "2027-05-18",
+   "closing": "2027-06-19",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "purpose",
    "name": "Purpose",
    "venue": "Royal Court Theatre",
@@ -2728,6 +2908,36 @@
    "pressNight": "2027-01-25",
    "opening": "2027-01-16",
    "closing": "2027-02-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "quartet-in-autumn",
+   "name": "Quartet in Autumn",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-04",
+   "closing": "2027-04-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "raymond-briggs-father-christmas",
+   "name": "Raymond Briggs’ Father Christmas",
+   "venue": "Lyric Hammersmith",
+   "venueSlug": "lyric-hammersmith",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-11-18",
+   "closing": "2026-12-27",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2799,7 +3009,7 @@
    "location": "Off-West End",
    "genre": "Play",
    "popularity": null,
-   "firstPreview": "2026-12-07",
+   "firstPreview": "2026-12-09",
    "pressNight": "2026-12-10",
    "opening": "2026-12-02",
    "closing": "2027-01-23",
@@ -2848,6 +3058,21 @@
    "pressNight": null,
    "opening": "2027-01-14",
    "closing": "2027-01-24",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "room-on-the-broom",
+   "name": "Room on the Broom",
+   "venue": "Lyric Theatre",
+   "venueSlug": "lyric-theatre",
+   "location": "West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-11-27",
+   "closing": "2027-01-03",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2938,6 +3163,21 @@
    "pressNight": null,
    "opening": "2027-05-05",
    "closing": "2027-05-22",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "shadow-world",
+   "name": "Shadow World",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": "2027-05-29",
+   "pressNight": null,
+   "opening": "2027-05-29",
+   "closing": "2027-06-26",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3089,6 +3329,21 @@
    "opening": "2027-01-27",
    "closing": "2027-02-27",
    "bookingFrom": "2026-10-08",
+   "priorityFrom": null
+  },
+  {
+   "slug": "sticky",
+   "name": "Sticky",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-09-15",
+   "pressNight": null,
+   "opening": "2027-09-15",
+   "closing": "2027-10-16",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -3272,6 +3527,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-book-thief",
+   "name": "The Book Thief",
+   "venue": "Lyric Hammersmith",
+   "venueSlug": "lyric-hammersmith",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-07-24",
+   "closing": "2027-08-28",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "the-briar-patch",
    "name": "The Briar Patch",
    "venue": "Royal Court Theatre",
@@ -3328,6 +3598,21 @@
    "pressNight": "2026-10-13",
    "opening": "2026-10-03",
    "closing": "2027-01-09",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-cleaner",
+   "name": "The Cleaner",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-09-09",
+   "closing": "2027-10-16",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3467,6 +3752,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-inequalities",
+   "name": "The Inequalities",
+   "venue": "Almeida Theatre",
+   "venueSlug": "almeida-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-22",
+   "closing": "2027-05-22",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "the-island",
    "name": "The Island",
    "venue": "Almeida Theatre",
@@ -3489,7 +3789,7 @@
    "location": "Off-West End",
    "genre": "Play",
    "popularity": "High",
-   "firstPreview": "2026-11-23",
+   "firstPreview": "2026-11-13",
    "pressNight": "2026-11-30",
    "opening": "2026-11-13",
    "closing": "2027-02-06",
@@ -3583,6 +3883,21 @@
    "pressNight": null,
    "opening": "1952-11-25",
    "closing": null,
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-nosy-little-troll",
+   "name": "The Nosy Little Troll",
+   "venue": "Omnibus Theatre",
+   "venueSlug": "omnibus-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-03",
+   "closing": "2026-12-13",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3737,6 +4052,36 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-shape-of-the-wave",
+   "name": "The Shape of the Wave",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-08-04",
+   "closing": "2027-09-11",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-shroud-maker",
+   "name": "The Shroud Maker",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-01-13",
+   "pressNight": null,
+   "opening": "2027-01-13",
+   "closing": "2027-02-06",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "the-silence-and-the-noise",
    "name": "The Silence and the Noise",
    "venue": "Park Theatre",
@@ -3842,6 +4187,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-weddings",
+   "name": "The Wedding(s)",
+   "venue": "Park Theatre",
+   "venueSlug": "park-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": "2027-05-27",
+   "pressNight": "2027-06-03",
+   "opening": "2027-05-27",
+   "closing": "2027-07-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "the-weddings-by-max-and-ivan",
    "name": "The Wedding(s) By Max & Ivan",
    "venue": "Park Theatre",
@@ -3853,6 +4213,21 @@
    "pressNight": "2027-06-02",
    "opening": "2027-05-27",
    "closing": "2027-07-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "the-white-factory",
+   "name": "The White Factory",
+   "venue": "Marylebone Theatre",
+   "venueSlug": "marylebone-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-18",
+   "closing": "2027-05-02",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -4048,6 +4423,21 @@
    "pressNight": null,
    "opening": "2027-04-17",
    "closing": "2027-07-10",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "two-names-that-meet-and-part",
+   "name": "Two Names, That Meet and Part",
+   "venue": "Arcola Theatre",
+   "venueSlug": "arcola-theatre",
+   "location": "Fringe",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-27",
+   "closing": "2027-02-06",
    "bookingFrom": null,
    "priorityFrom": null
   },
