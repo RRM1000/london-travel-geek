@@ -3,8 +3,8 @@ title: "How Much Does London Public Transport Cost? 2026 Fares Guide"
 seoTitle: "London Bus and Tube Fares 2026: £3.10 Tube, £8.90 Cap"
 description: "A London bus costs £1.85, capped at £5.55 a day. A Zone 1 Tube single is £3.10 at peak, and Zones 1–2 cap at £8.90 a day."
 publishedAt: 2026-07-30
-updatedAt: 2026-11-19
-reviewBy: 2027-02-01
+updatedAt: 2026-12-09
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -29,7 +29,11 @@ faq:
   - q: "How much is the Tube in London?"
     a: "A Zone 1 single costs £3.10 at peak and £3.00 off-peak with contactless or Oyster, and a Zones 1–2 journey costs £3.60 at peak and £3.10 off-peak. A paper single costs £7.00 whatever the distance."
   - q: "What is the maximum fare on TfL?"
-    a: "On pay as you go the most you pay in a day is the daily cap: £8.90 for Zones 1–2 and £16.30 for Zones 1–6. A separate 'maximum fare' is charged if you forget to touch in or out; it does not count towards the cap, and you can claim it back within 8 weeks."
+    a: "A maximum fare is what TfL charges when it cannot work out your journey: you forgot to touch in or out, used two different cards or devices, touched in and out at the same station, or took longer than the maximum journey time (which costs two maximum fares). It does not count towards the daily cap. Many are corrected automatically, so wait 48 hours; otherwise claim a refund within 8 weeks. The most you pay for completed journeys in a day is the daily cap: £8.90 for Zones 1–2 and £16.30 for Zones 1–6."
+  - q: "How much is the Tube from Heathrow to central London?"
+    a: "The Piccadilly line costs £5.90 at any time from Heathrow to Zone 1 with contactless or Oyster. The Elizabeth line costs £14.60 to Paddington and £15.50 to Tottenham Court Road, and Heathrow Express charges £26.00 pay as you go to Paddington."
+  - q: "Are TfL fares going up in 2027?"
+    a: "TfL had not announced 2027 fares by 9 December 2026. Tube caps and Travelcards are frozen until March 2027; bus and tram fares have been £1.85 a journey since 1 November 2026."
   - q: "How much is a monthly bus pass in London?"
     a: "The Monthly Bus & Tram Pass costs £100.30, loaded on an Oyster card. The 7 Day pass is £26.10."
   - q: "What is the daily cap in London?"
@@ -38,7 +42,7 @@ faq:
     a: "Under-11s travel free on buses and trams, and on the Tube with a fare-paying adult. Visitors aged 11–15 pay half the adult fare for up to 14 days once staff add the Young Visitor discount to an Oyster card."
 ---
 
-> 💡 **The Short Version:** **A London bus fare is £1.85 a journey** (since 1 November 2026) and the **daily bus cap is £5.55**. **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak** (Zones 1–2: £3.60 and £3.10). **The Zones 1–2 daily cap is £8.90** across Tube, bus, tram, DLR, Overground and Elizabeth line, as long as you tap the same contactless card, phone or Oyster every time. A paper single costs £7.00 and a Zones 1–2 Day Travelcard £16.60, so buy neither. Under-11s travel free and 11–15s pay half. Tube caps are frozen until March 2027.
+> 💡 **The Short Version:** **A London bus fare is £1.85 a journey** (since 1 November 2026) and the **daily bus cap is £5.55**. **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak** (Zones 1–2: £3.60 and £3.10). **The Zones 1–2 daily cap is £8.90** across Tube, bus, tram, DLR, Overground and Elizabeth line, as long as you tap the same contactless card, phone or Oyster every time. A paper single costs £7.00 and a Zones 1–2 Day Travelcard £16.60, so buy neither. Under-11s travel free and 11–15s pay half. Tube caps and Travelcards are frozen until March 2027, and TfL had not announced 2027 fares by 9 December 2026.
 
 Contactless or Oyster pay as you go is normally the cheapest choice for an adult visitor, because eligible journeys are capped automatically.
 
@@ -99,9 +103,21 @@ There are important exceptions:
 
 Because the exceptions are journey-specific, check unusual or expensive routes in the [Single Fare Finder](https://tfl.gov.uk/fares/find-fares/single-fare-finder).
 
-## Tube fares 2026: single fares by zone
+## How much is the Tube? London Underground prices by zone
 
 **A Tube single in Zone 1 costs £3.10 at peak and £3.00 off-peak; a Zones 1–2 journey costs £3.60 at peak and £3.10 off-peak.** A paper single costs £7.00 whatever the distance. London's metro, the Underground, shares these zonal fares with the DLR, London Overground and Elizabeth line.
+
+Contactless and Oyster pay the same single fares and the same caps. The difference is the card: contactless uses the bank card or phone you already carry, while an Oyster card has to be bought first (the fee and when it is worth paying are in the [Oyster and contactless guide](/articles/oyster-card-guide-london/)).
+
+Example journeys, adult pay as you go:
+
+| Journey | Peak | Off-peak |
+| --- | ---: | ---: |
+| Oxford Circus to Bond Street (Zone 1) | £3.10 | £3.00 |
+| Oxford Circus to Brixton (Zones 1–2) | £3.60 | £3.10 |
+| Oxford Circus to Wimbledon (Zones 1–3) | £3.90 | £3.30 |
+| Oxford Circus to Uxbridge (Zones 1–6) | £5.90 | £4.00 |
+| Brixton to Clapham North (Zone 2 only) | £2.30 | £2.20 |
 
 Adult Oyster and contactless pay-as-you-go fares since 1 March 2026. Some National Rail services and airport routes charge their own fares.
 
@@ -185,7 +201,17 @@ To check exact pay-as-you-go rates, use TfL's [Single Fare Finder](https://tfl.g
 
 ### Heathrow Airport Links
 
-Heathrow has three rail options at very different prices: the Piccadilly line is the cheapest and counts towards your daily cap, the Elizabeth line is faster and also capped, and Heathrow Express is the fastest but is excluded from caps and Travelcards. Current fares, terminal breakdowns and route advice by destination are in the [Heathrow Airport Transport Guide](/articles/heathrow-airport-to-london/).
+Heathrow has three rail options at very different prices. Adult pay-as-you-go singles from Heathrow Terminals 2 & 3:
+
+| Route | Fare |
+| --- | ---: |
+| Piccadilly line to King's Cross St Pancras (Zone 1) | £5.90 at any time |
+| Piccadilly line to Hammersmith (avoiding Zone 1) | £3.80 peak, £2.60 off-peak |
+| Elizabeth line to Paddington | £14.60 |
+| Elizabeth line to Tottenham Court Road | £15.50 |
+| Heathrow Express to Paddington | £26.00 |
+
+A Piccadilly line journey between Heathrow and Zone 1 is charged the peak fare all day. The Piccadilly and Elizabeth lines count towards your daily cap; Heathrow Express is excluded from caps and Travelcards. Terminal breakdowns and route advice by destination are in the [Heathrow Airport Transport Guide](/articles/heathrow-airport-to-london/).
 
 ### Gatwick Airport & Other Airport Links
 
@@ -344,13 +370,18 @@ If a TfL Revenue Protection Inspector inspects your contactless card or ticket a
 * **Discounted Rate:** Reduced to **£50** if paid within **21 days**.
 * *(Fare evasion is a criminal offence and can lead to prosecution.)*
 
-### Maximum fares for incomplete journeys
-If you make a mistake and **forget to touch out** at the end of your trip (or forget to touch in at an un-gated station):
-* TfL cannot calculate where you travelled, so it charges a **maximum fare** instead.
-* A maximum fare **does not count towards your daily cap**.
+### TfL maximum fare: what it is and how to avoid it
+**A maximum fare is the charge TfL makes when it cannot work out where you travelled, and it does not count towards your daily cap.** The cap limits what you pay for completed journeys; a maximum fare is charged on top for an incomplete one. TfL charges it when you:
 
-> 💡 **How to claim a refund for a forgotten tap.**  
-> Wait 48 hours, as most are refunded automatically. If yours isn't, claim through your [contactless and Oyster account](https://tfl.gov.uk/fares/refunds/apply-for-incomplete-journey-refund) or on 0343 222 1234 within 8 weeks of the journey.
+* **Forget to touch in or out** on the Tube, DLR, Overground, Elizabeth line or National Rail. Touch out even when the gates are open, using the yellow reader beside them.
+* **Use two different cards or devices** for one journey, such as touching in with a phone and out with a watch.
+* **Touch in and out at the same station** without making a journey.
+* **Go over the maximum journey time.** This charges **two** maximum fares. The limit for a Zones 1–2 journey is 1 hour 40 minutes on weekdays before 19:00 and 2 hours on Sundays; [TfL's maximum journey times](https://tfl.gov.uk/how-to-pay/refunds/keep-within-maximum-journey-times) list every zone combination.
+
+On buses and trams you only touch in; TfL warns that touching out as well can cost you more.
+
+> 💡 **How to get a maximum fare refunded.**  
+> Wait at least 48 hours, as many are corrected automatically. If yours isn't, apply through your [contactless and Oyster account](https://tfl.gov.uk/how-to-pay/refunds/apply-for-incomplete-journey-refund) ('Journey and payment history', then 'Apply for incomplete journey refund') or on 0343 222 1234 within 8 weeks of the journey.
 
 ---
 

@@ -3,8 +3,8 @@ title: "Luggage Storage in London: Left Luggage at Every Station, Airport and St
 seoTitle: "Luggage Storage in London: Stations, Apps and Prices"
 description: "Which London stations and airports have a staffed left-luggage desk, what Stasher, Bounce and the other storage apps charge per bag, and which attractions won't let a suitcase through the door."
 publishedAt: 2026-09-17
-updatedAt: 2026-10-26
-reviewBy: 2027-01-26
+updatedAt: 2026-12-09
+reviewBy: 2027-03-09
 sites:
   - london
 canonicalSite: london
@@ -19,7 +19,11 @@ tags:
 draft: false
 faq:
   - q: "Which London stations have left luggage?"
-    a: "Nine of the main terminals have a staffed desk: King's Cross, Euston, Paddington, Liverpool Street, Victoria, Waterloo, London Bridge, Charing Cross and St Pancras International. Excess Baggage Company runs the desk at every one except London Bridge, where Network Rail lists the station's own Left Luggage unit."
+    a: "Nine of the main terminals have a staffed desk: King's Cross, Euston, Paddington, Liverpool Street, Victoria, Waterloo, London Bridge, Charing Cross and St Pancras International. Excess Baggage Company runs all nine."
+  - q: "Are there luggage lockers in London?"
+    a: "Not at the railway stations or Gatwick: they use staffed left-luggage desks, because every bag has to be screened. Some museums have coin lockers for their own visitors; London Museum Docklands at Canary Wharf has £1 lockers that take a cabin-sized bag. For a full-size suitcase, use a station desk or a storage app."
+  - q: "Where can I store luggage in Canary Wharf?"
+    a: "Canary Wharf has no station left-luggage desk, so use a storage app: Stasher from £1.49 a bag a day, Radical Storage from £1.90 plus a £1.99 per-bag fee, and Bounce from £4.70, all at shops and hotels around the estate. London Museum Docklands has £1 lockers for cabin-sized bags while you visit."
   - q: "How much does left luggage cost at a London station?"
     a: "£10 for up to 3 hours, £15 for up to 24 hours, £27.50 for up to 48 hours and £40 for up to 72 hours, per item, at every Excess Baggage Company desk except Victoria, which is cheaper: £10 for up to 6 hours, £15 for 24, £25 for 48 and £35 for 72. After 72 hours it is £12.50 a day (£10 at Victoria), falling to £10 a day after a week."
   - q: "Is there left luggage at Heathrow, Gatwick, Stansted and Luton?"
@@ -27,7 +31,7 @@ faq:
   - q: "Can you store luggage at London City or Southend airport?"
     a: "No. Neither London City nor Southend has a left-luggage service in the terminal, so book a storage app with a shop or hotel nearby instead."
   - q: "Are luggage storage apps like Stasher and Bounce insured?"
-    a: "Each runs its own guarantee. Stasher covers up to £10,000 per booking, Bounce £10,000, Radical Storage £10,000 and Nannybag £10,000, all included in the price. LuggageHero includes £500 of cover in its service fee and sells paid upgrades. Excess Baggage Company caps its own station and airport liability at £200 per transaction."
+    a: "Each runs its own guarantee. Stasher covers up to £10,000 per booking, Bounce £10,000 and Nannybag £10,000, included in the price. Radical Storage's £10,000 guarantee is the £1.99 per-bag fee added at checkout, and LuggageHero insures up to US$10,000 per booking paid through its app. Excess Baggage Company caps its own station and airport liability at £200 per transaction."
   - q: "Will a hotel store my bags before check-in or after check-out?"
     a: "Most will, for their own guests, usually free. Ask even hours before a room is ready. For a longer gap, a day-use room from around £50 buys a bed and a shower; see our day rooms guide for which hotels sell one and when the windows start."
   - q: "Which London attractions won't let you bring a suitcase?"
@@ -38,13 +42,11 @@ heroImage: "../../assets/articles/luggage-storage-london/kings-cross-station-con
 heroImageAlt: "The western concourse at King's Cross under its fanned white lattice roof, departure boards along the left-hand wall and travellers crossing the floor with cases"
 ---
 
-Nine London terminals have a staffed left-luggage desk, and four of the six airports do too. The Tower of London and the Houses of Parliament will turn a suitcase away at the door with nowhere on site to leave it. Below: where a bag goes, what it costs and who holds it.
+> 💡 **The Short Version:** For luggage storage in London, **King's Cross, Euston, Paddington, Liverpool Street, Victoria, Waterloo, London Bridge, Charing Cross and St Pancras** all have a staffed left-luggage desk run by **Excess Baggage Company**, from **£10 for up to 3 hours** and **£40 for up to 72 hours** per item. There are **no luggage lockers** at the stations. **Heathrow, Gatwick, Stansted and Luton** have the same desks and the same tariff; **London City and Southend don't**. The **storage apps** — Stasher, Bounce, Radical Storage, LuggageHero and Nannybag — undercut every counter, from **£1.49 a bag a day**, booked online for a drop-off at a nearby shop or hotel, and they are the option in areas with no station desk, such as Canary Wharf. The **Tower of London** refuses a suitcase outright, and the **Houses of Parliament** caps a bag at 60cm x 40cm, both with no cloakroom.
 
-> 💡 **The Short Version:** **King's Cross, Euston, Paddington, Liverpool Street, Victoria, Waterloo, London Bridge, Charing Cross and St Pancras** all have a staffed desk, mostly run by **Excess Baggage Company**, from **£10 for up to 3 hours** and **£40 for up to 72 hours** per item. **Heathrow, Gatwick, Stansted and Luton** have the same desks and the same tariff; **London City and Southend don't**. The **storage apps** — Stasher, Bounce, Radical Storage, LuggageHero and Nannybag — undercut every counter, from **£1.49 a bag a day**, booked online for a drop-off at a nearby shop or hotel. The **Tower of London** refuses a suitcase outright, and the **Houses of Parliament** caps a bag at 60cm x 40cm, both with no cloakroom.
+## Station left luggage: nine desks, one operator, one tariff (Victoria excepted)
 
-## Stations: nine desks, one operator, one tariff (Victoria excepted)
-
-**King's Cross, Euston, Paddington, Liverpool Street, Victoria, Waterloo, London Bridge, Charing Cross and St Pancras International** all have a staffed left-luggage desk on the main concourse. **Excess Baggage Company** runs eight of the nine; at London Bridge, Network Rail lists the station's own Left Luggage unit.
+**King's Cross, Euston, Paddington, Liverpool Street, Victoria, Waterloo, London Bridge, Charing Cross and St Pancras International** all have a staffed left-luggage desk on the main concourse, all nine run by **Excess Baggage Company**. You drop the bag on the day and pay on collection, by cash or card.
 
 **The published tariff is identical at every desk except Victoria's**, per item:
 
@@ -90,11 +92,21 @@ Five networks book a bag into a nearby shop, hotel or storage room: **Stasher, B
 
 | App | London locations | Price | Cover included |
 | --- | --- | --- | --- |
-| [Stasher](https://stasher.com/luggage-storage/united-kingdom/london) | 620+ | From £1.49/bag/day | Up to £10,000 per booking |
-| [Bounce](https://bounce.com/luggage-storage/london) | 612 | From £1.95/day (most shops £3.50–£4.50) | £10,000 bag protection |
-| [Radical Storage](https://radicalstorage.com/luggage-storage/london) | 799 | From £1.90/day, + £1.99 per-bag fee | £10,000 guarantee |
-| [LuggageHero](https://luggagehero.com/london/) | 250+ | From £1.49/hour or £4.90/day, + £1.80 fee/bag | £500 included; paid upgrades available |
-| [Nannybag](https://www.nannybag.com/en/luggage-storage/london) | Not published separately | £3.40/day small bag, £4.90 regular, £6.90 odd-size | £10,000 included |
+| [Stasher](https://stasher.com/luggage-storage/united-kingdom/london) | 610+ | From £1.49/bag/day | Up to £10,000 per booking |
+| [Bounce](https://bounce.com/luggage-storage/london) | 629 | From £3.13/day | Up to £10,000 per booking |
+| [Radical Storage](https://radicalstorage.com/luggage-storage/london) | 777 | From £1.90/day (standard £3.90 small, £5 regular, £6 large), + £1.99 per-bag fee | £10,000 guarantee, paid for by the per-bag fee |
+| [LuggageHero](https://luggagehero.com/london/) | 937 | From £1.00/hour or £4.50/day, + £1.80 fee/bag | Up to US$10,000 per booking |
+| [Nannybag](https://www.nannybag.com/en/luggage-storage/london) | 400+ | From £3.50/day small bag, £4.90 regular, £6.90 odd-size | £10,000 included |
+
+Prices and location counts as listed on each app's London page on 9 December 2026.
+
+### Canary Wharf luggage storage
+
+Canary Wharf has no station left-luggage desk; the nearest Excess Baggage desks are at Liverpool Street and London Bridge, both on direct lines (Elizabeth line and Jubilee line). Around the estate itself, the apps have shops and hotels: [Stasher](https://stasher.com/luggage-storage/united-kingdom/london/canary-wharf) from £1.49 a bag a day, [Radical Storage](https://radicalstorage.com/luggage-storage/london/canary-wharf) from £1.90 plus its £1.99 fee, and [Bounce](https://bounce.com/luggage-storage/london/canary-wharf), with seven spots nearby, from £4.70. Visiting **London Museum Docklands** at West India Quay? Its coin lockers take a cabin-sized bag (24cm x 37cm x 43cm) for £1, but the museum does not let large luggage in.
+
+### Luggage lockers in London
+
+The railway stations have no self-service luggage lockers: every bag Excess Baggage Company accepts is screened under the National Rail Security Programme, which a locker can't do, and Gatwick gives security as its reason for having none. Lockers you do find are inside venues, for visitors only and sized for cabin bags, like the £1 lockers at London Museum Docklands. For a full-size suitcase, a station desk or a storage app is the answer.
 
 **Every figure here beats a station counter on price.** **Nannybag now runs inside the Bounce network**: partner shops manage bookings on Bounce, while Nannybag keeps its own branding and pricing.
 

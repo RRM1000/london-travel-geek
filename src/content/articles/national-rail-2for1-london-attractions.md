@@ -3,7 +3,7 @@ title: "National Rail 2FOR1: How to Actually Get Two-for-One on London Attractio
 seoTitle: "2FOR1 London: Tower, Kew, Abbey and the Rules"
 description: "2FOR1 in London: show a National Rail ticket for a free second entry at the Tower of London, Kew and Westminster Abbey. Oyster does not count; the London Eye is a third off."
 publishedAt: 2026-07-02
-updatedAt: 2026-11-19
+updatedAt: 2026-12-09
 reviewBy: 2027-01-01
 sites:
   - london
@@ -18,6 +18,8 @@ tags:
   - money saving
 draft: false
 faq:
+  - q: "Which London attractions are 2 for 1 with National Rail?"
+    a: "More than a hundred, including the Tower of London, Kew Gardens, Westminster Abbey, Hampton Court Palace, Kensington Palace, London Zoo, St Paul's Cathedral, Tower Bridge, The View from The Shard, Cutty Sark and the Arsenal, Chelsea, Spurs and Wembley stadium tours. The London Eye, Madame Tussauds, SEA LIFE and the London Dungeon are a third off instead."
   - q: "Can I use Oyster or contactless for 2FOR1?"
     a: "No. Days Out Guide lists Oyster cards, contactless bank cards and payment apps, Freedom Passes, and Travelcards bought at Underground or DLR stations as invalid. The one exception is a Gold Card record card for an Annual Season ticket held on Oyster. There is no way to print a TfL journey history as a substitute — that route does not exist, despite being widely repeated online."
   - q: "Do I need to print the voucher?"
@@ -32,7 +34,7 @@ heroImage: "../../assets/articles/kings-cross-area-guide/st-pancras-station.jpg"
 heroImageAlt: "The train shed at St Pancras International, with platforms and the Victorian ironwork roof above"
 ---
 
-> 💡 **The Short Version:** 2FOR1 in London means showing a National Rail ticket to get a second person into the Tower of London, Kew Gardens, Westminster Abbey and more than a hundred other attractions free. You need **two people**, **two valid National Rail tickets**, an **eVoucher** (or the attraction's own 2FOR1 booking), and an attraction that is actually in the scheme. The London Eye is a third off, not two-for-one. Get any one of those wrong and you pay full price at the door.
+> 💡 **The Short Version:** 2FOR1 in London means showing a National Rail ticket to get a second person into the Tower of London, Kew Gardens, Westminster Abbey and more than a hundred other attractions free. You need **two people**, **two valid National Rail tickets**, an **eVoucher** (or the attraction's own 2FOR1 booking), and an attraction that is actually in the scheme. The London Eye is a third off, not two-for-one. Get any one of those wrong and you pay full price at the door. Over Christmas, check the blackout dates: the Tower of London and Kensington Palace exclude 19–31 December, and Hampton Court is excluded up to and including 3 January 2027.
 
 > ⚠️ **Oyster and contactless do not qualify.** Not the card, not the phone, not a Travelcard bought at a Tube station. The offer needs a **National Rail** ticket, and the widely repeated advice to "print your TfL journey history instead" describes a process that does not exist.
 
@@ -107,28 +109,31 @@ A weekend return from Brighton or Cambridge unlocks two-for-one on Friday, Satur
 
 ---
 
-## Which London attractions are in it
+## Which London attractions are 2 for 1
 
-There are more than a hundred London offers.
+There are more than a hundred 2FOR1 offers in London. The adult price is the one Days Out Guide lists, which is what the second person saves.
 
-| Attraction | Route | Notes |
-| --- | --- | --- |
-| **Tower of London** | Pay at the door | Standard daytime admission only. **Excludes 19–31 December** |
-| **Kew Gardens** | Pay at the door | Not combinable with any other discount |
-| **Westminster Abbey** | Pay at the door | Mon–Sat only. **Cannot be pre-booked.** Adds a free child (17 or under) per adult ticket |
-| **Hampton Court Palace** | Pay at the door | **Excludes 29–31 August and 28 November 2026–3 January 2027** |
-| **[Kensington Palace](/articles/kensington-palace-guide/)** | Pay at the door | **Excludes 1–6 January, 28 March–12 April, 18 July–31 August and 19–31 December** |
-| **[ZSL London Zoo](/articles/london-zoo-guide/)** | Advance booking | Excludes Christmas Day |
-| **[St Paul's Cathedral](/articles/st-pauls-cathedral-guide/)** | Advance booking | Mon–Sat only; book one "National Rail Days Out - Two Visitors" ticket, which covers both of you |
-| **[Tower Bridge](/articles/tower-bridge-guide/)** | Advance booking | Full-price adult tickets only. Choose the "National Rail Days Out - Two Visitors" ticket type at the bottom of the list, quantity one, and bring a valid National Rail ticket for each visitor |
-| **[The View from The Shard](/articles/the-shard-guide/)** | Advance booking | Book **24 hours ahead**; full-price general entry only. Offer listed until 31 December 2026 |
-| **London Transport Museum** | Pay at the door | Buy an **annual pass** and get a second day pass free |
+| Attraction | Route | Adult price | Notes |
+| --- | --- | ---: | --- |
+| **Tower of London** | Pay at the door | £38.00 | Standard daytime admission only. **Excludes 19–31 December** |
+| **Kew Gardens** | Pay at the door | £20.00 | Not combinable with any other discount. Under-4s free. Closed 24–25 December |
+| **Westminster Abbey** | Pay at the door | £32.00 | Mon–Sat only. **Cannot be pre-booked.** Adds a free child (17 or under) per adult ticket |
+| **Hampton Court Palace** | Pay at the door | £30.00 off-peak, £33.00 peak | Offer runs Friday to Sunday. **Excludes 29–31 August and 28 November 2026–3 January 2027** |
+| **[Kensington Palace](/articles/kensington-palace-guide/)** | Pay at the door | £24.70 | **Excludes 19–31 December** |
+| **[ZSL London Zoo](/articles/london-zoo-guide/)** | Advance booking | from £27.70 | Excludes Christmas Day |
+| **[St Paul's Cathedral](/articles/st-pauls-cathedral-guide/)** | Advance booking | £27.00 | Mon–Sat only; book one "National Rail Days Out - Two Visitors" ticket, which covers both of you. Closed 25 December 2026 |
+| **[Tower Bridge](/articles/tower-bridge-guide/)** | Advance booking | £18.00 | Choose the "National Rail Days Out - Two Visitors" ticket type, quantity one, and bring a valid National Rail ticket for each visitor. Closed 24–26 December |
+| **[The View from The Shard](/articles/the-shard-guide/)** | Advance booking | £32.00–£51.00 | Book **24 hours ahead**; full-price general entry only. Offer listed until 31 December 2026 |
+| **[Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/)** | Advance booking | £22.00 | Closed 24–26 December |
+| **Emirates Stadium tour (Arsenal)** | Advance booking | £36.00 | Monday to Friday only; not on home match days or public holidays |
+| **London Transport Museum** | Pay at the door | £27.00 | Buy an **annual pass** and get a second day pass free |
+| **Big Bus hop-on hop-off tour** | Advance booking | from £43.99 | Open-top sightseeing bus |
 
-Also included: [Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/), the Royal Observatory (closed from 2 November 2026), the Painted Hall at the Old Royal Naval College, Shakespeare's Globe tours, the Royal Albert Hall tour, the Charles Dickens Museum, Chelsea Physic Garden, the Household Cavalry Museum, Eltham Palace, Apsley House, the Chelsea, Arsenal, Spurs and Wembley stadium tours, and river trips with City Cruises and Thames Rockets.
+Also 2FOR1: the Moco Museum of modern and contemporary art, Shakespeare's Globe tours, the Royal Albert Hall tour, the Charles Dickens Museum, Chelsea Physic Garden, the Household Cavalry Museum, the Guards Museum, the Jewel Tower and Wellington Arch, Eltham Palace, Apsley House, Syon Gardens, the Chelsea, Spurs, Wembley and London Stadium tours, and river trips with City Cruises and Thames Rockets.
 
-**Paid exhibitions are included too**, at Tate Modern, Tate Britain and the National Gallery. They change with each show, so check the listing.
+**Paid exhibitions are included too**, at Tate Modern, Tate Britain, the National Gallery and the British Museum. They change with each show, so check the listing.
 
-> ⚠️ **These are NOT 2FOR1.** The **London Eye is one third off**, not two-for-one — and so are **[Madame Tussauds](/articles/madame-tussauds-london-guide/)**, **SEA LIFE London Aquarium**, **the London Dungeon** and **Shrek's Adventure**. All five are Merlin attractions with their own separate terms. The same third off covers Merlin's theme parks during their main seasons, among them [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/), [Thorpe Park](/articles/thorpe-park-day-trip/) and [Chessington](/articles/chessington-world-of-adventures-day-trip/), for up to six people per train booking; [theme parks near London](/articles/theme-parks-near-london/) compares them.
+> ⚠️ **These are NOT 2FOR1.** The **London Eye is one third off**, not two-for-one — and so are **[Madame Tussauds](/articles/madame-tussauds-london-guide/)**, **SEA LIFE London Aquarium**, **the London Dungeon** and **Shrek's Adventure**. All five are Merlin attractions with their own separate terms. The same third off covers Merlin's theme parks during their main seasons, among them [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/), [Thorpe Park](/articles/thorpe-park-day-trip/) and [Chessington](/articles/chessington-world-of-adventures-day-trip/), for up to six people per train booking; [theme parks near London](/articles/theme-parks-near-london/) compares them. The Chimney Lift at Battersea Power Station is also a third off, Sunday to Friday outside school holidays, booked a day ahead.
 
 > ⚠️ **Not in the scheme at all:** the **Churchill War Rooms**, [HMS Belfast](/articles/hms-belfast-guide/), Buckingham Palace and the Royal Mews, the Royal Academy, [Sky Garden](/articles/sky-garden-guide/) and the Postal Museum, where an adult ticket with the Mail Rail ride is £20.50 on its own site.
 
@@ -144,7 +149,7 @@ Also included: [Cutty Sark](/articles/cutty-sark-national-maritime-museum-guide/
 
 **It never combines.** Not with family tickets, group rates, other vouchers or concessions. A family ticket often wins outright.
 
-**Blackout dates cover the holidays.** Kensington Palace excludes 28 March–12 April, 18 July–31 August and the Christmas holidays. Hampton Court excludes 29–31 August and 28 November 2026–3 January 2027.
+**Blackout dates cover Christmas.** The Tower of London and Kensington Palace exclude 19–31 December. Hampton Court excludes 29–31 August and 28 November 2026–3 January 2027.
 
 **A solo traveller gets nothing.** There is no single-visitor version.
 
@@ -174,7 +179,7 @@ Our [transport costs guide](/articles/london-public-transport-costs-and-fares/) 
 
 **Anyone can use it** — residents and overseas visitors alike. The only requirement is that you travelled by National Rail.
 
-*Offers and rules as at 26 October 2026. Attractions rotate in and out of the scheme, so confirm on the attraction's Days Out Guide listing before you travel.*
+*Offers, prices and rules as at 9 December 2026. Attractions rotate in and out of the scheme, so confirm on the attraction's Days Out Guide listing before you travel.*
 
 ---
 

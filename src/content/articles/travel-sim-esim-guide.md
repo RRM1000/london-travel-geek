@@ -3,8 +3,8 @@ title: "UK SIM Cards and eSIMs for Visitors: Every Option Compared"
 seoTitle: "Travel eSIM UK 2026: Best eSIM and SIM for Visitors"
 description: "Every way to get mobile data in the UK as a visitor, with prices: EE's own tourist eSIM, Saily, Nomad and Airalo, pay-as-you-go SIMs from O2, Three, EE, Vodafone, giffgaff, Lebara and Lyca, what your home plan charges, and the speed caps, content blocks and card problems nobody warns you about."
 publishedAt: 2026-08-09
-updatedAt: 2026-11-19
-reviewBy: 2027-01-26
+updatedAt: 2026-12-09
+reviewBy: 2027-03-09
 sites:
   - london
 canonicalSite: london
@@ -23,8 +23,10 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Formats_de_cartes_SIM.
 heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
+  - q: "What is the best SIM card in the UK for a tourist?"
+    a: "If your phone takes an eSIM and you only need data, EE's Travel eSIM: unlimited data at full speed on EE for £15 a week or £20 for two weeks, bought online before you fly. If you need a UK phone number, an O2 pay-as-you-go SIM: £10 for 8GB or £15 for 25GB a month, and up to 25GB of it works in Europe. Both beat a $12-a-day roaming pass from a US network."
   - q: "What is the best eSIM for visiting the UK?"
-    a: "For a trip of a week or two, EE's own Travel eSIM is the strongest deal: unlimited data at uncapped speed on the UK's fastest network, £15 for 7 days or £20 for 14 days, with no UK address needed. If you use less data, a fixed plan is cheaper — Nomad has 10GB for 30 days at about £13 and Saily has 10GB for £14.49. None of these gives you a UK phone number."
+    a: "For a trip of a week or two, EE's own Travel eSIM is the strongest deal: unlimited data at uncapped speed on the UK's fastest network, £15 for 7 days or £20 for 14 days, with no UK address needed. If you use less data, a fixed plan is cheaper — Airalo has 10GB for 30 days at £13.50, Saily £14.49 and Nomad about £14.60. None of these gives you a UK phone number."
   - q: "Can a tourist buy a UK SIM card?"
     a: "Yes. Pay-as-you-go SIMs in the UK are not registered, and Lyca Mobile states plainly that you do not need ID to buy one. Starter SIMs are sold in supermarkets, newsagents and network shops, and most cost nothing or 99p before you add a plan. The restrictions are practical, not legal: some networks only deliver SIMs to UK addresses, and some online payments and age checks do not accept cards issued abroad."
   - q: "Which UK SIM is best if I am also travelling to Europe?"
@@ -37,16 +39,16 @@ faq:
     a: "Probably, but check. All four UK networks have switched off 3G, so voice calls now need a phone that supports 4G Calling (VoLTE) on that network. EE, O2 and Vodafone can fall back to 2G for calls if it does not; Three has no 2G network to fall back to. Data works regardless, so WhatsApp and FaceTime calls are unaffected."
 ---
 
-**A travel eSIM and a UK SIM card are different products.** An eSIM from EE, Saily, Nomad or Airalo is data only, with no UK phone number. A pay-as-you-go SIM from O2, Three or giffgaff gives you a +44 number and usually far more data for the money, but comes with speed caps, age blocks and card problems. Home-network roaming, at $12 a day on the big US carriers, is almost always the most expensive of the three.
-
 > 💡 **The Short Version.**
 > - **An eSIM phone for a week or two:** buy **EE's Travel eSIM**, with unlimited data at full speed on the UK's fastest network. It is £15 for 7 days and £20 for 14 days.
-> - **Only a few gigabytes:** [Nomad](partner:nomad-uk) and [Saily](partner:saily-uk) are cheaper.
+> - **Only a few gigabytes:** a fixed plan from Airalo, [Saily](partner:saily-uk) or [Nomad](partner:nomad-uk) is cheaper.
 > - **A UK phone number:** buy an **O2** pay-as-you-go SIM, £10 for 8GB or £15 for 25GB.
 > - **Carrying on to Europe:** the O2 SIM includes up to 25GB of EU roaming.
 > - **At the airport:** do not buy there.
 
-*Prices as at September 2026, except Three's packs, as at November 2026. Links marked **ad** (Saily, Nomad and Klook) pay us a commission if you buy. EE's own eSIM pays us nothing and is the first recommendation.*
+**The best SIM card for a tourist in the UK depends on one question: do you need a UK phone number?** A travel eSIM and a UK SIM card are different products. An eSIM from EE, Saily, Nomad or Airalo is data only, with no UK phone number. A pay-as-you-go SIM from O2, Three or giffgaff gives you a +44 number and usually far more data for the money, but comes with speed caps, age blocks and card problems. Home-network roaming, at $12 a day on the big US carriers, is almost always the most expensive of the three.
+
+*EE, Airalo, Nomad, O2, Three, Lebara, giffgaff and Lyca prices as at 9 December 2026; Saily, EE pay-as-you-go and Vodafone's larger plans as at September 2026. Links marked **ad** (Saily, Nomad and Klook) pay us a commission if you buy. EE's own eSIM pays us nothing and is the first recommendation.*
 
 ---
 
@@ -55,7 +57,7 @@ faq:
 | Your situation | Get this | Why |
 | --- | --- | --- |
 | **eSIM phone, trip of 1–14 days, only need data** | EE Travel eSIM | Unlimited and uncapped on EE, £15 for 7 days |
-| **eSIM phone, light data use** | [Nomad](partner:nomad-uk) or [Saily](partner:saily-uk) | 10GB for about £13–£14.50, valid 30 days |
+| **eSIM phone, light data use** | Airalo, [Saily](partner:saily-uk) or [Nomad](partner:nomad-uk) | 10GB for £13.50–£14.64, valid 30 days |
 | **You need a UK (+44) number** | O2, Lebara or Three pay-as-you-go | A normal UK SIM, from £10 a month |
 | **Carrying on to Europe** | O2 pay-as-you-go | Up to 25GB of your allowance works in its Europe zone at no extra cost |
 | **Staying a month or more, heavy data** | Three auto-renew or Lebara unlimited | 160GB for £18 on Three; unlimited for £25 on Lebara |
@@ -87,9 +89,9 @@ Twenty-five megabits is plenty for maps, messaging and social media. It is notic
 | Provider | UK network | 7 days unlimited | 10GB, 30 days | Notes |
 | --- | --- | --- | --- | --- |
 | **EE Travel eSIM** | EE | **£15** | — | Uncapped speed. 14 days £20, 30 days £30 |
-| [**Nomad**](partner:nomad-uk) | Three, O2, Vodafone | £18.49 | **£12.94** | Unlimited plans slow to 1 Mbps after 2GB a day |
+| [**Nomad**](partner:nomad-uk) | EE, Vodafone | £19.27 | £14.64 | Unlimited plans slow to 1 Mbps after 2GB a day |
 | [**Saily**](partner:saily-uk) | Not named | £20.99 | £14.49 | 180 days to activate; hotspot unrestricted |
-| **Airalo** | EE | £21.00 | £14.50 | Plans with calls and texts also available |
+| **Airalo** | EE | **£17.50** | **£13.50** | Plans with calls and texts also available |
 | [**Klook**](partner:klook-uk) | O2 | See site | See site | Refund if cancelled before it connects |
 
 ### EE Travel eSIM — the best value for most visitors
@@ -109,22 +111,25 @@ You have **90 days from purchase to start using it**, you do **not need a UK add
 
 Buy it on EE's website: **[ee.co.uk/mobile/travel-esim-uk](https://ee.co.uk/mobile/travel-esim-uk)**.
 
-### Nomad — cheapest for a set amount of data
+### Nomad — the cheapest 1GB, and many plan sizes
 
-[Nomad](partner:nomad-uk) runs on **Three, O2 and Vodafone** and has the lowest prices here for fixed data. Its prices are converted from dollars, so they move slightly with the exchange rate.
+[Nomad](partner:nomad-uk) runs on **EE and Vodafone** and sells the cheapest 1GB plan here, £3.08 for a week. Its prices are converted from dollars, so they move slightly with the exchange rate.
 
 | Plan | Price |
 | --- | --- |
-| 1GB, 7 days | £3.33 |
-| 3GB, 30 days | £6.66 |
-| 5GB, 30 days | £8.87 |
-| 10GB, 30 days | £12.94 |
-| 20GB, 30 days | £18.49 |
-| Unlimited, 7 days | £18.49 |
-| Unlimited, 10 days | £24.40 |
-| Unlimited full-speed, 30 days | £36.24 |
+| 1GB, 7 days | £3.08 |
+| 3GB, 30 days | £6.55 |
+| 5GB, 30 days | £9.25 |
+| 10GB, 30 days | £14.64 |
+| 20GB, 30 days | £20.04 |
+| 50GB, 30 days | £30.06 |
+| Unlimited, 3 days | £8.48 |
+| Unlimited, 5 days | £13.87 |
+| Unlimited, 7 days | £19.27 |
+| Unlimited, 10 days | £25.43 |
+| Unlimited, 30 days | £37.76 |
 
-**Read the unlimited small print.** The 3-, 5-, 7- and 10-day unlimited plans give **2GB a day at 4G or 5G, then 1 Mbps** for the rest of the day. The 30-day plan is sold as full-speed. Plans with minutes and texts included start at £9.61 for 5GB. You have **60 days** after buying to start using the plan, and the unlimited plans are non-refundable.
+**Read the unlimited small print.** Nomad's unlimited plans give **2GB a day at 4G or 5G, then 1 Mbps** for the rest of the day. A plan starts when it first connects, or automatically **60 days** after you buy it, and the unlimited plans are non-refundable.
 
 ### Saily — the longest window to activate
 
@@ -144,9 +149,9 @@ Buy it on EE's website: **[ee.co.uk/mobile/travel-esim-uk](https://ee.co.uk/mobi
 
 Hotspot use is unrestricted.
 
-### Airalo — the biggest name, and options with minutes
+### Airalo — the cheapest 10GB, and options with minutes
 
-Airalo's UK plans run on **EE**. Data-only prices are close to Saily's: **£7 for 3GB over 7 days, £14.50 for 10GB over 30 days, £30 for 50GB**, and **£21 for 7 days unlimited**. Like Nomad, it also sells UK plans with calls and texts included — **£11 for 5GB, 50 minutes and 50 texts over 7 days**. Its **EU and UK regional plan starts at £3.50**.
+Airalo's UK plans run on **EE**: **£6 for 3GB over 7 days, £13.50 for 10GB over 30 days, £29 for 50GB over 30 days**, and **£17.50 for 7 days unlimited** (£13 for 5 days, £32 for 15, £44 for 30). It also sells UK plans with calls and texts included — **£11.50 for 5GB, 50 minutes and 50 texts over 7 days** — and an EU and UK regional plan.
 
 ### Klook — for booking alongside tours
 
@@ -169,7 +174,7 @@ Airalo's UK plans run on **EE**. Data-only prices are close to Saily's: **£7 fo
 | **Lebara** (Vodafone) | 30GB | 50GB | 100GB | £25 unlimited | EU and India included |
 | **giffgaff** (O2) | 15GB | 30GB | 80GB | £35 for 200GB | 5GB |
 | **EE** | 20GB | 75GB | 150GB | £35 unlimited | £2.50 a day |
-| **Vodafone** | 8GB | 25GB | 50GB | £40 unlimited | Paid Extra (Ireland free) |
+| **Vodafone** | 7GB | 25GB | 50GB | £40 unlimited | Paid Extra (Ireland free) |
 | **Lyca Travel eSIM** (EE) | 30GB | — | — | £25 unlimited | 5–35GB, by plan |
 
 ### O2 — the one to get if you are going on to Europe
@@ -192,7 +197,7 @@ Lebara runs on the **Vodafone** network. Its 30-day plans are **£5 for 5GB, £1
 
 ### giffgaff — cheap, on O2, but awkward for visitors
 
-giffgaff runs on **O2**: **£10 for 15GB, £12 for 25GB, £15 for 30GB, £20 for 80GB** on its one-month pay-as-you-go plans, with 5G included. Its monthly rolling plans give more data for the same money — **£10 for 20GB** — but renew automatically on a card.
+giffgaff runs on **O2**: **£10 for 15GB, £12 for 25GB, £15 for 30GB, £20 for 80GB** on its one-month pay-as-you-go plans, with 5G included. Its monthly rolling plans give more data for the same money — **£10 for 60GB** — but renew automatically on a card.
 
 **The difficulty is getting one.** giffgaff **only delivers SIMs to UK addresses**, so you either pick one up in a UK shop or use its eSIM. Only **5GB** of your data works in the EU. And its adult content block can only be removed with a passport or a British driving licence.
 
@@ -204,13 +209,13 @@ EE's 30-day plans are **£10 for 20GB** (with 500 minutes), **£15 for 75GB, £2
 
 ### Vodafone — fine, but not the best value
 
-Vodafone's **Pay as you go Plus** plans are **£10 for 8GB, £15 for 25GB, £20 for 50GB, £30 for 150GB** and **£40 unlimited**, with 5G and eSIM available. You need a smartphone and the My Vodafone app to manage the plan.
+Vodafone's **Pay as you go Plus** plans are **£10 for 7GB, £15 for 25GB, £20 for 50GB, £30 for 150GB** and **£40 unlimited**, with 5G and eSIM available. You need a smartphone and the My Vodafone app to manage the plan.
 
 **Europe costs extra.** Vodafone's pay-as-you-go plans include roaming only in Zone A (Ireland, the Isle of Man, Iceland and Norway); anywhere else in Europe needs a paid roaming Extra.
 
 ### Lyca Mobile Travel eSIM — a UK number, bought after you land
 
-Lyca Mobile, on **EE**, sells its pay-as-you-go plans as a **Travel eSIM with a UK number**: **£5 for 5GB, £10 for 30GB, £25 for unlimited**, each with **100 international minutes**, and half price for the first month on the two larger plans. EU roaming is capped at 5GB, 12GB and 35GB respectively; the unlimited plan includes India too.
+Lyca Mobile, on **EE**, sells its pay-as-you-go plans as a **Travel eSIM with a UK number**: **£5 for 5GB, £10 for 30GB, £25 for unlimited**, each with **100 international minutes**; new customers get introductory discounts. EU roaming is capped at 5GB, 12GB and 35GB respectively; the unlimited plan includes India too.
 
 **It has to be installed in the UK** — Lyca says you cannot set it up before you arrive. Buy it on Lyca's website after landing, or at **Lyca's self-service eSIM kiosks in Heathrow Terminal 2 and airside in Terminal 5**.
 
@@ -232,7 +237,7 @@ UK networks are free to charge for EU roaming, and several do. Check the roaming
 | **EE** | £2.50 a day, or £10 for 7 days |
 | **Vodafone** | Free in Ireland, the Isle of Man, Iceland and Norway; a paid roaming Extra elsewhere |
 
-**If you are travelling to several countries on an eSIM**, a regional plan is simpler than a UK plan: Airalo's EU and UK plan starts at £3.50, and Saily's Europe plans from £3.99.
+**If you are travelling to several countries on an eSIM**, a regional plan covering the EU and the UK, sold by Airalo and Saily, is simpler than a UK plan.
 
 ---
 
@@ -361,4 +366,4 @@ Your home SIM keeps receiving calls and bank security texts while all your data 
 
 ---
 
-*Prices and roaming terms as at September 2026; plans change often, so check the price when you buy. Network speed figures are from RootMetrics' UK report for the first half of 2026; Tube coverage from Transport for London.*
+*Prices and roaming terms as dated at the top of the page; plans change often, so check the price when you buy. Network speed figures are from RootMetrics' UK report for the first half of 2026; Tube coverage from Transport for London.*
