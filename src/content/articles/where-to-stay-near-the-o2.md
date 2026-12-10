@@ -9,14 +9,18 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Pontoon_Dock_DLR_stati
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-14
-updatedAt: 2026-10-26
-reviewBy: 2027-01-25
+updatedAt: 2026-12-09
+reviewBy: 2027-03-09
 sites: [london]
 canonicalSite: london
 category: "Stay"
 tags: [where to stay, hotels, The O2, indigo at The O2, North Greenwich, Canary Wharf, Stratford, Royal Docks, Greenwich, concerts]
 draft: false
 faq:
+  - q: "Which hotels are within walking distance of The O2?"
+    a: "Two. The InterContinental London – The O2 is about 250 metres from the arena, joined to it by a private walkway. Holiday Inn Express London – Greenwich, on Bugsby's Way at the south end of the peninsula, is about 15 minutes' walk. Every other hotel is across the river or in Greenwich town, and there is no walking route over the Thames here, so the practical answer is a hotel a short walk from a Jubilee station: ibis London Canning Town is opposite its station and Locke London Canary Wharf five minutes from its, each two minutes from North Greenwich, which is five minutes' walk from The O2's doors."
+  - q: "Are there cheap hotels within walking distance of The O2?"
+    a: "Holiday Inn Express London – Greenwich, 15 minutes' walk away, was £68 with breakfast on an ordinary Sunday, but £276 on a Sunday concert night. For a cheap bed on a show night, go one Jubilee stop: ibis London Canning Town was a typical £106, and Travelodge London Docklands Central £34.99 on an October Sunday, 24 minutes door to door."
   - q: "What is the best area to stay for The O2?"
     a: "Canary Wharf or Canning Town. Each is one stop from North Greenwich on the Jubilee line, two minutes on the train and 17 to 22 minutes door to door, and the Jubilee runs all night on Fridays and Saturdays. Canary Wharf has business hotels and aparthotels; Canning Town has the budget chains, with the ibis opposite the station at a typical £106 a night."
   - q: "Which hotel is closest to The O2?"
@@ -29,13 +33,13 @@ faq:
     a: "Yes, if you want Westfield, the Olympic Park or the Central and Elizabeth lines as well. The Jubilee line starts at Stratford and reaches North Greenwich in seven to nine minutes, about 25 minutes door to door. The last eastbound train back is 01:01 Monday to Thursday and 00:16 on a Sunday."
 ---
 
-The O2 has one station, North Greenwich, on one Tube line, the Jubilee. So the useful question is which hotel is on the Jubilee close enough that the last train and the queue at the gates don't decide how your night ends. The same goes for indigo at The O2, the smaller venue on the same site. Our [O2 travel guide](/articles/the-o2-travel-guide/) covers parking, the cable car and the boat.
+The O2 has one station, North Greenwich, on one Tube line, the Jubilee, and the station is five minutes' walk from the doors. Only two hotels are within walking distance of the arena itself: the InterContinental next door and the Holiday Inn Express, 15 minutes away on the same peninsula. Everything else is across the Thames, which has no crossing on foot here, or in Greenwich town. So the useful question is which hotel is a short walk from a Jubilee station, close enough that the last train and the queue at the gates don't decide how your night ends. The same goes for indigo at The O2, the smaller venue on the same site. Our [O2 travel guide](/articles/the-o2-travel-guide/) covers parking, the cable car and the boat.
 
 > 💡 **The Short Version.**
+> - **Within walking distance:** **[InterContinental London – The O2](hotel:intercontinental-the-o2)**, joined to the arena by a private walkway, and **[Holiday Inn Express London – Greenwich](hotel:holiday-inn-express-greenwich-peninsula)**, 15 minutes' walk. Both cost far more on a show night.
 > - **Where most people stay:** **Canary Wharf** and **Canning Town**, one stop either side of North Greenwich, two minutes on the train.
 > - **The cheapest beds:** **[ibis London Canning Town](hotelscom:h19692814)**, opposite the station at a typical £106, and **[Travelodge London Docklands Central](https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel)**, £34.99 on an October Sunday.
 > - **The central base:** **London Bridge**, nine minutes on the Jubilee. [Novotel London Canary Wharf](hotel:novotel-canary-wharf) is from £156, two Jubilee minutes away.
-> - **On the peninsula:** [InterContinental London – The O2](hotel:intercontinental-the-o2) has a private walkway into The O2. The trap is a show night: it was £465 on a Sunday concert night and £261 a week later.
 > - **The last train:** on Fridays and Saturdays the Jubilee runs all night. Other nights the last train west leaves North Greenwich at 00:19, or 23:45 on a Sunday.
 
 ## The bases compared
@@ -51,6 +55,29 @@ The O2 has one station, North Greenwich, on one Tube line, the Jubilee. So the u
 | **Greenwich Peninsula** | On foot | 5–15 min walk | Prices can quadruple on a show night |
 
 *Door-to-door times include the walk from the hotel and from North Greenwich to The O2's doors, for a Saturday evening arrival and a 23:00 weekday departure.*
+
+## Every hotel here, by the walk
+
+| Hotel | Walk | Then | Door to door |
+| --- | --- | --- | --- |
+| **InterContinental London – The O2** | About 250 m to The O2, by private walkway | — | A few minutes |
+| **Holiday Inn Express London – Greenwich** | About 15 min to The O2 | Or the 161 or 180 bus | About 15 min |
+| **ibis London Canning Town** | Opposite Canning Town station | Jubilee, 2 min | 18 min |
+| **Locke London Canary Wharf** | 5 min to Canary Wharf station | Jubilee, 2 min | About 20 min |
+| **Novotel London Canary Wharf** | 7 min to Canary Wharf station | Jubilee, 2 min | 22 min |
+| **Good Hotel London** | 3 min to Royal Victoria DLR | DLR, then Jubilee 2 min | 20 min |
+| **Aloft London ExCeL** | 2 min to Prince Regent DLR | DLR, then Jubilee 2 min | 23 min |
+| **Travelodge London Docklands Central** | 6 min to East India DLR | DLR, then Jubilee 2 min | 24 min |
+| **Moxy London Stratford** | 3 min to Stratford station | Jubilee, 7–9 min | 25 min |
+| **Premier Inn London Stratford** | 5 min to Stratford station | Jubilee, 7–9 min | About 25 min |
+| **Hyatt Regency London Stratford** | About 10 min to the Jubilee platforms | Jubilee, 7–9 min | 26 min |
+| **Zedwell Greenwich** | 3 min to a 188 stop | Bus 188 | About 22 min back from The O2 |
+| **Shangri-La The Shard** | 2 min to London Bridge station | Jubilee, 8–9 min | About 25 min |
+| **St Christopher's Village** | 3 min to Borough, 7 to London Bridge | Northern, then Jubilee | About 30 min |
+| **citizenM London Bankside** | 6 min to Southwark station | Jubilee, about 11 min | About 30 min |
+| **DoubleTree by Hilton London Greenwich** | 8 min to a 129 stop | Bus 129 | 30–40 min |
+
+From North Greenwich station it is about five minutes on foot to The O2's doors, and the same to indigo at The O2 inside it.
 
 <div data-stay-strip="free-cancellation"></div>
 
@@ -70,7 +97,7 @@ Canary Wharf is two minutes from North Greenwich, the first stop on the westboun
 
 </div>
 
-**[Locke London Canary Wharf](hotel:locke-canary-wharf)** has 279 studios and suites at 1 Cartier Circle, E14 5HF, five minutes' walk from the station, each with a kitchenette. The front desk is open 24 hours and keeps luggage free on your arrival and departure days, and The O2 admits nothing bigger than an A4 bag. LUQA, its restaurant, serves from morning coffee to evening drinks.
+**[Locke London Canary Wharf](hotel:locke-canary-wharf)** has 279 studios and suites at 1 Cartier Circle, E14 5HF, five minutes' walk from the station, each with a kitchenette, and about 20 minutes door to door. The front desk is open 24 hours and keeps luggage free on your arrival and departure days, and The O2 admits nothing bigger than an A4 bag. LUQA, its restaurant, serves from morning coffee to evening drinks.
 
 <div class="photo-row">
 
@@ -140,7 +167,7 @@ Stratford is the Jubilee's eastern terminus, three stops and seven to nine minut
 
 ![A double room at Moxy London Stratford with a padded charcoal headboard on a wood strip, white-shaded wall lamps, a grey swivel chair, a magenta pouffe and a window looking over trees and distant towers](../../assets/articles/where-to-stay-near-the-o2/moxy-london-stratford-room.jpg)
 
-**[Premier Inn London Stratford](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-stratford.html)** is at 9 International Square inside Westfield, E20 1EE, five minutes from the station. It was a typical **£134**, from **£71** on an October Sunday to **£203** on a December Saturday. The Social, its bar and restaurant, is open 24 hours a day. There's no hotel parking; Westfield's car park charges £25 for 24 hours.
+**[Premier Inn London Stratford](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-stratford.html)** is at 9 International Square inside Westfield, E20 1EE, five minutes from the station and about 25 minutes from The O2 door to door. It was a typical **£134**, from **£71** on an October Sunday to **£203** on a December Saturday. The Social, its bar and restaurant, is open 24 hours a day. There's no hotel parking; Westfield's car park charges £25 for 24 hours.
 
 ![A double room at Premier Inn London Stratford with a button-tufted duck-egg headboard, black wall lamps, a grey wing chair with a plum cushion, a curved desk and a window looking out to tower blocks](../../assets/articles/where-to-stay-near-the-o2/premier-inn-stratford-room.jpg)
 
@@ -172,7 +199,7 @@ There is no train between Greenwich and North Greenwich. The **188** and **129**
 
 London Bridge is four stops and eight or nine minutes west of North Greenwich, about 25 minutes door to door, and Southwark one stop further. Both have the Night Tube on Fridays and Saturdays. Our [South Bank](/articles/where-to-stay-south-bank/) and [Bermondsey](/articles/where-to-stay-bermondsey/) guides cover more hotels on this stretch of the Jubilee.
 
-**[Shangri-La The Shard](hotel:shangri-la-the-shard)** is about **£550**, with 202 rooms from level 34, two minutes from London Bridge station. The entry-level Superior rooms face south, away from the river; the City View grades face the Thames and St Paul's.
+**[Shangri-La The Shard](hotel:shangri-la-the-shard)** is about **£550**, with 202 rooms from level 34, two minutes from London Bridge station and about 25 minutes from The O2 door to door. The entry-level Superior rooms face south, away from the river; the City View grades face the Thames and St Paul's.
 
 ![A corner room high in Shangri-La The Shard with floor-to-ceiling windows looking down on the Tower of London and east along the river to Canary Wharf, a beige armchair and marble side table by the glass](../../assets/articles/where-to-stay-near-the-o2/shangri-la-the-shard-room.jpg)
 
@@ -186,7 +213,7 @@ London Bridge is four stops and eight or nine minutes west of North Greenwich, a
 
 </div>
 
-**[St Christopher's Village](hotel:st-christophers-village)** is a hostel at 161–165 Borough High Street, SE1 1HR, where a private Double Capsule for two runs **£53 to £166**. Check-in is open until 2am, which suits a late show, and Belushi's bar is downstairs. Door to door, about 30 minutes.
+**[St Christopher's Village](hotel:st-christophers-village)** is a hostel at 161–165 Borough High Street, SE1 1HR, three minutes from Borough station and seven from London Bridge, where a private Double Capsule for two runs **£53 to £166**. Reception is open 24 hours, which suits a late show, and Belushi's bar is downstairs. Door to door, about 30 minutes.
 
 ## Getting home after the show
 
@@ -210,9 +237,9 @@ The Jubilee runs all night on Friday and Saturday nights only; the DLR and the E
 
 TfL doesn't add late trains for O2 events. If your show is due to finish after 23:30 on a Sunday, the last westbound train is 23:45, so the eastern bases are the safer bet.
 
-## Staying next to The O2
+## Hotels within walking distance of The O2
 
-The two hotels nearest the arena both reprice on a show night. These figures, from our [O2 travel guide](/articles/the-o2-travel-guide/), are for a standard single-headliner arena show on a Sunday:
+Only two hotels are on the Greenwich Peninsula within walking distance of the arena, and both reprice on a show night. These figures, from our [O2 travel guide](/articles/the-o2-travel-guide/), are for a standard single-headliner arena show on a Sunday:
 
 | | Show night (Sunday) | Same Sunday, one week later |
 | --- | --- | --- |
@@ -223,7 +250,7 @@ For a three-day international sporting event at the arena, the same InterContine
 
 **The peninsula is the right call** when there's no big show that night, when you're here for a matinee or [Up at The O2](/articles/up-at-the-o2/), or with young children who need to be in bed soon after the encore. On a big night, the same money buys a room in Canary Wharf or Stratford and change.
 
-**[InterContinental London – The O2](hotel:intercontinental-the-o2)** has 493 rooms, suites and apartments at 1 Waterview Drive, SE10 0TW, with a spa and 17-metre pool, three restaurants and two bars. A private walkway leads straight into The O2. On-site parking is £52 a day.
+**[InterContinental London – The O2](hotel:intercontinental-the-o2)** has 493 rooms, suites and apartments at 1 Waterview Drive, SE10 0TW, with a spa and 17-metre pool, three restaurants and two bars. It is about 250 metres from the arena, and a private walkway leads straight into The O2; North Greenwich station is a few minutes further. On-site parking is £52 a day.
 
 <div class="photo-row">
 

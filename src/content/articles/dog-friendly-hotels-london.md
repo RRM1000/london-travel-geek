@@ -5,7 +5,7 @@ description: "Dog and pet-friendly London hotels by area, from free at Rosewood 
 heroImage: "../../assets/articles/dog-friendly-hotels-london/dog-on-hotel-bed.jpg"
 heroImageAlt: "A golden retriever lying on a bed with a grey star-print duvet, chin resting on its paw, in a softly lit room"
 publishedAt: 2026-09-27
-updatedAt: 2026-10-26
+updatedAt: 2026-12-09
 reviewBy: 2027-03-27
 sites: [london]
 canonicalSite: london
@@ -17,8 +17,12 @@ faq:
     a: "Rosewood London in Holborn, Kimpton Fitzroy on Russell Square and Treehouse at Oxford Circus charge nothing for a dog. South Place Hotel in the City is free when you book directly with the hotel. Rosewood also takes cats and lets pets into every restaurant and bar."
   - q: "Can I leave my dog alone in a London hotel room?"
     a: "Usually not. Most hotels in this guide say a dog must not be left unattended in the room. The Langham allows it only while you eat in one of its own restaurants and have told the hotel, and Wilde's aparthotels allow it by day, crated if necessary, but never at night. Several hotels arrange sitters: Royal Lancaster's costs £40 an hour."
-  - q: "Do Premier Inn and Travelodge allow dogs?"
-    a: "Premier Inn and hub by Premier Inn take assistance dogs only. Travelodge takes pets in every room at all its hotels: up to two per room, for a cleaning fee per pet that you pay when you book. Pets can't be left alone in the room and aren't allowed in the Bar Café."
+  - q: "Does Premier Inn allow dogs?"
+    a: "No. Premier Inn's own pet policy says that, with the exception of trained assistance dogs, it does not allow pets to stay at its hotels. That covers every Premier Inn in London and hub by Premier Inn. Assistance dogs are welcome. For a budget chain that takes dogs, book Travelodge."
+  - q: "Does Premier Inn allow cats?"
+    a: "No. Premier Inn takes no pets of any kind, cats included; the only animals allowed are trained assistance dogs. Travelodge takes cats as well as dogs, and in London so do Rosewood London, Royal Lancaster, The Milestone and Mandarin Oriental Hyde Park."
+  - q: "Does Travelodge allow dogs?"
+    a: "Yes. Travelodge takes pets in every room at all its hotels: up to two per room, for a cleaning charge per pet that you pay when you book, by adding the pet as an extra on its website. Guide, assistance and hearing dogs pay no charge. Pets can't be left alone in the room and aren't allowed in the Bar Café."
   - q: "Can dogs go on the London Underground?"
     a: "Yes, free, on the Tube, buses, trams, the DLR, the Overground and the Elizabeth line. Keep the dog on a lead or in a carrier and off the seats. On an escalator you must carry it; if it is too big to carry, staff will stop the escalator when it is safe, usually outside the rush hour, so use the stairs or lift where a station has them."
   - q: "Which London hotels take large dogs?"
@@ -38,7 +42,7 @@ The rule most of them share is the one that shapes the trip: **you cannot leave 
 > - **Also free:** **[Kimpton Fitzroy London](hotel:kimpton-fitzroy-london)**.
 > - **By Hyde Park:** **[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)**, two minutes from the park.
 > - **By Kensington Gardens:** **[Royal Lancaster London](hotel:royal-lancaster-london)**, £25 a pet per day and three minutes from the gardens.
-> - **On a budget:** **[Travelodge](https://www.travelodge.co.uk/about/pet-friendly-hotels/)** takes pets in every room for a cleaning fee. Premier Inn and hub take none.
+> - **On a budget:** **[Travelodge](https://www.travelodge.co.uk/about/pet-friendly-hotels/)** takes pets in every room for a cleaning fee. **Premier Inn does not allow dogs**: it and hub take assistance dogs only.
 > - **Planning:** most of these hotels forbid leaving a dog alone in the room, so plan museums and dinners around it, or book the hotel's sitter.
 
 | Hotel | Area | Fee | Limits | Watch out for |
@@ -343,9 +347,16 @@ The Red Carnation group runs five London hotels on one pet policy: **£50 a nigh
 
 ## Cheaper, and longer stays
 
-### Is Premier Inn dog-friendly?
+### Does Premier Inn allow dogs?
 
-No. **Premier Inn and hub by Premier Inn take [assistance dogs only](https://www.premierinn.com/gb/en/faq/smoking-and-pets.html)**. Travelodge is the budget chain that takes pets. Our [Premier Inn vs Travelodge vs ibis comparison](/articles/premier-inn-vs-travelodge-vs-ibis-london/) sets the three chains' pet, breakfast and cancellation rules side by side.
+No. **Premier Inn and hub by Premier Inn take [trained assistance dogs only](https://www.premierinn.com/gb/en/faq/smoking-and-pets.html)**: no pet dogs, no cats and no other animals, at any of their hotels. Travelodge is the budget chain that takes pets.
+
+| Budget chain | Pet dogs? | The rule |
+| --- | --- | --- |
+| **Premier Inn and hub** | No | Trained assistance dogs only |
+| **Travelodge** | Yes, every room | Up to two pets; a cleaning charge per pet, paid when you book; assistance dogs free |
+| **ibis (Accor)** | Hotel by hotel | ibis London Blackfriars says "Pets welcome"; ask each hotel |
+ Our [Premier Inn vs Travelodge vs ibis comparison](/articles/premier-inn-vs-travelodge-vs-ibis-london/) sets the three chains' pet, breakfast and cancellation rules side by side.
 
 ### Travelodge: every room, every London hotel
 

@@ -5,8 +5,8 @@ description: "London apartment hotels compared: which sell two- and three-bedroo
 heroImage: "../../assets/articles/aparthotels-london/aparthotel-studio-living-space.jpg"
 heroImageAlt: "A studio room with a bed, a sitting area with a bench sofa and cushions, a full-height wardrobe and a screened bathroom beyond"
 publishedAt: 2026-09-07
-updatedAt: 2026-11-19
-reviewBy: 2027-02-19
+updatedAt: 2026-12-09
+reviewBy: 2027-03-09
 sites: [london]
 canonicalSite: london
 category: "Stay"
@@ -14,17 +14,21 @@ tags: [where to stay, hotels, planning, families]
 draft: false
 faq:
   - q: "What is an aparthotel?"
-    a: "A hotel where the room has a kitchen. You book by the night like a hotel, there is a front desk and someone cleans, but the unit has at least a hob, a fridge and a microwave. A dishwasher comes as standard at Staycity, Wilde and Citadines Trafalgar Square; a washing machine only comes with specific properties, not the format as a whole."
+    a: "An aparthotel, or apartment hotel, is a hotel where the room has a kitchen. You book by the night like a hotel, there is a front desk and someone cleans, but the unit has at least a hob, a fridge and a microwave. A dishwasher comes as standard at Staycity, Wilde and Citadines Trafalgar Square; a washing machine only comes with specific properties, not the format as a whole."
+  - q: "What is a studio apartment hotel?"
+    a: "A studio is the standard aparthotel unit: one room with the bed, a sofa or table, and a kitchen along one wall, with a shower room off it. In London they run from about 19 m² (Locke at Broken Wharf's Standard Studio, The July's Studio) to 25 m² (Citadines Trafalgar Square, The Chronicle). They sleep two; for three or four you need a one-bedroom with a sofa bed or a family apartment."
   - q: "Which London apartment hotels have two-bedroom apartments?"
-    a: "Native (King's Wardrobe, Mayfair, Hyde Park, Bankside and Fitzrovia), every Cheval address, SACO Holborn, Supercity's The Chronicle and The Rosebery, Citadines Trafalgar Square and Fraser Suites Queens Gate. Native King's Wardrobe and Cheval go to three bedrooms or more. Staycity and Wilde stop at one bedroom, with a sofa bed for the third and fourth guest."
+    a: "Native (King's Wardrobe, Mayfair, Hyde Park, Bankside and Fitzrovia), every Cheval address, SACO Holborn, Supercity's The Chronicle and The Rosebery, Citadines Trafalgar Square, Fraser Suites Queens Gate, The July by Victoria station and No.5 Maddox Street in Mayfair. Native King's Wardrobe, Cheval, The July and No.5 Maddox Street go to three bedrooms or more. Staycity and Wilde stop at one bedroom, with a sofa bed for the third and fourth guest."
   - q: "Are aparthotels cheaper than hotels in London?"
     a: "Not per night: a studio usually costs about the same as a decent hotel room in the same postcode. The saving is in what you stop paying for. Breakfast for a family of four in central London is £60 to £80 a day, and a kitchen removes most of that, so the format pays for itself around the third or fourth night, and earlier with children."
   - q: "Do aparthotels clean your room?"
-    a: "Weekly, not daily. Locke lists weekly cleaning across its London sites. Staycity does a full clean on day four and every seven days after that, for stays of seven nights or more. Supercity cleans once a week with a full change of towels and linen. Extra cleans cost extra: at Citadines Trafalgar Square, £25 for a studio and £40 for a two-bedroom apartment."
+    a: "Usually weekly, not daily. Locke lists weekly cleaning across its London sites. Staycity does a full clean on day four and every seven days after that, for stays of seven nights or more. Supercity cleans once a week with a full change of towels and linen. Extra cleans cost extra: at Citadines Trafalgar Square, £25 for a studio and £40 for a two-bedroom apartment. No.5 Maddox Street in Mayfair is the exception, with daily housekeeping."
   - q: "Which London aparthotels have a washing machine?"
-    a: "Supercity and Cheval put a washer-dryer in every unit. Bermonds Locke, Native Bankside and Native King's Wardrobe have one in the apartment, and Cove Moorgate sells a one-bedroom apartment with its own. Buckle Street Studios, Cove Cannon Street and Staycity have a shared laundry room instead; Locke's is £5 to wash and £5 to dry. It varies within a brand as much as between brands, so check the specific address."
+    a: "Supercity and Cheval put a washer-dryer in every unit. Bermonds Locke, Native Bankside and Native King's Wardrobe have one in the apartment, The July has one in its two- and three-bedroom suites, and Cove Moorgate sells a one-bedroom apartment with its own. Buckle Street Studios, Cove Cannon Street and Staycity have a shared laundry room instead; Locke's is £5 to wash and £5 to dry. It varies within a brand as much as between brands, so check the specific address."
   - q: "Are aparthotels good for families?"
-    a: "Yes, if you book the right unit. Many London aparthotel rooms are studios, where everyone sleeps in one room. A one-bedroom with a sofa bed sleeps four at Staycity, Wilde and Citadines, but Supercity's studios and one-bedroom suites take two guests only. For a door between parents and children, book a two-bedroom at Native, Cheval, SACO Holborn, Supercity or Citadines Trafalgar Square. Staycity and Wilde lend cots and high chairs free."
+    a: "Yes, if you book the right unit. Many London aparthotel rooms are studios, where everyone sleeps in one room. A one-bedroom with a sofa bed sleeps four at Staycity, Wilde and Citadines, but Supercity's studios and one-bedroom suites take two guests only. For a door between parents and children, book a two-bedroom at Native, Cheval, SACO Holborn, Supercity, The July or Citadines Trafalgar Square. Staycity and Wilde lend cots and high chairs free."
+  - q: "Do London aparthotels have a minimum stay?"
+    a: "Not for an ordinary booking: the aparthotels in this guide sell by the night, like a hotel. Longer stays get cheaper rates instead, from 14 nights at The July and at 30, 60 and 90 nights at No.5 Maddox Street. The exceptions are Cove's Huntingdon House in Kensington, with a 90-night minimum, and Wilde and Staycity, which need seven nights if you bring a dog."
   - q: "What is the difference between an aparthotel and a serviced apartment?"
     a: "Increasingly nothing, and the same operator will use both words. A serviced apartment leans longer-stay and more residential, with a concierge rather than a reception and a full kitchen. An aparthotel leans shorter-stay and more hotel-like, with a lobby and a bar. Cheval and Fraser are the first kind; Locke, Staycity and Wilde the second."
   - q: "Is an aparthotel better than an Airbnb in London?"
@@ -36,14 +40,16 @@ An aparthotel, or apartment hotel, is a hotel where the room has a kitchen. Whet
 > 💡 **The Short Version.**
 > - **A couple, central, a few nights:** a studio at [Wilde Covent Garden](hotel:wilde-aparthotels-covent-garden), off the Strand, with a hob and a dishwasher, or [Native Mayfair](hotel:native-mayfair) on a mews off Grosvenor Square.
 > - **A family who wants two bedrooms:** [Native King's Wardrobe](hotel:native-kings-wardrobe) by St Paul's (two- and three-bedroom apartments up to 114 m²), [Citadines Trafalgar Square](hotelscom:186465) (a 70 m² two-bedroom that sleeps six) or [SACO Holborn](hotel:saco-holborn) (two-bedrooms from 44 to 80 m²).
+> - **By a main-line station:** [The July](hotel:the-july-london-victoria), two minutes from Victoria, with a kitchen in every apartment and two- and three-bedroom suites with a washer-dryer.
 > - **A week or more:** [The Chronicle](hotelscom:978187744) off Fetter Lane, where every suite has a washer-dryer.
 > - **Paying less:** [Staycity Greenwich High Road](hotelscom:448739) or [Native Fulham Broadway](hotel:native-fulham-broadway), outside Zone 1.
-> - **Housekeeping:** nobody cleans daily, and weekly is the standard at every operator here. The format pays for itself around the third or fourth night, sooner with children.
+> - **Housekeeping:** weekly is the standard; [No.5 Maddox Street](hotel:no5-maddox-street) in Mayfair is the one with daily housekeeping. The format pays for itself around the third or fourth night, sooner with children.
 
 ## Aparthotel, serviced apartment or Airbnb
 
 - **Aparthotel:** booked by the night, with a reception, a lobby and often a bar. Locke, Staycity, Wilde and Citadines.
-- **Serviced apartment:** the same idea leaning longer-stay, with a concierge rather than a reception and bigger units. Cheval and Fraser. Operators use both words, so judge by the unit, not the label.
+- **Serviced apartment:** the same idea leaning longer-stay, with a concierge rather than a reception and bigger units. Cheval, Fraser and No.5 Maddox Street. Operators use both words, so judge by the unit, not the label.
+- **Hotel apartment:** what some hotels call a suite with a kitchenette. The InterContinental at The O2, for one, sells apartments alongside its rooms. Check the kitchen is a hob and not just a kettle and a microwave.
 - **Airbnb:** someone's flat, with no front desk and a host who can cancel. A whole home in London let for more than 90 nights a year needs planning permission, so some listings are not legal.
 
 ## The trade nobody puts on the booking page
@@ -54,7 +60,7 @@ An aparthotel, or apartment hotel, is a hotel where the room has a kitchen. Whet
 - **Staycity** does a full clean on day four, then every seven days, on stays of seven nights or more.
 - **Supercity** cleans once a week, with a full change of towels and linen.
 
-If you want a made bed and fresh towels every morning, book a hotel.
+If you want a made bed and fresh towels every morning, book a hotel, or [No.5 Maddox Street](hotel:no5-maddox-street), whose apartments come with daily housekeeping.
 
 **The second trade is the layout.** Many London aparthotel rooms are **studios**: one room with a bed, a sofa and a kitchen along the wall, comfortable for two and cramped for four. Separate bedrooms cost more.
 
@@ -79,10 +85,12 @@ A one-bedroom with a sofa bed sleeps four at Staycity, Wilde and Citadines, but 
 | [The Rosebery](hotelscom:875839968) | Clerkenwell | Two bedrooms, sleeps four | A restored Victorian red-brick building on Rosebery Avenue, with Supercity's washer-dryer in every suite |
 | [Citadines Trafalgar Square](hotelscom:186465) | Trafalgar Square | Two bedrooms, 70 m², sleeps six | A dishwasher and hob in every kitchen, on Northumberland Avenue |
 | [Fraser Suites Queens Gate](hotelscom:230956) | South Kensington | Two bedrooms, 62 m² | One bathroom with a bath; cot free on request |
+| [The July](hotel:the-july-london-victoria) | Victoria | Three bedrooms, 88 m², sleeps five plus a sofa bed | Two minutes from Victoria station; the two- and three-bedroom suites have a washer-dryer and their own entrance |
+| [No.5 Maddox Street](hotel:no5-maddox-street) | Mayfair | Three bedrooms and two bathrooms, 79 m² | Daily housekeeping and a concierge a minute off Regent Street; the building has no lift |
 
-**Check how many a unit sleeps, not what it is called.** Supercity's studio and one-bedroom suites take two guests; only its two-bedroom suites take four. Staycity's one-bedroom sleeps four at Greenwich High Road and Deptford Bridge, but two at Dalston.
+**Check how many a unit sleeps, not what it is called.** Supercity's studio and one-bedroom suites take two guests; only its two-bedroom suites take four. Staycity's one-bedroom sleeps four at Greenwich High Road and Deptford Bridge, but two at Dalston. The July's 47 m² Family apartments sleep two adults and two children in two rooms joined by a private hallway.
 
-**Cots and sofa beds.** Staycity and Wilde lend cots and high chairs free, added when you book. Staycity's cots come without bedding, so bring a fitted sheet; Wilde includes one sheet with the travel cot. Wilde makes up the sofa bed before you arrive if you ask at booking, while Staycity leaves the linen in the room for you to do. Ember Locke in Kensington and Cove Landmark Pinnacle in Canary Wharf also keep cots, and Ember Locke has interconnecting apartments.
+**Cots and sofa beds.** Staycity and Wilde lend cots and high chairs free, added when you book. Staycity's cots come without bedding, so bring a fitted sheet; Wilde includes one sheet with the travel cot. Wilde makes up the sofa bed before you arrive if you ask at booking, while Staycity leaves the linen in the room for you to do. [Ember Locke](hotel:ember-locke) in Kensington and Cove Landmark Pinnacle in Canary Wharf also keep cots, and Ember Locke has interconnecting apartments.
 
 **Washing is the other family question.** Every Cheval and Supercity unit has a washer-dryer, as do Native King's Wardrobe and Native Bankside. Cove Moorgate's Family Apartment is a separate bedroom plus a sofa bed and a full kitchen, and the building also sells a one-bedroom with its own washer-dryer.
 
@@ -120,6 +128,8 @@ A studio is one room: bed, sofa, table and a kitchen along a wall, with the show
 - **[The Chronicle](hotelscom:978187744)**, Holborn. A 25 m² Studio Suite with its own washer-dryer, though the kitchen is a kitchen/dining area; a full kitchen arrives from the one-bedroom suite up.
 - **[Native Fitzrovia](hotelscom:4331287520)**, Margaret Street. A 24 m² Medium Studio with a kitchenette, a few minutes from Oxford Circus and the Elizabeth line.
 - **[Buckle Street Studios](hotel:buckle-street-studios)**, next to Leman Locke. Smaller kitchenettes again, and some of its cheapest Hotel Rooms have no kitchen at all.
+- **[Locke at Broken Wharf](hotel:locke-at-broken-wharf)**, at the City end of the Millennium Bridge. Studios from 19 m², some with a river view, each with its own kitchen; a 24-hour gym, a café-bar, a shared laundry and weekly cleaning.
+- **[The July](hotel:the-july-london-victoria)**, Vauxhall Bridge Road. A 19 to 22 m² Studio with a kitchen, two minutes from Victoria, in a building with a gym, a sauna, a restaurant and a co-working floor.
 
 <div class="photo-row">
 
@@ -153,6 +163,8 @@ A studio is one room: bed, sofa, table and a kitchen along a wall, with the show
 | **Wilde** | Studios and one-bedrooms | One bedroom, sleeps four | Staycity's central sister brand: Covent Garden, Paddington, Liverpool Street and Aldgate |
 | **Citadines** | Studios and apartments | Two bedrooms, sleeps six | Trafalgar Square, Holborn, the Barbican, Islington and South Kensington |
 | **Fraser** | Serviced apartments | Three bedrooms at Fraser Suites Kensington | Kensington, Queens Gate, the City and Canary Wharf |
+| **The July** | Studios to three-bedroom suites | Three bedrooms, 88 m² | One London building, by Victoria, with a gym, sauna and co-working floor |
+| **Living Rooms** | Serviced apartments | Three bedrooms (No.5 Maddox Street) | Daily housekeeping and a concierge rather than a reception |
 
 **Locke** sites have a ground-floor café and bar. Leman Locke and Bermonds Locke fit the same kit: a hob, a fridge and a microwave (a microwave-grill at Bermonds) rather than a full cooker, with a kettle and basic cookware but no dishwasher. Bermonds Locke has a washer-dryer built in; Buckle Street Studios has a shared laundry room, £5 to wash and £5 to dry. SACO Holborn now sits under Locke too.
 
@@ -184,13 +196,13 @@ A studio is one room: bed, sofa, table and a kitchen along a wall, with the show
   </noscript>
 </details>
 
-**Central London, and priced like it.** [Wilde Covent Garden](hotel:wilde-aparthotels-covent-garden) is on Adam Street between the Strand and the river. [Citadines Trafalgar Square](hotelscom:186465) is on Northumberland Avenue, between the square and Embankment station. [SACO Holborn](hotel:saco-holborn) is on Lamb's Conduit Street in Bloomsbury, a walk from the British Museum. [Native Mayfair](hotel:native-mayfair) is on a mews off Grosvenor Square, with a kitchen as standard but no gym on-site. [Native Fitzrovia](hotelscom:4331287520) is on Margaret Street behind Oxford Circus, and [Wilde Paddington](hotel:wilde-paddington) is on North Wharf Road by the Paddington Basin, with studios for up to three and one-bedrooms for four.
+**Central London, and priced like it.** [Wilde Covent Garden](hotel:wilde-aparthotels-covent-garden) is on Adam Street between the Strand and the river. [Citadines Trafalgar Square](hotelscom:186465) is on Northumberland Avenue, between the square and Embankment station. [SACO Holborn](hotel:saco-holborn) is on Lamb's Conduit Street in Bloomsbury, a walk from the British Museum. [Native Mayfair](hotel:native-mayfair) is on a mews off Grosvenor Square, with a kitchen as standard but no gym on-site. [Native Fitzrovia](hotelscom:4331287520) is on Margaret Street behind Oxford Circus, and [Wilde Paddington](hotel:wilde-paddington) is on North Wharf Road by the Paddington Basin, with studios for up to three and one-bedrooms for four. [The July](hotel:the-july-london-victoria) is at 282 Vauxhall Bridge Road, two minutes from Victoria, and [No.5 Maddox Street](hotel:no5-maddox-street) is a minute off Regent Street, with one- to three-bedroom apartments, some with a balcony or terrace.
 
 ![The bathroom at Native Mayfair, with a freestanding tub, a floor-mounted tap and a heated towel rail](../../assets/articles/aparthotels-london/native-mayfair-bathroom.jpg)
 
 *The bathroom at Native Mayfair.*
 
-**The City.** Cove by Locke has [Moorgate](hotel:cove-moorgate) and [Cannon Street](hotel:cove-cannon-street), Native has King's Wardrobe on Carter Lane by St Paul's, Supercity has The Chronicle off Fetter Lane, and Cheval has Three Quays on the river. The Square Mile empties at weekends, so **Saturday is often the cheapest night of the week**; check before booking a Friday. Cove's Cannon Street studios are kitchenettes rather than full kitchens, with a shared laundry room and a 24-hour front desk; there's no on-site parking, though there's a public car park close by. King's Wardrobe has its own café-bar and courtyard downstairs (Counter) and paid parking below the building.
+**The City.** Cove by Locke has [Moorgate](hotel:cove-moorgate) and [Cannon Street](hotel:cove-cannon-street), Locke has [Broken Wharf](hotel:locke-at-broken-wharf) on the river at the foot of the Millennium Bridge, Native has King's Wardrobe on Carter Lane by St Paul's, Supercity has The Chronicle off Fetter Lane, and Cheval has Three Quays on the river. The Square Mile empties at weekends, so **Saturday is often the cheapest night of the week**; check before booking a Friday. Cove's Cannon Street studios are kitchenettes rather than full kitchens, with a shared laundry room and a 24-hour front desk; there's no on-site parking, though there's a public car park close by. King's Wardrobe has its own café-bar and courtyard downstairs (Counter) and paid parking below the building.
 
 <div class="photo-row">
 
@@ -298,7 +310,7 @@ A studio is one room: bed, sofa, table and a kitchen along a wall, with the show
 
 **Go outside Zone 1.** Staycity's Greenwich High Road and Deptford Bridge, Native Fulham Broadway and Templeton Place in Earl's Court are all on lines that reach the centre in under half an hour. Staycity's parking, shared between Greenwich and Deptford, is £13 a night and must be booked ahead.
 
-**Stay longer, or book a Saturday in the City.** Staycity and Wilde both offer discounts on longer stays, and the City of London addresses empty out at weekends.
+**Stay longer, or book a Saturday in the City.** Staycity and Wilde both offer discounts on longer stays, The July has a long-stay rate from 14 nights, No.5 Maddox Street from 30, and the City of London addresses empty out at weekends.
 
 **Count the extras.** Supercity takes a refundable deposit of £100 to £250. An extra clean at Citadines Trafalgar Square is £25 for a studio and £40 for a two-bedroom.
 
@@ -314,4 +326,4 @@ For one or two nights a kitchen rarely pays for itself, and a plain room is chea
 
 **Eating in without cooking:** the fees, minimums and drop-off options for Deliveroo, Uber Eats and Just Eat are in our [food delivery apps guide](/articles/food-delivery-apps-london/).
 
-*Unit sizes, sleeping limits, deposits and fees are from each operator's own site, November 2026.*
+*Unit sizes, sleeping limits, deposits and fees are from each operator's own site, November and December 2026.*
