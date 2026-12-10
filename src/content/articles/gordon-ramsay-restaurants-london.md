@@ -5,7 +5,7 @@ description: "Every Gordon Ramsay restaurant open in London, from three Michelin
 heroImage: "../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg"
 heroImageAlt: "A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid with white cloths for service"
 publishedAt: 2026-11-22
-updatedAt: 2026-12-04
+updatedAt: 2026-12-09
 reviewBy: 2027-01-05
 lastFullCheck: 2026-12-01
 sites: [london]
@@ -19,9 +19,9 @@ faq:
   - q: "Which Gordon Ramsay restaurants in London have Michelin stars?"
     a: "Four, all in the 2026 guide: Restaurant Gordon Ramsay in Chelsea (three stars), and one star each for Restaurant Gordon Ramsay High at 22 Bishopsgate, Pétrus in Knightsbridge and Restaurant 1890 at the Savoy. Savoy Grill is listed in the guide without a star."
   - q: "What is the cheapest way to eat at a Gordon Ramsay restaurant in London?"
-    a: "Street Pizza at St Paul's and Battersea sells bottomless pizza for £20 and says there is no need to book. Street Burger sells a burger and fries from £17.50 (£20 at The O2). Lucky Cat in Mayfair has a weekday express lunch at £35 for two courses, and Pétrus has a £65 set lunch from Tuesday to Friday that must be booked in advance. Prices as of 1 December 2026."
+    a: "Street Pizza at St Paul's and Battersea sells bottomless pizza for £20, all day, every day. Street Burger sells a burger and fries from £17.50 (£20 at The O2). Lucky Cat in Mayfair has a weekday express lunch at £35 for two courses, and Pétrus has a £65 set lunch from Tuesday to Friday that must be booked in advance. Prices as of 1 December 2026."
   - q: "Do you need to book a Gordon Ramsay restaurant?"
-    a: "For the Michelin-starred rooms, yes: Restaurant Gordon Ramsay High seats 12 people at one 7pm start from Tuesday to Saturday, and Restaurant 1890 has ten tables. Savoy Grill, The River Restaurant, Lucky Cat and Bread Street Kitchen take bookings through Gordon Ramsay Restaurants. Street Pizza says there is no need to book, and the HDN bar at Heddon Street Kitchen is walk-in only."
+    a: "For the Michelin-starred rooms, yes: Restaurant Gordon Ramsay High seats 12 people at one 7pm start from Tuesday to Saturday, and Restaurant 1890 has ten tables. Savoy Grill, The River Restaurant, Lucky Cat and Bread Street Kitchen take bookings through Gordon Ramsay Restaurants. Street Pizza and Street Burger take walk-ins when there is room but recommend booking, and the HDN bar at Heddon Street Kitchen is walk-in only."
   - q: "Are all Gordon Ramsay restaurants in London run by Gordon Ramsay?"
     a: "No. Ramsay does not cook at Restaurant Gordon Ramsay any more; Chef de Cuisine Kim Ratcharoen leads the kitchen there, James Goodyear leads High, Orson Vergnaud leads Pétrus and James Sharp leads Restaurant 1890, according to the group's own pages. Time Out notes the same of the Chelsea flagship."
 ---
@@ -36,7 +36,8 @@ Bread Street Kitchen in Southwark has closed and is not included.
 > - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
 > - **A cheaper lunch:** **Pétrus** has a £65 set lunch, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
-> - **Under £20:** **Street Pizza** is £20 bottomless and needs no booking, and **Street Burger** is £17.50 with fries.
+> - **Under £20:** **Street Pizza** is £20 bottomless, and **Street Burger** is £17.50 with fries.
+> - **A set menu under £35:** Heddon Street Kitchen, Gordon Ramsay Bar & Grill and Bread Street Kitchen St Paul's serve two festive courses for £29 or three for £34 (December 2026).
 
 > 📊 **The evidence behind this guide.**
 > **27 independent sources carrying 52 citations** across **13 named restaurants**. **11 restaurants are named by two or more independent sources.**
@@ -47,7 +48,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 
 * **Small rooms with a fixed start:** Restaurant Gordon Ramsay High has 12 seats and starts at 7pm, Tuesday to Saturday. Restaurant 1890 has ten tables. Hell's Kitchen's Chef's Table takes up to 36 guests.
 * **Closed days:** Restaurant Gordon Ramsay is open Tuesday to Saturday. Pétrus is closed Monday and Sunday.
-* **Walk-in:** Street Pizza says there is no need to book. The HDN bar at Heddon Street Kitchen is walk-in only, Wednesday to Saturday from 5pm.
+* **Walk-in:** Street Pizza and Street Burger take walk-ins when there is room but recommend booking. The HDN bar at Heddon Street Kitchen is walk-in only, Wednesday to Saturday from 5pm.
 * **Every other restaurant here** takes bookings through the group's website.
 
 ## Where they are
@@ -68,6 +69,38 @@ Bread Street Kitchen in Southwark has closed and is not included.
 | **Heathrow** | Plane Food (Terminal 5) |
 
 **Price guide:** **£** under £20 · **££** £20–£50 · **£££** £50–£100 · **££££** £100+, food only.
+
+## Which Gordon Ramsay restaurant to choose
+
+* **For the cooking he is famous for:** Restaurant Gordon Ramsay in Chelsea, three Michelin stars since 2001. Ramsay no longer cooks there; Kim Ratcharoen runs the kitchen.
+* **For a starred meal for less:** Pétrus, where the set lunch is £65 from Tuesday to Friday.
+* **For a view:** Restaurant Gordon Ramsay High (tasting menu, 12 seats) or Lucky Cat (sharing plates and a bar) on the 60th floor of 22 Bishopsgate.
+* **For Beef Wellington:** Savoy Grill (£66 a portion), or the £130 Wellington for two at Bread Street Kitchen and the Bar & Grill.
+* **For the TV show:** Hell's Kitchen at the Cumberland, Marble Arch.
+* **For a family or a tight budget:** Street Pizza (£20 bottomless) or Street Burger (£17.50 with fries).
+* **Before a flight:** Plane Food, airside at Heathrow Terminal 5, from 5am.
+
+## Every Gordon Ramsay restaurant in London
+
+| Restaurant | Price | Area | Type |
+| --- | --- | --- | --- |
+| [Restaurant Gordon Ramsay](#restaurant-gordon-ramsay-chelsea) | ££££ | Chelsea | French fine dining, three Michelin stars |
+| [Restaurant Gordon Ramsay High](#restaurant-gordon-ramsay-high-22-bishopsgate) | ££££ | The City | 12-seat counter, one tasting menu, one Michelin star |
+| [Pétrus](#pétrus-by-gordon-ramsay-knightsbridge) | ££££ | Knightsbridge | French fine dining, one Michelin star |
+| [Restaurant 1890](#restaurant-1890-by-gordon-ramsay-the-savoy) | ££££ | The Strand | Ten-table tasting menu at the Savoy, one Michelin star |
+| [Savoy Grill](#savoy-grill-the-savoy) | ££££ | The Strand | British and French grill room |
+| [The River Restaurant](#the-river-restaurant-the-savoy) | £££ | The Strand | All-day seafood and raw bar |
+| [Lucky Cat 22 Bishopsgate](#lucky-cat-at-22-bishopsgate-the-city) | £££ | The City | Pan-Asian sharing plates and late bar, 60th floor |
+| [Lucky Cat Mayfair](#lucky-cat-mayfair) | £££ | Mayfair | Pan-Asian sharing plates, sushi and robata grill |
+| [Hell's Kitchen](#hells-kitchen-marble-arch) | £££ | Marble Arch | Restaurant styled on the TV show |
+| [Gordon Ramsay Bar & Grill](#gordon-ramsay-bar--grill-mayfair) | £££ | Mayfair | Steaks and grill, open from 7am |
+| [Gordon Ramsay at Sea Containers](#gordon-ramsay-at-sea-containers-south-bank-new-in-2026) | £££ | South Bank | Seafood and grill with a Thames terrace, opened 2026 |
+| [Bread Street Kitchen](#bread-street-kitchen-22-bishopsgate-the-city) | ££ to £££ | 22 Bishopsgate, St Paul's, The City, Battersea, Limehouse, Stratford | All-day brasserie |
+| [Heddon Street Kitchen](#heddon-street-kitchen-mayfair) | ££ | Off Regent Street | All-day brasserie with a walk-in cocktail bar |
+| [Plane Food](#plane-food-heathrow-terminal-5) | ££ | Heathrow Terminal 5 | All-day airport restaurant |
+| [Pizza East](#pizza-east-shoreditch-and-stratford) | ££ | Shoreditch, Stratford | Wood-fired pizza |
+| [Street Pizza](#street-pizza-st-pauls-and-battersea) | £ | St Paul's, Battersea | Bottomless pizza |
+| [Street Burger](#street-burger-charing-cross-road-farringdon-and-the-o2) | £ | Charing Cross Road, Farringdon, The O2 | Burgers and fries |
 
 ---
 
@@ -118,6 +151,8 @@ The cheapest way in is the **£65 set lunch, Tuesday to Friday, pre-booked only.
 Ten tables beside the Savoy's American Bar, named for the year Escoffier joined the hotel. The current menu opens with a Cornish brown crab with kiwi, almond and Meyer lemon, then an Orkney scallop à la cardinal and Suffolk Texel lamb à la Bretonne, with a £30 supplement for the crab course.
 
 **Four courses are £105 and six are £160;** lunch is £95 and runs on Saturday only, 12:30pm to 1:30pm. Dinner is Tuesday to Saturday from 6:30pm. Time Out gives it five out of five, the top mark of the four.
+
+Bar 1890, above the hotel's entrance, is a cheaper way in: from Tuesday to Thursday, 4pm to 6pm, a cheese trolley from La Fromagerie comes to the table, five cheeses for £35 a head.
 
 ---
 
@@ -263,8 +298,10 @@ Four more branches of the all-day brasserie. The group's **Beef Wellington for t
 | Where | What you get | Price | The deciding fact |
 | --- | --- | --- | --- |
 | **Street Burger** (Charing Cross Road, Farringdon, The O2) | A burger and fries | From £17.50 | £20 at The O2 |
-| **Street Pizza** (St Paul's, Battersea) | Bottomless pizza | £20, every day | No need to book; 90 minutes of bottomless Prosecco is £24 extra |
+| **Street Pizza** (St Paul's, Battersea) | Bottomless pizza | £20, every day | Walk-ins when there is room; 90 minutes of bottomless Prosecco is £24 extra at St Paul's |
+| **Heddon Street Kitchen, Bar & Grill Mayfair, Bread Street Kitchen St Paul's** | Festive set menu | £29 for two courses, £34 for three | December 2026 |
 | **Lucky Cat Mayfair** | Express lunch, two or three courses | £35 or £40 | Monday to Friday, noon to 6pm |
+| **The River Restaurant** | Two-course lunch | £44 | Lunch only |
 | **Pétrus** | Set lunch | £65 | Tuesday to Friday, pre-booked only |
 | **Restaurant 1890** | Lunch | £95 | Saturday only, 12:30pm to 1:30pm |
 | **Savoy Grill** | Pre-theatre menu, November 2026 festive version | £62 for two courses, £68 for three | Monday to Friday, noon to 5:45pm |
@@ -273,9 +310,9 @@ Four more branches of the all-day brasserie. The group's **Beef Wellington for t
 
 ### Street Pizza, St Paul's and Battersea
 
-*£ · One New Change, 10 Bread Street, EC4M 9AJ; Arch 759, Arches Lane, Circus West Village, Battersea, SW11 8AB*
+*£ · One New Change, 10 Bread Street, EC4M 9AJ; Arch 759, Arches Lane, Circus West Village, Battersea, SW11 8AB · [St Paul's site](https://gordonramsaystreetpizza.com/st-pauls/) · [Battersea site](https://gordonramsaystreetpizza.com/battersea/)*
 
-**£20 buys bottomless pizza all day, every day**, and the group says "just turn up (no need to book)". Order the Idiot Pizza (beef short rib, mozzarella, red onion and mushroom), the Gordon's Wellington pizza (mushroom duxelles, truffle béchamel, prosciutto and bresaola) or the classic margherita; wings are £1 each in a minimum order of three. St Paul's opens 11:30am to 9:30pm Monday to Wednesday and closes at 8pm on Sunday.
+**£20 buys bottomless pizza all day, every day.** Walk-ins are taken when there is room, but Street Pizza recommends booking, and the largest table at St Paul's seats 12. Order the Idiot Pizza (beef short rib, mozzarella, red onion and mushroom), the Gordon's Wellington pizza (mushroom duxelles, truffle béchamel, prosciutto and bresaola) or the classic margherita; wings are £1 each in a minimum order of three. St Paul's opens 11:30am to 9:30pm Monday to Wednesday and closes at 8pm on Sunday.
 
 ### Street Burger, Charing Cross Road, Farringdon and The O2
 

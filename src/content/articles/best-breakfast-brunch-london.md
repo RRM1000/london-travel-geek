@@ -5,7 +5,7 @@ description: "From a bacon naan roll to a 24-hour fry-up forty floors up — Lon
 heroImage: "../../assets/articles/best-breakfast-brunch-london/the-table-full-english.jpg"
 heroImageAlt: "A full English breakfast of fried eggs, sausage, bacon, beans, grilled tomato and a field mushroom at The Table Cafe in Southwark"
 publishedAt: 2026-08-25
-updatedAt: 2026-12-01
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 reviewBy: 2027-02-22
 sites: [london]
@@ -29,6 +29,7 @@ faq:
 London does two breakfasts: the **Australian brunch** the city imported around 2010 (hotcakes, avocado, flat whites) and the older **fry-up**. Both are here, alongside the hotel dining rooms.
 
 > 💡 **The Short Version.**
+> **The best breakfast in London is at The Wolseley on Piccadilly for a classic cooked breakfast in a grand room, Dishoom for the dish most often recommended (the bacon naan roll), and E Pellicci in Bethnal Green for a full English in a caff.** Hide in Mayfair holds the one judged breakfast award.
 > - **The classic:** **The Wolseley**, a grand café in a 1920s car showroom on Piccadilly, from 7am on weekdays.
 > - **The most cited:** **Dishoom** (14 sources), for the bacon naan roll. Bookable for breakfast.
 > - **The award winner:** **Hide** in Mayfair, Best Breakfast at the FACT Dining Awards London 2026, looking over Green Park.
@@ -67,6 +68,21 @@ London does two breakfasts: the **Australian brunch** the city imported around 2
 | **Richmond** | Peggy Jean |
 
 **Price guide:** **£** under £15 · **££** £15–£30 · **£££** £30–£50 · **££££** £55+.
+
+## The best breakfast in London, by what you want
+
+| If you want… | Go to | The deciding fact |
+| --- | --- | --- |
+| **A grand-café breakfast** | [The Wolseley](#the-wolseley-piccadilly), Piccadilly | From 7am on weekdays; book |
+| **A full English in a caff** | E Pellicci, Bethnal Green, or Terry's Café, Southwark | E Pellicci is closed Sundays; Terry's opens daily from 7.30am |
+| **A cheap fry-up** | The Ritz Café, Hammersmith, or a Wetherspoons | £8.90 at the Ritz Café, with tea |
+| **An Indian breakfast** | [Dishoom](#dishoom-covent-garden), eight London sites | Bookable before 6pm; mornings barely queue |
+| **A Japanese breakfast** | [Koya Soho](#koya-soho-soho) | Walk-in only, from 10am |
+| **A South Indian breakfast** | The Tamil Prince, Islington | Saturday and Sunday only, 8.30am to 10.30am |
+| **Australian-style brunch** | [Granger & Co](#granger--co-notting-hill), Notting Hill | Walk-in; arrive before 10am |
+| **A view** | [Duck & Waffle](#duck--waffle-city-of-london), 40th floor, the City | Open 24 hours; window tables go weeks ahead |
+| **An awarded breakfast** | [Hide](#hide-mayfair), Mayfair | FACT Dining Awards London 2026, Best Breakfast |
+| **Breakfast in the small hours** | Polo Bar, Liverpool Street | Open 24 hours |
 
 ---
 

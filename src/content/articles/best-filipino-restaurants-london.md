@@ -5,7 +5,7 @@ description: "The best Filipino restaurant in London: Donia, a Bib Gourmand off 
 heroImage: "../../assets/articles/best-filipino-restaurants-london/kamayan-sisig.jpg"
 heroImageAlt: "Sisig served on a black cast-iron sizzling plate: chopped crisp pork with spring onions, a drizzle of mayonnaise, a raw egg yolk set in the centre and a wedge of lime"
 publishedAt: 2026-09-23
-updatedAt: 2026-12-01
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 reviewBy: 2027-03-31
 sites: [london]
@@ -26,19 +26,18 @@ faq:
     a: "A feast laid out on banana leaves down the middle of the table — mounds of rice with grilled pork, chicken inasal, prawns, milkfish and lumpia tipped over the top — eaten with your hands and no cutlery. Kamayan sa Earl's Court and Turo Turo both run one. Turo Turo's costs £34.50 a head plus service, for a minimum of four people with 24 hours' notice."
 ---
 
-**The best Filipino restaurant in London is Donia, off Carnaby Street, which holds a Bib Gourmand in the 2026 Michelin Guide.** Belly Bistro in Kentish Town, Panadera in Soho and Marylebone, and the banana-leaf feasts of Earl's Court are the others to know.
-
-London now has a Bib Gourmand and a second Filipino kitchen in the Michelin Guide, two entries in The Infatuation's top 25 restaurants in the city, a bakery Time Out gave five stars, and three streets in Earl's Court that Londoners call Little Manila.
-
-The flavour is built on sourness and salt rather than heat: cane vinegar, calamansi, soy and fermented shrimp paste. Almost nothing on these menus is chilli-hot.
-
 > 💡 **The Short Version.**
-> - **The most cited:** **Donia** off Carnaby Street (nine sources), a Bib Gourmand in the 2026 Michelin Guide, for the lamb caldereta pie, which has to be pre-ordered on OpenTable. Closed Mondays, and bookings open 42 days out.
+> - **The best Filipino restaurant in London:** **Donia** off Carnaby Street (nine sources), a Bib Gourmand in the 2026 Michelin Guide, for the lamb caldereta pie, which has to be pre-ordered on OpenTable. Closed Mondays, and bookings open 42 days out.
 > - **The highest ranked:** **Belly Bistro** in Kentish Town, top of The Infatuation's Filipino list (13th of 25). Closed Monday and Tuesday.
 > - **Five stars:** **Panadera** in Soho and Marylebone (seven sources), five stars from Time Out for its pandesal sandos. No bookings, and the sandos sell out.
 > - **Restaurant, bar and bakery:** **Kasa and Kin** in Soho (eight sources), for beef kare-kare. It takes bookings, and the bakery counter runs 11am to 8pm Monday to Saturday.
 > - **The feast:** **Kamayan sa Earl's Court**, which serves a banana-leaf boodle fight for groups and takes bookings.
 > - **Home cooking:** **Lutong Pinoy** in Earl's Court, open since 1996, for lechon, kare-kare and grilled milkfish.
+> - **By area:** Soho for the modern rooms (Donia, Kasa and Kin, Panadera); Earl's Court, London's Little Manila, for home cooking and Jollibee; Kentish Town for Belly Bistro and Bintang; Tooting for Turo Turo.
+
+London now has a Bib Gourmand and a second Filipino kitchen in the Michelin Guide, two entries in The Infatuation's top 25 restaurants in the city, a bakery Time Out gave five stars, and three streets in Earl's Court that Londoners call Little Manila.
+
+The flavour is built on sourness and salt rather than heat: cane vinegar, calamansi, soy and fermented shrimp paste. Almost nothing on these menus is chilli-hot.
 
 > 📊 **The evidence behind this guide.**
 > **26 sources carrying 85 citations** across **28 named venues**. **17 venues are named by two or more independent sources; one holds a dated award, Donia's Bib Gourmand in the 2026 Michelin Guide.**
@@ -66,6 +65,22 @@ The flavour is built on sourness and salt rather than heat: cane vinegar, calama
 | **Covent Garden** | Jollibee (Leicester Square) |
 
 **Price guide:** **£** under £15 · **££** £15–£30 · **£££** £30–£50 · **££££** £55+.
+
+## Filipino dishes to order, and where
+
+| Dish | Where to order it in London | What it is |
+| --- | --- | --- |
+| **Adobo** | Cirilo, Kasa and Kin (vegetable), Filishack (burrito) | Meat or vegetables braised in cane vinegar, soy, garlic, bay and black pepper; the closest thing to a national dish |
+| **Sisig** | Cirilo, Bintang, Kamayan sa Earl's Court, Ading Ysa's Kitchen | Chopped, crisped pork (or chicken or beef) served spitting on a hot iron plate with calamansi and chilli |
+| **Kare-kare** | Kasa and Kin, Bintang, Lutong Pinoy, Kamayan sa Earl's Court | Oxtail or brisket stewed in a thick peanut sauce, with bagoong (fermented shrimp paste) on the side to stir in |
+| **Lechon** | Donia, Lutong Pinoy | Roast suckling pig with crackling, eaten with a sweet liver sauce |
+| **Caldereta** | Donia (as a lamb pie), Cirilo, Belly Bistro (seafood) | A tomato stew, usually beef or goat, thickened with liver |
+| **Chicken inasal** | Filishack, Donia | Chicken marinated in calamansi, lemongrass, ginger and annatto, then charred over a grill |
+| **Sinigang** | Lutong Pinoy, Ading Ysa's Kitchen, Apo | A sour broth soured with tamarind, with pork or prawns and vegetables |
+| **Silog** | Bintang, Kamayan sa Earl's Court | Breakfast plate: garlic fried rice and a fried egg with a cured meat such as tocino or longanisa |
+| **Pandesal** | Panadera (as a sando), Bintang (as a slider), Kapihan | A soft, faintly sweet bread roll rolled in breadcrumbs, eaten at breakfast |
+| **Halo-halo** | Lutong Pinoy, Kamayan sa Earl's Court | Shaved ice with evaporated milk, ube, caramel custard, beans and jackfruit, stirred before eating |
+| **Ube** | Donia (choux), Kasa and Kin (cheesecake), Mamasons (ice cream) | Purple yam, used in desserts and drinks |
 
 ---
 

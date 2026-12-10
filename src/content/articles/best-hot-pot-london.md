@@ -3,7 +3,7 @@ title: "The Best Hot Pot in London, and How to Order One if You Never Have"
 seoTitle: "Best Hot Pot in London: Where to Eat, What It Costs"
 description: "The best hot pot (hotpot) in London: Haidilao is named by seven of 17 sources, Shu Xiang Ge and Tian Fu lead the independents. Budget £25 to £40 a head."
 publishedAt: 2026-09-06
-updatedAt: 2026-12-01
+updatedAt: 2026-12-09
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-03-01
@@ -29,12 +29,16 @@ faq:
     a: "Yes. Niu Hot Pot in Spitalfields has a halal section on its ordering sheet, Real Beijing in Chinatown offers halal options, and Simmer Huang at Canary Wharf has halal simmer pots alongside pork ones. Ordinary hot pot menus lean heavily on pork and pork blood, so check before you order."
 ---
 
-**The best hot pot in London for a first time is Haidilao, named by seven of seventeen independent sources; Shu Xiang Ge and Tian Fu are the most-named independents.** Budget £25 to £40 a head.
+> 💡 **The Short Version.**
+> - **Best hot pot in London for a first time:** **Haidilao**, named by more independent sources than any other (seven of seventeen). It takes bookings and the staff walk you through the order. Branches at Leicester Square and The O2.
+> - **The most-named independents:** **Shu Xiang Ge** in Chinatown and **Tian Fu** in Shepherd's Bush, five sources each.
+> - **Hot pot in Chinatown:** Shu Xiang Ge for Sichuan chilli and its nine-grid pot, Haidilao for the full show, Real Beijing for a charcoal copper pot of lamb.
+> - **Near the City and Shoreditch:** Hotto Potto in Aldgate, or Niu Hot Pot in Spitalfields for Chaoshan beef. **Holborn:** Happy Lamb. **West:** Tian Fu and Muyang in Shepherd's Bush.
+> - **Not spicy:** a Beijing copper pot, Happy Lamb's Mongolian herbal broth or a Chaoshan beef pot.
+> - **On your own, under £15:** a **malatang** counter, where you fill a basket, it is weighed and cooked into one bowl.
+> - **Budget:** £25 to £40 a head before drinks; the broth is charged separately from what you cook in it.
 
-At a hot pot you cook your own dinner at the table. A pot of broth arrives already boiling, with plates of thinly sliced meat and vegetables, and you cook them piece by piece for the next two hours. **It is a format rather than a cuisine.** A Chongqing pot is a slab of beef tallow melting into a kilo of dried chillies; a Beijing copper pot is clear water in a charcoal chimney with lamb sliced thin enough to see through.
-
-> 📌 **The short version.**
-> **Haidilao** is named by more independent sources than any other hot pot in London — seven of seventeen — and it is the right first one, because the chain does the hand-holding. **Shu Xiang Ge** in Chinatown and **Tian Fu** in Shepherd's Bush are the most widely named independents at five each. For clear-broth lamb rather than chilli, go to a **Beijing copper pot**. For one person and under £15, go to a **malatang** counter and fill a basket. Budget £25 to £40 a head, and remember the broth is charged separately.
+At a hot pot (also written hotpot; *huoguo* in Mandarin, and nothing to do with a Lancashire hotpot) you cook your own dinner at the table. A pot of broth arrives already boiling, with plates of thinly sliced meat and vegetables, and you cook them piece by piece for the next two hours. **It is a format rather than a cuisine.** A Chongqing pot is a slab of beef tallow melting into a kilo of dried chillies; a Beijing copper pot is clear water in a charcoal chimney with lamb sliced thin enough to see through.
 
 > 📊 **The evidence behind this guide.**
 > **17 sources carrying 86 citations** across **41 named venues**. **19 restaurants are named by two or more independent sources.**
@@ -66,7 +70,7 @@ Save the noodles for the end and drink some of the soup off a clear base before 
 
 **What it costs.** Two figures move independently: the broth, typically a few pounds and more for a split pot or a luxury base, and the ingredients, priced by the plate. Most London hot pot restaurants land between £20 and £40 a head before drinks, with the Chinatown and Pimlico rooms above that and the buffets below. A table of four ordering sensibly at a mid-range Sichuan pot is a £120 to £160 dinner. Da Long Yi's all-you-can-eat pot is £33.99 a head, and a single-bowl malatang feeds one person for well under £15.
 
-## Where they are
+## Hot pot near you, by area
 
 <details class="restaurant-map-shell" open>
   <summary>
@@ -88,9 +92,11 @@ Save the noodles for the end and drink some of the soup off a clear base before 
 | **Chinatown and Leicester Square** | Haidilao, Shu Xiang Ge, Leong's Legend, Yangguofu Malatang, Real Beijing, Nan Hotpot |
 | **Holborn, Bloomsbury and King's Cross** | Happy Lamb, Shujie Hotpot, Laoma, Mao Master |
 | **Fitzrovia** | Da Long Yi, Teo Hot Pot, Ning's Fresh Beef Hotpot, Mealtime Malatang |
-| **Aldgate and Spitalfields** | Hotto Potto, Mr Wang Hot Pot, Niu Hot Pot |
+| **Aldgate, Spitalfields and Shoreditch** | Hotto Potto, Mr Wang Hot Pot, Niu Hot Pot |
 | **Poplar, Limehouse and the Isle of Dogs** | Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Simmer Huang |
 | **Further out** | Tian Fu and Muyang (Shepherd's Bush), Crystal China (Bermondsey), Water House (Rotherhithe), Dragon Inn Club (Pimlico), Little Sichuan (Swiss Cottage), Shu La La (Holloway) |
+
+**Chinatown has the most hot pot in one place**, all within five minutes' walk of Leicester Square station: Haidilao in the Trocadero, Shu Xiang Ge and Leong's Legend on Gerrard Street, Real Beijing, Nan Hotpot on Leicester Place and Yangguofu on Charing Cross Road. Our [Chinatown food guide](/articles/best-food-chinatown-london/) covers the rest of the neighbourhood.
 
 **Price guide:** **£** under £20 a head · **££** £20–£40 · **£££** £40–£60.
 
@@ -387,7 +393,7 @@ Five of the best-known names here (Haidilao, Happy Lamb, Da Long Yi, Yangguofu a
 
 **Where the independents win.** Specificity and price. No chain in London serves a charcoal copper pot, a lamb spine, a Chaoshan menu sorted by cut, or a Hainanese coconut chicken broth. 
 
-**Sichuan Folk on Brick Lane shut in 2025.**
+**Sichuan Folk on Brick Lane shut in 2025, and Chilli Cool in Bloomsbury and Xiong Qi Hot Pot on Irving Street have also closed,** though all three still appear on older hot pot lists.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-hot-pot-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
