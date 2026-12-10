@@ -1,11 +1,11 @@
 ---
-title: "London With Children: Free Farms, Zoos and Days Out"
-seoTitle: "London With Kids 2026: Free Farms, Zoos & Days Out"
-description: "Eight free city farms, a zoo scaled for under-tens, an indoor rollercoaster in Camden and the museum built entirely around children. Most of it costs nothing."
+title: "London With Children: Free Museums, Zoos, Days Out and Toy Shops"
+seoTitle: "London With Kids 2026: Free Museums, Zoos & Toy Shops"
+description: "The free museum built entirely around children, a zoo scaled for under-tens, an indoor rollercoaster in Camden, eight free city farms and the toy shops worth the trip."
 heroImage: "../../assets/articles/london-with-children/granary-square-fountains.jpg"
 heroImageAlt: "Children running through the ground fountains at Granary Square in King's Cross on a summer afternoon"
 publishedAt: 2026-06-27
-updatedAt: 2026-11-15
+updatedAt: 2026-12-10
 reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
@@ -25,13 +25,14 @@ faq:
     a: "The Granary Square fountains at King's Cross: over 1,000 jets set into the paving, free, and popular with small children on a hot day. Bring a towel."
 ---
 
-Most of the best of London with children is free: **eight city farms** you can walk into, a museum built entirely around children, and over a thousand fountain jets in the paving at King's Cross. Every big national museum is free at the door too.
+Most of the best of London with children is free: a museum built entirely around children, over a thousand fountain jets in the paving at King's Cross, and eight city farms you can walk into. Every big national museum is free at the door too.
 
 > 💡 **The Short Version.**
 > - **Free and built for children:** **Young V&A** needs no booking.
-> - **Free outdoors:** the **city farms**, and the **Granary Square fountains**, which are best on a hot day.
+> - **Free outdoors:** the **Granary Square fountains**, best on a hot day, and eight free **city farms**.
 > - **An indoor rollercoaster:** **Babylon Park** in Camden, with a 105cm height limit.
 > - **On a real train:** **Mail Rail** runs inside real Post Office tunnels.
+> - **Toy shops:** **LEGO** and **M&M's** side by side in Leicester Square, **Hamleys** on Regent Street, and the **Platform 9¾** trolley at King's Cross.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. Where something is free we mean free at the door. Age suitability is the venues' own guidance, and worth checking: several attractions marketed at families are 12+.
@@ -43,75 +44,12 @@ Most of the best of London with children is free: **eight city farms** you can w
 | **South Kensington** | Natural History Museum, Science Museum |
 | **Bloomsbury** | Postal Museum & Mail Rail, British Museum |
 | **Bethnal Green** | Young V&A, Spitalfields City Farm |
-| **King's Cross** | Granary Square fountains, Word on the Water |
+| **King's Cross** | Granary Square fountains, Word on the Water, Platform 9¾ |
+| **Leicester Square & Soho** | LEGO Store, M&M's London, House of MinaLima, Hamleys |
 | **Camden & Regent's Park** | Babylon Park, London Zoo, Kentish Town City Farm |
 | **Battersea** | Children's Zoo, Go Ape, the [Chimney Lift](/articles/battersea-power-station-guide/) |
 | **South Bank** | SEA LIFE, Shrek's Adventure, [London Eye](/articles/london-eye-guide/) |
 | **Greenwich & east** | [Cutty Sark and the Maritime Museum](/articles/cutty-sark-national-maritime-museum-guide/) (Ahoy! gallery and the Cove playground), Mudchute Farm, foot tunnel, the [London Cable Car](/articles/ifs-cloud-cable-car-guide/) from North Greenwich |
-
----
-
-## Free city farms
-
-All eight are free to walk into, and none of them needs booking.
-
-Check the day. Only Mudchute, Kentish Town and Surrey Docks open seven days a week. Hackney, Spitalfields, Stepney and Vauxhall all close on Mondays, and Freightliners closes on Tuesdays.
-
-![A brown horned ram standing in the sun beside a water trough in a grass paddock, behind a low post and wire fence](../../assets/articles/london-with-children/city-farm-sheep.jpg)
-
-*A city farm.*
-
-### Mudchute Park and Farm, Isle of Dogs
-
-*Free · every day 9am–4pm · Crossharbour DLR*
-
-A working farm on 32 acres in the middle of the Isle of Dogs, with the Canary Wharf towers standing over the fence. It keeps over a hundred animals (cattle, sheep, pigs, goats, llamas, donkeys, poultry) in paddocks you walk between rather than view through glass. **Entry is free, the farm is open every day 9am to 4pm, and the animals start going in from 3pm**, so arrive before two if the animals are the point. The park is open dawn to dusk, and buggies are fine on the paths, which turn to mud after rain.
-
-### Kentish Town City Farm
-
-*Free · every day 9am–5pm · Gospel Oak Overground*
-
-Britain's first city farm, founded in 1972 on a strip of land beside the Gospel Oak railway line. Half an hour covers it. There are cows, pigs, goats, sheep, poultry and a set of well-known donkeys, plus a duck pond, a riding programme and a café. At weekends the farm runs small-animal handling sessions for children, which need signing up for in advance. **Entry is free, it opens every day from 9am to 5pm, and no booking is required** for an ordinary visit. It is ten minutes from Camden Town on foot.
-
-### Hackney City Farm
-
-*Free · Tuesday to Sunday, 10am–4.30pm · Hoxton Overground*
-
-A farmyard on a small plot off Goldsmiths Row, a few minutes from Broadway Market and backing onto Haggerston Park. Pigs, goats, donkeys, sheep, chickens and rabbits, plus a walled garden and beehives, all visible from the gate. The attached café is busy at weekends. **The farmyard is open Tuesday to Sunday, 10am to 4.30pm, and closed on Mondays except bank holidays.** Entry is free. Allow an hour, and less in bad weather, as there is very little cover in the yard.
-
-### Spitalfields City Farm
-
-*Free · Tuesday to Sunday · Whitechapel*
-
-A working farm on reclaimed railway land off Buxton Street, five minutes from Brick Lane. Sheep, goats, donkeys, pigs, poultry and rabbits, alongside vegetable and herb beds worked by volunteers, a farm shop selling eggs and plants, and a tea hut. There is mud and there are working tools, and young children need holding onto near the growing beds. **Entry is free, it opens Tuesday to Sunday, and the hours move with the clocks: 10am to 4pm in winter, 10am to 4.30pm in summer.** Closed Mondays. An hour covers it unless there is an event on.
-
-### Surrey Docks Farm, Rotherhithe
-
-*Free · every day 10am–4pm · Canada Water*
-
-A compact farm directly on the Thames Path at Rotherhithe, with pigs, goats, sheep, donkeys, poultry and beehives, and the river running past the fence. The walk in along the Thames Path from Rotherhithe or Greenland Dock makes it easy to fold into something else. There is a farm shop run by volunteers selling eggs, meat, plants and honey, and a coffee shop doing hot food and cakes. **It is free and open 10am to 4pm every day of the week, bank holidays included.** The farm shop trades 10am to 1pm and 2pm to 4pm, so it shuts over lunch.
-
-### Stepney City Farm
-
-*Free · Tuesday to Sunday, 10am–4pm · Stepney Green*
-
-Four and a half acres between Stepney Green and the Mile End Road, with rare-breed livestock, growing beds, and craft studios on site that visitors can look into. The farm café cooks with what is grown in the beds. **The farm and café open 10am to 4pm Tuesday to Sunday and on bank holiday Mondays; the Saturday farmers' market runs 10am to 3pm.** Entry is free and no booking is needed. Closed Mondays, and closest to Stepney Green on the District and Hammersmith & City lines.
-
-![A white goat with a red collar reaching through a wooden fence, with a kid climbing on a tree stump in the paddock behind](../../assets/articles/london-with-children/city-farm-goats.jpg)
-
-*Goats at a city farm.*
-
-### Freightliners Farm, Islington
-
-*Free · closed Tuesdays · Highbury & Islington*
-
-A small farm behind Paradise Park on Sheringham Road, about ten minutes' walk from Highbury & Islington. Pigs, goats, sheep, poultry, rabbits and bees on a site you can see round in half an hour, with a garden and a café. It suits under-fives better than ten-year-olds, who will want Mudchute. **It is free at the point of entry, funded by donations, and closed on Tuesdays rather than Mondays. The usual hours are 10.30am to 4.30pm, dropping to 3.30pm through the winter.** Closing times vary, so check the morning you go.
-
-### Vauxhall City Farm
-
-*Free, £4 suggested donation · Tuesday to Sunday · Vauxhall*
-
-A small farm on Tyers Street, five minutes from Vauxhall station, with pigs, alpacas, goats, sheep, rabbits, guinea pigs and an aviary, plus a riding school. **Entry is free with a suggested donation of £4, and it opens Tuesday to Sunday, 10.30am to 4pm, with last entry at 3.45pm.** Closed Mondays. Riding sessions and animal encounters are booked separately and are not covered by walking in. Forty minutes is enough for the animals.
 
 ---
 
@@ -176,6 +114,27 @@ Reedbed, lagoon and marsh in a loop of the Thames at Barnes, made out of four di
 *Entry from £12 · children from 6 at Java Whiskers*
 
 Java Whiskers has a Cat Lounge for children aged 6 and over and a Kitten Lounge for those aged 10 and over, with one adult for every two children aged 6 to 15. Lady Dinah's in Greenwich admits nobody under 12. Prices, rules and the other cafes are in our [cat cafes in London guide](/articles/cat-cafes-london/).
+
+### Free city farms
+
+*Free · no booking · most close one day a week*
+
+London has eight city farms, all free to walk into with no booking. Each has goats, sheep, pigs and poultry in small paddocks you walk between, most have donkeys, and most have a café. Mudchute is the one worth a trip in itself; the others take under an hour and suit a stop on the way to something else. **Check the day before you go: four close on Mondays and Freightliners on Tuesdays.**
+
+![A brown horned ram standing in the sun beside a water trough in a grass paddock, behind a low post and wire fence](../../assets/articles/london-with-children/city-farm-sheep.jpg)
+
+*A city farm.*
+
+| Farm | Station | Open | What stands out |
+| --- | --- | --- | --- |
+| **Mudchute**, Isle of Dogs | Crossharbour DLR | Every day, 9am–4pm | 32 acres under the Canary Wharf towers, with cattle, llamas and over a hundred animals. They start going in from 3pm, so arrive before two |
+| **Kentish Town City Farm** | Gospel Oak | Every day, 9am–5pm | Britain's first city farm (1972), ten minutes' walk from Camden Town; weekend animal handling for children, signed up for in advance |
+| **Surrey Docks Farm**, Rotherhithe | Canada Water | Every day, 10am–4pm | On the Thames Path with the river past the fence; farm shop and coffee shop |
+| **Hackney City Farm** | Hoxton | Tue–Sun, 10am–4.30pm | By Broadway Market and Haggerston Park; busy café at weekends, little cover in the rain |
+| **Spitalfields City Farm** | Whitechapel | Tue–Sun, 10am–4pm (4.30pm in summer) | Five minutes from Brick Lane, with a farm shop and a tea hut |
+| **Stepney City Farm** | Stepney Green | Tue–Sun, 10am–4pm | Rare breeds, craft studios and a Saturday farmers' market |
+| **Vauxhall City Farm** | Vauxhall | Tue–Sun, 10.30am–4pm | Alpacas and a riding school; £4 suggested donation |
+| **Freightliners Farm**, Islington | Highbury & Islington | Closed Tuesdays; 10.30am–4.30pm (3.30pm in winter) | Small and best for under-fives |
 
 ---
 
@@ -270,6 +229,29 @@ Neither is designed for children. **[Westminster Abbey](/articles/westminster-ab
 *From £27 online, £39 walk-up · under-2s free · Baker Street*
 
 The draw is photographs beside waxworks, plus a short dark ride at the end. **Book online and it starts at £27 for an adult and £24 for a child aged 2 to 15; walking up on the day is £39 and £35.** Under-2s go free. Closing times move around a great deal, so look them up instead of assuming a late slot exists. Pushchairs have to go in the free cloakroom; our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) has the zones, the combos and the age advice for the Chamber of Horrors.
+
+---
+
+## Toy and character shops
+
+All free to walk into, and the best of them are things to do as much as shops. **LEGO and M&M's are next door to each other on Swiss Court, Leicester Square**, and Hamleys, the Disney Store and Build-A-Bear are a walk apart along Regent Street and Oxford Street, so one afternoon covers five.
+
+| Shop | Where | Hours | What children do there |
+| --- | --- | --- | --- |
+| **[LEGO Store](https://www.lego.com/en-gb/stores/store/lsq)** | 3 Swiss Court, Leicester Square | Mon–Sat 10am–10pm, Sun 12–6pm | A Pick & Build wall, a Minifigure Factory where they design and print their own figure, and a demonstration table |
+| **[M&M's London](https://www.mms.com/en-gb/explore/mms-stores/london)** | 1 Swiss Court, Leicester Square | Mon–Sat 10am–11pm, Sun 12–6pm | Four floors, a chocolate wall of over 100 M&M's varieties, and a machine that prints your face on the sweets |
+| **[Harry Potter Shop at Platform 9¾](https://harrypottershop.com/pages/kings-cross)** | King's Cross station | Mon–Sat 8am–10pm, Sun 9am–8pm | The luggage trolley half-way into the wall, free to photograph with your own camera (staff photos from £9.50). No booking, and the FAQ says the queue is often long: arrive before 8am |
+| **[House of MinaLima](https://minalima.com/visit-us/)** | 157 Wardour Street, Soho | Daily 11am–6.45pm | The graphic designers of the Harry Potter films: Daily Prophet pages, Hogwarts letters and Marauder's Map prints, with a gallery downstairs (stairs only). Timed entry at busy times |
+| **[Hamleys](https://www.hamleys.com/stores/london-regent-street)** | 188–196 Regent Street | Mon–Sat 10am–9pm, Sun 12–6pm | Seven floors with staff demonstrating toys, an opening ceremony as the doors open, and the Hamley Bear at 1pm and 2.30pm. A Build-A-Bear counter is inside |
+| **[Disney Store](https://stores.disneystore.co.uk/london/london/D350/)** | 350–352 Oxford Street | Mon–Sat 9am–10pm, Sun 12–6pm | Marvel, Star Wars and Pixar areas, and a fan zone with life-size characters to photograph and lightsaber demonstrations |
+| **Build-A-Bear Workshop** | 493 Oxford Street | Weekdays 10am–8pm, Sun 11.30am–6pm | Choose, stuff and dress a bear to take away |
+| **[Paddington Bear Shop](https://www.thisispaddington.com/article/paddington-bear-shop)** | The Lawn, Paddington station | Daily | Two Paddington statues to pose with and a corner where small children watch the cartoons; the bronze statue is on the station concourse |
+| **[Moomin Shop](https://moomin.co.uk/pages/moomin-shop-covent-garden)** | First floor, Covent Garden Market | Mon–Sat 10am–8pm, Sun 10am–7pm | Moomin toys and books; through December Moomintroll visits four times a day between 12 and 6pm |
+| **[Benjamin Pollock's Toyshop](https://www.pollocks-coventgarden.co.uk/)** | 44 The Market, Covent Garden, first floor | Mon–Sat 10.30am–6pm, Sun 11am–6pm | Paper toy theatres and traditional toys |
+| **Harrods Toys** | Fourth floor, Harrods, Knightsbridge | Mon–Sat 10am–9pm, Sun 11.30am–6pm | The department store's toy floor, and the Jellycat Brunch, booked ahead, which sells Jellycat toys only to people with a booking |
+| **Forbidden Planet** | 179 Shaftesbury Avenue | Mon–Sat 10am–7pm, Sun 12–6pm | Comics, graphic novels and film and game figures, for older children |
+
+Hours are the shops' standard ones; most open longer in the run-up to Christmas. Older children who want to buy rather than play are better served by the [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
 
 ---
 
