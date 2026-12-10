@@ -148,7 +148,7 @@ Broadwick Street has the **John Snow pump replica**, marking where Snow traced t
 *Frith Street, at Shaftesbury Avenue.*
 North–south restaurant streets running parallel through the middle of Soho.
 
-**Ronnie Scott's** has been on Frith Street since 1965: two sets a night, booked well ahead. **Bar Italia**, directly across the street, has been open since 1949 and trades nearly around the clock. The private members' clubs are on Dean Street and Greek Street, unmarked and not for walking into; our [members' clubs guide](/articles/private-members-clubs-london/) covers what the Groucho and Soho House cost to join and which Soho House bedrooms take non-members.
+**Ronnie Scott's** has been on Frith Street since 1965: two sets a night, booked well ahead. PizzaExpress Jazz Club on Dean Street and The Crazy Coqs under Brasserie Zédel are a few minutes away; the [jazz bars guide](/articles/best-jazz-bars-london/) has the rest. **Bar Italia**, directly across the street, has been open since 1949 and trades nearly around the clock. The private members' clubs are on Dean Street and Greek Street, unmarked and not for walking into; our [members' clubs guide](/articles/private-members-clubs-london/) covers what the Groucho and Soho House cost to join and which Soho House bedrooms take non-members.
 
 **St Moritz**, the Swiss-themed basement club on Wardour Street that has run since 1960, closed after its owner died in March 2026 and soft-launched again on 4 December 2026 under a new owner, [Ali Asku](https://www.timeout.com/london/news/st-moritz-soho-nightclub-reopening-120326). The club keeps its own entrance; a restaurant called Meyhane runs alongside it as a separate venue.
 
