@@ -351,7 +351,7 @@ Order the **BBQ short 'rib' or the al pastor** (a marinated shawarma-style filli
 
 A small independent restaurant, started in October 2019 by Anne and Tom and **recommended by the Michelin Guide**, a Guide entry rather than a star or a Bib Gourmand.
 
-Regular service is suspended. It is running ticketed multi-course dinner events instead, the next on 11 December 2026 at £55 a head, service charge not included. Tell it about dietary requirements as early as possible, because the kitchen is small.
+Regular service is suspended. It runs ticketed multi-course dinner series instead; the December 2026 series, a "best of" its past menus, is £55 a head, service charge not included. Tell it about dietary requirements as early as possible, because the kitchen is small.
 
 ### Tendril, Oxford Circus
 
