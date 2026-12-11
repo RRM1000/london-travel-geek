@@ -3,7 +3,7 @@ title: "Christmas Dinner in London: Where to Eat on Christmas Day"
 seoTitle: "Christmas Day Restaurants London 2026: What It Costs"
 description: "Almost nothing opens on 25 December, and no transport runs to get you there. What actually opens, what the price bands buy, and why booking is non-refundable."
 publishedAt: 2026-09-05
-updatedAt: 2026-12-09
+updatedAt: 2026-12-11
 reviewBy: 2026-12-26
 sites:
   - london
@@ -119,6 +119,8 @@ For a meal out that is not tied to a festive menu, the [special occasion restaur
 **Christmas afternoon tea** runs from early November to the first week of January, costs £70 to £130, and is a much easier booking. Claridge's, the Landmark's Winter Garden, Fortnum & Mason and the Ritz all run Christmas tea menus. The [Christmas guide covers those](/articles/christmas-in-london/#afternoon-tea-at-christmas), and the [full afternoon tea guide](/articles/best-afternoon-tea-london/) has every price.
 
 A few serve it on 25 December itself, at a premium. [The Ritz](https://www.theritzlondon.com/christmas-afternoon-tea/) charges £125 per adult and £83 per child from 14 November 2026 to 6 January 2027, rising to £140 and £92 on Christmas Day.
+
+**For the afternoon after lunch, six Vue cinemas open from 2pm to 10pm on 25 December 2026** ([Vue](https://www.myvue.com/news-competitions/christmas-at-vue-2026)): Vue West End in Leicester Square, a short walk from Whitcomb's and the Ritz, plus Westfield London, Westfield Stratford City, Finchley North, Croydon Purley Way and Romford. The rest of what opens that day is in our [Christmas guide](/articles/christmas-in-london/#whats-open-on-christmas-day).
 
 ---
 

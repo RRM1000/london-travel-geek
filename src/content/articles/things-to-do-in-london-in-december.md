@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-12-09
+updatedAt: 2026-12-11
 reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
@@ -26,7 +26,7 @@ faq:
   - q: "Are the Tube, buses and trains running on Christmas Day and Boxing Day in London?"
     a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 London Paddington is closed from Christmas Day, with Great Western Railway trains unable to use it until Monday 4 January. Tube drivers also strike for 24 hours from noon on Thursday 17 and Saturday 19 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
   - q: "What is closed in London on Christmas Day 2026?"
-    a: "The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December, and the National Gallery is also closed on 1 January. Hyde Park Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace shut on Christmas Day only. St Paul's holds a Choral Eucharist at 11am and a Festal Evensong at 3pm, both free."
+    a: "The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December, and the National Gallery is also closed on 1 January. Hyde Park Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace shut on Christmas Day only. St Paul's holds a Choral Eucharist at 11am and a Festal Evensong at 3pm, both free, and six Vue cinemas, including Vue West End in Leicester Square, open from 2pm to 10pm."
   - q: "Which Premier League games are in London on Boxing Day 2026?"
     a: "Saturday 26 December has Fulham v Brighton at Craven Cottage and Spurs v Bournemouth at the Tottenham Hotspur Stadium, both at 3pm. Crystal Palace v Arsenal at Selhurst Park follows on Sunday 27th at 7pm."
   - q: "How do you get into the carol services at St Paul's Cathedral and Westminster Abbey?"
@@ -216,7 +216,7 @@ National Rail's [Christmas page](https://www.nationalrail.co.uk/travel-informati
 
 > ⚠️ **The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December**, and the National Gallery is also closed on 1 January.
 
-Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace close on **25 December only**. Hampton Court's Wilderness garden is open free on **26 December** with no ticket. St Paul's holds its Christmas Day services at 11am and 3pm, and the Peter Pan Cup is at 9am. For a meal out, see [Christmas Day restaurants](/articles/christmas-day-restaurants-london/); book early. For the shops on 26 December, see our [Boxing Day sales guide](/articles/boxing-day-sales-london/).
+Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace close on **25 December only**. Hampton Court's Wilderness garden is open free on **26 December** with no ticket. St Paul's holds its Christmas Day services at 11am and 3pm, and the Peter Pan Cup is at 9am. **Six Vue cinemas open on Christmas Day from 2pm to 10pm**, including Vue West End in Leicester Square ([Vue](https://www.myvue.com/news-competitions/christmas-at-vue-2026)); the rest are in our [Christmas guide](/articles/christmas-in-london/#whats-open-on-christmas-day). For a meal out, see [Christmas Day restaurants](/articles/christmas-day-restaurants-london/); book early. For the shops on 26 December, see our [Boxing Day sales guide](/articles/boxing-day-sales-london/).
 
 ## New Year's Eve
 
@@ -230,7 +230,7 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 
 **Daylight.** Sunset is **3.57pm on 1 December**, about **3.53pm from the 10th to the 15th**, **3.55pm on 21 December** and **4.02pm on the 31st**. Sunrise moves from 7.41am to 8.04am. **The shortest day is 21 December: sunrise at 8.01am, sunset at 3.55pm, 7 hours 54 minutes of daylight.**
 
-**Tube strikes.** RMT drivers strike for 24 hours from noon on **Thursday 17 December and Saturday 19 December 2026**, and on **Monday 4 January and Wednesday 6 January 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Saturday 19 December is the last Saturday before Christmas Day, and the day of the Albert Hall's first carol concerts and the Abbey's choir concert. Check TfL Go before you travel; the February dates are in our [getting around London guide](/articles/getting-around-london-transport-guide/).
+**Tube strikes.** RMT drivers strike for 24 hours from noon on **Thursday 17 December and Saturday 19 December 2026**, and on **Monday 4 January and Wednesday 6 January 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). ACAS talks ended without a deal and the RMT says the strikes go ahead. [TfL](https://tfl.gov.uk/status-updates/strikes) expects most lines to run with some disruption and asks you to finish Tube journeys by 9pm on both days; there is no Night Tube on the Saturday night, and the Elizabeth line, Overground, DLR and buses run as normal. Saturday 19 December is the last Saturday before Christmas Day, and the day of the Albert Hall's first carol concerts and the Abbey's choir concert. Check TfL Go before you travel; the February dates are in our [getting around London guide](/articles/getting-around-london-transport-guide/).
 
 **Working out which month suits you best?** [Best time to visit London](/articles/best-time-to-visit-london/) compares December against the rest of the year, and [November's guide](/articles/things-to-do-in-london-in-november/) covers the month before. With children, see [London with children](/articles/london-with-children/).
 
