@@ -1,10 +1,10 @@
 ---
-title: "New Restaurants in London: What Opened in October and November 2026, and What Opens in December and January"
+title: "New Restaurants in London: What Opened from October to December 2026, and What Opens in January"
 seoTitle: "New Restaurants in London: December 2026 Openings"
 description: "London's new restaurants, bars and cafés: Tom Booton's Ralphie's, Lenny's New Haven pizza, Dishoom Borough, Wright Brothers Covent Garden, Din Tai Fung King's Cross, and the closures."
 publishedAt: 2026-11-24
-updatedAt: 2026-12-04
-reviewBy: 2026-12-09
+updatedAt: 2026-12-11
+reviewBy: 2027-01-08
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -14,20 +14,20 @@ heroImage: "../../assets/articles/new-restaurants-london/old-compton-street-soho
 heroImageAlt: "Diners at pavement tables under the flower-covered blue awnings of Old Compton Brasserie on Old Compton Street in Soho, early evening"
 faq:
   - q: "What are the new restaurants in London for December 2026?"
-    a: "Din Tai Fung opens its King's Cross dumpling restaurant in December 2026, Homer Lobster brings its Paris lobster rolls to Soho the same month, Caravan opened at the Southbank Centre on 3 December and Big Has opens Liman, a Turkish Cypriot grill, on Green Lanes in December. Santo Cielo's Holborn sandwich shop opened on 8 December and The Hero's Return pub at Battersea Power Station on 16 December."
+    a: "Din Tai Fung opened its King's Cross dumpling restaurant on 1 December 2026, and Caravan opened at the Southbank Centre and Big Has opened Liman, a Turkish Cypriot grill on Green Lanes, on 3 December. Tiernan & Sons, an Irish pub in the old Black Axe Mangal, and Alley Cats' Battersea Rise pizzeria followed on 5 December, and Santo Cielo's Holborn sandwich shop on 8 December. Chez Wan, a Chinese and Vietnamese wine bar in Dalston, opens on 17 December, The Hero's Return pub at Battersea Power Station on 18 December, and Digby's Bar in Marylebone later in the month."
   - q: "Which new London restaurants opened in November 2026?"
     a: "Tom Booton's Ralphie's in Belgravia, Schofield's cocktail bar in Covent Garden, Braai Bird in Nunhead, Cervecería Los Primos at Borough Yards, B. Penhale in Smithfield, Berryman's in Dalston, Dusty Knuckle on Blackstock Road, Bar Douro in Soho, Florence Knight's Lunette on the roof of the St Clement hotel, Arjun Waney's Osteria Panzano in Belgravia, Wright Brothers in Covent Garden and the London Museum's restaurants at Smithfield."
   - q: "Which London restaurants have closed in late 2026?"
     a: "Café TPT in Chinatown closed in October 2026 after 23 years, and Les 110 de Taillevent in Marylebone closed the same month. Big Kid's Soho ice cream hatch traded for the last time on 28 November 2026, and Brooklands by Claude Bosi at The Peninsula closes in January 2027."
 ---
 
-<!-- Monthly page: refreshed near the end of each month. This edition (24 November 2026) covers openings from mid-October to late November 2026, plus December 2026 and January 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
+<!-- Monthly page: refreshed near the end of each month. This edition (11 December 2026) covers openings from mid-October to mid-December 2026, plus the rest of December 2026 and January 2027. Each refresh: move opened places up, drop anything older than about six weeks, add the following month, update the H1, description, Short Version, FAQ and reviewBy. Leads: node C:/Users/rober/Projects/ltg-radar/openings.mjs --days 45 --ahead, plus the Hot Dinners new and coming-soon lists. -->
 
-**November 2026.** London's new restaurants, bars and cafés from mid-October to the end of November 2026, the openings dated for December and January, and the notable closures. Each entry says what to order and whether you can book.
+**December 2026.** London's new restaurants, bars and cafés from mid-October to mid-December 2026, the openings dated for the rest of December and for January, and the notable closures. Each entry says what to order and whether you can book.
 
-> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** brings its soup dumplings to King's Cross in December. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
+> 💡 **The Short Version:** **[Ralphie's](#ralphies-belgravia)**, the former Dorchester Grill chef Tom Booton's own bistro, opened in Belgravia on 24 November 2026. **[Lenny's](#lennys-covent-garden)** serves New Haven-style charred pizza in Covent Garden. **[Dishoom Borough](#dishoom-borough-london-bridge)** opened at the Hop Exchange on 21 October and is mostly walk-in. **[Wright Brothers](#wright-brothers-covent-garden)** opened its oyster restaurant in Covent Garden on 28 November, the same day as the new **[London Museum](#london-museums-restaurants-smithfield)** and its restaurants at Smithfield, and **[Din Tai Fung](#din-tai-fung-kings-cross)** opened its soup dumpling restaurant at King's Cross on 1 December. **[Tiernan & Sons](#tiernan--sons-highbury)** has turned the old Black Axe Mangal into an Irish pub, and **[Chez Wan](#chez-wan-dalston)** opens in Dalston on 17 December. **[Café TPT](#café-tpt-chinatown)** in Chinatown closed in October after 23 years.
 
-*Opening dates as announced by the restaurants and the trade press up to 4 December 2026. The page is refreshed at the end of each month.*
+*Opening dates as announced by the restaurants and the trade press up to 11 December 2026. The page is refreshed at the end of each month.*
 
 ---
 
@@ -187,19 +187,9 @@ The team behind Sune in Hackney (Spencer Large, Honey Spencer and Charlie Sims) 
 
 ### Din Tai Fung, King's Cross
 
-*King's Cross · 1 Lewis Cubitt Walk, N1C 4DL · King's Cross St Pancras · opens December 2026 · [website](https://dintaifung-uk.com/)*
+*King's Cross · 1 Lewis Cubitt Walk, N1C 4DL · King's Cross St Pancras · opened 1 December 2026 · [website](https://dintaifung-uk.com/)*
 
-The Taiwanese dumpling chain, which already has restaurants at Selfridges and Centre Point, seats 180 in the old Babel Beerhouse corner opposite Lightroom, with a terrace. Xiao long bao, soup dumplings filled with crab, pork, chicken or beef, are folded in a small kitchen in front of the diners, and the menu runs on to Shanghainese drunken chicken, noodles and salted egg yolk custard lava buns ([Hot Dinners](https://www.hot-dinners.com/2026090215338/Gastroblog/Latest-news/din-tai-fung-kings-cross-opening-london)). For more dumplings, see [the best dim sum in London](/articles/best-dim-sum-london/).
-
-### Homer Lobster, Soho
-
-*Soho · 5 D'Arblay Street, W1F 8DL · Oxford Circus or Tottenham Court Road · opens December 2026 · [website](https://homerfoodgroup.com/homer-lobster)*
-
-![Lobster rolls and sandwiches in branded boxes with crisps and a bottle of lemonade.](../../assets/articles/new-restaurants-london/homer-lobster-soho.jpg)
-
-*Lobster rolls and sandwiches from Homer Lobster. Photo: [Homer Lobster - Soho](https://maps.google.com/maps/contrib/105627895678631724865) on Google Maps.*
-
-Homer Lobster started in Paris and ran a two-week pop-up on the South Bank in 2025 before taking this Soho shop, next door to Crème. The order is the lobster and crayfish roll; the other sandwiches include a crab roll, a tuna melt made with belly tuna, salmon pastrami and a lobster grilled cheese, and any of them can be topped with caviar ([Hot Dinners](https://www.hot-dinners.com/2026062615156/Gastroblog/Latest-news/homer-lobster-opening-london-soho)). More are in [the best sandwiches in London](/articles/best-sandwiches-london/).
+The Taiwanese dumpling chain's fifth London restaurant, after Covent Garden, Centre Point, Canary Wharf and Selfridges, seats 180 in the old Babel Beerhouse corner opposite Lightroom, with a terrace. Xiao long bao, soup dumplings filled with crab, pork, chicken or beef, are folded in a small kitchen in front of the diners, and the menu runs on to Shanghainese drunken chicken, noodles and salted egg yolk custard lava buns ([Hot Dinners](https://www.hot-dinners.com/2026090215338/Gastroblog/Latest-news/din-tai-fung-kings-cross-opening-london)). For more dumplings, see [the best dim sum in London](/articles/best-dim-sum-london/).
 
 ### Caravan, Southbank Centre
 
@@ -209,9 +199,27 @@ Caravan's eighth London restaurant, in the old Ping Pong space, is its largest, 
 
 ### Liman, Palmers Green
 
-*Palmers Green · 91 Green Lanes, N13 4TD · Palmers Green or Bowes Park · opens December 2026 · [Instagram](https://www.instagram.com/limanlondon/)*
+*Palmers Green · 91 Green Lanes, N13 4TD · Palmers Green or Bowes Park · opened 3 December 2026 · [Instagram](https://www.instagram.com/limanlondon/)*
 
-Hasan Semay, the YouTuber and BBC judge known as Big Has, opens a Turkish Cypriot grill and fry shop with his cousin and uncle on the stretch of Green Lanes where he grew up. A coal-fired mangal and Cypriot-style döner are at the centre of the menu, with kebabs, whole grilled sea bass, sheftalia, the caul-wrapped Cypriot sausage, and Cypriot chips; he aims for a meal under £25 a head ([Hot Dinners](https://www.hot-dinners.com/2026111315524/Gastroblog/Latest-news/big-has-restaurant-green-lanes-london)). Liman sells no alcohol, so bring your own.
+Hasan Semay, the YouTuber and BBC judge known as Big Has, has opened a Turkish Cypriot grill and fry shop with his cousin and uncle on the stretch of Green Lanes where he grew up. A coal-fired mangal and Cypriot-style döner are at the centre of the menu, with kebabs, whole grilled sea bass, sheftalia, the caul-wrapped Cypriot sausage, and Cypriot chips; he aims for a meal under £25 a head ([Hot Dinners](https://www.hot-dinners.com/2026111315524/Gastroblog/Latest-news/big-has-restaurant-green-lanes-london)). Liman sells no alcohol, so bring your own.
+
+### Tiernan & Sons, Highbury
+
+*Highbury · 156 Canonbury Road, N1 2UP · Highbury & Islington · opened 5 December 2026 · [Instagram](https://www.instagram.com/tiernan_and_sons/)*
+
+Lee and Kate Tiernan have reopened their old Black Axe Mangal as Tiernan & Sons Fóidín Meara, Gaelic for "enchanted ground", a London version of an Irish shebeen, the informal back-room bar. The food is Irish: a proper Irish stew, glazed ham with dauphinoise, cabbage and Gubbeen cream, black and white pudding with bubble and squeak and a fried egg, and a cheese and ham toastie with Manhattan crisps ([Hot Dinners](https://www.hot-dinners.com/2026111915540/Gastroblog/Latest-news/tiernan-sons-highbury-islington-black-axe-mangal-reopening)). Guinness and Rí-Rá lager are on tap, with an Irish coffee on the short cocktail list. It opens Thursday to Saturday only.
+
+### Alley Cats, Battersea Rise
+
+*Battersea · 27 Battersea Rise, SW11 1HG · Clapham Junction · opened 5 December 2026 · [website](https://www.alleycatspizza.co.uk/)*
+
+Alley Cats' fifth pizzeria, and its first south of the river, has taken over the old Soif wine bar. The pizzas are 14 inches across and cross Roman and New York styles: order the Pepperoni, with smoked pepperoni, jalapeños, hot honey and aged mozzarella, or the Vodka Sauce with buffalo mozzarella and basil ([Hot Dinners](https://www.hot-dinners.com/2026112415549/Gastroblog/Latest-news/alley-cats-pizzas-battersea-clapham-london-opening)). This branch adds a bar, open to 1am from Thursday to Saturday, with a freezer-cold Pepperoni Martini of pepperoni-washed vodka and clarified tomato water. Tables can be booked from its site. For more pizza, see [the best pizza in London](/articles/best-pizza-london/).
+
+### Jones' Crumpets, North Kensington
+
+*North Kensington · 44 Golborne Road, W10 · Westbourne Park or Ladbroke Grove · open by 5 December 2026 · [Instagram](https://www.instagram.com/jonescrumpets/)*
+
+Ian Endfield started Jones' Crumpets as a supper club in his flat in 2017 and now supplies delis and restaurants, Ottolenghi's Rovi among them; this is the first café of its own. The crumpets come in four doughs, classic, double cheese, cheese and chive and dark chocolate, with toppings such as bacon and egg with bacon jam, Marmite rarebit, or mushroom ragù with cured egg yolk, and Allpress coffee ([Hospitality & Catering News](https://www.hospitalityandcateringnews.com/2026/12/jones-crumpets-opens-first-permanent-cafe-in-notting-hill/)). It is mostly takeaway, with a few seats in the window, and opens Wednesday to Sunday, 8am to 4pm.
 
 ### Santo Cielo, Holborn
 
@@ -219,15 +227,37 @@ Hasan Semay, the YouTuber and BBC judge known as Big Has, opens a Turkish Cyprio
 
 The Exmouth Market sandwich shop has opened a second counter, with the bread baked behind it. The sandwiches are made on schiacciata, a flat Tuscan bread softer than focaccia: the Santo Special has prosciutto crudo, burrata, basil pesto, truffle honey and pecorino, and the Pronto Pistachio mortadella, stracciatella and pistachio pesto ([Hot Dinners](https://www.hot-dinners.com/2026111815534/Gastroblog/Latest-news/santo-cielo-italian-sandwiches-holborn-london-opening)).
 
+### Chez Wan, Dalston
+
+*Dalston · 2–4 Tottenham Road, N1 4BZ · Dalston Junction or Haggerston · opens 17 December 2026 · [website](https://www.chezwan.co.uk/)*
+
+Eric Wan and Dan Long, who run Tempo together, open a 20-seat Chinese and Vietnamese wine bar next door to Long's Dalston wine bar, Dan's. The soft-opening menu has shiitake spring rolls with a black vinegar glaze, whipped tofu with mapo courgettes, a Vietnamese coconut chicken curry (cà ri) with sweet potato, and toasted rice panna cotta with black sesame and plum ([Hot Dinners](https://www.hot-dinners.com/2026112315548/Gastroblog/Latest-news/chez-wan-wine-bar-dalston-tempo-london)). The wine list comes from Long's company, Parched Wines. It is mostly walk-in, with a few tables to book.
+
 ### The Hero's Return, Battersea Power Station
 
-*Battersea · Unit 29, Circus West, Battersea Power Station, SW8 4NN · Battersea Power Station · opens 16 December 2026 · [website](https://www.theherosreturn.pub/)*
+*Battersea · Unit 29, Circus West, Battersea Power Station, SW8 4NN · Battersea Power Station · opens 18 December 2026 · [website](https://www.theherosreturn.pub/)*
 
-The group behind the pasta restaurant Bancone opens a riverside pub in the old No 29 bar, next to Wright Brothers. The executive chef is Jonathan Woolway, chef-patron of The Shed in Swansea after 17 years at St John, and the menu promised includes ox heart with hand-cut chips and peppercorn sauce, and cold roast Gower lamb with celeriac remoulade and pickled walnut ([Hot Dinners](https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station)). The terrace on the river seats 40.
+The group behind the pasta restaurant Bancone opens a riverside pub in the old No 29 bar, next to Wright Brothers. The executive chef is Jonathan Woolway, chef-patron of The Shed in Swansea after 17 years at St John, and the menu promised includes ox heart with hand-cut chips and peppercorn sauce, and cold roast Gower lamb with celeriac remoulade and pickled walnut ([Hot Dinners](https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station)). The terrace on the river seats 40. Bookings are open through its website.
+
+### Digby's Bar, Marylebone
+
+*Marylebone · 2 Seymour Place, W1H 5AZ · Marble Arch · opens December 2026 · [Instagram](https://www.instagram.com/digbysbar/)*
+
+Digby Fine English, the Sussex sparkling wine house whose wine is poured on British Airways and in the House of Commons, opens its London flagship over two floors, with a private tasting room downstairs. Every Digby wine is poured by the glass and the bottle, alongside oysters, caviar and lobster rolls; the seafood comes with the team behind Faber in Hammersmith ([Hot Dinners](https://www.hot-dinners.com/2026120215572/Gastroblog/Latest-news/digbys-english-wine-bar-marylebone-london)). No menu has been published yet; its Instagram will announce the opening day.
 
 ---
 
 ## Opening in January 2027
+
+### Homer Lobster, Soho
+
+*Soho · 5 D'Arblay Street, W1F 8DL · Oxford Circus or Tottenham Court Road · opens 11 January 2027 · [website](https://homerfoodgroup.com/homer-lobster)*
+
+![Lobster rolls and sandwiches in branded boxes with crisps and a bottle of lemonade.](../../assets/articles/new-restaurants-london/homer-lobster-soho.jpg)
+
+*Lobster rolls and sandwiches from Homer Lobster. Photo: [Homer Lobster - Soho](https://maps.google.com/maps/contrib/105627895678631724865) on Google Maps.*
+
+Homer Lobster started in Paris and ran a two-week pop-up on the South Bank in 2025 before taking this Soho shop, next door to Crème. The order is the lobster and crayfish roll; the other sandwiches include a crab roll, a tuna melt made with belly tuna, salmon pastrami and a lobster grilled cheese, and any of them can be topped with caviar ([Hot Dinners](https://www.hot-dinners.com/2026062615156/Gastroblog/Latest-news/homer-lobster-opening-london-soho)). More are in [the best sandwiches in London](/articles/best-sandwiches-london/).
 
 ### Lucca, Chelsea
 
