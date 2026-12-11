@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:1_-_panoramio_(42).jpg
 heroImageLicense: "CC BY 3.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 publishedAt: 2026-06-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-11
 reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
@@ -235,7 +235,9 @@ The **Design District**, 16 low-rise studio buildings by eight architects, sits 
 
 **alt-J play The O2 arena on Wednesday 14 July 2027** on their *Then Again* tour, ten years after their 2017 headline show there; doors open at 6.30pm. **KPop Demon Hunters: Golden World Tour** follows on **Friday 22 and Saturday 23 October 2027**: the Netflix film's animated girl group HUNTR/X on stage with live performers and stunts, with an evening show on the Friday and a matinee and an evening show on the Saturday. Both went on general sale on Friday 20 November 2026 through AXS, from The O2's [alt-J](https://www.theo2.co.uk/events/detail/alt-j-2027) and [KPop Demon Hunters](https://www.theo2.co.uk/events/detail/kpop-demon-hunters) pages.
 
-**Backstreet Boys play The O2 arena on ten nights between Tuesday 8 and Sunday 20 June 2027** (8, 9, 11, 12, 13, 15, 16, 18, 19 and 20 June) in *Into the Millennium - Homecoming: Live in London*, with 19 and 20 June added as extra dates. Tickets went on general sale on Friday 4 December 2026 through AXS, from The O2's [Backstreet Boys page](https://www.theo2.co.uk/events/detail/backstreet-boys-2027). Under-14s are not permitted on the standing floor.
+**Backstreet Boys play The O2 arena on twenty nights in June and August 2027** in *Into the Millennium - Homecoming: Live in London*: 8, 9, 11, 12, 13, 15, 16, 18, 19 and 20 June, then 4, 6, 7, 8, 10, 11, 13, 14, 15 and 17 August. The June tickets went on general sale on Friday 4 December 2026, and every night is sold through AXS from The O2's [Backstreet Boys page](https://www.theo2.co.uk/events/detail/backstreet-boys-2027). Under-14s are not permitted on the standing floor.
+
+**Jennifer Lopez plays The O2 arena on Saturday 31 July 2027** on her *Space Angel Summer Tour 2027*, another show in the arena's 20th birthday series; doors open at 6.30pm. Tickets have been on general sale since 10am on Friday 11 December 2026 through AXS, from The O2's [Jennifer Lopez page](https://www.theo2.co.uk/events/detail/jennifer-lopez).
 
 **Outlet Shopping at The O2** wraps around the dome with over 60 discount and outlet stores, on its own hours separate from the arena's.
 

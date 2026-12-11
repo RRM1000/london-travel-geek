@@ -3,7 +3,7 @@ title: "London Concerts 2027: Every Stadium, Arena and Park Gig Announced"
 seoTitle: "London Concerts 2027: Stadium, Arena and Park Gigs"
 description: "The big London gigs announced for 2027: Harry Styles, Sam Fender, Noah Kahan and Slipknot at Wembley, U2 and Fall Out Boy at Tottenham, Fontaines D.C. at London Stadium, BST Hyde Park, and Olivia Rodrigo's eleven nights at The O2, with dates, on-sale status and how to get home."
 publishedAt: 2026-11-14
-updatedAt: 2026-12-10
+updatedAt: 2026-12-11
 reviewBy: 2026-12-14
 sites: [london]
 canonicalSite: london
@@ -18,11 +18,11 @@ faq:
   - q: "Is Harry Styles playing Wembley in 2027?"
     a: "Yes: Wednesday 25, Friday 27 and Saturday 28 August 2027, on his Together, Together tour. General sale opened on 17 September 2026, and Wembley lists the Saturday as sold out. Wembley caps it at eight tickets per person and per household, accepts mobile tickets only, and opened resale on Ticketmaster from 16 October 2026."
   - q: "Is Céline Dion playing London in 2027?"
-    a: "Yes, three nights at BST Hyde Park: Sunday 4, Thursday 8 and Friday 9 July 2027. General sale opens at 10am on Friday 11 December 2026, after an American Express Cardmember presale. General Admission starts at £104.15."
+    a: "Yes, three nights at BST Hyde Park: Sunday 4, Thursday 8 and Friday 9 July 2027. General sale opened at 10am on Friday 11 December 2026, after an American Express Cardmember presale. General Admission starts at £104.15."
   - q: "Are there any concerts at Twickenham Stadium in 2027?"
     a: "None had been announced by 10 December 2026: Allianz Stadium Twickenham's 2027 listing is rugby, a 5k run and other sport. Any that are added will be on its events page."
   - q: "Which big gigs are at The O2 in 2027?"
-    a: "Olivia Rodrigo plays eleven nights between 5 April and 10 May. Other multi-night runs include Charli xcx (19 and 20 February), N-Dubz (3 to 5 March), RUSH (16, 18 and 21 March), Teddy Swims (21 to 25 April), Gracie Abrams (30 April to 4 May), Rod Stewart's Final Encore (11, 14 and 15 May), Tame Impala (1 to 3 June), the Backstreet Boys (ten nights from 8 June), SOMBR (five nights from 21 June) and Jamiroquai (15, 16 and 19 July), several of them part of The O2's 20th birthday series."
+    a: "Olivia Rodrigo plays eleven nights between 5 April and 10 May. Other multi-night runs include Charli xcx (19 and 20 February), N-Dubz (3 to 5 March), RUSH (16, 18 and 21 March), Teddy Swims (21 to 25 April), Gracie Abrams (30 April to 4 May), Rod Stewart's Final Encore (11, 14 and 15 May), Tame Impala (1 to 3 June), the Backstreet Boys (twenty nights, ten in June and ten in August), SOMBR (five nights from 21 June) and Jamiroquai (15, 16 and 19 July), several of them part of The O2's 20th birthday series, which also has Jennifer Lopez on 31 July."
 heroImage: "../../assets/articles/wembley-stadium-arena-guide/olympic-steps.jpg"
 heroImageAlt: "Wembley Stadium's glass front and arch seen from the foot of the Olympic Steps under a blue sky, with zone signs on the plaza"
 ---
@@ -42,9 +42,9 @@ heroImageAlt: "Wembley Stadium's glass front and arch seen from the foot of the 
 | Fri 2 July | **Dermot Kennedy** | Crystal Palace Park | [Ticketmaster](https://www.ticketmaster.co.uk/dermot-kennedy-london-02-07-2027/event/37006573C4539612): on general sale |
 | Sat 3 July | **Billie Eilish** | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/billie-eilish-sat-3-july): sold out apart from a few Great Oak Roof Garden tickets; waitlist open |
 | Sat 3 July | **Slipknot**, (sic)est Stadium Tour | Wembley Stadium | [Wembley Stadium](https://www.wembleystadium.com/events/2027/Slipknot): on general sale since 2 October 2026 |
-| Sun 4 July | **Céline Dion** | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/celine-dion-sun-4-july): general sale from 10am, Friday 11 December 2026; Amex Cardmember presale first |
+| Sun 4 July | **Céline Dion** | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/celine-dion-sun-4-july): on general sale since 10am, Friday 11 December 2026 |
 | Tue 6 July | **Karol G** | Tottenham Hotspur Stadium | [Tottenham Hotspur Stadium](https://www.tottenhamhotspurstadium.com/events/1021367/karol-g): on sale since 30 April 2026 |
-| Thu 8 and Fri 9 July | **Céline Dion** | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/celine-dion-thurs-8-jul): general sale from 10am, Friday 11 December 2026; General Admission from £104.15 |
+| Thu 8 and Fri 9 July | **Céline Dion** | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/celine-dion-thurs-8-jul): on general sale since 10am, Friday 11 December 2026; General Admission from £104.15 |
 | Fri 9 July | **Fontaines D.C.**, with Little Simz | London Stadium | [London Stadium](https://www.london-stadium.com/news/2026/september/fontaines-d-c-summer-2027.html): on general sale since 10 September 2026 |
 | Sat 10 July | **Raye**, with Sienna Spiro | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/raye-sat-10-july): sold out |
 | Sun 11 July | **Raye**, extra date | BST Hyde Park | [BST Hyde Park](https://www.bst-hydepark.com/events/raye-sun-11-july): on sale |
@@ -63,9 +63,9 @@ heroImageAlt: "Wembley Stadium's glass front and arch seen from the foot of the 
 
 BST and All Points East will add more headliners through the winter. Their age rules, bag limits and the rest of London's festival summer are in our [London music festivals 2027 guide](/articles/london-music-festivals-2027/).
 
-## Arena gigs by month
+## Arena and concert hall gigs by month
 
-The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below goes to the venue's own page for the show, which hands over to the ticket seller. The O2 turns 20 in 2027, and Maisie Peters, David Guetta, SOMBR, Santana, Kings of Leon, Jack Johnson, Pet Shop Boys, alt-J, Jamiroquai and Jorja Smith are among the acts in its birthday series.
+The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below goes to the venue's own page for the show, which hands over to the ticket seller. The O2 turns 20 in 2027, and Maisie Peters, David Guetta, the Backstreet Boys, SOMBR, Santana, Kings of Leon, Jack Johnson, Pet Shop Boys, alt-J, Jamiroquai, Jorja Smith and Jennifer Lopez are among the acts in its birthday series. The Teenage Cancer Trust's week of shows at the Royal Albert Hall, curated in 2027 by Garbage's Shirley Manson, runs from 15 to 21 March.
 
 ### January
 
@@ -98,11 +98,16 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 12 to 14 Mar | **C2C: Country to Country** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/c2c-country-to-country-2027): on sale |
 | 13 Mar | **Tash Sultana** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/tash-sultana): on sale |
 | 16, 18 and 21 Mar | **RUSH**, Fifty Something Tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/rush): on sale |
+| 17 and 19 Mar | **The Who**, with special guests, for the Teenage Cancer Trust | Royal Albert Hall | [Royal Albert Hall](https://www.royalalberthall.com/tickets/series/teenage-cancer-trust): on sale since 11am, Friday 11 December 2026 |
+| 18 Mar | **The Breeders** and **Kate Nash**, for the Teenage Cancer Trust | Royal Albert Hall | [Royal Albert Hall](https://www.royalalberthall.com/tickets/series/teenage-cancer-trust): on sale since 11am, Friday 11 December 2026 |
+| 20 Mar | **Garbage** with a full orchestra, and **Jehnny Beth**, for the Teenage Cancer Trust | Royal Albert Hall | [Royal Albert Hall](https://www.royalalberthall.com/tickets/series/teenage-cancer-trust): on sale since 11am, Friday 11 December 2026 |
+| 21 Mar | **Peaches** and **Nova Twins**, for the Teenage Cancer Trust | Royal Albert Hall | [Royal Albert Hall](https://www.royalalberthall.com/tickets/series/teenage-cancer-trust): on sale since 11am, Friday 11 December 2026 |
 | 25 Mar | **Olamide** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/olamide): on sale |
 | 25 Mar | **The Jacksons** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/the-jacksons): on sale |
 | 26 Mar | **Sub Focus** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/sub-focus): on sale |
+| 27 Mar | **Ren** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/ren): on sale since 10am, Friday 11 December 2026 |
 | 28 Mar | **Ice Nine Kills** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ice-nine-kills): on sale |
-| 31 Mar and 1 Apr | **ATEEZ**, Zero to All world tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ateez-2027): on sale from 10am, Friday 11 December 2026 |
+| 31 Mar and 1 Apr | **ATEEZ**, Zero to All world tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ateez-2027): on sale since 10am, Friday 11 December 2026 |
 | 31 Mar | **BABYMONSTER**, CHOOM world tour | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/babymonster): on sale |
 
 ### April
@@ -111,6 +116,7 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 |---|---|---|---|
 | 2 and 3 Apr | **Chase & Status** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/chase-status): on sale |
 | 2 Apr | **The Warning** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/the-warning): on sale |
+| 3 and 4 Apr | **DJ Cassidy's Pass The Mic Live!**, with Slick Rick, Doug E. Fresh, Big Daddy Kane, MC Lyte, Monie Love, Nice & Smooth and The Furious Five | Eventim Apollo | [Eventim Apollo](https://www.eventimapollo.com/events/dj-cassidy): on sale since 10am, Friday 11 December 2026 |
 | 4 Apr | **James Blunt** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/james-blunt-2027): on sale |
 | 5, 6, 8, 9, 12, 14, 15, 19 and 20 Apr, then 9 and 10 May | **Olivia Rodrigo**, The Unraveled Tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/olivia-rodrigo-2027): on sale; a UK-only residency |
 | 7 Apr | **2hollis** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/2hollis): on sale |
@@ -160,13 +166,16 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 14 July | **alt-J** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/alt-j-2027): on sale since 10am, Friday 20 November 2026 |
 | 15, 16 and 19 July | **Jamiroquai** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/jamiroquai-2027): on sale |
 | 17 July | **Jorja Smith** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/jorja-smith): on sale |
+| 31 July | **Jennifer Lopez**, Space Angel Summer Tour 2027 | The O2 | [The O2](https://www.theo2.co.uk/events/detail/jennifer-lopez): on sale since 10am, Friday 11 December 2026 |
 
 ### August and September
 
 | Date | Artist | Venue | Tickets |
 |---|---|---|---|
+| 4, 6, 7, 8, 10, 11, 13, 14, 15 and 17 Aug | **Backstreet Boys**, Into the Millennium - Homecoming: Live in London | The O2 | [The O2](https://www.theo2.co.uk/events/detail/backstreet-boys-2027): on sale; ten more nights after the June run |
 | 27 and 28 Aug | **Ella Langley**, with Muscadine Bloodline | The O2 | [The O2](https://www.theo2.co.uk/events/detail/ella-langley): on sale since 9am, Thursday 10 December 2026 |
-| 24 Sep | **Slayyyter**, wor$t man in the world tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/slayyyter): on sale from 10am, Friday 11 December 2026 |
+| 10 Sep | **All Time Low**, So Wrong, It's Right Forever Tour, with State Champs and The Starting Line | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/all-time-low-1): on sale since 10am, Friday 11 December 2026 |
+| 24 Sep | **Slayyyter**, wor$t man in the world tour | The O2 | [The O2](https://www.theo2.co.uk/events/detail/slayyyter): on sale since 10am, Friday 11 December 2026 |
 | 26 Sep | **Wicked: Part One in Concert**, two shows | The O2 | [The O2](https://www.theo2.co.uk/events/detail/wicked-part-one-in-concert): on sale |
 
 ### October and November
@@ -232,4 +241,4 @@ For Wembley, our [where to stay near Wembley Stadium](/articles/where-to-stay-ne
 - 🏉 **[Twickenham Stadium Travel Guide](/articles/twickenham-stadium-travel-guide/)**
 - 🎻 **[Cheap Ballet, Opera and Classical Music in London](/articles/cheap-ballet-opera-classical-london/)**: £12 to £30 tickets and the free lunchtime concerts
 
-*Dates and on-sale status as at 10 December 2026. New dates are announced every week and sell-outs change daily, so check the venue's page before you book.*
+*Dates and on-sale status as at 11 December 2026. New dates are announced every week and sell-outs change daily, so check the venue's page before you book.*
