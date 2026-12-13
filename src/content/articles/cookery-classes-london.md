@@ -134,3 +134,4 @@ If you would rather eat than cook, or want a drink class instead:
 * **Markets and street food:** [the best London markets](/articles/best-london-markets/) and [the best street food in London](/articles/best-street-food-london/).
 * **Walks that taste things:** [food tours in London](/articles/london-food-tours/).
 * **Make a bottle of gin instead:** [gin distillery tours in London](/articles/gin-distillery-tours-london/).
+* **Make something to keep:** [pottery classes in London](/articles/pottery-classes-london/).

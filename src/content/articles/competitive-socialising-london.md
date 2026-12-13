@@ -338,7 +338,7 @@ Bowling, **14 electronic pool tables**, karaoke and a dance floor.
 
 *Rowans on Stroud Green Road.*
 
-Bowling is **£8.60 a game per person Monday to Thursday daytime**, rising to £10.80 in the evening on Friday and Saturday, with the £1 shoe hire included. On top of that sits an **admission fee** — £1 during the day and on Sunday to Thursday evenings, **£5 after 7pm on Friday and Saturday**. Children aged 12 and under get 50p off the game rate.
+Bowling is **£9 a game per person before 6pm Monday to Friday**, rising to £11.50 on Friday and Saturday evenings, with the £1 shoe hire included (13 December 2026). On top of that sits an **admission fee** — £1 during the day and on Sunday to Thursday evenings, **£5 after 7pm on Friday and Saturday**. Children aged 12 and under get 50p off the game rate.
 
 **Age rules are strict.** Under-18s must leave by 10pm Sunday to Thursday and **by 7.30pm on Friday and Saturday**, and after 7pm on those two nights **only over-21s are admitted, with photo ID**. Under-12s are never admitted without an adult.
 
@@ -415,9 +415,12 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 ## Continue planning your London trip
 
 - ⚽ **[Sports Bars in London](/articles/best-sports-bars-london/)** — where to watch football, rugby and the NFL, and which bars take bookings
+- ⛳ **[Crazy golf in London](/articles/crazy-golf-london/)** — Puttshack, Swingers, Plonk and the outdoor courses, ranked by how many guides name them
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 👋 **[How to Meet People in London](/articles/meet-people-london/)** — run clubs, language exchanges and board-game nights for people on their own
 - 🎤 **[The Best Karaoke in London](/articles/best-karaoke-london/)** — private rooms, KTV and free pub nights, with room sizes and prices
+- 🎳 **[Bowling in London](/articles/bowling-london/)** — the alleys the lists agree on, with the price of a game and the evening age limits
+- 🏺 **[Pottery Classes in London](/articles/pottery-classes-london/)** — two-hour wheel tasters and painting nights for groups
 - 🎵 **[The Best Live Music Venues in London](/articles/best-live-music-venues-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
 - 🎬 **[London's Best Independent Cinemas](/articles/best-cinemas-london/)**

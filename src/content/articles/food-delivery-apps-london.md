@@ -163,6 +163,7 @@ Find your own fee in the app to pick your row; service-fee savings come on top. 
 ## Continue planning your London trip
 
 - 🌙 **[Late Night Eating in London](/articles/late-night-eating-london/)**: where to eat after midnight
+- 📱 **[Useful Apps for London](/articles/useful-apps-london/)**: transport, taxi, theatre and food apps, and which are free
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**: good food under £15 with no code or membership
 - 🍽️ **[Set Lunch and Pre-Theatre Menus](/articles/restaurant-deals-london/)**: the restaurant's own fixed price
 - 📱 **[Off-Peak Restaurant Apps](/articles/off-peak-restaurant-apps-london/)**: First Table, EatClub and the rest

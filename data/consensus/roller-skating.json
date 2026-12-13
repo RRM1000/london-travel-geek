@@ -1,0 +1,115 @@
+{
+  "cuisine": "roller-skating",
+  "note": "Places to roller skate in London: rinks, roller discos, lessons, group skates and parks, recorded 13 December 2026. Counted by venue or organisation. London x London's two roller pages (skating, roller discos) are one source. 'London Rollergirls' / 'London Roller Derby' are filed as London Roller Derby. Flipper's Roller Boogie Palace (White City) closed in October 2024 and is recorded but left off the ranking.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "No judged award for roller skating venues in London.",
+    "Londonist's roller skating guide returned 403; DesignMyNight's list rendered no content.",
+    "Time Out has a 2019 history feature, not a current list; not counted.",
+    "Reddit blocked here, so no tier E.",
+    "No TikTok pass; the video tier is YouTube only."
+  ],
+  "sources": [
+    {
+      "name": "London x London - Get your skates on / Wheely-fun roller discos",
+      "url": "https://www.londonxlondon.com/?p=28003",
+      "tier": "C",
+      "note": "Two pages from one publisher, merged. Skating page has 'Quick answers' with best-for picks. Roller-disco page (?p=36147) adds Play Tone.",
+      "names": ["Roller Nation", "King's Cross Roller Rink", "Skating Haven", "Roll Happy", "Isle of Skating", "London Roller Derby", "Zebra Skate", "Easy Saturday Skate", "Play Tone"],
+      "quotes": {
+        "Roller Nation": "117 Bruce Grove, N17 6UR. 'Closest thing London has to a proper American roller disco, and it's our favourite place to skate in the city.' Started in Vauxhall. Thursday to Sunday. Best for a night out.",
+        "King's Cross Roller Rink": "Lewis Cubitt Square; Christmas 2026 roller rink in place of ice, 26 November to 22 December; 45-minute sessions from 11am, 7pm adults only.",
+        "Skating Haven": "Newham Leisure Centre, E13 8SD. Sunday family discos 1-3pm, £13.50 with kit, lesson and booking fee. Best for kids.",
+        "Roll Happy": "Adult classes in Brixton, Camden, Holborn, Farringdon; six-week courses £100, social skates £10. Best for learning as an adult.",
+        "Isle of Skating": "Has taught 6,000+ people; course graduates get free entry to a Roller Nation party.",
+        "London Roller Derby": "UK's first roller derby league, formed April 2006.",
+        "Zebra Skate": "Holiday camps for 5-12s in Kensington Gardens and Clapham Common; private lessons from £80 an hour.",
+        "Easy Saturday Skate": "Pagoda, Battersea Park, Saturdays 10.30am, free. Best for free.",
+        "Play Tone": "Skating fitness classes and pop-up roller discos, Southwark and Bruce Grove."
+      }
+    },
+    {
+      "name": "Secret London - 15 Of The Best Roller Skating Spots In London",
+      "url": "https://secretldn.com/roller-skating-in-london/",
+      "tier": "C",
+      "note": "Dated 28 May 2024. Numbered by section (parks, meet-ups, rinks), not a ranking.",
+      "names": ["Battersea Park", "Greenwich Park", "Regent's Park", "Hyde Park", "Kensington Gardens", "St James's Park", "London Friday Night Skate", "Wheels & Wheelchairs", "London Skate", "BaySixty6", "LondonSkaters Speed Team", "Skating Haven", "Roller Nation", "Zebra Skate", "Isle of Skating"],
+      "quotes": {
+        "Battersea Park": "Circular road broad and flat, ideal for beginners.",
+        "Regent's Park": "The Broad Walk, wide and flat.",
+        "Hyde Park": "Long straight flat section of Serpentine Road; groups of skaters with music.",
+        "St James's Park": "Skate The Mall.",
+        "London Friday Night Skate": "Two-hour marshalled skate from Wellington Arch, Hyde Park Corner, shortly before 8pm; Sunday Stroll 2pm from Serpentine Road.",
+        "BaySixty6": "Skate park under the Westway; Roller Thursday last Thursday of the month; registration needed."
+      }
+    },
+    {
+      "name": "Day Out With The Kids - Best Places For Roller Skating In London",
+      "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london",
+      "tier": "C",
+      "note": "Published 24 March 2024, updated 11 April 2024. Family angle. Flipper's recorded but closed October 2024.",
+      "names": ["Battersea Park", "Greenwich Park", "Regent's Park", "Hyde Park", "Kensington Gardens", "Alexandra Palace Skatepark", "BaySixty6", "Church House Gardens Skatepark", "Cantelowes Skatepark", "Charlton Park Skatepark", "Gurnell Skatepark", "Roller Nation", "Flipper's Roller Boogie Palace", "Skating Haven", "Isle of Skating", "Sk8 City"],
+      "quotes": {
+        "Roller Nation": "Bruce Grove, Tottenham.",
+        "Skating Haven": "Roller disco for families.",
+        "Sk8 City": "Roller disco with live DJs; locations vary."
+      }
+    },
+    {
+      "name": "The London Mother - The Best London Roller Skating For The Whole Family",
+      "url": "https://www.thelondonmother.net/?p=9113",
+      "tier": "C",
+      "note": "Family blog. Flipper's recorded but closed October 2024.",
+      "names": ["Roller Nation", "London Friday Night Skate", "London Skate Centre", "Flipper's Roller Boogie Palace", "Zebra Skate", "London Skate Crew", "Sk8 City", "London Roller Derby", "Easy Saturday Skate", "Wheels & Wheelchairs"],
+      "quotes": {
+        "Roller Nation": "London's only purpose-built nightclub on wheels; Family Jam Saturday afternoons 12-5pm for ages 5-14.",
+        "London Friday Night Skate": "Free weekly marshalled street skates; Friday 8pm from Wellington Arch, Sunday Stroll 2pm Serpentine Road.",
+        "Sk8 City": "Byron Hall, Harrow: family sessions, half-term discos and 18+ nights.",
+        "Easy Saturday Skate": "Pagoda, Battersea Park, Saturdays 10.30am, free, two laps.",
+        "Wheels & Wheelchairs": "Saturdays in Battersea Park; skaters push wheelchair users three laps (five miles)."
+      }
+    },
+    {
+      "name": "Slick Willies - Roller Discos You Can Find in London",
+      "url": "https://www.slickwillies.co.uk/blogs/news/roller-discos-you-can-find-in-london",
+      "tier": "C",
+      "note": "Skate shop blog. Notes Flipper's has closed.",
+      "names": ["Roller Nation", "Roller Kings", "Skating Haven", "Sk8 City"],
+      "quotes": {
+        "Roller Nation": "The standout permanent venue, widely regarded as the home of roller disco in the city.",
+        "Skating Haven": "Newham Leisure Centre, family roller discos often on Sundays, ages 5+."
+      }
+    },
+    {
+      "name": "RollerSkillz - Roller Skating through LONDON!",
+      "url": "https://www.youtube.com/@RollerSkillz",
+      "tier": "D",
+      "note": "Skate coach's route vlog, 19 Feb 2023 (https://www.youtube.com/watch?v=Ft0mFPdebmQ). Chapters name the spots skated.",
+      "names": ["Battersea Park", "South Bank", "St James's Park", "Hyde Park"],
+      "quotes": {
+        "Battersea Park": "Chapter: Skating in Battersea Park.",
+        "Hyde Park": "Chapter: Hyde Park Corner to Hyde Park."
+      }
+    },
+    {
+      "name": "Mellow Moves - London Skate Nights: Roller Nation roller rink",
+      "url": "https://www.youtube.com/@mellow_moves",
+      "tier": "D",
+      "note": "London skate filmmaker and teacher; Roll On London night at Roller Nation, 17 Nov 2023 (https://www.youtube.com/watch?v=HnmNKF0feqg).",
+      "names": ["Roller Nation"],
+      "quotes": {
+        "Roller Nation": "Roll On London opening night at Roller Nation."
+      }
+    },
+    {
+      "name": "Megz - Rollernation for my birthday",
+      "url": "https://www.youtube.com/@megankwashi",
+      "tier": "D",
+      "note": "Personal vlog of a birthday night at Roller Nation (https://www.youtube.com/watch?v=GuSQnLN9KZs). Not gifted or hosted.",
+      "names": ["Roller Nation"],
+      "quotes": {
+        "Roller Nation": "Birthday night out with friends."
+      }
+    }
+  ]
+}

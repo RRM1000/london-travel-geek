@@ -1,0 +1,95 @@
+{
+  "cuisine": "bowling",
+  "note": "Ten-pin bowling alleys in London that the public can book, recorded 13 December 2026. Chains counted by BRAND, not branch (All Star Lanes, Hollywood Bowl, Tenpin). 'Bloomsbury Bowling Lanes', 'Bloomsbury Lanes' and 'The Kingpin Suite' (its private room) are one venue. 'Lewisham Lanes' at 11-29 Belmont Hill, SE13 now trades as Discobowl Lewisham at the same address; filed under Discobowl Lewisham. 'QUEENS Skate Dine Bowl' and 'Queens London' are one venue. Lists are unranked round-ups except Time Out (numbered 1-7, not stated as a ranking); no ranks recorded.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "No London-specific judged award; the one award is the BCM Bowling Center Architecture and Design Awards (Vintners Lanes, Best Interior, 2025).",
+    "No Reddit (tier E) - blocked here.",
+    "The Nudge's list is members-only; Culture Calling's body would not extract; That's Up and London Pass refused the fetch.",
+    "Strike, Wandsworth is named by three sources but its own site could not be read on 13 Dec 2026, so it is left off the page until its trading status and prices are confirmed."
+  ],
+  "sources": [
+    {
+      "name": "Time Out - London's best tenpin bowling alleys",
+      "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys",
+      "tier": "B",
+      "note": "Seven entries, numbered.",
+      "names": ["Bloomsbury Lanes", "Rowans Tenpin Bowl", "All Star Lanes", "Hollywood Bowl", "Discobowl Lewisham", "Queens Skate Dine Bowl", "Tenpin"],
+      "quotes": { "Discobowl Lewisham": "Listed as Lewisham Lanes." }
+    },
+    {
+      "name": "DesignMyNight - 7 Best Bowling Alleys In London",
+      "url": "https://www.designmynight.com/london/bowling-alleys-london",
+      "tier": "B",
+      "note": "Five Iron Golf entry is simulators, not an alley; not recorded.",
+      "names": ["Bloomsbury Lanes", "BrewDog Waterloo", "Strike", "Queens Skate Dine Bowl", "All Star Lanes", "Lane7"],
+      "quotes": { "Bloomsbury Lanes": "Listed as Bloomsbury Bowling Lanes & The Kingpin Suite.", "BrewDog Waterloo": "Duckpin bowling, six lanes." }
+    },
+    {
+      "name": "Country & Town House - The Best Bowling Alleys In London",
+      "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london",
+      "tier": "B",
+      "names": ["The Croc", "Courthouse Hotel bowling alley", "Bowl at The Westminster", "Bloomsbury Lanes", "Strike", "All Star Lanes", "Rowans Tenpin Bowl", "Queens Skate Dine Bowl", "Discobowl Lewisham"],
+      "quotes": { "Bloomsbury Lanes": "Listed twice: Bloomsbury Lanes and the Kingpin Suite.", "Discobowl Lewisham": "Listed as Lewisham Lanes." }
+    },
+    {
+      "name": "Secret London - 12 Bowling Alleys In London That Are Simply Striking",
+      "url": "https://secretldn.com/bowling-alleys-london/",
+      "tier": "B",
+      "note": "Numbered 1-12; four All Star Lanes branches as separate entries, counted once.",
+      "names": ["The Croc", "All Star Lanes", "Strike", "Bloomsbury Lanes", "Queens Skate Dine Bowl", "Rowans Tenpin Bowl", "Tenpin", "Discobowl Lewisham", "Hollywood Bowl"],
+      "quotes": { "Discobowl Lewisham": "Listed as Lewisham Lanes.", "Tenpin": "Tenpin Acton." }
+    },
+    {
+      "name": "London x London - 12 Brilliant Places to Go Bowling in London",
+      "url": "https://www.londonxlondon.com/bowling-in-london/",
+      "tier": "C",
+      "names": ["The Croc", "Bloomsbury Lanes", "Queens Skate Dine Bowl", "All Star Lanes", "Hollywood Bowl", "Discobowl Lewisham", "Tenpin", "Rowans Tenpin Bowl"],
+      "quotes": { "Hollywood Bowl": "The O2 and Finchley.", "Tenpin": "Croydon and Acton.", "Discobowl Lewisham": "Listed as Lewisham Lanes." }
+    },
+    {
+      "name": "BCM Bowling Center Architecture and Design Awards, 40th (2025), announced by Brunswick",
+      "url": "https://brunswickbowling.com/company/news/brunswick-celebrates-international-winners-of-the-2024-bcm-bowling-center-architecture-and-design-awards",
+      "tier": "A",
+      "note": "Awards presented by Bowling Center Management magazine; announcement dated 7 April 2025. Time Out reported it on 2 April 2025 as 'best in the world'.",
+      "names": ["Vintners Lanes"],
+      "quotes": { "Vintners Lanes": "Best Interior - Vintners Lanes (London, England)." }
+    },
+    {
+      "name": "Where is Patman (YouTube) - The best bowling alley in London?",
+      "url": "https://www.youtube.com/@whereispatman",
+      "tier": "D",
+      "note": "Video RzNhA9vUdLk, 29 August 2023. No disclosure.",
+      "names": ["All Star Lanes"],
+      "quotes": { "All Star Lanes": "Holborn; 'does get quite busy so book in advance'." }
+    },
+    {
+      "name": "Dani Trip Tips (YouTube) - Bowling @ All Star Lanes London",
+      "url": "https://www.youtube.com/@Danitriptips",
+      "tier": "D",
+      "note": "Video 1UdfKL18coM, 10 August 2023. No disclosure.",
+      "names": ["All Star Lanes"],
+      "quotes": { "All Star Lanes": "Holborn, with karaoke." }
+    },
+    {
+      "name": "Ali Food and Travel TV (YouTube) - Is this the best bowling experience in London?",
+      "url": "https://www.youtube.com/@AliTravelTv777",
+      "tier": "D",
+      "note": "Video ZY-WWLQdqgE. No disclosure.",
+      "names": ["Hollywood Bowl"],
+      "quotes": {}
+    },
+    {
+      "name": "RH Happy Family Vlogs (YouTube) - Ten pin bowling, Hollywood Bowl Dagenham",
+      "url": "https://www.youtube.com/@RHHappyFamilyVlogs",
+      "tier": "D",
+      "note": "Videos RlcBmbwWmsA (10 Nov 2025) and others; one channel. Family visit.",
+      "names": ["Hollywood Bowl"],
+      "quotes": { "Hollywood Bowl": "Dagenham, bowling with children." }
+    }
+  ],
+  "declined": [
+    { "name": "Big Review TV - QUEENS Skate Dine Bowl", "url": "https://www.youtube.com/watch?v=V-bfHNMgzgA", "why": "Description is the venue's own copy ('We are central London's only skating rink'): marketing, not an independent review." },
+    { "name": "Theme Parks And Attractions - Is this the best bowling alley in the UK?", "url": "https://www.youtube.com/watch?v=EYN_q_ltF9k", "why": "Tenpin Southampton, not London." }
+  ]
+}

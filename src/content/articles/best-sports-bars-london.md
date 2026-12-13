@@ -481,6 +481,7 @@ For tickets to the match itself rather than a screen, see our guides to [Premier
 - 🎾 **[Wimbledon Tickets](/articles/wimbledon-tickets-guide/)**
 - 🎯 **[Competitive Socialising in London](/articles/competitive-socialising-london/)** — darts, golf and games bars
 - 🍺 **[The Best Craft Beer Pubs in London](/articles/best-craft-beer-pubs-london/)**
+- 🍺 **[The Best Guinness in London](/articles/best-guinness-london/)** — Irish pubs with screens for the rugby, from Gibney's to the Faltering Fullback
 - 🍻 **[The Best Wetherspoons Pubs in London](/articles/best-wetherspoons-pubs-london/)**
 - 🏛️ **[The Most Beautiful Pubs in London](/articles/most-beautiful-pubs-london/)**
 - 🥧 **[The Best Gastropubs in London](/articles/best-gastropubs-london/)**

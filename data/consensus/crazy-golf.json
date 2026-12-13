@@ -1,0 +1,130 @@
+{
+  "cuisine": "crazy-golf",
+  "note": "Crazy golf and mini golf in London, recorded 13 December 2026. Counted by operator brand within London (Puttshack Bank and White City are one name; Plonk's sites are one; Putt in the Park's London parks are one), because readers choose the brand and the lists mix sites. Swingers is filed as Swingers West End: the City site closed on 22 March 2025, and the one video of the City site is recorded under 'Swingers City' and left off the ranking. Junkyard Golf Club no longer has a London course and is recorded but left off the ranking. Crazy Boules' blog (a rival activity bar) was read and not counted. TOPJAW's Swingers video was declined: hosted by an owner.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "No judged award for crazy golf venues in London.",
+    "Lamplit London and Visit London returned 403.",
+    "Reddit blocked here, so no tier E.",
+    "No TikTok pass; the video tier is YouTube only.",
+    "Swingers' site sits behind a bot check; Swingers facts on the page are the operator's as recorded for competitive-socialising-london on 1 September 2026.",
+    "Plonk's domain did not resolve on 13 Dec 2026; Plonk facts on the page come from the operator's own pages as quoted in search results. No Plonk price printed.",
+    "No operator page found for Lost Jungle, Crazy Putt Greenwich, Dragon Quest or Pop Golf; left off the page or listed without prices."
+  ],
+  "sources": [
+    {
+      "name": "London x London - 7 crazy golf courses in London worth booking",
+      "url": "https://www.londonxlondon.com/crazy-golf-london/",
+      "tier": "C",
+      "note": "28 November 2026, updated 1 December 2026. Says it played Swingers.",
+      "names": ["Swingers West End", "Puttshack", "Ted's Crazy Golf", "Plonk", "Dinosaur Safari Adventure Golf", "Putt in the Park", "Jurassic Encounter Adventure Golf"],
+      "quotes": {
+        "Swingers West End": "Two nine-hole courses (Helter Skelter and Big Wheel); from £12 a head; closed Mondays.",
+        "Puttshack": "Bank: sensor-tracked balls, under No 1 Poultry; £14 nine holes, Unlimited Golf £20.",
+        "Ted's Crazy Golf": "Opened October 2026 opposite the Hoxton Hotel; Bad Bones and Toy Bites courses.",
+        "Plonk": "Camden, Stables Market: underwater theme, whalebone half-pipe, two-metre octopus.",
+        "Putt in the Park": "Battersea: 12 holes, Go Ape overhead, wood-fired pizza, dogs welcome.",
+        "Jurassic Encounter Adventure Golf": "Open 7am to 10pm with no booking; second round half price."
+      }
+    },
+    {
+      "name": "Time Out - The best crazy golf in London",
+      "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer",
+      "tier": "B",
+      "note": "Dated 7 August 2025. Numbered 1 to 12.",
+      "names": ["Swingers West End", "Junkyard Golf Club", "Puttshack", "Plonk", "Pop Golf", "Putt in the Park", "Dragon Quest Adventure Golf", "Moby Golf", "Crazy Putt", "Lost Jungle", "Putt Club", "Jurassic Encounter Adventure Golf"],
+      "quotes": {
+        "Swingers West End": "Number 1.",
+        "Plonk": "Hackney; first popped up in Dalston's Efes in April 2015.",
+        "Crazy Putt": "Greenwich Peninsula: skyline views, floodlit."
+      }
+    },
+    {
+      "name": "DesignMyNight - Best Crazy Golf Courses In London",
+      "url": "https://www.designmynight.com/london/crazy-golf-london",
+      "tier": "B",
+      "note": "Last updated 18 November 2026. Six listings.",
+      "names": ["Puttshack", "Putt in the Park", "Shoreditch Balls", "Putt Putt & Karaoke", "Gravity Wandsworth"],
+      "quotes": {
+        "Puttshack": "Listed twice, Shepherd's Bush and Bank: electronic scoreboards, automatic scoring.",
+        "Shoreditch Balls": "Inside the London Apprentice, Old Street."
+      }
+    },
+    {
+      "name": "The Nudge - Crazy Golf In London, ranked",
+      "url": "https://thenudge.com/crazy-golf-in-london/",
+      "tier": "C",
+      "note": "Dated 20 September 2023. Ranked by venue; counted here by brand.",
+      "names": ["Swingers West End", "Junkyard Golf Club", "Puttshack", "Birdies", "Plonk", "Jurassic Encounter Adventure Golf", "Crazy Putt", "Jurassic Falls Adventure Golf", "Putt in the Park", "Lost Jungle", "Mr Mulligan's Dino Golf", "Broomfield Adventure Golf"],
+      "quotes": {
+        "Swingers West End": "#1.",
+        "Puttshack": "#4 and #5, White City and Bank.",
+        "Plonk": "Four sites: London Bridge, Camden, London Fields, Shoreditch."
+      }
+    },
+    {
+      "name": "Secret London - The coolest crazy golf courses in London",
+      "url": "https://secretldn.com/crazy-golf-london",
+      "tier": "C",
+      "note": "Dated 13 August 2025.",
+      "names": ["Plonk", "Swingers West End", "Puttshack", "Junkyard Golf Club", "Pop Golf", "Putt in the Park", "Birdies", "Dragon Quest Adventure Golf", "Dinosaur Escape", "Minigolf by Craig & Karl", "Mr Mulligan's Dino Golf"],
+      "quotes": {
+        "Plonk": "Number 1: Hackney and Borough Market.",
+        "Putt in the Park": "Various London locations."
+      }
+    },
+    {
+      "name": "Yeahzy - Crazy golf in London",
+      "url": "https://yeahzy.com/london/crazy-golf",
+      "tier": "C",
+      "note": "'Checked October 2026'. Four spots.",
+      "names": ["Swingers West End", "Puttshack", "Netil360"],
+      "quotes": {
+        "Swingers West End": "£15.",
+        "Puttshack": "Bank £16, White City £18."
+      }
+    },
+    {
+      "name": "What the Redhead said - Where to play Crazy Golf in London 2026",
+      "url": "https://whattheredheadsaid.com/crazy-golf-london/",
+      "tier": "C",
+      "note": "Family travel blog, 22 April 2026, updated 11 August 2026. Lists Swingers City, which had closed in March 2025; filed under Swingers West End, which it also lists.",
+      "names": ["Plonk", "Junkyard Golf Club", "Putt Club", "Crazy Putt", "Puttshack", "Shoreditch Balls", "Swingers West End", "Putt Crazy", "Birdies", "Putt in the Park", "Broomfield Adventure Golf", "Wimbledon Park Mini Golf", "Mr Mulligan's Dino Golf"],
+      "quotes": {
+        "Plonk": "Borough Market and Hackney (Arch 407 Mentmore Terrace).",
+        "Putt in the Park": "Wandsworth, Battersea, Acton, Gunnersbury."
+      }
+    },
+    {
+      "name": "Slothy Vlogs - Puttshack Bank and Plonk Borough Market",
+      "url": "https://www.youtube.com/@SlothyVlogs",
+      "tier": "D",
+      "note": "Mini golf vlogger with a dedicated playlist. Puttshack Bank, 8 Aug 2023 (https://www.youtube.com/watch?v=h2GwnxE_JeU); Plonk Borough Market, 12 Aug 2023 (https://www.youtube.com/watch?v=QBNPsp4C9tk). Not gifted or hosted.",
+      "names": ["Puttshack", "Plonk"],
+      "quotes": {
+        "Puttshack": "Score kept digitally, shown on a screen and emailed after.",
+        "Plonk": "Graffiti theme, clever hole design; highly recommend."
+      }
+    },
+    {
+      "name": "Theme Park Family Worldwide - Puttshack White City",
+      "url": "https://www.youtube.com/@Coast2Coaster",
+      "tier": "D",
+      "note": "Attractions channel. Puttshack Westfield White City, 24 Nov 2024 (https://www.youtube.com/watch?v=v2vtNz4hAWs); also Swingers City, Feb 2020 (closed site). Not gifted or hosted.",
+      "names": ["Puttshack", "Swingers City"],
+      "quotes": {
+        "Puttshack": "Indoor golf in a funky, festive environment."
+      }
+    },
+    {
+      "name": "Very Random Channel - The Lost Jungle Mini Golf",
+      "url": "https://www.youtube.com/@Veryrandomchannel10",
+      "tier": "D",
+      "note": "26 Jul 2025 (https://www.youtube.com/watch?v=2-h2r_VVCkA). Not gifted or hosted.",
+      "names": ["Lost Jungle"],
+      "quotes": {
+        "Lost Jungle": "36-hole course with the option of 18; footgolf; near Stanmore station."
+      }
+    }
+  ]
+}

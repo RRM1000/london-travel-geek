@@ -1,0 +1,103 @@
+{
+  "cuisine": "trampoline-parks",
+  "note": "Indoor trampoline parks in Greater London that the public can book, recorded 13 December 2026. Chains counted by BRAND, not branch (Flip Out, Oxygen). 'Oxygen Freejumping', 'Oxygen Activeplay' and 'Oxygen-Free Jumping at the O2' are one brand (the operator now trades as Oxygen Activeplay). 'Flip Out London' (Stratford/E6), 'Flipout, Brent Cross' and 'Flip Out Croydon' are one brand. 'Better Extreme Trampoline Park, Barking' is the trampoline park at Barking Sporthouse and Gym, Mayesbrook Park, RM8 2JR. Lists are unranked round-ups; Secret London and Day Out in England number their entries but do not state a ranking, so no ranks recorded. Mumsnet's list is UK-wide: only parks it locates in London are recorded (Gravity Wandsworth, Flip Out, Jump Giants Heathrow, Oxygen, Jump In Enfield). Day Out With The Kids also lists Jump In Camberley and AirHop Guildford, outside London: not recorded.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "No judged award for trampoline parks in London.",
+    "No Reddit (tier E) - blocked here.",
+    "Winterville's 'London's 7 Best Trampoline Parks' (winterville.co.uk, Dec 2022) declined: its seventh entry, Air Raid, is in London, Kentucky.",
+    "Culture Whisper's list timed out on 13 Dec 2026 and was not counted."
+  ],
+  "sources": [
+    {
+      "name": "Day Out With The Kids - Best Trampoline Parks In London",
+      "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/best-trampoline-parks-in-london",
+      "tier": "C",
+      "note": "Eight entries; Flip Out Brent Cross and Flip Out Croydon counted once. Jump In Camberley and AirHop Guildford are outside London and not recorded.",
+      "names": ["Oxygen", "Flip Out", "Jump Giants West London", "Better Extreme Trampoline Park Barking", "AirJump Trampoline Park"],
+      "quotes": {
+        "Oxygen": "Listed as Oxygen Freejumping, Acton.",
+        "Flip Out": "Brent Cross and Croydon, two entries; Croydon for its SEN sessions.",
+        "Jump Giants West London": "Listed as Jump Giants Trampoline Park, Slough.",
+        "AirJump Trampoline Park": "Listed as AirJump Trampoline Park, Kent."
+      }
+    },
+    {
+      "name": "Secret London - The Best Trampoline Parks In London For A Flippin' Good Time",
+      "url": "https://secretldn.com/trampoline-park-in-london/",
+      "tier": "B",
+      "note": "Numbered 1-6, not stated as a ranking.",
+      "names": ["Flip Out", "Oxygen", "Jump Giants West London", "AirJump Trampoline Park", "Waltham Forest Feel Good Centre", "Sutton Sports Village Trampoline and Play Park"],
+      "quotes": {
+        "Oxygen": "Listed as Oxygen Activeplay; 'the first trampoline park in London' (Acton, 2015).",
+        "AirJump Trampoline Park": "'technically just outside of London' - 5A Lagoon Road, Orpington, BR5 3QX."
+      }
+    },
+    {
+      "name": "Hoop - Top 5 places to go trampolining in London",
+      "url": "https://hoop.co.uk/articles/adventure/top-5-places-to-go-trampolining-in-london/",
+      "tier": "C",
+      "names": ["Oxygen", "Jump London", "Flip Out", "ZAPspace", "Sobell Leisure Centre"],
+      "quotes": {
+        "Oxygen": "Listed as Oxygen-Free Jumping at the O2; 'Little O's' under-fives sessions.",
+        "Flip Out": "Brent Cross; dedicated area for under-fives.",
+        "ZAPspace": "Stratford."
+      }
+    },
+    {
+      "name": "Day Out in England - 5 of the Best Trampoline Parks in London",
+      "url": "https://dayoutinengland.com/?p=11485",
+      "tier": "C",
+      "note": "Numbered 1-5, not stated as a ranking.",
+      "names": ["Flip Out", "Oxygen", "Jump Giants West London", "Better Extreme Trampoline Park Barking", "AirJump Trampoline Park"],
+      "quotes": {
+        "Flip Out": "Listed as Flip Out London Trampoline Park, 'near Stratford'.",
+        "Oxygen": "Listed as Oxygen Freejumping, Acton; also Croydon and the O2."
+      }
+    },
+    {
+      "name": "Mumsnet - Best trampoline parks in the UK",
+      "url": "https://www.mumsnet.com/articles/best-trampoline-parks",
+      "tier": "B",
+      "note": "UK-wide list, numbered 1-6. Scoped to London: Gravity (Wandsworth), Flip Out (Brent Cross, Croydon, E6), Jump Giants (Heathrow), Oxygen (Acton, Croydon, O2), Jump In (Enfield). Air Hop (Bristol, Guildford) not recorded.",
+      "names": ["Gravity Wandsworth", "Flip Out", "Jump Giants West London", "Oxygen", "Jump In Enfield"],
+      "quotes": {
+        "Gravity Wandsworth": "Wandsworth among 16 UK locations.",
+        "Jump Giants West London": "Listed among locations as Heathrow.",
+        "Oxygen": "Listed as Oxygen Freejumping."
+      }
+    },
+    {
+      "name": "Shesays Hesays Theysay (YouTube) - Oxygen FreeJumping Trampoline Park at the O2",
+      "url": "https://www.youtube.com/@shesayshesaystheysay6877",
+      "tier": "D",
+      "note": "Video sy7u4MsJTHs, 3 September 2022. A birthday visit; no disclosure.",
+      "names": ["Oxygen"],
+      "quotes": { "Oxygen": "The O2 park, filmed for a child's birthday treat." }
+    },
+    {
+      "name": "SandyMakesSense (YouTube) - Insane trampoline park in London! Vlog",
+      "url": "https://www.youtube.com/@SandyMakesSense",
+      "tier": "D",
+      "note": "Video z4Khlne9Xug, 2 November 2017. No disclosure.",
+      "names": ["ZAPspace"],
+      "quotes": { "ZAPspace": "'A crazy indoor trampoline park in London just opened' (2017)." }
+    },
+    {
+      "name": "IBAAD & Family (YouTube) - Visit To Flip Out Trampoline Park Brent Cross London UK",
+      "url": "https://www.youtube.com/@IBAAD.FAMILY",
+      "tier": "D",
+      "note": "Video vu_6o3Zt7vI, 11 April 2025. No disclosure.",
+      "names": ["Flip Out"],
+      "quotes": { "Flip Out": "Brent Cross." }
+    },
+    {
+      "name": "Anaya Vlogs UK (YouTube) - Flip Out Trampoline Park London 2023",
+      "url": "https://www.youtube.com/@AnayaVlogsUK",
+      "tier": "D",
+      "note": "Video py6d9zxJKtE, 17 January 2023. No disclosure.",
+      "names": ["Flip Out"],
+      "quotes": { "Flip Out": "East Ham (#FlipOuteastham)." }
+    }
+  ]
+}

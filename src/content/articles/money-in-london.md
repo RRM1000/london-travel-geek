@@ -185,6 +185,8 @@ Restaurant discount schemes and set menus lower the bill before a tip is calcula
 ## Continue planning your London trip
 
 - 🛡️ **[Is London Safe?](/articles/is-london-safe/)** — crime data, common scams, and who to call
+- 🧳 **[What to Pack for London](/articles/what-to-pack-for-london/)** — clothes by season, the UK plug, cards and what to leave at home
+- 🕰️ **[What's Open on Sundays and Bank Holidays](/articles/whats-open-sunday-bank-holidays-london/)** — Sunday trading hours and the 2027 bank holidays
 - 💳 **[Oyster Card Guide](/articles/oyster-card-guide-london/)** — Oyster against contactless, and the card clash mistake that costs you twice
 - 🚌 **[London Transport Costs and Fares](/articles/london-public-transport-costs-and-fares/)** — what pay-as-you-go actually costs, zone by zone
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** — where the money really goes, and what's free

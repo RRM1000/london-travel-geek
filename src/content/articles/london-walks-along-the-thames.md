@@ -138,7 +138,7 @@ Best done on a spring morning when the crews are out. On Boat Race day itself th
 
 *About 2 miles · 45 minutes · Charlton to Woolwich*
 
-The **Thames Barrier** is the end of the Thames Path's London section — ten steel gates across 520 metres of river, each as tall as a five-storey building, and the Information Centre on the south bank explains what happens when they close.
+The **Thames Barrier** is the end of the Thames Path's London section — ten steel gates across 520 metres of river, each as tall as a five-storey building, and the Information Centre on the south bank explains what happens when they close. Our [Thames Barrier guide](/articles/thames-barrier-guide/) has its opening days and the test closures.
 
 Walk east from there to the **Woolwich Ferry**, which is free, takes vehicles and foot passengers, and has crossed the river on that spot since 1889.
 
@@ -172,6 +172,7 @@ Walk east from there to the **Woolwich Ferry**, which is free, takes vehicles an
 - 🛶 **[Best Canal Walks in London](/articles/best-canal-walks-london/)**
 - 🚇 **[Canary Wharf to Greenwich Under the River](/articles/canary-wharf-greenwich-walk/)**
 - 🥾 **[The Hampstead Heath to Primrose Hill Walk](/articles/hampstead-heath-primrose-hill-walk/)**
+- 🏺 **[Mudlarking in London](/articles/mudlarking-london/)** — permits, tides and guided walks on the foreshore below these routes
 - 🎪 **[Free Things to Do in London](/articles/free-things-to-do-london/)**
 - 👀 **[The Best Views in London](/articles/best-views-london/)**
 - 🍺 **[Historic Pubs and Dining Rooms in London](/articles/historic-pubs-dining-rooms-london/)**

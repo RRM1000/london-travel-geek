@@ -95,7 +95,7 @@ Notting Hill has its own share of the commemorative plaques marking where notabl
 5. **Holland Park and the Kyoto Garden** — Fifteen minutes south. The Japanese garden has koi ponds, a waterfall and resident peacocks.
 6. **Notting Hill Bookshop** — The Blenheim Crescent shop that inspired the film, and a working bookshop.
 7. **Golborne Road** — The far northern end, past the flea market. Portuguese cafes, Moroccan grocers and far fewer visitors.
-8. **Notting Hill Carnival** — A street carnival over the August bank holiday weekend, led by London's Caribbean communities since 1966, with sound systems, mas bands and steel pan through the streets of W11. Shops board up and stations near the route go exit-only or close entirely.
+8. **Notting Hill Carnival** — A street carnival over the August bank holiday weekend, led by London's Caribbean communities since 1966, with sound systems, mas bands and steel pan through the streets of W11. Shops board up and stations near the route go exit-only or close entirely. Our [Notting Hill Carnival guide](/articles/notting-hill-carnival/) has the 2027 dates, the route and the station closures.
 
 ![A decorated Georgian townhouse hung with Caribbean flags and balloons on the Notting Hill Carnival route, with a crowd gathered outside](../../assets/articles/notting-hill-area-guide/notting-hill-carnival.jpg)
 

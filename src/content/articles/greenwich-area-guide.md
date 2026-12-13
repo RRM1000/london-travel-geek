@@ -275,3 +275,5 @@ Our full route into this area from the north: **eleven numbered stops** over abo
 - **Canary Wharf** — Across the river, ten minutes from Cutty Sark on the DLR, with the Elizabeth line to Liverpool Street in seven.
 
 **[Where to stay in Greenwich →](/articles/where-to-stay-greenwich/)** compares the hotels in each part, which station each is nearest, and the night buses home once the DLR has stopped.
+
+**Further east:** the [Thames Barrier](/articles/thames-barrier-guide/) is about an hour's walk along the Thames Path from Greenwich, with Thames Barrier Park on the far bank.

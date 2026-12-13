@@ -1,0 +1,22 @@
+{
+  "topic": "trampoline-parks",
+  "article": "src/content/articles/trampoline-parks-london.md",
+  "headTerm": "Trampoline parks",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 9 sources (5 written, 4 YouTube), 12 parks named, 6 on 2+. Prices, age rules, sock rules and booking read from each operator's own site on 13 December 2026.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Activity topic, not food: no deal table. Chains counted by brand (Flip Out, Oxygen), London branches carried as detail. Mumsnet's UK list scoped to its London locations.",
+  "awardBodies": [],
+  "theCountingProblem": "Oxygen Freejumping now trades as Oxygen Activeplay; one brand across Acton, Croydon and the O2. Flip Out counts once across Brent Cross, Canary Wharf, Croydon, Hounslow and East Ham (E6). Day Out in England's 'Flip Out London, near Stratford' is filed under Flip Out.",
+  "knownGaps": [
+    "No judged award for trampoline parks in London.",
+    "No Reddit (tier E) - blocked here.",
+    "Winterville's list declined: its 'London' Air Raid park is in London, Kentucky.",
+    "Culture Whisper's list timed out and was not counted.",
+    "Jump Giants West London (Colnbrook, near Heathrow; 4 sources) is no longer among Jump Giants' parks (Loughborough and Newcastle only) and its West London page is gone. Page says it has closed. Question for Rob: confirm.",
+    "Better Extreme Barking (2 sources): Better says it has 'said goodbye to the trampoline park' at Barking Sporthouse and Gym, replaced by a Multi-Zone Activity Area. Page says it has closed.",
+    "AirJump, Orpington (3 sources): its own site returned an error page on 13 Dec 2026, so no operator facts; left off the page. Question for Rob: still trading?",
+    "ZAPspace, Stratford (2 sources): its domain shows a 'coming soon' holding page; left off the page. Question for Rob: closed?",
+    "Jump London (1 source, Hoop) and Jump In / AirHop Enfield (1 source, Mumsnet): operator sites not readable on 13 Dec 2026; left off the page.",
+    "Gravity Wandsworth (1 source, Mumsnet) is now Gravity MAX, an arcade and karting venue with no trampolines listed; left off the page.",
+    "Better (Sutton, Waltham Forest) and Oxygen publish per-session prices only inside their booking systems or not by sock; Better's jump prices are not on its pages."
+  ]
+}

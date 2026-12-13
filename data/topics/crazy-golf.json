@@ -1,0 +1,18 @@
+{
+  "topic": "crazy-golf",
+  "article": "src/content/articles/crazy-golf-london.md",
+  "headTerm": "Crazy golf",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 10 sources (7 written, 3 YouTube).",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Activity topic: indoor bar courses and outdoor adventure golf counted together, by operator brand within London.",
+  "awardBodies": [],
+  "theCountingProblem": "Count the brand, not the site: Puttshack Bank and White City are one; Plonk's Camden, Hackney, Borough Market and Shoreditch are one; Putt in the Park's London parks are one. Swingers City (closed 22 March 2025) is kept apart from Swingers West End. Junkyard Golf Club London has gone and is left off the ranking.",
+  "knownGaps": [
+    "No judged award.",
+    "Lamplit London and Visit London 403.",
+    "No Reddit (tier E) - blocked here.",
+    "No TikTok pass.",
+    "Swingers' site is behind a bot check: facts reused from the competitive-socialising operator check of 1 Sep 2026.",
+    "Plonk's domain did not resolve on 13 Dec 2026: no Plonk price on the page.",
+    "No operator page for Lost Jungle, Crazy Putt Greenwich, Dragon Quest Croydon or Pop Golf Wembley; Crazy Putt (3 sources) left off until checked."
+  ]
+}

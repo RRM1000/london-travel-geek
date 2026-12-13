@@ -1,0 +1,16 @@
+{
+  "topic": "guinness",
+  "article": "src/content/articles/best-guinness-london.md",
+  "headTerm": "Guinness",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 11 sources (8 written, 3 YouTube). Trading from the places table.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Pubs named for their pint of Guinness, not Irish pubs in general.",
+  "awardBodies": ["Guinness Harp Guide (brand-run, first edition December 2025, tiered B)"],
+  "theCountingProblem": "Two Coach & Horses: 42 Wellington Street, Covent Garden and 29 Greek Street, Soho; keep apart. The Harp Guide names a Coach & Horses with no branch: leave it unresolved. Mc & Sons is one brand with two pubs (Union Street SE1 and Vauxhall). Gibney's is the bar under Daffodil Mulligan on City Road. Pubs named only for Murphy's or Beamish are not recorded.",
+  "knownGaps": [
+    "No Reddit (tier E) - blocked here.",
+    "thatsup.co.uk's Guinness guide returned 403.",
+    "@shitlondonguinness on Instagram is only read second-hand, through the Standard and Independent.",
+    "The Harp Guide's Coach & Horses branch is not stated by Guinness.",
+    "No TikTok pass; the video tier is YouTube only."
+  ]
+}

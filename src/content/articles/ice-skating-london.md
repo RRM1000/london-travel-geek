@@ -227,6 +227,7 @@ The outdoor rinks all close in early January. From then until November, skate in
 ## Related guides
 
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)**: the markets, light trails, grottos and what has stopped running
+- 🏛️ **[Somerset House guide](/articles/somerset-house-guide/)**: what's free there, the Courtauld Gallery and the River Terrace
 - 🛍️ **[Christmas markets in London](/articles/christmas-markets-london/)**: dates, prices and restrictions at each market
 - 🎡 **[Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/)**: every price, gate and quiet time
 - ✨ **[Christmas lights walk](/articles/christmas-lights-walk-london/)**: Oxford Street to Trafalgar Square in ten stops
@@ -236,4 +237,5 @@ The outdoor rinks all close in early January. From then until November, skate in
 - 🚶 **[Christmas walk](/articles/christmas-walk-london/)**: London Bridge to Covent Garden in ten stops
 - 🍺 **[Christmas pubs](/articles/christmas-pubs-london/)**: the decorated ones, the fireside ones and when to go
 - 🎭 **[Christmas shows and pantomimes](/articles/christmas-shows-london/)**: every panto, Nutcracker and festive show
+- 🛼 **[Roller skating in London](/articles/roller-skating-london/)**: Roller Nation's roller disco, park skates and lessons, all year
 - 🎟️ **[Unique experiences in London](/articles/unique-experiences-london/)**: other things to book, from a cable car to a tunnel slide

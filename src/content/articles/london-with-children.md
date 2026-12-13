@@ -329,6 +329,8 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 
 - 👪 **[Best family-friendly restaurants in London](/articles/best-family-restaurants-london/)**: where to eat with children, with each kids' menu and price
 - 🏰 **[Disney in London](/articles/disney-london/)**
+- 🎳 **[Bowling in London](/articles/bowling-london/)**: which alleys have ramps and bumpers, and when under-18s must leave
+- 🤸 **[Trampoline parks in London](/articles/trampoline-parks-london/)**: Flip Out and Oxygen prices, grip-sock rules and when a grown-up must jump too
 - 🏨 **[Apartment hotels in London](/articles/aparthotels-london/#family-apartments-with-two-or-more-bedrooms)** — the two- and three-bedroom family apartments with a kitchen, cots and a washer-dryer
 - 🎒 **[February Half Term in London](/articles/february-half-term-london/)** — 15 to 19 February 2027: the Imagine festival, what to book and the Tube strike day
 - 🗺️ **[Best Areas to Visit in London](/articles/best-areas-to-visit-london/)** — the neighbourhoods compared by what each is best for and the best day to go

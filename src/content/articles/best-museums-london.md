@@ -210,7 +210,7 @@ The architect's own house, **preserved by Act of Parliament exactly as he left i
 
 The Picture Room is the trick everyone remembers: hinged walls that open outwards to reveal more paintings behind the paintings, including Hogarth's *A Rake's Progress*.
 
-Rooms are narrow and numbers are capped, so **entry is sometimes timed and there can be a queue on Lincoln's Inn Fields** — go on a weekday morning, and allow an hour.
+Rooms are narrow and numbers are capped, and you can't book, so **there can be a queue on Lincoln's Inn Fields** — go on a weekday morning, and allow an hour. Our [Sir John Soane's Museum guide](/articles/sir-john-soanes-museum-guide/) has the panel-opening times, the free tours and the candlelit Lates.
 
 ### Wellcome Collection, Bloomsbury
 

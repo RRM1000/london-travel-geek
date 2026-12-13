@@ -363,6 +363,8 @@ Your home SIM keeps receiving calls and bank security texts while all your data 
 * [Oyster Card Guide for Visitors](/articles/oyster-card-guide-london/)
 * [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
 * [Healthcare in London for Visitors](/articles/healthcare-for-visitors-london/)
+* [Useful Apps for London](/articles/useful-apps-london/) – Transport, taxis, food and theatre apps, and whether each is free
+* [What to Pack for London](/articles/what-to-pack-for-london/) – Clothes by season, the UK plug and paying for the Tube
 
 ---
 

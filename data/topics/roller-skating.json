@@ -1,0 +1,16 @@
+{
+  "topic": "roller-skating",
+  "article": "src/content/articles/roller-skating-london.md",
+  "headTerm": "Roller skating",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 8 sources (5 written, 3 YouTube), 30 places, 16 open on 2+.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Activity topic: rinks, roller discos, lessons, group skates and parks counted together.",
+  "awardBodies": [],
+  "theCountingProblem": "Count the venue or organisation. London x London has two roller pages; one source. London Rollergirls = London Roller Derby. Easy Saturday Skate and Wheels & Wheelchairs are separate from Battersea Park itself.",
+  "knownGaps": [
+    "No judged award.",
+    "Londonist 403; DesignMyNight list rendered empty.",
+    "No Reddit (tier E) - blocked here.",
+    "No TikTok pass.",
+    "Skating Haven and Sk8 City operator sites did not load; Skating Haven facts on the page come from London x London (Dec 2026), Sk8 City has no entry."
+  ]
+}

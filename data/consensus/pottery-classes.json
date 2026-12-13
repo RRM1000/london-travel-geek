@@ -1,0 +1,111 @@
+{
+  "cuisine": "pottery-classes",
+  "note": "Pottery and ceramics studios in London that teach the public: wheel-throwing tasters, hand-building, courses and pottery painting, recorded 13 December 2026. Studios are counted by BRAND, not branch (Turning Earth, SkandiHus, The Kiln Rooms). 'The Kiln Room' (London x London) is The Kiln Rooms. 'Ceramics Sculpture Studio' and 'Ceramic Sculpture Studio' are one studio. 'Claytime Pottery Place', 'Claytime' and 'Clay Time' are the same Highbury CIC (@claytimecic, 168 Blackstock Road). 'Social Pottery Painting' (SheerLuxe) is filed under Social Pottery London. Lists are 'best for' round-ups, not rankings; no ranks recorded.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "No judged award exists for pottery classes.",
+    "Video tier is thin: London vlogs film pottery classes but rarely name the studio; only one channel named one.",
+    "No Reddit (tier E) - blocked here.",
+    "London x London's list (2023) follows Candace Abroad's order closely; both counted as separate domains."
+  ],
+  "sources": [
+    {
+      "name": "Time Out - The best pottery classes in London",
+      "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+      "tier": "B",
+      "note": "Eight 'best for' entries, numbered but not ranked.",
+      "names": ["SkandiHus", "Turning Earth", "The Kiln Rooms", "Kana London", "Crown Works Pottery", "Ceramics Studio Co-op", "Hackney City Farm", "Clay Time"],
+      "quotes": {
+        "SkandiHus": "Best for getting inspiration. Danish ceramicist Stine Dulong's studios, two in Hackney and one in Walthamstow; taster first, or six, eight or 12-week courses.",
+        "Turning Earth": "Best for stepping it up a gear. Hoxton, Highgate and Leyton; classes plus an open-access members' studio.",
+        "The Kiln Rooms": "Best for a beginner's guide. Four-and-a-half-hour taster sessions and five or 12-week beginners' courses.",
+        "Kana London": "Best for building technique. Classes of 3-5 people with Ana Kerin; five-week hand-building course.",
+        "Crown Works Pottery": "Best for mastering the wheel. Weekend intensive throwing courses in Bethnal Green.",
+        "Ceramics Studio Co-op": "Best for ethical learning. Deptford cooperative; 12-week courses and one-off workshops.",
+        "Hackney City Farm": "Best for family-friendly classes. Drop-in pottery several evenings a week, kids' workshops at weekends.",
+        "Clay Time": "Best for an artistic approach. Not-for-profit community studio; painting drop-ins, two-hour wheel tasters to full-day courses."
+      }
+    },
+    {
+      "name": "SheerLuxe - The Best Pottery & Ceramics Classes In London",
+      "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london",
+      "tier": "B",
+      "names": ["Ceramics Sculpture Studio", "SkandiHus", "Turning Earth", "The Kiln Rooms", "Clay Time", "Kana London", "Melisa Dora", "Ceramics Studio Co-op", "Crown Works Pottery", "Clover Lee", "Jess Jos", "Social Pottery London"],
+      "quotes": {
+        "Clay Time": "Best for those keen to get little ones involved. Non-profit; two-hour sessions. 168 Blackstock Road, Highbury.",
+        "Social Pottery London": "Listed as 'Social Pottery Painting'."
+      }
+    },
+    {
+      "name": "Country & Town House - The Best Pottery Classes In London",
+      "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+      "tier": "B",
+      "names": ["Studio Pottery London", "Pottery Café", "Social Pottery London", "The Kiln Rooms", "Crown Works Pottery", "Clay Time", "M.Y.O"],
+      "quotes": {
+        "Studio Pottery London": "Best for artists.",
+        "Pottery Café": "Best for taking kids (or beginners). Fulham and Battersea; decorating only.",
+        "Social Pottery London": "Best for wholesome friend dates.",
+        "The Kiln Rooms": "Best for meditative painting.",
+        "Crown Works Pottery": "Best for experienced potters.",
+        "Clay Time": "Best for one-offs. 'A very no frills, get straight into it kind of space.'",
+        "M.Y.O": "Best for chilled vibes. Make Your Own, creative classes."
+      }
+    },
+    {
+      "name": "Livingetc - The best London pottery courses",
+      "url": "https://www.livingetc.com/features/best-london-pottery-courses",
+      "tier": "B",
+      "note": "Published 24 October 2024.",
+      "names": ["Crown Works Pottery", "County Hall Pottery", "Pottery Studio LDN", "Mud Gang Pottery Studio", "Izzy Letty", "Earthworks Ceramics Studios", "SkandiHus", "Kana London"],
+      "quotes": {}
+    },
+    {
+      "name": "The Nudge - The best pottery classes in London",
+      "url": "https://thenudge.com/the-best-pottery-classes-in-london/",
+      "tier": "B",
+      "note": "Dated 4 July 2024. Grouped by throwing, hand-building and open access.",
+      "names": ["Jess Jos", "Stoneware Studios", "Crown Works Pottery", "The Kiln Rooms", "Columbia Road Clay", "Clover Lee", "Clapham Pottery", "SkandiHus", "Turning Earth", "Ceramics Studio Co-op", "Parade Mews Pottery"],
+      "quotes": {
+        "Clapham Pottery": "Best pottery classes for hand building.",
+        "Turning Earth": "Best open-access studio; Highgate, Tottenham, Hoxton, Leyton."
+      }
+    },
+    {
+      "name": "Secret London - 10 of the best pottery classes in London",
+      "url": "https://secretldn.com/pottery-classes-in-london/",
+      "tier": "B",
+      "names": ["Meiro Ceramics", "SkandiHus", "Social Pottery London", "Freya's Clay Club", "Turning Earth", "Ceramics Sculpture Studio", "Crown Works Pottery", "Jess Jos", "The Kiln Rooms", "Studio Pottery London"],
+      "quotes": {}
+    },
+    {
+      "name": "Candace Abroad - The 15 best pottery classes in London",
+      "url": "https://candaceabroad.com/best-pottery-classes-in-london/",
+      "tier": "C",
+      "note": "Independent London blogger; updated September 2026. Numbered 1-15.",
+      "names": ["Social Pottery London", "Crown Works Pottery", "The Kiln Rooms", "Turning Earth", "SkandiHus", "Jess Jos", "Freya's Clay Club", "Ceramics Studio Co-op", "Kana London", "Clay Time", "Cernamic", "Ceramics Sculpture Studio", "Art Play", "Columbia Road Clay", "Studio Pottery London"],
+      "quotes": {
+        "Clay Time": "Listed as Claytime Pottery Place, 168 Blackstock Road, N5 1HA, plus Highgate."
+      }
+    },
+    {
+      "name": "London x London - Get creative at the best pottery classes in London",
+      "url": "https://www.londonxlondon.com/pottery-classes-london/",
+      "tier": "C",
+      "note": "Dated 8 April 2023, updated 5 June 2023.",
+      "names": ["Social Pottery London", "Crown Works Pottery", "The Kiln Rooms", "Turning Earth", "SkandiHus", "Jess Jos", "Freya's Clay Club", "Ceramics Studio Co-op", "Studio Pottery London", "Clay Time", "Stuff and Fings", "Columbia Road Clay"],
+      "quotes": {
+        "The Kiln Rooms": "Listed as 'The Kiln Room'.",
+        "Clay Time": "Listed as Claytime Pottery Place, Highbury; child-friendly sessions, adult one-day throwing courses."
+      }
+    },
+    {
+      "name": "Alice Heather (YouTube) - surprise pottery class, London vlog",
+      "url": "https://www.youtube.com/@alicevheather",
+      "tier": "D",
+      "note": "Video TIL4lOdHF7o, 13 October 2024. Birthday surprise pottery class; studio named in the description.",
+      "names": ["Social Pottery London"],
+      "quotes": { "Social Pottery London": "'Social Pottery, Camden' linked in the description." }
+    }
+  ],
+  "declined": []
+}

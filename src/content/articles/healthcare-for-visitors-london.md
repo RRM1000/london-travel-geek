@@ -151,6 +151,7 @@ For a same-day appointment without going through 111, or care outside NHS hours,
 ## Continue planning your London trip
 
 - 🛂 **[The UK ETA Guide](/articles/uk-eta-guide/)** — the entry permit to sort before you fly, not after you land
+- 🧳 **[What to Pack for London](/articles/what-to-pack-for-london/)** — medicines, plugs and clothes by season
 - 📱 **[Travel SIM and eSIM Guide](/articles/travel-sim-esim-guide/)** — so 111 online and the NHS service finder actually work the moment you land
 - 💰 **[Money in London](/articles/money-in-london/)** — cash, cards and what things cost once you're here
 - 🚻 **[Public Toilets in London](/articles/public-toilets-london/)** — another practical guide for the same kind of trip

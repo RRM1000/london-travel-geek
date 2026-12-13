@@ -1,0 +1,154 @@
+{
+  "cuisine": "guinness",
+  "note": "Pubs named for their pint of Guinness, recorded 13 December 2026. Two Coach & Horses are kept apart: 42 Wellington Street, Covent Garden (the Irish pub) and 29 Greek Street, Soho. The Harp Guide's 'The Coach & Horses' names no branch (Time Out says Soho, ShortList says it could not place it), so it is recorded as its own unresolved name and not merged. Mc & Sons is counted as one brand (Union Street, SE1 and Kennington Lane, Vauxhall). Pubs a source names only for Murphy's or Beamish with no Guinness (Lord Nelson, Nancy Spains, Grove House Tavern) are not recorded.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "Reddit blocked here, so no tier E.",
+    "thatsup.co.uk's Guinness guide returned 403.",
+    "@shitlondonguinness (Instagram) is quoted inside the Standard and Independent pieces but its own posts were not read.",
+    "The Harp Guide's Coach & Horses branch is not stated by Guinness.",
+    "Guinness Guru's 'Coach and Horses' in his Central London video names no street, so it is not recorded."
+  ],
+  "sources": [
+    {
+      "name": "Guinness Harp Guide 2026 (reported by The Morning Advertiser)",
+      "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026",
+      "tier": "B",
+      "note": "First edition, published December 2025: 35 British pubs judged on pour, atmosphere, community, service and love of Guinness; each gets a brass harp plaque. Brand-run, so tiered B, not A. Also reported by Time Out (5 and 9 Dec 2025) and ShortList (9 Dec 2025); one source. Unordered.",
+      "names": ["The Devonshire", "Coach & Horses (Harp Guide, branch not stated)", "Bricklayers Arms, Putney", "The Auld Shillelagh", "Skehans", "The Audley", "The Toucan", "Mc & Sons", "The Fox & Pheasant"],
+      "quotes": {
+        "Mc & Sons": "ShortList places it at London Bridge (the Union Street pub).",
+        "Bricklayers Arms, Putney": "ShortList: Bricklayers Arms (Putney).",
+        "The Fox & Pheasant": "ShortList: Chelsea."
+      }
+    },
+    {
+      "name": "The Infatuation - Where To Drink The Best Pints Of Guinness In London",
+      "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+      "tier": "B",
+      "note": "By Sinéad Cranna, 12 March 2026. 13 spots, unranked. Looks for a two-step pour, a domed head, Guinness glasses only.",
+      "names": ["The Knave of Clubs", "Skehans", "The Dog & Bell", "The Devonshire", "The Toucan", "Howl at the Moon", "Gibney's", "The Auld Shillelagh", "Coach & Horses, Covent Garden", "The Faltering Fullback", "The Woodbine", "Coach & Horses, Soho", "The Sheephaven Bay"],
+      "quotes": {
+        "The Devonshire": "A 'treat yourself' pint, best in the upstairs dining room with lamb hotpot; bookings released 10.30am Thursdays for three weeks ahead.",
+        "The Toucan": "Two levels plastered in memorabilia, bar mats reading 'Don't Worry Drink Guinness'; street-level bar fills fast.",
+        "Gibney's": "Pints 'creamy, smooth, and taste a bit like coffee and a bit like chocolate'; massive screens for sport.",
+        "Skehans": "Nunhead Irish pub, book-lined nook and wood-burning stove; trad jam nights.",
+        "The Dog & Bell": "Deptford; also has Murphy's on tap; Wednesday trad sessions.",
+        "The Knave of Clubs": "Shoreditch; chicken-fat potatoes, venison sausage rolls, Taytos at the bar.",
+        "Howl at the Moon": "Hoxton; Sunday trad session with roasts.",
+        "Coach & Horses, Covent Garden": "42 Wellington Street. 'The One To Convert You To Pints'.",
+        "Coach & Horses, Soho": "29 Greek Street. 'The One Where You Go For A Quick One'.",
+        "The Sheephaven Bay": "2 Mornington Street, Camden. 'The One For Anyone Missing Home'.",
+        "The Faltering Fullback": "Finsbury Park; packed on rugby match days, quieter in the afternoon.",
+        "The Woodbine": "215 Blackstock Road, Highbury; feels like a cosy tavern."
+      }
+    },
+    {
+      "name": "The London Standard - St Patrick's Day 2026: London's best pubs for Guinness, Murphy's and Beamish",
+      "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+      "tier": "B",
+      "note": "March 2026 updated 17 March 2026, by David Ellis and Josh Barrie. Unranked. Pubs marked 'Good for: Murphy's' only are not recorded.",
+      "names": ["The Auld Shillelagh", "Coach & Horses, Covent Garden", "Blythe Hill Tavern", "Skehans", "The Devonshire", "Tir Na Nog", "The Audley", "The Sheephaven Bay", "Homeboy", "The Cow", "Gibney's", "Waxy O'Connor's", "The Twelve Pins", "The Black Horse, Aldgate", "Hermit's Cave", "The Barley Mow, Marylebone", "Mannions"],
+      "quotes": {
+        "The Auld Shillelagh": "Opened 1991; owned by Roscommon brothers Aonghus and Tomas Leydon; 'the Guinness really is quite perfect'.",
+        "Coach & Horses, Covent Garden": "42 Wellington Street; signs outside quote the Irish Post calling it the best Guinness in London; one-room bar.",
+        "The Devonshire": "Bar manager Ross Culligan and assistant Sam Donohoe came from Kehoe's in Dublin; 'there are no better pourers in London today'.",
+        "Gibney's": "Bar beneath Richard Corrigan's Daffodil Mulligan; also pours Beamish.",
+        "The Audley": "41-43 Mount Street; quality can dip when very busy.",
+        "The Sheephaven Bay": "Has a regular Guinness tap beside the extra-cold one; staff ask which.",
+        "The Cow": "Long known for its Guinness, now also Beamish; with oysters.",
+        "The Twelve Pins": "263 Seven Sisters Road; @shitlondonguinness's pick in Finsbury Park.",
+        "Tir Na Nog": "107 Garratt Lane, Wandsworth; garden at the back."
+      }
+    },
+    {
+      "name": "The Independent - Where to find the best Guinness in London and how to spot a bad one",
+      "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html",
+      "tier": "B",
+      "note": "By Lilly Subbotin, 18 April 2024 (read via Yahoo/AOL syndication). Unranked; draws on Ian Ryan of @shitlondonguinness.",
+      "names": ["The Auld Shillelagh", "The Globe, Hackney", "Coach & Horses, Covent Garden", "Gibney's", "The Cock Tavern", "The Sheephaven Bay", "The Kenton"],
+      "quotes": {
+        "The Auld Shillelagh": "'Most die-hard Guinness fans' favourite London establishment, Ryan included.'",
+        "The Globe, Hackney": "20 Morning Lane; Guinness around £4.",
+        "Coach & Horses, Covent Garden": "42 Wellington Street; once voted best Guinness in Britain by The Irish Post; hot roast beef sandwiches.",
+        "The Cock Tavern": "23 Phoenix Road, by Euston.",
+        "The Kenton": "38 Kenton Road, Hackney; a Norwegian pub."
+      }
+    },
+    {
+      "name": "The Spectator - Where to find the best Guinness in London",
+      "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/",
+      "tier": "B",
+      "note": "By Joe Rogers, 17 March 2023. Five picks plus three honourable mentions, unranked.",
+      "names": ["The Auld Shillelagh", "The Audley", "Homeboy", "Gibney's", "The Sheephaven Bay", "The Faltering Fullback", "The Old Justice", "Coach & Horses, Covent Garden"],
+      "quotes": {
+        "The Auld Shillelagh": "Gets through more than 40 kegs in a normal week.",
+        "The Audley": "Guinness upgraded with Oisín Rogers's help.",
+        "Homeboy": "Essex Road; the Twelve Quid Special, a pint and a shot.",
+        "Gibney's": "Can come slightly on the cold side."
+      }
+    },
+    {
+      "name": "whynow - The 7 best places for a Guinness in London",
+      "url": "https://whynow.co.uk/read/best-guinness-in-london",
+      "tier": "B",
+      "note": "By Archie Brydon, 17 March 2023. Seven, unranked.",
+      "names": ["The Guinea Grill", "The Toucan", "Coach & Horses, Covent Garden", "The George, Fitzrovia", "The Sheephaven Bay", "Gibney's", "The Cow"],
+      "quotes": {
+        "The Guinea Grill": "Three Guinness taps; served in an old-style glass without the indentations; oysters with it.",
+        "The Toucan": "Walls covered in Guinness memorabilia; the bartender didn't ask what he wanted."
+      }
+    },
+    {
+      "name": "DesignMyNight - Where To Drink The Best Guinness In London",
+      "url": "https://www.designmynight.com/london/best-guinness-in-london",
+      "tier": "B",
+      "note": "By Scarlett Welch, updated 21 September 2026. Unranked; many entries are DesignMyNight booking partners.",
+      "names": ["The George, Fitzrovia", "Mc & Sons", "The Star of Bethnal Green", "The Devonshire", "Waxy O'Connor's", "Molly Mc's", "Homeboy", "The Toucan", "The Cow", "Howl at the Moon", "The Audley", "The Faltering Fullback", "The Auld Shillelagh", "Guinness Open Gate Brewery London"],
+      "quotes": {
+        "Mc & Sons": "The Vauxhall branch; Saturday live music and a 2am lock-in; Thai food.",
+        "The Devonshire": "Drinkers stand on the pavement down towards Piccadilly Circus station."
+      }
+    },
+    {
+      "name": "CODE Hospitality - Beth O'Brien's top three pubs for a pint of Guinness in London",
+      "url": "https://www.codehospitality.co.uk/industry_insights/codes-triple-take-beth-obriens-top-three-pubs-for-a-pint-of-guinness-in-london/",
+      "tier": "C",
+      "note": "16 March 2026. A Dublin-born senior sous chef's three picks.",
+      "names": ["Angie's Freehouse", "The Shaston Arms", "The Plimsoll"],
+      "quotes": {
+        "Angie's Freehouse": "Maida Hill; 'the cheapest (and tastiest) pint of Guinness I've ever had in London'.",
+        "The Shaston Arms": "Soho; porchetta sandwich.",
+        "The Plimsoll": "Finsbury Park; fresh, well poured because of match-day volume."
+      }
+    },
+    {
+      "name": "The Guinness Guru, Daragh Curran (YouTube) - Best Pint of Guinness in Central London / North London",
+      "url": "https://www.youtube.com/@daraghcurran",
+      "tier": "D",
+      "note": "Two videos, 25 January and 1 February 2022, one channel. Names from chapters. Sponsors are a VPN and a shopping app, not venues. His central 'Coach and Horses' names no street and is not recorded; 'El Chilali' is not recorded.",
+      "names": ["The Guinea Grill", "Mc & Sons", "The Toucan", "The Sheephaven Bay", "Homeboy", "The Faltering Fullback", "The Twelve Pins"],
+      "quotes": {}
+    },
+    {
+      "name": "Schooner Scorer (YouTube) - I Found The Best Guinness in London (Top 5 Ranked)",
+      "url": "https://www.youtube.com/@SchoonerOfficial",
+      "tier": "D",
+      "note": "28 December 2025. Built on 100-plus pint reviews over three years. Names from chapters; the order on camera is not given as a rank in the description, so no ranks recorded.",
+      "names": ["The Devonshire", "The Guinea Grill", "The Cow", "Mc & Sons", "The Auld Shillelagh"],
+      "quotes": {}
+    },
+    {
+      "name": "Pubs of London (YouTube) - Best Guinness in London? Backstreet Camden Pub Crawl",
+      "url": "https://www.youtube.com/@PubsofLondon",
+      "tier": "D",
+      "note": "14 August 2025. Only the Sheephaven Bay is visited for Guinness; the other two stops are for other beers and are not recorded.",
+      "names": ["The Sheephaven Bay"],
+      "quotes": {}
+    }
+  ],
+  "declined": [
+    { "name": "Jack Manifold (YouTube) - HUGE Guinness Pub Crawl", "url": "https://www.youtube.com/watch?v=HHkEYT7MY4k", "why": "A comedy crawl scoring pints on camera, including a 'wrong pub'; visits, not recommendations." },
+    { "name": "Passports & Pints (YouTube) - Best Guinness Pubs in London", "url": "https://www.youtube.com/watch?v=6IUu_k-XAsY", "why": "A crawl of whichever Covent Garden pubs were near, rated on camera; visits, not recommendations." }
+  ]
+}

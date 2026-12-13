@@ -68,7 +68,7 @@ Bonfire Night was Thursday 5 November, and most displays moved to the weekend: *
 
 ### Remembrance Sunday and Armistice Day
 
-**Remembrance Sunday was 8 November**, the second Sunday in the month. The National Service of Remembrance is held at the Cenotaph in Whitehall each year, and the Royal British Legion's Cenotaph Parade follows. [Our Westminster walk](/articles/westminster-walk/) passes it.
+**Remembrance Sunday was 8 November**, the second Sunday in the month. The National Service of Remembrance is held at the Cenotaph in Whitehall each year, and the Royal British Legion's Cenotaph Parade follows. Our [Remembrance Sunday guide](/articles/remembrance-sunday-london/) has the timings, where to stand and the 2027 date, Sunday 14 November. [Our Westminster walk](/articles/westminster-walk/) passes it.
 
 **Armistice Day was Wednesday 11 November**, with a Two Minute Silence at 11am.
 

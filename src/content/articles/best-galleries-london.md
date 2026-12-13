@@ -276,7 +276,7 @@ Impressionists and post-Impressionists in a compact gallery above Somerset House
 
 **Open every day, 10am to 6pm, last entry 5.15pm.**
 
-It is inside **Somerset House**, so pair it with the courtyard, which has fountains in summer and an ice rink in winter. Temple is two minutes away.
+It is inside **[Somerset House](/articles/somerset-house-guide/)**, so pair it with the courtyard, which has fountains in summer and an ice rink in winter. Temple is two minutes away.
 
 ### Dulwich Picture Gallery, Dulwich
 

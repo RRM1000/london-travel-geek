@@ -691,7 +691,8 @@
       "free",
       "history-royalty",
       "film"
-    ]
+    ],
+    "guide": "somerset-house-guide"
   },
   "trafalgar-square": {
     "interests": [
@@ -765,5 +766,11 @@
   },
   "columbia-road-flower-market": {
     "guide": "columbia-road-flower-market-guide"
+  },
+  "sir-john-soanes-museum": {
+    "guide": "sir-john-soanes-museum-guide"
+  },
+  "thames-barrier": {
+    "guide": "thames-barrier-guide"
   }
 }

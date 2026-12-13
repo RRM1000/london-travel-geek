@@ -183,8 +183,7 @@ GetYourGuide sells small-group classes across London, and these five have fixed 
 - <a href="https://www.getyourguide.com/activity/-t1039182?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kintsugi pottery class for beginners</a>: two hours making a ceramic piece to take home. £74.
 - <a href="https://www.getyourguide.com/activity/-t608869?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Traditional pork pie cookery class</a>: three hours in a small group. £60.
 - <a href="https://www.getyourguide.com/activity/-t928650?partner_id=WWP7I0R&amp;cmp=unique-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Make your own gin workshop with a take-home bottle</a>: 2.5 hours. £68.
-
-**The deciding fact is the cut-off:** most need booking at least eight to ten hours ahead. For more cookery, our [London food tours](/articles/london-food-tours/) guide covers tastings that move around the city.
+**The deciding fact is the cut-off:** most need booking at least eight to ten hours ahead. For a wheel taster at a pottery studio, see [pottery classes in London](/articles/pottery-classes-london/). For more cookery, our [London food tours](/articles/london-food-tours/) guide covers tastings that move around the city.
 
 ### Gin distillery tours
 
@@ -243,6 +242,7 @@ If none of these suits, there are more guides to browse:
 - **Views without a harness:** [the best views in London](/articles/best-views-london/), [the Shard](/articles/the-shard-guide/) and [Thames river cruises](/articles/thames-river-cruises-london/).
 - **Beyond the studio:** [Harry Potter in London](/articles/harry-potter-london/) covers the filming locations and shops.
 - **By occasion:** [date ideas](/articles/date-ideas-london/), [a hen do](/articles/hen-do-london/), [a stag do](/articles/stag-do-london/), [things to do alone](/articles/things-to-do-alone-london/) and [the best comedy clubs](/articles/best-comedy-clubs-london/).
+- **On the riverbed:** [mudlarking in London](/articles/mudlarking-london/), with permits, tides and £30 guided walks on the Thames foreshore.
 - **When it pours:** [London in the rain](/articles/london-in-the-rain/).
 - **Courtrooms and concerts:** [watch a trial](/articles/watch-a-trial-london/) at the Old Bailey or the Supreme Court, or [see ballet, opera and classical music cheaply](/articles/cheap-ballet-opera-classical-london/).
 

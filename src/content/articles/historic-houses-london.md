@@ -63,7 +63,7 @@ London's historic interiors range from royal palaces to a chapel that is the las
 
 The architect's own house, **preserved by Act of Parliament exactly as he left it in 1837**: mirrors, top-lit wells, a sarcophagus in the basement, and paintings hung on hinged walls that swing open to reveal more paintings behind them.
 
-**Time your visit around the Picture Room panels**, which open only at set times: *A Rake's Progress* on the north wall at **2pm**, and the south recess at **11am, 3pm and 4pm**.
+**Time your visit around the Picture Room panels**, which open only at set times: *A Rake's Progress* on the north wall at **2pm**, and the south recess at **11am, 3pm and 4pm**. Our [Sir John Soane's Museum guide](/articles/sir-john-soanes-museum-guide/) has the tour times and the candlelit Lates.
 
 **Two free tours cannot be booked online.** The Private Apartments run Wed, Fri and Sun at 2pm for **eight people**; the Drawing Office Thu and Sat at 2.30pm for **six**. Both are first-come, first-served on the day: ask a Visitor Assistant when you arrive.
 
@@ -73,7 +73,7 @@ The architect's own house, **preserved by Act of Parliament exactly as he left i
 
 *£14 · Doughty Street · closed Mon and Tue*
 
-**The only house Dickens lived in that still stands in London.** He was here under three years, from 1837, and wrote *Oliver Twist* and *Nicholas Nickleby* in it.
+**The only house Dickens lived in that still stands in London.** He was here under three years, from 1837, and wrote *Oliver Twist* and *Nicholas Nickleby* in it. Christmas events and tours are in our [Charles Dickens Museum guide](/articles/charles-dickens-museum-guide/).
 
 Five floors laid out as a working household: kitchen and wash house in the basement, dining and drawing rooms, the study, the bedrooms, the nursery and the servant's room at the top. Among the objects is the copy of *David Copperfield* that went to the Antarctic on Scott's 1910 expedition.
 
@@ -347,7 +347,7 @@ Every English monarch since 1066 has been crowned here, and more than three thou
 
 **Free:**
 
-* **Sir John Soane's Museum** — free entry. After-hours candlelit visits are ticketed at £25 to £35.
+* **Sir John Soane's Museum** — free entry. The candlelit evening Lates are ticketed and sell out; the December 2026 one was £25.
 * **The Wallace Collection** — a Manchester Square townhouse of paintings, furniture and armour, free, permanently.
 * **Guildhall Art Gallery** — free, and the Roman amphitheatre in the basement is included.
 * **Burgh House** in Hampstead — free, with the Hampstead Museum inside it.
@@ -365,7 +365,7 @@ Every English monarch since 1066 has been crowned here, and more than three thou
 ## What to know
 
 * **Evensong is free** at both St Paul's and Westminster Abbey, on most days, and is the cheapest way inside either.
-* **Sir John Soane's is very small** and entry is sometimes timed. Go early.
+* **Sir John Soane's is very small** and you can't book: numbers inside are capped, so there can be a queue. Go early.
 * **Historic Royal Palaces membership** covers the Tower, Hampton Court, Kensington Palace and Kew Palace, and is worth it if you are doing two or more.
 * **The Fitzrovia Chapel and Barbican Conservatory** open on selected dates only, and the Conservatory needs a free timed ticket booked on the day.
 

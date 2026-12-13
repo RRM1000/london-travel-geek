@@ -86,7 +86,7 @@ Bloomsbury has its own share of the commemorative plaques marking where notable 
 1. **[The British Museum](/articles/british-museum-guide/)** — Around eight million objects, including the Rosetta Stone, the Parthenon sculptures, the Sutton Hoo helmet and the Egyptian galleries. Free. Use the Montague Place entrance. The **Bayeux Tapestry** is in Room 30 until 11 July 2027, on a separate paid ticket; see our [Bayeux Tapestry guide](/articles/bayeux-tapestry-british-museum/).
 2. **The Great Court** — Norman Foster's glazed roof over the old reading room courtyard. Free to walk into even without visiting the galleries.
 3. **The garden squares** — Russell, Bedford, Gordon, Tavistock and Bloomsbury Squares. Most are open to the public.
-4. **The Charles Dickens Museum** — The Doughty Street house where he wrote *Oliver Twist* and *Nicholas Nickleby*, open Wednesday to Sunday, 10am to 5pm.
+4. **[The Charles Dickens Museum](/articles/charles-dickens-museum-guide/)** — The Doughty Street house where he wrote *Oliver Twist* and *Nicholas Nickleby*, open Wednesday to Sunday, 10am to 5pm.
 5. **Lamb's Conduit Street** — A half-pedestrianised street of independent shops and restaurants, with The Lamb, a Victorian pub with original snob screens.
 6. **The Foundling Museum** — The story of Britain's first children's charity and its Hogarth collection. Adult tickets are £14.50 (£13.50 online); closed Mondays.
 7. **The Wellcome Collection** — A free museum on the Euston Road, with medical curiosities. Closed Mondays. The Cartoon Museum (£12) is at 63 Wells Street in Fitzrovia.

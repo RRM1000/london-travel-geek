@@ -1,0 +1,16 @@
+{
+  "topic": "bowling",
+  "article": "src/content/articles/bowling-london.md",
+  "headTerm": "Bowling",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 10 sources (4 editorial, 1 blog, 1 award, 4 YouTube), 14 venues, 9 on 2+. Prices and age rules read from each operator's own site on 13 December 2026.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Activity topic, not food: no deal table. Chains counted by brand, branches carried as detail.",
+  "awardBodies": ["BCM Bowling Center Architecture and Design Awards (Bowling Center Management magazine)"],
+  "theCountingProblem": "Lewisham Lanes (11-29 Belmont Hill, SE13) now trades as Discobowl Lewisham; filed under the new name. Bloomsbury Lanes and its Kingpin Suite are one venue. Hollywood Bowl and Tenpin count once each across their London centres.",
+  "knownGaps": [
+    "No Reddit (tier E) - blocked here.",
+    "The Nudge's list is members-only and was not counted.",
+    "Strike, Wandsworth (3 sources) is left off the page: its own site could not be read on 13 Dec 2026. Question for Rob: still trading?",
+    "Hollywood Bowl, Tenpin and Vintners Lanes publish per-game prices only inside their booking systems; the page gives Hollywood Bowl's national 'from' figure, Tenpin's party price and no Vintners price.",
+    "competitive-socialising-london.md carried older Rowans game prices; corrected to the 13 Dec 2026 table."
+  ]
+}

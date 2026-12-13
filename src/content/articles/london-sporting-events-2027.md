@@ -142,6 +142,7 @@ For Wembley, [where to stay near Wembley Stadium](/articles/where-to-stay-near-w
 - 📅 **[Major Events Calendar](/whats-on/big-events/)**: the big gigs, sport and shows by month
 - 🎤 **[London Concerts 2027](/articles/london-concerts-2027/)**: every stadium, arena and park gig announced
 - 🎾 **[How to Get Wimbledon Tickets](/articles/wimbledon-tickets-guide/)**
+- 🏏 **[Lord's Cricket Ground Tour](/articles/lords-cricket-ground-tour/)** and 🎾 **[Wimbledon Museum and Tour](/articles/wimbledon-museum-and-tour/)**: both grounds on a non-match day
 - 🏃 **[London Marathon Guide](/articles/london-marathon-guide/)**
 - 🏈 **[NFL London Games](/articles/nfl-london-games/)**
 - ⚽ **[Football Stadium Tours in London](/articles/football-stadium-tours-london/)**: Wembley, Tottenham, Arsenal and the rest on a non-match day

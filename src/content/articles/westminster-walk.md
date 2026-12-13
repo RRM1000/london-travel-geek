@@ -234,7 +234,7 @@ Turn off The Mall onto the gravel and you are on **Horse Guards Parade**, which 
 
 **Inside is the [Household Cavalry Museum](https://householdcavalrymuseum.co.uk/visit/)**, where a glass screen looks into the working stables. **£11 adult, £8 students and children aged 5 to 15, £9.50 over-60s, £29 for a family** of two adults and up to three children, with a multimedia guide included in nine languages. Open **10am to 6pm April to October and 10am to 5pm November to March**, last admission an hour before closing, and closed on Marathon Day, Easter Friday, Remembrance Sunday, Christmas Eve to Boxing Day and New Year's Day.
 
-**Horse Guards Parade is where Trooping the Colour is held each June**, and the Cenotaph on Whitehall is the setting for Remembrance Sunday; both are in our guide to [seeing the royal family in London](/articles/see-the-royal-family-london/).
+**Horse Guards Parade is where Trooping the Colour is held each June**, and the Cenotaph on Whitehall is the setting for Remembrance Sunday; both are in our guide to [seeing the royal family in London](/articles/see-the-royal-family-london/), and our [Remembrance Sunday guide](/articles/remembrance-sunday-london/) covers the service at the Cenotaph.
 
 **Straight across Whitehall is the Banqueting House**, the only surviving fragment of the old Whitehall Palace, with a Rubens ceiling painted for Charles I and the site of his execution in 1649 outside it. After its summer season it opens to the general public only on **Sunday 20 December**. It is **£10 adult and free for children aged 5 to 15**, and pre-booking is recommended. Dates are on the [Banqueting House visiting page](https://www.hrp.org.uk/banqueting-house/visit/).
 

@@ -511,12 +511,13 @@
     "topics": [
       "activities",
       "activities-shoreditch",
+      "bowling",
       "dinner-and-a-show",
       "karaoke"
     ],
-    "sourceCount": 9,
-    "tierSpread": "B5 C4",
-    "tierCount": 2,
+    "sourceCount": 12,
+    "tierSpread": "B5 C5 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "activities-shoreditch": {
@@ -529,6 +530,12 @@
         "sourceCount": 2,
         "tierSpread": "C2",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "bowling": {
+        "sourceCount": 7,
+        "tierSpread": "B3 C2 D2",
+        "tierCount": 3,
         "hasAward": false
       },
       "dinner-and-a-show": {
@@ -547,26 +554,24 @@
     "sources": [
       {
         "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/restaurants/restaurants-with-entertainment"
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys"
       },
       {
         "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/nightlife/best-karaoke-bars-in-london",
-        "quote": "#12 of 14. Private karaoke booths for seven or 14 at Brick Lane; branches in Holborn, Stratford and White City."
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/bowling-alleys-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
       },
       {
         "tier": "B",
         "source": "SquareMeal",
         "url": "https://www.squaremeal.co.uk/event-party-venues/team-building/best-karaoke-london_9460",
         "quote": "Dedicated party rooms at four sites, 1-14."
-      },
-      {
-        "tier": "B",
-        "source": "Country & Town House",
-        "url": "https://www.countryandtownhouse.com/culture/londons-best-karaoke-bars/",
-        "quote": "Booths up to 12 at White City and 14 at Brick Lane, from £5pp off-peak."
       },
       {
         "tier": "B",
@@ -587,14 +592,30 @@
       {
         "tier": "C",
         "source": "Secret London",
-        "url": "https://secretldn.com/karaoke-bars-london/",
-        "quote": "Karaoke rooms at White City and Brick Lane, 'under a tenner per person'."
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/"
       },
       {
         "tier": "C",
         "source": "Culture Calling",
         "url": "https://www.culturecalling.com/london/food-and-drink/features/The-Best-Karaoke-Bars-In-London",
         "quote": "Brick Lane."
+      },
+      {
+        "tier": "D",
+        "source": "Where is Patman (YouTube)",
+        "url": "https://www.youtube.com/@whereispatman",
+        "quote": "Holborn; 'does get quite busy so book in advance'."
+      },
+      {
+        "tier": "D",
+        "source": "Dani Trip Tips (YouTube)",
+        "url": "https://www.youtube.com/@Danitriptips",
+        "quote": "Holborn, with karaoke."
       }
     ]
   },
@@ -4983,11 +5004,12 @@
   "junkyardgolfclub": {
     "name": "Junkyard Golf Club",
     "topics": [
-      "activities-shoreditch"
+      "activities-shoreditch",
+      "crazy-golf"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C2",
-    "tierCount": 1,
+    "sourceCount": 6,
+    "tierSpread": "B1 C5",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "activities-shoreditch": {
@@ -4995,9 +5017,20 @@
         "tierSpread": "C2",
         "tierCount": 1,
         "hasAward": false
+      },
+      "crazy-golf": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
       {
         "tier": "C",
         "source": "Candace Abroad",
@@ -5007,6 +5040,21 @@
         "tier": "C",
         "source": "Things To Do In London",
         "url": "https://www.thingstodoinlondon.com/things-to-do/shoreditch/"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
       }
     ]
   },
@@ -7644,10 +7692,11 @@
     "name": "Birdies",
     "topics": [
       "activities",
-      "activities-shoreditch"
+      "activities-shoreditch",
+      "crazy-golf"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
+    "sourceCount": 4,
+    "tierSpread": "C4",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
@@ -7662,6 +7711,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "crazy-golf": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -7669,6 +7724,21 @@
         "tier": "C",
         "source": "CK Travels",
         "url": "https://www.cktravels.com/london-games-bars-arcades/"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
       }
     ]
   },
@@ -7676,11 +7746,12 @@
     "name": "Puttshack",
     "topics": [
       "activities",
-      "activities-shoreditch"
+      "activities-shoreditch",
+      "crazy-golf"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 10,
+    "tierSpread": "B2 C6 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "activities-shoreditch": {
@@ -7694,13 +7765,70 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "crazy-golf": {
+        "sourceCount": 9,
+        "tierSpread": "B2 C5 D2",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/crazy-golf-london",
+        "quote": "Listed twice, Shepherd's Bush and Bank: electronic scoreboards, automatic scoring."
+      },
+      {
         "tier": "C",
         "source": "CK Travels",
         "url": "https://www.cktravels.com/london-games-bars-arcades/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/",
+        "quote": "Bank: sensor-tracked balls, under No 1 Poultry; £14 nine holes, Unlimited Golf £20."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/",
+        "quote": "#4 and #5, White City and Bank."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      },
+      {
+        "tier": "C",
+        "source": "Yeahzy",
+        "url": "https://yeahzy.com/london/crazy-golf",
+        "quote": "Bank £16, White City £18."
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Slothy Vlogs (YouTube)",
+        "url": "https://www.youtube.com/@SlothyVlogs",
+        "quote": "Score kept digitally, shown on a screen and emailed after."
+      },
+      {
+        "tier": "D",
+        "source": "Theme Park Family Worldwide (YouTube)",
+        "url": "https://www.youtube.com/@Coast2Coaster",
+        "quote": "Indoor golf in a funky, festive environment."
       }
     ]
   },
@@ -8223,11 +8351,12 @@
   "swingerswestend": {
     "name": "Swingers West End",
     "topics": [
-      "activities"
+      "activities",
+      "crazy-golf"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 6,
+    "tierSpread": "B1 C5",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "activities": {
@@ -8235,13 +8364,47 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "crazy-golf": {
+        "sourceCount": 6,
+        "tierSpread": "B1 C5",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer",
+        "quote": "Number 1."
+      },
+      {
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/london-top-activity-bars/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/",
+        "quote": "Two nine-hole courses (Helter Skelter and Big Wheel); from £12 a head; closed Mondays."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      },
+      {
+        "tier": "C",
+        "source": "Yeahzy",
+        "url": "https://yeahzy.com/london/crazy-golf",
+        "quote": "£15."
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
       }
     ]
   },
@@ -8385,21 +8548,34 @@
   "vintnerslanes": {
     "name": "Vintners Lanes",
     "topics": [
-      "activities"
+      "activities",
+      "bowling"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
+    "sourceCount": 2,
+    "tierSpread": "A1 C1",
+    "tierCount": 2,
+    "hasAward": true,
     "byTopic": {
       "activities": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "bowling": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "BCM Bowling Center Architecture and Design Awards (announced by Brunswick Bowling)",
+        "url": "https://brunswickbowling.com/company/news/brunswick-celebrates-international-winners-of-the-2024-bcm-bowling-center-architecture-and-design-awards",
+        "quote": "Best Interior - Vintners Lanes (London, England)."
+      },
       {
         "tier": "C",
         "source": "The Nudge",
@@ -17550,16 +17726,23 @@
   "stjamesspark": {
     "name": "St James's Park",
     "topics": [
-      "autumn-leaves"
+      "autumn-leaves",
+      "roller-skating"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
-    "tierCount": 2,
+    "sourceCount": 7,
+    "tierSpread": "B3 C3 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "autumn-leaves": {
         "sourceCount": 5,
         "tierSpread": "B3 C2",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -17591,6 +17774,17 @@
         "tier": "C",
         "source": "Brogan Abroad",
         "url": "https://broganabroad.com/autumn-colours-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/",
+        "quote": "Skate The Mall."
+      },
+      {
+        "tier": "D",
+        "source": "RollerSkillz (YouTube)",
+        "url": "https://www.youtube.com/@RollerSkillz"
       }
     ]
   },
@@ -17599,10 +17793,11 @@
     "topics": [
       "autumn-leaves",
       "parks-gardens",
+      "roller-skating",
       "views"
     ],
-    "sourceCount": 10,
-    "tierSpread": "B3 C7",
+    "sourceCount": 12,
+    "tierSpread": "B3 C9",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -17616,6 +17811,12 @@
         "sourceCount": 4,
         "tierSpread": "B2 C2",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
         "hasAward": false
       },
       "views": {
@@ -17671,6 +17872,16 @@
       },
       {
         "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      },
+      {
+        "tier": "C",
         "source": "Full Suitcase",
         "url": "https://fullsuitcase.com/london-best-views/"
       },
@@ -17686,10 +17897,11 @@
     "topics": [
       "autumn-leaves",
       "london-with-children",
-      "parks-gardens"
+      "parks-gardens",
+      "roller-skating"
     ],
-    "sourceCount": 10,
-    "tierSpread": "B2 C6 D2",
+    "sourceCount": 12,
+    "tierSpread": "B2 C8 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -17709,6 +17921,12 @@
         "sourceCount": 5,
         "tierSpread": "B2 C3",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -17753,6 +17971,17 @@
         "tier": "C",
         "source": "Great British Gardens",
         "url": "https://www.greatbritishgardens.co.uk/england/category/gardens-to-visit-in-london.html"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/",
+        "quote": "The Broad Walk, wide and flat."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
       },
       {
         "tier": "D",
@@ -17823,11 +18052,12 @@
     "topics": [
       "autumn-leaves",
       "london-with-children",
-      "parks-gardens"
+      "parks-gardens",
+      "roller-skating"
     ],
-    "sourceCount": 8,
-    "tierSpread": "B3 C5",
-    "tierCount": 2,
+    "sourceCount": 11,
+    "tierSpread": "B3 C7 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "autumn-leaves": {
@@ -17845,6 +18075,12 @@
       "parks-gardens": {
         "sourceCount": 4,
         "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "roller-skating": {
+        "sourceCount": 3,
+        "tierSpread": "C2 D1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -17890,6 +18126,23 @@
         "tier": "C",
         "source": "Great British Gardens",
         "url": "https://www.greatbritishgardens.co.uk/england/category/gardens-to-visit-in-london.html"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/",
+        "quote": "Long straight flat section of Serpentine Road; groups of skaters with music."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "RollerSkillz (YouTube)",
+        "url": "https://www.youtube.com/@RollerSkillz",
+        "quote": "Chapter: Hyde Park Corner to Hyde Park."
       }
     ]
   },
@@ -18288,11 +18541,12 @@
     "name": "Battersea Park",
     "topics": [
       "autumn-leaves",
-      "parks-gardens"
+      "parks-gardens",
+      "roller-skating"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
-    "tierCount": 2,
+    "sourceCount": 7,
+    "tierSpread": "B2 C4 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "autumn-leaves": {
@@ -18304,6 +18558,12 @@
       "parks-gardens": {
         "sourceCount": 3,
         "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "roller-skating": {
+        "sourceCount": 3,
+        "tierSpread": "C2 D1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -18329,6 +18589,23 @@
         "tier": "C",
         "source": "The Empty Nest Explorers",
         "url": "https://www.theemptynestexplorers.com/blog/quick-guide-to-london-parks"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/",
+        "quote": "Circular road broad and flat, ideal for beginners."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "RollerSkillz (YouTube)",
+        "url": "https://www.youtube.com/@RollerSkillz",
+        "quote": "Chapter: Skating in Battersea Park."
       }
     ]
   },
@@ -18772,10 +19049,11 @@
     "name": "Kensington Gardens",
     "topics": [
       "autumn-leaves",
-      "parks-gardens"
+      "parks-gardens",
+      "roller-skating"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B2 C3",
+    "sourceCount": 7,
+    "tierSpread": "B2 C5",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -18789,6 +19067,12 @@
         "sourceCount": 4,
         "tierSpread": "B1 C3",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -18818,6 +19102,16 @@
         "tier": "C",
         "source": "Great British Gardens",
         "url": "https://www.greatbritishgardens.co.uk/england/category/gardens-to-visit-in-london.html"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
       }
     ]
   },
@@ -27047,6 +27341,456 @@
         "tier": "C",
         "source": "Best Cocktails Guide",
         "url": "https://www.bestcocktailsguide.com/places-to-drink/city/london"
+      }
+    ]
+  },
+  "bloomsburylanes": {
+    "name": "Bloomsbury Lanes",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B3 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/bowling-alleys-london",
+        "quote": "Listed as Bloomsbury Bowling Lanes & The Kingpin Suite."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london",
+        "quote": "Listed twice: Bloomsbury Lanes and the Kingpin Suite."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/"
+      }
+    ]
+  },
+  "rowanstenpinbowl": {
+    "name": "Rowans Tenpin Bowl",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/"
+      }
+    ]
+  },
+  "hollywoodbowl": {
+    "name": "Hollywood Bowl",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B1 C2 D2",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 5,
+        "tierSpread": "B1 C2 D2",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/",
+        "quote": "The O2 and Finchley."
+      },
+      {
+        "tier": "D",
+        "source": "Ali Food and Travel TV (YouTube)",
+        "url": "https://www.youtube.com/@AliTravelTv777"
+      },
+      {
+        "tier": "D",
+        "source": "RH Happy Family Vlogs (YouTube)",
+        "url": "https://www.youtube.com/@RHHappyFamilyVlogs",
+        "quote": "Dagenham, bowling with children."
+      }
+    ]
+  },
+  "discobowllewisham": {
+    "name": "Discobowl Lewisham",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys",
+        "quote": "Listed as Lewisham Lanes."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london",
+        "quote": "Listed as Lewisham Lanes."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/",
+        "quote": "Listed as Lewisham Lanes."
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/",
+        "quote": "Listed as Lewisham Lanes."
+      }
+    ]
+  },
+  "queensskatedinebowl": {
+    "name": "Queens Skate Dine Bowl",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B3 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/bowling-alleys-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/"
+      }
+    ]
+  },
+  "tenpin": {
+    "name": "Tenpin",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/londons-best-ten-pin-bowling-alleys"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/",
+        "quote": "Tenpin Acton."
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/",
+        "quote": "Croydon and Acton."
+      }
+    ]
+  },
+  "brewdogwaterloo": {
+    "name": "BrewDog Waterloo",
+    "topics": [
+      "bowling",
+      "craft-beer-pubs",
+      "sports-bars"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "craft-beer-pubs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/bowling-alleys-london",
+        "quote": "Duckpin bowling, six lanes."
+      },
+      {
+        "tier": "C",
+        "source": "rebelatlas.com",
+        "url": "https://rebelatlas.com/destinations/uk/england/london/london-craft-beer-guide"
+      }
+    ]
+  },
+  "strike": {
+    "name": "Strike",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/bowling-alleys-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      }
+    ]
+  },
+  "lane7": {
+    "name": "Lane7",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/bowling-alleys-london"
+      }
+    ]
+  },
+  "croc": {
+    "name": "The Croc",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/bowling-alleys-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/bowling-in-london/"
+      }
+    ]
+  },
+  "courthousehotelbowlingalley": {
+    "name": "Courthouse Hotel bowling alley",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
+      }
+    ]
+  },
+  "bowlatthewestminster": {
+    "name": "Bowl at The Westminster",
+    "topics": [
+      "bowling"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "bowling": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/bowling-alleys-london"
       }
     ]
   },
@@ -39846,14 +40590,15 @@
       "family-restaurants",
       "gastropub-food",
       "general",
+      "guinness",
       "hotels-covent-garden",
       "rooftop",
       "sports-bars",
       "steak",
       "sunday-roast"
     ],
-    "sourceCount": 28,
-    "tierSpread": "A5 B9 C5 D9",
+    "sourceCount": 30,
+    "tierSpread": "A5 B10 C5 D10",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -39879,6 +40624,12 @@
         "sourceCount": 2,
         "tierSpread": "B2",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 5,
+        "tierSpread": "B4 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "hotels-covent-garden": {
@@ -39980,6 +40731,11 @@
       },
       {
         "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026"
+      },
+      {
+        "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/the-best-rooftop-restaurants-in-london",
         "quote": "Ranked #15 of 15. 'Space for 40 covers on the third floor of Soho's most hype-y gastropub... Bookings for this seasonal rooftop aren't available, so you'll just have to chance your luck.' 17 Denman St, W1D 7HW."
@@ -40040,6 +40796,11 @@
         "source": "Phood N Drinx (TikTok)",
         "url": "https://www.tiktok.com/@phoodndrinx",
         "quote": "'the best beef roast I've had yet' - upstairs dining room"
+      },
+      {
+        "tier": "D",
+        "source": "Schooner Scorer (YouTube)",
+        "url": "https://www.youtube.com/@SchoonerOfficial"
       },
       {
         "tier": "D",
@@ -42966,10 +43727,11 @@
     "topics": [
       "british",
       "gastropub-food",
+      "guinness",
       "sunday-roast"
     ],
-    "sourceCount": 11,
-    "tierSpread": "A1 B7 C2 D1",
+    "sourceCount": 14,
+    "tierSpread": "A1 B10 C2 D1",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -42983,6 +43745,12 @@
         "sourceCount": 9,
         "tierSpread": "B6 C2 D1",
         "tierCount": 3,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 4,
+        "tierSpread": "B4",
+        "tierCount": 1,
         "hasAward": false
       },
       "sunday-roast": {
@@ -43035,6 +43803,22 @@
         "source": "The Sunday Times Style (YouTube)",
         "url": "https://www.youtube.com/@SundayTimesStyle",
         "quote": "'a traditional boozer filled to the brim with colourful art that specialises in British classics'"
+      },
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/",
+        "quote": "Guinness upgraded with Oisín Rogers's help."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
       },
       {
         "tier": "C",
@@ -43481,10 +44265,11 @@
     "name": "Howl At The Moon",
     "topics": [
       "british",
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "guinness"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -43499,6 +44284,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -43506,6 +44297,11 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/perfect-for/sunday-roast"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
       },
       {
         "tier": "C",
@@ -44938,6 +45734,7 @@
       "british",
       "gastropub-food",
       "general",
+      "guinness",
       "sunday-roast"
     ],
     "sourceCount": 9,
@@ -44958,6 +45755,12 @@
         "hasAward": true
       },
       "general": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -65872,10 +66675,11 @@
     "topics": [
       "burgers",
       "gastropub-food",
-      "general"
+      "general",
+      "guinness"
     ],
-    "sourceCount": 15,
-    "tierSpread": "B9 C5 D1",
+    "sourceCount": 16,
+    "tierSpread": "B9 C6 D1",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -65894,6 +66698,12 @@
       "general": {
         "sourceCount": 1,
         "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
       }
@@ -65971,6 +66781,12 @@
         "tier": "C",
         "source": "Fine Dining Lovers",
         "url": "https://www.finedininglovers.co.uk/explore/articles/best-gastropubs-london"
+      },
+      {
+        "tier": "C",
+        "source": "CODE Hospitality",
+        "url": "https://www.codehospitality.co.uk/industry_insights/codes-triple-take-beth-obriens-top-three-pubs-for-a-pint-of-guinness-in-london/",
+        "quote": "Finsbury Park; fresh, well poured because of match-day volume."
       },
       {
         "tier": "D",
@@ -86125,10 +86941,11 @@
   "cocktavern": {
     "name": "The Cock Tavern",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "guinness"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -86136,6 +86953,12 @@
         "sourceCount": 2,
         "tierSpread": "B1 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -86145,6 +86968,12 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/bars-and-pubs/the-best-taprooms-in-london",
         "quote": "#50 of 50 in 'The 50 Best Pubs in London'. 'An atmospheric ale-drinkers' paradise' with serious cask ales and ciders. FLAG: no address given in the extract. ShortList's brewery-taprooms piece says Howling Hops 'originally operat[ed] out of Hackney's Cock Tavern' on Mare Street before moving to Queen's Yard in 2015 - this may or may not be the same building under independent ownership again; left unmerged with Howling Hops (a clearly different, separate business either way) and flagged for a human check."
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html",
+        "quote": "23 Phoenix Road, by Euston."
       },
       {
         "tier": "C",
@@ -86329,14 +87158,21 @@
   "dogandbell": {
     "name": "The Dog & Bell",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "guinness"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -86349,6 +87185,12 @@
         "source": "ShortList",
         "url": "https://www.shortlist.com/alcohol/best-craft-beer-bars-pubs-london",
         "quote": "Presented as #6 of 11. Brad Evans's pick, Deptford: 'The Dog & Bell was voted CAMRA pub of the year for Lewisham in 2025 and has been my spiritual home of beer for over two decades... the best Irish pub in town.' SYNDICATION CHECK: this names a CAMRA sub-district (Lewisham) result in passing, inside ShortList's own first-person review - the review itself is independent evidence (not merely relaying the award), so it is counted here as ShortList's citation; the Lewisham mention is NOT separately recorded as a CAMRA branch citation (Lewisham is not one of the 13 branches in scope and reads as an SE London branch district heat, not the branch-level final)."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "Deptford; also has Murphy's on tap; Wednesday trad sessions."
       }
     ]
   },
@@ -89516,44 +90358,6 @@
       }
     ]
   },
-  "brewdogwaterloo": {
-    "name": "BrewDog Waterloo",
-    "topics": [
-      "craft-beer-pubs",
-      "sports-bars"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
-    "hasAward": false,
-    "byTopic": {
-      "craft-beer-pubs": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/bars/sports-bars-in-london",
-        "quote": "As 'BrewDog Waterloo'. 3762 reviews Looking for a sports bar with a bit more flair? BrewDog Waterloo has you covered. Nestled in the heart of the city, this massive two-floo"
-      },
-      {
-        "tier": "C",
-        "source": "rebelatlas.com",
-        "url": "https://rebelatlas.com/destinations/uk/england/london/london-craft-beer-guide"
-      }
-    ]
-  },
   "kernelbrewerytaproom": {
     "name": "The Kernel Brewery Taproom",
     "topics": [
@@ -90505,6 +91309,7 @@
     "name": "Guinness Open Gate Brewery London",
     "topics": [
       "craft-beer-pubs",
+      "guinness",
       "rooftop"
     ],
     "sourceCount": 2,
@@ -90515,6 +91320,12 @@
       "craft-beer-pubs": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -90529,7 +91340,7 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/rooftop-restaurants-london"
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
       },
       {
         "tier": "C",
@@ -94524,11 +95335,12 @@
   "globehackney": {
     "name": "The Globe, Hackney",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "guinness"
     ],
-    "sourceCount": 1,
-    "tierSpread": "D1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
@@ -94536,9 +95348,21 @@
         "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html",
+        "quote": "20 Morning Lane; Guinness around £4."
+      },
       {
         "tier": "D",
         "source": "Real Ale Craft Beer / Real Ale Guide (YouTube)",
@@ -94814,6 +95638,816 @@
         "source": "Real Ale Craft Beer / Real Ale Guide (YouTube)",
         "url": "https://www.youtube.com/@realaleguide",
         "quote": "'The Pubs Bars & Breweries Of Camden Town London' (25 Jun 2025). FLAG - COMMON NAME: shares a name with CAMRA Croydon & Sutton's 2026 branch Pub of the Year, 'The Dark Horse' in Selhurst - clearly a different pub given the boroughs involved, location-qualified here to keep them apart."
+      }
+    ]
+  },
+  "tedscrazygolf": {
+    "name": "Ted's Crazy Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/",
+        "quote": "Opened October 2026 opposite the Hoxton Hotel; Bad Bones and Toy Bites courses."
+      }
+    ]
+  },
+  "plonk": {
+    "name": "Plonk",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B1 C4 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 6,
+        "tierSpread": "B1 C4 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer",
+        "quote": "Hackney; first popped up in Dalston's Efes in April 2015."
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/",
+        "quote": "Camden, Stables Market: underwater theme, whalebone half-pipe, two-metre octopus."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/",
+        "quote": "Four sites: London Bridge, Camden, London Fields, Shoreditch."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london",
+        "quote": "Number 1: Hackney and Borough Market."
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/",
+        "quote": "Borough Market and Hackney (Arch 407 Mentmore Terrace)."
+      },
+      {
+        "tier": "D",
+        "source": "Slothy Vlogs (YouTube)",
+        "url": "https://www.youtube.com/@SlothyVlogs",
+        "quote": "Graffiti theme, clever hole design; highly recommend."
+      }
+    ]
+  },
+  "dinosaursafariadventuregolf": {
+    "name": "Dinosaur Safari Adventure Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "puttinthepark": {
+    "name": "Putt in the Park",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B2 C4",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C4",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/crazy-golf-london"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/",
+        "quote": "Battersea: 12 holes, Go Ape overhead, wood-fired pizza, dogs welcome."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london",
+        "quote": "Various London locations."
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/",
+        "quote": "Wandsworth, Battersea, Acton, Gunnersbury."
+      }
+    ]
+  },
+  "jurassicencounteradventuregolf": {
+    "name": "Jurassic Encounter Adventure Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/crazy-golf-london/",
+        "quote": "Open 7am to 10pm with no booking; second round half price."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      }
+    ]
+  },
+  "popgolf": {
+    "name": "Pop Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      }
+    ]
+  },
+  "dragonquestadventuregolf": {
+    "name": "Dragon Quest Adventure Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      }
+    ]
+  },
+  "mobygolf": {
+    "name": "Moby Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      }
+    ]
+  },
+  "crazyputt": {
+    "name": "Crazy Putt",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer",
+        "quote": "Greenwich Peninsula: skyline views, floodlit."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "lostjungle": {
+    "name": "Lost Jungle",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C1 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C1 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Very Random Channel (YouTube)",
+        "url": "https://www.youtube.com/@Veryrandomchannel10",
+        "quote": "36-hole course with the option of 18; footgolf; near Stanmore station."
+      }
+    ]
+  },
+  "puttclub": {
+    "name": "Putt Club",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-crazy-golf-london-has-to-offer"
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "shoreditchballs": {
+    "name": "Shoreditch Balls",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/crazy-golf-london",
+        "quote": "Inside the London Apprentice, Old Street."
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "puttputtandkaraoke": {
+    "name": "Putt Putt & Karaoke",
+    "topics": [
+      "crazy-golf",
+      "karaoke"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "karaoke": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/crazy-golf-london"
+      }
+    ]
+  },
+  "gravitywandsworth": {
+    "name": "Gravity Wandsworth",
+    "topics": [
+      "crazy-golf",
+      "trampoline-parks"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "trampoline-parks": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/crazy-golf-london"
+      },
+      {
+        "tier": "B",
+        "source": "Mumsnet",
+        "url": "https://www.mumsnet.com/articles/best-trampoline-parks",
+        "quote": "Wandsworth among 16 UK locations."
+      }
+    ]
+  },
+  "jurassicfallsadventuregolf": {
+    "name": "Jurassic Falls Adventure Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      }
+    ]
+  },
+  "mrmulligansdinogolf": {
+    "name": "Mr Mulligan's Dino Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "broomfieldadventuregolf": {
+    "name": "Broomfield Adventure Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/crazy-golf-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "dinosaurescape": {
+    "name": "Dinosaur Escape",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      }
+    ]
+  },
+  "minigolfbycraigandkarl": {
+    "name": "Minigolf by Craig & Karl",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/crazy-golf-london"
+      }
+    ]
+  },
+  "netil360": {
+    "name": "Netil 360",
+    "topics": [
+      "crazy-golf",
+      "pub-gardens",
+      "rooftop",
+      "rooftop-bars"
+    ],
+    "sourceCount": 13,
+    "tierSpread": "B5 C7 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "rooftop-bars": {
+        "sourceCount": 10,
+        "tierSpread": "B4 C5 D1",
+        "tierCount": 3,
+        "hasAward": false
+      },
+      "rooftop": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/bars-pubs/londons-best-rooftop-bars",
+        "quote": "Ranked #12 of 15. As written: 'Netil360'."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/rooftop-bars-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/rooftop-bars-london",
+        "quote": "As written: 'Netil 360, Hackney'."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/the-best-rooftop-bars-in-london-b1217839.html"
+      },
+      {
+        "tier": "B",
+        "source": "The Sauce",
+        "url": "https://thesaucemag.com/london-rooftop-restaurants/"
+      },
+      {
+        "tier": "C",
+        "source": "Yeahzy",
+        "url": "https://yeahzy.com/london/crazy-golf"
+      },
+      {
+        "tier": "C",
+        "source": "Beer Is My Life",
+        "url": "https://beerismylife.com/beer/travel/best-beer-gardens-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The Rooftop Guide",
+        "url": "https://www.therooftopguide.com/rooftop-bars-in-london.html"
+      },
+      {
+        "tier": "C",
+        "source": "Where's The Rooftop?",
+        "url": "https://wherestherooftop.com/2024/02/27/the-best-rooftop-bars-in-london-with-a-view/",
+        "quote": "As written: 'Netil 360 – London Fields'."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/best-rooftop-bars-in-london/",
+        "quote": "As written: 'Netil360'."
+      },
+      {
+        "tier": "C",
+        "source": "East London Girl",
+        "url": "https://eastlondongirl.com/11-best-rooftops-in-london/",
+        "quote": "As written: 'NT’s Bar / Netil 360'."
+      },
+      {
+        "tier": "C",
+        "source": "Blogger at Large",
+        "url": "https://www.bloggeratlarge.com/10-top-rooftop-bars-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Wander Beyond (YouTube)",
+        "url": "https://www.youtube.com/@WanderBeyond-YT"
+      }
+    ]
+  },
+  "puttcrazy": {
+    "name": "Putt Crazy",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "wimbledonparkminigolf": {
+    "name": "Wimbledon Park Mini Golf",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "What the Redhead said",
+        "url": "https://whattheredheadsaid.com/crazy-golf-london/"
+      }
+    ]
+  },
+  "swingerscity": {
+    "name": "Swingers City",
+    "topics": [
+      "crazy-golf"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "crazy-golf": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Theme Park Family Worldwide (YouTube)",
+        "url": "https://www.youtube.com/@Coast2Coaster"
       }
     ]
   },
@@ -121520,10 +123154,11 @@
   "shastonarms": {
     "name": "The Shaston Arms",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "guinness"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B4 C2",
+    "sourceCount": 7,
+    "tierSpread": "B4 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -121531,6 +123166,12 @@
         "sourceCount": 6,
         "tierSpread": "B4 C2",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -121565,6 +123206,12 @@
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/londons-best-gastropubs/"
+      },
+      {
+        "tier": "C",
+        "source": "CODE Hospitality",
+        "url": "https://www.codehospitality.co.uk/industry_insights/codes-triple-take-beth-obriens-top-three-pubs-for-a-pint-of-guinness-in-london/",
+        "quote": "Soho; porchetta sandwich."
       }
     ]
   },
@@ -121789,12 +123436,13 @@
     "name": "The Guinea Grill",
     "topics": [
       "gastropub-food",
+      "guinness",
       "historic-pubs",
       "most-beautiful-pubs",
       "steak"
     ],
-    "sourceCount": 13,
-    "tierSpread": "A2 B6 C4 D1",
+    "sourceCount": 16,
+    "tierSpread": "A2 B7 C4 D3",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -121802,6 +123450,12 @@
         "sourceCount": 6,
         "tierSpread": "B4 C1 D1",
         "tierCount": 3,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 3,
+        "tierSpread": "B1 D2",
+        "tierCount": 2,
         "hasAward": false
       },
       "historic-pubs": {
@@ -121859,6 +123513,12 @@
       },
       {
         "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london",
+        "quote": "Three Guinness taps; served in an old-style glass without the indentations; oysters with it."
+      },
+      {
+        "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-steak"
       },
@@ -121891,6 +123551,16 @@
         "tier": "D",
         "source": "Harrison Webb (YouTube)",
         "url": "https://www.youtube.com/@HarrisonWebb97"
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
+      },
+      {
+        "tier": "D",
+        "source": "Schooner Scorer (YouTube)",
+        "url": "https://www.youtube.com/@SchoonerOfficial"
       }
     ]
   },
@@ -122498,13 +124168,14 @@
     "name": "The Faltering Fullback",
     "topics": [
       "gastropub-food",
+      "guinness",
       "most-beautiful-pubs",
       "pub-gardens",
       "rooftop-bars",
       "sports-bars"
     ],
-    "sourceCount": 14,
-    "tierSpread": "B7 C6 D1",
+    "sourceCount": 16,
+    "tierSpread": "B8 C6 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -122512,6 +124183,12 @@
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 4,
+        "tierSpread": "B3 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "most-beautiful-pubs": {
@@ -122548,19 +124225,25 @@
       },
       {
         "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/bars-pubs/londons-best-beer-gardens",
-        "quote": "Ranked #1 of 24."
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "Finsbury Park; packed on rugby match days, quieter in the afternoon."
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/"
       },
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/beer-gardens-london"
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
       },
       {
         "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-pub-gardens-london"
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/bars-pubs/londons-best-beer-gardens",
+        "quote": "Ranked #1 of 24."
       },
       {
         "tier": "B",
@@ -122608,6 +124291,11 @@
         "source": "Pub Guide London",
         "url": "https://pubguidelondon.com/blog/where-to-watch-football.html",
         "quote": "'Three-tier treehouse beer garden... outdoor screens.'"
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
       },
       {
         "tier": "D",
@@ -123526,6 +125214,7 @@
     "name": "Molly Mc's",
     "topics": [
       "gastropub-food",
+      "guinness",
       "karaoke"
     ],
     "sourceCount": 3,
@@ -123534,6 +125223,12 @@
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -123555,8 +125250,7 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/londons-best-private-karaoke-rooms",
-        "quote": "'Karaoke isn't just an add-on - it's the main event'; vintage-styled private singing rooms under the arches near Waterloo. (DesignMyNight's YouTube channel also filmed it.)"
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
       },
       {
         "tier": "C",
@@ -124413,16 +126107,23 @@
     "name": "The Fox & Pheasant",
     "topics": [
       "gastropub-food",
+      "guinness",
       "most-beautiful-pubs"
     ],
-    "sourceCount": 2,
-    "tierSpread": "A1 D1",
-    "tierCount": 2,
+    "sourceCount": 3,
+    "tierSpread": "A1 B1 D1",
+    "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "gastropub-food": {
         "sourceCount": 1,
         "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -124439,6 +126140,12 @@
         "source": "CAMRA",
         "url": "https://camra.org.uk/heritage-pubs/national-inventory",
         "quote": "CAMRA National Inventory of Historic Pub Interiors - two stars, 'of very special national historic importance' (SW10 9UJ)"
+      },
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026",
+        "quote": "ShortList: Chelsea."
       },
       {
         "tier": "D",
@@ -141628,6 +143335,1064 @@
         "source": "Reddit",
         "url": "https://www.reddit.com/r/LondonFood/comments/1m3sfv2/best_greek_food/",
         "quote": "'Hawley Wharf in Camden Market has a stall called Leon's Greek Kitchen thats very good.'"
+      }
+    ]
+  },
+  "coachandhorsesharpguidebranchnotstated": {
+    "name": "Coach & Horses (Harp Guide, branch not stated)",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026"
+      }
+    ]
+  },
+  "bricklayersarmsputney": {
+    "name": "Bricklayers Arms, Putney",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026",
+        "quote": "ShortList: Bricklayers Arms (Putney)."
+      }
+    ]
+  },
+  "auldshillelagh": {
+    "name": "The Auld Shillelagh",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B6 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 7,
+        "tierSpread": "B6 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "Opened 1991; owned by Roscommon brothers Aonghus and Tomas Leydon; 'the Guinness really is quite perfect'."
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html",
+        "quote": "'Most die-hard Guinness fans' favourite London establishment, Ryan included.'"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/",
+        "quote": "Gets through more than 40 kegs in a normal week."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Schooner Scorer (YouTube)",
+        "url": "https://www.youtube.com/@SchoonerOfficial"
+      }
+    ]
+  },
+  "skehans": {
+    "name": "Skehans",
+    "topics": [
+      "guinness",
+      "pub-gardens"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "Nunhead Irish pub, book-lined nook and wood-burning stove; trad jam nights."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      }
+    ]
+  },
+  "toucan": {
+    "name": "The Toucan",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B4 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 5,
+        "tierSpread": "B4 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "Two levels plastered in memorabilia, bar mats reading 'Don't Worry Drink Guinness'; street-level bar fills fast."
+      },
+      {
+        "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london",
+        "quote": "Walls covered in Guinness memorabilia; the bartender didn't ask what he wanted."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
+      }
+    ]
+  },
+  "mcandsons": {
+    "name": "Mc & Sons",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B2 D2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 4,
+        "tierSpread": "B2 D2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Morning Advertiser",
+        "url": "https://www.morningadvertiser.co.uk/Article/2025/12/08/guinness-reveals-best-pubs-for-a-pint-in-first-national-harp-guide-for-2026",
+        "quote": "ShortList places it at London Bridge (the Union Street pub)."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london",
+        "quote": "The Vauxhall branch; Saturday live music and a 2am lock-in; Thai food."
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
+      },
+      {
+        "tier": "D",
+        "source": "Schooner Scorer (YouTube)",
+        "url": "https://www.youtube.com/@SchoonerOfficial"
+      }
+    ]
+  },
+  "gibneys": {
+    "name": "Gibney's",
+    "topics": [
+      "guinness",
+      "sports-bars"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B5",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 5,
+        "tierSpread": "B5",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "Pints 'creamy, smooth, and taste a bit like coffee and a bit like chocolate'; massive screens for sport."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "Bar beneath Richard Corrigan's Daffodil Mulligan; also pours Beamish."
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/",
+        "quote": "Can come slightly on the cold side."
+      },
+      {
+        "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london"
+      }
+    ]
+  },
+  "coachandhorsescoventgarden": {
+    "name": "Coach & Horses, Covent Garden",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B5",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 5,
+        "tierSpread": "B5",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "42 Wellington Street. 'The One To Convert You To Pints'."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "42 Wellington Street; signs outside quote the Irish Post calling it the best Guinness in London; one-room bar."
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html",
+        "quote": "42 Wellington Street; once voted best Guinness in Britain by The Irish Post; hot roast beef sandwiches."
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/"
+      },
+      {
+        "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london"
+      }
+    ]
+  },
+  "woodbine": {
+    "name": "The Woodbine",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "215 Blackstock Road, Highbury; feels like a cosy tavern."
+      }
+    ]
+  },
+  "coachandhorsessoho": {
+    "name": "Coach & Horses, Soho",
+    "topics": [
+      "guinness",
+      "most-beautiful-pubs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "A1 B1",
+    "tierCount": 2,
+    "hasAward": true,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "most-beautiful-pubs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "CAMRA",
+        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
+        "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (W1D 5DH)"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "29 Greek Street. 'The One Where You Go For A Quick One'."
+      }
+    ]
+  },
+  "sheephavenbay": {
+    "name": "The Sheephaven Bay",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B5 D2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 7,
+        "tierSpread": "B5 D2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-guinness-london",
+        "quote": "2 Mornington Street, Camden. 'The One For Anyone Missing Home'."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "Has a regular Guinness tap beside the extra-cold one; staff ask which."
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/"
+      },
+      {
+        "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
+      },
+      {
+        "tier": "D",
+        "source": "Pubs of London (YouTube)",
+        "url": "https://www.youtube.com/@PubsofLondon"
+      }
+    ]
+  },
+  "blythehilltavern": {
+    "name": "Blythe Hill Tavern",
+    "topics": [
+      "guinness",
+      "most-beautiful-pubs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "A1 B1",
+    "tierCount": 2,
+    "hasAward": true,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "most-beautiful-pubs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "CAMRA",
+        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
+        "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (SE23 1JB)"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      }
+    ]
+  },
+  "tirnanog": {
+    "name": "Tir Na Nog",
+    "topics": [
+      "guinness",
+      "pub-gardens"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "107 Garratt Lane, Wandsworth; garden at the back."
+      }
+    ]
+  },
+  "homeboy": {
+    "name": "Homeboy",
+    "topics": [
+      "guinness",
+      "sports-bars"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B3 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 4,
+        "tierSpread": "B3 D1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/",
+        "quote": "Essex Road; the Twelve Quid Special, a pint and a shot."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
+      }
+    ]
+  },
+  "cow": {
+    "name": "The Cow",
+    "topics": [
+      "guinness",
+      "seafood",
+      "sports-bars"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B5 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 4,
+        "tierSpread": "B3 D1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "seafood": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "Long known for its Guinness, now also Beamish; with oysters."
+      },
+      {
+        "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-seafood-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/bars-pubs/football-pubs-in-london",
+        "quote": "#26 of 42. As 'The Cow'. Stratford The Cow is so close to West Ham’s London Stadium, you’ll be able to feel the buzz from the ground from within the boozer. The pub is regular"
+      },
+      {
+        "tier": "D",
+        "source": "Schooner Scorer (YouTube)",
+        "url": "https://www.youtube.com/@SchoonerOfficial"
+      }
+    ]
+  },
+  "waxyoconnors": {
+    "name": "Waxy O'Connor's",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      }
+    ]
+  },
+  "twelvepins": {
+    "name": "The Twelve Pins",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html",
+        "quote": "263 Seven Sisters Road; @shitlondonguinness's pick in Finsbury Park."
+      },
+      {
+        "tier": "D",
+        "source": "The Guinness Guru, Daragh Curran (YouTube)",
+        "url": "https://www.youtube.com/@daraghcurran"
+      }
+    ]
+  },
+  "blackhorsealdgate": {
+    "name": "The Black Horse, Aldgate",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      }
+    ]
+  },
+  "hermitscave": {
+    "name": "Hermit's Cave",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      }
+    ]
+  },
+  "barleymowmarylebone": {
+    "name": "The Barley Mow, Marylebone",
+    "topics": [
+      "guinness",
+      "most-beautiful-pubs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "A1 B1",
+    "tierCount": 2,
+    "hasAward": true,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "most-beautiful-pubs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "CAMRA",
+        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
+        "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (W1U 6QW)"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      }
+    ]
+  },
+  "mannions": {
+    "name": "Mannions",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/where-to-find-the-best-guinness-in-london-a3931686.html"
+      }
+    ]
+  },
+  "kenton": {
+    "name": "The Kenton",
+    "topics": [
+      "guinness",
+      "sports-bars"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/life-style/food-and-drink/best-guinness-london-st-patricks-day-b2512068.html",
+        "quote": "38 Kenton Road, Hackney; a Norwegian pub."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/football-pubs-in-london",
+        "quote": "260 reviews Where: 38, Kenton Road, Hackney, E9 7AB Sports: football Subscriptions: Sky Sports and TNT Sports Boasting four screens around the pub, al"
+      }
+    ]
+  },
+  "oldjustice": {
+    "name": "The Old Justice",
+    "topics": [
+      "guinness",
+      "most-beautiful-pubs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "A1 B1",
+    "tierCount": 2,
+    "hasAward": true,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "most-beautiful-pubs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "CAMRA",
+        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
+        "quote": "CAMRA National Inventory of Historic Pub Interiors - two stars, 'of very special national historic importance' (SE16 4TY)"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://www.spectator.co.uk/article/where-to-find-the-best-guinness-in-london/"
+      }
+    ]
+  },
+  "georgefitzrovia": {
+    "name": "The George, Fitzrovia",
+    "topics": [
+      "guinness",
+      "sports-bars"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B4",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "whynow",
+        "url": "https://whynow.co.uk/read/best-guinness-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/where-to-watch-six-nations-london_10377",
+        "quote": "What: The George is the slightly more central brother of The Cadogan Arms, but don't worry the genes are strong in this family with an equally as soph"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/restaurants-and-pubs-for-watching-football",
+        "quote": "As 'The George'. Save spot 55 Great Portland St, London, Greater London W1W 7LQ $ $ $ $ British Fitzrovia Perfect For: Impressing Out Of Towners Casual Dinners Big Gro"
+      }
+    ]
+  },
+  "starofbethnalgreen": {
+    "name": "The Star of Bethnal Green",
+    "topics": [
+      "guinness",
+      "karaoke",
+      "sports-bars"
+    ],
+    "sourceCount": 8,
+    "tierSpread": "B4 C3 E1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "karaoke": {
+        "sourceCount": 6,
+        "tierSpread": "B3 C2 E1",
+        "tierCount": 3,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/event-party-venues/team-building/best-karaoke-london_9460",
+        "quote": "'Powered by the team behind Lucky Voice'; up to 15."
+      },
+      {
+        "tier": "B",
+        "source": "The Sauce",
+        "url": "https://thesaucemag.com/london-karaoke-bars/",
+        "quote": "Visited for the piece: five new themed rooms under the name Karaoke Heaven - Studio 54, Viper, Pink Heart, Wild and Rainbow."
+      },
+      {
+        "tier": "B",
+        "source": "LondonWorld",
+        "url": "https://www.londonworld.com/whats-on/best-places-karaoke-london-bars-5162168",
+        "quote": "One entry, 'The Star of...', covering the group's pubs: Bethnal Green's 'solid karaoke room that fits 15 people'."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/karaoke-bars-london/",
+        "quote": "'Raucous karaoke nights'; a karaoke room for up to 20 with over 15,000 songs."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-karaoke-bars-in-london/",
+        "quote": "Room powered by Lucky Voice, 15,000 songs; £49-139 an hour."
+      },
+      {
+        "tier": "C",
+        "source": "Pub Guide London",
+        "url": "https://pubguidelondon.com/blog/best-pubs-watch-football.html",
+        "quote": "Bethnal Green."
+      },
+      {
+        "tier": "E",
+        "source": "Reddit",
+        "url": "https://www.reddit.com/r/london/comments/1gsa49s/karaoke_room_recommendations/",
+        "quote": "Booked before; 'I don't remember them being extortionate like Lucky Voice!'"
+      }
+    ]
+  },
+  "angiesfreehouse": {
+    "name": "Angie's Freehouse",
+    "topics": [
+      "guinness"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "guinness": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "CODE Hospitality",
+        "url": "https://www.codehospitality.co.uk/industry_insights/codes-triple-take-beth-obriens-top-three-pubs-for-a-pint-of-guinness-in-london/",
+        "quote": "Maida Hill; 'the cheapest (and tastiest) pint of Guinness I've ever had in London'."
       }
     ]
   },
@@ -207004,75 +209769,6 @@
       }
     ]
   },
-  "starofbethnalgreen": {
-    "name": "The Star of Bethnal Green",
-    "topics": [
-      "karaoke",
-      "sports-bars"
-    ],
-    "sourceCount": 7,
-    "tierSpread": "B3 C3 E1",
-    "tierCount": 3,
-    "hasAward": false,
-    "byTopic": {
-      "karaoke": {
-        "sourceCount": 6,
-        "tierSpread": "B3 C2 E1",
-        "tierCount": 3,
-        "hasAward": false
-      },
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "SquareMeal",
-        "url": "https://www.squaremeal.co.uk/event-party-venues/team-building/best-karaoke-london_9460",
-        "quote": "'Powered by the team behind Lucky Voice'; up to 15."
-      },
-      {
-        "tier": "B",
-        "source": "The Sauce",
-        "url": "https://thesaucemag.com/london-karaoke-bars/",
-        "quote": "Visited for the piece: five new themed rooms under the name Karaoke Heaven - Studio 54, Viper, Pink Heart, Wild and Rainbow."
-      },
-      {
-        "tier": "B",
-        "source": "LondonWorld",
-        "url": "https://www.londonworld.com/whats-on/best-places-karaoke-london-bars-5162168",
-        "quote": "One entry, 'The Star of...', covering the group's pubs: Bethnal Green's 'solid karaoke room that fits 15 people'."
-      },
-      {
-        "tier": "C",
-        "source": "Secret London",
-        "url": "https://secretldn.com/karaoke-bars-london/",
-        "quote": "'Raucous karaoke nights'; a karaoke room for up to 20 with over 15,000 songs."
-      },
-      {
-        "tier": "C",
-        "source": "The Nudge",
-        "url": "https://thenudge.com/the-best-karaoke-bars-in-london/",
-        "quote": "Room powered by Lucky Voice, 15,000 songs; £49-139 an hour."
-      },
-      {
-        "tier": "C",
-        "source": "Pub Guide London",
-        "url": "https://pubguidelondon.com/blog/best-pubs-watch-football.html",
-        "quote": "Bethnal Green."
-      },
-      {
-        "tier": "E",
-        "source": "Reddit",
-        "url": "https://www.reddit.com/r/london/comments/1gsa49s/karaoke_room_recommendations/",
-        "quote": "Booked before; 'I don't remember them being extortionate like Lucky Voice!'"
-      }
-    ]
-  },
   "lankwaifong": {
     "name": "Lan Kwai Fong",
     "topics": [
@@ -208034,32 +210730,6 @@
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/londons-best-private-karaoke-rooms",
         "quote": "Spitalfields, from £8pp an hour."
-      }
-    ]
-  },
-  "puttputtandkaraoke": {
-    "name": "Putt Putt & Karaoke",
-    "topics": [
-      "karaoke"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "karaoke": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/londons-best-private-karaoke-rooms",
-        "quote": "Streatham Hill, minimum spends from £250."
       }
     ]
   },
@@ -223383,32 +226053,6 @@
       }
     ]
   },
-  "barleymowmarylebone": {
-    "name": "The Barley Mow, Marylebone",
-    "topics": [
-      "most-beautiful-pubs"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "A1",
-    "tierCount": 1,
-    "hasAward": true,
-    "byTopic": {
-      "most-beautiful-pubs": {
-        "sourceCount": 1,
-        "tierSpread": "A1",
-        "tierCount": 1,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "CAMRA",
-        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
-        "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (W1U 6QW)"
-      }
-    ]
-  },
   "princealfred": {
     "name": "The Prince Alfred",
     "topics": [
@@ -223530,32 +226174,6 @@
         "source": "CAMRA",
         "url": "https://camra.org.uk/heritage-pubs/national-inventory",
         "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (E6 1PW); and CAMRA Pub Design Awards 2022 - Community Local, winner: £1.5m restoration of the 1899 pub, seven-bar layout and coloured glass skylight restored"
-      }
-    ]
-  },
-  "coachandhorsessoho": {
-    "name": "Coach & Horses, Soho",
-    "topics": [
-      "most-beautiful-pubs"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "A1",
-    "tierCount": 1,
-    "hasAward": true,
-    "byTopic": {
-      "most-beautiful-pubs": {
-        "sourceCount": 1,
-        "tierSpread": "A1",
-        "tierCount": 1,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "CAMRA",
-        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
-        "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (W1D 5DH)"
       }
     ]
   },
@@ -223913,32 +226531,6 @@
         "source": "Pub Guide London",
         "url": "https://pubguidelondon.com/blog/best-pubs-watch-football.html",
         "quote": "East Dulwich."
-      }
-    ]
-  },
-  "blythehilltavern": {
-    "name": "Blythe Hill Tavern",
-    "topics": [
-      "most-beautiful-pubs"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "A1",
-    "tierCount": 1,
-    "hasAward": true,
-    "byTopic": {
-      "most-beautiful-pubs": {
-        "sourceCount": 1,
-        "tierSpread": "A1",
-        "tierCount": 1,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "CAMRA",
-        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
-        "quote": "CAMRA National Inventory of Historic Pub Interiors - three stars, 'of outstanding national historic importance' (SE23 1JB)"
       }
     ]
   },
@@ -225572,32 +228164,6 @@
         "source": "CAMRA",
         "url": "https://camra.org.uk/heritage-pubs/national-inventory",
         "quote": "CAMRA National Inventory of Historic Pub Interiors - two stars, 'of very special national historic importance' (W7 2DT)"
-      }
-    ]
-  },
-  "oldjustice": {
-    "name": "The Old Justice",
-    "topics": [
-      "most-beautiful-pubs"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "A1",
-    "tierCount": 1,
-    "hasAward": true,
-    "byTopic": {
-      "most-beautiful-pubs": {
-        "sourceCount": 1,
-        "tierSpread": "A1",
-        "tierCount": 1,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "CAMRA",
-        "url": "https://camra.org.uk/heritage-pubs/national-inventory",
-        "quote": "CAMRA National Inventory of Historic Pub Interiors - two stars, 'of very special national historic importance' (SE16 4TY)"
       }
     ]
   },
@@ -238293,6 +240859,1061 @@
       }
     ]
   },
+  "skandihus": {
+    "name": "SkandiHus",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B3 C4",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 7,
+        "tierSpread": "B3 C4",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for getting inspiration. Danish ceramicist Stine Dulong's studios, two in Hackney and one in Walthamstow; taster first, or six, eight or 12-week courses."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "turningearth": {
+    "name": "Turning Earth",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B2 C4",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C4",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for stepping it up a gear. Hoxton, Highgate and Leyton; classes plus an open-access members' studio."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/",
+        "quote": "Best open-access studio; Highgate, Tottenham, Hoxton, Leyton."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "kilnrooms": {
+    "name": "The Kiln Rooms",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B3 C4",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 7,
+        "tierSpread": "B3 C4",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for a beginner's guide. Four-and-a-half-hour taster sessions and five or 12-week beginners' courses."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for meditative painting."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/",
+        "quote": "Listed as 'The Kiln Room'."
+      }
+    ]
+  },
+  "kanalondon": {
+    "name": "Kana London",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B3 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 4,
+        "tierSpread": "B3 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for building technique. Classes of 3-5 people with Ana Kerin; five-week hand-building course."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "crownworkspottery": {
+    "name": "Crown Works Pottery",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 8,
+    "tierSpread": "B4 C4",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 8,
+        "tierSpread": "B4 C4",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for mastering the wheel. Weekend intensive throwing courses in Bethnal Green."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for experienced potters."
+      },
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "ceramicsstudiocoop": {
+    "name": "Ceramics Studio Co-op",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B2 C3",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 5,
+        "tierSpread": "B2 C3",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for ethical learning. Deptford cooperative; 12-week courses and one-off workshops."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "hackneycityfarm": {
+    "name": "Hackney City Farm",
+    "topics": [
+      "pottery-classes",
+      "unusual"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "unusual": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for family-friendly classes. Drop-in pottery several evenings a week, kids' workshops at weekends."
+      },
+      {
+        "tier": "C",
+        "source": "Away to the City",
+        "url": "https://awaytothecity.com/unique-things-to-do-in-london/"
+      }
+    ]
+  },
+  "claytime": {
+    "name": "Clay Time",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B3 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/things-to-do/the-best-pottery-classes-in-london",
+        "quote": "Best for an artistic approach. Not-for-profit community studio; painting drop-ins, two-hour wheel tasters to full-day courses."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london",
+        "quote": "Best for those keen to get little ones involved. Non-profit; two-hour sessions. 168 Blackstock Road, Highbury."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for one-offs. 'A very no frills, get straight into it kind of space.'"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/",
+        "quote": "Listed as Claytime Pottery Place, 168 Blackstock Road, N5 1HA, plus Highgate."
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/",
+        "quote": "Listed as Claytime Pottery Place, Highbury; child-friendly sessions, adult one-day throwing courses."
+      }
+    ]
+  },
+  "ceramicssculpturestudio": {
+    "name": "Ceramics Sculpture Studio",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "melisadora": {
+    "name": "Melisa Dora",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      }
+    ]
+  },
+  "cloverlee": {
+    "name": "Clover Lee",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "jessjos": {
+    "name": "Jess Jos",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B1 C4",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 5,
+        "tierSpread": "B1 C4",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "socialpotterylondon": {
+    "name": "Social Pottery London",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B2 C3 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/culture/the-best-pottery-ceramics-classes-in-london",
+        "quote": "Listed as 'Social Pottery Painting'."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for wholesome friend dates."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Alice Heather (YouTube)",
+        "url": "https://www.youtube.com/@alicevheather",
+        "quote": "'Social Pottery, Camden' linked in the description."
+      }
+    ]
+  },
+  "studiopotterylondon": {
+    "name": "Studio Pottery London",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for artists."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "potterycafe": {
+    "name": "Pottery Café",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for taking kids (or beginners). Fulham and Battersea; decorating only."
+      }
+    ]
+  },
+  "myo": {
+    "name": "M.Y.O",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/culture/the-best-pottery-classes-in-london",
+        "quote": "Best for chilled vibes. Make Your Own, creative classes."
+      }
+    ]
+  },
+  "countyhallpottery": {
+    "name": "County Hall Pottery",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      }
+    ]
+  },
+  "potterystudioldn": {
+    "name": "Pottery Studio LDN",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      }
+    ]
+  },
+  "mudgangpotterystudio": {
+    "name": "Mud Gang Pottery Studio",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      }
+    ]
+  },
+  "izzyletty": {
+    "name": "Izzy Letty",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      }
+    ]
+  },
+  "earthworksceramicsstudios": {
+    "name": "Earthworks Ceramics Studios",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Livingetc",
+        "url": "https://www.livingetc.com/features/best-london-pottery-courses"
+      }
+    ]
+  },
+  "stonewarestudios": {
+    "name": "Stoneware Studios",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "columbiaroadclay": {
+    "name": "Columbia Road Clay",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "claphampottery": {
+    "name": "Clapham Pottery",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/",
+        "quote": "Best pottery classes for hand building."
+      }
+    ]
+  },
+  "parademewspottery": {
+    "name": "Parade Mews Pottery",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/the-best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "meiroceramics": {
+    "name": "Meiro Ceramics",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      }
+    ]
+  },
+  "freyasclayclub": {
+    "name": "Freya's Clay Club",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
+  "cernamic": {
+    "name": "Cernamic",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "artplay": {
+    "name": "Art Play",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Candace Abroad",
+        "url": "https://candaceabroad.com/best-pottery-classes-in-london/"
+      }
+    ]
+  },
+  "stuffandfings": {
+    "name": "Stuff and Fings",
+    "topics": [
+      "pottery-classes"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pottery-classes": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/pottery-classes-london/"
+      }
+    ]
+  },
   "dukeofedinburgh": {
     "name": "The Duke of Edinburgh",
     "topics": [
@@ -239447,31 +243068,6 @@
       }
     ]
   },
-  "tirnanog": {
-    "name": "Tir Na Nog",
-    "topics": [
-      "pub-gardens"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pub-gardens": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/bars/beer-gardens-london-pubs-bars-outside-drinking-b1165136.html"
-      }
-    ]
-  },
   "perryhill": {
     "name": "Perry Hill",
     "topics": [
@@ -240206,31 +243802,6 @@
   },
   "ram": {
     "name": "The Ram",
-    "topics": [
-      "pub-gardens"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pub-gardens": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/bars/beer-gardens-london-pubs-bars-outside-drinking-b1165136.html"
-      }
-    ]
-  },
-  "skehans": {
-    "name": "Skehans",
     "topics": [
       "pub-gardens"
     ],
@@ -243368,105 +246939,6 @@
       }
     ]
   },
-  "netil360": {
-    "name": "Netil 360",
-    "topics": [
-      "pub-gardens",
-      "rooftop",
-      "rooftop-bars"
-    ],
-    "sourceCount": 12,
-    "tierSpread": "B5 C6 D1",
-    "tierCount": 3,
-    "hasAward": false,
-    "byTopic": {
-      "pub-gardens": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "rooftop-bars": {
-        "sourceCount": 10,
-        "tierSpread": "B4 C5 D1",
-        "tierCount": 3,
-        "hasAward": false
-      },
-      "rooftop": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/bars-pubs/londons-best-rooftop-bars",
-        "quote": "Ranked #12 of 15. As written: 'Netil360'."
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/rooftop-bars-london"
-      },
-      {
-        "tier": "B",
-        "source": "Conde Nast Traveller",
-        "url": "https://www.cntraveller.com/gallery/rooftop-bars-london",
-        "quote": "As written: 'Netil 360, Hackney'."
-      },
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/bars/the-best-rooftop-bars-in-london-b1217839.html"
-      },
-      {
-        "tier": "B",
-        "source": "The Sauce",
-        "url": "https://thesaucemag.com/london-rooftop-restaurants/"
-      },
-      {
-        "tier": "C",
-        "source": "Beer Is My Life",
-        "url": "https://beerismylife.com/beer/travel/best-beer-gardens-in-london/"
-      },
-      {
-        "tier": "C",
-        "source": "The Rooftop Guide",
-        "url": "https://www.therooftopguide.com/rooftop-bars-in-london.html"
-      },
-      {
-        "tier": "C",
-        "source": "Where's The Rooftop?",
-        "url": "https://wherestherooftop.com/2024/02/27/the-best-rooftop-bars-in-london-with-a-view/",
-        "quote": "As written: 'Netil 360 – London Fields'."
-      },
-      {
-        "tier": "C",
-        "source": "The Nudge",
-        "url": "https://thenudge.com/best-rooftop-bars-in-london/",
-        "quote": "As written: 'Netil360'."
-      },
-      {
-        "tier": "C",
-        "source": "East London Girl",
-        "url": "https://eastlondongirl.com/11-best-rooftops-in-london/",
-        "quote": "As written: 'NT’s Bar / Netil 360'."
-      },
-      {
-        "tier": "C",
-        "source": "Blogger at Large",
-        "url": "https://www.bloggeratlarge.com/10-top-rooftop-bars-in-london/"
-      },
-      {
-        "tier": "D",
-        "source": "Wander Beyond (YouTube)",
-        "url": "https://www.youtube.com/@WanderBeyond-YT"
-      }
-    ]
-  },
   "grapeslimehouse": {
     "name": "The Grapes, Limehouse",
     "topics": [
@@ -243738,6 +247210,734 @@
         "tier": "D",
         "source": "Ugo Arinzeh (YouTube)",
         "url": "https://www.youtube.com/@UgoArinzeh"
+      }
+    ]
+  },
+  "rollernation": {
+    "name": "Roller Nation",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "C5 D2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 7,
+        "tierSpread": "C5 D2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "117 Bruce Grove, N17 6UR. 'Closest thing London has to a proper American roller disco, and it's our favourite place to skate in the city.' Started in Vauxhall. Thursday to Sunday. Best for a night out."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london",
+        "quote": "Bruce Grove, Tottenham."
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113",
+        "quote": "London's only purpose-built nightclub on wheels; Family Jam Saturday afternoons 12-5pm for ages 5-14."
+      },
+      {
+        "tier": "C",
+        "source": "Slick Willies",
+        "url": "https://www.slickwillies.co.uk/blogs/news/roller-discos-you-can-find-in-london",
+        "quote": "The standout permanent venue, widely regarded as the home of roller disco in the city."
+      },
+      {
+        "tier": "D",
+        "source": "Mellow Moves (YouTube)",
+        "url": "https://www.youtube.com/@mellow_moves",
+        "quote": "Roll On London opening night at Roller Nation."
+      },
+      {
+        "tier": "D",
+        "source": "Megz (YouTube)",
+        "url": "https://www.youtube.com/@megankwashi",
+        "quote": "Birthday night out with friends."
+      }
+    ]
+  },
+  "kingscrossrollerrink": {
+    "name": "King's Cross Roller Rink",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Lewis Cubitt Square; Christmas 2026 roller rink in place of ice, 26 November to 22 December; 45-minute sessions from 11am, 7pm adults only."
+      }
+    ]
+  },
+  "skatinghaven": {
+    "name": "Skating Haven",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "C4",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 4,
+        "tierSpread": "C4",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Newham Leisure Centre, E13 8SD. Sunday family discos 1-3pm, £13.50 with kit, lesson and booking fee. Best for kids."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london",
+        "quote": "Roller disco for families."
+      },
+      {
+        "tier": "C",
+        "source": "Slick Willies",
+        "url": "https://www.slickwillies.co.uk/blogs/news/roller-discos-you-can-find-in-london",
+        "quote": "Newham Leisure Centre, family roller discos often on Sundays, ages 5+."
+      }
+    ]
+  },
+  "rollhappy": {
+    "name": "Roll Happy",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Adult classes in Brixton, Camden, Holborn, Farringdon; six-week courses £100, social skates £10. Best for learning as an adult."
+      }
+    ]
+  },
+  "isleofskating": {
+    "name": "Isle of Skating",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Has taught 6,000+ people; course graduates get free entry to a Roller Nation party."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "londonrollerderby": {
+    "name": "London Roller Derby",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "UK's first roller derby league, formed April 2006."
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113"
+      }
+    ]
+  },
+  "zebraskate": {
+    "name": "Zebra Skate",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Holiday camps for 5-12s in Kensington Gardens and Clapham Common; private lessons from £80 an hour."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113"
+      }
+    ]
+  },
+  "easysaturdayskate": {
+    "name": "Easy Saturday Skate",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Pagoda, Battersea Park, Saturdays 10.30am, free. Best for free."
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113",
+        "quote": "Pagoda, Battersea Park, Saturdays 10.30am, free, two laps."
+      }
+    ]
+  },
+  "playtone": {
+    "name": "Play Tone",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=28003",
+        "quote": "Skating fitness classes and pop-up roller discos, Southwark and Bruce Grove."
+      }
+    ]
+  },
+  "londonfridaynightskate": {
+    "name": "London Friday Night Skate",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/",
+        "quote": "Two-hour marshalled skate from Wellington Arch, Hyde Park Corner, shortly before 8pm; Sunday Stroll 2pm from Serpentine Road."
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113",
+        "quote": "Free weekly marshalled street skates; Friday 8pm from Wellington Arch, Sunday Stroll 2pm Serpentine Road."
+      }
+    ]
+  },
+  "wheelsandwheelchairs": {
+    "name": "Wheels & Wheelchairs",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113",
+        "quote": "Saturdays in Battersea Park; skaters push wheelchair users three laps (five miles)."
+      }
+    ]
+  },
+  "londonskate": {
+    "name": "London Skate",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      }
+    ]
+  },
+  "baysixty6": {
+    "name": "BaySixty6",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/",
+        "quote": "Skate park under the Westway; Roller Thursday last Thursday of the month; registration needed."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "londonskatersspeedteam": {
+    "name": "LondonSkaters Speed Team",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/roller-skating-in-london/"
+      }
+    ]
+  },
+  "alexandrapalaceskatepark": {
+    "name": "Alexandra Palace Skatepark",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "churchhousegardensskatepark": {
+    "name": "Church House Gardens Skatepark",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "cantelowesskatepark": {
+    "name": "Cantelowes Skatepark",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "charltonparkskatepark": {
+    "name": "Charlton Park Skatepark",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "gurnellskatepark": {
+    "name": "Gurnell Skatepark",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      }
+    ]
+  },
+  "flippersrollerboogiepalace": {
+    "name": "Flipper's Roller Boogie Palace",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113"
+      }
+    ]
+  },
+  "sk8city": {
+    "name": "Sk8 City",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/roller-skating-in-london",
+        "quote": "Roller disco with live DJs; locations vary."
+      },
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113",
+        "quote": "Byron Hall, Harrow: family sessions, half-term discos and 18+ nights."
+      },
+      {
+        "tier": "C",
+        "source": "Slick Willies",
+        "url": "https://www.slickwillies.co.uk/blogs/news/roller-discos-you-can-find-in-london"
+      }
+    ]
+  },
+  "londonskatecentre": {
+    "name": "London Skate Centre",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113"
+      }
+    ]
+  },
+  "londonskatecrew": {
+    "name": "London Skate Crew",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "The London Mother",
+        "url": "https://www.thelondonmother.net/?p=9113"
+      }
+    ]
+  },
+  "rollerkings": {
+    "name": "Roller Kings",
+    "topics": [
+      "roller-skating"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "roller-skating": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Slick Willies",
+        "url": "https://www.slickwillies.co.uk/blogs/news/roller-discos-you-can-find-in-london"
       }
     ]
   },
@@ -249759,50 +253959,6 @@
         "tier": "B",
         "source": "Luxury London",
         "url": "https://luxurylondon.co.uk/taste/food/best-oyster-bars-in-london/"
-      }
-    ]
-  },
-  "cow": {
-    "name": "The Cow",
-    "topics": [
-      "seafood",
-      "sports-bars"
-    ],
-    "sourceCount": 3,
-    "tierSpread": "B3",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "seafood": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "sports-bars": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-seafood-restaurants-london"
-      },
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/bars-pubs/football-pubs-in-london",
-        "quote": "#26 of 42. As 'The Cow'. Stratford The Cow is so close to West Ham’s London Stadium, you’ll be able to feel the buzz from the ground from within the boozer. The pub is regular"
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/pubs/football-pubs-in-london",
-        "quote": "1096 reviews Where: 4 Chestnut Plaza, Montfichet Road, Stratford, E20 1GL Sports: football Subscriptions: Sky Sports Located just a stone's from away"
       }
     ]
   },
@@ -258342,32 +262498,6 @@
       }
     ]
   },
-  "kenton": {
-    "name": "The Kenton",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/pubs/football-pubs-in-london",
-        "quote": "260 reviews Where: 38, Kenton Road, Hackney, E9 7AB Sports: football Subscriptions: Sky Sports and TNT Sports Boasting four screens around the pub, al"
-      }
-    ]
-  },
   "goosewalthamstow": {
     "name": "The Goose Walthamstow",
     "topics": [
@@ -259563,64 +263693,6 @@
       }
     ]
   },
-  "homeboy": {
-    "name": "Homeboy",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/attractions/six-nations-pubs-bars-london-where-to-watch-b1266616.html",
-        "quote": "Gaelic charm: Homeboy on Essex Road will extend its Irish hospitality to a new hidden pub Best for Ireland fans This Irish bar from Aaron Wall has som"
-      }
-    ]
-  },
-  "gibneys": {
-    "name": "Gibney's",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/attractions/six-nations-pubs-bars-london-where-to-watch-b1266616.html",
-        "quote": "As 'Gibney’s London'. @lateef.photography For Irish fans and everyone Gibney’s, the basement saloon bar just off the Old Street roundabout, will be screening all the games"
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/restaurants-and-pubs-for-watching-football",
-        "quote": "As 'Gibney's London'. Save spot 70 City Road, London, England EC1Y 2AS $ $ $ $ Pub Old Street Perfect For: Drinking Great Beer Casual Dinners Watching Sports Eating At The"
-      }
-    ]
-  },
   "cornerpin": {
     "name": "The Corner Pin",
     "topics": [
@@ -259921,38 +263993,6 @@
         "source": "SquareMeal",
         "url": "https://www.squaremeal.co.uk/restaurants/best-for/where-to-watch-six-nations-london_10377",
         "quote": "What: This lovely modern pub is as good a reason as any to head out towards White City - every aspect of the experience has been carefully considered,"
-      }
-    ]
-  },
-  "georgefitzrovia": {
-    "name": "The George, Fitzrovia",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "SquareMeal",
-        "url": "https://www.squaremeal.co.uk/restaurants/best-for/where-to-watch-six-nations-london_10377",
-        "quote": "What: The George is the slightly more central brother of The Cadogan Arms, but don't worry the genes are strong in this family with an equally as soph"
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/restaurants-and-pubs-for-watching-football",
-        "quote": "As 'The George'. Save spot 55 Great Portland St, London, Greater London W1W 7LQ $ $ $ $ British Fitzrovia Perfect For: Impressing Out Of Towners Casual Dinners Big Gro"
       }
     ]
   },
@@ -270390,6 +274430,388 @@
       }
     ]
   },
+  "oxygen": {
+    "name": "Oxygen",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B1 C4 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 6,
+        "tierSpread": "B1 C4 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Mumsnet",
+        "url": "https://www.mumsnet.com/articles/best-trampoline-parks",
+        "quote": "Listed as Oxygen Freejumping."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/best-trampoline-parks-in-london",
+        "quote": "Listed as Oxygen Freejumping, Acton."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/trampoline-park-in-london/",
+        "quote": "Listed as Oxygen Activeplay; 'the first trampoline park in London' (Acton, 2015)."
+      },
+      {
+        "tier": "C",
+        "source": "Hoop",
+        "url": "https://hoop.co.uk/articles/adventure/top-5-places-to-go-trampolining-in-london/",
+        "quote": "Listed as Oxygen-Free Jumping at the O2; 'Little O's' under-fives sessions."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out in England",
+        "url": "https://dayoutinengland.com/?p=11485",
+        "quote": "Listed as Oxygen Freejumping, Acton; also Croydon and the O2."
+      },
+      {
+        "tier": "D",
+        "source": "Shesays Hesays Theysay (YouTube)",
+        "url": "https://www.youtube.com/@shesayshesaystheysay6877",
+        "quote": "The O2 park, filmed for a child's birthday treat."
+      }
+    ]
+  },
+  "flipout": {
+    "name": "Flip Out",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B1 C4 D2",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 7,
+        "tierSpread": "B1 C4 D2",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Mumsnet",
+        "url": "https://www.mumsnet.com/articles/best-trampoline-parks"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/best-trampoline-parks-in-london",
+        "quote": "Brent Cross and Croydon, two entries; Croydon for its SEN sessions."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/trampoline-park-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hoop",
+        "url": "https://hoop.co.uk/articles/adventure/top-5-places-to-go-trampolining-in-london/",
+        "quote": "Brent Cross; dedicated area for under-fives."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out in England",
+        "url": "https://dayoutinengland.com/?p=11485",
+        "quote": "Listed as Flip Out London Trampoline Park, 'near Stratford'."
+      },
+      {
+        "tier": "D",
+        "source": "IBAAD & Family (YouTube)",
+        "url": "https://www.youtube.com/@IBAAD.FAMILY",
+        "quote": "Brent Cross."
+      },
+      {
+        "tier": "D",
+        "source": "Anaya Vlogs UK (YouTube)",
+        "url": "https://www.youtube.com/@AnayaVlogsUK",
+        "quote": "East Ham (#FlipOuteastham)."
+      }
+    ]
+  },
+  "jumpgiantswestlondon": {
+    "name": "Jump Giants West London",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Mumsnet",
+        "url": "https://www.mumsnet.com/articles/best-trampoline-parks",
+        "quote": "Listed among locations as Heathrow."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/best-trampoline-parks-in-london",
+        "quote": "Listed as Jump Giants Trampoline Park, Slough."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/trampoline-park-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out in England",
+        "url": "https://dayoutinengland.com/?p=11485"
+      }
+    ]
+  },
+  "betterextremetrampolineparkbarking": {
+    "name": "Better Extreme Trampoline Park Barking",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/best-trampoline-parks-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Day Out in England",
+        "url": "https://dayoutinengland.com/?p=11485"
+      }
+    ]
+  },
+  "airjumptrampolinepark": {
+    "name": "AirJump Trampoline Park",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Day Out With The Kids",
+        "url": "https://www.dayoutwiththekids.co.uk/hub/things-to-do/best-trampoline-parks-in-london",
+        "quote": "Listed as AirJump Trampoline Park, Kent."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/trampoline-park-in-london/",
+        "quote": "'technically just outside of London' - 5A Lagoon Road, Orpington, BR5 3QX."
+      },
+      {
+        "tier": "C",
+        "source": "Day Out in England",
+        "url": "https://dayoutinengland.com/?p=11485"
+      }
+    ]
+  },
+  "walthamforestfeelgoodcentre": {
+    "name": "Waltham Forest Feel Good Centre",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/trampoline-park-in-london/"
+      }
+    ]
+  },
+  "suttonsportsvillagetrampolineandplaypark": {
+    "name": "Sutton Sports Village Trampoline and Play Park",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/trampoline-park-in-london/"
+      }
+    ]
+  },
+  "jumplondon": {
+    "name": "Jump London",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hoop",
+        "url": "https://hoop.co.uk/articles/adventure/top-5-places-to-go-trampolining-in-london/"
+      }
+    ]
+  },
+  "zapspace": {
+    "name": "ZAPspace",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hoop",
+        "url": "https://hoop.co.uk/articles/adventure/top-5-places-to-go-trampolining-in-london/",
+        "quote": "Stratford."
+      },
+      {
+        "tier": "D",
+        "source": "SandyMakesSense (YouTube)",
+        "url": "https://www.youtube.com/@SandyMakesSense",
+        "quote": "'A crazy indoor trampoline park in London just opened' (2017)."
+      }
+    ]
+  },
+  "sobellleisurecentre": {
+    "name": "Sobell Leisure Centre",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hoop",
+        "url": "https://hoop.co.uk/articles/adventure/top-5-places-to-go-trampolining-in-london/"
+      }
+    ]
+  },
+  "jumpinenfield": {
+    "name": "Jump In Enfield",
+    "topics": [
+      "trampoline-parks"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "trampoline-parks": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Mumsnet",
+        "url": "https://www.mumsnet.com/articles/best-trampoline-parks"
+      }
+    ]
+  },
   "enfesocakbas": {
     "name": "Enfes Ocakbaşı",
     "topics": [
@@ -274250,31 +278672,6 @@
   },
   "coaldropsyard": {
     "name": "Coal Drops Yard",
-    "topics": [
-      "unusual"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "unusual": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "Away to the City",
-        "url": "https://awaytothecity.com/unique-things-to-do-in-london/"
-      }
-    ]
-  },
-  "hackneycityfarm": {
-    "name": "Hackney City Farm",
     "topics": [
       "unusual"
     ],

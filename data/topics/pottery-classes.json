@@ -1,0 +1,17 @@
+{
+  "topic": "pottery-classes",
+  "article": "src/content/articles/pottery-classes-london.md",
+  "headTerm": "Pottery classes",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 9 sources (6 editorial, 2 blogs, 1 YouTube), 30 studios, 14 on 2+. Taster prices and age rules read from each studio's own site on 13 December 2026.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Activity topic, not food: no deal table. Studios counted by brand, branches carried as detail.",
+  "awardBodies": [],
+  "theCountingProblem": "Studios with several sites (Turning Earth, SkandiHus, The Kiln Rooms, Social Pottery) count once. 'Claytime Pottery Place' is Clay Time (CIC, Highbury). Painting-only cafes (Pottery Café) are in scope only for the pottery-painting section.",
+  "knownGaps": [
+    "No judged award exists for pottery classes.",
+    "Video tier is thin: London vlogs film pottery classes but rarely name the studio; one channel named one.",
+    "No Reddit (tier E) - blocked here.",
+    "London x London's 2023 list follows Candace Abroad's order closely; both counted.",
+    "Ceramics Studio Co-op, Ceramics Sculpture Studio, Columbia Road Clay and Freya's Clay Club do not publish taster prices on pages readable here, so the page gives no price for them.",
+    "Kana London: its classes page still lists Gransden Avenue (E8) for older workshops while Candace Abroad says it has moved to Thames Side Studios, 130-150 Hackney Road; the page says only 'Hackney'. Question for Rob."
+  ]
+}

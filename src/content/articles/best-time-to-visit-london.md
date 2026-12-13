@@ -108,7 +108,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 ![A doubles match on an outside grass court at Wimbledon, with the ivy-covered show court and its results boards behind](../../assets/articles/best-time-to-visit-london/wimbledon-championships-court.jpg)
 *Wimbledon, an outside court.*
 
-**August** is peak family-holiday season: the school summer holidays cover essentially the whole month, and the summer bank holiday is **Monday 30 August 2027**. **Notting Hill Carnival** runs that bank holiday weekend: **Saturday 28 August** (the steel band competition), **Sunday 29 August** (J'ouvert and the children's parade) and **Monday 30 August** (the main parade). The average high is 23°C, with slightly more rain than July.
+**August** is peak family-holiday season: the school summer holidays cover essentially the whole month, and the summer bank holiday is **Monday 30 August 2027**. **Notting Hill Carnival** runs that bank holiday weekend: **Saturday 28 August** (the steel band competition), **Sunday 29 August** (J'ouvert and the children's parade) and **Monday 30 August** (the main parade); our [Notting Hill Carnival guide](/articles/notting-hill-carnival/) covers the route and station closures. The average high is 23°C, with slightly more rain than July.
 
 <div data-stay-strip></div>
 
@@ -129,6 +129,8 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 - ✈️ **[The UK ETA Guide](/articles/uk-eta-guide/)** — the £20 permit to sort before you fly, whichever month you land
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)** — where the money really goes once you're here, and what's free
+- 🧳 **[What to Pack for London](/articles/what-to-pack-for-london/)** — clothes for each season, the UK plug and paying for the Tube
+- 🕰️ **[What's Open on Sundays and Bank Holidays](/articles/whats-open-sunday-bank-holidays-london/)** — Sunday trading hours, the 2027 bank holidays and Christmas closures
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)**, **[Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/)** and **[New Year's Eve in London](/articles/new-years-eve-london/)** — the December run in full
 - 🎆 **[Bonfire Night in London](/articles/bonfire-night-london/)** and **[Halloween in London](/articles/halloween-london/)** — the autumn fireworks season
 - 🍂 **[Where to See Autumn Leaves in London](/articles/best-places-autumn-leaves-london/)** — the named trees and the peak weeks

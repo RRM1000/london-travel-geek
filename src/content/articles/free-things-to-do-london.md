@@ -109,7 +109,7 @@ London's national museums charge no entry. What costs money is a special exhibit
 - **[National Maritime Museum and the Queen's House, Greenwich](/articles/cutty-sark-national-maritime-museum-guide/):** both free, daily 10:00 to 17:00. Only the Cutty Sark charges.
 - **Wallace Collection, Manchester Square:** permanent collection free, daily 10:00 to 17:00, closed 24, 25 and 26 December. A Marylebone town house full of French paintings and armour, and quiet.
 - **[Royal Academy of Arts, Piccadilly](/articles/royal-academy-of-arts-guide/):** the John Madejski Fine Rooms show the RA's own collection free, with no booking: Tuesday to Thursday and Sunday 11:00 to 16:00, Friday and Saturday until 21:00. Closed Mondays, and from 4 to 22 January 2027. The main exhibitions are ticketed.
-- **Sir John Soane's Museum, Holborn:** free, Wednesday to Sunday 10:00 to 17:00, no booking, so expect to wait for admission. It is closed Monday and Tuesday, and from 4 to 12 January 2027 for conservation work. More in our [hidden London guide](/articles/hidden-london-secret-places/).
+- **Sir John Soane's Museum, Holborn:** free, Wednesday to Sunday 10:00 to 17:00, no booking, so expect to wait for admission. It is closed Monday and Tuesday, and from 4 to 12 January 2027 for conservation work. Our [Soane's Museum guide](/articles/sir-john-soanes-museum-guide/) has the free tours and the candlelit Lates.
 - **[The Barbican](/articles/barbican-centre-guide/):** the Conservatory is free but ticketed, with day tickets released from 9.30am on each open day to 3 January 2027.
 
 For the full ranking, see [the best museums in London](/articles/best-museums-london/) and [the best galleries](/articles/best-galleries-london/).

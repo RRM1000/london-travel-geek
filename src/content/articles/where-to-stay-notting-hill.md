@@ -326,7 +326,7 @@ A tower on the edge of the park, opposite the Italian Gardens. The upper floors 
 
 ## Notting Hill Carnival
 
-**Carnival 2027 is on Sunday 29 and Monday 30 August**, the August bank holiday weekend. The UK National Panorama steel band competition, which needs a ticket, is on Saturday 28 August. Sunday is the family day, with J'ouvert from 6am and the children's parade; Monday is the adults' parade. Sound systems play from noon to 7pm on both days. The [official Carnival site](https://nhcarnival.org/carnival-info) publishes the full schedule.
+**Carnival 2027 is on Sunday 29 and Monday 30 August**, the August bank holiday weekend. The UK National Panorama steel band competition, which needs a ticket, is on Saturday 28 August. Sunday is the family day, with J'ouvert from 6am and the children's parade; Monday is the adults' parade. Sound systems play from noon to 7pm on both days. The [official Carnival site](https://nhcarnival.org/carnival-info) publishes the full schedule, and our [Notting Hill Carnival guide](/articles/notting-hill-carnival/) covers the route, sound systems, toilets and where to stand.
 
 At the 2026 Carnival, TfL ran these station restrictions on both days:
 
