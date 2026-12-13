@@ -3,7 +3,7 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2026: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-12-10
+updatedAt: 2026-12-13
 reviewBy: 2026-12-14
 sites:
   - london
@@ -34,6 +34,12 @@ faq:
     a: "A Brazilian steakhouse format where waiters carry skewers of grilled meat from table to table and carve onto your plate until you signal that you have had enough. A salad and hot-food bar sits alongside. Preto, Rodizio Rico, Fogo de Chão and Picanha Steakhouse all serve it in London."
   - q: "What is the cheapest all-you-can-eat buffet in London?"
     a: "Mr Wu in Soho lists a Chinese buffet at £9.95 to eat in. The vegetarian Indian buffets on Drummond Street in Euston are £14.95 a head."
+  - q: "What is the best buffet in London?"
+    a: "No judged award exists for buffets, so the honest measure is how many independent lists name one. Of 23 round-ups and video reviews, 11 name the Sunday feast at The Ned in Bank and 8 name The Glasshouse at The Grove near Watford. Royal Nawaab in Perivale and Indian Veg in Islington are next, with five each."
+  - q: "How much is Ned's Feast at The Ned?"
+    a: "£120 a head on Sundays, or £190 with free-flowing Champagne, and £140 or £210 from 29 November to 27 December. Cecconi's Feast, the Italian version in the same building, costs the same. Children three and under eat free and four to 12s pay half."
+  - q: "How much is The Glasshouse buffet at The Grove?"
+    a: "£79 a head Monday to Thursday and £99 from Friday dinner to Sunday, when lobster, beef Wellington and truffle are added. Drinks are extra, under-4s eat free, 4 to 12s pay half, and tables are held for two hours. It is in Chandler's Cross near Watford, under two miles from the Warner Bros. Studio Tour."
   - q: "Do all-you-can-eat restaurants have a time limit?"
     a: "Most do. Ninety minutes is the usual limit at Korean barbecue, tapas and pizza deals; two hours at FeiEr Cottage, DAIU and Jimmy's World Grill. Several charge extra for food left on the plate, such as the £10 a head no-waste charge at Keonbae."
 ---
@@ -41,6 +47,8 @@ faq:
 All-you-can-eat in London is a fixed price for as much food as you can order inside a set time, and the time limit and the table rules matter as much as the price. Each entry below gives the price, the days and the limit as the restaurant lists them, plus the one condition that decides the visit.
 
 > 💡 **The Short Version.**
+> - **The buffet the most lists name:** **Ned's Feast at The Ned** in Bank, every Sunday, £120 a head (£140 in December). 11 of the 23 sources below name it.
+> - **The big one outside London:** **The Glasshouse at The Grove**, near Watford and under two miles from the Harry Potter studio, £79 midweek and £99 at weekends.
 > - **The lowest price:** **Mr Wu** in Soho, a Chinese buffet at £9.95 to eat in.
 > - **Vegetarian Indian:** **Chutneys** and **Diwana Bhel Poori House** in Euston, both £14.95.
 > - **Dim sum and dumplings:** **FeiEr Cottage** in Westminster, £38 for two hours every day; **Ping Pong**, £29.95 on Sundays.
@@ -79,6 +87,49 @@ All-you-can-eat in London is a fixed price for as much food as you can order ins
 | South-east London | Keonbae Kidbrooke; Babur, Forest Hill | Korean barbecue £35; Sunday Indian buffet £27.95 |
 | Wembley and Perivale | DAIU; JRC Global Buffet; Royal Nawaab | Hot pot and barbecue £35; world buffet £26.99; Indian and Pakistani buffet £29.99 |
 | Romford | Cosmo; Braza | World buffet from £22.99; Brazilian grill |
+| Bank and Park Lane | The Ned; InterContinental Park Lane | Sunday feasts £120; Sunday brunch from £59 |
+| Near Watford (Hertfordshire) | The Glasshouse at The Grove | Hotel buffet £79 to £99 |
+
+---
+
+## The buffets the lists agree on
+
+> 📊 **The evidence behind this section.**
+> **23 sources** name **36 buffets** between them: the London round-ups from DesignMyNight, Country & Town House, Secret London, Hot Dinners, Culture Calling and London x London, Harden's, and the YouTube reviewers who film whole buffets. **15 buffets are named by two or more.**
+> *Evidence rebuilt 13 December 2026 · [How we rank →](/how-we-rank/)*
+
+| Buffet | Sources naming it | Style |
+|---|---|---|
+| [The Ned, Bank](#the-ned-bank) | 11 | Sunday feast: lobster, oysters, roasts |
+| [The Glasshouse at The Grove](#the-glasshouse-at-the-grove-near-watford) | 8 | Hotel buffet with live cooking stations |
+| [Royal Nawaab, Perivale](#royal-nawaab-perivale) | 5 | Indian and Pakistani, 120 dishes |
+| [Indian Veg, Islington](#indian-veg-islington) | 5 | Vegetarian Indian |
+| [Sushi Cafe, Battersea](#sushi-cafe-battersea) | 4 | Japanese, 100 dishes |
+| [Babur, Forest Hill](#babur-forest-hill) | 4 | Sunday Indian buffet |
+| [Fogo de Chão, Bishopsgate](#fogo-de-chão-bishopsgate) | 3 | Rodízio with a market table |
+| [Mr Wu, Soho](#mr-wu-soho) | 3 | Chinese, the cheapest here |
+
+The two at the top are the expensive ones, and they are on the lists for different reasons. The round-ups name The Ned: six of the seven written lists include it. The Glasshouse is carried by video, with six YouTube reviews, two of them past a million views, and Harden's.
+
+### The Ned, Bank
+
+*Bank · Sundays · £120, £190 with free-flowing Champagne; £140 and £210 until 27 December · named by 11 sources*
+
+Two eat-as-much-as-you-like Sunday feasts inside the former Midland Bank headquarters on Poultry. [**Ned's Feast**](https://www.thened.com/london/restaurants/neds-feast) runs from noon to 7pm in Millie's Lounge and the booths of The Nickel Bar, among the marble columns of the old banking hall: lobster, oysters, roasts with all the trimmings, salads, then cheese and desserts. [**Cecconi's Feast**](https://www.thened.com/london/restaurants/cecconis-feast), noon to 4pm in Cecconi's and Malibu Kitchen, swaps some of the roast for pasta and pizza and ends on Italian desserts; its £120 includes a glass of prosecco. The price is the same at both, and children aged three and under eat free, with four to 12s at half price. Both book online, parties of six or more included. Of the reviewers, Rayscafe notes that the lobster is boiled in advance and served cold, and Gary Eats titled his video "I wasn't impressed".
+
+### The Glasshouse at The Grove, near Watford
+
+*Chandler's Cross, Hertfordshire · £79 Monday to Thursday, £99 Friday dinner to Sunday · 2-hour tables · named by 8 sources*
+
+The buffet at [The Grove](https://www.thegrove.co.uk/dining/the-glasshouse/), a country-estate hotel in Hertfordshire, filmed for Netflix's *Million Dollar Buffet* with Grace Dent. Chefs cook at live stations in front of you: beef sirloin, lamb leg and rotisserie chicken carved from the joint with Yorkshire puddings, a grill of piri-piri monkfish and lamb rump with chimichurri, sushi and sashimi rolled to order, hand-stretched pizza and fresh pasta, Indian and South-East Asian dishes, a cheese room and a chocolate fountain. From Friday dinner the weekend menu adds unlimited lobster, beef Wellington and fresh truffle. Lunch is 12.30pm to 2pm, Thursday to Sunday, and dinner sittings run 5.30pm to 8.30pm. Under-4s are free and 4 to 12s half price; drinks and a discretionary service charge are on top.
+
+Non-residents book online, and a date with no slots showing is full. It is under two miles from the [Warner Bros. Studio Tour](/articles/harry-potter-studio-tour/) as the crow flies, so a Harry Potter day can end here with a booking made in advance. Without a car, take the train from Euston to Watford Junction (16 to 22 minutes), then a taxi of about two miles.
+
+### InterContinental London Park Lane, Sunday brunch
+
+*Hyde Park Corner · Sundays, 12.30pm to 5pm · £59 Classic, £69 Signature*
+
+A [Sunday brunch](https://parklane.intercontinental.com/dine/sunday-brunch/) in the hotel restaurant at Hyde Park Corner: a hot and cold buffet with à la carte dishes, and at the £69 Signature level the carvery too, with the hotel's beef Wellington; the Duke of Wellington's house, Apsley House, is a few steps away. A glass of English sparkling wine or a Bloody Mary is £10 more. The last sitting is 2.30pm and the buffet closes at 4pm, so arriving late buys less food, not more time. Booking is required, and parking is free with a brunch booking.
 
 ---
 

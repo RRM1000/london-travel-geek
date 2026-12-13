@@ -165,6 +165,8 @@ The photo package covers the green screen broomstick flight and the printed extr
 
 Elsewhere: the **Backlot Café** does burgers, hot dogs and salads halfway round, with outdoor seating facing the Knight Bus. In the entrance hub, before or after, the **Food Hall** serves breakfast until 11:30 and pizzas, pies and burgers after that, the **Dragon Roasted Café** does coffee and the **Frog Café** does hot chocolate, cakes and ice cream. The Food Hall closes at 20:00 at weekends and in school holidays, 17:00 otherwise.
 
+**For dinner afterwards:** The Glasshouse at The Grove, under two miles away in Chandler's Cross, is a hotel buffet with live cooking stations, £79 Monday to Thursday and £99 from Friday dinner to Sunday, with dinner sittings from 5.30pm. Non-residents can only get in with a booking, so make it when you book the tour. Details are in our [all-you-can-eat guide](/articles/all-you-can-eat-london/#the-glasshouse-at-the-grove-near-watford).
+
 ## What is on, and when it is shut
 
 ![Diagon Alley on the Studio Tour, the shopfronts lit purple and red down the length of the crooked street](../../assets/articles/harry-potter-studio-tour/diagon-alley.jpg)

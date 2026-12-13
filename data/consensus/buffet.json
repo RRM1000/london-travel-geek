@@ -1,0 +1,232 @@
+{
+  "cuisine": "buffet",
+  "note": "SCOPE. Buffets in and within reach of London: a fixed price for as much as you like from a spread, including the rodízio grills whose salad and hot bars are self-service, and the Sunday feasts and hotel brunches sold as eat-as-much-as-you-like. Written to feed the existing all-you-can-eat page (src/content/articles/all-you-can-eat-london.md), which already holds this search intent; there is deliberately no separate buffet article. The search 'best buffets in London' returns the same round-ups as 'all you can eat London', and most of them use both words in their titles.\n\nOUTSIDE LONDON, ON PURPOSE. The Glasshouse at The Grove is in Chandler's Cross, Hertfordshire (WD3 4TG), outside Greater London. It is recorded because the sources treat it as a London buffet (Harrison Webb's video is titled 'London's Most Expensive Buffet') and because Rob asked for it by name; the article says plainly where it is and how to get there.\n\nTHE NED. Two Sunday feasts run there: Ned's Feast (Millie's Lounge and The Nickel Bar) and Cecconi's Feast (Cecconi's and Malibu Kitchen). Sources name one, the other or just 'The Ned'. Recorded as one venue, The Ned, because the reader books both at the same address on the same day; the quote keeps what each source called it.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "NO JUDGED AWARD EXISTS FOR BUFFETS IN LONDON. Harden's reviews The Glasshouse at The Grove (tier A) but has no buffet category, and nothing else is judged.",
+    "SQUAREMEAL'S BUFFET LIST (squaremeal.co.uk/restaurants/best-for/the-best-buffets-in-london_9343), DISHCULT'S AND THATSUP'S all refuse the fetcher with 403. SquareMeal's single-venue review of The Glasshouse and Jewish News's review were also refused. Not recorded.",
+    "OPENTABLE'S 'best buffet in London' list (updated 30 June 2026) is read but not counted: opentable.co.uk is on the aggregators list in data/sources.json. Its picks were Cecconi's Sunday Feast at The Ned, Mestizo Chelsea, Bocconcino Mayfair, Sexy Fish, Fogo de Chão Soho, Kinkao, 113 KTV, Azteca Battersea Rise, Art Yard, Royal Lancaster, TĪNG at the Shard and Nine Elms Kitchen.",
+    "TIER E (REDDIT) IS UNREACHABLE from this environment, as on every topic.",
+    "JUMAK39'S BASEMENT BUFFET (C&TH 2024, Secret London 2025) could not be confirmed on the operator's own site, which renders nothing to a fetcher. Left off the page until confirmed.",
+    "GOLDEN BUFFET, TOTTENHAM (Secret London only) has no website and no published price. Left off the page.",
+    "NOBU SHOREDITCH'S WEEKEND BRUNCH BUFFET (Hot Dinners 2023, Mike Chen 2023) could not be confirmed on the hotel's current site. Left off the page."
+  ],
+  "sources": [
+    {
+      "name": "London x London - The best buffet restaurants in London",
+      "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+      "tier": "C",
+      "note": "By Julianna Barnaby, 20 September 2026, updated 3 December 2026. Grouped by style, not ranked. Prices 'checked in September 2026'. Has a useful 'what isn't actually a buffet' section (Dishoom, Bala Baya, Gaucho, Tiroler Hut) - Bala Baya is therefore NOT a buffet despite Secret London naming it.",
+      "names": ["Royal Nawaab", "Indian Veg", "Preto", "Rodizio Rico", "Fogo de Chão", "FeiEr Cottage", "Ping Pong", "Sushi Cafe", "Aroma Buffet", "JRC Global Buffet", "Inamo", "113 KTV", "The Ned", "Eastway Brasserie"],
+      "quotes": {
+        "Royal Nawaab": "If you only do one buffet in London, do this one - over 120 dishes in the Hoover Building, £29.99",
+        "The Ned": "Ned's Feast: lobster and oysters, roasts, a cheese-and-dessert bar under live jazz; £120, £190 with free-flowing Champagne",
+        "Indian Veg": "Islington institution, all-you-can-eat vegetarian curry in a room wallpapered with pro-vegetarian posters",
+        "Sushi Cafe": "Over 100 dishes, one of the few places where the unlimited sushi is made properly; £25.80 midweek",
+        "113 KTV": "Unlimited Korean barbecue for £33, with karaoke rooms downstairs",
+        "Preto": "Best-value rodízio at weekday lunch, £18.95",
+        "Eastway Brasserie": "Weekend hotel breakfast buffet, £28, open to walk-ins"
+      }
+    },
+    {
+      "name": "DesignMyNight - Buffets In London: All You Can Eat Restaurants",
+      "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london",
+      "tier": "B",
+      "note": "Updated 28 September 2026. Numbered 1-12 but listings-led and unranked; several entries are bottomless-drinks or unlimited-wings deals rather than buffets, recorded as the source named them and scoped in the article.",
+      "names": ["The Ned", "Bocconcino", "Inamo", "BrewDog", "Smith's Bar & Grill", "Flight Club", "YO! Sushi", "Ayllu", "Randy's Wing Bar", "Babur", "PizzaLuxe", "Fogo de Chão"],
+      "quotes": {
+        "Babur": "Every Sunday noon to 4pm, a weekly rotating buffet of Indian favourites, £27.95",
+        "The Ned": "Listed first"
+      }
+    },
+    {
+      "name": "Country & Town House - Best Buffets In London",
+      "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/",
+      "tier": "B",
+      "note": "Ellie Smith, 16 September 2024. Unranked. Prices are 2024's.",
+      "names": ["Babur", "JUMAK39", "Sushi Cafe", "Ping Pong", "The Ned", "Jones & Sons", "Indian Veg"],
+      "quotes": {
+        "The Ned": "One of London's most decadent buffets - Ned's Feast in Millie's Lounge on Sundays",
+        "Babur": "Sunday all-day buffet of Indian classics, in the dining room or the Rajasthani marquee tent",
+        "JUMAK39": "Basement all-you-can-eat Korean and Japanese from 5pm daily, £34.99 (2024)"
+      }
+    },
+    {
+      "name": "Secret London - 12 Of The Best Buffets In London To Tuck Into",
+      "url": "https://secretldn.com/best-buffets-in-london/",
+      "tier": "C",
+      "note": "Vaishnavi Pandey, 14 January 2025. Numbered but unranked. Bala Baya is not a buffet (see London x London); recorded as named.",
+      "names": ["Babur", "The Ned", "Golden Buffet", "Royal Nawaab", "Preto", "Indian Veg", "JUMAK39", "Sushi Cafe", "Rodizio Rico", "Tierra Peru", "Bala Baya", "InterContinental London Park Lane"],
+      "quotes": {
+        "The Ned": "The City's most decadent buffet, Sundays at Millie's Lounge",
+        "Golden Buffet": "Family-run Chinese buffet on High Cross Road, Tottenham",
+        "InterContinental London Park Lane": "Sunday brunch buffet 12.30-5pm with live cooking stations and a roast"
+      }
+    },
+    {
+      "name": "Culture Calling - Where To Find All You Can Eat Buffets In London",
+      "url": "https://www.culturecalling.com/london/food-and-drink/features/where-to-find-all-you-can-eat-buffets-in-london",
+      "tier": "C",
+      "note": "Rex Adams, last updated 5 January 2023. Unranked.",
+      "names": ["Jones & Sons", "London Shuffle Club", "Indian Veg", "Sushi Cafe", "The Ned"],
+      "quotes": {
+        "The Ned": "The Feast on Sundays - roasts, lobsters, oysters and cheese",
+        "Jones & Sons": "All-you-can-eat brunch; you cannot order the next round until the whole table has finished"
+      }
+    },
+    {
+      "name": "Hot Dinners - Where to find a great restaurant buffet in London",
+      "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants",
+      "tier": "C",
+      "note": "Gavin Hanly, 17 October 2023. Unranked. Fazenda has since become Fogo de Chão Bishopsgate (same address, 100 Bishopsgate) - recorded under the current name.",
+      "names": ["The Ned", "Babur", "Nobu Shoreditch", "Oxbo", "Fogo de Chão", "Diwana Bhel Poori House"],
+      "quotes": {
+        "The Ned": "Ned's Feast in Millie's Lounge is always crazily popular - lobsters, oysters, devilled eggs, then the roasts",
+        "Babur": "A legendary Sunday buffet",
+        "Fogo de Chão": "As Fazenda: the Market Table comes with the rodízio",
+        "Diwana Bhel Poori House": "Well-regarded vegetarian South Indian lunch buffet"
+      }
+    },
+    {
+      "name": "Harden's - The Glasshouse, The Grove",
+      "url": "https://hardens.com/az/restaurants/chandlers-cross/wd3/the-glasshouse-the-grove.htm",
+      "tier": "A",
+      "note": "Survey-based single-venue entry. Food 3, service 3 ('Good').",
+      "names": ["The Glasshouse at The Grove"],
+      "quotes": { "The Glasshouse at The Grove": "Upmarket food-hall concept; an enticing multi-cuisine spread at a country estate hotel near Watford" }
+    },
+    {
+      "name": "London Unattached - The Glasshouse at The Grove review",
+      "url": "https://www.london-unattached.com/glasshouse-grove-hotel-review/",
+      "tier": "C",
+      "names": ["The Glasshouse at The Grove"],
+      "quotes": { "The Glasshouse at The Grove": "Review; singles out the roast beef, Donald Russell beef aged in house" }
+    },
+    {
+      "name": "Mark Wiens - I Tried the UK's Highest Rated Buffet (1,000 People a Day!)",
+      "url": "https://www.youtube.com/@MarkWiens",
+      "tier": "D",
+      "note": "Video U6RDkuK1Emc, 2 July 2026, 1.4M views.",
+      "names": ["The Glasshouse at The Grove"],
+      "quotes": { "The Glasshouse at The Grove": "Over 1,000 people a day, 8 live cooking stations, oysters, lobster, sushi, a cheese room" }
+    },
+    {
+      "name": "Gary Eats - The Glasshouse, Ned's Feast and Mr Wu",
+      "url": "https://www.youtube.com/@GaryEats",
+      "tier": "D",
+      "note": "One channel, three videos: FUp9hqC_8bM (Grove, Feb 2024, 1.1M views), 2025 Grove return ('UK's best luxury buffet', 447k), Ned's Feast (2024, 215k, 'I wasn't impressed'), Mr Wu (fWjKhyXQqzQ, July 2025, 631k).",
+      "names": ["The Glasshouse at The Grove", "The Ned", "Mr Wu"],
+      "quotes": {
+        "The Glasshouse at The Grove": "'The UK's best luxury buffet'",
+        "The Ned": "'Reviewing the UK's most expensive £100 buffet - I wasn't impressed'",
+        "Mr Wu": "'The UK's cheapest buffet', £5 takeaway"
+      }
+    },
+    {
+      "name": "Mike Chen / Strictly Dumpling - Netflix's Million Dollar Buffet; Nobu brunch",
+      "url": "https://www.youtube.com/@strictlydumpling",
+      "tier": "D",
+      "note": "One creator across two channels (@strictlydumpling and @strictlydumplingshorts, 'Mike Chen Clips'), merged by hand. Grove video Nov 2026 (200k + 170k). Nobu Shoreditch brunch 2023 (606k).",
+      "names": ["The Glasshouse at The Grove", "Nobu Shoreditch"],
+      "quotes": { "The Glasshouse at The Grove": "'I traveled 2 hours to try Netflix's Million Dollar Buffet in Watford'" }
+    },
+    {
+      "name": "Randomly Food - £13 vs £91 buffet in London",
+      "url": "https://www.youtube.com/@RandomlyFood",
+      "tier": "D",
+      "note": "JOIVJ5gwLzc, April 2025.",
+      "names": ["Mr Wu", "The Glasshouse at The Grove"],
+      "quotes": { "Mr Wu": "The budget pick", "The Glasshouse at The Grove": "'A full-on gourmet experience'" }
+    },
+    {
+      "name": "ElenaAndCary - We Tried Britain's Most Luxurious Buffet",
+      "url": "https://www.youtube.com/@ElenaAndCary",
+      "tier": "D",
+      "names": ["The Glasshouse at The Grove"]
+    },
+    {
+      "name": "Ali Eats The World - The Glasshouse Buffet @ The Grove Hotel Watford",
+      "url": "https://www.youtube.com/@AliEatsTheWorld",
+      "tier": "D",
+      "names": ["The Glasshouse at The Grove"]
+    },
+    {
+      "name": "Sam Wilder - I Tried to Profit at the Most Expensive Buffet in the UK",
+      "url": "https://www.youtube.com/@SamWilder",
+      "tier": "D",
+      "note": "nE4klVw5450, June 2026, 95k. Handle prints as @SamWilder. on YouTube; recorded under the registry's casing.",
+      "names": ["The Ned"],
+      "quotes": { "The Ned": "Ned's Feast, £190 with free-flowing Champagne" }
+    },
+    {
+      "name": "Rayscafe - Best Buffet in London",
+      "url": "https://www.youtube.com/@Rayscafes",
+      "tier": "D",
+      "note": "Qqo74750QC8, November 2024.",
+      "names": ["The Ned"],
+      "quotes": { "The Ned": "Cecconi's Feast: lobster pre-boiled and served cold, pasta and pizza made to order, two hours" }
+    },
+    {
+      "name": "Albertine Sarah - I Paid £120 for this Sunday Roast in London",
+      "url": "https://www.youtube.com/@AlbertineSarah",
+      "tier": "D",
+      "names": ["The Ned"],
+      "quotes": { "The Ned": "Ned's Sunday Feast, £120" }
+    },
+    {
+      "name": "The Magic Geekdom - I Tried the Most Expensive Buffet in the UK (£120)",
+      "url": "https://www.youtube.com/@TheMagicGeekdom",
+      "tier": "D",
+      "names": ["The Ned"]
+    },
+    {
+      "name": "Greeno Eats - London's cheapest buffets",
+      "url": "https://www.youtube.com/@GreenoEats",
+      "tier": "D",
+      "note": "Two videos: Mr Wu (Feb 2026, 58k) and Indian Veg (Feb 2025, 30k).",
+      "names": ["Mr Wu", "Indian Veg"],
+      "quotes": { "Mr Wu": "'The cheapest Chinese buffet in London', 28 Wardour Street", "Indian Veg": "'What I think might be the cheapest buffet in London'" }
+    },
+    {
+      "name": "Curly Views - We Found London's BIGGEST Buffet",
+      "url": "https://www.youtube.com/@curlyviews",
+      "tier": "D",
+      "names": ["Royal Nawaab"],
+      "quotes": { "Royal Nawaab": "Over 100 dishes, unlimited kebabs, curries and biryani" }
+    },
+    {
+      "name": "The Gregg Wallace Way - All-You-Can-Eat Curry Buffet",
+      "url": "https://www.youtube.com/@GreggWallaceOfficial",
+      "tier": "D",
+      "note": "yXegpZ3NkRE, 9 December 2026.",
+      "names": ["Royal Nawaab"],
+      "quotes": { "Royal Nawaab": "The Hoover Building branch, reported to seat 320 buffet diners" }
+    },
+    {
+      "name": "Eshaal's Life Adventures - Is This the Best Halal Buffet in London?",
+      "url": "https://www.youtube.com/@EshaalsLifeAdventures",
+      "tier": "D",
+      "names": ["Royal Nawaab"]
+    },
+    {
+      "name": "Bangali Londoner - Ponchokhana Buffet, Whitechapel",
+      "url": "https://www.youtube.com/@Bangali_Londoner",
+      "tier": "D",
+      "note": "ArS-9oxHEi4, May 2026, 50k.",
+      "names": ["Ponchokhana"],
+      "quotes": { "Ponchokhana": "Unlimited Bengali buffet, more than 35 dishes, £11.99" }
+    }
+  ],
+  "declined": [
+    {
+      "name": "Harrison Webb - I Tried London's Most Expensive Buffet (The Grove)",
+      "url": "https://www.youtube.com/@HarrisonWebb97",
+      "reason": "Likely hosted: the description ends 'Special thank you to Elysia, Jacek and Craig' with a link to thegrove.co.uk/dining. Paid or hosted placement is not evidence."
+    },
+    {
+      "name": "OpenTable - The best buffet in London",
+      "url": "https://www.opentable.co.uk/lists/best-buffet-london",
+      "reason": "Booking platform; listed under aggregators in data/sources.json."
+    }
+  ]
+}

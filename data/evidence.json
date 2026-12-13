@@ -19380,6 +19380,7 @@
     "name": "Smith's Bar & Grill",
     "topics": [
       "barbecue",
+      "buffet",
       "rooftop",
       "seafood"
     ],
@@ -19389,6 +19390,12 @@
     "hasAward": false,
     "byTopic": {
       "barbecue": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "buffet": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -19416,7 +19423,7 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/restaurants/riverside-restaurants-london"
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
       },
       {
         "tier": "B",
@@ -29264,21 +29271,28 @@
     "name": "The Ned",
     "topics": [
       "breakfast-brunch",
+      "buffet",
       "dinner-and-a-show",
       "hotels",
       "hotels-family",
       "hotels-pool",
       "hotels-spa"
     ],
-    "sourceCount": 21,
-    "tierSpread": "B10 C10 E1",
-    "tierCount": 3,
+    "sourceCount": 30,
+    "tierSpread": "B10 C14 D5 E1",
+    "tierCount": 4,
     "hasAward": false,
     "byTopic": {
       "breakfast-brunch": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "buffet": {
+        "sourceCount": 11,
+        "tierSpread": "B2 C4 D5",
+        "tierCount": 3,
         "hasAward": false
       },
       "dinner-and-a-show": {
@@ -29315,6 +29329,18 @@
     "sources": [
       {
         "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london",
+        "quote": "Listed first"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/",
+        "quote": "One of London's most decadent buffets - Ned's Feast in Millie's Lounge on Sundays"
+      },
+      {
+        "tier": "B",
         "source": "The Handbook",
         "url": "https://www.thehandbook.com/londons-best-restaurants-with-live-music/",
         "quote": "As 'The Ned'. Its only live-music dining room is The Parlour, so the mention is filed there."
@@ -29348,16 +29374,6 @@
       },
       {
         "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/blog/best-hotel-pools-london"
-      },
-      {
-        "tier": "B",
-        "source": "Country & Town House",
-        "url": "https://www.countryandtownhouse.com/culture/best-rooftop-pools-london/"
-      },
-      {
-        "tier": "B",
         "source": "The Sauce",
         "url": "https://thesaucemag.com/london-hotels-with-pools/"
       },
@@ -29371,6 +29387,30 @@
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/features/the-ultimate-london-brunch-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "Ned's Feast: lobster and oysters, roasts, a cheese-and-dessert bar under live jazz; £120, £190 with free-flowing Champagne"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/",
+        "quote": "The City's most decadent buffet, Sundays at Millie's Lounge"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/where-to-find-all-you-can-eat-buffets-in-london",
+        "quote": "The Feast on Sundays - roasts, lobsters, oysters and cheese"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants",
+        "quote": "Ned's Feast in Millie's Lounge is always crazily popular - lobsters, oysters, devilled eggs, then the roasts"
       },
       {
         "tier": "C",
@@ -29417,6 +29457,35 @@
         "tier": "C",
         "source": "Love and London",
         "url": "https://loveandlondon.com/london-hotels-with-rooftop-bars/"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats",
+        "quote": "'Reviewing the UK's most expensive £100 buffet - I wasn't impressed'"
+      },
+      {
+        "tier": "D",
+        "source": "Sam Wilder (YouTube)",
+        "url": "https://www.youtube.com/@SamWilder",
+        "quote": "Ned's Feast, £190 with free-flowing Champagne"
+      },
+      {
+        "tier": "D",
+        "source": "Rayscafe (YouTube)",
+        "url": "https://www.youtube.com/@Rayscafes",
+        "quote": "Cecconi's Feast: lobster pre-boiled and served cold, pasta and pizza made to order, two hours"
+      },
+      {
+        "tier": "D",
+        "source": "Albertine Sarah (YouTube)",
+        "url": "https://www.youtube.com/@AlbertineSarah",
+        "quote": "Ned's Sunday Feast, £120"
+      },
+      {
+        "tier": "D",
+        "source": "The Magic Geekdom (YouTube)",
+        "url": "https://www.youtube.com/@TheMagicGeekdom"
       },
       {
         "tier": "E",
@@ -30026,10 +30095,11 @@
     "name": "Jones & Sons",
     "topics": [
       "breakfast-brunch",
-      "british"
+      "british",
+      "buffet"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B1 C2",
+    "sourceCount": 5,
+    "tierSpread": "B2 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -30044,6 +30114,12 @@
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
@@ -30051,6 +30127,11 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/food-and-drink/londons-best-sunday-lunches"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/"
       },
       {
         "tier": "C",
@@ -30061,6 +30142,12 @@
         "tier": "C",
         "source": "Secret London",
         "url": "https://secretldn.com/best-brunch-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/where-to-find-all-you-can-eat-buffets-in-london",
+        "quote": "All-you-can-eat brunch; you cannot order the next round until the whole table has finished"
       }
     ]
   },
@@ -38293,12 +38380,13 @@
     "name": "Inamo",
     "topics": [
       "breakfast-brunch",
+      "buffet",
       "dim-sum",
       "dinner-and-a-show",
       "karaoke"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
+    "sourceCount": 5,
+    "tierSpread": "B2 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -38306,6 +38394,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       },
       "dim-sum": {
@@ -38331,7 +38425,7 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/restaurants/best-dim-sum-london"
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
       },
       {
         "tier": "B",
@@ -38342,6 +38436,11 @@
         "tier": "C",
         "source": "Visit London",
         "url": "https://www.visitlondon.com/things-to-do/food-and-drink/brunch-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
       },
       {
         "tier": "C",
@@ -63715,6 +63814,1206 @@
       }
     ]
   },
+  "royalnawaab": {
+    "name": "Royal Nawaab",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "C2 D3",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 5,
+        "tierSpread": "C2 D3",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "If you only do one buffet in London, do this one - over 120 dishes in the Hoover Building, £29.99"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Curly Views (YouTube)",
+        "url": "https://www.youtube.com/@curlyviews",
+        "quote": "Over 100 dishes, unlimited kebabs, curries and biryani"
+      },
+      {
+        "tier": "D",
+        "source": "The Gregg Wallace Way (YouTube)",
+        "url": "https://www.youtube.com/@GreggWallaceOfficial",
+        "quote": "The Hoover Building branch, reported to seat 320 buffet diners"
+      },
+      {
+        "tier": "D",
+        "source": "Eshaal's Life Adventures (YouTube)",
+        "url": "https://www.youtube.com/@EshaalsLifeAdventures"
+      }
+    ]
+  },
+  "indianveg": {
+    "name": "Indian Veg",
+    "topics": [
+      "buffet",
+      "cheap-eats"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B2 C4 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 5,
+        "tierSpread": "B1 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
+      },
+      "cheap-eats": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-cheap-eats-london"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "Islington institution, all-you-can-eat vegetarian curry in a room wallpapered with pro-vegetarian posters"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/where-to-find-all-you-can-eat-buffets-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "BudgetTraveller",
+        "url": "https://budgettraveller.org/best-cheap-eats-london-guide/"
+      },
+      {
+        "tier": "D",
+        "source": "Greeno Eats (YouTube)",
+        "url": "https://www.youtube.com/@GreenoEats",
+        "quote": "'What I think might be the cheapest buffet in London'"
+      }
+    ]
+  },
+  "preto": {
+    "name": "Preto",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "Best-value rodízio at weekday lunch, £18.95"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      }
+    ]
+  },
+  "rodiziorico": {
+    "name": "Rodizio Rico",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      }
+    ]
+  },
+  "fogodechao": {
+    "name": "Fogo de Chão",
+    "topics": [
+      "buffet",
+      "steak"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "steak": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "Olive Magazine",
+        "url": "https://www.olivemagazine.com/restaurants/london/best-steak-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants",
+        "quote": "As Fazenda: the Market Table comes with the rodízio"
+      }
+    ]
+  },
+  "feiercottage": {
+    "name": "FeiEr Cottage",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
+      }
+    ]
+  },
+  "pingpong": {
+    "name": "Ping Pong",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
+      }
+    ]
+  },
+  "sushicafe": {
+    "name": "Sushi Cafe",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "Over 100 dishes, one of the few places where the unlimited sushi is made properly; £25.80 midweek"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/where-to-find-all-you-can-eat-buffets-in-london"
+      }
+    ]
+  },
+  "aromabuffet": {
+    "name": "Aroma Buffet",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
+      }
+    ]
+  },
+  "jrcglobalbuffet": {
+    "name": "JRC Global Buffet",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/"
+      }
+    ]
+  },
+  "113ktv": {
+    "name": "113 KTV",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "Unlimited Korean barbecue for £33, with karaoke rooms downstairs"
+      }
+    ]
+  },
+  "eastwaybrasserie": {
+    "name": "Eastway Brasserie",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/buffet-restaurants-london/",
+        "quote": "Weekend hotel breakfast buffet, £28, open to walk-ins"
+      }
+    ]
+  },
+  "bocconcino": {
+    "name": "Bocconcino",
+    "topics": [
+      "buffet",
+      "dinner-and-a-show"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "dinner-and-a-show": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/londons-best-restaurants-with-live-music/"
+      }
+    ]
+  },
+  "brewdog": {
+    "name": "BrewDog",
+    "topics": [
+      "buffet",
+      "sports-bars"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      },
+      {
+        "tier": "C",
+        "source": "London Cheapo",
+        "url": "https://londoncheapo.com/entertainment/where-to-watch-the-super-bowl-in-london/",
+        "quote": "Beer fan? Craft beer specialists BrewDog have 40 varieties on tap for you to sample throughout the game which is shown on HD screens, along with Ameri"
+      }
+    ]
+  },
+  "flightclub": {
+    "name": "Flight Club",
+    "topics": [
+      "buffet",
+      "dinner-and-a-show"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "dinner-and-a-show": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/fun-places-to-eat-in-london_9553"
+      }
+    ]
+  },
+  "yosushi": {
+    "name": "YO! Sushi",
+    "topics": [
+      "buffet",
+      "sushi"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 E1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sushi": {
+        "sourceCount": 1,
+        "tierSpread": "E1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      },
+      {
+        "tier": "E",
+        "source": "Reddit",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1x5kzwm/any_cheap_takeaway_sushi_shops/",
+        "quote": "'On top of Kulu': 'not terrible but it's not good'; another reply says it has stopped running the belt at many sites."
+      }
+    ]
+  },
+  "ayllu": {
+    "name": "Ayllu",
+    "topics": [
+      "buffet",
+      "dinner-and-a-show",
+      "fusion",
+      "peruvian"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B4",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "dinner-and-a-show": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "fusion": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "peruvian": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/fun-places-to-eat-in-london_9553"
+      },
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/london-fusion-menus/",
+        "quote": "Labelled 'Peruvian & Japanese'. Oysters with aji amarillo, mango tiger milk and ponzu; salmon and tuna tacos."
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
+        "quote": "#6 of 20. 'An intimate Paddington restaurant' with a Nikkei-forward menu - oysters with truffle and leche de tigre, tuna tataki tiraditos."
+      }
+    ]
+  },
+  "randyswingbar": {
+    "name": "Randy's Wing Bar",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      }
+    ]
+  },
+  "babur": {
+    "name": "Babur",
+    "topics": [
+      "buffet",
+      "indian"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "A2 B3 C2",
+    "tierCount": 3,
+    "hasAward": true,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C2",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "indian": {
+        "sourceCount": 3,
+        "tierSpread": "A2 B1",
+        "tierCount": 2,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-indian-restaurants-in-london"
+      },
+      {
+        "tier": "A",
+        "source": "British Indian Good Food Guide",
+        "url": "https://britishindiangoodfoodguide.com/best-100-indian-restaurants-uk-british-indian-good-food-guide-2025/",
+        "quote": "In the British Indian Good Food Guide 2025 top 100, London section (Forest Hill)"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london",
+        "quote": "Every Sunday noon to 4pm, a weekly rotating buffet of Indian favourites, £27.95"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/",
+        "quote": "Sunday all-day buffet of Indian classics, in the dining room or the Rajasthani marquee tent"
+      },
+      {
+        "tier": "B",
+        "source": "Olive Magazine",
+        "url": "https://www.olivemagazine.com/restaurants/london/best-indian-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants",
+        "quote": "A legendary Sunday buffet"
+      }
+    ]
+  },
+  "pizzaluxe": {
+    "name": "PizzaLuxe",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/all-you-can-eat-restaurants-london"
+      }
+    ]
+  },
+  "jumak39": {
+    "name": "JUMAK39",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-buffets-in-london/",
+        "quote": "Basement all-you-can-eat Korean and Japanese from 5pm daily, £34.99 (2024)"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      }
+    ]
+  },
+  "goldenbuffet": {
+    "name": "Golden Buffet",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/",
+        "quote": "Family-run Chinese buffet on High Cross Road, Tottenham"
+      }
+    ]
+  },
+  "tierraperu": {
+    "name": "Tierra Peru",
+    "topics": [
+      "buffet",
+      "peruvian"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B2 C3 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "peruvian": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
+        "quote": "#4 of 20. 'A Peruvian food stall turned Islington brick-and-mortar on Essex Road... A favourite among London-based Peruvians.' Started as a food stall in Camden."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-peruvian-restaurants-london",
+        "quote": "'At Tierra Peru, it's impossible not to smile... The family-run Peruvian spot in Islington can make a Wednesday night feel like a weekend.' Chef recommends cordero huanuqueño and picante chalaco."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/best-peruvian-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/peruvian-restaurants-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Que tal, Ceci? (YouTube)",
+        "url": "https://www.youtube.com/@CecienUK",
+        "quote": "'El mejor restaurante de comida Peruana en Londres, no lo digo solo yo sino varios Peruanos y extranjeros que van a comer allí siempre. Este restaurante se llama Tierra Peru y está ubicado en Islington.'"
+      }
+    ]
+  },
+  "balabaya": {
+    "name": "Bala Baya",
+    "topics": [
+      "buffet",
+      "middle-eastern"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "middle-eastern": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Fact Magazines",
+        "url": "https://www.factmagazines.com/london/food-london-united-kingdom/feast-from-the-east-15-of-the-best-middle-eastern-restaurants-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/"
+      }
+    ]
+  },
+  "intercontinentallondonparklane": {
+    "name": "InterContinental London Park Lane",
+    "topics": [
+      "buffet",
+      "hotels-accessible"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "hotels-accessible": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-buffets-in-london/",
+        "quote": "Sunday brunch buffet 12.30-5pm with live cooking stations and a roast"
+      },
+      {
+        "tier": "C",
+        "source": "wheelchairtravel.org",
+        "url": "https://wheelchairtravel.org/london-hotels/"
+      }
+    ]
+  },
+  "londonshuffleclub": {
+    "name": "London Shuffle Club",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/where-to-find-all-you-can-eat-buffets-in-london"
+      }
+    ]
+  },
+  "nobushoreditch": {
+    "name": "Nobu Shoreditch",
+    "topics": [
+      "buffet",
+      "japanese"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C2 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "japanese": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants"
+      },
+      {
+        "tier": "C",
+        "source": "Washoku Guide",
+        "url": "https://washoku-guide.com/cities/london/izakaya"
+      },
+      {
+        "tier": "D",
+        "source": "Strictly Dumpling (YouTube)",
+        "url": "https://www.youtube.com/@strictlydumpling"
+      }
+    ]
+  },
+  "oxbo": {
+    "name": "Oxbo",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants"
+      }
+    ]
+  },
+  "diwanabhelpoorihouse": {
+    "name": "Diwana Bhel Poori House",
+    "topics": [
+      "buffet",
+      "halal"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "halal": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-buffets-london-restaurants",
+        "quote": "Well-regarded vegetarian South Indian lunch buffet"
+      },
+      {
+        "tier": "C",
+        "source": "halalgirlabouttown.com",
+        "url": "https://www.halalgirlabouttown.com/20-affordable-halal-restaurants-in-london/"
+      }
+    ]
+  },
+  "glasshouseatthegrove": {
+    "name": "The Glasshouse at The Grove",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 8,
+    "tierSpread": "A1 C1 D6",
+    "tierCount": 3,
+    "hasAward": true,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 8,
+        "tierSpread": "A1 C1 D6",
+        "tierCount": 3,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Harden's",
+        "url": "https://hardens.com/az/restaurants/chandlers-cross/wd3/the-glasshouse-the-grove.htm",
+        "quote": "Upmarket food-hall concept; an enticing multi-cuisine spread at a country estate hotel near Watford"
+      },
+      {
+        "tier": "C",
+        "source": "London Unattached",
+        "url": "https://www.london-unattached.com/glasshouse-grove-hotel-review/",
+        "quote": "Review; singles out the roast beef, Donald Russell beef aged in house"
+      },
+      {
+        "tier": "D",
+        "source": "Mark Wiens (YouTube)",
+        "url": "https://www.youtube.com/@MarkWiens",
+        "quote": "Over 1,000 people a day, 8 live cooking stations, oysters, lobster, sushi, a cheese room"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats",
+        "quote": "'The UK's best luxury buffet'"
+      },
+      {
+        "tier": "D",
+        "source": "Strictly Dumpling (YouTube)",
+        "url": "https://www.youtube.com/@strictlydumpling",
+        "quote": "'I traveled 2 hours to try Netflix's Million Dollar Buffet in Watford'"
+      },
+      {
+        "tier": "D",
+        "source": "Randomly Food (YouTube)",
+        "url": "https://www.youtube.com/@RandomlyFood",
+        "quote": "'A full-on gourmet experience'"
+      },
+      {
+        "tier": "D",
+        "source": "ElenaAndCary (YouTube)",
+        "url": "https://www.youtube.com/@ElenaAndCary"
+      },
+      {
+        "tier": "D",
+        "source": "Ali Eats The World (YouTube)",
+        "url": "https://www.youtube.com/@AliEatsTheWorld"
+      }
+    ]
+  },
+  "mrwu": {
+    "name": "Mr Wu",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "D3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 3,
+        "tierSpread": "D3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats",
+        "quote": "'The UK's cheapest buffet', £5 takeaway"
+      },
+      {
+        "tier": "D",
+        "source": "Randomly Food (YouTube)",
+        "url": "https://www.youtube.com/@RandomlyFood",
+        "quote": "The budget pick"
+      },
+      {
+        "tier": "D",
+        "source": "Greeno Eats (YouTube)",
+        "url": "https://www.youtube.com/@GreenoEats",
+        "quote": "'The cheapest Chinese buffet in London', 28 Wardour Street"
+      }
+    ]
+  },
+  "ponchokhana": {
+    "name": "Ponchokhana",
+    "topics": [
+      "buffet"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "buffet": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Bangali Londoner (YouTube)",
+        "url": "https://www.youtube.com/@Bangali_Londoner",
+        "quote": "Unlimited Bengali buffet, more than 35 dishes, £11.99"
+      }
+    ]
+  },
   "hanbaagaasuuteeki": {
     "name": "Hanbaagaasuuteeki",
     "topics": [
@@ -68993,36 +70292,6 @@
         "tier": "C",
         "source": "halalgirlabouttown.com",
         "url": "https://www.halalgirlabouttown.com/20-affordable-halal-restaurants-in-london/"
-      }
-    ]
-  },
-  "indianveg": {
-    "name": "Indian Veg",
-    "topics": [
-      "cheap-eats"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
-    "hasAward": false,
-    "byTopic": {
-      "cheap-eats": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
-        "tierCount": 2,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-cheap-eats-london"
-      },
-      {
-        "tier": "C",
-        "source": "BudgetTraveller",
-        "url": "https://budgettraveller.org/best-cheap-eats-london-guide/"
       }
     ]
   },
@@ -94592,37 +95861,6 @@
       }
     ]
   },
-  "bocconcino": {
-    "name": "Bocconcino",
-    "topics": [
-      "dinner-and-a-show"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "dinner-and-a-show": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/restaurants/restaurants-with-entertainment",
-        "quote": "Listed twice, as 'Bocconcino Restaurants' and 'Bocconcino Mayfair'."
-      },
-      {
-        "tier": "B",
-        "source": "The Handbook",
-        "url": "https://www.thehandbook.com/londons-best-restaurants-with-live-music/"
-      }
-    ]
-  },
   "albertsschloss": {
     "name": "Albert's Schloss",
     "topics": [
@@ -94683,62 +95921,6 @@
       }
     ]
   },
-  "ayllu": {
-    "name": "Ayllu",
-    "topics": [
-      "dinner-and-a-show",
-      "fusion",
-      "peruvian"
-    ],
-    "sourceCount": 4,
-    "tierSpread": "B4",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "dinner-and-a-show": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "fusion": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "peruvian": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/restaurants/restaurants-with-entertainment"
-      },
-      {
-        "tier": "B",
-        "source": "SquareMeal",
-        "url": "https://www.squaremeal.co.uk/restaurants/best-for/fun-places-to-eat-in-london_9553"
-      },
-      {
-        "tier": "B",
-        "source": "The Handbook",
-        "url": "https://www.thehandbook.com/london-fusion-menus/",
-        "quote": "Labelled 'Peruvian & Japanese'. Oysters with aji amarillo, mango tiger milk and ponzu; salmon and tuna tacos."
-      },
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
-        "quote": "#6 of 20. 'An intimate Paddington restaurant' with a Nikkei-forward menu - oysters with truffle and leche de tigre, tuna tataki tiraditos."
-      }
-    ]
-  },
   "londoncabaretclub": {
     "name": "The London Cabaret Club",
     "topics": [
@@ -94794,36 +95976,6 @@
         "source": "michelle alexa (TikTok)",
         "url": "https://www.tiktok.com/@michellealexander_/video/7355143109791026464",
         "quote": "No disclosure on this video. Her Quaglino's video is marked '*ad pr' and is declined, not counted."
-      }
-    ]
-  },
-  "flightclub": {
-    "name": "Flight Club",
-    "topics": [
-      "dinner-and-a-show"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "dinner-and-a-show": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/restaurants/restaurants-with-entertainment"
-      },
-      {
-        "tier": "B",
-        "source": "SquareMeal",
-        "url": "https://www.squaremeal.co.uk/restaurants/best-for/fun-places-to-eat-in-london_9553"
       }
     ]
   },
@@ -135620,31 +136772,6 @@
       }
     ]
   },
-  "diwanabhelpoorihouse": {
-    "name": "Diwana Bhel Poori House",
-    "topics": [
-      "halal"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "halal": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "halalgirlabouttown.com",
-        "url": "https://www.halalgirlabouttown.com/20-affordable-halal-restaurants-in-london/"
-      }
-    ]
-  },
   "tarim": {
     "name": "Tarim",
     "topics": [
@@ -142244,13 +143371,13 @@
       "hot-chocolate"
     ],
     "sourceCount": 9,
-    "tierSpread": "B2 C5 D2",
+    "tierSpread": "B2 C4 D3",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "hot-chocolate": {
         "sourceCount": 9,
-        "tierSpread": "B2 C5 D2",
+        "tierSpread": "B2 C4 D3",
         "tierCount": 3,
         "hasAward": false
       }
@@ -142272,12 +143399,6 @@
         "source": "youtube.com/@thiswasnotwellplanned",
         "url": "https://www.youtube.com/@thiswasnotwellplanned",
         "quote": "41 Broadwick St, Carnaby, London W1F 9QL."
-      },
-      {
-        "tier": "C",
-        "source": "youtube.com/@curlyviews",
-        "url": "https://www.youtube.com/@curlyviews",
-        "quote": "Poured triple-layered - thick, creamy and smooth."
       },
       {
         "tier": "C",
@@ -142305,6 +143426,12 @@
         "tier": "D",
         "source": "Rayscafe (YouTube)",
         "url": "https://www.youtube.com/@Rayscafes"
+      },
+      {
+        "tier": "D",
+        "source": "Curly Views (YouTube)",
+        "url": "https://www.youtube.com/@curlyviews",
+        "quote": "Poured triple-layered - thick, creamy and smooth."
       }
     ]
   },
@@ -144380,31 +145507,6 @@
   },
   "hyattplacewestlondonhayes": {
     "name": "Hyatt Place West London/Hayes",
-    "topics": [
-      "hotels-accessible"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "hotels-accessible": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "wheelchairtravel.org",
-        "url": "https://wheelchairtravel.org/london-hotels/"
-      }
-    ]
-  },
-  "intercontinentallondonparklane": {
-    "name": "InterContinental London Park Lane",
     "topics": [
       "hotels-accessible"
     ],
@@ -189011,42 +190113,6 @@
       }
     ]
   },
-  "babur": {
-    "name": "Babur",
-    "topics": [
-      "indian"
-    ],
-    "sourceCount": 3,
-    "tierSpread": "A2 B1",
-    "tierCount": 2,
-    "hasAward": true,
-    "byTopic": {
-      "indian": {
-        "sourceCount": 3,
-        "tierSpread": "A2 B1",
-        "tierCount": 2,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "The Good Food Guide",
-        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-indian-restaurants-in-london"
-      },
-      {
-        "tier": "A",
-        "source": "British Indian Good Food Guide",
-        "url": "https://britishindiangoodfoodguide.com/best-100-indian-restaurants-uk-british-indian-good-food-guide-2025/",
-        "quote": "In the British Indian Good Food Guide 2025 top 100, London section (Forest Hill)"
-      },
-      {
-        "tier": "B",
-        "source": "Olive Magazine",
-        "url": "https://www.olivemagazine.com/restaurants/london/best-indian-restaurants-london/"
-      }
-    ]
-  },
   "bombaybustle": {
     "name": "Bombay Bustle",
     "topics": [
@@ -199163,31 +200229,6 @@
   },
   "kouzu": {
     "name": "Kouzu",
-    "topics": [
-      "japanese"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "japanese": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "Washoku Guide",
-        "url": "https://washoku-guide.com/cities/london/izakaya"
-      }
-    ]
-  },
-  "nobushoreditch": {
-    "name": "Nobu Shoreditch",
     "topics": [
       "japanese"
     ],
@@ -214006,31 +215047,6 @@
       }
     ]
   },
-  "balabaya": {
-    "name": "Bala Baya",
-    "topics": [
-      "middle-eastern"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "middle-eastern": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Fact Magazines",
-        "url": "https://www.factmagazines.com/london/food-london-united-kingdom/feast-from-the-east-15-of-the-best-middle-eastern-restaurants-in-london"
-      }
-    ]
-  },
   "kebabqueen": {
     "name": "Kebab Queen",
     "topics": [
@@ -226886,59 +227902,6 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
         "quote": "#3 of 20. 'London's first Peruvian cafe' - run by Pedro Tello, a Peruvian architect-turned-foodie. Salchicha sandwich, Lomito sandwich. Hosts monthly BYOB private dining nights."
-      }
-    ]
-  },
-  "tierraperu": {
-    "name": "Tierra Peru",
-    "topics": [
-      "peruvian"
-    ],
-    "sourceCount": 6,
-    "tierSpread": "B2 C3 D1",
-    "tierCount": 3,
-    "hasAward": false,
-    "byTopic": {
-      "peruvian": {
-        "sourceCount": 6,
-        "tierSpread": "B2 C3 D1",
-        "tierCount": 3,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
-        "quote": "#4 of 20. 'A Peruvian food stall turned Islington brick-and-mortar on Essex Road... A favourite among London-based Peruvians.' Started as a food stall in Camden."
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-peruvian-restaurants-london",
-        "quote": "'At Tierra Peru, it's impossible not to smile... The family-run Peruvian spot in Islington can make a Wednesday night feel like a weekend.' Chef recommends cordero huanuqueño and picante chalaco."
-      },
-      {
-        "tier": "C",
-        "source": "The Nudge",
-        "url": "https://thenudge.com/best-peruvian-restaurants-london/"
-      },
-      {
-        "tier": "C",
-        "source": "Secret London",
-        "url": "https://secretldn.com/peruvian-restaurant-london/"
-      },
-      {
-        "tier": "C",
-        "source": "London x London",
-        "url": "https://www.londonxlondon.com/peruvian-restaurants-london/"
-      },
-      {
-        "tier": "D",
-        "source": "Que tal, Ceci? (YouTube)",
-        "url": "https://www.youtube.com/@CecienUK",
-        "quote": "'El mejor restaurante de comida Peruana en Londres, no lo digo solo yo sino varios Peruanos y extranjeros que van a comer allí siempre. Este restaurante se llama Tierra Peru y está ubicado en Islington.'"
       }
     ]
   },
@@ -253551,32 +254514,6 @@
       }
     ]
   },
-  "brewdog": {
-    "name": "BrewDog",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "London Cheapo",
-        "url": "https://londoncheapo.com/entertainment/where-to-watch-the-super-bowl-in-london/",
-        "quote": "Beer fan? Craft beer specialists BrewDog have 40 varieties on tap for you to sample throughout the game which is shown on HD screens, along with Ameri"
-      }
-    ]
-  },
   "pergolaonthewharfcanarywharf": {
     "name": "Pergola on the Wharf, Canary Wharf",
     "topics": [
@@ -255360,31 +256297,6 @@
   },
   "solis": {
     "name": "Solis",
-    "topics": [
-      "steak"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "steak": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Olive Magazine",
-        "url": "https://www.olivemagazine.com/restaurants/london/best-steak-restaurants-in-london/"
-      }
-    ]
-  },
-  "fogodechao": {
-    "name": "Fogo de Chão",
     "topics": [
       "steak"
     ],
@@ -261911,32 +262823,6 @@
         "tier": "E",
         "source": "Reddit",
         "url": "https://www.reddit.com/r/LondonFood/comments/1x5kzwm/any_cheap_takeaway_sushi_shops/"
-      }
-    ]
-  },
-  "yosushi": {
-    "name": "YO! Sushi",
-    "topics": [
-      "sushi"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "E1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sushi": {
-        "sourceCount": 1,
-        "tierSpread": "E1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "E",
-        "source": "Reddit",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1x5kzwm/any_cheap_takeaway_sushi_shops/",
-        "quote": "'On top of Kulu': 'not terrible but it's not good'; another reply says it has stopped running the belt at many sites."
       }
     ]
   },
