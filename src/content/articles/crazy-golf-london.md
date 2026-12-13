@@ -1,7 +1,7 @@
 ---
 title: "Crazy Golf in London: The Courses the Lists Agree On"
 seoTitle: "Crazy Golf in London: The Best Courses Ranked"
-description: "Where to play crazy golf in London, ranked by how many guides and creators name each course: Puttshack's sensor-scored courses at Bank and White City, Swingers West End, Plonk, Putt in the Park's outdoor courses, Ted's in Shoreditch and the dinosaur courses on the edge of town, with prices and the hour children must leave."
+description: "Where to play crazy golf in London, ranked by how many guides and creators name each course: Puttshack's sensor-scored courses at Bank and White City, Swingers West End, Putt in the Park's outdoor courses, Ted's in Shoreditch and the dinosaur courses on the edge of town, with prices and the hour children must leave."
 heroImage: "../../assets/articles/crazy-golf-london/sidcup-crazy-golf.jpg"
 heroImageAlt: "An outdoor crazy golf course on the Sidcup By-Pass: green putting lanes edged with fake rock beside a pool of churning water, with model animals and coloured posts behind"
 heroImageCredit: "M J Roscoe"
@@ -18,7 +18,7 @@ tags: [crazy golf, mini golf, things to do, date ideas, London with children, co
 draft: false
 faq:
   - q: "What is the best crazy golf in London?"
-    a: "Puttshack is named by more sources than any other, 9 of 10, for its two London courses at Bank and Westfield White City, where sensors in the ball keep the score. Swingers West End, Plonk and Putt in the Park are next, each named by 6."
+    a: "Puttshack is named by more sources than any other, 9 of 10, for its two London courses at Bank and Westfield White City, where sensors in the ball keep the score. Swingers West End and Putt in the Park are next, each named by 6."
   - q: "How much is crazy golf in London?"
     a: "A nine-hole round at Puttshack Bank is £14 for an adult and £9.50 for children 12 and under, with £1 off online; a 12-hole round at Putt in the Park Battersea is £14 for an adult, £11 for a child and £46 for a family of four, plus a 10% booking fee; Jurassic Encounter in New Malden is £11 an adult, walk-in only (13 December 2026). Swingers West End was £12 a head before 5pm and £16 after (1 September 2026)."
   - q: "Can children play crazy golf in London?"
@@ -39,7 +39,7 @@ faq:
 > - **The newest:** **[Ted's Crazy Golf](#teds-crazy-golf)** in Shoreditch, two comedy-horror courses, opened October 2026.
 
 > 📊 **The evidence behind this guide.**
-> **10 sources** name **27 crazy golf courses** between them, two since closed. **14 of the rest are named by two or more independent sources.**
+> **10 sources** name **27 crazy golf courses** between them, three since closed. **13 of the rest are named by two or more independent sources.**
 > **Built on:** Time Out, DesignMyNight, London x London, The Nudge, Secret London, Yeahzy and the family blog What the Redhead said; and three YouTube creators: mini golf vlogger Slothy Vlogs, attractions channel Theme Park Family Worldwide, and Very Random Channel.
 > *Evidence rebuilt 13 December 2026 · [How we rank →](/how-we-rank/)*
 
@@ -59,7 +59,6 @@ faq:
 |---|---|---|---|
 | [Puttshack](#puttshack) | Bank, White City | 9 | Indoor, sensor-scored, from £13 |
 | [Swingers West End](#swingers-west-end) | Oxford Circus | 6 | Indoor bar, two courses, street food |
-| [Plonk](#plonk) | Camden, Hackney | 6 | Indoor and outdoor themed courses |
 | [Putt in the Park](#putt-in-the-park) | Battersea and four other parks | 6 | Outdoor, 12 holes, dogs welcome |
 | [Jurassic Encounter](#jurassic-encounter-adventure-golf) | New Malden | 3 | Outdoor, 18 holes, walk-in only |
 | [Mr Mulligan's Dino Golf](#mr-mulligans-dino-golf) | Sidcup | 3 | Outdoor, two 18-hole courses |
@@ -91,12 +90,6 @@ Two nine-hole courses in a 1920s British seaside setting off Oxford Circus, name
 - **Ages:** children from seven, last family entry 5pm, **over-18s only from 6pm**.
 
 A booking is a slot, not a tee time: you are given a start on arrival, and arriving early gets you a better choice of course.
-
-## Plonk
-
-*Unit 63, Stables Market, Camden, NW1, and Arch 407, Mentmore Terrace, Hackney, E8 · Cited by 6 sources*
-
-Plonk began in a Dalston pool hall in April 2015, and each of its courses is built to a theme. **Camden**, in the Victorian arches of the Stables Market, is underwater, with a whalebone half-pipe and a two-metre octopus called Ursula; **Hackney**, by London Fields, is a Polynesian tiki course and takes walk-ins whenever it is open. Slothy Vlogs filmed the graffiti-themed course under the arches at Borough Market. Camden often books out at weekends; groups of up to 12 can book online in back-to-back slots, tickets are non-refundable, and a booking can be moved up to 72 hours ahead. Under-18s are welcome in Camden before 6pm on weekdays and Sundays. Camden has step-free access but is too tight for a wheelchair round the whole course; Hackney is fully accessible.
 
 ## Putt in the Park
 
@@ -140,7 +133,7 @@ London's newest course, opened in October 2026 opposite the Hoxton Hotel, three 
 
 **Lost Jungle** in Edgware, 36 holes of jungle-themed adventure golf near Stanmore station, is named by three sources. **Birdies**, the nine-hole course on the Roof East car park roof in Stratford, is named by three; Roof East is closed until spring 2027. **Shoreditch Balls**, inside the London Apprentice on Old Street, and **Broomfield Adventure Golf** in Palmers Green are each named by two.
 
-Some lists still name **Junkyard Golf Club** in Shoreditch and Camden, which no longer has a London course, and **Swingers City** near the Gherkin, which closed on 22 March 2025.
+Some lists still name **Junkyard Golf Club** in Shoreditch and Camden, which no longer has a London course, and **Swingers City** near the Gherkin, which closed on 22 March 2025. **Plonk**, named by six, is left off: the company behind its Camden, Hackney and Borough courses was wound up by court order in March 2026.
 
 ## Continue planning your London trip
 
