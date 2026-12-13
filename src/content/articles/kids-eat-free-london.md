@@ -265,6 +265,7 @@ The pub brands with a kids-eat-free offer (Sizzling, Hungry Horse, Brewers Fayre
 
 ## Continue planning your London trip
 
+- 👪 **[Best family-friendly restaurants in London](/articles/best-family-restaurants-london/)**: the places the lists agree on for children, with each kids' menu and price
 **Paying less to eat out in London.** A few different strategies, and they rarely combine — pick the one that fits how you eat:
 
 - 🍽️ **[Set Lunch and Pre-Theatre Menus](/articles/restaurant-deals-london/)** — the restaurant's own fixed price, no membership, biggest single saving

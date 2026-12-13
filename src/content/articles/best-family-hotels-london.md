@@ -303,6 +303,7 @@ A four-star hotel on Barkston Gardens, a garden square off Earl's Court Road. It
 
 ## Continue planning your London trip
 
+- 👪 **[Best family-friendly restaurants in London](/articles/best-family-restaurants-london/)** — where to eat with children, with each kids' menu and price
 - 👨‍👩‍👧 **[London With Children: Free Farms, Zoos and Days Out](/articles/london-with-children/)** - what to do once you've booked somewhere to sleep
 - 🍽️ **[Kids Eat Free in London](/articles/kids-eat-free-london/)** - every restaurant deal
 - 🎒 **[February Half Term in London](/articles/february-half-term-london/)** - 15 to 19 February 2027: what's on, what to book and the Tube strike day

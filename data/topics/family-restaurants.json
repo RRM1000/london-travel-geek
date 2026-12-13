@@ -1,0 +1,17 @@
+{
+  "topic": "family-restaurants",
+  "article": "src/content/articles/best-family-restaurants-london.md",
+  "headTerm": "Family-Friendly Restaurants",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 15 counted sources, 244 venues, 43 on 2+. Children's menus, prices and offers read from each operator's own site on 13 Dec 2026.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Separate intent from kids-eat-free-london (deals) and london-with-children (activities).",
+  "awardBodies": [],
+  "theCountingProblem": "Agreement is thin: lists are long (Silver Spoon 63, DesignMyNight 43, Globetotting 42) and overlap little, so the top count is 5 of 15. Chains counted by brand. DesignMyNight carries paid placements; Hot Dinners' Oxo Tower is a promoted listing and is excluded.",
+  "knownGaps": [
+    "No judged award for family restaurants.",
+    "Visit London, Michelin, delicious., Dishcult and Groupon could not be read.",
+    "YouTube is thin; parents' vlogs name one or two places each.",
+    "No Reddit; Mumsnet (2022) is the only community source.",
+    "Din Tai Fung's site refused fetches, so its children's menu is not on the page.",
+    "Pizza East (3 sources) left off: trading not confirmed."
+  ]
+}

@@ -2866,6 +2866,22 @@
     "youtube.com/@drmonishamishra": {
       "tier": "D",
       "name": "Dr. Monisha Mishra (YouTube)"
+    },
+    "silverspoonlondon.co.uk": {
+      "tier": "C",
+      "name": "Silver Spoon London"
+    },
+    "youtube.com/@LouDodds": {
+      "tier": "D",
+      "name": "Louise Dodds (YouTube)"
+    },
+    "youtube.com/@FamilyFieldTrips": {
+      "tier": "D",
+      "name": "Family Field Trips (YouTube)"
+    },
+    "youtube.com/@DoodletheTravelBug": {
+      "tier": "D",
+      "name": "Doodle the Travel Bug (YouTube)"
     }
   },
   "excludedWhy": {

@@ -327,6 +327,7 @@ Children's theatre, comedy and one-off shows in the next two weeks.
 
 ## Continue planning your London trip
 
+- 👪 **[Best family-friendly restaurants in London](/articles/best-family-restaurants-london/)**: where to eat with children, with each kids' menu and price
 - 🏰 **[Disney in London](/articles/disney-london/)**
 - 🏨 **[Apartment hotels in London](/articles/aparthotels-london/#family-apartments-with-two-or-more-bedrooms)** — the two- and three-bedroom family apartments with a kitchen, cots and a washer-dryer
 - 🎒 **[February Half Term in London](/articles/february-half-term-london/)** — 15 to 19 February 2027: the Imagine festival, what to book and the Tube strike day
