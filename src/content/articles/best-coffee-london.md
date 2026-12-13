@@ -395,6 +395,7 @@ A flat white costs £3.50–£4.50 almost everywhere, so the saving is not in th
 ## Continue planning your London trip
 
 - 💻 **[Laptop-Friendly Cafés in London](/articles/laptop-friendly-cafes-london/)**: where you can work, hours and laptop rules, and the free alternatives
+- 🍵 **[Best Matcha in London](/articles/best-matcha-london/)**: the matcha bars and tea rooms the lists agree on
 - ☕ **[London Coffee Chains Compared](/articles/coffee-chains-london/)**: Pret, Costa, Nero, Starbucks and more, with loyalty schemes, matcha and plant milk
 - 🍳 **[The Best Breakfast and Brunch in London](/articles/best-breakfast-brunch-london/)**
 - 🥐 **[The Best Bakeries in London](/articles/best-bakeries-london/)**

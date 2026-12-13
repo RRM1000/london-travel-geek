@@ -263,6 +263,7 @@ Chains differ in the detail: Caffè Nero describes its flat white as a ristretto
 
 ## Continue planning your London trip
 
+- 🍵 **[The Best Matcha in London](/articles/best-matcha-london/)**: the specialist matcha bars, from Jenki to Japanese tea rooms
 - ☕ **[The Best Coffee in London](/articles/best-coffee-london/)**: the independent roasters and counters, from Monmouth to Redemption Roasters
 - 🏷️ **[London Food Deals](/articles/food-deals-london/)**: every stamp card, app reward and half-price offer in one place
 - 🍽️ **[The Best Chain Restaurants in London](/articles/best-chain-restaurants-london/)**: the mini-chains worth booking, by cuisine

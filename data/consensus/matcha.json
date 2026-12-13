@@ -1,0 +1,221 @@
+{
+  "cuisine": "matcha",
+  "note": "Matcha bars, Japanese tea rooms and cafés known for their matcha, recorded 13 December 2026. Chains are counted by BRAND, not branch (Jenki, Tsujiri, Blank Street, WA Café, Matchado, How Matcha); a named branch stays in the quote. 'Whisk by Jenki' / 'JENKI x Whisk' at Borough Market is Jenki's own Borough site and is filed as Jenki. 'The Stand at Japan House' is filed as Japan House London.",
+  "recorded": "2026-12-13",
+  "knownGaps": [
+    "No judged award for matcha in London.",
+    "The Handbook (thehandbook.com/best-matcha-london) returned 403.",
+    "Reddit blocked here, so no tier E.",
+    "Time Out has a trend feature on matcha's rise, not a recommendation list; it is not counted.",
+    "Matchali's residency at The Chancery Rosewood (Luxury London) ended 7 September 2026 and is left off the page."
+  ],
+  "sources": [
+    {
+      "name": "DesignMyNight - Where To Find The Best Matcha In London",
+      "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+      "tier": "B",
+      "note": "Dated 6 January 2026. Numbered 1-14 but written as a round-up, not a ranking; no ranks recorded.",
+      "names": ["Jenki", "WA Café", "Tsujiri", "Blank Street", "Nagare Coffee", "How Matcha", "Matchado", "Kuro Coffee", "Café Kitsuné", "Frothee", "Moko Made", "Katsute 100", "Konveni Matcha Café", "Tokkia"],
+      "quotes": {
+        "Jenki": "Covent Garden, Spitalfields, London Bridge, Selfridges. Try a cinnamon bun matcha latte (winter special); creative flavour combinations, matcha from Uji.",
+        "WA Café": "Covent Garden, Ealing, Marylebone. Try a hojicha latte; no Wi-Fi, white minimalist rooms, cakes centre stage.",
+        "Tsujiri": "Chinatown, Camden, Stratford. Try a matcha soft serve sundae; founded 1860 by Riemon Tsuji.",
+        "Blank Street": "Many branches. Try a white chocolate matcha.",
+        "How Matcha": "Marylebone and Westbourne Grove. Try a dirty matcha; ceremonial-grade matcha from Kagoshima; wasabi matcha shot.",
+        "Matchado": "King's Cross, Chiswick, Acton. Try a classic hot matcha latte; founded by tea specialist Hiromi Matsunobu; chestnut matcha brownies.",
+        "Kuro Coffee": "3 Hillgate Street, Notting Hill. Try an iced mango matcha latte; bakes from Kuro Bakery next door.",
+        "Café Kitsuné": "Motcomb Street, Belgravia and Monmouth Street, Covent Garden. Try an iced strawberry matcha latte.",
+        "Frothee": "60 Caledonian Road, King's Cross. Try an iced matcha with salted vanilla cold foam; laptop-friendly.",
+        "Moko Made": "211 Kingsland Road, Hoxton. Matcha and honey latte with yuzu cheesecake; shelves of miniature furniture.",
+        "Katsute 100": "Angel, Brick Lane, Broadway Market, Covent Garden. Ceremonial matcha with matcha crêpe cake; tiny garden at Islington.",
+        "Konveni Matcha Café": "399 King Street, Hammersmith. Kuromitsu No. 2 matcha latte; three matcha powders to choose from.",
+        "Tokkia": "3 Monmouth Street, Covent Garden. Persimmon cinnamon matcha latte; billed as Europe's first luxury Korean matcha house."
+      }
+    },
+    {
+      "name": "The Infatuation - Where To Get Great Matcha In London",
+      "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+      "tier": "B",
+      "note": "By Rianne Shlebak. Unranked guide.",
+      "names": ["The Lobby Cafe", "Tokkia", "Abuelo", "Battersea Brew", "Matchado", "Konveni Matcha Café", "Aguamiel", "How Matcha", "Frothee", "Lane Eight Coffee", "Kuro Coffee", "Moko Made", "Jenki"],
+      "quotes": {
+        "Tokkia": "Almost always a long queue; strict only-orderers-inside rule keeps the tiny café quiet. Korean matcha and hojicha only.",
+        "Matchado": "Full-time takeaway window in King's Cross; matcha whisked in advance every couple of hours at lunch, 'perfectly balanced and full-bodied'. Mango and blueberry flavours.",
+        "Konveni Matcha Café": "Always been all about matcha; three powders; malty ube matcha; plenty of seating.",
+        "How Matcha": "Marylebone café that is 'a real scene', DJ pop-ups. Go-to order: the iced Spanish latte.",
+        "Frothee": "Caledonian Road; matcha weighed and whisked fresh; salted vanilla cold foam; earl grey matcha latte.",
+        "Kuro Coffee": "Notting Hill; bench outside never empty; matcha whisked by hand; get it with coconut milk.",
+        "Moko Made": "Hoxton; sweetened with honey, whipped frothy; miniature furniture and ceramics.",
+        "Jenki": "Covent Garden takeaway bar; 'like Marmite'; vanilla and sea salt can be too salty; monthly specials like pistachio tiramisu."
+      }
+    },
+    {
+      "name": "Country & Town House - 10 Spots For Matcha Lovers In London",
+      "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+      "tier": "B",
+      "note": "Headed 'London's Best Matcha Cafes 2026'. Unranked.",
+      "names": ["Moko Made", "How Matcha", "Tsujiri", "WA Café", "Katsute 100", "Blank Street", "Jenki", "Noxy Brothers", "Black Sheep Coffee", "Tab x Tab"],
+      "quotes": {
+        "Moko Made": "Hoxton; matcha sweetened with honey; the cheesecake is especially good.",
+        "How Matcha": "Matcha Noir with black sesame, roasted chestnut and activated charcoal.",
+        "Tsujiri": "Camden (Hawley Wharf) and Chinatown; its own brand of matcha powder; latte floats, mochi.",
+        "WA Café": "Independent patisserie combining French technique and Japanese flavours; Ealing and New Row, Covent Garden.",
+        "Katsute 100": "Japanese tea rooms in Islington and Brick Lane; matcha in lattes and cakes.",
+        "Jenki": "Ceremonial-grade matcha from Uji; 43 Brushfield Street, Spitalfields."
+      }
+    },
+    {
+      "name": "Luxury London - Green goodness: Where to find London's best matcha",
+      "url": "https://luxurylondon.co.uk/taste/drink/best-matcha-in-london-bars-cafes/",
+      "tier": "B",
+      "note": "21 July 2026. Matchali at The Chancery Rosewood is a residency that ended 7 September 2026, not recorded.",
+      "names": ["Jenki", "Tsujiri", "Blank Street", "How Matcha", "WA Café"],
+      "quotes": {
+        "Jenki": "Spitalfields, Selfridges, Borough Market, Canary Wharf, Battersea Power Station, Covent Garden; the flat green; rose and collagen latte.",
+        "Tsujiri": "Chinatown, Camden, Stratford, both Westfields; don't miss the matcha tiramisu latte.",
+        "How Matcha": "Marylebone and Notting Hill; wasabi matcha shot, dirty matcha."
+      }
+    },
+    {
+      "name": "Secret London - 9 Spots To Satisfy Your Matcha Craving In London",
+      "url": "https://secretldn.com/best-matcha-tea-london/",
+      "tier": "C",
+      "note": "Numbered but not a ranking; no ranks recorded.",
+      "names": ["Jenki", "Tsujiri", "Blank Street", "How Matcha", "Mei Leaf", "Katsute 100", "WA Café", "Chun Fun How", "Tombo"],
+      "quotes": {
+        "Jenki": "JENKI Matcha Spitalfields.",
+        "Tsujiri": "TSUJIRI Chinatown.",
+        "Blank Street": "Blueberry matcha latte, pink in colour.",
+        "WA Café": "Matcha Swiss rolls, tiramisu and lattes; Covent Garden and Ealing.",
+        "Tombo": "Japanese café and matcha bar in South Kensington."
+      }
+    },
+    {
+      "name": "Olive Magazine - Trend spotlight: matcha",
+      "url": "https://www.olivemagazine.com/guides/trend-spotlight-matcha/",
+      "tier": "B",
+      "note": "'Eating out: where to try the best matcha drinks' section names three.",
+      "names": ["Konveni Matcha Café", "Tsujiri", "Jenki"],
+      "quotes": {}
+    },
+    {
+      "name": "Japan Nakama - Matcha cafés in London",
+      "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/",
+      "tier": "C",
+      "note": "Published 4 January 2025, updated 29 November 2026. Twelve cafés with addresses and hours. Unranked.",
+      "names": ["Katsute 100", "How Matcha", "Japan House London", "WA Café", "Tombo", "Tsujiri", "MATCHA&", "Matcha Mochi Cafe", "Jenki", "Kova Patisserie", "Kuro Coffee", "Toconoco"],
+      "quotes": {
+        "Katsute 100": "Japanese tearoom styled on traditional tea houses, antique Japanese furniture.",
+        "Japan House London": "The Stand: takeaway Japanese drinks bar on the ground floor; hot or iced matcha, hojicha, sencha.",
+        "Tsujiri": "'The obvious stop for serious matcha drinkers'; hojicha soft serve the best seller; Matcha Tiramisu Latte.",
+        "Jenki": "The Flat Green; rose and collagen, ginger and turmeric lattes."
+      }
+    },
+    {
+      "name": "ET Food Voyage - Where to Find the Best Matcha Latte in London",
+      "url": "https://www.etfoodvoyage.com/?p=49618",
+      "tier": "C",
+      "note": "Independent food blog. Unranked.",
+      "names": ["Jujuhome", "Cha Fe", "Matchado", "Machiya", "Jenki", "Frothee", "Japan House London", "Tsujiri", "HeyTea", "Black Cab Coffee", "YumTea", "Moko Made", "Toconoco"],
+      "quotes": {
+        "Jujuhome": "Hidden matcha bar inside a Hackney Wick homeware store; Matcha Cloud with brown sugar syrup.",
+        "Moko Made": "Matcha and honey latte, tuna onigiri on the side.",
+        "Japan House London": "Café stand in High Street Kensington with seasonal Japanese sweets."
+      }
+    },
+    {
+      "name": "CSP Times - Top 11 Cafes for Matcha Lovers in London",
+      "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london",
+      "tier": "C",
+      "note": "Independent blog. Unranked.",
+      "names": ["Café Kitsuné", "Tsujiri", "Katsute 100", "Jenki", "Kova Patisserie", "Soft Serve Society", "Tombo", "Noxy Brothers", "How Matcha"],
+      "quotes": {
+        "Café Kitsuné": "Café Kitsuné at Pantechnicon."
+      }
+    },
+    {
+      "name": "SheerLuxe - The Hot List: Matcha Edition",
+      "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london",
+      "tier": "B",
+      "note": "Mixed list of products and places; only the places are recorded (products such as pea milk, popcorn and a T-shirt are not).",
+      "names": ["Frothee", "The Salad Project", "Café Kitsuné", "Jenki", "Dongnae", "Badiani", "How Matcha"],
+      "quotes": {
+        "Frothee": "'The minimalist spot', King's Cross.",
+        "Café Kitsuné": "'The fashion favourite', Covent Garden.",
+        "Jenki": "'The foodie favourite': JENKI x Whisk, Borough Market.",
+        "How Matcha": "'The wildcard'."
+      }
+    },
+    {
+      "name": "Kayse (YouTube) - Finding London's BEST matcha cafes, my top 6 picks",
+      "url": "https://www.youtube.com/@bykayse",
+      "tier": "D",
+      "note": "17 August 2025. Stops taken from the description's 'Featured Cafes' and chapters.",
+      "names": ["404 Bakery", "How Matcha", "Omotesando Koffee", "Tsujiri", "Frothee", "Jenki"],
+      "quotes": {
+        "Jenki": "'Whisk by Jenki Matcha', 4 Stoney Street, Borough Market.",
+        "Tsujiri": "Chinatown, 33 Newport Court."
+      }
+    },
+    {
+      "name": "Meet Melanie Ma (YouTube) - Trying 10 viral matcha in London",
+      "url": "https://www.youtube.com/@meetmelaniema",
+      "tier": "D",
+      "note": "18 September 2025. Only the stops named in the description are recorded; stops given by address alone are not guessed.",
+      "names": ["Jenki", "Mori", "Matcha Lab", "Katsute 100", "YumTea", "Matchado"],
+      "quotes": {
+        "Jenki": "50a Long Acre, Covent Garden.",
+        "Matchado": "Lower Stable Street, King's Cross."
+      }
+    },
+    {
+      "name": "Coral (YouTube) - ranking london's matcha spots",
+      "url": "https://www.youtube.com/@coralmjoseph",
+      "tier": "D",
+      "note": "11 October 2026. Names from chapters. She ranks them on camera; the order is not in the description, so no ranks recorded.",
+      "names": ["Blank Street", "Jenki", "Omotesando Koffee", "Tsujiri", "Jujuhome"],
+      "quotes": {}
+    },
+    {
+      "name": "HZ (YouTube) - Finding The BEST MATCHA In LONDON / Trying London's Viral Matcha Spots",
+      "url": "https://www.youtube.com/@idkimhaz",
+      "tier": "D",
+      "note": "Two videos, 31 January and 25 April 2026, one channel. Names from chapters. 'Mocom Made' is Moko Made; 'Machado' is Matchado; high-street chain tests (Caffè Nero) not recorded as recommendations.",
+      "names": ["Hinaga", "Charlie's Tea", "Jujuhome", "Moko Made", "Melo Matcha", "Black Cab Coffee", "Black Sheep Coffee", "Matchado"],
+      "quotes": {}
+    },
+    {
+      "name": "Sharmaine (YouTube) - trying every Matcha in London",
+      "url": "https://www.youtube.com/@sharmainesiu",
+      "tier": "D",
+      "note": "23 March 2026. Names from chapters. 'Frothy cafe' is Frothee.",
+      "names": ["Tokkia", "Frothee", "Aguamiel", "Redemption Roasters", "Ren Matcha", "Kubo", "Jujuhome"],
+      "quotes": {}
+    },
+    {
+      "name": "Dr. Monisha Mishra (YouTube) - trying EVERY matcha spot in London",
+      "url": "https://www.youtube.com/@drmonishamishra",
+      "tier": "D",
+      "note": "24 July 2025. Names from chapters. 'Mocomade' is Moko Made; 'Frothy' is Frothee. Description links a matcha-powder brand she likes (a product, not a café), so not treated as hosted.",
+      "names": ["Matchado", "Japan House London", "Pophams", "Moko Made", "Karuto", "Frothee"],
+      "quotes": {}
+    }
+  ],
+  "declined": [
+    {
+      "name": "Time Out - How London turned green: the relentless rise of matcha",
+      "url": "https://www.timeout.com/london/restaurants/relentless-rise-of-matcha",
+      "reason": "A trend feature quoting Jenki's marketing manager and describing Blank Street's menu, not a recommendation list."
+    },
+    {
+      "name": "Mayor of London (YouTube) - Mastering Matcha, Next Stop Ep. 1",
+      "url": "https://www.youtube.com/@MayorofLondon",
+      "reason": "A promotional visit to one business (Matchado) with its founder, not an independent review."
+    },
+    {
+      "name": "Saint and Sofia - Where to find the best matcha in London",
+      "url": "https://uk.saintandsofia.com/blogs/london/where-to-find-the-best-matcha-in-london",
+      "reason": "A clothing retailer's content-marketing blog; not read."
+    }
+  ]
+}

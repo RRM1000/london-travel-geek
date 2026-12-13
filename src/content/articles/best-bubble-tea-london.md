@@ -299,6 +299,7 @@ Most names here are chains. These are the branches to go to:
 
 ## Continue planning your London trip
 
+- 🍵 **[Best matcha in London](/articles/best-matcha-london/)**: Tsujiri's matcha soft serve is round the corner from Newport Court
 - ☕ **[Best hot chocolate in London](/articles/best-hot-chocolate-london/)**: another counter drink, with its own closed shops on the most-shared list
 - 🍦 **[Best ice cream in London](/articles/best-ice-cream-london/)**: much of it on the same streets
 - ☕ **[Best coffee in London](/articles/best-coffee-london/)**: for when you want caffeine without sugar

@@ -9695,10 +9695,11 @@
     "topics": [
       "activities",
       "hot-chocolate",
-      "ice-cream"
+      "ice-cream",
+      "matcha"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
+    "sourceCount": 6,
+    "tierSpread": "B4 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -9719,6 +9720,12 @@
         "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -9736,6 +9743,11 @@
         "tier": "B",
         "source": "The Sauce",
         "url": "https://thesaucemag.com/londons-best-ice-cream-parlours/"
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london"
       },
       {
         "tier": "C",
@@ -9804,11 +9816,12 @@
     "topics": [
       "activities",
       "coffee",
-      "hot-chocolate"
+      "hot-chocolate",
+      "matcha"
     ],
-    "sourceCount": 3,
-    "tierSpread": "C3",
-    "tierCount": 1,
+    "sourceCount": 5,
+    "tierSpread": "B1 C3 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "activities": {
@@ -9828,9 +9841,20 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london"
+      },
       {
         "tier": "C",
         "source": "Hues of Delahaye",
@@ -9845,6 +9869,11 @@
         "tier": "C",
         "source": "clumsygirltravels.com",
         "url": "https://clumsygirltravels.com/hot-chocolate-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
       }
     ]
   },
@@ -28204,10 +28233,11 @@
     "name": "TAB x TAB",
     "topics": [
       "breakfast-brunch",
-      "british"
+      "british",
+      "matcha"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -28222,6 +28252,12 @@
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -28229,6 +28265,11 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-brunch-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london"
       },
       {
         "tier": "C",
@@ -36003,11 +36044,12 @@
     "name": "Abuelo",
     "topics": [
       "breakfast-brunch",
-      "hotels-covent-garden"
+      "hotels-covent-garden",
+      "matcha"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C2",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "breakfast-brunch": {
@@ -36021,9 +36063,20 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london"
+      },
       {
         "tier": "C",
         "source": "Hot Dinners",
@@ -36695,10 +36748,11 @@
       "british",
       "dessert",
       "general",
-      "italian"
+      "italian",
+      "matcha"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B3 C2 D1",
+    "sourceCount": 7,
+    "tierSpread": "B3 C2 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -36727,6 +36781,12 @@
         "hasAward": false
       },
       "italian": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
         "sourceCount": 1,
         "tierSpread": "D1",
         "tierCount": 1,
@@ -36763,6 +36823,11 @@
         "tier": "D",
         "source": "Harrison Webb (YouTube)",
         "url": "https://www.youtube.com/@HarrisonWebb97"
+      },
+      {
+        "tier": "D",
+        "source": "Dr. Monisha Mishra (YouTube)",
+        "url": "https://www.youtube.com/@drmonishamishra"
       }
     ]
   },
@@ -62726,10 +62791,11 @@
   "heytea": {
     "name": "HEYTEA",
     "topics": [
-      "bubble-tea"
+      "bubble-tea",
+      "matcha"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B1 C1 D5",
+    "sourceCount": 8,
+    "tierSpread": "B1 C2 D5",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -62737,6 +62803,12 @@
         "sourceCount": 7,
         "tierSpread": "B1 C1 D5",
         "tierCount": 3,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -62752,6 +62824,11 @@
         "source": "The Strand Magazine",
         "url": "https://www.strandmagazine.co.uk/single-post/the-ultimate-sip-london-s-top-10-bubble-tea-havens",
         "quote": "#3 of 10, The Strand (as 'Hey Tea'). Wingate House, Shaftesbury Avenue - its first store outside Asia; cheese brew drinks."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
       },
       {
         "tier": "D",
@@ -63283,11 +63360,12 @@
   "tsujiri": {
     "name": "Tsujiri",
     "topics": [
-      "bubble-tea"
+      "bubble-tea",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 11,
+    "tierSpread": "B4 C5 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "bubble-tea": {
@@ -63295,14 +63373,76 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 10,
+        "tierSpread": "B4 C4 D2",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Chinatown, Camden, Stratford. Try a matcha soft serve sundae; founded 1860 by Riemon Tsuji."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+        "quote": "Camden (Hawley Wharf) and Chinatown; its own brand of matcha powder; latte floats, mochi."
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/drink/best-matcha-in-london-bars-cafes/",
+        "quote": "Chinatown, Camden, Stratford, both Westfields; don't miss the matcha tiramisu latte."
+      },
+      {
+        "tier": "B",
+        "source": "Olive Magazine",
+        "url": "https://www.olivemagazine.com/guides/trend-spotlight-matcha/"
+      },
       {
         "tier": "C",
         "source": "Wrap Your Lips Around This",
         "url": "https://wrapyourlipsaroundthis.com/best-bubble-tea-in-london/",
         "quote": "(as 'Tsujiru, Chinatown'). For the best hojicha bubble tea in London."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/",
+        "quote": "TSUJIRI Chinatown."
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/",
+        "quote": "'The obvious stop for serious matcha drinkers'; hojicha soft serve the best seller; Matcha Tiramisu Latte."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Kayse (YouTube)",
+        "url": "https://www.youtube.com/@bykayse",
+        "quote": "Chinatown, 33 Newport Court."
+      },
+      {
+        "tier": "D",
+        "source": "Coral (YouTube)",
+        "url": "https://www.youtube.com/@coralmjoseph"
       }
     ]
   },
@@ -71821,16 +71961,23 @@
   "toconoco": {
     "name": "Toconoco",
     "topics": [
-      "cheap-eats"
+      "cheap-eats",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "cheap-eats": {
         "sourceCount": 1,
         "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -71840,6 +71987,16 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://timeout.com/london/food-drink/londons-best-cheap-eats"
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
       }
     ]
   },
@@ -79657,17 +79814,24 @@
   "redemptionroasters": {
     "name": "Redemption Roasters",
     "topics": [
-      "coffee"
+      "coffee",
+      "matcha"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
+    "sourceCount": 3,
+    "tierSpread": "B1 C1 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "coffee": {
         "sourceCount": 2,
         "tierSpread": "B1 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -79681,6 +79845,11 @@
         "tier": "C",
         "source": "Coffee the Canvas",
         "url": "https://coffeethecanvas.com/best-coffee-shops-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
       }
     ]
   },
@@ -79868,17 +80037,24 @@
   "kurocoffee": {
     "name": "Kuro Coffee",
     "topics": [
-      "coffee"
+      "coffee",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B3 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "coffee": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -79887,6 +80063,23 @@
         "tier": "B",
         "source": "Roadbook",
         "url": "https://roadbook.com/london/city-guide/best-coffee-shops-london/"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "3 Hillgate Street, Notting Hill. Try an iced mango matcha latte; bakes from Kuro Bakery next door."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Notting Hill; bench outside never empty; matcha whisked by hand; get it with coconut milk."
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
       }
     ]
   },
@@ -80059,10 +80252,11 @@
   "nagarecoffee": {
     "name": "Nagare Coffee",
     "topics": [
-      "coffee"
+      "coffee",
+      "matcha"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B1 C1 D1",
+    "sourceCount": 4,
+    "tierSpread": "B2 C1 D1",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -80071,6 +80265,12 @@
         "tierSpread": "B1 C1 D1",
         "tierCount": 3,
         "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -80078,6 +80278,11 @@
         "tier": "B",
         "source": "FLTR Magazine",
         "url": "https://fltrmagazine.com/2026/05/11/best-specialty-coffee-shops-london/"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london"
       },
       {
         "tier": "C",
@@ -82041,16 +82246,23 @@
   "omotesandokoffee": {
     "name": "Omotesando Koffee",
     "topics": [
-      "coffee"
+      "coffee",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "C1 D2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "coffee": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "D2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -82060,6 +82272,16 @@
         "tier": "C",
         "source": "youtube.com/@wholebeanonly",
         "url": "https://www.youtube.com/@wholebeanonly"
+      },
+      {
+        "tier": "D",
+        "source": "Kayse (YouTube)",
+        "url": "https://www.youtube.com/@bykayse"
+      },
+      {
+        "tier": "D",
+        "source": "Coral (YouTube)",
+        "url": "https://www.youtube.com/@coralmjoseph"
       }
     ]
   },
@@ -94778,10 +95000,11 @@
     "name": "Soft Serve Society",
     "topics": [
       "dessert",
-      "ice-cream"
+      "ice-cream",
+      "matcha"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -94794,6 +95017,12 @@
       "ice-cream": {
         "sourceCount": 2,
         "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
       }
@@ -94813,6 +95042,11 @@
         "tier": "C",
         "source": "Wanderlust Chloe",
         "url": "https://www.wanderlustchloe.com/london-desserts-you-have-to-try/"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
       }
     ]
   },
@@ -123664,14 +123898,21 @@
   "dongnae": {
     "name": "Dongnae",
     "topics": [
-      "general"
+      "general",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "general": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -123683,6 +123924,11 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/blog/national-restaurant-awards-2026-revealed"
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london"
       }
     ]
   },
@@ -143543,17 +143789,24 @@
   "aguamiel": {
     "name": "Aguamiel",
     "topics": [
-      "hot-chocolate"
+      "hot-chocolate",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hot-chocolate": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -143562,6 +143815,11 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-hot-chocolate-london"
+      },
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
       }
     ]
   },
@@ -197844,17 +198102,24 @@
   "wacafe": {
     "name": "WA Café",
     "topics": [
-      "japanese"
+      "japanese",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 6,
+    "tierSpread": "B4 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "japanese": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -197863,6 +198128,34 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-japanese-restaurants"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Covent Garden, Ealing, Marylebone. Try a hojicha latte; no Wi-Fi, white minimalist rooms, cakes centre stage."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+        "quote": "Independent patisserie combining French technique and Japanese flavours; Ealing and New Row, Covent Garden."
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/drink/best-matcha-in-london-bars-cafes/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/",
+        "quote": "Matcha Swiss rolls, tiramisu and lattes; Covent Garden and Ealing."
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
       }
     ]
   },
@@ -199108,16 +199401,23 @@
   "tombo": {
     "name": "Tombo",
     "topics": [
-      "japanese"
+      "japanese",
+      "matcha"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
+    "sourceCount": 4,
+    "tierSpread": "C4",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "japanese": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "matcha": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
         "tierCount": 1,
         "hasAward": false
       }
@@ -199127,6 +199427,22 @@
         "tier": "C",
         "source": "Best Japanese",
         "url": "https://best-japanese.co.uk/best-japanese-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/",
+        "quote": "Japanese café and matcha bar in South Kensington."
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
       }
     ]
   },
@@ -212589,6 +212905,1220 @@
         "tier": "C",
         "source": "budgetdayout.com",
         "url": "https://budgetdayout.com/affordable-eats-at-londons-tower-bridge-collective/"
+      }
+    ]
+  },
+  "jenki": {
+    "name": "Jenki",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 13,
+    "tierSpread": "B6 C4 D3",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 13,
+        "tierSpread": "B6 C4 D3",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Covent Garden, Spitalfields, London Bridge, Selfridges. Try a cinnamon bun matcha latte (winter special); creative flavour combinations, matcha from Uji."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Covent Garden takeaway bar; 'like Marmite'; vanilla and sea salt can be too salty; monthly specials like pistachio tiramisu."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+        "quote": "Ceremonial-grade matcha from Uji; 43 Brushfield Street, Spitalfields."
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/drink/best-matcha-in-london-bars-cafes/",
+        "quote": "Spitalfields, Selfridges, Borough Market, Canary Wharf, Battersea Power Station, Covent Garden; the flat green; rose and collagen latte."
+      },
+      {
+        "tier": "B",
+        "source": "Olive Magazine",
+        "url": "https://www.olivemagazine.com/guides/trend-spotlight-matcha/"
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london",
+        "quote": "'The foodie favourite': JENKI x Whisk, Borough Market."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/",
+        "quote": "JENKI Matcha Spitalfields."
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/",
+        "quote": "The Flat Green; rose and collagen, ginger and turmeric lattes."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Kayse (YouTube)",
+        "url": "https://www.youtube.com/@bykayse",
+        "quote": "'Whisk by Jenki Matcha', 4 Stoney Street, Borough Market."
+      },
+      {
+        "tier": "D",
+        "source": "Meet Melanie Ma (YouTube)",
+        "url": "https://www.youtube.com/@meetmelaniema",
+        "quote": "50a Long Acre, Covent Garden."
+      },
+      {
+        "tier": "D",
+        "source": "Coral (YouTube)",
+        "url": "https://www.youtube.com/@coralmjoseph"
+      }
+    ]
+  },
+  "blankstreet": {
+    "name": "Blank Street",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 5,
+    "tierSpread": "B3 C1 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C1 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Many branches. Try a white chocolate matcha."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/drink/best-matcha-in-london-bars-cafes/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/",
+        "quote": "Blueberry matcha latte, pink in colour."
+      },
+      {
+        "tier": "D",
+        "source": "Coral (YouTube)",
+        "url": "https://www.youtube.com/@coralmjoseph"
+      }
+    ]
+  },
+  "howmatcha": {
+    "name": "How Matcha",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 9,
+    "tierSpread": "B5 C3 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 9,
+        "tierSpread": "B5 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Marylebone and Westbourne Grove. Try a dirty matcha; ceremonial-grade matcha from Kagoshima; wasabi matcha shot."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Marylebone café that is 'a real scene', DJ pop-ups. Go-to order: the iced Spanish latte."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+        "quote": "Matcha Noir with black sesame, roasted chestnut and activated charcoal."
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/drink/best-matcha-in-london-bars-cafes/",
+        "quote": "Marylebone and Notting Hill; wasabi matcha shot, dirty matcha."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london",
+        "quote": "'The wildcard'."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Kayse (YouTube)",
+        "url": "https://www.youtube.com/@bykayse"
+      }
+    ]
+  },
+  "matchado": {
+    "name": "Matchado",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B2 C1 D3",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C1 D3",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "King's Cross, Chiswick, Acton. Try a classic hot matcha latte; founded by tea specialist Hiromi Matsunobu; chestnut matcha brownies."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Full-time takeaway window in King's Cross; matcha whisked in advance every couple of hours at lunch, 'perfectly balanced and full-bodied'. Mango and blueberry flavours."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      },
+      {
+        "tier": "D",
+        "source": "Meet Melanie Ma (YouTube)",
+        "url": "https://www.youtube.com/@meetmelaniema",
+        "quote": "Lower Stable Street, King's Cross."
+      },
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      },
+      {
+        "tier": "D",
+        "source": "Dr. Monisha Mishra (YouTube)",
+        "url": "https://www.youtube.com/@drmonishamishra"
+      }
+    ]
+  },
+  "cafekitsune": {
+    "name": "Café Kitsuné",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Motcomb Street, Belgravia and Monmouth Street, Covent Garden. Try an iced strawberry matcha latte."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london",
+        "quote": "'The fashion favourite', Covent Garden."
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london",
+        "quote": "Café Kitsuné at Pantechnicon."
+      }
+    ]
+  },
+  "frothee": {
+    "name": "Frothee",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B3 C1 D3",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 7,
+        "tierSpread": "B3 C1 D3",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "60 Caledonian Road, King's Cross. Try an iced matcha with salted vanilla cold foam; laptop-friendly."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Caledonian Road; matcha weighed and whisked fresh; salted vanilla cold foam; earl grey matcha latte."
+      },
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london",
+        "quote": "'The minimalist spot', King's Cross."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      },
+      {
+        "tier": "D",
+        "source": "Kayse (YouTube)",
+        "url": "https://www.youtube.com/@bykayse"
+      },
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
+      },
+      {
+        "tier": "D",
+        "source": "Dr. Monisha Mishra (YouTube)",
+        "url": "https://www.youtube.com/@drmonishamishra"
+      }
+    ]
+  },
+  "mokomade": {
+    "name": "Moko Made",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B3 C1 D2",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 6,
+        "tierSpread": "B3 C1 D2",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "211 Kingsland Road, Hoxton. Matcha and honey latte with yuzu cheesecake; shelves of miniature furniture."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Hoxton; sweetened with honey, whipped frothy; miniature furniture and ceramics."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+        "quote": "Hoxton; matcha sweetened with honey; the cheesecake is especially good."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618",
+        "quote": "Matcha and honey latte, tuna onigiri on the side."
+      },
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      },
+      {
+        "tier": "D",
+        "source": "Dr. Monisha Mishra (YouTube)",
+        "url": "https://www.youtube.com/@drmonishamishra"
+      }
+    ]
+  },
+  "katsute100": {
+    "name": "Katsute 100",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B2 C3 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "Angel, Brick Lane, Broadway Market, Covent Garden. Ceremonial matcha with matcha crêpe cake; tiny garden at Islington."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london",
+        "quote": "Japanese tea rooms in Islington and Brick Lane; matcha in lattes and cakes."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/",
+        "quote": "Japanese tearoom styled on traditional tea houses, antique Japanese furniture."
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Meet Melanie Ma (YouTube)",
+        "url": "https://www.youtube.com/@meetmelaniema"
+      }
+    ]
+  },
+  "konvenimatchacafe": {
+    "name": "Konveni Matcha Café",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "399 King Street, Hammersmith. Kuromitsu No. 2 matcha latte; three matcha powders to choose from."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Always been all about matcha; three powders; malty ube matcha; plenty of seating."
+      },
+      {
+        "tier": "B",
+        "source": "Olive Magazine",
+        "url": "https://www.olivemagazine.com/guides/trend-spotlight-matcha/"
+      }
+    ]
+  },
+  "tokkia": {
+    "name": "Tokkia",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 3,
+        "tierSpread": "B2 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/best-matcha-london",
+        "quote": "3 Monmouth Street, Covent Garden. Persimmon cinnamon matcha latte; billed as Europe's first luxury Korean matcha house."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london",
+        "quote": "Almost always a long queue; strict only-orderers-inside rule keeps the tiny café quiet. Korean matcha and hojicha only."
+      },
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
+      }
+    ]
+  },
+  "lobbycafe": {
+    "name": "The Lobby Cafe",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london"
+      }
+    ]
+  },
+  "batterseabrew": {
+    "name": "Battersea Brew",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london"
+      }
+    ]
+  },
+  "laneeightcoffee": {
+    "name": "Lane Eight Coffee",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-matcha-london"
+      }
+    ]
+  },
+  "noxybrothers": {
+    "name": "Noxy Brothers",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/matcha-cafes-london"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
+      }
+    ]
+  },
+  "meileaf": {
+    "name": "Mei Leaf",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/"
+      }
+    ]
+  },
+  "chunfunhow": {
+    "name": "Chun Fun How",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/best-matcha-tea-london/"
+      }
+    ]
+  },
+  "japanhouselondon": {
+    "name": "Japan House London",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "C2 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 3,
+        "tierSpread": "C2 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/",
+        "quote": "The Stand: takeaway Japanese drinks bar on the ground floor; hot or iced matcha, hojicha, sencha."
+      },
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618",
+        "quote": "Café stand in High Street Kensington with seasonal Japanese sweets."
+      },
+      {
+        "tier": "D",
+        "source": "Dr. Monisha Mishra (YouTube)",
+        "url": "https://www.youtube.com/@drmonishamishra"
+      }
+    ]
+  },
+  "matchaand": {
+    "name": "MATCHA&",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
+      }
+    ]
+  },
+  "matchamochicafe": {
+    "name": "Matcha Mochi Cafe",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
+      }
+    ]
+  },
+  "kovapatisserie": {
+    "name": "Kova Patisserie",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Japan Nakama",
+        "url": "https://www.japannakama.co.uk/food/recommendations/matcha-drinking-spots-london/"
+      },
+      {
+        "tier": "C",
+        "source": "CSP Times",
+        "url": "https://csptimes.com/post/top-10-cafes-for-matcha-lovers-in-london"
+      }
+    ]
+  },
+  "jujuhome": {
+    "name": "Jujuhome",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "C1 D3",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 4,
+        "tierSpread": "C1 D3",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618",
+        "quote": "Hidden matcha bar inside a Hackney Wick homeware store; Matcha Cloud with brown sugar syrup."
+      },
+      {
+        "tier": "D",
+        "source": "Coral (YouTube)",
+        "url": "https://www.youtube.com/@coralmjoseph"
+      },
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      },
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
+      }
+    ]
+  },
+  "chafe": {
+    "name": "Cha Fe",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      }
+    ]
+  },
+  "machiya": {
+    "name": "Machiya",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      }
+    ]
+  },
+  "blackcabcoffee": {
+    "name": "Black Cab Coffee",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      },
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      }
+    ]
+  },
+  "yumtea": {
+    "name": "YumTea",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "ET Food Voyage",
+        "url": "https://www.etfoodvoyage.com/?p=49618"
+      },
+      {
+        "tier": "D",
+        "source": "Meet Melanie Ma (YouTube)",
+        "url": "https://www.youtube.com/@meetmelaniema"
+      }
+    ]
+  },
+  "saladproject": {
+    "name": "The Salad Project",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SheerLuxe",
+        "url": "https://sheerluxe.com/luxegen/culture/best-matcha-london"
+      }
+    ]
+  },
+  "404bakery": {
+    "name": "404 Bakery",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Kayse (YouTube)",
+        "url": "https://www.youtube.com/@bykayse"
+      }
+    ]
+  },
+  "mori": {
+    "name": "Mori",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Meet Melanie Ma (YouTube)",
+        "url": "https://www.youtube.com/@meetmelaniema"
+      }
+    ]
+  },
+  "matchalab": {
+    "name": "Matcha Lab",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Meet Melanie Ma (YouTube)",
+        "url": "https://www.youtube.com/@meetmelaniema"
+      }
+    ]
+  },
+  "hinaga": {
+    "name": "Hinaga",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      }
+    ]
+  },
+  "charliestea": {
+    "name": "Charlie's Tea",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      }
+    ]
+  },
+  "melomatcha": {
+    "name": "Melo Matcha",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "HZ (YouTube)",
+        "url": "https://www.youtube.com/@idkimhaz"
+      }
+    ]
+  },
+  "renmatcha": {
+    "name": "Ren Matcha",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
+      }
+    ]
+  },
+  "kubo": {
+    "name": "Kubo",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Sharmaine (YouTube)",
+        "url": "https://www.youtube.com/@sharmainesiu"
+      }
+    ]
+  },
+  "karuto": {
+    "name": "Karuto",
+    "topics": [
+      "matcha"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "matcha": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Dr. Monisha Mishra (YouTube)",
+        "url": "https://www.youtube.com/@drmonishamishra"
       }
     ]
   },

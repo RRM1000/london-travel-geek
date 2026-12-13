@@ -2846,6 +2846,26 @@
     "youtube.com/@Bangali_Londoner": {
       "tier": "D",
       "name": "Bangali Londoner (YouTube)"
+    },
+    "csptimes.com": {
+      "tier": "C",
+      "name": "CSP Times"
+    },
+    "youtube.com/@meetmelaniema": {
+      "tier": "D",
+      "name": "Meet Melanie Ma (YouTube)"
+    },
+    "youtube.com/@coralmjoseph": {
+      "tier": "D",
+      "name": "Coral (YouTube)"
+    },
+    "youtube.com/@idkimhaz": {
+      "tier": "D",
+      "name": "HZ (YouTube)"
+    },
+    "youtube.com/@drmonishamishra": {
+      "tier": "D",
+      "name": "Dr. Monisha Mishra (YouTube)"
     }
   },
   "excludedWhy": {

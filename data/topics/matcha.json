@@ -1,0 +1,16 @@
+{
+  "topic": "matcha",
+  "article": "src/content/articles/best-matcha-london.md",
+  "headTerm": "Matcha",
+  "status": "Created 2026-12-13 on Rob's request. First pass: 16 sources (10 written, 6 YouTube), 52 venues, 24 on 2+. Trading and hours from the places table.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Narrow drink topic, same shape as bubble tea and hot chocolate.",
+  "awardBodies": [],
+  "theCountingProblem": "Matcha is mostly small chains (Jenki, Tsujiri, Matchado, How Matcha, WA Café, Blank Street). Count the BRAND, carry branches as detail. 'Whisk by Jenki' at Borough Market is Jenki. 'The Stand at Japan House' is Japan House London. Café chains that merely sell matcha (Black Sheep, Blank Street) count only where a source names them for matcha.",
+  "knownGaps": [
+    "No judged award for matcha in London.",
+    "The Handbook's matcha page returned 403.",
+    "No Reddit (tier E) - blocked here.",
+    "No TikTok pass; the video tier is YouTube only.",
+    "Operator menus mostly would not give prices, so the page quotes The Infatuation's £6-£8 range rather than per-drink prices."
+  ]
+}

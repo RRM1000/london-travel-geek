@@ -191,5 +191,6 @@ The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 
 - 🍰 **[Afternoon tea in London](/articles/best-afternoon-tea-london/)** — every room, every price
 - 🍦 **[Best ice cream in London](/articles/best-ice-cream-london/)** — several of these shops appear on both
 - ☕ **[Best coffee in London](/articles/best-coffee-london/)** — the other winter drink
+- 🍵 **[Best matcha in London](/articles/best-matcha-london/)**: the green counter drink, from Jenki to Japanese tea rooms
 - 🧋 **[Best bubble tea in London](/articles/best-bubble-tea-london/)** — the summer counter drink, several of them round the corner from Chin Chin
 - 🎄 **[Christmas in London](/articles/christmas-in-london/)** — markets, lights and what is worth queueing for

@@ -380,6 +380,7 @@ Neither sushi counter nor ramen shop: a broad **everyday Japanese menu** on Copt
 ## Continue planning your London trip
 
 - 🍣 **[The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/)** — omakase counters, à la carte rooms, handroll bars and cheap counters
+- 🍵 **[The Best Matcha in London](/articles/best-matcha-london/)** — matcha bars and Japanese tea rooms, from Tsujiri to Katsute 100
 - 🍜 **[The Best Ramen in London](/articles/best-ramen-london/)** — tonkotsu, chicken broth and brothless bowls, with prices and which shops take bookings
 - 🔀 **[The Best Fusion Restaurants in London](/articles/best-fusion-restaurants-london/)** — Japanese-Italian, Mexican-Japanese and the Nikkei rooms
 - 🇵🇪 **[The Best Peruvian Restaurants in London](/articles/best-peruvian-restaurants-london/)** — the Nikkei rooms, and the Peruvian side of that menu
