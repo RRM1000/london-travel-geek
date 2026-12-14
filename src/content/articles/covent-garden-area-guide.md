@@ -107,6 +107,10 @@ Covent Garden has its own share of the commemorative plaques marking where notab
 
 *Covent Garden Market's cast-iron hall.*
 
+The map covers the Piazza, the Market Building and the streets north to Seven Dials, with the shops and restaurants placed from the estate's own map; the stars are the places this guide recommends, and the shops in the Market Building's sunken courtyard are on their own level.
+
+{venue map covent-garden}
+
 ### The Piazza and market halls
 
 Charles Fowler's 1828 market hall with its later glass roofs, split into the **Apple Market** for craft stalls and the **Jubilee Market** for the cheaper end.

@@ -1,0 +1,21 @@
+[
+  { "unit": "Seven Dials Market", "anchor": "#seven-dials", "kind": "food" },
+  { "unit": "Dishoom", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Bancone", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Lamb & Flag", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Rules", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Monmouth Coffee", "anchor": "#neals-yard", "kind": "food" },
+  { "unit": "UKIYO", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Fatt Pundit", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "SUSHISAMBA", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Louie", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Sarastro Restaurant", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Porterhouse", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Maple Leaf Club", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Guinness Open Gate Brewery", "anchor": "#old-brewers-yard", "kind": "food" },
+  { "unit": "Royal Opera House", "anchor": "#the-piazza-and-market-halls", "kind": "see" },
+  { "unit": "Neal's Yard Dairy", "anchor": "#neals-yard", "kind": "shop" },
+  { "unit": "Neal's Yard Remedies", "anchor": "#neals-yard", "kind": "shop" },
+  { "unit": "Stanfords", "anchor": "#floral-street-and-long-acre", "kind": "shop" },
+  { "unit": "Benjamin Pollock's Toyshop", "anchor": "#floral-street-and-long-acre", "kind": "shop" }
+]
