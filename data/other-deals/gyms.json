@@ -13,7 +13,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.puregym.com/landing-page/student-membership/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Students can save up to 30% on PureGym memberships when signing up with UNiDAYS.",
     "note": null
   },
@@ -31,7 +31,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.puregym.com/landing-page/gym-membership-deals-and-offers/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "UP TO 50% OFF A MONTHLY GYM MEMBERSHIP WITH VITALITY",
     "note": null
   },
@@ -49,7 +49,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.thegymgroup.com/gym-memberships/day-passes/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Unlimited access for one or more consecutive days starting on your chosen date from £8.99",
     "note": null
   },
@@ -67,7 +67,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.thegymgroup.com/gym-memberships/add-ons/guest-pass/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Bring friends to train for free every month",
     "note": null
   },
@@ -85,7 +85,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://gymbox.com/students/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Gymbox offers up to 30% off standard membership prices for verified students.",
     "note": null
   },
@@ -103,7 +103,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://gymbox.com/students/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Book a free trial at the club you fancy and come see it for yourself. No payment details required upfront.",
     "note": "Booking is at https://free-trial.gymbox.com/en-GB/"
   },
@@ -121,7 +121,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.better.org.uk/leisure-centre/memberships",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "For a small upfront fee paid annually or monthly, you save up to 30% activity prices at all of our centres.",
     "note": null
   },
@@ -139,7 +139,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.better.org.uk/leisure-centre/memberships/concessionary",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "This discounted gym and leisure membership is designed for anyone in receipt of benefits in the UK, such as universal credit, and is suitable for juniors, adults and seniors.",
     "note": null
   },
@@ -157,7 +157,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.better.org.uk/leisure-centre/memberships/student",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "A Student membership is available to anyone aged 16 and above who is enrolled in a course requiring 16 or more hours of study per week.",
     "note": null
   },
@@ -175,7 +175,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.everyoneactive.com/join-membership/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Join for only £1 joining fee* and start your year a healthier you.",
     "note": null
   },
@@ -193,7 +193,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.anytimefitness.com/en-gb/offer-terms",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "visit any Anytime Fitness club within the United Kingdom or Ireland for the duration of 1 (one) day during manned hours on a trial basis",
     "note": "Homepage carries 'GET YOUR FREE TRIAL PASS'; the terms page also lists a 3-day trial version."
   },
@@ -211,7 +211,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.jdgyms.co.uk/gym/london-charlton/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "No Joining Fee No Contract Open 24/7 £5 1st month Then £29.99/month",
     "note": "Homepage banner: 'BLACK FRIDAY OFFER NOW LIVE FIRST MONTH £5!' No end date given."
   },
@@ -229,7 +229,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.jdgyms.co.uk/day-pass/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "you have 24 hours from purchase to use the gym, and you can stay as long as you like once you're in!",
     "note": "Page title: 'JD Gyms Day Pass | Try a Gym Near You Today from £10.99'. September data: £10.99 Uxbridge, £11.99 Charlton and Enfield."
   },
@@ -247,7 +247,7 @@
     "area": "Elephant and Castle",
     "endDate": null,
     "sourceUrl": "https://www.snapfitness.com/uk/gyms/elephant-and-castle",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "1-Day or 14-Day pass * Unlimited access during staffed hours * One off payment * £15 [1-Day pass] * £39.99 [14 -Day pass]",
     "note": "Prices read from the Elephant and Castle club page; other London clubs may differ."
   },
@@ -265,27 +265,9 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.energiefitness.com/free-trial",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "TRY US FOR FREE",
     "note": "Page adds: 'a member of our team will shortly be in touch to book you in for a free trial at a time that suits you.' London clubs include Old Street and Putney."
-  },
-  {
-    "name": "1Rebel",
-    "category": "gym",
-    "site": "https://www.1rebel.com/en-gb",
-    "type": "discount",
-    "offer": "Black Friday: 20% off 1, 3, 5 and 10 session packs",
-    "price": "1 session £20.80 (was £26)",
-    "days": null,
-    "times": null,
-    "conditions": "1 session expires in 30 days; 3 sessions £60 (was £75); 10 sessions £176 (was £220)",
-    "branches": null,
-    "area": null,
-    "endDate": null,
-    "sourceUrl": "https://www.1rebel.com/en-gb/buy",
-    "checked": "2026-12-07",
-    "quote": "Get 20% off 1, 3, 5 and 10 session packs or exclusive first timer offers this Black Friday .",
-    "note": "No end date given."
   },
   {
     "name": "1Rebel",
@@ -301,7 +283,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.1rebel.com/en-gb/buy",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "New To 1Rebel - 5 Session Package 5 Sessions. 14 day expiry. £11.80 per session. Can't be shared. Activates from purchase. First timers only. Can be used at any 1Rebel Location. £59",
     "note": null
   },
@@ -319,7 +301,7 @@
     "area": "King's Cross",
     "endDate": null,
     "sourceUrl": "https://www.kxu.co.uk/pricing/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "INTRO OFFER £45 Intro offer of 3 classes for £45 , available for new customers.",
     "note": null
   },
@@ -337,7 +319,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://booking.bxrlondon.com/buy-a-sweatpack.php",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Intro Pack 4 CLASSES (£12.25 per class) £49.00 - Valid On All Sweat Classes At All Locations - 1 Month Expiration From Date Of Purchase - One Time Purchase Only",
     "note": "Also on the page: First Time Versa, 3 classes £35; BXR City intro class £15."
   },
@@ -346,7 +328,7 @@
     "category": "gym",
     "site": "https://www.soul-cycle.com/",
     "type": "intro-offer",
-    "offer": "New riders: two classes for £15",
+    "offer": "New riders: first class for £15",
     "price": "£15",
     "days": null,
     "times": null,
@@ -355,9 +337,9 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.soul-cycle.com/series/",
-    "checked": "2026-12-07",
-    "quote": "For a limited time, new riders can purchase two classes for the price of one! SOULCYCLE New Rider 1 + 1 (2 Classes) £15",
-    "note": "Same page: 'Unlimited Starter London' — ride once a day for two weeks, £50 (was £89)."
+    "checked": "2026-12-14",
+    "quote": "New Rider Take your first ride at SOUL at a reduced rate. New Rider 1 Class £15",
+    "note": null
   },
   {
     "name": "SoulCycle",
@@ -365,7 +347,7 @@
     "site": "https://www.soul-cycle.com/",
     "type": "intro-offer",
     "offer": "Starter Unlimited: one ride a day for two weeks",
-    "price": "£50 (was £89)",
+    "price": "£89",
     "days": null,
     "times": null,
     "conditions": "Introductory price for new riders; one class a day; no-show fee applies",
@@ -373,9 +355,27 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.soul-cycle.com/series/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Unlimited Starter London Ride once a day for 2 weeks with a special introductory price.",
-    "note": "Listed price '£89 £50'. The page states the no-show fee in dollars ('$15')."
+    "note": null
+  },
+  {
+    "name": "SoulCycle",
+    "category": "gym",
+    "site": "https://www.soul-cycle.com/",
+    "type": "intro-offer",
+    "offer": "Starter Pack: three classes for £50 after your first ride",
+    "price": "£50",
+    "days": null,
+    "times": null,
+    "conditions": "Only before booking your sixth ride; expires 60 days after purchase (a single class is £28)",
+    "branches": null,
+    "area": null,
+    "endDate": null,
+    "sourceUrl": "https://www.soul-cycle.com/series/",
+    "checked": "2026-12-14",
+    "quote": "After your first class, keep riding with The Starter Pack —three classes at a special price, just for you!* *Offer only available before booking your sixth ride. SOULCYCLE Starter 3 Classes £50",
+    "note": null
   },
   {
     "name": "Digme Fitness",
@@ -391,7 +391,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.digmefitness.com/pricing",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Lunchtime Only Unlimited All classes between 11 am - 2.30 pm £99 /month",
     "note": "Same page: 18-25 Young Persons Unlimited £129 a month with proof of age."
   },
@@ -409,7 +409,7 @@
     "area": "Southwark",
     "endDate": null,
     "sourceUrl": "https://www.movesouthwark.co.uk/join/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Free Swim & Gym All Southwark residents are eligible for Free Swim & Gym.",
     "note": "Times are 'subject to programmes and timetables'. The page also runs Black Friday codes BFSOLO and BFDUO but states no saving."
   },
@@ -427,8 +427,26 @@
     "area": "Tower Hamlets",
     "endDate": null,
     "sourceUrl": "https://be-well.org.uk/what-we-offer/swimming/free-swimming/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Be Well is expanding its free swimming offer beyond women and girls aged 16 and over, and residents aged 55 and over, to include men aged 35-54 who can access designated free swim times.",
+    "note": null
+  },
+  {
+    "name": "Be Well",
+    "category": "gym",
+    "site": "https://be-well.org.uk/",
+    "type": "joining-offer",
+    "offer": "Join in December: two months half price on an Anytime membership",
+    "price": "Half price for two months (saves £44.44)",
+    "days": null,
+    "times": null,
+    "conditions": "Join between 1 and 30 December 2026 on a Be Well Anytime membership",
+    "branches": null,
+    "area": "Tower Hamlets",
+    "endDate": "2026-12-30",
+    "sourceUrl": "https://be-well.org.uk/",
+    "checked": "2026-12-14",
+    "quote": "Join Be Well this December and enjoy 2 months half price when you take out a Be Well Anytime membership. Save £44.44! Offer valid 1 – 30 Dec 2026.",
     "note": null
   },
   {
@@ -445,7 +463,7 @@
     "area": null,
     "endDate": null,
     "sourceUrl": "https://www.placesleisure.org/offers/12-for-10-membership-offer-terms-conditions/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Customers purchasing an eligible annual membership will pay the equivalent of 10 months' membership and receive 12 months of membership access.",
     "note": "The offers page adds: 'available for both new members and renewals'."
   },
@@ -463,7 +481,7 @@
     "area": null,
     "endDate": "2026-12-31",
     "sourceUrl": "https://www.nuffieldhealth.com/gym-membership-promotion-terms-and-conditions",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Join now and get the rest of December membership free. Joining fees apply. Offer ends 31 December 2026.",
     "note": null
   },
@@ -481,7 +499,7 @@
     "area": null,
     "endDate": "2026-12-24",
     "sourceUrl": "https://www.fitness4less.co.uk/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Save 15% Off a Peak Annual Membership until 24th December 2026. Discount is automatically applied at the online checkout.",
     "note": null
   },
@@ -499,7 +517,7 @@
     "area": null,
     "endDate": "2026-12-31",
     "sourceUrl": "https://www.fitness4less.co.uk/",
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "quote": "Use discount code FUTURE to pay a reduced first month plus no joining fees on a Flexible Monthly membership. The normal rate will be automatically applied to your direct debit from your January 2027 payment. Promotion expires 31st December 2026.",
     "note": null
   }

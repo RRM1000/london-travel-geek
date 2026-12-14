@@ -1135,7 +1135,7 @@
   "branches": "Angel, Queensway, Victoria, West End",
   "endDate": null,
   "sourceUrl": "https://www.preto.co.uk/app/uploads/2026/07/Dinner-Menu-Angel.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "turn your table card to green. That's the signal for our passadores to come to you, carving a continuous selection of meats.",
   "style": "rodizio",
   "area": "Angel",
@@ -1212,10 +1212,10 @@
   "times": "Mon-Fri 12:00-15:00 and 17:30-23:00; Sat 12:00-23:30; Sun 12:00-22:30",
   "conditions": "In December, one price of £39.10 for dinner (£44.10 with dessert) every day until 26 December. Children 5-12 £20.50 (or £12 aged 5-8 and £17.90 aged 9-12 in December); under 5s free. Vegetarian rodizio £34 at dinner. Last seating 21:30 Mon-Thu, 22:15 Fri-Sat, 21:00 Sun",
   "branches": "The O2, Greenwich",
-  "endDate": "2026-12-26",
+  "endDate": null,
   "sourceUrl": "https://rodiziorico.com/rodizio-rico-london.html",
-  "checked": "2026-11-22",
-  "quote": "A unique dining experience to live the authentic Brazilian Churrascaria. All you can eat including Buffet & all Grilled meats.",
+  "checked": "2026-12-14",
+  "quote": "Please note that Rodizio Rico operates a one price policy for the month of December , dinner price will be applied up until the 26th of December, when normal prices will be available again.",
   "style": "rodizio",
   "area": "North Greenwich",
   "show": {
@@ -1579,32 +1579,6 @@
      "[Angler](https://anglerrestaurant.com/rewards/)",
      "10% back in points on every visit, plus perks such as 20% off food and drink",
      "Evolv Rewards app; applies across the Evolv Collection restaurants. Moorgate"
-    ]
-   }
-  }
- },
- {
-  "name": "ASK Italian",
-  "slug": null,
-  "site": "https://www.askitalian.co.uk/",
-  "branches": "all",
-  "sourceUrl": "https://www.askitalian.co.uk/offers/",
-  "checked": "2026-11-30",
-  "times": null,
-  "type": "app-reward",
-  "offer": "A free glass of Prosecco, 7 to 13 December, via the ASK Perks app",
-  "price": "free",
-  "days": "7–13 December 2026",
-  "conditions": "ASK Perks app exclusive",
-  "endDate": "2026-12-13",
-  "quote": "GLASS OF PROSECCO Available from 7th December until 13th December. It’s an ASK Perks rewards app exclusive",
-  "show": {
-   "food-deals-london#a-reward-for-joining": {
-    "pos": 14,
-    "cells": [
-     "[ASK Italian](https://www.askitalian.co.uk/offers/)",
-     "A free glass of Prosecco",
-     "7–13 December 2026; ASK Perks app. All restaurants"
     ]
    }
   }
@@ -3890,22 +3864,6 @@
   "quote": "Please note that full prepayment (£34.50pp) is required at the time of booking."
  },
  {
-  "name": "Crofton Park Tavern",
-  "slug": null,
-  "site": "https://croftonparktavern.co.uk/",
-  "type": "bottomless",
-  "offer": "Themed bottomless brunch with bottomless fizz, food, karaoke and bingo, on the last Saturday of each month.",
-  "price": "£35 per person",
-  "days": "Last Saturday of each month",
-  "times": null,
-  "conditions": "Listed dates: 26 September, 31 October, 28 November and 12 December",
-  "branches": "all",
-  "endDate": "2026-12-12",
-  "sourceUrl": "https://croftonparktavern.co.uk/events/",
-  "checked": "2026-12-02",
-  "quote": "Bottomless Brunch! BACK with new themes, new games, and even more BOTTOMLESS FIZZ! £35 per person, book now!"
- },
- {
   "name": "Dirty Bones",
   "slug": null,
   "site": "https://dirty-bones.com/",
@@ -5005,26 +4963,26 @@
   "slug": null,
   "site": "https://www.slugandlettuce.co.uk/",
   "type": "bottomless",
-  "offer": "Bottomless brunch: a brunch dish and two hours of drinks.",
-  "price": "from £33.95pp",
+  "offer": "Festive bottomless brunch: a festive brunch dish and two hours of drinks.",
+  "price": "from £40.95pp Monday to Wednesday and Sunday; from £43.95pp Thursday to Saturday",
   "days": "every day",
   "times": "two-hour slot",
-  "conditions": "Prices vary by location and time; alcohol-free and student brunch available.",
+  "conditions": "Festive menu and pricing 23 November 2026 to 1 January 2027; the regular brunch resumes on 2 January 2027. Prices vary by location and day; £5pp upgrade adds the Christmas cocktails.",
   "branches": "all",
-  "endDate": null,
+  "endDate": "2027-01-01",
   "sourceUrl": "https://www.slugandlettuce.co.uk/offers/bottomless-brunch",
-  "checked": "2026-11-12",
-  "quote": "dive into brunch from £33.95* each Sunday to Friday or from £33.95* per person on Saturdays",
+  "checked": "2026-12-14",
+  "quote": "festive brunch pricing from £40.95* monday, tuesday, wednesday & sunday from £43.95* thursday, friday & saturday",
   "show": {
    "bottomless-brunch-london#every-price-side-by-side": {
     "pos": 11,
     "cells": [
      "**Slug & Lettuce**",
      "Waterloo, Islington",
-     "£33.95",
+     "£40.95",
      "120",
-     "£0.28",
-     "Brunch dish, 7 days a week"
+     "£0.34",
+     "Festive brunch dish, 7 days a week, to 1 Jan 2027"
     ]
    }
   }
@@ -7748,33 +7706,6 @@
   }
  },
  {
-  "name": "Brasserie Blanc",
-  "slug": null,
-  "site": "https://brasserieblanc.com/",
-  "type": "discount-group",
-  "offer": "20% off the full à la carte food menu, including chef's daily specials, for NHS, emergency services, social care, armed forces and teaching staff.",
-  "price": null,
-  "days": "Monday to Friday",
-  "times": null,
-  "conditions": "Blue Light Card; food only; excludes steak dishes and set menus; cannot be combined with other offers.",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://brasserieblanc.com/blue-light-card/",
-  "checked": "2026-11-12",
-  "quote": "Your Blue Light Card gets you 20% off the full à la carte food menu, including our chef's daily specials.",
-  "show": {
-   "restaurant-discount-cards-london#blue-light-card": {
-    "pos": 7,
-    "cells": [
-     "[Brasserie Blanc](https://brasserieblanc.com/blue-light-card/)",
-     "20% off à la carte food",
-     "Monday to Friday",
-     "Blue Light Card; not steaks or set menus. All branches"
-    ]
-   }
-  }
- },
- {
   "name": "Cafe La Divina",
   "slug": "cafe-la-divina",
   "site": "https://ladivina.co.uk/",
@@ -9436,7 +9367,7 @@
   "branches": "Stratford (4 Arber Way)",
   "endDate": null,
   "price": "Drinks from £6; cocktails and spritzes from £8",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "name": "Hera (happy hour)",
   "site": "https://herarestaurant.co.uk",
   "type": "happy-hour",
@@ -10614,22 +10545,6 @@
     ]
    }
   }
- },
- {
-  "name": "The Loose Box",
-  "slug": null,
-  "site": "https://www.theloosebox.co.uk/",
-  "type": "happy-hour",
-  "offer": "After-work offers: 2-for-1 cocktails, £25 bottles of prosecco, 20% off all bottles of wine and £6 pints.",
-  "price": "2-for-1 cocktails / £25 prosecco / £6 pints",
-  "days": "Monday to Friday",
-  "times": "From 4pm",
-  "conditions": "No booking required",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.theloosebox.co.uk/events",
-  "checked": "2026-12-02",
-  "quote": "Enjoy: 2-for-1 Cocktails £25 Bottles of Prosecco 20% Off All Bottles of Wine Pints for Just £6"
  },
  {
   "name": "The Maine Mayfair",
@@ -33855,33 +33770,6 @@
   }
  },
  {
-  "name": "Rudy's Pizza",
-  "slug": null,
-  "site": "https://www.rudyspizza.co.uk/",
-  "type": "other",
-  "offer": "Bring a new, unwrapped toy (children aged 4-17, minimum value £10) and get a free pizza",
-  "price": null,
-  "days": "Mon 7 – Thu 10 Dec 2026",
-  "times": "12:00–17:00",
-  "conditions": "One toy per free pizza, maximum two per table; dine-in and takeaway only, not delivery; any pizza on the menu; supports Cash For Kids",
-  "branches": "all Rudy's pizzerias",
-  "endDate": "2026-12-10",
-  "sourceUrl": "https://www.rudyspizza.co.uk/toy-swap-for-pizza-joy/",
-  "checked": "2026-11-11",
-  "quote": "Bring a new and unwrapped toy ... into any Rudy's pizzeria between 12pm-5pm on Monday 7th December - Thursday 10th December and you can enjoy a pizza on us",
-  "show": {
-   "food-deals-london#deals-that-run-on-several-weekdays": {
-    "pos": 6,
-    "cells": [
-     "[Rudy's Pizza](https://www.rudyspizza.co.uk/toy-swap-for-pizza-joy/)",
-     "A free pizza for a new, unwrapped toy",
-     "Monday 7 to Thursday 10 December 2026, noon to 5pm",
-     "Toy for a child aged 4 to 17, minimum value £10; one toy per free pizza, maximum two per table; dine-in and takeaway, not delivery; any pizza on the menu; supports Cash For Kids. All Rudy's pizzerias"
-    ]
-   }
-  }
- },
- {
   "name": "ASK Italian",
   "slug": null,
   "site": "https://www.askitalian.co.uk/",
@@ -33907,6 +33795,22 @@
     ]
    }
   }
+ },
+ {
+  "name": "ASK Italian",
+  "slug": null,
+  "site": "https://www.askitalian.co.uk/",
+  "type": "set-menu",
+  "offer": "Christmas Set Menu: two or three courses",
+  "price": "£24.95 for two courses; £29.95 for three",
+  "days": null,
+  "times": null,
+  "conditions": null,
+  "branches": "all",
+  "endDate": null,
+  "sourceUrl": "https://www.askitalian.co.uk/occasions/christmas",
+  "checked": "2026-12-14",
+  "quote": "Our Christmas Set Menu is filled with brand-new festive specials, returning favourites and plenty of ASK classics. ... Choose two courses (£24.95) or three courses (£29.95)."
  },
  {
   "name": "Bread Street Kitchen",
@@ -34704,22 +34608,22 @@
   "site": "https://dallowayterrace.com/?utm_source=google&utm_medium=organic&utm_campaign=google_local_dalloway_terrace",
   "type": "pre-theatre",
   "offer": "Pre-theatre menu",
-  "price": "£29 for 2 courses, £35 for 3",
-  "days": "Mon–Fri",
-  "times": "17:00–21:00",
+  "price": "£32 for 2 courses, £38 for 3",
+  "days": null,
+  "times": null,
   "conditions": null,
   "branches": "all",
   "endDate": null,
-  "sourceUrl": "https://dallowayterrace.com/whats-on/",
-  "checked": "2026-11-11",
-  "quote": "Available Monday to Friday, 5 - 9pm ... Two courses £29 per person, three courses £35 per person.",
+  "sourceUrl": "https://dallowayterrace.com/media/jv0nroik/dt_pre-theatre-menu_a5_winter-2026_web.pdf",
+  "checked": "2026-12-14",
+  "quote": "PRE-THEATRE MENU 2 courses £32 per person | 3 courses £38 per person",
   "show": {
    "restaurant-deals-london#pre-theatre-and-early-evening": {
     "pos": 23,
     "cells": [
-     "**[Dalloway Terrace](https://dallowayterrace.com/whats-on/)**, Bloomsbury",
-     "£29 / 2, £35 / 3",
-     "Mon–Fri from 5pm"
+     "**[Dalloway Terrace](https://dallowayterrace.com/en/menus/)**, Bloomsbury",
+     "£32 / 2, £38 / 3",
+     "Pre-theatre menu"
     ]
    }
   }
@@ -34837,7 +34741,7 @@
   "branches": "Covent Garden",
   "endDate": null,
   "sourceUrl": "https://cdn.prod.website-files.com/6932dc91bcf2019d2c1c5686/6ac353862435ff11b5fc839a_Henri%20Lunch%20and%20Pre%20theatre%2002.10.2026.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "LUNCH & PRE THEATER SET MENU ... 2 COURSE 29£ 3 COURSE 33£",
   "area": "Covent Garden",
   "show": {
@@ -35356,7 +35260,7 @@
   "branches": "King's Road, Chelsea",
   "endDate": null,
   "sourceUrl": "https://muccisrestaurant.co.uk/menu/kitchen.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "Starters 10 / Italian classics 15 / Pasta 20 / Meat & fish 20",
   "show": {
    "restaurant-deals-london#reliable-mid-range-set-lunches": {
@@ -35382,7 +35286,7 @@
   "branches": "Marylebone",
   "endDate": null,
   "sourceUrl": "https://www.2850.co.uk/wp-content/uploads/2026/11/MB-lunch-winter-26-1.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "2 courses for 19.95 / 3 courses for 25.95",
   "area": "Marylebone",
   "show": {
@@ -35409,7 +35313,7 @@
   "branches": null,
   "endDate": null,
   "sourceUrl": "https://www.dorchestercollection.com/media/hlfkpmlj/the-dorchester-alain-ducasse-at-the-dorchester-festive-set-lunch-menu-september26.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "3-COURSE MENU £125"
  },
  {
@@ -35425,7 +35329,7 @@
   "branches": "St James's",
   "endDate": null,
   "sourceUrl": "https://www.arlington.london/wp-content/uploads/2026/09/Classics-Set-Menu-September-2026-V2-2.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "2 courses 29.00 3 courses 34.00",
   "area": "St James's",
   "show": {
@@ -35900,30 +35804,14 @@
   "endDate": null,
   "sourceUrl": "https://www.burgerandlobster.com/locations/london/leicester-square/menu/",
   "checked": "2026-11-11",
-  "quote": "the Surf & Turf Set Menu offers two courses for £20 or three for £25, available Monday to Sunday, 12pm–6pm."
- },
- {
-  "name": "Burger & Lobster",
-  "slug": null,
-  "site": "https://www.burgerandlobster.com/",
-  "type": "set-menu",
-  "offer": "Lunchtime set menu: two or three courses",
-  "price": "£25 for 2 courses / £30 for 3",
-  "days": "Mon–Fri",
-  "times": "12:00–16:00",
-  "conditions": null,
-  "branches": "Bond Street",
-  "endDate": null,
-  "sourceUrl": "https://www.burgerandlobster.com/locations/london/bond-street/menu/",
-  "checked": "2026-11-11",
-  "quote": "Two courses for £25, three for £30. Available Monday - Friday, noon-4pm",
+  "quote": "the Surf & Turf Set Menu offers two courses for £20 or three for £25, available Monday to Sunday, 12pm–6pm.",
   "show": {
    "restaurant-deals-london#chain-and-mini-chain-set-menus": {
     "pos": 18,
     "cells": [
-     "**[Burger & Lobster](https://www.burgerandlobster.com/locations/london/leicester-square/menu/)**",
-     "£20 / 2, £25 / 3 at Leicester Square (daily 12–6pm); £25 / 2, £30 / 3 at Bond Street",
-     "Bond Street Mon–Fri 12–4pm"
+     "**[Burger & Lobster](https://www.burgerandlobster.com/locations/london/leicester-square/menu/)**, Leicester Square",
+     "£20 / 2, £25 / 3 Surf & Turf",
+     "Daily 12–6pm"
     ]
    }
   }
@@ -36189,16 +36077,16 @@
   "slug": "dalloway-terrace",
   "site": "https://dallowayterrace.com/?utm_source=google&utm_medium=organic&utm_campaign=google_local_dalloway_terrace",
   "type": "set-menu",
-  "offer": "Set lunch with a complimentary glass of Nyetimber Classic Cuvée",
-  "price": "from £29 for 2 courses, £35 for 3",
+  "offer": "Set menu: two or three courses",
+  "price": "£32 for 2 courses, £38 for 3",
   "days": null,
   "times": null,
   "conditions": null,
   "branches": "all",
   "endDate": null,
-  "sourceUrl": "https://dallowayterrace.com/whats-on/",
-  "checked": "2026-11-11",
-  "quote": "enjoy a complimentary glass of Nyetimber Classic Cuvée MV alongside it. Two courses from £29 per person, three courses from £35 per person."
+  "sourceUrl": "https://dallowayterrace.com/media/uo0nllxz/dt_set-menu_a5_winter-2026_web.pdf",
+  "checked": "2026-12-14",
+  "quote": "SET MENU 2 courses £32 per person | 3 courses £38 per person"
  },
  {
   "name": "De Roya",
@@ -36542,7 +36430,7 @@
   "branches": "Stratford (4 Arber Way)",
   "endDate": null,
   "price": "£13.90",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "name": "Hera (Office Lunch)",
   "site": "https://herarestaurant.co.uk",
   "type": "set-menu",
@@ -36616,7 +36504,7 @@
   "branches": "Mayfair",
   "endDate": null,
   "sourceUrl": "https://gattopardo.restaurant/wp-content/uploads/2026/06/Il-Gattopardo-Mayfair-Set-Lunch-Menu.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "IL PRANZETTO / 2 COURSES • £34 / 3 COURSES • £38 / Set Lunch Menu",
   "show": {
    "restaurant-deals-london#mayfair-st-james-s-marylebone-and-fitzrovia": {
@@ -36694,7 +36582,7 @@
   "branches": "all",
   "endDate": null,
   "sourceUrl": "https://izgarafinchley.co.uk/wp-content/uploads/2026/11/Izgara_Finchley_Lunch_Menu_Service_Charge_Print_Ready_A4.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "LUNCH FROM £10.90 Finchley Monday-Friday 12:00-16:00 ... MAKE IT A TWO-COURSE LUNCH FOR ONLY £15.90"
  },
  {
@@ -36754,22 +36642,6 @@
   "sourceUrl": "https://www.jikonilondon.com/restaurant-menus",
   "checked": "2026-11-11",
   "quote": "Farm Fresh Set Lunch Menu Wednesday - Friday (12pm - 3pm)"
- },
- {
-  "name": "Joia",
-  "slug": "joia",
-  "site": "https://www.joiabattersea.co.uk/",
-  "type": "set-menu",
-  "offer": "Set lunch of two courses for £28 or three courses for £34 per person.",
-  "price": "£28 two courses / £34 three",
-  "days": "Thursday, Friday and Saturday",
-  "times": "Lunch",
-  "conditions": null,
-  "branches": "all",
-  "endDate": "2026-12-12",
-  "sourceUrl": "https://www.joiabattersea.co.uk/whats-on/",
-  "checked": "2026-12-02",
-  "quote": "Savour a leisurely Thursday, Friday or Saturday lunch at JOIA with 2 courses for £28 or 3 courses for £34 per person."
  },
  {
   "name": "Khao Thai Restaurant",
@@ -37228,7 +37100,7 @@
   "branches": "Soho",
   "endDate": null,
   "sourceUrl": "https://www.meleepere.co.uk/s/SET-MENU-MELE-september-2026.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "TWO OR THREE COURSE SET MENU £19.50 or £23.50",
   "area": "Soho",
   "show": {
@@ -37488,22 +37360,6 @@
   "quote": "Christmas Starter and Main for £20. Enjoy any Starter and any Main for £20."
  },
  {
-  "name": "PizzaExpress",
-  "slug": null,
-  "site": "https://www.pizzaexpress.com/",
-  "type": "set-menu",
-  "offer": "Selected mains and drinks from the Festive Lunch Menu",
-  "price": "£12",
-  "days": null,
-  "times": null,
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.pizzaexpress.com/offers",
-  "checked": "2026-11-11",
-  "quote": "£12 Festive Lunch. Enjoy selected mains and drinks from the Festive Lunch Menu for £12."
- },
- {
   "name": "Plum Valley",
   "slug": "plum-valley",
   "site": "https://plumvalley.co.uk/",
@@ -37568,32 +37424,6 @@
      "**[Porte Noire](https://portenoire.co.uk/menu/set-lunch)**, King's Cross",
      "£24 / 2 courses",
      "Weekday lunch"
-    ]
-   }
-  }
- },
- {
-  "name": "Prezzo",
-  "slug": null,
-  "site": "https://www.prezzo.co.uk/",
-  "type": "set-menu",
-  "offer": "Any pizza or pasta plus a drink",
-  "price": "£11.95",
-  "days": "Mon–Fri",
-  "times": "12:00–15:00",
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.prezzo.co.uk/about/lunch/",
-  "checked": "2026-11-30",
-  "quote": "Enjoy any pasta or pizza, plus a drink, all for just £11.95.",
-  "show": {
-   "restaurant-deals-london#chain-and-mini-chain-set-menus": {
-    "pos": 6,
-    "cells": [
-     "**[Prezzo](https://www.prezzo.co.uk/about/lunch/)**",
-     "£11.95 any pizza or pasta with a drink",
-     "Mon–Fri 12–3pm"
     ]
    }
   }
@@ -38242,32 +38072,6 @@
   "quote": "For a quicker lunch, our set lunch is £22 a head, Thursday to Sunday, including tea, coffee or a soft drink."
  },
  {
-  "name": "The Bull & Last",
-  "slug": "the-bull-and-last",
-  "site": "https://thebullandlast.co.uk/",
-  "type": "set-menu",
-  "offer": "Set lunch: 2 courses £20 or 3 courses £25; set dinner: 2 courses £25 or 3 courses £30",
-  "price": "£20/£25 lunch; £25/£30 dinner",
-  "days": "lunch Mon–Fri; dinner Mon–Tue",
-  "times": null,
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://thebullandlast.co.uk/",
-  "checked": "2026-11-11",
-  "quote": "SET LUNCH 2 courses £20 / 3 courses £25 monday- friday - SET dinner 2 courses £25 / 3 courses £30 monday - Tuesday",
-  "show": {
-   "restaurant-deals-london#the-city-east-and-north-london": {
-    "pos": 4,
-    "cells": [
-     "**[The Bull & Last](https://thebullandlast.co.uk/)**, Highgate",
-     "£20 / 2, £25 / 3 at lunch; £25 / 2, £30 / 3 at dinner",
-     "Lunch Mon–Fri; dinner Mon–Tue"
-    ]
-   }
-  }
- },
- {
   "name": "The Chalk Freehouse",
   "slug": null,
   "site": "https://thechalkfreehouse.co.uk/",
@@ -38376,7 +38180,7 @@
   "branches": "Kensington",
   "endDate": null,
   "sourceUrl": "http://thehollandkensington.co.uk/wp-content/uploads/2026/11/Set-Lunch-4-11-26.pdf",
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "quote": "Set lunch 2 courses for £18 or 3 for £23",
   "area": "Kensington",
   "show": {

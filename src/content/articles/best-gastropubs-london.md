@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_H
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-10
+updatedAt: 2026-12-14
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-05
@@ -423,7 +423,7 @@ An 18th-century Grade II-listed pub on Great Portland Street, sibling to The Cad
 - **[The Plimsoll](#the-plimsoll-finsbury-park--the-dexter-cheeseburger):** the Dexter cheeseburger at the bar, which Hot Dinners says you can walk in for.
 - **[The Devonshire](#the-devonshire-soho--the-uks-number-one-and-the-hardest-table-on-this-page):** the downstairs pub's bar snacks, walk-in.
 - **[The Clarence Tavern](#the-clarence-tavern-stoke-newington--from-the-anchor--hope-team):** midweek set menu, two courses £21, three £24.
-- **The Holland** in Kensington and **The Bull & Last** in Highgate both run a set lunch: The Holland's is Wednesday to Saturday, noon to 5pm, and The Bull & Last's is Monday to Friday at £20 for two courses or £25 for three, except in December.
+- **The Holland** in Kensington runs a set lunch Wednesday to Saturday, noon to 5pm: £18 for two courses, £23 for three.
 
 ## Also on the lists
 
@@ -431,7 +431,7 @@ Named by five or six sources each, without a full entry here.
 
 | Pub | Area | Cited by | Notes |
 | --- | --- | --- | --- |
-| The Bull & Last | Highgate | 6 | #39 in the award and on Michelin's list; a weekday set lunch, and the Scotch egg if it's on |
+| The Bull & Last | Highgate | 6 | #39 in the award and on Michelin's list; the Scotch egg if it's on |
 | The Holland | Kensington | 6 | On Michelin's list; set lunch Wednesday to Saturday, noon to 5pm |
 | The Shaston Arms | Soho | 6 | Time Out's #5; a sister pub to The Waterman's Arms; lunch Tuesday to Saturday |
 | The Guinea Grill | Mayfair | 6 | A Mayfair steak grill; the pub at the front is walk-in only |

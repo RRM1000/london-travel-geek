@@ -3,8 +3,8 @@ title: "Bottomless Brunch in London: Deals Compared by Price and Time"
 seoTitle: "Bottomless Brunch London 2026: Prices & Time Limits"
 description: "London bottomless brunch prices side by side: the cost, the time limit, what the drinks list covers and the small print that shortens your session."
 publishedAt: 2026-09-04
-updatedAt: 2026-11-22
-reviewBy: 2027-01-26
+updatedAt: 2026-12-14
+reviewBy: 2027-01-02
 sites:
   - london
 canonicalSite: london
@@ -90,7 +90,7 @@ The cheapest headline numbers are almost all drinks-only packages, and the food 
 
 **The Little Yellow Door in Notting Hill** runs the same model: buy any brunch dish and add ninety minutes of bottomless drinks for £23.50, every Saturday. For groups of ten or more it switches to a family-style set menu with drinks included at £38.50 a head.
 
-**Slug & Lettuce**: from £33.95 for **two hours** with a brunch dish included, seven days a week, at Waterloo, Clapham Junction, Islington and Fulham. An upgrade is £5. Prices vary by site and time of day, so check the branch.
+**Slug & Lettuce**: **two hours** with a brunch dish included, seven days a week, at Waterloo, Clapham Junction, Islington and Fulham. Until 1 January 2027 the festive brunch runs instead, from £40.95 Monday to Wednesday and Sunday and from £43.95 Thursday to Saturday; the regular brunch returns on 2 January 2027. An upgrade is £5. Prices vary by site and day, so check the branch.
 
 **[Turo Turo](https://www.turoturo.co.uk/brunch) in Tooting** adds ninety minutes of bottomless drinks to its Filipino brunch for £25 a head, on Saturdays and Sundays from 10.30am to 2.30pm. The brunch is ordered separately.
 
