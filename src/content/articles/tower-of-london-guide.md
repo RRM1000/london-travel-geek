@@ -75,6 +75,10 @@ Book direct through [Historic Royal Palaces](https://www.hrp.org.uk/tower-of-lon
 
 ## What to see
 
+The map shows where each of these sits inside the walls, with the entrance, toilets and cafés. Drag to turn it; tap a name for its section below.
+
+{venue map tower-of-london}
+
 ![The long Gothic revival facade of the Waterloo Barracks inside the Tower of London, home to the Crown Jewels](../../assets/articles/tower-of-london-guide/waterloo-barracks-jewel-house.jpg)
 
 *The Waterloo Barracks, home to the Jewel House.*

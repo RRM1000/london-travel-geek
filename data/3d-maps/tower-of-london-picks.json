@@ -1,0 +1,9 @@
+[
+  { "unit": "Jewel House (Crown Jewels)", "anchor": "#the-crown-jewels", "kind": "see" },
+  { "unit": "Middle Tower", "anchor": "#the-yeoman-warder-tour", "kind": "do" },
+  { "unit": "Scaffold site", "anchor": "#the-yeoman-warder-tour", "kind": "see" },
+  { "unit": "Chapel Royal of St Peter ad Vincula", "anchor": "#the-yeoman-warder-tour", "kind": "see" },
+  { "unit": "White Tower", "anchor": "#the-white-tower-and-the-line-of-kings", "kind": "see" },
+  { "unit": "Traitor's Gate", "anchor": "#the-battlements-traitors-gate-and-the-ravens", "kind": "see" },
+  { "unit": "Ravens", "anchor": "#the-battlements-traitors-gate-and-the-ravens", "kind": "see" }
+]
