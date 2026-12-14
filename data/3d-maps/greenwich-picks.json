@@ -1,0 +1,18 @@
+[
+  { "unit": "Royal Observatory", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Cutty Sark", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Painted Hall", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "National Maritime Museum", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Greenwich Park", "anchor": "#top-sights-and-activities", "kind": "do" },
+  { "unit": "Greenwich Market", "anchor": "#top-sights-and-activities", "kind": "food" },
+  { "unit": "Greenwich Foot Tunnel", "anchor": "#the-riverside-and-the-foot-tunnel", "kind": "do" },
+  { "unit": "Lady Dinah's Cat Emporium", "anchor": "#top-sights-and-activities", "kind": "do" },
+  { "unit": "Queen's House", "anchor": "#maritime-greenwich", "kind": "see" },
+  { "unit": "Chapel of St Peter and St Paul", "anchor": "#top-sights-and-activities", "kind": "see" },
+  { "unit": "Ranger's House", "anchor": "#greenwich-park-and-the-hill", "kind": "see" },
+  { "unit": "The Admiral Hardy", "anchor": "#greenwich-town-centre", "kind": "food" },
+  { "unit": "The Trafalgar Tavern", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Gipsy Moth", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "Goddards at Greenwich", "anchor": "#where-to-eat-and-drink", "kind": "food" },
+  { "unit": "The Old Brewery", "anchor": "#where-to-eat-and-drink", "kind": "food" }
+]

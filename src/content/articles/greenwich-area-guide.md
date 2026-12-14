@@ -122,6 +122,10 @@ What is at North Greenwich: **The O2** arena, with the [**Up at The O2** roof cl
 
 ## Key streets and micro-districts
 
+The map runs from the pier and the Cutty Sark by the river, past the Naval College and the museums at the foot of the park, up the hill to the Observatory. Starred places are the ones this guide recommends.
+
+{venue map greenwich}
+
 ### Maritime Greenwich
 The UNESCO core: four separate sites within five minutes of each other, some free and some paid.
 

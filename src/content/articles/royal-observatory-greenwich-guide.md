@@ -208,6 +208,10 @@ Our [step-free London guide](/articles/step-free-london/) has the stations with 
 
 *Travel details from [RMG's getting here page](https://www.rmg.co.uk/plan-your-visit/getting-here) and [The Royal Parks](https://www.royalparks.org.uk/visit/parks/greenwich-park/faqs), 7 December 2026.*
 
+The map shows the climb from Cutty Sark DLR and Greenwich Pier up through the park to the Observatory.
+
+{venue map greenwich}
+
 ---
 
 ## Nearby
