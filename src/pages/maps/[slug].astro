@@ -31,7 +31,7 @@ const toilets = (data.facilities ?? []).filter((f: any) => f.type === "toilets")
     <p class="vm-page__eyebrow">Interactive 3D map</p>
     <h1>{data.name} map</h1>
     <ul class="vm-page__facts">
-      <li><strong>{places.toLocaleString("en-GB")}</strong> shops and places to eat</li>
+      <li><strong>{places.toLocaleString("en-GB")}</strong> places on the map</li>
       {shopLevels > 1 && <li><strong>{shopLevels}</strong> levels</li>}
       {toilets > 0 && <li><strong>{toilets}</strong> sets of toilets</li>}
     </ul>
