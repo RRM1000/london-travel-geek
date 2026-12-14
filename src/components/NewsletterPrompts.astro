@@ -1,0 +1,213 @@
+---
+// The newsletter asks on article pages, London only:
+//  - a one-field box moved into the middle of the article (before the h2 nearest halfway),
+//  - a desktop exit-intent pop-up (mouse leaves through the top of the window),
+//  - a small bar on phones and tablets after 60% of the page is scrolled, which opens the
+//    same form as a bottom sheet.
+// The end-of-article box is placed by ArticleLayout, above the planner box.
+// Pop-up and bar: at most one of them per visit, once per 30 days, never to a subscriber
+// (localStorage "ltg-nl", set by NewsletterSignup on success and by links from our emails).
+import NewsletterSignup from "./NewsletterSignup.astro";
+---
+
+<div class="nl-mid" data-nl-mid hidden>
+  <NewsletterSignup source="article-mid" variant="inline" uid="nl-mid" />
+</div>
+
+<dialog class="nl-pop" data-nl-pop aria-label="Sign up for the weekly emails">
+  <button type="button" class="nl-pop__close" data-nl-close aria-label="Close">×</button>
+  <NewsletterSignup source="prompt" variant="popup" uid="nl-pop" />
+</dialog>
+
+<div class="nl-bar" data-nl-bar hidden>
+  <p class="nl-bar__text"><strong>Free weekly London emails.</strong> What's on this weekend, every Thursday.</p>
+  <button type="button" class="button nl-bar__open" data-nl-open>Sign up</button>
+  <button type="button" class="nl-bar__close" data-nl-bar-close aria-label="Close">×</button>
+</div>
+
+<script is:inline>
+  (function () {
+    var KEY = "ltg-nl";
+    var SEEN = "ltg-nl-prompt";
+    var DAYS30 = 30 * 24 * 60 * 60 * 1000;
+    function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+    function track(name, params) {
+      if (typeof window.gtag === "function") window.gtag("event", name, params);
+    }
+
+    // Arriving from one of our own emails means they already subscribe.
+    if (/[?&]utm_medium=email\b/.test(location.search)) set(KEY, "subscribed");
+    var subscribed = get(KEY) === "subscribed";
+
+    // 1. Mid-article box.
+    var mid = document.querySelector("[data-nl-mid]");
+    if (mid && !subscribed) {
+      var body = document.querySelector(".article__body");
+      var heads = body ? Array.prototype.filter.call(body.querySelectorAll("h2"), function (h) {
+        return !h.closest("aside, details, .faq, [data-nl-mid]");
+      }) : [];
+      if (heads.length >= 4) {
+        var target = heads[Math.floor(heads.length / 2)];
+        target.parentNode.insertBefore(mid, target);
+        mid.hidden = false;
+      }
+    }
+    if (subscribed) {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-nl-end]"), function (el) { el.hidden = true; });
+      return;
+    }
+
+    var last = Number(get(SEEN) || 0);
+    if (Date.now() - last < DAYS30) return;
+
+    var pop = document.querySelector("[data-nl-pop]");
+    var bar = document.querySelector("[data-nl-bar]");
+    if (!pop || !bar || typeof pop.showModal !== "function") return;
+    var shown = false;
+
+    function markSeen(type) {
+      shown = true;
+      set(SEEN, String(Date.now()));
+      track("newsletter_prompt", { type: type });
+    }
+
+    function openPop(type) {
+      if (pop.open) return;
+      pop.classList.toggle("nl-pop--sheet", type === "bar");
+      pop.showModal();
+      var input = pop.querySelector('input[type="email"]');
+      if (input && type !== "bar") input.focus();
+    }
+
+    pop.querySelector("[data-nl-close]").addEventListener("click", function () { pop.close(); });
+    pop.addEventListener("click", function (e) { if (e.target === pop) pop.close(); });
+    document.addEventListener("ltg:subscribed", function () {
+      bar.hidden = true;
+      setTimeout(function () { if (pop.open) pop.close(); }, 4000);
+    });
+
+    var desktop = window.matchMedia("(pointer: fine) and (min-width: 64rem)").matches;
+    var start = Date.now();
+
+    if (desktop) {
+      // Exit intent: the pointer leaves through the top edge, after 10 seconds on the page.
+      document.addEventListener("mouseout", function onOut(e) {
+        if (shown || e.relatedTarget || e.clientY > 0) return;
+        if (Date.now() - start < 10000) return;
+        document.removeEventListener("mouseout", onOut);
+        markSeen("exit");
+        openPop("exit");
+      });
+      return;
+    }
+
+    // Phones and tablets: the bar, after 60% of the page. It sits above anything
+    // already pinned to the bottom of the screen (the Mediavine adhesion ad).
+    function bottomOffset() {
+      var max = 0;
+      Array.prototype.forEach.call(document.body.children, function (el) {
+        if (el === bar) return;
+        var cs = getComputedStyle(el);
+        if (cs.position !== "fixed" || cs.display === "none" || cs.visibility === "hidden") return;
+        var r = el.getBoundingClientRect();
+        if (r.height > 0 && r.height < 200 && r.bottom >= window.innerHeight - 2) max = Math.max(max, r.height);
+      });
+      return max;
+    }
+    function onScroll() {
+      if (shown) return;
+      var doc = document.documentElement;
+      var depth = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+      if (depth < 0.6) return;
+      window.removeEventListener("scroll", onScroll);
+      document.body.appendChild(bar);
+      bar.style.bottom = bottomOffset() + "px";
+      bar.hidden = false;
+      markSeen("bar");
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    bar.querySelector("[data-nl-open]").addEventListener("click", function () {
+      bar.hidden = true;
+      track("newsletter_prompt_open", { type: "bar" });
+      openPop("bar");
+    });
+    bar.querySelector("[data-nl-bar-close]").addEventListener("click", function () { bar.hidden = true; });
+  })();
+</script>
+
+<style>
+  .nl-pop {
+    width: min(32rem, calc(100vw - 2rem));
+    padding: 1.5rem 1.5rem 1.25rem;
+    border: 0;
+    border-radius: var(--card-radius, 0.75rem);
+    background: var(--surface, #fff);
+    color: var(--ink);
+    box-shadow: 0 1.5rem 4rem rgb(0 0 0 / 0.3);
+  }
+
+  .nl-pop::backdrop {
+    background: rgb(0 0 0 / 0.45);
+  }
+
+  .nl-pop--sheet {
+    width: 100vw;
+    max-width: 100vw;
+    margin: auto 0 0;
+    border-radius: 1rem 1rem 0 0;
+  }
+
+  .nl-pop__close,
+  .nl-bar__close {
+    border: 0;
+    background: none;
+    color: inherit;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .nl-pop__close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+  }
+
+  .nl-pop :global(.nl__title) {
+    padding-right: 2rem;
+  }
+
+  .nl-bar {
+    position: fixed;
+    right: 0;
+    left: 0;
+    z-index: 2147483000;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 0.75rem 0.6rem 1rem;
+    background: var(--ink);
+    color: var(--bg);
+    box-shadow: 0 -0.5rem 1.5rem rgb(0 0 0 / 0.2);
+  }
+
+  .nl-bar[hidden] {
+    display: none;
+  }
+
+  .nl-bar__text {
+    flex: 1;
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  .nl-bar__open {
+    flex: none;
+    padding: 0.5rem 0.9rem;
+    border-color: var(--highlight);
+    background: var(--highlight);
+    color: var(--ink);
+  }
+</style>

@@ -2,11 +2,15 @@
 // A stand-alone sign-up for the weekly emails, for readers who are not planning a trip.
 // Posts to the newsletter edge function's /subscribe route, which runs the same double
 // opt-in as the planner form. The list values must match LISTS in that function.
+// "inline", "popup" and "bar" are the one-field versions: no checkboxes, both lists.
+// A reader drops either list from its own unsubscribe link.
 interface Props {
   source: string;
-  variant?: "page" | "footer";
+  variant?: "page" | "footer" | "inline" | "popup";
+  uid?: string;
 }
-const { source, variant = "page" } = Astro.props;
+const { source, variant = "page", uid } = Astro.props;
+const simple = variant === "inline" || variant === "popup";
 
 const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newsletter/subscribe";
 const CONSENT = "Send me the London Travel Geek emails I have ticked. I can unsubscribe from any email, and each list asks me to confirm first.";
@@ -14,11 +18,25 @@ const lists = [
   ["weekend", "This weekend in London", "Thursdays: what is on from Friday to Sunday."],
   ["on-sale", "On sale this week", "Mondays: shows and events whose tickets are about to go on sale."],
 ];
-const id = `nl-${variant}`;
+const id = uid ?? `nl-${variant}`;
+const titles = {
+  page: "Get this in your inbox.",
+  footer: "Get the weekly emails",
+  inline: "Get our free weekly London emails.",
+  popup: "Get our free weekly London emails.",
+};
 ---
 
 <form class={`nl nl--${variant}`} id={id} novalidate data-endpoint={ENDPOINT} data-consent={CONSENT} data-source={source}>
-  <p class="nl__title">{variant === "footer" ? "Get the weekly emails" : "Get this in your inbox."}</p>
+  <p class="nl__title">{titles[variant]}</p>
+  {simple && (
+    <p class="nl__sub">Thursdays: what's on from Friday to Sunday. Mondays: the shows and events whose tickets go on sale that week.</p>
+  )}
+  {simple ? (
+    <div class="nl__choices" hidden>
+      {lists.map(([value]) => <input type="hidden" name="lists" value={value} />)}
+    </div>
+  ) : (
   <div class="nl__choices">
     {lists.map(([value, label, hint]) => (
       <label class="nl__choice">
@@ -27,6 +45,7 @@ const id = `nl-${variant}`;
       </label>
     ))}
   </div>
+  )}
   <div class="nl__row">
     <label class="nl__field">
       <span class="nl__label">Email address</span>
@@ -38,6 +57,9 @@ const id = `nl-${variant}`;
     <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
   </div>
   <p class="nl__msg" role="status" aria-live="polite" hidden></p>
+  {simple && (
+    <p class="nl__alt">Planning a trip? <a href="/plan-my-trip/">Get a free day-by-day itinerary instead →</a></p>
+  )}
   <p class="nl__hint">We email you a link to confirm first. Every email has an unsubscribe link. <a href="/privacy/#emails">What we keep and why</a>.</p>
 </form>
 
@@ -55,7 +77,7 @@ const id = `nl-${variant}`;
     form.addEventListener("submit", async function (ev) {
       ev.preventDefault();
       var email = form.elements.email.value.trim();
-      var lists = Array.prototype.map.call(form.querySelectorAll('input[name="lists"]:checked'), function (i) { return i.value; });
+      var lists = Array.prototype.map.call(form.querySelectorAll('input[name="lists"][type="hidden"], input[name="lists"]:checked'), function (i) { return i.value; });
       if (!lists.length) return say("Tick at least one email.", true);
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return say("Enter a valid email address.", true);
       btn.disabled = true;
@@ -76,8 +98,13 @@ const id = `nl-${variant}`;
         if (r.ok && data.ok) {
           form.querySelector(".nl__row").hidden = true;
           form.querySelector(".nl__choices").hidden = true;
+          var alt = form.querySelector(".nl__alt");
+          if (alt) alt.hidden = true;
+          try { localStorage.setItem("ltg-nl", "subscribed"); } catch (e) {}
+          if (typeof window.gtag === "function") window.gtag("event", "sign_up", { method: "newsletter", placement: form.dataset.source });
+          document.dispatchEvent(new CustomEvent("ltg:subscribed"));
           return say(data.status === "confirmed"
-            ? "Done. You are already confirmed, so the emails you ticked will start with the next edition."
+            ? "Done. You are already confirmed, so the emails will start with the next edition."
             : "Check your inbox: we have sent a link to confirm. Nothing is sent until you click it.");
         }
         if (data.error === "email") return say("That email address doesn't look right.", true);
@@ -113,6 +140,26 @@ const id = `nl-${variant}`;
 
   .nl--footer .nl__title {
     font-size: 0.95rem;
+  }
+
+  .nl--inline {
+    margin-block: 2rem;
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+
+  .nl__sub,
+  .nl__alt {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  .nl__alt a {
+    color: var(--accent-deep);
+    font-weight: 650;
   }
 
   .nl__choices {

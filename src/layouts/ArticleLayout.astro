@@ -6,6 +6,8 @@ import BaseLayout from "./BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import RelatedGuides from "../components/RelatedGuides.astro";
 import PlannerBox from "../components/PlannerBox.astro";
+import NewsletterSignup from "../components/NewsletterSignup.astro";
+import NewsletterPrompts from "../components/NewsletterPrompts.astro";
 import TableOfContents from "../components/TableOfContents.astro";
 import SidebarActivities from "../components/SidebarActivities.astro";
 import SidebarHotels from "../components/SidebarHotels.astro";
@@ -470,7 +472,11 @@ const hasAds = !isAdFree(Astro.url.pathname);
       </aside>
     </div>
     </div>
+    {activeSite.id === "london" && (
+      <div class="container" data-nl-end><NewsletterSignup source="article-end" variant="inline" uid="nl-end" /></div>
+    )}
     <div class="container"><PlannerBox /></div>
+    {activeSite.id === "london" && <NewsletterPrompts />}
     <RelatedGuides articles={relatedArticles} />
   </article>
 
