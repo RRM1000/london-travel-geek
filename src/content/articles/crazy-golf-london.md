@@ -95,7 +95,7 @@ A booking is a slot, not a tee time: you are given a start on arrival, and arriv
 
 *Albert Bridge Road, Battersea Park, SW11 4NJ, plus Wandsworth Park, Acton Park and Gunnersbury Park · Cited by 6 sources · [book a round at Battersea](https://yourgolfbooking.com/venues/pitp-battersea/booking/courses/12-holes)*
 
-Outdoor mini golf in London parks since 2013. Battersea, the course most lists name, has 12 holes of cascades and rockeries, with Go Ape's treetop course overhead, and a licensed clubhouse that bakes Neapolitan pizza in a wood-fired oven. Dogs are welcome on the course and in the clubhouse, on a lead. Prices at Battersea (13 December 2026):
+Outdoor mini golf in London parks since 2013. Battersea has 12 holes of cascades and rockeries, with Go Ape's treetop course overhead, and a licensed clubhouse that bakes Neapolitan pizza in a wood-fired oven. Dogs are welcome on the course and in the clubhouse, on a lead. Prices at Battersea (13 December 2026):
 
 - **Adults:** £14. **Children under 15:** £11. **Family of four:** £46.
 - **Walk-ins only:** students £12, over-60s £11 on weekdays.

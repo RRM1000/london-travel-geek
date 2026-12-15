@@ -123,7 +123,7 @@ The Royal Parks stated in December 2025 that **there are no official viewing are
 | Richmond Park | Vehicle gates closed at about 16:00 |
 | Hyde Park | Closed at midnight — the exact moment the display starts |
 
-**Primrose Hill is locked again this year**, from 8pm on Wednesday 30 December to 6am on Friday 1 January 2027 ([The Royal Parks](https://www.royalparks.org.uk/get-in-touch/media-centre/news-press-releases/primrose-hill-closures-during-bonfire-night-new-years-eve)). The display is fired low over the river between Westminster and Waterloo bridges; from a hilltop four miles away you get distant flashes above the rooftops.
+**Primrose Hill is locked** from 8pm on Wednesday 30 December to 6am on Friday 1 January 2027 ([The Royal Parks](https://www.royalparks.org.uk/get-in-touch/media-centre/news-press-releases/primrose-hill-closures-during-bonfire-night-new-years-eve)). The display is fired low over the river between Westminster and Waterloo bridges; from a hilltop four miles away you get distant flashes above the rooftops.
 
 > ⚠️ **Do not turn up at the Embankment without a ticket.** TfL's own advice in 2025 was to stay away from the area in and around Victoria Embankment unless ticketed, and central stations may be closed at short notice to control crowds.
 

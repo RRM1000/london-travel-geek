@@ -91,7 +91,7 @@ If you book the museum only, your ticket includes a timed 15-minute visit to Cen
 *Players' clothing and rackets in the museum. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Tennis_dummies_at_Wimbledon_Lawn_Tennis_Museum.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
 - **The Championship trophies,** up close.
-- **Tennis fashion** from the Victorian period on, including fabrics you can touch, and clothing and equipment given by today's players.
+- **Tennis fashion** from the Victorian period on, including fabrics you can touch, and clothing and equipment given by current players.
 - **Arthur Ashe's diary,** which you can page through.
 - **The bench Roger Federer used** in the Gentlemen's Dressing Room, which you can sit on.
 - **A Batak wall** to test your reactions.
