@@ -30,7 +30,7 @@ faq:
 
 **January 2027.** London's January deals fall into three kinds: sales with a 2027 date already set, offers that run all year, and sales that ran in January 2026 and may come back.
 
-> 💡 **The Short Version:** In January 2027, **the West End New Year Sale launches on the 5th** at [Official London Theatre](https://officiallondontheatre.com/sale/). **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel to 23 March, and **LNER's £19 London to Newcastle fares come back from 4 January**. Under-30s and anyone on Universal Credit get the deepest cuts: **£1 at Hampton Court Palace**, **£5 at Tate exhibitions** for 16 to 25s. **LEGOLAND, Chessington and Thorpe Park are shut for most of the month.**
+> 💡 **The Short Version:** In January 2027, **the West End New Year Sale launches on the 5th** at [Official London Theatre](https://officiallondontheatre.com/sale/). **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel to 23 March, and **LNER's £19 London to Newcastle fares come back from 4 January**. **Hampton Court Palace is half price for visits from 6 to 24 January** with the code HCP50, booked online a day ahead. Under-30s and anyone on Universal Credit get the deepest cuts: **£1 at Hampton Court Palace**, **£5 at Tate exhibitions** for 16 to 25s. **LEGOLAND, Chessington and Thorpe Park are shut for most of the month.**
 
 ---
 
@@ -53,7 +53,7 @@ The national museums are free all year; see [free things to do in London](/free/
 - **Renoir and Love, [National Gallery](/articles/national-gallery-guide/)**: **pay what you wish, from £1, every Friday evening to 15 January 2027**, which leaves 8 and 15 January (the gallery is closed on 1 January). Otherwise £20 off-peak Sunday to Thursday, £25 on Friday and Saturday, £15 from 5pm to 6pm Sunday to Thursday, and free for under-18s. The exhibition closes on 31 January 2027 ([National Gallery](https://www.nationalgallery.org.uk/exhibitions/renoir-and-love)).
 - **National Art Pass**: half price at major exhibitions and free entry to more than 250 places, including £10 off-peak at Renoir and Love. It is a paid annual membership ([Art Fund](https://www.artfund.org/national-art-pass)).
 - **[Science Museum](/articles/science-museum-guide/)**: **50% off IMAX documentaries** with a Wonderlab or Power Up ticket for the same day ([Science Museum](https://www.sciencemuseum.org.uk/visitor-discounts-free-days-offers-savings)).
-- **[Hampton Court Palace](/articles/hampton-court-palace-guide/)**: prices from 6 January 2027 are **£30 for an adult on a weekday**, £33 at weekends, £15 and £16.50 for children aged 5 to 15, and free under 5 ([Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/)).
+- **[Hampton Court Palace](/articles/hampton-court-palace-guide/)**: **half price for visits from 6 to 24 January 2027**, booked online at least a day ahead with the code **HCP50** in the promo code box: **£15 for an adult on a weekday**, £16.50 at weekends, £7.50 and £8.25 for children aged 5 to 17, free under 5. Same-day and on-the-door tickets are full price, £30 and £33 for an adult ([Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/)).
 
 ## Attractions and river trips in January 2027
 
@@ -76,7 +76,6 @@ These ran in January 2026, on these terms. Watch the operators' sites in the fir
 | --- | --- |
 | [Thames River Sightseeing](https://thamesriversightseeing.com/blog/london-thames-river-cruise-january-sale-2026/) | 40% off cruises with code TRSJAN40, booked by 31 January 2026 for travel to 31 March |
 | [Thames RIB Experience](https://thamesribexperience.com/january-sale-2026/) | 30% off speedboat trips and gift vouchers, on sale 6 to 19 January 2026 |
-| [Hampton Court Palace](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/) | Half-price winter tickets, 7 January to 8 February 2026, from £14 an adult on weekdays |
 | [Great British Rail Sale](https://www.gov.uk/government/news/all-aboard-for-savings-the-great-british-rail-sale-returns) | Over 50% off many advance and off-peak fares, on sale 6 to 12 January 2026 for travel 13 January to 25 March |
 
 ## Eating out in January 2027

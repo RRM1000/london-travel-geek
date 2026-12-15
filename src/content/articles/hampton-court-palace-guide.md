@@ -3,7 +3,7 @@ title: "Hampton Court Palace: Tickets, Prices and How to Get There"
 seoTitle: "Hampton Court Palace 2026: Tickets, Prices & Hours"
 description: "Historic Royal Palaces' own 2026 prices for Hampton Court: adult tickets from £30 off-peak to £36 over Christmas, the train from Waterloo in 35 minutes, and what's included — the maze, the Tudor Kitchens and the Great Vine."
 publishedAt: 2026-06-21
-updatedAt: 2026-11-21
+updatedAt: 2026-12-15
 reviewBy: 2027-01-04
 sites:
   - london
@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are tickets to Hampton Court Palace?"
-    a: "From 28 November 2026 to 3 January 2027 Winter Palace tickets apply: an adult ticket is £33.00 online off-peak or £36.00 peak, with off-peak only on 2–3, 9–10 and 16–17 December. Outside the Winter Palace period, standard pricing is £30.00 off-peak (weekdays) or £33.00 peak (weekends and bank holidays). Children aged 5–17 are £15.00–£16.50 on standard pricing and £16.50–£18.00 in the Winter Palace period, and under-5s are free. Senior, student and disabled-concession tickets are £24.30–£26.30. An optional 10% donation is added at checkout."
+    a: "From 28 November 2026 to 3 January 2027 Winter Palace tickets apply: an adult ticket is £33.00 online off-peak or £36.00 peak, with off-peak only on 2–3, 9–10 and 16–17 December. Outside the Winter Palace period, standard pricing is £30.00 off-peak (weekdays) or £33.00 peak (weekends and bank holidays). Children aged 5–17 are £15.00–£16.50 on standard pricing and £16.50–£18.00 in the Winter Palace period, and under-5s are free. Senior, student and disabled-concession tickets are £24.30–£26.30. An optional 10% donation is added at checkout. For visits from 6 to 24 January 2027, tickets booked online at least a day ahead are half price with the code HCP50: £15 for an adult on a weekday, £16.50 at weekends."
   - q: "How long do you need at Hampton Court Palace?"
     a: "Historic Royal Palaces recommends at least three hours to see the state rooms and gardens, and four hours or more if you want the maze, the Great Vine and a proper walk through the grounds. The palace suggests a two-hour, three-hour and full-day route."
   - q: "How do you get to Hampton Court Palace from London?"
@@ -51,6 +51,7 @@ Allow longer than you think. The Tudor Kitchens cover half an acre, the gardens 
 > - **Time needed:** **at least three hours**, four or more with the gardens and maze.
 > - **What's included:** The maze, the Tudor Kitchens, the Privy Garden and the Magic Garden come with standard admission. The Great Vine and Sunken Garden are closed 26 October–23 November.
 > - **Christmas:** The **Winter Palace** walkthrough (28 November 2026 – 3 January 2027) is included in admission, at a higher price (adult £33.00 / £36.00); the **ice rink** (from 20 November) is a separate ticket.
+> - **January:** **Half price for visits from 6 to 24 January 2027** with the code **HCP50**, booked online at least a day ahead: £15 for an adult on a weekday, £16.50 at weekends.
 
 ---
 
@@ -68,6 +69,8 @@ Historic Royal Palaces splits the year into Winter Palace pricing (28 November 2
 | Members | Free | Free | |
 
 Winter Palace tickets (28 November 2026 – 3 January 2027) cost more because the Christmas walkthrough is included: **adult £33.00 off-peak / £36.00 peak**, child £16.50/£18.00, concession £26.30/£28.80. Off-peak applies only on 2–3, 9–10 and 16–17 December; every other date is peak.
+
+> 🏷️ **Half price from 6 to 24 January 2027.** Choose a date in that window on the [Historic Royal Palaces booking site](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/) at least a day ahead and enter **HCP50** in the promo code box beside the payment button. An adult pays **£15 on a weekday and £16.50 at weekends**, a child £7.50 or £8.25, a concession £12.15 or £13.15. Same-day tickets and tickets bought at the palace are full price, and parts of the gardens, courtyards and the maze may be shut.
 
 An optional **10% donation** is added at checkout; tick the Gift Aid box and Historic Royal Palaces can claim an extra 25% of your ticket price from HMRC at no cost to you. Anyone on Universal Credit, Working Tax Credit, Pension Credit, Employment and Support Allowance, Income Support or Jobseeker's Allowance can buy **£1 tickets for up to four people**, booked online in advance; they sell out. Historic Royal Palaces membership, which also covers the Tower of London and Kensington Palace, starts at £65 a year.
 

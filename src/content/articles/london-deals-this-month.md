@@ -1,7 +1,7 @@
 ---
 title: "London Deals This Month: December 2026 Theatre Offers, Cheap Tickets, Trains and Christmas Closures"
 seoTitle: "London Deals This Month: Food, Theatre & Days Out"
-description: "London deals for December 2026: £20 off Wicked to 14 December, Christmas panto offers, pay-what-you-wish Renoir, £1 Roman Baths returns, £39 Eurostar and £12 LNER fares, plus what shuts over Christmas."
+description: "London deals for December 2026: Christmas panto offers, half-price Hampton Court in January, pay-what-you-wish Renoir, £1 Roman Baths returns, £39 Eurostar and £12 LNER fares, plus what shuts over Christmas."
 heroImage: "../../assets/articles/london-deals-this-month/shaftesbury-avenue-theatres.jpg"
 heroImageAlt: "Shaftesbury Avenue at night, with the Lyric and Apollo theatre signs lit up, Hadestown posters outside the Lyric, a crowd in winter coats on the pavement and a red double-decker bus"
 heroImageCredit: "Bryn Holmes"
@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lyric_Theatre,_Shaftes
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-23
-updatedAt: 2026-12-09
-reviewBy: 2026-12-15
+updatedAt: 2026-12-15
+reviewBy: 2026-12-28
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,7 +18,7 @@ tags: [December, deals, money saving, budget travel, theatre tickets, things to 
 draft: false
 faq:
   - q: "What West End theatre offers are on in December 2026?"
-    a: "Official London Theatre's Special Offers page lists the current ones, each with its own book-by date. On 9 December 2026 they included Jack and the Beanstalk at Hackney Empire (up to 56% off selected performances), and Sherlock Holmes and the 12 Days of Christmas and Peppa Pig's Big Family Show! (best seats for £20 for performances 4 to 18 December), both to book by 18 December. ATG Tickets takes £20 off Wicked for Monday to Friday performances from 5 January to 31 March 2027 if you book by 11.59pm on 14 December 2026."
+    a: "Official London Theatre's Special Offers page lists the current ones, each with its own book-by date. On 15 December 2026 they included Jack and the Beanstalk at Hackney Empire (up to 56% off selected performances), and Sherlock Holmes and the 12 Days of Christmas and Peppa Pig's Big Family Show! (best seats for £20 for performances 4 to 18 December), both to book by 18 December. The West End New Year Sale opens at 10am on Tuesday 5 January 2027."
   - q: "What are the cheapest things to do in London in December?"
     a: "The national museums are free, Sky Garden is free with a booked ticket, and the Southbank Centre, Leicester Square and King's Cross winter markets cost nothing to walk into. The National Gallery's Renoir and Love exhibition is pay what you wish (from £1) on Friday evenings to 15 January 2027."
   - q: "Are the Tube and trains running on Christmas Day in London?"
@@ -31,7 +31,7 @@ faq:
 
 **December 2026.** London's December deals are the Christmas show offers with a book-by date, a handful of museum and exhibition cuts, train and coach fares for the festive weeks, and a long list of what shuts on 24 to 26 December.
 
-> 💡 **The Short Version:** In December 2026, **Christmas show offers on [Official London Theatre](https://officiallondontheatre.com/special-offers/) close on 18 December**, and **Wicked is £20 off a ticket** for Monday to Friday performances from 5 January to 31 March if you **book by 14 December**. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel from 30 December, **LNER has £12 London to Leeds fares** on two weekday services, and **National Express has 100,000 coach tickets at £7 or less** for travel to 11 January. **The Science Museum and the other big museums are shut on 24, 25 and 26 December, and no TfL services run on Christmas Day.**
+> 💡 **The Short Version:** In December 2026, **Christmas show offers on [Official London Theatre](https://officiallondontheatre.com/special-offers/) close on 18 December**, and **Hampton Court Palace is half price for visits from 6 to 24 January** with the code HCP50, booked online a day ahead. **Renoir and Love at the National Gallery is pay what you wish on Friday evenings to 15 January.** In Bath, **visit the Roman Baths before 31 December and go back in January or February for £1**. **Eurostar Standard fares start at £39 each way** on a return for travel from 30 December, **LNER has £12 London to Leeds fares** on two weekday services, and **National Express has 100,000 coach tickets at £7 or less** for travel to 11 January. **The Science Museum and the other big museums are shut on 24, 25 and 26 December, and no TfL services run on Christmas Day.**
 
 ---
 
@@ -39,7 +39,7 @@ faq:
 
 ## Theatre in December 2026
 
-Official London Theatre is run by the Society of London Theatre. Its [Special Offers page](https://officiallondontheatre.com/special-offers/) lists the offers with their book-by dates, and its Today's Offers share stock with the TKTS booth in Leicester Square, with no booking fees. On 9 December 2026 these were listed:
+Official London Theatre is run by the Society of London Theatre. Its [Special Offers page](https://officiallondontheatre.com/special-offers/) lists the offers with their book-by dates, and its Today's Offers share stock with the TKTS booth in Leicester Square, with no booking fees. On 9 December 2026 these were listed on 15 December 2026:
 
 - **Peppa Pig's Big Family Show!**, Theatre Royal Haymarket: **best seats for £20** for performances 4 to 18 December, booked by 18 December.
 - **Jack and the Beanstalk**, Hackney Empire: **up to 56% off** selected performances.
@@ -48,7 +48,6 @@ Official London Theatre is run by the Society of London Theatre. Its [Special Of
 
 Most of these are in our [Christmas shows guide](/articles/christmas-shows-london/), with dates, ages and venues.
 
-- **[Wicked](https://www.londontheatregeek.co.uk/shows/wicked)**, Apollo Victoria: **£20 off a ticket** on selected seats for Monday to Friday performances from **5 January to 31 March 2027**, booked by 11.59pm on **14 December 2026** through the [ATG Tickets latest-deals page](https://www.atgtickets.com/offers/latest-deals/).
 - **Royal Court Theatre, £15 Mondays**: every seat in both theatres is £15 on a Monday, sold online only from 9am on the day, two per booking ([Royal Court](https://royalcourttheatre.com/visit/box-office-ticketing/ways-to-save/)).
 - **Donmar Warehouse, £20 tickets for 16 to 35s**: register an account with your date of birth and join the 35 and under list ([Donmar](https://www.donmarwarehouse.com/your-visit/tickets/35-and-under-20-tickets/)).
 
@@ -73,7 +72,8 @@ The national museums are free all year; see [free things to do in London](/artic
 - **[London Zoo](/articles/london-zoo-guide/)**: **the cheaper of two tickets is free** with two valid National Rail tickets, pre-booked through the Days Out Guide link ([ZSL](https://www.londonzoo.org/plan-your-visit/london-zoo-offers)).
 - **[Tower Bridge](/articles/tower-bridge-guide/)**: **two visitors for one adult price** with a train ticket each, booked as the "National Rail Days Out - Two Visitors" ticket ([Tower Bridge](https://www.towerbridge.org.uk/whats-on/concessions-and-offers)).
 - **[Tottenham Hotspur Stadium](/articles/tottenham-hotspur-stadium-travel-guide/) tours**: **kids go free with every paying adult** ([Tottenham Hotspur Stadium](https://www.tottenhamhotspurstadium.com/attractions/stadium-tour/)).
-- **[Uber Boat by Thames Clippers](/articles/how-to-use-london-river-boats/)**: **25% off in the app** and **30% off return tickets online**; Santa is at the Clipper Lounge at Embankment on 12 and 13 December ([Thames Clippers](https://www.thamesclippers.com/)). More boats in our [Thames river cruises guide](/articles/thames-river-cruises-london/).
+- **[Uber Boat by Thames Clippers](/articles/how-to-use-london-river-boats/)**: **25% off in the app** and **30% off return tickets online** ([Thames Clippers](https://www.thamesclippers.com/)). More boats in our [Thames river cruises guide](/articles/thames-river-cruises-london/).
+- **[Hampton Court Palace](/articles/hampton-court-palace-guide/)**: **half price for visits from 6 to 24 January 2027**, booked online at least a day ahead with the code **HCP50** in the promo code box: £15 for an adult on a weekday, £16.50 at weekends. Same-day and on-the-door tickets are full price ([Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/)).
 
 The 2FOR1 scheme has more attractions, with its own blackout dates. Our [National Rail 2FOR1 guide](/articles/national-rail-2for1-london-attractions/) has the full list and the rules.
 
@@ -164,4 +164,4 @@ Every student and under-25 scheme for theatre, cinema, gyms and travel is in our
 
 ---
 
-*Prices and dates as listed by each operator between 23 November and 9 December 2026.*
+*Prices and dates as listed by each operator between 23 November and 15 December 2026.*
