@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-14",
  "shows": [
   {
    "slug": "32-peak-street",
@@ -722,6 +722,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "cirque-alice",
+   "name": "Cirque Alice",
+   "venue": "Royal Festival Hall",
+   "venueSlug": "royal-festival-hall",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-12",
+   "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "cirque-du-soleil-kurios",
    "name": "Cirque du Soleil: Kurios – Cabinet of Curiosities",
    "venue": "Royal Albert Hall",
@@ -823,6 +838,21 @@
    "pressNight": null,
    "opening": "2027-02-01",
    "closing": "2027-02-13",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "counting-and-cracking",
+   "name": "Counting and Cracking",
+   "venue": "Soho Theatre Walthamstow",
+   "venueSlug": "soho-theatre-walthamstow",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-06-15",
+   "closing": "2027-07-10",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1187,6 +1217,21 @@
    "priorityFrom": "2026-10-20"
   },
   {
+   "slug": "fascinating-aida-bawdacious",
+   "name": "Fascinating Aïda: Bawdacious!",
+   "venue": "Queen Elizabeth Hall",
+   "venueSlug": "queen-elizabeth-hall",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2026-12-13",
+   "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "fault",
    "name": "Fault",
    "venue": "King's Head Theatre",
@@ -1232,6 +1277,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "fiddler-on-the-roof",
+   "name": "Fiddler on the Roof",
+   "venue": "Barbican Theatre",
+   "venueSlug": "barbican-theatre",
+   "location": "Off-West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-06-10",
+   "closing": "2027-09-05",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "fly-you-fools",
    "name": "Fly, You Fools!",
    "venue": "Southwark Playhouse Borough",
@@ -1244,6 +1304,21 @@
    "opening": "2026-11-25",
    "closing": "2027-01-16",
    "bookingFrom": "2026-09-22",
+   "priorityFrom": null
+  },
+  {
+   "slug": "four-dogs-and-a-bone",
+   "name": "Four Dogs and a Bone",
+   "venue": "Harold Pinter Theatre",
+   "venueSlug": "harold-pinter-theatre",
+   "location": "West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-04-14",
+   "closing": "2027-07-10",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -1439,21 +1514,6 @@
    "opening": "2026-10-09",
    "closing": null,
    "bookingFrom": "2026-03-19",
-   "priorityFrom": null
-  },
-  {
-   "slug": "hay-fever",
-   "name": "Hay Fever",
-   "venue": "Wyndham's Theatre",
-   "venueSlug": "wyndhams-theatre",
-   "location": "West End",
-   "genre": "Play",
-   "popularity": "High",
-   "firstPreview": "2026-09-22",
-   "pressNight": "2026-10-01",
-   "opening": "2026-09-22",
-   "closing": "2026-12-12",
-   "bookingFrom": "2026-04-17",
    "priorityFrom": null
   },
   {
@@ -2312,21 +2372,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "mortal-sin-theatre503",
-   "name": "Mortal Sin",
-   "venue": "Theatre503",
-   "venueSlug": "theatre503",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-12-07",
-   "pressNight": null,
-   "opening": "2026-12-07",
-   "closing": "2026-12-12",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "mother-courage-and-her-children-2027",
    "name": "Mother Courage and Her Children",
    "venue": "Shakespeare's Globe",
@@ -2642,21 +2687,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "omar-badawy-guided-detour",
-   "name": "Omar Badawy: Guided Detour",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-12-07",
-   "closing": "2026-12-12",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "once-upon-a-time-in-sokoto",
    "name": "Once Upon A Time in Sokoto",
    "venue": "Lyric Hammersmith",
@@ -2717,21 +2747,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "orlando-a-pornobiography",
-   "name": "Orlando: A Pornobiography",
-   "venue": "New Diorama Theatre",
-   "venueSlug": "new-diorama-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-10",
-   "pressNight": null,
-   "opening": "2026-11-10",
-   "closing": "2026-12-12",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "paddington-the-musical",
    "name": "Paddington The Musical",
    "venue": "Savoy Theatre",
@@ -2773,21 +2788,6 @@
    "pressNight": null,
    "opening": "2026-12-04",
    "closing": "2027-01-03",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "pink-rabbit",
-   "name": "Pink Rabbit",
-   "venue": "Soho Theatre",
-   "venueSlug": "soho-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-24",
-   "pressNight": null,
-   "opening": "2026-11-24",
-   "closing": "2026-12-12",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3482,21 +3482,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "the-antarctican",
-   "name": "The Antarctican",
-   "venue": "White Bear Theatre",
-   "venueSlug": "white-bear-theatre",
-   "location": "Fringe",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-12-01",
-   "pressNight": null,
-   "opening": "2026-12-01",
-   "closing": "2026-12-12",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "the-apology",
    "name": "The Apology",
    "venue": "Royal Court Theatre",
@@ -3887,21 +3872,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "the-nosy-little-troll",
-   "name": "The Nosy Little Troll",
-   "venue": "Omnibus Theatre",
-   "venueSlug": "omnibus-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-12-03",
-   "closing": "2026-12-13",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "the-notebook-musical",
    "name": "The Notebook",
    "venue": "Shaftesbury Theatre",
@@ -4082,21 +4052,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "the-silence-and-the-noise",
-   "name": "The Silence and the Noise",
-   "venue": "Park Theatre",
-   "venueSlug": "park-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-25",
-   "pressNight": "2026-11-27",
-   "opening": "2026-11-25",
-   "closing": "2026-12-12",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "the-silence-of-the-lambs-richmond-theatre",
    "name": "The Silence of the Lambs",
    "venue": "Richmond Theatre",
@@ -4124,21 +4079,6 @@
    "opening": "2026-11-21",
    "closing": "2027-01-03",
    "bookingFrom": "2026-09-01",
-   "priorityFrom": null
-  },
-  {
-   "slug": "the-standard-of-living",
-   "name": "The Standard Of Living",
-   "venue": "Theatre Royal Haymarket",
-   "venueSlug": "theatre-royal-haymarket",
-   "location": "West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-09-21",
-   "pressNight": "2026-09-29",
-   "opening": "2026-09-21",
-   "closing": "2026-12-12",
-   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -4648,21 +4588,6 @@
    "pressNight": "2027-06-10",
    "opening": "2027-06-04",
    "closing": "2027-07-10",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "yankl-and-the-beanstalk",
-   "name": "Yankl and the Beanstalk",
-   "venue": "Pleasance Theatre",
-   "venueSlug": "pleasance-theatre-london",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-12-02",
-   "pressNight": null,
-   "opening": "2026-12-02",
-   "closing": "2026-12-12",
    "bookingFrom": null,
    "priorityFrom": null
   },
