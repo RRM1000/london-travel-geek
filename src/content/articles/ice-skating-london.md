@@ -5,7 +5,7 @@ description: "London's outdoor Christmas ice rinks for 2026-27: Somerset House, 
 heroImage: "../../assets/articles/ice-skating-london/somerset-house-rink.jpg"
 heroImageAlt: "Skaters on the Somerset House ice rink on an overcast day, in front of the domed courtyard front with large white SKATE letters along its roofline and a marquee down the right"
 publishedAt: 2026-09-27
-updatedAt: 2026-12-04
+updatedAt: 2026-12-15
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -115,9 +115,9 @@ The palace itself, from the Tudor kitchens to the maze, is in our [Hampton Court
 
 **Eat and drink:** the Glass House bar looks over the ice and is free to walk into, skating or not. For the rest of the power station's restaurants and the Chimney Lift, see our [Battersea Power Station guide](/articles/battersea-power-station-guide/).
 
-**Dates and hours:** **Friday 6 November 2026 to Sunday 3 January 2027**. Sessions last about **45 minutes**; arrive 40 minutes early. On weekday mornings early in the season, Extended Skate sessions let you stay on until 2.40pm (6 to 20 November) or 1.40pm (23 November to 4 December). The last session is 9pm on Christmas Eve and Boxing Day and 8pm on New Year's Day. **Christmas Day is closed**, and **New Year's Eve** adds a New Year's Skate from 11pm to 12.15am.
+**Dates and hours:** **Friday 6 November 2026 to Sunday 3 January 2027**. Sessions last about **45 minutes**; arrive 40 minutes early. The last session is 9pm on Christmas Eve and Boxing Day and 8pm on New Year's Day. **Christmas Day is closed**, and **New Year's Eve** adds a New Year's Skate from 11pm to 12.15am.
 
-**Price and booking:** adult (13+), child (3–12), family (2 adults and 2 children, or 1 and 3) and wheelchair-user tickets, sold by session on the [Glide booking calendar](https://glidebatterseapowerstation.co.uk/tickets/), with a **£2.50 fee per order**. Student tickets, with ID, include a drink at the Glass House and are sold for Monday to Thursday sessions up to 10 December. An unlimited season pass is **£290**. You can move to another date up to a week ahead for £3 a ticket plus any price difference; there are no refunds.
+**Price and booking:** adult (13+), child (3–12), family (2 adults and 2 children, or 1 and 3) and wheelchair-user tickets, sold by session on the [Glide booking calendar](https://glidebatterseapowerstation.co.uk/tickets/), with a **£2.50 fee per order**. An unlimited season pass is **£290**. You can move to another date up to a week ahead for £3 a ticket plus any price difference; there are no refunds.
 
 **Children:** 3 and over only, and children 3 to 12 must be with an adult aged 18 or over who is skating. Thirty penguin skate aids are hired at the counter for **£6**, first come first served, for children under a metre tall in skates. Bob skates, two blades that strap on over a shoe, start at a child's size 6.
 
@@ -139,12 +139,14 @@ The palace itself, from the Tudor kitchens to the maze, is in our [Hampton Court
 
 **Dates and hours:** **Wednesday 18 November 2026 to Sunday 3 January 2027**, **10am to 9pm**. Sessions last **45 minutes**; arrive 30 to 40 minutes early.
 
-**Price and booking:** the [booking page](https://events.liveit.io/the-queens-house-ice-rink/queens-house-ice-rink-2026/) lists early-bird adult tickets at **£15.12** for a standard session, **£22.18** peak and **£24.19** super-peak, and children (3–12) at **£10.08**, **£17.64** and **£20.16**, each including the per-ticket booking fee. Peak means weekends and holidays. For 2026 the rink also runs:
+**Price and booking:** the [booking page](https://events.liveit.io/the-queens-house-ice-rink/queens-house-ice-rink-2026/) lists early-bird adult tickets at **£15.12** for a standard session, **£22.18** peak and **£24.19** super-peak, and children (3–12) at **£10.08**, **£17.64** and **£20.16**, each including the per-ticket booking fee. Peak means weekends and holidays.
 
-- **Kids skate free** on Tuesdays from 4pm to 6pm, 23 November to 18 December, with a paying adult.
-- **Parent and Mini Skater**, a quieter session on weekdays from 2pm to 3pm, 18 November to 18 December, £15 for the two.
-- **SEND sessions** on Mondays from 3pm to 4pm, 23 November to 18 December.
-- **Students** skate for £10 on Tuesdays and Wednesdays, 18 November to 18 December.
+Until 18 December the rink also runs: {until=2026-12-18}
+
+- **Kids skate free** on Tuesdays from 4pm to 6pm, 23 November to 18 December, with a paying adult. {until=2026-12-18}
+- **Parent and Mini Skater**, a quieter session on weekdays from 2pm to 3pm, 18 November to 18 December, £15 for the two. {until=2026-12-18}
+- **SEND sessions** on Mondays from 3pm to 4pm, 23 November to 18 December. {until=2026-12-18}
+- **Students** skate for £10 on Tuesdays and Wednesdays, 18 November to 18 December. {until=2026-12-18}
 
 **Children:** no under-3s on the ice; under-13s with an adult aged 18 or over, up to five children per adult. Skate aids are **£5**, first come first served, for children under 130cm, and Snowman aids are there for anyone under 16. Helmets are free.
 

@@ -3,7 +3,7 @@ title: "Christmas Dinner in London: Where to Eat on Christmas Day"
 seoTitle: "Christmas Day Restaurants London 2026: What It Costs"
 description: "Almost nothing opens on 25 December, and no transport runs to get you there. What actually opens, what the price bands buy, and why booking is non-refundable."
 publishedAt: 2026-09-05
-updatedAt: 2026-12-11
+updatedAt: 2026-12-15
 reviewBy: 2026-12-26
 sites:
   - london
@@ -30,7 +30,7 @@ faq:
     a: "Usually not. Full non-refundable prepayment is the norm rather than the exception on 25 December — the Ritz requires the entire amount up front to confirm. Read the terms before you pay, because a deposit you assume is refundable generally is not."
 ---
 
-**Nearly every London restaurant closes on Christmas Day and no public transport runs.** The places that do open sell a fixed menu at a fixed price, paid for in advance and rarely refundable. Book early: the people who end up disappointed are the ones who left it until December.
+**Nearly every London restaurant closes on Christmas Day and no public transport runs.** The places that do open sell a fixed menu at a fixed price, paid for in advance and rarely refundable. Book before you travel: none of them takes walk-ins on the day.
 
 Here is what actually opens, what each price band buys, and the two constraints that should decide your booking before the menu does.
 
@@ -72,7 +72,7 @@ Essentially every independent restaurant in London, every food market and nearly
 
 ## Confirmed for 25 December 2026
 
-Dated to Friday 25 December 2026 and bookable:
+Dated to Friday 25 December 2026 and taking bookings as at 15 December:
 
 | Where | Price | Notes |
 | --- | --- | --- |

@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-12-11
-reviewBy: 2026-12-18
+updatedAt: 2026-12-15
+reviewBy: 2026-12-22
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -24,7 +24,7 @@ faq:
   - q: "When is the Trafalgar Square Christmas tree lit in 2026?"
     a: "Thursday 3 December. Carol groups sing beneath it on most evenings until Christmas, with no ticket."
   - q: "Are the Tube, buses and trains running on Christmas Day and Boxing Day in London?"
-    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 London Paddington is closed from Christmas Day, with Great Western Railway trains unable to use it until Monday 4 January. Tube drivers also strike for 24 hours from noon on Thursday 17 and Saturday 19 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
+    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 Great Western Railway trains cannot use London Paddington from 27 December until Monday 4 January. Tube drivers also strike for 24 hours from noon on Thursday 17 and Saturday 19 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
   - q: "What is closed in London on Christmas Day 2026?"
     a: "The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December, and the National Gallery is also closed on 1 January. Hyde Park Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace shut on Christmas Day only. St Paul's holds a Choral Eucharist at 11am and a Festal Evensong at 3pm, both free, and six Vue cinemas, including Vue West End in Leicester Square, open from 2pm to 10pm."
   - q: "Which Premier League games are in London on Boxing Day 2026?"
@@ -37,7 +37,7 @@ faq:
 
 The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and carols fill the run to Christmas Eve. Christmas Day closes most of the city, and the football and the darts carry the days to New Year's Eve. The sun sets before 4pm all month.
 
-> 💡 **The Short Version:** **The Trafalgar Square tree is lit**, with carols beneath it most evenings, and the Royal Ballet's **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace from **11 December**, and Tube drivers strike from noon on **17 and 19 December**. **Christmas Day has no TfL service**, **London Paddington is closed from Christmas Day**, with the Elizabeth line and Heathrow Express back on New Year's Eve and Great Western trains on 4 January, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the final batch of **New Year's Eve fireworks** tickets is on sale.
+> 💡 **The Short Version:** **The Trafalgar Square tree is lit**, with carols beneath it most evenings, and the Royal Ballet's **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace from **11 December**, and Tube drivers strike from noon on **17 and 19 December**. **Christmas Day has no TfL service**, **Great Western trains cannot use London Paddington from 27 December to 3 January**, and the Elizabeth line and Heathrow Express to Heathrow are back on New Year's Eve, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the final batch of **New Year's Eve fireworks** tickets is on sale.
 
 | Date | What | Cost |
 | --- | --- | --- |
@@ -100,12 +100,11 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 
 - **Christmas at Kew**, to 3 January. A ticketed 3km trail through the gardens, with timed entry and last entry between 7pm and 8pm (up to an hour earlier on Christmas Eve). It is closed on Christmas Day. [Kew's page](https://www.kew.org/kew-gardens/whats-on/christmas) has dates; our [Kew guide](/articles/kew-gardens-guide/) covers the daytime gardens.
 - **Chelsea Winter Village & Illuminations**, at the Royal Hospital Chelsea, 25 November to Monday 28 December, closed on Christmas Day. Gates are open from 4.30pm and the trail closes at 10pm; adults from £18. [chelseawintervillage.com](https://www.chelseawintervillage.com/).
-- **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. The **Festive Fayre** has more than 100 artisan producers on 11 to 13 December, 10am to 5pm. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
+- **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
 - **Victoria's Countryside Christmas** at Kensington Palace, 25 November to 3 January, is included in palace admission; the palace is closed Mondays, Tuesdays and 24–26 December. See our [Kensington Palace guide](/articles/kensington-palace-guide/).
 - **The Shard's Advent lights**, free from the street. From 1 to 24 December, the top 20 storeys show a new animated design each evening, every 15 minutes from 4pm, and the festive animations run on to 5 January. London Bridge station is at its foot.
-- **Aldgate in Winter**, Friday 11 December, 12.30pm to 7.30pm, free. A lantern parade, the Christmas tree switch-on in Aldgate Square, live music on an outdoor stage and lantern-making workshops. [Aldgate Connect](https://aldgateconnect.london/aldgateinwinterfestival/)
 
-**Chiswick House's Christmas programme runs 1 November to 24 December**: Father Christmas on selected dates from 28 November, markets at the Duck Pond, and a Georgian-style opera, *The Duchess's Christmas*, in the house on 12 and 13 December.
+**Chiswick House's Christmas programme runs to 24 December**, with Father Christmas on selected dates and Quantum Theatre's family *A Christmas Carol* in the house on 21 and 22 December.
 
 ### Ice rinks
 
@@ -125,9 +124,9 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 
 **The Royal Ballet's Nutcracker opens at the Royal Opera House on Thursday 3 December and runs to 13 January 2027**, with tickets from £36 to £238. Peter Wright's production lasts about 2 hours 10 minutes, is for ages 5 and over, and uses flashing lights and dry ice. **English National Ballet's Nutcracker is at the London Coliseum from 17 December to 10 January**, from £27.25 including fees, with 25% off for under-16s.
 
-### Candlelight at The Fan Museum, Greenwich — 11 to 18 December
+### Candlelight at The Fan Museum, Greenwich — to 18 December
 
-The [Fan Museum](https://www.thefanmuseum.org.uk/events/museum-by-candlelight), at 12 Crooms Hill, opens from **4.30pm to 7pm** on five evenings, **11 to 18 December**, with its exhibition spaces lit almost entirely by candles and classical festive music playing. A mulled wine, cider or juice in the Orangery comes with the ticket. Tickets are **£10**, must be [booked in advance](https://online1.venpos.net/VenposJourneyUI/?locationId=626&id=d0153577-78a7-4e9c-a69a-1b29c2ab159c), and are not sold on the door. Cutty Sark DLR is five minutes' walk, and the rest of the day is in our [Greenwich guide](/articles/greenwich-area-guide/).
+The [Fan Museum](https://www.thefanmuseum.org.uk/events/museum-by-candlelight), at 12 Crooms Hill, opens from **4.30pm to 7pm** on its candlelit evenings up to **18 December**, with its exhibition spaces lit almost entirely by candles and classical festive music playing. A mulled wine, cider or juice in the Orangery comes with the ticket. Tickets are **£10**, must be [booked in advance](https://online1.venpos.net/VenposJourneyUI/?locationId=626&id=d0153577-78a7-4e9c-a69a-1b29c2ab159c), and are not sold on the door. Cutty Sark DLR is five minutes' walk, and the rest of the day is in our [Greenwich guide](/articles/greenwich-area-guide/).
 
 ### The Barbican Conservatory
 
@@ -143,9 +142,9 @@ The Conservatory is open to visitors on listed dates from 13 November to 3 Janua
 
 ## Exhibitions
 
-These open in November and run into the new year or spring.
+These opened in November and run into the new year or spring.
 
-- **Constantinople to Istanbul: One City, Two Empires**, V&A South Kensington, opens **7 November**. £25 on weekdays, £27 at weekends.
+- **Constantinople to Istanbul: One City, Two Empires**, V&A South Kensington, from **7 November**. £25 on weekdays, £27 at weekends.
 - **Van Eyck: The Portraits**, [National Gallery](/articles/national-gallery-guide/), 21 November to 11 April 2027. The first time all of Jan van Eyck's portraits have been shown together; £18 including an audio guide, and under-18s go free.
 - **Peggy Guggenheim in London**, [Royal Academy](/articles/royal-academy-of-arts-guide/), 21 November to 14 March 2027, £17.
 - **Vanessa Bell & Duncan Grant: Inside Bloomsbury**, Tate Britain, 12 November to 11 April 2027, £20.
@@ -205,8 +204,8 @@ The Serpentine Swimming Club's Christmas morning handicap is a 100-yard swim in 
 
 **National Rail runs almost nothing in England on Christmas Day and Boxing Day**, and Network Rail uses the days after for engineering:
 
-- **London Paddington is closed from Christmas Day.** No Elizabeth line or Heathrow Express trains run to or from Heathrow from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only rail link to the airport. Both resume on New Year's Eve, but Great Western Railway trains cannot use Paddington until Monday 4 January: long-distance services start and finish at Reading, and some divert to Euston.
-- **The Great Eastern Main Line is closed for 10 days from Christmas Day** for track renewal at Forest Gate, so no Greater Anglia or Elizabeth line trains run through the area until the early hours of Monday 4 January.
+- **Great Western Railway cannot use London Paddington from Sunday 27 December to Sunday 3 January.** No Elizabeth line or Heathrow Express trains run to or from Heathrow from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only rail link to the airport. Both resume on New Year's Eve, but Great Western Railway trains cannot use Paddington until Monday 4 January: long-distance services start and finish at Reading, and some divert to Euston.
+- **No Greater Anglia trains run between London Liverpool Street and Shenfield from Sunday 27 December to Sunday 3 January**, for track replacement at Forest Gate, and there are no Elizabeth line trains between Liverpool Street and Romford.
 - **The railway through Redhill is closed from 20 December** to the early hours of Monday 4 January, with buses between Reigate, Earlswood and Purley; Brighton and Gatwick Airport trains still run.
 - **London Waterloo runs a reduced and amended timetable on Sunday 27 and Monday 28 December**, and engineering work affects trains through **London Charing Cross** on 27 and 28 December and 1 to 3 January.
 

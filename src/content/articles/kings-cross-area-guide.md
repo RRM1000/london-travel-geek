@@ -129,7 +129,7 @@ The centre of the redevelopment. **Granary Square has more than a thousand chore
 
 *Coal Drops Yard's upper level.*
 
-In December Crafty Fox brings its Christmas maker market to Granary Square, on 6 December and again on 12 and 13 December 2026; details are in our [London Christmas markets guide](/articles/christmas-markets-london/).
+In December the King's Cross Winter Market fills Granary Square, to 3 January 2027, and Christmas Under the Canopy runs to 23 December; details are in our [London Christmas markets guide](/articles/christmas-markets-london/).
 
 ### The two stations
 

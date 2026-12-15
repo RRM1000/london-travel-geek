@@ -3,8 +3,8 @@ title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-11
-reviewBy: 2026-12-12
+updatedAt: 2026-12-15
+reviewBy: 2026-12-22
 sites:
   - london
 canonicalSite: london
@@ -31,7 +31,7 @@ heroImageAlt: "Skaters on the ice rink in the courtyard of Somerset House, with 
 
 **Christmas in London runs from mid-November to the first week of January.** The markets and the lights are free to look at; the rides and the skating are not. Hyde Park Winter Wonderland is not a free-to-wander street market: it needs a timed ticket to enter.
 
-> 💡 **The Short Version:** **Hyde Park Winter Wonderland** runs **19 November 2026 to 3 January 2027** and everyone needs a timed entry ticket: **£5.50 or £8.25** in December. The street markets are free to walk into: **Southbank Centre** to 2 January, **Leicester Square** to 3 January, the **King's Cross Winter Market** from 26 November. Every street's lights are on, and the **Trafalgar Square tree has been lit since 3 December**. **Christmas at Kew** runs to 3 January, from **£25.50**. Six outdoor rinks are open, **Somerset House** longest, to 10 January. The **Palladium panto** and the **Royal Ballet's Nutcracker** are now on, and English National Ballet's Nutcracker starts on **17 December**. **No TfL services run on Christmas Day**, and **London Paddington is closed from Christmas Day**; [six Vue cinemas](#whats-open-on-christmas-day) open that afternoon. **Tube drivers strike from noon on 17 and 19 December.**
+> 💡 **The Short Version:** **Hyde Park Winter Wonderland** runs **19 November 2026 to 3 January 2027** and everyone needs a timed entry ticket: **£5.50 or £8.25** in December. The street markets are free to walk into: **Southbank Centre** to 2 January, **Leicester Square** to 3 January, the **King's Cross Winter Market** from 26 November. Every street's lights are on, and the **Trafalgar Square tree has been lit since 3 December**. **Christmas at Kew** runs to 3 January, from **£25.50**. Six outdoor rinks are open, **Somerset House** longest, to 10 January. The **Palladium panto** and the **Royal Ballet's Nutcracker** are now on, and English National Ballet's Nutcracker starts on **17 December**. **No TfL services run on Christmas Day**, and **Great Western trains cannot use London Paddington from 27 December to 3 January**; [six Vue cinemas](#whats-open-on-christmas-day) open that afternoon. **Tube drivers strike from noon on 17 and 19 December.**
 
 ---
 
@@ -43,7 +43,7 @@ heroImageAlt: "Skaters on the ice rink in the courtyard of Somerset House, with 
 
 **19 November 2026 – 3 January 2027**, open every day except Christmas Day, closing at 10pm with last entry at 9.30pm.
 
-**Entry is not free**: everybody in your group needs a timed ticket, even to look at the market. In advance that is **£5.50 standard** or **£8.25 peak** (the £1 off-peak band ran Monday to Thursday through November), and more on the door. Spend £25 online in one transaction on rides or attractions and entry becomes free.
+**Entry is not free**: everybody in your group needs a timed ticket, even to look at the market. In advance that is **£5.50 standard** or **£8.25 peak**, and more on the door. The £1 off-peak band ran Monday to Thursday through November, and as at 15 December the organiser has added extra £1 entry slots at 11am and 12pm on Mondays to Wednesdays. Spend £25 online in one transaction on rides or attractions and entry becomes free.
 
 Inside, **Santa's Grotto, the Christmas Market, the light arches and every band and DJ are free**. Everything else is not: the ice rink is £12.65–£19.25, the Giant Wheel £8.80–£12.10, the new Gandeys K-Pop Dragon Circus £13.75–£19.80 (Gandeys replaces Zippos as the resident circus in 2026). Every fairground ride is charged separately on top.
 
@@ -55,11 +55,11 @@ The quietest and cheapest visit is a weekday daytime; the cheapest entry is **£
 
 ## Christmas markets
 
-**Leicester Square's** chalets ring an ice rink and opened on **31 October 2026**, running to 3 January; **Kingston's** run **12 November 2026 to 3 January 2027**, in the Ancient Market Place. In the centre, the **Southbank Centre Winter Market** (**2 November** to 2 January) is the food one and is cash-free, **Winter by the River** at London Bridge City opened on **10 November**, the new free **[King's Cross Winter Market](https://www.kingscross.co.uk/event/kings-cross-winter-market)** in Granary Square, cashless, runs **26 November to 3 January** (until 23 December, 11am to 10pm Sunday to Thursday and 11pm Friday and Saturday; closed 25 and 26 December), and **Trafalgar Square's** chalets sit under the Norway spruce (lit on **3 December**). Our [Christmas walk](/articles/christmas-walk-london/) links Winter by the River, Borough, the Southbank, Trafalgar Square and Leicester Square on foot in a day. **Borough Market** opens every day and closes **25 to 27 December**. Almost all are free to walk into: Winter Wonderland's market needs an entry ticket from £1, and the Chelsea Physic Garden fair is £8 to £10.
+**Leicester Square's** chalets ring an ice rink and opened on **31 October 2026**, running to 3 January; **Kingston's** run **12 November 2026 to 3 January 2027**, in the Ancient Market Place. In the centre, the **Southbank Centre Winter Market** (**2 November** to 2 January) is the food one and is cash-free, **Winter by the River** at London Bridge City opened on **10 November**, the new free **[King's Cross Winter Market](https://www.kingscross.co.uk/event/kings-cross-winter-market)** in Granary Square, cashless, runs **26 November to 3 January** (until 23 December, 11am to 10pm Sunday to Thursday and 11pm Friday and Saturday; closed 25 and 26 December), and **Trafalgar Square's** chalets sit under the Norway spruce (lit on **3 December**). Our [Christmas walk](/articles/christmas-walk-london/) links Winter by the River, Borough, the Southbank, Trafalgar Square and Leicester Square on foot in a day. **Borough Market** opens every day and closes **25 to 27 December**. Almost all are free to walk into; Winter Wonderland's market needs an entry ticket from £1.
 
 > 🎄 **[Every Christmas market in London, with dates and hours →](/articles/christmas-markets-london/)** — the central markets, Kingston, Greenwich, Wimbledon and Battersea, and the maker fairs at the British Library, King's Cross and Chelsea Physic Garden.
 
-**St Pancras International's** concourse has a charity Christmas tree built each year from a different donated material — past years have used everything from champagne bottles to, as pictured, thousands of soft toys. It's free to see and next door to King's Cross, near Canopy Market and the Crafty Fox maker market in Granary Square.
+**St Pancras International's** concourse has a charity Christmas tree built each year from a different donated material — past years have used everything from champagne bottles to, as pictured, thousands of soft toys. It's free to see and next door to King's Cross, near Canopy Market and the King's Cross Winter Market in Granary Square.
 
 ![A towering Christmas tree built entirely from thousands of donated soft toys, under the wrought-iron and glass roof of St Pancras International station](../../assets/articles/christmas-in-london/st-pancras-christmas-tree.jpg)
 
@@ -280,7 +280,7 @@ Our [carol services guide](/articles/carol-services-evensong-london/) lists whic
 
 **The Barbican Hall runs three evenings in Raymond Gubbay's Christmas season.** A **Christmas Carol Singalong** on Saturday 19 December 2026 (about two hours, from £27.50), **Christmas with King's College Choir** on Monday 21 December at 7.30pm (from £27.50) and **Candlelit Carols** with the Mozart Festival Orchestra on Tuesday 22 December at 7.30pm (from £27). Book the [Singalong](https://www.barbican.org.uk/whats-on/2026/event/christmas-carol-singalong), [King's College Choir](https://www.barbican.org.uk/whats-on/2026/event/christmas-with-kings-college-choir) or [Candlelit Carols](https://www.barbican.org.uk/whats-on/2026/event/candlelit-carols).
 
-**Handel's Messiah** is sung by Bach Collegium Japan at the [Barbican](https://www.barbican.org.uk/whats-on/2026/event/bach-collegium-japan-handels-messiah) on Tuesday 15 December at 7pm (from £24). **The Sixteen sing A Ceremony of Carols** at [Cadogan Hall](https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-a-ceremony-of-carols-1/) on 16 and 17 December at 7.30pm, from £26.50. All prices include the booking fee. Our [Christmas shows guide](/articles/christmas-shows-london/#christmas-concerts-and-carols) has the full list.
+**The Sixteen sing A Ceremony of Carols** at [Cadogan Hall](https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-a-ceremony-of-carols-1/) on 16 and 17 December at 7.30pm, from £26.50 including the booking fee. Our [Christmas shows guide](/articles/christmas-shows-london/#christmas-concerts-and-carols) has the full list.
 
 <div data-stay-strip></div>
 
@@ -294,7 +294,7 @@ Beyond the free ones above, several concert halls run ticketed carol and candlel
 
 ## Smaller December events
 
-**Museum by Candlelight, The Fan Museum, Greenwich: 11 to 18 December 2026, 4.30pm to 7pm.** The museum at 12 Crooms Hill opens late on five evenings with its rooms lit by candles and classical festive music playing; a mulled wine, cider or juice in the Orangery comes with the ticket. Tickets are **£10** and must be [booked in advance](https://www.thefanmuseum.org.uk/events/museum-by-candlelight): none are sold on the door. The rest of the day is in our [Greenwich guide](/articles/greenwich-area-guide/).
+**Museum by Candlelight, The Fan Museum, Greenwich: to 18 December 2026, 4.30pm to 7pm.** The museum at 12 Crooms Hill opens late on five evenings with its rooms lit by candles and classical festive music playing; a mulled wine, cider or juice in the Orangery comes with the ticket. Tickets are **£10** and must be [booked in advance](https://www.thefanmuseum.org.uk/events/museum-by-candlelight): none are sold on the door. The rest of the day is in our [Greenwich guide](/articles/greenwich-area-guide/). {until=2026-12-18}
 
 **Festive Tunnel Walks, The Postal Museum, Mount Pleasant: until Tuesday 22 December 2026, 6.30pm and 7pm.** A guide walks you about 1.2km through the disused Mail Rail tunnels, along the tracks and platforms, in a hard hat and high-visibility jacket, with a detour to a festive scene from the railway's past. It takes about 1 hour 15 minutes over uneven ground in low light. **£58 a person, ages 12 and over, booking required**, on the [museum's tunnel walks page](https://www.postalmuseum.org/event/tunnel-walks/). {until=2026-12-22}
 
@@ -313,7 +313,7 @@ Hotels run festive tea menus, usually from early November to the first week of J
 
 **The Ritz** has five sittings a day and an enforced dress code, in the Palm Court. Book months out for December.
 
-**The Charterhouse** serves a festive afternoon tea in its Tudor Great Chamber on **Friday 11 and Thursday 17 December 2026**, from 1.30pm to 4pm. Tickets are £100 and include a glass of Champagne and a walk through the indoor highlights of the house first. [Book on the Charterhouse's ticket page](https://thecharterhouse.digitickets.co.uk/event-tickets/81187).
+**The Charterhouse** serves its last festive afternoon tea of 2026 in its Tudor Great Chamber on **Thursday 17 December**, from 1.30pm to 4pm. Tickets are £100 and include a glass of Champagne and a walk through the indoor highlights of the house first. [Book on the Charterhouse's ticket page](https://thecharterhouse.digitickets.co.uk/event-tickets/81187). {until=2026-12-17}
 
 > ⚠️ **Festive menus are priced and dated separately from the standard tea**, and the good rooms sell December out by early autumn. Check the hotel's own site, not a listings page, and confirm which menu your booking is for.
 
@@ -343,8 +343,8 @@ Hotels run festive tea menus, usually from early November to the first week of J
 
 **National Rail has its own closures around Christmas 2026**, and no trains run in England on Christmas Day itself ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)):
 
-- **From Christmas Day:** London Paddington is closed. From Sunday 27 to Wednesday 30 December no Elizabeth line or Heathrow Express trains run to or from Heathrow, and the Piccadilly line is the only train between central London and the airport; both return to Paddington on New Year's Eve. Great Western trains cannot use Paddington until Monday 4 January: long-distance services start and finish at Reading, and some divert to Euston.
-- **From Christmas Day to the early hours of Monday 4 January:** the Great Eastern Main Line is closed at Forest Gate, so no Greater Anglia or Elizabeth line trains run through the area, on the route into Liverpool Street.
+- **From Sunday 27 December to Sunday 3 January:** Dolphin Junction near Slough is rebuilt. From Sunday 27 to Wednesday 30 December no Elizabeth line or Heathrow Express trains run to or from Heathrow, and the Piccadilly line is the only train between central London and the airport; both return to Paddington on New Year's Eve. Great Western trains cannot use Paddington until Monday 4 January: long-distance services start and finish at Reading, and some divert to Euston.
+- **From Sunday 27 December to Sunday 3 January:** track replacement at Forest Gate stops Greater Anglia trains between London Liverpool Street and Shenfield, and there are no Elizabeth line trains between Liverpool Street and Romford.
 - **From Sunday 20 December to the early hours of Monday 4 January:** buses replace trains from Reigate and from Earlswood to Purley on the Brighton Main Line; Brighton and Gatwick Airport services still run.
 
 Our [December guide](/articles/things-to-do-in-london-in-december/) has the detail. The last days of the season, to 10 January, are in our [January guide](/articles/things-to-do-in-london-in-january/).

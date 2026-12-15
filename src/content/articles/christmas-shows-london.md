@@ -5,8 +5,8 @@ description: "Every Christmas show in London for 2026: the pantomimes from the P
 heroImage: "../../assets/articles/christmas-shows-london/old-vic-christmas-carol-lanterns.jpg"
 heroImageAlt: "Hundreds of lit lanterns hanging above the audience at the Old Vic, with musicians in top hats and long coats playing on a wooden stage between the seats"
 publishedAt: 2026-09-22
-updatedAt: 2026-12-07
-reviewBy: 2026-12-11
+updatedAt: 2026-12-15
+reviewBy: 2026-12-22
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -25,7 +25,7 @@ faq:
     a: "1 hour 40 minutes, including a 20-minute interval. The 2026 production is new, directed and choreographed by Will Tuckett, running from 21 November 2026 to 3 January 2027, from £18 plus a £4 transaction fee."
 ---
 
-> 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £18**, 90 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** is at the Royal Opera House from **3 December**, and English National Ballet's at the Coliseum on **17 December**. The Old Vic's **A Christmas Carol**, for **eight and over**, is running now. For three to eight-year-olds, **Wundrful World of Christmas** at ExCeL is a timed walk-through to Santa's grotto until **24 December**. Every Christmas show we list is at the bottom of the page.
+> 💡 **The Short Version:** For a proper panto, the **London Palladium's Cinderella** has the stars (Dawn French and Jennifer Saunders as the Ugly Sisters, with Julian Clary) but is **not for young children**, and nobody under four gets in. **Stratford East**, the **Lyric Hammersmith** and the **Hackney Empire** cost less, with seats from **£10** at the Lyric and the Hackney Empire. **The Snowman** at the Peacock (**from £18**, 1 hour 40 minutes) and Little Angel's two shows (**£8.50** at some weekday 4.45pm performances) are the ones for under-fives. The **Royal Ballet's Nutcracker** is on at the Royal Opera House to **13 January**, and English National Ballet's opens at the Coliseum on **17 December**. The Old Vic's **A Christmas Carol**, for **eight and over**, is running now. For three to eight-year-olds, **Wundrful World of Christmas** at ExCeL is a timed walk-through to Santa's grotto until **24 December**. Every Christmas show we list is at the bottom of the page.
 
 ## Pantomimes
 
@@ -45,11 +45,11 @@ faq:
 
 *Theatre Royal Stratford East.*
 
-**21 November 2026 – 2 January 2027.** Rated **suitable for all ages** and running about two hours plus an interval. Ticket prices rise as the theatre fills, so book early. Access performances: **BSL** 11 December, **captioned** 18 December, **audio described** 19 December, **relaxed** 2 January. [Dates and tickets](https://www.stratfordeast.com/whats-on/all-shows/robin-hood-and-the-merry-mandem).
+**21 November 2026 – 2 January 2027.** Rated **suitable for all ages** and running about two hours plus an interval. Ticket prices rise as the theatre fills, so book early. Access performances: **captioned** 18 December, **audio described** 19 December, **relaxed** 2 January. [Dates and tickets](https://www.stratfordeast.com/whats-on/all-shows/robin-hood-and-the-merry-mandem).
 
 ### Cinderella, Lyric Hammersmith
 
-**14 November 2026 – 3 January 2027, £10 to £56.** Written by Joel Horwood and directed by Robin Belfield. Young Lyric members get two £5 tickets, and under-16s pay £30 in Band B and £20 in Band C. Children under 18 months don't need a ticket. Access performances: **audio described** 10 December, **BSL** 11 December, **captioned** 16 December. [Dates and tickets](https://lyric.co.uk/shows/cinderella-2026/).
+**14 November 2026 – 3 January 2027, £10 to £56.** Written by Joel Horwood and directed by Robin Belfield. Young Lyric members get two £5 tickets, and under-16s pay £30 in Band B and £20 in Band C. Children under 18 months don't need a ticket. Access performance: **captioned** 16 December. [Dates and tickets](https://lyric.co.uk/shows/cinderella-2026/).
 
 ### Jack and the Beanstalk, Hackney Empire
 
@@ -77,7 +77,7 @@ faq:
 
 *A Christmas Carol at the Old Vic.*
 
-**10 November 2026 – 9 January 2027, £19.50 to £91.50.** Matthew Warchus's production of Jack Thorne's adaptation, in its tenth year, with Giles Terera as Scrooge. It runs about **two hours including a 20-minute interval**, and the Old Vic suggests it for **ages eight and up**. Access performances include **audio described** and **BSL** on 12 December and **captioned** on 14 December, and there's an access rate of £23.50–£26.50 at every performance. [Dates and tickets](https://www.oldvictheatre.com/stage/a-christmas-carol-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/a-christmas-carol-old-vic-tickets).
+**10 November 2026 – 9 January 2027, £19.50 to £91.50.** Matthew Warchus's production of Jack Thorne's adaptation, in its tenth year, with Giles Terera as Scrooge. It runs about **two hours including a 20-minute interval**, and the Old Vic suggests it for **ages eight and up**. There's an access rate of £23.50–£26.50 at every performance. [Dates and tickets](https://www.oldvictheatre.com/stage/a-christmas-carol-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/a-christmas-carol-old-vic-tickets).
 
 ### Christmas Carol Goes Wrong, Wyndham's Theatre
 
@@ -129,10 +129,6 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 
 ## Christmas concerts and carols
 
-### Bach Collegium Japan: Handel's Messiah, Barbican Hall
-
-**Tuesday 15 December 2026, 7pm, from £24 including the fee.** Masato Suzuki conducts. [Dates and tickets](https://www.barbican.org.uk/whats-on/2026/event/bach-collegium-japan-handels-messiah).
-
 ### Carols at the Barbican
 
 **Three evenings in the Barbican Hall, in Raymond Gubbay's Christmas season.** **Christmas Carol Singalong** is on Saturday 19 December (about two hours, with the London Concert Orchestra) from £27.50. **Christmas with King's College Choir**, with the Philharmonia Orchestra and the City of London Choir, is on Monday 21 December at 7.30pm from £27.50. **Candlelit Carols** with the Mozart Festival Orchestra is on Tuesday 22 December at 7.30pm from £27. All prices include the fee. Tickets: [Singalong](https://www.barbican.org.uk/whats-on/2026/event/christmas-carol-singalong), [King's College Choir](https://www.barbican.org.uk/whats-on/2026/event/christmas-with-kings-college-choir), [Candlelit Carols](https://www.barbican.org.uk/whats-on/2026/event/candlelit-carols).
@@ -140,10 +136,6 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 ### A Ceremony of Carols, The Sixteen, Cadogan Hall
 
 **Wednesday 16 and Thursday 17 December 2026, 7.30pm, from £26.50 including the fee.** The Sixteen at Cadogan Hall, on Sloane Terrace. [Dates and tickets](https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-a-ceremony-of-carols-1/).
-
-### West End Musical Christmas, Lyric Theatre
-
-**One night only: Monday 14 December 2026, 7.30pm, from £20.** A surprise cast of West End performers, a live band and dancers, with the audience singing along. About **two hours including an interval**, suitable for all ages. [Dates and tickets](https://thelyrictheatre.co.uk/tickets/west-end-musical-christmas-3/).
 
 ## Nutcrackers
 
@@ -171,7 +163,7 @@ Performances: **Wednesday 23 December at 6pm; Thursday 24 December at 11am and 3
 
 *The Peacock Theatre's entrance.*
 
-**21 November 2026 – 3 January 2027, from £18** plus a £4 transaction fee. A **new production** for 2026, Will Tuckett's staging of Raymond Briggs's story. **1 hour 40 minutes including a 20-minute interval.** Suitable for all ages; children **two and over** need a ticket. Family tickets are **£150 for three** and **£200 for four**. **Audio described** 12 December. [Dates and tickets](https://www.sadlerswells.com/whats-on/the-snowman-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/the-snowman-tickets).
+**21 November 2026 – 3 January 2027, from £18** plus a £4 transaction fee. A **new production** for 2026, Will Tuckett's staging of Raymond Briggs's story. **1 hour 40 minutes including a 20-minute interval.** Suitable for all ages; children **two and over** need a ticket. Family tickets are **£150 for three** and **£200 for four**. [Dates and tickets](https://www.sadlerswells.com/whats-on/the-snowman-2026/). Also sold by [London Box Office](https://www.londonboxoffice.co.uk/the-snowman-tickets).
 
 ### Wundrful World of Christmas, ExCeL London
 
@@ -209,7 +201,7 @@ Peak and off-peak sessions are priced differently, so check the booking page. **
 
 ### Scruff's Christmas Adventure, Little Angel Theatre
 
-**28 November 2026 – 3 January 2027.** Aimed at **three to six**, about **35 minutes**, and not designed for under-threes. Child tickets **£16**; every seat is **£8.50 at the 4.45pm Wednesday shows** and £12 at the 5pm Friday ones. **Relaxed** 12 December, **BSL** 19 December. [Dates and tickets](https://www.littleangeltheatre.com/whats-on/scruffs-christmas-adventure/).
+**28 November 2026 – 3 January 2027.** Aimed at **three to six**, about **35 minutes**, and not designed for under-threes. Child tickets **£16**; every seat is **£8.50 at the 4.45pm Wednesday shows** and £12 at the 5pm Friday ones. **BSL** 19 December. [Dates and tickets](https://www.littleangeltheatre.com/whats-on/scruffs-christmas-adventure/).
 
 ### Santa's First Christmas, Unicorn Theatre
 
@@ -217,7 +209,7 @@ Peak and off-peak sessions are priced differently, so check the booking page. **
 
 ### The Gingerbread Man, The Albany
 
-**5 – 24 December 2026, £15, or four tickets for £50.** A **50-minute** show for ages three to ten at the Albany in Deptford. Babies under 18 months don't need a ticket. The 11am show on **Saturday 12 December** is both **BSL-interpreted and relaxed**. [Dates and tickets](https://www.thealbany.org.uk/events/the-gingerbread-man).
+**5 – 24 December 2026, £15, or four tickets for £50.** A **50-minute** show for ages three to ten at the Albany in Deptford. Babies under 18 months don't need a ticket. [Dates and tickets](https://www.thealbany.org.uk/events/the-gingerbread-man).
 
 ### Stick Man, Bloomsbury Theatre
 

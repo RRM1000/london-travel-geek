@@ -3,8 +3,8 @@ title: "New Year's Eve in London: Fireworks Tickets, the Parade and Getting Home
 seoTitle: "New Year's Eve London 2026: Fireworks and Tickets"
 description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 were released in two batches, and the final batch is on sale through Ticketmaster. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
 publishedAt: 2026-09-04
-updatedAt: 2026-12-09
-reviewBy: 2026-12-18
+updatedAt: 2026-12-15
+reviewBy: 2026-12-24
 sites:
   - london
 canonicalSite: london
@@ -24,7 +24,7 @@ faq:
   - q: "How much are London New Year's Eve fireworks tickets?"
     a: "For 31 December 2026, City Hall prices a Category A ticket (Blue, Pink and White areas) at £55, or £35 for anyone with a London billing postcode, and Category B (Red, Green and Orange) at £40, or £20 for Londoners, plus a booking fee. City Hall says the prices are unchanged from the 2025 event. The event returned at £15 in 2022."
   - q: "Can you watch the London fireworks for free?"
-    a: "No. The Royal Parks say there are no official viewing areas for the display in any Royal Park. In 2025 Primrose Hill was fenced and locked from 8pm on 30 December until 6am on 1 January, Greenwich Park's gates shut at about 6pm, and the east side of St James's Park closed at 5pm. Most 'free viewpoint' advice online predates those closures."
+    a: "No. The Royal Parks say there are no official viewing areas for the display in any Royal Park, and Primrose Hill will be locked from 8pm on 30 December 2026 until 6am on 1 January 2027. In 2025 Greenwich Park's gates shut at about 6pm, and the east side of St James's Park closed at 5pm. Most 'free viewpoint' advice online predates those closures."
   - q: "How do you get tickets for the BBC New Year's Eve show 2026?"
     a: "The Big NYE Party with Steps & Blue was recorded on 25 November 2026 at BBC Television Centre, with free audience tickets allocated by random draw through BBC Shows and Tours. The audience draw has closed, so the show is one to watch at home: BBC One and iPlayer from 11.30pm on 31 December, hosted by Rylan and Michelle Visage."
   - q: "Is public transport free on New Year's Eve in London?"
@@ -50,7 +50,7 @@ faq:
 | London Parade, 1 Jan 2027 | Confirmed. 1pm to 4.30pm, tickets on sale since 1 July 2026 |
 | TfL Christmas and New Year travel | Overview published for 24 December to 3 January: most services run through the night on New Year's Eve, with more detail to follow |
 | Tube strikes | None called for 31 December or 1 January. The next RMT walkouts start at midday on 4 and 6 January 2027 {until=2027-01-06} |
-| Royal Parks closures | In 2025 the notices went out on 23 September and 10 December; the closures that followed are in the table below |
+| Royal Parks closures | Primrose Hill locked from 8pm on Wed 30 December to 6am on Fri 1 January 2027; the 2025 closures elsewhere are in the table below |
 | BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; BBC One from 23:30 on 31 December |
 | Thames boat parties | On sale, from £240 per person for 31 December 2026; the Jewel of London's Silver VIP balcony, the Sapphire of London family cruise and Thames Rockets' speedboats are sold out |
 | Dinners and parties | On sale, such as The Ritz's gala dinner at £1,500 a head and Sky Garden's dinner-and-party packages from £465 |
@@ -123,7 +123,7 @@ The Royal Parks stated in December 2025 that **there are no official viewing are
 | Richmond Park | Vehicle gates closed at about 16:00 |
 | Hyde Park | Closed at midnight — the exact moment the display starts |
 
-**Primrose Hill was locked overnight in 2025.** The display is fired low over the river between Westminster and Waterloo bridges; from a hilltop four miles away you get distant flashes above the rooftops.
+**Primrose Hill is locked again this year**, from 8pm on Wednesday 30 December to 6am on Friday 1 January 2027 ([The Royal Parks](https://www.royalparks.org.uk/get-in-touch/media-centre/news-press-releases/primrose-hill-closures-during-bonfire-night-new-years-eve)). The display is fired low over the river between Westminster and Waterloo bridges; from a hilltop four miles away you get distant flashes above the rooftops.
 
 > ⚠️ **Do not turn up at the Embankment without a ticket.** TfL's own advice in 2025 was to stay away from the area in and around Victoria Embankment unless ticketed, and central stations may be closed at short notice to control crowds.
 
@@ -217,14 +217,10 @@ For a free spot, follow the organisers' own advice. **Green Park and the Piccadi
 
 The Night Tube (Central, Jubilee, Northern, Piccadilly, Victoria and Windrush) runs on Friday and Saturday nights only, and **New Year's Eve 2026 is a Thursday**. TfL's overview says only that most services run all night, so check TfL Go on the day for your line.
 
-TfL's planned closures for the night of 31 December into 1 January:
+TfL's [planned Tube and rail closures](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel/christmas-tube-and-rail-changes) that cover the night of 31 December into 1 January:
 
-- **Elizabeth line:** no service between West Drayton and Reading (31 December to 2 January), or between Stratford and Romford (27 December to 3 January).
-- **Waterloo & City line:** closed from 31 December to 3 January.
-- **Windrush line:** no service between Surrey Quays and New Cross from 20:45 on 31 December to 10:30 on 1 January; use New Cross Gate.
-- **Metropolitan line:** no service between Baker Street and Aldgate from 02:00 to 09:00 on 1 January; use the Circle or Hammersmith & City.
-- **Piccadilly line:** no service between Rayners Lane and Uxbridge; use the Metropolitan.
-- **District line:** no service between Earl's Court and Kensington Olympia.
+- **Elizabeth line:** no service between West Drayton and Slough, or between Liverpool Street and Romford, from 31 December to 2 January.
+- **Piccadilly line:** no service between Rayners Lane and Uxbridge, from 24 December to 3 January; use the Metropolitan.
 
 Central stations near the river get closed at short notice when they fill up, so pick your exit station in advance, and **decide which side of the river you want to be on afterwards**: with five bridges shut you cannot change your mind at 00:20. Our guides to [getting around London](/articles/getting-around-london-transport-guide/) and [what transport costs](/articles/london-public-transport-costs-and-fares/) cover the fares side.
 

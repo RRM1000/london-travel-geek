@@ -5,8 +5,8 @@ description: "Every London Christmas market with its 2026 dates and opening hour
 heroImage: "../../assets/articles/christmas-markets-london/trafalgar-square-festive-bar.jpg"
 heroImageAlt: "The lit Festive Bar chalet and a crowd at the Trafalgar Square Christmas market at night, under strings of lights in front of the National Gallery's portico and dome"
 publishedAt: 2026-09-27
-updatedAt: 2026-12-09
-reviewBy: 2026-12-18
+updatedAt: 2026-12-15
+reviewBy: 2026-12-22
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -16,7 +16,7 @@ faq:
   - q: "When do London's Christmas markets open in 2026?"
     a: "Leicester Square opened first, on Saturday 31 October 2026, and runs to 3 January 2027 alongside its ice rink. The Southbank Centre Winter Market opened on Monday 2 November and runs to Saturday 2 January. Winter by the River at London Bridge City opened on Tuesday 10 November, and Kingston on Thursday 12 November, both running to 3 January. Hyde Park Winter Wonderland opened on Thursday 19 November and Christmas Under the Canopy at King's Cross on Friday 20 November. The King's Cross Winter Market opens on Thursday 26 November. Borough Market opens seven days a week from Monday 30 November. Trafalgar Square's market opens in November and trades into early January."
   - q: "Are London's Christmas markets free?"
-    a: "Nearly all of them. Southbank, Trafalgar Square, Leicester Square, Covent Garden, Borough, Kingston, Greenwich and Crafty Fox cost nothing to walk into. The exceptions are Hyde Park Winter Wonderland, where everyone needs a timed entry ticket from £1 even to reach its market, and the indoor fairs at Olympia and the Business Design Centre, which start at £16."
+    a: "Nearly all of them. Southbank, Trafalgar Square, Leicester Square, Covent Garden, Borough, Kingston and Greenwich cost nothing to walk into. The exception is Hyde Park Winter Wonderland, where everyone needs a timed entry ticket from £1 even to reach its market."
   - q: "Which London Christmas markets are close enough to do in one evening?"
     a: "Leicester Square, Trafalgar Square and Covent Garden are all within about ten minutes' walk of each other, and the Southbank Centre's market is across the Golden Jubilee footbridge from Trafalgar Square. Our Christmas walk strings them together with Winter by the River and Borough Market, from London Bridge to Covent Garden."
   - q: "Do London Christmas markets take cards?"
@@ -31,11 +31,11 @@ faq:
 
 London's Christmas markets come in three kinds: the chalet markets that go up for six weeks in November, the year-round markets that dress up for December, and one-weekend maker fairs where the stallholders made what they sell. Most cost nothing to walk into.
 
-> 💡 **The Short Version:** **Go to the Southbank Centre Winter Market for food** (open since **2 November**, beside the river, **cash-free**), or **Leicester Square for chalets round an ice rink** (open since **31 October**). Southbank runs to 2 January and Leicester Square to 3 January. **Tod's Festive Feast** at Tottenham Court Road is for a meal rather than Christmas atmosphere: London restaurants and street-food traders, free to walk in, to 3 January. **For the biggest, Hyde Park Winter Wonderland** has been open since **19 November** and needs an entry ticket from £1. **Winter by the River** at London Bridge City has been open since **10 November**, and the new **King's Cross Winter Market** opens **26 November**, both free. **Trafalgar Square's** chalets are open, and best after the Norway spruce is lit on **3 December**. Outside the centre, **Kingston** runs **12 November to 3 January**. **Borough Market** is open seven days a week from **30 November** and shuts **25 to 27 December**. For handmade gifts, **Christmas Under the Canopy** at King's Cross has been open since **20 November**, and **Crafty Fox** is at RSA House on **5 December** and King's Cross on **6 and 12–13 December**.
+> 💡 **The Short Version:** **Go to the Southbank Centre Winter Market for food** (open since **2 November**, beside the river, **cash-free**), or **Leicester Square for chalets round an ice rink** (open since **31 October**). Southbank runs to 2 January and Leicester Square to 3 January. **Tod's Festive Feast** at Tottenham Court Road is for a meal rather than Christmas atmosphere: London restaurants and street-food traders, free to walk in, to 3 January. **For the biggest, Hyde Park Winter Wonderland** has been open since **19 November** and needs an entry ticket from £1. **Winter by the River** at London Bridge City has been open since **10 November**, and the new **King's Cross Winter Market** since **26 November**, both free. **Trafalgar Square's** chalets are open under the Norway spruce, lit since **3 December**. Outside the centre, **Kingston** runs **12 November to 3 January**. **Borough Market** is open seven days a week and shuts **25 to 27 December**. For handmade gifts, **Christmas Under the Canopy** at King's Cross runs to **23 December**.
 
 > 🧭 **Plan the rest of it:** [Christmas in London](/articles/christmas-in-london/) · [Christmas lights walk](/articles/christmas-lights-walk-london/) · [Christmas walk: the markets on foot](/articles/christmas-walk-london/) · [Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/) · [Christmas shows and pantomimes](/articles/christmas-shows-london/) · [Ice skating](/articles/ice-skating-london/) · [Things to do in London in November](/articles/things-to-do-in-london-in-november/) · [Things to do in London in December](/articles/things-to-do-in-london-in-december/) · [Things to do in London in January](/articles/things-to-do-in-london-in-january/) · [Christmas Day restaurants](/articles/christmas-day-restaurants-london/) · [New Year's Eve](/articles/new-years-eve-london/)
 
-*Dates, hours and prices as at 19 November 2026.*
+*Dates, hours and prices as at 15 December 2026.*
 
 ## The markets at a glance
 
@@ -53,10 +53,7 @@ London's Christmas markets come in three kinds: the chalet markets that go up fo
 | **Christmas Under the Canopy** | West Handyside Canopy, N1C | 20 Nov – 23 Dec 2026 | Free | Closed Mondays, except Monday 21 Dec (noon–7pm) |
 | **Old Spitalfields Market** | 16 Horner Square, E1 | Lights on since 11 Nov 2026 | Free | Open daily; hours below |
 | **Kingston** | Ancient Market Place, KT1 | 12 Nov 2026 – 3 Jan 2027 | Free | Stalls shut at 6pm Sunday to Wednesday |
-| **Greenwich Market** | Greenwich, SE10 | Daily, all year | Free | Closes at 5.30pm; the street food market next door runs Friday to Sunday to 29 Nov |
-| **Wimbledon** | The Piazza, SW19 | Winterfest 28–29 Nov 2026 | Free | Winterfest has ice skating and Santa's Grotto at Wimbledon Quarter |
-| **Crafty Fox** | RSA House, King's Cross | 5 Dec, 6 Dec, 12–13 Dec | Free | One or two days each; different makers each day |
-| **The Ideal Christmas Show** | Olympia, W14 | 26–29 Nov 2026 | From £16 | Ticketed; four days only |
+| **Greenwich Market** | Greenwich, SE10 | Daily, all year | Free | Closes at 5.30pm |
 
 <details class="restaurant-map-shell" open>
   <summary>
@@ -199,14 +196,10 @@ Saturday between 11am and 2pm is the crush; Friday mid-morning is well stocked a
 - **What to do:** eat first. It has three bars, street food and live music, and is the one to pick for an evening.
 - **Getting there:** King's Cross St Pancras is a short walk. Our [King's Cross area guide](/articles/kings-cross-area-guide/) has the rest.
 
-**Six more markets share the neighbourhood**, all free to enter ([the full list](https://www.kingscross.co.uk/christmas/markets)):
+**Two more markets share the neighbourhood until Christmas**, both free to enter ([the full list](https://www.kingscross.co.uk/christmas/markets)):
 
 - **[Christmas Under the Canopy](https://www.kingscross.co.uk/event/canopy-christmas-market):** 50-plus independent makers, artists and designers under the West Handyside Canopy, with live music and masala chai or mulled wine. **20 November to 23 December 2026**: Tuesday and Wednesday noon–7pm, Thursday and Friday noon–8pm, Saturday and Sunday 11am–6pm. Closed Mondays, except Monday 21 December.
-- **[Lower Stable Street Christmas Market](https://www.kingscross.co.uk/event/lower-stable-street-christmas-market):** sustainable gifts from a B Corp certified market, on **26–29 November and 10–13 December**.
-- **[Mexican Christmas Market](https://www.kingscross.co.uk/event/mexican-christmas-market):** tamales, churros and Mexican hot chocolate in Coal Drops Yard, **Friday 27 to Sunday 29 November, 11am–7pm**.
-- **[Shotengai Christmas Market](https://www.kingscross.co.uk/event/shotengai-christmas-market):** Lower Stable Street, **3–6 and 17–20 December**: Thursday and Friday noon–7pm, Saturday and Sunday 11am–6pm.
-- **[Illustrators' Festive Fair](https://www.kingscross.co.uk/event/illustrators-festive-fair):** **Saturday 5 December, 11am–5pm**, at The Crossing in Granary Square.
-- **Crafty Fox:** **6, 12 and 13 December**; the details are under maker fairs below.
+- **[Shotengai Christmas Market](https://www.kingscross.co.uk/event/shotengai-christmas-market):** Lower Stable Street, **17–20 December**: Thursday and Friday noon–7pm, Saturday and Sunday 11am–6pm.
 
 ### Old Spitalfields Market
 
@@ -279,15 +272,7 @@ More areas are in [where to stay in London](/articles/best-areas-to-stay-in-lond
 - **Price:** free.
 - **Getting there:** Cutty Sark DLR, three minutes.
 
-**The Cutty Sark Street Food Market next door trades Friday to Sunday, and its last day in 2026 is 29 November.** After that, eat in the market hall. The Queen's House ice rink is ten minutes' walk away; see our [Greenwich area guide](/articles/greenwich-area-guide/) for the rest of the day.
-
-### Wimbledon Christmas Market
-
-**Love Wimbledon's market on The Piazza by the station**, with local traders selling original art, candles, jewellery and knitwear, and food stalls.
-
-- **Dates:** Wimbledon Winterfest is on **Saturday 28 and Sunday 29 November 2026**, 11am–6pm, across The Piazza and Wimbledon Quarter, with ice skating and Santa's Grotto at Wimbledon Quarter.
-- **Price:** free, and dogs are welcome.
-- **Getting there:** Wimbledon station, two minutes.
+**Eat in the market hall**: the Cutty Sark Street Food Market next door has finished for 2026. The Queen's House ice rink is ten minutes' walk away; see our [Greenwich area guide](/articles/greenwich-area-guide/) for the rest of the day.
 
 ### Battersea Power Station
 
@@ -301,29 +286,6 @@ More areas are in [where to stay in London](/articles/best-areas-to-stay-in-lond
 *The Christmas tree at Battersea Power Station.*
 
 More in the [Battersea area guide](/articles/battersea-area-guide/).
-
----
-
-## Maker fairs worth a trip
-
-### Crafty Fox Market
-
-**Independent designer-makers, most of them selling their own work: ceramics, prints, jewellery, textiles and homewares.** Crafty Fox's 2026 Christmas dates:
-
-- **RSA House**, 8 John Adam Street, just off the Strand: **Saturday 5 December 2026**, 11am–5pm, in the Georgian Great Room, with food, drink and workshops.
-- **King's Cross**, The Crossing, Granary Square: **Sunday 6 December 2026**, 11am–5pm, with 110 makers, and again on **Saturday 12 and Sunday 13 December**, 11am–5pm.
-
-**The King's Cross dates combine with Christmas Under the Canopy**, which is open on all three days under the West Handyside Canopy. More in our [King's Cross area guide](/articles/kings-cross-area-guide/).
-
----
-
-## Indoor Christmas fairs
-
-A ticketed shopping fair runs under the glass roof of Olympia in the last week of November.
-
-### The Ideal Christmas Show, Olympia
-
-**26–29 November 2026, from £16.** More than 400 brands, with Santa's Grotto, festive workshops, a Festive Food Stage and Santa's Speakeasy, a bar with live music, to finish. A VIP ticket adds fast-track entry, lounge access and a goody bag. [Dates and tickets](https://idealhomeshowchristmas.co.uk).
 
 ---
 

@@ -5,7 +5,7 @@ description: "The 2026 Christmas lights on Oxford Street, Regent Street, Carnaby
 heroImage: "../../assets/articles/christmas-lights-walk-london/regent-street-spirit-bus-23.jpg"
 heroImageAlt: "A Spirit of Christmas angel spanning Regent Street at dusk, with a red number 23 double-decker bus in the road below"
 publishedAt: 2026-09-26
-updatedAt: 2026-12-07
+updatedAt: 2026-12-15
 reviewBy: 2026-12-24
 sites: [london]
 canonicalSite: london
@@ -18,7 +18,7 @@ faq:
   - q: "When were the Regent Street Christmas lights switched on in 2026?"
     a: "Thursday 5 November 2026, with the street closed to traffic for the evening and in-store events along it. The Spirits of Christmas angels, hung since 2016, return for their tenth anniversary with new details. The lights went on 6 November in 2025 and 7 November in 2024."
   - q: "When were London's other Christmas lights switched on in 2026?"
-    a: "Leicester Square on Sunday 1 November 2026 and St Martin's Lane on Tuesday 3 November, both lit until 6 January 2027. Carnaby Street on Wednesday 4 November, with a 90s theme. Marylebone Village on Wednesday 11 November. Bond Street and Covent Garden, including Seven Dials, on Thursday 12 November: Bond Street was traffic-free from 4pm to 8pm, and Covent Garden's 'Theatre of Christmas' switch-on began at 4pm with a show at 5pm. The Trafalgar Square tree is lit on Thursday 3 December."
+    a: "Leicester Square on Sunday 1 November 2026 and St Martin's Lane on Tuesday 3 November, both lit until 6 January 2027. Carnaby Street on Wednesday 4 November, with a 90s theme. Marylebone Village on Wednesday 11 November. Bond Street and Covent Garden, including Seven Dials, on Thursday 12 November: Bond Street was traffic-free from 4pm to 8pm, and Covent Garden's 'Theatre of Christmas' switch-on began at 4pm with a show at 5pm. The Trafalgar Square tree was lit on Thursday 3 December."
   - q: "What is the best walking route to see the Christmas lights in London?"
     a: "Selfridges on Oxford Street to Trafalgar Square: down South Molton Street and the full length of Bond Street, along Piccadilly to St James's Market, up the Regent Street Quadrant under the angels, through Carnaby, across Soho to Seven Dials, then Floral Street and the Covent Garden tree. It is about 5km and 70 minutes of walking; allow two to two and a half hours."
   - q: "What time should I go to see the Christmas lights in London?"
@@ -31,7 +31,7 @@ faq:
     a: "Into early January. Oxford Street keeps its lights on until early January, and the Trafalgar Square tree stays until just before Twelfth Night."
 ---
 
-**The 2026 lights are on.** They were switched on at [Leicester Square](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november) on Sunday 1 November, St Martin's Lane on Tuesday 3 November, [Carnaby Street](https://www.thisissoho.co.uk/carnaby-street/) on Wednesday 4 November, [Regent Street](https://www.regentstreetonline.com/news/festive-spirits-return-for-2026) on Thursday 5 November, [Oxford Street](https://www.oxfordstreet.co.uk/whats-happening/harry-potter-x-oxford-street-christmas-switch-on-event/) on Monday 9 November, [Marylebone Village](https://www.marylebonevillage.com/whats-on-and-features/item/1477-merry-marylebone-christmas) on Wednesday 11 November, and [Bond Street](https://www.bondstreet.co.uk/articles/bond-streets-magical-christmas-lights) and [Covent Garden](https://www.coventgarden.london/event/covent-garden-lights-switch-on), with Seven Dials, on Thursday 12 November. The Trafalgar Square tree is the one still to come, on Thursday 3 December.
+**The 2026 lights are on.** They were switched on at [Leicester Square](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november) on Sunday 1 November, St Martin's Lane on Tuesday 3 November, [Carnaby Street](https://www.thisissoho.co.uk/carnaby-street/) on Wednesday 4 November, [Regent Street](https://www.regentstreetonline.com/news/festive-spirits-return-for-2026) on Thursday 5 November, [Oxford Street](https://www.oxfordstreet.co.uk/whats-happening/harry-potter-x-oxford-street-christmas-switch-on-event/) on Monday 9 November, [Marylebone Village](https://www.marylebonevillage.com/whats-on-and-features/item/1477-merry-marylebone-christmas) on Wednesday 11 November, and [Bond Street](https://www.bondstreet.co.uk/articles/bond-streets-magical-christmas-lights) and [Covent Garden](https://www.coventgarden.london/event/covent-garden-lights-switch-on), with Seven Dials, on Thursday 12 November. The Trafalgar Square tree followed on Thursday 3 December.
 
 The displays run in a line about 5km long from Selfridges to Trafalgar Square, and several of the best hang over side streets that most crowds walk past: St James's Market, Glasshouse Street, Seven Dials, Floral Street.
 

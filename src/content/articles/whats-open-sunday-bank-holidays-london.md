@@ -97,7 +97,7 @@ The summer bank holiday weekend is also **Notting Hill Carnival**, on Sunday 29 
 - **Restaurants and pubs** that open serve fixed Christmas menus, booked and paid for in advance. Our [Christmas Day restaurants guide](/articles/christmas-day-restaurants-london/) has the menus and prices, and [Christmas pubs](/articles/christmas-pubs-london/) covers the pubs serving lunch.
 - **What runs:** taxis and private hire cars, Santander Cycles and the rental e-scooters.
 
-**Boxing Day**, 26 December, is when the sales start. The Tube and buses run a reduced service, but in 2026 the Elizabeth line and four of the Overground lines did not run at all and there was no Night Tube. Most shops open, many early. When Boxing Day falls on a Sunday, as it does in 2027, large shops are held to the six-hour Sunday limit. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the opening hours and the transport closures.
+**Boxing Day**, 26 December, is when the sales start. The Tube and buses run a reduced service, but on Saturday 26 December 2026 the Elizabeth line and four of the Overground lines do not run at all, and there is no Night Tube that night. Most shops open, many early. When Boxing Day falls on a Sunday, as it does in 2027, large shops are held to the six-hour Sunday limit. Our [Boxing Day sales guide](/articles/boxing-day-sales-london/) has the opening hours and the transport closures.
 
 **New Year's Day** is a bank holiday with most things open. The National Gallery is closed on 1 January.
 

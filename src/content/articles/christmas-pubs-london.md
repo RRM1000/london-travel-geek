@@ -3,7 +3,7 @@ title: "Christmas Pubs in London: The Decorated Ones, the Fireside Ones and When
 seoTitle: "Christmas Pubs in London: Decorated & Fireside Pubs"
 description: "London's most Christmassy pubs, from the Churchill Arms and its tree-covered front to fireside pubs in Hampstead, Highgate, Richmond, Isleworth, Greenwich and Epping Forest, with Christmas Day prices and booking rules for 2026."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-04
+updatedAt: 2026-12-15
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -310,7 +310,7 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 
 **Opened in 1880 as the Forest Hotel and renamed after a visit from Queen Victoria**, it stands on the edge of Epping Forest, a few minutes from Queen Elizabeth's 16th-century Hunting Lodge. Heartwood Inns reopened it in December 2024 with a library, a forest room looking over the trees, and bedrooms.
 
-**The Christmas party menu runs from 26 November to 24 December**: £34 for two courses, £43.50 for three. Christmas Day is five courses for **£115**, with a Buck's Fizz, served 12pm to 8.30pm; it needs a **£75 deposit a head and a pre-order by 1 December**. Menus are on [its Christmas page](https://royalforesteppingforest.com/christmas/). Chingford station is about a 15-minute walk.
+**The Christmas party menu runs from 26 November to 24 December**: £34 for two courses, £43.50 for three. Christmas Day is five courses for **£115**, with a Buck's Fizz, served 12pm to 8.30pm; it takes a **£75 deposit a head**, and pre-orders were due by 1 December. Menus are on [its Christmas page](https://royalforesteppingforest.com/christmas/). Chingford station is about a 15-minute walk.
 
 ---
 
@@ -327,7 +327,7 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 - **[Christmas markets in London](/articles/christmas-markets-london/)** — every market's 2026 dates and hours, including Greenwich and Kingston.
 - **[The Christmas walk](/articles/christmas-walk-london/)** — London Bridge to Covent Garden through the markets, starting at the Horniman and ending at Mr Fogg's.
 - **[The Christmas lights walk](/articles/christmas-lights-walk-london/)** — Oxford Street to Trafalgar Square after dark, a few minutes from the Salisbury.
-- **[London beer festivals](/articles/london-beer-festivals-2027/)** — Pig's Ear in Clapton runs 1 to 5 December, and the 2027 dates are there too.
+- **[London beer festivals](/articles/london-beer-festivals-2027/)** — the 2027 dates, starting with the White Horse's old ale festival at Parsons Green on 11 to 17 January.
 - **[The most beautiful pubs in London](/articles/most-beautiful-pubs-london/)** — the gin palaces and the flower-covered fronts, all year.
 - **[Historic pubs and dining rooms](/articles/historic-pubs-dining-rooms-london/)** — the coaching inns, chophouses and riverside taverns behind several of these.
 

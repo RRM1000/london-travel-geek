@@ -5,7 +5,7 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-10
+updatedAt: 2026-12-15
 reviewBy: 2027-01-02
 sites: [london]
 canonicalSite: london
@@ -235,12 +235,12 @@ The route to a ticket is in our [Premier League tickets guide](/articles/premier
 
 **Network Rail's engineering runs through the first weekend of the year.**
 
-- **London Paddington:** major work at Dolphin Junction near Slough changes services to Heathrow, the West of England, South Wales and the Thames Valley from 27 December to Sunday 3 January. From 1 to 3 January there is no Elizabeth line west of West Drayton; for Heathrow, take the Piccadilly line.
-- **Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Stratford and Romford, from 27 December to Sunday 3 January.
+- **London Paddington:** major work at Dolphin Junction near Slough changes services to Heathrow, the West of England, South Wales and the Thames Valley from 27 December to Sunday 3 January, and Great Western trains cannot use Paddington until Monday 4 January. From 31 December to 3 January the Elizabeth line runs to Heathrow again but not west of West Drayton.
+- **Liverpool Street to Shenfield:** no Greater Anglia trains, and no Elizabeth line between Liverpool Street and Romford, from 27 December to Sunday 3 January.
 - **London Charing Cross:** engineering work affects trains on 27 and 28 December and from 1 to 3 January.
 - **Redhill:** engineering work affects trains through the town from 20 December to 3 January.
 
-TfL also closes the **Waterloo & City line** from 31 December to 3 January, and runs **no Piccadilly line between Rayners Lane and Uxbridge** until 3 January; use the Metropolitan.
+TfL runs **no Piccadilly line between Rayners Lane and Uxbridge** until 3 January (use the Metropolitan), and on **Sunday 3 January no Central line west of White City** to Ealing Broadway or West Ruislip. From **Saturday 2 January, Angel station on the Northern line is exit-only at weekends and on bank holidays** ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel/christmas-tube-and-rail-changes)); on London Art Fair's weekend, 23 and 24 January, you can arrive at Angel but cannot board a train there, so plan to leave from Highbury & Islington or King's Cross St Pancras.
 
 National Rail's [Christmas and New Year page](https://www.nationalrail.co.uk/travel-information/christmas/) lists every route and its [engineering works calendar](https://www.nationalrail.co.uk/engineering-works/) shows the rest of the month. Our [London Underground guide](/articles/how-to-use-the-london-underground/) covers the lines.
 
