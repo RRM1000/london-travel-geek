@@ -4,7 +4,7 @@ seoTitle: "Kensington Guide: Kensington Palace & Holland Park"
 description: "A complete Kensington guide: Kensington Palace and Gardens, Holland Park and the Kyoto Garden, the Design Museum, Leighton House and opera under canvas."
 publishedAt: 2026-08-21
 updatedAt: 2026-11-28
-reviewBy: 2027-01-05
+reviewBy: 2027-01-04
 sites:
   - london
 canonicalSite: london

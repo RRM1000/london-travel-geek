@@ -4,7 +4,7 @@ seoTitle: "Tower Bridge Tickets, Glass Floor & Lift Times"
 description: "Tower Bridge tickets at £18, the glass floor and Victorian engine rooms, opening hours, how to see a bridge lift, guided tours and the £1 local ticket."
 publishedAt: 2026-11-01
 updatedAt: 2026-11-30
-reviewBy: 2026-12-15
+reviewBy: 2027-01-28
 sites:
   - london
 canonicalSite: london
@@ -47,7 +47,7 @@ faq:
 
 > 💡 **The Short Version:**
 > - **Crossing is free; going inside is £18.** The ticket (adults £18.00, concessions £13.50, children 5 to 15 £9.00, under-5s free) covers the two towers, the high-level walkways with glass floors and the Victorian Engine Rooms. [Book entry](https://www.towerbridge.org.uk/book-tickets?product_id=7a2849ff-7252-44e0-84ac-dd22a7ecbe35) up to six weeks ahead.
-> - **Open daily 09:30 to 18:00,** last entry 17:00. Closed 24, 25 and 26 December; opens at 10:00 on 1 January.
+> - **Open daily 09:30 to 18:00,** last entry 17:00. Closed 24, 25 and 26 December; opens at 10:00 on 1 January. **The West Walkway is shut on 18 to 24 and 26 to 27 January 2027**, with discounted tickets, and the North Tower lift is out of service from 4 to 27 January 2027 (the South Tower lift, 350 metres away across the road, is the step-free route).
 > - **A tour is optional.** Self-guided audio tours are free with a ticket. The 90-minute guided tour is £35 and takes up to 12 people; the £80 Behind-the-Scenes tour is sold out for January to March 2027. A <a href="https://www.getyourguide.com/activity/-t439425?partner_id=WWP7I0R&amp;cmp=tower-bridge-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Tower Bridge entry ticket on GetYourGuide</a> is the same £18 and can be cancelled free up to 24 hours before.
 > - **A booked slot does not skip the queue.** Everyone waits outside on the bridge for the bag check.
 > - **Bridge lifts** happen around 500 times a year, are free to watch, and are listed on the [lift times page](https://www.towerbridge.org.uk/bridge-lifts).

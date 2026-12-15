@@ -4,7 +4,7 @@ seoTitle: "Houses of Parliament Tours 2026: Tickets, Big Ben, Tips"
 description: "Houses of Parliament tour prices from 1 September 2026, when guided and audio tours run (Saturdays and recess), the £55 Big Ben climb, free debates and PMQs, and the UK residents' free tour."
 publishedAt: 2026-11-15
 updatedAt: 2026-12-04
-reviewBy: 2026-12-10
+reviewBy: 2027-01-06
 sites:
   - london
 canonicalSite: london
@@ -31,7 +31,7 @@ faq:
   - q: "How much do Houses of Parliament tours cost in 2026?"
     a: "For tickets bought from 1 September 2026: guided tour £40 adult, £30 aged 16 to 24, £20 child (5 to 15); audio tour £31 adult, £24 aged 16 to 24, with one child (5 to 15) free per full-paying adult; Big Ben tour £55 adult and £35 for ages 11 to 17. On-the-day prices are £3 higher on guided and audio tours."
   - q: "When do Big Ben tour tickets go on sale?"
-    a: "Tickets are released three months ahead, on the second Wednesday of every month at 10:00: 9 December 2026 and 13 January 2027 are the next two. Each person can book a maximum of eight tickets, and tickets are sold online only, through Parliament's own ticket site."
+    a: "Tickets are released three months ahead, on the second Wednesday of every month at 10:00: 13 January and 10 February 2027 are the next two. Each person can book a maximum of eight tickets, and tickets are sold online only, through Parliament's own ticket site."
   - q: "How many steps are there on the Big Ben tour, and is there an age limit?"
     a: "334 steps up a spiral stone staircase to the belfry, with no lift on the standard tour. Visitors must be aged 11 or over; 11 to 17 year olds need adult supervision. Walking aids are not allowed, and assistance dogs cannot go up the tower. An accessible tour can be requested through Parliament's online form."
   - q: "Can overseas visitors watch Prime Minister's Questions?"
@@ -48,7 +48,7 @@ faq:
 
 > 💡 **The Short Version:**
 > - **Paid tours run on Saturdays all year, and Monday to Saturday when Parliament is in recess.** The guided tour is **£40** adult and the self-guided audio tour **£31**, both about 90 minutes and open to everyone. The Commons recesses are **17 December to 5 January** and **11 to 22 February**.
-> - **The Big Ben tour is £55** (£35 aged 11 to 17), **334 steps** up the Elizabeth Tower, and tickets are released **three months ahead on the second Wednesday of each month at 10:00**: next on **9 December 2026**, then **13 January 2027**.
+> - **The Big Ben tour is £55** (£35 aged 11 to 17), **334 steps** up the Elizabeth Tower, and tickets are released **three months ahead on the second Wednesday of each month at 10:00**: next on **13 January 2027**, then **10 February 2027**.
 > - **Watching debates and committees is free for everyone**, UK or overseas, from the public galleries (Monday to Thursday and some Fridays). Queue at **Cromwell Green**. **Prime Minister's Questions** (Wednesday, 12 noon) needs a ticket from an MP, which only UK residents can get; others queue and are admitted if there is space.
 > - **UK residents can take a free 75-minute tour** by asking their MP.
 > - **Allow for security.** Airport-style screening takes up to 30 minutes on average and 45 on Monday to Wednesday afternoons. Bags must be no bigger than **60cm x 40cm**, and there is no cloakroom.
@@ -114,7 +114,7 @@ A guide takes you through the exhibition spaces, the clock mechanism room, behin
 
 - **Age:** 11 and over by the date of the visit. Ages 11 to 17 need adult supervision, and Parliament may ask for proof of age and refuse entry without a refund.
 - **Price:** £55 adult, £35 aged 11 to 17.
-- **Tickets:** up to eight per person, online only at [tickets.parliament.uk](https://tickets.parliament.uk/timeslot/big-ben-tour). They are released three months ahead on the second Wednesday of every month at 10:00. The calendar on 4 December 2026 reached 31 March 2027, and the next releases are on **9 December 2026** and **13 January 2027**.
+- **Tickets:** up to eight per person, online only at [tickets.parliament.uk](https://tickets.parliament.uk/timeslot/big-ben-tour). They are released three months ahead on the second Wednesday of every month at 10:00. The calendar on 4 December 2026 reached 31 March 2027, and the next releases are on **13 January** and **10 February 2027**.
 - **Refunds:** tickets are non-refundable, except in full if Parliament cancels for parliamentary business, security or safety.
 - **Free tickets:** UK residents can ask their MP for a free Big Ben tour, in limited numbers.
 

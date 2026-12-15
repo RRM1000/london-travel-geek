@@ -4,7 +4,7 @@ seoTitle: "Leeds Castle Day Trip from London: Tickets and Tours"
 description: "Leeds Castle tickets are £34.50 online for an adult and valid for a year. The train from Victoria to Bearsted takes 70 to 75 minutes, then a 5-minute taxi, or book a coach tour with Canterbury and Dover from £105. Hours, closures and Christmas dates."
 publishedAt: 2026-11-09
 updatedAt: 2026-11-10
-reviewBy: 2027-02-01
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Day trips"

@@ -7,7 +7,7 @@ heroImageAlt: "Shoppers on Portobello Road below a house painted as a Union Jack
 publishedAt: 2026-11-22
 updatedAt: 2026-12-01
 lastFullCheck: 2026-12-01
-reviewBy: 2027-01-22
+reviewBy: 2027-01-03
 sites: [london]
 canonicalSite: london
 category: "Things to do"

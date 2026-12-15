@@ -18,7 +18,7 @@ faq:
   - q: "Is Lumo cheaper than LNER to Edinburgh?"
     a: "Lumo's lead-in fare to Edinburgh is £31.90 one-way, against LNER's £41.40 Advance fare. Lumo's own homepage advertises fares 'from £9.90', but that's the price to a shorter leg such as Stevenage or Newcastle, not the fare for the full trip to Edinburgh. Lumo's Edinburgh trains typically take 4 hours 20 to 30 minutes, calling at Stevenage, Newcastle and Morpeth, with four direct departures a day to Edinburgh and five back. Both operators run on the same East Coast Main Line, so the time difference mostly comes down to how many stops your specific train makes."
   - q: "Can the Caledonian Sleeper work for a trip to Edinburgh?"
-    a: "Yes, and it's the way to make a short trip feel longer. The Lowland sleeper leaves from London Euston, not King's Cross, boarding by 22:30, with rooms vacated in Edinburgh Waverley by 08:00. Book the return sleeper too, boarding in Edinburgh by 22:30 and vacating at Euston by 07:30, and you get a full day in the city without paying for a hotel room at either end. This timetable runs 17 May to 12 December 2026."
+    a: "Yes, and it's the way to make a short trip feel longer. The Lowland sleeper leaves from London Euston, not King's Cross, boarding by 22:30, with rooms vacated in Edinburgh Waverley by 08:00. Book the return sleeper too, boarding in Edinburgh by 22:30 and vacating at Euston by 07:30, and you get a full day in the city without paying for a hotel room at either end."
   - q: "Can you do Edinburgh as a genuine day trip from London?"
     a: "Only if you're prepared for a very long day. Even on LNER's fastest scheduled service, the round trip alone is over 8 hours; most trains push that closer to 9. GetYourGuide's own escorted rail day trip from London books a 15-hour day door-to-door and still only fits in Edinburgh Castle and a hop-on-hop-off bus loop. One night in the city, rather than a same-day return, is the trip that works."
   - q: "How much are Edinburgh Castle tickets, and do you need to book ahead?"
@@ -89,7 +89,6 @@ Lumo's all-electric trains have free Wi-Fi and no first class, and take about as
 | Rooms vacated by | **08:00** |
 | Return: board Edinburgh Waverley by | **22:30** |
 | Return: rooms vacated at Euston by | **07:30** |
-| Timetable runs | **17 May – 12 December 2026** |
 
 Take the sleeper up and you go to bed in London and wake up in Edinburgh with a full day ahead. Rooms range from a Seated Coach ticket up to Classic Rooms with twin bunks, Club En-Suite rooms and a Caledonian Double. Fares are dynamically priced, so check your date on the Sleeper's own site. Book the sleeper back as well and you get a full day in Edinburgh without paying for a hotel room at either end.
 

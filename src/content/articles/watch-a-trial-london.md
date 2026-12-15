@@ -4,7 +4,7 @@ seoTitle: "Watch a Trial in London: Old Bailey, Hours & Rules"
 description: "How to sit in on a real trial in London for free: what the Old Bailey, Supreme Court, Royal Courts of Justice and magistrates' courts allow, with the ID, phone, bag and age rules for each."
 publishedAt: 2026-12-05
 updatedAt: 2026-12-05
-reviewBy: 2027-01-05
+reviewBy: 2026-12-19
 sites: [london]
 canonicalSite: london
 category: "Things to do"

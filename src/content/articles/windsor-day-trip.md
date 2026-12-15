@@ -1,10 +1,10 @@
 ---
 title: "Windsor from London: The Castle, the Trains and the Rest of the Day"
 seoTitle: "Windsor Day Trip from London: Trains and Tickets"
-description: "Windsor Castle is £32 in advance and shut every Tuesday and Wednesday. Contactless works to both Windsor stations — £7.90 off-peak from Paddington — and St George's Chapel is closed to visitors on Sundays."
+description: "Windsor Castle is £33 in advance in 2027 and shut every Tuesday and Wednesday. Contactless works to both Windsor stations — £7.90 off-peak from Paddington — and St George's Chapel is closed to visitors on Sundays."
 publishedAt: 2026-07-12
 updatedAt: 2026-12-07
-reviewBy: 2026-12-22
+reviewBy: 2026-12-30
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -20,7 +20,7 @@ faq:
   - q: "How do you get to Windsor from London?"
     a: "Two ways. Paddington to Windsor & Eton Central, changing at Slough, takes 28 to 38 minutes and costs £7.90 off-peak on contactless. Waterloo to Windsor & Eton Riverside is direct, 53 minutes, £8.90 off-peak. Contactless works to both stations; an Oyster card does not."
   - q: "How much is Windsor Castle?"
-    a: "£32.00 for an adult booked in advance and £36.00 on the day, £16.00 for a child aged 5 to 17 in advance and £18.00 on the day, and £21.00 for a young person aged 18 to 24. There is no family ticket — children simply go half price — so two adults and two children come to £96.00 in advance. Under-5s are free but still need a ticket."
+    a: "In 2027, £33.00 for an adult booked in advance and £37.00 on the day, £16.50 for a child aged 5 to 17 in advance and £18.50 on the day, and £21.50 for a young person aged 18 to 24. There is no family ticket — children simply go half price — so two adults and two children come to £99.00 in advance. Under-5s are free but still need a ticket."
   - q: "Is Windsor Castle open every day?"
     a: "No. It is closed every Tuesday and Wednesday, and open Thursday to Monday. It opens at 10:00 all year; last admission is 16:00 with a 17:15 close from March to October, and 15:00 with a 16:15 close from November to February. It is also closed from 24 to 26 December 2026."
   - q: "Is St George's Chapel open on Sundays?"
@@ -31,13 +31,13 @@ faq:
     a: "No. Windsor Castle is not in the Days Out Guide scheme at all, and neither is any other Royal Collection Trust site. LEGOLAND Windsor Resort is in it, at one third off rather than two-for-one."
 ---
 
-**Windsor Castle costs £32.00 in advance, and it is shut every Tuesday and Wednesday.**
+**Windsor Castle costs £33.00 in advance in 2027, and it is shut every Tuesday and Wednesday.**
 
 It is half an hour from Paddington, payable on contactless, and the station exit is a two-minute walk from the ticket desk.
 
 Entry to Windsor Castle is included in the London Pass, which pays off only if you visit three or four paid attractions a day; our [London Pass guide](/articles/london-pass-guide/) does the sums, and you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 
-> 💡 **The Short Version:** **£32.00 adult in advance, £16.00 child, £96.00 for two and two.** **Closed Tuesdays and Wednesdays.** **Paddington via Slough, 28–38 minutes, £7.90 off-peak**, or **Waterloo direct, 53 minutes, £8.90**. **Contactless works, Oyster does not.** **St George's Chapel is shut to visitors on Sundays.** **Changing of the Guard is Thursday and Saturday at 11:00.** Allow **1½ to 2 hours** inside. **2FOR1 does not cover the Castle.** Sign your ticket on the way out and it becomes a **free pass for a year**. **Or book a coach tour** — the <a href="https://www.getyourguide.com/activity/-t18994?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£69 afternoon sightseeing tour</a> includes Castle entry and the coach both ways.
+> 💡 **The Short Version:** **2027 tickets: £33.00 adult in advance, £16.50 child, £99.00 for two and two.** **Closed Tuesdays and Wednesdays.** **Paddington via Slough, 28–38 minutes, £7.90 off-peak**, or **Waterloo direct, 53 minutes, £8.90**. **Contactless works, Oyster does not.** **St George's Chapel is shut to visitors on Sundays.** **Changing of the Guard is Thursday and Saturday at 11:00.** Allow **1½ to 2 hours** inside. **2FOR1 does not cover the Castle.** Sign your ticket on the way out and it becomes a **free pass for a year**. **Or book a coach tour** — the <a href="https://www.getyourguide.com/activity/-t18994?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£69 afternoon sightseeing tour</a> includes Castle entry and the coach both ways.
 
 > ⚠️ **Great Western trains do not run between Paddington and Slough from Sunday 27 to Wednesday 30 December 2026, and the Elizabeth line does not run between Paddington and Reading.** From Thursday 31 December to Sunday 3 January the Elizabeth line stops at Hayes & Harlington, with replacement buses on to Slough, and on Saturday 28 and Sunday 29 November the lines to and from Paddington are shut. Waterloo to Windsor & Eton Riverside is the other route, and South Western Railway has its own engineering work over the same dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
 
@@ -97,7 +97,7 @@ GetYourGuide sells dozens of day trips from London that stop at Windsor, and the
 
 ### If you only want the Castle, take the train
 
-£7.90 each way and £32 for the castle booked ahead is **£47.80 for the day**, against £69 for the cheapest tour that includes entry. That one is <a href="https://www.getyourguide.com/activity/-t18994?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the Windsor Castle Royal Afternoon Sightseeing Tour</a> — State Apartments, Dolls' House and St George's Chapel, coach both ways, 4.3 from 290 reviews, and no live guide, just the castle's own audio guide. <a href="https://www.getyourguide.com/activity/-t1408790?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The tour with castle entry ticket and transport</a> is **£75** for 6 hours, with an audio guide, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House. Either is a door-to-door convenience purchase, not a saving.
+£7.90 each way and £33 for the castle booked ahead is **£48.80 for the day**, against £69 for the cheapest tour that includes entry. That one is <a href="https://www.getyourguide.com/activity/-t18994?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the Windsor Castle Royal Afternoon Sightseeing Tour</a> — State Apartments, Dolls' House and St George's Chapel, coach both ways, 4.3 from 290 reviews, and no live guide, just the castle's own audio guide. <a href="https://www.getyourguide.com/activity/-t1408790?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The tour with castle entry ticket and transport</a> is **£75** for 6 hours, with an audio guide, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House. Either is a door-to-door convenience purchase, not a saving.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="18994" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -132,16 +132,16 @@ And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partne
 
 *The way in. Photo: Eren Cebeci, Pexels.*
 
-| Ticket | In advance | On the day |
+| Ticket, 2027 | In advance | On the day |
 | --- | --- | --- |
-| **Adult** | **£32.00** | £36.00 |
-| Young person (18–24) | £21.00 | £24.00 |
-| **Child (5–17)** | **£16.00** | £18.00 |
-| Disabled visitor | £16.00 | £18.00 |
+| **Adult** | **£33.00** | £37.00 |
+| Young person (18–24) | £21.50 | £24.50 |
+| **Child (5–17)** | **£16.50** | £18.50 |
+| Disabled visitor | £16.50 | £18.50 |
 | Access companion | Free | Free |
 | Under 5 | Free, ticket still needed | Free |
 
-**There is no family ticket.** Children go half price, so two adults and two children is £96.00 in advance. On-the-day tickets cost £4 more per adult and are subject to availability.
+**There is no family ticket.** Children go half price, so two adults and two children is £99.00 in advance. These are the 2027 prices, from 1 January; until 31 December 2026 an adult is £32.00 in advance and a child £16.00. On-the-day tickets cost £4 more per adult and are subject to availability.
 
 **£1 tickets** are available to people on Universal Credit and other named UK benefits. **Royal Borough of Windsor and Maidenhead Advantage Card** holders get 50% off with one child free per cardholder.
 
@@ -156,7 +156,7 @@ And for LEGOLAND, <a href="https://www.getyourguide.com/activity/-t645578?partne
 
 The State Apartments stop admitting 30 minutes after the last admission time. Tickets carry a **timed entry slot**.
 
-**The Castle is shut from Thursday 24 to Saturday 26 December 2026.** The **Semi-State Rooms**, George IV's private rooms, are open until **22 March 2027**, except on 10 and 14 December 2026 and 5 and 19 February 2027. On days when parts of the Castle are shut, a reduced admission price applies.
+**The Castle is shut from Thursday 24 to Saturday 26 December 2026.** The **Semi-State Rooms**, George IV's private rooms, are open until **22 March 2027**, except on 5 and 19 February 2027. On days when parts of the Castle are shut, a reduced admission price applies.
 
 ### What you actually see
 

@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/coffee-chains-london/watchhouse-bermondsey-ext
 heroImageAlt: "The cream-painted former watch house on Bermondsey Street that holds the original WatchHouse, with one customer walking past and another stepping in"
 publishedAt: 2026-11-30
 updatedAt: 2026-11-30
-reviewBy: 2027-02-28
+reviewBy: 2027-01-10
 sites: [london]
 canonicalSite: london
 category: "Food and drink"

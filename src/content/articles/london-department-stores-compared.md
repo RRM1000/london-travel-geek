@@ -4,7 +4,7 @@ seoTitle: "London Department Stores Compared: Which to Visit"
 description: "Which London department store to visit: Harrods for the Food Halls, Fortnum & Mason for edible gifts and afternoon tea, Selfridges for late opening, Liberty for the building. Hours, food halls, teas, stations and how to do two in a day."
 publishedAt: 2026-12-07
 updatedAt: 2026-12-07
-reviewBy: 2027-01-04
+reviewBy: 2026-12-24
 sites:
   - london
 canonicalSite: london

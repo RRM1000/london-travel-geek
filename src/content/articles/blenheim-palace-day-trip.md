@@ -4,7 +4,7 @@ seoTitle: "Blenheim Palace Day Trip from London: Train, Tickets"
 description: "Blenheim Palace tickets are £41 online for the Palace, Park and Gardens, valid for 12 months. The quickest route from London is Chiltern to Oxford Parkway and the S7 bus, or a coach tour from £69. Christmas dates and January closure."
 publishedAt: 2026-11-28
 updatedAt: 2026-11-28
-reviewBy: 2027-02-01
+reviewBy: 2026-12-21
 sites: [london]
 canonicalSite: london
 category: "Day trips"

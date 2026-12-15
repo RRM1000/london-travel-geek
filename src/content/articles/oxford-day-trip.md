@@ -4,7 +4,7 @@ seoTitle: "Oxford Day Trip from London: Trains, Colleges, Costs"
 description: "An Off-Peak return to Oxford is £37.70 and the coach is £28 and runs all night. Which colleges charge, when they shut their halls, and what the free museums cost you — nothing."
 publishedAt: 2026-09-21
 updatedAt: 2026-12-07
-reviewBy: 2026-12-13
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -20,7 +20,7 @@ faq:
   - q: "How do you get from London to Oxford, and what does it cost?"
     a: "Fastest is Great Western Railway from Paddington, 55 minutes direct. An Off-Peak return is £37.70 from either London terminus, and Advance singles start at £18 from Paddington and £15 from Marylebone. Cheapest is the Oxford Tube coach from Victoria, £28 return for an adult, which runs 24 hours a day."
   - q: "Which Oxford colleges charge, and how much?"
-    a: "Christ Church is £22.95 for an adult on a weekday until 12 December, less £2 if you book ahead. New College is £12, Magdalen £10, Trinity £7, Balliol £6 and Merton £5. Lincoln, Keble and St John's are free."
+    a: "Christ Church is £24.95 for an adult on a weekday to 31 December 2026, £25.95 from 1 to 9 January and £23.95 in Hilary term from 10 January 2027, less £2 if you book ahead. New College is £12, Magdalen £10, Trinity £7, Balliol £6 and Merton £5. Lincoln, Keble and St John's are free."
   - q: "Is the Harry Potter Great Hall at Christ Church?"
     a: "No. The Hogwarts Great Hall is a set at Leavesden. What is real at Christ Church is the Hall staircase in Bodley Tower, which the college itself lists among its film credits, and the Bodleian's Divinity School, which the library describes as the infirmary in the films."
   - q: "Can you see Oxford in one day from London?"
@@ -31,11 +31,11 @@ faq:
     a: "On a weekday the last direct train to Paddington leaves Oxford at 23:06 and arrives 00:12, with a 00:10 departure arriving 01:16. The last direct to Marylebone is 22:44. The Oxford Tube coach has no last departure at all."
 ---
 
-**An Off-Peak return from London to Oxford is £37.70, and the coach is £28 and never stops running.** Oxford's main museums are free; its best-known college charges £22.95.
+**An Off-Peak return from London to Oxford is £37.70, and the coach is £28 and never stops running.** Oxford's main museums are free; its best-known college charges £23.95 to £27.95, depending on the date.
 
 Oxford is 55 minutes from Paddington and small enough to cross on foot in twenty minutes.
 
-> 💡 **The Short Version:** **Train from Paddington, 55 minutes**, Off-Peak return **£37.70**, Advance singles from **£18**. **Oxford Tube coach from Victoria, £28 return**, every 10 minutes, **24 hours a day**. **Christ Church £22.95** on a term weekday (its Great Hall shuts 12–2pm for student lunch), **New College £12**, **Magdalen £10**, **Trinity £7**, **Merton £5**. **Lincoln, Keble and St John's are free**, all afternoons only. The **Ashmolean, Pitt Rivers and Natural History Museum are free**. **Punting is £25–£35 an hour**, or £50 per half hour with someone else doing the work. Driving means a **£5 congestion charge** — park and ride instead, **£3 for the car and up to five people**. **Or book a guide:** the <a href="https://www.getyourguide.com/activity/-t29999?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£27 walking tour</a> includes one college's entry.
+> 💡 **The Short Version:** **Train from Paddington, 55 minutes**, Off-Peak return **£37.70**, Advance singles from **£18**. **Oxford Tube coach from Victoria, £28 return**, every 10 minutes, **24 hours a day**. **Christ Church £23.95** on a term weekday in 2027 (its Great Hall shuts 12–2pm for student lunch), **New College £12**, **Magdalen £10**, **Trinity £7**, **Merton £5**. **Lincoln, Keble and St John's are free**, all afternoons only. The **Ashmolean, Pitt Rivers and Natural History Museum are free**. **Punting is £25–£35 an hour**, or £50 per half hour with someone else doing the work. Driving means a **£5 congestion charge** — park and ride instead, **£3 for the car and up to five people**. **Or book a guide:** the <a href="https://www.getyourguide.com/activity/-t29999?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£27 walking tour</a> includes one college's entry.
 
 > ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Diverted Bristol and South Wales trains run to and from Euston and cannot be used at Oxford, Didcot Parkway or Reading. Details on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/) and [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
 
@@ -117,7 +117,7 @@ Parking alone at Thornhill is free for the first hour and £2.50 up to 16 hours 
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="29999" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-**From London with the seat included**, <a href="https://www.getyourguide.com/activity/-t1071749?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford Tour with Christ Church &amp; Bodleian Library</a> is **£150**, ten hours, a group of 16 and an Oxford student guide, with Christ Church, the Divinity School and a third college all included outright. Bought yourself that is £37.70 of train, £22.95 of Christ Church and £3 of Divinity School — about £64. The other £86 is the guide and the not-queuing.
+**From London with the seat included**, <a href="https://www.getyourguide.com/activity/-t1071749?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford Tour with Christ Church &amp; Bodleian Library</a> is **£150**, ten hours, a group of 16 and an Oxford student guide, with Christ Church, the Divinity School and a third college all included outright. Bought yourself that is £37.70 of train, £23.95 of Christ Church and £3 of Divinity School — about £65. The other £85 is the guide and the not-queuing.
 
 ### If you want the Cotswolds, take the coach
 
@@ -147,7 +147,7 @@ Two patterns catch people out: **halls close over lunch**, and **free colleges o
 
 | College | Adult | Concession | Hours |
 | --- | --- | --- | --- |
-| **Christ Church** | **£22.95**–£26.95 | £17.50 child | Mon–Sat from 10:00, Sun from 14:00, exit by 17:00 |
+| **Christ Church** | **£23.95**–£27.95 | £17.95 child | Mon–Sat from 10:00, Sun from 14:00, exit by 17:00 |
 | **New College** | **£12** | £11 | 1 Nov to 8 Mar: closed Mon, 11:00–15:00 Tue–Fri and Sun, 10:00–16:30 Sat. 10 Mar to 31 Oct: 10:00–17:00 |
 | **Magdalen** | **£10** | £9 | Daily 10:00 to dusk or 17:00 |
 | **Trinity** | **£7** | £5 | 10:00–12:00 and 14:00–17:00 |
@@ -163,10 +163,11 @@ Two patterns catch people out: **halls close over lunch**, and **free colleges o
 
 | Christ Church, on the day | Weekday | Weekend |
 | --- | --- | --- |
-| **Adult, Michaelmas term** (4 Oct–12 Dec 2026) | **£22.95** | £24.95 |
 | Adult, Christmas vacation (13–31 Dec 2026) | £24.95 | £26.95 |
-| Senior or student, term | £20.50 | £22.50 |
-| Child 5–17, term | £17.50 | £19.50 |
+| Adult, 1–9 January 2027 | £25.95 | £27.95 |
+| **Adult, Hilary term** (10 Jan–20 Mar 2027) | **£23.95** | £25.95 |
+| Senior or student, Hilary term | £21.50 | £23.50 |
+| Child 5–17, Hilary term | £17.95 | £19.95 |
 
 **Book ahead and take £2 off every ticket.** Under-5s are free but get no guide, and their tickets are collected on the day. Carers are free with proof of entitlement.
 
@@ -294,7 +295,7 @@ A working shape:
 
 **Last departures back**, on a weekday: Oxford to Paddington at **23:06**, arriving 00:12, with a **00:10** service arriving 01:16. Oxford to Marylebone, last direct at **22:44**, arriving 00:16. **The Oxford Tube has no last coach**, so take it if you want dinner in Oxford.
 
-> ⚠️ **Check the closures before you book a college.** Christ Church, Magdalen, New College and Merton each publish dated closure lists. Full-day closures ahead include New College on Saturday 12 December and Christ Church on 25 December. Balliol caps groups at eight in term, and New College closes on Mondays from 1 November to 8 March.
+> ⚠️ **Check the closures before you book a college.** Christ Church, Magdalen, New College and Merton each publish dated closure lists. Full-day closures ahead include Christ Church on 25 December. Balliol caps groups at eight in term, and New College closes on Mondays from 1 November to 8 March.
 
 ## Continue planning your trip
 

@@ -4,7 +4,7 @@ seoTitle: "Premier League Tickets London: How to Actually Get One"
 description: "The six London clubs in the Premier League sell home tickets to members first and mostly never reach general sale. What each membership costs, when ballots open, the club resale platforms, and why reselling a football ticket is a criminal offence."
 publishedAt: 2026-09-22
 updatedAt: 2026-11-21
-reviewBy: 2026-12-08
+reviewBy: 2027-05-01
 sites:
   - london
 canonicalSite: london
@@ -203,7 +203,7 @@ There is no public car park at the ground. See [how to get to Tottenham Hotspur 
 
 The [International Membership](https://www.cpfc.co.uk/2627-international-membership) adds Palace TV+ and a discount on international shipping over £100.
 
-**The sale phases.** For the home match against Manchester United on Saturday 12 December 2026:
+**The sale phases.** The phases for Crystal Palace's home match against Manchester United on Saturday 12 December 2026 were:
 
 | Phase | Date | Who can buy |
 | --- | --- | --- |

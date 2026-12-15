@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/best-parks-gardens-london/greenwich-park-sprin
 heroImageAlt: "Greenwich Park in spring, the grass slope running down past the Old Royal Naval College to Canary Wharf beyond"
 publishedAt: 2026-09-11
 updatedAt: 2026-11-09
-reviewBy: 2027-01-04
+reviewBy: 2026-12-30
 sites: [london]
 canonicalSite: london
 category: "Things to do"

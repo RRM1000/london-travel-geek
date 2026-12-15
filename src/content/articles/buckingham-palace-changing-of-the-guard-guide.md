@@ -4,7 +4,7 @@ seoTitle: "Buckingham Palace & Changing of the Guard Guide"
 description: "When the guard changes (Monday, Wednesday and Friday from 10:45) and where to watch; Buckingham Palace State Rooms, the £100 winter East Wing tour, The King's Gallery, the Royal Mews, and St James's Park's 14:30 pelican feed."
 publishedAt: 2026-10-28
 updatedAt: 2026-11-09
-reviewBy: 2026-12-14
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -50,6 +50,8 @@ faq:
 Buckingham Palace, the Changing of the Guard and St James's Park sit along a single one-kilometre stretch between Victoria and Whitehall, but each runs on its own calendar. Outside is free every day of the year; going inside depends on the month, the day of the week and which entrance on Buckingham Gate you book.
 
 > ⚠️ **Rain cancels the Changing of the Guard, sometimes as late as 10:45 on the morning itself.** Check the [Household Division's official schedule](https://www.householddivision.org.uk/changing-the-guard-calendar) before setting out.
+>
+> **No ceremony on Friday 25 or Saturday 26 December 2026.** {until=2026-12-26}
 
 *Admission prices and schedules as of November 2026.*
 

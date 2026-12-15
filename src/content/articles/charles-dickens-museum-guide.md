@@ -4,7 +4,7 @@ seoTitle: "Charles Dickens Museum: Tickets, Hours, Christmas"
 description: "The Charles Dickens Museum at 48 Doughty Street is £14 for an adult and open Wednesday to Sunday. The house is dressed for a Victorian Christmas to 3 January 2027, with A Christmas Carol performed in the house and a £25 Christmas Eve opening."
 publishedAt: 2026-12-13
 updatedAt: 2026-12-13
-reviewBy: 2027-01-06
+reviewBy: 2027-01-01
 sites:
   - london
 canonicalSite: london

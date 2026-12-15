@@ -3,8 +3,8 @@ title: "Science Museum London: Tickets, Opening Hours, Galleries & Tips"
 seoTitle: "Science Museum London 2026: Tickets, Hours, What to See"
 description: "How to visit the Science Museum: the free timed ticket, Wonderlab, Power Up and IMAX prices, opening hours and Christmas closures, the galleries worth the walk, Lates, food, lockers and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-04
-reviewBy: 2026-12-14
+updatedAt: 2026-12-15
+reviewBy: 2027-01-16
 sites:
   - london
 canonicalSite: london
@@ -68,7 +68,7 @@ Day-pass prices fall if you book at least a day ahead, and the earliest and late
 
 **Opening hours:** daily 10:00 to 18:00, last entry 17:15. Galleries begin closing 30 minutes before the museum does, so a 16:00 arrival gives you about an hour. The museum is closed on 24, 25 and 26 December and keeps the same hours in school holidays.
 
-**Short closures to know about:** Wonderlab is shut from Monday 11 to Friday 15 January 2027. Information Age opens at 11:00 on Sunday 13 December 2026 and Saturday 27 February 2027. The museum is building new galleries, so expect some noise and a few diverted routes.
+**Short closures to know about:** Wonderlab is shut from Monday 11 to Friday 15 January 2027. Information Age opens at 11:00 on Saturday 27 February 2027, and Who Am I? closes at 15:00 on 15 January, 5 March and 12 March 2027. The museum is building new galleries, so expect some noise and a few diverted routes.
 
 For a guided audio route with timed entry, <a href="https://www.getyourguide.com/activity/-t1535577?partner_id=WWP7I0R&amp;cmp=science-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells one</a>. Check live availability below:
 
@@ -139,7 +139,7 @@ The museum is spread over levels -1 to 3, and the galleries are free unless mark
 ## Lates, Astronights and the Space Show
 
 - **Lates:** adults-only evenings, 18:30 to 22:00, with free general tickets and £12 VIP tickets. Leave bags at home, because luggage and large items are not allowed and bag-carriers can be delayed at the door. [Lates dates](https://www.sciencemuseum.org.uk/see-and-do/lates) are announced on the museum's site.
-- **Astronights:** sleepovers for children aged 7 to 11 and their adults, with a ratio of one adult to six children. Standard tickets start at £82 and VIP at £125. Doors open at 18:45, and tickets go off sale three days before each night. Dates: Saturday 5 December 2026, Friday 15 January, Friday 5 March and Friday 12 March 2027. A quieter SENsory Astronights runs on Saturday 20 February 2027 at £42.50 per camper. [Details and booking](https://www.sciencemuseum.org.uk/see-and-do/astronights).
+- **Astronights:** sleepovers for children aged 7 to 11 and their adults, with a ratio of one adult to six children. Standard tickets start at £82 and VIP at £125. Doors open at 18:45, and tickets go off sale three days before each night. Dates: Friday 15 January, Friday 5 March and Friday 12 March 2027. A quieter SENsory Astronights runs on Saturday 20 February 2027 at £42.50 per camper. [Details and booking](https://www.sciencemuseum.org.uk/see-and-do/astronights).
 - **The Space Show:** a free 20-minute live show at 11:30, 13:30 and 15:30 on Saturdays and Sundays until 25 March 2027, plus selected weekdays in school holidays. Book online to guarantee seats. [Show page](https://www.sciencemuseum.org.uk/see-and-do/space-show).
 
 ---

@@ -4,7 +4,7 @@ seoTitle: "Warwick Castle Day Trip from London: Train, Tickets"
 description: "Warwick Castle tickets are from £22 booked in advance and £39 on the day. Chiltern runs direct trains from Marylebone to Warwick, a 15-minute walk from the gate, or a coach tour from Victoria takes in Oxford and Stratford from £71.10."
 publishedAt: 2026-11-28
 updatedAt: 2026-11-28
-reviewBy: 2027-02-01
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Day trips"

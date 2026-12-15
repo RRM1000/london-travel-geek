@@ -4,7 +4,7 @@ seoTitle: "Liberty London: Store Guide, Hours, Prints & Tea"
 description: "Liberty on Great Marlborough Street floor by floor: the 1924 building made from two warships' timbers, the scarf hall, Tana Lawn fabric and haberdashery, Seventy Five restaurant, Christmas 2026 hours and how tax works for visitors."
 publishedAt: 2026-12-07
 updatedAt: 2026-12-07
-reviewBy: 2027-01-04
+reviewBy: 2027-01-01
 sites:
   - london
 canonicalSite: london

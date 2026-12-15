@@ -4,7 +4,7 @@ seoTitle: "Selfridges London: Hours, Foodhall, Windows & Tips"
 description: "Selfridges on Oxford Street floor by floor: the Foodhall, the Wonder Room, the Corner Shop and the rooftop restaurant, Christmas 2026 hours, the windows and Snow Show, where to eat, and how Tax-Free Shipping works."
 publishedAt: 2026-12-07
 updatedAt: 2026-12-07
-reviewBy: 2027-01-04
+reviewBy: 2026-12-27
 sites:
   - london
 canonicalSite: london

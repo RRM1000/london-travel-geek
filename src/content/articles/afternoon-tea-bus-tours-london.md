@@ -4,7 +4,7 @@ seoTitle: "Afternoon Tea Bus Tours in London Compared"
 description: "Every afternoon tea bus tour sold on GetYourGuide, compared: Brigit's Bakery and its Paddington, Peppa Pig and Christmas buses, the Great British tour, the Prosecco bus and Bustronome. Routes, menus, dietary options, prices with and without fizz, and ratings."
 publishedAt: 2026-11-09
 updatedAt: 2026-11-10
-reviewBy: 2027-02-01
+reviewBy: 2027-01-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"

@@ -4,7 +4,7 @@ seoTitle: "Hever Castle Day Trip from London: Train and Tickets"
 description: "Hever Castle, Anne Boleyn's childhood home, has its own railway station, a mile's walk away. An adult ticket was £25.50 online in autumn 2026, the castle opens at midday in 2027, and private tours from London start at £296.62."
 publishedAt: 2026-11-28
 updatedAt: 2026-11-28
-reviewBy: 2027-02-01
+reviewBy: 2027-01-03
 sites: [london]
 canonicalSite: london
 category: "Day trips"

@@ -61,6 +61,8 @@ const PAST = /\b(?:opened|closed|reopened|ran|ended|returned|launched|built|foun
 // on it. Flagging it here would fire on every article with a footer.
 const STAMP = /\b(?:checked|verified)(?:\s+on)?\b|\bcorrect (?:as )?(?:at|of)\b|\blast (?:checked|updated|reviewed)\b/i;
 
+const SOURCE_LINE = /^\*(?![*\s]).*(?:\bfrom \[|\bas listed by\b)/i;
+
 const META_KEY = /^\s*(publishedAt|updatedAt|reviewBy|date):/;
 
 const findings = [];
@@ -108,6 +110,10 @@ for (const file of fs.readdirSync(DIR).filter((f) => f.endsWith(".md"))) {
 
       if (!CLAIM.test(context)) { skipped.push({ ...row, why: "no claim" }); continue; }
       if (STAMP.test(context)) { skipped.push({ ...row, why: "freshness stamp" }); continue; }
+      // The house stamps: a bare "(13 December 2026)" after a price, and an
+      // italic source line, "*Prices as listed by X, 13 December 2026.*".
+      const bare = line[m.index - 1] === "(" && line[m.index + m[0].length] === ")";
+      if (bare || SOURCE_LINE.test(line)) { skipped.push({ ...row, why: "freshness stamp" }); continue; }
       if (PAST.test(context)) { skipped.push({ ...row, why: "past tense" }); continue; }
       findings.push(row);
     }

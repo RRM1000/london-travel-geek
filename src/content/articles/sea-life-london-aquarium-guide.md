@@ -4,7 +4,7 @@ seoTitle: "SEA LIFE London Aquarium Tickets: Prices, Times, Tips"
 description: "SEA LIFE London Aquarium tickets are from £28 online and £39 at the door. Combos with the London Eye, the zones from the shark tank to the penguins, hours and the quiet times."
 publishedAt: 2026-11-16
 updatedAt: 2026-12-04
-reviewBy: 2027-01-04
+reviewBy: 2026-12-19
 sites:
   - london
 canonicalSite: london

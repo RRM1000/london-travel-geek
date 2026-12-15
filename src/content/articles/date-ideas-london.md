@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/date-ideas-london/electric-portobello-lamps.jp
 heroImageAlt: "Red leather armchairs at the Electric Cinema on Portobello Road, with a lit lamp on a small round table between each pair, under the auditorium's barrel-vaulted ceiling"
 publishedAt: 2026-11-24
 updatedAt: 2026-11-30
-reviewBy: 2027-01-15
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"

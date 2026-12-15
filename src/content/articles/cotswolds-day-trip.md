@@ -4,7 +4,7 @@ seoTitle: "Cotswolds Day Trip from London: Trains and Buses"
 description: "The Cotswolds is not one place and it has almost no buses between villages. Paddington to Moreton-in-Marsh is £54 return and the 801 bus gets you to Stow and Bourton hourly, including Sundays. Bibury and Broadway have no Sunday service at all."
 publishedAt: 2026-09-15
 updatedAt: 2026-11-02
-reviewBy: 2026-12-14
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -34,7 +34,7 @@ faq:
 
 > 💡 **The Short Version:** **Paddington to Moreton-in-Marsh, 1h25, £54.00 off-peak return** — and a single is £53.00, so always buy the return. The **Pulhams 801** leaves the station for **Stow in 20 minutes and Bourton in 40**, hourly, **including Sundays**. The **855 to Bibury runs Monday to Saturday and not at all on Sunday**; nor does the **606** to Broadway or the Stagecoach **1/2/3** to Chipping Campden. A **£8.50 day ticket** on the bus covers the lot. Driving is **2h14 and 88 miles** to Bourton, where 10 hours' parking is **£10.60** — against **free** at Stow Fosseway and **free** at Burford. **Bibury has no car park.** Nothing in the Cotswolds needs a ticket, so the paid attractions are all optional. **Or skip the buses** — the <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£89 small-group tour</a> covers Burford, Bibury, Bourton and Stow in 9½ hours from South Kensington.
 
-> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, or on Saturday 28 and Sunday 29 November, for the Dolphin Junction upgrade.** Most long-distance trains start and finish at Reading, and on 28 and 29 November Chiltern Railways trains run between Marylebone and Oxford and Banbury; check the Christmas dates before you book ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
+> ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Most long-distance trains start and finish at Reading; check your date before you book ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
 
 **Book a tour direct:**
 
@@ -226,7 +226,7 @@ National Trust prices are the without-Gift-Aid ones. Snowshill and Hidcote are f
 
 **Not a summer weekend in Bourton.** Its parish council said in September 2025 that visitor numbers had *"placed significant pressure not only on the village centre but also on surrounding residential and commercial areas"*. An experimental traffic order restricting coaches on Meadow Way has run since August 2025. Go on a weekday, or go early.
 
-**Winter closes a specific list.** Sudeley Castle shuts entirely from 2 November to 13 March. Snowshill Manor's season ends on 29 November, with last admission to the manor at 13:30 from 7 November. The Model Village switches to 10:00–15:30 and shuts in snow. Hidcote, Birdland, the Motoring Museum and Broadway Tower stay open, at winter prices where there are any; from November to March the Broadway Tower museum opens 10:30–16:00 on weekdays and 10:00–16:30 at weekends.
+**Winter closes a specific list.** Sudeley Castle shuts entirely from 2 November to 13 March. Snowshill Manor closed for the winter on 29 November. The Model Village switches to 10:00–15:30 and shuts in snow. Hidcote, Birdland, the Motoring Museum and Broadway Tower stay open, at winter prices where there are any; from November to March the Broadway Tower museum opens 10:30–16:00 on weekdays and 10:00–16:30 at weekends.
 
 ## What people get wrong
 

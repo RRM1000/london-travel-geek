@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 faq:
   - q: "What time does Fortnum & Mason open?"
-    a: "Normally 10am to 8pm Monday to Saturday and 12pm to 6pm on Sunday, with browsing from 11.30am. Before Christmas 2026 it stays open later: to 9pm until 13 December, then 9am to 10pm from 14 to 23 December. It closes on 25 and 26 December."
+    a: "Normally 10am to 8pm Monday to Saturday and 12pm to 6pm on Sunday, with browsing from 11.30am. Before Christmas 2026 it opens 9am to 10pm Monday to Saturday from 14 to 23 December. It closes on 25 and 26 December."
   - q: "How much is afternoon tea at Fortnum & Mason?"
     a: "The Christmas 2026 Classic Afternoon Tea in the Diamond Jubilee Tea Salon is £88 a head, the High Tea £90, and the children's tea, for ages 4 to 10, £60. A discretionary 12.5% service charge is added. Book through the salon's SevenRooms page."
   - q: "Is there a dress code at Fortnum & Mason?"
@@ -41,7 +41,7 @@ faq:
 
 > 💡 **The Short Version:**
 > - **What it is for:** food and drink to give away. Tea (300 kinds), biscuits, preserves, chocolate and the hampers, across six floors at 181 Piccadilly, plus afternoon tea in the **Diamond Jubilee Tea Salon** on the fourth floor.
-> - **Hours:** **10am to 8pm Monday to Saturday**, **12pm to 6pm on Sunday**. Until 13 December 2026 it closes at 9pm; from **14 to 23 December** it is open **9am to 10pm**. **Closed 25 and 26 December.**
+> - **Hours:** **10am to 8pm Monday to Saturday**, **12pm to 6pm on Sunday**. From **14 to 23 December** it is open **9am to 10pm** (Sunday 12pm to 6pm). **Closed 25 and 26 December.**
 > - **Getting there:** **Green Park** (step-free) or **Piccadilly Circus**, both about five minutes' walk.
 > - **Afternoon tea:** **£88 a head** for the Christmas Classic Afternoon Tea, **£60** for a child aged 4 to 10, plus 12.5% service. Book ahead for December.
 > - **What decides a visit:** the date. Fortnum's shuts on Christmas Day and Boxing Day, and the Parlour takes no bookings over the festive season.
@@ -57,7 +57,6 @@ Fortnum & Mason has traded from Piccadilly since **1707**. The store's own histo
 | Dates | Open |
 | :--- | :--- |
 | **Normal hours** | Monday to Saturday 10am–8pm; Sunday 12pm–6pm, browsing from 11.30am |
-| **Until 13 December 2026** | Monday to Saturday 10am–9pm; Sunday 12pm–6pm |
 | **14 to 23 December** | Monday to Saturday 9am–10pm; Sunday 12pm–6pm |
 | **Thursday 24 December** | 9am–6pm |
 | **25 and 26 December** | **Closed** |

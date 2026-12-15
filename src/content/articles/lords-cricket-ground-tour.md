@@ -4,7 +4,7 @@ seoTitle: "Lord's Tour: Prices, Times, Long Room and Museum"
 description: "The Lord's guided tour takes 100 minutes through the Pavilion, the Long Room, the dressing rooms, the Media Centre and the MCC Museum. Adults £35 online in 2027, £40 at the gate. Tour times, the Christmas break, and why the Ashes urn is away until March 2027."
 publishedAt: 2026-12-13
 updatedAt: 2026-12-13
-reviewBy: 2027-03-13
+reviewBy: 2027-01-04
 sites:
   - london
 canonicalSite: london
@@ -30,7 +30,7 @@ faq:
   - q: "When do Lord's tours run?"
     a: "Daily at 10am, 11am, 12pm and 1pm through the winter, from November 2026 to March 2027. There are no tours from 20 December 2026 to 3 January 2027. On match and event days routes change and some areas can close."
   - q: "Can you see the Ashes urn at Lord's?"
-    a: "Not until 18 March 2027. The urn is off display from 1 December 2026 while it is on tour in Australia. It is normally kept in the MCC Museum, which you see on the tour."
+    a: "Not until 18 March 2027: the urn is away on tour in Australia until then. It is normally kept in the MCC Museum, which you see on the tour."
   - q: "Can you visit the MCC Museum without a tour?"
     a: "Only on match days, with a ticket for that day's play. Entry is then free during international, Hundred and T20 Blast matches and £5 (£3 concessions) during other matches. On non-match days the museum is part of the ground tour."
   - q: "How long is the Lord's tour?"

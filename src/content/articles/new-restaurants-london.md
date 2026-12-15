@@ -4,7 +4,7 @@ seoTitle: "New Restaurants in London: December 2026 Openings"
 description: "London's new restaurants, bars and cafés: Tom Booton's Ralphie's, Lenny's New Haven pizza, Dishoom Borough, Wright Brothers Covent Garden, Din Tai Fung King's Cross, and the closures."
 publishedAt: 2026-11-24
 updatedAt: 2026-12-11
-reviewBy: 2027-01-08
+reviewBy: 2026-12-18
 sites: [london]
 canonicalSite: london
 category: "Food and drink"

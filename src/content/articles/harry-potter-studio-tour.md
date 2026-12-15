@@ -14,7 +14,7 @@ tags: [harry potter, Watford, family, things to do, days out, day trips]
 draft: false
 faq:
   - q: "How much is the Harry Potter Studio Tour?"
-    a: "£58.50 for an adult, £47.00 for a child aged 5 to 15, and free for under-4s, who still need a booked ticket. Two adults and two children come to £188 because a £23 family saving is applied automatically at checkout. The price is the same on every 2026 date, including peak Saturdays; adult tickets for 2027 dates are £61."
+    a: "£58.50 for an adult, £47.00 for a child aged 5 to 15, and free for under-4s, who still need a booked ticket. Two adults and two children come to £188 because a £23 family saving is applied automatically at checkout. The price is the same on every 2026 date, including peak Saturdays. For 2027 dates it is £61 for an adult, £48 for a child and £192 for the family."
   - q: "Can you buy Studio Tour tickets on the day?"
     a: "No. Every ticket is pre-booked, nothing is held back for the day, and you need a booking confirmation just to get into the car park. Even the Studio Shop is ticket holders only."
   - q: "How do you get to the Harry Potter Studio Tour from London?"
@@ -31,16 +31,16 @@ faq:
 
 It is a walking tour of the sets, props and costumes the films were made on, at Leavesden in Hertfordshire, and it takes about three and a half hours. There are no rides.
 
-> 💡 **The Short Version:** **£58.50 adult, £47.00 child, £188 for a family of four** on any 2026 date; adult tickets for 2027 dates are £61. **Book ahead**: Saturdays sell out weeks out. Get there by **train from Euston to Watford Junction (£7.20 off-peak) and the free shuttle bus**, or drive and park free. **Butterbeer is £7.95** and only sold halfway round. The **Digital Guide is £4.75 if you pre-book it**, and £5.25 on the day. **Hogwarts in the Snow runs from 14 November**, included in the ticket, and the tour is **closed 9 to 13 November**. **Sold out, or would rather not change at Watford Junction?** A <a href="https://www.getyourguide.com/activity/-t31392?partner_id=WWP7I0R&amp;cmp=harry-potter-studio-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">coach tour from Victoria</a> includes entry, from £87.
+> 💡 **The Short Version:** **£58.50 adult, £47.00 child, £188 for a family of four** on any 2026 date; for 2027 dates it is £61 adult, £48 child and £192 for the family. **Book ahead**: Saturdays sell out weeks out. Get there by **train from Euston to Watford Junction (£7.20 off-peak) and the free shuttle bus**, or drive and park free. **Butterbeer is £7.95** and only sold halfway round. The **Digital Guide is £4.75 if you pre-book it**, and £5.25 on the day. **Hogwarts in the Snow runs from 14 November**, included in the ticket, and the tour is **closed 9 to 13 November**. **Sold out, or would rather not change at Watford Junction?** A <a href="https://www.getyourguide.com/activity/-t31392?partner_id=WWP7I0R&amp;cmp=harry-potter-studio-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">coach tour from Victoria</a> includes entry, from £87.
 
 ## What it costs
 
 | Ticket | Price |
 | --- | --- |
 | **Adult (16+)** | **£58.50** (£61 for 2027 dates) |
-| **Child (5–15)** | **£47.00** |
+| **Child (5–15)** | **£47.00** (£48 for 2027 dates) |
 | **Under 4** | Free, but still needs a booked ticket |
-| **Family** | **£188.00** — two adults and two children, or one adult and three children |
+| **Family** | **£188.00** (£192 for 2027 dates) — two adults and two children, or one adult and three children |
 | Essential companion or carer | Free |
 
 The family price is not a separate product. Put two adults and two children in the basket and a **£23.00 saving** appears at checkout.

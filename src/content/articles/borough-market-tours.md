@@ -4,7 +4,7 @@ seoTitle: "Borough Market Food Tours: Prices, Tastings, Hours"
 description: "Every Borough Market food tour sold on GetYourGuide, with prices, ratings, tastings and group sizes, plus the market's own opening days, what it is like on a Monday, the three areas of the market and how to eat round it without a guide."
 publishedAt: 2026-11-09
 updatedAt: 2026-12-04
-reviewBy: 2027-01-03
+reviewBy: 2027-01-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
