@@ -5,7 +5,7 @@ description: "Lunar New Year 2027 is Saturday 6 February, the Year of the Fire G
 heroImage: "../../assets/articles/soho-area-guide/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red lanterns strung over a crowded Wardour Street in Chinatown, with Four Seasons Chinese restaurant on the left"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-10
+updatedAt: 2026-12-15
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -16,7 +16,7 @@ faq:
   - q: "When is Chinese New Year 2027?"
     a: "Saturday 6 February 2027. It is the Year of the Goat, and specifically the Fire Goat. The festival traditionally lasts 15 days, ending on the fifteenth day, Saturday 20 February, with the Lantern Festival."
   - q: "When is the London Chinese New Year parade 2027?"
-    a: "On a Sunday in the New Year fortnight, but the organisers had not named the day by 10 December 2026. In 2026 the parade was on the Sunday after New Year's Day; in 2027 New Year's Day is Saturday 6 February. Chinatown London publishes the date on its Chinese New Year page."
+    a: "On a Sunday in the New Year fortnight, but the organisers had not named the day by 15 December 2026. In 2026 the parade was on the Sunday after New Year's Day; in 2027 New Year's Day is Saturday 6 February. Chinatown London publishes the date on its Chinese New Year page."
   - q: "Where does the London Chinese New Year parade go?"
     a: "In 2026 it set off at 10am from the east side of Trafalgar Square, near Charing Cross station, and went up Charing Cross Road to Shaftesbury Avenue, reaching the bottom of Wardour Street at about 11.45am. Lion dances then toured Chinatown's streets from noon, and the stages ran until 5.30pm."
   - q: "Is the Chinese New Year parade in London free?"
@@ -31,7 +31,7 @@ Lunar New Year falls on **Saturday 6 February 2027**, and Chinatown marks it wit
 
 > 💡 **The Short Version:** **Lunar New Year is Saturday 6 February 2027, the Year of the Fire Goat.** The festival traditionally runs **15 days, to the Lantern Festival on 20 February**. The big day is a **Sunday parade** of lions and dragons from Trafalgar Square up Charing Cross Road to Shaftesbury Avenue, starting at **10am** in 2026, with lion dances through Chinatown from noon and stage shows until 5.30pm. It is free. Arrive before 10am for a kerbside spot, and eat early or book: **Four Seasons** and **Shu Xiang Ge** take bookings, **Dumplings' Legend** and **Wong Kei** are walk-in. Use **Tottenham Court Road** or **Covent Garden** rather than Leicester Square. Greenwich's **National Maritime Museum** has a free Lunar New Year day on **Saturday 13 February**.
 
-*Dates and times as at 10 December 2026. Chinatown London lists its celebrations as 6 to 20 February 2027 but has not yet named the parade day; the route and times below are from 2026.*
+*Dates and times as at 15 December 2026. Chinatown London lists its celebrations as 6 to 20 February 2027 but has not yet named the parade day; the route and times below are from 2026.*
 
 | Date | What |
 | --- | --- |

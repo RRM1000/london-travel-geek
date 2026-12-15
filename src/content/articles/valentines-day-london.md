@@ -5,7 +5,7 @@ description: "Valentine's Day 2027 is a Sunday. The romantic restaurants and whe
 heroImage: "../../assets/articles/special-occasion-restaurants-london/duck-and-waffle-sunset-view.jpg"
 heroImageAlt: "A curved leather booth and a table laid for dinner at Duck & Waffle, with the sun setting over London through floor-to-ceiling windows forty floors up"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-10
+updatedAt: 2026-12-15
 reviewBy: 2027-01-19
 sites: [london]
 canonicalSite: london
@@ -16,7 +16,7 @@ faq:
   - q: "What day is Valentine's Day 2027?"
     a: "Sunday 14 February 2027. Sunset in London is at about 5.13pm, and England play France at Twickenham the same afternoon, kicking off at 3.10pm."
   - q: "How far ahead should I book a Valentine's dinner in London?"
-    a: "As far ahead as the restaurant allows. Duck & Waffle takes reservations up to two months ahead, so its Valentine's tables open in mid-December. Sketch's Gallery books weeks ahead and the River Café's terrace months ahead."
+    a: "As far ahead as the restaurant allows. Duck & Waffle takes reservations up to two months ahead, so its Valentine's tables have been bookable since mid-December. Sketch's Gallery books weeks ahead and the River Café's terrace months ahead."
   - q: "Can you get a private London Eye pod for two?"
     a: "Yes. Cupid's Pod is a private capsule for two adults aged 18 and over, with a 30-minute rotation, at £750 a pod; a second rotation straight after adds £650. After booking, a London Eye executive contacts you to arrange add-ons such as Champagne, flowers, truffles and a photographer. Food and drink cannot be brought on board, and pods cannot be decorated."
   - q: "What is free to do in London on Valentine's Day?"
@@ -29,13 +29,12 @@ faq:
 
 Valentine's Day 2027 falls on a **Sunday**, the same afternoon England play France at Twickenham. The work is in booking early; the cheapest good evening is a free viewpoint at sunset and dinner nearby.
 
-> 💡 **The Short Version:** **Sunday 14 February 2027, sunset about 5.13pm.** For dinner, book the room rather than the menu: **Clos Maggiore**'s conservatory, **Duck & Waffle** forty floors up (bookings open two months ahead, so mid-December), **Rules** or **Sketch**. For the view, **Sky Garden is free**, with Valentine's week released on **Monday 18 January**; the **London Eye's Cupid's Pod** is a private capsule for two. **Thames dinner cruises** leave Westminster Pier at 7.45pm. **England play France at Twickenham at 3.10pm the same day**, so expect full trains between Waterloo, Clapham Junction and Richmond.
+> 💡 **The Short Version:** **Sunday 14 February 2027, sunset about 5.13pm.** For dinner, book the room rather than the menu: **Clos Maggiore**'s conservatory, **Duck & Waffle** forty floors up (bookings open two months ahead, so 14 February is already open), **Rules** or **Sketch**. For the view, **Sky Garden is free**, with Valentine's week released on **Monday 18 January**; the **London Eye's Cupid's Pod** is a private capsule for two. **Thames dinner cruises** leave Westminster Pier at 7.45pm. **England play France at Twickenham at 3.10pm the same day**, so expect full trains between Waterloo, Clapham Junction and Richmond.
 
-*Dates, prices and times as at 10 December 2026.*
+*Dates, prices and times as at 15 December 2026.*
 
 | When | What |
 | --- | --- |
-| Mid-December | Duck & Waffle's two-month booking window reaches 14 February |
 | Mon 18 Jan | Sky Garden releases free slots for 8 to 14 February |
 | Sun 14 Feb, 3.10pm | England v France, Allianz Stadium, Twickenham |
 | Sun 14 Feb, about 5.13pm | Sunset |
@@ -56,7 +55,7 @@ A **conservatory under blossom**, with a fire and a retractable roof. The cookin
 
 *££££ · 110 Bishopsgate, EC2N 4AY · open 24 hours*
 
-Forty floors up in the Heron Tower with sealed floor-to-ceiling windows, and **open around the clock**. The order is the dish it is named after: confit duck leg, a fried duck egg and mustard maple syrup on a waffle, **£26**. **Reservations open two months ahead**, so 14 February becomes bookable in mid-December. Card only, no cash. Ask for a window table.
+Forty floors up in the Heron Tower with sealed floor-to-ceiling windows, and **open around the clock**. The order is the dish it is named after: confit duck leg, a fried duck egg and mustard maple syrup on a waffle, **£26**. **Reservations open two months ahead**, so 14 February has been bookable since mid-December. Card only, no cash. Ask for a window table.
 
 ### Rules, Covent Garden
 
@@ -118,7 +117,7 @@ The outdoor rinks at Somerset House, Hampton Court, Leicester Square, Battersea 
 
 ## Booking advice
 
-- **Book the day the window opens.** Duck & Waffle's two-month window reaches 14 February in mid-December; Sketch's Gallery and Rules book weeks ahead, the River Café months.
+- **Book the day the window opens.** Duck & Waffle's two-month window already covers 14 February; Sketch's Gallery and Rules book weeks ahead, the River Café months.
 - **Name the room or table.** The conservatory at Clos Maggiore, a window table at Duck & Waffle, the Gallery at Sketch. A booking for "the restaurant" can land you somewhere else in the building.
 - **Missed out on the 14th?** It is a Sunday, so Saturday 13th and Monday 15th are the obvious alternatives, and the restaurants and the Eye are the same on either.
 - **Sky Garden's free slots go on Monday 18 January.** Set an alarm; if you miss them, a table at Darwin Brasserie or Fenchurch gets you in.
@@ -139,6 +138,7 @@ More free viewpoints are in our [best views in London](/articles/best-views-lond
 
 - **Saturday 13 February:** the National Maritime Museum's free [Lunar New Year day](/articles/chinese-new-year-london/) in Greenwich, 10am to 4pm, with lion dances in the East Colonnades. Chinatown's New Year decorations and menus run all fortnight.
 - **Half term** for most London state schools is Monday 15 to Friday 19 February, so museums and family attractions are busier from Valentine's weekend on: our [February half-term guide](/articles/february-half-term-london/) has what to book.
+
 ## Where to stay for a romantic weekend
 
 - **Covent Garden** puts you a walk from Clos Maggiore, Rules and the theatres: [where to stay in Covent Garden](/articles/where-to-stay-covent-garden/).

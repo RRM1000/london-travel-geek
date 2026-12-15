@@ -3,7 +3,7 @@ title: "London Food Festivals 2027: Dates, Tickets and What to Eat"
 seoTitle: "London Food Festivals 2027: Dates and Tickets"
 description: "London food festivals in 2027 with dates: Chinese New Year in Chinatown, London Coffee Festival, Foodies Festival at Syon Park, Vegan Life Live, plus Taste of London and Meatopia."
 publishedAt: 2026-11-25
-updatedAt: 2026-12-07
+updatedAt: 2026-12-15
 reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
@@ -47,7 +47,7 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 | Foodies Festival | Syon Park, Brentford | **29–31 May** |
 | Taste of London | The Regent's Park | 17–21 June in 2026; 2027 dates to come |
 | Meatopia | Tobacco Dock, E1 | 3–6 September in 2026; 2027 dates to come |
-| London Restaurant Festival | Restaurants across London | October in 2026; 2027 dates to come |
+| London Restaurant Festival | Restaurants across London | **October**; Amex presale from 9 September |
 | Vegan Life Live | Alexandra Palace, N22 | **22–24 October** |
 | London Vegan Fayre | Kensington Town Hall, W8 | **4 December** (provisional) |
 
@@ -103,7 +103,7 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 
 ### London Restaurant Festival
 
-**October. 2027 dates not yet announced.** The [London Restaurant Festival](https://londonrestaurantfestival.com/) runs set menus, ticketed dinners, tours and masterclasses in restaurants across the city. Its 2026 autumn edition ran in October, with series including Top Ten Cuisines (ten restaurants, ten cuisines), Brunch Club and neighbourhood tours.
+**October 2027.** The [London Restaurant Festival](https://londonrestaurantfestival.com/) runs set menus, ticketed dinners, tours and masterclasses in restaurants across the city, with series including Top Ten Cuisines (ten restaurants, ten cuisines), Brunch Club and neighbourhood tours. American Express cardholders get a presale from **Thursday 9 September 2027**, before general sale.
 
 ### Vegan Life Live, Alexandra Palace
 
@@ -134,4 +134,4 @@ Looking for gigs rather than food? See [London music festivals 2027](/articles/l
 - 🗓️ **[What's On in London](/whats-on/)**
 - 📅 **[Major Events Calendar](/whats-on/big-events/)**
 
-*Dates and prices as at 25 November 2026. Ticket tiers change, so check the festival's booking page.*
+*Dates and prices as at 15 December 2026. Ticket tiers change, so check the festival's booking page.*

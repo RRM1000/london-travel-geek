@@ -3,8 +3,8 @@ title: "London Sporting Events 2027: The Big Dates Month by Month, and How to Ge
 seoTitle: "London Sporting Events 2027: Dates and Tickets"
 description: "The big London sporting dates of 2027: Six Nations at Twickenham, the Carabao Cup and FA Cup finals at Wembley, a two-day London Marathon, the Boat Race, Queen's, Wimbledon's 150th Championships and two Ashes Tests, with how each one sells its tickets."
 publishedAt: 2026-11-14
-updatedAt: 2026-12-04
-reviewBy: 2026-12-12
+updatedAt: 2026-12-15
+reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,7 +18,7 @@ faq:
   - q: "When is the London Marathon 2027?"
     a: "Over two days for the first and only time: Saturday 24 and Sunday 25 April 2027, with 100,000 runners across the weekend. It is free to watch from anywhere on the course."
   - q: "Where are the Ashes Tests in London in 2027?"
-    a: "Lord's hosts the second Test, from Wednesday 30 June to Sunday 4 July, and the Kia Oval the fifth, from Thursday 29 July to Monday 2 August. Lord's sold through a ballot that has closed; the Oval gives Surrey members first access, then opens general sale in December 2026."
+    a: "Lord's hosts the second Test, from Wednesday 30 June to Sunday 4 July, and the Kia Oval the fifth, from Thursday 29 July to Monday 2 August. At Lord's, the first four days are fully allocated after its ballot, and day five goes on sale in early 2027. The Oval ran its own ballot and opens general sale in December 2026."
   - q: "Is Formula E racing in London in 2027?"
     a: "No. The London E-Prix has moved from ExCeL London to Brands Hatch in Kent, where it runs as a double-header on Saturday 29 and Sunday 30 May 2027."
   - q: "Is the Tour de France coming to London in 2027?"
@@ -33,13 +33,13 @@ heroImageLicense: "CC BY-SA 3.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
 ---
 
-> 💡 **The Short Version:** England play **France (14 February)**, **Italy (20 February)** and **Scotland (13 March)** at Allianz Stadium Twickenham in the Six Nations. Wembley has the **Carabao Cup final on 21 March**, the **Women's FA Cup final on 15 May** and the **FA Cup final on 22 May**, and the Red Roses play **France at Twickenham on 15 May** in the Women's Six Nations. The **Boat Race** is on **Sunday 11 April**, the centenary of the Women's Boat Race, and the **London Marathon** runs over **two days, 24 and 25 April**. Summer brings **Queen's (7 to 20 June)**, **Wimbledon's 150th Championships (28 June to 11 July)**, **two Ashes Tests**, at Lord's from **30 June** and the Oval from **29 July**, the **World Test Championship final** at the Oval from **9 June**, and the **London Athletics Meet** on **17 July**. The **Tour de France Femmes** races a team time trial through London on **Sunday 1 August**. **The big ones sell through ballots and members' priority first**: Wimbledon's and Lord's 2027 ballots have already closed, and Carabao Cup and play-off final tickets go through the two clubs.
+> 💡 **The Short Version:** England play **France (14 February)**, **Italy (20 February)** and **Scotland (13 March)** at Allianz Stadium Twickenham in the Six Nations. Wembley has the Lionesses against **France on 6 March**, the **Carabao Cup final on 21 March**, England v **Norway** in the Nations League quarter-finals **on 30 March**, the **Women's FA Cup final on 15 May** and the **FA Cup final on 22 May**, and the Red Roses play **France at Twickenham on 15 May** in the Women's Six Nations. The **Boat Race** is on **Sunday 11 April**, the centenary of the Women's Boat Race, and the **London Marathon** runs over **two days, 24 and 25 April**. Summer brings **Queen's (7 to 20 June)**, **Wimbledon's 150th Championships (28 June to 11 July)**, **two Ashes Tests**, at Lord's from **30 June** and the Oval from **29 July**, the **World Test Championship final** at the Oval from **9 June**, and the **London Athletics Meet** on **17 July**. The **Tour de France Femmes** races a team time trial through London on **Sunday 1 August**. **The big ones sell through ballots and members' priority first**: Wimbledon's and Lord's 2027 ballots have already closed, and Carabao Cup and play-off final tickets go through the two clubs.
 
 ## January
 
 | Date | Event | Venue | Tickets |
 |---|---|---|---|
-| Sun 3 Jan | **PDC World Darts Championship** final night; the tournament starts on 11 December 2026 and moves into the Great Hall for the first time | Alexandra Palace | [Alexandra Palace](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/): sold by ballot, which has closed; resale only on See Tickets Fan-to-Fan |
+| Sun 3 Jan | **PDC World Darts Championship** final night; the tournament started on 11 December 2026, in the Great Hall for the first time | Alexandra Palace | [Alexandra Palace](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/): sold out, though Ally Pally says a few more tickets may be released; resale only on See Tickets Fan-to-Fan |
 | Sun 10 to Sun 17 Jan | **The Masters snooker**, the world's top 16 players, in the West Hall | Alexandra Palace | [World Snooker Tour](https://www.wst.tv/tickets/masters-tickets-2027/): on sale |
 
 ## February and March
@@ -48,9 +48,10 @@ heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
 |---|---|---|---|
 | Sun 14 Feb, 15:10 | **England v France**, Six Nations | Allianz Stadium Twickenham | [England Rugby](https://www.englandrugby.com/tickets): sold by the RFU |
 | Sat 20 Feb, 16:40 | **England v Italy**, Six Nations | Allianz Stadium Twickenham | [England Rugby](https://www.englandrugby.com/tickets): sold by the RFU |
+| Sat 6 Mar, 12:30 | **England Women v France**, UEFA Women's Nations League | Wembley Stadium | [Wembley Stadium](https://www.wembleystadium.com/events/2027/England-Women-v-France): Lionesses+ and England+ members first; general sale from midday, Friday 18 December 2026 |
 | Sat 13 Mar, 16:40 | **England v Scotland**, Six Nations, final weekend | Allianz Stadium Twickenham | [England Rugby](https://www.englandrugby.com/tickets): sold by the RFU |
-| Sat 20 Mar | **Saracens v Harlequins**, The Showdown 7, Saracens' Premiership home game moved to Tottenham | Tottenham Hotspur Stadium | [Tottenham Hotspur Stadium](https://www.tottenhamhotspurstadium.com/events/1181477/saracens-the-showdown-7): on sale |
 | Sun 21 Mar | **Carabao Cup final** | Wembley Stadium | [EFL](https://www.efl.com/competitions/carabao-cup/): sold through the two finalists once they are known |
+| Tue 30 Mar, 19:45 | **England v Norway**, UEFA Nations League quarter-final | Wembley Stadium | [Wembley Stadium](https://www.wembleystadium.com/events/2027/England-v-Norway): England+ members first; general sale on Ticketmaster from midday, Thursday 17 December 2026 |
 
 England's other two Six Nations games are away: Ireland on Friday 5 February and Wales on Saturday 6 March. Twickenham's gates, bag rules and the station queues are in our [Twickenham Stadium travel guide](/articles/twickenham-stadium-travel-guide/).
 
@@ -73,7 +74,7 @@ England's other two Six Nations games are away: Ireland on Friday 5 February and
 | Sat 15 May, 16:45 | **England v France**, Women's Six Nations, final round | Allianz Stadium Twickenham | [England Rugby](https://www.englandrugby.com/tickets): on sale from £20 |
 | Sat 22 May | **FA Cup final** | Wembley Stadium | [The FA](https://www.thefa.com/competitions/thefacup/round-dates): on sale once the finalists are known |
 | Late May | **EFL play-off finals**: Championship, League One and League Two | Wembley Stadium | [Wembley Stadium](https://www.wembleystadium.com/events): sold through the two competing clubs |
-| Fri 28 May to Tue 1 June | **England v Bangladesh**, Test match, Bangladesh's first at Lord's since 2010 | Lord's | [Lord's](https://www.lords.org/2027-internationals): sold by ballot, which has closed |
+| Fri 28 May to Tue 1 June | **England v Bangladesh**, Test match, Bangladesh's first at Lord's since 2010 | Lord's | [Lord's](https://www.lords.org/2027-internationals): on general sale; days one and two have limited availability |
 
 **Formula E is not in London in 2027.** The London E-Prix has moved from ExCeL to Brands Hatch in Kent, a double-header on 29 and 30 May ([Formula E calendar](https://www.fiaformulae.com/en/calendar)).
 
@@ -88,16 +89,16 @@ Our [Wembley Stadium travel guide](/articles/wembley-stadium-arena-guide/) cover
 | Mon 14 to Sun 20 June | **HSBC Championships**, men's ATP 500, qualifying 12 and 13 June | The Queen's Club, West Kensington | [LTA](https://tickets.lta.org.uk/content): on general sale |
 | Sat 19 June | **Premiership Rugby final** | Allianz Stadium Twickenham, the final's usual home | [PREM Rugby](https://www.premrugby.com/final): sold by PREM Rugby |
 | Mon 28 June to Sun 11 July | **Wimbledon**, the 150th year of The Championships | All England Lawn Tennis Club | [Wimbledon](https://www.wimbledon.com/en_GB/tickets): Public Ballot closed; The Queue every morning. Our [Wimbledon tickets guide](/articles/wimbledon-tickets-guide/) covers every route left |
-| Wed 30 June to Sun 4 July | **England v Australia**, second Ashes Test | Lord's | [Lord's](https://www.lords.org/ballot): sold by ballot, which has closed; successful applicants hear in November 2026 |
+| Wed 30 June to Sun 4 July | **England v Australia**, second Ashes Test | Lord's | [Lord's](https://www.lords.org/2027-internationals): days one to four fully allocated through the ballot; day five goes on sale in early 2027 |
 
 ## July and August
 
 | Date | Event | Venue | Tickets |
 |---|---|---|---|
 | Tue 6 July | **England Women v Australia**, T20 international, Women's Ashes | Kia Oval | [ECB](https://www.ecb.co.uk/tickets/england): Surrey members first; general sale opens in December 2026 |
-| Fri 16 July | **England Women v Australia**, one-day international, Women's Ashes | Lord's | [Lord's](https://www.lords.org/2027-internationals): sold by ballot, which has closed |
+| Fri 16 July | **England Women v Australia**, one-day international, Women's Ashes | Lord's | [Lord's](https://www.lords.org/2027-internationals): on general sale |
 | Sat 17 July | **London Athletics Meet**, the Diamond League's London round | London Stadium | [London Athletics Meet](https://london.diamondleague.com/about/tickets-hospitality/): on sale through British Athletics |
-| Thu 29 July to Mon 2 Aug | **England v Australia**, fifth Ashes Test | Kia Oval | [Kia Oval](https://kiaoval.com/ticket-ballot/): Surrey members first; general sale opens in December 2026 |
+| Thu 29 July to Mon 2 Aug | **England v Australia**, fifth Ashes Test | Kia Oval | [ECB](https://www.ecb.co.uk/tickets/england): the Oval's ballot has closed; general sale opens in December 2026 |
 | Sun 1 Aug | **Tour de France Femmes**, stage 3: an 18km team time trial, the race's first stage in London | Streets of London | [Tour de France Femmes](https://www.letourfemmes.fr/en/stage-3): free to watch from the roadside |
 | Sat 21 and Sun 22 Aug | **London T100 triathlon**: the pro tour's 2km swim, 80km bike and 18km run, with amateur races the same weekend | Royal Victoria Dock and ExCeL London | [T100](https://t100triathlon.com/races/london-t100/): free to watch; amateur entries open |
 | Usually August | **The Hundred**, with London Spirit at Lord's and Oval Invincibles at the Oval | Lord's and Kia Oval | [The Hundred](https://www.thehundred.com/news/3638548/register-your-interest-for-the-hundred-2027-tickets): signing up gets priority access before general sale |
@@ -107,8 +108,8 @@ Our [Wembley Stadium travel guide](/articles/wembley-stadium-arena-guide/) cover
 | Date | Event | Venue | Tickets |
 |---|---|---|---|
 | Sun 5 Sept | **The Big Half**, a half marathon from Tower Bridge to the Cutty Sark in Greenwich | Tower Hamlets, Southwark, Lewisham and Greenwich | [The Big Half](https://www.thebighalf.co.uk/): free to watch; entries through the organisers |
-| Thu 16 Sept | **England v New Zealand**, one-day international | Lord's | [Lord's](https://www.lords.org/2027-internationals): sold by ballot, which has closed |
-| October | **NFL London Games**, played on Sundays in October at Tottenham and Wembley | Tottenham Hotspur Stadium, Wembley Stadium | Sold by the NFL and the host teams; our [NFL London Games guide](/articles/nfl-london-games/) explains the two systems |
+| Thu 16 Sept | **England v New Zealand**, one-day international | Lord's | [Lord's](https://www.lords.org/2027-internationals): limited tickets on general sale |
+| Usually October | **NFL London Games**, played on Sundays at Tottenham and Wembley | Tottenham Hotspur Stadium, Wembley Stadium | Sold by the NFL and the host teams; our [NFL London Games guide](/articles/nfl-london-games/) explains the two systems |
 
 **Twickenham has no autumn internationals in 2027.** The men's Rugby World Cup runs in Australia from 1 October to 13 November 2027.
 
@@ -116,7 +117,7 @@ For the big gigs, theatre openings and the rest of the year's major dates alongs
 
 ## How tickets work
 
-- **Ballots first.** Wimbledon's Public Ballot ran in September 2026, the Lord's ballot for the Ashes, Bangladesh Test and both ODIs has closed, and the darts at Ally Pally sold its whole run by ballot for the first time. Register with the venue or organiser well before the season starts.
+- **Ballots first.** Wimbledon's Public Ballot ran in September 2026, Lord's and the Oval have both run their 2027 ballots, and Lord's has since opened general sale for everything but the Ashes Test, whose first four days are fully allocated. The darts at Ally Pally sold its whole run by ballot for the first time. Register with the venue or organiser well before the season starts.
 - **Members get first go.** Surrey members can buy up to eight Ashes Test and eight Women's T20 tickets at the Oval before general sale. LTA Advantage members get a separate Wimbledon draw and a March sale of returned tickets.
 - **Cup finals go through the clubs.** Wembley sells nothing for the Carabao Cup final or the play-off finals itself: tickets, accessible seats included, go through the two competing clubs.
 - **Resell only through the official route.** Ally Pally darts tickets can be resold only on See Tickets Fan-to-Fan. For football, selling a ticket without the club's or organiser's written authority is a criminal offence under [section 166 of the Criminal Justice and Public Order Act 1994](https://www.legislation.gov.uk/ukpga/1994/33/section/166).
@@ -126,9 +127,9 @@ For the big gigs, theatre openings and the rest of the year's major dates alongs
 
 Our travel guides cover the queues, last trains and walking routes for each big ground:
 
-- [Wembley Stadium and OVO Arena](/articles/wembley-stadium-arena-guide/) for the cup finals, play-offs and NFL
+- [Wembley Stadium and OVO Arena](/articles/wembley-stadium-arena-guide/) for England, the cup finals, play-offs and NFL
 - [Allianz Stadium Twickenham](/articles/twickenham-stadium-travel-guide/) for the Six Nations and the Premiership final
-- [Tottenham Hotspur Stadium](/articles/tottenham-hotspur-stadium-travel-guide/) for The Showdown and NFL
+- [Tottenham Hotspur Stadium](/articles/tottenham-hotspur-stadium-travel-guide/) for the NFL
 - [London Stadium](/articles/london-stadium-travel-guide/) for the London Athletics Meet
 
 ## Where to stay
@@ -148,4 +149,4 @@ For Wembley, [where to stay near Wembley Stadium](/articles/where-to-stay-near-w
 - ⚽ **[Football Stadium Tours in London](/articles/football-stadium-tours-london/)**: Wembley, Tottenham, Arsenal and the rest on a non-match day
 - 🗓️ **[What's On in London](/whats-on/)**
 
-*Dates and ticket status as at 14 November 2026; Army v Navy as at 4 December 2026. Kick-off times and fixtures can move for television, so check the organiser's page before you book.*
+*Dates and ticket status as at 15 December 2026. Kick-off times and fixtures can move for television, so check the organiser's page before you book.*

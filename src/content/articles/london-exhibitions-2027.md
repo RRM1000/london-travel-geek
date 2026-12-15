@@ -9,7 +9,7 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Central_Hall,_National_
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/2.0/
 publishedAt: 2026-11-16
-updatedAt: 2026-12-09
+updatedAt: 2026-12-15
 reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
@@ -35,8 +35,15 @@ faq:
 
 | Until | Exhibition | Venue | Tickets |
 |---|---|---|---|
+| 3 Jan | **Frida: The Making of an Icon** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon): £25, concessions available; open to 9pm on 27, 28, 29 and 31 December and 3 January {until=2027-01-03} |
+| 10 Jan | **The Music is Black: A British Story** | [V&A South Kensington](/articles/v-and-a-guide/) | [V&A](https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story): £22.50 weekdays, £24.50 weekends {until=2027-01-10} |
+| 17 Jan | **Ana Mendieta** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta): £18 {until=2027-01-17} |
+| 31 Jan | **Painting the French Riviera**, from Monet and Matisse to Picasso and Klein | [Royal Academy](/articles/royal-academy-of-arts-guide/) | [Royal Academy](https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera): £24 to £26; Friends of the RA go free {until=2027-01-31} |
 | 31 Jan | **Renoir and Love** | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/renoir-and-love): £20 Sunday to Thursday, £25 Friday and Saturday, £15 from 5pm Sunday to Thursday |
 | 31 Jan | **Korea**, with 23 National Treasures and Treasures from the National Museum of Korea | [British Museum](/articles/british-museum-guide/) | Adults £20, £18 off-peak; under-16s free |
+| 7 Feb | **Yinka Shonibare and Thomas Gainsborough: A Conversation**, around Gainsborough's Mr and Mrs Andrews, in Room 1 | [National Gallery](/articles/national-gallery-guide/) | [National Gallery](https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation): free {until=2027-02-07} |
+| 14 Feb | **The 90s: Art and Fashion** | [Tate Britain](/articles/tate-britain-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-britain/the-90s): £22, concessions £20 {until=2027-02-14} |
+| 21 Feb | **Light and Magic: The Birth of Art Photography** | [Tate Modern](/articles/tate-modern-guide/) | [Tate](https://www.tate.org.uk/whats-on/tate-modern/light-and-magic): £20 {until=2027-02-21} |
 | 28 Feb | **Robert Ryman: The Real Thing** | Barbican Art Gallery | [Barbican](https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing): £20.50 including the booking fee |
 | 14 Mar | **Nan Goldin: You Never Did Anything Wrong**, four recent films and archive photographs | Hayward Gallery | [Southbank Centre](https://www.southbankcentre.co.uk/whats-on/nan-goldin-you-never-did-anything-wrong/): £19; closed Mondays |
 | 14 Mar | **Peggy Guggenheim in London** | [Royal Academy](/articles/royal-academy-of-arts-guide/) | [Royal Academy](https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london): £17 |
@@ -147,4 +154,4 @@ Tate Modern's next **Hyundai Commission** fills the Turbine Hall later in 2027, 
 - 🏟️ **[London Sporting Events 2027](/articles/london-sporting-events-2027/)** and 🎤 **[London Concerts 2027](/articles/london-concerts-2027/)**: the rest of the year's big dates
 - 📅 **[Major Events Calendar](/whats-on/big-events/)**: the big gigs, sport and shows by month
 
-*Dates and prices as published by each museum and gallery on 16 November 2026.*
+*Dates and prices as published by each museum and gallery on 15 December 2026.*

@@ -3,8 +3,8 @@ title: "Science in London: The Lectures, Lates and Days the Engines Run"
 seoTitle: "Science Events in London: Lectures, Lates and Expos"
 description: "A Royal Institution Discourse is £20 and starts at 7.30pm without an introduction. Gresham College has been free since 1597. And the Victorian beam engines at Crossness, Kempton and Kew Bridge only turn on published dates."
 publishedAt: 2026-07-21
-updatedAt: 2026-12-07
-reviewBy: 2026-12-12
+updatedAt: 2026-12-15
+reviewBy: 2027-01-20
 sites:
   - london
 canonicalSite: london
@@ -26,7 +26,7 @@ faq:
   - q: "Where can I see a free science lecture in London?"
     a: "Gresham College has given free public lectures since 1597 and still does, mostly at Barnard's Inn Hall in Holborn, with nearly all of them livestreamed too. The Royal Society's public lectures and prize lectures at 6–9 Carlton House Terrace are free and go out on YouTube. Imperial College's Inaugurals are free, term-time, 5.30pm on a Wednesday in South Kensington. The Hampstead Scientific Society meets on the third Thursday of the month, September to May, at 8pm in Hampstead Community Centre, free to members and non-members alike. Gresham, the Royal Society and Imperial all ask you to register in advance, and Gresham and the Royal Society both deliberately issue more tickets than they have seats."
   - q: "How do you get tickets for the Royal Institution Christmas Lectures?"
-    a: "You cannot, unless you join. Tickets to the live filming in the Ri theatre go only to Ri Young Members, Members and Patrons, and membership starts at £35 a year. The audience is made up of young people aged 11 to 17. The 2026 Lectures are given by Jim Al-Khalili on the science of time and are filmed in the theatre in mid-December; everyone else watches on BBC and iPlayer in late December."
+    a: "You cannot, unless you join. Tickets to the live filming in the Ri theatre go only to Ri Young Members, Members and Patrons, and membership starts at £35 a year. The audience is made up of young people aged 11 to 17. The 2026 Lectures are given by Jim Al-Khalili on the science of time; everyone else watches on BBC Four and iPlayer on 27, 28 and 29 December at 7pm."
   - q: "Is the Peter Harrison Planetarium open?"
     a: "No. The planetarium at the Royal Observatory Greenwich is closed for renovation. Royal Museums Greenwich runs a replacement 30-minute show, presented live by its own astronomers, downstairs at the National Maritime Museum as part of Astronomers Take Over: £18 adult and £16 child with the planetarium, £8 for the interactive zones alone, and 25% off for Members. The Royal Observatory itself is closed from 2 November 2026 for the First Light refurbishment; the Meridian Courtyard reopens in summer 2027, with tickets on sale in January."
   - q: "When is New Scientist Live and what is on?"
@@ -43,7 +43,7 @@ A Discourse at the Royal Institution begins at **7.30pm sharp with no introducti
 
 Everything below is science in London that happens **on a date, with a way to book**: lectures, museum lates, planetarium shows, observatory nights, the October expo at ExCeL, and the Victorian pumping engines that only turn over on published dates. For the permanent collections — the Science Museum, the Natural History Museum, the Grant Museum, Wellcome — our [best museums in London guide](/articles/best-museums-london/) is the one you want.
 
-> 💡 **The Short Version:** **[Gresham College](https://www.gresham.ac.uk/whats-on) has been free since 1597** and still is, in Holborn and online — but it oversells every lecture, so arrive 30 minutes early. **[Royal Institution](https://www.rigb.org/whats-on) Discourses are £20 or £15**, free to Ri Members, on selected Fridays; ordinary evening talks are £16 or £10. The **[Royal Society](https://royalsociety.org/science-events-and-lectures/public/) prize lectures are free**, and the YouTube stream needs no booking at all. **[New Scientist Live](https://live.newscientist.com/)** runs each October at ExCeL. The **[Peter Harrison Planetarium is closed](https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over)** — the replacement show is at the National Maritime Museum, £18 adult. **[Hampstead Observatory](https://www.hampsteadscience.ac.uk/observatory.html) is free** but runs evening sessions from **October to April only**, clear-sky only, with tickets live at 10am on the day. And four Victorian pumping stations still run their engines under steam on specific dates — **[Crossness](https://crossness.org.uk/visit/) on its Steaming Days**, **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/) on 29–31 December**, **[Kew Bridge](https://waterandsteam.org.uk/whats-on-new) on the last weekend of most months**, and **[Markfield](https://www.mbeam.org/visit) on 12 December**.
+> 💡 **The Short Version:** **[Gresham College](https://www.gresham.ac.uk/whats-on) has been free since 1597** and still is, in Holborn and online — but it oversells every lecture, so arrive 30 minutes early. **[Royal Institution](https://www.rigb.org/whats-on) Discourses are £20 or £15**, free to Ri Members, on selected Fridays; ordinary evening talks are £16 or £10. The **[Royal Society](https://royalsociety.org/science-events-and-lectures/public/) prize lectures are free**, and the YouTube stream needs no booking at all. **[New Scientist Live](https://live.newscientist.com/)** runs each October at ExCeL. The **[Peter Harrison Planetarium is closed](https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over)** — the replacement show is at the National Maritime Museum, £18 adult. **[Hampstead Observatory](https://www.hampsteadscience.ac.uk/observatory.html) is free** but runs evening sessions from **October to April only**, clear-sky only, with tickets live at 10am on the day. And four Victorian pumping stations still run their engines under steam on specific dates — **[Crossness](https://crossness.org.uk/visit/) on its Steaming Days**, **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/) on 29–31 December**, **[Kew Bridge](https://waterandsteam.org.uk/whats-on-new) on the last weekend of most months**, and **[Markfield](https://www.mbeam.org/visit) on its steaming days**.
 
 ---
 
@@ -55,9 +55,16 @@ Every date and price below is the organiser's own.
 
 | Date | Price | What is on |
 | --- | --- | --- |
-| **Tue 8 Dec** | Free | See Christmas Differently: a panel on cutting Christmas's carbon and waste, chaired by Mark Miodownik, the Royal Society, 6.30pm |
-| **Sat 12 Dec** | Free | Markfield's last steaming day of 2026, engine running 12.30 and 2.30 |
-| **Tue 29–Thu 31 Dec** | £12 and £15 | New Year's steaming at Kempton and the London Museum of Water & Steam |
+| **Sun 27–Tue 29 Dec** | Free | The Ri Christmas Lectures, Jim Al-Khalili on the science of time, BBC Four and iPlayer, 7pm {until=2026-12-29} |
+| **Tue 29–Thu 31 Dec** | £12 and £15 | New Year's steaming at Kempton and the London Museum of Water & Steam {until=2026-12-31} |
+| **Wed 20 Jan** | Free; VIP £12 | Star Wars Lates at the Science Museum, for 50 years of Star Wars, timeslots from 6.30pm {until=2027-01-20} |
+| **Thu 21 Jan** | Free | David Attenborough Prize Lecture: Future histories of space, by Dame Maggie Aderin, the Royal Society {until=2027-01-21} |
+| **Sat 23–Sun 24 Jan** | £15 | January Steam Up at the London Museum of Water & Steam {until=2027-01-24} |
+| **Wed 3 Feb** | Free | Ferrier Prize Lecture: Neuroscience in the age of AI, the Royal Society {until=2027-02-03} |
+| **Wed 17 Feb** | Free | Wilkins-Bernal-Medawar Prize Lecture: Science as it might have been, the Royal Society {until=2027-02-17} |
+| **Sat 27–Sun 28 Feb** | £15 | February Steam Up at the London Museum of Water & Steam {until=2027-02-28} |
+| **Tue 2 Mar** | Free | Royal Society Africa Prize Lecture, by Professor Clive Gray {until=2027-03-02} |
+| **Fri 5–Sun 14 Mar** | Mostly free | British Science Week, on the theme of Creativity {until=2027-03-14} |
 
 ---
 
@@ -71,13 +78,13 @@ Every date and price below is the organiser's own.
 
 Two price bands. A **[Discourse](https://www.rigb.org/whats-on/discourse-how-get-molecule-obey-you) is £20 or £15 in the theatre and free to Ri Members and Patrons**, with a pay-what-you-can livestream from £5. Doors open about 6.50pm, you must be seated by 7.20pm, and there is a pay bar from 6pm. **Ordinary evening talks are £16 or £10, and £7 for Members**, usually 7pm to 8.30pm. Eventbrite's booking fee is on top of both.
 
-Discourses run on selected Fridays and ordinary talks several nights a week; Harry Cliff teaches a six-part particle physics short course that ends on 30 November. The [what's on page](https://www.rigb.org/whats-on) lists them.
+Discourses run on selected Fridays and ordinary talks several nights a week. The [what's on page](https://www.rigb.org/whats-on) lists them.
 
 The **[Faraday Museum](https://www.rigb.org/visit/faraday-museum) downstairs is free** and holds Faraday's magnetic laboratory laid out as it was in the 1850s, opposite a working nanotechnology lab. The Ri is **[open Monday to Friday 9am to 5pm](https://www.rigb.org/visit)** and closed on bank holidays, and a 45-minute welcome tour is £10, or free to Members and refunded if you join on the day. Green Park is five minutes away and step-free.
 
 ### The Christmas Lectures are members-only
 
-The **2026 [Christmas Lectures](https://www.rigb.org/christmas-lectures) are given by Jim Al-Khalili on the science of time**, filmed in the Ri theatre in mid-December and broadcast on BBC and iPlayer in late December. The audience is **young people aged 11 to 17**, and [tickets to the filming](https://www.rigb.org/christmas-lectures/join-us-christmas-lectures-live-filming) go exclusively to Ri Young Members, Members and Patrons. Membership starts at **£35 a year**, with 20% off the first year by Direct Debit, and family membership improves the odds of a ticket.
+The **2026 [Christmas Lectures](https://www.rigb.org/christmas-lectures) are given by Jim Al-Khalili on the science of time**, broadcast on BBC Four and iPlayer on **27, 28 and 29 December at 7pm**. The audience is **young people aged 11 to 17**, and [tickets to the filming](https://www.rigb.org/christmas-lectures/join-us-christmas-lectures-live-filming) go exclusively to Ri Young Members, Members and Patrons. Membership starts at **£35 a year**, with 20% off the first year by Direct Debit, and family membership improves the odds of a ticket.
 
 ### Gresham College — free since 1597
 
@@ -87,7 +94,7 @@ Two rules decide whether you get in. **In-person tickets are only released one m
 
 ### The Royal Society, Carlton House Terrace
 
-**Free, and open to anyone.** The [public programme](https://royalsociety.org/science-events-and-lectures/public/) at 6–9 Carlton House Terrace SW1Y 5AG runs prize lectures and panels at 6.30pm, doors 6pm, with live subtitles. Coming up: Mark Miodownik's materials-science panel **[See Christmas Differently on 8 December](https://royalsociety.org/science-events-and-lectures/2026/12/see-christmas-differently/)**, the **David Attenborough Prize Lecture** on 21 January 2027, then the **Ferrier Prize Lecture** by Kenneth Harris on 3 February 2027.
+**Free, and open to anyone.** The [public programme](https://royalsociety.org/science-events-and-lectures/public/) at 6–9 Carlton House Terrace SW1Y 5AG runs prize lectures and panels at 6.30pm, doors 6pm, with live subtitles. Coming up: the **David Attenborough Prize Lecture** by Dame Maggie Aderin on 21 January 2027, the **Ferrier Prize Lecture** by Kenneth Harris on 3 February and the **Wilkins-Bernal-Medawar Prize Lecture** on 17 February.
 
 In-person seats are free but booked through Eventbrite, and the Society warns it issues more than it has seats, so entry is first-come. It also releases them in waves. **Watching online needs no booking at all** — it goes out on the Society's YouTube channel with a live Q&A through Slido, and the recording stays up.
 
@@ -172,13 +179,13 @@ Four Victorian pumping stations around London still put steam into their origina
 | Site | Price | Nearest station | What runs, and when |
 | --- | --- | --- | --- |
 | **[Crossness](https://crossness.org.uk/visit/)**, Thamesmead SE2 9AQ | £20.37 adult, £7.19 child 5–17 | Abbey Wood, Elizabeth line | The beam engine **Prince Consort** in the cast-iron Octagon, on Steaming Days only, 10am–3pm. Guided tours run on other dates but the engine does not turn |
-| **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/)**, Hanworth TW13 6XH | £12 adult, under-18s free | Kempton Park, 15 min | The **Sir William Prescott** triple-expansion engine, which the museum calls the largest working one in the world. Next steaming days **29–31 Dec**, 10.30am–4pm; the November weekend is cancelled. Static Sundays, March to October, are £7 |
-| **[London Museum of Water & Steam](https://waterandsteam.org.uk/whats-on-new)**, Brentford TW8 0EN | £15 adult, £5 child on Steam Ups; £12/£4 otherwise | Kew Bridge | Steam Ups on the last weekend of most months: **28–29 Nov**, **29–31 Dec**. The Waddon, the Triple, Dancer's End and the Easton and Amos run every half hour from about 11.30 |
-| **[Markfield](https://www.mbeam.org/visit)**, Tottenham N15 4RB | Free | Tottenham Hale or South Tottenham, 10 min | An 1886 engine built to lift Tottenham's sewage, in a riverside park. Open the second and fourth Sunday of most months, 10am–3.30pm. **Sat 12 Dec is the last steaming day of 2026**, engine running 12.30 and 2.30 |
+| **[Kempton](https://kemptonsteam.org/whats-on/steaming-weekends/)**, Hanworth TW13 6XH | £12 adult, under-18s free | Kempton Park, 15 min | The **Sir William Prescott** triple-expansion engine, which the museum calls the largest working one in the world. Next steaming days **29–31 Dec**, 10.30am–4pm. Static Sundays, March to October, are £7 |
+| **[London Museum of Water & Steam](https://waterandsteam.org.uk/whats-on-new)**, Brentford TW8 0EN | £15 adult, £5 child on Steam Ups; £12/£4 otherwise | Kew Bridge | Steam Ups on the last weekend of most months: **29–31 Dec**, **23–24 Jan**, **27–28 Feb**. The Waddon, the Triple, Dancer's End and the Easton and Amos run every half hour from about 11.30 |
+| **[Markfield](https://www.mbeam.org/visit)**, Tottenham N15 4RB | Free | Tottenham Hale or South Tottenham, 10 min | An 1886 engine built to lift Tottenham's sewage, in a riverside park. Open the second and fourth Sunday of most months, 10am–3.30pm; the engine runs on steaming days only |
 
 **Crossness.** The Beam Engine House is Grade I listed, with painted and gilded cast iron around an octagonal well. Carers go free, Museums Association members go free and National Art Pass holders get 50% off. A **free vintage bus runs from Abbey Wood station on Steaming Days and special events**, but not for guided tours. Group and private tours are from £22.50 a head and photography visits from £36.
 
-**Kempton** splits the day in two. Self-guided access to engine number 7 runs **10.30am to 1pm with last entry at 12.30pm**, then **guided tours every 20 minutes from 1.10pm to 3.10pm**, booked at reception when you arrive, six people at a time. Both involve steep stairs and carry a **minimum height of 1.4m** because of the historic railings. The [museum is closed from 20 October to 23 November 2026](https://kemptonsteam.org/visit-us/prices-opening-times/). Every public transport route ends in a walk of about 15 minutes: South Western Railway to Kempton Park, or bus 290 from Twickenham or Staines and the H25 from Feltham. Driving is simpler — the site is inside Greater London but outside both the Congestion Charge and the ULEZ.
+**Kempton** splits the day in two. Self-guided access to engine number 7 runs **10.30am to 1pm with last entry at 12.30pm**, then **guided tours every 20 minutes from 1.10pm to 3.10pm**, booked at reception when you arrive, six people at a time. Both involve steep stairs and carry a **minimum height of 1.4m** because of the historic railings. Every public transport route ends in a walk of about 15 minutes: South Western Railway to Kempton Park, or bus 290 from Twickenham or Staines and the H25 from Feltham. Driving is simpler — the site is inside Greater London but outside both the Congestion Charge and the ULEZ.
 
 **Kew Bridge.** The [museum](https://waterandsteam.org.uk/plan-your-visit) says it holds the world's largest collection of stationary steam engines, in the buildings of the old Kew Bridge Waterworks. On a Steam Up, two Cornish engines still standing in their original positions run to a timetable: the **Boulton & Watt from 12.15 to 12.45 and again 3.15 to 3.45**, the **Bull engine from 2.00 to 2.30**. Outside event days it opens **Thursday to Sunday, 10am to 4pm** and the engines are still. The **New Year's Steam Up on 29–31 December** adds a Routemaster shuttle to Kempton, 30 minutes each way, with both sites in steam; the bus is a heritage vehicle with no step-free access. It stands beside Kew Bridge station, 800 metres from the Elizabeth Gate of [Kew Gardens](/articles/kew-gardens-guide/) on the other side of the river.
 
@@ -215,7 +222,7 @@ Two more run below ground. **[Mail Rail](https://www.postalmuseum.org/visit-us/w
 
 **Getting there.** London Northwestern Railway runs **direct from Euston to Bletchley, typically about 50 minutes, 34 minutes on the fastest service**, with up to four trains an hour and 79 a day. The [operator's own fares](https://www.londonnorthwesternrailway.co.uk/train-times/london-euston-to-bletchley) are **Advance singles from £6.80**, an **Off-Peak Day Single at £11.60**, an **Off-Peak Day Return at £23.20** and an **Anytime Day Single at £25.50**. The first train out of Euston is 05:35 and the last is 01:39. **[Bletchley station is a five-minute walk](https://www.londonnorthwesternrailway.co.uk/attractions/trains-to-bletchley-park)**: turn right along Sherwood Drive, then left after 100 to 200 metres. Groups of three to nine get a third off off-peak fares with GroupSave.
 
-**What it costs.** [Admission](https://www.bletchleypark.org.uk/plan-a-visit/) booked online before the day is **£25.87 adult, £23.62 senior or student, £13.50 for 12- to 17-year-olds, £6.75 for 8- to 11-year-olds and free under 8** — a 10% saving on the gate prices of £28.75, £26.25, £15.00 and £7.50. **Every ticket is an annual pass**, so it covers return visits free for twelve months, events included. Open daily 9.30am to 5pm to 31 October 2026 with last admission at 3pm, then 9.30am to 4pm from 1 November with last admission at 2pm, closed 24 to 26 December.
+**What it costs.** [Admission](https://www.bletchleypark.org.uk/plan-a-visit/) booked online before the day is **£25.87 adult, £23.62 senior or student, £13.50 for 12- to 17-year-olds, £6.75 for 8- to 11-year-olds and free under 8** — a 10% saving on the gate prices of £28.75, £26.25, £15.00 and £7.50. **Every ticket is an annual pass**, so it covers return visits free for twelve months, events included. Open daily 9.30am to 4pm until 28 February 2027 with last admission at 2pm, then 9.30am to 5pm from 1 March with last admission at 3pm; closed 24 to 26 December.
 
 > 💷 **Your train ticket is worth two entries.** Bletchley Park is on the National Rail **2FOR1** list, so a rail ticket to Bletchley can get two people in for the price of one. Our [2FOR1 guide](/articles/national-rail-2for1-london-attractions/) explains why Oyster and contactless do not qualify and what you have to print.
 
