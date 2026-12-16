@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "How much are tickets to Kensington Palace?"
-    a: "From 25 November to 3 January an adult ticket (18–64) is £16.00 without the optional 10% donation (£17.60 with it), because the price includes Victoria's Countryside Christmas. From 6 January to 24 March 2027 it returns to £13.00. Children aged 5–15 and young people aged 16–17 pay half the adult price, and under-5s are free with no ticket. Senior, student and disabled concessions are 80% of the adult price."
+    a: "From 25 November to 3 January an adult ticket (18–64) is £16.00 without the optional 10% donation (£17.60 with it), because the price includes Victoria's Countryside Christmas. From 6 January to 24 March 2027 it returns to £13.00, and from 25 March, when the Queen's State Apartments reopen, it is £24.70. Children aged 5–15 and young people aged 16–17 pay half the adult price, and under-5s are free with no ticket. Senior, student and disabled concessions are 80% of the adult price."
   - q: "Is Kensington Palace open on Mondays and Tuesdays?"
     a: "No. Historic Royal Palaces' calendar shows the palace closed every Monday and Tuesday to 23 March 2027, including through the Christmas holidays, and closed on 24, 25 and 26 December. It opens Wednesday to Sunday."
   - q: "Can you go into Kensington Palace gardens for free?"
@@ -43,10 +43,10 @@ faq:
 
 Kensington Palace is the official London residence of the Prince and Princess of Wales and, in the part open to visitors, the house where Queen Victoria was born and raised. It sits inside Kensington Gardens, a ten-minute walk from either High Street Kensington or Queensway, and Historic Royal Palaces, the charity that also runs the Tower of London and Hampton Court, sells the tickets.
 
-Two things shape a visit until spring 2027. The Queen's State Apartments are shut for re-presentation until spring 2027, and the palace is closed every Monday and Tuesday. In return, adult tickets cost £16.00 until 3 January and £13.00 after that.
+Two things shape a visit until spring 2027. The Queen's State Apartments are shut for re-presentation until spring 2027, and the palace is closed every Monday and Tuesday. In return, adult tickets cost £16.00 until 3 January and £13.00 from 6 January to 24 March. From 25 March 2027 the reopened Queen's State Apartments are included and an adult ticket is £24.70.
 
 > 💡 **The Short Version:**
-> - **Price:** Adult £16.00 to 3 January (Victoria's Countryside Christmas included), then £13.00 to 24 March 2027. Children 5–15 and young people 16–17 pay half; under-5s are free. An optional 10% donation is added at checkout. Book through [Historic Royal Palaces](https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/).
+> - **Price:** Adult £16.00 to 3 January (Victoria's Countryside Christmas included), then £13.00 to 24 March 2027, and £24.70 from 25 March when the Queen's State Apartments reopen. Children 5–15 and young people 16–17 pay half; under-5s are free. An optional 10% donation is added at checkout. Book through [Historic Royal Palaces](https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/).
 > - **Open:** Wednesday to Sunday, from 10am to 4pm (noon on some Sundays), last entry 3pm. **Closed every Monday and Tuesday to 23 March 2027, and on 24, 25 and 26 December.**
 > - **Free:** The palace gardens and the Sunken Garden, with the Diana statue, need no ticket.
 > - **Time needed:** Two to three hours inside. The quietest slot is 1pm to 3pm.
@@ -59,17 +59,17 @@ Two things shape a visit until spring 2027. The Queen's State Apartments are shu
 
 Tickets are timed to 30-minute slots. You can arrive at any point inside your slot, but entry outside it isn't guaranteed. Historic Royal Palaces has a no-refunds policy; unused tickets bought on its website can be moved to another date for an amendment fee, by phone on 0333 320 6000 at least three working days before the new date. Prices below are without the optional donation.
 
-| Ticket | 18–22 Nov 2026 | 25 Nov 2026 – 3 Jan 2027 | 6 Jan – 24 Mar 2027 |
+| Ticket | 25 Nov 2026 – 3 Jan 2027 | 6 Jan – 24 Mar 2027 | 25 Mar – 7 Nov 2027 |
 | :--- | ---: | ---: | ---: |
-| **Adult (18–64)** | **£13.00** | **£16.00** | **£13.00** |
-| Child (5–15) | £6.50 | £8.00 | £6.50 |
-| Young person (16–17) | £6.50 | £8.00 | £6.50 |
-| Senior (65+), student, disabled concession | £10.40 | £12.80 | £10.40 |
+| **Adult (18–64)** | **£16.00** | **£13.00** | **£24.70** |
+| Child (5–15) | £8.00 | £6.50 | £12.40 |
+| Young person (16–17) | £8.00 | £6.50 | £12.40 |
+| Senior (65+), student, disabled concession | £12.80 | £10.40 | £20.00 |
 | Carer or companion of a disabled visitor | Free | Free | Free |
-| Groups of 15 or more, per person | £12.00 | £14.80 | £12.00 |
+| Groups of 15 or more, per person | £14.80 | £12.00 | £22.80 |
 | Under 5s | Free | Free | Free |
 
-*Prices are those listed for 18 November 2026 to 24 March 2027.*
+*Prices are those Historic Royal Palaces lists for 25 November 2026 to 7 November 2027.*
 
 Prices fell when the King's Gallery closed on 18 November. The price to 3 January includes Victoria's Countryside Christmas, and every ticket for those dates includes it. Add 10% for the optional donation. Tick the Gift Aid box and Historic Royal Palaces can claim an extra 25% of the ticket value at no cost to you.
 

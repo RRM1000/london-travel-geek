@@ -133,7 +133,7 @@ Where a site sells cheaper in advance than at the door, both are shown.
 | **Windsor Castle** | £32.00 | £16.00 | **£36.00 / £18.00 on the day** |
 | **Buckingham Palace State Rooms** | £35.00 | £17.50 | **£39.00 / £19.50 on the day** (summer 2027 prices); open 8 July to 26 September 2027; **not on the pass** |
 | **[Hampton Court Palace](/articles/hampton-court-palace-guide/)** | £30.00 | £15.00 | £33.00 / £16.50 at weekends and bank holidays; from 28 November, Winter Palace prices are £33.00 / £16.50 weekdays and £36.00 / £18.00 at weekends |
-| **[Kensington Palace](/articles/kensington-palace-guide/)** | £13.00 from 18 November | £6.50 | £14.30 / £7.20 with donation; £16.00 / £8.00 from 25 November to 3 January |
+| **[Kensington Palace](/articles/kensington-palace-guide/)** | £13.00 from 6 January | £6.50 | £14.30 / £7.20 with donation; £16.00 / £8.00 to 3 January; £24.70 / £12.40 from 25 March 2027 |
 | **The Royal Mews** | £18.00 | £9.00 | Advance price |
 | **London Eye** | from £29.00 | from £26.00 | **£39 / £35 walk-up**; dynamic pricing |
 | **[Madame Tussauds](/articles/madame-tussauds-london-guide/)** | from £27.00 | from £24.00 | **£39 / £35 walk-up**; dynamic pricing |
@@ -220,7 +220,7 @@ You have done the Tower. Now you want Kensington Palace, Greenwich and Kew. A 3-
 
 | | Adult |
 | --- | --- |
-| Kensington Palace | £16.00 (£13.00 from 6 January) |
+| Kensington Palace | £16.00 (£13.00 from 6 January, £24.70 from 25 March) |
 | Cutty Sark | £22.00 |
 | Kew Gardens | £25.00 |
 | **Gate total** | **£68.70** |
