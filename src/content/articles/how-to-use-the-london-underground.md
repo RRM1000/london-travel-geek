@@ -101,6 +101,23 @@ If your route requires changing lines (e.g., from the Victoria line to the Distr
 
 **The exception is a pink card reader.** At some stations where the Tube, Overground and Elizabeth line meet, including Stratford, Highbury & Islington, Whitechapel, Canada Water and Willesden Junction, pink readers stand on or between the platforms. Tap one as you change only if your journey stays out of Zone 1, for example Overground to Stratford and then Elizabeth line out to Romford. Skip it and you're charged the higher fare through Zone 1. The [fares guide](/articles/london-public-transport-costs-and-fares/#what-are-the-pink-card-readers) explains them.
 
+**Some changes mean walking along the street between two stations.** TfL calls these out-of-station interchanges. Touch out at the first station and touch in at the second within the time allowed, and it's charged as one journey, not two. Common ones for visitors, with TfL's time limit in minutes:
+
+| Change | Minutes |
+| --- | ---: |
+| Aldgate ↔ Aldgate East | 10 |
+| Southwark ↔ Waterloo East | 10 |
+| Tower Hill ↔ Tower Gateway (DLR) | 15 |
+| Bond Street ↔ Oxford Circus | 20 |
+| Euston Square ↔ Euston | 20 |
+| Camden Town ↔ Camden Road (Overground) | 20 |
+| Hammersmith (District and Piccadilly) ↔ Hammersmith (Circle and Hammersmith & City) | 20 |
+| Shepherd's Bush (Central) ↔ Shepherd's Bush (Overground) | 20 |
+| Wood Lane ↔ White City | 20 |
+| West Hampstead: Tube ↔ Overground ↔ Thameslink | 20 |
+
+Changing from the Tube to a mainline station such as Victoria, Waterloo, London Bridge or King's Cross, you get 40 minutes in that direction. [TfL's list](https://tfl.gov.uk/corporate/publications-and-reports/out-of-station-interchanges) has every one.
+
 ### Step 6: Touch out at your final station
 Touch the exact same card or device to the yellow reader at your exit station barrier to complete your journey and calculate your fare. Touch out even when the gates are open, on the yellow reader beside them.
 
