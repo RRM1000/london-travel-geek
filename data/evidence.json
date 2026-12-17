@@ -41575,8 +41575,8 @@
       "fish-and-chips",
       "general"
     ],
-    "sourceCount": 9,
-    "tierSpread": "B4 C3 D2",
+    "sourceCount": 10,
+    "tierSpread": "B5 C3 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -41587,8 +41587,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 7,
-        "tierSpread": "B3 C3 D1",
+        "sourceCount": 8,
+        "tierSpread": "B4 C3 D1",
         "tierCount": 3,
         "hasAward": false
       },
@@ -41619,6 +41619,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+        "quote": "Rated 7.0; opened 1958; booths and red formica tables"
       },
       {
         "tier": "C",
@@ -46205,8 +46211,8 @@
       "general",
       "seafood"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B3 C2 D2",
+    "sourceCount": 8,
+    "tierSpread": "B4 C2 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -46217,8 +46223,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 5,
-        "tierSpread": "B2 C2 D1",
+        "sourceCount": 6,
+        "tierSpread": "B3 C2 D1",
         "tierCount": 3,
         "hasAward": false
       },
@@ -46245,6 +46251,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+        "quote": "Rated 7.5; opened 1964"
       },
       {
         "tier": "B",
@@ -46327,8 +46339,8 @@
       "fish-and-chips",
       "general"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B2 C1 D3",
+    "sourceCount": 8,
+    "tierSpread": "B4 C1 D3",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -46339,8 +46351,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 5,
-        "tierSpread": "B2 C1 D2",
+        "sourceCount": 7,
+        "tierSpread": "B4 C1 D2",
         "tierCount": 3,
         "hasAward": false
       },
@@ -46361,6 +46373,18 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/blog/the-best-fish-and-chips-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "'The OG'; regular cod and chips £23; opened 1871"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+        "quote": "Rated 7.3; opened 1871; 'actually worth your time'"
       },
       {
         "tier": "C",
@@ -46391,8 +46415,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
+    "sourceCount": 5,
+    "tierSpread": "B3 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -46403,8 +46427,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 4,
-        "tierSpread": "B2 C2",
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
         "tierCount": 2,
         "hasAward": false
       }
@@ -46419,6 +46443,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "131 Half Moon Lane; cod and small chips £15.70"
       },
       {
         "tier": "C",
@@ -46438,8 +46468,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B2 C3",
+    "sourceCount": 6,
+    "tierSpread": "B3 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -46450,8 +46480,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 5,
-        "tierSpread": "B2 C3",
+        "sourceCount": 6,
+        "tierSpread": "B3 C3",
         "tierCount": 2,
         "hasAward": false
       }
@@ -46466,6 +46496,12 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/blog/the-best-fish-and-chips-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "Three branches; cod and chips £18.50"
       },
       {
         "tier": "C",
@@ -46576,8 +46612,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B3 C3 D1",
+    "sourceCount": 9,
+    "tierSpread": "B5 C3 D1",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -46588,8 +46624,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 7,
-        "tierSpread": "B3 C3 D1",
+        "sourceCount": 9,
+        "tierSpread": "B5 C3 D1",
         "tierCount": 3,
         "hasAward": false
       }
@@ -46609,6 +46645,18 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "'Olde world charm'; fish dinner (cod) £17.95"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+        "quote": "Rated 7.8; opened 1914; BYOB"
       },
       {
         "tier": "C",
@@ -46683,8 +46731,8 @@
       "general",
       "seafood"
     ],
-    "sourceCount": 7,
-    "tierSpread": "A1 B3 D3",
+    "sourceCount": 8,
+    "tierSpread": "A1 B4 D3",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -46701,8 +46749,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 2,
-        "tierSpread": "B1 D1",
+        "sourceCount": 3,
+        "tierSpread": "B2 D1",
         "tierCount": 2,
         "hasAward": false
       },
@@ -46738,6 +46786,12 @@
       },
       {
         "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "'A fancy feast'; hake or haddock and chips £27.25"
+      },
+      {
+        "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/seafood-restaurants-in-london"
       },
@@ -46767,8 +46821,8 @@
       "general",
       "hotels-camden"
     ],
-    "sourceCount": 12,
-    "tierSpread": "B4 C4 D4",
+    "sourceCount": 13,
+    "tierSpread": "B5 C4 D4",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -46785,8 +46839,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 8,
-        "tierSpread": "B3 C2 D3",
+        "sourceCount": 9,
+        "tierSpread": "B4 C2 D3",
         "tierCount": 3,
         "hasAward": false
       },
@@ -46824,6 +46878,12 @@
         "source": "Country & Town House",
         "url": "https://www.countryandtownhouse.com/food-and-drink/child-friendly-restaurants-all-the-family-will-enjoy-in-london/",
         "quote": "Spitalfields, Soho, Camden; kids' cod bites, sausage and chips"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "6-8 Hanbury Street; regular cod and chips £21.99"
       },
       {
         "tier": "C",
@@ -46873,8 +46933,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C1 D1",
+    "sourceCount": 6,
+    "tierSpread": "B4 C1 D1",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -46885,8 +46945,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 4,
-        "tierSpread": "B2 C1 D1",
+        "sourceCount": 6,
+        "tierSpread": "B4 C1 D1",
         "tierCount": 3,
         "hasAward": false
       }
@@ -46901,6 +46961,18 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/blog/the-best-fish-and-chips-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "38 Muswell Hill Broadway; cod and chips £16.50"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+        "quote": "Rated 8.0; opened 1968; tables laid with fish knives, chips served family-style"
       },
       {
         "tier": "C",
@@ -46920,8 +46992,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B2 C3",
+    "sourceCount": 6,
+    "tierSpread": "B3 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -46932,8 +47004,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 5,
-        "tierSpread": "B2 C3",
+        "sourceCount": 6,
+        "tierSpread": "B3 C3",
         "tierCount": 2,
         "hasAward": false
       }
@@ -46948,6 +47020,12 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/blog/the-best-fish-and-chips-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "38 Poland Street; small cod and chips £19.95"
       },
       {
         "tier": "C",
@@ -47004,9 +47082,9 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 4,
-    "tierSpread": "A1 C3",
-    "tierCount": 2,
+    "sourceCount": 6,
+    "tierSpread": "A1 B2 C3",
+    "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "british": {
@@ -47016,9 +47094,9 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 4,
-        "tierSpread": "A1 C3",
-        "tierCount": 2,
+        "sourceCount": 6,
+        "tierSpread": "A1 B2 C3",
+        "tierCount": 3,
         "hasAward": true
       }
     },
@@ -47028,6 +47106,18 @@
         "source": "National Fish and Chip Awards",
         "url": "https://thefishandchipawards.com/",
         "quote": "One of the TEN UK finalists for Takeaway of the Year 2026, and the only London shop in that top ten - announced by the National Federation of Fish Friers on 13 November 2025. Trading on Brockley Road since 2011, on the site of a former Chinese takeaway. Cod is MSC-certified."
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "317 Brockley Road; regular cod and chips £15.55"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Travel",
+        "url": "https://www.bbc.com/travel/article/20261106-where-to-get-the-best-fish-and-chips-in-london",
+        "quote": "Best for a variety of fresh, local fish; family-owned since 2011; calamari with sweet chilli and ginger dip"
       },
       {
         "tier": "C",
@@ -47172,9 +47262,9 @@
       "fish-and-chips",
       "general"
     ],
-    "sourceCount": 4,
-    "tierSpread": "C2 D2",
-    "tierCount": 2,
+    "sourceCount": 5,
+    "tierSpread": "B1 C2 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
@@ -47184,9 +47274,9 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 3,
-        "tierSpread": "C2 D1",
-        "tierCount": 2,
+        "sourceCount": 4,
+        "tierSpread": "B1 C2 D1",
+        "tierCount": 3,
         "hasAward": false
       },
       "general": {
@@ -47197,6 +47287,12 @@
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "62 Greenwich High Road; standard cod £15.50"
+      },
       {
         "tier": "C",
         "source": "British Food Crew",
@@ -47276,8 +47372,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
+    "sourceCount": 5,
+    "tierSpread": "B3 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -47288,8 +47384,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 4,
-        "tierSpread": "B2 C2",
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
         "tierCount": 2,
         "hasAward": false
       }
@@ -47304,6 +47400,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "95 Haverstock Hill; cod and chips £13.95"
       },
       {
         "tier": "C",
@@ -47461,8 +47563,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -47473,8 +47575,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -47484,6 +47586,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "17 Chestnut Grove, Balham SW12 8JA; cod and chips £18.40"
       },
       {
         "tier": "C",
@@ -47498,8 +47606,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
@@ -47510,8 +47618,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -47521,6 +47629,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Travel",
+        "url": "https://www.bbc.com/travel/article/20261106-where-to-get-the-best-fish-and-chips-in-london",
+        "quote": "Best for homemade sides and giant portions; Tower Bridge Road; fish from Peterhead"
       }
     ]
   },
@@ -47562,8 +47676,8 @@
       "british",
       "fish-and-chips"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B1 D2",
+    "sourceCount": 4,
+    "tierSpread": "B2 D2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -47574,8 +47688,8 @@
         "hasAward": false
       },
       "fish-and-chips": {
-        "sourceCount": 3,
-        "tierSpread": "B1 D2",
+        "sourceCount": 4,
+        "tierSpread": "B2 D2",
         "tierCount": 2,
         "hasAward": false
       }
@@ -47585,6 +47699,12 @@
         "tier": "B",
         "source": "Absolutely",
         "url": "https://absolutelymagazines.com/londons-best-fish-chips/"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Travel",
+        "url": "https://www.bbc.com/travel/article/20261106-where-to-get-the-best-fish-and-chips-in-london",
+        "quote": "Best retro shop; under the railway bridge on Waterloo Road, dates to 1964; dining area"
       },
       {
         "tier": "D",
@@ -71012,8 +71132,8 @@
       "chains",
       "pizza"
     ],
-    "sourceCount": 2,
-    "tierSpread": "A1 B1",
+    "sourceCount": 4,
+    "tierSpread": "A1 B3",
     "tierCount": 2,
     "hasAward": true,
     "byTopic": {
@@ -71024,8 +71144,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "A1 B1",
+        "sourceCount": 4,
+        "tierSpread": "A1 B3",
         "tierCount": 2,
         "hasAward": true
       }
@@ -71042,6 +71162,18 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-chain-restaurants-ranked",
         "quote": "#9 of 20"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "Unit 1, 3 Pancras Square N1C"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Listed as 'Fatto Pizza & Beer', Unit 1, 3 Pancras Square, website fattoamanopizza.com"
       }
     ]
   },
@@ -71438,8 +71570,8 @@
       "family-restaurants",
       "pizza"
     ],
-    "sourceCount": 6,
-    "tierSpread": "A1 B3 C2",
+    "sourceCount": 9,
+    "tierSpread": "A1 B5 C3",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -71456,8 +71588,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 6,
-        "tierSpread": "A1 B3 C2",
+        "sourceCount": 9,
+        "tierSpread": "A1 B5 C3",
         "tierCount": 3,
         "hasAward": true
       }
@@ -71486,6 +71618,16 @@
         "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
+      },
+      {
         "tier": "C",
         "source": "Mayfair Foodie",
         "url": "https://mayfairfoodie.com/best-pizzas-in-london/"
@@ -71494,6 +71636,12 @@
         "tier": "C",
         "source": "The Hungry Soles",
         "url": "https://www.thehungrysoles.com/blog/best-pizza-london"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "4.5/5, Queen's Park branch"
       }
     ]
   },
@@ -72693,8 +72841,8 @@
       "cheap-eats",
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
@@ -72705,8 +72853,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -72716,6 +72864,12 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-cheap-eats-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Listed as D4100: Bloomsbury, Telegraph Hill and Nunhead"
       }
     ]
   },
@@ -90443,11 +90597,12 @@
     "name": "CRATE Brewery",
     "topics": [
       "craft-beer-pubs",
+      "pizza",
       "pub-gardens",
       "rooftop"
     ],
-    "sourceCount": 11,
-    "tierSpread": "B3 C7 D1",
+    "sourceCount": 12,
+    "tierSpread": "B4 C7 D1",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -90455,6 +90610,12 @@
         "sourceCount": 3,
         "tierSpread": "C2 D1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
         "hasAward": false
       },
       "pub-gardens": {
@@ -90471,6 +90632,11 @@
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
+      },
       {
         "tier": "B",
         "source": "Time Out",
@@ -101919,10 +102085,11 @@
     "name": "Voodoo Ray's",
     "topics": [
       "dinner-and-a-show",
-      "late-night"
+      "late-night",
+      "pizza"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
+    "sourceCount": 6,
+    "tierSpread": "B4 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -101937,6 +102104,12 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "pizza": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -101949,6 +102122,16 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/the-best-late-night-restaurants-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -105246,8 +105429,8 @@
       "pizza",
       "vegan"
     ],
-    "sourceCount": 5,
-    "tierSpread": "A1 B1 C3",
+    "sourceCount": 6,
+    "tierSpread": "A1 B2 C3",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -105258,9 +105441,9 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "A1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "A1 B1",
+        "tierCount": 2,
         "hasAward": true
       },
       "vegan": {
@@ -105282,6 +105465,11 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/the-best-child-friendly-restaurants-in-london",
         "quote": "Camden vegan pizza; under-10s get free mini 8-inch pizza with each paying adult"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -109658,8 +109846,8 @@
       "general",
       "pizza"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B1 C1 D3",
+    "sourceCount": 8,
+    "tierSpread": "B3 C2 D3",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -109676,9 +109864,9 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 4,
-        "tierSpread": "B1 D3",
-        "tierCount": 2,
+        "sourceCount": 7,
+        "tierSpread": "B3 C1 D3",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -109689,9 +109877,24 @@
         "url": "https://www.countryandtownhouse.com/food-and-drink/best-pizza-restaurants-london/"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
+      },
+      {
         "tier": "C",
         "source": "Globetotting",
         "url": "https://globetotting.com/child-friendly-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The Hungry Soles",
+        "url": "https://www.thehungrysoles.com/blog/best-pizza-london"
       },
       {
         "tier": "D",
@@ -110752,8 +110955,8 @@
       "general",
       "pizza"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B1 D2",
+    "sourceCount": 4,
+    "tierSpread": "B2 D2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -110770,9 +110973,9 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "D2",
-        "tierCount": 1,
+        "sourceCount": 3,
+        "tierSpread": "B1 D2",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -110781,6 +110984,11 @@
         "tier": "B",
         "source": "Mumsnet",
         "url": "https://www.mumsnet.com/talk/_chat/4473987-London-Where-to-eat-with-kids"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
       },
       {
         "tier": "D",
@@ -112433,19 +112641,25 @@
     "topics": [
       "fish-and-chips"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "fish-and-chips": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+        "quote": "Rated 5.8; 131 Deans Lane, Edgware HA8; a chippy on the site since 1946"
+      },
       {
         "tier": "C",
         "source": "James Dimitri",
@@ -112781,6 +112995,84 @@
         "tier": "D",
         "source": "Tom the Taxi Driver",
         "url": "https://www.youtube.com/@TomtheTaxiDriver"
+      }
+    ]
+  },
+  "mrfish": {
+    "name": "Mr Fish",
+    "topics": [
+      "fish-and-chips"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "fish-and-chips": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "51 Salusbury Road, Queen's Park NW6; medium cod and chips £16.45"
+      }
+    ]
+  },
+  "queensheadhammersmith": {
+    "name": "The Queen's Head Hammersmith",
+    "topics": [
+      "fish-and-chips"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "fish-and-chips": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "Pub, 13 Brook Green W6; haddock and chips £19.95"
+      }
+    ]
+  },
+  "gigs": {
+    "name": "Gigs",
+    "topics": [
+      "fish-and-chips"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "fish-and-chips": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+        "quote": "12 Tottenham Street, Fitzrovia, frying since 1958; cod and chips £19.90"
       }
     ]
   },
@@ -124802,8 +125094,8 @@
       "general",
       "pizza"
     ],
-    "sourceCount": 12,
-    "tierSpread": "B3 C3 D6",
+    "sourceCount": 14,
+    "tierSpread": "B4 C4 D6",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -124820,8 +125112,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 11,
-        "tierSpread": "B3 C2 D6",
+        "sourceCount": 13,
+        "tierSpread": "B4 C3 D6",
         "tierCount": 3,
         "hasAward": false
       }
@@ -124845,6 +125137,12 @@
         "quote": "#15 of 21 - listed as Crisp Pizza - Mayfair"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "What to order: the tie-dye pie. Address given as 25 Crisp Road W6, text describes the Marlborough move"
+      },
+      {
         "tier": "C",
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/london-s-best-gastropubs"
@@ -124858,6 +125156,12 @@
         "tier": "C",
         "source": "The Hungry Soles",
         "url": "https://www.thehungrysoles.com/blog/best-pizza-london"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "5/5, best halal pepperoni (the Vecna)"
       },
       {
         "tier": "D",
@@ -134815,8 +135119,8 @@
       "general",
       "pizza"
     ],
-    "sourceCount": 6,
-    "tierSpread": "A1 B1 C1 D3",
+    "sourceCount": 9,
+    "tierSpread": "A1 B3 C2 D3",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -134827,8 +135131,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 6,
-        "tierSpread": "A1 B1 C1 D3",
+        "sourceCount": 9,
+        "tierSpread": "A1 B3 C2 D3",
         "tierCount": 4,
         "hasAward": true
       }
@@ -134847,9 +135151,25 @@
         "quote": "#16 of 21 - Chiswick and Richmond"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
+      },
+      {
         "tier": "C",
         "source": "Mayfair Foodie",
         "url": "https://mayfairfoodie.com/best-pizzas-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "5/5, Richmond branch; 'the crown currently belongs to Napoli On The Road'"
       },
       {
         "tier": "D",
@@ -134986,8 +135306,8 @@
       "italian",
       "pizza"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 D2",
+    "sourceCount": 5,
+    "tierSpread": "B3 D2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -135004,9 +135324,9 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "D1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -135020,6 +135340,12 @@
         "tier": "B",
         "source": "LuxLife",
         "url": "https://luxlifelondon.com/best-italian-restaurants-london/"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Listed as Cecconi's Pizza Bar"
       },
       {
         "tier": "D",
@@ -135134,8 +135460,8 @@
       "general",
       "pizza"
     ],
-    "sourceCount": 9,
-    "tierSpread": "B3 C2 D4",
+    "sourceCount": 11,
+    "tierSpread": "B5 C2 D4",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -135146,8 +135472,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 9,
-        "tierSpread": "B3 C2 D4",
+        "sourceCount": 11,
+        "tierSpread": "B5 C2 D4",
         "tierCount": 3,
         "hasAward": false
       }
@@ -135169,6 +135495,16 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#6 of 21 - Marylebone"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -202348,14 +202684,21 @@
   "lardo": {
     "name": "Lardo",
     "topics": [
-      "italian"
+      "italian",
+      "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "italian": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pizza": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -202367,6 +202710,11 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-italian-restaurants"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
       }
     ]
   },
@@ -204023,8 +204371,8 @@
       "italian",
       "pizza"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
+    "sourceCount": 5,
+    "tierSpread": "B4 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -204035,8 +204383,8 @@
         "hasAward": false
       },
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
+        "sourceCount": 4,
+        "tierSpread": "B3 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -204051,6 +204399,16 @@
         "tier": "B",
         "source": "Country & Town House",
         "url": "https://www.countryandtownhouse.com/food-and-drink/best-pizza-restaurants-london/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -238050,14 +238408,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 5,
-    "tierSpread": "A2 B1 C2",
+    "sourceCount": 6,
+    "tierSpread": "A2 B2 C2",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "pizza": {
-        "sourceCount": 5,
-        "tierSpread": "A2 B1 C2",
+        "sourceCount": 6,
+        "tierSpread": "A2 B2 C2",
         "tierCount": 3,
         "hasAward": true
       }
@@ -238081,6 +238439,11 @@
         "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
         "tier": "C",
         "source": "Mayfair Foodie",
         "url": "https://mayfairfoodie.com/best-pizzas-in-london/"
@@ -238097,19 +238460,24 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C1 D1",
-    "tierCount": 2,
+    "sourceCount": 3,
+    "tierSpread": "B1 C1 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "C1 D1",
-        "tierCount": 2,
+        "sourceCount": 3,
+        "tierSpread": "B1 C1 D1",
+        "tierCount": 3,
         "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
       {
         "tier": "C",
         "source": "Mayfair Foodie",
@@ -238153,14 +238521,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
+    "sourceCount": 5,
+    "tierSpread": "B4 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 3,
-        "tierSpread": "B2 C1",
+        "sourceCount": 5,
+        "tierSpread": "B4 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -238176,6 +238544,16 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#13 of 21 - Kentish Town"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -238214,14 +238592,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C1 D1",
+    "sourceCount": 6,
+    "tierSpread": "B4 C1 D1",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 4,
-        "tierSpread": "B2 C1 D1",
+        "sourceCount": 6,
+        "tierSpread": "B4 C1 D1",
         "tierCount": 3,
         "hasAward": false
       }
@@ -238238,6 +238616,16 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#4 of 21. New York-style with a university education"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -238345,14 +238733,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 5,
-    "tierSpread": "A1 B1 C1 D2",
+    "sourceCount": 7,
+    "tierSpread": "A1 B3 C1 D2",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "pizza": {
-        "sourceCount": 5,
-        "tierSpread": "A1 B1 C1 D2",
+        "sourceCount": 7,
+        "tierSpread": "A1 B3 C1 D2",
         "tierCount": 4,
         "hasAward": true
       }
@@ -238369,6 +238757,18 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#5 of 21. Chewy New York/Neapolitan hybrid - Victoria Park"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "126-128 Lauriston Road E9; what to order: Honey Pie"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Listed as Ace Pizza at Pembury Tavern, 90 Amhurst Road"
       },
       {
         "tier": "C",
@@ -238392,14 +238792,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B2 C2 D2",
+    "sourceCount": 7,
+    "tierSpread": "B3 C2 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 6,
-        "tierSpread": "B2 C2 D2",
+        "sourceCount": 7,
+        "tierSpread": "B3 C2 D2",
         "tierCount": 3,
         "hasAward": false
       }
@@ -238416,6 +238816,12 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#2 of 21. Crispy New York-style with London sass"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Old Nun's Head, Nunhead, plus The Spurstowe Arms; Margherita £12"
       },
       {
         "tier": "C",
@@ -238531,14 +238937,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 6,
-    "tierSpread": "A2 B2 C1 D1",
+    "sourceCount": 9,
+    "tierSpread": "A2 B4 C2 D1",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "pizza": {
-        "sourceCount": 6,
-        "tierSpread": "A2 B2 C1 D1",
+        "sourceCount": 9,
+        "tierSpread": "A2 B4 C2 D1",
         "tierCount": 4,
         "hasAward": true
       }
@@ -238568,9 +238974,25 @@
         "quote": "#7 of 21 - listed as Rudy's - Shoreditch"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
+      },
+      {
         "tier": "C",
         "source": "Mayfair Foodie",
         "url": "https://mayfairfoodie.com/best-pizzas-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "4/5, best Margherita"
       },
       {
         "tier": "D",
@@ -238585,14 +239007,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 4,
+    "tierSpread": "B3 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
+        "sourceCount": 4,
+        "tierSpread": "B3 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -238603,6 +239025,16 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#20 of 21"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -238647,15 +239079,15 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 2,
-    "tierSpread": "A1 D1",
-    "tierCount": 2,
+    "sourceCount": 3,
+    "tierSpread": "A1 B1 D1",
+    "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "A1 D1",
-        "tierCount": 2,
+        "sourceCount": 3,
+        "tierSpread": "A1 B1 D1",
+        "tierCount": 3,
         "hasAward": true
       }
     },
@@ -238665,6 +239097,11 @@
         "source": "National Pizza Awards",
         "url": "https://nationalpizzaawards.co.uk/the-uks-best-pizza",
         "quote": "2026 finalist with the Carbo"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
       },
       {
         "tier": "D",
@@ -238761,14 +239198,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 4,
-    "tierSpread": "A1 B2 D1",
+    "sourceCount": 5,
+    "tierSpread": "A1 B3 D1",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "pizza": {
-        "sourceCount": 4,
-        "tierSpread": "A1 B2 D1",
+        "sourceCount": 5,
+        "tierSpread": "A1 B3 D1",
         "tierCount": 3,
         "hasAward": true
       }
@@ -238787,8 +239224,13 @@
       },
       {
         "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london"
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "D",
@@ -238880,14 +239322,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B2 C1 D4",
+    "sourceCount": 8,
+    "tierSpread": "B2 C2 D4",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 7,
-        "tierSpread": "B2 C1 D4",
+        "sourceCount": 8,
+        "tierSpread": "B2 C2 D4",
         "tierCount": 3,
         "hasAward": false
       }
@@ -238909,6 +239351,12 @@
         "source": "One Bite Pizza Reviews (Barstool)",
         "url": "https://onebite.app/",
         "quote": "Dave Portnoy review; credited elsewhere as calling it the best New York-style slice outside New York"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "4.5/5, best by the slice"
       },
       {
         "tier": "D",
@@ -238988,14 +239436,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -239005,6 +239453,11 @@
         "tier": "B",
         "source": "Country & Town House",
         "url": "https://www.countryandtownhouse.com/food-and-drink/best-pizza-restaurants-london/"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       }
     ]
   },
@@ -239038,14 +239491,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -239055,6 +239508,11 @@
         "tier": "B",
         "source": "Country & Town House",
         "url": "https://www.countryandtownhouse.com/food-and-drink/best-pizza-restaurants-london/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
       }
     ]
   },
@@ -239063,14 +239521,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B3 D3",
+    "sourceCount": 7,
+    "tierSpread": "B4 D3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 6,
-        "tierSpread": "B3 D3",
+        "sourceCount": 7,
+        "tierSpread": "B4 D3",
         "tierCount": 2,
         "hasAward": false
       }
@@ -239092,6 +239550,12 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Margherita £5 a slice; counter with a handful of stools"
       },
       {
         "tier": "D",
@@ -239164,19 +239628,24 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "D1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "D1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
       {
         "tier": "D",
         "source": "Instagram (creator posts)",
@@ -239340,14 +239809,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 4,
+    "tierSpread": "B3 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
+        "sourceCount": 4,
+        "tierSpread": "B3 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -239357,6 +239826,16 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london"
       },
       {
         "tier": "C",
@@ -239392,81 +239871,6 @@
   },
   "pizzanerds": {
     "name": "Pizza Nerds",
-    "topics": [
-      "pizza"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "The Hungry Soles",
-        "url": "https://www.thehungrysoles.com/blog/best-pizza-london"
-      }
-    ]
-  },
-  "placesonourlisttovisit": {
-    "name": "Places on our list to visit",
-    "topics": [
-      "pizza"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "The Hungry Soles",
-        "url": "https://www.thehungrysoles.com/blog/best-pizza-london"
-      }
-    ]
-  },
-  "placesthatdontmakeitontoourlist": {
-    "name": "Places that don’t make it onto our list",
-    "topics": [
-      "pizza"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "The Hungry Soles",
-        "url": "https://www.thehungrysoles.com/blog/best-pizza-london"
-      }
-    ]
-  },
-  "surfingasabeginnerinpuertoescondido": {
-    "name": "Surfing as a beginner in Puerto Escondido",
     "topics": [
       "pizza"
     ],
@@ -239531,15 +239935,15 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 D1",
-    "tierCount": 2,
+    "sourceCount": 4,
+    "tierSpread": "B2 C1 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 3,
-        "tierSpread": "B2 D1",
-        "tierCount": 2,
+        "sourceCount": 4,
+        "tierSpread": "B2 C1 D1",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -239555,6 +239959,12 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "Named in Time Out's east London pizza crawl video - not the ranked 21"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "4.5/5, best New York-style"
       },
       {
         "tier": "D",
@@ -239625,14 +240035,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 D1",
+    "sourceCount": 4,
+    "tierSpread": "B3 D1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 3,
-        "tierSpread": "B2 D1",
+        "sourceCount": 4,
+        "tierSpread": "B3 D1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -239650,9 +240060,40 @@
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza"
       },
       {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
+      },
+      {
         "tier": "D",
         "source": "@eat.snack.repeat (TikTok)",
         "url": "https://www.tiktok.com/@eat.snack.repeat"
+      }
+    ]
+  },
+  "ozzysapizza": {
+    "name": "Ozzy's Apizza",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london",
+        "quote": "New Haven-style apizza inside a pub at 160 Seven Sisters Road, N7; added to the guide by 4 Dec 2026"
       }
     ]
   },
@@ -239662,15 +240103,15 @@
       "pizza",
       "vegan"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B1 D2",
-    "tierCount": 2,
+    "sourceCount": 4,
+    "tierSpread": "B1 C1 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 3,
-        "tierSpread": "B1 D2",
-        "tierCount": 2,
+        "sourceCount": 4,
+        "tierSpread": "B1 C1 D2",
+        "tierCount": 3,
         "hasAward": false
       },
       "vegan": {
@@ -239685,6 +240126,12 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "5/5, best Detroit-style"
       },
       {
         "tier": "D",
@@ -239705,14 +240152,14 @@
       "pizza",
       "wine-bars"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B3 D3",
+    "sourceCount": 8,
+    "tierSpread": "B5 D3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 5,
-        "tierSpread": "B2 D3",
+        "sourceCount": 7,
+        "tierSpread": "B4 D3",
         "tierCount": 2,
         "hasAward": false
       },
@@ -239734,6 +240181,18 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#21 of 21. Detroit-style - Notting Hill"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "Listed as Ria's Soho, 29 Foubert's Place"
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "Soho branch, Margherita £5.50 a slice"
       },
       {
         "tier": "B",
@@ -239788,14 +240247,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -239805,6 +240264,11 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london"
       }
     ]
   },
@@ -239888,19 +240352,25 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "D1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "C1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "D1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "3.5/5, Notting Hill"
+      },
       {
         "tier": "D",
         "source": "@rosielewis_ (TikTok)",
@@ -240047,14 +240517,14 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -240064,6 +240534,12 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "419 Bethnal Green Road"
       }
     ]
   },
@@ -240098,15 +240574,15 @@
     "topics": [
       "pizza"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B1 D3",
-    "tierCount": 2,
+    "sourceCount": 5,
+    "tierSpread": "B1 C1 D3",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "pizza": {
-        "sourceCount": 4,
-        "tierSpread": "B1 D3",
-        "tierCount": 2,
+        "sourceCount": 5,
+        "tierSpread": "B1 C1 D3",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -240116,6 +240592,12 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-pizza",
         "quote": "#19 of 21. Chicago deep dish"
+      },
+      {
+        "tier": "C",
+        "source": "Wrap Your Lips Around This",
+        "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+        "quote": "4.5/5, best Chicago deep dish"
       },
       {
         "tier": "D",
@@ -240806,6 +241288,188 @@
         "tier": "D",
         "source": "JOLLY (YouTube)",
         "url": "https://www.youtube.com/@jolly"
+      }
+    ]
+  },
+  "elephant": {
+    "name": "Elephant",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "43 Lower Clapton Road E5; what to order: Diavola"
+      }
+    ]
+  },
+  "collective": {
+    "name": "Collective",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "Kennington Park, 4 St Agnes Place SE11"
+      }
+    ]
+  },
+  "birdsnest": {
+    "name": "The Birds Nest",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+        "quote": "International House, 6 Canterbury Crescent, Brixton SW9; rooftop terrace"
+      }
+    ]
+  },
+  "madeofdough": {
+    "name": "Made of Dough",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "182 Bellenden Road, Peckham; 60-hour ferment"
+      }
+    ]
+  },
+  "littlenapoli": {
+    "name": "Little Napoli",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "428 Uxbridge Road, Shepherd's Bush"
+      }
+    ]
+  },
+  "vicolidinapoli": {
+    "name": "Vicoli di Napoli",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "125 Stoke Newington Church Street"
+      }
+    ]
+  },
+  "unlock": {
+    "name": "Unlock",
+    "topics": [
+      "pizza"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+        "quote": "1 Monkwood Way E3"
       }
     ]
   },

@@ -281,10 +281,10 @@
         "Franco Manca",
         "Pizza Pilgrims",
         "Yard Sale Pizza",
-        "Places on our list to visit",
-        "Places that don’t make it onto our list",
-        "Surfing as a beginner in Puerto Escondido"
-      ]
+        "Homeslice"
+      ],
+      "recorded": "2026-12-17",
+      "note": "17 Dec 2026: removed two section headings and a sidebar post that had been recorded as venues; added Homeslice from the live list (updated 11 Dec 2026)."
     },
     {
       "name": "The Infatuation - London's NYC-Style Pizza Power Rankings",
@@ -326,6 +326,7 @@
       "url": "https://www.theinfatuation.com/london/guides/the-best-pizza-in-london",
       "scope": "pizza",
       "names": [
+        "Ozzy's Apizza",
         "Vincenzo's",
         "Crisp Pizza at The Marlborough",
         "Alley Cats Pizza",
@@ -342,16 +343,20 @@
         "Bar D4100",
         "Spring Street Pizza",
         "L'Antica Pizzeria da Michele",
-        "Pizzeria Pappagone",
-        "Zia Lucia"
+        "Pizzeria Pappagone"
       ],
       "quotes": {
         "Crisp Pizza at The Marlborough": "Listed as Crisp Pizza at The Marlborough - Mayfair - NYC-style in a moody basement",
         "William the Fourth": "Leyton pub pizzeria - Romana crusts. MAY be Short Road Pizza's residency",
-        "Vincenzo's": "Listed as Vincenzo's Shoreditch"
+        "Vincenzo's": "Listed as Vincenzo's Shoreditch",
+        "Ozzy's Apizza": "New Haven-style apizza inside a pub at 160 Seven Sisters Road, N7; added to the guide by 4 Dec 2026"
       },
-      "recorded": "2026-08-30",
-      "_note": "UNORDERED guide - no ranks. Shares theinfatuation.com with the power ranking below."
+      "recorded": "2026-12-17",
+      "_note": "UNORDERED guide - no ranks. Shares theinfatuation.com with the power ranking below.",
+      "heldPendingCheck": {
+        "Forbici": "120 Tooley Street, SE1; Neapolitan, sister sites in Manchester and Sheffield. No operator website found, Instagram only. Not counted until confirmed."
+      },
+      "note": "Re-read 17 Dec 2026 against the page updated 4 Dec 2026: Forbici and Ozzy's Apizza added, Zia Lucia dropped."
     },
     {
       "name": "@dens_destinations",
@@ -689,6 +694,145 @@
       ],
       "recorded": "2026-08-30",
       "_note": "Channel URL only. Explicitly a follow-up to the Barstool review - not independent corroboration."
+    },
+    {
+      "name": "Condé Nast Traveller - The best pizza in London 2026: 31 tasty slices to try",
+      "url": "https://www.cntraveller.com/gallery/best-pizza-london",
+      "scope": "pizza",
+      "ranked": false,
+      "note": "Numbered 1-31 but not ranked: the numbers are gallery order. By Connor Sturges, updated 27 March 2026.",
+      "names": [
+        "Crisp Pizza at The Marlborough",
+        "Elephant",
+        "Bad Boy Pizzeria",
+        "Ace Pizza",
+        "Carmela's Pizzeria",
+        "Napoli on the Road",
+        "Collective",
+        "The Birds Nest",
+        "Yard Sale Pizza",
+        "Theo's Pizzeria",
+        "Berberè",
+        "L'Antica Pizzeria da Michele",
+        "Florencio",
+        "Alley Cats Pizza",
+        "Rudy's Pizza Napoletana",
+        "Zia Lucia",
+        "Lardo",
+        "Homeslice",
+        "Voodoo Ray's",
+        "Happy Face",
+        "Pizza Union",
+        "Pizzeria Pellone",
+        "Sodo Pizza",
+        "Santa Maria",
+        "Fatto a Mano",
+        "Flat Earth Pizzas",
+        "Pizzeria Pappagone",
+        "Ria's",
+        "Spring Street Pizza",
+        "Crust Bros"
+      ],
+      "quotes": {
+        "Crisp Pizza at The Marlborough": "What to order: the tie-dye pie. Address given as 25 Crisp Road W6, text describes the Marlborough move",
+        "Elephant": "43 Lower Clapton Road E5; what to order: Diavola",
+        "Collective": "Kennington Park, 4 St Agnes Place SE11",
+        "The Birds Nest": "International House, 6 Canterbury Crescent, Brixton SW9; rooftop terrace",
+        "Bad Boy Pizzeria": "419 Bethnal Green Road",
+        "Ace Pizza": "126-128 Lauriston Road E9; what to order: Honey Pie",
+        "Fatto a Mano": "Unit 1, 3 Pancras Square N1C",
+        "Flat Earth Pizzas": "288 Cambridge Heath Road - closed per its own site; listed in data/closed.json",
+        "Ria's": "Listed as Ria's Soho, 29 Foubert's Place"
+      },
+      "heldPendingCheck": {
+        "Doughnation": "At 3Henrietta Street, Covent Garden; links only to Instagram. Not counted until an operator page confirms it is trading."
+      },
+      "recorded": "2026-12-17"
+    },
+    {
+      "name": "BBC Good Food - 30 best pizza places in London 2026",
+      "url": "https://www.bbcgoodfood.com/travel/the-best-pizza-in-london",
+      "scope": "pizza",
+      "ranked": false,
+      "note": "Numbered 1-30 but grouped by price band (£, ££, £££), not ranked. First-person visits with a Margherita price per venue. By Emily Burg and Helen Salter, 12 April 2026.",
+      "names": [
+        "Vincenzo's",
+        "Ria's",
+        "Dough Hands",
+        "Voodoo Ray's",
+        "Ace Pizza",
+        "Yard Sale Pizza",
+        "CRATE Brewery",
+        "Bar D4100",
+        "Napoli on the Road",
+        "Berberè",
+        "Theo's Pizzeria",
+        "Rudy's Pizza Napoletana",
+        "Made of Dough",
+        "Little Napoli",
+        "Sodo Pizza",
+        "Zia Lucia",
+        "Flat Earth Pizzas",
+        "Vicoli di Napoli",
+        "Fatto a Mano",
+        "Unlock",
+        "Cecconi's",
+        "Spring Street Pizza",
+        "Farina",
+        "Florencio",
+        "Purezza",
+        "Alley Cats Pizza",
+        "Homeslice"
+      ],
+      "quotes": {
+        "Vincenzo's": "Margherita £5 a slice; counter with a handful of stools",
+        "Ria's": "Soho branch, Margherita £5.50 a slice",
+        "Dough Hands": "Old Nun's Head, Nunhead, plus The Spurstowe Arms; Margherita £12",
+        "Ace Pizza": "Listed as Ace Pizza at Pembury Tavern, 90 Amhurst Road",
+        "Bar D4100": "Listed as D4100: Bloomsbury, Telegraph Hill and Nunhead",
+        "Fatto a Mano": "Listed as 'Fatto Pizza & Beer', Unit 1, 3 Pancras Square, website fattoamanopizza.com",
+        "Cecconi's": "Listed as Cecconi's Pizza Bar",
+        "Made of Dough": "182 Bellenden Road, Peckham; 60-hour ferment",
+        "Little Napoli": "428 Uxbridge Road, Shepherd's Bush",
+        "Vicoli di Napoli": "125 Stoke Newington Church Street",
+        "Unlock": "1 Monkwood Way E3"
+      },
+      "heldPendingCheck": {
+        "Lamezia": "165 Holloway Road; operator site returned a server error on 17 Dec 2026. Not counted until confirmed.",
+        "Manifesto Pizza": "148 Northcote Road; operator site did not show a menu or address on 17 Dec 2026. Not counted until confirmed.",
+        "Doughnation": "3Henrietta Street; Instagram only. Not counted until confirmed."
+      },
+      "recorded": "2026-12-17"
+    },
+    {
+      "name": "Wrap Your Lips Around This - The Ultimate Guide to the Best Pizza in London",
+      "url": "https://wrapyourlipsaroundthis.com/best-pizza-in-london-restaurant-review/",
+      "scope": "pizza",
+      "ranked": false,
+      "note": "First-hand ratings out of 5, one \"best for\" pick per style. By Mehreen Amira, updated 6 November 2026. No gifted or invited disclosure found.",
+      "names": [
+        "Napoli on the Road",
+        "Detroit Pizza London",
+        "Crisp Pizza at The Marlborough",
+        "Lauretta's",
+        "Yard Sale Pizza",
+        "Breadstall",
+        "Slayer",
+        "Rudy's Pizza Napoletana",
+        "Japes"
+      ],
+      "quotes": {
+        "Napoli on the Road": "5/5, Richmond branch; 'the crown currently belongs to Napoli On The Road'",
+        "Detroit Pizza London": "5/5, best Detroit-style",
+        "Crisp Pizza at The Marlborough": "5/5, best halal pepperoni (the Vecna)",
+        "Lauretta's": "4.5/5, best New York-style",
+        "Yard Sale Pizza": "4.5/5, Queen's Park branch",
+        "Breadstall": "4.5/5, best by the slice",
+        "Slayer": "3.5/5, Notting Hill",
+        "Rudy's Pizza Napoletana": "4/5, best Margherita",
+        "Japes": "4.5/5, best Chicago deep dish"
+      },
+      "recorded": "2026-12-17"
     }
   ],
   "_excludedVenueOwnAccounts": [

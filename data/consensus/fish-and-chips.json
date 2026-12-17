@@ -282,6 +282,98 @@
         "The Seashell of Lisson Grove"
       ],
       "note": "Auto-generated chapter markers. 'Toss' and 'Falers' were dropped rather than guessed at."
+    },
+    {
+      "name": "Condé Nast Traveller - 15 best fish and chips in London",
+      "url": "https://www.cntraveller.com/gallery/fish-and-chips-london",
+      "scope": "fish-and-chips",
+      "ranked": false,
+      "note": "Numbered 1-15, not ranked. Prints a price per venue. By Ashleigh Arnott and Connor Sturges, updated 20 August 2026.",
+      "names": [
+        "Rock & Sole Plaice",
+        "Mr Fish",
+        "Oliver's Fish & Chips",
+        "Golden Union Fish Bar",
+        "Seventeen",
+        "Ken's Fish Bar",
+        "The Queen's Head Hammersmith",
+        "The Mayfair Chippy",
+        "Toff's",
+        "The Golden Chippy",
+        "Sutton & Sons",
+        "The Golden Hind",
+        "Gigs",
+        "Poppies Fish and Chips",
+        "Brockley's Rock"
+      ],
+      "quotes": {
+        "Rock & Sole Plaice": "'The OG'; regular cod and chips £23; opened 1871",
+        "Mr Fish": "51 Salusbury Road, Queen's Park NW6; medium cod and chips £16.45",
+        "Oliver's Fish & Chips": "95 Haverstock Hill; cod and chips £13.95",
+        "Golden Union Fish Bar": "38 Poland Street; small cod and chips £19.95",
+        "Seventeen": "17 Chestnut Grove, Balham SW12 8JA; cod and chips £18.40",
+        "Ken's Fish Bar": "131 Half Moon Lane; cod and small chips £15.70",
+        "The Queen's Head Hammersmith": "Pub, 13 Brook Green W6; haddock and chips £19.95",
+        "The Mayfair Chippy": "'A fancy feast'; hake or haddock and chips £27.25",
+        "Toff's": "38 Muswell Hill Broadway; cod and chips £16.50",
+        "The Golden Chippy": "62 Greenwich High Road; standard cod £15.50",
+        "Sutton & Sons": "Three branches; cod and chips £18.50",
+        "The Golden Hind": "'Olde world charm'; fish dinner (cod) £17.95",
+        "Gigs": "12 Tottenham Street, Fitzrovia, frying since 1958; cod and chips £19.90",
+        "Poppies Fish and Chips": "6-8 Hanbury Street; regular cod and chips £21.99",
+        "Brockley's Rock": "317 Brockley Road; regular cod and chips £15.55"
+      },
+      "recorded": "2026-12-17"
+    },
+    {
+      "name": "BBC Travel - An undercover fish and chips expert's top five 'chippies' in London",
+      "url": "https://www.bbc.com/travel/article/20261106-where-to-get-the-best-fish-and-chips-in-london",
+      "scope": "fish-and-chips",
+      "ranked": false,
+      "note": "Published 7 November 2026. Picks by Stephen Peel of The Chippy Tour, who reviews incognito; his YouTube channel is the same voice and must not be counted separately.",
+      "names": [
+        "Brockley's Rock",
+        "Fishcotheque",
+        "Joseph's Fish & Chips"
+      ],
+      "quotes": {
+        "Brockley's Rock": "Best for a variety of fresh, local fish; family-owned since 2011; calamari with sweet chilli and ginger dip",
+        "Fishcotheque": "Best retro shop; under the railway bridge on Waterloo Road, dates to 1964; dining area",
+        "Joseph's Fish & Chips": "Best for homemade sides and giant portions; Tower Bridge Road; fish from Peterhead"
+      },
+      "heldPendingCheck": {
+        "Marlow Fish Bar": "Best traditional beef-dripping chippy; Anerley, SE20, family-run since 1962. No operator website found on 17 Dec 2026. Not counted until confirmed.",
+        "Fishers": "Best for a sit-down meal; Fulham, with a garden. No operator website found on 17 Dec 2026. Not counted until confirmed."
+      },
+      "recorded": "2026-12-17"
+    },
+    {
+      "name": "The Infatuation - London's Greatest Old-School Fish & Chip Shops",
+      "url": "https://www.theinfatuation.com/london/guides/best-fish-and-chips-london",
+      "scope": "fish-and-chips",
+      "ranked": false,
+      "note": "Ordered by opening year, not ranked; the guide says these are the most charming rather than the best. Updated 22 July 2026. Fish Central (Clerkenwell) is on the page but marked temporarily closed there, so it is left out.",
+      "names": [
+        "Rock & Sole Plaice",
+        "The Golden Hind",
+        "King Neptune",
+        "The Fryer's Delight",
+        "The Seashell of Lisson Grove",
+        "Toff's"
+      ],
+      "quotes": {
+        "Rock & Sole Plaice": "Rated 7.3; opened 1871; 'actually worth your time'",
+        "The Golden Hind": "Rated 7.8; opened 1914; BYOB",
+        "King Neptune": "Rated 5.8; 131 Deans Lane, Edgware HA8; a chippy on the site since 1946",
+        "The Fryer's Delight": "Rated 7.0; opened 1958; booths and red formica tables",
+        "The Seashell of Lisson Grove": "Rated 7.5; opened 1964",
+        "Toff's": "Rated 8.0; opened 1968; tables laid with fish knives, chips served family-style"
+      },
+      "heldPendingCheck": {
+        "Marlow Fish Bar": "Rated 7.9; 57 Marlow Road, Anerley SE20 7YG; same family since 1962. No operator website found. Not counted until confirmed.",
+        "The Kingfisher": "Rated 6.6; 147 Homerton High Street E9. No operator website found. Not counted until confirmed."
+      },
+      "recorded": "2026-12-17"
     }
   ]
 }

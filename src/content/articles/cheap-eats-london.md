@@ -5,7 +5,7 @@ description: "Where to eat well in London on a budget — a £3.95 pizza in Fitz
 heroImage: "../../assets/articles/cheap-eats-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Street food counters in Camden Market, including a focaccia stall and a burrito stall"
 publishedAt: 2026-08-27
-updatedAt: 2026-12-01
+updatedAt: 2026-12-17
 lastFullCheck: 2026-12-01
 reviewBy: 2027-03-01
 sites: [london]
@@ -238,7 +238,7 @@ Handmade pasta and pinsa, a Roman-style oval pizza, cooked to order: **amatricia
 
 *Breadstall.*
 
-*£ · Berwick Street · 5 min from Piccadilly Circus · walk-in* · Cited by 7 pizza sources
+*£ · Berwick Street · 5 min from Piccadilly Circus · walk-in* · Cited by 8 pizza sources
 
 **A pizza slice shop on Berwick Street**, using a **biga pre-ferment** (a starter of flour, water and yeast) for a crisp base and a light crust.
 
@@ -448,9 +448,9 @@ A takeaway counter with no seating.
 
 ### The Fryer's Delight, Bloomsbury
 
-*£ · 6 min from Holborn · walk-in* · Cited by 7 fish and chips sources
+*£ · 6 min from Holborn · walk-in* · Cited by 8 fish and chips sources
 
-Cited by seven fish and chips sources, more than any other chippy here. It has fried in **beef dripping** since 1958.
+Cited by eight fish and chips sources, more than any other chippy here. It has fried in **beef dripping** since 1958.
 
 Fish is £9.50 and regular chips £3.10, so £12.60 together; a pie is £3.90 (menu, 1 December 2026).
 
@@ -464,7 +464,7 @@ Fish is £9.50 and regular chips £3.10, so £12.60 together; a pie is £3.90 (m
 
 *Ken’s Fish Bar.*
 
-*£ · 6 min from North Dulwich · walk-in* · Cited by 4 fish and chips sources
+*£ · 6 min from North Dulwich · walk-in* · Cited by 5 fish and chips sources
 
 **A family-run chippy between Herne Hill and Dulwich, frying since 1984.**
 

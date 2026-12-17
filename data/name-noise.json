@@ -438,7 +438,7 @@
   "outOfArea": {
     "Oyster Shack & Seafood Bar": "Waltham Abbey, Essex - inside the M25 but outside London. Named by The Infatuation's London seafood guide and by Time Out's cheap eats list.",
     "Molesey Fish Bar": "East Molesey, Surrey - named by a 'top London chippies' list and by a London video, but outside Greater London.",
-    "Marlow Fish Bar": "Marlow, Buckinghamshire - same list, same problem."
+    "Marlow Fish Bar": "WRONG REASON, KEPT FOR NOW. This is not the Buckinghamshire town: it is 57 Marlow Road, Anerley SE20 7YG, inside London (The Infatuation's old-school chippies guide and BBC Travel, Nov 2026, both place it there; BBC names it as one of two beef-dripping chippies in London). It stays filtered only until an operator page confirms it is trading - no website was found on 17 Dec 2026. Once confirmed, delete this line and move it out of heldPendingCheck in data/consensus/fish-and-chips.json, which takes it to three sources."
   },
   "editorialExclusions": {
     "Eden's Cottage": "264 Seven Sisters Road, Finsbury Park N4 2HY. Real, in London and believed still trading - named by The Infatuation, the Evening Standard, Eater and Secret London, so it scored four sources. Dropped from the fried chicken guide on 9 September 2026 as an editorial call by the site owner. NOT a closure: do not move this to data/closed.json, which would put a false record in the file the whole site trusts for what has shut."

@@ -595,6 +595,13 @@
       "detail": "Comedy club dinner package, Leicester Square. Confirmed closed by Rob, 30 November 2026.",
       "source": "Confirmed closed by Rob",
       "recorded": "2026-11-30"
+    },
+    "flat earth pizzas": {
+      "name": "Flat Earth Pizzas",
+      "closed": "2026",
+      "detail": "Vegetarian pizza restaurant at 288 Cambridge Heath Road, E2. Its own site says it has closed its doors after four years. Still named by Condé Nast Traveller and BBC Good Food's 2026 pizza lists.",
+      "source": "https://www.flatearthpizzas.com/",
+      "recorded": "2026-12-17"
     }
   },
   "uncertain": {

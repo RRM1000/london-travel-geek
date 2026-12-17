@@ -2210,6 +2210,11 @@
       "name": "BBC News",
       "note": "National broadcaster editorial coverage - treated as a masthead (professional editors and named reporters), not a judged ranking body. Registered 16 Sep 2026."
     },
+    "bbc.com": {
+      "tier": "B",
+      "name": "BBC Travel",
+      "note": "The BBC's international site (BBC Travel, BBC Culture). Same publisher as bbc.co.uk: where a topic carries both, they are one opinion. Its SpeciaList guides name an outside expert; that expert's own channel is the same voice, not a second source. Registered 17 Dec 2026."
+    },
     "newsshopper.co.uk": {
       "tier": "C",
       "name": "News Shopper",
