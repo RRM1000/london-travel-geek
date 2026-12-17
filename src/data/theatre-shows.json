@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "shows": [
   {
    "slug": "32-peak-street",
@@ -313,6 +313,21 @@
    "pressNight": null,
    "opening": "2026-03-20",
    "closing": "2027-01-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "bad-boys-of-bollywood",
+   "name": "Bad Boys of Bollywood: The Indian Dance Sensation",
+   "venue": "Peacock Theatre",
+   "venueSlug": "peacock-theatre",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-04",
+   "closing": "2027-02-20",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1652,6 +1667,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "intimacy",
+   "name": "Intimacy",
+   "venue": "Park Theatre",
+   "venueSlug": "park-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": "2027-02-03",
+   "opening": "2027-01-27",
+   "closing": "2027-02-20",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "into-the-woods-noel-coward",
    "name": "Into The Woods",
    "venue": "Noel Coward Theatre",
@@ -2778,7 +2808,7 @@
   },
   {
    "slug": "peppa-pigs-big-family-show",
-   "name": "Peppa Pigs Big Family Show",
+   "name": "Peppa Pig's Big Family Show",
    "venue": "Theatre Royal Haymarket",
    "venueSlug": "theatre-royal-haymarket",
    "location": "West End",
@@ -4082,6 +4112,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "the-tiger-who-came-to-tea",
+   "name": "The Tiger Who Came to Tea",
+   "venue": "Theatre Royal Haymarket",
+   "venueSlug": "theatre-royal-haymarket",
+   "location": "West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-08-02",
+   "closing": "2027-09-12",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "the-traitors-acts-of-betrayal",
    "name": "The Traitors - Acts of Betrayal",
    "venue": "Gillian Lynne Theatre",
@@ -4123,21 +4168,6 @@
    "pressNight": null,
    "opening": "2026-11-17",
    "closing": "2026-12-19",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "the-weddings",
-   "name": "The Wedding(s)",
-   "venue": "Park Theatre",
-   "venueSlug": "park-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2027-05-27",
-   "pressNight": "2027-06-03",
-   "opening": "2027-05-27",
-   "closing": "2027-07-03",
    "bookingFrom": null,
    "priorityFrom": null
   },
