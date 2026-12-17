@@ -3,7 +3,7 @@ title: "London Hotels With a Pool You Can Actually Use: Rooftop, Family and Spa 
 seoTitle: "London Hotels With a Pool: Rooftop, Family & Spa"
 description: "London hotels with a swimming pool: the length, indoor or rooftop, whether guests swim free, the children's hours and the adults-only limits. Plus the famous 'pools' that are only vitality pools."
 publishedAt: 2026-06-22
-updatedAt: 2026-11-15
+updatedAt: 2026-12-17
 fullCheckMonths: 12
 reviewBy: 2027-03-29
 sites: [london]
@@ -25,7 +25,7 @@ faq:
   - q: "Does Corinthia London have a swimming pool?"
     a: "Not a lap pool. Biome, Corinthia's spa, has two vitality pools and a hydrotherapy pool on its thermal floor, free to hotel guests, with family swimming from 8 to 10am and 4 to 5pm."
   - q: "Can you use a London hotel pool without staying?"
-    a: "At some. Park Plaza Westminster Bridge sells two hours of its spa, including the 15-metre pool, for £45. Corinthia's Spa Experience Pass is £175 on weekdays and £200 at weekends. The Berkeley sells no rooftop pool day pass: the pool is for hotel guests only."
+    a: "At some. Park Plaza Westminster Bridge sells two hours of its spa, including the 15-metre pool, for £59. Corinthia's Spa Experience Pass is £175 on weekdays and £200 at weekends. The Berkeley sells no rooftop pool day pass: the pool is for hotel guests only."
 ---
 
 A hotel that lists a pool can mean a 25-metre lane under Knightsbridge, a warm vitality pool you float in, or a rooftop that closes for the winter. Each entry below gives the length, whether hotel guests swim free, and when children are allowed in.
@@ -54,7 +54,7 @@ A hotel that lists a pool can mean a 25-metre lane under Knightsbridge, a warm v
 | **The Langham** | Marylebone | 16m, in a bank vault | 8am–noon, 4–6pm | Oxford Circus | No children midday |
 | **The Savoy** | Covent Garden | Glass-roofed atrium pool | 9am–5pm daily | Charing Cross | Pool shared with treatment guests |
 | **Marriott County Hall** | South Bank | 25m, heated | Supervised | Waterloo | No lifeguard; shared with club members |
-| **Park Plaza Westminster Bridge** | South Bank | 15m | 8am–8pm | Waterloo | Sessions booked only after arrival |
+| **Park Plaza Westminster Bridge** | South Bank | 15m | Adults 7am–9pm, children 8am–8pm | Waterloo | Sessions booked only after arrival |
 | **Canary Riverside Plaza** | Canary Wharf | 20m infinity lap pool | 8.30–10.30am | Canary Wharf | Children's window is two hours |
 | **The Westin London City** | City | 12m plus vitality pool | 8–10.30am, 2–4.30pm | Mansion House | A short pool |
 | **Bulgari** | Knightsbridge | 25m, stone-clad | Age 8+, set hours | Knightsbridge | No children under 8 |
@@ -155,7 +155,7 @@ The pool is in **The Club at County Hall**, the hotel's own health club: a **25-
 
 *South Bank · Station: Waterloo · 15m indoor pool · Cited by 6 sources · [Hotels.com](hotelscom:h3113039)*
 
-The **15-metre indoor pool** is below ground in the Mandara Spa, with a sauna and steam rooms, and it is **open 8am to 8pm for adults and children alike**, with under-16s accompanied. **Swims are booked in sessions, and only once you have arrived**; A Suffolk Mum, who stayed with two children, found it smaller than the hotel's size suggests but big enough to play. Outsiders can buy two hours of the spa for £45. The hotel is at the south end of Westminster Bridge, with the London Eye a short walk along the river. The one thing that decides a booking: book the pool session at check-in, not later.
+The **15-metre indoor pool** is below ground in the hotel's spa, with a sauna and steam rooms. It is **open to children from 8am to 8pm** and to adults from 7am to 9pm, with under-16s accompanied. **Swims are booked in sessions, and only once you have arrived**; A Suffolk Mum, who stayed with two children, found it smaller than the hotel's size suggests but big enough to play. Outsiders can buy two hours of the spa for £59. The hotel is at the south end of Westminster Bridge, with the London Eye a short walk along the river. The one thing that decides a booking: book the pool session at check-in, not later.
 
 ### Canary Riverside Plaza
 
@@ -329,7 +329,7 @@ Every swimming pool above, sorted by area. Each area's stay guide covers the hot
 
 ## Before you book
 
-**Swimming without staying.** The Berkeley sells no pool day pass. Park Plaza Westminster Bridge sells two hours of its spa for £45, and Corinthia's Spa Experience Pass is £175 on weekdays and £200 at weekends; St Pancras London sells a four-hour pass for £80, and our [hotel spa day passes guide](/articles/hotel-spa-pool-day-passes-london/) prices the rest. For a swim anywhere in London without a hotel bill, our [London gyms guide](/articles/best-gyms-london/#where-to-swim) prices the council pools and lidos, from £3.20 a swim.
+**Swimming without staying.** The Berkeley sells no pool day pass. Park Plaza Westminster Bridge sells two hours of its spa for £59, and Corinthia's Spa Experience Pass is £175 on weekdays and £200 at weekends; St Pancras London sells a four-hour pass for £80, and our [hotel spa day passes guide](/articles/hotel-spa-pool-day-passes-london/) prices the rest. For a swim anywhere in London without a hotel bill, our [London gyms guide](/articles/best-gyms-london/#where-to-swim) prices the council pools and lidos, from £3.20 a swim.
 
 *Pool sizes, hours and children's times are from each hotel's own website, September to November 2026; hotels change them, so confirm when you book.*
 

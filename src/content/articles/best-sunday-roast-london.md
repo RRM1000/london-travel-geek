@@ -1,9 +1,9 @@
 ---
 title: "The Best Sunday Roast in London, Cross-Referenced Across Every Guide, Award and Critic of the Year"
-seoTitle: "Best Sunday Roast London 2026: Pubs Ranked by Consensus"
-description: "Not our opinion. Every pub here is ranked by how many independent guides, awards and reviewers name it — and by where it actually placed."
+seoTitle: "Best Sunday Roast London 2026: Pubs, Prices and Booking"
+description: "The Devonshire in Soho is the UK's top-ranked gastropub and London's most-cited roast: rib of beef at £33, tables released Thursdays at 10.30am. Plus the Michelin-starred, walk-in, cheap, bottomless and children's roasts, with prices."
 publishedAt: 2026-08-20
-updatedAt: 2026-12-10
+updatedAt: 2026-12-17
 lastFullCheck: 2026-11-03
 fullCheckMonths: 3
 reviewBy: 2026-12-20
@@ -35,15 +35,14 @@ faq:
     a: "Not for the roast itself. Two judged, dated rankings reach it: the Estrella Damm Top 50 Gastropubs, which put The Devonshire first in the UK and The Red Lion & Sun third, and the National Pub & Bar Awards, whose Industry's Choice top ten is voted by 400 industry judges and put The Devonshire first, The French House third and The Red Lion & Sun fourth in 2026. Both rank the pub across all seven days, not its Sunday lunch, so read a placing as evidence about the pub."
 ---
 
-A Sunday roast is a joint of meat with a Yorkshire pudding, roast potatoes and gravy, served in pubs from about midday on Sundays. In London's ranked pubs a meat roast costs £24 to £33, and the best-known tables go weeks ahead. Every pub below is placed by how many independent awards, critics and reviewers name it, and by where it finished when a ranking exists.
-
 > 💡 **The Short Version.**
-> - **The most cited:** **The Devonshire** in Soho (six sources), rib of beef at £33. Tables are released every Thursday at 10.30am, three weeks ahead.
+> - **The best Sunday roast in London, on the evidence:** **[The Devonshire](#the-devonshire-soho)** in Soho, the UK's number one gastropub in the 2026 Estrella Damm Top 50 and named by more sources here than any other roast (six). There is one roast, rib of beef at £33. Tables are released every Thursday at 10.30am, three weeks ahead.
 > - **Third in the country:** **The Red Lion & Sun** in Highgate, with a £15 children's roast. Garden tables are booked by phone 48 hours ahead.
 > - **Walk-ins welcome:** **Canton Arms** in Stockwell keeps tables back for walk-ins. Sunday lunch stops at 3.45pm.
 > - **The Michelin star:** **The Harwood Arms** in Fulham, £64 for two courses, with roasts until 8.15pm. Tables open 90 days ahead.
 > - **For a group:** **Blacklock** (five sources, all video), where the All In is beef, lamb and pork together at £28 a head for two or more. Against Hawksmoor, it is the cheaper roast and seats later; [the comparison is below](#hawksmoor-or-blacklock-for-a-sunday-roast).
-> - **Bottomless:** **Smith's Bar & Grill** in Paddington, 90 minutes of unlimited small plates, roasts and puddings for £42 a head.
+> - **Under £25:** **Smith's Bar & Grill** in Paddington from £18, and **Elm at The Montpelier** in Peckham, Time Out's number one, from £20. A meat roast at the ranked pubs costs £24 to £33, before 12.5% service.
+> - **Bottomless:** Smith's Bar & Grill, 90 minutes of unlimited small plates, roasts and puddings for £42 a head.
 
 > 📊 **The evidence behind this guide.**
 > **20 sources carrying 106 citations** across **69 named pubs and restaurants**. **22 are named by two or more independent sources; 26 carry a dated ranking.**
@@ -141,7 +140,7 @@ The menu is written each day around meat for the table. The showpiece is a **lam
 
 ![The Baring's bar: blue panelled counter, wooden stools and tables by tall windows, empty before service](../../assets/articles/best-sunday-roast-london/the-baring.jpg)
 
-**Seventeenth in the country in the 2026 Estrella Damm Top 50**, and in The Infatuation's description more a sit-down restaurant than a pub you can drink in.
+**A pub dining room on Baring Street that The Infatuation calls more a sit-down restaurant than a pub you can drink in.**
 
 Three plated roasts with roast potatoes, hispi cabbage and gravy: **dry-aged Highland beef rump with Yorkshire pudding and horseradish (£29)**, Swaledale pork shoulder with apple ketchup (£28), or chicken with bread sauce (£27). A Highland sirloin for two is £78. There is no vegetarian roast.
 
@@ -203,7 +202,7 @@ Sunday is **£64 for two courses or £79 for three**, and the roast is carved fo
 
 *££ · Tufnell Park · Cited by 2 sources · #39, Estrella Damm Top 50 Gastropubs 2026*
 
-**A Highgate Road pub a few minutes from Hampstead Heath, 39th in the UK gastropub rankings**, and a natural end to a Heath walk.
+**A Highgate Road pub a few minutes' walk from Hampstead Heath.**
 
 The menu changes daily. A late-October Sunday had **roast sirloin of native Shorthorn beef with Yorkshire pudding** and Old Spot porchetta at £33 each, an aubergine parmigiana wellington at £28, and Shorthorn prime rib for two at £98. Extra gravy is £4.
 
@@ -217,7 +216,7 @@ The menu changes daily. A late-October Sunday had **roast sirloin of native Shor
 
 *££ · Denmark Hill · Cited by 4 sources · #60, Estrella Damm extended list (51–100) · #13, Time Out*
 
-The most-cited pub roast in south London — four independent sources, more than any pub above it here except The Devonshire. Its ranking is more modest than its press: **#60, on the extended 51–100 list, not the Top 50 itself.**
+The most-cited pub roast in south London — four independent sources, more than any pub above it here except The Devonshire. Its Estrella Damm place is **#60, on the extended 51–100 list, not the Top 50 itself.**
 
 **Everything on the Sunday menu is served to share**, with roast potatoes: Saddleback porchetta, half a Sladesdown Farm chicken, a beef, ale and bone marrow pie, slow-cooked Romney lamb, or dry-aged Hereford onglet with horseradish crème fraîche. Plates for the table run £45 to £60, and every source agrees on the portion size.
 
@@ -247,11 +246,11 @@ Two plated roasts, **rare 48-day-aged sirloin with Yorkshire pudding (£28.50)**
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-sunday-roast-london-food-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="67794,943039,504469"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-## What the rankings do and do not tell you
+## The London pubs in the Estrella Damm Top 50
 
-Two judged, dated rankings reach this topic. The **[Estrella Damm Top 50 Gastropubs](https://www.top50gastropubs.com/list/1-50)** is the deeper of the two, with 24 London pubs across its ranked 100. The **[National Pub & Bar Awards](https://www.nationalpubandbarawards.co.uk/industrys-choice)** names a winner for each region and county, and runs an Industry's Choice top ten voted by 400 people who run pubs for a living — four of its 2026 top ten are London. The two rankings agree at the top — The Devonshire is first on both — and diverge below it: the trade puts The French House third where Estrella Damm has it 47th.
+The **[Estrella Damm Top 50 Gastropubs](https://www.top50gastropubs.com/list/1-50)** ranks 24 London pubs across its 100. The **[National Pub & Bar Awards](https://www.nationalpubandbarawards.co.uk/industrys-choice)** names a winner for each region and county, and its Industry's Choice top ten, voted by 400 people who run pubs, has four London pubs in 2026. Both put The Devonshire first; below it they part, with the trade putting The French House third where Estrella Damm has it 47th.
 
-Neither is a roast award: both rank the pub across everything it does, every day of the week. Nobody scored the Sunday plate, and The French House's dining room does not open on Sundays at all.
+Neither judges the roast: both rank the pub across the whole week, and The French House's dining room does not open on Sundays.
 
 | Rank | Pub | Where | Price |
 | --- | --- | --- | --- |
@@ -270,8 +269,6 @@ Neither is a roast award: both rank the pub across everything it does, every day
 | **#47** | The French House | Soho | £££ |
 
 Thirteen London pubs in the Top 50. A further eleven appear on the extended 51–100 list — The Camberwell Arms (#60), The Parakeet (#61), Anchor & Hope (#64), The Pelican (#65), The Drapers Arms (#67), The Fat Badger (#75), The Eagle (#77), The Clarence Tavern (#78), The Lady Mildmay (#83), The Blue Stoops (#88) and Parlour (#91).
-
-An extended-list place is often reported as a Top 50 place; three of the best-known London roast pubs sit on the wrong side of that line.
 
 ---
 
@@ -309,7 +306,7 @@ Four of the best-supported roasts in London are served in restaurants: no bar to
 
 *££ · Piccadilly Circus · Cited by 5 sources, all video*
 
-The second most-cited roast in this guide, behind The Devonshire. **All five Sunday roast citations are video**: no award, no masthead roast list.
+The second most-cited roast in this guide, behind The Devonshire, with no award or masthead roast list among its five sources.
 
 The order for a table is the **All In: beef, lamb and pork together for £28 a head**, for two or more. Single plates are beef rump (£27), lamb leg (£26), pork loin (£25) or a barbecued cauliflower chop (£18), each with a beef-dripping Yorkshire, duck-fat potatoes and **unlimited gravy**.
 
