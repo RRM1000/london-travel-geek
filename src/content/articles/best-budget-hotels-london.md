@@ -3,7 +3,7 @@ title: "The Best Budget Hotels in London, Cross-Referenced and Price-Checked"
 seoTitle: "Best Budget Hotels in London: Under £150 a Night"
 description: "The budget hotels London's lists agree on, each priced on five nights across the year. Most of the central favourites cost more than £150 a night. These are the ones that don't."
 publishedAt: 2026-09-16
-updatedAt: 2026-10-26
+updatedAt: 2026-12-17
 fullCheckMonths: 12
 reviewBy: 2027-01-26
 sites: [london]
@@ -24,26 +24,52 @@ faq:
     a: "In Which?'s member survey published in November 2025, Wetherspoon Hotels scored 76% and Premier Inn 73%, while Travelodge scored 59% and ibis budget 57%. Those are scores for each brand across the UK, not for its London hotels."
 ---
 
-We priced 46 budget hotels that London's lists and travellers name, each on the same five nights across the year. 22 made this guide: 3 in central London, and 19 further out, near a fast train into town. Hotels are priced on their cheapest double or twin, which at some is a windowless room. [Hostels](/articles/best-hostels-london/), [capsule hotels](/articles/pod-hotels-london/) and [windowless hotels](/articles/windowless-hotel-rooms-london/) have their own guides.
-
-Every hotel here is named by independent lists, blogs and travellers, and was kept only if its typical night came to **£150 or less**.
-
 > 💡 **The Short Version.**
-> - **Cheapest central:** **[hub by Premier Inn London Shoreditch](#hub-by-premier-inn-london-shoreditch)**, £131 typical, with a Sunday in October at £63. Only three central hotels the lists agree on came in at £150 or less.
-> - **Also central:** **[hub by Premier Inn London King's Cross](#hub-by-premier-inn-london-kings-cross)** (£137 typical, six minutes from King's Cross St Pancras) and [The Z Hotel Shoreditch](hotel:z-hotel-shoreditch) (£150 typical, one minute from Old Street).
-> - **Cheapest overall:** [Kip Hotel](hotelscom:581101) in Hackney, £81 typical, five minutes from Hackney Downs.
-> - **Docklands:** **[Travelodge London Docklands](#travelodge-london-docklands)**, £81.99.
-> - **Time Out's number one:** [Good Hotel London](hotelscom:522619328), £150 typical.
-> - **When to book:** a Sunday if you can. At the same hotel, the October Saturday cost a median 72% more.
+> - **Cheapest central:** **[hub by Premier Inn London Shoreditch](#hub-by-premier-inn-london-shoreditch)**, £131 on a typical night and £63 on a Sunday, four minutes from Shoreditch High Street. **[hub by Premier Inn London King's Cross](#hub-by-premier-inn-london-kings-cross)** (£137) and [The Z Hotel Shoreditch](hotel:z-hotel-shoreditch) (£150) are the only other central hotels the lists agree on that came in at £150 or less.
+> - **Cheapest overall:** [Kip Hotel](hotelscom:581101) in Hackney, £81 typical, and **[Travelodge London Docklands](#travelodge-london-docklands)** at East India, £81.99. Each is 12 or 13 minutes by train from the City.
+> - **Cheapest near the West End:** **[W12 Rooms](#w12-rooms)** at Shepherd's Bush, £114.50 typical, 10 minutes from Bond Street on the Central line.
+> - **Time Out's number one:** [Good Hotel London](hotelscom:522619328), a floating hotel at Royal Victoria Dock, £150 typical.
+> - **When to book:** a Sunday night. At the same hotel, the October Saturday cost a median 72% more.
+
+*A typical night is the middle of five nights priced for two, taxes included, between October 2026 and April 2027, as quoted on 14 and 15 September 2026. [Hostels](/articles/best-hostels-london/), [capsule hotels](/articles/pod-hotels-london/) and [windowless hotels](/articles/windowless-hotel-rooms-london/) have their own guides.*
 
 > 📊 **The evidence behind this guide.**
 > **91 sources carrying 780 citations** across **418 named places to stay**. **170 are named by two or more independent sources.**
 > **Built on:** Which?'s survey of hotel chains; Time Out, Condé Nast Traveller and the Evening Standard; budget travel blogs; YouTube; 40 forum threads on Reddit, Mumsnet and the Rick Steves forum.
 > *Evidence rebuilt 14 September 2026 · [How we rank →](/how-we-rank/)*
 
+## Every hotel in this guide, cheapest first
+
+Every hotel here is named by independent lists, blogs and travellers, and was kept only if its typical night came to **£150 or less**. Most are outside central London, near a train that reaches the West End or the City in 30 minutes or less.
+
+| Hotel | Typical night | Cheapest night | Area and station |
+|---|---|---|---|
+| [Kip Hotel](#kip-hotel) | £81 | £72 | Hackney: 5 min walk to Hackney Downs |
+| [Travelodge London Docklands](#travelodge-london-docklands) | £81.99 | £34.99 | East India: 7 min walk to East India |
+| [Green Rooms](#green-rooms) | £88 | £80 | Wood Green: 1 min walk to Wood Green |
+| [ibis London ExCeL Docklands](#ibis-london-excel-docklands) | £101 | £76 | Royal Docks: 6 min walk to Custom House |
+| [ibis London Canning Town](#ibis-london-canning-town) | £106 | £84 | Canning Town: next to Canning Town |
+| [Premier Inn London Hanger Lane](#premier-inn-london-hanger-lane) | £114 | £47 | Hanger Lane: next to Hanger Lane |
+| [W12 Rooms](#w12-rooms) | £114.50 | £80 | Shepherd's Bush: next to Shepherd's Bush |
+| [Mowbray Court Hotel](#mowbray-court-hotel) | £119 | £85 | Earl's Court: 1 min walk to Earl's Court |
+| [NOX Golders Green](#nox-golders-green) | £119 | £89 | Golders Green: 5 min walk to Golders Green |
+| [The Rockwell](#the-rockwell) | £120 | £105 | Earl's Court: 5 min walk to Earl's Court |
+| [ibis budget London Whitechapel](#ibis-budget-london-whitechapel) | £125.50 | £84 | Whitechapel: 6 min walk to Whitechapel |
+| [hub by Premier Inn London Shoreditch](#hub-by-premier-inn-london-shoreditch) | £131 | £63 | Shoreditch: 4 min walk to Shoreditch High Street |
+| [Premier Inn London Stratford](#premier-inn-london-stratford) | £134 | £71 | Stratford: 6 min walk to Stratford |
+| [hub by Premier Inn London King's Cross](#hub-by-premier-inn-london-kings-cross) | £137 | £92 | King's Cross: 6 min walk to King's Cross St Pancras |
+| [hub by Premier Inn London West Brompton](#hub-by-premier-inn-london-west-brompton) | £141 | £59 | West Brompton: 1 min walk to West Brompton |
+| [Premier Inn London Greenwich](#premier-inn-london-greenwich) | £142 | £66 | Greenwich: 4 min walk to Deptford Bridge |
+| [New Road Hotel](#new-road-hotel) | £143 | £97 | Whitechapel: 5 min walk to Whitechapel |
+| [Moxy London Stratford](#moxy-london-stratford) | £143 | £99 | Stratford: 3 min walk to Stratford |
+| [Premier Inn London Kensington (Earl's Court)](#premier-inn-london-kensington-earls-court) | £147 | £85 | Earl's Court: 3 min walk to Earl's Court |
+| [The Tommyfield](#the-tommyfield) | £149 | £139 | Kennington: 5 min walk to Kennington |
+| [The Z Hotel Shoreditch](#the-z-hotel-shoreditch) | £150 | £95 | Shoreditch: 1 min walk to Old Street |
+| [Good Hotel London](#good-hotel-london) | £150 | £75 | Royal Victoria Dock: 9 min walk to Custom House |
+
 ## What a night actually costs
 
-Every hotel was priced the same way: the cheapest double or twin for two adults, for one night, with taxes and fees, on the five nights below. **Its typical night is the middle of those prices**, and that decides whether it's in.
+Each hotel was priced on its cheapest double or twin for two adults, for one night, with taxes and fees, on the five nights below; at some that is a windowless room. **Its typical night is the middle of those prices**, and that decides whether it's in.
 
 | Night | Date | Central London | Further out |
 |---|---|---|---|
@@ -69,7 +95,7 @@ Every hotel was priced the same way: the cheapest double or twin for two adults,
 
 **136-144 City Road, EC1V 2RL.** On all five nights we priced, the cheapest double here was one with **no window**. The Hotel Guru puts it on its budget list from £125.
 
-It's a minute's walk from Old Street station. Z's free membership takes 10% off the public rate and adds complimentary cheese and wine. Family rooms sleep four, on two beds stacked as bunks with separate stairs to the top one.
+It's a minute's walk from Old Street station. Joining Z's free membership and booking direct takes 10% off. Family rooms sleep four, on two beds stacked as bunks with separate stairs to the top one.
 
 ### hub by Premier Inn London Shoreditch
 
@@ -87,7 +113,7 @@ hub is Premier Inn's small-room brand. A Standard room is 11 square metres with 
 
 *The lobby at hub by Premier Inn London King's Cross.*
 
-**50 Wharfdale Road, N1 9FA.** Six minutes from King's Cross St Pancras, for the Eurostar, six Underground lines and the Regent's Canal. The rooms are the same as at every hub: 11 square metres for the Standard double, 14 for the Bigger room with a king-size bed. The Sunday we priced was £92 and the February Wednesday £114.
+**50 Wharfdale Road, N1 9FA.** Six minutes from King's Cross St Pancras, for the Eurostar, six Underground lines and the Regent's Canal, with the same rooms as the Shoreditch hub. The Sunday we priced was £92 and the February Wednesday £114.
 
 A Mumsnet poster found it "v nice", and on r/TravelHacks it is "reasonably modern, clean, and comfortable". Candace Abroad lists it among London hotels under £150.
 
@@ -284,7 +310,7 @@ It has family rooms and a restaurant, and when an adult orders a Premier Inn bre
 
 *Typical night £141 · £59 to £176 on our five nights · West Brompton · 1 min from West Brompton · Cited by 3 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-west-brompton.html)*
 
-**11-15 Lillie Road, SW6 1TX.** Next to West Brompton station, with the same small rooms as every hub: 11 square metres for a Standard double, 14 for a Bigger room with a king-size bed. A Mumsnet poster recommends "the one by West Brompton station, which tends to be a bit cheaper", and on Reddit: "we've had a room in West Brompton for as little as £50."
+**11-15 Lillie Road, SW6 1TX.** Next to West Brompton station, with the same small rooms as every hub. A Mumsnet poster recommends "the one by West Brompton station, which tends to be a bit cheaper", and on Reddit: "we've had a room in West Brompton for as little as £50."
 
 Our Sunday and Wednesday bear that out, at £59 and £64. The three Saturdays were £141 to £176. The District line reaches Westminster in 14 minutes.
 

@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/w/index.php?curid=75578406"
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-07-27
-updatedAt: 2026-10-26
+updatedAt: 2026-12-17
 reviewBy: 2027-03-24
 sites: [london]
 canonicalSite: london
@@ -427,7 +427,7 @@ Our [Westminster area guide](/articles/westminster-area-guide/) covers what to s
 
 **Victoria** is on the Victoria, District and Circle lines, **St James's Park** on the District and Circle, **Westminster** on the Jubilee, District and Circle, **Pimlico** on the Victoria, **Green Park** on the Piccadilly, Victoria and Jubilee, and **Charing Cross** and **Embankment** on the Northern and Bakerloo, with Embankment adding the District and Circle.
 
-**Gatwick**: Southern trains reach Victoria in 32 to 40 minutes for £10.70 off-peak; the Gatwick Express takes about 31 minutes for £24.10. Our [Gatwick guide](/articles/gatwick-airport-to-london/) compares them.
+**Gatwick**: the fastest Southern trains reach Victoria in 32 to 34 minutes for £10.70 off-peak; the Gatwick Express takes 31 minutes for £24.00. Our [Gatwick guide](/articles/gatwick-airport-to-london/) compares them.
 
 **Heathrow**: take the Piccadilly line to Green Park, one stop from Victoria on the Victoria line and one from Westminster on the Jubilee, or a National Express coach to Victoria Coach Station. Our [Heathrow guide](/articles/heathrow-airport-to-london/) has the options.
 

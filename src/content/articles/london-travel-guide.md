@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_
 heroImageLicense: "CC BY 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 publishedAt: 2026-11-30
-updatedAt: 2026-12-01
+updatedAt: 2026-12-17
 reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
@@ -98,7 +98,7 @@ Picks for each of the main areas, with the price band from our hotel guides:
 | Arriving at | Cheapest way in | Fastest way in |
 | --- | --- | --- |
 | [Heathrow](/articles/heathrow-airport-to-london/) | Piccadilly line, £5.90, direct to South Kensington, the West End and King's Cross, but much slower than the Elizabeth line | Heathrow Express, 15 minutes to Paddington; the Elizabeth line, £15.50, reaches the West End and the City without a change |
-| [Gatwick](/articles/gatwick-airport-to-london/) | Southern to Victoria, £10.70 off-peak, 32–40 minutes; Thameslink to London Bridge and St Pancras at the same fare | Gatwick Express, £24.10, saves one to nine minutes |
+| [Gatwick](/articles/gatwick-airport-to-london/) | Southern to Victoria, £10.70 off-peak, 32–34 minutes on the fast trains; Thameslink to London Bridge and St Pancras at the same fare | Gatwick Express, £24.00, saves one to three minutes |
 | [Stansted](/articles/stansted-airport-to-london/) | Coach from £5 booked ahead, 50–100 minutes | Stansted Express to Liverpool Street |
 | [Luton](/articles/luton-airport-to-london/) | Coach from £6, up to 90 minutes | Luton Airport Express and the DART shuttle to St Pancras in 32 minutes |
 | [London City](/articles/london-city-airport-to-london/) | DLR, £3.40 off-peak on contactless | DLR |

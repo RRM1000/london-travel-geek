@@ -1,9 +1,9 @@
 ---
 title: "Gatwick Airport to London: Every Transport Option Compared"
-seoTitle: "Gatwick to London: £10.70 Southern vs £24.10 Express"
-description: "Southern and Thameslink reach Victoria in 32–40 minutes for £10.70 off-peak. Gatwick Express costs £24.10 to save one to nine minutes. Which train suits which part of London, with 2026 fares."
+seoTitle: "Gatwick Airport to London: Express £24, Southern £10.70"
+description: "The Gatwick Express costs £24.00 with contactless and takes 31 minutes to Victoria. Southern takes 32 to 34 minutes for £10.70 off-peak, and Thameslink runs direct to London Bridge and St Pancras."
 publishedAt: 2026-08-01
-updatedAt: 2026-10-26
+updatedAt: 2026-12-17
 reviewBy: 2027-03-01
 sites:
   - london
@@ -23,111 +23,134 @@ heroImageCredit: "Hassocks5489"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:South_Terminal,_Gatwick_Airport_(September_2014)_(1).jpg"
 heroImageLicense: "CC0 1.0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
+faq:
+  - q: "How much is the Gatwick Express to Victoria?"
+    a: "£24.00 one way with a contactless card, phone or Oyster, at any time of day. Buying in advance on gatwickexpress.com takes 10% off. The same trip on Southern costs £10.70 off-peak and £19.20 on weekday mornings from 06:30 to 09:30."
+  - q: "Is the Gatwick Express faster than Southern?"
+    a: "Barely. The Gatwick Express takes 31 minutes to Victoria non-stop; the fastest Southern trains take 32 to 34 minutes, calling at East Croydon and Clapham Junction. The Express runs twice an hour, at 10 and 40 minutes past."
+  - q: "Can I use contactless or Oyster from Gatwick?"
+    a: "Yes, on Gatwick Express, Southern and Thameslink trains between Gatwick and London. Gatwick Express journeys are charged £24.00 and do not count towards the daily cap. Contactless and Oyster are not valid south of Gatwick, to Brighton or Crawley."
 ---
 
-Gatwick (LGW) is 28 miles (45 km) south of central London. Its one railway station is at **South Terminal**, and three train operators run from it into different parts of London.
+> 💡 **The Short Version.**
+> - **How much is the Gatwick Express?** **£24.00** one way with contactless or Oyster, at any time of day, or 10% less bought in advance on gatwickexpress.com. It runs non-stop to **Victoria** twice an hour in **31 minutes**.
+> - **Southern to Victoria:** **£10.70** off-peak with contactless or Oyster, **£19.20** on weekday mornings. The fastest Southern trains take **32 to 34 minutes**, one to three minutes longer than the Express.
+> - **Thameslink:** the same fares as Southern, direct to **London Bridge** (29 minutes), **Blackfriars**, **Farringdon** (40, for the Elizabeth line) and **St Pancras** (44). No change for the City or the Eurostar.
+> - **Coach:** National Express to Victoria Coach Station, about 1 hour 45 minutes, from under £10 booked ahead.
+> - **Taxi:** about 1 hour 45 minutes to King's Cross. The airport's official operator quotes a fixed price when you book.
 
-> 💡 **Quick Verdict: Gatwick to London (2026).**
-> - **Best for Victoria & West End:** **Southern Rail** (£10.70 off-peak PAYG / £19.20 peak). Direct to London Victoria in 32–40 mins, for **less than half the Gatwick Express fare** and one to nine minutes more.  
-> - **Best for London Bridge, St Paul's, Farringdon & St Pancras:** **Thameslink Rail** (£10.70 off-peak PAYG / £19.20 peak). Direct cross-London train to London Bridge (30 mins), Blackfriars (35 mins), Farringdon (40 mins), and St Pancras (45 mins).  
-> - **Gatwick Express:** **£24.10 single** (against £10.70 on Southern or Thameslink off-peak) to save 1–9 minutes to Victoria.  
-> - **Cheapest Budget Option:** **National Express / Megabus** (from **£6.00** advance, 75–120 mins to Victoria Coach Station).  
-> - **Contactless Accepted:** Tap your contactless card, Apple Pay, or Oyster card at the station turnstiles for Southern and Thameslink.
+*Fares as at 17 December 2026. National Rail says rail fares in England are frozen until March 2027.*
+
+> ⚠️ **No trains run from Gatwick on Christmas Day.** On Boxing Day only Southern runs, about twice an hour to Victoria; the Gatwick Express and Thameslink return on 27 December.
 
 > 🛂 **Flying in from abroad?** Unless you're British or Irish, a visa-free visit to the UK now needs an [ETA](/articles/uk-eta-guide/) approved before you travel: £20 on GOV.UK or the official UK ETA app, and you can't get one at the airport.
 
 ---
 
-## Gatwick Transport Options Compared
+## Gatwick transport options compared
 
-*Fares and journey times as at August 2026.*
-
-| Transport Option | Central London Destination | Journey Time | Single Adult Fare (Contactless / PAYG) | Best Used For |
+| Transport | Arrives at | Journey time | Single adult fare | Best for |
 | --- | --- | --- | --- | --- |
-| **Southern Rail** | London Victoria & Clapham Junction | 32–40 mins | **£10.70** *(Off-Peak)* / **£19.20** *(Peak)* | **Best overall value** for Victoria & West End |
-| **Thameslink Rail** | London Bridge, Blackfriars, Farringdon, St Pancras | 30–45 mins | **£10.70** *(Off-Peak)* / **£19.20** *(Peak)* | **Best cross-London route** (Central, City, Eurostar) |
-| **Gatwick Express** | London Victoria *(Non-stop)* | 31 mins | **£24.10** single | Non-stop journey with dedicated luggage racks |
-| **National Express / Megabus** | Victoria Coach Station | 75–120 mins | From **£6.00** *(Advance)* | Tight travel budgets & late-night transfers |
-| **Taxi / Uber / Private Hire** | Door-to-door anywhere in London | 60–120 mins | **£80.00 – £120.00+** | Families, large luggage, door-to-door comfort |
+| **Southern** | Victoria, via East Croydon and Clapham Junction | 32–34 mins on the fastest trains | **£10.70** off-peak, **£19.20** peak (contactless or Oyster) | Victoria and the West End, for the least money |
+| **Thameslink** | London Bridge, Blackfriars, Farringdon, St Pancras | 29–44 mins on the fastest trains | **£10.70** off-peak, **£19.20** peak (contactless or Oyster) | The City, King's Cross, the Eurostar and the Elizabeth line |
+| **Gatwick Express** | Victoria, non-stop | 31 mins | **£24.00** at any time (contactless or Oyster); 10% off online in advance | The next train out, if it leaves first |
+| **National Express coach** | Victoria Coach Station | about 1 hr 45 mins | From under £10, booked ahead | The tightest budgets |
+| **Taxi or private hire** | Door to door | about 1 hr 45 mins to King's Cross | Fixed price quoted at booking | Families, heavy luggage |
 
-> ⏰ **Peak vs. Off-Peak Fares:** Pay-as-you-go peak rates apply weekdays **06:30–09:30** and **16:00–19:00**. Off-peak fares apply all day weekends, bank holidays, and outside peak weekday hours.
+> ⏰ **Peak fares on the way in apply only on weekday mornings, 06:30 to 09:30.** Heading to Gatwick from London, the evening peak, 16:00 to 19:00, applies too. Weekends and bank holidays are off-peak all day.
 
 ---
 
-## Which train route is best for your hotel area?
+## Gatwick Express vs Southern
 
-| Hotel Area or Landmark | Recommended Train Route | Why Take This Route? |
+Both go from Gatwick to Victoria. The difference is the price.
+
+| | Gatwick Express | Southern |
 | --- | --- | --- |
-| **Victoria, Belgravia, Westminster, Pimlico** | **Southern Rail** | Direct to Victoria in 32–40 mins for £10.70 off-peak. |
-| **London Bridge, Borough, Tower Bridge** | **Thameslink** | Direct to London Bridge in just 30 mins. |
-| **Blackfriars, South Bank, St Paul's Cathedral** | **Thameslink** | Direct to Blackfriars in 35 mins (station spans the river). |
-| **Farringdon, Clerkenwell, The City** | **Thameslink** | Direct to Farringdon in 40 mins; step-free Elizabeth line interchange. |
-| **King's Cross, St Pancras (Eurostar), Bloomsbury** | **Thameslink** | Direct to St Pancras International in 45 mins. |
-| **Paddington, Bayswater, Notting Hill** | **Thameslink ➔ Farringdon ➔ Elizabeth Line** | Faster than taking Southern to Victoria and transferring to Tube. |
-| **Soho, Covent Garden, Mayfair** | **Southern to Victoria** OR **Thameslink to Farringdon** | Take Tube or short taxi from Victoria or Farringdon. |
-| **Canary Wharf & Docklands** | **Thameslink to Farringdon ➔ Elizabeth Line** | Fast cross-city connection without entering Zone 1 congestion. |
-| **Clapham Junction & South-West London** | **Southern Rail** | Direct trains call at Clapham Junction. |
-| **Brighton & South Coast** | **Southern / Thameslink** | Direct southbound trains (buy National Rail ticket outside Oyster zone). |
+| **Fare with contactless or Oyster** | £24.00 at any time, outside the daily cap and Travelcards | £10.70 off-peak, £19.20 weekday mornings |
+| **Trains to Victoria** | Twice an hour, at 10 and 40 minutes past | Several an hour |
+| **Journey time** | 31 minutes, non-stop | 32 to 34 minutes on the fastest trains, which call at East Croydon and Clapham Junction; slower ones take about 40 |
+
+**The Express costs £13.30 more off-peak to save one to three minutes.** On a weekday morning, when Southern charges its peak fare, the gap is £4.80. Take whichever leaves first; the departure boards at Gatwick show both.
+
+*Journey times from TfL's Journey Planner for weekdays in January 2027.*
+
+---
+
+## Which train for your hotel area?
+
+| Hotel area or landmark | Train | Why |
+| --- | --- | --- |
+| **Victoria, Belgravia, Westminster, Pimlico** | **Southern** | Direct to Victoria in 32–34 mins for £10.70 off-peak. |
+| **London Bridge, Borough, Tower Bridge** | **Thameslink** | Direct to London Bridge in 29 mins. |
+| **Blackfriars, South Bank, St Paul's Cathedral** | **Thameslink** | Direct to Blackfriars in 35 mins; the station spans the river. |
+| **Farringdon, Clerkenwell, the City** | **Thameslink** | Direct to Farringdon in 40 mins, with a step-free change to the Elizabeth line. |
+| **King's Cross, St Pancras (Eurostar), Bloomsbury** | **Thameslink** | Direct to St Pancras International in 44 mins. |
+| **Paddington, Bayswater, Notting Hill** | **Thameslink to Farringdon, then the Elizabeth line** | One change, and no Tube from Victoria. |
+| **Soho, Covent Garden, Mayfair** | **Southern to Victoria** or **Thameslink to Farringdon** | Then the Tube or a short taxi. |
+| **Canary Wharf and Docklands** | **Thameslink to Farringdon, then the Elizabeth line** | One change, and the Elizabeth line runs straight to Canary Wharf. |
+| **Clapham Junction and south-west London** | **Southern** | The fast Victoria trains call at Clapham Junction. |
+| **Brighton and the south coast** | **Southern or Thameslink** | Buy a ticket: contactless and Oyster are not valid south of Gatwick. |
 
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="gatwick-airport-to-london-gatwick-express-tickets" data-gyg-partner-id="WWP7I0R" data-gyg-q="Gatwick Express tickets"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-## Book Airport Transfers & Experiences
+## Book airport transfers and lounges
 
 Flying home from Gatwick? Entry to the <a href="https://www.getyourguide.com/activity/-t1098479?partner_id=WWP7I0R&amp;cmp=gatwick-airport-to-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">No1 Lounge at Gatwick</a> is sold for a set date and time, so book it before you leave for the airport.
 
-## Detailed Train Breakdowns
+## Each train in detail
 
-### 1. Southern Rail (Best Value for Victoria)
-* **Route:** Gatwick ➔ Clapham Junction ➔ London Victoria.
-* **Frequency:** Every 15 minutes.
-* **Victoria Platform Warning:** At Victoria Station, use standard Southern platforms (**Platforms 15–19**). Walking through Gatwick Express barriers (**Platforms 13 & 14**) triggers the higher £24.10 Express fare!
+### 1. Southern (cheapest to Victoria)
+* **Route:** Gatwick, East Croydon, Clapham Junction, London Victoria on the fast trains.
+* **Fare:** £10.70 off-peak, £19.20 on weekday mornings, with contactless or Oyster. Southern sells £2 child tickets for children travelling with an adult.
 
-### 2. Thameslink (Best Direct Route Across London)
-* **Route:** Gatwick ➔ East Croydon ➔ London Bridge ➔ Blackfriars ➔ Farringdon ➔ St Pancras International.
-* **Frequency:** Every 10–15 minutes.
-* **Features:** Air-conditioned trains with walk-through carriages.
+### 2. Thameslink (direct across London)
+* **Route:** Gatwick, East Croydon, London Bridge, Blackfriars, City Thameslink, Farringdon, St Pancras International, then on to Luton Airport Parkway and Bedford or Cambridge.
+* **Fare:** the same as Southern.
+* **At night:** Thameslink keeps running after the other two stop, about once an hour to St Pancras in around an hour on weeknights in the January 2027 timetable.
 
-### 3. Gatwick Express (Non-Stop Premium Option)
-* **Route:** Gatwick ➔ London Victoria *(Non-stop)*.
-* **Journey Time:** 31 minutes.
-* **Fare:** **£24.10** single (10% discount if bought online in advance at gatwickexpress.com).
+### 3. Gatwick Express (non-stop to Victoria)
+* **Route:** Gatwick to London Victoria, non-stop, in 31 minutes.
+* **Trains:** twice an hour. On weekdays in January 2027 the first leaves Gatwick at 05:41 and the last at 23:10.
+* **Fare:** £24.00 with contactless or Oyster, which doesn't count towards the daily cap. Buying online in advance at gatwickexpress.com takes 10% off.
+
+**Travelling in a group of three or more?** A GroupSave ticket takes a third off the fare.
 
 ---
 
 <div data-stay-strip></div>
 
-## Gatwick Terminals & Station Access
+## Gatwick terminals and the station
 
-Gatwick has two passenger terminals: **North Terminal** and **South Terminal**.
+Gatwick has two terminals: **North** and **South**. The railway station is in the **South Terminal**.
 
 ![The seating inside a Gatwick Express train.](../../assets/articles/gatwick-airport/gatwick-express-interior.jpg)
 
 *Gatwick Express. Photo: [Ameerali786](https://commons.wikimedia.org/wiki/File:2_Gatwick_Express_interior.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-### Getting to the Train Station
-* **South Terminal Arrivals:** Gatwick Airport railway station is located **directly inside South Terminal**, a 2-minute signed walk from arrivals.
-* **North Terminal Arrivals:** If your flight lands at North Terminal, follow signs to the **Free Inter-Terminal Shuttle**. The automated shuttle runs **24/7 every 3 minutes** and takes just 2 minutes to reach South Terminal and the train station.
+* **Landing at South Terminal:** the station is about five minutes' walk from arrivals.
+* **Landing at North Terminal:** take the free shuttle to South Terminal. The ride takes two minutes.
+* **Coaches** leave from outside both terminals; the National Express ticket desks are in the arrivals halls.
 
 ---
 
-## Gatwick transit mistakes to avoid
+## Gatwick transport mistakes to avoid
 
-1. **Tapping through the Gatwick Express barriers at Victoria:** platforms 13 and 14 trigger the Express fare. Use platforms 15–19.
-2. **Changing at Victoria for Central or North London:** Thameslink goes direct to London Bridge, Blackfriars and St Pancras.
-3. **Switching payment devices between taps:** tapping in with a bank card and out with Apple Pay results in two maximum fares.
-4. **Not allowing time for the North Terminal shuttle:** add 10–15 minutes if your flight arrives at North Terminal.
-5. **Using Oyster south to Brighton:** Oyster works between London and Gatwick but not further south; buy a National Rail ticket.
-6. **Hailing unlicensed airport taxis:** use the official terminal taxi rank or a pre-booked licensed private hire.
+1. **Changing at Victoria for the City or King's Cross:** Thameslink goes direct to London Bridge, Blackfriars, Farringdon and St Pancras.
+2. **Switching cards or phones between taps:** touch in and out with the same card or device, or you may be charged a maximum fare.
+3. **Not allowing time for the North Terminal shuttle:** add 10–15 minutes if you land at North Terminal.
+4. **Using contactless south of Gatwick:** it isn't valid to Brighton, Crawley or Horsham; buy a ticket.
+5. **Taking an unbooked car from the kerb:** use Airport Cars Gatwick, the airport's official operator, outside both terminals, or a pre-booked licensed private hire.
 
 ---
 
-## Related London Transport Guides
+## Related London transport guides
 
 * ✈️ [Heathrow Airport to London: Every Transport Option Compared](/articles/heathrow-airport-to-london/)
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
-* 💷 [London Transport Fares and Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [London Transport Fares and Costs](/articles/london-public-transport-costs-and-fares/)
 * 💳 [Oyster Card vs. Contactless Guide](/articles/oyster-card-guide-london/)
 * 🚇 [How to Use the London Underground](/articles/how-to-use-the-london-underground/)
 * 💷 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)
