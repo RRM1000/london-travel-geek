@@ -1,9 +1,9 @@
 ---
 title: "Public Toilets in London: The Free Ones, the Paid Ones, and Where Else to Go"
-seoTitle: "Public Toilets in London 2026: Free, Paid & By Area"
+seoTitle: "Public Toilets in London: Which Are Free and Where"
 description: "Which London toilets are free, which charge and how much, plus the museums, department stores and pubs that let anyone use theirs — organised by area, built from the UK's own public toilet database."
 publishedAt: 2026-07-01
-updatedAt: 2026-10-26
+updatedAt: 2026-12-17
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london

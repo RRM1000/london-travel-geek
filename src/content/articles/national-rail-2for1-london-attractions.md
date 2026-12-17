@@ -1,9 +1,9 @@
 ---
 title: "National Rail 2FOR1: How to Actually Get Two-for-One on London Attractions"
-seoTitle: "2FOR1 London: Tower, Kew, Abbey and the Rules"
+seoTitle: "2 for 1 London Attractions by Train: How It Works"
 description: "2FOR1 in London: show a National Rail ticket for a free second entry at the Tower of London, Kew and Westminster Abbey. Oyster does not count; the London Eye is a third off."
 publishedAt: 2026-07-02
-updatedAt: 2026-12-09
+updatedAt: 2026-12-17
 reviewBy: 2027-01-01
 sites:
   - london

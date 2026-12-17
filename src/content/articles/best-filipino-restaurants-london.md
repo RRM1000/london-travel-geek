@@ -1,11 +1,11 @@
 ---
 title: "The Best Filipino Restaurants in London, Cross-Referenced Across Every Major List and Review of the Year"
-seoTitle: "Best Filipino Restaurant in London: Donia, Belly Bistro"
+seoTitle: "Filipino Restaurants in London: Soho to Little Manila"
 description: "The best Filipino restaurant in London: Donia, a Bib Gourmand off Carnaby Street, then Belly Bistro, Panadera and banana-leaf feasts in Earl's Court."
 heroImage: "../../assets/articles/best-filipino-restaurants-london/kamayan-sisig.jpg"
 heroImageAlt: "Sisig served on a black cast-iron sizzling plate: chopped crisp pork with spring onions, a drizzle of mayonnaise, a raw egg yolk set in the centre and a wedge of lime"
 publishedAt: 2026-09-23
-updatedAt: 2026-12-09
+updatedAt: 2026-12-17
 lastFullCheck: 2026-12-01
 reviewBy: 2027-03-31
 sites: [london]

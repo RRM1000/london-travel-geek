@@ -3,7 +3,7 @@ title: "Selfridges London: Opening Hours, the Foodhall, Christmas Windows, Resta
 seoTitle: "Selfridges London: Hours, Foodhall, Windows & Tips"
 description: "Selfridges on Oxford Street floor by floor: the Foodhall, the Wonder Room, the Corner Shop and the rooftop restaurant, Christmas 2026 hours, the windows and Snow Show, where to eat, and how Tax-Free Shipping works."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-17
 reviewBy: 2026-12-27
 sites:
   - london
@@ -44,7 +44,7 @@ faq:
 > - **What it is:** Selfridges' flagship at 400 Oxford Street, open since March 1909. Six floors of fashion, beauty and home, a ground-floor **Foodhall**, a **rooftop restaurant** and about twenty places to eat and drink.
 > - **Hours in December 2026:** **9am to 10pm Monday to Saturday**, **11.30am to 6pm on Sunday**. Christmas Eve closes at 5.30pm, **Christmas Day is closed**, and Boxing Day is 9am to 10pm.
 > - **Getting there:** **Bond Street station** (Elizabeth, Central and Jubilee lines) is about three minutes east, and step-free. Oxford Street outside has been closed to traffic since 26 October 2026.
-> - **What decides a visit in December:** the Christmas events run to fixed times. The free **Snow Show** has its last two performances at **noon on 12 and 13 December**, and **Breakfast with Santa** (£75 a head) has to be booked.
+> - **What decides a visit before Christmas:** **Breakfast with Santa** (£75 a head) runs until 20 December and has to be booked, **Santa's City Hunt** in the Toyshop runs 19 to 23 December, and Christmas Eve closes at 5.30pm.
 > - **Shopping from abroad:** you cannot reclaim VAT on what you carry home, but **Tax-Free Shipping** takes the 20% off at the till if Selfridges sends it to you, for £15 to the EU or £25 elsewhere.
 
 ---
@@ -203,13 +203,12 @@ A guided walk takes in the windows with the West End lights and markets: <a href
 
 | Event | When | Where | Price |
 | :--- | :--- | :--- | :--- |
-| **[Snow Show](https://www.selfridges.com/GB/en/stores/snow-show-london-event/)**: bellhops, a brass band, a Broadway showgirl and Santa, ending in snowfall | Saturday 12 and Sunday 13 December, 12pm | The Atrium | Free |
 | **[Breakfast with Santa](https://www.selfridges.com/GB/en/stores/breakfast-with-santa-london/)**: a sit-down breakfast with Santa, Mrs Claus and the elves, a gift and a Polaroid for each child | 9–13 and 16–20 December, 8.30am–10am | Brasserie of Light | £75 a head |
 | **[Santa's City Hunt](https://www.selfridges.com/GB/en/stores/santas-city-hunt-london-event/)**: find Santa's city signs around the Toyshop with a map, for a prize | 12, 13 and 19–23 December, 12pm–4pm | Toyshop, 4 | £5 |
 
 *Dates and prices from Selfridges' event pages, 7 December 2026.*
 
-Selfridges has no grotto: Santa and his elves walk the shop floor instead, and appear at the Snow Show and the breakfasts.
+Selfridges has no grotto: Santa and his elves walk the shop floor instead, and appear at the breakfasts.
 
 ### The Christmas Shop
 

@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay Near The O2: The Bases That Get You Home After the Show"
-seoTitle: "Where to Stay Near The O2: Hotels and the Trip Home"
-description: "Hotels for a show at The O2 or indigo, sorted by base: Canary Wharf and Canning Town one stop away, the Royal Docks, Stratford, Greenwich and London Bridge, with door-to-door times, last trains and what the peninsula charges on a concert night."
+seoTitle: "Hotels Near The O2 Arena: Walking Distance and Beyond"
+description: "The two hotels within walking distance of The O2 arena, then the bases one Jubilee stop away, with door-to-door times and last trains home."
 heroImage: "../../assets/articles/where-to-stay-near-the-o2/the-o2-cable-car-canary-wharf.jpg"
 heroImageAlt: "The O2's white dome and yellow masts with cable car gondolas crossing in front of the Canary Wharf towers, seen from the Royal Docks side with a DLR viaduct in the foreground"
 heroImageCredit: "mattbuck"
@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Pontoon_Dock_DLR_stati
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-14
-updatedAt: 2026-12-09
+updatedAt: 2026-12-17
 reviewBy: 2027-03-09
 sites: [london]
 canonicalSite: london
