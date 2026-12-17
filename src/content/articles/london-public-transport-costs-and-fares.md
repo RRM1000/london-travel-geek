@@ -3,7 +3,7 @@ title: "How Much Does London Public Transport Cost? 2026 Fares Guide"
 seoTitle: "London Bus and Tube Fares 2026: £3.10 Tube, £8.90 Cap"
 description: "A London bus costs £1.85, capped at £5.55 a day. A Zone 1 Tube single is £3.10 at peak, and Zones 1–2 cap at £8.90 a day."
 publishedAt: 2026-07-30
-updatedAt: 2026-12-09
+updatedAt: 2026-12-17
 reviewBy: 2027-01-31
 sites:
   - london
@@ -30,6 +30,8 @@ faq:
     a: "A Zone 1 single costs £3.10 at peak and £3.00 off-peak with contactless or Oyster, and a Zones 1–2 journey costs £3.60 at peak and £3.10 off-peak. A paper single costs £7.00 whatever the distance."
   - q: "What is the maximum fare on TfL?"
     a: "A maximum fare is what TfL charges when it cannot work out your journey: you forgot to touch in or out, used two different cards or devices, touched in and out at the same station, or took longer than the maximum journey time (which costs two maximum fares). It does not count towards the daily cap. Many are corrected automatically, so wait 48 hours; otherwise claim a refund within 8 weeks. The most you pay for completed journeys in a day is the daily cap: £8.90 for Zones 1–2 and £16.30 for Zones 1–6."
+  - q: "Will I be charged if I tap in and straight back out at the same station?"
+    a: "Yes, at first. Touching in and out at the same station within 2 minutes charges a maximum fare, refunded if you touch in at any station within the next 45 minutes, but not if you take a bus or tram first. Between 2 and 30 minutes you pay the minimum fare from that station, and after 30 minutes two maximum fares. If you were charged unfairly, apply for a refund through your contactless and Oyster account."
   - q: "How much is the Tube from Heathrow to central London?"
     a: "The Piccadilly line costs £5.90 at any time from Heathrow to Zone 1 with contactless or Oyster. The Elizabeth line costs £14.60 to Paddington and £15.50 to Tottenham Court Road, and Heathrow Express charges £26.00 pay as you go to Paddington."
   - q: "Are TfL fares going up in 2027?"
@@ -334,6 +336,8 @@ Without it, the system assumes you went through Zone 1 and charges you for it.
 
 **Where they are:** on or between the platforms at interchange stations including Highbury & Islington, Stratford, Canada Water, Gospel Oak, Willesden Junction, Clapham Junction, Richmond and Wimbledon ([TfL's full list](https://tfl.gov.uk/fares/touch-pink-card-reader-when-changing-trains)). If there is no pink reader where you change, there is nothing to do.
 
+**At Stratford**, a trip such as the Overground from Highbury & Islington changing to the Elizabeth line for Romford never enters Zone 1, so tap pink between the platforms as you change. Skip it and you pay the Zone 1 fare.
+
 **It only helps if your journey skips Zone 1.** Going through the centre and tapping pink on the way does nothing.
 
 ---
@@ -375,7 +379,7 @@ If a TfL Revenue Protection Inspector inspects your contactless card or ticket a
 
 * **Forget to touch in or out** on the Tube, DLR, Overground, Elizabeth line or National Rail. Touch out even when the gates are open, using the yellow reader beside them.
 * **Use two different cards or devices** for one journey, such as touching in with a phone and out with a watch.
-* **Touch in and out at the same station** without making a journey.
+* **Touch in and out at the same station.** Within 2 minutes it's a maximum fare, refunded if you touch in at any station within the next 45 minutes (not if you take a bus or tram first). Between 2 and 30 minutes you pay the minimum fare from that station; after 30 minutes, two maximum fares ([TfL](https://tfl.gov.uk/how-to-pay/pay-the-right-fare)).
 * **Go over the maximum journey time.** This charges **two** maximum fares. The limit for a Zones 1–2 journey is 1 hour 40 minutes on weekdays before 19:00 and 2 hours on Sundays; [TfL's maximum journey times](https://tfl.gov.uk/how-to-pay/refunds/keep-within-maximum-journey-times) list every zone combination.
 
 On buses and trams you only touch in; TfL warns that touching out as well can cost you more.

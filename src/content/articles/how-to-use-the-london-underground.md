@@ -3,7 +3,7 @@ title: "How to Use the London Underground: A First-Time Visitor’s Guide"
 seoTitle: "How to Use the London Underground"
 description: "A practical guide to planning Tube journeys, paying the correct fare, navigating stations and travelling confidently on the London Underground."
 publishedAt: 2026-08-08
-updatedAt: 2026-11-28
+updatedAt: 2026-12-17
 reviewBy: 2026-12-18
 sites:
   - london
@@ -94,12 +94,18 @@ Electronic digital displays on the platform show the destination and arrival tim
 ### Step 4: Boarding & train etiquette
 * **Stand to the sides:** Stand behind the yellow platform safety line and allow passengers to exit the train completely before stepping aboard.
 * **Move inside:** Walk down the aisle inside the carriage to make space for others near the doors.
+* **Find a quieter carriage:** The carriages that stop beside the platform entrances and exits fill first. Walk towards the far ends of the platform and you'll usually find more space, and often a seat.
 
 ### Step 5: Interchanging between lines
 If your route requires changing lines (e.g., from the Victoria line to the District line), follow the coloured transfer signs (*"Way Out & Line Transfers"*). You remain inside the ticketed area and **do not touch out** during an interchange.
 
+**The exception is a pink card reader.** At some stations where the Tube, Overground and Elizabeth line meet, including Stratford, Highbury & Islington, Whitechapel, Canada Water and Willesden Junction, pink readers stand on or between the platforms. Tap one as you change only if your journey stays out of Zone 1, for example Overground to Stratford and then Elizabeth line out to Romford. Skip it and you're charged the higher fare through Zone 1. The [fares guide](/articles/london-public-transport-costs-and-fares/#what-are-the-pink-card-readers) explains them.
+
 ### Step 6: Touch out at your final station
-Touch the exact same card or device to the yellow reader at your exit station barrier to complete your journey and calculate your fare.
+Touch the exact same card or device to the yellow reader at your exit station barrier to complete your journey and calculate your fare. Touch out even when the gates are open, on the yellow reader beside them.
+
+> ⚠️ **Tapped in by mistake?**  
+> Touching in and back out at the same station within 2 minutes charges a maximum fare, which is refunded if you touch in at any station within the next 45 minutes (not if you take a bus or tram first). Between 2 and 30 minutes you pay the minimum fare from that station; after 30 minutes, two maximum fares ([TfL](https://tfl.gov.uk/how-to-pay/pay-the-right-fare)). Anything charged wrongly can be [claimed back](/articles/london-public-transport-costs-and-fares/#tfl-maximum-fare-what-it-is-and-how-to-avoid-it) within 8 weeks.
 
 ---
 
