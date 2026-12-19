@@ -33,4 +33,4 @@ select cron.schedule('mailer-weekend-draft', '0 6,7 * * 4', $$ select public.mai
 select cron.schedule('mailer-on-sale-draft', '0 6,7 * * 1', $$ select public.mailer_call('weekly-draft?kind=on-sale&atLondon=7') $$);
 select cron.schedule('mailer-weekly-send', '0 8,9 * * *', $$ select public.mailer_call('weekly-send?atLondon=9') $$);
 -- The weekend edition goes out by itself at 09:00 London on its Friday if nobody approved it (Rob, 19 Dec 2026).
-select cron.schedule('mailer-weekend-autoapprove', '0 8,9 * * 5', $ select public.mailer_call('weekly-autoapprove?kind=weekend&atLondon=9') $);
+select cron.schedule('mailer-weekend-autoapprove', '0 8,9 * * 5', $$ select public.mailer_call('weekly-autoapprove?kind=weekend&atLondon=9') $$);
