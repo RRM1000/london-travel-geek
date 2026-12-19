@@ -1,0 +1,332 @@
+{
+  "cuisine": "pubs-with-rooms",
+  "note": "First pass 19 Dec 2026. Sources found through DuckDuckGo in the browser pane (Bing RSS and DuckDuckGo lite returned dictionary pages and a bot challenge to curl) and the YouTube search page. Names are recorded under ONE canonical spelling per pub (the operator's own, with a place suffix where other London pubs share the name, e.g. 'The Alma, Wandsworth'); what each source called it is in quotes. Londonist ('10 of the best London pubs with accommodation'), thatsup.co.uk and visitlondon.com are on the permanent403 list and were not read; The Telegraph's 'best pubs with rooms in England' returned 402; Reddit is blocked. Directory and booking sites were refused: pubswithrooms.co.uk (programmatic directory, 'we show every pub we know of', affiliate booking links), stayinapub.co.uk, english-inns.co.uk and britainsfinest.co.uk (listings directories). Brand sites (youngs.co.uk blog, pubandrooms.com) were read for facts only. National lists were scoped to their London entries (trap 12): The Times's 20 UK pubs with rooms (Dec 2025) has none, Condé Nast Traveller's country pubs with rooms has none, so neither is recorded.",
+  "recorded": "2026-12-19",
+  "sources": [
+    {
+      "name": "The Hotel Guru - The 20 Best Pubs with Rooms in London (2025)",
+      "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-pubs-with-rooms",
+      "scope": "pubs-with-rooms",
+      "published": "2025-04-21, modified 2025-12-03",
+      "names": [
+        "The Victoria Inn, Peckham",
+        "Brook Green Hotel",
+        "The Windmill Clapham",
+        "The Tommyfield",
+        "Dog & Fox",
+        "The Alma, Wandsworth",
+        "Tulse Hill Hotel",
+        "The One Tun",
+        "The Clerk & Well",
+        "The Grazing Goat",
+        "The Culpeper",
+        "Fox & Anchor",
+        "The Orange Tree, Richmond",
+        "The Pilot, Greenwich",
+        "The Coach & Horses, Kew",
+        "The Princess Royal",
+        "The Orange",
+        "The Hayden",
+        "The Grafton Arms",
+        "The Bull & Last"
+      ],
+      "quotes": {
+        "The Victoria Inn, Peckham": "'The Victoria Inn, London' - set above a traditional Victorian inn, a gastropub in Peckham. Unordered list.",
+        "The Windmill Clapham": "'The Windmill Clapham' - modelled on old-fashioned coaching inns",
+        "The Tommyfield": "'Brand-new bedrooms set in a fashionable pub'; live comedy on Thursdays",
+        "Dog & Fox": "Characterful rooms above a buzzy ground-floor gastropub in Wimbledon Village; kids and dogs welcome",
+        "The Alma, Wandsworth": "'The Alma' - a Victorian pub/hotel",
+        "Tulse Hill Hotel": "An old Victorian tavern dating back to the 1840s, restored as a guest house",
+        "The One Tun": "'The eight rooms are smartly decorated and extremely spacious'",
+        "The Clerk & Well": "'The Clerk and Well' - renovated pub and rooms in Farringdon",
+        "The Culpeper": "'One of the city's best rooftop gardens'",
+        "Fox & Anchor": "'Moody and chic with dark hues, free standing baths and large artworks'",
+        "The Orange Tree, Richmond": "'The Orange Tree' - the best rooms have free-standing baths",
+        "The Pilot, Greenwich": "'The Pilot' - a Georgian building with themed guest rooms",
+        "The Coach & Horses, Kew": "'The Coach and Horses, London'",
+        "The Princess Royal": "'The Princess Royal Pub & Restaurant'"
+      }
+    },
+    {
+      "name": "A Lady in London - 11 Pubs with Rooms in London",
+      "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+      "scope": "pubs-with-rooms",
+      "published": "2024-06-18, modified 2026-05-11",
+      "names": [
+        "Fox & Anchor",
+        "The Orange",
+        "The Bull & Last",
+        "The Clerk & Well",
+        "The Crown & Greyhound",
+        "The Culpeper",
+        "The One Tun",
+        "Dog & Fox",
+        "The Half Moon, Herne Hill",
+        "The Grazing Goat",
+        "The Victoria Inn, Peckham"
+      ],
+      "quotes": {
+        "Fox & Anchor": "'1. The Fox and Anchor, Farringdon' (numbered 1-11; the numbering reads as a running order, not a judged rank)",
+        "The Orange": "'2. The Orange, Belgravia'",
+        "The Bull & Last": "'3. The Bull & Last, Highgate'",
+        "The Clerk & Well": "'4. Clerk & Well, Clerkenwell'",
+        "The Crown & Greyhound": "'5. The Crown & Greyhound, Dulwich'",
+        "The Culpeper": "'6. The Culpeper, Spitalfields'",
+        "The One Tun": "'7. The One Tun, Farringdon'",
+        "Dog & Fox": "'8. Dog and Fox, Wimbledon'",
+        "The Half Moon, Herne Hill": "'9. The Half Moon, Herne Hill'",
+        "The Grazing Goat": "'10. The Grazing Goat, Marylebone'",
+        "The Victoria Inn, Peckham": "'11. The Victoria Inn, Peckham'"
+      }
+    },
+    {
+      "name": "London On My Mind - The 37 Best London Pubs with Rooms",
+      "url": "https://londonmymind.com/london-pubs-with-rooms/",
+      "scope": "pubs-with-rooms",
+      "published": "2024-03-01, modified 2024-08-15",
+      "names": [
+        "The Bull & The Hide",
+        "The Buxton",
+        "The Clerk & Well",
+        "The Coach & Horses, Kew",
+        "The Counting House",
+        "The Duke Rooms",
+        "Fox & Anchor",
+        "The Grafton Arms",
+        "The Grazing Goat",
+        "The Hero of Maida",
+        "The Mad Hatter Hotel",
+        "The New Inn, St John's Wood",
+        "The One Tun",
+        "The Orange",
+        "The Pack and Carriage",
+        "The Pilot, Greenwich",
+        "The Sanctuary House Hotel",
+        "The Wigmore",
+        "New Market Ale House"
+      ],
+      "quotes": {
+        "The Bull & The Hide": "'1. The Bull & The Hide (City)' - list is alphabetical, so carries no rank. 'The third floor features seven rooms'",
+        "Fox & Anchor": "'7. The Fox and Anchor (Clerkenwell)'",
+        "The Hero of Maida": "'10. The Hero Of Maida (Maida Vale)' - the operator's own site shows no rooms as of 19 Dec 2026",
+        "The Sanctuary House Hotel": "'17. The Sanctuary House (Westminster)'",
+        "The Wigmore": "'18. The Wigmore (Marylebone)' - a pub inside The Langham hotel; its rooms are the hotel's, so not a pub with rooms in this guide's sense",
+        "The Pack and Carriage": "'15. The Pack and Carriage (London City Center)' - the operator calls its ground floor a bar, never a pub"
+      }
+    },
+    {
+      "name": "DesignMyNight - The Best Pubs With Hotel Rooms in London",
+      "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+      "scope": "pubs-with-rooms",
+      "published": "modified 2025-10-07, by Scarlett Welch",
+      "names": [
+        "Fox Connaught",
+        "The Pilot, Greenwich",
+        "The Bedford, Balham",
+        "The Sanctuary House Hotel",
+        "Dog & Fox",
+        "The Alma, Wandsworth",
+        "The Grazing Goat",
+        "White Hart Hotel, Hampton Wick",
+        "The Distillery",
+        "Aragon House",
+        "The Coach & Horses, Kew",
+        "Brook Green Hotel",
+        "The Old Ship, Hackney",
+        "Drayton Court Hotel",
+        "The Orange",
+        "The Counting House",
+        "The Windmill Clapham",
+        "The Half Moon, Herne Hill",
+        "Fox & Anchor",
+        "The Wellington Hotel",
+        "The Wigmore",
+        "The Culpeper",
+        "The Buxton"
+      ],
+      "quotes": {
+        "Fox Connaught": "'17 comfortable rooms', near London City Airport. DesignMyNight is a listings platform with venue offers; unordered.",
+        "The Bedford, Balham": "'The Bedford' - Balham",
+        "Dog & Fox": "'The Dog and Fox' - 'the 28 boutique-style spaces'",
+        "The Grazing Goat": "'The Grazing Goat Marylebone'",
+        "White Hart Hotel, Hampton Wick": "'White Hart Hotel' in Kingston upon Thames, close to Hampton Court Palace (DMN files it under Surrey; the postal address is in the Royal Borough of Kingston, Greater London)",
+        "The Distillery": "Portobello Road 'multi-level bar, restaurant and hotel' - the operator's own site shows no rooms as of 19 Dec 2026",
+        "The Coach & Horses, Kew": "'31 country-look bedrooms'",
+        "Brook Green Hotel": "'Brook Green' - 'Choose from 17 gorgeous bedrooms'",
+        "The Old Ship, Hackney": "'The Old Ship Inn' - Hackney",
+        "Drayton Court Hotel": "'27 beautifully-designed rooms'",
+        "The Orange": "'The Orange: Belgravia Gastropub & Boutique Hotel'",
+        "The Windmill Clapham": "'42 stylish bedrooms'",
+        "The Wellington Hotel": "'Wellington Waterloo'",
+        "The Wigmore": "Inside The Langham; not a pub with rooms in this guide's sense"
+      },
+      "excludedNames": {
+        "King's Arms Woodstock": "Woodstock, Oxfordshire - not London (trap 12)"
+      }
+    },
+    {
+      "name": "The Spectator - London's best pubs with rooms (Mark Mason)",
+      "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+      "scope": "pubs-with-rooms",
+      "published": "2021-09-15",
+      "names": [
+        "The Counting House",
+        "The One Tun",
+        "The Sanctuary House Hotel",
+        "The Grafton Arms",
+        "The Buxton",
+        "The Culpeper"
+      ],
+      "quotes": {
+        "The Counting House": "Fuller's pub that 'still boasts the safe and deposit boxes from its days as Prescott's Bank'; rooms named after coins",
+        "The One Tun": "'The most requested room is the one with its own cosy roof terrace'",
+        "The Sanctuary House Hotel": "'The Sanctuary House' - 'a hit with families coming to London for the sights'",
+        "The Grafton Arms": "'It's been an inn since 1792'",
+        "The Buxton": "Shared entry 'The Buxton / The Culpeper' - room keys carry the binary codes that operated the looms",
+        "The Culpeper": "Shared entry with The Buxton - 'grows its own produce on the roof'"
+      }
+    },
+    {
+      "name": "Influence (CIPR) - Sleep it off: five great London pubs with bedrooms (Ali Catterall)",
+      "url": "https://influenceonline.co.uk/2026/11/06/sleep-it-off-five-great-london-pubs-with-bedrooms",
+      "scope": "pubs-with-rooms",
+      "published": "2026-11-06",
+      "names": [
+        "The Grafton Arms",
+        "Fox & Anchor",
+        "The Windmill Clapham",
+        "The Alma, Wandsworth",
+        "The Princess Royal"
+      ],
+      "quotes": {
+        "The Grafton Arms": "'licensed since 1792 ... 11 bedrooms upstairs'",
+        "Fox & Anchor": "'The Fox & Anchor, Clerkenwell' - 'just six boutique bedrooms squirrelled away above the bar'",
+        "The Windmill Clapham": "'The Windmill, Clapham' - '42 eclectic, boutique-style bedrooms, including 13 dog-friendly rooms'",
+        "The Alma, Wandsworth": "'The Alma, Wandsworth' - '23 boutique-style bedrooms'",
+        "The Princess Royal": "'The Princess Royal, Notting Hill' - 'just four boutique bedrooms'"
+      }
+    },
+    {
+      "name": "The Independent - 18 best pubs with rooms for cosy winter breaks (London entries)",
+      "url": "https://www.independent.co.uk/travel/uk/best-cosy-pubs-uk-b3096950.html",
+      "scope": "pubs-with-rooms",
+      "published": "2026-12-05",
+      "names": [
+        "The Bedford, Balham",
+        "The Culpeper",
+        "The Princess Royal"
+      ],
+      "quotes": {
+        "The Bedford, Balham": "'9. The Bedford, London' - a national list of 18; only the three London entries are recorded (trap 12). The numbering is the article's order.",
+        "The Culpeper": "'10. The Culpeper, London'",
+        "The Princess Royal": "'11. The Princess Royal, London'"
+      }
+    },
+    {
+      "name": "Luxury London - The cosiest UK pubs with rooms (London entry)",
+      "url": "https://luxurylondon.co.uk/travel/uk/best-uk-pubs-with-rooms/",
+      "scope": "pubs-with-rooms",
+      "published": "2024-12-04, modified 2025-03-31",
+      "names": [
+        "The Bull & Last"
+      ],
+      "quotes": {
+        "The Bull & Last": "'The Bull and Last, London' - the only London entry on a national list of 12"
+      }
+    },
+    {
+      "name": "Good Hotel Guide - Best gastro pubs with rooms in London",
+      "url": "https://www.goodhotelguide.com/gastro-pubs-with-rooms/london/",
+      "scope": "pubs-with-rooms",
+      "published": "undated category page",
+      "names": [
+        "The Buxton"
+      ],
+      "quotes": {
+        "The Buxton": "The only London property in the Good Hotel Guide's gastro-pubs-with-rooms category"
+      }
+    },
+    {
+      "name": "Seeker - The Best Historic Pubs In London You Can Actually Sleep In",
+      "url": "https://seeker.io/article/historic-london-pubs/",
+      "scope": "pubs-with-rooms",
+      "published": "2019-05-15",
+      "names": [
+        "The Wellington Hotel",
+        "Horse & Stables",
+        "St Christopher's Inn",
+        "The Ship Inn, Isle of Dogs",
+        "Fox & Anchor"
+      ],
+      "quotes": {
+        "Horse & Stables": "A St Christopher's hostel above a pub on Westminster Bridge Road",
+        "St Christopher's Inn": "Hostel above a pub - Borough"
+      }
+    },
+    {
+      "name": "Travel with Ben - I Slept in a London PUB!",
+      "url": "https://www.youtube.com/@TravelWithBen121",
+      "scope": "pubs-with-rooms",
+      "published": "2024-11-17, video t_yWzzFE9OU",
+      "names": [
+        "The Grange, Bermondsey"
+      ],
+      "quotes": {
+        "The Grange, Bermondsey": "Chapter '19:00 The Grange' - stayed in a 'standard double room with shared bathroom'. Description links a booking aggregator but discloses no gifting."
+      }
+    },
+    {
+      "name": "Empty Besters Travel - Sanctuary House Hotel and Fullers Pub. Initial room tour",
+      "url": "https://www.youtube.com/@EmptyBesters",
+      "scope": "pubs-with-rooms",
+      "published": "2024-09-15, video z5dfmMjiqFs",
+      "names": [
+        "The Sanctuary House Hotel"
+      ],
+      "quotes": {
+        "The Sanctuary House Hotel": "'We just checked into the Sanctuary House in Westminster London where we'll spend the next several days' - 'this well-situated and priced hotel'"
+      }
+    },
+    {
+      "name": "Hotel Rooms Insider - The One Tun Pub & Rooms, Room #8",
+      "url": "https://www.youtube.com/@hotelroomsinsider",
+      "scope": "pubs-with-rooms",
+      "published": "2022-12-13, video nvIXJc2ghko",
+      "names": [
+        "The One Tun"
+      ],
+      "quotes": {
+        "The One Tun": "'The One Ton Pub & Rooms London Inside Hotel Boutique Room #8 Top Floor King' - a room tour; the channel says its videos are unbiased and carry no sponsor disclosure"
+      }
+    },
+    {
+      "name": "The Surtuks (TikTok) - The Lauriston new guest rooms",
+      "url": "https://www.tiktok.com/@thesurtuks",
+      "scope": "pubs-with-rooms",
+      "published": "2026, video 7709103322606750998",
+      "names": [
+        "The Lauriston"
+      ],
+      "quotes": {
+        "The Lauriston": "'We got to spend our Friday night at the new guest rooms at @thelauristonpub and WE LOVED IT!' No ad or gifted tag, but 'got to' may mean an invited stay; the guide does not rank The Lauriston on this source."
+      }
+    }
+  ],
+  "declined": [
+    {
+      "name": "TripHunter - The Kings Arms Pub & Boutique Rooms Hotel London Review",
+      "url": "https://www.youtube.com/watch?v=oBYKiYRe7_s",
+      "why": "A templated hotel-review channel whose description is six affiliate booking links (Booking.com, Hotels.com, Agoda, Tripadvisor, Trivago, Trip.com); not a visit."
+    },
+    {
+      "name": "The Independent - The Big Six: London pubs with rooms",
+      "url": "https://www.independent.co.uk/travel/hotels/the-big-six-london-pubs-with-rooms-2232298.html",
+      "why": "Published 5 March 2011; too old to say anything about which pubs let rooms now."
+    },
+    {
+      "name": "Best Place To Stay In London (YouTube, Sussex Arms and Pride of Paddington videos)",
+      "url": "https://www.youtube.com/@Stayinpaddington",
+      "why": "Pub-interior clips promoting a Paddington hotel site; neither video is about staying in the pub."
+    }
+  ]
+}

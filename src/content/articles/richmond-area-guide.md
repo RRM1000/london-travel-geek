@@ -242,3 +242,5 @@ A quiet, green base with a slow commute — best if you are staying a week or mo
 - **Richmond town centre** — Small hotels and inns near the green and the river.
 - **Richmond Hill** — A few larger hotels with the view, at a premium.
 - **Kew** — Two stops north, cheaper, and next to the Botanic Gardens.
+
+Two Young's pubs let rooms: The Orange Tree, a minute from Richmond station, and The Coach & Horses on Kew Green. See [pubs with rooms in London](/articles/pubs-with-rooms-london/).

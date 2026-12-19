@@ -37441,6 +37441,205 @@
       }
     ]
   },
+  "sushisambaherontower": {
+    "name": "SUSHISAMBA Heron Tower",
+    "topics": [
+      "breakfast-brunch",
+      "family-restaurants",
+      "fusion",
+      "hotels-covent-garden",
+      "instagrammable",
+      "japanese",
+      "late-night",
+      "peruvian",
+      "rooftop",
+      "rooftop-bars",
+      "sushi"
+    ],
+    "sourceCount": 20,
+    "tierSpread": "A1 B9 C9 E1",
+    "tierCount": 4,
+    "hasAward": true,
+    "byTopic": {
+      "breakfast-brunch": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "family-restaurants": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "fusion": {
+        "sourceCount": 3,
+        "tierSpread": "B2 E1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "hotels-covent-garden": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "instagrammable": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "japanese": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "late-night": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "peruvian": {
+        "sourceCount": 3,
+        "tierSpread": "A1 B1 C1",
+        "tierCount": 3,
+        "hasAward": true
+      },
+      "rooftop-bars": {
+        "sourceCount": 6,
+        "tierSpread": "B3 C3",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "rooftop": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "sushi": {
+        "sourceCount": 5,
+        "tierSpread": "A1 B2 C1 E1",
+        "tierCount": 4,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Harden's",
+        "url": "https://www.hardens.com/restaurants/london/peruvian/",
+        "quote": "'Fun but fully priced'... 'its luxurious Latino-meets-Japanese bites are super-moreish and consistently good.'"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-brunch-london_9457"
+      },
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/london-fusion-menus/",
+        "quote": "Labelled 'Japanese, Brazilian & Peruvian'."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/reviews/sushisamba",
+        "quote": "Rated 3. 'The views are undeniably excellent. Almost everything else is appalling.' Named, not endorsed."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-japanese-restaurants-london/"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
+        "quote": "#20 of 20. 'Might not be the most authentic or traditional, but it's a hell of a lot of fun.' Peruvian-Brazilian-Japanese, skewing Japanese."
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/uk/best-rooftop-bars-in-london",
+        "quote": "As written: 'Sushisamba (Heron Tower)'."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/rooftop-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Sauce",
+        "url": "https://thesaucemag.com/london-rooftop-restaurants/"
+      },
+      {
+        "tier": "B",
+        "source": "Conde Nast Traveller",
+        "url": "https://www.cntraveller.com/gallery/best-sushi-london"
+      },
+      {
+        "tier": "C",
+        "source": "Silver Spoon London",
+        "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html"
+      },
+      {
+        "tier": "C",
+        "source": "Sunny in London",
+        "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
+      },
+      {
+        "tier": "C",
+        "source": "anoushkaprobyn.com",
+        "url": "https://anoushkaprobyn.com/beautiful-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Balance Journal",
+        "url": "https://balancejournal.co/food-drink/best-japanese-restaurants-london"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/late-night-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The Rooftop Guide",
+        "url": "https://www.therooftopguide.com/rooftop-bars-in-london.html",
+        "quote": "As written: 'Sushisamba'."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/best-rooftop-bars-in-london/",
+        "quote": "As written: 'Sushisamba London'."
+      },
+      {
+        "tier": "C",
+        "source": "East London Girl",
+        "url": "https://eastlondongirl.com/11-best-rooftops-in-london/",
+        "quote": "As written: 'Sushi Samba'."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/rooftop-restaurants-london/"
+      },
+      {
+        "tier": "E",
+        "source": "Reddit",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1u4idlx/looking_for_great_fusion_restaurants_for_meet_the/",
+        "quote": "Named by three commenters."
+      }
+    ]
+  },
   "agrodolce": {
     "name": "Agrodolce",
     "topics": [
@@ -43978,11 +44177,12 @@
       "british",
       "gastropub-food",
       "hotels",
+      "pubs-with-rooms",
       "scotch-eggs",
       "sunday-roast"
     ],
-    "sourceCount": 7,
-    "tierSpread": "A2 B3 C2",
+    "sourceCount": 9,
+    "tierSpread": "A2 B4 C3",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -44002,6 +44202,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
         "hasAward": false
       },
       "scotch-eggs": {
@@ -44047,6 +44253,12 @@
         "url": "https://observer.com/list/london-england-best-gastropubs/"
       },
       {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/travel/uk/best-uk-pubs-with-rooms/",
+        "quote": "'The Bull and Last, London' - the only London entry on a national list of 12"
+      },
+      {
         "tier": "C",
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/2026012714793/Gastroblog/Latest-news/uk-top-50-gastrpoubs-announced-london-devonshire"
@@ -44055,6 +44267,12 @@
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'3. The Bull & Last, Highgate'"
       }
     ]
   },
@@ -110363,188 +110581,6 @@
       }
     ]
   },
-  "sushisambaherontower": {
-    "name": "SUSHISAMBA Heron Tower",
-    "topics": [
-      "family-restaurants",
-      "fusion",
-      "hotels-covent-garden",
-      "instagrammable",
-      "japanese",
-      "late-night",
-      "peruvian",
-      "rooftop",
-      "rooftop-bars"
-    ],
-    "sourceCount": 19,
-    "tierSpread": "A1 B8 C9 E1",
-    "tierCount": 4,
-    "hasAward": true,
-    "byTopic": {
-      "family-restaurants": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "fusion": {
-        "sourceCount": 3,
-        "tierSpread": "B2 E1",
-        "tierCount": 2,
-        "hasAward": false
-      },
-      "hotels-covent-garden": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "instagrammable": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "japanese": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "late-night": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "peruvian": {
-        "sourceCount": 3,
-        "tierSpread": "A1 B1 C1",
-        "tierCount": 3,
-        "hasAward": true
-      },
-      "rooftop-bars": {
-        "sourceCount": 6,
-        "tierSpread": "B3 C3",
-        "tierCount": 2,
-        "hasAward": false
-      },
-      "rooftop": {
-        "sourceCount": 5,
-        "tierSpread": "B3 C2",
-        "tierCount": 2,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "Harden's",
-        "url": "https://www.hardens.com/restaurants/london/peruvian/",
-        "quote": "'Fun but fully priced'... 'its luxurious Latino-meets-Japanese bites are super-moreish and consistently good.'"
-      },
-      {
-        "tier": "B",
-        "source": "The Handbook",
-        "url": "https://www.thehandbook.com/london-fusion-menus/",
-        "quote": "Labelled 'Japanese, Brazilian & Peruvian'."
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/reviews/sushisamba",
-        "quote": "Rated 3. 'The views are undeniably excellent. Almost everything else is appalling.' Named, not endorsed."
-      },
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
-        "quote": "#20 of 20. 'Might not be the most authentic or traditional, but it's a hell of a lot of fun.' Peruvian-Brazilian-Japanese, skewing Japanese."
-      },
-      {
-        "tier": "B",
-        "source": "BBC Good Food",
-        "url": "https://www.bbcgoodfood.com/travel/uk/best-rooftop-bars-in-london",
-        "quote": "As written: 'Sushisamba (Heron Tower)'."
-      },
-      {
-        "tier": "B",
-        "source": "SquareMeal",
-        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-rooftop-bars-in-london_9520",
-        "quote": "As written: 'SUSHISAMBA, City of London'."
-      },
-      {
-        "tier": "B",
-        "source": "Country & Town House",
-        "url": "https://www.countryandtownhouse.com/food-and-drink/roof-terraces-london/",
-        "quote": "As written: 'SUSHISAMBA City'."
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/rooftop-restaurants-london"
-      },
-      {
-        "tier": "B",
-        "source": "The Sauce",
-        "url": "https://thesaucemag.com/london-rooftop-restaurants/"
-      },
-      {
-        "tier": "C",
-        "source": "Silver Spoon London",
-        "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html"
-      },
-      {
-        "tier": "C",
-        "source": "Sunny in London",
-        "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
-      },
-      {
-        "tier": "C",
-        "source": "anoushkaprobyn.com",
-        "url": "https://anoushkaprobyn.com/beautiful-restaurants-in-london/"
-      },
-      {
-        "tier": "C",
-        "source": "Balance Journal",
-        "url": "https://balancejournal.co/food-drink/best-japanese-restaurants-london"
-      },
-      {
-        "tier": "C",
-        "source": "London x London",
-        "url": "https://www.londonxlondon.com/late-night-restaurants-london/"
-      },
-      {
-        "tier": "C",
-        "source": "The Rooftop Guide",
-        "url": "https://www.therooftopguide.com/rooftop-bars-in-london.html",
-        "quote": "As written: 'Sushisamba'."
-      },
-      {
-        "tier": "C",
-        "source": "The Nudge",
-        "url": "https://thenudge.com/best-rooftop-bars-in-london/",
-        "quote": "As written: 'Sushisamba London'."
-      },
-      {
-        "tier": "C",
-        "source": "East London Girl",
-        "url": "https://eastlondongirl.com/11-best-rooftops-in-london/",
-        "quote": "As written: 'Sushi Samba'."
-      },
-      {
-        "tier": "C",
-        "source": "Secret London",
-        "url": "https://secretldn.com/rooftop-restaurants-london/"
-      },
-      {
-        "tier": "E",
-        "source": "Reddit",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1u4idlx/looking_for_great_fusion_restaurants_for_meet_the/",
-        "quote": "Named by three commenters."
-      }
-    ]
-  },
   "nobu": {
     "name": "Nobu",
     "topics": [
@@ -124499,12 +124535,13 @@
       "hotels-budget",
       "hotels-shoreditch",
       "most-beautiful-pubs",
+      "pubs-with-rooms",
       "rooftop",
       "rooftop-bars",
       "sunday-roast"
     ],
-    "sourceCount": 19,
-    "tierSpread": "B10 C7 D2",
+    "sourceCount": 22,
+    "tierSpread": "B12 C8 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -124536,6 +124573,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
         "hasAward": false
       },
       "rooftop-bars": {
@@ -124589,7 +124632,19 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/rooftop-bars-london"
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+        "quote": "Shared entry with The Buxton - 'grows its own produce on the roof'"
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/travel/uk/best-cosy-pubs-uk-b3096950.html",
+        "quote": "'10. The Culpeper, London'"
       },
       {
         "tier": "B",
@@ -124639,6 +124694,12 @@
         "tier": "C",
         "source": "Secret London",
         "url": "https://secretldn.com/prettiest-pubs-london/"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'6. The Culpeper, Spitalfields'"
       },
       {
         "tier": "C",
@@ -125072,11 +125133,12 @@
     "topics": [
       "gastropub-food",
       "most-beautiful-pubs",
+      "pubs-with-rooms",
       "scotch-eggs",
       "sports-bars"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B3 C3",
+    "sourceCount": 7,
+    "tierSpread": "B3 C4",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -125090,6 +125152,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       },
       "scotch-eggs": {
@@ -125114,8 +125182,8 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
-        "quote": "Masala Scotch egg."
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "Inside The Langham; not a pub with rooms in this guide's sense"
       },
       {
         "tier": "B",
@@ -125137,6 +125205,12 @@
         "tier": "C",
         "source": "Secret London",
         "url": "https://secretldn.com/prettiest-pubs-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/",
+        "quote": "'18. The Wigmore (Marylebone)' - a pub inside The Langham hotel; its rooms are the hotel's, so not a pub with rooms in this guide's sense"
       }
     ]
   },
@@ -125968,10 +126042,11 @@
       "gastropub-food",
       "hotels",
       "hotels-notting-hill",
-      "most-beautiful-pubs"
+      "most-beautiful-pubs",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B1 C5",
+    "sourceCount": 9,
+    "tierSpread": "B3 C6",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -125998,6 +126073,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
@@ -126005,6 +126086,18 @@
         "tier": "B",
         "source": "Olive Magazine",
         "url": "https://www.olivemagazine.com/restaurants/london/best-london-pubs/"
+      },
+      {
+        "tier": "B",
+        "source": "Influence (CIPR)",
+        "url": "https://influenceonline.co.uk/2026/11/06/sleep-it-off-five-great-london-pubs-with-bedrooms",
+        "quote": "'The Princess Royal, Notting Hill' - 'just four boutique bedrooms'"
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/travel/uk/best-cosy-pubs-uk-b3096950.html",
+        "quote": "'11. The Princess Royal, London'"
       },
       {
         "tier": "C",
@@ -126030,6 +126123,12 @@
         "tier": "C",
         "source": "Secret London",
         "url": "https://secretldn.com/prettiest-pubs-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The Hotel Guru",
+        "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-pubs-with-rooms",
+        "quote": "'The Princess Royal Pub & Restaurant'"
       }
     ]
   },
@@ -146366,25 +146465,55 @@
   "icco": {
     "name": "Icco",
     "topics": [
-      "halal"
+      "halal",
+      "italian",
+      "pizza"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
+    "sourceCount": 4,
+    "tierSpread": "A1 C2 D1",
+    "tierCount": 3,
+    "hasAward": true,
     "byTopic": {
       "halal": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "italian": {
+        "sourceCount": 2,
+        "tierSpread": "A1 C1",
+        "tierCount": 2,
+        "hasAward": true
+      },
+      "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "A",
+        "source": "Harden's",
+        "url": "https://www.hardens.com/az/restaurants/london/w1/icco-pizza.htm"
+      },
+      {
         "tier": "C",
         "source": "halalgirlabouttown.com",
         "url": "https://www.halalgirlabouttown.com/20-affordable-halal-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Berkeley Square Barbarian",
+        "url": "https://www.berkeleysquarebarbarian.com/2024/10/11/icco-pizza-london/",
+        "quote": "cheap does not mean poor quality - whole 12-inch pizzas from £6.50, serving Goodge Street since 1999"
+      },
+      {
+        "tier": "D",
+        "source": "Harrison Webb (YouTube)",
+        "url": "https://www.youtube.com/@HarrisonWebb97"
       }
     ]
   },
@@ -152586,14 +152715,21 @@
     "name": "St. Christopher's Inn",
     "topics": [
       "hostels",
+      "pubs-with-rooms",
       "sports-bars"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hostels": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
@@ -152617,6 +152753,12 @@
         "tier": "C",
         "source": "nomadicmick.com",
         "url": "https://www.nomadicmick.com/best-hostels-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Seeker",
+        "url": "https://seeker.io/article/historic-london-pubs/",
+        "quote": "Hostel above a pub - Borough"
       }
     ]
   },
@@ -161794,7 +161936,8 @@
     "name": "The Drayton Court Hotel",
     "topics": [
       "hotels-budget",
-      "pub-gardens"
+      "pub-gardens",
+      "pubs-with-rooms"
     ],
     "sourceCount": 3,
     "tierSpread": "B2 C1",
@@ -161808,6 +161951,12 @@
         "hasAward": false
       },
       "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -162191,10 +162340,11 @@
     "topics": [
       "hotels",
       "hotels-budget",
+      "pubs-with-rooms",
       "wine-bars"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
+    "sourceCount": 9,
+    "tierSpread": "B6 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -162208,6 +162358,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 4,
+        "tierSpread": "B3 C1",
+        "tierCount": 2,
         "hasAward": false
       },
       "wine-bars": {
@@ -162232,6 +162388,23 @@
       },
       {
         "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+        "quote": "Shared entry 'The Buxton / The Culpeper' - room keys carry the binary codes that operated the looms"
+      },
+      {
+        "tier": "B",
+        "source": "Good Hotel Guide",
+        "url": "https://www.goodhotelguide.com/gastro-pubs-with-rooms/london/",
+        "quote": "The only London property in the Good Hotel Guide's gastro-pubs-with-rooms category"
+      },
+      {
+        "tier": "B",
         "source": "The Handbook",
         "url": "https://www.thehandbook.com/best-wine-bars-in-london/"
       },
@@ -162245,6 +162418,11 @@
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
@@ -162651,16 +162829,23 @@
     ]
   },
   "bedfordbalham": {
-    "name": "The Bedford Balham",
+    "name": "The Bedford, Balham",
     "topics": [
-      "hotels-budget"
+      "hotels-budget",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
+    "sourceCount": 4,
+    "tierSpread": "B4",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "hotels-budget": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 2,
         "tierSpread": "B2",
         "tierCount": 1,
@@ -162679,6 +162864,18 @@
         "source": "Glamour UK",
         "url": "https://www.glamourmagazine.co.uk/gallery/affordable-london-hotels",
         "quote": "'A live music venue with rooms'. Doubles from £119."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'The Bedford' - Balham"
+      },
+      {
+        "tier": "B",
+        "source": "The Independent",
+        "url": "https://www.independent.co.uk/travel/uk/best-cosy-pubs-uk-b3096950.html",
+        "quote": "'9. The Bedford, London' - a national list of 18; only the three London entries are recorded (trap 12). The numbering is the article's order."
       }
     ]
   },
@@ -163672,10 +163869,11 @@
     "name": "Brook Green Hotel",
     "topics": [
       "hotels",
-      "hotels-budget"
+      "hotels-budget",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -163690,6 +163888,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
@@ -163698,6 +163902,12 @@
         "source": "Suitcase",
         "url": "https://www.suitcasemag.com/best-affordable-hotels-london/",
         "quote": "A pub with 17 bedrooms, Hammersmith. Rooms from £105."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'Brook Green' - 'Choose from 17 gorgeous bedrooms'"
       },
       {
         "tier": "C",
@@ -163862,10 +164072,11 @@
     "topics": [
       "hotels",
       "hotels-budget",
-      "pub-gardens"
+      "pub-gardens",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
+    "sourceCount": 4,
+    "tierSpread": "B3 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -163886,6 +164097,12 @@
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
@@ -163899,6 +164116,12 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/beer-gardens-london"
+      },
+      {
+        "tier": "B",
+        "source": "Influence (CIPR)",
+        "url": "https://influenceonline.co.uk/2026/11/06/sleep-it-off-five-great-london-pubs-with-bedrooms",
+        "quote": "'The Windmill, Clapham' - '42 eclectic, boutique-style bedrooms, including 13 dog-friendly rooms'"
       },
       {
         "tier": "C",
@@ -165184,16 +165407,23 @@
     ]
   },
   "victoriainnpeckham": {
-    "name": "The Victoria Inn Peckham",
+    "name": "The Victoria Inn, Peckham",
     "topics": [
-      "hotels-budget"
+      "hotels-budget",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C2",
+    "sourceCount": 3,
+    "tierSpread": "C3",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "hotels-budget": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 2,
         "tierSpread": "C2",
         "tierCount": 1,
@@ -165212,6 +165442,12 @@
         "source": "Love and London",
         "url": "https://loveandlondon.com/london-budget-hotels/",
         "quote": "2026 page, 'Victoria Inn, Peckham' - a pub dating from 1878 with 15 rooms."
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'11. The Victoria Inn, Peckham'"
       }
     ]
   },
@@ -165219,7 +165455,8 @@
     "name": "The Tommyfield",
     "topics": [
       "hotels",
-      "hotels-budget"
+      "hotels-budget",
+      "pubs-with-rooms"
     ],
     "sourceCount": 2,
     "tierSpread": "C2",
@@ -165233,6 +165470,12 @@
         "hasAward": false
       },
       "hotels": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
@@ -165405,11 +165648,12 @@
   "coachandhorseskew": {
     "name": "The Coach and Horses Kew",
     "topics": [
-      "hotels-budget"
+      "hotels-budget",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hotels-budget": {
@@ -165417,14 +165661,31 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'31 country-look bedrooms'"
+      },
       {
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-cool-budget-hotels",
         "quote": "Budget page, 'The Coach and Horses, London' - a Georgian pub with rooms opposite Kew Gardens. From £136."
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
@@ -166934,14 +167195,21 @@
   "madhatterhotel": {
     "name": "The Mad Hatter Hotel",
     "topics": [
-      "hotels-budget"
+      "hotels-budget",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
+    "sourceCount": 2,
+    "tierSpread": "C2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "hotels-budget": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
@@ -166954,6 +167222,11 @@
         "source": "The Travel Hack",
         "url": "https://www.thetravelhack.com/uk/10-best-cheap-hotels-in-london/",
         "quote": "'just 12 rooms above this classic British pub'. From £80."
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
@@ -170871,11 +171144,12 @@
     "topics": [
       "hotels-budget",
       "hotels-covent-garden",
-      "hotels-westminster"
+      "hotels-westminster",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B1 C2 E1",
-    "tierCount": 3,
+    "sourceCount": 8,
+    "tierSpread": "B3 C3 D1 E1",
+    "tierCount": 4,
     "hasAward": false,
     "byTopic": {
       "hotels-budget": {
@@ -170895,6 +171169,12 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C1 D1",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
@@ -170902,6 +171182,17 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/hotels/the-best-hotels-in-westminster"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+        "quote": "'The Sanctuary House' - 'a hit with families coming to London for the sights'"
       },
       {
         "tier": "C",
@@ -170912,6 +171203,18 @@
         "tier": "C",
         "source": "Santorini Dave",
         "url": "https://santorinidave.com/westminster-hotels"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/",
+        "quote": "'17. The Sanctuary House (Westminster)'"
+      },
+      {
+        "tier": "D",
+        "source": "Empty Besters Travel (YouTube)",
+        "url": "https://www.youtube.com/@EmptyBesters",
+        "quote": "'We just checked into the Sanctuary House in Westminster London where we'll spend the next several days' - 'this well-situated and priced hotel'"
       },
       {
         "tier": "E",
@@ -188276,10 +188579,11 @@
   "distillery": {
     "name": "The Distillery",
     "topics": [
-      "hotels-notting-hill"
+      "hotels-notting-hill",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -188288,6 +188592,12 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -188295,6 +188605,12 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/hotels/the-best-hotels-in-notting-hill"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "Portobello Road 'multi-level bar, restaurant and hotel' - the operator's own site shows no rooms as of 19 Dec 2026"
       },
       {
         "tier": "C",
@@ -195266,7 +195582,8 @@
   "tulsehillhotel": {
     "name": "Tulse Hill Hotel",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
     "sourceCount": 1,
     "tierSpread": "C1",
@@ -195274,6 +195591,12 @@
     "hasAward": false,
     "byTopic": {
       "hotels": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
@@ -195366,11 +195689,12 @@
   "dogandfox": {
     "name": "The Dog and Fox",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C2",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hotels": {
@@ -195378,9 +195702,21 @@
         "tierSpread": "C2",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'The Dog and Fox' - 'the 28 boutique-style spaces'"
+      },
       {
         "tier": "C",
         "source": "The Hotel Guru",
@@ -195390,6 +195726,12 @@
         "tier": "C",
         "source": "Love and London",
         "url": "https://loveandlondon.com/cool-hotels-in-south-london/"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'8. Dog and Fox, Wimbledon'"
       }
     ]
   },
@@ -195471,7 +195813,8 @@
   "hayden": {
     "name": "The Hayden",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
     "sourceCount": 1,
     "tierSpread": "C1",
@@ -195479,6 +195822,12 @@
     "hasAward": false,
     "byTopic": {
       "hotels": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
@@ -195746,11 +196095,12 @@
   "grazinggoat": {
     "name": "The Grazing Goat",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hotels": {
@@ -195758,24 +196108,48 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'The Grazing Goat Marylebone'"
+      },
+      {
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'10. The Grazing Goat, Marylebone'"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
   "orange": {
     "name": "The Orange",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hotels": {
@@ -195783,13 +196157,36 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C3",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'The Orange: Belgravia Gastropub & Boutique Hotel'"
+      },
+      {
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'2. The Orange, Belgravia'"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
@@ -195896,11 +196293,12 @@
   "foxandanchor": {
     "name": "Fox & Anchor",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 6,
+    "tierSpread": "B2 C4",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "hotels": {
@@ -195908,13 +196306,47 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 6,
+        "tierSpread": "B2 C4",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Influence (CIPR)",
+        "url": "https://influenceonline.co.uk/2026/11/06/sleep-it-off-five-great-london-pubs-with-bedrooms",
+        "quote": "'The Fox & Anchor, Clerkenwell' - 'just six boutique bedrooms squirrelled away above the bar'"
+      },
+      {
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'1. The Fox and Anchor, Farringdon' (numbered 1-11; the numbering reads as a running order, not a judged rank)"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/",
+        "quote": "'7. The Fox and Anchor (Clerkenwell)'"
+      },
+      {
+        "tier": "C",
+        "source": "Seeker",
+        "url": "https://seeker.io/article/historic-london-pubs/"
       }
     ]
   },
@@ -196021,11 +196453,12 @@
   "onetun": {
     "name": "The One Tun",
     "topics": [
-      "hotels"
+      "hotels",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 5,
+    "tierSpread": "B1 C3 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "hotels": {
@@ -196033,13 +196466,42 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 5,
+        "tierSpread": "B1 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+        "quote": "'The most requested room is the one with its own cosy roof terrace'"
+      },
+      {
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'7. The One Tun, Farringdon'"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
+      },
+      {
+        "tier": "D",
+        "source": "Hotel Rooms Insider (YouTube)",
+        "url": "https://www.youtube.com/@hotelroomsinsider",
+        "quote": "'The One Ton Pub & Rooms London Inside Hotel Boutique Room #8 Top Floor King' - a room tour; the channel says its videos are unbiased and carry no sponsor disclosure"
       }
     ]
   },
@@ -196122,10 +196584,11 @@
     "name": "The Clerk and Well",
     "topics": [
       "hotels",
-      "pub-gardens"
+      "pub-gardens",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 4,
+    "tierSpread": "B1 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -196140,6 +196603,12 @@
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "C3",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -196152,6 +196621,17 @@
         "tier": "C",
         "source": "The Hotel Guru",
         "url": "https://www.thehotelguru.com/best-hotels-in/united-kingdom/london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'4. Clerk & Well, Clerkenwell'"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
@@ -207363,15 +207843,15 @@
     "topics": [
       "japanese"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "japanese": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -207380,6 +207860,11 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-japanese-restaurants"
+      },
+      {
+        "tier": "C",
+        "source": "Washoku Guide",
+        "url": "https://washoku-guide.com/cities/london/izakaya"
       }
     ]
   },
@@ -226401,11 +226886,12 @@
     "name": "The Half Moon, Herne Hill",
     "topics": [
       "most-beautiful-pubs",
-      "pub-gardens"
+      "pub-gardens",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 2,
-    "tierSpread": "A1 B1",
-    "tierCount": 2,
+    "sourceCount": 4,
+    "tierSpread": "A1 B2 C1",
+    "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "most-beautiful-pubs": {
@@ -226418,6 +226904,12 @@
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -226432,6 +226924,17 @@
         "tier": "B",
         "source": "Country & Town House",
         "url": "https://www.countryandtownhouse.com/food-and-drink/best-beer-gardens-london/"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'9. The Half Moon, Herne Hill'"
       }
     ]
   },
@@ -227882,10 +228385,11 @@
     "name": "The Crown and Greyhound",
     "topics": [
       "most-beautiful-pubs",
-      "pub-gardens"
+      "pub-gardens",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 3,
-    "tierSpread": "A1 B1 C1",
+    "sourceCount": 4,
+    "tierSpread": "A1 B1 C2",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -227899,6 +228403,12 @@
         "sourceCount": 2,
         "tierSpread": "B1 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -227918,6 +228428,12 @@
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/londons-best-beer-gardens/"
+      },
+      {
+        "tier": "C",
+        "source": "A Lady in London",
+        "url": "https://www.aladyinlondon.com/2024/06/pubs-with-rooms-in-london.html",
+        "quote": "'5. The Crown & Greyhound, Dulwich'"
       }
     ]
   },
@@ -227977,11 +228493,12 @@
     "name": "The Alma, Wandsworth",
     "topics": [
       "most-beautiful-pubs",
+      "pubs-with-rooms",
       "sports-bars"
     ],
-    "sourceCount": 4,
-    "tierSpread": "A1 B3",
-    "tierCount": 2,
+    "sourceCount": 6,
+    "tierSpread": "A1 B4 C1",
+    "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "most-beautiful-pubs": {
@@ -227989,6 +228506,12 @@
         "tierSpread": "A1",
         "tierCount": 1,
         "hasAward": true
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
       },
       "sports-bars": {
         "sourceCount": 3,
@@ -228006,21 +228529,32 @@
       },
       {
         "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Influence (CIPR)",
+        "url": "https://influenceonline.co.uk/2026/11/06/sleep-it-off-five-great-london-pubs-with-bedrooms",
+        "quote": "'The Alma, Wandsworth' - '23 boutique-style bedrooms'"
+      },
+      {
+        "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/bars-and-pubs/rugby-pubs-in-london",
         "quote": "#13 of 16. As 'The Alma'. Wandsworth The Alma A landmark Young’s pub and rightly so, the large, Victorian-era Alma serves punters of all stripes gathered around a low, island b"
       },
       {
         "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/pubs/football-pubs-in-london",
-        "quote": "As 'The Alma Wandsworth'. 927 reviews Where: 499 Old York Road, Wandsworth, SW18 1TF Sports: football and tennis Subscriptions: Sky Sports Sporting emerald green tiles from the"
-      },
-      {
-        "tier": "B",
         "source": "Evening Standard",
         "url": "https://www.standard.co.uk/going-out/attractions/six-nations-pubs-bars-london-where-to-watch-b1266616.html",
         "quote": "As 'The Alma'. Named after the bloody battle which kicked off the Crimean War, few places display the hostile rivalries of the Six Nations better than The Alma. This"
+      },
+      {
+        "tier": "C",
+        "source": "The Hotel Guru",
+        "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-pubs-with-rooms",
+        "quote": "'The Alma' - a Victorian pub/hotel"
       }
     ]
   },
@@ -229630,11 +230164,12 @@
   "countinghouse": {
     "name": "The Counting House",
     "topics": [
-      "most-beautiful-pubs"
+      "most-beautiful-pubs",
+      "pubs-with-rooms"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "most-beautiful-pubs": {
@@ -229642,13 +230177,35 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+        "quote": "Fuller's pub that 'still boasts the safe and deposit boxes from its days as Prescott's Bank'; rooms named after coins"
+      },
+      {
         "tier": "C",
         "source": "Architectour Guide",
         "url": "https://architectourguide.com/blogs/london/step-inside-12-of-the-prettiest-pubs-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
       }
     ]
   },
@@ -246404,7 +246961,8 @@
   "aragonhouse": {
     "name": "Aragon House",
     "topics": [
-      "pub-gardens"
+      "pub-gardens",
+      "pubs-with-rooms"
     ],
     "sourceCount": 1,
     "tierSpread": "B1",
@@ -246412,6 +246970,12 @@
     "hasAward": false,
     "byTopic": {
       "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pubs-with-rooms": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -248188,6 +248752,545 @@
         "tier": "D",
         "source": "Ugo Arinzeh (YouTube)",
         "url": "https://www.youtube.com/@UgoArinzeh"
+      }
+    ]
+  },
+  "orangetreerichmond": {
+    "name": "The Orange Tree, Richmond",
+    "topics": [
+      "pubs-with-rooms",
+      "sports-bars"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B3 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/bars-and-pubs/rugby-pubs-in-london",
+        "quote": "#6 of 16. As 'The Orange Tree'. Richmond This Richmond boozer draws a civilised crowd of rugby fans, who will be gripped by the big screen during games. The pub also serves a hefty p"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/rugby-pubs-london",
+        "quote": "As 'The Orange Tree Richmond'. 506 reviews Buffalo Trace & Fever-Tree Ginger Ale on us Find out more The Orange Tree may be cutesy, it may be cosy and it may be overtly botanical, b"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/attractions/six-nations-pubs-bars-london-where-to-watch-b1266616.html",
+        "quote": "As 'The Orange Tree'. Best for Scotland fans Scottish pubs are few and far between in the capital, so your best bet is to find an area where you're likely to bump into like"
+      },
+      {
+        "tier": "C",
+        "source": "The Hotel Guru",
+        "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-pubs-with-rooms",
+        "quote": "'The Orange Tree' - the best rooms have free-standing baths"
+      }
+    ]
+  },
+  "pilotgreenwich": {
+    "name": "The Pilot, Greenwich",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "The Hotel Guru",
+        "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-pubs-with-rooms",
+        "quote": "'The Pilot' - a Georgian building with themed guest rooms"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
+      }
+    ]
+  },
+  "graftonarms": {
+    "name": "The Grafton Arms",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Spectator",
+        "url": "https://spectator.com/article/london-s-best-pubs-with-rooms/",
+        "quote": "'It's been an inn since 1792'"
+      },
+      {
+        "tier": "B",
+        "source": "Influence (CIPR)",
+        "url": "https://influenceonline.co.uk/2026/11/06/sleep-it-off-five-great-london-pubs-with-bedrooms",
+        "quote": "'licensed since 1792 ... 11 bedrooms upstairs'"
+      },
+      {
+        "tier": "C",
+        "source": "The Hotel Guru",
+        "url": "https://www.thehotelguru.com/best-hotels/united-kingdom/london-pubs-with-rooms"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
+      }
+    ]
+  },
+  "bullandthehide": {
+    "name": "The Bull & The Hide",
+    "topics": [
+      "pubs-with-rooms",
+      "scotch-eggs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/",
+        "quote": "'1. The Bull & The Hide (City)' - list is alphabetical, so carries no rank. 'The third floor features seven rooms'"
+      },
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "dukerooms": {
+    "name": "The Duke Rooms",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
+      }
+    ]
+  },
+  "heroofmaida": {
+    "name": "The Hero of Maida",
+    "topics": [
+      "pubs-with-rooms",
+      "sunday-roast"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "A1 C1",
+    "tierCount": 2,
+    "hasAward": true,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sunday-roast": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Estrella Damm Top 50 Gastropubs",
+        "url": "https://www.top50gastropubs.com/list/1-50",
+        "quote": "#24 in the Estrella Damm Top 50 Gastropubs 2026 - a ranking of the pub, not specifically its roast"
+      },
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/",
+        "quote": "'10. The Hero Of Maida (Maida Vale)' - the operator's own site shows no rooms as of 19 Dec 2026"
+      }
+    ]
+  },
+  "newinnstjohnswood": {
+    "name": "The New Inn, St John's Wood",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
+      }
+    ]
+  },
+  "packandcarriage": {
+    "name": "The Pack and Carriage",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/",
+        "quote": "'15. The Pack and Carriage (London City Center)' - the operator calls its ground floor a bar, never a pub"
+      }
+    ]
+  },
+  "newmarketalehouse": {
+    "name": "New Market Ale House",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London On My Mind",
+        "url": "https://londonmymind.com/london-pubs-with-rooms/"
+      }
+    ]
+  },
+  "foxconnaught": {
+    "name": "Fox Connaught",
+    "topics": [
+      "pubs-with-rooms",
+      "sports-bars"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'17 comfortable rooms', near London City Airport. DesignMyNight is a listings platform with venue offers; unordered."
+      }
+    ]
+  },
+  "whiteharthotelhamptonwick": {
+    "name": "White Hart Hotel, Hampton Wick",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'White Hart Hotel' in Kingston upon Thames, close to Hampton Court Palace (DMN files it under Surrey; the postal address is in the Royal Borough of Kingston, Greater London)"
+      }
+    ]
+  },
+  "oldshiphackney": {
+    "name": "The Old Ship, Hackney",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'The Old Ship Inn' - Hackney"
+      }
+    ]
+  },
+  "wellingtonhotel": {
+    "name": "The Wellington Hotel",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london",
+        "quote": "'Wellington Waterloo'"
+      },
+      {
+        "tier": "C",
+        "source": "Seeker",
+        "url": "https://seeker.io/article/historic-london-pubs/"
+      }
+    ]
+  },
+  "horseandstables": {
+    "name": "Horse & Stables",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Seeker",
+        "url": "https://seeker.io/article/historic-london-pubs/",
+        "quote": "A St Christopher's hostel above a pub on Westminster Bridge Road"
+      }
+    ]
+  },
+  "shipinnisleofdogs": {
+    "name": "The Ship Inn, Isle of Dogs",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Seeker",
+        "url": "https://seeker.io/article/historic-london-pubs/"
+      }
+    ]
+  },
+  "grangebermondsey": {
+    "name": "The Grange, Bermondsey",
+    "topics": [
+      "pubs-with-rooms"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Travel with Ben",
+        "url": "https://www.youtube.com/@TravelWithBen121",
+        "quote": "Chapter '19:00 The Grange' - stayed in a 'standard double room with shared bathroom'. Description links a booking aggregator but discloses no gifting."
+      }
+    ]
+  },
+  "lauriston": {
+    "name": "The Lauriston",
+    "topics": [
+      "pubs-with-rooms",
+      "sports-bars"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pubs-with-rooms": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/bars-pubs/football-pubs-in-london",
+        "quote": "#14 of 42. As 'The Lauriston'. Pubs Victoria Park Come kick off, this popular corner boozer near Victoria Park pulls down its big screen to show the footie. Come by for pizzas, pint"
+      },
+      {
+        "tier": "D",
+        "source": "The Surtuks (TikTok)",
+        "url": "https://www.tiktok.com/@thesurtuks",
+        "quote": "'We got to spend our Friday night at the new guest rooms at @thelauristonpub and WE LOVED IT!' No ad or gifted tag, but 'got to' may mean an invited stay; the guide does not rank The Lauriston on this source."
       }
     ]
   },
@@ -254896,31 +255999,6 @@
       }
     ]
   },
-  "bullandthehide": {
-    "name": "The Bull & The Hide",
-    "topics": [
-      "scotch-eggs"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "scotch-eggs": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "C",
-        "source": "About Time",
-        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
-      }
-    ]
-  },
   "rivingtongrill": {
     "name": "Rivington Grill",
     "topics": [
@@ -256616,6 +257694,41 @@
       }
     ]
   },
+  "alta": {
+    "name": "ALTA",
+    "topics": [
+      "spanish"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "spanish": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/food-drink/best-restaurants-in-london-spanish"
+      },
+      {
+        "tier": "B",
+        "source": "Wallpaper",
+        "url": "https://www.wallpaper.com/travel/restaurants/best-spanish-restaurants-london"
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/best-spanish-restaurants-in-london/"
+      }
+    ]
+  },
   "arrosqd": {
     "name": "Arros QD",
     "topics": [
@@ -257210,36 +258323,6 @@
         "tier": "B",
         "source": "Foodism",
         "url": "https://foodism.co.uk/guides/best-tapas-london/"
-      }
-    ]
-  },
-  "alta": {
-    "name": "Alta",
-    "topics": [
-      "spanish"
-    ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "spanish": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/food-drink/best-restaurants-in-london-spanish"
-      },
-      {
-        "tier": "B",
-        "source": "Wallpaper",
-        "url": "https://www.wallpaper.com/travel/restaurants/best-spanish-restaurants-london"
       }
     ]
   },
@@ -260829,32 +261912,6 @@
       }
     ]
   },
-  "lauriston": {
-    "name": "The Lauriston",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/bars-pubs/football-pubs-in-london",
-        "quote": "#14 of 42. As 'The Lauriston'. Pubs Victoria Park Come kick off, this popular corner boozer near Victoria Park pulls down its big screen to show the footie. Come by for pizzas, pint"
-      }
-    ]
-  },
   "rocketeuston": {
     "name": "The Rocket, Euston",
     "topics": [
@@ -261560,44 +262617,6 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/bars-and-pubs/rugby-pubs-in-london",
         "quote": "#4 of 16. As 'The Eel Pie'. Twickenham © Jonathan Perugia Halfway down narrow Church Street, parallel to the Thames and the Eel Pie Island of early 1960s music lore, this likeabl"
-      }
-    ]
-  },
-  "orangetreerichmond": {
-    "name": "The Orange Tree, Richmond",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 3,
-    "tierSpread": "B3",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 3,
-        "tierSpread": "B3",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/bars-and-pubs/rugby-pubs-in-london",
-        "quote": "#6 of 16. As 'The Orange Tree'. Richmond This Richmond boozer draws a civilised crowd of rugby fans, who will be gripped by the big screen during games. The pub also serves a hefty p"
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/pubs/rugby-pubs-london",
-        "quote": "As 'The Orange Tree Richmond'. 506 reviews Buffalo Trace & Fever-Tree Ginger Ale on us Find out more The Orange Tree may be cutesy, it may be cosy and it may be overtly botanical, b"
-      },
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/attractions/six-nations-pubs-bars-london-where-to-watch-b1266616.html",
-        "quote": "As 'The Orange Tree'. Best for Scotland fans Scottish pubs are few and far between in the capital, so your best bet is to find an area where you're likely to bump into like"
       }
     ]
   },
@@ -265054,32 +266073,6 @@
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/where-to-watch-cricket-london",
         "quote": "412 reviews <dmn-photo-viewer height=\"'400px'\" photos='[{\"caption\":\"\",\"sizes\":{\"original\":{\"path\":\"\\/\\/static.designmynight.com\\/uploads\\/2019\\/12\\/IM"
-      }
-    ]
-  },
-  "foxconnaught": {
-    "name": "Fox Connaught",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/london-sports-bars-and-pubs-with-outdoor-screens",
-        "quote": "142 reviews Looking for somewhere in East London to watch the match? The Fox Connaught is a cool, cosy pub fronting a range of HD screens across the v"
       }
     ]
   },
@@ -272854,32 +273847,6 @@
         "tier": "C",
         "source": "Pub Guide London",
         "url": "https://pubguidelondon.com/best-sunday-roasts.html"
-      }
-    ]
-  },
-  "heroofmaida": {
-    "name": "The Hero of Maida",
-    "topics": [
-      "sunday-roast"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "A1",
-    "tierCount": 1,
-    "hasAward": true,
-    "byTopic": {
-      "sunday-roast": {
-        "sourceCount": 1,
-        "tierSpread": "A1",
-        "tierCount": 1,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "Estrella Damm Top 50 Gastropubs",
-        "url": "https://www.top50gastropubs.com/list/1-50",
-        "quote": "#24 in the Estrella Damm Top 50 Gastropubs 2026 - a ranking of the pub, not specifically its roast"
       }
     ]
   },

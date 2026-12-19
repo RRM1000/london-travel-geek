@@ -275,7 +275,7 @@ Our full route into this area from the north: **eleven numbered stops** over abo
 - **Greenwich town centre** — Rooms above pubs by the market, and chain hotels and apartments along Greenwich High Road. Cutty Sark DLR is in the middle; Greenwich station, with trains to London Bridge in about ten minutes, is at the west end.
 - **Blackheath** — A village on the heath beyond the park, with its own station and trains to London Bridge and Charing Cross. The hill and the Observatory (closed from 2 November 2026) are about 20 minutes' walk across the heath.
 - **Deptford Bridge** — West of Greenwich station on the DLR, 15 to 20 minutes' walk from the Cutty Sark.
-- **North Greenwich** — The peninsula by the O2, on the Jubilee line, 10 to 12 minutes from Waterloo, and a bus ride from the sights.
+- **North Greenwich** — The peninsula by the O2, on the Jubilee line, 10 to 12 minutes from Waterloo, and a bus ride from the sights. The Pilot, a Fuller's pub from about 1801, has ten rooms ten minutes' walk from the O2: see [pubs with rooms in London](/articles/pubs-with-rooms-london/).
 - **Canary Wharf** — Across the river, ten minutes from Cutty Sark on the DLR, with the Elizabeth line to Liverpool Street in seven.
 
 **[Where to stay in Greenwich →](/articles/where-to-stay-greenwich/)** compares the hotels in each part, which station each is nearest, and the night buses home once the DLR has stopped.

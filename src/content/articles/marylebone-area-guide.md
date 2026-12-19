@@ -235,4 +235,4 @@ Central and well connected, with the Elizabeth line at Bond Street four minutes 
 - **Baker Street and Marylebone Road** — Larger hotels, cheaper, noisier, handy for Regent's Park.
 - **Paddington** — Twenty minutes west, cheaper again, and direct to Heathrow.
 
-Our [Marylebone hotel guide](/articles/where-to-stay-marylebone/) compares the hotels street by street.
+Our [Marylebone hotel guide](/articles/where-to-stay-marylebone/) compares the hotels street by street. The Grazing Goat, behind Marble Arch, has eight rooms above the pub: see [pubs with rooms in London](/articles/pubs-with-rooms-london/).

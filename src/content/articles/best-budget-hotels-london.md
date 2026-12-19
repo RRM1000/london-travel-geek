@@ -404,6 +404,7 @@ Our prices are for a double, so for a family these are the hotels to price first
 - **Capsules.** A berth with a shutter in a shared dormitory, for when you only need somewhere to sleep. See [London's capsule hotels](/articles/pod-hotels-london/).
 - **Travelling alone?** [Solo travel in London](/articles/solo-travel-london/) compares hostels, female-only dorms, capsules and budget rooms for one.
 - **Windowless rooms.** A proper en-suite room with no daylight. Every Z Hotel sells a windowless grade, and Zedwell builds whole hotels that way. See [windowless hotel rooms in London](/articles/windowless-hotel-rooms-london/).
+- **A room above a pub.** Three Cheers Pubs prices rooms at The Tommyfield in Kennington and The Bedford in Balham from £99, and The Grange in Bermondsey keeps costs down with shared bathrooms. See [pubs with rooms in London](/articles/pubs-with-rooms-london/).
 - **Aparthotels.** Rarely cheaper per night, but a kitchen can cut the cost of a longer stay. See [London aparthotels](/articles/aparthotels-london/).
 - **Everything else on a budget.** [London on a budget](/articles/london-on-a-budget/) covers the free museums, the free viewpoints and where to eat for under £10.
 - **University rooms in summer.** Student halls let rooms to visitors in the summer holidays. LSE's Bankside House, behind Tate Modern, is named by EuroCheapo, Wanderings with Bri and BudgetTraveller.

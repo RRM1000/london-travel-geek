@@ -268,6 +268,6 @@ Transport links are good, and the area is quiet at night.
 - **Barbican and Smithfield** — Quieter, near the arts centre, good for Farringdon and the Elizabeth line.
 - **Tower Hill** — Convenient for the Tower and the river, and connected to the South Bank on foot.
 
-Our [City of London hotel guide](/articles/where-to-stay-city-of-london/) compares the hotels and the weekend rates.
+Our [City of London hotel guide](/articles/where-to-stay-city-of-london/) compares the hotels and the weekend rates. For a room above a pub, the Fox & Anchor at Smithfield, The Counting House at Bank and The Bull & The Hide at Liverpool Street all let rooms: see [pubs with rooms in London](/articles/pubs-with-rooms-london/).
 
 To work for a few hours, [Laptop-Friendly Cafés in London](/articles/laptop-friendly-cafes-london/) covers the Santander Work Café on Cheapside, Notes by St Paul's and the Barbican.

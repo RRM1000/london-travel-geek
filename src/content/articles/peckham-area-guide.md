@@ -240,3 +240,4 @@ Peckham is a place to spend an evening, not a base: there are few hotels and the
 - **London Bridge** — Eight minutes by train and far better connected.
 - **Bermondsey** — Twenty minutes, and the closest area with both hotels and its own night economy.
 - **Camberwell and Denmark Hill** — Immediately north, cheaper, and walkable back to Peckham in twenty minutes.
+- **Above a pub** — The Victoria Inn on Choumert Road has 15 rooms in Peckham itself. See [pubs with rooms in London](/articles/pubs-with-rooms-london/).

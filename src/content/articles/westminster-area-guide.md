@@ -264,4 +264,4 @@ Convenient for sightseeing, quiet at night, and short on evening life — most o
 - **Westminster and Whitehall** — A handful of large hotels near the river. Central and expensive.
 - **Waterloo and the South Bank** — Across the bridge, better value, and much more open in the evening.
 
-Our [Westminster and Victoria hotel guide](/articles/where-to-stay-westminster/) compares the hotels from Whitehall to the Pimlico B&Bs.
+Our [Westminster and Victoria hotel guide](/articles/where-to-stay-westminster/) compares the hotels from Whitehall to the Pimlico B&Bs. The Sanctuary House, a Fuller's pub three minutes from the Abbey, has 35 rooms with breakfast: see [pubs with rooms in London](/articles/pubs-with-rooms-london/).

@@ -1,0 +1,466 @@
+{
+  "topic": "pubs-with-rooms",
+  "article": "src/content/articles/pubs-with-rooms-london.md",
+  "headTerm": "Pubs with Rooms",
+  "compiled": "2026-12-19",
+  "scope": {
+    "whatCounts": "A working pub with bedrooms above or beside it that the pub (or its pub company) lets by the night, however the rooms are run: hotel-style with a reception and booking engine (Fuller's, Young's), rooms-only above the bar with no breakfast (Pub&Rooms), or a few rooms booked through the pub's own page. A pub inside a hotel (The Wigmore, in The Langham) does not count: the rooms are the hotel's.",
+    "london": "Greater London only. White Hart Hotel, Hampton Wick (KT1, Royal Borough of Kingston) is in; The Mitre, Hampton Court (East Molesey, Surrey) and the King's Arms, Woodstock are out.",
+    "operatorCheck": "Every entry was checked on the operator's own site on 19 Dec 2026 for rooms on sale, room count, breakfast and how to book; the facts are summarised in candidates[] below.",
+    "airbnb": "No London pub in this pass lets its rooms only through Airbnb. Pub&Rooms (First Restaurant Group: One Tun, Clerk & Well, Grafton Arms, Hayden, Old Farmhouse, Yorkshire Grey, Waterway, plus the Oak & Poppy apartments) runs Airbnb-style rooms - no breakfast, no reception - but sells them on its own engine at direct-book.com.",
+    "pricing": "Only three operators publish a price: The Culpeper (from £195 with breakfast), The Bull & Last (£170 to £290+, no breakfast) and Three Cheers Pubs (The Tommyfield, The Bedford, The Princess Victoria: 'from £99'). Every other entry carries no price until Rob picks sample dates for a rate pass (memory: ask the date before a rate scrape)."
+  },
+  "awardBodies": [
+    "Good Hotel Guide (gastro pubs with rooms category; London has one entry, The Buxton)",
+    "The Good Pub Guide (print; not read this pass)",
+    "Estrella Damm Top 50 Gastropubs (not rooms-specific; not used)"
+  ],
+  "editorial": [
+    "DesignMyNight - The Best Pubs With Hotel Rooms in London",
+    "The Spectator - London's best pubs with rooms (2021)",
+    "Influence (CIPR) - five great London pubs with bedrooms (Nov 2026)",
+    "The Independent - 18 best pubs with rooms for cosy winter breaks (Dec 2026, London entries only)",
+    "Luxury London - cosiest UK pubs with rooms (London entry only)",
+    "Londonist - 10 of the best London pubs with accommodation (permanent403; not read)",
+    "The Telegraph - best pubs with rooms in England (402; not read)"
+  ],
+  "facet": {
+    "axis": "area",
+    "values": [
+      "central",
+      "south",
+      "north-west-outer"
+    ],
+    "note": "Split by where a visitor sleeps, because the first question for a London trip is how far the bed is from the sights. A second axis, how the rooms are run (hotel-style, rooms-only, shared bathrooms), is covered in the Booking essentials table."
+  },
+  "excludedAfterCheck": {
+    "The Wigmore": "Inside The Langham hotel - not a pub with rooms.",
+    "The Hero of Maida": "Named by London On My Mind; the pub's own site shows no rooms on 19 Dec 2026.",
+    "The Distillery": "Named by DesignMyNight; Portobello Road Distillery's site shows no rooms on 19 Dec 2026.",
+    "The Pelican": "In the Hotels sheet as pub-rooms, but the pub's own site shows no rooms on 19 Dec 2026 - see BEST-OF-OPEN-ITEMS.",
+    "The Pack and Carriage": "Lets 14 rooms but the operator (Rockenue) calls the ground floor a bar, never a pub.",
+    "Oak & Poppy": "Two apartments above a restaurant and bar, not a pub.",
+    "Horse & Stables / St Christopher's Inn": "Hostel dormitories above pubs (Seeker, 2019); a hostel guide question, not this one.",
+    "The Ship Inn, Isle of Dogs": "Seeker 2019 only; not checked.",
+    "The Duke Rooms / New Market Ale House": "London On My Mind 2024 only; not checked."
+  },
+  "heldBack": {
+    "The Crown & Greyhound": "Named by A Lady in London. No operator page could be read, so rooms, count and booking are unknown - in BEST-OF-OPEN-ITEMS.",
+    "The New Inn, St John's Wood": "Named by London On My Mind. No operator page found, so rooms, count and booking are unknown - in BEST-OF-OPEN-ITEMS.",
+    "Fox Connaught": "Named by DesignMyNight; 18 rooms sold through Booking.com and Hotels.com (ho414504). Its site banner reads 'closed today (25th July)' on every page; held back until the pub confirms it is trading - in BEST-OF-OPEN-ITEMS."
+  },
+  "knownGaps": [
+    "No tier-E (Reddit) source: Reddit is blocked to curl and the browser here. The r/london thread 'Are there any pubs you can sleep above' (9jcgf6) is the obvious one to record by hand.",
+    "Londonist, thatsup.co.uk and visitlondon.com are on the permanent403 list; Londonist's '10 of the best London pubs with accommodation' would be a useful second masthead list.",
+    "No Time Out, Evening Standard or Condé Nast Traveller London pubs-with-rooms list exists that this pass could find; their pubs coverage is of pubs, not beds.",
+    "Video is thin, as data/reference/hotel-corpus.md predicts for hotels: three YouTube room tours and one TikTok. TripHunter (an affiliate review channel) was declined.",
+    "Prices: only three operators publish one (see scope.pricing)."
+  ],
+  "candidates": [
+    {
+      "name": "Fox & Anchor",
+      "evidenceKey": "foxandanchor",
+      "sources": 6,
+      "area": "Smithfield/Farringdon",
+      "postcode": "EC1M 6AA",
+      "rooms": 6,
+      "breakfast": "extra",
+      "group": "Young's",
+      "hotelsComId": "ho701785952",
+      "operatorUrl": "https://www.foxandanchor.com/hotel-bedrooms"
+    },
+    {
+      "name": "The Culpeper",
+      "evidenceKey": "culpeper",
+      "sources": 5,
+      "area": "Spitalfields",
+      "postcode": "E1 6LP",
+      "rooms": 5,
+      "priceFrom": "£195 incl. breakfast",
+      "group": "The Culpeper family",
+      "hotelsComId": "ho1088560416",
+      "operatorUrl": "https://www.theculpeper.com/rooms"
+    },
+    {
+      "name": "The One Tun",
+      "evidenceKey": "onetun",
+      "sources": 5,
+      "area": "Farringdon",
+      "postcode": "EC1N 8QS",
+      "rooms": 8,
+      "breakfast": "none",
+      "group": "Pub&Rooms",
+      "hotelsComId": "ho536502",
+      "operatorUrl": "https://www.onetun.co.uk/rooms"
+    },
+    {
+      "name": "The Buxton",
+      "evidenceKey": "buxton",
+      "sources": 4,
+      "area": "Spitalfields/Brick Lane",
+      "postcode": "E1 6TD",
+      "rooms": 15,
+      "group": "The Culpeper family",
+      "hotelsComId": "ho1123616352",
+      "operatorUrl": "https://www.thebuxton.co.uk/stay-at-the-buxton/"
+    },
+    {
+      "name": "The Sanctuary House Hotel",
+      "evidenceKey": "sanctuaryhousehotel",
+      "sources": 4,
+      "area": "Westminster",
+      "postcode": "SW1H 9LA",
+      "rooms": 35,
+      "breakfast": "included",
+      "group": "Fuller's",
+      "sheetSlug": "the-sanctuary-house-hotel"
+    },
+    {
+      "name": "The Grazing Goat",
+      "evidenceKey": "grazinggoat",
+      "sources": 4,
+      "area": "Marylebone",
+      "postcode": "W1H 7RQ",
+      "rooms": 8,
+      "group": "Cubitt House",
+      "hotelsComId": null,
+      "sellsOn": "own site",
+      "operatorUrl": "https://www.cubitthouse.co.uk/the-grazing-goat-boutique-hotel-marylebone/our-hotel/"
+    },
+    {
+      "name": "The Orange",
+      "evidenceKey": "orange",
+      "sources": 4,
+      "area": "Pimlico/Belgravia",
+      "postcode": "SW1W 8NE",
+      "rooms": 4,
+      "group": "Cubitt House",
+      "hotelsComId": null,
+      "sellsOn": "own site",
+      "operatorUrl": "https://www.cubitthouse.co.uk/the-orange-boutique-hotel-belgravia/our-hotel/"
+    },
+    {
+      "name": "The Grafton Arms",
+      "evidenceKey": "graftonarms",
+      "sources": 4,
+      "area": "Fitzrovia",
+      "postcode": "W1T 5DU",
+      "rooms": 11,
+      "breakfast": "none",
+      "group": "Pub&Rooms",
+      "sheetSlug": "the-grafton-arms"
+    },
+    {
+      "name": "The Bull & Last",
+      "evidenceKey": "bullandlast",
+      "sources": 3,
+      "area": "Highgate/Kentish Town",
+      "postcode": "NW5 1QS",
+      "rooms": 7,
+      "priceFrom": "£170",
+      "breakfast": "none",
+      "hotelsComId": null,
+      "sellsOn": "own site",
+      "operatorUrl": "https://thebullandlast.co.uk/pages/rooms"
+    },
+    {
+      "name": "The Princess Royal",
+      "evidenceKey": "princessroyal",
+      "sources": 3,
+      "area": "Notting Hill/Bayswater",
+      "postcode": "W2 5AH",
+      "rooms": 4,
+      "group": "Cubitt House",
+      "sheetSlug": "the-princess-royal-notting-hill",
+      "sellsOn": "own site"
+    },
+    {
+      "name": "The Windmill Clapham",
+      "evidenceKey": "windmillclapham",
+      "sources": 3,
+      "area": "Clapham",
+      "postcode": "SW4 9DE",
+      "rooms": 42,
+      "group": "Young's",
+      "hotelsComId": "ho398768"
+    },
+    {
+      "name": "The Coach & Horses, Kew",
+      "evidenceKey": "coachandhorseskew",
+      "sources": 3,
+      "area": "Kew",
+      "postcode": "TW9 3BH",
+      "rooms": 31,
+      "group": "Young's",
+      "hotelsComId": "ho398857"
+    },
+    {
+      "name": "Dog & Fox",
+      "evidenceKey": "dogandfox",
+      "sources": 3,
+      "area": "Wimbledon Village",
+      "postcode": "SW19 5EA",
+      "rooms": 25,
+      "group": "Young's",
+      "sheetSlug": "dog-and-fox-wimbledon",
+      "sellsOn": "own site"
+    },
+    {
+      "name": "The Clerk & Well",
+      "evidenceKey": "clerkandwell",
+      "sources": 3,
+      "area": "Clerkenwell",
+      "postcode": "EC1R 5DU",
+      "rooms": 9,
+      "breakfast": "none",
+      "group": "Pub&Rooms",
+      "hotelsComId": "ho495213"
+    },
+    {
+      "name": "The Alma, Wandsworth",
+      "evidenceKey": "almawandsworth",
+      "sources": 3,
+      "area": "Wandsworth",
+      "postcode": "SW18 1TF",
+      "rooms": 23,
+      "group": "Young's",
+      "hotelsComId": "ho363318"
+    },
+    {
+      "name": "The Counting House",
+      "evidenceKey": "countinghouse",
+      "sources": 3,
+      "area": "City (Bank)",
+      "postcode": "EC3V 3PD",
+      "rooms": 15,
+      "breakfast": "included",
+      "group": "Fuller's",
+      "hotelsComId": "ho1048873696"
+    },
+    {
+      "name": "The Pilot, Greenwich",
+      "evidenceKey": "pilotgreenwich",
+      "sources": 3,
+      "area": "Greenwich Peninsula",
+      "postcode": "SE10 0BE",
+      "rooms": 10,
+      "group": "Fuller's",
+      "hotelsComId": "ho445547"
+    },
+    {
+      "name": "The Bedford, Balham",
+      "evidenceKey": "bedfordbalham",
+      "sources": 2,
+      "area": "Balham",
+      "postcode": "SW12 9HD",
+      "rooms": 15,
+      "priceFrom": "£99 (group)",
+      "group": "Three Cheers Pubs",
+      "hotelsComId": "ho1003502912"
+    },
+    {
+      "name": "Brook Green Hotel",
+      "evidenceKey": "brookgreenhotel",
+      "sources": 2,
+      "area": "Hammersmith",
+      "postcode": "W6 7PB",
+      "rooms": 17,
+      "group": "Young's",
+      "hotelsComId": "ho398854"
+    },
+    {
+      "name": "The Victoria Inn, Peckham",
+      "evidenceKey": "victoriainnpeckham",
+      "sources": 2,
+      "area": "Peckham",
+      "postcode": "SE15 4AR",
+      "rooms": 15,
+      "group": "Greene King",
+      "sheetSlug": "the-victoria-inn-peckham"
+    },
+    {
+      "name": "The Half Moon, Herne Hill",
+      "evidenceKey": "halfmoonhernehill",
+      "sources": 2,
+      "area": "Herne Hill",
+      "postcode": "SE24 9HU",
+      "rooms": 12,
+      "breakfast": "included",
+      "group": "Fuller's",
+      "hotelsComId": "ho664363"
+    },
+    {
+      "name": "The Wellington Hotel",
+      "evidenceKey": "wellingtonhotel",
+      "sources": 2,
+      "area": "Waterloo",
+      "postcode": "SE1 8UD",
+      "breakfast": "included",
+      "lift": "no",
+      "group": "Fuller's",
+      "hotelsComId": "ho445473"
+    },
+    {
+      "name": "The Tommyfield",
+      "evidenceKey": "tommyfield",
+      "sources": 1,
+      "area": "Kennington",
+      "postcode": "SE11 4EZ",
+      "rooms": 6,
+      "priceFrom": "£99 (group)",
+      "lift": "no",
+      "group": "Three Cheers Pubs",
+      "hotelsComId": "ho770580832"
+    },
+    {
+      "name": "Tulse Hill Hotel",
+      "evidenceKey": "tulsehillhotel",
+      "sources": 1,
+      "area": "Tulse Hill",
+      "postcode": "SE24 9AY",
+      "rooms": 9,
+      "group": "Greene King",
+      "hotelsComId": "ho800642400"
+    },
+    {
+      "name": "The Grange, Bermondsey",
+      "evidenceKey": "grangebermondsey",
+      "sources": 1,
+      "area": "Bermondsey",
+      "postcode": "SE1 3BW",
+      "rooms": 5,
+      "note": "shared bathrooms",
+      "hotelsComId": "ho670331"
+    },
+    {
+      "name": "The Bull & The Hide",
+      "evidenceKey": "bullandthehide",
+      "sources": 1,
+      "area": "Liverpool Street",
+      "postcode": "EC2M 4RH",
+      "rooms": 10,
+      "group": "Fuller's",
+      "hotelsComId": "ho543163"
+    },
+    {
+      "name": "The Mad Hatter Hotel",
+      "evidenceKey": "madhatterhotel",
+      "sources": 1,
+      "area": "Southwark",
+      "postcode": "SE1 9NY",
+      "rooms": 30,
+      "group": "Fuller's",
+      "hotelsComId": "ho230201"
+    },
+    {
+      "name": "The Hayden",
+      "evidenceKey": "hayden",
+      "sources": 1,
+      "area": "Bayswater",
+      "postcode": "W2 4UJ",
+      "group": "Pub&Rooms",
+      "hotelsComId": "ho1263644576"
+    },
+    {
+      "name": "The Orange Tree, Richmond",
+      "evidenceKey": "orangetreerichmond",
+      "sources": 1,
+      "area": "Richmond",
+      "postcode": "TW9 2NQ",
+      "rooms": 13,
+      "group": "Young's",
+      "hotelsComId": null,
+      "sellsOn": "own site"
+    },
+    {
+      "name": "Aragon House",
+      "evidenceKey": "aragonhouse",
+      "sources": 1,
+      "area": "Parsons Green",
+      "postcode": "SW6 4XG",
+      "rooms": 15,
+      "group": "Young's",
+      "hotelsComId": "ho1210502400"
+    },
+    {
+      "name": "The Drayton Court Hotel",
+      "evidenceKey": "draytoncourthotel",
+      "sources": 1,
+      "area": "West Ealing",
+      "postcode": "W13 8PH",
+      "rooms": 27,
+      "group": "Fuller's",
+      "hotelsComId": "ho400742"
+    },
+    {
+      "name": "White Hart Hotel, Hampton Wick",
+      "evidenceKey": "whiteharthotelhamptonwick",
+      "sources": 1,
+      "area": "Hampton Wick",
+      "postcode": "KT1 4DA",
+      "rooms": 37,
+      "lift": "yes",
+      "group": "Fuller's",
+      "hotelsComId": "ho229640"
+    },
+    {
+      "name": "The Old Ship, Hackney",
+      "evidenceKey": "oldshiphackney",
+      "sources": 1,
+      "area": "Hackney",
+      "postcode": "E8 1EN",
+      "rooms": 10,
+      "group": "Urban Pubs & Bars",
+      "hotelsComId": "ho378777"
+    },
+    {
+      "name": "The Lauriston",
+      "evidenceKey": "lauriston",
+      "sources": 1,
+      "area": "Victoria Park",
+      "postcode": "E9 7JN",
+      "group": "Independent",
+      "hotelsComId": "ho4354719360",
+      "note": "new rooms, unranked"
+    },
+    {
+      "name": "Yorkshire Grey",
+      "evidenceKey": null,
+      "sources": 0,
+      "area": "Holborn",
+      "postcode": "WC1X 8PN",
+      "rooms": 3,
+      "group": "Pub&Rooms",
+      "hotelsComId": "ho3434790528"
+    },
+    {
+      "name": "The Old Farmhouse",
+      "evidenceKey": null,
+      "sources": 0,
+      "area": "Kentish Town",
+      "postcode": "NW5 2JS",
+      "group": "Pub&Rooms",
+      "hotelsComId": "ho3658428256"
+    },
+    {
+      "name": "The Waterway",
+      "evidenceKey": null,
+      "sources": 0,
+      "area": "Little Venice",
+      "postcode": "W9 2JU",
+      "rooms": 3,
+      "group": "Pub&Rooms",
+      "hotelsComId": "ho4071648320"
+    },
+    {
+      "name": "The Rose & Crown, Wimbledon",
+      "evidenceKey": null,
+      "sources": 0,
+      "area": "Wimbledon Village",
+      "postcode": "SW19 5BA",
+      "rooms": 13,
+      "group": "Young's",
+      "hotelsComId": "ho399189"
+    }
+  ]
+}

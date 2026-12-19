@@ -3006,6 +3006,43 @@
       "tier": "D",
       "name": "Very Random Channel (YouTube)"
     },
+    "londonmymind.com": {
+      "tier": "C",
+      "name": "London On My Mind",
+      "note": "Valerie, a named blogger with a long archive of first-person London posts. Registered 19 Dec 2026 for pubs-with-rooms."
+    },
+    "spectator.com": {
+      "tier": "B",
+      "name": "The Spectator",
+      "note": "The same publication as spectator.co.uk; its articles now resolve on spectator.com. Never count both for one topic. Registered 19 Dec 2026 for pubs-with-rooms (Mark Mason, 2021)."
+    },
+    "influenceonline.co.uk": {
+      "tier": "B",
+      "name": "Influence (CIPR)",
+      "note": "The Chartered Institute of Public Relations magazine; its travel pieces carry named writers (Ali Catterall). Registered 19 Dec 2026 for pubs-with-rooms."
+    },
+    "goodhotelguide.com": {
+      "tier": "B",
+      "name": "Good Hotel Guide",
+      "note": "Independent hotel guide with editors; category pages are unranked. Registered 19 Dec 2026 for pubs-with-rooms."
+    },
+    "seeker.io": {
+      "tier": "C",
+      "name": "Seeker",
+      "note": "Travel blog. Registered 19 Dec 2026 for pubs-with-rooms (2019 post on historic London pubs to sleep in)."
+    },
+    "youtube.com/@EmptyBesters": {
+      "tier": "D",
+      "name": "Empty Besters Travel (YouTube)"
+    },
+    "youtube.com/@hotelroomsinsider": {
+      "tier": "D",
+      "name": "Hotel Rooms Insider (YouTube)"
+    },
+    "tiktok.com/@thesurtuks": {
+      "tier": "D",
+      "name": "The Surtuks (TikTok)"
+    },
     "restaurantonline.co.uk": {
       "tier": "A",
       "name": "Restaurant magazine (Scotch Egg Challenge results)",
