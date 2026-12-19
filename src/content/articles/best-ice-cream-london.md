@@ -5,7 +5,7 @@ description: "London's best gelaterias, the Clapham queue that stretches to the 
 heroImage: "../../assets/articles/best-ice-cream-london/covent-garden-ice-cream-van.jpg"
 heroImageAlt: "A traditional ice cream van painted cream and pink parked beside a red telephone box on the cobbles at Covent Garden, its menu board covered in cones and lollies"
 publishedAt: 2026-08-25
-updatedAt: 2026-12-09
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-15
 sites: [london]
@@ -15,7 +15,7 @@ tags: [ice cream, gelato, dessert, cheap eats, dining]
 draft: false
 faq:
   - q: "What is the best ice cream in London?"
-    a: "Gelupo in Soho, Nardulli in Clapham and Mamasons are each named by four sources, the most in this guide. Romeo & Giulietta in Stoke Newington is first in Time Out's ranking."
+    a: "Mamasons is named by five sources, the most in this guide, and Gelupo in Soho and Nardulli in Clapham by four. Romeo & Giulietta in Stoke Newington is first in Time Out's ranking."
   - q: "Where can I get vegan ice cream in London?"
     a: "Marcelo's in Crystal Palace is entirely vegan, made on a house oat-milk base, and open weekends only. Udderlicious marks its vegan flavours on the menu, and Gelupo marks its vegan sorbets."
   - q: "Which London ice cream shop has the longest queue?"
@@ -33,15 +33,15 @@ This guide covers **Italian gelaterias**, **small-batch makers** doing miso pean
 > 💡 **The Short Version.**
 > - **Open late:** **Gelupo** in Soho (four sources), for ricotta and sour cherry. Open to midnight on Fridays and Saturdays.
 > - **The queue:** **Nardulli** in Clapham (four sources), for pistachio. The queue stretches towards the tube on Saturdays, but it moves fast. Closed 15 December to 20 January.
-> - **The ube:** **Mamasons** in Kentish Town and Chinatown (four sources), Filipino ice cream in a toasted pandesal bun. Ube runs out early.
+> - **The ube:** **Mamasons** in Kentish Town and Chinatown (five sources), Filipino ice cream in a toasted pandesal bun. Ube runs out early.
 > - **Time Out's number one:** **Romeo & Giulietta** in Stoke Newington.
 > - **The Buontalenti:** **Badiani** has twelve shops in London and a Florentine recipe from 1932.
 > - **Vegan:** **Marcelo's** in Crystal Palace, open Saturday 10am to 5pm and Sunday 11am to 5pm only, until 20 December, then shut for January and February.
 
 > 📊 **The evidence behind this guide.**
-> **7 sources carrying 105 citations** across **73 named shops**. **20 shops are named by two or more independent sources.**
+> **8 sources carrying 106 citations** across **73 named shops**. **20 shops are named by two or more independent sources.**
 > **Built on:** Time Out, The Infatuation, Hot Dinners and The Sauce, plus three food blogs.
-> *Evidence rebuilt 30 August 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 
@@ -245,7 +245,7 @@ Flavours include **milk chocolate, peach and lavender cremino and strawberry che
 
 ### Mamasons Dirty Ice Cream, Kentish Town and Chinatown
 
-*91 Kentish Town Road · 32 Newport Court* · Cited by 4 sources
+*91 Kentish Town Road · 32 Newport Court* · Cited by 5 sources
 
 Filipino *sorbetes*, or "dirty ice cream", so called because it was traditionally sold from street carts.
 

@@ -3699,8 +3699,8 @@
       "burgers",
       "general"
     ],
-    "sourceCount": 8,
-    "tierSpread": "A1 B4 C2 D1",
+    "sourceCount": 9,
+    "tierSpread": "A1 B4 C2 D2",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -3711,9 +3711,9 @@
         "hasAward": false
       },
       "burgers": {
-        "sourceCount": 6,
-        "tierSpread": "A1 B4 C1",
-        "tierCount": 3,
+        "sourceCount": 7,
+        "tierSpread": "A1 B4 C1 D1",
+        "tierCount": 4,
         "hasAward": true
       },
       "general": {
@@ -3760,6 +3760,12 @@
         "tier": "C",
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/london-best-burgers-restaurants"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#6 in his 2025 top 10 (the bougie burger); #5 in his 2026 top 10: 'the ultimate blueprint for a burger restaurant'"
       },
       {
         "tier": "D",
@@ -4278,8 +4284,8 @@
       "steak",
       "sunday-roast"
     ],
-    "sourceCount": 18,
-    "tierSpread": "B7 C3 D8",
+    "sourceCount": 19,
+    "tierSpread": "B7 C3 D9",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -4302,9 +4308,9 @@
         "hasAward": false
       },
       "burgers": {
-        "sourceCount": 4,
-        "tierSpread": "B4",
-        "tierCount": 1,
+        "sourceCount": 5,
+        "tierSpread": "B4 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "gastropub-food": {
@@ -4389,6 +4395,12 @@
         "tier": "C",
         "source": "Sunny in London",
         "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#5 in his 2025 top 10: 'one of the best restaurant burgers you can get in London'"
       },
       {
         "tier": "D",
@@ -11031,6 +11043,7 @@
     "topics": [
       "activities",
       "british",
+      "burgers",
       "chains",
       "family-restaurants",
       "general",
@@ -11038,8 +11051,8 @@
       "steak",
       "sunday-roast"
     ],
-    "sourceCount": 12,
-    "tierSpread": "A1 B5 C3 D3",
+    "sourceCount": 13,
+    "tierSpread": "A1 B5 C3 D4",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -11052,6 +11065,12 @@
       "british": {
         "sourceCount": 1,
         "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -11139,6 +11158,12 @@
         "tier": "C",
         "source": "Walk Eat London",
         "url": "https://walkeatlondon.com/blog/top-10-steak-restaurants-in-central-london-where-meat-lovers-find-their-paradise/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#7 in his 2025 top 10: a take on a famous burger 'taken to a whole new level'"
       },
       {
         "tier": "D",
@@ -20137,16 +20162,23 @@
     "name": "Whole Beast",
     "topics": [
       "barbecue",
+      "burgers",
       "general"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B2 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "barbecue": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
+        "sourceCount": 3,
+        "tierSpread": "B2 D1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -20167,6 +20199,12 @@
         "tier": "B",
         "source": "The Handbook",
         "url": "https://www.thehandbook.com/bbq-restaurants-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Brixton: 'the most clever, fire-led cooking in London right now' - cherry cola barbecue chicken, pig jaw tacos, beef dripping hash browns"
       }
     ]
   },
@@ -22791,6 +22829,39 @@
         "tier": "D",
         "source": "Sharmaine (YouTube)",
         "url": "https://www.youtube.com/@sharmainesiu"
+      }
+    ]
+  },
+  "blackcatbbq": {
+    "name": "Black Cat BBQ",
+    "topics": [
+      "barbecue",
+      "burgers"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "barbecue": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "'my number one barbecue spot in London', now at a new Walthamstow site: brisket, pastrami sandwich, Lao scotch egg"
       }
     ]
   },
@@ -30229,15 +30300,15 @@
     "topics": [
       "breakfast-brunch"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "C1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "breakfast-brunch": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -30246,6 +30317,12 @@
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/features/the-ultimate-london-brunch-guide/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Walthamstow: 'one of the most popular brunch spots in the area' - the Dogfather breakfast bap and caramelised crumpets"
       }
     ]
   },
@@ -43410,11 +43487,12 @@
       "craft-beer-pubs",
       "gastropub-food",
       "general",
+      "sandwiches",
       "sunday-roast"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B3 C3",
-    "tierCount": 2,
+    "sourceCount": 7,
+    "tierSpread": "B3 C3 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
@@ -43430,14 +43508,20 @@
         "hasAward": false
       },
       "gastropub-food": {
-        "sourceCount": 4,
-        "tierSpread": "B2 C2",
-        "tierCount": 2,
+        "sourceCount": 5,
+        "tierSpread": "B2 C2 D1",
+        "tierCount": 3,
         "hasAward": false
       },
       "general": {
         "sourceCount": 1,
         "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -43478,6 +43562,12 @@
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/londons-best-gastropubs/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Hoxton: 'the only pub in London that is doing a Portuguese-inspired menu' - bifanas, prego steak rolls, churrasco chicken, lamb neck vindaloo (352k views)"
       }
     ]
   },
@@ -44696,11 +44786,12 @@
     "topics": [
       "british",
       "craft-beer-pubs",
+      "gastropub-food",
       "guinness"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
-    "tierCount": 2,
+    "sourceCount": 4,
+    "tierSpread": "B2 C1 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
@@ -44712,6 +44803,12 @@
       "craft-beer-pubs": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "gastropub-food": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -44737,6 +44834,12 @@
         "tier": "C",
         "source": "rebelatlas.com",
         "url": "https://rebelatlas.com/destinations/uk/england/london/london-craft-beer-guide"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Hoxton Irish pub; kitchen then run by Thrift Taco: a Mexican spice bag, carnitas and carne asada tacos, nachos"
       }
     ]
   },
@@ -67723,15 +67826,15 @@
     "topics": [
       "burgers"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B2",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B2 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "burgers": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
+        "sourceCount": 3,
+        "tierSpread": "B2 D1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -67746,6 +67849,12 @@
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/restaurants/booze-and-burgers-in-london",
         "quote": "#3"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#2 in his 2026 top 10: 'an Asian fusion masterpiece', matcha in a burger"
       }
     ]
   },
@@ -67881,15 +67990,15 @@
       "chains",
       "family-restaurants"
     ],
-    "sourceCount": 7,
-    "tierSpread": "A1 B4 C2",
-    "tierCount": 3,
+    "sourceCount": 8,
+    "tierSpread": "A1 B4 C2 D1",
+    "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "burgers": {
-        "sourceCount": 7,
-        "tierSpread": "A1 B4 C2",
-        "tierCount": 3,
+        "sourceCount": 8,
+        "tierSpread": "A1 B4 C2 D1",
+        "tierCount": 4,
         "hasAward": true
       },
       "chains": {
@@ -67943,6 +68052,12 @@
         "source": "Visit London",
         "url": "https://www.visitlondon.com/things-to-do/food-and-drink/restaurant/burger-steak-grill/burger",
         "quote": "#4"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#3 in his 2025 top 10 (bacon cheeseburger); #8 in his 2026 top 10: 'your old reliable'"
       }
     ]
   },
@@ -68023,15 +68138,15 @@
       "pub-gardens",
       "rooftop"
     ],
-    "sourceCount": 11,
-    "tierSpread": "A1 B6 C3 D1",
+    "sourceCount": 12,
+    "tierSpread": "A1 B6 C3 D2",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "burgers": {
-        "sourceCount": 4,
-        "tierSpread": "B2 C2",
-        "tierCount": 2,
+        "sourceCount": 5,
+        "tierSpread": "B2 C2 D1",
+        "tierCount": 3,
         "hasAward": false
       },
       "craft-beer-pubs": {
@@ -68117,6 +68232,12 @@
         "tier": "C",
         "source": "Londontopia",
         "url": "https://londontopia.net/culture/pubs/fancy-a-pint-ten-of-londons-most-beautiful-pubs/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#3 in his 2026 top 10: 'one of the most elusive and unique burgers on the list', a 50-day aged burger with gorgonzola (the Short's caption writes the name as \"Duck\"; the dish is the one on Dove's menu)"
       },
       {
         "tier": "D",
@@ -68211,15 +68332,15 @@
     "topics": [
       "burgers"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
-    "tierCount": 2,
+    "sourceCount": 6,
+    "tierSpread": "B3 C2 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "burgers": {
-        "sourceCount": 5,
-        "tierSpread": "B3 C2",
-        "tierCount": 2,
+        "sourceCount": 6,
+        "tierSpread": "B3 C2 D1",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -68250,6 +68371,12 @@
         "source": "Visit London",
         "url": "https://www.visitlondon.com/things-to-do/food-and-drink/restaurant/burger-steak-grill/burger",
         "quote": "#1"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#4 in his 2025 top 10 (the miso bacon burger); #7 in his 2026 top 10: his 'first true love'"
       }
     ]
   },
@@ -69480,6 +69607,225 @@
         "source": "Mumsnet",
         "url": "https://www.mumsnet.com/talk/_chat/4473987-London-Where-to-eat-with-kids",
         "quote": "chain"
+      }
+    ]
+  },
+  "nannybills": {
+    "name": "Nanny Bill's",
+    "topics": [
+      "burgers"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#10 in his 2025 top 10: the Dalston Dip"
+      }
+    ]
+  },
+  "flatiron": {
+    "name": "Flat Iron",
+    "topics": [
+      "burgers",
+      "chains",
+      "family-restaurants",
+      "general",
+      "hotels-covent-garden",
+      "steak"
+    ],
+    "sourceCount": 11,
+    "tierSpread": "B3 C4 D4",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "chains": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "family-restaurants": {
+        "sourceCount": 2,
+        "tierSpread": "C2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "general": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "hotels-covent-garden": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "steak": {
+        "sourceCount": 7,
+        "tierSpread": "B3 C1 D3",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-chain-restaurants-ranked",
+        "quote": "#8 of 20"
+      },
+      {
+        "tier": "B",
+        "source": "Olive Magazine",
+        "url": "https://www.olivemagazine.com/restaurants/london/best-steak-restaurants-in-london/"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-steak-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/great-restaurants-to-take-kids-out-to-in-london",
+        "quote": "Denmark St; free ice cream (chain)"
+      },
+      {
+        "tier": "C",
+        "source": "Silver Spoon London",
+        "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html",
+        "quote": "quick, before/after theatre"
+      },
+      {
+        "tier": "C",
+        "source": "Sunny in London",
+        "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
+      },
+      {
+        "tier": "C",
+        "source": "Walk Eat London",
+        "url": "https://walkeatlondon.com/blog/top-10-steak-restaurants-in-central-london-where-meat-lovers-find-their-paradise/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#9 in his 2025 top 10: 'stop ordering the steak', the burger is the better option"
+      },
+      {
+        "tier": "D",
+        "source": "Harrison Webb (YouTube)",
+        "url": "https://www.youtube.com/@HarrisonWebb97"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
+      },
+      {
+        "tier": "D",
+        "source": "Hannah Ricketts (YouTube)",
+        "url": "https://www.youtube.com/@HannahRicketts",
+        "quote": "Testing whether a £15 steak is a scam"
+      }
+    ]
+  },
+  "filthybuns": {
+    "name": "Filthy Buns",
+    "topics": [
+      "burgers"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#10 in his 2026 top 10: 'an absolute OG of the London burger scene'"
+      }
+    ]
+  },
+  "seoulofmischief": {
+    "name": "Seoul of Mischief",
+    "topics": [
+      "burgers"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "#6 in his 2026 top 10: Korean-twist burgers"
+      }
+    ]
+  },
+  "pattyandpickle": {
+    "name": "Patty & Pickle",
+    "topics": [
+      "burgers"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "burgers": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Walthamstow Short: 'one of London's most underrated burger spots', green chilli cheese or miso maple burger"
       }
     ]
   },
@@ -71980,108 +72326,6 @@
         "tier": "C",
         "source": "halalgirlabouttown.com",
         "url": "https://www.halalgirlabouttown.com/20-affordable-halal-restaurants-in-london/"
-      }
-    ]
-  },
-  "flatiron": {
-    "name": "Flat Iron",
-    "topics": [
-      "chains",
-      "family-restaurants",
-      "general",
-      "hotels-covent-garden",
-      "steak"
-    ],
-    "sourceCount": 10,
-    "tierSpread": "B3 C4 D3",
-    "tierCount": 3,
-    "hasAward": false,
-    "byTopic": {
-      "chains": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "family-restaurants": {
-        "sourceCount": 2,
-        "tierSpread": "C2",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "general": {
-        "sourceCount": 1,
-        "tierSpread": "D1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "hotels-covent-garden": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "steak": {
-        "sourceCount": 7,
-        "tierSpread": "B3 C1 D3",
-        "tierCount": 3,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-chain-restaurants-ranked",
-        "quote": "#8 of 20"
-      },
-      {
-        "tier": "B",
-        "source": "Olive Magazine",
-        "url": "https://www.olivemagazine.com/restaurants/london/best-steak-restaurants-in-london/"
-      },
-      {
-        "tier": "B",
-        "source": "Luxury London",
-        "url": "https://luxurylondon.co.uk/taste/food/best-steak-restaurants-london/"
-      },
-      {
-        "tier": "C",
-        "source": "Hot Dinners",
-        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/great-restaurants-to-take-kids-out-to-in-london",
-        "quote": "Denmark St; free ice cream (chain)"
-      },
-      {
-        "tier": "C",
-        "source": "Silver Spoon London",
-        "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html",
-        "quote": "quick, before/after theatre"
-      },
-      {
-        "tier": "C",
-        "source": "Sunny in London",
-        "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
-      },
-      {
-        "tier": "C",
-        "source": "Walk Eat London",
-        "url": "https://walkeatlondon.com/blog/top-10-steak-restaurants-in-central-london-where-meat-lovers-find-their-paradise/"
-      },
-      {
-        "tier": "D",
-        "source": "Harrison Webb (YouTube)",
-        "url": "https://www.youtube.com/@HarrisonWebb97"
-      },
-      {
-        "tier": "D",
-        "source": "Gary Eats (YouTube)",
-        "url": "https://www.youtube.com/@GaryEats"
-      },
-      {
-        "tier": "D",
-        "source": "Hannah Ricketts (YouTube)",
-        "url": "https://www.youtube.com/@HannahRicketts",
-        "quote": "Testing whether a £15 steak is a scam"
       }
     ]
   },
@@ -75047,8 +75291,8 @@
       "family-restaurants",
       "general"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B3 C2 D2",
+    "sourceCount": 8,
+    "tierSpread": "B3 C2 D3",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -75059,9 +75303,9 @@
         "hasAward": false
       },
       "chinese": {
-        "sourceCount": 3,
-        "tierSpread": "B3",
-        "tierCount": 1,
+        "sourceCount": 4,
+        "tierSpread": "B3 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "dim-sum": {
@@ -75109,6 +75353,12 @@
         "tier": "C",
         "source": "Globetotting",
         "url": "https://globetotting.com/child-friendly-restaurants-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "InstaNoodls (YouTube)",
+        "url": "https://www.youtube.com/@InstaNoodls",
+        "quote": "Chinatown crawl: salted egg yolk custard bun"
       },
       {
         "tier": "D",
@@ -79125,8 +79375,8 @@
       "hot-chocolate",
       "ice-cream"
     ],
-    "sourceCount": 9,
-    "tierSpread": "B4 C3 D2",
+    "sourceCount": 10,
+    "tierSpread": "B4 C3 D3",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -79149,9 +79399,9 @@
         "hasAward": false
       },
       "ice-cream": {
-        "sourceCount": 4,
-        "tierSpread": "B3 C1",
-        "tierCount": 2,
+        "sourceCount": 5,
+        "tierSpread": "B3 C1 D1",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -79202,6 +79452,12 @@
         "tier": "D",
         "source": "Insider Food (YouTube)",
         "url": "https://www.youtube.com/@InsiderFood"
+      },
+      {
+        "tier": "D",
+        "source": "InstaNoodls (YouTube)",
+        "url": "https://www.youtube.com/@InstaNoodls",
+        "quote": "Chinatown crawl: Filipino ube ice cream in a pandesal milk bun, 'not the cheapest'"
       }
     ]
   },
@@ -79978,6 +80234,32 @@
         "tier": "C",
         "source": "Silver Spoon London",
         "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html"
+      }
+    ]
+  },
+  "noodleinn": {
+    "name": "Noodle Inn",
+    "topics": [
+      "chinese"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "chinese": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "InstaNoodls (YouTube)",
+        "url": "https://www.youtube.com/@InstaNoodls",
+        "quote": "Chinatown crawl stop one: queue round the block for a biang biang noodle and beef rib dish cooked in chilli oil, 'one of the most expensive noodle dishes I've ever had'"
       }
     ]
   },
@@ -92552,9 +92834,9 @@
       "karaoke",
       "pub-gardens"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
-    "tierCount": 2,
+    "sourceCount": 6,
+    "tierSpread": "B3 C2 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
@@ -92564,9 +92846,9 @@
         "hasAward": false
       },
       "gastropub-food": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "karaoke": {
@@ -92610,6 +92892,12 @@
         "tier": "C",
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/london-s-best-gastropubs"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Dalston: Grade II listed former pie and mash shop, kitchen run by Riley's; chicken schnitzel with nduja butter"
       }
     ]
   },
@@ -97754,10 +98042,11 @@
     "name": "Chatsworth Bakehouse",
     "topics": [
       "dessert",
-      "pizza"
+      "pizza",
+      "sandwiches"
     ],
-    "sourceCount": 3,
-    "tierSpread": "A1 C1 D1",
+    "sourceCount": 4,
+    "tierSpread": "A1 C1 D2",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -97768,6 +98057,12 @@
         "hasAward": true
       },
       "pizza": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sandwiches": {
         "sourceCount": 1,
         "tierSpread": "D1",
         "tierCount": 1,
@@ -97789,6 +98084,12 @@
         "tier": "D",
         "source": "@eat.snack.repeat (TikTok)",
         "url": "https://www.tiktok.com/@eat.snack.repeat"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Unranked 10: 'harder to snag than a Glastonbury ticket', worth the struggle"
       }
     ]
   },
@@ -116997,17 +117298,31 @@
   "luckyshotchicken": {
     "name": "Lucky's Hot Chicken",
     "topics": [
-      "fried-chicken"
+      "fried-chicken",
+      "gastropub-food",
+      "sandwiches"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
+    "sourceCount": 3,
+    "tierSpread": "B1 C1 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "fried-chicken": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
-        "tierCount": 2,
+        "sourceCount": 3,
+        "tierSpread": "B1 C1 D1",
+        "tierCount": 3,
+        "hasAward": false
+      },
+      "gastropub-food": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -117021,6 +117336,12 @@
         "tier": "C",
         "source": "The Hungry Soles",
         "url": "https://www.thehungrysoles.com/blog/best-fried-chicken-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "'one of the best fried chicken spots in the whole of London': twice-fried Nashville sandos and whole wings, served from a pub kitchen on Exmouth Market"
       }
     ]
   },
@@ -126370,15 +126691,15 @@
       "pub-gardens",
       "sports-bars"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "pub-gardens": {
@@ -126399,6 +126720,12 @@
         "tier": "B",
         "source": "SquareMeal",
         "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-london-gastropubs_10243"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Chiswick: pub classics 'elevated', ham and chips, sticky toffee pudding"
       }
     ]
   },
@@ -127581,15 +127908,15 @@
       "most-beautiful-pubs",
       "sports-bars"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C1 E1",
-    "tierCount": 3,
+    "sourceCount": 5,
+    "tierSpread": "B2 C1 D1 E1",
+    "tierCount": 4,
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
         "hasAward": false
       },
       "karaoke": {
@@ -127628,6 +127955,12 @@
         "tier": "C",
         "source": "Secret London",
         "url": "https://secretldn.com/michelin-guide-best-pubs-for-dining-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Peckham: Caribbean-inspired food from White Men Can't Jerk, 'some of the best jerk chicken in the capital'"
       },
       {
         "tier": "E",
@@ -127962,6 +128295,45 @@
         "tier": "D",
         "source": "Kitty Bonner (TikTok)",
         "url": "https://www.tiktok.com/@kittybonner"
+      }
+    ]
+  },
+  "marqueemoon": {
+    "name": "The Marquee Moon",
+    "topics": [
+      "gastropub-food",
+      "pies"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "gastropub-food": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+        "quote": "Beef rendang pie."
+      },
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Dalston: low-lit pub, order the beef rendang pie"
       }
     ]
   },
@@ -225763,6 +226135,32 @@
       }
     ]
   },
+  "colmar": {
+    "name": "Colmar",
+    "topics": [
+      "mexican"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "mexican": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Walthamstow: tacos and chilaquiles from a hatch in Crate Market"
+      }
+    ]
+  },
   "fairuz": {
     "name": "Fairuz",
     "topics": [
@@ -240681,32 +241079,6 @@
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
         "quote": "Beef shin and Libertalia Knuckledust porter pie."
-      }
-    ]
-  },
-  "marqueemoon": {
-    "name": "The Marquee Moon",
-    "topics": [
-      "pies"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pies": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
-        "quote": "Beef rendang pie."
       }
     ]
   },
@@ -257692,6 +258064,136 @@
         "tier": "C",
         "source": "London x London",
         "url": "https://www.londonxlondon.com/rooftop-restaurants-london/"
+      }
+    ]
+  },
+  "maxssandwichshop": {
+    "name": "Max's Sandwich Shop",
+    "topics": [
+      "sandwiches"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Unranked 10: the ham, egg and chips 'is a London staple'"
+      }
+    ]
+  },
+  "leswine": {
+    "name": "Le Swine",
+    "topics": [
+      "sandwiches"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Unranked 10: the sausage, egg and cheese croissant"
+      }
+    ]
+  },
+  "tommyssandwiches": {
+    "name": "Tommy's Sandwiches",
+    "topics": [
+      "sandwiches"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Unranked 10: 'one of the newer entries', order the Tommy's Club; King's Cross Short (paid partnership with LNER): huge stacked loaded subs on crispy Dutch crunch bread"
+      }
+    ]
+  },
+  "fatpats": {
+    "name": "Fat Pat's",
+    "topics": [
+      "sandwiches"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "Manchester hole-in-the-wall now with a shop off Brick Lane: Philly cheesesteak, eggplant muffuletta, hot honey chicken - 'a top three sandwich in London, hands down'"
+      }
+    ]
+  },
+  "domsubs": {
+    "name": "Dom Subs",
+    "topics": [
+      "sandwiches"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "sandwiches": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Aton of Food (YouTube)",
+        "url": "https://www.youtube.com/@Aton_of_food",
+        "quote": "The original Hackney Road shop has closed; the subs (Chicago beef, L'Italiano, chicken parmigiana) are now served from a bar"
       }
     ]
   },

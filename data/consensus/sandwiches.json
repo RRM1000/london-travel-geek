@@ -1,0 +1,53 @@
+{
+  "cuisine": "sandwiches",
+  "note": "Created 2026-12-19 from a creator source. The best-sandwiches-london article was written by hand and has no consensus corpus before this; only sources recorded here count.",
+  "recorded": "2026-12-19",
+  "sources": [
+    {
+      "scope": "sandwiches",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "10 London Sandwich Spots",
+          "url": "https://www.youtube.com/watch?v=WwSvUFEB8Fw"
+        },
+        {
+          "title": "London Sandwich Spot (Dom Subs)",
+          "url": "https://www.youtube.com/watch?v=MtyXqg-Z28M"
+        },
+        {
+          "title": "New London Sandwich Spot (Fat Pat's)",
+          "url": "https://www.youtube.com/watch?v=KUcmKoJA5lU"
+        },
+        {
+          "title": "Kings Cross Food Guide",
+          "url": "https://www.youtube.com/watch?v=oehmsor7Tj0"
+        }
+      ],
+      "note": "Four Shorts by one creator, so one source. The '10 sandwich spots' Short says explicitly 'no ranking'. The King's Cross Short is 'Paid Partnership with LNER (All spots were handpicked by me)': the sponsor is a train company, not the venues.",
+      "names": [
+        "Lucky's Hot Chicken",
+        "Max's Sandwich Shop",
+        "The Macbeth",
+        "Chatsworth Bakehouse",
+        "Le Swine",
+        "Tommy's Sandwiches",
+        "Fat Pat's",
+        "Dom Subs"
+      ],
+      "quotes": {
+        "Lucky's Hot Chicken": "Unranked 10: 'for a Nashville hot sandwich', don't go hotter than a medium",
+        "Max's Sandwich Shop": "Unranked 10: the ham, egg and chips 'is a London staple'",
+        "The Macbeth": "Unranked 10: the bifana, 'a Portuguese staple'",
+        "Chatsworth Bakehouse": "Unranked 10: 'harder to snag than a Glastonbury ticket', worth the struggle",
+        "Le Swine": "Unranked 10: the sausage, egg and cheese croissant",
+        "Tommy's Sandwiches": "Unranked 10: 'one of the newer entries', order the Tommy's Club; King's Cross Short (paid partnership with LNER): huge stacked loaded subs on crispy Dutch crunch bread",
+        "Fat Pat's": "Manchester hole-in-the-wall now with a shop off Brick Lane: Philly cheesesteak, eggplant muffuletta, hot honey chicken - 'a top three sandwich in London, hands down'",
+        "Dom Subs": "The original Hackney Road shop has closed; the subs (Chicago beef, L'Italiano, chicken parmigiana) are now served from a bar"
+      }
+    }
+  ]
+}

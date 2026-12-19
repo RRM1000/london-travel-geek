@@ -1091,6 +1091,26 @@
         "The Ritz Cafe": "15. Best British-Turkish Fusion Cafe - Hammersmith"
       },
       "_note": "Numbered 1-15 with a badge per entry; the page does not call the numbering a ranking, so no ranks are recorded. The same page is also held in the british corpus under its earlier -2026 URL."
+    },
+    {
+      "scope": "breakfast-brunch",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "London Area Guide EP6 - Walthamstow",
+          "url": "https://www.youtube.com/watch?v=A7iLWBOP9cI"
+        }
+      ],
+      "note": "One Walthamstow area Short. No disclosure.",
+      "names": [
+        "Dudley's"
+      ],
+      "quotes": {
+        "Dudley's": "Walthamstow: 'one of the most popular brunch spots in the area' - the Dogfather breakfast bap and caramelised crumpets"
+      }
     }
   ],
   "declined": {

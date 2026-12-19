@@ -216,6 +216,64 @@
         "Burger & Lobster": "#22",
         "Blacklock": "#23"
       }
+    },
+    {
+      "scope": "burgers",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "Top 10 Burgers in London (2025)",
+          "url": "https://www.youtube.com/watch?v=dIjdbFN_yq4"
+        },
+        {
+          "title": "Top 10 London Burgers (Updated for 2026)",
+          "url": "https://www.youtube.com/watch?v=VNLmxwxNL0A"
+        },
+        {
+          "title": "London Restaurant you need to try (Whole Beast)",
+          "url": "https://www.youtube.com/watch?v=iftI9mC1v0E"
+        },
+        {
+          "title": "London Area Guide EP6 - Walthamstow",
+          "url": "https://www.youtube.com/watch?v=A7iLWBOP9cI"
+        }
+      ],
+      "note": "Two ranked countdowns by one creator (2025 and 'Updated for 2026'), plus two Shorts on Whole Beast and Walthamstow, so one source. Ranks are quoted per list. Names the creator's countdowns give that could not be matched to a venue are left out. No disclosure.",
+      "names": [
+        "Nanny Bill's",
+        "Flat Iron",
+        "Hawksmoor",
+        "Burger & Beyond",
+        "Blacklock",
+        "Black Bear Burger",
+        "Bleecker",
+        "Whole Beast",
+        "Black Cat BBQ",
+        "Filthy Buns",
+        "Seoul of Mischief",
+        "Hana Burger Suteki",
+        "Patty & Pickle",
+        "Dove"
+      ],
+      "quotes": {
+        "Nanny Bill's": "#10 in his 2025 top 10: the Dalston Dip",
+        "Flat Iron": "#9 in his 2025 top 10: 'stop ordering the steak', the burger is the better option",
+        "Hawksmoor": "#7 in his 2025 top 10: a take on a famous burger 'taken to a whole new level'",
+        "Burger & Beyond": "#6 in his 2025 top 10 (the bougie burger); #5 in his 2026 top 10: 'the ultimate blueprint for a burger restaurant'",
+        "Blacklock": "#5 in his 2025 top 10: 'one of the best restaurant burgers you can get in London'",
+        "Black Bear Burger": "#4 in his 2025 top 10 (the miso bacon burger); #7 in his 2026 top 10: his 'first true love'",
+        "Bleecker": "#3 in his 2025 top 10 (bacon cheeseburger); #8 in his 2026 top 10: 'your old reliable'",
+        "Whole Beast": "#2 in his 2025 top 10; separate Short: the burger won Champions of Champions at the National Burger Awards (Norfolk Wagyu and Yorkshire Ribcat blend), restaurant in Brixton",
+        "Black Cat BBQ": "#1 in his 2025 top 10 (smoked short rib and brisket 'fatty patties'); #4 in his 2026 top 10; Walthamstow Short: 'my number one barbecue spot in London'",
+        "Filthy Buns": "#10 in his 2026 top 10: 'an absolute OG of the London burger scene'",
+        "Seoul of Mischief": "#6 in his 2026 top 10: Korean-twist burgers",
+        "Hana Burger Suteki": "#2 in his 2026 top 10: 'an Asian fusion masterpiece', matcha in a burger",
+        "Patty & Pickle": "Walthamstow Short: 'one of London's most underrated burger spots', green chilli cheese or miso maple burger",
+        "Dove": "#3 in his 2026 top 10: 'one of the most elusive and unique burgers on the list', a 50-day aged burger with gorgonzola (the Short's caption writes the name as \"Duck\"; the dish is the one on Dove's menu)"
+      }
     }
   ],
   "recorded": "2026-08-31"

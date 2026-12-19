@@ -156,6 +156,26 @@
         "Oddono's Gelati",
         "Think Like a Vegan"
       ]
+    },
+    {
+      "scope": "ice-cream",
+      "name": "InstaNoodls (YouTube)",
+      "url": "https://www.youtube.com/@InstaNoodls",
+      "tier": "D",
+      "channel": "@InstaNoodls",
+      "videos": [
+        {
+          "title": "London Chinatown Food Crawl!",
+          "url": "https://www.youtube.com/watch?v=m1eUinngqWs"
+        }
+      ],
+      "note": "Clement Leung's London Chinatown food crawl, 1.65M views. Unranked crawl of five stops. No disclosure.",
+      "names": [
+        "Mamasons Dirty Ice Cream"
+      ],
+      "quotes": {
+        "Mamasons Dirty Ice Cream": "Chinatown crawl: Filipino ube ice cream in a pandesal milk bun, 'not the cheapest'"
+      }
     }
   ]
 }

@@ -3168,6 +3168,14 @@
     "southwarknews.co.uk": {
       "tier": "B",
       "name": "Southwark News"
+    },
+    "youtube.com/@Aton_of_food": {
+      "name": "Aton of Food (YouTube)",
+      "tier": "D"
+    },
+    "youtube.com/@InstaNoodls": {
+      "name": "InstaNoodls (YouTube)",
+      "tier": "D"
     }
   },
   "excludedWhy": {

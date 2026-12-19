@@ -5,7 +5,7 @@ description: "From a bacon naan roll to a 24-hour fry-up forty floors up — Lon
 heroImage: "../../assets/articles/best-breakfast-brunch-london/the-table-full-english.jpg"
 heroImageAlt: "A full English breakfast of fried eggs, sausage, bacon, beans, grilled tomato and a field mushroom at The Table Cafe in Southwark"
 publishedAt: 2026-08-25
-updatedAt: 2026-12-09
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 reviewBy: 2027-02-22
 sites: [london]
@@ -38,10 +38,10 @@ London does two breakfasts: the **Australian brunch** the city imported around 2
 > - **Any hour:** **Duck & Waffle**, forty floors up in the City and open 24 hours. Book the window tables weeks ahead.
 
 > 📊 **The evidence behind this guide.**
-> **31 sources carrying 592 citations** across **287 named rooms**. **109 rooms are named by two or more independent sources; 65 by three or more.**
+> **32 sources carrying 593 citations** across **287 named rooms**. **110 rooms are named by two or more independent sources; 65 by three or more.**
 > **Most cited:** Dishoom (14 sources); E Pellicci and Fallow (12 each); The Wolseley and Terry's Café (11 each); Granger & Co (10 sources).
 > **Built on:** the FACT Dining Awards London 2026 (Breakfast, judged by a panel); the Good Food Guide; Time Out, The Infatuation, Condé Nast Traveller, SquareMeal, the Evening Standard, Olive, Luxury London, Country & Town House, Hot Dinners, The Handbook, Secret London and DesignMyNight; caff specialists; creator videos.
-> *Evidence rebuilt 22 November 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 > 📅 **Booking, at a glance.**
 > **Book weeks ahead:** Duck & Waffle (the window tables especially), Hide, Fallow, Akub.
@@ -683,6 +683,7 @@ Rooms that two or more independent sources name, in order of how many.
 | **[Brickwood](https://www.brickwoodcafes.co.uk/)** | Clapham | 2 | An Antipodean café on Clapham Common South Side, with more of them south of the river in Balham, Battersea and Putney |
 | **[Imad's Syrian Kitchen](https://www.imadssyriankitchen.co.uk/imads-soho)** | Soho | 2 | Syrian breakfast on the top floor of Kingly Court, off Carnaby Street, from 8.30am on weekdays, 9am on Saturday and 11am on Sunday: shawarma benedict on a crumpet (£16), shakshuka (£15.50) and atayef, stuffed pancakes with orange blossom cream cheese (£11). Books online |
 | **[The Barley Mow](https://www.cubitthouse.co.uk/the-barley-mow-mayfair/)** | Mayfair | 2 | A pub at 82 Duke Street with a weekday-only breakfast: the pub breakfast is £14 or £19, an omelette Arnold Bennett £12 and a bacon and egg butty £9 |
+| **[Dudley's](https://www.dudleyscoffee.com/)** | Walthamstow | 2 | A café-restaurant at 145 Wood Street, E17, walk-ins only, with the kitchen open until 3pm every day and from 7.30am on weekdays. The YouTube creator Aton of Food picks the Dogfather breakfast bap and the caramelised crumpets |
 
 ---
 

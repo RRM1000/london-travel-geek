@@ -3,7 +3,7 @@ title: "The Best Burgers in London, Cross-Referenced Across Every Major List and
 seoTitle: "Best Burgers in London 2027: Ranked Across Every List"
 description: "Not our opinion. Every burger here is ranked by how many independent awards, critics and reviewers name it — and by what the National Burger Awards judges actually cooked against."
 publishedAt: 2026-08-31
-updatedAt: 2026-12-01
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-04
@@ -14,7 +14,7 @@ tags: [restaurants, burgers, cheap eats, American restaurants, dining]
 draft: false
 faq:
   - q: "What is the best burger in London?"
-    a: "On the evidence, Bleecker and The Plimsoll are level at the top — seven independent sources name each. Bleecker also reached the National Burger Awards 2026 final, which The Plimsoll did not enter. Honest Burgers won that final outright, with a burger that launched at only one of its sites."
+    a: "On the evidence, Bleecker leads with eight independent sources and The Plimsoll follows with seven. Bleecker also reached the National Burger Awards 2026 final, which The Plimsoll did not enter. Honest Burgers won that final outright, with a burger that launched at only one of its sites."
   - q: "Which London burger won the National Burger Awards 2026?"
     a: "Honest Burgers, with 'The Honest' — dry-aged beef, thick-cut Wiltshire bacon, beef and onion relish, XL cheese, pickles and diced onion. It launched at the Smash + Grab site on Liverpool Street and ran in every Honest restaurant from 12 May to 15 June 2026 at £15. Burger & Beyond came second in the signature round."
   - q: "Do I need to book a table for a burger in London?"
@@ -31,12 +31,12 @@ London's burgers come in two shapes: the **smash**, a thin patty pressed hard on
 
 Every restaurant below is ranked by **how many independent awards, critics and reviewers named it**, with the judged award weighted above the press and the press above the listings sites. Where they disagree, it gets its own section.
 
-> 💡 **The Short Version:** **Bleecker** and **The Plimsoll** are level at the top on seven sources each. **Honest Burgers** won the National Burger Awards 2026 with a burger that launched at one branch. **Supernova** in Soho sells two cheeseburgers at £10 each. **Dove** offers a 50-day dry-aged burger with gorgonzola as a supplement course on its private dining menu. And **Jupiter Burger** at Netil Market is a hatch with a short menu.
+> 💡 **The Short Version:** **Bleecker** leads on eight sources and **The Plimsoll** follows on seven. **Honest Burgers** won the National Burger Awards 2026 with a burger that launched at one branch. **Supernova** in Soho sells two cheeseburgers at £10 each. **Dove** offers a 50-day dry-aged burger with gorgonzola as a supplement course on its private dining menu. And **Jupiter Burger** at Netil Market is a hatch with a short menu.
 
 > 📊 **The evidence behind this guide.**
-> **9 sources carrying 110 citations** across **49 named burgers**. **24 are named by two or more independent sources; 6 carry a dated award.**
-> **Built on:** the National Burger Awards 2026; Time Out, Hot Dinners, The Infatuation and Eater London.
-> *Evidence built 31 August 2026 · [How we rank →](/how-we-rank/)*
+> **10 sources carrying 124 citations** across **57 named burgers**. **24 are named by two or more independent sources; 6 carry a dated award.**
+> **Built on:** the National Burger Awards 2026; Time Out, Hot Dinners, The Infatuation and Eater London; a YouTube channel.
+> *Evidence built 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 
@@ -55,13 +55,13 @@ Every restaurant below is ranked by **how many independent awards, critics and r
 
 ---
 
-## The two number ones
+## The two at the top
 
-Two restaurants sit level at the top on seven sources each. **Bleecker** is a burger shop; **The Plimsoll** is a Finsbury Park pub whose kitchen makes the burger critics keep writing about. A third name, **Honest Burgers**, holds the 2026 trophy.
+Two restaurants lead: **Bleecker** on eight sources and **The Plimsoll** on seven. Bleecker is a burger shop; **The Plimsoll** is a Finsbury Park pub whose kitchen makes the burger critics keep writing about. A third name, **Honest Burgers**, holds the 2026 trophy.
 
 ### Bleecker, Victoria, Soho and Baker Street
 
-*££ · multiple sites · walk-in · Cited by 7 sources · National Burger Awards 2026 finalist · [website](https://www.bleecker.co.uk/)*
+*££ · multiple sites · walk-in · Cited by 8 sources · National Burger Awards 2026 finalist · [website](https://www.bleecker.co.uk/)*
 
 ![A Bleecker double cheeseburger in a sesame bun on a paper plate, two seared patties under melted American cheese, with a pint of lager and a paper tub of skin-on fries behind it](../../assets/articles/best-burgers-london/bleecker-2.jpg)
 
@@ -221,7 +221,7 @@ The signature smashburger is a single patty with crispy edges, cheddar, pickles,
 
 ### Hanbaagaasuuteeki, Victoria
 
-*££ · 36 Buckingham Palace Road, SW1W 0RE · 4 min from Victoria · walk-in · Cited by 2 sources*
+*££ · 36 Buckingham Palace Road, SW1W 0RE · 4 min from Victoria · walk-in · Cited by 3 sources*
 
 ![A Hanbaagaasuuteeki double smash burger on a paper plate with "Kimchi" written on the rim in red: two patties under melted cheese, kimchi, sesame seeds and a pile of sliced spring onion in a soft bun, on a red speckled table](../../assets/articles/best-burgers-london/hanbaagaasuuteeki.jpg)
 
@@ -243,7 +243,7 @@ A thick, dry-aged patty cooked pink. These are restaurants that make a burger, n
 
 ### Dove, Notting Hill
 
-*£££ · Notting Hill · book ahead · Cited by 4 sources*
+*£££ · Notting Hill · book ahead · Cited by 5 sources*
 
 **A burger from a Notting Hill restaurant, served as a supplement course on its private dining menu.**
 
@@ -253,7 +253,7 @@ The patty is **dry-aged for 50 days and finished with gorgonzola**; reviewers al
 
 ### Blacklock, Shoreditch and across London
 
-*£££ · 28–30 Rivington Street, EC2A 3DZ · book ahead · Cited by 4 sources · [book a table](https://theblacklock.com/)*
+*£££ · 28–30 Rivington Street, EC2A 3DZ · book ahead · Cited by 5 sources · [book a table](https://theblacklock.com/)*
 
 **A chop house whose burger critics rate above most burger restaurants.**
 
@@ -273,7 +273,7 @@ The cheeseburger is **a beef patty with American-style cheese, pickles, ketchup 
 
 ### Burger & Beyond, Shoreditch and Borough Yards
 
-*££ · Shoreditch and Borough Yards · Cited by 6 sources · **second in the signature round, National Burger Awards 2026** · [website](https://burgerandbeyond.co.uk/)*
+*££ · Shoreditch and Borough Yards · Cited by 7 sources · **second in the signature round, National Burger Awards 2026** · [website](https://burgerandbeyond.co.uk/)*
 
 ![A spread of burgers, fried chicken tenders, mozzarella sticks and a bowl of loaded fries laid out on a dark metal table](../../assets/articles/best-burgers-london/burger-and-beyond.jpg)
 
@@ -289,13 +289,13 @@ Order the **signature tots** — £8.50, with buffalo hot sauce, ranch, parmesan
 
 ### Black Bear Burger, Shoreditch, Brixton and Exmouth Market
 
-*££ · multiple sites · Cited by 5 sources · **winner, National Burger Awards 2025***
+*££ · multiple sites · Cited by 6 sources · **winner, National Burger Awards 2025***
 
 ![A Black Bear burger on a metal tray lined with bear-print paper: a thick beef patty with dark caramelised onions, melted cheese, bacon and a pale mayo in a sesame-crusted bun](../../assets/articles/best-burgers-london/black-bear-burger-2.jpg)
 
 *Black Bear's dry-aged patty.*
 
-**The 2025 national champion**, still named by five sources.
+**The 2025 national champion**, still named by six sources.
 
 The **Double Miso Bacon Burger** is the one that won (£16.90): two 45-day-aged British beef patties with cheese, smoked bacon, onion and miso butter mayo. The **Black & Blue** is the other order — dry-aged beef, cheese, smoked bacon, blue cheese sauce and onions. Add the buffalo and blue cheese wings; several sources insist on it.
 
@@ -397,4 +397,4 @@ Honest Burgers, Blacklock and Flat Iron are also in the [chain restaurants guide
 
 ---
 
-*This guide is independent and contains no paid placements. Ranked on [how many independent sources name each venue](/how-we-rank/), not on our own visits. Evidence built **31 August 2026**.*
+*This guide is independent and contains no paid placements. Ranked on [how many independent sources name each venue](/how-we-rank/), not on our own visits. Evidence built **19 December 2026**.*

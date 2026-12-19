@@ -289,6 +289,32 @@
       "names": [
         "Acme Fire Cult"
       ]
+    },
+    {
+      "scope": "barbecue",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "London Area Guide EP6 - Walthamstow",
+          "url": "https://www.youtube.com/watch?v=A7iLWBOP9cI"
+        },
+        {
+          "title": "London Restaurant you need to try (Whole Beast)",
+          "url": "https://www.youtube.com/watch?v=iftI9mC1v0E"
+        }
+      ],
+      "note": "A Walthamstow area Short and a Whole Beast Short by one creator, so one source. No disclosure.",
+      "names": [
+        "Black Cat BBQ",
+        "Whole Beast"
+      ],
+      "quotes": {
+        "Black Cat BBQ": "'my number one barbecue spot in London', now at a new Walthamstow site: brisket, pastrami sandwich, Lao scotch egg",
+        "Whole Beast": "Brixton: 'the most clever, fire-led cooking in London right now' - cherry cola barbecue chicken, pig jaw tacos, beef dripping hash browns"
+      }
     }
   ]
 }

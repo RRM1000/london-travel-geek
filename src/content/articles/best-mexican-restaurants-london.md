@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/delicious-tacos-al-pastor-with-fr
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-31
-updatedAt: 2026-12-01
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-31
 sites: [london]
@@ -39,9 +39,9 @@ faq:
 > - **Mezcal:** **Kol**'s Mezcaleria bar in Marylebone, and **Mestizo** on Hampstead Road, a restaurant and tequila bar open 12pm to 11pm daily.
 
 > 📊 **The evidence behind this guide.**
-> **11 sources carrying 131 citations** across **59 named restaurants**. **22 restaurants are named by two or more independent sources; 1 holds a Michelin star.**
+> **12 sources carrying 132 citations** across **60 named restaurants**. **22 restaurants are named by two or more independent sources; 1 holds a Michelin star.**
 > **Built on:** the Michelin Guide; Time Out, Forbes, The Infatuation and Foodism; taquería specialists.
-> *Evidence rebuilt 30 August 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 

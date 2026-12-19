@@ -5,7 +5,7 @@ description: "One judged championship, the sources that name each place, and the
 heroImage: "../../assets/articles/best-fried-chicken-london/butchies-tenders-hero.jpg"
 heroImageAlt: "Buttermilk-fried chicken tenders on a metal tray lined with branded paper, with cheese-covered fries alongside"
 publishedAt: 2026-09-12
-updatedAt: 2026-12-10
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-20
@@ -45,9 +45,9 @@ Britain's only judged fried chicken competition ran for the first time in Januar
 > - **Worth the journey:** **Chick King** in Tottenham, with nothing to book and nowhere to sit.
 
 > 📊 **The evidence behind this guide.**
-> **14 independent sources carrying 130 citations** across **71 named venues**. **21 are named by two or more sources; six carry a dated award.**
+> **15 independent sources carrying 131 citations** across **71 named venues**. **21 are named by two or more sources; six carry a dated award.**
 > **Built on:** the Fried Chicken Championships; Time Out, The Infatuation and the Evening Standard; independent blogs; YouTube.
-> *Evidence built 7 September 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence built 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 
@@ -228,4 +228,4 @@ Fried chicken in London means at least six different things.
 
 **Almost none of this needs booking**: the list is counters, takeaways and queues, and Bao is walk-ins only. The exceptions are Coqfighter, Kricket, CheeMc and Imone, which take bookings, and Smoking Goat for groups of up to 15.
 
-*Evidence built 7 September 2026. Award results are from the Fried Chicken Championships' own published 2026 results. Chicken shops change hours often, so check before a long journey.*
+*Evidence built 19 December 2026. Award results are from the Fried Chicken Championships' own published 2026 results. Chicken shops change hours often, so check before a long journey.*

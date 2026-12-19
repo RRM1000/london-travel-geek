@@ -5,7 +5,7 @@ description: "Fifteen independent sources and no judged award: what each London 
 heroImage: "../../assets/articles/best-barbecue-london/smokestak-hero.jpg"
 heroImageAlt: "A tray of sliced beef brisket with a black bark and a pink smoke ring, glazed pork ribs and pulled pork, with pickles and a pot of sauce on a wooden table"
 publishedAt: 2026-09-08
-updatedAt: 2026-12-01
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -41,9 +41,9 @@ There is no judged award for London barbecue: **the British BBQ Society judges c
 > - **For a group:** **Big Easy** at Canary Wharf and Covent Garden, pit-cooked ribs and lobster in a loud room with live bands.
 
 > 📊 **The evidence behind this guide.**
-> **15 independent sources carrying 156 citations** across **85 named venues**. **27 are named by two or more sources.**
+> **16 independent sources carrying 158 citations** across **86 named venues**. **27 are named by two or more sources.**
 > **Built on:** Time Out, SquareMeal, The Handbook and other mastheads; independent blogs; YouTube.
-> *Evidence built 8 September 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence built 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 
@@ -56,6 +56,7 @@ There is no judged award for London barbecue: **the British BBQ Society judges c
 | **Soho** | Temper |
 | **St John's Wood** | Cinder |
 | **Leyton** | Burnt Smokehouse |
+| **Brixton** | Whole Beast |
 | **Canary Wharf & Covent Garden** | Big Easy |
 
 **Price guide:** **£** under £15 a head · **££** £15–£30 · **£££** £35+.
@@ -161,6 +162,14 @@ A local couple, **Sufia Khan and Abidur Tarafder**, opened it in 2023; Abidur is
 The cooking is **Texas-style rather than British-live-fire**: order the smoked brisket, sold by weight and served until it sells out, so the menu changes daily.
 
 **It is out at Leyton**, at 161a Midland Road, E10 6JT, twenty-odd minutes on the Central line from Oxford Circus.
+
+### Whole Beast — nose-to-tail live fire in Brixton
+
+*Brixton · Cited by 3 sources*
+
+A restaurant at 336 Coldharbour Lane, SW9 8QH, cooking nose to tail over live fire. The YouTube creator Aton of Food singles out the **cherry cola barbecue chicken**, brined overnight and cooked low and slow, and the **beef dripping hash browns**.
+
+**It is open from Wednesday to Saturday only.** Wednesday and Thursday it serves 5pm to 9pm and Friday 5pm to 9.30pm; Saturday is noon to 3pm, then the Ace of Hearts Burger Club smile meal from 5pm to 9.30pm. Book through [its website](https://www.wholebeast.co.uk/).
 
 ---
 

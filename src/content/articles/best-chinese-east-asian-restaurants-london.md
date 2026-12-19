@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Lantern_heaven_on_Gerr
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-08-27
-updatedAt: 2026-12-01
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-26
 sites: [london]
@@ -43,9 +43,9 @@ This guide keeps them apart and counts each against its own sources rather than 
 > - **Sichuan:** **Barshu** on Frith Street, for mapo tofu and dan dan noodles, on the Frith Street corner since 2006.
 
 > 📊 **The evidence behind this guide.**
-> Counted separately for each cuisine: **Chinese — 13 sources, 206 citations across 111 restaurants, 46 named twice or more**; **Thai — 13 sources, 126 citations across 63 restaurants, 18 named twice or more**; **Korean — 9 sources, 118 citations across 74 restaurants, 19 named twice or more**.
+> Counted separately for each cuisine: **Chinese — 14 sources, 208 citations across 112 restaurants, 46 named twice or more**; **Thai — 13 sources, 126 citations across 63 restaurants, 18 named twice or more**; **Korean — 9 sources, 118 citations across 74 restaurants, 19 named twice or more**.
 > **Built on:** Michelin; Eater London, The Infatuation, Time Out and SquareMeal.
-> *Evidence rebuilt 14 September 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 
@@ -353,7 +353,7 @@ These are separate cuisines, each with its own guide.
 
 * **Xi'an Impression**, Holloway — Shaanxi noodles and the Xi'an burger in a small room. *Cited by 3 sources*
 * **Chinatown Bakery**, Newport Place — egg tarts and bolo bao by the piece. *Cited by 3 sources*
-* **Bun House**, Chinatown — steamed buns at 26–27 Lisle Street. Walk-in only, open daily from noon. *Cited by 3 sources*
+* **Bun House**, Chinatown — steamed buns at 26–27 Lisle Street. Walk-in only, open daily from noon. *Cited by 4 sources*
 
   ![Two large steamed bao stamped with a red character, in a bamboo steamer](../../assets/articles/best-chinese-east-asian-restaurants-london/bun-house-steamed-bao.jpg)
 

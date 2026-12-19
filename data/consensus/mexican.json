@@ -213,6 +213,26 @@
         "KOL": "One Michelin star in the 2026 guide."
       },
       "note": "READ FROM THE SUBSTITUTE. guide.michelin.com is 403 to the fetcher, so the 2026 column of the Wikipedia list in data/sources.json blocked.substitutes was used, and ATTRIBUTED here to guide.michelin.com - filing it under en.wikipedia.org tiers a star as B. The star count is in the SVG file name (Etoile_Michelin-2.svg), not the number of images."
+    },
+    {
+      "scope": "mexican",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "London Area Guide EP6 - Walthamstow",
+          "url": "https://www.youtube.com/watch?v=A7iLWBOP9cI"
+        }
+      ],
+      "note": "One Walthamstow area Short. No disclosure.",
+      "names": [
+        "Colmar"
+      ],
+      "quotes": {
+        "Colmar": "Walthamstow: tacos and chilaquiles from a hatch in Crate Market"
+      }
     }
   ],
   "deadUrls": [

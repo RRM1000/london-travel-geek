@@ -193,5 +193,12 @@
       },
       "recorded": "2026-11-22"
     }
+  ],
+  "declined": [
+    {
+      "name": "Eating With Tod (YouTube) - My Christmas Market Returns, outside Tottenham Court Road station",
+      "url": "https://www.youtube.com/watch?v=SwCOtJpSBJQ",
+      "why": "PAID: the title ends 'AD'. It is also the creator's own pop-up market, not a London street food selection."
+    }
   ]
 }

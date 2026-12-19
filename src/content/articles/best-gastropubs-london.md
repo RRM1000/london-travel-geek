@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_H
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-14
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
 fullCheckMonths: 3
 reviewBy: 2027-01-05
@@ -49,9 +49,9 @@ The **Estrella Damm Top 50 Gastropubs** is judged and dated every year, and its 
 > - **Central London:** The Devonshire and The French House in Soho, The Audley in Mayfair, The George in Fitzrovia and The Eagle in Farringdon. Every London pub in the 2026 Top 50 is [in the table below](#the-london-pubs-in-the-2026-top-50-gastropubs).
 
 > 📊 **The evidence behind this guide.**
-> **30 independent sources carrying 431 citations** across **126 named venues**. **65 are named by two or more sources; 27 are on a judged list.**
+> **31 independent sources carrying 438 citations** across **129 named venues**. **68 are named by two or more sources; 27 are on a judged list.**
 > **Built on:** the Estrella Damm Top 50, the National Restaurant Awards and Michelin's dining pubs; eleven mastheads including Time Out and the Evening Standard; independent guides; YouTube and TikTok.
-> *Evidence built 14 September 2026 · [How we rank →](/how-we-rank/)*
+> *Evidence built 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 ## Where they are
 
@@ -438,6 +438,16 @@ Named by five or six sources each, without a full entry here.
 | The Princess of Shoreditch | Shoreditch | 6 | Black pudding Scotch egg at the bar; closed Monday |
 | The Kerfield Arms | Camberwell | 5 | #25 in the award, The Baring's sibling; closed Monday |
 | The Culpeper | Spitalfields | 5 | A pub on the ground floor, a restaurant above, five bedrooms and a rooftop garden |
+| The Macbeth | Hoxton | 5 | A Portuguese and Northern Spanish menu at 70 Hoxton Street; kitchen 6pm to 10pm Monday to Friday, 1pm to 10pm Saturday, 1pm to 5pm Sunday |
+
+## Also named by two sources
+
+Each is named by a written guide and by a YouTube channel.
+
+| Pub | Area | Cited by | Notes |
+| --- | --- | --- | --- |
+| The Black Eel | Dalston | 2 | The Grade II listed Cooke's pie and mash shop at 41 Kingsland High Street, now a pub with a beer garden and karaoke; kitchen 4pm to 9pm Monday to Wednesday, noon to 9pm Thursday, noon to 9.30pm Friday and Saturday, noon to 7pm Sunday; card only |
+| Prince of Peckham | Peckham | 2 | 1 Clayton Road; kitchen noon to 9.45pm Tuesday to Sunday and from 4pm on Monday; bookings only for groups of six or more |
 
 ## New openings
 

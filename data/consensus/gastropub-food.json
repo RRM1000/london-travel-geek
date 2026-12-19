@@ -914,6 +914,46 @@
       "quotes": {
         "The Devonshire": "'the best beef roast I've had yet' - upstairs dining room"
       }
+    },
+    {
+      "scope": "gastropub-food",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "5 Food Spots London (pub kitchens)",
+          "url": "https://www.youtube.com/watch?v=6-UDv4WHnYA"
+        },
+        {
+          "title": "London's Best Pub Grub | EP5 (Lucky's Hot Chicken)",
+          "url": "https://www.youtube.com/watch?v=yC72PH-1zx0"
+        },
+        {
+          "title": "London's Best Pub Grub | EP4 (Thrift Taco at Howl at the Moon)",
+          "url": "https://www.youtube.com/watch?v=MkcK53Sa6eI"
+        }
+      ],
+      "note": "Three Shorts by one creator, so one source. Pub kitchens: the 'five best pub kitchens' Short plus episodes 4 and 5 of his 'London's Best Pub Grub' series. No disclosure. Lucky's Hot Chicken is a residency in a pub on Exmouth Market, the pub itself not named in the Short; Thrift Taco's kitchen at Howl at the Moon was a past residency when this was checked.",
+      "names": [
+        "The Macbeth",
+        "The Marquee Moon",
+        "Prince of Peckham",
+        "The Black Eel",
+        "The Hound, Chiswick",
+        "Howl at the Moon",
+        "Lucky's Hot Chicken"
+      ],
+      "quotes": {
+        "The Macbeth": "Hoxton: 'the only pub in London that is doing a Portuguese-inspired menu' - bifanas, prego steak rolls, churrasco chicken, lamb neck vindaloo (352k views)",
+        "The Marquee Moon": "Dalston: low-lit pub, order the beef rendang pie",
+        "Prince of Peckham": "Peckham: Caribbean-inspired food from White Men Can't Jerk, 'some of the best jerk chicken in the capital'",
+        "The Black Eel": "Dalston: Grade II listed former pie and mash shop, kitchen run by Riley's; chicken schnitzel with nduja butter",
+        "The Hound, Chiswick": "Chiswick: pub classics 'elevated', ham and chips, sticky toffee pudding",
+        "Howl at the Moon": "Hoxton Irish pub; kitchen then run by Thrift Taco: a Mexican spice bag, carnitas and carne asada tacos, nachos",
+        "Lucky's Hot Chicken": "Nashville-style sandos and wings run from a pub kitchen on Exmouth Market (EP5, 18.7k views)"
+      }
     }
   ],
   "declined": [

@@ -267,6 +267,30 @@
         "Morley’s",
         "Social"
       ]
+    },
+    {
+      "scope": "fried-chicken",
+      "name": "Aton of Food (YouTube)",
+      "url": "https://www.youtube.com/@Aton_of_food",
+      "tier": "D",
+      "channel": "@Aton_of_food",
+      "videos": [
+        {
+          "title": "London's Best Pub Grub | EP5 (Lucky's Hot Chicken)",
+          "url": "https://www.youtube.com/watch?v=yC72PH-1zx0"
+        },
+        {
+          "title": "10 London Sandwich Spots",
+          "url": "https://www.youtube.com/watch?v=WwSvUFEB8Fw"
+        }
+      ],
+      "note": "Two Shorts by one creator, so one source. Nashville-style: 'don't go hotter than a medium'. No disclosure.",
+      "names": [
+        "Lucky's Hot Chicken"
+      ],
+      "quotes": {
+        "Lucky's Hot Chicken": "'one of the best fried chicken spots in the whole of London': twice-fried Nashville sandos and whole wings, served from a pub kitchen on Exmouth Market"
+      }
     }
   ]
 }

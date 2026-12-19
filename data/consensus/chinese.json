@@ -328,6 +328,28 @@
         "Etles",
         "A Wong"
       ]
+    },
+    {
+      "scope": "chinese",
+      "name": "InstaNoodls (YouTube)",
+      "url": "https://www.youtube.com/@InstaNoodls",
+      "tier": "D",
+      "channel": "@InstaNoodls",
+      "videos": [
+        {
+          "title": "London Chinatown Food Crawl!",
+          "url": "https://www.youtube.com/watch?v=m1eUinngqWs"
+        }
+      ],
+      "note": "Clement Leung's London Chinatown food crawl, 1.65M views. Unranked crawl of five stops. No disclosure.",
+      "names": [
+        "Noodle Inn",
+        "Bun House"
+      ],
+      "quotes": {
+        "Noodle Inn": "Chinatown crawl stop one: queue round the block for a biang biang noodle and beef rib dish cooked in chilli oil, 'one of the most expensive noodle dishes I've ever had'",
+        "Bun House": "Chinatown crawl: salted egg yolk custard bun"
+      }
     }
   ],
   "recorded": "2026-08-30"
