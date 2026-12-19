@@ -134,7 +134,7 @@ Seconds from Oxford Circus and, according to Historic England, **little changed 
 
 Trading since 1856. Its glass-and-timber snob screens split the bar into separate compartments, each reached through a small door. Colourful original tiles and a mosaic floor; the brick cellar is now private hire rooms.
 
-A Young's pub, **open seven days** and serving a Sunday roast. [The Warrington](#further-out-and-worth-the-trip), another three-star interior, is a few streets away.
+A Young's pub, **open seven days** and serving a Sunday roast. [The Warrington](#further-out-and-worth-the-trip), another three-star interior a few streets away, is closed until spring 2027.
 
 ### The Salisbury, Covent Garden — candelabras shaped like women
 
@@ -318,7 +318,7 @@ Two pubs from the same owners, recognised in the same year. **The Cadogan Arms**
 
 ## Further out, and worth the trip
 
-- **[The Warrington](https://www.thewarringtonhotel.co.uk/)**, Maida Vale — tiled columns and a mosaic floor at the door, stained glass, art nouveau friezes and a marble-topped bar, per The 500 Hidden Secrets. Three stars from CAMRA. *Cited by 2 sources.*
+- **[The Warrington](https://www.thewarrington.co.uk/)**, Maida Vale — **closed, reopening in spring 2027.** tiled columns and a mosaic floor at the door, stained glass, art nouveau friezes and a marble-topped bar, per The 500 Hidden Secrets. Three stars from CAMRA. *Cited by 2 sources.*
 
   ![The Warrington's entrance, framed by amber art nouveau tiled columns, with the pub's coat-of-arms sign hanging above](../../assets/articles/most-beautiful-pubs-london/the-warrington-tiled-columns-entrance.jpg)
 
