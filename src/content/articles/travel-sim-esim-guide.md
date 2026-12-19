@@ -1,6 +1,6 @@
 ---
 title: "UK SIM Cards and eSIMs for Visitors: Every Option Compared"
-seoTitle: "Travel eSIM UK 2026: Best eSIM and SIM for Visitors"
+seoTitle: "Travel eSIM UK 2027: Best eSIM and SIM for Visitors"
 description: "Every way to get mobile data in the UK as a visitor, with prices: EE's own tourist eSIM, Saily, Nomad and Airalo, pay-as-you-go SIMs from O2, Three, EE, Vodafone, giffgaff, Lebara and Lyca, what your home plan charges, and the speed caps, content blocks and card problems nobody warns you about."
 publishedAt: 2026-08-09
 updatedAt: 2026-12-09

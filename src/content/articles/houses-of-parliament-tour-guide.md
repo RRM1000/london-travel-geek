@@ -1,6 +1,6 @@
 ---
 title: "Houses of Parliament Tours and Big Ben: Tickets, Dates and Free Ways In"
-seoTitle: "Houses of Parliament Tours 2026: Tickets, Big Ben, Tips"
+seoTitle: "Houses of Parliament Tours 2027: Tickets, Big Ben, Tips"
 description: "Houses of Parliament tour prices from 1 September 2026, when guided and audio tours run (Saturdays and recess), the £55 Big Ben climb, free debates and PMQs, and the UK residents' free tour."
 publishedAt: 2026-11-15
 updatedAt: 2026-12-04

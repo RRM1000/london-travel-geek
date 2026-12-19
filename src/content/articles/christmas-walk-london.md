@@ -9,8 +9,8 @@ heroImageSource: https://commons.wikimedia.org/wiki/File:Southbank_Christmas_Mar
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/2.0/
 publishedAt: 2026-11-16
-updatedAt: 2026-12-15
-reviewBy: 2026-12-22
+updatedAt: 2026-12-19
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -20,9 +20,9 @@ faq:
   - q: "What is a good Christmas walk in London?"
     a: "London Bridge to Covent Garden along the river: Winter by the River at Hay's Galleria, Southwark Cathedral, Borough Market, the Globe, the Southbank Centre Winter Market, the Trafalgar Square tree, St Martin-in-the-Fields, Leicester Square's market and rink, and the Covent Garden tree, ending at Mr Fogg's Tavern on St Martin's Lane. It is about 5.5km and 75 minutes of walking; with stops it fills a day."
   - q: "When is the best time to do a Christmas walk in London?"
-    a: "Between now and Wednesday 23 December. The Trafalgar Square tree was lit on Thursday 3 December. Every market on the route is open then, Borough Market trades seven days a week, and St Martin-in-the-Fields has carol concerts on most days. Start at 11am on a weekday and you reach Trafalgar Square as it gets dark, just before 4pm."
+    a: "Any day up to Wednesday 23 December. The Trafalgar Square tree has been lit since Thursday 3 December, every market on the route is open, Borough Market trades seven days a week, and St Martin-in-the-Fields has carol concerts every day from 19 to 23 December. Start at 11am on a weekday and you reach Trafalgar Square as it gets dark, just before 4pm."
   - q: "How much does a Christmas walk in London cost?"
-    a: "Nothing, if you only walk it. The markets, Southwark Cathedral, the trees and the lights are all free. The paid extras are a carol concert at St Martin-in-the-Fields (from £10), Pinocchio at the Globe (standing from £5, seats £29 to £89), a skating session at Leicester Square (from £10) and the Southwark Cathedral Christmas Concert on 18 December (from £25)."
+    a: "Nothing, if you only walk it. The markets, Southwark Cathedral, the trees and the lights are all free. The paid extras are a carol concert at St Martin-in-the-Fields (from £10), Pinocchio at the Globe (standing from £5, seats £29 to £89), and a skating session at Leicester Square (from £10)."
   - q: "Which London pubs are decorated for Christmas?"
     a: "On this walk, the Horniman at Hays, a Nicholson's pub inside Hay's Galleria at London Bridge, and Mr Fogg's Tavern on St Martin's Lane in Covent Garden, a Victorian-themed pub hung with memorabilia that adds wreaths and garlands in December. The best-known decorated pub front, the Churchill Arms, is in Kensington, off this route."
   - q: "Is the Southbank Centre Winter Market open on New Year's Day?"
@@ -37,7 +37,7 @@ This is the daytime companion to our [Christmas lights walk](/articles/christmas
 
 It is **about 5.5km and 75 minutes of walking**. With lunch, the markets and a drink, it takes most of a day.
 
-> 💡 **The Short Version:** Walk it **any day up to Wednesday 23 December**; the Trafalgar Square tree has been lit since Thursday 3 December. Start at **Hay's Galleria at 11am**, eat at **Borough Market** by 1pm, reach the **Southbank Centre Winter Market** mid-afternoon (**cash-free**) and cross the river at dusk, about 3.45pm. For the evening, book **[Carols by Candlelight](https://www.stmartin-in-the-fields.org/whats-on/carols-by-candlelight/) at St Martin-in-the-Fields** (from £10, 7.30pm on Wednesday 16 December) or **A Christmas Celebration by Candlelight** (the same prices, 7.30pm from 20 to 23 December), four minutes from the last stop. Every market on the route is shut on **Christmas Day**.
+> 💡 **The Short Version:** Walk it **any day up to Wednesday 23 December**; the Trafalgar Square tree has been lit since Thursday 3 December. Start at **Hay's Galleria at 11am**, eat at **Borough Market** by 1pm, reach the **Southbank Centre Winter Market** mid-afternoon (**cash-free**) and cross the river at dusk, about 3.45pm. For the evening, book **[A Christmas Celebration by Candlelight](https://www.stmartin-in-the-fields.org/whats-on/a-christmas-celebration-by-candlelight/) at St Martin-in-the-Fields** (from £10, 7.30pm from 20 to 23 December), four minutes from the last stop. Every market on the route is shut on **Christmas Day**.
 
 ## The route
 
@@ -89,12 +89,7 @@ Walk west along the river path, under London Bridge, to the cathedral. About sev
 
 A thousand years of building beside the market, and **free to walk in**: Monday to Saturday 9am to 6pm, Sunday 8.30am to 5pm. Services restrict where you can go, so on Sundays come between 12.30pm and 3pm.
 
-**Its Christmas programme** is on the [cathedral's Advent and Christmas page](https://cathedral.southwark.anglican.org/visiting/advent-and-christmas/). The ones a visitor can book:
-
-- **The Southwark Cathedral Christmas Concert**, festive music and readings with guests: **Friday 18 December**, 7.30pm to 9pm, **from £25**.
-- **Community Carols and Sing In**: **Thursday 17 December**, 12.45pm to 1.45pm, free with a ticket. It falls in the middle of this walk's day.
-
-The cathedral's own carol services on 20 and 21 December are sold out. The crib service on Christmas Eve at 4pm needs no ticket.
+**Its Christmas programme** is on the [cathedral's Advent and Christmas page](https://cathedral.southwark.anglican.org/visiting/advent-and-christmas/). The cathedral's own carol services on 20 and 21 December are sold out. The crib service on Christmas Eve at 4pm and the First Mass at Christmas at 10pm that night need no ticket, and nor do the Christmas Day services at 9am and 11am.
 
 Borough Market is across Cathedral Street.
 
@@ -131,7 +126,7 @@ Tate Modern is next door and free. From here the river path runs west under Blac
 
 The stall list, and when it is quietest, are in our [Christmas markets guide](/articles/christmas-markets-london/#southbank-centre-winter-market).
 
-Cross the river on the **Golden Jubilee footbridge**, the walkway alongside Hungerford railway bridge, and go up Villiers Street or Craven Street to Trafalgar Square. About eleven minutes. Time it for dusk: sunset is 3.55pm on 3 December and 3.52pm in mid-December.
+Cross the river on the **Golden Jubilee footbridge**, the walkway alongside Hungerford railway bridge, and go up Villiers Street or Craven Street to Trafalgar Square. About eleven minutes. Time it for dusk: the sun sets just before 4pm in late December.
 
 ## 6. Trafalgar Square
 
@@ -149,7 +144,6 @@ The church on the north-east corner of the square holds **candlelit carol concer
 
 | Concert | Length | Tickets | Dates |
 | --- | --- | --- | --- |
-| **[Carols by Candlelight](https://www.stmartin-in-the-fields.org/whats-on/carols-by-candlelight/)** | 2 hours with an interval | £10 to £39.50 | 7.30pm on Wed 16 December |
 | **[A Christmas Celebration by Candlelight](https://www.stmartin-in-the-fields.org/whats-on/a-christmas-celebration-by-candlelight/)** | 2 hours including an interval | £10 to £39.50 | 7.30pm, Sun 20 to Wed 23 December |
 | **[Festive Family Carols](https://www.stmartin-in-the-fields.org/whats-on/festive-family-carols/)** | 1 hour, no interval | £10, £19 or £27.50 | Sat 19 Dec at 11am and 1pm; Sun 20 Dec at 2pm; Mon 21, Tue 22 and Wed 23 Dec at 11am. Jingle Bells and Rudolph alongside the carols |
 
@@ -186,7 +180,7 @@ Leave by King Street and New Row to St Martin's Lane. About five minutes.
 **[Mr Fogg's Tavern](https://www.mr-foggs.com/mr-foggs-tavern/)**, at 58 St Martin's Lane, is a Victorian-themed pub with walls and ceilings crowded with memorabilia, and in December it adds wreaths, garlands and baubles, with pine boughs and lights round the door. The Christmas menu runs to festive punches and mulled wine; lunch is served daily from noon to 4pm and Sunday roasts from noon to 6.30pm.
 
 - **Hours:** Monday noon to 11.30pm, Tuesday to Thursday noon to 1am, Friday and Saturday 11am to 1am, Sunday noon to 11pm.
-- **Cockney singalong:** at the piano every **Monday from 7pm to 9pm until 21 December**, walk-ins and indoor table bookings only.
+- **Cockney singalong:** at the piano on **Monday 21 December from 7pm to 9pm**, walk-ins and indoor table bookings only. {until=2026-12-21}
 - **Tables:** it keeps some for walk-ins; to be sure of one in December, [book on SevenRooms](https://www.sevenrooms.com/explore/mrfoggscollection/reservations/create/search?venues=mrfoggstavern).
 
 St Martin-in-the-Fields is four minutes south down St Martin's Lane, and Leicester Square station two minutes west.
@@ -205,17 +199,17 @@ For a sit-down dinner after the walk, see [where to eat in Covent Garden](/artic
 
 ## The best day to go
 
-**The window is now to 23 December.** From Christmas Eve, hours shorten and closures start.
+**The window runs to Wednesday 23 December.** From Christmas Eve, hours shorten and closures start.
 
 | Day | What to expect |
 | --- | --- |
-| **Monday** | Mr Fogg's piano singalong from 7pm until 21 December |
+| **Monday** | Mr Fogg's piano singalong from 7pm on 21 December {until=2026-12-21} |
 | **Tuesday to Thursday** | Weekday lunchtimes leave room at the Southbank market's tables. Thursday is Festive Thursday in Covent Garden, the busiest night there |
 | **Friday** | Borough is well stocked and calm in the morning; the Southbank market is at its fullest in the evening |
-| **Saturday** | Borough opens at 9am, and 11am to 2pm is the crush. Festive Family Carols at St Martin's at 11am and 1pm on 19 December |
+| **Saturday** | Borough opens at 9am, and 11am to 2pm is the crush |
 | **Sunday** | Borough closes at 4pm, so eat there first. Southwark Cathedral is clearest of services from 12.30pm to 3pm |
 
-**The case for a midweek day.** A Tuesday or Wednesday in mid-December has every stop open and the fewest people at each. **Wednesday 16 December** ends with Carols by Candlelight at St Martin's, and **Thursday 17 December** has the free Community Carols at Southwark Cathedral at 12.45pm: see the cathedral and Borough first, then go back for them.
+**The case for a midweek day.** **Monday 21 to Wednesday 23 December** have every stop open and fewer people than the weekend, and each ends with A Christmas Celebration by Candlelight at St Martin's at 7.30pm.
 
 **Christmas week:**
 

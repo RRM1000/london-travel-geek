@@ -1,6 +1,6 @@
 ---
 title: "The Best Rooftop and Riverside Restaurants in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Rooftop Restaurants in London 2026: Ranked"
+seoTitle: "Best Rooftop Restaurants in London 2027: Ranked"
 description: "Not our opinion. Every rooftop and riverside restaurant here is ranked by how many independent awards, critics and reviewers name it — and by whether the kitchen is worth the lift."
 heroImage: "../../assets/articles/best-rooftop-restaurants-london/coq-dargent-terrace.jpg"
 heroImageAlt: "A rooftop restaurant terrace with white-clothed tables and rattan chairs under furled parasols, climbing greenery along the parapet and City buildings beyond"

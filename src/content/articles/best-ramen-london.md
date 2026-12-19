@@ -1,6 +1,6 @@
 ---
 title: "The Best Ramen in London: Tonkotsu, Chicken Broth and Brothless Bowls"
-seoTitle: "Best Ramen in London 2026: Tonkotsu to Abura Soba"
+seoTitle: "Best Ramen in London 2027: Tonkotsu to Abura Soba"
 description: "Where to eat ramen in London by broth style: pork-bone tonkotsu, chicken paitan, brothless abura soba, halal and vegan bowls, with menu prices and booking rules."
 publishedAt: 2026-10-28
 updatedAt: 2026-12-04

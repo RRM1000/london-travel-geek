@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Bloomsbury — Hostel Bunks to a Grand Hotel, Minutes Apart"
-seoTitle: "Where to Stay in Bloomsbury 2026: Hotels & Prices"
+seoTitle: "Where to Stay in Bloomsbury 2027: Hotels & Prices"
 description: "Generator's dorm beds and the newly rebuilt Imperial sit about eight minutes' walk apart in Bloomsbury. Every price tier compared, hotel by hotel."
 heroImage: "../../assets/articles/where-to-stay-bloomsbury/kimpton-fitzroy-london-facade.jpg"
 heroImageAlt: "The ornate Victorian terracotta facade of Kimpton Fitzroy London facing Russell Square with a red London bus passing"

@@ -1,6 +1,6 @@
 ---
 title: "Imperial War Museum London: Free Entry, Galleries and Visiting Tips"
-seoTitle: "Imperial War Museum London 2026: Free Entry & Galleries"
+seoTitle: "Imperial War Museum London 2027: Free Entry & Galleries"
 description: "Imperial War Museum London is free with no booking. The galleries on each floor, the Holocaust Galleries age guidance, opening hours, the free Childhood in War exhibition and how to get there."
 publishedAt: 2026-11-15
 updatedAt: 2026-11-21

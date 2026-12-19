@@ -131,7 +131,6 @@ Every place in the table is closed on Christmas Day.
 
 Our [December guide](/articles/things-to-do-in-london-in-december/#transport) has the full Christmas rail closures, and the [transport guide](/articles/getting-around-london-transport-guide/) covers the usual routes.
 
-> ⚠️ **Tube drivers strike for 24 hours from noon on Thursday 17 December and from noon on Saturday 19 December, and again from noon on Monday 4 and Wednesday 6 January** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Each strike ends at noon the next day. Check TfL Go before you leave. {until=2027-01-07}
 
 ## Tax-free shopping
 

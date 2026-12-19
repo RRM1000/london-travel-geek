@@ -1,6 +1,6 @@
 ---
 title: "National Gallery: Free Entry, Opening Hours, Renoir and Van Eyck"
-seoTitle: "National Gallery London 2026: Exhibitions, Hours, Tips"
+seoTitle: "National Gallery London 2027: Exhibitions, Hours, Tips"
 description: "The National Gallery is free, with a free ticket for fast-track entry. Renoir and Van Eyck prices, opening hours, where the famous paintings hang and what to do about bags."
 publishedAt: 2026-11-15
 updatedAt: 2026-12-04

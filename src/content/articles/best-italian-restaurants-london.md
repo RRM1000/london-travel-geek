@@ -1,6 +1,6 @@
 ---
 title: "The Best Italian Restaurants in London, Cross-Referenced Across Every Major Guide and Award of the Year"
-seoTitle: "Best Italian Restaurants in London 2026, Ranked"
+seoTitle: "Best Italian Restaurants in London 2027, Ranked"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it — then split by region, by price, and by the rooms worth booking for the room alone."
 heroImage: "../../assets/articles/best-italian-restaurants-london/bocca-di-lupo.jpg"
 heroImageAlt: "The frontage of Bocca di Lupo on Archer Street in Soho"

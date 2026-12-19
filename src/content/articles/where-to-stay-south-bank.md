@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay on the South Bank — Waterloo, Bankside and London Bridge Compared"
-seoTitle: "Where to Stay on the South Bank, London (2026 Hotels)"
+seoTitle: "Where to Stay on the South Bank, London (2027 Hotels)"
 description: "South Bank hotels from a £53 capsule to Sea Containers on the river, sorted by Waterloo, Bankside and London Bridge, with the room grades that actually face the Thames."
 heroImage: "../../assets/articles/where-to-stay-south-bank/sea-containers-oxo-tower-night.jpg"
 heroImageAlt: "The South Bank at night from across the Thames: Sea Containers lit blue with its name on the roof, the red OXO Tower sign beside it, and the curved One Blackfriars tower in low cloud behind, with a river boat moored in front"

@@ -1,6 +1,6 @@
 ---
 title: "The Best Greek Restaurants in London, Cross-Referenced Across Every Major List and Review of the Year"
-seoTitle: "Best Greek Restaurants in London 2026, Ranked"
+seoTitle: "Best Greek Restaurants in London 2027, Ranked"
 description: "Modern Greek dining rooms, Camden tavernas, Greek-Cypriot Palmers Green and souvlaki counters: London's Greek restaurants ranked by how many independent sources name them, in English and in Greek."
 heroImage: "../../assets/articles/best-greek-restaurants-london/lemonia-primrose-hill.jpg"
 heroImageAlt: "The white stucco front of Lemonia on Regent's Park Road, a former pub with tall arched windows, iron balconies and green awnings over pavement tables"

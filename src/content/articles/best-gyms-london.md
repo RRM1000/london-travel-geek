@@ -1,6 +1,6 @@
 ---
 title: "Best Gyms in London: Prices, Joining Fees and Pools Compared"
-seoTitle: "Best Gyms in London 2026: £20 to £345 a Month, Compared"
+seoTitle: "Best Gyms in London 2027: £20 to £345 a Month, Compared"
 description: "London gym chains compared on monthly price, joining fee, contract and pool: Fitness4Less at £20 flat against Third Space at £345, joining fees from £0 to £250, and a council swim at £3.20."
 heroImage: "../../assets/articles/best-gyms-london/uk-fitness-club.jpg"
 heroImageAlt: "UK Fitness Club's East Ham gym floor under blue light: neon chevrons across a black ceiling, a long row of cross-trainers down the right and resistance machines along the left"
@@ -72,6 +72,8 @@ Ordered cheapest first within each block: budget chains, then mid-range, then pr
 | **Better (GLL)** | 85 | £34.25–£72.00 | £12.50 setup | No minimum term monthly | 53+ centres |
 | **Places Leisure** | 11 | £35.00–£75.00 | Folded into the first payment | No minimum term | Most Wandsworth sites |
 | **Mytime Active** (Bromley) | 6 | – | **None** | No contract | Yes, all six |
+
+*Prices as listed by each operator in December 2026.*
 
 **Reading the "from" column.** Several floor prices are restricted tiers rather than a normal adult membership: Be Well's £15 is its disability membership, Everyone Active's £30 is swim-only at Porchester, Move Southwark's £31.99 is a concession rate, and Virgin Active's £160 is a twelve-month rate at two of the five London clubs that quote a price. The ceiling figures include multi-site tiers: Better's £72 is its UK-wide pass, and Third Space's £345 opens all seventeen clubs.
 

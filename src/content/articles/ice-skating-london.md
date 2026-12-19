@@ -5,8 +5,8 @@ description: "London's outdoor Christmas ice rinks for 2026-27: Somerset House, 
 heroImage: "../../assets/articles/ice-skating-london/somerset-house-rink.jpg"
 heroImageAlt: "Skaters on the Somerset House ice rink on an overcast day, in front of the domed courtyard front with large white SKATE letters along its roofline and a marquee down the right"
 publishedAt: 2026-09-27
-updatedAt: 2026-12-15
-reviewBy: 2027-01-04
+updatedAt: 2026-12-19
+reviewBy: 2027-01-11
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -16,9 +16,9 @@ faq:
   - q: "When do the London Christmas ice rinks open in 2026?"
     a: "Skate Leicester Square opened first, on Saturday 31 October 2026. Glide at Battersea Power Station opened on Friday 6 November, Somerset House on Wednesday 11 November, the Queen's House in Greenwich on 18 November, Hyde Park Winter Wonderland on 19 November and Hampton Court Palace on 20 November. Somerset House runs longest, to 10 January 2027; the others close on 3 January. All six outdoor rinks are closed on Christmas Day."
   - q: "How much does ice skating cost in London?"
-    a: "For an adult at an outdoor Christmas rink, between £12.65 and £28.50 a session in 2026, before fees. Somerset House runs from £13 to £28.50 plus a £1.50 fee per ticket, Hampton Court £19.50 off-peak and £21.50 peak, and Winter Wonderland £12.65 to £19.25 plus a separate £1 to £8.25 entry ticket. Skate hire is included at all of them. The year-round indoor rink at Alexandra Palace is £11.75 off-peak."
+    a: "For an adult at an outdoor Christmas rink, between £12.65 and £28.50 a session in 2026, before fees. Somerset House runs from £13 to £28.50 plus a £1.50 fee per ticket, Hampton Court £21.50 (every session is peak from 12 December), and Winter Wonderland £12.65 to £19.25 plus a separate entry ticket from £1. Skate hire is included at all of them. The indoor rink at Alexandra Palace is £18 during Festive Skate, to 4 January."
   - q: "When do Somerset House skating tickets go on sale?"
-    a: "They went on public sale at 10am on Friday 25 September 2026, after a pre-sale for newsletter subscribers. Adult tickets are £13 to £28.50 and children's £11 to £15, plus a £1.50 fee per ticket. Somerset House says prices vary through the run and early booking gets the lowest price."
+    a: "They went on public sale at 10am on Friday 25 September 2026, after a pre-sale for newsletter subscribers. Adult tickets are £13 to £28.50 and children's £11 to £18.75, plus a £1.50 fee per ticket. Somerset House says prices vary through the run and early booking gets the lowest price."
   - q: "Is the Natural History Museum ice rink open in 2026?"
     a: "No. The museum's rink has closed for good after 16 years, and the gardens it stood on are now wildlife gardens. The Tower of London has no rink announced for 2026, and Ice Rink Canary Wharf is taking a break for the 2026 season."
   - q: "What age can children ice skate at London's Christmas rinks?"
@@ -29,7 +29,7 @@ faq:
 
 London's outdoor rinks open between the end of October and the third week of November and close in the first days of January. Six run in 2026-27: Somerset House, Hampton Court Palace, Battersea Power Station, the Queen's House in Greenwich, Leicester Square and Hyde Park. Three that people still search for are not running.
 
-> 💡 **The Short Version:** **Where can you ice skate outdoors in London at Christmas 2026?** Six rinks: **Somerset House** (until 10 January), and **Skate Leicester Square**, **Glide at Battersea Power Station**, **the Queen's House in Greenwich**, **Hyde Park Winter Wonderland** and **Hampton Court Palace** (all until 3 January). All six are open: Winter Wonderland's rink opened on 19 November and Hampton Court's on 20 November. Tickets start at £10 at Leicester Square, and an adult session at Somerset House costs up to £28.50. **Somerset House** is the classic: an 18th-century courtyard and a 40ft tree, **11 November 2026 to 10 January 2027**, adults **£13–£28.50**, children **£11–£15**, plus **£1.50 a ticket**. It went on sale on **25 September**; prices vary through the run, and early booking gets the lowest. **Hampton Court Palace** (20 November to 3 January, adults £19.50–£21.50) is the one with the Tudor backdrop. **Skate Leicester Square** has been open since **31 October** (from £10), and **Battersea Power Station's Glide** has been open since **6 November**, with three rinks and a 200-metre riverside trail. **The Queen's House** in Greenwich (18 November to 3 January) is the quieter one. **Winter Wonderland's** rink is the biggest, but you need an entry ticket on top. **Not running:** the Natural History Museum (closed for good), Canary Wharf (a break in 2026) and the Tower of London. Sessions last **45 minutes**, and all six outdoor rinks close on **Christmas Day**.
+> 💡 **The Short Version:** **Where can you ice skate outdoors in London at Christmas 2026?** Six rinks: **Somerset House** (until 10 January), and **Skate Leicester Square**, **Glide at Battersea Power Station**, **the Queen's House in Greenwich**, **Hyde Park Winter Wonderland** and **Hampton Court Palace** (all until 3 January). All six are open: Winter Wonderland's rink opened on 19 November and Hampton Court's on 20 November. Tickets start at £10 at Leicester Square, and an adult session at Somerset House costs up to £28.50. **Somerset House** is the classic: an 18th-century courtyard and a 40ft tree, **11 November 2026 to 10 January 2027**, adults **£13–£28.50**, children **£11–£18.75**, plus **£1.50 a ticket**. It went on sale on **25 September**; prices vary through the run, and early booking gets the lowest. **Hampton Court Palace** (20 November to 3 January, adults £21.50, with every session peak from 12 December) is the one with the Tudor backdrop. **Skate Leicester Square** has been open since **31 October** (from £10), and **Battersea Power Station's Glide** has been open since **6 November**, with three rinks and a 200-metre riverside trail. **The Queen's House** in Greenwich (18 November to 3 January) is the quieter one. **Winter Wonderland's** rink is the biggest, but you need an entry ticket on top. **Not running:** the Natural History Museum (closed for good), Canary Wharf (a break in 2026) and the Tower of London. Sessions last **45 minutes**, and all six outdoor rinks close on **Christmas Day**.
 
 ---
 
@@ -40,11 +40,11 @@ London's outdoor rinks open between the end of October and the third week of Nov
 | Rink | Where | 2026-27 dates | Adult price | Watch out for |
 | --- | --- | --- | --- | --- |
 | **Somerset House** | Strand, WC2 | 11 Nov – 10 Jan | £13–£28.50 + £1.50 fee | Prices vary by session; book early for the lowest |
-| **Hampton Court Palace** | East Molesey, Surrey | 20 Nov – 3 Jan | £19.50 off-peak, £21.50 peak | 35 minutes by train from Waterloo |
+| **Hampton Court Palace** | East Molesey, Surrey | 20 Nov – 3 Jan | £21.50; every session peak from 12 Dec | 35 minutes by train from Waterloo |
 | **Glide, Battersea Power Station** | Battersea, SW11 | 6 Nov – 3 Jan | Adult, child, family and student tickets | Sold out online means sold out on the door |
-| **The Queen's House** | Greenwich, SE10 | 18 Nov – 3 Jan | Early bird £15.12–£24.19 with booking fee | Discounts only on set weekday sessions |
-| **Winter Wonderland** | Hyde Park, W2 | 19 Nov – 3 Jan | £12.65–£19.25 | A separate entry ticket, £1–£8.25, as well |
-| **Alexandra Palace** (indoor) | Wood Green, N22 | Open all year; Festive Skate 9 Dec – 4 Jan | £11.75 off-peak, £12.75 peak | Up a steep hill, and indoors |
+| **The Queen's House** | Greenwich, SE10 | 18 Nov – 3 Jan | £16.80–£26.88 with booking fee | Peak and super-peak prices at weekends and holidays |
+| **Winter Wonderland** | Hyde Park, W2 | 19 Nov – 3 Jan | £12.65–£19.25 | A separate entry ticket, from £1, as well |
+| **Alexandra Palace** (indoor) | Wood Green, N22 | Open all year; Festive Skate 9 Dec – 4 Jan | Festive Skate £18, under-12s £15 | Up a steep hill, and indoors |
 | **Leicester Square** | West End, WC2 | 31 Oct – 3 Jan | From £10, no booking fee | Sessions last 45 minutes; under-3s are not allowed on the ice |
 
 Every outdoor rink skates in the rain, and none refunds for bad weather unless the rink itself cancels the session. All six outdoor rinks include skate hire in the ticket.
@@ -59,11 +59,11 @@ Every outdoor rink skates in the rain, and none refunds for bad weather unless t
 
 **The rink fills the Edmond J. Safra Fountain Court**, the quadrangle behind the Strand, with a 40ft Christmas tree. Skate Lates bring DJs to selected evenings from 12 November. Watching is free: anyone can walk into the courtyard, the viewing platform or the rinkside Virgin Atlantic Clubhouse without a ticket.
 
-**Eat and drink:** The Chalet by Jimmy Garcia serves raclette with charcuterie and potatoes, from 12 November to 31 December. It keeps short hours: closed Monday to Wednesday in November, dinner only on Mondays and Tuesdays in December, and closed on several dates in both months. The huts in the courtyard do hot chocolate and German hot dogs without the booking.
+**Eat and drink:** The Chalet by Jimmy Garcia serves raclette with charcuterie and potatoes, from 12 November to 31 December. It keeps short hours: dinner only on Mondays and Tuesdays in December, and closed on several dates. The huts in the courtyard do hot chocolate and German hot dogs without the booking.
 
 **Dates and hours:** **Wednesday 11 November 2026 to Sunday 10 January 2027**, a week longer than any other outdoor rink. Sessions start on the hour from 11am to 9pm, with 9am, 10am and 10pm sessions on selected dates. Each lasts **45 minutes**; arrive 30 minutes early for skates. Christmas Eve's last session is 5pm, **Christmas Day is closed**, Boxing Day and New Year's Day start at noon, and New Year's Eve's last session is 5pm.
 
-**Price and booking:** adults **£13 to £28.50**, children 12 and under **£11 to £15**, plus a **£1.50 fee per ticket**. Tickets went on public sale at **10am on Friday 25 September 2026**, and Somerset House says prices vary through the run, with the lowest going to early bookers. A family booking (at least one adult and one child family ticket, up to three children per adult) takes 10% off automatically. Concessions are 20% off for students, Blue Light Card holders and those on Universal Credit, Pension Credit or PIP, at the 11am, 12pm, 1pm and 2pm sessions on weekdays from 11 to 27 November and 4 to 8 January. Book at [somersethouse.org.uk](https://www.somersethouse.org.uk/whats-on/skate-somerset-house).
+**Price and booking:** adults **£13 to £28.50**, children 12 and under **£11 to £18.75**, plus a **£1.50 fee per ticket**. Tickets went on public sale at **10am on Friday 25 September 2026**, and Somerset House says prices vary through the run, with the lowest going to early bookers. A family booking (at least one adult and one child family ticket, up to three children per adult) takes 10% off automatically. Concessions are 20% off for students, Blue Light Card holders and those on Universal Credit, Pension Credit or PIP, at the 11am, 12pm, 1pm and 2pm sessions on weekdays from 4 to 8 January. Book at [somersethouse.org.uk](https://www.somersethouse.org.uk/whats-on/skate-somerset-house).
 
 **Children:** under-13s must be on the ice with an adult, one adult to five children. Skates start at a child's size 6, which the rink says fits a child of about two. Skate aids are for children aged 8 and under, first come first served, and cannot be booked.
 
@@ -95,7 +95,7 @@ Every outdoor rink skates in the rain, and none refunds for bad weather unless t
 | Family (2 adults + 2 children, or 1 + 3) | £59.50 | £65.50 |
 | Wheelchair user, carer free | £15.00 | £15.00 |
 
-Groups of ten or more get a further discount. Bookings are open at [hamptoncourtpalaceicerink.co.uk](https://www.hamptoncourtpalaceicerink.co.uk/opening-times-prices/). You can move a booking to another session up to 48 hours before, but the booking fee is not refunded.
+**From Saturday 12 December every session is peak.** Groups of ten or more get a further discount. Bookings are open at [hamptoncourtpalaceicerink.co.uk](https://www.hamptoncourtpalaceicerink.co.uk/opening-times-prices/). You can move a booking to another session up to 48 hours before, but the booking fee is not refunded.
 
 **Children:** no one under 3 on the ice; under-13s with an adult aged 18 or over, up to five children per adult. Skate aids are £6 on the day, first come first served, and staff measure each child before handing one over. Bob skates start at a child's size 6.5.
 
@@ -139,20 +139,13 @@ The palace itself, from the Tudor kitchens to the maze, is in our [Hampton Court
 
 **Dates and hours:** **Wednesday 18 November 2026 to Sunday 3 January 2027**, **10am to 9pm**. Sessions last **45 minutes**; arrive 30 to 40 minutes early.
 
-**Price and booking:** the [booking page](https://events.liveit.io/the-queens-house-ice-rink/queens-house-ice-rink-2026/) lists early-bird adult tickets at **£15.12** for a standard session, **£22.18** peak and **£24.19** super-peak, and children (3–12) at **£10.08**, **£17.64** and **£20.16**, each including the per-ticket booking fee. Peak means weekends and holidays.
-
-Until 18 December the rink also runs: {until=2026-12-18}
-
-- **Kids skate free** on Tuesdays from 4pm to 6pm, 23 November to 18 December, with a paying adult. {until=2026-12-18}
-- **Parent and Mini Skater**, a quieter session on weekdays from 2pm to 3pm, 18 November to 18 December, £15 for the two. {until=2026-12-18}
-- **SEND sessions** on Mondays from 3pm to 4pm, 23 November to 18 December. {until=2026-12-18}
-- **Students** skate for £10 on Tuesdays and Wednesdays, 18 November to 18 December. {until=2026-12-18}
+**Price and booking:** the [booking page](https://events.liveit.io/the-queens-house-ice-rink/queens-house-ice-rink-2026/) lists adult tickets at **£16.80** for a standard session, **£24.64** peak and **£26.88** super-peak, and children (3–12) at **£11.20**, **£19.60** and **£22.40**, each including the per-ticket booking fee. Peak means weekends and holidays.
 
 **Children:** no under-3s on the ice; under-13s with an adult aged 18 or over, up to five children per adult. Skate aids are **£5**, first come first served, for children under 130cm, and Snowman aids are there for anyone under 16. Helmets are free.
 
 **Getting there:** Greenwich and Maze Hill stations are each about 10 minutes' walk, and Greenwich Pier is a few minutes for the Uber Boat. The [Greenwich area guide](/articles/greenwich-area-guide/) covers the rest of the day.
 
-The site is cashless; cloakroom £2 an item.
+The site is cashless; cloakroom £2.50 an item.
 
 ---
 
@@ -170,7 +163,7 @@ The site is cashless; cloakroom £2 an item.
 | Child | £9.35 | £11.55 | £13.75 |
 | Family | £37.40 | £46.20 | £55.00 |
 
-**You need an entry ticket.** Everyone needs one to get through the gate, £1 off-peak to £8.25 peak in advance, unless you spend £25 online in one transaction, which makes entry free. The pricing band follows your entry slot, so an off-peak weekday puts the rink into off-peak pricing too. Age 3 and up; bags go in a compulsory £2 cloakroom. Blue Gate, by Hyde Park Corner station, is nearest the rink.
+**You need an entry ticket.** Everyone needs one to get through the gate, from £1 off-peak, unless you spend £25 online in one transaction, which makes entry free. The rink's price tier can differ from your entry slot's. Age 3 and up; bags go in a compulsory £2 cloakroom. Blue Gate, by Hyde Park Corner station, is nearest the rink.
 
 Every price, gate and quiet time is in our **[Hyde Park Winter Wonderland guide](/articles/hyde-park-winter-wonderland/)**.
 
@@ -182,9 +175,9 @@ Every price, gate and quiet time is in our **[Hyde Park Winter Wonderland guide]
 
 *The rink fills a Victorian hall inside the palace.*
 
-**A permanent indoor rink** at Ally Pally, open all year, that turns into **Festive Skate** at Christmas: a tree, lights, Christmas music and falling snow, with mince pies, mulled wine and Baileys hot chocolate in the East Court Café. **Festive Skate runs from 9 December 2026 to 4 January 2027**, for ages 3 and over, and adults supervising children need a spectator ticket. Sessions last 90 minutes.
+**A permanent indoor rink** at Ally Pally, open all year, that turns into **Festive Skate** at Christmas: a tree, lights, Christmas music and falling snow, with mince pies, mulled wine and Baileys hot chocolate in the East Court Café. **Festive Skate runs from 9 December 2026 to 4 January 2027**, for ages 3 and over, and adults supervising children need a spectator ticket. Sessions last 90 minutes. It opens 11am to 8.30pm, and to 10.30pm on Fridays and Saturdays; 11am to 4.30pm on Christmas Eve and New Year's Eve, 3pm to 10.30pm on Boxing Day and New Year's Day, and closed on Christmas Day.
 
-**Price:** standard **£11.75 off-peak, £12.75 peak**; under-12s £10.50–£11.50; under-5s £7.75–£8.75; over-65s £10.50–£11.50. Skate hire is included, in sizes from a baby 6 to an adult 13. Seal, penguin and snowman skate aids are **£7.50**, sold at the rink and not online. Adults who are not skating but are supervising under-16s need a spectator ticket, from £2.50.
+**Price during Festive Skate:** standard **£18**; under-12s £15; under-5s £8.50; over-65s £15. Skate hire is included, in sizes from a baby 6 to an adult 13. Seal, penguin and snowman skate aids are **£7.50**, sold at the rink and not online. Adults who are not skating but are supervising under-16s need a spectator ticket, £3.50 during Festive Skate.
 
 **Children:** under-8s must be accompanied on the ice.
 
@@ -196,7 +189,7 @@ Every price, gate and quiet time is in our **[Hyde Park Winter Wonderland guide]
 
 ## Leicester Square
 
-**Skate Leicester Square**, Underbelly's circular rink in the middle of the square, is open from **31 October 2026 to 3 January 2027**, every day except Christmas Day, next to the [Christmas market](/articles/christmas-markets-london/) stalls. The first session is at 10.15am daily. It closes at 10pm, with the last session at 9.15pm, and at 6pm on Christmas Eve. Sessions last 45 minutes and tickets start at **£10**, with no booking fee. Children under 12 must be with an adult, and under-3s are not allowed on the ice. Tickets can be bought on the day at the box office, which takes cards only, but pre-booking on the [rink's site](https://www.skateleicestersquare.co.uk/) guarantees a session. Leicester Square station is a minute's walk, which makes it the easiest rink to add to an evening in the West End.
+**Skate Leicester Square**, Underbelly's circular rink in the middle of the square, is open from **31 October 2026 to 3 January 2027**, every day except Christmas Day, next to the [Christmas market](/articles/christmas-markets-london/) stalls. The first session is at 10.15am daily. It closes at 10pm, with the last session at 9.15pm. On Christmas Eve it closes at 5pm (last session 4.15pm), and on Boxing Day and New Year's Day it opens at noon. Sessions last 45 minutes and tickets start at **£10**, with no booking fee. Children under 12 must be with an adult, and under-3s are not allowed on the ice. Tickets can be bought on the day at the box office, which takes cards only, but pre-booking on the [rink's site](https://www.skateleicestersquare.co.uk/) guarantees a session. Leicester Square station is a minute's walk, which makes it the easiest rink to add to an evening in the West End.
 
 ![Skaters on the Leicester Square ice rink at night, a lit statue in the middle and strings of lights in the trees around it](../../assets/articles/ice-skating-london/leicester-square-rink.jpg)
 

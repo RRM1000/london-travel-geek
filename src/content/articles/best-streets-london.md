@@ -1,6 +1,6 @@
 ---
 title: "The Best Streets in London, Ranked by How Many Sources Name Them"
-seoTitle: "Best Streets in London 2026: Ranked Across the Lists"
+seoTitle: "Best Streets in London 2027: Ranked Across the Lists"
 description: "Portobello Road, Carnaby Street and Neal's Yard are named by the most sources. The streets worth walking in London, ranked, with the day to go and the station for each."
 heroImage: "../../assets/articles/best-streets-london/portobello-road.jpg"
 heroImageAlt: "Shoppers on Portobello Road below a house painted as a Union Jack, with pastel terraces and shop fronts along the street"

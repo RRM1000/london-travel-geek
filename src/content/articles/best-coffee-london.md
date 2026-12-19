@@ -1,6 +1,6 @@
 ---
 title: "The Best Coffee in London: 18 Roasters and Counters"
-seoTitle: "Best Coffee in London 2026: 18 Independent Shops"
+seoTitle: "Best Coffee in London 2027: 18 Independent Shops"
 description: "London's best independent coffee — the roaster trading since 1978, a counter inside a Victorian lavatory, and beans roasted inside prisons."
 heroImage: "../../assets/articles/best-coffee-london/rosslyn-coffee-exterior.jpg"
 heroImageAlt: "The corner shopfront of Rosslyn Coffee on London Wall, with two customers on the outside bench holding takeaway cups"

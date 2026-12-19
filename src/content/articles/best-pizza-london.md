@@ -1,6 +1,6 @@
 ---
 title: "The Best Pizza in London, Cross-Referenced Across Every Major List and Review of the Year"
-seoTitle: "Best Pizza in London 2026: Where to Eat, by Style"
+seoTitle: "Best Pizza in London 2027: Where to Eat, by Style"
 description: "Where to eat the best pizza in London: Crisp's charred pies in Mayfair, Napoli on the Road in Chiswick, slices at Breadstall and Bad Boy, and what to order at each."
 publishedAt: 2026-08-22
 updatedAt: 2026-12-17

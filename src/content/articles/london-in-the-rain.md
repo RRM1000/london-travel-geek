@@ -1,6 +1,6 @@
 ---
 title: "London in the Rain: The Best Areas to Head For"
-seoTitle: "London in the Rain 2026: Best Areas to Go"
+seoTitle: "London in the Rain 2027: Best Areas to Go"
 description: "Battersea's turbine halls, Canary Wharf's underground malls and the Barbican's raised walkways: which parts of London work when it rains, and why, with the theatre, cinema and immersive shows nearby woven in."
 heroImage: "../../assets/articles/london-in-the-rain/london-in-the-rain.jpg"
 heroImageAlt: "People walking through Seven Dials in London on a wet day, festoon lights overhead and the pavement reflecting"

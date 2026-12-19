@@ -5,8 +5,8 @@ description: "Lunar New Year 2027 is Saturday 6 February, the Year of the Fire G
 heroImage: "../../assets/articles/soho-area-guide/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red lanterns strung over a crowded Wardour Street in Chinatown, with Four Seasons Chinese restaurant on the left"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-15
-reviewBy: 2027-01-05
+updatedAt: 2026-12-19
+reviewBy: 2027-02-21
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -16,7 +16,7 @@ faq:
   - q: "When is Chinese New Year 2027?"
     a: "Saturday 6 February 2027. It is the Year of the Goat, and specifically the Fire Goat. The festival traditionally lasts 15 days, ending on the fifteenth day, Saturday 20 February, with the Lantern Festival."
   - q: "When is the London Chinese New Year parade 2027?"
-    a: "On a Sunday in the New Year fortnight, but the organisers had not named the day by 15 December 2026. In 2026 the parade was on the Sunday after New Year's Day; in 2027 New Year's Day is Saturday 6 February. Chinatown London publishes the date on its Chinese New Year page."
+    a: "On a Sunday in the New Year fortnight. In 2026 the parade was on the Sunday after New Year's Day; in 2027 New Year's Day is Saturday 6 February. Chinatown London announces the parade day on its Chinese New Year page."
   - q: "Where does the London Chinese New Year parade go?"
     a: "In 2026 it set off at 10am from the east side of Trafalgar Square, near Charing Cross station, and went up Charing Cross Road to Shaftesbury Avenue, reaching the bottom of Wardour Street at about 11.45am. Lion dances then toured Chinatown's streets from noon, and the stages ran until 5.30pm."
   - q: "Is the Chinese New Year parade in London free?"
@@ -24,20 +24,20 @@ faq:
   - q: "What is the nearest station to Chinatown?"
     a: "Leicester Square, on the Northern and Piccadilly lines, two minutes' walk. Piccadilly Circus is about five minutes, Covent Garden seven, and Tottenham Court Road, on the Elizabeth line, eight to ten."
   - q: "Are there other Lunar New Year events in London in 2027?"
-    a: "The National Maritime Museum in Greenwich holds a free Lunar New Year day on Saturday 13 February 2027, 10am to 4pm, with lion dances outside in the East Colonnades, puppet and fashion shows, martial arts, and workshops in lantern making, shadow puppets and lion dancing."
+    a: "The National Maritime Museum in Greenwich holds a free Lunar New Year day on Saturday 13 February 2027, 10am to 4pm (the puppet shows are ticketed), with lion dances outside in the East Colonnades, puppet and fashion shows, martial arts, and workshops in lantern making, shadow puppets and lion dancing."
 ---
 
 Lunar New Year falls on **Saturday 6 February 2027**, and Chinatown marks it with a fortnight of decorations, lion dances and New Year menus, peaking on the day of the parade from Trafalgar Square.
 
 > 💡 **The Short Version:** **Lunar New Year is Saturday 6 February 2027, the Year of the Fire Goat.** The festival traditionally runs **15 days, to the Lantern Festival on 20 February**. The big day is a **Sunday parade** of lions and dragons from Trafalgar Square up Charing Cross Road to Shaftesbury Avenue, starting at **10am** in 2026, with lion dances through Chinatown from noon and stage shows until 5.30pm. It is free. Arrive before 10am for a kerbside spot, and eat early or book: **Four Seasons** and **Shu Xiang Ge** take bookings, **Dumplings' Legend** and **Wong Kei** are walk-in. Use **Tottenham Court Road** or **Covent Garden** rather than Leicester Square. Greenwich's **National Maritime Museum** has a free Lunar New Year day on **Saturday 13 February**.
 
-*Dates and times as at 15 December 2026. Chinatown London lists its celebrations as 6 to 20 February 2027 but has not yet named the parade day; the route and times below are from 2026.*
+*Dates and times as at 19 December 2026. Chinatown London lists its celebrations as 6 to 20 February 2027 and announces the parade day on its Chinese New Year page; the route and times below are from 2026.*
 
 | Date | What |
 | --- | --- |
 | Sat 6 Feb | Lunar New Year's Day |
 | A Sunday in the fortnight | The parade, Trafalgar Square stage and Chinatown lion dances |
-| Sat 13 Feb | Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm, free |
+| Sat 13 Feb | Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm, free entry |
 | Sat 20 Feb | The Lantern Festival, the fifteenth day |
 
 ## Year of the Fire Goat
@@ -133,7 +133,7 @@ London's most-cited hot pot, with an apron, a hair tie and a bag for your coat a
 
 ## Other Lunar New Year celebrations
 
-**The National Maritime Museum, Greenwich** holds a [Lunar New Year day](https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027) on **Saturday 13 February 2027, 10am to 4pm**, free. The 2027 programme:
+**The National Maritime Museum, Greenwich** holds a [Lunar New Year day](https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027) on **Saturday 13 February 2027, 10am to 4pm**. General entry is free; the puppet shows are ticketed. The 2027 programme:
 
 - **Lion dances** outside in the East Colonnades, so everyone can see.
 - **Performances:** other dances, puppet shows, fashion shows, character actors and martial arts demonstrations. Indoor shows are watched sitting on the floor of the Great Map, with an accessible viewing area.

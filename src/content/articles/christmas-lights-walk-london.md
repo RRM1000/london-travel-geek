@@ -5,8 +5,8 @@ description: "The 2026 Christmas lights on Oxford Street, Regent Street, Carnaby
 heroImage: "../../assets/articles/christmas-lights-walk-london/regent-street-spirit-bus-23.jpg"
 heroImageAlt: "A Spirit of Christmas angel spanning Regent Street at dusk, with a red number 23 double-decker bus in the road below"
 publishedAt: 2026-09-26
-updatedAt: 2026-12-15
-reviewBy: 2026-12-24
+updatedAt: 2026-12-19
+reviewBy: 2027-01-07
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -233,7 +233,7 @@ From the Piazza take King Street and New Row to St Martin's Lane, and follow it 
 
 **The tree was lit at a ceremony on Thursday 3 December 2026.** It is a Norwegian spruce, sent by Oslo every year. It is dressed in the Norwegian way, with **vertical strings of white lights** and no baubles, and stays until just before Twelfth Night.
 
-**The Christmas market is already open** on the North Terrace in front of the National Gallery: chalets, churros and a Festive Bar. Its dates are in our [Christmas markets guide](/articles/christmas-markets-london/#trafalgar-square-christmas-market).
+**The Christmas market is open** on the North Terrace in front of the National Gallery: chalets, churros and a Festive Bar. Its dates are in our [Christmas markets guide](/articles/christmas-markets-london/#trafalgar-square-christmas-market).
 
 ![The Trafalgar Square Christmas market at night, a lit churros chalet and a crowd in front of the National Gallery's portico and dome](../../assets/articles/christmas-lights-walk-london/trafalgar-square-market.jpg)
 
@@ -262,13 +262,7 @@ For more, see the [Soho guide](/articles/soho-area-guide/) and [where to eat in 
 
 ## The best time to go
 
-**Start after dark, and it gets dark early.** Sunset in central London:
-
-| Date | Sunset | Dark enough by about |
-| --- | --- | --- |
-| 3 December | 3.55pm | 4.30pm |
-| Mid-December | 3.52pm | 4.30pm |
-| 21 December | 3.55pm | 4.30pm |
+**Start after dark, and it gets dark early.** In late December the sun sets in central London just before 4pm, and it is dark enough by about 4.30pm.
 
 A 4.30pm start at Selfridges in December puts you at Covent Garden at about 6.30pm with time to stop. Plan to be finished by 11pm.
 
@@ -316,7 +310,7 @@ The route is flat, on pavements and pedestrian streets throughout, with a stretc
 - **[Black Friday in London](/articles/black-friday-london/)** — the late-opening hours on Oxford Street and Regent Street if the walk is also a shopping trip.
 - **[Hyde Park Winter Wonderland](/articles/hyde-park-winter-wonderland/)** — its Red and Gold gates are nearest Marble Arch, where this walk starts. Entry needs a timed ticket.
 - **[Christmas shows in London](/articles/christmas-shows-london/)** — the West End is all around the second half of this walk.
-- **[Things to do in London in December](/articles/things-to-do-in-london-in-december/)** — the Trafalgar Square tree lighting on 3 December, with carols, pantos and the Christmas Day closures.
+- **[Things to do in London in December](/articles/things-to-do-in-london-in-december/)** — the Trafalgar Square tree and its carols, pantos and the Christmas Day closures.
 - **[Carol services and Evensong](/articles/carol-services-evensong-london/)** — which church carol services are free, ticketed or balloted, including St Martin-in-the-Fields where this walk finishes.
 - **[Things to do in London in January](/articles/things-to-do-in-london-in-january/)** — the last nights of the lights, rinks and trails, from 1 to 10 January.
 - **[Where to stay in Covent Garden](/articles/where-to-stay-covent-garden/)** or **[in Soho and the West End](/articles/where-to-stay-soho-west-end/)** — to be a few minutes' walk from the lights rather than a Tube ride.

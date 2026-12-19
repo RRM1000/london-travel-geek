@@ -1,6 +1,6 @@
 ---
 title: "The Best Hostels in London: What You Get Before You Book"
-seoTitle: "Best Hostels in London 2026: Female Dorms & Real Prices"
+seoTitle: "Best Hostels in London 2027: Female Dorms & Real Prices"
 description: "Fifteen London hostels compared on the things booking sites bury: which dorms are en-suite, which have real female-only rooms, the age limits that refuse you, and what costs extra at the desk."
 heroImage: "../../assets/articles/pod-hotels-london/st-christophers-village-capsules.jpg"
 heroImageAlt: "A wall of white moulded sleeping capsules stacked two high inside a London hostel, each numbered, with a hexagonal window and a steel grab handle"
@@ -408,4 +408,4 @@ It has female-only and mixed dorms as well as private rooms. Under-18s can stay 
 
 **You are watching every pound.** [London on a budget](/articles/london-on-a-budget/) covers where the money actually goes, and [the best areas to stay](/articles/best-areas-to-stay-in-london/) covers what drives the total — whether there is a train home at one in the morning, or a taxi.
 
-*From-prices are the operators' published rack rates, the cheapest night of the year, not a quote for your dates. Rates and policies change; check your own dates before booking.*
+*From-prices are the operators' published rack rates as at October 2026, the cheapest night of the year, not a quote for your dates. Rates and policies change; check your own dates before booking.*

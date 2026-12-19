@@ -1,6 +1,6 @@
 ---
 title: "The Best Fried Chicken in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Fried Chicken in London 2026, Ranked"
+seoTitle: "Best Fried Chicken in London 2027, Ranked"
 description: "One judged championship, the sources that name each place, and the awkward fact that the champion appears on no editorial list. What each place fries, and where."
 heroImage: "../../assets/articles/best-fried-chicken-london/butchies-tenders-hero.jpg"
 heroImageAlt: "Buttermilk-fried chicken tenders on a metal tray lined with branded paper, with cheese-covered fries alongside"

@@ -1,6 +1,6 @@
 ---
 title: "The Best Spanish Restaurants in London: Tapas to Basque Asador"
-seoTitle: "Best Spanish Restaurants London 2026: Tapas & Basque"
+seoTitle: "Best Spanish Restaurants London 2027: Tapas & Basque"
 description: "Aged Galician beef over coals, a Bermondsey tapas bar that takes no bookings, and suckling pig roasted upstairs — London's Spanish kitchens by region."
 heroImage: "../../assets/articles/best-spanish-restaurants-london/copita.jpg"
 heroImageAlt: "The dark frontage and pavement tables of Copita on d'Arblay Street in Soho"

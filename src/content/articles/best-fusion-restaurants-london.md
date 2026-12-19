@@ -1,6 +1,6 @@
 ---
 title: "The Best Fusion Restaurants in London, Cross-Referenced Across Every Major List and Review of the Year"
-seoTitle: "Best Fusion Restaurants in London 2026, Ranked"
+seoTitle: "Best Fusion Restaurants in London 2027, Ranked"
 description: "Japanese-Italian, Indo-Chinese, Nikkei, Korean-European and Mexican-Japanese: London's fusion restaurants sorted by the pairing and ranked by how many independent sources name them."
 heroImage: "../../assets/articles/unusual-restaurants-london/sushisamba.jpg"
 heroImageAlt: "A high dining room on the 38th floor of Heron Tower, with arched bamboo poles and hanging plants overhead, orange velvet banquettes and floor-to-ceiling windows over London"

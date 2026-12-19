@@ -5,8 +5,8 @@ description: "Where to eat and drink for less in London in January 2027: set lun
 heroImage: "../../assets/articles/january-restaurant-deals-london/the-gate.jpg"
 heroImageAlt: "Three crisp-fried golden cubes on a bed of quinoa with a green herb sauce and micro leaves, on a long white plate at The Gate"
 publishedAt: 2026-11-24
-updatedAt: 2026-12-15
-reviewBy: 2027-01-02
+updatedAt: 2026-12-19
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -27,7 +27,7 @@ London's standing restaurant offers run through January: set lunches, weekday di
 
 > 💡 **The Short Version:** The **set lunches** keep running through January, from **£12.50 for a pizza and a soft drink at Franco Manca** to **£16 for two courses at Manzi's**. **The Waterway** in Little Venice gives **15% off food Tuesday to Friday** and **2-4-1 mains on Sunday evenings** with its free Winter Club card, which works again from 1 January after its December break. **Mildreds** pours a **free carafe of house wine** with its sharing menu Monday to Wednesday from 5pm. For **Dry January**, **The Lucky Saint** is a Marylebone pub run by an alcohol-free brewer, and **Purezza** sells **two alcohol-free spritzes for £14** on weekdays until 7pm. For **Veganuary**, **Mildreds**, **Purezza** and **Temple of Seitan** are vegan every day of the year. **The West End New Year Sale launches on Tuesday 5 January** with dining deals alongside the theatre seats.
 
-*Offers as at 15 December 2026.*
+*Offers as at 19 December 2026.*
 
 > 🧭 **Plan the rest of January:** [Things to do in London in January](/articles/things-to-do-in-london-in-january/) · [London deals this month](/articles/london-deals-this-month/) (theatre, museums and trains) · [Food deals by day of the week](/articles/food-deals-london/)
 

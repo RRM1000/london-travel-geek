@@ -1,9 +1,10 @@
 ---
-title: "Hen Do in London (2026): Activities, Prices, Where to Stay and How to Plan It"
-seoTitle: "Hen Do London 2026: Real Prices, Rules & Where to Stay"
+title: "Hen Do in London (2027): Activities, Prices, Where to Stay and How to Plan It"
+seoTitle: "Hen Do London 2027: Real Prices, Rules & Where to Stay"
 description: "Three London cocktail bars refuse hen parties outright, Flight Club will not take fewer than six on a Saturday, and a speedboat for twelve costs less per head than a public sailing. Priced from the operators' own sites."
 publishedAt: 2026-06-03
 updatedAt: 2026-11-15
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london
@@ -37,7 +38,7 @@ Three of London's best cocktail bars will not take your booking. Swift says it i
 
 Group-size policy and the real cost of an evening are what sink a hen weekend, and almost nobody writes them down — the sites that rank for this sell packages rather than tell you Bounce is £6 a head.
 
-*Every price and policy below was read off the operator's own website on 3 September 2026.*
+*Prices and policies as at September 2026.*
 
 > 💡 **The Short Version.**
 > - **Not here:** **Swift** refuses hen parties at all three of its bars and runs a 21-and-over door.

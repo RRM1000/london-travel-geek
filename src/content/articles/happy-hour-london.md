@@ -1,10 +1,10 @@
 ---
 title: "Happy Hour in London: Drink and Food Deals by Area"
-seoTitle: "Happy Hour London 2026: Food and Drink Deals by Area"
+seoTitle: "Happy Hour London 2027: Food and Drink Deals by Area"
 description: "London happy hours by area, with the days, times and prices as each venue lists them: £2 oysters, £5 pints, 2-for-1 cocktails and half-price dim sum, from Soho to Battersea."
 publishedAt: 2026-11-11
 updatedAt: 2026-12-07
-reviewBy: 2026-12-11
+reviewBy: 2027-02-01
 sites:
   - london
 canonicalSite: london

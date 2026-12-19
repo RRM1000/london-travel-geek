@@ -1,6 +1,6 @@
 ---
 title: "Classic British Food in London: What It Is and Where to Try It"
-seoTitle: "Classic British Food London 2026: Where to Eat"
+seoTitle: "Classic British Food London 2027: Where to Eat"
 description: "Scotch eggs, sausage rolls, pie and mash and sticky toffee pudding — what British food actually is, dish by dish, with a place to try each one."
 heroImage: "../../assets/articles/classic-british-food-london/m-manze-pie-mash-liquor.jpg"
 heroImageAlt: "Two pies covered in green parsley liquor next to mashed potato and a bowl of jellied eels, on a marble table."

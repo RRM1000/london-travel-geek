@@ -3,8 +3,8 @@ title: "New Year's Eve in London: Fireworks Tickets, the Parade and Getting Home
 seoTitle: "New Year's Eve London 2026: Fireworks and Tickets"
 description: "The Thames fireworks are ticketed, paid and sell out. Tickets for 31 December 2026 were released in two batches, and the final batch is on sale through Ticketmaster. Prices, the six viewing areas, the free viewpoints that are shut, and how to get home."
 publishedAt: 2026-09-04
-updatedAt: 2026-12-15
-reviewBy: 2026-12-24
+updatedAt: 2026-12-19
+reviewBy: 2027-01-02
 sites:
   - london
 canonicalSite: london
@@ -49,7 +49,7 @@ faq:
 | Fireworks tickets | £55 / £35 (Category A) and £40 / £20 (Category B); up to 4 per buyer; released in two batches, with the final batch on sale |
 | London Parade, 1 Jan 2027 | Confirmed. 1pm to 4.30pm, tickets on sale since 1 July 2026 |
 | TfL Christmas and New Year travel | Overview published for 24 December to 3 January: most services run through the night on New Year's Eve, with more detail to follow |
-| Tube strikes | None called for 31 December or 1 January. The next RMT walkouts start at midday on 4 and 6 January 2027 {until=2027-01-06} |
+| Tube strikes | None on 31 December or 1 January. The RMT suspended its December and January Tube strike dates on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)) |
 | Royal Parks closures | Primrose Hill locked from 8pm on Wed 30 December to 6am on Fri 1 January 2027; the 2025 closures elsewhere are in the table below |
 | BBC One New Year's Eve show | The Big NYE Party with Steps & Blue, hosted by Rylan and Michelle Visage; BBC One from 23:30 on 31 December |
 | Thames boat parties | On sale, from £240 per person for 31 December 2026; the Jewel of London's Silver VIP balcony, the Sapphire of London family cruise and Thames Rockets' speedboats are sold out |
@@ -145,7 +145,7 @@ It is not the fireworks. The audience recording took place on **25 November 2026
 
 The Ritz's black-tie gala dinner in the Ritz Restaurant on Thursday 31 December 2026 is [£1,500 per adult and £750 per child](https://www.theritzlondon.com/christmas-at-the-ritz/new-years-eve/new-years-eve-ritz-restaurant/), or £975 per adult in its William Kent House. [The Londoner](https://www.thelondoner.com/festive-season/new-years-eve) on Leicester Square has dinner sittings at Whitcomb's and on its eighth-floor rooftop, where a table for the countdown carries a £450 minimum spend per guest.
 
-[Sky Garden](https://skygarden.london/whats-on/new-years-eve-2027/), the free glasshouse viewing floor at the top of 20 Fenchurch Street in the City, turns into a ticketed party on 31 December, with DJs, a live band and 360-degree views as the fireworks go up over the river. The dinner packages include the party: five courses at [Fenchurch](https://www.sevenrooms.com/experiences/fenchurch/new-years-eve-at-fenchurch-6169624586076160) on level 37 from £745 a head, or at [Darwin Brasserie](https://www.sevenrooms.com/experiences/darwinbrasserie/new-years-eve-at-darwin-brasserie-5152569166512128) on level 35 from £465. The bar-table package has sold out. Our [Sky Garden guide](/articles/sky-garden-guide/) covers ordinary visits.
+[Sky Garden](https://skygarden.london/whats-on/new-years-eve-2027/), the free glasshouse viewing floor at the top of 20 Fenchurch Street in the City, turns into a ticketed party on 31 December, with DJs, a live band and 360-degree views as the fireworks go up over the river. The dinner packages include the party: five courses at [Fenchurch](https://www.sevenrooms.com/experiences/fenchurch/new-years-eve-at-fenchurch-6169624586076160) on level 37 from £745 a head, or at [Darwin Brasserie](https://www.sevenrooms.com/experiences/darwinbrasserie/new-years-eve-at-darwin-brasserie-5152569166512128) on level 35 from £465. The standing party tickets and the bar-table package have sold out. Our [Sky Garden guide](/articles/sky-garden-guide/) covers ordinary visits.
 
 Boat parties on sale for 31 December 2026 (the sightseeing and dinner boats' New Year sailings are in our [Thames river cruises guide](/articles/thames-river-cruises-london/)):
 
@@ -208,7 +208,7 @@ For a free spot, follow the organisers' own advice. **Green Park and the Piccadi
 | --- | --- |
 | Free travel after midnight | £0 of it. Last offered on 31 December 2019 |
 | All-night services | TfL: most services run through the night on 31 December, with the planned closures listed below |
-| Strikes | None called for 31 December or 1 January. RMT Tube walkouts start at midday on 4 and 6 January 2027 {until=2027-01-06} |
+| Strikes | None. The RMT suspended its December and January Tube strike dates, including 4 and 6 January, on 15 December 2026 |
 | Night Tube | Normally Friday and Saturday only, on 6 lines. 31 Dec 2026 is a Thursday |
 | Central London buses | Some on diversion because of road closures; contingency closures can start from 12:00 |
 | Vehicle access to the event area | Restricted from 14:00 on 31 Dec until about 06:00 on 1 Jan, per City Hall's 2026 notice |

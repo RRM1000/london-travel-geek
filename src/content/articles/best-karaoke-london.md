@@ -1,6 +1,6 @@
 ---
 title: "The Best Karaoke in London: Private Rooms, KTV and Pub Nights, Cross-Referenced Across Every Major List"
-seoTitle: "Best Karaoke in London 2026: Private Rooms Ranked"
+seoTitle: "Best Karaoke in London 2027: Private Rooms Ranked"
 description: "Private karaoke rooms, Korean and Chinese KTV and free pub karaoke nights in London, ranked by how many independent sources name them, with room sizes, prices and closing times from each venue."
 heroImage: "../../assets/articles/best-karaoke-london/bam-karaoke-box-victoria.jpg"
 heroImageAlt: "The glass front of BAM Karaoke Box on Victoria Street, with green parasols over a pavement terrace, signs reading Private Karaoke and Cocktail Bars, and a jungle-print mural on the floor above"

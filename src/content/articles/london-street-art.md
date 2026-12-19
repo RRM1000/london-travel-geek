@@ -1,6 +1,6 @@
 ---
 title: "Banksy and London Street Art: What's Still There"
-seoTitle: "Banksy in London 2026: What Survives + Street Art Map"
+seoTitle: "Banksy in London 2027: What Survives + Street Art Map"
 description: "Sixteen Banksys still standing and the ones that are gone, a walking route past the central London ones, the Banksy pieces you can see indoors, where the city's other street art actually is, and where to buy a print."
 heroImage: "../../assets/articles/london-street-art/london-street-art.jpg"
 heroImageAlt: "A large painted mural covering a brick wall on Bacon Street off Brick Lane"

@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in South Kensington: Hotels by the Museums"
-seoTitle: "Where to Stay in South Kensington 2026: By the Museums"
+seoTitle: "Where to Stay in South Kensington 2027: By the Museums"
 description: "A 433-metre tiled tunnel runs from the Tube to the museums, and makes sleeping here worthwhile. South Kensington hotels compared, the evening nobody warns you about, and the areas nearby."
 heroImage: "../../assets/articles/where-to-stay-south-kensington/exhibition-road-terraces.jpg"
 heroImageAlt: "Crowded café terraces under navy parasols outside Brindisa and Comptoir Libanais on Exhibition Road, by South Kensington station, on a sunny evening"

@@ -1,10 +1,10 @@
 ---
 title: "Kids Eat Free in London: Every Restaurant Deal and Its Small Print"
-seoTitle: "Kids Eat Free London 2026: Every Deal"
+seoTitle: "Kids Eat Free London 2027: Every Deal"
 description: "Every kids-eat-free and kids-eat-for-£1 offer with a London branch: the exact terms, the adult spend you have to make, the age limits, and the ten central London Bella Italia branches excluded by name."
 publishedAt: 2026-09-05
 updatedAt: 2026-12-02
-reviewBy: 2026-12-18
+reviewBy: 2027-01-15
 sites:
   - london
 canonicalSite: london
@@ -163,12 +163,6 @@ Of the ten Morrisons nearest Covent Garden — Southwark, Camden, Camberwell, Ho
 ![A Morrisons Café full breakfast of bacon, sausages, egg, beans, mushrooms, hash brown and toast](../../assets/articles/kids-eat-free-london/morrisons-caf.jpg)
 
 *A Morrisons Café breakfast.*
-
-### Tesco Café, until 18 December 2026
-
-*Superstore cafés · daily · Clubcard*
-
-[Tesco's cafés](https://www.tesco.com/zones/tesco-cafe/kids-menu) give a free kids' hot meal, breakfast or pick 'n' mix with each adult item bought in the café, weekends included, until 18 December 2026. Scan a Clubcard or the Tesco app; the child has to be there.
 
 ### Dunelm Pausa, Sizzling Pubs, Hungry Horse and IKEA
 

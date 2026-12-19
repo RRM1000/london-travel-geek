@@ -3,7 +3,7 @@ title: "Christmas Dinner in London: Where to Eat on Christmas Day"
 seoTitle: "Christmas Day Restaurants London 2026: What It Costs"
 description: "Almost nothing opens on 25 December, and no transport runs to get you there. What actually opens, what the price bands buy, and why booking is non-refundable."
 publishedAt: 2026-09-05
-updatedAt: 2026-12-15
+updatedAt: 2026-12-19
 reviewBy: 2026-12-26
 sites:
   - london
@@ -72,15 +72,15 @@ Essentially every independent restaurant in London, every food market and nearly
 
 ## Confirmed for 25 December 2026
 
-Dated to Friday 25 December 2026 and taking bookings as at 15 December:
+Dated to Friday 25 December 2026, with booking status as at 19 December:
 
 | Where | Price | Notes |
 | --- | --- | --- |
-| **[The Ritz](https://www.theritzlondon.com/christmas-at-the-ritz/christmas-day-celebrations/christmas-day-lunch-restaurant/)**, Piccadilly — lunch | **£670** adult, **£365** child to age 15 | Six courses in the Ritz Restaurant, with live entertainment and Father Christmas. Full non-refundable prepayment to confirm. |
-| **[The Ritz](https://www.theritzlondon.com/christmas-at-the-ritz/christmas-day-celebrations/christmas-day-dinner/)**, Piccadilly — dinner | **£460** adult, **£300** child to age 15 | Four courses in the Ritz Restaurant. Full non-refundable prepayment to confirm. |
-| **[Whitcomb's at The Londoner](https://www.thelondoner.com/festive-season/festive-dining)**, Leicester Square | **£175** adult, **£80** child | Five courses, with a three-course children's menu. Lunch 12.30pm to 4pm, dinner 6pm to 10pm. |
-| **[Aqua Shard](https://aquashard.co.uk/menus/festive-menus/christmas-day-menu/)**, The Shard, London Bridge | **£200** adult, **£100** under-12s; window table **£250** | Three courses, with a 20% discretionary service charge added. A glass of Laurent-Perrier is £25 extra, and included at a window table. |
-| **[Hutong](https://hutong.co.uk/events/christmas/)**, Level 33 of The Shard, London Bridge | **£175** per person | Five courses of Northern Chinese food, 12pm to 8.30pm. |
+| **[The Ritz](https://www.theritzlondon.com/christmas-at-the-ritz/christmas-day-celebrations/christmas-day-lunch-restaurant/)**, Piccadilly — lunch | **£670** adult, **£365** child to age 15 | Six courses in the Ritz Restaurant, with live entertainment and Father Christmas. **No tables left to book outright on 19 December; requests only.** Full non-refundable prepayment to confirm. |
+| **[The Ritz](https://www.theritzlondon.com/christmas-at-the-ritz/christmas-day-celebrations/christmas-day-dinner/)**, Piccadilly — dinner | **£460** adult, **£300** child to age 15 | Four courses in the Ritz Restaurant. **No tables left to book outright on 19 December; requests only.** Full non-refundable prepayment to confirm. |
+| **[Whitcomb's at The Londoner](https://www.thelondoner.com/festive-season/festive-dining)**, Leicester Square | **£175** adult, **£80** child | Five courses, with a three-course children's menu. Lunch 12.30pm to 4pm, dinner 6pm to 10pm. Tables still bookable on 19 December. |
+| **[Aqua Shard](https://aquashard.co.uk/menus/festive-menus/christmas-day-menu/)**, The Shard, London Bridge | **£200** adult, **£100** under-12s; window table **£250** | Three courses, with a 20% discretionary service charge added. A glass of Laurent-Perrier is £25 extra, and included at a window table. Tables still bookable on 19 December. |
+| **[Hutong](https://hutong.co.uk/events/christmas/)**, Level 33 of The Shard, London Bridge | **£175** per person | Five courses of Northern Chinese food, 12pm to 8.30pm; a guaranteed window table is £200. Tables still bookable on 19 December. |
 | **[Hard Rock Cafe](https://cafe.hardrock.com/london/)**, Piccadilly Circus | Set price, shown when you book | A Christmas Day buffet, booked through OpenTable from the cafe's own site. |
 
 For a venue not listed here, use the price bands above rather than a figure from a listings site: several listings pages carry a 2026 headline with 2025 prices.

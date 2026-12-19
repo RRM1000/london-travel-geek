@@ -1,6 +1,6 @@
 ---
 title: "The Best Matcha in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Matcha in London 2026, Ranked"
+seoTitle: "Best Matcha in London 2027, Ranked"
 description: "The matcha bars and Japanese tea rooms London's guides, blogs and matcha reviewers agree on: what to order at each, which ones queue, and which close early."
 heroImage: "../../assets/articles/best-matcha-london/matcha-latte-rosetta.jpg"
 heroImageAlt: "A matcha latte seen from above, bright green with a white rosetta of milk foam, in a black cup and saucer on a wooden table"

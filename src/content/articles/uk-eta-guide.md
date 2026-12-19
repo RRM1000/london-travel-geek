@@ -1,6 +1,6 @@
 ---
 title: "The UK ETA: Who Needs One Before Flying to London, and What It Costs"
-seoTitle: "UK ETA 2026: £20, Who Needs One and How to Apply"
+seoTitle: "UK ETA 2027: £20, Who Needs One and How to Apply"
 description: "Visitors from the US, Canada, Australia and the EU now need a £20 UK ETA before flying. Apply only on GOV.UK or the app; most decisions come within a day."
 heroImage: "../../assets/articles/london-city-airport/london-city-terminal.jpg"
 heroImageAlt: "Passengers queuing behind barrier stanchions at British Airways check-in desks inside London City Airport, with self-service kiosks and flight information screens overhead"
@@ -69,7 +69,7 @@ Nearly every visa-free visitor to the UK, including those from the United States
 
 ## Cost, and where to actually pay it
 
-**It's £20 per person.** Because every traveller including children needs their own, a family of four pays £80. You pay by credit card, debit card, Apple Pay or Google Pay, in the app or on the website, and **there is no refund once you've applied**: if the application is rejected or you need to correct a detail, you apply again and pay again.
+**It's £20 per person (December 2026).** Because every traveller including children needs their own, a family of four pays £80. You pay by credit card, debit card, Apple Pay or Google Pay, in the app or on the website, and **there is no refund once you've applied**: if the application is rejected or you need to correct a detail, you apply again and pay again.
 
 **GOV.UK's own overview page warns about this directly: "Other websites may charge more to apply. Avoid websites that imitate government services."** The apply page adds that you cannot get a faster decision by using a different website or app. The only two legitimate places to apply are **[gov.uk/eta](https://www.gov.uk/eta)** and the official **UK ETA** app, downloadable from [Google Play](https://play.google.com/store/apps/details?id=uk.gov.HomeOffice.ho3) or the [App Store](https://apps.apple.com/us/app/uk-eta/id6444912481).
 

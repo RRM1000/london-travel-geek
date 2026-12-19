@@ -1,6 +1,6 @@
 ---
 title: "The Best Gastropubs in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Gastropubs in London 2026: Ranked Across Lists"
+seoTitle: "Best Gastropubs in London 2027: Ranked Across Lists"
 description: "Thirty independent sources across 126 London pubs. Which kitchens the awards, critics and reviewers agree on, which rooms take bookings, and which ones shut on Mondays."
 heroImage: "../../assets/articles/best-gastropubs-london/the-marksman-hackney-road.jpg"
 heroImageAlt: "The Marksman on Hackney Road, a tiled pub frontage with its name in gold above the windows"

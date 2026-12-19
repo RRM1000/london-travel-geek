@@ -1,12 +1,12 @@
 ---
 title: "February Half Term in London 2027: What's On for Children, What to Book and How to Spend Less"
 seoTitle: "February Half Term London 2027: What's On for Kids"
-description: "London's February half term is 15 to 19 February 2027 for most state schools. The Imagine festival, the free museums and when they queue, the Harry Potter studio tour, the Tube strike on the Wednesday, rainy-day options, kids-go-free travel and family hotels."
+description: "London's February half term is 15 to 19 February 2027 for most state schools. The Imagine festival, the free museums and when they queue, the Harry Potter studio tour, the Tube strike called for the Wednesday, rainy-day options, kids-go-free travel and family hotels."
 heroImage: "../../assets/articles/best-museums-london/science-museum-ground-floor-gallery.jpg"
 heroImageAlt: "A black Victorian steam locomotive in the foreground with vintage cars and a biplane suspended overhead in the Science Museum's main hall, and a family looking at a display case"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-15
-reviewBy: 2027-02-01
+updatedAt: 2026-12-19
+reviewBy: 2027-02-22
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,7 +18,7 @@ faq:
   - q: "What is on for families in London in February half term 2027?"
     a: "The Southbank Centre's Imagine festival for under-12s, much of it free; a free Lunar New Year day at the National Maritime Museum in Greenwich on Saturday 13 February, 10am to 4pm, with lion dances and lantern and shadow-puppet workshops; Chinatown's New Year celebrations, which run to 20 February; Hogwarts House Spirit at the Harry Potter studio tour; and the free museums, of which Young V&A is built for children."
   - q: "Is there a Tube strike in February half term 2027?"
-    a: "Yes. RMT Tube drivers strike for 24 hours from noon on Wednesday 17 February 2027, in the middle of half term, and again from noon on 23 and 25 February. Plan Wednesday afternoon and Thursday morning around buses or somewhere walkable."
+    a: "The RMT has called 24-hour Tube drivers' strikes from noon on Wednesday 17 February 2027, in the middle of half term, and from noon on 23 and 25 February. On 15 December 2026 it suspended its December and January strike dates after progress at talks. Check TfL Go before travelling, and have a bus or walking plan for Wednesday afternoon and Thursday morning."
   - q: "Do you need to book the Natural History Museum in half term?"
     a: "Entry is free, but book the free entry ticket. The museum says you may have to queue at weekends and in school holidays, and ticket holders skip that queue. It opens 10am to 5.50pm, last entry 5.30pm."
   - q: "What is the Imagine Children's Festival?"
@@ -29,9 +29,9 @@ faq:
     a: "Some chains run kids-eat-free only in school holidays and announce it a week or two before half term. Bella Italia runs its offer every day in school holidays, but its terms exclude ten of its eleven London restaurants. Premier Inn feeds two under-16s free at breakfast with a paying adult."
 ---
 
-Half term puts most of London's state-school children on holiday in the same week, and it lands in 2027 alongside Chinatown's Lunar New Year celebrations, two England rugby internationals and a Tube strike. The free museums are the obvious answer, and the queue is the price.
+Half term puts most of London's state-school children on holiday in the same week, and it lands in 2027 alongside Chinatown's Lunar New Year celebrations, two England rugby internationals and a Tube strike date called by the RMT. The free museums are the obvious answer, and the queue is the price.
 
-> 💡 **The Short Version:** **February half term is Monday 15 to Friday 19 February 2027** for most London state schools. **Book the free entry ticket** for the Natural History Museum and the [Science Museum](/articles/science-museum-guide/), which can queue in school holidays. The **Harry Potter studio tour** sells out its school-holiday dates first, so book it now. The Southbank Centre's **Imagine** festival for under-12s runs every February half term, much of it free. **RMT Tube drivers strike from noon on Wednesday 17 February.** **Under-11s travel free** with a paying adult, and a **National Rail ticket gets a second person into the [Tower of London](/articles/tower-of-london-guide/) or Kew free** with [2FOR1](/articles/national-rail-2for1-london-attractions/).
+> 💡 **The Short Version:** **February half term is Monday 15 to Friday 19 February 2027** for most London state schools. **Book the free entry ticket** for the Natural History Museum and the [Science Museum](/articles/science-museum-guide/), which can queue in school holidays. The **Harry Potter studio tour** sells out its school-holiday dates first, so book it now. The Southbank Centre's **Imagine** festival for under-12s runs every February half term, much of it free. **The RMT has called a Tube drivers' strike from noon on Wednesday 17 February**; check TfL Go before travelling. **Under-11s travel free** with a paying adult, and a **National Rail ticket gets a second person into the [Tower of London](/articles/tower-of-london-guide/) or Kew free** with [2FOR1](/articles/national-rail-2for1-london-attractions/).
 
 ## The dates
 
@@ -42,11 +42,11 @@ Half term puts most of London's state-school children on holiday in the same wee
 | Sat 13 to Sun 21 Feb | The nine days most families have off |
 | Sat 13 Feb | Free Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm |
 | Sun 14 Feb | Valentine's Day; England v France at Twickenham, 3.10pm |
-| Wed 17 Feb | RMT Tube strike from noon to noon on Thursday 18 February |
+| Wed 17 Feb | RMT Tube strike called, noon to noon on Thursday 18 February |
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm; Chinatown's New Year celebrations end that day |
 | Sun 21 Feb | Light and Magic closes at Tate Modern |
 
-> ⚠️ **The Tube drivers' strike starts at noon on Wednesday 17 February**, in the middle of half term, and runs for 24 hours ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). Put a walkable or bus-friendly day there, such as South Kensington's museums if you are staying nearby, and check TfL Go.
+> ⚠️ **The RMT has called a 24-hour Tube drivers' strike from noon on Wednesday 17 February**, in the middle of half term ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). On 15 December 2026 the union suspended its December and January strike dates after progress at talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). Check TfL Go before you travel, and keep a walkable or bus-friendly day for the Wednesday, such as South Kensington's museums if you are staying nearby.
 
 ## What gets busy, and what to book
 
@@ -130,4 +130,4 @@ Everything else on in the month, from the Six Nations to London Fashion Week and
 
 <div data-submit-event></div>
 
-*Updated 15 December 2026.*
+*Updated 19 December 2026.*

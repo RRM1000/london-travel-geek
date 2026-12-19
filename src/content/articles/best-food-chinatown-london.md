@@ -1,6 +1,6 @@
 ---
 title: "The Best Food in London's Chinatown: What to Order, Street by Street"
-seoTitle: "Best Food in Chinatown London: Where to Eat in 2026"
+seoTitle: "Best Food in Chinatown London: Where to Eat in 2027"
 description: "Where to eat in London's Chinatown: Noodle Inn's biang biang queue, roast duck at Four Seasons, dim sum at Tao Tao Ju, Uncle Roger's Kawan, laksa at C&R, Bun House, egg tarts and Filipino ice cream."
 heroImage: "../../assets/articles/best-food-chinatown-london/lisle-street-lanterns.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Lisle Street in Chinatown, above shop signs for a Chinese medicine clinic and Imperial China"

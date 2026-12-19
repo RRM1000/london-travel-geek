@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Covent Garden — and What the Premium Actually Buys"
-seoTitle: "Where to Stay in Covent Garden 2026: Hotels & Prices"
+seoTitle: "Where to Stay in Covent Garden 2027: Hotels & Prices"
 description: "The identical hotel room is £100 in Covent Garden and £70 ten minutes east in Holborn. The hotels compared, the windowless rooms nobody flags, and where to stay instead."
 heroImage: "../../assets/articles/covent-garden-area-guide/covent-garden-piazza-terrace.jpg"
 heroImageAlt: "Covent Garden Piazza at dusk: the market building's stone colonnade and balustraded upper gallery above a Caffè Concerto terrace of yellow chairs and white umbrellas, with hedging in the foreground and crowds crossing the cobbles beyond"
@@ -280,4 +280,4 @@ For the area itself, the [Covent Garden area guide](/articles/covent-garden-area
 
 **For Heathrow**, walk the ten minutes to Tottenham Court Road and take the Elizabeth line. It beats the direct Piccadilly line from Covent Garden or Leicester Square even after the walk.
 
-*Room grades, floor areas and the Z Hotels and hub rates are from each operator's own website; the approximate figures elsewhere are typical nightly prices, not quotes. A from-rate is the cheapest night of the year rather than the night you want, and prices move nightly, so check your own dates.*
+*Prices as at October 2026. Room grades, floor areas and the Z Hotels and hub rates are from each operator's own website; the approximate figures elsewhere are typical nightly prices, not quotes. A from-rate is the cheapest night of the year rather than the night you want, and prices move nightly, so check your own dates.*

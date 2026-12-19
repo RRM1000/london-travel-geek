@@ -3,8 +3,8 @@ title: "London Marathon: How to Get a Place, and How to Watch It"
 seoTitle: "London Marathon 2027: Ballot, Charity Places and Entry"
 description: "Every route into the TCS London Marathon — the ballot, charity places, Good For Age, club and overseas entry — plus what is still open for the two-day 2027 race, and where to watch."
 publishedAt: 2026-06-30
-updatedAt: 2026-11-01
-reviewBy: 2026-12-15
+updatedAt: 2026-12-19
+reviewBy: 2027-04-26
 sites:
   - london
 canonicalSite: london
@@ -20,7 +20,7 @@ faq:
   - q: "When is the London Marathon 2027?"
     a: "It runs over two days for the first time: Saturday 24 and Sunday 25 April 2027. The organisers are calling it the TCS London Marathon Double, with 100,000 people across the weekend on the same Greenwich-to-Westminster route. It is a one-off format for 2027 only."
   - q: "Has the 2027 London Marathon ballot closed?"
-    a: "Yes. The ballot ran from 24 April to 1 May 2026, results were emailed on 9 July 2026, and successful applicants had to confirm by 31 July. Good For Age applications closed at 16:00 on Thursday 29 October 2026. Charity places are the main route still open for 2027, along with official international tour operators for overseas runners and the MyWay virtual marathon."
+    a: "Yes. The ballot ran from 24 April to 1 May 2026, results were emailed on 9 July 2026, and successful applicants had to confirm by 31 July. Good For Age applications closed at 16:00 on Thursday 29 October 2026. A limited number of charity places are the main route still open for 2027, along with official international tour operators for overseas runners and the MyWay virtual marathon."
   - q: "What are the odds of getting a London Marathon ballot place?"
     a: "Long, and getting longer. A record 1,338,541 people applied for the 2027 race, up 18% on the previous year and more than double the 2024 figure. London Marathon Events has never published how many ballot places there are, so no exact success rate exists. Reporting has put the ballot allocation at roughly 20,000 places a year, which would make the odds somewhere around 1 in 30 to 1 in 60 depending on the year. Treat any precise percentage you see quoted with suspicion."
   - q: "How much does it cost to enter the London Marathon ballot?"
@@ -39,7 +39,7 @@ A record **1,338,541 people applied for a place in the 2027 London Marathon** �
 
 **2027 is also unlike any London Marathon before it.** For one year only it runs over **two days, Saturday 24 and Sunday 25 April 2027**, with 100,000 runners across the weekend on the same course from Greenwich to The Mall.
 
-> 💡 **The Short Version:** The **2027 ballot has closed**. **Good For Age** applications for UK residents closed at **16:00 on Thursday 29 October 2026**, and Championship entry has closed too. What is still open for 2027 is a **charity place**, which means raising roughly **£2,000–£3,000**; an **official international tour operator** if you live abroad; or the **MyWay virtual marathon** at £40. For 2028, the ballot should open around **race weekend in late April 2027** — it is **free to enter** and you only pay if you get in. To **watch**, skip the famous spots and go to the **Isle of Dogs**.
+> 💡 **The Short Version:** The **2027 ballot has closed**. **Good For Age** applications for UK residents closed at **16:00 on Thursday 29 October 2026**, and Championship entry has closed too. What is still open for 2027 is one of a **limited number of charity places**, which means raising roughly **£2,000–£3,000**; an **official international tour operator** if you live abroad; or the **MyWay virtual marathon** at £40. For 2028, the ballot should open around **race weekend in late April 2027** — it is **free to enter** and you only pay if you get in. To **watch**, skip the famous spots and go to the **Isle of Dogs**.
 
 ---
 
@@ -102,7 +102,7 @@ There are separate **UK and international ballots**, entered through the same fo
 
 ## Route 2: A charity place
 
-**Charity places are still open for 2027**, and for most people who miss the ballot this is the realistic route.
+**A limited number of charity places remain for 2027**, and for most people who miss the ballot this is the realistic route.
 
 Charities buy entries from the organisers (£400 plus VAT each) and give them to runners who commit to fundraising.
 

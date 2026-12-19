@@ -5,8 +5,8 @@ description: "The New Year's Day Parade, Winter Wonderland closing and the rinks
 heroImage: "../../assets/articles/things-to-do-in-london-in-january/winter-lights-canary-wharf-installation.jpg"
 heroImageAlt: "A ring of mirrored panels framed in purple light at Winter Lights, Canary Wharf, with visitors standing around it below lit office windows"
 publishedAt: 2026-11-04
-updatedAt: 2026-12-15
-reviewBy: 2027-01-02
+updatedAt: 2026-12-19
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -42,9 +42,7 @@ New Year's Day opens with the Parade, and Winter Wonderland and the Christmas tr
 | Fri 1 Jan | London New Year's Day Parade, 1pm to 4.30pm; National Gallery closed | Free to stand |
 | Sat 2 Jan | Arsenal v Ipswich and Brentford v Crystal Palace, 3pm | Ticketed |
 | Sun 3 Jan | Last day of Winter Wonderland, Christmas at Kew, Hampton Court's rink and the PDC darts | Ticketed |
-| Mon 4 Jan | RMT Tube strike from noon | — |
 | Tue 5 Jan | Official London Theatre's New Year Sale launches | Offers vary |
-| Wed 6 Jan | RMT Tube strike from noon | — |
 | Sat 9 Jan | FA Cup third round, including Chelsea v Man Utd, 8 to 11 January | Ticketed |
 | Sun 10 Jan | Masters snooker begins; last day of Somerset House's rink | Ticketed |
 | Tue 12 Jan | MimeLondon opens at the Barbican | Ticketed |
@@ -95,7 +93,7 @@ Most of the festive attractions run to the first weekend, so plan them for 1 to 
 | West End festive lights, Leicester Square and St Martin's Lane | Wed 6 Jan | The lights stay on to 6 January. [Leicester Square's page](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november) has the details. |
 | King's Cross Winter Market | Sun 3 Jan | A free-entry chalet market in Granary Square, [closed on 1 January](https://www.kingscross.co.uk/event/kings-cross-winter-market). |
 | Alexandra Palace Festive Skate | Mon 4 Jan | An indoor rink under a Christmas tree, on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/festive-skate/). |
-| Skate at Somerset House | Sun 10 Jan | The courtyard rink, with adults £13 to £28.50 and children £11 to £15 plus a £1.50 fee per ticket. [Somerset House](https://www.somersethouse.org.uk/whats-on/skate-somerset-house) sells the tickets. |
+| Skate at Somerset House | Sun 10 Jan | The courtyard rink, with adults £13 to £28.50 and children £11 to £18.75 plus a £1.50 fee per ticket. [Somerset House](https://www.somersethouse.org.uk/whats-on/skate-somerset-house) sells the tickets. |
 
 Dates and hours for the chalet markets are in our [Christmas markets guide](/articles/christmas-markets-london/). Every rink, price and children's rule is in our [ice skating guide](/articles/ice-skating-london/), and the rest of the Christmas run is in [Christmas in London](/articles/christmas-in-london/).
 
@@ -229,9 +227,9 @@ These are the home games of London's six Premier League clubs, with the kick-off
 
 The route to a ticket is in our [Premier League tickets guide](/articles/premier-league-tickets-london/).
 
-## Tube strikes and trains over the New Year
+## The Tube and trains over the New Year
 
-> ⚠️ **RMT Tube drivers strike for 24 hours from noon on Monday 4 January and again from noon on Wednesday 6 January.** The [RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/) set the dates; each strike ends at noon the day after, so Tuesday 5 and Thursday 7 January mornings are affected. Schools go back on the 4th. Check TfL Go before you travel.
+**The Tube strikes called for 4 and 6 January are off.** The RMT suspended its December and January Tube driver strikes on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel.
 
 **Network Rail's engineering runs through the first weekend of the year.**
 

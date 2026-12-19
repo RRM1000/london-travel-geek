@@ -1,6 +1,6 @@
 ---
 title: "The Best Bubble Tea in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Bubble Tea in London 2026, Ranked"
+seoTitle: "Best Bubble Tea in London 2027, Ranked"
 description: "The bubble tea shops London's lists, blogs and boba reviewers agree on, checked for what's actually open. Several of the most-recommended names have closed."
 heroImage: "../../assets/articles/best-bubble-tea-london/happy-lemon-newport-court.jpg"
 heroImageAlt: "Happy Lemon's bright yellow shopfront at 24A Newport Court, with Bubble Tea, Fresh Fruit Tea and Rock Salt Cheese painted along the fascia"

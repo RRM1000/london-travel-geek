@@ -1,6 +1,6 @@
 ---
 title: "The Best Craft Beer Pubs in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Craft Beer Pubs in London 2026: Ranked"
+seoTitle: "Best Craft Beer Pubs in London 2027: Ranked"
 description: "There's no single London-wide CAMRA Pub of the Year — the branches judge separately. Thirty-four sources, 325 pubs, breweries and taprooms, and the CAMRA branch winners nobody puts on one list."
 publishedAt: 2026-06-08
 updatedAt: 2026-12-01

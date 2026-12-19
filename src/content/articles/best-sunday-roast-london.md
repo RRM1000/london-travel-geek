@@ -1,12 +1,12 @@
 ---
 title: "The Best Sunday Roast in London, Cross-Referenced Across Every Guide, Award and Critic of the Year"
-seoTitle: "Best Sunday Roast London 2026: Pubs, Prices and Booking"
+seoTitle: "Best Sunday Roast London 2027: Pubs, Prices and Booking"
 description: "The Devonshire in Soho is the UK's top-ranked gastropub and London's most-cited roast: rib of beef at £33, tables released Thursdays at 10.30am. Plus the Michelin-starred, walk-in, cheap, bottomless and children's roasts, with prices."
 publishedAt: 2026-08-20
 updatedAt: 2026-12-17
 lastFullCheck: 2026-11-03
 fullCheckMonths: 3
-reviewBy: 2026-12-20
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -53,6 +53,8 @@ faq:
 > **Three weeks, on the dot:** The Devonshire opens its Sunday tables every Thursday at 10.30am. **Up to 90 days:** The Harwood Arms. **Two to three weeks:** The Camberwell Arms, The Kerfield Arms and The Knave of Clubs. **Walk in:** Canton Arms, The Waterman's Arms, the bar at The Blue Stoops and Blacklock keep tables back, ROAST takes walk-ins every day, and The Audley takes no bookings at all.
 
 ---
+
+*Prices as listed by each venue in November 2026.*
 
 ## Where they are
 

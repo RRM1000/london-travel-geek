@@ -23,7 +23,7 @@ faq:
   - q: "Which afternoon tea is best with children?"
     a: "One Aldwych runs a Charlie and the Chocolate Factory tea, and The Ampersand in South Kensington themes its around the museums on its doorstep, with a Jurassic tea of volcanic eruptions and dinosaur egg baskets. Children's teas are £65 at One Aldwych (2026 festive menu) and £39.50 at The Ampersand."
   - q: "How much does afternoon tea cost in London?"
-    a: "£95 at The Ritz and Claridge's, from £100 at Corinthia and £105 at The Goring on its festive menu. Smaller rooms start lower: The Connaught from £65 on weekdays, The Wolseley £48 and The Ampersand £64.50. Champagne adds £10 to £29 (prices read on 1 December 2026)."
+    a: "£95 at The Ritz (£100 from 1 February 2027) and Claridge's, from £100 at Corinthia and £105 at The Goring on its festive menu. Smaller rooms start lower: The Connaught from £65 on weekdays, The Wolseley £48 and The Ampersand £64.50. Champagne adds £10 to £29 (prices read on 1 December 2026)."
   - q: "How far ahead should I book?"
     a: "The Ritz takes months for weekend sittings. Claridge's, The Savoy and The Langham want weeks. The Jumeirah Carlton Tower serves daily from midday to 4pm."
 ---
@@ -32,7 +32,7 @@ Arranged by **what you are buying**: the historic claim, the room, the spectacle
 
 > 💡 **The Short Version.**
 > - **The classic:** **The Langham** in Marylebone, which says afternoon tea began in its Palm Court in 1865. Book weeks ahead for a weekend.
-> - **The most cited:** **The Ritz** (six sources), £95 a head, with an enforced dress code: jacket and tie for men.
+> - **The most cited:** **The Ritz** (six sources), £95 a head (£100 from 1 February 2027), with an enforced dress code: jacket and tie for men.
 > - **The world's best, officially:** **Jacqueline at The Chancery Rosewood**, which took La Liste's World's Best Afternoon Tea Award in its 2026 Pastry Special Awards.
 > - **The art installation:** **Sketch** in Mayfair, tea in a sunshine-yellow gallery.
 > - **The cheaper option:** **The Wolseley** on Piccadilly, £48 for afternoon tea, and it keeps tables back for walk-ins.
@@ -107,7 +107,7 @@ The most-cited tea room on this page, and the most formal. Served in the Palm Co
 
 Finely cut sandwiches, **scones with Cornish clotted cream and strawberry preserve**, and a cake trolley wheeled to the table so you choose by eye rather than off a menu. Twenty loose-leaf teas including the house Ritz Royal Blend.
 
-**£95 a head, £73 for children**, champagne from £26 a glass. Five sittings a day, seven days a week — 11.30am, 1.30pm, 3.30pm, 5.30pm and 7.30pm.
+**£95 a head, £73 for children** (£100 and £78 from 1 February 2027), champagne from £26 a glass. Five sittings a day, seven days a week — 11.30am, 1.30pm, 3.30pm, 5.30pm and 7.30pm.
 
 ![A tiered stand at the Ritz with finger sandwiches below and monogrammed pastries above, between two glasses of champagne](../../assets/articles/best-afternoon-tea-london/tea-at-the-ritz.jpg)
 

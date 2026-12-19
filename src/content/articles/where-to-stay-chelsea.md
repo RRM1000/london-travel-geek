@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Chelsea and Knightsbridge"
-seoTitle: "Where to Stay in Chelsea & Knightsbridge 2026"
+seoTitle: "Where to Stay in Chelsea & Knightsbridge 2027"
 description: "Chelsea and Knightsbridge hotels by street, from an £89 windowless room in Knightsbridge to The Lanesborough at Hyde Park Corner, with the nearest station, the typical price and the one thing that decides each."
 heroImage: "../../assets/articles/where-to-stay-chelsea/mandarin-oriental-hyde-park.jpg"
 heroImageAlt: "The red-brick and stone front of Mandarin Oriental Hyde Park on Knightsbridge, with turreted roofs, iron balconies, a large gold fan above the entrance and flags over the door, and the Underground roundel of Knightsbridge station at the far left"

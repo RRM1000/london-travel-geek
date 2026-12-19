@@ -1,6 +1,6 @@
 ---
 title: "The Best Cabaret in London: What's Actually Still Open"
-seoTitle: "Best Cabaret London 2026: Venues Still Open"
+seoTitle: "Best Cabaret London 2027: Venues Still Open"
 description: "London's biggest cabaret operator has collapsed. Every venue here is open, and the closed ones are named."
 publishedAt: 2026-09-01
 updatedAt: 2026-11-19

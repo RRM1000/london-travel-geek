@@ -1,6 +1,6 @@
 ---
 title: "Bottomless Brunch in London: Deals Compared by Price and Time"
-seoTitle: "Bottomless Brunch London 2026: Prices & Time Limits"
+seoTitle: "Bottomless Brunch London 2027: Prices & Time Limits"
 description: "London bottomless brunch prices side by side: the cost, the time limit, what the drinks list covers and the small print that shortens your session."
 publishedAt: 2026-09-04
 updatedAt: 2026-12-14
@@ -52,7 +52,7 @@ A bottomless brunch is a fixed price for a food dish plus unlimited drinks insid
 
 ## Every price, side by side
 
-Sorted by price. Per minute is the price divided by the drinking window.
+Sorted by price. Per minute is the price divided by the drinking window. Prices as listed by each venue in December 2026.
 
 {deals list=bottomless-brunch-london#every-price-side-by-side}
 

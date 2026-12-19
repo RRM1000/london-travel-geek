@@ -1,6 +1,6 @@
 ---
 title: "How to Get to Tottenham Hotspur Stadium: Parking, Trains and Getting Home"
-seoTitle: "Tottenham Hotspur Stadium Travel 2026: How to Get Home"
+seoTitle: "Tottenham Hotspur Stadium Travel 2027: How to Get Home"
 description: "Why there is no stadium car park, which of the four stations to use for a Spurs match, an NFL Sunday or a concert, the £160 penalty for parking on the wrong street, and how to get home afterwards."
 heroImage: "../../assets/articles/tottenham-hotspur-stadium-travel-guide/tottenham-hotspur-stadium-exterior.jpg"
 heroImageAlt: "An aerial view of Tottenham Hotspur Stadium's curved glass and steel exterior, its retractable roof open, surrounded by the residential streets of N17"

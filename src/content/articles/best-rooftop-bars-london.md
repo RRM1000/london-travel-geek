@@ -1,6 +1,6 @@
 ---
 title: "The Best Rooftop Bars in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Rooftop Bars in London 2026, Winter and Summer"
+seoTitle: "Best Rooftop Bars in London 2027, Winter and Summer"
 description: "The best rooftop bars in London, ranked by how many critics and guides name them: Netil 360, Sabine and 12th Knot lead, and which roofs are covered, heated or shut until spring."
 heroImage: "../../assets/articles/best-rooftop-bars-london/sky-garden-golden.jpg"
 heroImageAlt: "Sunset through the curved glass wall of the Sky Garden, with drinkers in silhouette at lounge tables and the City and Canary Wharf on the horizon"

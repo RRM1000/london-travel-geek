@@ -1,6 +1,6 @@
 ---
 title: "Oxford Street, Traffic-Free: The Shops, the Food and the Streets Off It"
-seoTitle: "Oxford Street London: Traffic-Free Guide & Shops 2026"
+seoTitle: "Oxford Street London: Traffic-Free Guide & Shops 2027"
 description: "Oxford Street has been traffic-free between Orchard Street and Great Portland Street since 26 October 2026. Where the closure runs, what happens to buses and bikes, which end to use, the shops worth the trip, where to eat and the side streets to turn into."
 publishedAt: 2026-10-31
 updatedAt: 2026-12-07

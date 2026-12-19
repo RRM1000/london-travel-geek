@@ -3,7 +3,7 @@ title: "Shrek's Adventure! London: Tickets, the Shows in Order, Ages and Hours"
 seoTitle: "Shrek's Adventure London: Tickets, Prices, Tips"
 description: "Shrek's Adventure! London tickets are from £21 online and £32 at the door. The nine shows in order, the 4D bus, the age guidance, combos with the London Eye, queues and the Christmas and January hours."
 publishedAt: 2026-12-07
-updatedAt: 2026-12-07
+updatedAt: 2026-12-19
 reviewBy: 2027-01-04
 sites:
   - london
@@ -163,9 +163,7 @@ Teenagers and adults who want to be scared have the [London Dungeon](/articles/l
 
 | Dates | Open |
 | :--- | :--- |
-| Mondays, Tuesdays, Wednesdays and Fridays, to 18 December 2026 | 10:00–15:00 |
-| Thursdays 10 and 17 December | 11:00–15:00 |
-| Saturdays and Sundays 12–13 December, and 19 to 23 December | 10:00–16:00 |
+| 19 to 23 December 2026 | 10:00–16:00 |
 | 24 December | 10:00–15:00 |
 | 25 December | Closed |
 | 26 December | 11:00–16:00 |

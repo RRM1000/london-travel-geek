@@ -9,7 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Pancake_race_London_on
 heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 publishedAt: 2026-11-24
-reviewBy: 2027-01-15
+updatedAt: 2026-12-19
+reviewBy: 2027-02-10
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -30,7 +31,7 @@ faq:
 
 > 💡 **The Short Version:** **Shrove Tuesday is 9 February 2027.** The **Inter-Livery Pancake Race** in **Guildhall Yard** starts at **12pm**, with livery companies racing in fancy dress or full regalia; spectators are welcome and lemons and pancakes are on sale. **Leadenhall Market**'s relay, run by **The Lamb Tavern**, follows at lunchtime under the glass roof. For eating, **My Old Dutch** in Holborn and Chelsea takes **no bookings on Pancake Day**, so go on **Monday 8 February**, when its classic pancakes are **£7.50**. **Where The Pancakes Are** keeps about half its tables for walk-ins; its Borough café closes at 3pm on weekdays.
 
-*Dates and offers as listed by each organiser and restaurant on 24 November 2026.*
+*Dates and offers as listed by each organiser and restaurant on 19 December 2026.*
 
 | When | What |
 | --- | --- |
@@ -54,12 +55,6 @@ faq:
 **Teams of four in bowler hats run 20-metre relays over the market's Victorian cobbles, flipping as they go.** The Lamb Tavern, the market's pub, organises it. In 2026 it ran on Shrove Tuesday from **11am, with races from 12.30pm**; the winners' name goes on the Golden Frying Pan with a Lamb Tavern hamper and a £50 bar tab, and every runner gets a free pancake. **Entry is free for teams of four, booked in advance** through [The Lamb Tavern](https://www.lambtavernleadenhall.com/), and anyone can enter, not only City workers. Spectators line the walkways under the glass roof ([Leadenhall Market](https://leadenhallmarket.co.uk/pancake-day-race-2026/)).
 
 Both races are in the City. In 2026 the Guildhall racing started at 12pm and the Leadenhall relays at 12.30pm, so the opening heats at Guildhall and the relays at Leadenhall can both be seen.
-
-### Pancake Rave, Ministry of Sound
-
-*18+ · Elephant & Castle · late*
-
-Milkshake, a club night at Ministry of Sound, holds a **Pancake Rave** on Shrove Tuesday with free pancakes. The 2026 edition ran on **Tuesday 17 February from 10pm to 4am**, last entry 1.30am ([Skiddle](https://www.skiddle.com/whats-on/London/Ministry-Of-Sound/Milkshake-Ministry-of-Sound-Pancake-Rave-2026/41949443/)).
 
 ## Where to eat pancakes
 

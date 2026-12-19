@@ -1,6 +1,6 @@
 ---
 title: "The Best Steak in London, Cross-Referenced Across Every Major Guide and Ranking of the Year"
-seoTitle: "Best Steak Restaurants London 2026: Ranked by Consensus"
+seoTitle: "Best Steak Restaurants London 2027: Ranked by Consensus"
 description: "Not our opinion. Every restaurant here is ranked by how many independent awards, critics and reviewers name it."
 publishedAt: 2026-08-24
 updatedAt: 2026-12-09

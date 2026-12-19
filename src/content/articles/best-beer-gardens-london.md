@@ -1,6 +1,6 @@
 ---
 title: "The Best Beer Gardens in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Beer Gardens in London 2026, Winter and Summer"
+seoTitle: "Best Beer Gardens in London 2027, Winter and Summer"
 description: "The best beer gardens in London, ranked by how many critics and guides name them: the Duke of Edinburgh, The Ship and People's Park Tavern lead, plus which gardens are covered and heated."
 heroImage: "../../assets/articles/best-beer-gardens-london/peoples-park-tavern-garden.jpg"
 heroImageAlt: "Rows of wooden picnic tables on artificial grass under strings of coloured bunting in the People's Park Tavern beer garden, with a pint in the foreground"

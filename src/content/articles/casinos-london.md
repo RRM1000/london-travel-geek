@@ -1,6 +1,6 @@
 ---
 title: "Casinos in London: Which Are Still Open, and the Rules Before You Go"
-seoTitle: "Casinos in London 2026: Which Are Open, and the Rules"
+seoTitle: "Casinos in London 2027: Which Are Open, and the Rules"
 description: "Which London casinos are open, and the rules that decide your night: ID, membership, dress codes and the camera ban. Three of Mayfair's grandest gambling rooms have closed since 2018."
 publishedAt: 2026-09-02
 updatedAt: 2026-10-26

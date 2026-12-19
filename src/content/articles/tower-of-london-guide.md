@@ -1,6 +1,6 @@
 ---
 title: "Tower of London: Tickets, Prices and Opening Hours"
-seoTitle: "Tower of London 2026: Tickets, Prices & Hours"
+seoTitle: "Tower of London 2027: Tickets, Prices & Hours"
 description: "Historic Royal Palaces' own 2026 prices for the Tower of London: adult, child and concession tickets, the £1 concession scheme, membership, opening hours, and how to book the Ceremony of the Keys."
 publishedAt: 2026-09-20
 updatedAt: 2026-11-30
@@ -52,7 +52,7 @@ Historic Royal Palaces, the independent charity that runs the Tower, prices tick
 
 ## Tickets and prices
 
-One rate applies whatever day you visit.
+Prices are as at November 2026. One rate applies whatever day you visit.
 
 | Ticket | Price | With 10% donation | Notes |
 | --- | ---: | ---: | --- |

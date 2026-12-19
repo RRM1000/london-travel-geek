@@ -3,8 +3,8 @@ title: "Chessington World of Adventures from London: Tickets, Trains and Rides"
 seoTitle: "Chessington World of Adventures: Tickets and Trains"
 description: "Chessington tickets are from £32 online and £68 at the gate, with the zoo and SEA LIFE included and under-90cm children free. It is in Zone 6, 36 minutes from Waterloo on Oyster. Every ride's height limit, Fastrack prices, and the days it is shut."
 publishedAt: 2026-10-03
-updatedAt: 2026-11-21
-reviewBy: 2026-12-18
+updatedAt: 2026-12-19
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -56,7 +56,7 @@ It is a park for families with children of about 3 to 12. Only one ride needs 1.
 - **Book online, for a weekday in term time.**
 - **Travelling by train as a group?** The [Days Out Guide](https://www.daysoutguide.co.uk/chessington-world-of-adventures-resort) takes **a third off the online advance price for up to six people** with one National Rail ticket, from £23 a head. Oyster and contactless do not count, so this only pays if you buy a rail ticket. It is valid in the main season only, and the terms exclude the Zoo Days and the winter event. Rules in our [National Rail 2FOR1](/articles/national-rail-2for1-london-attractions/) guide.
 - **Already have a London Pass?** Chessington is one of the out-of-town attractions on it, and it has to be reserved in advance; our [London Pass guide](/articles/london-pass-guide/) says whether the pass pays for itself. If you decide it does, buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
-- **Going twice, or to Thorpe Park as well?** The Chessington Annual Pass is from £64. The **Merlin Essential Pass, £139**, covers both parks, [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/) and the London Eye, but is barred on busy days, including 19 and 26 to 27 December 2026; the £239 Gold Pass adds free parking.
+- **Going twice, or to Thorpe Park as well?** The Chessington Annual Pass is from £64. The **Merlin Essential Pass, £139**, covers both parks, [LEGOLAND Windsor](/articles/legoland-windsor-day-trip/) and the London Eye, but is barred on busy days, including 26 and 27 December 2026; the £239 Gold Pass adds free parking.
 
 ## Booking through GetYourGuide
 
@@ -95,7 +95,7 @@ The postcode is **KT9 2NE**, on the A243 Leatherhead Road, two miles from the M2
 
 **The park opens at 10:00** and closes between 16:00 and 19:00 depending on the date.
 
-> ⚠️ **Chessington opens only on selected days over Christmas**: weekends from 21 November, 11 to 14 December, every day from 17 to 24 December and 27 December to 3 January. Check the [opening calendar](https://www.chessington.com/plan-your-visit/before-you-visit/opening-hours/) before you book.
+> ⚠️ **Chessington opens only on selected days over Christmas**: every day to 24 December, then 27 December to 3 January. It is closed on 25 and 26 December. Check the [opening calendar](https://www.chessington.com/plan-your-visit/before-you-visit/opening-hours/) before you book.
 
 ### Howl'o'ween
 
@@ -103,7 +103,7 @@ Howl'o'ween 2026 ran on 3–4 and 10–11 October, then every day from 17 Octobe
 
 ### Christmas at Chessington 2026
 
-**Selected days from 21 November to 24 December 2026.** The Christmas Village, with a visit to Father Christmas's grotto and a toy workshop, comes with park entry from £32; park entry on its own is from £24. Entry includes the Christmas panto (Cinderella in 2026) and carollers. **Only selected rides open.** The gates open at 09:00 on Christmas dates and rides from 10:00. The open days are weekends from 21 November, Friday 11 to Monday 14 December, and every day from 17 to 24 December. The park then opens with selected rides from 27 December 2026 to 3 January 2027, from £20 and without the Christmas Village; it is closed on 25 and 26 December.
+**Selected days from 21 November to 24 December 2026.** The Christmas Village, with a visit to Father Christmas's grotto and a toy workshop, comes with park entry from £32; park entry on its own is from £24. Entry includes the Christmas panto (Cinderella in 2026) and carollers. **Only selected rides open.** The gates open at 09:00 on Christmas dates and rides from 10:00. It is open every day to 24 December, the last day to see Father Christmas. The park then opens with selected rides from 27 December 2026 to 3 January 2027, from £20 and without the Christmas Village; it is closed on 25 and 26 December. Tiger Rock, Vampire, River Rafts, Zufari, Barrel Bail Out!, Croc Drop and Seastorm are closed for maintenance over the festive period.
 
 ### Coming in 2027: Minecraft World
 

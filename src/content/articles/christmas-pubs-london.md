@@ -3,7 +3,7 @@ title: "Christmas Pubs in London: The Decorated Ones, the Fireside Ones and When
 seoTitle: "Christmas Pubs in London: Decorated & Fireside Pubs"
 description: "London's most Christmassy pubs, from the Churchill Arms and its tree-covered front to fireside pubs in Hampstead, Highgate, Richmond, Isleworth, Greenwich and Epping Forest, with Christmas Day prices and booking rules for 2026."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-15
+updatedAt: 2026-12-19
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -24,7 +24,7 @@ faq:
   - q: "Which London pubs have open fires at Christmas?"
     a: "In central London, Ye Olde Cheshire Cheese off Fleet Street, the Cadogan Arms on the King's Road, the Mayflower in Rotherhithe and the Gun in Docklands. Further out, the Holly Bush, the Spaniards Inn, the Flask and the Wrestlers in Hampstead and Highgate, and the White Cross and the Lass O' Richmond Hill in Richmond."
   - q: "Which London pubs are open on Christmas Day 2026?"
-    a: "Among the pubs in this guide, the Holly Bush, the Gun, the Flask, the White Cross, the Lass O' Richmond Hill, the London Apprentice, the George, the Oyster Shed, the Cadogan Arms, the Trafalgar Tavern and the Royal Forest all serve a Christmas Day lunch, from £76.95 a head at the George to £225 at the Cadogan Arms. All need booking, and most take a deposit."
+    a: "Among the pubs in this guide, the Holly Bush, the Gun, the Flask, the White Cross, the Lass O' Richmond Hill, the London Apprentice, the George, the Oyster Shed, the Cadogan Arms, the Trafalgar Tavern and the Royal Forest all serve a Christmas Day lunch, from £76.95 a head at the George to £225 at the Cadogan Arms. All need booking, and most take a deposit. The Cadogan Arms was fully booked for Christmas Day on 19 December, with a waitlist by email. The Salisbury in Covent Garden serves a walk-in Christmas Day menu."
   - q: "Can you book a table at the Churchill Arms at Christmas?"
     a: "No. Over Christmas the pub says it is unable to take bookings: bar tables are first come, first served and the restaurant is walk-in only. Go early on a weekday for a table."
 ---
@@ -34,7 +34,7 @@ faq:
 > - **In the West End:** [the Salisbury](#the-salisbury-covent-garden) and [Mr Fogg's Tavern](#mr-foggs-tavern-covent-garden), both dressed for December.
 > - **A galleried yard:** [the George](#the-george-southwark) in Southwark puts a tree in London's last galleried coaching-inn yard.
 > - **A fire and an old room:** Hampstead and Highgate, at [the Holly Bush](#the-holly-bush), [the Spaniards Inn](#the-spaniards-inn), [the Flask](#the-flask) and [the Wrestlers](#the-wrestlers).
-> - **Christmas Day lunch:** £76.95 to £225 a head in these pubs, and it must be booked.
+> - **Christmas Day lunch:** £76.95 to £225 a head in these pubs, and it must be booked; the Cadogan Arms was fully booked on 19 December. The Salisbury's Christmas Day menu is walk-in.
 
 *Prices, menus and opening times are each pub's own for Christmas 2026, correct as of 19 November 2026.*
 
@@ -43,13 +43,13 @@ faq:
 | Pub | Area | Christmas 2026 |
 | --- | --- | --- |
 | **[Churchill Arms](#the-churchill-arms-kensington)** | Kensington | No bookings over Christmas |
-| **[Salisbury](#the-salisbury-covent-garden)** | Covent Garden | Set menus from £26.45, £5 deposit |
+| **[Salisbury](#the-salisbury-covent-garden)** | Covent Garden | Set menus from £26.45, £5 deposit; walk-in on Christmas Day |
 | **[Mr Fogg's Tavern](#mr-foggs-tavern-covent-garden)** | Covent Garden | Keeps tables for walk-ins |
 | **[The George](#the-george-southwark)** | Southwark | £76.95, £10 deposit |
 | **[Horniman at Hays](#the-horniman-at-hays-london-bridge)** | London Bridge | Opens 9am daily |
 | **[Oyster Shed](#the-oyster-shed-city-of-london)** | City, by the river | £90, 11am to 5pm |
 | **[Ye Olde Cheshire Cheese](#ye-olde-cheshire-cheese-fleet-street)** | Fleet Street | Walk-in, cash preferred |
-| **[Cadogan Arms](#the-cadogan-arms-chelsea)** | Chelsea | £205 or £225, by email |
+| **[Cadogan Arms](#the-cadogan-arms-chelsea)** | Chelsea | Christmas Day fully booked; waitlist by email |
 | **[The Mayflower](#the-mayflower-rotherhithe)** | Rotherhithe | Bookable inside; jetty walk-in |
 | **[The Gun](#the-gun-docklands)** | Docklands | £150 |
 | **[Holly Bush](#the-holly-bush)** | Hampstead | £150 |
@@ -96,7 +96,7 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 **A pub of 1899 with etched mirrors, a horseshoe-shaped bar and art nouveau lamps**, two minutes from Leicester Square station. Greene King, the pub's owner, turned on its Christmas lights on **14 November 2026**, and St Martin's Lane outside has its own string of street lights for December.
 
-**Order the Festive Fayre set menu**: two courses £26.45, three £31.45, with a £5 deposit. Its [Christmas page](https://www.greeneking.co.uk/pubs/greater-london/salisbury/christmas) has the menus and the Christmas Day booking. Our [most beautiful pubs guide](/articles/most-beautiful-pubs-london/) has more on the interior.
+**Order the Festive Fayre set menu**: two courses £26.45, three £31.45, with a £5 deposit. On Christmas Day it serves a walk-in menu, with no booking. Its [Christmas page](https://www.greeneking.co.uk/pubs/greater-london/salisbury/christmas) has the menus. Our [most beautiful pubs guide](/articles/most-beautiful-pubs-london/) has more on the interior.
 
 ### Mr Fogg's Tavern, Covent Garden
 
@@ -106,7 +106,7 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *The cellar bar at Mr Fogg's Tavern, Covent Garden Market. Photo: [Mr Fogg's Market Tavern](https://maps.google.com/maps/contrib/117284058915987455917) on Google Maps.*
 
-**A Victorian-themed pub with walls and ceilings crowded with memorabilia**, which in December adds wreaths, garlands and baubles inside and pine boughs and lights round the door. The Christmas list runs to festive punches and mulled wine, and the pub holds a **cockney singalong at the piano** every Monday from 7pm to 9pm until 21 December.
+**A Victorian-themed pub with walls and ceilings crowded with memorabilia**, which in December adds wreaths, garlands and baubles inside and pine boughs and lights round the door. The Christmas list runs to festive punches and mulled wine, and the pub holds a **cockney singalong at the piano** on Mondays from 7pm to 9pm until 21 December, then on Wednesdays from 8.30pm to 10.30pm from January.
 
 **It keeps some tables for walk-ins**; to be sure of one in December, [book on SevenRooms](https://www.sevenrooms.com/explore/mrfoggscollection/reservations/create/search?venues=mrfoggstavern). It is the last stop on our [Christmas walk from London Bridge](/articles/christmas-walk-london/), five minutes from the Salisbury.
 
@@ -168,7 +168,7 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 **A King's Road pub on a site that has held an inn since the 1600s**, with wood panelling, chandeliers and velvet armchairs by the fireplace. A table for ten sits by that fire, and the festive menus run from 16 November.
 
-**Christmas Day is the most expensive in this guide**: £205 or £225 a head, served family style to share, with turkey crown, confit turkey leg and striploin of beef and a glass of fizz on arrival. Christmas Day tables are by email request only, through [its festive page](https://thecadoganarms.london/festive/). See the [Chelsea guide](/articles/chelsea-area-guide/) for the rest of the King's Road.
+**Christmas Day is the most expensive in this guide**: £205 or £225 a head, served family style to share, with turkey crown, confit turkey leg and striploin of beef and a glass of fizz on arrival. **Christmas Day was fully booked on 19 December**; to join the waitlist, email the address on [its festive page](https://thecadoganarms.london/festive/). The bar stays open for walk-in drinks from noon to 7pm that day. See the [Chelsea guide](/articles/chelsea-area-guide/) for the rest of the King's Road.
 
 ### The Mayflower, Rotherhithe
 
@@ -319,7 +319,7 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 - **From mid-November.** The Churchill Arms lit up on 12 November 2026; the Salisbury and the George on 14 November.
 - **Early in the day for the Churchill Arms.** It takes no bookings over Christmas, so tables go to whoever is there first.
 - **Book the fireside pubs for December weekends.** The Holly Bush, the Flask, the White Cross and the Lass all take table bookings for their Christmas menus.
-- **Christmas Day means a booked lunch.** Every pub in this guide that publishes a Christmas Day menu sells it as a set menu, from £76.95 at the George to £225 at the Cadogan Arms, and most take a deposit. For restaurants instead, see [Christmas Day restaurants in London](/articles/christmas-day-restaurants-london/).
+- **Christmas Day means a booked lunch.** Every pub in this guide that publishes a Christmas Day menu sells it as a set menu, from £76.95 at the George to £225 at the Cadogan Arms (fully booked on 19 December), and most take a deposit. The Salisbury's Christmas Day menu is walk-in. For restaurants instead, see [Christmas Day restaurants in London](/articles/christmas-day-restaurants-london/).
 
 ## Make a day of it
 

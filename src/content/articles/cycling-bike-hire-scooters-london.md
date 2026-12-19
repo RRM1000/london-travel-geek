@@ -1,6 +1,6 @@
 ---
 title: "Cycling in London: Bike Hire, E-Bikes and the E-Scooter Rules"
-seoTitle: "London Bike Hire & E-Scooters 2026: Prices and the Law"
+seoTitle: "London Bike Hire & E-Scooters 2027: Prices and the Law"
 description: "What Santander Cycles and Forest actually cost, why a privately owned e-scooter is illegal to ride in London, and the licence rule that catches visitors out."
 publishedAt: 2026-08-28
 updatedAt: 2026-10-26
@@ -36,6 +36,8 @@ The hire schemes put you on a bike without owning one. The rules are confusing, 
 > 💡 **The Short Version:** **Santander Cycles** cost from **£3.50 a day** and are docked. **Forest** and **Lime** are dockless e-bikes you unlock with an app — Forest is **£1 to unlock with up to 30 minutes included**. **Rental e-scooters** are legal in some boroughs but need a **driving licence**. **Private e-scooters are illegal.** Helmets are not compulsory for anyone.
 
 ## What each option costs
+
+*Prices as listed by each operator in December 2026.*
 
 | Option | Cost | Best for |
 | --- | --- | --- |

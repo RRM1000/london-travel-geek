@@ -1,6 +1,6 @@
 ---
 title: "V&A South Kensington: Free Entry, Opening Hours, Exhibitions & Highlights"
-seoTitle: "V&A Museum London 2026: Hours, Exhibitions, What to See"
+seoTitle: "V&A Museum London 2027: Hours, Exhibitions, What to See"
 description: "How to visit the V&A in South Kensington: free entry and when to book, Friday late opening, paid exhibition dates and prices, the Cast Courts, Raphael Cartoons and Jewellery galleries, cafés, cloakrooms and step-free access."
 publishedAt: 2026-11-15
 updatedAt: 2026-12-04

@@ -1,6 +1,6 @@
 ---
 title: "The Best Chain Restaurants in London: Mini-Chains Worth Booking, by Cuisine"
-seoTitle: "Best Chain Restaurants in London 2026: Where to Eat"
+seoTitle: "Best Chain Restaurants in London 2027: Where to Eat"
 description: "London's best chain and mini-chain restaurants by cuisine, from Dishoom and Hoppers to Padella and Hawksmoor, with what to order, prices and whether you can walk in."
 publishedAt: 2026-10-31
 updatedAt: 2026-12-04

@@ -1,6 +1,6 @@
 ---
 title: "The Best French Restaurants in London"
-seoTitle: "Best French Restaurants London 2026: Bistros to 3 Stars"
+seoTitle: "Best French Restaurants London 2027: Bistros to 3 Stars"
 description: "Duck pressed at your table, unapologetic bourgeois cooking above a Farringdon pub, and two of London's six three-star kitchens."
 heroImage: "../../assets/articles/best-french-restaurants-london/l-escargot.jpg"
 heroImageAlt: "The green awnings and frontage of L'Escargot on Greek Street"

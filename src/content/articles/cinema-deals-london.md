@@ -1,6 +1,6 @@
 ---
 title: "The Best Cinema Deals in London: Memberships, Discounts and Cheap Tickets"
-seoTitle: "London Cinema Deals 2026: Memberships & Cheap Tickets"
+seoTitle: "London Cinema Deals 2027: Memberships & Cheap Tickets"
 description: "Every cinema membership and discount in London compared — Cineworld, Odeon, Picturehouse, Curzon, Everyman and the independents — plus which is worth it at your viewing habits."
 publishedAt: 2026-08-30
 updatedAt: 2026-11-24
@@ -37,6 +37,8 @@ The same film, on the same evening, costs **£4.99 in Mile End and over £25 in 
 > 💡 **The Short Version:** Three things are free. **Meerkat Movies** now gives 2-for-1 cinema every Tuesday or Wednesday with **no purchase required** — just the Compare the Market app. If you are **16 to 25**, the under-25 schemes at **BFI (£4)**, **Picturehouse (£6.99)** and **Curzon** are free to join and beat every paid membership here. And the **CEA Card** costs £6.50 once and gets a disabled cinemagoer's companion in free. Beyond that: **under two films a month**, buy singles at **Genesis (£4.99 Mon–Wed)** or **Peckhamplex (£6.99)**. **Two or more**, a subscription wins. And **£15 at the Prince Charles** pays for itself in five visits.
 
 ---
+
+*Prices and offers as listed by each cinema and scheme in November 2026.*
 
 ## Start here: the free ones
 

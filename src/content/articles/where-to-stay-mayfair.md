@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Mayfair: Which Grand Hotel, and What Costs Less"
-seoTitle: "Where to Stay in Mayfair 2026: Hotels by Price"
+seoTitle: "Where to Stay in Mayfair 2027: Hotels by Price"
 description: "Mayfair's hotels compared by what actually differs: Park Lane or Grosvenor Square, the bar, the tea, the family rooms and the rate. Plus a £90 underground room and apartments with kitchens."
 heroImage: "../../assets/articles/where-to-stay-mayfair/claridges-brook-street-corner.jpg"
 heroImageAlt: "Claridge's red-brick and terracotta corner at Brook Street and Davies Street, with Christmas trees over the entrance canopies and taxis passing on the street below"
@@ -380,4 +380,4 @@ Three houses on Charles Street. **[The Chesterfield](hotelscom:h2276)** is known
 
 **The rail terminals**: Victoria is one stop from Green Park on the Victoria line, King's Cross St Pancras four, and Paddington one stop from Bond Street on the Elizabeth line.
 
-*Typical nightly rates for a double. Mayfair prices change by the night, so check your own dates.*
+*Typical nightly rates for a double, October 2026. Mayfair prices change by the night, so check your own dates.*

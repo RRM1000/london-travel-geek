@@ -1,6 +1,6 @@
 ---
 title: "The Best West African Restaurants in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best West African Restaurants London 2026, Ranked"
+seoTitle: "Best West African Restaurants London 2027, Ranked"
 description: "Michelin's African selection for London is three restaurants and all three hold a distinction — plus the Peckham stalls the magazines miss. Nigerian, Ghanaian, Ivorian and Senegambian, sorted by country."
 heroImage: "../../assets/articles/best-west-african-restaurants-london/chishuru-dining-room.jpg"
 heroImageAlt: "The dining room at Chishuru: green leather chairs at pale timber tables, a faceted wooden bar front, and glasses hanging above the open pass"

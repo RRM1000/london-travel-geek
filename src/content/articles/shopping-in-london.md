@@ -1,6 +1,6 @@
 ---
 title: "Shopping in London: Every Street, Market and Store Worth Your Time"
-seoTitle: "Shopping in London 2026: Best Areas, Markets & Prices"
+seoTitle: "Shopping in London 2027: Best Areas, Markets & Prices"
 description: "Where to shop in London by what you want to buy: department stores, streets, markets, arcades and malls, with price guides and the two rules that catch every visitor out."
 publishedAt: 2026-07-01
 updatedAt: 2026-11-28
@@ -258,6 +258,8 @@ The percentages are off list price rather than off what the item last sold for, 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="shopping-in-london-bicester-village-shopping-day-trip" data-gyg-partner-id="WWP7I0R" data-gyg-q="Bicester Village shopping day trip"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## What things actually cost
+
+Typical prices, December 2026.
 
 * **High street outfit:** £60–£150
 * **Designer handbag:** £900 upwards, the same on Bond Street as everywhere else

@@ -1,6 +1,6 @@
 ---
 title: "London's Best Markets, Compared"
-seoTitle: "Best Markets in London 2026: Food, Flowers & Antiques"
+seoTitle: "Best Markets in London 2027: Food, Flowers & Antiques"
 description: "A banana-ripening warehouse full of food traders, a flower market that only exists on Sundays, and a fish market trading before dawn — London's markets by what they sell."
 heroImage: "../../assets/articles/best-london-markets/canopy-market-kings-cross.jpg"
 heroImageAlt: "Traders and long picnic benches under the glass roof of Canopy Market in King's Cross"

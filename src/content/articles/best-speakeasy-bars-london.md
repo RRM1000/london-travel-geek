@@ -1,6 +1,6 @@
 ---
 title: "The Best Speakeasy Bars in London: Fridge Doors, Bookcases and Passwords, Cross-Referenced Across Every Major List"
-seoTitle: "Best Speakeasy Bars in London 2026: Hidden Bars Ranked"
+seoTitle: "Best Speakeasy Bars in London 2027: Hidden Bars Ranked"
 description: "Through a fridge, behind a bookcase, past a detective's desk or down to a door marked 007: London's hidden bars, ranked by how many independent awards, lists, videos and Londoners name them."
 heroImage: "../../assets/articles/best-cocktail-bars-london/discount-suit-company-bar-room.jpg"
 heroImageAlt: "A long wooden bar with drawer fronts and iron hooks, bentwood stools, bare brick walls and old ceiling joists, with leather armchairs at the back of the room"

@@ -1,6 +1,6 @@
 ---
 title: "The Beatles in London: Everything a Fan Can Actually Do"
-seoTitle: "Beatles London 2026: Abbey Road, Tours & Prices"
+seoTitle: "Beatles London 2027: Abbey Road, Tours & Prices"
 description: "The Abbey Road crossing is free. A two-hour Beatles walking tour costs from £20. The rooftop concert plaque went up at 3 Savile Row in 2019. Prices, addresses and a costed Liverpool day trip."
 publishedAt: 2026-09-17
 updatedAt: 2026-12-04
@@ -54,6 +54,8 @@ Abbey Road is also one of the streets ranked in our [best streets in London](/ar
 | The Beatles Story, Liverpool, adult | £20 | Independent museum |
 | Beatles: Abbey Road, Savile Row & Trident walking tour | £49 | Independent operator |
 | Liverpool and the Beatles day tour from London | £199 | Independent operator |
+
+*Prices as listed in December 2026.*
 
 ## Tours
 

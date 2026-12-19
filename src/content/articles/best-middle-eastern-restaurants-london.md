@@ -1,6 +1,6 @@
 ---
 title: "The Best Middle Eastern and Eastern Mediterranean Restaurants in London"
-seoTitle: "Best Middle Eastern Restaurants London 2026, Ranked"
+seoTitle: "Best Middle Eastern Restaurants London 2027, Ranked"
 description: "Levantine mezze, Palestinian and Syrian kitchens, Persian and Kurdish cooking — arranged by tradition, with the best cheap falafel in London."
 heroImage: "../../assets/articles/best-middle-eastern-restaurants-london/best-middle-eastern-restaurants-london.jpg"
 heroImageAlt: "Bowls of hummus, muhammara and labneh with flatbread on a stone table"

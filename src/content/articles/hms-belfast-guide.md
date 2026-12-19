@@ -1,6 +1,6 @@
 ---
 title: "HMS Belfast: Tickets, Opening Times and What to See Aboard"
-seoTitle: "HMS Belfast Tickets 2026: Prices, Hours, What to See"
+seoTitle: "HMS Belfast Tickets 2027: Prices, Hours, What to See"
 description: "HMS Belfast tickets from £26.80, opening hours, the ladders that limit access, what to see on all nine decks, the £3 benefits ticket and the passes that include it."
 publishedAt: 2026-11-15
 reviewBy: 2027-03-15

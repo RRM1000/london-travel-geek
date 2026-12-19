@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Bermondsey and London Bridge — and the Walk Nobody Prices In"
-seoTitle: "Where to Stay in Bermondsey & London Bridge 2026"
+seoTitle: "Where to Stay in Bermondsey & London Bridge 2027"
 description: "Bermondsey hotels from a £180 boutique to a room in the Shard. The night train that actually serves the area, and why its two ends are three-quarters of a mile apart."
 heroImage: "../../assets/articles/where-to-stay-bermondsey/shad-thames-gantries.jpg"
 heroImageAlt: "Shad Thames in black and white: tall Victorian brick warehouses either side of a narrow street, crossed overhead by a row of iron gantry walkways receding into the distance"

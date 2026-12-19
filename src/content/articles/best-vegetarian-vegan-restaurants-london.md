@@ -1,6 +1,6 @@
 ---
 title: "The Best Vegetarian and Vegan Restaurants in London"
-seoTitle: "Best Vegan & Vegetarian Restaurants London 2026"
+seoTitle: "Best Vegan & Vegetarian Restaurants London 2027"
 description: "London's best vegetarian and vegan restaurants, from the UK's first Michelin-starred vegan kitchen to a lunchtime thali buffet on Drummond Street under £15 — with what each actually costs."
 heroImage: "../../assets/articles/best-vegetarian-vegan-restaurants-london/club-mexicana.jpg"
 heroImageAlt: "Two loaded tacos on a metal tray at Club Mexicana, piled with pickled red onion, jalapenos, coriander, crema and chilli sauce"

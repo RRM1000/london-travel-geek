@@ -1,10 +1,10 @@
 ---
 title: "Cutty Sark and the National Maritime Museum: Tickets, Hours and How to Do Greenwich"
-seoTitle: "Cutty Sark Tickets 2026: £22 Plus Two Free Museums"
+seoTitle: "Cutty Sark Tickets 2027: £22 Plus Two Free Museums"
 description: "Cutty Sark costs £22 for adults and £11 for children aged 4 to 15; the National Maritime Museum and Queen's House beside it are free. Hours, discounts, the Observatory closure and winter events."
 publishedAt: 2026-11-15
 updatedAt: 2026-11-28
-reviewBy: 2027-01-04
+reviewBy: 2027-03-15
 sites:
   - london
 canonicalSite: london
@@ -70,6 +70,8 @@ Cutty Sark is a tea clipper built in Dumbarton in 1869, lifted into a glass-skir
 | **Member** | **Free** | No booking needed |
 | **Carer** | **Free** | A person accompanying a disabled visitor; choose it online with any paid ticket |
 | **Benefit claimants** | **£3** | Universal Credit, Working Tax Credit, Child Tax Credit, Pension Credit, Employment and Support Allowance, Income Support or Jobseeker's Allowance |
+
+*Prices as listed by Royal Museums Greenwich in December 2026.*
 
 RMG recommends booking online to guarantee entry. You choose a date and entry time and the tickets arrive by email. Tickets are also sold on the day, subject to availability. The ticket includes a free audio guide, which you play on your phone through the Smartify app, so bring headphones.
 

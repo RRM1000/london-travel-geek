@@ -1,10 +1,10 @@
 ---
 title: "Is the London Pass Worth It? What It Saves, and When It Doesn't"
-seoTitle: "London Pass 2026: Real Prices & When It Loses Money"
+seoTitle: "London Pass 2027: Real Prices & When It Loses Money"
 description: "A 2-day pass is £149. The classic big five cost £144.00 at the gate. Here is exactly which itineraries the London Pass pays on, which it loses on, and the memberships that beat it outright."
 publishedAt: 2026-09-03
 updatedAt: 2026-11-09
-reviewBy: 2026-12-14
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Plan your trip"
@@ -31,7 +31,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 ---
 
-A **2-day adult pass is £149**. The five attractions a first-time visitor actually names — [Tower of London](/articles/tower-of-london-guide/), [Westminster Abbey](/articles/westminster-abbey-guide/), [St Paul's](/articles/st-pauls-cathedral-guide/), the [London Eye](/articles/london-eye-guide/), [Tower Bridge](/articles/tower-bridge-guide/) — come to **£144.00** booked direct at the prices those attractions charge on their own websites.
+A **2-day adult pass is £149** (November 2026). The five attractions a first-time visitor actually names — [Tower of London](/articles/tower-of-london-guide/), [Westminster Abbey](/articles/westminster-abbey-guide/), [St Paul's](/articles/st-pauls-cathedral-guide/), the [London Eye](/articles/london-eye-guide/), [Tower Bridge](/articles/tower-bridge-guide/) — come to **£144.00** booked direct at the prices those attractions charge on their own websites.
 
 **The pass loses by £5.00.** You need a sixth paid attraction in those two days before it starts to pay.
 
@@ -42,8 +42,8 @@ A **2-day adult pass is £149**. The five attractions a first-time visitor actua
 > - **The palaces:** **Historic Royal Palaces membership at £65** beats the pass outright for anyone whose trip is about the palaces.
 > - **The savings claims:** Go City's own "price without pass" figures quote walk-up rates.
 
-> 📘 **How we worked this out (editorial note).**
-> Pass prices are from Go City's own product data on londonpass.com. Attraction prices are from **each attraction's own website**, using the advance price where one exists, because that is what a planning visitor pays.
+> 📘 **About these prices.**
+> Attraction prices are the advance online price where one exists, because that is what a planning visitor pays.
 >
 > This site carries affiliate links to activity sellers, including sightseeing passes; this article concludes against buying the pass for most readers.
 

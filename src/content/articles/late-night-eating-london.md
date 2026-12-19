@@ -1,6 +1,6 @@
 ---
 title: "Late-Night Eating in London: Where to Eat After Midnight"
-seoTitle: "Late Night Food London 2026: Open After Midnight"
+seoTitle: "Late Night Food London 2027: Open After Midnight"
 description: "A caff open 24 hours since 1953, Whitechapel lamb chops and a fry-up forty floors up — where London feeds you late."
 heroImage: "../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg"
 heroImageAlt: "The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk"

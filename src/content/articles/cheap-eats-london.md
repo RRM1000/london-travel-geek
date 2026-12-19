@@ -1,6 +1,6 @@
 ---
 title: "Cheap Eats in London: Places to Eat Well Under £15"
-seoTitle: "Cheap Eats London 2026: Where to Eat Under £15"
+seoTitle: "Cheap Eats London 2027: Where to Eat Under £15"
 description: "Where to eat well in London on a budget — a £3.95 pizza in Fitzrovia, kati rolls in Covent Garden, and the cash-only chippy east London votes for."
 heroImage: "../../assets/articles/cheap-eats-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Street food counters in Camden Market, including a focaccia stall and a burrito stall"
@@ -41,6 +41,8 @@ Eating cheaply in London does not mean eating badly, and the places that prove i
 > **Built on:** BudgetTraveller, Devour Tours, The Infatuation, Time Out and local food blogs.
 > Entries that borrow another guide's count say so, as in *Cited by 7 fish and chips sources*; a bare number means the cheap-eats sources.
 > *Evidence rebuilt 14 September 2026 · [How we rank →](/how-we-rank/)*
+
+*Prices as listed by each venue in December 2026.*
 
 ## Where they are
 

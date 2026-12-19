@@ -3,7 +3,7 @@ title: "Hyde Park Winter Wonderland: Every Price, Ride and Show for 2026"
 seoTitle: "Hyde Park Winter Wonderland 2026: Prices & Tickets"
 description: "Hyde Park Winter Wonderland 2026-27: every attraction price, the £1 tickets, the new K-Pop circus, free live music, and the quietest times to go."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-15
+updatedAt: 2026-12-19
 reviewBy: 2027-01-04
 sites:
   - london
@@ -18,9 +18,9 @@ tags:
 draft: false
 faq:
   - q: "How much does it cost to get into Hyde Park Winter Wonderland?"
-    a: "Advance entry is £5.50 standard or £8.25 peak in December, and those prices include booking fees. The £1 off-peak slots ran Monday to Thursday in November, and the organiser has since added extra £1 slots at 11am and 12pm on Mondays to Wednesdays. Everyone needs a ticket, including children aged two and under. Spend £25 or more online in one transaction on rides, attractions, passes or food meal deals and your entry becomes free — every further £25 unlocks another free entry ticket."
+    a: "Advance entry is £5.50 standard or £8.25 peak in December, and those prices include booking fees. The £1 off-peak slots ran Monday to Thursday in November. Everyone needs a ticket, including children aged two and under. Spend £25 or more online in one transaction on rides, attractions, passes or food meal deals and your entry becomes free — every further £25 unlocks another free entry ticket."
   - q: "When is Hyde Park Winter Wonderland quietest?"
-    a: "The organisers say Monday to Wednesday daytime, and mornings before noon on any day. Early December is quieter than the fortnight around Christmas. The band follows your entry slot, so a quieter slot makes attractions cheaper too: a family on the Giant Wheel pays £26.40 off-peak against £39.60 at peak."
+    a: "The organisers say Monday to Wednesday daytime, and mornings before noon on any day. The school holidays, from around 18 December, are the busiest stretch. The band follows your entry slot, so a quieter slot makes attractions cheaper too: a family on the Giant Wheel pays £26.40 off-peak against £39.60 at peak."
   - q: "Is the live music at Winter Wonderland free?"
     a: "Yes. Every band, DJ and acoustic set on every stage is included in your entry ticket. Thirty-one acts are booked for 2026-27 across the Bavarian Hall, the Fire Pit Stage, the ice rink bandstand, the Market Square bandstand and the new Après-Ski Party Resort."
   - q: "What is new at Winter Wonderland for 2026?"
@@ -33,14 +33,14 @@ heroImageAlt: "An aerial night view over Hyde Park Winter Wonderland showing the
 
 **Hyde Park Winter Wonderland is open until Sunday 3 January 2027**, every day except Christmas Day. It opened on 19 November 2026. The operator counts **150-plus attractions, rides and shows** on site. Entry is £5.50 or £8.25 in advance in December. Almost everything inside costs extra.
 
-The £1 off-peak entry slots ran Monday to Thursday in November, and as at 15 December the organiser has added extra £1 slots at 11am and 12pm on Mondays to Wednesdays. The ice rink is £19.25 at peak, the circus £19.80, and a two-person ice-sculpting station £78.65. This guide lists every published price.
+The £1 off-peak entry slots ran Monday to Thursday in November. The ice rink is £19.25 at peak, the circus £19.80, and a two-person ice-sculpting station £78.65. This guide lists every published price.
 
 > 💡 **The Short Version.**
 > - **Dates:** open until Sunday 3 January 2027. **Closed Christmas Day only.**
-> - **Hours:** closes **10pm** every night, **last entry 21:30**. Most days open 10am, but a long list of quieter dates open at 11am or noon.
+> - **Hours:** closes **10pm** every night, **last entry 21:30**. Opens 10am, except 28 December to 1 January, when it opens at 11am.
 > - **Entry:** everyone needs a timed ticket, under-2s included (free). **£5.50 / £8.25** in advance, booking fees included, on the [official tickets page](https://hydeparkwinterwonderland.com/tickets-guide/) and through [London Box Office](https://www.londonboxoffice.co.uk/hyde-park-winter-wonderland-tickets). More on the door, and no re-entry.
 > - **Booking:** everything is on sale, and advance prices stop at 23:59 the day before. On the day costs more: the adult ice rink is £14.65 off-peak and £21.25 peak at the door, against £12.65 and £19.25 in advance.
-> - **Entry price by band:** **£1** off-peak (Monday to Thursday in November, plus extra 11am and 12pm slots on Mondays to Wednesdays), **£5.50** standard, **£8.25** peak.
+> - **Entry price by band:** **£1** off-peak (Monday to Thursday in November only), **£5.50** standard, **£8.25** peak.
 > - **Prices to expect:** Aeronaut Starflyer **£8.80** (fast-track £12.10), Munich Looping £12.00, Giant Wheel adult £8.80 to £12.10, ice rink adult £12.65 to £19.25, circus adult £13.75 to £19.80. [Every ride and attraction price is below](#everything-that-costs-money-inside).
 > - **The money trick:** spend **£25 online in one transaction** and entry is free.
 > - **Quietest:** Monday to Wednesday daytime, and mornings before noon on any day. In December the cheapest entry is £5.50 standard, sold across many weekday mornings and afternoons; peak slots fall mostly later in the day and at weekends.
@@ -67,7 +67,7 @@ Everybody needs an entry ticket. **Children aged two and under are free but stil
 
 | Band | Advance price | When it applies |
 | --- | --- | --- |
-| **Off-peak** | **£1.00** | Monday to Thursday in November; extra 11am and 12pm slots on Mondays to Wednesdays, added in December |
+| **Off-peak** | **£1.00** | Monday to Thursday in November |
 | **Standard** | **£5.50** | Many mornings and afternoons |
 | **Peak** | **£8.25** | Weekends, and most later slots |
 
@@ -75,16 +75,9 @@ New for 2026, **booking fees are included**, so the first price is the final pri
 
 > 💡 **The single biggest saving.** Spend **£25 or more in one online transaction** on rides, attractions, passes or food meal deals and **your entry ticket is free**. Every additional £25 unlocks another one. Online only; a group booking a couple of attractions should never pay for entry.
 
-### The late-opening calendar
+### Opening hours
 
-Every date opens at **10am** and closes at **10pm**, except these:
-
-| Dates | Opens |
-| --- | --- |
-| 3–4 December | 11am |
-| 7–11 December | 11am |
-| 14–18 December | 11am |
-| 28 December – 1 January | 11am |
+Every date opens at **10am** and closes at **10pm**, except **Monday 28 December to Friday 1 January**, when it opens at **11am**. Last entry is 9.30pm.
 
 ### Which gate
 
@@ -284,7 +277,7 @@ The **Winter Wonderland Parade** runs on selected days through Santa Land and la
 
 ### And also free
 
-The **Christmas Market** — 60-plus traders next to the ice rink, best reached through Blue Gate (the free chalet markets elsewhere in the city are in our [Christmas markets guide](/articles/christmas-markets-london/)). **Luminarie Lane** and its market. **Market Square**, with its bandstand, fire pits and weekend artisan market under the tipis. **Family Fun Day on Sunday 3 January 2027**, the final day, which adds free arts and crafts, face painting and a children's comedy show.
+The **Christmas Market** — 60-plus traders next to the ice rink, best reached through Blue Gate (the free chalet markets elsewhere in the city are in our [Christmas markets guide](/articles/christmas-markets-london/)). **Luminarie Lane** and its market. **Market Square**, with its bandstand, fire pits and weekend artisan market under the tipis. **Family Fun Day on Sunday 3 January 2027**, the final day, which adds Bluey and Bingo, arts and crafts, face painting, circus skills workshops, a children's comedy show and the parade.
 
 Every bar is free to walk into — **Bar Narnia** with a wardrobe you can step through, **The Christmas Tree Arms** with real cut trees and a first-floor balcony, **Thor's Tipi Bar**, the Fire Pit, the Carousel Bar, the slowly rotating **Luminarie Bar**, the Princess Bar, Circus Bar, Wonderbar!, Star Bar and Explorer's Rest. You pay for drinks; you do not pay to get in. Thor's Tipi Bar's heated tipis are the first to fill when it rains.
 
@@ -353,9 +346,9 @@ Gracy's VIP and the Bavarian Hall both seat a **minimum of ten**. Venues can be 
 
 ### The organisers' own answer
 
-**Quietest:** Monday to Wednesday during the day; and Thursday, Friday, Saturday and Sunday mornings before noon. Early December, not the final weeks of the year.
+**Quietest:** Monday to Wednesday during the day; and Thursday, Friday, Saturday and Sunday mornings before noon.
 
-**Busiest:** Thursday and Friday evenings, and the whole weekend, plus the entire school-holiday stretch from around 18 December. Expect queues to get in as well as queues for rides.
+**Busiest:** Thursday and Friday evenings, and the whole weekend, plus the entire school-holiday stretch from around 18 December to the final day. Expect queues to get in as well as queues for rides.
 
 ### Why the quiet slot is also the cheap one
 
@@ -368,7 +361,7 @@ The band follows your entry slot, so an off-peak arrival puts every attraction y
 | Family at the circus | £41.80 | £66.00 | **+58%** |
 | Family at the Magical Ice Kingdom | £32.00 | £49.60 | **+55%** |
 
-**A weekday afternoon in early December, before the school holidays start around 18 December, is the cheapest, quietest slot.** Entry is £5.50 against £8.25 at peak.
+**A Monday to Wednesday afternoon is the cheapest, quietest slot left.** Entry is £5.50 against £8.25 at peak.
 
 The trade-off is daylight, and the lighting is much of the appeal. A mid-afternoon slot gets you the quiet and the dusk.
 
@@ -413,7 +406,7 @@ If an attraction is closed, the operator **reserves the right to offer a refund 
 
 **Children.** Free wristbands you can write a phone number on are available on arrival; ask for one. Set a meeting point.
 
-**Getting home on Boxing Day:** TfL runs a reduced timetable on 26 December, and the Elizabeth line has not run on Boxing Day in recent years. TfL publishes the 2026 detail at [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel) in December.
+**Getting there over Christmas:** on Christmas Eve some Tube and rail services reduce from 6pm and most finish early. On Boxing Day most TfL services start later than normal, and there is no Night Tube that night. On New Year's Eve most TfL services run through the night. Some days have closures on the Central, District, Piccadilly and Elizabeth lines among others; the full list is at [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel).
 
 ---
 
@@ -430,7 +423,7 @@ If an attraction is closed, the operator **reserves the right to offer a refund 
 
 Two limitations from the operator: **there are no accessible fast-track options on most rides**, because separate queue lines are not possible; and you must be able to take part in an evacuation — possibly stairs, at height, in low light — or be accompanied by someone who can ensure it. Accessible parking guidance is on 020 8233 5400.
 
-**Accessible Sessions run on set dates**, at lower capacity with reduced music, sound and lighting: the Ice Rink on Monday 28 December at 11am; Bar Ice on Sunday 13 December at 10:30am.
+**An Accessible Session at the Ice Rink runs on Monday 28 December at 11am**, at lower capacity with reduced music, sound and lighting. {until=2026-12-28}
 
 ---
 
@@ -444,11 +437,9 @@ Two limitations from the operator: **there are no accessible fast-track options 
 
 **Magical Ice Kingdom presents Neverland**, a new Peter Pan theme.
 
-**Christmas by Candlelight** is a new concert in the Candlelight Arena inside the Big Top, with West End performers including Katie Hall, Dean John-Wilson, Tosh Wanogho-Maud and Rachel John. It is 1 hour 15 minutes at 8.30pm on 5, 6, 11, 13, 20 and 23 December, with adults at £35 (£39 ringside) and children at £30 (£32 ringside).
+**Christmas by Candlelight** is a new concert in the Candlelight Arena inside the Big Top, with West End performers including Katie Hall, Dean John-Wilson, Tosh Wanogho-Maud and Rachel John. It is 1 hour 15 minutes at 8.30pm, with the last two performances on Sunday 20 and Wednesday 23 December, and adults at £35 (£39 ringside) and children at £30 (£32 ringside).
 
 **The Giant Wheel Light Show** is new: the wheel puts on a show of colour, movement and light set to a festive soundtrack inspired by 'Twas the Night Before Christmas.
-
-**A VIP Tour Experience** is also new: a guided small-group tour that starts in a private lounge and includes fast-track entry, £30 of Ride & Game Credit per person and a guide with headsets. It runs on four days in December and is £149 a head, or £894 for a private tour of up to six, and you book it on the event's own page rather than with ordinary tickets.
 
 **The Spinning Racer**, an award-winning ride, also arrives for 2026.
 
@@ -472,7 +463,6 @@ Two limitations from the operator: **there are no accessible fast-track options 
 - 🍽️ **[The Best Street Food in London](/articles/best-street-food-london/)** — where the Winter Wonderland traders go the rest of the year
 - 🚇 **[Getting Around London](/articles/getting-around-london-transport-guide/)** — including what runs on Christmas Day, which is nothing
 - 📅 **[Best Time to Visit London](/articles/best-time-to-visit-london/)** — where November and December sit against the rest of the year
-- 🎺 **[EFG London Jazz Festival 2026](/articles/london-jazz-festival/)** — 13–22 November, so its closing weekend is Winter Wonderland's opening one, and dozens of its concerts are free
 - ✨ **[Christmas lights walk](/articles/christmas-lights-walk-london/)**: Oxford Street to Trafalgar Square in ten stops
 - 🚶 **[Christmas walk](/articles/christmas-walk-london/)**: London Bridge to Covent Garden in ten stops
 - 🍺 **[Christmas pubs](/articles/christmas-pubs-london/)**: the decorated ones, the fireside ones and when to go

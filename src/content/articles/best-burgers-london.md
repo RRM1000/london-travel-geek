@@ -1,6 +1,6 @@
 ---
 title: "The Best Burgers in London, Cross-Referenced Across Every Major List and Award of the Year"
-seoTitle: "Best Burgers in London 2026: Ranked Across Every List"
+seoTitle: "Best Burgers in London 2027: Ranked Across Every List"
 description: "Not our opinion. Every burger here is ranked by how many independent awards, critics and reviewers name it — and by what the National Burger Awards judges actually cooked against."
 publishedAt: 2026-08-31
 updatedAt: 2026-12-01

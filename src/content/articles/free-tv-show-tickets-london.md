@@ -1,6 +1,6 @@
 ---
 title: "Free TV and Radio Tickets in London: How to Actually Get In"
-seoTitle: "Free TV Show Tickets London 2026: How the Ballots Work"
+seoTitle: "Free TV Show Tickets London 2027: How the Ballots Work"
 description: "Studio audience tickets are free, and they are deliberately over-issued — so a ticket is not a seat. How the five agencies work, when to arrive, and what gets you turned away at the door."
 publishedAt: 2026-09-21
 updatedAt: 2026-10-26

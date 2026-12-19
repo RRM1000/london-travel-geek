@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Marylebone: The Village, Baker Street and the Marble Arch Edge"
-seoTitle: "Where to Stay in Marylebone 2026: Hotels & Prices"
+seoTitle: "Where to Stay in Marylebone 2027: Hotels & Prices"
 description: "Marylebone hotels from a £65 Z room on Gloucester Place to The Langham, sorted by the four corners of the area, with the nearest station, the price and the one thing that decides each."
 heroImage: "../../assets/articles/where-to-stay-marylebone/langham-hotel-portland-place.jpg"
 heroImageAlt: "The Langham's Victorian stone frontage on Portland Place, with balconied upper floors, Union flags over the arched entrance and pedestrians crossing the road in front"

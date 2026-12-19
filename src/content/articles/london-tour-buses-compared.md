@@ -1,6 +1,6 @@
 ---
 title: "London Tour Buses Compared: Routes, Stops and Prices"
-seoTitle: "London Hop-On Hop-Off Buses 2026: Online Saves 13–41%"
+seoTitle: "London Hop-On Hop-Off Buses 2027: Online Saves 13–41%"
 description: "Every Big Bus stop and the Golden Tours, Tootbus and City Sightseeing routes, with what each really costs — Golden Tours from £24.78 online against £42 at the kerb — and the ordinary red bus that covers much of the same ground for £1.85."
 publishedAt: 2026-06-28
 updatedAt: 2026-10-26

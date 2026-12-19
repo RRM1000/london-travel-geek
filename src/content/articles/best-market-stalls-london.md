@@ -1,6 +1,6 @@
 ---
 title: "The Best Market Stalls in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Market Food Stalls in London 2026, Ranked"
+seoTitle: "Best Market Food Stalls in London 2027, Ranked"
 description: "The individual traders, not the markets: which stalls at Borough, Maltby Street, Camden, Spitalfields and Seven Dials the critics, guides and food channels keep naming, what to order at each and which days they trade."
 heroImage: "../../assets/articles/best-street-food-london/camden-market-food-stalls.jpg"
 heroImageAlt: "Shoppers walking past the Mamma Focaccia and Yorkshire Burrito stalls in Camden Market's West Yard under a blue sky"

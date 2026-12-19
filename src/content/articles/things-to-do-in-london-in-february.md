@@ -1,12 +1,12 @@
 ---
 title: "Things to Do in London in February: Lunar New Year, the Six Nations, Half Term and Fashion Week"
 seoTitle: "Things to Do in London in February 2027"
-description: "Lunar New Year in Chinatown from 6 February, England v France at Twickenham on Valentine's Day, half term on 15 to 19 February, London Fashion Week, the BAFTAs, three Tube strike days, and the exhibitions opening and closing in February 2027."
+description: "Lunar New Year in Chinatown from 6 February, England v France at Twickenham on Valentine's Day, half term on 15 to 19 February, London Fashion Week, the BAFTAs, three Tube strike dates called by the RMT, and the exhibitions opening and closing in February 2027."
 heroImage: "../../assets/articles/soho-chinatown-walk/chinatown-gerrard-street.jpg"
 heroImageAlt: "Rows of red paper lanterns strung across Newport Place in Chinatown, with market-stall canopies below and red-brick buildings behind"
 publishedAt: 2026-11-14
-updatedAt: 2026-12-15
-reviewBy: 2027-01-15
+updatedAt: 2026-12-19
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -22,7 +22,7 @@ faq:
   - q: "When are England's Six Nations games at Twickenham in February 2027?"
     a: "England v France on Sunday 14 February at 3.10pm, and England v Italy on Saturday 20 February at 4.40pm, both at Allianz Stadium, Twickenham. England open away to Ireland in Dublin on Friday 5 February at 8.10pm, and play Scotland at Twickenham on Saturday 13 March."
   - q: "Are there Tube strikes in February 2027?"
-    a: "The RMT has called 24-hour strikes by Tube drivers starting at noon on Wednesday 17 February, Tuesday 23 February and Thursday 25 February 2027. Each one ends at noon the day after."
+    a: "The RMT has called 24-hour strikes by Tube drivers starting at noon on Wednesday 17 February, Tuesday 23 February and Thursday 25 February 2027, each ending at noon the day after. On 15 December 2026 it suspended its December and January strike dates after progress at talks. Check TfL Go before travelling."
   - q: "When is London Fashion Week in February 2027?"
     a: "Thursday 18 to Monday 22 February 2027, according to the British Fashion Council. The catwalk shows are for buyers, press and invited guests; the official schedule on londonfashionweek.co.uk also lists designers' pop-ups and exhibitions."
   - q: "Can you still ice skate in London in February?"
@@ -37,7 +37,7 @@ faq:
 
 February opens with Lunar New Year in Chinatown, puts England v France at Twickenham on Valentine's Day, and fills the museums for half term in the third week. Fashion Week and the awards season take the second half, and two big exhibitions open. The light comes back fast: sunset moves from 4.49pm to 5.38pm across the month.
 
-> 💡 **The Short Version:** **Lunar New Year is Saturday 6 February**, and the festival traditionally runs **15 days, to the Lantern Festival on 20 February** (see our [Chinese New Year guide](/articles/chinese-new-year-london/)). **England v France is at Twickenham on Sunday 14 February at 3.10pm**, which is also Valentine's Day ([Valentine's Day guide](/articles/valentines-day-london/)); **England v Italy** follows on **Saturday 20 February**. **Half term is 15 to 19 February** for most London state schools; our [half-term guide](/articles/february-half-term-london/) covers it. **London Fashion Week is 18 to 22 February.** **Peter Blake: Pop Art Life** opens at the National Portrait Gallery on **11 February** and **Monet: Painting Time** at Tate Modern on **25 February**. **RMT Tube drivers strike from noon on 17, 23 and 25 February.** The **Bayeux Tapestry** is sold out to 31 March.
+> 💡 **The Short Version:** **Lunar New Year is Saturday 6 February**, and the festival traditionally runs **15 days, to the Lantern Festival on 20 February** (see our [Chinese New Year guide](/articles/chinese-new-year-london/)). **England v France is at Twickenham on Sunday 14 February at 3.10pm**, which is also Valentine's Day ([Valentine's Day guide](/articles/valentines-day-london/)); **England v Italy** follows on **Saturday 20 February**. **Half term is 15 to 19 February** for most London state schools; our [half-term guide](/articles/february-half-term-london/) covers it. **London Fashion Week is 18 to 22 February.** **Peter Blake: Pop Art Life** opens at the National Portrait Gallery on **11 February** and **Monet: Painting Time** at Tate Modern on **25 February**. **The RMT has called Tube drivers' strikes from noon on 17, 23 and 25 February**; check TfL Go before travelling. The **Bayeux Tapestry** is sold out to 31 March.
 
 | Date | What | Cost |
 | --- | --- | --- |
@@ -51,12 +51,12 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 | Sat 13 Feb | Lunar New Year day at the National Maritime Museum, Greenwich, 10am to 4pm | Free |
 | Sun 14 Feb | Valentine's Day; England v France at Twickenham, 3.10pm; The 90s closes at Tate Britain | Ticketed |
 | Mon 15 to Fri 19 Feb | Half term for most London state schools | — |
-| Wed 17 Feb | RMT Tube strike from noon | — |
+| Wed 17 Feb | RMT Tube strike called, from noon | — |
 | Thu 18 to Mon 22 Feb | London Fashion Week | Shows invitation-only |
 | Sat 20 Feb | England v Italy at Twickenham, 4.40pm | Ticketed |
 | Sun 21 Feb | Light and Magic closes at Tate Modern | £20 |
-| Tue 23 Feb | RMT Tube strike from noon | — |
-| Thu 25 Feb | RMT Tube strike from noon; Monet: Painting Time opens at Tate Modern | £26 |
+| Tue 23 Feb | RMT Tube strike called, from noon | — |
+| Thu 25 Feb | RMT Tube strike called, from noon; Monet: Painting Time opens at Tate Modern | £26 |
 | Fri 26 to Sun 28 Feb | Motorsport Expo at ExCeL | Ticketed |
 | Sun 28 Feb | WhatsOnStage Awards at the London Palladium; Robert Ryman closes at the Barbican | Ticketed |
 
@@ -84,7 +84,7 @@ Gates open three and a half hours before an England international. Near the stat
 
 ## February half term — 15 to 19 February
 
-**Camden, Lambeth, Lewisham and Royal Greenwich all set half term for Monday 15 to Friday 19 February 2027**, and most London state schools follow the same week. The Natural History Museum warns of queues to get in during school holidays, the Harry Potter studio tour sells out school-holiday dates first, and the Wednesday is a Tube strike day. Our [February half-term guide](/articles/february-half-term-london/) has what's on for children, what to book and how to cut the cost.
+**Camden, Lambeth, Lewisham and Royal Greenwich all set half term for Monday 15 to Friday 19 February 2027**, and most London state schools follow the same week. The Natural History Museum warns of queues to get in during school holidays, the Harry Potter studio tour sells out school-holiday dates first, and the RMT has called a Tube strike for the Wednesday. Our [February half-term guide](/articles/february-half-term-london/) has what's on for children, what to book and how to cut the cost.
 
 **Imagine**, the Southbank Centre's festival for children aged 0 to 11 and their adults, runs every February half term with performances, music, stories, comedy and workshops, and much of it is free. The [Southbank Centre](https://www.southbankcentre.co.uk/whats-on/festivals-series/imagine-childrens-festival) says it returns in February 2027.
 
@@ -137,9 +137,9 @@ Gates open three and a half hours before an England international. Near the stat
 
 ## Getting around
 
-> ⚠️ **RMT Tube drivers strike for 24 hours from noon on Wednesday 17, Tuesday 23 and Thursday 25 February.** The [RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/) set the dates; each strike ends at noon the day after. The 17th falls in half term. Check TfL Go before you travel.
+> ⚠️ **The RMT has called 24-hour Tube drivers' strikes from noon on Wednesday 17, Tuesday 23 and Thursday 25 February.** The [RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/) set the dates; each strike would end at noon the day after, and the 17th falls in half term. On 15 December 2026 the union suspended its December and January strike dates after progress at talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). Check TfL Go before you travel.
 
-The dispute is with London Underground's drivers, over a four-day-week and new working arrangements; it is one of eight strike days the RMT has called, the first on 26 November. Our [getting around London guide](/articles/getting-around-london-transport-guide/) covers the alternatives, [London transport costs](/articles/london-public-transport-costs-and-fares/) has the fares and caps, and [how to use the Underground](/articles/how-to-use-the-london-underground/) covers the lines.
+The dispute is with London Underground's drivers, over a four-day week and new working arrangements. The RMT called eight strike days, the first on 26 November 2026, and suspended the December and January dates on 15 December after progress at ACAS talks. Our [getting around London guide](/articles/getting-around-london-transport-guide/) covers the alternatives, [London transport costs](/articles/london-public-transport-costs-and-fares/) has the fares and caps, and [how to use the Underground](/articles/how-to-use-the-london-underground/) covers the lines.
 
 ## Practical: February in London
 
@@ -161,4 +161,4 @@ One evening pick a day, each at a different venue.
 
 <div data-submit-event></div>
 
-*Updated 15 December 2026.*
+*Updated 19 December 2026.*

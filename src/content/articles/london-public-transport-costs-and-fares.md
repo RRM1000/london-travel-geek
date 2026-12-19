@@ -1,6 +1,6 @@
 ---
-title: "How Much Does London Public Transport Cost? 2026 Fares Guide"
-seoTitle: "London Bus and Tube Fares 2026: £3.10 Tube, £8.90 Cap"
+title: "How Much Does London Public Transport Cost? 2027 Fares Guide"
+seoTitle: "London Bus and Tube Fares 2027: Daily Caps and Singles"
 description: "A London bus costs £1.85, capped at £5.55 a day. A Zone 1 Tube single is £3.10 at peak, and Zones 1–2 cap at £8.90 a day."
 publishedAt: 2026-07-30
 updatedAt: 2026-12-17

@@ -1,6 +1,6 @@
 ---
 title: "The Best Family-Friendly Restaurants in London, Cross-Referenced Across Every Major List"
-seoTitle: "Family-Friendly Restaurants London 2026, Ranked"
+seoTitle: "Family-Friendly Restaurants London 2027, Ranked"
 description: "The restaurants London's guides and parents agree are good to take children to, with each one's children's menu, price and age limit, and which ones take bookings."
 heroImage: "../../assets/articles/best-family-restaurants-london/din-tai-fung-covent-garden.jpg"
 heroImageAlt: "Din Tai Fung's white arched shopfront on a pink-painted building in Covent Garden, with a toddler in a pink coat walking past the entrance"

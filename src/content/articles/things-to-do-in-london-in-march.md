@@ -5,8 +5,8 @@ description: "Easter falls in March in 2027, with Good Friday on 26 March and th
 heroImage: "../../assets/articles/best-galleries-london/tate-modern-bankside.jpg"
 heroImageAlt: "The brick chimney and long riverside frontage of Tate Modern under a cloudy sky, with a banner along the top reading Tate Modern, free and open to all"
 publishedAt: 2026-11-16
-updatedAt: 2026-12-09
-reviewBy: 2027-01-31
+updatedAt: 2026-12-19
+reviewBy: 2027-04-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -38,7 +38,7 @@ March 2027 has the last Six Nations weekend, St Patrick's Day in Trafalgar Squar
 | Thu 4 Mar | Free | Catharina van Hemessen: Signature Works opens at the National Gallery |
 | Sat 6 Mar | — | Wales v England, Six Nations, away |
 | Sun 7 Mar | — | Mothering Sunday; Gathering Ground closes at Tate Modern |
-| Thu 11 Mar | Tickets not yet on sale | Mary Cassatt: Radical Impressionist opens at the National Portrait Gallery |
+| Thu 11 Mar | — | Mary Cassatt: Radical Impressionist opens at the National Portrait Gallery |
 | Sat 13 Mar | Ticketed | England v Scotland at Twickenham, 4.40pm; Punk to Pop opens at the V&A |
 | Sun 14 Mar | Free | St Patrick's Festival, Trafalgar Square, 12pm to 6pm; Peggy Guggenheim in London closes at the Royal Academy and Nan Goldin at the Hayward |
 | Tue 16 Mar | Free | Matt Copson opens at Serpentine North |
@@ -90,10 +90,10 @@ The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes
 ### Opening in March
 
 - **Catharina van Hemessen: Signature Works**, National Gallery, **4 March to 30 May**. The first UK exhibition of the Antwerp painter, the only 16th-century Flemish woman painter known to have signed her pictures: small portraits in Room 1, free. [National Gallery](https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen).
-- **Mary Cassatt: Radical Impressionist**, National Portrait Gallery, **11 March to 13 June**. The first UK retrospective of the American painter, whose work the gallery calls central to Impressionism. Tickets are not yet on sale on the [National Portrait Gallery's listings](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition).
-- **Punk to Pop**, V&A South Kensington, **from 13 March**. Music and fashion from 1972 to 1985, made by a generation of artists working in punk's do-it-yourself spirit. Tickets are listed as available soon on the [V&A's page](https://www.vam.ac.uk/exhibitions/punk-to-pop).
+- **Mary Cassatt: Radical Impressionist**, National Portrait Gallery, **11 March to 13 June**. The first UK retrospective of the American painter, whose work the gallery calls central to Impressionism. Details are on the [National Portrait Gallery's listings](https://www.npg.org.uk/whatson/events-calendar/?what=exhibition).
+- **Punk to Pop**, V&A South Kensington, **from 13 March**. Music and fashion from 1972 to 1985, made by a generation of artists working in punk's do-it-yourself spirit. Tickets go on sale on the [V&A's page](https://www.vam.ac.uk/exhibitions/punk-to-pop); V&A Members have preview days on 11 and 12 March.
 - **Matt Copson**, Serpentine North, **16 March to 22 August**, free. [Serpentine](https://www.serpentinegalleries.org/whats-on/matt-copson/).
-- **German Expressionism: Modern Painting 1900–1918**, National Gallery, Sainsbury Wing, **18 March to 1 August**. Fifty works from the years before the First World War scattered the movement's artists. Members go free; the [National Gallery](https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918) has not yet put a price on it.
+- **German Expressionism: Modern Painting 1900–1918**, National Gallery, Sainsbury Wing, **18 March to 1 August**. More than fifty works from the years before the First World War scattered the movement's artists. Members go free; tickets are on the [National Gallery's page](https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918).
 - **Sonia Boyce**, Tate Britain, **26 March to 22 August**. Tate's first survey of her forty-year career: installation, photography, collage, film and the early pastel drawings. £18, concessions £17, on [Tate's page](https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce).
 
 ### Closing in March
@@ -141,4 +141,4 @@ One evening pick a day, each at a different venue.
 
 <div data-submit-event></div>
 
-*Updated 16 November 2026.*
+*Updated 19 December 2026.*

@@ -1,6 +1,6 @@
 ---
 title: "The Best Barbecue in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Barbecue London 2026: Ranked Across Major Lists"
+seoTitle: "Best Barbecue London 2027: Ranked Across Major Lists"
 description: "Fifteen independent sources and no judged award: what each London smokehouse cooks, and when they are shut."
 heroImage: "../../assets/articles/best-barbecue-london/smokestak-hero.jpg"
 heroImageAlt: "A tray of sliced beef brisket with a black bark and a pink smoke ring, glazed pork ribs and pulled pork, with pickles and a pot of sauce on a wooden table"

@@ -1,10 +1,10 @@
 ---
 title: "London Deals: Food, Drink, Theatre, Days Out, Gyms and Spas"
-seoTitle: "London Deals 2026: Food, Theatre, Gyms & Days Out"
+seoTitle: "London Deals 2027: Food, Theatre, Gyms & Days Out"
 description: "Every kind of London deal in one place: restaurant and happy hour offers, cheap theatre seats, 2-for-1 attraction entry with a train ticket, gym, spa and cinema deals, and student discounts, with the offers ending soonest at the top."
 publishedAt: 2026-11-24
 updatedAt: 2026-11-24
-reviewBy: 2026-12-08
+reviewBy: 2027-01-15
 sites: [london]
 canonicalSite: london
 category: "Plan your trip"

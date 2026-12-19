@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Notting Hill and Bayswater: Portobello, Queensway and the Park Edge"
-seoTitle: "Where to Stay in Notting Hill & Bayswater: Hotels 2026"
+seoTitle: "Where to Stay in Notting Hill & Bayswater: Hotels 2027"
 description: "Notting Hill and Bayswater hotels from £97 studios on Prince's Square to Six Senses in the old Whiteleys, sorted by the five pockets of the area, with the Carnival weekend explained."
 heroImage: "../../assets/articles/where-to-stay-notting-hill/royal-lancaster-italian-gardens.jpg"
 heroImageAlt: "The white tower of the Royal Lancaster rising above the trees behind a stone alcove seat in the Italian Gardens, under a blue sky, with people walking in front"

@@ -1,10 +1,10 @@
 ---
 title: "Churchill War Rooms: Tickets, Prices and What to See"
-seoTitle: "Churchill War Rooms 2026: Tickets, Map Room & Guide"
+seoTitle: "Churchill War Rooms 2027: Tickets, Map Room & Guide"
 description: "Churchill War Rooms ticket prices and booking, the Cabinet Room and Map Room explained, and why the audio guide already included with your ticket makes a paid 'audio tour' pointless."
 publishedAt: 2026-09-20
 updatedAt: 2026-12-07
-reviewBy: 2027-01-11
+reviewBy: 2027-03-15
 sites:
   - london
 canonicalSite: london

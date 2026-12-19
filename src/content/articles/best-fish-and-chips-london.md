@@ -1,6 +1,6 @@
 ---
 title: "The Best Fish and Chips in London, Cross-Referenced Across Every Major Guide and Award of the Year"
-seoTitle: "Best Fish and Chips in London 2026: The Top Chippies"
+seoTitle: "Best Fish and Chips in London 2027: The Top Chippies"
 description: "The best fish and chips in London: Poppies and The Golden Hind, beef dripping at The Fryer's Delight, matzo meal at Nautilus, with prices, what to order and where to book."
 publishedAt: 2026-08-26
 updatedAt: 2026-12-17

@@ -1,6 +1,6 @@
 ---
 title: "London on a Budget: What a Day Actually Costs"
-seoTitle: "London on a Budget 2026: What a Day Really Costs"
+seoTitle: "London on a Budget 2027: What a Day Really Costs"
 description: "A careful day in London costs about £32 and a comfortable one about £150. What you actually pay for a bed, a meal and a day's travel — and every route to paying less for each."
 heroImage: "../../assets/articles/london-on-a-budget/london-on-a-budget.jpg"
 heroImageAlt: "A red Routemaster bus on Cockspur Street in central London"
@@ -10,6 +10,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-06-27
 updatedAt: 2026-09-25
+reviewBy: 2027-03-15
 sites: [london]
 canonicalSite: london
 category: "Plan your trip"

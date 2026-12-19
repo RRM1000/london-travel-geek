@@ -1,6 +1,6 @@
 ---
 title: "The Best Caribbean Restaurants in London, Cross-Referenced Across Every Major List"
-seoTitle: "Best Caribbean Restaurants in London 2026, Ranked"
+seoTitle: "Best Caribbean Restaurants in London 2027, Ranked"
 description: "Thirteen independent sources across 82 venues. Trinidadian, Jamaican, Guyanese and where each one is."
 heroImage: "../../assets/articles/best-caribbean-restaurants-london/fish-wings-tings-hero.jpg"
 heroImageAlt: "The yellow and green shopfront of Fish, Wings & Tings in Brixton Village, with two chefs working in the open kitchen behind the window and a chalkboard listing jerk chicken, rotis and cod fish fritters"

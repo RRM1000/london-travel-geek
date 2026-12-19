@@ -1,6 +1,6 @@
 ---
 title: "Disney in London: The Shows, Shops and Experiences a Disney and Pixar Fan Can Actually Do"
-seoTitle: "Disney in London 2026: Shows, Shops and Experiences"
+seoTitle: "Disney in London 2027: Shows, Shops and Experiences"
 description: "The Lion King from £38, or £29.50 on a Monday. Secret Cinema's Pirates of the Caribbean, Mundo Pixar at Wembley, Disney On Ice, two Disney Stores and the Greenwich college where Jack Sparrow was filmed."
 publishedAt: 2026-11-19
 updatedAt: 2026-12-04

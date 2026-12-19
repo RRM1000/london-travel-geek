@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Kensington, Earl's Court and Olympia"
-seoTitle: "Where to Stay in Kensington & Earl's Court 2026"
+seoTitle: "Where to Stay in Kensington & Earl's Court 2027"
 description: "Kensington, Earl's Court and Olympia hotels, from hostel beds and £119 doubles in Earl's Court to The Milestone opposite Kensington Palace, sorted by sub-area, with the nearest station, the price and the one thing that decides each."
 heroImage: "../../assets/articles/where-to-stay-kensington/milestone-hotel-kensington-court.jpg"
 heroImageAlt: "The Milestone Hotel's red-brick Victorian frontage on the corner of Kensington Court, with ornate gables, iron balconies, clipped topiary along the railings and a Union flag over the entrance"

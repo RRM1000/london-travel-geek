@@ -1,6 +1,6 @@
 ---
 title: "The Best Immersive Experiences in London: What's Actually Still Open"
-seoTitle: "Best Immersive Experiences London 2026: Still Open"
+seoTitle: "Best Immersive Experiences London 2027: Still Open"
 description: "Immersive shows close constantly. What is open, what opens next and what has shut, with prices and dates from the operators."
 publishedAt: 2026-07-02
 updatedAt: 2026-11-21

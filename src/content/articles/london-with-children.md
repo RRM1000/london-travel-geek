@@ -1,6 +1,6 @@
 ---
 title: "London With Children: Free Museums, Zoos, Days Out and Toy Shops"
-seoTitle: "London With Kids 2026: Free Museums, Zoos & Toy Shops"
+seoTitle: "London With Kids 2027: Free Museums, Zoos & Toy Shops"
 description: "The free museum built entirely around children, a zoo scaled for under-tens, an indoor rollercoaster in Camden, eight free city farms and the toy shops worth the trip."
 heroImage: "../../assets/articles/london-with-children/granary-square-fountains.jpg"
 heroImageAlt: "Children running through the ground fountains at Granary Square in King's Cross on a summer afternoon"

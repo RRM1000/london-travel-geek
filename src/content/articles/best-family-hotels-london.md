@@ -1,6 +1,6 @@
 ---
 title: "The Best Family-Friendly Hotels in London, From Bunk-Bed Rooms to Mayfair Suites"
-seoTitle: "Family Hotels London 2026: Family-Friendly Rooms for 4"
+seoTitle: "Family Hotels London 2027: Family-Friendly Rooms for 4"
 description: "The family hotels in London that parents and family-travel writers agree on, with the room that sleeps two adults and two children: from £243 with bunk beds in Earl's Court to Mayfair suites, plus which have a pool, a kitchen or free children's breakfast."
 heroImage: "../../assets/articles/best-family-hotels-london/family-reading-in-bed.jpg"
 heroImageAlt: "A father reading a red picture book to two young children on a double bed, seen through an open bedroom door"

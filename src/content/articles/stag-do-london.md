@@ -1,10 +1,10 @@
 ---
-title: "Stag Do in London (2026): Activities, Prices, Where to Stay and How to Plan It"
-seoTitle: "Stag Do London 2026: Real Prices, Rules & Where to Stay"
+title: "Stag Do in London (2027): Activities, Prices, Where to Stay and How to Plan It"
+seoTitle: "Stag Do London 2027: Real Prices, Rules & Where to Stay"
 description: "Cirque le Soir turns away all-male groups, Swift refuses stag parties outright and Bodean's has closed. Prices, group limits and door policies for activities, bars and where to stay."
 publishedAt: 2026-07-05
 updatedAt: 2026-11-15
-reviewBy: 2026-12-26
+reviewBy: 2027-03-01
 sites:
   - london
 canonicalSite: london
@@ -50,6 +50,8 @@ Group-size rules and the cost of the evening once the bar is counted decide a st
 > - **Group size:** **Flight Club** will not take a booking of fewer than six after 4pm from Wednesday to Saturday.
 
 ## What it costs, at a glance
+
+*Prices as listed on each operator's booking page in November 2026.*
 
 Prices are per person for a group of twelve, from each operator's own booking page.
 

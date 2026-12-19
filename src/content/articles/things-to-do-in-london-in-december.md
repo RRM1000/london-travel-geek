@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Busy_Covent_Garden_wit
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-10-17
-updatedAt: 2026-12-15
-reviewBy: 2026-12-22
+updatedAt: 2026-12-19
+reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -24,7 +24,7 @@ faq:
   - q: "When is the Trafalgar Square Christmas tree lit in 2026?"
     a: "Thursday 3 December. Carol groups sing beneath it on most evenings until Christmas, with no ticket."
   - q: "Are the Tube, buses and trains running on Christmas Day and Boxing Day in London?"
-    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 Great Western Railway trains cannot use London Paddington from 27 December until Monday 4 January. Tube drivers also strike for 24 hours from noon on Thursday 17 and Saturday 19 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
+    a: "TfL runs no service on most of its network on Christmas Day, and its plan for 24 December to 3 January is at tfl.gov.uk/christmas-travel. National Rail runs almost nothing in England on Christmas Day or Boxing Day, and in 2026 Great Western Railway trains cannot use London Paddington from 27 December until Monday 4 January. The RMT suspended its December and January Tube strike dates on 15 December. Black cabs add £4 to every fare from 8pm on 24 December to 6am on 27 December."
   - q: "What is closed in London on Christmas Day 2026?"
     a: "The British Museum, Natural History Museum, Science Museum, V&A and Wallace Collection are all closed on 24, 25 and 26 December, and the National Gallery is also closed on 1 January. Hyde Park Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Somerset House and Hampton Court Palace shut on Christmas Day only. St Paul's holds a Choral Eucharist at 11am and a Festal Evensong at 3pm, both free, and six Vue cinemas, including Vue West End in Leicester Square, open from 2pm to 10pm."
   - q: "Which Premier League games are in London on Boxing Day 2026?"
@@ -37,14 +37,10 @@ faq:
 
 The Trafalgar Square tree is lit on the 3rd, and the pantos, Nutcrackers and carols fill the run to Christmas Eve. Christmas Day closes most of the city, and the football and the darts carry the days to New Year's Eve. The sun sets before 4pm all month.
 
-> 💡 **The Short Version:** **The Trafalgar Square tree is lit**, with carols beneath it most evenings, and the Royal Ballet's **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace from **11 December**, and Tube drivers strike from noon on **17 and 19 December**. **Christmas Day has no TfL service**, **Great Western trains cannot use London Paddington from 27 December to 3 January**, and the Elizabeth line and Heathrow Express to Heathrow are back on New Year's Eve, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the final batch of **New Year's Eve fireworks** tickets is on sale.
+> 💡 **The Short Version:** **The Trafalgar Square tree is lit**, with carols beneath it most evenings, and the Royal Ballet's sold-out **Nutcracker** runs to 13 January. **Carols at the Royal Albert Hall run 19 to 24 December**, and **St Paul's carol services are free but need a ticket from its ballot**. The **PDC World Darts** runs at Alexandra Palace to **3 January**. **Christmas Day has no TfL service**, **Great Western trains cannot use London Paddington from 27 December to 3 January**, and the Elizabeth line and Heathrow Express to Heathrow are back on New Year's Eve, and the British Museum, Natural History Museum, Science Museum and V&A close **24 to 26 December**. **Boxing Day football** is Fulham v Brighton and Spurs v Bournemouth at 3pm. The **Bayeux Tapestry** is sold out to 31 March 2027, and the final batch of **New Year's Eve fireworks** tickets is on sale.
 
 | Date | What | Cost |
 | --- | --- | --- |
-| Wed 9 Dec | Alexandra Palace Festive Skate opens | Ticketed {until=2026-12-09} |
-| Thu 10 Dec | Carols by Candlelight at the Tower; A Celebration of Christmas at St Paul's | £30; paid {until=2026-12-10} |
-| Fri 11 Dec | PDC World Darts begins at Alexandra Palace | Ticketed {until=2026-12-11} |
-| Thu 17 Dec | RMT Tube strike from noon, and again from noon on Sat 19 Dec | — {until=2026-12-20} |
 | Sat 19 Dec | Carols at the Royal Albert Hall begin; Christmas with the Choir of Westminster Abbey, 7pm | Ticketed {until=2026-12-19} |
 | Mon 21 Dec | Shortest day: sunrise 8.01am, sunset 3.55pm | — {until=2026-12-21} |
 | Thu 24 Dec | Last Carols at the Royal Albert Hall; Midnight Eucharist at St Paul's, 11pm | Ticketed; free {until=2026-12-24} |
@@ -72,21 +68,21 @@ For the church services and which of them are ticketed, see our [carol services 
 
 ### Carols at the Royal Albert Hall — 19 to 24 December
 
-**The Hall runs 15 carol performances over six days.** Saturday 19th and Sunday 20th have 3pm and 7.30pm concerts, Monday 21st to Wednesday 23rd add an 11am one, and Thursday 24th has 11am and 3pm. A relaxed Friendship Matinee is at 11am on Sunday 20th. The audience sings. Tickets are on the [Hall's carols page](https://www.royalalberthall.com/tickets/events/2026/carols-at-the-royal-albert-hall). Before the carols, Jamie Cullum plays the Hall on the 10th and 11th.
+**The Hall runs 15 carol performances over six days.** Saturday 19th and Sunday 20th have 3pm and 7.30pm concerts, Monday 21st to Wednesday 23rd add an 11am one, and Thursday 24th has 11am and 3pm. A relaxed Friendship Matinee is at 11am on Sunday 20th. The audience sings. Tickets are on the [Hall's carols page](https://www.royalalberthall.com/tickets/events/2026/carols-at-the-royal-albert-hall).
 
 ### St Paul's Cathedral
 
-**Most services are free and need no ticket; the carol services that fill are balloted.** The ticketed event is A Celebration of Christmas on Thursday 10th (6.30pm to 8pm; nave seats **£30**). **Family Carols on Saturday 19th (11am) and the 4pm Christmas Carol Services on Wednesday 23rd and Thursday 24th are free but need a ticket, allocated by ballot** (details on the page below), and any tickets not claimed are released to the public.
+**Most services are free and need no ticket; the carol services that fill are balloted.** **Family Carols on Saturday 19th (11am) and the 4pm Christmas Carol Services on Wednesday 23rd and Thursday 24th are free but need a ticket, allocated by ballot** (details on the page below), and any tickets not claimed are released to the public.
 
-Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5pm), the Blessing of the Crib with the lighting of the Christmas trees on Sunday 20th (3pm), the **Midnight Eucharist** on Thursday 24th (11pm), and on Christmas Day the Choral Eucharist at 11am and Festal Evensong at 3pm. Doors open an hour before, queues form outside, seating is unreserved, there is no cloakroom and bags over 450 x 300 x 250mm are not allowed. Details are on [St Paul's Christmas page](https://www.stpauls.co.uk/christmas).
+Everything else is unticketed: the Blessing of the Crib with the lighting of the Christmas trees on Sunday 20th (3pm), the **Midnight Eucharist** on Thursday 24th (11pm), and on Christmas Day the Choral Eucharist at 11am and Festal Evensong at 3pm. Doors open an hour before, queues form outside, seating is unreserved, there is no cloakroom and bags over 450 x 300 x 250mm are not allowed. Details are on [St Paul's Christmas page](https://www.stpauls.co.uk/christmas).
 
 ### Westminster Abbey
 
-**Free tickets for the Abbey's Advent and Christmas services were released on Monday 16 and Wednesday 18 November**, and the services' page shows what is left. The choir's ticketed concert, **Christmas with the Choir of Westminster Abbey**, is on Saturday 19 December at 7pm, with doors at 6.15pm: £51 in the front nave down to £16 for an unreserved Quire seat with no view, plus a booking fee. The Abbey's services and times are on its [Advent and Christmas page](https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/); our [Westminster Abbey guide](/articles/westminster-abbey-guide/) covers a daytime visit.
+**Free tickets for the Abbey's Advent and Christmas services were released on Monday 16 and Wednesday 18 November**, and the services' page shows what is left. The choir's ticketed concert, **Christmas with the Choir of Westminster Abbey**, is on Saturday 19 December at 7pm, with doors at 6.15pm: £51 in the front nave down to £16 for an unreserved Quire seat with no view, plus a booking fee. {until=2026-12-19} The Abbey's services and times are on its [Advent and Christmas page](https://www.westminster-abbey.org/worship-and-music/services-and-times/advent-and-christmas/); our [Westminster Abbey guide](/articles/westminster-abbey-guide/) covers a daytime visit.
 
 ### The Tower of London
 
-**Carols by Candlelight is on Thursday 10 December, 7pm to 8pm, in the Chapel Royal of St Peter ad Vincula**, sung by the choir of the Chapels Royal; tickets are £30 and you arrive at the West Gate from 6.30pm. **Christmas at the Tower**, a trail of Victorian Christmas scenes, runs from 27 November to 3 January and is included in admission. See the [Tower of London guide](/articles/tower-of-london-guide/).
+**Christmas at the Tower**, a trail of Victorian Christmas scenes, runs from 27 November to 3 January and is included in admission. See the [Tower of London guide](/articles/tower-of-london-guide/).
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="things-to-do-in-london-in-december-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -94,7 +90,7 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 
 ### Winter Wonderland — every day except Christmas Day
 
-**Hyde Park Winter Wonderland runs to 3 January 2027 and is open every day except 25 December**, with the final day a Family Fun Day. Entry needs a timed ticket, and the gates open at 11am on 3 and 4 December, 7 to 11 December, 14 to 18 December and 28 December to 1 January (12pm on 2 December and 2pm on 1 December, 10am otherwise). It closes at 10pm, including on New Year's Eve. The [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/) has the gates and prices.
+**Hyde Park Winter Wonderland runs to 3 January 2027 and is open every day except 25 December**, with the final day a Family Fun Day. Entry needs a timed ticket, and the gates open at 10am, or 11am from 28 December to 1 January. It closes at 10pm, including on New Year's Eve. The [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/) has the gates and prices.
 
 ### Light trails
 
@@ -108,7 +104,7 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 
 ### Ice rinks
 
-**Somerset House stays open longest, to 10 January**, and **Hampton Court's rink runs to 3 January with sessions from 10am to 8pm.** Both close on Christmas Day, as does the rink at Winter Wonderland. **Alexandra Palace's Festive Skate opens on 9 December and runs to 4 January**, indoors, for ages 3 and over; adults supervising children need a spectator ticket. Every rink, price and children's rule is in our [ice skating guide](/articles/ice-skating-london/).
+**Somerset House stays open longest, to 10 January**, and **Hampton Court's rink runs to 3 January with sessions from 10am to 8pm.** Both close on Christmas Day, as does the rink at Winter Wonderland. **Alexandra Palace's Festive Skate runs to 4 January**, indoors, for ages 3 and over; adults supervising children need a spectator ticket. Every rink, price and children's rule is in our [ice skating guide](/articles/ice-skating-london/).
 
 ### Markets
 
@@ -122,11 +118,7 @@ Everything else is unticketed: Britten's Ceremony of Carols on Saturday 12th (5p
 
 ### Nutcrackers
 
-**The Royal Ballet's Nutcracker opens at the Royal Opera House on Thursday 3 December and runs to 13 January 2027**, with tickets from £36 to £238. Peter Wright's production lasts about 2 hours 10 minutes, is for ages 5 and over, and uses flashing lights and dry ice. **English National Ballet's Nutcracker is at the London Coliseum from 17 December to 10 January**, from £27.25 including fees, with 25% off for under-16s.
-
-### Candlelight at The Fan Museum, Greenwich — to 18 December
-
-The [Fan Museum](https://www.thefanmuseum.org.uk/events/museum-by-candlelight), at 12 Crooms Hill, opens from **4.30pm to 7pm** on its candlelit evenings up to **18 December**, with its exhibition spaces lit almost entirely by candles and classical festive music playing. A mulled wine, cider or juice in the Orangery comes with the ticket. Tickets are **£10**, must be [booked in advance](https://online1.venpos.net/VenposJourneyUI/?locationId=626&id=d0153577-78a7-4e9c-a69a-1b29c2ab159c), and are not sold on the door. Cutty Sark DLR is five minutes' walk, and the rest of the day is in our [Greenwich guide](/articles/greenwich-area-guide/).
+**The Royal Ballet's Nutcracker runs at the Royal Opera House to 13 January 2027** and is sold out, so the only seats are returns. Peter Wright's production lasts about 2 hours 10 minutes, is for ages 5 and over, and uses flashing lights and dry ice. **English National Ballet's Nutcracker is at the London Coliseum to 10 January**, from £27.25 including fees, with 25% off for under-16s.
 
 ### The Barbican Conservatory
 
@@ -136,7 +128,7 @@ The Conservatory is open to visitors on listed dates from 13 November to 3 Janua
 
 **Christmas films on a roof**: JOIA at Battersea Power Station shows one every night to 24 December after dinner, and Kitchen at Holmes in Marylebone runs Thursday to Sunday to 20 December with a cheese fondue, in two-person huts. Both are from £75 a head; the dates are in our [outdoor cinema guide](/articles/outdoor-cinema-london/).
 
-**Matthew Bourne's Cinderella**, set in the Blitz, is at Sadler's Wells to 17 January. **Cirque Alice**, an acrobatic Alice in Wonderland, is at the Royal Festival Hall from 12 December to 3 January. **Christmas Carol Goes Wrong** opens at Wyndham's Theatre on 18 December. **Dune: Part Three** is in IMAX 70mm at the Science Museum until 3 February 2027, with tickets at [£18 to £23](https://www.sciencemuseum.org.uk/see-and-do/dune-part-three); the film is in UK cinemas from 18 December. Our [Christmas shows guide](/articles/christmas-shows-london/) lists the rest with prices, running times and age guidance, and the [London theatre guide](/articles/london-theatre-guide/) covers everything that isn't Christmas.
+**Matthew Bourne's Cinderella**, set in the Blitz, is at Sadler's Wells to 17 January. **Cirque Alice**, an acrobatic Alice in Wonderland, is at the Royal Festival Hall from 12 December to 3 January. **Christmas Carol Goes Wrong** is at Wyndham's Theatre from 18 December. **Dune: Part Three** is in IMAX 70mm at the Science Museum until 3 February 2027, with tickets at [£18 to £23](https://www.sciencemuseum.org.uk/see-and-do/dune-part-three); the film is in UK cinemas from 18 December. Our [Christmas shows guide](/articles/christmas-shows-london/) lists the rest with prices, running times and age guidance, and the [London theatre guide](/articles/london-theatre-guide/) covers everything that isn't Christmas.
 
 <div data-stay-strip></div>
 
@@ -169,8 +161,6 @@ Six London clubs are in the Premier League in 2026-27: Arsenal, Brentford, Chels
 
 | Date | London home games |
 | --- | --- |
-| Sat 12 Dec, 3pm | Fulham v Brentford {until=2026-12-12} |
-| Sun 13 Dec | Arsenal v Bournemouth, 2pm; Crystal Palace v Man Utd, 7pm {until=2026-12-13} |
 | Sat 19 Dec, 12.30pm | Brentford v Newcastle {until=2026-12-19} |
 | Sun 20 Dec, 4.30pm | Arsenal v Man Utd {until=2026-12-20} |
 | Mon 21 Dec, 8pm | Chelsea v Aston Villa {until=2026-12-21} |
@@ -229,7 +219,7 @@ Winter Wonderland, Chelsea Winter Village, Christmas at Kew and the rinks at Som
 
 **Daylight.** Sunset is **3.57pm on 1 December**, about **3.53pm from the 10th to the 15th**, **3.55pm on 21 December** and **4.02pm on the 31st**. Sunrise moves from 7.41am to 8.04am. **The shortest day is 21 December: sunrise at 8.01am, sunset at 3.55pm, 7 hours 54 minutes of daylight.**
 
-**Tube strikes.** RMT drivers strike for 24 hours from noon on **Thursday 17 December and Saturday 19 December 2026**, and on **Monday 4 January and Wednesday 6 January 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). ACAS talks ended without a deal and the RMT says the strikes go ahead. [TfL](https://tfl.gov.uk/status-updates/strikes) expects most lines to run with some disruption and asks you to finish Tube journeys by 9pm on both days; there is no Night Tube on the Saturday night, and the Elizabeth line, Overground, DLR and buses run as normal. Saturday 19 December is the last Saturday before Christmas Day, and the day of the Albert Hall's first carol concerts and the Abbey's choir concert. Check TfL Go before you travel; the February dates are in our [getting around London guide](/articles/getting-around-london-transport-guide/).
+**Tube strikes.** The RMT called Tube driver strikes for 17 and 19 December 2026 and 4 and 6 January 2027, then suspended all four on 15 December after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). The union still has a mandate for further action, so check TfL Go before you travel; the February dates are in our [February guide](/articles/things-to-do-in-london-in-february/).
 
 **Working out which month suits you best?** [Best time to visit London](/articles/best-time-to-visit-london/) compares December against the rest of the year, and [November's guide](/articles/things-to-do-in-london-in-november/) covers the month before. With children, see [London with children](/articles/london-with-children/).
 
