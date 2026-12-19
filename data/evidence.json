@@ -48233,8 +48233,8 @@
       "cheap-eats",
       "pies"
     ],
-    "sourceCount": 22,
-    "tierSpread": "B7 C9 D6",
+    "sourceCount": 23,
+    "tierSpread": "B7 C9 D7",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -48251,8 +48251,8 @@
         "hasAward": false
       },
       "pies": {
-        "sourceCount": 20,
-        "tierSpread": "B7 C7 D6",
+        "sourceCount": 21,
+        "tierSpread": "B7 C7 D7",
         "tierCount": 3,
         "hasAward": false
       }
@@ -48372,6 +48372,12 @@
         "tier": "D",
         "source": "Jack's Dining Room (TikTok)",
         "url": "https://www.tiktok.com/@jacksdiningroom/video/7484009587209948462"
+      },
+      {
+        "tier": "D",
+        "source": "Street Food Analysis (YouTube)",
+        "url": "https://www.youtube.com/@streetfoodanalysis",
+        "quote": "#8 of 10 British food spots of 2026: London's oldest surviving pie and mash shop, watched the pies being made in the basement"
       }
     ]
   },
@@ -223353,13 +223359,13 @@
       "markets"
     ],
     "sourceCount": 6,
-    "tierSpread": "A1 B2 C3",
+    "tierSpread": "A1 B3 C2",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "markets": {
         "sourceCount": 6,
-        "tierSpread": "A1 B2 C3",
+        "tierSpread": "A1 B3 C2",
         "tierCount": 3,
         "hasAward": true
       }
@@ -223377,6 +223383,11 @@
       },
       {
         "tier": "B",
+        "source": "Southwark News",
+        "url": "https://southwarknews.co.uk/area/bermondsey/tower-bridges-new-food-hall-is-open-with-thirteen-new-food-stalls-to-try/"
+      },
+      {
+        "tier": "B",
         "source": "LondonWorld",
         "url": "https://www.londonworld.com/arts-and-culture/blend-family-unveils-food-partner-line-up-ahead-of-tower-bridge-collective-launch-5320729"
       },
@@ -223384,11 +223395,6 @@
         "tier": "C",
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/2025101014553/Gastroblog/Latest-news/tower-bridge-collective-food-hall-london-guide"
-      },
-      {
-        "tier": "C",
-        "source": "southwarknews.co.uk",
-        "url": "https://southwarknews.co.uk/area/bermondsey/tower-bridges-new-food-hall-is-open-with-thirteen-new-food-stalls-to-try/"
       },
       {
         "tier": "C",
@@ -241542,6 +241548,38 @@
         "tier": "D",
         "source": "Gary Eats (YouTube)",
         "url": "https://www.youtube.com/@GaryEats"
+      }
+    ]
+  },
+  "pieden": {
+    "name": "The Pie Den",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Southwark News",
+        "url": "https://southwarknews.co.uk/area/bermondsey/pie-and-mash-has-made-its-comeback-in-bermondsey-but-can-it-compete/",
+        "quote": "Fridays and Saturdays, 10.15am-5pm, Blue Market Square; pie, mash and liquor £7.50"
+      },
+      {
+        "tier": "D",
+        "source": "Street Food Analysis (YouTube)",
+        "url": "https://www.youtube.com/@streetfoodanalysis",
+        "quote": "#4 of 10 British food spots of 2026: a pie and mash stall owned by Den"
       }
     ]
   },

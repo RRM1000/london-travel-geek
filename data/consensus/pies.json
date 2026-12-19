@@ -722,6 +722,32 @@
         "M. Manze"
       ],
       "quotes": {}
+    },
+    {
+      "name": "Street Food Analysis (YouTube) - Top 10 British food spots in 2026",
+      "url": "https://www.youtube.com/@streetfoodanalysis",
+      "tier": "D",
+      "note": "Robbie Thompson's year-end countdown, published 12 Dec 2026: https://www.youtube.com/shorts/2c8REud0Wy8 . Two London pie and mash places in the top 10.",
+      "names": [
+        "M. Manze",
+        "The Pie Den"
+      ],
+      "quotes": {
+        "M. Manze": "#8 of 10 British food spots of 2026: London's oldest surviving pie and mash shop, watched the pies being made in the basement",
+        "The Pie Den": "#4 of 10 British food spots of 2026: a pie and mash stall owned by Den"
+      }
+    },
+    {
+      "name": "Southwark News - Pie and mash has made its comeback in Bermondsey",
+      "url": "https://southwarknews.co.uk/area/bermondsey/pie-and-mash-has-made-its-comeback-in-bermondsey-but-can-it-compete/",
+      "tier": "B",
+      "note": "Jan 2025 profile of Dennis Newman's stall at The Blue; a Dec 2026 follow-up (paywalled) calls it one of the borough's biggest success stories of 2026.",
+      "names": [
+        "The Pie Den"
+      ],
+      "quotes": {
+        "The Pie Den": "Fridays and Saturdays, 10.15am-5pm, Blue Market Square; pie, mash and liquor £7.50"
+      }
     }
   ],
   "declined": [

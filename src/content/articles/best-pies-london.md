@@ -18,7 +18,7 @@ tags: [food, british, pubs]
 draft: false
 faq:
   - q: "Where is the best pie and mash in London?"
-    a: "M. Manze on Tower Bridge Road in Bermondsey is named by 20 of the 34 sources read for this page, more than any other place. Goddards at Greenwich is named by 13 and Maureen's at Chrisp Street Market in Poplar, The Infatuation's number one, by 11."
+    a: "M. Manze on Tower Bridge Road in Bermondsey is named by 21 of the 36 sources read for this page, more than any other place. Goddards at Greenwich is named by 13 and Maureen's at Chrisp Street Market in Poplar, The Infatuation's number one, by 11."
   - q: "What is liquor in pie and mash?"
     a: "A green parsley sauce, not a drink. It was traditionally made with the water the eels were stewed in, and it is ladled over the pie and mash. The shops put chilli vinegar on the tables to shake over it."
   - q: "How much does pie and mash cost in London?"
@@ -40,7 +40,7 @@ faq:
 London has two pie traditions. The pie and mash shops of the East End and south London serve a minced beef pie with mashed potato and green parsley liquor at marble tables, for well under £10. Pubs and restaurants serve steak, chicken, game and fish pies under suet or puff pastry, often for two. The places below are ordered by how many independent guides, critics, judges and food creators name them for their pie.
 
 > 🥧 **The short version.**
-> - **The most named pie and mash shop:** **[M. Manze](#m-manze)** on Tower Bridge Road, 20 of 34 sources. Trading since 1902 in a Grade II listed shop, 15 minutes' walk south of Tower Bridge.
+> - **The most named pie and mash shop:** **[M. Manze](#m-manze)** on Tower Bridge Road, 21 of 36 sources. Trading since 1902 in a Grade II listed shop, 15 minutes' walk south of Tower Bridge.
 > - **The easiest for a visitor:** **[Goddards at Greenwich](#goddards-at-greenwich)**, 13 sources. Open every day until 7.30pm (8pm at weekends), next to the Cutty Sark.
 > - **The East End original:** **[Maureen's](#maureens-pie-and-mash)** in Chrisp Street Market, Poplar, 11 sources and The Infatuation's number one.
 > - **A pie in a pub or restaurant:** **[Holborn Dining Room](#holborn-dining-room)**, 8 sources, or **[The Windmill Mayfair](#the-windmill-mayfair)**, 7, which has seven suet pies on the menu.
@@ -49,14 +49,14 @@ London has two pie traditions. The pie and mash shops of the East End and south 
 > - **Don't want to plan it?** An [East End food tour](#on-a-food-tour) takes you round a walk of tastings with a guide, and one of them adds a pie.
 
 > 📊 **The evidence behind this guide.**
-> Nothing here is ranked on one visit. This pass reads **34 sources carrying 262 citations** across **95 named places**: the British Pie Awards from 2024 to 2026 (London entrants only), The Good Food Guide's pie picks, Time Out, The Infatuation, the Evening Standard, SquareMeal, Londonist, Hot Dinners and other food writers, twelve YouTube channels and four TikTok creators. **42 are named by two or more independent sources; 14 carry a British Pie Award or a Good Food Guide pick.** Prices and hours below are from each place's own menu or page in December 2026.
+> Nothing here is ranked on one visit. This pass reads **36 sources carrying 265 citations** across **96 named places**: the British Pie Awards from 2024 to 2026 (London entrants only), The Good Food Guide's pie picks, Time Out, The Infatuation, the Evening Standard, SquareMeal, Londonist, Hot Dinners and other food writers, thirteen YouTube channels and four TikTok creators. **43 are named by two or more independent sources; 14 carry a British Pie Award or a Good Food Guide pick.** Prices and hours below are from each place's own menu or page in December 2026.
 > *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 **Booking.** Pie and mash shops take no bookings: you queue at the counter, order, and carry your plate to a table. Pub pies at the Windmill, the Guinea Grill bar and the Audley are walk-in too. Holborn Dining Room, Quo Vadis, the Marksman, Bob Bob Ricard and the fish restaurants are places to book, and the sharing pies at the Camberwell Arms, Bistro Freddie and St John are best ordered with a table for two.
 
 | Place | Area | Price | Sources naming it | Pie |
 |---|---|---|---|---|
-| [M. Manze](#m-manze) | Bermondsey, Peckham | £ | 20 | Minced beef, mash and liquor |
+| [M. Manze](#m-manze) | Bermondsey, Peckham | £ | 21 | Minced beef, mash and liquor |
 | [Goddards at Greenwich](#goddards-at-greenwich) | Greenwich | £ | 13 | Minced beef, steak, chicken, vegan |
 | [Maureen's](#maureens-pie-and-mash) | Poplar | £ | 11 | Minced beef, liquor with mint |
 | [G. Kelly](#g-kelly) | Bow | £ | 9 | Minced beef, eels |
@@ -72,13 +72,13 @@ A pie and mash shop serves one meal. The pie is **minced beef** in a pastry case
 
 ### M. Manze
 
-*87 Tower Bridge Road, SE1 4TW · Bermondsey · Cited by 20 sources · walk-in · [the shop's site](https://www.manze.co.uk/)*
+*87 Tower Bridge Road, SE1 4TW · Bermondsey · Cited by 21 sources · walk-in · [the shop's site](https://www.manze.co.uk/)*
 
 ![A golden pastry pie and a heap of mashed potato on a white plate, covered in pale green parsley liquor, on a marble table](../../assets/articles/best-pies-london/m-manze-pie-mash-liquor-marble.jpg)
 
 *Pie, mash and liquor at M. Manze, Tower Bridge Road. Photo: [Secretlondon](https://commons.wikimedia.org/wiki/File:Pie_mash_and_liquor_Manze_Bermondsey.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
-The most named place on this page, by 20 of 34 sources. Robert Cooke opened the Tower Bridge Road shop and Michele Manze bought it in 1902; the family calls it the oldest eel and pie shop still trading, and the building is **Grade II listed**. Order **pie, mash and liquor**, with jellied or stewed eels on the side; the pie is minced beef with no offal, and there is a **vegan soya pie**. The Infatuation describes the room: long brown booths, green chequerboard tiles and bottles of chilli vinegar.
+The most named place on this page, by 21 of 36 sources. Robert Cooke opened the Tower Bridge Road shop and Michele Manze bought it in 1902; the family calls it the oldest eel and pie shop still trading, and the building is **Grade II listed**. Order **pie, mash and liquor**, with jellied or stewed eels on the side; the pie is minced beef with no offal, and there is a **vegan soya pie**. The Infatuation describes the room: long brown booths, green chequerboard tiles and bottles of chilli vinegar.
 
 The family also runs a shop at **105 Peckham High Street**, SE15 5RS, open since 1927, and one in **Sutton**. **What decides a visit:** Tower Bridge Road opens 10.30am to 5.45pm Monday to Thursday, until 6.45pm on Friday and 7.45pm on Saturday, and 11am to 3.45pm on Sunday. Peckham closes at 3pm Monday to Thursday and all day Sunday. Both close on 25 and 26 December.
 
@@ -163,6 +163,14 @@ A family business since 1929 with shops in Chingford, Wanstead and Romford (40 S
 *171 East India Dock Road, E14 0EA · Poplar · Cited by 3 sources · walk-in*
 
 Opposite All Saints DLR, trading since 1976. Alongside the minced beef pie it sells a **chicken, ham and leek pie**, vegetarian, vegan and Quorn pies, and eels. A local shop a short walk from Maureen's at Chrisp Street, so the two make an easy pair for anyone comparing liquor. **What decides a visit:** it is open every day, 10am to 5pm Monday to Saturday and 11am to 4pm on Sunday.
+
+### The Pie Den
+
+*Blue Market Square, Market Place, SE16 3UQ · Bermondsey · Cited by 2 sources · walk-in*
+
+A market stall at The Blue, opened in 2024 by Dennis Newman, who left catering on film sets after about 40 years of making pies. It brought pie and mash back to The Blue, which had been without a shop since Lou Farrow's closed in 2016. Order **pie, mash and liquor** (£7.50, £6.50 for pensioners and Blue Light card holders, January 2025); the liquor is made with fish stock in place of eel water, and there are jellied eels and a vegetarian pie. Robbie Thompson's Street Food Analysis put it fourth in his top 10 British food spots of 2026, four places above M. Manze. There is outdoor seating only.
+
+**What decides a visit:** it trades on **Fridays and Saturdays only**, 10.15am to 5pm, and pies are made fresh each day in limited numbers.
 
 ## The most-cited pies elsewhere
 
