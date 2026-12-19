@@ -462,6 +462,7 @@ Venues the sources back that did not earn a full entry. Names link to a booking 
 ## Continue planning your London trip
 
 - 🇬🇧 **[Classic British Food in London](/articles/classic-british-food-london/)** — Scotch eggs, pie and mash, sausage rolls and proper puddings, dish by dish.
+- 🥚 **[The Best Scotch Eggs in London](/articles/best-scotch-eggs-london/)** — the pub bar snack, with the Harwood Arms venison egg among them.
 - 🍽️ **[The Best Gastropubs in London](/articles/best-gastropubs-london/)** — the same pubs judged on the whole week's cooking, not just Sunday.
 - 🥩 **[The Best Steak in London](/articles/best-steak-restaurants-london/)**
 - 🐟 **[The Best Seafood Restaurants in London](/articles/best-seafood-restaurants-london/)**

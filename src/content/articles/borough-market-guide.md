@@ -145,7 +145,7 @@ The **doughnuts**, from a dedicated doughnut stall in front of the glass-fronted
 
 *Three Crown Square · Tuesday to Sunday · named by two sources · [Borough Market listing](https://boroughmarket.org.uk/traders/ginger-pig/)*
 
-A butcher's counter whose **sausage roll** (£7 in June 2026) is the thing to eat on the spot. You queue among people buying meat to cook at home. It closes at 3pm on Sundays, an hour before the market.
+A butcher's counter whose **sausage roll** (£7 in June 2026) is the thing to eat on the spot. You queue among people buying meat to cook at home. Its £5.50 Scotch egg is in our [best Scotch eggs in London](/articles/best-scotch-eggs-london/). It closes at 3pm on Sundays, an hour before the market.
 
 #### Furness Fish Markets
 

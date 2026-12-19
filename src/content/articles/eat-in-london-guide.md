@@ -217,6 +217,7 @@ Full guide: [**Cheap Eats in London**](/articles/cheap-eats-london/) for the fir
 ## Distinctively London
 
 * [**Classic British Food**](/articles/classic-british-food-london/) — Dish by dish, from the Scotch egg to sticky toffee pudding.
+* [**Scotch Eggs**](/articles/best-scotch-eggs-london/) — The pubs, counters and food halls the lists agree on, from £4.50.
 * [**Sunday Roast**](/articles/best-sunday-roast-london/) — Ranked by guides, awards and critics. Most need booking by Thursday.
 * [**Fish and Chips**](/articles/best-fish-and-chips-london/) — The shops that still fry to order, and the one that still uses beef dripping.
 * [**Afternoon Tea**](/articles/best-afternoon-tea-london/) — with dress codes and prices.

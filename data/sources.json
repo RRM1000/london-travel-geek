@@ -3005,6 +3005,69 @@
     "youtube.com/@Veryrandomchannel10": {
       "tier": "D",
       "name": "Very Random Channel (YouTube)"
+    },
+    "restaurantonline.co.uk": {
+      "tier": "A",
+      "name": "Restaurant magazine (Scotch Egg Challenge results)",
+      "note": "William Reed's Restaurant magazine. Used ONLY as the record of the Scotch Egg Challenge, a judged cook-off whose panel included the magazine's editor; the Challenge has no results site of its own. Registered 19 Dec 2026 for scotch-eggs. Do not count its news or features as a tier-A source."
+    },
+    "totallytailored.com": {
+      "tier": "C",
+      "name": "Totally Tailored",
+      "note": "London tour operator's blog with named first-person food posts. Registered 19 Dec 2026 for scotch-eggs."
+    },
+    "beccasaud.substack.com": {
+      "tier": "C",
+      "name": "Becca Saud (Substack)",
+      "note": "Personal food newsletter. Registered 19 Dec 2026 for scotch-eggs; its Scotch egg post also covers Leeds and Glasgow, so scope to London."
+    },
+    "thatbestbite.com": {
+      "tier": "C",
+      "name": "That Best Bite",
+      "note": "Independent food blog. Registered 19 Dec 2026 for scotch-eggs."
+    },
+    "youtube.com/@TheFuschinis": {
+      "tier": "D",
+      "name": "The Fuschinis (YouTube)"
+    },
+    "youtube.com/@Lewis_Reviewz": {
+      "tier": "D",
+      "name": "Lewis Reviews (YouTube)"
+    },
+    "youtube.com/@RobertsLondon": {
+      "tier": "D",
+      "name": "Roberts London (YouTube)"
+    },
+    "youtube.com/@DarrenJohn": {
+      "tier": "D",
+      "name": "Darren John (YouTube)"
+    },
+    "youtube.com/@TheGourmetPlate": {
+      "tier": "D",
+      "name": "The Gourmet Plate (YouTube)"
+    },
+    "youtube.com/@Jeanelleats": {
+      "tier": "D",
+      "name": "Jeanelleats (YouTube)"
+    },
+    "tiktok.com/@streetfoodanalysis": {
+      "tier": "D",
+      "name": "Street Food Analysis (TikTok)",
+      "note": "The same creator as youtube.com/@streetfoodanalysis. Never count both for one topic."
+    },
+    "tiktok.com/@laurakhoshaba": {
+      "tier": "D",
+      "name": "Laura Khoshaba (TikTok)"
+    },
+    "tiktok.com/@loveandlondon": {
+      "tier": "D",
+      "name": "Love and London (TikTok)",
+      "note": "The same creator as loveandlondon.com and youtube.com/@loveandlondon (Jessica Dante). Never count more than one of them for a topic."
+    },
+    "tiktok.com/@harrisonwebb97": {
+      "tier": "D",
+      "name": "Harrison Webb (TikTok)",
+      "note": "The same creator as youtube.com/@HarrisonWebb97. Never count both for one topic."
     }
   },
   "excludedWhy": {

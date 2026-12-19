@@ -2330,7 +2330,8 @@
     "name": "The Princess of Shoreditch",
     "topics": [
       "activities-shoreditch",
-      "gastropub-food"
+      "gastropub-food",
+      "scotch-eggs"
     ],
     "sourceCount": 8,
     "tierSpread": "B6 C2",
@@ -2347,6 +2348,12 @@
         "sourceCount": 6,
         "tierSpread": "B5 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -3060,12 +3067,13 @@
       "barbecue",
       "fried-chicken",
       "late-night",
+      "scotch-eggs",
       "thai"
     ],
-    "sourceCount": 13,
-    "tierSpread": "B6 C6 D1",
-    "tierCount": 3,
-    "hasAward": false,
+    "sourceCount": 14,
+    "tierSpread": "A1 B6 C6 D1",
+    "tierCount": 4,
+    "hasAward": true,
     "byTopic": {
       "activities-shoreditch": {
         "sourceCount": 1,
@@ -3091,6 +3099,12 @@
         "tierCount": 1,
         "hasAward": false
       },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      },
       "thai": {
         "sourceCount": 4,
         "tierSpread": "B2 C2",
@@ -3099,6 +3113,12 @@
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Winner 2019 (Ali Borer, pork and offal laab egg) and 2018 (saffron egg, Tamworth pork, fermented crab)."
+      },
       {
         "tier": "B",
         "source": "SquareMeal",
@@ -11845,11 +11865,12 @@
     "topics": [
       "afternoon-tea",
       "british",
-      "london-with-children"
+      "london-with-children",
+      "scotch-eggs"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B5 C2",
-    "tierCount": 2,
+    "sourceCount": 13,
+    "tierSpread": "B5 C3 D5",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "afternoon-tea": {
@@ -11868,6 +11889,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 7,
+        "tierSpread": "B1 C1 D5",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -11907,6 +11934,36 @@
         "tier": "C",
         "source": "Wanderlust Crew",
         "url": "https://wanderlustcrew.com/a-family-guide-to-london-20-things-to-do-with-kids/"
+      },
+      {
+        "tier": "C",
+        "source": "Totally Tailored",
+        "url": "https://totallytailored.com/brilliantly-british-londons-best-scotch-eggs/"
+      },
+      {
+        "tier": "D",
+        "source": "The Fuschinis (YouTube)",
+        "url": "https://www.youtube.com/@TheFuschinis"
+      },
+      {
+        "tier": "D",
+        "source": "Lewis Reviews (YouTube)",
+        "url": "https://www.youtube.com/@Lewis_Reviewz"
+      },
+      {
+        "tier": "D",
+        "source": "Roberts London (YouTube)",
+        "url": "https://www.youtube.com/@RobertsLondon"
+      },
+      {
+        "tier": "D",
+        "source": "Laura Khoshaba (TikTok)",
+        "url": "https://www.tiktok.com/@laurakhoshaba/video/7718145703330991393"
+      },
+      {
+        "tier": "D",
+        "source": "Love and London (TikTok)",
+        "url": "https://www.tiktok.com/@loveandlondon/video/7702137538718240022"
       }
     ]
   },
@@ -19837,18 +19894,25 @@
     "name": "Temper",
     "topics": [
       "barbecue",
+      "scotch-eggs",
       "steak"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
-    "tierCount": 2,
-    "hasAward": false,
+    "sourceCount": 6,
+    "tierSpread": "A1 B3 C2",
+    "tierCount": 3,
+    "hasAward": true,
     "byTopic": {
       "barbecue": {
         "sourceCount": 4,
         "tierSpread": "B2 C2",
         "tierCount": 2,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
       },
       "steak": {
         "sourceCount": 1,
@@ -19858,6 +19922,12 @@
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Second, 2017 (Neil Rankin)."
+      },
       {
         "tier": "B",
         "source": "SquareMeal",
@@ -23206,11 +23276,12 @@
     "name": "Satan’s Whiskers",
     "topics": [
       "bars",
+      "scotch-eggs",
       "speakeasy"
     ],
-    "sourceCount": 5,
-    "tierSpread": "A1 C3 E1",
-    "tierCount": 3,
+    "sourceCount": 6,
+    "tierSpread": "A1 B1 C3 E1",
+    "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "bars": {
@@ -23218,6 +23289,12 @@
         "tierSpread": "A1 C3",
         "tierCount": 2,
         "hasAward": true
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       },
       "speakeasy": {
         "sourceCount": 1,
@@ -23231,6 +23308,11 @@
         "tier": "A",
         "source": "The World's 50 Best",
         "url": "https://www.theworlds50best.com/bars/list/1-50"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/rebecca-seals-top-three-scotch-eggs-in-london-9827009.html"
       },
       {
         "tier": "C",
@@ -33224,11 +33306,12 @@
     "topics": [
       "breakfast-brunch",
       "british",
-      "fusion"
+      "fusion",
+      "scotch-eggs"
     ],
-    "sourceCount": 7,
-    "tierSpread": "A1 B5 E1",
-    "tierCount": 3,
+    "sourceCount": 8,
+    "tierSpread": "A1 B5 C1 E1",
+    "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "breakfast-brunch": {
@@ -33248,6 +33331,12 @@
         "tierSpread": "A1 B2 E1",
         "tierCount": 3,
         "hasAward": true
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -33282,6 +33371,12 @@
         "source": "ShortList",
         "url": "https://www.shortlist.com/food-and-drink/one-of-londons-best-fusion-restaurants-is-heading-over-to-the-new-v-and-a-east-museum",
         "quote": "'One of London's best fusion restaurants'; 'its exploration of global fusion cookery'. Reports the second site, Cafe Jikoni, opening at V&A East in Stratford on 18 April 2026."
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-scotch-eggs-london-restaurants-pubs",
+        "quote": "Prawn Scotch egg with banana ketchup, at brunch."
       },
       {
         "tier": "E",
@@ -37346,205 +37441,6 @@
       }
     ]
   },
-  "sushisambaherontower": {
-    "name": "SUSHISAMBA Heron Tower",
-    "topics": [
-      "breakfast-brunch",
-      "family-restaurants",
-      "fusion",
-      "hotels-covent-garden",
-      "instagrammable",
-      "japanese",
-      "late-night",
-      "peruvian",
-      "rooftop",
-      "rooftop-bars",
-      "sushi"
-    ],
-    "sourceCount": 20,
-    "tierSpread": "A1 B9 C9 E1",
-    "tierCount": 4,
-    "hasAward": true,
-    "byTopic": {
-      "breakfast-brunch": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "family-restaurants": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "fusion": {
-        "sourceCount": 3,
-        "tierSpread": "B2 E1",
-        "tierCount": 2,
-        "hasAward": false
-      },
-      "hotels-covent-garden": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "instagrammable": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "japanese": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
-        "tierCount": 2,
-        "hasAward": false
-      },
-      "late-night": {
-        "sourceCount": 1,
-        "tierSpread": "C1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "peruvian": {
-        "sourceCount": 3,
-        "tierSpread": "A1 B1 C1",
-        "tierCount": 3,
-        "hasAward": true
-      },
-      "rooftop-bars": {
-        "sourceCount": 6,
-        "tierSpread": "B3 C3",
-        "tierCount": 2,
-        "hasAward": false
-      },
-      "rooftop": {
-        "sourceCount": 5,
-        "tierSpread": "B3 C2",
-        "tierCount": 2,
-        "hasAward": false
-      },
-      "sushi": {
-        "sourceCount": 5,
-        "tierSpread": "A1 B2 C1 E1",
-        "tierCount": 4,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "Harden's",
-        "url": "https://www.hardens.com/restaurants/london/peruvian/",
-        "quote": "'Fun but fully priced'... 'its luxurious Latino-meets-Japanese bites are super-moreish and consistently good.'"
-      },
-      {
-        "tier": "B",
-        "source": "SquareMeal",
-        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-brunch-london_9457"
-      },
-      {
-        "tier": "B",
-        "source": "The Handbook",
-        "url": "https://www.thehandbook.com/london-fusion-menus/",
-        "quote": "Labelled 'Japanese, Brazilian & Peruvian'."
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/reviews/sushisamba",
-        "quote": "Rated 3. 'The views are undeniably excellent. Almost everything else is appalling.' Named, not endorsed."
-      },
-      {
-        "tier": "B",
-        "source": "Country & Town House",
-        "url": "https://www.countryandtownhouse.com/food-and-drink/best-japanese-restaurants-london/"
-      },
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
-        "quote": "#20 of 20. 'Might not be the most authentic or traditional, but it's a hell of a lot of fun.' Peruvian-Brazilian-Japanese, skewing Japanese."
-      },
-      {
-        "tier": "B",
-        "source": "BBC Good Food",
-        "url": "https://www.bbcgoodfood.com/travel/uk/best-rooftop-bars-in-london",
-        "quote": "As written: 'Sushisamba (Heron Tower)'."
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/rooftop-restaurants-london"
-      },
-      {
-        "tier": "B",
-        "source": "The Sauce",
-        "url": "https://thesaucemag.com/london-rooftop-restaurants/"
-      },
-      {
-        "tier": "B",
-        "source": "Conde Nast Traveller",
-        "url": "https://www.cntraveller.com/gallery/best-sushi-london"
-      },
-      {
-        "tier": "C",
-        "source": "Silver Spoon London",
-        "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html"
-      },
-      {
-        "tier": "C",
-        "source": "Sunny in London",
-        "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
-      },
-      {
-        "tier": "C",
-        "source": "anoushkaprobyn.com",
-        "url": "https://anoushkaprobyn.com/beautiful-restaurants-in-london/"
-      },
-      {
-        "tier": "C",
-        "source": "Balance Journal",
-        "url": "https://balancejournal.co/food-drink/best-japanese-restaurants-london"
-      },
-      {
-        "tier": "C",
-        "source": "London x London",
-        "url": "https://www.londonxlondon.com/late-night-restaurants-london/"
-      },
-      {
-        "tier": "C",
-        "source": "The Rooftop Guide",
-        "url": "https://www.therooftopguide.com/rooftop-bars-in-london.html",
-        "quote": "As written: 'Sushisamba'."
-      },
-      {
-        "tier": "C",
-        "source": "The Nudge",
-        "url": "https://thenudge.com/best-rooftop-bars-in-london/",
-        "quote": "As written: 'Sushisamba London'."
-      },
-      {
-        "tier": "C",
-        "source": "East London Girl",
-        "url": "https://eastlondongirl.com/11-best-rooftops-in-london/",
-        "quote": "As written: 'Sushi Samba'."
-      },
-      {
-        "tier": "C",
-        "source": "Secret London",
-        "url": "https://secretldn.com/rooftop-restaurants-london/"
-      },
-      {
-        "tier": "E",
-        "source": "Reddit",
-        "url": "https://www.reddit.com/r/LondonFood/comments/1u4idlx/looking_for_great_fusion_restaurants_for_meet_the/",
-        "quote": "Named by three commenters."
-      }
-    ]
-  },
   "agrodolce": {
     "name": "Agrodolce",
     "topics": [
@@ -40272,10 +40168,11 @@
     "topics": [
       "british",
       "gastropub-food",
+      "scotch-eggs",
       "sunday-roast"
     ],
-    "sourceCount": 17,
-    "tierSpread": "A2 B8 C4 D3",
+    "sourceCount": 19,
+    "tierSpread": "A2 B8 C5 D4",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -40290,6 +40187,12 @@
         "tierSpread": "A2 B8 C3 D1",
         "tierCount": 4,
         "hasAward": true
+      },
+      "scotch-eggs": {
+        "sourceCount": 5,
+        "tierSpread": "B2 C2 D1",
+        "tierCount": 3,
+        "hasAward": false
       },
       "sunday-roast": {
         "sourceCount": 3,
@@ -40374,10 +40277,22 @@
         "url": "https://awayfromtheordinary.com/2025/11/28/11-best-london-pubs/"
       },
       {
+        "tier": "C",
+        "source": "Totally Tailored",
+        "url": "https://totallytailored.com/brilliantly-british-londons-best-scotch-eggs/",
+        "quote": "Venison with Oxford sauce, and a Glamorgan vegetarian version."
+      },
+      {
         "tier": "D",
         "source": "Harrison Webb (YouTube)",
         "url": "https://www.youtube.com/@HarrisonWebb97",
         "quote": "Visited in both videos - 'London's only Michelin-starred pub', 2 courses £64 or 3 for £79"
+      },
+      {
+        "tier": "D",
+        "source": "Harrison Webb (TikTok)",
+        "url": "https://www.tiktok.com/@harrisonwebb97/video/7714398015909416214",
+        "quote": "'Signature venison Scotch egg'."
       },
       {
         "tier": "D",
@@ -40593,6 +40508,7 @@
       "guinness",
       "hotels-covent-garden",
       "rooftop",
+      "scotch-eggs",
       "sports-bars",
       "steak",
       "sunday-roast"
@@ -40641,6 +40557,12 @@
       "rooftop": {
         "sourceCount": 4,
         "tierSpread": "B4",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -41693,25 +41615,44 @@
   "holborndiningroom": {
     "name": "Holborn Dining Room",
     "topics": [
-      "british"
+      "british",
+      "scotch-eggs"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
+    "sourceCount": 3,
+    "tierSpread": "A1 B1 C1",
+    "tierCount": 3,
+    "hasAward": true,
     "byTopic": {
       "british": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 3,
+        "tierSpread": "A1 B1 C1",
+        "tierCount": 3,
+        "hasAward": true
       }
     },
     "sources": [
       {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Third, Scotch Egg Challenge 2022 (Nokx Majozi: spiced beef and pork); most liked on social, 2019."
+      },
+      {
         "tier": "B",
         "source": "Eater London",
         "url": "https://london.eater.com/maps/best-british-restaurants-london"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-scotch-eggs-london-restaurants-pubs",
+        "quote": "Calum Franklin's rare-breed pork and white pudding Scotch egg."
       }
     ]
   },
@@ -43734,6 +43675,7 @@
       "british",
       "gastropub-food",
       "guinness",
+      "scotch-eggs",
       "sunday-roast"
     ],
     "sourceCount": 14,
@@ -43756,6 +43698,12 @@
       "guinness": {
         "sourceCount": 4,
         "tierSpread": "B4",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -44030,6 +43978,7 @@
       "british",
       "gastropub-food",
       "hotels",
+      "scotch-eggs",
       "sunday-roast"
     ],
     "sourceCount": 7,
@@ -44053,6 +44002,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       },
       "sunday-roast": {
@@ -44448,11 +44403,12 @@
     "topics": [
       "british",
       "gastropub-food",
+      "scotch-eggs",
       "sunday-roast",
       "wine-bars"
     ],
-    "sourceCount": 9,
-    "tierSpread": "A1 B5 C3",
+    "sourceCount": 10,
+    "tierSpread": "A2 B5 C3",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -44466,6 +44422,12 @@
         "sourceCount": 8,
         "tierSpread": "A1 B4 C3",
         "tierCount": 3,
+        "hasAward": true
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
         "hasAward": true
       },
       "sunday-roast": {
@@ -44487,6 +44449,12 @@
         "source": "Estrella Damm Top 50 Gastropubs",
         "url": "https://www.top50gastropubs.com/list/1-50",
         "quote": "#67 in the Estrella Damm Top 50 Gastropubs 2026 extended list (51-100)"
+      },
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Winner 2017 (Gina Hopkins: pork, haggis, panko - 'third win in six years'); second 2018 (pork, chilli and fennel)."
       },
       {
         "tier": "B",
@@ -73799,10 +73767,11 @@
     "topics": [
       "cheap-eats",
       "craft-beer-pubs",
-      "pub-gardens"
+      "pub-gardens",
+      "scotch-eggs"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B1 C3",
+    "sourceCount": 5,
+    "tierSpread": "B2 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -73823,6 +73792,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -73830,6 +73805,12 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://timeout.com/london/food-drink/londons-best-cheap-eats"
+      },
+      {
+        "tier": "B",
+        "source": "MyLondon",
+        "url": "https://www.mylondon.news/lifestyle/i-visited-north-londons-best-24236888",
+        "quote": "Vegetarian Scotch eggs."
       },
       {
         "tier": "C",
@@ -88461,7 +88442,8 @@
     "name": "The Jugged Hare",
     "topics": [
       "craft-beer-pubs",
-      "gastropub-food"
+      "gastropub-food",
+      "scotch-eggs"
     ],
     "sourceCount": 4,
     "tierSpread": "B4",
@@ -88477,6 +88459,12 @@
       "gastropub-food": {
         "sourceCount": 3,
         "tierSpread": "B3",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       }
@@ -89777,11 +89765,12 @@
   "suntavern": {
     "name": "The Sun Tavern",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "scotch-eggs"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
@@ -89789,9 +89778,20 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Eater London",
+        "url": "https://london.eater.com/maps/best-pub-food-london-scotch-egg-sausage-roll"
+      },
       {
         "tier": "C",
         "source": "Secret London",
@@ -92041,11 +92041,12 @@
   "lambtavern": {
     "name": "Lamb Tavern",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "scotch-eggs"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C1 D1",
-    "tierCount": 2,
+    "sourceCount": 3,
+    "tierSpread": "B1 C1 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
@@ -92053,9 +92054,21 @@
         "tierSpread": "C1 D1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
+        "quote": "Turkey Scotch egg."
+      },
       {
         "tier": "C",
         "source": "willhawkes.net",
@@ -92101,10 +92114,11 @@
       "family-restaurants",
       "gastropub-food",
       "most-beautiful-pubs",
+      "scotch-eggs",
       "sports-bars"
     ],
-    "sourceCount": 14,
-    "tierSpread": "A1 B6 C5 D2",
+    "sourceCount": 16,
+    "tierSpread": "A1 B6 C5 D4",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -92131,6 +92145,12 @@
         "tierSpread": "A1 C1",
         "tierCount": 2,
         "hasAward": true
+      },
+      "scotch-eggs": {
+        "sourceCount": 3,
+        "tierSpread": "C1 D2",
+        "tierCount": 2,
+        "hasAward": false
       },
       "sports-bars": {
         "sourceCount": 1,
@@ -92214,6 +92234,18 @@
         "source": "Gary Eats (YouTube)",
         "url": "https://www.youtube.com/@GaryEats",
         "quote": "'the most expensive pub in London' - Danny & Gary channel, 326k views"
+      },
+      {
+        "tier": "D",
+        "source": "Food Review Club (YouTube)",
+        "url": "https://www.youtube.com/@FoodReviewClubUK",
+        "quote": "Black pudding Scotch egg."
+      },
+      {
+        "tier": "D",
+        "source": "Street Food Analysis (TikTok)",
+        "url": "https://www.tiktok.com/@streetfoodanalysis/video/7672742705901948182",
+        "quote": "Black pudding Scotch egg."
       }
     ]
   },
@@ -92810,11 +92842,12 @@
   "oldtomsbar": {
     "name": "Old Tom's Bar",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "scotch-eggs"
     ],
-    "sourceCount": 1,
-    "tierSpread": "D1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
@@ -92822,9 +92855,20 @@
         "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london"
+      },
       {
         "tier": "D",
         "source": "Tweedy Pubs (YouTube)",
@@ -110319,6 +110363,188 @@
       }
     ]
   },
+  "sushisambaherontower": {
+    "name": "SUSHISAMBA Heron Tower",
+    "topics": [
+      "family-restaurants",
+      "fusion",
+      "hotels-covent-garden",
+      "instagrammable",
+      "japanese",
+      "late-night",
+      "peruvian",
+      "rooftop",
+      "rooftop-bars"
+    ],
+    "sourceCount": 19,
+    "tierSpread": "A1 B8 C9 E1",
+    "tierCount": 4,
+    "hasAward": true,
+    "byTopic": {
+      "family-restaurants": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "fusion": {
+        "sourceCount": 3,
+        "tierSpread": "B2 E1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "hotels-covent-garden": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "instagrammable": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "japanese": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "late-night": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "peruvian": {
+        "sourceCount": 3,
+        "tierSpread": "A1 B1 C1",
+        "tierCount": 3,
+        "hasAward": true
+      },
+      "rooftop-bars": {
+        "sourceCount": 6,
+        "tierSpread": "B3 C3",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "rooftop": {
+        "sourceCount": 5,
+        "tierSpread": "B3 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Harden's",
+        "url": "https://www.hardens.com/restaurants/london/peruvian/",
+        "quote": "'Fun but fully priced'... 'its luxurious Latino-meets-Japanese bites are super-moreish and consistently good.'"
+      },
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/london-fusion-menus/",
+        "quote": "Labelled 'Japanese, Brazilian & Peruvian'."
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/reviews/sushisamba",
+        "quote": "Rated 3. 'The views are undeniably excellent. Almost everything else is appalling.' Named, not endorsed."
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-peruvian-restaurants",
+        "quote": "#20 of 20. 'Might not be the most authentic or traditional, but it's a hell of a lot of fun.' Peruvian-Brazilian-Japanese, skewing Japanese."
+      },
+      {
+        "tier": "B",
+        "source": "BBC Good Food",
+        "url": "https://www.bbcgoodfood.com/travel/uk/best-rooftop-bars-in-london",
+        "quote": "As written: 'Sushisamba (Heron Tower)'."
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-rooftop-bars-in-london_9520",
+        "quote": "As written: 'SUSHISAMBA, City of London'."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/roof-terraces-london/",
+        "quote": "As written: 'SUSHISAMBA City'."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/rooftop-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Sauce",
+        "url": "https://thesaucemag.com/london-rooftop-restaurants/"
+      },
+      {
+        "tier": "C",
+        "source": "Silver Spoon London",
+        "url": "https://silverspoonlondon.co.uk/2026/01/best-child-friendly-restaurants-in-london.html"
+      },
+      {
+        "tier": "C",
+        "source": "Sunny in London",
+        "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
+      },
+      {
+        "tier": "C",
+        "source": "anoushkaprobyn.com",
+        "url": "https://anoushkaprobyn.com/beautiful-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Balance Journal",
+        "url": "https://balancejournal.co/food-drink/best-japanese-restaurants-london"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/late-night-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "The Rooftop Guide",
+        "url": "https://www.therooftopguide.com/rooftop-bars-in-london.html",
+        "quote": "As written: 'Sushisamba'."
+      },
+      {
+        "tier": "C",
+        "source": "The Nudge",
+        "url": "https://thenudge.com/best-rooftop-bars-in-london/",
+        "quote": "As written: 'Sushisamba London'."
+      },
+      {
+        "tier": "C",
+        "source": "East London Girl",
+        "url": "https://eastlondongirl.com/11-best-rooftops-in-london/",
+        "quote": "As written: 'Sushi Samba'."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/rooftop-restaurants-london/"
+      },
+      {
+        "tier": "E",
+        "source": "Reddit",
+        "url": "https://www.reddit.com/r/LondonFood/comments/1u4idlx/looking_for_great_fusion_restaurants_for_meet_the/",
+        "quote": "Named by three commenters."
+      }
+    ]
+  },
   "nobu": {
     "name": "Nobu",
     "topics": [
@@ -123285,11 +123511,12 @@
     "name": "The Pig and Butcher",
     "topics": [
       "gastropub-food",
-      "most-beautiful-pubs"
+      "most-beautiful-pubs",
+      "scotch-eggs"
     ],
-    "sourceCount": 3,
-    "tierSpread": "A1 C2",
-    "tierCount": 2,
+    "sourceCount": 4,
+    "tierSpread": "A1 B1 C2",
+    "tierCount": 3,
     "hasAward": true,
     "byTopic": {
       "gastropub-food": {
@@ -123303,6 +123530,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -123311,6 +123544,11 @@
         "source": "Michelin Guide",
         "url": "https://guide.michelin.com/gb/en/best-of/the-best-dining-pubs-in-london",
         "quote": "'in-house butchered meats are of the highest provenance'"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/news/cracking-stuff-its-your-favourite-scotch-eggs-in-london-120120"
       },
       {
         "tier": "C",
@@ -123675,17 +123913,24 @@
   "princessvictoria": {
     "name": "The Princess Victoria",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "scotch-eggs"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -123695,6 +123940,18 @@
         "source": "Evening Standard",
         "url": "https://www.standard.co.uk/going-out/bars/londons-best-50-best-gastropubs-b1168681.html",
         "quote": "#12 of 50, Evening Standard"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/bars-pubs/the-best-bar-snacks-in-london",
+        "quote": "#1 of 9: the Tamworth pork Scotch egg."
+      },
+      {
+        "tier": "C",
+        "source": "That Best Bite",
+        "url": "https://thatbestbite.com/2023/02/03/a-scotch-egg-at-the-princess-victoria-in-shepherds-bush/",
+        "quote": "With coronation mayonnaise."
       }
     ]
   },
@@ -123731,6 +123988,7 @@
       "guinness",
       "historic-pubs",
       "most-beautiful-pubs",
+      "scotch-eggs",
       "steak"
     ],
     "sourceCount": 16,
@@ -123761,6 +124019,12 @@
         "tierSpread": "A1",
         "tierCount": 1,
         "hasAward": true
+      },
+      "scotch-eggs": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
       },
       "steak": {
         "sourceCount": 6,
@@ -124808,10 +125072,11 @@
     "topics": [
       "gastropub-food",
       "most-beautiful-pubs",
+      "scotch-eggs",
       "sports-bars"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B1 C3",
+    "sourceCount": 6,
+    "tierSpread": "B3 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -124827,6 +125092,12 @@
         "tierCount": 1,
         "hasAward": false
       },
+      "scotch-eggs": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
       "sports-bars": {
         "sourceCount": 1,
         "tierSpread": "C1",
@@ -124839,6 +125110,18 @@
         "tier": "B",
         "source": "SquareMeal",
         "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-london-gastropubs_10243"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
+        "quote": "Masala Scotch egg."
+      },
+      {
+        "tier": "B",
+        "source": "Eater London",
+        "url": "https://london.eater.com/maps/best-pub-food-london-scotch-egg-sausage-roll",
+        "quote": "Masala Scotch egg."
       },
       {
         "tier": "C",
@@ -126253,11 +126536,12 @@
   "adamandevehomerton": {
     "name": "The Adam & Eve, Homerton",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "scotch-eggs"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
@@ -126265,9 +126549,21 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/news/cracking-stuff-its-your-favourite-scotch-eggs-in-london-120120",
+        "quote": "Cooked by The Cornwall Project."
+      },
       {
         "tier": "C",
         "source": "Secret London",
@@ -136246,11 +136542,12 @@
     "name": "The Ginger Pig",
     "topics": [
       "general",
-      "market-stalls"
+      "market-stalls",
+      "scotch-eggs"
     ],
-    "sourceCount": 3,
-    "tierSpread": "D3",
-    "tierCount": 1,
+    "sourceCount": 7,
+    "tierSpread": "B1 C1 D5",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "general": {
@@ -136264,9 +136561,25 @@
         "tierSpread": "D2",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C1 D2",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/rebecca-seals-top-three-scotch-eggs-in-london-9827009.html"
+      },
+      {
+        "tier": "C",
+        "source": "Totally Tailored",
+        "url": "https://totallytailored.com/brilliantly-british-londons-best-scotch-eggs/"
+      },
       {
         "tier": "D",
         "source": "Strictly Dumpling (YouTube)",
@@ -136282,6 +136595,16 @@
         "tier": "D",
         "source": "Through My Lens (YouTube)",
         "url": "https://www.youtube.com/@ThroughMyLens"
+      },
+      {
+        "tier": "D",
+        "source": "Darren John (YouTube)",
+        "url": "https://www.youtube.com/@DarrenJohn"
+      },
+      {
+        "tier": "D",
+        "source": "The Gourmet Plate (YouTube)",
+        "url": "https://www.youtube.com/@TheGourmetPlate"
       }
     ]
   },
@@ -144580,16 +144903,23 @@
     "name": "The George, Fitzrovia",
     "topics": [
       "guinness",
+      "scotch-eggs",
       "sports-bars"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B4",
+    "sourceCount": 5,
+    "tierSpread": "B5",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "guinness": {
         "sourceCount": 2,
         "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -144610,6 +144940,12 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/best-guinness-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/gastropub-snacks-london-pubs-b1223563.html",
+        "quote": "Black pudding Scotch egg with Oxford sauce."
       },
       {
         "tier": "B",
@@ -146030,55 +146366,25 @@
   "icco": {
     "name": "Icco",
     "topics": [
-      "halal",
-      "italian",
-      "pizza"
+      "halal"
     ],
-    "sourceCount": 4,
-    "tierSpread": "A1 C2 D1",
-    "tierCount": 3,
-    "hasAward": true,
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
     "byTopic": {
       "halal": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
-      },
-      "italian": {
-        "sourceCount": 2,
-        "tierSpread": "A1 C1",
-        "tierCount": 2,
-        "hasAward": true
-      },
-      "pizza": {
-        "sourceCount": 1,
-        "tierSpread": "D1",
-        "tierCount": 1,
-        "hasAward": false
       }
     },
     "sources": [
       {
-        "tier": "A",
-        "source": "Harden's",
-        "url": "https://www.hardens.com/az/restaurants/london/w1/icco-pizza.htm"
-      },
-      {
         "tier": "C",
         "source": "halalgirlabouttown.com",
         "url": "https://www.halalgirlabouttown.com/20-affordable-halal-restaurants-in-london/"
-      },
-      {
-        "tier": "C",
-        "source": "Berkeley Square Barbarian",
-        "url": "https://www.berkeleysquarebarbarian.com/2024/10/11/icco-pizza-london/",
-        "quote": "cheap does not mean poor quality - whole 12-inch pizzas from £6.50, serving Goodge Street since 1999"
-      },
-      {
-        "tier": "D",
-        "source": "Harrison Webb (YouTube)",
-        "url": "https://www.youtube.com/@HarrisonWebb97"
       }
     ]
   },
@@ -207057,15 +207363,15 @@
     "topics": [
       "japanese"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "japanese": {
-        "sourceCount": 2,
-        "tierSpread": "B1 C1",
-        "tierCount": 2,
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -207074,11 +207380,6 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-japanese-restaurants"
-      },
-      {
-        "tier": "C",
-        "source": "Washoku Guide",
-        "url": "https://washoku-guide.com/cities/london/izakaya"
       }
     ]
   },
@@ -207834,21 +208135,34 @@
   "nanban": {
     "name": "Nanban",
     "topics": [
-      "japanese"
+      "japanese",
+      "scotch-eggs"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
+    "sourceCount": 2,
+    "tierSpread": "A1 B1",
+    "tierCount": 2,
+    "hasAward": true,
     "byTopic": {
       "japanese": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Joint third, 2018."
+      },
       {
         "tier": "B",
         "source": "Country & Town House",
@@ -221372,18 +221686,23 @@
       "markets"
     ],
     "sourceCount": 6,
-    "tierSpread": "B2 C4",
-    "tierCount": 2,
-    "hasAward": false,
+    "tierSpread": "A1 B2 C3",
+    "tierCount": 3,
+    "hasAward": true,
     "byTopic": {
       "markets": {
         "sourceCount": 6,
-        "tierSpread": "B2 C4",
-        "tierCount": 2,
-        "hasAward": false
+        "tierSpread": "A1 B2 C3",
+        "tierCount": 3,
+        "hasAward": true
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2025/04/09/tower-bridge-collective-food-hall-to-open-in-london/"
+      },
       {
         "tier": "B",
         "source": "Time Out",
@@ -221403,11 +221722,6 @@
         "tier": "C",
         "source": "southwarknews.co.uk",
         "url": "https://southwarknews.co.uk/area/bermondsey/tower-bridges-new-food-hall-is-open-with-thirteen-new-food-stalls-to-try/"
-      },
-      {
-        "tier": "C",
-        "source": "restaurantonline.co.uk",
-        "url": "https://www.restaurantonline.co.uk/Article/2025/04/09/tower-bridge-collective-food-hall-to-open-in-london/"
       },
       {
         "tier": "C",
@@ -254020,6 +254334,774 @@
       }
     ]
   },
+  "huntersmoon": {
+    "name": "The Hunter's Moon",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Winner, Scotch Egg Challenge 2022: Oliver Marlowe and Hugh Beatson-Hird's 'Golden Egg' - Burford Brown egg, sausage meat with cured foie gras, white truffle, panko and gold leaf, with truffle mayonnaise and foie gras parfait."
+      }
+    ]
+  },
+  "pidgin": {
+    "name": "Pidgin",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Third, 2019."
+      }
+    ]
+  },
+  "macandwild": {
+    "name": "Mac & Wild",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Highly commended, 2019."
+      }
+    ]
+  },
+  "mypie": {
+    "name": "MyPie",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "Restaurant magazine (Scotch Egg Challenge results)",
+        "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+        "quote": "Third, 2017."
+      }
+    ]
+  },
+  "tradinghouse": {
+    "name": "The Trading House",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
+        "quote": "Cumberland Scotch egg."
+      },
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "dirtydicks": {
+    "name": "Dirty Dicks",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london"
+      }
+    ]
+  },
+  "castleislington": {
+    "name": "The Castle, Islington",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london"
+      }
+    ]
+  },
+  "refinerybankside": {
+    "name": "The Refinery, Bankside",
+    "topics": [
+      "scotch-eggs",
+      "sports-bars"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
+        "quote": "Chorizo Scotch egg."
+      }
+    ]
+  },
+  "abbeville": {
+    "name": "The Abbeville",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
+        "quote": "Scotch egg with coronation mayonnaise."
+      }
+    ]
+  },
+  "eggboss": {
+    "name": "Egg Boss",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/foodanddrink/london-best-scotch-eggs-7487886.html"
+      }
+    ]
+  },
+  "tsuru": {
+    "name": "Tsuru",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/foodanddrink/london-best-scotch-eggs-7487886.html"
+      },
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "sandsend": {
+    "name": "Sands End",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/foodanddrink/london-best-scotch-eggs-7487886.html"
+      },
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/london-guidebook/londons-best-scotch-eggists/"
+      },
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "scotchtails": {
+    "name": "Scotchtails",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "B4 C1 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 6,
+        "tierSpread": "B4 C1 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/rebecca-seals-top-three-scotch-eggs-in-london-9827009.html"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/news/cracking-stuff-its-your-favourite-scotch-eggs-in-london-120120"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/reviews/scotchtails"
+      },
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/london-guidebook/londons-best-scotch-eggists/"
+      },
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      },
+      {
+        "tier": "D",
+        "source": "Jeanelleats (YouTube)",
+        "url": "https://www.youtube.com/@Jeanelleats"
+      }
+    ]
+  },
+  "bleedinghearttavern": {
+    "name": "Bleeding Heart Tavern",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/news/cracking-stuff-its-your-favourite-scotch-eggs-in-london-120120",
+        "quote": "Venison and cranberry."
+      }
+    ]
+  },
+  "robin": {
+    "name": "The Robin",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/news/bar-snacks-the-new-small-plates-070126"
+      }
+    ]
+  },
+  "hawthorn": {
+    "name": "The Hawthorn",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/news/bar-snacks-the-new-small-plates-070126"
+      }
+    ]
+  },
+  "royaloakmarylebone": {
+    "name": "The Royal Oak, Marylebone",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Eater London",
+        "url": "https://london.eater.com/maps/best-pub-food-london-scotch-egg-sausage-roll",
+        "quote": "'Nduja Scotch eggs."
+      }
+    ]
+  },
+  "crownandqueuemeats": {
+    "name": "Crown & Queue Meats",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "MyLondon",
+        "url": "https://www.mylondon.news/lifestyle/food-drink/i-tried-londons-best-scotch-24364689",
+        "quote": "Cumberland, black pudding, and sweet potato and goat's cheese; £4.50 then."
+      }
+    ]
+  },
+  "grainstore": {
+    "name": "Grain Store",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "bistroat66": {
+    "name": "Bistro at 66",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "bullandthehide": {
+    "name": "The Bull & The Hide",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "rivingtongrill": {
+    "name": "Rivington Grill",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "laughinggravy": {
+    "name": "The Laughing Gravy",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "bambou": {
+    "name": "Bam-Bou",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "benscanteen": {
+    "name": "Ben's Canteen",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Handbook",
+        "url": "https://www.thehandbook.com/london-guidebook/londons-best-scotch-eggists/"
+      },
+      {
+        "tier": "C",
+        "source": "About Time",
+        "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/"
+      }
+    ]
+  },
+  "shellseekersmarketkitchen": {
+    "name": "Shellseekers Market Kitchen",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Totally Tailored",
+        "url": "https://totallytailored.com/brilliantly-british-londons-best-scotch-eggs/",
+        "quote": "Borough Market, £6 then."
+      }
+    ]
+  },
+  "marksandspencer": {
+    "name": "Marks & Spencer",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Totally Tailored",
+        "url": "https://totallytailored.com/brilliantly-british-londons-best-scotch-eggs/"
+      }
+    ]
+  },
+  "horseshoehampstead": {
+    "name": "The Horseshoe, Hampstead",
+    "topics": [
+      "scotch-eggs"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "scotch-eggs": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Becca Saud (Substack)",
+        "url": "https://beccasaud.substack.com/p/discovering-the-perfect-scotch-egg"
+      }
+    ]
+  },
   "applebees": {
     "name": "Applebee's",
     "topics": [
@@ -255534,41 +256616,6 @@
       }
     ]
   },
-  "alta": {
-    "name": "ALTA",
-    "topics": [
-      "spanish"
-    ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
-    "tierCount": 2,
-    "hasAward": false,
-    "byTopic": {
-      "spanish": {
-        "sourceCount": 3,
-        "tierSpread": "B2 C1",
-        "tierCount": 2,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/food-drink/best-restaurants-in-london-spanish"
-      },
-      {
-        "tier": "B",
-        "source": "Wallpaper",
-        "url": "https://www.wallpaper.com/travel/restaurants/best-spanish-restaurants-london"
-      },
-      {
-        "tier": "C",
-        "source": "The Nudge",
-        "url": "https://thenudge.com/best-spanish-restaurants-in-london/"
-      }
-    ]
-  },
   "arrosqd": {
     "name": "Arros QD",
     "topics": [
@@ -256163,6 +257210,36 @@
         "tier": "B",
         "source": "Foodism",
         "url": "https://foodism.co.uk/guides/best-tapas-london/"
+      }
+    ]
+  },
+  "alta": {
+    "name": "Alta",
+    "topics": [
+      "spanish"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "spanish": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/food-drink/best-restaurants-in-london-spanish"
+      },
+      {
+        "tier": "B",
+        "source": "Wallpaper",
+        "url": "https://www.wallpaper.com/travel/restaurants/best-spanish-restaurants-london"
       }
     ]
   },
@@ -264146,32 +265223,6 @@
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/london-sports-bars-and-pubs-with-outdoor-screens",
         "quote": "Serving up alfresco sips all year round, Brixton Jamm are seasoned professionals when it comes to outdoor events. They've got a giant three-metre beac"
-      }
-    ]
-  },
-  "refinerybankside": {
-    "name": "The Refinery, Bankside",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/london-sports-bars-and-pubs-with-outdoor-screens",
-        "quote": "1370 reviews When you're looking to catch Wimbledon, The Refinery Bankside has an outdoor screen to watch all the action across their bustling terrace"
       }
     ]
   },

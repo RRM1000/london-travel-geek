@@ -79,7 +79,7 @@ Sunday 27 December falls under the Sunday trading rules that limit big shops to 
 
 | Floor | What's there |
 | :--- | :--- |
-| **Lower ground** | The **food hall**: cheese, charcuterie with Melton Mowbray pies, smoked salmon cured on the store's roof, caviar, a butcher, a bakery, a Scotch egg bar and food to go. Also wine, spirits, a coffee stand, the **Wine Bar & Restaurant** and Click & Collect. |
+| **Lower ground** | The **food hall**: cheese, charcuterie with Melton Mowbray pies, smoked salmon cured on the store's roof, caviar, a butcher, a bakery, a Scotch egg bar ([how it compares](/articles/best-scotch-eggs-london/)) and food to go. Also wine, spirits, a coffee stand, the **Wine Bar & Restaurant** and Click & Collect. |
 | **Ground** | **Tea**: 300 teas, with tearistas to advise and a bespoke blending service. Coffee ground to order, biscuits, a patisserie counter where you fill your own macaron box, preserves and honey, and more than 200 loose sweets and chocolates. |
 | **First** | Teaware and china, stationery, home entertaining, and **The Parlour**, the ice-cream restaurant. |
 | **Second** | Fragrance (300 scents), bath and body, candles, jewellery, accessories, personal shopping and a beauty room. |

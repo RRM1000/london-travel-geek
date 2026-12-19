@@ -1,0 +1,48 @@
+{
+  "topic": "scotch-eggs",
+  "article": "src/content/articles/best-scotch-eggs-london.md",
+  "headTerm": "Scotch Eggs",
+  "status": "Created 2026-12-19. First pass: award, editorial, blogs, YouTube and TikTok. Every printed entry checked on the operator's own menu in December 2026.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Places named for their Scotch egg, not pubs or delis in general. A source naming a pub for its bar snacks counts only where it names the Scotch egg.",
+  "awardBodies": [
+    {
+      "name": "The Scotch Egg Challenge",
+      "domain": "restaurantonline.co.uk",
+      "tier": "A",
+      "cadence": "irregular",
+      "note": "READ THIS BEFORE COLLECTING. Founded by Oisín Rogers and hosted by Young's; a judged cook-off for chefs, mostly London pubs and restaurants. NOT annual: editions 2012-2019, then a tenth-anniversary edition on 20 June 2022 at the Guinea Grill, and none since. There is no results site of its own (scotcheggchallenge.co.uk carries no results). The record used is Restaurant magazine (restaurantonline.co.uk, William Reed), whose editor sat on the judging panel; 2017 comes from The Morning Advertiser and 2018 from Hot Dinners. All of those are syndication of one body: one source. Scope to London - Montagu Arms (Hampshire) and Star Inn the City (York) placed and are not London."
+    }
+  ],
+  "editorialLists": [
+    { "name": "Hot Dinners", "domain": "hot-dinners.com", "ranked": false, "note": "Best Scotch eggs list (December 2020) plus its gastropub guide (January 2026), which names the Scotch egg at five pubs. One domain." },
+    { "name": "Time Out", "domain": "timeout.com", "ranked": "mixed", "note": "Readers' favourites (2020, unordered), best bar snacks (2015, ranked: Princess Victoria #1 of 9), bar snacks feature (July 2026). One domain." },
+    { "name": "Evening Standard", "domain": "standard.co.uk", "ranked": false, "note": "Three pieces: London Best (2012), Rebecca Seal's top three (2014), pub snacks (April 2025). One domain." },
+    { "name": "DesignMyNight", "domain": "designmynight.com", "ranked": false, "note": "Updated December 2026. Mostly bookable client listings - weaker than a masthead." },
+    { "name": "The Infatuation", "domain": "theinfatuation.com", "ranked": false },
+    { "name": "Eater London", "domain": "london.eater.com", "ranked": false },
+    { "name": "MyLondon", "domain": "mylondon.news", "ranked": false }
+  ],
+  "facetAxis": {
+    "field": "format",
+    "note": "Where the egg is sold decides how it is eaten: hot with a soft yolk at a pub table, or cold from a counter to take away.",
+    "values": [
+      { "key": "pub", "label": "Pub and gastropub", "describeAs": "fried to order and served hot, usually with the yolk still soft" },
+      { "key": "market", "label": "Market stall", "describeAs": "made in the morning and sold from the counter, eaten cold or at room temperature" },
+      { "key": "deli", "label": "Deli, butcher or food hall", "describeAs": "a picnic egg to take away, the yolk set or just jammy" },
+      { "key": "restaurant", "label": "Restaurant", "describeAs": "a plated starter, often a long way from sausage meat" },
+      { "key": "vegetarian", "label": "Vegetarian", "describeAs": "the egg wrapped in something other than pork" }
+    ]
+  },
+  "knownGaps": [
+    "No Reddit (tier E) - blocked here. r/london threads 11lrh8u and tnn2x2 not read.",
+    "The Scotch Egg Challenge has not run since 2022; its most recent winners (Smoking Goat, The Drapers Arms) no longer list a Scotch egg on current menus.",
+    "Scotchtails (about six sources, mostly 2014-2019) could not be confirmed trading from any page of its own; not printed.",
+    "The Bull & Last names its Scotch egg in its cookbook but the December menus checked did not carry it; not printed.",
+    "Southampton Arms (vegetarian Scotch eggs, MyLondon 2022) publishes no menu; not printed.",
+    "Crown & Queue Meats, Sands End, Shellseekers, The Trading House, The Jugged Hare, Bleeding Heart Tavern, The Sun Tavern, The Robin, The Hawthorn, Royal Oak Marylebone, Old Tom's Bar, The Refinery Bankside and The Abbeville: named by one source each but no current Scotch egg on their own menus; not printed.",
+    "Telegraph (402) and Mr Porter (403) not read."
+  ],
+  "openVenueQuestions": [
+    "Holborn Dining Room's menu does not say what meat is in its £18 Scotch egg; earlier coverage describes rare-breed pork and white pudding."
+  ]
+}

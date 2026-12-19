@@ -435,6 +435,7 @@ A **fresh pasta counter** with the pasta made daily and sold by weight, plus a f
 - ☕ **[The Best Coffee in London](/articles/best-coffee-london/)**
 - 🍳 **[The Best Breakfast and Brunch in London](/articles/best-breakfast-brunch-london/)**
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
+- 🥚 **[The Best Scotch Eggs in London](/articles/best-scotch-eggs-london/)** — from Fortnum & Mason's food hall and the Ginger Pig's Borough counter to the pubs
 - 🛍️ **[London Markets by Day](/markets/)**
 - 🎨 **[Shoreditch Area Guide](/articles/shoreditch-area-guide/)**
 - 🛍️ **[Notting Hill Area Guide](/articles/notting-hill-area-guide/)**

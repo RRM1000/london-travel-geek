@@ -169,7 +169,7 @@ Landlord Heath Ball runs it with a wine list Hot Dinners calls legendary, and **
 
 *The Sunday roast at The Harwood Arms.*
 
-The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has been a director since 2009, and head chef Josh Cutress came from there too. **Game is the menu**: the **venison Scotch egg** is the thing to order at the bar, and Time Out's pick in the dining room was roast muntjac with celeriac and pickled pear. On a backstreet off Fulham Broadway.
+The one pub in London with a **Michelin star**. Brett Graham of The Ledbury has been a director since 2009, and head chef Josh Cutress came from there too. **Game is the menu**: the **venison Scotch egg** is the thing to order at the bar (more in our [Scotch eggs guide](/articles/best-scotch-eggs-london/)), and Time Out's pick in the dining room was roast muntjac with celeriac and pickled pear. On a backstreet off Fulham Broadway.
 
 **Two courses are £64, three £79.** Reservations open 90 days ahead, and **lunch is only on Friday and Saturday**; dinner runs Monday to Saturday, and Sunday brings a roast menu from noon to 8.15pm. Lunch is also served on Thursday 3, 10 and 17 December 2026. It is closed from 24 to 26 December 2026 and reopens at 4pm on 27 December, and New Year's Eve is a three-course menu at £120. The largest table seats eight, and a card is needed to book. You can bring one bottle of wine per person, at £40 corkage.
 

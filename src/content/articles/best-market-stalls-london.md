@@ -199,7 +199,7 @@ Italian gelato and gelato-filled crêpes, from a shop on Park Street rather than
 
 *Sausage rolls and Scotch eggs at The Ginger Pig.*
 
-A butcher's shop whose sausage roll is the thing to eat on the spot (£7 in June 2026). Mark Wiens and Through My Lens both stop for one. It is a butcher's counter, so you queue among people buying meat to cook at home. Open Tuesday to Saturday 9am to 5pm and Sunday 10am to 3pm.
+A butcher's shop whose sausage roll is the thing to eat on the spot (£7 in June 2026). Mark Wiens and Through My Lens both stop for one. It is a butcher's counter, so you queue among people buying meat to cook at home. Open Tuesday to Saturday 9am to 5pm and Sunday 10am to 3pm. Its Scotch egg, £5.50, is in our [best Scotch eggs in London](/articles/best-scotch-eggs-london/).
 
 ### Coffee at Borough
 

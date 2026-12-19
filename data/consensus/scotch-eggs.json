@@ -1,0 +1,465 @@
+{
+  "cuisine": "Scotch eggs",
+  "note": "Places named for their Scotch egg. A source that names a pub for its bar snacks counts only where it names the Scotch egg. The Scotch Egg Challenge is recorded once, under Restaurant magazine, with London placings from 2017, 2018, 2019 and 2022; Hot Dinners' and The Morning Advertiser's reports of the same results are syndication and do not count again.",
+  "recorded": "2026-12-19",
+  "knownGaps": [
+    "No Reddit (tier E) - blocked here.",
+    "The Scotch Egg Challenge has not run since 2022.",
+    "Telegraph (402) and Mr Porter (403) not read."
+  ],
+  "sources": [
+    {
+      "name": "The Scotch Egg Challenge 2017-2022 (reported by Restaurant magazine)",
+      "url": "https://www.restaurantonline.co.uk/Article/2022/06/21/Oliver-Marlowe-wins-Scotch-Egg-Challenge-2022/",
+      "tier": "A",
+      "note": "Judged cook-off founded by Oisín Rogers, hosted by Young's. London placings only. 2022 (20 June, the Guinea Grill, tenth anniversary): 1st The Hunter's Moon, 2nd Young's group chef Matt Sullivan (not a venue, not recorded), 3rd Holborn Dining Room. 2019 (10 April, Canonbury Tavern; https://www.restaurantonline.co.uk/Article/2019/04/11/Cracking-victory-for-Smoking-Goat-as-it-retains-Scotch-Egg-Challenge-to-spot/): 1st Smoking Goat, 2nd Montagu Arms (Hampshire, not recorded), 3rd Pidgin, highly commended Mac & Wild, most liked on social Holborn Dining Room. 2018 (21 Feb; Hot Dinners report https://www.hot-dinners.com/Gastroblog/Latest-news/smoking-goat-wins-the-2018-scotch-egg-challenge): 1st Smoking Goat, 2nd The Drapers Arms, joint 3rd Nanban (with Star Inn the City, York, not recorded). 2017 (8 Feb; Morning Advertiser report https://www.morningadvertiser.co.uk/Article/2017/02/09/Scotch-Egg-Challenge-2017-Drapers-Arms-named-winner/): 1st The Drapers Arms, 2nd Neil Rankin of Temper, 3rd MyPie. One source.",
+      "names": [
+        "The Hunter's Moon",
+        "Holborn Dining Room",
+        "Smoking Goat",
+        "Pidgin",
+        "Mac & Wild",
+        "The Drapers Arms",
+        "Nanban",
+        "Temper",
+        "MyPie"
+      ],
+      "quotes": {
+        "The Hunter's Moon": "Winner, Scotch Egg Challenge 2022: Oliver Marlowe and Hugh Beatson-Hird's 'Golden Egg' - Burford Brown egg, sausage meat with cured foie gras, white truffle, panko and gold leaf, with truffle mayonnaise and foie gras parfait.",
+        "Holborn Dining Room": "Third, Scotch Egg Challenge 2022 (Nokx Majozi: spiced beef and pork); most liked on social, 2019.",
+        "Smoking Goat": "Winner 2019 (Ali Borer, pork and offal laab egg) and 2018 (saffron egg, Tamworth pork, fermented crab).",
+        "Pidgin": "Third, 2019.",
+        "Mac & Wild": "Highly commended, 2019.",
+        "The Drapers Arms": "Winner 2017 (Gina Hopkins: pork, haggis, panko - 'third win in six years'); second 2018 (pork, chilli and fennel).",
+        "Nanban": "Joint third, 2018.",
+        "Temper": "Second, 2017 (Neil Rankin).",
+        "MyPie": "Third, 2017."
+      }
+    },
+    {
+      "name": "Hot Dinners - The best Scotch eggs in London",
+      "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-scotch-eggs-london-restaurants-pubs",
+      "note": "1 December 2020. Unordered.",
+      "names": [
+        "The Harwood Arms",
+        "Holborn Dining Room",
+        "The Guinea Grill",
+        "The Bull & Last",
+        "Jikoni"
+      ],
+      "quotes": {
+        "The Harwood Arms": "The venison Scotch egg.",
+        "Holborn Dining Room": "Calum Franklin's rare-breed pork and white pudding Scotch egg.",
+        "The Guinea Grill": "On the bar menu only.",
+        "Jikoni": "Prawn Scotch egg with banana ketchup, at brunch."
+      }
+    },
+    {
+      "name": "Hot Dinners - London's best gastropubs",
+      "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/london-s-best-gastropubs",
+      "note": "22 January 2026. Recorded here only for the five pubs it names for their Scotch egg. Same domain as the list above: one source.",
+      "names": [
+        "The Guinea Grill",
+        "The Bull & Last",
+        "The Princess of Shoreditch",
+        "The Cadogan Arms",
+        "The Harwood Arms"
+      ],
+      "quotes": {
+        "The Guinea Grill": "The bar snacks are well worth checking out, particularly the excellent scotch eggs.",
+        "The Bull & Last": "If it's on, their legendary scotch egg is an absolute must.",
+        "The Princess of Shoreditch": "Black pudding Scotch egg with brown sauce on the downstairs bar snacks menu.",
+        "The Cadogan Arms": "Bar snacks include an excellent black pudding Scotch egg.",
+        "The Harwood Arms": "The legendary venison Scotch eggs remain a must-have."
+      }
+    },
+    {
+      "name": "DesignMyNight - Best Scotch eggs in London",
+      "url": "https://www.designmynight.com/london/best-scotch-eggs-in-london",
+      "note": "Updated 2 December 2026. Unordered; mostly venues that take bookings through DesignMyNight.",
+      "names": [
+        "The Trading House",
+        "Dirty Dicks",
+        "The Jugged Hare",
+        "Lamb Tavern",
+        "The Castle, Islington",
+        "Old Tom's Bar",
+        "The Refinery, Bankside",
+        "The Abbeville",
+        "The Wigmore"
+      ],
+      "quotes": {
+        "The Trading House": "Cumberland Scotch egg.",
+        "The Jugged Hare": "Haggis Scotch egg with mint sauce.",
+        "Lamb Tavern": "Turkey Scotch egg.",
+        "The Refinery, Bankside": "Chorizo Scotch egg.",
+        "The Abbeville": "Scotch egg with coronation mayonnaise.",
+        "The Wigmore": "Masala Scotch egg."
+      }
+    },
+    {
+      "name": "Evening Standard - London Best: Scotch eggs",
+      "url": "https://www.standard.co.uk/going-out/foodanddrink/london-best-scotch-eggs-7487886.html",
+      "note": "Victoria Stewart, 2012. Unordered.",
+      "names": [
+        "The Bull & Last",
+        "Egg Boss",
+        "The Harwood Arms",
+        "Tsuru",
+        "Sands End"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Evening Standard - Rebecca Seal's top three Scotch eggs in London",
+      "url": "https://www.standard.co.uk/going-out/restaurants/rebecca-seals-top-three-scotch-eggs-in-london-9827009.html",
+      "note": "2014. Same domain: one source.",
+      "names": [
+        "Scotchtails",
+        "Satan's Whiskers",
+        "The Ginger Pig"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Evening Standard - London's best gastropub snacks",
+      "url": "https://www.standard.co.uk/going-out/bars/gastropub-snacks-london-pubs-b1223563.html",
+      "note": "22 April 2025. Recorded only for the pubs named for a Scotch egg. Same domain: one source.",
+      "names": [
+        "The Audley Public House",
+        "The Princess Victoria",
+        "The George, Fitzrovia",
+        "The Devonshire"
+      ],
+      "quotes": {
+        "The Audley Public House": "Among the best around: fatty, salty pork, jammy yolk.",
+        "The Princess Victoria": "Anthony Bourdain and Nigella Lawson have both eaten one.",
+        "The George, Fitzrovia": "Black pudding Scotch egg with Oxford sauce.",
+        "The Devonshire": "Scotch eggs 'lovingly and precisely made'."
+      }
+    },
+    {
+      "name": "Time Out - Your favourite Scotch eggs in London",
+      "url": "https://www.timeout.com/london/news/cracking-stuff-its-your-favourite-scotch-eggs-in-london-120120",
+      "note": "Readers' picks, 1 December 2020. Unordered.",
+      "names": [
+        "The Harwood Arms",
+        "Bleeding Heart Tavern",
+        "The Adam & Eve, Homerton",
+        "Scotchtails",
+        "Fortnum & Mason",
+        "The Pig and Butcher"
+      ],
+      "quotes": {
+        "Bleeding Heart Tavern": "Venison and cranberry.",
+        "The Adam & Eve, Homerton": "Cooked by The Cornwall Project."
+      }
+    },
+    {
+      "name": "Time Out - The best bar snacks in London",
+      "url": "https://www.timeout.com/london/bars-pubs/the-best-bar-snacks-in-london",
+      "note": "2015. Ranked. Same domain: one source.",
+      "names": [
+        "The Princess Victoria"
+      ],
+      "quotes": {
+        "The Princess Victoria": "#1 of 9: the Tamworth pork Scotch egg."
+      }
+    },
+    {
+      "name": "Time Out - Bar snacks are the new small plates",
+      "url": "https://www.timeout.com/london/news/bar-snacks-the-new-small-plates-070126",
+      "note": "1 July 2026. Same domain: one source.",
+      "names": [
+        "The Robin",
+        "The Hawthorn"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "The Infatuation - The best pub snacks in London",
+      "url": "https://www.theinfatuation.com/london/guides/best-pub-snacks",
+      "note": "19 October 2026. Recorded only for the Scotch egg entry.",
+      "names": [
+        "The Guinea Grill"
+      ],
+      "quotes": {
+        "The Guinea Grill": "Fist-sized, under a tenner, with a yolk 'as orange as a sunset'."
+      }
+    },
+    {
+      "name": "The Infatuation - Scotchtails review",
+      "url": "https://www.theinfatuation.com/london/reviews/scotchtails",
+      "note": "Same domain: one source.",
+      "names": [
+        "Scotchtails"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Eater London - The best pub food in London",
+      "url": "https://london.eater.com/maps/best-pub-food-london-scotch-egg-sausage-roll",
+      "note": "November 2018. Recorded only for pubs named for a Scotch egg.",
+      "names": [
+        "The Sun Tavern",
+        "The Royal Oak, Marylebone",
+        "The Wigmore"
+      ],
+      "quotes": {
+        "The Royal Oak, Marylebone": "'Nduja Scotch eggs.",
+        "The Wigmore": "Masala Scotch egg."
+      }
+    },
+    {
+      "name": "Eater London - The best egg dishes in London",
+      "url": "https://london.eater.com/maps/best-egg-dishes-london-hoppers-brat-barrafina",
+      "note": "Same domain: one source.",
+      "names": [
+        "Holborn Dining Room"
+      ],
+      "quotes": {
+        "Holborn Dining Room": "Monkshill Farm Scotch egg from a past Challenge champion."
+      }
+    },
+    {
+      "name": "MyLondon - I tried London's best Scotch egg",
+      "url": "https://www.mylondon.news/lifestyle/food-drink/i-tried-londons-best-scotch-24364689",
+      "note": "July 2022.",
+      "names": [
+        "Crown & Queue Meats"
+      ],
+      "quotes": {
+        "Crown & Queue Meats": "Cumberland, black pudding, and sweet potato and goat's cheese; £4.50 then."
+      }
+    },
+    {
+      "name": "MyLondon - North London's best pub",
+      "url": "https://www.mylondon.news/lifestyle/i-visited-north-londons-best-24236888",
+      "note": "June 2022. Same domain: one source.",
+      "names": [
+        "The Southampton Arms"
+      ],
+      "quotes": {
+        "The Southampton Arms": "Vegetarian Scotch eggs."
+      }
+    },
+    {
+      "name": "About Time - Top 10 Scotch eggs in London",
+      "url": "https://www.abouttimemagazine.co.uk/food/top-10-scotch-eggs-in-london/",
+      "note": "Undated, old; numbered but presented as a list, not a ranking. Many of these have closed.",
+      "names": [
+        "Grain Store",
+        "The Trading House",
+        "Scotchtails",
+        "Sands End",
+        "Bistro at 66",
+        "The Bull & The Hide",
+        "Rivington Grill",
+        "The Laughing Gravy",
+        "Tsuru",
+        "Bam-Bou",
+        "Ben's Canteen"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "The Handbook - London's best Scotch eggists",
+      "url": "https://www.thehandbook.com/london-guidebook/londons-best-scotch-eggists/",
+      "note": "2018. Unordered.",
+      "names": [
+        "Ben's Canteen",
+        "Sands End",
+        "Scotchtails"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Totally Tailored - Brilliantly British: London's best Scotch eggs",
+      "url": "https://totallytailored.com/brilliantly-british-londons-best-scotch-eggs/",
+      "note": "April 2024. Unordered.",
+      "names": [
+        "Shellseekers Market Kitchen",
+        "The Ginger Pig",
+        "Fortnum & Mason",
+        "Marks & Spencer",
+        "The Harwood Arms"
+      ],
+      "quotes": {
+        "Shellseekers Market Kitchen": "Borough Market, £6 then.",
+        "The Harwood Arms": "Venison with Oxford sauce, and a Glamorgan vegetarian version."
+      }
+    },
+    {
+      "name": "Becca Saud (Substack) - Discovering the perfect Scotch egg",
+      "url": "https://beccasaud.substack.com/p/discovering-the-perfect-scotch-egg",
+      "note": "August 2024. London entry only; the Turk's Head (Leeds) and Hazel (Glasgow) are not recorded.",
+      "names": [
+        "The Horseshoe, Hampstead"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "That Best Bite - A Scotch egg at the Princess Victoria",
+      "url": "https://thatbestbite.com/2023/02/03/a-scotch-egg-at-the-princess-victoria-in-shepherds-bush/",
+      "note": "February 2023.",
+      "names": [
+        "The Princess Victoria"
+      ],
+      "quotes": {
+        "The Princess Victoria": "With coronation mayonnaise."
+      }
+    },
+    {
+      "name": "The Fuschinis (YouTube)",
+      "url": "https://www.youtube.com/@TheFuschinis",
+      "note": "Video https://www.youtube.com/watch?v=bsol6MudZeo (2026).",
+      "names": [
+        "Fortnum & Mason"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Lewis Reviews (YouTube)",
+      "url": "https://www.youtube.com/@Lewis_Reviewz",
+      "note": "Video https://www.youtube.com/watch?v=9Y3M9vV71z4 (2026).",
+      "names": [
+        "Fortnum & Mason"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Roberts London (YouTube)",
+      "url": "https://www.youtube.com/@RobertsLondon",
+      "note": "Video https://www.youtube.com/watch?v=WFw85QxEXtQ (2016).",
+      "names": [
+        "Fortnum & Mason"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Darren John (YouTube)",
+      "url": "https://www.youtube.com/@DarrenJohn",
+      "note": "Video https://www.youtube.com/watch?v=U61MNTFPKMc (2022), Borough Market.",
+      "names": [
+        "The Ginger Pig"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "The Gourmet Plate (YouTube)",
+      "url": "https://www.youtube.com/@TheGourmetPlate",
+      "note": "Video https://www.youtube.com/watch?v=6hN1fDn5_ok (2023), Borough Market.",
+      "names": [
+        "The Ginger Pig"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Jeanelleats (YouTube)",
+      "url": "https://www.youtube.com/@Jeanelleats",
+      "note": "Video https://www.youtube.com/watch?v=KoUaNsCESqc (2019).",
+      "names": [
+        "Scotchtails"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Food Review Club (YouTube)",
+      "url": "https://www.youtube.com/@FoodReviewClubUK",
+      "note": "Video https://www.youtube.com/watch?v=3Y5_zlLFc1U (November 2025). Also posts as @foodreviewclub on TikTok: one creator, recorded once.",
+      "names": [
+        "The Cadogan Arms"
+      ],
+      "quotes": {
+        "The Cadogan Arms": "Black pudding Scotch egg."
+      }
+    },
+    {
+      "name": "Street Food Analysis (TikTok)",
+      "url": "https://www.tiktok.com/@streetfoodanalysis/video/7672742705901948182",
+      "note": "August 2026. Same creator as youtube.com/@streetfoodanalysis; recorded once.",
+      "names": [
+        "The Cadogan Arms"
+      ],
+      "quotes": {
+        "The Cadogan Arms": "Black pudding Scotch egg."
+      }
+    },
+    {
+      "name": "Laura Khoshaba (TikTok)",
+      "url": "https://www.tiktok.com/@laurakhoshaba/video/7718145703330991393",
+      "note": "December 2026.",
+      "names": [
+        "Fortnum & Mason"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Love and London (TikTok)",
+      "url": "https://www.tiktok.com/@loveandlondon/video/7702137538718240022",
+      "note": "October 2026. Same creator as loveandlondon.com; recorded once for this topic.",
+      "names": [
+        "Fortnum & Mason"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Harrison Webb (TikTok)",
+      "url": "https://www.tiktok.com/@harrisonwebb97/video/7714398015909416214",
+      "note": "December 2026. Same creator as youtube.com/@HarrisonWebb97; recorded once.",
+      "names": [
+        "The Harwood Arms"
+      ],
+      "quotes": {
+        "The Harwood Arms": "'Signature venison Scotch egg'."
+      }
+    }
+  ],
+  "declined": [
+    {
+      "name": "Daily Dish",
+      "why": "Content farm: near-identical 'best Scotch egg' lists for Florida, Ohio and Iowa, with errors."
+    },
+    {
+      "name": "Fernytide",
+      "why": "Content farm; a recipe page with no venues."
+    },
+    {
+      "name": "Curious Spoon",
+      "why": "Aggregator app listing, not an editorial pick."
+    },
+    {
+      "name": "@foodietravellersguide (TikTok)",
+      "why": "The Alma, Wandsworth Guinness Scotch egg - tagged '@Young's Pubs ad'. Paid placement."
+    },
+    {
+      "name": "@ollie_eats (TikTok)",
+      "why": "Marked '[ invite ]', and about ham, egg and chips. Hosted visit."
+    },
+    {
+      "name": "The Guardian (2024)",
+      "why": "News report of a Fortnum & Mason lab-grown egg trial, not a recommendation."
+    },
+    {
+      "name": "Food Network / Adam Richman",
+      "why": "Broadcast segment; the pub is not named."
+    },
+    {
+      "name": "Gary Eats (YouTube)",
+      "why": "Video not about the Scotch egg."
+    },
+    {
+      "name": "@almost.british and @snackeatingsnacks (TikTok)",
+      "why": "No venue named."
+    },
+    {
+      "name": "Time Out (2015) - What's your favourite Scotch egg?",
+      "why": "A question to readers; no venues named."
+    },
+    {
+      "name": "Hot Dinners - Scotch Egg Challenge 2022 and 2018 reports; Morning Advertiser 2017; Evening Standard and Telegraph 2018",
+      "url": "https://www.hot-dinners.com/2022062211505/Gastroblog/Latest-news/scotch-egg-challenge-winner-2022-hunters-moon",
+      "why": "Syndication of the Scotch Egg Challenge results, which are recorded once as the award."
+    }
+  ]
+}
