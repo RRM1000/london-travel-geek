@@ -87,10 +87,11 @@ const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >
 
 // ---------------------------------------------------------------- the weekend
 const GROUPS: { key: string; title: string; interests: string[]; types: string[]; cap: number }[] = [
-  { key: "sport", title: "Sport", interests: ["sport"], types: ["sport", "sporting-event"], cap: 5 },
   { key: "exhibitions", title: "Exhibitions", interests: ["art", "museums", "history-royalty"], types: ["exhibition", "installation", "ceremony"], cap: 6 },
   { key: "markets", title: "Markets and seasonal", interests: ["food-markets", "shopping", "family"], types: ["seasonal", "market"], cap: 6 },
   { key: "music", title: "Music, festivals and shows", interests: ["nightlife", "theatre", "film"], types: ["festival", "concert", "immersive-theatre", "dining-experience", "secret-cinema", "film"], cap: 6 },
+  // Sport last (Rob, 19 Dec 2026): most readers come for the rest.
+  { key: "sport", title: "Sport", interests: ["sport"], types: ["sport", "sporting-event"], cap: 5 },
 ];
 
 /** "Until 3 January", "Starts Friday 11 December, until 3 January", "Saturday 12 December". */
@@ -155,12 +156,12 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
     if (items.length) sections.push({ key: g.key, title: g.title, interests: g.interests, items });
   }
 
-  // One deal: a set menu, pre-theatre or kids-eat-free offer that runs on a weekend, at an open place, checked recently.
+  // Up to three deals of different kinds (brunch, a set menu, one for families) that run on a weekend, at an open place, checked recently.
   const deals = await query(
     `select d.id, d.place_name, d.type, d.offer, d.price, d.days, d.times, d.conditions, d.branches, d.source_url
        from deals d join places p on p.id = d.place_id
       where p.status = 'open' and d.source_url is not null and d.offer is not null
-        and d.type in ('set-menu','pre-theatre','kids-eat-free','day-deal','meal-deal')
+        and d.type in ('bottomless','set-menu','pre-theatre','kids-eat-free','day-deal','meal-deal','two-for-one')
         and (d.ends_on is null or d.ends_on >= $1::date) and (d.starts_on is null or d.starts_on <= $2::date)
         and d.last_checked >= $1::date - 60
       order by d.id`,
@@ -173,18 +174,23 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
     return /sat|sun|every ?day|daily|7 days|all week/i.test(days) && !/not available|not valid|excluding|except/i.test(cond)
       && !WORKING_NOTE.test(`${d.offer} ${days} ${cond}`) && /^https?:\/\//.test(String(d.source_url));
   });
-  if (weekendDeal.length) {
-    const d = weekendDeal[hash(fri) % weekendDeal.length];
-    const price = String(d.price ?? "").trim();
-    const offer = String(d.offer).replace(/\.$/, "");
-    const where = d.branches && !/^all$/i.test(String(d.branches)) ? ` (${String(d.branches)})` : "";
-    const when = [String(d.days ?? "").trim(), String(d.times ?? "").trim()].filter(Boolean).map((s, i) => (i ? s.charAt(0).toLowerCase() + s.slice(1) : s)).join(", ");
+  // One of each kind, rotated by the weekend so the picks change week to week.
+  const KINDS = [["bottomless"], ["set-menu", "pre-theatre", "meal-deal", "day-deal", "two-for-one"], ["kids-eat-free"]];
+  const picks = KINDS.map((types) => weekendDeal.filter((d) => types.includes(String(d.type))))
+    .filter((pool) => pool.length).map((pool) => pool[hash(fri) % pool.length]);
+  if (picks.length) {
     sections.push({
-      key: "deal", title: "One deal", interests: ["food-markets", "free"],
-      items: [{
-        title: `${d.place_name}${where}`, url: String(d.source_url),
-        text: `${offer}${price && !/^free$/i.test(price) && !offer.includes(price.split(/[ /]/)[0]) ? ` (${price})` : ""}.${when ? ` ${when}.` : ""}`,
-      }],
+      key: "deal", title: picks.length > 1 ? "Deals this weekend" : "One deal", interests: ["food-markets", "free"],
+      items: picks.map((d) => {
+        const price = String(d.price ?? "").trim();
+        const offer = String(d.offer).replace(/\.$/, "");
+        const where = d.branches && !/^all$/i.test(String(d.branches)) ? ` (${String(d.branches)})` : "";
+        const when = [String(d.days ?? "").trim(), String(d.times ?? "").trim()].filter(Boolean).map((s, i) => (i ? s.charAt(0).toLowerCase() + s.slice(1) : s)).join(", ");
+        return {
+          title: `${d.place_name}${where}`, url: String(d.source_url),
+          text: `${offer}${price && !/^free$/i.test(price) && !offer.includes(price.split(/[ /]/)[0]) ? ` (${price})` : ""}.${when ? ` ${when}.` : ""}`,
+        };
+      }),
       more: { text: "More restaurant deals.", url: `${SITE}/articles/restaurant-deals-london/` },
     });
   }
