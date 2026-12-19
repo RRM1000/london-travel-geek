@@ -5,8 +5,8 @@ description: "London gym chains compared on monthly price, joining fee, contract
 heroImage: "../../assets/articles/best-gyms-london/uk-fitness-club.jpg"
 heroImageAlt: "UK Fitness Club's East Ham gym floor under blue light: neon chevrons across a black ceiling, a long row of cross-trainers down the right and resistance machines along the left"
 publishedAt: 2026-09-11
-updatedAt: 2026-12-07
-reviewBy: 2027-01-25
+updatedAt: 2026-12-19
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -58,7 +58,7 @@ Ordered cheapest first within each block: budget chains, then mid-range, then pr
 | **UK Fitness Club** | 3 | £25.99–£29.99 | £15 or £20 | No contract, or 6/12 months upfront | No |
 | **énergie Fitness** | 18 | – | Often waived in offers | Both offered | No |
 | **Snap Fitness** | 10 | – | £30, waived at some clubs | Rolling or fixed term | No |
-| **Bannatyne** | 4 | £49.99–£69.99 | Waived in the current offer | – | Yes, all four |
+| **Bannatyne** | 4 | £49.99–£69.99 | – | – | Yes, all four |
 | **Fitness First** | 17 | £54–£120 | Charged | Minimum term, or monthly | 7 of 17 |
 | **Nuffield Health** | 33 | £77–£137 | **£29** (£39 at three City clubs) | 12 months, or rolling | **31 of 33** |
 | **Everlast Gyms** | 1 | From £100 | £20 | – | Yes, Chiswick |
@@ -76,6 +76,24 @@ Ordered cheapest first within each block: budget chains, then mid-range, then pr
 *Prices as listed by each operator in December 2026.*
 
 **Reading the "from" column.** Several floor prices are restricted tiers rather than a normal adult membership: Be Well's £15 is its disability membership, Everyone Active's £30 is swim-only at Porchester, Move Southwark's £31.99 is a concession rate, and Virgin Active's £160 is a twelve-month rate at two of the five London clubs that quote a price. The ceiling figures include multi-site tiers: Better's £72 is its UK-wide pass, and Third Space's £345 opens all seventeen clubs.
+
+**David Lloyd against Third Space**, the two premium chains with the most London clubs:
+
+| Brand | London clubs | Monthly | Joining fee | Pool | Contract | Cheapest way in |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Third Space** | 17 | £257–£345 | £100 (£200 all-clubs) | 11 of 17 | Rolling on notice, fixed term sold | £257 at Canary Wharf, City, Moorgate or Wood Wharf; no day pass, and a freeze costs £40 a month |
+| **David Lloyd** | 20 | On enquiry | On enquiry | Every club | 12 months, or 3 months | The Club tier, off-peak only: 11am–4pm weekdays and after 2pm at weekends, without racquets or spa |
+
+---
+
+## January 2027 joining offers
+
+London gym chains advertising a joining offer on 19 December 2026:
+
+- **Fitness4Less:** code **FUTURE** gives a reduced first month and **no joining fee** on a Flexible Monthly membership at selected clubs, until 31 December 2026; the normal rate starts with the January 2027 payment. {until=2026-12-31}
+- **Fitness First:** **two months at half price and no joining fee** for new members.
+- **PureGym:** students pay **no joining fee and up to 30% off the first six months**.
+- **JD Gyms** charges no joining fee all year, offer or not.
 
 ---
 
@@ -117,7 +135,7 @@ At Islington the ladder is **£109 off-peak, £128 Anytime, £150 rolling**, so 
 
 **Fitness First runs £54 at Brixton to £120 at Baker Street, London Bridge Cottons and Marylebone**, with Streatham at £65, Oxford Circus and The Strand at £75, and a cluster at £90. It charges a joining fee, paid upfront with the first payment. Multi-club access is included but tiered: "you can use any club at your membership tier or below". Liverpool Street advertises "from just £85 a month" and prices at £90.
 
-**Bannatyne has four London clubs and a pool at all of them**: Chingford has a 25-metre pool with sauna, steam and spa pool, Orpington 15 metres plus a Bannatyne Spa, and Grove Park and Maida Vale have swim timetables. Monthly prices are **£49.99 at Maida Vale and £69.99 at Grove Park**. Bannatyne is advertising no joining fee and half price for November at selected clubs.
+**Bannatyne has four London clubs and a pool at all of them**: Chingford has a 25-metre pool with sauna, steam and spa pool, Orpington 15 metres plus a Bannatyne Spa, and Grove Park and Maida Vale have swim timetables. Monthly prices are **£49.99 at Maida Vale and £69.99 at Grove Park**.
 
 **Everlast Gyms is the Sports Direct gym brand, and its only London club is from £100 a month.** At Chiswick Sports Ground, that is more than double a PureGym in the same postcode area and dearer than Nuffield at Ealing. It has a pool, aqua classes, Hyrox, reformer Pilates, ice baths and free parking, and the shortest hours of any chain here: **Mon–Thu 06:00–22:00, Fri to 21:00, weekends 08:00–18:00.**
 

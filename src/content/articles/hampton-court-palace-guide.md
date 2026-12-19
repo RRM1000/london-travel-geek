@@ -1,9 +1,9 @@
 ---
 title: "Hampton Court Palace: Tickets, Prices and How to Get There"
 seoTitle: "Hampton Court Palace 2027: Tickets, Prices & Hours"
-description: "Historic Royal Palaces' own 2026 prices for Hampton Court: adult tickets from £30 off-peak to £36 over Christmas, the train from Waterloo in 35 minutes, and what's included — the maze, the Tudor Kitchens and the Great Vine."
+description: "Hampton Court Palace tickets from £30 an adult, half price 6–24 January 2027 with code HCP50. Waterloo trains take 35 minutes; closed Mon–Tue in term time."
 publishedAt: 2026-06-21
-updatedAt: 2026-12-15
+updatedAt: 2026-12-19
 reviewBy: 2027-01-25
 sites:
   - london
@@ -48,6 +48,7 @@ Allow longer than you think. The Tudor Kitchens cover half an acre, the gardens 
 > 💡 **The Short Version:**
 > - **Price:** Adult £33.00 online off-peak / £36.00 peak to 3 January 2027, when the Winter Palace is included; £30.00 / £33.00 on standard pricing outside that period. Children (5–17) £16.50–£18.00, or £15.00–£16.50 on standard pricing; under-5s free. An optional 10% donation is added at checkout. Book direct through [Historic Royal Palaces](https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/) or buy it with an audio guide through <a href="https://www.getyourguide.com/london-l57/hampton-court-palace-entry-ticket-with-audio-guide-t1498698/?partner_id=WWP7I0R&cmp=hampton-court-palace-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court Palace Entry Ticket with Audio Guide on GetYourGuide</a>, from £30pp.
 > - **Getting there:** South Western Railway direct from **London Waterloo**, **35 minutes**, **Zone 6**, two trains an hour. In summer, a **riverboat from Westminster or Richmond** takes far longer but is part of the day out.
+> - **Opening days:** **closed Monday and Tuesday in school term time**; open daily in the Easter, summer, Christmas and half-term holidays. 10am–4pm, last entry 3pm.
 > - **Time needed:** **at least three hours**, four or more with the gardens and maze.
 > - **What's included:** The maze, the Tudor Kitchens, the Privy Garden and the Magic Garden come with standard admission. The Great Vine and Sunken Garden are closed 26 October–23 November.
 > - **Christmas:** The **Winter Palace** walkthrough (28 November 2026 – 3 January 2027) is included in admission, at a higher price (adult £33.00 / £36.00); the **ice rink** (from 20 November) is a separate ticket.

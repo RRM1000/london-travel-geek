@@ -293,7 +293,7 @@ A Fulham pub with an indoor garden on the ground floor and The Loft, a live spor
 
 ### Rugby
 
-The Six Nations runs from February to March, and the autumn internationals in November. Flat Iron Square, Brigadiers and the Faltering Fullback, above, are all on Time Out's rugby list.
+The Six Nations runs from February to March, and the autumn internationals in November; our [Six Nations guide](/articles/six-nations-london/) has the 2027 fixtures, the UK kick-off times and which pubs take bookings. Flat Iron Square, Brigadiers and the Faltering Fullback, above, are all on Time Out's rugby list.
 
 #### The Ship, Wandsworth — riverside, 13 screens
 
@@ -355,13 +355,13 @@ The Faltering Fullback (above) is the Irish family pub tied to London's Limerick
 
 *21–22 Maiden Lane, WC2E 7NA · Cited by 3 sources · #15 of 16, Time Out rugby pubs · [book a table](https://porterhouse.london/bookings/)*
 
-Irish-owned and founded in Dublin, with its Covent Garden pub open since 2000: a building of several bars and floors, a terrace, and 18 screens around the venue. It shows all major sporting events "particularly rugby"; Londonist says it shows hurling too, and DesignMyNight lists it for the GAA finals. It takes groups of 10 to 100. It closes at 10pm on Sundays.
+Irish-owned and founded in Dublin, with its Covent Garden pub open since 2000: a building of several bars and floors, a terrace, and 18 screens around the venue. It shows all major sporting events "particularly rugby"; Londonist says it shows hurling too, and DesignMyNight lists it for the GAA finals. It takes groups of 10 to 100, but no bookings at all on Saturdays or Sundays, when it is walk-in only. It closes at 10pm on Sundays.
 
 #### Gibney's, Old Street — the Irish basement bar
 
 *Basement, 70–74 City Road, EC1Y 2BJ · Cited by 2 sources · [book a table](https://www.sevenrooms.com/experiences/daffodilmulligan/gibneys-london-bookings-4936143358803968)*
 
-An Irish bar in the basement under Daffodil Mulligan, with live sport on screens and Irish and local live music Thursday to Saturday. It opens at 4pm Monday to Friday, at noon on Saturdays and at 2pm on Sundays, when it closes at 9pm. The Evening Standard lists it for Irish rugby fans.
+An Irish bar in the basement under Daffodil Mulligan, with live sport on screens and Irish and local live music Thursday to Saturday. It is closed on Mondays, opens at 4pm on Tuesdays, 2pm Wednesday to Friday, noon on Saturdays and 2pm on Sundays, when it closes at 9pm. The Evening Standard lists it for Irish rugby fans.
 
 ### Scotland and Wales
 

@@ -5,7 +5,7 @@ description: "Dog and pet-friendly London hotels by area, from free at Rosewood 
 heroImage: "../../assets/articles/dog-friendly-hotels-london/dog-on-hotel-bed.jpg"
 heroImageAlt: "A golden retriever lying on a bed with a grey star-print duvet, chin resting on its paw, in a softly lit room"
 publishedAt: 2026-09-27
-updatedAt: 2026-12-09
+updatedAt: 2026-12-19
 reviewBy: 2027-03-27
 sites: [london]
 canonicalSite: london
@@ -42,7 +42,7 @@ The rule most of them share is the one that shapes the trip: **you cannot leave 
 > - **Also free:** **[Kimpton Fitzroy London](hotel:kimpton-fitzroy-london)**.
 > - **By Hyde Park:** **[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)**, two minutes from the park.
 > - **By Kensington Gardens:** **[Royal Lancaster London](hotel:royal-lancaster-london)**, £25 a pet per day and three minutes from the gardens.
-> - **On a budget:** **[Travelodge](https://www.travelodge.co.uk/about/pet-friendly-hotels/)** takes pets in every room for a cleaning fee. **Premier Inn does not allow dogs**: it and hub take assistance dogs only.
+> - **Premier Inn or Travelodge?** **[Travelodge](https://www.travelodge.co.uk/about/pet-friendly-hotels/)** takes dogs in every room, up to two pets, for a cleaning fee per pet. **Premier Inn does not**: it and hub take trained assistance dogs only.
 > - **Planning:** most of these hotels forbid leaving a dog alone in the room, so plan museums and dinners around it, or book the hotel's sitter.
 
 | Hotel | Area | Fee | Limits | Watch out for |
@@ -88,6 +88,18 @@ The rule most of them share is the one that shapes the trip: **you cannot leave 
 **Where the dog can eat with you.** Rosewood, The Beaumont, Bankside Hotel and South Place let dogs into every bar and restaurant. The Langham, Mandarin Oriental, Royal Lancaster, Sea Containers, Egerton House and Bermondsey Square let them into some. The Stafford, The Milestone, Treehouse, Wilde and Travelodge keep them out of the dining rooms.
 
 **Tell the hotel before you arrive.** Most need notice to assign a pet-friendly room: South Place asks you to email reservations after booking, Wilde and Staycity take dog bookings by phone only, and Travelodge adds the pet as an extra when you book on its site.
+
+## Does Premier Inn allow dogs?
+
+No. **Premier Inn and hub by Premier Inn take [trained assistance dogs only](https://www.premierinn.com/gb/en/faq/smoking-and-pets.html)**: no pet dogs, no cats and no other animals, at any of their hotels. Travelodge is the budget chain that takes pets.
+
+| Budget chain | Pet dogs? | The rule |
+| --- | --- | --- |
+| **Premier Inn and hub** | No | Trained assistance dogs only |
+| **Travelodge** | Yes, every room | Up to two pets; a cleaning charge per pet, paid when you book; assistance dogs free |
+| **ibis (Accor)** | Hotel by hotel | ibis London Blackfriars says "Pets welcome"; ask each hotel |
+
+Our [Premier Inn vs Travelodge vs ibis comparison](/articles/premier-inn-vs-travelodge-vs-ibis-london/) sets the three chains' pet, breakfast and cancellation rules side by side.
 
 ## Five-star
 
@@ -346,17 +358,6 @@ The Red Carnation group runs five London hotels on one pet policy: **£50 a nigh
 *A room and the facade at Bermondsey Square.*
 
 ## Cheaper, and longer stays
-
-### Does Premier Inn allow dogs?
-
-No. **Premier Inn and hub by Premier Inn take [trained assistance dogs only](https://www.premierinn.com/gb/en/faq/smoking-and-pets.html)**: no pet dogs, no cats and no other animals, at any of their hotels. Travelodge is the budget chain that takes pets.
-
-| Budget chain | Pet dogs? | The rule |
-| --- | --- | --- |
-| **Premier Inn and hub** | No | Trained assistance dogs only |
-| **Travelodge** | Yes, every room | Up to two pets; a cleaning charge per pet, paid when you book; assistance dogs free |
-| **ibis (Accor)** | Hotel by hotel | ibis London Blackfriars says "Pets welcome"; ask each hotel |
- Our [Premier Inn vs Travelodge vs ibis comparison](/articles/premier-inn-vs-travelodge-vs-ibis-london/) sets the three chains' pet, breakfast and cancellation rules side by side.
 
 ### Travelodge: every room, every London hotel
 

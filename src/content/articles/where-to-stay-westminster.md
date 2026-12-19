@@ -121,7 +121,7 @@ Our [Westminster area guide](/articles/westminster-area-guide/) covers what to s
 
 *££ · Vauxhall Bridge Road, SW1V 1BB · Victoria 2 min*
 
-**[The July](hotel:the-july-london-victoria)** is an apartment hotel where even the 19 to 22 square metre Studio has a full kitchen. The **Family Apartment is 47 to 51 square metres for two adults and two children**; the cheaper Cosy Family Apartment is two small apartments joined by a private hallway, not one big room. There is a wheelchair-accessible apartment with a lowered kitchen, and the building has a gym, sauna and cold room.
+**[The July](hotel:the-july-london-victoria)** is an apartment hotel where even the 19 to 22 square metre Studio has a full kitchen. The **Family Apartment is 47 to 51 square metres for two adults and two children**; the cheaper Cosy Family Apartment is two small apartments joined by a private hallway, not one big room. There is a wheelchair-accessible apartment with a lowered kitchen, and the building has a gym, sauna and cold room. For a kitchen elsewhere in the centre, our guide to [apartment hotels in London](/articles/aparthotels-london/) lists the operators by area.
 
 <div class="photo-row">
 

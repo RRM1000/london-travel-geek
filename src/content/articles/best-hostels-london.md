@@ -1,7 +1,7 @@
 ---
 title: "The Best Hostels in London: What You Get Before You Book"
 seoTitle: "Best Hostels in London 2027: Female Dorms & Real Prices"
-description: "Fifteen London hostels compared on the things booking sites bury: which dorms are en-suite, which have real female-only rooms, the age limits that refuse you, and what costs extra at the desk."
+description: "London hostels from £11 a bed at Generator King's Cross, plus Wombat's, St Christopher's, YHA London Central and Astor Hyde Park's en-suite dorms from £22."
 heroImage: "../../assets/articles/pod-hotels-london/st-christophers-village-capsules.jpg"
 heroImageAlt: "A wall of white moulded sleeping capsules stacked two high inside a London hostel, each numbered, with a hexagonal window and a steel grab handle"
 publishedAt: 2026-06-07

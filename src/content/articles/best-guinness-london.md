@@ -211,7 +211,8 @@ Guinness published its first Harp Guide in December 2025: 35 British pubs judged
 - 🍺 **[Craft beer pubs](/articles/best-craft-beer-pubs-london/)**: CAMRA's branch winners and the Bermondsey Beer Mile.
 - 🏛️ **[Most beautiful pubs](/articles/most-beautiful-pubs-london/)**: protected Victorian interiors and gin palaces.
 - 📜 **[Historic pubs and dining rooms](/articles/historic-pubs-dining-rooms-london/)**: the pubs that predate the Great Fire.
-- 🏉 **[Sports bars](/articles/best-sports-bars-london/)**: where to watch the Six Nations and the football.
+- 🏉 **[Sports bars](/articles/best-sports-bars-london/)**: where to watch the football, the NFL and the darts.
+- 🏉 **[Where to watch the Six Nations](/articles/six-nations-london/)**: the 2027 kick-off times and the Irish pubs that show every match.
 - 🍽️ **[Gastropubs](/articles/best-gastropubs-london/)**: which pub dining rooms to book, including the Devonshire and the Cow.
 - 🗺️ **[Soho area guide](/articles/soho-area-guide/)**: the Toucan, the Devonshire and the streets around them.
 - 🍴 **[Eat in London](/articles/eat-in-london-guide/)**: every food and drink guide on the site.

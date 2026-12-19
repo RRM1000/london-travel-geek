@@ -57,9 +57,9 @@ Not sure which payment method to choose? Read the [complete Oyster card and cont
 
 This is the price companion to our [complete London transport overview](/articles/getting-around-london-transport-guide/). To choose between the Tube, Elizabeth line, DLR and Overground, see the [Tube and rail lines guide](/articles/london-tube-and-rail-lines-guide/), which covers which line goes where.
 
-## London bus fares 2026
+## How much is a bus fare in London?
 
-**A London bus or tram costs £1.85 a journey, and the Hopper fare makes every further bus or tram you board within one hour free; the daily cap is £5.55, the 7-Day Bus & Tram Pass £26.10 and the monthly pass £100.30.** The single fare rose from £1.75 and the cap from £5.25 on 1 November 2026. Buses and trams charge one flat fare at any time of day, however far you ride. They don't take cash: pay with contactless or Oyster.
+**A London bus or tram fare is £1.85 a journey, and the daily cap is £5.55.** The Hopper fare makes every further bus or tram you board within one hour free, the 7-Day Bus & Tram Pass costs £26.10 and the monthly pass £100.30. The single fare rose from £1.75 and the cap from £5.25 on 1 November 2026. Buses and trams charge one flat fare at any time of day, however far you ride. They don't take cash: pay with contactless or Oyster.
 
 | Ticket or cap | Adult price |
 | --- | ---: |

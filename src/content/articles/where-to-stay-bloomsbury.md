@@ -162,7 +162,7 @@ Immediately west of Zedwell and Gower Street, Fitzrovia swaps the museum crowd f
 
 ### Holborn — south over the boundary, for a kitchen or a courtyard
 
-**[Rosewood London](hotel:rosewood-london)**, entered through a carriageway into a Belle Époque courtyard on High Holborn, is walkable to both Bloomsbury and Covent Garden. For a kitchen rather than a bar, **[SACO Holborn](hotel:saco-holborn)** on Lamb's Conduit Street puts serviced apartments on a shopping street at Bloomsbury's edge — our [Bloomsbury area guide](/articles/bloomsbury-area-guide/) covers the street itself. Our [Covent Garden guide](/articles/where-to-stay-covent-garden/) has the rest of the Holborn comparison, including the identical room sold for less than its Covent Garden counterpart.
+**[Rosewood London](hotel:rosewood-london)**, entered through a carriageway into a Belle Époque courtyard on High Holborn, is walkable to both Bloomsbury and Covent Garden. For a kitchen rather than a bar, **[SACO Holborn](hotel:saco-holborn)** on Lamb's Conduit Street puts serviced apartments on a shopping street at Bloomsbury's edge — our [Bloomsbury area guide](/articles/bloomsbury-area-guide/) covers the street itself. Our [Covent Garden guide](/articles/where-to-stay-covent-garden/) has the rest of the Holborn comparison, including the identical room sold for less than its Covent Garden counterpart. For a kitchen elsewhere in central London, see our guide to [apartment hotels in London](/articles/aparthotels-london/).
 
 ### King's Cross — north, for an early train
 

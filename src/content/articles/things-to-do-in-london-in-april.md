@@ -51,7 +51,7 @@ April 2027 starts in the second week of the Easter school holidays and ends with
 
 ## The end of the Easter holidays
 
-**Easter Sunday was 28 March, so April 2027 has no bank holiday**; the next is Monday 3 May. The Easter school holidays in [Camden](https://www.camden.gov.uk/term-dates), Lambeth and Royal Greenwich run to **Friday 9 April**, and the summer term starts on Monday 12 April. The first nine days of the month are school-holiday busy at the family attractions; the second week is quieter. Our [London with children guide](/articles/london-with-children/) has what to book ahead.
+**Easter Sunday was 28 March, so April 2027 has no bank holiday**; the next is Monday 3 May. The Easter school holidays in [Camden](https://www.camden.gov.uk/term-dates), Lambeth and Royal Greenwich run to **Friday 9 April**, and the summer term starts on Monday 12 April. The first nine days of the month are school-holiday busy at the family attractions; the second week is quieter. Our [London with children guide](/articles/london-with-children/) has what to book ahead, and our [Easter in London guide](/articles/easter-in-london/) has the egg hunts and family days out of the Easter holidays.
 
 ## The Boat Race — Sunday 11 April
 

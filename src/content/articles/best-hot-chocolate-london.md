@@ -5,9 +5,9 @@ description: "Eight venues named by two or more independent sources, with what e
 heroImage: "../../assets/articles/best-hot-chocolate-london/italian-bear-chocolate-hero.webp"
 heroImageAlt: "A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer"
 publishedAt: 2026-09-07
-updatedAt: 2026-12-04
+updatedAt: 2026-12-19
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-30
+reviewBy: 2027-02-28
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -50,7 +50,7 @@ At the top of this list hot chocolate is closer to melted ganache in a cup, thic
 
 *Italian Bear's hot chocolate.*
 
-**41 Broadwick Street, W1F 9QL.** The thick Italian style from an old family recipe, in milk, dark or mixed milk and dark, and eaten with a spoon as much as drunk. Small **£4.90**, regular £6.50, large £7.50 on the November 2026 menu. A "Triple Chocolate" add-on is £2.
+**41 Broadwick Street, W1F 9QL.** The thick Italian style from an old family recipe, in milk, dark or mixed milk and dark, and eaten with a spoon as much as drunk. Small **£4.90**, regular £6.50, large £7.50 on the December 2026 menu. A "Triple Chocolate" add-on is £2.
 
 Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can be booked.** The shop is cash-free, adds a 10% service charge, and is a laptop-free zone from 3.30pm. There is a second shop at 29 Rathbone Place, W1T 1JG.
 
@@ -171,6 +171,15 @@ The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 
 **Single origin and dark** — [Andrea's](#andreas-hot-chocolate) for the cocoa itself, [Knoops](#knoops) if you want to pick the percentage yourself.
 
 **Topped and photogenic** — [Chin Chin](#chin-chin-dessert-club) for the marshmallow, [Mamasons](#mamasons-dirty-ice-cream) for the purple ube.
+
+---
+
+## Hot chocolate by area
+
+- **Soho and Chinatown:** [Italian Bear Chocolate](#italian-bear-chocolate), [Chin Chin Dessert Club](#chin-chin-dessert-club) and [Mamasons](#mamasons-dirty-ice-cream)
+- **Covent Garden:** [Knoops](#knoops) and [Badiani](#badiani)
+- **Shoreditch and Brick Lane:** [Dark Sugars](#dark-sugars-cocoa-house), and [Andrea's](#andreas-hot-chocolate) on Columbia Road on Sundays
+- **Notting Hill:** [Melt Chocolates](#melt-chocolates) and a [Knoops](#knoops) branch
 
 ---
 

@@ -3,7 +3,7 @@ title: "What's On at the Barbican: Concerts, Theatre, Film and How to Visit"
 seoTitle: "What's On at the Barbican: Tickets, Food, Getting There"
 description: "Every upcoming concert, play, film event and talk at the Barbican, updated daily, plus the £4 booking fee you avoid by buying at the desk, the £6 tickets for 16 to 29s, the bag rule, and where to eat before a show."
 publishedAt: 2026-06-10
-updatedAt: 2026-12-04
+updatedAt: 2026-12-19
 reviewBy: 2027-01-02
 heroImage: "../../assets/articles/barbican-centre-guide/barbican-lakeside-terrace.jpg"
 heroImageAlt: "The Barbican Centre's Lakeside Terrace on a sunny day, with people at benches and tables beside the fountains and the long balconied block of Barbican flats behind"
@@ -46,6 +46,15 @@ Booking online or by phone costs **£4 per transaction**, or **£1.50** for cine
 ![The Barbican Hall from the stalls before a concert: an audience taking its seats, empty chairs and music stands set out for an orchestra, and the LSO logo projected on the wooden wall behind the stage](../../assets/articles/barbican-centre-guide/barbican-hall-lso-stage.jpg)
 
 *The Barbican Hall before an LSO concert.*
+
+## Pay what you can tickets
+
+Two things at the Barbican are [priced Pay What You Can](https://www.barbican.org.uk/whats-on/series/pay-what-you-can) every week, from **£3** (December 2026):
+
+- **The Art Gallery**, every **Thursday 5pm to 8pm** and **Friday 11am to 1pm**. The exhibition showing now is *Robert Ryman: The Real Thing*, to Sunday 28 February 2027.
+- **One new-release film every Friday night.** You choose **£3, £6, £10, £14 or £16** when you book. The [Pay What You Can cinema page](https://www.barbican.org.uk/whats-on/series/pay-what-you-can-cinema-screenings) names the next film.
+
+Choose the price closest to what you can pay when you book the screening or the gallery slot.
 
 ## Getting there
 

@@ -1,10 +1,10 @@
 ---
 title: "London Eye Ticket Prices, Fast Track and Sunset Timing"
 seoTitle: "London Eye Price: From £29 Online, £39 at the Gate"
-description: "London Eye price: an adult ticket is from £29 online and £39 at the gate, a child from £26. What Fast Track adds, the sunset slot to book and the bundles."
+description: "London Eye price: adult from £29 online, £39 at the gate; child from £26. Closed 11 to 24 January 2027. Fast Track, the sunset slot and the bundles."
 publishedAt: 2026-09-19
-updatedAt: 2026-12-07
-reviewBy: 2026-12-24
+updatedAt: 2026-12-19
+reviewBy: 2027-01-04
 sites:
   - london
 canonicalSite: london
@@ -24,7 +24,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Thames_and_London_Eye_
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
-  - q: "How much are tickets for the London Eye in 2026?"
+  - q: "How much are tickets for the London Eye?"
     a: "Walk-up tickets cost £39 for an adult and £35 for a child aged 2 to 15. Booking online in advance drops that to from £29 and from £26, rising with demand. Flexi Fast Track costs from £49 online or £54 at the gate. Infants under 2 go free."
   - q: "Is Fast Track worth it on the London Eye?"
     a: "On quiet days the Standard queue is 20 to 30 minutes and Fast Track 5 to 10, so the upgrade buys at most 25 minutes for £15 to £20. At weekends and in school holidays Standard queues can run to an hour or more, which is when Fast Track pays."
@@ -59,7 +59,7 @@ faq:
 > - **Quietest times:** the first slot of the day or late towards closing, on a term-time weekday. Weekends, school holidays and summer are busiest. The time on your ticket is when you **join the queue**, not when you board.
 > - **Fast Track:** Standard queues run 20 to 30 minutes on a quiet day and 5 to 10 for Fast Track, rising to an hour or more at peak times. Flexi Fast Track costs **from £49 online / £54 at the gate** against Standard's **from £29 / £39**.
 > - **Sunset:** Book a slot **30 minutes before sunset** on your date. You board in daylight, reach the top at dusk and see Parliament and the bridges light up on the way down.
-> - **Closed:** on **25 December** and from **11 to 24 January 2027** for annual maintenance.
+> - **Closed:** on **25 December** and from **11 to 24 January 2027** for annual maintenance, reopening on 25 January.
 > - **Weather:** Tickets are non-refundable, but you can reschedule for free up to an hour before arrival (up to 24 hours, three times, on a multi-attraction ticket) through the booking portal.
 > - **Luggage:** Suitcases can't ride the wheel; the ticket hall stores them for **£5 an item (£25 overnight)** and takes buggies for free.
 
@@ -77,9 +77,9 @@ Tickets bought online are cheaper than at the gate, and the operator does not gu
 
 ---
 
-## 2026 ticket prices and booking options
+## Ticket prices and booking options
 
-The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing: tickets cost more at weekends, in school holidays and on peak summer dates.
+The London Eye is operated by **Merlin Entertainments** and uses dynamic pricing: tickets cost more at weekends, in school holidays and on peak summer dates. These are the prices on the [operator's tickets page](https://www.londoneye.com/tickets-and-prices/) on 19 December 2026.
 
 | Ticket Type | Adult (16+) | Child (2–15) | Under 2 | Key Details |
 | :--- | :--- | :--- | :--- | :--- |
@@ -98,6 +98,8 @@ Online tickets need a timed entry slot. The time is when you join the queue: you
 ---
 
 ## Opening hours and the flight
+
+> ⚠️ **Closed 11 to 24 January 2027.** The wheel shuts for its annual maintenance and reopens on Monday 25 January. It is also closed on Christmas Day.
 
 The wheel generally opens **10am to 8:30pm** at weekends, in school and bank holidays and from May to September, and **11am to 6pm** on quieter weekdays. Entry stops 30 to 45 minutes before closing.
 

@@ -309,7 +309,7 @@ A Hilton 0.2 miles from Tate Modern, with a **heated indoor pool**, a gym and a 
 
 *£££ · 1 and 2 Bear Gardens, SE1 9ED · Southwark, London Bridge and Blackfriars each under 10 min · [Hotels.com](hotel:native-bankside)*
 
-Studios and one-bedroom apartments with kitchens in a **restored Victorian tea warehouse** on Bear Gardens, a quiet lane behind Shakespeare's Globe. Studios run 23 to 33 m² and one-bedroom apartments 34 to 45 m², and they are **cleaned daily**, unlike most aparthotels. Bathrooms are shower only, with no bath.
+Studios and one-bedroom apartments with kitchens in a **restored Victorian tea warehouse** on Bear Gardens, a quiet lane behind Shakespeare's Globe. Studios run 23 to 33 m² and one-bedroom apartments 34 to 45 m², and they are **cleaned daily**, unlike most aparthotels. Bathrooms are shower only, with no bath. Our guide to [apartment hotels in London](/articles/aparthotels-london/) sets Native against Locke, Cheval, Staycity and the rest.
 
 <div class="photo-row">
 

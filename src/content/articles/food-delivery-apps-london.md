@@ -26,7 +26,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 faq:
   - q: "Which food delivery app is cheapest in London?"
-    a: "None of them publishes a flat price, so the cheapest is whichever shows the lowest total for your basket. Delivery fees depend on distance, service fees on the app and the basket, and the same restaurant can price its menu differently on each. Put the same basket in two apps and compare the total on the last screen, before you pay."
+    a: "On the fees the apps publish, usually Just Eat. Its service charge is 99p to £2.99 depending on the basket, where Uber Eats typically charges 10% of the basket and Deliveroo publishes no rate, so on a £30 order or more Just Eat's service charge is the lowest. Just Eat's Price Promise also pays twice the difference as a voucher if the restaurant's own site lists an item for less. Delivery fees depend on distance on all three and menu prices can differ between apps, so compare the total on the last screen before you pay."
   - q: "Is Deliveroo Plus or Uber One worth it?"
     a: "Both cost £4.99 a month, so each pays for itself once the delivery fees you stop paying add up to £4.99. At a £2.50 delivery fee that is two orders a month. Both waive delivery only on baskets over a minimum: £10 at restaurants on Deliveroo, £15 on Uber One."
   - q: "Can I order food delivery in London without an account?"
@@ -40,7 +40,7 @@ faq:
 ---
 
 > 💡 **The Short Version.**
-> - **Which app:** pick the one that lists the restaurant you want, then compare the total on the last screen before you pay.
+> - **Usually cheapest:** **Just Eat**, on the fees the apps publish. Its service charge is capped at £2.99, where Uber Eats takes about 10% of the basket (£3 or more on a £30 order) and Deliveroo publishes no rate, and its Price Promise pays twice the difference as a voucher if the restaurant's own site lists an item for less. Delivery fees vary with distance on all three, so compare the total on the last screen before you pay.
 > - **Visitors:** **Just Eat** lets you check out as a guest, with no account, paying by card, Apple Pay, Google Pay or PayPal.
 > - **Locals who order often:** **Deliveroo Plus** (£4.99 a month) and **Uber One** (£4.99 a month or £49.99 a year) waive delivery on baskets over £10 and £15, and pay back once the fees you skip reach £4.99, which is two orders at a £2.50 fee. **Just Eat+** does the same over £15.
 > - **Collecting it yourself:** this skips the delivery fee on all three.

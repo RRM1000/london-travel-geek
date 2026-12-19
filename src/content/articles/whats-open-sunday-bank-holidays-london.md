@@ -83,6 +83,8 @@ On a bank holiday:
 - **Pubs and restaurants** are open.
 - **Engineering works** on the Tube and rail are often scheduled for bank holiday weekends, with whole sections of lines closed. Check [TfL's status page](https://tfl.gov.uk/tube-dlr-overground/status/) before you travel.
 
+Easter 2027 runs from Good Friday, 26 March, to Easter Monday, 29 March; our [Easter in London guide](/articles/easter-in-london/) has the services, the egg hunts and what opens on Easter Sunday.
+
 The summer bank holiday weekend is also **Notting Hill Carnival**, on Sunday 29 and Monday 30 August 2027, when the stations around Notting Hill close or go exit-only. Our [Notting Hill Carnival guide](/articles/notting-hill-carnival/) has the details.
 
 ## Christmas Day and Boxing Day

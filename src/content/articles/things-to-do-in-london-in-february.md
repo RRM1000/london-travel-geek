@@ -80,7 +80,7 @@ February opens with Lunar New Year in Chinatown, puts England v France at Twicke
 
 > ⚠️ **Arrive at least an hour before kick-off.** Entry is only through the gate printed on your ticket, and it isn't guaranteed in the last 60 minutes. Twickenham station is the bottleneck afterwards; Whitton, 20 minutes' walk west, has no ticket gates.
 
-Gates open three and a half hours before an England international. Near the station, **[The Cabbage Patch](https://www.cabbagepatch.co.uk/)** on London Road is the Fuller's rugby pub, with big screens and an 11am Saturday opening, and **[The William Webb Ellis](https://www.jdwetherspoon.com/pubs/the-william-webb-ellis-twickenham)**, the Wetherspoon on the same road, opens at 8am. Trains, the shuttle bus, the parking zone and the bag rules are in our [Twickenham Stadium guide](/articles/twickenham-stadium-travel-guide/).
+Gates open three and a half hours before an England international. Near the station, **[The Cabbage Patch](https://www.cabbagepatch.co.uk/)** on London Road is the Fuller's rugby pub, with big screens and an 11am Saturday opening, and **[The William Webb Ellis](https://www.jdwetherspoon.com/pubs/the-william-webb-ellis-twickenham)**, the Wetherspoon on the same road, opens at 8am. Trains, the shuttle bus, the parking zone and the bag rules are in our [Twickenham Stadium guide](/articles/twickenham-stadium-travel-guide/). Without a ticket, our [Six Nations guide](/articles/six-nations-london/) has every kick-off time and the London pubs showing the matches.
 
 ## February half term — 15 to 19 February
 

@@ -53,7 +53,7 @@ heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/3.0/
 | Sun 21 Mar | **Carabao Cup final** | Wembley Stadium | [EFL](https://www.efl.com/competitions/carabao-cup/): sold through the two finalists once they are known |
 | Tue 30 Mar, 19:45 | **England v Norway**, UEFA Nations League quarter-final | Wembley Stadium | [Wembley Stadium](https://www.wembleystadium.com/events/2027/England-v-Norway): England+ members first; general sale on Ticketmaster from midday, Thursday 17 December 2026 |
 
-England's other two Six Nations games are away: Ireland on Friday 5 February and Wales on Saturday 6 March. Twickenham's gates, bag rules and the station queues are in our [Twickenham Stadium travel guide](/articles/twickenham-stadium-travel-guide/).
+England's other two Six Nations games are away: Ireland on Friday 5 February and Wales on Saturday 6 March; our [Six Nations guide](/articles/six-nations-london/) has all 15 kick-off times and the pubs showing them. Twickenham's gates, bag rules and the station queues are in our [Twickenham Stadium travel guide](/articles/twickenham-stadium-travel-guide/).
 
 ## April
 

@@ -59,7 +59,7 @@ March 2027 has the last Six Nations weekend, St Patrick's Day in Trafalgar Squar
 
 > ⚠️ **Large shops close on Easter Sunday.** Shops over 280 square metres must close by law, which takes in the department stores and most big supermarkets. Smaller shops, pubs and restaurants can open. [GOV.UK](https://www.gov.uk/trading-hours-for-retailers-the-law) has the rule.
 
-The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes only on 24 to 26 December and 1 January, so it is open all weekend. **St Paul's Cathedral opens for sightseeing Monday to Saturday only**, so Easter Sunday there means a service rather than a ticketed visit. With children, our [London with children guide](/articles/london-with-children/) has what is worth the queues.
+The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes only on 24 to 26 December and 1 January, so it is open all weekend. **St Paul's Cathedral opens for sightseeing Monday to Saturday only**, so Easter Sunday there means a service rather than a ticketed visit. Our [Easter in London guide](/articles/easter-in-london/) has the egg hunts, the Good Friday Passion play in Trafalgar Square and the Easter services. With children, our [London with children guide](/articles/london-with-children/) has what is worth the queues.
 
 ## Mothering Sunday — 7 March
 
@@ -73,7 +73,7 @@ The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes
 
 ### England v Scotland at Twickenham — Saturday 13 March
 
-**England's last Six Nations game of 2027 is against Scotland at Allianz Stadium, Twickenham, on Saturday 13 March at 4.40pm**, with tickets from [England Rugby](https://www.englandrugby.com/tickets). England are away to Wales the week before, on Saturday 6 March. Gates, bag rules and the station queues are in our [Twickenham Stadium travel guide](/articles/twickenham-stadium-travel-guide/).
+**England's last Six Nations game of 2027 is against Scotland at Allianz Stadium, Twickenham, on Saturday 13 March at 4.40pm**, with tickets from [England Rugby](https://www.englandrugby.com/tickets). England are away to Wales the week before, on Saturday 6 March, and the pubs showing both games are in our [Six Nations guide](/articles/six-nations-london/). Gates, bag rules and the station queues are in our [Twickenham Stadium travel guide](/articles/twickenham-stadium-travel-guide/).
 
 ### The Carabao Cup final — Sunday 21 March
 

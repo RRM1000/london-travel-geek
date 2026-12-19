@@ -110,7 +110,7 @@ Grades by size: **Classic Single 11 sq m, Classic Double 13 sq m**, then Superio
 
 *About £185 · Studios with full kitchens · 11 Adam Street, WC2N 6AA · Charing Cross 5 min · [Hotels.com](hotel:wilde-aparthotels-covent-garden)*
 
-Studio apartments with fully fitted kitchens on Adam Street, a turning off the Strand with theatres across the road. It is the only property in this guide with a kitchen, which saves eating out three times a day.
+Studio apartments with fully fitted kitchens on Adam Street, a turning off the Strand with theatres across the road. It is the only property in this guide with a kitchen, which saves eating out three times a day. Our guide to [apartment hotels in London](/articles/aparthotels-london/) compares it with the other operators' studios and family apartments.
 
 **The ceiling is three people, and it catches families out.** The unit list runs Wilde Bedroom, Studio, Twin Studio and Superior Studio, plus a Hideaway version of the first two, and the largest of them sleeps three. There is no two-bedroom apartment at this address. A family of four needs two units or a different hotel.
 

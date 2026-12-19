@@ -313,7 +313,7 @@ It is a working East End high street rather than a going-out district. **Whitech
 
 ### Hackney and Dalston — north, better value
 
-**Staycity Aparthotels Dalston** is about £130 for an apartment with a kitchen, which suits a stay of more than two nights or a family.
+**Staycity Aparthotels Dalston** is about £130 for an apartment with a kitchen, which suits a stay of more than two nights or a family. Our guide to [apartment hotels in London](/articles/aparthotels-london/) compares Staycity with the other operators.
 
 ![A studio at Staycity Aparthotels Dalston with a kitchenette and a bed, showing the apartment-style layout](../../assets/articles/where-to-stay-shoreditch/staycity-dalston-room.jpg)
 
