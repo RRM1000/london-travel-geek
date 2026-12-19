@@ -10,6 +10,9 @@
 //        GET returns the draft for the approve page. POST {intro} saves the intro, approves the edition (once:
 //        only a draft can be approved) and starts the first batch of sends. Public: the token is the secret, and
 //        the browser calls it through the mailer-approve function.
+//   /weekly-autoapprove?kind=weekend[&atLondon=9][&dry=1]
+//        Approves and starts sending a previewed draft that nobody approved by its day: the weekend edition at
+//        09:00 London on its Friday (Rob, 19 Dec 2026). Run by cron.
 //   /weekly-send[?kind=][&atLondon=9][&dry=1]
 //        Sends every approved edition to the confirmed subscribers on that list, in each reader's section order,
 //        at most RUN_CAP (250) emails a run and never past Brevo's 300 a day. Run daily by cron; what is left goes
@@ -31,6 +34,8 @@ const isKind = (k: unknown): k is Kind => (KINDS as readonly string[]).includes(
 const TOKEN = /^[a-f0-9]{64}$/;
 const editorEmail = () => (Deno.env.get("EDITOR_EMAIL") ?? "").trim() || "events@londontravelgeek.co.uk";
 const CONCURRENCY = 5;
+/** Kinds that go out by themselves if nobody approves them by the morning of their week_of. */
+const AUTO_SEND: Partial<Record<Kind, string>> = { weekend: "If you do nothing, it goes out by itself at 9am on Friday." };
 
 // deno-lint-ignore no-explicit-any
 type Row = Record<string, any>;
@@ -106,9 +111,9 @@ const draft: Route = {
       unsubscribeUrl: `${SITE}/newsletter/unsubscribe/`,
       banner: {
         heading: "Draft for your review.",
-        html: p(`This goes to ${count ?? 0} confirmed ${count === 1 ? "subscriber" : "subscribers"} on the ${esc(kind)} list. Open the link to edit the intro, then approve it. Nothing is sent until you do. `) +
+        html: p(`This goes to ${count ?? 0} confirmed ${count === 1 ? "subscriber" : "subscribers"} on the ${esc(kind)} list. Open the link to edit the intro, then approve it. ${AUTO_SEND[kind] ?? "Nothing is sent until you do."} `) +
           button(approveUrl, "Approve and send"),
-        text: `This goes to ${count ?? 0} confirmed subscribers on the ${kind} list. Open the link to edit the intro, then approve it. Nothing is sent until you do.\nApprove and send: ${approveUrl}`,
+        text: `This goes to ${count ?? 0} confirmed subscribers on the ${kind} list. Open the link to edit the intro, then approve it. ${AUTO_SEND[kind] ?? "Nothing is sent until you do."}\nApprove and send: ${approveUrl}`,
       },
     });
     await sendMail({ to: editorEmail(), subject: `[Review] ${mail.subject}`, html: mail.html, text: mail.text, unsubscribeUrl: `${SITE}/newsletter/unsubscribe/`, tags: [`${kind}-preview`] });
@@ -194,8 +199,29 @@ const approve: Route = {
   },
 };
 
+// ---------------------------------------------------------------- auto-approve
+const autoApprove: Route = {
+  handler: async ({ url, db, json }) => {
+    if (wrongHour(url)) return json({ ok: true, skipped: "not the London hour" });
+    const kind = url.searchParams.get("kind");
+    if (!isKind(kind) || !AUTO_SEND[kind]) return json({ ok: false, error: "kind does not auto-send" }, 400);
+    const dry = url.searchParams.get("dry") === "1";
+    const today = londonToday();
+    const { data: ed } = await db.from("newsletter_editions").select("*").eq("kind", kind).eq("week_of", today)
+      .eq("status", "draft").not("preview_sent_at", "is", null).maybeSingle();
+    if (!ed) return json({ ok: true, nothing: true, weekOf: today });
+    if (dry) return json({ ok: true, dry: true, wouldApprove: ed.subject });
+    const { data: won } = await db.from("newsletter_editions")
+      .update({ status: "approved", approved_at: new Date().toISOString() })
+      .eq("id", ed.id).eq("status", "draft").select("*").maybeSingle();
+    if (!won) return json({ ok: true, nothing: true, weekOf: today });
+    return json({ ok: true, autoApproved: won.subject, batch: await sendBatch(db, won) });
+  },
+};
+
 export const routes: Record<string, Route> = {
   "/weekly-draft": draft,
   "/weekly-approve": approve,
   "/weekly-send": send,
+  "/weekly-autoapprove": autoApprove,
 };

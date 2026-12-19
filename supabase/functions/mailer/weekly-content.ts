@@ -2,7 +2,7 @@
 // function and scripts/mailer/preview-weekly.mjs both import it.
 //
 //   weekend  "This weekend in London"  drafted Thursday: recommended events running Friday to Sunday,
-//                                      one deal, one new guide
+//                                      up to three deals, one new guide
 //   on-sale  "On sale this week"       drafted Monday: tickets going on sale in the next ten days
 //
 // An edition is stored as {subject, intro, sections[]}. Sections carry the interests they serve, so the
@@ -117,42 +117,79 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
   );
   const guides = new Set((await query("select slug from articles where not draft")).map((r) => String(r.slug)));
 
+  // What the last two editions that went out already carried. Anything in both is left out this week, so a long
+  // run appears at most two weekends in a row (Rob, 19 Dec 2026) and the space goes to something new.
+  const prior = await query(
+    `select sections from newsletter_editions
+      where kind = 'weekend' and week_of < $1::date and status in ('approved', 'sent')
+      order by week_of desc limit 2`,
+    [fri],
+  );
+  const titlesOf = (secs: any) => new Set<string>((Array.isArray(secs) ? secs : [])
+    .filter((s: any) => !["deal", "guide", "links"].includes(s.key))
+    .flatMap((s: any) => (s.items ?? []).map((i: any) => String(i.title).toLowerCase())));
+  const [last, before] = [titlesOf(prior[0]?.sections), titlesOf(prior[1]?.sections)];
+  const shownTwice = (name: string) => prior.length === 2 && last.has(name) && before.has(name);
+
+  const groupOf = (e: any) => GROUPS.find((g) => g.types.includes(String(e.type)));
+  const isFree = (e: any) => priceNote(e.attributes ?? {}) === "Free.";
+  // On only this weekend: the whole run falls between Friday and Sunday.
+  const onlyThisWeekend = (e: any) => e.starts_on >= fri && String(e.ends_on ?? e.starts_on) <= sun;
+
   const sections: EditionSection[] = [];
   const seen = new Set<string>();
-  for (const g of GROUPS) {
-    const rows = events.filter((e) => g.types.includes(String(e.type)));
-    // One-off and newly starting events first, then what is closing soonest; a run that has been on for months goes last.
-    rows.sort((a, b) => {
-      const rank = (e: any) => (e.starts_on >= fri ? 0 : 1);
-      return rank(a) - rank(b) || String(a.ends_on ?? a.starts_on).localeCompare(String(b.ends_on ?? b.starts_on)) || String(a.name).localeCompare(String(b.name));
-    });
+  // One-off and newly starting events first, then what is closing soonest; a run that has been on for months goes last.
+  const bySoonest = (a: any, b: any) => {
+    const rank = (e: any) => (e.starts_on >= fri ? 0 : 1);
+    return rank(a) - rank(b) || String(a.ends_on ?? a.starts_on).localeCompare(String(b.ends_on ?? b.starts_on)) || String(a.name).localeCompare(String(b.name));
+  };
+
+  function toItem(e: any): EditionItem | null {
+    const g = groupOf(e);
+    if (!g) return null;
+    const key = String(e.name).toLowerCase();
+    if (seen.has(key) || shownTwice(key)) return null;
+    // An entry has to say what the thing is. Major sport comes from the calendar with no write-up and is let through.
+    if (!brief(e.attributes?.["Why Go"]) && g.key !== "sport") return null;
+    seen.add(key);
+    const a = e.attributes ?? {};
+    const guideSlug = String(a.guide || a["Area Guide"] || "").trim();
+    const own = guideSlug && guides.has(guideSlug) ? `${SITE}/articles/${guideSlug}/` : "";
+    const url = own || (g.key === "sport" ? `${SITE}/whats-on/big-events/` : `${SITE}/whats-on/`);
+    const venue = e.venue_name ? `At ${String(e.venue_name).replace(/\.$/, "")}.` : "";
+    const why = brief(a["Why Go"]);
+    const price = priceNote(a);
+    const priceDup = !price || (!!why && (price === "Free." ? /\bfree\b/i.test(why) : why.includes(price.replace(/\.$/, "").slice(0, 12))));
+    // A ballot, resale or queue note is what decides a visit, so it is kept when the write-up has one.
+    const op = brief(a["Operational Summary"], 200).split(/(?<=[.!?])\s/)[0];
+    const decisive = /ballot|resale|sold out|waiting list|cancel|queue|arrive|doors/i.test(op) ? op : "";
+    const parts = [why || venue, priceDup ? "" : price, decisive ? "" : bookingNote(a), decisive].filter(Boolean);
+    const ticket = String(a["Booking URL"] || "").trim() || (/required|recommended/i.test(String(a["Booking Required"] ?? "")) ? String(e.url || a.Website || "").trim() : "");
+    return {
+      title: String(e.name), url, when: whenLabel(e.starts_on, e.ends_on, fri),
+      text: parts.join(" "),
+      ...(ticket && /^https?:\/\//.test(ticket) ? { ticketUrl: ticket, ticketLabel: "Venue's booking page" } : {}),
+    };
+  }
+  function pick(rows: any[], cap: number): EditionItem[] {
     const items: EditionItem[] = [];
-    for (const e of rows) {
-      const key = String(e.name).toLowerCase();
-      if (seen.has(key)) continue;
-      // An entry has to say what the thing is. Major sport comes from the calendar with no write-up and is let through.
-      if (!brief(e.attributes?.["Why Go"]) && g.key !== "sport") continue;
-      seen.add(key);
-      const a = e.attributes ?? {};
-      const guideSlug = String(a.guide || a["Area Guide"] || "").trim();
-      const own = guideSlug && guides.has(guideSlug) ? `${SITE}/articles/${guideSlug}/` : "";
-      const url = own || (g.key === "sport" ? `${SITE}/whats-on/big-events/` : `${SITE}/whats-on/`);
-      const venue = e.venue_name ? `At ${String(e.venue_name).replace(/\.$/, "")}.` : "";
-      const why = brief(a["Why Go"]);
-      const price = priceNote(a);
-      const priceDup = !price || (!!why && (price === "Free." ? /\bfree\b/i.test(why) : why.includes(price.replace(/\.$/, "").slice(0, 12))));
-      // A ballot, resale or queue note is what decides a visit, so it is kept when the write-up has one.
-      const op = brief(a["Operational Summary"], 200).split(/(?<=[.!?])\s/)[0];
-      const decisive = /ballot|resale|sold out|waiting list|cancel|queue|arrive|doors/i.test(op) ? op : "";
-      const parts = [why || venue, priceDup ? "" : price, decisive ? "" : bookingNote(a), decisive].filter(Boolean);
-      const ticket = String(a["Booking URL"] || "").trim() || (/required|recommended/i.test(String(a["Booking Required"] ?? "")) ? String(e.url || a.Website || "").trim() : "");
-      items.push({
-        title: String(e.name), url, when: whenLabel(e.starts_on, e.ends_on, fri),
-        text: parts.join(" "),
-        ...(ticket && /^https?:\/\//.test(ticket) ? { ticketUrl: ticket, ticketLabel: "Venue's booking page" } : {}),
-      });
-      if (items.length >= g.cap) break;
+    for (const e of [...rows].sort(bySoonest)) {
+      const it = toItem(e);
+      if (it) items.push(it);
+      if (items.length >= cap) break;
     }
+    return items;
+  }
+
+  // 1. Only this weekend: one-offs and short runs that will be gone by Monday. Always first (orderSections pins it).
+  const only = pick(events.filter(onlyThisWeekend), 6);
+  if (only.length) sections.push({ key: "only", title: "Only this weekend", interests: [], items: only });
+  // 2. Free this weekend.
+  const free = pick(events.filter(isFree), 5);
+  if (free.length) sections.push({ key: "free", title: "Free this weekend", interests: ["free"], items: free });
+  // 3. The rest by kind; sport last (Rob, 19 Dec 2026).
+  for (const g of GROUPS) {
+    const items = pick(events.filter((e) => g.types.includes(String(e.type))), g.cap);
     if (items.length) sections.push({ key: g.key, title: g.title, interests: g.interests, items });
   }
 
@@ -211,7 +248,7 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
     });
   }
 
-  const n = sections.filter((s) => ["sport", "exhibitions", "markets", "music"].includes(s.key)).reduce((t, s) => t + s.items.length, 0);
+  const n = sections.filter((s) => ["only", "free", "sport", "exhibitions", "markets", "music"].includes(s.key)).reduce((t, s) => t + s.items.length, 0);
   // One closing link rather than one under every section. A section with no title and no items prints only this.
   sections.push({ key: "links", title: "", interests: [], items: [], more: { text: "Everything on, by date, is on What's On.", url: `${SITE}/whats-on/` } });
   const span = sameMonth(fri, sun) ? `${weekday(fri)} ${Number(fri.slice(8))} to ${weekday(sun)} ${dayMonth(sun)}` : `${longDay(fri)} to ${longDay(sun)}`;
@@ -313,6 +350,6 @@ export async function buildOnSale(fetchJson: FetchJson, today: string): Promise<
 /** Sections that match the reader's interests come first, most matches first; ties keep the edition's order. */
 export function orderSections(sections: EditionSection[], interests: string[]): EditionSection[] {
   const mine = new Set(interests.map((i) => i.toLowerCase()));
-  const score = (s: EditionSection) => s.interests.filter((i) => mine.has(i)).length;
+  const score = (s: EditionSection) => (s.key === "only" ? 1000 : s.interests.filter((i) => mine.has(i)).length);
   return sections.map((s, i) => ({ s, i })).sort((a, b) => score(b.s) - score(a.s) || a.i - b.i).map((x) => x.s);
 }
