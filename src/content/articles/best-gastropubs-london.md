@@ -468,6 +468,7 @@ Named by five or six sources each, without a full entry here.
 
 - ⚽ **[Sports Bars in London](/articles/best-sports-bars-london/)** — where to watch football, rugby and the NFL, and which bars take bookings
 - 🍖 **[The Best Sunday Roast in London](/articles/best-sunday-roast-london/)**
+- 🥧 **[The Best Pies in London](/articles/best-pies-london/)** — pie and mash shops from M. Manze to Goddards, plus pub pies, fish pie and pork pies
 - 🛏️ **[Pubs with Rooms in London](/articles/pubs-with-rooms-london/)** — The Bull & Last, The Grazing Goat and The Orange let rooms upstairs
 - 🍻 **[The Most Beautiful Pubs in London](/articles/most-beautiful-pubs-london/)**
 - 🏛️ **[London's Historic Pubs and Dining Rooms](/articles/historic-pubs-dining-rooms-london/)**

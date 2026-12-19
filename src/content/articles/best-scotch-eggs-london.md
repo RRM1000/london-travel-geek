@@ -36,7 +36,7 @@ Most of London's best-known Scotch eggs are bar snacks in gastropubs, fried to o
 > - **The pub egg to cross town for:** **[The Harwood Arms](#the-harwood-arms)** in Fulham, 5 sources. Venison Scotch egg, £12, from London's only Michelin-starred pub.
 > - **The most recent competition winner:** **[The Hunter's Moon](#the-hunters-moon)** on Fulham Road won the 2022 Scotch Egg Challenge. Its egg is now mutton and leek.
 > - **At a market:** **[The Ginger Pig](#the-ginger-pig)**, Borough Market, 4 sources. £5.50, closed Mondays.
-> - **In Mayfair:** **[The Guinea Grill](#the-guinea-grill)**, £7.50 from the bar menu. Closed Sundays.
+> - **In Mayfair:** **[The Guinea Grill](#the-guinea-grill)**, £7.50 from the bar menu, open every day.
 
 > 📊 **The evidence behind this guide.**
 > Nothing here is ranked on one visit. This pass reads **24 sources carrying 89 citations** across **54 named places**: the Scotch Egg Challenge results from 2017 to 2022, Hot Dinners, Time Out, the Evening Standard, The Infatuation, Eater London and DesignMyNight, food blogs, and seven YouTube channels and four TikTok creators. **14 are named by two or more independent sources; 9 placed in the Scotch Egg Challenge.** Every place below was serving a Scotch egg on its own menu in December 2026.
@@ -139,7 +139,7 @@ One of London's original gin palaces, built in 1829, with a horseshoe bar stocki
 
 The Infatuation calls it fist-sized with a yolk "as orange as a sunset". It is **£7.50** on the **bar menu only**, not in the steak restaurant behind. The Guinea hosted the 2022 Scotch Egg Challenge; Hot Dinners names the egg in both its Scotch egg list and its gastropub guide.
 
-A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers ran the bar before the Devonshire. It is also in our [Guinness guide](/articles/best-guinness-london/). **What decides a visit:** **closed on Sundays**. Food is served noon to 9pm, Monday to Saturday.
+A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers ran the bar before the Devonshire. It is also in our [Guinness guide](/articles/best-guinness-london/). **What decides a visit:** food is served noon to 9pm Monday to Saturday and noon to 7pm on Sunday.
 
 ### The Wigmore
 
@@ -269,4 +269,4 @@ Pub kitchens change their eggs with the season. As of December 2026:
 
 **Hot or cold?** The pubs fry to order and serve the egg hot with a soft yolk. Fortnum & Mason and the Ginger Pig sell theirs cold from the counter, to eat in the street or take on a picnic.
 
-**What next?** For the rest of the British canon, from pie and mash to sticky toffee pudding, see [classic British food in London](/articles/classic-british-food-london/). For the pubs themselves, see the [best gastropubs](/articles/best-gastropubs-london/) and [best Sunday roasts](/articles/best-sunday-roast-london/), and for everything else, our [guide to eating in London](/articles/eat-in-london-guide/).
+**What next?** For pie and mash shops and pub pies, see the [best pies in London](/articles/best-pies-london/); for the rest of the British canon, from sausage rolls to sticky toffee pudding, see [classic British food in London](/articles/classic-british-food-london/). For the pubs themselves, see the [best gastropubs](/articles/best-gastropubs-london/) and [best Sunday roasts](/articles/best-sunday-roast-london/), and for everything else, our [guide to eating in London](/articles/eat-in-london-guide/).

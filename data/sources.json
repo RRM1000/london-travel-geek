@@ -3105,6 +3105,65 @@
       "tier": "D",
       "name": "Harrison Webb (TikTok)",
       "note": "The same creator as youtube.com/@HarrisonWebb97. Never count both for one topic."
+    },
+    "britishpieawards.co.uk": {
+      "tier": "A",
+      "name": "British Pie Awards",
+      "note": "Judged annually at Melton Mowbray; NATIONAL - record London entrants only (trap 12). Results by year at /winners/<year>-winners/ and a results PDF. Registered 19 Dec 2026 for pies."
+    },
+    "barkinganddagenhampost.co.uk": {
+      "tier": "B",
+      "name": "Barking and Dagenham Post",
+      "note": "Newsquest local paper. Registered 19 Dec 2026 for pies."
+    },
+    "st-christophers.co.uk": {
+      "tier": "C",
+      "name": "St Christopher's Inns travel blog",
+      "note": "Hostel chain's travel blog. Registered 19 Dec 2026 for pies."
+    },
+    "doeatbetterexperience.com": {
+      "tier": "C",
+      "name": "Doeat Better",
+      "note": "Food-tour operator's blog; sells tours, not food, so not tier F. Registered 19 Dec 2026 for pies."
+    },
+    "youtube.com/@ukchefs": {
+      "tier": "D",
+      "name": "UKChefs (YouTube)"
+    },
+    "youtube.com/@BoshTV_": {
+      "tier": "D",
+      "name": "BoshTV (YouTube)",
+      "note": "Same creator as TikTok @boshtokk - one source."
+    },
+    "youtube.com/@RateMyTakeaway": {
+      "tier": "D",
+      "name": "Rate My Takeaway (YouTube)"
+    },
+    "youtube.com/@BestEverFoodReviewShow": {
+      "tier": "D",
+      "name": "Best Ever Food Review Show (YouTube)"
+    },
+    "youtube.com/@FoodNetworkUKTV": {
+      "tier": "D",
+      "name": "Food Network UK (YouTube)"
+    },
+    "tiktok.com/@londonhotspots": {
+      "tier": "D",
+      "name": "London Hotspots (TikTok)"
+    },
+    "tiktok.com/@foodyfella_": {
+      "tier": "D",
+      "name": "FoodyFella (TikTok)",
+      "note": "Same creator as youtube.com/@FoodyFella - never record both for one topic."
+    },
+    "tiktok.com/@halalxplorer": {
+      "tier": "D",
+      "name": "Halal Xplorer (TikTok)"
+    },
+    "tiktok.com/@jacksdiningroom": {
+      "tier": "D",
+      "name": "Jack's Dining Room (TikTok)",
+      "note": "Same creator as youtube.com/@jacksdiningroom - never record both for one topic."
     }
   },
   "excludedWhy": {

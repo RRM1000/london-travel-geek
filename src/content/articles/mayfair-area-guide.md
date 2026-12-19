@@ -161,7 +161,7 @@ It is thirty seconds off Piccadilly through an easily-missed archway.
 
 | Spot | Style | Price | Why go |
 | --- | --- | --- | --- |
-| **The Guinea Grill** | Historic pub and grill | ££ | Bruton Place; a pub since 1423, famous for its pies |
+| **The Guinea Grill** | Historic pub and grill | ££ | Bruton Place; a pub since 1423, famous for its pies, which are in our [best pies in London](/articles/best-pies-london/) |
 | **Ye Grapes** | Pub | £ | Shepherd Market; a plain pub with pavement tables |
 | **The Audley** | Pub | ££ | Mount Street; ornate Victorian interior |
 | **Mercato Mayfair** | Food hall | ££ | Inside the Grade I-listed St Mark's Church on North Audley Street |

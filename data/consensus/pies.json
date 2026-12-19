@@ -1,0 +1,759 @@
+{
+  "cuisine": "Pies",
+  "note": "Savoury pies eaten in London: the traditional pie and mash shops, plated pies in pubs and restaurants (steak, fish, shepherd's and cottage, vegetarian), and pies to take away. Sweet pies are out of scope and not recorded (Time Out's apple and lemon meringue picks, A Pie Party). M. Manze is ONE venue across its three shops (Tower Bridge Road, Peckham, Sutton): most sources name the business and list all three, and Time Out's two separate Manze entries count once because counting is per domain. F. Cooke is the Hoxton Street shop: the Broadway Market shop closed in 2019 and no source read here means it. Manze's of Deptford (a different family business, closed 2025) and L. Manze of Walthamstow (closed) are not recorded. The Evening Standard reaches us through Yahoo syndication pages; the Standard is the source, filed under standard.co.uk.",
+  "recorded": "2026-12-19",
+  "knownGaps": [
+    "No Reddit (tier E) - blocked here.",
+    "Visit London, Thatsup, Culture Trip and Mr Porter returned 403 or timed out and were not read.",
+    "The Nightly (Australia, July 2026) runs an unattributed pie and mash piece; origin unclear, not recorded.",
+    "The Evening Standard's 2024 National Pie and Mash Week list (8 shops) is behind inkl's sign-up wall; only its 2020 and 2025 pie lists are recorded."
+  ],
+  "sources": [
+    {
+      "name": "British Pie Awards 2024-2026 - London entrants only",
+      "url": "https://britishpieawards.co.uk/winners/",
+      "tier": "A",
+      "note": "Judged annually at Melton Mowbray. NATIONAL (trap 12): only entries whose location is London are recorded. Read from the 2024 and 2025 winners pages and the 2026 results PDF (https://britishpieawards.co.uk/wp-content/uploads/2026/03/Results-18th-British-Pie-Awards-2026.pdf). 'Ms Pies Limited' in 2026 is Mes Pies And Wine (same pies: ox cheek with root vegetables, rabbit celeriac and red peppers). Symplicity Foods (a manufacturer) and Young's (a pub company, not a venue) are not recorded.",
+      "names": [
+        "Mēs Pies And Wine",
+        "The Punch Bowl",
+        "The Jugged Hare",
+        "The Three Crowns",
+        "Lidgate"
+      ],
+      "quotes": {
+        "Mēs Pies And Wine": "Class winner, Beef & Vegetable Pie, 2024 (ox cheek and shin of beef with root vegetables). 2026: class winner Game Pie (rabbit, celeriac and red peppers) and Vegetarian Pie (creamy mushroom and thyme), Gold twice in Pub Pie.",
+        "The Punch Bowl": "Class winner, Fish Pie, 2026 (Punch Bowl Fish Pie); Silver 2025 for its ox cheek and bone marrow pie.",
+        "The Jugged Hare": "Gold, Hot-Eating Savoury Pie, 2026: British goat and nduja pie.",
+        "The Three Crowns": "Bronze, Steak & Ale Pie, 2026: beef and Guinness pie. Which Three Crowns is not stated.",
+        "Lidgate": "Bronze, Chicken Pie, 2024 and 2025: chicken and asparagus."
+      }
+    },
+    {
+      "name": "The Good Food Guide - The best pies (British Pie Week 2019), London entries only",
+      "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+      "tier": "A",
+      "note": "Picked from that year's inspected guide. National feature: Buckinghamshire, Peak District, Gloucestershire and other non-London entries not recorded.",
+      "names": [
+        "The Goring",
+        "Berners Tavern",
+        "La Fromagerie",
+        "Great Queen Street",
+        "Holborn Dining Room",
+        "Rochelle ICA",
+        "Bentley's Oyster Bar & Grill",
+        "The Camberwell Arms",
+        "The Marksman"
+      ],
+      "quotes": {
+        "The Goring": "'Perfectly British' steak and kidney pie.",
+        "Berners Tavern": "Hand-raised pork pie sliced from a trolley, with piccalilli.",
+        "La Fromagerie": "Organic chicken pie.",
+        "Great Queen Street": "'Mammoth' suet-crusted pie of rare-breed chicken, fennel and bacon.",
+        "Holborn Dining Room": "Chicken, girolle and tarragon pie: 'really one of the best chicken pies I can remember eating'.",
+        "Rochelle ICA": "Rabbit, bacon and wild garlic pie.",
+        "Bentley's Oyster Bar & Grill": "'Royally laden' fish pie.",
+        "The Camberwell Arms": "Hereford beef, ale, onion and bone-marrow pie to share.",
+        "The Marksman": "'Splendid pies and tarts of every description'."
+      }
+    },
+    {
+      "name": "Time Out - The best pie and mash shops in London (March 2026)",
+      "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-1",
+      "tier": "B",
+      "note": "Ranked 1-12. Lists M Manze Tower Bridge (#1) and M Manze Peckham (#11) separately: one venue here, counted once.",
+      "names": [
+        "M. Manze",
+        "G. Kelly",
+        "Arments Pie & Mash",
+        "Robins Pie & Mash",
+        "Goddards at Greenwich",
+        "F. Cooke",
+        "Maureen's Pie and Mash",
+        "BJ's Pie & Mash",
+        "Cockney's Pie & Mash",
+        "Noted Eel & Pie House",
+        "Eastenders Pie & Mash"
+      ],
+      "quotes": {
+        "M. Manze": "#1 of 12 (Tower Bridge); also #11 (Peckham).",
+        "G. Kelly": "#2 of 12 (Roman Road): 'pies are filled to the brim with minced beef'.",
+        "Arments Pie & Mash": "#3 of 12.",
+        "Robins Pie & Mash": "#4 of 12.",
+        "Goddards at Greenwich": "#5 of 12.",
+        "F. Cooke": "#6 of 12 (Hoxton): Joe Cooke's great-grandfather Robert opened near Brick Lane in 1862.",
+        "Maureen's Pie and Mash": "#7 of 12.",
+        "BJ's Pie & Mash": "#8 of 12.",
+        "Cockney's Pie & Mash": "#9 of 12.",
+        "Noted Eel & Pie House": "#10 of 12.",
+        "Eastenders Pie & Mash": "#12 of 12 (Chrisp Street Market, Poplar)."
+      }
+    },
+    {
+      "name": "Time Out - 8 decadent pies (2018, updated 2021), savoury entries only",
+      "url": "https://www.timeout.com/london/restaurants/the-best-pies-in-london-1",
+      "tier": "B",
+      "note": "Same domain as the pie and mash list: one source. Sweet pies (Chicken Shop apple, Balthazar lemon meringue, A Pie Party) not recorded.",
+      "names": [
+        "Young Vegans",
+        "Holborn Dining Room",
+        "Piebury Corner",
+        "The Guinea Grill",
+        "The Ginger Pig"
+      ],
+      "quotes": {
+        "Young Vegans": "Katsu curry pie, Camden Market.",
+        "Holborn Dining Room": "Potato, Comté and caramelised onion pie from the Pie Room.",
+        "Piebury Corner": "Ox cheek and venison pie, near the Emirates.",
+        "The Guinea Grill": "Steak, kidney and mushroom pie with suet in the crust.",
+        "The Ginger Pig": "'The absolute best pork pie in London'."
+      }
+    },
+    {
+      "name": "The Infatuation - The Pie & Mash Shop Power Rankings",
+      "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london",
+      "tier": "B",
+      "note": "Ranked 1-7, updated July 2026.",
+      "names": [
+        "Maureen's Pie and Mash",
+        "F. Cooke",
+        "G. Kelly",
+        "M. Manze",
+        "BJ's Pie & Mash",
+        "Arments Pie & Mash",
+        "Goddards at Greenwich"
+      ],
+      "quotes": {
+        "Maureen's Pie and Mash": "#1 of 7.",
+        "F. Cooke": "#2 of 7 (150 Hoxton St): 'spoonfuls of mash, mince, and liquor still hold up as the best'.",
+        "G. Kelly": "#3 of 7.",
+        "M. Manze": "#4 of 7: 'the original on Tower Bridge Road'.",
+        "BJ's Pie & Mash": "#5 of 7.",
+        "Arments Pie & Mash": "#6 of 7.",
+        "Goddards at Greenwich": "#7 of 7."
+      }
+    },
+    {
+      "name": "The Infatuation - Where To Eat Pie In London",
+      "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+      "tier": "B",
+      "note": "Unordered, updated June 2026.",
+      "names": [
+        "Quo Vadis",
+        "The Guinea Grill",
+        "Win's Bakers",
+        "Bistro Freddie",
+        "The Marquee Moon",
+        "Maureen's Pie and Mash",
+        "Donia",
+        "The Yellow Bittern",
+        "The Camberwell Arms",
+        "Sweetings",
+        "M. Manze",
+        "St John",
+        "J Sheekey",
+        "The Drapers Arms",
+        "The Marksman"
+      ],
+      "quotes": {
+        "Quo Vadis": "Today's pie.",
+        "The Guinea Grill": "Steak and mushroom pie.",
+        "Win's Bakers": "Beef shin and Libertalia Knuckledust porter pie.",
+        "Bistro Freddie": "Assorted pies.",
+        "The Marquee Moon": "Beef rendang pie.",
+        "Maureen's Pie and Mash": "Double pie, mash, liquor.",
+        "Donia": "Lamb shoulder caldereta pie.",
+        "The Yellow Bittern": "Pies for two.",
+        "The Camberwell Arms": "Beef, ale and bone marrow pie.",
+        "Sweetings": "Fish pie.",
+        "M. Manze": "Pie, mash and liquor.",
+        "St John": "Pheasant and trotter pie.",
+        "J Sheekey": "Fish pie.",
+        "The Drapers Arms": "Chicken, leek and chorizo pie.",
+        "The Marksman": "Chicken and wild garlic pie."
+      }
+    },
+    {
+      "name": "The Infatuation - Where To Eat London's Best Fish Pies",
+      "url": "https://www.theinfatuation.com/london/guides/best-fish-pies-in-london",
+      "tier": "B",
+      "note": "Unordered, updated June 2026. Same domain: one source.",
+      "names": [
+        "J Sheekey",
+        "Parsons",
+        "Maggie Jones's",
+        "Wright Brothers",
+        "Sweetings"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "DesignMyNight - The Best Pie And Mash In London (March 2025)",
+      "url": "https://www.designmynight.com/london/blog/pie-and-mash-london",
+      "tier": "B",
+      "note": "Numbered 1-10 but not presented as a ranking; no ranks recorded. Notes that F Cooke's Broadway Market shop closed in 2019.",
+      "names": [
+        "M. Manze",
+        "Maureen's Pie and Mash",
+        "Arments Pie & Mash",
+        "Cockney's Pie & Mash",
+        "Goddards at Greenwich",
+        "F. Cooke",
+        "G. Kelly",
+        "Noted Eel & Pie House",
+        "BJ's Pie & Mash",
+        "Robins Pie & Mash"
+      ],
+      "quotes": {
+        "F. Cooke": "150 Hoxton Street; liquor 'soupier' with fresh parsley."
+      }
+    },
+    {
+      "name": "DesignMyNight - London's Best Pies (pubs, February 2026)",
+      "url": "https://www.designmynight.com/london/pubs/best-pies-in-london",
+      "tier": "B",
+      "note": "Same domain: one source. Mostly bookable client listings.",
+      "names": [
+        "The Admiralty",
+        "The Guinea Grill",
+        "The Princess of Wales",
+        "The Parlour",
+        "Astronomer",
+        "Earl of Derby",
+        "The Jugged Hare",
+        "The Old Bell Tavern",
+        "The Windmill Mayfair",
+        "The Bunch of Grapes",
+        "The Althorp",
+        "The Carpenters Arms",
+        "The Pilgrim",
+        "Butcher's Hook & Cleaver",
+        "Fox & Anchor",
+        "Pilot Chiswick",
+        "Lasdun",
+        "Spread Eagle"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Evening Standard - British Pie Week 2025 (March 2025) and National Pie Day 2020 lists",
+      "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html",
+      "tier": "B",
+      "note": "Both read through Yahoo syndication pages carrying the Evening Standard provider tag: 2025 at https://ca.news.yahoo.com/best-pies-london-arments-quo-074348956.html (canonical is the URL above); 2020 at https://uk.news.yahoo.com/national-pie-day-where-best-104800665.html, whose Standard original URL is not given, so its names are folded into this record rather than recorded under a guessed URL. One source. 'Manze's' is the M. Manze chain: the entry names the Tower Bridge and Sutton branches and the Deptford closure. Chicken Shop (apple pie, 2020) not recorded.",
+      "names": [
+        "M. Manze",
+        "Holborn Dining Room",
+        "Bistro Freddie",
+        "The Pelican",
+        "St John",
+        "The Devonshire",
+        "Mount Street Restaurant",
+        "Arments Pie & Mash",
+        "The Marksman",
+        "J Sheekey",
+        "The Barley Mow, Mayfair",
+        "The Drapers Arms",
+        "Bob Bob Ricard",
+        "Sweetings",
+        "Quo Vadis",
+        "Putney Pies",
+        "Bentley's Oyster Bar & Grill",
+        "The Camberwell Arms",
+        "Langan's Brasserie",
+        "William IV",
+        "The Guinea Grill",
+        "Piebury Corner",
+        "The Wigmore",
+        "Young Vegans",
+        "Battersea Pie Station",
+        "The Ivy",
+        "The Windmill Mayfair",
+        "Goddards at Greenwich"
+      ],
+      "quotes": {
+        "M. Manze": "'A London institution, serving traditional pie and mash for well over 120 years.'",
+        "Sweetings": "A 'city institution'."
+      }
+    },
+    {
+      "name": "SquareMeal - Best pies in London (updated October 2026)",
+      "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658",
+      "tier": "B",
+      "note": "Unordered. /restaurants/news/british-pie-week_4717 serves the identical page (trap 16) and is not recorded again.",
+      "names": [
+        "The Porter's Table",
+        "The Cadogan Arms",
+        "The Camberwell Arms",
+        "The Walmer Castle",
+        "Bistro Freddie",
+        "The Wigmore",
+        "Bob Bob Ricard",
+        "The Hero",
+        "The Marksman",
+        "The Pelican",
+        "Darby's",
+        "Bentley's Oyster Bar & Grill",
+        "Lasdun",
+        "The Devonshire",
+        "Mount Street Restaurant",
+        "Quo Vadis",
+        "Putney Pies",
+        "J Sheekey",
+        "The Barley Mow, Mayfair"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "SquareMeal - 10 top spots for pie and mash (2020)",
+      "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664",
+      "tier": "B",
+      "note": "Same domain: one source.",
+      "names": [
+        "G. Kelly",
+        "Eastenders Pie & Mash",
+        "Goddards at Greenwich",
+        "The Windmill Mayfair",
+        "M. Manze",
+        "Pieminister",
+        "Mother Mash",
+        "The Barrowboy & Banker",
+        "Noted Eel & Pie House",
+        "Battersea Pie Station"
+      ],
+      "quotes": {
+        "The Windmill Mayfair": "'A particular passion for pies': an award-winning steak and mushroom pie."
+      }
+    },
+    {
+      "name": "Luxury London - Where to find the best pies in London (March 2024)",
+      "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+      "tier": "B",
+      "names": [
+        "Caravel",
+        "The Grill by Tom Booton",
+        "The Pelican",
+        "Bentley's Oyster Bar & Grill",
+        "The Wigmore",
+        "Holborn Dining Room",
+        "Rochelle Canteen",
+        "Quo Vadis"
+      ],
+      "quotes": {
+        "Caravel": "Guinea fowl pie.",
+        "The Pelican": "Lobster and monkfish pie.",
+        "Bentley's Oyster Bar & Grill": "Classic fish pie.",
+        "The Wigmore": "Slow-cooked beef and onion pie.",
+        "Holborn Dining Room": "Dauphinoise potato pie.",
+        "Rochelle Canteen": "Spiced goat and potato pie.",
+        "Quo Vadis": "Pie of the day."
+      }
+    },
+    {
+      "name": "Country & Town House - British Pie Week 2026: London's Best Pies",
+      "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/",
+      "tier": "B",
+      "names": [
+        "Holborn Dining Room",
+        "The Windmill Mayfair",
+        "The Pig's Ear",
+        "The Devonshire",
+        "The Connaught Grill",
+        "Bob Bob Ricard",
+        "Great Central Pub",
+        "J Sheekey",
+        "RAILS Restaurant"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "National Geographic Traveller - Photo story: the London tradition of pie 'n' mash",
+      "url": "https://www.nationalgeographic.com/travel/article/photo-story-london-tradition-pie-n-mash",
+      "tier": "B",
+      "names": [
+        "M. Manze"
+      ],
+      "quotes": {
+        "M. Manze": "Photo story shot at M. Manze, Tower Bridge Road."
+      }
+    },
+    {
+      "name": "Barking and Dagenham Post - London's best pie and mash shops (March 2024)",
+      "url": "https://www.barkinganddagenhampost.co.uk/news/24168664.londons-best-pie-mash-shops-need-visit/",
+      "tier": "B",
+      "names": [
+        "Goddards at Greenwich",
+        "M. Manze",
+        "Cockney's Pie & Mash",
+        "BJ's Pie & Mash",
+        "Maureen's Pie and Mash"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Hot Dinners - The best London restaurants for great pies",
+      "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants",
+      "tier": "C",
+      "names": [
+        "Fallow",
+        "Holborn Dining Room",
+        "Mount Street Restaurant",
+        "M. Manze",
+        "The Drapers Arms",
+        "The Connaught Grill",
+        "The Hero",
+        "The Shoap",
+        "The Guinea Grill",
+        "Bob Bob Ricard",
+        "The Marksman",
+        "Quo Vadis",
+        "The Parlour",
+        "Willy's Pies"
+      ],
+      "quotes": {
+        "Fallow": "Pork pie.",
+        "Mount Street Restaurant": "Lobster pie.",
+        "M. Manze": "Beef pie at the Tower Bridge Road original.",
+        "The Drapers Arms": "'Always-on' pie.",
+        "The Hero": "Cheese and onion pie.",
+        "The Guinea Grill": "Steak and kidney pie.",
+        "Bob Bob Ricard": "Chicken, mushroom and Champagne pie.",
+        "The Parlour": "Cow pie (written 'Parlour Kensal').",
+        "Willy's Pies": "Written 'Willie's Pies'."
+      }
+    },
+    {
+      "name": "Londonist - Where to find London's best meat pies (2019, updated 2021)",
+      "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies",
+      "tier": "C",
+      "note": "'Various Manzes' resolves to M. Manze: the entry singles out the Tower Bridge shop. Bob Bob Cité has closed and is not recorded.",
+      "names": [
+        "The Camberwell Arms",
+        "Holborn Dining Room",
+        "The Guinea Grill",
+        "Piebury Corner",
+        "M. Manze",
+        "The Ginger Pig",
+        "W.H. Wellbeloved"
+      ],
+      "quotes": {
+        "M. Manze": "'The oldest - and many say best - pie shop in London, M. Manze near Tower Bridge.'",
+        "The Camberwell Arms": "The pie you'll have to share."
+      }
+    },
+    {
+      "name": "Londonist - Meet pie and mash obsessive Norman (July 2026)",
+      "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest",
+      "tier": "C",
+      "note": "Norman Osland, author of the guidebook Norman's Conquest, has eaten at more than 70 shops. Same domain as the meat pies list: one source.",
+      "names": [
+        "G. Kelly",
+        "M. Manze",
+        "Barney's Pie & Mash",
+        "Hughes's Pie & Mash",
+        "Noted Eel & Pie House",
+        "Robins Pie & Mash",
+        "Castles Pie and Mash",
+        "Eastenders Pie & Mash"
+      ],
+      "quotes": {
+        "G. Kelly": "'G Kelly in Bow is my favourite'.",
+        "M. Manze": "'If there was only one shop left, I would like it to be Manze's in Tower Bridge Road'."
+      }
+    },
+    {
+      "name": "Secret London - 8 shops serving authentic pie and mash (2023)",
+      "url": "https://secretldn.com/pie-and-mash-in-london/",
+      "tier": "C",
+      "names": [
+        "Maureen's Pie and Mash",
+        "BJ's Pie & Mash",
+        "M. Manze",
+        "Cockney's Pie & Mash",
+        "Goddards at Greenwich",
+        "G. Kelly",
+        "Arments Pie & Mash",
+        "Holborn Dining Room"
+      ],
+      "quotes": {
+        "Holborn Dining Room": "Written 'The Pie Hole at Holborn Dining Room'."
+      }
+    },
+    {
+      "name": "London x London - 10 Absolutely Laaavley Pie and Mash Shops (updated December 2026)",
+      "url": "https://www.londonxlondon.com/?p=39551",
+      "tier": "C",
+      "names": [
+        "G. Kelly",
+        "Cockney's Pie & Mash",
+        "F. Cooke",
+        "M. Manze",
+        "Goddards at Greenwich",
+        "Noted Eel & Pie House",
+        "Maureen's Pie and Mash",
+        "Harrington's Pie & Mash",
+        "BJ's Pie & Mash",
+        "The Windmill Mayfair"
+      ],
+      "quotes": {
+        "Harrington's Pie & Mash": "Tooting, opened 1908, run by the founder's great-granddaughter."
+      }
+    },
+    {
+      "name": "Culture Calling - The best traditional pie and mash shops (2024)",
+      "url": "https://www.culturecalling.com/london/food-and-drink/features/the-best-traditional-pie-and-mash-shops-in-london",
+      "tier": "C",
+      "names": [
+        "Arments Pie & Mash",
+        "Goddards at Greenwich",
+        "M. Manze",
+        "BJ's Pie & Mash",
+        "Maureen's Pie and Mash"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "St Christopher's Inns travel blog - Where to get affordable pie and mash (updated June 2026)",
+      "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london",
+      "tier": "C",
+      "names": [
+        "Battersea Pie Station",
+        "M. Manze",
+        "Goddards at Greenwich",
+        "Piebury Corner",
+        "Young Vegans",
+        "The Windmill Mayfair",
+        "Putney Pies",
+        "Mother Mash",
+        "Arments Pie & Mash",
+        "Maureen's Pie and Mash"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Doeat Better - Pie and Mash London: The Last Real Shops, Ranked (August 2026)",
+      "url": "https://doeatbetterexperience.com/blog/best-pie-and-mash-london/",
+      "tier": "C",
+      "note": "A food-tour operator's blog; it sells tours, not pies, so it is not tier F. Ranked 5 to 1. Its F. Cooke entry is headed 'Broadway Market' though that shop closed in 2019; recorded as F. Cooke.",
+      "names": [
+        "Maureen's Pie and Mash",
+        "M. Manze",
+        "G. Kelly",
+        "F. Cooke",
+        "Goddards at Greenwich"
+      ],
+      "quotes": {
+        "Maureen's Pie and Mash": "#1 of 5: 'The Undisputed Flavour Champion'.",
+        "M. Manze": "#2 of 5.",
+        "G. Kelly": "#3 of 5.",
+        "F. Cooke": "#4 of 5.",
+        "Goddards at Greenwich": "#5 of 5."
+      }
+    },
+    {
+      "name": "Find Eat Go (YouTube)",
+      "url": "https://www.youtube.com/@FindEatGo",
+      "tier": "D",
+      "note": "Three films: Barney's Pie & Mash (Nov 2026, 2.9M views), M. Manze Tower Bridge (Dec 2026), Noted Eel & Pie House (Nov 2025). https://www.youtube.com/watch?v=jEQPEFxbUTU https://www.youtube.com/watch?v=5CuvLZtYK40 https://www.youtube.com/watch?v=7TjPdNXVw2o",
+      "names": [
+        "Barney's Pie & Mash",
+        "M. Manze",
+        "Noted Eel & Pie House"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Munchies (YouTube) - The Oldest Fast Food Restaurant in London's East End (2016)",
+      "url": "https://www.youtube.com/@Munchies",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=ogfyJICT9aI - Joe Cooke at F. Cooke, 20M views.",
+      "names": [
+        "F. Cooke"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "UKChefs (YouTube) - F.COOKE: London's oldest Pie and Mash shop (2016)",
+      "url": "https://www.youtube.com/@ukchefs",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=693SKamP81I",
+      "names": [
+        "F. Cooke"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Insider Food / Business Insider (YouTube)",
+      "url": "https://www.youtube.com/@InsiderFood",
+      "tier": "D",
+      "note": "One publisher, two channels. Food Tours: Finding The Best Pie And Mash In London (Feb 2024, https://www.youtube.com/watch?v=xR6k6c_WmNs) - chapters Mrs King's Pork Pies, M.Manze, Mother Mash, Greggs (not recorded), Willy's Pies. Business Insider at F. Cooke (2018, https://www.youtube.com/watch?v=tAecgK1Xr1I).",
+      "names": [
+        "Mrs King's Pork Pies",
+        "M. Manze",
+        "Mother Mash",
+        "Willy's Pies",
+        "F. Cooke"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Gary Eats (YouTube), with Danny & Gary",
+      "url": "https://www.youtube.com/@GaryEats",
+      "tier": "D",
+      "note": "M Manze v Arments (Aug 2023, 5nlt5eeNrto), Maureen's (Nov 2023, TZQfFvHlWnc), Goddards (Jan 2025, ZoVLd0zLUEA), Parlour's cow pie (May 2024, fuscd7ufA-A). Danny & Gary's Golden Pie v Mother Mash (Jan 2026, wcgvg3xOjj0) is merged here as the same Gary: one creator.",
+      "names": [
+        "M. Manze",
+        "Arments Pie & Mash",
+        "Maureen's Pie and Mash",
+        "Goddards at Greenwich",
+        "The Parlour",
+        "Golden Pie",
+        "Mother Mash"
+      ],
+      "quotes": {
+        "Maureen's Pie and Mash": "Title: 'Reviewing the BEST PIE & MASH SHOP in LONDON!'"
+      }
+    },
+    {
+      "name": "BoshTV (YouTube and TikTok)",
+      "url": "https://www.youtube.com/@BoshTV_",
+      "tier": "D",
+      "note": "Big John at Robins, Romford (Feb 2025, https://www.youtube.com/watch?v=kg9K2lTOJqw). The @boshtokk TikTok is the same creator and not recorded again.",
+      "names": [
+        "Robins Pie & Mash"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Rate My Takeaway (YouTube) - Eating pie, mash and liquor with jellied eels (2021)",
+      "url": "https://www.youtube.com/@RateMyTakeaway",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=oAAy1lE7yRQ - chapter 'Arriving at M. Manze'.",
+      "names": [
+        "M. Manze"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Eating With Tod (YouTube) - London Uncovered ep 2 (2024)",
+      "url": "https://www.youtube.com/@eatingwithtod",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=rVoTXBCsQOk",
+      "names": [
+        "Willy's Pies"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Best Ever Food Review Show (YouTube) - Millionaire Meat Pie (July 2024)",
+      "url": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=Oe7CDwTlgt0 - description lists M. Manze Tower Bridge, The Windmill Mayfair (shepherd's pie) and Maison François (pork pie by the slice).",
+      "names": [
+        "M. Manze",
+        "The Windmill Mayfair",
+        "Maison Francois"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Food Network UK (YouTube) - Adam Richman Eats Football (2026)",
+      "url": "https://www.youtube.com/@FoodNetworkUKTV",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=ZdUy6nZNjhk - tagged G Kelly Roman Road.",
+      "names": [
+        "G. Kelly"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Michaels Bites (YouTube) - Goddards Pie & Mash",
+      "url": "https://www.youtube.com/@MichaelsBites",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=83Oh5OeqHF8",
+      "names": [
+        "Goddards at Greenwich"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Food Review Club (YouTube) - We review Cockney's Pie & Mash",
+      "url": "https://www.youtube.com/@FoodReviewClubUK",
+      "tier": "D",
+      "note": "https://www.youtube.com/watch?v=bMQnSWLMrP4",
+      "names": [
+        "Cockney's Pie & Mash"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "London Hotspots (TikTok) - 'Londons best pie and mash shop' (Nov 2023)",
+      "url": "https://www.tiktok.com/@londonhotspots/video/7297226447331052833",
+      "tier": "D",
+      "note": "Tagged place: Maureen's Pie & Mash, 6 Market Sq, E14 6AH.",
+      "names": [
+        "Maureen's Pie and Mash"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "FoodyFella (TikTok) - Noted Eel & Pie House (April 2025)",
+      "url": "https://www.tiktok.com/@foodyfella_/video/7491641518860537110",
+      "tier": "D",
+      "names": [
+        "Noted Eel & Pie House"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Halal Xplorer (TikTok) - F Cooke pie, mash and liquor (April 2023)",
+      "url": "https://www.tiktok.com/@halalxplorer/video/7225196600706993414",
+      "tier": "D",
+      "names": [
+        "F. Cooke"
+      ],
+      "quotes": {}
+    },
+    {
+      "name": "Jack's Dining Room (TikTok) - Trying pie and mash for the first time (March 2025)",
+      "url": "https://www.tiktok.com/@jacksdiningroom/video/7484009587209948462",
+      "tier": "D",
+      "note": "Caption tags #manzies.",
+      "names": [
+        "M. Manze"
+      ],
+      "quotes": {}
+    }
+  ],
+  "declined": [
+    {
+      "name": "Manzes pie & mash (YouTube)",
+      "url": "https://www.youtube.com/@Manzespieandmash",
+      "why": "The shop's own channel: tier F."
+    },
+    {
+      "name": "armentspieandmash (YouTube)",
+      "url": "https://www.youtube.com/@armentspieandmash",
+      "why": "The shop's own channel: tier F."
+    },
+    {
+      "name": "That Pie Guy (YouTube/TikTok @Leytonstonepiemash)",
+      "url": "https://www.youtube.com/@Leytonstonepiemash",
+      "why": "Run by the owner of Noted Eel & Pie House: tier F."
+    },
+    {
+      "name": "Fallow (YouTube) - Finding the Best Ever Pie",
+      "url": "https://www.youtube.com/@FallowChefs",
+      "why": "Restaurant's own channel: tier F."
+    },
+    {
+      "name": "Time Out (YouTube) - Extraordinary London pies",
+      "url": "https://www.youtube.com/watch?v=0VMbh5_xE3M",
+      "why": "Same masthead as Time Out's lists: not a second source."
+    },
+    {
+      "name": "Visit London (TikTok) - M. Manze",
+      "url": "https://www.tiktok.com/@visitlondon/video/7602254161329147158",
+      "why": "The platform is not the publisher: this is Visit London, whose own pie list could not be read; not counted on its own."
+    }
+  ]
+}

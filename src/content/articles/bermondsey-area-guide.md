@@ -157,7 +157,7 @@ A modern square at the southern end of Bermondsey Street, built on the site of B
 
 **The antiques market runs on Fridays from 6am to 2pm.** Traders set up in the dark and the best stock goes in the first hours. It is a dealers' market, where the trade buys.
 
-**The Arzner** on the square is an independent cinema and cocktail bar with a 50-seat screen. **M Manze at 87 Tower Bridge Road**, five minutes east, has served pie, mash and liquor under the Manze name since 1902. It is open Monday to Thursday 10.30am to 5.45pm, Friday 10am to 6.45pm, Saturday 10am to 7.45pm and Sunday 11am to 3.45pm.
+**The Arzner** on the square is an independent cinema and cocktail bar with a 50-seat screen. **M Manze at 87 Tower Bridge Road**, five minutes east, has served pie, mash and liquor under the Manze name since 1902. It is open Monday to Thursday 10.30am to 5.45pm, Friday 10am to 6.45pm, Saturday 10am to 7.45pm and Sunday 11am to 3.45pm. Our [best pies in London](/articles/best-pies-london/) has the other shops.
 
 ![The orange and pink exterior of the Fashion and Textile Museum on Bermondsey Street](../../assets/articles/bermondsey-area-guide/fashion-and-textile-museum.jpg)
 

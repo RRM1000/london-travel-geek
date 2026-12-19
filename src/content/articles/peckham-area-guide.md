@@ -195,6 +195,7 @@ This is a selection; see the [full restaurant list](/articles/eat-in-london-guid
 | **Bà Ba** | Vietnamese | ££ | The Nguyen family's southern Vietnamese room on Peckham Rye, renamed from Bánh Bánh in 2026 |
 | **Mr Bao** | Taiwanese | ££ | Gua bao and Taiwanese small plates |
 | **Guacamoles** | Birria tacos | £ | Hand-made tortillas, in Rye Lane Indoor Market |
+| **M. Manze** | Pie and mash | £ | At 105 Peckham High Street since 1927; closes at 3pm Monday to Thursday and all day Sunday. More shops in our [best pies in London](/articles/best-pies-london/) |
 | **Old Spike** | Coffee | £ | Trains and employs people who have experienced homelessness; the Peckham Rye site is a cafe, the roastery has moved to Brixton |
 
 **Two things on or near Rye Lane.** **Lai Rai** has the only Michelin Bib Gourmand for Vietnamese cooking in the UK and Ireland, awarded in February 2026, which makes [Vietnamese food in London](/articles/best-vietnamese-restaurants-london/) more than Kingsland Road. And **Peckham Cellars** on Queens Road is one of three [wine bars](/articles/best-wine-bars-london/) named by more independent sources than any other in the city, with a shop alongside the bar, so the same bottle is usually cheaper off the shelf than off the list.

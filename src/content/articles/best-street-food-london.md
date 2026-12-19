@@ -427,5 +427,6 @@ The rest, A to Z, with the days each one trades.
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)** — places to eat well under £15
 - 🥘 **[Food Tours in London](/articles/london-food-tours/)** — market and neighbourhood tastings with a guide
 - 🥯 **[London Foods Worth Travelling For](/articles/london-foods-worth-travelling-for/)** — the beigel, pie and mash, fish and chips and more, each with where to eat it
+- 🥧 **[The Best Pies in London](/articles/best-pies-london/)** — pie and mash shops from M. Manze to Goddards, plus pub pies, fish pie and pork pies
 - 🍔 **[The Best Burgers in London](/articles/best-burgers-london/)**
 - 🗺️ **[Eat in London: the full food handbook](/articles/eat-in-london-guide/)**

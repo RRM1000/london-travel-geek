@@ -2051,10 +2051,11 @@
     "topics": [
       "activities-shoreditch",
       "british",
-      "general"
+      "general",
+      "pies"
     ],
-    "sourceCount": 5,
-    "tierSpread": "B3 C2",
+    "sourceCount": 6,
+    "tierSpread": "B4 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -2071,6 +2072,12 @@
         "hasAward": false
       },
       "general": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -2092,6 +2099,12 @@
         "tier": "B",
         "source": "Eater London",
         "url": "https://london.eater.com/maps/best-british-restaurants-london"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Spiced goat and potato pie."
       },
       {
         "tier": "C",
@@ -3585,11 +3598,12 @@
   "carpentersarms": {
     "name": "The Carpenters Arms",
     "topics": [
-      "activities-shoreditch"
+      "activities-shoreditch",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "activities-shoreditch": {
@@ -3597,9 +3611,20 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
       {
         "tier": "C",
         "source": "London the Inside",
@@ -14318,12 +14343,13 @@
       "hotels-boutique",
       "hotels-family",
       "hotels-luxury",
-      "hotels-westminster"
+      "hotels-westminster",
+      "pies"
     ],
-    "sourceCount": 22,
-    "tierSpread": "B13 C9",
-    "tierCount": 2,
-    "hasAward": false,
+    "sourceCount": 23,
+    "tierSpread": "A1 B13 C9",
+    "tierCount": 3,
+    "hasAward": true,
     "byTopic": {
       "afternoon-tea": {
         "sourceCount": 2,
@@ -14384,9 +14410,21 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "'Perfectly British' steak and kidney pie."
+      },
       {
         "tier": "B",
         "source": "LuxLife",
@@ -28236,12 +28274,13 @@
     "name": "Berners Tavern",
     "topics": [
       "breakfast-brunch",
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
-    "tierCount": 2,
-    "hasAward": false,
+    "sourceCount": 4,
+    "tierSpread": "A1 B2 C1",
+    "tierCount": 3,
+    "hasAward": true,
     "byTopic": {
       "breakfast-brunch": {
         "sourceCount": 2,
@@ -28254,9 +28293,21 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "Hand-raised pork pie sliced from a trolley, with piccalilli."
+      },
       {
         "tier": "B",
         "source": "LuxLife",
@@ -33393,6 +33444,7 @@
       "british",
       "general",
       "hotels-covent-garden",
+      "pies",
       "sunday-roast"
     ],
     "sourceCount": 17,
@@ -33419,6 +33471,12 @@
         "hasAward": false
       },
       "hotels-covent-garden": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
@@ -33622,11 +33680,12 @@
       "family-restaurants",
       "french",
       "general",
-      "instagrammable"
+      "instagrammable",
+      "pies"
     ],
-    "sourceCount": 9,
-    "tierSpread": "A1 B5 C3",
-    "tierCount": 3,
+    "sourceCount": 10,
+    "tierSpread": "A1 B5 C3 D1",
+    "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "breakfast-brunch": {
@@ -33662,6 +33721,12 @@
       "instagrammable": {
         "sourceCount": 1,
         "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
       }
@@ -33713,6 +33778,11 @@
         "tier": "C",
         "source": "London the Inside",
         "url": "https://londontheinside.com/map/french-restaurants/"
+      },
+      {
+        "tier": "D",
+        "source": "Best Ever Food Review Show (YouTube)",
+        "url": "https://www.youtube.com/@BestEverFoodReviewShow"
       }
     ]
   },
@@ -33769,10 +33839,11 @@
     "topics": [
       "breakfast-brunch",
       "british",
-      "instagrammable"
+      "instagrammable",
+      "pies"
     ],
-    "sourceCount": 9,
-    "tierSpread": "A1 B5 C3",
+    "sourceCount": 11,
+    "tierSpread": "A1 B6 C4",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -33792,6 +33863,12 @@
         "sourceCount": 1,
         "tierSpread": "C1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -33832,6 +33909,11 @@
         "quote": "Mount St. Restaurant"
       },
       {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      },
+      {
         "tier": "C",
         "source": "Secret London",
         "url": "https://secretldn.com/best-brunch-london/",
@@ -33846,6 +33928,12 @@
         "tier": "C",
         "source": "luxurywanderings.com",
         "url": "https://luxurywanderings.com/beautiful-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants",
+        "quote": "Lobster pie."
       }
     ]
   },
@@ -39133,10 +39221,11 @@
     "topics": [
       "breakfast-brunch",
       "british",
-      "general"
+      "general",
+      "pies"
     ],
-    "sourceCount": 6,
-    "tierSpread": "B4 C2",
+    "sourceCount": 7,
+    "tierSpread": "B5 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -39155,6 +39244,12 @@
       "general": {
         "sourceCount": 3,
         "tierSpread": "B3",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
         "tierCount": 1,
         "hasAward": false
       }
@@ -39179,6 +39274,11 @@
         "tier": "B",
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/blog/national-restaurant-awards-2026-revealed"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
       },
       {
         "tier": "C",
@@ -40319,10 +40419,11 @@
     "name": "Quo Vadis",
     "topics": [
       "british",
-      "general"
+      "general",
+      "pies"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B3 C1",
+    "sourceCount": 8,
+    "tierSpread": "B6 C2",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -40336,6 +40437,12 @@
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 5,
+        "tierSpread": "B4 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -40356,9 +40463,30 @@
         "url": "https://www.timeout.com/london/restaurants/best-restaurants-in-london"
       },
       {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Pie of the day."
+      },
+      {
         "tier": "C",
         "source": "Balance Journal",
         "url": "https://balancejournal.co/food-drink/best-british-restaurants-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants"
       }
     ]
   },
@@ -40706,6 +40834,7 @@
       "general",
       "guinness",
       "hotels-covent-garden",
+      "pies",
       "rooftop",
       "scotch-eggs",
       "sports-bars",
@@ -40750,6 +40879,12 @@
       "hotels-covent-garden": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
         "tierCount": 1,
         "hasAward": false
       },
@@ -41198,7 +41333,8 @@
   "maggiejoness": {
     "name": "Maggie Jones's",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
     "sourceCount": 1,
     "tierSpread": "B1",
@@ -41206,6 +41342,12 @@
     "hasAward": false,
     "byTopic": {
       "british": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -41261,14 +41403,21 @@
     "name": "Sweetings",
     "topics": [
       "british",
+      "pies",
       "seafood"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B3 C1",
+    "sourceCount": 5,
+    "tierSpread": "B4 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "british": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 2,
         "tierSpread": "B2",
         "tierCount": 1,
@@ -41294,6 +41443,12 @@
       },
       {
         "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html",
+        "quote": "A 'city institution'."
+      },
+      {
+        "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
         "quote": "#2 in Time Out's ranking. Things don't change much at this enduring City classic, and that's the way everyone likes it. They serve regulars from behind counters fronted by stools, proffering sliced bread and butter and lemon wedges, filling glasses with wh"
@@ -41312,7 +41467,8 @@
       "british",
       "gastropub-food",
       "general",
-      "instagrammable"
+      "instagrammable",
+      "pies"
     ],
     "sourceCount": 16,
     "tierSpread": "A2 B10 C2 D2",
@@ -41341,6 +41497,12 @@
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -41439,11 +41601,12 @@
       "british",
       "craft-beer-pubs",
       "gastropub-food",
+      "pies",
       "rooftop",
       "sunday-roast"
     ],
-    "sourceCount": 12,
-    "tierSpread": "A2 B6 C4",
+    "sourceCount": 13,
+    "tierSpread": "A3 B6 C4",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -41462,6 +41625,12 @@
       "gastropub-food": {
         "sourceCount": 11,
         "tierSpread": "A2 B6 C3",
+        "tierCount": 3,
+        "hasAward": true
+      },
+      "pies": {
+        "sourceCount": 5,
+        "tierSpread": "A1 B3 C1",
         "tierCount": 3,
         "hasAward": true
       },
@@ -41490,6 +41659,12 @@
         "source": "Michelin Guide",
         "url": "https://guide.michelin.com/gb/en/best-of/the-best-dining-pubs-in-london",
         "quote": "'The owners are alumni of the famous St. JOHN'"
+      },
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "'Splendid pies and tarts of every description'."
       },
       {
         "tier": "B",
@@ -41815,10 +41990,11 @@
     "name": "Holborn Dining Room",
     "topics": [
       "british",
+      "pies",
       "scotch-eggs"
     ],
-    "sourceCount": 3,
-    "tierSpread": "A1 B1 C1",
+    "sourceCount": 10,
+    "tierSpread": "A2 B5 C3",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -41828,6 +42004,12 @@
         "tierCount": 1,
         "hasAward": false
       },
+      "pies": {
+        "sourceCount": 8,
+        "tierSpread": "A1 B4 C3",
+        "tierCount": 3,
+        "hasAward": true
+      },
       "scotch-eggs": {
         "sourceCount": 3,
         "tierSpread": "A1 B1 C1",
@@ -41836,6 +42018,12 @@
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "Chicken, girolle and tarragon pie: 'really one of the best chicken pies I can remember eating'."
+      },
       {
         "tier": "A",
         "source": "Restaurant magazine (Scotch Egg Challenge results)",
@@ -41848,10 +42036,42 @@
         "url": "https://london.eater.com/maps/best-british-restaurants-london"
       },
       {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-pies-in-london-1",
+        "quote": "Potato, Comté and caramelised onion pie from the Pie Room."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Dauphinoise potato pie."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      },
+      {
         "tier": "C",
         "source": "Hot Dinners",
-        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-scotch-eggs-london-restaurants-pubs",
-        "quote": "Calum Franklin's rare-breed pork and white pudding Scotch egg."
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/",
+        "quote": "Written 'The Pie Hole at Holborn Dining Room'."
       }
     ]
   },
@@ -42402,10 +42622,11 @@
     "topics": [
       "british",
       "gastropub-food",
+      "pies",
       "sunday-roast"
     ],
-    "sourceCount": 14,
-    "tierSpread": "A1 B9 C4",
+    "sourceCount": 16,
+    "tierSpread": "A2 B9 C5",
     "tierCount": 3,
     "hasAward": true,
     "byTopic": {
@@ -42418,6 +42639,12 @@
       "gastropub-food": {
         "sourceCount": 13,
         "tierSpread": "A1 B8 C4",
+        "tierCount": 3,
+        "hasAward": true
+      },
+      "pies": {
+        "sourceCount": 5,
+        "tierSpread": "A1 B3 C1",
         "tierCount": 3,
         "hasAward": true
       },
@@ -42434,6 +42661,12 @@
         "source": "Estrella Damm Top 50 Gastropubs",
         "url": "https://www.top50gastropubs.com/list/1-50",
         "quote": "#60 in the Estrella Damm Top 50 Gastropubs 2026 extended list (51-100)"
+      },
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "Hereford beef, ale, onion and bone-marrow pie to share."
       },
       {
         "tier": "B",
@@ -42500,6 +42733,12 @@
         "tier": "C",
         "source": "Fine Dining Lovers",
         "url": "https://www.finedininglovers.co.uk/explore/articles/best-gastropubs-london"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies",
+        "quote": "The pie you'll have to share."
       }
     ]
   },
@@ -43846,14 +44085,21 @@
   "williamiv": {
     "name": "William IV",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "british": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -43865,6 +44111,11 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/food-and-drink/londons-best-sunday-lunches"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
       }
     ]
   },
@@ -44621,6 +44872,7 @@
     "topics": [
       "british",
       "gastropub-food",
+      "pies",
       "scotch-eggs",
       "sunday-roast",
       "wine-bars"
@@ -44641,6 +44893,12 @@
         "tierSpread": "A1 B4 C3",
         "tierCount": 3,
         "hasAward": true
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
       },
       "scotch-eggs": {
         "sourceCount": 1,
@@ -47969,14 +48227,15 @@
     ]
   },
   "mmanze": {
-    "name": "M Manze",
+    "name": "M. Manze",
     "topics": [
       "british",
-      "cheap-eats"
+      "cheap-eats",
+      "pies"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
-    "tierCount": 2,
+    "sourceCount": 22,
+    "tierSpread": "B7 C9 D6",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
@@ -47990,45 +48249,11 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
       },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
-      },
-      {
-        "tier": "C",
-        "source": "British Food Crew",
-        "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
-      },
-      {
-        "tier": "C",
-        "source": "So What's The Sitch",
-        "url": "https://sowhatsthesitch.substack.com/p/london-cheap-eats-that-are-10-or"
-      }
-    ]
-  },
-  "gkelly": {
-    "name": "G. Kelly",
-    "topics": [
-      "british"
-    ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
-    "tierCount": 2,
-    "hasAward": false,
-    "byTopic": {
-      "british": {
-        "sourceCount": 3,
-        "tierSpread": "B2 C1",
-        "tierCount": 2,
+      "pies": {
+        "sourceCount": 20,
+        "tierSpread": "B7 C7 D6",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -48044,9 +48269,188 @@
         "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
       },
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html",
+        "quote": "'A London institution, serving traditional pie and mash for well over 120 years.'"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
+        "tier": "B",
+        "source": "National Geographic Traveller (UK)",
+        "url": "https://www.nationalgeographic.com/travel/article/photo-story-london-tradition-pie-n-mash",
+        "quote": "Photo story shot at M. Manze, Tower Bridge Road."
+      },
+      {
+        "tier": "B",
+        "source": "Barking and Dagenham Post",
+        "url": "https://www.barkinganddagenhampost.co.uk/news/24168664.londons-best-pie-mash-shops-need-visit/"
+      },
+      {
         "tier": "C",
         "source": "British Food Crew",
         "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "So What's The Sitch",
+        "url": "https://sowhatsthesitch.substack.com/p/london-cheap-eats-that-are-10-or"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants",
+        "quote": "Beef pie at the Tower Bridge Road original."
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies",
+        "quote": "'The oldest - and many say best - pie shop in London, M. Manze near Tower Bridge.'"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/the-best-traditional-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Doeat Better",
+        "url": "https://doeatbetterexperience.com/blog/best-pie-and-mash-london/",
+        "quote": "#2 of 5."
+      },
+      {
+        "tier": "D",
+        "source": "Find Eat Go (YouTube)",
+        "url": "https://www.youtube.com/@FindEatGo"
+      },
+      {
+        "tier": "D",
+        "source": "Insider Food (YouTube)",
+        "url": "https://www.youtube.com/@InsiderFood"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
+      },
+      {
+        "tier": "D",
+        "source": "Rate My Takeaway (YouTube)",
+        "url": "https://www.youtube.com/@RateMyTakeaway"
+      },
+      {
+        "tier": "D",
+        "source": "Best Ever Food Review Show (YouTube)",
+        "url": "https://www.youtube.com/@BestEverFoodReviewShow"
+      },
+      {
+        "tier": "D",
+        "source": "Jack's Dining Room (TikTok)",
+        "url": "https://www.tiktok.com/@jacksdiningroom/video/7484009587209948462"
+      }
+    ]
+  },
+  "gkelly": {
+    "name": "G. Kelly",
+    "topics": [
+      "british",
+      "pies"
+    ],
+    "sourceCount": 10,
+    "tierSpread": "B4 C5 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "british": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 9,
+        "tierSpread": "B4 C4 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
+        "tier": "C",
+        "source": "British Food Crew",
+        "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest",
+        "quote": "'G Kelly in Bow is my favourite'."
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "Doeat Better",
+        "url": "https://doeatbetterexperience.com/blog/best-pie-and-mash-london/",
+        "quote": "#3 of 5."
+      },
+      {
+        "tier": "D",
+        "source": "Food Network UK (YouTube)",
+        "url": "https://www.youtube.com/@FoodNetworkUKTV"
       }
     ]
   },
@@ -48054,11 +48458,12 @@
     "name": "Arments Pie and Mash",
     "topics": [
       "british",
-      "cheap-eats"
+      "cheap-eats",
+      "pies"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
-    "tierCount": 2,
+    "sourceCount": 9,
+    "tierSpread": "B4 C4 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
@@ -48072,6 +48477,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 8,
+        "tierSpread": "B4 C3 D1",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
@@ -48086,26 +48497,63 @@
         "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
       },
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
         "tier": "C",
         "source": "BudgetTraveller",
         "url": "https://budgettraveller.org/best-cheap-eats-london-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/the-best-traditional-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
       }
     ]
   },
   "robinspieandmash": {
     "name": "Robins Pie & Mash",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
+    "sourceCount": 5,
+    "tierSpread": "B2 C2 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
         "sourceCount": 2,
         "tierSpread": "B1 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C1 D1",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -48116,9 +48564,24 @@
         "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
       },
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
         "tier": "C",
         "source": "British Food Crew",
         "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest"
+      },
+      {
+        "tier": "D",
+        "source": "BoshTV (YouTube)",
+        "url": "https://www.youtube.com/@BoshTV_"
       }
     ]
   },
@@ -48126,11 +48589,12 @@
     "name": "Goddard’s at Greenwich",
     "topics": [
       "british",
-      "family-restaurants"
+      "family-restaurants",
+      "pies"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B2 C2",
-    "tierCount": 2,
+    "sourceCount": 15,
+    "tierSpread": "B6 C7 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
@@ -48144,6 +48608,12 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 13,
+        "tierSpread": "B6 C5 D2",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
@@ -48156,6 +48626,26 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
+        "tier": "B",
+        "source": "Barking and Dagenham Post",
+        "url": "https://www.barkinganddagenhampost.co.uk/news/24168664.londons-best-pie-mash-shops-need-visit/"
       },
       {
         "tier": "C",
@@ -48167,23 +48657,66 @@
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/great-restaurants-to-take-kids-out-to-in-london",
         "quote": "pie and mash"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/the-best-traditional-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Doeat Better",
+        "url": "https://doeatbetterexperience.com/blog/best-pie-and-mash-london/",
+        "quote": "#5 of 5."
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
+      },
+      {
+        "tier": "D",
+        "source": "Michaels Bites (YouTube)",
+        "url": "https://www.youtube.com/@MichaelsBites"
       }
     ]
   },
   "fcooke": {
     "name": "F. Cooke",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
+    "sourceCount": 10,
+    "tierSpread": "B3 C3 D4",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
         "sourceCount": 2,
         "tierSpread": "B1 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 9,
+        "tierSpread": "B3 C2 D4",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -48194,26 +48727,76 @@
         "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
       },
       {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london",
+        "quote": "#2 of 7 (150 Hoxton St): 'spoonfuls of mash, mince, and liquor still hold up as the best'."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london",
+        "quote": "150 Hoxton Street; liquor 'soupier' with fresh parsley."
+      },
+      {
         "tier": "C",
         "source": "British Food Crew",
         "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "Doeat Better",
+        "url": "https://doeatbetterexperience.com/blog/best-pie-and-mash-london/",
+        "quote": "#4 of 5."
+      },
+      {
+        "tier": "D",
+        "source": "Munchies (YouTube)",
+        "url": "https://www.youtube.com/@Munchies"
+      },
+      {
+        "tier": "D",
+        "source": "UKChefs (YouTube)",
+        "url": "https://www.youtube.com/@ukchefs"
+      },
+      {
+        "tier": "D",
+        "source": "Insider Food (YouTube)",
+        "url": "https://www.youtube.com/@InsiderFood"
+      },
+      {
+        "tier": "D",
+        "source": "Halal Xplorer (TikTok)",
+        "url": "https://www.tiktok.com/@halalxplorer/video/7225196600706993414"
       }
     ]
   },
   "maureenspieandmash": {
-    "name": "Maureen’s Pie & Mash",
+    "name": "Maureen's Pie and Mash",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 3,
-    "tierSpread": "B2 C1",
-    "tierCount": 2,
+    "sourceCount": 12,
+    "tierSpread": "B4 C6 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
         "sourceCount": 3,
         "tierSpread": "B2 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 11,
+        "tierSpread": "B4 C5 D2",
+        "tierCount": 3,
         "hasAward": false
       }
     },
@@ -48229,9 +48812,56 @@
         "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
       },
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "Barking and Dagenham Post",
+        "url": "https://www.barkinganddagenhampost.co.uk/news/24168664.londons-best-pie-mash-shops-need-visit/"
+      },
+      {
         "tier": "C",
         "source": "British Food Crew",
         "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/the-best-traditional-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "C",
+        "source": "Doeat Better",
+        "url": "https://doeatbetterexperience.com/blog/best-pie-and-mash-london/",
+        "quote": "#1 of 5: 'The Undisputed Flavour Champion'."
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats",
+        "quote": "Title: 'Reviewing the BEST PIE & MASH SHOP in LONDON!'"
+      },
+      {
+        "tier": "D",
+        "source": "London Hotspots (TikTok)",
+        "url": "https://www.tiktok.com/@londonhotspots/video/7297226447331052833"
       }
     ]
   },
@@ -48263,16 +48893,147 @@
   "cockneyspieandmash": {
     "name": "Cockney’s Pie & Mash",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
-    "tierCount": 2,
+    "sourceCount": 7,
+    "tierSpread": "B3 C3 D1",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "british": {
         "sourceCount": 2,
         "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 6,
+        "tierSpread": "B3 C2 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "Barking and Dagenham Post",
+        "url": "https://www.barkinganddagenhampost.co.uk/news/24168664.londons-best-pie-mash-shops-need-visit/"
+      },
+      {
+        "tier": "C",
+        "source": "British Food Crew",
+        "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "D",
+        "source": "Food Review Club (YouTube)",
+        "url": "https://www.youtube.com/@FoodReviewClubUK"
+      }
+    ]
+  },
+  "notedeelandpiehouse": {
+    "name": "Noted Eel & Pie House",
+    "topics": [
+      "british",
+      "pies"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B3 C2 D2",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "british": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 7,
+        "tierSpread": "B3 C2 D2",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "D",
+        "source": "Find Eat Go (YouTube)",
+        "url": "https://www.youtube.com/@FindEatGo"
+      },
+      {
+        "tier": "D",
+        "source": "FoodyFella (TikTok)",
+        "url": "https://www.tiktok.com/@foodyfella_/video/7491641518860537110"
+      }
+    ]
+  },
+  "eastenderspieandmash": {
+    "name": "Eastenders Pie & Mash",
+    "topics": [
+      "british",
+      "pies"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "british": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -48284,59 +49045,14 @@
         "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
       },
       {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
         "tier": "C",
-        "source": "British Food Crew",
-        "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
-      }
-    ]
-  },
-  "notedeelandpiehouse": {
-    "name": "Noted Eel & Pie House",
-    "topics": [
-      "british"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "british": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
-      }
-    ]
-  },
-  "eastenderspieandmash": {
-    "name": "Eastenders Pie & Mash",
-    "topics": [
-      "british"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "british": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-shops"
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest"
       }
     ]
   },
@@ -48368,16 +49084,23 @@
   "bjspieandmash": {
     "name": "B.J's Pie & Mash",
     "topics": [
-      "british"
+      "british",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 8,
+    "tierSpread": "B4 C4",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "british": {
         "sourceCount": 2,
         "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 7,
+        "tierSpread": "B4 C3",
         "tierCount": 2,
         "hasAward": false
       }
@@ -48389,9 +49112,40 @@
         "url": "https://www.theinfatuation.com/london/guides/best-pie-and-mash-london"
       },
       {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/londons-best-pie-and-mash-1",
+        "quote": "#8 of 12."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/blog/pie-and-mash-london"
+      },
+      {
+        "tier": "B",
+        "source": "Barking and Dagenham Post",
+        "url": "https://www.barkinganddagenhampost.co.uk/news/24168664.londons-best-pie-mash-shops-need-visit/"
+      },
+      {
         "tier": "C",
         "source": "British Food Crew",
         "url": "https://britishfoodcrew.com/best-pie-and-mash-in-london-the-definitive-2026-guide/"
+      },
+      {
+        "tier": "C",
+        "source": "Secret London",
+        "url": "https://secretldn.com/pie-and-mash-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "Culture Calling",
+        "url": "https://www.culturecalling.com/london/food-and-drink/features/the-best-traditional-pie-and-mash-shops-in-london"
       }
     ]
   },
@@ -56315,10 +57069,11 @@
     "name": "The Yellow Bittern",
     "topics": [
       "british",
-      "general"
+      "general",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
@@ -56333,6 +57088,12 @@
         "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -56340,6 +57101,12 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/best-restaurants-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+        "quote": "Pies for two."
       }
     ]
   },
@@ -88661,12 +89428,13 @@
     "topics": [
       "craft-beer-pubs",
       "gastropub-food",
+      "pies",
       "scotch-eggs"
     ],
-    "sourceCount": 4,
-    "tierSpread": "B4",
-    "tierCount": 1,
-    "hasAward": false,
+    "sourceCount": 5,
+    "tierSpread": "A1 B4",
+    "tierCount": 2,
+    "hasAward": true,
     "byTopic": {
       "craft-beer-pubs": {
         "sourceCount": 1,
@@ -88680,6 +89448,12 @@
         "tierCount": 1,
         "hasAward": false
       },
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "A1 B1",
+        "tierCount": 2,
+        "hasAward": true
+      },
       "scotch-eggs": {
         "sourceCount": 1,
         "tierSpread": "B1",
@@ -88688,6 +89462,12 @@
       }
     },
     "sources": [
+      {
+        "tier": "A",
+        "source": "British Pie Awards",
+        "url": "https://britishpieawards.co.uk/winners/",
+        "quote": "Gold, Hot-Eating Savoury Pie, 2026: British goat and nduja pie."
+      },
       {
         "tier": "B",
         "source": "DesignMyNight",
@@ -92332,6 +93112,7 @@
       "family-restaurants",
       "gastropub-food",
       "most-beautiful-pubs",
+      "pies",
       "scotch-eggs",
       "sports-bars"
     ],
@@ -92363,6 +93144,12 @@
         "tierSpread": "A1 C1",
         "tierCount": 2,
         "hasAward": true
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       },
       "scotch-eggs": {
         "sourceCount": 3,
@@ -93096,13 +93883,14 @@
     ]
   },
   "bunchofgrapes": {
-    "name": "Bunch of Grapes",
+    "name": "The Bunch of Grapes",
     "topics": [
-      "craft-beer-pubs"
+      "craft-beer-pubs",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "D1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 D1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "craft-beer-pubs": {
@@ -93110,9 +93898,20 @@
         "tierSpread": "D1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
       {
         "tier": "D",
         "source": "Tweedy Pubs (YouTube)",
@@ -97637,17 +98436,24 @@
   "willyspies": {
     "name": "Willy's Pies",
     "topics": [
-      "dessert"
+      "dessert",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B1 C1 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "dessert": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "C1 D2",
+        "tierCount": 2,
         "hasAward": false
       }
     },
@@ -97656,6 +98462,22 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/news/the-27-best-bakeries-in-london-according-to-a-luxury-travel-magazine-050825"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants",
+        "quote": "Written 'Willie's Pies'."
+      },
+      {
+        "tier": "D",
+        "source": "Insider Food (YouTube)",
+        "url": "https://www.youtube.com/@InsiderFood"
+      },
+      {
+        "tier": "D",
+        "source": "Eating With Tod (YouTube)",
+        "url": "https://www.youtube.com/@eatingwithtod"
       }
     ]
   },
@@ -102085,10 +102907,11 @@
     "topics": [
       "dinner-and-a-show",
       "general",
+      "pies",
       "seafood"
     ],
-    "sourceCount": 7,
-    "tierSpread": "A1 B3 C1 D2",
+    "sourceCount": 9,
+    "tierSpread": "A1 B5 C1 D2",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -102104,6 +102927,12 @@
         "tierCount": 1,
         "hasAward": false
       },
+      "pies": {
+        "sourceCount": 4,
+        "tierSpread": "A1 B3",
+        "tierCount": 2,
+        "hasAward": true
+      },
       "seafood": {
         "sourceCount": 6,
         "tierSpread": "A1 B3 C1 D1",
@@ -102115,7 +102944,8 @@
       {
         "tier": "A",
         "source": "The Good Food Guide",
-        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-seafood-restaurants-in-london"
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "'Royally laden' fish pie."
       },
       {
         "tier": "B",
@@ -102124,14 +102954,25 @@
       },
       {
         "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
-        "quote": "#13 in Time Out's ranking. Buzzing and bustling on the one hand (the downstairs bar), and restrained and upmarket on the other (upstairs in the old-school restaurant), Bentley's is an old-school Mayfair institution whose regular client base of expense-accou"
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
       },
       {
         "tier": "B",
         "source": "Luxury London",
-        "url": "https://luxurylondon.co.uk/taste/food/best-oyster-bars-in-london/"
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Classic fish pie."
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
+        "quote": "#13 in Time Out's ranking. Buzzing and bustling on the one hand (the downstairs bar), and restrained and upmarket on the other (upstairs in the old-school restaurant), Bentley's is an old-school Mayfair institution whose regular client base of expense-accou"
       },
       {
         "tier": "C",
@@ -102412,16 +103253,23 @@
     "name": "J Sheekey",
     "topics": [
       "dinner-and-a-show",
+      "pies",
       "seafood"
     ],
-    "sourceCount": 10,
-    "tierSpread": "B5 C3 D2",
+    "sourceCount": 13,
+    "tierSpread": "B8 C3 D2",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "dinner-and-a-show": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 4,
+        "tierSpread": "B4",
         "tierCount": 1,
         "hasAward": false
       },
@@ -102435,15 +103283,30 @@
     "sources": [
       {
         "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
-        "quote": "#4 in Time Out's ranking. This grand dame of the Theatreland dining scene needs no introduction - critics love it, celebs flock to it, and the rest of us try frantically to get a table. Happily, both somebodies and nobodies get an equally warm welcome here"
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+        "quote": "Fish pie."
       },
       {
         "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-seafood-restaurants-london",
-        "quote": "A classic West End post-theatre hangout where you might spot a celebrity and will be guaranteed to have a great seafood meal."
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
+        "quote": "#4 in Time Out's ranking. This grand dame of the Theatreland dining scene needs no introduction - critics love it, celebs flock to it, and the rest of us try frantically to get a table. Happily, both somebodies and nobodies get an equally warm welcome here"
       },
       {
         "tier": "B",
@@ -102614,6 +103477,7 @@
     "topics": [
       "dinner-and-a-show",
       "general",
+      "pies",
       "seafood"
     ],
     "sourceCount": 3,
@@ -102628,6 +103492,12 @@
         "hasAward": false
       },
       "general": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -103392,11 +104262,12 @@
   "putneypies": {
     "name": "Putney Pies",
     "topics": [
-      "dinner-and-a-show"
+      "dinner-and-a-show",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "dinner-and-a-show": {
@@ -103404,13 +104275,34 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      },
+      {
         "tier": "C",
         "source": "The Nudge",
         "url": "https://thenudge.com/fun-restaurants-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
       }
     ]
   },
@@ -103902,10 +104794,11 @@
       "dinner-and-a-show",
       "hotels-covent-garden",
       "instagrammable",
-      "late-night"
+      "late-night",
+      "pies"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B5 C2",
+    "sourceCount": 10,
+    "tierSpread": "B7 C3",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -103930,6 +104823,12 @@
       "late-night": {
         "sourceCount": 2,
         "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 4,
+        "tierSpread": "B3 C1",
         "tierCount": 2,
         "hasAward": false
       }
@@ -103962,6 +104861,16 @@
         "url": "https://luxurylondon.co.uk/taste/food/late-night-dining-london-after-hours-restaurants/"
       },
       {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      },
+      {
         "tier": "C",
         "source": "Sunny in London",
         "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
@@ -103970,6 +104879,12 @@
         "tier": "C",
         "source": "London x London",
         "url": "https://www.londonxlondon.com/late-night-restaurants-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants",
+        "quote": "Chicken, mushroom and Champagne pie."
       }
     ]
   },
@@ -106825,6 +107740,7 @@
     "name": "The Admiralty",
     "topics": [
       "family-restaurants",
+      "pies",
       "sports-bars"
     ],
     "sourceCount": 1,
@@ -106833,6 +107749,12 @@
     "hasAward": false,
     "byTopic": {
       "family-restaurants": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -108685,11 +109607,12 @@
     "topics": [
       "family-restaurants",
       "gastropub-food",
+      "pies",
       "sunday-roast"
     ],
-    "sourceCount": 3,
-    "tierSpread": "A1 B1 C1",
-    "tierCount": 3,
+    "sourceCount": 5,
+    "tierSpread": "A1 B2 C1 D1",
+    "tierCount": 4,
     "hasAward": true,
     "byTopic": {
       "family-restaurants": {
@@ -108703,6 +109626,12 @@
         "tierSpread": "A1 B1 C1",
         "tierCount": 3,
         "hasAward": true
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B1 C1 D1",
+        "tierCount": 3,
+        "hasAward": false
       },
       "sunday-roast": {
         "sourceCount": 1,
@@ -108724,10 +109653,20 @@
         "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-london-gastropubs_10243"
       },
       {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
+      {
         "tier": "C",
         "source": "Hot Dinners",
         "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/great-restaurants-to-take-kids-out-to-in-london",
         "quote": "Canada Square"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
       }
     ]
   },
@@ -110291,6 +111230,7 @@
     "name": "The Spread Eagle",
     "topics": [
       "family-restaurants",
+      "pies",
       "sports-bars",
       "vegan"
     ],
@@ -110302,6 +111242,12 @@
       "family-restaurants": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -110322,8 +111268,7 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/pubs/rugby-pubs-london",
-        "quote": "534 reviews Spread Eagle is a popular Camden pub and for good reason. Firstly, it always promises an epic gameday, broadcasting the rugby matches live"
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
       },
       {
         "tier": "C",
@@ -110340,11 +111285,12 @@
   "ivy": {
     "name": "The Ivy",
     "topics": [
-      "family-restaurants"
+      "family-restaurants",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "family-restaurants": {
@@ -110352,9 +111298,20 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
       {
         "tier": "C",
         "source": "Silver Spoon London",
@@ -111532,7 +112489,8 @@
     "name": "Donia",
     "topics": [
       "filipino",
-      "general"
+      "general",
+      "pies"
     ],
     "sourceCount": 10,
     "tierSpread": "A1 B3 C3 D3",
@@ -111549,6 +112507,12 @@
         "sourceCount": 3,
         "tierSpread": "B2 C1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -114782,16 +115746,23 @@
   "bistrofreddie": {
     "name": "Bistro Freddie",
     "topics": [
-      "french"
+      "french",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 4,
+    "tierSpread": "B4",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "french": {
         "sourceCount": 1,
         "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
         "tierCount": 1,
         "hasAward": false
       }
@@ -114802,6 +115773,22 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/londons-best-french-restaurants",
         "quote": "Bistro Freddie is a London rarity: a knowingly 'cool' vibehouse that doesn't make you want to dash your brains out on the edge of an understated white table. Why we love it: The spare, paired-back menu features 'house sausage', and s nails "
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+        "quote": "Assorted pies."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
       }
     ]
   },
@@ -123196,10 +124183,11 @@
       "gastropub-food",
       "general",
       "most-beautiful-pubs",
+      "pies",
       "sunday-roast"
     ],
-    "sourceCount": 10,
-    "tierSpread": "A1 B4 C3 D2",
+    "sourceCount": 13,
+    "tierSpread": "A1 B7 C3 D2",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -123218,6 +124206,12 @@
       "most-beautiful-pubs": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
         "tierCount": 1,
         "hasAward": false
       },
@@ -123254,6 +124248,22 @@
         "tier": "B",
         "source": "The Handbook",
         "url": "https://www.thehandbook.com/best-gastropubs-london/"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Lobster and monkfish pie."
       },
       {
         "tier": "C",
@@ -124024,11 +125034,12 @@
       "guinness",
       "historic-pubs",
       "most-beautiful-pubs",
+      "pies",
       "scotch-eggs",
       "steak"
     ],
-    "sourceCount": 16,
-    "tierSpread": "A2 B7 C4 D3",
+    "sourceCount": 18,
+    "tierSpread": "A2 B8 C5 D3",
     "tierCount": 4,
     "hasAward": true,
     "byTopic": {
@@ -124055,6 +125066,12 @@
         "tierSpread": "A1",
         "tierCount": 1,
         "hasAward": true
+      },
+      "pies": {
+        "sourceCount": 6,
+        "tierSpread": "B4 C2",
+        "tierCount": 2,
+        "hasAward": false
       },
       "scotch-eggs": {
         "sourceCount": 2,
@@ -124112,7 +125129,13 @@
       {
         "tier": "B",
         "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/londons-best-restaurants-for-steak"
+        "url": "https://www.timeout.com/london/restaurants/the-best-pies-in-london-1",
+        "quote": "Steak, kidney and mushroom pie with suet in the crust."
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
       },
       {
         "tier": "B",
@@ -124133,6 +125156,11 @@
         "tier": "C",
         "source": "London Drinks Guide",
         "url": "https://londondrinksguide.com/en/blog/where-to-drink-93/pubs-97/oldest-pubs-in-london-31.htm"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies"
       },
       {
         "tier": "C",
@@ -125133,12 +126161,13 @@
     "topics": [
       "gastropub-food",
       "most-beautiful-pubs",
+      "pies",
       "pubs-with-rooms",
       "scotch-eggs",
       "sports-bars"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B3 C4",
+    "sourceCount": 9,
+    "tierSpread": "B5 C4",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -125151,6 +126180,12 @@
       "most-beautiful-pubs": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B3",
         "tierCount": 1,
         "hasAward": false
       },
@@ -125178,6 +126213,17 @@
         "tier": "B",
         "source": "SquareMeal",
         "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-london-gastropubs_10243"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Slow-cooked beef and onion pie."
       },
       {
         "tier": "B",
@@ -125242,7 +126288,8 @@
   "walmercastle": {
     "name": "The Walmer Castle",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "pies"
     ],
     "sourceCount": 3,
     "tierSpread": "B2 D1",
@@ -125253,6 +126300,12 @@
         "sourceCount": 3,
         "tierSpread": "B2 D1",
         "tierCount": 2,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
         "hasAward": false
       }
     },
@@ -125769,14 +126822,21 @@
   "althorp": {
     "name": "The Althorp",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -125788,6 +126848,11 @@
         "tier": "B",
         "source": "Olive Magazine",
         "url": "https://www.olivemagazine.com/restaurants/london/best-london-pubs/"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
       }
     ]
   },
@@ -126009,10 +127074,11 @@
   "earlofderby": {
     "name": "The Earl of Derby",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -126021,6 +127087,12 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -126028,6 +127100,11 @@
         "tier": "B",
         "source": "Olive Magazine",
         "url": "https://www.olivemagazine.com/restaurants/london/best-london-pubs/"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
       },
       {
         "tier": "C",
@@ -126334,10 +127411,11 @@
   "pigsear": {
     "name": "The Pig's Ear",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "B1 C1",
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
     "tierCount": 2,
     "hasAward": false,
     "byTopic": {
@@ -126346,6 +127424,12 @@
         "tierSpread": "B1 C1",
         "tierCount": 2,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
@@ -126353,6 +127437,11 @@
         "tier": "B",
         "source": "Conde Nast Traveller",
         "url": "https://www.cntraveller.com/article/best-pub-food-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
       },
       {
         "tier": "C",
@@ -126364,11 +127453,12 @@
   "barleymowmayfair": {
     "name": "The Barley Mow, Mayfair",
     "topics": [
-      "gastropub-food"
+      "gastropub-food",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "gastropub-food": {
@@ -126376,9 +127466,25 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      },
       {
         "tier": "C",
         "source": "Hot Dinners",
@@ -136642,10 +137748,11 @@
     "topics": [
       "general",
       "market-stalls",
+      "pies",
       "scotch-eggs"
     ],
-    "sourceCount": 7,
-    "tierSpread": "B1 C1 D5",
+    "sourceCount": 9,
+    "tierSpread": "B2 C2 D5",
     "tierCount": 3,
     "hasAward": false,
     "byTopic": {
@@ -136661,6 +137768,12 @@
         "tierCount": 1,
         "hasAward": false
       },
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      },
       "scotch-eggs": {
         "sourceCount": 4,
         "tierSpread": "B1 C1 D2",
@@ -136671,8 +137784,19 @@
     "sources": [
       {
         "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-pies-in-london-1",
+        "quote": "'The absolute best pork pie in London'."
+      },
+      {
+        "tier": "B",
         "source": "Evening Standard",
         "url": "https://www.standard.co.uk/going-out/restaurants/rebecca-seals-top-three-scotch-eggs-in-london-9827009.html"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies"
       },
       {
         "tier": "C",
@@ -149417,11 +150541,12 @@
   "oldbelltavern": {
     "name": "The Old Bell Tavern",
     "topics": [
-      "historic-pubs"
+      "historic-pubs",
+      "pies"
     ],
-    "sourceCount": 2,
-    "tierSpread": "C2",
-    "tierCount": 1,
+    "sourceCount": 3,
+    "tierSpread": "B1 C2",
+    "tierCount": 2,
     "hasAward": false,
     "byTopic": {
       "historic-pubs": {
@@ -149429,9 +150554,20 @@
         "tierSpread": "C2",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
       }
     },
     "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
       {
         "tier": "C",
         "source": "London Walks",
@@ -179327,11 +180463,12 @@
   "mothermash": {
     "name": "Mother Mash",
     "topics": [
-      "hotels-covent-garden"
+      "hotels-covent-garden",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "C1",
-    "tierCount": 1,
+    "sourceCount": 5,
+    "tierSpread": "B1 C2 D2",
+    "tierCount": 3,
     "hasAward": false,
     "byTopic": {
       "hotels-covent-garden": {
@@ -179339,13 +180476,39 @@
         "tierSpread": "C1",
         "tierCount": 1,
         "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 4,
+        "tierSpread": "B1 C1 D2",
+        "tierCount": 3,
+        "hasAward": false
       }
     },
     "sources": [
       {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
         "tier": "C",
         "source": "Sunny in London",
         "url": "https://sunnyinlondon.com/best-places-to-stay-in-london-covent-garden-soho/"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Insider Food (YouTube)",
+        "url": "https://www.youtube.com/@InsiderFood"
+      },
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
       }
     ]
   },
@@ -190180,14 +191343,21 @@
   "pilgrim": {
     "name": "The Pilgrim",
     "topics": [
-      "hotels-paddington"
+      "hotels-paddington",
+      "pies"
     ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
+    "sourceCount": 2,
+    "tierSpread": "B2",
     "tierCount": 1,
     "hasAward": false,
     "byTopic": {
       "hotels-paddington": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
         "sourceCount": 1,
         "tierSpread": "B1",
         "tierCount": 1,
@@ -190199,6 +191369,11 @@
         "tier": "B",
         "source": "Time Out",
         "url": "https://www.timeout.com/london/hotels/the-best-hotels-in-paddington"
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
       }
     ]
   },
@@ -196294,6 +197469,7 @@
     "name": "Fox & Anchor",
     "topics": [
       "hotels",
+      "pies",
       "pubs-with-rooms"
     ],
     "sourceCount": 6,
@@ -196304,6 +197480,12 @@
       "hotels": {
         "sourceCount": 1,
         "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
         "tierCount": 1,
         "hasAward": false
       },
@@ -196318,7 +197500,7 @@
       {
         "tier": "B",
         "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/the-best-pubs-with-rooms-in-london"
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
       },
       {
         "tier": "B",
@@ -239199,6 +240381,1170 @@
       }
     ]
   },
+  "mespiesandwine": {
+    "name": "Mēs Pies And Wine",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "British Pie Awards",
+        "url": "https://britishpieawards.co.uk/winners/",
+        "quote": "Class winner, Beef & Vegetable Pie, 2024 (ox cheek and shin of beef with root vegetables). 2026: class winner Game Pie (rabbit, celeriac and red peppers) and Vegetarian Pie (creamy mushroom and thyme), Gold twice in Pub Pie."
+      }
+    ]
+  },
+  "punchbowl": {
+    "name": "The Punch Bowl",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "British Pie Awards",
+        "url": "https://britishpieawards.co.uk/winners/",
+        "quote": "Class winner, Fish Pie, 2026 (Punch Bowl Fish Pie); Silver 2025 for its ox cheek and bone marrow pie."
+      }
+    ]
+  },
+  "threecrowns": {
+    "name": "The Three Crowns",
+    "topics": [
+      "pies",
+      "pub-gardens"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "A1 B1",
+    "tierCount": 2,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      },
+      "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "British Pie Awards",
+        "url": "https://britishpieawards.co.uk/winners/",
+        "quote": "Bronze, Steak & Ale Pie, 2026: beef and Guinness pie. Which Three Crowns is not stated."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/beer-gardens-london-pubs-bars-outside-drinking-b1165136.html"
+      }
+    ]
+  },
+  "lidgate": {
+    "name": "Lidgate",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "British Pie Awards",
+        "url": "https://britishpieawards.co.uk/winners/",
+        "quote": "Bronze, Chicken Pie, 2024 and 2025: chicken and asparagus."
+      }
+    ]
+  },
+  "lafromagerie": {
+    "name": "La Fromagerie",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "Organic chicken pie."
+      }
+    ]
+  },
+  "greatqueenstreet": {
+    "name": "Great Queen Street",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "'Mammoth' suet-crusted pie of rare-breed chicken, fennel and bacon."
+      }
+    ]
+  },
+  "rochelleica": {
+    "name": "Rochelle ICA",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "A1",
+    "tierCount": 1,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "A1",
+        "tierCount": 1,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/editorial/features/the-best-pies",
+        "quote": "Rabbit, bacon and wild garlic pie."
+      }
+    ]
+  },
+  "youngvegans": {
+    "name": "Young Vegans",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-pies-in-london-1",
+        "quote": "Katsu curry pie, Camden Market."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      }
+    ]
+  },
+  "pieburycorner": {
+    "name": "Piebury Corner",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "B2 C2",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 4,
+        "tierSpread": "B2 C2",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-pies-in-london-1",
+        "quote": "Ox cheek and venison pie, near the Emirates."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      }
+    ]
+  },
+  "winsbakers": {
+    "name": "Win's Bakers",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+        "quote": "Beef shin and Libertalia Knuckledust porter pie."
+      }
+    ]
+  },
+  "marqueemoon": {
+    "name": "The Marquee Moon",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-sweet-and-savoury-pies-london",
+        "quote": "Beef rendang pie."
+      }
+    ]
+  },
+  "parsons": {
+    "name": "Parsons",
+    "topics": [
+      "pies",
+      "seafood"
+    ],
+    "sourceCount": 4,
+    "tierSpread": "A1 B2 C1",
+    "tierCount": 3,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "seafood": {
+        "sourceCount": 4,
+        "tierSpread": "A1 B2 C1",
+        "tierCount": 3,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-seafood-restaurants-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-pies-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
+        "quote": "#6 in Time Out's ranking. This tiny, tiled gem of a restaurant is fresh in every sense of the word. It's unassuming, unpretentious and unrelenting in dishing up fabulous fish."
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-seafood-fish-shellfish-london-restaurants-eating-out",
+        "quote": "From the team behind 10 Cases, this WC2 seafood spot is small but perfectly formed. What's on the main menu depends on what's in that day, but you'll always find interesting small plates as well, like sea trout tartare with bloody"
+      }
+    ]
+  },
+  "wrightbrothers": {
+    "name": "Wright Brothers",
+    "topics": [
+      "pies",
+      "seafood"
+    ],
+    "sourceCount": 6,
+    "tierSpread": "A1 B4 C1",
+    "tierCount": 3,
+    "hasAward": true,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "seafood": {
+        "sourceCount": 6,
+        "tierSpread": "A1 B4 C1",
+        "tierCount": 3,
+        "hasAward": true
+      }
+    },
+    "sources": [
+      {
+        "tier": "A",
+        "source": "The Good Food Guide",
+        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-seafood-restaurants-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-fish-pies-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Time Out",
+        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
+        "quote": "#12 in Time Out's ranking. Everyone loves this lively oyster house - and its siblings in South Kensington and Battersea. They're smart-looking but laid-back destinations in which to sink a few bivalves, a swift stout if you're feeling traditional, and some "
+      },
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/seafood-restaurants-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-oyster-bars-in-london/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-seafood-fish-shellfish-london-restaurants-eating-out",
+        "quote": "They're famous for their oysters, but Wright Bros. also do a lovely line in London cured smoked salmon and their regularly changing menu reflects what the Brixham day boats have brought in."
+      }
+    ]
+  },
+  "princessofwales": {
+    "name": "The Princess of Wales",
+    "topics": [
+      "pies",
+      "pub-gardens",
+      "rooftop",
+      "sports-bars"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B3",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pub-gardens": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "rooftop": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "The Infatuation",
+        "url": "https://www.theinfatuation.com/london/guides/best-pub-gardens-london"
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/best-beer-gardens-london/"
+      }
+    ]
+  },
+  "astronomer": {
+    "name": "Astronomer",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      }
+    ]
+  },
+  "windmillmayfair": {
+    "name": "The Windmill Mayfair",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 7,
+    "tierSpread": "B4 C2 D1",
+    "tierCount": 3,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 7,
+        "tierSpread": "B4 C2 D1",
+        "tierCount": 3,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664",
+        "quote": "'A particular passion for pies': an award-winning steak and mushroom pie."
+      },
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      },
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      },
+      {
+        "tier": "D",
+        "source": "Best Ever Food Review Show (YouTube)",
+        "url": "https://www.youtube.com/@BestEverFoodReviewShow"
+      }
+    ]
+  },
+  "butchershookandcleaver": {
+    "name": "The Butcher's Hook & Cleaver",
+    "topics": [
+      "pies",
+      "pub-gardens"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "pub-gardens": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/bars/beer-gardens-london-pubs-bars-outside-drinking-b1165136.html"
+      }
+    ]
+  },
+  "pilotchiswick": {
+    "name": "Pilot Chiswick",
+    "topics": [
+      "pies",
+      "sports-bars"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "sports-bars": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      }
+    ]
+  },
+  "lasdun": {
+    "name": "Lasdun",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B2",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "DesignMyNight",
+        "url": "https://www.designmynight.com/london/pubs/best-pies-in-london"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      }
+    ]
+  },
+  "langansbrasserie": {
+    "name": "Langan's Brasserie",
+    "topics": [
+      "pies",
+      "seafood"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "seafood": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-oyster-bars-in-london/"
+      }
+    ]
+  },
+  "batterseapiestation": {
+    "name": "Battersea Pie Station",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 3,
+    "tierSpread": "B2 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 3,
+        "tierSpread": "B2 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/pie-restaurants-shops-london-b1133896.html"
+      },
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      },
+      {
+        "tier": "C",
+        "source": "St Christopher's Inns travel blog",
+        "url": "https://www.st-christophers.co.uk/travel-blog/best-pie-and-mash-shops-in-london"
+      }
+    ]
+  },
+  "porterstable": {
+    "name": "The Porter's Table",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/best-pies-in-london_9658"
+      }
+    ]
+  },
+  "pieminister": {
+    "name": "Pieminister",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      }
+    ]
+  },
+  "barrowboyandbanker": {
+    "name": "The Barrowboy & Banker",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "SquareMeal",
+        "url": "https://www.squaremeal.co.uk/restaurants/best-for/pie-and-mash-london_9664"
+      }
+    ]
+  },
+  "caravel": {
+    "name": "Caravel",
+    "topics": [
+      "pies",
+      "rooftop"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B2",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      },
+      "rooftop": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/",
+        "quote": "Guinea fowl pie."
+      },
+      {
+        "tier": "B",
+        "source": "Evening Standard",
+        "url": "https://www.standard.co.uk/going-out/restaurants/waterside-restaurants-london-b1175987.html",
+        "quote": "A canal boat restaurant, and the only list in the topic to name it."
+      }
+    ]
+  },
+  "grillbytombooton": {
+    "name": "The Grill by Tom Booton",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Luxury London",
+        "url": "https://luxurylondon.co.uk/taste/food/best-pies-in-london/"
+      }
+    ]
+  },
+  "connaughtgrill": {
+    "name": "The Connaught Grill",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "B1 C1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "B1 C1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      },
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants"
+      }
+    ]
+  },
+  "greatcentralpub": {
+    "name": "Great Central Pub",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      }
+    ]
+  },
+  "railsrestaurant": {
+    "name": "RAILS Restaurant",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "B1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "B1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "B",
+        "source": "Country & Town House",
+        "url": "https://www.countryandtownhouse.com/food-and-drink/londons-best-pies/"
+      }
+    ]
+  },
+  "shoap": {
+    "name": "The Shoap",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Hot Dinners",
+        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-pies-london-restaurants"
+      }
+    ]
+  },
+  "whwellbeloved": {
+    "name": "W.H. Wellbeloved",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/where-to-find-london-s-best-meat-pies"
+      }
+    ]
+  },
+  "barneyspieandmash": {
+    "name": "Barney's Pie & Mash",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 2,
+    "tierSpread": "C1 D1",
+    "tierCount": 2,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 2,
+        "tierSpread": "C1 D1",
+        "tierCount": 2,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest"
+      },
+      {
+        "tier": "D",
+        "source": "Find Eat Go (YouTube)",
+        "url": "https://www.youtube.com/@FindEatGo"
+      }
+    ]
+  },
+  "hughesspieandmash": {
+    "name": "Hughes's Pie & Mash",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest"
+      }
+    ]
+  },
+  "castlespieandmash": {
+    "name": "Castles Pie and Mash",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "Londonist",
+        "url": "https://londonist.com/london/food-and-drink/pie-and-mash-normans-conquest"
+      }
+    ]
+  },
+  "harringtonspieandmash": {
+    "name": "Harrington's Pie & Mash",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "C1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "C1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "C",
+        "source": "London x London",
+        "url": "https://www.londonxlondon.com/?p=39551",
+        "quote": "Tooting, opened 1908, run by the founder's great-granddaughter."
+      }
+    ]
+  },
+  "mrskingsporkpies": {
+    "name": "Mrs King's Pork Pies",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Insider Food (YouTube)",
+        "url": "https://www.youtube.com/@InsiderFood"
+      }
+    ]
+  },
+  "goldenpie": {
+    "name": "Golden Pie",
+    "topics": [
+      "pies"
+    ],
+    "sourceCount": 1,
+    "tierSpread": "D1",
+    "tierCount": 1,
+    "hasAward": false,
+    "byTopic": {
+      "pies": {
+        "sourceCount": 1,
+        "tierSpread": "D1",
+        "tierCount": 1,
+        "hasAward": false
+      }
+    },
+    "sources": [
+      {
+        "tier": "D",
+        "source": "Gary Eats (YouTube)",
+        "url": "https://www.youtube.com/@GaryEats"
+      }
+    ]
+  },
   "1myguidetolondonsbestpizzas": {
     "name": "1 My Guide to London’s Best Pizzas",
     "topics": [
@@ -244790,31 +247136,6 @@
       }
     ]
   },
-  "butchershookandcleaver": {
-    "name": "The Butcher's Hook & Cleaver",
-    "topics": [
-      "pub-gardens"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pub-gardens": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/bars/beer-gardens-london-pubs-bars-outside-drinking-b1165136.html"
-      }
-    ]
-  },
   "marquessofanglesey": {
     "name": "Marquess of Anglesey",
     "topics": [
@@ -245018,31 +247339,6 @@
         "source": "Secret London",
         "url": "https://secretldn.com/where-to-watch-six-nations-london-2026/",
         "quote": "Credit: The Lighterman 3 Granary Square, N1C 4BH. The nearest station is King’s Cross St. Pancras. For a slightly more relaxed option to take in the S"
-      }
-    ]
-  },
-  "threecrowns": {
-    "name": "Three Crowns",
-    "topics": [
-      "pub-gardens"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pub-gardens": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/bars/beer-gardens-london-pubs-bars-outside-drinking-b1165136.html"
       }
     ]
   },
@@ -247382,56 +249678,6 @@
         "tier": "B",
         "source": "The Infatuation",
         "url": "https://www.theinfatuation.com/london/guides/best-pub-gardens-london"
-      }
-    ]
-  },
-  "princessofwales": {
-    "name": "The Princess of Wales",
-    "topics": [
-      "pub-gardens",
-      "rooftop",
-      "sports-bars"
-    ],
-    "sourceCount": 3,
-    "tierSpread": "B3",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "pub-gardens": {
-        "sourceCount": 2,
-        "tierSpread": "B2",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "rooftop": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      },
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-pub-gardens-london"
-      },
-      {
-        "tier": "B",
-        "source": "Country & Town House",
-        "url": "https://www.countryandtownhouse.com/food-and-drink/best-beer-gardens-london/"
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/bars/sports-bars-in-london",
-        "quote": "As 'The Princess of Wales'. 768 reviews Get pre-game ready with a few pints at The Princess of Wales. Located in Clapton, this well-loved spot is serving an awesome atmosphere wi"
       }
     ]
   },
@@ -254646,32 +256892,6 @@
       }
     ]
   },
-  "caravel": {
-    "name": "Caravel",
-    "topics": [
-      "rooftop"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "rooftop": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Evening Standard",
-        "url": "https://www.standard.co.uk/going-out/restaurants/waterside-restaurants-london-b1175987.html",
-        "quote": "A canal boat restaurant, and the only list in the topic to name it."
-      }
-    ]
-  },
   "melusine": {
     "name": "The Melusine",
     "topics": [
@@ -256211,49 +258431,6 @@
       }
     ]
   },
-  "parsons": {
-    "name": "Parsons",
-    "topics": [
-      "seafood"
-    ],
-    "sourceCount": 4,
-    "tierSpread": "A1 B2 C1",
-    "tierCount": 3,
-    "hasAward": true,
-    "byTopic": {
-      "seafood": {
-        "sourceCount": 4,
-        "tierSpread": "A1 B2 C1",
-        "tierCount": 3,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "The Good Food Guide",
-        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-seafood-restaurants-in-london"
-      },
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
-        "quote": "#6 in Time Out's ranking. This tiny, tiled gem of a restaurant is fresh in every sense of the word. It's unassuming, unpretentious and unrelenting in dishing up fabulous fish."
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-seafood-restaurants-london",
-        "quote": "A cosy seafood restaurant in Covent Garden. It's a sanctuary from the crowds and serves some very nice fish-based dishes too."
-      },
-      {
-        "tier": "C",
-        "source": "Hot Dinners",
-        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-seafood-fish-shellfish-london-restaurants-eating-out",
-        "quote": "From the team behind 10 Cases, this WC2 seafood spot is small but perfectly formed. What's on the main menu depends on what's in that day, but you'll always find interesting small plates as well, like sea trout tartare with bloody"
-      }
-    ]
-  },
   "randallandaubin": {
     "name": "Randall & Aubin",
     "topics": [
@@ -256367,59 +258544,6 @@
         "source": "Time Out",
         "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
         "quote": "#11 in Time Out's ranking. Awarded a Michelin star after being open for only 20 days, Behind is a supremely confident fish-focused tasting menu Shangri-La in the backstreets of London Fields. It ' s 125 a head for 10 courses (with a six course lunch version"
-      }
-    ]
-  },
-  "wrightbrothers": {
-    "name": "Wright Brothers",
-    "topics": [
-      "seafood"
-    ],
-    "sourceCount": 6,
-    "tierSpread": "A1 B4 C1",
-    "tierCount": 3,
-    "hasAward": true,
-    "byTopic": {
-      "seafood": {
-        "sourceCount": 6,
-        "tierSpread": "A1 B4 C1",
-        "tierCount": 3,
-        "hasAward": true
-      }
-    },
-    "sources": [
-      {
-        "tier": "A",
-        "source": "The Good Food Guide",
-        "url": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-seafood-restaurants-in-london"
-      },
-      {
-        "tier": "B",
-        "source": "Time Out",
-        "url": "https://www.timeout.com/london/restaurants/the-best-seafood-restaurants-in-london",
-        "quote": "#12 in Time Out's ranking. Everyone loves this lively oyster house - and its siblings in South Kensington and Battersea. They're smart-looking but laid-back destinations in which to sink a few bivalves, a swift stout if you're feeling traditional, and some "
-      },
-      {
-        "tier": "B",
-        "source": "The Infatuation",
-        "url": "https://www.theinfatuation.com/london/guides/best-seafood-restaurants-london",
-        "quote": "The Battersea location of this London seafood mini-chain has great riverside views as well as their fantastic oysters, lobster, and bubbles."
-      },
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/seafood-restaurants-in-london"
-      },
-      {
-        "tier": "B",
-        "source": "Luxury London",
-        "url": "https://luxurylondon.co.uk/taste/food/best-oyster-bars-in-london/"
-      },
-      {
-        "tier": "C",
-        "source": "Hot Dinners",
-        "url": "https://www.hot-dinners.com/Features/Hot-Dinners-recommends/best-seafood-fish-shellfish-london-restaurants-eating-out",
-        "quote": "They're famous for their oysters, but Wright Bros. also do a lovely line in London cured smoked salmon and their regularly changing menu reflects what the Brixham day boats have brought in."
       }
     ]
   },
@@ -257198,31 +259322,6 @@
         "tier": "D",
         "source": "Harrison Webb (YouTube)",
         "url": "https://www.youtube.com/@HarrisonWebb97"
-      }
-    ]
-  },
-  "langansbrasserie": {
-    "name": "Langan’s Brasserie",
-    "topics": [
-      "seafood"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "seafood": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "Luxury London",
-        "url": "https://luxurylondon.co.uk/taste/food/best-oyster-bars-in-london/"
       }
     ]
   },
@@ -265073,32 +267172,6 @@
         "source": "DesignMyNight",
         "url": "https://www.designmynight.com/london/pubs/football-pubs-in-london",
         "quote": "625 reviews Where: Marylebone, Canary Wharf , Old Street , and Clapham Sports: football, Super Bowl, darts, F1 and Rugby Union Subscriptions: Sky Spor"
-      }
-    ]
-  },
-  "pilotchiswick": {
-    "name": "Pilot Chiswick",
-    "topics": [
-      "sports-bars"
-    ],
-    "sourceCount": 1,
-    "tierSpread": "B1",
-    "tierCount": 1,
-    "hasAward": false,
-    "byTopic": {
-      "sports-bars": {
-        "sourceCount": 1,
-        "tierSpread": "B1",
-        "tierCount": 1,
-        "hasAward": false
-      }
-    },
-    "sources": [
-      {
-        "tier": "B",
-        "source": "DesignMyNight",
-        "url": "https://www.designmynight.com/london/pubs/football-pubs-in-london",
-        "quote": "7 reviews ❓ Quiz Night ❓ and 2 other offers Find out more Where: 56 Wellesley Road, Chiswick, W4 4BZ Sports: football Subscriptions: Sky Sports Pilot"
       }
     ]
   },

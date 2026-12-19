@@ -452,6 +452,7 @@ Poppies Fish and Chips is also in the [chain restaurants guide](/articles/best-c
 ## Continue planning your London trip
 
 - 🇬🇧 **[Classic British Food in London](/articles/classic-british-food-london/)** — Scotch eggs, pie and mash, sausage rolls and proper puddings, dish by dish.
+- 🥧 **[The Best Pies in London](/articles/best-pies-london/)** — pie and mash shops from M. Manze to Goddards, plus pub pies, fish pie and pork pies
 - 🐟 **[The Best Seafood Restaurants in London](/articles/best-seafood-restaurants-london/)**
 - 🍽️ **[Eat in London: Restaurants, Food Markets & Quick Food Hub](/articles/eat-in-london-guide/)**
 - 🍕 **[The Best Pizza in London](/articles/best-pizza-london/)**

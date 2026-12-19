@@ -21,7 +21,7 @@ heroImageAlt: "Traders and shoppers under the green ironwork and festoon lights 
 > 2. **A [Dishoom](/articles/best-breakfast-brunch-london/) bacon naan roll** with chai. Breakfast barely queues; the evenings do.
 > 3. **Grazing a [covered market](/articles/best-london-markets/)** — Borough, Seven Dials or Old Spitalfields, where nobody has to agree on one cuisine.
 > 4. **[Afternoon tea](/articles/best-afternoon-tea-london/)** — finger sandwiches, warm scones and loose-leaf tea, from under £30 to well over £100.
-> 5. **[Fish and chips](/articles/best-fish-and-chips-london/)** fried to order, or pie and mash from a shop that has been doing it a century.
+> 5. **[Fish and chips](/articles/best-fish-and-chips-london/)** fried to order, or [pie and mash](/articles/best-pies-london/) from a shop that has been doing it a century.
 
 ---
 

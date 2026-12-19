@@ -1,0 +1,69 @@
+{
+  "topic": "pies",
+  "article": "src/content/articles/best-pies-london.md",
+  "headTerm": "Pies",
+  "status": "Created 2026-12-19. First pass: British Pie Awards (London entrants), Good Food Guide, editorial, blogs, twelve YouTube channels and four TikTok creators. Every printed entry checked on the operator's own page or menu in December 2026.",
+  "note": "Method lives in .claude/skills/consensus-guide/SKILL.md. Savoury pies only: pie and mash shops, plated pies in pubs and restaurants, fish, shepherd's and cottage pie, and pies sold to take away. Sweet pies, pasties, sausage rolls and pizza are out. M. Manze is one name across Tower Bridge Road, Peckham and Sutton; it is a different business from the closed L. Manze (Walthamstow) and Manze's (Deptford). F. Cooke means the Hoxton Street shop; the Broadway Market F. Cooke closed in January 2020. Maureen's Pie and Mash (Chrisp Street, Poplar) must not resolve to the alias 'Maureen's', which is a Brixton Caribbean kitchen.",
+  "awardBodies": [
+    {
+      "name": "British Pie Awards",
+      "domain": "britishpieawards.co.uk",
+      "tier": "A",
+      "cadence": "annual, judged in Melton Mowbray each March",
+      "note": "NATIONAL (trap 12): record London entrants only. Read 2024 and 2025 winners pages and the 2026 results PDF. Manufacturers and pub companies (Young's, Symplicity Foods) are not venues and are not recorded. 'Ms Pies Limited' in the 2026 PDF is Mēs Pies And Wine. The Windmill Mayfair's menu marks its Guinness short rib pie as a 2026 silver; that entry was made by Young's, so it is not recorded as the pub's."
+    },
+    {
+      "name": "The Good Food Guide",
+      "domain": "thegoodfoodguide.co.uk",
+      "tier": "A",
+      "cadence": "one feature, British Pie Week 2019",
+      "note": "Picked from that year's inspected guide; London entries only. Old: several of its places no longer list the pie it named."
+    }
+  ],
+  "editorialLists": [
+    { "name": "Time Out", "domain": "timeout.com", "ranked": "mixed", "note": "Pie and mash ranked 1-12 (March 2026) plus a pies list. One domain." },
+    { "name": "The Infatuation", "domain": "theinfatuation.com", "ranked": "mixed", "note": "Pie and mash Power Rankings (ranked 1-7, July 2026: Maureen's #1), a pies list and a fish pie list. One domain." },
+    { "name": "Evening Standard", "domain": "standard.co.uk", "ranked": false, "note": "2020 and 2025 lists folded into one record." },
+    { "name": "SquareMeal", "domain": "squaremeal.co.uk", "ranked": false, "note": "Pies and pie and mash, two lists, one domain." },
+    { "name": "DesignMyNight", "domain": "designmynight.com", "ranked": false, "note": "Mostly bookable client listings - weaker than a masthead." },
+    { "name": "Luxury London", "domain": "luxurylondon.co.uk", "ranked": false },
+    { "name": "Country & Town House", "domain": "countryandtownhouse.com", "ranked": false },
+    { "name": "National Geographic", "domain": "nationalgeographic.com", "ranked": false, "note": "Photo story on pie and mash shops." },
+    { "name": "Barking and Dagenham Post", "domain": "barkinganddagenhampost.co.uk", "ranked": false }
+  ],
+  "facetAxis": {
+    "field": "type",
+    "note": "What kind of pie decides where you go: a pie and mash shop is a quick counter meal; a pub or restaurant pie is a plated dinner, often for two.",
+    "values": [
+      { "key": "pie-and-mash", "label": "Pie and mash shop", "describeAs": "minced beef pie, mash and green parsley liquor, ordered at the counter and eaten at marble tables" },
+      { "key": "pub", "label": "Pub and restaurant pie", "describeAs": "steak and ale, steak and kidney, chicken or game under a suet or puff lid, plated with mash and gravy" },
+      { "key": "fish", "label": "Fish pie", "describeAs": "fish and shellfish in sauce under mashed potato" },
+      { "key": "shepherds", "label": "Shepherd's and cottage pie", "describeAs": "minced lamb (shepherd's) or beef (cottage) under mashed potato" },
+      { "key": "vegetarian", "label": "Vegetarian and vegan", "describeAs": "a meat-free pie, from the shops' soya pie to mushroom and cheese" },
+      { "key": "takeaway", "label": "Takeaway", "describeAs": "pork pies and hand pies sold cold from a counter" }
+    ]
+  },
+  "knownGaps": [
+    "No Reddit (tier E) - blocked here.",
+    "Visit London, Thatsup, Mr Porter and Historic England pages returned 403; Culture Trip timed out. Not read.",
+    "Cockney's Pie & Mash (314 Portobello Road, 6 sources) faced a doubled rent in March 2026; nothing later confirms it is still trading. Not printed.",
+    "Piebury Corner, Battersea Pie Station, Young Vegans and Willy's Pies (3-4 sources each, mostly older lists) could not be confirmed trading from a venue; not printed.",
+    "The Devonshire (suet pudding, no pie), The Pelican, Fallow and The Wigmore (festive turkey pie only) are open but carried no pie of their own in December 2026; not printed.",
+    "Sweetings' fish pie is on menus photographed in 2017; no current menu read. Not printed.",
+    "Lasdun and The Connaught Grill (2 sources each) were not checked against current menus; not printed.",
+    "The Jugged Hare (British Pie Awards gold 2026) - menu blocked; not printed.",
+    "Parsons (fish pie) holds a food hygiene rating of 1 (July 2026); not printed.",
+    "Harrington's (Tooting), Manze's (Deptford), L. Manze (Walthamstow) and M. Manze Chapel Market have closed.",
+    "The Good Food Guide's 2019 picks (The Goring, La Fromagerie, Great Queen Street, Rochelle ICA) not checked against current menus; not printed."
+  ],
+  "openVenueQuestions": [
+    "F. Cooke, 150 Hoxton Street: listed by The Infatuation (July 2026) and London x London (December 2026), but no hours, hygiene record or operator page found.",
+    "Cockney's Pie & Mash, Portobello Road: is it still trading after the March 2026 rent dispute?",
+    "The Punch Bowl's award-winning fish pie (British Pie Awards class winner 2026) is not on its current menus.",
+    "Robins Romford: postcode RM1 1UP on the operator's site, RM1 1RB in the database and the hygiene register.",
+    "Maureen's and Barney's publish no opening hours."
+  ],
+  "dealLabel": "pie",
+  "dealKeywords": ["pie", "pies", "pie and mash", "pie & mash"],
+  "dealExclude": ["pizza", "apple pie", "pecan pie", "key lime", "mince pie", "mince pies", "banoffee"]
+}
