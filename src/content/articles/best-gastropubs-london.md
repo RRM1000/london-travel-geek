@@ -1,7 +1,7 @@
 ---
 title: "The Best Gastropubs in London, Cross-Referenced Across Every Major List"
 seoTitle: "Best Gastropubs in London 2027: Ranked Across Lists"
-description: "Thirty independent sources across 126 London pubs. Which kitchens the awards, critics and reviewers agree on, which rooms take bookings, and which ones shut on Mondays."
+description: "Best gastropubs in London, ranked by how many awards, critics and reviewers name them: the kitchens they agree on, which take bookings, which shut Mondays."
 heroImage: "../../assets/articles/best-gastropubs-london/the-marksman-hackney-road.jpg"
 heroImageAlt: "The Marksman on Hackney Road, a tiled pub frontage with its name in gold above the windows"
 heroImageCredit: "Matt Brown"
@@ -448,6 +448,7 @@ Each is named by a written guide and by a YouTube channel.
 | --- | --- | --- | --- |
 | The Black Eel | Dalston | 2 | The Grade II listed Cooke's pie and mash shop at 41 Kingsland High Street, now a pub with a beer garden and karaoke; kitchen 4pm to 9pm Monday to Wednesday, noon to 9pm Thursday, noon to 9.30pm Friday and Saturday, noon to 7pm Sunday; card only |
 | Prince of Peckham | Peckham | 2 | 1 Clayton Road; kitchen noon to 9.45pm Tuesday to Sunday and from 4pm on Monday; bookings only for groups of six or more |
+| The Hound, Chiswick | Chiswick | 2 | A pub in a Victorian police station at 210 Chiswick High Road, near Turnham Green; order the beer-battered fish and chips, the steak tartare or the sticky toffee pudding, with a Sunday roast menu; kitchen noon to 10pm Monday to Friday, 11.30am to 10pm Saturday, 11.30am to 8pm Sunday; dogs welcome |
 
 ## New openings
 
