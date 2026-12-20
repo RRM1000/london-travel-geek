@@ -8807,5 +8807,18 @@
   "homeJsonLd": false,
   "platforms": [],
   "tribeApi": false
+ },
+ "manual-jk-comedy-club": {
+  "name": "JK Comedy Club",
+  "website": "https://jkcomedyclub.co.uk/",
+  "checked": "2026-12-20",
+  "status": 200,
+  "finalUrl": "https://jkcomedyclub.co.uk/",
+  "eventsUrl": "https://jkcomedyclub.co.uk/whats-on/",
+  "eventsStatus": 200,
+  "eventsJsonLd": true,
+  "homeJsonLd": false,
+  "platforms": [],
+  "tribeApi": false
  }
 }

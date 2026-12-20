@@ -5700,6 +5700,20 @@
    "closed": false
   },
   {
+   "id": "manual-jk-comedy-club",
+   "name": "JK Comedy Club",
+   "kind": "theatre",
+   "lat": 51.50972,
+   "lng": -0.12762,
+   "postcode": "WC2H 0HF",
+   "website": "https://jkcomedyclub.co.uk/",
+   "station": "Leicester Square",
+   "zone": "1",
+   "walkM": 194,
+   "scope": "zone 1-2",
+   "closed": false
+  },
+  {
    "id": "osm-n8212713664",
    "name": "Jonathan Cooper",
    "kind": "gallery",
