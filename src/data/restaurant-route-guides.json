@@ -1,0 +1,161 @@
+{
+ "_note": "A /restaurants/ list that chases the same search as a ranked guide is noindexed and points at the guide: one page per search intent. Built 20 Dec 2026; add a line when a new guide covers a cuisine or speciality.",
+ "routes": {
+  "cuisine/filipino": {
+   "article": "best-filipino-restaurants-london",
+   "title": "The Best Filipino Restaurants in London, Cross-Referenced Across Every Major List and Review of the Year"
+  },
+  "cuisine/french": {
+   "article": "best-french-restaurants-london",
+   "title": "The Best French Restaurants in London"
+  },
+  "cuisine/greek": {
+   "article": "best-greek-restaurants-london",
+   "title": "The Best Greek Restaurants in London, Cross-Referenced Across Every Major List and Review of the Year"
+  },
+  "cuisine/indian": {
+   "article": "best-indian-restaurants-london",
+   "title": "The Best Indian Restaurants in London, Cross-Referenced Across Every Major Guide and Award of the Year"
+  },
+  "cuisine/italian": {
+   "article": "best-italian-restaurants-london",
+   "title": "The Best Italian Restaurants in London, Cross-Referenced Across Every Major Guide and Award of the Year"
+  },
+  "cuisine/japanese": {
+   "article": "best-japanese-restaurants-london",
+   "title": "The Best Japanese Restaurants in London: Omakase to Ramen"
+  },
+  "cuisine/korean": {
+   "article": "best-korean-restaurants-london",
+   "title": "The Best Korean Restaurants in London and New Malden"
+  },
+  "cuisine/mexican": {
+   "article": "best-mexican-restaurants-london",
+   "title": "The Best Mexican Restaurants in London"
+  },
+  "cuisine/middle-eastern": {
+   "article": "best-middle-eastern-restaurants-london",
+   "title": "The Best Middle Eastern and Eastern Mediterranean Restaurants in London"
+  },
+  "cuisine/peruvian": {
+   "article": "best-peruvian-restaurants-london",
+   "title": "The Best Peruvian Restaurants in London, Cross-Referenced Across Every Major List"
+  },
+  "cuisine/spanish": {
+   "article": "best-spanish-restaurants-london",
+   "title": "The Best Spanish Restaurants in London: Tapas to Basque Asador"
+  },
+  "cuisine/sri-lankan": {
+   "article": "best-sri-lankan-restaurants-london",
+   "title": "The Best Sri Lankan Restaurants in London, Cross-Referenced Across Every Major List and Award"
+  },
+  "cuisine/thai": {
+   "article": "best-thai-restaurants-london",
+   "title": "The Best Thai Restaurants in London: Isaan, Southern and Live Fire"
+  },
+  "cuisine/turkish": {
+   "article": "best-turkish-restaurants-london",
+   "title": "The Best Turkish Restaurants in London, Cross-Referenced Across Every Major Guide of the Year"
+  },
+  "cuisine/vietnamese": {
+   "article": "best-vietnamese-restaurants-london",
+   "title": "The Best Vietnamese Restaurants in London, Cross-Referenced Across Every Major List"
+  },
+  "cuisine/west-african": {
+   "article": "best-west-african-restaurants-london",
+   "title": "The Best West African Restaurants in London, Cross-Referenced Across Every Major List"
+  },
+  "cuisine/chinese": {
+   "article": "best-chinese-east-asian-restaurants-london",
+   "title": "The Best Chinese Restaurants in London, Cross-Referenced Across Every Major Guide of the Year"
+  },
+  "speciality/afternoon-tea": {
+   "article": "best-afternoon-tea-london",
+   "title": "The Best Afternoon Tea in London, Cross-Referenced Across Every Major List"
+  },
+  "speciality/bubble-tea": {
+   "article": "best-bubble-tea-london",
+   "title": "The Best Bubble Tea in London, Cross-Referenced Across Every Major List"
+  },
+  "speciality/coffee": {
+   "article": "best-coffee-london",
+   "title": "The Best Coffee in London: 18 Roasters and Counters"
+  },
+  "speciality/dim-sum": {
+   "article": "best-dim-sum-london",
+   "title": "The Best Dim Sum in London: Every Room Compared, With What to Order"
+  },
+  "speciality/fish-and-chips": {
+   "article": "best-fish-and-chips-london",
+   "title": "The Best Fish and Chips in London, Cross-Referenced Across Every Major Guide and Award of the Year"
+  },
+  "speciality/fried-chicken": {
+   "article": "best-fried-chicken-london",
+   "title": "The Best Fried Chicken in London, Cross-Referenced Across Every Major List"
+  },
+  "speciality/hot-chocolate": {
+   "article": "best-hot-chocolate-london",
+   "title": "The Best Hot Chocolate in London, Cross-Referenced Across Every Major List"
+  },
+  "speciality/hot-pot": {
+   "article": "best-hot-pot-london",
+   "title": "The Best Hot Pot in London, and How to Order One if You Never Have"
+  },
+  "speciality/ice-cream": {
+   "article": "best-ice-cream-london",
+   "title": "The Best Ice Cream in London: Gelato, Soft Serve and Cult Queues"
+  },
+  "speciality/pizza": {
+   "article": "best-pizza-london",
+   "title": "The Best Pizza in London, Cross-Referenced Across Every Major List and Review of the Year"
+  },
+  "speciality/ramen": {
+   "article": "best-ramen-london",
+   "title": "The Best Ramen in London: Tonkotsu, Chicken Broth and Brothless Bowls"
+  },
+  "speciality/street-food": {
+   "article": "best-street-food-london",
+   "title": "The Best Street Food in London: Every Market and Food Hall Compared"
+  },
+  "speciality/seafood": {
+   "article": "best-seafood-restaurants-london",
+   "title": "The Best Seafood Restaurants in London, Cross-Referenced Across Every Major Guide and Award of the Year"
+  },
+  "speciality/sushi": {
+   "article": "best-sushi-restaurants-london",
+   "title": "The Best Sushi Restaurants in London: Omakase to Conveyor Belt"
+  },
+  "speciality/bakery": {
+   "article": "best-bakeries-london",
+   "title": "The Best Bakeries in London: 24 Worth Queuing For"
+  },
+  "speciality/bbq": {
+   "article": "best-barbecue-london",
+   "title": "The Best Barbecue in London, Cross-Referenced Across Every Major List"
+  },
+  "speciality/breakfast": {
+   "article": "best-breakfast-brunch-london",
+   "title": "The Best Breakfast and Brunch in London, Cross-Referenced Across Every Major List and Review of the Year"
+  },
+  "speciality/brunch": {
+   "article": "best-breakfast-brunch-london",
+   "title": "The Best Breakfast and Brunch in London, Cross-Referenced Across Every Major List and Review of the Year"
+  },
+  "speciality/cocktails": {
+   "article": "best-cocktail-bars-london",
+   "title": "The Best Cocktail Bars in London, Compared"
+  },
+  "speciality/pie-mash": {
+   "article": "best-pies-london",
+   "title": "The Best Pies in London: Pie and Mash Shops, Pub Pies and Fish Pie"
+  },
+  "speciality/roast": {
+   "article": "best-sunday-roast-london",
+   "title": "The Best Sunday Roast in London, Cross-Referenced Across Every Guide, Award and Critic of the Year"
+  },
+  "speciality/vegetarian": {
+   "article": "best-vegetarian-vegan-restaurants-london",
+   "title": "The Best Vegetarian and Vegan Restaurants in London"
+  }
+ }
+}

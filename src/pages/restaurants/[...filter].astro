@@ -2,6 +2,7 @@
 import RestaurantList from "../../components/RestaurantList.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { filterRoutes, matches, restaurants, type FilterRoute } from "../../lib/restaurants";
+import routeGuides from "../../data/restaurant-route-guides.json";
 
 export function getStaticPaths() {
   return filterRoutes().map((route) => ({
@@ -28,6 +29,10 @@ const description =
 // Only areas with a guide get the cross-link, and only when it exists.
 const guide = route.kind === "area" ? list.find((r) => r.guide)?.guide : undefined;
 
+// A list that chases the same search as a ranked guide stays out of the index
+// and sends the reader to the guide: one page per search intent.
+const ranked = (routeGuides.routes as Record<string, { article: string; title: string }>)[`${route.kind}/${route.slug}`];
+
 const breadcrumbs = [
   { label: "Home", href: "/" },
   { label: "Restaurants", href: "/restaurants" },
@@ -35,21 +40,26 @@ const breadcrumbs = [
 ];
 ---
 
-<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} noindexFollow={Boolean(ranked)}>
   <section class="container rfilter">
     <header class="rhero">
       <h1>{title}</h1>
       <p class="rcount">{list.length} {list.length === 1 ? "place" : "places"}</p>
       {guide && (
         <p class="rguide">
-          Planning a whole day here? Read the <a href={`/articles/${guide}`}>{route.value} area guide</a>.
+          Planning a whole day here? Read the <a href={`/articles/${guide}/`}>{route.value} area guide</a>.
+        </p>
+      )}
+      {ranked && (
+        <p class="rguide">
+          For the places most critics and reviewers agree on, read <a href={`/articles/${ranked.article}/`}>{ranked.title}</a>.
         </p>
       )}
     </header>
 
     <RestaurantList restaurants={list} hideArea={route.kind === "area"} />
 
-    <p class="rback"><a href="/restaurants">Browse all restaurants</a></p>
+    <p class="rback"><a href="/restaurants/">Browse all restaurants</a></p>
   </section>
 </BaseLayout>
 

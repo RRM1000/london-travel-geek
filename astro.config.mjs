@@ -15,6 +15,7 @@ import remarkDealTables, { remarkAreaDeals, remarkTopicDeals, remarkOtherDeals }
 import rehypeTableAlign from "./src/lib/rehype-table-align.mjs";
 import rehypeTableResponsive from "./src/lib/rehype-table-responsive.mjs";
 import sitemap from "./src/lib/sitemap-integration.mjs";
+import slashLinks from "./src/lib/slash-links-integration.mjs";
 
 const siteId = process.env.SITE_ID ?? "london";
 const siteUrl = process.env.SITE_URL ?? "https://www.londontravelgeek.co.uk";
@@ -30,7 +31,7 @@ export default defineConfig({
   output: "static",
   // Builds sitemap.xml from every indexable page the build produced. See the
   // file for why this replaced a hand-maintained endpoint.
-  integrations: [sitemap()],
+  integrations: [slashLinks(), sitemap()],
   markdown: {
     remarkPlugins: [remarkDealTables, remarkAreaRestaurants, remarkAreaDeals, remarkTopicDeals, remarkOtherDeals, remarkHotelLinks, remarkPartnerLinks, remarkStayStrips, remarkBigEvents, remarkSubmitEvent, remarkVenueListings, remarkVenueDeals, remarkUntil, remarkWwMap, remarkBmMap, remarkVenueMap],
     rehypePlugins: [rehypeTableAlign, rehypeTableResponsive],

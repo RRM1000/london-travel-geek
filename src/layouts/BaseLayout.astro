@@ -11,6 +11,8 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  /** Keep the page out of the index but let crawlers follow its links. */
+  noindexFollow?: boolean;
   contentType?: "website" | "article";
   socialImage?: string;
   socialImageAlt?: string;
@@ -23,6 +25,7 @@ const {
   title = activeSite.name,
   description = activeSite.description,
   noindex = false,
+  noindexFollow = false,
   contentType = "website",
   socialImage = "/social-card.png",
   socialImageAlt = "London Travel Geek — practical London travel guides",
@@ -135,6 +138,8 @@ const jsonLd = JSON.stringify(
         <meta name="robots" content="noindex, nofollow, noarchive" />
         <meta name="googlebot" content="noindex, nofollow, noarchive" />
       </>
+    ) : noindexFollow ? (
+      <meta name="robots" content="noindex, follow" />
     ) : (
       <meta name="robots" content="index, follow, max-image-preview:large" />
     )}

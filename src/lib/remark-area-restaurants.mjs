@@ -79,7 +79,7 @@ export default function remarkAreaRestaurants() {
       type: "html",
       value:
         `<p class="area-all-restaurants">` +
-        `<a href="/restaurants/area/${slug}">` +
+        `<a href="/restaurants/area/${slug}/">` +
         `See all ${total} ${noun} to eat and drink in ${area}` +
         `<span aria-hidden="true"> &rarr;</span></a>` +
         `</p>`,

@@ -29,7 +29,7 @@ const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Restaurants" }];
       <ul class="rchips">
         {cuisines.map((f) => (
           <li>
-            <a href={`/restaurants/cuisine/${f.slug}`}>{f.value} <span>{f.count}</span></a>
+            <a href={`/restaurants/cuisine/${f.slug}/`}>{f.value} <span>{f.count}</span></a>
           </li>
         ))}
       </ul>
@@ -40,7 +40,7 @@ const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Restaurants" }];
       <ul class="rchips">
         {areas.map((f) => (
           <li>
-            <a href={`/restaurants/area/${f.slug}`}>{f.value} <span>{f.count}</span></a>
+            <a href={`/restaurants/area/${f.slug}/`}>{f.value} <span>{f.count}</span></a>
           </li>
         ))}
       </ul>
@@ -51,7 +51,7 @@ const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Restaurants" }];
       <ul class="rchips">
         {specialities.map((f) => (
           <li>
-            <a href={`/restaurants/speciality/${f.slug}`}>{f.value.replace(/-/g, " ")} <span>{f.count}</span></a>
+            <a href={`/restaurants/speciality/${f.slug}/`}>{f.value.replace(/-/g, " ")} <span>{f.count}</span></a>
           </li>
         ))}
       </ul>
