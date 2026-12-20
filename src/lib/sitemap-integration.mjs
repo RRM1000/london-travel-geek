@@ -160,7 +160,29 @@ export default function sitemap() {
             continue;
           }
 
-          entries.push({ served, loc, lastmod: lastModified(head) });
+          const lastmod = lastModified(head);
+          // A hub, tag or list page declares no date of its own. Keep the
+          // pages its body links to, so it can take the newest of theirs.
+          const links = lastmod
+            ? []
+            : [...html.slice(end).matchAll(/href="(\/[^"#?]*)/g)].map(([, href]) =>
+                href.endsWith("/") || /\.[a-z0-9]{1,12}$/i.test(href) ? href : `${href}/`,
+              );
+          entries.push({ served, loc, lastmod, links });
+        }
+
+        // Undated pages - the home page, hubs, tag and restaurant lists - change
+        // when what they list changes, so they take the newest date among the
+        // dated pages they link to. Never the build date: a lastmod that moves
+        // on every build tells Google nothing. Before this, 293 of 734 URLs had
+        // no date (20 Dec 2026), and undated pages on the sister sites were
+        // crawled once and not revisited for months.
+        const dated = new Map(entries.filter((e) => e.lastmod).map((e) => [e.served, e.lastmod]));
+        let inherited = 0;
+        for (const entry of entries) {
+          if (entry.lastmod) continue;
+          const dates = entry.links.map((href) => dated.get(href)).filter(Boolean).sort();
+          if (dates.length) { entry.lastmod = dates[dates.length - 1]; inherited++; }
         }
 
         // Code-point order, so the file diffs cleanly between builds.
@@ -183,7 +205,7 @@ export default function sitemap() {
         );
 
         logger.info(
-          `${entries.length} URLs written to sitemap.xml; ${noindexed.length} noindex page(s) left out.`,
+          `${entries.length} URLs written to sitemap.xml (${entries.filter((e) => !e.lastmod).length} without a date; ${inherited} dated from the pages they list); ${noindexed.length} noindex page(s) left out.`,
         );
         if (entries.length === 0 && noindexed.length > 0) {
           logger.warn(
