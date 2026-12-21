@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-21",
  "shows": [
   {
    "slug": "32-peak-street",
@@ -74,6 +74,21 @@
    "opening": "2026-11-13",
    "closing": "2027-01-03",
    "bookingFrom": "2026-09-22",
+   "priorityFrom": null
+  },
+  {
+   "slug": "a-hunger-artist",
+   "name": "A Hunger Artist",
+   "venue": "Young Vic Theatre",
+   "venueSlug": "young-vic-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": "2027-06-11",
+   "opening": "2027-06-09",
+   "closing": "2027-06-26",
+   "bookingFrom": null,
    "priorityFrom": null
   },
   {
@@ -223,6 +238,21 @@
    "pressNight": "2027-03-05",
    "opening": "2027-02-27",
    "closing": "2027-03-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "an-inspector-calls",
+   "name": "An Inspector Calls",
+   "venue": "Alexandra Palace Theatre",
+   "venueSlug": "alexandra-palace-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-09-03",
+   "closing": "2027-09-25",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -962,21 +992,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "desire-under-the-elms",
-   "name": "Desire Under the Elms",
-   "venue": "Almeida Theatre",
-   "venueSlug": "almeida-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-10",
-   "closing": "2026-12-19",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "diana-the-untold-and-untrue-story",
    "name": "Diana: The Untold and Untrue Story",
    "venue": "King's Head Theatre",
@@ -1078,6 +1093,21 @@
    "pressNight": null,
    "opening": "2027-04-01",
    "closing": "2027-04-04",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "dracula-2027",
+   "name": "Dracula",
+   "venue": "Adelphi Theatre",
+   "venueSlug": "adelphi-theatre",
+   "location": "West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-16",
+   "closing": "2027-02-04",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -1502,6 +1532,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "happy-days",
+   "name": "Happy Days",
+   "venue": "Lyric Hammersmith",
+   "venueSlug": "lyric-hammersmith",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-03-09",
+   "closing": "2027-04-03",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "harriet-richardson-creep",
    "name": "Harriet Richardson: Creep",
    "venue": "Soho Theatre",
@@ -1541,7 +1586,7 @@
    "popularity": null,
    "firstPreview": "2027-01-26",
    "pressNight": null,
-   "opening": "2027-01-26",
+   "opening": "2027-01-27",
    "closing": "2027-03-27",
    "bookingFrom": "2026-11-16",
    "priorityFrom": "2025-11-10"
@@ -1738,21 +1783,6 @@
    "pressNight": null,
    "opening": "2026-11-19",
    "closing": "2027-01-03",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "its-behind-who",
-   "name": "It's Behind Who!",
-   "venue": "Pleasance Theatre",
-   "venueSlug": "pleasance-theatre-london",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": "2026-12-09",
-   "pressNight": null,
-   "opening": "2026-12-09",
-   "closing": "2026-12-19",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2252,6 +2282,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "martha-graham-dance-company-inner-landscape-programme-a",
+   "name": "Martha Graham Dance Company - Inner Landscape Programme A",
+   "venue": "Sadler's Wells Theatre",
+   "venueSlug": "sadlers-wells-theatre",
+   "location": "Off-West End",
+   "genre": "Dance",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-01-20",
+   "closing": "2027-01-23",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "matilda-the-musical",
    "name": "Matilda The Musical",
    "venue": "Cambridge Theatre",
@@ -2487,7 +2532,7 @@
    "firstPreview": null,
    "pressNight": null,
    "opening": "2027-03-11",
-   "closing": "2027-04-18",
+   "closing": "2027-04-17",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2668,6 +2713,21 @@
    "pressNight": null,
    "opening": "2027-04-06",
    "closing": "2027-04-17",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "now-you-see-me-live-2027",
+   "name": "Now You See Me Live",
+   "venue": "Troubadour Wembley Park Theatre",
+   "venueSlug": "troubadour-wembley-park-theatre",
+   "location": "Off-West End",
+   "genre": "Entertainment",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": null,
+   "opening": "2027-02-12",
+   "closing": "2027-09-05",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2905,9 +2965,9 @@
    "genre": "Musical",
    "popularity": null,
    "firstPreview": "2026-12-14",
-   "pressNight": null,
+   "pressNight": "2026-12-17",
    "opening": "2026-12-14",
-   "closing": "2027-01-30",
+   "closing": "2027-02-13",
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -2968,6 +3028,21 @@
    "pressNight": null,
    "opening": "2026-11-18",
    "closing": "2026-12-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
+   "slug": "redcliffe",
+   "name": "Redcliffe",
+   "venue": "Criterion Theatre",
+   "venueSlug": "criterion-theatre",
+   "location": "West End",
+   "genre": "Musical",
+   "popularity": null,
+   "firstPreview": "2027-01-28",
+   "pressNight": null,
+   "opening": "2027-01-28",
+   "closing": null,
    "bookingFrom": null,
    "priorityFrom": null
   },
@@ -3122,21 +3197,6 @@
    "priorityFrom": "2026-10-07"
   },
   {
-   "slug": "sami-abu-wardeh-hates-you",
-   "name": "Sami Abu Wardeh Hates You",
-   "venue": "Park Theatre",
-   "venueSlug": "park-theatre",
-   "location": "Off-West End",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-12-08",
-   "closing": "2026-12-20",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "samira",
    "name": "Samira",
    "venue": "National Theatre (Dorfman)",
@@ -3235,7 +3295,7 @@
    "genre": "Play",
    "popularity": null,
    "firstPreview": "2026-12-10",
-   "pressNight": null,
+   "pressNight": "2026-12-15",
    "opening": "2026-12-10",
    "closing": "2027-01-09",
    "bookingFrom": null,
@@ -3482,21 +3542,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "the-afronauts",
-   "name": "The Afronauts",
-   "venue": "Royal Court Theatre",
-   "venueSlug": "royal-court-theatre",
-   "location": "Off-West End",
-   "genre": "Play",
-   "popularity": null,
-   "firstPreview": "2026-11-14",
-   "pressNight": "2026-11-23",
-   "opening": "2026-11-14",
-   "closing": "2026-12-19",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "the-animals-come-to-the-table",
    "name": "The Animals Come to the Table",
    "venue": "Sam Wanamaker Playhouse",
@@ -3701,7 +3746,7 @@
    "popularity": null,
    "firstPreview": "2027-01-18",
    "pressNight": "2027-01-27",
-   "opening": "2027-01-18",
+   "opening": "2027-01-16",
    "closing": null,
    "bookingFrom": "2026-10-16",
    "priorityFrom": null
@@ -4157,21 +4202,6 @@
    "priorityFrom": null
   },
   {
-   "slug": "the-ugly-one",
-   "name": "The Ugly One",
-   "venue": "Arcola Theatre",
-   "venueSlug": "arcola-theatre",
-   "location": "Fringe",
-   "genre": "Entertainment",
-   "popularity": null,
-   "firstPreview": null,
-   "pressNight": null,
-   "opening": "2026-11-17",
-   "closing": "2026-12-19",
-   "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
    "slug": "the-weddings-by-max-and-ivan",
    "name": "The Wedding(s) By Max & Ivan",
    "venue": "Park Theatre",
@@ -4352,6 +4382,21 @@
    "priorityFrom": null
   },
   {
+   "slug": "tristan-and-yseult",
+   "name": "Tristan & Yseult",
+   "venue": "Alexandra Palace Theatre",
+   "venueSlug": "alexandra-palace-theatre",
+   "location": "Off-West End",
+   "genre": "Play",
+   "popularity": null,
+   "firstPreview": null,
+   "pressNight": "2027-03-12",
+   "opening": "2027-03-11",
+   "closing": "2027-03-27",
+   "bookingFrom": null,
+   "priorityFrom": null
+  },
+  {
    "slug": "turn-your-phones-off",
    "name": "Turn Your F*cking Phones Off",
    "venue": "Soho Theatre",
@@ -4517,33 +4562,18 @@
    "priorityFrom": "2026-11-04"
   },
   {
-   "slug": "white-rabbit-red-rabbit-duchess",
-   "name": "White Rabbit Red Rabbit",
-   "venue": "Duchess Theatre",
-   "venueSlug": "duchess-theatre",
-   "location": "West End",
+   "slug": "whats-the-fking-point",
+   "name": "What's the F**king Point?",
+   "venue": "Young Vic Theatre",
+   "venueSlug": "young-vic-theatre",
+   "location": "Off-West End",
    "genre": "Play",
    "popularity": null,
    "firstPreview": null,
    "pressNight": null,
-   "opening": "2026-06-08",
-   "closing": null,
+   "opening": "2027-04-02",
+   "closing": "2027-04-24",
    "bookingFrom": null,
-   "priorityFrom": null
-  },
-  {
-   "slug": "whos-afraid-of-virginia-woolf",
-   "name": "Who's Afraid of Virginia Woolf?",
-   "venue": "@sohoplace Theatre",
-   "venueSlug": "sohoplace-theatre",
-   "location": "West End",
-   "genre": "Play",
-   "popularity": "Hyped",
-   "firstPreview": "2026-09-21",
-   "pressNight": "2026-09-30",
-   "opening": "2026-09-21",
-   "closing": "2026-12-19",
-   "bookingFrom": "2026-03-18",
    "priorityFrom": null
   },
   {
