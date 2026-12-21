@@ -3,7 +3,7 @@ title: "Three Days in London: A First-Time Itinerary That Works"
 seoTitle: "Three Days in London Itinerary: Hours & Prices"
 description: "A three-day London plan with opening hours, prices and TfL walking times between every stop, and the closures that wreck a day: the Abbey on Sundays and Borough Market on Mondays."
 publishedAt: 2026-08-06
-updatedAt: 2026-12-07
+updatedAt: 2026-12-21
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -270,6 +270,7 @@ For maximum walking, base yourself in [Covent Garden](/articles/covent-garden-ar
 
 - 🗓️ **[Five Days in London](/articles/five-days-in-london-itinerary/)** — Greenwich by river, and the South Bank at half this pace
 - 🧭 **[How to Plan a London Itinerary](/articles/london-itineraries-by-days-and-interests/)** — how many days you actually need
+- 🚌 **[Day Trips from London](/articles/day-trips-from-london/)** — Stonehenge, the Cotswolds and the [Harry Potter Studio Tour](/articles/harry-potter-studio-tour/), for a fourth day
 - 🎯 **[One-Day Plans by Interest](/articles/one-day-london-itineraries-by-interest/)**
 - 🏛️ **[Houses of Parliament Tours and Big Ben](/articles/houses-of-parliament-tour-guide/)** — tours run on Saturdays and in recess, so check the date before you plan a Westminster day.
 - 🏘️ **[Best London Areas to Visit](/articles/best-areas-to-visit-london/)**

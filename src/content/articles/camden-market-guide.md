@@ -3,7 +3,7 @@ title: "Camden Market Guide: Where to Eat, What to See and How to Find Your Way"
 seoTitle: "Camden Market guide: food stalls, shops and hours"
 description: "Camden Market explained: Camden Lock, the Stables, Hawley Wharf and BOXPARK, the food stalls to queue for and what to order, the shops worth finding, opening hours and toilets."
 publishedAt: 2026-11-26
-updatedAt: 2026-11-26
+updatedAt: 2026-12-21
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -189,7 +189,7 @@ Ice cream frozen to order with liquid nitrogen, in clouds of vapour behind the c
 
 *Humble Crumble's crumble and custard.*
 
-For more stalls across London, see our guides to [the best market stalls](/articles/best-market-stalls-london/) and [street food markets and food halls](/articles/best-street-food-london/). To have the stalls picked for you, our [food tours guide](/articles/london-food-tours/) includes a Camden Market tasting tour.
+For more stalls across London, see our guides to [the best market stalls](/articles/best-market-stalls-london/) and [street food markets and food halls](/articles/best-street-food-london/). To have the stalls picked for you, our [food tours guide](/articles/london-food-tours/) includes a Camden Market tasting tour: the <a href="https://www.getyourguide.com/activity/-t504469?partner_id=WWP7I0R&amp;cmp=camden-market-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Camden Market food tour</a> is three hours and seven tastings, from £92. For the history and music rather than the food, a <a href="https://www.getyourguide.com/activity/-t609682?partner_id=WWP7I0R&amp;cmp=camden-market-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Camden walking tour</a> is two and a half hours from £14.
 
 ## Shops worth finding
 

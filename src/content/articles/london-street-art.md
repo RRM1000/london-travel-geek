@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Bacon_Street.
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-03
-updatedAt: 2026-12-07
+updatedAt: 2026-12-21
 reviewBy: 2026-12-21
 sites: [london]
 canonicalSite: london
@@ -234,7 +234,7 @@ Two identical murals of children lying on their backs, one pointing upward, wide
 
 A three-hundred-metre tunnel under Waterloo station where graffiti is **legal and repainted continuously**. On any given afternoon somebody is painting, and they are happy to be watched.
 
-**Free, open at all hours, and roofed**, so it works in the rain. A wall painted on Monday may be gone by Friday. There is no shop, ticket or guide, but there are bars, a bowling alley and a restaurant in the arches off it.
+**Free, open at all hours, and roofed**, so it works in the rain. A wall painted on Monday may be gone by Friday. There is no shop or ticket, but there are bars, a bowling alley and a restaurant in the arches off it. To paint with a working artist beside you, the <a href="https://www.getyourguide.com/activity/-t1275454?partner_id=WWP7I0R&amp;cmp=london-street-art" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Graffiti Hands-On Experience</a> takes 90 minutes in the tunnel, from £55.
 
 **It is two minutes from Waterloo station**, down the ramp off Lower Marsh, and the entrance is easy to miss.
 

@@ -3,7 +3,7 @@ title: "Afternoon Tea Bus Tours in London Compared: Routes, Menus, Prices"
 seoTitle: "Afternoon Tea Bus Tours in London Compared"
 description: "Every afternoon tea bus tour sold on GetYourGuide, compared: Brigit's Bakery and its Paddington, Peppa Pig and Christmas buses, the Great British tour, the Prosecco bus and Bustronome. Routes, menus, dietary options, prices with and without fizz, and ratings."
 publishedAt: 2026-11-09
-updatedAt: 2026-11-10
+updatedAt: 2026-12-21
 reviewBy: 2027-01-01
 sites: [london]
 canonicalSite: london
@@ -38,7 +38,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > 💡 **The Short Version.**
 > - **The classic:** **Brigit's Bakery**, booked direct, from £45 adult and £37 child. The tour lasts 90 minutes from Victoria Coach Station.
 > - **With fizz:** the **Prosecco bus**, £49, rated 4.4 from 2,156 reviews.
-> - **The highest rating:** the **Great British Afternoon Tea Bus Tour**, £59, rated 4.7 from 1,141 reviews, the best among the buses with over 1,000 reviews.
+> - **The highest rating:** the <a href="https://www.getyourguide.com/activity/-t860156?partner_id=WWP7I0R&amp;cmp=afternoon-tea-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">**Great British Afternoon Tea Bus Tour**</a>, from £47, rated 4.7 from 1,141 reviews, the best among the buses with over 1,000 reviews.
 > - **With children:** a Brigit's **Paddington**, **Peppa Pig** or **PAW Patrol** bus, £48 on GetYourGuide.
 > - **A sit-down meal under glass:** **Bustronome**, £75, runs on Tuesdays, Wednesdays and Thursdays.
 

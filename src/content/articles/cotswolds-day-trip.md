@@ -3,7 +3,7 @@ title: "The Cotswolds from London: Which Villages You Can Actually Reach"
 seoTitle: "Cotswolds Day Trip from London: Trains and Buses"
 description: "The Cotswolds is not one place and it has almost no buses between villages. Paddington to Moreton-in-Marsh is £54 return and the 801 bus gets you to Stow and Bourton hourly, including Sundays. Bibury and Broadway have no Sunday service at all."
 publishedAt: 2026-09-15
-updatedAt: 2026-11-02
+updatedAt: 2026-12-21
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -135,7 +135,9 @@ The tours differ in village line-up, time on the ground in each village, group s
 
 **For Blenheim Palace, the <a href="https://www.getyourguide.com/activity/-t2259?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£79 Cotswolds and Blenheim tour</a> — on the option that includes the ticket.** Two hours at the palace, 75 minutes in Stow and the Downton Abbey village of Bampton thrown in, from Victoria Coach Station. For Downton proper, only the <a href="https://www.getyourguide.com/activity/-t123059?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£229 Highclere Castle tour</a> gets you inside the house, and its price carries all three admissions — Highclere, Cogges Manor Farm and Bampton Library — with no option boxes.
 
-**Skip the Oxford combination if you mainly want the Cotswolds.** The <a href="https://www.getyourguide.com/activity/-t60796?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£79 Cotswolds and Oxford day trip</a> carries **up to 53 passengers** and gives you 30 minutes in Burford and an hour in Bourton, with 2h30 in Oxford and no college entry included. Oxford is 55 minutes from Paddington on your own.
+**Skip the Oxford combination if you mainly want the Cotswolds.** The <a href="https://www.getyourguide.com/activity/-t60796?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£79 Cotswolds and Oxford day trip</a> carries **up to 53 passengers** and gives you 30 minutes in Burford and an hour in Bourton, with 2h30 in Oxford and no college entry included. Oxford is 55 minutes from Paddington on your own. If you want both and a college door, <a href="https://www.getyourguide.com/activity/-t1406909?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Christ Church and Cotswolds</a> includes Christ Church entry and an Oxford student guide, from £180 for nine hours.
+
+**Staying in Bath?** <a href="https://www.getyourguide.com/activity/-t474919?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds and Oxford from Bath</a> is from £58 for the day, rated 4.8 from 281 reviews, and saves the trip back through London.
 
 **If you only want Bourton, Stow and the Slaughters, you don't need a tour.** Moreton-in-Marsh and the 801 cost **£54 plus £8.50** and run on Sundays, less than any coach seat here. The tours earn their money once **Bibury, Burford or Broadway** joins the list, because no bus links those to each other.
 

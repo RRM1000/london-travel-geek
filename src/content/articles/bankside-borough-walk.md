@@ -5,7 +5,7 @@ description: "A numbered walking route from London Bridge to the Millennium Brid
 heroImage: "../../assets/articles/bankside-borough-walk/the-george-inn.jpg"
 heroImageAlt: "The two tiers of cream wooden galleries on the George Inn, off Borough High Street, over a cobbled yard set with barrel tables, stools and picnic tables under green umbrellas"
 publishedAt: 2026-09-26
-updatedAt: 2026-12-07
+updatedAt: 2026-12-21
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -98,7 +98,7 @@ Next door, **Talbot Yard** is the site of the **Tabard**, the inn where Chaucer'
 
 Cross Borough High Street, walk west along Union Street and turn right into Redcross Way. The graveyard is behind red iron gates covered in ribbons, flowers and messages.
 
-**Cross Bones was a paupers' burial ground until 1853**, and an estimated 15,000 people are buried under it. The plaque on the gates says it began as an unconsecrated graveyard for the sex workers of Bankside, known as "Winchester Geese" because the Bishop of Winchester licensed the brothels; Bankside Open Spaces Trust, which runs the site, calls that a widely held belief. Part of it was dug up in the 1990s during work on the Jubilee line extension. It is now a garden of remembrance, run by the trust on a 30-year lease.
+**Cross Bones was a paupers' burial ground until 1853**, and an estimated 15,000 people are buried under it. The plaque on the gates says it began as an unconsecrated graveyard for the sex workers of Bankside, known as "Winchester Geese" because the Bishop of Winchester licensed the brothels; Bankside Open Spaces Trust, which runs the site, calls that a widely held belief. Part of it was dug up in the 1990s during work on the Jubilee line extension. It is now a garden of remembrance, run by the trust on a 30-year lease. To hear the story told on the spot, <a href="https://www.getyourguide.com/activity/-t425926?partner_id=WWP7I0R&amp;cmp=bankside-borough-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Booze, Brothels and the Bard</a> is a two-hour guided walk through Bankside's Winchester Geese, Shakespeare and Dickens, from £20.
 
 > ⚠️ **The garden opens Wednesday, Thursday and Friday, and the first Saturday of the month, 12–2pm only.** Volunteer wardens open it, so times can vary. The gates and the shrine on them are on the street and there to see at any hour. A vigil is held at the gates at **7pm on the 23rd of every month**, and anyone can go.
 

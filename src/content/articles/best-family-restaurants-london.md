@@ -9,7 +9,7 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Din_Tai_Fung_Covent_Ga
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-12-13
-updatedAt: 2026-12-13
+updatedAt: 2026-12-21
 lastFullCheck: 2026-12-13
 reviewBy: 2026-12-21
 sites: [london]
@@ -163,7 +163,7 @@ A French brasserie chain: steak frites, moules and croque monsieurs. It has a **
 
 ## Named by two sources
 
-**[Hard Rock Cafe](https://cafe.hardrock.com/london/)** on Old Park Lane and Piccadilly Circus, the rock-memorabilia burger restaurant: a kids' meal for 10 and under is £12.95. **[Masala Zone](https://www.masalazone.com/reservations/)** in Soho, Covent Garden and Piccadilly Circus, for Indian thalis: a kids' main is £8.15, or £11 with dessert, for 7 and under, and it has high chairs, baby changing, buggy access and crayons. **Cafe Murano**, Angela Hartnett's Italian, in Covent Garden, St James's and Bermondsey. **Flat Iron**, **Franco Manca**, **Wagamama**, **Pizza Express**, **Zizzi** and **Five Guys**, the chains. **Phoenix Palace** in Marylebone for dim sum, and **Granger & Co** for brunch.
+**[Hard Rock Cafe](https://cafe.hardrock.com/london/)** on Old Park Lane and Piccadilly Circus, the rock-memorabilia burger restaurant: a kids' meal for 10 and under is £12.95. Adult set menus at Piccadilly Circus, with a piece of Hard Rock merchandise to take home, are <a href="https://www.getyourguide.com/activity/-t376071?partner_id=WWP7I0R&amp;cmp=best-family-restaurants-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">sold ahead on GetYourGuide</a> from £24.52. **[Masala Zone](https://www.masalazone.com/reservations/)** in Soho, Covent Garden and Piccadilly Circus, for Indian thalis: a kids' main is £8.15, or £11 with dessert, for 7 and under, and it has high chairs, baby changing, buggy access and crayons. **Cafe Murano**, Angela Hartnett's Italian, in Covent Garden, St James's and Bermondsey. **Flat Iron**, **Franco Manca**, **Wagamama**, **Pizza Express**, **Zizzi** and **Five Guys**, the chains. **Phoenix Palace** in Marylebone for dim sum, and **Granger & Co** for brunch.
 
 ## Continue planning your London trip
 

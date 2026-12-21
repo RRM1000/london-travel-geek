@@ -3,7 +3,7 @@ title: "Five Days in London: The Itinerary With Room to Breathe"
 seoTitle: "Five Days in London Itinerary: Day by Day"
 description: "Five days in London with hours, prices, TfL walking times and the river fare to Greenwich: Westminster, the City, the South Bank, Greenwich by boat, and one museum district with its neighbourhood."
 publishedAt: 2026-08-14
-updatedAt: 2026-11-09
+updatedAt: 2026-12-21
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -278,7 +278,7 @@ Do not put the big dinner after Day 3, the longest walking day of the five.
 
 ## Should you take a day trip instead?
 
-Windsor, Oxford, Cambridge, Bath and Brighton are all reachable, but on five days **each one costs you a London day**. Greenwich gives you a change of scene and an hour on the water for £11.40 without leaving the fare zone. Save the day trips for a longer visit: [Bath is 1h15 from Paddington](/articles/bath-day-trip/) and the rest are compared in [day trips from London](/articles/day-trips-from-london/).
+Windsor, Oxford, Cambridge, Bath and Brighton are all reachable, but on five days **each one costs you a London day**. Greenwich gives you a change of scene and an hour on the water for £11.40 without leaving the fare zone. Save the day trips for a longer visit: [Bath is 1h15 from Paddington](/articles/bath-day-trip/), the [Harry Potter Studio Tour](/articles/harry-potter-studio-tour/) takes most of a day, [Stonehenge](/articles/stonehenge-day-trip/) and [the Cotswolds](/articles/cotswolds-day-trip/) work best on a coach tour, and the rest are compared in [day trips from London](/articles/day-trips-from-london/).
 
 ---
 

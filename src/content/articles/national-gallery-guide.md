@@ -3,7 +3,7 @@ title: "National Gallery: Free Entry, Opening Hours, Renoir and Van Eyck"
 seoTitle: "National Gallery London 2027: Exhibitions, Hours, Tips"
 description: "The National Gallery is free, with a free ticket for fast-track entry. Renoir and Van Eyck prices, opening hours, where the famous paintings hang and what to do about bags."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-04
+updatedAt: 2026-12-21
 reviewBy: 2027-01-16
 sites:
   - london
@@ -163,6 +163,7 @@ Over 1,000 paintings are on display, from the 13th century to the early 20th. Ro
 - **Free guided tour:** Tuesdays, Wednesdays and Thursdays, 15:00 to 16:00, meeting in the Central Hall (not on public holidays). A 60-minute taster of the collection for individuals and groups of up to four, first come, first served. Donations welcome.
 - **Free audio guide:** over 50 paintings, with a highlights route for visitors who only have an hour. It is on your own phone, in English, German, Spanish, French, Italian, Portuguese, Mandarin, Korean and Japanese, with audio-described and BSL versions.
 - **Private tours:** the gallery takes bookings for expert-led private daytime tours; details are on its [group and private tours page](https://www.nationalgallery.org.uk/visiting/group-and-private-tours).
+- **Paid small-group tours:** for a guided visit on a day the free tour does not run, GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t862024?partner_id=WWP7I0R&amp;cmp=national-gallery-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour highlights tour with priority entrance</a> from £20 and a <a href="https://www.getyourguide.com/activity/-t415465?partner_id=WWP7I0R&amp;cmp=national-gallery-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">one-hour tour with an art expert</a> from £19.
 - **Events:** lunchtime talks, courses and Friday Lates are listed on the [events page](https://www.nationalgallery.org.uk/events); many are free, others are ticketed.
 
 ---

@@ -3,7 +3,7 @@ title: "V&A South Kensington: Free Entry, Opening Hours, Exhibitions & Highlight
 seoTitle: "V&A Museum London 2027: Hours, Exhibitions, What to See"
 description: "How to visit the V&A in South Kensington: free entry and when to book, Friday late opening, paid exhibition dates and prices, the Cast Courts, Raphael Cartoons and Jewellery galleries, cafés, cloakrooms and step-free access."
 publishedAt: 2026-11-15
-updatedAt: 2026-12-04
+updatedAt: 2026-12-21
 reviewBy: 2027-01-04
 sites:
   - london
@@ -68,7 +68,7 @@ Disabled visitors get discounted exhibition tickets, and you can add a free comp
 
 **Free displays** run alongside them. **[Freddie Mercury | Splendid Things](https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things)** is a no-ticket trail of eight looks from his career across the museum, to 17 January 2027. **The Burberry Trench: Crafting an Icon** runs to 3 January 2027 and **Bharti Kher at the V&A** to 24 January 2027.
 
-For a guided visit, <a href="https://www.getyourguide.com/activity/-t879664?partner_id=WWP7I0R&amp;cmp=v-and-a-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells entry with a guide</a> for about 80 minutes. Check live availability below:
+For a guided visit, <a href="https://www.getyourguide.com/activity/-t879664?partner_id=WWP7I0R&amp;cmp=v-and-a-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells entry with a guide</a> for about 80 minutes, from £20; a separate <a href="https://www.getyourguide.com/activity/-t1218701?partner_id=WWP7I0R&amp;cmp=v-and-a-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute guided tour</a> takes in the Fashion Galleries and the Raphael Cartoons, from £25. Check live availability below:
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="879664" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

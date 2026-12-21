@@ -3,7 +3,7 @@ title: "Oxford from London: The Day Trip, Priced and Timed"
 seoTitle: "Oxford Day Trip from London: Trains, Colleges, Costs"
 description: "An Off-Peak return to Oxford is £37.70 and the coach is £28 and runs all night. Which colleges charge, when they shut their halls, and what the free museums cost you — nothing."
 publishedAt: 2026-09-21
-updatedAt: 2026-12-07
+updatedAt: 2026-12-21
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -117,7 +117,7 @@ Parking alone at Thornhill is free for the first hour and £2.50 up to 16 hours 
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="29999" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-**From London with the seat included**, <a href="https://www.getyourguide.com/activity/-t1071749?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford Tour with Christ Church &amp; Bodleian Library</a> is **£150**, ten hours, a group of 16 and an Oxford student guide, with Christ Church, the Divinity School and a third college all included outright. Bought yourself that is £37.70 of train, £23.95 of Christ Church and £3 of Divinity School — about £65. The other £85 is the guide and the not-queuing.
+**From London with the seat included**, <a href="https://www.getyourguide.com/activity/-t1071749?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford Tour with Christ Church &amp; Bodleian Library</a> is **£150**, ten hours, a group of 16 and an Oxford student guide, with Christ Church, the Divinity School and a third college all included outright. Bought yourself that is £37.70 of train, £23.95 of Christ Church and £3 of Divinity School — about £65. The other £85 is the guide and the not-queuing. <a href="https://www.getyourguide.com/activity/-t1406909?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Christ Church and Cotswolds Day Trip</a> adds the villages for **£180**, nine hours, also with a student guide and Christ Church entry.
 
 ### If you want the Cotswolds, take the coach
 
@@ -128,6 +128,8 @@ Add Stratford and it costs money: <a href="https://www.getyourguide.com/activity
 ### The Harry Potter angle: Christ Church is the ticket
 
 <a href="https://www.getyourguide.com/activity/-t331461?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Harry Potter Walking Tour Including New College</a> is **£35**, student-led, 4.7 from 1,764, and includes entry to New College and the Divinity School — the two locations on this page that are in the films, and £15 at the door between them. It does not include Christ Church; the £80 tour above does, and so does the £150 day from London.
+
+**To pair Oxford with the Studio Tour**, <a href="https://www.getyourguide.com/activity/-t61450?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Harry Potter Studio Tour and Oxford Day Trip</a> is **£152** for 11 hours: a guided walk round Oxford in the morning, then the Warner Bros. sets at Leavesden, 4.7 from about 5,500 reviews. The [Studio Tour guide](/articles/harry-potter-studio-tour/) compares it with the other packages.
 
 ### One more big stop
 

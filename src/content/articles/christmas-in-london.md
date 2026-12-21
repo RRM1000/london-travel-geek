@@ -3,7 +3,7 @@ title: "Christmas in London: Markets, Lights and Winter Wonderland"
 seoTitle: "Christmas in London 2026: Markets, Lights & Events"
 description: "Every Christmas market still running, the best streets for lights, the ice rinks and light trails still running - and the ones that have stopped."
 publishedAt: 2026-09-01
-updatedAt: 2026-12-19
+updatedAt: 2026-12-21
 reviewBy: 2027-01-04
 sites:
   - london
@@ -148,6 +148,8 @@ Oxford Street, Regent Street and Knightsbridge carry the best lights and the mos
 > ⚠️ **Two things to check before you book.** The bus is a genuine 1960s Routemaster, which means **there is no space to store a wheelchair or a pushchair**, and the operator asks you to phone before booking. And it is **open-top in December**: dress for 75 minutes in the cold.
 
 **B Bakery's afternoon tea bus** also runs seasonal versions from Victoria — that one feeds you, takes 90 minutes and costs more. It is covered in our [afternoon tea guide](/articles/best-afternoon-tea-london/).
+
+**A modern open-top bus with a live guide** is the step-free alternative: <a href="https://www.getyourguide.com/activity/-t394549?partner_id=WWP7I0R&amp;cmp=christmas-in-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights Open-Top Bus Tour with Live Guide</a> takes 90 minutes, guarantees a top-deck seat and is wheelchair accessible, from £34. <a href="https://www.getyourguide.com/activity/-t827989?partner_id=WWP7I0R&amp;cmp=christmas-in-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights by Open-Top Bus</a> does it in an hour from £24.
 
 ---
 

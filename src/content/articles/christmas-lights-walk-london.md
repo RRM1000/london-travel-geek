@@ -5,7 +5,7 @@ description: "The 2026 Christmas lights on Oxford Street, Regent Street, Carnaby
 heroImage: "../../assets/articles/christmas-lights-walk-london/regent-street-spirit-bus-23.jpg"
 heroImageAlt: "A Spirit of Christmas angel spanning Regent Street at dusk, with a red number 23 double-decker bus in the road below"
 publishedAt: 2026-09-26
-updatedAt: 2026-12-19
+updatedAt: 2026-12-21
 reviewBy: 2027-01-07
 sites: [london]
 canonicalSite: london
@@ -281,6 +281,12 @@ A 4.30pm start at Selfridges in December puts you at Covent Garden at about 6.30
 ## Rather ride?
 
 An open-top bus tour covers Regent Street and the West End with commentary. It cannot use the traffic-free stretch of Oxford Street, and will not go down Carnaby, Seven Dials or St James's Market, which are pedestrian. To carry on after the walk, The Classic Tour's <a href="https://www.getyourguide.com/activity/-t1236950?partner_id=WWP7I0R&amp;cmp=christmas-lights-walk-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Vintage Open-Top Bus Night Tour</a> leaves from Northumberland Avenue, just off Trafalgar Square where the walk ends: 75 minutes on a 1960s Routemaster past floodlit Parliament, the London Eye, St Paul's and the Tower, with a live guide, from £25 on GetYourGuide and rated 4.6 from 860 reviews.
+
+Three more lights tours, on modern buses:
+
+- <a href="https://www.getyourguide.com/activity/-t394549?partner_id=WWP7I0R&amp;cmp=christmas-lights-walk-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights Open-Top Bus Tour with Live Guide</a>: 90 minutes, a guaranteed top-deck seat and a wheelchair-accessible bus, from £34, 4.1 from 595 reviews.
+- <a href="https://www.getyourguide.com/activity/-t827989?partner_id=WWP7I0R&amp;cmp=christmas-lights-walk-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights by Open-Top Bus</a>: the short one, an hour past Regent Street, Trafalgar Square, the Strand and Piccadilly Circus with a live guide, from £24.
+- <a href="https://www.getyourguide.com/activity/-t180893?partner_id=WWP7I0R&amp;cmp=christmas-lights-walk-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights Tour with optional Afternoon Tea</a>: a 90-minute panoramic coach tour rather than an open top, from £20, with afternoon tea as an add-on.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="129039" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

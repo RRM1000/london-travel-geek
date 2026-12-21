@@ -3,7 +3,7 @@ title: "Tower of London: Tickets, Prices and Opening Hours"
 seoTitle: "Tower of London 2027: Tickets, Prices & Hours"
 description: "Historic Royal Palaces' own 2026 prices for the Tower of London: adult, child and concession tickets, the £1 concession scheme, membership, opening hours, and how to book the Ceremony of the Keys."
 publishedAt: 2026-09-20
-updatedAt: 2026-11-30
+updatedAt: 2026-12-21
 reviewBy: 2027-01-11
 sites:
   - london
@@ -131,6 +131,8 @@ Historic Royal Palaces sells a few ways to see more than standard admission cove
 - **The Ravens experience** — an early-morning session with the ravens, on Wednesdays and Fridays.
 - **The Opening Ceremony ticket** — entry before the Crown Jewels open to other visitors.
 - **The official River Tour combination** — Tower admission combined with a river tour.
+
+For a guide inside the walls, the <a href="https://www.getyourguide.com/activity/-t458141?partner_id=WWP7I0R&amp;cmp=tower-of-london-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Tower of London guided tour with a Thames cruise</a> covers the Crown Jewels with a storyteller, then puts you on the river, from £66; options add Westminster Abbey.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="tower-of-london-guide-pass-and-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="26207,399163,439425"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

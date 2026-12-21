@@ -3,7 +3,7 @@ title: "Downton Abbey Day Trip from London: Highclere Castle, Tours and Trains"
 seoTitle: "Downton Abbey Day Trip from London: Highclere Castle"
 description: "Highclere Castle, the real Downton Abbey, opens to the public on set dates only: 27 March to 3 June and 11 July to 2 September 2027, at £32 for an adult. Coach tours from £155, including Bampton and Oxford, or the train to Newbury and a 15-minute taxi."
 publishedAt: 2026-11-09
-updatedAt: 2026-11-10
+updatedAt: 2026-12-21
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -77,7 +77,7 @@ Coach tours leave London for the days Highclere is open, and they cover the cast
 | <a href="https://www.getyourguide.com/activity/-t75718?partner_id=WWP7I0R&amp;cmp=downton-abbey-highclere-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Downton Abbey and Village Coach Tour</a> | £160 | 9 hours | 4.7 from 270 | Behind-the-scenes clips on the bus on the way to the Crawley family home |
 | <a href="https://www.getyourguide.com/activity/-t58561?partner_id=WWP7I0R&amp;cmp=downton-abbey-highclere-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Downton Abbey and Village Small Group Tour</a> | £185 | 9 hours | 4.8 from 333 | A small-group day to Downton village and Downton Abbey |
 
-**The Bampton and Oxford combination is the cheapest tour here that states a Castle tour**, at £155. It adds a walk round Oxford, so it is a longer day and a shorter one at Highclere. **The Cotswolds tour costs £54 more** and swaps Oxford for Cogges Manor Farm in a small group. Private day tours cost £865 to £950 on the same platform.
+**The Bampton and Oxford combination is the cheapest tour here that states a Castle tour**, at £155. It adds a walk round Oxford, so it is a longer day and a shorter one at Highclere. **The Cotswolds tour costs £54 more** and swaps Oxford for Cogges Manor Farm in a small group. A <a href="https://www.getyourguide.com/activity/-t1500508?partner_id=WWP7I0R&amp;cmp=downton-abbey-highclere-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">private day tour</a> with Highclere, the filming villages and lunch at a pub or tea shop costs from £865.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="76972" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

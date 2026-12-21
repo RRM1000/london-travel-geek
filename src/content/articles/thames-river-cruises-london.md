@@ -3,7 +3,7 @@ title: "Thames River Cruises in London: Which to Book and What They Cost"
 seoTitle: "Thames River Cruises London 2027: Prices & Routes"
 description: "Every kind of Thames cruise compared on price, piers and commentary. Westminster to Greenwich from £14.62 online, a £9 City Cruises day pass, lunch from £43, dinner from £99, speedboats from £59.95 and the seasonal boat to Kew and Hampton Court."
 publishedAt: 2026-06-15
-updatedAt: 2026-12-09
+updatedAt: 2026-12-21
 reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
@@ -39,7 +39,7 @@ faq:
 > - **Speed:** Thames Rockets from £59.95 for 50 minutes. No pregnant passengers.
 > - **Upriver:** one boat a day to Kew, Richmond and Hampton Court, £27 one way.
 > - **Winter:** the big sightseeing boats run all year, and the last City Cruises sailing to Greenwich drops to 14:40 from 26 October.
-> - **Or book on GetYourGuide:** the Westminster to Greenwich cruise there has 25,506 reviews at 4.5, from £17. Prices September 2026.
+> - **Or book on GetYourGuide:** the <a href="https://www.getyourguide.com/activity/-t71379?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Westminster to Greenwich cruise</a> there has 25,506 reviews at 4.5, from £17. Prices September 2026.
 
 ## Which cruise to pick
 
@@ -135,6 +135,7 @@ GetYourGuide sells its own set of dining cruises:
 - **£36** — <a href="https://www.getyourguide.com/activity/-t26664?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">105-minute lunch cruise, two courses with tea and coffee</a> — 4.5 from 2,245 reviews
 - **£32** — <a href="https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour evening cruise with bubbly, canapés and live singers</a> — 4.4 from 2,841 reviews
 - **£22** — <a href="https://www.getyourguide.com/activity/-t1397467?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Tea on the Thames: afternoon tea, top-deck coffee or a two-course dinner</a> — 4.6 from 109 reviews
+- **£45** — <a href="https://www.getyourguide.com/activity/-t1164540?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">afternoon tea with Champagne or gin at the riverside Clipper Lounge on the Embankment</a> — one hour, with views of the river
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="5275" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -156,6 +157,8 @@ A group of twelve can charter a boat privately for less per head than twelve pub
 On GetYourGuide, a <a href="https://www.getyourguide.com/activity/-t16670?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">50-minute speedboat tour with a comedian guide</a> is from £65 (4.9 from 1,031 reviews), and a <a href="https://www.getyourguide.com/activity/-t207834?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">70-minute Thames Barrier speedboat from Embankment or Westminster Pier</a> is from £75 (4.8 from 362 reviews).
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="16670" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+
+**Slower, and warmer:** a <a href="https://www.getyourguide.com/activity/-t382666?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">hot tub boat</a> takes you round the Docklands at Canary Wharf sitting in the water, with a guide, for 75 minutes from £45.
 
 ## Greenwich, the Thames Barrier, Kew and Hampton Court
 

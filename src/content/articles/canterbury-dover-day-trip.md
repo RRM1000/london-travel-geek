@@ -3,7 +3,7 @@ title: "Canterbury, Dover and Leeds Castle from London: Trains vs the Tour"
 seoTitle: "Canterbury and Dover Day Trip from London: Trains"
 description: "St Pancras to Canterbury West is under an hour on Southeastern's high-speed line, against 1h30 from Victoria to Canterbury East. Dover Castle costs from £24.65 and Canterbury Cathedral from £18. Leeds Castle has no useful station, so seeing all three in one day means the £79-£125 coach tours instead."
 publishedAt: 2026-06-20
-updatedAt: 2026-11-28
+updatedAt: 2026-12-21
 reviewBy: 2027-01-04
 sites: [london]
 canonicalSite: london
@@ -31,7 +31,7 @@ faq:
 
 **Canterbury and Dover are each under an hour from London on Southeastern's high-speed line out of St Pancras, and both work well as their own day trip.** Leeds Castle is the odd one out: it has no useful station, so the only way to fit all three into a single day is one of the coach tours that link them, typically £79–£125 from central London.
 
-> 💡 **The Short Version:** **Canterbury**: St Pancras to Canterbury West is **54–58 minutes direct** on the high-speed line; Victoria to Canterbury East is **1h30 direct** but cheaper. **Canterbury Cathedral is £19.50** (April–September) or **£18.00** (October–March), **kids free**. **Dover**: St Pancras to Dover Priory is **1h06 direct**; Victoria is **up to 2 hours**. **Dover Castle from £24.65** at weekends, includes the Secret Wartime Tunnels. **The White Cliffs walk is free.** **Leeds Castle has no useful station** — the nearest, Bearsted, is a 5-minute taxi or 30–40 minute walk from the gate — so seeing it alongside Canterbury and Dover in one day means **a coach tour, from £79**. **Or book the tour that does all three** — <a href="https://www.getyourguide.com/london-l57/leeds-castle-private-viewing-canterbury-cathedral-dover-t2257/?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury Cathedral & Dover at £105</a> covers the whole trio in one booking.
+> 💡 **The Short Version:** **Canterbury**: St Pancras to Canterbury West is **54–58 minutes direct** on the high-speed line; Victoria to Canterbury East is **1h30 direct** but cheaper. **Canterbury Cathedral is £19.50** (April–September) or **£18.00** (October–March), **kids free**. **Dover**: St Pancras to Dover Priory is **1h06 direct**; Victoria is **up to 2 hours**. **Dover Castle from £24.65** at weekends, includes the Secret Wartime Tunnels. **The White Cliffs walk is free.** **Leeds Castle has no useful station** — the nearest, Bearsted, is a 5-minute taxi or 30–40 minute walk from the gate — so seeing it alongside Canterbury and Dover in one day means **a coach tour, from £79**. **Or book the tour that does all three** — <a href="https://www.getyourguide.com/london-l57/leeds-castle-private-viewing-canterbury-cathedral-dover-t2257/?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury Cathedral & Dover at £105</a> covers the whole trio in one booking. For Canterbury and the cliffs in a small group, with more time at each stop, the <a href="https://www.getyourguide.com/activity/-t391446?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canterbury and White Cliffs of Dover tour</a> is from £75.
 
 **Book a tour direct:**
 
@@ -39,7 +39,7 @@ faq:
 - **£105** — <a href="https://www.getyourguide.com/london-l57/leeds-castle-private-viewing-canterbury-cathedral-dover-t2257/?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury Cathedral & Dover</a> — all three in one day, 4.4 from 805 reviews
 - **£154** — <a href="https://www.getyourguide.com/canterbury-l1071/london-canterbury-dover-castle-white-cliffs-of-dover-t1019110/?partner_id=WWP7I0R&amp;cmp=canterbury-dover-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canterbury, Dover Castle and White Cliffs of Dover</a> — the one that gets you inside Dover Castle itself, not just the cliffs
 
-<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="2257" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="391446" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Canterbury by train
 

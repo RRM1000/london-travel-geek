@@ -3,7 +3,7 @@ title: "Kew Gardens: Tickets, Hours and Which Gate to Use"
 seoTitle: "Kew Gardens 2027: Tickets, Route & Best Glasshouses"
 description: "Kew Gardens adult tickets are £25 online in peak season and £17 off-peak; children are £2 online from September 2026. Hours drop to 10am–4pm in late October and 10am–3.15pm from 12 November, and Lion Gate is weekends only that winter."
 publishedAt: 2026-09-19
-updatedAt: 2026-11-19
+updatedAt: 2026-12-21
 reviewBy: 2027-01-04
 sites:
   - london
@@ -66,7 +66,7 @@ Every **Tuesday from 8 September to 29 December 2026**, £10 Tuesdays brings adu
 
 Entry to Kew Gardens is included in the London Pass, which pays off only if you visit three or four paid attractions a day; our [London Pass guide](/articles/london-pass-guide/) does the sums, and you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 
-Tickets can be bought direct or via authorised ticketing platforms such as <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>, which include free cancellation up to 24 hours before entry. Check live date availability below:
+Tickets can be bought direct or via authorised ticketing platforms such as <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>, which include free cancellation up to 24 hours before entry. To see Kew, Richmond and the Ted Lasso filming locations in one guided day from central London, the <a href="https://www.getyourguide.com/activity/-t1298285?partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens, Richmond and Ted Lasso tour</a> is eight hours, from £440. Check live date availability below:
 
 ---
 

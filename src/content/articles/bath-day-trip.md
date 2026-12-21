@@ -3,7 +3,7 @@ title: "Bath from London: The Roman Baths, the Spa and the Train"
 seoTitle: "Bath Day Trip from London: Trains and Tickets"
 description: "Paddington to Bath Spa takes 1h15 and Advance singles cut the return from £75.90 to £47.60. The Roman Baths cost £23.50 on a weekday and £26.50 at the weekend until 18 December 2026, the rooftop pool is £44, and cars pay nothing in Bath's Clean Air Zone."
 publishedAt: 2026-09-19
-updatedAt: 2026-11-28
+updatedAt: 2026-12-21
 reviewBy: 2026-12-19
 sites: [london]
 canonicalSite: london
@@ -116,7 +116,7 @@ Charges apply only to **Euro 1–5/V diesel and Euro 1–3 petrol or earlier**, 
 
 **Bath with the Cotswolds: <a href="https://www.getyourguide.com/activity/-t593863?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Golden Tours at £119</a>** — the only Bath tour here whose includes list carries **Roman Baths entry with no "if selected" clause**. You get the Baths, a guided walk in Bath and Bourton-on-the-Water in twelve hours from Bulleid Way behind Victoria. It rates 4.0 from 71 reviews, so it is a better deal than it is a tour; the £102 Cotswolds trips that look cheaper are the conditional version of the same day.
 
-**Staying in Bath rather than London?** <a href="https://www.getyourguide.com/activity/-t525528?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Rabbie's runs out of Terrace Walk at £95</a> with the Stonehenge ticket included, 4.8 from 781 reviews, back by about 18:00.
+**Staying in Bath rather than London?** <a href="https://www.getyourguide.com/activity/-t525528?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Rabbie's runs out of Terrace Walk at £95</a> with the Stonehenge ticket included, 4.8 from 781 reviews, back by about 18:00. For the villages instead, <a href="https://www.getyourguide.com/activity/-t474919?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds and Oxford from Bath</a> is from £58, 4.8 from 281 reviews.
 
 > ⚠️ **The title is not the includes list, and on this route the two often disagree.** <a href="https://www.getyourguide.com/activity/-t1408799?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">One £102 tour called "Bath and Cotswolds Day Trip with Roman Baths"</a> lists "Entry to the Roman Baths (ONLY IF PURCHASED)", and <a href="https://www.getyourguide.com/activity/-t945?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the most-booked Bath trip of all</a> puts "Admissions to Windsor Castle, Stonehenge and Roman Baths (IF PURCHASED)" in its inclusions. Many Bath tours word it this way. **Assume the Roman Baths ticket is yours to buy** unless the includes list says otherwise without a clause — and note that the 16-seat small-group operators exclude the Stonehenge ticket openly, and print its price, so the extra cost is visible up front.
 

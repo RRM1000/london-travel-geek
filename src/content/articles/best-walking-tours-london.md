@@ -3,7 +3,7 @@ title: "The Best Walking Tours in London, Theme by Theme"
 seoTitle: "Best Walking Tours in London 2027: 33 Worth Booking"
 description: "33 London walking tours worth booking in 2027, all on GetYourGuide: the award-winning pub walk, Jack the Ripper, Harry Potter, food, street art and rock and roll, with prices, meeting points and how each one runs."
 publishedAt: 2026-09-11
-updatedAt: 2026-10-26
+updatedAt: 2026-12-21
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -31,7 +31,7 @@ heroImageAlt: "Mounted Household Cavalry troopers in red tunics and plumed helme
 
 > 💡 **The Short Version.**
 > - **The award record:** **Liquid History Tours' historic pub walk**, £35 for 3½ hours from St Paul's. Tripadvisor's No. 1 experience in the UK in 2025 and No. 7 in the world in 2026.
-> - **For a first visit:** a **Blue Badge guide round Westminster**, from about £30.
+> - **For a first visit:** a <a href="https://www.getyourguide.com/activity/-t512555?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">**Blue Badge guide round Westminster**</a>, from about £30.
 > - **The best score:** the **Great British Rock and Roll walk**, £32 for two hours, rated 5.0 from 2,251 reviews.
 > - **What to expect:** most themed walks cost £15 to £35 and last two hours.
 > - **Food tours:** £58 to £92.
@@ -98,6 +98,12 @@ From the Eros statue at **Piccadilly Circus**, where the guide waits with an ope
 *From £28 · 2–2½ hours · small group · 4.9 from 217 reviews · <a href="https://www.getyourguide.com/activity/-t1188504?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
 A small-group walk through cobbled streets and courtyards, from coaching inns to Victorian gin palaces, with pubs dating back to the 16th century. For where to eat and drink in the oldest rooms afterwards, see our guide to [London's historic pubs and dining rooms](/articles/historic-pubs-dining-rooms-london/).
+
+### Royal Historic Pubs
+
+*£32 · 2½ hours · 5.0 from 695 reviews · <a href="https://www.getyourguide.com/activity/-t430700?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+
+Four pubs with royal and Churchill stories behind them, linked by alleyways most visitors walk past.
 
 ## Jack the Ripper
 
@@ -217,6 +223,12 @@ It starts outside the **Roundhouse** at Chalk Farm, where she made her last stag
 *£38 · 2 hours · 4.9 from 70 reviews · <a href="https://www.getyourguide.com/activity/-t210975?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
 Wireless headphones, a performer as host, and songs from the big musicals as you walk, sing and dance through Theatreland past the famous theatres, with backstage stories on the way. Wear flat shoes: heels aren't allowed. Visit London includes silent disco walks in its 21 best.
+
+### Freddie Mercury, Walking and Singing
+
+*From £25 · 3 hours · <a href="https://www.getyourguide.com/activity/-t1468012?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+
+The venues and streets of Freddie Mercury's London, with a professional vocalist leading the group through Queen songs on the way.
 
 ## Food
 
