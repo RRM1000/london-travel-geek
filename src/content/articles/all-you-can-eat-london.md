@@ -3,7 +3,7 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2027: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-12-13
+updatedAt: 2026-12-21
 reviewBy: 2026-12-14
 sites:
   - london
@@ -81,7 +81,7 @@ All-you-can-eat in London is a fixed price for as much food as you can order ins
 | Westminster and Fitzrovia | FeiEr Cottage; Da Long Yi | Dim sum or hot pot £38; hot pot £33.99 |
 | Euston and Islington | Chutneys; Diwana; 113 K-BBQ; Indian Veg; Preto Angel | Vegetarian Indian £14.95; Korean barbecue £38; rodízio lunch £18.95 |
 | The City and Liverpool Street | Yauatcha City; Shiro; Fogo de Chão | Dim sum brunch £49; sushi brunch from £39; churrasco from £54 |
-| Hammersmith and Shepherd's Bush | Sanshun; Aroma Buffet | Hot pot and Korean barbecue from £36; pan-Asian buffet from £18 |
+| Hammersmith and Shepherd's Bush | Sanshun; Aroma Buffet | Hot pot and Korean barbecue from £36; pan-Asian buffet from £19 |
 | Battersea and Tooting | Sushi Cafe; Picanha Steakhouse | Sushi £25.80; rodízio £29.99 |
 | East London | Keonbae Royal Wharf; Jimmy's and Rodizio Rico at The O2; Randy's Wing Bar | Korean barbecue £32; world buffet from £18; rodízio; wings on Mondays |
 | South-east London | Keonbae Kidbrooke; Babur, Forest Hill | Korean barbecue £35; Sunday Indian buffet £27.95 |
@@ -437,13 +437,13 @@ A [Chinese buffet at one set price](https://www.hongkongbuffet.org.uk/) on Lisle
 
 ### Aroma Buffet, Shepherd's Bush
 
-*Shepherd's Bush · £18 weekday lunch, £28 at dinner and weekends*
+*Shepherd's Bush · £19 weekday lunch, £29 at dinner and weekends*
 
 ![The Aroma Buffet sign on a slatted wooden screen with red lanterns and orchids.](../../assets/articles/all-you-can-eat-london/aroma-buffet-shepherd-s-bush.jpg)
 
 *Aroma Buffet at West 12 Shopping Centre. Photo: [Aroma Buffet W12 | Shepherds Bush](https://maps.google.com/maps/contrib/114646350578656882973) on Google Maps.*
 
-An [unlimited pan-Asian buffet](https://www.aromabuffet.co.uk/prices) at West 12 Shopping Centre. Lunch is Monday and Friday only, 12pm to 3pm; dinner runs Monday to Friday 5pm to 10pm, Saturday 12pm to 10.30pm and Sunday 12pm to 10pm. Children are £9.50 under 150cm (£15 at dinner) and £3.50 under 90cm. Last entrance is 2.15pm at lunch and 9.15pm at dinner, and tables are vacated at the close of each session.
+An [unlimited pan-Asian buffet](https://www.aromabuffet.co.uk/prices) at West 12 Shopping Centre. Lunch is Monday and Friday only, 12pm to 3pm; dinner runs Monday to Friday 5pm to 10pm, Saturday 12pm to 10.30pm and Sunday 12pm to 10pm. Children are £10.50 under 150cm (£16 at dinner) and £3.50 under 90cm. Last entrance is 2.15pm at lunch and 9.15pm at dinner (9.45pm on Saturdays), and tables are vacated at the close of each session.
 
 ### Jimmy's World Grill and Bar, The O2
 

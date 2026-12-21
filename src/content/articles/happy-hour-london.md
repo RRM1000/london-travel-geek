@@ -3,7 +3,7 @@ title: "Happy Hour in London: Drink and Food Deals by Area"
 seoTitle: "Happy Hour London 2027: Food and Drink Deals by Area"
 description: "London happy hours by area, with the days, times and prices as each venue lists them: £2 oysters, £5 pints, 2-for-1 cocktails and half-price dim sum, from Soho to Battersea."
 publishedAt: 2026-11-11
-updatedAt: 2026-12-07
+updatedAt: 2026-12-21
 reviewBy: 2027-02-01
 sites:
   - london
@@ -23,7 +23,7 @@ faq:
   - q: "Where can I get a happy hour deal with food as well as drinks?"
     a: "Ping Pong halves the price of drinks and dim sum on over thirty items, Kricket sells a snack and a drink for £10, and Manzi's and Rick Stein in Barnes sell oysters at £2 each."
   - q: "Are there happy hours at the weekend?"
-    a: "Yes, but fewer. Manzi's, Rick Stein, Seabird, Kricket, Market Halls, The Real Greek and Arcade run on Saturdays and Sundays, and Simmons keeps its 2-for-1 cocktails on Saturdays. Bread Street Kitchen, Nightjar, Sucre and Escocesa add Sundays."
+    a: "Yes, but fewer. Manzi's, Rick Stein, Seabird, Kricket, The Real Greek and Arcade run on Saturdays and Sundays, and Simmons keeps its 2-for-1 cocktails on Saturdays. Bread Street Kitchen, Nightjar, Sucre and Escocesa add Sundays."
 heroImage: "../../assets/articles/best-cocktail-bars-london/best-cocktail-bars-london.jpg"
 heroImageAlt: "A bartender pouring a measure of spirit into a steel jigger behind a bar, with bottles blurred in the background"
 ---
@@ -33,7 +33,6 @@ London happy hours mostly run from 3pm to 7pm on weekdays. Every entry below set
 > 💡 **The Short Version.**
 > - **Oysters:** **Manzi's** in Soho, daily from 3pm to 7pm and all day Sunday, with oysters at £2 each and martinis at £10. **Plaquemine Lock** in Islington has oysters at £1.
 > - **The longest weekday windows:** **Ippudo** and **Simmons**, five hours each. Simmons does 2-for-1 cocktails.
-> - **Late:** **Market Halls** sells £5 pints from 8pm.
 > - **With dim sum:** **Ping Pong** puts dim sum into the deal.
 > - **All day:** **Las Iguanas** and **Frankie & Benny's** run their cocktail offers all day.
 
@@ -395,17 +394,6 @@ A burger chain.
 - **Where:** All branches
 
 Dine-in only.
-
-### [Market Halls](https://markethalls.co.uk/happy-hour-london-market-halls/)
-
-- **When:** Daily 3–5pm (spritz) and from 8pm (pints)
-- **Deal:** Two spritzes £20; selected draught pints £5
-- **Where:** Paddington, Oxford Street, Victoria and Canary Wharf
-
-You need the Hall Pass app to unlock either. The £5 pints are at Paddington, Oxford Street and Canary Wharf, and neither runs on bank holidays.
-
-![The upper floor of Market Halls Paddington, with food counters on one side and long tables along a glass wall](../../assets/articles/best-street-food-london/market-halls-paddington.jpg)
-*Market Halls Paddington.*
 
 ### [Hard Rock Cafe](https://cafe.hardrock.com/london/)
 

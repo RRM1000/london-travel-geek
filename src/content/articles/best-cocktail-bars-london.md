@@ -5,7 +5,7 @@ description: "Where the Savoy Cocktail Book was written, a martini mixed at your
 heroImage: "../../assets/articles/best-cocktail-bars-london/a-bar-with-shapes-for-a-name-coasters.jpg"
 heroImageAlt: "Three amber cocktails at A Bar with Shapes for a Name, on coasters cut as a yellow triangle, a red square and a blue circle"
 publishedAt: 2026-08-23
-updatedAt: 2026-11-21
+updatedAt: 2026-12-21
 reviewBy: 2027-01-26
 sites: [london]
 canonicalSite: london
@@ -435,7 +435,7 @@ The **Connaught Martini is £30**, mixed at your table from the trolley. **Night
 
 #### Food halls and markets
 
-**Seven Dials Market** in Covent Garden has two bars, Bar Nana on the ground floor and the Warehouse Bar below it, pouring East London Liquor Co. spirits. **Market Halls** runs bars at Oxford Street, Canary Wharf and Paddington with **two spritzes for £20 between 3pm and 5pm** on its free Hall Pass app. That offer does not run at Market Halls Victoria.
+**Seven Dials Market** in Covent Garden has two bars, Bar Nana on the ground floor and the Warehouse Bar below it, pouring East London Liquor Co. spirits.
 
 **Jim & Tonic at Mercato Mayfair** pours from its own distillery on the altar of a deconsecrated church.
 
