@@ -270,7 +270,7 @@ For a three-day international sporting event at the arena, the same InterContine
 
 </div>
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="where-to-stay-near-the-o2-before-the-show" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="145554,786079,1064445"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="where-to-stay-near-the-o2-before-the-show" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="145554,786079,500638"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Airports, and the rest of the trip
 

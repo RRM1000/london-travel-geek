@@ -1,7 +1,7 @@
 ---
 title: "Hever Castle Day Trip from London: Train, Tickets and Opening Times"
 seoTitle: "Hever Castle Day Trip from London: Train and Tickets"
-description: "Hever Castle, Anne Boleyn's childhood home, has its own railway station, a mile's walk away. An adult ticket was £25.50 online in autumn 2026, the castle opens at midday in 2027, and private tours from London start at £296.62."
+description: "Hever Castle, Anne Boleyn's childhood home, has its own railway station, a mile's walk away. An adult ticket was £25.50 online in autumn 2026, the castle opens at midday in 2027, and private tours from London start at £480."
 publishedAt: 2026-11-28
 updatedAt: 2026-11-28
 reviewBy: 2027-01-03
@@ -18,7 +18,7 @@ faq:
   - q: "What time does Hever Castle open?"
     a: "In 2027 the grounds open at 10:30 every day and the castle itself opens at 12:00. From February to March, and from October to November, final entry is 15:00 to the grounds and 15:30 to the castle. From March to October final entry is 16:30 to the grounds and 17:00 to the castle. The castle and gardens are closed on Mondays and Tuesdays until 30 November 2026."
   - q: "Can you visit Hever Castle on a tour from London?"
-    a: "Only as a private tour. GetYourGuide lists a private Hever Castle and Chartwell House day trip from £296.62 for 10 hours, and a Henry VIII, Hever Castle and Chiddingstone Tudor Village tour from £480 for 8 hours."
+    a: "Only as a private tour. GetYourGuide lists a private Hever Castle and Chartwell guided tour from £995 for 10 hours, and a Henry VIII, Hever Castle and Chiddingstone Tudor Village tour from £480 for 8 hours."
   - q: "How long do you need at Hever Castle?"
     a: "Hever recommends at least an hour for the castle. With the gardens, the lake walk and the mazes, a day is easily filled, but a late morning arrival is wasted because the castle opens at 12:00."
   - q: "Is there parking at Hever Castle?"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 **Hever Castle is a moated Kent castle, the childhood home of Anne Boleyn, and one of the few castles near London with a railway station of its own.** The station is a mile's walk away, and while the grounds open at 10:30 the castle itself opens at 12:00.
 
-> 💡 **The Short Version:** **Book a tour** only if you want it private: GetYourGuide lists a **Hever Castle and Chartwell House private day tour from £296.62** (10 hours) and a **Henry VIII, Hever Castle and Chiddingstone tour from £480** (8 hours); it saves the 1-mile walk from the station. **On your own,** take a **Southern train from London Bridge or Victoria** to **Hever station**, then walk about a mile. **An adult ticket was £25.50 online from 2 September to 19 November 2026.** **The castle opens at 12:00** in 2027, and it is closed on Mondays and Tuesdays until 30 November 2026.
+> 💡 **The Short Version:** **Book a tour** only if you want it private: GetYourGuide lists a **Hever Castle and Chartwell private guided tour from £995** (10 hours) and a **Henry VIII, Hever Castle and Chiddingstone tour from £480** (8 hours); it saves the 1-mile walk from the station. **On your own,** take a **Southern train from London Bridge or Victoria** to **Hever station**, then walk about a mile. **An adult ticket was £25.50 online from 2 September to 19 November 2026.** **The castle opens at 12:00** in 2027, and it is closed on Mondays and Tuesdays until 30 November 2026.
 
 > ⚠️ **The castle opens at midday, not with the gardens.** In 2027 the grounds open at 10:30 and the castle itself at 12:00, with final entry at 15:30 or 17:00 depending on the season, so a morning-only visit misses the inside.
 
@@ -67,14 +67,14 @@ The Christmas event runs from 20 November 2026 to 2 January 2027 with its own ti
 
 GetYourGuide's listings for Hever are private tours from London.
 
-| Tour | Price (November 2026) | Length | What the listing says |
+| Tour | Price (December 2026) | Length | What the listing says |
 |---|---|---|---|
-| <a href="https://www.getyourguide.com/activity/-t1085288?partner_id=WWP7I0R&amp;cmp=hever-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hever Castle and Chartwell House private tour</a> | from £296.62 | 10 hours | Hever Castle and Winston Churchill's Chartwell, with a guide |
+| <a href="https://www.getyourguide.com/activity/-t1585762?partner_id=WWP7I0R&amp;cmp=hever-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hever Castle and Chartwell private guided tour</a> | from £995 | 10 hours | Hever Castle and Winston Churchill's Chartwell, with a guide |
 | <a href="https://www.getyourguide.com/activity/-t1407220?partner_id=WWP7I0R&amp;cmp=hever-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Henry VIII, Hever Castle and Chiddingstone Tudor Village</a> | from £480 | 8 hours | Hever, the Astor family story and the preserved village of Chiddingstone |
 
 The walk from Hever station is about a mile on a rural route. If you want a coach day in Kent, our [Leeds Castle guide](/articles/leeds-castle-day-trip/) compares the £105 coach tours that add Canterbury and Dover.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1085288" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1585762" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## By train to Hever or Edenbridge
 
@@ -108,7 +108,7 @@ Dogs are welcome in the grounds on a lead, but not in the castle, cafés or maze
 - **Expecting a taxi at Hever station.** There are none.
 - **Using a National Trust or English Heritage card.** Hever is privately owned and accepts neither.
 
-<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="hever-castle-day-trip-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="1085288,1407220,2257"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
+<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="hever-castle-day-trip-tours" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="1585762,1407220,2257"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Continue planning your day out
 

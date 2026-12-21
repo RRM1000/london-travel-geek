@@ -18,7 +18,7 @@ faq:
   - q: "Is Borough Market free to enter?"
     a: "Yes. Access is free and open to everyone, and you pay only for what you eat or buy."
   - q: "How long does a Borough Market food tour last?"
-    a: "Three hours is standard. Eating London states three hours and Secret Food Tours three to three and a half. The sweet-treats tours take two hours, the Borough and Leadenhall Markets tour 3½ hours and the walk that adds the South Bank and Brick Lane four hours."
+    a: "Three hours is standard. Eating London states three hours and Secret Food Tours three to three and a half. The sweet-treats tours take two hours, and the Borough and Leadenhall Markets tour 3½ hours."
   - q: "Do I need to book a Borough Market food tour in advance?"
     a: "Yes. The group tours on GetYourGuide ask for between 2 and 10 hours' notice, and the market's own official tours need pre-booking. The Secret Food Tours and Eating London groups are capped at 12."
   - q: "Can I do Borough Market on my own?"
@@ -80,7 +80,6 @@ Restaurants, bars and shops surround the market.
 | Borough Market and London Bridge, 10+ tastings | £100 | 3 hours | no reviews yet | Small group, wheelchair accessible |
 | Doughnuts and tea | £67 | 2 hours | 4.7 from 14 | Sweet tastings in and around the market |
 | Choose your own sweet treats and tea | £36 | 2 hours | no reviews yet | Four stops with a tea tasting |
-| South Bank, three markets and Brick Lane | £129 | 4 hours | 4.6 from 17 | A longer walk along the Thames |
 | Private tours | £117 to £390 | 3 to 3½ hours | no reviews yet | For your own group |
 
 ## Group tours of the market
@@ -142,12 +141,6 @@ Ten or more tastings from local vendors in and around the market, led by a small
 A guide takes you to four hand-picked stops where you choose your own treats, then a Bird & Blend tea tasting. It is the cheapest tour on this page and is listed as wheelchair accessible.
 
 ## Longer and private tours
-
-### Great London Food Tour: South Bank, Three Markets and Brick Lane
-
-*£129 · 4 hours · 4.6 from 17 reviews · <a href="https://www.getyourguide.com/activity/-t267742?partner_id=WWP7I0R&amp;cmp=borough-market-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
-
-A walking food tour along the Thames that takes in the South Bank and Borough Market, with food from London and the world. It is listed as wheelchair accessible.
 
 ### Private tours
 

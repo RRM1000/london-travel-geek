@@ -1,7 +1,7 @@
 ---
 title: "Afternoon Tea Bus Tours in London Compared: Routes, Menus, Prices"
 seoTitle: "Afternoon Tea Bus Tours in London Compared"
-description: "Every afternoon tea bus tour sold on GetYourGuide, compared: Brigit's Bakery and its Paddington, Peppa Pig and Christmas buses, the Great British tour, the Prosecco bus and Bustronome. Routes, menus, dietary options, prices with and without fizz, and ratings."
+description: "Every afternoon tea bus tour sold on GetYourGuide, compared: Brigit's Bakery and its Paddington, Peppa Pig and Christmas buses, the Great British tour and the Prosecco bus, plus Bustronome. Routes, menus, dietary options, prices with and without fizz, and ratings."
 publishedAt: 2026-11-09
 updatedAt: 2026-12-21
 reviewBy: 2027-01-01
@@ -57,7 +57,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 | Brigit's Peppa Pig bus | £48 | not listed | Temple, Victoria Embankment | 4.4 from 249 |
 | Brigit's PAW Patrol bus | £48 | not listed | Northumberland Avenue, Corinthia Hotel | 4.3 from 19 |
 | Brigit's Christmas Lights bus | £59 | Bubbly option | Victoria Coach Station | 4.3 from 457 |
-| Bustronome glass-roofed bus | £75, or £95 with bottomless Prosecco | £95 bottomless | Coach Bay 40B, Victoria Embankment | 4.6 from 36 |
+| Bustronome glass-roofed bus | £75, or £95 with bottomless Prosecco | £95 bottomless | Coach Bay 40B, Victoria Embankment | not listed |
 
 Brigit's sells fizz by the glass or bottle on its own booking page, in advance only, and asks for photo ID with alcohol under its Challenge 25 policy. Its tables seat up to four, so a party of five books two tables. Where the table says "not listed", the operator's page does not say.
 
@@ -143,7 +143,7 @@ A Christmas tour with festive afternoon tea and a sing-along to music from *The 
 
 ## Bustronome: a sit-down tea under a glass roof
 
-*£75, or £95 with bottomless Prosecco · 1 hour 45 minutes · Tuesday, Wednesday and Thursday at 12:30 · <a href="https://london.bustronome.com/reservation/en/site/index" target="_blank" rel="noopener">Book with Bustronome</a> · <a href="https://www.getyourguide.com/activity/-t203770?partner_id=WWP7I0R&amp;cmp=afternoon-tea-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£75, 4.6 from 36 reviews on GetYourGuide</a>*
+*£75, or £95 with bottomless Prosecco · 1 hour 45 minutes · Tuesday, Wednesday and Thursday at 12:30 · <a href="https://london.bustronome.com/reservation/en/site/index" target="_blank" rel="noopener">Book with Bustronome</a>*
 
 ![The upper deck of a Bustronome double-decker at night, with tables laid with glasses under a glass roof and Tower Bridge lit purple beyond the windows](../../assets/articles/afternoon-tea-bus-tours-london/bustronome-upper-deck.jpg)
 *The upper deck of a Bustronome bus. Photo: [Bustronome](https://commons.wikimedia.org/wiki/File:Bustronome_London.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
