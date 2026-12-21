@@ -173,6 +173,8 @@ Two GetYourGuide products cover the route as a single booking:
 ## Continue planning your trip
 
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take, and which days they are shut.
+- 🧳 **[Multi-day tours from London](/articles/multi-day-tours-from-london/)** — two to seven days with the hotel nights included.
+- 🏞️ **[The Lake District from London](/articles/lake-district-day-trip/)** — the other long day from Euston, by train or on a rail tour.
 - 🇳🇱 **[Amsterdam from London](/articles/amsterdam-from-london/)** — also makes the case for a night over a same-day return.
 - 🛁 **[Bath from London](/articles/bath-day-trip/)** — the day trip where the maths works the other way, because the train is barely an hour.
 - 🎒 **[Luggage storage in London](/articles/luggage-storage-london/)** — where to leave a bag before an early train or after an overnight sleeper.

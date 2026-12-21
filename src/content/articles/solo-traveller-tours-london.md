@@ -26,7 +26,7 @@ faq:
   - q: "Which London day trips are good to do alone?"
     a: "The ones with a fixed group and a guide: the small-group Cotswolds tour (from £75, a maximum of 16, 4.8 from 5,370 reviews), Stonehenge and Bath with Stonehenge entry included (£85, 4.8 from 3,327) and the Seven Sisters and Brighton day with train tickets included (£89, 4.9 from 366). On a big coach the group is too large to get to know, so sit near the guide."
   - q: "Is a pub crawl a good way to meet people in London?"
-    a: "It is the most direct one. The Original Shoreditch Pub Crawl (£25, 4.5 from 57 reviews) has hosts, free entry to five venues and free shots. For a quieter version, a historic pub walk keeps the talking but adds a guide and stops at four pubs rather than five bars."
+    a: "It is the most direct one. The Original Shoreditch Pub Crawl (£25, 4.1 from 58 reviews) has hosts, free entry to five venues and free shots. For a quieter version, a historic pub walk keeps the talking but adds a guide and stops at four pubs rather than five bars."
 ---
 
 > 💡 **The Short Version.**
@@ -121,9 +121,9 @@ A food tour is a long lunch eaten with the group, stop by stop. The food is incl
 
 ### The Original Shoreditch Pub Crawl
 
-*£25 · 4½ hours · 4.5 from 57 reviews · <a href="https://www.getyourguide.com/activity/-t37235?partner_id=WWP7I0R&amp;cmp=solo-traveller-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+*£25 · 4½ hours · 4.1 from 58 reviews · <a href="https://www.getyourguide.com/activity/-t37235?partner_id=WWP7I0R&amp;cmp=solo-traveller-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
-**Five Shoreditch pubs, bars and clubs with free entry, free shots, drink discounts and hosts.** It is a party rather than a history lesson. If you would rather the evening had a guide and a story, take one of the pub walks above instead.
+**Five Shoreditch pubs, bars and clubs with free entry, free shots, drink discounts and hosts.** It is a party rather than a history lesson. If you would rather the evening had a guide and a story, take one of the pub walks above instead. Our [London pub crawls guide](/articles/london-pub-crawls/) compares it with the West End and Camden crawls.
 
 ## Bike and river tours
 

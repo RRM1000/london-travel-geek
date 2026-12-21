@@ -215,7 +215,7 @@ The cooking is modern French. Two sites — the **Covent Garden** room is a wine
 
 **Star Wine List's UK Gold Stars are a guide to wine lists with dinner.** They include Claridge's, Trivet and a Tuscan restaurant on Dean Street; only one is a wine bar.
 
-For a guided tasting instead of a bar, our [food tours guide](/articles/london-food-tours/) lists an Italian wine tasting in a Mayfair church and an English vineyard day trip.
+For a guided tasting instead of a bar, our [food tours guide](/articles/london-food-tours/) lists an Italian wine tasting in a Mayfair church, and our [vineyard tours from London](/articles/vineyard-tours-from-london/) guide covers the English wine estates you can reach by train or on a guided day.
 
 Eating alone with a glass? [Eating Alone in London](/articles/eating-alone-london/) lists the counters that take a single diner.
 

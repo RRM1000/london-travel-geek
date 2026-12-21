@@ -101,7 +101,7 @@ The junction where the Grand Union meets the Regent's Canal, lined with white st
 
 **The Puppet Theatre Barge** is moored on Blomfield Road: a fifty-seat theatre inside a converted barge, running shows for children and, occasionally, adults. It books out, so check the programme before walking down.
 
-**Waterbuses run from here to Camden Lock** through Regent's Park and the zoo, in about 45 minutes. You can also walk the towpath free in about an hour.
+**Waterbuses run from here to Camden Lock** through Regent's Park and the zoo, in about 45 minutes; our [Regent's Canal boat trips guide](/articles/regents-canal-boat-trips/) has the timetables and fares. You can also walk the towpath free in about an hour.
 
 **Warwick Avenue is the nearest station**, two minutes away, on the Bakerloo line.
 

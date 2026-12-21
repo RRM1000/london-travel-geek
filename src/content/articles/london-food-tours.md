@@ -179,7 +179,7 @@ An interactive tasting of **Italian wines** inside St Mark's, a historic church 
 
 *£150 · 8 hours · leaves London · 4.7 from 18 reviews · <a href="https://www.getyourguide.com/activity/-t222855?partner_id=WWP7I0R&amp;cmp=london-food-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
-Three award-winning **English vineyards** in the countryside, with wines tasted at each and lunch. This one is a day out of the city rather than a London tasting. To drink wine in town, see our [London wine bars guide](/articles/best-wine-bars-london/).
+Three award-winning **English vineyards** in the countryside, with wines tasted at each and lunch. This one is a day out of the city rather than a London tasting; our [vineyard tours from London](/articles/vineyard-tours-from-london/) guide compares it with the other wine days and the estates you can reach by train. To drink wine in town, see our [London wine bars guide](/articles/best-wine-bars-london/).
 
 ## Afternoon tea on a bus
 

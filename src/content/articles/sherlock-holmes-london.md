@@ -174,7 +174,7 @@ Start at **Baker Street** for the free statue, then the museum. Walk the ten min
 
 **Undershaw.** Conan Doyle's own house, where he wrote *The Hound of the Baskervilles*, is real and still standing in Hindhead, Surrey, about 40 miles from London - but since 2014 it has been Stepping Stones School, a working school for children with additional needs. It isn't a museum and isn't open to visit.
 
-**The black cab tour, solo.** £499 covers up to six people; travelling alone, it's the most expensive way on this page to see addresses that cost nothing to reach on foot or by Tube.
+**The black cab tour, solo.** £499 covers up to six people; travelling alone, it's the most expensive way on this page to see addresses that cost nothing to reach on foot or by Tube. For a group, the other cab tours are compared in [London black cab tours](/articles/london-black-cab-tours/).
 
 ## Continue planning your London trip
 

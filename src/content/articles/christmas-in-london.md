@@ -103,7 +103,7 @@ TfL periodically closes Oxford Circus station's entrances when crowds build on S
 
 These are paid, walk-through experiences.
 
-**Christmas at Kew** runs **13 November 2026 – 3 January 2027**: a 3km illuminated trail through Kew Gardens taking upwards of two hours. Tickets from **£25.50**; a Kew Gardens day visit is a separate ticket, an extra £12. Book through [kew.org](https://www.kew.org/kew-gardens/whats-on/christmas).
+**Christmas at Kew** runs **13 November 2026 – 3 January 2027**: a 3km illuminated trail through Kew Gardens taking upwards of two hours. Tickets from **£25.50**; a Kew Gardens day visit is a separate ticket, an extra £12. Book through [kew.org](https://www.kew.org/kew-gardens/whats-on/christmas); last-entry times by gate and the trains are in our [Christmas at Kew guide](/articles/christmas-at-kew/).
 
 **[Hampton Court Palace](/articles/hampton-court-palace-guide/)** runs two separate things in 2026: **The Winter Palace**, a new indoor immersive walkthrough included in standard palace admission (£33–£36 adult), running **28 November 2026 – 3 January 2027**; and a **separate ice rink**, **20 November 2026 – 3 January 2027**, priced separately: £19.50 adult off-peak, £21.50 peak, family £59.50–£65.50 (see our [ice skating guide](/articles/ice-skating-london/)).
 
@@ -141,15 +141,15 @@ Oxford Street, Regent Street and Knightsbridge carry the best lights and the mos
 
 ### The tour: a decorated vintage Routemaster
 
-**Christmas Bus Tour** runs an open-top 1960s Routemaster, decked out, with live commentary — **75 minutes**, departing from **8 Northumberland Avenue, WC2N 5BY**, beside Trafalgar Square. Typical departures are **4.10pm, 6.15pm and 7.45pm**, with more on busier dates. The route takes in Regent Street, Knightsbridge and a pass by Winter Wonderland. **A top open-deck seat is guaranteed on every booking.**
+**Christmas Bus Tour** runs an open-top 1960s Routemaster, decked out, with live commentary — **75 minutes**, departing from **8 Northumberland Avenue, WC2N 5BY**, beside Trafalgar Square. Typical departures are **4.10pm, 6.15pm and 7.45pm**, with more on busier dates. The route takes in the Strand, Regent Street, Piccadilly Circus, Big Ben and the London Eye, nightly to 30 December except 24 and 25 December. **A top open-deck seat is guaranteed on every booking.**
 
 **All ages, and under-5s go free** on an adult's lap with no ticket needed.
 
-> ⚠️ **Two things to check before you book.** The bus is a genuine 1960s Routemaster, which means **there is no space to store a wheelchair or a pushchair**, and the operator asks you to phone before booking. And it is **open-top in December**: dress for 75 minutes in the cold.
+> ⚠️ **Two things to check before you book.** The bus is a 1960s Routemaster: **it cannot take a wheelchair**, and pushchairs must be folded and stored on the lower deck. And it is **open-top in December**: dress for 75 minutes in the cold.
 
 **B Bakery's afternoon tea bus** also runs seasonal versions from Victoria — that one feeds you, takes 90 minutes and costs more. It is covered in our [afternoon tea guide](/articles/best-afternoon-tea-london/).
 
-**A modern open-top bus with a live guide** is the step-free alternative: <a href="https://www.getyourguide.com/activity/-t394549?partner_id=WWP7I0R&amp;cmp=christmas-in-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights Open-Top Bus Tour with Live Guide</a> takes 90 minutes, guarantees a top-deck seat and is wheelchair accessible, from £34. <a href="https://www.getyourguide.com/activity/-t827989?partner_id=WWP7I0R&amp;cmp=christmas-in-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights by Open-Top Bus</a> does it in an hour from £24.
+**A modern open-top bus with a live guide** is the step-free alternative: <a href="https://www.getyourguide.com/activity/-t394549?partner_id=WWP7I0R&amp;cmp=christmas-in-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights Open-Top Bus Tour with Live Guide</a> takes 90 minutes, guarantees a top-deck seat and is wheelchair accessible, from £34. <a href="https://www.getyourguide.com/activity/-t827989?partner_id=WWP7I0R&amp;cmp=christmas-in-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas Lights by Open-Top Bus</a> does it in an hour from £24. Every lights tour, with dates, routes and the black cab option, is compared in our [Christmas lights bus tours guide](/articles/christmas-lights-bus-tours-london/).
 
 ---
 

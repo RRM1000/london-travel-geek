@@ -115,6 +115,8 @@ Two minutes west of the station: a wide square of grass edged with Georgian fron
 
 **Richmond Theatre** on the north-east corner is a Frank Matcham building of 1899 that takes touring productions on their way to or from the West End.
 
+**The Prince's Head on the green is the Crown & Anchor in Ted Lasso,** and Ted's front door is in Paved Court beside it: our [Ted Lasso filming locations guide](/articles/ted-lasso-filming-locations-richmond/) has the route and the tours.
+
 **It is free, open at all hours and unfenced.** The pubs along the western side put tables out and fill on summer evenings.
 
 <div data-stay-strip></div>
@@ -165,6 +167,7 @@ Behind the hill, and at 2,500 acres the largest of London's Royal Parks, so arri
 
 - **[The best parks and gardens in London](/articles/best-parks-gardens-london/)** — Richmond Park against the rest, and the other places to find deer and old oaks.
 - **[Seeing the deer in Richmond Park and Bushy Park](/articles/richmond-park-deer/)** — the rut, the birthing season, the 50-metre rule and the gate times.
+- **[Ted Lasso filming locations](/articles/ted-lasso-filming-locations-richmond/)** — the Prince's Head, Paved Court and the guided Ted Lasso walks.
 - **[Outdoor swimming in London](/articles/outdoor-swimming-london/)** — Pools on the Park and Hampton Pool, both outdoor and open through the winter.
 - **[Board game cafés in London](/articles/board-game-cafes-london/)** — Library Pot in Richmond and Ice & Dice in Teddington.
 - **[The best views in London](/articles/best-views-london/)** — including the one from Richmond Hill.

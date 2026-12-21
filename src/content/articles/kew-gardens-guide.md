@@ -66,7 +66,7 @@ Every **Tuesday from 8 September to 29 December 2026**, £10 Tuesdays brings adu
 
 Entry to Kew Gardens is included in the London Pass, which pays off only if you visit three or four paid attractions a day; our [London Pass guide](/articles/london-pass-guide/) does the sums, and you can buy <a href="https://www.getyourguide.com/activity/-t26207?partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the London Pass on GetYourGuide</a>.
 
-Tickets can be bought direct or via authorised ticketing platforms such as <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>, which include free cancellation up to 24 hours before entry. To see Kew, Richmond and the Ted Lasso filming locations in one guided day from central London, the <a href="https://www.getyourguide.com/activity/-t1298285?partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens, Richmond and Ted Lasso tour</a> is eight hours, from £440. Check live date availability below:
+Tickets can be bought direct or via authorised ticketing platforms such as <a href="https://www.getyourguide.com/s/?q=Kew+Gardens+London&amp;partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens entry tickets on GetYourGuide</a>, which include free cancellation up to 24 hours before entry. To see Kew, Richmond and the Ted Lasso filming locations in one guided day from central London, the <a href="https://www.getyourguide.com/activity/-t1298285?partner_id=WWP7I0R&amp;cmp=kew-gardens-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens, Richmond and Ted Lasso tour</a> is eight hours, from £440; our [Ted Lasso filming locations guide](/articles/ted-lasso-filming-locations-richmond/) has the cheaper walks and a route to do yourself. Check live date availability below:
 
 ---
 
@@ -211,7 +211,7 @@ Accessibility differs between them: the Temperate House and Alpine House take wh
 | :--- | :--- | :--- | :--- |
 | **To 3 January 2027** | 10am | **2.30pm** | 3.15pm |
 
-The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027. Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13 November 2026 to 3 January 2027, 4.20pm to 10pm, with tickets from £25.50 sold separately from daytime admission; [Kew has the dates and last-entry times](https://www.kew.org/kew-gardens/whats-on/christmas-at-kew).
+The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027. Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13 November 2026 to 3 January 2027, 4.20pm to 10pm, with tickets from £25.50 sold separately from daytime admission; our [Christmas at Kew guide](/articles/christmas-at-kew/) has the last-entry times by gate and the transport.
 
 > ⚠️ **Winter hours are short.** To 3 January 2027, last entry is 2.30pm and the gates close at 3.15pm. Lion Gate is also weekends-only throughout.
 
@@ -252,6 +252,7 @@ The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm)
 - 🏛️ **[Tower of London Guide](/articles/tower-of-london-guide/)** — prices, the quieter afternoon slots, and the ticket that reaches the Crown Jewels before other visitors.
 - 👑 **[Hampton Court Palace Guide](/articles/hampton-court-palace-guide/)** — Henry VIII's palace, further upriver, reachable by boat from Kew in summer.
 - 🦌 **[Richmond Park and Bushy Park deer](/articles/richmond-park-deer/)** — the deer parks a short way from Richmond station.
+- 🎄 **[Christmas at Kew](/articles/christmas-at-kew/)** — tickets, last entry by gate and getting there, to 3 January.
 - 🗓️ **[Things to Do in London in December](/articles/things-to-do-in-london-in-december/)** — Christmas at Kew with the other light trails and rinks.
 - 🗓️ **[Things to Do in London in January](/articles/things-to-do-in-london-in-january/)** — Christmas at Kew's last night, Sunday 3 January.
 

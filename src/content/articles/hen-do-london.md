@@ -219,6 +219,8 @@ What you give up is the choice of venue and the off-peak pricing that does most 
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)**
 - ✨ **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🏺 **[Pottery Classes in London](/articles/pottery-classes-london/)** — private tables and bring-your-own-drink painting sessions
+- 🍫 **[Chocolate-Making Classes in London](/articles/chocolate-making-classes-london/)** — truffle and Prosecco workshops that take groups
+- 🍻 **[London Pub Crawls](/articles/london-pub-crawls/)** — the hen do bar crawl and the historic pub walks
 - 🎭 **[The Best Cabaret in London](/articles/best-cabaret-london/)**
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — packages compared on price per minute

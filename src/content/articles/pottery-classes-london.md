@@ -173,6 +173,7 @@ Time Out also names **Hackney City Farm** in Haggerston for family pottery: drop
 - 🎯 **[Competitive socialising in London](/articles/competitive-socialising-london/)**: darts, crazy golf and shuffleboard bars, if your group wants a game instead
 - 💘 **[Date ideas in London](/articles/date-ideas-london/)**: first dates, romantic restaurants and cheap evenings out
 - 🍝 **[Cookery classes in London](/articles/cookery-classes-london/)**: pasta, pies and scones, and you eat what you make
+- 🍫 **[Chocolate-making classes in London](/articles/chocolate-making-classes-london/)**: truffle and bean-to-bar workshops, and you take home what you make
 - 🥂 **[Hen do ideas in London](/articles/hen-do-london/)**: the group activities that book up first
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: museums, farms and rainy-day plans for families
 - 🌸 **[Columbia Road Flower Market](/articles/columbia-road-flower-market-guide/)**: Sunday mornings beside Columbia Road Clay

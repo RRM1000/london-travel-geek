@@ -244,6 +244,8 @@ National Trust prices are the without-Gift-Aid ones. Snowshill and Hidcote are f
 - 🎬 **[Downton Abbey and Highclere Castle](/articles/downton-abbey-highclere-castle-day-trip/)** — the dates Highclere is open, the tours that include Bampton, and the train to Newbury.
 - ♨️ **[Bath from London](/articles/bath-day-trip/)** — the southern end of the Cotswold Way, and the right trip for Castle Combe.
 - 🪨 **[Stonehenge from London](/articles/stonehenge-day-trip/)** — the other one the coach tours bundle with the Cotswolds.
+- 🚗 **[Private day trips from London](/articles/private-day-trips-from-london/)** — your own car and driver, from £330 for the day.
+- 🧳 **[Multi-day tours from London](/articles/multi-day-tours-from-london/)** — two to seven days with the hotel nights included.
 - 🏖️ **[Brighton and the Seven Sisters](/articles/brighton-seven-sisters-day-trip/)** — another day trip where the last leg is a bus.
 - 🚗 **[Car hire and driving in the UK](/articles/car-hire-driving-uk/)** — what hiring actually costs before you commit to the drive.
 - 🏰 **[Warwick Castle from London](/articles/warwick-castle-day-trip/)** — the castle the Oxford, Stratford and Cotswolds coach tours add, and the direct train.

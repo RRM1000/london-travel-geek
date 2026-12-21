@@ -400,7 +400,7 @@ It has female-only and mixed dorms as well as private rooms. Under-18s can stay 
 
 **You are staying more than a few nights.** An [aparthotel](/articles/aparthotels-london/) with a kitchen usually beats both on total cost.
 
-**You want to meet people outside the hostel.** [Meeting people in London](/articles/meet-people-london/) lists the run clubs, language exchanges, quiz nights and pub crawls that welcome people on their own.
+**You want to meet people outside the hostel.** [Meeting people in London](/articles/meet-people-london/) lists the run clubs, language exchanges, quiz nights and pub crawls that welcome people on their own, and our [London pub crawls guide](/articles/london-pub-crawls/) compares the crawls themselves.
 
 **You are travelling alone.** [Solo travel in London](/articles/solo-travel-london/) covers getting home safely at night, eating alone and the tours you can join on your own.
 

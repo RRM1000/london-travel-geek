@@ -148,7 +148,7 @@ A Christmas tour with festive afternoon tea and a sing-along to music from *The 
 ![The upper deck of a Bustronome double-decker at night, with tables laid with glasses under a glass roof and Tower Bridge lit purple beyond the windows](../../assets/articles/afternoon-tea-bus-tours-london/bustronome-upper-deck.jpg)
 *The upper deck of a Bustronome bus. Photo: [Bustronome](https://commons.wikimedia.org/wiki/File:Bustronome_London.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-This is a modern double-decker with a **fully glazed roof**. All **38 seats are on the upper deck**, and your party has its own table; Bustronome never seats different bookings together. Unlike Brigit's classic bus, it has **toilets on board**. Boarding is at **Coach Bay 40B, Victoria Embankment**, 15 minutes before departure.
+This is a modern double-decker with a **fully glazed roof**. All **38 seats are on the upper deck**, and your party has its own table; Bustronome never seats different bookings together. Unlike Brigit's classic bus, it has **toilets on board**. Boarding is at **Coach Bay 40B, Victoria Embankment**, 15 minutes before departure. Its six-course dinner, daily at 7.15pm, is set against the Thames dinner cruises in our [dinner cruises guide](/articles/thames-dinner-cruises/).
 
 The route goes east first: the Tower of London, Tower Bridge, City Hall, the Shard, Shakespeare's Globe and St Paul's, then the Royal Courts of Justice, the London Eye, Westminster and Big Ben, Westminster Abbey, Trafalgar Square, Piccadilly Circus, Hyde Park Corner, the Royal Albert Hall, the Natural History Museum, the V&A and Harrods. Commentary comes through an app in English and French.
 
@@ -162,7 +162,7 @@ Changes are subject to availability and carry a per-person fee, and guests stay 
 - **Fizz in the price:** the Prosecco bus (£49). On Brigit's you add a £9 glass.
 - **Children under 5:** only Brigit's Peppa Pig and PAW Patrol buses take them, from age 2.
 - **Vegetarian, vegan or gluten-free:** Brigit's, with the £3 supplement and 72 hours' notice for the last two. Bustronome for vegetarian only.
-- **Christmas lights:** Brigit's Christmas Lights bus, 11 November to 5 January. The 17:00 and 17:30 departures run after dark.
+- **Christmas lights:** Brigit's Christmas Lights bus, 11 November to 5 January. The 17:00 and 17:30 departures run after dark. The lights tours without tea are in our [Christmas lights bus tours guide](/articles/christmas-lights-bus-tours-london/).
 - **A proper table and a loo:** Bustronome, midweek only.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="afternoon-tea-bus-tours-london-tea-buses" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="860156,267952,433305"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>

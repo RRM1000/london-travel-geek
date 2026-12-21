@@ -115,7 +115,8 @@ Our [Beatles in London guide](/articles/beatles-london/) has the costed comparis
 ## Continue planning your day out
 
 - 🎸 **[The Beatles in London](/articles/beatles-london/)** — Abbey Road, Savile Row and the other sites, with the Liverpool comparison.
-- 🔐 **[Bletchley Park](/articles/bletchley-park-day-trip/)** — the other day trip from Euston.
+- 🔐 **[Bletchley Park](/articles/bletchley-park-day-trip/)** — another day trip from Euston.
+- 🏞️ **[The Lake District from London](/articles/lake-district-day-trip/)** — the other long day from Euston, by train or on a rail tour.
 - 🎓 **[Cambridge from London](/articles/cambridge-day-trip/)** — another one-destination day by train.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take and which days they are shut.
 

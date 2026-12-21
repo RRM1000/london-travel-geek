@@ -52,7 +52,7 @@ faq:
 | Speed | Thames Rockets | from £59.95 | 50 minutes, 35mph past Canary Wharf; not for pregnant passengers or bad backs |
 | The Thames Barrier | Thames Rockets Thames Barrier Voyage | from £84.95 | 80 minutes from London Eye Pier, out to the Barrier and back |
 | Kew, Richmond or Hampton Court | Thames River Boats | £20 / £22 / £27 single | One departure a day from Westminster at 11:00; three and a quarter hours to Hampton Court |
-| London lit up at night | Illuminated River tour, Uber Boat | £16.50 | Saturdays only at 21:30 from Tower Pier, until 8 May 2027 |
+| London lit up at night | Illuminated River tour, Uber Boat | £19.90 | Saturdays at 21:30 from Tower Pier, until 8 May 2027 |
 
 ## Book a cruise direct
 
@@ -125,7 +125,7 @@ Zones, piers, touching in and out and the Travelcard discount are in our guide t
 
 [Dinner and a Show in London](/articles/dinner-and-a-show-london/) sets the dinner and jazz cruises beside the jazz clubs and cabaret dinners on land.
 
-The lunch sees the same landmarks as the dinner for well under half the price; the dinner sails after dark from October.
+The lunch sees the same landmarks as the dinner for well under half the price. Menus, window tables, the themed nights and the Bustronome dinner bus are compared in our [Thames dinner cruises guide](/articles/thames-dinner-cruises/).
 
 Lunch and afternoon tea add a £25 VIP upgrade for priority service and front seats. Our [afternoon tea guide](/articles/best-afternoon-tea-london/) compares the boat with the London hotels and the Routemaster tea bus.
 
@@ -183,15 +183,15 @@ Going one way by boat and back by train makes the day workable: [Kew Gardens](/a
 
 ## Evening, Christmas and New Year's Eve cruises
 
-**Illuminated River tour.** Uber Boat's [Illuminated River Official Boat Tour](https://www.thamesclippers.com/whats-on-and-offers/illuminated-river-official-boat-tours) is a 50-minute loop from **Tower Pier** under nine lit bridges, with commentary from official City of London and City of Westminster guides. **Saturdays at 21:30 only**, until 8 May 2027. **£16.50**, child and concession £9.90, bought online in advance.
+**Illuminated River tour.** Uber Boat's [Illuminated River Official Boat Tour](https://www.thamesclippers.com/whats-on-and-offers/illuminated-river-official-boat-tours) is a 50-minute loop from **Tower Pier** under nine lit bridges, with commentary from official City of London and City of Westminster guides. **Saturdays at 21:30 and selected dates**, until 8 May 2027. **£19.90**, child and concession £9.90, bought online in advance. The evening buses and black cab tours are compared in our [London night tours guide](/articles/london-night-tours/).
 
 **Christmas.** City Cruises runs the [Christmas sailings](https://www.cityexperiences.com/london/city-cruises/christmas-cruises-in-london/): party cruises from £75 a head, and on Christmas Day a four-course lunch cruise of about 3h 15m and one-hour sightseeing cruises, both from Westminster Pier. Thames Rockets' **Meet Santa** ride, from £69.95, runs on selected December sailings from London Eye Pier with a gift for every child. For the rest of the season see [Christmas in London](/articles/christmas-in-london/).
 
 **New Year's Eve.** Boats sell out months ahead:
 
 - **Thames River Sightseeing:** 21:00 to 00:30 from Westminster, moored near Big Ben for the fireworks, £172 a head for adults and children. **Fully booked**; places may free up in December.
-- **City Cruises Celestial:** from Tower Pier, family-friendly, £390 adult, £345 for ages 5 to 17.
-- **City Cruises Gala Dinner:** from Tower Pier, 18 and over, £629.
+- **City Cruises Celestial:** from Tower Millennium Pier, family-friendly, £449 adult, £399 for ages 5 to 17 (December 2026).
+- **City Cruises Dinner Plus:** from Tower Millennium Pier at 21:00, £599 adult, £535 child.
 - **Thames Rockets:** 90 minutes on a 12-seat open speedboat. **Sold out** for 31 December 2026.
 
 Party boats and the rest of the night are in our [New Year's Eve in London guide](/articles/new-years-eve-london/).

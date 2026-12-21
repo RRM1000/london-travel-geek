@@ -139,7 +139,7 @@ From the byways you are a few hundred metres from the stones and will want a zoo
 
 - **From £70 adult (18+), from £40 child 5–17**, under-5s free, with member discounts.
 - **Maximum 52 people per session**, split into two groups of 26 at the stones. One group tours inside the circle while the other walks the landscape — the Slaughter Stone, the Heel Stone — then they swap.
-- **Booking is open to March 2027**, and availability is very limited.
+- **Booking is open to March 2028**, and availability is very limited. [Stonehenge inner circle tours](/articles/stonehenge-inner-circle-tours/) compares the session with the tours from London that include it.
 - **There are no sessions in October or November.**
 - **Be ready to board the shuttle ten minutes before your start time.** Morning sessions: the café opens at 09:00 and the exhibition at 09:30. Evening sessions: you can be on site an hour before the site shuts to day visitors, so a 17:00 close means arriving by 16:00.
 - You may photograph everything. You may not stand on or touch the stones. Meditation, yoga and handfasting need a private booking of the whole session — call 0370 333 1181.
@@ -154,7 +154,7 @@ English Heritage opens the monument field free four times a year, and you can wa
 
 The conditions are the same every time: do not touch or climb the stones, no alcohol or drugs, no glass, no drones, no naked flames including incense, no tents or sleeping bags, no amplified music, bags no bigger than about 30 × 25 × 15cm, assistance dogs only. Acoustic instruments are fine. It is dark, the ground is uneven, and you need a torch.
 
-**Winter solstice 2026 falls on 22 December.**
+**Winter solstice 2026 falls on 22 December.** The summer solstice is on 21 June 2027: [Stonehenge summer solstice 2027](/articles/stonehenge-summer-solstice/) covers the night, the parking and the two tours from London.
 
 ## On site: time, the shuttle and access
 
@@ -184,11 +184,11 @@ Sixty GetYourGuide products leave London for the stones. They sort into seven ki
 | --- | --- | --- | --- |
 | **Stonehenge alone** | 6–7 | **£36.80** | **Yes** — all four tours |
 | **Stonehenge and Bath** | 10–12 | £69 | **One** of six tours |
-| **Windsor or Oxford, Stonehenge and Bath** | 10–12½ | £71.10 | **No** — a paid option on all nine |
+| **Windsor or Oxford, Stonehenge and Bath** | 10–12½ | £71.10 | **Rarely** — only the £135 tour includes it as standard |
 | **Stonehenge and the Cotswolds** | 10–11 | £85 | Yes on the minibus, no on the small-group day |
 | **Stonehenge with Avebury or Glastonbury** | 10–11 | £98 | **Yes** |
 | **Inside the circle** | 11–12 | £140.25 | Yes, and you stand among the stones |
-| **Private car with driver** | 8–12 | £345 | Check the option list before booking |
+| **[Private car with driver](/articles/private-day-trips-from-london/)** | 8–12 | £330 | Check the option list before booking |
 
 ### Stonehenge only: £66
 
@@ -198,11 +198,11 @@ Sixty GetYourGuide products leave London for the stones. They sort into seven ki
 
 ### Stonehenge plus Bath: £85
 
-<a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath Day Trip with Entry Ticket</a> — **£85, 11 hours, 4.8 from 3,158 reviews**, leaving opposite Gloucester Road station at 07:00. Express entry to Stonehenge, the shuttle, the audio guide and the exhibition are in the price; **the Roman Baths are in the exclusions list**, and cost about £23.50 bought separately. It is the only Stonehenge-and-Bath coach we read that commits to the Stonehenge ticket.
+<a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath Day Trip with Entry Ticket</a> — **£85, 11 hours, 4.8 from 3,158 reviews**, leaving opposite Gloucester Road station at 07:00. Express entry to Stonehenge, the shuttle, the audio guide and the exhibition are in the price; **the Roman Baths are in the exclusions list**, and cost about £23.50 bought separately. It is the only Stonehenge-and-Bath coach on GetYourGuide that commits to the Stonehenge ticket.
 
 ### Stonehenge plus Windsor: nothing includes both as standard
 
-Every Windsor-plus-Stonehenge product we opened makes one or both entry tickets a paid option. Start with <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> — **£81, 10 hours**, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House — and check which tickets each option carries. Otherwise go to <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £71.10 Windsor, Stonehenge and Oxford day</a> (4.4 from 5,876, the most-booked of all sixty) and choose the option literally named "with Stonehenge and Windsor Castle Entry", not the cheapest one on the list. Check Windsor's Tuesday and Wednesday closures first.
+Every two-stop Windsor-and-Stonehenge product makes one or both entry tickets a paid option. Start with <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> — **£81, 10 hours**, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House — and check which tickets each option carries. Otherwise go to <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £71.10 Windsor, Stonehenge and Oxford day</a> (4.4 from 5,876, the most-booked of all sixty) and choose the option literally named "with Stonehenge and Windsor Castle Entry", not the cheapest one on the list. Check Windsor's Tuesday and Wednesday closures first.
 
 ### Inside the circle: £140.25
 
@@ -233,7 +233,7 @@ Both are cheaper than doing it yourself only if you count the coach: English Her
 
 **Salisbury to Bath Spa is direct, hourly and 54 to 57 minutes, from £23.50** — so doing the pair under your own steam is viable: Waterloo out, the bus to the stones, then the train on to Bath and home from Paddington. It makes for a long day, and it is the one itinerary where buying it as one coach ticket saves real effort. More on the Georgian end of it in our [Bath day trip guide](/articles/bath-day-trip/).
 
-**The operators pair it two other ways.** The most-sold shape is Windsor, Stonehenge and Bath in one day from £71.10, three places for an hour or two each, where no product includes the entry tickets as standard; [Windsor from London](/articles/windsor-day-trip/) has the Castle, which is closed every Tuesday and Wednesday. The other is the small-group Stonehenge, Bath and the Cotswolds day at £154 plus the gate ticket. The Cotswold villages have no railway between them and their buses largely stop on Sundays, so a coach seat beats doing it yourself. [The Cotswolds from London](/articles/cotswolds-day-trip/) has the village-by-village version.
+**The operators pair it two other ways.** The most-sold shape is Windsor, Stonehenge and Bath in one day from £71.10, three places for an hour or two each, where only the <a href="https://www.getyourguide.com/activity/-t18402?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£135 Windsor Castle, Bath and Stonehenge tour</a> includes the castle and Stonehenge tickets as standard; every combo is compared in [Windsor, Stonehenge and Bath in one day](/articles/windsor-stonehenge-bath-tour/), and [Windsor from London](/articles/windsor-day-trip/) has the Castle, which is closed every Tuesday and Wednesday. The other is the small-group Stonehenge, Bath and the Cotswolds day at £154 plus the gate ticket. The Cotswold villages have no railway between them and their buses largely stop on Sundays, so a coach seat beats doing it yourself. [The Cotswolds from London](/articles/cotswolds-day-trip/) has the village-by-village version.
 
 ## What people get wrong
 

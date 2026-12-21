@@ -207,7 +207,7 @@ There is a third, **Eyre's Tunnel**, at just 53 yards near Lisson Grove — shor
 **Nothing.** The towpaths are public, open at all hours, and managed by the Canal & River Trust.
 
 * **The walking is free**, and so are Victoria Park, Mile End Park, Camley Street Natural Park and Regent's Park.
-* **Canal boat trips** run Little Venice to Camden in season, which is the lazy version of the first section.
+* **Canal boat trips** run Little Venice to Camden all year on the London Waterbus, which is the lazy version of the first section; our [Regent's Canal boat trips guide](/articles/regents-canal-boat-trips/) compares the boats, and a <a href="https://www.getyourguide.com/activity/-t447952?partner_id=WWP7I0R&amp;cmp=best-canal-walks-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute canal boat ride from Camden Lock</a> is £23 on GetYourGuide (December 2026).
 * **The London Canal Museum** at Battlebridge Basin charges a modest admission and explains the ice trade the building was built for.
 * **Food is where you spend.** Camden Lock, Broadway Market, Hackney Wick and Granary Square are all on or beside the towpath. See [cheap eats](/articles/cheap-eats-london/) and [best markets](/articles/best-london-markets/).
 

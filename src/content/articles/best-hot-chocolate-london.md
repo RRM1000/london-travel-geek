@@ -166,7 +166,7 @@ The one to know about rather than a quick cup: **The Chocolate Cocktail Club**, 
 
 **Thick Italian** — [Italian Bear Chocolate](#italian-bear-chocolate). Melted rather than mixed, eaten with a spoon.
 
-**Classic, chocolate-forward** — [Dark Sugars](#dark-sugars-cocoa-house) and [Melt](#melt-chocolates) if you want to make it at home. Real chocolate into hot milk, no theatre.
+**Classic, chocolate-forward** — [Dark Sugars](#dark-sugars-cocoa-house) and [Melt](#melt-chocolates) if you want to make it at home. Real chocolate into hot milk, no theatre. Melt also runs hot chocolate and bean-to-bar workshops: see our [chocolate-making classes guide](/articles/chocolate-making-classes-london/).
 
 **Single origin and dark** — [Andrea's](#andreas-hot-chocolate) for the cocoa itself, [Knoops](#knoops) if you want to pick the percentage yourself.
 

@@ -213,7 +213,7 @@ The zoo is on the Outer Circle of Regent's Park, NW1 4RY.
 
 The **274** stops right outside, at "ZSL London Zoo" on Prince Albert Road, in both directions.
 
-**By canal:** the Regent's Canal towpath runs west from Camden Lock past the zoo, beneath the Snowdon Aviary. The [London Waterbus](https://londonwaterbus.com/) between Camden and Little Venice passes through the zoo grounds but doesn't stop there; its Camden Market stop is a 15-minute walk away. Our [best canal walks](/articles/best-canal-walks-london/) guide covers the Little Venice to Camden stretch.
+**By canal:** the Regent's Canal towpath runs west from Camden Lock past the zoo, beneath the Snowdon Aviary. The [London Waterbus](https://londonwaterbus.com/) between Camden and Little Venice passes through the zoo grounds but doesn't stop there; its Camden Market stop is a 15-minute walk away. Our [Regent's Canal boat trips guide](/articles/regents-canal-boat-trips/) compares the boats, and our [best canal walks](/articles/best-canal-walks-london/) guide covers the Little Venice to Camden stretch.
 
 **By car:** the zoo car park on the Outer Circle (sat nav NW1 4SX) costs £16 in term time and £17.50 at weekends and in school and bank holidays, opening at 9am. The zoo is outside the Congestion Charge zone but inside the ULEZ. Santander Cycles have two docking stations by the entrance.
 

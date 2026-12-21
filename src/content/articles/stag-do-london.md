@@ -233,6 +233,7 @@ The package is a bundle of a bed, a booking service and an individual payment sy
 - ✨ **[The Best Immersive Experiences in London](/articles/immersive-experiences-london/)**
 - 🎤 **[The Best Comedy Clubs in London](/articles/best-comedy-clubs-london/)**
 - 🍸 **[The Best Cocktail Bars in London](/articles/best-cocktail-bars-london/)**
+- 🍻 **[London Pub Crawls](/articles/london-pub-crawls/)** — guided bar crawls and historic pub walks, and which ones take stag groups
 - 🗝️ **[The Best Speakeasy Bars in London](/articles/best-speakeasy-bars-london/)**
 - 🥂 **[Bottomless Brunch in London](/articles/bottomless-brunch-london/)** — where the drinks are unlimited and where they are not
 - 🎟️ **[Unique Experiences in London](/articles/unique-experiences-london/)** — rafting, a velodrome taster and escape rooms

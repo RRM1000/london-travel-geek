@@ -129,6 +129,7 @@ Two of the tours above stop in **Bampton** in Oxfordshire, which the GetYourGuid
 - 🐑 **[The Cotswolds from London](/articles/cotswolds-day-trip/)** — the villages a train and a bus can reach, and the tours that include them.
 - 🎓 **[Oxford from London](/articles/oxford-day-trip/)** — the city the Bampton tour walks through, done by train.
 - 🏰 **[Windsor from London](/articles/windsor-day-trip/)** — the other royal castle in a day.
+- 🚗 **[Private day trips from London](/articles/private-day-trips-from-london/)** — your own car and driver, from £330 for the day.
 - 🗺️ **[Day trips from London](/articles/day-trips-from-london/)** — what the others cost, how long they take, and which days they are shut.
 
 <div data-stay-strip></div>

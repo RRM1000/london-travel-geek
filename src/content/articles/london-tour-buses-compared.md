@@ -221,7 +221,7 @@ Golden Tours' electric Routemaster is in the price table above. The two below ru
 
 *From £25 · 75 minutes · 8 Northumberland Avenue, WC2N 5BY*
 
-**Every passenger is guaranteed a seat on the open top deck.** The loop starts just off Trafalgar Square and takes in Piccadilly Circus, Westminster Abbey, the London Eye, St Paul's, the Shard and the Tower of London. The <a href="https://www.getyourguide.com/activity/-t1236896?partner_id=WWP7I0R&amp;cmp=london-tour-buses-compared" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">daytime Vintage Open-Top Bus Tour</a> has 4.7 from 533 reviews. The <a href="https://www.getyourguide.com/activity/-t1236950?partner_id=WWP7I0R&amp;cmp=london-tour-buses-compared" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Vintage Open-Top Bus Night Tour</a> is the same bus after dark, with Parliament floodlit and Piccadilly Circus lit up, 4.6 from 860 reviews.
+**Every passenger is guaranteed a seat on the open top deck.** The loop starts just off Trafalgar Square and takes in Piccadilly Circus, Westminster Abbey, the London Eye, St Paul's, the Shard and the Tower of London. The <a href="https://www.getyourguide.com/activity/-t1236896?partner_id=WWP7I0R&amp;cmp=london-tour-buses-compared" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">daytime Vintage Open-Top Bus Tour</a> has 4.7 from 533 reviews. The <a href="https://www.getyourguide.com/activity/-t1236950?partner_id=WWP7I0R&amp;cmp=london-tour-buses-compared" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Vintage Open-Top Bus Night Tour</a> is the same bus after dark, with Parliament floodlit and Piccadilly Circus lit up, 4.6 from 980 reviews (December 2026). The other evening tours are compared in our [London night tours guide](/articles/london-night-tours/).
 
 ### TransporaBus: 90 minutes from Embankment
 
@@ -319,6 +319,9 @@ Worth it if:
 - 💷 **[London on a Budget](/articles/london-on-a-budget/)**
 - 🫖 **[Food Tours in London](/articles/london-food-tours/)** — the afternoon tea bus tours, with prices and ratings
 - 🚌 **[Afternoon Tea Bus Tours in London Compared](/articles/afternoon-tea-bus-tours-london/)** — routes, menus, dietary options and prices for every tea bus
+- 🌃 **[London Night Tours](/articles/london-night-tours/)** — the evening buses, the Illuminated River boat and black cabs
+- 🚕 **[London Black Cab Tours](/articles/london-black-cab-tours/)** — a private cab for up to six instead of a bus seat
+- 🎄 **[Christmas Lights Bus Tours](/articles/christmas-lights-bus-tours-london/)** — every lights tour, to 30 December
 
 ---
 

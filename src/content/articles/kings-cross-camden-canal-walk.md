@@ -185,7 +185,7 @@ If you arrive at seven and the market is shut, this is where the day carries on.
 
 **Strictly, this is Hampstead Road Lock**, and it is **two chambers side by side**, which the Canal & River Trust calls 1A and 1B.
 
-It is the busiest stretch of canal on this walk: the market crowds cross the bridge above you and the boats queue below.
+It is the busiest stretch of canal on this walk: the market crowds cross the bridge above you and the boats queue below. To go through the lock on one, a <a href="https://www.getyourguide.com/activity/-t447952?partner_id=WWP7I0R&amp;cmp=kings-cross-camden-canal-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute canal boat ride from Camden Lock</a> is £23 on GetYourGuide (December 2026), and our [Regent's Canal boat trips guide](/articles/regents-canal-boat-trips/) covers the waterbus west to Little Venice.
 
 > ⚠️ **A boat through here is slower than it looks.** One of the paddles at Lock 1B has been chained off since April, so the lock takes longer to fill.
 

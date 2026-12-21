@@ -62,7 +62,7 @@ The museum is closed on 24, 25 and 26 December. Tickets, prices and the route th
 
 ### Trafalgar Square tree — Thursday 3 December
 
-The Trafalgar Square tree is lit on **Thursday 3 December**, and carol groups sing beneath it on most evenings until Christmas, with no ticket and a collection for charity. Sunset on the 3rd is at 3.56pm. The [Christmas lights walk](/articles/christmas-lights-walk-london/) ends here, and the daytime [Christmas walk](/articles/christmas-walk-london/) from London Bridge reaches it at dusk.
+The Trafalgar Square tree is lit on **Thursday 3 December**, and carol groups sing beneath it on most evenings until Christmas, with no ticket and a collection for charity. Sunset on the 3rd is at 3.56pm. The [Christmas lights walk](/articles/christmas-lights-walk-london/) ends here, and the daytime [Christmas walk](/articles/christmas-walk-london/) from London Bridge reaches it at dusk. To see the lights from an open-top bus instead, our [Christmas lights bus tours guide](/articles/christmas-lights-bus-tours-london/) compares every tour, running to 30 December.
 
 For the church services and which of them are ticketed, see our [carol services guide](/articles/carol-services-evensong-london/).
 
@@ -94,7 +94,7 @@ Everything else is unticketed: the Blessing of the Crib with the lighting of the
 
 ### Light trails
 
-- **Christmas at Kew**, to 3 January. A ticketed 3km trail through the gardens, with timed entry and last entry between 7pm and 8pm (up to an hour earlier on Christmas Eve). It is closed on Christmas Day. [Kew's page](https://www.kew.org/kew-gardens/whats-on/christmas) has dates; our [Kew guide](/articles/kew-gardens-guide/) covers the daytime gardens.
+- **Christmas at Kew**, to 3 January. A ticketed 3km trail through the gardens, with timed entry and last entry between 7pm and 8pm (up to an hour earlier on Christmas Eve). It is closed on Christmas Day. Our [Christmas at Kew guide](/articles/christmas-at-kew/) has tickets, gates and trains; our [Kew guide](/articles/kew-gardens-guide/) covers the daytime gardens.
 - **Chelsea Winter Village & Illuminations**, at the Royal Hospital Chelsea, 25 November to Monday 28 December, closed on Christmas Day. Gates are open from 4.30pm and the trail closes at 10pm; adults from £18. [chelseawintervillage.com](https://www.chelseawintervillage.com/).
 - **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
 - **Victoria's Countryside Christmas** at Kensington Palace, 25 November to 3 January, is included in palace admission; the palace is closed Mondays, Tuesdays and 24–26 December. See our [Kensington Palace guide](/articles/kensington-palace-guide/).

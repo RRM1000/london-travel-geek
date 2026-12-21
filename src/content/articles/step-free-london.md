@@ -141,7 +141,7 @@ Fares: **anyone with a disability pays 50%**, as does a Freedom Pass or 60+ Oyst
 
 **The London Cable Car is step-free at both terminals and in the cabins.** A carer travels free with a paying adult or child, on production of a Blue Badge, a DWP letter, a Carer's Card, an Access Card or other recognised evidence, bought at the ticket office, not online. TfL also issues a free [London Cable Car Digital Access Pass](https://tfl.gov.uk/transport-accessibility/nimbus-access-card-scheme) through Nimbus Disability, valid three years, which records a companion ticket, queue priority, level access or urgent toilet access. A general Nimbus Access Card, accepted by a wide range of UK venues, costs £15 for three years.
 
-**Every London black cab has a wheelchair ramp.** Most also have an intermediate step and a seat that swivels out; ask the driver for either. Mobility scooters cannot be taken in a taxi. Some private hire vehicles have step-free access, but it is not standard, so specify it when you book.
+**Every London black cab has a wheelchair ramp.** Most also have an intermediate step and a seat that swivels out; ask the driver for either, and the same cabs run private sightseeing tours ([London black cab tours](/articles/london-black-cab-tours/)). Mobility scooters cannot be taken in a taxi. Some private hire vehicles have step-free access, but it is not standard, so specify it when you book.
 
 ## The big attractions, in their own words
 

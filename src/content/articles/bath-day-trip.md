@@ -103,7 +103,7 @@ Charges apply only to **Euro 1–5/V diesel and Euro 1–3 petrol or earlier**, 
 | --- | --- | --- | --- | --- |
 | Bath only | <a href="https://www.getyourguide.com/activity/-t1204515?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath Day Trip from London</a> | 11 | £69 | None — the Roman Baths are a paid upgrade |
 | **Stonehenge and Bath** | <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath with Entry Ticket</a> | 11 | **£85** | **Stonehenge**, express entry, worth £25 |
-| Windsor, Stonehenge and Bath | <a href="https://www.getyourguide.com/activity/-t44098?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge and Bath with pub lunch</a> | 12.5 | £75 | Fish and chips. Castle and stones are paid options |
+| Windsor, Stonehenge and Bath | <a href="https://www.getyourguide.com/activity/-t44098?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge and Bath with pub lunch</a> | 12.5 | £79 | None; a pub lunch in Lacock, the castle and the stones are each options |
 | **Bath and the Cotswolds** | <a href="https://www.getyourguide.com/activity/-t593863?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath and the Cotswolds Full-day Tour</a> | 12 | **£119** | **The Roman Baths**, with no conditions |
 | Bath, Avebury and Lacock | <a href="https://www.getyourguide.com/activity/-t173901?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath, Avebury and Lacock Village</a> | 10.5 | £84 | None — but both village stops are free anyway |
 | Oxford and Bath | <a href="https://www.getyourguide.com/activity/-t1345509?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford and Bath Small-Group</a> | 10 | £99 | None, and no guided time in either city |
@@ -286,6 +286,8 @@ Prices as at September 2026, with Roman Baths and Thermae Bath Spa prices update
 
 - 🗿 **[Stonehenge from London](/articles/stonehenge-day-trip/)** — the trip most Bath coach tours are really selling, and which ones include the stones.
 - ⛴️ **[Canterbury, Dover and Leeds Castle](/articles/canterbury-dover-day-trip/)** — under an hour each way by train, unlike Bath, with the same coach-tour trade-offs for the one stop the train can't reach.
+- 🏰 **[Windsor, Stonehenge and Bath in one day](/articles/windsor-stonehenge-bath-tour/)** — the three-stop coach tours compared, and which include the tickets.
+- 🧳 **[Multi-day tours from London](/articles/multi-day-tours-from-london/)** — two to seven days with the hotel nights included.
 - 🏰 **[Windsor from London](/articles/windsor-day-trip/)** — the shortest of the big day trips, and the one with a closed-on-Tuesdays problem.
 - 🐑 **[The Cotswolds from London](/articles/cotswolds-day-trip/)** — the northern end of the Cotswold Way, and which villages a train and a bus can actually reach.
 - 🎬 **[Bridgerton in London](/articles/bridgerton-london/)** — the Bath locations, the Assembly Rooms closure and the Bridgerton walking tours.

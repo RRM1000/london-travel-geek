@@ -134,7 +134,7 @@ For a bed with a social bar attached, our [London hostels guide](/articles/best-
 
 **A guided crawl through four bars and a club, with a free shot at each and drinks deals all night.** You meet the guides in orange lanyards at Zoo Bar near Leicester Square, and the night ends at a club, sometimes one as big as Heaven or Ministry of Sound. It is for people who want a loud night with a group straight away. The same company runs crawls in Shoreditch and Camden.
 
-**Over 18s only, with a physical passport or driving licence; a photo on your phone is refused.** Dress is smart casual, with no sportswear or flip-flops. Tickets are cheapest [booked on the London Pub Crawl site](https://londonpubcrawl.co.uk/central-london-pub-crawl); a few are sold on the door at full price.
+**Over 18s only, with a physical passport or driving licence; a photo on your phone is refused.** Dress is smart casual, with no sportswear or flip-flops. Tickets are cheapest [booked on the London Pub Crawl site](https://londonpubcrawl.co.uk/central-london-pub-crawl); a few are sold on the door at full price. Our [London pub crawls guide](/articles/london-pub-crawls/) compares it with the other crawls and the historic pub walks.
 
 ---
 

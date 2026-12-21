@@ -103,13 +103,17 @@ The cheaper option is the shared **[Champagne Experience](https://ticketing.lond
 
 **City Cruises'** [dinner sailing](https://www.cityexperiences.com/london/city-cruises/london-dinner-cruise-river-thames/) leaves **Westminster Pier at 7.45pm** for three hours: three British courses, a live singer and dancing, smart casual. It cost **£99 to £137** in late September and early October 2026, with a VIP option from £144 that adds Champagne, front seats and a cheeseboard. **Window tables seat two and sell out first.** The shorter evening cruise leaves Tower Millennium Pier at 6.30pm with canapés and live music.
 
-GetYourGuide sells its own <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=valentines-day-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with live performance and dancing</a> and a <a href="https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&amp;cmp=valentines-day-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour evening cruise with bubbly, canapés and live singers</a>. Our [Thames river cruises guide](/articles/thames-river-cruises-london/) compares them all.
+GetYourGuide sells its own <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=valentines-day-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with live performance and dancing</a> and a <a href="https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&amp;cmp=valentines-day-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour evening cruise with bubbly, canapés and live singers</a>. Our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the menus, piers and window tables.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="5275" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ### Comedy
 
 **The Comedy Store Players** play the Comedy Store on **Sundays at 7.30pm**, so 14 February is a show night. It is improv rather than stand-up, by a troupe that has performed there since October 1985 and that Guinness confirmed in 2010 as the world's longest-running comedy show with the same cast. The club is at 1a Oxendon Street, three minutes from Piccadilly Circus. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest, including the free nights.
+
+### A chocolate-making class
+
+MyChocolate in Shoreditch runs a two-hour **Tipsy Chocoholic** class for over-18s, with Prosecco, chocolate cocktails and a box of the truffles you make, at £140 for two. Melt in Notting Hill does a 1½-hour bean-to-bar workshop at £54.99 each. Both are compared in our [chocolate-making classes guide](/articles/chocolate-making-classes-london/).
 
 ### Ice skating
 

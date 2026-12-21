@@ -89,7 +89,7 @@ Hawley Wharf also holds a Curzon cinema, the Lane7 bowling bar and **Babylon Par
 
 ### The canal-side food stalls
 
-The counters that line the lock basin are West Yard, part of Camden Lock. Food is ordered at the hatch and eaten on the benches, the terraces above the water or inside the glass dining pods on the cobbles. The canal waterbus to Little Venice leaves from beside West Yard; times and fares are in our [area guide's boat section](/articles/camden-area-guide/#canal-boat-trips-from-camden).
+The counters that line the lock basin are West Yard, part of Camden Lock. Food is ordered at the hatch and eaten on the benches, the terraces above the water or inside the glass dining pods on the cobbles. The canal waterbus to Little Venice leaves from beside West Yard; times and fares are in our [Regent's Canal boat trips guide](/articles/regents-canal-boat-trips/). A <a href="https://www.getyourguide.com/activity/-t447952?partner_id=WWP7I0R&amp;cmp=camden-market-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">90-minute canal boat ride from Camden Lock</a>, £23 on GetYourGuide (December 2026), comes back to the market.
 
 ### BOXPARK Camden, the old Buck Street Market
 

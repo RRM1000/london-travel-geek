@@ -179,13 +179,13 @@ Five operators run from Camden Lock. All use the same stretch of the Regent's Ca
 | **[Jason's Trip](https://www.jasons.co.uk/)** | Little Venice ↔ Camden | ~45 min | £19 single, £25 return | Running since **1951**, on a canal boat built in **1906** |
 | **[Jenny Wren](https://walkersquay.com/)** | Camden → Little Venice → back | **~90 min round trip** | Phone to book | Guided the whole way, and the only one that **works a lock while you are aboard**. Ends where it started, so no walk back |
 | **[My Fair Lady](https://walkersquay.com/my-fair-lady/)** | Regent's Canal | An evening, a Sunday lunch or afternoon tea | Phone to book | A **restaurant boat** — fully enclosed and heated, three courses cooked in a galley on board |
-| **[The Music Boat](https://www.getyourguide.com/activity/-t1298125?partner_id=WWP7I0R&cmp=camden-area-guide)** | Camden loop | ~45 min | £16.25 | A **punt with live musicians** aboard, from Camden Lock from 11am. Passes the Pirate Castle and St Mark's Church |
+| **[The Music Boat](https://www.getyourguide.com/activity/-t1298125?partner_id=WWP7I0R&cmp=camden-area-guide)** | Camden loop | ~50 min | £20 | A **punt with live musicians** aboard, from Camden Lock from 11am. Passes the Pirate Castle and St Mark's Church |
 
 ![A wooden punt on the Regent's Canal under a bridge, with a guitarist playing to the passengers aboard](../../assets/articles/camden-area-guide/regents-canal-boat-bridge.jpg)
 
 *The Music Boat.*
 
-**Which to pick.** To get somewhere, the Waterbus or Jason's Trip, both one-way. For a round trip with no walk back, Jenny Wren, which also works a lock. For an evening out, My Fair Lady. The Music Boat is the one to avoid in bad weather.
+**Which to pick.** Our [Regent's Canal boat trips guide](/articles/regents-canal-boat-trips/) has the timetables, winter running and boarding points. To get somewhere, the Waterbus or Jason's Trip, both one-way. For a round trip with no walk back, Jenny Wren, which also works a lock. For an evening out, My Fair Lady. The Music Boat is the one to avoid in bad weather.
 
 > ⚠️ **None of them stop at London Zoo.** The route runs through the zoo's grounds and you can see the painted wolves and colobus monkeys from the water, but there is no zoo landing. The nearest stop is Camden Market, about fifteen minutes' walk from the entrance.
 
