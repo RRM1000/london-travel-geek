@@ -261,7 +261,7 @@ More than 80 hands-on exhibits about how perception fails: illusions, mirrors an
 
 ### Mamma Mia! The Party, North Greenwich
 
-*£120 off-peak to £246 · 5+ · about 4 hours · prices to 4 April 2027 · <a href="https://www.getyourguide.com/activity/-t1064445?partner_id=WWP7I0R&amp;cmp=immersive-experiences-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">tickets on GetYourGuide</a>*
+*£120 off-peak to £246 · 5+ · about 4 hours · prices to 4 April 2027*
 
 A four-course Greek meal in a taverna on the island of Skopelos while the story plays out around, above and below you. Then the tables clear and it becomes an ABBA disco.
 

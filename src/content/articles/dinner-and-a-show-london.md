@@ -383,9 +383,6 @@ A Greek taverna set inside The O2, where a Sandi Toksvig story plays out around,
 
 ![Looking down on the Greek taverna set of Mamma Mia! The Party, with diners at long tables, balconies and a fountain](../../assets/articles/dinner-and-a-show-london/mamma-mia-the-party.jpg)
 
-GetYourGuide sells <a href="https://www.getyourguide.com/activity/-t1064445?partner_id=WWP7I0R&amp;cmp=dinner-and-a-show-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the same dinner show ticket</a> from £120, rated 4.7 from 148 reviews; the calendar below shows which dates have seats.
-
-<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1064445" data-gyg-locale-code="en-GB" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ### Comedy with dinner
 
