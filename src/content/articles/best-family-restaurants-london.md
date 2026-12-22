@@ -213,6 +213,7 @@ Children's menu: None
 What to order: Fresh pasta, rolled in the window
 Where: Borough Market, Shoreditch and Soho
 Booking: nobookings | At Borough; the others book up to four weeks ahead
+Button: Visit the website | https://www.padella.co/
 ```
 
 The pasta is rolled by hand. **At Borough**, join the virtual queue with the QR code at the door or the Dojo app, and Country & Town House says go early. Time Out suggests Shoreditch for pasta after school.

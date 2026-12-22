@@ -86,6 +86,7 @@ Opening times: Mon–Fri 9am to 5.20pm, Sat 9am to 12.50pm
 Closed: Sunday and bank holidays
 Where: Entrance on Southampton Buildings, Holborn
 Booking: walk-in | No appointment
+Button: Visit the website | https://silvervaultslondon.com/
 ```
 
 Two floors below Chancery Lane, behind a steel vault door three feet thick, a corridor of **30 independent dealers** selling antique and modern silver — cutlery, candelabra, christening mugs, vintage jewellery and watches. It opened in 1882 as the Chancery Lane Safe Deposit Company, and dealers moved into the rooms in the 1930s. A bomb destroyed the building above in the Blitz; the vaults underneath survived. The entrance is not on Chancery Lane.
@@ -116,6 +117,7 @@ Price: Free
 Opening times: Daily, 11am to 7pm
 Good to know: Mass noon and 6.30pm Mon–Sat, 11am Sunday
 Where: Off Margaret Street, behind Oxford Circus
+Button: Visit the website | https://asms.uk/
 ```
 
 Butterfield's 1859 High Victorian Gothic church, one street back from Oxford Circus and invisible from it. The pattern is structural, not painted: every surface is banded brick, inlaid tile or coloured marble. Arriving during a service is fine, but you will be joining it, not wandering. The entrance is through a small brick courtyard off Margaret Street.
@@ -263,6 +265,7 @@ Price: Free, no ticket
 Opening times: Daylight
 Best time: Before 9am, or on a Sunday
 Where: The City · 5 min from Monument
+Button: Visit the website | https://www.cityoflondon.gov.uk/things-to-do/city-gardens/find-a-garden/st-dunstan-in-the-east-church-garden
 ```
 
 A church stood here from about 1100. Wren rebuilt it after the Great Fire, the Blitz gutted it in 1941, and the shell became a garden in 1970. The tower and steeple still stand. Inside the roofless nave there are climbing plants through the window tracery, a small fountain, benches and a canopy of trees where the ceiling was. The City of London Corporation runs the garden.
@@ -276,6 +279,7 @@ Price: Free
 Opening times: Arcade always open, shops on City hours
 Best time: Sunday for photos, weekday lunch for shops
 Where: The City · Bank or Monument
+Button: Visit the website | https://leadenhallmarket.co.uk/
 ```
 
 A covered market in cream, maroon and green wrought iron, built by Horace Jones in 1881 and Grade II listed, standing directly on the site of the Roman forum and basilica. There has been a market here since 1321. Today it holds boutiques, wine bars, restaurants and a pub, and it was filmed as the street leading to the Leaky Cauldron in the first Harry Potter film. **The arcade itself is a public thoroughfare and never closes; the shops and bars inside keep City hours.** On a Sunday you get the ironwork, the cobbles and nobody at all, but nothing open; on a weekday lunchtime you get the market working and no room to photograph it.
@@ -294,6 +298,7 @@ Closed: Monday and Tuesday, except bank holidays
 Best time: 2pm, for the Rake's Progress panels
 Where: 13 Lincoln's Inn Fields, Holborn
 Booking: walk-in | Expect to queue
+Button: Visit the website | https://www.soane.org/
 ```
 
 The architect's own house, preserved by an Act of Parliament of 1833 exactly as he left it at his death in 1837 — the sarcophagus of Seti I in the basement crypt, casts stacked to the ceiling, mirrors angled to steal daylight, and rooms so tightly packed you move through them sideways. Capacity is small. **Time your visit for the Picture Room panels, which are swung open at set hours — 2pm for the Rake's Progress on the north wall, and 11am, 3pm and 4pm for the south recess.** No café, no seating, no air conditioning.
@@ -371,6 +376,7 @@ Price: Free
 Opening times: Daily, 7am to 8pm
 Takes: 30 seconds to walk through
 Where: King's Cross station to King's Boulevard
+Button: Visit the website | https://kingscross.co.uk/kings-cross-tunnel
 ```
 
 The pedestrian subway running from King's Cross and St Pancras under the road to King's Boulevard, Granary Square and Coal Drops Yard. It is 90 metres long and gently curved, and one whole wall is a light installation — 190 individually controllable vertical pixels behind 12mm toughened glass, designed by Allies and Morrison with Speirs Major and The Light Lab. The colour shifts as you walk through it. It closes too early to be a route home from a late train.

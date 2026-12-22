@@ -250,6 +250,7 @@ Closed: Sunday
 Guests: Two in the day, plus two at evening events
 Without joining: Tours, a café and a rooftop restaurant
 Where: 6 Langley Street, Covent Garden, WC2H 9JA
+Button: Visit the website | https://www.theconduit.com/
 ```
 
 A club for people working on social and environmental change, with talks, events, bars and workspace. Cheaper out-of-town rates exist for those living outside the M25. Applicants usually hear within 14 days. There is no strict dress code, but shoes must be worn.

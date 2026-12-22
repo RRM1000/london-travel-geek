@@ -329,6 +329,7 @@ Don't miss: The Tarkhan Dress, around 5,000 years old
 Price: Free
 Opening times: Limited, tied to the university term
 Where: Malet Place, inside UCL
+Button: Visit the website | https://www.ucl.ac.uk/culture/petrie-museum
 ```
 
 ![A narrow corridor lined with glass cases of ancient Egyptian pottery, bowls and tools at the Petrie Museum](../../assets/articles/best-museums-london/petrie-museum-display-cases.jpg)

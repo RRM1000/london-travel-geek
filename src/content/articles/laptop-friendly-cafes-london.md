@@ -157,6 +157,7 @@ Seating: The front window
 Opening times: Mon–Fri 7.30am to 4.30pm, Sat 8am to 5pm, Sun 9am to 5pm
 Good to know: The back room closes for barista courses
 Where: 23-25 Leather Lane, EC1N 7TE
+Button: Visit the website | https://www.prufrockcoffee.com/
 ```
 
 ![The white shopfront of Prufrock Coffee on Leather Lane, with tables on the pavement](../../assets/articles/laptop-friendly-cafes-london/prufrock-coffee.jpg)
@@ -174,6 +175,7 @@ Seating: The basement dining room
 Opening times: Mon–Fri 7.30am to 4pm, weekends from 8.30am
 Best time: Weekdays
 Where: 11 Leonard Street, EC2A 4AQ
+Button: Book a table | https://www.ozonecoffee.co.uk/pages/bookings
 ```
 
 ![The open kitchen, coffee bar and wooden seating inside Ozone Coffee Roasters in Shoreditch](../../assets/articles/laptop-friendly-cafes-london/ozone-coffee-roasters.jpg)

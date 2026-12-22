@@ -85,6 +85,7 @@ Opening times: Daily 10:00 to 18:00, Fridays to 21:00
 Closed: 24 to 26 December and 1 January
 Best time: Friday evening
 Where: Trafalgar Square
+Button: Visit the website | https://www.nationalgallery.org.uk/
 ```
 
 **Trafalgar Square's gallery has the Van Gogh *Sunflowers* and Turner's *The Fighting Temeraire* in free rooms.** Friday evening is the quietest time for the famous paintings. Room 1 has a free display, *Yinka Shonibare and Thomas Gainsborough: A Conversation*, to 7 February 2027. Wheeled luggage is not allowed and the cloakroom charges £3 an item. See the [National Gallery guide](/articles/national-gallery-guide/).
@@ -114,6 +115,7 @@ Opening times: Daily 10:00 to 17:50, last entry 17:30
 Closed: 24 to 26 December
 Where: South Kensington
 Booking: free | A ticket lets you skip the queue
+Button: Visit the website | https://www.nhm.ac.uk/
 ```
 
 **Galleries free, queue not.** At weekends and in school holidays you may wait to get in without a ticket, which you book online. The [Natural History Museum guide](/articles/natural-history-museum-guide/) says which galleries to start with.
@@ -128,6 +130,7 @@ Opening times: Daily 10:00 to 18:00
 Closed: 24 to 26 December
 Where: South Kensington
 Booking: free | Book the timed ticket first
+Button: Visit the website | https://www.sciencemuseum.org.uk/
 ```
 
 **General admission covers every gallery except the paid ones.** The [Science Museum guide](/articles/science-museum-guide/) covers what to pay for and what to skip.
@@ -155,6 +158,7 @@ Don't miss: The Turbine Hall
 Price: Free; special exhibitions are paid
 Opening times: Sun–Thu 10:00 to 18:00, Fri–Sat to 21:00
 Where: Bankside
+Button: Visit the website | https://www.tate.org.uk/visit/tate-modern
 ```
 
 **The permanent collection is free, like the Turbine Hall.** The free tenth-floor viewing level is covered under [views](#free-views). The [Tate Modern guide](/articles/tate-modern-guide/) has the rest.
@@ -170,6 +174,7 @@ Opening times: Daily 10:00 to 18:00
 Closed: 24 to 26 December
 Where: Manton Entrance on Atterbury Street
 Booking: nobookings
+Button: Visit the website | https://www.tate.org.uk/visit/tate-britain
 ```
 
 **Five hundred years of British art.** Millais's *Ophelia* and Sargent's *Carnation, Lily, Lily, Rose* are in the free rooms, and Zineb Sedira's commission fills the Duveen Galleries free to 17 January 2027. The Millbank entrance is closed until 2027. See the [Tate Britain guide](/articles/tate-britain-guide/).
@@ -239,6 +244,7 @@ Closed: Bank holidays, high wind, ice and storms
 Good to know: Outdoors, with 360-degree views
 Where: 15th floor, 120 Fenchurch Street
 Booking: walk-in
+Button: Visit the website | https://fen-court.com/
 ```
 
 **A rooftop garden with no booking or queue system.**
@@ -252,6 +258,7 @@ Price: Free
 Takes: One-hour slots
 Where: Level 35, 20 Fenchurch Street
 Booking: ticket | Released every Monday, three weeks ahead
+Button: Visit the website | https://skygarden.london/
 ```
 
 **Planted terraces under a glass roof, with [the Shard](/articles/the-shard-guide/) opposite.** You must arrive within 15 minutes of yours. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules and the walk-in restaurant route.
@@ -265,6 +272,7 @@ Price: Free
 Opening times: Sun–Thu to 17:00, Fri–Sat to 21:00
 Where: Blavatnik Building
 Booking: walk-in
+Button: Visit the website | https://www.tate.org.uk/visit/tate-modern
 ```
 
 **A cafe bar rather than a viewing platform, looking north to St Paul's.** The lift is in the Blavatnik Building, and the south side is closed.

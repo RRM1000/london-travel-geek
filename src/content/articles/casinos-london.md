@@ -315,6 +315,7 @@ Opening times: 12pm–6am, live gaming from 1pm
 Entry: Signed in at reception
 Good for: Blackjack, roulette and baccarat in Mayfair
 Where: 30 Berkeley Street, W1J 8EH · 3 min from Green Park
+Button: Visit the website | https://www.gentingcasinos.co.uk/the-palm-beach/
 ```
 
 **A Mayfair casino for over fifty years**, behind an unassuming Berkeley Street frontage. Blackjack, roulette, baccarat, three-card poker, slots and electronic gaming fill the main floor, with private gaming rooms behind it.

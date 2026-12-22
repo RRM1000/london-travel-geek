@@ -85,6 +85,7 @@ Price: ££££, or a two-course £39 set menu
 Opening times: From 12pm daily, to 12.30am Mon–Sat, midnight Sun
 Where: Mount Street · 7 min from Green Park
 Booking: ahead | Weeks ahead
+Button: Visit the website | https://bacchanalia.co.uk/
 ```
 
 ![The long dining room at Bacchanalia, red velvet banquettes and tables beneath a hand-painted ceiling of classical figures, with white marble sculptures set into the grotto-style walls](../../assets/articles/most-instagrammable-restaurants-london/bacchanalia-room.jpg)
@@ -104,6 +105,7 @@ What to order: Afternoon tea in the Gallery
 Price: ££££
 Where: 9 Conduit Street, W1S 2XG · 6 min from Oxford Circus
 Booking: ahead | Weeks ahead; months for the Lecture Room
+Button: Visit the website | https://sketch.london/
 ```
 
 ![The bar at Sketch, a woodland mural lit in shafts of light, with bottles on floating wooden shelves under a dark red panelled ceiling](../../assets/articles/most-instagrammable-restaurants-london/sketch-bar.jpg)
@@ -137,6 +139,7 @@ What to order: Gran Carbonara to share, or the lemon pie
 Price: ££
 Where: 40–41 Rathbone Place, W1T 1HX · 3 min from Tottenham Court Road
 Booking: ahead | Weeks ahead, with some tables for walk-ins
+Button: Book a table | https://www.sevenrooms.com/explore/circolopopolare/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf
 ```
 
 ![The dining room at Circolo Popolare, its walls stacked with bottles under a canopy of greenery, wisteria and fairy lights](../../assets/articles/most-instagrammable-restaurants-london/circolo-popolare-room.jpg)
@@ -164,6 +167,7 @@ What to order: Gran Carbonara, or 35-day aged beef sirloin
 Price: ££
 Where: 15 Henrietta Street, WC2E 8QG · 5 min from Embankment
 Booking: ahead | Weeks ahead; ask for the main room
+Button: Book a table | https://www.sevenrooms.com/explore/avemariolondon/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf
 ```
 
 ![The main hall at Ave Mario, black-and-white striped walls and arches under globe chandeliers, with red velvet booths and walls of bottles behind](../../assets/articles/most-instagrammable-restaurants-london/ave-mario-room.jpg)
@@ -186,6 +190,7 @@ Price: ££££
 Opening times: From 8am Mon–Fri, 9am weekends; latest Fri–Sat, midnight
 Where: 400 Oxford Street, W1A 1AB · 3 min from Bond Street
 Booking: ahead | A few days' notice is usually enough
+Button: Visit the website | https://brasserie-of-light.co.uk/
 ```
 
 ![Damien Hirst's crystal-covered Pegasus sculpture suspended above the dining room at Brasserie of Light, blue booths and yellow chairs below](../../assets/articles/most-instagrammable-restaurants-london/brasserie-of-light-pegasus.jpg)
@@ -208,6 +213,7 @@ Price: £££
 Opening times: From 12pm Mon–Fri, 11am weekends; to 11.30pm
 Where: 16–22 Great Russell Street, WC1B 3NN · 2 min from Tottenham Court Road
 Booking: ahead | A few days' notice is usually enough
+Button: Book a table | https://www.sevenrooms.com/reservations/dallowayterrace/web?venues=dallowayterrace,thecoralroom
 ```
 
 A botanical terrace at The Bloomsbury Hotel whose installation **changes with the season**, from wisteria in spring to dried autumn foliage. Check what is up before travelling for a specific photograph; in December 2026 it is dressed for Christmas.
@@ -230,6 +236,7 @@ What to order: Truffle mafaldine for two, or the lemon pie
 Price: ££
 Where: 54–56 Great Eastern Street, EC2A 3QR · 8 min from Old Street
 Booking: ahead | Weeks ahead, with some tables for walk-ins
+Button: Book a table | https://www.sevenrooms.com/explore/gloria/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf
 ```
 
 ![The ground-floor room at Gloria, a white-blossom tree spreading over striped banquettes and cane chairs, with hand-painted plates lining the walls](../../assets/articles/most-instagrammable-restaurants-london/gloria-room.jpg)
@@ -249,6 +256,7 @@ What to order: Truffle mafaldine, or crab tagliarini
 Price: £££
 Where: 94 Kensington High Street · 1 min from High Street Kensington
 Booking: ahead | Weeks ahead, with some tables for walk-ins
+Button: Book a table | https://www.sevenrooms.com/explore/jacuzzi/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf
 ```
 
 A four-floor Italian palazzo on Kensington High Street, filled with Roman statues, Murano glass and greenery.
@@ -271,6 +279,7 @@ Price: ££££
 Opening times: Lunch Tue–Sun from 12pm, dinner Mon–Sat from 5.30pm
 Where: 24 Clerkenwell Green, EC1R 0NA · 3 min from Farringdon
 Booking: ahead | Months ahead
+Button: Book a table | https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing
 ```
 
 **A restored eighteenth-century courthouse**, on the top floor of the old Clerkenwell Sessions House, with peeling plaster left deliberately unrestored and battered armchairs scattered through it.
@@ -369,6 +378,7 @@ Opening times: Tue–Fri 12pm to 3.15pm and 5pm to 10pm, Sat to 10pm, Sun to 9pm
 Closed: Monday
 Where: Flat Iron Square · 5 min from Borough
 Booking: ahead | A few days' notice is enough
+Button: Book a table | https://www.sevenrooms.com/explore/bardourolondonbridge/reservations/create/search
 ```
 
 ![The counter at Bar Douro, faced in blue-and-white azulejo tiles with leather bar stools, under a slatted ceiling with a tiled panel on the back wall](../../assets/articles/most-instagrammable-restaurants-london/bar-douro-counter.jpg)
@@ -403,6 +413,7 @@ Price: ££££
 Opening times: Lunch Tue–Fri 12pm to 2.30pm, dinner Tue–Sat 5.30pm to 9.30pm
 Where: Somerset House, Lancaster Place, WC2R 1LA · 4 min from Temple
 Booking: ahead | Weeks ahead
+Button: Book a table | https://springrestaurant.co.uk/reserve/reservations-2/
 ```
 
 Skye Gyngell's dining room in the New Wing of Somerset House, with white columns and clusters of white globe lights.

@@ -269,6 +269,7 @@ Best for: A Christmas market under cover
 Opening times: Mon–Wed and Fri 10am–8pm, Thu 8am–6pm, Sat 10am–6pm, Sun to 5pm
 Getting there: 5 min from Liverpool Street
 Booking: free
+Button: Visit the website | https://oldspitalfieldsmarket.com/
 ```
 
 **A covered market in Spitalfields with a Christmas market inside it, lit at a [free switch-on party](https://oldspitalfieldsmarket.com/events/christmas-2026-light-switch-on) on Wednesday 11 November 2026.** The lights are up and the Christmas Market and shops are open.
@@ -357,6 +358,7 @@ Opening times: Daily, 10am–5.30pm
 Closed: Christmas Day
 Getting there: 3 min from Cutty Sark DLR
 Booking: free
+Button: Visit the website | https://www.greenwichmarket.london/
 ```
 
 **A covered market of designer-makers, antiques dealers and food stalls**, which dresses up for Christmas without turning into a Christmas market.

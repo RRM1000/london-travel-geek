@@ -81,6 +81,7 @@ Don't miss: Tea on the ground floor, hampers from £40
 Good for: Diamond Jubilee Tea Salon, fourth floor
 Closed: 25 and 26 December
 Where: Piccadilly
+Button: Visit the website | https://www.fortnumandmason.com/
 ```
 
 Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the food hall below it, the hampers on the third floor and the **Diamond Jubilee Tea Salon** on the fourth. It opens 9am to 10pm Monday to Saturday from 14 to 23 December 2026. **[Our Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)** has the tea menus and the Christmas hours.

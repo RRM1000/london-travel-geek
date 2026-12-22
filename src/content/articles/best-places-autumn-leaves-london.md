@@ -109,6 +109,7 @@ Best time: A weekday morning in September or October
 Opening times: 5am to midnight
 Nearest station: St James's Park, 2 min away
 Booking: free
+Button: Visit the website | https://www.royalparks.org.uk/parks/st-jamess-park
 ```
 
 The Evening Standard's own favourite spot: "the Blue Bridge that crosses the lake in St James's Park. The trees reach down to the water, providing a perfect reflection on a still day." Londonist adds that the view from the lake bridge looking east towards Horse Guards "turns technicolour around September/October, with the London Eye and cream coloured government buildings peeking over the tops of clouds of fire-coloured leaves." The bridge is crowded on a clear weekend.
@@ -126,6 +127,7 @@ Don't miss: Sweet chestnut avenues, and Blackheath Avenue
 Opening times: Pedestrian gates from 6am
 Nearest station: Greenwich or Blackheath, DLR and National Rail
 Booking: free
+Button: Visit the website | https://www.royalparks.org.uk/parks/greenwich-park
 ```
 
 Enclosed in 1433. Time Out points to avenues of Spanish sweet chestnuts, which drop edible nuts in autumn, and to the Queen Elizabeth Oak, which the Royal Parks dates to 750 years ago; some of the park's veteran trees are more than 400 years old. News Shopper's local reporting adds specifics: "rows of Japanese Maple and Sweet Chestnut trees that turn red and orange in autumn, along with its London skyline views and historic buildings like the Observatory and Pavilion Café." Londonist's own pick is Blackheath Avenue, which gets the same "golden tunnel" treatment as Regent's Park's Broad Walk.
@@ -179,6 +181,7 @@ Good for: The start of a loop through four Royal Parks
 Opening times: 5am to midnight
 Nearest station: Green Park
 Booking: free
+Button: Visit the website | https://www.royalparks.org.uk/parks/green-park
 ```
 
 Named independently by a YouTube walking channel, a travel blogger and Metro's London walking guide, which uses it as the start of a loop through four Royal Parks, on to St James's Park, Buckingham Palace, Hyde Park and Kensington Gardens. It is smaller and plainer than its neighbours, without a lake or a formal garden: a tree-lined cut-through between Piccadilly and the Palace rather than a destination.
@@ -196,6 +199,7 @@ Don't miss: The meadows and oak-lined trails
 Opening times: All year
 Nearest station: Hampstead Heath Overground, or Hampstead on the Northern line
 Booking: free
+Button: Visit the website | https://hampsteadheath.net/
 ```
 
 Time Out describes the Heath's "meadows and magical woodland areas, all tinged in ambers, golds and deep, majestic reds," and Condé Nast Traveller calls it the corner of the city that "takes on its best colours in autumn," with its three swimming ponds offering a cold-water dip before winter. Metro's Hampstead Circular walk takes in "a mix of oak-lined trails and open meadows," starting from Hampstead village and passing the Holly Bush pub before reaching the Heath. A full route through it, taking in Kenwood House and Parliament Hill, is in our [Hampstead Heath to Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/).
@@ -263,6 +267,7 @@ Best time: A weekday morning
 Opening times: Pedestrian gates from 7am, to 4pm in winter
 Nearest station: West Brompton or Earl's Court
 Booking: free
+Button: Visit the website | https://www.royalparks.org.uk/parks/brompton-cemetery
 ```
 
 One of London's "Magnificent Seven" Victorian cemeteries. Londonist describes "autumn leaves settle on the ground among imposing tombs and in front of the iconic domed chapel".

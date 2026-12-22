@@ -67,6 +67,7 @@ All four are free. The Royal Parks plant single-flowering cherries because they 
 Don't miss: Pink avenues beside the Rose Garden
 Later on: Bluebells, tulips and azaleas in April and May
 Where: SE10 · Greenwich DLR, Cutty Sark or Greenwich
+Button: Visit the website | https://www.royalparks.org.uk/parks/greenwich-park
 ```
 
 **Head to Ranger's House, beside the Rose Garden, and the avenues in the park's south-western corner**, where the paths are lined with pink blossom. The Royal Parks planted 130 new trees in 2025 along the hillside from the Prime Meridian Walk and the Grand Ascent up to One Tree Hill, to make a valley of blossom, so the display should grow. The azaleas are in the Flower Garden, and the climb to the viewpoint is free. See the [Greenwich guide](/articles/greenwich-area-guide/) for the rest of the day.
@@ -83,6 +84,7 @@ Where: SE10 · Greenwich DLR, Cutty Sark or Greenwich
 Don't miss: Blossom against the lake, from the Blue Bridge
 Also in flower: Daffodils, primroses and tulips
 Where: Westminster, SW1A · St James's Park or Green Park
+Button: Visit the website | https://www.royalparks.org.uk/parks/st-jamess-park
 ```
 
 **The cherry trees frame Buckingham Palace and the Queen Victoria Memorial, and the Blue Bridge puts the blossom against the lake.** It is the oldest of the Royal Parks and the most central place here, so it works as a stop between the [Changing of the Guard](/articles/buckingham-palace-changing-of-the-guard-guide/) and the rest of [Westminster](/articles/westminster-walk/).
@@ -95,6 +97,7 @@ Where: Westminster, SW1A · St James's Park or Green Park
 Don't miss: Blossom framing the Albert Memorial
 Later on: Cow parsley in April and May
 Where: W2 · Lancaster Gate or High Street Kensington
+Button: Visit the website | https://www.royalparks.org.uk/visit/parks/kensington-gardens
 ```
 
 **Look around Lancaster Gate and the Albert Memorial, where the blossom makes a frame for the memorial.** The park is wide avenues and open lawns, quieter than neighbouring Hyde Park. See the [Kensington guide](/articles/kensington-area-guide/).
@@ -133,6 +136,7 @@ Best time: Late April and early May, in the morning
 Opening times: All year, with a few early closes in April and May
 Where: Richmond Park, TW10
 Getting there: Bus to Warren Road, then 15 minutes on foot
+Button: Visit the website | https://www.royalparks.org.uk/visit/parks/richmond-park/isabella-plantation
 ```
 
 **A 40-acre woodland garden in a Victorian plantation, first opened to the public in 1953.** It holds the National Plant Collection of Wilson 50 Kurume Azaleas, brought from Japan in the 1920s, plus large collections of rhododendron, magnolia and camellia. Bluebells and wood anemones flower on the woodland floor. It has five pedestrian gates, including Broomfield Hill Gate and Peg's Pond Gate; the Warren Road bus stop is for the Ladderstile Gate into the park. See the [Richmond Park guide](/articles/richmond-park-deer/) and the [Richmond guide](/articles/richmond-area-guide/).

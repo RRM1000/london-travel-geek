@@ -69,6 +69,7 @@ Closed: 24 to 26 December
 Pushchairs: Buggy parking by the main entrance
 Where: Bethnal Green
 Booking: nobookings
+Button: Visit the website | https://www.vam.ac.uk/young
 ```
 
 The V&A's museum for children, reopened in 2023 on the old Museum of Childhood site, and Art Fund Museum of the Year in 2024. Three galleries (Imagine, Play and Design) run from a sensory area for babies through dressing-up, building and a small stage, to design benches aimed at teenagers, and nearly all of it is meant to be handled. The galleries start closing from 17.00. The buggy parking is in the Welcome Area, and there are 24 free lockers on the lower ground floor. Children must be supervised throughout.
@@ -144,6 +145,7 @@ Price: £17.50, ages 2 to 15 £13.95, family £53.95
 Opening times: 10am to 5.30pm, 4.30pm from late September
 Takes: An afternoon
 Where: Battersea Park
+Button: Visit the website | https://www.batterseaparkzoo.co.uk/
 ```
 
 A small zoo built around young children, with monkeys, a barnyard of sheep and goats to get close to, and two adventure playgrounds. **Under-2s go free, and the family ticket is for two adults and two children or one adult and three children**, about £9 less than buying the same tickets separately. Last entry is at 5pm until the hours shorten. Under-16s must be with an adult.
@@ -159,6 +161,7 @@ Opening times: 10am to 5pm, 7pm Saturday, 6pm Sunday
 Takes: One to one and a half hours
 Where: County Hall, South Bank · Waterloo
 Booking: ahead | Timed slots; queues build from mid-morning
+Button: Visit the website | https://www.visitsealife.com/london
 ```
 
 In the basement of County Hall beside the London Eye: fourteen zones over three floors, a walk-through tunnel with sharks and rays passing overhead, and a gentoo penguin colony. Walking up on the day costs meaningfully more. Under-16s must be with someone over 18. **There is no cloakroom for bags**; pushchairs can go round, with lifts throughout, and a free buggy bay opens at weekends and on peak dates such as 16 to 31 December. The hours are for late 2026, with last entry an hour before closing. Our [SEA LIFE London guide](/articles/sea-life-london-aquarium-guide/) goes through the zones, the combos and why winter penguin-spotting is a morning job.
@@ -236,6 +239,7 @@ Price: Free entry, pay per ride
 Opening times: Daily from 10am to 9pm most days, 10pm Saturday
 Good to know: 105cm minimum on the two big rides
 Where: Castlehaven Road · Camden Town
+Button: Visit the website | https://babylonpark.com/london/
 ```
 
 An indoor amusement park a minute from Camden Lock, on three levels: reception at street level, a restaurant and toddler soft play on the mezzanine, and the rides down in the basement: **a rollercoaster, a drop tower, bumper cars, a carousel, VR and a wall of arcade machines**. **There is no minimum age, but the height rule covers the rollercoaster and the drop tower**, which rules out most three-year-olds and some fours. You either buy a wristband for unlimited rides or load Babylon coins and pay per go; for an hour with one child, the coins work out cheaper. Prams are allowed, with a buggy park inside.
@@ -272,6 +276,7 @@ Ages: 6 and 1.2 metres, or 10 and 1.4 metres
 Takes: 60 to 90 minutes, or one to three hours
 Where: Battersea Park
 Booking: ahead | Timed sessions; holiday weekends go early
+Button: Visit the website | https://goape.co.uk/
 ```
 
 High ropes strung through the plane trees in Battersea Park. **Treetop Adventure Plus is the shorter course, and the full Treetop Challenge the longer one.** Both cap participants at 130kg. There is also an indoor escape room, Codebreakers, from £24.95 and age 8 up. Heights are checked at the gate and there are no exceptions, so measure your child before paying.
@@ -379,6 +384,7 @@ Price: From £29 online, ages 2 to 15 £26, under-2s free
 Takes: Thirty minutes
 Where: Waterloo
 Booking: ahead | £39 and £35 if you walk up
+Button: Visit the website | https://www.londoneye.com/
 ```
 
 One slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booking ahead saves a family of four around £38.**
@@ -405,6 +411,7 @@ Price: From £27 online, ages 2 to 15 £24, under-2s free
 Pushchairs: Left in the free cloakroom
 Where: Baker Street
 Booking: ahead | £39 and £35 if you walk up
+Button: Visit the website | https://www.madametussauds.com/london/en/plan-your-visit/which-entrance/
 ```
 
 The draw is photographs beside waxworks, plus a short dark ride at the end. Closing times move around a great deal, so look them up instead of assuming a late slot exists. Our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) has the zones, the combos and the age advice for the Chamber of Horrors.

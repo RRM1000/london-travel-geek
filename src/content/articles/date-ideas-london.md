@@ -76,6 +76,7 @@ Best time: Before six, when the cellar fills
 Seating: Candlelit cellar, and a heated terrace
 Where: 47 Villiers Street, WC2N 6NE · Charing Cross or Embankment
 Booking: nobookings
+Button: Visit the website | https://www.gordonswinebar.com/
 ```
 
 ![The vaulted candlelit cellar at Gordon's Wine Bar, blackened rough stone ceiling low overhead, candles stuck in bottles on wooden tables with people drinking](../../assets/articles/best-wine-bars-london/gordons-wine-bar.jpg)
@@ -139,6 +140,7 @@ Good for: Grazing from stall to stall
 Price: Pay as you go
 Closed: Monday
 Where: Next to London Bridge station
+Button: Visit the website | https://boroughmarket.org.uk/
 ```
 
 First on Time Out's 2026 list of date spots: moving between stalls keeps a first date moving. Our [markets guide](/articles/best-london-markets/) has every market's trading days.
@@ -152,6 +154,7 @@ Don't miss: More than 60 shops, cafés and galleries
 Opening times: Sundays, 8am to about 3pm
 Best time: Early
 Where: Columbia Road, E2
+Button: Visit the website | https://columbiaroad.info/
 ```
 
 A flower market on Sunday mornings and an ordinary street the rest of the week, with shops, cafés and galleries along it.
@@ -213,6 +216,7 @@ Price: £££
 Opening times: Lunch from noon daily, dinner from 6pm Mon–Sat
 Where: 109 Bermondsey Street, SE1 3XB
 Booking: easy | Walk in, or ring 020 7407 2140
+Button: Visit the website | https://www.cassecroute.co.uk/
 ```
 
 A small French bistro with red-and-white checked tablecloths and a blackboard menu that changes every day. Time Out lists it, and the Infatuation names it on both its romantic and date-night lists. **There is no online booking**, and it is closed on Sunday evenings.
@@ -274,6 +278,7 @@ Price: Free
 Opening times: Weekdays 10am to 6pm, weekends 11am to 9pm
 Where: Level 35, 20 Fenchurch Street, EC3M 8AF
 Booking: ticket | Released every Monday, three weeks ahead
+Button: Visit the website | https://skygarden.london/
 ```
 
 ![Low winter sun shining through the curved glass wall of the Sky Garden, with visitors in silhouette at the tables](../../assets/articles/sky-garden-guide/sky-garden-golden-hour.jpg)
@@ -304,6 +309,7 @@ Good for: A date arranged on the day
 Closed: In high wind and ice
 Where: 120 Fenchurch Street
 Booking: walk-in
+Button: Visit the website | https://fen-court.com/
 ```
 
 An open-air roof garden fifteen storeys up that needs no ticket at all.
@@ -318,6 +324,7 @@ Closed: Sunday, until 1 March 2027
 Good to know: 21 and over after 4pm
 Where: Seventh floor, Leonardo Royal, Carter Lane
 Booking: easy | Walk-ins avoid the minimum spend
+Button: Visit the website | https://sabinelondon.co.uk/
 ```
 
 A rooftop bar facing the dome of St Paul's under retractable heated roofs, so it stays open in winter. The minimum spend buys two hours.
@@ -455,6 +462,7 @@ Seating: Armchairs, sofas for two and double beds
 Price: Armchairs from £15, beds £30 to £40, sofas £40 to £50
 Where: 191 Portobello Road, W11 2ED
 Booking: ahead | Sells out days ahead
+Button: Visit the website | https://electriccinema.co.uk/
 ```
 
 Opened in 1911, with **98 leather armchairs**, sofas across the back row and **double beds in the front row**, a lamp on each table and a full bar. Armchairs are £25 on Friday evenings and at weekends, £20 on weekday evenings and £15 before 5pm on weekdays; the beds and sofas are sold for two. **Electric White City**, at BBC Television Centre, has the same seats and is easier to get into. Our [cinemas guide](/articles/best-cinemas-london/) has the rest.
