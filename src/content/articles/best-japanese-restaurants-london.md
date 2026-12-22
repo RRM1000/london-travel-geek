@@ -67,7 +67,7 @@ Japanese food in London splits by **format**, not by price. A seven-seat sushi c
 
 ## The omakase counters
 
-Omakase means the chef chooses: you sit at the counter and courses arrive in sequence. These five are the counters a first visit usually picks from. The rest, from £24 sets in Angel to the handroll bars and Soho's conveyor belt, are in [The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/).
+Omakase means the chef chooses: you sit at the counter and courses arrive in sequence. These are the counters a first visit usually picks from. The rest, from £24 sets in Angel to the handroll bars and Soho's conveyor belt, are in [The Best Sushi Restaurants in London](/articles/best-sushi-restaurants-london/).
 
 ### Sushi Tetsu, Clerkenwell
 
@@ -203,7 +203,7 @@ The A5 wagyu sirloin comes on a hot stone or a plate; A5 Kobe sirloin is from £
 
 ```venue-card
 What to order: Tar-tar chips, £7 to £7.50 a piece
-Price: £120 and over a head
+Price: Tuna nigiri £9 to £15 a piece, black cod £40
 Set lunch: Three courses, £35
 Opening times: Lunch Wed–Sun, dinner daily
 Payment: Card only
