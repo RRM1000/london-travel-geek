@@ -51,7 +51,7 @@ const breadcrumbs = [
   <section class="tag-archive container">
     <Breadcrumbs items={breadcrumbs} />
     <SectionHeading
-      eyebrow="Guide tag"
+      level={1}
       title={tagLabel}
       description={`Practical London guides tagged ${tagLabel}.`}
     />
@@ -65,7 +65,6 @@ const breadcrumbs = [
           href={`/articles/${article.id}/`}
           image={article.data.heroImage}
           imageAlt={article.data.heroImageAlt}
-          tags={article.data.tags}
         />
       ))}
     </div>

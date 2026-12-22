@@ -25,6 +25,9 @@ const whatsOnLinks = [
 import ArticleCard from "../components/ArticleCard.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import PlannerBox from "../components/PlannerBox.astro";
+import NewsletterSignup from "../components/NewsletterSignup.astro";
+import { articleScore } from "../lib/pageAnalytics";
+import seasonalPages from "../../data/seasonal-pages.json";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { activeSite } from "../sites";
 import { categoryHref } from "../lib/taxonomy";
@@ -96,6 +99,14 @@ const FEATURED: Record<string, string[]> = {
   ],
 };
 
+const CATEGORY_NOUN: Record<string, string> = { "London areas": "area", "Stay": "hotel" };
+const CATEGORY_LINE: Record<string, string> = {
+  "Things to do": "Museums, views, markets and walks, with prices and what to book.",
+  "Food and drink": "Ranked by how many critics, awards and reviewers name each place.",
+  "London areas": "What to see, where to eat and where to stay, one neighbourhood at a time.",
+  "Stay": "Hotels, apartments and day rooms, compared by area and price.",
+};
+
 const featuredCategories = Object.entries(FEATURED)
   .map(([label, slugs]) => {
     const inCategory = articles.filter((a) => a.data.category === label);
@@ -119,6 +130,22 @@ const featuredIds = new Set(
   featuredCategories.flatMap((c) => c.items.map((a) => a.id)),
 );
 const latestArticles = articles.filter((a) => !featuredIds.has(a.id));
+// The most-read guides of the last 28 days, by the part of the title before the colon. Under the
+// hero, so a visitor sees what other readers came for.
+const shortTitle = (t: string) => t.split(/[:(,]| [-–] /)[0].replace(/^(The|A) /, "").replace(/ 20\d\d$/, "").trim();
+const todayMMDD = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" }).slice(5);
+// A page whose season has passed (Black Friday in December) keeps its views for weeks; leave it out.
+const outOfSeason = (slug: string) => {
+  const rule = seasonalPages.rules.find((r) => new RegExp(r.match).test(slug));
+  const windows = rule && "windows" in rule ? (rule.windows as string[][]) : [];
+  return windows.length > 0 && !windows.some(([from, to]) => (from <= to ? todayMMDD >= from && todayMMDD <= to : todayMMDD >= from || todayMMDD <= to));
+};
+const popular = [...articles]
+  .filter((a) => !outOfSeason(a.id))
+  .sort((a, b) => articleScore(b.id) - articleScore(a.id))
+  .map((a) => ({ href: `/articles/${a.id}/`, label: shortTitle(a.data.title) }))
+  .filter((a) => a.label.length <= 34)
+  .slice(0, 6);
 const heroTitle =
   activeSite.id === "london"
     ? "A Geek's Guide to London."
@@ -156,13 +183,21 @@ const bookable = BOOKABLE.flatMap((b) => {
   return a?.data.heroImage ? [{ ...b, href: `/articles/${a.id}/`, image: a.data.heroImage }] : [];
 });
 
+const startHere = [
+  { href: "/articles/london-travel-guide/", image: londonHero, title: "London travel guide", text: "Everything to sort before you come, in the order you need it." },
+  { href: "/articles/oyster-card-guide-london/", image: oysterHero, title: "Which transport ticket do I need?", text: "Oyster against contactless, and how daily capping works." },
+  { href: "/articles/best-areas-to-visit-london/", image: areasHero, title: "Best areas to visit", text: "The neighbourhoods compared for a first visit." },
+  { href: "/tags/airport-transfers/", image: airportHero, title: "Airport transfers", text: "The fastest and cheapest routes from Heathrow, Gatwick and Stansted." },
+  { href: "/articles/london-itineraries-by-days-and-interests/", image: itineraryHero, title: "How many days do you need?", text: "How long the city takes and which plan to follow." },
+  { href: "/articles/travel-sim-esim-guide/", image: simHero, title: "Travel SIMs and eSIMs", text: "Which data plan to buy before you fly." },
+];
+
 const topicTiles = [
   { label: "Eat & Drink", href: "/topics/food-and-drink/", image: eatHero },
   { label: "Areas", href: "/topics/london-areas/", image: areasHero },
   { label: "Itineraries", href: "/topics/london-itineraries/", image: itineraryHero },
   { label: "Blue plaques map", href: "/plaques/", image: plaquesHero },
   { label: "Transport", href: "/topics/getting-around-london/", image: tubeHero },
-  // SIMs stay in Start here below; deals are the page people come back to.
   { label: "Deals", href: "/articles/london-deals/", image: dealsHero },
 ];
 
@@ -267,14 +302,14 @@ const heroSlides = [
     // Measured against the source frame: Elizabeth Tower's spire tip is at 7.8%
     // of the height, and the tower 82-92% across, so it survives a phone crop.
     position: "88% 8%",
-    eyebrow: activeSite.accentLabel,
     title: heroTitle,
     text: "We do the research so you can focus on having fun.",
     primary: { href: "/guides/", label: "Explore all guides" },
     secondary: { href: "/articles/london-itineraries-by-days-and-interests/", label: "Plan your trip" },
     caption: "The Houses of Parliament and Westminster Bridge from the Thames",
   },
-  ...HERO_GUIDES.filter((g) => !g.months || g.months.includes(buildMonth)).flatMap((g) => {
+  // Five guides after the site's own slide: few enough that the bar's segments can be clicked.
+  ...HERO_GUIDES.filter((g) => !g.months || g.months.includes(buildMonth)).slice(0, 5).flatMap((g) => {
     const a = articles.find((x) => x.id === g.slug);
     if (!a?.data.heroImage) return [];
     const credit = a.data.heroImageCredit
@@ -285,7 +320,6 @@ const heroSlides = [
       image: a.data.heroImage,
       alt: a.data.heroImageAlt ?? "",
       position: undefined as string | undefined,
-      eyebrow: a.data.category,
       title: g.title,
       text: g.text,
       primary: { href: g.href ?? `/articles/${a.id}/`, label: g.cta },
@@ -319,7 +353,6 @@ const heroSlides = [
       <div class="hero__stack">
         {heroSlides.map((slide, i) => (
           <div class:list={["hero__copy", { "is-active": i === 0 }]} data-hero-copy>
-            <p class="eyebrow eyebrow--on-dark">{slide.eyebrow}</p>
             {i === 0 ? <h1>{slide.title}</h1> : <p class="hero__title">{slide.title}</p>}
             <p class="hero__subtitle">{slide.text}</p>
             <div class="hero__actions">
@@ -354,6 +387,23 @@ const heroSlides = [
     </div>
   </section>
 
+  <!-- ================================== search and popular guides -->
+  <div class="container find">
+    <form class="find__form" role="search" action="/search" method="get">
+      <label class="find__label" for="home-search">What are you planning?</label>
+      <div class="find__row">
+        <input id="home-search" type="search" name="q" placeholder="Try afternoon tea, Camden or Heathrow" autocomplete="off" />
+        <button class="button" type="submit">Search</button>
+      </div>
+    </form>
+    <div class="find__popular">
+      <p>Popular this month</p>
+      <ul>
+        {popular.map((p) => <li><a href={p.href}>{p.label}</a></li>)}
+      </ul>
+    </div>
+  </div>
+
   <!-- ================================================== topic tiles -->
   <section class="topics" aria-label="Browse by topic">
     <div class="container">
@@ -361,13 +411,7 @@ const heroSlides = [
         {topicTiles.map((tile) => (
           <li>
             <a class="topic-tile" href={tile.href}>
-              <Image
-                src={tile.image}
-                alt=""
-                widths={[360, 540]}
-                sizes="(max-width: 48rem) 70vw, 15rem"
-                loading="lazy"
-              />
+              <Image src={tile.image} alt="" widths={[360, 540]} sizes="(max-width: 48rem) 45vw, 13rem" loading="lazy" />
               <span class="topic-tile__label">{tile.label}</span>
             </a>
           </li>
@@ -380,9 +424,10 @@ const heroSlides = [
   <section class="section home-links home-book" aria-label="Day trips and tours to book">
     <div class="container">
       <SectionHeading
-        eyebrow="Book ahead"
         title="Day trips and tours"
         description="What each one costs, what the price includes and which version to book."
+        href="/articles/day-trips-from-london/"
+        linkLabel="All day trips from London"
       />
       <ul class="home-links__list home-book__list">
         {bookable.map((b) => (
@@ -390,14 +435,13 @@ const heroSlides = [
             <a class="home-link" href={b.href}>
               <Image src={b.image} alt="" widths={[400, 640]} sizes="(max-width: 48rem) 75vw, 24rem" loading="lazy" />
               <span class="home-link__body">
-                <span class="home-link__title">{b.title}<span aria-hidden="true"> →</span></span>
+                <span class="home-link__title">{b.title}</span>
                 <span class="home-link__text">{b.text}</span>
               </span>
             </a>
           </li>
         ))}
       </ul>
-      <p class="section__more"><a href="/articles/day-trips-from-london/">All day trips from London<span aria-hidden="true"> →</span></a></p>
     </div>
   </section>
 
@@ -410,9 +454,10 @@ const heroSlides = [
   <section class="section home-links" aria-label="What's on in London">
     <div class="container">
       <SectionHeading
-        eyebrow="What's on"
-        title="On in London"
+        title="What's on in London"
         description="Gigs, plays and exhibitions this week, the dates worth planning a trip around, and what costs nothing."
+        href="/whats-on/"
+        linkLabel="Everything on, by date"
       />
       <ul class="home-links__list">
         {whatsOnLinks.map((link) => (
@@ -420,7 +465,7 @@ const heroSlides = [
             <a class="home-link" href={link.href}>
               <Image src={link.image} alt="" widths={[400, 640]} sizes="(max-width: 48rem) 100vw, 18rem" loading="lazy" />
               <span class="home-link__body">
-                <span class="home-link__title">{link.title}<span aria-hidden="true"> →</span></span>
+                <span class="home-link__title">{link.title}</span>
                 <span class="home-link__text">{link.text}</span>
               </span>
             </a>
@@ -435,28 +480,22 @@ const heroSlides = [
     <section class="section category-row" aria-label={category.label}>
       <div class="container">
         <SectionHeading
-          eyebrow="Browse by topic"
           title={category.label}
-          description={`${category.count} guides.`}
+          description={CATEGORY_LINE[category.label]}
+          href={categoryHref(category.label)}
+          linkLabel={`All ${category.count} ${CATEGORY_NOUN[category.label] ?? category.label.toLowerCase()} guides`}
         />
         <div class="grid grid--3">
           {category.items.map((article) => (
             <ArticleCard
-              label={article.data.category}
               title={article.data.title}
               description={article.data.description}
               href={`/articles/${article.id}/`}
               image={article.data.heroImage}
               imageAlt={article.data.heroImageAlt}
-              tags={article.data.tags}
             />
           ))}
         </div>
-        <p class="section__more">
-          <a href={categoryHref(category.label)}>
-            All {category.count} {category.label.toLowerCase()} guides<span aria-hidden="true"> →</span>
-          </a>
-        </p>
       </div>
     </section>
   ))}
@@ -466,9 +505,10 @@ const heroSlides = [
     <section class="section home-deals" aria-label="London deals ending soon">
       <div class="container">
         <SectionHeading
-          eyebrow="Deals"
           title="London deals ending soon"
-          description="Offers at named restaurants, bars and gyms, soonest to end first. Each one opens on the guide that lists it, with the full conditions."
+          description="Offers at named restaurants, bars and gyms, soonest to end first."
+          href="/articles/london-deals/"
+          linkLabel="All London deals"
         />
         <ul class="home-deals__list">
           {weekDeals.map((d) => (
@@ -479,12 +519,11 @@ const heroSlides = [
                   <strong class="home-deal__name">{d.name}</strong>
                   <span class="home-deal__offer">{d.text}</span>
                 </span>
-                <span class="home-deal__page">See it on {d.page}<span aria-hidden="true"> →</span></span>
+                <span class="home-deal__page">{d.page}</span>
               </a>
             </li>
           ))}
         </ul>
-        <p class="home-deals__more"><a href="/articles/london-deals/">All London deals<span aria-hidden="true"> →</span></a></p>
       </div>
       <script is:inline>
         // A deal whose end date has passed comes down without waiting for a rebuild (London time).
@@ -505,28 +544,22 @@ const heroSlides = [
     <section class="section category-row" aria-label={category.label}>
       <div class="container">
         <SectionHeading
-          eyebrow="Browse by topic"
           title={category.label}
-          description={`${category.count} guides.`}
+          description={CATEGORY_LINE[category.label]}
+          href={categoryHref(category.label)}
+          linkLabel={`All ${category.count} ${CATEGORY_NOUN[category.label] ?? category.label.toLowerCase()} guides`}
         />
         <div class="grid grid--3">
           {category.items.map((article) => (
             <ArticleCard
-              label={article.data.category}
               title={article.data.title}
               description={article.data.description}
               href={`/articles/${article.id}/`}
               image={article.data.heroImage}
               imageAlt={article.data.heroImageAlt}
-              tags={article.data.tags}
             />
           ))}
         </div>
-        <p class="section__more">
-          <a href={categoryHref(category.label)}>
-            All {category.count} {category.label.toLowerCase()} guides<span aria-hidden="true"> →</span>
-          </a>
-        </p>
       </div>
     </section>
   ))}
@@ -535,9 +568,9 @@ const heroSlides = [
   <section id="articles" class="section">
     <div class="container">
       <SectionHeading
-        eyebrow="Plan with confidence"
-        title="Latest London guides"
-        description="The three most recent guides. Everything else is browsable by topic above."
+        title="Latest guides"
+        href="/guides/"
+        linkLabel="All guides"
       />
       <div class="grid grid--3">
         {hasArticles ? (
@@ -549,16 +582,12 @@ const heroSlides = [
               href={`/articles/${article.id}/`}
               image={article.data.heroImage}
               imageAlt={article.data.heroImageAlt}
-              tags={article.data.tags}
             />
           ))
         ) : (
           Array.from({ length: 3 }).map(() => <ArticleCard empty />)
         )}
       </div>
-      <p class="section__more">
-        <a href="/guides/">Browse all guides<span aria-hidden="true"> →</span></a>
-      </p>
     </div>
   </section>
 
@@ -566,108 +595,34 @@ const heroSlides = [
   <section class="section start-here">
     <div class="container">
       <SectionHeading
-        eyebrow="Start here"
-        title="Essential London travel guides"
-        description="First time in London? Start with our most popular guides for transport, neighbourhoods, and itineraries."
+        title="First time in London?"
+        description="Fares, areas, airports and how many days you need."
       />
-      <p class="start-here__lead"><a href="/articles/london-travel-guide/">New to London? Start with the London travel guide &rarr;</a></p>
-      <div class="start-grid">
-        <a href="/articles/oyster-card-guide-london/" class="start-card start-card--feature">
-          <div class="start-card__image">
-            <Image
-              src={oysterHero}
-              alt="Yellow Oyster visitor card reader"
-              widths={[720, 1080]}
-              sizes="(max-width: 54rem) 100vw, 50vw"
-              loading="lazy"
-            />
-          </div>
-          <div class="start-card__body">
-            <p class="eyebrow">Fares &amp; tickets</p>
-            <h3>Which Transport Ticket Do I Need?</h3>
-            <p>Oyster cards vs contactless payment &amp; daily capping explained.</p>
-            <span class="start-card__link">Read guide &rarr;</span>
-          </div>
-        </a>
-        <a href="/articles/best-areas-to-visit-london/" class="start-card">
-          <div class="start-card__image">
-            <Image
-              src={areasHero}
-              alt="London skyline and Tower Bridge"
-              widths={[480, 720]}
-              sizes="(max-width: 54rem) 100vw, 25vw"
-              loading="lazy"
-            />
-          </div>
-          <div class="start-card__body">
-            <p class="eyebrow">Neighbourhoods</p>
-            <h3>Best Areas to Visit in London</h3>
-            <p>The top neighbourhoods compared for first-time visitors.</p>
-            <span class="start-card__link">Read guide &rarr;</span>
-          </div>
-        </a>
-        <a href="/tags/airport-transfers/" class="start-card">
-          <div class="start-card__image">
-            <Image
-              src={airportHero}
-              alt="Heathrow Airport terminal"
-              widths={[480, 720]}
-              sizes="(max-width: 54rem) 100vw, 25vw"
-              loading="lazy"
-            />
-          </div>
-          <div class="start-card__body">
-            <p class="eyebrow">Airports</p>
-            <h3>Airport Transfer Cheat Sheets</h3>
-            <p>The fastest and cheapest routes from Heathrow, Gatwick &amp; Stansted.</p>
-            <span class="start-card__link">Read guide &rarr;</span>
-          </div>
-        </a>
-        <a href="/articles/london-itineraries-by-days-and-interests/" class="start-card">
-          <div class="start-card__image">
-            <Image
-              src={itineraryHero}
-              alt="London sights and skyline"
-              widths={[480, 720]}
-              sizes="(max-width: 54rem) 100vw, 25vw"
-              loading="lazy"
-            />
-          </div>
-          <div class="start-card__body">
-            <p class="eyebrow">Itineraries</p>
-            <h3>How Many Days Do You Need in London?</h3>
-            <p>How long the city really takes, which plan to follow, and what to book before you fly.</p>
-            <span class="start-card__link">Read guide &rarr;</span>
-          </div>
-        </a>
-        <a href="/articles/travel-sim-esim-guide/" class="start-card">
-          <div class="start-card__image">
-            <Image
-              src={simHero}
-              alt="SIM cards in three sizes"
-              widths={[480, 720]}
-              sizes="(max-width: 54rem) 100vw, 25vw"
-              loading="lazy"
-            />
-          </div>
-          <div class="start-card__body">
-            <p class="eyebrow">Staying connected</p>
-            <h3>Travel SIM &amp; eSIM Guide</h3>
-            <p>Which data plan to buy before you fly, and what to avoid at the airport.</p>
-            <span class="start-card__link">Read guide &rarr;</span>
-          </div>
-        </a>
-      </div>
+      <ul class="start-list">
+        {startHere.map((g) => (
+          <li>
+            <a class="start-item" href={g.href}>
+              <Image src={g.image} alt="" widths={[160, 240]} sizes="6rem" loading="lazy" />
+              <span>
+                <span class="start-item__title">{g.title}</span>
+                <span class="start-item__text">{g.text}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
+
+  <!-- ==================================================== newsletter -->
+  <div class="container"><NewsletterSignup source="home" variant="page" /></div>
 
   <!-- =========================================================== GYG -->
   <section class="gyg-home section" aria-label="London activities">
     <div class="container">
       <SectionHeading
-        eyebrow="Curated experiences"
-        title="Top London Tours & Sights"
-        description="Book skip-the-line tickets and top-rated tours directly through our trusted travel partners."
+        title="Tours and tickets in London"
+        description="Live prices and dates from GetYourGuide."
       />
       <div
         data-gyg-widget="auto"
@@ -680,7 +635,6 @@ const heroSlides = [
   <section id="about" class="section about">
     <div class="container about__inner">
       <div class="about__header">
-        <p class="eyebrow eyebrow--on-dark">About London Travel Geek</p>
         <h2>Independent London guides, checked against the source.</h2>
       </div>
       <div class="about__content">
@@ -697,7 +651,6 @@ const heroSlides = [
     </div>
   </section>
 
-  <!-- ==================================================== categories -->
 </BaseLayout>
 
 <script>
@@ -755,49 +708,34 @@ const heroSlides = [
 </script>
 
 <style>
-  .home-links__list.home-book__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-
   /* On a phone each row swipes sideways instead of stacking, so the whole page can be seen. */
   @media (max-width: 48rem) {
     .home-links__list,
     .category-row .grid,
-    #articles .grid,
-    .start-grid {
+    #articles .grid {
       display: flex !important;
-      gap: 0.9rem;
-      padding-block-end: 0.6rem;
+      gap: 0.8rem;
+      margin-inline: -0.75rem;
+      padding-inline: 0.75rem;
       overflow-x: auto;
       scrollbar-width: none;
+      scroll-padding-inline: 0.75rem;
       scroll-snap-type: x proximity;
     }
     .home-links__list > *,
     .category-row .grid > :global(*),
-    #articles .grid > :global(*),
-    .start-grid > * {
+    #articles .grid > :global(*) {
       flex: 0 0 76%;
+      height: auto;
       scroll-snap-align: start;
     }
     .category-row :global(.article-card__description),
-    .category-row :global(.article-card__tags),
-    #articles :global(.article-card__description),
-    #articles :global(.article-card__tags) { display: none; }
+    #articles :global(.article-card__description) { display: none; }
   }
 
-  .start-here__lead { margin: 0 0 var(--space-5); font-weight: 600; }
-  .section__more {
-    margin-block-start: var(--space-4);
-  }
-
-  .section__more a {
-    font-weight: 650;
-    text-decoration: none;
-    color: var(--accent);
-  }
-
-  .section__more a:hover,
-  .section__more a:focus-visible {
-    text-decoration: underline;
-  }
+  /* Rows of cards sit closer together than full sections: one page, not a stack of posters. */
+  .section { padding-block: var(--space-6) 0; }
+  .topics + .section { padding-block-start: var(--space-6); }
 
   /* -------------------------------------------------------------- hero --- */
   /* A few guides in turn: each photo fades in and slowly zooms, its line and
@@ -849,18 +787,14 @@ const heroSlides = [
     inset: 0;
     z-index: 2;
     background:
-      linear-gradient(
-        180deg,
-        rgb(14 27 44 / 0.55) 0%,
-        rgb(14 27 44 / 0.35) 40%,
-        rgb(14 27 44 / 0.92) 100%
-      );
+      linear-gradient(90deg, rgb(14 27 44 / 0.78) 0%, rgb(14 27 44 / 0.5) 42%, rgb(14 27 44 / 0.05) 78%),
+      linear-gradient(0deg, rgb(14 27 44 / 0.55) 0%, transparent 38%);
   }
 
   .hero__content {
     position: relative;
     z-index: 3;
-    padding-block: clamp(4.5rem, 11vw, 9rem) var(--space-4);
+    padding-block: clamp(3.5rem, 8vw, 6.5rem) 4.25rem;
   }
 
   /* Every slide's text sits in the same grid cell, so the hero is as tall as
@@ -874,7 +808,7 @@ const heroSlides = [
     display: grid;
     gap: var(--space-3);
     align-content: start;
-    max-width: 46rem;
+    max-width: 38rem;
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.6s ease, visibility 0s linear 0.6s;
@@ -892,17 +826,16 @@ const heroSlides = [
     color: #ffffff;
     font-family: var(--display);
     font-variation-settings: "opsz" 72, "wght" 560;
-    font-size: clamp(2.4rem, 6vw, 4.6rem);
-    letter-spacing: -0.025em;
-    line-height: 1.02;
-    text-shadow: 0 2px 24px rgb(0 0 0 / 0.35);
+    font-size: clamp(2.3rem, 5vw, 3.9rem);
+    letter-spacing: -0.02em;
+    line-height: 1.06;
   }
 
   .hero__subtitle {
     max-width: 38rem;
     color: rgb(255 255 255 / 0.92);
-    font-size: clamp(1.1rem, 2vw, 1.35rem);
-    line-height: 1.55;
+    font-size: clamp(1.05rem, 1.6vw, 1.22rem);
+    line-height: 1.5;
   }
 
   .hero__actions {
@@ -915,13 +848,13 @@ const heroSlides = [
   .hero__bar {
     display: grid;
     gap: var(--space-2);
-    margin-top: clamp(2.5rem, 6vw, 4rem);
+    margin-top: clamp(1.75rem, 4vw, 3rem);
   }
 
   .hero__steps {
     display: grid;
-    grid-template-columns: repeat(var(--steps), minmax(0, 1fr));
-    gap: 6px;
+    grid-template-columns: repeat(var(--steps), minmax(0, 3.5rem));
+    gap: 8px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -986,7 +919,6 @@ const heroSlides = [
     margin: 0;
     color: rgb(255 255 255 / 0.6);
     font-size: 0.75rem;
-    letter-spacing: 0.04em;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -998,307 +930,271 @@ const heroSlides = [
     .hero__step.is-active .hero__fill { animation: none; width: 100%; }
   }
 
-  /* ---------------------------------------------------- deals ending soon --- */
-  .home-deals__list {
+  /* --------------------------------------- search and popular guides --- */
+  .find {
+    position: relative;
+    z-index: 4;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
-    gap: 0 var(--space-6, 2rem);
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 1.25rem var(--space-5);
+    align-items: start;
+    margin-top: -2.5rem;
+    padding: 1.4rem 1.6rem 1.5rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+
+  .find__label,
+  .find__popular p {
+    display: block;
+    margin: 0 0 0.6rem;
+    font-size: 0.95rem;
+    font-variation-settings: "wght" 650;
+  }
+
+  .find__row {
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  .find__row input {
+    flex: 1;
+    min-width: 0;
+    height: 2.9rem;
+    padding-inline: 0.9rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+  }
+
+  .find__row input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+
+  .find__popular ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 1.25rem;
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
+  .find__popular a {
+    display: block;
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 0.96rem;
+    line-height: 1.5;
+    text-decoration: underline;
+    text-decoration-color: var(--line-strong);
+    text-decoration-thickness: 1px;
+    text-overflow: ellipsis;
+    text-underline-offset: 0.25em;
+    white-space: nowrap;
+  }
+
+  .find__popular a:hover { text-decoration-color: var(--accent); }
+
+  @media (max-width: 48rem) {
+    .find { grid-template-columns: 1fr; padding: 1.1rem 1.1rem 1.2rem; }
+  }
+
+  /* ---------------------------------------------------- deals ending soon --- */
+  .home-deals__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--space-5);
+    margin: 0;
+    padding: 0.35rem 1.5rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
+    list-style: none;
+  }
+
+  .home-deals__item { border-top: 1px solid var(--line); }
+  .home-deals__item:nth-child(-n + 2) { border-top: 0; }
+
   .home-deal {
     display: grid;
-    grid-template-columns: 7.5rem 1fr;
-    grid-template-areas: "when body" "when page";
-    gap: 0.35rem var(--space-3, 1rem);
-    align-items: start;
-    height: 100%;
-    padding: var(--space-3, 1rem) 0.25rem;
-    border-bottom: 1px solid var(--line);
+    gap: 0.2rem;
+    padding-block: 1rem;
     color: inherit;
     text-decoration: none;
   }
 
   .home-deal__when {
-    grid-area: when;
-    justify-self: start;
-    padding: 0.2rem 0.55rem;
-    border-radius: 999px;
-    background: var(--surface-strong);
     color: var(--muted);
-    font-size: 0.78rem;
-    font-weight: 600;
+    font-size: 0.88rem;
+  }
+
+  .home-deal__when--ends { color: var(--accent-deep); }
+
+  .home-deal__body { display: grid; gap: 0.15rem; }
+
+  .home-deal__name {
+    font-size: 1.08rem;
+    font-weight: inherit;
+    font-variation-settings: "wght" 680;
     line-height: 1.3;
   }
 
-  .home-deal__when--ends {
-    background: color-mix(in srgb, var(--accent) 12%, transparent);
-    color: var(--accent);
-  }
-
-  .home-deal__body {
-    grid-area: body;
-    display: grid;
-    gap: 0.15rem;
-  }
-
-  .home-deal__name {
-    font-family: var(--display);
-    font-size: 1.15rem;
-    line-height: 1.25;
-  }
-
-  .home-deal__offer {
-    color: var(--muted);
-    line-height: 1.45;
-  }
-
-  .home-deal__page {
-    grid-area: page;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--accent);
-  }
+  .home-deal__offer { color: var(--ink); font-size: 0.97rem; line-height: 1.45; }
+  .home-deal__page { color: var(--muted); font-size: 0.88rem; }
 
   .home-deal:hover .home-deal__name,
   .home-deal:focus-visible .home-deal__name {
     text-decoration: underline;
+    text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
   }
 
-  @media (max-width: 30rem) {
-    .home-deal {
-      grid-template-columns: 1fr;
-      grid-template-areas: "when" "body" "page";
-    }
-  }
-
-  .home-deals__more {
-    margin: var(--space-4, 1.25rem) 0 0;
-    font-weight: 600;
+  @media (max-width: 48rem) {
+    .home-deals__list { grid-template-columns: 1fr; padding-inline: 1.1rem; }
+    .home-deals__item:nth-child(2) { border-top: 1px solid var(--line); }
   }
 
   /* ----------------------------------------------------- what's on links --- */
   .home-links__list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-    gap: var(--space-3);
+    gap: var(--space-4);
     margin: 0;
     padding: 0;
     list-style: none;
   }
+
+  .home-links__list.home-book__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
   .home-link {
     display: flex;
     flex-direction: column;
     height: 100%;
     overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-md);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
     background: var(--surface);
     color: inherit;
     text-decoration: none;
-    box-shadow: 0 6px 20px rgb(5 12 22 / 0.08);
-    transition: translate var(--transition), box-shadow var(--transition);
+    transition: border-color var(--transition);
   }
 
-  .home-link:hover {
-    translate: 0 -4px;
-    box-shadow: 0 14px 34px rgb(5 12 22 / 0.16);
-  }
+  .home-link:hover { border-color: var(--ink); }
 
   .home-link :global(img) {
     display: block;
     width: 100%;
-    height: 11rem;
+    height: auto;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
   }
 
   .home-link__body {
     display: grid;
-    gap: var(--space-2);
-    padding: var(--space-4);
+    gap: 0.35rem;
+    padding: 1rem 1.15rem 1.2rem;
   }
 
   .home-link__title {
-    font-family: var(--display);
-    font-size: 1.25rem;
-    font-weight: 700;
-    line-height: 1.2;
+    font-size: 1.12rem;
+    font-variation-settings: "wght" 680;
+    line-height: 1.3;
+  }
+
+  .home-link:hover .home-link__title {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
   }
 
   .home-link__text {
-    color: var(--muted);
-    font-size: 0.95rem;
-    line-height: 1.45;
-  }
-
-  /* ------------------------------------------------------- topic tiles --- */
-  .topics {
-    background: var(--chrome);
-    padding-block: 0 var(--space-6);
-  }
-
-  .topics__rail {
-    display: grid;
-    /* Was a hardcoded repeat(5). Adding a sixth tile stranded one on its own
-       row - auto-fit keeps the rail to a single line and adapts if the tile
-       count changes again. */
-    grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
-    gap: var(--space-3);
-  }
-
-  .topic-tile {
-    position: relative;
-    display: block;
-    overflow: hidden;
-    border-radius: var(--radius-md);
-    aspect-ratio: 4 / 5;
-    text-decoration: none;
-    box-shadow: 0 10px 30px rgb(5 12 22 / 0.35);
-    transition: translate var(--transition), box-shadow var(--transition);
-  }
-
-  .topic-tile:hover {
-    translate: 0 -4px;
-    box-shadow: 0 18px 44px rgb(5 12 22 / 0.5);
-  }
-
-  .topic-tile :global(img) {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: scale var(--transition-slow);
-  }
-
-  .topic-tile:hover :global(img) {
-    scale: 1.06;
-  }
-
-  .topic-tile__label {
-    position: absolute;
-    inset: auto 0 0 0;
-    padding: 2.4rem 0.95rem 0.85rem;
-    background: linear-gradient(to top, rgb(5 12 22 / 0.9), transparent);
-    color: #ffffff;
-    font-size: 1.02rem;
-    font-variation-settings: "wght" 700;
-    letter-spacing: 0.02em;
-  }
-
-  /* -------------------------------------------------------- start here --- */
-  .start-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: auto auto;
-    gap: var(--space-4);
-  }
-
-  .start-card {
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: var(--card-radius);
-    background: var(--surface);
-    text-decoration: none;
-    box-shadow: var(--shadow-sm);
-    transition: translate var(--transition), box-shadow var(--transition), border-color var(--transition);
-  }
-
-  .start-card--feature {
-    grid-row: span 2;
-    grid-column: 1;
-  }
-
-  .start-card:not(.start-card--feature) {
-    flex-direction: column;
-    grid-column: span 1;
-  }
-
-  .start-card:hover {
-    translate: 0 -4px;
-    border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
-    box-shadow: var(--shadow-md);
-  }
-
-  .start-card__image {
-    position: relative;
-    overflow: hidden;
-    flex-shrink: 0;
-    background: var(--chrome);
-  }
-
-  .start-card--feature .start-card__image {
-    aspect-ratio: 16 / 10;
-    /* The feature spans both rows, so it is taller than its own content. That
-       slack used to open as dead white space between the description and the
-       link. Let the photograph take it instead. */
-    flex: 1 1 auto;
-    min-height: 0;
-  }
-
-  .start-card--feature .start-card__image :global(img) {
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .start-card:not(.start-card--feature) .start-card__image {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-  }
-
-  .start-card__image :global(img) {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: scale var(--transition-slow);
-  }
-
-  .start-card:hover .start-card__image :global(img) {
-    scale: 1.05;
-  }
-
-  .start-card__body {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    gap: 0.4rem;
-    padding: 1.25rem 1.35rem;
-  }
-
-  .start-card--feature .start-card__body {
-    padding: 1.5rem 1.6rem;
-  }
-
-  .start-card__body h3 {
-    color: var(--ink);
-    line-height: 1.22;
-  }
-
-  .start-card--feature h3 {
-    font-size: clamp(1.4rem, 2.4vw, 1.85rem);
-  }
-
-  .start-card__body p:not(.eyebrow) {
-    flex: 1;
     color: var(--muted);
     font-size: 0.94rem;
     line-height: 1.5;
   }
 
-  .start-card__link {
-    margin-top: 0.7rem;
-    color: var(--accent);
-    font-size: 0.9rem;
-    font-variation-settings: "wght" 700;
+  /* ------------------------------------------------------- topic tiles --- */
+  .topics { padding-block: var(--space-5) 0; }
+
+  .topics__rail {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 
-  .start-card:hover .start-card__link {
+  .topic-tile {
+    display: grid;
+    gap: 0.55rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .topic-tile :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+
+  .topic-tile__label {
+    font-variation-settings: "wght" 650;
+    line-height: 1.3;
+  }
+
+  .topic-tile:hover .topic-tile__label {
     text-decoration: underline;
+    text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
+  }
+
+  /* -------------------------------------------------------- start here --- */
+  .start-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .start-item {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .start-item :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  .start-item > span { display: grid; gap: 0.25rem; }
+  .start-item__title { font-variation-settings: "wght" 680; line-height: 1.3; }
+  .start-item:hover .start-item__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  .start-item__text { color: var(--muted); font-size: 0.94rem; line-height: 1.45; }
+
+  @media (max-width: 64rem) {
+    .start-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 40rem) {
+    .start-list { grid-template-columns: 1fr; gap: 1.1rem; }
+    .start-item { grid-template-columns: 4.5rem minmax(0, 1fr); }
   }
 
   /* --------------------------------------------------------------- GYG --- */
@@ -1314,120 +1210,29 @@ const heroSlides = [
   }
 
   /* ------------------------------------------------------------- about --- */
-  .about {
-    background: var(--chrome);
-    color: var(--chrome-text);
-  }
+  .about { padding-block: var(--space-6); }
 
   .about__inner {
     display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-    gap: var(--space-5);
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: var(--space-4) var(--space-6);
     align-items: start;
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--line-strong);
   }
 
-  .about__header {
-    display: grid;
-    gap: 0.6rem;
-  }
-
-  .about__header h2 {
-    color: #ffffff;
-  }
-
-  .about__content {
-    display: grid;
-    gap: 1rem;
-    padding-top: 0.4rem;
-  }
-
-  .about__content p {
-    color: color-mix(in srgb, var(--chrome-text) 88%, transparent);
-    font-size: 1.08rem;
-    line-height: 1.7;
-  }
-
-  .about__content a {
-    color: var(--chrome-text);
-    font-weight: 650;
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-  }
-
-  /* -------------------------------------------------------- categories --- */
-
-
-
-
-
-
-
-
-
+  .about__header h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; }
+  .about__content { display: grid; gap: 0.9rem; }
+  .about__content p { margin: 0; line-height: 1.65; }
+  .about__content a { color: var(--accent-deep); }
 
   /* ------------------------------------------------------- breakpoints --- */
   @media (max-width: 64rem) {
-    .topics__rail {
-      display: flex;
-      /* Bleed the rail out to the screen edges by exactly the .container
-         gutter. Measured from the gutter itself, not from 100vw: 100vw
-         includes the vertical scrollbar, so on a phone the rail came out
-         8px wider than the viewport and the whole page scrolled sideways. */
-      --rail-bleed: 1.25rem;
-      margin-inline: calc(-1 * var(--rail-bleed));
-      padding-inline: var(--rail-bleed);
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scrollbar-width: none;
-    }
-
-    .topics__rail::-webkit-scrollbar {
-      display: none;
-    }
-
-    .topics__rail li {
-      flex: 0 0 clamp(11rem, 40vw, 14rem);
-      scroll-snap-align: start;
-    }
-
-    .about__inner {
-      grid-template-columns: 1fr;
-    }
-
+    .topics__rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .about__inner { grid-template-columns: 1fr; }
   }
 
-  /* .container narrows its gutter at this width, so the rail's bleed has to
-     follow it or the tiles stop lining up with everything above them. */
-  @media (max-width: 48rem) {
-    .topics__rail {
-      --rail-bleed: 0.75rem;
-    }
-  }
-
-  @media (max-width: 54rem) {
-    .start-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .start-card--feature {
-      grid-row: auto;
-      grid-column: auto;
-    }
-
-    .start-card:not(.start-card--feature) {
-      grid-column: auto;
-    }
-  }
-
-  @media (max-width: 36rem) {
-    .start-card:not(.start-card--feature) {
-      flex-direction: column;
-    }
-
-    .start-card:not(.start-card--feature) .start-card__image {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-    }
-
+  @media (max-width: 40rem) {
+    .topics__rail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 </style>

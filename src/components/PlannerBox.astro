@@ -1,6 +1,6 @@
 ---
 // "Plan my trip" box for the foot of articles and area guides, and the home page.
-// Same card language as NewsletterBox: --ink ground, --bg text, amber button.
+// White panel, same as the booking boxes, with what the reader gets as a short list.
 interface Props {
   compact?: boolean;
 }
@@ -9,56 +9,77 @@ const { compact = false } = Astro.props;
 ---
 
 <section class:list={["planner-box", { "planner-box--compact": compact }]} aria-label="Plan my trip">
-  <div>
-    <p class="eyebrow">Free trip planner</p>
-    <h2>Plan my trip to London</h2>
-    <p>
-      Give us your dates, interests and budget. We email a day-by-day itinerary built from our own
-      guides, with the attractions that need booking ahead flagged.
-    </p>
+  <div class="planner-box__text">
+    <h2>Get your London trip planned, free</h2>
+    <p>Tell us your dates, interests and budget. We email you a day-by-day itinerary.</p>
+    <ul>
+      <li>Sights grouped by area, so you aren't crossing the city twice</li>
+      <li>Somewhere to eat near every stop, with a backup</li>
+      <li>What needs booking ahead, marked on each day</li>
+    </ul>
   </div>
-  <a class="button" href="/plan-my-trip/">Plan my trip</a>
+  <a class="button planner-box__button" href="/plan-my-trip/">Plan my trip</a>
 </section>
 
 <style>
   .planner-box {
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
-    gap: var(--space-4);
+    gap: 1.25rem var(--space-5);
     margin-block: var(--space-6);
-    padding: clamp(1.25rem, 4vw, 2.5rem);
-    border-radius: var(--card-radius);
-    background: var(--ink);
-    color: var(--bg);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
   }
 
-  .planner-box > div {
+  .planner-box__text {
     display: grid;
     gap: 0.5rem;
   }
 
-  .planner-box .eyebrow {
-    color: var(--highlight);
-  }
-
   .planner-box h2 {
     margin: 0;
-    font-size: clamp(1.5rem, 3.5vw, 2.25rem);
-    color: var(--bg);
+    font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+    line-height: 1.2;
   }
 
-  .planner-box > div > p:last-child {
-    max-width: 35rem;
+  .planner-box p {
     margin: 0;
-    color: color-mix(in srgb, var(--bg) 78%, transparent);
+    color: var(--muted);
   }
 
-  .planner-box > .button {
-    justify-self: end;
-    border-color: var(--highlight);
-    background: var(--highlight);
-    color: var(--ink);
+  .planner-box ul {
+    display: grid;
+    gap: 0.3rem;
+    margin: 0.35rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .planner-box li {
+    position: relative;
+    margin: 0;
+    padding-left: 1.6rem;
+    font-size: 0.98rem;
+    line-height: 1.45;
+  }
+
+  .planner-box li::before {
+    position: absolute;
+    top: 0.35em;
+    left: 0.1rem;
+    width: 0.85rem;
+    height: 0.42rem;
+    border-bottom: 2px solid var(--accent);
+    border-left: 2px solid var(--accent);
+    transform: rotate(-45deg);
+    content: "";
+  }
+
+  .planner-box__button {
+    min-width: 11rem;
   }
 
   .planner-box--compact {
@@ -70,8 +91,8 @@ const { compact = false } = Astro.props;
       grid-template-columns: 1fr;
     }
 
-    .planner-box > .button {
-      justify-self: start;
+    .planner-box__button {
+      width: 100%;
     }
   }
 </style>
