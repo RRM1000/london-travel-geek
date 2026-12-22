@@ -69,9 +69,16 @@ Brick Lane, where much of the second half sits, is also ranked in our [best stre
 
 *Free · faded*
 
+```venue-card
+Condition: Small and faded
+Price: Free, always open
+Best time: A weekend, for an empty street
+Where: Steelyard Passage · Cannon Street
+```
+
 One of Banksy's **earliest surviving London rats**, stencilled in **Steelyard Passage**, the footpath that takes the Thames Path underneath Cannon Street station.
 
-**Free and on a public riverside path.** There is no marker or protective perspex. It is **small and faded**, so walk the passage slowly.
+There is no marker or protective perspex. Walk the passage slowly.
 
 It is a few minutes from Cannon Street station, and easy to combine with the Basquiat pair at the Barbican and the I Love London rat on Chiswell Street, about half an hour's walk north. These are stops 4 to 6 of our [Banksy walk](/articles/banksy-walk-london/).
 
@@ -81,9 +88,16 @@ It is a few minutes from Cannon Street station, and easy to combine with the Bas
 
 *Free · still in place*
 
+```venue-card
+Condition: Still in place
+Price: Free
+Good to know: Narrow pavement beside traffic
+Where: Beech Street tunnel · 2 min from Barbican
+```
+
 Painted in **2017 to coincide with a Basquiat exhibition at the Barbican**: a ferris wheel reworking Basquiat's crown motif, and a police officer frisking a crowned Basquiat-style figure.
 
-**Both are in the Beech Street tunnel** under the Barbican, about thirty seconds apart. They are free, and the tunnel roof has kept the weather off them.
+**Both are in the Beech Street tunnel** under the Barbican, about thirty seconds apart. The tunnel roof has kept the weather off them.
 
 > ⚠️ **Beech Street is a road tunnel, not a walkway.** There is a pavement, but it is narrow, loud and used by traffic. Look, photograph and move on. Barbican station is two minutes at the western end.
 
@@ -91,53 +105,84 @@ Painted in **2017 to coincide with a Basquiat exhibition at the Barbican**: a fe
 
 *Free · still in place · behind plastic*
 
+```venue-card
+Condition: Still in place, behind plastic
+Price: Free, visible at any hour
+Where: 52 Chiswell Street
+```
+
 A rat wearing a medallion holds up a placard declaring **I Love London**, on the wall at **52 Chiswell Street**, where Beech Street comes out of its tunnel.
 
 It is behind a plastic cover and has still been attacked several times. The blacked-out word under "London" once read **"Robbo"**, the graffiti writer Banksy feuded with for years, and a sticker tagger has since written over it.
 
-**Free and visible from the pavement at any hour**, and three minutes on foot from the Basquiat pair, so the two are one stop.
+It is three minutes on foot from the Basquiat pair, so the two are one stop.
 
 ### The Foundry pair, Shoreditch
 
 *Free · still in place*
 
+```venue-card
+Condition: Still in place
+Price: Free, outdoors
+Where: art'otel London Hoxton, Great Eastern Street corner
+```
+
 Two stencils from **2004** — a giant rat carrying a knife and fork, and a television thrown through a window — painted on a wall behind **The Foundry**, the alt-culture bar that stood on the Old Street roundabout. They were boarded over for around twelve years when the bar closed, and were salvaged during demolition.
 
-They are now mounted on the front of **art'otel London Hoxton**, which was built on the site, above the entrance on the Great Eastern Street corner. **Free, outdoors, and visible from the pavement.**
+They are now mounted on the front of **art'otel London Hoxton**, which was built on the site, above the entrance on the Great Eastern Street corner. You can see them from the pavement.
 
 ### Fishing Boy, Bermondsey
 
 *Free · Thames Path · very faded*
 
+```venue-card
+Condition: Very faded
+Price: Free, always open
+Where: Thames Path, Bermondsey Wall · 10 min from Bermondsey
+```
+
 A 2008 piece showing a boy fishing, stencilled on the **Thames Path at Bermondsey Wall**. His catch was once a hypodermic needle.
 
-**It is now so faded it is hard to make out**, so do not make the trip for this alone. It is on a public riverside path that never closes.
+**It is now so faded it is hard to make out**, so do not make the trip for this alone.
 
 The Thames Path runs east from Tower Bridge past Shad Thames and Butler's Wharf, and the piece is about fifteen minutes along it, with the Angel pub and the remains of Edward III's manor house on the same stretch.
 
-Bermondsey station on the Jubilee line is about ten minutes inland; London Bridge is fifteen minutes west along the river.
+Bermondsey station is on the Jubilee line; London Bridge is fifteen minutes west along the river.
 
 ### Elephants, Chelsea
 
 *Free · still in place · one of the 2024 animal series*
 
+```venue-card
+Condition: Still in place, one of three left from the 2024 series
+Price: Free, visible at any hour
+Getting there: Bus 11, 19 or 22 along the King's Road
+Where: Edith Terrace and Edith Grove
+```
+
 Two elephant heads stencilled reaching toward one another from **a pair of bricked-up windows**, so the bricked openings read as the space between them. It is **one of only three of the animal series still in place**.
 
 It is at the junction of **Edith Terrace and Edith Grove**, off the western end of the King's Road: residential, unmarked, and twenty-five minutes' walk from Sloane Square.
 
-**Free and visible from the pavement at any hour**, but people live on this street, so look rather than linger.
+People live on this street, so look rather than linger.
 
-**Take the bus.** The 11, 19 and 22 run the length of the King's Road, and there is no station at this end.
+The buses run the length of the King's Road, and there is no station at this end.
 
 ### The Royal Family, Stoke Newington
 
 *Free · still in place · since 2001*
 
+```venue-card
+Condition: Still in place since 2001
+Price: Free, visible at any hour
+Where: Stoke Newington Church Street · 15 min from Stoke Newington
+```
+
 A mock royal family waves from a balcony halfway up the side of a building on **Stoke Newington Church Street**, where it has been since 2001.
 
 In 2009 the council started painting the wall black, until locals realised what was happening and got the work stopped, which is why the family is now surrounded by black paint.
 
-**Free and visible from the pavement at any hour**, about 15 minutes' walk from Stoke Newington station on the Weaver line. It is the last stop on our [Banksy route](/articles/banksy-walk-london/).
+Stoke Newington station is on the Weaver line. It is the last stop on our [Banksy route](/articles/banksy-walk-london/).
 
 ---
 
@@ -181,39 +226,63 @@ Banksy put up nine animal works across London over nine days in August 2024. **S
 
 *Free · December 2026 · in place*
 
+```venue-card
+Condition: In place since December 2026
+Price: Free
+Good to know: Small and easy to miss
+Where: Gwydyr House, Whitehall · 300 metres from Westminster
+```
+
 Two CCTV cameras on a brick wall of **Gwydyr House**, the Wales Office on Whitehall, serve as the eyes, with a sprayed U-shaped nose and a smile beneath them: a face that resembles Michael Caine, who died on 1 December 2026. Banksy claimed it on Instagram on **7 December 2026** with the caption "R.I.P. Michael Caine".
 
-It is small and easy to miss, and it is on a government building, so go soon. Westminster station is about 300 metres away. It is the first stop on our [Banksy route](/articles/banksy-walk-london/), and our guide to [Michael Caine's London](/articles/michael-caine-london/) has the rest of his city.
+It is on a government building, so go soon. It is the first stop on our [Banksy route](/articles/banksy-walk-london/), and our guide to [Michael Caine's London](/articles/michael-caine-london/) has the rest of his city.
 
 ### Blind Patriotism, Waterloo Place
 
 *Free · April 2026 · in place, behind barriers*
 
+```venue-card
+Condition: In place since April 2026, behind barriers
+Price: Free, visible at any hour
+Where: Waterloo Place · 2 min from Piccadilly Circus
+```
+
 A suited figure stepping down off his plinth, holding a flag that blows back and covers his own face. It went up overnight on **29 April 2026** near Trafalgar Square and Banksy confirmed it the next day.
 
-**Westminster City Council has spent almost £60,000 on it** and is still deciding whether to make it permanent. It stands behind barriers, in the open, free to walk up to at any hour.
+**Westminster City Council has spent almost £60,000 on it** and is still deciding whether to make it permanent. It stands in the open.
 
-It is **two minutes from Piccadilly Circus and five from Trafalgar Square**. The council has not committed to keeping it, and the barriers are a holding measure, so go soon.
+Trafalgar Square is five minutes away. The council has not committed to keeping it, and the barriers are a holding measure, so go soon.
 
 ### The Finsbury Park tree
 
 *Free · March 2024 · damaged but visible*
 
+```venue-card
+Condition: Damaged but visible, behind a fence
+Price: Free
+Best time: November to March, when the tree is bare
+Where: Hornsey Road, Islington · 10 min from Finsbury Park
+```
+
 Green paint sprayed across a wall behind a **pollarded cherry tree**, so the wall reads as the foliage the tree has lost. It was defaced with white paint within days; Islington Council fenced it, installed CCTV and sent patrols.
 
 It is on **Hornsey Road in Islington**, still fenced and still damaged. You look at it through a barrier, and the white paint over the green is not coming off.
 
-**The piece only works when the cherry is bare**, so **go between November and March**. In summer the real leaves come back.
-
-Finsbury Park station is about ten minutes' walk.
+**The piece only works when the cherry is bare**. In summer the real leaves come back.
 
 ### Stargazing Children — two versions
 
 *Free · December 2025 · one visible, one boarded over*
 
+```venue-card
+Condition: One visible and damaged, one boarded over
+Price: Free
+Where: New Oxford Street · 2 min from Tottenham Court Road
+```
+
 Two identical murals of children lying on their backs, one pointing upward, widely read as a comment on the housing crisis. They came more than a year after the animal series.
 
-* **New Oxford Street**, in front of Centre Point, at the northern tip of Soho where it meets St Giles — behind transparent protection, and damaged, but visible. Free, on a public pavement, **two minutes from Tottenham Court Road station**.
+* **New Oxford Street**, in front of Centre Point, at the northern tip of Soho where it meets St Giles — behind transparent protection, on a public pavement.
 * **Queen's Mews, Bayswater** — **boarded over.** Nothing is visible; do not make the journey.
 
 ### Royal Courts of Justice, the Strand
@@ -232,11 +301,18 @@ Two identical murals of children lying on their backs, one pointing upward, wide
 
 *Free · legal · always changing*
 
+```venue-card
+Don't miss: Somebody painting, on any afternoon
+Price: Free
+Opening times: Always open, and roofed
+Where: Down the ramp off Lower Marsh · 2 min from Waterloo
+```
+
 A three-hundred-metre tunnel under Waterloo station where graffiti is **legal and repainted continuously**. On any given afternoon somebody is painting, and they are happy to be watched.
 
-**Free, open at all hours, and roofed**, so it works in the rain. A wall painted on Monday may be gone by Friday. There is no shop or ticket, but there are bars, a bowling alley and a restaurant in the arches off it. To paint with a working artist beside you, the <a href="https://www.getyourguide.com/activity/-t1275454?partner_id=WWP7I0R&amp;cmp=london-street-art" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Graffiti Hands-On Experience</a> takes 90 minutes in the tunnel, from £55.
+It works in the rain. A wall painted on Monday may be gone by Friday. There is no shop or ticket, but there are bars, a bowling alley and a restaurant in the arches off it. To paint with a working artist beside you, the <a href="https://www.getyourguide.com/activity/-t1275454?partner_id=WWP7I0R&amp;cmp=london-street-art" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Graffiti Hands-On Experience</a> takes 90 minutes in the tunnel, from £55.
 
-**It is two minutes from Waterloo station**, down the ramp off Lower Marsh, and the entrance is easy to miss.
+The entrance is easy to miss.
 
 > **The published rules.** You do not need permission to paint here. Discriminatory content and **political messaging** are removed, as is unauthorised advertising. Keep noise down after 10pm. Organised events, filming and photoshoots need clearing in advance. Anything you paint may be painted over within days; the tunnel is managed by Platform4.
 >
@@ -246,13 +322,21 @@ A three-hundred-metre tunnel under Waterloo station where graffiti is **legal an
 
 *Free · best on a Sunday · walkable in two hours*
 
-**Rivington Street, Redchurch Street, Hanbury Street and the Brick Lane side streets** are the core, and you can walk the lot in about two hours without a guide. It changes month to month.
+```venue-card
+Don't miss: The Pink Car in Ely's Yard
+Price: Free
+Best time: Sunday, when the markets run
+Takes: About two hours
+Where: Shoreditch High Street or Liverpool Street
+```
+
+**Rivington Street, Redchurch Street, Hanbury Street and the Brick Lane side streets** are the core, and you can walk the lot without a guide. It changes month to month.
 
 **Rivington Street is where the Banksys are.** The **knife-and-fork rat** and the **television out of a window** are mounted on the front of **art'otel London Hoxton** on the Great Eastern Street corner, visible from the pavement.
 
 **The Pink Car is in Ely's Yard at the Old Truman Brewery**, just off Brick Lane: weathered, sealed in a perspex box and parked beside the food trucks.
 
-**Sunday is the day.** Brick Lane, Columbia Road and Spitalfields markets all run. Shoreditch High Street and Liverpool Street are both a few minutes' walk.
+On a Sunday, Brick Lane, Columbia Road and Spitalfields markets all run. Both stations are a few minutes' walk.
 
 **[Our numbered Shoreditch and Spitalfields walking route →](/articles/shoreditch-spitalfields-walk/)** takes in both mural clusters with a map and a day-by-day table of what is open.
 
@@ -260,21 +344,36 @@ A three-hundred-metre tunnel under Waterloo station where graffiti is **legal an
 
 *Free · canal towpath · open at all hours*
 
+```venue-card
+Don't miss: Murals facing the Lee Navigation
+Price: Free
+Opening times: Always open
+Takes: About twenty-five minutes
+Where: Hackney Wick station to the Olympic Park
+```
+
 Large-scale murals along the **Lee Navigation towpath**, on warehouse walls and canal bridges, produced by a working artists' community.
 
-**Walk it from Hackney Wick station south to the Olympic Park**, about twenty-five minutes, and the murals are more or less continuous. The towpath is flat, free and never closes.
+**Walk it from Hackney Wick station south to the Olympic Park**, and the murals are more or less continuous. The towpath is flat.
 
-Much of the best work faces the water, so you see it from the towpath. There are no tours and no map. The warehouses hold breweries and canalside bars that open at weekends and are mostly shut midweek. Hackney Wick on the Overground is the station.
+Much of the best work faces the water, so you see it from the towpath. There are no tours and no map. The warehouses hold breweries and canalside bars that open at weekends and are mostly shut midweek. The station is on the Overground.
 
 ### Camden
 
 *Free · busiest at weekends*
 
+```venue-card
+Don't miss: Pegasus's Amy Winehouse mural
+Price: Free
+Best time: A weekday morning
+Where: Camden Lock Place and the Stables Market
+```
+
 The **Stables Market** walls and the canal bridges either side of Camden Lock, plus shop-front murals along Camden High Street that are repainted often.
 
 **The Amy Winehouse mural is the one people come for.** Pegasus's *Fallen Angel*, showing her as a winged figure, is on the side of the canalside visitor information centre at **Camden Lock Place**; people still leave things at the wall. There is also a bronze statue of her in the Stables Market.
 
-**Free and outdoors**, but the lanes are impassable on a Saturday afternoon. **Come on a weekday morning** to photograph anything, or arrive by canal: the towpath from Little Venice takes about an hour and puts you in beside the lock.
+The lanes are impassable on a Saturday afternoon. To avoid them, arrive by canal: the towpath from Little Venice takes about an hour and puts you in beside the lock.
 
 ---
 
@@ -284,11 +383,18 @@ The **Stables Market** walls and the canal bridges either side of Camden Lock, p
 
 *Free · the Bowie mural, Tunstall Road*
 
+```venue-card
+Don't miss: The Bowie mural
+Price: Free, and lit at night
+Best time: January, when flowers appear
+Where: Tunstall Road, on the side of Morleys · Brixton
+```
+
 James Cochran's **Aladdin Sane portrait** on the side of Morleys, painted in 2013. Flowers appear against it every January.
 
 It is behind protective glass and has been **locally listed by Lambeth Council since 2016**, so it cannot be altered or demolished without planning permission.
 
-**Free, outdoors, on a public pavement, and lit at night.** It is on the Tunstall Road side of Morleys department store, **thirty seconds from Brixton station**. Flowers, candles and notes appear against it around the anniversary of his death in January.
+Brixton station is thirty seconds away. Flowers, candles and notes appear against it around the anniversary of his death in January.
 
 Brixton Village and Pope's Road murals are five minutes away.
 
@@ -296,9 +402,17 @@ Brixton Village and Pope's Road murals are five minutes away.
 
 *Free · Wood Street Walls*
 
+```venue-card
+Don't miss: Banksy's pelicans, Pretoria Avenue
+Price: Free
+Takes: An hour or more
+Best time: Sunday, when God's Own Junkyard opens
+Where: Wood Street or Walthamstow Central
+```
+
 The **Wood Street Walls** project has put dozens of community-backed murals on gable ends across E17 over a decade, negotiated with residents.
 
-**It also has one of the three surviving pieces from Banksy's 2024 animal series**: the **Pelicans on Pretoria Avenue**, two birds painted above a fish and chip shop and seemingly eyeing up the fish inside. Free, outdoors and still in place.
+**It also has one of the three surviving pieces from Banksy's 2024 animal series**: the **Pelicans on Pretoria Avenue**, two birds painted above a fish and chip shop and seemingly eyeing up the fish inside. They are still in place.
 
 **The murals are spread across residential E17**, so this is a walk of an hour or more. Wood Street and Walthamstow Central are the two stations, about fifteen minutes apart on foot.
 
@@ -308,31 +422,49 @@ The **Wood Street Walls** project has put dozens of community-backed murals on g
 
 *Free · the Dulwich Outdoor Gallery*
 
+```venue-card
+Don't miss: Old Masters repainted on gable ends
+Price: Free
+Closed: Dulwich Picture Gallery, on Mondays
+Good to know: You need the trail map
+Where: West Dulwich · 12 min by train from Victoria
+```
+
 International street artists were invited to reinterpret **Baroque Old Masters from the Dulwich Picture Gallery collection**, and the results are painted on gable ends and garage doors through ordinary residential streets. Founded by the late Ingrid Beazley.
 
 You are looking at a Murillo or a Poussin rendered at four metres on the side of a suburban house, a few minutes from the gallery that owns the original. Do the gallery first, then walk out to find them.
 
-**Free and outdoors, but you need the map.** The pieces are scattered and unmarked, and without the Dulwich Outdoor Gallery's own trail you will find two and miss ten.
-
-**Dulwich Picture Gallery is closed on Mondays.** West Dulwich is about twelve minutes by train from Victoria.
+The pieces are scattered and unmarked, and without the Dulwich Outdoor Gallery's own trail you will find two and miss ten.
 
 ### Croydon
 
 *Free · RISE Gallery and the Croydon Collection*
 
+```venue-card
+Don't miss: Full building-side murals
+Price: Free
+Takes: An hour
+Where: Town centre · East Croydon
+```
+
 RISE Gallery, founded in 2014, brokered most of it, negotiating between artists and building owners, and **The Croydon Collection** is the umbrella name for the borough's permanent murals.
 
 These are full building-side works on office blocks and car parks, and several are visible from the tram.
 
-**Free, outdoors, and concentrated enough to walk in an hour** around the town centre. **East Croydon is fifteen minutes from Victoria or London Bridge.**
+The murals are concentrated around the town centre. **East Croydon is fifteen minutes from Victoria or London Bridge.**
 
 ### Penge
 
 *Free · Penge High Street · open at all hours*
 
-Dozens of murals along and around the high street, coordinated locally over several years, so the styles vary.
+```venue-card
+Don't miss: Dozens of murals off the high street
+Price: Free, always open
+Takes: About forty minutes
+Where: Penge High Street · Penge East or Penge West
+```
 
-**Free, outdoors and permanently accessible**, and it takes about forty minutes to walk the lot.
+Dozens of murals along and around the high street, coordinated locally over several years, so the styles vary.
 
 **Penge East and Penge West are different stations on different lines** — East for Victoria and Blackfriars, West for London Bridge and the Overground — about ten minutes apart, so check which one your train serves.
 
@@ -350,29 +482,49 @@ Everything else in this guide is on a wall in the street, free, and might be gon
 
 *Free · London Museum, Smithfield*
 
+```venue-card
+Don't miss: A police box painted as an aquarium
+Price: Free
+Where: London Museum, Smithfield
+```
+
 Banksy painted a shoal of piranhas on the glass of a City of London police sentry box on Ludgate Hill, so it read as an aquarium; it was moved to Guildhall Yard, then into storage.
 
-**It is on display at the new London Museum at Smithfield, which opened on 28 November 2026.** The museum is free to enter, and it is about 11 minutes' walk from the Basquiat pair in the Beech Street tunnel, an easy detour on our [Banksy route](/articles/banksy-walk-london/).
+**It is on display at the new London Museum at Smithfield, which opened on 28 November 2026.** The museum is about 11 minutes' walk from the Basquiat pair in the Beech Street tunnel, an easy detour on our [Banksy route](/articles/banksy-walk-london/).
 
 ### The Croydon rat, London Transport Museum
 
 *Annual pass £27, under-18s free · Covent Garden Piazza · daily 10am–6pm*
 
+```venue-card
+Don't miss: A rat dangling from a clock face
+Price: Annual pass £27, under-18s free
+Opening times: Daily 10am–6pm, last entry 5.15pm
+Where: London Transport Museum, Covent Garden Piazza
+Booking: ticket | A free timed ticket for the day
+```
+
 A rat dangling from a clock face, painted in October 2019 on the door of a Transport for London signal cabinet in Croydon. TfL removed the door to protect it, and since August 2025 it has been on show in a glass case at the museum.
 
-**Entry is an annual pass**, £27 for an adult with under-18s free, plus a free timed ticket for the day. Last entry is 5.15pm. The museum is about ten minutes' walk from Centre Point, the second stop on the route.
+**Entry is an annual pass** plus the timed ticket. The museum is about ten minutes' walk from Centre Point, the second stop on the route.
 
 ### Moco Museum London, Marble Arch
 
 *From £17.90 · Marble Arch 1-4, W1H 7EJ · daily 10am–7pm*
 
+```venue-card
+Don't miss: Banksy, Basquiat and Warhol
+Price: From £17.90 online, under-4s free
+Opening times: Daily 10am–7pm
+Takes: 90 to 120 minutes
+Where: Marble Arch 1-4, W1H 7EJ
+```
+
 Moco is a private modern-art museum with sister sites in Amsterdam and Barcelona, and its London building sits beside Marble Arch. **Banksy is the anchor but not the whole show**: Basquiat, Warhol and a rotating contemporary programme share the floors.
 
-**Allow 90 to 120 minutes.**
+Flexible tickets are £26.90 and VIP £33.90; prices vary by day.
 
-**Online tickets start at £17.90**, with flexible tickets at £26.90 and VIP at £33.90; prices vary by day. **Under-4s go free.**
-
-**Open every day, 10am to 7pm.** Marble Arch is the nearest station.
+Marble Arch is the nearest station.
 
 <div data-stay-strip></div>
 
