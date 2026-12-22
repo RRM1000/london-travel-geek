@@ -63,41 +63,72 @@ faq:
 
 *Leake Street, SE1 7NN, and Queen Elizabeth Olympic Park, E20 2AS · from £7.95 a head · Waterloo and Stratford*
 
-A restaurant and bar with **over 1,000 games** and staff who teach you the rules. The Waterloo branch is in Arch 16 of the Leake Street graffiti tunnel, beside the [South Bank](/articles/south-bank-area-guide/). The Stratford branch is in the Olympic Park, opposite the London Stadium, in the [Stratford](/articles/stratford-area-guide/) area.
+```venue-card
+What it is: A restaurant and bar with over 1,000 games
+Price: £7.95 off-peak, £9.95 peak
+How long: Up to three hours
+Ages: Under-12s free; under-18s out by 9pm
+Food: From the kitchen until 10pm
+Where: Leake Street, SE1 7NN · Waterloo
+Also at: Queen Elizabeth Olympic Park, E20 2AS · Stratford
+Booking: ahead | 15 or more by email
+Button: Book a table | https://draughtslondon.com/book/
+```
+
+**The staff teach you the rules.** The Waterloo branch is in Arch 16 of the Leake Street graffiti tunnel, beside the [South Bank](/articles/south-bank-area-guide/). The Stratford branch is in the Olympic Park, opposite the London Stadium, in the [Stratford](/articles/stratford-area-guide/) area.
 
 ![The entrance to Draughts in a railway arch in the Leake Street tunnel, with wooden benches outside and every wall covered in graffiti](../../assets/articles/board-game-cafes-london/draughts-waterloo-leake-street.jpg)
 
 *Draughts in Arch 16 of the Leake Street tunnel, Waterloo. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Draughts,_Waterloo,_SE1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-**Admission is £7.95 off-peak (midweek until 4pm) and £9.95 at peak**, which means midweek from 4pm, all day Saturday and Sunday and bank holidays. From 1 December 2026 to 1 January 2027 peak price applies at every hour. It covers as many games as you like for up to three hours. Under-12s play free, and 13- to 17-year-olds pay £4 off-peak and £5 at peak. Under-18s must have an adult with them and cannot stay after 9pm. Dogs are allowed.
+**Off-peak is midweek until 4pm.** Peak is midweek from 4pm, all day Saturday and Sunday and bank holidays. From 1 December 2026 to 1 January 2027 peak price applies at every hour. Admission covers as many games as you like. Those aged 13 to 17 pay £4 off-peak and £5 at peak, and under-18s must have an adult with them. Dogs are allowed.
 
-You cannot bring your own food or drink, and the kitchen serves until 10pm. Groups of 15 or more book by email rather than online. [Book on Draughts' site](https://draughtslondon.com/book/). For a night among strangers, Draughts runs a [fortnightly Monday meetup](/articles/meet-people-london/#draughts-waterloo-board-game-meetup).
+You cannot bring your own food or drink. For a night among strangers, Draughts runs a [fortnightly Monday meetup](/articles/meet-people-london/#draughts-waterloo-board-game-meetup).
 
 ### Otter Chaos, Brixton
 
 *Arch 22, Atlantic Road, SW9 8HX · £2 an hour · Brixton*
 
+```venue-card
+What it is: Over 500 games in a railway arch
+Price: £2 an hour, £5 for three hours
+Children: £1 an hour, £2.50 for three
+Opening times: 5pm Mon to Thu, 2pm Fri, 11am weekends
+Open until: 11pm
+Where: Arch 22, Atlantic Road, SW9 8HX · Brixton
+Booking: ahead
+Button: Book a table | https://www.otterchaos.co.uk/booking/
+```
+
 ![Wooden tables and orange chairs in a railway arch beside a tall wall of boxed board games.](../../assets/articles/board-game-cafes-london/otter-chaos-brixton.jpg)
 
 *The game library and tables at Otter Chaos, Atlantic Road. Photo: [joseph McLaughlin](https://maps.google.com/maps/contrib/117034790681915540647) on Google Maps.*
 
-A board game café in a railway arch under Brixton station, with **over 500 games** listed on BoardGameGeek and a kitchen. The library runs from party games to heavy strategy, and the weekly events include a Tuesday game social that suits people arriving alone.
+The arch is under Brixton station, and the café has a kitchen. The games are listed on BoardGameGeek. The library runs from party games to heavy strategy, and the weekly events include a Tuesday game social that suits people arriving alone.
 
-**The table fee is £2 an hour for adults (16 and over) and £5 for three hours.** Children pay £1 an hour or £2.50 for three. It is added to each person's bill. Otter Chaos recommends booking because it cannot predict when it has room for walk-ins. [Book on Otter Chaos's site](https://www.otterchaos.co.uk/booking/).
+**The adult fee starts at 16**, and is added to each person's bill. Otter Chaos recommends booking because it cannot predict when it has room for walk-ins.
 
-It opens at 5pm Monday to Thursday, 2pm on Friday and 11am at weekends, closing at 11pm every night. Blood on the Clocktower, a social deduction game, runs on Wednesdays at 7pm, and beginner-friendly D&D on Thursdays at 6.30pm.
+Blood on the Clocktower, a social deduction game, runs on Wednesdays at 7pm, and beginner-friendly D&D on Thursdays at 6.30pm.
 
 ### The Ludoquist, Croydon
 
 *63–67 High Street, CR0 1QE · £8 a head · George Street tram*
 
+```venue-card
+What it is: A café and bar with over 1,400 games
+Price: £8 a head, half for children
+Role-playing: £5 a head, Monday to Thursday
+Food: Stone-baked pizzas, craft beer and coffee
+Where: 63–67 High Street, CR0 1QE · George Street tram
+Booking: ahead | Evenings and weekends
+Button: Book a table | https://www.theludoquist.com/pages/booking
+```
+
 ![A green corner shopfront with a Ludoquist sign and a Boardgame Cafe window display.](../../assets/articles/board-game-cafes-london/the-ludoquist-croydon.jpg)
 
 *The Ludoquist shopfront, High Street, Croydon. Photo: [The Ludoquist - Board Game Cafe Bar](https://maps.google.com/maps/contrib/110131057250888088351) on Google Maps.*
 
-A café and bar in central Croydon that says it has **over 1,400 games**, the largest library claimed by any café on this page. It serves stone-baked pizzas, craft beer and small-batch coffee.
-
-**A games session is £8 a head**, and children pay half. Role-playing sessions are £5 a head, Monday to Thursday. The Ludoquist recommends booking for evenings and weekends. [Book on The Ludoquist's site](https://www.theludoquist.com/pages/booking).
+The count is the café's own, and is **the largest library claimed by any café on this page**. The coffee is small-batch.
 
 Online bookings cover up to six people, and larger groups email the café. A booking longer than three hours does not show up online before 6pm or on Saturdays, and on Saturdays it costs an extra £1 a head for each hour over three.
 
@@ -105,53 +136,94 @@ Online bookings cover up to six people, and larger groups email the café. A boo
 
 *139–145 Deptford High Street, SE8 3NU, and 543 Norwood Road, SE27 9DW · £8.50 for three hours · Deptford and West Norwood*
 
+```venue-card
+What it is: Two pubs with more than 400 games
+Price: £8.50, under-13s £4.25
+How long: Up to three hours
+Ages: Under-18s out by 10pm
+Where: 139–145 Deptford High Street, SE8 3NU · Deptford
+Also at: 543 Norwood Road, SE27 9DW · West Norwood
+Booking: easy | Walk-ins where there is space
+Button: Book a table | https://www.badgerbadger.org/book-a-table/
+```
+
 ![A corner pub-style building with a black ground floor and a Badger Badger sign.](../../assets/articles/board-game-cafes-london/badger-badger-deptford-and-west-norwood.jpg)
 
 *Badger Badger, Norwood Road, West Norwood. Photo: [London Pub Map](https://maps.google.com/maps/contrib/110334981126330409959) on Google Maps.*
 
-Two pubs with a kitchen and a dedicated games room, offering **more than 400 games to play at the table** with table service while you play. Each site has a main bar and a games room, and you are placed in whichever has space.
+Both have a kitchen, and **table service while you play**. Each site has a main bar and a games room, and you are placed in whichever has space.
 
-**A session is £8.50 a head for up to three hours, or £4.25 for under-13s**, and you can book back-to-back sessions. Members pay 30% less: membership is £5 a month. You are welcome to bring your own games. [Book on Badger Badger's site](https://www.badgerbadger.org/book-a-table/).
+You can book back-to-back sessions. Members pay 30% less: membership is £5 a month. **You are welcome to bring your own games.**
 
-Walk-ins are accepted where there is space, but online booking closes one hour before the slot from Sunday to Thursday and two hours before on Fridays and Saturdays. Under-18s must be with an adult and cannot be on the premises after 10pm. Groups of ten or more are confirmed by the team and are asked to pre-order food.
+Online booking closes one hour before the slot from Sunday to Thursday and two hours before on Fridays and Saturdays. Under-18s must be with an adult. Groups of ten or more are confirmed by the team and are asked to pre-order food.
 
 ### Loading Bar, Stoke Newington
 
 *129 Stoke Newington High Street, N16 0PH · £2 an hour · Rectory Road*
 
+```venue-card
+What it is: A cocktail bar with 80-plus board games
+Price: £2 an hour, £2.50 on Saturdays
+Also here: An arcade den and table football
+Opening times: 5pm to midnight, Sat noon to 1am, Sun noon to 10pm
+Where: 129 Stoke Newington High Street, N16 0PH · Rectory Road
+Booking: easy | Two-hour slots; walk-ins welcome
+Button: Book a table | https://loading.bar/location/stoke-newington/
+```
+
 ![A shopfront with a pink and black facade and the word Loading on the sign.](../../assets/articles/board-game-cafes-london/loading-bar-stoke-newington.jpg)
 
 *Loading Bar, Stoke Newington High Street. Photo: [Paraphyn](https://maps.google.com/maps/contrib/106226908882004522107) on Google Maps.*
 
-A cocktail bar that has had games since 2010, with **80-plus board games**, an arcade den, table football and consoles from an N64 to three Switches. The menu is built around games.
+The bar has had games since 2010, and its consoles run from an N64 to three Switches. The menu is built around games.
 
-**Walk in and the first hour is free if you buy something from the bar**, after which a small table charge applies for the board game library. Booking is the other route: every reservation is two hours, at £2 a head per hour (£2.50 on Saturdays), with the booker charged for one person up front and everyone else added to the final bill. [Book on Loading Bar's site](https://loading.bar/location/stoke-newington/).
-
-It opens at 5pm Monday to Friday until midnight, from noon on Saturday until 1am and from noon on Sunday until 10pm.
+**Walk in and the first hour is free if you buy something from the bar**, after which a small table charge applies for the board game library. Booking is the other route, at the hourly price a head: the booker is charged for one person up front and everyone else is added to the final bill.
 
 ### Library Pot, Richmond
 
 *86 Kew Road, TW9 2PQ · £6.50 game charge plus £15 minimum spend · Richmond*
 
+```venue-card
+What it is: A licensed restaurant with a games library
+Price: £6.50 game charge, plus £15 minimum spend
+Sessions: Wed to Fri evenings, Sat and Sun twice
+Closed: Monday and Tuesday
+Ages: 8 and over
+Where: 86 Kew Road, TW9 2PQ · Richmond, five-minute walk
+Booking: ahead | Online only, not by phone
+Button: Book a table | https://librarypot.uk/booking/
+```
+
 ![A booth and a table with a mahjong set under leafy garlands.](../../assets/articles/board-game-cafes-london/library-pot-richmond.jpg)
 
 *A table and booth at Library Pot, Kew Road. Photo: [Library Pot, Board Game Cafe & Licensed Restaurant](https://maps.google.com/maps/contrib/116911328646731182391) on Google Maps.*
 
-A licensed restaurant first and a games library second, a five-minute walk from Richmond station. The games are listed by category on its site, with a link to its BoardGameGeek collection.
+A restaurant first and a games library second. The games are listed by category on its site, with a link to its BoardGameGeek collection.
 
-**Each person pays a £6.50 game charge and a £15 minimum spend per session.** The minimum covers food and drink and any shortfall is added to the bill, along with a discretionary 10% gratuity for table service. Sessions are fixed: Wednesday to Friday 6.30pm to 11pm, Saturday noon to 5pm and 6pm to 11pm, and Sunday noon to 4.30pm and 5pm to 9.30pm. **It is closed on Mondays and Tuesdays.**
+**The charge and the minimum are per person, per session.** The minimum covers food and drink and any shortfall is added to the bill, along with a discretionary 10% gratuity for table service. Sessions are fixed: Wednesday to Friday 6.30pm to 11pm, Saturday noon to 5pm and 6pm to 11pm, and Sunday noon to 4.30pm and 5pm to 9.30pm.
 
-Booking is online only, not by phone, and larger groups of seven or more use a separate group form. [Book on Library Pot's site](https://librarypot.uk/booking/). The minimum age is 8, with an adult over 18 in the group, and prams, pushchairs and bicycles are not allowed. It also runs Riichi Mahjong leagues on some evenings.
+Groups of seven or more use a separate form. There must be an adult over 18 in the group, and prams, pushchairs and bicycles are not allowed. It also runs Riichi Mahjong leagues on some evenings.
 
 ### Ice & Dice, Teddington
 
 *10 Church Road, TW11 8PB · £5 a table · Teddington*
 
-An ice cream and games café, trading online as Drinks & Dice, with **over 120 games**, house-made ice cream, coffee and build-your-own pizza.
+```venue-card
+What it is: An ice cream café with over 120 games
+Price: £5 a table, only if you play
+Food: House-made ice cream and build-your-own pizza
+Opening days: Tuesday to Sunday
+Ages: All
+Where: 10 Church Road, TW11 8PB · Teddington
+Booking: ahead | Big parties by phone
+Button: Book a table | https://drinksanddice.co.uk/reservation
+```
 
-**The cover charge is £5 a table when you play games, and playing is optional**, so you can come just for ice cream. The games suit all ages. [Book on Ice & Dice's site](https://drinksanddice.co.uk/reservation).
+The café trades online as Drinks & Dice, and serves coffee too.
 
-It is open Tuesday to Sunday. For a big party, phone 020 3417 8260.
+**Playing is optional**, so you can come just for ice cream.
+
+For a big party, phone 020 3417 8260.
 
 ---
 
@@ -161,43 +233,75 @@ It is open Tuesday to Sunday. For a big party, phone 020 3417 8260.
 
 *159A Great Dover Street, SE1 4GZ, and 303 Holloway Road, N7 8HS · from £7 a head · Borough and Holloway Road*
 
+```venue-card
+What it is: Tables for wargaming, Magic and board games
+Price: £7 a head, wargaming £10
+How long: Up to four hours
+Opening times: 2pm weekdays, 10am weekends
+Open until: 10pm, 6pm Sunday
+Where: 159A Great Dover Street, SE1 4GZ · Borough, 10-minute walk
+Also at: 303 Holloway Road, N7 8HS · Holloway Road
+Booking: ahead | £7 deposit
+Button: Book Borough | https://www.badmooncafe.co.uk/book-a-table-borough/
+```
+
 ![A curved railway arch with tables, a bar counter and shelves of board games.](../../assets/articles/board-game-cafes-london/bad-moon-cafe-borough-and-holloway-road.jpg)
 
 *The arch interior at Bad Moon Cafe, Holloway Road. Photo: [Bad Moon Cafe](https://maps.google.com/maps/contrib/102717016618369392601) on Google Maps.*
 
-A café for tabletop gamers with **over 150 board games** and tables built for Warhammer and Magic: The Gathering. The Holloway Road branch is in a railway arch next to the Holloway Road tube station. The Borough branch is a 10-minute walk from Borough station.
+The tables are built for Warhammer and Magic: The Gathering, and there are **over 150 board games**. The Holloway Road branch is in a railway arch next to the tube station.
 
-**A board or card game table is £7 a head for up to four hours.** The person booking pays a £7 deposit and everyone else pays on arrival. Wargaming tables are 6x4 feet with terrain, at £10 a head for just under four hours, and smaller skirmish tables for Kill Team and Warcry are £7. [Book Borough](https://www.badmooncafe.co.uk/book-a-table-borough/) or [Holloway Road](https://www.badmooncafe.co.uk/book-a-table-holloway-road/).
+**The £7 price is for a board or card game table**, or a smaller skirmish table for Kill Team and Warcry. Wargaming tables are 6x4 feet with terrain, for just under four hours. The person booking pays the deposit and everyone else pays on arrival. The Holloway Road branch has [its own booking page](https://www.badmooncafe.co.uk/book-a-table-holloway-road/).
 
-Under-18s must come with an adult aged 18 or over. Both branches open at 2pm Monday to Friday and 10am on Saturday and Sunday, closing at 10pm except Sunday at 6pm.
+Under-18s must come with an adult aged 18 or over.
 
 ### The Arcanist's Tavern, Shoreditch
 
 *87–91 Hackney Road, E2 8FE · from £14 a table · Hoxton*
 
+```venue-card
+What it is: A candlelit fantasy tavern, over 300 games
+Price: £14 for two, £7 each extra person
+How long: Three hours
+Opening times: 2pm weekdays, 10am weekends
+Open until: 10pm, 11pm Friday and Saturday
+Where: 87–91 Hackney Road, E2 8FE · Hoxton
+Booking: ahead | More than 18 by private hire
+Button: Book a table | https://arcaniststavern.uk/booking
+```
+
 ![A stone-effect hall with long wooden tables and red, orange and green banners.](../../assets/articles/board-game-cafes-london/the-arcanist-s-tavern-shoreditch.jpg)
 
 *The gaming hall at the Arcanist's Tavern, Hackney Road. Photo: [Cole L](https://maps.google.com/maps/contrib/108961829950744155732) on Google Maps.*
 
-A candlelit fantasy tavern built for tabletop play, with an Apothecary bar upstairs, themed cocktails and **over 300 board games**. Role-players book custom 8-person booths with built-in dice rollers.
+The tavern is built for tabletop play, with an Apothecary bar upstairs and themed cocktails. Role-players book custom 8-person booths with built-in dice rollers.
 
-**A table in the Apothecary with library access is £14 for up to two players and £7 for each extra person**, charged on arrival. A TTRPG booth is £21 for up to three players, and a 6x4 foot wargaming table is £18 for up to three. Standard bookings are three hours, with extra time if nobody has the table after you. [Book on the Arcanist's Tavern site](https://arcaniststavern.uk/booking).
+**The £14 is for a table in the Apothecary with library access**, charged on arrival. A TTRPG booth is £21 for up to three players, and a 6x4 foot wargaming table is £18 for up to three. You get extra time if nobody has the table after you.
 
-Under-18s must be supervised by a responsible adult. It opens at 2pm Monday to Friday and 10am at weekends, closing at 10pm except Friday and Saturday at 11pm. Groups of more than 18 go through private hire. Beginner-friendly D&D sessions run on a regular schedule.
+Under-18s must be supervised by a responsible adult. Beginner-friendly D&D sessions run on a regular schedule.
 
 ### Rogues Quarter, Kentish Town
 
 *155–157 Queen's Crescent, NW5 4EA · wargaming table £18 for 4 hours · Kentish Town West*
 
+```venue-card
+What it is: A board game café and bar for wargamers
+Price: £18 a wargaming table
+How long: Four hours
+Opening times: 6pm Tue, 3pm Wed to Fri, 11am weekends
+Open until: 11pm Wed to Sat, 6pm Sun
+Where: 155–157 Queen's Crescent, NW5 4EA · Kentish Town West
+Booking: ahead | Wargaming tables book online
+Button: Book a table | https://www.roguesquarter.com/book-online
+```
+
 ![Floor-to-ceiling shelves packed with boxed board games and wargames.](../../assets/articles/board-game-cafes-london/rogues-quarter-kentish-town.jpg)
 
 *The game shelves at Rogues Quarter, Queen's Crescent. Photo: [Bryan Connolly](https://maps.google.com/maps/contrib/105542786621383177118) on Google Maps.*
 
-A board game café and bar with **6x4 foot gaming tables for wargamers**, a food and drink menu, Liberty coffee and regular Magic: The Gathering events.
+The wargaming tables are **6x4 foot**, and there are a food and drink menu, Liberty coffee and regular Magic: The Gathering events.
 
-**A wargaming table is £18 for four hours**, booked online on [its booking page](https://www.roguesquarter.com/book-online). For a board game table, message the café, email roguesquarterlondon@gmail.com or call 020 4637 3688.
-
-It opens from 6pm on Tuesdays, 3pm to 11pm Wednesday to Friday, 11am to 11pm on Saturdays and 11am to 6pm on Sundays.
+**For a board game table**, message the café, email roguesquarterlondon@gmail.com or call 020 4637 3688.
 
 ---
 
