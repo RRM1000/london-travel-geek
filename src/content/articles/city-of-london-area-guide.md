@@ -202,7 +202,7 @@ The north-west edge of the City. **Smithfield** has been a livestock and meat ma
 
 Luna Omakase on the ninth floor of 100 Liverpool Street, Pham Sushi in the Heron and the Moshi Moshi conveyor belt at Liverpool Street station are in our [sushi restaurants guide](/articles/best-sushi-restaurants-london/).
 
-Los Mochis cooks Mexican-Japanese food nine floors above Broadgate Circle, with a rooftop terrace, and SUSHISAMBA's Japanese, Brazilian and Peruvian menu is on the 38th floor of Heron Tower. Both are in our [fusion restaurants guide](/articles/best-fusion-restaurants-london/).
+Los Mochis cooks Mexican-Japanese food nine floors above Broadgate Circle, with a rooftop terrace, and SUSHISAMBA's Japanese, Brazilian and Peruvian menu is on the 38th and 39th floors of Heron Tower. Both are in our [fusion restaurants guide](/articles/best-fusion-restaurants-london/).
 
 To watch the match, Brigadiers in Bloomberg Arcade has private rooms with screens and self-pour taps, The Side Hustle on Wood Street opened in June 2026, and The Minories under the arches by Tower Hill has screens in its beer garden; all are in our [sports bars guide](/articles/best-sports-bars-london/).
 
