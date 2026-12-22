@@ -62,19 +62,46 @@ Going round a gallery alone means no negotiating: you stop at the one room you c
 
 *Trafalgar Square, WC2N 5DN · entrance via the Sainsbury Wing · free*
 
-**Every Friday the gallery stays open until 9pm and runs Friday Lates**: short talks in the rooms and life-drawing sessions, with Bar Giorgio in the Sainsbury Wing serving drinks and aperitivo. Daytime hours are 10am to 6pm. **Entry is free**; booking a free [general admission ticket](https://www.nationalgallery.org.uk/visiting/plan-your-visit) gets you fast-track entry. Our [National Gallery guide](/articles/national-gallery-guide/) has the rooms worth heading for.
+```venue-card
+Price: Free
+Opening times: 10am to 6pm, Friday to 9pm
+Best time: Friday Lates, with talks and life drawing
+Where: Trafalgar Square, WC2N 5DN, by the Sainsbury Wing
+Booking: free | A free ticket gets fast-track entry
+Button: Book a free ticket | https://www.nationalgallery.org.uk/visiting/plan-your-visit
+```
+
+**Every Friday the gallery stays open until 9pm and runs Friday Lates**: short talks in the rooms and life-drawing sessions, with Bar Giorgio in the Sainsbury Wing serving drinks and aperitivo. Our [National Gallery guide](/articles/national-gallery-guide/) has the rooms worth heading for.
 
 ### British Museum, Fridays until 8.30pm
 
 *Great Russell Street, WC1B 3DG · free*
 
-**Open 10am to 5pm daily and until 8.30pm on Fridays**: the evening is the time to walk straight to the Parthenon sculptures or the Egyptian galleries with no plan but your own. Some rooms close for maintenance on set days. **Free, with a free timed ticket advised** for priority entry at busy times; [book on the museum's visit page](https://www.britishmuseum.org/visit). The museum is closed 24 to 26 December. See our [British Museum guide](/articles/british-museum-guide/) for a route round it.
+```venue-card
+Price: Free
+Opening times: 10am to 5pm daily, Friday to 8.30pm
+Closed: 24 to 26 December
+Where: Great Russell Street, WC1B 3DG
+Booking: free | Timed ticket advised
+Button: Book a free ticket | https://www.britishmuseum.org/visit
+```
+
+**Friday evening is the time to walk straight to the Parthenon sculptures or the Egyptian galleries with no plan but your own.** Some rooms close for maintenance on set days. The free ticket gives priority entry at busy times. See our [British Museum guide](/articles/british-museum-guide/) for a route round it.
 
 ### V&A Friday Late, last Friday of the month
 
 *V&A South Kensington, Cromwell Road, SW7 2RL · free, drop in*
 
-**Performance, film, installations, talks and DJs spread through the galleries**, built around a theme. It runs on the last Friday of every month except January, May and December, so there is none in December or January and the next is in February. The museum is open until 10pm every Friday whether or not a Late is on, which makes any Friday a good night for the Cast Courts alone. **Free and drop-in**; [the V&A's Friday Late page](https://www.vam.ac.uk/info/friday-late) has the programme. Our [V&A guide](/articles/v-and-a-guide/) covers the galleries.
+```venue-card
+Price: Free
+When: Last Friday of the month, not Jan, May or Dec
+Opening times: To 10pm every Friday
+Where: Cromwell Road, SW7 2RL · South Kensington
+Booking: free | Drop in
+Button: See the programme | https://www.vam.ac.uk/info/friday-late
+```
+
+**Performance, film, installations, talks and DJs spread through the galleries**, built around a theme. The next Late is in February. The museum keeps its late hours whether or not a Late is on, which makes any Friday a good night for the Cast Courts alone. Our [V&A guide](/articles/v-and-a-guide/) covers the galleries.
 
 ![The Cast Courts at the V&A, with a full-size plaster copy of a carved pulpit and doorway behind a Renaissance statue](../../assets/articles/v-and-a-guide/cast-courts.jpg)
 
@@ -84,7 +111,15 @@ Going round a gallery alone means no negotiating: you stop at the one room you c
 
 *Bankside, SE1 9TG · open until 9pm Friday and Saturday · free*
 
-**Open until 9pm on Fridays and Saturdays, with live sessions in Tarek Atoui's Hyundai Commission in the Turbine Hall**, a sound installation that musicians play live. The next sessions are on 11 December and 15 January, free with a ticket; the [live programme page](https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui) has the line-ups and booking links. **Free.** Our [Tate Modern guide](/articles/tate-modern-guide/) covers the rest of the building.
+```venue-card
+Price: Free
+Opening times: To 9pm Friday and Saturday
+Don't miss: Live sessions in the Turbine Hall
+Where: Bankside, SE1 9TG
+Button: See the programme | https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui
+```
+
+**Tarek Atoui's Hyundai Commission in the Turbine Hall is a sound installation that musicians play live.** The next session is on 15 January, free with a ticket; the programme page has the line-ups and booking links. Our [Tate Modern guide](/articles/tate-modern-guide/) covers the rest of the building.
 
 For the Science Museum's adults-only Lates, see the [Science Museum guide](/articles/science-museum-guide/) and [science in London](/articles/science-events-london/).
 
@@ -96,21 +131,48 @@ For the Science Museum's adults-only Lates, see the [Science Museum guide](/arti
 
 *96 Euston Road, NW1 2DB · free*
 
+```venue-card
+Price: Free
+Opening times: Mon–Thu 9.30am to 8pm, Fri to 6pm, Sat to 5pm, Sun 11am to 5pm
+Don't miss: The Treasures Gallery
+Where: 96 Euston Road, NW1 2DB
+Button: Visit the website | https://www.bl.uk/visit
+```
+
 **The public floors are full of people on their own**: reading, working on laptops at the café tables, or sitting in the window seats facing the King's Library, George III's books in a glass tower in the middle of the building. The free **Treasures Gallery** has manuscripts, maps and printed books from the collection, and paid exhibitions run alongside (*Agatha Christie* is on now). A free Reader Pass gets you into the Reading Rooms if you have research to do.
 
-**Open Monday to Thursday 9.30am to 8pm, Friday until 6pm, Saturday until 5pm and Sunday 11am to 5pm.** The Treasures Gallery closes at 5pm on 3 December 2026, and **the whole St Pancras site is closed on 12 and 13 December 2026**. [The Library's visit page](https://www.bl.uk/visit) has the current hours. For other places to work, see our [laptop-friendly cafés](/articles/laptop-friendly-cafes-london/); the [King's Cross guide](/articles/kings-cross-area-guide/) covers the streets around it.
+For other places to work, see our [laptop-friendly cafés](/articles/laptop-friendly-cafes-london/); the [King's Cross guide](/articles/kings-cross-area-guide/) covers the streets around it.
 
 ### Sir John Soane's Museum, Holborn
 
 *13 Lincoln's Inn Fields, WC2A 3BP · Wednesday to Sunday, 10am to 5pm · free*
 
-**The architect's own house, packed floor to ceiling with antiquities, casts and paintings exactly as he left it in 1837.** The rooms are small and the museum lets in only as many people as fit, which suits one person better than a group. At 2pm the Picture Room's hinged panels open to show Hogarth's *A Rake's Progress*. Free 30-minute tours of the private apartments run on Wednesdays, Fridays and Sundays at 2pm, first come first served, for eight people. **Free with no booking, but closed on Mondays and Tuesdays**, and you may wait outside at busy times. [The Soane's visit page](https://www.soane.org/your-visit) has the panel times.
+```venue-card
+Price: Free
+Opening times: Wed–Sun 10am to 5pm
+Closed: Monday and Tuesday
+Best time: 2pm, when the Picture Room panels open
+Where: 13 Lincoln's Inn Fields, WC2A 3BP
+Booking: nobookings | You may wait outside at busy times
+Button: Visit the website | https://www.soane.org/your-visit
+```
+
+**The architect's own house, packed floor to ceiling with antiquities, casts and paintings exactly as he left it in 1837.** The rooms are small and the museum lets in only as many people as fit, which suits one person better than a group. At 2pm the Picture Room's hinged panels open to show Hogarth's *A Rake's Progress*. Free 30-minute tours of the private apartments run on Wednesdays, Fridays and Sundays at 2pm, first come first served, for eight people.
 
 ### The Barbican Conservatory
 
 *Barbican Centre, Silk Street, EC2Y 8DS · selected days, 28 November 2026 to 3 January 2027 · free, timed ticket*
 
-**Palms and trailing plants spilling over tiers of concrete balconies under a glass roof**, which the Barbican calls the second-biggest conservatory in London. It opens to the public only on listed days, and the 2026–27 run is 28 November 2026 to 3 January 2027. **Free, but ticketed**: book a timed slot on [the Barbican's Conservatory page](https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory), and if it shows sold out, a few day tickets are released online from 9.30am on each open day. Our [Barbican guide](/articles/barbican-centre-guide/) covers the rest of the centre.
+```venue-card
+Price: Free
+Opening times: Selected days, 28 November 2026 to 3 January 2027
+Good to know: Day tickets online from 9.30am if sold out
+Where: Barbican Centre, Silk Street, EC2Y 8DS
+Booking: ticket | Free timed slot
+Button: Book a slot | https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory
+```
+
+**Palms and trailing plants spilling over tiers of concrete balconies under a glass roof**, which the Barbican calls the second-biggest conservatory in London. The day tickets are released on each open day. Our [Barbican guide](/articles/barbican-centre-guide/) covers the rest of the centre.
 
 More free places to go are in our [galleries guide](/articles/best-galleries-london/) and [museums guide](/articles/best-museums-london/).
 
@@ -124,19 +186,42 @@ A seat in the dark facing a stage is the easiest place in London to be on your o
 
 *The Camden Head, 2 Camden Walk, N1 8DY · every night*
 
-**Free stand-up seven nights a week in a pub back room**, from open-mic nights to established comics trying out new material, run by comedians. The club also puts on cheap ticketed shows at its second venue, The Bill Murray. **Free shows can't be booked**, so arrive early on Fridays and Saturdays. Listings are on [Angel Comedy's site](https://www.angelcomedy.co.uk/).
+```venue-card
+Price: Free
+When: Every night
+Where: The Camden Head, 2 Camden Walk, N1 8DY
+Booking: nobookings | Arrive early on Fridays and Saturdays
+Button: See the listings | https://www.angelcomedy.co.uk/
+```
+
+**Free stand-up seven nights a week in a pub back room**, from open-mic nights to established comics trying out new material, run by comedians. The club also puts on cheap ticketed shows at its second venue, The Bill Murray.
 
 ### The Comedy Store, Leicester Square
 
+```venue-card
+When: Most nights; the Players on Sunday at 7.30pm
+Good to know: Bar and diner open an hour before
+Where: 1a Oxendon Street, SW1Y 4EE
+Booking: ahead
+Button: Visit the website | https://london.thecomedystore.co.uk/
+```
+
 *1a Oxendon Street, SW1Y 4EE*
 
-**The club that has run since 1979**, with stand-up line-ups most nights and the Comedy Store Players, the long-running improv troupe with Josie Lawrence among its regulars, on Sundays at 7.30pm. Through December most of the stand-up nights are *Christmas Best in Stand Up*. Doors, bar and diner open an hour before the show. **Book ahead** on [the Comedy Store's site](https://london.thecomedystore.co.uk/). Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
+**The club that has run since 1979**, with stand-up line-ups most nights and the Comedy Store Players, the long-running improv troupe with Josie Lawrence among its regulars, on Sundays. Through December most of the stand-up nights are *Christmas Best in Stand Up*. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
 
 ### Prince Charles Cinema, Leicester Square
 
+```venue-card
+What's on: Cult films, sing-alongs and movie marathons
+Price: Membership £15 a year, £8 weekday matinees
+Where: 7 Leicester Place, WC2H 7BY
+Button: See the membership | https://princecharlescinema.com/membership/
+```
+
 *7 Leicester Place, WC2H 7BY*
 
-**Repertory cinema off Leicester Square showing cult films, 35mm and 70mm prints, sing-alongs and movie marathons**. **A year's membership is £15**: at least £2.50 off one ticket a screening, £8 weekday matinees, £1 member screenings and 15% off at the bar. Details on [the PCC's membership page](https://princecharlescinema.com/membership/).
+**Repertory cinema off Leicester Square showing cult films, 35mm and 70mm prints, sing-alongs and movie marathons**. Members get at least £2.50 off one ticket a screening, £1 member screenings and 15% off at the bar.
 
 ![The Prince Charles Cinema on Leicester Place, with its vertical CINEMA sign and a white marquee reading "I assure you we are open"](../../assets/articles/things-to-do-alone-london/prince-charles-cinema.jpg)
 
@@ -144,9 +229,17 @@ A seat in the dark facing a stage is the easiest place in London to be on your o
 
 ### BFI Southbank
 
+```venue-card
+Price: £4 for any film if you are 16 to 25
+Opening times: Seven days a week
+Don't miss: The free Mediatheque, between films
+Where: Belvedere Road, SE1 8XT
+Button: See the programme | https://www.bfi.org.uk/bfi-southbank
+```
+
 *Belvedere Road, South Bank, SE1 8XT*
 
-**Four screens open seven days a week, on the river by Waterloo Bridge**, with programme notes to read for each screening. Between films, the **BFI Mediatheque** lets you watch the BFI's archive of film and television for free, and the BFI Reuben Library is free to everyone. **Tickets are £4 for any film if you are 16 to 25**; BFI membership, from £44, gets priority booking for previews and festivals. [The BFI Southbank page](https://www.bfi.org.uk/bfi-southbank) links to the programme. Our [cinemas guide](/articles/best-cinemas-london/) and [cinema deals](/articles/cinema-deals-london/) cover the rest.
+**Four screens open seven days a week, on the river by Waterloo Bridge**, with programme notes to read for each screening. Between films, the **BFI Mediatheque** lets you watch the BFI's archive of film and television for free, and the BFI Reuben Library is free to everyone. BFI membership, from £44, gets priority booking for previews and festivals. Our [cinemas guide](/articles/best-cinemas-london/) and [cinema deals](/articles/cinema-deals-london/) cover the rest.
 
 ![The glass front of BFI Southbank under Waterloo Bridge, lettered with Cinemas, BFI Mediatheque, BFI Reuben Library, BFI Shop and BFI bar & kitchen](../../assets/articles/things-to-do-alone-london/bfi-southbank.jpg)
 
@@ -198,13 +291,30 @@ Lane swimming needs no partner, and both of these pools stay open through the wi
 
 *Gordon House Road, Hampstead Heath · open 365 days a year*
 
-**A 60-metre, unheated, open-air pool**; the water temperature is shown at the pool and online, and in winter it is a cold swim. The lido sauna reopened on 17 October 2026, with its own sessions. **Booking is needed in summer only, and the lido is cashless.** [The City of London's lido page](https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido) has the hours and sauna sessions.
+```venue-card
+Opening times: 365 days a year
+Good to know: Unheated and cashless, with a sauna
+Where: Gordon House Road, Hampstead Heath
+Booking: easy | Needed in summer only
+Button: Visit the website | https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido
+```
+
+**A 60-metre, unheated, open-air pool**; the water temperature is shown at the pool and online, and in winter it is a cold swim. The lido sauna reopened on 17 October 2026, with its own sessions.
 
 ### Brockwell Lido, Herne Hill
 
 *Brockwell Park, Dulwich Road, SE24 0PA · open all year*
 
-**A 50-metre outdoor pool in Brockwell Park**, with a sauna, steam room and café. **An adult swim is £9.50**, booked as a session on [Active Lambeth's Brockwell Lido page](https://active.lambeth.gov.uk/locations/brockwell-lido/), which also shows the live pool temperature.
+```venue-card
+Price: Adult swim £9.50
+Opening times: All year
+Good to know: Sauna, steam room and café
+Where: Brockwell Park, Dulwich Road, SE24 0PA
+Booking: ahead | Swims are booked as sessions
+Button: Book a session | https://active.lambeth.gov.uk/locations/brockwell-lido/
+```
+
+**A 50-metre outdoor pool in Brockwell Park**. Its booking page shows the live pool temperature.
 
 ![Swimmers doing lengths in the blue outdoor pool at Brockwell Lido on a sunny winter day, with bare trees and the lido's brick buildings behind](../../assets/articles/things-to-do-alone-london/brockwell-lido.jpg)
 
