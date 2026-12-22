@@ -94,7 +94,7 @@ Lunch: Tuesday, Wednesday and Saturday
 Dinner: Tuesday to Saturday
 Good to know: No photos
 Where: 12 Jerusalem Passage, EC1V 4JP
-Booking: hard | Opens Mondays at 12pm for the following week
+Booking: hard | Tables released Mondays at noon, for the following week
 Button: Book a table | https://www.sevenrooms.com/reservations/sushitetsu
 ```
 

@@ -167,7 +167,7 @@ Opening times: Mon–Sat noon to 3.30pm and 6pm to 10.30pm, Sun noon to 7.30pm
 To drink: Bring your own bottle
 Minimum order: A main and a side
 Where: Marylebone Lane, 5 min from Bond Street
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://www.goldenhindrestaurant.com/
 ```
 
@@ -210,7 +210,7 @@ Price: £12 to £22 a head
 Opening times: Mon–Thu noon to 9pm, Fri–Sat noon to 10pm, Sun noon to 8pm
 Outdoor tables: On a Covent Garden side street
 Where: 4 min from Covent Garden
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://www.rockandsoleplaice.com/
 ```
 
@@ -232,7 +232,7 @@ Price: Fish and chips from £24 in the restaurant, £12 to take away
 Opening times: Mon–Sat noon to 10pm, Sun noon to 7pm
 Halal: All seven fish
 Where: Lisson Grove, 2 min from Marylebone
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/theseashelloflissongrove/reservations/create/search/
 ```
 
@@ -251,7 +251,7 @@ Opening times: 11.30am to 9pm, Fri–Sat to 10pm
 Vegan: Plant-based fish and chips
 Good for: Dinner before a show
 Where: 6 min from Oxford Circus
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://www.goldenunion.co.uk/
 ```
 
@@ -292,7 +292,7 @@ Price: £12 to £22 a head
 Opening times: Mon–Sat 11.30am to 10pm, Sun noon to 9pm
 Grilled fish: £1.50 extra
 Where: Muswell Hill
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Book a table | https://www.toffsfish.co.uk/book
 ```
 
@@ -569,7 +569,7 @@ What to order: Cod or haddock fillet
 Price: £13.90 a fillet
 Also on the menu: Grilled fish and Turkish wraps
 Where: 424–426 Kingsland Road
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://www.faulknersfishandchips.co.uk/
 ```
 

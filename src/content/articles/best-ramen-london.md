@@ -461,7 +461,7 @@ Price: Bowls £29.90 to £49.50
 Opening times: Mon 11:30 to 21:00, Tue–Sat to 22:30, Sun to 18:00
 Cover charge: £1 a person
 Where: Harrods ground floor, 6 min from Knightsbridge
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/kinoyaramenbar
 ```
 

@@ -325,14 +325,14 @@ From the Four Legs team, who ran the kitchen at The Compton Arms before opening 
 
 The workaround is the bar: you can walk in for a drink and **the Dexter cheeseburger**, the dish Hot Dinners sends you for.
 
-### The Audley, Mayfair — no bookings, and a lobster pie
+### The Audley, Mayfair — no bookings, and a London rarebit
 
 *££ · Bond Street · Cited by 9 sources · #15 of 50, Evening Standard*
 
 ```venue-card
-What to order: Mount St. lobster pie
+What to order: London rarebit, £12, or the burger dip, £18
 Opening times: From 11am daily
-Kitchen: Noon to 10pm, Sundays to 9pm
+Kitchen: Noon to 10pm daily
 Payment: No cash
 Nearest station: Bond Street
 Booking: nobookings | Walk-ins only
@@ -342,7 +342,7 @@ Booking: nobookings | Walk-ins only
 
 *Inside The Audley.*
 
-A ground-floor pub below the Mount St. Restaurant, with a menu from the same kitchen: a London rarebit, a prawn Marie Rose sandwich, chicken, ham and leek pie, and executive chef Jamie Shears' **Mount St. lobster pie**.
+A ground-floor pub below the Mount St. Restaurant, with pub food from the same executive chef, Jamie Shears: sausage rolls, **London rarebit**, haddock and chips at £26, and a pie of the season with mash at £24.
 
 Harrison Webb included it in his film on London's most expensive pubs.
 

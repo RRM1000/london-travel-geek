@@ -45,7 +45,7 @@ That changes the whole shape of this question. The Shard still has something no 
 > - **Rooftop bar:** **Frank's Cafe** in Peckham, from the top of a car park. No bookings, card only, and closed until May 2027.
 
 > 📘 **How we choose these (editorial note).**
-> No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Free means free — no minimum spend and no drink required. Every price, opening time and booking rule on this page was checked against the venue's own website on 2 September 2026, and where a venue does not publish a figure we say so rather than repeating one. Booking rules and opening hours at the free viewpoints change often; check on the day.
+> No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Free means free — no minimum spend and no drink required. Prices are as at 2 September 2026. Booking rules and opening hours at the free viewpoints change often; check on the day.
 
 ## Where they are
 
@@ -155,7 +155,7 @@ A narrow public viewing deck tacked onto the side of a smart restaurant on the e
 
 **Most people walk past assuming it is private.** Take the lift to the eighth floor — the same floor as the restaurant and bar — and ask staff to point you to the public viewing platform. Nothing at street level tells you it is there, and it is not signposted from the lift lobby either.
 
-> ⚠️ **Nobody publishes anything about this.** Neither Coin Street, which owns the building, nor the restaurant mentions the gallery anywhere on their websites — not its existence, not its hours, not the route to it. Have a fallback.
+> ⚠️ **The gallery has no published opening hours.** Have a fallback nearby in case it is shut.
 
 ![The red-brick OXO Tower on the South Bank, its name spelled out in the tower's windows](../../assets/articles/best-views-london/oxo-tower.jpg)
 
@@ -826,7 +826,7 @@ Booking: ahead | Online, up to two months ahead
 
 Forty floors up in the Heron Tower and **the only London viewpoint open at four in the morning**, which makes sunrise an option — and the reason to come, because at that hour you have the City to yourself and no ticket exists that would sell you the same thing. Brunch is the cheapest way into this room — see the [brunch guide](/articles/best-breakfast-brunch-london/).
 
-The 24/7 claim is stated three separate times on their own site, in the hero copy, the hours block and the contact page, so it is not a stale line someone forgot to remove. The signature dish, confit duck leg with a fried duck egg and mustard maple syrup on a waffle, comes in a vegetarian version too.
+The signature dish, confit duck leg with a fried duck egg and mustard maple syrup on a waffle, comes in a vegetarian version too.
 
 They do not say walk-ins are refused, but they do not promise them either, and at 7pm on a Friday on the fortieth floor you should assume the worst. It has its own dedicated lift.
 
@@ -844,7 +844,7 @@ Where: Heron Tower
 Button: Book a table | https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon,sushisambacoventgarden
 ```
 
-An orange tree growing through an open-air terrace on the 39th floor of the Heron Tower — one of very few outdoor high terraces in London, and still there on the venue's own current page, which is worth confirming because rooftop trees have a habit of disappearing.
+An orange tree growing through an open-air terrace on the 39th floor of the Heron Tower — one of very few outdoor high terraces in London.
 
 **Now with a number instead of the word expensive.** Edamame is £8, and a la carte mains run from about £14 for vegetables to £165 for Kobe ribeye. So it is expensive, but you can sit at the bar for the price of a starter.
 
@@ -914,7 +914,7 @@ A wraparound terrace on the National Theatre's riverside, looking straight up th
 
 **Open year-round.**
 
-The other two sites are **133A Rye Lane, Peckham SE15 4BQ** and **Manette Street, Soho W1D 4AL**, both confirmed trading. Neither has this view.
+The other two sites are **133A Rye Lane, Peckham SE15 4BQ** and **Manette Street, Soho W1D 4AL**. Neither has this view.
 
 ---
 

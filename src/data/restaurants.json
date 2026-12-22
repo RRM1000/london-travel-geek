@@ -3698,7 +3698,7 @@
    "station": "Tottenham Court Road",
    "walkMin": 5,
    "price": "££",
-   "bookingUrl": "https://www.sevenrooms.com/explore/japescamden/reservations/create/search/",
+   "bookingUrl": "https://www.sevenrooms.com/explore/japessoho/reservations/create/search/",
    "website": "http://www.japes.uk/",
    "goodFor": [
     "date",
@@ -15149,7 +15149,7 @@
    "lng": -0.196715,
    "station": "Notting Hill Gate",
    "walkMin": 2,
-   "price": "££££",
+   "price": "£££",
    "booking": "weeks",
    "bookingUrl": "https://www.losmochis.co.uk/reservations",
    "website": "https://www.losmochis.co.uk/nh/notting-hill",

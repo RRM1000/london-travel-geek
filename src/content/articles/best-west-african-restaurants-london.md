@@ -163,7 +163,7 @@ What to order: The tasting menu; look for the smoked jollof rice
 Price: £395, or £180 for the shorter menu
 Opening times: Dinner Mon–Fri, lunch Wed–Fri
 Where: 180 Strand, WC2R 1EA
-Booking: hard | Opens on the 1st of each month at noon, two months ahead
+Booking: hard | Tables released on the 1st of each month at noon, two months ahead
 Button: Visit the website | https://ikoyilondon.com/
 ```
 

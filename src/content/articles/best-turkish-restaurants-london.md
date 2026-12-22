@@ -78,7 +78,7 @@ Lunch: Sandwiches, Thursday and Friday
 Groups: Set menu for seven or more
 To drink: Wine list
 Where: Dalston, a short walk from Mangal 1
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 Joint most-cited in this guide. The Infatuation calls it a classic Turkish restaurant doing things a bit differently; Time Out describes it as refined but endlessly satisfying. Ali Dirik opened Mangal 1 in 1991 and Mangal II in 1994; his sons Ferhat and Sertaç Dirik run it now.
@@ -190,7 +190,7 @@ Price: £15 to £35 a head
 Also: Stone-oven pides, soups and chicken wings
 To drink: Wine and spirits
 Where: Green Lanes, near Harringay Green Lanes
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 **Family-run since 2002.** Time Out calls it an undeniable leader among London's Turkish restaurants.
@@ -211,7 +211,7 @@ Price: £15 to £35 a head
 Opening times: Daily from noon, Mon to 10pm, Tue–Sun to 11pm
 To drink: Efes, rakı and Turkish wine
 Where: 553 Green Lanes, Harringay
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Book a table | https://kofteci-metin.orin.app/reservation/new-reservation
 ```
 
@@ -254,7 +254,7 @@ To start: Lahmacun, £6.90
 Opening times: Daily, 9am to 1am
 Good for: Mixed groups, as the menu is broad
 Where: Grand Parade, Harringay
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 A family-run ocakbaşı, going since 1991.
@@ -320,7 +320,7 @@ Price: £15 to £35 a head
 To drink: Bring your own wine, no corkage
 Opening times: Mon–Thu from 4pm, Fri–Sun from noon
 Where: 194 Stoke Newington High Street
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://www.19numaraboscirrik2.co.uk/
 ```
 
@@ -452,7 +452,7 @@ Price: £40 to £70 a head
 Opening times: Daily from noon, to 11pm, Fri–Sat to midnight
 Good for: Anyone who doesn't want a grill house
 Where: 10–12 Crawford Street, 5 min from Baker Street
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/ishtar/reservations/create/search/
 ```
 
@@ -555,7 +555,7 @@ What to order: Mezze, then grilled meat or fish
 Price: £15 to £35 a head
 Payment: Card only
 Where: 1 Finsbury Avenue, Broadgate
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 The third of Harden's three City Turkish rooms; no other source in this guide names it.

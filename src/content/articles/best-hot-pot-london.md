@@ -247,7 +247,7 @@ What to order: All-you-can-eat Sichuan pot and grill
 Price: £20 to £40 a head
 Good for: Groups split between hot pot and barbecue
 Where: East India Dock Road, Poplar
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 The hot pot has a spicy butter base, and a Korean charcoal grill is built into the same table. You grill while the pot comes up to heat, then swap.
@@ -267,7 +267,7 @@ What to order: Hainanese coconut chicken pot
 Price: £20 to £40 a head
 Good for: No heat at all
 Where: Two doors from Super Three, Poplar
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 The beef tallow arrives moulded into the shape of a bear and melts into the broth in front of you. The reason to come is the coconut chicken pot, which is sweet, clear and gentle.
@@ -372,7 +372,7 @@ What to order: Old Beijing pot and charcoal skewers
 Price: £20 to £40 a head
 Good for: A meal if you are already east
 Where: Isle of Dogs
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 The other copper pot in this guide, and the cheaper one. The northern menu also has chive boxes and guo bao rou, pork in a sweet-sour batter.
@@ -413,7 +413,7 @@ What to order: Yang xie zi, lamb spine hot pot
 Price: £20 to £40 a head
 Opening times: Noon to 2pm and 5pm to 10.30pm
 Where: Limehouse
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://shanshuijian.co.uk/
 ```
 
@@ -478,7 +478,7 @@ What to order: Hand-made fish balls
 Price: £20 to £40 a head
 Good for: Your own pot and spice level
 Where: Shepherd's Bush, near Tian Fu
-Booking: ahead | Takes bookings
+Booking: ahead
 ```
 
 This is the mini hot pot: one pot per person at a shared table, rather than one for the table.

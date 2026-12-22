@@ -366,11 +366,11 @@ The Covent Garden site is on the Opera Terrace, on top of the Market Building, a
 
 *Los Mochis Notting Hill.*
 
-*££££ · Japanese-Mexican · Cited by 1 source*
+*£££ · Japanese-Mexican · Cited by 1 source*
 
 ```venue-card
 What to order: Maki alongside ceviche and tacos
-Price: £120 and over a head
+Price: Maki £13 to £26; tasting menu £105
 Opening times: Daily, with breakfast from 9.30am Sat–Sun
 Good for: A rooftop terrace
 Second site: 100 Liverpool Street, 9th floor

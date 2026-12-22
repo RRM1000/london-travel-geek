@@ -400,7 +400,7 @@ Price: £15 to £35 a head
 Deal: Pasta and wine £20, weekdays from 5:30pm
 Other sites: Shoreditch, Battersea and Richmond
 Where: Islington Green, 4 min from Angel
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Book a table | https://nocirestaurant.co.uk/book-a-table/
 ```
 

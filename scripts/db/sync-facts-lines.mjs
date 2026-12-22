@@ -8,9 +8,12 @@
 //   the place        the part after the price: attributes "Facts Line".place, else the nearest station (with --place)
 //   the hours        the part that holds a time of day: attributes "Facts Line".hours
 //   the walk         the part that says how far the station is: attributes "Facts Line".walk
-//   the postcode     wherever one is printed: places.postcode
+//   the postcode     wherever one is printed: places.postcode (with --postcode: a guide may list another branch)
+//   the booking link the [book a table](...) part, from places.booking_url (with --link)
 //
-//   node scripts/db/sync-facts-lines.mjs <guide> "<Venue>" ["<Venue>" ...] [--place] [--write]
+//   node scripts/db/sync-facts-lines.mjs <guide> "<Venue>" ["<Venue>" ...] [--place] [--link] [--postcode] [--heading="<text>"] [--write]
+//
+// --heading finds the entry when the guide's heading starts differently from the database name.
 //
 // Run it from a folder with work/.env (see lib.mjs). LTG_SITE names the site folder when that is somewhere else.
 import fs from "node:fs";
@@ -29,12 +32,15 @@ const lines = raw.split(/\r?\n/);
 const client = await connect();
 let changed = 0, failed = 0;
 
+const headingArg = args.find((a) => a.startsWith("--heading="))?.slice(10);
+
 for (const venue of venues) {
+  const wanted = (headingArg ?? venue).toLowerCase().replace(/^the /, "");
   const { rows: [row] } = await client.query(
-    `select id, name, price_band, postcode, nearest_station, attributes->'Facts Line' as line from places
+    `select id, name, price_band, postcode, booking_url, nearest_station, attributes->'Facts Line' as line from places
      where lower(name) = lower($1) and duplicate_of is null and category <> 'hotel' order by recommended desc, id limit 1`, [venue]);
-  const h = lines.findIndex((l) => /^#{2,3} /.test(l) && l.replace(/^#+ (\d+\. )?/, "").toLowerCase().replace(/^the /, "").startsWith(venue.toLowerCase().replace(/^the /, "")));
-  const end = lines.findIndex((l, i) => i > h && /^#{1,3} /.test(l));
+  const h = lines.findIndex((l) => /^#{2,4} /.test(l) && l.replace(/^#+ (\d+\. )?/, "").toLowerCase().replace(/^the /, "").startsWith(wanted));
+  const end = lines.findIndex((l, i) => i > h && /^#{1,4} /.test(l));
   // A photo caption is italic too: the facts line is the one with separators.
   const at = h < 0 ? -1 : lines.findIndex((l, i) => i > h && (end < 0 || i < end) && /^\*[^*].* · .*\*$/.test(l.trim()));
   if (!row || at < 0) { console.log(`  ! ${venue}: ${row ? "no facts line in the guide" : "not in the database"}`); failed++; continue; }
@@ -52,7 +58,8 @@ for (const venue of venues) {
     const w = parts.findIndex((p) => / min(utes?)? from /.test(p));
     if (w >= 0) parts[w] = row.line.walk;
   }
-  if (row.postcode) parts.forEach((p, i) => { if (!p.includes("](")) parts[i] = p.replace(/\b[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}\b/, row.postcode); });
+  if (flags.has("--postcode") && row.postcode) parts.forEach((p, i) => { if (!p.includes("](")) parts[i] = p.replace(/\b[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}\b/, row.postcode); });
+  if (flags.has("--link") && row.booking_url) parts.forEach((p, i) => { parts[i] = p.replace(/^\[(book a table|reserve)\]\([^)]*\)$/, `[$1](${row.booking_url})`); });
   const next = `*${parts.join(" · ")}*`;
   if (next === lines[at].trim()) { console.log(`  = ${venue}`); continue; }
   console.log(`  ${venue}\n    - ${lines[at].trim().slice(0, 150)}\n    + ${next.slice(0, 150)}`);

@@ -513,7 +513,7 @@ Baked in blue steel pans so the cheese caramelises against the edge — crunchy 
 
 #### Japes, Soho
 
-*££ · Soho · 22–25 Dean Street · Cited by 5 sources · #19 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/japescamden/reservations/create/search/)*
+*££ · Soho · 22–25 Dean Street · Cited by 5 sources · #19 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/japessoho/reservations/create/search/)*
 
 ```venue-card
 What to order: Chicago deep dish, or the "London Style"

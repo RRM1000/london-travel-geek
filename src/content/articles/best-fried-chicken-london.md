@@ -241,7 +241,7 @@ Wings: £10 for six
 Express lunch: £12.75, Mon–Fri noon to 3pm
 Good for: Groups, or sitting down without a queue
 Where: Liverpool Street, Soho, King's Cross, Finsbury Park, Canary Wharf
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://coqfighter.com/
 ```
 

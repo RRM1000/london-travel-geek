@@ -72,7 +72,7 @@ In the order this guide covers them, not a ranking.
 | **Cavita** | Marylebone | ££££ | Book; closed Monday | Dinner or brunch menu |
 | **Santo Remedio** | Bermondsey | £££ | Book | Guacamole with grasshoppers, mole xiqueño short rib |
 | **Cometa** | Fitzrovia | £££ | Book; closed Sunday and Monday | Prawn ceviche, crab chilpachole rice |
-| **Los Mochis** | Notting Hill | ££££ | Book | Sashimi, ceviche, tiradito, tacos |
+| **Los Mochis** | Notting Hill | £££ | Book | Sashimi, ceviche, tiradito, tacos |
 | **Mestizo** | Euston | £££ | Book online | Tequila list, Mexican menu |
 | **Ixchel** | Chelsea | £££ | Book; walk-ins welcome; open daily | Tacos, ceviche, tequila bar; £28 three-course lunch Monday to Friday |
 | **El Pastor** | Borough, Soho, King's Cross, Battersea | ££ | Bookings and walk-ins | Tacos al pastor off the trompo |
@@ -129,7 +129,7 @@ Next to the dining room, the agave-led Mezcaleria bar serves antojitos and a dri
 
 ```venue-card
 What to order: The dinner or brunch menu
-Price: £90 and over a head
+Price: Tacos £17 to £42 a plate; tasting menu £105
 Last booking: 10.30pm
 Closed: Monday
 The bar: Maya Hi Fi, Tue–Sat until 12.30am
@@ -198,11 +198,11 @@ Reviews quoted on its own site pick out the **prawn, burnt mandarin and ginger c
 
 ### Los Mochis, Notting Hill
 
-*££££ · Japanese-Mexican · Cited by 2 sources*
+*£££ · Japanese-Mexican · Cited by 2 sources*
 
 ```venue-card
 What to order: Sashimi, tiradito and tacos
-Price: £90 and over a head
+Price: Tacos £17 to £42 a plate; tasting menu £105
 Opening times: Mon–Fri 12pm to 3.30pm and 5pm to midnight, Sat 9.30am to midnight, Sun 9.30am to 11pm
 Where: Farmer Street, Notting Hill; also 100 Liverpool Street
 Booking: ahead

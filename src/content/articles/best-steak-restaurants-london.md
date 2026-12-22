@@ -355,7 +355,7 @@ What to order: Scottish beef, dry-aged on site
 Price: £15 to £35 a head
 Good for: A walk-in pint in the downstairs pub
 Where: 3 min from Piccadilly Circus
-Booking: hard | Opens Thursdays at 10.30am, for the next three weeks
+Booking: hard | Tables released Thursdays at 10.30am, three weeks ahead
 Button: Visit the pub's site | https://devonshiresoho.co.uk/
 ```
 

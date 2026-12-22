@@ -223,7 +223,7 @@ Cross Piccadilly and you are in it. There are no formal flowerbeds, just trees a
 The three stops built for it:
 
 - **The Grosvenor Square kiosk** (£) at stop eight — sandwiches, cakes, ice cream and barista coffee, 8am to 5pm daily (4pm in winter), with benches in the garden.
-- **The Audley** (££) at stop nine — a restored Victorian pub, **walk-ins only**. Food runs Monday to Saturday noon to 10pm and Sunday noon to 9pm, with a roast on Sundays.
+- **The Audley** (££) at stop nine — a restored Victorian pub, **walk-ins only**. Food runs from noon to 10pm every day, with a roast on Sundays.
 - **Ye Grapes** (£) at stop ten — food at weekday lunchtimes (noon to 3.30pm) and evenings, and noon to 9pm at weekends.
 
 For dinner, the [Fitzrovia guide's table](/articles/fitzrovia-area-guide/#where-to-eat-and-drink) covers Charlotte Street, and the [Mayfair guide](/articles/mayfair-area-guide/#where-to-eat-and-drink) the other end.

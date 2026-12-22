@@ -215,7 +215,7 @@ What to order: Xiao long bao, in fives or tens
 Good for: Vegans, with mushroom and truffle dumplings
 Where: Henrietta Street, Covent Garden · 5 min from Covent Garden; four more
 Booking: ahead | Weeks ahead; some tables held for walk-ins
-Button: Book a table | https://www.sevenrooms.com/reservations/dintaifungcanarywharf/?venues=dintaifungcanarywharf,dintaifungkingscross,dintaifungcentrepoint,dintaifunglondon,dintaifungatselfridges
+Button: Choose a branch and book | https://www.sevenrooms.com/reservations/dintaifungcanarywharf/?venues=dintaifungcanarywharf,dintaifungkingscross,dintaifungcentrepoint,dintaifunglondon,dintaifungatselfridges
 ```
 
 Din Tai Fung has four London restaurants: Covent Garden on Henrietta Street, Centre Point on St Giles Square, Canary Wharf in Crossrail Place and the fourth floor of Selfridges. A fifth, at 1 Lewis Cubitt Walk in King's Cross, opened on 1 December 2026.

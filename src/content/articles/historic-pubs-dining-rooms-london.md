@@ -460,10 +460,10 @@ Rebuilt in 1741 and licensed in 1754, though the pub itself says an inn has stoo
 What to see: Gilded glass and three painted panels
 What to eat: Toasties and pies
 Price: ££
-Opening times: Mon to Fri 11am to 11pm, Sat noon to 8pm
+Opening times: Mon to Fri 11am to 11pm, Sat noon to 8pm, closed Sun
 Listed: Grade II
 Where: 126 Newgate Street
-Booking: ahead | Closed Sundays
+Booking: ahead
 Button: Visit the pub's site | https://viaducttavern.co.uk/
 ```
 

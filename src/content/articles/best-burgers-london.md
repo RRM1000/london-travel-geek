@@ -337,7 +337,7 @@ Reviewers describe bavette offcuts seared in beef dripping and Lyonnaise onions 
 
 ### Blacklock, Shoreditch and across London
 
-*£££ · 28–30 Rivington Street, EC2A 3DZ · book ahead · Cited by 5 sources · [book a table](https://theblacklock.com/)*
+*££ · 28–30 Rivington Street, EC2A 3DZ · book ahead · Cited by 5 sources · [book a table](https://theblacklock.com/)*
 
 ```venue-card
 What to order: Double cheeseburger "Blacklocked"
