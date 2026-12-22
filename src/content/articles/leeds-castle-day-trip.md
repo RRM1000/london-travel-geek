@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 > 💡 **The Short Version:** **Book a tour** if you also want Canterbury and Dover: **From London: Leeds Castle, Canterbury Cathedral & Dover** is **£105** for 10 hours (4.4 from 814 reviews), and the **Leeds Castle, Canterbury, Dover and Greenwich** tour is **£105** (4.7 from 125 reviews). A tour saves the train and the taxi, but leaves an hour or two at each stop. **On your own**, take the **train from Victoria to Bearsted (70 to 75 minutes)**, a **taxi of 5 minutes** and an **Explorer ticket at £34.50**, which is valid for a year. **Winter hours are short:** the Castle closes at 15:30 until 19 November and 15:00 after that.
 
+```book-box
+Title: Ways to book Leeds Castle
+Option: With a Thames cruise | Leeds Castle, Canterbury, Dover, Greenwich | £105 | Fast-track entry, the White Cliffs by coach and a cruise from Greenwich. 10 hours. 4.7 from 125 reviews. | Check dates | 1309
+Option: Three stops | Leeds Castle, Canterbury and Dover | £105 | 10 hours, with an hour or two at each stop. 4.4 from 814 reviews. | Check dates | 2257
+Option: Early entry | Leeds Castle, mead tasting and a boat ride | £109 | Early into the castle, Canterbury Cathedral entry, Dover and Greenwich. 10 hours. | Check dates | 969
+Option: More time there | Train, taxi and castle ticket | £34.50 plus travel | Train to Bearsted and a 5-minute taxi. The ticket lasts a year, 20% off with a same-day train ticket. | See how it works | #by-train-to-bearsted-then-a-taxi
+Note: Prices are for one adult. The castle and grounds open at weekends only from 4 January to 11 February 2027.
+```
+
 > ⚠️ **Leeds Castle's winter closures catch people out.** The Castle is closed from 6 to 11 November 2026 and on 4 and 5 January 2027. From Monday 4 January to Thursday 11 February 2027 the castle and grounds open at weekends only, and everything is shut on Christmas Day.
 
 ## Opening hours

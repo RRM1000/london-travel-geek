@@ -36,11 +36,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 > - **Cheaper for Scotland:** the train to Edinburgh (Advance singles from **£41.40**), then a **£190 to £221** three-day Highlands tour from Edinburgh.
 > - **A week:** the **£935** seven-day England and Scotland tour.
 
-**Book a multi-day tour:**
-
-- **£323** — <a href="https://www.getyourguide.com/activity/-t403357?partner_id=WWP7I0R&amp;cmp=multi-day-tours-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge, Bath and Oxford in two days</a>, with a Cotswold village
-- **£349** — <a href="https://www.getyourguide.com/activity/-t394999?partner_id=WWP7I0R&amp;cmp=multi-day-tours-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Two days in the Cotswolds, Bath and Stonehenge</a>, small group
-- **£899** — <a href="https://www.getyourguide.com/activity/-t799448?partner_id=WWP7I0R&amp;cmp=multi-day-tours-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Three-day Edinburgh Castle and Loch Ness rail tour</a>, from King's Cross
+```book-box
+Title: Ways to book a multi-day tour
+Option: Two days | Windsor, Stonehenge, Bath and Oxford | £323 | A hotel night and a Cotswold village. Windsor Castle and the Roman Baths are usually extra. | Check dates | 403357
+Option: Small group | The Cotswolds, Bath and Stonehenge | £349 | Two days with the hotel night included. | Check dates | 394999
+Option: Scotland by train | Edinburgh Castle and Loch Ness | £899 | Three days from King's Cross: trains, two hotel nights, castle entry and a Highlands day tour. | Check dates | 799448
+Option: Cheaper for Scotland | Skye and the Highlands from Edinburgh | £190 | Three days by coach. The train up is extra, from £41.40 each way booked ahead. | Check dates | 94986
+Note: Prices are for one person in December 2026.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="799448" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

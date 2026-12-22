@@ -42,6 +42,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **With children:** a Brigit's **Paddington**, **Peppa Pig** or **PAW Patrol** bus, £48 on GetYourGuide.
 > - **A sit-down meal under glass:** **Bustronome**, £75, runs on Tuesdays, Wednesdays and Thursdays.
 
+```book-box
+Title: Ways to book a tea bus
+Option: Vintage Routemaster | Great British Afternoon Tea Bus | £47 | 90 minutes on a route that takes in Tower Bridge and Big Ben. 4.7 from 1,141 reviews. | Check dates | 860156
+Option: Fizz included | Tea bus with Prosecco | £49 | A glass of Prosecco or a soft drink with the tea. 90 minutes, past the Tower and St Paul's. | Check dates | 267952
+Option: With children | Paddington bus | £48 | From Trafalgar Square, ages 5 and over. Under-5s can go on the Peppa Pig and PAW Patrol buses. | Check dates | 433305
+Option: Book direct | Brigit's Bakery classic | From £45 | 90 minutes from Victoria Coach Station. Non-refundable, with a £5.50 fee per table. | Visit Brigit's site | https://b-bakery.com/london/bus-tours/afternoon-tea-bus-london
+Note: Prices are for one adult. None of the buses lets you hop off.
+```
+
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. No operator paid to be included. GetYourGuide prices are the lowest adult price for the standard option and move with the date. Operator prices are from the operator's own site.
 
 ## The tours side by side

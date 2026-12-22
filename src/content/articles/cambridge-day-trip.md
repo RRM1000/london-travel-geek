@@ -37,6 +37,15 @@ Contactless does not work at Cambridge station, and a contactless fare forfeits 
 
 > 💡 **The Short Version:** **King's Cross, 49 minutes**, Off-Peak return **£32.40**, Advance singles from **£15.20**. **Liverpool Street is cheaper at £27.50** but takes 1h25. **Oyster and contactless are not valid.** **King's College £15.75** booked early (£16.75 on peak dates), **St John's £17** but open to paying visitors only from 5 December to 18 January, **Queens' £5**, and **Trinity does not admit the public to its courts** — £10 for a Porter-led tour. The **Fitzwilliam Museum is free**, the **Botanic Garden £7.74** in advance, the **Round Church £3.50**. **Punting is £28.50 an hour** for a whole self-hire punt, or **from £41** chauffeured. **Never buy punting from someone on King's Parade** — touting is a criminal offence in Cambridge and those sellers are unlicensed. Last direct train back **23:51**. **Or let a student show you round** — the <a href="https://www.getyourguide.com/activity/-t91614?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£23 alumni walking tour</a> takes 1½ to 2½ hours with a current student or graduate, though King's College Chapel costs extra.
 
+```book-box
+Title: Ways to book a day in Cambridge
+Option: Walk and river | Walking tour and chauffeured punt | £55 | 2¾ to 3¾ hours with a student or graduate, 45 minutes of it on the river. Starts in Cambridge. | Check dates | 146070
+Option: Guided walk | Walking tour by alumni | £23 | 1½ to 2½ hours. Starts in Cambridge. 4.7 from 1,427 reviews. | Check dates | 91614
+Option: From London | Cambridge and Thaxted by minibus | £84 | 9½ hours from Victoria in a 16-seat minibus. Entrance fees and lunch are extra. | Check dates | 799068
+Option: Cheapest way there | Train from King's Cross | £32.40 return | 49 minutes on the fast train, off-peak. Add a tour once you are there. | See the trains | #the-train-and-the-49-minute-one
+Note: Prices are for one adult in November 2026.
+```
+
 **Not one of those includes King's College at the price on the card.** [Day tours that include Cambridge, compared](#day-tours-that-include-cambridge-compared) follows the train and driving details below.
 
 ![King's College Chapel in Cambridge, its pinnacles and great east window lit pink at dusk](../../assets/articles/cambridge-day-trip/kings-college-chapel.jpg)

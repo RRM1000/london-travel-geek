@@ -36,13 +36,16 @@ The Roman Baths, the Abbey, Pulteney Bridge, the Circus and the Royal Crescent a
 
 > 💡 **The Short Version:** **Paddington to Bath Spa, 1h15 direct.** Off-Peak Return **£75.90**, or **£47.60** in Advance singles booked a month out. **Roman Baths £23.50 weekday, £26.50 weekend until 18 December 2026** (£26.50 and £29.00 after) in advance, **£2 more on the door**, timed slots, **allow 90 minutes to 2 hours**. **Thermae Bath Spa rooftop pool £44 weekdays, £49 weekends**, two hours, **16 and over only**, and walk-in slots run out. **Bath Abbey £9**, tower tour **£18**, and Sunday visiting is only **13:00–15:30**. **No.1 Royal Crescent £16**, closed Mondays. **Cars pay nothing in the Clean Air Zone**; older vans pay £9. **2FOR1 covers almost nothing here.** Last direct train back **23:05** on a weekday. **Or take a coach tour** — the <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£85 Stonehenge and Bath tour</a> adds the stones to the day with entry included, though the Roman Baths are extra.
 
+```book-box
+Title: Ways to book Bath
+Option: Stonehenge as well | Stonehenge and Bath | £85 | Stonehenge entry included, then nearly three hours in Bath. Roman Baths extra. 4.8 from 3,167 reviews. | Check dates | 61147
+Option: Roman Baths included | Bath and the Cotswolds | £119 | Roman Baths entry, a guided walk in Bath and a stop in Bourton-on-the-Water. 12 hours. | Check dates | 593863
+Option: Small group | Bath, Avebury and Lacock | £84 | 16-seat minibus, 10½ hours. The Roman Baths are extra. | Check dates | 173901
+Option: Whole day in Bath | Direct train, booked ahead | £47.60 return | 1h15 from Paddington. Add a Roman Baths ticket at £26.50 on weekdays or £29.00 at weekends. | See the fares | #the-train
+Note: Tour and train prices are for one adult in September 2026.
+```
+
 > ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, or on Saturday 28 and Sunday 29 November, for the Dolphin Junction upgrade.** Trains to and from the Bristol area and South Wales are diverted to run to and from Euston with longer journey times, and most other long-distance trains start and finish at Reading ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
-
-**Book a tour direct:**
-
-- **£85** — <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath, with Stonehenge entry included</a> — the best-reviewed Bath tour on the platform, 4.8 from 3,167 reviews
-- **£119** — <a href="https://www.getyourguide.com/activity/-t593863?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath and the Cotswolds, with Roman Baths entry included</a> — the only Bath tour here with Roman Baths entry and no conditions attached
-- **£84** — <a href="https://www.getyourguide.com/activity/-t173901?partner_id=WWP7I0R&amp;cmp=bath-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath, Avebury and Lacock village, 16-seat minibus</a>
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="61147" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

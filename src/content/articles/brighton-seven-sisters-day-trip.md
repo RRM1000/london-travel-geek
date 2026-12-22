@@ -39,11 +39,14 @@ The two halves don't share a station. Brighton has direct trains from London; th
 
 > 💡 **The Short Version:** **Victoria or London Bridge to Brighton, under an hour direct**, Advance singles **from £8** one way. **The 12, 12A or 12X bus** from Brighton takes you on to the **Seven Sisters Country Park** at Exceat, flat fare **£3**; Birling Gap is a further 1.5-mile walk. **Royal Pavilion £21.50** (5% off booked online), **Brighton Pier admission £1** March–October, **Brighton i360 from £20.50**. **Stay at least 5 metres from the cliff edge** — the chalk erodes up to a metre a year and can collapse without warning. **Or book a tour instead** — <a href="https://www.getyourguide.com/activity/-t820119?partner_id=WWP7I0R&amp;cmp=brighton-seven-sisters-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £105 Seven Sisters and Brighton Full-Day Tour</a> includes the train, Birling Gap, Seaford Head and a Brighton city tour in one booking, which saves you working out the bus connection yourself.
 
-**Book a tour direct:**
-
-- **£105** — <a href="https://www.getyourguide.com/activity/-t820119?partner_id=WWP7I0R&amp;cmp=brighton-seven-sisters-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Seven Sisters and Brighton Full-Day Tour, with train tickets included</a> — Birling Gap, Seaford Head and a Brighton city tour named on the itinerary
-- **£109** — <a href="https://www.getyourguide.com/activity/-t122247?partner_id=WWP7I0R&amp;cmp=brighton-seven-sisters-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">South Downs White Cliffs Day Trip, with train tickets included</a> — the best-reviewed of the three, 4.9 from 1,580 reviews
-- **£84** — <a href="https://www.getyourguide.com/activity/-t395005?partner_id=WWP7I0R&amp;cmp=brighton-seven-sisters-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Brighton & Seven Sisters Small-Group Tour</a> — the cheapest of the three, capped group size
+```book-box
+Title: Ways to book Brighton and the Seven Sisters
+Option: Town and cliffs | Seven Sisters and Brighton | £105 | Train tickets, Birling Gap, Seaford Head and a guided walk round Brighton. 9 hours. | Check dates | 820119
+Option: Mostly the cliffs | South Downs White Cliffs | £109 | Train tickets, a bus tour of the South Downs and a coastal walk. 9½ hours. 4.9 from 1,580 reviews. | Check dates | 122247
+Option: Small group | Brighton and the Seven Sisters | £84 | 9 hours. The listing does not mention train tickets. | Check dates | 395005
+Option: Cheapest | Train, then the coast bus | From £8 each way | Direct train booked ahead, then a £3 bus to the cliffs. | See how it works | #getting-to-the-seven-sisters-and-birling-gap
+Note: Prices are for one adult.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="820119" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 > 💡 **The Short Version:** **Book a coach tour instead** if you want it done in a day without a taxi booking: the **Downton Abbey Tour with Highclere, Bampton & Oxford** is **£155** (10 hours, 4.7 from 675 reviews), and the small-group **Downton Abbey, Cotswolds and Highclere Castle** tour is **£209** (11 hours, 4.8 from 542). A tour saves the train, the taxi and the date puzzle. **On your own**, take the train from **Paddington to Newbury** (39 to 49 minutes) and a **pre-booked taxi** of about 15 minutes, with a **Castle, Exhibition and Gardens ticket at £32** for a date in the opening windows.
 
+```book-box
+Title: Ways to book Highclere Castle
+Option: Three stops | Highclere, Bampton and Oxford | £155 | A tour of the castle, the village from the series and a walk round Oxford. 10 hours. | Check dates | 76972
+Option: Small group | Highclere, Bampton and Cogges Manor Farm | £209 | 11 hours through the Cotswolds. 4.8 from 542 reviews. | Check dates | 123059
+Option: Your own car | Private day with a driver | From £865 | Highclere, the filming villages and lunch at a pub or tea shop. | Check dates | 1500508
+Option: On your own | Train, taxi and castle ticket | £32 plus travel | Paddington to Newbury from £14, then a pre-booked taxi of about 15 minutes. | See how it works | #by-train-to-newbury-then-a-taxi
+Note: Prices are for one adult, except the private day. Highclere opens on set dates only, so check yours first.
+```
+
 > ⚠️ **Highclere is shut to ordinary visitors for most of the year.** In 2027 the public opening runs on 27 to 31 March, 3 to 7 April, 29 April to 5 May, 29 May to 3 June and from 11 July to 2 September, and the Castle says its tickets are non-refundable and cannot be moved to another date. Check the date before you book a train.
 
 ## When Highclere is open, and what it costs

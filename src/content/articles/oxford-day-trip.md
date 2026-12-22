@@ -37,6 +37,15 @@ Oxford is 55 minutes from Paddington and small enough to cross on foot in twenty
 
 > 💡 **The Short Version:** **Train from Paddington, 55 minutes**, Off-Peak return **£37.70**, Advance singles from **£18**. **Oxford Tube coach from Victoria, £28 return**, every 10 minutes, **24 hours a day**. **Christ Church £23.95** on a term weekday in 2027 (its Great Hall shuts 12–2pm for student lunch), **New College £12**, **Magdalen £10**, **Trinity £7**, **Merton £5**. **Lincoln, Keble and St John's are free**, all afternoons only. The **Ashmolean, Pitt Rivers and Natural History Museum are free**. **Punting is £25–£35 an hour**, or £50 per half hour with someone else doing the work. Driving means a **£5 congestion charge** — park and ride instead, **£3 for the car and up to five people**. **Or book a guide:** the <a href="https://www.getyourguide.com/activity/-t29999?partner_id=WWP7I0R&amp;cmp=oxford-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£27 walking tour</a> includes one college's entry.
 
+```book-box
+Title: Ways to book Oxford
+Option: Two places in a day | Oxford and Stonehenge | £79 | Coach, Stonehenge entry and a walking tour of Oxford. 11 hours. | Check dates | 234277
+Option: Christ Church included | Oxford with a student guide | £150 | Travel from London, Christ Church, the Divinity School and a third college. 10 hours, group of 16. | Check dates | 1071749
+Option: Villages too | Oxford and the Cotswolds | £74 | Small-group coach day with a guide, 10 hours. No college entry. | Check dates | 173892
+Option: Cheapest | Oxford Tube, then a guided walk | £28 plus £27 | Return coach from Victoria, then a 90-minute walk with one college's entry in the price. | Check the walk | 29999
+Note: Prices are for one adult. The train is £37.70 return off-peak and takes 55 minutes from Paddington.
+```
+
 > ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Diverted Bristol and South Wales trains run to and from Euston and cannot be used at Oxford, Didcot Parkway or Reading. Details on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/) and [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
 
 **Most coach days pair Oxford with places that have no station.** The Cotswolds is the clearest case: there is no railway between the villages and the buses largely stop on Sundays. [The Cotswolds from London](/articles/cotswolds-day-trip/) sets out which villages you can reach yourself, and one starts at this end: the X52 runs from Oxford through Witney to Burford and on to Cheltenham. [Cambridge](/articles/cambridge-day-trip/) needs no coach: an Off-Peak return from King's Cross is £32.40 and the fast train takes 49 minutes, so give it a day of its own.

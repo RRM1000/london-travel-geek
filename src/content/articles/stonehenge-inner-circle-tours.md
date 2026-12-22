@@ -40,11 +40,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 > - **You stand among the stones but do not touch them.** Photos are fine.
 > - **The free alternative:** open access at the [summer solstice](/articles/stonehenge-summer-solstice/), the winter solstice and the equinoxes, with thousands of other people.
 
-**Book an inner circle tour:**
-
-- **£189** — <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=stonehenge-inner-circle-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Inner Circle and Windsor</a>, 11 hours, an early or late session plus Windsor, rated 4.9 from 444 reviews
-- **£140** — <a href="https://www.getyourguide.com/activity/-t11109?partner_id=WWP7I0R&amp;cmp=stonehenge-inner-circle-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle at sunrise or sunset, with Bath</a>, 12 hours, rated 4.8 from 231 reviews
-- **£159** — <a href="https://www.getyourguide.com/activity/-t18730?partner_id=WWP7I0R&amp;cmp=stonehenge-inner-circle-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle after-hours viewing</a>, 7 hours, the stones and nothing else, rated 4.8 from 128 reviews
+```book-box
+Title: Ways to get inside the stones
+Option: Windsor as well | Inner Circle and Windsor | £189 | Coach, guide, the session and a walking tour of Windsor. Castle entry is extra. 11 hours. 4.9 from 444 reviews. | Check dates | 320558
+Option: Cheapest tour | Inner Circle with Bath | £140 | Sunrise or sunset inside the circle, then Bath. 12 hours. 4.8 from 231 reviews. | Check dates | 11109
+Option: Only the stones | Inner Circle after hours | £159 | Coach from London and a guided session, 7 hours. 4.8 from 128 reviews. | Check dates | 18730
+Option: Cheapest with a car | Booked with English Heritage | From £70 | The one-hour session. You drive there: no train or bus fits the times. | See how it works | #the-stone-circle-experience
+Note: Prices are for one adult in December 2026. There are no sessions in October or November.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="320558" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

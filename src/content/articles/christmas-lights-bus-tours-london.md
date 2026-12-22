@@ -39,12 +39,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 > - **With afternoon tea:** Brigit's Routemaster from Victoria Coach Station, **£59** on GetYourGuide, running to **5 January 2027**.
 > - **Private:** a black cab for up to six, **about £300 to £330**, picking you up at your hotel.
 
-**Book a tour direct:**
-
-- **£22** — <a href="https://www.getyourguide.com/activity/-t129039?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights tour on a vintage open-top Routemaster</a> — 75 minutes from Trafalgar Square with a live guide, rated 4.0 from 1,294 reviews (December 2026)
-- **£34** — <a href="https://www.getyourguide.com/activity/-t394549?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights open-top bus tour with a guaranteed top-deck seat</a> — 90 minutes from the London Eye, wheelchair accessible
-- **£27** — <a href="https://www.getyourguide.com/activity/-t388700?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights open-top bus tour from Waterloo</a> — 90 minutes, the most-reviewed, 4.0 from 5,977 reviews
-- **£59** — <a href="https://www.getyourguide.com/activity/-t226702?partner_id=WWP7I0R&amp;cmp=christmas-lights-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Christmas lights afternoon tea on a Routemaster</a> — runs to 5 January, ages 5 and over
+```book-box
+Title: Ways to see the lights by bus or cab
+Option: Vintage Routemaster | Open-top tour from Trafalgar Square | From £22.40 | 75 minutes with a live guide and a guaranteed top-deck seat. No wheelchairs. | Check dates | 129039
+Option: Wheelchair accessible | Open-top tour from the London Eye | £34 | 90 minutes with a guaranteed top-deck seat. | Check dates | 394549
+Option: With afternoon tea | Tea on a Routemaster | £59 | Runs to 5 January, ages 5 and over. Only the 5pm and 5.30pm buses run after dark. | Check dates | 226702
+Option: Your own cab | Private black cab | £329 for up to six | Two and a half hours with hotel pick-up, stopping where you like. | Check dates | 158493
+Note: Prices in December 2026, for one adult except the cab. Seeing the lights on foot is free.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="129039" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
