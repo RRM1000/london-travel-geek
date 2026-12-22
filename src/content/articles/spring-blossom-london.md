@@ -63,7 +63,13 @@ All four are free. The Royal Parks plant single-flowering cherries because they 
 
 *Greenwich, SE10 · Greenwich DLR, Cutty Sark or Greenwich station*
 
-**Head to Ranger's House, beside the Rose Garden, and the avenues in the park's south-western corner**, where the paths are lined with pink blossom. The Royal Parks planted 130 new trees in 2025 along the hillside from the Prime Meridian Walk and the Grand Ascent up to One Tree Hill, to make a valley of blossom, so the display should grow. Bluebells, tulips and the Flower Garden's azaleas follow in April and May, and the climb to the viewpoint is free. See the [Greenwich guide](/articles/greenwich-area-guide/) for the rest of the day.
+```venue-card
+Don't miss: Pink avenues beside the Rose Garden
+Later on: Bluebells, tulips and azaleas in April and May
+Where: SE10 · Greenwich DLR, Cutty Sark or Greenwich
+```
+
+**Head to Ranger's House, beside the Rose Garden, and the avenues in the park's south-western corner**, where the paths are lined with pink blossom. The Royal Parks planted 130 new trees in 2025 along the hillside from the Prime Meridian Walk and the Grand Ascent up to One Tree Hill, to make a valley of blossom, so the display should grow. The azaleas are in the Flower Garden, and the climb to the viewpoint is free. See the [Greenwich guide](/articles/greenwich-area-guide/) for the rest of the day.
 
 ![Pink double cherry blossom hanging in clusters among fresh green leaves in Greenwich Park](../../assets/articles/spring-blossom-london/greenwich-park-blossom-2.jpg)
 
@@ -73,13 +79,25 @@ All four are free. The Royal Parks plant single-flowering cherries because they 
 
 *Westminster, SW1A · St James's Park or Green Park station*
 
-**The cherry trees frame Buckingham Palace and the Queen Victoria Memorial, and the Blue Bridge puts the blossom against the lake.** It is the oldest of the Royal Parks and the most central place here, so it works as a stop between the [Changing of the Guard](/articles/buckingham-palace-changing-of-the-guard-guide/) and the rest of [Westminster](/articles/westminster-walk/). Daffodils, primroses and tulips are also in the Royal Parks' list for this park.
+```venue-card
+Don't miss: Blossom against the lake, from the Blue Bridge
+Later on: Daffodils, primroses and tulips
+Where: Westminster, SW1A · St James's Park or Green Park
+```
+
+**The cherry trees frame Buckingham Palace and the Queen Victoria Memorial, and the Blue Bridge puts the blossom against the lake.** It is the oldest of the Royal Parks and the most central place here, so it works as a stop between the [Changing of the Guard](/articles/buckingham-palace-changing-of-the-guard-guide/) and the rest of [Westminster](/articles/westminster-walk/).
 
 ### Kensington Gardens
 
 *Kensington, W2 · Lancaster Gate or High Street Kensington station*
 
-**Look around Lancaster Gate and the Albert Memorial, where the blossom makes a frame for the memorial.** The park is wide avenues and open lawns, quieter than neighbouring Hyde Park. Cow parsley follows in April and May. See the [Kensington guide](/articles/kensington-area-guide/).
+```venue-card
+Don't miss: Blossom framing the Albert Memorial
+Later on: Cow parsley in April and May
+Where: W2 · Lancaster Gate or High Street Kensington
+```
+
+**Look around Lancaster Gate and the Albert Memorial, where the blossom makes a frame for the memorial.** The park is wide avenues and open lawns, quieter than neighbouring Hyde Park. See the [Kensington guide](/articles/kensington-area-guide/).
 
 ![A large pink cherry tree in full blossom arching over a gravel path and iron railings in Kensington Gardens, with daffodils in the grass beyond](../../assets/articles/spring-blossom-london/kensington-gardens-cherry-blossom.jpg)
 
@@ -88,6 +106,12 @@ All four are free. The Royal Parks plant single-flowering cherries because they 
 ### Regent's Park
 
 *Regent's Park, NW1 · Regent's Park or Baker Street station*
+
+```venue-card
+Don't miss: Cherry trees in the Avenue Gardens
+Later on: Tulips, daffodils and summer roses
+Where: NW1 · Regent's Park or Baker Street
+```
 
 **The Avenue Gardens, where clusters of cherry trees line the walkways, and Queen Mary's Gardens, known for its summer roses.** Many of the park's cherry trees were gifts from Japan as part of the Japan-UK Season of Culture 2019-20. Crocuses on the Broad Walk come first, and tulips and daffodils follow. The [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/) passes through, and [Primrose Hill](/articles/hampstead-heath-primrose-hill-walk/) is on the same side.
 
@@ -103,7 +127,15 @@ All four are free. The Royal Parks plant single-flowering cherries because they 
 
 *Richmond Park, TW10 · The Plantation has five pedestrian gates, including Broomfield Hill Gate and Peg's Pond Gate*
 
-**A 40-acre woodland garden in a Victorian plantation, first opened to the public in 1953, with evergreen azaleas lining its ponds and streams that peak in late April and early May.** It holds the National Plant Collection of Wilson 50 Kurume Azaleas, brought from Japan in the 1920s, plus large collections of rhododendron, magnolia and camellia. It is open all year as part of the park and **has closed early on a small number of days in April and May**, so arrive in the morning. Bluebells and wood anemones flower on the woodland floor. The nearest buses stop at Warren Road for the Ladderstile Gate, then it is a 15-minute walk. See the [Richmond Park guide](/articles/richmond-park-deer/) and the [Richmond guide](/articles/richmond-area-guide/).
+```venue-card
+Don't miss: Azaleas lining the ponds and streams
+Best time: Late April and early May, in the morning
+Opening times: All year, with a few early closes in April and May
+Where: Richmond Park, TW10
+Getting there: Bus to Warren Road, then 15 minutes on foot
+```
+
+**A 40-acre woodland garden in a Victorian plantation, first opened to the public in 1953, with evergreen azaleas lining its ponds and streams that peak in late April and early May.** It holds the National Plant Collection of Wilson 50 Kurume Azaleas, brought from Japan in the 1920s, plus large collections of rhododendron, magnolia and camellia. Bluebells and wood anemones flower on the woodland floor. It has five pedestrian gates, including Broomfield Hill Gate and Peg's Pond Gate; the Warren Road bus stop is for the Ladderstile Gate into the park. See the [Richmond Park guide](/articles/richmond-park-deer/) and the [Richmond guide](/articles/richmond-area-guide/).
 
 ### Bluebells
 
