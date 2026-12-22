@@ -46,13 +46,23 @@ At the top of this list hot chocolate is closer to melted ganache in a cup, thic
 
 *£ · Carnaby · 4 min from Oxford Circus · Cited by 9 sources · [italianbearchocolate.com](https://www.italianbearchocolate.com/)*
 
+```venue-card
+What to order: Thick hot chocolate, in milk, dark or mixed
+Price: £4.90 small, £6.50 regular, £7.50 large
+Opening times: Mon–Sat 9am to 11pm, Sun 9am to 10.30pm
+Payment: Cash-free, 10% service added
+Where: 41 Broadwick Street, W1F 9QL, 4 min from Oxford Circus
+Booking: ahead | Tables can be booked
+Button: Visit the website | https://www.italianbearchocolate.com/
+```
+
 ![A cup of thick Italian hot chocolate dusted with cocoa, the cup lined with melted chocolate that has run down the outside and pooled on the saucer](../../assets/articles/best-hot-chocolate-london/italian-bear-chocolate-cup.webp)
 
 *Italian Bear's hot chocolate.*
 
-**41 Broadwick Street, W1F 9QL.** The thick Italian style from an old family recipe, in milk, dark or mixed milk and dark, and eaten with a spoon as much as drunk. Small **£4.90**, regular £6.50, large £7.50 on the December 2026 menu. A "Triple Chocolate" add-on is £2.
+The thick Italian style from an old family recipe, eaten with a spoon as much as drunk. A "Triple Chocolate" add-on is £2 on the December 2026 menu.
 
-Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can be booked.** The shop is cash-free, adds a 10% service charge, and is a laptop-free zone from 3.30pm. There is a second shop at 29 Rathbone Place, W1T 1JG.
+The shop is a laptop-free zone from 3.30pm. There is a second shop at 29 Rathbone Place, W1T 1JG.
 
 > 💡 **This is the old Said dal 1923 site.** Several lists still name Said dal 1923, which was at the same address.
 
@@ -66,49 +76,94 @@ Open 9am to 11pm Monday to Saturday and 9am to 10.30pm on Sunday. **Tables can b
 
 *£ · Brick Lane · 8 min from Shoreditch High Street · Cited by 8 sources · [darksugars.co.uk](http://www.darksugars.co.uk/)*
 
+```venue-card
+What to order: Pitch Black, the thick one
+Opening times: Daily, 10am to 8pm
+Closed: 25 December
+When to go: A weekday, as weekends are busy
+Where: 141 Brick Lane, E1 6SB, 8 min from Shoreditch High Street
+Booking: walk-in
+Button: Visit the website | http://www.darksugars.co.uk/
+```
+
 ![Two takeaway cups from Dark Sugars Cocoa House piled high with chocolate shavings, standing on a wooden counter scattered with fallen curls of chocolate](../../assets/articles/best-hot-chocolate-london/dark-sugars-cocoa-house.jpg)
 
 *Dark Sugars' hot chocolate.*
 
-**141 Brick Lane, E1 6SB.** The cup arrives buried under chocolate shavings. The shop lists seven hot chocolates: Classic, Pitch Black, White, Vegan, Cinnamon, Chilli and Wild Strawberry. The founder sources African cocoa, and Pitch Black is the one the shop describes as thick.
+The cup arrives buried under chocolate shavings. The shop lists seven hot chocolates: Classic, Pitch Black, White, Vegan, Cinnamon, Chilli and Wild Strawberry. The founder sources African cocoa, and Pitch Black is the one the shop describes as thick.
 
-Open 10am to 8pm every day, and closed on 25 December. **It is busy at weekends**, when Brick Lane's markets run. A second shop at 9 Nelson Road, Greenwich, SE10 9JB, opens 10am to 10pm.
+Weekends are when Brick Lane's markets run. A second shop at 9 Nelson Road, Greenwich, SE10 9JB, opens 10am to 10pm.
 
 ### Chin Chin Dessert Club
 
 *£ · Soho · 3 min from Tottenham Court Road · Cited by 6 sources · [chinchinicecream.com](https://www.chinchinicecream.com/)*
 
+```venue-card
+What to order: Hot chocolate with marshmallow fluff
+Opening times: Mon–Sat 1pm to 10pm, Sun 1pm to 8pm
+When to go: A weekday afternoon, to miss the queue
+Where: 54 Greek Street, W1D 3DS, 3 min from Tottenham Court Road
+Booking: walk-in
+Button: Visit the website | https://www.chinchinicecream.com/
+```
+
 ![A paper cup of hot chocolate topped with a fist-sized marshmallow, blowtorched until charred and slumping over the rim, with a branded chocolate tag pushed into it](../../assets/articles/best-hot-chocolate-london/chin-chin-blowtorched-marshmallow.webp)
 
 *The blowtorched marshmallow at Chin Chin.*
 
-**54 Greek Street, W1D 3DS.** The signature Chin Chin hot chocolate comes with gooey marshmallow fluff, which is also one of the toppings on its ice cream menu.
+The gooey marshmallow fluff on the signature hot chocolate is also one of the toppings on Chin Chin's ice cream menu.
 
-Small and built for a queue rather than a sit-down. **It opens at 1pm** (1pm to 10pm Monday to Saturday, 1pm to 8pm Sunday).
+Small and built for a queue rather than a sit-down.
 
 ### Knoops
 
 *£ · Covent Garden · 3 min from Leicester Square · Cited by 4 sources · [knoops.com](https://knoops.com/uk)*
 
+```venue-card
+What to order: The 70%, if you have no idea
+Price: Small £4.20 to £5.60, children's £3 to £3.30
+Opening times: Mon–Thu 8am to 11.30pm, Fri–Sat 8am to midnight, Sun 8am to 11pm
+Where: 2 New Row, WC2N 4LH, 3 min from Leicester Square
+Booking: walk-in
+Button: Visit the website | https://knoops.com/uk
+```
+
 ![A Knoops iced chocolate in a branded clear cup with a striped paper straw, on a light wood table](../../assets/articles/best-hot-chocolate-london/knoops-iced-chocolate.webp)
 
 *A Knoops iced chocolate.*
 
-**2 New Row, WC2N 4LH.** You order by number, not by flavour: its drinks menu runs **six cocoa percentages — 28, 34, 54, 70, 80 and 100%** — and the same drink tastes like several different things across that range. A small cup is **£4.20 at 28%** rising to £5.60 at 100%; a regular is £5.30 to £6.70 (November 2026). Ask for 70% if you have no idea; 100% has no added sugar and is bitter. The same percentages are sold iced and as milkshakes, and a children's size of 34% or 54% is £3 to £3.30.
+You order by number, not by flavour: its drinks menu runs **six cocoa percentages — 28, 34, 54, 70, 80 and 100%** — and the same drink tastes like several different things across that range. The price rises with the percentage; a regular is £5.30 to £6.70 (November 2026). The 100% has no added sugar and is bitter. The same percentages are sold iced and as milkshakes, and the children's size comes in 34% or 54%.
 
-This store is open 8am to 11.30pm Monday to Thursday, 8am to midnight Friday and Saturday and 8am to 11pm Sunday. **Five London stores**: Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill.
+**Five London stores**: Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill.
 
 ### Mamasons Dirty Ice Cream
 
 *£ · Chinatown · 2 min from Leicester Square · Cited by 3 sources*
 
-**32 Newport Court, WC2H 7PQ.** The ube hot cocoa, made with purple yam so it arrives violet. Filipino ice cream is the main business. It is a Chinatown shop with no bookings; the second shop is at 91 Kentish Town Road.
+```venue-card
+What to order: The ube hot cocoa
+Good for: Filipino ice cream too
+Second shop: 91 Kentish Town Road
+Where: 32 Newport Court, WC2H 7PQ, 2 min from Leicester Square
+Booking: nobookings
+```
+
+The ube hot cocoa is made with purple yam, so it arrives violet. Filipino ice cream is the main business of this Chinatown shop.
 
 ### Andrea's Hot Chocolate
 
 *£ · Columbia Road · 10 min from Hoxton · Cited by 2 sources · [andreacacao.com](http://andreacacao.com/)*
 
-**The Courtyard, behind Milagros Mexican shop, 61 Columbia Road, E2 7RG.** A small family business making drinking chocolate to a Colombian recipe, from Criollo cacao shipped from a family farm in Oaxaca, Mexico. It trades at Columbia Road, where the flower market runs, on **Sundays 10am to 4pm**. It also trades on Sundays 10am to 4pm in Victoria Park, between Bonner Gate and Gore Road, and on Saturdays 10am to 4pm in Lloyd Park, Walthamstow (its stall schedule in December 2026).
+```venue-card
+What to order: Colombian-style drinking chocolate
+Opening times: Sundays, 10am to 4pm
+Good for: A stop at the flower market
+Where: The Courtyard, 61 Columbia Road, E2 7RG, 10 min from Hoxton
+Booking: walk-in
+Button: Visit the website | http://andreacacao.com/
+```
+
+The Courtyard is behind the Milagros Mexican shop. This is a small family business making drinking chocolate to a Colombian recipe, from Criollo cacao shipped from a family farm in Oaxaca, Mexico. It also trades at the same hours on Sundays in Victoria Park, between Bonner Gate and Gore Road, and on Saturdays 10am to 4pm in Lloyd Park, Walthamstow (its stall schedule in December 2026).
 
 **Weekends only; nothing Monday to Friday.**
 
@@ -116,23 +171,40 @@ This store is open 8am to 11.30pm Monday to Thursday, 8am to midnight Friday and
 
 *££ · Notting Hill · 6 min from Notting Hill Gate · Cited by 2 sources · [meltchocolates.com](https://www.meltchocolates.com/)*
 
+```venue-card
+What to order: Melt blocks, to make at home
+Price: £12.99 for a set of four
+Vegan: A dark version
+Second site: 6 Clarendon Road, W11 3AA
+Where: 59 Ledbury Road, W11 2AA, 6 min from Notting Hill Gate
+Booking: walk-in
+Button: Visit the website | https://www.meltchocolates.com/
+```
+
 ![A glass display case of Melt's own chocolates — sea salt squares, fruit truffles and foil-wrapped brownies stacked in branded trays](../../assets/articles/best-hot-chocolate-london/melt-chocolates.jpg)
 
 *Melt's chocolate counter.*
 
-**59 Ledbury Road, W11 2AA.** A Notting Hill chocolatier that makes and sells its own chocolates, with a second site at 6 Clarendon Road, W11 3AA. Its hot chocolate is sold as melt blocks: a set of four is £12.99 in December 2026, with a vegan dark version and a blonde caddy at the same price. Boxed chocolates, slabs and hampers are the main business.
+A Notting Hill chocolatier that makes and sells its own chocolates. The vegan dark hot chocolate and a blonde caddy are the same price as the melt blocks (December 2026). Boxed chocolates, slabs and hampers are the main business.
 
 ### Badiani
 
 *£ · Covent Garden · 4 min from Covent Garden · Cited by 2 sources · [badiani1932.com](http://www.badiani1932.com/)*
 
+```venue-card
+What to order: Thick hot chocolate with whipped cream
+Opens: Mon–Fri 1pm, Sat 12pm, Sun 12.30pm
+Closes: 8pm, or 10pm Friday and Saturday
+Where: 2 Mercer Walk, WC2H 9QP, 4 min from Covent Garden
+Booking: nobookings | A counter
+Button: Visit the website | http://www.badiani1932.com/
+```
+
 ![Three glass mugs of thick Badiani hot chocolate topped with whipped cream and chocolate shavings, on branded napkins at an outdoor table](../../assets/articles/best-hot-chocolate-london/badiani-covent-garden.jpg)
 
 *Badiani's hot chocolate.*
 
-**2 Mercer Walk, WC2H 9QP.** A Florentine gelato maker trading since 1932, named by two sources for its hot chocolate.
-
-**It is a counter with no bookings.** It opens at 1pm Monday to Friday, 12pm on Saturday and 12.30pm on Sunday, and closes at 8pm Monday to Thursday and Sunday and 10pm on Friday and Saturday.
+A Florentine gelato maker trading since 1932, named by two sources for its hot chocolate.
 
 > ⚠️ **Sources name Badiani as a brand, not a branch.** There are several London sites and this is the Covent Garden one. Check which you are heading for.
 
