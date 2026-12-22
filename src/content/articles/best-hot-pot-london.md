@@ -46,7 +46,7 @@ At a hot pot (also written hotpot; *huoguo* in Mandarin, and nothing to do with 
 > *Evidence rebuilt 3 September 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **How far ahead to book.**
-> **A few days, and always at weekends:** Haidilao, Shu Xiang Ge, Da Long Yi, Happy Lamb, Dragon Inn Club. **Bookable but rarely needed:** Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Water House, Laoma, Simmer Huang, Muyang. **No online booking:** Niu Hot Pot, whose site asks you to speak to the restaurant team in person. **Walk in:** the malatang counters — Mr Wang, Yangguofu, Mealtime, Mao Master.
+> **A few days, and always at weekends:** Haidilao, Shu Xiang Ge, Da Long Yi, Happy Lamb, Dragon Inn Club. **Also bookable:** Super Three, Han Restaurant, Mailinda, Shan Shui Jian, Water House, Laoma, Simmer Huang, Muyang. **No online booking:** Niu Hot Pot, whose site asks you to speak to the restaurant team in person. **Walk in:** the malatang counters — Mr Wang, Yangguofu, Mealtime, Mao Master.
 
 ## How ordering actually works
 
