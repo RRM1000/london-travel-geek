@@ -77,9 +77,18 @@ faq:
 
 *£££ · 8 min from Bond Street · no bookings at peak*
 
-A black-and-gold banquet hall at 24–26 Baker Street where weekend dim sum runs at high volume. Order har gau, then the char siu cheung fun (rice noodle rolls with barbecued pork), the turnip cake and a plate of crispy chilli beef, the last three being the dishes The Infatuation singles out.
+```venue-card
+What to order: Har gau, then char siu cheung fun
+Price: £35 to £55 a head
+Opening times: From noon Mon–Sat, from 11am Sun
+Good for: Groups and families
+Where: 24–26 Baker Street, 8 min from Bond Street
+Booking: nobookings | At weekend lunch; expect a queue
+```
 
-**No bookings at weekend lunch**: expect a queue down Baker Street, though tables turn fast. Loud, built for groups and families. It opens at noon Monday to Saturday and 11am on Sunday. The group also runs a Royal China in Chinatown and one at Canary Wharf.
+A black-and-gold banquet hall where weekend dim sum runs at high volume. After the har gau, order the char siu cheung fun (rice noodle rolls with barbecued pork), the turnip cake and a plate of crispy chilli beef, the three dishes The Infatuation singles out.
+
+It is loud, and the weekend queue runs down Baker Street, though tables turn fast. The group also runs a Royal China in Chinatown and one at Canary Wharf.
 
 ![Four har gau prawn dumplings in a bamboo steamer, their pleated translucent wrappers showing the prawn inside](../../assets/articles/best-dim-sum-london/royal-china-har-gau.jpg)
 
@@ -89,15 +98,30 @@ A black-and-gold banquet hall at 24–26 Baker Street where weekend dim sum runs
 
 *££££ · 7 min from Victoria · two Michelin stars*
 
-The only **two-Michelin-starred Chinese restaurant in Europe**. Andrew Wong cooks the regional cuisines of China. Dim sum is served at lunch only, Wednesday to Saturday, 12pm to 2.30pm, priced by the piece from £5, and it is cheaper than dinner.
+```venue-card
+What to order: Dim sum by the piece, at lunch only
+Price: From £5 a piece
+Lunch: Wed–Sat, noon to 2.30pm
+Closed: Sunday and Monday
+Where: 7 min from Victoria
+Booking: hard | Dinner books months ahead
+```
 
-**Closed Sunday and Monday**, and the evening service books months ahead.
+The only **two-Michelin-starred Chinese restaurant in Europe**. Andrew Wong cooks the regional cuisines of China. The dim sum lunch is cheaper than dinner.
 
 ### Tao Tao Ju, Chinatown
 
 *£££ · 2 min from Leicester Square*
 
-**Towering bamboo baskets** of steamed and grilled dim sum, made on site each day rather than bought in. The refined end of Chinatown. It takes groups, dates and families, and is **two minutes from Leicester Square**.
+```venue-card
+What to order: Steamed and grilled dim sum
+Price: £35 to £55 a head
+Good for: Groups, dates and families
+Style: The refined end of Chinatown
+Where: 2 min from Leicester Square
+```
+
+**Towering bamboo baskets** of dim sum, made on site each day rather than bought in.
 
 ![Cheung fun rice noodle rolls filled with fried dough sticks, sliced and sitting in sweet soy on a long white plate](../../assets/articles/best-dim-sum-london/tao-tao-ju-cheung-fun.jpg)
 
@@ -113,37 +137,71 @@ Chinatown's dim sum rooms sit within three minutes of each other on Gerrard Stre
 
 *£££ · 15 Wardour Street, by the Chinatown gate*
 
-A menu of around 70 dim sum, served until 4:45pm, after which only a steamed platter is available. Order the XO fried turnip cake, the mixed cheung fun and the roast pork puffs, the three The Infatuation picks out.
+```venue-card
+What to order: XO fried turnip cake
+Price: £35 to £55 a head
+Dim sum: Until 4:45pm
+Opening times: From noon Mon–Thu, from 11:30am Sun
+Where: 15 Wardour Street, by the Chinatown gate
+Booking: walk-in | No bookings before 5:30pm Sat, Sun and bank holidays
+Button: Visit the website | https://www.orientlondon.com/
+```
 
-**Bookings are not taken before 5:30pm on Saturday, Sunday and bank holidays**, so weekend dim sum is walk-in. It opens at noon Monday to Thursday and 11:30am on Sunday ([the restaurant's site](https://www.orientlondon.com/)).
+A menu of around 70 dim sum; after 4:45pm only a steamed platter is available. The Infatuation picks out the turnip cake, the mixed cheung fun and the roast pork puffs.
+
+Weekend dim sum is walk-in.
 
 ### Plum Valley
 
 *£££ · Gerrard Street*
 
-A **family-run Gerrard Street room** with tablecloths rather than laminate. Good for a date or a small group, and three minutes from Leicester Square.
+```venue-card
+Price: £35 to £55 a head
+Good for: A date or a small group
+The room: Family-run, with tablecloths
+Where: Gerrard Street, 3 min from Leicester Square
+```
+
+A **family-run room** with tablecloths rather than laminate.
 
 ### Joy King Lau
 
 *££ · off Leicester Square*
 
-Four floors off Leicester Square doing **trolley-era dim sum the old way**. **££ rather than £££**, and it takes families and groups. Three minutes from Leicester Square.
+```venue-card
+What to order: Trolley-era dim sum
+Price: £15 to £30 a head
+Good for: Families and groups
+Where: 3 min from Leicester Square
+```
+
+Four floors off Leicester Square doing **trolley-era dim sum the old way**. It is cheaper than the £££ rooms nearby.
 
 ### Dumplings' Legend
 
 *££ · Gerrard Street*
 
-A glass-walled kitchen on Gerrard Street where the **xiao long bao are folded in front of the queue** : Shanghainese soup dumplings rather than Cantonese steamed baskets, and the main order.
+```venue-card
+What to order: Xiao long bao
+Price: £15 to £30 a head
+Good for: Children, or before a show
+Where: Gerrard Street, 3 min from Leicester Square
+```
 
-**££ and quick**, so a sensible choice with children or before a show. Three minutes from Leicester Square.
+A glass-walled kitchen where the **xiao long bao are folded in front of the queue**: Shanghainese soup dumplings rather than Cantonese steamed baskets. It is quick.
 
 ### BaoziInn
 
 *££ · 24 Romilly Street, Soho*
 
-Northern Chinese street food in a room done out in **Communist-era poster kitsch**.
+```venue-card
+What to order: Northern Chinese street food
+Price: £15 to £30 a head
+The room: Communist-era poster kitsch
+Where: 24 Romilly Street, Soho
+```
 
-**££, on Romilly Street, a few minutes' walk north of Chinatown across Shaftesbury Avenue.**
+The restaurant is a few minutes' walk north of Chinatown, across Shaftesbury Avenue.
 
 ## Beyond Chinatown
 
@@ -151,29 +209,63 @@ Northern Chinese street food in a room done out in **Communist-era poster kitsch
 
 *££ · Cantonese · walk-in*
 
-Handmade dumplings and roast meats hanging in the window, on King's Cross Road.
+```venue-card
+What to order: Prawn and chive dumplings, then roast duck
+Price: £15 to £30 a head
+Good for: Lower prices than Chinatown
+Where: King's Cross Road
+Booking: walk-in
+```
 
-The name is the menu: dim sum, and Cantonese roast duck carved to order. Order the prawn and chive dumplings, the char siu cheung fun and a plate of beef ho fun. Cheaper and less polished than Chinatown, and The Infatuation puts it near the top of its London dim sum list.
+The dumplings are handmade, and roast meats hang in the window.
+
+The name is the menu: dim sum, and Cantonese roast duck carved to order. Add the char siu cheung fun and a plate of beef ho fun. It is less polished than Chinatown, and The Infatuation puts it near the top of its London dim sum list.
 
 ### Yauatcha City, Broadgate
 
 *£££ · Broadgate Circle · noon to midnight Monday to Saturday*
 
-The Broadgate branch of Yauatcha (the Soho original is closed for refurbishment until late 2027), open **noon to midnight Monday to Wednesday and noon to 1am Thursday to Saturday**, and closed on Sundays. On Fridays and Saturdays from noon to 4pm it runs the **Infinite Yum Cha brunch for £49**: unlimited steamed, fried and baked dim sum and bao, then a main course and a dessert. A weekday lunch set menu is £29, noon to 4pm. [Book a table](https://www.sevenrooms.com/explore/yauatchacitylondon/reservations/create/search/).
+```venue-card
+What to order: Infinite Yum Cha brunch, £49
+Price: £35 to £55 a head
+Weekday set lunch: £29, noon to 4pm
+Opening times: Mon–Wed noon to midnight, Thu–Sat noon to 1am
+Closed: Sundays
+Where: Broadgate Circle
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/yauatchacitylondon/reservations/create/search/
+```
+
+The Broadgate branch of Yauatcha (the Soho original is closed for refurbishment until late 2027). The **Infinite Yum Cha brunch** runs on Fridays and Saturdays from noon to 4pm: unlimited steamed, fried and baked dim sum and bao, then a main course and a dessert.
 
 ### Yi-Ban, Royal Docks
 
 *££ · closed Thursdays · dim sum to 4.30pm only*
 
-A Cantonese dining room over the Royal Albert Dock with **City Airport's runway through the window**.
+```venue-card
+What to order: Dim sum, served to 4.30pm only
+Price: £15 to £30 a head
+Closed: Thursdays
+Good for: The view of City Airport's runway
+Where: Six min from Royal Albert (DLR)
+Booking: ahead | A few days ahead
+```
 
-**Dim sum is served until 4.30pm only, and it closes on Thursdays.** Book a few days ahead. It's six minutes from Royal Albert on the DLR.
+A Cantonese dining room over the Royal Albert Dock with **City Airport's runway through the window**.
 
 ### Imperial Treasure, St James's
 
 *££££ · 9 Waterloo Place, SW1*
 
-A formal Cantonese dining room off Pall Mall, and the dim sum room on this page for a business lunch. The cheapest way in is the **dim sum set lunch at £40 a head**, served at lunch Monday to Friday, with a glass of wine or a cocktail for £8 more until 3pm (prices December 2026). It closes on 24 and 25 December 2026.
+```venue-card
+What to order: Dim sum set lunch, £40 a head
+Price: £70 and over a head
+Set lunch: Monday to Friday
+Good for: A business lunch
+Where: 9 Waterloo Place, SW1
+```
+
+A formal Cantonese dining room off Pall Mall. The **dim sum set lunch** is the cheapest way in, with a glass of wine or a cocktail for £8 more until 3pm (prices December 2026). It closes on 24 and 25 December 2026.
 
 ## Best value
 
@@ -181,9 +273,15 @@ A formal Cantonese dining room off Pall Mall, and the dim sum room on this page 
 
 *££ · 114 Walworth Road*
 
-A **full-size Cantonese banqueting room** at roughly half the central mark-up, serving dim sum through the day rather than only at lunch. Big enough to take a group without booking far ahead.
+```venue-card
+What to order: Dim sum, served through the day
+Price: £15 to £30 a head
+Good for: Groups
+Where: 114 Walworth Road, 7 min from Elephant & Castle
+Booking: easy | No need to book a group far ahead
+```
 
-**££**, seven minutes from Elephant & Castle.
+A **full-size Cantonese banqueting room** at roughly half the central mark-up. Dim sum is not only a lunch here.
 
 ![Eight bamboo steamers crowded onto a table, holding har gau, siu mai, char siu bao and yellow-wrapped dumplings](../../assets/articles/best-dim-sum-london/dragon-castle-table.jpg)
 
@@ -193,7 +291,15 @@ A **full-size Cantonese banqueting room** at roughly half the central mark-up, s
 
 *£££ · 2 min from Paddington*
 
-A large **basement dining room behind Paddington station**, with **five set menus** for a table that wants to share rather than order dish by dish. **Book a few days ahead.**
+```venue-card
+What to order: One of five set menus
+Price: £35 to £55 a head
+Good for: A table that wants to share
+Where: 2 min from Paddington
+Booking: ahead | A few days ahead
+```
+
+A large **basement dining room behind Paddington station**. The **set menus** save a table ordering dish by dish.
 
 ![A steamed rice noodle roll in soy sauce on a white plate](../../assets/articles/best-dim-sum-london/pearl-liang.jpg)
 
@@ -207,15 +313,31 @@ A large **basement dining room behind Paddington station**, with **five set menu
 
 *£££ · 3 min from Covent Garden*
 
-Dim sum in a **bar-led room** rather than a banquet hall, open into the evening: cocktails first, dumplings after. £££, good for a date or pre-theatre.
+```venue-card
+What to order: Cocktails first, dumplings after
+Price: £35 to £55 a head
+Good for: A date, or pre-theatre
+Where: 3 min from Covent Garden
+```
+
+Dim sum in a **bar-led room** rather than a banquet hall, open into the evening.
 
 ### Din Tai Fung, Covent Garden
 
 *£££ · Taiwanese*
 
-**Xiao long bao folded to eighteen pleats** behind glass, at the Taiwanese chain Ken Hom put in the New York Times' top ten. Open into the evening.
+```venue-card
+What to order: Xiao long bao
+Price: £35 to £55 a head
+Dim sum: Into the evening
+Second site: Centre Point, larger, with a bar
+Where: 5 min from Covent Garden
+Booking: ahead | Weeks ahead for a weekend
+```
 
-**Walk-in queues are long at peak**, and the Centre Point site is the larger of the two with a bar lounge, so head there if the Covent Garden line looks hopeless. £££ and loud, book weeks ahead for a weekend, and five minutes from Covent Garden.
+**Xiao long bao folded to eighteen pleats** behind glass, at the Taiwanese chain Ken Hom put in the New York Times' top ten.
+
+**Walk-in queues are long at peak**, and the Centre Point site is the larger of the two with a bar lounge, so head there if the Covent Garden line looks hopeless. It is loud.
 
 ![The white frontage of Din Tai Fung in Covent Garden with people queueing](../../assets/articles/best-dim-sum-london/din-tai-fung.jpg)
 
