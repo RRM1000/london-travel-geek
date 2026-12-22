@@ -88,9 +88,17 @@ Every restaurant in this section holds a current Michelin star, a British Indian
 
 *££££ · Mayfair · 3 min from Green Park · book as soon as you know your dates · Cited by 11 sources · 2 Michelin stars · London Icon 2025*
 
-The only Indian kitchen in Britain with two stars, and the most-cited Indian restaurant here: eleven independent sources, including six of the year's food videos. The room takes its cue from the clubs of colonial India and is split over two levels: ground-floor booths suit lunch, the red basement is more intimate. The Michelin Guide singles out the tandoori masala lamb chops, the kid goat methi keema and the dal maharani. Open daily for lunch and dinner.
+```venue-card
+What to order: Tandoori masala lamb chops
+Price: £100 and over a head
+Opening times: Daily, lunch and dinner
+Where: 3 min from Green Park
+Booking: hard | Book as soon as you know your dates
+```
 
-**Gymkhana manages its own bookings**, so book as soon as you know your dates.
+The only Indian kitchen in Britain with two stars, and the most-cited Indian restaurant here: eleven independent sources, including six of the year's food videos. The room takes its cue from the clubs of colonial India and is split over two levels: ground-floor booths suit lunch, the red basement is more intimate. The Michelin Guide singles out the lamb chops, the kid goat methi keema and the dal maharani.
+
+**Gymkhana manages its own bookings.**
 
 ![A full table at Gymkhana: a biryani sealed under a browned pastry lid, seekh kebabs with green chutney, a curry in a copper handi and a whole spiced cauliflower, on patterned china](../../assets/articles/best-indian-restaurants-london/gymkhana.jpg)
 
@@ -104,6 +112,14 @@ The only Indian kitchen in Britain with two stars, and the most-cited Indian res
 
 *£££ · Marylebone · 8 min from Bond Street · book weeks ahead · Cited by 9 sources · 1 Michelin star*
 
+```venue-card
+What to order: Masala-fried soft-shell crab
+Price: £50 to £80 a head
+Set menu: £50 or £55, 12 to 2.15pm and 5 to 6.15pm
+Where: 8 min from Bond Street
+Booking: ahead | Weeks ahead
+```
+
 ![Butter pepper garlic soft-shell crab served with coconut crab salad and chilli chutney on blue patterned china at Trishna](../../assets/articles/best-indian-restaurants-london/trishna.jpg)
 
 *Soft-shell crab at Trishna.*
@@ -112,11 +128,19 @@ The only Indian kitchen in Britain with two stars, and the most-cited Indian res
 
 Seafood leads the à la carte: **hariyali bream** in green chilli and coriander, **nandu varuval** (masala-fried soft-shell crab) and Dorset brown crab with coconut oil, pepper, garlic and curry leaf.
 
-**£££ and it books weeks ahead.** The lunch and early-evening tasting menu is £50 for three courses and £55 for four (November 2026 menu), served 12 to 2.15pm and 5 to 6.15pm.
+The set menu is a lunch and early-evening tasting menu of three or four courses (November 2026 prices).
 
 ### Jamavar, Mayfair
 
 *££££ · Mayfair · 8 min from Bond Street · book weeks ahead · Cited by 9 sources · 1 Michelin star · London Icon 2025*
+
+```venue-card
+What to order: Laal maas, or the lamb biryani
+Price: £100 and over a head
+Lunch menu: £50 or £55, daily noon to 2.30pm
+Where: 8 Mount Street, 8 min from Bond Street
+Booking: ahead | Weeks ahead
+```
 
 ![The dining room at Jamavar in Mayfair with dark leather banquettes, marble columns, cane-backed chairs and framed Indian artwork](../../assets/articles/best-indian-restaurants-london/jamavar.jpg)
 
@@ -126,28 +150,45 @@ Seafood leads the à la carte: **hariyali bream** in green chilli and coriander,
 
 The menu moves from Kashmir to Kerala: **Malabar prawns**, **laal maas** (Rajasthani lamb shank), **gosht nalli nihari** and a **dum nali biryani** of Hampshire lamb. The Michelin Guide also picks out the stone bass tikka and the gucchi lababdar.
 
-**££££ and it books weeks ahead.** A three- or four-course lunch menu is served daily from noon to 2.30pm at £50 or £55 (from 1 November 2026). 8 Mount Street, within walking distance of Amaya and Benares.
+The lunch menu is three or four courses (prices from 1 November 2026). Jamavar is within walking distance of Amaya and Benares.
 
 ### Veeraswamy, Piccadilly
 
 *££££ · Piccadilly · 4 min from Piccadilly Circus · book weeks ahead · Cited by 8 sources · 1 Michelin star · London Icon 2025*
 
+```venue-card
+What to order: Lamb biryani, £39, or crab, £42
+Price: £100 and over a head
+Minimum spend: £60 a head at dinner
+Children: Over 10 only, over 6 at weekend lunch
+Dress code: Full-length trousers for men
+Where: Above Regent Street, 4 min from Piccadilly Circus
+Booking: ahead | Weeks ahead; three months for up to eight
+```
+
 **Open since 1926 and the oldest surviving Indian restaurant in Britain**, above Regent Street.
 
-The menu changes monthly and runs from Anglo-Indian classics such as mulligatawny and country captain to a Hyderabad lamb biryani (£39) and a crab biryani (£42), served in an ornate first-floor room over Regent Street.
-
-**££££ and it books weeks ahead.** Tables of up to eight can book three months in advance.
+The menu changes monthly and runs from Anglo-Indian classics such as mulligatawny and country captain to a Hyderabad lamb biryani and a crab biryani, served in an ornate first-floor room.
 
 ![Brass karahis of prawn and chicken curry on the table at Veeraswamy, with a dish of garlic and coriander naan and a glass of red wine](../../assets/articles/best-indian-restaurants-london/veeraswamy.jpg)
 
 *Veeraswamy's dining room.*
 
-
-> ⚠️ **Check the rules before you book.** Veeraswamy asks men to wear full-length trousers, admits children over 10 only (over 6 at weekend lunch), and sets a £60 minimum spend a head at dinner, outside the [pre-theatre menu](https://www.veeraswamy.com/whats-on/pre-theatre-and-post-theatre-dining/).
+> ⚠️ **Check the rules before you book.** The minimum spend does not apply to the [pre-theatre menu](https://www.veeraswamy.com/whats-on/pre-theatre-and-post-theatre-dining/).
 
 ### Benares, Mayfair
 
 *££££ · Mayfair · 4 min from Green Park · book weeks ahead · Cited by 5 sources · 1 Michelin star · London Icon 2025*
+
+```venue-card
+What to order: The seasonal tasting menu
+Price: £100 and over a head
+Minimum spend: £50 a head
+Dress code: Smart casual, no shorts or flip-flops
+Children: Under 7s seated by 7pm
+Where: Berkeley Square, 4 min from Green Park
+Booking: ahead | Weeks ahead
+```
 
 ![The dining room at Benares on Berkeley Square with white linen tables, leather armchairs and soft lamplight](../../assets/articles/best-indian-restaurants-london/benares.jpg)
 
@@ -157,11 +198,17 @@ The menu changes monthly and runs from Anglo-Indian classics such as mulligatawn
 
 British produce through Indian technique, a **tasting menu** that changes seasonally, and a bar.
 
-**££££ and it books weeks ahead.** Minimum spend £50 a head; smart casual, no shorts or flip-flops; children under 7 are seated by 7pm.
-
 ### Amaya, Knightsbridge
 
 *££££ · Knightsbridge · 6 min from Knightsbridge · Cited by 4 sources · 1 Michelin star*
+
+```venue-card
+What to order: Seafood platter, £39 a head, minimum two
+Price: £100 and over a head
+Minimum spend: £60 a head at dinner, none at lunch
+Where: Halkin Arcade, 6 min from Knightsbridge
+Booking: ahead | Weeks ahead
+```
 
 ![The dining room at Amaya in Belgravia with red polished tables and terracotta sculpture looking toward the open grill kitchen](../../assets/articles/best-indian-restaurants-london/amaya.jpg)
 
@@ -169,35 +216,49 @@ British produce through Indian technique, a **tasting menu** that changes season
 
 **An open kitchen of tawa, sigri and tandoor in Halkin Arcade, Belgravia, Michelin-starred since 2006.**
 
-Three grilling methods: the **tawa** griddle, the **sigri** charcoal grill and the **tandoor** clay oven. Order the **seafood platter**, its signature dish (£39 a head, minimum two), or the smoked chilli Welsh lamb chops; curries and biryanis are a short section at the end.
-
-**££££ and it books weeks ahead.** Dinner carries a £60 minimum spend a head; lunch has none.
+Three grilling methods: the **tawa** griddle, the **sigri** charcoal grill and the **tandoor** clay oven. The **seafood platter** is its signature dish, or order the smoked chilli Welsh lamb chops; curries and biryanis are a short section at the end.
 
 ### Quilon, Westminster
 
 *££££ · Westminster · 5 min from St. James's Park · book weeks ahead · Cited by 4 sources · 1 Michelin star · London Icon 2025*
 
+```venue-card
+What to order: Manglorean chicken or prawn masala
+Price: £100 and over a head
+Dinner: Tuesday to Sunday
+Lunch: Wednesday to Sunday
+Closed: Mondays
+Where: St James' Court hotel, 5 min from St. James's Park
+Booking: ahead | Weeks ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/thequilon
+```
+
 ![The dining room at Quilon with carved sandstone relief tiles, a central chandelier and a curved banquette table](../../assets/articles/best-indian-restaurants-london/quilon.jpg)
 
 *The dining room at Quilon.*
 
-Cooking from India's south-west coast, from Karwar to Kerala, with seafood as the main event; Quilon has been at St James' Court since 1999. Order the Manglorean chicken (kori gassi) or the prawn masala. Open Tuesday to Sunday, closed Monday; lunch is Wednesday to Sunday.
+Cooking from India's south-west coast, from Karwar to Kerala, with seafood as the main event; Quilon has been at St James' Court since 1999. Manglorean chicken is on the menu as kori gassi.
 
-It sits inside the St James' Court hotel, a short walk from Buckingham Palace and Westminster Abbey.
+It is a short walk from Buckingham Palace and Westminster Abbey.
 
 **9 minutes from The Cinnamon Club.**
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/reservations/thequilon)
 
 ### The Cinnamon Club, Westminster
 
 *££££ · Westminster · 7 min from St. James's Park · Cited by 3 sources · London Icon 2025*
 
+```venue-card
+What to order: Balmoral Estate venison loin, £40
+Price: £100 and over a head
+Jazz brunch: Saturday 12 to 2.30pm, £45
+Step-free: Ask first, no street-level access
+Where: 30-32 Great Smith Street, 7 min from St. James's Park
+Booking: ahead | Weeks ahead
+```
+
 **Inside the Grade II listed former Westminster Library**, a stone's throw from the Houses of Parliament and Westminster Abbey.
 
-Vivek Singh's kitchen pairs Indian spicing with seasonal British produce, and game is a long-standing strength: the October 2026 dinner menu has char-grilled Balmoral Estate venison loin at £40. Saturday brings a £45 jazz brunch, 12 to 2.30pm.
-
-**££££ and it books weeks ahead.** 30-32 Great Smith Street; the building has no street-level access, so ask the restaurant if you need step-free entry.
+Vivek Singh's kitchen pairs Indian spicing with seasonal British produce, and game is a long-standing strength: the venison loin, on the October 2026 dinner menu, is char-grilled.
 
 ![A plate at The Cinnamon Club: slices of spiced meat cooked pink, fanned over wilted greens with a spiced sauce pooled beside them](../../assets/articles/best-indian-restaurants-london/cinnamon-club.jpg)
 
@@ -207,15 +268,22 @@ Vivek Singh's kitchen pairs Indian spicing with seasonal British produce, and ga
 
 *£££ · Mayfair · Cited by 3 sources · 1 Michelin star, new for 2026*
 
+```venue-card
+What to order: BBQ butter chicken chops, £28
+Price: £50 to £80 a head
+Lunch: Daily, 12 to 3pm
+To drink: Tequila and mezcal cocktails
+Where: 25 Heddon Street, Mayfair
+Booking: ahead | Weeks ahead
+```
+
 ![A silver platter of tandoori meats, seekh kebabs, green chutney and salad at Ambassadors Clubhouse](../../assets/articles/best-indian-restaurants-london/ambassadors-clubhouse.jpg)
 
 *Grilled meats at Ambassadors Clubhouse.*
 
 **A Mayfair room built around the food of undivided Punjab** — the region split between India and Pakistan in 1947 — from the JKS group, themed on North India's grand party mansions.
 
-Punjabi cooking: **tandoori masala lamb chops** (£69 for a rack), **BBQ butter chicken chops** (£28), a whole sea bream off the sigri and a **masaledar lamb biryani**, with a tequila- and mezcal-led cocktail list.
-
-**Book weeks ahead.** 25 Heddon Street; lunch is served daily, 12 to 3pm.
+Punjabi cooking: **tandoori masala lamb chops** (£69 for a rack), **BBQ butter chicken chops**, a whole sea bream off the sigri and a **masaledar lamb biryani**, with a tequila- and mezcal-led cocktail list.
 
 ---
 
@@ -229,52 +297,86 @@ No star, but named by many sources.
 
 *£££ · City of London · 1 min from Cannon Street · Cited by 8 sources · British Indian Good Food Guide 2025*
 
+```venue-card
+What to order: Tandoori lamb chops
+Price: £50 to £80 a head
+Opening times: Mon–Wed lunch and dinner, Thu–Sat noon to 10.30pm
+Closed: Sundays
+Good for: Groups of six or more, live sport
+Where: 1 min from Cannon Street
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/brigadiers/reservations/create/search?venues=brigadiers%2Cambassadorsclubhouse%2Ctrishna
+```
+
 ![A sizzling platter of tandoori lamb chops and mixed grill with fresh coriander over spiced red onions at Brigadiers](../../assets/articles/best-indian-restaurants-london/brigadiers.jpg)
 
 *Lamb chops at Brigadiers.*
 
-Modelled on an Indian army mess bar: several large rooms seating up to 140, Indian barbecue from tandoors, charcoal grills and rotisseries, beer and whisky, live sport on the screens, and pool and card games. It is loud, which makes it right for a group of six or more and wrong for a quiet conversation. Order the **tandoori lamb chops** first. Closed Sunday; Monday to Wednesday it serves lunch and dinner, Thursday to Saturday it is open from noon to 10.30pm. TOPJAW's best-curry list, voted by 200 chefs and industry figures they interviewed, put it top.
+Modelled on an Indian army mess bar: several large rooms seating up to 140, Indian barbecue from tandoors, charcoal grills and rotisseries, beer and whisky, live sport on the screens, and pool and card games. It is loud, which makes it wrong for a quiet conversation. TOPJAW's best-curry list, voted by 200 chefs and industry figures they interviewed, put it top.
 
 ▶ **In the videos:** [TOPJAW opens here](https://www.youtube.com/watch?v=AHUnqeRroYk&t=0s), and so does [Harrison Webb](https://www.youtube.com/watch?v=6mDJrJFvllo&t=0s).
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/explore/brigadiers/reservations/create/search?venues=brigadiers%2Cambassadorsclubhouse%2Ctrishna)
 
 ### BiBi, Mayfair
 
 *££££ · Mayfair · 6 min from Bond Street · book weeks ahead · Cited by 7 sources*
 
+```venue-card
+What to order: The menu, printed daily
+Price: £100 and over a head
+Opening times: Monday to Saturday, dinner only
+Seats: 34 inside, 16 on the terrace, 14 at the kitchen counter
+Closed: 24 to 28 December
+Where: 6 min from Bond Street
+Booking: ahead | Weeks ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/bibi
+```
+
 ![The dining counter at BiBi in Mayfair overlooking the open charcoal grill under brass mirrors](../../assets/articles/best-indian-restaurants-london/bibi.jpg)
 
 *The counter at BiBi, facing the grill.*
 
-Chet Sharma's restaurant, named after his grandmothers. The menu is printed daily on compostable paper and works through regional Indian dishes with fine-dining technique and British produce. It seats 34 inside, 16 on the terrace and 14 at the kitchen counter. Open for dinner Monday to Saturday; it closes 24 to 28 December.
+Chet Sharma's restaurant, named after his grandmothers. The menu, on compostable paper, works through regional Indian dishes with fine-dining technique and British produce.
 
 ▶ **In the videos:** [TOPJAW visits from 7:20](https://www.youtube.com/watch?v=AHUnqeRroYk&t=440s).
 
 **7 minutes from Jamavar.**
 
-**Book:** [Reserve a table](https://www.sevenrooms.com/reservations/bibi)
-
 ### Dishoom, Covent Garden
 
 *££ · Covent Garden · 3 min from Covent Garden · Cited by 7 sources · British Indian Good Food Guide 2025*
 
-**The Irani cafés of old Bombay recreated as an all-day room**, open from 8am (9am on Sunday) to 11pm, or midnight on Friday and Saturday.
+```venue-card
+What to order: Bacon naan roll, or black daal at dinner
+Price: £25 to £45 a head
+Opening times: 8am to 11pm, Fri–Sat to midnight, Sunday from 9am
+Good for: Breakfast and lunch, with barely a queue
+Where: 3 min from Covent Garden
+Booking: walk-in | Bookings for any size before 6pm, six or more after
+```
+
+**The Irani cafés of old Bombay recreated as an all-day room.**
 
 The **bacon naan roll** — smoked streaky bacon, cream cheese and chilli-tomato jam in fresh naan — is the breakfast order. At dinner, the **black daal**, cooked for twenty-four hours, and the **chicken ruby**.
-
-**Any party size can book before 6pm; after 6pm bookings are for groups of six or more only.**
 
 ![A crowded table at Dishoom holding lamb chops, chicken tikka, malai chicken, gunpowder potatoes, a prawn curry and a tin of naan on a marble top](../../assets/articles/best-indian-restaurants-london/dishoom.jpg)
 
 *Dishoom's dinner order.*
 
-
-> 💡 **Getting a table:** most tables are held for walk-ins at every hour, so an empty booking page is not a full restaurant. Breakfast and lunch barely queue.
+> 💡 **Getting a table:** most tables are held for walk-ins at every hour, so an empty booking page is not a full restaurant.
 
 ### Darjeeling Express, Soho
 
 *£££ · Soho · 3 min from Piccadilly Circus · book weeks ahead · Cited by 5 sources · British Indian Good Food Guide 2025*
+
+```venue-card
+What to order: The biryani
+Price: £50 to £80 a head
+Lunch: Mon–Sat, 12 to 2.15pm
+Pre-theatre: 3 to 5pm
+Dinner: Mon–Wed from 6pm, Thu–Sat from 5pm
+Where: 36–40 Rupert Street, 3 min from Piccadilly Circus
+Booking: ahead | Weeks ahead; closed Sunday
+```
 
 ![A royal thali at Darjeeling Express with puffed puris, curries, dal, steamed rice and chutneys beside an embroidered napkin](../../assets/articles/best-indian-restaurants-london/darjeeling-express.jpg)
 
@@ -284,17 +386,25 @@ The **bacon naan roll** — smoked streaky bacon, cream cheese and chilli-tomato
 
 Her **biryani** is the dish she is known for, and the restaurant runs a biryani supper club on set dates.
 
-**£££ and it books weeks ahead.** 36–40 Rupert Street, Soho. Lunch Monday to Saturday 12 to 2.15pm, pre-theatre 3 to 5pm, dinner from 6pm Monday to Wednesday and 5pm Thursday to Saturday; closed Sunday.
-
 ### Kricket, Soho
 
 *££ · Soho · 1 min from Piccadilly Circus · Cited by 5 sources · British Indian Good Food Guide 2025*
 
+```venue-card
+What to order: Keralan fried chicken
+Price: £25 to £45 a head
+Thali at lunch: £20
+Opening times: 12pm to 10.30pm, 9pm on Sunday
+Step-free: No
+Where: 1 min from Piccadilly Circus
+Booking: walk-in | At the counter and communal tables
+```
+
 **Soho was Kricket's first permanent restaurant; Brixton, Canary Wharf and Shoreditch followed**, all doing Indian cooking as **small plates rather than curries**. Soho holds a Michelin Bib Gourmand.
 
-The **Keralan fried chicken** with curry leaf mayonnaise is the signature. The Michelin Guide also points to the Goan sausage croquettes and the Karnatakan pork neck, and says the menu leans towards southern India.
+The fried chicken is the signature and comes with curry leaf mayonnaise. The Michelin Guide also points to the Goan sausage croquettes and the Karnatakan pork neck, and says the menu leans towards southern India.
 
-**££, and the counter seats and communal tables are walk-in.** Open 12pm to 10.30pm, 9pm on Sunday. Brixton, Canary Wharf and Shoreditch suit larger groups; Soho has no step-free access.
+Brixton, Canary Wharf and Shoreditch suit larger groups.
 
 ![Two small plates at Kricket — roast pumpkin in a makhani sauce with crumbled cheese and pumpkin seeds, and a dal — beside a bowl of cumin rice, with the printed menu visible underneath](../../assets/articles/best-indian-restaurants-london/kricket.jpg)
 
@@ -304,19 +414,39 @@ The **Keralan fried chicken** with curry leaf mayonnaise is the signature. The M
 
 *££££ · Borough · 5 min from Borough · book weeks ahead · Cited by 4 sources*
 
+```venue-card
+What to order: Machhli qaliya, a monkfish curry
+Price: £100 and over a head
+Dinner: Monday to Saturday
+Lunch: Wednesday to Saturday
+Sunday: Noon to 5pm
+Where: 5 min from Borough
+Booking: ahead | Weeks ahead
+```
+
 ![A composed Awadhi dish at Oudh 1722 with spiced patty, yoghurt, sev, pomegranate seeds and greens in a gold-patterned bowl](../../assets/articles/best-indian-restaurants-london/oudh-1722.jpg)
 
 *A dish at Oudh 1722.*
 
 **Aktar Islam, who earned two Michelin stars at Opheem in Birmingham, cooking the Awadhi food of Lucknow** — biryanis and kebabs — **across three floors of a Grade II-listed Victorian building near London Bridge.**
 
-Awadhi cooking is known for melting kebabs, saffron-scented biryanis and slow-cooked curries rather than heat. The Michelin Guide singles out the **machhli qaliya**, a monkfish curry.
+Awadhi cooking is known for melting kebabs, saffron-scented biryanis and slow-cooked curries rather than heat. The Michelin Guide singles out the monkfish curry.
 
-**££££ and it books weeks ahead.** Dinner only on Monday and Tuesday, lunch and dinner Wednesday to Saturday, and Sunday from noon to 5pm. The ground and first floors are dining rooms; Bar 1722 is upstairs.
+The ground and first floors are dining rooms; Bar 1722 is upstairs.
 
 ### Kutir, Chelsea
 
 *£££ · Chelsea · 6 min from Sloane Square · Cited by 4 sources · British Indian Good Food Guide 2025*
+
+```venue-card
+What to order: The seasonal menu, with game
+Price: £50 to £80 a head
+Opening times: Daily, 1pm to 10pm
+Vegan: A vegan tasting menu
+Service charge: 15%
+Where: 10 Lincoln Street, 6 min from Sloane Square
+Booking: ahead
+```
 
 ![A table spread of small dishes, samosas and copper pots of dal at Kutir](../../assets/articles/best-indian-restaurants-london/kutir.jpg)
 
@@ -326,11 +456,20 @@ Awadhi cooking is known for melting kebabs, saffron-scented biryanis and slow-co
 
 Rohit Ghai's regularly changing seasonal menu reflects regions across India, with game among the dishes. Alongside the à la carte there is a lunch set menu, a tasting menu and a vegan tasting menu.
 
-**£££ and it books ahead.** 10 Lincoln Street, off the King's Road; open daily 1pm to 10pm, with a 15% service charge.
+It is just off the King's Road.
 
 ### The Tamil Prince, Islington
 
 *££ · Islington · Cited by 4 sources*
+
+```venue-card
+What to order: Tamil dishes in a London pub
+Price: £25 to £45 a head
+Opening times: Weekdays 12 to 3pm and 5 to 10pm, weekends 11am to 10pm
+Breakfast: Weekends, 8.30am to 10.30am
+Where: Islington
+Booking: ahead | Opens 28 days ahead at 10am, up to six people
+```
 
 ![The Tamil Crown Sunday roast on a steel thali: tandoori chicken, roast potatoes, parathas, poppadoms, red cabbage and curry sauces](../../assets/articles/best-indian-restaurants-london/tamil-crown-roast.jpg)
 
@@ -338,9 +477,9 @@ Rohit Ghai's regularly changing seasonal menu reflects regions across India, wit
 
 **A classic London pub with a Tamil kitchen in it.** Its site describes a kitchen and bar built to be enjoyed side by side, in Islington.
 
-Weekend breakfast runs 8.30am to 10.30am, and there is a separate à la carte menu.
+The weekend breakfast is separate from the à la carte menu.
 
-**££.** Reservations open 28 days ahead at 10am, for parties of up to six. Open 12 to 3pm and 5 to 10pm on weekdays, and from 11am to 10pm on Saturday and Sunday. Sibling to The Tamil Crown, also in Islington; two separate venues, not two names for one.
+Sibling to The Tamil Crown, also in Islington; two separate venues, not two names for one.
 
 ---
 
@@ -356,7 +495,16 @@ Grouped by what the kitchen cooks.
 
 *£ · Stoke Newington · book on OpenTable or Dojo · Cited by 2 sources · British Indian Good Food Guide 2025*
 
-The same coast as Quilon at a fraction of the price: curries are £8 to £9, a masala dosa £11 and the vegetarian feast £27 a head. An entirely vegetarian Keralan kitchen at 55 Stoke Newington Church Street, which its site says twice won Time Out's Best Vegetarian Restaurant. Dinner only Monday to Friday, lunch and dinner at weekends.
+```venue-card
+What to order: Masala dosa, £11
+Price: Curries £8 to £9, a feast £27 a head
+Opening times: Mon–Fri dinner only, weekends lunch and dinner
+Vegetarian: The whole menu
+Where: 55 Stoke Newington Church Street
+Booking: ahead | On OpenTable or Dojo
+```
+
+The same coast as Quilon at a fraction of the price: a Keralan kitchen which its site says twice won Time Out's Best Vegetarian Restaurant.
 
 ![A bowl of aubergine curry in a steel dish](../../assets/articles/best-indian-restaurants-london/rasa.jpg)
 
@@ -366,23 +514,38 @@ The same coast as Quilon at a fraction of the price: curries are £8 to £9, a m
 
 *£££ · Soho · Cited by 4 sources · British Indian Good Food Guide 2025*
 
+```venue-card
+What to order: A hopper, a bowl-shaped rice pancake
+Price: £50 to £80 a head
+Other sites: Marylebone, King's Cross and Shoreditch
+Where: Soho
+```
+
 ![A table at Hoppers with spiced fried meats, flaky roti, pol sambol, cassava chips and iced drink](../../assets/articles/best-indian-restaurants-london/hoppers.jpg)
 
 *A table at Hoppers.*
 
-Sri Lankan and South Indian cooking built around the hopper, a bowl-shaped pancake of fermented rice and coconut batter, crisp at the edges and soft in the middle. Founded by Karan Gokani with JKS Restaurants, with four London sites: Soho, Marylebone, King's Cross and Shoreditch.
+Sri Lankan and South Indian cooking built around the hopper, a bowl-shaped pancake of fermented rice and coconut batter, crisp at the edges and soft in the middle. Founded by Karan Gokani with JKS Restaurants, with four London sites.
 
 #### Kokum, East Dulwich
 
 *£££ · East Dulwich · 13 min from East Dulwich · Cited by 3 sources*
 
+```venue-card
+What to order: Coastal dishes, or the Indian Sunday roast
+Price: £50 to £80 a head
+Sunday roast: Served all day
+Closed: Mondays
+Where: 58-60 East Dulwich Road, 13 min from East Dulwich
+Booking: ahead | Online
+Button: Book a table | https://order.kokumlondon.com/reservations
+```
+
 ![A round marble table at Kokum filled with coastal Indian dishes, whole grilled fish, tandoori meats and curries](../../assets/articles/best-indian-restaurants-london/kokum.jpg)
 
 *A table of dishes at Kokum.*
 
-Named for the sour coastal fruit used along India's western shore. An all-day Indian kitchen and bar at 58-60 East Dulwich Road, with an Indian Sunday roast served all day. Closed Monday.
-
-**Book:** [Reserve a table](https://order.kokumlondon.com/reservations)
+Named for the sour coastal fruit used along India's western shore. An all-day Indian kitchen and bar.
 
 ### North-eastern and Himalayan
 
@@ -390,15 +553,22 @@ Named for the sour coastal fruit used along India's western shore. An all-day In
 
 *£££ · Mayfair · 4 min from Oxford Circus · Cited by 3 sources · British Indian Good Food Guide 2025*
 
+```venue-card
+What to order: Anglo-Indian chicken tikka pie
+Price: £50 to £80 a head
+Opening times: Mon–Sat lunch and dinner, Sun noon to 4pm
+Where: 4 min from Oxford Circus
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/kanishka/reservations/create/search/
+```
+
 ![The dining room at Kanishka in Mayfair with blue leather booths, modern pendant lighting and patterned ceiling](../../assets/articles/best-indian-restaurants-london/kanishka.jpg)
 
 *The dining room at Kanishka.*
 
-Atul Kochhar's pan-Indian menu, with particular emphasis on North-East India. Dishes include an Anglo-Indian chicken tikka pie, pan-fried salmon with raisin chutney and Devon crab bonda. Open Monday to Saturday for lunch and dinner, and Sunday from noon to 4pm.
+Atul Kochhar's pan-Indian menu, with particular emphasis on North-East India. Other dishes include pan-fried salmon with raisin chutney and Devon crab bonda.
 
 **7 minutes from Benares.**
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/explore/kanishka/reservations/create/search/)
 
 ### Mughlai, Punjabi and the modern rooms
 
@@ -406,11 +576,18 @@ Atul Kochhar's pan-Indian menu, with particular emphasis on North-East India. Di
 
 *£££ · Notting Hill · 8 min from Westbourne Park · Cited by 3 sources*
 
-A Notting Hill restaurant on All Saints Road that calls itself a celebration of food, art and music, with jukeboxes, polaroids and murals. The menu is Punjabi: classic curries, nashtas, biryanis, kebabs and tikkas, with small-batch biodynamic wines. Open daily; Monday is dinner only.
+```venue-card
+What to order: Punjabi curries, kebabs and biryanis
+Price: £50 to £80 a head
+Opening times: Daily, Monday dinner only
+Where: All Saints Road, 8 min from Westbourne Park
+Booking: ahead | Online
+Button: Book a table | https://www.opentable.co.uk/r/empire-empire-london
+```
+
+A restaurant that calls itself a celebration of food, art and music, with jukeboxes, polaroids and murals. The menu is Punjabi: classic curries, nashtas, biryanis, kebabs and tikkas, with small-batch biodynamic wines.
 
 ▶ **In the videos:** [Harrison Webb visits from 18:15](https://www.youtube.com/watch?v=6mDJrJFvllo&t=1095s).
-
-**Book:** [Reserve a table](https://www.opentable.co.uk/r/empire-empire-london)
 
 ![A bowl of aloo dish served on floral vintage china](../../assets/articles/best-indian-restaurants-london/empire-empire.jpg)
 
@@ -420,21 +597,35 @@ A Notting Hill restaurant on All Saints Road that calls itself a celebration of 
 
 *£££ · Bloomsbury · Cited by 4 sources · Newcomer of the Year (London), Asian Curry Awards*
 
+```venue-card
+Price: £50 to £80 a head
+Opening times: Lunch and dinner, Sunday dinner only
+Afternoon tea: Weekdays
+Where: 193-197 High Holborn, Bloomsbury
+```
+
 ![The dining room at Colonel Saab in the old Holborn Town Hall with antique crystal chandeliers and leather banquettes](../../assets/articles/best-indian-restaurants-london/colonel-saab.jpg)
 
 *The dining room at Colonel Saab, in the old Holborn Town Hall.*
 
-The old Holborn Town Hall at 193-197 High Holborn, with a second restaurant on William IV Street by Trafalgar Square. Took Newcomer of the Year at the Asian Curry Awards. Holborn serves lunch, dinner and a weekday afternoon tea, and opens for dinner only on Sunday.
+The restaurant is in the old Holborn Town Hall. There is a second one on William IV Street by Trafalgar Square.
 
 #### Tamarind, Mayfair
 
 *££££ · Mayfair · 5 min from Green Park · book weeks ahead · Cited by 2 sources · British Indian Good Food Guide 2025*
 
-Its own site calls it the first Indian restaurant in London to receive a Michelin star. Tandoor cooking at 20 Queen Street, over two floors with the open kitchen on the lower ground floor. Open daily for lunch and dinner.
+```venue-card
+What to order: Tandoor cooking
+Price: £100 and over a head
+Opening times: Daily, lunch and dinner
+Where: 20 Queen Street, 5 min from Green Park
+Booking: ahead | Weeks ahead
+Button: Visit the website | http://www.tamarindrestaurant.com/
+```
+
+Its own site calls it the first Indian restaurant in London to receive a Michelin star. It is over two floors, with the open kitchen on the lower ground floor.
 
 **6 minutes from Benares.**
-
-**Site:** [tamarindrestaurant.com](http://www.tamarindrestaurant.com/)
 
 ![The dark frontage of Tamarind restaurant in Mayfair](../../assets/articles/best-indian-restaurants-london/tamarind.jpg)
 
@@ -444,25 +635,41 @@ Its own site calls it the first Indian restaurant in London to receive a Micheli
 
 *£££ · Brockley · Cited by 3 sources · British Indian Good Food Guide 2025*
 
+```venue-card
+What to order: Raan, a slow-roasted leg of lamb
+Price: £50 to £80 a head
+Sunday: A buffet
+Where: 119 Brockley Rise, Brockley
+```
+
 ![A slow-roasted whole leg of lamb raan with pickled red onions and mint sauce on a wooden board at Babur](../../assets/articles/best-indian-restaurants-london/babur.jpg)
 
 *Raan, a slow-roasted leg of lamb, at Babur.*
 
-A south-east London restaurant at 119 Brockley Rise, open since 1985, with two AA rosettes and a Sunday buffet; in the Good Food Guide as well as the British Indian Good Food Guide top 100.
+A south-east London restaurant open since 1985, with two AA rosettes; in the Good Food Guide as well as the British Indian Good Food Guide top 100.
 
 #### Jikoni, Marylebone
 
 *£££ · Marylebone · 8 min from Bond Street · book weeks ahead*
 
+```venue-card
+What to order: Dishes from South Asia to East Africa
+Price: £50 to £80 a head
+Dinner: Tuesday to Sunday, from 5.30pm
+Lunch: Wednesday to Friday
+Weekends: Brunch
+Where: Blandford Street, 8 min from Bond Street
+Booking: ahead | Weeks ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/jikoni
+```
+
 ![The pastel peach exterior of Jikoni on Blandford Street in Marylebone with outdoor cane chairs and planters](../../assets/articles/best-indian-restaurants-london/jikoni.jpg)
 
 *Jikoni on Blandford Street.*
 
-Ravinder Bhogal's menus draw on immigrant cuisine across South Asia, the Far East, the Middle East, East Africa and Britain. Dinner Tuesday to Sunday from 5.30pm, lunch Wednesday to Friday and weekend brunch.
+Ravinder Bhogal's menus draw on immigrant cuisine across South Asia, the Far East, the Middle East, East Africa and Britain.
 
 **1 minute from Trishna.**
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/reservations/jikoni)
 
 ---
 
