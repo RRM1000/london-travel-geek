@@ -74,11 +74,19 @@ Ranked by how many independent sources name each one, with the World's 101 Best 
 
 *££££ · several sites · Cited by 8 sources · #13, World's 101 Best Steak Restaurants*
 
+```venue-card
+What to order: Porterhouse or prime rib, with bone-marrow gravy
+Price: £14 to £16 per 100g
+Set menu: £30 or £35, Mon–Sat noon to 5pm
+Where: Spitalfields; also Guildhall and Air Street
+Booking: ahead | For dinner
+```
+
 **British beef dry-aged and grilled over charcoal**, in converted buildings, among them a former brewery at Seven Dials and a former hops warehouse at Borough. Spitalfields, opened in 2006, was the original.
 
-Native-breed beef, dry-aged on the bone and cooked over charcoal rather than in a broiler. **Porterhouse and prime rib, priced by the 100g** (bone-in prime rib £14, porterhouse and prime rib £16 at Spitalfields in December 2026); order the **bone-marrow gravy** and dripping-cooked chips. The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-london/#hawksmoor-spitalfields).
+Native-breed beef, dry-aged on the bone and cooked over charcoal rather than in a broiler. **Steaks are priced by the 100g** (bone-in prime rib £14, porterhouse and prime rib £16 at Spitalfields in December 2026). The chips are cooked in dripping. The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-london/#hawksmoor-spitalfields).
 
-**££££, so book ahead for dinner.** Several London sites; Spitalfields, Guildhall and Air Street are the ones people name.
+Of the several London sites, Spitalfields, Guildhall and Air Street are the ones people name.
 
 ![A thick grilled steak at Hawksmoor, dark and crusted from the charcoal with a pink centre showing in the sliced end, served with crushed potatoes](../../assets/articles/best-steak-restaurants-london/hawksmoor-steak.jpg)
 
@@ -88,7 +96,15 @@ Native-breed beef, dry-aged on the bone and cooked over charcoal rather than in 
 
 *£ · £15 · bookings and walk-ins · Cited by 7 sources*
 
-**One cut, one price: £15.** Soho, at 17 Beak Street, takes bookings through Flat Iron's site and keeps room for walk-ins; if there is a wait, staff take your details rather than make you queue. It opens 11.30am to 10pm Sunday to Tuesday, to 11pm Wednesday and Thursday, and to 11.30pm Friday and Saturday. The second most-cited restaurant on this page, on a £15 plate. Order the creamed spinach and the beef dripping chips (£4.50 each) as sides.
+```venue-card
+What to order: The flat iron steak, with creamed spinach
+Price: Steak £15, sides £4.50
+Opening times: From 11.30am, to 10pm Sun–Tue, 11pm Wed–Thu, 11.30pm Fri–Sat
+Where: 17 Beak Street, Soho
+Booking: walk-in | Room kept for walk-ins; bookings on its site
+```
+
+**One cut, one price.** It is the second most-cited restaurant on this page. If there is a wait, staff take your details rather than make you queue. The other side to order is the beef dripping chips.
 
 ![A flat iron steak sliced on a wooden board, with creamed spinach, beef dripping chips and sauces in enamel dishes](../../assets/articles/best-steak-restaurants-london/flat-iron-steak.jpg)
 
@@ -100,9 +116,17 @@ The popcorn and the chips are both cooked in beef dripping.
 
 *££££ · 5 min from Hyde Park Corner · Cited by 6 sources*
 
-**Wolfgang Puck's only London restaurant, on the ground floor of the 45 Park Lane hotel.** A modern take on the American steakhouse, open every day: breakfast 7am to 10.30am, lunch noon to 3pm, dinner 6pm to 10pm.
+```venue-card
+What to order: Steak, in a modern American steakhouse
+Price: £90 and over a head
+Lunch: Daily, noon to 3pm
+Dinner: Daily, 6pm to 10pm
+Breakfast: Daily, 7am to 10.30am
+Where: 45 Park Lane, 5 min from Hyde Park Corner
+Booking: ahead | Recommended
+```
 
-**££££, and reservations are recommended.**
+**Wolfgang Puck's only London restaurant, on the ground floor of the 45 Park Lane hotel.**
 
 ![A sliced steak at CUT, dark and heavily crusted at the edge with a red centre, fanned across a white plate with a sprig of thyme and a dark sauce](../../assets/articles/best-steak-restaurants-london/cut-45-park-lane.jpg)
 
@@ -112,11 +136,18 @@ The popcorn and the chips are both cooked in beef dripping.
 
 *££££ · 7 min from Green Park · Cited by 6 sources · #99, World's 101 Best Steak Restaurants*
 
+```venue-card
+What to order: Steak, kidney and mushroom pot pie, £26
+Price: Steaks £44.50 to £51
+Opening times: Mon–Sat 11am to 11pm, Sun to 9pm, food from noon
+Children: 12 and over in the restaurant
+Where: 7 min from Green Park
+Booking: ahead | For the restaurant
+```
+
 **A Mayfair pub with a restaurant behind it, serving steak since 1952**, on a site where there has been an inn since 1423.
 
-Grass-fed, dry-aged British beef from an open grill, supplied by Godfrey's Butchers. The **steak, kidney and mushroom pot pie** (£26) is made from cuts of the steaks and is sold as award-winning; sirloin and rib steaks run £44.50 to £51 (November 2026).
-
-**Book for the restaurant, and children must be 12 or over.** The pub is open 11am to 11pm Monday to Saturday and to 9pm Sunday, with food from noon.
+Grass-fed, dry-aged British beef from an open grill, supplied by Godfrey's Butchers. The **pot pie** is made from cuts of the steaks and is sold as award-winning; the steak prices are for sirloin and rib (November 2026).
 
 ![A large bone-in T-bone steak, charred from the grill bars, filling a white plate beside a pile of watercress, with silver cutlery and a dish of chips on a white tablecloth](../../assets/articles/best-steak-restaurants-london/the-guinea-grill.jpg)
 
@@ -126,15 +157,20 @@ Grass-fed, dry-aged British beef from an open grill, supplied by Godfrey's Butch
 
 *££ · chops and steaks · Cited by 6 sources*
 
-Cooked over coals in a Soho basement. The name says chops, but **the menu runs both** — skinny lamb and pork chops flattened under vintage Blacklock irons, and a proper steak list of Denver, bavette, rump cap, sirloin, sixth rib-eye and fillet at £16–25, dry-aged up to 55 days. The bigger bone-in cuts — porterhouse, prime rib, bone-in sirloin — sit apart from that list as Butcher's Cuts, sold by weight at around £10–11 per 100g.
+```venue-card
+What to order: The All In, for two or more
+Price: All In £28 a head, steaks £16–25
+Opening times: Mon–Fri 12pm to 3pm and 5pm to 10.30pm, Sat 12pm to 10.30pm, Sun 11.45am to 8pm (last seating)
+Where: A basement in Soho
+Booking: ahead | A couple of tables left for walk-ins
+Button: Book a table | https://theblacklock.com/soho-reservations/
+```
 
-**The All In is the order** for two or more: pre-chop bites, then beef, pork and lamb piled onto charcoal-grilled flatbreads with a side each, for £28 a head. MORE FALLOW's chefs called the Canary Wharf site probably the best steakhouse in the UK.
+Cooked over coals in a Soho basement. The name says chops, but **the menu runs both** — skinny lamb and pork chops flattened under vintage Blacklock irons, and a proper steak list of Denver, bavette, rump cap, sirloin, sixth rib-eye and fillet, dry-aged up to 55 days. The bigger bone-in cuts — porterhouse, prime rib, bone-in sirloin — sit apart from that list as Butcher's Cuts, sold by weight at around £10–11 per 100g.
+
+**The All In** is pre-chop bites, then beef, pork and lamb piled onto charcoal-grilled flatbreads with a side each. MORE FALLOW's chefs called the Canary Wharf site probably the best steakhouse in the UK.
 
 The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-london/#blacklock-soho).
-
-Soho takes reservations and leaves a couple of tables free for walk-ins. It opens 12pm to 3pm and 5pm to 10.30pm Monday to Friday, 12pm to 10.30pm Saturday and 11.45am to 8pm Sunday (last seating).
-
-**Book:** [Reserve a table](https://theblacklock.com/soho-reservations/)
 
 ![A sliced bone-in T-bone on a white oval plate in a dark room, beside a copper cup of thick-cut chips and a small metal pot of béarnaise](../../assets/articles/best-steak-restaurants-london/blacklock-steak.jpg)
 
@@ -144,13 +180,21 @@ Soho takes reservations and leaves a couple of tables free for walk-ins. It open
 
 *£££ · 4 min from Farringdon · Cited by 4 sources*
 
+```venue-card
+What to order: Beef with a side of confit potatoes
+Price: £40 to £70 a head
+Set lunch: Three courses £29, Tuesday to Friday
+Sunday lunch: £59 set menu with roasts
+Where: 4 min from Farringdon
+Booking: ahead
+Button: Book a table | https://thequalitychophouse.com/bookings
+```
+
 **An 1869 Grade II listed room with wooden booths**, built as a working man's dining hall, with "Progressive Working Class Caterer" still on the sign.
 
-The beef is simply cooked, but the dish the room is known for is a side: **confit potatoes**, thin-sliced, pressed into a block, confited and fried so the layers separate. Order them.
+The beef is simply cooked, but the dish the room is known for is a side: **confit potatoes**, thin-sliced, pressed into a block, confited and fried so the layers separate.
 
-**£££, and book ahead.** Lunch from Tuesday to Friday has a three-course set menu at £29 (not served in December), and Sunday lunch is a £59 set menu with roasts (November 2026).
-
-**Book:** [Reserve a table](https://thequalitychophouse.com/bookings)
+The weekday set lunch is not served in December (prices from November 2026).
 
 ![Slices of rare beef resting in a pool of dark jus on a white plate with a gold-patterned rim](../../assets/articles/best-steak-restaurants-london/quality-chop-house.jpg)
 
@@ -160,7 +204,15 @@ The beef is simply cooked, but the dish the room is known for is a side: **confi
 
 *££££ · 4 min from Oxford Circus · Cited by 4 sources*
 
-The Maddox Street flagship, open since 2008, with a sister in the City. **USDA Prime from Nebraska and grass-fed British Angus cross sit on the same daily specials list**, The Cut, so you can compare them in one sitting: £18 and £13.50 per 100g in a November 2026 sample. Off the à la carte, a **350g USDA Prime ribeye is £69** and a 250g Irish grass-fed fillet £38; béarnaise, peppercorn and Stilton sauces are £2.50 each. The Mayfair site is open 5pm to 11pm on Monday, noon to 11pm Tuesday to Saturday, and closed on Sunday.
+```venue-card
+What to order: 350g USDA Prime ribeye, £69
+Price: £13.50 to £18 per 100g on the daily specials
+Opening times: Mon 5pm to 11pm, Tue–Sat noon to 11pm
+Closed: Sundays
+Where: Maddox Street, 4 min from Oxford Circus
+```
+
+The flagship, open since 2008, with a sister in the City. **USDA Prime from Nebraska and grass-fed British Angus cross sit on the same daily specials list**, The Cut, so you can compare them in one sitting: £18 and £13.50 per 100g in a November 2026 sample. Off the à la carte, a 250g Irish grass-fed fillet is £38; béarnaise, peppercorn and Stilton sauces are £2.50 each.
 
 ![A grilled steak with a bowl of chips](../../assets/articles/best-steak-restaurants-london/goodman.jpg)
 
@@ -180,13 +232,28 @@ Dry-aged native breeds over charcoal — Longhorn, Hereford, Aberdeen Angus. [Ha
 
 *££££ · 1 min from Bank · Cited by 3 sources · #35, World's 101 Best Steak Restaurants*
 
-The old bank manager's office inside The Ned, a wood-panelled room with trolley service. **Rare-breed prime rib aged 45 days is carved at your table**, and on Fridays and Sundays there is an unlimited prime rib menu.
+```venue-card
+What to order: Prime rib, carved at your table
+Price: £90 and over a head
+Unlimited prime rib: Fridays and Sundays
+Good for: Trolley service in a wood-panelled room
+Where: The Ned, 1 min from Bank
+```
+
+The room was the bank manager's office. **The prime rib is rare-breed and aged 45 days.**
 
 #### Smith & Wollensky, Covent Garden
 
 *££££ · 4 min from Embankment · Cited by 3 sources*
 
-The New York steakhouse's London site, in the Adelphi building at 1-11 John Adam Street, just off the Strand. USDA Prime, dry-aged steaks, with a pre- and post-theatre menu.
+```venue-card
+What to order: Dry-aged USDA Prime steak
+Price: £90 and over a head
+Good for: A pre- or post-theatre menu
+Where: 1-11 John Adam Street, 4 min from Embankment
+```
+
+The New York steakhouse's London site, in the Adelphi building, just off the Strand.
 
 ![Slices of rare steak with watercress and a smear of béarnaise, on a white plate printed with the Smith & Wollensky crest on the rim](../../assets/articles/best-steak-restaurants-london/smith-and-wollensky.jpg)
 
@@ -200,23 +267,44 @@ A coal fire and an aged rib chop. **Txuleta comes from old dairy cows rather tha
 
 *££££ · 4 min from Barbican · Cited by 5 sources · #7, World's 101 Best Steak Restaurants*
 
-**The highest-placed steak restaurant in London** on the only ranking that covers the category — seventh in the world. Steaks are sold by the kilo: Black Angus £135, Galician Blond £150 and Wagyu £160 in November 2026. Open noon to 10pm Monday to Saturday.
+```venue-card
+What to order: Galician Blond rib chop
+Price: £135 to £160 a kilo
+Opening times: Monday to Saturday, noon to 10pm
+Where: 4 min from Barbican
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/landing/ibailondon
+```
 
-**Book:** [Reserve a table](https://www.sevenrooms.com/landing/ibailondon)
+**The highest-placed steak restaurant in London** on the only ranking that covers the category — seventh in the world. Steaks are sold by the kilo: Black Angus £135, Galician Blond £150 and Wagyu £160 in November 2026.
 
 #### Sagardi, Shoreditch
 
 *£££ · 9 min from Old Street · Cited by 3 sources · #90, World's 101 Best Steak Restaurants*
 
-**Txuleton from cows at least six years old**, grilled over oak, at £10.50 per 100g, so a 1kg to 1.3kg chop is £105 to £136 (November 2026). Cheaper than the other two.
+```venue-card
+What to order: Txuleton, grilled over oak
+Price: £10.50 per 100g, or £105 to £136 a chop
+Good for: The cheapest of the three asadors
+Where: 9 min from Old Street
+```
+
+**The beef is from cows at least six years old**, and a chop weighs 1kg to 1.3kg (November 2026 prices).
 
 #### Lurra, Marylebone
 
 *££££ · 3 min from Marble Arch · Cited by 2 sources*
 
-**Aged Galician txuleta and wild turbot over charcoal**, from cows kept until they are twelve to sixteen years old. Open Monday evening, Tuesday to Saturday for lunch and dinner, and Sunday lunch.
+```venue-card
+What to order: Galician txuleta, or wild turbot
+Price: £90 and over a head
+Opening times: Mon evening, Tue–Sat lunch and dinner, Sun lunch
+Where: 3 min from Marble Arch
+Booking: ahead | Online
+Button: Book a table | http://www.sevenrooms.com/reservations/lurramarylebone
+```
 
-**Book:** [Reserve a table](http://www.sevenrooms.com/reservations/lurramarylebone)
+**Aged Galician txuleta and wild turbot over charcoal**, from cows kept until they are twelve to sixteen years old.
 
 ### Butcher's counters and fire
 
@@ -224,15 +312,28 @@ A coal fire and an aged rib chop. **Txuleta comes from old dairy cows rather tha
 
 *£££ · 5 min from Shoreditch High Street · Cited by 2 sources · #17, World's 101 Best Steak Restaurants*
 
-Tomos Parry cooking over wood in a first-floor room at 4 Redchurch Street. The **whole grilled turbot** is what it is known for, but the beef placed it 17th in the world.
+```venue-card
+What to order: Wood-grilled beef, or the whole turbot
+Price: £40 to £70 a head
+Where: 4 Redchurch Street, 5 min from Shoreditch High Street
+Button: Visit the website | https://bratrestaurant.co.uk/
+```
 
-**Site:** [bratrestaurant.co.uk](https://bratrestaurant.co.uk/)
+Tomos Parry cooking over wood in a first-floor room. The **whole grilled turbot** is what it is known for, but the beef placed it 17th in the world.
 
 #### Macellaio RC, South Kensington
 
 *£££ · 5 min from South Kensington · Cited by 2 sources*
 
-**"Butchery with tables"**, as the group puts it: the steak is butchered and shown to you before it is cooked. The raw dishes use Fassona, a lean Piedmontese beef; try the **battuta Albese**, chopped raw Fassona with olive oil, salt and pepper (£19). Open noon to 3pm and 6pm to 10pm Monday to Thursday, noon to 11pm Friday and Saturday and noon to 10pm Sunday. Corkage is free.
+```venue-card
+What to order: Battuta Albese, £19, then steak
+Price: £40 to £70 a head
+Opening times: Mon–Thu noon to 3pm and 6pm to 10pm, Fri–Sat noon to 11pm, Sun noon to 10pm
+To drink: Corkage is free
+Where: 5 min from South Kensington
+```
+
+**"Butchery with tables"**, as the group puts it: the steak is butchered and shown to you before it is cooked. The raw dishes use Fassona, a lean Piedmontese beef; the **battuta Albese** is chopped raw Fassona with olive oil, salt and pepper.
 
 ![A disc of raw chopped Fassona beef on a black slate board, with rocket and two tomato wedges beside it](../../assets/articles/best-steak-restaurants-london/macellaio-carne-cruda.jpg)
 
@@ -242,7 +343,15 @@ Tomos Parry cooking over wood in a first-floor room at 4 Redchurch Street. The *
 
 *££ · 3 min from Piccadilly Circus · Cited by 2 sources · #45, World's 101 Best Steak Restaurants*
 
-A Soho pub with a wood-ember grill restaurant upstairs, serving Scottish beef dry-aged and butchered on site, which placed 45th in the world. The downstairs pub is walk-in only. Restaurant bookings open every Thursday at 10.30am for the following three weeks.
+```venue-card
+What to order: Scottish beef, dry-aged on site
+Price: £15 to £35 a head
+Good for: A walk-in pint in the downstairs pub
+Where: 3 min from Piccadilly Circus
+Booking: hard | Opens Thursdays at 10.30am, for the next three weeks
+```
+
+A Soho pub with a wood-ember grill restaurant upstairs, which butchers its own beef and placed 45th in the world. The downstairs pub is walk-in only.
 
 ![A steak at The Devonshire, sliced across the grain and topped with a ribbon of bearnaise, with thick-cut chips and buttered peas](../../assets/articles/best-steak-restaurants-london/the-devonshire-steak.jpg)
 
