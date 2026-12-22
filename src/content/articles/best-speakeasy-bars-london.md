@@ -100,6 +100,7 @@ The way in: A door marked with a tiny 007
 What to drink: A martini, or the Vesper
 Price: ££££; guided tasting £150 a head
 Opening times: Tuesday to Saturday, from 5pm
+Where: Raffles London at The OWO, SW1A 2BX
 Button: Visit the bar's site | https://www.raffles.com/london/experiences/spy-bar-tasting-experience/
 ```
 
