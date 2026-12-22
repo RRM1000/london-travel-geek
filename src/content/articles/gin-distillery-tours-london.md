@@ -78,8 +78,6 @@ The distillery asks you to arrive at least 10 minutes early so your party sits t
 
 ### Make Your Own Gin Workshop with a Take-Home Bottle
 
-*£68 · 2½ hours · 5.0 from 22 reviews*
-
 ```venue-card
 What you do: Write a recipe and take home a bottle
 Price: £68
@@ -131,7 +129,7 @@ Button: Book a tour | https://www.haymansgin.com/product/distillery-tours/
 
 The Hayman family says it has made gin in London for five generations, and the tour starts with a welcome G&T or a seasonal cocktail. You then handle the botanicals, hear how the two-day distillation works and taste three gins in a tutored tasting. You get 15% off a 70cl bottle in the distillery shop on the day. Hayman's own booking page shows 5.0 from 103 ratings.
 
-Dates are released about every six weeks, so a date you want may not be on sale yet. You can change or cancel up to 10 days before; inside that window the tour is not refundable. Doors open 15 minutes before the start, and Hayman's asks you not to arrive earlier. It may reschedule a tour if fewer than six people have booked. Under-18s includes babies. For a longer evening, its Cocktail Masterclass is £40 and its Martini Masterclass is £45.
+Dates are released about every six weeks, so a date you want may not be on sale yet. You can change or cancel up to 10 days before; inside that window the tour is not refundable. Doors open 15 minutes before the start, and Hayman's asks you not to arrive earlier. It may reschedule a tour if fewer than six people have booked. The over-18s rule covers babies too. For a longer evening, its Cocktail Masterclass is £40 and its Martini Masterclass is £45.
 
 ![A bottle of Hayman's Old Tom gin beside a bottle of tonic water and a tall glass with a lemon slice and two straws](../../assets/articles/gin-distillery-tours-london/haymans-old-tom-gin-and-tonic.jpg)
 *Hayman's Old Tom gin with tonic. Photo: [JIP](https://commons.wikimedia.org/wiki/File:Home-made_gin%26tonic_from_Haymans_Old_Tom_Gin_and_Fever-Tree_Premium_Indian_Tonic_Water.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
@@ -151,8 +149,6 @@ Button: Book a tasting | https://portobelloroaddistillery.com/products/the-gin-t
 A welcome gin and tonic, a flight of at least four gins from the range, and a Martini to finish, at the home of Portobello Road Gin in Notting Hill. The gins vary by day, from London Dry to more adventurous styles. It is a short stop, so it fits around a walk along Portobello Road. Our [Notting Hill area guide](/articles/notting-hill-area-guide/) and the [colourful houses walk](/articles/notting-hill-colourful-houses/) cover the rest of the street. The tasting is also on <a href="https://www.getyourguide.com/activity/-t1507211?partner_id=WWP7I0R&amp;cmp=gin-distillery-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide</a>.
 
 ### Gin Tasting and Masterclass
-
-*£26 · 1 hour · 4.7 from 11 reviews*
 
 ```venue-card
 What you do: Taste four gins, with a welcome G&T

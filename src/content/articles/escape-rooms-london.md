@@ -67,7 +67,7 @@ Price: £30 off-peak, £35 peak, a head
 How long: 60 minutes; allow 80 to 90
 Group size: Two to eight, by room
 Ages: 9+, or 14+ in the harder rooms
-Where: 169–171 Caledonian Road, N1 0SL · King's Cross
+Where: 169–171 Caledonian Road, N1 0SL · King's Cross or Caledonian Road
 Booking: ahead | Always private
 Button: Book a room | https://cluequest.co.uk/booking
 ```
@@ -229,7 +229,7 @@ Price: £48 a head, discounted many days
 When: The last Thursday of every month
 How long: 60 minutes
 Group size: 3 to 18, in crews of six
-Ages: 10+; under-10s free from four
+Ages: 10+; ages 4 to 9 play free
 Where: Cathedral Street, SE1 9DE · London Bridge
 Booking: ticket
 Button: Book the game | https://escapeintime.co.uk/goldenhinde/bookings/
@@ -277,7 +277,7 @@ How far: About 2 km in Seven Dials, 3 km in the City
 Group size: One to six
 When: Any time you choose
 Where: Seven Dials Monument, or Cannon Street Station
-Booking: easy | Bought as play anytime
+Booking: easy
 Button: Book Mission Seven Dials | https://cluequest.co.uk/glitch-hunters/london/seven-dials
 ```
 

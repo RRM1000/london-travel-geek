@@ -81,7 +81,7 @@ A hotel that lists a pool can mean a 25-metre lane under Knightsbridge, a warm v
 
 ```venue-card
 Pool: Heated rooftop pool, spring and summer only
-Where: Knightsbridge · Knightsbridge
+Where: Knightsbridge
 Access: Hotel guests only, no day pass
 Good to know: The rooftop bar opens in the same months
 ```
@@ -120,7 +120,7 @@ Price: About £250 a night
 Where: Shoreditch · Old Street
 Pool hours: 7am to 9pm, adults 21 and over from 3pm
 Children: 18 and under from 7am to 3pm
-Booking: nobookings | First come, first served
+Pool slots: None; first come, first served
 ```
 
 **Rooms and prices:** [Hotels.com](hotel:mondrian-shoreditch)
@@ -139,7 +139,7 @@ Price: About £550 a night
 Where: London Bridge · London Bridge
 Pool hours: 6am to 6pm
 Children: 9 to 11am and 3 to 5pm
-Booking: ahead | A slot, with the room or on arrival
+Pool slots: Book with the room or on arrival
 ```
 
 **Rooms and prices:** [Hotels.com](hotel:shangri-la-the-shard)
@@ -250,7 +250,7 @@ Pool: 15m indoor pool
 Where: South Bank · Waterloo
 Pool hours: 7am to 9pm
 Children: 8am to 8pm, under-16s with an adult
-Booking: ahead | Sessions, only once you have arrived
+Pool slots: Booked once you have arrived
 Day pass: £59 for two hours of the spa
 ```
 
@@ -264,15 +264,15 @@ The pool is below ground in the hotel's spa, with a sauna and steam rooms. A Suf
 
 ```venue-card
 Pool: 20m infinity lap pool next door
-Where: Canary Wharf · Canary Wharf
-Pool hours: From 6am Mon–Fri, 8am weekends; latest Mon–Thu, 9.30pm
+Where: Canary Wharf
+Pool hours: Mon–Thu 6am to 9.30pm, Fri to 8.30pm, weekends 8am to 7.30pm
 Children: Under-16s from 8.30 to 10.30am daily
 Access: Free to hotel guests
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:h519049)
 
-The pool is in the **adjoining health club**: a **20-metre infinity lap pool** with hydrotherapy pools, saunas and steam rooms. It closes at 8.30pm on Fridays and 7.30pm at weekends. Rooms start at 37 square metres, with Thames or skyline views, and the hotel is part of IHG's Vignette Collection. The one thing that decides a booking: the children's window is two hours in the morning, and nothing after.
+The pool is in the **adjoining health club**: a **20-metre infinity lap pool** with hydrotherapy pools, saunas and steam rooms. Rooms start at 37 square metres, with Thames or skyline views, and the hotel is part of IHG's Vignette Collection. The one thing that decides a booking: the children's window is two hours in the morning, and nothing after.
 
 ### The Westin London City
 
@@ -299,7 +299,7 @@ The Heavenly Spa has a **12-metre swimming pool and a vitality pool**. Under-16s
 
 ```venue-card
 Pool: 25m pool and vitality pool
-Where: Knightsbridge · Knightsbridge
+Where: Knightsbridge
 Pool hours: 7.30am to 8pm daily
 Children: 8 and over, 8 to 10am and 4 to 6pm
 ```
@@ -349,7 +349,7 @@ The **25-metre heated indoor pool** comes with vitality pools, a sauna, a steam 
 
 ```venue-card
 Pool: 17m twin-lane pool
-Where: Knightsbridge · Knightsbridge
+Where: Knightsbridge
 Access: Hotel guests and Bodyspace members
 Children: Spa and fitness centre 18 and over
 ```
@@ -400,7 +400,7 @@ Pool: Indoor pool and vitality pool
 Where: City of London · Tower Hill
 Pool hours: 6.30am to 8pm
 Children: 6.30 to 11am and 2 to 6pm
-Good for: Two people hiring the pool, 8 to 10pm
+Private hire: For two people, 8 to 10pm
 ```
 
 **Rooms and prices:** [Hotels.com](hotel:four-seasons-tower-bridge)
@@ -421,7 +421,7 @@ Access: Free to guests; others with lunch upstairs
 
 **Rooms and prices:** [Hotels.com](hotelscom:254265)
 
-The **18-metre pool** is underground, overlooked by a pewter bar. It is a Firmdale hotel, decorated by Kit Kemp, next door to the Theatre Royal Haymarket and five minutes from Trafalgar Square and Leicester Square.  The one thing that decides a booking: the pool doubles as an events space.
+The **18-metre pool** is underground, overlooked by a pewter bar. It is a Firmdale hotel, decorated by Kit Kemp, next door to the Theatre Royal Haymarket and five minutes from Trafalgar Square and Leicester Square. The one thing that decides a booking: the pool doubles as an events space.
 
 ![The underground pool at Haymarket Hotel, under a ceiling of fibre-optic lights](../../assets/articles/hotels-with-pool-london/haymarket-hotel-pool.jpg)
 
@@ -431,7 +431,7 @@ The **18-metre pool** is underground, overlooked by a pewter bar. It is a Firmda
 
 ```venue-card
 Pool: 20m indoor pool
-Where: Knightsbridge · Knightsbridge
+Where: Knightsbridge
 Access: Shared with a members' club
 ```
 
@@ -514,8 +514,8 @@ The **16.6-metre heated indoor pool** is in Rena Spa, with a spa pool, a steam r
 
 ```venue-card
 Pool: Indoor heated pool, 1.2m deep
-Where: Southwark · Southwark
-Booking: ahead | An hour's slot
+Where: Southwark
+Pool slots: One hour, booked ahead
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:421375)
@@ -531,7 +531,7 @@ The **indoor heated pool is 1.2 metres deep and 12 metres wide**, with a whirlpo
 ```venue-card
 Pool: 14m heated pool
 Price: About £220 a night
-Where: Bethnal Green · Bethnal Green
+Where: Bethnal Green
 Pool hours: Open to guests every day
 Dogs: Welcome, but not by the pool
 ```
@@ -567,7 +567,7 @@ Corinthia is on 11 of the pool lists, and its spa, Biome, has **two vitality poo
 
 ```venue-card
 Pool: Vitality pool
-Where: Marylebone · Marylebone
+Where: Marylebone
 Pool hours: 7am to 9.30pm
 Children: 9 to 11am and 3 to 5pm
 ```
@@ -583,13 +583,13 @@ The Landmark's relaunched spa lists its facilities as a Finnish sauna, an aromat
 ```venue-card
 Pool: Relaxation pool with hydro loungers
 Where: King's Cross · King's Cross St Pancras
-Day pass: About four hours in the spa
-Good for: The Eurostar
+Day pass: £80 for four hours in the spa
+Good for: Catching the Eurostar
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:360456)
 
-The spa, in the Victorian steam kitchens of the old Midland Grand, has a softly lit **relaxation pool with hydro loungers**, which the hotel also calls a hydrotherapy pool, plus a sauna, a steam room and six treatment rooms. Non-residents buy spa day passes of about four hours. The hotel was renamed from St Pancras Renaissance in 2025. The one thing that decides a booking: stay for the building and the Eurostar, not for a swim.
+The spa, in the Victorian steam kitchens of the old Midland Grand, has a softly lit **relaxation pool with hydro loungers**, which the hotel also calls a hydrotherapy pool, plus a sauna, a steam room and six treatment rooms. The hotel was renamed from St Pancras Renaissance in 2025. The one thing that decides a booking: stay for the building and the Eurostar, not for a swim.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="hotels-with-pool-london-museums-and-history" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="19600,765419,1396447"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

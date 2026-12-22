@@ -151,12 +151,13 @@ Where: 1c Portland Place, W1B 1JA
 
 ```venue-card
 Dogs allowed: Two under 10kg or one under 20kg
+Fee: Not published, so ask when you book
 Good to know: On the lead indoors, never left alone
 Nearest park: Hyde Park, 2 min
 Where: 66 Knightsbridge, SW1X 7LA · Knightsbridge
 ```
 
-**[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** takes two dogs under 10kg or one under 20kg, and cats. Its [FAQ](https://www.mandarinoriental.com/en/london/hyde-park/about) lets pets into every public space except Dinner by Heston Blumenthal, the spa and the event rooms, and The Aubrey has a dog menu at brunch. Bowls are supplied.
+**[Mandarin Oriental Hyde Park](hotel:mandarin-oriental-hyde-park)** takes cats too. Its [FAQ](https://www.mandarinoriental.com/en/london/hyde-park/about) lets pets into every public space except Dinner by Heston Blumenthal, the spa and the event rooms, and The Aubrey has a dog menu at brunch. Bowls are supplied.
 
 <div class="photo-row">
 
@@ -267,7 +268,7 @@ Where: 17–19 Egerton Terrace, SW3 2BX
 
 ```venue-card
 Dogs allowed: Two small, or one medium or large
-Good for: Dog walking and sitting, booked 48 hours ahead
+Services: Dog walking and sitting, booked 48 hours ahead
 Nearest park: Green Park, 4 min
 Where: 35 Charles Street, W1J 5EB
 ```
@@ -313,7 +314,7 @@ Where: 39 Buckingham Palace Road, SW1W 0PS
 
 ```venue-card
 Dogs allowed: One small or medium, or two of any size
-Good to know: Tell the restaurant in advance
+Good to know: Tell the restaurant ahead if your dog is coming
 Nearest park: Russell Square, 2 min
 Where: 15 Montague Street, WC1B 5BJ
 ```

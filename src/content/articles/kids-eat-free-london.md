@@ -214,7 +214,7 @@ Ages: Under 12
 When: Seven days a week, all year
 Where: The O2 and Wembley
 Good to know: Claimed in the Las Iguanas app
-Button: Visit the website | https://www.iguanas.co.uk/bottomless-tapas
+Button: See the offer | https://www.iguanas.co.uk/kids
 ```
 
 **One child eats from the Niños menu for every adult who orders an à la carte main.** The lunch menu does not count as a qualifying main.
@@ -286,7 +286,7 @@ The offer: One free kiddos bento for every £10 an adult spends
 Ages: 12 and under
 When: Monday to Friday in local school holidays
 Where: Four restaurants in outer London
-Button: Visit the website | https://yosushi.com/restaurants/offers/bottomless-belt
+Button: See the offer | https://yosushi.com/restaurants/offers/kids-eat-free
 ```
 
 The £10 is spent on food. It runs on your local school holiday dates, not one national window.

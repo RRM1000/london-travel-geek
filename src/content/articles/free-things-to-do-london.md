@@ -68,6 +68,7 @@ Price: Free
 Opening times: Daily 10:00 to 17:00, Fridays to 20:30
 Closed: 24 to 26 December
 Good to know: No wheeled suitcases or large bags
+Where: Bloomsbury
 Booking: free | Timed ticket recommended
 ```
 
@@ -111,6 +112,7 @@ Booking: free | A ticket guarantees entry
 Price: Free
 Opening times: Daily 10:00 to 17:50, last entry 17:30
 Closed: 24 to 26 December
+Where: South Kensington
 Booking: free | A ticket lets you skip the queue
 ```
 
@@ -124,6 +126,7 @@ Booking: free | A ticket lets you skip the queue
 Price: Free; Wonderlab, Power Up and IMAX are paid
 Opening times: Daily 10:00 to 18:00
 Closed: 24 to 26 December
+Where: South Kensington
 Booking: free | Book the timed ticket first
 ```
 
@@ -138,6 +141,7 @@ Don't miss: Friday Late, once a month
 Price: Free
 Opening times: South Kensington daily 10:00 to 17:45, Fridays to 22:00
 V&A East: Daily 10:00 to 18:00, Thursdays and Saturdays to 22:00
+Where: Cromwell Road, South Kensington; the V&A East sites are in Stratford
 ```
 
 **Friday Late is a free, drop-in night of performance, film and DJs in the South Kensington galleries**, held on the last Friday of every month except January, May and December. The V&A's two East London sites at Stratford, the East Museum and the Storehouse, are free too. Our [V&A guide](/articles/v-and-a-guide/) has the galleries to start with.
@@ -150,6 +154,7 @@ V&A East: Daily 10:00 to 18:00, Thursdays and Saturdays to 22:00
 Don't miss: The Turbine Hall
 Price: Free; special exhibitions are paid
 Opening times: Sun–Thu 10:00 to 18:00, Fri–Sat to 21:00
+Where: Bankside
 ```
 
 **The permanent collection is free, like the Turbine Hall.** The free tenth-floor viewing level is covered under [views](#free-views). The [Tate Modern guide](/articles/tate-modern-guide/) has the rest.
@@ -245,7 +250,7 @@ Booking: walk-in
 ```venue-card
 Price: Free
 Takes: One-hour slots
-Where: Level 35
+Where: Level 35, 20 Fenchurch Street
 Booking: ticket | Released every Monday, three weeks ahead
 ```
 
@@ -311,7 +316,7 @@ Where: Queue at Cromwell Green for Parliament
 
 **Watching a debate in the Commons or Lords is free for everyone**, UK resident or not, from the public galleries on Monday to Thursday and some Fridays. Prime Minister's Questions needs an MP's ticket, which only UK residents can get. See the [Houses of Parliament guide](/articles/houses-of-parliament-tour-guide/).
 
-**You can also sit in on a trial.** The Old Bailey does so on weekdays; the Supreme Court, across Parliament Square, is open 9am to 5pm and takes visitors without a ticket. Our guide to [watching a trial in London](/articles/watch-a-trial-london/) has the rules for each court.
+**You can also sit in on a trial.** The Old Bailey sits on weekdays; the Supreme Court, across Parliament Square, is open 9am to 5pm and takes visitors without a ticket. Our guide to [watching a trial in London](/articles/watch-a-trial-london/) has the rules for each court.
 
 ![The Old Bailey's stone dome topped by the gilded figure of Justice, seen from the corner of Old Bailey on a grey day](../../assets/articles/free-things-to-do-london/old-bailey.jpg)
 

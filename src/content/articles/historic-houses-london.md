@@ -36,7 +36,7 @@ London's historic interiors range from royal palaces to a chapel that is the las
 > - **Art deco on a medieval palace:** **Eltham Palace**, £17 booked ahead. From early November to mid-February it opens weekends only.
 > - **Britain's Sistine Chapel:** **The Painted Hall** in Greenwich, £19, with under-16s free. Open daily 10am to 5pm.
 > - **A garden in a ruin:** **St Dunstan in the East**, a bombed church filled with vines. Free, and the gates close around dusk.
-> - **Evensong at St Paul's:** free and daily.
+> - **Evensong at St Paul's:** free on most days.
 
 *Admission prices and hours as of 4 December 2026.*
 

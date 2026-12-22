@@ -22,7 +22,7 @@ faq:
   - q: "Does the Tube run all night?"
     a: "The Night Tube runs Friday and Saturday on the Victoria, Jubilee, Central, Northern, Piccadilly and Windrush lines. Night buses run every night and cover far more of London. Plan the journey home before you plan dinner."
   - q: "Which late-night places need booking?"
-    a: "Duck & Waffle, even at 2am. Everywhere else here is walk-in."
+    a: "Duck & Waffle, even at 2am. Joy King Lau and Royal China take bookings too. The rest are walk-in."
 ---
 
 Most London kitchens stop at 10pm, and by midnight the options narrow to a handful of places.
@@ -157,7 +157,7 @@ There is no licence, and little corkage.
 ```venue-card
 What to order: Lamb chops, dry lamb curry or chicken karahi
 Price: ££
-Opening times: Later than Tayyabs
+Open late: Later than Tayyabs
 Good to know: Bring your own alcohol
 Where: Umberston Street, E1 · about 8 min from Whitechapel or Aldgate East
 ```
@@ -208,7 +208,7 @@ Good for: A table at 1am
 Seating: Indoors and a shisha terrace
 Where: 105a Edgware Road, W2 2HX · 6 min from Marble Arch
 Booking: nobookings | Take a table when one goes
-Button: Visit the website | https://cafe-helen.menujoys.com/
+Button: Visit the website | https://cafehelen.website/
 ```
 
 An Edgware Road institution that trades late; the room fills as the rest of the street winds down.

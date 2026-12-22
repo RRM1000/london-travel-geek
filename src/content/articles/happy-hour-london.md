@@ -491,7 +491,7 @@ Where: London
 Button: Visit the website | https://cafe.hardrock.com/london/
 ```
 
-At the bar only, so take a stool rather than a table.
+Take a stool rather than a table.
 
 ### [Las Iguanas](https://www.iguanas.co.uk/offers)
 

@@ -204,7 +204,7 @@ Price: ££
 Opening times: Noon to 11pm, Sunday to 10.30pm
 Kitchen: Noon to 3pm and 5pm to 9pm weekdays
 Where: 108 Wapping High Street
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the pub's site | https://thecaptainkidd.co.uk/
 ```
 
@@ -328,7 +328,7 @@ Price: ££££
 Brunch: Saturdays, with jazz
 Step-free: No, at the entrance
 Where: 30-32 Great Smith Street
-Button: Visit the pub's site | https://cinnamonclub.com/
+Button: Visit the restaurant's site | https://cinnamonclub.com/
 ```
 
 The **old Westminster Library**, Grade II listed, with shelves of vintage books in its Library Bar and the gallery still running round the dining room. Indian cooking, a short walk from Parliament.
@@ -351,7 +351,7 @@ Lunch: Tue to Sat noon to 2.30pm, Sun to 4.30pm
 Dinner: Mon to Sat, 5.30pm to 10pm
 Ages: Over-18s only
 Where: 24 Clerkenwell Green
-Booking: ahead | Through SevenRooms
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing
 ```
 
@@ -510,7 +510,7 @@ What to eat: Proper cooking from a daily blackboard
 Price: ££
 Opening times: Noon to 11pm, Sunday to 10pm
 Where: 53 Carey Street · behind the Royal Courts
-Booking: nobookings | Walk-in only
+Booking: nobookings
 ```
 
 The building is Grade II listed, with timber framing under painted brick and a jettied bay that may once have been a separate building.

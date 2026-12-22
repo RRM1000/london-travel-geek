@@ -127,7 +127,7 @@ Where: Belvedere Road, SE1 8XX · Waterloo
 
 *Royal Festival Hall, Southbank Centre.*
 
-The South Bank's own [guide to out-of-office work spots](https://southbank.london/guides/best-out-of-office-work-spots) lists **dedicated laptop counters** inside the Royal Festival Hall, between the Festival Bar & Kitchen and the Ballroom and box office, and says they are built for laptop work and meetings. Check opening times for your day on the Southbank Centre's site before a long session, as they vary with the programme.
+The South Bank's own [guide to out-of-office work spots](https://southbank.london/guides/best-out-of-office-work-spots) lists **dedicated laptop counters** inside the Royal Festival Hall, between the Festival Bar & Kitchen and the Ballroom and box office, and says they are built for laptop work and meetings. Check opening times for your day on the Southbank Centre's site before a long session.
 
 ## Cafés, by area
 
@@ -172,7 +172,7 @@ On Leather Lane since 2011, and named in Time Out's best UK coffee shops for 202
 ```venue-card
 Seating: The basement dining room
 Opening times: Mon–Fri 7.30am to 4pm, weekends from 8.30am
-Best time: Weekdays; weekend brunch is walk-in and fills fast
+Best time: Weekdays
 Where: 11 Leonard Street, EC2A 4AQ
 ```
 

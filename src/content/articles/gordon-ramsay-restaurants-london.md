@@ -36,7 +36,7 @@ Bread Street Kitchen in Southwark has closed and is not included.
 > - **The grill room:** **Savoy Grill** at The Savoy (six sources), open since 1904. The pre-theatre menu is £62 for two courses.
 > - **The bar with a view:** **Lucky Cat at 22 Bishopsgate** (six sources), open until 3am Thursday to Saturday.
 > - **A cheaper lunch:** **Pétrus** has a £65 set lunch, Tuesday to Friday and pre-booked only, and **Lucky Cat Mayfair** has two courses for £35.
-> - **Under £20:** **Street Pizza** is £20 bottomless, and **Street Burger** is £17.50 with fries.
+> - **£20 or less:** **Street Pizza** is £20 bottomless, and **Street Burger** is £17.50 with fries.
 > - **A set menu under £35:** Heddon Street Kitchen, Gordon Ramsay Bar & Grill and Bread Street Kitchen St Paul's serve two festive courses for £29 or three for £34 (December 2026).
 
 > 📊 **The evidence behind this guide.**
@@ -118,7 +118,7 @@ Price: £190 à la carte, festive lunch £175
 Opening times: Tue–Sat, lunch from noon, dinner from 6pm
 Paying: Card only
 Where: 68 Royal Hospital Road, SW3 4HP
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/restaurant-gordon-ramsay/book-a-table/
 ```
 
@@ -140,7 +140,7 @@ Price: £250 a head, according to Time Out
 Opening times: Tue–Sat, one sitting at 7pm
 Seats: 12, at a counter facing the window
 Where: Floor 60, 22 Bishopsgate, EC2N 4BQ
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.opentable.co.uk/r/restaurant-gordon-ramsay-high-reservations-london?restref=364593&lang=en-GB
 ```
 
@@ -163,7 +163,7 @@ Set lunch: Tue–Fri, pre-booked only
 Closed: Sunday and Monday
 Dress code: Smart trainers are fine
 Where: 1 Kinnerton Street, SW1X 8EA
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/petrus/book-a-table/
 ```
 
@@ -185,7 +185,7 @@ Price: Four courses £105, six £160, lunch £95
 Opening times: Dinner Tue–Sat from 6:30pm, lunch Sat 12:30pm to 1:30pm
 Seats: Ten tables
 Where: The Savoy, Strand, WC2R 0EU
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/restaurant-1890/book-a-table/
 ```
 
@@ -205,12 +205,12 @@ Bar 1890, above the hotel's entrance, is a cheaper way in: from Tuesday to Thurs
 
 ```venue-card
 What to order: Arnold Bennett soufflé, £24, then Beef Wellington, £66
-Price: £100 and over a head; pre-theatre £62 for two courses
+Price: ££££; pre-theatre £62 for two courses
 Pre-theatre: Mon–Fri, noon to 5:45pm
 Open late: Fri–Sat, noon to midnight
 Dress code: No shorts, tracksuits, hoodies or hats
 Where: The Savoy, Strand, WC2R 0EU
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/savoy-grill/book-a-table-2/
 ```
 
@@ -228,11 +228,10 @@ Last bookings are an hour before closing. The pre-theatre menu is £68 for three
 
 ```venue-card
 What to order: Iberico pork chop and a nori martini
-Price: £50 to £100 a head
 Open late: To 3am Thu–Sat, 1am Mon–Wed
 Dress code: No flip flops, tracksuits, hoodies or hats
 Where: Floor 60, 22 Bishopsgate, EC2N 4AJ
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat-bishopsgate/book-a-table/
 ```
 
@@ -250,11 +249,10 @@ It is a bar as much as a restaurant. **From 16 November to 30 December it closes
 
 ```venue-card
 What to order: 28oz Duroc pork chop, £70
-Price: £50 to £100 a head
 Open late: To 3am Thu–Sat, 1am Mon–Wed, 11pm Sun
 Breakfast: Weekdays from 6:30am, full English £19
 Where: Floor 59, 22 Bishopsgate, EC2N 4AJ
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/bread-street-kitchen/bishopsgate/book-a-table/
 ```
 
@@ -280,7 +278,7 @@ Price: Express lunch £35 for two courses, tasting menus £85 to £130
 Express lunch: Mon–Fri, noon to 6pm
 Closing time: 11pm Mon–Wed, midnight Thu–Sat, 10:30pm Sun
 Where: 10 Grosvenor Square, W1K 6JP
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat/book-a-table/
 ```
 
@@ -298,10 +296,10 @@ The express lunch is on the festive menu, and is £40 for three courses. The thr
 
 ```venue-card
 What to order: Baked crab on toasted brioche, £25
-Price: £50 to £100 a head; two-course lunch £44
+Price: £££; two-course lunch £44
 Opening times: Breakfast from 7am, 7:30am Sat–Sun; then noon to midnight, 11pm Sun
 Where: The Savoy, Strand, WC2R 0EU
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/river-restaurant/book-a-table/
 ```
 
@@ -319,10 +317,10 @@ Last bookings are taken an hour before closing. Our [seafood restaurants](/artic
 
 ```venue-card
 What to order: Beef Wellington, or the Idiot Sandwich
-Price: £50 to £100 a head; Chef's Table £135
+Price: £££; Chef's Table £135
 Good for: Fans of the TV show
 Where: The Cumberland, Marble Arch, W1H 7DL
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://hells-kitchen.thecumberland.com/book-a-table/
 ```
 
@@ -340,11 +338,11 @@ The first Hell's Kitchen in the UK opened in April 2026 and is styled on the TV 
 
 ```venue-card
 What to order: Beef Wellington for two, £130
-Price: £20 to £50 a head; steak and ale pie £21
+Price: ££; steak and ale pie £21
 Closing time: 9pm Mon–Wed, 10pm Thu–Sat, 8pm Sun
 Good for: A riverside table
 Where: 44 Narrow Street, E14 8DP
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/bread-street-kitchen/on-the-river/book-a-table-2/
 ```
 
@@ -368,7 +366,7 @@ Each of these is recommended by one source at most.
 
 ```venue-card
 What to order: Cornish crab tagliolini, or native lobster
-Price: £50 to £100 a head; Sunday roast from £34
+Price: £££; Sunday roast from £34
 Outside: A terrace on the Thames
 Where: 20 Upper Ground, SE1 9PD
 Button: Visit the website | https://gordonramsayseacontainers.com/
@@ -391,7 +389,7 @@ Opening times: Daily
 HDN bar: Wed–Sat 5pm to 1am, walk-in only
 Outside: A terrace
 Where: 3–9 Heddon Street, W1B 4BE
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/heddon-street-kitchen/book-a-table/
 ```
 
@@ -407,11 +405,11 @@ A two-floor brasserie off Regent Street. **The Beef Wellington Experience is for
 
 ```venue-card
 What to order: Beef Wellington for two, £130
-Price: £50 to £100 a head; festive menu £29 or £34
+Price: £££; festive menu £29 or £34
 Opening times: From 7am; to 10pm Sun–Thu, 10:30pm Fri–Sat
 Good for: Four or more, who can share Gordon's Cuts at £135 a head
 Where: 10–13 Grosvenor Square, W1K 6JP
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/gordon-ramsay-bar-grill/mayfair/book-a-table/
 ```
 
@@ -494,11 +492,10 @@ MyLondon reviewed the burger meal in January 2022 and said it "puts the expensiv
 
 ```venue-card
 What to order: English breakfast, £19, or the Next Level Burger, £18.75
-Price: £20 to £50 a head
 Opening times: Daily, 5am to 9:30pm
 Good for: A meal before a flight
 Where: Departures, Heathrow Terminal 5
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.gordonramsayrestaurants.com/plane-food/book-a-table/
 ```
 
@@ -514,8 +511,7 @@ The all-day menu also has pizzas and sushi. Our [Heathrow layover](/articles/hea
 
 ```venue-card
 What to order: Wood-fired pizza, or the lasagne
-Price: £20 to £50 a head
-Opening times: Stratford daily
+Stratford: Open daily
 Where: Tea Building, 56 Shoreditch High Street, E1 6JJ; 9 Endeavour Square, E20 1JN
 ```
 

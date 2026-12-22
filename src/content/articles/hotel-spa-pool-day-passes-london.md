@@ -118,7 +118,7 @@ The Biome spa is on a black-marble thermal floor, with the heat and water circui
 ```venue-card
 Price: £120 for six hours, £240 for two people
 What you get: 18.5m infinity pool, sauna, steam room and gym
-Good for: A Sunday roast with the spa, £157.50
+With a Sunday roast: £157.50, with four hours in the spa
 Where: City · Liverpool Street
 Button: Buy the day pass | https://panpacificlondon.wearegifted.co.uk/sensory-wellbeing-day-pass
 ```
@@ -160,7 +160,7 @@ Button: Book the Weekday Escape | https://www.hotelcaferoyal.com/offers/weekday-
 ```venue-card
 Price: £125 Monday to Thursday, £135 Friday to Sunday
 What you get: 50-minute treatment and three hours of spa
-Good to know: For over-18s
+Ages: Over-18s
 Where: 10 Godliman Street, EC4V 5AJ · St Paul's
 Button: Visit the website | https://renaspa.co.uk/st-pauls/
 ```

@@ -27,7 +27,7 @@ faq:
 
 This guide splits London's hidden places in two: those most Londoners have not been to, and the ones that are simply quieter than the big attractions, where the useful information is what time to turn up. Almost all of it is free, and most of it takes ten minutes.
 
-> 💡 **The Short Version:** **Postman's Park** is a wall of hand-painted tablets to ordinary people who died saving others, and it is free. **The Silver Vaults** are two floors under Chancery Lane, free, and shut at lunchtime on Saturday. **The Fitzrovia Chapel** opens three days a week and no more. **The Rolling Bridge and the Fan Bridge in Paddington are both out of action.** And **St Dunstan in the East, Neal's Yard and Leadenhall Market are not hidden**: they are famous and small, so go early.
+> 💡 **The Short Version:** **Postman's Park** is a wall of hand-painted tablets to ordinary people who died saving others, and it is free. **The Silver Vaults** are two floors under Chancery Lane, free, and shut at lunchtime on Saturday. **The Fitzrovia Chapel** usually opens Monday to Wednesday, plus at least one Sunday a month. **The Rolling Bridge and the Fan Bridge in Paddington are both out of action.** And **St Dunstan in the East, Neal's Yard and Leadenhall Market are not hidden**: they are famous and small, so go early.
 
 ## Where they are
 
@@ -67,7 +67,7 @@ A small churchyard garden behind St Botolph Aldersgate, and along one side a woo
 ```venue-card
 Price: Free
 Opening times: Daily 10am to 5pm, last admission 4.45pm
-Good for: Free tours, Tue–Sun 12.15pm and 1.15pm
+Free tours: Tue–Sun, 12.15pm and 1.15pm
 Where: Under the Guildhall Art Gallery
 Booking: walk-in | Or book a general admission slot
 ```
@@ -262,7 +262,7 @@ All of these are worth an hour, and none is a secret. The issue is timing.
 Price: Free, no ticket
 Opening times: Daylight
 Best time: Before 9am, or on a Sunday
-Where: The City
+Where: The City · 5 min from Monument
 ```
 
 A church stood here from about 1100. Wren rebuilt it after the Great Fire, the Blitz gutted it in 1941, and the shell became a garden in 1970. The tower and steeple still stand. Inside the roofless nave there are climbing plants through the window tracery, a small fountain, benches and a canopy of trees where the ceiling was. The City of London Corporation runs the garden.
@@ -275,7 +275,7 @@ A church stood here from about 1100. Wren rebuilt it after the Great Fire, the B
 Price: Free
 Opening times: Arcade always open, shops on City hours
 Best time: Sunday for photos, weekday lunch for shops
-Where: The City
+Where: The City · Bank or Monument
 ```
 
 A covered market in cream, maroon and green wrought iron, built by Horace Jones in 1881 and Grade II listed, standing directly on the site of the Roman forum and basilica. There has been a market here since 1321. Today it holds boutiques, wine bars, restaurants and a pub, and it was filmed as the street leading to the Leaky Cauldron in the first Harry Potter film. **The arcade itself is a public thoroughfare and never closes; the shops and bars inside keep City hours.** On a Sunday you get the ironwork, the cobbles and nobody at all, but nothing open; on a weekday lunchtime you get the market working and no room to photograph it.
@@ -295,7 +295,7 @@ Where: 13 Lincoln's Inn Fields, Holborn
 Booking: walk-in | Expect to queue
 ```
 
-The architect's own house , preserved by an Act of Parliament of 1833 exactly as he left it at his death in 1837 — the sarcophagus of Seti I in the basement crypt, casts stacked to the ceiling, mirrors angled to steal daylight, and rooms so tightly packed you move through them sideways. Capacity is small. **Time your visit for the Picture Room panels, which are swung open at set hours — 2pm for the Rake's Progress on the north wall, and 11am, 3pm and 4pm for the south recess.** No café, no seating, no air conditioning.
+The architect's own house, preserved by an Act of Parliament of 1833 exactly as he left it at his death in 1837 — the sarcophagus of Seti I in the basement crypt, casts stacked to the ceiling, mirrors angled to steal daylight, and rooms so tightly packed you move through them sideways. Capacity is small. **Time your visit for the Picture Room panels, which are swung open at set hours — 2pm for the Rake's Progress on the north wall, and 11am, 3pm and 4pm for the south recess.** No café, no seating, no air conditioning.
 
 ![The Picture Room at Sir John Soane's Museum, with gilt-framed paintings hung from floor to ceiling on dark walls below a skylight](../../assets/articles/hidden-london-secret-places/soane-museum-picture-room.jpg)
 
