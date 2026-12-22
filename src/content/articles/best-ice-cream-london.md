@@ -79,15 +79,20 @@ This guide covers **Italian gelaterias**, **small-batch makers** doing miso pean
 
 ### Gelupo, Soho
 
-*7 Archer Street · open to midnight Fri–Sat* · Cited by 4 sources
+*7 Archer Street · open to midnight Fri–Sat · Cited by 4 sources*
+
+```venue-card
+What to order: Ricotta and sour cherry
+Opening times: From noon, to 11pm Sun–Thu, midnight Fri–Sat
+Good for: Vegans, with sorbets marked by an asterisk
+Where: 7 Archer Street
+```
 
 Opened in 2010 by Victor Hugo and the chef Jacob Kenedy, across the road from Kenedy's restaurant Bocca di Lupo.
 
-**Ricotta and sour cherry**, made with amarena cherries and fresh Sicilian ricotta, is the flavour people describe years later, and the bitter chocolate sorbet has its own following.
+The **ricotta and sour cherry**, made with amarena cherries and fresh Sicilian ricotta, is the flavour people describe years later, and the bitter chocolate sorbet has its own following.
 
-The vegan sorbets are marked on the menu with an asterisk. The list changes; in winter 2026 it includes bitter chocolate, pistachio, persimmon and blood orange.
-
-Open from noon, to **midnight on Fridays and Saturdays**, and to 11pm Sunday to Thursday.
+The sorbet list changes; in winter 2026 it includes bitter chocolate, pistachio, persimmon and blood orange.
 
 ![Two Gelupo tubs on a blue counter, each topped with a wafer stamped with the shop's wolf logo, beside a Gelupo card](../../assets/articles/best-ice-cream-london/gelupo.jpg)
 
@@ -95,11 +100,16 @@ Open from noon, to **midnight on Fridays and Saturdays**, and to 11pm Sunday to 
 
 ### Romeo & Giulietta, Stoke Newington
 
-*137 Albion Road, N16* · Cited by 2 sources
+*137 Albion Road, N16 · Cited by 2 sources*
+
+```venue-card
+What to order: A cone
+Price: £
+Where: 137 Albion Road, N16
+Booking: walk-in
+```
 
 A Stoke Newington gelateria, and the first name on Time Out's ice cream list.
-
-**£, walk-in.**
 
 ![A cone with a dark chocolate-dipped shell and pink gelato, beside a raspberry milkshake and a latte on a dark windowsill with white tulips](../../assets/articles/best-ice-cream-london/romeo-and-giulietta.jpg)
 
@@ -107,13 +117,21 @@ A Stoke Newington gelateria, and the first name on Time Out's ice cream list.
 
 ### Nardulli, Clapham
 
-*29 The Pavement · closed 15 December to 20 January* · Cited by 4 sources
+*29 The Pavement · closed 15 December to 20 January · Cited by 4 sources*
+
+```venue-card
+What to order: Pistachio
+Opening times: Noon to 10pm in winter
+Closed: 15 December to 20 January
+Best time: Not Saturday, when the queue is longest
+Where: 29 The Pavement
+```
 
 Four writers describe the queue independently, one noting it **stretches towards the tube station on Saturdays**; all four note that it moves fast.
 
-Traditional family gelato: **pistachio** is the consensus order, with liquorice, fig and a plain fior di latte behind it.
+Traditional family gelato: **pistachio** is the consensus choice, with liquorice, fig and a plain fior di latte behind it.
 
-Open noon to 10pm in winter (mid October to mid March), with a **winter break from 15 December to 20 January**.
+Winter hours run from mid October to mid March.
 
 ![Two cones held over the pavement outside the shop, one pistachio and one a chocolate and cream swirl, with blue café chairs behind](../../assets/articles/best-ice-cream-london/nardulli.jpg)
 
@@ -121,13 +139,18 @@ Open noon to 10pm in winter (mid October to mid March), with a **winter break fr
 
 ### Badiani 1932, twelve London shops
 
-*Founded in Florence, 1932* · Cited by 2 sources
+*Founded in Florence, 1932 · Cited by 2 sources*
 
-**Order the Buontalenti.** Cream, milk, sugar and eggs, nothing else, named after the Renaissance architect credited with inventing gelato.
+```venue-card
+What to order: The Buontalenti
+Opening times: From 1pm Mon–Fri, noon Sat, 12.30pm Sun
+Closes: 8pm, 10pm on Friday and Saturday
+Where: Mercer Walk, Covent Garden; twelve London shops
+```
 
-A Florentine company that started in 1932, it now has twelve shops in London.
+**The Buontalenti is** cream, milk, sugar and eggs, nothing else, named after the Renaissance architect credited with inventing gelato.
 
-**The Covent Garden shop, on Mercer Walk, opens at 1pm Monday to Friday, noon on Saturday and 12.30pm on Sunday, and stays open until 10pm on Fridays and Saturdays (8pm other days).**
+A Florentine company that started in 1932. The hours above are for the Covent Garden shop.
 
 ![Badiani tubs of gelato with branded wafer discs, the pale cream Buontalenti in the centre of the group](../../assets/articles/best-ice-cream-london/badiani.jpg)
 
@@ -135,13 +158,16 @@ A Florentine company that started in 1932, it now has twelve shops in London.
 
 ### Unico Gelato, Holland Park
 
-*78 Holland Park Avenue · also St John's Wood, Gloucester Road, Bromley* · Cited by 2 sources
+*78 Holland Park Avenue · also St John's Wood, Gloucester Road, Bromley · Cited by 2 sources*
+
+```venue-card
+What to order: Pistachio or hazelnut
+Price: £
+Where: 78 Holland Park Avenue; also St John's Wood, Gloucester Road and Bromley
+Booking: walk-in
+```
 
 A gelateria that began in Bologna, built on the family recipes of Leonardo Ragazzi. It also serves coffee, pastries and gelato cakes.
-
-**Pistachio** and **hazelnut** are the classic flavours to try.
-
-**£, walk-in.**
 
 ![Three hands each holding an elaborately built cone — pistachio, berry with chocolate, and chocolate with chopped hazelnut — against a white background](../../assets/articles/best-ice-cream-london/unico-gelato.jpg)
 
@@ -149,13 +175,22 @@ A gelateria that began in Bologna, built on the family recipes of Leonardo Ragaz
 
 ### Oddono's, South Kensington
 
-*14 Bute Street · seven shops* · Cited by 2 sources
+*14 Bute Street · seven shops · Cited by 2 sources*
+
+```venue-card
+What to order: Pistachio or fior di latte
+Price: £
+Opening times: Daily from noon, 11am at weekends; to 10pm or 11pm
+Good for: Avoiding dairy, with sorbets and soya gelato
+Where: 14 Bute Street; seven shops
+Booking: walk-in
+```
 
 A South Kensington gelateria that has traded since July 2004, with Bute Street the original shop.
 
-**Gelato** made from scratch daily, with **pistachio** and **fior di latte**, the plain milk flavour, as the two to judge it on. Fruit sorbets and soya-based gelato for anyone avoiding dairy.
+**Gelato** made from scratch daily, with **pistachio** and **fior di latte**, the plain milk flavour, as the two to judge it on.
 
-**£, walk-in.** Bute Street opens noon to 10pm Monday to Thursday, noon to 11pm Friday, 11am to 11pm Saturday and 11am to 10pm Sunday.
+Bute Street opens noon to 10pm Monday to Thursday, noon to 11pm Friday, 11am to 11pm Saturday and 11am to 10pm Sunday.
 
 ![A double cone held up in front of the blue Oddono's shopfront, its sign reading Fresh Natural Gelato](../../assets/articles/best-ice-cream-london/oddonos.jpg)
 
@@ -163,13 +198,22 @@ A South Kensington gelateria that has traded since July 2004, with Bute Street t
 
 ### La Gelatiera, Covent Garden
 
-*27 New Row · also East Village in Stratford and OXO Tower Wharf* · Cited by 3 sources
+*27 New Row · also East Village in Stratford and OXO Tower Wharf · Cited by 3 sources*
+
+```venue-card
+What to order: Pistachio, or Honey, Rosemary & Orange Zest
+Price: Small cup £5.60, large £7.60
+Opening times: From 1pm Mon–Fri, noon at weekends
+Good for: After a show
+Where: 27 New Row; also East Village and OXO Tower Wharf
+Booking: walk-in
+```
 
 A Covent Garden gelateria churning small batches daily, with on-site production at its East Village shop.
 
 The **award-winning pistachio** and the **Honey, Rosemary & Orange Zest** are the signatures, with flavours that change daily. There are also gelato brioche, Liège waffles and hot chocolates.
 
-**£, walk-in.** A small cup is £5.60 and a large £7.60. New Row opens at 1pm Monday to Friday and at noon at weekends, and closes at 10.30pm Tuesday to Thursday, 11.30pm Friday and Saturday and 8.30pm on Monday, so it works after a show.
+New Row closes at 10.30pm Tuesday to Thursday, 11.30pm Friday and Saturday and 8.30pm on Monday.
 
 ---
 
@@ -179,11 +223,16 @@ The **award-winning pistachio** and the **Honey, Rosemary & Orange Zest** are th
 
 ### Ice Cream Union, Chelsea
 
-*166 Pavilion Road · also a Soho parlour* · Cited by 3 sources
+*166 Pavilion Road · also a Soho parlour · Cited by 3 sources*
+
+```venue-card
+What to order: Banana split, cornflake or dulce de leche
+Opening times: Daily
+Good to know: Two flavours to a cone, any number to a cup
+Where: 166 Pavilion Road; also Soho
+```
 
 Supplying restaurants since 2006, and making its own nut pastes, fruit juices, ripple sauces and honeycomb rather than buying them in. The parlours make over 100 flavours between them and hold about 20 at a time, so the menu changes daily. **Banana split, cornflake, dulce de leche** and honeycomb are among them.
-
-A small or regular cup takes as many flavours as you like; a cone takes up to two.
 
 > ⚠️ **The Chelsea and Soho parlours open daily.** The Bermondsey parlour is closed until spring 2027.
 
@@ -193,13 +242,19 @@ A small or regular cup takes as many flavours as you like; a cone takes up to tw
 
 ### Caliendo's, Kentish Town counter
 
+```venue-card
+What to order: Bronte pistachio, or Piedmont hazelnut
+Price: £
+Seating: A counter, not a parlour
+Where: Phoenicia Food Hall, 186 Kentish Town Road
+Booking: walk-in
+```
+
 *Inside Phoenicia Food Hall, 186 Kentish Town Road*
 
 A Kentish Town counter selling gelato from a family business whose founder, Donato Caliendo, was born near Naples in 1846 and made gelato in Clerkenwell from the 1880s.
 
 **Bronte pistachio, Piedmont hazelnut and fior di latte** are among the core flavours, with seasonal ones such as hot cross bun, mince pie and mulled wine sorbet.
-
-**£, walk-in.** A counter rather than a parlour.
 
 > ⚠️ **This is not a Kentish Town parlour**, despite how it is often written up. Caliendo's is a Bedfordshire producer, based in Leighton Buzzard, with a counter inside a London food hall. Go for the counter, not for a shopfront.
 
@@ -209,7 +264,15 @@ A Kentish Town counter selling gelato from a family business whose founder, Dona
 
 ### Marcelo's, Crystal Palace
 
-*Haynes Lane Courtyard · Saturdays and Sundays only* · Cited by 1 source
+*Haynes Lane Courtyard · Saturdays and Sundays only · Cited by 1 source*
+
+```venue-card
+What to order: Miso peanut butter and dark chocolate chip
+Opening times: Saturday 10–5 and Sunday 11–5, until 20 December
+Closed: January and February
+Good for: Vegans, with everything on an oat-milk base
+Where: Haynes Lane Courtyard
+```
 
 **Entirely vegan**, made on a **house oat-milk base**, freshly made each week.
 
@@ -219,11 +282,18 @@ More than 100 flavours so far, with a new line-up each week: **miso peanut butte
 
 ### Udderlicious, Islington
 
-*187 Upper Street · also Covent Garden, Camden, Crouch End* · Cited by 3 sources
+*187 Upper Street · also Covent Garden, Camden, Crouch End · Cited by 3 sources*
 
-An Islington ice cream shop with a long flavour list, including **Biscoff and honeycomb, baklava, banana caramel, and dark chocolate and sea salt**, with the vegan flavours marked on the menu.
+```venue-card
+What to order: Biscoff and honeycomb, or baklava
+Price: £
+Opening times: Mon–Fri noon to 11pm, weekends from 11am
+Good for: Vegans, with flavours marked on the menu
+Where: 187 Upper Street; also Covent Garden, Camden and Crouch End
+Booking: walk-in
+```
 
-**£, walk-in.** Upper Street opens noon to 11pm Monday to Friday and 11am to 11pm at weekends.
+An Islington ice cream shop with a long flavour list, including **Biscoff and honeycomb, baklava, banana caramel, and dark chocolate and sea salt**.
 
 ![A tub of whipped ice cream loaded with nut brittle and banana slices, held over the shop's counter pans](../../assets/articles/best-ice-cream-london/udderlicious.jpg)
 
@@ -231,13 +301,21 @@ An Islington ice cream shop with a long flavour list, including **Biscoff and ho
 
 ### Crosstown
 
-*Battersea Power Station and Greenwich scoop bars* · Cited by 1 source
+*Battersea Power Station and Greenwich scoop bars · Cited by 1 source*
+
+```venue-card
+What to order: Milk chocolate, or strawberry cheesecake
+Price: £
+Good for: Vegans, with sorbetto and gelato
+Where: Battersea Power Station and Greenwich
+Booking: walk-in
+```
 
 A doughnut business that also sells small-batch **gelato** and sorbetto.
 
 Flavours include **milk chocolate, peach and lavender cremino and strawberry cheesecake**, plus a vegan mango sorbetto and a vegan peanut, chocolate and caramel gelato.
 
-**£, walk-in.** The ice cream is served at its scoop bars in Battersea, Greenwich and Oxford.
+The ice cream is served at its scoop bars in Battersea, Greenwich and Oxford.
 
 ---
 
@@ -245,13 +323,19 @@ Flavours include **milk chocolate, peach and lavender cremino and strawberry che
 
 ### Mamasons Dirty Ice Cream, Kentish Town and Chinatown
 
-*91 Kentish Town Road · 32 Newport Court* · Cited by 5 sources
+*91 Kentish Town Road · 32 Newport Court · Cited by 5 sources*
+
+```venue-card
+What to order: A bilog, a milk bun stuffed with ube ice cream
+Good to know: Ube runs out regularly and early
+Where: 91 Kentish Town Road and 32 Newport Court
+```
 
 Filipino *sorbetes*, or "dirty ice cream", so called because it was traditionally sold from street carts.
 
 **Ube**, the purple yam, leads the flavours, alongside Milo, queso and black buko. Order it as a **bilog**: a toasted pandesal milk bun stuffed with ice cream and dusted with icing sugar.
 
-Reviewers say outright they came because of TikTok, but it also reviews well on its merits, and the sandwiches are worth the queue. **Ube runs out**, regularly and early.
+Reviewers say outright they came because of TikTok, but it also reviews well on its merits, and the sandwiches are worth the queue.
 
 ![A bilog cut in half on a wooden tray — a toasted milk bun filled with bright purple ube ice cream and dusted with icing sugar](../../assets/articles/best-ice-cream-london/mamasons-bilog.jpg)
 
@@ -259,13 +343,20 @@ Reviewers say outright they came because of TikTok, but it also reviews well on 
 
 ### Festok, Marylebone
 
-*65 Weymouth Street · open daily 12.30pm to 8.30pm* · Cited by 2 sources
+*65 Weymouth Street · open daily 12.30pm to 8.30pm · Cited by 2 sources*
+
+```venue-card
+What to order: Achta, pistachio or rose
+Price: £
+Opening times: Daily, 12.30pm to 8.30pm
+Good for: Vegans, with five flavours
+Where: 65 Weymouth Street
+Booking: walk-in
+```
 
 A Marylebone producer of **Lebanese ice cream**, started in 2019 and known for its light, elastic texture.
 
-The traditional flavours are **achta** (orchid powder and mastic), **pistachio** and **rose**. Its own include **halva, date, turmeric, carob and meghli**, and five of the flavours are vegan. The shop also serves desserts, cakes and coffee.
-
-**£, walk-in.**
+The traditional flavours are **achta** (orchid powder and mastic), **pistachio** and **rose**. Its own include **halva, date, turmeric, carob and meghli**. The shop also serves desserts, cakes and coffee.
 
 ![Two scoops of pistachio-flecked gelato served in a kunafa pastry cup, showered with crushed pistachios on patterned paper](../../assets/articles/best-ice-cream-london/festok.jpg)
 
