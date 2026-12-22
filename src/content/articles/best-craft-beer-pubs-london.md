@@ -71,13 +71,17 @@ Eleven CAMRA branches, thirteen winning pubs, no round where they meet: each pub
 
 *£ · Chislehurst, Bromley · Cited by 1 source · Bromley AND Greater London CAMRA Pub of the Year 2026*
 
+```venue-card
+What to drink: Cask ale poured straight from the cask
+What to eat: Cheese and charcuterie, no kitchen
+Price: £
+Where: 4 Royal Parade, Chislehurst BR7 6NR
+Button: Visit the pub's site | https://thecockpitchislehurst.co.uk
+```
+
 Four Pub of the Year wins running for the Bromley branch, and in 2026 the Greater London round agreed: the branch puts it as "Bromley AND Greater London CAMRA Pub of the Year 2026".
 
-A micropub with **cask ale poured by gravity straight from the cask rather than through a handpump**, a fine-cider list, local gins and a board of Neal's Yard cheeses and cured charcuterie in place of a kitchen.
-
-**Food is a board of cheeses and charcuterie, not a kitchen.** 4 Royal Parade, Chislehurst BR7 6NR.
-
-**Site:** [thecockpitchislehurst.co.uk](https://thecockpitchislehurst.co.uk)
+A micropub that **pours by gravity rather than through a handpump**, with a fine-cider list and local gins. The cheeses on the board are Neal's Yard.
 
 ![A cheese and charcuterie board at The Cockpit, with cured meats, olives, bread and a wedge of blue cheese, next to a pint on a branded coaster](../../assets/articles/best-craft-beer-pubs-london/the-cockpit-chislehurst.jpg)
 
@@ -87,13 +91,20 @@ A micropub with **cask ale poured by gravity straight from the cask rather than 
 
 *£ · Carshalton, Sutton · Cited by 2 sources · Sutton Borough CAMRA Pub of the Year 2026, and Greater London Pub of the Year seven times, the seventh in 2025*
 
-ShortList picked it for the best beer list in London and CAMRA's Sutton branch named it its 2026 winner, independently of each other. It is a mock-Tudor pub with **seven handpumps for real ale** and, per the branch's own count, more than ten branch Pub of the Year wins, seven of them at Greater London level.
+```venue-card
+What to drink: Real ale from seven handpumps
+What to eat: Lunch to 2.45pm, hot pots until 9.30pm
+Price: £
+Opening times: 12pm to 11pm, Sunday to 10.30pm
+Ages: 14 and over
+House rules: No TV, no radio, no muzak
+Where: 48 West Street, Carshalton SM5 2PR
+Button: Visit the pub's site | https://www.hopecarshalton.co.uk
+```
 
-Inside: **no TV, no radio, no muzak**, a warren of small rooms rather than one bar, and home-cooked pub food from the kitchen, with rolls and pork pies as available.
+ShortList picked it for the best beer list in London and CAMRA's Sutton branch named it its 2026 winner, independently of each other. It is a mock-Tudor pub with, per the branch's own count, more than ten branch Pub of the Year wins, seven of them at Greater London level.
 
-**Lunch is served from 12pm to 2.45pm**, with hot pot meals until 9.30pm. The pub opens 12pm to 11pm Monday to Saturday and 12pm to 10.30pm on Sunday, and doesn't admit under-14s. 48 West Street, Carshalton SM5 2PR.
-
-**Site:** [hopecarshalton.co.uk](https://www.hopecarshalton.co.uk)
+Inside is a warren of small rooms rather than one bar. The pub food is home-cooked, with rolls and pork pies as available, and lunch starts at 12pm.
 
 ![The Hope's mock-Tudor frontage on West Street, Carshalton, with red doors and hanging flower baskets](../../assets/articles/best-craft-beer-pubs-london/the-hope-carshalton.jpg)
 
@@ -101,11 +112,16 @@ Inside: **no TV, no radio, no muzak**, a warren of small rooms rather than one b
 
 *££ · Bermondsey Street · Cited by 2 sources · South East London CAMRA Pub of the Year 2026*
 
-Closed as a pub in 2021, reopened by new owners in March 2025, and judged the best pub in the South East London CAMRA branch within about a year. Will Hawkes's beer newsletter also named it, independently of the award. It is run by Alice and Oli Carter-Esdale.
+```venue-card
+What it is: A single-room Victorian corner pub
+Price: ££
+Reopened: March 2025, after closing in 2021
+Where: 244 Bermondsey Street, SE1 3UH
+```
 
-A single-room Victorian corner pub on Bermondsey Street and Cluny Mews, refurbished in the traditional style rather than knocked through.
+New owners Alice and Oli Carter-Esdale reopened it, and it was judged the best pub in the South East London CAMRA branch within about a year. Will Hawkes's beer newsletter also named it, independently of the award.
 
-244 Bermondsey Street, London SE1 3UH.
+It stands on the corner of Cluny Mews, and was refurbished in the traditional style rather than knocked through.
 
 ![Hand & Marigold's corner frontage on Bermondsey Street, with orange picnic benches outside](../../assets/articles/best-craft-beer-pubs-london/hand-and-marigold.jpg)
 
@@ -113,13 +129,20 @@ A single-room Victorian corner pub on Bermondsey Street and Cluny Mews, refurbis
 
 *£ · Hoxton, N1 · Cited by 2 sources · North London CAMRA Pub of the Year 2026*
 
+```venue-card
+What to drink: Changing cask ales, keg beers and real ciders
+What to eat: Toasties, scotch eggs and Pieminister pies
+Price: £
+Opening times: From 4pm Tue and Wed, noon Thu to Sun
+Open until: 11pm, 1am Fri and Sat, 10pm Sun
+Closed: Mondays
+Where: 26 Wenlock Road, N1 7TA
+Button: Visit the pub's site | https://wenlockarms.com
+```
+
 CAMRA describes it as "a classic story of rags to riches then back to rags and finally riches": a 1994 reinvention as a real ale and jazz pub, a threatened closure, and a second Pub of the Year win. Tweedy Pubs filmed a tour of the pub independently of the award.
 
-The pour is **a constantly changing range of cask ales, keg beers and real ciders**, in a plain room, with toasties, scotch eggs, sausage rolls and Pieminister pies on the food list, and a jazz night that has run since the nineties.
-
-**Closed Mondays; open 4pm to 11pm Tuesday and Wednesday, from noon Thursday to Sunday, to 1am on Friday and Saturday and 10pm on Sunday.** 26 Wenlock Road, London N1 7TA.
-
-**Site:** [wenlockarms.com](https://wenlockarms.com)
+The range of beers changes constantly, the room is plain, and there are sausage rolls on the food list too. **The jazz night has run since the nineties.**
 
 ![The Wenlock Arms' red-fronted corner building on Wenlock Road, Hoxton, with hanging flower baskets and a Freehouse sign](../../assets/articles/best-craft-beer-pubs-london/the-wenlock-arms.jpg)
 
@@ -127,13 +150,20 @@ The pour is **a constantly changing range of cask ales, keg beers and real cider
 
 *£ · South Wimbledon · Cited by 2 sources · South West London CAMRA Pub of the Year (most recent published result: 2023)*
 
+```venue-card
+What to drink: Hop Back beers, up to eight at a time
+What to eat: Toasted sandwiches and a cheeseboard
+Price: £
+Opening times: From 3pm weekdays, 12pm weekends
+Open until: 11pm Mon to Wed, 11.30pm Thu to Sun
+Outside: A walled garden
+Where: 78 Norman Road, SW19 1BT · South Wimbledon
+Button: Visit the pub's site | https://www.hopback.co.uk/our-pubs/the-sultan
+```
+
 Its most recent branch win was in 2023. Rebel Atlas's independent guide calls it **"a revered Hop Back pub and south-west London cask beacon"**.
 
-It's the brewery's only tied house in London — a 1950s brick rebuild that CAMRA calls "a remarkably intact survivor of the early post-war period" — pouring **up to eight Hop Back beers**, Summer Lightning among them, plus lagers, ciders and wines, in a community pub with toasted sandwiches and a cheeseboard and a walled garden.
-
-**Open from 3pm Monday to Friday and 12pm Saturday and Sunday; to 11pm Monday to Wednesday and 11.30pm Thursday to Sunday.** 78 Norman Road, South Wimbledon SW19 1BT.
-
-**Site:** [hopback.co.uk/our-pubs/the-sultan](https://www.hopback.co.uk/our-pubs/the-sultan)
+It's the brewery's only tied house in London — a 1950s brick rebuild that CAMRA calls "a remarkably intact survivor of the early post-war period" — and a community pub. Summer Lightning is among the Hop Back beers, and it pours lagers, ciders and wines too.
 
 ![The Sultan's 1950s brick frontage on Norman Road, South Wimbledon, under a clear blue sky](../../assets/articles/best-craft-beer-pubs-london/the-sultan-south-wimbledon.jpg)
 
@@ -141,13 +171,19 @@ It's the brewery's only tied house in London — a 1950s brick rebuild that CAMR
 
 *££ · Blackhorse Lane, Walthamstow · Cited by 1 source · #1 of 22, Time Out's Best Breweries and Taprooms*
 
-Time Out's taproom countdown puts it top of 22, calling it **"a fun and friendly taproom"** on the Blackhorse Beer Mile. A former furniture factory with an industrial fit-out, it brews on site on a weekly cycle, across **fourteen taps**.
+```venue-card
+What to drink: Its own beer, across fourteen taps
+Price: ££
+Opening days: Thursday to Sunday
+Open until: 2am on Friday and Saturday
+Where: Unit 2C Uplands Business Park, E17 5QJ
+Booking: ahead | Online
+Button: Visit the taproom's site | https://www.exale.uk
+```
 
-It is **open Thursday to Sunday only, to 2am on Friday and Saturday**, with a resident DJ at weekends. Tables can be booked on its site.
+Time Out's taproom countdown puts it top of 22, calling it **"a fun and friendly taproom"** on the Blackhorse Beer Mile. A former furniture factory with an industrial fit-out, it brews on site on a weekly cycle.
 
-Unit 2C Uplands Business Park, Blackhorse Lane, London E17 5QJ.
-
-**Site:** [exale.uk](https://www.exale.uk)
+There is a resident DJ at weekends.
 
 ![An elevated view of Exale's taproom, with a steel fermentation tank beside communal wooden tables where people are eating and drinking](../../assets/articles/best-craft-beer-pubs-london/exale-brewing-taproom.jpg)
 
@@ -157,13 +193,18 @@ Unit 2C Uplands Business Park, Blackhorse Lane, London E17 5QJ.
 
 *££ · Pimlico · Cited by 1 source · #1 of 15, Secret London's craft beer countdown*
 
-Opened in 2009 and describing itself as **London's first craft-beer-focused pub**, it tops Secret London's 2024 countdown as an **"award-winning pub"** with **"an extensive list of draught beer."** That means **ten cask lines, twenty-two keg taps and a "vintage cellar"** of aged and rare bottles, in a corner pub a ten-minute walk from Victoria.
+```venue-card
+What to drink: Ten cask lines, twenty-two keg taps
+What to eat: Burgers
+Price: ££
+Open until: 11pm, 10.30pm Sunday
+Where: 6 Charlwood Street, SW1V 2EE · 10 min from Victoria
+Button: Visit the pub's site | https://www.caskpubandkitchen.com
+```
 
-The kitchen does burgers, and the room is large, not a two-table micropub.
+Opened in 2009 and describing itself as **London's first craft-beer-focused pub**, it tops Secret London's 2024 countdown as an **"award-winning pub"** with **"an extensive list of draught beer."** There is also a **"vintage cellar"** of aged and rare bottles.
 
-**Open to 11pm Monday to Saturday, 10.30pm Sunday.** 6 Charlwood Street, London SW1V 2EE.
-
-**Site:** [caskpubandkitchen.com](https://www.caskpubandkitchen.com)
+The room is large, not a two-table micropub.
 
 ![Ten handpumps in a row along the bar at Cask Pub & Kitchen, Pimlico](../../assets/articles/best-craft-beer-pubs-london/cask-pub-and-kitchen.jpg)
 
@@ -194,13 +235,23 @@ Nothing here won a branch award, but each is named by three or more independent 
 
 *££ · Bohemia Place, Hackney Central · Cited by 4 sources*
 
-A brewery and taproom in the railway arches of Bohemia Place (Arch 17 and the Barrel Store). Rebel Atlas calls the beer **"brewpub energy under the Overground,"** and the taproom runs **rotating own-brewed keg lines** alongside Hendl rotisserie chicken from the in-house kitchen, with Sunday roasts.
+```venue-card
+What to drink: Its own rotating keg beers
+What to eat: Hendl rotisserie chicken, and Sunday roasts
+Price: ££
+Opening times: From 5pm Wed and Thu, 12pm Fri to Sun
+Closed: Monday and Tuesday
+Busiest: Friday night
+Where: 17 Bohemia Place, E8 1DU
+Booking: ahead | Online
+Button: Visit the brewery's site | https://hackneychurchbrew.co
+```
+
+A brewery and taproom in the railway arches of Bohemia Place (Arch 17 and the Barrel Store). Rebel Atlas calls the beer **"brewpub energy under the Overground,"** and the kitchen is in-house.
 
 Expect it **loud and full on a Friday night**, with big shared wooden tables rather than a pub layout.
 
-**Closed Monday and Tuesday; open 5pm to 11pm Wednesday and Thursday, from 12pm Friday and Saturday, and 12pm to 10pm on Sunday.** Tables can be booked on its site. 17 Bohemia Place, London E8 1DU.
-
-**Site:** [hackneychurchbrew.co](https://hackneychurchbrew.co)
+It closes at 11pm on Wednesday and Thursday and 10pm on Sunday.
 
 ![The arched brick frontage of Hackney Church Brew Co. under the railway arches at Bohemia Place, with its name painted above the open doors](../../assets/articles/best-craft-beer-pubs-london/hackney-church-brew-co.jpg)
 
@@ -208,13 +259,20 @@ Expect it **loud and full on a Friday night**, with big shared wooden tables rat
 
 *££ · Amhurst Road, Hackney · Cited by 4 sources*
 
+```venue-card
+What to drink: Five Points beers, at its tap house
+What to eat: ACE Pizza
+Price: ££
+Opening times: From 4pm Mon to Thu, 12pm Fri to Sun
+Open until: 11pm, midnight Friday and Saturday
+Where: 90 Amhurst Road, E8 1JH
+Booking: ahead | Online
+Button: Visit the pub's site | https://pemburytavern.co.uk
+```
+
 A corner pub that's been pulling pints since 1856, now run as the tap house for **The Five Points Brewing Company**, whose brewery is a mile down the road. One reviewer praised it for using **"real ale traditionally, not hop oils or malt extract"**.
 
-The kitchen belongs to **ACE Pizza**, resident since 2018, and the room keeps its hardwood floors and a bar billiards table rather than going for a taproom fit-out.
-
-**Open 4pm to 11pm Monday to Thursday, 12pm to midnight Friday and Saturday and 12pm to 11pm on Sunday.** Tables can be booked on the pub's site. 90 Amhurst Road, London E8 1JH.
-
-**Site:** [pemburytavern.co.uk](https://pemburytavern.co.uk)
+ACE Pizza has been resident since 2018, and the room keeps its hardwood floors and a bar billiards table rather than going for a taproom fit-out.
 
 ![The Pembury Tavern's Victorian corner building on Amhurst Road, Hackney, with its name carved into the stonework](../../assets/articles/best-craft-beer-pubs-london/the-pembury-tavern.jpg)
 
@@ -222,13 +280,20 @@ The kitchen belongs to **ACE Pizza**, resident since 2018, and the room keeps it
 
 *££ · Queen's Yard, Hackney Wick · Cited by 4 sources*
 
-**"The UK's first dedicated tank bar,"** in its own words: **ten tanks, ten different beers, poured straight from the tank along a ten-metre bar** rather than through a font. It moved to Queen's Yard from a previous site on Mare Street some years ago, so an older write-up may place it elsewhere.
+```venue-card
+What to drink: Ten beers straight from ten tanks
+Price: ££
+Opening times: From midday daily
+Open until: 11.30pm, 1.30am Friday and Saturday
+Busiest: Warm evenings
+Where: 9 White Post Lane, E9 5EN
+Booking: easy | Book for six or more at weekends
+Button: Visit the bar's site | https://www.howlinghops.co.uk
+```
 
-A European-style beer hall rather than a traditional pub: long tables, high ceilings, food cooked and eaten in the same room. It fills up fast on a warm evening, close to Victoria Park.
+**"The UK's first dedicated tank bar,"** in its own words: the beer comes **out along a ten-metre bar** rather than through a font. It moved to Queen's Yard from a previous site on Mare Street some years ago, so an older write-up may place it elsewhere.
 
-**Open from midday daily, to 11.30pm Sunday to Thursday and 1.30am Friday and Saturday.** Bookings are taken, and worth making for parties of six or more at weekends. 9 White Post Lane, London E9 5EN.
-
-**Site:** [howlinghops.co.uk](https://www.howlinghops.co.uk)
+A European-style beer hall rather than a traditional pub: long tables, high ceilings, food cooked and eaten in the same room. Victoria Park is close.
 
 ![A row of numbered steel tanks at Howling Hops, each with its own tap, beside long wooden bench tables](../../assets/articles/best-craft-beer-pubs-london/howling-hops-tank-bar.jpg)
 
@@ -238,13 +303,20 @@ A European-style beer hall rather than a traditional pub: long tables, high ceil
 
 *££ · Wallis Road, Hackney Wick · Cited by 4 sources*
 
-The taproom of an online bottle shop that ships around a thousand different beers, with **twenty keg lines** running from affordable pints to hard-to-find bottles. CAMRA's listing confirms the twenty.
+```venue-card
+What to drink: Twenty keg lines and hard-to-find bottles
+Price: ££
+Opening times: From 3pm Mon to Wed, 12pm Thu to Sun
+Open until: 11pm, 10pm Sunday
+Outside: A beer garden
+Where: 99 Wallis Road, E9 5LN
+Booking: ahead | Online
+Button: Visit the bar's site | https://beermerchantstap.com
+```
 
-Plenty of seating inside, a beer garden out the back, and a wine and spirits range alongside the beer.
+The taproom of an online bottle shop that ships around a thousand different beers, with a range that starts at affordable pints. CAMRA's listing confirms the twenty keg lines.
 
-**Open from 3pm Monday to Wednesday and 12pm Thursday to Sunday; closes at 11pm Monday to Saturday and 10pm on Sunday.** Tables can be reserved on its site. 99 Wallis Road, London E9 5LN.
-
-**Site:** [beermerchantstap.com](https://beermerchantstap.com)
+There is plenty of seating inside, and a wine and spirits range alongside the beer.
 
 ![The tap wall at Beer Merchants Tap, stencilled with the pub's name above chalkboards listing beers from Lervig, Newbarns, Fremont and Rivington](../../assets/articles/best-craft-beer-pubs-london/beer-merchants-tap.jpg)
 
@@ -254,13 +326,18 @@ Plenty of seating inside, a beer garden out the back, and a wine and spirits ran
 
 *££ · Druid Street, Bermondsey · Cited by 6 sources*
 
-The beer to order is **London Black**, a revival of the old London Porter style, poured on draft at the brewery itself; one reviewer called the draft version "easily the best stout on the [mile]."
+```venue-card
+What to drink: London Black, a porter
+Price: ££
+Opening days: Thursday to Sunday
+To take home: A bottle shop under the arch
+Where: 118 Druid Street, SE1 2HH
+Button: Visit the taproom's site | https://www.anspachandhobday.com/the-arch-house
+```
 
-A mixed-fermentation brewery on the Bermondsey Beer Mile with a taproom and a bottle shop under the arch.
+**London Black** is a revival of the old London Porter style, poured on draft at the brewery itself; one reviewer called the draft version "easily the best stout on the [mile]."
 
-**Open Thursday to Sunday only.** 118 Druid Street, London SE1 2HH.
-
-**Site:** [anspachandhobday.com/the-arch-house](https://www.anspachandhobday.com/the-arch-house)
+This is a mixed-fermentation brewery on the Bermondsey Beer Mile.
 
 ![A branded Anspach & Hobday glass of dark beer on the bar at the Arch House taproom](../../assets/articles/best-craft-beer-pubs-london/anspach-and-hobday-the-arch-house.jpg)
 
@@ -270,13 +347,19 @@ A mixed-fermentation brewery on the Bermondsey Beer Mile with a taproom and a bo
 
 *££ · Spa Road, Bermondsey · Cited by 3 sources*
 
-ShortList calls it **"London's most important independent brewery,"** and MyBeerStops calls the flagship **Export India Porter** "legendary." The taproom moved in August 2024 from an adjacent railway arch into a purpose-built ground-floor space, with **twenty-five keg taps and two handpumps** and a Japanese kitchen (Yagi Izakaya) in the room.
+```venue-card
+What to drink: Export India Porter
+What to eat: Japanese, from Yagi Izakaya
+Price: ££
+Opening times: Wed to Fri 12pm to 10pm, Sat 11am to 9pm, Sun 12pm to 8pm
+Where: 132 Spa Road, SE16 3AE
+Booking: easy | Four or more; 20 to 30 only on Saturdays
+Button: Visit the taproom's site | https://www.thekernelbrewery.com/tap.php
+```
+
+ShortList calls it **"London's most important independent brewery,"** and MyBeerStops calls the flagship **Export India Porter** "legendary." The taproom moved in August 2024 from an adjacent railway arch into a purpose-built ground-floor space, with **twenty-five keg taps and two handpumps**.
 
 If an older write-up sends you to "the arch," that's the pre-2024 site — brewing still happens there, but the bar moved next door.
-
-**Open Wednesday to Sunday only: 12pm to 10pm Wednesday to Friday, 11am to 9pm Saturday and 12pm to 8pm Sunday.** Groups of four or more can book; on Saturdays it takes only large bookings of 20 to 30. 132 Spa Road, London SE16 3AE.
-
-**Site:** [thekernelbrewery.com/tap.php](https://www.thekernelbrewery.com/tap.php)
 
 ![The Kernel's taproom bar, with a chalkboard listing porters, lagers and saisons beneath rows of globe pendant lights](../../assets/articles/best-craft-beer-pubs-london/the-kernel-brewery.jpg)
 
@@ -286,13 +369,18 @@ If an older write-up sends you to "the arch," that's the pre-2024 site — brewi
 
 *££ · Euston Road · Cited by 3 sources*
 
-This is the west one of two matching Grade II-listed lodges that once marked the entrance to the old Euston station. It has poured beer since 2010, on a rotating cask and keg list with a lean towards **German and Czech beers**. One visitor singled out **London Black**, Anspach & Hobday's porter, as the best stout they'd had in the country.
+```venue-card
+What to drink: German and Czech beers, cask and keg
+Price: ££
+Opening times: 11am to 11pm, Sunday 12pm to 10pm
+Outside: Beer garden seating more than 100
+Where: West Lodge, 190 Euston Road, NW1 2EF · 5 min from Euston platforms
+Button: Visit the pub's site | https://eustontap.com
+```
 
-It's small inside: one ground-floor room and a smaller room upstairs, plus a beer garden, opened in 2021, with seating for more than 100. It is five minutes' walk from the Euston platforms.
+This is the west one of two matching Grade II-listed lodges that once marked the entrance to the old Euston station. It has poured beer since 2010, on a rotating list. One visitor singled out **London Black**, Anspach & Hobday's porter, as the best stout they'd had in the country.
 
-**Open 11am to 11pm Monday to Saturday and 12pm to 10pm Sunday.** West Lodge, 190 Euston Road, London NW1 2EF.
-
-**Site:** [eustontap.com](https://eustontap.com)
+It's small inside: one ground-floor room and a smaller room upstairs, plus the beer garden, opened in 2021.
 
 ![Euston Tap's stone gatehouse lodge on Euston Road, its walls still carved with mainline destinations from the old station entrance](../../assets/articles/best-craft-beer-pubs-london/euston-tap.jpg)
 
@@ -300,13 +388,19 @@ It's small inside: one ground-floor room and a smaller room upstairs, plus a bee
 
 *££ · Borough Market · Cited by 3 sources*
 
-Run by Richard Dinwoodie and Mike Hill, the founders of the online retailer Utobeer, and billed as **"London's original beer bar"**. CAMRA's listing counts **four handpumps and eighteen keg taps** in a tiny space. The selection leans to changing, off-the-beaten-track brews.
+```venue-card
+What to drink: Changing brews from four handpumps, eighteen taps
+Price: ££
+Open until: 11pm, 10pm Sunday
+Best time: Early or late, around the market
+Seats: Mostly standing room
+Where: 14A Winchester Walk, SE1 9AG
+Button: Visit the bar's site | https://www.utobeer.co.uk/the-rake
+```
 
-Mostly standing room, and it fills when Borough Market does; go early or late.
+Run by Richard Dinwoodie and Mike Hill, the founders of the online retailer Utobeer, and billed as **"London's original beer bar"**. The space is tiny, and the selection leans to off-the-beaten-track brews. The tap count is from CAMRA's listing.
 
-**Open to 11pm Monday to Saturday and 10pm on Sunday.** 14A Winchester Walk, London SE1 9AG.
-
-**Site:** [utobeer.co.uk/the-rake](https://www.utobeer.co.uk/the-rake)
+It fills when Borough Market does.
 
 ![Handpumps at The Rake below a sign reading "No crap on tap", with fridges of bottles behind the bar](../../assets/articles/best-craft-beer-pubs-london/the-rake-borough-market.jpg)
 
