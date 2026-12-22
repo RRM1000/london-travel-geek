@@ -164,7 +164,7 @@ Opening times: Mon and Wed–Fri 12:00 to 15:00 and 16:30 to 21:30, Sat–Sun 12
 Closed: Tuesdays
 Second branch: Harvey Nichols, Knightsbridge
 Where: 6 Charlotte Street, 5 min from Goodge Street
-Booking: walk-in | Walk-in only
+Booking: nobookings
 Button: Visit the website | https://www.ramenmoto.uk/
 ```
 
@@ -187,7 +187,7 @@ Price: Bowls £16 to £18
 Opening times: Mon–Tue 12:00 to 21:00, Wed–Sat 12:00 to 22:00, Sun 12:00 to 20:00
 Vegan: Truffled Veggie, £16
 Where: 98 Farringdon Road, 9 min from Farringdon
-Booking: walk-in | Walk-in only
+Booking: nobookings
 Button: Visit the website | https://www.ivanramen.co.uk/
 ```
 
@@ -239,7 +239,7 @@ Price: Bowls £16.90 to £18.90
 Closed: 15:00 to 17:30 on weekdays (Margaret Street)
 Vegan: Four bowls
 Where: 50 Margaret Street, 2 min from Oxford Circus
-Booking: walk-in | Walk-in only at both branches
+Booking: nobookings | At both branches
 Button: Visit the website | https://www.tenmaru.co.uk/
 ```
 

@@ -232,7 +232,7 @@ What to drink: Cask ales and craft beer
 Good for: A stop on a Heath walk
 The building: Grade II-listed inn of 1585
 Where: Spaniards Road, near Kenwood House
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.thespaniardshampstead.co.uk/onlinebookingform
 ```
 
@@ -331,7 +331,7 @@ In winter: Retractable roof over most of it
 Kitchen: To 10pm, Monday to Saturday
 Sport: Sky and TNT football, live rugby
 Where: Upper Clapton Road
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://bookings.designmynight.com/book?venue_id=652fa217c3b8976d37310017
 ```
 
@@ -459,7 +459,7 @@ Pub: The White Swan
 The garden: By the Thames
 The building: A 17th-century pub
 Where: Ten minutes' walk from Twickenham station
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://bookings.designmynight.com/book?venue_id=67c1eab70354654ebe58d84c
 ```
 
@@ -471,7 +471,7 @@ The garden: Large, with blankets and hot water bottles
 Live music: Jam night Thursdays, free blues Sundays
 Quiz: Wednesdays
 Where: Battersea Park Road
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://bookings.magicgardenpub.com/
 ```
 
@@ -533,7 +533,7 @@ What to drink: Cask ales
 Kitchen: Monday to Saturday until 10pm
 In winter: A real fire inside
 Where: Highgate West Hill
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the pub's site | https://www.theflaskhighgate.com/
 ```
 

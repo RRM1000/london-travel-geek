@@ -147,7 +147,7 @@ Price: £15 to £35 a head
 Opening times: 12pm to 11pm, Fri–Sat to 11.30pm
 Other sites: Chinatown and Colindale
 Where: 84 Queensway, Bayswater
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.fs-restaurants.co.uk/
 ```
 
@@ -171,7 +171,7 @@ Price: £15 to £35 a head
 Opening times: Daily to 10pm, from 8am or 11.30am in Mayfair
 Other sites: Euston, Mayfair, Elephant & Castle
 Where: City of London
-Booking: ahead | On its site
+Booking: ahead
 Button: Book a table | https://murgerhan.com/reservations/
 ```
 
@@ -195,7 +195,7 @@ Price: £15 to £35 a head
 Opening times: Tuesday to Sunday, 11.30am to 9.30pm
 Closed: Mondays
 Where: 235 Hoe Street, Walthamstow
-Booking: ahead | On its site
+Booking: ahead
 ```
 
 ![Six lamb skewers, grilled and charred, arranged on a rectangular plate with metal skewer handles](../../assets/articles/best-chinese-east-asian-restaurants-london/etles-lamb-skewers.jpg)
@@ -225,7 +225,7 @@ What to order: Mapo tofu and dan dan noodles
 Price: £40 to £70 a head
 Closes: 10pm, or 10.30pm Friday and Saturday
 Where: 28 Frith Street, two minutes from Leicester Square
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://www.barshurestaurant.co.uk/
 ```
 
@@ -265,7 +265,7 @@ What to order: Biang biang noodles
 Price: £15 to £35 a head
 Second branch: Hammersmith Road
 Where: 13 Cosmo Place, near Holborn and Russell Square
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://www.master-wei.com/
 ```
 
@@ -371,7 +371,7 @@ Opening times: Noon to 11pm, Fri–Sat to 11.15pm, Sun to 9.30pm
 Dim sum: All day
 Second site: 45 Wardour Street, Chinatown
 Where: 100–102 Queensway
-Booking: ahead | On its site
+Booking: ahead
 Button: Book a table | https://www.goldminerestaurant.com/reservations
 ```
 

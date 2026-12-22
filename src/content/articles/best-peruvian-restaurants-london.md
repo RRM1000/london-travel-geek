@@ -85,7 +85,7 @@ Price: Lunch £27 for two courses, £19 for a main
 Lunch: Mon–Sat, noon to 3pm
 Closed: Sunday
 Where: 31 Rathbone Place, W1T 1JH; also 5–15 Sun Street, Shoreditch
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.limalondon.com/fitzrovia
 ```
 
@@ -155,7 +155,7 @@ What to order: Sea bass ceviche, £18
 Price: Weekday lunch £25 for two courses, £29 for three
 Opening times: Sun–Mon noon to 10pm, later Tue–Sat
 Where: Seventh floor, The Hoxton, 1 Willow Street, EC2A 4BH
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/experiences/llamainn
 ```
 
@@ -259,7 +259,7 @@ Price: Sharing plates £8 to £14, mains £18 to £24
 Opening times: Tue–Thu from 6pm, Fri–Sat to 11.30pm, Sun to 9pm
 Closed: Monday
 Where: 41 Broadway Market, E8 4PH
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://chakana-restaurant.co.uk/london
 ```
 
@@ -283,7 +283,7 @@ Price: Tasting menus from £54 a head
 Opening times: From noon (Sat 11am); to 11pm Mon–Thu, midnight Fri–Sat, 10.30pm Sun
 Brunch: Weekend samba, £37, or £55 with drinks
 Where: 25 Sheldon Square, behind Paddington station
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.ayllu.co.uk/book
 ```
 
@@ -392,7 +392,7 @@ Opening times: Tue–Thu from 5pm, Fri–Sat from noon, Sun noon to 6pm
 To drink: The Chicha Sour
 Closed: Monday
 Where: 176 Upper Street, N1 1RG
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://mrlobo.co.uk/book
 ```
 

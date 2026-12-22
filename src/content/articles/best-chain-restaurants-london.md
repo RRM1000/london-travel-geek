@@ -444,7 +444,7 @@ Price: Small dishes £5.50 to £13
 Good for: Vegans, with most dishes vegan
 Payment: Card only
 Where: Commercial Street, Spitalfields; also Soho, King's Cross and Covent Garden
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://bubala.co.uk/
 ```
 

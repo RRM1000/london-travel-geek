@@ -470,7 +470,7 @@ Price: £80 and over a head
 Set menu: Weekday lunch, and 5pm to 7pm daily
 How it's priced: Fish by weight
 Where: 1 Regent Street, St James's
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.estiatoriomilos.com/location/london/reserve
 ```
 
@@ -490,7 +490,7 @@ Price: £40 to £80 a head
 Open late: To 1am, Friday and Saturday
 Good for: Dinner, then dancing
 Where: 80–82 Great Titchfield Street, W1W 7QT
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://meraki-restaurant.com/london/reservations/
 ```
 
@@ -549,7 +549,7 @@ Lunch: Noon to 3.30pm
 Dinner: 6pm to 10.30pm
 Same-week table: Phone and ask for the bar or terrace
 Where: 383 King's Road, SW10 0LP
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://bottarga.london/reservations
 ```
 
@@ -569,7 +569,7 @@ Price: £40 to £80 a head
 Opening times: Daily, 11am to 11pm
 Greek night: Last Friday of the month
 Where: 4 Arber Way, Stratford Cross, E20 1JS
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/hera/reservations/create/search/
 ```
 
@@ -589,7 +589,7 @@ Price: £80 and over a head
 Also: Gemista, octopus and fava
 Dress code: Smart elegant; no shorts or sportswear
 Where: 50 Dover Street, W1S 4NY
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/gaialondon/reservations/create/search/
 ```
 
@@ -623,7 +623,7 @@ Price: £40 to £80 a head
 Good value: The set lunch
 Opening times: Daily, noon to 1am
 Where: 80 Piccadilly, W1J 8HX
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://fenixrestaurants.com/booking/
 ```
 
@@ -720,7 +720,7 @@ Weekday lunch: Two courses, noon to 3pm
 Opening times: Daily
 House wine: £20.95 a bottle
 Where: 8 Plender Street, NW1 0JT, near Camden Town
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://alexanderthegreatgreekrestaurant.co.uk/en/reservation
 ```
 
@@ -753,7 +753,7 @@ Dinner: Weekdays from 6pm
 Lunch: Sat noon to 4pm, Sun noon to 7.30pm
 Good for: A covered, heated patio
 Where: 119 Consort Road, SE15 3RU
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.peckhambazaar.com/book-now
 ```
 

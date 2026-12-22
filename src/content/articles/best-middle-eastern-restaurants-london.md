@@ -118,7 +118,7 @@ Opening times: Lunch and dinner Tue–Sat, lunch Sunday
 Brunch: Saturday and Sunday
 Closed: Monday
 Where: 27 Uxbridge Street, 3 min from Notting Hill Gate
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.akub-restaurant.com/
 ```
 
@@ -163,7 +163,7 @@ What to order: Cold and hot mezze, then the grills
 Price: £90 and over a head
 Opening times: Mon–Sat 12pm to 9pm, Sun 12pm to 6pm
 Where: Inside Harrods, Knightsbridge
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/emsherifrestaurant
 ```
 
@@ -364,7 +364,7 @@ Price: £15 to £35 a head
 Opening times: Daily, 12pm to midnight
 Good for: Vegans and vegetarians
 Where: 5–7 Wells Terrace; also 10 Clifton Terrace
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/palmyraskitchen/reservations/create/search/?venues=palmyrarestaurantcliftonterrace,palmyraskitchenwellsterrace
 ```
 

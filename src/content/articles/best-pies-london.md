@@ -467,7 +467,7 @@ What to order: The seasonal pie
 Price: £19 in December 2026
 Style: Gastropub, with a bar and a dining room
 Where: 44 Barnsbury Street, Islington, N1 1ER
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308
 ```
 
@@ -482,7 +482,7 @@ What to order: Desperate Dan's Cow Pie, £21
 Best value: Thursday lunchtime, when it is £10
 Opening times: Daily, from 10am
 Where: 5 Regent Street, Kensal Rise, NW10 5LG
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://booking.resdiary.com/widget/Standard/Parlour/732
 ```
 
@@ -582,7 +582,7 @@ What to order: The monthly guest chef's pie
 Price: £25 in December 2026
 Good for: A grand hotel dining room
 Where: 10 Berners Street, Fitzrovia, W1T 3NP
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.opentable.co.uk/berners-tavern
 ```
 

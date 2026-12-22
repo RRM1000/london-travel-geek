@@ -129,7 +129,7 @@ Opening times: Tue–Fri 10am to 5pm, Sat from 9am, Sun to 4pm
 Closed: Monday
 Seating: A few seats
 Where: Stoney Street
-Booking: walk-in | Walk-in only
+Booking: nobookings
 Button: See the market listing | https://boroughmarket.org.uk/traders/richard-hawards-oysters/
 ```
 

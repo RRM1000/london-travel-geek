@@ -186,7 +186,7 @@ Price: Half a Peking duck, £32
 Opening times: Until 10.30pm, 11pm Fri and Sat
 Dim sum: All day
 Where: 45 Wardour Street
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.goldminerestaurant.com/reservations
 ```
 
@@ -275,7 +275,7 @@ What to order: King prawn dumplings, £6
 Price: Dim sum around £6 a basket
 Opening times: Until 10.30pm Mon–Sat
 Where: 3 Leicester Street
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://joykinglau.co.uk/reservation/
 ```
 
@@ -638,7 +638,7 @@ Price: £15 to £30 a head
 Opening times: Until 1am Fri and Sat
 Food until: 12.15am Fri and Sat
 Where: 30 Rupert Street
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/speedboat/reservations/create/search
 ```
 

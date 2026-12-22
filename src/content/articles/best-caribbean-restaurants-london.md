@@ -170,7 +170,7 @@ Price: £15 to £30 a head
 Camden: Mon–Thu 1pm to 9pm, Fri 1pm to 11pm, Sat–Sun 12pm to 11pm
 Shoreditch: Mon–Fri from 5pm, Sat–Sun 12pm to 11pm
 Where: 4 Inverness Street, Camden; 130–132 Curtain Road, Shoreditch
-Booking: ahead | Online
+Booking: ahead
 ```
 
 Sweet potato and pumpkin fritters come alongside. It bills itself as London's first Caribbean diner. Saturday and Sunday bring a two-course bottomless brunch from 1pm with 90 minutes of rum punch or prosecco.

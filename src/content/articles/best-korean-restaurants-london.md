@@ -112,7 +112,7 @@ Price: £15 to £35 a head
 Opening times: Mon, Tue, Thu, Fri 12pm to 3pm and 5pm to 10.30pm, Sat–Sun 12pm to 9.30pm
 Closed: Wednesdays
 Where: 169 New Malden High Street
-Booking: ahead | On its own site
+Booking: ahead
 Button: Visit the website | https://www.imonelondon.com/
 ```
 
@@ -174,7 +174,7 @@ Good for: A late drink with fried snacks
 Open late: Tue–Sat to 12.30am
 Closed: Mondays
 Where: Burlington Road, New Malden
-Booking: ahead | On its own site
+Booking: ahead
 ```
 
 **Tteokbokki** is the signature: cylindrical rice cakes in sauce. There are stews alongside.
@@ -250,7 +250,7 @@ Lunch menu: Mon–Fri, 11.30am to 3pm
 Open late: To midnight, Friday and Saturday
 Good for: Groups
 Where: 29 Wardour Street, Chinatown
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://www.pochawagrill.com/
 ```
 
@@ -308,7 +308,7 @@ Opening times: Mon–Fri 12pm to 3pm and 5pm to 10.30pm, Sat–Sun 12pm to 10.30
 Late cancellation: £20 a head, within six hours
 Second branch: Imperial Wharf, SW6
 Where: Orion Point, Crews Street, 13 min from Mudchute
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://sagyelondon.com/
 ```
 

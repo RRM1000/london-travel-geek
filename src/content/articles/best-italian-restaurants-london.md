@@ -155,7 +155,7 @@ Price: £40 to £70 a head
 Dinner: Mon–Thu from 6pm, Fri–Sat from 5:30pm
 Sunday: Bank holiday weekends only
 Where: St Paul's Road, 3 min from Highbury & Islington
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/trullo/reservations/create/search/?venues=trullo%2Cburro
 ```
 
@@ -197,7 +197,7 @@ Price: £40 to £70 a head
 Opening times: Daily, lunch and dinner
 Lunch deal: Weekdays, built on rigatoni
 Where: 10 min from Old Street
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://mantecarestaurant.co.uk/book
 ```
 
@@ -340,7 +340,7 @@ Price: £15 to £35 a head
 To drink: Negronis and spritzes, £5
 Closed: 24 to 28 December 2026
 Where: 4 min from Farringdon
-Booking: ahead | Online
+Booking: ahead
 ```
 
 Unfussy Florentine cooking from the late Russell Norman.
@@ -421,7 +421,7 @@ Islington is the original.
 What to order: Risotto alla milanese or cotoletta
 Price: £15 to £35 a head
 Where: Wilton Way, 7 min from Hackney Central
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://ornella.restaurant/
 ```
 
@@ -440,7 +440,7 @@ Price: £40 to £70 a head
 To drink: Corkage is free
 Other sites: Soho and Clerkenwell
 Where: 5 min from South Kensington
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.macellaiorc.com/
 ```
 
@@ -491,7 +491,7 @@ Opening times: Monday to Saturday, noon to midnight
 Kitchen: Until 10.30pm
 Closed: Sundays
 Where: National Theatre, 5 min from Waterloo
-Booking: ahead | Online
+Booking: ahead
 ```
 
 A wine bar at the **National Theatre** with a wraparound terrace, no theatre ticket required. It serves seasonal, Italian-ish sharing plates rather than a full menu, and the wine is natural and low-intervention.
@@ -511,7 +511,7 @@ Price: £40 to £70 a head
 Lunch deal: Three courses £38, weekdays noon to 4pm
 Payment: Card only, 15% service added
 Where: Pavilion Road, 3 min from Knightsbridge
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.saleepepe.co.uk/reservations
 ```
 
@@ -532,7 +532,7 @@ Price: £90 and over a head
 Breakfast: Weekdays from 7am, weekends from 8am
 Good for: Breakfast, lunch or dinner
 Where: Burlington Gardens, 3 min from Green Park
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.cecconisrestaurants.com/mayfair/
 ```
 
