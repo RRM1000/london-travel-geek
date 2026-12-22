@@ -38,6 +38,15 @@ Abbey Road is also one of the streets ranked in our [best streets in London](/ar
 
 > 💡 **The Short Version:** **The Abbey Road crossing is free** and needs no ticket. **Or book a two-hour guided walk, from £17**, and skip working out a route between sites spread across St John's Wood, Marylebone, Mayfair and Soho; "In My Life" with Richard Porter has the most reviews of the tours below, 4.6 from 272. **The Beatles played their last gig on the roof of 3 Savile Row on 30 January 1969**; a blue plaque has marked it since 2019. **The Beatles Store is at 231/233 Baker Street**, open daily 10am–6.30pm, and isn't run by Apple Corps. **Liverpool is a genuine day trip:** Euston to Lime Street from £14 one-way, 2h15 at the fastest, or a packaged tour from about £194 that bundles the train, the Magical Mystery Tour bus and the Beatles Story.
 
+```book-box
+Title: Ways to book Beatles London
+Option: Day in Liverpool | Liverpool day tour from London | £199 | Return train, two-hour Magical Mystery Tour, the Cavern Club and the Beatles Story. 4.5 from 179 reviews. | Check dates | 2271
+Option: London walk | In My Life with Richard Porter | £20 | Two hours with the author of a guide to the Beatles' London. 4.6 from 272 reviews. | Check dates | 452936
+Option: The studios | Abbey Road, Savile Row and Trident | £49 | Two hours built round the three main sites. You see them from outside. 4.9 from 108 reviews. | Check dates | 1042501
+Option: On your own | Self-guided London route | £0 for the sites | The crossing, the shop, Montagu Square, Savile Row and Trident, by Tube and on foot. | See the route | #one-day-london-only
+Note: Prices are for one adult in December 2026. Liverpool on your own costs less: advance trains are from £14 each way and the Beatles Story is £20.
+```
+
 > ⚠️ **You can't go inside Abbey Road Studios or 3 Savile Row.** Both are working private buildings. The crossing, the studio wall and the rooftop plaque are what you visit, and there is no Beatles attraction in London run by the band's own company.
 
 ## What it all costs

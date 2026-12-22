@@ -36,6 +36,15 @@ heroImageAlt: "Mounted Household Cavalry troopers in red tunics and plumed helme
 > - **What to expect:** most themed walks cost £15 to £35 and last two hours.
 > - **Food tours:** £58 to £92.
 
+```book-box
+Title: Which walk to book
+Option: First visit | Westminster with a Blue Badge guide | From about £30 | 3 hours, or 4 hours with entry to Westminster Abbey. 4.8 from 3,940 reviews. | Check dates | 512555
+Option: One day only | 30 London sights in a day | £47 | 5 hours in a small group, from Buckingham Palace to the Tower by foot and Tube. 4.8 from 896 reviews. | Check dates | 169045
+Option: Award winner | Historic pubs with Liquid History | £35 | Four pubs in 3½ hours. Tripadvisor's No. 1 UK experience in 2025. You buy your own drinks. | Check dates | 27204
+Option: Music | Great British Rock and Roll walk | £32 | 2 hours round the studios and venues from Tottenham Court Road. 5.0 from 2,251 reviews. | Check dates | 453983
+Note: Prices are the lowest adult price for the standard option.
+```
+
 > 📘 **How we choose these (editorial note).** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. Prices are the lowest adult price for the standard option and move with the date.
 
 ## The pick for each theme

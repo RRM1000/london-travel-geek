@@ -37,6 +37,15 @@ faq:
 
 > 💡 **The Short Version:** **The Sherlock Holmes Museum at 221b Baker Street costs £19**, open every day, 9:30am-6pm. **Or book a guided walk from £20**, which saves working out a route between the stories' clubs, hotels and film locations; the £69 small-group tour adds Barts, Speedy's and Baker Street. **The statue outside Baker Street station is free.** **The Sherlock Holmes pub on Northumberland Street has a full recreation of his sitting room upstairs**, free to see if you buy a drink downstairs. **The BBC series filmed 221B on North Gower Street**, a mile east near Euston Square, not on Baker Street. And **St Bartholomew's Hospital is where Holmes and Watson first meet in the books, and where BBC Sherlock jumped from the roof** - the same building, both times.
 
+```book-box
+Title: What to book for Sherlock Holmes
+Option: Most reviewed walk | Sherlock Holmes walking tour | £20 | 2 hours from the Criterion, through the stories' clubs and hotels and the film locations. 4.7 from 815 reviews. | Check dates | 25865
+Option: More detail | The Ultimate Sherlock Holmes Tour | £69 | 3 hours in a small group, with Barts, Speedy's and Baker Street. 5.0 from 17 reviews. | Check dates | 1199629
+Option: Private group | Guided city walk | £180 a group | 3 hours for up to 15 people, from Piccadilly to Baker Street. 5.0 from 7 reviews. | Check dates | 406534
+Option: The museum | 221b Baker Street | £19 | Open every day, 9:30am-6pm. The sitting room recreated in a four-storey townhouse. | See the details | #the-sherlock-holmes-museum-221b-baker-street
+Note: Every outdoor site on this page is free to see on your own. A tour gives you the route and a guide.
+```
+
 > ⚠️ **The BBC's 221B isn't on Baker Street.** Sherlock filmed the flat's front door at 187 North Gower Street, a mile east near Euston Square. Baker Street has the museum and the statue.
 
 ## What it all costs

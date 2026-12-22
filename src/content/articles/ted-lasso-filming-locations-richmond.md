@@ -38,12 +38,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **The stadium is not in Richmond.** Nelson Road is Selhurst Park, Crystal Palace's ground; the training ground is in Hayes.
 > - **Getting there:** District line, Overground or South Western Railway from Waterloo, about 20 minutes on the train.
 
-**Book a tour:**
-
-- **£21** — <a href="https://www.getyourguide.com/activity/-t427158?partner_id=WWP7I0R&amp;cmp=ted-lasso-filming-locations-richmond" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Ted Lasso guided walking tour in Richmond</a>, 2½ hours and 15 sites from all four seasons, rated 4.8 from 244 reviews (December 2026)
-- **£64** — <a href="https://www.getyourguide.com/activity/-t1182452?partner_id=WWP7I0R&amp;cmp=ted-lasso-filming-locations-richmond" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Ted Lasso filming locations tour, very small group</a>, 2½ hours including Ted's flat, Rebecca's house and the pub, rated 4.9 from 60 reviews
-- **£378 for up to six** — <a href="https://www.getyourguide.com/activity/-t1210193?partner_id=WWP7I0R&amp;cmp=ted-lasso-filming-locations-richmond" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">private black cab Ted Lasso tour with hotel pick-up</a>, 4 hours, wheelchair accessible
-- **£440** — <a href="https://www.getyourguide.com/activity/-t1298285?partner_id=WWP7I0R&amp;cmp=ted-lasso-filming-locations-richmond" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew Gardens, Richmond and Ted Lasso tour</a>, 8 hours from central London with a drive through Richmond Park
+```book-box
+Title: Ways to see Ted Lasso's Richmond
+Option: Guided walk | Ted Lasso walking tour | £21 | 2½ hours and 15 sites from all four seasons. 4.8 from 244 reviews. | Check dates | 427158
+Option: Very small group | Ted Lasso locations tour | £64 | 2½ hours including Ted's flat, Rebecca's house and the pub. 4.9 from 60 reviews. | Check dates | 1182452
+Option: Private | Black cab tour with hotel pick-up | £378 for up to six | 4 hours from central London, wheelchair accessible. | Check dates | 1210193
+Option: On your own | Self-guided route | Free | The green, the pub, Ted's front door and the shop, in about an hour. | See the route | #the-self-guided-route
+Note: Prices are for December 2026. The inside of the pub on screen is a studio set.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="427158" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -56,7 +58,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 | Guided walking tour, GetYourGuide | from £21 | 2½ hours | Richmond | 15 sites from all four seasons; the cheapest bookable on GetYourGuide |
 | Very small group, GetYourGuide | from £64 | 2½ hours | Richmond | Small group; free cancellation |
 | Private black cab, GetYourGuide | £378 for up to 6 | 4 hours | Your hotel | Collects you in central London; wheelchair accessible |
-| Kew, Richmond and Ted Lasso, GetYourGuide | from £440 | 8 hours | Your hotel | Kew Gardens and Richmond Park in the same day |
+| <a href="https://www.getyourguide.com/activity/-t1298285?partner_id=WWP7I0R&amp;cmp=ted-lasso-filming-locations-richmond" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Kew, Richmond and Ted Lasso</a>, GetYourGuide | from £440 | 8 hours | Your hotel | Kew Gardens and Richmond Park in the same day |
 
 Ted Lasso Tours meets just outside Richmond station, by the greetings card shop and the Heidi bakery: turn left out of the station. Lunch or dinner at the pub afterwards adds about an hour. It shows outside locations only; the interiors were filmed in west London studios that are not open to the public.
 

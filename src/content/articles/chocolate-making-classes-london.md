@@ -38,11 +38,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **Book a workshop through GetYourGuide** and the £45 truffle class comes with free cancellation; Melt's and Cook and Craft's own terms give a voucher, not cash, if you cancel.
 > - **The trend one:** Melt's 70-minute Dubai chocolate workshop, £54.99, on Friday mornings.
 
-**Book a workshop:**
-
-- **£45** — <a href="https://www.getyourguide.com/activity/-t608916?partner_id=WWP7I0R&amp;cmp=chocolate-making-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">chocolate truffle-making workshop</a>, 2 hours, bring friends and your own drinks, rated 4.4 from 20 reviews (December 2026)
-- **£54.99** — <a href="https://www.getyourguide.com/activity/-t1429003?partner_id=WWP7I0R&amp;cmp=chocolate-making-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Notting Hill bean-to-bar chocolate workshop</a>, 1½ hours at Melt, from cocoa bean to your own bars
-- **£54.99** — <a href="https://www.getyourguide.com/activity/-t1428948?partner_id=WWP7I0R&amp;cmp=chocolate-making-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Dubai chocolate workshop with tastings</a>, 70 minutes, small group
+```book-box
+Title: Which chocolate class to book
+Option: From the bean | Bean-to-bar workshop at Melt | £54.99 | 1½ hours in Notting Hill. You take home three bars. Age 12 and up. | Check dates | 1429003
+Option: Cheapest | Truffle-making workshop | £45 | 2 hours. Bring your own drinks. Free cancellation. 4.4 from 20 reviews. | Check dates | 608916
+Option: Dubai chocolate | Workshop with tastings at Melt | £54.99 | 70 minutes in a small group, on Friday mornings. | Check dates | 1428948
+Option: With children | The Chocoholic at MyChocolate | £60, child £33 | 2 hours in Shoreditch making truffles and chocolate bark. Age 8 and up. | See the details | #mychocolate-shoreditch
+Note: Prices are per person in December 2026. Melt gives a voucher, not a refund, if you cancel.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1429003" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

@@ -42,6 +42,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **The limits that stop people flying:** a seat limit of 136kg (21 stone) at EBG, no children under 6, and photo ID for everyone.
 > - **Cheaper views:** the [London Eye](/articles/london-eye-guide/), the [Shard](/articles/the-shard-guide/) and a [Thames cruise](/articles/thames-river-cruises-london/).
 
+```book-box
+Title: Which flight to book
+Option: From central London | HeliLondon, shared flight | From £320 a seat | 20 minutes from Battersea, turning at Tower Bridge. You share the helicopter with other passengers. | See HeliLondon's site | https://helilondon.com/tours/london-from-above/
+Option: Private | EBG Helicopters Central Tour | From £830 for two | 35 minutes from Redhill in Surrey, including the leg into London. A third passenger can join. | See EBG's site | https://ebghelicopters.co.uk/london-helicopter-tours-sightseeing-flights-from-redhill/
+Option: Much cheaper | The London Eye | From £29 | A 30-minute ride at 135 metres over many of the same landmarks. | Read the guide | /articles/london-eye-guide/
+Note: Helicopter prices are for November 2026. Flights stop in low cloud and high wind, so keep a spare day after your date.
+```
+
 > ⚠️ **Redhill flights are not in central London.** The 35 and 45 minute flights leave from Redhill Aerodrome in Surrey, about 20 miles south, and the flight time includes the leg in from there. Allow 35 minutes by train from London Bridge plus a short taxi, and arrive 30 minutes before take-off.
 
 ## The flights compared

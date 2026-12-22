@@ -41,6 +41,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 > - **Sweets only:** the **doughnuts and tea tour**, £67 for two hours, rated 4.7 from 14 reviews.
 > - **On your own:** come Tuesday to Sunday and eat in Borough Market Kitchen. Monday is the one day the market is shut.
 
+```book-box
+Title: Which Borough Market tour to book
+Option: Most reviewed | Secret Food Tours walk | £92 | 3 hours: six British dishes, a drink, a dessert and a secret dish. 4.8 from 625 reviews. | Check dates | 67794
+Option: Two markets | Borough and Leadenhall with a local guide | £78 | 3½ hours and six tastings, with wine and cheese to finish. 4.8 from 28 reviews. | Check dates | 451939
+Option: Sweet things | Doughnuts and tea tour | £67 | 2 hours: St JOHN doughnuts, Bread Ahead, a tea tasting and a pastel de nata. 4.7 from 14 reviews. | Check dates | 420888
+Option: On your own | Eat from the stalls | Free to enter | Street food is roughly £8 to £14 a dish. | See how | #doing-it-yourself
+Note: Prices are for one adult with the tastings included. Secret Food Tours charges £84.99 on its own site. The market is normally closed on Mondays.
+```
+
 > 📘 **Booking and prices.** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. GetYourGuide prices are the lowest adult price for the standard option and move with the date. Operator prices come from the operator's own site.
 
 ## The market itself

@@ -41,6 +41,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **A gift:** **make your own gin** and take the bottle home, £68.
 > - **Tea with a view:** the **Great British Afternoon Tea Bus Tour**, £59, runs a vintage Routemaster.
 
+```book-box
+Title: Which food tour to book
+Option: First visit | Borough Market tour | £92 | 3 hours of British classics, with a drink, a dessert and a secret dish. 4.8 from 625 reviews. | Check dates | 67794
+Option: Cheaper lunch | East London with No Diet Club | £58 | 3½ hours from midday with all the food in the price. 4.9 from 141 reviews. | Check dates | 508003
+Option: A day out | English vineyards with lunch | £150 | 8 hours, three vineyards and tastings at each, leaving from London. 4.7 from 18 reviews. | Check dates | 222855
+Option: Make your own | Scone workshop with tea | £29 | 1 hour near Camden Market. You bake them and eat them warm. 4.9 from 1,236 reviews. | Check dates | 826151
+Note: Prices are the lowest adult price for the standard option.
+```
+
 > 📘 **Booking and prices.** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. Prices are the lowest adult price for the standard option and move with the date.
 
 ## The pick for each reader

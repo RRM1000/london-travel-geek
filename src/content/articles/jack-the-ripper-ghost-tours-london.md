@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 > 💡 **The Short Version:** For the standard Ripper walk, take **London Walks** from Tower Hill station (**£20**, 7.30pm every day, 2 hours) or the **Meet The Street Tours evening walk** on GetYourGuide (**£20**, 4.9 from 1,557 reviews, starts at Aldgate). For a ghost tour with an actor and special effects, take the **Ghost Bus** (**£25**, 75 minutes, children 5 and over welcome). For a ghost walk on foot, **Ghastly Ghosts** (**£25**, 2 hours, 4.9 from 819 reviews) starts at All Hallows by the Tower. The **Jack the Ripper Museum** is **£12** online and open 9.30am to 6pm every day. Children's tickets there are for ages 8 to 16. Ripper-Vision is not suitable for under-10s without a parent's consent, and the Uncensored walk is for ages 16 and over.
 
+```book-box
+Title: Which tour to book
+Option: The Ripper story | Jack the Ripper evening walk | £20 | 2 hours from Aldgate station with Meet The Street Tours. 4.9 from 1,557 reviews. | Check dates | 54688
+Option: With pub stops | Ripper tour with historic pubs | £29 | 2 hours round Victorian Whitechapel, stopping at pubs linked to the case. 4.8 from 596 reviews. | Check dates | 981012
+Option: Ghost walk | Ghastly Ghosts | £25 | 2 hours after dark from All Hallows by the Tower to St Paul's, Wednesday to Sunday. 4.9 from 819 reviews. | Check dates | 56795
+Option: On a bus | The Ghost Bus, booked direct | £25 | A 75-minute comedy-horror show on a vintage Routemaster. Children 5 and over welcome. | See the operator's site | https://theghostbustours.com/london/buy-tickets/
+Note: Prices are for one adult. The Ripper walk and Ghastly Ghosts are recommended for ages 10 and over.
+```
+
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. London Walks, the museum and the Ghost Bus link to their own pages. No operator paid to be included. Prices are the adult price and move with the date.
 
 ## The pick for each reader

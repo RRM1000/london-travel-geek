@@ -40,6 +40,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 > - **The cheapest shoot:** £30.
 > - **The most reviewed:** the **private shoot with a video-clip option**, £110 for up to ten, rated 4.9 from 299 reviews.
 
+```book-box
+Title: Which photo tour to book
+Option: Photos of you | 1-hour London photoshoot | £79 a person | A professional photographer and 20 edited photos to keep. 5.0 from 89 reviews. | Check dates | 942741
+Option: Family or group | Private shoot with a video option | £110 a group | Up to ten people, 30 to 60 minutes at the London Eye, Big Ben or Westminster. 4.9 from 299 reviews. | Check dates | 671690
+Option: Learn to shoot | Guided photography tour | £99 a person | 3½ hours of techniques and locations, for one to three people. | Check dates | 1556807
+Option: After dark | Private night photography walk | £96 a group | Up to six people. Tower Bridge, Big Ben and St Paul's lit up, with light painting. | Check dates | 1292721
+Note: Check whether a price is per person or per group. The cheapest shoot on this page is £30 a person.
+```
+
 > 📘 **Booking and prices.** We earn a commission if you book through our links; the price is the same either way. No operator paid to be included. Prices are the lowest adult price and move with the date; some are per group.
 
 ## The pick for each reader

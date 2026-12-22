@@ -38,6 +38,15 @@ faq:
 
 > 💡 **The Short Version:** **Ranger's House in Greenwich Park is the Bridgerton House exterior** — free to view, with the interior open on **select dates in 2027**. **Ham House in Richmond** doubles as Bridgerton House, Penwood House and Benedict's cottage in series four; **£18 for house and garden**, no booking needed. **Castle Howard in Yorkshire** played Clyvedon Castle. **Hampton Court Palace**'s Privy Garden is the exterior of Queen Charlotte's palace, included in the **£30** off-peak ticket. **Lancaster House has no public entry at all.** **Bath's Assembly Rooms are closed until 2027.** **Or book a tour:** a 2½-hour Bridgerton walk around Greenwich costs **£27**, and a half-day coach trip to Hampton Court with palace tickets **£80**, which saves the train from Waterloo.
 
+```book-box
+Title: Which Bridgerton trip to book
+Option: In London | Greenwich walking tour | £27 | 2½ hours round the Greenwich locations, with the Queen's House on the route. 4.9 from 8 reviews. | Check dates | 1219258
+Option: Two palaces | Hampton Court and Windsor Castle day trip | From £112 | 7 hours from London. Hampton Court's Privy Garden plays Queen Charlotte's. | Check dates | 1455301
+Option: In Bath | Bridgerton filming locations walk | £20 | 2 hours with photographs of the scenes at each stop. The train is extra. 4.6 from 408 reviews. | Check dates | 561078
+Option: On your own | Ranger's House, Greenwich | £0 outside | The Bridgertons' front door and a free rose garden in Greenwich Park. | See the details | #rangers-house-greenwich
+Note: Prices are for one adult in November 2026. Check whether the day trip option you pick includes entry to both palaces.
+```
+
 > ⚠️ **Ranger's House opens its rooms on select dates only, in 2027.** The exterior and the rose garden are free any day, but going inside needs a ticket for one of English Heritage's open days.
 
 ## What it all costs

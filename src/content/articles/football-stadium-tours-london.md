@@ -41,6 +41,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 > - **Craven Cottage:** **Fulham**, £30 for 75 minutes on GetYourGuide.
 > - **Booking:** book ahead, as Chelsea and London Stadium charge more on the day.
 
+```book-box
+Title: Which stadium tour to book
+Option: With a museum | Chelsea, Stamford Bridge | £34 | 60 minutes with a guide, and entry to the club museum. 4.8 from 5,478 reviews. | Check dates | 52605
+Option: National stadium | Wembley | £25 | About 90 minutes: dressing rooms, tunnel and pitchside. 4.7 from 3,965 reviews. | Check dates | 12486
+Option: Families | Tottenham, booked direct | From £25 | Children go free with a paying adult. The standard tour does not run on match days. | See the stadium's site | https://www.tottenhamhotspurstadium.com/attractions/stadium-tour/
+Option: Cheapest | London Stadium, booked direct | £22 | West Ham's ground, 60 to 75 minutes with a guide. It is £24 on the day. | See the stadium's site | https://stadiumtourbookings.london-stadium.com/home.htm
+Note: Prices are for one adult booking ahead. Check the date first: matches and events change or cancel tours.
+```
+
 > 📘 **Booking and prices.** We earn a commission if you book through our GetYourGuide links; the price is the same either way. Where a club sells its own tickets, we link to its page. No club paid to be included. Prices are the adult price for the standard tour, booked in advance, and move with the date.
 
 ## The pick for each reader
