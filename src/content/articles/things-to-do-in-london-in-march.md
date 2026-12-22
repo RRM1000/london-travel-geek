@@ -67,7 +67,7 @@ The clocks also go forward on Easter Sunday, at 1am. The National Gallery closes
 
 ## St Patrick's Day — festival on Sunday 14 March
 
-**The Mayor of London's [St Patrick's Festival](https://www.london.gov.uk/events/st-patricks-day) is on Sunday 14 March 2027, from 12pm to 6pm, and it is free.** The parade runs from Hyde Park Corner along Piccadilly to Trafalgar Square, where the music, food and family activities run through the afternoon. St Patrick's Day itself is the following Wednesday, 17 March.
+**The Mayor of London's [St Patrick's Festival](https://www.london.gov.uk/events/st-patricks-day) is on Sunday 14 March 2027, from 12pm to 6pm, and it is free.** The parade runs from Hyde Park Corner along Piccadilly to Trafalgar Square, where the music, food and family activities run through the afternoon. St Patrick's Day itself is the following Wednesday, 17 March. Our [St Patrick's Day guide](/articles/st-patricks-day-london/) has the route, what you can't bring in and the Irish pubs.
 
 ## Sport
 

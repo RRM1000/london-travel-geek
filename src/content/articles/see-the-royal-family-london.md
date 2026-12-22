@@ -18,7 +18,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "When can you see the royal family at Buckingham Palace?"
-    a: "On the day of Trooping the Colour, a Saturday in June, when the King and other members of the royal family appear on the Buckingham Palace balcony to watch the RAF fly-past, at about 1pm. In 2026 the parade was on 13 June. The Household Division advises standing on The Mall or at the edge of St James's Park from 9am, and the fly-past is on the day of the King's Birthday Parade only."
+    a: "On the day of Trooping the Colour, a Saturday in June, when the King and other members of the royal family appear on the Buckingham Palace balcony to watch the RAF fly-past, at about 1pm. In 2027 the parade is on 12 June. The Household Division advises standing on The Mall or at the edge of St James's Park from 9am, and the fly-past is on the day of the King's Birthday Parade only."
   - q: "Do you need tickets to watch Trooping the Colour?"
     a: "Not to watch from the street. The Mall and the edge of St James's Park are free, and you should be there from 9am. Grandstand seats round Horse Guards Parade for the King's Birthday Parade are allocated by ballot, at £30 each in 2026, with a maximum of four per application. Apply at kbp.army.mod.uk."
   - q: "How do you get invited to a royal garden party?"
@@ -33,15 +33,15 @@ faq:
     a: "Only at Sandringham in Norfolk, which is outside London. The royal family usually goes to the Christmas morning service at St Mary Magdalene church there, and the public watches from outside."
 ---
 
-> 💡 **The Short Version:** The royal family is easiest to see in London on **Trooping the Colour**, a Saturday in June, when the King and the family appear on the Buckingham Palace balcony for the RAF fly-past at about 1pm. Stand on The Mall or the edge of St James's Park from 9am, or enter the ballot for a grandstand seat. **The State Opening of Parliament** (no fixed date) and **Remembrance Sunday** (the Sunday nearest 11 November) are free from the pavement on Whitehall. **Garter Day at Windsor** and **garden parties** need an application or a nomination. Outside those days the royals are not on display, and **Changing of the Guard** shows the soldiers, not the family.
+> 💡 **The Short Version:** The royal family is easiest to see in London on **[Trooping the Colour](/articles/trooping-the-colour-london/)**, on **Saturday 12 June 2027**, when the King and the family appear on the Buckingham Palace balcony for the RAF fly-past at about 1pm. Stand on The Mall or the edge of St James's Park from 9am, or enter the ballot for a grandstand seat. **The State Opening of Parliament** (no fixed date) and **Remembrance Sunday** (the Sunday nearest 11 November) are free from the pavement on Whitehall. **Garter Day at Windsor** and **garden parties** need an application or a nomination. Outside those days the royals are not on display, and **Changing of the Guard** shows the soldiers, not the family.
 
-*Dates are 2026's, from the Household Division, GOV.UK and the Royal Household. The 2027 dates for most events have not been published yet, so each section gives the usual pattern.*
+*Dates are 2026's, from the Household Division, GOV.UK and the Royal Household. Trooping the Colour has its 2027 dates; each of the other sections gives the usual pattern.*
 
 ## The events at a glance
 
 | Event | When | Where | Free to watch? |
 | --- | --- | --- | --- |
-| **[Trooping the Colour](#trooping-the-colour)** | A Saturday in June (13 June in 2026) | The Mall, Horse Guards Parade, Buckingham Palace | Yes from the street; grandstand seats by ballot |
+| **[Trooping the Colour](#trooping-the-colour)** | Saturday 12 June 2027 | The Mall, Horse Guards Parade, Buckingham Palace | Yes from the street; grandstand seats by ballot |
 | **[State Opening of Parliament](#state-opening-of-parliament)** | Start of a new session; 13 May in 2026 | Buckingham Palace to Westminster, along The Mall and Whitehall | Yes |
 | **[Remembrance Sunday](#remembrance-sunday)** | The Sunday nearest 11 November (14 November in 2027) | The Cenotaph, Whitehall | Yes |
 | **[Garter Day](#garter-day-at-windsor)** | A Monday in June (15 June in 2026) | Windsor Castle | By ticket application |
@@ -56,7 +56,7 @@ faq:
 
 **Seats.** Grandstand seats round Horse Guards Parade for the King's Birthday Parade are allocated by ballot, with a maximum of four tickets per application and a price of £30 each in 2026. The full parade is also run on the two Saturdays before, as the Colonel's Review and the Major General's Review, and tickets for those were on sale directly at £15 and £10 in 2026. The ballot and the sales run through [kbp.army.mod.uk](https://kbp.army.mod.uk). Ticket holders must follow a dress code: morning dress or a lounge suit, and no denim, shorts or sandals. Umbrellas and parasols are not allowed in the stands.
 
-**Dates.** It is held on a Saturday in June, and the date for 2027 follows once the Household Division publishes it. The [Household Division's Trooping the Colour page](https://www.householddivision.org.uk/trooping-the-colour) carries the date and the map of vantage points.
+**Dates.** The King's Birthday Parade is on **Saturday 12 June 2027**, with the full rehearsals on **29 May** and **5 June**. Our [Trooping the Colour guide](/articles/trooping-the-colour-london/) has the ticket ballot, the free places to stand and the order of the morning.
 
 ![A crowd gathered at the Queen Victoria Memorial in front of Buckingham Palace on the morning of Trooping the Colour, the Royal Standard flying and the balcony draped in red](../../assets/articles/see-the-royal-family-london/crowd-waiting-for-balcony-trooping-the-colour.jpg)
 

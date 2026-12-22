@@ -4317,7 +4317,7 @@
    "booking": "walk-in",
    "indoorOutdoor": "outdoor",
    "whyGo": "The parade everyone knows - the useful detail is the two rehearsals on the preceding Saturdays. The Major General's Review and the Colonel's Review are near-identical dress rehearsals with a fraction of the crowd.",
-   "opNote": "2026 ran 13 June with rehearsals 30 May and 6 June. 2027 date not yet announced; the mid-June Saturday pattern holds.",
+   "opNote": "Saturday 12 June 2027, with full rehearsals on 29 May and 5 June.",
    "goodFor": [
     "free",
     "families"
@@ -5042,7 +5042,7 @@
    "style": "Massed bands, cannon and drill at dusk on Horse Guards Parade",
    "venue": "Horse Guards Parade",
    "recurring": "annual",
-   "typicalWhen": "Two evenings in June, just before Trooping the Colour",
+   "typicalWhen": "14, 15 and 16 July 2027",
    "area": "Whitehall",
    "borough": "Westminster",
    "guide": "westminster-area-guide",
@@ -5056,8 +5056,8 @@
    "priceBand": "unknown",
    "booking": "required",
    "indoorOutdoor": "outdoor",
-   "whyGo": "The evening version of Trooping the Colour almost nobody outside London mentions - pipes, drums, cannon and cavalry at dusk, with a senior royal taking the salute. Ticketed, which keeps it far smaller than the parade itself.",
-   "opNote": "Tickets via the Household Division; the two evenings differ slightly in programme.",
+   "whyGo": "The Household Division's evening show on Horse Guards Parade, A Military Musical Spectacular, with its massed bands. It raises money for the regiments' charity.",
+   "opNote": "Tickets from the Household Division's ticket site.",
    "goodFor": [
     "history",
     "date"

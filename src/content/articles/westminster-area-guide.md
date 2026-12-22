@@ -133,7 +133,7 @@ The government spine running north from Parliament Square to Trafalgar Square, a
 
 **Downing Street is gated and has been since 1989** — you see the entrance and the police, not the door. The **Cenotaph** stands in the middle of the road, and the **Banqueting House**, the only surviving part of the old Whitehall Palace, has a Rubens ceiling and is ticketed.
 
-**Horse Guards is the free ceremony.** The full mounted **Changing of the King's Life Guard is at 11am on Monday, Wednesday and Friday** — Tuesday and Thursday get a Patrol instead, around 10.30 to 11.15, and the weekend an 11am inspection. It is far easier to see than the Buckingham Palace version — no crowd barriers, no railings, and you can stand a few feet away.
+**Horse Guards is the free ceremony**, and in June the parade ground behind it holds [Trooping the Colour](/articles/trooping-the-colour-london/) (12 June in 2027). The full mounted **Changing of the King's Life Guard is at 11am on Monday, Wednesday and Friday** — Tuesday and Thursday get a Patrol instead, around 10.30 to 11.15, and the weekend an 11am inspection. It is far easier to see than the Buckingham Palace version — no crowd barriers, no railings, and you can stand a few feet away.
 
 **There is also a free dismounted inspection at 4pm every day**, which takes about ten minutes and draws no crowd at all.
 

@@ -101,7 +101,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 ### Summer: June to August
 
-**June** has the longest days (16 hours 41 minutes of daylight by mid-month) and a 22°C average high. **Trooping the Colour**, the King's Birthday Parade, is on a Saturday in mid-June. **The Championships, Wimbledon** begin on **Monday 28 June 2027**, the tournament's 150th anniversary year, and run to **11 July**.
+**June** has the longest days (16 hours 41 minutes of daylight by mid-month) and a 22°C average high. **[Trooping the Colour](/articles/trooping-the-colour-london/)**, the King's Birthday Parade, is on **Saturday 12 June 2027**. **The Championships, Wimbledon** begin on **Monday 28 June 2027**, the tournament's 150th anniversary year, and run to **11 July**.
 
 **July is the warmest and sunniest month of the year** — 24°C average high, 206 hours of sunshine. **Pride in London** returns on **Saturday 3 July 2027**, and Wimbledon finishes on **11 July**. The BBC Proms run at the Royal Albert Hall from mid-July to mid-September. School summer holidays start on **23 July 2027** in Camden, so most of July is still term time.
 

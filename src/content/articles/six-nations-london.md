@@ -296,5 +296,6 @@ The rest of London's sporting year, including the Red Roses against France at Tw
 - 🍺 **[The best Guinness in London](/articles/best-guinness-london/)**: the Irish pubs the critics agree on
 - 📅 **[London sporting events 2027](/articles/london-sporting-events-2027/)**: every big date of the year and how the tickets sell
 - 🗓️ **[Things to do in London in February](/articles/things-to-do-in-london-in-february/)**: Lunar New Year, half term and the two England home games
+- ☘️ **[St Patrick's Day in London](/articles/st-patricks-day-london/)**: the parade and festival are the day after the last matches
 - 🗓️ **[Things to do in London in March](/articles/things-to-do-in-london-in-march/)**: England v Scotland, St Patrick's Day and an early Easter
 - 🌳 **[Richmond area guide](/articles/richmond-area-guide/)**: the town on the line to Twickenham

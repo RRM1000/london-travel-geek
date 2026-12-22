@@ -33,9 +33,11 @@ export const SEASONAL_WINDOWS: SeasonalWindow[] = [
   { slug: "chinese-new-year-london", startMonth: 1, startDay: 10, endMonth: 2, endDay: 20 },
   { slug: "valentines-day-london", startMonth: 1, startDay: 15, endMonth: 2, endDay: 14 },
   { slug: "six-nations-london", startMonth: 1, startDay: 10, endMonth: 3, endDay: 20 },
+  { slug: "st-patricks-day-london", startMonth: 2, startDay: 15, endMonth: 3, endDay: 17 },
   // Easter moves (Easter Sunday falls 22 March to 25 April), so the window covers the run-up in most years.
   { slug: "easter-in-london", startMonth: 3, startDay: 1, endMonth: 4, endDay: 20 },
   { slug: "london-marathon-guide", startMonth: 3, startDay: 1, endMonth: 4, endDay: 30 },
+  { slug: "trooping-the-colour-london", startMonth: 5, startDay: 1, endMonth: 6, endDay: 14 },
   { slug: "wimbledon-tickets-guide", startMonth: 6, startDay: 1, endMonth: 7, endDay: 15 },
 ];
 

@@ -338,6 +338,7 @@ Guinness published its first Harp Guide in December 2025: 35 British pubs judged
 - 🏛️ **[Most beautiful pubs](/articles/most-beautiful-pubs-london/)**: protected Victorian interiors and gin palaces.
 - 📜 **[Historic pubs and dining rooms](/articles/historic-pubs-dining-rooms-london/)**: the pubs that predate the Great Fire.
 - 🏉 **[Sports bars](/articles/best-sports-bars-london/)**: where to watch the football, the NFL and the darts.
+- ☘️ **[St Patrick's Day in London](/articles/st-patricks-day-london/)**: the parade, the free festival and the pubs for 17 March.
 - 🏉 **[Where to watch the Six Nations](/articles/six-nations-london/)**: the 2027 kick-off times and the Irish pubs that show every match.
 - 🍽️ **[Gastropubs](/articles/best-gastropubs-london/)**: which pub dining rooms to book, including the Devonshire and the Cow.
 - 🗺️ **[Soho area guide](/articles/soho-area-guide/)**: the Toucan, the Devonshire and the streets around them.

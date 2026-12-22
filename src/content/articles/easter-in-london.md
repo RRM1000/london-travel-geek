@@ -138,4 +138,5 @@ Easter 2027 lands in **cherry blossom** season: the Royal Parks put the blossom 
 - 👨‍👩‍👧 **[London with children](/articles/london-with-children/)**: what's worth the queues in a holiday week
 - 🍝 **[Kids eat free in London](/articles/kids-eat-free-london/)**: the school-holiday offers
 - 🌸 **[Spring blossom in London](/articles/spring-blossom-london/)**: cherry blossom, magnolia and bluebells from March to May
+- ☘️ **[St Patrick's Day in London](/articles/st-patricks-day-london/)**: the parade and free festival on 14 March 2027
 - 💐 **[Mother's Day in London](/articles/mothers-day-london/)**: Mothering Sunday is 7 March 2027, three weeks before Easter
