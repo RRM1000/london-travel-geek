@@ -72,15 +72,23 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *119 Kensington Church Street, W8 7LN · Notting Hill Gate*
 
-**In December the front disappears under dozens of Christmas trees and tens of thousands of lights**, on the same façade that carries hanging baskets in summer. The 2026 lights went on at **6pm on 12 November**. Inside, the ceiling is hung with copper pots, tankards and wartime memorabilia.
+```venue-card
+What to see: A front covered in Christmas trees and lights
+What to order: Thai curries, £14 to £16
+Best time: Early in the day, in daylight
+Booking: nobookings | None over Christmas; first come, first served
+Button: Visit the pub's Christmas page | https://www.churchillarmskensington.co.uk/christmas
+```
+
+**Dozens of trees and tens of thousands of lights** go on the same façade that carries hanging baskets in summer. The 2026 lights went on at **6pm on 12 November**. Inside, the ceiling is hung with copper pots, tankards and wartime memorabilia.
 
 ![The bar inside the Churchill Arms, its front wrapped in a red "Merry Christmas" banner, under a ceiling hung with copper pots, Union flag bunting and fairy lights](../../assets/articles/christmas-pubs-london/churchill-arms-bar-christmas.jpg)
 
 *The bar at the Churchill Arms in November. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Inside_the_Churchill_Arms_2024-11-13.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.*
 
-**Order the Thai food.** The pub has run a Thai kitchen since 1989; pad Thai and the curries are £14, roast duck curry £16, and the restaurant adds 12.5% service.
+The pub has run a Thai kitchen since 1989; the £16 dish is the roast duck curry, pad Thai is £14, and the restaurant adds 12.5% service.
 
-**No bookings over Christmas.** The pub's [Christmas page](https://www.churchillarmskensington.co.uk/christmas) says bar tables are first come, first served and the restaurant is walk-in only. The crowd on the pavement is there all evening; for a photograph of the front without it, go in daylight early in the day. The [Kensington guide](/articles/kensington-area-guide/) and the [Notting Hill guide](/articles/notting-hill-area-guide/) cover the streets around it.
+The crowd on the pavement is there all evening, so photograph the front before then. The [Kensington guide](/articles/kensington-area-guide/) and the [Notting Hill guide](/articles/notting-hill-area-guide/) cover the streets around it.
 
 ![A red pillar box painted "Letters to Santa" outside the Churchill Arms, set among potted shrubs and pine garlands beside the pub's wooden door](../../assets/articles/christmas-pubs-london/churchill-arms-letters-to-santa.jpg)
 
@@ -90,61 +98,102 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *90 St Martin's Lane, WC2N 4AP · Leicester Square*
 
+```venue-card
+What to see: Etched mirrors and a horseshoe bar of 1899
+What to order: Festive Fayre, £26.45 or £31.45
+Christmas Day: Walk-in menu, no booking
+Booking: ahead | £5 deposit for the set menu
+Button: See the Christmas menus | https://www.greeneking.co.uk/pubs/greater-london/salisbury/christmas
+```
+
 ![The green and gold front of a pub with carved figures above the door and a Greene King sign.](../../assets/articles/christmas-pubs-london/the-salisbury-covent-garden.jpg)
 
 *The Salisbury, St Martin's Lane. Photo: [Matej Pintur](https://maps.google.com/maps/contrib/107998361844484663880) on Google Maps.*
 
-**A pub of 1899 with etched mirrors, a horseshoe-shaped bar and art nouveau lamps**, two minutes from Leicester Square station. Greene King, the pub's owner, turned on its Christmas lights on **14 November 2026**, and St Martin's Lane outside has its own string of street lights for December.
+**The room has art nouveau lamps**, and it is two minutes from Leicester Square station. Greene King, the pub's owner, turned on its Christmas lights on **14 November 2026**, and St Martin's Lane outside has its own string of street lights for December.
 
-**Order the Festive Fayre set menu**: two courses £26.45, three £31.45, with a £5 deposit. On Christmas Day it serves a walk-in menu, with no booking. Its [Christmas page](https://www.greeneking.co.uk/pubs/greater-london/salisbury/christmas) has the menus. Our [most beautiful pubs guide](/articles/most-beautiful-pubs-london/) has more on the interior.
+The Festive Fayre is two or three courses. Our [most beautiful pubs guide](/articles/most-beautiful-pubs-london/) has more on the interior.
 
 ### Mr Fogg's Tavern, Covent Garden
 
 *58 St Martin's Lane, WC2N 4EA · Leicester Square*
 
+```venue-card
+What to see: Wreaths, garlands and crowded walls
+What to drink: Festive punches and mulled wine
+Singalong: Mondays 7pm to 9pm, until 21 December
+Booking: ahead | Some tables kept for walk-ins
+Button: Book a table | https://www.sevenrooms.com/explore/mrfoggscollection/reservations/create/search?venues=mrfoggstavern
+```
+
 ![A brick-vaulted bar lit by chandeliers and hung with bunting, with a wooden bar at the back.](../../assets/articles/christmas-pubs-london/mr-fogg-s-tavern-covent-garden.jpg)
 
 *The cellar bar at Mr Fogg's Tavern, Covent Garden Market. Photo: [Mr Fogg's Market Tavern](https://maps.google.com/maps/contrib/117284058915987455917) on Google Maps.*
 
-**A Victorian-themed pub with walls and ceilings crowded with memorabilia**, which in December adds wreaths, garlands and baubles inside and pine boughs and lights round the door. The Christmas list runs to festive punches and mulled wine, and the pub holds a **cockney singalong at the piano** on Mondays from 7pm to 9pm until 21 December, then on Wednesdays from 8.30pm to 10.30pm from January.
+**A Victorian-themed pub with walls and ceilings crowded with memorabilia**, which in December adds baubles inside and pine boughs and lights round the door. The **cockney singalong at the piano** moves to Wednesdays from 8.30pm to 10.30pm from January.
 
-**It keeps some tables for walk-ins**; to be sure of one in December, [book on SevenRooms](https://www.sevenrooms.com/explore/mrfoggscollection/reservations/create/search?venues=mrfoggstavern). It is the last stop on our [Christmas walk from London Bridge](/articles/christmas-walk-london/), five minutes from the Salisbury.
+It is the last stop on our [Christmas walk from London Bridge](/articles/christmas-walk-london/), five minutes from the Salisbury.
 
 ### The George, Southwark
 
 *75–77 Borough High Street, SE1 1NH · London Bridge or Borough*
 
+```venue-card
+What to see: A tree in the galleried coaching-inn yard
+What to order: Festive Fayre, £26.45 or £31.45
+Christmas Day: £76.95 for three courses, children £37.95
+Booking: ahead | £10 deposit; the yard is walk-in only
+Button: See the Christmas menus | https://www.greeneking.co.uk/pubs/greater-london/george-southwark/christmas
+```
+
 ![A cobbled courtyard with barrel tables in front of a pub with white wooden galleries.](../../assets/articles/christmas-pubs-london/the-george-southwark.jpg)
 
 *The courtyard at The George, Borough High Street. Photo: [George](https://maps.google.com/maps/contrib/117128045194992764703) on Google Maps.*
 
-**London's last galleried coaching inn**, rebuilt after the Southwark fire of 1676 and owned by the National Trust. For Christmas a tree goes up in the cobbled yard under the galleries; Greene King launched its decorations on 14 November 2026 with choirs and snow machines.
+**London's last galleried coaching inn**, rebuilt after the Southwark fire of 1676 and owned by the National Trust. The yard is cobbled, and the tree stands under the galleries; Greene King launched its decorations on 14 November 2026 with choirs and snow machines.
 
-**Christmas Day is £76.95 for three courses**, £37.95 for children, with a £10 deposit each. The Festive Fayre menu is £26.45 or £31.45 for two or three courses. The yard is walk-in only; tables inside can be booked. Menus are on [the George's Christmas page](https://www.greeneking.co.uk/pubs/greater-london/george-southwark/christmas); the inn is stop 2 on our [Bankside and Borough walk](/articles/bankside-borough-walk/).
+The Festive Fayre is two or three courses, and the Christmas Day deposit is per person. Tables inside can be booked. The inn is stop 2 on our [Bankside and Borough walk](/articles/bankside-borough-walk/).
 
 ### The Horniman at Hays, London Bridge
 
 *Hay's Galleria, Tooley Street · London Bridge*
 
+```venue-card
+What to see: Baubles and lights, and marble counters
+Good for: Breakfast before the market
+Opening times: From 9am every day
+Booking: ahead
+Button: Book a table | https://www.nicholsonspubs.co.uk/restaurants/london/thehornimanathayslondonbridge/bookings
+```
+
 ![A long bar with beer taps and festive garlands under hanging lights.](../../assets/articles/christmas-pubs-london/the-horniman-at-hays-london-bridge.jpg)
 
 *The bar at The Horniman at Hays, Hay's Galleria. Photo: [Klaus Geikler](https://maps.google.com/maps/contrib/115782693383136062231) on Google Maps.*
 
-**A Nicholson's pub inside Hay's Galleria, hung with baubles, garlands and lights for December**, on the site of a tea dealer's warehouse, with a central staircase, marble counters and an antique wall clock. Winter by the River, the Christmas market at London Bridge City, sets up its stalls outside.
+**A Nicholson's pub inside Hay's Galleria**, on the site of a tea dealer's warehouse, with a central staircase and an antique wall clock. Garlands go up for December too. Winter by the River, the Christmas market at London Bridge City, sets up its stalls outside.
 
-**It opens at 9am every day**, two hours before the market, which makes it the breakfast stop on the [Christmas walk](/articles/christmas-walk-london/). It takes [bookings](https://www.nicholsonspubs.co.uk/restaurants/london/thehornimanathayslondonbridge/bookings).
+**It opens two hours before the market**, which makes it the breakfast stop on the [Christmas walk](/articles/christmas-walk-london/).
 
 ### The Oyster Shed, City of London
 
 *1 Angel Lane, EC4R 3AB, on Hanseatic Walk · Monument*
 
-**A Young's pub on the Thames between London Bridge and Cannon Street**, looking across to the Shard, with a dog-friendly garden. In November 2025 its door was framed by an arch of red and gold baubles.
+```venue-card
+What to see: The Thames, and the Shard across it
+What to order: Christmas Feast, £62 for three courses
+Christmas Day: £90 a head, 11am to 5pm
+Dogs: Welcome in the garden
+Booking: ahead | For Christmas Day
+Button: See the Christmas page | https://www.oystershed.co.uk/christmas
+```
+
+**A Young's pub between London Bridge and Cannon Street.** In November 2025 its door was framed by an arch of red and gold baubles.
 
 ![An archway of red and gold baubles and green foliage framing the glass entrance of the Oyster Shed on Hanseatic Walk](../../assets/articles/christmas-pubs-london/oyster-shed-bauble-archway.jpg)
 
 *The bauble arch over the Oyster Shed's door. Photo: [Acabashi](https://commons.wikimedia.org/wiki/File:The_Oyster_Shed_Hanseatic_Walk_festive_Christmas_archway_entrance_River_Thames_City_of_London_England.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-**Christmas Day is £90 a head, 11am to 5pm**; the three-course Christmas Feast is £62. On Christmas Eve and Boxing Day it also closes at 5pm. Details are on [its Christmas page](https://www.oystershed.co.uk/christmas).
+On Christmas Eve and Boxing Day it also closes at 5pm.
 
 ---
 
@@ -154,45 +203,77 @@ These are the pubs that dress the building itself: trees on the façade, garland
 
 *145 Fleet Street, EC4A 2BU · Blackfriars or City Thameslink*
 
+```venue-card
+What to see: Dark panelled rooms and an open fire
+What to order: Steak and kidney pudding, or a roast
+Payment: Cash preferred
+House rules: No music and no phones
+Booking: walk-in
+Button: Read our historic pubs guide | /articles/historic-pubs-dining-rooms-london/
+```
+
 ![A dark pub doorway with a round hanging sign reading Ye Olde Cheshire Cheese, rebuilt 1667.](../../assets/articles/christmas-pubs-london/ye-olde-cheshire-cheese-fleet-street.jpg)
 
 *Ye Olde Cheshire Cheese, Wine Office Court, Fleet Street. Photo: [hirosenami](https://maps.google.com/maps/contrib/117871501325599422678) on Google Maps.*
 
-**Rebuilt in 1667 after the Great Fire, with an open fire lit in winter.** It is a warren of dark panelled rooms and cellars down an alley off Fleet Street, with sawdust on some floors.
+**Rebuilt in 1667 after the Great Fire.** It is a warren of rooms and cellars down an alley off Fleet Street, with sawdust on some floors.
 
-**Order the chophouse food**: steak and kidney pudding, pies, a Sunday roast. It is a Samuel Smith's pub: cheap drink, **cash preferred, no music and no phones**. Walk-in; when the front bar is full there is usually a room free in the cellars. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
+The food is a chophouse's, pies included, and the roast is on Sundays. It is a Samuel Smith's pub, so the drink is cheap. When the front bar is full there is usually a room free in the cellars. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
 
 ### The Cadogan Arms, Chelsea
 
 *298 King's Road, SW3 5UG · Sloane Square, then a bus*
 
-**A King's Road pub on a site that has held an inn since the 1600s**, with wood panelling, chandeliers and velvet armchairs by the fireplace. A table for ten sits by that fire, and the festive menus run from 16 November.
+```venue-card
+What to see: Chandeliers, panelling and a fireplace
+Christmas Day: £205 or £225 a head, to share
+Walk-in drinks: Noon to 7pm on Christmas Day
+Booking: hard | Christmas Day is full; waitlist by email
+Button: See the festive page | https://thecadoganarms.london/festive/
+```
 
-**Christmas Day is the most expensive in this guide**: £205 or £225 a head, served family style to share, with turkey crown, confit turkey leg and striploin of beef and a glass of fizz on arrival. **Christmas Day was fully booked on 19 December**; to join the waitlist, email the address on [its festive page](https://thecadoganarms.london/festive/). The bar stays open for walk-in drinks from noon to 7pm that day. See the [Chelsea guide](/articles/chelsea-area-guide/) for the rest of the King's Road.
+**A King's Road pub on a site that has held an inn since the 1600s**, with velvet armchairs by the fire. A table for ten sits there too, and the festive menus run from 16 November.
+
+**Christmas Day is the most expensive in this guide**, with turkey crown, confit turkey leg and striploin of beef and a glass of fizz on arrival. **Christmas Day was fully booked on 19 December**; the address for the waitlist is on its festive page. See the [Chelsea guide](/articles/chelsea-area-guide/) for the rest of the King's Road.
 
 ### The Mayflower, Rotherhithe
 
 *117 Rotherhithe Street, SE16 4NF · Rotherhithe Overground*
 
+```venue-card
+What to see: Low beams, an open fire and the Thames
+Best evening: Sunday, by candlelight
+Walk-in only: The jetty over the river
+Booking: ahead | For the ground floor or upstairs restaurant
+Button: Visit the pub's site | https://www.mayflowerpub.co.uk/
+```
+
 ![The white and black timbered front of the pub with its Mayflower sign above a riverside terrace.](../../assets/articles/christmas-pubs-london/the-mayflower-rotherhithe.jpg)
 
 *The Mayflower, Rotherhithe Street. Photo: [David Simkins](https://maps.google.com/maps/contrib/101920568441465485158) on Google Maps.*
 
-**A riverside pub with an open fire, low beams and a candlelit upstairs restaurant**, beside the steps where the Pilgrims' ship sailed in 1620; the mooring point is visible at low tide. It holds candlelit evenings on Sundays.
-
-**It takes bookings for the ground floor and the upstairs restaurant; the jetty over the Thames is walk-in only.** Christmas menus are on [the pub's site](https://www.mayflowerpub.co.uk/).
+**The upstairs restaurant is candlelit too**, and the pub stands beside the steps where the Pilgrims' ship sailed in 1620; the mooring point is visible at low tide.
 
 ### The Gun, Docklands
 
 *27 Coldharbour, E14 9NS · Canary Wharf*
 
-**A Grade II-listed riverside pub with a fire, a terrace on the Thames and a back room hung with old muskets.** The view across the river is the O2.
+```venue-card
+What to see: A fire, old muskets and the O2 across the river
+What to order: Christmas menu, £67 for three courses
+Christmas Day: £150 a head
+Outside: A terrace on the Thames
+Booking: ahead | For Christmas Day
+Button: See the Christmas page | https://www.thegundocklands.com/christmas
+```
+
+**A Grade II-listed riverside pub**, with the muskets hung in the back room.
 
 ![The gun room at The Gun in Coldharbour, with muskets mounted along the walls, a chandelier, leather armchairs and a garland and fairy lights by the window](../../assets/articles/christmas-pubs-london/the-gun-gun-room.jpg)
 
 *The gun room at The Gun, Coldharbour. Photo: [Mikethet](https://commons.wikimedia.org/wiki/File:Gun_Room_at_The_Gun.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-**The Christmas menu is £67 for three courses**; Christmas Day is £150 a head with a glass of English sparkling wine and canapés. Menus are on [its Christmas page](https://www.thegundocklands.com/christmas). It is in the [Canary Wharf guide](/articles/canary-wharf-area-guide/).
+Christmas Day comes with a glass of English sparkling wine and canapés. The pub is in the [Canary Wharf guide](/articles/canary-wharf-area-guide/).
 
 ---
 
@@ -204,49 +285,79 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 
 *22 Hollymount, NW3 6SG · Hampstead*
 
+```venue-card
+What to see: Booths, panelling and two fires
+What to order: Christmas menu, £62 for three courses
+Christmas Day: £150 a head
+Booking: ahead | For a December weekend
+Button: See the Christmas page | https://www.hollybushhampstead.co.uk/christmas
+```
+
 ![A wooden bar with red-topped stools, beer taps and a chalkboard sign reading The Holly Bush.](../../assets/articles/christmas-pubs-london/the-holly-bush.jpg)
 
 *The bar at The Holly Bush, Holly Mount, Hampstead. Photo: [Boris Richter](https://maps.google.com/maps/contrib/104982863201458040917) on Google Maps.*
 
-**Up a cobbled lane off Heath Street, with dark wood panelling, booths and two wood and coal fires**, and the day's weather chalked on a blackboard. A Fuller's pub.
+**Up a cobbled lane off Heath Street, with wood and coal fires**, and the day's weather chalked on a blackboard. A Fuller's pub.
 
-**The Christmas menu is £62 for three courses** (beetroot-cured salmon, then turkey or venison); Christmas Day is **£150 a head**, starting with a glass of Laurent-Perrier and canapés. It takes table bookings online, and the menus are on [its Christmas page](https://www.hollybushhampstead.co.uk/christmas); book ahead for a December weekend.
+The Christmas menu starts with beetroot-cured salmon, then turkey or venison. Christmas Day opens with a glass of Laurent-Perrier and canapés. It takes table bookings online.
 
 ### The Spaniards Inn
 
 *Spaniards Road, NW3 7JJ · Hampstead, then a 25-minute walk or a bus*
 
+```venue-card
+What to see: Panelled rooms upstairs and a log fire
+What to order: The Sunday roast
+Opening times: From noon Mon, 10am Tue to Sat, 11.30am Sun
+Booking: ahead | For Sundays
+Button: Visit the pub's site | https://www.thespaniardshampstead.co.uk/
+```
+
 ![A whitewashed pub with black shutters and an inn sign under a blue sky.](../../assets/articles/christmas-pubs-london/the-spaniards-inn.jpg)
 
 *The Spaniards Inn, Spaniards Road, Hampstead. Photo: [MANUEL COLLADO COLLADO](https://maps.google.com/maps/contrib/115507816675281499583) on Google Maps.*
 
-**A brick and weatherboarded inn on the northern edge of the Heath that claims 1585**, with the old toll house opposite still narrowing the road to one lane. Wood-panelled rooms upstairs and a log fire.
+**A brick and weatherboarded inn on the northern edge of the Heath that claims 1585**, with the old toll house opposite still narrowing the road to one lane.
 
-**Order the Sunday roast, and book for it.** It is open every day: from noon on Monday, 10am Tuesday to Saturday and 11.30am on Sunday. The [Spaniards' own site](https://www.thespaniardshampstead.co.uk/) has its Christmas menus.
+Its Christmas menus are on its own site.
 
 ### The Flask
 
 *77 Highgate West Hill, N6 6BU · Highgate or Archway*
 
-**A 17th-century Highgate pub with its fireplaces and candles lit in the colder months**, at the top of Highgate West Hill.
+```venue-card
+What to see: Fireplaces and candles
+What to order: Christmas menu, £45.95 or £49.95
+What to drink: A Christmas G&T, £7.50
+Christmas Day: £120 a head
+Booking: ahead | An enquiry, confirmed by the pub
+Button: See the Christmas page | https://www.theflaskhighgate.com/christmas
+```
+
+**A 17th-century pub at the top of Highgate West Hill**, which lights the fires and candles in the colder months.
 
 ![The Flask in Highgate at night, with green garlands and lights along the canopy over the door, a wreath on the window and tables in the forecourt](../../assets/articles/christmas-pubs-london/the-flask-highgate-evening.jpg)
 
 *The Flask on a December evening. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:The_Flask,_Highgate_2023-12-14.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.*
 
-**The Christmas menu is £45.95 for two courses or £49.95 for three**, with a Christmas G&T for £7.50; Christmas Day is **£120** with a glass of English sparkling wine. A table request goes in as an enquiry and is confirmed by the pub, not instantly. See [its Christmas page](https://www.theflaskhighgate.com/christmas).
+The Christmas menu is two or three courses, and Christmas Day includes a glass of English sparkling wine. A table request is not confirmed instantly.
 
 ### The Wrestlers
 
 *98 North Road, N6 4AA · Highgate, a 10-minute walk*
 
-**On this site since 1547, by its own account, with its original fireplace, stained glass and wooden furniture**, and run by the same owners since 1997. It is two minutes from Highgate village and a few minutes' walk from the Flask.
+```venue-card
+What to see: The original fireplace and stained glass
+What to order: The Sunday roast, or a burger
+Booking: ahead | By enquiry form for festive meals
+Button: Send an enquiry | https://thewrestlershighgate.com/book-a-table/
+```
+
+**On this site since 1547, by its own account**, with original wooden furniture, and run by the same owners since 1997. It is two minutes from Highgate village and a few minutes' walk from the Flask.
 
 ![The Wrestlers in Highgate at night, a white-rendered gabled pub with bay windows, festoon lights strung along the front and picnic benches outside](../../assets/articles/christmas-pubs-london/the-wrestlers-highgate-night.jpg)
 
 *The Wrestlers on North Road. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:The_Wrestlers,_Highgate_2023-12-14.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.*
-
-**Order the Sunday roast** or a burger. Festive bookings go through the [enquiry form on its site](https://thewrestlershighgate.com/book-a-table/).
 
 ---
 
@@ -256,33 +367,60 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 
 *Riverside, off Water Lane, TW9 1TH · Richmond*
 
+```venue-card
+What to see: A coal fire by the river at high tide
+What to drink: Mulled red wine, £9
+What to order: Festive Feast, £42 for three courses
+Christmas Day: £95 a head, 11am to 6pm
+Booking: ahead | For the Christmas menus
+Button: See the Christmas page | https://www.thewhitecrossrichmond.com/christmas
+```
+
 ![A yellow-brick pub with a White Cross sign above a riverside terrace where people sit.](../../assets/articles/christmas-pubs-london/the-white-cross.jpg)
 
 *The White Cross, Water Lane, Richmond. Photo: [Melissa McCann](https://maps.google.com/maps/contrib/110872562374409969117) on Google Maps.*
 
-**A Young's pub on the Richmond riverside, rebuilt in 1780, with a coal fire**, where the Thames comes over the road at the highest tides; there are tide tables on the wall and wellingtons by the door.
+**A Young's pub on the Richmond riverside, rebuilt in 1780**, where the Thames comes over the road at the highest tides; there are tide tables on the wall and wellingtons by the door.
 
-**Mulled red wine is £9.** The Festive Feast is three courses for £42; Christmas Day is **£95 a head**, with a main of turkey, gammon and duck breast, and the pub is open 11am to 6pm that day. Menus are on [its Christmas page](https://www.thewhitecrossrichmond.com/christmas); check the tide table before you plan to leave.
+Christmas Day has a main of turkey, gammon and duck breast. Check the tide table before you plan to leave.
 
 ### The Lass O' Richmond Hill
 
 *8 Queens Road, TW10 6JJ · Richmond, then a 20-minute walk uphill*
 
-**A Young's pub at the top of Richmond Hill with roaring fires**, a few minutes from the gates of Richmond Park, so it is the warm-up after a walk to see the deer.
+```venue-card
+What to see: Roaring fires
+What to drink: Mulled red wine, £10
+What to order: Festive menu, £50 for three courses
+Christmas Day: £100 a head
+Good for: Warming up after Richmond Park
+Booking: ahead | For the Christmas menus
+Button: See the Christmas page | https://www.lassorichmondhill.co.uk/christmas
+```
 
-**Mulled red wine is £10.** The festive menu is three courses for £50, and Christmas Day is **£100 a head**. Menus are on [its Christmas page](https://www.lassorichmondhill.co.uk/christmas). Our [Richmond guide](/articles/richmond-area-guide/) and [Richmond Park deer guide](/articles/richmond-park-deer/) cover the walk.
+**A Young's pub at the top of Richmond Hill**, a few minutes from the gates of Richmond Park and its deer.
+
+Our [Richmond guide](/articles/richmond-area-guide/) and [Richmond Park deer guide](/articles/richmond-park-deer/) cover the walk.
 
 ### The London Apprentice, Isleworth
 
 *62 Church Street, TW7 6BG · Isleworth, or a walk through Syon Park*
 
-**Built by the Isleworth Brewery in 1731, on a bend of the Thames**, a Grade II-listed Georgian pub with a Riverview Room looking onto the water.
+```venue-card
+What to see: The Thames from the Riverview Room
+Christmas Day: £81.95 for three courses, children £38.95
+Good for: After a walk through Syon Park
+Booking: ahead | £10 deposit each
+Button: See the Christmas Day menu | https://www.greeneking.co.uk/pubs/middlesex/london-apprentice/christmas/christmas-day
+```
+
+**Built by the Isleworth Brewery in 1731, on a bend of the river**, and Grade II-listed.
 
 ![A decorated Christmas tree with red baubles and a standing Father Christmas figure beside a brick fireplace in the London Apprentice, with fairy lights and a framed bell-ringing board above](../../assets/articles/christmas-pubs-london/london-apprentice-christmas-tree-fireplace.jpg)
 
 *Christmas by the fireplace at the London Apprentice. Photo: [Jim Linwood](https://commons.wikimedia.org/wiki/File:Christmas_In_The_London_Apprentice_Pub_In_Isleworth_-_London.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.*
 
-**Christmas Day is £81.95 for three courses**, £38.95 for children, with a £10 deposit each. Turkey comes with pigs in blankets, a Yorkshire pudding and cauliflower cheese. The menu is on [its Christmas Day page](https://www.greeneking.co.uk/pubs/middlesex/london-apprentice/christmas/christmas-day). It is a short walk from Syon Park, which faces [Kew Gardens](/articles/kew-gardens-guide/) across the Thames.
+The turkey comes with pigs in blankets, a Yorkshire pudding and cauliflower cheese. The pub is a short walk from Syon Park, which faces [Kew Gardens](/articles/kew-gardens-guide/) across the Thames.
 
 ---
 
@@ -292,13 +430,21 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 
 *Park Row, SE10 9NW · Cutty Sark DLR*
 
-**Opened in 1837 on the river beside the Old Royal Naval College**, closed in 1915 and reopened in 1965, when craftsmen from Pinewood Studios fitted out its rooms. The walls are hung with naval paintings and artefacts, and the windows look straight onto the Thames.
+```venue-card
+What to see: Naval paintings, and the Thames at the windows
+What to order: Festive menu, £42 or £50, Monday to Saturday
+Christmas Day: £125 a head
+Booking: ahead | For Christmas Day
+Button: See the Christmas page | https://www.trafalgartavern.co.uk/christmas-festive-dining-in-greenwich/
+```
+
+**Opened in 1837 on the river beside the Old Royal Naval College**, closed in 1915 and reopened in 1965, when craftsmen from Pinewood Studios fitted out its rooms.
 
 ![The Trafalgar Tavern seen from the Thames, a pale pink building with balconies and "Trafalgar Tavern" in gold letters, signal flags strung beside it and bare trees behind](../../assets/articles/christmas-pubs-london/trafalgar-tavern-from-the-river.jpg)
 
 *The Trafalgar Tavern from the Thames. Photo: [The wub](https://commons.wikimedia.org/wiki/File:Trafalgar_Tavern,_Greenwich_2026-01-24.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
 
-**The festive menu is £42 for two courses or £50 for three, Monday to Saturday only**; the Nile restaurant's festive menu is not served on Sundays. Christmas Day is **£125 a head**, with free-range turkey or 30-day rib of beef. Menus are on [its Christmas page](https://www.trafalgartavern.co.uk/christmas-festive-dining-in-greenwich/). Greenwich Market, dressed for December, is five minutes inland; the [Greenwich guide](/articles/greenwich-area-guide/) has the rest.
+The festive menu is two or three courses, in the Nile restaurant. Christmas Day has free-range turkey or 30-day rib of beef. Greenwich Market, dressed for December, is five minutes inland; the [Greenwich guide](/articles/greenwich-area-guide/) has the rest.
 
 ---
 
@@ -308,9 +454,18 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 
 *4 Rangers Road, E4 7QH · Chingford*
 
-**Opened in 1880 as the Forest Hotel and renamed after a visit from Queen Victoria**, it stands on the edge of Epping Forest, a few minutes from Queen Elizabeth's 16th-century Hunting Lodge. Heartwood Inns reopened it in December 2024 with a library, a forest room looking over the trees, and bedrooms.
+```venue-card
+What to see: Epping Forest from the forest room
+What to order: Party menu, £34 or £43.50
+Christmas Day: £115 for five courses, 12pm to 8.30pm
+Party menu dates: 26 November to 24 December
+Booking: ahead | £75 deposit a head for Christmas Day
+Button: See the Christmas page | https://royalforesteppingforest.com/christmas/
+```
 
-**The Christmas party menu runs from 26 November to 24 December**: £34 for two courses, £43.50 for three. Christmas Day is five courses for **£115**, with a Buck's Fizz, served 12pm to 8.30pm; it takes a **£75 deposit a head**, and pre-orders were due by 1 December. Menus are on [its Christmas page](https://royalforesteppingforest.com/christmas/). Chingford station is about a 15-minute walk.
+**Opened in 1880 as the Forest Hotel and renamed after a visit from Queen Victoria**, it stands on the edge of Epping Forest, a few minutes from Queen Elizabeth's 16th-century Hunting Lodge. Heartwood Inns reopened it in December 2024 with a library and bedrooms.
+
+The party menu is two or three courses. Christmas Day comes with a Buck's Fizz, and pre-orders were due by 1 December. Chingford station is about a 15-minute walk.
 
 ---
 
@@ -338,4 +493,3 @@ Four old pubs with fires, two in Hampstead and two in Highgate, on either side o
 - ⛸️ **[Ice skating](/articles/ice-skating-london/)**: every outdoor Christmas rink, with dates and prices
 - 🎆 **[New Year's Eve](/articles/new-years-eve-london/)**: fireworks tickets, the parade and getting home
 - 🗓️ **[December in London](/articles/things-to-do-in-london-in-december/)**: carols, pantos and the Christmas Day shutdown
-
