@@ -161,7 +161,7 @@ Time Out's review on AIM's site says the rooms use automation rather than padloc
 
 ### Escape London, four venues
 
-*From £28 a head on weekdays · Shepherd's Bush, Hammersmith, Limehouse and Holloway Road · 19 rooms*
+*From £28 a head on weekdays · Shepherd's Bush, Hammersmith, Whitechapel and Islington · 19 rooms*
 
 ```venue-card
 What it is: 19 rooms, each rated for difficulty and fear
@@ -174,7 +174,7 @@ Booking: ahead | The exact price shows before you pay
 Button: Visit the booking page | https://www.escape-london.co.uk/book-now
 ```
 
-Shepherd's Bush is at 117 Uxbridge Road, W12 8NL, Hammersmith at 134 King Street, W6 0QU, the east London venue at 412 Commercial Road, E1 0LB, and Islington at 89 Holloway Road, N7 8LT. The ratings are out of five.
+Shepherd's Bush is at 117 Uxbridge Road, W12 8NL, Hammersmith at 134 King Street, W6 0QU, Whitechapel at 412 Commercial Road, E1 0LB, near Limehouse DLR and Shadwell, and Islington at 89 Holloway Road, N7 8LT. The ratings are out of five.
 
 **Which room.** In **Whitechapel**, **Pirates' Fortune** (4/5, low fear, ages 9 and over) is the one the operator tags for beginners and families, **Witchcraft and Wizardry** is the venue's hardest room at 5/5, and **Project A** is high-fear and 14+. **Islington** is mostly low-fear and calls itself a good choice for families, date nights and first-timers, and its Great Christmas Lock-Up, a 45-minute room for ages 7 and over, runs from 13 November to 31 January. **Hammersmith** has **Things Are Strange** (5/5, high fear, 14+, up to eight players) and both of its rooms are wheelchair accessible. **Shepherd's Bush** is in a basement with stairs and has The Da Vinci Room at 5/5.
 

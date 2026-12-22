@@ -141,7 +141,7 @@ Markets and food halls suit groups: one roof, many kitchens.
 
 📍 **[The Best Market Stalls in London](/articles/best-market-stalls-london/)** names the individual traders worth queuing for at Borough, Maltby Street, Camden, Spitalfields and Seven Dials, and **which days each stall trades**.
 
-📍 **[London's Best Markets](/articles/best-london-markets/)** is the wider guide, arranged by what each sells and **which day it runs**. Columbia Road is a Sunday. Broadway Market is a Saturday.
+📍 **[London's Best Markets](/articles/best-london-markets/)** is the wider guide, arranged by what each sells and **which day it runs**. Columbia Road is a Sunday. Broadway Market is a Saturday, with a smaller market on Sunday.
 
 It covers:
 

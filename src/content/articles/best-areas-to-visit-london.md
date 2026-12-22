@@ -25,7 +25,7 @@ faq:
   - q: "What are the nicest parts of London?"
     a: "For gardens and parkland, Kensington, Hampstead and Richmond. For Georgian streets and garden squares, Bloomsbury, Marylebone and Mayfair. For a river view with a village feel, Greenwich."
   - q: "Which London neighbourhoods are best for food and markets?"
-    a: "Borough Market on the South Bank (closed Mondays), Maltby Street Market in Bermondsey (weekends), Columbia Road Flower Market and Old Spitalfields in Shoreditch (Sunday is the day), Broadway Market in Hackney (Saturday) and Camden Market (daily). Soho has Chinatown."
+    a: "Borough Market on the South Bank (closed Mondays), Maltby Street Market in Bermondsey (weekends), Columbia Road Flower Market and Old Spitalfields in Shoreditch (Sunday is the day), Broadway Market in Hackney (Saturday, and smaller on Sunday) and Camden Market (daily). Soho has Chinatown."
   - q: "Where should I go in London to get away from the crowds?"
     a: "Bloomsbury's garden squares, Marylebone's high street, Wapping's riverside lanes and Holland Park in Kensington, on a weekday. The City of London is close to empty on a Sunday morning."
   - q: "How many neighbourhoods can I see in a day?"
@@ -366,7 +366,7 @@ More in [London with children](/articles/london-with-children/).
 - [South Bank](#south-bank): Borough Market, closed Mondays.
 - [Bermondsey](#bermondsey): Maltby Street Market at weekends.
 - [Shoreditch](#shoreditch): Columbia Road on Sundays, Old Spitalfields daily.
-- [Hackney](#hackney): Broadway Market on Saturdays.
+- [Hackney](#hackney): Broadway Market on Saturdays, and a smaller one on Sundays.
 - [Camden](#camden): market and street food daily.
 - [Notting Hill](#notting-hill): Portobello Road on Saturdays.
 - [Soho](#soho): Chinatown and Berwick Street.
