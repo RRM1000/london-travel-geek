@@ -87,33 +87,60 @@ Each hotel was priced on its cheapest double or twin for two adults, for one nig
 
 ### The Z Hotel Shoreditch
 
-*Typical night £150 · £95 to £201 on our five nights · Shoreditch · 1 min from Old Street · Cited by 8 sources · [Hotels.com](hotel:z-hotel-shoreditch)*
+*Typical night £150 · £95 to £201 on our five nights · Shoreditch · 1 min from Old Street · Cited by 8 sources*
+
+```venue-card
+Typical night: £150
+Range: £95 to £201 on our five nights
+Where: 136-144 City Road, EC1V 2RL · 1 min from Old Street
+Family rooms: Sleep four, on two beds stacked as bunks
+Good to know: The cheapest doubles have no window
+```
+
+**Rooms and prices:** [Hotels.com](hotel:z-hotel-shoreditch)
 
 ![A room at The Z Hotel Shoreditch with a double bed and a wooden staircase up to a second bed above it](../../assets/articles/best-budget-hotels-london/the-z-hotel-shoreditch-family-room.jpg)
 
 *A family room at The Z Hotel Shoreditch.*
 
-**136-144 City Road, EC1V 2RL.** On all five nights we priced, the cheapest double here was one with **no window**. The Hotel Guru puts it on its budget list from £125.
+On all five nights we priced, the cheapest double here was one with **no window**. The Hotel Guru puts it on its budget list from £125.
 
-It's a minute's walk from Old Street station. Joining Z's free membership and booking direct takes 10% off. Family rooms sleep four, on two beds stacked as bunks with separate stairs to the top one.
+Joining Z's free membership and booking direct takes 10% off. In the family rooms, separate stairs lead to the top bunk.
 
 ### hub by Premier Inn London Shoreditch
 
 *Typical night £131 · £63 to £179 on our five nights · Shoreditch · 4 min from Shoreditch High Street · Cited by 4 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-shoreditch.html)*
 
-**Quaker Street, E1 6SN.** The cheapest night in central London was here: **£63 on a Sunday in October**. A Wednesday in February was £90, and the two Saturdays in October and December were £167 and £179. A traveller on r/uktravel says it "can be vastly cheaper and especially on Sunday and Monday nights".
+```venue-card
+Typical night: £131
+Range: £63 to £179 on our five nights
+Where: Quaker Street, E1 6SN · 4 min from Shoreditch High Street
+Rooms: Standard 11 square metres, Bigger 14
+Good for: Sunday and Monday nights
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-shoreditch.html
+```
 
-hub is Premier Inn's small-room brand. A Standard room is 11 square metres with a double bed, storage underneath it and a touchscreen for the lights and heating. A Bigger room is 14 square metres with a king-size bed. It's four minutes from Shoreditch High Street on the Overground. Our [Shoreditch stay guide](/articles/where-to-stay-shoreditch/) compares it with the design hotels a few streets away.
+The cheapest night in central London was here: **£63 on a Sunday in October**. A Wednesday in February was £90, and the two Saturdays in October and December were £167 and £179. A traveller on r/uktravel says it "can be vastly cheaper and especially on Sunday and Monday nights".
+
+hub is Premier Inn's small-room brand. A Standard room comes with a double bed, storage underneath it and a touchscreen for the lights and heating. A Bigger room has a king-size bed. Shoreditch High Street is on the Overground. Our [Shoreditch stay guide](/articles/where-to-stay-shoreditch/) compares it with the design hotels a few streets away.
 
 ### hub by Premier Inn London King's Cross
 
 *Typical night £137 · £92 to £196 on our five nights · King's Cross · 6 min from King's Cross St Pancras · Cited by 4 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-kings-cross.html)*
 
+```venue-card
+Typical night: £137
+Range: £92 to £196 on our five nights
+Where: 50 Wharfdale Road, N1 9FA · 6 min from King's Cross St Pancras
+Good for: The Eurostar, and six Underground lines
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-kings-cross.html
+```
+
 ![Touchscreen check-in kiosks in the lobby of hub by Premier Inn London King's Cross, with the bar behind them](../../assets/articles/best-budget-hotels-london/hub-kings-cross-check-in.jpg)
 
 *The lobby at hub by Premier Inn London King's Cross.*
 
-**50 Wharfdale Road, N1 9FA.** Six minutes from King's Cross St Pancras, for the Eurostar, six Underground lines and the Regent's Canal, with the same rooms as the Shoreditch hub. The Sunday we priced was £92 and the February Wednesday £114.
+King's Cross St Pancras is the station for the Eurostar, six Underground lines and the Regent's Canal. The rooms are the same as at the Shoreditch hub. The Sunday we priced was £92 and the February Wednesday £114.
 
 A Mumsnet poster found it "v nice", and on r/TravelHacks it is "reasonably modern, clean, and comfortable". Candace Abroad lists it among London hotels under £150.
 
@@ -148,67 +175,130 @@ These are the areas with a hotel at £150 or less, fastest first.
 
 *Typical night £125.50 · £84 to £168 on four of our five nights · Whitechapel · 6 min from Whitechapel · Cited by 3 sources · [all.accor.com](https://all.accor.com/hotel/8033/index.en.shtml)*
 
+```venue-card
+Typical night: £125.50
+Range: £84 to £168 on four of our five nights
+Where: 100 Whitechapel Road, E1 1JG · 6 min from Whitechapel
+Good to know: Rooms sleep three at most
+Button: Visit the website | https://all.accor.com/hotel/8033/index.en.shtml
+```
+
 ![A room at ibis budget London Whitechapel with a double bed, a single bed beside it and a shelf with a kettle](../../assets/articles/best-budget-hotels-london/ibis-budget-whitechapel-room.jpg)
 
 *A room at ibis budget London Whitechapel.*
 
-**100 Whitechapel Road, E1 1JG.** Mumsnet's pick for east London, with one warning: the rooms only sleep three. Visit London lists it for "the low-cost and great location".
+Mumsnet's pick for east London, with one warning: the rooms only sleep three. Visit London lists it for "the low-cost and great location".
 
-The October Sunday was £84 and the April Saturday £107; the December and October Saturdays were £144 and £168. From Whitechapel station, six minutes' walk, the Elizabeth line reaches Liverpool Street in 3 minutes.
+The October Sunday was £84 and the April Saturday £107; the December and October Saturdays were £144 and £168. From Whitechapel station, the Elizabeth line reaches Liverpool Street in 3 minutes.
 
 #### New Road Hotel
 
-*Typical night £143 · £97 to £215 on our five nights · Whitechapel · 5 min from Whitechapel · Cited by 4 sources · [Hotels.com](hotelscom:659396032)*
+*Typical night £143 · £97 to £215 on our five nights · Whitechapel · 5 min from Whitechapel · Cited by 4 sources*
+
+```venue-card
+Typical night: £143
+Range: £97 to £215 on our five nights
+Where: 103-107 New Road, E1 1HJ · 5 min from Whitechapel
+Rooms: 79, all with daylight and air conditioning
+Good to know: No kettle, but free drinks machines on every floor
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:659396032)
 
 ![A double room at New Road Hotel with green curtains, a herringbone wooden floor and a tall window](../../assets/articles/best-budget-hotels-london/new-road-hotel-double.jpg)
 
 *A double at New Road Hotel.*
 
-**103-107 New Road, E1 1HJ.** A 79-room hotel in a former textile factory. Every room gets daylight and has a rainfall shower and air conditioning. There's no kettle: tea, coffee and hot chocolate are free from machines on every floor.
+A hotel in a former textile factory. Every room has a rainfall shower. The machines give tea, coffee and hot chocolate.
 
-The cheapest room is the Pocket Double: £97 on the February Wednesday and £109 on the October Sunday. On the October Saturday the cheapest double left was a Warehouse Double, at £215. Whitechapel station is five minutes' walk.
+The cheapest room is the Pocket Double: £97 on the February Wednesday and £109 on the October Sunday. On the October Saturday the cheapest double left was a Warehouse Double, at £215.
 
 #### Premier Inn London Stratford
 
 *Typical night £134 · £71 to £203 on our five nights · Stratford · 6 min from Stratford · Cited by 2 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-stratford.html)*
 
-**9 International Square, Westfield Stratford City, E20 1EE.** Inside the Westfield Stratford City development, "handy for Westfield" according to a Mumsnet poster.
+```venue-card
+Typical night: £134
+Range: £71 to £203 on our five nights
+Where: 9 International Square, E20 1EE · 6 min from Stratford
+Good for: Westfield Stratford City
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-stratford.html
+```
 
-The October Sunday was £71 and the February Wednesday £106; the October and December Saturdays were £186 and £203. Stratford International is three minutes' walk, but the Elizabeth line leaves from Stratford station, six minutes away, and reaches Liverpool Street in 7.
+Inside the Westfield Stratford City development, "handy for Westfield" according to a Mumsnet poster.
+
+The October Sunday was £71 and the February Wednesday £106; the October and December Saturdays were £186 and £203. Stratford International is three minutes' walk, but the Elizabeth line leaves from Stratford station and reaches Liverpool Street in 7.
 
 #### Moxy London Stratford
 
-*Typical night £143 · £99 to £199 on our five nights · Stratford · 3 min from Stratford · Cited by 4 sources · [Hotels.com](hotelscom:626428768)*
+*Typical night £143 · £99 to £199 on our five nights · Stratford · 3 min from Stratford · Cited by 4 sources*
 
-**86 Great Eastern Road, E15 1GR.** Marriott's Moxy brand, three minutes from Stratford station. Visit London calls it "boutique on a budget". A Reddit traveller found it "far away from everything", though the Elizabeth line reaches Tottenham Court Road in 13 minutes.
+```venue-card
+Typical night: £143
+Range: £99 to £199 on our five nights
+Where: 86 Great Eastern Road, E15 1GR · 3 min from Stratford
+Good to know: 13 minutes to Tottenham Court Road by train
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:626428768)
+
+A hotel from Marriott's Moxy brand. Visit London calls it "boutique on a budget". A Reddit traveller found it "far away from everything", though the Elizabeth line reaches Tottenham Court Road in 13 minutes.
 
 The cheapest room on all five nights was a double with one queen bed: £99 on the October Sunday and £124 on the February Wednesday, then £143 to £199 on the Saturdays.
 
 #### ibis London Canning Town
 
-*Typical night £106 · £84 to £168 on our five nights · Canning Town · next to Canning Town · Cited by 2 sources · [Hotels.com](hotelscom:631170048)*
+*Typical night £106 · £84 to £168 on our five nights · Canning Town · next to Canning Town · Cited by 2 sources*
 
-**8 Silvertown Way, E16 1ED.** Next to Canning Town station, where the Jubilee line reaches London Bridge in 11 minutes and Westminster in 17, and runs all night at weekends. The Budget Savvy Travelers call it "both affordable and convenient".
+```venue-card
+Typical night: £106
+Range: £84 to £168 on our five nights
+Where: 8 Silvertown Way, E16 1ED · next to Canning Town
+Good for: The Jubilee line, which runs all night at weekends
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:631170048)
+
+The Jubilee line reaches London Bridge in 11 minutes and Westminster in 17. The Budget Savvy Travelers call it "both affordable and convenient".
 
 The February Wednesday was £84, and the April Saturday and October Sunday £100 and £106. The October and December Saturdays were £153 and £168.
 
 #### ibis London ExCeL Docklands
 
-*Typical night £101 · £76 to £185 on our five nights · Royal Docks · 6 min from Custom House · Cited by 2 sources · [Hotels.com](hotelscom:215235)*
+*Typical night £101 · £76 to £185 on our five nights · Royal Docks · 6 min from Custom House · Cited by 2 sources*
 
-**9 Western Gateway, E16 1AB.** Beside the ExCeL exhibition centre, six minutes' walk from Custom House, where the Elizabeth line reaches Liverpool Street in 11 minutes. A Mumsnet poster calls it "excellent - cheaper than a PI", meaning Premier Inn.
+```venue-card
+Typical night: £101
+Range: £76 to £185 on our five nights
+Where: 9 Western Gateway, Royal Docks, E16 1AB · 6 min from Custom House
+Good for: The ExCeL exhibition centre, next door
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:215235)
+
+Beside the ExCeL exhibition centre. From Custom House, the Elizabeth line reaches Liverpool Street in 11 minutes. A Mumsnet poster calls it "excellent - cheaper than a PI", meaning Premier Inn.
 
 The October Sunday was £76, and the April Saturday and February Wednesday £97 and £101. The October and December Saturdays were £185 and £156.
 
 #### Good Hotel London
 
-*Typical night £150 · £75 to £153 on our five nights · Royal Victoria Dock · 9 min from Custom House · Cited by 5 sources · [Hotels.com](hotelscom:522619328)*
+*Typical night £150 · £75 to £153 on our five nights · Royal Victoria Dock · 9 min from Custom House · Cited by 5 sources*
+
+```venue-card
+Typical night: £150
+Range: £75 to £153 on our five nights
+Where: Western Gateway, E16 1FA · 9 min from Custom House
+Rooms: Compact, with walk-in rain showers
+Good for: A roof bar on a floating hotel
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:522619328)
 
 ![Good Hotel London, moored at Royal Victoria Dock, with GOOD HOTEL in large letters on the roof and a gangway to the entrance](../../assets/articles/best-budget-hotels-london/good-hotel-london.jpg)
 
 *Good Hotel London, moored at Royal Victoria Dock.*
 
-**Western Gateway, E16 1FA.** A floating hotel, moored at Royal Victoria Dock, and **Time Out's number one** budget hotel in London. Its prices barely moved: £150 to £153 on three of the five nights, and **£75 on the October Sunday**. The rooms have walk-in rain showers, and there's a bar on the roof.
+A floating hotel, moored at Royal Victoria Dock, and **Time Out's number one** budget hotel in London. Its prices barely moved: £150 to £153 on three of the five nights, and **£75 on the October Sunday**. There's a bar on the roof.
 
 ![The roof terrace bar at Good Hotel London at sunset, with the O2 and the Canary Wharf towers across the water](../../assets/articles/best-budget-hotels-london/good-hotel-london-roof-terrace.jpg)
 
@@ -218,13 +308,23 @@ Lonely Planet warns that the rooms are compact.
 
 #### Kip Hotel
 
-*Typical night £81 · £72 to £163 on three of our five nights · Hackney · 5 min from Hackney Downs · Cited by 2 sources · [Hotels.com](hotelscom:581101)*
+*Typical night £81 · £72 to £163 on three of our five nights · Hackney · 5 min from Hackney Downs · Cited by 2 sources*
+
+```venue-card
+Typical night: £81
+Range: £72 to £163 on three of our five nights
+Where: 2 Aspland Grove, E8 1JW · 5 min from Hackney Downs
+Rooms: Solo cabins up to family rooms and a penthouse
+Good to know: The cheapest singles have no window
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:581101)
 
 ![A double room at Kip Hotel with a black wall, white bedding and open shelving holding a TV and a Kip sweatshirt](../../assets/articles/best-budget-hotels-london/kip-hotel-double.jpg)
 
 *A double at Kip Hotel.*
 
-**2 Aspland Grove, E8 1JW.** A hotel next to Hackney Central station that sells its rooms by size, from solo cabins and a "snug double for two" up to large doubles, family rooms and a penthouse. The cheapest rooms are singles with no window and a shared bathroom; the prices here are for a double.
+A hotel next to Hackney Central station that sells its rooms by size, from solo cabins and a "snug double for two" up to large doubles, family rooms and a penthouse. The cheapest rooms are singles with no window and a shared bathroom; the prices here are for a double.
 
 The October Sunday was £72 and the February Wednesday £81, but the December Saturday was £163. For the centre, walk five minutes to Hackney Downs, where the Overground reaches Liverpool Street in 12 minutes.
 
@@ -232,77 +332,141 @@ The October Sunday was £72 and the February Wednesday £81, but the December Sa
 
 *Typical night £81.99 · £34.99 to £111.99 on our five nights · East India · 7 min from East India · Cited by 3 sources · [travelodge.co.uk](https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel)*
 
+```venue-card
+Typical night: £81.99
+Range: £34.99 to £111.99 on our five nights
+Where: 1 Oregano Drive, E14 2AE · 7 min from East India
+Good to know: 13 minutes to Bank, but only six trains an hour
+Button: Visit the website | https://www.travelodge.co.uk/hotels/697/London-Docklands-Central-hotel
+```
+
 ![Travelodge London Docklands Central, a tall new-build tower clad in orange panels beside a main road](../../assets/articles/best-budget-hotels-london/travelodge-london-docklands.jpg)
 
 *The Travelodge tower at East India.*
 
-**1 Oregano Drive, E14 2AE.** A new-build Travelodge at East India, which Travelodge calls London Docklands Central, with the cheapest night in this guide: **£34.99 on the October Sunday**. The February Wednesday was £42.99, and the three Saturdays £81.99 to £111.99.
+A new-build Travelodge at East India, which Travelodge calls London Docklands Central, with the cheapest night in this guide: **£34.99 on the October Sunday**. The February Wednesday was £42.99, and the three Saturdays £81.99 to £111.99.
 
-A Mumsnet poster found it "clean and spacious". The DLR from East India reaches Bank in 13 minutes, but only six trains an hour. Canary Wharf is a short DLR ride west, and our [Canary Wharf stay guide](/articles/where-to-stay-canary-wharf/) has the hotels there.
+A Mumsnet poster found it "clean and spacious". East India is on the DLR. Canary Wharf is a short DLR ride west, and our [Canary Wharf stay guide](/articles/where-to-stay-canary-wharf/) has the hotels there.
 
 #### Premier Inn London Greenwich
 
 *Typical night £142 · £66 to £166 on our five nights · Greenwich · 4 min from Deptford Bridge · Cited by 4 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-greenwich.html)*
 
-**43-81 Greenwich High Road, SE10 8JL.** Three family travel blogs list it. The October Sunday was £66 and the February Wednesday £86; the three Saturdays were £142 to £166.
+```venue-card
+Typical night: £142
+Range: £66 to £166 on our five nights
+Where: 43-81 Greenwich High Road, SE10 8JL · 4 min from Deptford Bridge
+Good to know: 25 minutes to Bank, no direct train to the West End
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-greenwich.html
+```
 
-This is the slowest journey in the guide: Deptford Bridge is four minutes' walk, the DLR takes 25 minutes to Bank, and there's no direct train to the West End.
+Three family travel blogs list it. The October Sunday was £66 and the February Wednesday £86; the three Saturdays were £142 to £166.
+
+This is the slowest journey in the guide, on the DLR from Deptford Bridge.
 
 ### South London
 
 #### The Tommyfield
 
-*Typical night £149 · £139 to £189 on three of our five nights · Kennington · 5 min from Kennington · Cited by 2 sources · [Hotels.com](hotelscom:770580832)*
+*Typical night £149 · £139 to £189 on three of our five nights · Kennington · 5 min from Kennington · Cited by 2 sources*
+
+```venue-card
+Typical night: £149
+Range: £139 to £189 on three of our five nights
+Where: 185 Kennington Lane, SE11 4EZ · 5 min from Kennington
+Rooms: Six, with king or super-king beds
+Good for: A pub downstairs, and a short ride to Leicester Square
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:770580832)
 
 ![The Tommyfield, a red-brick corner pub on Kennington Lane with dark blue paintwork and hanging baskets](../../assets/articles/best-budget-hotels-london/the-tommyfield.jpg)
 
 *The Tommyfield, Kennington Lane.*
 
-**185 Kennington Lane, SE11 4EZ.** A pub with six bedrooms upstairs, each with a king or super-king bed. The Hotel Guru and Forever Out of Office both list its rooms.
+A pub with bedrooms upstairs. The Hotel Guru and Forever Out of Office both list its rooms.
 
-The October Sunday was £139, the February Wednesday £149 and the April Saturday £189. Kennington station is five minutes' walk, and the Northern line reaches London Bridge in 6 minutes and Leicester Square in 7.
+The October Sunday was £139, the February Wednesday £149 and the April Saturday £189. The Northern line from Kennington reaches London Bridge in 6 minutes and Leicester Square in 7.
 
 ### West London
 
 #### W12 Rooms
 
-*Typical night £114.50 · £80 to £130 on the four nights it had rooms · Shepherd's Bush · next to Shepherd's Bush · Cited by 4 sources · [Hotels.com](hotelscom:439133)*
+*Typical night £114.50 · £80 to £130 on the four nights it had rooms · Shepherd's Bush · next to Shepherd's Bush · Cited by 4 sources*
+
+```venue-card
+Typical night: £114.50
+Range: £80 to £130 on the four nights it had rooms
+Where: 54 Uxbridge Road, W12 8LP · next to Shepherd's Bush
+Rooms: Nineteen
+Good for: Westfield London, on the doorstep
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:439133)
 
 ![A double room at W12 Rooms with leaf-patterned wallpaper, a glass chandelier and a small desk with a kettle](../../assets/articles/best-budget-hotels-london/w12-rooms-double.jpg)
 
 *A double at W12 Rooms.*
 
-**54 Uxbridge Road, W12 8LP.** Nineteen rooms, with Westfield London on the doorstep. It was **sold out on the October Saturday**, and £80 to £130 on the other four nights. On r/LondonTravel: "£80 a night and clean and well connected." The Central line from Shepherd's Bush reaches Bond Street in 10 minutes.
+It was **sold out on the October Saturday**, and £80 to £130 on the other four nights. On r/LondonTravel: "£80 a night and clean and well connected." The Central line from Shepherd's Bush reaches Bond Street in 10 minutes.
 
 #### Mowbray Court Hotel
 
-*Typical night £119 · £85 to £176 on three of our five nights · Earl's Court · 1 min from Earl's Court · Cited by 2 sources · [Hotels.com](hotelscom:608469)*
+*Typical night £119 · £85 to £176 on three of our five nights · Earl's Court · 1 min from Earl's Court · Cited by 2 sources*
 
-**28-32 Penywern Road, SW5 9SU.** A hotel in a listed Victorian building around the corner from Earl's Court station, with a lift and a 24-hour front desk. A twin is 12 square metres, and every room has its own shower room and a kettle. Breakfast is £10 a head. The Holiday Lab and Her Nomad Eyes both list it.
+```venue-card
+Typical night: £119
+Range: £85 to £176 on three of our five nights
+Where: 28-32 Penywern Road, SW5 9SU · 1 min from Earl's Court
+Breakfast: £10 a head
+Good to know: Lift and a 24-hour front desk
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:608469)
+
+A hotel in a listed Victorian building around the corner from Earl's Court station. A twin is 12 square metres, and every room has its own shower room and a kettle. The Holiday Lab and Her Nomad Eyes both list it.
 
 The February Wednesday was £85 and the October Sunday £119; the April Saturday was £176. The Piccadilly line from Earl's Court reaches Green Park in 10 minutes and runs all night at weekends.
 
 #### The Rockwell
 
-*Typical night £120 · £105 to £190 on three of our five nights · Earl's Court · 5 min from Earl's Court · Cited by 2 sources · [Hotels.com](hotelscom:296058)*
+*Typical night £120 · £105 to £190 on three of our five nights · Earl's Court · 5 min from Earl's Court · Cited by 2 sources*
+
+```venue-card
+Typical night: £120
+Range: £105 to £190 on three of our five nights
+Where: 181-183 Cromwell Road, SW5 0SF · 5 min from Earl's Court
+Good to know: Bar, restaurant and garden
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:296058)
 
 ![A lounge at The Rockwell with cream sofas, a low table, fitted bookshelves and a bay window](../../assets/articles/best-budget-hotels-london/the-rockwell-lounge.jpg)
 
 *Inside The Rockwell.*
 
-**181-183 Cromwell Road, SW5 0SF.** An independent hotel in a Victorian townhouse, with a bar, a restaurant and a garden, and rooms from singles up to garden rooms and a mezzanine suite. The Evening Standard called it a bargain in 2024, with rooms "just over a hundred quid".
+An independent hotel in a Victorian townhouse, with rooms from singles up to garden rooms and a mezzanine suite. The Evening Standard called it a bargain in 2024, with rooms "just over a hundred quid".
 
-The February Wednesday was £105 and the October Sunday £120, but the October Saturday was £190. Earl's Court station is five minutes' walk.
+The February Wednesday was £105 and the October Sunday £120, but the October Saturday was £190.
 
 #### Premier Inn London Kensington (Earl's Court)
 
 *Typical night £147 · £85 to £221 on our five nights · Earl's Court · 3 min from Earl's Court · Cited by 5 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-kensington-earls-court.html)*
 
+```venue-card
+Typical night: £147
+Range: £85 to £221 on our five nights
+Where: 11 Knaresborough Place, SW5 0TJ · 3 min from Earl's Court
+Breakfast: Free for two children with a paying adult
+Good for: Weeknights, and families
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-kensington-earls-court.html
+```
+
 ![A double room at Premier Inn London Kensington (Earl's Court) with a padded headboard, a desk chair and a window](../../assets/articles/best-budget-hotels-london/premier-inn-kensington-earls-court-room.jpg)
 
 *A double at the Earl's Court Premier Inn.*
 
-**11 Knaresborough Place, SW5 0TJ.** Mumsnet's guide to budget family hotels calls it the best overall, and two family travel blogs pick it for the museums, a short walk away. The Sunday we priced was £85 and the February Wednesday £104. Both October and December Saturdays were over £200, so this is a weeknight hotel if the budget is tight.
+Mumsnet's guide to budget family hotels calls it the best overall, and two family travel blogs pick it for the museums, a short walk away. The Sunday we priced was £85 and the February Wednesday £104. Both October and December Saturdays were over £200, so this is a weeknight hotel if the budget is tight.
 
 It has family rooms and a restaurant, and when an adult orders a Premier Inn breakfast, up to two children eat breakfast free.
 
@@ -310,7 +474,15 @@ It has family rooms and a restaurant, and when an adult orders a Premier Inn bre
 
 *Typical night £141 · £59 to £176 on our five nights · West Brompton · 1 min from West Brompton · Cited by 3 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-west-brompton.html)*
 
-**11-15 Lillie Road, SW6 1TX.** Next to West Brompton station, with the same small rooms as every hub. A Mumsnet poster recommends "the one by West Brompton station, which tends to be a bit cheaper", and on Reddit: "we've had a room in West Brompton for as little as £50."
+```venue-card
+Typical night: £141
+Range: £59 to £176 on our five nights
+Where: 11-15 Lillie Road, SW6 1TX · 1 min from West Brompton
+Good for: Sunday and midweek nights
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/hub-london-west-brompton.html
+```
+
+It has the same small rooms as every hub. A Mumsnet poster recommends "the one by West Brompton station, which tends to be a bit cheaper", and on Reddit: "we've had a room in West Brompton for as little as £50."
 
 Our Sunday and Wednesday bear that out, at £59 and £64. The three Saturdays were £141 to £176. The District line reaches Westminster in 14 minutes.
 
@@ -318,7 +490,15 @@ Our Sunday and Wednesday bear that out, at £59 and £64. The three Saturdays we
 
 *Typical night £114 · £47 to £142 on our five nights · Hanger Lane · next to Hanger Lane · Cited by 2 sources · [premierinn.com](https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-hanger-lane.html)*
 
-**1-6 Ritz Parade, W5 3RA.** The cheapest Premier Inn we priced: £47 on the October Sunday, £76 on the February Wednesday, and no night over £142. The Central line runs from Hanger Lane station, next door, to Bond Street in 21 minutes, 10 trains an hour.
+```venue-card
+Typical night: £114
+Range: £47 to £142 on our five nights
+Where: 1-6 Ritz Parade, W5 3RA · next to Hanger Lane
+Good to know: 21 minutes to Bond Street, 10 trains an hour
+Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-hanger-lane.html
+```
+
+The cheapest Premier Inn we priced: £47 on the October Sunday, £76 on the February Wednesday, and no night over £142. Hanger Lane is on the Central line.
 
 ### North London
 
@@ -326,19 +506,37 @@ Our Sunday and Wednesday bear that out, at £59 and £64. The three Saturdays we
 
 *Typical night £119 · £89 to £208 on our five nights · Golders Green · 5 min from Golders Green · Cited by 3 sources · [noxhotels.co.uk](https://www.noxhotels.co.uk/en/hotel-golders-green-in-golders-green/)*
 
-**146-150 Golders Green Road, NW11 8HE.** A hotel with a 24-hour reception, selling doubles and double studios; some studios are on the lower ground floor, with no window. A Reddit traveller found it "budget friendly but clean".
+```venue-card
+Typical night: £119
+Range: £89 to £208 on our five nights
+Where: 146-150 Golders Green Road, NW11 8HE · 5 min from Golders Green
+Rooms: Doubles and double studios
+Good to know: Some lower-ground studios have no window
+Button: Visit the website | https://www.noxhotels.co.uk/en/hotel-golders-green-in-golders-green/
+```
 
-Four of our nights were £89 to £124; the April Saturday was £208. Golders Green station is five minutes' walk, and the Northern line reaches Tottenham Court Road in 17 minutes.
+A hotel with a 24-hour reception. A Reddit traveller found it "budget friendly but clean".
+
+Four of our nights were £89 to £124; the April Saturday was £208. The Northern line reaches Tottenham Court Road in 17 minutes.
 
 #### Green Rooms
 
 *Typical night £88 · £80 to £96 on three of our five nights · Wood Green · 1 min from Wood Green · Cited by 3 sources · [greenrooms.london](https://www.greenrooms.london/)*
 
+```venue-card
+Typical night: £88
+Range: £80 to £96 on three of our five nights
+Where: 13-27 Station Road, N22 6UW · 1 min from Wood Green
+Rooms: Shared-bathroom, en-suite, studios and dormitories
+Good for: Artists, who get a discount
+Button: Visit the website | https://www.greenrooms.london/
+```
+
 ![The ground-floor café and bar at Green Rooms, with a curved blue counter, wooden tables and exposed pipework](../../assets/articles/best-budget-hotels-london/green-rooms-cafe-bar.jpg)
 
 *The café and bar at Green Rooms.*
 
-**13-27 Station Road, N22 6UW.** An arts hotel opposite Wood Green station, with a discount for artists and creatives. The standard and corner rooms share bathrooms on both floors; there are also en-suite rooms, studio apartments for up to four adults, and two dormitories.
+An arts hotel opposite Wood Green station, with a discount for artists and creatives. The standard and corner rooms share bathrooms on both floors; there are also en-suite rooms, studio apartments for up to four adults, and two dormitories.
 
 The October Sunday was £88, and the October and December Saturdays £96 and £80. The Piccadilly line reaches Leicester Square in 23 minutes and runs all night at weekends.
 
