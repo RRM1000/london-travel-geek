@@ -109,7 +109,17 @@ Floor space works the same way: a Cocoon 8 is 20 sq m for eight people, against 
 
 ### Zedwell Tottenham Court Road — the default pick
 
-*£81–£206 a Cocoon 1 · 206 rooms · Beneath Great Russell Street, WC1 · Tottenham Court Road 2 min · [check prices](hotel:zedwell-tottenham-court-road)*
+*£81–£206 a Cocoon 1 · 206 rooms · Beneath Great Russell Street, WC1 · Tottenham Court Road 2 min*
+
+```venue-card
+Price: £81–£206 for a Cocoon 1
+Rooms: 206, all below ground, for up to four
+Good for: The easiest arrival from Heathrow
+Early check-in: £60 from 9am, £40 from noon
+Where: Beneath Great Russell Street, WC1 · 2 min from Tottenham Court Road
+```
+
+**Rooms and prices:** [check prices](hotel:zedwell-tottenham-court-road)
 
 Entirely below ground, under Great Russell Street. It **undercut the Piccadilly flagship on every sample date**, by £16 to £81, for the same product two Tube stops away.
 
@@ -125,11 +135,20 @@ Entirely below ground, under Great Russell Street. It **undercut the Piccadilly 
 
 Two minutes from the [British Museum](/articles/british-museum-guide/), and on the Elizabeth, Northern and Central lines, so it is the easiest arrival from Heathrow of the five. No street noise reaches it.
 
-**Rooms stop at Cocoon 4**, so a group of six or more has to go back to Piccadilly Circus. Early check-in is West End money here — £60 from 9am, £40 from noon.
+**Rooms stop at Cocoon 4**, so a group of six or more has to go back to Piccadilly Circus. Early check-in is West End money here.
 
 ### Zedwell Greenwich — the value one
 
-*£66–£145 a Cocoon 2 · Greenwich SE10 · Cutty Sark DLR · [check prices](hotel:zedwell-greenwich)*
+*£66–£145 a Cocoon 2 · Greenwich SE10 · Cutty Sark DLR*
+
+```venue-card
+Price: £66–£145 for a Cocoon 2, four from £117
+Good for: The Cutty Sark and Greenwich Park
+Early check-in: £25, or £15 from noon
+Where: Greenwich, SE10 · Cutty Sark DLR
+```
+
+**Rooms and prices:** [check prices](hotel:zedwell-greenwich)
 
 The steadiest price in the group. A room for four starts at **£117**, the cheapest way to put four people in a private room anywhere in this guide.
 
@@ -143,13 +162,23 @@ The steadiest price in the group. A room for four starts at **£117**, the cheap
 
 *A Cocoon room at Zedwell Greenwich, and its ensuite bathroom.*
 
-**Fees are lower too.** Early check-in is **£25 rather than £60**, from noon it is £15 against £40, and a late check-out to 2pm is £50 against £80.
+**Fees are lower too.** Early check-in is £60 at the West End branches, or £40 from noon. A late check-out to 2pm is £50 against £80.
 
 It is by the river for the Cutty Sark, Greenwich Park and the O2 (the Royal Observatory is closed from 2 November 2026), outside Zone 1 for about a third off. There is no free beauty or ironing room; a hairdryer or iron is £10 delivered.
 
 ### Zedwell Piccadilly Circus — the address, or the group
 
-*£97–£287 a Cocoon 1 · London Pavilion, W1J 0DA · Piccadilly Circus 1 min · [check prices](hotel:zedwell-piccadilly-circus)*
+*£97–£287 a Cocoon 1 · London Pavilion, W1J 0DA · Piccadilly Circus 1 min*
+
+```venue-card
+Price: £97–£287 for a Cocoon 1
+Rooms: Up to 12 in one room
+Good for: The address, or a group of six or more
+Luggage storage: £15 a piece
+Where: London Pavilion, W1J 0DA · 1 min from Piccadilly Circus
+```
+
+**Rooms and prices:** [check prices](hotel:zedwell-piccadilly-circus)
 
 The biggest of the five, in the London Pavilion, and the most volatile: the price roughly **triples** between a quiet Sunday and a Saturday in December, a wider swing than any other property here.
 
@@ -159,11 +188,21 @@ The biggest of the five, in the London Pavilion, and the most volatile: the pric
 
 **Book it for the address**, at £16 to £81 more than Tottenham Court Road, **or for a group of more than four**: it is the only Zedwell selling Cocoon 6, 8 and 12 rooms.
 
-It has a free beauty and ironing room, which Greenwich, Knightsbridge and Park Lane do not. Luggage storage is **£15 a piece and non-refundable**.
+It has a free beauty and ironing room, which Greenwich, Knightsbridge and Park Lane do not. The luggage charge is non-refundable.
 
 ### Zedwell Knightsbridge — couples only
 
-*£89–£257 a Cocoon 2 · Knightsbridge SW1 · Knightsbridge 2 min · [check prices](hotel:zedwell-knightsbridge)*
+*£89–£257 a Cocoon 2 · Knightsbridge SW1 · Knightsbridge 2 min*
+
+```venue-card
+Price: £89–£257 for a Cocoon 2
+Rooms: One type, sleeping two
+Good for: Couples, midweek or in February
+Early check-in: £60 from 9am
+Where: Knightsbridge, SW1 · 2 min from Knightsbridge
+```
+
+**Rooms and prices:** [check prices](hotel:zedwell-knightsbridge)
 
 **One room type**, a Cocoon 2 sleeping two: no single rate and no family option.
 
@@ -179,11 +218,20 @@ It has a free beauty and ironing room, which Greenwich, Knightsbridge and Park L
 
 On a quiet night it starts at £89, about fifteen minutes' walk from the V&A and the Natural History Museum. It reprices as hard as the flagship, so it is a **midweek-and-February option**: at £257 on a bad date it is poor value.
 
-Early check-in is the full £60 from 9am, and there is no free ironing room.
+There is no free ironing room.
 
 ### Zedwell Park Lane — a Mayfair address at Knightsbridge money
 
-*£90–£207 a Cocoon 2 · 77 Park Lane, W1K 7TP · Marble Arch 7 min · [check prices](hotel:zedwell-park-lane)*
+*£90–£207 a Cocoon 2 · 77 Park Lane, W1K 7TP · Marble Arch 7 min*
+
+```venue-card
+Price: £90–£207 for a Cocoon 2
+Rooms: For two, or a Cocoon 4 for four
+Good for: Hyde Park, across the road
+Where: 77 Park Lane, W1K 7TP · 7 min from Marble Arch
+```
+
+**Rooms and prices:** [check prices](hotel:zedwell-park-lane)
 
 The newest of the five and, like Tottenham Court Road, entirely underground. Its Cocoon 2, sleeping two, ran £90 to £207 across the sample dates — within a pound of Knightsbridge on a quiet night and about **£50 cheaper on an October Saturday**. A **Cocoon 4 of 14 sq m sleeps four**.
 
@@ -191,7 +239,7 @@ The newest of the five and, like Tottenham Court Road, entirely underground. Its
 
 *A Cocoon room at Zedwell Park Lane.*
 
-Seven minutes from Marble Arch, ten from Hyde Park Corner, with Hyde Park across the road.
+Hyde Park Corner is ten minutes' walk.
 
 **It is last because it has few reviews so far**, so there is little to go on beyond the rate and the specification. For a safer booking take Tottenham Court Road.
 
@@ -228,7 +276,16 @@ Two cautions. **"Inside" is not a reliable warning on its own**: Z Holborn's **Z
 
 ### The Z Hotel Shoreditch — the cheapest bed, and the widest gap
 
-*£50 windowless, £85 with a window · 136–144 City Road, EC1V 2RL · Old Street 2 min · [check prices](hotel:z-hotel-shoreditch)*
+*£50 windowless, £85 with a window · 136–144 City Road, EC1V 2RL · Old Street 2 min*
+
+```venue-card
+Price: £50 windowless, £85 with a window
+Rooms: Inside Single 8 sq m, Inside Double 10 sq m
+Breakfast: Bought in the Z Cafe
+Where: 136–144 City Road, EC1V 2RL · 2 min from Old Street
+```
+
+**Rooms and prices:** [check prices](hotel:z-hotel-shoreditch)
 
 **£50 is the lowest published rate at any Z Hotel in London**, shared with Victoria, and buys an 8 sq m Inside Single or a 10 sq m Inside Double. Take the double.
 
@@ -250,7 +307,14 @@ Breakfast is bought in the Z Cafe rather than included. Joining Z Member before 
 
 *£50 windowless, £80 with a window · 5 Lower Belgrave Street, SW1W 0NR · Victoria 2 min*
 
-The other £50 room, two minutes from Victoria station, the arrival point for Gatwick trains and the coach station.
+```venue-card
+Price: £50 windowless, £80 with a window
+Rooms: Two adults at most
+Good for: Gatwick trains and the coach station
+Where: 5 Lower Belgrave Street, SW1W 0NR · 2 min from Victoria
+```
+
+The other £50 room, by Victoria station.
 
 An Inside Double is 9 sq m at £50, an Inside Queen 10 sq m at £60, and the Z Double — the same 9 sq m with a window — is **£80**. Daylight is a £30 step, the second widest of the twelve, which makes the Inside Queen at £60 the pick: a bigger bed and room for £20 less than the smallest room with a window.
 
@@ -270,17 +334,30 @@ There is no family grade; two adults is the ceiling on every room.
 
 *£70 windowless, £75 with a window · 52 Poland Street, W1F 7NH · Oxford Circus 5 min*
 
+```venue-card
+Price: £70 windowless, £75 with a window
+Rooms: 9 sq m either way
+Where: 52 Poland Street, W1F 7NH · 5 min from Oxford Circus
+```
+
 An **Inside Double is 9 sq m at £70**; the **Z Double is the identical 9 sq m at £75**, with a window. Five pounds. Save the fiver only if you specifically want the dark.
 
 ![A room at the Z Hotel Tottenham Court Road with a dark upholstered headboard, a wardrobe and desk, and a window looking onto the brick building opposite](../../assets/articles/windowless-hotel-rooms-london/z-hotel-tottenham-court-road-room.jpg)
 
 *A room at the Z Hotel Tottenham Court Road.*
 
-The **Z Accessible at £75** is 14 sq m with a window, larger and cheaper than the 11 sq m Z Queen at £85. The branch is not on Tottenham Court Road: it is at 52 Poland Street in Soho, five minutes from Oxford Circus and six from Tottenham Court Road station.
+The **Z Accessible at £75** is 14 sq m with a window, larger and cheaper than the 11 sq m Z Queen at £85. The branch is not on Tottenham Court Road: it is in Soho, six minutes from Tottenham Court Road station.
 
 ### The Z Hotel Holborn — the branch with the traps
 
 *£55 windowless, £70 with a window · 75 Kingsway, WC2B 6SR · Holborn 2 min*
+
+```venue-card
+Price: £55 windowless, £70 with a window
+Rooms: Nine grades; family rooms £95 either way
+Good to know: The £90 Z King has no window
+Where: 75 Kingsway, WC2B 6SR · 2 min from Holborn
+```
 
 Nine grades, the longest list of the twelve, with two traps.
 
@@ -288,7 +365,7 @@ Nine grades, the longest list of the twelve, with two traps.
 
 **The £90 Z King has no window and does not say so in its name.** It carries the small no-window tag and nothing else, and it is the dearest windowless room here.
 
-Otherwise: Inside Double £55, Z Double £70, two minutes from Holborn station and five from Covent Garden.
+The £55 room is an Inside Double and the £70 one a Z Double. Covent Garden is five minutes' walk.
 
 ![A room at the Z Hotel Holborn with a dark upholstered headboard, a kettle and glasses on the desk, and a window with the blind partly raised](../../assets/articles/windowless-hotel-rooms-london/z-hotel-holborn-room.jpg)
 
@@ -296,7 +373,16 @@ Otherwise: Inside Double £55, Z Double £70, two minutes from Holborn station a
 
 ### The Z Hotel Covent Garden — three windowless grades before daylight
 
-*£70 windowless, £100 with a window · 113 rooms · 31–33 Bedford Street, WC2E 9ED · Covent Garden 3 min · [check prices](hotel:z-hotel-covent-garden)*
+*£70 windowless, £100 with a window · 113 rooms · 31–33 Bedford Street, WC2E 9ED · Covent Garden 3 min*
+
+```venue-card
+Price: £70 windowless, £100 with a window
+Rooms: 113, from 8 sq m
+Breakfast: Buffet, charged separately
+Where: 31–33 Bedford Street, WC2E 9ED · 3 min from Covent Garden
+```
+
+**Rooms and prices:** [check prices](hotel:z-hotel-covent-garden)
 
 113 compact rooms in a courtyard behind St Paul's Church, thirty seconds from the Covent Garden piazza, with **the deepest run of windowless grades of the twelve**: three before you reach a room with daylight.
 
@@ -324,6 +410,12 @@ And on two of those four — Holborn's Z Inside Accessible and Leicester Square'
 
 *16 London sites · Interior grades published at Westminster Abbey and Paddington · 11–14 sq m*
 
+```venue-card
+Name on the room: "Interior"
+Rooms: 11–14 sq m
+Where: Westminster Abbey, 21 Tothill Street; Paddington, 40 Eastbourne Terrace
+```
+
 hub's brand page carries a section headed "Our ambient rooms" stating plainly that they are **window-free**, lit instead by a self-dimming back-lit box, "circadian light wells" that mimic daylight, or frosted glass. Beneath it sits the double-asterisk footnote: the estate operates a mix of sites, and **this includes rooms that are window-free**. Neither line says which hotel.
 
 hub's room FAQ says some rooms have a window and some are window-free, and that the ones **underground or on lower ground levels** have no natural daylight. The rule is a floor, not a hotel.
@@ -339,6 +431,12 @@ hub London Paddington, 40 Eastbourne Terrace W2, sells a **Bigger room – Inter
 ### Point A Hotels — the only chain that sells it as a feature
 
 *Windowless rooms at Kensington, Liverpool Street and Paddington · Free breakfast booking direct*
+
+```venue-card
+Name on the room: "Windowless"
+Breakfast: Free when you book direct
+Where: Kensington, Liverpool Street and Paddington
+```
 
 Point A's property pages say **"windowless" in plain English in the main description**, as a benefit rather than a discount.
 
@@ -372,6 +470,13 @@ Rooms are compact and airline-inspired, with mood lighting, air conditioning, a 
 
 *easyHotel South Kensington and Victoria · Rooms from 6 sq m · Cleaning every sixth night*
 
+```venue-card
+Name on the room: None; windows are in a FAQ answer
+Rooms: From 6 sq m
+Good to know: Free cleaning every sixth night; extra £15
+Where: South Kensington and Victoria
+```
+
 These are the smallest rooms in this guide. A small double at **easyHotel Victoria** or **South Kensington** is **6 to 7 sq m**, under the 7 sq m of the smallest Zedwell, and comes with and without a window at both.
 
 At **South Kensington the standard grade is windowless outright**: the hotel sells only doubles, the small ones come both ways at 6–7 sq m, and the standard room at 8–9 sq m has no windows at all.
@@ -398,11 +503,18 @@ At **Victoria** the standard room is 7.2–9 sq m and does come both ways, and e
 
 *A room at easyHotel Victoria, and its ensuite bathroom.*
 
-The hotel page mentions windows only in a **FAQ answer** about room types. Extras: rooms are cleaned free only every sixth night, an extra clean is **£15**, luggage storage is £5 a piece, and early check-in or late check-out are £20 each.
+The hotel page mentions windows only in a **FAQ answer** about room types. Extras: luggage storage is £5 a piece, and early check-in or late check-out are £20 each.
 
 ### The Corner London City — clear about the room
 
 *Snug Room (windowless) · 42 Adler Street, E1 1EE · Aldgate East 5 min · Cashless*
+
+```venue-card
+Name on the room: Snug Room (windowless)
+Check-in: 3pm, out by 11am
+Good to know: Cashless
+Where: 42 Adler Street, E1 1EE · 5 min from Aldgate East
+```
 
 The former Qbic Hotel London City, and the only property in this guide that **puts the word in the room's name**: Snug Room (windowless), Comfy Room, Plush Room.
 
@@ -418,7 +530,7 @@ Every bedroom here is built around a moulded cube holding both the bed and the b
 
 *A room at The Corner London City, and its ensuite bathroom.*
 
-The Comfy Room is the window version and takes two adults plus an infant; the Plush adds a sofa bed for a third. It is **cashless**, check-in is 3pm and check-out 11am, and hanging the do-not-disturb tag to skip a clean earns a drink voucher.
+The Comfy Room is the window version and takes two adults plus an infant; the Plush adds a sofa bed for a third. Hanging the do-not-disturb tag to skip a clean earns a drink voucher.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="windowless-hotel-rooms-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
