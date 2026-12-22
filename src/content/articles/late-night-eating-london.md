@@ -74,23 +74,42 @@ Most London kitchens stop at 10pm, and by midnight the options narrow to a handf
 
 *££££ · 3 min from Liverpool Street · never closes*
 
-Forty floors up in the Heron Tower and **open 24 hours, every day**.
+```venue-card
+What to order: Duck and waffle, £26
+Price: ££££
+Opening times: 24 hours, every day
+Dress code: Smart casual
+Good to know: Card only, no cash
+Where: 110 Bishopsgate, EC2N 4AY · 3 min from Liverpool Street
+Booking: ahead | Up to two months ahead, even for 2am
+```
+
+Forty floors up in the Heron Tower.
 
 ![The dining room at Duck & Waffle, forty floors up in the Heron Tower, with floor-to-ceiling windows over the City at dusk](../../assets/articles/late-night-eating-london/duck-waffle-heron-tower-view.jpg)
 
 *Duck & Waffle, fortieth floor.*
 
-The signature dish — confit duck leg, fried duck egg and mustard maple syrup on a waffle — is **£26**.
+The signature dish — confit duck leg, fried duck egg and mustard maple syrup on a waffle.
 
-**Book even at 2am.** Reservations open up to two months ahead and walk-ins are not guaranteed. **Card only, no cash**; the dress code is smart casual.
+Walk-ins are not guaranteed.
 
-**110 Bishopsgate, EC2N 4AY**, three minutes from Liverpool Street. Trains stop long before the restaurant does, so plan the journey home before you go up.
+Trains stop long before the restaurant does, so plan the journey home before you go up.
 
 ### Polo Bar, Liverpool Street
 
 *££ · open 24 hours*
 
-**Open 24 hours a day since 1953**, opposite Liverpool Street station.
+```venue-card
+What to order: A fry-up
+Price: ££
+Opening times: 24 hours, every day
+Good for: A cheap meal in the middle of the night
+Where: 176 Bishopsgate, EC2M 4NQ, opposite Liverpool Street station
+Booking: nobookings
+```
+
+Open round the clock since 1953.
 
 **This is the cheap 24-hour option**, four minutes from Duck & Waffle. A fry-up here costs a fraction of a plate forty floors up.
 
@@ -98,9 +117,7 @@ The signature dish — confit duck leg, fried duck egg and mustard maple syrup o
 
 *Polo Bar's fry-up.*
 
-**It is a caff:** Formica, a counter and no bookings.
-
-**176 Bishopsgate, EC2M 4NQ**, directly beside Liverpool Street station.
+**It is a caff:** Formica and a counter.
 
 ---
 
@@ -110,33 +127,46 @@ The signature dish — confit duck leg, fried duck egg and mustard maple syrup o
 
 *££ · 7 min from Whitechapel · walk-in only*
 
+```venue-card
+What to order: Sizzling lamb chops
+Price: ££
+Opening times: Until 11.30pm
+Good to know: Bring your own alcohol
+Where: 83 Fieldgate Street, E1 1JU · 7 min from Whitechapel
+Booking: walk-in | Expect to queue on the pavement
+```
+
 The **sizzling lamb chops** are the reason the queue forms outside before service. Trading since 1972, loud and packed.
 
 ![The dark green shopfront of Tayyabs on Fieldgate Street, with "EST. 1972" lettered on the windows](../../assets/articles/late-night-eating-london/tayyabs-storefront.jpg)
 
 *Tayyabs, before service.*
 
-**Bring your own alcohol**: no licence, little corkage.
+There is no licence, and little corkage.
 
 > ⚠️ **Tayyabs closes at 11.30pm.** After midnight, go to Beigel Bake or Edgware Road.
 
-**No bookings for small groups at peak**, so expect to queue on the pavement. **83 Fieldgate Street, E1 1JU**, seven minutes from Whitechapel.
+**No bookings for small groups at peak.**
 
 ### Original Lahore Kebab House, Whitechapel
 
 *££ · since 1972*
 
-Lamb chops, dry lamb curry and chicken karahi in a plain room of strip lights and hard chairs, open since 1972.
+```venue-card
+What to order: Lamb chops, dry lamb curry or chicken karahi
+Price: ££
+Opening times: Later than Tayyabs
+Good to know: Bring your own alcohol
+Where: Umberston Street, E1 · about 8 min from Whitechapel or Aldgate East
+```
+
+A plain room of strip lights and hard chairs, open since 1972.
 
 ![Charred lamb chops on a plate at Original Lahore Kebab House, with a metal pot of dip alongside](../../assets/articles/late-night-eating-london/lahore-kebab-house-lamb-chops.jpg)
 
 *Original Lahore's lamb chops.*
 
 **It is two minutes from Tayyabs**; walk to whichever has the shorter queue.
-
-**Bring your own alcohol here too.**
-
-**It runs later than Tayyabs.** Umberston Street, E1, about eight minutes from Whitechapel or Aldgate East.
 
 ---
 
@@ -148,31 +178,45 @@ Lamb chops, dry lamb curry and chicken karahi in a plain room of strip lights an
 
 *£ · 4 min from Marble Arch*
 
-Mostly takeaway. The **chicken shawarma wrap** — garlic sauce, pickles, carved off the vertical spit to order — is what the queue out of the door late on a weekend is for.
+```venue-card
+What to order: Chicken shawarma wrap
+Price: £
+Seating: A handful of seats, mostly takeaway
+Where: 43 Edgware Road, W2 2JR · 4 min from Marble Arch
+```
+
+The **chicken shawarma wrap** — garlic sauce, pickles, carved off the vertical spit to order — is what the queue out of the door late on a weekend is for.
 
 ![A chicken shawarma wrap at Ranoush Juice, filled with garlic sauce, pickle and carved meat](../../assets/articles/late-night-eating-london/ranoush-juice-shawarma-wrap.jpg)
 
 *Ranoush's chicken shawarma.*
 
-**There are a handful of seats;** it is a counter you order at and walk away from.
+It is a counter you order at and walk away from.
 
-**43 Edgware Road, W2 2JR**, four minutes from Marble Arch, and Marble Arch is on the Central line, which runs all night on Fridays and Saturdays.
+Marble Arch is on the Central line, which runs all night on Fridays and Saturdays.
 
 ### Cafe Helen, Edgware Road
 
 *££ · 6 min from Marble Arch*
 
+```venue-card
+What to order: Lebanese grills, mezze and mixed plates
+Price: ££
+Good for: A table at 1am
+Seating: Indoors and a shisha terrace
+Where: 105a Edgware Road, W2 2HX · 6 min from Marble Arch
+Booking: nobookings | Take a table when one goes
+```
+
 An Edgware Road institution that trades late; the room fills as the rest of the street winds down.
 
-Lebanese grills, mezze and mixed plates, plus the shisha terrace that keeps the pavement busy in warm weather.
+The shisha terrace keeps the pavement busy in warm weather.
 
 ![A mixed grill plate at Cafe Helen with hummus, moutabal and shredded lamb and chicken shawarma](../../assets/articles/late-night-eating-london/cafe-helen-mixed-grill.jpg)
 
 *Cafe Helen's mixed grill.*
 
 **Come here for a table at 1am** rather than a wrap from Ranoush a few doors along.
-
-**105a Edgware Road, W2 2HX**, six minutes from Marble Arch. No bookings; you take a table when one goes.
 
 ---
 
@@ -182,21 +226,32 @@ Lebanese grills, mezze and mixed plates, plus the shisha terrace that keeps the 
 
 *££ · off Leicester Square*
 
-Four floors of **dim sum ordered from a paper sheet with a pencil**, open until 10.30pm Monday to Saturday and 10pm on Sundays.
+```venue-card
+What to order: Har gau, siu mai and cheung fun
+Price: ££
+Opening times: Mon–Sat until 10.30pm, Sunday until 10pm
+Where: 3 Leicester Street, WC2H 7BL · 2 min from Leicester Square
+```
 
-Order **har gau, siu mai and cheung fun**.
+Four floors of **dim sum ordered from a paper sheet with a pencil**, close to the West End theatres.
 
 ![Cheung fun rice noodle rolls in soy sauce at Joy King Lau, Chinatown](../../assets/articles/late-night-eating-london/joy-king-lau-cheung-fun.jpg)
 
 *Cheung fun at Joy King Lau.*
 
-**3 Leicester Street, WC2H 7BL**, two minutes from Leicester Square, close to the West End theatres.
-
 ### Royal China, Marylebone
 
 *£££ · Baker Street*
 
-A large, formal dim sum room on Baker Street that stays open later than most.
+```venue-card
+What to order: Dim sum
+Price: £££
+Good for: A table after 10pm
+Where: Baker Street · 2 min from the station
+Booking: easy | Evenings; no bookings at weekend lunch
+```
+
+A large, formal room that stays open later than most.
 
 ![The large, gold-walled dining room at Royal China, set with round tables and lazy susans](../../assets/articles/late-night-eating-london/royal-china-dining-room.jpg)
 
@@ -206,13 +261,18 @@ A large, formal dim sum room on Baker Street that stays open later than most.
 
 > ⚠️ **No bookings at weekend lunch**, its busiest service, so expect to queue. Evenings are easier.
 
-**On Baker Street**, two minutes from the station, and the Jubilee and Bakerloo lines both run late from there.
+The Jubilee and Bakerloo lines both run late from Baker Street.
 
 ### Voodoo Ray's, Dalston
 
 *£ · pizza by the slice*
 
-**New York-style slices**, sold by the slice.
+```venue-card
+What to order: New York-style slices
+Price: £
+Opening times: Until 2am Fri and Sat, 10pm or 11pm other nights
+Where: Dalston, E8 2PB, near Dalston Junction
+```
 
 ![A giant pepperoni pizza slice on a paper plate at Voodoo Ray's, Dalston](../../assets/articles/late-night-eating-london/voodoo-rays-pizza-slice.jpg)
 
@@ -220,7 +280,7 @@ A large, formal dim sum room on Baker Street that stays open later than most.
 
 > ⚠️ **Open until 2am on Fridays and Saturdays only.** Hours: **Monday to Wednesday 5pm–10pm, Thursday 5pm–11pm, Friday 5pm–2am, Saturday 1pm–2am and Sunday 1pm–10pm.**
 
-**E8 2PB in Dalston**, and Dalston Junction is on the Overground, which runs through the night on Fridays and Saturdays — the same two nights the pizza does.
+Dalston Junction is on the Overground, which runs through the night on Fridays and Saturdays — the same two nights the pizza does.
 
 ---
 
