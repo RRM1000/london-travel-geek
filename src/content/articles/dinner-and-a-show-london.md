@@ -80,17 +80,36 @@ The music comes first. Expect to be asked to stop talking during the set.
 
 *££ · Soho · 47 Frith Street, W1D · Cited by 7 sources · #1 of 10, Time Out · [what's on](https://www.ronniescotts.co.uk/find-a-show)*
 
-The Frith Street room runs two shows every evening, watched from a small table with dinner from the club's own menu served through the set. The food is on top of the ticket. Time Out puts it first on its jazz list. It is a club that serves meals, not a restaurant: talking during the music gets you a warning and then asked to leave, and photos are not allowed while the band plays.
+```venue-card
+The show: Jazz, two shows every evening
+What to order: Dinner from the club menu, on top of the ticket
+Price: ££
+Good to know: No photos or talking during the music
+Where: 47 Frith Street, W1D · Soho
+Booking: ahead | For any name you know
+Button: See what's on | https://www.ronniescotts.co.uk/find-a-show
+```
+
+The Frith Street room runs two shows every evening, watched from a small table with dinner from the club's own menu served through the set. Time Out puts it first on its jazz list. It is a club that serves meals, not a restaurant: talking during the music gets you a warning and then asked to leave, and photos are not allowed while the band plays.
 
 ![A band plays on the Ronnie Scott's stage under the club's neon sign, with the audience at small lamplit tables in front](../../assets/articles/dinner-and-a-show-london/ronnie-scotts.jpg)
 
-The Late Late Show is the cheaper way into the same room; the Upstairs bar and the Monday jam are in [our live music venues guide](/articles/best-live-music-venues-london/). Book the main show ahead for any name you know.
+The Late Late Show is the cheaper way into the same room; the Upstairs bar and the Monday jam are in [our live music venues guide](/articles/best-live-music-venues-london/).
 
 ### PizzaExpress Jazz Club, Soho
 
 *££ · Soho · 10 Dean Street, W1D · Cited by 5 sources · #3 of 10, Time Out · [its site](https://www.pizzaexpresslive.com/pizzaexpress-jazz-club-soho)*
 
-A basement under the Dean Street PizzaExpress with a ticketed act on its stage and the full PizzaExpress menu served to your table. The ticket buys the table: it is reserved from doors-open for the number you booked, and there are no paper tickets, you give your name at the door. **Food and drink are on top of the ticket**, and a £2 booking fee is added per ticket.
+```venue-card
+The show: A ticketed act, a few feet from the table
+What to order: The full PizzaExpress menu
+Price: ££, plus the ticket and a £2 booking fee
+Where: 10 Dean Street, W1D · Soho
+Booking: ticket | The ticket reserves your table
+Button: Visit the website | https://www.pizzaexpresslive.com/pizzaexpress-jazz-club-soho
+```
+
+A basement under the Dean Street PizzaExpress with a ticketed act on its stage and the full PizzaExpress menu served to your table. The ticket buys the table: it is reserved from doors-open for the number you booked, and there are no paper tickets, you give your name at the door. **Food and drink are extra**, and the booking fee is per ticket.
 
 ![A five-piece band on piano, trumpet, saxophone and drums plays in the basement room, a few feet from diners' tables](../../assets/articles/dinner-and-a-show-london/pizzaexpress-jazz-club.jpg)
 
@@ -100,28 +119,56 @@ The rooms are small and the tables close together, with the band a few feet away
 
 *££ · Chelsea · 90 Lots Road, SW10 · Cited by 4 sources · #2 of 10, Time Out · [times and prices](https://www.606club.co.uk/times-prices/)*
 
-A basement club seating about 100. Its prices: **£18 a head for the music Sunday to Thursday evenings, £23 on Friday and Saturday, and £16 for Sunday lunch** (doors 12.30pm, music 1.30 to 3.30pm). Evenings are two sets of jazz, Latin or soul by UK players, from 8pm in the week and 9pm at weekends.
+```venue-card
+The show: Jazz, Latin or soul, from 8pm, 9pm at weekends
+What to order: Grilled sea bream with ratatouille, £23.95
+Price: Music £18 Sun–Thu, £23 Fri–Sat, £16 Sunday lunch
+Dress code: Smart casual, no shorts
+Where: 90 Lots Road, SW10 · Chelsea
+Booking: ahead | Confirm by 3pm on the day
+Button: See times and prices | https://www.606club.co.uk/times-prices/
+```
+
+A basement club seating about 100. Sunday lunch has doors at 12.30pm and music from 1.30 to 3.30pm. Evenings are two sets by UK players.
 
 ![A pianist and a saxophonist play in front of the lit 606 sign, beside round tables laid with white cloths and candles](../../assets/articles/dinner-and-a-show-london/606-club.jpg)
 
-The kitchen is à la carte and cooked to order: grilled sea bream with ratatouille at £23.95, a rib-eye with chips at £29.35, slow-cooked duck leg with a honey, soy and ginger glaze at £20.75. It is licensed as a restaurant, so non-members drink only if they eat. Book by phone, then **confirm by 3pm on the day** or the table goes to the waiting list. Smart casual, no shorts.
+The kitchen is à la carte and cooked to order: a rib-eye with chips at £29.35, slow-cooked duck leg with a honey, soy and ginger glaze at £20.75. It is licensed as a restaurant, so non-members drink only if they eat. Book by phone; without your confirmation the table goes to the waiting list.
 
 ### Jazz Cafe, Camden
+
+```venue-card
+The show: Soul, Afrobeat, jazz and singer-songwriters
+What to order: Dry-aged cheeseburger, £17
+Price: Restaurant tickets £15 to £50
+Good to know: 18+ with photo ID; up 16 steps
+Where: 5 Parkway, NW1 · Camden
+Booking: ticket | The restaurant ticket is the table
+Button: Book a restaurant ticket | https://thejazzcafe.com/restaurant-bookings/
+```
 
 <!-- evidence: Jazz Cafe Camden -->
 *££ · Camden · 5 Parkway, NW1 · Cited by 5 sources · #9 of 10, Time Out · [restaurant tickets](https://thejazzcafe.com/restaurant-bookings/)*
 
-A two-level music venue where the first-floor restaurant is a mezzanine looking down on the stage. You do not book a table separately: each gig sells **restaurant tickets** beside standing ones, at £15 to £50 against £15 to £20 standing for the acts listed in late September 2026, and the ticket is the table. The menu that month ran from a birria taco at £11.50 and a dry-aged cheeseburger at £17 to a rib-eye with chimichurri at £34.
+A two-level music venue where the first-floor restaurant is a mezzanine looking down on the stage. You do not book a table separately: each gig sells **restaurant tickets** beside standing ones. Standing was £15 to £20 for the acts listed in late September 2026. The menu that month ran from a birria taco at £11.50 to a rib-eye with chimichurri at £34.
 
 ![Diners eat on the first-floor mezzanine at the Jazz Cafe, looking down on a band playing on the stage below](../../assets/articles/dinner-and-a-show-london/jazz-cafe.jpg)
 
-The music is soul, Afrobeat, jazz and singer-songwriters, and it usually starts 60 to 90 minutes after doors. **It is strictly 18+ with photo ID**, and the restaurant is up 16 steps with no step-free access. [Our live music guide](/articles/best-live-music-venues-london/) has the rest of the building.
+The music usually starts 60 to 90 minutes after doors. **The age limit is strict**, and there is no step-free access to the restaurant. [Our live music guide](/articles/best-live-music-venues-london/) has the rest of the building.
 
 ### Toulouse Lautrec, Kennington
 
 *££ · Kennington · 140 Newington Butts, SE11 · Cited by 6 sources · [book a table](https://toulouselautrec.co.uk/restaurant/#book)*
 
-A French brasserie with live music in the dining room **every Thursday, Friday and Saturday from 7pm**, and a separate jazz club upstairs with its own ticketed programme. In the restaurant you eat the full menu: seared foie gras with prune jam at £17, cassoulet with confit duck, Toulouse sausage and pork belly at £26, a 32-day rib-eye at £36. A music charge goes on the bill at the end: **£5 a head on Thursdays, £7 on Fridays and Saturdays**.
+```venue-card
+The show: Live music in the dining room, Thu–Sat from 7pm
+What to order: Cassoulet with confit duck, £26
+Price: ££, plus £5 a head Thu, £7 Fri–Sat
+Where: 140 Newington Butts, SE11 · Kennington
+Button: Book a table | https://toulouselautrec.co.uk/restaurant/#book
+```
+
+A French brasserie with a separate jazz club upstairs with its own ticketed programme. In the restaurant you eat the full menu: seared foie gras with prune jam at £17, or a 32-day rib-eye at £36. The cassoulet has Toulouse sausage and pork belly too. The music charge goes on the bill at the end.
 
 ![A four-piece band plays on the stage of the Toulouse Lautrec jazz club, with people seated at small tables in front](../../assets/articles/dinner-and-a-show-london/toulouse-lautrec.jpg)
 
@@ -131,37 +178,73 @@ The upstairs club serves small plates and sharing boards only, so buy the club t
 
 *££ · Covent Garden · 7–9 Slingsby Place, St Martin's Courtyard, WC2E · Cited by 4 sources · [book a table](https://www.oriolebar.com/#reservations)*
 
-Oriole plays **jazz, blues and world music Tuesday to Saturday** in St Martin's Courtyard, usually two sets from 8pm, with a Global Tuesdays slot for Cuban and other bands. It is closed on Sundays and Mondays. The menu is Latin and Asian-leaning: seabream ceviche with peach and leche de tigre at £15, a miso-gochujang pork chop at £25, a 34-day sirloin with triple-cooked chips at £45.
+```venue-card
+The show: Jazz, blues and world music, Tue–Sat from 8pm
+What to order: Miso-gochujang pork chop, £25
+Price: ££, plus a £4 to £12 cover charge
+Closed: Sunday and Monday
+Where: 7–9 Slingsby Place, WC2E · Covent Garden
+Button: Book a table | https://www.oriolebar.com/#reservations
+```
+
+Oriole, in St Martin's Courtyard, usually has two sets a night, with a Global Tuesdays slot for Cuban and other bands. The menu is Latin and Asian-leaning: seabream ceviche with peach and leche de tigre at £15, a 34-day sirloin with triple-cooked chips at £45.
 
 ![A five-piece jazz band plays in front of a palm-tree mural at Oriole, with diners at a booth to one side](../../assets/articles/dinner-and-a-show-london/oriole.jpg)
 
-A cover charge of **£4 to £12** goes on the bill and is paid to the band; each night's figure is printed in the listing, and special nights can be ticketed. The downstairs room sometimes closes for private events, which show in the listings.
+The cover charge goes on the bill and is paid to the band; each night's figure is printed in the listing, and special nights can be ticketed. The downstairs room sometimes closes for private events, which show in the listings.
 
 ### Mu, Dalston
 
 *££ · Dalston · 432–434 Kingsland Road, E8 · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/mu/reservations/create/search/)*
 
-A Japanese robata restaurant with jazz five nights a week, Wednesday to Sunday, and closed Mondays and Tuesdays. Sets start at 7.30pm and 9pm on Wednesday, Thursday and Sunday, and at 9pm, 10pm and 11pm on Friday and Saturday, when it stays open until 2am. From the grill: seabass with miso garlic butter at £32, black cod at £35, a 350g dry-aged striploin with chimichurri at £48, and gyoza from £12.
+```venue-card
+The show: Jazz, Wed–Sun
+What to order: Seabass with miso garlic butter, £32
+Price: ££, plus an optional £8 music charge
+Closed: Monday and Tuesday
+Where: 432–434 Kingsland Road, E8 · Dalston
+Button: Book a table | https://www.sevenrooms.com/explore/mu/reservations/create/search/
+```
+
+A Japanese robata restaurant with jazz five nights a week. Sets start at 7.30pm and 9pm on Wednesday, Thursday and Sunday, and at 9pm, 10pm and 11pm on Friday and Saturday, when it stays open until 2am. From the grill: black cod at £35, a 350g dry-aged striploin with chimichurri at £48, and gyoza from £12.
 
 ![Mu's dining room, with round tables in front of a small stage holding a piano and a drum kit](../../assets/articles/dinner-and-a-show-london/mu.jpg)
 
-The **£8 music charge is optional**, paid to the musicians and added only for guests seated during a performance.
+The music charge is paid to the musicians and added only for guests seated during a performance.
 
 ### Ladbroke Hall, North Kensington
 
 *££ · North Kensington · 79 Barlby Road, W10 · Cited by 2 sources · [book](https://www.sevenrooms.com/explore/ladbrokehall/reservations/create/search)*
 
-A Grade II-listed building with jazz **every Friday** in its Sunbeam Theatre. Tickets start at £15, doors are 7.30pm and the music starts at 8pm; a dinner ticket gets you a table and you order from Pollini's jazz set menu, which arrives while the band plays. Pollini is the building's Italian restaurant, and its à la carte runs from tagliatelle with lamb ragù at £32 to its signature spaghetti with red prawn, pesto and stracciatella at £48.
+```venue-card
+The show: Jazz every Friday at 8pm, doors 7.30pm
+What to order: Pollini's jazz set menu
+Price: Tickets from £15, dinner on top
+Where: 79 Barlby Road, W10 · 10 min from Ladbroke Grove
+Booking: ticket | A dinner ticket gets you a table
+Button: Book a ticket | https://www.sevenrooms.com/explore/ladbrokehall/reservations/create/search
+```
+
+A Grade II-listed building with jazz in its Sunbeam Theatre. Dinner arrives while the band plays. Pollini is the building's Italian restaurant, and its à la carte runs from tagliatelle with lamb ragù at £32 to its signature spaghetti with red prawn, pesto and stracciatella at £48.
 
 ![A vaulted dining room at Ladbroke Hall with a large sculptural chandelier, palm trees, a central bar and tables laid for dinner](../../assets/articles/dinner-and-a-show-london/ladbroke-hall.jpg)
 
-Standing tickets are sold on the door if there is room. It is a ten-minute walk from Ladbroke Grove.
+Standing tickets are sold on the door if there is room.
 
 ### Dalston Jazz Bar, Dalston
 
 *£ · Dalston · 4 Bradbury Street, N16 · Cited by 2 sources · [its site](https://www.dalstonjazzbar.com)*
 
-A small room open **Thursday, Friday and Saturday nights only**, from 6pm to 1am on Thursdays and to 3am at weekends, where the band plays among the tables. The format, according to the two TikTok creators who filmed it: a menu with no prices, a run of seafood (baked and fresh oysters, mussels, prawns, a whole fish) and paying what you think it was worth. Late in the evening the tables are moved and it turns into a party. Book through the link on its site.
+```venue-card
+The show: A band among the tables, Thu–Sat only
+What to order: Oysters, mussels, prawns and a whole fish
+Price: Pay what you think it was worth
+Opening times: 6pm to 1am Thursday, 3am at weekends
+Where: 4 Bradbury Street, N16 · Dalston
+Button: Visit the website | https://www.dalstonjazzbar.com
+```
+
+A small room with the band in the middle of it. The format, according to the two TikTok creators who filmed it: a menu with no prices, a run of seafood (the oysters come baked and fresh) and a bill you set yourself. Late in the evening the tables are moved and it turns into a party.
 
 ![A guitarist and a drummer play among tables laid with white cloths at Dalston Jazz Bar, under a large BEER sign](../../assets/articles/dinner-and-a-show-london/dalston-jazz-bar.jpg)
 
@@ -177,28 +260,54 @@ You book a table as normal, the music is background you can talk over, and it co
 
 *£ · Piccadilly · 20 Sherwood Street, W1F · Cited by 7 sources · [book a table](https://www.sevenrooms.com/explore/brasseriezedellondon/reservations/create/search/?venues=brasseriezedellondon)*
 
-An Art Deco basement brasserie off Piccadilly Circus where a house band plays **every day of the week**: 7 to 10.30pm Monday to Wednesday, 8 to 11.15pm Thursday to Saturday, and at lunch as well at the weekend (12.30 to 3.30pm, plus 6 to 9pm on Sundays). The band changes weekly. **There is no music charge**, and the prix fixe is £16.95 for two courses or £19.95 for three, vichyssoise then steak haché; à la carte runs to boeuf bourguignon at £27.25 and coq au vin at £25.50.
+```venue-card
+The show: A house band every day, no music charge
+What to order: Vichyssoise, then steak haché
+Price: £16.95 for two courses, £19.95 for three
+Where: 20 Sherwood Street, W1F · Piccadilly
+Booking: easy | Walk-ins are taken, but booking is advised
+Button: Book a table | https://www.sevenrooms.com/explore/brasseriezedellondon/reservations/create/search/?venues=brasseriezedellondon
+```
+
+An Art Deco basement brasserie off Piccadilly Circus where the band plays 7 to 10.30pm Monday to Wednesday, 8 to 11.15pm Thursday to Saturday, and at lunch as well at the weekend (12.30 to 3.30pm, plus 6 to 9pm on Sundays). The band changes weekly. À la carte runs to boeuf bourguignon at £27.25 and coq au vin at £25.50.
 
 ![The gilded Art Deco dining room at Brasserie Zédel, with marble columns and tables laid with pink cloths](../../assets/articles/dinner-and-a-show-london/brasserie-zedel.jpg)
 
-A 15% service charge is added to every bill. Walk-ins are taken but booking is advised. Crazy Coqs, the cabaret room in the same building, sells its own tickets and does not bundle dinner; [our cabaret guide](/articles/best-cabaret-london/) covers it.
+A 15% service charge is added to every bill. Crazy Coqs, the cabaret room in the same building, sells its own tickets and does not bundle dinner; [our cabaret guide](/articles/best-cabaret-london/) covers it.
 
 ### Quaglino's, St James's
 
 *££ · St James's · 16 Bury Street, SW1Y · Cited by 7 sources · [book a table](https://quaglinos-restaurant.co.uk/#book)*
 
-A big St James's dining room with live music **Monday to Saturday evenings**: a duo, trio or quartet from 7pm to 10.30pm, and on Fridays and Saturdays the house band takes over from 9.30pm to past midnight. Sundays have a brunch quartet in the afternoon. The acts rotate weekly and are listed day by day. There is **no music charge**. The menu is grand brasserie: prawn cocktail at £18, turbot at £48, poulet sauté at £32, Chateaubriand for two at £65 a head.
+```venue-card
+The show: Live music Mon–Sat from 7pm, no music charge
+What to order: Turbot, £48, or poulet sauté, £32
+Price: ££
+Good to know: No dress code; Saturday brunch is adults only
+Where: 16 Bury Street, SW1Y · St James's
+Button: Book a table | https://quaglinos-restaurant.co.uk/#book
+```
+
+A big St James's dining room with a duo, trio or quartet from 7pm to 10.30pm, and on Fridays and Saturdays the house band takes over from 9.30pm to past midnight. Sundays have a brunch quartet in the afternoon. The acts rotate weekly and are listed day by day. The menu is grand brasserie: prawn cocktail at £18, Chateaubriand for two at £65 a head.
 
 ![A singer and band perform on the stage at Quaglino's while diners eat at candlelit tables in front](../../assets/articles/dinner-and-a-show-london/quaglinos.jpg)
 
-There is no dress code. Children are not allowed in the bar after 6pm, and **Saturday brunch, with a five-piece band from 1.15pm, is adults only**.
+Children are not allowed in the bar after 6pm. Saturday brunch has a five-piece band from 1.15pm.
 
 ### The Parlour at The Ned, Bank
+
+```venue-card
+The show: Jazz and cabaret, Wed–Sat from 6pm
+What to order: Fillet steak au poivre, or the chicken Kiev
+Price: "Jazz It Up" set menu £80, or à la carte plus £20
+Where: 27 Poultry, EC2R · Bank
+Button: Visit the website | https://www.thened.com/london/restaurants/the-parlour
+```
 
 <!-- evidence: The Ned -->
 *££ · Bank · 27 Poultry, EC2R · Cited by 5 sources · [its site](https://www.thened.com/london/restaurants/the-parlour)*
 
-The only one of The Ned's restaurants with live music, a jazz and cabaret room open **Wednesday to Saturday**, from 6pm to 11pm midweek and to midnight at weekends. The **"Jazz It Up" set menu is £80** for three courses and a welcome drink, with the entertainment included; book off the à la carte instead and **a £20 a head entertainment cover** goes on the bill. The kitchen does caviar, shellfish, fillet steak au poivre and a chicken Kiev with black truffle.
+The only one of The Ned's restaurants with live music, open to 11pm midweek and to midnight at weekends. The **"Jazz It Up" set menu** is three courses and a welcome drink, with the entertainment included; book off the à la carte instead and **an entertainment cover** goes on the bill for each guest. The kitchen does caviar, shellfish, fillet steak au poivre and a chicken Kiev with black truffle.
 
 ![A jazz band with trumpet, clarinet, trombone and double bass plays among velvet armchairs and lamplit tables at The Parlour](../../assets/articles/dinner-and-a-show-london/the-parlour-at-the-ned.jpg)
 
@@ -208,17 +317,36 @@ Either way you get access to The Vault bar after dinner, space allowing. Ned's C
 
 *££ · Belgravia and Canary Wharf · 13–15 Eccleston Street, SW1W and Cabot Square, E14 · Cited by 6 sources · [dinner and show tickets](https://boisdaletickets.co.uk/calendar)*
 
-A Scottish restaurant with live music **Monday to Saturday nights** in Belgravia, programmed by its patron of music, Jools Holland, and a jazz Sunday lunch. The music is mostly tribute and residency nights: Stephen Triffitt as Frank Sinatra every Monday, from 9pm, is £59 standard or £79 VIP for dinner and the show, plus a £3 booking fee. The dinner-and-show menu runs to Cullen skink, venison carpaccio and a pheasant, rabbit and tarragon pie.
+```venue-card
+The show: Live music Mon–Sat, and a jazz Sunday lunch
+What to order: Cullen skink, or the pheasant and rabbit pie
+Price: Dinner and show from £59 on Sinatra Mondays
+Good to know: 13+ in the evening; stairs and no lift in Belgravia
+Where: 13–15 Eccleston Street, SW1W; Cabot Square, E14
+Booking: ticket | A table alone does not include the show
+Button: Book dinner and a show | https://boisdaletickets.co.uk/calendar
+```
+
+A Scottish restaurant whose Belgravia music is programmed by its patron of music, Jools Holland. The music is mostly tribute and residency nights: Stephen Triffitt as Frank Sinatra every Monday, from 9pm, is £59 standard or £79 VIP for dinner and the show, plus a £3 booking fee. The dinner-and-show menu runs to Cullen skink, venison carpaccio and a pheasant, rabbit and tarragon pie.
 
 ![The red-painted shopfront of Boisdale at 13 Eccleston Street in Belgravia](../../assets/articles/dinner-and-a-show-london/boisdale.jpg)
 
-**A table in the restaurant does not include the show** unless you buy the ticket, and the 14.5% service charge applies to the dinner part. Evening music is 13+. The Belgravia building has stairs throughout and no lift. Canary Wharf runs weekend lunch-and-show sittings and shows booked through the same calendar.
+**A table in the restaurant does not include the show** unless you buy the ticket, and the 14.5% service charge applies to the dinner part. The stairs in Belgravia run throughout the building. Canary Wharf runs weekend lunch-and-show sittings and shows booked through the same calendar.
 
 ### Louie, Covent Garden
 
 *£££ · Covent Garden · 13–15 West Street, WC2H · Cited by 4 sources · [its site](https://thehouseoflouie.com/restaurants-bar/louie-restaurant/)*
 
-A French brasserie between Soho and Covent Garden where **a pianist and a singer play every night it is open**, Tuesday to Saturday, lunch from noon and dinner to 11pm; it is closed on Sundays and Mondays. The menu is Parisian: beef carpaccio at £19, seared tuna Niçoise-style from £18, sea bass with white wine velouté at £38, and a kilo côte de boeuf for two at £125. A 15% service charge is added. The building also holds the Alligator Bar, which is a separate DJ and guest-list bar, not the restaurant.
+```venue-card
+The show: A pianist and a singer, Tue–Sat
+What to order: Sea bass with white wine velouté, £38
+Price: £££
+Closed: Sunday and Monday
+Where: 13–15 West Street, WC2H · Covent Garden
+Button: Visit the website | https://thehouseoflouie.com/restaurants-bar/louie-restaurant/
+```
+
+A French brasserie between Soho and Covent Garden with music **every night it is open**. It serves lunch from noon and dinner to 11pm. The menu is Parisian: beef carpaccio at £19, seared tuna Niçoise-style from £18, and a kilo côte de boeuf for two at £125. A 15% service charge is added. The building also holds the Alligator Bar, which is a separate DJ and guest-list bar, not the restaurant.
 
 ![Louie's dining room, with linen-covered tables, bamboo-style pillars and striped banquettes in front of the bar](../../assets/articles/dinner-and-a-show-london/louie.jpg)
 
@@ -226,16 +354,33 @@ A French brasserie between Soho and Covent Garden where **a pianist and a singer
 
 *££ · Marylebone · 76 Jason Court, Wigmore Street, W1U · Cited by 3 sources · [its site](https://2850bynight.co.uk)*
 
-A wine bar and kitchen off Wigmore Street that turns into a jazz room **Thursday to Saturday, 8pm to 2am**, playing Dixieland, trad jazz, blues and swing; Sunday to Wednesday it is private hire only. The food is bistro: seared tuna with ratatouille and romesco at £27.95, confit duck leg at £28.95, a 28-day rib-eye at £38.95, a cheeseburger at £19.95. There is no music charge for a normal table. Dress is smart casual.
+```venue-card
+The show: Trad jazz, blues and swing, Thu–Sat 8pm to 2am
+What to order: Confit duck leg, £28.95
+Price: ££, no music charge at a normal table
+Dress code: Smart casual
+Where: 76 Jason Court, Wigmore Street, W1U · Marylebone
+Button: Visit the website | https://2850bynight.co.uk
+```
+
+A wine bar and kitchen off Wigmore Street that turns into a jazz room at the end of the week, with Dixieland on the bill too; Sunday to Wednesday it is private hire only. The food is bistro: seared tuna with ratatouille and romesco at £27.95, a 28-day rib-eye at £38.95, a cheeseburger at £19.95.
 
 ![A singer performs with a drummer, double bass and piano in front of the 28-50 By Night sign, with diners in the foreground](../../assets/articles/dinner-and-a-show-london/28-50-by-night.jpg)
 
 ### Dishoom Kensington, High Street Kensington
 
+```venue-card
+The show: Live music, Thursday and Friday evenings
+What to order: Chicken ruby and house black daal
+Price: £, no cover charge
+Where: 4 Derry Street, W8 · 3 min from High Street Kensington
+Button: Book a table | https://www.sevenrooms.com/explore/dishoomkensington/reservations/create/search
+```
+
 <!-- evidence: Dishoom -->
 *£ · Kensington · 4 Derry Street, W8 · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/dishoomkensington/reservations/create/search)*
 
-The Kensington branch of the Bombay café chain has live music **on Thursday and Friday evenings**. It is the ordinary Dishoom menu, with no cover charge: samosas, chicken ruby, house black daal and the nalli nihari biryani. The Sauce, The Handbook, The Nudge and London The Inside all single out this branch for it. Book an evening table and the music comes with it. It is three minutes from High Street Kensington station.
+This is the Kensington branch of the Bombay café chain, with the ordinary Dishoom menu, from samosas to the nalli nihari biryani. The Sauce, The Handbook, The Nudge and London The Inside all single out this branch for it. Book an evening table and the music comes with it.
 
 ![The Art Deco dining room at Dishoom Kensington, with orange leather booths, a chequerboard floor and a mezzanine gallery](../../assets/articles/dinner-and-a-show-london/dishoom-kensington.jpg)
 
@@ -243,16 +388,33 @@ The Kensington branch of the Bombay café chain has live music **on Thursday and
 
 *Angel · 139 Graham Street, N1 · Cited by 2 sources · [book a table](https://www.sevenrooms.com/reservations/plaqueminelock)*
 
-A Cajun and Creole pub with live jazz, blues and brass **on Friday nights, Saturday brunch and dinner, and Sunday brunch** — music from around 8.30pm at dinner and 12.30pm at brunch. The bands are named week by week. The kitchen does shrimp and okra gumbo, po'boys and Eggs Sardou with artichoke, spinach and cornbread at brunch. A 13.5% service charge applies.
+```venue-card
+The show: Jazz, blues and brass, Friday to Sunday
+What to order: Shrimp and okra gumbo, or po'boys
+Good for: Brunch with a band from 12.30pm
+Where: 139 Graham Street, N1 · Angel
+Button: Book a table | https://www.sevenrooms.com/reservations/plaqueminelock
+```
+
+A Cajun and Creole pub with music **on Friday nights, Saturday brunch and dinner, and Sunday brunch** , from around 8.30pm at dinner. The bands are named week by week. Brunch adds Eggs Sardou with artichoke, spinach and cornbread. A 13.5% service charge applies.
 
 ![Tables beneath a painted mural of a Louisiana paddle steamer and the Plaquemine Lock building](../../assets/articles/dinner-and-a-show-london/plaquemine-lock.jpg)
 
 ### The Blues Kitchen, Camden, Shoreditch and Brixton
 
+```venue-card
+The show: Live music every night
+What to order: Korean fried chicken, £9.50
+Price: £, and free entry for the music from 9.45pm
+Good to know: Under-18s only in the restaurant
+Where: 111–113 Camden High Street, NW1; Shoreditch; Brixton
+Button: Book a table in Camden | https://theblueskitchen.com/camden/bookings/
+```
+
 <!-- evidence: The Blues Kitchen -->
 *£ · Camden, Shoreditch and Brixton · 111–113 Camden High Street, NW1 · Cited by 9 sources · [book a table in Camden](https://theblueskitchen.com/camden/bookings/)*
 
-Three American-style bar-restaurants with **live music every night**, a different named night each evening (soul, R&B, blues, a Sunday blues jam), and **free entry for the music from 9.45pm**. From the Camden menu: Korean fried chicken at £9.50, a birria taco at £11.50, a dry-aged cheeseburger at £13, a Hereford fillet at £35. A 12.5% service charge goes on food.
+Three American-style bar-restaurants with a different named night each evening (soul, R&B, blues, a Sunday blues jam). From the Camden menu: a birria taco at £11.50, a dry-aged cheeseburger at £13, a Hereford fillet at £35. A 12.5% service charge goes on food.
 
 ![The corner building of The Blues Kitchen on Camden High Street, its blue neon sign lit at dusk](../../assets/articles/dinner-and-a-show-london/the-blues-kitchen.jpg)
 
@@ -262,17 +424,34 @@ Three American-style bar-restaurants with **live music every night**, a differen
 
 *££ · Farringdon and Covent Garden · 113–117 Farringdon Road, EC1R · Cited by 5 sources · [book a table](https://www.pianoworks.bar/book)*
 
-A piano bar where the band plays **only what the audience requests**, so the night is whatever the room asks for. Farringdon runs Tuesday to Saturday; the Covent Garden bar, inside the Gillian Lynne Theatre on Parker Street, runs Wednesday to Saturday, with musical theatre songs on Wednesdays. Dinner is a two-course set menu with a glass of Prosecco (smoked cheeseburger, aged sirloin for a £5 supplement), and **7.30pm dinner bookings carry a £5 a head entertainment fee**.
+```venue-card
+The show: A band that plays only audience requests
+What to order: Two-course set menu with a glass of Prosecco
+Price: ££, plus £5 a head for dinner at 7.30pm
+Good to know: 18+, no football shirts or sportswear
+Where: 113–117 Farringdon Road, EC1R; Parker Street, Covent Garden
+Button: Book a table | https://www.pianoworks.bar/book
+```
+
+A piano bar where the night is whatever the room asks for. Farringdon runs Tuesday to Saturday; the Covent Garden bar, inside the Gillian Lynne Theatre on Parker Street, runs Wednesday to Saturday, with musical theatre songs on Wednesdays. The set menu has a smoked cheeseburger, or aged sirloin for a £5 supplement, and the £5 a head at 7.30pm is an entertainment fee.
 
 ![The stage and long dinner tables at The Piano Works, lit red and pink, with the piano on the stage](../../assets/articles/dinner-and-a-show-london/the-piano-works.jpg)
 
-Dinner tables are held for about two hours, and booked tables get priority over the queue. **It is 18+**, and football shirts and sportswear are refused. Farringdon also runs a Saturday bottomless brunch at £55 with two courses.
+Dinner tables are held for about two hours, and booked tables get priority over the queue. Farringdon also runs a Saturday bottomless brunch at £55 with two courses.
 
 ### The Tiroler Hut, Bayswater
 
 *££ · Bayswater · 27 Westbourne Grove, W2 · Cited by 2 sources · [its site](https://www.tirolerhutrestaurant.co.uk)*
 
-An Austrian restaurant where the owner, Josef Friedmann, plays his cowbell show, alongside yodelling and an accordion "Do-Re-Mi". Time Out ranks it fifth of 19 on its quirky restaurants list. Groups eat a party menu at £49 a head. Bookings are by phone (020 7243 9277); ask when the cowbells are on as you book.
+```venue-card
+The show: Cowbells, yodelling and an accordion
+Price: Party menu £49 a head, for groups
+Where: 27 Westbourne Grove, W2 · Bayswater
+Booking: ahead | By phone, 020 7243 9277
+Button: Visit the website | https://www.tirolerhutrestaurant.co.uk
+```
+
+An Austrian restaurant where the owner, Josef Friedmann, plays his cowbell show, alongside yodelling and an accordion "Do-Re-Mi". Time Out ranks it fifth of 19 on its quirky restaurants list. Ask when the cowbells are on as you book.
 
 ![A man in Tyrolean dress lays out cowbells on a red-checked tablecloth for the show at The Tiroler Hut](../../assets/articles/dinner-and-a-show-london/the-tiroler-hut.jpg)
 
@@ -284,40 +463,79 @@ These sell a show first. You buy a ticket at a set time, and dinner is either in
 
 ### 58th Street by The Lost Estate, Peckham
 
+```venue-card
+The show: 1930s speakeasy, live jazz and burlesque
+Price: £74.85, or from £119.85 with six courses
+Takes: About three hours 45 minutes, from 6pm
+Dress code: "1930s luxe": black, white and metallics
+Where: 133 Rye Lane, SE15 · 3 min from Peckham Rye
+Button: Book tickets | https://58thstreet.co.uk/reservations/
+```
+
 <!-- evidence: 58th Street -->
 *£££ · Peckham · 133 Rye Lane, SE15 · Cited by 4 sources · [book](https://58thstreet.co.uk/reservations/)*
 
-A 1930s New York speakeasy show, three minutes from Peckham Rye station, with **three sets of live jazz** from The 58th Street Stompers, burlesque and a story told around you. It lasts about three hours 45 minutes. **Experience-only tickets are £74.85 and the six-course "Park Avenue" dining tickets from £119.85**, so you can see the whole show without the dinner. Evenings start at 6pm (first course 6.30pm, no admission after 7pm), with matinees from noon.
+A New York speakeasy show with **three sets of live jazz** from The 58th Street Stompers, burlesque and a story told around you.**The cheaper ticket is experience-only, and the dining one is called "Park Avenue"**, so you can see the whole show without the dinner. The first evening course is at 6.30pm and there is no admission after 7pm, with matinees from noon.
 
 ![A singer in a feathered headdress and beaded 1920s dress performs at a vintage microphone, with diners at lamplit tables behind](../../assets/articles/dinner-and-a-show-london/58th-street.jpg)
 
-The dress code is "1930s luxe" — black, white and metallics — and it is best suited to over-18s. No photography inside, and late arrivals are held until a break. [Our cabaret guide](/articles/best-cabaret-london/) covers The Lost Estate's other productions, including its Christmas feast.
+It is best suited to over-18s. No photography inside, and late arrivals are held until a break. [Our cabaret guide](/articles/best-cabaret-london/) covers The Lost Estate's other productions, including its Christmas feast.
 
 ### The London Cabaret Club, Holborn
 
 *£££ · Holborn · Victoria House, Bloomsbury Square, WC1B · Cited by 7 sources · [book](https://www.thelondoncabaretclub.com/book-tickets/)*
 
-A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. The regular show is **All About Gatsby**, a Roaring Twenties dining and cabaret evening running to 27 March 2027. **A Gatsby Christmas** runs from 26 November to 19 December, and there is a Great Gatsby New Year's Eve party on 31 December. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
+```venue-card
+The show: All About Gatsby, to 27 March 2027
+Price: £49.50 without food, from £99.50 with dinner
+Dress code: "Smart elegance"
+Good to know: Ages 7 and over
+Where: Victoria House, Bloomsbury Square, WC1B · Holborn
+Booking: ticket | Non-refundable
+Button: Book tickets | https://www.thelondoncabaretclub.com/book-tickets/
+```
+
+A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. **A Gatsby Christmas** runs from 26 November to 19 December, and there is a Great Gatsby New Year's Eve party on 31 December. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
 
 ![Dancers in gold feathered headdresses and capes performing on stage](../../assets/articles/dinner-and-a-show-london/the-london-cabaret-club.jpg)
 
-The dress code is "smart elegance", and the minimum age is 7; under-18s leave before the after-party. Tickets are non-refundable, and changing the date costs £20 a head. [Our cabaret guide](/articles/best-cabaret-london/) has the full breakdown.
+Under-18s leave before the after-party. Changing the date costs £20 a head. [Our cabaret guide](/articles/best-cabaret-london/) has the full breakdown.
 
 ### INCA, Oxford Circus
 
 *Minimum spend · Oxford Circus · 8–9 Argyll Street, W1F · Cited by 4 sources · [book a table](https://www.sevenrooms.com/reservations/incalondon)*
 
-A Latin American restaurant built around a central stage, where singers, dancers and acrobats perform through dinner and come to the tables: samba, tango and a story of the Inca world. It opens from 8pm on Wednesday, Thursday and Sunday and from 7pm on Friday and Saturday. The kitchen is South American with a Nikkei streak: ceviches, tiraditos, maki rolls and a charcoal-grilled T-bone brought to the table in flames.
+```venue-card
+The show: Singers, dancers and acrobats at your table
+What to order: Ceviches, or the flaming T-bone
+Price: Minimum spend
+Opening times: From 8pm Wed, Thu and Sun, 7pm Fri–Sat
+Good to know: 18+, "smart elegant", no sportswear or caps
+Where: 8–9 Argyll Street, W1F · Oxford Circus
+Button: Book a table | https://www.sevenrooms.com/reservations/incalondon
+```
+
+A Latin American restaurant built around a central stage, where singers, dancers and acrobats perform through dinner and come to the tables: samba, tango and a story of the Inca world. The kitchen is South American with a Nikkei streak: ceviches, tiraditos, maki rolls and a charcoal-grilled T-bone brought to the table in flames.
 
 ![INCA's dining room, with tables round a central stage under a canopy of hanging copper tubes](../../assets/articles/dinner-and-a-show-london/inca.jpg)
 
-**INCA runs a minimum spend**, tables are held for two hours, and groups of nine or more eat a set menu. **It is 18+** and the dress code is "smart elegant" — no sportswear, shorts or caps.
+Tables are held for two hours, and groups of nine or more eat a set menu. Shorts are refused too.
 
 ### The Maine Mayfair, Mayfair
 
 *£££ · Mayfair · 6 Medici Court, W1S · Cited by 2 sources · [book a table](https://www.sevenrooms.com/reservations/themainemayfair)*
 
-A Mayfair brasserie with **live jazz on the brasserie stage Tuesday to Saturday and a burlesque show Thursday to Saturday**, then DJs in the Powder Room from 11pm at weekends. It opens every day from 5.30pm. The food is big-ticket: fried buttermilk chicken with Oscietra caviar at £75, sticky short ribs at £30, an angry lobster pasta with a whole lobster at £80, a 1.2kg dry-aged tomahawk at £165. A 15% service charge is added. **It is 18+**, and dress is "smart elegant". For less, weekday lunch in its tavern is £24 for two courses, without the show.
+```venue-card
+The show: Jazz Tue–Sat, burlesque Thu–Sat
+What to order: Sticky short ribs, £30
+Price: £££
+Opening times: Daily from 5.30pm
+Good to know: 18+, "smart elegant"
+Where: 6 Medici Court, W1S · Mayfair
+Button: Book a table | https://www.sevenrooms.com/reservations/themainemayfair
+```
+
+A Mayfair brasserie with a stage in the dining room, then DJs in the Powder Room from 11pm at weekends. The food is big-ticket: fried buttermilk chicken with Oscietra caviar at £75, an angry lobster pasta with a whole lobster at £80, a 1.2kg dry-aged tomahawk at £165. A 15% service charge is added. For less, weekday lunch in its tavern is £24 for two courses, without the show.
 
 ![A trumpeter performs on the brasserie stage at The Maine under a large crystal chandelier, with diners at nearby tables](../../assets/articles/dinner-and-a-show-london/the-maine-mayfair.jpg)
 
@@ -325,17 +543,35 @@ A Mayfair brasserie with **live jazz on the brasserie stage Tuesday to Saturday 
 
 *£££ · Embankment · Playhouse Theatre, Northumberland Avenue, WC2N · [stageside dining](https://kitkat.club/tickets/)*
 
-The West End production of *Cabaret* sells **stageside dining at £85 a head on top of the show ticket**, in pairs, at evening performances: canapés and cocktails at a table in the stalls 45 minutes before curtain, cleared before the show starts. It is a meal before the show, not during it, and [our cabaret guide](/articles/best-cabaret-london/) covers the production.
+```venue-card
+The show: The West End production of Cabaret
+Price: Stageside dining £85 a head, on top of the ticket
+Good to know: Sold in pairs, at evening performances
+Where: Playhouse Theatre, Northumberland Avenue, WC2N · Embankment
+Button: See tickets | https://kitkat.club/tickets/
+```
+
+The West End production of *Cabaret* sells **stageside dining**: canapés and cocktails at a table in the stalls 45 minutes before curtain, cleared before the show starts. It is a meal before the show, not during it, and [our cabaret guide](/articles/best-cabaret-london/) covers the production.
 
 ### Sarastro, Drury Lane
 
 *££ · Covent Garden · 126 Drury Lane, WC2B · Cited by 5 sources · #19 of 19, Time Out · [book a table](https://cloudeu01.avenista.net/SarastroRestaurant/Bookings/sarastro)*
 
-A theatrical Turkish-Mediterranean restaurant behind the Theatre Royal, with its tables in gilded opera boxes, and live acts **Thursday to Sunday evenings**: 70s and 80s nights, a Marilyn Monroe tribute and gypsy swing on Thursdays, Latin on Fridays, Rat Pack or ABBA tributes on Saturdays, and **opera with a string quartet on Sundays**. Shows start at 8pm, 8.30pm for the tributes. There is no entertainment charge, but on music nights tables under six must order at least two courses from the menu, which runs from Akçaabat köfte at £26.95 to rack of lamb at £37.50.
+```venue-card
+The show: Tributes and Latin, with opera on Sundays
+What to order: Akçaabat köfte, £26.95
+Price: ££, no entertainment charge
+Opening times: Shows Thu–Sun at 8pm, tributes 8.30pm
+Good to know: Over-14s only from 7pm, Thu–Sat
+Where: 126 Drury Lane, WC2B · Covent Garden
+Button: Book a table | https://cloudeu01.avenista.net/SarastroRestaurant/Bookings/sarastro
+```
+
+A theatrical Turkish-Mediterranean restaurant behind the Theatre Royal, with its tables in gilded opera boxes, and live acts **Thursday to Sunday evenings**: 70s and 80s nights, a Marilyn Monroe tribute and gypsy swing on Thursdays, Latin on Fridays, Rat Pack or ABBA tributes on Saturdays, and **opera with a string quartet on Sundays**. On music nights tables under six must order at least two courses from the menu, which runs up to rack of lamb at £37.50.
 
 ![Sarastro's long dining room, with gilded opera-box balconies and a table laid down the centre](../../assets/articles/dinner-and-a-show-london/sarastro.jpg)
 
-It is over-14s only from 7pm on Thursday to Saturday. The balcony is up a narrow staircase unsuited to heels. [Our cabaret guide](/articles/best-cabaret-london/) has more on it.
+The balcony is up a narrow staircase unsuited to heels. [Our cabaret guide](/articles/best-cabaret-london/) has more on it.
 
 ---
 
@@ -347,7 +583,16 @@ A cast, a script and dinner as part of the plot. The entries say which ones want
 
 *££ · Bloomsbury · President Hotel, 56–60 Guilford Street, WC1N · Cited by 2 sources · [its site](https://www.interactivetheatre.com.au/faulty-towers-the-dining-experience/)*
 
-Basil, Sybil and Manuel serve you a three-course set menu in a Bloomsbury hotel over two hours. You are a hotel guest, not an audience, so you will be spoken to and roped in. Prices rise through the week: **from £65.50 on a Wednesday to £88.50 on a Saturday evening**, dinner included and drinks extra. Nut allergies must be flagged 72 hours ahead, and the show contains a peanut gag. Book on [Ticketmaster](https://theatre.ticketmaster.co.uk/book/1GLTR-faulty-towers-the-dining-experience-in-londons-west-end-2024/). [Our immersive guide](/articles/immersive-experiences-london/) has more on how much it asks of you.
+```venue-card
+The show: Basil, Sybil and Manuel serve you
+Price: £65.50 on a Wednesday to £88.50 on a Saturday evening
+Takes: Two hours, over three courses
+Good to know: Flag nut allergies 72 hours ahead
+Where: President Hotel, 56–60 Guilford Street, WC1N
+Button: Visit the website | https://www.interactivetheatre.com.au/faulty-towers-the-dining-experience/
+```
+
+The set menu is served in a Bloomsbury hotel. You are a hotel guest, not an audience, so you will be spoken to and roped in. Prices rise through the week, with dinner included and drinks extra. The show contains a peanut gag. Book on [Ticketmaster](https://theatre.ticketmaster.co.uk/book/1GLTR-faulty-towers-the-dining-experience-in-londons-west-end-2024/). [Our immersive guide](/articles/immersive-experiences-london/) has more on how much it asks of you.
 
 ![Manuel, in a white waiter's jacket, walks between diners at numbered tables in a hotel function room, with Sybil and Basil behind](../../assets/articles/dinner-and-a-show-london/faulty-towers.jpg)
 
@@ -355,7 +600,17 @@ Basil, Sybil and Manuel serve you a three-course set menu in a Bloomsbury hotel 
 
 *££ · Bethnal Green · Arch 63, Pedley Street, E1 · Cited by 2 sources · [its site](https://themurderexpress.com/bethnalgreen/)*
 
-A 1937 dining car in a railway arch, seven minutes from Bethnal Green station, where the current production, *Part Deux: The Jewel of the Empire*, puts a diamond on board and you solve the murder over three courses — the published example is asparagus velouté, chicken breast with peppercorn sauce and a chocolate brownie. It lasts two hours from the moment the doors open; drinks are extra. The producers want you in character, so dress for dinner. **Children of 5 to 14 are allowed only at shows starting before 8pm.** There are three steps up into the train, with a ramp for most wheelchairs if you ask ahead.
+```venue-card
+The show: Solve a murder in a 1937 dining car
+What to order: Three courses, included; drinks extra
+Price: ££
+Takes: Two hours
+Good to know: Ages 5 to 14 only before 8pm
+Where: Arch 63, Pedley Street, E1 · 7 min from Bethnal Green
+Button: Visit the website | https://themurderexpress.com/bethnalgreen/
+```
+
+The train is in a railway arch, and the current production, *Part Deux: The Jewel of the Empire*, puts a diamond on board and you solve the murder over three courses — the published example is asparagus velouté, chicken breast with peppercorn sauce and a chocolate brownie. The two hours start the moment the doors open. The producers want you in character, so dress for dinner. The age rule goes by the show's start time. There are three steps up into the train, with a ramp for most wheelchairs if you ask ahead.
 
 ![A waiter in a waistcoat and bow tie serves a dish to diners in the train-carriage dining car, with a landscape projected in the windows](../../assets/articles/dinner-and-a-show-london/the-murder-express.jpg)
 
@@ -363,7 +618,16 @@ A 1937 dining car in a railway arch, seven minutes from Bethnal Green station, w
 
 *£££ · Victoria · Taj 51 Buckingham Gate, SW1E · Cited by 3 sources · [book](https://booking.lepetitchef.com/londont/)*
 
-A projection, not a performer: an animated chef six centimetres tall cooks each course on your plate before the real one arrives, over about two hours. The Classic and Vegetarian menus are £139 a head, the Grand menu £149, and a Juniors menu for 6 to 12-year-olds £69, all plus 12.5% service. Arrive 30 minutes early; you may share a table with other guests, and gluten-free needs 48 hours' notice. Dress is smart casual with closed shoes.
+```venue-card
+The show: An animated chef cooks on your plate
+Price: £139 or £149, children aged 6 to 12 £69
+Takes: About two hours
+Dress code: Smart casual, closed shoes
+Where: Taj 51 Buckingham Gate, SW1E · Victoria
+Button: Book tickets | https://booking.lepetitchef.com/londont/
+```
+
+A projection, not a performer: an animated chef six centimetres tall cooks each course on your plate before the real one arrives. The Classic and Vegetarian menus are the £139 ones and the Grand menu £149, all plus 12.5% service. Arrive 30 minutes early; you may share a table with other guests, and gluten-free needs 48 hours' notice.
 
 ![A tiny animated chef projected onto a dinner plate, among projected kitchen tools on the table](../../assets/articles/dinner-and-a-show-london/le-petit-chef.jpg)
 
@@ -371,7 +635,16 @@ A projection, not a performer: an animated chef six centimetres tall cooks each 
 
 *££ · Kensal Green and Moorgate · Parlour, 5 Regent Street, NW10 · Cited by 2 sources · [tickets](https://www.tastefilm.co.uk/get-tickets)*
 
-A film on screen and a multi-course menu cooked to match it, course by course, as the scenes arrive: burgers, shakes and "an adrenaline shot" for *Pulp Fiction* over five courses. The Christmas run includes *Home Alone*, *Elf*, *Love Actually* (seven courses) and *The Nightmare Before Christmas* (six), and the price depends on the film. It runs at Parlour, Jesse Dunford Wood's gastropub in Kensal Green, and at The Refinery Citypoint opposite Moorgate station. There is no live cast. *Pulp Fiction* carries its film's 18 rating.
+```venue-card
+The show: A film with a course for each scene
+What to order: Burgers and shakes, for Pulp Fiction
+Price: Depends on the film
+Where: Parlour, 5 Regent Street, NW10; The Refinery Citypoint, Moorgate
+Booking: ticket
+Button: Book tickets | https://www.tastefilm.co.uk/get-tickets
+```
+
+A film on screen and a multi-course menu cooked to match it, course by course, as the scenes arrive: burgers, shakes and "an adrenaline shot" for *Pulp Fiction* over five courses. The Christmas run includes *Home Alone*, *Elf*, *Love Actually* (seven courses) and *The Nightmare Before Christmas* (six). It runs at Parlour, Jesse Dunford Wood's gastropub in Kensal Green, and at The Refinery Citypoint opposite Moorgate station. There is no live cast. *Pulp Fiction* carries its film's 18 rating.
 
 ![A table laid with themed cocktails and a starter in front of the screen during a Taste Film dinner](../../assets/articles/dinner-and-a-show-london/taste-film.jpg)
 
@@ -379,7 +652,17 @@ A film on screen and a multi-course menu cooked to match it, course by course, a
 
 *£££ · North Greenwich · The O2 · Cited by 3 sources · [book](https://mammamiatheparty.com/london/tickets/)*
 
-A Greek taverna set inside The O2, where a Sandi Toksvig story plays out around, above and below the tables over a four-course Greek sharing menu — mezze, lamb stifado and slow-cooked beef, a dessert plate with baklava and orange ravani — and then the room becomes an ABBA disco. It lasts about four hours. **Tier C, with a view restricted by pillars, is £120 off-peak and £154 peak; Tier A is £213 to £246.** Drinks are extra, tables are pre-allocated and you may share with strangers. Minimum age 5. Tickets are on sale to 4 April 2027.
+```venue-card
+The show: A story among the tables, then an ABBA disco
+What to order: Four-course Greek sharing menu, included
+Price: £120 to £246; drinks extra
+Takes: About four hours
+Good to know: Ages 5 and over; you may share a table
+Where: The O2 · North Greenwich
+Button: Book tickets | https://mammamiatheparty.com/london/tickets/
+```
+
+A Greek taverna set inside The O2, where a Sandi Toksvig story plays out around, above and below the tables over a four-course Greek sharing menu — mezze, lamb stifado and slow-cooked beef, a dessert plate with baklava and orange ravani — and then the room becomes an ABBA disco. **Tier C, with a view restricted by pillars, is £120 off-peak and £154 peak; Tier A is £213 to £246.** Tables are pre-allocated. Tickets are on sale to 4 April 2027.
 
 ![Looking down on the Greek taverna set of Mamma Mia! The Party, with diners at long tables, balconies and a fountain](../../assets/articles/dinner-and-a-show-london/mamma-mia-the-party.jpg)
 
@@ -401,16 +684,34 @@ None of London's comedy clubs is a restaurant, so these are the ways to eat and 
 
 *£ · Dalston · 117 Kingsland High Street, E8 · Cited by 2 sources · [book](https://dalstonsuperstore.com/drag-brunch/)*
 
-A drag brunch **every Saturday and Sunday**, with rotating hosts performing through the afternoon, for **£8 a head including a mimosa cocktail or a soft drink** on arrival. Walk-ins are welcome but not guaranteed a table, and the booking widget takes parties up to 14. It is the cheapest ticket on this page.
+```venue-card
+The show: Drag brunch, Saturday and Sunday
+Price: £8 a head with a mimosa or a soft drink
+Where: 117 Kingsland High Street, E8 · Dalston
+Booking: easy | Walk-ins welcome, but no table guaranteed
+Button: Book a table | https://dalstonsuperstore.com/drag-brunch/
+```
+
+Rotating hosts perform through the afternoon, and the drink comes on arrival. The booking widget takes parties up to 14. It is the cheapest ticket on this page.
 
 ![The tiled bar and wooden booths inside Dalston Superstore, under a skylight](../../assets/articles/dinner-and-a-show-london/dalston-superstore.jpg)
 
 ### Ginger's Big Drag Brunch, Liverpool Street
 
+```venue-card
+The show: Drag, games and quizzes, Saturday 1pm to 4pm
+Price: £53.94 upstairs, £59.34 downstairs
+Included: Two courses and 90 minutes of bottomless drinks
+Good to know: Over-18s only
+Where: 10–11 Austin Friars, EC2N · 5 min from Liverpool Street
+Booking: ahead | Saturdays sell out
+Button: Book tickets | https://www.designmynight.com/london/whats-on/daytime/gingers-big-drag-bottomless-brunch
+```
+
 <!-- evidence: Ginger's Big Drag Brunch -->
 *££ · City · Balls Brothers, 10–11 Austin Friars, EC2N · Cited by 2 sources · [book](https://www.designmynight.com/london/whats-on/daytime/gingers-big-drag-bottomless-brunch)*
 
-Ms Ginger Phlappage and her drag squad run games, quizzes and dance numbers **every Saturday from 1pm to 4pm**, five minutes from Liverpool Street. The ticket is two courses with 90 minutes of bottomless Prosecco, mimosas or bellinis, **£53.94 upstairs or £59.34 downstairs**; dessert is vanilla cheesecake or a chocolate pot. It is over-18s only. Saturdays sell out, and groups of ten or more should email to avoid booking fees. If you are planning a hen party, [our hen do guide](/articles/hen-do-london/) prices the alternatives.
+Ms Ginger Phlappage and her drag squad run the games and dance numbers at Balls Brothers. The bottomless drinks are Prosecco, mimosas or bellinis; dessert is vanilla cheesecake or a chocolate pot. Groups of ten or more should email to avoid booking fees. If you are planning a hen party, [our hen do guide](/articles/hen-do-london/) prices the alternatives.
 
 ![A drag performer sings on the staircase at Balls Brothers while the brunch crowd, some in pink cowboy hats, cheers](../../assets/articles/dinner-and-a-show-london/gingers-big-drag-brunch.jpg)
 
@@ -418,11 +719,26 @@ Ms Ginger Phlappage and her drag squad run games, quizzes and dance numbers **ev
 
 *££ · Shoreditch · 1–5 Curtain Road, EC2A · Cited by 2 sources · [book](https://www.designmynight.com/london/bars/shoreditch/queen-of-hoxton/drag-bingo-bottomless-brunch)*
 
-A drag bingo brunch across three floors of a Shoreditch bar with a rooftop, **every Saturday from 2pm to 6pm**, with drag hosts, bingo, games and bottomless bubbles or mimosa cocktails from £43.20. A later drag and disco day party, from 4.30pm, is £5.50 entry without the brunch. It is 18+, with no hoodies, trainers or sportswear. [Our bottomless brunch guide](/articles/bottomless-brunch-london/) compares it with the brunches that come without a show.
+```venue-card
+The show: Drag bingo brunch, Saturday 2pm to 6pm
+Price: From £43.20 with bottomless drinks
+Good to know: 18+, no hoodies, trainers or sportswear
+Where: 1–5 Curtain Road, EC2A · Shoreditch
+Button: Book tickets | https://www.designmynight.com/london/bars/shoreditch/queen-of-hoxton/drag-bingo-bottomless-brunch
+```
+
+A drag bingo brunch across three floors of a Shoreditch bar with a rooftop. The drinks are bubbles or mimosa cocktails, and there are games as well as bingo. A later drag and disco day party, from 4.30pm, is £5.50 entry without the brunch.  [Our bottomless brunch guide](/articles/bottomless-brunch-london/) compares it with the brunches that come without a show.
 
 ### House Gospel Choir brunch, Islington
 
 *££ · Angel · Angel Central, 21 Parkfield Street, N1*
+
+```venue-card
+The show: The choir, noon and 3pm, 20 December 2026
+Price: ££
+Where: Angel Central, 21 Parkfield Street, N1 · Angel
+Booking: ticket | Sold through Ticketmaster
+```
 
 The House Gospel Choir performs a brunch at O2 Academy Islington in Angel Central on **Sundays 13 and 20 December 2026**, with **two sittings, at noon and 3pm**. Tickets are sold through Ticketmaster. Soul Mama, on the floor above, runs its own themed live-music brunches on other weekends, from soul and Lovers Rock to Afrobeats, so check you are booking the choir; its programme is on its [brunches page](https://www.soulmama.co.uk/brunches).
 
@@ -432,7 +748,16 @@ The House Gospel Choir performs a brunch at O2 Academy Islington in Angel Centra
 
 *££ · London Bridge · St Thomas's Church, 9a St Thomas Street, SE1 · Cited by 3 sources · [its site](https://amazinggraceldn.com/london-bridge/)*
 
-A bar and restaurant inside a Grade II-listed former church. Its brunch is not a gospel brunch: the weekend **Born Again Brunch, Saturday and Sunday from noon to 4pm**, is a two-course set menu with bottomless drinks and **live acoustic sets from 2pm to 4pm**, from £22 on a Saturday. The Canary Wharf branch runs its own Saturday brunch with live entertainment. It is 18+ and casual.
+```venue-card
+The show: Acoustic sets, weekends 2pm to 4pm
+What to order: Two courses with bottomless drinks
+Price: From £22 on a Saturday
+Good to know: 18+ and casual
+Where: St Thomas's Church, 9a St Thomas Street, SE1
+Button: Visit the website | https://amazinggraceldn.com/london-bridge/
+```
+
+A bar and restaurant inside a Grade II-listed former church. Its brunch is not a gospel brunch: the weekend **Born Again Brunch, Saturday and Sunday from noon to 4pm**, has a set menu. The Canary Wharf branch runs its own Saturday brunch with live entertainment.
 
 ![A guitarist sings on the stage of Amazing Grace, a former church, with the venue's name projected behind him](../../assets/articles/dinner-and-a-show-london/amazing-grace.jpg)
 
@@ -457,7 +782,17 @@ A bar and restaurant inside a Grade II-listed former church. Its brunch is not a
 
 *££ · Westminster · Westminster Pier, SW1A · [its site](https://www.cityexperiences.com/london/city-cruises/)*
 
-City Cruises runs the Thames dinner sailings from Westminster Pier. Its **dinner cruise** sails nightly at 7.45pm for three hours, three British courses with live singers and dancing; a VIP upgrade adds Champagne, front seats, canapés and a cheeseboard. Its **jazz dinner cruise** puts a jazz band on the same route over three courses, on selected dates, not nightly. The **murder mystery dinner cruise**, with actors running a whodunnit at your table, leaves from **Tower Millennium Pier, not Westminster**, at 8pm for three hours on selected nights, at £109 a head on its January 2027 dates. All three are for ages 13 and over.
+```venue-card
+The show: Live singers and dancing, nightly at 7.45pm
+What to order: Three British courses
+Price: ££; the murder mystery cruise is £109 in January
+Takes: Three hours
+Good to know: Ages 13 and over
+Where: Westminster Pier, SW1A
+Button: Visit the website | https://www.cityexperiences.com/london/city-cruises/
+```
+
+City Cruises runs the Thames dinner sailings from Westminster Pier. Its **dinner cruise** is the nightly one; a VIP upgrade adds Champagne, front seats, canapés and a cheeseboard. Its **jazz dinner cruise** puts a jazz band on the same route over three courses, on selected dates, not nightly. The **murder mystery dinner cruise**, with actors running a whodunnit at your table, leaves from **Tower Millennium Pier, not Westminster**, at 8pm for three hours on selected nights, at £109 a head on its January 2027 dates.
 
 GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=dinner-and-a-show-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour Thames dinner cruise with a live performance and dancing</a> from £79. Our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the dinner sailings, window tables and the Bustronome dinner bus, and our [Thames cruises guide](/articles/thames-river-cruises-london/) covers the cheaper lunch cruise that passes the same landmarks.
 
