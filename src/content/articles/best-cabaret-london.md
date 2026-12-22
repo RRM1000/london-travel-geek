@@ -146,7 +146,7 @@ The Black Cat Cabaret price is the full price through the venue's own ticketing 
 
 ```venue-card
 What it is: Cabaret and variety theatre, 192 seats
-Price: From £16; Christmas show £35 to £50
+Price: From £16; Christmas show from £30
 Ages: Vary by show; 16 and over at Christmas
 Step-free: Yes, throughout
 Where: 6 Walker's Court, W1F 0BT · Tottenham Court Road or Leicester Square
@@ -162,11 +162,11 @@ Button: Book the Christmas show | https://underbellyboulevard.com/tickets/sophie
 
 **The former Boulevard Theatre, with a bar and a studio alongside the main house**, programmed like a year-round Edinburgh Fringe venue.
 
-Runs go from a single night to three months, several shows a night, and the programme is booked through **10 January 2027**. The cheapest seats are for Fringe transfers, and the Christmas show — Sophie's Surprise Christmas Party, 13 November to 10 January — is **£35 in the stalls and £50 ringside**, where the ringside price includes front-row seats and complimentary fizz. It runs 90 minutes with a 20-minute interval, and the 9.30pm "Sophie's Lates" run 70 minutes straight through. A separate bar programme — Bar Burlesque, Bar Jams, Bar Icons, Bar Sounds — runs alongside the theatre.
+Runs go from a single night to three months, several shows a night, and the programme is booked through **10 January 2027**. The cheapest seats are for Fringe transfers, and the Christmas show — Sophie's Surprise Christmas Party, 13 November to 10 January — is **from £30 including the booking fee**. It runs 90 minutes with a 20-minute interval, and the 9.30pm "Sophie's Lates" run 70 minutes straight through. A separate bar programme — Bar Burlesque, Bar Jams, Bar Icons, Bar Sounds — runs alongside the theatre.
 
 **Group discounts:** £2 off per ticket for five or more with the code FESTFRIENDS, and 15% off for ten or more.
 
-Access: **wheelchair accessible throughout, with accessible toilets on the first and second floors** that have fixed and drop-down rails, and accessible seating on request. **Age limits vary by show rather than being set venue-wide**, so check the individual listing. Sophie's Surprise Christmas Party starts at £30 including the booking fee.
+Access: **wheelchair accessible throughout, with accessible toilets on the first and second floors** that have fixed and drop-down rails, and accessible seating on request. **Age limits vary by show rather than being set venue-wide**, so check the individual listing.
 
 ### Soho Theatre
 
@@ -407,7 +407,7 @@ Booking: nobookings | Nothing is sold in advance
 
 *7 Duncannon Street, WC2N 4JF · Charing Cross · standing*
 
-The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tuesdays** 8.30–10.30pm; **Miss Penny's Cash, Cards and Cabaret on Wednesdays** 8–10.30pm; alternating **Wheel of Wonder Karaoke with Miss Moppe and Martha D'Arthur Spills The Tea on Thursdays** 8.30–10.30pm; **Friday Follies** 8pm to midnight; **all-day cabaret on Saturdays** from 4.30pm to 12.30am; and **The Sunday Sips** 5–8pm. It has traded under this name since 1991 and opens 12:00 to 23:00 daily.
+The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tuesdays** 8.30–10.30pm; **Miss Penny's Cash, Cards and Cabaret on Wednesdays** 8–10.30pm; alternating **Wheel of Wonder Karaoke with Miss Moppe and Martha D'Arthur Spills The Tea on Thursdays** 8.30–10.30pm; **Friday Follies** 8pm to midnight; **all-day cabaret on Saturdays** from 4.30pm to 12.30am; and **The Sunday Sips** 5–8pm. It has traded under this name since 1991. It opens at noon, or 1pm on Friday, and closes at 11pm Monday to Wednesday, midnight on Thursday, 1am on Friday and Saturday and 9pm on Sunday. Last entry on Friday and Saturday is midnight.
 
 ### Freedom Bar Soho
 

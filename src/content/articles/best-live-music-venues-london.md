@@ -20,7 +20,7 @@ faq:
   - q: "Which London music venues are historic buildings?"
     a: "The Roundhouse is a circular Victorian railway turning shed. KOKO is a gilded Victorian theatre reopened after a fire. Union Chapel in Islington is a Grade I listed working church. MOTH Club in Hackney is a veterans' social club with a gold tinsel stage curtain. And the 100 Club on Oxford Street has had live music in it since 1942."
   - q: "How do I find gigs in London?"
-    a: "Most of these venues publish their own listings and sell direct, which is cheaper than resale. Cafe OTO, the Shacklewell Arms and MOTH Club all run several nights a week and rarely sell out far ahead."
+    a: "Most of these venues publish their own listings and sell direct, which is cheaper than resale. Cafe OTO, the Shacklewell Arms and MOTH Club all run several nights a week and rarely sell out weeks ahead."
   - q: "What is the biggest music venue in London?"
     a: "The O2 Arena in Greenwich at 20,000, followed by OVO Arena Wembley. For a room where you can still see the stage clearly, O2 Academy Brixton holds around 5,000."
 ---
@@ -72,7 +72,7 @@ London's music rooms are mostly buildings that were something else first — a r
 | **The 100 Club** | about 350 | Oxford Street | Basement, live music since 1942 | Usually £10–£25; pillars block some views |
 | **Ronnie Scott's** | main room, plus 140 upstairs | Soho | Seated jazz club with food | Main shows £40–£65; the 11.15pm late show is £12 |
 | **Jazz Cafe** | about 440 | Camden | Soul, funk and jazz every night | Book a balcony table to sit and eat |
-| **MOTH Club** | about 200 | Hackney | Veterans' club, tinsel curtain | Cheap tickets that go quickly |
+| **MOTH Club** | about 200 | Hackney | Veterans' club, tinsel curtain | Cheap tickets, rarely sold out weeks ahead |
 | **Cafe OTO** | about 150 | Dalston | Free jazz and experimental | £8–£20 and rarely sold out, so decide on the day |
 
 ## Live music every night
@@ -382,7 +382,7 @@ Nearest station: Dalston Kingsland, a few minutes away
 
 ```venue-card
 What it is: Veterans' club with a gold-tinsel curtain
-Price: Cheap tickets that go quickly
+Price: Cheap tickets, rarely sold out weeks ahead
 Best time: Weeknights, if you want room to move
 Capacity: Around 200
 Nearest station: Hackney Central, five minutes away
