@@ -65,11 +65,23 @@ faq:
 
 ### Community Sauna Baths
 
+```venue-card
+What it is: Wood-fired saunas and plunges, not-for-profit
+Price: From £11 an hour; concessions from £5
+How long: One or two hours
+Cold plunge: 3°C to 15°C
+Bring: Swimwear and two towels
+Where: 80 Eastway, Hackney Wick, E9 5JH
+Also at: Camberwell, Peckham, Stratford and Walthamstow
+Booking: ahead
+Button: Book a session | https://www.community-sauna.co.uk/book
+```
+
 *Hackney Wick (Eastway Baths, 80 Eastway, E9 5JH), Camberwell, Peckham, Stratford and Walthamstow*
 
-**A not-for-profit with wood-fired and electric saunas and cold plunges at every site except Peckham, started in the car park of Eastway Baths in 2021.** Hackney Wick, the flagship, has six wood-fired saunas and one electric, with plunges from 3°C to 15°C in whisky barrels and tubs. You move between heat and cold as often as you like, and most people do two or three rounds. It is a sober, phone-free space.
+**It started in the car park of Eastway Baths in 2021, and has wood-fired and electric saunas and cold plunges at every site except Peckham.** Hackney Wick, the flagship, has six wood-fired saunas and one electric, with plunges in whisky barrels and tubs. You move between heat and cold as often as you like, and most people do two or three rounds. It is a sober, phone-free space.
 
-**Prices at Hackney Wick, weekdays:** £11 for an hour at peak, £17.40 for 90 minutes at peak and £13.30 for two hours off-peak; weekends are £13.50 for an hour and £22 for two. Concessions start at £5 for people on low incomes, students and NHS workers. Bring swimwear and two towels, one to sit on; a small towel rents for £2. Toplessness is optional for everyone at Hackney Wick, with the waist down covered. Women-only sessions run before some slots, and Hackney Wick runs a trans sauna on Mondays every other month. [Book at community-sauna.co.uk](https://www.community-sauna.co.uk/book).
+**Prices at Hackney Wick, weekdays:** £11 for an hour at peak, £17.40 for 90 minutes at peak and £13.30 for two hours off-peak; weekends are £13.50 for an hour and £22 for two. Concessions are for people on low incomes, students and NHS workers. One of the towels is to sit on; a small one rents for £2. Toplessness is optional for everyone at Hackney Wick, with the waist down covered. Women-only sessions run before some slots, and Hackney Wick runs a trans sauna on Mondays every other month.
 
 ![The Art Deco front of the old Hackney Wick public baths at 80 Eastway, with the words Public Baths over red double doors marked Women and Men](../../assets/articles/saunas-cold-plunge-london/eastway-baths-hackney-wick.jpg)
 
@@ -81,15 +93,38 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *340 North End Road, SW6 1NB · 228 Upper Richmond Road, SW15 6TG*
 
+```venue-card
+What it is: One big sauna and four cold plunges
+Price: £17 off-peak, £22 peak
+How long: 75 minutes
+Temperatures: 85 to 90°C, then 3 to 10°C
+Ages: 16 and over
+Where: 340 North End Road, SW6 1NB · Fulham Broadway
+Also at: 228 Upper Richmond Road, SW15 6TG · Putney
+Booking: ahead | Headcount is capped
+Button: Book a session | https://www.pulseclubsauna.com/book
+```
+
 ![Three wooden cold-plunge tubs against a brick wall, with temperature signs of 5 and 10 degrees.](../../assets/articles/saunas-cold-plunge-london/pulse-club-fulham-and-putney.jpg)
 
 *The cold plunge tubs at Pulse Club, North End Road. Photo: [Jamie Harries](https://maps.google.com/maps/contrib/107162099383922040498) on Google Maps.*
 
-**One big sauna at 85 to 90°C and four cold plunges from 3 to 10°C, in 75-minute sessions with a capped headcount.** Most sessions are free-roam: you move between the heat and the cold at your own pace, enough for three or four rounds. There is no dress code beyond swimwear, which is worn at all times, and the club supplies towels. The minimum age is 16. Sessions are mixed unless the timetable says otherwise, and women-only and silent sessions are on it.
+**Most sessions are free-roam**: you move between the heat and the cold at your own pace, enough for three or four rounds. There is no dress code beyond swimwear, which is worn at all times, and the club supplies towels. Sessions are mixed unless the timetable says otherwise, and women-only and silent sessions are on it.
 
-**£17 off-peak (before 5pm on weekdays) and £22 at peak.** A three-session intro pack is £39. Both clubs open 7am to 9pm daily, with a later 11:30am start on Wednesdays at Fulham and Tuesdays at Putney. Putney is two minutes from Putney station and Fulham a short walk from Fulham Broadway. [Book at pulseclubsauna.com](https://www.pulseclubsauna.com/book).
+**Off-peak means before 5pm on weekdays.** A three-session intro pack is £39. Both clubs open 7am to 9pm daily, with a later 11:30am start on Wednesdays at Fulham and Tuesdays at Putney. Putney is two minutes from its station and Fulham a short walk from Fulham Broadway.
 
 ### Sauna Social Club, Peckham
+
+```venue-card
+What it is: Two Finnish-style saunas and four ice baths
+Price: £14.99 to £34.99
+How long: 50 minutes to two hours
+Best night: Friday or Saturday, for the DJs
+Special sessions: Aufguss, breathwork and sound healing
+Where: Railway arch, Brayards Road, Peckham
+Booking: ahead
+Button: Book a session | https://www.saunasocialclub.co.uk/book
+```
 
 *Railway arch, Brayards Road, Peckham*
 
@@ -97,29 +132,51 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *The lounge at Sauna Social Club, Brayards Road, Peckham. Photo: [Noor Adel](https://maps.google.com/maps/contrib/114426513703257162813) on Google Maps.*
 
-**Two Finnish-style saunas, very hot with water buckets, and four ice baths at different temperatures, then a "listening lounge" with tea and a snack.** On Friday and Saturday nights and every other Sunday, DJs and live musicians play in the lounge and the sound is streamed into the downstairs sauna. Thursday evenings are Aufguss, a German ritual where an in-house Sauna Master pours ice mixed with essential oils over the hot stones to make a burst of steam.
+**The saunas are very hot, with water buckets, the ice baths are at different temperatures, and afterwards there is a "listening lounge" with tea and a snack.** On Friday and Saturday nights and every other Sunday, DJs and live musicians play in the lounge and the sound is streamed into the downstairs sauna. Thursday evenings are Aufguss, a German ritual where an in-house Sauna Master pours ice mixed with essential oils over the hot stones to make a burst of steam.
 
-**£14.99 for the 50-minute Essential session, £24.99 for the 1 hour 40 minute Social session** and for Ambient (70 minutes) and Aufguss, and £34.99 for the two-hour Creative Wellbeing session with breathwork or sound healing. One of the two saunas is for chatting and the other is silent. [Book at saunasocialclub.co.uk](https://www.saunasocialclub.co.uk/book); the [Peckham guide](/articles/peckham-area-guide/) has the rest of the street.
+**£14.99 for the 50-minute Essential session, £24.99 for the 1 hour 40 minute Social session** and for Ambient (70 minutes) and Aufguss, and £34.99 for the two-hour Creative Wellbeing session with breathwork or sound healing. One of the two saunas is for chatting and the other is silent. The [Peckham guide](/articles/peckham-area-guide/) has the rest of the street.
 
 ### Arc, Canary Wharf
 
+```venue-card
+What it is: Guided classes in a 60-person sauna
+Price: £49 for a three-class intro pack
+Cold plunge: Rows of ice baths
+Evenings: Arc After Dark, with a DJ
+Bring: Swimwear; two towels are provided
+Where: Minus Level 2, 1 Crossrail Place, E14 5AR · Canary Wharf
+Booking: ahead
+Button: Book a class | https://www.arc-community.com/book-now
+```
+
 *Minus Level 2, 1 Crossrail Place, E14 5AR*
 
-**A sauna that holds 60 people, rows of ice baths and a lounge, run as guided classes, free-flow sessions and evening socials.** The classes, such as Morning Warrior or Sleep Reset, combine breathwork and sound with the heat and cold. Evening "Arc After Dark" is a sauna party with a DJ. Bring your own swimwear; Arc provides two towels, one for the sauna and one for the shower.
+**As well as the classes there are free-flow sessions and evening socials, and a lounge.** The classes, such as Morning Warrior or Sleep Reset, combine breathwork and sound with the heat and cold. "Arc After Dark" is a sauna party. One of the towels is for the sauna and one for the shower.
 
-**A three-class intro pack costs £49.** Book classes and free-flow sessions at [arc-community.com](https://www.arc-community.com/book-now). Our [Canary Wharf guide](/articles/canary-wharf-area-guide/) covers the estate.
+Our [Canary Wharf guide](/articles/canary-wharf-area-guide/) covers the estate.
 
 ### Rooftop Saunas, Hackney and Brixton
 
 *Netil Corner, London Fields, E8 · International House, Brixton*
 
+```venue-card
+What it is: A private cabin, with shared plunges
+Price: From £11 a head for 30 minutes
+How long: 30, 60 or 90 minutes
+Group size: Up to four
+Ages: Over-18s only
+Where: Netil Corner, London Fields, E8 · International House, Brixton
+Booking: ahead | Cancel up to 24 hours before
+Button: Book Hackney | https://rooftopsaunas.com/locations/hackney/
+```
+
 ![A timber sauna cabin with two benches and a window looking over the London skyline.](../../assets/articles/saunas-cold-plunge-london/rooftop-saunas-hackney-and-brixton.jpg)
 
 *A sauna cabin at Rooftop Saunas. Photo: [Rooftop Saunas Brixton](https://maps.google.com/maps/contrib/115135788410068469681) on Google Maps.*
 
-**Private aspen cabins, each with its own shower, plus a private cool-down room on the 60- and 90-minute slots, and shared outdoor cold plunges and waterfall buckets on the roof.** The Hackney roof looks over the city between Broadway Market and Victoria Park. You book a cabin for up to four, so you only share the plunges. The site is strictly for over-18s.
+**The cabins are aspen, each with its own shower, with a private cool-down room on the 60- and 90-minute slots. The cold plunges and waterfall buckets are outdoors on the roof.** The Hackney roof looks over the city between Broadway Market and Victoria Park.
 
-**From £11 a head for 30 minutes**, based on four people on a weekday before 4pm; a solo 30-minute slot is £20, and 60 and 90 minutes cost from £16.50 and £22 a head. Evenings and weekends cost half as much again. Bring two towels. You can reschedule or cancel up to 24 hours before. [Hackney bookings](https://rooftopsaunas.com/locations/hackney/) · [Brixton bookings](https://rooftopsaunas.com/locations/brixton/).
+**The lowest price is for four people on a weekday before 4pm**; a solo 30-minute slot is £20, and 60 and 90 minutes cost from £16.50 and £22 a head. Evenings and weekends cost half as much again. Bring two towels. The Brixton roof has [its own booking page](https://rooftopsaunas.com/locations/brixton/).
 
 ## On the water
 
@@ -131,29 +188,64 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *The Lensbury, Broom Road, Teddington, TW11 9NU · The Mitre Hotel, Hampton Court Road, East Molesey, KT8 9BN*
 
+```venue-card
+What it is: A sauna on a Thames pontoon
+Price: £20; Hampton Court £25 at peak
+How long: 50 minutes
+Cold plunge: An ice bath at 8°C
+Group size: Up to eight
+Where: The Lensbury, Broom Road, Teddington, TW11 9NU
+Also at: The Mitre Hotel, East Molesey, KT8 9BN
+Booking: ahead | 24 hours' notice for a refund
+Button: Book a session | https://www.temzfloatingsaunas.com/book-now-/
+```
+
 ![A barrel sauna and two metal cold-plunge tubs on a floating deck on the Thames.](../../assets/articles/saunas-cold-plunge-london/temz-teddington-and-hampton-court.jpg)
 
 *The floating sauna and plunge tubs at TEMZ, on the Thames. Photo: [Tom Curran](https://maps.google.com/maps/contrib/112684359425110392903) on Google Maps.*
 
-**A sauna and an ice bath fixed to a pontoon on the non-tidal Thames, with panoramic river views and the boat rocking gently under you.** The ice bath is kept at 8°C, and most people spend two to three minutes in it before going back to the heat. Changing rooms and showers are on site. Take swimwear, a towel and water, and in winter plenty of layers for afterwards.
+**The river is non-tidal here, the views are panoramic and the boat rocks gently under you.** Most people spend two to three minutes in the ice bath before going back to the heat. Changing rooms and showers are on site. Take swimwear, a towel and water, and in winter plenty of layers for afterwards.
 
-**£20 for a 50-minute open session at Teddington**, which you can book as a non-member of The Lensbury; at Hampton Court it is £20 off-peak and £25 at peak. Open sessions take up to eight people. Private hire is £120 for up to eight at Teddington. A full refund needs 24 hours' notice. [Book at temzfloatingsaunas.com](https://www.temzfloatingsaunas.com/book-now-/). Combine it with [Hampton Court Palace](/articles/hampton-court-palace-guide/) or [Richmond](/articles/richmond-area-guide/).
+**You can book Teddington without being a member of The Lensbury**, and private hire there is £120 for up to eight. Combine it with [Hampton Court Palace](/articles/hampton-court-palace-guide/) or [Richmond](/articles/richmond-area-guide/).
 
 ### Skuna, Canary Wharf
 
+```venue-card
+What it is: Wood-fired sauna boats in the dock
+Price: From £15 a head
+How long: 60 minutes
+Temperatures: 70 to 90°C, then 3 to 6°C
+Group size: 14 on one boat, seven on the other
+Ages: 16 and over, with an adult
+Where: West India Quay, North Dock
+Booking: ahead
+Button: Book a session | https://bookings.skunaboats.com/
+```
+
 *West India Quay, North Dock*
 
-**Wood-fired sauna boats docked at West India Quay at 70 to 90°C, with 3 to 6°C cold plunges on a rooftop and a cold bucket shower.** The larger boat seats 14 and the smaller seven; sessions are 60 minutes, shared or private, with DJ-curated music. Heated changing rooms and lockers are on site, and robes, towels and sauna hats are sold there. Teenagers of 16 and over are welcome with an adult.
+**The cold plunges are on a rooftop, and there is a cold bucket shower.** Sessions are shared or private, with DJ-curated music. Heated changing rooms and lockers are on site, and robes, towels and sauna hats are sold there.
 
-**A shared drop-in session is from £15 a head**, and a monthly membership with unlimited shared sessions is £49. Hire the larger sauna privately for £195 on a weekday or £225 at the weekend. [Book at skunaboats.com](https://bookings.skunaboats.com/). Nearby: the [Canary Wharf guide](/articles/canary-wharf-area-guide/).
+**A monthly membership with unlimited shared sessions is £49.** Hire the larger sauna privately for £195 on a weekday or £225 at the weekend. Nearby: the [Canary Wharf guide](/articles/canary-wharf-area-guide/).
 
 ## Banyas and bathhouses
 
 ### Banya No.1, Hoxton
 
+```venue-card
+What it is: A Russian steam room and cedar plunge pool
+Price: £40 off-peak, £50 peak
+How long: 90 minutes
+Opening times: 9:30 to 22:30 daily
+Ages: 8 and over
+Where: 17 Micawber Street, N1 7TB
+Booking: ahead | 72 hours' notice for a refund
+Button: Book a session | https://gobanya.co.uk/banya-sessions/
+```
+
 *17 Micawber Street, N1 7TB*
 
-**A Russian banya: a light steam room, highly humid but with fine, light steam rather than heavy droplets, then a cedar plunge pool or bucket showers, then a table with tea and Eastern European food.** Banya No.1 has been in Hoxton since 2012. The signature is parenie, where a steam master (banshchik in Russian) works the steam over you with bundles of leafy twigs, called veniks, followed by the plunge. Order it as an add-on. A felt hat, to borrow or buy there, protects your head from the heat.
+**The steam is highly humid but fine and light rather than heavy droplets. After it come the plunge pool or bucket showers, then a table with tea and Eastern European food.** Banya No.1 has been in Hoxton since 2012. The signature is parenie, where a steam master (banshchik in Russian) works the steam over you with bundles of leafy twigs, called veniks, followed by the plunge. Order it as an add-on. A felt hat, to borrow or buy there, protects your head from the heat.
 
 ![A collage of Banya No.1: oak veniks in a wooden tub, parenie on the bench, the cedar plunge pool, bucket showers and a table laid with food and drink](../../assets/articles/saunas-cold-plunge-london/banya-no1.jpg)
 
@@ -161,15 +253,26 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 **In December:** Private Banya Taiga, for groups of up to 10, runs evening ritual sessions through December from £99 a person. From 19 December to 1 January, peak prices apply to every public session.
 
-**£40 off-peak or £50 at peak for the 90-minute Sauna & Plunge session.** Swimwear is essential in mixed sessions, and you can buy it at reception (£14 shorts, £18 bikini). Nudity is allowed in single-sex sessions, in the wet zone only: women-only on Monday from 9:30 to 12:30, men-only on Tuesday from 19:00 and Friday from 15:30. Children from 8 are admitted. Open 9:30 to 22:30 daily. Cancel up to 72 hours before for a full refund. [Book at gobanya.co.uk](https://gobanya.co.uk/banya-sessions/).
+**The prices are for the Sauna & Plunge session.** Swimwear is essential in mixed sessions, and you can buy it at reception (£14 shorts, £18 bikini). Nudity is allowed in single-sex sessions, in the wet zone only: women-only on Monday from 9:30 to 12:30, men-only on Tuesday from 19:00 and Friday from 15:30.
 
 ### The Finnish Church, Rotherhithe
 
+```venue-card
+What it is: A traditional Finnish sauna
+Price: £12 a head; private from £25 for two
+How long: One hour
+Opening days: Wednesday to Sunday
+House rules: No soap, perfume or glass bottles
+Where: 33 Albion Street, SE16 7HZ · Rotherhithe
+Booking: ahead | Cancel 24 hours ahead
+Button: Book a session | https://FinnishChurchSauna.as.me/
+```
+
 *33 Albion Street, SE16 7HZ*
 
-**A traditional Finnish sauna in the church that serves London's Finns, open Wednesday to Sunday.** You throw water on the hot stones for the löyly, the burst of steam, and sit on a small towel. Soap and perfumes are not allowed inside, and glass bottles are banned. The sauna closes for a few weeks a year for events and maintenance.
+**The sauna is in the church that serves London's Finns.** You throw water on the hot stones for the löyly, the burst of steam, and sit on a small towel. It closes for a few weeks a year for events and maintenance.
 
-**Public sessions are £12 a head for an hour**, and a private sauna is from £25 for two people in the week and £28 at the weekend, plus £10 for each extra person. Cancel at least 24 hours ahead. [Book through the church](https://FinnishChurchSauna.as.me/). The [Bermondsey guide](/articles/bermondsey-area-guide/) covers the neighbourhood.
+**A private sauna for two is £28 at the weekend**, and each extra person is £10. The [Bermondsey guide](/articles/bermondsey-area-guide/) covers the neighbourhood.
 
 ![The front of the Finnish Church in Rotherhithe, a pale stone building with a flag, on Albion Street](../../assets/articles/saunas-cold-plunge-london/finnish-church-rotherhithe.jpg)
 
@@ -177,15 +280,26 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 ### Porchester Spa, Bayswater
 
+```venue-card
+What it is: A 1920s Turkish bath, sauna and plunge
+Price: £31.95, £17.60 seniors and concessions
+Opening times: 10am to 9:30pm, weekends to 8pm
+Men: Monday, Wednesday and Saturday
+Women: Tuesday, Thursday and Friday
+Mixed: Sunday
+Where: Queensway, W2 5HS · Bayswater
+Booking: ahead | Opens five days ahead
+```
+
 *The Porchester Centre, Queensway, W2 5HS*
 
 ![A vaulted hall with arches, loungers and a chequered floor.](../../assets/articles/saunas-cold-plunge-london/porchester-spa-bayswater.jpg)
 
 *The relaxation hall at Porchester Spa, Queensway. Photo: [Mal333](https://maps.google.com/maps/contrib/102552929449038277782) on Google Maps.*
 
-**London's oldest spa, in a 1920s building, with two steam rooms, a Turkish bath of three rooms of rising heat, a sauna up to 92°C and a plunge pool.** Everyone Active runs it with Westminster City Council. The facilities are for over-18s, and you bring your own clean towel. The cafe takes card only.
+**London's oldest spa is in the Porchester Centre. The Turkish bath is three rooms of rising heat, there are two steam rooms, and the sauna goes up to 92°C.** Everyone Active runs it with Westminster City Council. The facilities are for over-18s, and you bring your own clean towel. The cafe takes card only.
 
-**£31.95 for an adult entry**, £17.60 for seniors and concessions. The decider is the day: men on Monday, Wednesday and Saturday, women on Tuesday, Thursday and Friday, and mixed only on Sunday. Open 10am to 9:30pm on weekdays and to 8pm at weekends, and the last entry is two hours before closing. Book on the Everyone Active app or website; casual bookings open five days ahead. The [Paddington guide](/articles/paddington-area-guide/) covers Bayswater.
+**Pick the day first**, because only Sunday is mixed. Last entry is two hours before closing. Book on the Everyone Active app or website. The [Paddington guide](/articles/paddington-area-guide/) covers Bayswater.
 
 ## At a lido
 
@@ -193,9 +307,20 @@ For where to eat afterwards, see our [Hackney guide](/articles/hackney-area-guid
 
 *Gordon House Road, Hampstead Heath · Gospel Oak station is a 3-minute walk*
 
-**A 60-metre unheated outdoor pool, open all year, with a sauna beside it in the winter season.** The sauna reopened on Saturday 17 October 2026 and runs until May, in one-hour sessions. It runs at 7am, 8am, 9am, 10am, 11am and 12pm from autumn to early spring, with evening sessions at 6pm and 7pm on Mondays, Wednesdays, Thursdays and Fridays in the later weeks. You wear swimwear and sit on a towel; wetsuits are not allowed.
+```venue-card
+What it is: A winter sauna beside an unheated lido
+Price: £7, plus a £5 swim ticket
+How long: One hour
+Season: 17 October 2026 until May
+Ages: 18 and over
+Where: Gordon House Road · Gospel Oak, a 3-minute walk
+Booking: nobookings | Sold in person, 15 minutes before
+Button: Visit the lido's page | https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido
+```
 
-**£7 for the sauna on top of a swim ticket, which is £5 for an adult in winter.** The sauna ticket cannot be bought without a swim ticket. Sauna tickets are sold in person only, by the user, in the 15 minutes before each session, and only 30 are sold. You must be 18 or over. The lido's [page on the City of London site](https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido) has the current times. For the ponds and the rest of the heath, see our [Hampstead guide](/articles/hampstead-area-guide/) and the [best parks and gardens in London](/articles/best-parks-gardens-london/). For the other lidos and the Heath's ponds, see our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/).
+**The pool is 60 metres long and open all year.** Sauna sessions run at 7am, 8am, 9am, 10am, 11am and 12pm from autumn to early spring, with evening sessions at 6pm and 7pm on Mondays, Wednesdays, Thursdays and Fridays in the later weeks. You wear swimwear and sit on a towel; wetsuits are not allowed.
+
+**The sauna ticket cannot be bought without a swim ticket.** You have to buy it yourself, and only 30 are sold for each session. The lido's page has the current times. For the ponds and the rest of the heath, see our [Hampstead guide](/articles/hampstead-area-guide/) and the [best parks and gardens in London](/articles/best-parks-gardens-london/). For the other lidos and the Heath's ponds, see our guide to [outdoor swimming in London](/articles/outdoor-swimming-london/).
 
 ![The red-brick Art Deco front of Parliament Hill Lido, with the word Lido over the entrance and a bicycle at the rail](../../assets/articles/saunas-cold-plunge-london/parliament-hill-lido.jpg)
 
