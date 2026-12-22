@@ -121,7 +121,7 @@ What to order: Pork souvlaki, £5, then Middle White pork belly, £17
 Price: £20 to £40 a head
 Good for: A counter seat facing the grill
 Where: 2–4 Bedale Street, SE1 9AL
-Booking: walk-in | Mostly walk-in 5pm to 9.30pm; a few bookings
+Booking: walk-in | Mostly, 5pm to 9.30pm; a few tables book 14 days ahead
 Button: Book a table | https://www.sevenrooms.com/explore/agoralondon/reservations/create/search/
 ```
 
@@ -133,7 +133,6 @@ The ground floor of Oma's building, built around a rotisserie spit, with communa
 
 Order skewers by the piece: the **pork souvlaki** comes with oregano, and there is slow-grilled chicken thigh (£7). The **pork belly** is from the spit, and the **lamb adana** flatbread has garlic yoghurt (£12.50). Spreads are £6, and the sesame koulouri pita £4.
 
-The bookings are released 14 days ahead.
 
 ### Tsiakkos & Charcoal, Maida Vale — Time Out's number one
 
@@ -237,7 +236,7 @@ Start with the **spanakopita pastel de nata** (£5) and the **potato pita from t
 What to order: Dolmades and moussaka
 Price: £20 to £40 a head
 Opening times: Noon to 10.30pm
-Good for: Large portions; try the lunch menu
+Portions: Large
 Where: 23 Pratt Street, NW1 0BG
 Booking: ahead | By email
 Button: Visit the website | https://www.andystaverna.com/
@@ -448,10 +447,10 @@ The suvlaki comes as skewers from the charcoal, and the octopus with Santorini f
 ```venue-card
 What to order: A prawn saganaki flatbread
 Price: £20 to £40 a head
-Good for: An easy table at 4.30pm
+Best time: 4.30pm, for an easy table
 The room: Crayons on paper tablecloths
 Where: 19 Willow Street, EC2A 3HU
-Booking: walk-in | Tables held back; also online
+Booking: easy | Online; tables held back for walk-ins
 Button: Book a table | https://www.lagana.london/reservations
 ```
 
@@ -606,7 +605,6 @@ The dress code rules out beachwear too.
 What to order: Meatballs with smoked yoghurt
 Price: £80 and over a head
 Set menu: £39 or £44, Mon–Fri noon to 4.30pm
-Good for: Painted ceilings and Damien Hirst statues
 Where: 1 Mount Street, W1K 3NA
 Button: Visit the website | https://bacchanalia.co.uk/
 ```
@@ -646,7 +644,6 @@ Family restaurants, mostly in Camden, Bayswater and Belsize Park, where Greek-Cy
 ```venue-card
 What to order: Koubes, then lamb souvlaki
 Price: £20 to £40 a head
-Good for: A family-run taverna on three floors
 Where: 83 Bayham Street, NW1 0AG
 Booking: ahead | By phone, 020 7267 7322
 ```
@@ -738,7 +735,6 @@ The mixed meze and the sheftalia are Reddit's orders.
 ```venue-card
 What to order: Prawns saganaki, or sea bass
 Price: £20 to £40 a head
-Good for: A short menu
 Where: 56–60 Rosebery Avenue, EC1R 4RR
 ```
 

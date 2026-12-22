@@ -105,7 +105,7 @@ On Sundays it serves roasts only.
 ```venue-card
 What to order: Hand-cut, dry-aged steak
 Halal: Fully, on its own word
-Also: British classics
+Also on the menu: British classics
 Where: Stratford, E15 4QZ, a few minutes from the Elizabeth line
 ```
 
@@ -123,7 +123,7 @@ Opening times: Tue–Sat noon to 10pm, Sun noon to 8pm
 Closed: Mondays
 Where: 41 Bramley Road, Notting Hill, W10 6SZ
 Booking: ahead
-Button: Visit the pub's site | https://cue-point.co.uk/
+Button: Visit the website | https://cue-point.co.uk/
 ```
 
 The restaurant is The Garden Bar, Grill & Smokehouse. Director **Mursal Saiq's Afghan heritage runs through the branding, the ethos and the recipes**, and head chef **Joshua Moroney** brings smoked barbecue technique drawn from Argentinian, Texan, Afghan, Guyanese and Brazilian traditions. In practice that means **brisket burnt ends and hot link sausages served alongside torshi**, the Afghan pickles. Time Out opens its halal guide with it.
@@ -204,7 +204,7 @@ Where: Branches across London and beyond
 Button: Book a table | https://www.pizzapilgrims.co.uk/bookings
 ```
 
-Named by four of the eight lists in this pass.
+Named by four of the eight halal lists.
 
 The company describes the spicy turkey pepperoni it sources as its halal solution, and says its cheese is halal, which rules out animal rennet. **"Halal Options Available" is flagged branch by branch** on its locations list rather than applied to the company as a whole. The pizza is Neapolitan.
 

@@ -104,7 +104,6 @@ The sorbet list changes; in winter 2026 it includes bitter chocolate, pistachio,
 *137 Albion Road, N16 · Cited by 2 sources*
 
 ```venue-card
-What to order: A cone
 Price: £
 Where: 137 Albion Road, N16
 Booking: walk-in
@@ -232,7 +231,7 @@ New Row closes at 10.30pm Tuesday to Thursday, 11.30pm Friday and Saturday and 8
 ```venue-card
 What to order: Banana split, cornflake or dulce de leche
 Opening times: Daily
-Good to know: Two flavours to a cone, any number to a cup
+Flavours: Two to a cone, any number to a cup
 Where: 166 Pavilion Road; also Soho
 Button: Visit the website | https://www.icecreamunion.com/
 ```
@@ -250,12 +249,9 @@ Supplying restaurants since 2006, and making its own nut pastes, fruit juices, r
 ```venue-card
 What to order: Bronte pistachio, or Piedmont hazelnut
 Price: £
-Seating: A counter, not a parlour
 Where: Phoenicia Food Hall, 186 Kentish Town Road
 Booking: walk-in
 ```
-
-*Inside Phoenicia Food Hall, 186 Kentish Town Road*
 
 A Kentish Town counter selling gelato from a family business whose founder, Donato Caliendo, was born near Naples in 1846 and made gelato in Clerkenwell from the 1880s.
 
@@ -273,8 +269,8 @@ A Kentish Town counter selling gelato from a family business whose founder, Dona
 
 ```venue-card
 What to order: Miso peanut butter and dark chocolate chip
-Opening times: Saturday 10–5 and Sunday 11–5, until 20 December
-Closed: January and February
+Opening times: Saturday 10am to 5pm, Sunday 11am to 5pm
+Closed: 21 December to the end of February
 Good for: Vegans, with everything on an oat-milk base
 Where: Haynes Lane Courtyard
 ```
@@ -333,7 +329,7 @@ The ice cream is served at its scoop bars in Battersea, Greenwich and Oxford.
 
 ```venue-card
 What to order: A bilog, a milk bun stuffed with ube ice cream
-Good to know: Ube runs out regularly and early
+Best time: Early, as the ube runs out
 Where: 91 Kentish Town Road and 32 Newport Court
 Button: Visit the website | https://mamasonsdirtyicecream.com/
 ```

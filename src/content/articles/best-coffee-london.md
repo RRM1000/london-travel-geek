@@ -5,7 +5,7 @@ description: "London's best independent coffee — the roaster trading since 197
 heroImage: "../../assets/articles/best-coffee-london/rosslyn-coffee-exterior.jpg"
 heroImageAlt: "The corner shopfront of Rosslyn Coffee on London Wall, with two customers on the outside bench holding takeaway cups"
 publishedAt: 2026-08-23
-updatedAt: 2026-10-26
+updatedAt: 2026-12-22
 reviewBy: 2027-01-25
 sites: [london]
 canonicalSite: london
@@ -22,7 +22,7 @@ faq:
   - q: "Where can I sit down and work in a London coffee shop?"
     a: "Caravan in Clerkenwell and WatchHouse have room and power. Rosslyn and Monmouth's Borough shop deliberately do not — they are counters, and standing is the format."
   - q: "What is Redemption Roasters?"
-    a: "A coffee company whose beans are roasted inside prisons by people it then trains and employs on release. The business exists to reduce reoffending."
+    a: "A coffee company that trains people as baristas in prison and employs them on release, across eleven London shops. The business exists to reduce reoffending. Its beans have been roasted in Wembley, rather than inside prisons, since December 2025."
 ---
 
 London's specialty coffee is antipodean by descent: the flat white, the counter format and most of the early shops came from Australia and New Zealand.
@@ -35,7 +35,7 @@ This guide covers **independents**, not chains; the chains are compared in [Lond
 > - **The training centre:** **Prufrock** on Leather Lane, walk-in and open seven days.
 > - **Australian-run:** **Kaffeine** in Fitzrovia, with a food counter and limited seats. Counter service, no bookings.
 > - **The Victorian lavatory:** **The Attendant** in Fitzrovia, with about a dozen seats. Better for a stop than a long stay.
-> - **The prison roaster:** **Redemption Roasters** on Lamb's Conduit Street, which trains and employs prison leavers. Closed Sundays.
+> - **The prison-leaver roaster:** **Redemption Roasters** on Lamb's Conduit Street, which trains and employs prison leavers. Open seven days.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements and no chains. Where a shop roasts its own we say so.
@@ -109,7 +109,7 @@ Price: £
 Opening times: Mon–Fri 7.30am to 4.30pm, Sat 8am to 5pm, Sun 9am to 5pm
 Best time: Mid-morning
 Where: Leather Lane · 3 min from Chancery Lane
-Booking: walk-in | Walk-in only
+Booking: walk-in
 Button: Visit the website | https://www.prufrockcoffee.com/
 ```
 
@@ -189,7 +189,7 @@ Known for: Moving from New Zealand to Hammersmith
 Price: £
 Seating: Small, so expect to stand at busy moments
 Where: Hammersmith · 8 min from Barons Court
-Booking: walk-in | Walk-in only
+Booking: walk-in
 Button: Visit the website | https://carbonkopi.com/
 ```
 
@@ -238,7 +238,7 @@ Sixteen minutes from Borough, so pair it with Bermondsey Street rather than maki
 
 ```venue-card
 What to eat: A full kitchen, all day
-Price: £
+Price: ££
 Seating: A big industrial room, with space to work
 Where: 11–13 Exmouth Market, EC1R 4QD · 10 min from Farringdon
 Booking: ahead | At weekends, when brunch runs long
@@ -262,14 +262,14 @@ Angel is about as far as Farringdon.
 *£ · 7 min from Russell Square*
 
 ```venue-card
-Known for: Beans roasted inside prisons
+Known for: Training and employing prison leavers
 Price: £
-Closed: Sunday
+Opening times: Mon–Fri 7am to 5pm, Sat–Sun 8am to 5pm
 Where: 84b Lamb's Conduit Street, WC1N 3LR · 7 min from Russell Square
 Booking: nobookings | Walk-in
 ```
 
-The beans are **roasted inside prisons** by people the company then trains and employs on release. The company exists to reduce reoffending.
+The company **trains people as baristas in prison** and employs them on release, to reduce reoffending. This was its first shop. The beans have been roasted in Wembley since December 2025, no longer inside prisons.
 
 ![A cappuccino in a blue cup](../../assets/articles/best-coffee-london/redemption-roasters.jpg)
 
@@ -277,7 +277,7 @@ The beans are **roasted inside prisons** by people the company then trains and e
 
 Five minutes from Holborn and close to the [British Museum](/articles/british-museum-guide/).
 
-**Walk down Lamb's Conduit Street.** Half-pedestrianised and independent end to end, with Noble Rot and Honey & Co on the same short run. **Most of it closes on Sundays.**
+**Walk down Lamb's Conduit Street.** Half-pedestrianised and independent end to end, with Noble Rot and Honey & Co on the same short run. **Most of the street closes on Sundays**, though Redemption doesn't.
 
 ---
 
@@ -394,7 +394,7 @@ Button: Visit the website | https://catalyst.coffee/
 
 A Scandinavian-style room a few streets from Prufrock.
 
-**Do the three together.** Catalyst, Prufrock and Redemption Roasters are within about ten minutes of each other around Leather Lane and Lamb's Conduit Street, and all three keep weekday hours — so this is a Tuesday morning rather than a Sunday one.
+**Do the three together.** Catalyst, Prufrock and Redemption Roasters are within about ten minutes of each other around Leather Lane and Lamb's Conduit Street. Catalyst shuts at weekends, so go on a weekday morning.
 
 ![A flat white with heart latte art in a glass cup](../../assets/articles/best-coffee-london/catalyst.jpg)
 

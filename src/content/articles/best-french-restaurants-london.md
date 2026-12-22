@@ -170,7 +170,7 @@ The house dish is on the menu alongside **coq au vin**, **bœuf bourguignon** an
 
 ```venue-card
 What to order: Pressed duck, five courses
-Price: £250 a head, for two or more
+Duck menu: £250 a head, for two or more
 Opening times: Lunch Tue–Fri, dinner Tue–Sat
 Christmas: Shuts after lunch on 23 December, reopens 8 January 2027
 Where: Gray's Inn Road
@@ -438,7 +438,7 @@ After the January break it reopens on the evening of the 19th.
 What to order: French-leaning dishes to share
 Price: £40 to £70 a head; Saturday set lunch £45
 Opening times: Dinner Tue–Sat, lunch Saturday
-Good to know: Alcohol only with food
+Drinks: Alcohol only with food
 Where: Acton Mews, Haggerston
 Booking: ahead | Up to 60 days ahead; a few seats for walk-ins
 Button: Book a table | https://www.sevenrooms.com/reservations/planque

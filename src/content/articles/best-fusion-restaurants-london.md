@@ -15,7 +15,7 @@ tags: [restaurants, fusion restaurants, Nikkei, Indo-Chinese, Japanese-Italian, 
 draft: false
 faq:
   - q: "What is the best fusion restaurant in London?"
-    a: "Fatt Pundit, the Indo-Chinese restaurant in Soho and Covent Garden, is named by more sources than anything else in this pass: eight of twenty-eight. Angelina in Dalston, which cooks a Japanese-Italian set menu, is next with seven. The only judged awards in the set go to two Korean-European kitchens: Sollip in Bermondsey holds a Michelin star and Cálong in Stoke Newington a Bib Gourmand, both in the 2026 guide."
+    a: "Fatt Pundit, the Indo-Chinese restaurant in Soho and Covent Garden, is named by more sources than anything else here: eight of twenty-eight. Angelina in Dalston, which cooks a Japanese-Italian set menu, is next with seven. The only judged awards in the set go to two Korean-European kitchens: Sollip in Bermondsey holds a Michelin star and Cálong in Stoke Newington a Bib Gourmand, both in the 2026 guide."
   - q: "What is Nikkei food?"
     a: "The cooking of the Japanese families who settled in Peru: Japanese knife work and technique applied to Peruvian ingredients, so raw fish arrives in lime, chilli and ají amarillo rather than soy. In London, Chotto Matte in Soho, Ayllu in Paddington and Bamboo Mat in Stratford and Canary Wharf are built on it."
   - q: "What is Indo-Chinese food?"
@@ -115,13 +115,13 @@ What to order: The kondate, the only menu
 Price: £74 a head, plus 15% service
 Opening times: Dinner daily, lunch Sat–Sun
 How long: About two hours
-Good to know: Can't cater for soya, allium or chilli allergies
+Allergies: Can't cater for soya, allium or chilli
 Where: 56 Dalston Lane, E8 3AH
 Booking: ahead | Weeks ahead at weekends
 Button: Book a table | https://www.sevenrooms.com/explore/angelina/reservations/create/search/
 ```
 
-A family-owned room. Three of the five fusion lists in this pass name it. Michelin files it under "Italian and Japanese", one of only two London restaurants with that label, and Time Out gave it four stars.
+A family-owned room. Three of the five fusion lists name it. Michelin files it under "Italian and Japanese", one of only two London restaurants with that label, and Time Out gave it four stars.
 
 ![The black-fronted shopfront of Angelina on Dalston Lane, with the name in white script above the windows and gold script on the glass](../../assets/articles/best-fusion-restaurants-london/angelina-dalston-lane.jpg)
 
@@ -137,7 +137,7 @@ A **kondate** is the Japanese idea of composing a meal as a sequence. The menu o
 What to order: Moo tarte tatin, made with daikon radish
 Price: Dinner £152, lunch £78
 Opening times: Dinner Wed–Sat, lunch Fri–Sat
-Good to know: No gluten-free or dairy-free diets
+Dietary: No gluten-free or dairy-free diets
 Where: Unit 1, 8 Melior Street, SE1 3QP
 Booking: hard | Released on the 1st of each month, two months ahead
 Button: Book a table | https://booking.resdiary.com/widget/Standard/Sollip/19413
@@ -165,7 +165,7 @@ Booking: ahead | Some tables always kept for walk-ins
 Button: Book a table | https://www.sevenrooms.com/explore/calong/reservations/create/search/
 ```
 
-Joo Young Won, formerly of Galvin at Windows, runs this 30-cover neighbourhood room, cooking "Korean & European inspired dishes using the best of British seasonal ingredients". **The Good Food Guide is the only source in this pass that files a restaurant under "Korean Fusion"**, and it is this one; Michelin gives it a Bib Gourmand, its mark for good cooking at a moderate price.
+Joo Young Won, formerly of Galvin at Windows, runs this 30-cover neighbourhood room, cooking "Korean & European inspired dishes using the best of British seasonal ingredients". **The Good Food Guide is the only source here that files a restaurant under "Korean Fusion"**, and it is this one; Michelin gives it a Bib Gourmand, its mark for good cooking at a moderate price.
 
 ![Bentwood chairs and small wooden tables against an exposed brick chimney breast at Cálong, with a globe wall light and a shelf of natural wine bottles](../../assets/articles/best-fusion-restaurants-london/calong-dining-room.jpg)
 
@@ -181,7 +181,7 @@ Michelin notes that the **JFC** has been on the menu since the first day. After 
 What to order: Black cod caramelised with miso, £45
 Price: Sushi from £8 a piece; service 15%
 Best seats: The counter, facing the chefs
-Good to know: No under-10s after 7pm, no drinks-only tables
+House rules: No under-10s after 7pm, no drinks-only tables
 Where: 41A South Audley Street, W1K 2PS
 Booking: ahead | Up to 60 days ahead
 Button: Book a table | https://www.bardespres.com/london-book-a-table/
@@ -233,7 +233,7 @@ The express lunch runs noon to 5pm.
 What to order: Tuna seviche, £22, and black cod anticucho, £34
 Price: £80 and over a head; Covent Garden lunch £29.50
 Dress code: Smart casual
-Paying: Card only
+Payment: Card only
 Good for: The view, from the 38th and 39th floors
 Where: Heron Tower, 110 Bishopsgate, EC2N 4AY; 35 The Market Building, WC2E 8RF
 Booking: ahead | Up to two months ahead; weeks ahead for weekends
@@ -281,7 +281,7 @@ Start with the raw dishes, which include **bluefin tuna tataki** (£16). The **b
 ```venue-card
 What to order: Pachikay nigiri
 Price: Tasting menu £120, day menu £39
-Good to know: No day menu on Friday or Saturday evenings
+No day menu: Friday and Saturday evenings
 Where: 6 Chepstow Road, W2 5BH
 Booking: ahead | A few days
 Button: Visit the website | https://www.fan-restaurant.com/
@@ -370,7 +370,7 @@ What to order: Kolkata chilli paneer, £11.95
 Price: £20 to £40 a head
 Northwood: From 8.30am for breakfast; closed Monday
 Wembley: Daily
-Good to know: All meat is halal
+Halal: All meat
 Where: Haste Hill Golf Club, HA6 1HN; 299 Harrow Road, Wembley, HA9 6BD
 Booking: ahead
 Button: Book a table | https://bombaychow.co.uk/en/reservation
@@ -417,7 +417,7 @@ The other orders are the **pappardelle with veal and rabbit ragù and a soy-cure
 What to order: Elote ribs, then a spicy pork belly taco
 Price: £20 to £40 a head
 Closed: Monday and Tuesday
-Good to know: Most dishes carry chilli, soy and sesame
+Allergens: Chilli, soy and sesame in most dishes
 Where: Bow Wharf, 221 Grove Road, E3 5SN
 Booking: ahead | More than four book by email
 Button: Book a table | https://www.sevenrooms.com/explore/mexicanseoul/reservations/create/search/
@@ -459,7 +459,7 @@ There is no online booking.
 What to order: Spicy salmon on crispy rice, £23
 Price: £40 to £80 a head
 Open late: To 3am Thu–Sat, in the City
-Good to know: No gluten, nuts or celery on the menu
+Free from: Gluten, nuts and celery
 Where: 2–4 Farmer Street, W8 7SN; 9th Floor, 100 Liverpool Street, EC2M 2AT
 Booking: ahead | A few days
 Button: Book a table | https://www.losmochis.co.uk/reservations
@@ -511,7 +511,7 @@ What to order: Oak-smoked chicken inasal, £16
 Price: Mains £16 to £19
 Brunch: Sat 11am to 3pm, all day Sun to 6pm
 Closed: Monday
-Paying: Card only
+Payment: Card only
 Where: 93 Kentish Town Road, NW1 8NY
 Booking: ahead
 Button: Book a table | https://www.bintangrestaurant.co.uk/reservations
@@ -559,7 +559,7 @@ Price: £20 to £40 a head
 Evening sittings: From 6pm, for two hours, and from 8pm
 Closed: Monday lunchtime
 Children: Welcome, with their own menu and high chairs
-Good to know: All meat is halal
+Halal: All meat
 Where: 18–21 Queensbury Station Parade, HA8 5NR
 Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/regencyclub

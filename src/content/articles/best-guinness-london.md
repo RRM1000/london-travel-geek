@@ -69,7 +69,7 @@ The pubs below are ranked by how many independent guides, critics and Guinness r
 *105 Stoke Newington Church Street, N16 0UD · Stoke Newington station · Cited by 7 sources · Harp Guide 2026 · no bookings*
 
 ```venue-card
-What to know: More than 40 kegs in a normal week
+Guinness sold: More than 40 kegs in a normal week
 Opening times: From noon daily, to 1am Thursday to Saturday
 Music: Trad, every other Thursday and Friday at 9pm
 Outside: A garden at the back

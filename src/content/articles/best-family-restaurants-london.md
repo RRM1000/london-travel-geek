@@ -66,9 +66,9 @@ Most London restaurants will seat a child; these are the ones the lists keep nam
 ```venue-card
 Children's menu: £9.70 for a main, side and drink
 What to order: Murgh malai, or chicken or paneer pau
-Good for: High chairs, and milk warmed on request
+High chairs: Yes, and staff will warm milk
 Where: Covent Garden, King's Cross, Kensington and more
-Booking: ahead | Say how many high chairs
+Booking: easy | Any size before 6pm; say how many high chairs
 Button: Book a table | https://www.dishoom.com/reservations/
 ```
 
@@ -98,7 +98,7 @@ A Danish-Japanese chain that serves sushi alongside yakitori, grilled sticks of 
 ```venue-card
 Children's menu: None; the main menu is for sharing
 What to order: Brunch, or small plates
-Good to know: High chairs at every branch
+High chairs: At every branch
 Where: Granary Building, King's Cross; five more branches
 Booking: ahead | Add a note for a buggy
 Button: Book King's Cross | https://www.sevenrooms.com/explore/caravankingscross/reservations/create/search
@@ -113,7 +113,7 @@ An all-day restaurant with a menu that wanders the world, from brunch to small p
 ```venue-card
 Children's menu: £6.50 with one topping, £8.50 with three
 What to order: Buttermilk stacks, sweet or savoury
-Good to know: Little room for pushchairs
+Pushchairs: Little room
 Where: Flat Iron Square, Borough; Battersea
 Booking: easy | For up to eight; half the tables are for walk-ins
 Button: Visit the website | https://www.wherethepancakesare.com/locations/
@@ -127,13 +127,13 @@ A pancake restaurant: buttermilk stacks, sweet and savoury. The **children's men
 
 ```venue-card
 Children's menu: Half pizza, juice and gelato, 12 and under
-Good for: Pizza-making classes at Canary Wharf, from £33
+Children's class: Pizza-making at Canary Wharf, from £33
 Where: Covent Garden, Soho, King's Cross and many more
-Booking: walk-in | You can always walk in
+Booking: easy | You can always walk in
 Button: Book a table | https://www.pizzapilgrims.co.uk/bookings/
 ```
 
-Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual rooms across London. The **kids' meal**is a half-size margherita with up to two toppings, an orange or apple juice and a scoop of gelato with Nutella. At Canary Wharf it runs **Little Slice pizza-making classes** for children on Sundays, monthly to June 2027.
+Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual rooms across London. The **kids' meal** is a half-size margherita with up to two toppings, an orange or apple juice and a scoop of gelato with Nutella. At Canary Wharf it runs **Little Slice pizza-making classes** for children on Sundays, monthly to June 2027.
 
 ## Heddon Street Kitchen
 
@@ -141,7 +141,7 @@ Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual roo
 
 ```venue-card
 Children's menu: Free for 10 and under with a paying adult
-Good to know: Not on Christmas Day or New Year's Eve
+No offer on: Christmas Day or New Year's Eve
 Where: Heddon Street · 5 min from Piccadilly Circus
 ```
 
@@ -154,7 +154,6 @@ Gordon Ramsay's all-day brasserie on a pedestrian street of restaurants just off
 ```venue-card
 Children: Welcome every day until 7pm, supervised
 What to order: A child-sized Sunday roast
-Good for: A family disco on New Year's Eve
 Where: Walthamstow
 Booking: easy | Some seats kept for walk-ins
 Button: Book a table | https://bigpennysocial.co.uk/book-now
@@ -182,7 +181,7 @@ A fish and chip restaurant styled on a 1950s chippy.
 ```venue-card
 Children's menu: £7.95 with a drink, up to age 8
 What to order: Build-your-own tacos, or a rainbow bowl
-Good to know: Babyccinos are free
+Babyccinos: Free
 Where: Covent Garden, Southbank, Stratford and more
 Button: Book a table | https://www.wahaca.co.uk/booking/
 ```
@@ -196,8 +195,8 @@ Mexican street food: tacos, quesadillas and tostadas in bright, busy rooms. The 
 ```venue-card
 What to order: Xiao long bao, soup dumplings pleated 18 times
 Children's class: Half-term dumpling class, ages 9 to 12, £55
-Good to know: The Canary Wharf class is up stairs only
 Where: Covent Garden, Centre Point, Canary Wharf, King's Cross and Selfridges
+Booking: ahead | Weeks ahead; some tables held for walk-ins
 ```
 
 ![Din Tai Fung's white arched shopfront on a pink-painted building in Covent Garden, with a toddler in a pink coat walking past the entrance](../../assets/articles/best-family-restaurants-london/din-tai-fung-covent-garden.jpg)
@@ -212,7 +211,6 @@ The Taiwanese dumpling restaurant famous for its dumplings, which you can watch 
 ```venue-card
 Children's menu: None
 What to order: Fresh pasta, rolled in the window
-Good for: Pasta after school, at Shoreditch
 Where: Borough Market, Shoreditch and Soho
 Booking: nobookings | At Borough; the others book up to four weeks ahead
 ```
@@ -226,7 +224,7 @@ The pasta is rolled by hand. **At Borough**, join the virtual queue with the QR 
 ```venue-card
 Children's menu: Two courses, £12
 What to order: Chicken goujons, a cheeseburger or mac and cheese
-Good to know: Card only
+Payment: Card only
 Where: One Tower Bridge, by Potters Fields
 Button: Book a table | https://www.sevenrooms.com/reservations/thecoalshedlondon
 ```
@@ -267,7 +265,7 @@ Modern Indian cooking from the team behind The Cinnamon Club, in a converted war
 ```venue-card
 Children's menu: Mains £8, 10 and under
 What to order: Fish, sausages, pizza or tomato pasta
-Good to know: Drinks and desserts £2 each
+Drinks and desserts: £2 each
 Where: Southbank Centre; Wilton Road, Victoria
 Button: Book a table | https://www.giraffe.net/book
 ```
