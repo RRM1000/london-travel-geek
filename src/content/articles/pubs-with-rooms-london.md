@@ -283,7 +283,7 @@ Good for: Clerkenwell's restaurants and Exmouth Market
 
 **Rooms and prices:** [Hotels.com](hotelscom:495213)
 
-A Pub&Rooms pub on Clerkenwell Road, near the Clerks' Well the area is named after. Both are around the corner, and the One Tun, run by the same group, is five minutes' walk away if it is full.
+A Pub&Rooms pub on Clerkenwell Road, near the Clerks' Well the area is named after. Clerkenwell's restaurants and Exmouth Market are around the corner, and the One Tun, run by the same group, is five minutes' walk away if it is full.
 
 ### The Alma, Wandsworth
 
@@ -374,7 +374,7 @@ Late bar: Smith's, until 2am Thu–Sat
 
 **Rooms and prices:** [Hotels.com](hotelscom:398854)
 
-A Young's pub on Shepherd's Bush Road. Smith's is a cocktail bar in the basement. The pub is a three-storey Victorian building overlooking the green it is named after, and it books tables for rugby matches. The Lyric Hammersmith is as close as the Apollo.
+A Young's pub on Shepherd's Bush Road. Smith's is a cocktail bar in the basement. The pub is a three-storey Victorian building overlooking the green it is named after, and it books tables for rugby matches. The Lyric Hammersmith is as near.
 
 ### The Victoria Inn, Peckham
 
@@ -485,7 +485,7 @@ Good for: The Stansted Express and Elizabeth line
 
 **Rooms and prices:** [Hotels.com](hotelscom:543163)
 
-A Fuller's pub on Devonshire Row. The top room has a balcony and a double-ended bath, and guests have a free 24-hour pantry for a late snack. Both lines leave from the station across the road.
+A Fuller's pub on Devonshire Row. The top room has a balcony and a double-ended bath, and guests have a free 24-hour pantry for a late snack. The Stansted Express and the Elizabeth line leave from the station across the road.
 
 ### The Mad Hatter Hotel
 
