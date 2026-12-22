@@ -62,11 +62,29 @@ London's national museums charge no entry. What costs money is a special exhibit
 
 *Free · daily 10:00 to 17:00, Fridays to 20:30 · closed 24 to 26 December*
 
-**The Rosetta Stone, the Parthenon sculptures and the Egyptian mummies are all in the free galleries.** A free timed ticket is recommended; without one, entry depends on capacity and queues are expected. Wheeled suitcases and bags over 40 x 40 x 50 cm are not allowed. The [British Museum guide](/articles/british-museum-guide/) has a one-hour and a two-hour route.
+```venue-card
+Don't miss: Rosetta Stone, Parthenon sculptures and mummies
+Price: Free
+Opening times: Daily 10:00 to 17:00, Fridays to 20:30
+Closed: 24 to 26 December
+Good to know: No wheeled suitcases or large bags
+Booking: free | Timed ticket recommended
+```
+
+**The Rosetta Stone, the Parthenon sculptures and the Egyptian mummies are all in the free galleries.** Without a ticket, entry depends on capacity and queues are expected. Wheeled suitcases and bags over 40 x 40 x 50 cm are not allowed. The [British Museum guide](/articles/british-museum-guide/) has a one-hour and a two-hour route.
 
 ### National Gallery
 
 *Free · daily 10:00 to 18:00, Fridays to 21:00 · closed 24 to 26 December and 1 January*
+
+```venue-card
+Don't miss: Van Gogh's Sunflowers
+Price: Free
+Opening times: Daily 10:00 to 18:00, Fridays to 21:00
+Closed: 24 to 26 December and 1 January
+Best time: Friday evening
+Where: Trafalgar Square
+```
 
 **Trafalgar Square's gallery has the Van Gogh *Sunflowers* and Turner's *The Fighting Temeraire* in free rooms.** Friday evening is the quietest time for the famous paintings. Room 1 has a free display, *Yinka Shonibare and Thomas Gainsborough: A Conversation*, to 7 February 2027. Wheeled luggage is not allowed and the cloakroom charges £3 an item. See the [National Gallery guide](/articles/national-gallery-guide/).
 
@@ -74,23 +92,53 @@ London's national museums charge no entry. What costs money is a special exhibit
 
 *Free · Sunday to Thursday 10:30 to 18:00, Friday and Saturday to 21:00 · closed 24 to 26 December*
 
-**The Tudor portraits, including the Ditchley portrait of Elizabeth I, are in the free rooms on Floor 3.** A free admission ticket is recommended to guarantee entry; the main entrance is on Ross Place. Gillian Wearing's *Spiritual Family* (to 10 January 2027) and Issy Wood's self-portraits (to 28 February 2027) are free displays on Floor 1. See the [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/).
+```venue-card
+Don't miss: The Tudor portraits, on Floor 3
+Price: Free
+Opening times: Sun–Thu 10:30 to 18:00, Fri–Sat to 21:00
+Closed: 24 to 26 December
+Where: Main entrance on Ross Place
+Booking: free | A ticket guarantees entry
+```
+
+**The Tudor portraits, including the Ditchley portrait of Elizabeth I, are in the free rooms on Floor 3.** Gillian Wearing's *Spiritual Family* (to 10 January 2027) and Issy Wood's self-portraits (to 28 February 2027) are free displays on Floor 1. See the [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/).
 
 ### Natural History Museum
 
 *Free · daily 10:00 to 17:50, last entry 17:30 · closed 24 to 26 December*
 
-**Galleries free, queue not.** At weekends and in school holidays you may wait to get in; a free entry ticket, booked online, lets you skip the queue. The [Natural History Museum guide](/articles/natural-history-museum-guide/) says which galleries to start with.
+```venue-card
+Price: Free
+Opening times: Daily 10:00 to 17:50, last entry 17:30
+Closed: 24 to 26 December
+Booking: free | A ticket lets you skip the queue
+```
+
+**Galleries free, queue not.** At weekends and in school holidays you may wait to get in without a ticket, which you book online. The [Natural History Museum guide](/articles/natural-history-museum-guide/) says which galleries to start with.
 
 ### Science Museum
 
 *Free · daily 10:00 to 18:00 · closed 24 to 26 December*
 
-**Free general admission, but book the timed ticket first.** Wonderlab, Power Up and the IMAX are paid; the rest of the galleries are not. The [Science Museum guide](/articles/science-museum-guide/) covers what to pay for and what to skip.
+```venue-card
+Price: Free; Wonderlab, Power Up and IMAX are paid
+Opening times: Daily 10:00 to 18:00
+Closed: 24 to 26 December
+Booking: free | Book the timed ticket first
+```
+
+**General admission covers every gallery except the paid ones.** The [Science Museum guide](/articles/science-museum-guide/) covers what to pay for and what to skip.
 
 ### V&A South Kensington and V&A East
 
 *Free · South Kensington daily 10:00 to 17:45, Fridays to 22:00 · V&A East Museum and Storehouse daily 10:00 to 18:00, Thursdays and Saturdays to 22:00*
+
+```venue-card
+Don't miss: Friday Late, once a month
+Price: Free
+Opening times: South Kensington daily 10:00 to 17:45, Fridays to 22:00
+V&A East: Daily 10:00 to 18:00, Thursdays and Saturdays to 22:00
+```
 
 **Friday Late is a free, drop-in night of performance, film and DJs in the South Kensington galleries**, held on the last Friday of every month except January, May and December. The V&A's two East London sites at Stratford, the East Museum and the Storehouse, are free too. Our [V&A guide](/articles/v-and-a-guide/) has the galleries to start with.
 
@@ -98,19 +146,43 @@ London's national museums charge no entry. What costs money is a special exhibit
 
 *Free · Sunday to Thursday 10:00 to 18:00, Friday and Saturday 10:00 to 21:00*
 
-**The Turbine Hall is free, as is the permanent collection; special exhibitions are paid.** The free tenth-floor viewing level is covered under [views](#free-views). The [Tate Modern guide](/articles/tate-modern-guide/) has the rest.
+```venue-card
+Don't miss: The Turbine Hall
+Price: Free; special exhibitions are paid
+Opening times: Sun–Thu 10:00 to 18:00, Fri–Sat to 21:00
+```
+
+**The permanent collection is free, like the Turbine Hall.** The free tenth-floor viewing level is covered under [views](#free-views). The [Tate Modern guide](/articles/tate-modern-guide/) has the rest.
 
 ### Tate Britain
 
 *Free · daily 10:00 to 18:00 · closed 24 to 26 December*
 
-**Five hundred years of British art and nine rooms of Turner, with no booking.** Millais's *Ophelia* and Sargent's *Carnation, Lily, Lily, Rose* are in the free rooms, and Zineb Sedira's commission fills the Duveen Galleries free to 17 January 2027. The Millbank entrance is closed until 2027, so use the Manton Entrance on Atterbury Street. See the [Tate Britain guide](/articles/tate-britain-guide/).
+```venue-card
+Don't miss: Nine rooms of Turner, and Millais's Ophelia
+Price: Free
+Opening times: Daily 10:00 to 18:00
+Closed: 24 to 26 December
+Where: Manton Entrance on Atterbury Street
+Booking: nobookings
+```
+
+**Five hundred years of British art.** Millais's *Ophelia* and Sargent's *Carnation, Lily, Lily, Rose* are in the free rooms, and Zineb Sedira's commission fills the Duveen Galleries free to 17 January 2027. The Millbank entrance is closed until 2027. See the [Tate Britain guide](/articles/tate-britain-guide/).
 
 ### London Museum, Smithfield
 
 *Free · Sunday to Thursday 10:00 to 18:00, Friday and Saturday to 23:00 · closed 24 to 26 December*
 
-**The old Museum of London, reopened on 28 November 2026 in the Victorian General Market at Smithfield.** The free galleries hold the Lord Mayor's State Coach and the Cheapside Hoard, jewellery and gemstones buried for about 250 years. DJs play on Friday and Saturday nights. A free ticket is recommended in the opening weeks. Our [museums guide](/articles/best-museums-london/#london-museum-smithfield) has more.
+```venue-card
+Don't miss: The Cheapside Hoard and State Coach
+Price: Free
+Opening times: Sun–Thu 10:00 to 18:00, Fri–Sat to 23:00
+Closed: 24 to 26 December
+Where: The General Market, Smithfield
+Booking: free | Ticket recommended in the opening weeks
+```
+
+**The old Museum of London, reopened on 28 November 2026 in the Victorian General Market at Smithfield.** The free galleries hold the Lord Mayor's State Coach and the Cheapside Hoard, jewellery and gemstones buried for about 250 years. DJs play on Friday and Saturday nights. Our [museums guide](/articles/best-museums-london/#london-museum-smithfield) has more.
 
 ### More free museums, in a line each
 
@@ -138,7 +210,15 @@ The highest viewpoint in London charges nothing, and neither do these. [The best
 
 *Free · timed ticket · Monday to Friday 10:00 to 18:00, Saturday 10:00 to 17:00, Sunday 10:00 to 16:00*
 
-**The highest public viewpoint in London costs nothing.** Once you are in there is no time limit, and a QR code at the entrance books same-day slots if there is room. It is glassed in, so there is no open air.
+```venue-card
+Price: Free
+Opening times: Mon–Fri 10:00 to 18:00, Sat to 17:00, Sun to 16:00
+Good to know: Glassed in, with no time limit
+Where: Level 58, 22 Bishopsgate
+Booking: ticket | Same-day slots if there is room
+```
+
+**The highest public viewpoint in London costs nothing.** A QR code at the entrance books the same-day slots.
 
 ![The Thames from a high City viewing floor, with Tower Bridge and the Tower of London at left, the Walkie-Talkie in the foreground and The Shard at right](../../assets/articles/free-things-to-do-london/horizon-22-view.jpg)
 
@@ -148,17 +228,39 @@ The highest viewpoint in London charges nothing, and neither do these. [The best
 
 *Free · 15th floor of 120 Fenchurch Street · walk in*
 
-**A rooftop garden with 360-degree views, and no booking or queue system.** It is outdoors, so it shuts in high wind, ice and storms, and it is closed on bank holidays.
+```venue-card
+Price: Free
+Closed: Bank holidays, high wind, ice and storms
+Good to know: Outdoors, with 360-degree views
+Where: 15th floor, 120 Fenchurch Street
+Booking: walk-in
+```
+
+**A rooftop garden with no booking or queue system.**
 
 ### Sky Garden
 
 *Free · level 35 · tickets released every Monday, three weeks ahead*
 
-**Planted terraces under a glass roof, with [the Shard](/articles/the-shard-guide/) opposite.** Slots last an hour and you must arrive within 15 minutes of yours. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules and the walk-in restaurant route.
+```venue-card
+Price: Free
+Takes: One-hour slots
+Where: Level 35
+Booking: ticket | Released every Monday, three weeks ahead
+```
+
+**Planted terraces under a glass roof, with [the Shard](/articles/the-shard-guide/) opposite.** You must arrive within 15 minutes of yours. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules and the walk-in restaurant route.
 
 ### Tate Modern, level 10
 
 *Free · walk in · Sunday to Thursday to 17:00, Friday and Saturday to 21:00*
+
+```venue-card
+Price: Free
+Opening times: Sun–Thu to 17:00, Fri–Sat to 21:00
+Where: Blavatnik Building
+Booking: walk-in
+```
 
 **A cafe bar rather than a viewing platform, looking north to St Paul's.** The lift is in the Blavatnik Building, and the south side is closed.
 
@@ -166,7 +268,16 @@ The highest viewpoint in London charges nothing, and neither do these. [The best
 
 *Free · walk in · next to St Paul's*
 
-**A roof terrace on top of the One New Change shopping centre, looking across at the dome of St Paul's.** It is free and open to all, with no ticket. It is open air, so it closes in bad weather, and tripods and selfie sticks are not allowed.
+```venue-card
+Don't miss: The dome of St Paul's, straight across
+Price: Free
+Closed: In bad weather
+Good to know: No tripods or selfie sticks
+Where: Next to St Paul's
+Booking: walk-in
+```
+
+**A roof terrace on top of the One New Change shopping centre, looking across at the dome of St Paul's.** It is open to all.
 
 For free views outdoors, climb **Primrose Hill** or **Parliament Hill**, or stand by the General Wolfe statue in **Greenwich Park**; the [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) links the first two.
 
@@ -178,15 +289,29 @@ For free views outdoors, climb **Primrose Hill** or **Parliament Hill**, or stan
 
 *Free · Monday, Wednesday and Friday · Buckingham Palace forecourt from 10:45, Horse Guards Parade 11:00*
 
+```venue-card
+Price: Free
+When: Mon, Wed and Fri, 10:45 at the palace
+Best time: From 10:00, at St James's Palace
+Where: Buckingham Palace; Horse Guards Parade, 11:00
+```
+
 **The palace railings give you the worst view.** Watch the soldiers form up at St James's Palace or Wellington Barracks from 10:00 and walk down The Mall, or go to Horse Guards on Whitehall, where nothing stands between you and the mounted troopers. Rain can cancel it as late as 10:45. Our [Changing of the Guard guide](/articles/buckingham-palace-changing-of-the-guard-guide/) has the full schedule and the Sunday and weekday alternatives.
 
 ### Parliament and the courts
 
 *Free · weekdays*
 
-**Watching a debate in the Commons or Lords is free for everyone**, UK resident or not, from the public galleries on Monday to Thursday and some Fridays. Queue at Cromwell Green. Prime Minister's Questions needs an MP's ticket, which only UK residents can get. See the [Houses of Parliament guide](/articles/houses-of-parliament-tour-guide/).
+```venue-card
+Price: Free
+When: Weekdays
+Good to know: Photo ID, no phones or large bags at the Old Bailey
+Where: Queue at Cromwell Green for Parliament
+```
 
-**You can also sit in on a trial.** The Old Bailey needs photographic ID and bans phones and large bags; the Supreme Court, across Parliament Square, is open 9am to 5pm and takes visitors without a ticket. Our guide to [watching a trial in London](/articles/watch-a-trial-london/) has the rules for each court.
+**Watching a debate in the Commons or Lords is free for everyone**, UK resident or not, from the public galleries on Monday to Thursday and some Fridays. Prime Minister's Questions needs an MP's ticket, which only UK residents can get. See the [Houses of Parliament guide](/articles/houses-of-parliament-tour-guide/).
+
+**You can also sit in on a trial.** The Old Bailey does so on weekdays; the Supreme Court, across Parliament Square, is open 9am to 5pm and takes visitors without a ticket. Our guide to [watching a trial in London](/articles/watch-a-trial-london/) has the rules for each court.
 
 ![The Old Bailey's stone dome topped by the gilded figure of Justice, seen from the corner of Old Bailey on a grey day](../../assets/articles/free-things-to-do-london/old-bailey.jpg)
 
