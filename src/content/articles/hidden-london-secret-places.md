@@ -18,7 +18,7 @@ faq:
   - q: "Can you visit London's disused Underground stations?"
     a: "Some. The London Transport Museum runs Hidden London tours of closed stations and tunnels. The Clapham South deep shelter and the Kingsway tram subway both run separately and book out fast."
   - q: "Where is the quietest place in central London?"
-    a: "St Dunstan in the East — a Wren church gutted in the Blitz, left as a shell, and now filled with climbing plants. Two minutes from Monument, and near-empty before 9am or on a Sunday."
+    a: "St Dunstan in the East — a Wren church gutted in the Blitz, left as a shell, and now filled with climbing plants. Five minutes from Monument, and near-empty before 9am or on a Sunday."
   - q: "Are these places free?"
     a: "Most are. Postman's Park, St Dunstan in the East, the Silver Vaults, Leadenhall Market, the Greenwich foot tunnel and Neal's Yard all cost nothing. The London Transport Museum tunnel tours are the expensive exception: Clapham South is £39 and Kingsway £49, plus a £1.50 booking fee."
   - q: "How do I find hidden London without a tour?"

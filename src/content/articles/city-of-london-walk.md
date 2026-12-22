@@ -20,7 +20,7 @@ faq:
   - q: "Is there a free view of London in the City?"
     a: "Three. Horizon 22 at 22 Bishopsgate, on level 58, bills itself as London's highest free viewing platform and needs a booked ticket. The Sky Garden at 20 Fenchurch Street is also free but books up weeks ahead. The Garden at 120 on Fenchurch Street needs no booking: you walk in and take the lift."
   - q: "What is the ruined church in the City of London?"
-    a: "St Dunstan-in-the-East, on St Dunstan's Hill between the Monument and the Tower. It was bombed in 1941 and never rebuilt. The City planted a garden inside the shell in the 1960s, so the walls, the tower and the window openings stand with climbing plants growing through them. It is free."
+    a: "St Dunstan-in-the-East, on St Dunstan's Hill between the Monument and the Tower. It was bombed in 1941 and never rebuilt. The City opened a garden inside the shell in 1970, so the walls, the tower and the window openings stand with climbing plants growing through them. It is free."
   - q: "Where should I eat on a City of London walk?"
     a: "Leadenhall Market in the middle of the route, where the pubs and restaurants sit under Victorian ironwork, or St Katharine Docks at the end, where the tables face a marina. Leadenhall is a weekday trade and much of it shuts at the weekend; St Katharine Docks is busiest at weekends."
   - q: "How long does the City of London walk take?"
@@ -147,7 +147,7 @@ Three free options within five minutes of each other. **You would only do one.**
 
 **A church turned into a garden, and free.**
 
-A Wren church, bombed in the Blitz in 1941 and never rebuilt. The City made the tower, outer walls and empty window tracery into a public garden in the 1960s: climbing plants grow up through the window openings, a fountain stands where the nave was, and there is sky where the roof should be. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) lists it with the other free gardens.
+A Wren church, bombed in the Blitz in 1941 and never rebuilt. The City opened the tower, outer walls and empty window tracery as a public garden in 1970: climbing plants grow up through the window openings, a fountain stands where the nave was, and there is sky where the roof should be. Our [best parks and gardens guide](/articles/best-parks-gardens-london/) lists it with the other free gardens.
 
 It is small, on a slope off St Dunstan's Hill, and quiet.
 

@@ -249,13 +249,13 @@ Don't miss: Trees growing through a Wren church's windows
 Price: Free
 Best time: Early morning
 Busiest: Weekends and good weather, with photographers
-Where: City of London · 5 min from Monument or Tower Hill
+Where: City of London · 5 min from Monument
 Button: See our City of London walk | /articles/city-of-london-walk/
 ```
 
 A **Wren church gutted in the Blitz and left as a shell**, now filled with climbing plants.
 
-The City of London opened the ruin as a public garden in 1971. The walls and the steeple still stand.
+The City of London opened the ruin as a public garden in 1970. The walls and the steeple still stand.
 
 The garden is stop seven of eleven on our [City of London walk](/articles/city-of-london-walk/), between the Monument and All Hallows by the Tower.
 

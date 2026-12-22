@@ -353,7 +353,7 @@ Don't miss: Climbing plants over a bombed Wren church
 Price: Free
 Opening times: Through the day, shut around dusk
 Also here: Benches and a fountain
-Where: City of London · two minutes from Monument
+Where: City of London · five minutes from Monument
 ```
 
 A church has stood here since about 1100. **Wren repaired it after the Great Fire and added the tower and steeple, which survived the Blitz when the rest of the church did not.** The City turned the shell, now Grade I listed, into a public garden in 1970, and trees now grow where the roof was.
