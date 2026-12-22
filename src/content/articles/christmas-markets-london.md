@@ -77,12 +77,19 @@ London's Christmas markets come in three kinds: the chalet markets that go up fo
 
 ### Southbank Centre Winter Market
 
+```venue-card
+Best for: Street food by the river
+Dates: 2 November 2026 to 2 January 2027
+Opening times: Stalls 11am–10pm, bars to 11pm
+Closed: Christmas Day, New Year's Eve and New Year's Day
+Getting there: 5 min from Waterloo
+Booking: free | Cash-free, so bring a card
+Button: Visit the website | https://www.southbankcentre.co.uk/whats-on/winter-market
+```
+
 **The food-led one, on the river under Hungerford Bridge, between the London Eye and Waterloo Bridge.** Alpine-style chalets line the Queen's Walk with bars, street food and independent craft traders under strings of lights. The 2026 hot-food stalls include Bang Bang Burger, Lil Watan's Lebanese grills, NUGS fried chicken, Venezuelan arepas from Pabellon, The Duck Shed, The Sausage and Yorkshire Burrito, with churros from The Churros Chalet and crumbles from Crumbled London.
 
-- **Dates:** **Monday 2 November 2026 to Saturday 2 January 2027** ([Southbank Centre](https://www.southbankcentre.co.uk/whats-on/winter-market)). Closed on Christmas Day, New Year's Eve and New Year's Day.
-- **Hours:** stalls **11am–10pm**, bars **11am–11pm**.
-- **Price:** free to walk through.
-- **Getting there:** Waterloo is about five minutes; from Embankment, cross the Golden Jubilee footbridge.
+From Embankment, cross the Golden Jubilee footbridge.
 
 > ⚠️ **It is cash-free.** Bring a card or phone.
 
@@ -90,26 +97,42 @@ Friday and Saturday evenings are the fullest; a weekday lunchtime gets the same 
 
 ### Trafalgar Square Christmas Market
 
+```venue-card
+Best for: The Norway spruce and carol singers
+Dates: November to early January
+Tree lit: 3 December 2026
+Getting there: 2 min from Charing Cross
+Booking: free
+```
+
 **Wooden chalets on the North Terrace, directly in front of the National Gallery**, selling decorations, gifts, churros, mulled wine and hot snacks, with a long Festive Bar and picnic tables under strings of lights. The gallery portico is behind it, St Martin-in-the-Fields to one side and the Norway spruce below.
 
 ![The lit Festive Bar chalet and a crowd at the Trafalgar Square Christmas market at night, under strings of lights in front of the National Gallery's portico and dome](../../assets/articles/christmas-markets-london/trafalgar-square-festive-bar.jpg)
 
 *The Festive Bar, in front of the National Gallery.*
 
-- **Dates:** the market returns every year, opening in November and trading into early January.
-- **The tree:** a Norway spruce given by the people of Oslo every year since 1947. It is lit on **Thursday 3 December 2026** and stays until just before Twelfth Night. From the lighting until Christmas, charity choirs sing carols in one-hour sessions at its base most evenings, free to stand and listen.
-- **Price:** free.
-- **Getting there:** Charing Cross is two minutes; Leicester Square about five.
+- **The market** returns every year.
+- **The tree:** a Norway spruce given by the people of Oslo every year since 1947. Once lit, it stays until just before Twelfth Night. From the lighting until Christmas, charity choirs sing carols in one-hour sessions at its base most evenings, free to stand and listen.
+- **Getting there:** Leicester Square station is about five minutes.
 
 **Come in the evening**, when the tree is lit and a choir is singing under it. It takes half an hour, so fold it into an evening with Leicester Square and Covent Garden, or a daytime visit to the [National Gallery](/articles/national-gallery-guide/).
 
 ### Leicester Square
 
-**Chalets in the gardens around a circular ice rink**, run by Underbelly as Skate Leicester Square. The market is free; the rink is ticketed.
+```venue-card
+Best for: Chalets round an ice rink
+Dates: 31 October 2026 to 3 January 2027
+Rink hours: 10.15am to 10pm, last session 9.15pm
+Closed: Christmas Day
+Getting there: 1 min from Leicester Square station
+Booking: free | The rink is ticketed
+Button: Visit the website | https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november
+```
 
-- **Dates:** **31 October 2026 to 3 January 2027** ([Leicester Square](https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november)), the same run as the rink, open every day except Christmas Day.
-- **Rink hours:** open until 10pm, with the first session at 10.15am daily. The last session is 9.15pm. On Christmas Eve it closes at 5pm (last session 4.15pm); on Boxing Day and New Year's Day it opens at noon.
-- **Getting there:** Leicester Square station is a minute's walk; Piccadilly Circus about four.
+**Chalets in the gardens around a circular ice rink**, run by Underbelly as Skate Leicester Square.
+
+- **Rink over Christmas:** on Christmas Eve it closes at 5pm (last session 4.15pm); on Boxing Day and New Year's Day it opens at noon.
+- **Getting there:** Piccadilly Circus is about four minutes.
 
 ![A wooden chalet counter stacked with towers of fudge labelled vanilla, mint chocolate and coffee and cream, with lollipops, candy floss tubs and "I love Leicester Square" lollies around it](../../assets/articles/christmas-markets-london/leicester-square.jpg)
 
@@ -123,12 +146,20 @@ Friday and Saturday evenings are the fullest; a weekday lunchtime gets the same 
 
 ### Covent Garden
 
+```venue-card
+Best for: Decorations, not a chalet market
+Lights on: From 12 November 2026
+Late shopping: Festive Thursdays
+Best time: A weekday morning, or after dark
+Getting there: 2 min from Covent Garden station
+Booking: free
+```
+
 **Covent Garden has no chalet market. What it has is a full set of Christmas decorations over the market halls that trade all year.** The lights went on on **Thursday 12 November 2026**, themed 'The Theatre of Christmas': over 300,000 of them across the neighbourhood, the gold bells, mirror balls and baubles hung inside the Market Building, and a 50ft tree on the West Piazza beside St Paul's Church. Festive Thursdays then run every Thursday, with late-night shopping and performances.
 
 **What to buy:** the **Apple Market** under the glass roof sells antiques on Mondays and crafts and general goods the rest of the week, from about 10am to 6pm. The **East Colonnade** has handmade jewellery and gifts, and the **Jubilee Market Hall** on the south side is cheaper and closer to a general market. A mulled wine cart stands on Central Avenue through the season.
 
-- **Price:** free.
-- **Getting there:** Covent Garden station is two minutes but often exit-only when busy; Leicester Square is usually quicker.
+- **Getting there:** Covent Garden station is often exit-only when busy; Leicester Square is usually quicker.
 
 ![Giant gold bells tied with red bows, red baubles and a mirror ball hanging under the lit iron roof of Covent Garden's Market Building, with the shopfronts of the market hall behind](../../assets/articles/christmas-markets-london/covent-garden.jpg)
 
@@ -137,6 +168,15 @@ Friday and Saturday evenings are the fullest; a weekday lunchtime gets the same 
 **It is one of the busiest places in London on a December Saturday.** Go on a weekday morning to see the bells without the crowd, or after dark to see them lit; the [Christmas lights walk](/articles/christmas-lights-walk-london/) finishes here, via Seven Dials and Floral Street. More on the neighbourhood in our [Covent Garden area guide](/articles/covent-garden-area-guide/).
 
 ### Tod's Festive Feast, Tottenham Court Road
+
+```venue-card
+Best for: Street food, not gifts
+Dates: Until 3 January 2027
+Opening times: From 11am; to 9.30pm Mon–Tue, 10pm Wed–Sat, 9pm Sun
+Closed: Christmas Day
+Where: Outernet London, WC2H 8LH · Tottenham Court Road
+Booking: free | No tickets; pay each stall
+```
 
 **A Christmas market made up entirely of street-food traders**, run by the food creator Eating with Tod at **Outernet London, Charing Cross Road, WC2H 8LH**, the plaza with the giant screens beside Tottenham Court Road station. It sells hot food and drink rather than gifts. Tod started it in 2025 because he was tired of the same generic food at every other Christmas market ([Hot Dinners](https://www.hot-dinners.com/2025111714653/Gastroblog/Latest-news/eating-with-tod-festive-feast-outernet)), so the stalls are London restaurants and street-food traders chosen for original dishes you won't find at the other markets.
 
@@ -154,21 +194,26 @@ Friday and Saturday evenings are the fullest; a weekday lunchtime gets the same 
 
 *The queue at Roll Boys.*
 
-- **Hours:** Monday and Tuesday 11am–9.30pm, Wednesday to Saturday 11am–10pm, Sunday 11am–9pm. Closed Christmas Day.
-- **Dates:** open **until 3 January 2027**.
-- **Price:** free to walk in, with no tickets; you pay each stall for what you eat.
-- **Getting there:** Tottenham Court Road station (Central, Northern and Elizabeth lines) is next to it.
+Tottenham Court Road station, on the Central, Northern and Elizabeth lines, is next to it.
 
 It is ten minutes' walk down Charing Cross Road to Leicester Square, so the two make one evening: food here, then the chalets and the rink.
 
 ### Borough Market at Christmas
 
+```venue-card
+Best for: Cheese, meat and wine for Christmas dinner
+Opening times: Mon–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm
+Christmas hours: 23 December to 6pm, Christmas Eve 8am–3pm
+Closed: 25, 26 and 27 December, and New Year's Day
+Best time: Friday mid-morning
+Getting there: 2 min from London Bridge
+Booking: free
+```
+
 **Cheesemongers, butchers, bakers and wine merchants under a Victorian iron roof**, with hot-food stalls in between. Borough has published its 2026 festive hours.
 
-- **Daily from Monday 30 November 2026:** Monday to Friday **10am–5pm**, Saturday **9am–5pm**, Sunday **10am–4pm**. Outside December it is closed on Mondays.
-- **Exceptions:** Wednesday 23 December **10am–6pm**; Christmas Eve **8am–3pm**; **closed 25, 26 and 27 December**; 31 December **10am–3pm**; closed New Year's Day; normal hours from Saturday 2 January 2027.
-- **Price:** free.
-- **Getting there:** London Bridge station is two minutes.
+- **Daily from Monday 30 November 2026.** Outside December it is closed on Mondays.
+- **New Year:** 31 December **10am–3pm**; normal hours from Saturday 2 January 2027.
 
 > ⚠️ **Christmas Eve closes at 3pm and the market does not reopen until 28 December.** If you are collecting an order for Christmas dinner, it is 8am on the 24th or earlier in the week.
 
@@ -180,20 +225,36 @@ Saturday between 11am and 2pm is the crush; Friday mid-morning is well stocked a
 
 ### Winter by the River, London Bridge City
 
+```venue-card
+Best for: Glass-walled curling on the pier
+Dates: 10 November 2026 to 3 January 2027
+Opening times: 11am–10pm; to 5pm on Christmas Eve and 3 January
+Closed: Christmas Day
+Getting there: 5 min from London Bridge
+Booking: free | Curling is paid
+Button: Visit the website | https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026
+```
+
 **Boutique market stalls along the Thames at London Bridge City**, with gifts, crafts and food, two pop-up bars and a glass-walled curling venue on the pier. The Clubhouse is a two-storey bar with an enclosed, heated rooftop canopy and a balcony over the river. Swift Stone Curling has six lanes, up to eight players a lane and 50-minute sessions.
 
-- **Dates:** **Tuesday 10 November 2026 to Sunday 3 January 2027** ([London Bridge City](https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026)), **11am–10pm** daily; Christmas Eve 11am–5pm, closed Christmas Day, New Year's Eve 11am–9pm, 3 January 11am–5pm.
-- **Price:** free to walk through; curling is paid.
-- **Getting there:** London Bridge station, about five minutes.
+On New Year's Eve it runs 11am–9pm.
 
 ### King's Cross Winter Market
 
+```venue-card
+Best for: An evening of street food and live music
+Dates: 26 November 2026 to 3 January 2027
+Opening times: Until 23 December, 11am–10pm, to 11pm Fri–Sat
+Closed: 25 and 26 December, and 1 January
+Where: Granary Square · King's Cross St Pancras
+Booking: free | Cashless
+Button: Visit the website | https://www.kingscross.co.uk/event/kings-cross-winter-market
+```
+
 **A new free market in Granary Square for 2026**, with independent food, drink and makers' stalls, seasonal bars and a winter bandstand. It is part of Christmas at King's Cross, with Aardman's Cracking Christmas Tree and the bookable Remixed Roller Rink, which runs 26 November to 22 December.
 
-- **Dates:** **Thursday 26 November 2026 to Sunday 3 January 2027** ([King's Cross](https://www.kingscross.co.uk/event/kings-cross-winter-market)).
-- **Hours:** until 23 December, Sunday to Thursday **11am–10pm** and Friday and Saturday **11am–11pm**; Christmas Eve 11am–7pm; closed 25 and 26 December; 27 and 28 December 11am–7pm; 29 and 30 December 11am–10pm; New Year's Eve 11am–5pm; closed 1 January; 2 and 3 January 11am–10pm.
-- **Price:** free to enter. The market is cashless: every trader takes card and contactless.
-- **What to do:** eat first. It has three bars, street food and live music, and is the one to pick for an evening.
+- **Later hours:** Christmas Eve 11am–7pm; 27 and 28 December 11am–7pm; 29 and 30 December 11am–10pm; New Year's Eve 11am–5pm; 2 and 3 January 11am–10pm.
+- **What to do:** eat first. It has three bars.
 - **Getting there:** King's Cross St Pancras is a short walk. Our [King's Cross area guide](/articles/kings-cross-area-guide/) has the rest.
 
 **Two more markets share the neighbourhood until Christmas**, both free to enter ([the full list](https://www.kingscross.co.uk/christmas/markets)):
@@ -203,17 +264,33 @@ Saturday between 11am and 2pm is the crush; Friday mid-morning is well stocked a
 
 ### Old Spitalfields Market
 
+```venue-card
+Best for: A Christmas market under cover
+Opening times: Mon–Wed and Fri 10am–8pm, Thu 8am–6pm, Sat 10am–6pm, Sun to 5pm
+Getting there: 5 min from Liverpool Street
+Booking: free
+```
+
 **A covered market in Spitalfields with a Christmas market inside it, lit at a [free switch-on party](https://oldspitalfieldsmarket.com/events/christmas-2026-light-switch-on) on Wednesday 11 November 2026.** The lights are up and the Christmas Market and shops are open.
 
-- **Hours:** Monday, Tuesday, Wednesday and Friday **10am–8pm**, Thursday **8am–6pm**, Saturday **10am–6pm**, Sunday **10am–5pm**.
-- **Price:** free.
-- **Getting there:** Liverpool Street is about five minutes; the [best London markets](/articles/best-london-markets/) guide has the stalls and the Brick Lane walk.
+The [best London markets](/articles/best-london-markets/) guide has the stalls and the Brick Lane walk.
 
 ### Hyde Park Winter Wonderland
 
-**Winter Wonderland has a Christmas market of 60-plus traders beside the ice rink, best reached through the Blue Gate at Hyde Park Corner**, plus more stalls along Luminarie Lane and a weekend artisan market in Market Square. It runs **19 November 2026 to 3 January 2027**, closed only on Christmas Day, until 10pm.
+```venue-card
+Best for: 60-plus traders beside the ice rink
+Dates: 19 November 2026 to 3 January 2027
+Opening times: Until 10pm
+Closed: Christmas Day
+Price: £5.50 standard or £8.25 peak in advance in December
+Where: Blue Gate, Hyde Park Corner
+Booking: ticket | Timed entry for everyone
+Button: Book a ticket | https://winterwonderland.seetickets.com/winterwonderland/
+```
 
-**The market is free once you are inside, but getting inside is not:** everyone needs a timed entry ticket, **£5.50 standard or £8.25 peak** in advance in December, sold on the event's [See Tickets shop](https://winterwonderland.seetickets.com/winterwonderland/). Every price, gate and quiet time is in our [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/).
+**Winter Wonderland has a Christmas market of 60-plus traders beside the ice rink, best reached through the Blue Gate at Hyde Park Corner**, plus more stalls along Luminarie Lane and a weekend artisan market in Market Square.
+
+**The market is free once you are inside, but getting inside is not:** everyone needs a timed entry ticket, sold on the event's [See Tickets shop](https://winterwonderland.seetickets.com/winterwonderland/). Every price, gate and quiet time is in our [Winter Wonderland guide](/articles/hyde-park-winter-wonderland/).
 
 ![Wooden chalets and a garlanded maypole in Winter Wonderland's Bavarian village on a sunny morning, with the giant wheel and a thrill ride behind and a bratwurst stall on the right](../../assets/articles/christmas-markets-london/hyde-park-winter-wonderland.jpg)
 
@@ -249,14 +326,22 @@ More areas are in [where to stay in London](/articles/best-areas-to-stay-in-lond
 
 ### Kingston Christmas Market
 
+```venue-card
+Best for: Wooden stalls and a carousel
+Dates: 12 November 2026 to 3 January 2027
+Opening times: Stalls from 10am, to 6pm Sun–Wed and 8pm Thu–Sat
+Closed: Christmas Day
+Where: Ancient Market Place, KT1 1JS · 10 min from Kingston station
+Booking: free | The carousel and rides are ticketed
+Button: Visit the website | https://www.kingstonchristmasmarket.co.uk/
+```
+
 **Wooden stalls** in the pedestrianised Ancient Market Place in Kingston upon Thames, a bar and live-music stage, and a carousel. There are food stalls and gift stalls.
 
-- **Dates:** **Thursday 12 November 2026 to Sunday 3 January 2027** ([Kingston Christmas Market](https://www.kingstonchristmasmarket.co.uk/)), closed Christmas Day.
-- **Stalls:** Sunday to Wednesday **10am–6pm**, Thursday to Saturday **10am–8pm**; 10am–6pm on Christmas Eve and Boxing Day.
+- **Stalls:** 10am–6pm on Christmas Eve and Boxing Day.
 - **Bar, food and stage:** Tuesday and Wednesday **10am–9pm**, Thursday to Saturday **10am–10pm**, Sunday, Monday, Christmas Eve and Boxing Day **10am–8pm**.
-- **Price:** free; the carousel and rides are ticketed.
 - **Cash or card:** most traders take both, and the organisers prefer card.
-- **Getting there:** trains from Waterloo to Kingston, then about ten minutes' walk. The market address is KT1 1JS.
+- **Getting there:** trains to Kingston run from Waterloo.
 
 ![A tall wooden Christmas pyramid with nutcracker soldiers and a star-cut sail above a bar at night in Kingston's Ancient Market Place, strings of lights running from its top to the chalets, and the gilded statue on the Market House at left](../../assets/articles/christmas-markets-london/kingston-christmas-market.jpg)
 
@@ -266,20 +351,33 @@ More areas are in [where to stay in London](/articles/best-areas-to-stay-in-lond
 
 ### Greenwich Market
 
-**A covered market of designer-makers, antiques dealers and food stalls**, which dresses up for Christmas without turning into a Christmas market. It is the one to visit for gifts made by the person selling them.
+```venue-card
+Best for: Gifts bought from the person who made them
+Opening times: Daily, 10am–5.30pm
+Closed: Christmas Day
+Getting there: 3 min from Cutty Sark DLR
+Booking: free
+```
 
-- **Open:** daily **10am–5.30pm**, all year, closed Christmas Day. Arts and crafts on Monday, Wednesday, Friday and weekends; antiques and collectables on Tuesday, Thursday and Friday.
-- **Price:** free.
-- **Getting there:** Cutty Sark DLR, three minutes.
+**A covered market of designer-makers, antiques dealers and food stalls**, which dresses up for Christmas without turning into a Christmas market.
+
+- **Open all year:** arts and crafts on Monday, Wednesday, Friday and weekends; antiques and collectables on Tuesday, Thursday and Friday.
 
 **Eat in the market hall**: the Cutty Sark Street Food Market next door has finished for 2026. The Queen's House ice rink is ten minutes' walk away; see our [Greenwich area guide](/articles/greenwich-area-guide/) for the rest of the day.
 
 ### Battersea Power Station
 
-**A skate trail, a food-hut square and a makers' market around the power station.** The **Glide** ice rink and 200-metre riverside skate trail has been open since **6 November 2026** and runs to **Sunday 3 January 2027**. The winter food huts in Malaysia Square opened on **5 November** and serve chimney cakes and Yorkshire pudding wraps until **3 January**. The **Curated Makers Christmas Market**, inside the Riverside Walk entrance, has 24 independent makers at a time with a changing line-up, from **Saturday 5 to Tuesday 22 December 2026**: Monday to Saturday 11am–8pm, Sunday 11am–6pm, free and dog-friendly.
+```venue-card
+Best for: A riverside skate trail and a makers' market
+Dates: Skating and food huts until 3 January 2027
+Makers' market: 5 to 22 December 2026, to 8pm Mon–Sat, 6pm Sun
+Getting there: 3 min from Battersea Power Station
+Booking: free | Skating is ticketed
+```
 
-- **Price:** free to walk round; skating is ticketed.
-- **Getting there:** Battersea Power Station station (Northern line), three minutes.
+**A skate trail, a food-hut square and a makers' market around the power station.** The **Glide** ice rink and 200-metre riverside skate trail opened on **6 November 2026**. The winter food huts in Malaysia Square opened on **5 November** and serve chimney cakes and Yorkshire pudding wraps. The **Curated Makers Christmas Market**, inside the Riverside Walk entrance, has 24 independent makers at a time with a changing line-up, from 11am daily. It is free and dog-friendly.
+
+The station is on the Northern line.
 
 ![A Christmas tree hung with gold and red baubles and topped with a gold star, with strands of lights fanning out from it against the brick wall and tall windows of Battersea Power Station at night](../../assets/articles/christmas-markets-london/battersea-power-station.jpg)
 
