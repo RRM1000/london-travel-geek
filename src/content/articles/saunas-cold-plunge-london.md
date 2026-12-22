@@ -28,7 +28,7 @@ faq:
   - q: "Can you go to a London sauna on your own?"
     a: "Yes. Community Sauna Baths, Pulse Club and Sauna Social Club all run open sessions where you move between the sauna and the cold plunges at your own pace, and most people come alone or with one friend. For privacy, Rooftop Saunas rents private cabins, with plunges outside."
   - q: "Is there a sauna at a London lido?"
-    a: "Parliament Hill Lido on Hampstead Heath has one, open only in the winter season, from mid-October to May. It costs £7 for an hour, on top of a swim ticket, and 30 tickets are sold per session. You buy them in person, up to 15 minutes before the session starts, and you must be 18 or over."
+    a: "Parliament Hill Lido on Hampstead Heath has one, open only in the winter season, from mid-October to May. It costs £7 for an hour, on top of a swim ticket, and 30 tickets are sold per session. You buy them in person, in the 15 minutes before the session starts, and you must be 18 or over."
   - q: "Do you have to get in the cold plunge?"
     a: "No. Community Sauna Baths says you don't have to plunge, and the other open sessions work the same way. Check with a GP first if you are pregnant or have a heart condition, and remove glasses and contact lenses before you go into the heat."
 ---
@@ -77,8 +77,6 @@ Booking: ahead
 Button: Book a session | https://www.community-sauna.co.uk/book
 ```
 
-*Hackney Wick (Eastway Baths, 80 Eastway, E9 5JH), Camberwell, Peckham, Stratford and Walthamstow*
-
 **It started in the car park of Eastway Baths in 2021, and has wood-fired and electric saunas and cold plunges at every site except Peckham.** Hackney Wick, the flagship, has six wood-fired saunas and one electric, with plunges in whisky barrels and tubs. You move between heat and cold as often as you like, and most people do two or three rounds. It is a sober, phone-free space.
 
 **Prices at Hackney Wick, weekdays:** £11 for an hour at peak, £17.40 for 90 minutes at peak and £13.30 for two hours off-peak; weekends are £13.50 for an hour and £22 for two. Concessions are for people on low incomes, students and NHS workers. One of the towels is to sit on; a small one rents for £2. Toplessness is optional for everyone at Hackney Wick, with the waist down covered. Women-only sessions run before some slots, and Hackney Wick runs a trans sauna on Mondays every other month.
@@ -126,8 +124,6 @@ Booking: ahead
 Button: Book a session | https://www.saunasocialclub.co.uk/book
 ```
 
-*Railway arch, Brayards Road, Peckham*
-
 ![A railway-arch lounge with floor cushions on tatami mats, low tables and a counter with the club logo.](../../assets/articles/saunas-cold-plunge-london/sauna-social-club-peckham.jpg)
 
 *The lounge at Sauna Social Club, Brayards Road, Peckham. Photo: [Noor Adel](https://maps.google.com/maps/contrib/114426513703257162813) on Google Maps.*
@@ -148,8 +144,6 @@ Where: Minus Level 2, 1 Crossrail Place, E14 5AR · Canary Wharf
 Booking: ahead
 Button: Book a class | https://www.arc-community.com/book-now
 ```
-
-*Minus Level 2, 1 Crossrail Place, E14 5AR*
 
 **As well as the classes there are free-flow sessions and evening socials, and a lounge.** The classes, such as Morning Warrior or Sleep Reset, combine breathwork and sound with the heat and cold. "Arc After Dark" is a sauna party. One of the towels is for the sauna and one for the shower.
 
@@ -222,8 +216,6 @@ Booking: ahead
 Button: Book a session | https://bookings.skunaboats.com/
 ```
 
-*West India Quay, North Dock*
-
 **The cold plunges are on a rooftop, and there is a cold bucket shower.** Sessions are shared or private, with DJ-curated music. Heated changing rooms and lockers are on site, and robes, towels and sauna hats are sold there.
 
 **A monthly membership with unlimited shared sessions is £49.** Hire the larger sauna privately for £195 on a weekday or £225 at the weekend. Nearby: the [Canary Wharf guide](/articles/canary-wharf-area-guide/).
@@ -242,8 +234,6 @@ Where: 17 Micawber Street, N1 7TB
 Booking: ahead | 72 hours' notice for a refund
 Button: Book a session | https://gobanya.co.uk/banya-sessions/
 ```
-
-*17 Micawber Street, N1 7TB*
 
 **The steam is highly humid but fine and light rather than heavy droplets. After it come the plunge pool or bucket showers, then a table with tea and Eastern European food.** Banya No.1 has been in Hoxton since 2012. The signature is parenie, where a steam master (banshchik in Russian) works the steam over you with bundles of leafy twigs, called veniks, followed by the plunge. Order it as an add-on. A felt hat, to borrow or buy there, protects your head from the heat.
 
@@ -268,8 +258,6 @@ Booking: ahead | Cancel 24 hours ahead
 Button: Book a session | https://FinnishChurchSauna.as.me/
 ```
 
-*33 Albion Street, SE16 7HZ*
-
 **The sauna is in the church that serves London's Finns.** You throw water on the hot stones for the löyly, the burst of steam, and sit on a small towel. It closes for a few weeks a year for events and maintenance.
 
 **A private sauna for two is £28 at the weekend**, and each extra person is £10. The [Bermondsey guide](/articles/bermondsey-area-guide/) covers the neighbourhood.
@@ -288,10 +276,8 @@ Men: Monday, Wednesday and Saturday
 Women: Tuesday, Thursday and Friday
 Mixed: Sunday
 Where: Queensway, W2 5HS · Bayswater
-Booking: ahead | Opens five days ahead
+Booking: ahead | Casual bookings open five days before
 ```
-
-*The Porchester Centre, Queensway, W2 5HS*
 
 ![A vaulted hall with arches, loungers and a chequered floor.](../../assets/articles/saunas-cold-plunge-london/porchester-spa-bayswater.jpg)
 
@@ -314,7 +300,7 @@ How long: One hour
 Season: 17 October 2026 until May
 Ages: 18 and over
 Where: Gordon House Road · Gospel Oak, a 3-minute walk
-Booking: nobookings | Sold in person, 15 minutes before
+Booking: nobookings | Sold in person, in the 15 minutes before
 Button: Visit the lido's page | https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido
 ```
 

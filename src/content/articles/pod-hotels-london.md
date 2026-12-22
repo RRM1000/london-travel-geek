@@ -214,7 +214,7 @@ Where: 91–92 Dean Street, W1D 3SY · 3 min from Tottenham Court Road
 
 *An Otherwander single nest.*
 
-Sold as **"nests"**, upper and lower, in singles and doubles; the double nest sleeps two. Air conditioning, lighting and a socket in every pod. The Elizabeth line is the nearest.
+Sold as **"nests"**, upper and lower, in singles and doubles; the double nest sleeps two. Air conditioning, lighting and a socket in every pod. Tottenham Court Road is on the Elizabeth line.
 
 **There is no front desk.** You register online, a smart-lock code arrives before you travel, and a virtual desk handles anything else. Reviewers report hearing the corridor and neighbouring pods despite the soundproofing, and taller guests find the upper nests awkward.
 
@@ -291,7 +291,7 @@ Published lists of London capsule hotels run to ten or more by counting the foll
 | **Sociable?** | Deliberately not | Yes | No |
 | **Children** | No, 18+ | Some | Yes |
 
-**Book a capsule if** you are alone, you want a Zone 1 address for hostel money, and you only need somewhere to sleep. Two of you can share a double capsule at St Christopher's or a double nest at Otherwander. Two of you can share a double capsule at St Christopher's or a double nest at Otherwander. **Book a hostel if** you want a kitchen, a bar, or to meet people; our [best hostels in London guide](/articles/best-hostels-london/) compares them. **Book a windowless room if** there are two or more of you: the second guest adds about £5 a night.
+**Book a capsule if** you are alone, you want a Zone 1 address for hostel money, and you only need somewhere to sleep. Two of you can share a double capsule at St Christopher's or a double nest at Otherwander. **Book a hostel if** you want a kitchen, a bar, or to meet people; our [best hostels in London guide](/articles/best-hostels-london/) compares them. **Book a windowless room if** there are two or more of you: the second guest adds about £5 a night.
 
 For the rest of a trip on your own, from getting home at night to eating alone, see [solo travel in London](/articles/solo-travel-london/).
 

@@ -148,7 +148,7 @@ Button: Visit the website | https://paperdressvintage.co.uk/
 
 ```venue-card
 What to buy: Donated clothes, sold for charity
-Opening times: Dalston 10am to 8pm Mon, 11am to 6pm Sun
+Opening times: Dalston Mon–Sat 10am to 8pm, Sun 11am to 6pm
 Where: 106 to 108 Kingsland High Street, E8 2NS
 Other shops: Camden, Westbourne Grove, Brixton and Peckham
 Button: See the shops | https://www.traid.org.uk/shop-at-traid/

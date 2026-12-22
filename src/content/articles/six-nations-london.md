@@ -80,10 +80,10 @@ Valentine's Day is the same Sunday as England v France, so allow extra time on t
 ```venue-card
 Screens: 19, and a 16-foot one in the Taproom
 What to eat: Souvlaki, Korean fried chicken or pizza
-Opening times: Noon to midnight Wed to Sat, 8pm Sunday
+Opening times: Wed to Sat noon to midnight, Sun noon to 8pm
 Closed: Mondays
 Where: 45 Southwark Street, SE1 9HP · London Bridge
-Booking: ahead | Sign up for early access
+Booking: ahead | Early sign-up for Six Nations tables
 Button: Book a table | https://flatironsquare.co.uk/book-a-table
 ```
 
@@ -190,10 +190,10 @@ A family-run Irish pub on a side street, owned by a Limerick family and home to 
 ```venue-card
 Screens: Five big ones
 What to drink: Guinness, Beamish or Gibney's own stout
-Opening times: 2pm Wed to Fri and Sun, noon Sat
+Opening times: From 2pm Wed to Fri and Sun, noon Sat
 Closed: Mondays, and from 9pm on Sundays
 Where: Basement, 70–74 City Road, EC1Y 2BJ · Old Street
-Booking: ahead | Suits the Friday-night games
+Booking: ahead
 Button: Visit the bar's site | https://www.daffodilmulligan.com/gibneys
 ```
 
@@ -272,7 +272,7 @@ Booking: ahead | Name your match when you book
 Button: Visit the pub's site | https://www.famousthreekings.co.uk/
 ```
 
-It is the Evening Standard that calls this sports pub the one for Wales fans.
+The Evening Standard calls this sports pub the one for Wales fans.
 
 **Write your match in the Special Requests box** when you book, so you are seated in view of the right screen.
 

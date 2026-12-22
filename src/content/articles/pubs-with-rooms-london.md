@@ -40,7 +40,6 @@ faq:
 > **Built on:** DesignMyNight, The Spectator, The Independent, Influence, Luxury London and the Good Hotel Guide; London travel blogs; YouTube and TikTok room tours.
 > *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
-
 ## The most recommended
 
 These eight are named by four or more independent sources.
@@ -113,7 +112,7 @@ What to eat: Small plates and low-intervention wine
 Rooms: 15
 Where: Spitalfields · 2 min from Aldgate East
 Closed: 24 to 26 December
-Booking: walk-in | Downstairs is walk-in only
+The bar: Walk-in only
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:1123616352)
@@ -279,7 +278,6 @@ A Young's pub on the High Street of Wimbledon Village, with rooms above it and W
 What to eat: Modern British plates, or a Sunday roast
 Breakfast: None with the room
 Where: Clerkenwell · 5 min from Farringdon
-Good for: Clerkenwell's restaurants and Exmouth Market
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:495213)
@@ -296,7 +294,7 @@ Breakfast: Extra
 Where: Wandsworth · opposite Wandsworth Town station
 Good for: Big rugby and football matches on screen
 Good to know: Expect a crowd on match weekends
-Button: Visit the pub's site | https://almamillbakery.com/
+Button: Visit the pub's site | https://www.almawandsworth.com/
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:363318)
@@ -360,7 +358,7 @@ Good to know: Music can be heard in the rooms
 
 **Rooms and prices:** [Hotels.com](hotelscom:1003502912)
 
-A Grade II listed Three Cheers pub on Bedford Hill. It is a live-music and club venue as well as a pub, open until 2am on Fridays and Saturdays. It does not suit an early start. The room price is Three Cheers' own.
+A Grade II listed Three Cheers pub on Bedford Hill. It is a live-music and club venue as well as a pub, open until 2am on Fridays and Saturdays. It does not suit an early start.
 
 ### Brook Green Hotel
 
@@ -442,7 +440,7 @@ Good to know: No lift and no pets
 
 **Rooms and prices:** [Hotels.com](hotelscom:770580832)
 
-A Three Cheers pub on Kennington Lane with rooms on the second and third floors. Rooms 2 and 5 have roll-top baths. Guests get a third off food in the pub. On comedy nights it hosts Always Be Comedy, which won Best Pro Comedy Night at the 2025 Chortle Awards. The room price is Three Cheers' own.
+A Three Cheers pub on Kennington Lane with rooms on the second and third floors. Rooms 2 and 5 have roll-top baths. Guests get a third off food in the pub. On comedy nights it hosts Always Be Comedy, which won Best Pro Comedy Night at the 2025 Chortle Awards.
 
 ### Tulse Hill Hotel
 

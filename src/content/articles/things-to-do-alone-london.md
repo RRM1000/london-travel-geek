@@ -18,7 +18,7 @@ heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 faq:
   - q: "What is there to do alone in London at night?"
-    a: "The National Gallery stays open until 9pm every Friday with a Friday Lates programme of talks and drawing sessions, and the British Museum opens until 8.30pm on Fridays. The V&A's free Friday Late is on the last Friday of the month (none in December or January), and Tate Modern is open until 9pm on Fridays and Saturdays, with free ticketed live sessions in the Turbine Hall on 11 December and 15 January. After that, Angel Comedy runs free stand-up seven nights a week in Islington, and Ronnie Scott's in Soho runs a Late Late Show as well as its main shows."
+    a: "The National Gallery stays open until 9pm every Friday with a Friday Lates programme of talks and drawing sessions, and the British Museum opens until 8.30pm on Fridays. The V&A's free Friday Late is on the last Friday of the month (none in December or January), and Tate Modern is open until 9pm on Fridays and Saturdays, with free ticketed live sessions in the Turbine Hall on 15 January. After that, Angel Comedy runs free stand-up seven nights a week in Islington, and Ronnie Scott's in Soho runs a Late Late Show as well as its main shows."
   - q: "Is it weird to go to the cinema or a comedy club alone in London?"
     a: "No. Both are seated in the dark facing a stage or a screen, so nobody is talking to the person next to them. A single seat is also the easiest ticket to get when a show is close to selling out."
   - q: "What are the best free things to do alone in London?"
@@ -206,20 +206,16 @@ Booking: ahead
 Button: Visit the website | https://london.thecomedystore.co.uk/
 ```
 
-*1a Oxendon Street, SW1Y 4EE*
-
 **The club that has run since 1979**, with stand-up line-ups most nights and the Comedy Store Players, the long-running improv troupe with Josie Lawrence among its regulars, on Sundays. Through December most of the stand-up nights are *Christmas Best in Stand Up*. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
 
 ### Prince Charles Cinema, Leicester Square
 
 ```venue-card
 What's on: Cult films, sing-alongs and movie marathons
-Price: Membership £15 a year, £8 weekday matinees
+Price: Membership £15 a year, then £8 weekday matinees
 Where: 7 Leicester Place, WC2H 7BY
 Button: See the membership | https://princecharlescinema.com/membership/
 ```
-
-*7 Leicester Place, WC2H 7BY*
 
 **Repertory cinema off Leicester Square showing cult films, 35mm and 70mm prints, sing-alongs and movie marathons**. Members get at least £2.50 off one ticket a screening, £1 member screenings and 15% off at the bar.
 
@@ -231,13 +227,10 @@ Button: See the membership | https://princecharlescinema.com/membership/
 
 ```venue-card
 Price: £4 for any film if you are 16 to 25
-Opening times: Seven days a week
 Don't miss: The free Mediatheque, between films
 Where: Belvedere Road, SE1 8XT
 Button: See the programme | https://www.bfi.org.uk/bfi-southbank
 ```
-
-*Belvedere Road, South Bank, SE1 8XT*
 
 **Four screens open seven days a week, on the river by Waterloo Bridge**, with programme notes to read for each screening. Between films, the **BFI Mediatheque** lets you watch the BFI's archive of film and television for free, and the BFI Reuben Library is free to everyone. BFI membership, from £44, gets priority booking for previews and festivals. Our [cinemas guide](/articles/best-cinemas-london/) and [cinema deals](/articles/cinema-deals-london/) cover the rest.
 

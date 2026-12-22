@@ -208,7 +208,6 @@ Good for: A table at 1am
 Seating: Indoors and a shisha terrace
 Where: 105a Edgware Road, W2 2HX · 6 min from Marble Arch
 Booking: nobookings | Take a table when one goes
-Button: Visit the website | https://cafehelen.website/
 ```
 
 An Edgware Road institution that trades late; the room fills as the rest of the street winds down.

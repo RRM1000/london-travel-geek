@@ -307,7 +307,7 @@ The food is built on seasonal ingredients. It pairs with [The Spaniards Inn](#th
 *Hampstead · Cited by 5 sources*
 
 ```venue-card
-What to see: The fire, or the pub in snow
+What to see: The fire in winter
 Opening times: From noon Mon, 10am Tue to Sat, 11.30am Sun
 Where: Spaniards Road · Hampstead
 Button: Read our historic pubs guide | /articles/historic-pubs-dining-rooms-london/

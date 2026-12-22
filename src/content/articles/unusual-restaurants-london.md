@@ -113,7 +113,7 @@ A working café **inside an actual Mongolian yurt**, in the grounds of a Limehou
 The setting: A red floating pagoda, three tiers high
 Price: Not published
 Opening times: Mon–Thu 6pm to 11pm, Fri to midnight, Sat noon to midnight, Sun noon to 11pm
-Best time: 5pm to 7pm, when food orders are 20% off
+Offer: 20% off food ordered from 5pm to 7pm
 Where: Cumberland Basin, Prince Albert Road, NW1 7SS
 Button: Book a table | https://www.fengshang.co.uk/reservations/
 ```
@@ -133,7 +133,6 @@ A **three-tiered Chinese pagoda**, painted red and hung with lanterns, moored at
 ```venue-card
 The setting: A 96-foot double-decker barge
 What to order: Fried cheese curds, or baked Baron Bigod
-Price: £40 to £70 a head
 Opening times: Mon–Sat noon to 9pm, Sun noon to 7.15pm
 The roof terrace: April to October, no reservations
 Where: Paddington Basin, Sheldon Square, W2 6DL
@@ -155,7 +154,6 @@ The restaurant publishes no prices on its own site.
 ```venue-card
 The setting: A 125-year-old Dutch barge
 What to order: The Sunday roast, served aboard
-Price: £40 to £70 a head
 The barge: Thu–Fri from 4pm, Sat–Sun from noon
 The gardens: Sat–Sun, noon to 10pm, on winter hours
 Where: Sweetwater Mooring, 98 White Post Lane
@@ -199,6 +197,7 @@ A café inside a **glasshouse** in the grounds of Clifton Nurseries, a working g
 The setting: A Victorian lavatory, with urinals as the counter
 What to order: Espresso and breakfast
 Price: Under £15 a head
+Opening times: Mon–Fri 8am to 4pm, weekends 9am to 4pm
 Dogs: Welcome
 Where: 27A Foley Street, W1W 6DY
 Booking: nobookings | First come, first served, and very small
@@ -211,7 +210,7 @@ Button: Visit the website | https://attendantcoffee.com/pages/fitzrovia
 
 Built inside a **Victorian public convenience** of about 1890, mothballed in the 1960s and left dormant for more than fifty years before a two-year restoration. The original **Doulton & Co porcelain urinals are the counter you sit at**, fitted out with green seating chosen to match the surviving Victorian floor tiles. This is the site that started the company, which now roasts its own beans and runs five London cafés. Espresso from a seasonal house blend, single-origin filters through V60 or AeroPress, and a home-style breakfast, brunch and lunch menu, on unhomogenised organic milk.
 
-None of the group's cafés takes bookings. The current website publishes no opening hours at all; the group's older site listed 8am to 3pm on weekdays and 9am to 3pm at weekends.
+None of the group's cafés takes bookings.
 
 ### Rochelle Canteen, Shoreditch
 
@@ -309,7 +308,7 @@ Campanian cooking just off Columbia Road, in a small room with a courtyard besid
 ```venue-card
 The setting: A 1930s bank, with wine in the vault
 What to order: Molokhiye, on Sundays
-Price: £40 to £70 a head
+Price: Mezze mostly £8 to £15, mains £19 to £29
 Opening times: Sun–Thu noon to 11pm, Fri–Sat to midnight; last food orders 10.30pm
 Where: 50 Notting Hill Gate, W11 3JD
 Button: Visit the website | https://kinzrestaurant.com/
@@ -321,7 +320,7 @@ Button: Visit the website | https://kinzrestaurant.com/
 
 A **1930s Lloyds Bank** designed by Sir Edward Maufe, converted into a Lebanese brasserie that opened on 1 June 2026. The main dining room is triple height and seats around 130, and **the original bank vault is now the wine room**, with small dining spaces built inside it. The cooking is home-style rather than the usual mezze-house list: **shish barak**, lamb dumplings in a garlic yoghurt and coriander stew, and vine leaves stuffed with rice and lamb, and on Sundays **molokhiye** — jute mallow leaves slow-cooked with chicken, served with rice, crisped pitta and a sharp onion-and-vinegar mignonette, which the kitchen offers as the Lebanese answer to a Sunday roast.
 
-Mezze are mostly £8 to £15 and mains £19 to £29, on the December 2026 menu.
+Those prices are from the December 2026 menu.
 
 ### The Captain Kidd, Wapping
 
@@ -443,7 +442,6 @@ A coffee chain built around reducing reoffending. It runs barista academies insi
 ```venue-card
 The idea: Champagne at the press of a button
 What to order: Beef Wellington or chicken Kyiv
-Price: £80 and over a head
 Last entry: 22:00
 Ages: 15 and over
 Where: 1–3 Upper James Street, W1F 9DF
@@ -513,7 +511,8 @@ Price: Lunch £69.80 a head
 Arrive by: 1pm or 9pm
 Closed: Sunday
 Where: 51 Pimlico Road, SW1W 8NE
-Booking: ahead | Confirm the dinner price when you book
+Dinner: £119.80 or £128.80 a head, so check when you book
+Booking: ahead
 ```
 
 ![A table laid with glasses and chopsticks beside a framed painting](../../assets/articles/unusual-restaurants-london/hunan.jpg)
@@ -522,7 +521,7 @@ Booking: ahead | Confirm the dinner price when you book
 
 You say what you dislike and small dishes keep arriving until the kitchen stops — the **"Leave-it-to-Us" tasting menu, twelve courses at lunch and at least eighteen at dinner**, drawing on Taiwan, Hunan and Sichuan. The address is Pimlico Road but the restaurant sits in Belgravia, among showrooms and galleries, and it has been in the same small, plain room since 1982. Jay Rayner called the prawn toast the best he has ever tasted.
 
-**The dinner price is quoted at two different figures on their own site**, £128.80 on the homepage and £119.80 in the FAQ. Corkage is £60 a bottle.
+Corkage is £60 a bottle.
 
 ---
 
@@ -537,7 +536,6 @@ Included only where the room does something a view alone does not.
 ```venue-card
 The setting: Among the plants of the Sky Garden dome
 What to order: Burger, fish and chips, or Sunday roast
-Price: £40 to £70 a head
 Breakfast: From 8.30am
 Payment: Cashless
 Where: Level 36, Sky Garden, 20 Fenchurch Street
@@ -560,7 +558,6 @@ On Level 36 inside the **Sky Garden's glass dome** at the top of the Walkie Talk
 ```venue-card
 The setting: 38th and 39th floors, with open-air terraces
 What to order: Sushi, seviche and churrasco
-Price: £80 and over a head
 Where: Heron Tower, 110 Bishopsgate
 Button: Book a table | https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon,sushisambacoventgarden
 ```
@@ -584,7 +581,7 @@ Price: English breakfast £19.50
 Opening times: 24 hours
 Good to know: No cash, tracksuits, denim shorts or flip-flops
 Where: 40th floor, Heron Tower, 110 Bishopsgate
-Booking: ahead | Opens two months ahead
+Booking: ahead | Up to two months ahead
 ```
 
 ![A curved booth and tables by floor-to-ceiling windows at sunset](../../assets/articles/unusual-restaurants-london/duck-and-waffle.jpg)
@@ -601,7 +598,7 @@ A discretionary 15% service charge is added.
 
 ## What to know
 
-* **Several of these are small and take no bookings.** Rochelle Canteen fills weeks ahead, and The Attendant runs first come, first served across every one of its sites.
+* **Several of these are small.** Rochelle Canteen fills weeks ahead, and The Attendant takes no bookings at any of its sites.
 * **The Yurt Café is still raising money for its rebuild.** Donations of more than £40,000 helped to pay for the two yurts installed in October 2026, and the charity takes more through its website.
 * **Feng Shang Princess publishes no menu and no prices at all.** Go for the pagoda, not the cooking, and expect not to know what dinner costs until the bill arrives.
 * **Redemption Roasters no longer roasts inside prisons.** Since December 2025 the roasting has been done at a Wembley site; the barista training is what still happens in HMP High Down, Wandsworth, Downview and Wormwood Scrubs.

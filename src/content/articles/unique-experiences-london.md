@@ -74,7 +74,7 @@ Booking: ahead | Often fully booked, with no waiting list
 Button: Book a boat | https://booking.goboat.co.uk/booking?country=United%20Kingdom&lang=en
 ```
 
-You steer a round electric boat with a table in the middle at 3 to 6mph, with no licence and no experience, after an online video and a short briefing on the jetty. **Canary Wharf** is a loop of the docks past Harbour Quay Gardens, Crossrail Place, Billingsgate Market and Blackwall Basin, towards the O2. It is the only GoBoat site that sails after dark, and GoBoat sells drinks from a kiosk or delivers them to the boat. **Paddington** heads up the Regent's Canal past Little Venice, Maida Hill Tunnel, Regent's Park and London Zoo to Camden Lock. It is alcohol-free, so bring a picnic, and GoBoat rates it for confident beginners because the canal is narrow and trip boats come the other way.
+The boats go at 3 to 6mph and need no licence and no experience: there is an online video, then a short briefing on the jetty. **Canary Wharf** is a loop of the docks past Harbour Quay Gardens, Crossrail Place, Billingsgate Market and Blackwall Basin, towards the O2. It is the only GoBoat site that sails after dark, and GoBoat sells drinks from a kiosk or delivers them to the boat. **Paddington** heads up the Regent's Canal past Little Venice, Maida Hill Tunnel, Regent's Park and London Zoo to Camden Lock. It is alcohol-free, so bring a picnic, and GoBoat rates it for confident beginners because the canal is narrow and trip boats come the other way.
 
 Prices are per boat, so GoBoat's from-£10-a-head guide price needs a full boat of eight. Babies are welcome too, and boats sail in rain and snow unless visibility is poor. **The deciding fact is the weekend:** GoBoat is often fully booked, has no waiting list and gives a voucher rather than a refund, so book the slot you want. GoBoat has a separate [Canary Wharf](https://goboat.co.uk/en/canary-wharf) page.
 
@@ -91,7 +91,7 @@ Where: West India Quay, Canary Wharf
 Button: Book a boat | https://bookings.skunaboats.com/
 ```
 
-**Skuna Boats** runs a floating wood-fired hot tub that you steer round the Canary Wharf docks yourselves. The water is fresh for each trip and heated to about 38°C, and Skuna says it can go to 40°C in winter, so it is open all year. You get a 20-minute induction and 75 minutes on the water, about two hours in all with changing time, in heated changing rooms with lockers. Robes and towels can be hired, and bring swimwear. A guided tour of the Docklands with a glass of bubbles is £39 a head, Sunday to Friday at 3.45pm.
+**Skuna Boats** runs a floating wood-fired hot tub that you steer round the Canary Wharf docks yourselves. The water is fresh for each trip and heated to about 38°C, and Skuna says it can go to 40°C in winter, so it is open all year. There is a 20-minute induction first, and heated changing rooms with lockers. Robes and towels can be hired, and bring swimwear. A guided tour of the Docklands with a glass of bubbles is £39 a head, Sunday to Friday at 3.45pm.
 
 Each boat has a minimum charge equal to two people before 5pm on weekdays and four people after 5pm and at weekends. Each guest can have up to five units of alcohol, bought on site from Skuna's bar; the captain stays sober. Skuna is open seven days a week. **The deciding fact is the minimum charge:** a pair on a weekend evening pays for four. A 50% deposit secures a booking and is refundable if you cancel at least 10 days ahead, and bookings close two hours before departure. Skuna's site has more on the [hot tub boat](https://www.skunaboats.com/hot-tub-boat).
 
@@ -102,7 +102,7 @@ Each boat has a minimum charge equal to two people before 5pm on weekdays and fo
 ```venue-card
 What you do: Take a guided dome, or drive a heated pod
 Price: From £54 a head, or £99 a boat
-Good for: Any weather, except strong wind on the Igloo
+Weather: Any, except strong wind on the Igloo
 Where: Canary Wharf
 Button: Book the Igloo Boat | https://www.skunaboats.com/igloo-boat
 ```
@@ -120,8 +120,8 @@ Two operators sell a covered boat at Canary Wharf, so the water is open in any w
 
 ```venue-card
 What you do: Paddle the canals or the tidal Thames
-Price: From £15
-Good for: Family sessions, ages 8 and over
+Price: From £15 for a guided Regent's Canal tour
+Ages: 8 and over at family sessions
 Where: Ladbroke Grove and Kew Bridge
 Button: Book with Active 360 | https://active360.co.uk/locations/
 ```
@@ -207,7 +207,7 @@ Booking: ahead | Sells out quickly
 Button: Book on Zip World | https://www.zipworld.co.uk/adventures/helix
 ```
 
-Zip World runs **Helix**, a 178-metre enclosed slide with 12 loops around Anish Kapoor's ArcelorMittal Orbit, which it bills as the world's longest and tallest tunnel slide. You take a lift to the top, ride at up to 15mph, and are done in about 45 minutes from start to finish. Wear closed flat shoes and no facial jewellery. The 34-second lift up can be swapped for 455 steps down instead of the slide. It is one slide per ticket, with more sold at the site if there is space. Zip World also sells the Orbit's viewing platform, Orbit 360, from £9. **The deciding fact is the ticket:** Helix sells out quickly and entry on the day is not guaranteed, and booking more than 30 days ahead saves 5%. Our [Stratford area guide](/articles/stratford-area-guide/) covers the rest of the park.
+Zip World runs **Helix**, a 178-metre enclosed slide with 12 loops around Anish Kapoor's ArcelorMittal Orbit, which it bills as the world's longest and tallest tunnel slide. You take a lift to the top, ride at up to 15mph, and are done in about 45 minutes from start to finish. Wear closed flat shoes and no facial jewellery. The 34-second lift up can be swapped for 455 steps down instead of the slide. It is one slide per ticket, with more sold at the site if there is space. Zip World also sells the Orbit's viewing platform, Orbit 360, from £9. **The deciding fact is the ticket:** entry on the day is not guaranteed, and booking more than 30 days ahead saves 5%. Our [Stratford area guide](/articles/stratford-area-guide/) covers the rest of the park.
 
 ### Tower Bridge's glass floor
 
@@ -367,7 +367,7 @@ London Walks runs the Ripper walk. The £12 for the Jack the Ripper Museum is th
 What you do: Play a 60-minute game in a closed Tube station
 Price: From £28 a player
 Opening times: 10am to 11pm daily
-Good to know: Ages 9 and over, with an adult under 15
+Ages: 9 and over; under-15s need an adult
 Where: 141 to 145 Kentish Town Road, NW1 8PB
 Button: Book a game | https://www.missionbreakout.london/
 ```

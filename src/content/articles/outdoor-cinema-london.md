@@ -18,7 +18,7 @@ heroImageLicense: "CC0"
 heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 faq:
   - q: "Is there any outdoor cinema in London in winter?"
-    a: "Two rooftop film nights run before Christmas 2026, both sold with a meal. JOIA at the art'otel in Battersea Power Station shows a Christmas film every night from 19 November to 24 December, after dinner or Sunday lunch, from £75 a head. Kitchen at Holmes in Marylebone runs Thursday to Sunday from 26 November to 20 December, with a cheese fondue and the film in two-person rooftop huts, at £75 a head sold in pairs."
+    a: "Yes, on hotel roofs before Christmas, sold with a meal. JOIA at the art'otel in Battersea Power Station shows a Christmas film every night from 19 November to 24 December, after dinner or Sunday lunch, from £75 a head. Kitchen at Holmes in Marylebone ran Thursday to Sunday from 26 November to 20 December 2026, with a cheese fondue and the film in two-person rooftop huts, at £75 a head sold in pairs."
   - q: "When does outdoor cinema season start in London?"
     a: "The rooftops open first. Rooftop Cinema Club's Peckham and Stratford roofs run through the warmer months and say they will be back in spring 2027. In 2026 Adventure Cinema was at Kew from 18 to 21 June, Everyman on the Canal at King's Cross ran from 29 June to 16 August, and the Barbican's Sculpture Court screenings were from 19 to 30 August."
   - q: "Are there free outdoor cinemas in London?"
@@ -35,7 +35,7 @@ faq:
 
 > 💡 **The Short Version.**
 > - **In winter 2026-27:** [JOIA](#joia-rooftop-battersea-power-station) at Battersea Power Station shows Christmas films with dinner every night from 19 November to 24 December, from £75 a head.
-> - **Also in winter:** [Kitchen at Holmes](#kitchen-at-holmes-marylebone) in Marylebone, from 26 November to 20 December, from £75 a head.
+> - **Also in winter:** [Kitchen at Holmes](#kitchen-at-holmes-marylebone) in Marylebone ran from 26 November to 20 December 2026, at £75 a head.
 > - **In summer:** [Rooftop Cinema Club](#rooftop-cinema-club-peckham-and-stratford) on two roofs, with deckchairs and wireless headphones, from £14. Adults only after 5pm.
 > - **The free screen:** [Everyman on the Canal](#everyman-on-the-canal-kings-cross) at King's Cross, late June to mid-August, on the steps down to the Regent's Canal.
 > - **The season:** most of London's outdoor cinema runs from May to September, and Rooftop Cinema Club says it returns in spring 2027.
@@ -90,7 +90,7 @@ Price: £75 a head, sold in pairs
 What's on: Christmas films, with a cheese fondue
 Seating: Rooftop huts for two
 Where: Holmes Hotel, Marylebone · Baker Street
-Button: Book on DesignMyNight | https://www.designmynight.com/uk/whats-on/christmas-themed/holmes-rooftop-festive-cinema
+Button: See the 2026 programme | https://www.designmynight.com/uk/whats-on/christmas-themed/holmes-rooftop-festive-cinema
 ```
 
 **A cheese fondue made with La Fromagerie, a mulled wine on arrival, then a Christmas film on the roof**, watched from rooftop huts that seat two. Evening screenings run Thursday to Saturday, with Sunday afternoon films (*Home Alone*, *Home Alone 2*, *Elf*, *The Polar Express*) that take one child per adult. *Love Actually* screens every Saturday; *Die Hard* is on 11 December.

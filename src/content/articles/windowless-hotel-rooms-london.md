@@ -114,7 +114,7 @@ Floor space works the same way: a Cocoon 8 is 20 sq m for eight people, against 
 ```venue-card
 Price: £81–£206 for a Cocoon 1
 Rooms: 206, all below ground, for up to four
-Good for: The easiest arrival from Heathrow
+Good for: Arriving from Heathrow
 Early check-in: £60 from 9am, £40 from noon
 Where: Beneath Great Russell Street, WC1 · 2 min from Tottenham Court Road
 ```
@@ -135,7 +135,7 @@ Entirely below ground, under Great Russell Street. It **undercut the Piccadilly 
 
 Two minutes from the [British Museum](/articles/british-museum-guide/), and on the Elizabeth, Northern and Central lines, so it is the easiest arrival from Heathrow of the five. No street noise reaches it.
 
-**Rooms stop at Cocoon 4**, so a group of six or more has to go back to Piccadilly Circus. Early check-in is West End money here.
+**Rooms stop at Cocoon 4**, so a group of six or more has to go back to Piccadilly Circus.
 
 ### Zedwell Greenwich — the value one
 
@@ -173,7 +173,7 @@ It is by the river for the Cutty Sark, Greenwich Park and the O2 (the Royal Obse
 ```venue-card
 Price: £97–£287 for a Cocoon 1
 Rooms: Up to 12 in one room
-Good for: The address, or a group of six or more
+Good for: The address, or a group of more than four
 Luggage storage: £15 a piece
 Where: London Pavilion, W1J 0DA · 1 min from Piccadilly Circus
 ```
@@ -435,7 +435,7 @@ hub London Paddington, 40 Eastbourne Terrace W2, sells a **Bigger room – Inter
 ```venue-card
 Name on the room: "Windowless"
 Breakfast: Free when you book direct
-Where: Kensington, Liverpool Street and Paddington
+Where: Kensington, King's Cross, Liverpool Street and Paddington
 ```
 
 Point A's property pages say **"windowless" in plain English in the main description**, as a benefit rather than a discount.

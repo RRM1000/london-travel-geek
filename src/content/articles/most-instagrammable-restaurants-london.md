@@ -216,7 +216,7 @@ A botanical terrace at The Bloomsbury Hotel whose installation **changes with th
 ![The same terrace in summer, green climbing plants and blue flowers on the walls over the same marble tables and rattan chairs](../../assets/articles/most-instagrammable-restaurants-london/dalloway-terrace-summer.jpg)
 *Dalloway Terrace, in two seasons.*
 
-**It is an all-day room**: lunch, **afternoon tea** and dinner of modern European cooking with British ingredients. The festive tea price is from December 2026.
+**It is an all-day room**: lunch, **afternoon tea** and dinner of modern European cooking with British ingredients. The £78 is the December 2026 price.
 
 **About five minutes from the [British Museum](/articles/british-museum-guide/).**
 

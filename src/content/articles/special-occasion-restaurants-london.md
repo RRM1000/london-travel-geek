@@ -85,7 +85,6 @@ The group's other London restaurants, from Pétrus to Street Pizza, are ranked i
 
 ```venue-card
 What to order: Potato and roe, then core apple
-Price: £90 and over a head
 Closed: Sunday and Monday
 Where: 92 Kensington Park Road, 9 min from Holland Park
 Booking: hard | Months ahead; dates go the day they are released
@@ -140,7 +139,7 @@ Booking: hard | Months ahead
 Button: Visit the website | https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/helene-darroze-at-the-connaught
 ```
 
-Three stars for cooking rooted in Darroze's native Landes  — **regional French**. The third star came in 2021.
+Three stars for cooking rooted in Darroze's native Landes — **regional French**. The third star came in 2021.
 
 **The cooking is south-western French:** foie gras, Périgord truffle in season, and a tasting menu built around named growers.
 
@@ -178,7 +177,6 @@ Notting Hill Gate is ten minutes away, and Core by Clare Smyth is a five-minute 
 *££££*
 
 ```venue-card
-Price: £90 and over a head
 Where: 9 Conduit Street, by Oxford Circus
 Booking: ahead | Months ahead for the Lecture Room
 Button: Visit the website | https://sketch.london/
@@ -186,7 +184,7 @@ Button: Visit the website | https://sketch.london/
 
 Pierre Gagnaire's London restaurant.
 
-**Book months ahead.** It is six minutes' walk from Oxford Circus, and serves dinner Tuesday to Saturday and lunch on Friday and Saturday only. The Gallery takes bookings separately, weeks ahead, and is a cheaper way into the same building.
+**Book months ahead.** It serves dinner Tuesday to Saturday and lunch on Friday and Saturday only. The Gallery takes bookings separately, weeks ahead, and is a cheaper way into the same building.
 
 ![The Georgian stone frontage of sketch on Conduit Street, with a small red sketch sign beside the door](../../assets/articles/special-occasion-restaurants-london/sketch-exterior.jpg)
 
@@ -204,7 +202,6 @@ Pierre Gagnaire's London restaurant.
 
 ```venue-card
 What to order: Meat Fruit, then Tipsy Cake
-Price: £90 and over a head
 Best seats: On the park side
 Closed: Tuesday; for good in January 2027
 Where: Mandarin Oriental, 2 min from Knightsbridge
@@ -236,7 +233,6 @@ Where the building is the occasion.
 
 ```venue-card
 What to order: Rack of lamb, or the hand-made pasta
-Price: £40 to £70 a head
 Good for: A proposal
 Good value: The pre- and post-theatre menu
 Where: 33 King Street, 2 min from Covent Garden
@@ -265,7 +261,6 @@ The theatre menu is a fraction of the à la carte.
 *££££ · book months ahead*
 
 ```venue-card
-Price: £90 and over a head
 Best seats: The terrace, on the Thames
 Atmosphere: Informal
 Where: Thames Wharf, Hammersmith
@@ -285,7 +280,6 @@ Michelin-starred simplicity on the Thames, and the kitchen where both Jamie Oliv
 
 ```venue-card
 What to order: Afternoon tea in the Gallery
-Price: £90 and over a head
 Don't miss: The egg-shaped lavatory pods
 Where: 9 Conduit Street, by Oxford Circus
 Booking: ahead | Weeks ahead for the Gallery; the East Bar takes walk-ins
@@ -302,7 +296,7 @@ Button: Visit the website | https://sketch.london/
 
 *The egg-shaped lavatory pods at Sketch.*
 
-**Book the specific room, not "Sketch"**, and book months ahead for the Lecture Room. Oxford Circus is six minutes' walk away.
+**Book the specific room, not "Sketch"**, and book months ahead for the Lecture Room.
 
 ### Carbone, Mayfair
 
@@ -310,11 +304,10 @@ Button: Visit the website | https://sketch.london/
 
 ```venue-card
 What to order: Spicy rigatoni vodka, £29
-Price: £90 and over a head
 Opening times: Daily, 12pm to 2.30pm and 5pm to 10pm
 Dress code: No shorts, open-toed shoes or vests
 Where: 30 Grosvenor Square, W1K
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/carbonelondon/reservations/create/search/
 ```
 
@@ -328,7 +321,6 @@ The New York Italian-American restaurant's first in Europe, opened in September 
 
 ```venue-card
 What to order: Beef Wellington for two, or chicken Kiev
-Price: £90 and over a head
 Seats: Booths only, for four to six
 Where: 1 Upper James Street, 5 min from Piccadilly Circus; also the City
 Booking: ahead | Weeks ahead
@@ -355,7 +347,6 @@ Booth-only, art deco throughout in blue leather and brass, and a **button at eve
 
 ```venue-card
 What to order: The duck and waffle, £26
-Price: £90 and over a head
 Opening times: 24 hours
 Dress code: Smart casual
 Paying: Card only
@@ -385,7 +376,6 @@ Liverpool Street stops running long before the restaurant does, so settle the jo
 
 ```venue-card
 What to order: Game in autumn; steak and kidney pudding
-Price: £90 and over a head
 Best seats: The ground floor, as seen in Spectre
 Where: 35 Maiden Lane, 3 min from Covent Garden
 Booking: ahead | Well ahead; walk-ins are unlikely
