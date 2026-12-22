@@ -179,7 +179,6 @@ Pool: 18m chlorine-free lap pool
 Where: Covent Garden · Temple
 Pool hours: 6.30am to 9pm, 8am to 8pm at weekends
 Children: Weekdays 9 to 11.30am and 2 to 5.30pm, weekends 9am to 5.30pm
-Button: Visit the website | https://www.onealdwych.com/
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:141466)

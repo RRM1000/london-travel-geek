@@ -411,7 +411,7 @@ Price: From £27 online, ages 2 to 15 £24, under-2s free
 Pushchairs: Left in the free cloakroom
 Where: Baker Street
 Booking: ahead | £39 and £35 if you walk up
-Button: Visit the website | https://www.madametussauds.com/london/en/plan-your-visit/which-entrance/
+Button: Visit the website | https://www.madametussauds.com/london/
 ```
 
 The draw is photographs beside waxworks, plus a short dark ride at the end. Closing times move around a great deal, so look them up instead of assuming a late slot exists. Our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) has the zones, the combos and the age advice for the Chamber of Horrors.

@@ -383,7 +383,6 @@ Room to ask for: Science Family Suite
 For children: Science afternoon tea and a games room
 Pool: None
 Where: South Kensington · 2 min from South Kensington station
-Button: Visit the website | https://www.ampersandhotel.com/
 ```
 
 **Rooms and prices:** [Hotels.com](hotel:the-ampersand-hotel)
