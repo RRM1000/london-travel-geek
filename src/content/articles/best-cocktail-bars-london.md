@@ -299,12 +299,12 @@ It was **No.18 in the World's 50 Best Bars in 2018 and No.23 in 2019** and is no
 
 ### Swift, Soho
 
-*£££ · £9–£16 · Mon–Sat 3pm–midnight, Sun 3pm–11pm*
+*£££ · £9–£18 · Mon–Sat 3pm–midnight, Sun 3pm–11pm*
 
 ```venue-card
-What to drink: The Droplet, £13, or a whisky
-Price: £££, £9 to £16
-Happy hour: £7 cocktails, Mon to Thu before 6pm
+What to drink: An aperitivo upstairs, or a whisky below
+Price: £££, £9 to £18
+Happy hour: £6 aperitivos upstairs until 6pm, every day
 Opening times: 3pm to midnight, Sundays to 11pm
 Payment: Card only
 Where: 12 Old Compton Street, W1D 4TQ
@@ -312,11 +312,11 @@ Where: 12 Old Compton Street, W1D 4TQ
 
 **Two bars in one building**: a bright room upstairs for a quick drink before dinner, and a dark one downstairs with a long whisky list for after it.
 
-**Upstairs is £9 to £16**, downstairs £12 to £16. The Carmen and the Chiffon £16, the Imperial Gimlet downstairs £14.
+**Upstairs is £9 to £18**: the Sgroppino, lemon sorbet with St Germain and prosecco, is £9 and the Cognac 75 £18. Downstairs is £14 to £17, apart from two rare-whisky cocktails at £40 and £90. The Belgrave, Irish whiskey with amazake, sesame and bay, is £16.
 
-> 💡 **The £7 list is a set of named drinks**, the Droplet and the Pippin among them, against £13 and £14 the rest of the time.
+> 💡 **Come before 6pm.** The aperitivo cocktails upstairs are £6 from opening until 6pm, every day, and £12 after that.
 
-**Downstairs has live jazz on Tuesdays 6–8pm and Sundays 6–9pm.** The 12.5% optional service goes entirely to staff.
+**Downstairs has live jazz on Tuesdays 6–8pm and Sundays 6–9pm**, with no cover charge. The 12.5% optional service goes entirely to staff.
 
 ![The blue frontage of Swift on Old Compton Street](../../assets/articles/best-cocktail-bars-london/swift.jpg)
 
@@ -509,7 +509,7 @@ The basement entrance (N1 6NU) is below a restaurant, with only a pavement board
 
 ```venue-card
 What to drink: A Singapore Sling or a Zombie
-Price: £££, about £15 a drink
+Price: £££, £15 to £22 a drink
 On top: £6 or £10 music cover, £15 an hour minimum spend
 Live jazz: Three sets a night
 Ages: Over-21s
@@ -561,14 +561,14 @@ The bar (WC2E 9AB) is down a flight of stairs off the courtyard behind St Martin
 #### Cheap drinks
 
 * **Little Mercies**, Crouch End: **30% off all drinks, 6–7pm, every day they open** (Tuesday to Saturday). That takes the £11 Snickers Old Fashioned to about £7.70. Takeaway drinks excluded.
-* **Swift**, Soho, Shoreditch and Borough: **named cocktails at £7, Monday to Thursday before 6pm**, against drinks that are otherwise £12–£15.
+* **Swift**, Soho, Shoreditch and Borough: **aperitivo cocktails at £6 before 6pm**, £12 after that. The rest of the Soho list starts at £9.
 * **Three Sheets Soho**: no drinks offer, but **three free oysters with any martini or champagne, Sunday to Friday before 6pm**. Oysters are £3.95 each there.
 * **Bar Termini**, Old Compton Street: the **house Negroni is £9.50**, all four builds, all day. It is the price, not a happy hour.
 * **Coupette**, Bethnal Green: **Sunday Development Sessions, all drinks £9** from 4pm, experimental pours that are not on the menu. The regular list runs £11–£15.
 
 #### For comparison, the top end
 
-The **Connaught Martini is £30**, mixed at your table from the trolley. **Nightjar** is around £15 a drink *plus* a £6–£10 music cover and a £15 per person per hour minimum spend.
+The **Connaught Martini is £30**, mixed at your table from the trolley. **Nightjar** is £15 to £22 a drink *plus* a £6–£10 music cover and a £15 per person per hour minimum spend.
 
 #### The flat-price bars
 
