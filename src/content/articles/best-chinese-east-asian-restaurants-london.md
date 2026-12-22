@@ -391,6 +391,7 @@ The short version: **A. Wong** in Victoria is the two-starred lunch; **Royal Chi
 
 ```venue-card
 What to order: Roast meats over rice, wonton soup
+Price: Noodle and rice plates around £10
 Good for: A fast, no-nonsense meal
 Where: 41–43 Wardour Street, three minutes from Piccadilly Circus
 Booking: walk-in
