@@ -192,11 +192,11 @@ The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls,
 
 ```venue-card
 What to drink: Cloud Nine, £17.50, or White Gold Martini, £18
-Opening times: Closed Sundays, except festive lunches in December
+Closed: Sundays, except festive lunches in December
 In winter: Two private chalets, £350 for up to eight
 Last chance: Leaves for One Millennium Bridge in February 2027
 Where: Roof of No. 1 Poultry, Bank
-Booking: ahead | On its website
+Booking: ahead
 Button: Visit the website | https://coqdargent.co.uk/
 ```
 
@@ -217,7 +217,7 @@ When it rains: The glass Orangery beside the terrace
 Ages: Over-18s; no dogs on the roof
 Payment: Cashless
 Where: Roof of the Boundary hotel, Redchurch Street
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/boundaryrooftop
 ```
 
@@ -273,7 +273,7 @@ Happy hour: Monday to Wednesday, 4pm to 7pm
 In winter: Heated outdoor patios
 Ages: 21 and over from 5pm; no sportswear
 Where: 10th floor, ME London, Strand
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://radiorooftop.com/reservation/
 ```
 
@@ -289,7 +289,7 @@ Opening times: Rooftop closes at 10pm daily
 Breakfast: From 6.30am, 7am at weekends
 At weekends: Birdsong Brunch with DJs
 Where: Montcalm Royal London House, Finsbury Square
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://etmcollection.co.uk/venue/aviary-rooftop-restaurant-terrace-bar/
 ```
 
@@ -348,7 +348,7 @@ A New York-styled restaurant and bar on the roof of the One New Change shopping 
 ```venue-card
 What to drink: Bergamot Martini, £19
 Happy hour: Oysters, 3pm to 6pm every day
-Opening times: Closed Mondays
+Closed: Mondays
 Where: 14th floor, The Hoxton, Blackfriars Road
 Booking: ahead | Dining only until 9.30pm; a credit card is needed
 Button: Book a table | https://www.sevenrooms.com/reservations/rooftophoxton
@@ -371,7 +371,7 @@ Opening times: Wed to Fri 5pm to 10pm, Sat 2pm to 10pm
 In winter: Heated yurt with fire pits
 Ages: Over-18s
 Where: Curtain Road, Shoreditch
-Booking: walk-in | Or book for up to 30, last booking 8pm
+Booking: easy | For up to 30, last booking 8pm; walk-ins welcome
 Button: Book a table | https://queenofhoxton.com/bookings/
 ```
 
@@ -411,7 +411,7 @@ Happy hour: £5 Negronis, noon to 5pm, Mon to Thu
 Opening times: Noon to midnight, Sundays to 8pm
 Payment: Card only
 Where: 133A Rye Lane, Peckham
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/forzawine/reservations/create/search/
 ```
 
@@ -452,7 +452,7 @@ Opening times: To 10pm Tue to Sat, 9pm Mon, 7pm Sun
 In winter: Heated igloos for four to eight, and huts
 Payment: Cashless
 Where: 6th floor, John Lewis, Oxford Street
-Booking: ahead | On its website
+Booking: ahead
 Button: Visit the website | https://1864rooftopbar.co.uk/
 ```
 
@@ -513,7 +513,7 @@ What to drink: Los Mochis Tommy's, £19
 Opening times: From 7.30am, 11am at weekends; to 3am Thu to Sat
 In winter: Terrace can be fully enclosed and heated
 Where: 9th floor, 100 Liverpool Street
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.losmochis.co.uk/lc/rooftop-terrace
 ```
 
@@ -553,7 +553,7 @@ Price: Igloo afternoon tea, £60 a head
 Opening times: From 4pm Mon to Fri, noon at weekends
 In winter: Heated private igloos
 Where: 11th floor, Canopy by Hilton, Minories
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/florattica
 ```
 

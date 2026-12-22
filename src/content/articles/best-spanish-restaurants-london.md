@@ -86,7 +86,7 @@ Choose El Asador, the Counter or La Mesa when you book.
 ```venue-card
 What to order: Suckling pig or milk-fed lamb, pre-ordered
 Price: £90 and over a head
-Opening times: Dinner only Monday, lunch only Sunday, 12 to 3pm
+Opening times: Mon dinner only, Sun lunch only (12 to 3pm)
 Where: Shoreditch, 2 min from Shoreditch High Street
 Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/legado/reservations/create/search?venues=saborrestaurant%2Clegado
@@ -109,9 +109,9 @@ A grill house built around a coal fire and aged beef.
 ```venue-card
 What to order: The txuleta, one rib-eye for two
 Price: £90 and over a head
-Opening times: Daily, with Sunday lunch
+Opening times: Mon evening, Tue–Sat lunch and dinner, Sun lunch
 Where: Marylebone, 3 min from Marble Arch
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/lurramarylebone?venues=lurramarylebone,donostiamarylebone,maset
 ```
 
@@ -129,8 +129,8 @@ Price: Black Angus £135 a kilo, Galician Blond £150
 Opening times: Mon–Sat 12 to 10pm
 Closed: Sunday
 Where: Farringdon, 4 min from Barbican
-Booking: ahead | On SevenRooms
-Button: Visit the website | https://www.ibai.london/
+Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/landing/ibailondon
 ```
 
 **Fire-led Basque cooking** backed by a co-owner of Donostia, with a French lean in dishes such as the Croque Ibai of carabinero prawn and black pudding.
@@ -147,7 +147,7 @@ Yorkshire Wagyu is £160 a kilo. A turbot chop and slowly grilled Basque chicken
 
 ```venue-card
 What to order: Prawns, razor clams and tortilla
-Price: £40 to £70 a head
+Price: Tortilla £13.50 or £15, croquetas £8.50
 Good for: Watching the chefs from a marble counter
 Where: Dean Street, Adelaide Street, Drury Lane, Coal Drops Yard and Borough Yards
 Booking: ahead | Dean Street is walk-in only
@@ -211,7 +211,7 @@ What to order: Ibérico slider with chilli jam and Manchego
 Price: Hand-carved jamón ibérico from £14
 Opening times: Daily, from lunchtime
 Where: Goodge Street, Fitzrovia
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.saltyard.co.uk/reservations
 ```
 
@@ -309,7 +309,7 @@ Price: £15 to £35 a head
 Opening times: Daily, from noon
 Outside: A heated corner terrace
 Where: Ganton Street, off Carnaby Street
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.dehesa.co.uk/reservations
 ```
 
@@ -348,7 +348,7 @@ What to order: Roast ibérico pork, or the ribeye to share
 Price: £15 to £35 a head
 Opening times: Mon–Sat 12pm to 11pm, Sun to 10pm
 Where: Frith Street, Soho; Borough High Street
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://lobostapas.co.uk/
 ```
 

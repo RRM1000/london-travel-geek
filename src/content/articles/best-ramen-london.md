@@ -305,7 +305,7 @@ What to order: Tonkotsu Ramen, £14.50
 Price: Bowls £14 to £14.50
 Good for: Groups, up to 50 people
 Where: 25 Coptic Street, 5 min from Holborn
-Booking: ahead | On its own website
+Booking: ahead
 Button: Visit the website | https://www.cocorobloomsbury.co.uk/
 ```
 
@@ -334,7 +334,7 @@ Price: Bowls £13.95 to £16.95, weekday lunch £10.50
 Small sizes: Every ramen, for 25% off
 Vegan: Japanese Mushroom Miso, £13.95
 Where: 63 Dean Street, 5 min from Leicester Square
-Booking: walk-in | Space left for walk-ins; also bookable
+Booking: easy | Space is left for walk-ins too
 Button: Book a table | https://app.walkup.co/create_booking/vendor/restaurant_000000Bo6urTUyCADsYOiM7Vi1SCO
 ```
 
@@ -373,7 +373,7 @@ What to order: Tonkotsu [The OG]
 Opening times: Sun–Wed 10:00 to 22:00, Thu–Sat 10:00 to 23:00
 Good for: Groups, in the Old Compton Street booths
 Where: 31 Peter Street, 3 min from Leicester Square
-Booking: walk-in | Peter Street takes bookings too
+Booking: easy | At Peter Street; walk-ins welcome too
 Button: Book a table | https://web.dojo.app/create_booking/vendor/Oam-qapPTqVzjo6FpZopCsgE2borLTWWX26QRfpsY5E_restaurant
 ```
 
@@ -396,7 +396,7 @@ Price: Bowls £14.90 to £17.50
 Opening times: Mon–Wed 11:00 to 23:00, Thu–Fri to 23:30, Sat to midnight, Sun to 22:00
 Vegan: White Natural, £15.90
 Where: 3 Denman Street, 1 min from Piccadilly Circus
-Booking: walk-in | Some tables kept back; bookings last 90 minutes
+Booking: easy | For 90 minutes; some tables kept for walk-ins
 Button: Book a table | https://www.shoryuramen.com/bookings
 ```
 
@@ -420,7 +420,7 @@ Opening times: Sun–Thu 11:30 to 22:00, Fri–Sat to midnight
 Halal: All chicken and beef, except the gyoza
 Vegan: Bowls £14.50 to £14.90
 Where: 9 Old Compton Street, 3 min from Leicester Square
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://web.dojo.app/create_booking/vendor/oJzsg1WJou2r34ZeC68FjmdRmjuPmG_VzG35Y9J0dZ8_restaurant
 ```
 

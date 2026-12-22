@@ -125,10 +125,6 @@ The rule on dogs dates from May 2026.
 
 ### Bentley's Oyster Bar & Grill, Piccadilly
 
-![Bentley's Oyster Bar & Grill in London](../../assets/articles/best-seafood-restaurants-london/bentleys-oyster-bar-grill.jpg)
-
-*Bentley's Oyster Bar & Grill.*
-
 *££££ · Piccadilly Circus · Cited by 6 sources · Good Food Guide*
 
 ```venue-card
@@ -139,6 +135,10 @@ For a full dinner: The grill room above
 Where: 11–15 Swallow Street, W1B 4DG, near Piccadilly Circus
 Button: Visit the website | https://bentleys.org/
 ```
+
+![Bentley's Oyster Bar & Grill in London](../../assets/articles/best-seafood-restaurants-london/bentleys-oyster-bar-grill.jpg)
+
+*Bentley's Oyster Bar & Grill.*
 
 **Shucking since 1916** and now Richard Corrigan's. An oyster bar on the ground floor and a grill room above, where the Dover sole is; Hot Dinners treats them as two different evenings.
 
@@ -153,8 +153,8 @@ What to order: Oysters, then a fruits de mer
 Price: £40 to £70 a head
 Oysters at £1: 3pm to 6pm, Mon–Wed Borough, Mon–Fri Battersea
 Good for: A platter for the table
-Where: Borough Market, Battersea, South Kensington, Covent Garden
-Button: Book a table | https://www.sevenrooms.com/reservations/wrightbrosbatterseapowerstation/web-nav?venues=wrightbrossouthkensington,wrightbrosboroughmarket,wrightbrosbatterseapowerstation
+Where: Borough Market, Battersea and Covent Garden
+Button: Book a table | https://thewrightbrothers.co.uk/pages/book-a-table
 ```
 
 **An oyster bar from a company that started in 2002 with a passion for oysters and is now a seafood supplier as well as a restaurant group.**
@@ -166,10 +166,6 @@ There is whole fish too. Borough Market is the original and first opened over 20
 *Whole plaice at Wright Brothers.*
 
 ### Seabird, South Bank
-
-![Seabird in London](../../assets/articles/best-seafood-restaurants-london/seabird.jpg)
-
-*Seabird.*
 
 *£££ · Blackfriars · Cited by 5 sources*
 
@@ -183,6 +179,10 @@ Where: The Hoxton, Blackfriars Road, near Blackfriars
 Booking: ahead | Terrace tables not guaranteed
 Button: Book a table | https://seabirdlondon.com/reservations
 ```
+
+![Seabird in London](../../assets/articles/best-seafood-restaurants-london/seabird.jpg)
+
+*Seabird.*
 
 **A rooftop restaurant and terrace on top of The Hoxton Southwark.**
 
@@ -217,10 +217,6 @@ It has a marble-topped oyster bar and a carving trolley. The dress code also rul
 
 ### Parsons, Covent Garden
 
-![Parsons in London](../../assets/articles/best-seafood-restaurants-london/parsons.jpg)
-
-*Parsons.*
-
 *£££ · Covent Garden · Cited by 4 sources · Good Food Guide · closed Sundays*
 
 ```venue-card
@@ -231,6 +227,10 @@ Closed: Sundays
 Where: 39 Endell Street, WC2H 9BA
 Button: Visit the website | https://parsonslondon.co.uk/
 ```
+
+![Parsons in London](../../assets/articles/best-seafood-restaurants-london/parsons.jpg)
+
+*Parsons.*
 
 Open since December 2017, it serves simply prepared seasonal fish and shellfish: reviews quoted on its site single out the gurnard fillets and the Inverawe smoked salmon with Guinness bread.
 
@@ -260,10 +260,6 @@ Button: Visit the website | https://www.theseafoodbar.com/
 
 ### Randall & Aubin, Soho
 
-![Randall & Aubin in London](../../assets/articles/best-seafood-restaurants-london/randall-aubin.jpg)
-
-*Randall & Aubin.*
-
 *£££ · Piccadilly Circus · Cited by 4 sources*
 
 ```venue-card
@@ -274,6 +270,10 @@ Where: Brewer Street, near Piccadilly Circus
 Booking: walk-in | Tables held back daily; also on SevenRooms
 Button: Visit the website | https://www.randallandaubin.com/
 ```
+
+![Randall & Aubin in London](../../assets/articles/best-seafood-restaurants-london/randall-aubin.jpg)
+
+*Randall & Aubin.*
 
 **Marble dining surfaces and a lively room**, open since 1996.
 
@@ -289,10 +289,6 @@ Several rooms still trading were founded before the First World War.
 
 ### Sweetings, City of London
 
-![Sweetings in London](../../assets/articles/best-seafood-restaurants-london/sweetings.jpg)
-
-*Sweetings.*
-
 *£££ · Mansion House · Cited by 3 sources · weekday lunch only*
 
 ```venue-card
@@ -305,6 +301,10 @@ Booking: nobookings
 Button: Visit the website | http://www.sweetingsrestaurant.co.uk/
 ```
 
+![Sweetings in London](../../assets/articles/best-seafood-restaurants-london/sweetings.jpg)
+
+*Sweetings.*
+
 **At its Queen Victoria Street site since 1889**, with a trading lineage back to 1830. You sit on stools at long marble counters while staff serve from behind.
 
 There is Dover sole too. The Infatuation calls it "a historical landmark serving seafood to signet rings".
@@ -312,10 +312,6 @@ There is Dover sole too. The Infatuation calls it "a historical landmark serving
 There is no dinner service.
 
 ### Manzi's, Soho
-
-![Manzi's in London](../../assets/articles/best-seafood-restaurants-london/manzis.jpg)
-
-*Manzi's.*
 
 *£££ · Tottenham Court Road · Cited by 3 sources*
 
@@ -325,19 +321,19 @@ Price: £40 to £70 a head
 Oyster happy hour: Tue–Sat 3pm to 7pm, Sun all day
 Set lunch: £16 for two courses, £20 for three
 Where: 1 Bateman's Buildings, W1D 3EN, near Tottenham Court Road
-Booking: walk-in | Booking guarantees a table
+Booking: easy | Booking guarantees a table
 Button: Visit the website | https://manzis.co.uk/
 ```
+
+![Manzi's in London](../../assets/articles/best-seafood-restaurants-london/manzis.jpg)
+
+*Manzi's.*
 
 A two-storey seafood room off Soho Square with the oyster bar spilling into the alley.
 
 It is **from the Wolseley Hospitality Group**, and takes walk-ins at the bar and in the dining room. The set menus run from seared scallops to whole monkfish tail and fish and chips.
 
 ### The Oystermen, Covent Garden
-
-![The Oystermen Seafood Bar & Kitchen in London](../../assets/articles/best-seafood-restaurants-london/the-oystermen.jpg)
-
-*The Oystermen Seafood Bar & Kitchen.*
 
 *£££ · Covent Garden · Cited by 3 sources · Good Food Guide*
 
@@ -349,6 +345,10 @@ No-shows: £20 charge, also for late cancellation
 Where: Henrietta Street, Covent Garden
 Booking: ahead | Strongly recommended; walk-ins welcome
 ```
+
+![The Oystermen Seafood Bar & Kitchen in London](../../assets/articles/best-seafood-restaurants-london/the-oystermen.jpg)
+
+*The Oystermen Seafood Bar & Kitchen.*
 
 **A small room** built around oysters.
 
@@ -362,10 +362,6 @@ You eat what the trade buys, in the building it is sold from.
 
 ### The Sea, The Sea, Chelsea
 
-![The Sea, The Sea in London](../../assets/articles/best-seafood-restaurants-london/the-sea.jpg)
-
-*The Sea, The Sea.*
-
 *££££ · Sloane Square · Cited by 3 sources*
 
 ```venue-card
@@ -377,13 +373,13 @@ Dinner: Tue–Sat 6pm to 9:30pm
 Where: Pavilion Road, near Sloane Square
 ```
 
+![The Sea, The Sea in London](../../assets/articles/best-seafood-restaurants-london/the-sea.jpg)
+
+*The Sea, The Sea.*
+
 **A fishmonger with a seafood bistro upstairs.** The first-floor dining room, covered terrace and raw bar serve a daily-changing menu of British day-boat fish, with small plates too, and the raw bar has sashimi, oysters and caviar. The express menu is two courses or three (December 2026 prices). A late cancellation or no-show costs £30 a head.
 
 ### Applebee's, Borough Market
-
-![Applebee's | Seafood Restaurant in London](../../assets/articles/best-seafood-restaurants-london/applebees.jpg)
-
-*Applebee's | Seafood Restaurant.*
 
 *£££ · London Bridge · Cited by 2 sources · Time Out #3*
 
@@ -397,6 +393,10 @@ Booking: walk-in | Tables held back; also online
 Button: Visit the website | https://applebeesfish.com/
 ```
 
+![Applebee's | Seafood Restaurant in London](../../assets/articles/best-seafood-restaurants-london/applebees.jpg)
+
+*Applebee's | Seafood Restaurant.*
+
 **A family-run restaurant that has traded in Borough Market for over 25 years**, with a **chef's counter looking into the open kitchen and grill**, a dining room under the brick arches, high tables and a terrace on Stoney Street.
 
 The menu is British seafood bought direct from British fishermen: **hand-dived scallops**, Dover sole, fish and chips and prawn toast.
@@ -405,21 +405,20 @@ Monday to Friday the full menu starts at 12.
 
 ### Behind, London Fields
 
-![Behind Restaurant in London](../../assets/articles/best-seafood-restaurants-london/behind.jpg)
-
-*Behind Restaurant.*
-
 *££££ · London Fields · Cited by 2 sources · Michelin star*
 
 ```venue-card
-What to order: Ten-course fish tasting menu, £125
-Price: £90 and over a head
+What to order: The ten-course fish tasting menu
+Price: Ten courses £125; six £64, Thursday and Friday lunch
 Matching wines: £88
-Cheaper lunch: Six courses for £64, Thursday and Friday
 Closed: Sunday to Tuesday
 Where: London Fields
 Button: Book a table | https://www.behindrestaurant.co.uk/book
 ```
+
+![Behind Restaurant in London](../../assets/articles/best-seafood-restaurants-london/behind.jpg)
+
+*Behind Restaurant.*
 
 **Andy Beynon's eighteen kitchen-table seats took a Michelin star in January 2021 after roughly twenty days of trading.**
 
@@ -427,15 +426,11 @@ Button: Book a table | https://www.behindrestaurant.co.uk/book
 
 ### Angler, Moorgate
 
-![Angler Restaurant in London](../../assets/articles/best-seafood-restaurants-london/angler.jpg)
-
-*Angler Restaurant.*
-
 *££££ · Moorgate · Cited by 2 sources · Michelin star · Good Food Guide*
 
 ```venue-card
 What to order: Eight-course tasting menu
-Price: £90 and over a head
+Price: Mains around £48, tasting menu £155
 Lunch: Tue–Fri 12pm to 2:15pm
 Dinner: Tue–Sat 6pm to 9:15pm
 Where: South Place Hotel, near Moorgate
@@ -443,15 +438,15 @@ Booking: ahead | Online for up to ten; terrace takes walk-ins
 Button: Visit the website | https://www.anglerrestaurant.com/
 ```
 
+![Angler Restaurant in London](../../assets/articles/best-seafood-restaurants-london/angler.jpg)
+
+*Angler Restaurant.*
+
 **A hotel rooftop dining room** with a signature tasting menu and an à la carte, built around British seafood.
 
 The tasting menu runs through dishes such as **native lobster raviolo, hot-smoked chalk stream trout and roast sea bass**, and is not all fish: a saddle of venison sits in it.
 
 ### Faber, Hammersmith
-
-![Faber Wine & Seafood Restaurant in London](../../assets/articles/best-seafood-restaurants-london/faber.jpg)
-
-*Faber Wine & Seafood Restaurant.*
 
 *£££ · Hammersmith · Cited by 3 sources · Time Out #10*
 
@@ -464,41 +459,39 @@ Where: Hammersmith Road
 Button: Book a table | https://www.faberrestaurants.co.uk/book/
 ```
 
+![Faber Wine & Seafood Restaurant in London](../../assets/articles/best-seafood-restaurants-london/faber.jpg)
+
+*Faber Wine & Seafood Restaurant.*
+
 **A wine and seafood restaurant from a team that has run restaurants and pubs for over 17 years.**
 
 **Watch the blackboard** — the menu changes with the catch — and the **chalkstream trout tartare** is the standing recommendation, a farmed British trout raised in chalk-fed rivers and served raw with sharp seasoning. Whole fish and shellfish behind it.
 
 ### Sam's Riverside, Hammersmith
 
+*£££ · Hammersmith · Cited by 2 sources*
+
+```venue-card
+What to order: Oysters, £2 each at happy hour
+Price: Set menu £26.60 for two courses, £31.50 for three
+Where: By Hammersmith Bridge
+Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/explore/samsriverside/reservations/create/search
+```
+
 ![Sam's Riverside in London](../../assets/articles/best-seafood-restaurants-london/sams-riverside.jpg)
 
 *Sam's Riverside.*
 
-*£££ · Hammersmith · Cited by 2 sources*
-
-```venue-card
-What to order: Set menu, £26.60 or £31.50
-Price: £40 to £70 a head
-Oysters: £2 each at happy hour
-Good for: A river view at lunch or early evening
-Where: By Hammersmith Bridge
-Booking: ahead | Online
-Button: Book a table | https://www.sevenrooms.com/explore/samsriverside/reservations/create/search?venues=dinneratsk%2Csamsriverside%2Csamswaterside
-```
-
 **A Thames-side room with a terrace** — Sam Harrison's brasserie.
 
-**The set menu** is two courses at the lower price or three at the higher. The happy hour oysters are Jersey Rock and Carlingford Lough.
+**The set menu** is served at lunch and in the early evening, with the river through the windows. The happy hour oysters are Jersey Rock and Carlingford Lough.
 
 **Fish Market**, in the 18th-century East India Company warehouse off Bishopsgate, has closed.
 
 ---
 
 ### Lilibet's, Mayfair
-
-![Lilibet's in London](../../assets/articles/best-seafood-restaurants-london/lilibets.jpg)
-
-*Lilibet's.*
 
 *££££ · Green Park · Cited by 2 sources*
 
@@ -509,6 +502,10 @@ Set lunch: Two or three courses, Mon–Fri 12pm to 3pm
 Where: Mayfair, near Green Park
 Button: Book a table | https://www.sevenrooms.com/reservations/lilibets
 ```
+
+![Lilibet's in London](../../assets/articles/best-seafood-restaurants-london/lilibets.jpg)
+
+*Lilibet's.*
 
 **Named in both The Handbook's survey and a 2026 video review.**
 
@@ -544,10 +541,6 @@ Several oyster bars discount in the hours between lunch and dinner.
 
 ### Billingsgate Fish Market, Canary Wharf
 
-![Billingsgate Market in London](../../assets/articles/best-seafood-restaurants-london/billingsgate-fish-market.jpg)
-
-*Billingsgate Market.*
-
 *Free to enter · before dawn*
 
 ```venue-card
@@ -556,11 +549,15 @@ Closed: Sunday and Monday
 Children: 12 and over on the market floor
 Dogs: Assistance dogs only
 Where: By Canary Wharf
-Booking: free | Non-slip shoes, no flip-flops
+Booking: free
 Button: Visit the website | https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/billingsgate-market
 ```
 
-**The UK's largest inland fish market** is open to the public before dawn. Wear non-slip footwear, as open-toed shoes are not permitted.
+![Billingsgate Market in London](../../assets/articles/best-seafood-restaurants-london/billingsgate-fish-market.jpg)
+
+*Billingsgate Market.*
+
+**The UK's largest inland fish market** is open to the public before dawn. Wear non-slip footwear, as flip-flops and open-toed shoes are not permitted.
 
 ---
 

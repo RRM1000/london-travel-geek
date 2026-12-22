@@ -78,7 +78,7 @@ Brooklands is both a Michelin two-star and the number one pick of the only video
 
 ```venue-card
 What to order: Turbot with wild sea leeks
-Price: £35 and over a head
+Price: £90 and over a head
 Opening times: Dinner, Tue–Sat 6pm to 9.30pm
 The terrace: Seats 26; staff move you inside in bad weather
 Where: Rooftop of The Peninsula, 1 Grosvenor Place
@@ -122,7 +122,7 @@ The fish comes from day boats and named suppliers around the British Isles, unde
 
 ```venue-card
 What to order: Chargrilled squid, then Chocolate Nemesis
-Price: £35 and over a head
+Price: £90 and over a head
 Opening times: Lunch daily noon to 3pm, dinner Mon–Sat 6pm to 9.30pm
 The terrace: Book it for summer lunch
 Where: Thames Wharf, Rainville Road, W6
@@ -144,7 +144,7 @@ The squid comes with chilli and rocket. The Good Food Guide marks the restaurant
 
 ```venue-card
 What to order: Labneh under crisp salt cod XO
-Price: £35 and over a head
+Price: £40 to £80 a head
 Opening times: Daily, shut Mon–Tue 3pm to 5.30pm
 The terrace: First floor, a small part of the restaurant
 Where: 3 Bedale Street, over Borough Market
@@ -162,8 +162,8 @@ The cooking is Greek by way of the Ionian islands, the Levant and the Balkans: g
 
 ```venue-card
 What to order: The feasting menu
-Price: £35 and over a head
-The terrace: None, a sealed room
+Price: £250 a head, according to Time Out
+The terrace: None
 Where: 22 Bishopsgate, EC2N 4BQ
 Booking: hard | Weeks ahead, for twelve seats
 Button: Visit the website | https://www.gordonramsayrestaurants.com/high/bishopsgate/
@@ -185,12 +185,12 @@ No judged award crowns these, but they carry the widest agreement after the five
 
 ```venue-card
 What to order: Whole market fish, Gillardeau oysters
-Price: £35 and over a head
-Opening times: Closed Monday; Sunday to 7pm
+Price: £40 to £70 a head
+Opening times: Tuesday to Sunday, Sundays to 7pm
 Oyster happy hour: 3pm to 6pm
 The terrace: Faces north to St Paul's
 Where: 14th floor, 40 Blackfriars Road, SE1
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://seabirdlondon.com/reservations
 ```
 
@@ -248,7 +248,6 @@ The room is a low, wide box. There is a second Forza at the National Theatre, be
 
 ```venue-card
 What to order: Golden cauliflower fritti, lamb shoulder with salsa verde
-Price: £15 to £30 a head
 Opening times: Mon–Sat noon to midnight
 Food until: 10.30pm
 The terrace: Wraparound, seats 70, above the river
@@ -269,9 +268,9 @@ What to order: Chermoula prawns with sesame mayonnaise
 Price: £15 to £30 a head
 Opening times: Tue–Sat noon to 11pm, seasonal hours
 The terrace: Open garden beside a glass orangery
-Good to know: 18+, cashless, no dogs
+House rules: 18+, cashless, no dogs
 Where: 2–4 Boundary Street, E2
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/boundarylondon?venues=boundaryrooftop,boundarybrasserie
 ```
 
@@ -465,7 +464,7 @@ What to order: Oysters
 Price: Set menu £26.60 for two courses, £31.50 for three
 Private room: Up to 18
 Where: Crisp Walk, beside Hammersmith Bridge
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/samsriverside/reservations/create/search
 ```
 
@@ -540,7 +539,6 @@ The boat sits on a working pontoon on tidal water with open edges and several le
 What to order: Fried eggs with mojo verde
 Price: Under £15 a head
 Opening times: Closed until March 2027
-Best time: Midweek
 Where: 42 De Beauvoir Crescent, on the Regent's Canal
 Booking: nobookings | Just turn up
 Button: Visit the website | https://www.towpathlondon.com/
@@ -563,7 +561,7 @@ Which room: The brasserie, cheaper than the restaurant
 Price: £35 and over a head
 The view: The river and St Paul's
 Where: Eighth floor, Barge House Street, South Bank
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://oxotowerrestaurant.com/book-a-table/
 ```
 
@@ -597,7 +595,7 @@ Price: £15 to £30 a head
 Opening times: Mon–Fri noon to 11pm, Sat 11.30am to midnight, Sun noon to 8pm
 The view: Over the river to Charing Cross and Westminster
 Where: First floor, Royal Festival Hall
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://skylon-restaurant.co.uk/book-a-table/
 ```
 
@@ -658,7 +656,7 @@ None of these holds a Michelin star; most are named by lists that sort restauran
 
 ## Pub roofs
 
-Time Out's rooftop ranking is topped by pubs: its number one is a Spitalfields pub, its number three a Hackney Road pub and its number fifteen a Soho pub. All three are in the ££ band where the tower restaurants are £££.
+Time Out's rooftop ranking is topped by pubs: its number one is a Spitalfields pub, its number three a Hackney Road pub and its number fifteen a Soho pub. The Culpeper and The Devonshire are in the ££ band where the tower restaurants are £££.
 
 [The Culpeper](#the-culpeper-spitalfields) · [The Marksman](#the-marksman-hackney-road) · [The Devonshire](#the-devonshire-soho), plus:
 

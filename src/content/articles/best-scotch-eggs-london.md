@@ -39,7 +39,7 @@ Most of London's best-known Scotch eggs are bar snacks in gastropubs, fried to o
 > - **In Mayfair:** **[The Guinea Grill](#the-guinea-grill)**, £7.50 from the bar menu, open every day.
 
 > 📊 **The evidence behind this guide.**
-> Nothing here is ranked on one visit. This pass reads **24 sources carrying 89 citations** across **54 named places**: the Scotch Egg Challenge results from 2017 to 2022, Hot Dinners, Time Out, the Evening Standard, The Infatuation, Eater London and DesignMyNight, food blogs, and seven YouTube channels and four TikTok creators. **14 are named by two or more independent sources; 9 placed in the Scotch Egg Challenge.** Every place below was serving a Scotch egg on its own menu in December 2026.
+> Nothing here is ranked on one visit. The guide draws on **24 sources carrying 89 citations** across **54 named places**: the Scotch Egg Challenge results from 2017 to 2022, Hot Dinners, Time Out, the Evening Standard, The Infatuation, Eater London and DesignMyNight, food blogs, and seven YouTube channels and four TikTok creators. **14 are named by two or more independent sources; 9 placed in the Scotch Egg Challenge.** Every place below was serving a Scotch egg on its own menu in December 2026.
 > *Evidence rebuilt 19 December 2026 · [How we rank →](/how-we-rank/)*
 
 **Booking.** The pub eggs are bar snacks: at the Guinea Grill, the Devonshire, the Audley and Dirty Dicks you walk in and order at the bar. The Harwood Arms, Holborn Dining Room and Jikoni are restaurants to book; the Harwood releases tables 90 days ahead. Fortnum & Mason and the Ginger Pig are counters with no booking at all.
@@ -67,7 +67,7 @@ The Scotch Egg Challenge is a judged cook-off founded by the publican Oisín Rog
 The egg: Mutton and leek
 Opening times: From noon every day
 Closed: 24 to 26 December 2026
-Good for: Bar snacks all day, Monday to Saturday
+Bar snacks: All day, Monday to Saturday
 Where: 86 Fulham Road, SW3 6HR · South Kensington
 Booking: easy
 Button: Book a table | https://www.sevenrooms.com/explore/thehuntersmoon/reservations/create/search/
@@ -187,7 +187,7 @@ A King's Road pub whose restoration recreated its lost early Georgian panelling 
 ```venue-card
 The egg: Classic, with coronation mayonnaise
 Price: £7
-Good for: More than 100 gins at a horseshoe bar
+To drink: More than 100 gins, at a horseshoe bar
 Where: 217 Uxbridge Road, W12 9DH · Shepherd's Bush Market
 Booking: walk-in | A bar snack, on every menu
 Button: Visit the pub's site | https://princessvictoria.co.uk/
@@ -287,7 +287,7 @@ The Standard calls the Scotch eggs "lovingly and precisely made". Most people st
 The egg: With rapeseed mayonnaise
 Price: £9
 Kitchen closed: 3pm to 6pm on weekdays
-Good to know: The menu changes daily
+Menu: Changes daily
 Where: 80 Liverpool Road, N1 0QD · Angel
 Booking: easy
 Button: Book a table | https://www.sevenrooms.com/explore/thepigandbutcherlondon/reservations/create/search/
@@ -333,7 +333,7 @@ The egg is in the starters, and DesignMyNight lists it. A pub inside Leadenhall 
 ```venue-card
 The egg: Duroc pork, with HP brown sauce
 Price: £7.50
-Good to know: Pub quiz every Monday at 7.30pm
+Pub quiz: Mondays at 7.30pm
 Where: 28 Heath Street, NW3 6TE · Hampstead
 Button: Visit the pub's site | https://www.urbanpubsandbars.com/venues/the-horseshoe
 ```

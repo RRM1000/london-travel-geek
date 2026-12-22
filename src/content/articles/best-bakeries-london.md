@@ -334,7 +334,7 @@ What to order: A thick-cut sourdough sandwich
 Price: £6 to £8 for a pastry and coffee
 Best time: Lunch for sandwiches, early for bread
 Good for: Supporting a social enterprise
-Where: A railway arch in Dalston; also Harringay and Highbury Fields
+Where: Abbot Street, Dalston; also Harringay, Blackstock Road and Highbury Fields
 Booking: walk-in
 Button: Visit the website | https://www.thedustyknuckle.com/
 ```

@@ -109,8 +109,6 @@ Opening times: 24 hours, every day
 Where: Brick Lane, the yellow shopfront
 ```
 
-*Open 24 hours, every day*
-
 **The yellow shopfront**, which claims beigels have been sold at this address since **1855**.
 
 It closed in February 2024 and **reopened that June**, now run by the next generation.
@@ -175,7 +173,7 @@ The butcher's counter itself runs 6am to 6pm. Mustard is 20p extra.
 ```venue-card
 What to order: Ham, Egg 'n' Chips, £15.95
 Price: £15.50 to £16.50
-Opening times: Wed–Fri noon–3pm, 6pm–11pm; Sat from 11am; Sun 11am–6pm
+Opening times: Wed–Fri noon–3pm, 6pm–11pm; Sat 11am–3.30pm, 5pm–11pm; Sun 11am–6pm
 Closed: Monday and Tuesday
 Where: 19 Crouch Hill, N4 4AP
 Booking: nobookings
@@ -187,7 +185,7 @@ Booking: nobookings
 
 **"Ham, Egg 'n' Chips"** is slow-cooked ham hock, piccalilli, a fried egg, shoestring fries and malt vinegar mayo. Other sandwiches are **This Is How We Spring Roll** at £15.50, **The Korean Gangster** at £16.50 and **Et Tu, Brute?** at £15.95.
 
-> ⚠️ **Closed Monday and Tuesday.** Open Wednesday to Friday noon–3pm and 6pm–11pm, Saturday 11am–3.30pm and 5pm–11pm, and Sunday 11am–6pm. It shuts for three weeks at Christmas and two weeks in August, and does not take reservations.
+> ⚠️ **It shuts for three weeks at Christmas and two weeks in August.** The rest of the year it is closed on Mondays and Tuesdays.
 
 ### Paul Rothe & Son, Marylebone
 
@@ -199,7 +197,7 @@ Known for: Sandwiches cut into triangles since 1900
 Where: 35 Marylebone Lane
 ```
 
-A fourth-generation family delicatessen .
+A fourth-generation family delicatessen.
 
 The pastrami, cheese and pickle and the roast beef with mango chutney are the alternatives.
 
@@ -228,7 +226,7 @@ Japanese-style **sando** on white Tokyo milk bread — soft, crustless, and cut 
 What to order: Egg, Chilli & Cheese on focaccia
 Price: £7.60, £9.80 with bacon
 Opening times: Daily, 8am to 3.30pm
-Where: Abbot Street Car Park, E8 3DP; also Harringay and Highbury Fields
+Where: Abbot Street Car Park, E8 3DP; also Harringay, Blackstock Road and Highbury Fields
 Button: Visit the website | https://www.thedustyknuckle.com/
 ```
 
@@ -236,7 +234,7 @@ A bakery first and a sandwich shop second. The **Egg, Chilli & Cheese** has pick
 
 The other lunch options are a sweet potato and tofu sarnie, a fennel sausage and greens sarnie, a gorgonzola, cavolo and walnut sarnie, and a cheese toastie.
 
-Three sites: Dalston, **Harringay at 429 Green Lanes N4 1HA**, and a van at Highbury Fields. It is also a social enterprise that trains young people at risk.
+There are four sites: Dalston, **Harringay at 429 Green Lanes N4 1HA**, **81 Blackstock Road N4 2JW**, which opened in November 2026, and a van at Highbury Fields. It is also a social enterprise that trains young people at risk.
 
 ![A focaccia sandwich cut in half on a white plate, open-crumb bread around chicken, green olives, herbs and leaves, with a lemonade and a plum pastry in a box alongside](../../assets/articles/best-sandwiches-london/the-dusty-knuckle.jpg)
 
@@ -252,7 +250,7 @@ Price: £12; lobster roll £19
 Opening times: Soho Mon–Sat 11.30am–9pm, Sun 11am–8pm
 Seating: Ten seats in Soho, a counter in Spitalfields
 Where: 60 Dean Street, W1D 6AW; Old Spitalfields Market, E1 6EW
-Booking: walk-in | Walk-in only
+Booking: nobookings
 Button: Visit the website | https://www.sandwichuprising.com/
 ```
 
@@ -304,7 +302,7 @@ Button: Visit the website | https://www.kappacasein.com/
 
 **The raclette is a separate dish, not part of the toastie**: Ogleshield or London Raclette melted over potatoes, also £8.
 
-> ⚠️ **Thursday and Friday 10am–5pm, Saturday 9am–5pm, and nothing the rest of the week.** Closed Sunday through Wednesday. At 1 Stoney Street, SE1 9AA. Expect a queue.
+> ⚠️ **It trades three days a week, Thursday to Saturday.** Expect a queue.
 
 ### The Black Pig, Borough Market
 
@@ -313,7 +311,7 @@ Button: Visit the website | https://www.kappacasein.com/
 ```venue-card
 What to order: "The best one", slow-roast pork
 Price: £11.50 to £13.50
-Opening times: Tue–Sat 10am–5pm, Sun 10am–4pm
+Opening times: Tue–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm
 Closed: Monday
 Where: Borough Market Kitchen, Winchester Walk, SE1 9AG
 ```
@@ -368,11 +366,11 @@ Bread is from **St John Bakery**, coffee from **Monmouth**, and produce from Dav
 
 ```venue-card
 What to order: Chicken escalope sandwich
-Known for: Black-cab drivers, since 1967
+Open since: 1967
 Where: Clerkenwell Green · 5 min from Farringdon
 ```
 
-The **escalope sandwich** is thick enough to need two hands. Egg and bacon rolls are the other order.
+The **escalope sandwich** is thick enough to need two hands. Egg and bacon rolls are the other order. It is a regular stop for London's black-cab drivers.
 
 ---
 
@@ -407,9 +405,9 @@ The bar is the cheap way in.
 ```venue-card
 What to order: The fish sando
 Price: £16.50
-Good to know: Card only
+Payment: Card only
 Where: 18–20 Bedford Hill, SW12 9RG · 5 min from Balham
-Booking: walk-in | No bookings, first come first served
+Booking: nobookings | First come, first served
 Button: Visit the website | https://www.milk.london/
 ```
 
@@ -441,11 +439,9 @@ A market traders' café, where the scallops come off the floor downstairs. Go be
 
 ```venue-card
 What to order: Sam's Special, with chips inside
-Good for: Halal
+Halal: Yes
 Where: 9 Shepherd's Bush Market
 ```
-
-*9 Shepherd's Bush Market*
 
 **"Sam's Special"** — an Algerian street sandwich with merguez, kofte, egg, salad and chips. It is enormous.
 
@@ -456,7 +452,6 @@ Where: 9 Shepherd's Bush Market
 ```venue-card
 What to order: The classic falafel wrap
 Price: £8 to £9.75
-Good for: Vegetarians, with cauliflower and potato versions
 Where: Units T4/T5, New Shepherd's Bush Market, W12 8LH
 Button: Visit the website | https://www.mrfalafel.co.uk/
 ```
@@ -478,8 +473,6 @@ What to order: Bánh mì, from char siu pork to pork belly
 Where: Kingsland Road
 ```
 
-*Kingsland Road*
-
 Six **bánh mì** on the menu — char siu pork, pâté, pork belly — on the stretch of road that has been London's Vietnamese quarter for decades.
 
 ### Shree Krishna Vada Pav, Harrow
@@ -489,7 +482,7 @@ Six **bánh mì** on the menu — char siu pork, pâté, pork belly — on the s
 ```venue-card
 What to order: Vada pav
 Opening times: Mon–Thu 10am–9pm, Fri–Sat 9am–9.30pm, Sun 9am–9pm
-Good for: Vegetarians, 100% vegetarian
+Vegetarian: Everything on the menu
 Where: 57 Station Road, Harrow, HA1 2TY · 5 min from Harrow-on-the-Hill
 ```
 
