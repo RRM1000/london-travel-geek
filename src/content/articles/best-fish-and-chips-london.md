@@ -222,7 +222,7 @@ Fish delivered daily and fried to a traditional recipe, with big portions and ch
 
 ```venue-card
 What to order: Skate wing or Dover sole
-Price: Fish and chips from £24 in the restaurant
+Price: Fish and chips from £24 in the restaurant, £12 to take away
 Opening times: Mon–Sat noon to 10pm, Sun noon to 7pm
 Halal: All seven fish
 Where: Lisson Grove, 2 min from Marylebone
@@ -473,7 +473,7 @@ Where: 27–29 Fortune Green Road
 
 Everything comes **coated in matzo meal, in matzo and egg, or grilled**. The **halibut** is expensive and worth it; plaice, cod and haddock are behind it. Portions are generous, and the fried fish is good cold the next day.
 
-Nothing else on this page fries this way.
+Toff's and The Seashell offer matzo as an option beside their batter; here there is no batter.
 
 ### Sutton & Sons, Hackney
 
