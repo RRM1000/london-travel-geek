@@ -134,29 +134,56 @@ Rates are the cheapest and dearest across five dates: a quiet Sunday, a February
 
 ### Zedwell Capsule Piccadilly Circus — book this one
 
-*£33–£68 · over 1,000 capsules · London Pavilion, 6 Great Windmill Street, W1J 9HS · Piccadilly Circus 1 min · [Hotels.com](hotel:zedwell-piccadilly-capsule)*
+*£33–£68 · over 1,000 capsules · London Pavilion, 6 Great Windmill Street, W1J 9HS · Piccadilly Circus 1 min*
 
-Zedwell calls it the UK's largest capsule hotel, inside the London Pavilion on the corner of Shaftesbury Avenue. **One minute from Piccadilly Circus station**, six from Leicester Square.
+```venue-card
+Price: £33–£68
+Capsules: Over 1,000, with a women-only floor
+Reception: 24-hour front desk
+Where: 6 Great Windmill Street, W1J 9HS · 1 min from Piccadilly Circus
+```
+
+**Rooms and prices:** [Hotels.com](hotel:zedwell-piccadilly-capsule)
+
+Zedwell calls it the UK's largest capsule hotel, inside the London Pavilion on the corner of Shaftesbury Avenue, six minutes from Leicester Square.
 
 ![A corridor of sleeping capsules at a Zedwell capsule hotel, lit strips along the floor and signage reading Cocoon 5.163-5.164 and Toilets Showers](../../assets/articles/pod-hotels-london/zedwell-capsule-corridor.jpg)
 
 *A capsule corridor at Zedwell.*
 
-It was the **cheapest capsule hotel on every date sampled**, with a 24-hour front desk and a women-only floor. The trade is atmosphere: over 1,000 berths in one building feels institutional.
+It was the **cheapest capsule hotel on every date sampled**. The trade is atmosphere: over 1,000 berths in one building feels institutional.
 
 ### Zedwell Capsule Leicester Square — the same thing, calmer
 
-*222 capsules · 7 Leicester Place, WC2H 7BY · Leicester Square 2 min · [Hotels.com](hotel:zedwell-leicester-place-capsule)*
+*222 capsules · 7 Leicester Place, WC2H 7BY · Leicester Square 2 min*
+
+```venue-card
+Capsules: 222, in dormitories of 3 to 100
+Good for: A group wanting its own room
+Where: 7 Leicester Place, WC2H 7BY · 2 min from Leicester Square
+```
+
+**Rooms and prices:** [Hotels.com](hotel:zedwell-leicester-place-capsule)
 
 ![A row of vanity stations with wall-mounted hairdryers and stools facing a long mirror, with a shower stall visible behind the glass partition](../../assets/articles/pod-hotels-london/zedwell-leicester-place-bathroom.jpg)
 
 *The shared bathroom floor at Zedwell Leicester Place.*
 
-The same oak capsules and policies at about a fifth of the size, **above the Prince Charles Cinema** on Leicester Place, which Zedwell sells as Zedwell Capsule Hotel Leicester Square. It has its own female-only floor. Dormitories run from 3 to 100 capsules, so it suits a group that wants a room of its own.
+The same oak capsules and policies at about a fifth of the size, **above the Prince Charles Cinema** on Leicester Place, which Zedwell sells as Zedwell Capsule Hotel Leicester Square. It has its own female-only floor.
 
 ### St Christopher's Village — the only one with a bar
 
-*Capsules from £30; £53–£166 a double capsule · 161–165 Borough High Street, SE1 1HR · Borough 3 min, London Bridge 7 min · [Hotels.com](hotel:st-christophers-village)*
+*Capsules from £30; £53–£166 a double capsule · 161–165 Borough High Street, SE1 1HR · Borough 3 min, London Bridge 7 min*
+
+```venue-card
+Price: Capsules from £30, doubles £53–£166
+Capsules: Curtain, not a door; female-only floor
+Reception: 24 hours, with a bar downstairs
+Check-out: 11am
+Where: 161–165 Borough High Street, SE1 1HR · 3 min from Borough
+```
+
+**Rooms and prices:** [Hotels.com](hotel:st-christophers-village)
 
 ![A wall of white moulded sleeping capsules stacked two high, numbered 007 to 010, each with a hexagonal window, a steel grab handle and a painted city mural inside](../../assets/articles/pod-hotels-london/st-christophers-village-capsules.jpg)
 
@@ -166,19 +193,28 @@ Moulded single and double capsules, each with mood lighting, USB charging and ve
 
 It has **Belushi's bar downstairs** with live music, DJs and karaoke through the week, a roof terrace, lockers, luggage storage and a 24-hour desk, plus **Oasis**, a female-only floor with its own bathrooms and key card. There is a microwave in the common room rather than a kitchen, and breakfast can be added when you book or on arrival.
 
-**The capsule is a room type here.** Most beds are ordinary dorms and private rooms. Single capsules are advertised from £30 a night; the **Private Double Capsule** sleeps two and ran £53 to £166 on the sampled dates. Check-out is **11am**, an hour later than Zedwell.
+**The capsule is a room type here.** Most beds are ordinary dorms and private rooms. The £30 is an advertised price for a single; the **Private Double Capsule** sleeps two. Check-out is an hour later than Zedwell's. London Bridge is seven minutes' walk.
 
 **Book it if** you want a capsule and a social life.
 
 ### Otherwander Soho — the nicer one, at a Soho price
 
-*£62–£119 · 563 pods over 6 floors · 91–92 Dean Street, W1D 3SY · Tottenham Court Road 3 min · [Hotels.com](hotel:otherwander-soho)*
+*£62–£119 · 563 pods over 6 floors · 91–92 Dean Street, W1D 3SY · Tottenham Court Road 3 min*
+
+```venue-card
+Price: £62–£119
+Capsules: 563 over 6 floors, singles and doubles
+Reception: None; a smart-lock code instead
+Where: 91–92 Dean Street, W1D 3SY · 3 min from Tottenham Court Road
+```
+
+**Rooms and prices:** [Hotels.com](hotel:otherwander-soho)
 
 ![Inside an Otherwander single nest: a cream-lined pod with a fold-down shelf, hanging rail and hooks, a UK socket, an air vent, a towel rail and a pink bag reading Sleep mode: Activated](../../assets/articles/pod-hotels-london/otherwander-single-nest.jpg)
 
 *An Otherwander single nest.*
 
-Sold as **"nests"**, upper and lower, in singles and doubles; the double nest sleeps two. Air conditioning, lighting and a socket in every pod, three minutes from the Elizabeth line.
+Sold as **"nests"**, upper and lower, in singles and doubles; the double nest sleeps two. Air conditioning, lighting and a socket in every pod. The Elizabeth line is the nearest.
 
 **There is no front desk.** You register online, a smart-lock code arrives before you travel, and a virtual desk handles anything else. Reviewers report hearing the corridor and neighbouring pods despite the soundproofing, and taller guests find the upper nests awkward.
 
@@ -186,7 +222,17 @@ At roughly double the Zedwell rate all year, a single nest can cost more than a 
 
 ### Cosmos Capsule Hub — capsules with a desk, off Brick Lane
 
-*From £41 · 96 Hanbury Street, E1 5JL · Spitalfields · [Hotels.com](hotelscom:3235871552)*
+*From £41 · 96 Hanbury Street, E1 5JL · Spitalfields*
+
+```venue-card
+Price: From £41
+Capsules: Singles with a lock, safe and laptop table
+Reception: None, and no staff on site
+Good for: Working, with a 24-hour coworking room
+Where: 96 Hanbury Street, E1 5JL · Spitalfields
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:3235871552)
 
 A capsule hotel and coworking space in one, on the Spitalfields street that crosses Brick Lane. Each single capsule has a 200 by 90 cm mattress, an electronic lock, a safe, a smart TV, a laptop table, USB charging and ventilation, and no window.
 
@@ -196,11 +242,21 @@ Outside the capsules there are shared shower cabins, lockers, a 24-hour coworkin
 
 ### The GreenHouse Capsules — small, east, and not the bargain it looks
 
-*£42–£53 · 8 units · 93 Roman Road, E2 0QN · Bethnal Green 7 min · [Hotels.com](hotel:greenhouse-capsules)*
+*£42–£53 · 8 units · 93 Roman Road, E2 0QN · Bethnal Green 7 min*
 
-A capsule hostel on the Roman Road market street, a short walk from Victoria Park and about ten minutes from Brick Lane. **Check-out is 11am**, an hour later than Zedwell and Otherwander.
+```venue-card
+Price: £42–£53
+Capsules: Eight
+Reception: None; entry by access code
+Check-out: 11am
+Where: 93 Roman Road, E2 0QN · 7 min from Bethnal Green
+```
 
-Eight units, no front desk, entry by access code through a private entrance. Rated **7.3 out of 10 across 41 guest reviews**.
+**Rooms and prices:** [Hotels.com](hotel:greenhouse-capsules)
+
+A capsule hostel on the Roman Road market street, a short walk from Victoria Park and about ten minutes from Brick Lane. Check-out is an hour later than Zedwell and Otherwander.
+
+The entrance is private. Rated **7.3 out of 10 across 41 guest reviews**.
 
 The drawback: **£42 in Zone 2 against £33 in Zone 1** on a quiet night. It earns its place in December, when Zedwell climbs and this does not.
 
