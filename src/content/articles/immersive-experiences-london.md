@@ -83,43 +83,104 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 
 *From £26 (child £19, family bundle £20 a head, seniors, students and NHS £22.50) · about 2 hours · all ages · Canada Water*
 
-Ten themed spaces follow Alice from the rabbit hole to the Queen's court, with live performers at key moments and a 20-minute projection-mapped finale. Entry is in 15-minute slots. Pushchairs cannot go in and children who cannot walk must be carried. Strobe lighting is used. Under-4s need a £1.50 ticket, and under-16s need a ticket-holding adult. [Tickets](https://www.aliceimmersivewonderland.com).
+```venue-card
+What it is: Ten themed spaces with live performers
+Price: From £26, child £19, family £20 a head
+How long: About 2 hours
+Ages: All; no pushchairs
+Dates: 13 November 2026 to 21 March 2027
+Where: Dock X, Canada Water
+Booking: ticket | 15-minute entry slots
+Button: Book tickets | https://www.aliceimmersivewonderland.com
+```
+
+The spaces follow Alice from the rabbit hole to the Queen's court, ending with a 20-minute projection-mapped finale. Children who cannot walk must be carried. Strobe lighting is used. Seniors, students and NHS staff pay £22.50, under-4s need a £1.50 ticket, and under-16s need a ticket-holding adult.
 
 ### Wundrful World of Christmas, Immerse LDN at ExCeL — until 24 December 2026
 
 *Adults £29.90 off-peak, £34.90 peak; children £24.90 and £29.90 · about 50 minutes, plus the Elves' Playground · ages 3 to 8 · Custom House*
 
-A timed walk-through to the North Pole: a lift ride, a snow-covered Enchanted Forest, the Elves' Workshop, Mrs Claus's kitchen and Santa's Grotto, where each group has its photo taken. Every child leaves with a small gift and a letter to post to Santa.
+```venue-card
+What it is: A timed walk to Santa's Grotto
+Price: £29.90 to £34.90; children £24.90 to £29.90
+How long: About 50 minutes, plus the playground
+Ages: 3 to 8
+Dates: Selected days until 24 December 2026
+Where: Immerse LDN, ExCeL · Custom House
+Booking: ticket | Arrive 15 minutes before your slot
+Button: See dates and tickets | https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas
+```
 
-It runs on selected days only, and every child needs a ticket, babies included (under-12-months tickets are free). Arrive 15 minutes before your slot. The Elves' Playground afterwards has light installations, gentle fairground rides and food stalls, which cost extra; cards only. [Dates and tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas).
+The route to the North Pole takes in a lift ride, a snow-covered Enchanted Forest, the Elves' Workshop, Mrs Claus's kitchen and Santa's Grotto, where each group has its photo taken. Every child leaves with a small gift and a letter to post to Santa.
+
+Every child needs a ticket, babies included (under-12-months tickets are free). The lower prices are off-peak. The Elves' Playground afterwards has light installations, gentle fairground rides and food stalls, which cost extra; cards only.
 
 ### Lightroom: Matisse: Joy, King's Cross — 27 January to 8 May 2027
 
 *Adults from £25, students and under-18s from £15 · about 1 hour · all ages*
 
-Matisse's paintings and paper cut-outs projected across four 11-metre walls and the floor, with new artwork by Yinka Ilori. BSL and relaxed showings run in March and April. A £2 transaction fee applies per order. [Tickets](https://lightroom.uk/whats-on/matisse-joy/).
+```venue-card
+What it is: Paintings and cut-outs projected on the walls
+Price: From £25, students and under-18s £15
+How long: About 1 hour
+Ages: All
+Dates: 27 January to 8 May 2027
+Where: King's Cross
+Booking: ticket
+Button: Book tickets | https://lightroom.uk/whats-on/matisse-joy/
+```
+
+The work covers four 11-metre walls and the floor, with new artwork by Yinka Ilori. BSL and relaxed showings run in March and April. A £2 transaction fee applies per order.
 
 ### Phantom Peak, Westfield Stratford City — from 12 February 2027
 
+```venue-card
+What it is: An open-world game played in a town
+Price: £39.90–£65.10, plus 5% booking fee
+Dates: From 12 February 2027
+Cheaper: Dates further ahead
+Where: Westfield Stratford City
+Booking: ticket
+```
+
 *Adults £39.90–£65.10, 18–25 £34.65–£59.85, under-18s £29.40–£53.55, plus 5% booking fee*
 
-An open-world game played in a town. You roam three districts (Old Town, the Town Square and Black Lake), pick up story threads from the characters and follow whichever you like. The Canada Water original closed on 28 February 2026 after 625 performances; this rebuild is bigger, on several levels and accessible.
+You roam three districts (Old Town, the Town Square and Black Lake), pick up story threads from the characters and follow whichever you like. The Canada Water original closed on 28 February 2026 after 625 performances; this rebuild is bigger, on several levels and accessible.
 
 ![A canal between painted wooden balconies strung with festoon lights at Phantom Peak](../../assets/articles/immersive-experiences-london/phantom-peak.jpg)
 
 *Phantom Peak's town, at its original Canada Water site.*
 
-Two add-ons are bought with the ticket: a 30-minute Puzzle Hunt across the town (£7.88) and a VIP Tourist Experience (£20) that opens with a 30-minute pre-show where you arrive by train carriage. Prices rise as slots fill, so dates further ahead are cheaper. The themed bar is open seven days a week without a ticket.
+Two add-ons are bought with the ticket: a 30-minute Puzzle Hunt across the town (£7.88) and a VIP Tourist Experience (£20) that opens with a 30-minute pre-show where you arrive by train carriage. Prices rise as slots fill; 18 to 25s pay £34.65–£59.85 and under-18s £29.40–£53.55. The themed bar is open seven days a week without a ticket.
 
 ### Secret Cinema: Disney's Pirates of the Caribbean, Greenwich Peninsula — 16 February to 6 June 2027
 
 *Standing and seated Roam and Return both from £49 · about 2 hours 30 minutes · no under-7s, and no under-16s on Thursday to Saturday evenings · 49 Olympian Way, North Greenwich*
 
-*The Curse of the Black Pearl* staged with actors, stunts, a live band and projection mapping, with food and drink to order throughout. It is the first show at Secret Cinema's riverside venue, five minutes' walk from North Greenwich station, and the run has been extended. Dress as a pirate, smuggler or member of high society. Standing tickets let you roam; Roam and Return seats let you roam too and give you a seat to come back to. [Tickets](https://piratesofthecaribbeanimmersive.com/tickets/). The rest of Disney's London season is in [Disney in London](/articles/disney-london/).
+```venue-card
+What it is: The Curse of the Black Pearl, staged around you
+Price: From £49, standing or seated
+How long: About 2 hours 30 minutes
+Ages: 7+; 16+ Thursday to Saturday evenings
+Dates: 16 February to 6 June 2027
+What to wear: Pirate, smuggler or high society
+Where: 49 Olympian Way · 5 min from North Greenwich
+Booking: ticket
+Button: Book tickets | https://piratesofthecaribbeanimmersive.com/tickets/
+```
+
+It is staged with actors, stunts, a live band and projection mapping, with food and drink to order throughout. It is the first show at Secret Cinema's riverside venue, and the run has been extended. Standing tickets let you roam; Roam and Return seats let you roam too and give you a seat to come back to. The rest of Disney's London season is in [Disney in London](/articles/disney-london/).
 
 ### Punchdrunk: Ghostlight, National Theatre — summer or autumn 2027
 
-A new Punchdrunk production marking 50 years of the National's South Bank building. It is conceived and directed by Felix Barrett and curated by the writer Lucy Kirkwood. Dates and prices have not been announced.
+```venue-card
+What it is: A new walkthrough show for the National's 50 years
+Dates: Summer or autumn 2027, to be announced
+Price: Not announced
+Where: National Theatre, South Bank
+```
+
+A new Punchdrunk production marking 50 years of the National's South Bank building. It is conceived and directed by Felix Barrett and curated by the writer Lucy Kirkwood.
 
 ---
 
@@ -128,6 +189,14 @@ A new Punchdrunk production marking 50 years of the National's South Bank buildi
 ### Arcade Arena, Lambeth
 
 *From £30 one game, £45 two, £50 all three · 26 Lambeth High Street, SE1 7SJ · Vauxhall or Lambeth North, not Waterloo*
+
+```venue-card
+What it is: Karts, live PAC-MAN and laser battles
+Price: From £30 one game, £45 two, £50 three
+Joining in: Yes, all of it
+Where: 26 Lambeth High Street, SE1 7SJ · Vauxhall or Lambeth North
+Booking: ticket
+```
 
 **Chaos Karts:** real electric karts on a track with projected floor and walls, with weapons and a leaderboard. A session is six races.
 
@@ -139,19 +208,30 @@ A new Punchdrunk production marking 50 years of the National's South Bank buildi
 
 **Alien Invasion:** with a laser gun and armour, you fight alien drones as one of the Cosmic Cadets. It is exclusive to London.
 
-Buy the £50 three-game ticket: £30 for one game is poor value.
+Buy the three-game ticket: one game is poor value. Waterloo is not the station for it.
 
 ### Bridge Command, Vauxhall
 
 *From £49 · 16+ · allow 2 hours · 63-64 Albert Embankment, two minutes from Vauxhall*
 
-You crew a full-scale starship bridge with a job of your own (Comms, Weapons, Helm or Science) at a console that works, alongside live actors playing your senior officers. There are no VR headsets. The mission responds to what you decide, so the ending is not fixed.
+```venue-card
+What it is: You crew a starship with a real job
+Price: From £49
+How long: Allow 2 hours
+Ages: 16+; private Cadet Missions from 11
+Joining in: Yes, you cannot hide
+Step-free: Yes, throughout
+Where: 63-64 Albert Embankment · 2 min from Vauxhall
+Booking: ticket
+```
+
+The bridge is full scale, and your job is Comms, Weapons, Helm or Science, at a console that works, alongside live actors playing your senior officers. There are no VR headsets. The mission responds to what you decide, so the ending is not fixed.
 
 ![A crew member in a UCS Havock flight suit working a touchscreen console on the Bridge Command starship set](../../assets/articles/immersive-experiences-london/bridge-command.jpg)
 
 *At a console on the Bridge Command bridge.*
 
-Every station needs someone on it, so you cannot hide. Under-16s can book a private Cadet Mission from age 11. The venue and set are wheelchair-accessible throughout, and the bar is open before and after your slot.
+Every station needs someone on it. The bar is open before and after your slot.
 
 <div data-stay-strip></div>
 
@@ -159,9 +239,20 @@ Every station needs someone on it, so you cannot hide. Under-16s can book a priv
 
 *From £29.50 · mostly 18+ · allow 3 hours · booking to 11 April 2027*
 
-The Round Table format from the television series, with you as a player: Traitors, Faithfuls, murders and banishments. It is two hours of game plus onboarding and a bar either side. You are mixed in with strangers unless you book a private table.
+```venue-card
+What it is: The Round Table game, with you as a player
+Price: From £29.50, first come first served
+How long: Allow 3 hours
+Ages: Mostly 18+; family slots from 12
+Joining in: Yes, among strangers
+Dates: Booking to 11 April 2027
+Where: Covent Garden
+Booking: ticket | Private tables available
+```
 
-Most sessions are 18+. Family Friendly slots are recommended for 14+ and open from 12, with identical gameplay, murders included. £29.50 tickets are available in every time slot, first come first served, and doors open 45 minutes early.
+The format comes from the television series: Traitors, Faithfuls, murders and banishments. It is two hours of game plus onboarding and a bar either side. You are mixed in with strangers unless you book a private table.
+
+Family Friendly slots are recommended for 14+, with identical gameplay, murders included. The cheapest tickets are available in every time slot, and doors open 45 minutes early.
 
 ![The bar at The Traitors Live Experience, panelled in dark wood with green velvet curtains and patterned wallpaper](../../assets/articles/immersive-experiences-london/traitors-live-bar.jpg)
 
@@ -171,9 +262,20 @@ Most sessions are 18+. Family Friendly slots are recommended for 14+ and open fr
 
 *From £58 · 5+ · show about 100 minutes · booking to August 2027 · West Brompton*
 
-A circus spectacular inspired by the film, with the Pasek and Paul songs (*This Is Me*, *Rewrite the Stars*, *A Million Dreams*) performed live around aerial and acrobatic work in the round, in a Big Top inside the Empress Space.
+```venue-card
+What it is: A Greatest Showman circus in the round
+Price: From £58
+How long: About 100 minutes, plus a pre-show
+Ages: 5+, no babes in arms
+Arrive: 6.30pm for 7.30pm, 1.30pm for 2.30pm
+Dates: Booking to August 2027
+Where: Empress Space, Earls Court · West Brompton
+Booking: ticket
+```
 
-Doors open an hour before the show for an interactive pre-show: close-up performers, characters in role, and bars and a diner built into the theming. Arrive at 6.30pm for evening performances (7.30pm start) and 1.30pm for matinees (2.30pm), or you pay full price for half of what you bought. Evening shows run Wednesday to Saturday, matinees Friday to Sunday. Under-5s are not admitted, babes in arms included.
+The show has the Pasek and Paul songs (*This Is Me*, *Rewrite the Stars*, *A Million Dreams*) performed live around aerial and acrobatic work, in a Big Top.
+
+Doors open an hour before the show for an interactive pre-show: close-up performers, characters in role, and bars and a diner built into the theming. Miss the pre-show and you pay full price for half of what you bought. Evening shows run Wednesday to Saturday, matinees Friday to Sunday.
 
 ![Inside the Big Top at COME ALIVE, the tent draped in red fabric and strung with festoon lights above a circular circus ring, with tiered seating and a sign reading The Five Tops](../../assets/articles/immersive-experiences-london/come-alive-big-top.jpg)
 
@@ -183,7 +285,18 @@ Doors open an hour before the show for an interactive pre-show: close-up perform
 
 *From £65.50 Wednesday, up to £88.50 Saturday evening · about 2 hours · President Hotel, Russell Square · booking to December 2027*
 
-Basil, Sybil and Manuel serve a three-course 1970s-style dinner, and most of it is improvised. You are a hotel guest, so being spoken to, argued with and roped in is the product. There is no back row. If a waiter making you part of the joke fills you with dread, book Frameless instead. [Book on Ticketmaster](https://theatre.ticketmaster.co.uk/book/1GLTR-faulty-towers-the-dining-experience-in-londons-west-end-2024/).
+```venue-card
+What it is: An improvised 1970s dinner with Basil
+Price: From £65.50 Wednesday, up to £88.50 Saturday
+How long: About 2 hours
+Joining in: Yes, there is no back row
+Dates: Booking to December 2027
+Where: President Hotel, Russell Square
+Booking: ticket
+Button: Book tickets | https://theatre.ticketmaster.co.uk/book/1GLTR-faulty-towers-the-dining-experience-in-londons-west-end-2024/
+```
+
+Basil, Sybil and Manuel serve three courses. You are a hotel guest, so being spoken to, argued with and roped in is the product. If a waiter making you part of the joke fills you with dread, book Frameless instead.
 
 ![A slice of cheesecake with berry compote, cream and a strawberry on a white plate](../../assets/articles/immersive-experiences-london/faulty-towers-the-dining-experience.jpg)
 
@@ -193,7 +306,17 @@ Basil, Sybil and Manuel serve a three-course 1970s-style dinner, and most of it 
 
 *From £51 and £39.99 · both 18+ with ID · 1 hour 45*
 
-In both, you smuggle your own spirits past someone paid to catch you, and the cast turn them into cocktails. **Alcotraz** (127 Hackney Road) puts you in an orange jumpsuit in Cell Block 212 under the Warden's eye. **Moonshine Saloon** (28-30 Houndsditch) is a Wild West saloon with a Sheriff to avoid. Non-drinkers get mocktails and smuggle nothing.
+```venue-card
+What it is: Smuggle in your spirits, drink them as cocktails
+Price: From £51 Alcotraz, £39.99 Moonshine Saloon
+How long: 1 hour 45
+Ages: Both 18+ with ID
+Joining in: Yes, and you smuggle
+Where: 127 Hackney Road, and 28-30 Houndsditch
+Booking: ticket
+```
+
+In both, someone is paid to catch you, and the cast mix the drinks. **Alcotraz** in Shoreditch puts you in an orange jumpsuit in Cell Block 212 under the Warden's eye. **Moonshine Saloon** in Aldgate is a Wild West saloon with a Sheriff to avoid. Non-drinkers get mocktails and smuggle nothing.
 
 ![The Moonshine Saloon frontage on Houndsditch, with a wagon wheel and sacks in the windows](../../assets/articles/immersive-experiences-london/alcotraz.jpg)
 
@@ -205,25 +328,56 @@ Both let you pay extra to play a named character, first come first served (£11 
 
 *£44.50, £49.50 or £54.50 · 1 hour 45 · Tuesday to Sunday · 127 Hackney Road*
 
-From the producers of Alcotraz and Moonshine Saloon, set on a bioluminescent alien planet beneath Shoreditch. You wear a Roscorp jumpsuit, collect your cocktail ingredients and follow a story with live actors. Every ticket includes three cocktails or mocktails; the higher tiers add a take-home tea and a fourth cocktail.
+```venue-card
+What it is: Cocktails on a bioluminescent alien planet
+Price: £44.50, £49.50 or £54.50
+How long: 1 hour 45, Tuesday to Sunday
+Included: Three cocktails or mocktails
+Joining in: Yes, with live actors
+Where: 127 Hackney Road
+Booking: ticket
+```
+
+From the producers of Alcotraz and Moonshine Saloon. You wear a Roscorp jumpsuit, collect your cocktail ingredients and follow the story beneath Shoreditch. The higher tiers add a take-home tea and a fourth cocktail.
 
 ### Peaky Blinders: Underworld, London Bridge
 
 *From £19.95 online; £29.95 on the door Wednesday and Thursday, £34.95 Friday to Sunday · about 90 minutes · 16+ · Arches London Bridge, 8 Bermondsey Street*
 
-You start in a recreation of the Garrison pub, which is free to enter. Then you go down into the Underworld proper: Garrison Lane, the Bookies, Chinatown and the Small Heath Fairground, each with its own actors and puzzles. It is free-roam, so you explore at your own pace, with actors in among the set.
+```venue-card
+What it is: Free-roam sets with actors and puzzles
+Price: From £19.95 online; £29.95 to £34.95 on the door
+How long: About 90 minutes
+Ages: 16+
+Opening days: Wednesday to Sunday
+Where: Arches London Bridge, 8 Bermondsey Street
+Booking: ticket | Cheapest online
+```
+
+You start in a recreation of the Garrison pub, which is free to enter. Then you go down into the Underworld proper: Garrison Lane, the Bookies, Chinatown and the Small Heath Fairground, each with its own actors and puzzles. You explore at your own pace.
 
 ![A Cut n Stitch clothiers shopfront on a cobbled street set under brick arches hung with paper lanterns](../../assets/articles/immersive-experiences-london/peaky-blinders-underworld.jpg)
 
 *The street set at Peaky Blinders: Underworld.*
 
-Entry is a 30-minute window and late arrivals may be refused. It is closed on Mondays and Tuesdays. Book online: it is the cheapest way in.
+Entry is a 30-minute window and late arrivals may be refused. The higher door price is for Friday to Sunday.
 
 ### The Crystal Maze LIVE Experience, Piccadilly Circus
 
 *From £47 · 9+ · over 60 minutes on your feet*
 
-Teams of up to eight work through the Aztec, Medieval, Industrial and Futuristic zones, then the Crystal Dome. In school holidays, family tickets start at £39.50 per adult, with one adult (18+) per team that includes children aged 9 to 16.
+```venue-card
+What it is: Four zones of challenges, then the Crystal Dome
+Price: From £47
+How long: Over 60 minutes on your feet
+Ages: 9+
+Group size: Teams of up to eight
+Joining in: Yes, constantly
+Where: Piccadilly Circus
+Booking: ticket
+```
+
+The zones are Aztec, Medieval, Industrial and Futuristic. In school holidays, family tickets start at £39.50 per adult, with one adult (18+) per team that includes children aged 9 to 16.
 
 ![Players in bomber jackets grabbing at gold and silver tokens blowing around inside the Crystal Dome](../../assets/articles/immersive-experiences-london/the-crystal-maze-live-experience.jpg)
 
@@ -235,7 +389,17 @@ Participation is not allowed at any stage of pregnancy. Full wheelchair access i
 
 *From £54 · 9+ recommended · closes January 2027 · 213-215 Tottenham Court Road*
 
-You are the token. Four boards, 52 escape-room-style challenge rooms and a lot of running about, on your feet throughout. Latecomers are not admitted, so arrive 15 minutes early. Babes in arms and pushchairs are not permitted. Lifts reach all four boards and all four are wheelchair accessible, though some games cannot be played from a wheelchair.
+```venue-card
+What it is: Four giant boards, 52 challenge rooms
+Price: From £54
+Ages: 9+ recommended; no babes in arms
+Closes: January 2027
+Arrive: 15 minutes early; latecomers are refused
+Where: 213-215 Tottenham Court Road
+Booking: ticket
+```
+
+You are the token. The rooms are escape-room style, with a lot of running about, on your feet throughout. Pushchairs are not permitted. Lifts reach all four boards and all four are wheelchair accessible, though some games cannot be played from a wheelchair.
 
 ![A life-sized Monopoly board with giant dice and lit doors marked Oxford Street, Gas Company and Park Lane](../../assets/articles/immersive-experiences-london/monopoly-lifesized.jpg)
 
@@ -245,7 +409,17 @@ You are the token. Four boards, 52 escape-room-style challenge rooms and a lot o
 
 *From £24.50 adult, £20 child, plus £2.50 booking fee per ticket · 60–90 minutes · all ages*
 
-More than 80 hands-on exhibits about how perception fails: illusions, mirrors and distorted rooms. It is at 248 Oxford Street, next to Oxford Circus station, all on one level and wheelchair accessible. A family of four pays £10 in fees. Entry is by timed slot, so arrive 15 minutes early. Under-15s must be accompanied, and lockers are free.
+```venue-card
+What it is: More than 80 illusions, mirrors and odd rooms
+Price: From £24.50, child £20, plus £2.50 fee each
+How long: 60–90 minutes
+Ages: All; under-15s accompanied
+Step-free: Yes, all on one level
+Where: 248 Oxford Street · next to Oxford Circus
+Booking: ticket | Arrive 15 minutes before your slot
+```
+
+The hands-on exhibits are about how perception fails. A family of four pays £10 in fees. The museum is wheelchair accessible, and lockers are free.
 
 ![Children posing in a pink and orange forced-perspective corridor at Twist Museum](../../assets/articles/immersive-experiences-london/twist-museum.jpg)
 
@@ -263,19 +437,41 @@ More than 80 hands-on exhibits about how perception fails: illusions, mirrors an
 
 *£120 off-peak to £246 · 5+ · about 4 hours · prices to 4 April 2027*
 
-A four-course Greek meal in a taverna on the island of Skopelos while the story plays out around, above and below you. Then the tables clear and it becomes an ABBA disco.
+```venue-card
+What it is: A Greek dinner, a show and an ABBA disco
+Price: £120 off-peak to £246
+How long: About 4 hours
+Ages: 5+
+Joining in: Dancing, not acting
+Step-free: Yes, with wheelchair spaces
+Where: North Greenwich
+Booking: ticket | Prices to 4 April 2027
+```
+
+The four courses are served in a taverna on the island of Skopelos while the story plays out around, above and below you. Then the tables clear for the disco.
 
 ![The taverna set of Mamma Mia! The Party, with checked tablecloths, a fountain and bougainvillea under festoon lights](../../assets/articles/immersive-experiences-london/mamma-mia-the-party.jpg)
 
 *The Skopelos taverna at Mamma Mia! The Party.*
 
-The cheap way in is Tier C, £154 peak or £120 off-peak, with restricted views behind pillars. Prices are dynamic and are not held while you decide. Nothing is demanded of you except dancing. Tables are pre-allocated and you may be seated with strangers. It is step-free with wheelchair spaces, and BSL-signed and captioned performances run. Haze, flames and flashing lights are used throughout.
+The cheap way in is Tier C, £154 peak or £120 off-peak, with restricted views behind pillars. Prices are dynamic and are not held while you decide. Tables are pre-allocated and you may be seated with strangers. BSL-signed and captioned performances run. Haze, flames and flashing lights are used throughout.
 
 ### The Murdér Express, Bethnal Green
 
 *From £74.50 · 5+ at shows before 8pm · 2 hours · Pedley Street Station, Arch 63*
 
-A 1937 dining car that never leaves the station: three courses and a murder, in the current show *Jewel of the Empire*. The producers want you in character. Children from 5 are allowed only at shows before 8pm and pay the full adult price. There is no formal dress code, but 1930s dress is welcome. There are three steps up into the train, with a ramp for most wheelchairs; tell them in advance.
+```venue-card
+What it is: Dinner and a murder in a 1937 dining car
+Price: From £74.50
+How long: 2 hours
+Ages: 5+ at shows before 8pm, full price
+Joining in: Encouraged
+What to wear: 1930s dress welcome, not required
+Where: Pedley Street Station, Arch 63
+Booking: ticket
+```
+
+The dining car never leaves the station. Dinner is three courses, and the current show is *Jewel of the Empire*. The producers want you in character. There are three steps up into the train, with a ramp for most wheelchairs; tell them in advance.
 
 ![A braised beef main course with charred lettuce and a glossy sauce](../../assets/articles/immersive-experiences-london/the-murdr-express.jpg)
 
@@ -285,7 +481,17 @@ A 1937 dining car that never leaves the station: three courses and a murder, in 
 
 *£48–£88.50 · 1 hour 45 · 127 Hackney Road*
 
-A fantasy prison for dark magic. You are issued a uniform and put in a cell with strangers, and working out which guards, inmates and allies to trust is the game. Three potions are built into the story, with clues between them. Tiers run £56.50, £65.50 and £88.50 including the booking fee; the top tier adds a fourth cocktail.
+```venue-card
+What it is: A fantasy prison with potions to drink
+Price: £48–£88.50
+How long: 1 hour 45
+Joining in: Yes, in a cell with strangers
+Included: Three potions
+Where: 127 Hackney Road
+Booking: ticket
+```
+
+The prison is for dark magic. You are issued a uniform and locked up, and working out which guards, inmates and allies to trust is the game. The potions are built into the story, with clues between them. Tiers run £56.50, £65.50 and £88.50 including the booking fee; the top tier adds a fourth cocktail.
 
 ![Guests in striped prison uniforms sitting in barred cells either side of a performer at Hexmoor](../../assets/articles/immersive-experiences-london/hexmoor.jpg)
 
@@ -299,13 +505,24 @@ A fantasy prison for dark magic. You are issued a uniform and put in a cell with
 
 *From £21 plus booking fee · open daily 11am–8pm · 80,000 sq ft · 3+ hours · all ages, under-13s with an adult · White City · opened 15 October 2026*
 
-A parallel city called Meridia, run by a digital mascot named REX. You wander five districts across two floors of surreal installations and hidden rooms, or follow the story of an underground resistance. It is self-guided and non-linear, so there is no start time to miss.
+```venue-card
+What it is: Five districts of surreal installations
+Price: From £21 plus booking fee
+How long: 3+ hours, no start time
+Opening times: Daily 11am–8pm
+Ages: All; under-13s with an adult
+Where: Westfield London · White City
+Booking: ticket | Up to 40% off for booking early
+Button: Book tickets | https://london.wakethetiger.com/tickets
+```
+
+The city is called Meridia, and a digital mascot named REX runs it. You wander two floors of installations and hidden rooms, 80,000 sq ft in all, or follow the story of an underground resistance. It is self-guided and non-linear. It opened on 15 October 2026.
 
 ![A giant banana-skin arch, a candy-striped tower and a ceiling of hanging kites inside Absurd City](../../assets/articles/immersive-experiences-london/absurd-city.jpg)
 
 *Inside Absurd City.*
 
-The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours evenings need a separate ticket: arrive between 7pm and 9pm, with last drinks at 11pm. Booking early saves up to 40%. The venue is cashless. [Tickets](https://london.wakethetiger.com/tickets).
+The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours evenings need a separate ticket: arrive between 7pm and 9pm, with last drinks at 11pm. The venue is cashless.
 
 ![The Absurd City entrance inside Westfield London, a painted rainbow wall and a neon OPEN arrow above a corridor marked Department Store, Under New Management, beside a concrete facade with pipes and the Wake The Tiger sign](../../assets/articles/immersive-experiences-london/absurd-city-entrance.jpg)
 
@@ -315,7 +532,18 @@ The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours 
 
 *All ages · three minutes from Custom House station (Elizabeth line, DLR) · Immerse LDN ticket holders ride the Cable Car for £3 single*
 
-**[Euphoria: Art is in the Air](https://london.balloonmuseum.world/en/shop/tickets)** (Balloon Museum, 24 October 2026 to August 2027) has 13 giant artworks that react to you: an inflatable maze, a vortex, a room of hundreds of balloons. It spans two floors with lift access and takes 1 to 1.5 hours.
+```venue-card
+What it is: Three shows of art, light and history
+How long: 1 to 1.5 hours for Euphoria
+Ages: All
+Dates: Euphoria to August 2027, Dreamers January, Timewalk October
+Cable Car: £3 single for ticket holders
+Where: Immerse LDN, ExCeL · 3 min from Custom House
+Booking: ticket
+Button: Book Euphoria | https://london.balloonmuseum.world/en/shop/tickets
+```
+
+**[Euphoria: Art is in the Air](https://london.balloonmuseum.world/en/shop/tickets)** (Balloon Museum, 24 October 2026 to August 2027) has 13 giant artworks that react to you: an inflatable maze, a vortex, a room of hundreds of balloons. It spans two floors with lift access.
 
 **[House of Dreamers](https://www.immerseldn.com/events/house-dreamers-london)** (to January 2027) is 16 installations by the designers Elena and Giulia Sella.
 
@@ -325,9 +553,20 @@ The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours 
 
 *Adults from £29.50, children £20, families £86 · all ages by day, 18+ at Lates · allow 90–120 minutes*
 
-Four galleries and more than forty works by Van Gogh, Monet, Klimt, Dalí, Kandinsky and Canaletto, projected floor to ceiling with an original score. Booking online in advance is 20% cheaper than buying at the door.
+```venue-card
+What it is: Famous paintings projected floor to ceiling
+Price: From £29.50, children £20, families £86
+How long: Allow 90–120 minutes
+Ages: All by day, 18+ at Lates
+Last entry: Two hours before closing
+Joining in: No
+Where: Marble Arch
+Booking: ticket | Online is 20% cheaper than at the door
+```
 
-Last entry is two hours before closing (Friday and Saturday close at 10pm, Sunday at 6pm). Friday and Saturday evening Lates are 18+, and under-18s have to be out by 4pm those days. Chilled sessions and deaf and hard-of-hearing support run, and carers get a free ticket.
+The four galleries show more than forty works by Van Gogh, Monet, Klimt, Dalí, Kandinsky and Canaletto, with an original score.
+
+Friday and Saturday close at 10pm, Sunday at 6pm. The Lates are on Friday and Saturday evenings, and under-18s have to be out by 4pm those days. Chilled sessions and deaf and hard-of-hearing support run, and carers get a free ticket.
 
 ![A visitor silhouetted against Van Gogh's Starry Night Over the Rhone projected across two walls and the floor at Frameless](../../assets/articles/immersive-experiences-london/frameless-van-gogh.jpg)
 
@@ -337,15 +576,36 @@ Last entry is two hours before closing (Friday and Saturday close at 10pm, Sunda
 
 *Adults from £25, students and under-18s from £15, under-3s free in selected slots · 50 minutes · King's Cross*
 
-Aardman's 50th anniversary on four eleven-metre walls and the floor, from the kitchen table where Peter Lord and David Sproxton started to the train chase in *The Wrong Trousers*, with new animation made for the space. It runs on a loop with no fixed start, tickets are sold in half-hour slots, and you can stay for more than one loop if there is room.
+```venue-card
+What it is: Aardman's 50 years on eleven-metre walls
+Price: From £25, students and under-18s £15
+How long: 50 minutes, on a loop
+Under-3s: Free in selected slots
+Dates: To 4 January 2027
+Where: Lightroom, King's Cross
+Booking: ticket | Half-hour entry slots
+Button: Book tickets | https://lightroom.uk/whats-on/larger-than-life/
+```
 
-BSL showings are on 29 November, 4, 7, 12 and 22 December, and relaxed showings on 6, 8, 15 and 21 December and 2 January. A £2 transaction fee applies per order. Book on [Lightroom](https://lightroom.uk/whats-on/larger-than-life/) or [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1JAP4-TICKETMASTER/).
+The show marks Aardman's 50th anniversary on four walls and the floor, from the kitchen table where Peter Lord and David Sproxton started to the train chase in *The Wrong Trousers*, with new animation made for the space. There is no fixed start, and you can stay for more than one loop if there is room.
+
+BSL showings are on 29 November, 4, 7, 12 and 22 December, and relaxed showings on 6, 8, 15 and 21 December and 2 January. A £2 transaction fee applies per order. [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1JAP4-TICKETMASTER/) sells tickets too.
 
 ### Lightroom: David Bowie — You're Not Alone, King's Cross
 
 *Adults from £25, students and under-18s from £15 · to 10 January 2027 · about 1 hour*
 
-360-degree projection built from performance footage, interviews and archive material not shown before. It is a single hour-long show, not a loop, and you sit or stand as you like. A £2 transaction fee applies per order. Book on [Lightroom](https://lightroom.uk/whats-on/david-bowie-youre-not-alone/) or [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1HUYG-TICKETMASTER/).
+```venue-card
+What it is: Concert footage and interviews in the round
+Price: From £25, students and under-18s £15
+How long: About 1 hour, not a loop
+Dates: To 10 January 2027
+Where: Lightroom, King's Cross
+Booking: ticket
+Button: Book tickets | https://lightroom.uk/whats-on/david-bowie-youre-not-alone/
+```
+
+The 360-degree projection includes archive material not shown before, and you sit or stand as you like. A £2 transaction fee applies per order. [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1HUYG-TICKETMASTER/) sells tickets too.
 
 <div data-stay-strip></div>
 
@@ -353,7 +613,16 @@ BSL showings are on 29 November, 4, 7, 12 and 22 December, and relaxed showings 
 
 *Can Can tables · Piccadilly Circus · book months ahead*
 
-A West End musical, not an immersive show, though the Piccadilly Theatre is dressed as the Moulin Rouge, with an elephant on one side of the auditorium and a windmill on the other. The seats to want are the Can Can tables at the front of the stalls, level with the stage, with the action on all sides. You still only watch. Only a handful of tables exist, so book months ahead. Day seats at £45 go on sale at the Piccadilly Theatre box office from 10.30am, and £30 seats appear on TodayTix at 10am.
+```venue-card
+What it is: A West End musical, not an immersive show
+Best seats: The Can Can tables by the stage
+Cheap seats: £45 day seats, £30 on TodayTix
+Joining in: No, you only watch
+Where: Piccadilly Theatre · Piccadilly Circus
+Booking: ahead | Months ahead for a table
+```
+
+The theatre is dressed as the Moulin Rouge, with an elephant on one side of the auditorium and a windmill on the other. The Can Can tables are at the front of the stalls, level with the stage, with the action on all sides. Only a handful exist. Day seats go on sale at the box office from 10.30am, and the TodayTix seats appear at 10am.
 
 ![The Moulin Rouge set at the Piccadilly Theatre, a vast red and gold proscenium with the neon Moulin Rouge sign lit above the stage](../../assets/articles/immersive-experiences-london/moulin-rouge-piccadilly.jpg)
 
@@ -363,7 +632,17 @@ A West End musical, not an immersive show, though the Piccadilly Theatre is dres
 
 *From £40.50 seated, £57 dance floor · about 100 minutes*
 
-Digital ABBA performers, made with motion capture, and a ten-piece live band in a purpose-built arena opposite the DLR station. The dance floor is general admission and the place to be. 16–25s can get £35 dance floor tickets, and half-price child tickets are on offer for a limited time. Wheelchair spaces, ambulant seating and transfer-friendly seats are available, and ear defenders are free but limited.
+```venue-card
+What it is: Digital ABBA with a ten-piece live band
+Price: From £40.50 seated, £57 dance floor
+How long: About 100 minutes
+Best spot: The dance floor
+Ages 16–25: £35 dance floor tickets
+Where: Opposite Pudding Mill Lane DLR
+Booking: ticket
+```
+
+The performers were made with motion capture and the arena was purpose-built. The dance floor is general admission. Half-price child tickets are on offer for a limited time. Wheelchair spaces, ambulant seating and transfer-friendly seats are available, and ear defenders are free but limited.
 
 ![Dozens of narrow blue light beams angled down over a full audience inside the ABBA Arena before the show](../../assets/articles/immersive-experiences-london/abba-arena-lighting-rig.jpg)
 
@@ -373,7 +652,16 @@ Digital ABBA performers, made with motion capture, and a ten-piece live band in 
 
 *Free · permanent · no booking*
 
-Wraparound 4K screens in the Now Building beside Tottenham Court Road station, showing a rotating programme of digital art, some of it responding to your movement. Allow twenty minutes. The app tells you when a particular piece is on.
+```venue-card
+What it is: Digital art on wraparound 4K screens
+Price: Free
+How long: Twenty minutes
+Season: Permanent
+Where: The Now Building · beside Tottenham Court Road
+Booking: none
+```
+
+The programme rotates, and some of the art responds to your movement. The app tells you when a particular piece is on.
 
 ![The wraparound screens of the Now Building at Outernet showing a coastline from above, with people watching from the floor below](../../assets/articles/immersive-experiences-london/outernet-now-building.jpg)
 
@@ -391,7 +679,17 @@ Three of these are on the same block at County Hall in Waterloo. Bubble Planet i
 
 *Shrek's Adventure from £21 · Paddington Bear Experience from £34*
 
-**Shrek's Adventure** has live actors and a DreamWorks 4D flying-bus ride; our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours. **The Paddington Bear Experience** puts you on the train to 32 Windsor Gardens to help the Browns prepare for the Marmalade Day Festival, with themed rooms, puzzles and character meets for under-10s. Paddington takes only one wheelchair user per hour, on quarter-past slots, so book well ahead.
+```venue-card
+What it is: Two walk-throughs with live characters
+Price: Shrek from £21, Paddington from £34
+Good for: Under-10s at Paddington
+Joining in: Gently
+Where: County Hall, Waterloo
+Booking: ticket
+Button: Read our Shrek guide | /articles/shreks-adventure-london-guide/
+```
+
+**Shrek's Adventure** has live actors and a DreamWorks 4D flying-bus ride; our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours. **The Paddington Bear Experience** puts you on the train to 32 Windsor Gardens to help the Browns prepare for the Marmalade Day Festival, with themed rooms, puzzles and character meets. Paddington takes only one wheelchair user per hour, on quarter-past slots, so book well ahead.
 
 ![Shrek and Fiona on a screen in front of a Beware Ogre sign at Shrek's Adventure](../../assets/articles/immersive-experiences-london/shreks-adventure-and-the-paddington-bear-experience.jpg)
 
@@ -401,7 +699,17 @@ Three of these are on the same block at County Hall in Waterloo. Bubble Planet i
 
 *£19.90 · 60–90 minutes · all ages · Fulton Road, Wembley Park*
 
-More than ten themed rooms built around bubbles, with VR, illusions, projection and a hot air balloon flight simulator, sold through Fever. There is no story or performer: the rooms are made to be stood in and photographed.
+```venue-card
+What it is: Themed rooms made for photographs
+Price: £19.90; under-2s free
+How long: 60–90 minutes
+Ages: All; under-17s with an adult
+Bring: Socks
+Where: Fulton Road, Wembley Park
+Booking: ticket
+```
+
+There are more than ten rooms built around bubbles, with VR, illusions, projection and a hot air balloon flight simulator, sold through Fever. There is no story or performer.
 
 ![A large ball pit under inflatable clouds and a giant baby head, lit pink and purple](../../assets/articles/immersive-experiences-london/bubble-planet.jpg)
 
@@ -409,15 +717,23 @@ More than ten themed rooms built around bubbles, with VR, illusions, projection 
 
 > 💡 **Bring socks.** They are mandatory for the Bubble Bath room, and bare feet and tights are refused.
 
-Under-2s go free and need no ticket, and every visitor under 17 must be with an adult. The venue is wheelchair accessible and has a cloakroom.
+Under-2s need no ticket. The venue is wheelchair accessible and has a cloakroom.
 
 > ⚠️ **The VR is not in a standard ticket.** It costs extra on site.
 
 ### The London Dungeon, Waterloo
 
-*From £27*
+```venue-card
+What it is: Grim history with actors and a drop ride
+Price: From £27
+Joining in: Expect to be picked on
+Not for: Younger or shy children
+Where: County Hall, Waterloo
+Booking: ticket
+Button: Read our guide | /articles/london-dungeon-guide/
+```
 
-Live actors who single people out, a drop ride, and London's grimmest history played for laughs, with Jack the Ripper and Sweeney Todd as set pieces. Expect to be picked on. Younger or shy children find it frightening rather than fun, unlike the two attractions beside it. There is an adults-only after-hours strand, and combined tickets with other County Hall attractions are cheaper per venue. Wheelchair timeslots and BSL tours are bookable. Our [London Dungeon guide](/articles/london-dungeon-guide/) has every scene in order with the Dungeon's own scary scores.
+The history is played for laughs, with Jack the Ripper and Sweeney Todd as set pieces, and the actors single people out. Younger or shy children find it frightening rather than fun, unlike the two attractions beside it. There is an adults-only after-hours strand, and combined tickets with other County Hall attractions are cheaper per venue. Wheelchair timeslots and BSL tours are bookable. Our [London Dungeon guide](/articles/london-dungeon-guide/) has every scene in order with the Dungeon's own scary scores.
 
 ![The London Dungeon entrance at County Hall, between two carved hooded stone figures](../../assets/articles/immersive-experiences-london/the-london-dungeon.jpg)
 
