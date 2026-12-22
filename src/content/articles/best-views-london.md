@@ -247,7 +247,7 @@ Price: Free
 Opening times: Mon, Fri 12pm to 9pm; Tue to Thu 10.30am to 5.30pm
 Weekends: Saturday 11am to 6pm, Sunday 10am to 5pm
 Height: 50th floor
-Where: 8 Bishopsgate, two minutes from Liverpool Street
+Where: 8 Bishopsgate, EC2N 4BQ · two minutes from Liverpool Street
 Booking: ticket | Released every other Monday, up to two weeks ahead
 ```
 
@@ -257,7 +257,7 @@ A roughly 240-degree sweep from the fiftieth floor, strongest to the west and so
 
 Worth the effort for one reason: **the late opening on Mondays and Fridays**. That makes it the only free City viewpoint that reliably catches a summer sunset on a weekday — Sky Garden and Horizon 22 both shut at 6pm on weekdays, and The Garden at 120 depends on the weather. If you only get one free evening in the City, make it a Monday or a Friday and come here.
 
-Because the sweep favours west and south, you are looking back over the West End, the river and the Shard, not at the towers you are standing among — which is the opposite of what Horizon 22 four hundred metres away gives you, and the reason to do both. The postcode for the entrance is EC2N 4BQ.
+Because the sweep favours west and south, you are looking back over the West End, the river and the Shard, not at the towers you are standing among — which is the opposite of what Horizon 22 four hundred metres away gives you, and the reason to do both.
 
 > ⚠️ **It closes on days that are not weekends.** The booking site lists specific 2026 closure dates on top of the standing hours. Check the calendar before you travel rather than the opening hours.
 
@@ -504,7 +504,7 @@ Price: Free, house included
 Opening times: House 10am to 5pm, last entry 4.30pm
 Don't miss: The Rembrandt self-portrait and the Vermeer
 Nearest station: Gospel Oak or Hampstead Heath
-Where: Hampstead Lane, NW3
+Where: Hampstead Lane, NW3 7JR
 Booking: none | A free ticket guarantees entry to the house
 ```
 
@@ -514,7 +514,7 @@ The other reason to come is that **Kenwood House itself is free**, which is rare
 
 The grounds are part of Hampstead Heath and are not separately gated.
 
-Getting there is the awkward part: **Gospel Oak or Hampstead Heath** by rail, or Golders Green or Archway then the 210 bus, which stops nearby. Paths near the house are paved, the South Terrace is gravel, and the woodland tracks further out are hoggin and can be hard going in a wheelchair. The postcode is NW3 7JR.
+Getting there is the awkward part: **Gospel Oak or Hampstead Heath** by rail, or Golders Green or Archway then the 210 bus, which stops nearby. Paths near the house are paved, the South Terrace is gravel, and the woodland tracks further out are hoggin and can be hard going in a wheelchair.
 
 ### Primrose Hill
 
@@ -811,7 +811,7 @@ What to order: Duck and waffle, £26; vegetarian £25
 Opening times: 24 hours, every day
 Best time: Sunrise
 Dress code: Smart casual; card only
-Where: Heron Tower, 110 Bishopsgate
+Where: Heron Tower, 110 Bishopsgate, EC2N 4AY
 Booking: ahead | Online, up to two months ahead
 ```
 
@@ -825,7 +825,7 @@ Forty floors up in the Heron Tower and **the only London viewpoint open at four 
 
 The 24/7 claim is stated three separate times on their own site, in the hero copy, the hours block and the contact page, so it is not a stale line someone forgot to remove. The signature dish, confit duck leg with a fried duck egg and mustard maple syrup on a waffle, comes in a vegetarian version too.
 
-They do not say walk-ins are refused, but they do not promise them either, and at 7pm on a Friday on the fortieth floor you should assume the worst. The postcode is EC2N 4AY, and it has its own dedicated lift.
+They do not say walk-ins are refused, but they do not promise them either, and at 7pm on a Friday on the fortieth floor you should assume the worst. It has its own dedicated lift.
 
 ### SUSHISAMBA, City
 
