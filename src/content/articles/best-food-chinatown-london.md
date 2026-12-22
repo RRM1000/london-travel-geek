@@ -69,19 +69,37 @@ faq:
 
 *£ · 4–6 Old Compton Street · no bookings at this branch · [the venue's site](https://noodleinn.com/locations/)*
 
+```venue-card
+What to order: Biang biang noodles in chilli oil
+Price: About £20 a head (2024)
+Opening times: Daily, noon to 10pm
+Best time: Before the noon opening
+Where: 4–6 Old Compton Street
+Booking: nobookings | Not at this branch
+Button: Visit the website | https://noodleinn.com/locations/
+```
+
 ![The timber shopfront of Noodle Inn on Old Compton Street with a row of red lanterns and a Biang Biang Mian sign.](../../assets/articles/best-food-chinatown-london/noodle-inn.jpg)
 
 *Noodle Inn, Old Compton Street. Photo: [Joe](https://maps.google.com/maps/contrib/100866946402515829088) on Google Maps.*
 
 **The hand-pulled noodle shop that went viral**, on the corner of Old Compton Street and Charing Cross Road, two minutes from Gerrard Street. Chefs stretch the dough in an open kitchen, and the noodles are made from flour, water and salt.
 
-Order the **biang biang noodles**: belt-wide ribbons dressed in chilli oil, garlic, cumin and Sichuan pepper. Grace Dent's review in the *Guardian* (November 2024) found the queue forming at 11.25am for a noon opening, and put the bill at about £20 a head before drinks. It is a canteen: order, eat, leave.
+The **biang biang noodles** are belt-wide ribbons dressed in chilli oil, garlic, cumin and Sichuan pepper. Grace Dent's review in the *Guardian* (November 2024) found the queue forming at 11.25am; the £20 is her bill before drinks. It is a canteen: order, eat, leave.
 
-**The Soho branch takes no reservations and opens noon to 10pm daily.** For a booked table, Noodle Inn's Covent Garden branch at 13–14 Maiden Lane takes reservations by phone.
+For a booked table, Noodle Inn's Covent Garden branch at 13–14 Maiden Lane takes reservations by phone.
 
 ### Kung Fu Noodle
 
 *£ · 64 Shaftesbury Avenue · walk-in*
+
+```venue-card
+What to order: Lanzhou beef noodle soup
+Price: Under £15 a head
+Good to know: Easier to get into than Noodle Inn
+Where: 64 Shaftesbury Avenue
+Booking: walk-in
+```
 
 ![A steaming bowl of hand-pulled noodle soup at Kung Fu Noodle in Chinatown](../../assets/articles/best-food-chinatown-london/kung-fu-noodle-soup.jpg)
 
@@ -89,37 +107,51 @@ Order the **biang biang noodles**: belt-wide ribbons dressed in chilli oil, garl
 
 **Noodle Inn's older sister**, on the corner where Shaftesbury Avenue meets Chinatown. It cooks the food of **Gansu province** in north-west China, and you choose **hand-pulled or knife-cut** noodles for each bowl.
 
-Order the **Lanzhou beef noodle soup**, noodles in a clear beef broth. The cold-skin noodles are the other order.
-
-**Walk-in.**
+The **Lanzhou soup** has a clear beef broth. The cold-skin noodles are the other order.
 
 ### Lanzhou Lamian Noodle Bar
 
 *£ · 33 Cranbourn Street · open until 2am Monday to Thursday*
 
+```venue-card
+What to order: Beef brisket noodle soup
+Price: Under £15 a head
+Opening times: Until 2am Mon–Thu, 11pm Sunday
+Good to know: You may share a table
+Where: 33 Cranbourn Street
+```
+
 ![Tomato and egg soup and a plate of smashed cucumber salad on a wooden table at Lanzhou Lamian Noodle Bar](../../assets/articles/best-food-chinatown-london/lanzhou-lamian-noodle-bar.jpg)
 
 *Tomato and egg soup and smashed cucumber at Lanzhou Lamian.*
 
-A cramped noodle bar on the Leicester Square side of Chinatown where the noodles are **pulled to order** in view of the tables. You may share a table, and service is fast.
+A cramped noodle bar on the Leicester Square side of Chinatown where the noodles are **pulled to order** in view of the tables. Service is fast.
 
-Order **beef brisket noodle soup**, or noodles with **crispy pork belly**. The menu goes well beyond noodles, but the noodles are why the queue forms.
+Noodles with **crispy pork belly** are the other order. The menu goes well beyond noodles, but the noodles are why the queue forms.
 
-**Open until 2am Monday to Thursday** and 11pm on Sundays, which makes it the late-night noodle stop on the west side of Chinatown.
+This is the late-night noodle stop on the west side of Chinatown.
 
 ### Noodle & Beer
 
 *££ · 27 Wardour Street · open until 4am Thursday to Saturday · [book a table](https://www.noodleandbeer.com/reservations)*
 
+```venue-card
+What to order: Chongqing xiao mian, £16
+Price: £15 to £30 a head
+Opening times: Until 4am Thu–Sat, 11pm other nights
+Good to know: Halal; one main each
+Where: 27 Wardour Street
+Booking: walk-in | Online booking is for one or two only
+Button: Book a table | https://www.noodleandbeer.com/reservations
+```
+
 ![Two bowls of noodles topped with chilli beef and a glass of beer on a marble counter.](../../assets/articles/best-food-chinatown-london/noodle-and-beer.jpg)
 
 *Noodles and beer at Noodle & Beer, Wardour Street. Photo: [Janice Leong](https://maps.google.com/maps/contrib/102974243371151816398) on Google Maps.*
 
-**Chongqing-style noodles over two floors on Wardour Street**, from the team behind the Spitalfields original. The menu is halal.
+**Chongqing-style noodles over two floors on Wardour Street**, from the team behind the Spitalfields original.
 
-Order the **Chongqing xiao mian** (£16), wheat noodles in chilli oil and Sichuan pepper, or the **beef soup noodles** (£17.80). Every guest orders at least one main.
-
-**Open until 4am Thursday to Saturday and 11pm the rest of the week.** Online booking is for one or two people; larger groups walk in.
+The **xiao mian** are wheat noodles in chilli oil and Sichuan pepper. The other order is the **beef soup noodles** (£17.80).
 
 ---
 
@@ -129,39 +161,59 @@ Order the **Chongqing xiao mian** (£16), wheat noodles in chilli oil and Sichua
 
 *££ · 12 Gerrard Street · books by phone · [the venue's site](https://www.fs-restaurants.co.uk/chinatown-gerrard-street)*
 
-**The roast duck hanging in the window is the order.** Four Seasons opened on Queensway in 1990 and has three Chinatown addresses: 12 Gerrard Street, a branch at **23 Wardour Street** with a more Sichuan menu, and **Little Four Seasons** at 11 Gerrard Street, which does hot pot.
+```venue-card
+What to order: Roast duck
+Price: £23.50 for half a duck
+Opening times: Until 10pm on Sundays
+Good to know: First plate of chilli oil is free
+Where: 12 Gerrard Street
+Booking: ahead | By phone, 020 7494 0870
+Button: Visit the website | https://www.fs-restaurants.co.uk/chinatown-gerrard-street
+```
 
-A half **roast duck** is £23.50 and roast pork belly £16.80. The first plate of chilli oil is free.
+**The ducks hang in the window.** Four Seasons opened on Queensway in 1990 and has three Chinatown addresses: this one, a branch at **23 Wardour Street** with a more Sichuan menu, and **Little Four Seasons** at 11 Gerrard Street, which does hot pot.
 
-**Gerrard Street takes bookings by phone on 020 7494 0870**; it closes at 10pm on Sundays.
+Roast pork belly is £16.80.
 
 ### Gold Mine
 
 *££ · 45 Wardour Street · dim sum all day · [book a table](https://www.goldminerestaurant.com/reservations)*
 
+```venue-card
+What to order: Roast duck, or Peking duck with pancakes
+Price: Half a Peking duck, £32
+Opening times: Until 10.30pm, 11pm Fri and Sat
+Dim sum: All day
+Where: 45 Wardour Street
+Booking: ahead | Online
+Button: Book a table | https://www.goldminerestaurant.com/reservations
+```
+
 ![Chopped Cantonese roast duck with glossy lacquered skin on a plate at Gold Mine](../../assets/articles/best-food-chinatown-london/gold-mine-roast-duck.jpg)
 
 *Roast duck at Gold Mine.*
 
-The Chinatown branch of the Queensway roast-meat house our [Chinese restaurants guide](/articles/best-chinese-east-asian-restaurants-london/) covers. It serves **dim sum all day** alongside the roasts.
-
-Order **roast duck**, or **Peking duck** with pancakes at £32 for a half.
-
-**Books online**, and open until 10.30pm, 11pm on Fridays and Saturdays.
+The Chinatown branch of the Queensway roast-meat house our [Chinese restaurants guide](/articles/best-chinese-east-asian-restaurants-london/) covers, serving dim sum alongside the roasts.
 
 ### Wong Kei
 
 *£ · 41–43 Wardour Street · cash only · walk-in*
 
+```venue-card
+What to order: Roast pork belly or duck over rice
+Price: Noodle and rice plates around £10
+Payment: Cash only
+Where: 41–43 Wardour Street
+Booking: walk-in
+```
+
 ![A bowl of Cantonese wonton noodle soup at Wong Kei on Wardour Street](../../assets/articles/best-food-chinatown-london/wong-kei-wonton-soup.jpg)
 
 *Wonton noodle soup at Wong Kei.*
 
-**Several floors of Hong Kong diner** behind an Edwardian doorway on Wardour Street, known for decades for its brusque service and roast meats over rice.
+**Several floors of Hong Kong diner** behind an Edwardian doorway, known for decades for its brusque service and roast meats over rice.
 
-Order **roast pork belly (siu yok) or roast duck over rice**, or **beef ho fun**, wide rice noodles stir-fried with beef and beansprouts. Noodle and rice plates are around £10.
-
-**Cash only, and walk-in.**
+The roast pork belly is on the menu as siu yok. The noodle order is **beef ho fun**, wide rice noodles stir-fried with beef and beansprouts.
 
 ---
 
@@ -173,47 +225,78 @@ Our [dim sum guide](/articles/best-dim-sum-london/) compares these with the rest
 
 *££ · 15 Lisle Street · £15 minimum spend · [book a table](https://web.dojo.app/create_booking/vendor/zVkxS5iHOE0AEx5AITZIlNNd3NEbhcfG4qNmfRPt4Gg_restaurant)*
 
+```venue-card
+What to order: Har gau, siu mai and xiao long bao
+Price: £7.90 a basket
+Minimum spend: £15 a head
+Private room: Karaoke, for up to 20
+Where: 15 Lisle Street
+Booking: walk-in | Or book, for up to ten
+Button: Book a table | https://web.dojo.app/create_booking/vendor/zVkxS5iHOE0AEx5AITZIlNNd3NEbhcfG4qNmfRPt4Gg_restaurant
+```
+
 ![A bamboo steamer basket of pork and prawn siu mai dim sum at Tao Tao Ju](../../assets/articles/best-food-chinatown-london/tao-tao-ju-siu-mai.jpg)
 
 *Siu mai at Tao Tao Ju.*
 
 **Dim sum made on site each day**, in a dining room that is quieter and smarter than Lisle Street outside.
 
-**Har gau, siu mai and xiao long bao** are £7.90 a basket. The crispy aromatic duck starts at £20.80 for a quarter. There is a private karaoke room for up to 20.
-
-**£15 minimum spend per person.** It takes bookings for up to ten and walk-ins.
+The crispy aromatic duck starts at £20.80 for a quarter.
 
 ### Plum Valley
 
 *££ · 20 Gerrard Street · dim sum all day · [book a table](https://plumvalley.co.uk/reservations/)*
 
+```venue-card
+What to order: Har gau and siu mai, £6.10
+Price: Weekday lunch combo £15.80 a head, noon to 3pm
+Opening times: Until midnight Fri and Sat
+Dim sum: All day, until an hour before closing
+Where: 20 Gerrard Street
+Booking: ahead | A few tables kept for walk-ins each evening
+Button: Book a table | https://plumvalley.co.uk/reservations/
+```
+
 ![The black-fronted Plum Valley on Gerrard Street with diners at tables outside.](../../assets/articles/best-food-chinatown-london/plum-valley.jpg)
 
 *Plum Valley, Gerrard Street. Photo: [Plum Valley](https://maps.google.com/maps/contrib/114719608620651349732) on Google Maps.*
 
-A **family-run Gerrard Street room** with dark wood, low lighting and tablecloths, serving **dim sum all day**, until an hour before closing.
+A **family-run Gerrard Street room** with dark wood, low lighting and tablecloths.
 
-**Har gau and siu mai** are £6.10. On weekdays from noon to 3pm, the **lunch combo** of dim sum with rice or noodles is £15.80 a head.
-
-**Open until midnight on Fridays and Saturdays.** It keeps a few tables for walk-ins each evening.
+The **lunch combo** is dim sum with rice or noodles.
 
 ### Joy King Lau
 
 *££ · 3 Leicester Street · [book a table](https://joykinglau.co.uk/reservation/)*
 
+```venue-card
+What to order: King prawn dumplings, £6
+Price: Dim sum around £6 a basket
+Opening times: Until 10.30pm Mon–Sat
+Where: 3 Leicester Street
+Booking: ahead | Online
+Button: Book a table | https://joykinglau.co.uk/reservation/
+```
+
 ![Five bamboo steamers of dim sum on a white table.](../../assets/articles/best-food-chinatown-london/joy-king-lau.jpg)
 
 *Dim sum at Joy King Lau, Leicester Street. Photo: [Pat Nguyen](https://maps.google.com/maps/contrib/113109973192892065265) on Google Maps.*
 
-**Cantonese since 1977**, just off Leicester Square, with a long dim sum list at around **£6 a basket**.
+**Cantonese since 1977**, just off Leicester Square, with a long dim sum list.
 
-**King prawn dumplings** are £6 and roast pork cheung fun £6.80.
-
-**Books online**, and open until 10.30pm Monday to Saturday.
+Roast pork cheung fun is £6.80.
 
 ### Dumplings' Legend
 
 *££ · 15–16 Gerrard Street · open until 2am Thursday to Saturday · walk-in*
+
+```venue-card
+What to order: Xiao long bao, including spicy pork
+Price: £15 to £30 a head
+Opening times: Until 2am Thu–Sat, 9pm Sunday
+Where: 15–16 Gerrard Street
+Booking: walk-in
+```
 
 ![Chefs folding xiao long bao dumplings behind the glass-walled kitchen inside Dumplings' Legend](../../assets/articles/best-food-chinatown-london/dumplings-legend-glass-kitchen.jpg)
 
@@ -221,9 +304,7 @@ A **family-run Gerrard Street room** with dark wood, low lighting and tablecloth
 
 A **glass-walled kitchen on Gerrard Street** where the xiao long bao are folded in front of the queue. Opium, a cocktail bar that also serves dim sum, is upstairs.
 
-Order the **xiao long bao**, Shanghainese soup dumplings, including a spicy pork version. The menu is long, and the sharing dishes go well beyond dumplings.
-
-**Walk-in, and open until 2am Thursday to Saturday**, 9pm on Sundays.
+**Xiao long bao** are Shanghainese soup dumplings. The menu is long, and the sharing dishes go well beyond dumplings.
 
 ---
 
@@ -233,49 +314,80 @@ Order the **xiao long bao**, Shanghainese soup dumplings, including a spicy pork
 
 *££ · 12 Macclesfield Street · walk-in only · [the venue's site](https://www.kawanlondon.co.uk/)*
 
+```venue-card
+What to order: Chinatown fried rice, £15.90
+Price: £15 to £30 a head
+Opening times: Daily, noon to 10.30pm
+Good to know: Halal-certified chicken, beef and seafood
+Where: 12 Macclesfield Street
+Booking: nobookings | Walk-in only
+Button: Visit the website | https://www.kawanlondon.co.uk/
+```
+
 ![A dining room with white tables, red chairs and illuminated signs hanging from the ceiling.](../../assets/articles/best-food-chinatown-london/kawan.jpg)
 
 *Inside Kawan, Macclesfield Street. Photo: [Sunil Newatia](https://maps.google.com/maps/contrib/108079226667636203365) on Google Maps.*
 
 **Uncle Roger's restaurant.** Nigel Ng, the comedian whose Uncle Roger character went viral reviewing other people's fried rice, opened Kawan in Chinatown in 2026. It is a bright two-floor room, with plates printed "leftovers still better than your cooking".
 
-**Fried rice** is the centre of the menu: the **Chinatown fried rice** (£15.90) has Chinese sausage and wind-dried pork belly. Beyond it there is **nasi lemak** from £15.90 and a **Chinese Wellington** (£28.90), a nod to Gordon Ramsay's beef Wellington. The chicken, beef and seafood come from halal-certified suppliers.
-
-**No bookings; open noon to 10.30pm daily.**
+**Fried rice** is the centre of the menu: the **Chinatown** version has Chinese sausage and wind-dried pork belly. Beyond it there is **nasi lemak** from £15.90 and a **Chinese Wellington** (£28.90), a nod to Gordon Ramsay's beef Wellington.
 
 ### C&R Café
 
 *££ · 4 Rupert Court · closed Mondays · walk-in only · [the venue's site](https://www.cnrcaferestaurant.com/)*
 
+```venue-card
+What to order: Singapore or Penang assam laksa
+Price: £14.50 a laksa
+Closed: Mondays
+Payment: Cards for £10 and over
+Where: 4 Rupert Court
+Booking: nobookings | The whole party must be there to be seated
+Button: Visit the website | https://www.cnrcaferestaurant.com/
+```
+
 **Chinatown's first independent Malaysian restaurant**, in an alley between Wardour Street and Rupert Street, run by the same family since 1998.
 
-Order the **Singapore laksa** or **Penang assam laksa** (£14.50 each). **Bak kut teh**, pork rib soup with rice, is £16.50.
-
-**Closed on Mondays and walk-in only**: the whole party must be there to be seated. Cards are taken for bills of £10 or more.
+**Bak kut teh**, pork rib soup with rice, is £16.50.
 
 ### Rasa Sayang
 
 *££ · 5 Macclesfield Street · [book a table](https://www.rasasayangfood.com/booking/)*
 
+```venue-card
+What to order: Nasi lemak or Hainanese chicken rice
+Price: £15.95 a dish
+Opening times: Until 10pm, 9pm Sunday
+Good to know: Halal menu
+Where: 5 Macclesfield Street
+Booking: ahead | By request; walk in if you miss your slot
+Button: Book a table | https://www.rasasayangfood.com/booking/
+```
+
 ![Nasi lemak, char kway teow, curries and fried dishes laid out on a yellow table at Rasa Sayang in Chinatown](../../assets/articles/best-food-chinatown-london/rasa-sayang-food.jpg)
 
 *Nasi lemak and other Malaysian dishes at Rasa Sayang.*
 
-**Malaysian and Singaporean cooking** in a glass-fronted room on Macclesfield Street. The menu is halal.
+**Malaysian and Singaporean cooking** in a glass-fronted room.
 
-**Nasi lemak**, **Hainanese chicken rice** and **Singapore laksa** are £15.95 each. **Singapore chilli crab** is £33.95.
-
-**Booking is by request**; if you miss your slot, walk in. Open until 10pm, 9pm on Sundays.
+**Singapore laksa** is also £15.95, and **Singapore chilli crab** is £33.95.
 
 ### YiQi
 
 *££ · 14 Lisle Street · books by phone · [the venue's site](https://www.yiqipanasia.co.uk/)*
 
-Malaysian, Singaporean and Thai cooking in a modern room on Lisle Street.
+```venue-card
+What to order: Charcoal chicken wings, £14.80
+Price: £15 to £30 a head
+Opening times: Until 11pm, 10.30pm Sunday
+Where: 14 Lisle Street
+Booking: ahead | By phone, 020 7287 2751
+Button: Visit the website | https://www.yiqipanasia.co.uk/
+```
 
-Order the **charcoal chicken wings** (£14.80) or the **Volcano Thai pork spare ribs** (£22.80).
+Malaysian, Singaporean and Thai cooking in a modern room.
 
-**Book by phone on 020 7287 2751.** Open until 11pm, 10.30pm on Sundays.
+The other order is the **Volcano Thai pork spare ribs** (£22.80).
 
 ---
 
@@ -287,17 +399,32 @@ Our [hot pot guide](/articles/best-hot-pot-london/) explains how ordering works 
 
 *£££ · 10 Gerrard Street · book a few days ahead*
 
+```venue-card
+What to order: Nine-grid Sichuan hot pot
+Price: £35 to £55 a head
+Good for: Mixed tables, with a split pot
+Where: 10 Gerrard Street
+Booking: ahead | A few days ahead, above all for weekends
+```
+
 ![A divided stainless-steel Sichuan hot pot filled with chilli oil broth and mushroom broth surrounded by plates of meat and crispy pork at Shu Xiang Ge](../../assets/articles/best-food-chinatown-london/shu-xiang-ge.jpg)
 
 *Split Sichuan hot pot at Shu Xiang Ge.*
 
-**Sichuan hot pot in a nine-grid pot**: one broth split into nine compartments, so each ingredient cooks in the grid that suits it. A split pot is there for anyone who cannot take the heat.
-
-**Book a few days ahead**, especially at weekends.
+**The nine-grid pot** is one broth split into nine compartments, so each ingredient cooks in the grid that suits it. A split pot is there for anyone who cannot take the heat.
 
 ### Real Beijing Food House
 
 *££ · 46 Gerrard Street · books by phone · [the venue's site](https://realbeijngfoodhouse.com/)*
+
+```venue-card
+What to order: Charcoal copper hot pot, upstairs
+Price: £15 to £30 a head
+Good to know: Halal options
+Where: 46 Gerrard Street
+Booking: ahead | By phone, 020 7287 2818; say which floor
+Button: Visit the website | https://realbeijngfoodhouse.com/
+```
 
 ![A brass charcoal hot pot steaming on a table among plates of sliced meat, mushrooms and sauces.](../../assets/articles/best-food-chinatown-london/real-beijing-food-house.jpg)
 
@@ -305,11 +432,17 @@ Our [hot pot guide](/articles/best-hot-pot-london/) explains how ordering works 
 
 **Two restaurants in one building.** Downstairs is a northern Chinese menu for sharing. Upstairs is **all-you-can-eat hot pot**, including the Beijing **charcoal copper pot** with thinly sliced lamb, dipped in sesame sauce rather than chilli oil.
 
-**Book by phone on 020 7287 2818**, and say which floor you want. It has halal options.
-
 ### Leong's Legend
 
 *££ · 39 Gerrard Street · [the venue's site](https://chinatown.co.uk/en/brands/leong-s-legend/)*
+
+```venue-card
+What to order: Xiao long bao, oyster omelette
+Price: All-you-can-eat hot pot around £25 a head
+Opening times: Until 11pm, 10pm Sunday
+Where: 39 Gerrard Street
+Button: Visit the website | https://chinatown.co.uk/en/brands/leong-s-legend/
+```
 
 ![Steamers of har gau and soup dumplings beside a bowl of congee.](../../assets/articles/best-food-chinatown-london/leong-s-legend.jpg)
 
@@ -317,9 +450,7 @@ Our [hot pot guide](/articles/best-hot-pot-london/) explains how ordering works 
 
 **Taiwanese cooking** in a lantern-lit room. The basement is where Ronnie Scott's jazz club opened in 1959.
 
-Order **xiao long bao**, **oyster omelette**, **beef noodle soup** or **gua bao**, the braised pork bun. The all-you-can-eat **hot pot** is around £25 a head.
-
-**Open until 11pm, 10pm on Sundays.**
+**Beef noodle soup** and **gua bao**, the braised pork bun, are the other orders.
 
 ---
 
@@ -329,33 +460,54 @@ Order **xiao long bao**, **oyster omelette**, **beef noodle soup** or **gua bao*
 
 *£ · 26–27 Lisle Street · walk-in only · [the venue's site](https://bun.house/pages/bun-house-chinatown)*
 
+```venue-card
+What to order: Custard bun with salted egg yolk
+Price: Under £15 a head
+Opening times: From noon, to 10.30pm Fri and Sat
+Where: 26–27 Lisle Street
+Booking: nobookings | Walk-in only
+Button: Visit the website | https://bun.house/pages/bun-house-chinatown
+```
+
 ![Steamed Cantonese bao buns in a bamboo basket at Bun House on Lisle Street](../../assets/articles/best-food-chinatown-london/bun-house-steamed-bao.jpg)
 
 *Steamed buns at Bun House.*
 
 **Steamed buns from the counter**, with a café behind for Cantonese small plates.
 
-The **custard bun** with salted egg yolk is the one to start with. Then the **lamb**, with cumin and chilli, or the **pig**, BBQ pork belly with lardo. Siu mai, wontons and fried rice fill out a meal.
-
-**Walk-in only**, open from noon, until 10.30pm on Fridays and Saturdays.
+Start with the custard bun. Then the **lamb**, with cumin and chilli, or the **pig**, BBQ pork belly with lardo. Siu mai, wontons and fried rice fill out a meal.
 
 ### Chinatown Bakery
 
 *£ · Newport Place · 10.30am to 9pm daily*
 
+```venue-card
+What to order: Egg tart, bolo bao and taiyaki
+Price: Under £15 a head
+Opening times: Daily, 10.30am to 9pm
+Where: Newport Place; also Wardour Street, to 10.30pm
+Booking: none | Usually a queue
+```
+
 ![Trays of glazed egg yolk pastries, mini mooncakes and pandan cakes inside the glass counter at Chinatown Bakery](../../assets/articles/best-food-chinatown-london/chinatown-bakery.jpg)
 
 *Pastries and mooncakes at Chinatown Bakery.*
 
-**Egg tarts, bolo bao and taiyaki** from the window on Newport Place, at bakery prices. There is usually a queue.
+**You buy from the window**, at bakery prices.
 
-Order an **egg tart** warm from the tray and a **bolo bao**, the sugar-crusted "pineapple bun" with no pineapple in it. The **taiyaki**, fish-shaped cakes, are cooked in the front window. Savoury buns include BBQ pork and spring onion with pork floss.
-
-**Open 10.30am to 9pm daily.** A second branch on Wardour Street is open until 10.30pm.
+The **egg tarts** come warm from the tray. **Bolo bao** is the sugar-crusted "pineapple bun" with no pineapple in it. The **taiyaki**, fish-shaped cakes, are cooked in the front window. Savoury buns include BBQ pork and spring onion with pork floss.
 
 ### Good Friend
 
 *£ · 14 Little Newport Street · queue, takeaway*
+
+```venue-card
+What to order: Popcorn chicken with plum and chilli
+Price: Under £15 a head
+Good for: A quick takeaway
+Where: 14 Little Newport Street
+Booking: none | Nearly always a queue, and it moves fast
+```
 
 ![The yellow and red shopfront of Good Friend, with customers outside.](../../assets/articles/best-food-chinatown-london/good-friend.jpg)
 
@@ -363,19 +515,25 @@ Order an **egg tart** warm from the tray and a **bolo bao**, the sugar-crusted "
 
 **Taiwanese fried chicken from a yellow shopfront** a minute from Leicester Square.
 
-**Popcorn chicken** is the order, shaken with one of eleven seasonings; plum and chilli is the popular one. The menu also has a flattened whole crispy chicken breast.
+The **popcorn chicken** is shaken with one of eleven seasonings; plum and chilli is the popular one. The menu also has a flattened whole crispy chicken breast.
 
-**There is nearly always a queue, and it moves fast.** Order, take a ticket and wait for your number. Our [fried chicken guide](/articles/best-fried-chicken-london/) has it with the rest of London.
+Order, take a ticket and wait for your number. Our [fried chicken guide](/articles/best-fried-chicken-london/) has it with the rest of London.
 
 ### Chinese Tapas House
 
 *£ · 15 Little Newport Street · 11.30am to 9pm daily*
 
-A counter next door to Good Friend making **jianbing**: a crêpe cooked on a hot plate with egg, coriander, chilli sauce and a crisp cracker folded inside. It also serves malatang and bubble waffles.
+```venue-card
+What to order: Jianbing, a crisp folded crêpe
+Price: Under £15 a head
+Opening times: Daily, 11.30am to 9pm
+Good for: Takeaway
+Where: 15 Little Newport Street
+```
+
+A counter next door to Good Friend making **jianbing**, cooked on a hot plate with egg, coriander, chilli sauce and a crisp cracker folded inside. It also serves malatang and bubble waffles.
 
 Ask for less chilli if you don't want the full heat.
-
-**Takeaway, open 11.30am to 9pm daily.**
 
 ---
 
@@ -387,33 +545,56 @@ Newport Court has four bubble tea shops within a few doors of each other; our [b
 
 *£ · 32 Newport Court · walk-in · noon to 10pm*
 
+```venue-card
+What to order: A bilog, a toasted milk bun of ice cream
+Price: Under £15 a head
+Opening times: Noon to 10pm
+Best time: Early, before the ube runs out
+Where: 32 Newport Court
+Booking: walk-in
+```
+
 ![A warm toasted pandesal ice cream bun filled with purple ube ice cream at Mamasons Dirty Ice Cream](../../assets/articles/best-food-chinatown-london/mamasons-bilog.jpg)
 
 *The ube bilog at Mamasons.*
 
-**Filipino ice cream** on Newport Court. The flavours lead with **ube**, the purple yam, alongside Milo and queso.
+**Filipino ice cream.** The flavours lead with **ube**, the purple yam, alongside Milo and queso.
 
-Order a **bilog**: a toasted milk bun stuffed with ice cream. **Ube runs out**, regularly and early.
-
-**Walk-in, open noon to 10pm.**
+**Ube runs out**, regularly and early.
 
 ### Candy Café
 
 *£ · first floor, 3 Macclesfield Street*
 
+```venue-card
+What to order: Mango dessert, or tang yuan
+Price: Under £15 a head
+Opening times: From noon, later at weekends
+Private room: Karaoke, for up to seven
+Where: First floor, 3 Macclesfield Street
+```
+
 ![A glass bowl of mango, red bean, taro ice cream and jelly dessert.](../../assets/articles/best-food-chinatown-london/candy-cafe.jpg)
 
 *A mango dessert at Candy Café, Macclesfield Street. Photo: [Candy Cafe](https://maps.google.com/maps/contrib/117104856690251398532) on Google Maps.*
 
-A long-standing family dessert café **up a flight of stairs** on Macclesfield Street, easy to walk past.
+A long-standing family dessert café **up a flight of stairs**, easy to walk past.
 
-Order a **mango dessert** or **tang yuan**, sticky rice balls in hot ginger soup. Brick toast, waffles, bubble tea and noodle bowls are on the menu too, and there is a private karaoke room for up to seven.
+**Tang yuan** are sticky rice balls in hot ginger soup. Brick toast, waffles, bubble tea and noodle bowls are on the menu too.
 
-**Open from noon**, and later than most of Chinatown's dessert shops at weekends.
+At weekends it stays open later than most of Chinatown's dessert shops.
 
 ### Tsujiri
 
 *£ · 33 Newport Court · walk-in*
+
+```venue-card
+What to order: Matcha soft serve
+Price: Under £15 a head
+Opening times: From 11am
+Where: 33 Newport Court
+Booking: walk-in
+```
 
 ![A cup of matcha soft serve with a wafer beside a matcha bubble tea.](../../assets/articles/best-food-chinatown-london/tsujiri.jpg)
 
@@ -421,23 +602,23 @@ Order a **mango dessert** or **tang yuan**, sticky rice balls in hot ginger soup
 
 A **Japanese matcha parlour**: soft serve, sundaes and matcha drinks.
 
-Order the **matcha soft serve**.
-
-**Open from 11am.**
-
 ### Kova
 
 *£ · 20A Newport Court · walk-in*
+
+```venue-card
+What to order: A cake with a milk tea
+Price: Under £15 a head
+Opening times: From 11am
+Where: 20A Newport Court
+Booking: walk-in
+```
 
 ![A slice of chocolate crêpe cake on a white plate beside a Kova napkin.](../../assets/articles/best-food-chinatown-london/kova.jpg)
 
 *Chocolate crêpe cake at Kova Patisserie. Photo: [SAM](https://maps.google.com/maps/contrib/100257755288305709780) on Google Maps.*
 
 **Japanese and French patisserie** with bubble tea, a few doors from Tsujiri.
-
-Order a **cake** with a milk tea.
-
-**Open from 11am.**
 
 ---
 
@@ -447,15 +628,23 @@ Order a **cake** with a milk tea.
 
 *££ · 30 Rupert Street · until 1am Friday and Saturday · [book a table](https://www.sevenrooms.com/explore/speedboat/reservations/create/search?venues=speedboat%2Cplaza)*
 
+```venue-card
+What to order: Tom yam mama noodles, chicken skins
+Price: £15 to £30 a head
+Opening times: Until 1am Fri and Sat
+Food until: 12.15am Fri and Sat
+Where: 30 Rupert Street
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/speedboat/reservations/create/search?venues=speedboat%2Cplaza
+```
+
 ![A pot of orange curry broth with crispy pork, prawns, a raw egg yolk, lime and morning glory at Speedboat Bar on Rupert Street](../../assets/articles/best-food-chinatown-london/speedboat-bar.jpg)
 
 *Speedboat Bar on Rupert Street.*
 
 **Canteen food from Bangkok's Chinatown**, on the street that runs along Chinatown's western edge. Loud, bright and boozy, with a pool table upstairs.
 
-Order the **tom yam mama noodles** with squid, pork and prawns, and **chicken skins with zaep seasoning**. The food is hot.
-
-**Open until 1am on Fridays and Saturdays**, last food orders 12.15am.
+The **noodles** come with squid, pork and prawns, and the **chicken skins** with zaep seasoning. The food is hot.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-food-chinatown-london-food-tour" data-gyg-partner-id="WWP7I0R" data-gyg-q="London Chinatown food tour"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -467,13 +656,20 @@ Order the **tom yam mama noodles** with squid, pork and prawns, and **chicken sk
 
 *£ · 42–44 Gerrard Street · 10am to 9pm daily · [the venue's site](https://www.loonfung.co.uk/new-stores)*
 
+```venue-card
+What to buy: Noodles, sauces, frozen dumplings and dim sum
+Opening times: Daily, 10am to 9pm
+Where: 42–44 Gerrard Street
+Button: Visit the website | https://www.loonfung.co.uk/new-stores
+```
+
 ![The red Loon Fung supermarket frontage on Gerrard Street with deliveries being unloaded.](../../assets/articles/best-food-chinatown-london/loon-fung.jpg)
 
 *Loon Fung supermarket, Gerrard Street. Photo: [Loon Fung Chinatown](https://maps.google.com/maps/contrib/105181411112613127619) on Google Maps.*
 
-**The big Chinese supermarket on Gerrard Street**: noodles, sauces, frozen dumplings and dim sum, snacks and teas to take home.
+**The big Chinese supermarket on Gerrard Street**, with snacks and teas to take home as well.
 
-**Open 10am to 9pm daily.** For Japan Centre, Seoul Plaza and the warehouses beyond Chinatown, see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
+For Japan Centre, Seoul Plaza and the warehouses beyond Chinatown, see our [guide to Asian supermarkets in London](/articles/asian-supermarkets-london/).
 
 ---
 
