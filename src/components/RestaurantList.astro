@@ -1,6 +1,7 @@
 ---
 import type { Restaurant } from "../lib/restaurants";
 import { sortForDisplay } from "../lib/restaurants";
+import { getCollection } from "astro:content";
 
 interface Props {
   restaurants: Restaurant[];
@@ -9,6 +10,8 @@ interface Props {
 }
 const { restaurants, hideArea = false } = Astro.props as Props;
 const list = sortForDisplay(restaurants);
+// A venue can name an area that has no published guide yet.
+const published = new Set((await getCollection("articles")).filter((a) => !a.data.draft).map((a) => a.id));
 const destinations = list.filter((r) => r.fallback !== "yes");
 const standbys = list.filter((r) => r.fallback === "yes");
 ---
@@ -29,7 +32,7 @@ const standbys = list.filter((r) => r.fallback === "yes");
       {r.whyGo && <p class="rwhy">{r.whyGo}</p>}
       {r.opNote && <p class="rop">{r.opNote}</p>}
       <p class="rlinks">
-        {r.guide && <a href={`/articles/${r.guide}`}>Area guide</a>}
+        {r.guide && published.has(r.guide) && <a href={`/articles/${r.guide}/`}>Area guide</a>}
         {r.bookingUrl && <a href={r.bookingUrl} rel="nofollow noopener" target="_blank">Book</a>}
         {r.website && !r.bookingUrl && <a href={r.website} rel="nofollow noopener" target="_blank">Website</a>}
       </p>
