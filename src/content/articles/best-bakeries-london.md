@@ -101,7 +101,7 @@ Seven of the ten are new entries: Arôme, August, Chatsworth, Don't Tell Dad, Fr
 ```venue-card
 What to order: A sandwich on long-fermented bread
 Price: £6 to £8 for a pastry and coffee
-Best time: After 10.30am and before 11am
+Best time: Before 11am; weekend specials come out about 10.30am
 Closed: Mondays
 Where: 44 Peckham Road, Camberwell
 Booking: walk-in | Queue; pre-order three working days ahead
@@ -185,7 +185,8 @@ Price: £6 to £8 for a pastry and coffee
 Best time: Before mid-morning at weekends
 Closed: Mondays
 Where: Battersea
-Booking: walk-in | Almost nowhere to sit
+Seating: Almost none
+Booking: walk-in
 Button: Visit the website | https://www.august-bakery.com/
 ```
 
@@ -218,7 +219,7 @@ Head baker Keren Sternberg makes the **brown-butter maple challah doughnuts** an
 What to order: Pistachio pain au chocolat
 Price: £6 to £8 for a pastry and coffee
 Opening times: Mon–Fri 7.30am to 6pm, Sat–Sun 8.30am to 6pm
-Good for: Pastries warm all day
+The pastries: Kept warm all day
 Where: 52–53 Margaret Street; also Holborn
 Booking: walk-in
 ```
@@ -270,7 +271,6 @@ The croissants are glazed with mango syrup; there are **bantu buns** fragrant wi
 ```venue-card
 What to order: Pineapple bun
 To take home: Sesame soy congee sourdough
-Opening times: The baker's own schedule
 Where: A home bakery in Walthamstow
 ```
 
@@ -334,7 +334,7 @@ What to order: A thick-cut sourdough sandwich
 Price: £6 to £8 for a pastry and coffee
 Best time: Lunch for sandwiches, early for bread
 Good for: Supporting a social enterprise
-Where: A railway arch in Dalston; also Harringay
+Where: A railway arch in Dalston; also Harringay and Highbury Fields
 Booking: walk-in
 Button: Visit the website | https://www.thedustyknuckle.com/
 ```
@@ -392,7 +392,7 @@ It is tiny, so it fills at lunchtime with people from the surrounding museums an
 What to order: Laminated pastries, or a lunchtime sandwich
 Price: £6 to £8 for a pastry and coffee
 Open: Tue 8.30am to 2pm, Wed–Sat 8am to 3pm
-Good to know: Baked with UK-grown grain
+The grain: UK-grown
 Where: 83 Hazellville Road, N19
 Booking: walk-in
 ```
@@ -459,8 +459,6 @@ Booking: walk-in | Set-menu teas are bookable
 
 ### Buns from Home, many branches
 
-![The Buns from Home shopfront, cream painted with the name in yellow lowercase lettering above a window counter](../../assets/articles/best-bakeries-london/buns-from-home.jpg)
-
 *Chain · mostly central and west*
 
 ```venue-card
@@ -469,6 +467,8 @@ Best time: Early, for a particular bun
 Good for: When Eric's is shut or Toad has sold out
 Where: Many branches, mostly central and west
 ```
+
+![The Buns from Home shopfront, cream painted with the name in yellow lowercase lettering above a window counter](../../assets/articles/best-bakeries-london/buns-from-home.jpg)
 
 Started a month into the first lockdown, when founder Barney baked pastries for neighbours from his mother's kitchen in Notting Hill, and now **a chain across central London** including Charing Cross Road, Leadenhall Market, Canary Wharf, King's Cross station and Camden Market.
 
@@ -550,7 +550,8 @@ Price: £6 to £8 for a pastry and coffee
 Opening times: Mon–Fri 9am to 6.30pm, Sat 10am to 6.30pm
 Closed: Sundays
 Where: Rose Street, Covent Garden
-Booking: walk-in | Seats about six
+Seating: About six
+Booking: walk-in
 ```
 
 **A tiny Swedish bakery** down an alley off Covent Garden.
@@ -566,7 +567,7 @@ Most people take it away.
 ```venue-card
 What to order: Fresh pasta, sold by weight
 Price: ££ at the deli
-Good for: Cured meats, cheese, oils and tinned fish
+Also sold: Cured meats, cheese, oils and tinned fish
 Where: Brewer Street, Soho
 Booking: walk-in | For the shop; the restaurants take bookings
 Button: Visit the website | https://linastores.co.uk/

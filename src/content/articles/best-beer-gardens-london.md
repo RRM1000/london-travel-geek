@@ -158,7 +158,7 @@ Button: Book the garden | https://bookings.designmynight.com/book?venue_id=52df9
 
 *The People's Park Tavern garden. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Beer_garden_of_the_People's_Park_Tavern_2024-08-02.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-The picnic tables stand on artificial grass under bunting, and the barbecue platters come out when the weather allows. The Greenhaus and the garden each take bookings for four to thirty.
+The picnic tables stand on artificial grass under bunting, and the barbecue platters come out when the weather allows. Both the Greenhaus and the garden can be booked.
 
 ## Named by seven to ten sources
 
@@ -503,7 +503,7 @@ In winter: Covered, heated courtyard and front terrace
 Summer Garden: April to September only
 What to drink: Hot cocktails in winter
 Where: Balham Hill
-Booking: walk-in | Outdoor tables book for ten or more
+Booking: ahead | Outdoor tables are first come, unless you are ten or more
 Button: Book a table | https://booking.resdiary.com/widget/Standard/TheAvalonPub/61631
 ```
 

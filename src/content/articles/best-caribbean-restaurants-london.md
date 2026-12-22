@@ -25,12 +25,12 @@ faq:
   - q: "Is there good vegan Caribbean food in London?"
     a: "Yes. Jam Delish in Islington is entirely vegan and named by five sources — BBQ jerk plantain fries, brown stew oyster mushrooms with plantain cornbread, and a curry 'goat' made without goat. Veg and Tings in Brixton Village is a plant-based Caribbean menu, open Tuesday to Sunday."
   - q: "Are the best Caribbean places in London restaurants or takeaways?"
-    a: "Both. The most thorough source in this pass names caterers, food trucks, jerk drums, a Jamaican tuck shop and a café inside the Peckham bus garage — roughly two dozen places no magazine covers."
+    a: "Both. The most thorough source names caterers, food trucks, jerk drums, a Jamaican tuck shop and a café inside the Peckham bus garage — roughly two dozen places no magazine covers."
 ---
 
 Ask the internet where to eat Jamaican food in London and it will answer with Caribbean guides. **The serious sources cover the islands together and separate them inside the piece**, because Trinidadian roti, Guyanese stews and Jamaican jerk are different cooking.
 
-**Much of it is not in restaurants.** The most thorough source in this pass — a food blog with its own photographs — names caterers, food trucks, jerk drums, a tuck shop and a café inside the Peckham bus garage, and roughly two dozen of its entries appear in no magazine.
+**Much of it is not in restaurants.** The most thorough source — a food blog with its own photographs — names caterers, food trucks, jerk drums, a tuck shop and a café inside the Peckham bus garage, and roughly two dozen of its entries appear in no magazine.
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Fish, Wings & Tings** in Brixton Village (seven sources), for rotis, jerk chicken and reggae wings. It takes bookings.
@@ -84,7 +84,7 @@ Button: Visit the website | https://fishwingsandtings.co.uk/
 
 *The shopfront, in Brixton Village.*
 
-**Brian Danclair**, born in Trinidad, opened it in 2012. Seven sources name it, more than anything else in this pass, and two of them are YouTube channels rather than magazines.
+**Brian Danclair**, born in Trinidad, opened it in 2012. Seven sources name it, more than anything else here, and two of them are YouTube channels rather than magazines.
 
 The cooking is **Trinidad and Tobago street food** reworked as sit-down plates. A **roti** comes with curried chicken, mutton, prawn or boneless fish, and potatoes, chickpeas and pumpkin; the **jerk chicken** has tamarind barbecue sauce. **Reggae wings** with pineapple and mango chutney and **fish fritters** come as small plates.
 
@@ -141,7 +141,7 @@ On Sunday it serves the roast only.
 
 ```venue-card
 What to order: BBQ jerk plantain fries and the curry "goat"
-Price: £15 to £30 a head
+Price: Large plates £22 to £23
 Opening times: Tue–Thu from 5pm, Fri–Sat to 11pm, Sun 12pm to 9pm
 Closed: Monday
 Good for: Vegans, as everything is
@@ -249,7 +249,7 @@ Every one of the serious guides writes "Caribbean" in the title and then separat
 
 [West African food in London](/articles/best-west-african-restaurants-london/) is the other half of this story, and the same neighbourhoods carry it — Peckham and Brixton especially.
 
-The most thorough source in this pass runs to thirty-nine names and around two dozen appear nowhere else: **Jay Dees Catering, Crystal Caterers, Sunvalley Jerk, Jerk in Da Park, Cool Runnings Jerk Centre, Bokit'la, Mum's Caribbean Takeaway, a Jamaican tuck shop, and a café inside the Peckham bus garage.**
+The most thorough source runs to thirty-nine names and around two dozen appear nowhere else: **Jay Dees Catering, Crystal Caterers, Sunvalley Jerk, Jerk in Da Park, Cool Runnings Jerk Centre, Bokit'la, Mum's Caribbean Takeaway, a Jamaican tuck shop, and a café inside the Peckham bus garage.**
 
 These are caterers, food trucks, drums on a pavement and counters with no seats. For much of this food that is the normal form, so do not turn up expecting a table.
 

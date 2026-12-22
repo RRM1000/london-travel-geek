@@ -98,7 +98,7 @@ Button: Book a table | https://www.sevenrooms.com/reservations/awong
 
 ```venue-card
 What to order: Har gau, xiao long bao, cheung fun
-Price: £40 to £70 a head
+Price: Dim sum £7.90 a basket
 Opening times: Daily from noon
 Vegan: A set menu
 Where: 15 Lisle Street, two minutes from Leicester Square
@@ -120,11 +120,12 @@ The restaurant names chicken feet among its favourites too.
 
 ```venue-card
 What to order: Freshly steamed dim sum
-Price: £40 to £70 a head
+Price: Weekday lunch combo £15.80 a head
 Opening times: 12pm to 11pm, Fri–Sat to midnight
 Vegetarian: A large menu
 Good for: Groups, with private karaoke rooms
 Where: 20 Gerrard Street, three minutes from Leicester Square
+Booking: ahead | A few tables kept for walk-ins each evening
 Button: Visit the website | https://plumvalley.co.uk/
 ```
 
@@ -326,7 +327,7 @@ Price: £15 to £35 a head
 Opening times: 12pm to 10pm, Sat from 11.30am, Sun to 9pm
 Halal: Yes
 Where: 5 Macclesfield Street, Chinatown
-Booking: walk-in | Bookable online too
+Booking: ahead | Online; walk in if you miss your slot
 Button: Visit the website | https://www.rasasayangfood.com/
 ```
 
@@ -426,7 +427,7 @@ Opening times: Daily, 10.30am to 9pm
 Second shop: 25 Wardour Street
 Where: 7–9 Newport Place, Chinatown
 Booking: walk-in
-Button: Visit the website | https://chinatown.co.uk/en/bar-cafe/chinatown-bakery/
+Button: See the Chinatown listing | https://chinatown.co.uk/en/bar-cafe/chinatown-bakery/
 ```
 
 ![A queue of customers outside Chinatown Bakery's brown and orange shopfront on Newport Place](../../assets/articles/best-chinese-east-asian-restaurants-london/chinatown-bakery-queue.jpg)
@@ -443,10 +444,9 @@ A Hong Kong-style bakery whose Newport Place shop is where the brand began in 20
 What to order: Soup dumplings
 Price: £15 to £35 a head
 Opening times: Daily from 11.30am, Thu–Sat to 2am
-Good for: Watching the dumplings folded
 Where: 15–16 Gerrard Street, three minutes from Leicester Square
 Booking: walk-in
-Button: Visit the website | https://chinatown.co.uk/en/brands/dumplings-legend/
+Button: See the Chinatown listing | https://chinatown.co.uk/en/brands/dumplings-legend/
 ```
 
 ![Staff in white uniforms and caps folding dumplings behind a glass-walled kitchen counter, with stacks of bamboo steamers](../../assets/articles/best-chinese-east-asian-restaurants-london/dumplings-legend-glass-kitchen.jpg)
@@ -464,9 +464,8 @@ The soup dumplings are what it is known for, behind steamed, boiled and pan-frie
 ```venue-card
 What to order: Xiao long bao, eighteen pleats each
 Price: £40 to £70 a head
-London sites: Five
 Where: Henrietta Street, Covent Garden
-Booking: walk-in | You may wait; online for parties of six or seven
+Booking: ahead | Weeks ahead; some tables held for walk-ins
 ```
 
 ![Ten xiao long bao arranged in a circle in a bamboo steamer, with a small red garnish in the centre](../../assets/articles/best-chinese-east-asian-restaurants-london/din-tai-fung-xiao-long-bao.jpg)

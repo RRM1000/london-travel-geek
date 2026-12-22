@@ -96,7 +96,7 @@ For a booked table, Noodle Inn's Covent Garden branch at 13–14 Maiden Lane tak
 ```venue-card
 What to order: Lanzhou beef noodle soup
 Price: Under £15 a head
-Good to know: Easier to get into than Noodle Inn
+Getting in: Easier than at Noodle Inn
 Where: 64 Shaftesbury Avenue
 Booking: walk-in
 ```
@@ -117,7 +117,7 @@ The **Lanzhou soup** has a clear beef broth. The cold-skin noodles are the other
 What to order: Beef brisket noodle soup
 Price: Under £15 a head
 Opening times: Until 2am Mon–Thu, 11pm Sunday
-Good to know: You may share a table
+Seating: You may share a table
 Where: 33 Cranbourn Street
 ```
 
@@ -139,7 +139,8 @@ This is the late-night noodle stop on the west side of Chinatown.
 What to order: Chongqing xiao mian, £16
 Price: £15 to £30 a head
 Opening times: Until 4am Thu–Sat, 11pm other nights
-Good to know: Halal; one main each
+Halal: Yes
+Minimum order: One main each
 Where: 27 Wardour Street
 Booking: walk-in | Online booking is for one or two only
 Button: Book a table | https://www.noodleandbeer.com/reservations
@@ -165,7 +166,7 @@ The **xiao mian** are wheat noodles in chilli oil and Sichuan pepper. The other 
 What to order: Roast duck
 Price: £23.50 for half a duck
 Opening times: Until 10pm on Sundays
-Good to know: First plate of chilli oil is free
+Chilli oil: First plate is free
 Where: 12 Gerrard Street
 Booking: ahead | By phone, 020 7494 0870
 Button: Visit the website | https://www.fs-restaurants.co.uk/chinatown-gerrard-street
@@ -296,7 +297,7 @@ Price: £15 to £30 a head
 Opening times: Until 2am Thu–Sat, 9pm Sunday
 Where: 15–16 Gerrard Street
 Booking: walk-in
-Button: Visit the website | https://chinatown.co.uk/en/brands/dumplings-legend/
+Button: See the Chinatown listing | https://chinatown.co.uk/en/brands/dumplings-legend/
 ```
 
 ![Chefs folding xiao long bao dumplings behind the glass-walled kitchen inside Dumplings' Legend](../../assets/articles/best-food-chinatown-london/dumplings-legend-glass-kitchen.jpg)
@@ -319,7 +320,7 @@ A **glass-walled kitchen on Gerrard Street** where the xiao long bao are folded 
 What to order: Chinatown fried rice, £15.90
 Price: £15 to £30 a head
 Opening times: Daily, noon to 10.30pm
-Good to know: Halal-certified chicken, beef and seafood
+Halal: Chicken, beef and seafood from certified suppliers
 Where: 12 Macclesfield Street
 Booking: nobookings | Walk-in only
 Button: Visit the website | https://www.kawanlondon.co.uk/
@@ -359,7 +360,7 @@ Button: Visit the website | https://www.cnrcaferestaurant.com/
 What to order: Nasi lemak or Hainanese chicken rice
 Price: £15.95 a dish
 Opening times: Until 10pm, 9pm Sunday
-Good to know: Halal menu
+Halal: Yes
 Where: 5 Macclesfield Street
 Booking: ahead | By request; walk in if you miss your slot
 Button: Book a table | https://www.rasasayangfood.com/booking/
@@ -421,7 +422,7 @@ Booking: ahead | A few days ahead, above all for weekends
 ```venue-card
 What to order: Charcoal copper hot pot, upstairs
 Price: £15 to £30 a head
-Good to know: Halal options
+Dietary: Halal options
 Where: 46 Gerrard Street
 Booking: ahead | By phone, 020 7287 2818; say which floor
 Button: Visit the website | https://realbeijngfoodhouse.com/
@@ -442,7 +443,7 @@ What to order: Xiao long bao, oyster omelette
 Price: All-you-can-eat hot pot around £25 a head
 Opening times: Until 11pm, 10pm Sunday
 Where: 39 Gerrard Street
-Button: Visit the website | https://chinatown.co.uk/en/brands/leong-s-legend/
+Button: See the Chinatown listing | https://chinatown.co.uk/en/brands/leong-s-legend/
 ```
 
 ![Steamers of har gau and soup dumplings beside a bowl of congee.](../../assets/articles/best-food-chinatown-london/leong-s-legend.jpg)
@@ -488,7 +489,7 @@ Price: Under £15 a head
 Opening times: Daily, 10.30am to 9pm
 Where: Newport Place; also Wardour Street, to 10.30pm
 Booking: none | Usually a queue
-Button: Visit the website | https://chinatown.co.uk/en/bar-cafe/chinatown-bakery/
+Button: See the Chinatown listing | https://chinatown.co.uk/en/bar-cafe/chinatown-bakery/
 ```
 
 ![Trays of glazed egg yolk pastries, mini mooncakes and pandan cakes inside the glass counter at Chinatown Bakery](../../assets/articles/best-food-chinatown-london/chinatown-bakery.jpg)
@@ -594,7 +595,7 @@ At weekends it stays open later than most of Chinatown's dessert shops.
 ```venue-card
 What to order: Matcha soft serve
 Price: Under £15 a head
-Opening times: From 11am
+Opening times: From noon, to 10.30pm Sun–Thu, 11pm Fri–Sat
 Where: 33 Newport Court
 Booking: walk-in
 ```
@@ -638,7 +639,7 @@ Opening times: Until 1am Fri and Sat
 Food until: 12.15am Fri and Sat
 Where: 30 Rupert Street
 Booking: ahead | Online
-Button: Book a table | https://www.sevenrooms.com/explore/speedboat/reservations/create/search?venues=speedboat%2Cplaza
+Button: Book a table | https://www.sevenrooms.com/explore/speedboat/reservations/create/search
 ```
 
 ![A pot of orange curry broth with crispy pork, prawns, a raw egg yolk, lime and morning glory at Speedboat Bar on Rupert Street](../../assets/articles/best-food-chinatown-london/speedboat-bar.jpg)

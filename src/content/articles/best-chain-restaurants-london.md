@@ -51,13 +51,13 @@ There is no judged ranking of chain restaurants. Time Out's [ranked list of Lond
 | Brand | What it's for | Price | How to get a table |
 | --- | --- | --- | --- |
 | **Dishoom** | Naan rolls and black daal, all day | Weekday lunch £16 each, two sharing | Mostly walk-in; groups of any size can book before 6pm, groups of six or more after |
-| **Hoppers** | Sri Lankan hoppers and curries | Curries £12.20 to £17.60 | Soho books for two to four; walk-ins join a virtual queue |
+| **Hoppers** | Sri Lankan hoppers and curries | Curries £12.20 to £17.60 | Soho books up to 12, three months ahead; some tables for walk-ins |
 | **Kricket** | Modern Indian small plates | £20 thali until 4.45pm | Book online; counter and communal seats are kept for walk-ins |
 | **Sticks'n'Sushi** | Sushi and grilled sticks | Set menus £26 to £65 a head | Book through its site |
 | **Bao** | Taiwanese bao and fried chicken | Weekday set menu, 12pm to 5pm | Soho is walk-in only; the other six sites book |
 | **Tonkotsu** | Ramen | £10.50 weekday lunch | Soho books and leaves room for walk-ins |
 | **Roti King** | Malaysian roti and curry | £10.50 to £13.95 | Walk-in only at all four sites |
-| **Din Tai Fung** | Soup dumplings | £££ | Online for six or seven; some tables held for walk-ins |
+| **Din Tai Fung** | Soup dumplings | £££ | Online for up to six or seven; some tables held for walk-ins |
 | **Padella** | Fresh pasta | £9.50 to £16.50 | Borough Market has a virtual queue; Soho books up to four weeks ahead |
 | **Bancone** | Fresh pasta | £12 to £19 | Online only, up to 120 days ahead |
 | **Lina Stores** | Fresh pasta | £10 to £18 | Online for up to six; the kitchen counter is walk-in |
@@ -108,9 +108,9 @@ Dishoom keeps most tables back for walk-ins. On weekdays from 12pm to 5pm, lunch
 What to order: A hopper with a kari
 Price: Hopper £6.60, karis from £14.20
 Set menus: Lunch Plate £22, Hoppers Experience £35 a head
-Good to know: Soho takes card payments only
+Payment: Card only in Soho
 Where: Soho · 4 min from Leicester Square; three more
-Booking: ahead | Weeks ahead for two to four; others join a virtual queue
+Booking: ahead | Up to three months ahead, for up to 12; some walk-in tables
 Button: Book a table | https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/
 ```
 
@@ -118,14 +118,13 @@ Hoppers has four London restaurants: Soho, Marylebone, King's Cross and Shoredit
 
 A **hopper** is a bowl-shaped pancake of fermented rice and coconut batter, with a runny egg in the middle for £7.80. Scoop it through a **kari**, Sri Lanka's word for curry: the **Lankan chicken kari (£15.20)**, **black pork kari (£16.60)** or **bone marrow varuval (£14.20)** with roti. The **lamb kothu roti (£22.40)** is chopped roti stir-fried with lamb curry, eggs and greens. The **Hoppers Experience** is a shared spread for the whole table, and the **Lunch Plate** is a lighter, quicker taste of the classics.
 
-The virtual queue seats complete parties only.
+When the walk-in tables are full you join a waitlist and get a text.
 
 ### Kricket
 
 ```venue-card
 What to order: Smoked baingan barta and duck leg kothu parotta
 Awards: Bib Gourmand
-Seating: Marble counter, or communal tables downstairs
 Where: Denman Street, Soho; also Brixton, Canary Wharf and Shoreditch
 Booking: walk-in | Counter and communal tables; book online for the rest
 Button: Visit the website | https://kricketrestaurants.com/locations/soho/
@@ -160,7 +159,6 @@ The menu is sushi and grilled *sticks* (skewers). Order the **ebi sando (£11.50
 ```venue-card
 What to order: Bao, fried chicken and grilled beef rice
 Deal: BAO15 set menu, weekdays 12pm to 5pm
-Good for: Karaoke, at five of the sites
 Where: Lexington Street, Soho; six more
 Booking: walk-in | Soho is walk-in only; the others take bookings
 Button: Visit the website | https://baolondon.com/restaurant/bao-soho/
@@ -193,7 +191,7 @@ The **Tonkotsu** is a pork-bone broth with lardo, roast pork belly, bamboo shoot
 What to order: Roti canai with a kari to dip
 Price: £10.50 with dhal, £11.75 with chicken
 Closed: Euston, 3pm to 5pm Mon–Thu
-Good to know: Card payments only
+Payment: Card only
 Where: Spitalfields, Euston, Battersea Power Station and Waterloo
 Booking: nobookings
 Button: Visit the website | https://rotiking.com/restaurants/
@@ -253,8 +251,8 @@ At Borough Market, join the virtual queue by scanning the QR code at the door or
 
 ```venue-card
 What to order: Silk handkerchiefs, walnut butter and egg yolk
-Price: £14.50; Feasting Menu £49 a head
-Good to know: Cashless
+Price: Handkerchiefs £14.50; Feasting Menu £49 a head
+Payment: Cashless
 Where: William IV Street · 3 min from Charing Cross; five more
 Booking: ahead | Online only, up to 120 days ahead
 Button: Book a table | https://www.sevenrooms.com/explore/banconegroup/reservations/create/search/?venues=banconerussellsquare%2Cbanconecity%2Cbanconekensington%2Cbanconeboroughyards%2C%2Cbanconesoho%2Cbanconecoventgarden
@@ -272,9 +270,9 @@ The **silk handkerchiefs** are sheets of fresh pasta with confit egg yolk, and B
 
 ```venue-card
 What to order: Tagliolini al tartufo
-Price: £17; other pasta from £10
+Price: Tartufo £17; other pasta from £10
 Seating: A 12-seat bar, and tables downstairs
-Good to know: Cashless
+Payment: Cashless
 Where: Greek Street, Soho · 4 min from Tottenham Court Road; seven more
 Booking: easy | The kitchen counter is walk-in only
 Button: Visit the website | https://www.linastores.co.uk/locations/greek-street-restaurant
@@ -360,7 +358,7 @@ At Seven Dials the set menu's main is a 35-day dry-aged rump steak, and a table 
 What to order: All In, a pile of chops on flatbreads
 Price: £28 a head, for two or more
 Deal: Mondays, big chops £8 per 100g
-Good to know: Soho is in a basement with no lift
+Access: Soho is in a basement, with no lift
 Where: Great Windmill Street, Soho; four more
 Booking: easy | Tables kept back for walk-ins
 Button: Visit the website | https://theblacklock.com/restaurants/blacklock-soho/
@@ -425,7 +423,8 @@ The locations page on Honest's site filters for the restaurants that take bookin
 What to order: Koobideh or jujeh kabab
 Price: Kababs £26 and £28
 Awards: Bib Gourmand 2026
-Good to know: Cards only; two sit at the counter
+Seating: Parties of two sit at the counter
+Payment: Cards only
 Where: Romilly Street, Soho · 3 min from Leicester Square; also Borough and Mayfair
 Booking: ahead | A month ahead; walk-in queue up to three hours at peak
 Button: Book a table | https://www.sevenrooms.com/explore/berenjakjks/reservations/create/search/?party_size=4&tracking=berenjak-website&venues=berenjakjks%2Cberenjakborough
@@ -443,7 +442,7 @@ Walk-in seats go first-come, and then a virtual queue forms. Mayfair takes a £6
 What to order: Falafel, hummus and fryer "halloumi"
 Price: Small dishes £5.50 to £13
 Good for: Vegans, with most dishes vegan
-Good to know: Card payments only
+Payment: Card only
 Where: Commercial Street, Spitalfields; also Soho, King's Cross and Covent Garden
 Booking: ahead | Online
 Button: Visit the website | https://bubala.co.uk/
@@ -513,7 +512,7 @@ The winter menu includes the **oyster mushroom and hispi shawarma**, the **gochu
 ```venue-card
 What to order: Haddock or cod with chips
 Price: Haddock £20.99, £24 large; cod £21.99
-Good for: Nut allergies, with vegetable oil available
+Nut allergies: Vegetable oil is available instead
 Where: Spitalfields, Soho, Camden and Portobello
 Booking: easy
 Button: Book a table | https://poppiesfishandchips.co.uk/reservations/
