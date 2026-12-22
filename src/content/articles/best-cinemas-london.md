@@ -54,49 +54,83 @@ faq:
 
 ### Prince Charles Cinema, Leicester Square
 
-*Off Leicester Square*
+```venue-card
+What's on: Cult and classic films, all-night marathons
+Film formats: 35mm and 70mm prints
+Screens: 300 velvet seats downstairs, 104 leather upstairs
+Membership: £15 a year; pays off in six visits
+Where: Off Leicester Square
+Booking: ticket
+```
 
-**35mm and 70mm prints, quote-alongs, sing-alongs and all-night marathons**, with a membership that pays for itself in about six visits.
-
-Two screens: **300 velvet seats downstairs and 104 leather seats upstairs**. The programme is cult and classic film rather than new releases, such as *The Thing* at midnight.
+The programme is **old films rather than new releases**, such as *The Thing* at midnight, with quote-alongs and sing-alongs.
 
 ### Regent Street Cinema, Oxford Circus
 
-*Since 1896*
+```venue-card
+What it's known for: Britain's first Lumière films, 1896
+Film formats: 16mm, 35mm, Super 8 and 4K
+Seats: 185
+Don't miss: The restored 1936 organ
+Where: Oxford Circus
+Booking: ticket
+```
 
-Where the **Lumière brothers' Cinematographe had its first British showing in late February 1896**, and still a cinema. It reopened in 2015 after a **£6.1 million restoration** with 185 seats, a restored 1936 John Compton organ, and projection for **16mm, 35mm, Super 8 and 4K**.
+Where the **Lumière brothers' Cinematographe had its first British showing in late February 1896**, and still a cinema. It reopened in 2015 after a **£6.1 million restoration**, which included its John Compton organ.
 
 ### Electric Portobello, Notting Hill
 
 *191 Portobello Road, W11 2ED · opened 1911*
 
+```venue-card
+What it's known for: London's oldest purpose-built cinema, 1911
+Price: Armchair £15 to £25; beds £30–£40 for two
+Children: £10 at any time
+Seats: 98 armchairs, sofas and front-row beds
+Food and drink: Full bar and a food menu
+Where: 191 Portobello Road, W11 2ED
+Booking: ahead | Sells out days ahead
+```
+
 **London's oldest purpose-built cinema**, opened on **27 February 1911**. The Phoenix in East Finchley (1912) holds the "continuously operating" title because the Electric has closed and reopened since.
 
-The seating is the draw: **98 leather armchairs**, some with footstools, **two leather sofas across the back row** and **double beds in the front row**. There is a full bar and a food menu.
+The seating is the draw: the armchairs are leather, some with footstools, and there are **two leather sofas across the back row**.
 
 ![Rows of red leather armchairs with individual side-table lamps inside the Electric Portobello auditorium](../../assets/articles/best-cinemas-london/electric-portobello-armchairs.jpg)
 
 *The armchairs at Electric Portobello.*
 
-**Prices vary by session.** A non-member armchair is **£25** on Friday evening and all weekend, **£20** on weekday evenings and **£15 before 5pm Monday to Friday**. Front-row beds are £30–£40 and back-row sofas £40–£50, both sold for two people. **Children are £10 at any time.**
+**Prices vary by session.** A non-member armchair is **£25** on Friday evening and all weekend, **£20** on weekday evenings and **£15 before 5pm Monday to Friday**. Back-row sofas are £40–£50, sold for two people like the beds.
 
 ### Electric White City
 
+```venue-card
+What it's known for: The Electric inside BBC Television Centre
+Seats: Armchairs, sofas and double beds
+Food and drink: A kitchen, not a snack counter
+Where: 2 Television Centre, 101 Wood Lane, W12 7FR
+Booking: easy | Rarely sells out
+```
+
 *2 Television Centre, 101 Wood Lane, W12 7FR*
 
-The second Electric, inside **BBC Television Centre**.
+The second Electric has the same format as Portobello and is easier to get into.
 
-Same armchair-and-sofa format as Portobello, with a kitchen rather than a snack counter, and easier to get into: Portobello sells out days ahead, this one rarely does.
-
-**Book a specific seat.** Armchairs, sofas and double beds are priced differently.
+**Book a specific seat.** Each kind is priced differently.
 
 White City (Central line) and Wood Lane are each about five minutes away.
 
 ### BFI Southbank
 
-*South Bank*
+```venue-card
+What's on: Repertory seasons and archive film
+Price: £4 for anyone aged 16 to 25
+Free: The Mediatheque's archive film
+Where: South Bank
+Booking: ticket
+```
 
-The BFI's own cinema, with a repertory programme and a Mediatheque where you can watch archive material free. Each October it is one of the venues for the [BFI London Film Festival](/articles/london-film-festival/).
+The BFI's own cinema. Each October it is one of the venues for the [BFI London Film Festival](/articles/london-film-festival/).
 
 It is also **the only cinema in the UK licensed to publicly screen nitrate film**, the flammable stock used until the early 1950s.
 
@@ -104,13 +138,22 @@ It is also **the only cinema in the UK licensed to publicly screen nitrate film*
 
 *Waterloo · 70mm IMAX film*
 
-A glass drum on the roundabout north of Waterloo station, and **the largest cinema screen in the UK** by the BFI's own measure. It is one of only three cinemas in the country that can still project genuine **70mm IMAX film** rather than digital.
+```venue-card
+What it's known for: The UK's largest cinema screen
+Film formats: 70mm IMAX film, a handful of titles a year
+Best seats: Further back than feels right
+Way in: Pedestrian subways only
+Where: The roundabout north of Waterloo station
+Booking: ticket
+```
 
-Most screens marketed as IMAX are digital and much smaller. This one runs the real format when a film is released in it, a handful of titles a year.
+A glass drum, whose screen is the largest by the BFI's own measure. It is one of only three cinemas in the country that can still project genuine **70mm IMAX film** rather than digital.
 
-**Sit further back than feels right.** The screen is over twenty metres high and the front third of the auditorium is too close to take it in.
+Most screens marketed as IMAX are digital and much smaller. This one runs the real format when a film is released in it.
 
-**It sits on an island in the middle of the roundabout, and the only way in is through the pedestrian subways.** There is no direct link from Waterloo station: come out, find a subway entrance on the roundabout's edge, and go under. There is no road crossing.
+**Do not sit at the front.** The screen is over twenty metres high and the front third of the auditorium is too close to take it in.
+
+**It sits on an island in the middle of the roundabout.** There is no direct link from Waterloo station: come out, find a subway entrance on the roundabout's edge, and go under. There is no road crossing.
 
 ![The cylindrical glass exterior of the BFI IMAX cinema at Waterloo](../../assets/articles/best-cinemas-london/bfi-imax.jpg)
 
@@ -122,7 +165,13 @@ Most screens marketed as IMAX are digital and much smaller. This one runs the re
 
 ### Rio Cinema, Hackney
 
-*Kingsland High Street*
+```venue-card
+What's on: Classic Matinees and Pink Palace film club
+The building: Art Deco, Grade II-listed
+Screens: Two
+Where: Kingsland High Street
+Booking: ticket
+```
 
 Opened in 1915 as the Kingsland Empire and rebuilt in Art Deco style in 1937; the Grade II-listed auditorium still stands. It has been the Rio since 1976, and a second, smaller screen was added in the basement in 2017.
 
@@ -130,23 +179,37 @@ Run as a registered charity, with regular Classic Matinees for over-60s and a lo
 
 ### The Castle Cinema, Clapton
 
-*Crowdfunded back*
+```venue-card
+What it's known for: Crowdfunded back by Clapton
+Price: £6.75 on Mondays for members
+Membership: £40 a year
+Food and drink: All-day café, kitchen and bar
+Adverts: None before films
+Where: Clapton
+Booking: ticket
+```
 
 A **1913 cinema that became a bingo hall, a shoe factory and a snooker club** before Clapton crowdfunded it back into use.
 
-It now has a second screen, a kitchen and an all-day café, a locally sourced, largely vegan bar menu, and runs no adverts before its films.
+It now has a second screen, and the bar menu is locally sourced and largely vegan.
 
 ### The Garden Cinema, Covent Garden
 
-*Between Holborn and Covent Garden*
+```venue-card
+What's on: Curated seasons and world new releases
+Price: £8.50 for a weekday matinee before 5pm
+Membership: £25 a year
+Screens: Three, with 40, 60 and 70 seats
+Food and drink: Downstairs bar, open to anyone
+Where: Parker Street · 5 min from Holborn or Covent Garden
+Booking: ticket
+```
 
-Opened in 2022 on Parker Street, between Holborn and Covent Garden. **Three screens (40, 60 and 70 seats)** run curated seasons alongside new releases from around the world, with regular post-screening discussions with filmmakers.
+Opened in 2022, with regular post-screening discussions with filmmakers.
 
-Membership is **£25 a year**: £3 off standard tickets for you and a friend, one free ticket, and free fortnightly members' screenings.
+Membership gives £3 off standard tickets for you and a friend, one free ticket, and free fortnightly members' screenings.
 
-**The bar downstairs is open to anyone**, ticket or not.
-
-**Parker Street is hard to find**, tucked between Kingsway and Drury Lane. Holborn and Covent Garden stations are each about five minutes away.
+**Parker Street is hard to find**, tucked between Kingsway and Drury Lane.
 
 ![One of The Garden Cinema's two art deco bars, with a curved red bar front, a comic-book mural and red banquette seating](../../assets/articles/best-cinemas-london/garden-cinema-bar.jpg)
 
@@ -164,23 +227,37 @@ For the 70mm and 35mm prints, Q&As and all-nighters on in January 2027, see our 
 
 *40 seats · 35mm and 16mm · Sclater Street*
 
-Forty seats, reel-to-reel **35mm and 16mm**, and behind it a **lending library of 19,000 titles** covering early cinema, world cinema, experimental film and video art.
+```venue-card
+What's on: One-off repertory screenings
+Film formats: Reel-to-reel 35mm and 16mm
+Seats: 40
+Don't miss: The lending library of 19,000 titles
+Where: Sclater Street · 2 min from Shoreditch High Street
+Booking: ahead | Book when you see it listed
+```
 
-**The library is a lending library you can join and borrow from**, so it is the one entry here you can use without buying a ticket.
+Behind the screening room is a **lending library** covering early cinema, world cinema, experimental film and video art.
 
-**Forty seats means it sells out**, and the programme is repertory and one-off rather than runs, so a film you want may screen once. Book when you see it listed.
+**You can join and borrow from the library**, so it is the one entry here you can use without buying a ticket.
 
-**On Sclater Street**, two minutes from Shoreditch High Street and five from Brick Lane.
+**Forty seats means it sells out**, and the programme is repertory and one-off rather than runs, so a film you want may screen once.
+
+Brick Lane is five minutes away.
 
 ### Genesis Cinema, Mile End
 
 *5 screens · £4.99 Monday to Wednesday*
 
-**Tickets are £4.99 Monday to Wednesday**, £7.75 on Thursday and £12 Friday to Sunday. There are five screens, a bar and a dedicated 35mm strand.
+```venue-card
+Price: £4.99 Mon to Wed, £7.75 Thu, £12 Fri to Sun
+Film formats: A dedicated 35mm strand
+Screens: Five
+Food and drink: Bar and cafe, open without a ticket
+Where: 5 min from Mile End station
+Booking: ticket
+```
 
-**The bar and cafe are open without a ticket.**
-
-**Mile End station** (Central, District, Hammersmith & City) is five minutes away.
+Mile End station is on the Central, District and Hammersmith & City lines.
 
 ![The foyer of the Genesis Cinema, with the box office counter, a staircase to the bar and strings of coloured lights overhead](../../assets/articles/best-cinemas-london/genesis-cinema-foyer.jpg)
 
@@ -190,9 +267,18 @@ Forty seats, reel-to-reel **35mm and 16mm**, and behind it a **lending library o
 
 *3 screens · 35mm · £7 Mondays*
 
-Three screens, seating 288, 156 and 156, inside the Grade II-listed Barbican Centre. Listings tag the **35mm prints**, so you can filter for film rather than digital before booking.
+```venue-card
+Price: £7 on Mondays for the latest films
+Film formats: 35mm prints, tagged in the listings
+Screens: Three, seating 288, 156 and 156
+Way in: Cinema 1 in the Centre, 2 and 3 on Beech Street
+Where: The Barbican Centre, City of London
+Booking: ticket
+```
 
-**Mondays are £7** for the latest films, and there are pay-what-you-can screenings alongside a members' series.
+The Barbican Centre is Grade II-listed. Because the listings tag the prints, you can filter for film rather than digital before booking.
+
+There are pay-what-you-can screenings alongside a members' series.
 
 > ⚠️ **The three screens are in two different buildings.** Cinema 1 is inside the Centre; Cinemas 2 and 3 are on Beech Street, a few minutes away through the estate. Check which is on your ticket, because finding the second pair from the first is not quick.
 
@@ -202,21 +288,35 @@ Three screens, seating 288, 156 and 156, inside the Grade II-listed Barbican Cen
 
 *Opened 1912 · a registered charity*
 
+```venue-card
+What it's known for: Running without a break since 1912
+The building: Edwardian barrel-vaulted ceiling, Art Deco panels
+Run by: A registered charity
+Where: East Finchley
+Booking: ticket
+```
+
 **London's oldest continuously operating cinema**, opened as the East Finchley Picturedrome on **11 May 1912** and running ever since — an Edwardian barrel-vaulted ceiling, fourteen Art Deco panels, and a large neon side sign.
 
 It is often called *Britain's* oldest, and it is not: **the Duke of York's in Brighton opened in September 1910**. Electric Portobello opened in 1911, earlier, but has closed and reopened since; the Phoenix never has.
 
-Saved from demolition in 1983 and now run as a registered charity.
+It was saved from demolition in 1983.
 
 ### The Lexi, Kensal Rise
 
 *2 screens · a social enterprise*
 
-Seventy-five seats, opened in 2008, and run largely by volunteers under a **legal covenant to donate 100% of distributable profits** to the Sustainability Institute in South Africa.
+```venue-card
+What's on: New releases and one-off events
+Screens: Two, with seventy-five seats
+Run by: Volunteers, for charity
+Where: 5 min from Kensal Rise Overground
+Booking: ahead | Popular screenings sell out
+```
 
-**Seventy-five seats** means popular screenings sell out; the programme mixes new releases with one-off events.
+Opened in 2008 and run largely by volunteers under a **legal covenant to donate 100% of distributable profits** to the Sustainability Institute in South Africa.
 
-**Kensal Rise is the station**, on the Overground, about five minutes' walk — it is not on the Tube, and from central London it is a change at Willesden Junction or a bus.
+**Kensal Rise is not on the Tube**, and from central London it is a change at Willesden Junction or a bus.
 
 <div data-stay-strip></div>
 
@@ -224,11 +324,17 @@ Seventy-five seats, opened in 2008, and run largely by volunteers under a **lega
 
 *2 screens · inside the Institut français*
 
-French and world cinema, subtitled in English, inside the Institut français on Queensberry Place, and often the only place a given title screens. You do not need to speak French.
+```venue-card
+What's on: French and world films, subtitled in English
+Screens: Two
+Also here: A cafe and a French bookshop, open to anyone
+Where: Queensberry Place · 2 min from South Kensington
+Booking: ticket
+```
 
-**The building has a cafe and a French bookshop** open to anyone.
+The cinema is inside the Institut français, and is often the only place a given title screens. You do not need to speak French.
 
-**Two minutes from South Kensington station**, and about the same from the V&A and the Natural History Museum.
+The V&A and the Natural History Museum are about two minutes away as well.
 
 > ⚠️ **Renovation.** The first phase closed the cinema from 13 July to 28 August 2026 for new seats. A second phase adds more than 20 seats and new projection equipment, so check the programme before you travel.
 
@@ -236,23 +342,39 @@ French and world cinema, subtitled in English, inside the Institut français on 
 
 *3 screens · the former recording studio*
 
-The former Olympic recording studio, where the Rolling Stones, Led Zeppelin and Hendrix recorded, now a cinema with a 17-seat members' screening room.
+```venue-card
+What it's known for: The Stones and Led Zeppelin recorded here
+Price: £15 for a weekday matinee, up to £18.95
+Screens: Three
+Food and drink: A dining room and a bar
+Where: Barnes · train from Waterloo to Barnes Bridge
+Booking: ticket
+```
 
-**£15 for a weekday matinee, rising to £18.95.** There is a dining room, a bar and armchair seating.
+The former Olympic recording studio, where the Rolling Stones, Led Zeppelin and Hendrix recorded, now a cinema with armchair seating and a 17-seat members' screening room.
 
-**Barnes is not on the Tube**: take the mainline from Waterloo to Barnes Bridge, then walk.
+**Barnes is not on the Tube**, and it is a walk from the station.
 
 ### The Ritzy, Brixton
 
 *5 screens · opened 1911*
 
-Opened on **11 March 1911** as the Electric Pavilion, and now five screens on Brixton Oval.
+```venue-card
+What it's known for: Showing films since 1911
+Price: From £7.99 on Mondays; children £4.99 every day
+Screens: Five
+Food and drink: Cafe and bar, open late without a ticket
+Where: Brixton Oval · 2 min from Brixton station
+Booking: ticket
+```
 
-**Happy Mondays** has tickets from £7.99 all day on Mondays, and **all child tickets are £4.99** every day.
+Opened on **11 March 1911** as the Electric Pavilion.
 
-**The cafe and bar are open without a ticket** and run late, with live music some nights.
+The Monday price, called **Happy Mondays**, runs all day.
 
-**Brixton station** (Victoria line) is two minutes away, with the market arcades opposite.
+The bar has live music some nights.
+
+The market arcades are opposite Brixton station.
 
 ---
 
@@ -262,9 +384,15 @@ Opened on **11 March 1911** as the Electric Pavilion, and now five screens on Br
 
 ### Peckhamplex, Peckham
 
-*£6.99 a seat*
+```venue-card
+What's on: Current releases
+Price: £6.99 any day, plus a 60p booking fee
+3D films: £1 more
+Where: 5 min from Peckham Rye station
+Booking: ticket
+```
 
-An independent showing **current releases for £6.99**, plus a 60p booking fee per ticket (£7.59 in total). 3D costs £1 more.
+An independent cinema. With the booking fee a ticket is £7.59 in total.
 
 **The price is flat**: a Saturday night costs the same as a Tuesday.
 
@@ -274,29 +402,39 @@ It is a multiplex showing the same releases as everyone else, so this is where y
 
 *Peckhamplex, Rye Lane.*
 
-**Peckham Rye station is five minutes away**, and Rye Lane and Old Spike are both within ten.
+Rye Lane and Old Spike are both within ten minutes.
 
 ### Everyman Screen on the Canal, King's Cross
 
 *Free · summer*
 
-Films projected beside the canal in summer and watched from the **canal steps below Granary Square**, free. No ticket, no booking, no minimum spend.
+```venue-card
+What's on: Outdoor films beside the canal
+Price: Free, with no minimum spend
+Season: Summer only; late June to mid-August in 2026
+Seats: The canal steps, which close at 10pm
+Where: Below Granary Square · 5 min from King's Cross St Pancras
+Booking: nobookings | First come, first served
+```
 
-**Seating is the steps themselves**, first come, first served, and they close at 10pm.
-
-**It runs in summer only**, from late June to mid-August in 2026, with Wimbledon on the screen by day during the championships.
-
-**King's Cross St Pancras is five minutes away.**
+Wimbledon was on the screen by day during the 2026 championships.
 
 ### Rooftop Cinema Club, Peckham
 
 *Ticketed · seasonal*
 
-A working open-air cinema on top of the **Bussey Building**, 133 Rye Lane, a couple of minutes from Peckham Rye station. The main season is **May to September**, with screenings into early November. New releases and cult favourites from deckchairs, with headphones rather than a PA system.
+```venue-card
+What's on: New releases and cult favourites
+Season: May to September, some screenings to early November
+Seats: Deckchairs, with headphones
+Bring: Warm layers; ponchos handed out in drizzle
+Where: Bussey Building, 133 Rye Lane · by Peckham Rye station
+Booking: ahead | A waitlist opens once a screening sells out
+```
 
-Popular slots sell out and **a waitlist opens once a screening does**.
+A working open-air cinema on the roof, a couple of minutes from the station, with no PA system.
 
-**Dress for it.** It is a roof in the open air, not a heated room, and a warm evening turns cold by the credits. Ponchos are handed out if it drizzles.
+**Dress for it.** It is a roof in the open air, not a heated room, and a warm evening turns cold by the credits.
 
 Our [outdoor cinema guide](/articles/outdoor-cinema-london/) covers Rooftop Cinema Club's second roof in Stratford, the Barbican's August screenings, the other free summer screens and the two rooftop Christmas film nights running in winter 2026–27.
 
