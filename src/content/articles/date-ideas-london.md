@@ -55,23 +55,49 @@ A first date wants a seat, a short commitment and an easy way to stay for anothe
 
 *20 Sherwood Street, W1F 7ED · two minutes from Piccadilly Circus · cocktails £15.75 to £17.50*
 
-A cocktail bar below street level in Brasserie Zédel, hung with Paul Colin's 1927 lithographs of Josephine Baker. The winter 2026 menu follows an ocean liner from Prohibition-era New York to Paris. Time Out's list of bars for a date (March 2026) and the Infatuation's first-date bars both include it. **A few tables can be [booked](https://www.sevenrooms.com/explore/baramericainlondon/reservations/create/search/), and the bar always keeps room for walk-ins.** Dinner is in the same building, which is how the [first-date itinerary](#a-first-date-evening-in-soho-about-100-for-two) below begins.
+```venue-card
+What to order: A cocktail from the ocean liner menu
+Price: Cocktails £15.75 to £17.50
+Good for: A drink before dinner in the same building
+Where: 20 Sherwood Street, W1F 7ED · 2 min from Piccadilly Circus
+Booking: easy | A few tables; the bar keeps room for walk-ins
+Button: Book a table | https://www.sevenrooms.com/explore/baramericainlondon/reservations/create/search/
+```
+
+A cocktail bar below street level in Brasserie Zédel, hung with Paul Colin's 1927 lithographs of Josephine Baker. The winter 2026 menu follows an ocean liner from Prohibition-era New York to Paris. Time Out's list of bars for a date (March 2026) and the Infatuation's first-date bars both include it. Dinner is in the same building, which is how the [first-date itinerary](#a-first-date-evening-in-soho-about-100-for-two) below begins.
 
 ### Gordon's Wine Bar, Embankment
 
 *47 Villiers Street, WC2N 6NE · between Charing Cross and Embankment · no reservations*
 
+```venue-card
+What to order: Sherry or port from the barrel, with cheese
+Best time: Before six, when the cellar fills
+Seating: Candlelit cellar, and a heated terrace
+Where: 47 Villiers Street, WC2N 6NE · Charing Cross or Embankment
+Booking: nobookings
+```
+
 ![The vaulted candlelit cellar at Gordon's Wine Bar, blackened rough stone ceiling low overhead, candles stuck in bottles on wooden tables with people drinking](../../assets/articles/best-wine-bars-london/gordons-wine-bar.jpg)
 
 *The cellar at Gordon's.*
 
-A vaulted cellar lit by candles in bottles, open since 1890, with sherry and port poured from the barrel and a cheese list of more than fifteen. **It takes no reservations**: turn up early and speak to the staff, because the cellar fills from about six. The terrace on Watergate Walk runs all year under heated awnings. Our [wine bars guide](/articles/best-wine-bars-london/) has the rest.
+A vaulted cellar lit by candles in bottles, open since 1890, with sherry and port poured from the barrel and a cheese list of more than fifteen. Speak to the staff when you arrive. The terrace on Watergate Walk runs all year under heated awnings. Our [wine bars guide](/articles/best-wine-bars-london/) has the rest.
 
 ### National Gallery Friday Lates, Trafalgar Square
 
 *Trafalgar Square, WC2N 5DN · Fridays until 9pm · free*
 
-**Every Friday the gallery stays open until 9pm**, with short talks in the rooms, life drawing and drinks at Bar Giorgio in the Sainsbury Wing. Entry is free; a free [timed ticket](https://www.nationalgallery.org.uk/visiting/plan-your-visit) gets you in faster. Our [National Gallery guide](/articles/national-gallery-guide/) has the rooms to head for, and the [things to do alone guide](/articles/things-to-do-alone-london/) has the other museum lates.
+```venue-card
+Don't miss: Renoir and Love, pay what you wish on Fridays
+Price: Free
+Opening times: Fridays until 9pm
+Where: Trafalgar Square, WC2N 5DN
+Booking: free | A timed ticket gets you in faster
+Button: Book a free ticket | https://www.nationalgallery.org.uk/visiting/plan-your-visit
+```
+
+**The late opening** has short talks in the rooms, life drawing and drinks at Bar Giorgio in the Sainsbury Wing. Our [National Gallery guide](/articles/national-gallery-guide/) has the rooms to head for, and the [things to do alone guide](/articles/things-to-do-alone-london/) has the other museum lates.
 
 The ticketed exhibition **[Renoir and Love](https://www.nationalgallery.org.uk/exhibitions/renoir-and-love)**, about couples, friends and families in Renoir's paintings, is **pay what you wish, from £1, every Friday evening to 15 January 2027**; at other times it is £20 to £25. {until=2027-01-15}
 
@@ -79,25 +105,56 @@ The ticketed exhibition **[Renoir and Love](https://www.nationalgallery.org.uk/e
 
 *15 John Prince's Street, W1G 0AB · crazy golf · £16 a head after 5pm*
 
-Nine holes of indoor crazy golf with street food and a cocktail bar, which gives a nervous date something to do. A round takes 30 to 40 minutes at peak. **Over-18s only from 6pm**, and **tickets are released two months ahead**, with evening slots selling out. Our [competitive socialising guide](/articles/competitive-socialising-london/) covers the darts and shuffleboard, and our [escape rooms in London guide](/articles/escape-rooms-london/) covers the games for two, since several operators charge a pair more each; note that Flight Club takes no booking of fewer than six after 4pm on a Friday.
+```venue-card
+What to do: Nine holes of crazy golf
+Price: £16 a head after 5pm
+Takes: 30 to 40 minutes at peak
+Good to know: Over-18s only from 6pm
+Where: 15 John Prince's Street, W1G 0AB · Oxford Circus
+Booking: ahead | Released two months ahead; evenings sell out
+```
+
+Indoor crazy golf with street food and a cocktail bar, which gives a nervous date something to do. Our [competitive socialising guide](/articles/competitive-socialising-london/) covers the darts and shuffleboard, and our [escape rooms in London guide](/articles/escape-rooms-london/) covers the games for two, since several operators charge a pair more each; note that Flight Club takes no booking of fewer than six after 4pm on a Friday.
 
 ### A walk with a pub at the end: Hampstead Heath
 
 *Hampstead · free · The Flask, 14 Flask Walk*
 
-Walk from Hampstead village across the Heath to **Parliament Hill**, whose view of St Paul's and the City is protected by law, then back to **The Flask**, a Young's pub in a Grade II listed building, open 11am to 11pm Monday to Saturday and noon to 10.30pm on Sunday. The full ten-stop route, with what is open on which day, is our [Hampstead Heath to Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/). In winter, aim to be past Parliament Hill before dusk.
+```venue-card
+Don't miss: The view from Parliament Hill
+Price: Free
+Opening times: The pub 11am to 11pm Mon–Sat, noon to 10.30pm Sun
+Best time: Before dusk in winter
+Where: Hampstead · The Flask, 14 Flask Walk
+```
+
+Walk from Hampstead village across the Heath to **Parliament Hill**, whose view of St Paul's and the City is protected by law, then back to **The Flask**, a Young's pub in a Grade II listed building. The full ten-stop route, with what is open on which day, is our [Hampstead Heath to Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/). In winter, aim to be past Parliament Hill before dusk.
 
 ### Borough Market, Southwark
 
 *Next to London Bridge station · closed on Mondays*
 
-First on Time Out's 2026 list of date spots: grazing from stall to stall keeps a first date moving, and you pay as you go. Our [markets guide](/articles/best-london-markets/) has every market's trading days.
+```venue-card
+Good for: Grazing from stall to stall
+Price: Pay as you go
+Closed: Monday
+Where: Next to London Bridge station
+```
+
+First on Time Out's 2026 list of date spots: moving between stalls keeps a first date moving. Our [markets guide](/articles/best-london-markets/) has every market's trading days.
 
 ### Columbia Road Flower Market, Bethnal Green
 
 *Columbia Road, E2 · Sundays from 8am to about 3pm*
 
-A flower market on Sunday mornings and an ordinary street the rest of the week, with more than 60 shops, cafés and galleries along it. Go early: it trades on Sundays only.
+```venue-card
+Don't miss: More than 60 shops, cafés and galleries
+Opening times: Sundays, 8am to about 3pm
+Best time: Early
+Where: Columbia Road, E2
+```
+
+A flower market on Sunday mornings and an ordinary street the rest of the week, with shops, cafés and galleries along it.
 
 ## Romantic restaurants
 
@@ -107,37 +164,86 @@ These are the restaurants named on at least two of three lists: [Time Out's most
 
 *£££ · upstairs at the Three Compasses, 66 Cowcross Street, EC1M 6BP · Tuesday to Saturday*
 
-French bistro cooking from Henry Harris on the top floor of a 300-year-old pub, with candles on every table. **Time Out puts it first** on its 2026 list and suggests asking for the semi-private balcony, strung with fairy lights over Turnmill Street; the Infatuation and SquareMeal list it too. The chalkboard menu leans on dishes like tête de veau and snails; SquareMeal's advice for a less adventurous date is steak, red wine and a cheese course. Open Tuesday to Saturday, noon to 3pm and 6pm to 10pm. [Book through the restaurant's site](https://www.bouchonracine.com/) or on 020 7253 3368.
+```venue-card
+What to order: Steak and a cheese course, or tête de veau
+Price: £££
+Opening times: Tue–Sat, noon to 3pm and 6pm to 10pm
+Seating: Ask for the semi-private balcony
+Where: 66 Cowcross Street, EC1M 6BP · Farringdon
+Button: Book a table | https://www.bouchonracine.com/
+```
+
+French bistro cooking from Henry Harris on the top floor of a 300-year-old pub, with candles on every table. **Time Out puts it first** on its 2026 list and suggests asking for the semi-private balcony, strung with fairy lights over Turnmill Street; the Infatuation and SquareMeal list it too. The chalkboard menu leans on dishes like tête de veau and snails; SquareMeal's advice for a less adventurous date is steak, red wine and a cheese course. It is upstairs at the Three Compasses, and you can also book on 020 7253 3368.
 
 ### Andrew Edmunds, Soho
 
 *£££ · 46 Lexington Street, W1F 0LP · six minutes from Piccadilly Circus*
 
-A candlelit dining room in an 18th-century Georgian townhouse, open since 1985, with candles pressed into wine bottles, church-pew seating and closely set tables. The menu is handwritten daily and the wine list is priced close to retail. Named by Time Out and the Infatuation, which suggests the lamb with borlotti beans when it is on. Lunch is Monday to Friday, dinner Monday to Saturday from 5.30pm to 10.30pm, and there is a pre-theatre menu. [Book online](https://www.andrewedmunds.com/book-online).
+```venue-card
+What to order: Lamb with borlotti beans, when it is on
+Price: £££
+Opening times: Lunch Mon–Fri, dinner Mon–Sat 5.30pm to 10.30pm
+Where: 46 Lexington Street, W1F 0LP · 6 min from Piccadilly Circus
+Button: Book a table | https://www.andrewedmunds.com/book-online
+```
+
+A candlelit dining room in an 18th-century Georgian townhouse, open since 1985, with candles pressed into wine bottles, church-pew seating and closely set tables. The menu is handwritten daily and the wine list is priced close to retail. Named by Time Out and the Infatuation, which suggests the lamb with borlotti beans when it is on. There is a pre-theatre menu.
 
 ### Noble Rot, Bloomsbury
 
 *£££ · 51 Lamb's Conduit Street, WC1N 3NB*
 
-A wine bar and restaurant with wooden interiors and a chalkboard menu, and a wine list the Infatuation calls London's best. All three lists name it. SquareMeal recommends it for a first date because you can have a glass and small plates in the bar without committing to dinner; the Infatuation's advice is to ask for a window seat in the wine bar, and it mentions the comté tart. [Reserve on Noble Rot's site](https://noblerot.co.uk/restaurant/lambs-conduit).
+```venue-card
+What to order: Small plates in the bar, or the comté tart
+Price: £££
+Seating: Ask for a window seat in the wine bar
+Where: 51 Lamb's Conduit Street, WC1N 3NB
+Button: Book a table | https://noblerot.co.uk/restaurant/lambs-conduit
+```
+
+A wine bar and restaurant with wooden interiors and a chalkboard menu, and a wine list the Infatuation calls London's best. All three lists name it. SquareMeal recommends it for a first date because you can have a glass and small plates in the bar without committing to dinner. The window seat and the tart are the Infatuation's picks.
 
 ### Casse-Croûte, Bermondsey
 
 *££ · 109 Bermondsey Street, SE1 3XB · bookings by phone*
 
-A small French bistro with red-and-white checked tablecloths and a blackboard menu that changes every day. Time Out lists it, and the Infatuation names it on both its romantic and date-night lists; its pudding is the mille-feuille. **There is no online booking**: walk in, or ring **020 7407 2140**. Lunch is from noon every day, dinner from 6pm Monday to Saturday, so it is closed on Sunday evenings.
+```venue-card
+What to order: The mille-feuille
+Price: ££
+Opening times: Lunch from noon daily, dinner from 6pm Mon–Sat
+Where: 109 Bermondsey Street, SE1 3XB
+Booking: easy | Walk in, or ring 020 7407 2140
+```
+
+A small French bistro with red-and-white checked tablecloths and a blackboard menu that changes every day. Time Out lists it, and the Infatuation names it on both its romantic and date-night lists. **There is no online booking**, and it is closed on Sunday evenings.
 
 ### Sessions Arts Club, Clerkenwell
 
 *£££ · Old Sessions House, 22 Clerkenwell Green, EC1R 0NA · over-18s only*
 
-A restaurant in the old judges' dining room of a Grade II* listed courthouse, with distressed walls, high ceilings and candles everywhere, plus terraces with fireplaces and a rooftop bar. Time Out and SquareMeal both list it. **Over-18s only**, because of the listed building. Dinner is Monday to Saturday, 5.30pm to 10pm, with lunch Tuesday to Saturday and on Sunday. [Book a table](https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing).
+```venue-card
+Price: £££
+Opening times: Dinner Mon–Sat 5.30pm to 10pm, lunch Tue–Sun
+Good to know: Over-18s only
+Where: Old Sessions House, 22 Clerkenwell Green, EC1R 0NA
+Button: Book a table | https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing
+```
+
+A restaurant in the old judges' dining room of a Grade II* listed courthouse, with distressed walls, high ceilings and candles everywhere, plus terraces with fireplaces and a rooftop bar. Time Out and SquareMeal both list it. The age limit is because of the listed building.
 
 ### Clos Maggiore, Covent Garden
 
 *£££ · 33 King Street, WC2E 8JD · two minutes from Covent Garden*
 
-Provençal and Tuscan cooking in a conservatory with blossom across the ceiling, fairy lights and an open fire; in summer it opens to the air. The restaurant has several rooms, so **ask for the conservatory by name when you book**. On the November 2026 menu, mains run from £32 to £55 and the five-course tasting menu is £89. [Book through Clos Maggiore](https://www.closmaggiore.com/reservations).
+```venue-card
+What to order: The five-course tasting menu, £89
+Price: Mains £32 to £55
+Seating: Ask for the conservatory by name
+Where: 33 King Street, WC2E 8JD · 2 min from Covent Garden
+Button: Book a table | https://www.closmaggiore.com/reservations
+```
+
+Provençal and Tuscan cooking in a conservatory with blossom across the ceiling, fairy lights and an open fire; in summer it opens to the air. The restaurant has several rooms, so say which one you want when you book. The prices are from the November 2026 menu.
 
 **From 1 to 30 December 2026** an early-evening menu, 4.30pm to 5.45pm, is £37.50 for two courses or £44.50 for three, each with a glass of fizz. {until=2026-12-30}
 
@@ -145,7 +251,14 @@ Provençal and Tuscan cooking in a conservatory with blossom across the ceiling,
 
 *££££ · 2 Bellevue Road, SW17 7EG · on Wandsworth Common*
 
-White tablecloths and French cooking by the Common, on both of the Infatuation's lists: romantic restaurants and date-night restaurants. The standard three-course lunch is £68.50 before service. **On Sunday evenings corkage is free**, for one bottle per person and up to four a table: tell the reservations team when you book. [Book a table](https://www.chezbruce.co.uk/booking/).
+```venue-card
+Price: Three-course lunch £68.50 before service
+Good for: Free corkage on Sunday evenings
+Where: 2 Bellevue Road, SW17 7EG · Wandsworth Common
+Button: Book a table | https://www.chezbruce.co.uk/booking/
+```
+
+White tablecloths and French cooking by the Common, on both of the Infatuation's lists: romantic restaurants and date-night restaurants. **On Sunday evenings corkage is free**, for one bottle per person and up to four a table: tell the reservations team when you book.
 
 For a view with dinner, our [rooftop and riverside restaurants guide](/articles/best-rooftop-restaurants-london/) has Duck & Waffle on the 40th floor of 110 Bishopsgate, open 24 hours, and Aqua Shard on level 31 of the Shard. The [French restaurants guide](/articles/best-french-restaurants-london/) has more bistros in the same vein as Bouchon Racine and Casse-Croûte.
 
@@ -155,51 +268,112 @@ For a view with dinner, our [rooftop and riverside restaurants guide](/articles/
 
 *Free with a ticket · level 35, 20 Fenchurch Street, EC3M 8AF · weekends until 9pm*
 
+```venue-card
+Don't miss: Sunset from the planted terraces
+Price: Free
+Opening times: Weekdays 10am to 6pm, weekends 11am to 9pm
+Where: Level 35, 20 Fenchurch Street, EC3M 8AF
+Booking: ticket | Released every Monday, three weeks ahead
+```
+
 ![Low winter sun shining through the curved glass wall of the Sky Garden, with visitors in silhouette at the tables](../../assets/articles/sky-garden-guide/sky-garden-golden-hour.jpg)
 
 *Late afternoon at Sky Garden. Photo: [Andrei Nicolae](https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_Sky_Garden,_Golden_hour_2025-01-03.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-Planted terraces under a glass roof on top of the Walkie-Talkie, with the Shard across the river. **Free tickets come out every Monday morning, three weeks ahead**, for one-hour slots. It is open 10am to 6pm on weekdays and 11am to 9pm at weekends, so from mid-March to late October a free sunset means a weekend ticket; the open-air terrace closes at 6pm every day. A table at Darwin Brasserie gets you in when the free tickets have gone. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules.
+Planted terraces under a glass roof on top of the Walkie-Talkie, with the Shard across the river. Tickets come out in the morning, for one-hour slots. From mid-March to late October a free sunset means a weekend ticket; the open-air terrace closes at 6pm every day. A table at Darwin Brasserie gets you in when the free tickets have gone. Our [Sky Garden guide](/articles/sky-garden-guide/) has the booking rules.
 
 ### Horizon 22, City of London
 
 *Free with a booked ticket · level 58, 22 Bishopsgate*
 
-Higher than Sky Garden, and free. Our [best views guide](/articles/best-views-london/) has the opening hours and the rest of the viewpoints, ticketed and free.
+```venue-card
+Price: Free
+Where: Level 58, 22 Bishopsgate
+Booking: ticket
+```
+
+Higher than Sky Garden. Our [best views guide](/articles/best-views-london/) has the opening hours and the rest of the viewpoints, ticketed and free.
 
 ### The Garden at 120, City of London
 
 *Free · no booking · 120 Fenchurch Street*
 
-An open-air roof garden fifteen storeys up that needs no ticket at all, so it suits a date arranged on the day. It closes in high wind and ice.
+```venue-card
+Price: Free
+Good for: A date arranged on the day
+Closed: In high wind and ice
+Where: 120 Fenchurch Street
+Booking: walk-in
+```
+
+An open-air roof garden fifteen storeys up that needs no ticket at all.
 
 ### Sabine, St Paul's
 
 *Seventh floor, Leonardo Royal, Carter Lane · 21 and over after 4pm*
 
-A rooftop bar facing the dome of St Paul's under retractable heated roofs, so it stays open in winter. **Bookings from 4pm carry a £50-a-head minimum spend** for two hours, which walk-ins avoid. Closed on Sundays until 1 March 2027.
+```venue-card
+Price: £50 a head minimum on bookings from 4pm
+Closed: Sunday, until 1 March 2027
+Good to know: 21 and over after 4pm
+Where: Seventh floor, Leonardo Royal, Carter Lane
+Booking: easy | Walk-ins avoid the minimum spend
+```
+
+A rooftop bar facing the dome of St Paul's under retractable heated roofs, so it stays open in winter. The minimum spend buys two hours.
 
 ### Radio Rooftop, Strand
 
 *Tenth floor, ME London · 21 and over from 5pm*
 
-The roof of the ME London hotel on the corner of the Strand and Aldwych, with heated outdoor patios, open every day. **Sportswear is turned away.** The [rooftop bars guide](/articles/best-rooftop-bars-london/) has which roofs are shut until spring 2027.
+```venue-card
+Opening times: Every day
+Dress code: No sportswear
+Good to know: 21 and over from 5pm
+Where: Tenth floor, ME London, Strand
+```
+
+The roof of the ME London hotel on the corner of the Strand and Aldwych, with heated outdoor patios. The [rooftop bars guide](/articles/best-rooftop-bars-london/) has which roofs are shut until spring 2027.
 
 ### The London Eye at dusk
 
 *South Bank · from £29 online · book a slot 30 minutes before sunset*
 
-A slot half an hour before sunset boards in daylight, reaches the top at dusk and comes down as Parliament lights up. Standard tickets are **from £29 online** and £39 at the gate. The **[Champagne Experience](https://ticketing.londoneye.com/en/tickets/london-eye-champagne-experience)** adds a glass of Moët in the Eye Lounge before boarding, a second on the flight and Fast Track boarding, for **£49 a person** on November 2026 dates. Our [London Eye guide](/articles/london-eye-guide/) has the queue times and the rescheduling rules.
+```venue-card
+Price: From £29 online, £39 at the gate
+Best time: Board 30 minutes before sunset
+Good for: Champagne on board, £49 a person
+Where: South Bank
+Button: Book the Champagne Experience | https://ticketing.londoneye.com/en/tickets/london-eye-champagne-experience
+```
+
+A slot half an hour before sunset boards in daylight, reaches the top at dusk and comes down as Parliament lights up. The **Champagne Experience** adds a glass of Moët in the Eye Lounge before boarding, a second on the flight and Fast Track boarding. The £49 is for November 2026 dates. Our [London Eye guide](/articles/london-eye-guide/) has the queue times and the rescheduling rules.
 
 ### A dinner cruise on the Thames
 
 *Westminster Pier · 7.45pm · three hours · smart casual*
 
-**City Cruises' [dinner sailing](https://www.cityexperiences.com/london/city-cruises/london-dinner-cruise-river-thames/)** serves three British courses with a live singer and dancing, at **£99 to £137** a head on autumn 2026 dates. **Window tables seat two and sell out first.** GetYourGuide sells the same kind of evening as a <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=date-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with live performance and dancing</a>. For the river without dinner, the Uber Boat from Westminster to Greenwich is £12.40 by contactless; our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the dinner sailings and our [Thames river cruises guide](/articles/thames-river-cruises-london/) the rest.
+```venue-card
+What to order: Three courses, with a live singer
+Price: £99 to £137 a head
+Takes: Three hours, from 7.45pm
+Dress code: Smart casual
+Seating: Window tables for two sell out first
+Where: Westminster Pier
+Button: Visit the website | https://www.cityexperiences.com/london/city-cruises/london-dinner-cruise-river-thames/
+```
+
+**City Cruises' dinner sailing** serves British food, and there is dancing. The prices are for autumn 2026 dates. GetYourGuide sells the same kind of evening as a <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=date-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with live performance and dancing</a>. For the river without dinner, the Uber Boat from Westminster to Greenwich is £12.40 by contactless; our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the dinner sailings and our [Thames river cruises guide](/articles/thames-river-cruises-london/) the rest.
 
 ### The South Bank at night
 
 *Free · Westminster Bridge to Tower Bridge*
+
+```venue-card
+Don't miss: Both views from the middle of Waterloo Bridge
+Price: Free
+Where: Westminster Bridge to Tower Bridge
+```
 
 The riverside path from the London Eye to Tower Bridge is flat, lit and lined with bars, and the middle of **Waterloo Bridge** gives you Westminster upstream and St Paul's downstream from one spot. Our [South Bank walk](/articles/south-bank-walk/) numbers the stops.
 
@@ -209,41 +383,81 @@ The riverside path from the London Eye to Tower Bridge is flat, lit and lined wi
 
 *TKTS online or at the Leicester Square booth · midweek over Saturday*
 
-A play or musical gives a date a fixed start and something to talk about over dinner afterwards. Book through **TKTS**, go midweek rather than on a Saturday, and think about where the two of you sit: our [London theatre guide](/articles/london-theatre-guide/) covers all three. London Theatre Geek's [date night shows](https://londontheatregeek.co.uk/features/date-night-shows-in-london) sorts the running shows into funny, romantic, short enough for dinner after and small theatres, with where to sit as a pair and the best current deal for two.
+```venue-card
+Best time: Midweek, not Saturday
+Where: TKTS online, or the Leicester Square booth
+```
+
+A play or musical gives a date a fixed start and something to talk about over dinner afterwards. Think about where the two of you sit as well as when you go: our [London theatre guide](/articles/london-theatre-guide/) covers that, and TKTS. London Theatre Geek's [date night shows](https://londontheatregeek.co.uk/features/date-night-shows-in-london) sorts the running shows into funny, romantic, short enough for dinner after and small theatres, with where to sit as a pair and the best current deal for two.
 
 ### Ronnie Scott's, Soho
 
 *47 Frith Street, W1D 4HT · main shows £40 to £65 · Late Late Show £12*
 
+```venue-card
+Price: £40 to £65, Late Late Show £12
+When: Two shows every evening; the late one 11.15pm Wed–Sat
+Seating: At tables, with food and drink
+Where: 47 Frith Street, W1D 4HT
+Button: Find a show | https://www.ronniescotts.co.uk/find-a-show
+```
+
 ![The black frontage of Ronnie Scott's on Frith Street with its neon saxophone sign](../../assets/articles/best-live-music-venues-london/ronnie-scotts.jpg)
 
 *Ronnie Scott's on Frith Street.*
 
-Jazz club on Frith Street since 1965, seated at tables with food and drink served through the set. Two main shows run every evening, usually **£40 to £65**. The **Late Late Show** starts at **11.15pm Wednesday to Saturday for £12**, in the same room. Upstairs at Ronnie's, a 140-seat room above the club, is about £20 to £30. [Find a show](https://www.ronniescotts.co.uk/find-a-show), and see our [live music guide](/articles/best-live-music-venues-london/) for the Jazz Cafe and the 606 Club.
+Jazz club on Frith Street since 1965, seated at tables with food and drink served through the set. The **Late Late Show** is in the same room. Upstairs at Ronnie's, a 140-seat room above the club, is about £20 to £30. See our [live music guide](/articles/best-live-music-venues-london/) for the Jazz Cafe and the 606 Club.
 
 ### Ain't Nothin' But, Soho
 
 *20 Kingly Street, W1B 5PZ · live blues every night · over-18s*
 
-A blues bar on Kingly Street, one street west of Carnaby Street, with live music every night since 1993: an acoustic set from about 6.30pm on weekdays, then bands and jam sessions into the night. **Entry is free until 9pm on Wednesdays and Thursdays and until 8.30pm on Fridays and Saturdays**, with a cover charge after that. **It takes no bookings**, and a queue can form at peak times.
+```venue-card
+What's on: Live blues every night
+Price: Free to 9pm Wed–Thu, 8.30pm Fri–Sat
+Good to know: Over-18s; a queue can form at peak times
+Where: 20 Kingly Street, W1B 5PZ
+Booking: nobookings
+```
+
+A blues bar on Kingly Street, one street west of Carnaby Street, with live music every night since 1993: an acoustic set from about 6.30pm on weekdays, then bands and jam sessions into the night. There is a cover charge once free entry ends.
 
 ### The Comedy Store, Leicester Square
 
 *1a Oxendon Street, SW1Y 4EE · three minutes from Piccadilly Circus*
 
-The club Don Ward opened in 1979. On **Sundays at 7.30pm** the **Comedy Store Players** improvise here, as they have since 1985; it is improv rather than stand-up. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
+```venue-card
+What's on: Comedy Store Players, Sundays at 7.30pm
+Where: 1a Oxendon Street, SW1Y 4EE · 3 min from Piccadilly Circus
+```
+
+The club Don Ward opened in 1979. The **Comedy Store Players** have improvised here since 1985; it is improv rather than stand-up. Our [comedy clubs guide](/articles/best-comedy-clubs-london/) has the rest.
 
 ### Angel Comedy, Islington
 
 *The Camden Head, near Angel · free every night*
 
-**Free stand-up every night of the week**, in a pub near Angel. The Friday shows, at 7.15pm and 9.15pm, are the polished bills; other nights are where new material gets tested.
+```venue-card
+What's on: Stand-up every night
+Price: Free
+Best time: Friday, at 7.15pm or 9.15pm
+Where: The Camden Head · Angel
+```
+
+The shows are in a pub. Friday's are the polished bills; other nights are where new material gets tested.
 
 ### Electric Cinema, Portobello Road
 
 *191 Portobello Road, W11 2ED · armchairs from £15 · beds and sofas for two*
 
-Opened in 1911, with **98 leather armchairs**, sofas across the back row and **double beds in the front row**, a lamp on each table and a full bar. Armchairs are £25 on Friday evenings and at weekends, £20 on weekday evenings and £15 before 5pm on weekdays; the beds (£30 to £40) and sofas (£40 to £50) are sold for two. It sells out days ahead; **Electric White City**, at BBC Television Centre, has the same seats and is easier to get into. Our [cinemas guide](/articles/best-cinemas-london/) has the rest.
+```venue-card
+Seating: Armchairs, sofas for two and double beds
+Price: Armchairs from £15, beds £30 to £40, sofas £40 to £50
+Where: 191 Portobello Road, W11 2ED
+Booking: ahead | Sells out days ahead
+```
+
+Opened in 1911, with **98 leather armchairs**, sofas across the back row and **double beds in the front row**, a lamp on each table and a full bar. Armchairs are £25 on Friday evenings and at weekends, £20 on weekday evenings and £15 before 5pm on weekdays; the beds and sofas are sold for two. **Electric White City**, at BBC Television Centre, has the same seats and is easier to get into. Our [cinemas guide](/articles/best-cinemas-london/) has the rest.
 
 ## Cheap and free dates
 
@@ -275,13 +489,30 @@ Our [2-for-1 deals](/articles/two-for-one-deals-london/), [happy hour](/articles
 
 *South Bank · a private capsule for two · £750 a pod on November 2026 dates*
 
-A capsule to yourselves for a **30-minute rotation**, for two adults aged 18 and over. After booking, a London Eye executive contacts you to add a host, Champagne, flowers, truffles or a photographer. You cannot bring your own food or drink, and the pod cannot be decorated. The Eye says most Cupid's Pods are booked for proposals. [Book the Cupid's Pod](https://ticketing.londoneye.com/en/tickets/london-eye-cupids-pod).
+```venue-card
+Price: £750 a pod on November 2026 dates
+Takes: 30-minute rotation
+Good to know: Two adults, 18 and over
+Where: South Bank
+Button: Book the Cupid's Pod | https://ticketing.londoneye.com/en/tickets/london-eye-cupids-pod
+```
+
+A capsule to yourselves. After booking, a London Eye executive contacts you to add a host, Champagne, flowers, truffles or a photographer. You cannot bring your own food or drink, and the pod cannot be decorated. The Eye says most Cupid's Pods are booked for proposals.
 
 ### The Ritz Restaurant, Piccadilly
 
 *££££ · 150 Piccadilly, W1J 9BR · two Michelin stars · jacket and tie*
 
-A dining room of chandeliers, mirrors, pink marble and gilt, holding two Michelin stars and the National Restaurant Awards' Restaurant of the Year title for 2025. The Epicurean tasting menu is **£273 for five courses or £293 for seven**, ordered before 8.45pm. **There is live music on Friday and Saturday evenings**, with a £58-a-head entertainment charge on the à la carte. **Men must wear a jacket and tie, and jeans and sportswear are refused** for anyone. [The Ritz Restaurant](https://www.theritzlondon.com/dine-with-us/the-ritz-restaurant/).
+```venue-card
+What to order: Epicurean tasting menu, before 8.45pm
+Price: £273 for five courses, £293 for seven
+Dress code: Jacket and tie; no jeans or sportswear
+Good for: Live music on Friday and Saturday evenings
+Where: 150 Piccadilly, W1J 9BR
+Button: Visit the website | https://www.theritzlondon.com/dine-with-us/the-ritz-restaurant/
+```
+
+A dining room of chandeliers, mirrors, pink marble and gilt, holding two Michelin stars and the National Restaurant Awards' Restaurant of the Year title for 2025. On the live music evenings there is a £58-a-head entertainment charge on the à la carte. The jacket and tie rule is for men; the ban on jeans and sportswear is for everyone.
 
 The cheaper way into the same building is **afternoon tea in the Palm Court**, at **£95 a head**, with sittings at 11.30am, 1.30pm, 3.30pm, 5.30pm and 7.30pm and the same dress code; weekend sittings book months ahead. Our [afternoon tea guide](/articles/best-afternoon-tea-london/) compares it with Claridge's, the Langham and the rest.
 
