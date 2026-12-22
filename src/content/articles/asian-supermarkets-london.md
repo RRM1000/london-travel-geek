@@ -105,7 +105,7 @@ Button: See the store page | https://www.koreafoods.co.uk/stores/
 What to buy: Miso, matcha, sukiyaki meat, tea and sake
 Price: ££
 Opening times: From 10am, 9.30am Fri–Sat; to 9.30pm Mon–Wed, 10pm Thu–Sun
-Good to know: Assistance and guide dogs only
+Dogs: Assistance and guide dogs only
 Where: 35A Panton Street, SW1Y 4EA · Leicester Square or Piccadilly Circus
 Button: See the store page | https://shop.japancentre.com/pages/japan-centre-leicester-square
 ```
@@ -209,9 +209,9 @@ Button: See the stores | https://www.loonfung.co.uk/new-stores
 What to eat: Malaysian, Vietnamese, Chinese and Balinese stalls
 Price: ££
 Opening times: From noon; every bank holiday but Christmas Day
-Seating: 450 seats
+Seats: 450
 Where: 399 Edgware Road, NW9 0FH · Colindale
-Booking: walk-in | No bookings
+Booking: nobookings
 Button: Visit the website | https://www.bangbangoriental.com/
 ```
 
@@ -219,7 +219,7 @@ Button: Visit the website | https://www.bangbangoriental.com/
 
 *The food hall at Bang Bang Oriental, Edgware Road, Colindale. Photo: [Bang Bang Oriental Foodhall](https://maps.google.com/maps/contrib/100641130801432986098) on Google Maps.*
 
-**A food hall rather than a supermarket, with more than 20 stallsand a Chinese restaurant called Golden Dragon.** The Balinese stall is a grill counter. You order and pay at each one; some stalls have halal or vegetarian options. Cash and cards are accepted. It bans outside food and shares a car park with Morrisons that gives three hours free. Loon Fung's Colindale shop is in the same building, so it works as lunch followed by shopping.
+**A food hall rather than a supermarket, with more than 20 stalls and a Chinese restaurant called Golden Dragon.** The Balinese stall is a grill counter. You order and pay at each one; some stalls have halal or vegetarian options. Cash and cards are accepted. It bans outside food and shares a car park with Morrisons that gives three hours free. Loon Fung's Colindale shop is in the same building, so it works as lunch followed by shopping.
 
 ## South Asian
 
@@ -253,7 +253,8 @@ Button: Visit the website | https://tajstores.co.uk/
 What to buy: More than 4,500 products, plus cookware
 Price: £
 Opening times: Mon–Sat to 7pm, Sun 10am to 4pm
-Good to know: Free parking, no membership card
+Parking: Free
+Membership card: Not needed
 Where: 544 Purley Way, Croydon, CR0 4NZ; 395 Edgware Road, NW2 6LN
 Button: See locations and hours | https://www.wingyip.com/contact
 ```
@@ -272,7 +273,7 @@ Button: See locations and hours | https://www.wingyip.com/contact
 What to buy: Live fish and crab, meat and Chinese cakes at Park Royal
 Price: £
 Opening times: Park Royal Mon–Fri 9.30am to 7pm, Sat from 10am, Sun 11am to 5pm
-Good to know: No membership needed
+Membership card: Not needed
 Where: A406 North Circular Road, Park Royal, NW10 7SX
 Other shops: Chadwell Heath and Mitcham
 Button: See the Park Royal page | https://www.hoohing.shop/PBCPPlayer.asp?ID=1678339

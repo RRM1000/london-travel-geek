@@ -52,7 +52,7 @@ Price: £4.90 small, £6.50 regular, £7.50 large
 Opening times: Mon–Sat 9am to 11pm, Sun 9am to 10.30pm
 Payment: Cash-free, 10% service added
 Where: 41 Broadwick Street, W1F 9QL, 4 min from Oxford Circus
-Booking: ahead | Tables can be booked
+Booking: ahead
 Button: Visit the website | https://www.italianbearchocolate.com/
 ```
 
@@ -142,7 +142,6 @@ You order by number, not by flavour: its drinks menu runs **six cocoa percentage
 
 ```venue-card
 What to order: The ube hot cocoa
-Good for: Filipino ice cream too
 Second shop: 91 Kentish Town Road
 Where: 32 Newport Court, WC2H 7PQ, 2 min from Leicester Square
 Booking: nobookings

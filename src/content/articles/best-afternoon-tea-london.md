@@ -310,7 +310,7 @@ The Christmas 2026 menu comes with a Peter Pan-inspired children's tea. Ask for 
 ```venue-card
 What to order: Warm scones with clotted cream
 Price: £90 and over
-Good for: A quiet room, armchairs and no theme
+Room: The Drawing Room, quiet, with armchairs
 Where: 4 min from Green Park
 ```
 
@@ -547,8 +547,6 @@ The **Routemaster bus tea** and the **Thames cruise** are both further down, in 
 
 ### The Wolseley, Piccadilly
 
-![The Wolseley's vaulted dining room, black and white floor, pillars and low-hung lamps, full of diners](../../assets/articles/best-afternoon-tea-london/wolseley-room.jpg)
-
 *£££ · 3 min from Green Park · Cited by 5 sources*
 
 ```venue-card
@@ -558,6 +556,8 @@ Tea served: Monday to Friday 2.30pm to 6.30pm, weekends 3pm to 6.30pm
 Where: 3 min from Green Park
 Booking: walk-in | Some tables kept back
 ```
+
+![The Wolseley's vaulted dining room, black and white floor, pillars and low-hung lamps, full of diners](../../assets/articles/best-afternoon-tea-london/wolseley-room.jpg)
 
 The grand café on Piccadilly — a 1920s car showroom with vaulted ceilings and black lacquer.
 

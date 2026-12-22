@@ -155,11 +155,11 @@ What you get: Hot and cold buffet with à la carte dishes
 Price: £59 Classic, £69 Signature with the carvery
 When: Sundays, 12.30pm to 5pm; last sitting 2.30pm
 Where: Hyde Park Corner
-Booking: ahead | Booking is required
+Booking: ahead | Required
 Button: Visit the website | https://parklane.intercontinental.com/dine/sunday-brunch/
 ```
 
-A [Sunday brunch](https://parklane.intercontinental.com/dine/sunday-brunch/) in the hotel restaurant at Hyde Park Corner: a hot and cold buffet with à la carte dishes, and at the £69 Signature level the carvery too, with the hotel's beef Wellington; the Duke of Wellington's house, Apsley House, is a few steps away. A glass of English sparkling wine or a Bloody Mary is £10 more. The buffet closes at 4pm, so arriving late buys less food, not more time. Parking is free with a brunch booking.
+A [Sunday brunch](https://parklane.intercontinental.com/dine/sunday-brunch/) in the hotel restaurant. The Signature carvery includes the hotel's beef Wellington; the Duke of Wellington's house, Apsley House, is a few steps away. A glass of English sparkling wine or a Bloody Mary is £10 more. The buffet closes at 4pm, so arriving late buys less food, not more time. Parking is free with a brunch booking.
 
 ---
 
@@ -227,7 +227,7 @@ Button: Visit the website | https://shirosushi.co.uk/events/shiro-brunch/
 
 *The sushi counter at Shiro, Broadgate. Photo: [Shiro Sushi](https://maps.google.com/maps/contrib/108512887931329952298) on Google Maps.*
 
-[Weekend brunch with unlimited sushi](https://shirosushi.co.uk/events/shiro-brunch/). A bottomless drinks package is an add-on.
+A bottomless drinks package is an add-on to the [weekend brunch](https://shirosushi.co.uk/events/shiro-brunch/).
 
 ### Akatuki, Covent Garden
 
@@ -351,8 +351,6 @@ What you get: Korean barbecue buffet
 Where: Rosebery Avenue, Clerkenwell
 Button: Visit the website | https://www.kalbi.co.uk/
 ```
-
-*Clerkenwell*
 
 ![A white plate of raw marinated beef and ribeye ready for the table grill.](../../assets/articles/all-you-can-eat-london/kalbi-clerkenwell.jpg)
 
@@ -496,7 +494,7 @@ What you get: Grilled meats, hot dishes and salad buffet
 Price: £48 dinner, £34 weekday lunch, £38 Sat lunch, £43 Sunday
 When: Every day
 Children: £20.50 for ages 5 to 12, under-5s free
-Good for: Vegetarians, £34 at dinner
+Vegetarian rodízio: £34 at dinner
 Where: North Greenwich
 Button: Visit the website | https://rodiziorico.com/rodizio-rico-london.html
 ```
@@ -505,7 +503,7 @@ Button: Visit the website | https://rodiziorico.com/rodizio-rico-london.html
 
 *Rodizio Rico at The O2. Photo: [Andy Martin](https://maps.google.com/maps/contrib/101832575045909613341) on Google Maps.*
 
-[Grilled meats carved at the table](https://rodiziorico.com/rodizio-rico-london.html) plus a hot dish and salad buffet. A December price list runs until 26 December 2026, with a one-price dinner of £39.10 (£44.10 with dessert) every day. The vegetarian option is its own rodízio.
+[Grilled meats carved at the table](https://rodiziorico.com/rodizio-rico-london.html) plus a hot dish and salad buffet. A December price list runs until 26 December 2026, with a one-price dinner of £39.10 (£44.10 with dessert) every day.
 
 ### Fogo de Chão, Bishopsgate
 
@@ -532,8 +530,6 @@ What you get: Charcoal-grilled meats, hot sides and salads
 Where: Arcade Place, Romford
 Button: Visit the website | https://brazalondon.com/
 ```
-
-*Romford (Havering)*
 
 ![Rows of skewered meat roasting over open flames on a charcoal grill.](../../assets/articles/all-you-can-eat-london/braza-london-romford.jpg)
 
@@ -668,7 +664,7 @@ A [Sunday buffet](https://www.babur.info/menus/sunday-buffet) of classic Indian 
 What you get: Over 120 Indian and Pakistani dishes
 Price: £29.99 plus drinks
 Children: £13.99 for ages 4 to 10
-Good to know: Not for anyone with a food allergy
+Allergies: Cannot be catered for
 Where: Hoover Building, Western Avenue, Perivale
 Button: Visit the website | https://royalnawaab.com/perivale/
 ```
@@ -677,7 +673,7 @@ Button: Visit the website | https://royalnawaab.com/perivale/
 
 *A buffet station at Royal Nawaab, Perivale. Photo: [Muhammad Umer Mustafa](https://maps.google.com/maps/contrib/100698842819159869954) on Google Maps.*
 
-A [buffet](https://royalnawaab.com/perivale/) at shared stations, from slow-cooked curries to fresh naan. Prices rise on bank holidays and festive days. The restaurant says it cannot cater for food allergies and advises allergy sufferers not to book.
+A [buffet](https://royalnawaab.com/perivale/) at shared stations, from slow-cooked curries to fresh naan. Prices rise on bank holidays and festive days. The restaurant advises anyone with a food allergy not to book.
 
 ### The Bombay Restaurant, South Kensington
 
@@ -716,18 +712,15 @@ Button: Visit the website | https://mrwugroup.com/
 
 ```venue-card
 What you get: Rice, noodles, meat, seafood and vegetables
-Price: One set price
 Where: Lisle Street, Chinatown
 Button: Visit the website | https://www.hongkongbuffet.org.uk/
 ```
-
-*Chinatown*
 
 ![Steel buffet trays of broccoli, courgette, noodles and fried snacks with serving tongs.](../../assets/articles/all-you-can-eat-london/hong-kong-buffet-chinatown.jpg)
 
 *The buffet at Hong Kong Buffet, Lisle Street. Photo: [Paul Tulett](https://maps.google.com/maps/contrib/108061362473402421385) on Google Maps.*
 
-A Chinese buffet with a rotating menu.
+A Chinese buffet at one set price, with a rotating menu.
 
 ### Aroma Buffet, Shepherd's Bush
 
@@ -828,7 +821,7 @@ A bottomless brunch at the ball-pit bar.
 What you get: Neapolitan pizzas and bottomless drinks
 When: Weekdays from 3pm, all day Saturday
 Time limit: 90 minutes
-Good for: Halal and vegan options
+Dietary: Halal and vegan options
 Where: Liverpool Street
 Booking: ticket | Bought in advance
 Button: Visit the website | https://www.pizzapilgrims.co.uk/pizza-party/
@@ -908,7 +901,7 @@ Price: £29.50
 When: Wednesdays, all day
 Time limit: 75 minutes
 Where: Covent Garden
-Booking: ahead | Booking is recommended
+Booking: ahead
 Button: Visit the website | https://www.pickandcheese.com/news/bottomless-plates
 ```
 
@@ -950,7 +943,7 @@ Where: Vauxhall
 Button: Visit the website | https://www.marketplacefoodhall.com/events/streat-latin-experience-bottomless-tacos
 ```
 
-[Bottomless Tacos at Streat Latin](https://www.marketplacefoodhall.com/events/streat-latin-experience-bottomless-tacos)gives each person a welcome Jarritos drink and nachos to share. Tacos arrive three per person at a time, it is dine-in only and late arrivals do not extend the slot. Cancellations are refunded with three or more days' notice. A second site is at St Paul's.
+[Bottomless Tacos at Streat Latin](https://www.marketplacefoodhall.com/events/streat-latin-experience-bottomless-tacos) gives each person a welcome Jarritos drink and nachos to share. Tacos arrive three per person at a time, it is dine-in only and late arrivals do not extend the slot. Cancellations are refunded with three or more days' notice. A second site is at St Paul's.
 
 ---
 
@@ -1004,7 +997,7 @@ Price: From £17.95
 When: Wednesdays
 Time limit: 90 minutes
 Where: Canary Wharf, Paddington and Waterloo
-Booking: ahead | It has to be pre-booked
+Booking: ahead | Required
 Button: Visit the website | https://brewdog.com/uk/wings-wednesday
 ```
 
@@ -1012,7 +1005,7 @@ Button: Visit the website | https://brewdog.com/uk/wings-wednesday
 
 *Wings and beer at BrewDog. Photo: [BrewDog Waterloo](https://maps.google.com/maps/contrib/104957791053357017200) on Google Maps.*
 
-The cauliflower is beer-battered, and a leaderboard records how many wings each table has eaten when the time runs out.
+The offer is called Wings Wednesday. The cauliflower is beer-battered, and a leaderboard records how many wings each table has eaten when the time runs out.
 
 ### Dirty Bones
 
