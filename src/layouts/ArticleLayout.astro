@@ -478,7 +478,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
         {hotelsComAreaLink(articleId) ? (
           <SidebarHotels articleId={articleId} areaName={area?.name} />
         ) : (
-          <SidebarActivities articleId={articleId} areaName={area?.name} />
+          <SidebarActivities articleId={articleId} areaName={area?.name} category={category} />
         )}
         {/* The exception to one card: a light, two-line Hotels.com link, sized
             for the column (see SidebarStay). Not where the hotels card already

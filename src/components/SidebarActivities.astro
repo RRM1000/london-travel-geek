@@ -1,5 +1,5 @@
 ---
-// The sidebar's booking unit, replacing the GetYourGuide city widget.
+// The sidebar's booking unit.
 //
 // WHY THIS EXISTS. The sidebar used to hold GYG's own `city.frame` iframe for
 // London (location 57). Three problems with it: it was the same generic "London"
@@ -23,12 +23,23 @@
 import data from "../data/activities.json";
 // ONE PLACE FOR THE PARTNER ID - see the note at the top of that file.
 import { GYG_PARTNER_ID } from "../../scripts/lib/affiliate.mjs";
+import { Image } from "astro:assets";
+import boroughMarket from "../assets/articles/best-london-markets/borough-market-cheese-stall.jpg";
+import camdenMarket from "../assets/articles/best-street-food-london/camden-market-food-stalls.jpg";
+import tower from "../assets/articles/tower-of-london-guide/tower-of-london-thames-exterior.jpg";
+import abbey from "../assets/articles/westminster-abbey-guide/westminster-abbey-west-facade.jpg";
+import eye from "../assets/articles/london-eye-guide/london-eye-night-illuminated.jpg";
+import stonehenge from "../assets/articles/stonehenge-day-trip/stonehenge-stones.jpg";
+import cotswolds from "../assets/articles/cotswolds-day-trip/arlington-row-bibury.jpg";
+import studios from "../assets/articles/harry-potter-studio-tour/great-hall.jpg";
 
 interface Props {
   /** The article id, e.g. "canary-wharf-area-guide". */
   articleId: string;
   /** Place name for the heading on area guides, e.g. "Canary Wharf". */
   areaName?: string;
+  /** The guide's category: decides which tours a guide with none of its own shows. */
+  category?: string;
 }
 
 type Activity = {
@@ -42,7 +53,7 @@ type Activity = {
   affiliateNetwork?: string;
 };
 
-const { articleId, areaName } = Astro.props as Props;
+const { articleId, areaName, category } = Astro.props as Props;
 
 // Tag a GetYourGuide link with a campaign so the partner dashboard shows which
 // page earned it. Untagged sidebar and card links were the biggest earner in
@@ -62,6 +73,28 @@ const picks = (data.activities as Activity[])
   // budget - a third row pushed the card to 376px against the 288px the column
   // could give it, and it overflowed. "More on GetYourGuide" carries the rest.
   .slice(0, 2);
+
+// A guide with no researched activities of its own shows three tours that suit its kind. It used to show
+// GetYourGuide's London city widget, which needs more width than this column has and cut its own text off.
+// Each id is one our guides already sell; `own` is the guide about that thing, which has a booking box already.
+// No prices: they move, and nothing here re-checks them.
+type Tour = { id: number; name: string; style: string; photo: ImageMetadata; own: RegExp };
+const SIGHTS: Tour[] = [
+  { id: 21253, name: "Tower of London", style: "Timed entry, with the Crown Jewels", photo: tower, own: /tower-of-london/ },
+  { id: 399163, name: "Westminster Abbey", style: "Timed entry, with a multimedia guide", photo: abbey, own: /westminster-abbey/ },
+  { id: 170451, name: "London Eye", style: "Timed ticket for the 30-minute ride", photo: eye, own: /london-eye/ },
+];
+const FOOD: Tour[] = [
+  { id: 67794, name: "Borough Market food tour", style: "Three hours of British dishes, with a drink", photo: boroughMarket, own: /borough-market/ },
+  { id: 504469, name: "Camden Market food tour", style: "A guided tasting walk round the stalls", photo: camdenMarket, own: /camden-market/ },
+  SIGHTS[2],
+];
+const TRIPS: Tour[] = [
+  { id: 219849, name: "Stonehenge", style: "By coach from London, admission included", photo: stonehenge, own: /stonehenge/ },
+  { id: 215430, name: "The Cotswolds", style: "Four villages with a small group", photo: cotswolds, own: /cotswolds/ },
+  { id: 52391, name: "Warner Bros. Studio Tour", style: "Harry Potter studios ticket, with the coach", photo: studios, own: /harry-potter|studio-tour/ },
+];
+const tours = (category === "Food and drink" ? FOOD : category === "Day trips" ? TRIPS : SIGHTS).filter((t) => !t.own.test(articleId));
 
 // London's own city page on GetYourGuide - l57 is the same location id the old
 // widget used.
@@ -90,22 +123,28 @@ const heading = areaName ? `Book in ${areaName}` : "Book things to do";
       ))}
     </ul>
   ) : (
-    /* A guide with no researched activities of its own gets GetYourGuide's London
-       city widget instead of a bare link. The column stopped being pinned, so the
-       widget's full height (about 528px) now shows; it was cropped when the
-       column could only give it 350. Tagged per page like the card's links. */
-    <div
-      class="sidebar-book__widget"
-      data-gyg-href="https://widget.getyourguide.com/default/city.frame"
-      data-gyg-location-id="57"
-      data-gyg-locale-code="en-US"
-      data-gyg-widget="city"
-      data-gyg-cmp={`${articleId}-sidebar`}
-      data-gyg-partner-id={GYG_PARTNER_ID}
-    ></div>
+    <ul class="sidebar-book__list">
+      {tours.map((t) => (
+        <li>
+          <a
+            class="sidebar-book__tour"
+            href={`https://www.getyourguide.com/activity/-t${t.id}?partner_id=${GYG_PARTNER_ID}&cmp=${encodeURIComponent(`${articleId}-sidebar`)}`}
+            rel="sponsored nofollow noopener"
+            target="_blank"
+            data-affiliate="gyg"
+          >
+            <Image src={t.photo} alt="" width={144} height={144} loading="lazy" />
+            <span>
+              <span class="sidebar-book__name">{t.name}</span>
+              <span class="sidebar-book__style">{t.style}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
   )}
 
-  {picks.length > 0 && <a
+  <a
     class="sidebar-book__more"
     href={londonUrl}
     rel="sponsored nofollow noopener"
@@ -114,7 +153,7 @@ const heading = areaName ? `Book in ${areaName}` : "Book things to do";
   >
     More on GetYourGuide
     <span class="sidebar-book__ad">ad</span>
-  </a>}
+  </a>
 </aside>
 
 <style>
@@ -245,6 +284,8 @@ const heading = areaName ? `Book in ${areaName}` : "Book things to do";
       translate: none;
     }
   }
-  .sidebar-book__widget { margin-top: 0.75rem; border-radius: calc(var(--card-radius) / 2); overflow: hidden; background: #fff; }
-  .sidebar-book__widget :global(iframe) { display: block; width: 100%; max-width: 100%; border: 0; }
+  .sidebar-book__list a.sidebar-book__tour { grid-template-columns: 4.25rem minmax(0, 1fr); align-items: center; gap: 0.75rem; }
+  .sidebar-book__tour img { width: 4.25rem; height: 4.25rem; border-radius: 8px; object-fit: cover; }
+  .sidebar-book__list a.sidebar-book__tour::after { content: none; }
+  .sidebar-book__tour > span { display: grid; gap: 0.12rem; }
 </style>
