@@ -72,13 +72,23 @@ You can sit in a 1667 cellar off Fleet Street, a Thames pub that has traded for 
 
 ### Ye Olde Cheshire Cheese, City of London
 
-*££ · 145 Fleet Street · rebuilt 1667 · open daily from noon* · Cited by 3 sources
+*££ · 145 Fleet Street · rebuilt 1667 · open daily from noon · Cited by 3 sources*
 
-Rebuilt in about **1667, after the Great Fire**, down an alley off Fleet Street; the pub says a pub has stood on the site since 1538. A labyrinth of rooms including the Chop Room, Cellar Bar and Cheshire Bar, with sawdust on the floor changed twice daily.
+```venue-card
+What to see: Dark cellars and sawdust floors of 1667
+What to order: Steak and kidney suet pudding, £19.95
+Price: ££
+Opening times: From noon; to 11pm, Sunday 10.30pm
+Last food orders: 2.45pm and 8.45pm
+Where: 145 Fleet Street
+Booking: ahead | Same-day tables by phone only
+```
+
+Rebuilt in about **1667, after the Great Fire**, down an alley off Fleet Street; the pub says a pub has stood on the site since 1538. A labyrinth of rooms including the Chop Room, Cellar Bar and Cheshire Bar, where the sawdust is changed twice daily.
 
 The entrance is a gap in the buildings, not a frontage, so it is easy to walk past.
 
-**The food is old-school chophouse**: the signature steak and kidney suet pudding (£19.95), steaks and chops, fish and chips, with a separate Sunday menu. Beers are all Samuel Smith's. Open Monday to Saturday noon to 11pm and Sunday noon to 10.30pm; last food orders are 2.45pm at lunch and 8.45pm at dinner. **Online booking does not cover same-day tables, so ring 020 7353 6170**, and the Chop Room cannot be guaranteed when you book. The pub is not accessible for wheelchairs.
+**The food is old-school chophouse**: steaks and chops, and fish and chips, as well as the suet pudding, with a separate Sunday menu. Beers are all Samuel Smith's. **Online booking does not cover same-day tables, so ring 020 7353 6170**, and the Chop Room cannot be guaranteed when you book. The pub is not accessible for wheelchairs.
 
 ![The black frontage and hanging sign of Ye Olde Cheshire Cheese off Fleet Street](../../assets/articles/historic-pubs-dining-rooms-london/ye-olde-cheshire-cheese.jpg)
 
@@ -88,33 +98,64 @@ The entrance is a gap in the buildings, not a frontage, so it is easy to walk pa
 
 *££ · a pub here since at least 1545*
 
-**A pub on this spot since at least 1545**, by its own account, in a long, narrow room that opens onto a small river terrace beside **Wapping Old Stairs**. The pub says that at low tide you can still see the post where condemned pirates were chained to drown as the tide rose.
+```venue-card
+What to see: A river terrace beside Wapping Old Stairs
+What to eat: Pub classics and grill dishes
+Price: ££
+Best time: Daylight, at low tide
+Opening times: Noon to 11pm, Sunday to 10.30pm
+Kitchen: Noon to 4pm and 5pm to 9pm
+Where: Wapping Old Stairs, Wapping
+Booking: walk-in | Diners can book, up to six online
+```
+
+**A pub on this spot since at least 1545**, by its own account, in a long, narrow room that opens onto the terrace. The pub says that at low tide you can still see the post where condemned pirates were chained to drown as the tide rose.
 
 Judge Jeffreys was caught outside the ale house in 1688 trying to escape disguised as a sailor.
 
-**££.** Pub classics and grill dishes, with the kitchen open noon to 4pm and 5pm to 9pm daily; the pub opens noon to 11pm Monday to Saturday and noon to 10.30pm Sunday. **Bookings are for diners only** (up to six online), and most tables are left for walk-ins. **The river terrace is small and the reason to come**: go in daylight and at low tide. It is the first of four pubs on our [riverside pub walk from Wapping to Canary Wharf](/articles/wapping-canary-wharf-walk/), with the Captain Kidd, the Prospect of Whitby and The Grapes further east.
+Most tables are left for walk-ins. **The river terrace is small and the reason to come.** It is the first of four pubs on our [riverside pub walk from Wapping to Canary Wharf](/articles/wapping-canary-wharf-walk/), with the Captain Kidd, the Prospect of Whitby and The Grapes further east.
 
 ![A handful of tables on the Town of Ramsgate's narrow river terrace at dusk, with the Thames beyond](../../assets/articles/historic-pubs-dining-rooms-london/the-town-of-ramsgate-river-terrace.jpg)
 
 ### The Grapes, Limehouse
 
-*££ · 76 Narrow Street · nearly five centuries · no table reservations · over-18s only* · Cited by 3 sources
+*££ · 76 Narrow Street · nearly five centuries · no table reservations · over-18s only · Cited by 3 sources*
+
+```venue-card
+What to see: The Dickens Snug and a terrace over the Thames
+What to eat: Small plates, or fish and chips
+Price: ££
+Opening times: Noon to 11pm, Sunday to 10.30pm
+Quiz: Mondays from 8pm
+Ages: Over-18s only
+Where: 76 Narrow Street
+Booking: nobookings | Except festive menus, by phone
+```
 
 **A narrow Thames-side pub that its own history puts at nearly five centuries old**, with Sir Ian McKellen, Sean Mathias and Evgeny Lebedev as leaseholders. **Dickens knew the district, and the pub appears, barely disguised, in the opening chapter of *Our Mutual Friend*** as the Six Jolly Fellowship Porters.
 
-A Victorian long bar with wood panelling and oil paintings, the Dickens Snug, a first-floor drinking room overlooking the river, and a small heated terrace over the Thames. The bar menu runs from small plates to fish and chips.
-
-**££. It takes no table reservations** (the exception is festive-menu bookings by phone) **and no one under 18 is admitted.** Open noon to 11pm Monday to Saturday and noon to 10.30pm Sunday, with a pub quiz from 8pm on Mondays.
+Inside are a Victorian long bar with wood panelling and oil paintings, and a first-floor drinking room overlooking the river. The terrace is small and heated.
 
 ### The Prospect of Whitby, Wapping
 
-*££ · 57 Wapping Wall · a Thames terrace* · Cited by 3 sources
+*££ · 57 Wapping Wall · a Thames terrace · Cited by 3 sources*
+
+```venue-card
+What to see: Flagstone floor, pewter bar and the river
+What to eat: Roasts, steaks, burgers and salads
+Price: ££
+Best time: Daylight, for the terrace
+Opening times: 11am to 11pm, Sunday noon to 10pm
+Kitchen: Noon to 9pm
+Where: 57 Wapping Wall
+Booking: ahead
+```
 
 **A riverside pub dating to 1520**, according to owner Greene King. **The original flagstone floor survives**, as does a pewter-topped bar.
 
 The pub names Charles Dickens, Samuel Pepys, Judge Jeffreys, Whistler and Turner among its past customers, and calls it a notorious haunt of smugglers, thieves and pirates.
 
-**££.** Open 11am to 11pm daily (Sunday noon to 10pm), with food from noon to 9pm, and tables can be booked. **Come for the building and the river, not the cooking**: the menu is roasts, steaks, burgers and salads. **Time a visit for daylight to use the beer garden and first-floor terrace over the Thames.**
+**Come for the building and the river, not the cooking.** The outside space is a beer garden and a first-floor terrace over the Thames.
 
 ![The black and gold frontage of the Prospect of Whitby on Wapping Wall, with a chalkboard naming its Devil's Tavern history](../../assets/articles/historic-pubs-dining-rooms-london/the-prospect-of-whitby-frontage.jpg)
 
@@ -128,11 +169,21 @@ The pub names Charles Dickens, Samuel Pepys, Judge Jeffreys, Whistler and Turner
 
 *££ · Riverside, off Water Lane*
 
+```venue-card
+What to see: The Thames flooding round the building
+Price: ££
+Before you go: Check the tide times
+Opening times: 11am to 11pm daily
+Kitchen: Noon to 10pm, Sunday to 9.30pm
+Where: Riverside, off Water Lane
+Booking: ahead | Riverside tables are walk-in only
+```
+
 **On the riverside where the Thames regularly floods around the building**, which the pub bills as "the pub that floods". **Its website carries a live tide tracker.**
 
 When the river floods, the pub says it stays open and provides wellies so you can get in. The rest of the time it is a Young's pub with riverside tables.
 
-**££.** Open 11am to 11pm daily, with food noon to 10pm Monday to Saturday and noon to 9.30pm Sunday. **Outdoor riverside tables are walk-in only, first come first served**; indoor tables can be booked. **Check the tide times before you go.**
+**Only the indoor tables can be booked.**
 
 ![Drinkers at riverside tables outside the White Cross in Richmond, with the Thames lapping close to their feet](../../assets/articles/historic-pubs-dining-rooms-london/the-white-cross-flooded-terrace.jpg)
 
@@ -142,25 +193,42 @@ When the river floods, the pub says it stays open and provides wellies so you ca
 
 *££ · 108 Wapping High Street · a river terrace*
 
-**A converted coffee warehouse laid out like a ship's hulk**, named for the pirate William Kidd, executed at nearby Execution Dock in 1701 — **and it has a terrace overlooking the Thames.**
+```venue-card
+What to see: A ship's-hulk interior and a Thames terrace
+What to drink: Samuel Smith's beers
+Price: ££
+Opening times: Noon to 11pm, Sunday to 10.30pm
+Kitchen: Noon to 3pm and 5pm to 9pm weekdays
+Where: 108 Wapping High Street
+Booking: ahead | Online
+```
+
+**A converted coffee warehouse laid out like a ship's hulk**, named for the pirate William Kidd, executed at nearby Execution Dock in 1701.
 
 The building is Grade II listed and spread over three floors. It became a pub in the 1980s, so the building is old and the pub is not.
 
-**££.** Samuel Smith's beers and pub food, open noon to 11pm Monday to Saturday and noon to 10.30pm Sunday. Tables can be booked online; kitchen hours are noon to 3pm and 5pm to 9pm on weekdays, noon to 9pm on Saturday and noon to 6pm on Sunday.
+The kitchen does pub food, from noon to 9pm on Saturday and noon to 6pm on Sunday.
 
 ### Turner's Old Star, Wapping
 
 *£ · 14 Watts Street · a back-street local*
 
+```venue-card
+What to see: The local JMW Turner is said to have owned
+What to drink: Two cask ales, London Pride and Doom Bar
+Price: £
+Opening times: Noon to 11pm; Fri and Sat to midnight, Sun 10.30pm
+Outside: A garden, partly roofed
+Where: 14 Watts Street
+Booking: ahead | On the pub's website
+```
+
 **A back-street local dating to 1830 that JMW Turner is said to have owned and run for a mistress**, among the warehouse conversions of Wapping.
 
-No river view and no dining room: a bar with Sky Sports screens and a garden, partly roofed. The pub's own history says Turner inherited two cottages in Wapping, converted them into a tavern and installed his mistress Sophia Booth as landlady; it was renamed Turner's Old Star after a refurbishment in 1987. The documentation is thinner than the story.
-
-**£.** Two cask ales (London Pride and Doom Bar). Open noon to 11pm Monday to Thursday, noon to midnight Friday and Saturday, and noon to 10.30pm Sunday. The pub's website offers table booking.
+No river view and no dining room: a bar with Sky Sports screens. The pub's own history says Turner inherited two cottages in Wapping, converted them into a tavern and installed his mistress Sophia Booth as landlady; it was renamed Turner's Old Star after a refurbishment in 1987. The documentation is thinner than the story.
 
 ![The frontage of the Turner's Old Star pub in Wapping in autumn](../../assets/articles/historic-pubs-dining-rooms-london/turner-s-old-star.jpg)
 *Turner's Old Star, Wapping. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2468561619), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
-
 
 ---
 
@@ -172,11 +240,19 @@ No river view and no dining room: a bar with Sky Sports screens and a garden, pa
 
 *£ · 9 Gracechurch Street*
 
+```venue-card
+What to see: A 1913 banking hall
+What to eat: The standard Wetherspoon menu
+Price: £
+Opening times: From 8am weekdays, 8.30am Sat, 9.30am Sun
+Open until: 11pm, midnight on Fridays
+Under-18s: Until 9pm
+Where: 9 Gracechurch Street
+```
+
 **The former headquarters of the Hongkong and Shanghai Banking Corporation, opened 22 October 1913** and designed by W Campbell Jones, **now at Wetherspoon prices**. The pub is named after an ancient inn that stood near the site.
 
-**£. Opens at 8am Monday to Friday (8.30am Saturday, 9.30am Sunday) for breakfast, and closes at 11pm, midnight on Fridays.** Order through the Wetherspoon app. Under-18s are admitted only until 9pm.
-
-**The food is the standard Wetherspoon menu**: burgers, curries, a full cooked breakfast.
+**The menu is burgers, curries and a full cooked breakfast.** Order through the Wetherspoon app.
 
 ![The marble-columned former banking hall of the Crosse Keys, now a Wetherspoons, with a circular bar in the centre](../../assets/articles/historic-pubs-dining-rooms-london/the-crosse-keys-banking-hall.jpg)
 
@@ -186,13 +262,23 @@ No river view and no dining room: a bar with Sky Sports screens and a garden, pa
 
 *£ · the station concourse*
 
+```venue-card
+What to see: A gilded ballroom with chandeliers
+What to eat: The Wetherspoon menu
+Price: £
+Opening times: From 7am, 9am Sunday
+Open until: 11.30pm, 10.30pm Sunday
+Under-18s: Until 6pm
+Where: On the station concourse
+```
+
 **The former ballroom of the Great Eastern Hotel**, off the Liverpool Street concourse, with **gilded plasterwork, chandeliers and cornicing kept intact**.
 
 Named after Lord Claud Hamilton, chairman of the Great Eastern Railway, which built Liverpool Street station. Wetherspoon says the original ballroom design features are still visible.
 
-**£. On the station concourse**, so it suits time before a train.
+It suits time before a train.
 
-**Wetherspoon menu and prices:** open from 7am Monday to Saturday and 9am Sunday, closing 11.30pm (10.30pm Sunday). Under-18s are admitted only until 6pm. Order through the Wetherspoon app.
+Order through the Wetherspoon app.
 
 ![The gilded ballroom ceiling and chandeliers of Hamilton Hall at Liverpool Street station](../../assets/articles/historic-pubs-dining-rooms-london/hamilton-hall-ballroom.jpg)
 
@@ -202,11 +288,19 @@ Named after Lord Claud Hamilton, chairman of the Great Eastern Railway, which bu
 
 *£ · 4 Hertsmere Road, West India Quay*
 
-**A Grade I listed dock building of 1803-4 on West India Quay that once held the West India Docks ledgers**, with a licensed outside area and **Wetherspoon prices at Canary Wharf.**
+```venue-card
+What to see: A Grade I listed dock building of 1803-4
+Price: £, at Wetherspoon prices
+Opening times: 9am to midnight, Sunday to 11pm
+Outside: A licensed area on the quay
+Where: 4 Hertsmere Road, West India Quay
+```
+
+**A Grade I listed dock building of 1803-4 on West India Quay that once held the West India Docks ledgers**, and is now a Wetherspoon.
 
 The single-storey building was designed by the West India Dock Company's architects George Gwilt and son and remodelled in 1827 by John Rennie. It served as Port of London offices until the 1970s, so it predates the towers around it by nearly two centuries.
 
-**£. Open 9am to midnight Monday to Saturday and 9am to 11pm Sunday, on West India Quay, a footbridge from the towers.** The London Museum Docklands is close by and free. Order through the Wetherspoon app.
+**West India Quay is a footbridge from the towers.** The London Museum Docklands is close by and free. Order through the Wetherspoon app.
 
 ---
 
@@ -216,11 +310,20 @@ Restaurants rather than pubs, where you book for the building.
 
 ### The Cinnamon Club, Westminster
 
-*££££ · 30-32 Great Smith Street* · Cited by 3 Indian sources
+*££££ · 30-32 Great Smith Street · Cited by 3 Indian sources*
+
+```venue-card
+What to see: The old Westminster Library, books and all
+What to order: Game classics and delicately spiced fish
+Price: ££££
+Brunch: Saturdays, with jazz
+Step-free: No, at the entrance
+Where: 30-32 Great Smith Street
+```
 
 The **old Westminster Library**, Grade II listed, with shelves of vintage books in its Library Bar and the gallery still running round the dining room. Indian cooking, a short walk from Parliament.
 
-**This is a full Indian fine-dining room, not a pub**: chef Vivek Singh's menu keeps game classics and delicately spiced fish, and there is a Saturday jazz brunch menu. **££££, and the entrance is not step-free**, so contact the restaurant if you need mobility assistance.
+**This is a full Indian fine-dining room, not a pub**: the chef is Vivek Singh. Contact the restaurant if you need mobility assistance.
 
 ![The double-height former Westminster Library dining room at the Cinnamon Club, with bookshelves lining both levels](../../assets/articles/historic-pubs-dining-rooms-london/the-cinnamon-club-library.jpg)
 
@@ -230,11 +333,22 @@ The **old Westminster Library**, Grade II listed, with shelves of vintage books 
 
 *££££ · 24 Clerkenwell Green · Sessions House*
 
+```venue-card
+What to see: The old judges' dining room
+What to order: Whatever is in season
+Price: ££££
+Lunch: Tue to Sat noon to 2.30pm, Sun to 4.30pm
+Dinner: Mon to Sat, 5.30pm to 10pm
+Ages: Over-18s only
+Where: 24 Clerkenwell Green
+Booking: ahead | Through SevenRooms
+```
+
 **The old judges' dining room at Sessions House**, a Grade II* listed building in Clerkenwell, with three terraces, a rooftop bar and a garden around it.
 
-It is a restaurant, bar and art and performance space, and the menu changes with the seasons.
+It is a restaurant, bar and art and performance space.
 
-**££££.** Reservations are through SevenRooms. Lunch is Tuesday to Saturday noon to 2.30pm, Sunday lunch noon to 4.30pm and dinner Monday to Saturday 5.30pm to 10pm. **Guests must be over 18**, and not all areas are step-free.
+Not all areas are step-free.
 
 ![The deliberately unrestored dining room at Sessions Arts Club, with peeling plaster walls and a piano by the window](../../assets/articles/historic-pubs-dining-rooms-london/sessions-arts-club-dining-room.jpg)
 
@@ -260,15 +374,24 @@ These pubs are protected for what is inside them, not their age. For interiors j
 
 ### The Blackfriar, Blackfriars
 
-*££ · 174 Queen Victoria Street · Grade II\** · Cited by 2 sources
+*££ · 174 Queen Victoria Street · Grade II\* · Cited by 2 sources*
 
-**An Arts and Crafts pub interior, listed Grade II\***.
+```venue-card
+What to see: Mosaics, marble and bronze friars
+What to eat: Nicholson's pub food
+Price: ££
+Listed: Grade II*
+Where: 174 Queen Victoria Street
+Button: Read our most beautiful pubs guide | /articles/most-beautiful-pubs-london/
+```
+
+**An Arts and Crafts pub interior.**
 
 Built around 1875 and remodelled in 1905 and 1917 by H. Fuller Clark with sculptors Frederick Callcott and Henry Poole: variegated marble, brass, mosaic, copper reliefs and bronze friars, wrapped round a wedge-shaped corner site. The Dominican friary that stood here is the source of the theme.
 
 **It was saved from demolition by a campaign led by John Betjeman.**
 
-A Nicholson's pub, so the menu is pub food. The mosaics and bronze friars repay a slow look.
+The mosaics and bronze friars repay a slow look.
 
 ![The gold mosaic ceiling and bronze relief friars inside the Blackfriar, with carved mottoes set into the marble walls](../../assets/articles/historic-pubs-dining-rooms-london/the-blackfriar-mosaic-ceiling.jpg)
 
@@ -276,7 +399,17 @@ A Nicholson's pub, so the menu is pub food. The mosaics and bronze friars repay 
 
 ### The George, Southwark
 
-*££ · 75–77 Borough High Street · Grade I* · Cited by 2 sources
+*££ · 75–77 Borough High Street · Grade I · Cited by 2 sources*
+
+```venue-card
+What to see: The galleried courtyard, best on a summer evening
+What to eat: Pub food, 11am to 10pm
+Price: ££
+Opening times: 11am to 11pm, midnight Thursday to Saturday
+Listed: Grade I
+Where: 75–77 Borough High Street
+Booking: ahead | Beer garden is walk-in only
+```
 
 **London's last galleried coaching inn**, and per CAMRA the only purpose-built pub in the city listed **Grade I**.
 
@@ -284,7 +417,7 @@ The current building dates precisely to **1676–77**, put up immediately after 
 
 **Owned by the National Trust since 1937** and operated under lease by Greene King. Dickens knew it and put it in *Little Dorrit*.
 
-**Pub food**, served from 11am to 10pm daily; the pub opens 11am to 11pm, until midnight Thursday to Saturday. Tables can be booked, but the beer garden is walk-in only. See the courtyard, at its best on a summer evening. It is stop 2 on our [Bankside and Borough walk](/articles/bankside-borough-walk/), beside the yards of the inns that have gone.
+It is stop 2 on our [Bankside and Borough walk](/articles/bankside-borough-walk/), beside the yards of the inns that have gone.
 
 ![The galleried courtyard of the George Inn in Southwark, with barrels for tables and the Parliament Bar sign](../../assets/articles/historic-pubs-dining-rooms-london/the-george-courtyard.jpg)
 
@@ -292,25 +425,41 @@ The current building dates precisely to **1676–77**, put up immediately after 
 
 ### The Guinea, Mayfair
 
-*£££ · 30 Bruton Place · CAMRA three-star interior* · Cited by 2 sources
+*£££ · 30 Bruton Place · CAMRA three-star interior · Cited by 2 sources*
 
-A Mayfair mews pub with **an interior CAMRA rates three-star — of outstanding national historic importance**, CAMRA's highest rating. It is not statutorily listed.
+```venue-card
+What to see: An interior CAMRA gives three stars
+What to order: Dry-aged British beef from the grill
+Price: £££
+Opening times: 11am to 11pm, Sunday to 9pm
+Ages: 12 and over in the restaurant
+Dogs: In the bar only
+Where: 30 Bruton Place
+```
 
-Rebuilt in 1741 and licensed in 1754, though the pub itself says an inn has stood on the site since 1423. The Guinea Grill restaurant opened in **1952** and calls itself London's original steakhouse, specialising in dry-aged British beef from an open grill.
+A Mayfair mews pub. Three stars is CAMRA's highest rating, for **an interior of outstanding national historic importance**. It is not statutorily listed.
 
-The pub opens 11am to 11pm Monday to Saturday and 11am to 9pm Sunday. Children in the restaurant must be at least 12, and dogs are welcome in the bar only.
+Rebuilt in 1741 and licensed in 1754, though the pub itself says an inn has stood on the site since 1423. The Guinea Grill restaurant opened in **1952** and calls itself London's original steakhouse. The grill is an open one.
 
 ### The Viaduct Tavern, Holborn
 
-*££ · 126 Newgate Street · Grade II* · Cited by 2 sources
+*££ · 126 Newgate Street · Grade II · Cited by 2 sources*
 
-A surviving **Victorian gin palace**: etched and gilded glass, three pre-Raphaelite-style painted panels, and a rare surviving cashier's booth. Built 1874–75 and remodelled by Arthur Dixon around 1900.
+```venue-card
+What to see: Gilded glass and three painted panels
+What to eat: Toasties and pies
+Price: ££
+Opening times: Mon to Fri 11am to 11pm, Sat noon to 8pm
+Listed: Grade II
+Where: 126 Newgate Street
+Booking: ahead | Closed Sundays
+```
+
+A surviving **Victorian gin palace**: etched as well as gilded glass, panels painted in pre-Raphaelite style, and a rare surviving cashier's booth. Built 1874–75 and remodelled by Arthur Dixon around 1900.
 
 > ⚠️ **Closed Sundays.**
 
 The cellars are widely sold as Newgate Prison cells. Newgate did stand across the road, but the evidence points to these being storage cellars.
-
-**The food is toasties and pies.** Open 11am to 11pm Monday to Friday and noon to 8pm Saturday; tables can be booked.
 
 ![The ornate red moulded ceiling and gilt mirrors inside the Viaduct Tavern's Victorian gin palace interior](../../assets/articles/historic-pubs-dining-rooms-london/the-viaduct-tavern-gin-palace.jpg)
 
@@ -318,11 +467,21 @@ The cellars are widely sold as Newgate Prison cells. Newgate did stand across th
 
 ### Ye Olde Mitre, Holborn
 
-*££ · 1 Ely Court · closed Sundays* · Cited by 3 sources
+*££ · 1 Ely Court · closed Sundays · Cited by 3 sources*
 
-Hidden up an alley off Ely Place, on land that belonged to the Bishop of Ely; the pub is believed to date from 1546, when it served the bishop's household staff.
+```venue-card
+What to see: A pub hidden up an alley off Ely Place
+What to eat: Toasties and home-made bar snacks
+Price: ££
+Opening times: Mon to Fri 11am to 11pm, Sat to 9pm
+Closed: Sundays
+Where: 1 Ely Court
+Booking: ahead
+```
 
-A Fuller's pub, and **food is home-made bar snacks and toasties only**, so come for a pint, not dinner. Open 11am to 11pm Monday to Friday and 11am to 9pm Saturday (food until 4pm). Closed Sundays. Tables can be booked.
+It stands on land that belonged to the Bishop of Ely; the pub is believed to date from 1546, when it served the bishop's household staff.
+
+A Fuller's pub to **come to for a pint, not dinner**. Food stops at 4pm on Saturday.
 
 ![The painted hanging sign of Ye Olde Mitre showing a bishop's mitre and the date 1546](../../assets/articles/historic-pubs-dining-rooms-london/ye-olde-mitre.jpg)
 
@@ -330,31 +489,54 @@ A Fuller's pub, and **food is home-made bar snacks and toasties only**, so come 
 
 ### The Seven Stars, Holborn
 
-*££ · 53 Carey Street · no reservations* · Cited by 5 sources
+*££ · 53 Carey Street · no reservations · Cited by 5 sources*
 
-Behind the Royal Courts of Justice, with a blackboard menu that changes daily and no reservations.
+```venue-card
+What to see: Three narrow rooms, partly timber-framed
+What to eat: Proper cooking from a daily blackboard
+Price: ££
+Opening times: Noon to 11pm, Sunday to 10pm
+Where: 53 Carey Street · behind the Royal Courts
+Booking: nobookings | Walk-in only
+```
 
-Grade II listed, partly timber-framed under painted brick, with a jettied bay that may once have been a separate building.
+The building is Grade II listed, with timber framing under painted brick and a jettied bay that may once have been a separate building.
 
-**The food is a changing menu of proper cooking, not pub standards**, depending on availability and the landlady's pleasure. It is walk-in only, in three narrow rooms. Open noon to 11pm Monday to Saturday and noon to 10pm Sunday.
+**The food is not pub standards**; the menu depends on availability and the landlady's pleasure.
 
 ### The Old Bell Tavern, Fleet Street
 
-*££ · 95 Fleet Street · a Nicholson's pub* · Cited by 2 sources
+*££ · 95 Fleet Street · a Nicholson's pub · Cited by 2 sources*
 
-A seventeenth-century tavern directly behind St Bride's, the printers' and journalists' church. Stained glass and an old wooden staircase remain.
+```venue-card
+What to see: Stained glass and an old wooden staircase
+Price: ££
+Run by: Nicholson's
+Where: 95 Fleet Street · behind St Bride's
+```
 
-Now a Nicholson's pub. Tradition says Wren built the tavern to house the masons rebuilding St Bride's after the Great Fire.
+A seventeenth-century tavern directly behind St Bride's, the printers' and journalists' church.
+
+Tradition says Wren built the tavern to house the masons rebuilding St Bride's after the Great Fire.
 
 ### The Mayflower, Rotherhithe
 
-*££ · 117 Rotherhithe Street · river terrace* · Cited by 4 sources
+*££ · 117 Rotherhithe Street · river terrace · Cited by 4 sources*
+
+```venue-card
+What to see: The Pilgrims' landing steps, from the jetty
+What to eat: Classic British pub food, by candlelight upstairs
+Price: ££
+Quiz: Tuesday evenings
+Where: 117 Rotherhithe Street
+Booking: ahead | The jetty is walk-in only
+```
 
 The Pilgrims' ship sailed from **the landing steps next door** in 1620, and the mooring point is still visible at low tide from the pub's small river terrace.
 
 The building dates from around 1780, when it was the Spread Eagle, and was given its Tudor-style interior in a **1957 refurbishment** when it took the Mayflower name. A well-executed antiquarian reconstruction, not surviving 17th-century fabric, and none the worse for it.
 
-**Classic British pub food**, eaten in the ground-floor bar, the candlelit upstairs restaurant or on the decked jetty over the Thames. **The ground floor and upstairs restaurant take bookings; the jetty is walk-in only.** There is a pub quiz on Tuesday evenings. **It is still licensed to sell US postage stamps.**
+**The ground-floor bar and the upstairs restaurant take bookings**, and the jetty is decked. **It is still licensed to sell US postage stamps.**
 
 ![Roast dinners on the jetty terrace at the Mayflower in Rotherhithe, with the City of London skyline across the Thames](../../assets/articles/historic-pubs-dining-rooms-london/the-mayflower-river-terrace.jpg)
 
@@ -362,7 +544,16 @@ The building dates from around 1780, when it was the Spread Eagle, and was given
 
 ### The Spaniards Inn, Hampstead
 
-*££ · Spaniards Road · by the Heath* · Cited by 3 sources
+*££ · Spaniards Road · by the Heath · Cited by 3 sources*
+
+```venue-card
+What to see: The inn and toll house that narrow the road
+What to eat: Pub food and a Sunday roast
+Price: ££
+Opening times: Tue to Sat 10am, Mon noon, Sun 11.30am; to 11pm
+Outside: A garden for summer
+Where: Spaniards Road, by the Heath
+```
 
 A seventeenth-century brick and weatherboarded inn on the edge of Hampstead Heath, with the old toll house opposite still narrowing the road to a single lane.
 
@@ -372,7 +563,7 @@ The Dick Turpin stories attached to it are folklore; the inn itself lists him am
 
 *The Spaniards Inn's garden.*
 
-**Pub food and a Sunday roast**, in a Grade II listed inn that says it was built in 1585 by two Spanish brothers, with a garden for summer. Open 10am to 11pm Tuesday to Saturday, noon to 11pm Monday and 11.30am to 10.30pm Sunday. It sits between Kenwood House and Parliament Hill.
+The inn is Grade II listed, and says it was built in 1585 by two Spanish brothers. On Sunday it closes at 10.30pm. It sits between Kenwood House and Parliament Hill.
 
 ---
 
