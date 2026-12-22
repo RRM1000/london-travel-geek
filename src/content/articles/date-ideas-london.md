@@ -249,7 +249,7 @@ Opened in 1911, with **98 leather armchairs**, sofas across the back row and **d
 
 - **Galleries:** the national museums are free, and the [National Gallery](#national-gallery-friday-lates-trafalgar-square) is open until 9pm on Fridays.
 - **The Barbican Conservatory** is free with a timed ticket on selected days from **28 November 2026 to 3 January 2027**: plants under glass in the middle of the Barbican estate. {until=2027-01-03}
-- **Viewpoints:** [Sky Garden](#sky-garden-city-of-london), Horizon 22 and The Garden at 120 are free; Parliament Hill and Primrose Hill cost nothing at any hour, although Primrose Hill is locked overnight on summer weekends.
+- **Viewpoints:** [Sky Garden](#sky-garden-city-of-london), Horizon 22 and The Garden at 120 are free; Parliament Hill and Primrose Hill cost nothing at any hour, although Primrose Hill is locked from 10pm to 6am on Friday, Saturday and Sunday nights in summer.
 - **Live music and comedy:** [Ain't Nothin' But](#aint-nothin-but-soho) before its cover charge starts, and Angel Comedy every night.
 - **Columbia Road** on a Sunday morning, for flowers you can carry home.
 
@@ -303,7 +303,7 @@ For a proposal over dinner, book the room rather than the restaurant: **Clos Mag
 
 ### Summer
 
-- **Rooftops reopen**: Frank's Cafe in Peckham, the Queen Elizabeth Hall Roof Garden and the other summer-only roofs in our [rooftop bars guide](/articles/best-rooftop-bars-london/) are shut until spring 2027.
+- **Rooftops reopen**: the Queen Elizabeth Hall Roof Garden and the other summer-only roofs in our [rooftop bars guide](/articles/best-rooftop-bars-london/) are shut until spring 2027, and Frank's Cafe in Peckham until May.
 - **Hampstead Heath**: Parliament Hill for the view, and the Mixed Pond, open to everyone from April to October for £5 a swim.
 - **Regent's Park Open Air Theatre** plays only in summer. Its 2027 season had not been announced on 24 November 2026; [the theatre's what's on page](https://openairtheatre.com/whats-on) will list it.
 - **Outdoor film**: Everyman's free Screen on the Canal at King's Cross runs from late June to mid-August, watched from the steps above the Regent's Canal, and Rooftop Cinema Club, deckchairs and headphones from £14, is adults only after 5pm. Details are in the [outdoor cinema guide](/articles/outdoor-cinema-london/).

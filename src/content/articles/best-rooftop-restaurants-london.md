@@ -331,7 +331,7 @@ The roof is the top floor of a four-floor, Young's-owned building with three sep
 ```venue-card
 What to order: Prime cuts from the charcoal Bertha oven
 Price: £15 to £30 a head
-Opening times: From 6.30am weekdays, 7am weekends, to 10pm
+Opening times: From 6.30am weekdays, 7am weekends; rooftop to 10pm
 The terrace: Open-air, with heated igloos in winter
 Where: 10th floor, Montcalm Royal London House, Finsbury Square
 Button: Visit the website | https://etmcollection.co.uk/venue/aviary-rooftop-restaurant-terrace-bar/

@@ -165,7 +165,7 @@ For the Christmas shows and pantos, see our [Christmas shows guide](/articles/ch
 
 **Two rooftops start showing Christmas films with dinner**: JOIA at Battersea Power Station every night from Thursday 19 November, and Kitchen at Holmes in Marylebone, with a cheese fondue, from Thursday 26 November. Both are from £75 a head; our [outdoor cinema guide](/articles/outdoor-cinema-london/) has the details.
 
-**Rooftop bars change for winter.** Frank's Cafe, the Queen Elizabeth Hall Roof Garden and Roof East are closed until spring 2027, while Sabine, Radio Rooftop and Netil 360 stay open under cover or with heaters. Our [rooftop bars guide](/articles/best-rooftop-bars-london/) says which roofs are open.
+**Rooftop bars change for winter.** The Queen Elizabeth Hall Roof Garden and Roof East are closed until spring 2027 and Frank's Cafe until May, while Sabine, Radio Rooftop and Netil 360 stay open under cover or with heaters. Our [rooftop bars guide](/articles/best-rooftop-bars-london/) says which roofs are open.
 
 **Three awards nights fall in the month**: the Booker Prize winner was announced on Monday 9 November and the Royal Variety Performance was on Friday 20th; the Fashion Awards are on Monday 30th. The details are in our [awards ceremonies guide](/articles/award-ceremonies-london/).
 

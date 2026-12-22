@@ -42,7 +42,7 @@ That changes the whole shape of this question. The Shard still has something no 
 > - **At short notice:** **The Garden at 120**, free with no booking at all. Closed on bank holidays and in high wind.
 > - **St Paul's up close:** **One New Change** roof terrace, free and walk-in, reported open 6am to midnight.
 > - **The free panorama:** **Parliament Hill**, with official vistas to both St Paul's and the Palace of Westminster.
-> - **Rooftop bar:** **Frank's Cafe** in Peckham, from the top of a car park. No bookings, card only, and closed until summer 2027.
+> - **Rooftop bar:** **Frank's Cafe** in Peckham, from the top of a car park. No bookings, card only, and closed until May 2027.
 
 > 📘 **How we choose these (editorial note).**
 > No paid placements. These are drawn from a wide spread of sources rather than any single list - the food and travel press, the big listings sites, independent blogs and specialists, video, and what Londoners recommend themselves - and cross-referenced against each other. Free means free — no minimum spend and no drink required. Every price, opening time and booking rule on this page was checked against the venue's own website on 2 September 2026, and where a venue does not publish a figure we say so rather than repeating one. Booking rules and opening hours at the free viewpoints change often; check on the day.
@@ -532,9 +532,7 @@ The photograph everyone takes, with protected vistas to both St Paul's and Westm
 
 Two notes. The official framework itself now admits **the Euston towers partly obscure the City cluster**, with St Paul's framed between two of them — the view is not what it was, and the writing on the stone predates the buildings.
 
-> ⚠️ **The detail nearly every guide misses.** Primrose Hill closes **10pm to 6am during British Summer Time** — the Royal Parks closed it on Friday, Saturday and Sunday nights from 3 April to 8 November in 2026 — and it also shuts nightly around Bonfire Night (30 October to 9 November in 2026) and from 8pm on 30 December to 6am on 1 January. That is the trap: people go up on a summer Friday evening expecting the hill to be open all night and find the gates shut.
-
-Royal Parks publishes no height, no postcode and no nearest station for the hill on any of its pages, so treat the 64-metre figure that circulates as unofficial.
+> ⚠️ **The detail nearly every guide misses.** Primrose Hill is locked **from 10pm to 6am on Friday, Saturday and Sunday nights during British Summer Time** (3 April to 8 November in 2026). It also shuts every night around Bonfire Night (30 October to 9 November in 2026) and from 8pm on 30 December to 6am on 1 January. That is the trap: people go up on a summer Friday evening expecting the hill to be open all night and find the gates shut.
 
 ### Alexandra Palace terrace
 
@@ -778,7 +776,7 @@ Booking: nobookings | First come, first served
 
 A bar on the top deck of a **multi-storey car park** on Rye Lane, run as part of Bold Tendencies, with an uninterrupted central London skyline laid out across the whole of south London. The best free-entry rooftop view in the city, and the least likely building to be delivering it.
 
-> ⚠️ **Closed until summer 2027.** It opens for one season and shuts for the rest of the year.
+> ⚠️ **Closed until May 2027.** It opens from May to September and shuts for the rest of the year.
 
 Lift access must be arranged with security at the main entrance and you have to be accompanied. Once up, Levels 7 to 10 are step-free — but **Peckham Rye station itself is not**, which is the harder problem. The address is Floors 7–10, Peckham Multi-Storey Car Park, SE15 4ST.
 
@@ -799,9 +797,9 @@ Booking: walk-in | For the terrace; the bar and restaurant take bookings
 
 **The terrace cannot be booked**, so the reliable play is to book Bōkan 38 and go up to the terrace when there is room.
 
-Terrace hours are **4pm–11pm Monday to Wednesday, to midnight Thursday, to 1am Friday, noon–1am Saturday and noon–11pm Sunday**, and two pages on their own site disagree about Friday opening — one says 4pm, the other 2pm.
+Terrace hours are **4pm–11pm Monday to Wednesday, to midnight Thursday, to 1am Friday, noon–1am Saturday and noon–11pm Sunday**. The bar below keeps the same hours, except that it opens at 2pm on Friday.
 
-> ⚠️ **The terrace closes for the winter entirely.** Not "gets cold" — there is no service on the terrace during the winter months, and the dates are not published. Between roughly November and spring you are booking a bar with a window, not a rooftop. Cancel a restaurant booking inside 24 hours and there is a £20 per person charge, £10 for the bar.
+> ⚠️ **The terrace closes for the winter entirely.** Not "gets cold" — there is no service on the terrace during the winter months. Between roughly November and spring you are booking a bar with a window, not a rooftop. Cancel a restaurant booking inside 24 hours and there is a £20 per person charge, £10 for the bar.
 
 ### Duck & Waffle, City
 
@@ -848,26 +846,24 @@ The **SAMBA ROOM bar and lounge** is the part with terrace access, and it runs l
 
 Not to be confused with their Covent Garden site, which is on the market building's Opera Terrace and much lower.
 
-### Aviary, Shoreditch
+### Aviary, Finsbury Square
 
-*10th floor · Mon–Fri 6.30am–midnight, Sat–Sun 7am–midnight*
+*10th floor · from 6.30am Mon–Fri, 7am Sat–Sun · rooftop closes 10pm*
 
 ```venue-card
 The view: The City skyline
 Price: Full English £19.50, buffet £25
-Opening times: Weekdays 6.30am to midnight, weekends from 7am
+Opening times: From 6.30am weekdays, 7am weekends; rooftop to 10pm
 Height: 10th floor
 Where: 22–25 Finsbury Square, near Moorgate
 Booking: ahead | On its website
 ```
 
-The unusual thing here is the hour: **it opens early**, making it one of the only rooftops in London where you can eat breakfast looking at the City skyline. It is also one of the longest-opening.
+The unusual thing here is the hour: **it opens early**, making it one of the only rooftops in London where you can eat breakfast looking at the City skyline. The restaurant and bar run to midnight, but **the rooftop closes at 10pm**.
 
 **The early slot is a real breakfast service, open to anyone** — not a residents-only hotel buffet, which is the assumption that stops people trying. It is a public a la carte menu: an omelette is £12, smashed avocado £12, granola £10, plus 12.5% service.
 
 It is in the Montcalm Royal London House (EC2A 1DX) — which is Finsbury, not Shoreditch proper, five minutes from Moorgate or Old Street. The site calls the terrace open-air and al fresco but says nothing about a roof or heaters, so treat winter as a gamble.
-
-aviarylondon.com now redirects to the ETM Collection site, which is where the current menus and hours live.
 
 ### 12th Knot, South Bank
 
@@ -875,7 +871,7 @@ aviarylondon.com now redirects to the ETM Collection site, which is where the cu
 
 ```venue-card
 The view: The Thames and the City
-Opening times: Tuesday to Friday from 5pm, Saturday from 4pm
+Opening times: Tuesday to Saturday from 5pm
 Terrace: Closes 10pm, first come, first served
 Dress code: Smart casual, no sportswear or flip-flops
 Ages: Over-18s only
@@ -885,7 +881,7 @@ Booking: walk-in | Where possible; booking recommended
 
 The Thames and the City from the top of Sea Containers, looking straight across at the north bank — one of the few south-bank rooftops facing the right way.
 
-**Shut on Sundays and Mondays**, which catches people out constantly. The trading days are **Tuesday and Wednesday 5pm–midnight, Thursday and Friday 5pm–12.30am, Saturday 4pm–12.30am**.
+**Shut on Sundays and Mondays**, which catches people out constantly. The trading days are **Tuesday and Wednesday 5pm–midnight, Thursday to Saturday 5pm–12.30am**.
 
 > ⚠️ **The terrace closes two hours before the bar does.** A licensing condition shuts the outdoor terrace at **10pm** even though the room behind it stays open past midnight, and terrace seating is first come, first served — you cannot reserve it. Arriving at 10.30 for a rooftop drink gets you an indoor one.
 
@@ -922,9 +918,9 @@ The other two sites are **133A Rye Lane, Peckham SE15 4BQ** and **Manette Street
 * **The highest view is free.** Horizon 22 beats The Shard's gallery by around ten metres and costs nothing. Anything that still calls The Shard the highest public viewpoint in western Europe is out of date.
 * **Three free viewpoints need tickets** — Horizon 22, Sky Garden and The Lookout. Only The Garden at 120, One New Change, Tate Modern, Bar Cicoria and the OXO gallery are true walk-ins. Horizon 22 also takes same-day walk-ins by QR code at the door, subject to space.
 * **Check the day, not just the hour.** Severndroog Castle's viewing platform opens **Sundays only**. Westminster Cathedral's tower is Wednesday to Sunday. 12th Knot is shut Sundays and Mondays. The Garden at 120 shuts on bank holidays, and The Lookout closes on scattered individual dates that are not weekends.
-* **Primrose Hill closes at 10pm during British Summer Time**, and nightly around Bonfire Night and New Year's Eve. Alexandra Palace terrace, a comparable north London panorama, has no closing time at all.
+* **Primrose Hill is locked at 10pm on Friday, Saturday and Sunday nights during British Summer Time**, and nightly around Bonfire Night and New Year's Eve. Alexandra Palace terrace, a comparable north London panorama, has no closing time at all.
 * **You can usually avoid paying.** Greenwich's famous view is outside the paid Observatory. St Paul's is free to look at from One New Change. Aqua Shard is cheaper than a Shard ticket. The best Tower Bridge view is the free pavement.
-* **Seasons close things you would not expect.** Frank's Cafe runs 15 May to 12 September and then shuts for the year. Bōkan withdraws terrace service entirely for the winter. The Chimney Lift is back open after a maintenance closure that ran to 7 September 2026.
+* **Seasons close things you would not expect.** Frank's Cafe runs from May to September and then shuts for the year. Bōkan withdraws terrace service entirely for the winter. The Chimney Lift is back open after a maintenance closure that ran to 7 September 2026.
 * **The best light** is the hour before sunset — and most free City viewpoints close before it in winter. The Lookout on a Monday or Friday, or Tate Modern on a Friday or Saturday, are the exceptions.
 * **Prices move more than guides admit.** St Paul's ran a £24 summer rate to 1 September and charges £27 after that. Alexandra Palace's Summit showed a discounted £24.50 the day after that discount expired. Book from the venue's own live checkout, not from a figure in an article.
 

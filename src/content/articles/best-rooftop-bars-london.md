@@ -23,7 +23,7 @@ faq:
   - q: "Which London rooftop bars are open in winter?"
     a: "Sabine (retractable roofs and heating), Radio Rooftop (heated patios), Los Mochis (a terrace that can be fully enclosed and heated), Stanley's in Mayfair (retractable roof), London Bridge Rooftop (every table under cover), Netil 360 (a heated winter tent) and the Queen of Hoxton (a heated yurt) are all open in winter 2026–27. The Sky Garden is indoors, behind glass."
   - q: "Which London rooftop bars are closed for winter?"
-    a: "Frank's Cafe (it opens May to September and is back in May 2027), the Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East are all closed until spring 2027. The Rooftop at The Standard is closed until April 2027, though Sweeties on the floor below is open. JOIA's roof is open only for ticketed Christmas film nights."
+    a: "Frank's Cafe is closed until May 2027. The Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East are closed until spring 2027. The Rooftop at The Standard is closed until April 2027, though Sweeties on the floor below is open. JOIA's roof is open only for ticketed Christmas film nights."
   - q: "Is there a free rooftop bar in London?"
     a: "The Sky Garden at 20 Fenchurch Street is free to enter with a ticket booked online, released weekly up to three weeks ahead, and has bars inside. Frank's Cafe in Peckham charges no entry either, but it only opens in summer."
   - q: "Do London rooftop bars have age limits?"
@@ -41,7 +41,7 @@ This guide counts how many independent lists name each bar. For a roof where the
 > - **In winter:** **Sabine** at St Paul's has retractable roofs and heating, and after 4pm it is strictly 21 and over. **Radio Rooftop** on the Strand has heated patios and is also 21 and over.
 > - **On the South Bank:** **12th Knot** at the top of Sea Containers. The terrace cannot be booked and closes at 10pm.
 > - **Free:** **Sky Garden** is free with a ticket booked online, released up to three weeks ahead.
-> - **Closed until spring 2027:** Time Out's number one, the **Queen Elizabeth Hall Roof Garden**, along with Frank's Cafe, The Culpeper, Bussey and Roof East.
+> - **Closed until spring 2027:** Time Out's number one, the **Queen Elizabeth Hall Roof Garden**, along with The Culpeper, Bussey and Roof East. Frank's Cafe is back in May.
 
 > 📊 **The evidence behind this guide.**
 > **20 independent sources carrying 420 citations** across **126 named bars**. **76 are named by two or more sources.**
@@ -64,7 +64,7 @@ This guide counts how many independent lists name each bar. For a roof where the
 | **1864** | Oxford Street | Heated igloos and huts on the John Lewis roof |
 | **The Sky Garden** | City | Glass-roofed and indoors, but naturally ventilated, so dress for the weather |
 
-**Closed until spring 2027:** Frank's Cafe, the Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East. **Closed for the season:** The Rooftop at The Standard until April 2027 (Sweeties, the floor below, is open) and JOIA's roof, which opens only for ticketed Christmas film nights.
+**Closed until spring 2027:** the Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East. **Closed until May 2027:** Frank's Cafe. **Closed for the season:** The Rooftop at The Standard until April 2027 (Sweeties, the floor below, is open) and JOIA's roof, which opens only for ticketed Christmas film nights.
 
 ## Booking
 
@@ -148,7 +148,7 @@ A rooftop terrace on Carter Lane looking straight at the dome of St Paul's, open
 
 ```venue-card
 What to drink: Golden Hour, £23, or Kiya Fizz, £18
-Opening times: Tue, Wed 5pm to midnight; Thu to Sat to 12.30am
+Opening times: Tue, Wed 5pm to midnight; Thu to Sat 5pm to 12.30am
 The terrace: Closes at 10pm
 Ages: Over-18s
 Where: Top of Sea Containers, South Bank
@@ -160,7 +160,7 @@ Button: Book a table | https://www.sevenrooms.com/explore/12thknot/reservations/
 
 *The bar at 12th Knot, Sea Containers London. Photo: [12th Knot](https://maps.google.com/maps/contrib/108339731463251079467) on Google Maps.*
 
-The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked**. The Golden Hour cocktail is Laurent-Perrier, Grey Goose, strawberry and basil. **It is closed on 1 to 4 and 8 to 11 December for a private event.**
+The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked**. The Golden Hour cocktail is Laurent-Perrier, Grey Goose, strawberry and basil. **It is closed until 30 December 2026**, then opens from 7pm to 2am on New Year's Eve for a ticketed party.
 
 ## Named by nine sources
 
@@ -607,7 +607,7 @@ A bar near the Tower with a resident DJ on Fridays and Saturdays. Inside is scor
 ```venue-card
 What to drink: Peach & Quiet, £17
 Price: Cocktails around £16
-Opening times: From 4pm, noon at weekends
+Opening times: From 4pm, 2pm on Friday, noon at weekends
 In winter: Indoor bar only
 Where: 37th to 39th floors, Novotel, Marsh Wall
 Booking: ahead | Bar and restaurant only; the roof is walk-in
