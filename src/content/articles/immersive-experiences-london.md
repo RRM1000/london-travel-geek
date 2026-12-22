@@ -143,8 +143,6 @@ Where: Westfield Stratford City
 Booking: ticket
 ```
 
-*Adults £39.90–£65.10, 18–25 £34.65–£59.85, under-18s £29.40–£53.55, plus 5% booking fee*
-
 You roam three districts (Old Town, the Town Square and Black Lake), pick up story threads from the characters and follow whichever you like. The Canada Water original closed on 28 February 2026 after 625 performances; this rebuild is bigger, on several levels and accessible.
 
 ![A canal between painted wooden balconies strung with festoon lights at Phantom Peak](../../assets/articles/immersive-experiences-london/phantom-peak.jpg)

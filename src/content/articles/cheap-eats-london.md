@@ -248,8 +248,8 @@ A second site is at 72 Aubert Park, Arsenal.
 *£ · 2 min from St James Street · walk-in · Cited by 3 mexican sources*
 
 ```venue-card
-What to order: Mexican home and street food
-Price: £
+What to order: Chilaquiles, quesadillas de comal
+Price: £5 to £8 a dish
 Opening times: Fri and Sat 1pm to 8pm, Sun 12pm to 4pm
 Where: 2 min from St James Street
 Booking: walk-in
@@ -711,7 +711,7 @@ Booking: walk-in
 
 ## Wetherspoons, and why they earn a mention
 
-Four London Wetherspoons are in buildings people would pay to look at, and and each opens in the morning.
+Four London Wetherspoons are in buildings people would pay to look at, and each opens in the morning.
 
 Order at the bar or through the app.
 

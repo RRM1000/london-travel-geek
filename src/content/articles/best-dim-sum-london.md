@@ -161,7 +161,6 @@ Weekend dim sum is walk-in.
 ```venue-card
 Price: £35 to £55 a head
 Good for: A date or a small group
-The room: Family-run, with tablecloths
 Where: Gerrard Street, 3 min from Leicester Square
 Button: Visit the website | https://plumvalley.co.uk/
 ```

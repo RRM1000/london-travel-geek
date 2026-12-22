@@ -21,7 +21,7 @@ faq:
   - q: "Where are London's best brewery taprooms?"
     a: "Two beer miles cover most of it. Bermondsey — the stretch of railway arches south of Tower Bridge — has The Kernel, Anspach & Hobday, Cloudwater and half a dozen more within a fifteen-minute walk of each other. Blackhorse Lane in Walthamstow is the newer beer mile, built around Exale Brewing & Taproom."
   - q: "Do London's craft beer pubs take bookings?"
-    a: "Most don't, and don't need to — a micropub with one room and a handpump is a walk-in by design. The taprooms with a kitchen behind them are the exception: Exale, Hackney Church Brew Co, The Pembury Tavern, Howling Hops and Jolly Coopers in Epsom take bookings online, and The Bear in Paddington runs a booking page for food."
+    a: "Most don't, and don't need to — a micropub with one room and a handpump is a walk-in by design. The taprooms with a kitchen behind them are the exception: Exale, Hackney Church Brew Co, The Pembury Tavern, Howling Hops and Jolly Coopers in Epsom take bookings online, and The Bear in Paddington runs a booking page for food. Beer Merchants Tap also takes bookings online, and The Kernel does for groups of four or more."
   - q: "Which London pub still pours a pint at 6am?"
     a: "The Market Porter at Borough Market, one of only two pubs left in London with a licence for the old market trading hours — it opens 6am to 9am on weekdays before closing and reopening for the normal evening session."
 heroImage: ../../assets/articles/best-craft-beer-pubs-london/the-market-porter.jpg
@@ -176,7 +176,7 @@ What to drink: Its own beer, across fourteen taps
 Price: ££
 Opening days: Thursday to Sunday
 Open until: 2am on Friday and Saturday
-Where: Unit 2C Uplands Business Park, E17 5QJ
+Where: Unit 2C Uplands Business Park, Blackhorse Lane, E17 5QJ
 Booking: ahead | Online
 Button: Visit the taproom's site | https://www.exale.uk
 ```
@@ -291,7 +291,7 @@ Booking: easy | Book for six or more at weekends
 Button: Visit the bar's site | https://www.howlinghops.co.uk
 ```
 
-**"The UK's first dedicated tank bar,"** in its own words: the beer comes **out along a ten-metre bar** rather than through a font. It moved to Queen's Yard from a previous site on Mare Street some years ago, so an older write-up may place it elsewhere.
+**"The UK's first dedicated tank bar,"** in its own words: the beer is poured **along a ten-metre bar** rather than through a font. It moved to Queen's Yard from a previous site on Mare Street some years ago, so an older write-up may place it elsewhere.
 
 A European-style beer hall rather than a traditional pub: long tables, high ceilings, food cooked and eaten in the same room. Victoria Park is close.
 
@@ -446,7 +446,7 @@ Holborn's **Ye Olde Mitre** — a completely different pub from the Barnet CAMRA
 
 **Most of this list is walk-in.** The CAMRA branch winners above are almost all one-room micropubs; turn up and find a seat if there is one.
 
-**The exception is anywhere with a real kitchen.** Exale, Hackney Church Brew Co, The Pembury Tavern and Howling Hops take table bookings on their own sites. Jolly Coopers in Epsom books dining tables online through Dojo, though its bar is walk-in; The Bear in Paddington runs its own booking page for food.
+**The exception is anywhere with a real kitchen.** Exale, Hackney Church Brew Co, The Pembury Tavern and Howling Hops take table bookings on their own sites. Jolly Coopers in Epsom books dining tables online through Dojo, though its bar is walk-in; The Bear in Paddington runs its own booking page for food. Beer Merchants Tap also takes bookings on its site, and The Kernel does for groups of four or more.
 
 **Hours vary more than in a restaurant guide.** Anspach & Hobday's taproom opens Thursday to Sunday only, and The Kernel's opens Wednesday to Sunday and closes between 8pm and 10pm. Check the hours before travelling out to a brewery taproom.
 

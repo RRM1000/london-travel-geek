@@ -328,7 +328,6 @@ The skewers are grilled over binchōtan charcoal, and use thigh, skin, liver, he
 What to order: Black cod with miso, £55
 Price: £120 and over a head
 Also order: Yellowtail with jalapeño, £29
-Good for: The original London Nobu
 Where: Old Park Lane, Mayfair
 Booking: ahead | On its site
 Button: Book a table | https://www.noburestaurants.com/london-old-park-lane/reservations
@@ -424,7 +423,7 @@ The **tonkotsu ramen** is pork-bone broth boiled for up to eighteen hours until 
 What to order: Shouyu tonkotsu
 Price: Under £20 a head
 Opening times: Lunch and dinner Mon–Fri, dinner Sat–Sun
-Good for: Soupless abura soba and mazemen too
+Also on the menu: Soupless abura soba and mazemen
 Where: Old Street
 Booking: nobookings
 Button: Visit the website | https://monohonramen.com/

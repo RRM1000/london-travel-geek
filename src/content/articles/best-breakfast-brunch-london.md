@@ -19,7 +19,7 @@ faq:
   - q: "Where can I get breakfast very early or very late in London?"
     a: "Duck & Waffle in the City serves 24 hours. The Polo Bar opposite Liverpool Street has traded 24 hours since 1953. Both do a fry-up at any hour."
   - q: "Do I need to book brunch in London?"
-    a: "At weekends, yes for the popular rooms — Granger & Co, Caravan and The Wolseley all fill. Dishoom takes bookings before 6pm for any party size. Most independent cafés are walk-in and the queue moves."
+    a: "At weekends, yes for the popular rooms: Caravan and The Wolseley both fill. Granger & Co takes no bookings for breakfast, so go before 10am. Dishoom takes bookings before 6pm for any party size. Most independent cafés are walk-in and the queue moves."
   - q: "Where can I get a cheap breakfast in London?"
     a: "Wetherspoons serve a cooked breakfast for a few pounds, from 8am until noon every day. The Crosse Keys (a former banking hall) and Hamilton Hall (a former hotel ballroom) are two in notable buildings. Ginger & White in Hampstead does a proper bacon sandwich and flat white, and Beany Green sits on the Little Venice towpath."
   - q: "What is the difference between London brunch and a full English?"
@@ -359,7 +359,7 @@ Price: Brunch dishes £14 to £16.50
 Opening times: Mon–Sat from 8am, Sun from 9am
 Good for: Coffee from its own roastery
 Where: Exmouth Market, Clerkenwell
-Booking: ahead | Usually a weekday morning table
+Booking: easy | Weekday mornings usually have a table
 Button: Book a table | https://www.sevenrooms.com/explore/caravanrestaurants/reservations/create/search?venues=caravankingscross,caravancanarywharf,caravancity,caravancoventgarden,caravanexmouthmarket,caravanfitzrovia,caravanbankside,vardochelsea,caravanmanchester
 ```
 
@@ -478,7 +478,7 @@ Price: Big breakfasts £11–13, pancakes and waffles £8–9
 Opening times: Mon–Fri 8am to 4pm, weekends 9am to 4pm
 Vegan: A pancake stack
 Where: Southwark Street, 5 min from Southwark
-Booking: ahead | Takes bookings through its own site
+Booking: easy | Through its own site
 Button: Book a table | https://thetablecafe.com/book/
 ```
 

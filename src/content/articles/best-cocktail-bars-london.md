@@ -383,14 +383,14 @@ Brothers **Max and Noel Venning** run a short menu with **no theatre**: the drin
 
 ### A Bar with Shapes for a Name, Haggerston
 
+*£££*
+
 ```venue-card
 What to drink: One of about a dozen, on a Bauhaus theme
 Price: £££
 Look for: The sign, which is three shapes
 Where: Haggerston
 ```
-
-*£££*
 
 ![Three amber cocktails in stemmed glasses on coasters cut as a yellow triangle, a red square and a blue circle](../../assets/articles/best-cocktail-bars-london/a-bar-with-shapes-for-a-name-coasters.jpg)
 

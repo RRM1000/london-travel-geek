@@ -97,7 +97,7 @@ What to order: Lamb shoulder caldereta pie, pre-ordered
 Price: £30 to £50 a head
 Opening times: Tue–Sat noon to 3pm and 5pm to 10pm, Sun to 8pm
 Closed: Monday
-Where: Top floor of Kingly Court, near Oxford Circus
+Where: Top floor of Kingly Court, off Carnaby Street · Oxford Circus station
 Booking: ahead | Up to 42 days ahead, eight people at most
 Button: Book a table | https://www.doniarestaurant.com/reservations
 ```

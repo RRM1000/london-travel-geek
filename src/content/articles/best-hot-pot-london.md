@@ -116,7 +116,7 @@ Opening times: The O2 from 11.30am Mon–Fri, 11am Sat–Sun
 Second branch: The O2, quieter except on arena nights
 Where: The Trocadero, near Leicester Square
 Booking: ahead | A few days ahead
-Button: Visit the website | https://www.haidilaoattheo2.com/
+Button: Visit the O2 branch's site | https://www.haidilaoattheo2.com/
 ```
 
 ![A Haidilao table: a divided rectangular pot of mala and clear broth, raw plates of fish, beef and prawn paste, and a ring of dipping sauces and dry seasonings from the counter](../../assets/articles/best-hot-pot-london/haidilao-table.jpg)
@@ -453,9 +453,8 @@ The simmer pots come in halal and pork versions, so a mixed group should say so 
 
 ```venue-card
 What to order: Classic hot pot set, £35 a head
-Price: £40 to £60 a head
+Price: Sets from £32 a head, single pots £39.80
 Vegetarian: £32 set menu
-Single pots: £39.80
 Opening times: Daily, from noon
 Where: 16–18 Upper Tachbrook Street
 Booking: ahead | Online, a few days ahead

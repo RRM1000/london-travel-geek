@@ -116,7 +116,7 @@ What to order: Lamb hotpot, duck-fat chips, sticky toffee pudding
 Sunday lunch: 12pm to 4pm, then à la carte from 4.15pm
 Children: Not in the pub at weekends, or after 5pm
 Nearest station: Piccadilly Circus
-Booking: hard | Restaurant opens Thursdays, 10.30am, three weeks ahead
+Booking: hard | Restaurant tables released Thursdays at 10.30am, three weeks ahead
 Button: Visit the pub's site | https://devonshiresoho.co.uk/
 ```
 
@@ -482,7 +482,7 @@ Button: Book lunch | https://www.theknaveofclubs.co.uk/reservations
 
 *The rotisserie porchetta.*
 
-The rotisserie grill is the centre of the room. **Chickens from butcher Turner & George** are marinated and roasted slowly, alongside rotisserie porchetta with salsa verde. It is one of the cheaper ways to eat on this page.
+The rotisserie grill is the centre of the room. **Chickens from butcher Turner & George** are marinated and roasted slowly, alongside rotisserie porchetta with salsa verde. The pub is one of the cheaper places to eat on this page.
 
 ### The Tamil Prince, Islington — a Tamil kitchen in a Barnsbury pub
 

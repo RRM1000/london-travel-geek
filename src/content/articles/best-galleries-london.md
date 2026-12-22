@@ -361,7 +361,7 @@ A single townhouse full of Old Masters, armour and French eighteenth-century fur
 
 Frans Hals's *The Laughing Cavalier* is the famous one; the armoury in the basement is the surprise.
 
-**Almost nothing else here can be seen so quickly.** It is stop ten of eleven on our [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/).
+**You can finish it in one visit**, which is true of almost nothing else here. It is stop ten of eleven on our [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/).
 
 It closes only on 24, 25 and 26 December. There are Friday Lates, talks and concerts through the year.
 
@@ -373,7 +373,6 @@ It closes only on 24, 25 and 26 December. There are Friday Lates, talks and conc
 Don't miss: Manet's Folies-Bergère and Van Gogh's bandaged ear
 Price: £14, or £16 with the exhibition; 18 and under free
 Opening times: 10am to 6pm, last entry 5.15pm
-How long: A single visit covers it
 Where: Somerset House, WC2R 0RN · 2 min from Temple
 Booking: ticket
 ```
@@ -382,7 +381,7 @@ Booking: ticket
 
 *Manet's A Bar at the Folies-Bergère.*
 
-Impressionists and post-Impressionists in a compact gallery above Somerset House's courtyard — Manet's *A Bar at the Folies-Bergère* and Van Gogh's *Self-Portrait with Bandaged Ear*, in a small collection.
+Impressionists and post-Impressionists in a compact gallery above Somerset House's courtyard — Manet's *A Bar at the Folies-Bergère* and Van Gogh's *Self-Portrait with Bandaged Ear*, in a collection small enough to see in a single visit.
 
 With the voluntary donation the two tickets are £16 and £18. Students, Art Fund members and anyone on Universal or Pension Credit get into the permanent collection free, and students and Universal or Pension Credit claimants pay £7 with the exhibition.
 

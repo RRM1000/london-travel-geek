@@ -382,8 +382,9 @@ Price: £50 to £80 a head
 Lunch: Mon–Sat, 12 to 2.15pm
 Pre-theatre: 3 to 5pm
 Dinner: Mon–Wed from 6pm, Thu–Sat from 5pm
+Closed: Sundays
 Where: 36–40 Rupert Street, 3 min from Piccadilly Circus
-Booking: ahead | Weeks ahead; closed Sunday
+Booking: ahead | Weeks ahead
 Button: Book a table | https://www.darjeeling-express.com/book-a-table
 ```
 
@@ -529,7 +530,7 @@ The same coast as Quilon at a fraction of the price: a Keralan kitchen which its
 *£££ · Soho · Cited by 4 sources · British Indian Good Food Guide 2025*
 
 ```venue-card
-What to order: A hopper, a bowl-shaped rice pancake
+What to order: Hoppers
 Price: £50 to £80 a head
 Other sites: Marylebone, King's Cross and Shoreditch
 Where: Soho

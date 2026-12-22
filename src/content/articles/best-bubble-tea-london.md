@@ -120,7 +120,7 @@ It's pricier than most; Time Out says it's worth paying extra for. It makes its 
 ```venue-card
 What to order: Mango fruit tea with popping boba
 Price: Around £6 to £7.50 a cup
-Best time: A weekday, as there's a queue most days
+Queues: Most days
 Seating: None, takeaway only
 Second branch: 395 Edgware Road, Cricklewood
 Where: 23 Newport Court, WC2H 7JS, 2 min from Leicester Square

@@ -75,6 +75,7 @@ What it is: Stand-up, and improv on Sundays
 Price: ££
 The Players: Sundays at 7.30pm
 Where: 1a Oxendon Street, SW1Y 4EE · 3 min from Piccadilly Circus
+Booking: ahead
 ```
 
 Don Ward opened it in **May 1979**, in the old Gargoyle nightclub on Dean Street, and it has since moved to Oxendon Street.

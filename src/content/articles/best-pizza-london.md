@@ -149,7 +149,7 @@ Opening times: Daily, 4pm to 10pm (pizzeria)
 Other site: The Chancellors, Hammersmith
 Where: North Audley Street, 4 min from Bond Street
 Booking: walk-in | In the pub; the pizzeria takes bookings
-Button: Book a table | https://www.sevenrooms.com/explore/crispmayfair/reservations
+Button: Book the pizzeria | https://www.sevenrooms.com/explore/crispmayfair/reservations
 ```
 
 The most-cited pizza in London. Carl McCluskey's New Haven-style pizza — charred, thin, deliberately scorched at the edge — moved from a Hammersmith pub into The Marlborough, a Mayfair pub on the corner of North Audley Street and North Row.
@@ -522,7 +522,7 @@ Good to know: Deep dish is slow, so expect a wait
 Other sites: Greenwich and Camden
 Where: 22–25 Dean Street, Soho
 Booking: ahead | Online
-Button: Book a table | https://www.sevenrooms.com/explore/japescamden/reservations/create/search/
+Button: Book a table | https://www.sevenrooms.com/explore/japessoho/reservations/create/search/
 ```
 
 Chicago deep dish, in a pan deep enough for a long cheese pull, plus the "London Style" pizza the Soho kitchen invented in 2023, which combines the deep dish with Detroit, Sicilian and Grandma styles and a caramelised cheese edge.

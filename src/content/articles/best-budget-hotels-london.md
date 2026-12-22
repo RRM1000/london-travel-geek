@@ -140,7 +140,7 @@ Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/grea
 
 *The lobby at hub by Premier Inn London King's Cross.*
 
-King's Cross St Pancras is the station for the Eurostar, six Underground lines and the Regent's Canal. The rooms are the same as at the Shoreditch hub. The Sunday we priced was £92 and the February Wednesday £114.
+The rooms are the same as at the Shoreditch hub, and the Regent's Canal is close by. The Sunday we priced was £92 and the February Wednesday £114.
 
 A Mumsnet poster found it "v nice", and on r/TravelHacks it is "reasonably modern, clean, and comfortable". Candace Abroad lists it among London hotels under £150.
 
@@ -187,7 +187,7 @@ Button: Visit the website | https://all.accor.com/hotel/8033/index.en.shtml
 
 *A room at ibis budget London Whitechapel.*
 
-Mumsnet's pick for east London, with one warning: the rooms only sleep three. Visit London lists it for "the low-cost and great location".
+Mumsnet's pick for east London. Visit London lists it for "the low-cost and great location".
 
 The October Sunday was £84 and the April Saturday £107; the December and October Saturdays were £144 and £168. From Whitechapel station, the Elizabeth line reaches Liverpool Street in 3 minutes.
 
@@ -242,7 +242,7 @@ Good to know: 13 minutes to Tottenham Court Road by train
 
 **Rooms and prices:** [Hotels.com](hotelscom:626428768)
 
-A hotel from Marriott's Moxy brand. Visit London calls it "boutique on a budget". A Reddit traveller found it "far away from everything", though the Elizabeth line reaches Tottenham Court Road in 13 minutes.
+A hotel from Marriott's Moxy brand. Visit London calls it "boutique on a budget". A Reddit traveller found it "far away from everything", though Stratford is on the Elizabeth line.
 
 The cheapest room on all five nights was a double with one queen bed: £99 on the October Sunday and £124 on the February Wednesday, then £143 to £199 on the Saturdays.
 
@@ -276,7 +276,7 @@ Good for: The ExCeL exhibition centre, next door
 
 **Rooms and prices:** [Hotels.com](hotelscom:215235)
 
-Beside the ExCeL exhibition centre. From Custom House, the Elizabeth line reaches Liverpool Street in 11 minutes. A Mumsnet poster calls it "excellent - cheaper than a PI", meaning Premier Inn.
+From Custom House, the Elizabeth line reaches Liverpool Street in 11 minutes. A Mumsnet poster calls it "excellent - cheaper than a PI", meaning Premier Inn.
 
 The October Sunday was £76, and the April Saturday and February Wednesday £97 and £101. The October and December Saturdays were £185 and £156.
 
@@ -288,7 +288,7 @@ The October Sunday was £76, and the April Saturday and February Wednesday £97 
 Typical night: £150
 Range: £75 to £153 on our five nights
 Where: Western Gateway, E16 1FA · 9 min from Custom House
-Rooms: Compact, with walk-in rain showers
+Rooms: Walk-in rain showers
 Good for: A roof bar on a floating hotel
 ```
 
@@ -298,7 +298,7 @@ Good for: A roof bar on a floating hotel
 
 *Good Hotel London, moored at Royal Victoria Dock.*
 
-A floating hotel, moored at Royal Victoria Dock, and **Time Out's number one** budget hotel in London. Its prices barely moved: £150 to £153 on three of the five nights, and **£75 on the October Sunday**. There's a bar on the roof.
+A floating hotel, moored at Royal Victoria Dock, and **Time Out's number one** budget hotel in London. Its prices barely moved: £150 to £153 on three of the five nights, and **£75 on the October Sunday**.
 
 ![The roof terrace bar at Good Hotel London at sunset, with the O2 and the Canary Wharf towers across the water](../../assets/articles/best-budget-hotels-london/good-hotel-london-roof-terrace.jpg)
 
@@ -457,7 +457,7 @@ The February Wednesday was £105 and the October Sunday £120, but the October S
 Typical night: £147
 Range: £85 to £221 on our five nights
 Where: 11 Knaresborough Place, SW5 0TJ · 3 min from Earl's Court
-Breakfast: Free for two children with a paying adult
+Breakfast: Free for up to two children when an adult orders one
 Good for: Weeknights, and families
 Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-kensington-earls-court.html
 ```
@@ -468,7 +468,7 @@ Button: Visit the website | https://www.premierinn.com/gb/en/hotels/england/grea
 
 Mumsnet's guide to budget family hotels calls it the best overall, and two family travel blogs pick it for the museums, a short walk away. The Sunday we priced was £85 and the February Wednesday £104. Both October and December Saturdays were over £200, so this is a weeknight hotel if the budget is tight.
 
-It has family rooms and a restaurant, and when an adult orders a Premier Inn breakfast, up to two children eat breakfast free.
+It has family rooms and a restaurant.
 
 #### hub by Premier Inn London West Brompton
 
@@ -528,7 +528,7 @@ Typical night: £88
 Range: £80 to £96 on three of our five nights
 Where: 13-27 Station Road, N22 6UW · 1 min from Wood Green
 Rooms: Shared-bathroom, en-suite, studios and dormitories
-Good for: Artists, who get a discount
+Good for: Artists and creatives, who get a discount
 Button: Visit the website | https://www.greenrooms.london/
 ```
 
@@ -536,7 +536,7 @@ Button: Visit the website | https://www.greenrooms.london/
 
 *The café and bar at Green Rooms.*
 
-An arts hotel opposite Wood Green station, with a discount for artists and creatives. The standard and corner rooms share bathrooms on both floors; there are also en-suite rooms, studio apartments for up to four adults, and two dormitories.
+An arts hotel opposite Wood Green station. The standard and corner rooms share bathrooms on both floors; there are also en-suite rooms, studio apartments for up to four adults, and two dormitories.
 
 The October Sunday was £88, and the October and December Saturdays £96 and £80. The Piccadilly line reaches Leicester Square in 23 minutes and runs all night at weekends.
 

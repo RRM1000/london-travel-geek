@@ -19,7 +19,7 @@ faq:
   - q: "Is there an award for the best barbecue in the UK?"
     a: "Not for restaurants. The British BBQ Society is real but judges competition cook teams rather than places you can eat at, and publishes no dated restaurant results. Grillstock, the other name people remember, ceased trading in 2018. Smokestak holds a Michelin Bib Gourmand, but that is one venue's award, not a barbecue prize."
   - q: "Where do I get proper Texas brisket in London?"
-    a: "Texas Joe's in Bermondsey, next to London Bridge, is the closest to Hill Country tradition — Joe Walters opened it in 2013 specifically to bring that style over. Check the days before you go: it is closed Sunday and Monday, and lunch runs on Thursday and Friday only."
+    a: "Texas Joe's in Bermondsey, next to London Bridge, is the closest to Hill Country tradition — Joe Walters opened it in 2013 specifically to bring that style over. Check the days before you go: it is closed Sunday and Monday, and does not open until 5pm on Tuesday and Wednesday."
   - q: "What is diaspora barbecue?"
     a: "Some of London's newest barbecue is not straight American. Cue Point cooks Afghan flavours through Texan technique and is Time Out's number one; Hon's is Chinese-Texan, above a brewery in Hackney Wick."
   - q: "Is Korean or Turkish barbecue included?"
@@ -35,7 +35,7 @@ There is no judged award for London barbecue: **the British BBQ Society judges c
 > 💡 **The Short Version.**
 > - **The most cited:** **Smokestak** in Shoreditch (nine of sixteen sources), brisket smoked overnight over English oak. The room is dark and loud.
 > - **Vegetables first:** **Acme Fire Cult** (seven sources), opposite the 40FT brewery taproom in Dalston. Closed Monday; it takes bookings.
-> - **The Texan:** **Texas Joe's** by London Bridge, Hill Country barbecue, **closed Sunday and Monday**. Lunch is Thursday and Friday only.
+> - **The Texan:** **Texas Joe's** by London Bridge, Hill Country barbecue, **closed Sunday and Monday**. Lunch is Thursday to Saturday.
 > - **Time Out's number one:** **Cue Point** in Notting Hill, Afghan flavours cooked through Texan technique. Open Tuesday to Sunday, takes bookings, fully halal.
 > - **The fun one:** **Cinder** in St John's Wood and Belsize Park, cooked on a coal-fired Josper grill rather than a smoker. Both sites take bookings.
 > - **For a group:** **Big Easy** at Canary Wharf and Covent Garden, pit-cooked ribs and lobster in a loud room with live bands.
@@ -139,12 +139,12 @@ Booking: walk-in
 ```venue-card
 What to order: Brisket burnt ends with torshi pickles
 Price: £15 to £30 a head
-Opening times: Tue–Sat noon to 10pm
+Opening times: Tue–Sat noon to 4pm and 5pm to 10pm
 Sunday: Barbecue roast platters, noon to 8pm
 Halal: The whole kitchen
 Where: 41 Bramley Road, W10 6SZ
-Booking: ahead | Takes bookings
-Button: Visit the pub's site | https://cue-point.co.uk/
+Booking: ahead
+Button: Visit the website | https://cue-point.co.uk/
 ```
 
 **Time Out's number one.** **Mursal Saiq and Joshua Moroney** cook Afghan flavours through Texan tradition — torshi pickles alongside brisket burnt ends and hot link sausages.
@@ -205,7 +205,7 @@ Tacos: £9.50 on Taco Tuesday
 Sunday roast: From £29.90, sells out by Friday
 Opening times: Sun–Mon noon to 9pm, Tue–Sat to 10.15pm
 Where: 25 Broadwick Street, Soho; also the City
-Booking: ahead | Takes bookings
+Booking: ahead
 Button: Visit the website | https://temperrestaurant.com/
 ```
 

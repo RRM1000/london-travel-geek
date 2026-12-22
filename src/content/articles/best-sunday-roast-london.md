@@ -118,7 +118,7 @@ Button: Book a table | https://booking.resdiary.com/widget/Standard/TheRedLionan
 
 Third in the UK, named London's pub of the year at the 2025 National Pub & Bar Awards and fourth in the trade's own 2026 vote, yet the editorial roast lists barely mention it: three sources here against The Camberwell Arms' four. It is also the roast **Oisin Rogers of The Devonshire sends people to**.
 
-Order the **roast rib of beef (£32)**, or a côte de boeuf for two or three (£95); lamb shank, chicken, pork belly and a vegetable and chestnut roast fill out the menu, all with a Yorkshire pudding and red wine jus.
+Besides the rib of beef there is a côte de boeuf for two or three (£95); lamb shank, chicken, pork belly and a vegetable and chestnut roast fill out the menu, all with a Yorkshire pudding and red wine jus.
 
 The pub has two beer gardens in Highgate Village, open weather permitting.
 
@@ -212,7 +212,6 @@ Drink downstairs first.
 
 ![The Marksman pub on Hackney Road, with its tiled frontage](../../assets/articles/best-sunday-roast-london/the-marksman-hackney-road.jpg)
 *The Marksman, Hackney Road. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:The_Marksman_pub_254_Hackney_Road_2025-05-08.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
-
 
 ### The Waterman's Arms, Barnes
 

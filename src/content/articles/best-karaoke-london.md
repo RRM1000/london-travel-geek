@@ -53,7 +53,7 @@ Prices come in three shapes: **per person per hour**, **for the room by the hour
 
 * **Book ahead for a Friday or Saturday:** Moyagi says its weekend slots usually go weeks ahead, and it takes payment when you book. BAM, Lucky Voice, BAO and Karaoke Box all book online by the slot.
 * **A few days:** the pub rooms — The Star of Bethnal Green, The Star by Hackney Downs, The Old Queen's Head, Bloomsbury Lanes.
-* **Walk-ins taken when a room is free:** Bunga 90 (every day except Saturday before 4pm) and Karaoke Epoc.
+* **Walk-ins taken when a room is free:** Bunga 90 (every day except Saturday before 4pm), Karaoke Epoc and Karaoke Box.
 * **No booking at all:** the open-stage nights at The Star of Kings, the Sebright Arms and The Star by Liverpool Street (free tickets).
 * **Check the day:** Moyagi is closed Monday and Tuesday, U9 on Monday, Lucky Voice Holborn on Sunday and Monday, and The Star by Liverpool Street on Sunday and Monday.
 
@@ -135,7 +135,7 @@ Soho is at 52 Poland Street, W1F 7NQ, with nine rooms. Holborn, at 84 Chancery L
 ```venue-card
 What it is: 22 themed rooms and an open-mic stage
 Price: £45 a head for two hours, hen and stag package
-Rooms for: Four to 35
+Rooms for: Two to 35
 Songs: 48,000
 Open until: 1am Thursday to Saturday, 9pm Sunday
 Booking: ahead | Book the room online
@@ -195,7 +195,7 @@ A Swedish karaoke brand behind Oxford Circus. Private rooms open off one corrido
 
 *A karaoke room at Moyagi.*
 
-Each room has a host and drinks served to it; the izakaya-inspired cocktail bar in the same building is open to people who are not singing. **Sessions are cheapest early on Wednesday or Sunday** and dearest late on Thursday to Saturday, and food and drink are extra.
+Each room has a host, and drinks are brought to it; the izakaya-inspired cocktail bar in the same building is open to people who are not singing. **Sessions are cheapest early on Wednesday or Sunday** and dearest late on Thursday to Saturday, and food and drink are extra.
 
 **Closed Monday and Tuesday. You pay when you book.** Free cancellation ends 72 hours before.
 
@@ -312,7 +312,7 @@ A basement bowling alley under a hotel, with an American diner and eight lanes. 
 ```venue-card
 What it is: A Lucky Voice suite in a bar and cinema
 Songs: 10,000
-Open until: 2am Friday and Saturday, 11pm other nights
+Open until: 2am Friday and Saturday, 11pm Wednesday, Thursday and Sunday
 Private hire only: Monday and Tuesday
 Booking: ahead | Packages with drinks and food
 Button: Book the suite | https://book.theexhibit.co.uk/
@@ -323,8 +323,6 @@ A Balham bar, restaurant and cinema with one karaoke suite. Five sources name it
 ![The restaurant at The Exhibit, with wooden tables, leather banquettes, pendant lamps, pot plants and glazed doors onto a balcony](../../assets/articles/best-karaoke-london/the-exhibit-restaurant.jpg)
 
 *The restaurant at The Exhibit.*
-
-The 11pm close is on Wednesday, Thursday and Sunday.
 
 ### Bunga 90, Covent Garden — 1990s rooms and karaoke at the bar
 
