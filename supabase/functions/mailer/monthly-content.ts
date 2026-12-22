@@ -54,6 +54,13 @@ function dealItem(d: any): EditionItem {
   return { title: `${d.place_name}${where}`, url: String(d.article_url || d.source_url), text };
 }
 
+/** "London deals for January: Dishoom, Bancone and 18 more" */
+function dealSubject(sections: EditionSection[], month: string): string {
+  const names = [...new Set(sections.flatMap((s) => s.items.map((i) => i.title.replace(/\s*\(.*$/, ""))))];
+  const two = names.filter((n) => n.length <= 22).slice(0, 2);
+  return two.length < 2 ? `London deals for ${month}` : `London deals for ${month}: ${two.join(", ")} and ${names.length - 2} more`;
+}
+
 export async function buildDeals(query: Query, today: string): Promise<Edition> {
   const first = monthStart(today), end = addDays(nextMonth(today), -1);
   const rows = await query(
@@ -88,12 +95,12 @@ export async function buildDeals(query: Query, today: string): Promise<Edition> 
     sections.push({ key: g.key, title: g.title, interests: g.interests, items: picked.map(dealItem) });
   }
   const n = sections.reduce((t, s) => t + s.items.length, 0);
-  sections.push({ key: "links", title: "", interests: [], items: [], more: { text: "Every deal we track, with a finder, is on the London deals page.", url: `${SITE}/articles/london-deals/` } });
+  sections.push({ key: "links", title: "", interests: [], items: [], more: { text: "Search every London deal", url: `${SITE}/articles/london-deals/` } });
   return {
     kind: "deals", weekOf: first,
-    subject: `London deals for ${monthName(first)}`,
+    subject: dealSubject(sections, monthName(first)),
     intro: n
-      ? `${n} deals at London restaurants and bars we recommend, starting with the ones that end this month. Each line says what you get, when it runs and anything that rules you out.`
+      ? `${n} deals at London restaurants and bars we recommend${ending.length ? `, starting with the ${ending.length} that end in ${monthName(first)}` : ""}.`
       : "We have no new deals to send this month. The London deals page keeps the full list.",
     sections,
   };
@@ -121,12 +128,11 @@ export async function buildGuides(query: Query, today: string): Promise<Edition>
     items: shown.filter((r) => String(r.category || "More guides") === c).map((r) => ({
       title: String(r.title),
       url: String(r.url ?? `${SITE}/articles/${r.slug}/`),
-      when: `Published ${dayMonth(String(r.published_at))}`,
       text: r.description && !WORKING_NOTE.test(String(r.description)) ? sentence(String(r.description)) : "",
     })),
   }));
   const more = rows.length - shown.length;
-  sections.push({ key: "links", title: "", interests: [], items: [], more: { text: more > 0 ? `${more} more went up in ${monthName(from)}; the home page has the latest.` : "The home page has everything new.", url: `${SITE}/` } });
+  sections.push({ key: "links", title: "", interests: [], items: [], more: { text: more > 0 ? `See the ${more} others from ${monthName(from)}` : "See all our guides", url: `${SITE}/guides/` } });
   return {
     kind: "new-guides", weekOf: thisMonth,
     subject: rows.length ? `New on London Travel Geek in ${monthName(from)}` : `London Travel Geek: ${monthName(from)}`,

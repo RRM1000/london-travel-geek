@@ -1,0 +1,49 @@
+---
+// The page to send people to for the emails: linked from the footer, from the foot of every email
+// ("Get your own copy") and from anywhere outside the site.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import NewsletterSignup from "../../components/NewsletterSignup.astro";
+
+const emails = [
+  { name: "This weekend in London", when: "Every week, before the weekend", text: "What's only on this weekend, what's free, exhibitions and markets, and up to three restaurant deals. Each one has its dates, price and whether to book." },
+  { name: "On sale this week", when: "Mondays", text: "Shows, gigs and sport whose tickets are about to go on sale, with the presale dates and where to buy." },
+  { name: "London deals", when: "Monthly", text: "Set menus, pre-theatre menus, kids-eat-free offers and happy hours at places we recommend, starting with the ones about to end." },
+  { name: "New guides", when: "Monthly", text: "The guides we have published." },
+];
+const breadcrumbs = [{ label: "Home", href: "/" }, { label: "Free London emails" }];
+---
+
+<BaseLayout title="Free London emails: what's on this weekend" description="A free weekly email with what's on in London this weekend, what's free and the restaurant deals, plus shows before their tickets go on sale." breadcrumbs={breadcrumbs}>
+  <div class="container emails">
+    <header class="emails__head">
+      <h1>London this weekend, in your inbox</h1>
+      <p>Free emails for people who live in London or are on their way. Pick the ones you want.</p>
+    </header>
+    <NewsletterSignup source="newsletter-page" variant="full" />
+    <h2>What's in each email</h2>
+    <dl class="emails__list">
+      {emails.map((e) => (
+        <div>
+          <dt>{e.name}<span>{e.when}</span></dt>
+          <dd>{e.text}</dd>
+        </div>
+      ))}
+    </dl>
+    <h2>Coming to London?</h2>
+    <p>Give us your dates and we email you a day-by-day itinerary, then remind you what to book a month before, a week before and the day before you travel. <a href="/plan-my-trip/">Plan my trip</a>.</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .emails { max-width: 56rem; padding-block: var(--space-6) var(--space-7); }
+  .emails__head { display: grid; gap: 0.6rem; }
+  .emails__head h1 { margin: 0; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1.1; }
+  .emails__head p { margin: 0; color: var(--muted); font-size: 1.12rem; }
+  .emails h2 { margin: 2.5rem 0 0.75rem; font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+  .emails__list { margin: 0; }
+  .emails__list > div { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 0.25rem 1.5rem; padding-block: 1rem; border-top: 1px solid var(--line); }
+  .emails__list dt { font-variation-settings: "wght" 680; }
+  .emails__list dt span { display: block; color: var(--muted); font-size: 0.92rem; font-variation-settings: "wght" 400; }
+  .emails__list dd { margin: 0; }
+  @media (max-width: 40rem) { .emails__list > div { grid-template-columns: 1fr; } }
+</style>

@@ -48,8 +48,7 @@ const topicLinks = site.navigation.map(({ label, href }) => ({ label, href }));
         </p>
       )}
       <p>
-        Details are checked regularly, but always confirm live travel
-        information before setting out.
+        Confirm live travel information before setting out.
       </p>
     </div>
   </div>
@@ -61,17 +60,6 @@ const topicLinks = site.navigation.map(({ label, href }) => ({ label, href }));
     padding-block: var(--space-7) var(--space-5);
     background: var(--chrome);
     color: var(--chrome-text);
-  }
-
-  /* A thin roundel-red rule where the paper meets the ink. */
-  .footer::before {
-    position: absolute;
-    top: 0;
-    right: 0;
-    left: 0;
-    height: 3px;
-    background: var(--accent);
-    content: "";
   }
 
   .footer__grid {
@@ -96,8 +84,8 @@ const topicLinks = site.navigation.map(({ label, href }) => ({ label, href }));
 
   .footer__heading {
     margin-bottom: 0.9rem;
-    color: var(--highlight);
-    font-size: 0.86rem;
+    color: var(--chrome-muted);
+    font-size: 0.92rem;
     font-variation-settings: "wght" 700;
   }
 

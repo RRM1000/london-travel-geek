@@ -223,6 +223,7 @@ export const londonSite: SiteConfig = {
     { label: "About", href: "/#about" },
     { label: "All guides", href: "/guides/" },
     { label: "Plan my trip", href: "/plan-my-trip/" },
+    { label: "Free London emails", href: "/newsletter/" },
     { label: "Privacy", href: "/privacy/" },
     { label: "RSS Feed", href: "/rss.xml" },
   ],

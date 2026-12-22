@@ -20,7 +20,7 @@
 //
 // The email_sends guard (kind = weekend | on-sale, ref = the edition's week_of) means nobody gets an edition twice.
 import type { Route } from "./ctx.ts";
-import { buildOnSale, buildWeekend, londonToday, type Edition } from "./weekly-content.ts";
+import { addGuides, addPhotos, buildOnSale, buildWeekend, londonToday, recentGuideUrls, type Edition, type FeedGuide } from "./weekly-content.ts";
 import { buildDeals, buildGuides } from "./monthly-content.ts";
 import { renderEdition, type StoredEdition } from "./weekly-render.ts";
 import { londonHour } from "../_shared/mail/dates.ts";
@@ -83,6 +83,9 @@ const draft: Route = {
     else if (kind === "deals") ed = await buildDeals(query, today);
     else if (kind === "new-guides") ed = await buildGuides(query, today);
     else ed = await buildOnSale((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`${u} ${r.status}`); return r.json(); }), today);
+    // Our own guides, with photos, from the site. If the feed can't be read the edition goes out without them.
+    const feed: FeedGuide[] = await fetch(`${SITE}/mail/guides.json`).then((r) => (r.ok ? r.json() : { guides: [] })).then((j) => j.guides ?? []).catch(() => []);
+    ed = kind === "new-guides" ? addPhotos(ed, feed) : addGuides(ed, feed, today, await recentGuideUrls(query, kind, ed.weekOf));
     if (dry) return json({ ok: true, dry: true, edition: ed });
 
     const { data: existing } = await db.from("newsletter_editions").select("*").eq("kind", kind).eq("week_of", ed.weekOf).maybeSingle();

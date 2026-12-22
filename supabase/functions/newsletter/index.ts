@@ -70,19 +70,29 @@ async function brevo(path: string, body: unknown, method = "POST") {
   return text ? JSON.parse(text) : {};
 }
 
-function confirmEmail(confirmUrl: string, unsubUrl: string) {
+const LIST_LINES: Record<string, string> = {
+  weekend: "<strong>This weekend in London</strong>, every week: what's on, what's free and the restaurant deals.",
+  "on-sale": "<strong>On sale this week</strong>, on Mondays: shows and events before their tickets go on sale.",
+  deals: "<strong>London deals</strong>, monthly: offers at restaurants and bars we recommend.",
+  "new-guides": "<strong>New guides</strong>, monthly: what we published.",
+  countdown: "<strong>Your trip countdown</strong>: what to book a month before, what's on that week, and travel news the day before.",
+};
+
+function confirmEmail(confirmUrl: string, unsubUrl: string, lists: string[]) {
+  const lines = lists.map((l) => LIST_LINES[l]).filter(Boolean);
   const html = frame({
     title: "Confirm your email",
-    eyebrow: "One more step",
-    preheader: "Press the button to confirm. Nothing is sent until you do.",
-    body: `<p style="margin:0 0 18px;font-size:17px;">Press the button to confirm this address. Nothing is sent until you do.</p>`
-      + button(confirmUrl, "Confirm my email")
+    preheader: "One press and your London emails start.",
+    body: `<p style="margin:0 0 14px;font-size:17px;">${lines.length ? "You asked for:" : "Press the button to confirm this address."}</p>`
+      + (lines.length ? `<ul style="margin:0 0 18px;padding-left:20px;">${lines.map((l) => `<li style="margin:0 0 8px;">${l}</li>`).join("")}</ul>` : "")
+      + `<p style="margin:0 0 16px;">Press the button and they start with the next edition. Nothing is sent until you do.</p>`
+      + button(confirmUrl, "Yes, send them to me")
       + `<p style="margin:0;font-size:14px;color:#5a6a7d;">If you didn't sign up on londontravelgeek.co.uk, ignore this email and you won't hear from us.</p>`,
     unsubscribeUrl: unsubUrl,
     unsubscribeLabel: "Remove this address",
     campaign: "confirm",
   });
-  const text = `Confirm your email for London Travel Geek:
+  const text = `Confirm your London Travel Geek emails:
 ${confirmUrl}
 
 If you didn't sign up, ignore this email. Remove this address: ${unsubUrl}
@@ -94,6 +104,8 @@ async function subscribe(req: Request) {
   let b: Record<string, unknown>;
   try { b = await req.json(); } catch { return json(req, { ok: false, error: "bad request" }, 400); }
   if (b.website) return json(req, { ok: true }); // honeypot: bots fill the hidden field
+  // Bots also post an address on its own, straight to this route. Every form sends its source and a list.
+  if (!b.source || !clean(b.lists, LISTS).length) return json(req, { ok: false, error: "bad request" }, 400);
   const email = String(b.email ?? "").trim().toLowerCase();
   if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i.test(email)) return json(req, { ok: false, error: "email" }, 400);
   // The countdown needs a trip with dates, which only /plan carries.
@@ -144,12 +156,12 @@ async function sendConfirm(row: Record<string, any>): Promise<"sent" | "throttle
 
   const confirmUrl = `${FN}/confirm?t=${row.confirm_token}`;
   const unsubUrl = `${FN}/unsubscribe?t=${row.unsubscribe_token}`;
-  const { html, text } = confirmEmail(confirmUrl, unsubUrl);
+  const { html, text } = confirmEmail(confirmUrl, unsubUrl, row.lists ?? []);
   try {
     const sent = await brevo("/smtp/email", {
       sender: { email: SENDER, name: Deno.env.get("SENDER_NAME") ?? "London Travel Geek" },
       to: [{ email: row.email }],
-      subject: "Confirm your email for London Travel Geek",
+      subject: "Confirm your London emails",
       htmlContent: html,
       textContent: text,
       headers: { "List-Unsubscribe": `<${unsubUrl}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },

@@ -30,10 +30,15 @@ export async function run(kind, c) {
   const date = typeof args.date === "string" ? args.date : monthly ? real : nextDow(kind === "weekend" ? 4 : 1);
   const fetchJson = async (u) => { const r = await fetch(u, { headers: { "user-agent": "londontravelgeek.co.uk mailer preview" } }); if (!r.ok) throw new Error(`${u} ${r.status}`); return r.json(); };
   const monthlyMod = monthly ? await mod("mailer/monthly-content.ts") : null;
-  const ed = kind === "weekend" ? await content.buildWeekend(query, date)
+  let ed = kind === "weekend" ? await content.buildWeekend(query, date)
     : kind === "deals" ? await monthlyMod.buildDeals(query, date)
     : kind === "new-guides" ? await monthlyMod.buildGuides(query, date)
     : await content.buildOnSale(fetchJson, date);
+
+  // The site's guide feed and photos, from the local preview, because the live site only has them after a push.
+  const LOCAL = "http://localhost:4400";
+  const feed = await fetchJson(`${LOCAL}/mail/guides.json`).then((j) => j.guides.map((g) => ({ ...g, image: g.image.replace("https://www.londontravelgeek.co.uk", LOCAL) }))).catch(() => { console.log("  no guide feed: start the preview on 4400"); return []; });
+  ed = monthly && kind === "new-guides" ? content.addPhotos(ed, feed) : content.addGuides(ed, feed, date, await content.recentGuideUrls(query, kind, ed.weekOf));
 
   const unsub = "https://www.londontravelgeek.co.uk/newsletter/unsubscribe/?t=PREVIEW";
   const approve = `https://www.londontravelgeek.co.uk/newsletter/approve/?t=${"0".repeat(64)}`;
@@ -42,7 +47,7 @@ export async function run(kind, c) {
     banner: {
       heading: "Draft for your review.",
       html: p(`This goes to N confirmed subscribers on the ${esc(kind)} list. Open the link to edit the intro, then approve it. Nothing is sent until you do. `) +
-        p(`<a href="${esc(approve)}" style="display:inline-block;background:#1d1d1b;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:bold;">Approve and send</a>`),
+        p(`<a href="${esc(approve)}" style="display:inline-block;background:#d6392f;color:#ffffff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:bold;">Approve and send</a>`),
       text: `Approve and send: ${approve}`,
     },
   }));

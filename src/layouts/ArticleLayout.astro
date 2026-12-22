@@ -475,10 +475,10 @@ const hasAds = !isAdFree(Astro.url.pathname);
     </div>
     </div>
     {activeSite.id === "london" && (
-      <div class="container" data-nl-end><NewsletterSignup source="article-end" variant="inline" uid="nl-end" /></div>
+      <div class="container" data-nl-end><NewsletterSignup source="article-end" variant="inline" uid="nl-end" topic={category} /></div>
     )}
     <div class="container"><PlannerBox /></div>
-    {activeSite.id === "london" && <NewsletterPrompts />}
+    {activeSite.id === "london" && <NewsletterPrompts topic={category} />}
     <RelatedGuides articles={relatedArticles} />
   </article>
 

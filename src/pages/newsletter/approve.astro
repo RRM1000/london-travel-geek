@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import "../../styles/message-page.css";
 
 // Where the editor's "Approve and send" link lands. A GET here only reads the draft; the button's POST approves it,
 // because mail scanners open every link in an email. The token in the address is the only secret, and an edition
@@ -8,8 +9,7 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/mailer-a
 ---
 
 <BaseLayout title="Approve an email" description="Review and approve a London Travel Geek edition." noindex>
-  <article class="legal container">
-    <p class="eyebrow">London Travel Geek</p>
+  <article class="message-page container">
     <h1 id="ap-title">Approve this email?</h1>
     <p id="ap-body">Loading the draft.</p>
     <form id="ap-form" hidden>
@@ -76,17 +76,17 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/mailer-a
   .ap-button {
     padding: 0.6rem 1.1rem;
     border: 0;
-    border-radius: 999px;
-    background: var(--chrome);
-    color: var(--chrome-text);
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
     font: inherit;
     font-weight: 700;
     cursor: pointer;
   }
   .ap-button:hover,
   .ap-button:focus-visible {
-    background: var(--accent);
-    color: var(--surface);
+    background: var(--accent-deep);
+    color: #fff;
   }
   .ap-button:disabled {
     opacity: 0.6;

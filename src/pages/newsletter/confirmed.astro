@@ -1,22 +1,42 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import "../../styles/message-page.css";
+
+// The one page every new subscriber sees, at the moment they are most interested: give them somewhere to go.
+const next = [
+  { href: "/whats-on/", title: "What's on this week", text: "Gigs, comedy, theatre and exhibitions, day by day." },
+  { href: "/articles/london-deals/", title: "London deals", text: "Every offer we track, with a finder." },
+  { href: "/plan-my-trip/", title: "Plan my trip", text: "A free day-by-day itinerary for your dates." },
+];
 ---
 
 <BaseLayout title="Email confirmed" description="Your email address is confirmed for London Travel Geek." noindex>
-  <article class="legal container">
-    <p class="eyebrow">London Travel Geek</p>
-    <h1 id="nl-title">You're confirmed</h1>
-    <p id="nl-body">
-      Thanks. Your email address is confirmed, and you'll get the emails you chose. Every email has a
-      link to stop them.
-    </p>
-    <p><a href="/">Back to London Travel Geek</a></p>
+  <article class="message-page container">
+    <h1 id="nl-title">You're on the list</h1>
+    <div id="nl-body">
+      <p>Your emails start with the next edition. To keep them out of spam, add <strong>events@londontravelgeek.co.uk</strong> to your contacts.</p>
+      <h2>While you wait</h2>
+      <ul class="next">
+        {next.map((n) => <li><a href={n.href}><strong>{n.title}</strong><span>{n.text}</span></a></li>)}
+      </ul>
+    </div>
+    <p id="nl-again" hidden><a href="/newsletter/">Sign up again</a></p>
   </article>
   <script is:inline>
     if (new URLSearchParams(location.search).has("error")) {
       document.getElementById("nl-title").textContent = "That link has expired";
-      document.getElementById("nl-body").textContent =
-        "We couldn't match that confirmation link. Sign up again and we'll send a fresh one.";
+      document.getElementById("nl-body").textContent = "Sign up again and we'll send you a fresh one.";
+      document.getElementById("nl-again").hidden = false;
+    } else {
+      try { localStorage.setItem("ltg-nl", "subscribed"); } catch (e) {}
+      if (typeof window.gtag === "function") window.gtag("event", "newsletter_confirmed");
     }
   </script>
 </BaseLayout>
+
+<style>
+  .next { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+  .next a { display: grid; gap: 0.25rem; height: 100%; padding: 1rem 1.15rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--surface); color: var(--ink); text-decoration: none; }
+  .next a:hover { border-color: var(--ink); }
+  .next span { color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+</style>

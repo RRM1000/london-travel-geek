@@ -1,0 +1,27 @@
+{
+  "note": "Pages whose traffic belongs to one time of year. The traffic dashboard (scripts/site-dashboard.mjs) leaves them out of 'pages going up/down' and the 'falling' suggestion, lists them under Seasonal pages, and flags each one six weeks before its season. `match` is a regular expression tested against the page path; the first rule that matches wins. `windows` are MM-DD ranges when people search for it (a range may run over New Year). Pages called things-to-do-in-london-in-<month> are handled in the script: the month before, and the month itself.",
+  "rules": [
+    { "match": "ghost-tours", "season": null },
+    { "match": "black-friday", "season": "Black Friday", "windows": [["11-01", "12-02"]] },
+    { "match": "bonfire|guy-fawkes", "season": "Bonfire Night", "windows": [["10-01", "11-10"]] },
+    { "match": "halloween", "season": "Halloween", "windows": [["09-20", "11-01"]] },
+    { "match": "new-years?-eve|new-year-in|nye|101-fireworks", "season": "New Year's Eve", "windows": [["11-15", "01-01"]] },
+    { "match": "chinese-new-year|lunar-new-year", "season": "Lunar New Year", "windows": [["12-15", "02-28"]] },
+    { "match": "ice-skating", "season": "Ice skating", "windows": [["10-15", "02-15"]] },
+    { "match": "christmas|winter-wonderland|festive|santa|panto|advent", "season": "Christmas", "windows": [["10-15", "12-31"]] },
+    { "match": "january-restaurant-deals", "season": "January deals", "windows": [["12-15", "01-31"]] },
+    { "match": "valentine", "season": "Valentine's Day", "windows": [["01-15", "02-14"]] },
+    { "match": "february-half-term", "season": "February half-term", "windows": [["01-15", "02-28"]] },
+    { "match": "pancake-day", "season": "Pancake Day", "windows": [["02-01", "03-10"]] },
+    { "match": "mothers-day", "season": "Mother's Day", "windows": [["02-20", "03-31"]] },
+    { "match": "marathon", "season": "London Marathon", "windows": [["02-01", "04-30"]] },
+    { "match": "wimbledon", "season": "Wimbledon", "windows": [["05-01", "07-15"]] },
+    { "match": "proms", "season": "The Proms", "windows": [["06-01", "09-15"]] },
+    { "match": "nfl", "season": "NFL in London", "windows": [["07-01", "10-31"]] },
+    { "match": "london-film-festival", "season": "London Film Festival", "windows": [["08-15", "10-31"]] },
+    { "match": "london-jazz-festival", "season": "London Jazz Festival", "windows": [["10-01", "11-30"]] },
+    { "match": "comic-con", "season": "MCM Comic Con", "windows": [["04-01", "05-31"], ["09-01", "10-31"]] },
+    { "match": "autumn-leaves", "season": "Autumn leaves", "windows": [["09-15", "11-30"]] },
+    { "match": "loy-krathong", "season": "Loy Krathong", "windows": [["10-01", "11-30"]] }
+  ]
+}

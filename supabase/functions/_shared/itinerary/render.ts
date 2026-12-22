@@ -81,14 +81,14 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
   t.push("", "London Travel Geek, www.londontravelgeek.co.uk");
 
   // ---------- html (brand frame from ../mail/brand.ts)
-  const a = (url: string, label: string, style = `color:${C.link};font-weight:600;`) =>
+  const a = (url: string, label: string, style = `color:${C.accentDeep};font-weight:600;`) =>
     `<a href="${esc(url)}"${rel(url)} style="${style}">${esc(label)}</a>`;
   const h: string[] = [];
   h.push(`<p class="m-lg" style="margin:0 0 6px;font-size:17px;">${esc(plan.intro)}</p>`);
   h.push(button(links.tripUrl, "Open this plan on your phone", rel(links.tripUrl)));
   if (plan.bookNow.length) {
-    h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 8px;"><tr><td style="background:#fff6e6;border-left:4px solid ${C.highlight};border-radius:10px;padding:14px 16px;">`);
-    h.push(`<p style="${SANS}font-size:15px;font-weight:800;color:${C.ink};margin:0 0 4px;">Book these before you go.</p>`);
+    h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 8px;"><tr><td style="background:#fffaf0;border:1px solid #ecd9ae;border-radius:10px;padding:16px 18px;">`);
+    h.push(`<p style="${SANS}font-size:17px;font-weight:700;color:${C.ink};margin:0 0 4px;">Book these before you go.</p>`);
     h.push(`<p style="${SANS}font-size:14px;color:${C.muted};margin:0 0 8px;">They sell out or need a timed ticket. Each line says when you are there, or when bookings open.</p><ul style="margin:0;padding-left:20px;">`);
     for (const b of plan.bookNow) h.push(`<li style="margin:0 0 8px;">${a(b.url, b.title)}: ${esc(b.why)}</li>`);
     h.push(`</ul></td></tr></table>`);
@@ -96,17 +96,17 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
   for (const d of plan.days) {
     const when = d.date ? `${d.weekday} ${dayMonthYear(d.date)}` : "";
     const areas = d.areas.length > 1 ? `${d.areas.slice(0, -1).join(", ")} and ${d.areas[d.areas.length - 1]}` : (d.areas[0] ?? "");
-    h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0;border:1px solid ${C.line};border-radius:12px;border-collapse:separate;">`);
-    h.push(`<tr><td style="background:${C.chrome};border-radius:11px 11px 0 0;padding:12px 16px;">`
-      + `<p style="${SANS}font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#ff8a80;margin:0;">Day ${d.n}${when ? ` · ${esc(when)}` : ""}</p>`
-      + `<p class="m-xl" style="${SERIF}font-size:20px;font-weight:700;color:#ffffff;margin:2px 0 0;">${esc(areas.charAt(0).toUpperCase() + areas.slice(1))}</p></td></tr>`);
+    h.push(`<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0;border:1px solid ${C.lineStrong};border-radius:10px;border-collapse:separate;">`);
+    h.push(`<tr><td style="background:${C.bg};border-bottom:1px solid ${C.line};border-radius:9px 9px 0 0;padding:14px 18px;">`
+      + `<p style="${SANS}font-size:14px;color:${C.muted};margin:0;">Day ${d.n}${when ? ` · ${esc(when)}` : ""}</p>`
+      + `<p class="m-xl" style="${SERIF}font-size:21px;font-weight:700;color:${C.ink};margin:2px 0 0;">${esc(areas.charAt(0).toUpperCase() + areas.slice(1))}</p></td></tr>`);
     const lab = labelsFor(d);
     const last = d.slots.length - 1;
     for (const [k, sl] of d.slots.entries()) {
       const border = k ? `border-top:1px solid ${C.line};` : "";
-      const round = k === last && !d.rainSwap ? "border-radius:0 0 11px 11px;" : "";
-      h.push(`<tr><td style="padding:14px 16px;${border}${round}">`
-        + `<p style="${SANS}font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:${C.accent};margin:0 0 2px;">${lab[k]}</p>`
+      const round = k === last && !d.rainSwap ? "border-radius:0 0 9px 9px;" : "";
+      h.push(`<tr><td style="padding:16px 18px;${border}${round}">`
+        + `<p style="${SANS}font-size:14px;color:${C.muted};margin:0 0 2px;">${lab[k]}</p>`
         + `<p class="m-lg" style="margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.3;">${a(sl.url, sl.title, `color:${C.ink};font-weight:700;text-decoration:none;`)}<span style="${SANS}font-weight:400;color:${C.muted};font-size:13px;"> · ${esc(sl.area)}</span></p>`
         + `<p style="margin:0;">${esc(sl.text)}</p>`
         + (sl.tour ? `<p style="${SANS}margin:8px 0 0;font-size:14px;">Tour option: ${a(sl.tour.url, sl.tour.title)} (GetYourGuide)</p>` : "")
@@ -114,7 +114,7 @@ export function renderEmail(plan: Plan, links: { tripUrl: string; unsubscribeUrl
         + `</td></tr>`);
     }
     if (d.rainSwap) {
-      h.push(`<tr><td style="padding:12px 16px;background:#eef3fa;border-top:1px solid ${C.line};border-radius:0 0 11px 11px;${SANS}font-size:14px;color:${C.inkSoft};"><strong>If it rains:</strong> ${a(d.rainSwap.url, d.rainSwap.title)}. ${esc(d.rainSwap.text)}</td></tr>`);
+      h.push(`<tr><td style="padding:12px 16px;background:${C.bg};border-top:1px solid ${C.line};border-radius:0 0 9px 9px;${SANS}font-size:14px;color:${C.inkSoft};"><strong>If it rains:</strong> ${a(d.rainSwap.url, d.rainSwap.title)}. ${esc(d.rainSwap.text)}</td></tr>`);
     }
     h.push(`</table>`);
   }

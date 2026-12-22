@@ -20,6 +20,9 @@ export interface EditionItem {
   when?: string;         // "Until 3 January", "Saturday 12 December, 19:30"
   ticketUrl?: string;
   ticketLabel?: string;  // where ticketUrl lands: "Ticketmaster", "DICE", "Venue site"
+  linkLabel?: string;    // what the title's page is, when that isn't obvious: "More to do in Islington"
+  image?: string;        // guides only: a 3:2 photo
+  alt?: string;
 }
 export interface EditionSection {
   key: string;
@@ -58,7 +61,8 @@ const WORKING_NOTE = /verif|unconfirmed|needs? (checking|confirm)|confirm before
 function brief(s: unknown, max = 260): string {
   const t = String(s ?? "").replace(/\s+/g, " ").trim();
   if (!t || WORKING_NOTE.test(t)) return "";
-  const sentences = t.match(/[^.!?]+[.!?]+(\s|$)/g)?.map((x) => x.trim()) ?? [t];
+  // An initial ("M. Manze") or "St." is not the end of a sentence.
+  const sentences = t.split(/(?<=[.!?])(?<!\b[A-Z]\.)(?<!\bSt\.)\s+/).map((x) => x.trim()).filter(Boolean);
   let out = "";
   for (const x of sentences) {
     if ((out + " " + x).trim().length > max) break;
@@ -83,15 +87,27 @@ function bookingNote(a: any): string {
   return "";
 }
 
+const AREA_PHRASE: Record<string, string> = {
+  "city-of-london": "in the City", "south-bank": "on the South Bank", "kings-cross": "in King's Cross", "earls-court": "in Earl's Court",
+};
+/** "islington-area-guide" gives "More to do in Islington"; any other guide is just the guide. */
+const guideLabel = (slug: string) => {
+  const m = /^(.+)-area-guide$/.exec(slug);
+  if (!m) return "Read our guide";
+  const small = new Set(["of", "and", "the"]);
+  if (AREA_PHRASE[m[1]]) return `More to do ${AREA_PHRASE[m[1]]}`;
+  return `More to do in ${m[1].split("-").map((w, i) => (i && small.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(" ")}`;
+};
+
 const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
 // ---------------------------------------------------------------- the weekend
 const GROUPS: { key: string; title: string; interests: string[]; types: string[]; cap: number }[] = [
-  { key: "exhibitions", title: "Exhibitions", interests: ["art", "museums", "history-royalty"], types: ["exhibition", "installation", "ceremony"], cap: 6 },
-  { key: "markets", title: "Markets and seasonal", interests: ["food-markets", "shopping", "family"], types: ["seasonal", "market"], cap: 6 },
-  { key: "music", title: "Music, festivals and shows", interests: ["nightlife", "theatre", "film"], types: ["festival", "concert", "immersive-theatre", "dining-experience", "secret-cinema", "film"], cap: 6 },
+  { key: "exhibitions", title: "Exhibitions", interests: ["art", "museums", "history-royalty"], types: ["exhibition", "installation", "ceremony"], cap: 4 },
+  { key: "markets", title: "Markets and seasonal", interests: ["food-markets", "shopping", "family"], types: ["seasonal", "market"], cap: 4 },
+  { key: "music", title: "Music, festivals and shows", interests: ["nightlife", "theatre", "film"], types: ["festival", "concert", "immersive-theatre", "dining-experience", "secret-cinema", "film"], cap: 4 },
   // Sport last (Rob, 19 Dec 2026): most readers come for the rest.
-  { key: "sport", title: "Sport", interests: ["sport"], types: ["sport", "sporting-event"], cap: 5 },
+  { key: "sport", title: "Sport", interests: ["sport"], types: ["sport", "sporting-event"], cap: 3 },
 ];
 
 /** "Until 3 January", "Starts Friday 11 December, until 3 January", "Saturday 12 December". */
@@ -168,6 +184,7 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
     return {
       title: String(e.name), url, when: whenLabel(e.starts_on, e.ends_on, fri),
       text: parts.join(" "),
+      linkLabel: own ? guideLabel(guideSlug) : g.key === "sport" ? "All the big events" : "More on What's On",
       ...(ticket && /^https?:\/\//.test(ticket) ? { ticketUrl: ticket, ticketLabel: "Venue's booking page" } : {}),
     };
   }
@@ -228,7 +245,7 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
           text: `${offer}${price && !/^free$/i.test(price) && !offer.includes(price.split(/[ /]/)[0]) ? ` (${price})` : ""}.${when ? ` ${when}.` : ""}`,
         };
       }),
-      more: { text: "More restaurant deals.", url: `${SITE}/articles/restaurant-deals-london/` },
+      more: { text: "More restaurant deals", url: `${SITE}/articles/restaurant-deals-london/` },
     });
   }
 
@@ -250,16 +267,101 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
 
   const n = sections.filter((s) => ["only", "free", "sport", "exhibitions", "markets", "music"].includes(s.key)).reduce((t, s) => t + s.items.length, 0);
   // One closing link rather than one under every section. A section with no title and no items prints only this.
-  sections.push({ key: "links", title: "", interests: [], items: [], more: { text: "Everything on, by date, is on What's On.", url: `${SITE}/whats-on/` } });
+  sections.push({ key: "links", title: "", interests: [], items: [], more: { text: "See everything on this weekend", url: `${SITE}/whats-on/` } });
   const span = sameMonth(fri, sun) ? `${weekday(fri)} ${Number(fri.slice(8))} to ${weekday(sun)} ${dayMonth(sun)}` : `${longDay(fri)} to ${longDay(sun)}`;
   return {
     kind: "weekend", weekOf: fri,
-    subject: `This weekend in London: ${dayMonth(fri)} to ${dayMonth(sun)}`,
+    subject: weekendSubject(sections, fri, sun),
     intro: n
-      ? `What is on in London from ${span}, picked from the events we track.`
+      ? `${span}: ${weekendCounts(sections, n)}.`
       : `Nothing on our events list runs from ${span}. The listings page has the full weekend.`,
     sections,
   };
+}
+
+/** The two events the subject names: this weekend's own first, then whatever leads the other sections. */
+function weekendSubject(sections: EditionSection[], fri: string, sun: string): string {
+  const short = (t: string) => t.split(/[:/(]| [-–] /)[0].trim();
+  const pool = ["only", "markets", "music", "exhibitions", "free", "sport"]
+    .map((k) => sections.find((s) => s.key === k)?.items ?? []);
+  const names: string[] = [];
+  for (let i = 0; names.length < 2 && i < 6; i++) {
+    for (const items of pool) {
+      const t = items[i] ? short(items[i].title) : "";
+      if (t && t.length <= 32 && !names.includes(t)) names.push(t);
+      if (names.length === 2) break;
+    }
+  }
+  const free = sections.find((s) => s.key === "free")?.items.length ?? 0;
+  if (names.length < 2) return `This weekend in London: ${dayMonth(fri)} to ${dayMonth(sun)}`;
+  // Phones show about 60 characters: the free count goes in when it fits.
+  const long = `This weekend: ${names.join(", ")} and ${free} free things to do`;
+  return free > 1 && long.length <= 70 ? long : `This weekend: ${names.join(", ")} and more`;
+}
+
+/** "14 things to do, 2 of them only on this weekend and 5 free, plus 3 restaurant deals" */
+function weekendCounts(sections: EditionSection[], n: number): string {
+  const len = (k: string) => sections.find((s) => s.key === k)?.items.length ?? 0;
+  const only = len("only"), free = len("free"), deals = len("deal");
+  const some = [only ? `${only} only on this weekend` : "", free ? `${free} free` : ""].filter(Boolean);
+  if (only && free) some[0] = `${only} of them only on this weekend`;
+  else if (some.length) some[0] = some[0].replace(/^(\d+)/, "$1 of them");
+  return `${n} ${n === 1 ? "thing" : "things"} to do${some.length ? `, ${some.join(" and ")}` : ""}${deals ? `, plus ${deals} restaurant ${deals === 1 ? "deal" : "deals"}` : ""}`;
+}
+
+// ---------------------------------------------------------------- guides
+/** One guide in the site's /mail/guides.json (src/pages/mail/guides.json.ts). */
+export interface FeedGuide {
+  slug: string; title: string; description: string; category: string; url: string; image: string; alt: string;
+  published: string; score: number; season: string[][] | null;
+}
+const inSeason = (g: FeedGuide, today: string) => {
+  const d = today.slice(5);
+  return !!g.season?.some(([from, to]) => (from <= to ? d >= from && d <= to : d >= from || d <= to));
+};
+const guideItem = (g: FeedGuide): EditionItem => ({ title: g.title, url: g.url, text: brief(g.description, 190), image: g.image, alt: g.alt });
+
+/**
+ * Adds up to three of our guides, with photos: the most-read ones in season, one published in the last ten days,
+ * and the most-read of the rest. Leaves out anything the edition links already or that the last few editions carried.
+ * This is what gives a reader who isn't free this weekend a reason to open the site.
+ */
+export function addGuides(ed: Edition, feed: FeedGuide[], today: string, recentUrls: string[] = []): Edition {
+  // An edition with nothing in it stays empty, so the editor isn't asked to approve three guides on their own.
+  if (!feed.length || ed.kind === "new-guides" || !ed.sections.some((s) => s.items.length)) return ed;
+  // An event we have a whole guide to (Christmas at Kew, Winter Wonderland) links to it, not to its area.
+  const plain = (t: string) => t.split(":")[0].toLowerCase().replace(/ 20\d\d.*$/, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const byName = new Map(feed.map((g) => [plain(g.title), g.url]));
+  ed = { ...ed, sections: ed.sections.map((s) => ["deal", "guide"].includes(s.key) || ed.kind !== "weekend" ? s : { ...s, items: s.items.map((i) => {
+    const url = byName.get(plain(i.title));
+    return url ? { ...i, url, linkLabel: "Read our guide" } : i;
+  }) }) };
+  const used = new Set([...recentUrls, ...ed.sections.filter((s) => s.key !== "guide").flatMap((s) => s.items.map((i) => i.url))]);
+  // An area guide is already behind most event links, and a page whose season has gone is no use to anyone.
+  const pool = feed.filter((g) => !used.has(g.url) && !/-area-guide$/.test(g.slug) && (!g.season || inSeason(g, today)))
+    .sort((a, b) => b.score - a.score);
+  const season = pool.filter((g) => g.season).slice(0, 2);
+  const fresh = pool.filter((g) => !season.includes(g) && g.published <= today && g.published > addDays(today, -10)).slice(0, 1);
+  const rest = pool.filter((g) => !season.includes(g) && !fresh.includes(g));
+  const picked = [...season, ...fresh, ...rest].slice(0, 3);
+  if (!picked.length) return ed;
+  const section: EditionSection = { key: "guides", title: ed.kind === "deals" ? "Guides for this month" : "Guides for this week", interests: [], items: picked.map(guideItem) };
+  const sections = ed.sections.filter((s) => s.key !== "guide");
+  // After the second section, so it is on the first screen or two and not under everything else.
+  sections.splice(Math.min(2, Math.max(0, sections.length - 1)), 0, section);
+  return { ...ed, sections };
+}
+
+/** The monthly guides email: puts each guide's photo on its line. */
+export function addPhotos(ed: Edition, feed: FeedGuide[]): Edition {
+  const by = new Map(feed.map((g) => [g.url, g]));
+  return { ...ed, sections: ed.sections.map((s) => ({ ...s, items: s.items.map((i) => { const g = by.get(i.url); return g ? { ...i, image: g.image, alt: g.alt } : i; }) })) };
+}
+
+/** Guide links in the last three editions of this kind, so the same guide isn't pushed every week. */
+export async function recentGuideUrls(query: Query, kind: string, weekOf: string): Promise<string[]> {
+  const rows = await query("select sections from newsletter_editions where kind = $1 and week_of < $2::date and status in ('approved', 'sent') order by week_of desc limit 3", [kind, weekOf]);
+  return rows.flatMap((r) => (Array.isArray(r.sections) ? r.sections : []).filter((x: any) => x.key === "guides").flatMap((x: any) => (x.items ?? []).map((i: any) => String(i.url))));
 }
 
 // ---------------------------------------------------------------- on sale
@@ -331,16 +433,20 @@ export async function buildOnSale(fetchJson: FetchJson, today: string): Promise<
     const extra = all.length - sections.reduce((t, s) => t + s.items.length, 0);
     sections.push({
       key: "links", title: "", interests: [], items: [],
-      more: { text: extra > 0 ? `${extra} more are listed on the on-sale page.` : "The full list is on the on-sale page.", url: `${SITE}/whats-on/on-sale/` },
+      more: { text: extra > 0 ? `See the ${extra} other shows going on sale` : "See the full on-sale list", url: `${SITE}/whats-on/on-sale/` },
     });
   }
   const span = `${longDay(from)} to ${longDay(to)}`;
-  const lead = [...all].sort((a, b) => weight(a) - weight(b) || byDay(a, b)).filter((x) => String(x.row[2]).length <= 40).slice(0, 2).map((x) => String(x.row[2]));
+  // Promoters pad titles ("Spring 2027 : Block Power Music (APR)"). The subject takes names that read as names, once each.
+  const names = [...all].sort((a, b) => weight(a) - weight(b) || byDay(a, b)).map((x) => String(x.row[2]).trim())
+    .filter((t) => t.length <= 32 && !/[:|()\[\]/]|\b20\d\d\b/.test(t));
+  const lead = [...new Set(names)].slice(0, 2);
+  const left = all.length - lead.length;
   return {
     kind: "on-sale", weekOf: monday,
-    subject: lead.length ? `On sale this week: ${lead.join(", ")} and more` : "On sale this week in London",
+    subject: lead.length ? `On sale this week: ${lead.join(left ? ", " : " and ")}${left ? " and more" : ""}` : all.length ? `On sale this week: ${all.length} London ${all.length === 1 ? "show" : "shows"}` : "On sale this week in London",
     intro: all.length
-      ? `${all.length} ${all.length === 1 ? "show goes" : "shows go"} on sale in London from ${span}. Each line gives the day tickets are released, the first performance and where to buy.`
+      ? `${all.length} ${all.length === 1 ? "show goes" : "shows go"} on sale in London from ${span}. Presale dates are listed where there is one.`
       : `No tickets in our listings go on sale from ${span}. The on-sale page keeps the full list.`,
     sections,
   };
