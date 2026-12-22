@@ -79,37 +79,69 @@ faq:
 
 *£5 a swim · Hampstead Heath, NW3 · Gospel Oak, Hampstead Heath or Highgate*
 
-**Three natural ponds with lifeguards: Kenwood Ladies' Pond, Highgate Men's Pond and the Mixed Pond.** The Ladies' and Men's ponds are single-sex and open all year. The Mixed Pond swims from April to October; its last session of 2026 was on 25 October, and it reopens in spring 2027. The water is deep and opaque, so the City of London says they are for competent swimmers only, and staff can restrict where you swim. Each has lifeguards, ladders into the water, changing areas and showers, and no alcohol, smoking, glass or amplified music is allowed on site.
+```venue-card
+What it is: Three natural ponds, unheated
+Price: £5 adult, £3 concessions and under-16s
+Season: Ladies' and Men's all year; Mixed April to October
+Winter hours: 7:30am, last entry 2:30pm
+Ages: 8 and over
+Where: Hampstead Heath, NW3 · Gospel Oak, Hampstead Heath or Highgate
+Booking: ahead | Late May to early September only
+Button: Visit the ponds' page | https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/activities-at-hampstead-heath/swimming-at-hampstead-heath
+```
+
+**The three are Kenwood Ladies' Pond, Highgate Men's Pond and the Mixed Pond.** The Ladies' and Men's ponds are single-sex. The Mixed Pond's last session of 2026 was on 25 October, and it reopens in spring 2027. The water is deep and opaque, so the City of London says they are for competent swimmers only, and staff can restrict where you swim. Each has lifeguards, ladders into the water, changing areas and showers, and no alcohol, smoking, glass or amplified music is allowed on site.
 
 ![Highgate Men's Pond on Hampstead Heath, with the wooden bathing jetty on the left and trees round the far bank](../../assets/articles/outdoor-swimming-london/highgate-mens-pond.jpg)
 
 *Highgate Men's Pond on Hampstead Heath. Photo: [Bloodholds](https://commons.wikimedia.org/wiki/File:Highgate_Men's_Pond_from_North.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**£5 for an adult and £3 for concessions and under-16s, valid to 31 March 2027,** by card or tap only. Under-16s and over-60s swim free before 9:30am, with proof of age. From 22 November 2026 to 13 February 2027 the ponds open at 7:30am with last entry at 2:30pm, and from 10 May the last entry is 8:15pm. Children must be 8 or over, with an adult at all times between 8 and 15 (one adult for at most two children), and take a swim test the first time. **The deciding fact is the booking:** from late May to early September most sessions are bookable and sell out quickly; the rest of the year it is pay on arrival. Check the [pond temperatures](https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/activities-at-hampstead-heath/swimming-at-hampstead-heath/water-temperatures) before you set out, and see the [swimming page](https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/activities-at-hampstead-heath/swimming-at-hampstead-heath) for opening times. Our [Hampstead guide](/articles/hampstead-area-guide/) and the [Hampstead Heath to Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) cover the rest of the Heath.
+**The prices are valid to 31 March 2027,** by card or tap only. Under-16s and over-60s swim free before 9:30am, with proof of age. The winter hours run from 22 November 2026 to 13 February 2027, and from 10 May the last entry is 8:15pm. Children need an adult at all times between 8 and 15 (one adult for at most two children), and take a swim test the first time. **In the booking season most sessions sell out quickly**; the rest of the year it is pay on arrival. Check the [pond temperatures](https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/activities-at-hampstead-heath/swimming-at-hampstead-heath/water-temperatures) before you set out. Our [Hampstead guide](/articles/hampstead-area-guide/) and the [Hampstead Heath to Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) cover the rest of the Heath.
 
 ### Serpentine Lido, Hyde Park
 
 *£6.50 a session · Hyde Park, W2 2UH · Knightsbridge · summer only*
 
-**A roped-off section of the Serpentine lake, with a beach-head, changing rooms and the Lido Café Bar open 8am to 4pm.** The Royal Parks runs it weekends from mid-May and daily from June to mid-September, and it is closed for the winter until May 2027. Entry is through the staffed gate beside the pavilion. The Serpentine Swimming Club, which the Royal Parks describes as the oldest swimming club in Britain, swims in the lido between 5:30am and 9:30am every day and holds its race on Christmas Day.
+```venue-card
+What it is: A roped-off section of the lake, unheated
+Price: £6.50 a session, £8.40 the full day in 2026
+Season: Weekends from mid-May, daily June to mid-September
+Sessions: 10am to 1:30pm, or 2:30pm to 6pm
+Where: Hyde Park, W2 2UH · Knightsbridge
+Booking: easy | Quiet days sell at the gate
+Button: Book a swim | https://sportsandleisure.royalparks.org.uk/hyde-park/swimming
+```
+
+**The lido has a beach-head, changing rooms and the Lido Café Bar, open 8am to 4pm.** The Royal Parks runs it, and it is closed for the winter until May 2027. Entry is through the staffed gate beside the pavilion. The Serpentine Swimming Club, which the Royal Parks describes as the oldest swimming club in Britain, swims in the lido between 5:30am and 9:30am every day and holds its race on Christmas Day.
 
 ![The roped swimming area of the Serpentine in Hyde Park, with the Serpentine Bridge in the distance](../../assets/articles/outdoor-swimming-london/serpentine-lido.jpg)
 
 *The swimming area of the Serpentine Lido in Hyde Park. Photo: [DS Pugh](https://commons.wikimedia.org/wiki/File:Serpentine_Lido_-_geograph.org.uk_-_7897603.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Adults paid £6.50 for a session (10am to 1:30pm or 2:30pm to 6pm) and £8.40 for the full day in 2026**, with concessions at £3.45 for a session, and a few sessions after 4pm at £2.50 when they run. Wetsuits, rash vests and caps are allowed; denim and jogging bottoms are not. Children under 16 need an adult of 18 or over who is a competent swimmer, at ratios that run from 1:1 under three to 1:4 at 14 and 15. **The deciding fact is the season:** book on the [Royal Parks swimming page](https://sportsandleisure.royalparks.org.uk/hyde-park/swimming), although quiet days sell at the gate. Our [Kensington guide](/articles/kensington-area-guide/) covers the Kensington Gardens side of the lake.
+**Concessions paid £3.45 for a session in 2026**, and a few sessions after 4pm cost £2.50 when they run. Wetsuits, rash vests and caps are allowed; denim and jogging bottoms are not. Children under 16 need an adult of 18 or over who is a competent swimmer, at ratios that run from 1:1 under three to 1:4 at 14 and 15. Our [Kensington guide](/articles/kensington-area-guide/) covers the Kensington Gardens side of the lake.
 
 ### Beckenham Place Park lake, Lewisham
 
 *Booked by session · Beckenham Hill Road, BR3 1SY · Beckenham Hill or Beckenham Junction*
 
+```venue-card
+What it is: A purpose-built lake, unheated
+Price: £19.95 wristband for winter swimmers
+Distance: About 500 metres a lap, 350 metres in winter
+Ages: 8 and over; alone from 15
+Below 15°C: A cold water induction first
+Where: Beckenham Hill Road, BR3 1SY · Beckenham Hill or Beckenham Junction
+Booking: ahead | Cancel or rebook until 24 hours before
+Button: Book a swim | https://booking.sportsguardian.com/ptp-at-beckenham-place-park
+```
+
 ![A lake with a swimmer, reeds and trees under a blue sky, with grass in the foreground.](../../assets/articles/outdoor-swimming-london/beckenham-place-park-lake-lewisham.jpg)
 
 *The swimming lake at Beckenham Place Park. Photo: [julien fauqueur](https://maps.google.com/maps/contrib/105690709599290579380) on Google Maps.*
 
-**A purpose-built swimming lake in the middle of a park, which the park's own site calls London's first.** PTP Coaching runs it for pre-booked swimming and paddleboarding. A full lap is about 500 metres, shortened with a rope to about 350 metres in winter and when other activities share the water. Wetsuits are not hired out.
+**The lake is in the middle of a park, whose own site calls it London's first.** PTP Coaching runs it for pre-booked swimming and paddleboarding. The lap is shortened with a rope in winter, and when other activities share the water. Wetsuits are not hired out.
 
-**Check-in uses a Sports Guardian wristband; winter swimmers need their own, at £19.95.** Once the water is below 15°C you must complete a full cold water induction, an hour long with a swim, before you can swim with PTP; a one-off event safety brief does not count. Under-8s cannot swim, 8 to 14-year-olds must pass a competency test and be supervised (one adult for two 8 to 11-year-olds, up to five 12 to 14-year-olds), and from 15 you can book alone. **The deciding fact is the cancellation window:** you can cancel or rebook until 24 hours before. [Book on PTP's booking page](https://booking.sportsguardian.com/ptp-at-beckenham-place-park), or read the [lake FAQ](https://www.ptp.org.uk/fqa) first.
+**Check-in uses a Sports Guardian wristband; winter swimmers need their own.** The cold water induction is an hour long with a swim, and you must complete it before you can swim with PTP; a one-off event safety brief does not count. Those aged 8 to 14 must pass a competency test and be supervised (one adult for two 8 to 11-year-olds, up to five 12 to 14-year-olds). Read the [lake FAQ](https://www.ptp.org.uk/fqa) before you book.
 
 ## Lidos that stay open in winter
 
@@ -117,41 +149,83 @@ faq:
 
 *£5 in winter · Gordon House Road, NW5 1LT · Gospel Oak, 3 minutes*
 
+```venue-card
+What it is: A 60-metre pool, unheated, with a winter sauna
+Price: £5 in winter, up to £8.80 in summer
+Sauna: £7 on top, sold in person only
+Winter hours: 7am, last entry 1pm
+Open: 365 days a year
+Where: Gordon House Road, NW5 1LT · Gospel Oak, 3 minutes
+Booking: ahead | Late May to early September only
+Button: Visit the lido's page | https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido
+```
+
 ![A long outdoor pool with lane ropes, steps into the water and a brick building beyond.](../../assets/articles/outdoor-swimming-london/parliament-hill-lido-gospel-oak.jpg)
 
 *The pool at Parliament Hill Lido, Hampstead Heath. Photo: [Linda H](https://maps.google.com/maps/contrib/112473027873941675855) on Google Maps.*
 
-**A 60-metre open-air, unheated, chlorinated pool on the south side of Hampstead Heath, open 365 days a year, with a sauna beside it in winter.** In winter it opens at 7am, last entry 1pm, from 28 September 2026 to 30 April 2027, and it closes in very high winds and thunderstorms. There is no mixed-sex changing, and temperature-controlled showers are not guaranteed because of the age and listed status of the building. Alcohol is not allowed and the lido takes assistance dogs only.
+**The lido is on the south side of Hampstead Heath, and its water is chlorinated.** The winter hours run from 28 September 2026 to 30 April 2027, and it closes in very high winds and thunderstorms. There is no mixed-sex changing, and temperature-controlled showers are not guaranteed because of the age and listed status of the building. Alcohol is not allowed and the lido takes assistance dogs only.
 
-**A swim costs £5 for an adult and £3 for concessions and 16 to 17-year-olds in winter**, £1.50 for 5 to 15-year-olds, and £8.80 in the summer morning and afternoon sessions (£5 at breakfast and evening). Under-16s and over-60s swim free before 9:30am. The sauna is £7 on top, sold in person only, 30 tickets an hour. **The deciding fact is the booking:** from late May to early September most sessions must be booked and evenings are adults only; the rest of the year it is pay on arrival, by card or tap. The [lido page](https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/parliament-hill-lido) has the rules, and our [saunas and cold plunges guide](/articles/saunas-cold-plunge-london/) covers the winter sauna.
+**In winter concessions and 16 to 17-year-olds pay £3**, and 5 to 15-year-olds £1.50. The £8.80 price is for the summer morning and afternoon sessions; breakfast and evening are £5. Under-16s and over-60s swim free before 9:30am. The sauna sells 30 tickets an hour. **In the booking season most sessions must be booked and evenings are adults only**; the rest of the year it is pay on arrival, by card or tap. Our [saunas and cold plunges guide](/articles/saunas-cold-plunge-london/) covers the winter sauna.
 
 ### Brockwell Lido, Herne Hill
 
 *£9.50 a swim · Dulwich Road, SE24 0PA · Herne Hill, 300 metres*
 
-**A 50-metre outdoor pool in Brockwell Park, dating from 1937, open all year, with a steam room and a café.** Swim times change weekly: in the week from 30 November the pool is open 8am to 3:45pm on weekdays and 7:30am to 3pm at weekends. Christmas Day is 9am to 10:30am, pool only; Boxing Day and New Year's Day are closed; and on Christmas Eve and New Year's Eve the pool is open 8:30am to 1:30pm.
+```venue-card
+What it is: A 50-metre outdoor pool from 1937
+Price: £9.50 adult, £6.00 child
+Season: All year; swim times change weekly
+Children: Only when the water is 15°C or warmer
+Also here: A steam room and a café
+Where: Dulwich Road, SE24 0PA · Herne Hill, 300 metres
+Booking: ahead | By session
+Button: Book a swim | https://lambethcouncil.bookings.flow.onl/location/brockwell-lido/lido-lane-swim/
+```
+
+**The lido is in Brockwell Park.** In the week from 30 November the pool is open 8am to 3:45pm on weekdays and 7:30am to 3pm at weekends. Christmas Day is 9am to 10:30am, pool only; Boxing Day and New Year's Day are closed; and on Christmas Eve and New Year's Eve the pool is open 8:30am to 1:30pm.
 
 ![Swimmers in the blue outdoor pool at Brockwell Lido on a bright winter day, with bare trees and the lido's brick buildings behind](../../assets/articles/outdoor-swimming-london/brockwell-lido-winter.jpg)
 
 *Brockwell Lido in winter. Photo: [kallerna](https://commons.wikimedia.org/wiki/File:Brockwell_Lido_winter.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**An adult swim is £9.50 and a child's £6.00; a swim-only winter membership is £140** and runs from 1 October 2026 to 31 March 2027. Juniors can only use the pool when the water is 15°C or warmer. **The deciding fact is the booking:** swims are booked as sessions, and the live temperature is on the lido's page. [Book a lane swim](https://lambethcouncil.bookings.flow.onl/location/brockwell-lido/lido-lane-swim/) or see the [Active Lambeth page](https://active.lambeth.gov.uk/locations/brockwell-lido/) for the week's times.
+**A swim-only winter membership is £140** and runs from 1 October 2026 to 31 March 2027. The [Active Lambeth page](https://active.lambeth.gov.uk/locations/brockwell-lido/) has the week's times and the live water temperature.
 
 ### Pools on the Park, Richmond
 
 *£6.90 a swim · Twickenham Road, Richmond · Richmond, 450 metres*
 
-**A 33-metre outdoor lido beside a 33-metre indoor pool, in Old Deer Park, open year-round.** The centre also has a gym, a teaching pool and a café. An adult swim is £6.90 for a non-member, £6.30 with a Richmond resident card, and teens (13 to 19) pay £5.30. **The deciding fact is the card:** the resident rate saves money, so ask at reception. See [Better's page](https://www.better.org.uk/leisure-centre/london/richmond-upon-thames/pools-on-the-park) for the hours; our [Richmond guide](/articles/richmond-area-guide/) covers the town.
+```venue-card
+What it is: A 33-metre lido beside an indoor pool
+Price: £6.90, £6.30 with a Richmond card
+Teens: £5.30, ages 13 to 19
+Season: Year-round
+Also here: A gym and a café
+Where: Twickenham Road · Richmond, 450 metres
+Button: Visit the website | https://www.better.org.uk/leisure-centre/london/richmond-upon-thames/pools-on-the-park
+```
+
+**The pools are in Old Deer Park.** The indoor pool is 33 metres too, and there is a teaching pool. Ask at reception about the resident card. Better's page has the hours; our [Richmond guide](/articles/richmond-area-guide/) covers the town.
 
 ### Park Road Lido, Hornsey
 
 *£9.95 a swim · Park Road, N8 8JN · Hornsey*
 
+```venue-card
+What it is: An outdoor pool at a leisure centre
+Price: £9.95 adult, £5.30 junior
+Opening times: 8am to 4pm daily
+How long: 60-minute slots
+Where: Park Road, N8 8JN · Hornsey
+Booking: ahead | Lane swims, online
+Button: Book a swim | https://haringeyactivewellbeing.bookings.flow.onl/location/park-road-leisure-centre/outdoor-pools
+```
+
 ![A blue outdoor pool with lane markings beside a lawn and a tall hedge.](../../assets/articles/outdoor-swimming-london/park-road-lido-hornsey.jpg)
 
 *The pool at Park Road Lido, Hornsey. Photo: [yoni tahan vurman](https://maps.google.com/maps/contrib/110854087847498027174) on Google Maps.*
 
-**An outdoor pool at Haringey's Park Road Leisure Centre, open 8am to 4pm daily.** You book lane swims online in 60-minute slots. An adult outdoor swim is £9.95 and a junior's £5.30, against £7.60 for an adult swim indoors, so it is the dearest way to swim here. **The deciding fact is the slot:** book the outdoor pool on [Haringey's booking page](https://haringeyactivewellbeing.bookings.flow.onl/location/park-road-leisure-centre/outdoor-pools) and look at the [lido timetable](https://www.haringey.gov.uk/leisure-parks-culture/leisure-centres/park-road-leisure-centre-lido/park-road-lido-timetable), because some slots depend on staffing.
+**The lido is part of Haringey's Park Road Leisure Centre.** An adult swim indoors is £7.60, so outdoors is the dearest way to swim here. Before you book, look at the [lido timetable](https://www.haringey.gov.uk/leisure-parks-culture/leisure-centres/park-road-leisure-centre-lido/park-road-lido-timetable), because some slots depend on staffing.
 
 ## Heated outdoor pools
 
@@ -159,57 +233,109 @@ faq:
 
 *£6.40 a swim · London Fields West Side, E8 3EU · London Fields, 300 metres*
 
+```venue-card
+What it is: A 50-metre pool heated to 24°C
+Price: £6.40, or £4.55 for pay-as-you-go members
+Juniors: £3.75 peak, £3.50 off-peak, ages 3 to 15
+Season: All year, floodlit
+Bring: £1 for a locker, refunded
+Where: London Fields West Side, E8 3EU · London Fields, 300 metres
+Button: Visit the website | https://www.better.org.uk/leisure-centre/london/hackney/london-fields-lido
+```
+
 ![An outdoor pool lit at dusk with red lane ropes, bunting and a swimmer.](../../assets/articles/outdoor-swimming-london/london-fields-lido-hackney.jpg)
 
 *The pool at London Fields Lido, Hackney. Photo: [Sera](https://maps.google.com/maps/contrib/118197604685843807246) on Google Maps.*
 
-**A floodlit 50-metre pool in London Fields, kept at 24°C all year, with a sunbathing terrace and the Hoxton Beach Café.** It is a short walk from Broadway Market, so a swim fits between the market and a coffee. In the week from 30 November it opened 6:30am to 9pm every day, and the water was shown as 24°C. Lane swimming runs daily, and in summer the terrace hosts outdoor yoga from May to October.
+**The pool has a sunbathing terrace and the Hoxton Beach Café.** It is a short walk from Broadway Market, so a swim fits between the market and a coffee. Lane swimming runs daily, and in summer the terrace hosts outdoor yoga from May to October.
 
-**An adult swim is £6.40 for a non-member and £4.55 for a pay-as-you-go member;** a junior (3 to 15) is £3.75 at peak and £3.50 off-peak. Lockers take a £1 coin, refunded, or a £1.50 reusable token. **The deciding fact is the late close:** in the week from 30 November it was open until 9pm every day, weekends included, when Charlton shuts at 4pm and Oasis at 5:30pm. See [Better's page](https://www.better.org.uk/leisure-centre/london/hackney/london-fields-lido) for the week's times, and our [Hackney guide](/articles/hackney-area-guide/) for the market.
+Lockers also take a £1.50 reusable token. **The late close is the reason to pick it:** in the week from 30 November it was open 6:30am to 9pm every day, weekends included, when Charlton shuts at 4pm and Oasis at 5:30pm. See Better's page for the week's times, and our [Hackney guide](/articles/hackney-area-guide/) for the market.
 
 ### Charlton Lido, Charlton
 
 *£11.50 a swim · Shooters Hill Road, SE18 4LX · Charlton, 1.4 km*
 
-**A heated 50-metre outdoor pool in Hornfair Park, with a sauna, an open-air cycling studio and a gym.** In the week from 30 November the outdoor pool opened 6:30am to 9pm Monday to Thursday, to 8pm on Fridays and 8am to 4pm at weekends, and its page showed the water at 22°C. Swimming is by session, and Better asks you to book online or in its app before you visit.
+```venue-card
+What it is: A heated 50-metre pool
+Price: £11.50, £9.50 with a Greenwich One Card
+Seniors: £5.50
+Water: 22°C in the week from 30 November
+Also here: A sauna, a gym and open-air cycling
+Where: Shooters Hill Road, SE18 4LX · Charlton, 1.4 km
+Booking: ahead | By session, online or in the app
+Button: Visit the website | https://www.better.org.uk/leisure-centre/london/greenwich/charlton-lido
+```
+
+**The lido is in Hornfair Park.** In the week from 30 November the outdoor pool opened 6:30am to 9pm Monday to Thursday, to 8pm on Fridays and 8am to 4pm at weekends.
 
 ![The deep end of the outdoor pool at Charlton Lido at dusk, with bunting along the side and a row of striped changing cubicles](../../assets/articles/outdoor-swimming-london/charlton-lido.jpg)
 
 *The deep end at Charlton Lido. Photo: [Crookesmoor](https://commons.wikimedia.org/wiki/File:Charlton_Lido_deep_end.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**An adult swim is £11.50, £9.50 with a Greenwich One Card and £5.75 on the card's off-peak slots (10 to 11am and 4 to 5pm).** Seniors pay £5.50. **The deciding fact is the price:** this is the dearest single swim on the page, so a Greenwich resident card or a membership changes the sum. Our [Greenwich guide](/articles/greenwich-area-guide/) covers the town, and the [Better page](https://www.better.org.uk/leisure-centre/london/greenwich/charlton-lido) has the sessions.
+**This is the dearest single swim on the page**, so a Greenwich resident card or a membership changes the sum: the card's off-peak slots (10 to 11am and 4 to 5pm) are £5.75. Our [Greenwich guide](/articles/greenwich-area-guide/) covers the town.
 
 ### Hampton Pool, Hampton
 
 *£9.85 a swim · High Street, Hampton, TW12 2ST · Hampton*
 
+```venue-card
+What it is: A heated 36-metre lido
+Price: £9.85 adult, £7.00 concessions
+Children: £6.50 ages 3 to 10, under-3s free
+Season: Year-round
+Payment: Cashless
+Where: High Street, Hampton, TW12 2ST · Hampton
+Booking: ahead | Some sessions, so check the app
+Button: Visit the website | https://hamptonpool.co.uk/day-rates/
+```
+
 ![A long outdoor pool at dusk with lane ropes, swimmers and canopies along the side.](../../assets/articles/outdoor-swimming-london/hampton-pool-hampton.jpg)
 
 *The main pool at Hampton Pool. Photo: [Suzanne Seyghal Buckingham](https://maps.google.com/maps/contrib/112106318097999188565) on Google Maps.*
 
-**A year-round heated open-air lido on the edge of Bushy Park, with a 36-metre main pool, a learner pool and a gym.** The Hampton Pool Trust runs it, and the site is cashless. The adult day rate for a swim is £9.85, £7.00 for concessions, students aged 16 to 23, seniors from 66 and juniors aged 11 to 15, and £6.50 for a child aged 3 to 10; under-3s are free. **The deciding fact is the app:** some sessions need booking in advance, so check [Hampton Pool's day rates page](https://hamptonpool.co.uk/day-rates/) and its app before you go. Hampton station is on the Shepperton branch line, and the R68 bus stops outside.
+**The lido is on the edge of Bushy Park, with a learner pool and a gym as well as the main pool.** The Hampton Pool Trust runs it. The concession price also covers students aged 16 to 23, seniors from 66 and juniors aged 11 to 15. Hampton station is on the Shepperton branch line, and the R68 bus stops outside.
 
 ### Oasis, Covent Garden
 
 *£8.10 a swim · 32 Endell Street, WC2H 9AG · Covent Garden or Holborn*
 
+```venue-card
+What it is: A heated outdoor pool, 25°C
+Price: £8.10, £5.80 on Pay&Play; under-5s free
+Weekdays: 6:30am to 9pm
+Weekends: 9:30am to 5:30pm
+Sauna: Outdoor, free with your swim
+Where: 32 Endell Street, WC2H 9AG · Covent Garden or Holborn
+Button: Visit the website | https://www.better.org.uk/leisure-centre/london/camden/oasis-sports-centre
+```
+
 ![An outdoor pool with swimmers, surrounded by a terraced brick building and a tower block.](../../assets/articles/outdoor-swimming-london/oasis-covent-garden.jpg)
 
 *The outdoor pool at Oasis Sports Centre, Endell Street. Photo: [julien fauqueur](https://maps.google.com/maps/contrib/105690709599290579380) on Google Maps.*
 
-**A heated outdoor pool in the middle of the West End, at 25°C, with an outdoor sauna that is free with your swim during open hours.** Better runs the Oasis Sports Centre, which also has an indoor pool at 27°C, a gym and a sun terrace upstairs. Its outdoor pool opens 6:30am to 9pm on weekdays and 9:30am to 5:30pm at weekends. A non-member adult swim is £8.10, £5.80 on the Pay&Play card, and under-5s swim free. **The deciding fact is the weekend:** the pool opens three hours later than on weekdays and closes at 5:30pm, so a winter evening swim means a weekday. See [Better's page](https://www.better.org.uk/leisure-centre/london/camden/oasis-sports-centre); our [Covent Garden guide](/articles/covent-garden-area-guide/) covers what is nearby.
+**The pool is in the middle of the West End.** Better runs the Oasis Sports Centre, which also has an indoor pool at 27°C, a gym and a sun terrace upstairs. **An evening swim means a weekday**, because of the early weekend close. Our [Covent Garden guide](/articles/covent-garden-area-guide/) covers what is nearby.
 
 ### Tooting Bec Lido, Tooting
 
 *Seasonal, ran 1 May to 30 September in 2026 · Tooting Bec Road, SW16 1RU · Streatham, 900 metres*
 
-**A 91-metre unheated pool beside Tooting Bec Common, which Places Leisure calls the UK's largest freshwater outdoor pool.** It has a café, a sunbathing area and a children's paddling pool, and you may bring a picnic. Bring your own padlock for the small lockers, and note that bags are checked and alcohol and sharp objects are not allowed. In 2026 it opened every day from 1 May to 30 September with two sessions a day and lane swims, and the main pool stays open in rain but clears for 30 minutes after thunder.
+```venue-card
+What it is: A 91-metre pool, unheated
+Season: 1 May to 30 September in 2026
+Sessions: Two a day, and lane swims
+Bring: A padlock for the lockers
+Where: Tooting Bec Road, SW16 1RU · Streatham, 900 metres
+Booking: ahead | Non-refundable
+Button: Visit the website | https://www.placesleisure.org/centres/tooting-bec-lido/
+```
+
+**The pool is beside Tooting Bec Common, and Places Leisure calls it the UK's largest freshwater outdoor pool.** It has a café, a sunbathing area and a children's paddling pool, and you may bring a picnic. The lockers are small, bags are checked, and alcohol and sharp objects are not allowed. It opened every day in the 2026 season, and the main pool stays open in rain but clears for 30 minutes after thunder.
 
 ![The poolside at Tooting Bec Lido, with a blue-painted pump house, a fountain and the long row of changing cabins beside the pool](../../assets/articles/outdoor-swimming-london/tooting-bec-lido.jpg)
 
 *Tooting Bec Lido. Photo: [Rwendland](https://commons.wikimedia.org/wiki/File:Tooting_Bec_Lido,_north_standang.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**The deciding fact is the booking:** Places Leisure says to book ahead to guarantee a space, and pay-as-you-go bookings are non-refundable, though it may move you to another session of the same type. The [lido page](https://www.placesleisure.org/centres/tooting-bec-lido/) has the timetable and live pool temperature. Buses 319, 249 and G1 stop a short walk away, and there is a free car park with limited spaces.
+Places Leisure says to book ahead to guarantee a space, and it may move a pay-as-you-go booking to another session of the same type. The lido's page has the timetable and live pool temperature. Buses 319, 249 and G1 stop a short walk away, and there is a free car park with limited spaces.
 
 ## Before you swim
 
