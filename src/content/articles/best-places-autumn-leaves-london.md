@@ -65,6 +65,13 @@ This guide is about autumn colour: which trees, in which named spot inside each 
 
 *Richmond, then bus or a walk · Cited by 7 sources · Free*
 
+```venue-card
+Don't miss: The maples of the Acer Glade, and the deer
+Opening times: Pedestrian gates from 7:30am
+Getting there: Richmond, then a bus or a walk
+Booking: free
+```
+
 The deer rut runs alongside the colour: see [where and when to see the deer in Richmond Park and Bushy Park](/articles/richmond-park-deer/), including the 50-metre rule and the early-November cull closures.
 
 Seven sources name it, each for a different reason: Londonist, Solosophie, The Tab, Metro, BBC News, the Independent and a YouTube walk. Londonist calls it "London's quintessential autumn spot" and Solosophie says it "may well be the best spot of all". Metro highlights the Tamsin Trail, a seven-mile walking and cycling loop around the perimeter with woodpeckers and green parakeets to spot. In the Isabella Plantation, Japanese maples turn "brilliant shades of scarlet, orange and gold" through the Acer Glade, among tupelo, swamp cypress and dawn redwood.
@@ -73,31 +80,53 @@ Seven sources name it, each for a different reason: Londonist, Solosophie, The T
 
 *Richmond Park, Isabella Plantation.*
 
-Autumn is also rutting season; see "Richmond and Bushy: the deer rut," below. Free, with pedestrian gates open from 7:30am. Pembroke Lodge, a Georgian mansion with tea rooms and gardens above the Thames valley, is the usual stop.
+Autumn is also rutting season; see "Richmond and Bushy: the deer rut," below. Pembroke Lodge, a Georgian mansion with tea rooms and gardens above the Thames valley, is the usual stop.
 
 ### Kew Gardens — the widest range of named trees
 
 *Kew Gardens, District line and Overground · Cited by 6 sources · £25–£28 peak, £17–£20 off-peak*
 
+```venue-card
+Don't miss: Red oaks on the Riverside Walk
+Price: £17 online or £20 at the gate until 31 January 2027
+Cheapest day: Tuesday until 29 December, £10 online or £11 at the gate
+Opening times: 10am to 3.15pm until 3 January, last entry 2.30pm
+Getting there: Kew Gardens, District line and Overground
+Booking: ticket | Cheaper online than at the gate
+```
+
 Kew's Arboretum holds 11,000 trees, and the Gardens have more than 2,700 oaks of 112 species. The Independent picks out specifics few visitors find alone: the red oak (*Quercus rubra*) puts on "a flashy show of crimson along the Riverside Walk," and russet-leaved pin oaks (*Quercus palustris*) grow near the Treetop Walkway. The Evening Standard adds Kew's deciduous conifers — golden larch and fiery orange swamp cypress by the lake — which few free London parks grow at all.
 
-The Guardian reported on 1 September 2026 that Kevin Martin, Kew's head of tree collections, was "really worried" about autumn 2026: after May's 35C heatwave the growing season was under stress, and he expected heat and drought to kill trees at Kew and across the south-east. **Peak pricing ran from 2 September to 31 October 2026** (£25 online, £28 at the gate); **off-peak pricing, £17 online or £20 at the gate, applies from 1 November 2026 to 31 January 2027.** Every Tuesday from 8 September to 29 December 2026, entry is £10 online or £11 at the gate. Hours shorten after the clocks go back: **from 12 November 2026 to 3 January 2027 the Gardens are open 10am to 3.15pm, last entry 2.30pm**, then 10am to 4pm in January, 5pm in February and 6pm in March. The Treetop Walkway closes earlier, at 2.30pm in that winter spell. General admission does not include Christmas at Kew.
+The Guardian reported on 1 September 2026 that Kevin Martin, Kew's head of tree collections, was "really worried" about autumn 2026: after May's 35C heatwave the growing season was under stress, and he expected heat and drought to kill trees at Kew and across the south-east. **Peak pricing ran from 2 September to 31 October 2026** (£25 online, £28 at the gate); off-peak pricing applies from 1 November 2026 to 31 January 2027. The Tuesday price began on 8 September 2026. Hours shorten after the clocks go back. The shortest hours run from 12 November 2026 to 3 January 2027, then it is 10am to 4pm in January, 5pm in February and 6pm in March. The Treetop Walkway closes earlier, at 2.30pm in that winter spell. General admission does not include Christmas at Kew.
 
 ### St James's Park — the view from the Blue Bridge
 
 *St James's Park, District and Circle lines · Cited by 5 sources · Free*
 
-The Evening Standard's own favourite spot: "the Blue Bridge that crosses the lake in St James's Park. The trees reach down to the water, providing a perfect reflection on a still day." Londonist adds that the view from the lake bridge looking east towards Horse Guards "turns technicolour around September/October, with the London Eye and cream coloured government buildings peeking over the tops of clouds of fire-coloured leaves." The bridge is crowded on a clear weekend; a weekday morning is quieter.
+```venue-card
+Don't miss: The reflection from the Blue Bridge
+Best time: A weekday morning in September or October
+Opening times: 5am to midnight
+Getting there: 2 min from St James's Park station
+Booking: free
+```
+
+The Evening Standard's own favourite spot: "the Blue Bridge that crosses the lake in St James's Park. The trees reach down to the water, providing a perfect reflection on a still day." Londonist adds that the view from the lake bridge looking east towards Horse Guards "turns technicolour around September/October, with the London Eye and cream coloured government buildings peeking over the tops of clouds of fire-coloured leaves." The bridge is crowded on a clear weekend.
 
 ![A pelican on the lake in St James's Park, autumn leaves overhead and the Blue Bridge behind](../../assets/articles/best-places-autumn-leaves-london/st-jamess-park-pelican.jpg)
 
 *The Blue Bridge, St James's Park.*
 
-Free, open 5am to midnight, and the bridge is a two-minute walk from St James's Park station.
-
 ### Greenwich Park — 400-year-old chestnuts and a 750-year-old oak
 
 *Greenwich or Blackheath, DLR and National Rail · Cited by 4 sources · Free*
+
+```venue-card
+Don't miss: Sweet chestnut avenues, and Blackheath Avenue
+Opening times: Pedestrian gates from 6am
+Getting there: Greenwich or Blackheath, DLR and National Rail
+Booking: free
+```
 
 Enclosed in 1433. Time Out points to avenues of Spanish sweet chestnuts, which drop edible nuts in autumn, and to the Queen Elizabeth Oak, which the Royal Parks dates to 750 years ago; some of the park's veteran trees are more than 400 years old. News Shopper's local reporting adds specifics: "rows of Japanese Maple and Sweet Chestnut trees that turn red and orange in autumn, along with its London skyline views and historic buildings like the Observatory and Pavilion Café." Londonist's own pick is Blackheath Avenue, which gets the same "golden tunnel" treatment as Regent's Park's Broad Walk.
 
@@ -105,15 +134,22 @@ Enclosed in 1433. Time Out points to avenues of Spanish sweet chestnuts, which d
 
 *Greenwich Park's avenues.*
 
-Free, with pedestrian gates open from 6am, and the climb to the Observatory gives the view over all of it. The Royal Observatory itself has been closed for refurbishment since November 2026; its Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([project page](https://www.rmg.co.uk/royal-observatory/transformation)).
+The climb to the Observatory gives the view over all of it. The Royal Observatory itself has been closed for refurbishment since November 2026; its Meridian Courtyard reopens in summer 2027, with tickets on sale in January ([project page](https://www.rmg.co.uk/royal-observatory/transformation)).
 
 ### Regent's Park and Primrose Hill — a golden tunnel down the Broad Walk
 
 *Baker Street, multiple lines · Cited by 4 sources · Free*
 
+```venue-card
+Don't miss: The Broad Walk, a "golden tunnel"
+Opening times: Pedestrian gates from 5am
+Getting there: Baker Street
+Booking: free
+```
+
 The Broad Walk, the wide north–south avenue through the park, becomes what Londonist calls "a golden tunnel" as its trees turn. Two YouTube walks, filmed a year apart, both chose this park to film in autumn, one calling it "even more beautiful with autumn colours." The travel blogger Brogan Abroad lists it among her top parks for the season too.
 
-Free, with pedestrian gates open from 5am; the closing time follows the season.
+The closing time follows the season.
 
 ---
 
@@ -125,13 +161,25 @@ Free, with pedestrian gates open from 5am; the closing time follows the season.
 
 *Hyde Park Corner, Marble Arch or Lancaster Gate · Cited by 3 sources · Free*
 
-More than 4,000 trees, per Time Out, with the beeches, limes and chestnuts along the Serpentine's avenues turning "buttery yellows and fiery oranges." Solosophie recommends seeing the colour reflected from a rowboat on the Serpentine, when the boats are running. Metro's London walking guide routes a loop through here as part of a longer trail linking four of the Royal Parks.
+```venue-card
+Don't miss: The avenues along the Serpentine
+Opening times: 5am to midnight
+Getting there: Hyde Park Corner, Marble Arch or Lancaster Gate
+Booking: free
+```
 
-Free, open 5am to midnight.
+More than 4,000 trees, per Time Out, with the beeches, limes and chestnuts along the Serpentine's avenues turning "buttery yellows and fiery oranges." Solosophie recommends seeing the colour reflected from a rowboat on the Serpentine, when the boats are running. Metro's London walking guide routes a loop through here as part of a longer trail linking four of the Royal Parks.
 
 ### Green Park — the corridor between the palaces
 
 *Green Park, Piccadilly, Victoria or Jubilee lines · Cited by 3 sources · Free*
+
+```venue-card
+Good for: The start of a loop through four Royal Parks
+Opening times: 5am to midnight
+Getting there: Green Park
+Booking: free
+```
 
 Named independently by a YouTube walking channel, a travel blogger and Metro's London walking guide, which uses it as the start of a loop through four Royal Parks, on to St James's Park, Buckingham Palace, Hyde Park and Kensington Gardens. It is smaller and plainer than its neighbours, without a lake or a formal garden: a tree-lined cut-through between Piccadilly and the Palace rather than a destination.
 
@@ -139,11 +187,16 @@ Named independently by a YouTube walking channel, a travel blogger and Metro's L
 
 *The Canada Memorial, Green Park.*
 
-Free, open 5am to midnight.
-
 ### Hampstead Heath — ambers, golds and deep reds
 
 *Hampstead Heath Overground, or Hampstead, Northern line · Cited by 3 sources · Free*
+
+```venue-card
+Don't miss: The meadows and oak-lined trails
+Opening times: All year
+Getting there: Hampstead Heath Overground, or Hampstead
+Booking: free
+```
 
 Time Out describes the Heath's "meadows and magical woodland areas, all tinged in ambers, golds and deep, majestic reds," and Condé Nast Traveller calls it the corner of the city that "takes on its best colours in autumn," with its three swimming ponds offering a cold-water dip before winter. Metro's Hampstead Circular walk takes in "a mix of oak-lined trails and open meadows," starting from Hampstead village and passing the Holly Bush pub before reaching the Heath. A full route through it, taking in Kenwood House and Parliament Hill, is in our [Hampstead Heath to Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/).
 
@@ -151,7 +204,7 @@ Time Out describes the Heath's "meadows and magical woodland areas, all tinged i
 
 *Hampstead Heath in autumn.*
 
-Free, open all year. Swimming is separate: the Hampstead Mixed Pond is open to swimmers from April to October, while the Kenwood Ladies' Pond, the Highgate Men's Pond and Parliament Hill Lido stay open all year.
+Swimming is separate: the Hampstead Mixed Pond is open to swimmers from April to October, while the Kenwood Ladies' Pond, the Highgate Men's Pond and Parliament Hill Lido stay open all year.
 
 <div data-stay-strip></div>
 
@@ -159,13 +212,21 @@ Free, open all year. Swimming is separate: the Hampstead Mixed Pond is open to s
 
 *Holland Park, Central line · Cited by 3 sources · Free*
 
+```venue-card
+Don't miss: Japanese maples round the koi pond
+Best time: Early, not a clear weekend afternoon
+Opening times: 7:30am to dusk
+Getting there: Holland Park
+Booking: free
+```
+
 A 1991 gift from the Chamber of Commerce of Kyoto, with a waterfall, a bridge and koi carp, sitting inside the wider 54-acre Holland Park. Time Out and Solosophie both single it out: its edges turn "fringed with orange leaves" as its Japanese maples change. Brogan Abroad adds that "fiery red ivy" over the houses around the park keeps colour going long after its trees are bare.
 
 ![The Kyoto Garden's waterfall in Holland Park, framed by Japanese maples in red, orange and gold](../../assets/articles/best-places-autumn-leaves-london/holland-park-kyoto-garden-waterfall.jpg)
 
 *The Kyoto Garden, Holland Park.*
 
-Free; the park opens at 7:30am and closes at dusk. Busiest on a clear weekend afternoon, so go early to see the koi pond without a queue.
+There is a queue for the koi pond on a clear weekend afternoon.
 
 ## Richmond and Bushy: the deer rut, and how to watch it safely
 
@@ -177,13 +238,18 @@ The Independent reported a person taken to hospital by London Ambulance Service 
 
 *Hampton Court or Teddington · Cited by 3 sources · Free*
 
+```venue-card
+Don't miss: The rut, without Richmond's weekend crowds
+Opening times: Pedestrian gates from 8am
+Getting there: Hampton Court or Teddington
+Booking: free
+```
+
 Named alongside Richmond by BBC News and the Independent for its own rutting deer, and by Metro as the starting point for the Hampton Court Barge Walk, a riverside route down to Hampton Court Palace past Ravens Ait and Thames Ditton Island. Bushy Park has a herd of about 320 deer, against Richmond's 630, and is generally easier to watch the rut in without Richmond's weekend crowds.
 
 ![Fallen leaves under oak trees in Bushy Park on a misty autumn morning](../../assets/articles/best-places-autumn-leaves-london/bushy-park-misty-morning.jpg)
 
 *Bushy Park in autumn.*
-
-Free, with pedestrian gates open from 8am.
 
 ## Cemeteries: quieter, and free
 
@@ -191,17 +257,29 @@ Free, with pedestrian gates open from 8am.
 
 *West Brompton or Earl's Court · Cited by 1 source · Free*
 
-One of London's "Magnificent Seven" Victorian cemeteries. Londonist describes "autumn leaves settle on the ground among imposing tombs and in front of the iconic domed chapel".
+```venue-card
+Don't miss: The domed chapel among the leaves
+Best time: A weekday morning
+Opening times: Pedestrian gates from 7am, to 4pm in winter
+Getting there: West Brompton or Earl's Court
+Booking: free
+```
 
-Free, with pedestrian gates open from 7am; it closes at 4pm in winter. Quietest on a weekday morning.
+One of London's "Magnificent Seven" Victorian cemeteries. Londonist describes "autumn leaves settle on the ground among imposing tombs and in front of the iconic domed chapel".
 
 ### Nunhead Cemetery — a hilltop view to St Paul's through the leaves
 
 *Nunhead, direct trains from Victoria and Blackfriars · Cited by 1 source · Free*
 
-Another of the Magnificent Seven. Londonist's reason is the view: climb to the top and, as the trees shed their leaves, the skyline opens up towards St Paul's Cathedral. It is a climb rather than a flat stroll, and quieter than Highgate or Brompton on the same weekend.
+```venue-card
+Don't miss: The view to St Paul's from the top
+Best time: The afternoon
+Opening times: 8.30am to 5pm in October, to 4pm Nov–Mar
+Getting there: Nunhead, from Victoria and Blackfriars
+Booking: free
+```
 
-Free, open every day: 8.30am to 5pm in October and 8.30am to 4pm from November to March, so the climb is better timed for the afternoon before it closes.
+Another of the Magnificent Seven. Londonist's reason is the view: climb to the top and, as the trees shed their leaves, the skyline opens up towards St Paul's Cathedral. It is a climb rather than a flat stroll, and quieter than Highgate or Brompton on the same weekend.
 
 - **Tower Hamlets Cemetery Park**, Mile End — a disused Victorian cemetery that the Friends describe as London's most central woodland, 31 acres of woodland, meadow and monuments, with a year-round events programme. Free; the main gate is usually open dawn to dusk. *Cited by 1 source.*
 
@@ -222,13 +300,18 @@ News Shopper's local reporting adds four further sites within a few miles of Gre
 
 *Chingford, Overground, or Leytonstone, Snaresbrook and Wanstead, Central line · Cited by 1 source · Free*
 
+```venue-card
+Don't miss: Ancient beech and hornbeam
+Opening times: All year
+Getting there: Chingford, Leytonstone, Snaresbrook or Wanstead
+Booking: free
+```
+
 Epping Forest runs 13 miles from east London into Essex, and the part inside Greater London is reachable on the network: ten minutes' walk from Chingford station to the Visitor Centre and Queen Elizabeth's Hunting Lodge, then on to Connaught Water via the Willow Trail. From Leytonstone or Snaresbrook on the Central line, the Hornbeam Trail and Wanstead Park's Chestnut Trail reach the Forest's ancient hornbeam and oak pollards.
 
 ![A grey heron standing in a pond covered with fallen autumn leaves in Epping Forest](../../assets/articles/best-places-autumn-leaves-london/epping-forest-heron.jpg)
 
 *Epping Forest.*
-
-Free, open all year.
 
 - **Kensington Gardens**, next to Hyde Park — Queen Anne's Alcove, the Italian Gardens fountains and the Diana, Princess of Wales Memorial Playground sit inside it, all part of a longer Royal Parks walking loop Metro maps out from Green Park. Free. *Cited by 1 source.*
 - **Victoria Tower Gardens**, Westminster — the line of plane trees beside the Houses of Parliament, best seen from across the river on the Albert Embankment, per the Evening Standard. Free. *Cited by 1 source.*
@@ -252,7 +335,14 @@ Free, open all year.
 
 *Kensington · Gloucester Road, District, Circle and Piccadilly lines · Cited by 2 sources · Free*
 
-A cobbled mews off Kynance Place, where ivy and Virginia creeper turn into what Londonist calls "a waterfall of vermillion" over its two stone arches. Go early on a weekday: a queue forms for the arch by mid-morning. The creeper turns weeks after the parks do, so save it for the back end of the season.
+```venue-card
+Don't miss: The creeper over the arches
+Best time: Early on a weekday, late in the season
+Getting there: Gloucester Road
+Booking: free
+```
+
+A cobbled mews off Kynance Place, where ivy and Virginia creeper turn into what Londonist calls "a waterfall of vermillion" over its two stone arches. A queue forms for the arch by mid-morning. The creeper turns weeks after the parks do.
 
 ![Red Virginia creeper hanging over a stone arch across a cobbled mews, fallen leaves on the setts below](../../assets/articles/best-places-autumn-leaves-london/kynance-mews-creeper.jpg)
 
