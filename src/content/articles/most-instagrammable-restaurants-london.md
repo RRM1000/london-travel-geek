@@ -79,21 +79,37 @@ No award exists for a restaurant interior, so this is agreement rather than a wi
 
 *££££ · Mayfair · 7 min from Green Park · Cited by 6 sources · book weeks ahead*
 
+```venue-card
+What to photograph: Damien Hirst sculptures under painted ceilings
+Price: ££££, or a two-course £39 set menu
+Opening times: From 12pm daily, to 12.30am Mon–Sat, midnight Sun
+Where: Mount Street · 7 min from Green Park
+Booking: ahead | Weeks ahead
+```
+
 ![The long dining room at Bacchanalia, red velvet banquettes and tables beneath a hand-painted ceiling of classical figures, with white marble sculptures set into the grotto-style walls](../../assets/articles/most-instagrammable-restaurants-london/bacchanalia-room.jpg)
 *The ceiling murals at Bacchanalia.*
 
 A Greco-Roman fantasy on Mount Street: marble sculptures by Damien Hirst, hand-painted ceiling murals by Gary Myatt and an interior by Martin Brudnizki.
 
-The cooking is Greek and Mediterranean: grilled Greek sausage, salmon tartare, chicken cacciatore and a tiramisu the restaurant calls renowned. **A two-course £39 set menu runs Monday to Friday, 12pm to 4.30pm (groups of up to six), the cheapest way in.** Open from 12pm daily, to 12.30am Monday to Saturday and midnight on Sunday.
+The cooking is Greek and Mediterranean: grilled Greek sausage, salmon tartare, chicken cacciatore and a tiramisu the restaurant calls renowned. **The set menu runs Monday to Friday, 12pm to 4.30pm, for groups of up to six, and is the cheapest way in.**
 
 ### Sketch, Mayfair
 
 *££££ · Mayfair · 6 min from Oxford Circus · Cited by 5 sources · book weeks ahead*
 
+```venue-card
+What to photograph: The Gallery, the Glade and the egg-shaped pods
+What to order: Afternoon tea in the Gallery
+Price: ££££
+Where: 9 Conduit Street, W1S 2XG · 6 min from Oxford Circus
+Booking: ahead | Weeks ahead; months for the Lecture Room
+```
+
 ![The bar at Sketch, a woodland mural lit in shafts of light, with bottles on floating wooden shelves under a dark red panelled ceiling](../../assets/articles/most-instagrammable-restaurants-london/sketch-bar.jpg)
 *The Glade, at Sketch.*
 
-**Sketch is several rooms**, in a Georgian townhouse at **9 Conduit Street, W1S 2XG**. Book the room you have seen a photograph of, not the address.
+**Sketch is several rooms**, in a Georgian townhouse. Book the room you have seen a photograph of, not the address.
 
 - **The Gallery** is the room people mean, and **it is no longer pink**: the pink velvet and David Shrigley drawings were replaced in 2022 by India Mahdavi's yellow-and-copper redesign around artworks by Yinka Shonibare, though many photographs online show the old version. It serves **afternoon tea** (from 12pm Monday to Thursday, 11am Friday to Sunday) **and dinner** (from 5.30pm); afternoon tea is the easiest booking and the cheapest way in.
 - **The Glade** is the room in the photograph above: a woodland painted across every wall, with bottles on floating wooden shelves. Breakfast from 8am (9am at weekends), lunch or afternoon tea from 12pm to 3pm, and a bar in the evening.
@@ -115,14 +131,22 @@ The cooking is Greek and Mediterranean: grilled Greek sausage, salmon tartare, c
 
 *££ · Fitzrovia · 3 min from Tottenham Court Road · Cited by 5 sources · book weeks ahead*
 
+```venue-card
+What to photograph: Fairy lights and walls of bottles
+What to order: Gran Carbonara to share, or the lemon pie
+Price: ££
+Where: 40–41 Rathbone Place, W1T 1HX · 3 min from Tottenham Court Road
+Booking: ahead | Weeks ahead, with some tables for walk-ins
+```
+
 ![The dining room at Circolo Popolare, its walls stacked with bottles under a canopy of greenery, wisteria and fairy lights](../../assets/articles/most-instagrammable-restaurants-london/circolo-popolare-room.jpg)
 *The dining room at Circolo Popolare.*
 
 Big Mamma's Sicilian room hangs fairy lights from a canopy of foliage over walls stacked floor to ceiling with bottles. It is ££ against ££££ for the other two most-cited rooms.
 
-**Order the Gran Carbonara**, spaghetti served in a wheel of pecorino and meant for sharing, or the **lemon pie**, a lemon tart under Italian meringue. Neapolitan pizza and Sicilian cooking otherwise. It is open for lunch and dinner seven days a week.
+**The Gran Carbonara** is spaghetti served in a wheel of pecorino, and the **lemon pie** is a lemon tart under Italian meringue. Neapolitan pizza and Sicilian cooking otherwise. It is open for lunch and dinner seven days a week.
 
-**Book ahead**, though some tables are held for walk-ins. 40–41 Rathbone Place, W1T 1HX, three minutes from Tottenham Court Road. Its sibling **Ave Mario** in Covent Garden has a hall of mirrors and duomo-striped walls.
+Its sibling **Ave Mario** in Covent Garden has a hall of mirrors and duomo-striped walls.
 
 ---
 
@@ -134,20 +158,35 @@ Big Mamma's Sicilian room hangs fairy lights from a canopy of foliage over walls
 
 *££ · Covent Garden · 5 min from Embankment · Cited by 4 sources · book weeks ahead*
 
+```venue-card
+What to photograph: Striped walls and 3,500 bottles
+What to order: Gran Carbonara, or 35-day aged beef sirloin
+Price: ££
+Where: 15 Henrietta Street, WC2E 8QG · 5 min from Embankment
+Booking: ahead | Weeks ahead; ask for the main room
+```
+
 ![The main hall at Ave Mario, black-and-white striped walls and arches under globe chandeliers, with red velvet booths and walls of bottles behind](../../assets/articles/most-instagrammable-restaurants-london/ave-mario-room.jpg)
 *The main hall at Ave Mario.*
 
 A Florentine palazzo with six-metre ceilings, striped walls and a bar decorated with 3,500 bottles, with a retro 1980s room downstairs. Same group as Circolo Popolare.
 
-**Order the Gran Carbonara**, served in a 4kg pecorino wheel, or the 35-day aged beef sirloin with salsa verde.
+**The Gran Carbonara** is served in a 4kg pecorino wheel, and the sirloin with salsa verde.
 
 **It has two floors.** The palazzo is the main room and the 1980s one is downstairs; ask for the one in the pictures when you book.
-
-**15 Henrietta Street, WC2E 8QG**, five minutes from Embankment. Books weeks ahead.
 
 ### Brasserie of Light, Mayfair
 
 *££££ · Mayfair · 3 min from Bond Street · Cited by 4 sources · book a few days ahead*
+
+```venue-card
+What to photograph: The 24-foot crystal Damien Hirst Pegasus
+What to order: Lobster spaghetti, or miso black cod
+Price: ££££
+Opening times: From 8am Mon–Fri, 9am weekends; latest Fri–Sat, midnight
+Where: 400 Oxford Street, W1A 1AB · 3 min from Bond Street
+Booking: ahead | A few days' notice is usually enough
+```
 
 ![Damien Hirst's crystal-covered Pegasus sculpture suspended above the dining room at Brasserie of Light, blue booths and yellow chairs below](../../assets/articles/most-instagrammable-restaurants-london/brasserie-of-light-pegasus.jpg)
 *The Pegasus, at Brasserie of Light.*
@@ -156,13 +195,20 @@ Built around **a 24-foot crystal-encrusted Damien Hirst Pegasus** that soars ove
 
 **The menu is modern European**: six rock oysters with mignonette, **tuna tartare**, **lobster spaghetti** and **miso black cod**.
 
-**It is open all day**: from 8am Monday to Friday and 9am at weekends, to 11.30pm Monday to Thursday, midnight Friday and Saturday and 10.30pm on Sunday.
-
-**A few days' notice is usually enough.** 400 Oxford Street, W1A 1AB, three minutes from Bond Street.
+**It is open all day**, closing at 11.30pm Monday to Thursday and 10.30pm on Sunday.
 
 ### Dalloway Terrace, Bloomsbury
 
 *£££ · Bloomsbury · 2 min from Tottenham Court Road · Cited by 4 sources · book a few days ahead*
+
+```venue-card
+What to photograph: The seasonal flowers, dressed for Christmas in December 2026
+What to order: Festive afternoon tea with champagne, £78
+Price: £££
+Opening times: From 12pm Mon–Fri, 11am weekends; to 11.30pm
+Where: 16–22 Great Russell Street, WC1B 3NN · 2 min from Tottenham Court Road
+Booking: ahead | A few days' notice is usually enough
+```
 
 A botanical terrace at The Bloomsbury Hotel whose installation **changes with the season**, from wisteria in spring to dried autumn foliage. Check what is up before travelling for a specific photograph; in December 2026 it is dressed for Christmas.
 
@@ -170,41 +216,62 @@ A botanical terrace at The Bloomsbury Hotel whose installation **changes with th
 ![The same terrace in summer, green climbing plants and blue flowers on the walls over the same marble tables and rattan chairs](../../assets/articles/most-instagrammable-restaurants-london/dalloway-terrace-summer.jpg)
 *Dalloway Terrace, in two seasons.*
 
-**It is an all-day room.** Open from 12pm Monday to Friday and 11am at weekends, to 11.30pm: lunch, **afternoon tea** and dinner of modern European cooking with British ingredients. The festive afternoon tea is £78 with a glass of champagne (December 2026).
+**It is an all-day room**: lunch, **afternoon tea** and dinner of modern European cooking with British ingredients. The festive tea price is from December 2026.
 
-**Two minutes from Tottenham Court Road and about five from the [British Museum](/articles/british-museum-guide/).**
-
-**A few days' notice is usually enough.** 16–22 Great Russell Street, WC1B 3NN.
+**About five minutes from the [British Museum](/articles/british-museum-guide/).**
 
 ### Gloria, Shoreditch
 
 *££ · Shoreditch · 8 min from Old Street · Cited by 4 sources · book weeks ahead*
+
+```venue-card
+What to photograph: The blossom tree and striped banquettes
+What to order: Truffle mafaldine for two, or the lemon pie
+Price: ££
+Where: 54–56 Great Eastern Street, EC2A 3QR · 8 min from Old Street
+Booking: ahead | Weeks ahead, with some tables for walk-ins
+```
 
 ![The ground-floor room at Gloria, a white-blossom tree spreading over striped banquettes and cane chairs, with hand-painted plates lining the walls](../../assets/articles/most-instagrammable-restaurants-london/gloria-room.jpg)
 *Upstairs at Gloria.*
 
 Big Mamma's 1970s Capri pastiche: hand-painted plates, a blossom tree in the middle of the room, and striped banquettes.
 
-**Order the Mafaldine al Tartufo per due**, truffle pasta for two served in a giant pecorino wheel, and the **lemon pie**, topped with 15cm of meringue.
-
-**Book ahead**, though some tables are held for walk-ins. 54–56 Great Eastern Street, EC2A 3QR, eight minutes from Old Street. Books weeks ahead.
+**The Mafaldine al Tartufo per due** is truffle pasta for two, served in a giant pecorino wheel. The **lemon pie** is topped with 15cm of meringue.
 
 ### Jacuzzi, Kensington
 
 *£££ · Kensington · 1 min from High Street Kensington · Cited by 3 sources · book weeks ahead*
+
+```venue-card
+What to photograph: Roman statues, Murano glass and greenery
+What to order: Truffle mafaldine, or crab tagliarini
+Price: £££
+Where: 94 Kensington High Street · 1 min from High Street Kensington
+Booking: ahead | Weeks ahead, with some tables for walk-ins
+```
 
 A four-floor Italian palazzo on Kensington High Street, filled with Roman statues, Murano glass and greenery.
 
 ![The dining room at Jacuzzi, red curved booths and white tables around indoor trees, under Murano glass chandeliers hung with fairy lights](../../assets/articles/most-instagrammable-restaurants-london/jacuzzi-room.jpg)
 *The main room at Jacuzzi.*
 
-**Order the pasta**: the mafaldine with fresh truffle, or the tagliarini with crab and lemon-thyme butter. The **Tigramisù** is the house tiramisu.
+The truffle on the mafaldine is fresh, and the tagliarini comes with lemon-thyme butter. The **Tigramisù** is the house tiramisu.
 
-**Also Big Mamma**, one of four rooms on this page from that group. 94 Kensington High Street, one minute from High Street Kensington station. Tables are held for walk-ins.
+**Also Big Mamma**, one of four rooms on this page from that group.
 
 ### Sessions Arts Club, Clerkenwell
 
 *££££ · Clerkenwell · 3 min from Farringdon · Cited by 3 sources · book months ahead*
+
+```venue-card
+What to photograph: The unrestored plaster and battered armchairs
+What to order: Seasonal small plates
+Price: ££££
+Opening times: Lunch Tue–Sun from 12pm, dinner Mon–Sat from 5.30pm
+Where: 24 Clerkenwell Green, EC1R 0NA · 3 min from Farringdon
+Booking: ahead | Months ahead
+```
 
 **A restored eighteenth-century courthouse**, on the top floor of the old Clerkenwell Sessions House, with peeling plaster left deliberately unrestored and battered armchairs scattered through it.
 
@@ -213,9 +280,9 @@ A four-floor Italian palazzo on Kensington High Street, filled with Roman statue
 
 It is also one of the few here where the kitchen is cited as often as the interior.
 
-**The cooking is short, seasonal small plates** and the menu changes often, so there is no dish to name in advance. Lunch is Tuesday to Saturday from 12pm, Sunday lunch runs 12pm to 4.30pm and dinner is Monday to Saturday from 5.30pm.
+**The cooking is short, seasonal small plates** and the menu changes often, so there is no dish to name in advance. Sunday lunch runs until 4.30pm.
 
-**Book months ahead.** The entrance is easy to miss from Clerkenwell Green. 24 Clerkenwell Green, EC1R 0NA, three minutes from Farringdon.
+The entrance is easy to miss from Clerkenwell Green.
 
 ---
 
@@ -294,16 +361,24 @@ Big Mamma has seven London sites, Edmondo in the City having opened on 6 Novembe
 
 *££ · Borough · 5 min from Borough · Cited by 2 sources · book a few days ahead*
 
+```venue-card
+What to photograph: Azulejo tiles, floor to ceiling
+What to order: Salt cod fritters and a pastel de nata
+Price: ££
+Opening times: Tue–Fri 12pm to 3.15pm and 5pm to 10pm, Sat to 10pm, Sun to 9pm
+Closed: Monday
+Where: Flat Iron Square · 5 min from Borough
+Booking: ahead | A few days' notice is enough
+```
+
 ![The counter at Bar Douro, faced in blue-and-white azulejo tiles with leather bar stools, under a slatted ceiling with a tiled panel on the back wall](../../assets/articles/most-instagrammable-restaurants-london/bar-douro-counter.jpg)
 *The tiled counter at Bar Douro.*
 
-A Portuguese counter in a railway arch, tiled floor to ceiling in azulejos, under a slatted shack-like ceiling, at ££.
+A Portuguese counter in a railway arch, tiled floor to ceiling in azulejos, under a slatted shack-like ceiling.
 
 **Order the petiscos**: the **pataniscas de bacalhau** (salt cod fritters), the **bacalhau à brás**, the **presunto** from acorn-fed black pig, and a **pastel de nata** with cinnamon ice cream to finish.
 
-**Closed Mondays.** Kitchen hours are Tuesday to Friday 12pm to 3.15pm and 5pm to 10pm, Saturday 12pm to 10pm and Sunday 12pm to 9pm.
-
-**A few days' notice is enough.** It is in Flat Iron Square off Southwark Bridge Road, five minutes from Borough.
+At weekends the kitchen opens at 12pm and runs straight through. Flat Iron Square is off Southwark Bridge Road.
 
 ---
 
@@ -321,16 +396,25 @@ Where the cooking does match the room: **Spring** at Somerset House, **Sessions 
 
 *££££ · Somerset House · 4 min from Temple · Cited by 2 sources · book weeks ahead*
 
+```venue-card
+What to photograph: White columns and globe lights
+What to order: The £40 Scratch menu, early evening
+Price: ££££
+Opening times: Lunch Tue–Fri 12pm to 2.30pm, dinner Tue–Sat 5.30pm to 9.30pm
+Where: Somerset House, Lancaster Place, WC2R 1LA · 4 min from Temple
+Booking: ahead | Weeks ahead
+```
+
 Skye Gyngell's dining room in the New Wing of Somerset House, with white columns and clusters of white globe lights.
 
 ![The dining room at Spring in Somerset House, white-clothed tables and tan leather chairs between white columns, under clusters of white globe lights](../../assets/articles/most-instagrammable-restaurants-london/spring-room.jpg)
 *Spring's dining room.*
 
-**The cooking is seasonal and produce-driven**, so the menu changes constantly. Lunch is Tuesday to Friday, 12pm to 2.30pm, and dinner Tuesday to Saturday, 5.30pm to 9.30pm.
+**The cooking is seasonal and produce-driven**, so the menu changes constantly.
 
 > 💡 **The Scratch menu is the way in.** A three-course menu at £40 (December 2026) made from ingredients that would otherwise go to waste, served Tuesday to Saturday from 5.30pm to 6.15pm and limited to 30 guests a night.
 
-**Somerset House, Lancaster Place, WC2R 1LA**, four minutes from Temple. Somerset House is open to everyone from 8am to 11pm every day, so the courtyard outside is free to walk through.
+Somerset House is open to everyone from 8am to 11pm every day, so the courtyard outside is free to walk through.
 
 ---
 
