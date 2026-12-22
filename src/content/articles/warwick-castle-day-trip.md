@@ -16,7 +16,7 @@ faq:
   - q: "How do you get to Warwick Castle from London by train?"
     a: "Chiltern Railways runs direct trains from London Marylebone to Warwick, and Warwick Castle puts the journey at 1 hour 45 minutes. Warwick station is about a mile from the castle, a 15-minute walk. Chiltern says Advance fares from Marylebone start at £6.40 one way."
   - q: "Can you do Warwick Castle on a day tour from London?"
-    a: "Yes, but not on its own. Golden Tours' Oxford, Stratford, Cotswolds and Warwick Castle coach tour is about 10 hours from £71.10, leaving Victoria at 08:30. Evan Evans sells a Warwick Castle by rail day tour from London, which Warwick Castle names as a partner."
+    a: "Yes, but not on its own. Coach tours that also take in Oxford, Stratford and the Cotswolds are about 10 hours, from £71.10. Golden Tours' leaves Victoria at 08:30. Evan Evans sells a Warwick Castle by rail day tour from London, which Warwick Castle names as a partner."
   - q: "Is Warwick Castle open every day?"
     a: "It is open every day except Christmas Day and a short closure in January, according to Warwick Castle. Daytime Christmas entry to 3 January 2027 is 10am to 4pm with last entry at 3pm, and the Great Hall and State Rooms close early on some dates for weddings."
   - q: "How long do you need at Warwick Castle?"
@@ -33,7 +33,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 **Warwick Castle is in Warwickshire, and one-day entry is from £22 booked in advance, £39 on the day.** Chiltern Railways runs direct trains from London Marylebone to Warwick station, a 15-minute walk from the castle gate.
 
-> 💡 **The Short Version:** **Book a tour** if you also want Oxford, Stratford-upon-Avon and the Cotswolds: Golden Tours' coach tour is **about 10 hours from £71.10**, leaving Victoria at 08:30, and it saves the train fare and the changes between towns, at the price of a short time at each stop. **On your own,** take **Chiltern from Marylebone to Warwick**, which Warwick Castle puts at **1 hour 45 minutes**, with Advance fares from **£6.40 one way**, then walk 15 minutes. **Tickets are from £22 in advance** and £39 at the gate. **The castle is open every day** except Christmas Day and a short closure in January, with **10am to 4pm daytime entry, last entry 3pm,** to 3 January 2027.
+> 💡 **The Short Version:** **Book a tour** if you also want Oxford, Stratford-upon-Avon and the Cotswolds: coach tours take **about 10 hours, from £71.10**, and one saves the train fare and the changes between towns, at the price of a short time at each stop. **On your own,** take **Chiltern from Marylebone to Warwick**, which Warwick Castle puts at **1 hour 45 minutes**, with Advance fares from **£6.40 one way**, then walk 15 minutes. **Tickets are from £22 in advance** and £39 at the gate. **The castle is open every day** except Christmas Day and a short closure in January, with **10am to 4pm daytime entry, last entry 3pm,** to 3 January 2027.
 
 ```book-box
 Title: Ways to book Warwick Castle
@@ -63,7 +63,7 @@ Note: Prices are for one adult. Check that the tour option you pick includes cas
 
 ## Book a coach tour instead
 
-Warwick Castle names Evan Evans and Golden Tours as its London tour partners. Coach tours do Warwick as one stop among four, so they are about seeing the places, not the castle in depth. Golden Tours' own listing is [Oxford, Stratford, Cotswolds and Warwick Castle](https://www.goldentours.com/oxford-stratford-cotswolds-and-warwick-castle): about 10 hours from £71.10, leaving Victoria Bus Stop 1, Bulleid Way, with check-in at 08:15 for an 08:30 departure.
+Warwick Castle names Evan Evans and Golden Tours as its London tour partners. Coach tours do Warwick as one stop among four, so they are about seeing the places, not the castle in depth. Golden Tours' own listing is [Oxford, Stratford, Cotswolds and Warwick Castle](https://www.goldentours.com/oxford-stratford-cotswolds-and-warwick-castle): about 10 hours, leaving Victoria Bus Stop 1, Bulleid Way, with check-in at 08:15 for an 08:30 departure.
 
 | Tour | Price | Length | What it covers |
 |---|---|---|---|

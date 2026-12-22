@@ -22,7 +22,7 @@ faq:
   - q: "How do you get from Brighton to the Seven Sisters and Birling Gap?"
     a: "The 12, 12A and 12X Coaster buses run from Brighton along the coast road and stop at the Seven Sisters Country Park visitor centre at Exceat; a single fare is a flat £3. For Birling Gap, get off at East Dean and walk 1.5 miles; on Sundays the 13X goes all the way there from Brighton station. Alternatively, take a direct Southern train from London to Seaford (Coastway East line via Lewes) and walk about an hour to the Country Park."
   - q: "Is a coach tour worth it, or is Brighton and the Seven Sisters better done independently?"
-    a: "GetYourGuide's day tours from £84 solve the bus-timing problem in one booking and include return transport. They give you a fixed few hours in Brighton, and the train plus bus costs less if you're comfortable planning the connections. Compare the includes list before booking."
+    a: "GetYourGuide's day tours from £79 solve the bus-timing problem in one booking and include return transport. They give you a fixed few hours in Brighton, and the train plus bus costs less if you're comfortable planning the connections. Compare the includes list before booking."
   - q: "How much is the Royal Pavilion?"
     a: "£21.50 for an adult on the door, with 5% off standard admission when you book online. A child aged 5 to 18 is £13.00, and a family of one adult and two children gets one child ticket free. It's open 9:30am to 5:45pm from April to September and 10am to 5:15pm from October to March, last admission 45 minutes before closing."
   - q: "Is Brighton Pier free to go on?"
@@ -43,7 +43,7 @@ The two halves don't share a station. Brighton has direct trains from London; th
 Title: Ways to book Brighton and the Seven Sisters
 Option: Town and cliffs | Seven Sisters and Brighton | £89 | Train tickets, Birling Gap, Seaford Head and a guided walk round Brighton. 9 hours. | Check dates | 820119
 Option: Mostly the cliffs | South Downs White Cliffs | £89 | Train tickets, a bus tour of the South Downs and a coastal walk. 9½ hours. 4.9 from 1,610 reviews. | Check dates | 122247
-Option: Small group | Brighton and the Seven Sisters | £84 | 9 hours. The listing does not mention train tickets. | Check dates | 395005
+Option: Small group | Brighton and the Seven Sisters | £79 | 9 hours. The listing does not mention train tickets. | Check dates | 395005
 Option: Cheapest | Train, then the coast bus | From £8 each way | Direct train booked ahead, then a £3 bus to the cliffs. | See how it works | #getting-to-the-seven-sisters-and-birling-gap
 Note: Prices are for one adult.
 ```
