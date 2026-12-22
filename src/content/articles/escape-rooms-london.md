@@ -61,109 +61,183 @@ The darts, shuffleboard and crazy golf bars are in our [competitive socialising 
 
 *From £30 a head · King's Cross and Caledonian Road · 5 rooms*
 
+```venue-card
+What it is: Five spy-themed rooms with no scares
+Price: £30 off-peak, £35 peak, a head
+How long: 60 minutes; allow 80 to 90
+Group size: Two to eight, by room
+Ages: 9+, or 14+ in the harder rooms
+Where: 169–171 Caledonian Road, N1 0SL · King's Cross
+Booking: ahead | Always private
+Button: Book a room | https://cluequest.co.uk/booking
+```
+
 ![A reception lounge with orange sofas, a fireplace and teal walls hung with framed pictures.](../../assets/articles/escape-rooms-london/cluequest-king-s-cross.jpg)
 
 *The lounge at clueQuest, Caledonian Road. Photo: [clueQuest - The Live Escape Game](https://maps.google.com/maps/contrib/111417775206204959823) on Google Maps.*
 
-*169–171 Caledonian Road, N1 0SL*
-
-A spy agency run by Mr Q against a villain called Professor BlackSheep, spread over five rooms in a building that also has meeting rooms and a garden patio. Nothing in the rooms is frightening, which is why it works for mixed groups.
+A spy agency run by Mr Q against a villain called Professor BlackSheep, in a building that also has meeting rooms and a garden patio. Nothing in the rooms is frightening, which is why it works for mixed groups.
 
 **Which room.** **PLAN52** and **Operation BlackSheep** are both rated 3 out of 5 and take two to seven players aged 9 and over, so start with either. **Revenge of the Sheep** (4/5) and **cQ:ORIGENES** (5/5) are 14+ and harder. **IAMAI** is the newest: four to eight players, 14+, 5/5, with 12 projectors and over 300 metres of LED strip, and the only room priced differently at £39.99 a head. It holds one team, so it suits a group that wants to play together rather than race. clueQuest recommends playing it after one of the others.
 
-**The deciding fact is the team of two.** Prices are £30 off-peak and £35 at peak, and a team of two pays £5 more each on weekdays and £10 more at weekends. Each room takes 60 minutes and the visit runs 80 to 90 minutes. Teams of under-16s need one paying adult in the room, and you are limited to two drinks before you play. Bookings are private, and clueQuest never mixes groups. [Book at clueQuest](https://cluequest.co.uk/booking). Our [King's Cross area guide](/articles/kings-cross-area-guide/) has somewhere to eat afterwards.
+**The deciding fact is the team of two.** A pair pays £5 more each on weekdays and £10 more at weekends. Teams of under-16s need one paying adult in the room, and you are limited to two drinks before you play. Our [King's Cross area guide](/articles/kings-cross-area-guide/) has somewhere to eat afterwards.
 
 ### Mission: Breakout, Camden
 
 *From £28 a head · Camden Road · 3 rooms*
 
-*141–145 Kentish Town Road, NW1 8PB*
+```venue-card
+What it is: Three rooms in a disused Tube station
+Price: From £28 a head
+How long: 60 minutes
+Group size: Three to six; pairs pay for three
+Ages: 9+, under-15s with an adult
+Opening times: 10am to 11pm every day
+Where: 141–145 Kentish Town Road, NW1 8PB · Camden Road
+Booking: ahead
+Button: Book a room | https://www.missionbreakout.london/book-now
+```
 
-Three rooms built inside **South Kentish Town, an Underground station closed since 1924**. **Codebreakers** is set in a wartime Churchill war room, **The Lost Passenger** is based on the true story of a lost passenger, and **UNDER-GROUND 2099** is science fiction. The Lost Passenger and Underground 2099 are dark and spooky, so they are the two to avoid with a nervous child.
+The rooms are built inside **South Kentish Town, an Underground station closed since 1924**. **Codebreakers** is set in a wartime Churchill war room, **The Lost Passenger** is based on the true story of a lost passenger, and **UNDER-GROUND 2099** is science fiction. The Lost Passenger and Underground 2099 are dark and spooky, so they are the two to avoid with a nervous child.
 
 ![South Kentish Town Underground station in its working years, with its tiled arches and a canopy over the entrance](../../assets/articles/escape-rooms-london/south-kentish-town-station.jpg)
 
 *South Kentish Town station before it closed in 1924.*
 
-**The deciding fact is the building.** It is a disused station, so it is not wheelchair accessible, feet must be fully covered with no heels, and two of the rooms have a tunnel that needs crouching or crawling, which can be skipped. Each room takes three to six players for 60 minutes and the minimum charge is for three, so a pair pays for three. Minimum age is nine and under-15s need an adult with them. Up to 18 people can play at once across the three rooms. Open 10am to 11pm every day. [Book at Mission: Breakout](https://www.missionbreakout.london/book-now).
+**The deciding fact is the building.** It is a disused station, so it is not wheelchair accessible, feet must be fully covered with no heels, and two of the rooms have a tunnel that needs crouching or crawling, which can be skipped. Up to 18 people can play at once across the three rooms.
 
 ### Enigma Quests, Holborn
 
 *From £31 a head · Chancery Lane and Farringdon · 3 rooms plus an arcade*
 
+```venue-card
+What it is: Three rooms and a five-minute-challenge arcade
+Price: From £31 a head; Escape Arcade from £22
+How long: 60 minutes
+Group size: Two to five; one to four in the arcade
+Ages: No minimum, but under-9s struggle
+Food and drink: Bar and pizzeria on site
+Where: 86 Fetter Lane, EC4A 1EQ · Chancery Lane
+Booking: ahead | Moves with 72 hours' notice, no refunds
+Button: Visit the booking page | https://enigmaquests.london/book-now/
+```
+
 ![A metal-panelled game room with a chair, control panels and screens showing a landscape.](../../assets/articles/escape-rooms-london/enigma-quests-holborn.jpg)
 
 *A game room at Enigma Quests, Fetter Lane. Photo: [Helen Ly](https://maps.google.com/maps/contrib/106884712752872233269) on Google Maps.*
 
-*86 Fetter Lane, EC4A 1EQ*
+Time Out's escape-room list, updated 19 August 2026, picks Enigma Quests as the best for families.
 
-Three rooms for teams of two to five and a second format, the **Escape Arcade**, with a bar and a pizzeria on site. Time Out's escape-room list, updated 19 August 2026, picks Enigma Quests as the best for families.
+**The rooms.** **World of Witchcraft and Wizardry** is a magic school with a missing professor, **The Billion Pound Heist** is a break-in at a crime gang's safehouse, and **Inventor's Odyssey Through Time** has you untangling timelines to rescue an inventor. A sixth player can be added on request. Farringdon is the other station nearby.
 
-**The rooms.** **World of Witchcraft and Wizardry** is a magic school with a missing professor, **The Billion Pound Heist** is a break-in at a crime gang's safehouse, and **Inventor's Odyssey Through Time** has you untangling timelines to rescue an inventor. Each lasts 60 minutes, rooms start at £31 a head, and a sixth player can be added on request.
+**The Escape Arcade is the one to know about.** Thirty doors lead to thirty five-minute challenges (a room of levers and dials, a disco floor, a Y2K server), and a wristband scores you across the hour. The team says many of the games work for one player, which makes it the easiest game here to do alone. Ask which before you book.
 
-**The Escape Arcade is the one to know about.** Thirty doors lead to thirty five-minute challenges (a room of levers and dials, a disco floor, a Y2K server), and a wristband scores you across the hour. Tickets start at **£22 a player**, units are one to four, and the team says many of the games work for one player, which makes it the easiest game here to do alone. Ask which before you book.
-
-**Age rules.** No formal minimum, but under-9s struggle. Under-12s need a paying adult in the room, 12 to 15s need an adult on site, and 16 and over play alone. Students, NHS and Blue Light cardholders have their own tickets, and you can reschedule with 72 hours' notice but not get a refund. The wizard room is built for fans of fantasy worlds like Harry Potter; our [Harry Potter guide](/articles/harry-potter-london/) sets it beside the official attractions. [Enigma Quests' booking page](https://enigmaquests.london/book-now/) opens the booking system.
+**Age rules.** Under-12s need a paying adult in the room, 12 to 15s need an adult on site, and 16 and over play alone. Students, NHS and Blue Light cardholders have their own tickets. The wizard room is built for fans of fantasy worlds like Harry Potter; our [Harry Potter guide](/articles/harry-potter-london/) sets it beside the official attractions.
 
 ### AIM, Aldgate
 
 *From £31 a head · Aldgate East · 5 rooms*
 
+```venue-card
+What it is: Five automated rooms, three of them 18+
+Price: £31 a head before 5pm weekdays, £36 after
+How long: 60 minutes
+Group size: Three to six; pairs pay £36 or £46
+Ages: Mostly 18+; Spy Heroes from 10 with an adult
+Where: 8 Canter Way, E1 8PS · Aldgate East
+Booking: ahead
+Button: See live availability | https://aimescape.com/#bookings
+```
+
 ![A brick and glass shopfront with an AIM sign and an Enter/Escape window graphic.](../../assets/articles/escape-rooms-london/aim-aldgate.jpg)
 
 *The entrance to AIM Escape Rooms, Goodman's Fields. Photo: [adam simpson](https://maps.google.com/maps/contrib/102238191567947256195) on Google Maps.*
-
-*Goodman's Fields, 8 Canter Way, E1 8PS*
 
 Time Out's review on AIM's site says the rooms use automation rather than padlocks and puzzle boxes, and its August 2026 list picks AIM for an adrenaline rush.
 
 **Which room.** Three rooms are rated difficult and 18+: **Patient Zero** (a bio-threat to contain), **Psychopath's Den** (a horror room) and **Hotel of Horrors** (an exorcism room with pentagram imagery, which the venue flags for religious players). **Spy Heroes** is the medium one, and **Game Chest** is the gentlest: medium difficulty, three players, age 16 and over, from £20 a head. Spy Heroes lets 10- to 17-year-olds play with a paying adult on the team, and Patient Zero lets 12- to 17-year-olds.
 
-**The deciding fact is the time of day.** A group of three or more pays **£31 a head before 5pm on weekdays and £36 after 5pm and at weekends**, while a pair pays £36 or £46. Rooms take three to six players for 60 minutes. [AIM's booking section](https://aimescape.com/#bookings) has live availability.
+**The deciding fact is the time of day.** The higher price also applies all weekend, and the £31 and £36 are for groups of three or more. AIM is in Goodman's Fields.
 
 ### Escape London, four venues
 
 *From £28 a head on weekdays · Shepherd's Bush, Hammersmith, Limehouse and Holloway Road · 19 rooms*
 
-*117 Uxbridge Road W12 8NL · 134 King Street W6 0QU · 412 Commercial Road E1 0LB · 89 Holloway Road N7 8LT*
+```venue-card
+What it is: 19 rooms, each rated for difficulty and fear
+Price: From £28 a head on weekdays, less for big groups
+How long: 60 minutes
+Group size: Mostly two to six, private
+Ages: 9+, under-12s with an adult in the room
+Where: Uxbridge Road W12, King Street W6, Commercial Road E1, Holloway Road N7
+Booking: ahead | The exact price shows before you pay
+Button: Visit the booking page | https://www.escape-london.co.uk/book-now
+```
 
-Four venues with a spread of difficulty and fear levels, each room listed with a rating out of five.
+Shepherd's Bush is at 117 Uxbridge Road, W12 8NL, Hammersmith at 134 King Street, W6 0QU, the east London venue at 412 Commercial Road, E1 0LB, and Islington at 89 Holloway Road, N7 8LT. The ratings are out of five.
 
 **Which room.** In **Whitechapel**, **Pirates' Fortune** (4/5, low fear, ages 9 and over) is the one the operator tags for beginners and families, **Witchcraft and Wizardry** is the venue's hardest room at 5/5, and **Project A** is high-fear and 14+. **Islington** is mostly low-fear and calls itself a good choice for families, date nights and first-timers, and its Great Christmas Lock-Up, a 45-minute room for ages 7 and over, runs from 13 November to 31 January. **Hammersmith** has **Things Are Strange** (5/5, high fear, 14+, up to eight players) and both of its rooms are wheelchair accessible. **Shepherd's Bush** is in a basement with stairs and has The Da Vinci Room at 5/5.
 
-**The deciding fact is that the price drops as the group grows.** Prices start from £28 a head on weekdays and the exact figure shows before you pay. Rooms are private, mostly for two to six players, and take 60 minutes. Ages 9 to 11 need an adult in the room, 12 to 15 need an adult on the premises, and 16 and over can play alone. No phones inside the rooms. [Escape London's booking page](https://www.escape-london.co.uk/book-now).
+**The deciding fact is that the price drops as the group grows.** Ages 12 to 15 need an adult on the premises, and 16 and over can play alone. No phones inside the rooms.
 
 ### No Escape, Aldgate to Victoria
 
 *£40 a head · Aldgate, Tottenham Court Road, Victoria and Holloway Road · 9 rooms*
 
-*69 Commercial Street E1 6BD · 51 Oxford Street W1D 2EF · 13 Cambridge Street SW1V 4PR · 10 Hornsey Street N7 8EL*
+```venue-card
+What it is: Nine rooms, mostly horror, rated for scares
+Price: £40 a head
+How long: 60 minutes; up to 90 at the venue
+Group size: Two to six
+Ages: 10+, with one player of 16 or over
+Start with: The Demon Barber, on Oxford Street
+Where: Aldgate, Oxford Street, Victoria and Holloway
+Booking: ahead | No refund if you walk out scared
+Button: See rooms and ratings | https://www.noescapelondon.co.uk/book-now
+```
 
-Horror-themed rooms across four sites, each rated for difficulty and for scares out of five. It describes itself as the largest brand of horror escape rooms in Greater London.
+The four sites are at 69 Commercial Street, E1 6BD, 51 Oxford Street, W1D 2EF, 13 Cambridge Street, SW1V 4PR, and 10 Hornsey Street, N7 8EL. Rooms are rated out of five for difficulty as well as for scares. It describes itself as the largest brand of horror escape rooms in Greater London.
 
 **Which room.** At **Aldgate**: The Orphanage (scare 5/5), The Butcher, The Witch's Curse and The Haunted Toy Store. At **Oxford Street**: **The Demon Barber**, rated 2/5 for both fear and difficulty and the room the operator recommends for first-timers, for two to four players, and The Dentist at 5/5 difficulty. At **Victoria**: **The Gates of Hell**, which it calls its hardest and scariest room, next to a cocktail bar called Purgatory. At **Holloway**: **The Darkest Hour** is not a horror room (scare 1/5), a bomb-disposal game in a bunker beneath Churchill's command centre, while The Killer rates 3/5 for fear.
-
-**The deciding fact is the age rule.** Players must be 10 or over and every team needs a player of 16 or over. **£40 a head including VAT**, 60 minutes in the room and up to 90 minutes at the venue, two to six players. A team that walks out because it is too scary gets no refund. [No Escape's booking page](https://www.noescapelondon.co.uk/book-now) lists every room with its ratings.
 
 ### Escape Hunt, Oxford Street
 
 *£31 to £42 a head for rooms, £20 for City Hunts · Tottenham Court Road · 6 rooms and 3 outdoor games*
 
-*70–88 Oxford Street, W1D 1BP*
+```venue-card
+What it is: Six themed rooms, and three outdoor games
+Price: £31 to £42 a head; City Hunts £20
+Group size: Two to six a room, 24 online
+Ages: 8+, under-16s with a paying adult
+Opening times: 9:45am to 10pm daily
+Where: 70–88 Oxford Street, W1D 1BP · Tottenham Court Road
+Booking: ahead
+Button: See the games | https://escapehunt.com/uk/london-oxford-street/games/
+```
 
 Six rooms in the basement and ground floor of the building that houses Boom Battle Bar, themed on **Doctor Who: A Dalek Awakens**, **Alice in Puzzleland**, **Blackbeard's Treasure**, **Aladdin and the Magic Vault**, **Escape the Wild West** and **Journey to Atlantis**.
 
-**The price is set by the head count.** Two players pay £42 each, three £39, four £36, five £33 and six £31. Rooms take a maximum of six, so a bigger group books several rooms, up to 24 players online. Ages 8 and over, and under-16s need a paying adult in the room. Open 9:45am to 10pm daily, with separate festive hours. The door staff are Boom Battle Bar's and can ask for proof of an Escape Hunt booking. The outdoor City Hunt games are covered [below](#outdoors-and-in-virtual-reality). [Escape Hunt Oxford Street's site](https://escapehunt.com/uk/london-oxford-street/games/) has the games and booking.
+**The price is set by the head count.** Two players pay £42 each, three £39, four £36, five £33 and six £31. A bigger group books several rooms. There are separate festive hours. The door staff are Boom Battle Bar's and can ask for proof of an Escape Hunt booking. The outdoor City Hunt games are covered [below](#outdoors-and-in-virtual-reality).
 
 ### Escape from the Golden Hinde, Southwark
 
 *£48 a head · London Bridge · last Thursday of the month*
 
-*St Mary Overie Dock, Cathedral Street, SE1 9DE*
+```venue-card
+What it is: A ghost game on a replica Tudor ship
+Price: £48 a head, discounted many days
+When: The last Thursday of every month
+How long: 60 minutes
+Group size: 3 to 18, in crews of six
+Ages: 10+; under-10s free from four
+Where: Cathedral Street, SE1 9DE · London Bridge
+Booking: ticket
+Button: Book the game | https://escapeintime.co.uk/goldenhinde/bookings/
+```
 
 A game on a reconstruction of the ship Sir Francis Drake sailed round the world in the 1570s. You are locked on board with ghosts from that voyage and from the replica's own round-the-world journey in the 1970s, and you get a little history as you go.
 
-**The deciding fact is the date.** It runs on **the last Thursday of every month**, so you book for one night. Groups of 3 to 18 play, split into crews of six that start about 15 minutes apart, and you have 60 minutes to escape. The operator discounts many days from the £48 full price. Ages 10 and over are the design target, and under-10s play free (maximum two per crew, minimum age four) as long as three paying players, one of them over 16, are on the crew. **Every player has to understand and read English.** The ship has steep stairs, low ceilings and low light, so it is not accessible for wheelchair users. [Book the Golden Hinde game](https://escapeintime.co.uk/goldenhinde/bookings/).
+The ship is in St Mary Overie Dock. Crews start about 15 minutes apart. Under-10s are limited to two per crew, and play as long as three paying players, one of them over 16, are on the crew. **Every player has to understand and read English.** The ship has steep stairs, low ceilings and low light, so it is not accessible for wheelchair users.
 
 ---
 
@@ -173,25 +247,43 @@ A game on a reconstruction of the ship Sir Francis Drake sailed round the world 
 
 *£33 to £40 a head · Whitechapel and Southwark · VR*
 
+```venue-card
+What it is: VR rooms you walk around in a headset
+Price: £39.50 a head for two, down to £33.17 for six
+How long: 40 to 50 minutes, plus a 10-minute briefing
+Group size: Two to six; three for a private room
+Ages: 11+
+Where: 75 Greenfield Road, E1 1EJ, and Arch 85, Scoresby Street, SE1 0XN
+Booking: ahead
+Button: Visit the booking page | https://omescapelondon.co.uk/book/
+```
+
 ![A railway-arch lobby with a white bar, stools and a taped play floor marked with symbols.](../../assets/articles/escape-rooms-london/omescape-vr-aldgate-and-southbank.jpg)
 
 *The lobby and play floor at Omescape VR, Scoresby Street. Photo: [Omescape VR Southbank](https://maps.google.com/maps/contrib/104172979501431755005) on Google Maps.*
 
-*1st Floor, 75 Greenfield Road, E1 1EJ, and Arch 85, Scoresby Street, SE1 0XN*
+Your team shares one virtual world. The rooms include **Eclipse**, a sci-fi space adventure, and **Jumpers**, an Indiana Jones-style adventure that costs £5 a head extra.
 
-Free-roaming VR escape rooms, where you walk around a shared virtual world with a headset rather than sit still. The rooms include **Eclipse**, a sci-fi space adventure, and **Jumpers**, an Indiana Jones-style adventure that costs £5 a head extra.
-
-**The deciding fact is the group size.** A VR escape room costs £39.50 a head for two players, £36.33 for three, £34.75 for four, £33.80 for five and £33.17 for six, and **a team of two may be joined by another pair**. Book three or more to be sure of a private room. Minimum age is 11. A session lasts 40 to 50 minutes plus a 10-minute briefing, and glasses fit inside the headsets, although contact lenses are recommended. [Omescape's booking page](https://omescapelondon.co.uk/book/) lists the prices.
+**The deciding fact is the group size.** Three players pay £36.33 a head, four £34.75 and five £33.80, and **a team of two may be joined by another pair**. Glasses fit inside the headsets, although contact lenses are recommended. The Greenfield Road rooms are on the first floor.
 
 ### clueQuest outdoor missions, Seven Dials and the City
 
 *£39 a team · Covent Garden, or Cannon Street · outdoors*
 
-*Starts at the Seven Dials Monument, or Cannon Street Station*
+```venue-card
+What it is: Phone-led walking games
+Price: £39 a team of up to four, £57 for six
+How far: About 2 km in Seven Dials, 3 km in the City
+Group size: One to six
+When: Any time you choose
+Where: Seven Dials Monument, or Cannon Street Station
+Booking: easy | Bought as play anytime
+Button: Book Mission Seven Dials | https://cluequest.co.uk/glitch-hunters/london/seven-dials
+```
 
-Two phone-led walking games from the King's Cross escape room company. **Mission Seven Dials** has you help Merlin find the lost seventh dial in Covent Garden, covering about 2 km and 3,500 steps and starting and finishing at the Seven Dials Monument, with Covent Garden, Leicester Square and Tottenham Court Road stations nearby. **Mission SUNSCREEN** runs about 3 km from Cannon Street Station to Grant's Quay Wharf.
+The two games are from the King's Cross escape room company. **Mission Seven Dials** has you help Merlin find the lost seventh dial in Covent Garden, over 3,500 steps that finish back at the Seven Dials Monument, with Covent Garden, Leicester Square and Tottenham Court Road stations nearby. **Mission SUNSCREEN** runs from Cannon Street Station to Grant's Quay Wharf.
 
-**The deciding fact is that the price is per team, and you choose when to play.** It is £39 for a team of up to four, £48 for five and £57 for six, bought as "play anytime" and not a booked slot. Teams of one are allowed, so it is a way to play alone, and you can pause the game and come back. Nothing in the Seven Dials game is unsuitable for children. [Book Mission Seven Dials](https://cluequest.co.uk/glitch-hunters/london/seven-dials).
+**The deciding fact is that the price is per team.** A team of five pays £48. It is a way to play alone, and you can pause the game and come back. Nothing in the Seven Dials game is unsuitable for children.
 
 **Escape Hunt's City Hunts** from Oxford Street are the alternative. They cost **£20 a player** for teams of two to six, and an iPad and a case of props set you off on a 90-minute to two-hour walk of about 2 km, with **Return to Wonderland**, **Time Cops** and **Vampire Hunters** to choose from. Under-8s play free with two paying players and under-16s need an adult on the team. The games run in rain, and ponchos are provided.
 
