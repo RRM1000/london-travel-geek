@@ -87,11 +87,20 @@ London's great museums are free at the door, and most visitors see three of them
 
 *Free · 6.4m visits in 2025*
 
+```venue-card
+Don't miss: The Rosetta Stone and Sutton Hoo helmet
+Price: Free
+Opening times: 10am to 5pm, Fridays to 8.30pm
+Where: Bloomsbury
+Quietest way in: Montague Place, at the back
+Button: Read our guide | /articles/british-museum-guide/
+```
+
 ![Two large stone Assyrian lamassu statues, winged bulls with human heads, flanking the entrance to a museum gallery](../../assets/articles/best-museums-london/the-british-museum-assyrian-gallery.jpg)
 
 *The Assyrian galleries.*
 
-The Rosetta Stone, the Parthenon sculptures and the Sutton Hoo helmet, under Foster's glass-roofed Great Court — a covered square that was a closed courtyard for 150 years until it opened in 2000.
+The Rosetta Stone, the Parthenon sculptures and the Sutton Hoo helmet, under Foster's glass-roofed Great Court — a covered square that was a closed courtyard for 150 years until it opened in 2000. The museum had 6.4 million visits in 2025.
 
 Eight million objects, of which perhaps one percent is on display, and it is **impossible to cover in one visit**. Pick two galleries and accept it: Egypt and Assyria on the ground floor if it is your first time, the Enlightenment Gallery if it is not.
 
@@ -103,15 +112,32 @@ Our [British Museum guide](/articles/british-museum-guide/) has the rooms for ea
 
 *Free · the UK's most visited attraction*
 
+```venue-card
+Don't miss: Hintze Hall, the blue whale, the dinosaurs
+Price: Free; exhibitions ticketed
+Opening times: 10am to 5.50pm
+Where: South Kensington
+Booking: free | Book the free ticket to skip the queue
+Button: Read our guide | /articles/natural-history-museum-guide/
+```
+
 **7,116,929 visits in 2025**, the most of any UK attraction in the [ALVA figures](https://www.alva.org.uk/details.cfm?p=423) — and the Waterhouse building is as much a sight as the collection, a Romanesque cathedral of terracotta with carved animals worked into every column and arch.
 
 Hintze Hall and the blue whale are what people come for, along with the dinosaur gallery and the earthquake simulator in the Volcanoes and Earthquakes gallery. The **Darwin Centre** has the Cocoon and the Spirit Collection tour.
 
-**Weekends and school holidays can get busy, and ticket holders skip the queue.** Book the free entry ticket. The East Entrance on Exhibition Road is the way in from the Science Museum. The [full Natural History Museum guide](/articles/natural-history-museum-guide/) has entrances, a route, cafés and exhibition prices.
+**Weekends and school holidays can get busy.** The East Entrance on Exhibition Road is the way in from the Science Museum. The [full Natural History Museum guide](/articles/natural-history-museum-guide/) has entrances, a route, cafés and exhibition prices.
 
 ### Science Museum, South Kensington
 
-*Free*
+```venue-card
+Don't miss: Stephenson's Rocket and Apollo 10
+Price: Free; Wonderlab ticketed
+Opening times: 10am to 6pm
+Good for: Older children
+Where: South Kensington
+Booking: free | With a timed ticket
+Button: Read our guide | /articles/science-museum-guide/
+```
 
 ![A black Victorian steam locomotive in the foreground with vintage cars and a biplane suspended overhead in the Science Museum's main hall](../../assets/articles/best-museums-london/science-museum-ground-floor-gallery.jpg)
 
@@ -119,7 +145,7 @@ Hintze Hall and the blue whale are what people come for, along with the dinosaur
 
 Next door to the Natural History Museum, and **the better of the two with older children** — less queuing and more to press. Our [Science Museum guide](/articles/science-museum-guide/) has the free timed ticket, Wonderlab prices and the galleries worth the walk.
 
-The Energy Hall of beam engines, Stephenson's Rocket, the Apollo 10 command module and the Information Age gallery are the spine of it. **Wonderlab is ticketed** while the rest of the museum is free, which catches families out at the door.
+The Energy Hall of beam engines, Stephenson's Rocket, the Apollo 10 command module and the Information Age gallery are the spine of it. The **Wonderlab** charge catches families out at the door.
 
 **It is quieter than its neighbour all day.** If you are doing both in one visit, do the Natural History Museum first thing and cross over here at lunchtime. The [V&A](/articles/v-and-a-guide/), across the road, is free too and open until 22.00 on Fridays; our guide has the exhibition prices and the galleries to start with.
 
@@ -127,11 +153,20 @@ The Energy Hall of beam engines, Stephenson's Rocket, the Apollo 10 command modu
 
 *Free · Cromwell Road · daily 10am–5.45pm, Fridays until 10pm*
 
+```venue-card
+Don't miss: The Cast Courts, fashion and jewellery
+Price: Free; exhibitions around £25
+Opening times: 10am to 5.45pm, Fridays to 10pm
+Where: Cromwell Road, South Kensington
+Quietest time: Friday evening
+Button: Read our guide | /articles/v-and-a-guide/
+```
+
 The Victoria and Albert Museum: **145 galleries covering 5,000 years of art and design**, from fashion and jewellery to furniture, ceramics and sculpture. The **Cast Courts** are halls of full-size Victorian plaster copies of monuments, open since 1873, with the cast of Trajan's Column standing in two halves.
 
 The **John Madejski Garden** in the centre is a courtyard to sit in, and the three Victorian refreshment rooms are billed by the V&A as the world's first museum café.
 
-**The permanent galleries are free; headline exhibitions are ticketed**, at around £25, and the popular ones sell out. **Fridays until 10pm** are the quiet time, though some galleries close at 5.45pm. The [South Kensington guide](/articles/south-kensington-area-guide/) has the subway from the station and where to eat between the three museums.
+**Popular exhibitions sell out**, and some galleries close at 5.45pm even on Fridays. The [South Kensington guide](/articles/south-kensington-area-guide/) has the subway from the station and where to eat between the three museums.
 
 Anything with a start time rather than an opening time — Royal Institution Discourses, Gresham College lectures, Wellcome Lates, the Natural History Museum's evening panels, and the Victorian pumping engines that run on published dates — is in [science events in London](/articles/science-events-london/).
 
@@ -139,13 +174,21 @@ Anything with a start time rather than an opening time — Royal Institution Dis
 
 *Free · 4.5m visits*
 
+```venue-card
+Don't miss: The Turbine Hall and the free view
+Price: Free; exhibitions ticketed
+Opening times: 10am to 6pm, Fridays and Saturdays to 9pm
+Where: Bankside
+Button: Read our guide | /articles/tate-modern-guide/
+```
+
 ![A giant spider sculpture standing in Tate Modern's cavernous Turbine Hall, dwarfing visitors below](../../assets/articles/best-museums-london/tate-modern-turbine-hall.jpg)
 
 *The Turbine Hall.*
 
 The national collection of international modern art inside Giles Gilbert Scott's power station, with the **Turbine Hall** running its full length — a room 155 metres long and 35 metres high, and free to walk into whether or not an installation is in it.
 
-The permanent collection is free and arranged thematically rather than chronologically. **Special exhibitions are ticketed.**
+The permanent collection is arranged thematically rather than chronologically. The gallery had 4.5 million visits in 2025.
 
 **The Blavatnik Building has a free upper-level view** across the river to [St Paul's](/articles/st-pauls-cathedral-guide/). Our [Tate Modern guide](/articles/tate-modern-guide/) has the current exhibitions, opening hours and a route by level.
 
@@ -153,13 +196,21 @@ The permanent collection is free and arranged thematically rather than chronolog
 
 ### Imperial War Museum, Lambeth
 
-*Free*
+```venue-card
+Don't miss: The Spitfire and the Holocaust Galleries
+Price: Free
+Opening times: 10am to 6pm
+How long: Three hours
+Where: Lambeth, ten minutes from Lambeth North
+Booking: none
+Button: Read our guide | /articles/imperial-war-museum-london-guide/
+```
 
 Housed in what was **Bethlem Royal Hospital — the original Bedlam** — with two enormous naval guns on the lawn outside and a Spitfire and a V-2 rocket hanging in the atrium.
 
 The First and Second World War galleries are the core and run chronologically from the ground up, so start at the bottom. The **Holocaust Galleries** are a separate permanent exhibition.
 
-**Allow three hours and eat before you come.** It sits in a park ten minutes from Lambeth North, away from anywhere with much choice. Our [Imperial War Museum guide](/articles/imperial-war-museum-london-guide/) covers the galleries floor by floor, the free Childhood in War exhibition and the step-free entrance.
+**Eat before you come.** It sits in a park, away from anywhere with much choice. Our [Imperial War Museum guide](/articles/imperial-war-museum-london-guide/) covers the galleries floor by floor, the free Childhood in War exhibition and the step-free entrance.
 
 ![The domed portico of the Imperial War Museum with two large naval guns mounted on the lawn in front](../../assets/articles/best-museums-london/imperial-war-museum.jpg)
 
@@ -171,7 +222,14 @@ IWM's Second World War cruiser, [HMS Belfast](/articles/hms-belfast-guide/), is 
 
 ### National Gallery and National Portrait Gallery, Trafalgar Square
 
-*Free*
+```venue-card
+Don't miss: Sunflowers, and the Tudor portraits
+Price: Both free
+National Gallery: 10am to 6pm, Fridays to 9pm
+Portrait Gallery: 10.30am to 6pm, Fridays and Saturdays to 9pm
+Where: Trafalgar Square
+Button: Read our National Gallery guide | /articles/national-gallery-guide/
+```
 
 Over 1,000 paintings from the 13th century to the early 20th at the National — Van Gogh's Sunflowers, Turner's Fighting Temeraire, Van Eyck's Arnolfini Portrait — hung chronologically, so walking the rooms in order walks you through six centuries of European painting.
 
@@ -185,8 +243,7 @@ The **Portrait Gallery round the corner** reopened in 2023 after a three-year re
 
 *Inside the National Portrait Gallery.*
 
-**Both are free and open late**: the National Gallery until 9pm on Fridays, the National Portrait Gallery until 9pm on Fridays and Saturdays. Our [National Gallery guide](/articles/national-gallery-guide/) has the exhibitions, prices and the rooms for the famous paintings, and our [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/) does the same for the Portrait Gallery.
-
+Our [National Gallery guide](/articles/national-gallery-guide/) has the exhibitions, prices and the rooms for the famous paintings, and our [National Portrait Gallery guide](/articles/national-portrait-gallery-guide/) does the same for the Portrait Gallery.
 
 ![The blue whale skeleton suspended in the vaulted Hintze Hall of the Natural History Museum](../../assets/articles/best-museums-london/natural-history-museum-hintze-hall.jpg)
 
@@ -202,6 +259,16 @@ The **Portrait Gallery round the corner** reopened in 2023 after a three-year re
 
 *Free · Lincoln's Inn Fields · open Wednesday to Sunday, 10am–5pm*
 
+```venue-card
+Don't miss: The Picture Room's hinged walls
+Price: Free
+Opening times: Wednesday to Sunday, 10am to 5pm
+How long: An hour
+Where: Lincoln's Inn Fields, Holborn
+Booking: nobookings | Go on a weekday morning to avoid the queue
+Button: Read our guide | /articles/sir-john-soanes-museum-guide/
+```
+
 ![The Soane Museum's Picture Room, densely hung with paintings, with a hinged wall panel visible open on the right revealing a further painting behind](../../assets/articles/best-museums-london/sir-john-soanes-museum-picture-room.jpg)
 
 *The Picture Room.*
@@ -210,11 +277,18 @@ The architect's own house, **preserved by Act of Parliament exactly as he left i
 
 The Picture Room is the trick everyone remembers: hinged walls that open outwards to reveal more paintings behind the paintings, including Hogarth's *A Rake's Progress*.
 
-Rooms are narrow and numbers are capped, and you can't book, so **there can be a queue on Lincoln's Inn Fields** — go on a weekday morning, and allow an hour. Our [Sir John Soane's Museum guide](/articles/sir-john-soanes-museum-guide/) has the panel-opening times, the free tours and the candlelit Lates.
+Rooms are narrow and numbers are capped, so **there can be a queue on Lincoln's Inn Fields**. Our [Sir John Soane's Museum guide](/articles/sir-john-soanes-museum-guide/) has the panel-opening times, the free tours and the candlelit Lates.
 
 ### Wellcome Collection, Bloomsbury
 
 *Free · Euston Road*
+
+```venue-card
+Don't miss: Medical objects and the reading room
+Price: Free
+Opening times: Tuesday to Sunday, 10am to 6pm
+Where: Euston Road, a short walk from Euston
+```
 
 ![A curved metal and glass staircase spiralling up to the Wellcome Collection's Reading Room level](../../assets/articles/best-museums-london/wellcome-collection-reading-room-stairs.jpg)
 
@@ -224,11 +298,17 @@ Built around Henry Wellcome's collection of medical objects — a pharmacist who
 
 The permanent displays sit alongside a rolling programme of exhibitions on medicine, illness and the body. The reading room upstairs is part library, part gallery, and you can sit in it.
 
-It is on Euston Road, a short walk from Euston.
-
 ### Grant Museum of Zoology, Bloomsbury
 
 *Free · UCL*
+
+```venue-card
+Don't miss: The jar of moles and quagga skeleton
+Price: Free
+Opening times: Short, tied to the university term
+How long: Half an hour
+Where: Gower Street, inside UCL
+```
 
 ![A cramped Victorian room at the Grant Museum, lined floor to ceiling with wooden cases of animal skeletons and specimens](../../assets/articles/best-museums-london/grant-museum-of-zoology-wooden-cases.jpg)
 
@@ -238,11 +318,16 @@ One cramped room of UCL's teaching collection — **68,000 specimens** in Victor
 
 It is a working zoology collection: labels are handwritten and cases are crammed.
 
-**Opening hours are short and tied to the university term.** Allow half an hour, because there is only one room.
-
 ### Petrie Museum of Egyptian Archaeology, Bloomsbury
 
 *Free · UCL*
+
+```venue-card
+Don't miss: The Tarkhan Dress, around 5,000 years old
+Price: Free
+Opening times: Limited, tied to the university term
+Where: Malet Place, inside UCL
+```
 
 ![A narrow corridor lined with glass cases of ancient Egyptian pottery, bowls and tools at the Petrie Museum](../../assets/articles/best-museums-london/petrie-museum-display-cases.jpg)
 
@@ -252,7 +337,7 @@ Where the British Museum has the monuments, the Petrie has the **ordinary things
 
 The cases are dense, the lighting is dim enough that torches are handed out for some, and the effect is closer to a stockroom than a gallery.
 
-**Like the Grant, opening is limited and term-dependent.** Both are inside UCL buildings, so follow the signs rather than expecting a grand entrance.
+Both the Petrie and the Grant are inside UCL buildings, so follow the signs rather than expecting a grand entrance.
 
 Sir John Soane's on Lincoln's Inn Fields, the Grant on Gower Street and the Petrie on Malet Place are within fifteen minutes of each other.
 
@@ -268,19 +353,34 @@ V&A East opened two sites in Stratford in the last eighteen months, and the Lond
 
 *Free · opened May 2025 · open daily 10am–6pm, until 10pm on Thursdays and Saturdays*
 
+```venue-card
+Don't miss: Order an Object and the David Bowie Centre
+Price: Free
+Opening times: 10am to 6pm, Thursdays and Saturdays to 10pm
+Where: Stratford
+Booking: free | Order an Object is by appointment
+```
+
 ![A multi-storey warehouse hall at V&A East Storehouse with open metal racking on both sides holding objects, models and furniture](../../assets/articles/best-museums-london/va-east-storehouse-open-racking.jpg)
 
 *Open racking inside V&A East Storehouse.*
 
-Not a museum in the usual sense but a **working store you can walk into** — more than half a million objects on open racking, from samurai swords to Elton John's costumes, with conservators visible at work rather than hidden behind the scenes.
+Opened in May 2025, and not a museum in the usual sense but a **working store you can walk into** — more than half a million objects on open racking, from samurai swords to Elton John's costumes, with conservators visible at work rather than hidden behind the scenes.
 
-The **Order an Object** service sets it apart: you can request almost anything in the collection and have it brought out to you, free, by appointment.
+The **Order an Object** service sets it apart: you can request almost anything in the collection and have it brought out to you, also free.
 
 The **David Bowie Centre** opened inside it in September 2025, holding his personal archive.
 
 ### V&A East Museum, Stratford
 
 *Free · opened April 2026 · open daily 10am–6pm, until 10pm on Thursdays and Saturdays*
+
+```venue-card
+Don't miss: The Music is Black: A British Story
+Price: Free
+Opening times: 10am to 6pm, Thursdays and Saturdays to 10pm
+Where: East Bank, Olympic Park
+```
 
 ![The angular pale stone facade of V&A East Museum on East Bank, with a large V&A logo mounted near the roofline](../../assets/articles/best-museums-london/va-east-museum-building.jpg)
 
@@ -294,17 +394,24 @@ The two buildings are ten minutes apart; do both in a morning.
 
 *Free · opened 28 November 2026*
 
-> 🎟️ **Book in the opening weeks.** Entry is free, and timed tickets to 31 December can be booked on the [museum's site](https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/). Walk-ups are welcome, but booking is recommended.
+```venue-card
+Don't miss: The Cheapside Hoard, and trains passing the galleries
+Price: Free
+Opening times: 10am to 6pm, Fridays and Saturdays to 11pm
+Where: Smithfield General Market
+Booking: walk-in | A free timed ticket is recommended to 31 December
+Button: Book a free ticket | https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/
+```
 
 ![The colourful iron and glass roof of the covered walkway through Smithfield's Victorian General Market](../../assets/articles/best-museums-london/london-museum-market-arcade.jpg)
 
 *The Victorian market buildings at Smithfield.*
 
-The old Museum of London, rehoused in the **Victorian General Market at Smithfield** after a decade-long restoration by Stanton Williams and Asif Khan. Free permanent galleries, DJ nights on Fridays and Saturdays, and a six-metre window looking onto a **live railway line running past the galleries**.
+The old Museum of London reopened here on 28 November 2026, rehoused in the **Victorian General Market at Smithfield** after a decade-long restoration by Stanton Williams and Asif Khan. Free permanent galleries, DJ nights on Fridays and Saturdays, and a six-metre window looking onto a **live railway line running past the galleries**.
 
 The **Goldsmiths' Gallery** is free and shows the Cheapside Hoard, a cache of jewellery and gemstones buried for about 250 years ([museum's galleries page](https://www.londonmuseum.org.uk/smithfield/free-galleries/)).
 
-The opening programme, *London Tastes*, runs to August 2027 and is about the city's food. It is open 10am to 6pm Sunday to Thursday and 10am to 11pm on Fridays and Saturdays.
+The opening programme, *London Tastes*, runs to August 2027 and is about the city's food.
 
 Free audio tours on the Bloomberg Connects app pick ten objects each from the new galleries, chosen and voiced by Damon Albarn, David Olusoga, Ian McKellen, Katherine Parkinson, Sadiq Khan and Sara Pascoe. Bring headphones. [The museum's audio tours page](https://www.londonmuseum.org.uk/smithfield/visit/bloomberg-connects/)
 
@@ -314,7 +421,14 @@ Free audio tours on the Bloomberg Connects app pick ten objects each from the ne
 
 ### Young V&A, Bethnal Green
 
-*Free*
+```venue-card
+Don't miss: The Play, Imagine and Design galleries
+Price: Free
+Opening times: 10am to 5.45pm
+Ages: Under 14
+Quietest time: Weekdays in term time
+Where: Bethnal Green
+```
 
 ![A wall-mounted display of dozens of miniature dolls' houses in different architectural styles, lit from within, at Young V&A](../../assets/articles/best-museums-london/young-va-dolls-houses.jpg)
 
@@ -322,11 +436,17 @@ Free audio tours on the Bloomberg Connects app pick ten objects each from the ne
 
 The V&A's museum **built entirely around children**, reopened in 2023 after a redesign that put play first. Three galleries — Play, Imagine and Design — a stage, and things to climb rather than only look at.
 
-**Free, and aimed at under-14s.** Weekends and holidays are very busy; a weekday in term time is quieter.
+Weekends and holidays are very busy.
 
 ### The Postal Museum and Mail Rail, Bloomsbury
 
-*Ticketed*
+```venue-card
+Don't miss: The train through the Post Office tunnels
+Opening times: Tuesday to Sunday, 10am to 5pm
+Last Mail Rail: 4pm
+Where: Mount Pleasant
+Booking: ticket
+```
 
 ![A red miniature train with glass-domed carriages carrying passengers through a brick-lined tunnel at the Postal Museum's Mail Rail](../../assets/articles/best-museums-london/postal-museum-mail-rail.jpg)
 
@@ -338,7 +458,14 @@ A **miniature train ride through the actual tunnels** of the Post Office's own u
 
 ### London Transport Museum, Covent Garden
 
-*Ticketed*
+```venue-card
+Don't miss: Tube carriages and buses to climb into
+Price: Ticketed; one ticket lasts a year
+Opening times: 10am to 6pm, last entry 5.15pm
+Where: Covent Garden piazza
+Booking: ticket | The shop is open without one
+Button: Read our guide | /articles/london-transport-museum-guide/
+```
 
 ![The interior of a preserved vintage Tube carriage on display, with wooden-effect panelling and period seating](../../assets/articles/best-museums-london/london-transport-museum-tube-carriage.jpg)
 
@@ -346,11 +473,17 @@ A **miniature train ride through the actual tunnels** of the Post Office's own u
 
 Real Tube carriages and horse buses you can climb into, a 1938 stock car, and the poster archive — a century of commissioned design, alongside the Johnston typeface that has been on every roundel since 1916. It sits in the old flower market on the Covent Garden piazza.
 
-**It is ticketed, unlike most on this page, but the ticket lasts a year**, and the shop is open to anyone without a ticket. Our [London Transport Museum guide](/articles/london-transport-museum-guide/) explains the annual pass and the galleries in order. The [gifts and souvenirs guide](/articles/london-gifts-souvenirs/) lists it with the other museum shops that need no admission ticket.
+Our [London Transport Museum guide](/articles/london-transport-museum-guide/) explains the annual pass and the galleries in order. The [gifts and souvenirs guide](/articles/london-gifts-souvenirs/) lists it with the other museum shops that need no admission ticket.
 
 ### Horniman Museum and Gardens, Forest Hill
 
-*Free; aquarium ticketed*
+```venue-card
+Don't miss: The musical instruments and city view
+Price: Free; aquarium and butterfly house ticketed
+How long: Half a day
+Where: Forest Hill, Zone 3
+Button: See the Nature Gallery | https://www.horniman.ac.uk/event/nature-gallery/
+```
 
 ![The Horniman's stuffed walrus, overstuffed and smooth-skinned, seen from the front in its display gallery](../../assets/articles/best-museums-london/horniman-museum-walrus.jpg)
 
@@ -362,7 +495,7 @@ A Victorian tea trader's collection, most famous for **a walrus stuffed by taxid
 
 Beyond the walrus there is a serious anthropology collection, a musical instrument gallery, and sixteen acres of gardens with a bandstand and a view north across the whole city.
 
-**Free, with the aquarium and butterfly house ticketed.** It is out at Forest Hill in Zone 3 — an overground ride from London Bridge rather than a Tube trip — so treat it as a half-day, not a stop.
+Getting there is an overground ride from London Bridge rather than a Tube trip.
 
 ---
 
