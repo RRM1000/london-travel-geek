@@ -254,7 +254,7 @@ What to order: Brown butter and honey tart
 In the pub: A beef and barley bun with your pint
 Price: Sundays £42 for two courses, £48 for three
 Opening times: Closed Monday; from 4pm Tuesday and Wednesday
-Nearest station: Hackney Road
+Where: Hackney Road
 Button: Visit the pub's site | https://www.marksmanpublichouse.com/
 ```
 
