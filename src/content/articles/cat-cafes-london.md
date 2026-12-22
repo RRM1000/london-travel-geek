@@ -57,71 +57,127 @@ faq:
 
 *£18 for 90 minutes · 29-30 King William Walk, SE10 9HU · Cutty Sark DLR*
 
+```venue-card
+What to know: All rescue cats, on two floors
+Price: £18 for 90 minutes, £12 for an hour
+Ages: 12 and over
+Opening times: Wed 11am, Thu and Fri noon, weekends 10am
+Closed: Monday and Tuesday
+Where: 29-30 King William Walk, SE10 9HU · Cutty Sark DLR
+Booking: ahead | Walk-ins only if there's space
+Button: Book a slot | https://www.ladydinahs.com/pages/bookings
+```
+
 ![A cream-painted Georgian house front with Cat Emporium lettering and fairy lights.](../../assets/articles/cat-cafes-london/lady-dinah-s-cat-emporium-greenwich.jpg)
 
 *Lady Dinah's Cat Emporium, King William Walk, Greenwich. Photo: [Jeanette Ariano](https://maps.google.com/maps/contrib/100460676611596724443) on Google Maps.*
 
-**A rescue cat cafe that has been running since 2014, on two floors with cats loose throughout.** You are checked in, briefed on the house rules and shown to a table allocated by the booking system. A cat carer is on shift to introduce the cats by name and show you which toys each one likes. Kittens turn up from time to time and share the room with the adults.
+**The cafe has been running since 2014, with cats loose throughout.** You are checked in, briefed on the house rules and shown to a table allocated by the booking system. A cat carer is on shift to introduce the cats by name and show you which toys each one likes. Kittens turn up from time to time and share the room with the adults.
 
-**Tickets are £18 for 90 minutes or £12 for an hour, and drinks and cakes are extra.** On Wednesdays, a 30-minute Whisker Wednesday session is £5 with the kitchen closed and takeaway cups only. The cat-themed afternoon tea over 90 minutes is £45 a head. Open Wednesday 11am to 6pm, Thursday and Friday 12 to 7pm, and Saturday and Sunday 10am to 5pm; **closed Monday and Tuesday**.
+**Drinks and cakes are extra.** On Wednesdays, a 30-minute Whisker Wednesday session is £5 with the kitchen closed and takeaway cups only. The cat-themed afternoon tea over 90 minutes is £45 a head. It closes at 6pm on Wednesday, 7pm on Thursday and Friday, and 5pm at weekends.
 
-**Nobody under 12 is admitted, babies and toddlers included.** Guests aged 12 to 17 need an adult, one adult for every three under-18s. Walk-ins pay the same as booked guests, but spaces are capped, so [book at Lady Dinah's](https://www.ladydinahs.com/pages/bookings). Cancel at least 24 hours ahead or the ticket is lost. For more than four people, email the cafe rather than making several bookings.
+**The age limit covers babies and toddlers too.** Guests aged 12 to 17 need an adult, one adult for every three under-18s. Walk-ins pay the same as booked guests, but spaces are capped. Cancel at least 24 hours ahead or the ticket is lost. For more than four people, email the cafe rather than making several bookings.
 
-**The cats are all rescues, kept as long-term fosters until they are ready to be rehomed.** None were up for adoption in November 2026; the adoption page has a sign-up list for the next round. Combine it with the [Greenwich guide](/articles/greenwich-area-guide/), which covers the market and the Cutty Sark across the road.
+**The cats are kept as long-term fosters until they are ready to be rehomed.** None were up for adoption in November 2026; the adoption page has a sign-up list for the next round. Combine it with the [Greenwich guide](/articles/greenwich-area-guide/), which covers the market and the Cutty Sark across the road.
 
 ### Java Whiskers, Marylebone
 
 *From £12 · 105 Great Portland Street, W1W 6QF · Oxford Circus, 8 minutes*
 
+```venue-card
+What to know: A Cat Lounge, and kittens downstairs
+Price: From £12, children the same
+Ages: From 6; Kitten Lounge from 10
+Opening times: From 10am, to 8pm, Fri and Sat 9pm
+Step-free: The Cat Lounge only
+Where: 105 Great Portland Street, W1W 6QF · Oxford Circus, 8 minutes
+Booking: ahead | Groups of up to six
+Button: Book a slot | https://javawhiskers.co.uk/book-visit
+```
+
 ![A wood-panelled cafe with sofas, a low table and plants lit by low sun.](../../assets/articles/cat-cafes-london/java-whiskers-marylebone.jpg)
 
 *The cafe space at Java Whiskers, Great Portland Street. Photo: [Java Whiskers Cat Café Marylebone](https://maps.google.com/maps/contrib/104637966972169045792) on Google Maps.*
 
-**A two-floor townhouse café with a Cat Lounge on the ground floor and a Kitten Lounge downstairs.** It opened in October 2020 as the first of the two Java Whiskers sites. The Cat Lounge is step-free; the Kitten Lounge is not.
+**The café is in a two-floor townhouse, with the Cat Lounge on the ground floor.** It opened in October 2020 as the first of the two Java Whiskers sites.
 
-**Cat Lounge entry starts at £12 a person, and children pay the same as adults.** Open Sunday to Thursday 10am to 8pm and Friday and Saturday 10am to 9pm. The Cat Lounge takes children from 6 and the Kitten Lounge from 10; children aged 6 to 15 need an adult, one adult for every two children. Groups are capped at six. Students and over-60s get 10% off on weekdays.
+**Children aged 6 to 15 need an adult, one adult for every two children.** The lowest price is for the Cat Lounge. Students and over-60s get 10% off on weekdays.
 
-**You take your shoes off in the lounges; shoe covers can be borrowed.** Only the cafe's toys are allowed. Drinks can go into the lounge but food stays in the cafe. The site is cashless and asks you to arrive 15 minutes early to check in. Cats come from two partner rescues, the Scratching Post and Furry Ears Rescue; to adopt one, you apply through the partner rescue. [Book at Java Whiskers](https://javawhiskers.co.uk/book-visit), and see the [Marylebone guide](/articles/marylebone-area-guide/) for the rest of the area.
+**You take your shoes off in the lounges; shoe covers can be borrowed.** Only the cafe's toys are allowed. Drinks can go into the lounge but food stays in the cafe. The site is cashless and asks you to arrive 15 minutes early to check in. Cats come from two partner rescues, the Scratching Post and Furry Ears Rescue; to adopt one, you apply through the partner rescue. See the [Marylebone guide](/articles/marylebone-area-guide/) for the rest of the area.
 
 ### Java Whiskers, White City
 
 *From £12 · Westfield London, Ariel Way, W12 7HB · Wood Lane*
 
+```venue-card
+What to know: The larger site, with cats and kittens
+Price: From £12, children the same
+Ages: From 6; Kitten Lounge from 10
+Opening times: Weekdays 11am, weekends 10am
+Open until: 6pm, 7pm Saturday
+Where: Westfield London, Ariel Way, W12 7HB · Wood Lane
+Booking: ahead | Groups of up to six
+Button: Book a slot | https://javawhiskers.co.uk/book-visit
+```
+
 ![Three cats asleep on two armchairs by a round table on a wooden floor.](../../assets/articles/cat-cafes-london/java-whiskers-white-city.jpg)
 
 *Cats on the armchairs at Java Whiskers, White City. Photo: [Annemarie](https://maps.google.com/maps/contrib/107372191780719822153) on Google Maps.*
 
-**The larger of the two Java Whiskers sites, by Westfield Square, with both a Cat Lounge and a Kitten Lounge.** The rules, ages, prices and rescue partners are the same as at Marylebone. Open Monday to Friday 11am to 6pm, Saturday 10am to 7pm and Sunday 10am to 6pm.
+**This site is by Westfield Square.** The rules and rescue partners are the same as at Marylebone.
 
-**White City lists student, over-60, Blue Light and carer discounts,** with proof shown on arrival. The Cat Lounge and Kitten Lounge are both here; check which you have booked, as the age limit differs. [Book at Java Whiskers](https://javawhiskers.co.uk/book-visit).
+**White City lists student, over-60, Blue Light and carer discounts,** with proof shown on arrival. The Cat Lounge and Kitten Lounge are both here; check which you have booked, as the age limit differs.
 
 ### Whiskers & Cream, Holloway
 
 *£18 with a drink · 593 Holloway Road, N19 4DJ · Upper Holloway*
 
+```venue-card
+What to know: Every booking includes a drink
+Price: £18, or £35 with afternoon tea
+How long: 90 minutes
+Children: Under-11s £15, booked by email
+Opening times: From 10am, to 5pm, weekends 5:30pm
+Closed: Wednesday
+Where: 593 Holloway Road, N19 4DJ · Upper Holloway
+Booking: ahead | Up to four online, with a deposit
+Button: Book a slot | https://www.whiskersandcream.com/book-now/
+```
+
 ![Three cats curled up on grey fluffy beds on a cat tree.](../../assets/articles/cat-cafes-london/whiskers-and-cream-holloway.jpg)
 
 *The cat tree at Whiskers & Cream, Holloway Road. Photo: [Stelly Jimenez](https://maps.google.com/maps/contrib/107363126116037936273) on Google Maps.*
 
-**A café that sells afternoon tea alongside time with its resident cats, which include two Maine Coons.** Every booking is 90 minutes and includes a drink and a cat welfare charge. An 11-and-over ticket is £18 and the afternoon tea version is £35; under-11s pay £15 and £30. Weekday off-peak sessions on selected dates are £15. Beer and wine are served from noon.
+**The resident cats include two Maine Coons.** The price covers a cat welfare charge as well as the drink. The adult ticket starts at age 11, and afternoon tea for under-11s is £30. Weekday off-peak sessions on selected dates are £15. Beer and wine are served from noon.
 
-**Children under 11 cannot be booked online.** Email managers@whiskersandcream.com with the ages, and at weekends the last sitting for under-11s is 12:30 to 2pm, with 11-and-over sessions from 2pm. Parents must stay with their children and keep them off the cat trees. Online bookings take parties of up to four and need a deposit that comes off the bill. Weekend tables cannot be booked for more than six, and a table of six has to take the afternoon tea.
+**To book for a child under 11, email managers@whiskersandcream.com with the ages.** At weekends the last sitting for under-11s is 12:30 to 2pm, with 11-and-over sessions from 2pm. Parents must stay with their children and keep them off the cat trees. The online deposit comes off the bill. Weekend tables cannot be booked for more than six, and a table of six has to take the afternoon tea.
 
-**Open 10am to 5pm Monday, Tuesday, Thursday and Friday, 10am to 5:30pm Saturday and Sunday; closed Wednesday.** It is a minute from Upper Holloway station and seven from Archway. [Book at Whiskers & Cream](https://www.whiskersandcream.com/book-now/). The Londoner reported in November 2025 that its cats came directly from owners and are not for adoption.
+It is a minute from Upper Holloway station and seven from Archway. The Londoner reported in November 2025 that its cats came directly from owners and are not for adoption.
 
 ### Cat-titude, Clapham Junction
 
 *£18 for 90 minutes · 134 St John's Hill, SW11 1SL · Clapham Junction*
 
+```venue-card
+What to know: Eight cats, a cat cave and a garden
+Price: £18, over-65s £9.50 on weekdays
+How long: 90 minutes
+Opening times: 10am to 7pm daily, last walk-in 5:30pm
+Adults only: 5:30 to 7pm, £20
+Where: 134 St John's Hill, SW11 1SL · Clapham Junction
+Booking: ahead | No groups of five or more
+Button: Book a slot | https://bookwhen.com/best-cat-cafe-london
+```
+
 ![Two tabby cats asleep on a perch below a painted wall with the Cat-titude logo.](../../assets/articles/cat-cafes-london/cat-titude-clapham-junction.jpg)
 
 *The cat lounge at Cat-titude, St John's Hill. Photo: [I'm a Dad](https://maps.google.com/maps/contrib/112762345551910647950) on Google Maps.*
 
-**A café with a free upstairs, and a paid Cat Lounge downstairs with eight resident cats, a "cat cave" for them to hide in and a cat-proofed garden.** Anyone can use the café for coffee without booking the cats. The lounge sells fixed 90-minute sessions; an adult ticket is £18 and an over-65 ticket £9.50 on weekdays. Open daily 10am to 7pm, with the last walk-in at 5:30pm.
+**The café upstairs is free to enter, and the paid Cat Lounge is downstairs.** Anyone can have a coffee without booking the cats. The "cat cave" is for the cats to hide in, and the garden is cat-proofed.
 
-**Evening sessions from 5:30 to 7pm are adults only, £20.** Under-5s are let in on weekdays only, children aged 6 to 17 must be with an adult and get a juice with the £18 ticket, and **groups of five or more are not permitted.** There is also a rule on touching: cats are not picked up, sleeping cats are left alone and you let them approach you.
+**Under-5s are let in on weekdays only.** Children aged 6 to 17 must be with an adult and get a juice with the £18 ticket. There is also a rule on touching: cats are not picked up, sleeping cats are left alone and you let them approach you.
 
-**The cats are not for adoption.** The operator says they came from owners who could no longer look after them, and that all eight live there for good. Cancel 24 hours ahead for a refund. [Book on Cat-titude's booking page](https://bookwhen.com/best-cat-cafe-london).
+**The cats are not for adoption.** The operator says they came from owners who could no longer look after them, and that all eight live there for good. Cancel 24 hours ahead for a refund.
 
 ## Closed
 
