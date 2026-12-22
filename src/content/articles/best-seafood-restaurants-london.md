@@ -366,14 +366,14 @@ You eat what the trade buys, in the building it is sold from.
 
 ```venue-card
 What to order: Whole barbecued day-boat fish
-Price: £90 and over a head
+Price: Mains £32 to £49, grilled whole fish by weight
+Express menu: £35 or £40, Tue–Thu noon to 3pm and 6pm to 7pm
 Lunch: Tue–Sat 12pm to 3pm, Sun to 3:30pm
 Dinner: Tue–Sat 6pm to 9:30pm
-At the raw bar: Sashimi, oysters and caviar
 Where: Pavilion Road, near Sloane Square
 ```
 
-**A fishmonger with a seafood bistro upstairs.** The first-floor dining room, covered terrace and raw bar serve a daily-changing menu of British day-boat fish, with small plates too.
+**A fishmonger with a seafood bistro upstairs.** The first-floor dining room, covered terrace and raw bar serve a daily-changing menu of British day-boat fish, with small plates too, and the raw bar has sashimi, oysters and caviar. The express menu is two courses or three (December 2026 prices). A late cancellation or no-show costs £30 a head.
 
 ### Applebee's, Borough Market
 
