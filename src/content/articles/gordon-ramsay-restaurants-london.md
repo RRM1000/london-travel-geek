@@ -112,45 +112,86 @@ Michelin gives three stars to Chelsea and one each to High, Pétrus and 1890. Ti
 
 *££££ · 68 Royal Hospital Road, SW3 4HP · Three Michelin stars, 2026 guide · Cited by 5 sources · [book a table](https://www.gordonramsayrestaurants.com/restaurant-gordon-ramsay/book-a-table/)*
 
-The flagship opened in 1998 and has held three stars since 2001. Order the lobster, langoustine and salmon ravioli, which the Good Food Guide says has been on the menu since the first day; the 100-day aged Cumbrian Blue Grey sirloin was "perfectly medium-rare" on its visit.
+```venue-card
+What to order: Lobster, langoustine and salmon ravioli
+Price: £190 à la carte, festive lunch £175
+Opening times: Tue–Sat, lunch from noon, dinner from 6pm
+Paying: Card only
+Where: 68 Royal Hospital Road, SW3 4HP
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/restaurant-gordon-ramsay/book-a-table/
+```
+
+The flagship opened in 1998 and has held three stars since 2001. The Good Food Guide says the ravioli has been on the menu since the first day; the 100-day aged Cumbrian Blue Grey sirloin was "perfectly medium-rare" on its visit.
 
 ![A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid with white cloths for service](../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg)
 
 *The dining room on Royal Hospital Road.*
 
-The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. **The festive lunch menu, dated 1 December 2026, is £175 for three courses against £190 à la carte** on the menu dated 8 October 2026. It is open Tuesday to Saturday, lunch from noon and dinner from 6pm, takes card payments only, and Chef de Cuisine Kim Ratcharoen runs the kitchen.
+The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. The festive lunch menu, dated 1 December 2026, is three courses; the à la carte price is from the menu dated 8 October 2026. Chef de Cuisine Kim Ratcharoen runs the kitchen.
 
 ### Restaurant Gordon Ramsay High, 22 Bishopsgate
 
 *££££ · Floor 60, 22 Bishopsgate, EC2N 4BQ · One Michelin star, 2026 guide · Cited by 9 sources · [book a table](https://www.opentable.co.uk/r/restaurant-gordon-ramsay-high-reservations-london?restref=364593&lang=en-GB)*
 
+```venue-card
+What to order: Carte Blanche, around ten courses, the only menu
+Price: £250 a head, according to Time Out
+Opening times: Tue–Sat, one sitting at 7pm
+Seats: 12, at a counter facing the window
+Where: Floor 60, 22 Bishopsgate, EC2N 4BQ
+Booking: ahead | Online
+Button: Book a table | https://www.opentable.co.uk/r/restaurant-gordon-ramsay-high-reservations-london?restref=364593&lang=en-GB
+```
+
 ![A dining counter with leather chairs facing floor-to-ceiling windows over the Thames and Canary Wharf.](../../assets/articles/gordon-ramsay-restaurants-london/restaurant-gordon-ramsay-high-22-bishopsgate.jpg)
 
 *The view from the dining counter at Restaurant Gordon Ramsay High, 22 Bishopsgate. Photo: [Restaurant Gordon Ramsay High](https://maps.google.com/maps/contrib/108136728648727540282) on Google Maps.*
 
-**Named by more sources than any other Ramsay restaurant in London**, and new in the 2026 Michelin guide. There are 12 seats at a counter that faces the window, and one menu: a Carte Blanche of around ten courses, cooked by Chef James Goodyear's team. Time Out quotes £250 a head. Reviewers describe lobster ravioli with yuzu, Devon duck with morels, scallops in a chamomile velouté and an oyster ice cream.
+**Named by more sources than any other Ramsay restaurant in London**, and new in the 2026 Michelin guide. Chef James Goodyear's team does the cooking. Reviewers describe lobster ravioli with yuzu, Devon duck with morels, scallops in a chamomile velouté and an oyster ice cream.
 
-**Every sitting starts at 7pm, Tuesday to Saturday.** Time Out, which gave it three out of five, calls the whole thing "a numbers game"; ShortList thought it "seriously worth it". Our [best rooftop restaurants](/articles/best-rooftop-restaurants-london/) guide covers the other starred rooms with a view.
+Time Out, which gave it three out of five, calls the whole thing "a numbers game"; ShortList thought it "seriously worth it". Our [best rooftop restaurants](/articles/best-rooftop-restaurants-london/) guide covers the other starred rooms with a view.
 
 ### Pétrus by Gordon Ramsay, Knightsbridge
 
 *££££ · 1 Kinnerton Street, SW1X 8EA · One Michelin star, 2026 guide · Cited by 5 sources · [book a table](https://www.gordonramsayrestaurants.com/petrus/book-a-table/)*
 
+```venue-card
+What to order: Lobster raviolo, or the Aynhoe Park deer
+Price: Set lunch £65, three courses £125, menus £155 and £195
+Set lunch: Tue–Fri, pre-booked only
+Closed: Sunday and Monday
+Dress code: Smart trainers are fine
+Where: 1 Kinnerton Street, SW1X 8EA
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/petrus/book-a-table/
+```
+
 ![The curved dining room at Pétrus by Gordon Ramsay in Knightsbridge, with white-clothed round tables and illuminated columns](../../assets/articles/gordon-ramsay-restaurants-london/petrus-by-gordon-ramsay.jpg)
 
 *The dining room at Pétrus.*
 
-Wine drives the room: it is named after the Pomerol estate and built around a circular wine store, in pearlescent pink and dusky grey. From the à la carte, order the lobster raviolo, the Aynhoe Park deer or the 100-day aged Blue Grey beef; **three courses are £125, the Prestige menu £155 and the Discovery menu £195.**
+Wine drives the room: it is named after the Pomerol estate and built around a circular wine store, in pearlescent pink and dusky grey. The à la carte also has 100-day aged Blue Grey beef. The £155 menu is the Prestige and the £195 one the Discovery.
 
-The cheapest way in is the **£65 set lunch, Tuesday to Friday, pre-booked only.** It is closed Monday and Sunday, and its dress code says smart trainers are fine. Country & Town House called the atmosphere "surprisingly relaxed".
+The set lunch is the cheapest way in. Country & Town House called the atmosphere "surprisingly relaxed".
 
 ### Restaurant 1890 by Gordon Ramsay, The Savoy
 
 *££££ · The Savoy, Strand, WC2R 0EU · One Michelin star, 2026 guide · Cited by 3 sources · [book a table](https://www.gordonramsayrestaurants.com/restaurant-1890/book-a-table/)*
 
-Ten tables beside the Savoy's American Bar, named for the year Escoffier joined the hotel. The current menu opens with a Cornish brown crab with kiwi, almond and Meyer lemon, then an Orkney scallop à la cardinal and Suffolk Texel lamb à la Bretonne, with a £30 supplement for the crab course.
+```venue-card
+What to order: The tasting menu, four courses or six
+Price: Four courses £105, six £160, lunch £95
+Opening times: Dinner Tue–Sat from 6:30pm, lunch Sat 12:30pm to 1:30pm
+Seats: Ten tables
+Where: The Savoy, Strand, WC2R 0EU
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/restaurant-1890/book-a-table/
+```
 
-**Four courses are £105 and six are £160;** lunch is £95 and runs on Saturday only, 12:30pm to 1:30pm. Dinner is Tuesday to Saturday from 6:30pm. Time Out gives it five out of five, the top mark of the four.
+The room is beside the Savoy's American Bar, and named for the year Escoffier joined the hotel. The current menu opens with a Cornish brown crab with kiwi, almond and Meyer lemon, then an Orkney scallop à la cardinal and Suffolk Texel lamb à la Bretonne, with a £30 supplement for the crab course.
+
+Time Out gives it five out of five, the top mark of the four.
 
 Bar 1890, above the hotel's entrance, is a cheaper way in: from Tuesday to Thursday, 4pm to 6pm, a cheese trolley from La Fromagerie comes to the table, five cheeses for £35 a head.
 
@@ -162,17 +203,38 @@ Bar 1890, above the hotel's entrance, is a cheaper way in: from Tuesday to Thurs
 
 *££££ · The Savoy, Strand, WC2R 0EU · Listed in the Michelin Guide, 2026 · Cited by 6 sources · [book a table](https://www.gordonramsayrestaurants.com/savoy-grill/book-a-table-2/)*
 
+```venue-card
+What to order: Arnold Bennett soufflé, £24, then Beef Wellington, £66
+Price: £100 and over a head; pre-theatre £62 for two courses
+Pre-theatre: Mon–Fri, noon to 5:45pm
+Open late: Fri–Sat, noon to midnight
+Dress code: No shorts, tracksuits, hoodies or hats
+Where: The Savoy, Strand, WC2R 0EU
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/savoy-grill/book-a-table-2/
+```
+
 ![The Art Deco dining room at Savoy Grill with crystal chandeliers, red velvet booths and white-clothed tables](../../assets/articles/gordon-ramsay-restaurants-london/savoy-grill-gordon-ramsay.jpg)
 
 *The dining room at Savoy Grill.*
 
-The Savoy's grill room opened in 1904, and Ramsay's name has been over the door for about a quarter of a century. Order the **Arnold Bennett soufflé** (smoked haddock and Montgomery cheddar sauce, £24) or the **Beef Wellington** (£66, with truffle and red wine jus); the charcoal grill carries a côte de bœuf for two at £150. Michelin calls the décor "elegant and opulent in equal measure".
+The Savoy's grill room opened in 1904, and Ramsay's name has been over the door for about a quarter of a century. The **soufflé** comes with a smoked haddock and Montgomery cheddar sauce, and the **Wellington** with truffle and red wine jus; the charcoal grill carries a côte de bœuf for two at £150. Michelin calls the décor "elegant and opulent in equal measure".
 
-**Open from noon to midnight on Friday and Saturday, with last bookings an hour before closing.** The dress code asks guests to avoid shorts, tracksuits, hoodies and hats. A pre-theatre menu runs Monday to Friday, noon to 5:45pm, at £62 for two courses and £68 for three in its November 2026 festive form. Time Out gave it four out of five in 2023.
+Last bookings are an hour before closing. The pre-theatre menu is £68 for three courses; both prices are for its November 2026 festive form. Time Out gave it four out of five in 2023.
 
 ### Lucky Cat at 22 Bishopsgate, The City
 
 *£££ · Floor 60, 22 Bishopsgate, EC2N 4AJ · Cited by 6 sources · [book a table](https://www.gordonramsayrestaurants.com/lucky-cat-bishopsgate/book-a-table/)*
+
+```venue-card
+What to order: Iberico pork chop and a nori martini
+Price: £50 to £100 a head
+Open late: To 3am Thu–Sat, 1am Mon–Wed
+Dress code: No flip flops, tracksuits, hoodies or hats
+Where: Floor 60, 22 Bishopsgate, EC2N 4AJ
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat-bishopsgate/book-a-table/
+```
 
 ![The 60th-floor dining room at Lucky Cat at 22 Bishopsgate with floor-to-ceiling twilight views across the London skyline](../../assets/articles/gordon-ramsay-restaurants-london/lucky-cat-22-bishopsgate.jpg)
 
@@ -180,19 +242,29 @@ The Savoy's grill room opened in 1904, and Ramsay's name has been over the door 
 
 Asian-inspired plates and a raw bar with 360-degree views, on the same top floor of 22 Bishopsgate as High. Reviewers single out the Iberico pork chop ("a showstopper", Luxury London), padron peppers with a basil dip and a nori martini finished with soy sauce. Elite Traveler calls it the playful cousin of High, best as a social evening rather than a purist's one.
 
-It is a bar as much as a restaurant: **open until 3am Thursday to Saturday and until 1am Monday to Wednesday**, and until 2am every night from 16 November to 30 December. Smart shorts, jeans and trainers are fine; flip flops, tracksuits, hoodies and hats are not.
+It is a bar as much as a restaurant. **From 16 November to 30 December it closes at 2am every night.** Smart shorts, jeans and trainers are fine.
 
 ### Bread Street Kitchen 22 Bishopsgate, The City
 
 *£££ · Floor 59, 22 Bishopsgate, EC2N 4AJ · Cited by 4 sources · [book a table](https://www.gordonramsayrestaurants.com/bread-street-kitchen/bishopsgate/book-a-table/)*
 
+```venue-card
+What to order: 28oz Duroc pork chop, £70
+Price: £50 to £100 a head
+Open late: To 3am Thu–Sat, 1am Mon–Wed, 11pm Sun
+Breakfast: Weekdays from 6:30am, full English £19
+Where: Floor 59, 22 Bishopsgate, EC2N 4AJ
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/bread-street-kitchen/bishopsgate/book-a-table/
+```
+
 ![A high-floor dining room with a green banquette, round tables, a bar and tall windows.](../../assets/articles/gordon-ramsay-restaurants-london/bread-street-kitchen-22-bishopsgate-the-city.jpg)
 
 *The dining room at Bread Street Kitchen, 22 Bishopsgate. Photo: [Bread Street Kitchen & Bar - Bishopsgate](https://maps.google.com/maps/contrib/102679682567829779391) on Google Maps.*
 
-The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekdays, with a full English at £19. Order the 28oz Duroc pork chop at £70 (Foodepedia: "the best pork I've eaten outside of Spain") or the Australian wagyu sirloin at £72.
+The brasserie one floor below Lucky Cat. Foodepedia called the pork chop "the best pork I've eaten outside of Spain"; the Australian wagyu sirloin is £72.
 
-**It stays open until 3am from Thursday to Saturday** and to 1am Monday to Wednesday; Sunday it closes at 11pm. From 16 November to 30 December it closes at 2am. The Beef Wellington is also a £115-a-head group menu.
+**From 16 November to 30 December it closes at 2am.** The Beef Wellington is also a £115-a-head group menu.
 
 ---
 
@@ -202,49 +274,87 @@ The brasserie one floor below Lucky Cat, open for breakfast from 6:30am on weekd
 
 *£££ · 10 Grosvenor Square, W1K 6JP · Cited by 3 sources · [book a table](https://www.gordonramsayrestaurants.com/lucky-cat/book-a-table/)*
 
+```venue-card
+What to order: Gordon's fried chicken with hot Korean miso
+Price: Express lunch £35 for two courses, tasting menus £85 to £130
+Express lunch: Mon–Fri, noon to 6pm
+Closing time: 11pm Mon–Wed, midnight Thu–Sat, 10:30pm Sun
+Where: 10 Grosvenor Square, W1K 6JP
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/lucky-cat/book-a-table/
+```
+
 ![A dark dining room with navy banquettes, glowing globe lights and an open kitchen at the back.](../../assets/articles/gordon-ramsay-restaurants-london/lucky-cat-mayfair.jpg)
 
 *The dining room at Lucky Cat, Grosvenor Square. Photo: [JF R](https://maps.google.com/maps/contrib/101308928725161797533) on Google Maps.*
 
-The original, opened in 2019 and reviewed harshly at the time. Time Out's three-star review says "the food is excellent"; Country & Town House later titled its review "remains top of its game". The menu is meant to be shared: sushi and sashimi, bao, Gordon's fried chicken with hot Korean miso, robata-grilled meat and fish.
+The original, opened in 2019 and reviewed harshly at the time. Time Out's three-star review says "the food is excellent"; Country & Town House later titled its review "remains top of its game". The menu is meant to be shared: sushi and sashimi, bao, and robata-grilled meat and fish as well as the chicken.
 
-**The express lunch on the festive menu is two courses for £35 or three for £40, Monday to Friday, noon to 6pm.** The three tasting menus (£85, £100 and £130) must be ordered by the whole table, and a 15% service charge is added. It closes at 11pm Monday to Wednesday, midnight Thursday to Saturday and 10:30pm on Sunday.
+The express lunch is on the festive menu, and is £40 for three courses. The three tasting menus (the middle one is £100) must be ordered by the whole table, and a 15% service charge is added.
 
 ### The River Restaurant, The Savoy
 
 *£££ · The Savoy, Strand, WC2R 0EU · Cited by 3 sources · [book a table](https://www.gordonramsayrestaurants.com/river-restaurant/book-a-table/)*
 
+```venue-card
+What to order: Baked crab on toasted brioche, £25
+Price: £50 to £100 a head; two-course lunch £44
+Opening times: Breakfast from 7am, 7:30am Sat–Sun; then noon to midnight, 11pm Sun
+Where: The Savoy, Strand, WC2R 0EU
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/river-restaurant/book-a-table/
+```
+
 ![A tiered shellfish platter with langoustines, oysters and caviar on the marble raw bar at The River Restaurant inside The Savoy](../../assets/articles/gordon-ramsay-restaurants-london/restaurant-1890-by-gordon-ramsay.jpg)
 
 *The raw bar at The River Restaurant.*
 
-The Savoy's all-day seafood room, with a raw bar of oysters and caviar at its centre. The London Economic called it "one of the quietly great hotel restaurants". On the current menu, order the baked crab on toasted brioche (£25) or fish and chips (£30.50). A **salmon Wellington for two is £70**, and there is a Sunday roast beef.
+The Savoy's all-day seafood room, with a raw bar of oysters and caviar at its centre. The London Economic called it "one of the quietly great hotel restaurants". The current menu also has fish and chips (£30.50). A **salmon Wellington for two is £70**, and there is a Sunday roast beef.
 
-**Breakfast runs from 7am (7:30am at weekends); the kitchen then serves from noon to midnight,** to 11pm on Sunday. Last bookings are taken an hour before closing. Our [seafood restaurants](/articles/best-seafood-restaurants-london/) guide covers the other raw bars.
+Last bookings are taken an hour before closing. Our [seafood restaurants](/articles/best-seafood-restaurants-london/) guide covers the other raw bars.
 
 ### Hell's Kitchen, Marble Arch
 
 *£££ · The Cumberland, Marble Arch, W1H 7DL · Cited by 3 sources · [book a table](https://hells-kitchen.thecumberland.com/book-a-table/)*
 
+```venue-card
+What to order: Beef Wellington, or the Idiot Sandwich
+Price: £50 to £100 a head; Chef's Table £135
+Good for: Fans of the TV show
+Where: The Cumberland, Marble Arch, W1H 7DL
+Booking: ahead | Online
+Button: Book a table | https://hells-kitchen.thecumberland.com/book-a-table/
+```
+
 ![The fluted gold-and-marble cocktail bar inside Gordon Ramsay Hell's Kitchen at The Cumberland, Marble Arch](../../assets/articles/gordon-ramsay-restaurants-london/hells-kitchen-marble-arch.jpg)
 
 *The bar at Hell's Kitchen, Marble Arch.*
 
-The first Hell's Kitchen in the UK, in the Cumberland Hotel, opened in April 2026 and styled on the TV show. MyLondon expected a gimmick and came away won over by the Beef Wellington; the Express praised the scallops and described the Idiot Sandwich, a short rib with spiced tomato chutney. The Standard's David Ellis gave it one star and a headline comparing it to TGI Fridays, so the sources split.
+The first Hell's Kitchen in the UK opened in April 2026 and is styled on the TV show. MyLondon expected a gimmick and came away won over by the Beef Wellington; the Express praised the scallops and described the Idiot Sandwich, a short rib with spiced tomato chutney. The Standard's David Ellis gave it one star and a headline comparing it to TGI Fridays, so the sources split.
 
-**The Chef's Table is a six-course menu at £135 a head for up to 36 guests, who share the table;** a wine-pairing upgrade is listed at £220 a head. The courses run from seared scallops and lobster risotto to the Beef Wellington.
+**The Chef's Table is a six-course menu for up to 36 guests, who share the table;** a wine-pairing upgrade is listed at £220 a head. The courses run from seared scallops and lobster risotto to the Beef Wellington.
 
 ### Bread Street Kitchen Limehouse
 
 *££ · 44 Narrow Street, E14 8DP · Cited by 3 sources · [book a table](https://www.gordonramsayrestaurants.com/bread-street-kitchen/on-the-river/book-a-table-2/)*
 
+```venue-card
+What to order: Beef Wellington for two, £130
+Price: £20 to £50 a head; steak and ale pie £21
+Closing time: 9pm Mon–Wed, 10pm Thu–Sat, 8pm Sun
+Good for: A riverside table
+Where: 44 Narrow Street, E14 8DP
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/bread-street-kitchen/on-the-river/book-a-table-2/
+```
+
 ![A glass-roofed dining room with leather banquettes and windows over the river.](../../assets/articles/gordon-ramsay-restaurants-london/bread-street-kitchen-limehouse.jpg)
 
 *The conservatory dining room at Bread Street Kitchen, Narrow Street. Photo: [Bread Street Kitchen & Bar - Limehouse](https://maps.google.com/maps/contrib/103735936143114328233) on Google Maps.*
 
-The riverside branch, in the old Narrow building by Limehouse Basin. SquareMeal, The Sauce and Hot Dinners each list it in a round-up of riverside restaurants. Order the **Beef Wellington for two at £130**, with mash and red wine jus (allow 45 minutes), or the steak and ale pie at £21.
+The riverside branch, in the old Narrow building by Limehouse Basin. SquareMeal, The Sauce and Hot Dinners each list it in a round-up of riverside restaurants. The Wellington comes with mash and red wine jus; allow 45 minutes for it.
 
-**It closes at 9pm Monday to Wednesday, 10pm Thursday to Saturday and 8pm on Sunday.** Our [Wapping to Canary Wharf walk](/articles/wapping-canary-wharf-walk/) passes the door.
+Our [Wapping to Canary Wharf walk](/articles/wapping-canary-wharf-walk/) passes the door.
 
 ---
 
@@ -256,35 +366,71 @@ Each of these is recommended by one source at most.
 
 *£££ · 20 Upper Ground, SE1 9PD · Cited by 1 source · [restaurant site](https://gordonramsayseacontainers.com/)*
 
+```venue-card
+What to order: Cornish crab tagliolini, or native lobster
+Price: £50 to £100 a head; Sunday roast from £34
+Outside: A terrace on the Thames
+Where: 20 Upper Ground, SE1 9PD
+Button: Visit the website | https://gordonramsayseacontainers.com/
+```
+
 ![A dining room with red velvet banquettes, white-topped tables and pendant lights.](../../assets/articles/gordon-ramsay-restaurants-london/gordon-ramsay-at-sea-containers-south-bank-new-in-2026.jpg)
 
 *The dining room at Gordon Ramsay at Sea Containers, Upper Ground. Photo: [Gordon Ramsay at Sea Containers](https://maps.google.com/maps/contrib/115923177344357449599) on Google Maps.*
 
-Open since September 2026 in the Sea Containers hotel, with a terrace on the Thames. The menu covers oysters, Cornish crab tagliolini, whole native lobster, Beef Wellington and Gordon Ramsay fish and chips, and **a Sunday roast is from £34**. It appears on one new-restaurants list; The Times headed its October 2026 review "a proper kitchen nightmare".
+Open since September 2026 in the Sea Containers hotel. The menu also covers oysters, Beef Wellington and Gordon Ramsay fish and chips, and the lobster is served whole. It appears on one new-restaurants list; The Times headed its October 2026 review "a proper kitchen nightmare".
 
 ### Heddon Street Kitchen, Mayfair
 
 *££ · 3-9 Heddon Street, W1B 4BE · [book a table](https://www.gordonramsayrestaurants.com/heddon-street-kitchen/book-a-table/)*
 
+```venue-card
+What to order: The Beef Wellington Experience
+Price: £95 a head for the Wellington; festive menu £29 or £34
+Opening times: Daily
+HDN bar: Wed–Sat 5pm to 1am, walk-in only
+Outside: A terrace
+Where: 3–9 Heddon Street, W1B 4BE
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/heddon-street-kitchen/book-a-table/
+```
+
 ![The dining room at Heddon Street Kitchen with curved tan leather banquettes and an open kitchen behind](../../assets/articles/gordon-ramsay-restaurants-london/heddon-street-kitchen.jpg)
 
 *The dining room at Heddon Street Kitchen.*
 
-A two-floor brasserie off Regent Street with an outdoor terrace, open seven days. **The Beef Wellington Experience is £95 a head for two or more**, with a welcome drink, a starter, the Wellington for two and a dessert platter. The HDN bar downstairs is walk-in only, Wednesday to Saturday from 5pm to 1am.
+A two-floor brasserie off Regent Street. **The Beef Wellington Experience is for two or more**, with a welcome drink, a starter, the Wellington for two and a dessert platter. The HDN bar is downstairs.
 
 ### Gordon Ramsay Bar & Grill, Mayfair
 
 *£££ · 10-13 Grosvenor Square, W1K 6JP · [book a table](https://www.gordonramsayrestaurants.com/gordon-ramsay-bar-grill/mayfair/book-a-table/)*
 
+```venue-card
+What to order: Beef Wellington for two, £130
+Price: £50 to £100 a head; festive menu £29 or £34
+Opening times: From 7am; to 10pm Sun–Thu, 10:30pm Fri–Sat
+Good for: Four or more, who can share Gordon's Cuts at £135 a head
+Where: 10–13 Grosvenor Square, W1K 6JP
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/gordon-ramsay-bar-grill/mayfair/book-a-table/
+```
+
 ![A long dining room with green and red banquettes, marble-topped tables and a bar at the end.](../../assets/articles/gordon-ramsay-restaurants-london/gordon-ramsay-bar-and-grill-mayfair.jpg)
 
 *The dining room at Gordon Ramsay Bar & Grill, Grosvenor Square. Photo: [Gordon Ramsay Bar & Grill](https://maps.google.com/maps/contrib/103775630085359009754) on Google Maps.*
 
-An all-day American-style grill next door to Lucky Cat, open from 7am. The menu runs from salads and burgers to prime rare-breed steaks and market fish. **Gordon's Cuts is a £135-a-head sharing feast for four or more**, with a spread of starters, steaks to share and desserts; a Beef Wellington for two is £130. It closes at 10pm Sunday to Thursday and 10:30pm Friday and Saturday.
+An all-day American-style grill next door to Lucky Cat. The menu runs from salads and burgers to prime rare-breed steaks and market fish. **Gordon's Cuts** is a feast with a spread of starters, steaks to share and desserts.
 
 ### Bread Street Kitchen: St Paul's, The City, Battersea and Stratford
 
-Four more branches of the all-day brasserie. The group's **Beef Wellington for two is £130** at The City; the Sunday roast board for two or more is £35 a head at St Paul's on its November 2026 menu.
+```venue-card
+What to order: Beef Wellington for two, £130 at The City
+Price: Sunday roast board £35 a head at St Paul's
+Where: St Paul's, The City, Battersea Power Station and Stratford
+Booking: ahead | Each branch has its own page
+```
+
+Four more branches of the all-day brasserie. The roast board is for two or more, and its price is from the November 2026 menu.
 
 * **[St Paul's](https://www.gordonramsayrestaurants.com/bread-street-kitchen/st-pauls/book-a-table/)**, 10 Bread Street, EC4M 9AJ — the original branch, opened in 2011, with Street Pizza on the ground floor. Open from 7:30am Monday to Friday; closes 9:30pm Monday to Wednesday, 10pm Thursday and Friday, and 8pm on Sunday.
 * **[The City](https://www.gordonramsayrestaurants.com/bread-street-kitchen/the-city-south-place/book-a-table/)**, South Place, EC2M 7EB — open from 7:30am, closing at 10:30pm Tuesday to Thursday and 10pm on Friday.
@@ -312,33 +458,68 @@ Four more branches of the all-day brasserie. The group's **Beef Wellington for t
 
 *£ · One New Change, 10 Bread Street, EC4M 9AJ; Arch 759, Arches Lane, Circus West Village, Battersea, SW11 8AB · [St Paul's site](https://gordonramsaystreetpizza.com/st-pauls/) · [Battersea site](https://gordonramsaystreetpizza.com/battersea/)*
 
-**£20 buys bottomless pizza all day, every day.** Walk-ins are taken when there is room, but Street Pizza recommends booking, and the largest table at St Paul's seats 12. Order the Idiot Pizza (beef short rib, mozzarella, red onion and mushroom), the Gordon's Wellington pizza (mushroom duxelles, truffle béchamel, prosciutto and bresaola) or the classic margherita; wings are £1 each in a minimum order of three. St Paul's opens 11:30am to 9:30pm Monday to Wednesday and closes at 8pm on Sunday.
+```venue-card
+What to order: The Idiot Pizza, with beef short rib
+Price: £20 for bottomless pizza
+St Paul's: Mon–Wed 11:30am to 9:30pm, Sun to 8pm
+Good for: Families and groups; the largest table at St Paul's seats 12
+Where: 10 Bread Street, EC4M 9AJ; Arches Lane, Battersea, SW11 8AB
+Booking: walk-in | When there is room; booking recommended
+Button: Visit the St Paul's site | https://gordonramsaystreetpizza.com/st-pauls/
+```
+
+**The bottomless pizza runs all day, every day.** The Idiot Pizza also has mozzarella, red onion and mushroom. The others to order are the Gordon's Wellington pizza (mushroom duxelles, truffle béchamel, prosciutto and bresaola) or the classic margherita; wings are £1 each in a minimum order of three. St Paul's is in One New Change and Battersea at Arch 759 in Circus West Village, which has [its own site](https://gordonramsaystreetpizza.com/battersea/).
 
 ### Street Burger, Charing Cross Road, Farringdon and The O2
 
 *£ · 24-28 Charing Cross Road, WC2H 0HX; 26 Cowcross Street, EC1M 6DQ; Entertainment District, Peninsula Square, SE10 0DX · Cited by 1 source*
 
+```venue-card
+What to order: The burger-and-fries combo
+Price: £17.50, or £20 at The O2
+The O2: To 10pm Mon–Wed, 11pm Thu–Sat
+Where: 24–28 Charing Cross Road, WC2H 0HX; 26 Cowcross Street, EC1M 6DQ; The O2, SE10 0DX
+Booking: walk-in | When there is room; booking recommended
+```
+
 ![A burger topped with grated cheese on a tray of chips, lined with Street Burger paper.](../../assets/articles/gordon-ramsay-restaurants-london/street-burger-charing-cross-road-farringdon-and-the-o2.jpg)
 
 *A burger at Street Burger. Photo: [Miniscalco Marco](https://maps.google.com/maps/contrib/101920930319726181642) on Google Maps.*
 
-MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. **The £17.50 burger-and-fries combo is £20 at The O2.** Farringdon is a minute from the station and closes for the whole festive period, including Christmas Day and New Year's Eve; the Charing Cross Road branch has no wheelchair-accessible toilet. The O2 closes at 10pm Monday to Wednesday and 11pm Thursday to Saturday.
+MyLondon reviewed the burger meal in January 2022 and said it "puts the expensive Harrods one to shame" at £16 then. Farringdon is a minute from the station and closes for the whole festive period, including Christmas Day and New Year's Eve; the Charing Cross Road branch has no wheelchair-accessible toilet.
 
 ### Plane Food, Heathrow Terminal 5
 
 *££ · Terminal 5, Wellington Road, Heathrow · [book a table](https://www.gordonramsayrestaurants.com/plane-food/book-a-table/)*
 
+```venue-card
+What to order: English breakfast, £19, or the Next Level Burger, £18.75
+Price: £20 to £50 a head
+Opening times: Daily, 5am to 9:30pm
+Good for: A meal before a flight
+Where: Departures, Heathrow Terminal 5
+Booking: ahead | Online
+Button: Book a table | https://www.gordonramsayrestaurants.com/plane-food/book-a-table/
+```
+
 ![A bar with tan leather stools in front of shelves of bottles, with the terminal roof behind.](../../assets/articles/gordon-ramsay-restaurants-london/plane-food-heathrow-terminal-5.jpg)
 
 *The bar at Plane Food, Heathrow Terminal 5. Photo: [Gordon Ramsay Plane Food](https://maps.google.com/maps/contrib/117473573135137015791) on Google Maps.*
 
-On the departures side, open 5am to 9:30pm every day. The all-day menu covers an English breakfast at £19, a Next Level Burger at £18.75, pizzas and sushi. Our [Heathrow layover](/articles/heathrow-layover-london/) guide covers longer stopovers.
+The all-day menu also has pizzas and sushi. Our [Heathrow layover](/articles/heathrow-layover-london/) guide covers longer stopovers.
 
 ### Pizza East, Shoreditch and Stratford
 
 *££ · Tea Building, 56 Shoreditch High Street, E1 6JJ; 9 Endeavour Square, Stratford, E20 1JN*
 
-The group lists two Pizza East restaurants: wood-fired pizzas and lasagne in the Tea Building at Shoreditch, and a Stratford branch beside Queen Elizabeth Olympic Park that says it is open seven days a week.
+```venue-card
+What to order: Wood-fired pizza, or the lasagne
+Price: £20 to £50 a head
+Opening times: Stratford daily
+Where: Tea Building, 56 Shoreditch High Street, E1 6JJ; 9 Endeavour Square, E20 1JN
+```
+
+The group lists two Pizza East restaurants. The Stratford one is beside Queen Elizabeth Olympic Park.
 
 ---
 
