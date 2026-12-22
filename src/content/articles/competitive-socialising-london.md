@@ -62,33 +62,64 @@ faq:
 
 *141–145 Kentish Town Road, NW1 8PB · escape room · from £28 a player*
 
-An escape room built inside **South Kentish Town, an Underground station closed since 1924**.
+```venue-card
+What it is: Escape room in an abandoned Tube station
+Price: From £28 a player
+How long: 60 minutes
+Group size: Three to six, in a private room
+Ages: 9+; over-18s only on Friday nights
+Opening times: 10am to 11pm, bank holidays included
+Where: 141–145 Kentish Town Road, NW1 8PB
+Booking: ahead
+Button: Read our escape rooms guide | /articles/escape-rooms-london/
+```
+
+It is built inside **South Kentish Town, an Underground station closed since 1924**.
 
 ![South Kentish Town Underground station in its working years, with its tiled arches and a canopy over the entrance](../../assets/articles/competitive-socialising-london/mission-breakout.jpg)
 
 *South Kentish Town station before it closed in 1924.*
 
-Three games run in the station: Codebreakers, The Lost Passenger and UNDER-GROUND 2099. Each lasts **60 minutes** and takes **three to six players**. Rooms are private, so you are never mixed in with strangers. All three can run at once, which caps a single visit at **eighteen people**.
+Three games run in the station: Codebreakers, The Lost Passenger and UNDER-GROUND 2099. You are never mixed in with strangers. All three can run at once, which caps a single visit at **eighteen people**.
 
-**Prices start at £28 a player**, open Monday to Sunday, 10am to 11pm, including bank holidays. Minimum age is nine and under-15s need an adult with them. Friday nights from 7pm are Fright Night sessions with extra scares, and those are **over-18s only**. Our [escape rooms in London guide](/articles/escape-rooms-london/) compares Mission: Breakout with clueQuest, Enigma Quests, AIM and the other operators, with prices, group sizes and age rules.
+**Under-15s need an adult with them.** Friday nights from 7pm are Fright Night sessions with extra scares. Our [escape rooms in London guide](/articles/escape-rooms-london/) compares Mission: Breakout with clueQuest, Enigma Quests, AIM and the other operators, with prices, group sizes and age rules.
 
 ### The Murdér Express, Bethnal Green
 
 *Arch 63, 63 Pedley Street, E1 5BW · immersive dinner · from £88*
 
-A **1937 dining car built inside a railway arch**, with three courses and a murder to solve between them. The current show is Part Deux: Jewel of the Empire, with a menu by Lunar (two AA rosettes, listed in the Michelin Guide).
+```venue-card
+What it is: Dinner and a murder in a 1937 dining car
+Price: £88 a head for two; £60 a head for six
+How long: Two hours from doors
+What to eat: Three courses by Lunar
+Ages: 5+; under 15 at early shows only
+Where: Arch 63, 63 Pedley Street, E1 5BW
+Booking: ticket | Minimum two tickets
+```
+
+The dining car is **built inside a railway arch**, and you solve the murder between courses. The current show is Part Deux: Jewel of the Empire. Lunar has two AA rosettes and is listed in the Michelin Guide.
 
 ![A braised beef main course with charred lettuce and a glossy sauce](../../assets/articles/competitive-socialising-london/the-murdr-express.jpg)
 
 *A main course on The Murdér Express.*
 
-The show runs **two hours from the moment the doors open**, and the carriage is cleared within fifteen minutes of the train "arriving back". Actors work the carriage and you are expected to play along.
+The carriage is cleared within fifteen minutes of the train "arriving back". Actors work the carriage and you are expected to play along.
 
-**Group size changes the price.** General admission is £88 plus a £4.90 fee, minimum two tickets. The Group Carriage is £66.25 a head for four and **£60 a head for six**, wine included and seats together — so arriving as a six costs a third less each than arriving as a pair. Under-5s are refused entry; 5- to 14-year-olds only at shows finishing by 8pm.
+**Group size changes the price.** General admission has a £4.90 fee on top. The Group Carriage is £66.25 a head for four and less again for six, wine included and seats together — so arriving as a six costs a third less each than arriving as a pair. Children of 5 to 14 can only go to shows finishing by 8pm.
 
 ### Bunga 90, Covent Garden
 
 *167 Drury Lane, WC2B 5PG · 1990s karaoke bar · walk-ins most days*
+
+```venue-card
+What it is: 1990s bar with karaoke and arcade games
+Karaoke rooms: Three, soundproofed, for 90 minutes
+Unbooked karaoke: Included, on the bar and in the loos
+Where: 167 Drury Lane, WC2B 5PG
+Booking: easy | Walk-ins except Saturdays before 4pm
+Button: Read our karaoke guide | /articles/best-karaoke-london/
+```
 
 It replaced the old Bunga Bunga cabaret in September 2025 with a **1990s world**, entered through a Blockbuster-style video shop. Playable Mortal Kombat, Street Fighter and Tekken 2 cabinets sit around the room, and there is a Jurassic Park pinball table.
 
@@ -96,9 +127,9 @@ It replaced the old Bunga Bunga cabaret in September 2025 with a **1990s world**
 
 *Shots on a model bus at Bunga 90.*
 
-The bookable game is karaoke: **three private soundproofed rooms on 90-minute slots**, seven days a week. There is also karaoke on the bar and in the loos, unbooked and included, which is the cheaper way in.
+**The private karaoke rooms can be booked seven days a week.**
 
-**Walk-ins are welcome daily except Saturdays before 4pm.** **Groups of 21 or more** cannot book online and have to ring the venue to reserve a standing drinks area.
+**Groups of 21 or more** cannot book online and have to ring the venue to reserve a standing drinks area.
 
 ---
 
@@ -108,23 +139,43 @@ The bookable game is karaoke: **three private soundproofed rooms on 90-minute sl
 
 *14 Charter Street, E14 5GZ · from £48.65 a head · 9+*
 
-**Twenty-one glass cubes across three floors**, playing seven games from the show against a running score. Beat 10,000 points and you have beaten the Cube.
+```venue-card
+What it is: Seven games from the television show
+Price: £48.65 to £57.69; ages 9 to 17 from £34.06
+How long: 90 minutes to two hours
+Group size: Fours; pairs are matched on arrival
+Ages: 9+, under-16s supervised
+Where: 14 Charter Street, E14 5GZ
+Booking: ahead | Walk-in tickets are never guaranteed
+```
+
+**Twenty-one glass cubes across three floors**, playing against a running score. Beat 10,000 points and you have beaten the Cube.
 
 ![Glass game cubes lit blue, with a screen reading 1 life remaining, this game is worth 100 points](../../assets/articles/competitive-socialising-london/the-cube.jpg)
 
 *The game cubes at THE CUBE.*
 
-**It is played in fours, in a 2v2 format**: book two tickets and you are paired with another pair on arrival. Adults pay from £48.65 on Tuesday, Wednesday and Friday, £57.69 on Thursday and Saturday and £55.06 on Sunday, with 9- to 17-year-olds from £34.06. Closed Mondays.
+**It is played 2v2.** The cheapest adult days are Tuesday, Wednesday and Friday; Sunday is £55.06, and Thursday and Saturday are the dearest. Closed Mondays.
 
-A session runs **90 minutes to two hours**, longer when busy. Minimum age is nine and under-16s must be supervised. The venue is cashless, refunds are not given but bookings can be rescheduled, and walk-in tickets exist but are never guaranteed.
+A session runs longer when busy. The venue is cashless, and refunds are not given but bookings can be rescheduled.
 
 ### Race Across The World: The Experience
 
 *City of London · £35 an adult · teams of 2 to 8*
 
-A foot race across the Square Mile run over WhatsApp, licensed from the series and operated by CityDays. You get clues, a virtual budget to spend on shortcuts, and three checkpoints with physical puzzles waiting at them. **No public transport is allowed**: the whole thing is on foot.
+```venue-card
+What it is: A clue race on foot across the City
+Price: £35 an adult, £30 for ages 10 to 15
+How long: Two to three hours, about five kilometres
+Group size: Teams of two to eight, playing privately
+Under-10s: Free with a paying adult
+Where: City of London
+Booking: ticket | Released in batches
+```
 
-**Teams are two to eight people and play privately**, at £35 an adult (£70 for a pair, £280 for eight), with children aged 10 to 15 at £30, under-10s free alongside a paying adult, and **no booking fee**. Allow **two to three hours and about five kilometres of walking**. Tickets are released in batches rather than sold continuously.
+The race runs over WhatsApp and is licensed from the series and operated by CityDays. You get clues, a virtual budget to spend on shortcuts, and three checkpoints with physical puzzles waiting at them. **No public transport is allowed**: the whole thing is on foot.
+
+That is £70 for a pair and £280 for eight adults, with **no booking fee**.
 
 ---
 
@@ -136,15 +187,25 @@ A foot race across the Square Mile run over WhatsApp, licensed from the series a
 
 *Bloomsbury, Islington, Shoreditch and Victoria · darts · from £10 a head*
 
-Social darts, with seven multiplayer games, automatic scoring, food and drink brought to the oche, and a camera that emails you the highlights the next day.
+```venue-card
+What it is: Social darts with automatic scoring
+Price: From £10 a head
+How long: 90 minutes, fixed
+Group size: Six or more after 4pm, Wednesday to Saturday
+Ages: 18+ after 5pm and all day Saturday
+Where: Bloomsbury, Islington, Shoreditch and Victoria
+Booking: ahead | Online for up to 36
+```
+
+There are seven multiplayer games, food and drink brought to the oche, and a camera that emails you the highlights the next day.
 
 ![A bar under painted fairground signs reading Social Darts and Flight Club & Family, with target designs on the bar front](../../assets/articles/competitive-socialising-london/flight-club.jpg)
 
 *The bar at Flight Club Bloomsbury.*
 
-**The booking rules.** Sessions are **fixed at 90 minutes and cannot be extended**. There is a **minimum group size** to book after 4pm: four people on Monday and Tuesday, **six from Wednesday to Friday and all day Saturday**, and six every day through December. A couple cannot book a Friday night. The [hen do](/articles/hen-do-london/) and [stag do](/articles/stag-do-london/) guides price Flight Club against the other group activities for a party of twelve.
+**The booking rules.** Sessions cannot be extended. There is a **minimum group size** to book after 4pm: four people on Monday and Tuesday, **six from Wednesday to Friday and all day Saturday**, and six every day through December. A couple cannot book a Friday night. The [hen do](/articles/hen-do-london/) and [stag do](/articles/stag-do-london/) guides price Flight Club against the other group activities for a party of twelve.
 
-Play starts at **£10 a head**. Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events team. Family Sessions run Sunday to Friday until 4.30pm for ages 12 and up, but the venues are **strictly 18+ after 5pm Sunday to Friday and all day Saturday**. Bloomsbury has restricted wheelchair access.
+Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events team. Family Sessions run Sunday to Friday until 4.30pm for ages 12 and up, but the venues are **strictly 18+ after 5pm Sunday to Friday and all day Saturday**. Bloomsbury has restricted wheelchair access.
 
 ![A darts bay at Flight Club, with a board set in oak panelling, deep green leather booths and rings of bare bulbs hung from an exposed-pipe ceiling](../../assets/articles/competitive-socialising-london/flight-club-darts-interior.jpg)
 
@@ -154,15 +215,25 @@ Play starts at **£10 a head**. Groups over 12 get two oches, over 24 get three,
 
 *King's Cross, London Bridge and Canary Wharf · shuffleboard · from £10 a head*
 
-Shuffleboard with table service, four games and a board that scores itself. It is easy to pick up cold, so it suits a group with mixed skill.
+```venue-card
+What it is: Shuffleboard that scores itself
+Price: From £10 off-peak, £13 Wednesday to Saturday
+Group size: Two to 32 online
+Good for: A group with mixed skill
+Ages: 18+; families Sunday to Friday until 4.30pm
+Where: King's Cross, London Bridge and Canary Wharf
+Booking: ahead
+```
+
+There are four games and table service, and it is easy to pick up cold.
 
 ![A long bar with arched, lit back shelves and patterned bar stools under a brick railway-arch ceiling](../../assets/articles/competitive-socialising-london/electric-shuffle.jpg)
 
 *The bar at Electric Shuffle London Bridge.*
 
-**Pricing is banded by day rather than by hour.** Off-peak, Sunday to Tuesday, is **from £10 a head**; standard, Wednesday to Saturday, is **from £13**. Weekend bottomless brunch is £38 a head for two hours of sourdough pizza and Prosecco or beer with an hour of shuffleboard and a DJ attached.
+**Pricing is banded by day rather than by hour**, and off-peak is Sunday to Tuesday. Weekend bottomless brunch is £38 a head for two hours of sourdough pizza and Prosecco or beer with an hour of shuffleboard and a DJ attached.
 
-**Groups of 2 to 32 can book online**, and 33 to 400 go through the events team for semi-private space or full hire. That takes smaller groups than Flight Club's six-person Friday minimum. The booking form is set to 18-plus; Family Sessions take ages 12 and up, Sunday to Friday until 4.30pm.
+**Groups of 33 to 400** go through the events team for semi-private space or full hire. That takes smaller groups than Flight Club's six-person Friday minimum. Family Sessions take ages 12 and up.
 
 ![Two shuffleboard lanes facing each other in a room with patterned wallpaper, vintage radios on the walls, leather bar stools and a screen at the end of each lane](../../assets/articles/competitive-socialising-london/social-shuffleboard-bar.jpg)
 
@@ -172,17 +243,27 @@ Shuffleboard with table service, four games and a board that scores itself. It i
 
 *15 John Prince's Street, W1G 0AB · crazy golf · from £12 a head*
 
-The only Swingers left, now the City site has closed. Crazy golf courses, street food from Pizza Pilgrims, Patty & Bun, Breddos Tacos and Crosstown, a carnival games hall alongside, and a terrace with a retractable roof.
+```venue-card
+What it is: Crazy golf with street food
+Price: From £12 before 5pm, £16 after
+How long: 30 to 40 minutes for nine holes
+Group size: Up to 24 online
+Ages: 7+; over-18s from 6pm
+Where: 15 John Prince's Street, W1G 0AB
+Booking: ahead | Tickets are released two months ahead
+```
+
+The only Swingers left, now the City site has closed. The street food is from Pizza Pilgrims, Patty & Bun, Breddos Tacos and Crosstown, with a carnival games hall alongside and a terrace with a retractable roof.
 
 ![A crazy golf course of wooden borders and flower beds around a fairground wheel, under strings of lights](../../assets/articles/competitive-socialising-london/swingers-west-end.jpg)
 
 *A crazy golf course at Swingers West End.*
 
-**A round of nine holes takes 30 to 40 minutes at peak.** Your booking is a slot, not a start time: you are allocated a tee-off on arrival, and arriving early gets you a better choice.
+Your booking is a slot, not a start time: you are allocated a tee-off on arrival, and arriving early gets you a better choice.
 
-**From £12 a head before 5pm and £16 after**, with online booking for up to 24 people and larger groups through the events team. **Tickets are released two months ahead** and evening slots do sell out, so this is one to book early. Online tickets are non-refundable, though the reception team can move a booking more than 48 hours out.
+**Evening slots do sell out**, so this is one to book early. Larger groups go through the events team. Online tickets are non-refundable, though the reception team can move a booking more than 48 hours out.
 
-**Over-18s from 6pm daily** on Challenge 25, with last family entry at 5pm and children able to play from age seven. You can also come for the street food and cocktails with **no entry fee at all**. The course is wheelchair accessible on request.
+Last family entry is at 5pm, and Challenge 25 applies. You can also come for the street food and cocktails with **no entry fee at all**. The course is wheelchair accessible on request.
 
 <div data-stay-strip></div>
 
@@ -190,43 +271,71 @@ The only Swingers left, now the City site has closed. Crazy golf courses, street
 
 *2nd floor, Market Place, 20–21 Leicester Square, WC2H 7JX · axes and darts · from £8 a head*
 
-Four games, **axe throwing, interactive darts, shuffleboard and beer pong**, in a bar-led space on the second floor of the Market Place food hall, so the food is whatever the hall is cooking.
+```venue-card
+What it is: Axes, darts, shuffleboard and beer pong
+Price: Axes £12 a head an hour, £8 off-peak
+Group size: Up to 120 for private hire
+Ages: 18+ for axes; under-18s with an adult for the rest
+What to wear: Closed-toe shoes, no tracksuits or gym wear
+Where: 2nd floor, Market Place, 20–21 Leicester Square, WC2H 7JX
+Booking: ahead | No refunds inside seven days
+```
+
+A bar-led space on the second floor of the Market Place food hall, so the food is whatever the hall is cooking.
 
 ![Three lit dartboards with screens above them, high tables and a red neon Rocket Room sign](../../assets/articles/competitive-socialising-london/rocket-room.jpg)
 
 *The darts at Rocket Room.*
 
-**Axes are £12 per person per hour, £8 off-peak.** Darts are £10 and £8. Shuffleboard is £20 an hour for the board, £18 off-peak. Beer pong is a flat £30 an hour, peak or not.
+**Darts are £10, or £8 off-peak.** Shuffleboard is £20 an hour for the board, £18 off-peak. Beer pong is a flat £30 an hour, peak or not.
 
-**Axe throwing is 18-plus at all times**; everything else takes under-18s accompanied by an adult, under Challenge 25. **Closed-toe shoes are compulsory** for axes, and tracksuits, gym wear and sandals are refused at the door. Private hire runs to 120 guests. Cancellations inside seven days are not refunded.
+**The shoe rule is for axes**, and sandals are refused at the door too. Challenge 25 applies.
 
 ### Bat & Ball, Covent Garden and Stratford
 
 *50 Earlham Street, WC2H 9LJ · everything, plus live sport · walk-ins welcome*
 
-A sports bar with games: **27 HD screens showing up to three matches at once**, alongside interactive darts, pool, ping pong, shuffleboard, mini golf, beer and prosecco pong, and karaoke.
+```venue-card
+What it is: A sports bar with games
+Games: Darts, pool, ping pong, mini golf, karaoke
+Sport: 27 HD screens, three matches at once
+Ages: 18+ after 7pm; under-18s with an adult before
+Dress code: No sportswear, hats or work boots from 7pm
+Dogs: Until 8pm
+Where: 50 Earlham Street, WC2H 9LJ
+Booking: easy | Walk-ins welcome, booking recommended
+```
+
+The games list also has shuffleboard and beer and prosecco pong.
 
 ![A busy vaulted basement bar with ping pong tables, stools and screens on the walls](../../assets/articles/competitive-socialising-london/bat-ball.jpg)
 
 *Bat & Ball Covent Garden.*
 
-**Walk-ins are welcome**; booking is recommended rather than required.
-
-**Peak is from 5pm Wednesday to Friday and all day at weekends.** Under-18s are welcome until 7pm with a parent or guardian, and **it is 18-plus after 7pm** on physical government-approved ID. A **dress code applies from 7pm**: no tracksuit bottoms, sports shorts or gym wear, no hats, no work boots. Dogs are welcome until 8pm. Private spaces carry a minimum spend, not a hire fee.
+**Peak is from 5pm Wednesday to Friday and all day at weekends.** **After 7pm bring physical government-approved ID.** The dress code rules out tracksuit bottoms, sports shorts and gym wear. Private spaces carry a minimum spend, not a hire fee.
 
 ### Bounce, Battersea Power Station
 
 *Level 1, Turbine Hall B, 342 Circus Road South, SW11 8DD · ping pong · from £6 a head*
 
-**£6 a head**, and now the only Bounce in London: Old Street closed after ten years and Farringdon in June 2026.
+```venue-card
+What it is: Ping pong with a bar round it
+Price: £6 a head; Ping Pong X from £8
+Group size: Two or more
+Bottomless brunch: £30 for 90 minutes, Sat and Sun
+Where: Level 1, Turbine Hall B, 342 Circus Road South, SW11 8DD
+Booking: ahead
+```
+
+**This is now the only Bounce in London**: Old Street closed after ten years and Farringdon in June 2026.
 
 ![A bar with green tiles below and backlit bottles above, with high tables in front](../../assets/articles/competitive-socialising-london/bounce.jpg)
 
 *The bar at Bounce Battersea.*
 
-Ping pong with a bar round it, plus **Ping Pong X**, an AI-enabled, projection-mapped table running five interactive games with self-scoring, from £8 a head. Beer pong runs alongside. **The minimum group size is two.**
+**Ping Pong X** is an AI-enabled, projection-mapped table running five interactive games with self-scoring. Beer pong runs alongside.
 
-Bottomless brunch is **£30 a head** for 90 minutes of endless pizza with Prosecco or beer and a live DJ, Saturdays and Sundays. Group packages including activity, food and drink start at **£20 a head with a minimum of six**.
+The brunch is endless pizza with Prosecco or beer and a live DJ. Group packages including activity, food and drink start at **£20 a head with a minimum of six**.
 
 Battersea Power Station is on the Northern line extension.
 
@@ -234,19 +343,38 @@ Battersea Power Station is on the Northern line extension.
 
 *25–35 Fisherman's Walk, E14 4DH, and 1 New Change, EC4M 9AF · fairground games · 18+ always*
 
-Fairground games wired for scoring (Down-the-Clown, skeeball, water guns), with an RFID card that tallies everything as you go round.
+```venue-card
+What it is: Fairground games wired for scoring
+Price: £15 to £19 Canary Wharf, £22 to £25 City
+How long: 75 minutes Canary Wharf, 90 City
+Group size: No minimum
+Ages: 18+ always, with physical photo ID
+Where: 25–35 Fisherman's Walk, E14 4DH, and 1 New Change, EC4M 9AF
+Booking: ahead | No refunds inside 24 hours
+```
+
+The games include Down-the-Clown, skeeball and water guns, and an RFID card tallies everything as you go round.
 
 ![A row of ball-rolling horse-race lanes under bulb lights, with timers above each lane](../../assets/articles/competitive-socialising-london/fairgame.jpg)
 
 *The horse-race game at Fairgame.*
 
-**Fairgame is 18-plus at every hour it opens**, on Challenge 25, and it requires **physical photo ID rather than a picture of one**.
+**A picture of your ID will not do**, and Challenge 25 applies.
 
-**Canary Wharf is nine games in 75 minutes: £15 a head off-peak for unlimited play, or £19 at prime time.** The City site is bigger — **12 games in 90 minutes, £22 off-peak and £25 prime**. There is **no minimum group size at all**; one person can play alone against the room. Groups of 16-plus must book through the events team and **pre-purchase food and drink**. Cashless throughout, and cancellations inside 24 hours are not refunded.
+**Canary Wharf has nine games, with unlimited play, and the City 12.** The lower price at each is off-peak and the higher is prime time. One person can play alone against the room. Groups of 16-plus must book through the events team and **pre-purchase food and drink**. Cashless throughout.
 
 ### Gravity MAX, Wandsworth
 
 *Southside, Wandsworth High Street, SW18 4TF · everything at once · MAX3 pass £28.50*
+
+```venue-card
+What it is: Karts, bowling, darts, golf and VR
+Price: £28.50 for three activities
+Opening times: From 11am, 10am at weekends
+Open until: 10pm Monday to Thursday, 11pm Friday and Saturday
+Where: Southside, Wandsworth High Street, SW18 4TF
+Booking: ahead | Online fees are extra
+```
 
 Under one roof: indoor karting, ten-pin bowling, AR digital darts, urban street golf, shuffleboard, batting cages, beer pong, Hologate VR, Sandbox VR, Immersive Gamebox and a Pixel Hyperfloor.
 
@@ -254,23 +382,31 @@ Under one roof: indoor karting, ten-pin bowling, AR digital darts, urban street 
 
 *The entrance to Gravity.*
 
-**Buy the MAX3 pass at £28.50 for three activities** rather than paying for each one, because the individual rates add up fast: karting is £15.25 a head, bowling £10.99, AR darts £11.25, urban street golf £12.25, the Hyperfloor £11.50, and shuffleboard £23.25 for 30 minutes of exclusive use on a board. Sandbox VR starts at £25. Online booking fees are extra on all of it, and the Wednesday Play Pass is £16.95.
-
-Open **11am to 10pm Monday to Thursday, to 11pm on Friday and Saturday**, and from 10am at weekends.
+**Buy the MAX3 pass** rather than paying for each one, because the individual rates add up fast: karting is £15.25 a head, bowling £10.99, AR darts £11.25, urban street golf £12.25, the Hyperfloor £11.50, and shuffleboard £23.25 for 30 minutes of exclusive use on a board. Sandbox VR starts at £25, and the Wednesday Play Pass is £16.95.
 
 ### Boom Battle Bar
 
 *Oxford Street, Liverpool Street, Ealing and Wandsworth · bundles from £27.50*
 
-A chain with four London sites: augmented-reality axe throwing and darts, American pool, beer and prosecco pong, crazier golf, shuffleboard and BOOM BOX karaoke booths.
+```venue-card
+What it is: Axes, darts, pool, golf and karaoke booths
+Price: Bundles from £27.50 with food and drink
+Group size: Up to 12 online
+Ages: 18+ after 7pm; axes always 18+
+Open until: 1am Friday and Saturday at Oxford Street
+Where: Oxford Street, Liverpool Street, Ealing and Wandsworth
+Booking: easy | Walk-ins welcome, booking recommended
+```
+
+A chain with four London sites. The axes and darts are augmented-reality, the pool is American, and there is beer and prosecco pong and shuffleboard too.
 
 ![Long high tables and stools under pink neon, with darts lanes along the back wall](../../assets/articles/competitive-socialising-london/boom-battle-bar.jpg)
 
 *Inside Boom Battle Bar.*
 
-The Oxford Street room, opposite the Tottenham Court Road Elizabeth line entrance, runs **to 1am on both Friday and Saturday**, with Liverpool Street open to midnight, and **walk-ins are welcome** with booking only recommended.
+The Oxford Street room, opposite the Tottenham Court Road Elizabeth line entrance, stays open later than Liverpool Street, which runs to midnight.
 
-**Strictly 18-plus after 7pm** at both central sites, under-18s welcome before that with an adult, and **axe throwing is 18-plus at every hour**. Bundles including game time, food and drink start at **£27.50 a head**. **Online booking stops at 12 people** and anything larger goes through the venue. Cancel inside 24 hours, or arrive more than 15 minutes late, and you are charged £10 a head.
+**The 7pm rule is for both central sites**, and under-18s need an adult before then. Groups of more than 12 go through the venue. Cancel inside 24 hours, or arrive more than 15 minutes late, and you are charged £10 a head.
 
 ---
 
@@ -282,7 +418,15 @@ The Oxford Street room, opposite the Tottenham Court Road Elizabeth line entranc
 
 *213–219 Camden High Street, NW1 7BT · free-roaming VR · from £19*
 
-Free-roaming VR: you walk through the space wearing the headset rather than sitting in a chair.
+```venue-card
+What it is: VR you walk through in a headset
+Price: From £19; The ISS Experience from £25
+How long: 30 to 40 minutes
+Ages: 8 and up
+Step-free: No, two flights of stairs down
+Where: 213–219 Camden High Street, NW1 7BT
+Booking: easy | Usually possible on the day
+```
 
 ![Players in VR headsets on the deck of the Titanic, rendered at sunset](../../assets/articles/competitive-socialising-london/eclipso.jpg)
 
@@ -290,21 +434,32 @@ Free-roaming VR: you walk through the space wearing the headset rather than sitt
 
 Three experiences run in rotation. **Colosseum: The Legendary Arena** is 35 minutes from £19, following a ten-year-old Roman boy through first-century Rome. **Space Explorers: The ISS Experience** is 40 minutes from £25, built from 360-degree footage actually filmed aboard the International Space Station — you walk the modules, not watch them. **Titanic: Echoes from the Past** is 30 minutes from £19.
 
-**All three are ages 8 and up.** It is a basement reached by **two flights of stairs and is not wheelchair accessible**. It holds up to 180 people, so it is usually possible to book on the day.
+It is a basement and **is not wheelchair accessible**. It holds up to 180 people.
 
 ### Moonshine Saloon, City of London
 
 *28–30 Houndsditch, EC3A 7DB · immersive cocktails · 18+ · from £38*
 
-A Prohibition saloon where you are cast as an outlaw and the barkeeps mix cocktails in front of you as part of the story. Actors work the room, there are cards and dice, and everyone is given period western dress to blend in.
+```venue-card
+What it is: Cocktails in a Prohibition saloon, in costume
+Price: £38, £48 or £54.50
+How long: 1 hour 45 minutes
+Bring: Your own spirit, unopened
+Ages: 18+ with ID
+Group size: No minimum or maximum table
+Where: 28–30 Houndsditch, EC3A 7DB
+Booking: ahead | Admission closes 15 minutes in
+```
+
+You are cast as an outlaw and the barkeeps mix cocktails in front of you as part of the story. Actors work the room, there are cards and dice, and everyone is given period western dress to blend in.
 
 ![The Moonshine Saloon frontage on Houndsditch, with a wagon wheel and sacks in the windows](../../assets/articles/competitive-socialising-london/moonshine-saloon.jpg)
 
 *Moonshine Saloon on Houndsditch.*
 
-**You bring your own spirit.** The venue asks for a 35cl bottle between two guests or 70cl between four, new, unopened and sealed. Every mixer, bitter, syrup, liqueur, juice and garnish is included in the ticket, and the bar turns your bottle into **three to four rounds** across the session. Bring wine or beer instead and they will serve that.
+**The venue asks for a 35cl bottle between two guests or 70cl between four**, new and sealed. Every mixer, bitter, syrup, liqueur, juice and garnish is included in the ticket, and the bar turns your bottle into **three to four rounds** across the session. Bring wine or beer instead and they will serve that.
 
-**Bookings last 1 hour 45 minutes** and admission closes 15 minutes after your start time. Tickets are £38 plus a £3.04 fee for the Rookie, £48 for the Bandit, £54.50 for the Outlaw. **Strictly 18-plus with ID.** There is **no minimum or maximum table size**, and groups over 30 must book through the group bookings page.
+**The three tickets are the Rookie, the Bandit and the Outlaw**, and the Rookie has a £3.04 fee on top. Groups over 30 must book through the group bookings page.
 
 ---
 
@@ -314,17 +469,27 @@ A Prohibition saloon where you are cast as an outlaw and the barkeeps mix cockta
 
 *Bedford Way, WC1H 9EU · bowling, karaoke and darts · from £45 a lane*
 
+```venue-card
+What it is: Bowling, karaoke and darts
+Price: £45 to £65 a lane an hour
+Group size: Up to six on a lane
+Arrive: 15 to 20 minutes early
+Where: Bedford Way, WC1H 9EU
+Booking: ahead | Walk-ins £10 a game, lanes not held
+Button: Read our karaoke guide | /articles/best-karaoke-london/
+```
+
 A basement bowling alley with an American diner, karaoke rooms and a bar.
 
 ![Four bowling lanes with pins set at the end](../../assets/articles/competitive-socialising-london/bloomsbury-lanes.jpg)
 
 *The lanes at Bloomsbury Lanes.*
 
-**Lanes are booked by the hour, not by the head.** One lane takes up to six players and costs **£45 an hour Sunday to Tuesday until 5pm**, £55 an hour after 5pm on those days, and £65 an hour Wednesday to Saturday. Six people splitting an off-peak lane pay £7.50 each.
+**Lanes are booked by the hour, not by the head.** A lane costs **£45 an hour Sunday to Tuesday until 5pm**, £55 an hour after 5pm on those days, and £65 an hour Wednesday to Saturday. Six people splitting an off-peak lane pay £7.50 each.
 
 Karaoke rooms hold 8 to 30 people and run **£60 to £120 an hour, half price on Mondays, Tuesdays and Sundays**. The darts oche is £30 an hour and takes six solo players or twelve in pairs, on a real board with real darts, not a screen.
 
-**Walk-ins are £10 a person a game, but lanes are not held for them.** Students pay £6.50 a game Monday to Friday until 5pm, booked in advance by email with a student ID. Arrive 15 to 20 minutes early, and note there are no bumpers on the lanes.
+**The walk-in price is per person.** Students pay £6.50 a game Monday to Friday until 5pm, booked in advance by email with a student ID. There are no bumpers on the lanes.
 
 <div data-stay-strip></div>
 
@@ -332,47 +497,70 @@ Karaoke rooms hold 8 to 30 people and run **£60 to £120 an hour, half price on
 
 *10 Stroud Green Road, N4 2DF · bowling, pool and karaoke · over-21s only after 7pm at weekends*
 
-Bowling, **14 electronic pool tables**, karaoke and a dance floor.
+```venue-card
+What it is: Bowling, pool, karaoke and a dance floor
+Price: From £9 a game, plus £1 to £5 admission
+Open until: 12.30am, or 2.30am Friday and Saturday
+Ages: Over-21s after 7pm Friday and Saturday
+Children: 50p off a game, aged 12 and under
+Where: 10 Stroud Green Road, N4 2DF
+Button: Read our karaoke guide | /articles/best-karaoke-london/
+```
+
+There are **14 electronic pool tables**.
 
 ![The Rowans Tenpin Bowl sign above its Stroud Green Road entrance](../../assets/articles/competitive-socialising-london/rowans.jpg)
 
 *Rowans on Stroud Green Road.*
 
-Bowling is **£9 a game per person before 6pm Monday to Friday**, rising to £11.50 on Friday and Saturday evenings, with the £1 shoe hire included (13 December 2026). On top of that sits an **admission fee** — £1 during the day and on Sunday to Thursday evenings, **£5 after 7pm on Friday and Saturday**. Children aged 12 and under get 50p off the game rate.
+Bowling is **£9 a game per person before 6pm Monday to Friday**, rising to £11.50 on Friday and Saturday evenings, with the £1 shoe hire included (13 December 2026). On top of that sits an **admission fee** — £1 during the day and on Sunday to Thursday evenings, **£5 after 7pm on Friday and Saturday**.
 
-**Age rules are strict.** Under-18s must leave by 10pm Sunday to Thursday and **by 7.30pm on Friday and Saturday**, and after 7pm on those two nights **only over-21s are admitted, with photo ID**. Under-12s are never admitted without an adult.
-
-Open until 12.30am Sunday to Thursday and **2.30am on Friday and Saturday**.
+**Age rules are strict.** Under-18s must leave by 10pm Sunday to Thursday and **by 7.30pm on Friday and Saturday**, and everyone needs photo ID on those two nights. Under-12s are never admitted without an adult.
 
 ### Tenpin, outer London
 
 *Acton, Bexleyheath, Croydon, Feltham and Kingston · bowling from £9.95*
 
-Five sites around the edge of London, each pairing lanes with some combination of karaoke rooms, laser tag, escape rooms, pool, table tennis and an arcade.
+```venue-card
+What it is: Bowling with an arcade, pool and laser tag
+Price: £9.95 a game online; half price Tuesdays
+How long: Roughly ten minutes a player per game
+Karaoke: £25 for 30 minutes, up to ten people
+Where: Acton, Bexleyheath, Croydon, Feltham and Kingston
+Booking: ahead | Online
+```
+
+Five sites around the edge of London, each pairing lanes with some of the other games; escape rooms and table tennis are on the list too.
 
 ![A group of bowlers leaning forward to watch a ball roll down the lane](../../assets/articles/competitive-socialising-london/tenpin.jpg)
 
 *Bowling at Tenpin.*
 
-**A game booked online is £9.95.** **Tenpin Tuesday is 50% off bowling**, Friday Frenzy is 20% off up to three games, and there are meal deals from £10 for two games and food.
+**The half-price day is called Tenpin Tuesday.** Friday Frenzy is 20% off up to three games, and there are meal deals from £10 for two games and food.
 
-Karaoke is **£25 for a 30-minute room taking up to ten people**. Laser tag is £36 for 30 minutes, and a bowling party is £13.99 a child.
+Laser tag is £36 for 30 minutes, and a bowling party is £13.99 a child.
 
-Acton opens **10am to 1am Monday to Thursday and to 2am on Friday and Saturday**, from 9am at weekends. A game takes roughly ten minutes a player.
+Acton opens **10am to 1am Monday to Thursday and to 2am on Friday and Saturday**, from 9am at weekends.
 
 ### Free table tennis: King's Cross and Merchant Square
 
 *Granary Square and Paddington Basin · free · no booking*
 
-Two central London estates keep table tennis tables that cost nothing and take no booking.
+```venue-card
+What it is: Free tables on two estates
+Price: Free, bats and balls included
+Season: All year at Merchant Square
+Where: King's Cross and Merchant Square, Paddington
+Booking: nobookings | Turn up and play
+```
 
 ![Two people playing on one of three outdoor table tennis tables beside stone steps](../../assets/articles/competitive-socialising-london/free-table-tennis-kings-cross-and-merchant-square.jpg)
 
 *Outdoor table tennis tables.*
 
-**King's Cross** has a table in **The Crossing**, the public hall of the Granary Building, with bats and balls from the PlayMade PlayPod in the UAL atrium. There are more tables on the **viaduct level outside UNIQLO in Coal Drops Yard**, where you collect the bats from the shop itself. No booking — turn up and play.
+**King's Cross** has a table in **The Crossing**, the public hall of the Granary Building, with bats and balls from the PlayMade PlayPod in the UAL atrium. There are more tables on the **viaduct level outside UNIQLO in Coal Drops Yard**, where you collect the bats from the shop itself.
 
-**Merchant Square in Paddington** has **three outdoor tables beside the canal next to Waterside House**, free to use all year round with no booking required, and free racket and ball hire from the PlayMade box at the East Plaza Steps.
+**Merchant Square in Paddington** has **three outdoor tables beside the canal next to Waterside House**, and the rackets and balls are in the PlayMade box at the East Plaza Steps.
 
 ---
 
