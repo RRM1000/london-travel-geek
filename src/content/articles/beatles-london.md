@@ -116,7 +116,13 @@ The **Official Abbey Road Shop** is on site, open **Monday to Saturday, 9.30am�
 
 ## 3 Savile Row: the rooftop concert
 
-**3 Savile Row, Mayfair.** On **30 January 1969**, the Beatles played their **last live performance** on the roof of this building, then the headquarters of their own Apple Corps and Apple Studio. The studio closed in May 1975, and the building today is private.
+```venue-card
+Don't miss: The blue plaque on the façade
+Where: 3 Savile Row, Mayfair
+Inside: Private until the exhibition planned for 2027
+```
+
+On **30 January 1969**, the Beatles played their **last live performance** on the roof of this building, then the headquarters of their own Apple Corps and Apple Studio. The studio closed in May 1975.
 
 A **blue plaque** was mounted on the façade on **5 April 2019**, the concert's 50th-anniversary year.
 
@@ -164,7 +170,16 @@ Trains run from **London Euston to Liverpool Lime Street** on **Avanti West Coas
 
 ### The Cavern Club
 
-**8–10 Mathew Street, Liverpool.** This is a rebuilt club: the original, where the Beatles played nearly 300 times between 1961 and 1963, closed in 1973 and was filled in, and the club reopened on Mathew Street in 1984. It's open **seven days a week**, with live music from **11.15am daily**. Hours: **Sunday–Wednesday 11am–midnight, Thursday 11am–1am, Friday and Saturday 11am–2am**. It's **cashless**, card or contactless only. **Single entry (18+) is £6**, or **£8.50 for an all-day, all-night pass** covering more than 12 hours of live music; under-12s go free, and 12–17s pay £3 and are admitted until 8pm with an accompanying adult. Cloakroom is £2 an item.
+```venue-card
+Don't miss: Live music from 11.15am daily
+Price: £6, or £8.50 for an all-day, all-night pass
+Opening times: From 11am; to midnight Sun–Wed, 1am Thu, 2am Fri–Sat
+Children: Under-12s free, 12–17s £3 and out by 8pm
+Good to know: Cashless, and £2 an item in the cloakroom
+Where: 8–10 Mathew Street, Liverpool
+```
+
+This is a rebuilt club: the original, where the Beatles played nearly 300 times between 1961 and 1963, closed in 1973 and was filled in, and the club reopened on Mathew Street in 1984. The £6 is for a single entry at 18 and over, and the pass covers more than 12 hours of live music. Those aged 12 to 17 need an accompanying adult. Payment is by card or contactless.
 
 ![The Cavern Club's red neon sign above its Mathew Street entrance, with band posters and its own opening-times board beside the doorway](../../assets/articles/beatles-london/cavern-club-liverpool-entrance.jpg)
 
@@ -174,7 +189,15 @@ Trains run from **London Euston to Liverpool Lime Street** on **Avanti West Coas
 
 ### The Beatles Story
 
-At the **Royal Albert Dock**, open **Sunday to Friday 9am–5.30pm (last entry 4.15pm) and Saturday 9am–6.30pm (last entry 5.15pm)**. **Adult tickets are £20**, concessions (seniors and students) £16, children aged 5–15 £11, and under-5s go free. That covers the museum, the Discovery Zone for kids (weekends and school holidays), and the on-site Fab4 cafés.
+```venue-card
+Price: £20, seniors and students £16, ages 5–15 £11
+Children: Under-5s free
+Opening times: Sun–Fri 9am–5.30pm, Saturday to 6.30pm
+Last entry: 4.15pm, Saturday 5.15pm
+Where: Royal Albert Dock, Liverpool
+```
+
+A ticket covers the museum, the Discovery Zone for kids (weekends and school holidays), and the on-site Fab4 cafés.
 
 ![The Beatles Story's brick warehouse frontage at Royal Albert Dock, with a large circular sign above the entrance and banners either side](../../assets/articles/beatles-london/beatles-story-liverpool-exterior.jpg)
 
