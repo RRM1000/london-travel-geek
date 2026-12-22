@@ -20,7 +20,7 @@ faq:
   - q: "Where is the best dim sum in London?"
     a: "Royal China on Baker Street is the benchmark, running weekend dim sum at enormous volume. A. Wong in Victoria is the only two-Michelin-starred Chinese restaurant in Europe and its dim sum lunch is much cheaper than dinner. Tao Tao Ju in Chinatown makes it fresh on site each day."
   - q: "What time is dim sum served in London?"
-    a: "Traditionally lunch, roughly 11am to 5pm, and most halls stop then. Dragon Castle at Elephant and Castle serves all day, and Yauatcha City in Broadgate is open from noon to midnight Monday to Saturday, which makes them the answer for an evening."
+    a: "Traditionally lunch, roughly 11am to 5pm, and most halls stop then. Dragon Castle at Elephant and Castle serves all day, and Yauatcha City in Broadgate is open from noon to midnight Monday to Wednesday and to 1am Thursday to Saturday, which makes them the answer for an evening."
   - q: "Where is the cheapest good dim sum in London?"
     a: "Dragon Castle at Elephant and Castle does it at about half the central mark-up, in a full-size Cantonese banqueting hall. In Chinatown, Joy King Lau and Dumplings' Legend are both well under the Soho names."
   - q: "Do I need to book dim sum?"
