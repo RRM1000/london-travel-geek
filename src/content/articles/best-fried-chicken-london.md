@@ -16,11 +16,11 @@ tags: [restaurants, cheap eats, dining, Korean restaurants, street food]
 draft: false
 faq:
   - q: "What is the best fried chicken in London?"
-    a: "Britain's only judged fried chicken competition crowned 20Ft Fried Chicken in January 2026, and 20Ft appears on no editorial list. The place named by more independent sources than any other is Good Friend in Chinatown, a Taiwanese counter no judge has given anything. Chick'N'Sours and Butchies are the only two names in both camps."
+    a: "Britain's only judged fried chicken competition crowned 20Ft Fried Chicken in January 2026, and 20Ft appears on no editorial list. Butchies and Morley's are named by the most independent sources, eight each. Chick'N'Sours and Butchies are the only two names in both camps."
   - q: "Is there a fried chicken award in the UK?"
     a: "Yes, and it is new. The Fried Chicken Championships ran its first edition in January 2026, with four judges scoring across five criteria. 20Ft Fried Chicken won, Chick'N'Sours and Butchies tied for second on identical points, and Fortune Fried Chicken came third. The next one is on 19 January 2027 at Big Penny Social in Walthamstow."
   - q: "Where is the best fried chicken in central London?"
-    a: "Good Friend on Little Newport Street, a minute from Leicester Square, is the most-cited fried chicken in the city and the easiest to reach. For Nashville-style heat, Lucky's is inside Seven Dials Market and Manna is inside Arcade on New Oxford Street. Bao on Lexington Street does the Taiwanese version as a bar snack."
+    a: "Good Friend on Little Newport Street, a minute from Leicester Square, is the most-cited fried chicken in the West End, with seven sources, and the easiest to reach. For Nashville-style heat, Lucky's is inside Seven Dials Market and Manna is inside Arcade on New Oxford Street. Bao on Lexington Street does the Taiwanese version as a bar snack."
   - q: "Where do I get Korean fried chicken in London?"
     a: "New Malden, if you are serious about it — Chick and Beers, Tongdak and Imone are all within a short walk of each other in London's Korean quarter, out on the south-western edge of the city. In the centre, CheeMc has branches in Elephant and Castle and Soho, and sells its chicken in more than ten flavours."
   - q: "Do you need to book for fried chicken in London?"
@@ -31,14 +31,14 @@ faq:
     a: "Yes. Its own site lists one place to eat in: the Corner Corner food hall in Canada Water, open Thursday to Saturday from noon to 10pm and Sunday from noon to 8pm, and closed Monday to Wednesday. The brand also cooks in other venues as residencies and runs delivery kitchens across London."
 ---
 
-Ask who fries the best chicken in London and you get two answers that do not overlap.
+Ask who fries the best chicken in London and you get two answers.
 
-Britain's only judged fried chicken competition ran for the first time in January 2026 and gave the title to **20Ft Fried Chicken**, a West End operation that appears on **no editorial list**. The place named by more independent sources than anything else in the city is **Good Friend**, a Taiwanese counter in Chinatown that has never won anything.
+Britain's only judged fried chicken competition ran for the first time in January 2026 and gave the title to **20Ft Fried Chicken**, a West End operation that appears on **no editorial list**. The two places named by the most independent sources, eight each, are **Butchies**, joint second in that competition, and **Morley's**, the south London chicken shop.
 
 > 💡 **The Short Version.**
-> **The best fried chicken in London has two answers: 20Ft Fried Chicken off Oxford Street won Britain's only judged fried chicken championship, and Good Friend in Chinatown is the place the most independent sources name.** For chicken tenders, go to Butchies.
+> **The best fried chicken in London has two answers: 20Ft Fried Chicken off Oxford Street won Britain's only judged fried chicken championship, and Butchies and Morley's are the two that the most independent sources name.** For chicken tenders, go to Butchies.
 > - **The champion:** **20Ft Fried Chicken** on Holles Street, which won the Fried Chicken Championships 2026 with its hot chicken burger. It also has a counter at Market Halls Paddington.
-> - **The Chinatown counter:** **Good Friend** on Little Newport Street, for popcorn chicken shaken with up to twelve seasoning powders. There is nearly always a queue, and it moves fast.
+> - **The Chinatown counter:** **Good Friend** on Little Newport Street (seven sources), for popcorn chicken shaken with up to twelve seasoning powders. There is nearly always a queue, and it moves fast.
 > - **Joint second:** **Butchies** in Shoreditch (eight sources), where Time Out says the tenders are the better order than the sandwich.
 > - **Also joint second:** **Chick'N'Sours** at Corner Corner in Canada Water (seven sources), open Thursday to Sunday.
 > - **The chicken shop:** **Morley's** (eight sources), for the spicy wings, with branches from Edmonton to Brick Lane.
@@ -156,7 +156,7 @@ Our [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) 
 
 ## The ones the sources agree on
 
-### Good Friend — the most-cited fried chicken in London
+### Good Friend — Taiwanese popcorn chicken in Chinatown
 
 *£ · 14 Little Newport Street, WC2H 7JJ · 1 min from Leicester Square · Cited by 7 sources*
 
@@ -172,7 +172,7 @@ Booking: walk-in | Usually a queue, which moves fast
 
 *Good Friend, Little Newport Street.*
 
-**Seven independent sources — five mastheads and two YouTube channels — name this Taiwanese counter, more than anything else in the city.** No judge has given it anything.
+**Seven independent sources — five mastheads and two YouTube channels — name this Taiwanese counter.** No judge has given it anything.
 
 **Popcorn chicken** is boneless, bite-size, fried dark, then shaken with a seasoning from a bar of **up to twelve powders**. Plum and chilli is the one two sources single out.
 
