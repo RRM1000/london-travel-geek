@@ -79,6 +79,7 @@ Arranged by **what you are buying**: the historic claim, the room, the spectacle
 
 ```venue-card
 What to order: The stand, from caviar to scones
+Price: £90 and over
 Tea list: More than 120 teas
 Where: The former US Embassy, Grosvenor Square
 Button: Visit the website | https://www.rosewoodhotels.com/en/the-chancery-rosewood/dining
@@ -98,6 +99,7 @@ The room, Jacqueline, sits inside the **former US Embassy on Grosvenor Square**,
 
 ```venue-card
 What to order: Michel Roux and Andrew Gravett's sweets
+Price: £90 and over
 Dress code: Smart casual, no sportswear or flip-flops
 Live piano: 1pm to 7pm
 Vegan and gluten-free: Full versions of the menu
@@ -167,6 +169,7 @@ With rosé it is £125. The festive menu replaces the standard one from 3 Novemb
 
 ```venue-card
 What to order: The tea first, then warm scones
+Price: £90 and over
 Savouries: Suffolk ham with piccalilli, smoked salmon
 Where: Fourth floor of Fortnum & Mason, Piccadilly
 ```
@@ -189,6 +192,7 @@ Savouries are British and specific: **Suffolk cured ham with piccalilli**, rare 
 
 ```venue-card
 What to order: Dorrington ham and truffle sandwiches
+Price: £90 and over
 Included: A glass of Veuve Clicquot
 Live piano: Through the afternoon
 Where: The Promenade, The Dorchester, Mayfair
@@ -208,6 +212,7 @@ The champagne is poured tableside. Sandwiches run to **Dorrington ham with truff
 
 ```venue-card
 What to order: The hotel's signature scones
+Price: £90 and over
 Tea served: Daily, noon to 6.45pm
 Twilight Tea: 6pm to 9.30pm
 Dress code: Elegant, no jacket-and-tie rule
@@ -230,6 +235,7 @@ The **Twilight Tea** is a separate sitting for anyone who would rather have it a
 
 ```venue-card
 What to order: The Bridgerton tea
+Price: £90 and over
 Room: The Céleste dining room, under a glass dome
 Nearest station: Hyde Park Corner
 ```
@@ -270,6 +276,7 @@ With champagne it is £129 Monday to Thursday and £139 Friday to Sunday.
 
 ```venue-card
 What to order: Scones with rose petal jelly
+Price: £90 and over
 Tea served: Daily, 12pm to 7.30pm
 Tea pairing: Champagne, sake, beer or sparkling tea
 Festive tea: "A Christmas Wish", Christmas 2026
@@ -300,6 +307,7 @@ The Christmas 2026 menu comes with a Peter Pan-inspired children's tea. Ask for 
 
 ```venue-card
 What to order: Warm scones with clotted cream
+Price: £90 and over
 Good for: A quiet room, armchairs and no theme
 Where: 4 min from Green Park
 ```
@@ -338,6 +346,7 @@ The champagne is Billecart-Salmon, and the festive menu started on 9 November 20
 
 ```venue-card
 What to order: The British-garden stand, standard or vegan
+Price: £90 and over
 Tea served: Daily, midday to 4pm
 Dress code: Smart casual
 Children: All ages welcome
@@ -413,6 +422,7 @@ Taken in the light-filled **Berkeley Café**, or at the **Chef's Counter** if yo
 
 ```venue-card
 What to order: Sweets built to match the yellow room
+Price: £90 and over
 Tea served: Mon–Thu noon to 4pm, Fri–Sun 11am to 4.30pm
 On the walls: Jonathan Baldock's Mask series
 Where: The Gallery at Sketch, Mayfair
@@ -434,6 +444,7 @@ The **egg-shaped lavatory pods** upstairs remain.
 
 ```venue-card
 What to order: Maxence Blondelle's festive tea
+Price: £90 and over
 Tea served: Daily, noon to 5.30pm
 Dress code: Smart casual
 Live piano: During tea
@@ -464,6 +475,7 @@ Menus built around something other than a cake stand.
 
 ```venue-card
 What to order: The Operation Mincemeat tea
+Price: £90 and over
 Tea served: Daily, 12pm to 5.30pm
 Theme runs: Until late April 2027
 Children: Gruffalo tea for ages 1 to 12
@@ -480,6 +492,7 @@ The Old War Office was Britain's military headquarters for most of the twentieth
 
 ```venue-card
 What to order: The Mad Hatter's Afternoon Tea
+Price: £90 and over
 Theme: Alice in Wonderland
 Where: The courtyard or the Long Bar, Fitzrovia
 ```
@@ -493,6 +506,7 @@ The Infatuation: "we were initially sceptical… but it's actually pretty fun." 
 *£££ · the Grand Saloon · Cited by 3 sources · Award of Excellence 2026 · #19 of 28, Time Out*
 
 ```venue-card
+Price: Under £90
 Good for: Pairing with a matinée
 Where: The Grand Saloon, Covent Garden
 ```
