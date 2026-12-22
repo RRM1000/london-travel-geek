@@ -72,13 +72,20 @@ Brixton and Peckham carry most of this list. The [Peckham area guide](/articles/
 
 *£ · Brixton Village, Coldharbour Lane, SW9 8PR · Cited by 7 sources*
 
+```venue-card
+What to order: A roti, or jerk chicken with rice and peas
+Price: Under £15 a head
+Where: Brixton Village, Coldharbour Lane, SW9 8PR
+Booking: ahead
+```
+
 ![The yellow and green shopfront of Fish, Wings & Tings in Brixton Village, with two chefs working in the open kitchen behind the window and a chalkboard listing jerk chicken, rotis and cod fish fritters](../../assets/articles/best-caribbean-restaurants-london/fish-wings-tings.jpg)
 
 *The shopfront, in Brixton Village.*
 
 **Brian Danclair**, born in Trinidad, opened it in 2012. Seven sources name it, more than anything else in this pass, and two of them are YouTube channels rather than magazines.
 
-The cooking is **Trinidad and Tobago street food** reworked as sit-down plates. Order a **roti** — curried chicken, mutton, prawn or boneless fish, with potatoes, chickpeas and pumpkin — or **jerk chicken** with tamarind barbecue sauce, rice and peas. **Reggae wings** with pineapple and mango chutney and **fish fritters** come as small plates. It takes bookings.
+The cooking is **Trinidad and Tobago street food** reworked as sit-down plates. A **roti** comes with curried chicken, mutton, prawn or boneless fish, and potatoes, chickpeas and pumpkin; the **jerk chicken** has tamarind barbecue sauce. **Reggae wings** with pineapple and mango chutney and **fish fritters** come as small plates.
 
 The same market also has **Danclair's Kitchen**, named by four sources, which opened in August 2021 and serves sharing plates from the Caribbean, Europe and the Americas, and **Veg and Tings**, a plant-based Caribbean menu that is open Tuesday to Sunday and closed Monday. It takes walk-ins and takeaway, with no reservations.
 
@@ -86,73 +93,133 @@ The same market also has **Danclair's Kitchen**, named by four sources, which op
 
 *££ · Market Place Food Hall, Victoria Place Shopping Centre, SW1W 9SJ, and 2A Lamb Street, Spitalfields Market, E1 6EA · Cited by 6 sources · [limin.co.uk](https://limin.co.uk)*
 
+```venue-card
+What to order: Doubles, £12, or curry goat, £18
+Price: £12 to £18 a dish
+Victoria: Daily, 11am to 9pm
+Spitalfields: Mon–Tue and Fri 12pm to 3pm, Wed–Thu to 6pm, Sat to 7pm, Sun to 5pm
+Where: Market Place Food Hall, Victoria Place; also 2A Lamb Street, Spitalfields Market
+Booking: easy | Through the food hall, for shared seating
+Button: Visit the website | https://limin.co.uk
+```
+
 ![A wooden table shot from above covered in Caribbean dishes - grilled corn, wings, a curry, fried plantain, macaroni pie, fritters and small bowls of sauces - with a dozen hands reaching across it](../../assets/articles/best-caribbean-restaurants-london/limin-spread.jpg)
 
 *Limin's spread.*
 
-**Trinidad-born chef Sham Mahabir and James Togut started Limin as a pop-up in 2018.** It spent its South Bank years at Gabriel's Wharf, which closed in September 2026 to make way for redevelopment. It is now in **Market Place Food Hall at Victoria Place Shopping Centre** (food served daily 11am to 9pm), and from 12 November 2026 at a takeaway stall at **2A Lamb Street, Spitalfields Market**.
+**Trinidad-born chef Sham Mahabir and James Togut started Limin as a pop-up in 2018.** It spent its South Bank years at Gabriel's Wharf, which closed in September 2026 to make way for redevelopment. It is now in the food hall at **Victoria Place Shopping Centre**, and since 12 November 2026 has had a takeaway stall at **Spitalfields Market**.
 
-Order the **doubles** at £12, **curry goat** at £18 or **BBQ jerk chicken** at £14. At Victoria you book through the food hall's OpenTable page, for shared food-hall seating rather than a Limin-only table. The Spitalfields stall is open Monday and Tuesday 12pm to 3pm, Wednesday and Thursday 12pm to 6pm, Friday 12pm to 3pm, Saturday 12pm to 7pm and Sunday 12pm to 5pm (as listed on 1 December 2026).
+The other order is the **BBQ jerk chicken** at £14. Victoria's bookings are on the food hall's OpenTable page, and don't get you a Limin-only table. The Spitalfields hours are as listed on 1 December 2026.
 
 ### Buster Mantis — under the arches, with an events space attached
 
 *££ · 3-4 Resolution Way, Deptford, SE8 4NT · Cited by 5 sources*
 
+```venue-card
+What to order: The Sunday roast
+Price: £15 to £30 a head
+Opening times: Thu from 6pm, Fri 6pm to 2am, Sat 5pm to 2am, Sun 1.30pm to 6pm
+Closed: Monday to Wednesday
+Good for: DJs and dancing at weekends
+Where: 3–4 Resolution Way, by Deptford station
+Booking: ahead | Online; up to eight for the roast
+```
+
 ![Two plates of Caribbean Sunday roast - glazed jerk chicken over rice and peas with roast potatoes, greens, gravy and a Yorkshire pudding - with a glass of red wine alongside](../../assets/articles/best-caribbean-restaurants-london/buster-mantis-roast.jpg)
 
 *Buster Mantis's Sunday roast.*
 
-In the **railway arches beside Deptford station**, and it is a **bar, restaurant and events space** in one, with DJs and dancing until 2am at weekends.
+In the **railway arches beside Deptford station**, and it is a **bar, restaurant and events space** in one.
 
-**Closed Monday to Wednesday**, open Thursday from 6pm, Friday 6pm to 2am, Saturday 5pm to 2am, and Sunday 1.30pm to 6pm for the roast only. It takes bookings online, up to eight people for the roast.
+On Sunday it serves the roast only.
 
 ### Jam Delish — entirely vegan, and five sources agree
 
 *££ · 1 Tolpuddle Street, Islington, N1 0XT · Cited by 5 sources*
 
+```venue-card
+What to order: BBQ jerk plantain fries and the curry "goat"
+Price: £15 to £30 a head
+Opening times: Tue–Thu from 5pm, Fri–Sat to 11pm, Sun 12pm to 9pm
+Closed: Monday
+Good for: Vegans, as everything is
+Where: 1 Tolpuddle Street, under 5 min from Angel
+Booking: ahead
+```
+
 ![A plate of vegan Caribbean food - a curry with carrot and dumplings in a black bowl, beside rice and peas topped with fried plantain and steamed cabbage](../../assets/articles/best-caribbean-restaurants-london/jam-delish-curry.jpg)
 
 *Jam Delish's curry, with rice and peas.*
 
-A **100% vegan** Caribbean restaurant and cocktail bar at 1 Tolpuddle Street, under five minutes' walk from Angel station. It won Best Caribbean Restaurant at the FACT Dining Awards London 2025.
+A **100% vegan** Caribbean restaurant and cocktail bar. It won Best Caribbean Restaurant at the FACT Dining Awards London 2025.
 
-**BBQ jerk plantain fries**, brown stew oyster mushrooms on plantain cornbread, and a curry "goat" that contains no goat. Time Out names it their pick for vegan Caribbean outright.
+There are brown stew oyster mushrooms on plantain cornbread, and the curry "goat" contains no goat. Time Out names it their pick for vegan Caribbean outright.
 
-It takes bookings, which most of this page does not, and is **closed Monday**. Tuesday to Thursday it opens at 5pm, Friday and Saturday run to 11pm, and Sunday is 12pm to 9pm. It delivers through Deliveroo, Uber Eats and Just Eat.
+It delivers through Deliveroo, Uber Eats and Just Eat.
 
 ### Ma Petite Jamaica — London's first Caribbean diner
 
 *££ · Camden and Shoreditch · Cited by 4 sources*
 
-Two sites built on **jerk chicken and rum cocktails** with sweet potato and pumpkin fritters alongside: **4 Inverness Street, Camden** and **130–132 Curtain Road, Shoreditch**. It bills itself as London's first Caribbean diner. Both book online, and Saturday and Sunday bring a two-course bottomless brunch from 1pm with 90 minutes of rum punch or prosecco.
+```venue-card
+What to order: Jerk chicken and a rum cocktail
+Price: £15 to £30 a head
+Camden: Mon–Thu 1pm to 9pm, Fri 1pm to 11pm, Sat–Sun 12pm to 11pm
+Shoreditch: Mon–Fri from 5pm, Sat–Sun 12pm to 11pm
+Where: 4 Inverness Street, Camden; 130–132 Curtain Road, Shoreditch
+Booking: ahead | Online
+```
 
-**The one to pick if you want a table rather than a counter.** Camden is open 1pm to 9pm Monday to Thursday, 1pm to 11pm Friday and 12pm to 11pm at weekends; Shoreditch opens at 5pm Monday to Friday (to 11pm, midnight on Friday) and 12pm to 11pm at weekends, with the kitchen closing half an hour earlier (correct as of 1 December 2026).
+Sweet potato and pumpkin fritters come alongside. It bills itself as London's first Caribbean diner. Saturday and Sunday bring a two-course bottomless brunch from 1pm with 90 minutes of rum punch or prosecco.
+
+**The one to pick if you want a table rather than a counter.** On weekdays Shoreditch closes at 11pm, or midnight on Friday, and its kitchen closes half an hour earlier (hours correct as of 1 December 2026).
 
 ### Ewart's — the one the magazines have missed
 
 *£ · Gillett Square, Dalston, N16 8AZ · Cited by 4 sources*
 
+```venue-card
+What to order: Jerk chicken
+Price: Under £15 a head
+Seats: A couple, outside
+Where: Gillett Square, Dalston, N16 8AZ
+Booking: none | Mostly takeaway
+```
+
 Four sources name it and **only one is a masthead** — the rest are a food blog and two YouTube channels.
 
-**It is a smoking drum in the middle of Gillett Square**, not a dining room. The Infatuation describes reggae and the cracking of tinnies as the permanent soundtrack. **Jerk chicken** is what it does, mostly as takeaway, with a couple of outside seats. It is also on Deliveroo and Uber Eats.
+**It is a smoking drum in the middle of Gillett Square**, not a dining room. The Infatuation describes reggae and the cracking of tinnies as the permanent soundtrack. It is also on Deliveroo and Uber Eats.
 
 ### Maureen’s — a home kitchen run as a restaurant
 
 *£ · 52 Railton Road, Brixton, SE24 0LF · Cited by 3 sources*
 
-**Maureen runs her Brixton home kitchen as a Jamaican restaurant**, and takeaway is the main trade.
+```venue-card
+What to order: Fried chicken
+Price: Under £15 a head
+Closed: Sunday and Monday
+Where: 52 Railton Road, Brixton, SE24 0LF
+Booking: none | Mostly takeaway
+```
 
-The fried chicken is what people write about: drumsticks and thighs, golden and jagged, stripped to the bone. It trades as Maureen's Brixton Kitchen, and takeaway is the main trade. **Closed Sunday and Monday** (as listed on 1 December 2026).
+**Maureen runs her Brixton home kitchen as a Jamaican restaurant.**
+
+The fried chicken is what people write about: drumsticks and thighs, golden and jagged, stripped to the bone. It trades as Maureen's Brixton Kitchen. Its closing days are as listed on 1 December 2026.
 
 ### Roti Joupa — Trinidadian roti, three branches
 
 *£ · Stratford, Finsbury Park and Shepherd's Bush · Cited by 4 sources*
 
-**Time Out's pick for Trinidadian cooking**, with branches in Finsbury Park, Shepherd's Bush and Stratford.
+```venue-card
+What to order: A roti and a wedge of macaroni pie
+Price: Under £15 a head
+Where: Stratford, Finsbury Park and Shepherd's Bush
+Booking: none | Takeaway; order online
+```
+
+**Time Out's pick for Trinidadian cooking**, with nowhere to linger.
 
 The range runs from **channa-packed baras** through rotis The Infatuation calls newborn-sized to wedges of **macaroni pie** with sweet tamarind sauce poured over.
-
-**It is a takeaway operation**, with nowhere to linger; the site takes online orders.
 
 **Roti Stop**, named by four sources as well, is the other name to know for the same food: a tiny Trinidadian takeaway at 36B Stamford Hill, N16 6XZ, by Stoke Newington station, doing curried rotis and doubles with a strong vegetarian and vegan list.
 
