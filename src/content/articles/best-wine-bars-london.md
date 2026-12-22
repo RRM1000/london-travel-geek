@@ -71,37 +71,59 @@ This guide instead ranks the rooms that independent sources keep naming.
 
 *££ · 125 Queens Road, SE15 2ND · Peckham · Cited by 8 sources*
 
+```venue-card
+What to drink: French and Spanish bottles
+What to eat: A new Spanish-leaning menu each month
+Price: ££
+Opening times: Tue to Fri 5.30pm to 11pm, Sat from 1pm
+Where: 125 Queens Road, SE15 2ND · Peckham
+Booking: ahead | Online
+```
+
 ![The dining room at Peckham Cellars, light wood tables laid with wine glasses and a teal bar, with PECKHAM lettering across the window onto Queens Road](../../assets/articles/best-wine-bars-london/peckham-cellars.jpg)
 
 *Peckham Cellars, Queens Road.*
 
-A wine bar and bistro founded in 2019 by three friends. The head chef, Pablo Urain Alfonso, trained in San Sebastian and writes a new seasonal menu each month with a focus on Spain. The list is European, built round France and Spain, with organic and sustainable producers. Bottles are sold to take away as well as poured.
-
-**Open Tuesday to Friday 5.30pm to 11pm and Saturday 1pm to 11pm.** Bookings are taken online.
+A wine bar and bistro founded in 2019 by three friends. The head chef, Pablo Urain Alfonso, trained in San Sebastian, and the menu is seasonal. The list is European, with organic and sustainable producers. Bottles are sold to take away as well as poured.
 
 ### Bar Crispin — low-intervention wine, and not a cocktail bar
 
 *££ · Soho · Cited by 8 sources*
 
+```venue-card
+What to drink: Low-intervention wine from rare grapes
+What to eat: Comté gougères and crab rarebit
+Price: ££
+Opening times: Noon to 9.30pm, Sunday 1pm to 9pm
+Where: 19 Kingly Street, Soho
+Booking: ahead | Up to six; larger groups separately
+```
+
 ![The green shopfront of Bar Crispin at 19 Kingly Street, with planted window boxes, a by-the-glass chalkboard and laid tables outside on the pavement](../../assets/articles/best-wine-bars-london/bar-crispin.jpg)
 
 *Bar Crispin, Kingly Street.*
 
-A pocket-sized bar where wine comes first. The list, curated by Daniel Ilsley, is mostly European and **focuses on low-intervention producers, many organic or biodynamic, with a particular reverence for rare grape varieties**. Food is snack-led — **Comté gougères with pickled walnut ketchup, monkfish crudo, crab rarebit, lamb skewers**.
+A pocket-sized bar where wine comes first. The list, curated by Daniel Ilsley, is mostly European, and many of the producers are organic or biodynamic. Food is snack-led: the gougères come with pickled walnut ketchup, and there are **monkfish crudo and lamb skewers**.
 
-**It takes bookings, for up to six**, with a separate process for groups of seven and over — and it is open **seven days, noon to 9.30pm Monday to Saturday and 1pm to 9pm on Sunday**. 19 Kingly Street, on the Carnaby side of Soho.
+Kingly Street is on the Carnaby side of Soho.
 
 ### Diogenes the Dog — the one with no Champagne
 
 *££ · 96 Rodney Road, SE17 1BG · Walworth · Cited by 8 sources*
 
+```venue-card
+What to drink: Wine from Canada, Texas or Taiwan
+Price: ££
+Opening times: Tue and Wed from 5pm, noon Thu and Fri, 11am weekends
+Open until: 11pm, 10pm Sunday
+Where: 96 Rodney Road, SE17 1BG · Walworth
+```
+
 ![Floor-to-ceiling wine racks packed with bottles along a bare brick wall at Diogenes the Dog, with a small round table and bar stools on a wooden floor](../../assets/articles/best-wine-bars-london/diogenes-the-dog.jpg)
 
 *Diogenes the Dog's wine racks.*
 
-**Its list has no Champagne.** It leans on wine from Canada, Texas, Poland, the Czech Republic and Taiwan instead. There is a bottle shop online as well, and a discretionary service charge is added to all tables.
-
-**Open Tuesday to Sunday** — Tue–Wed 5–11pm, Thu–Fri noon–11pm, Sat 11am–11pm, Sun 11am–10pm.
+**Its list has no Champagne.** It leans on less usual places instead, Poland and the Czech Republic among them. There is a bottle shop online as well, and a discretionary service charge is added to all tables.
 
 ---
 
@@ -113,81 +135,165 @@ A pocket-sized bar where wine comes first. The list, curated by Daniel Ilsley, i
 
 *££ · Bermondsey · Cited by 7 sources*
 
-The restaurant sits in the warehouse of the importer **Gergovie Wines**, and the food is built on British produce and its proximity to the continent.
+```venue-card
+What to drink: Gergovie Wines, from its own warehouse
+What to eat: British produce, cooked with the continent in mind
+Price: ££
+Dinner: Wednesday to Saturday
+Lunch: Thursday to Saturday
+Where: 40 Maltby Street, Bermondsey
+Booking: nobookings | Turn up and wait
+```
 
-**It does not take reservations at all** — you turn up and wait. **Dinner runs Wednesday to Saturday and lunch Thursday to Saturday only.** The wine shop is open Wednesday to Saturday for off-sales.
+The restaurant sits in the importer's warehouse.
+
+The wine shop is open Wednesday to Saturday for off-sales.
 
 ### The Winemakers Club — the table is yours all evening
 
 *££ · 41A Farringdon Street, EC4A · Cited by 7 sources*
 
-Wine shop, bar and importer at once, in the Victorian arches beneath the Holborn Viaduct, a site that served as a wine cellar for more than 150 years. By day the vaults are the importer's office, warehouse and shop; at night they become a candle-lit wine bar. The list changes constantly and mixes the wines it imports from small, mostly organic and low-intervention growers with bottles from other importers, plus a little old Bordeaux, Burgundy, Port and Madeira.
+```venue-card
+What to drink: Small growers' wines, imported by the bar
+What to eat: Cheese, charcuterie and a raclette toastie
+Price: ££
+Atmosphere: Candle-lit Victorian arches
+Groups: Up to 15; six or more book by email
+Where: 41A Farringdon Street, EC4A
+Booking: easy | Space is always kept for walk-ins
+```
 
-The food is built for the glass: boards of cheese (from Mons) and charcuterie (from Cobble Lane Cured), plus mortadella, duck rillette, sardine pâté and a raclette toastie, with bread from St. John's Bakery.
+Wine shop, bar and importer at once, in the Victorian arches beneath the Holborn Viaduct, a site that served as a wine cellar for more than 150 years. By day the vaults are the importer's office, warehouse and shop; at night they become a wine bar. The list changes constantly and mixes its own imports, mostly organic and low-intervention, with bottles from other importers, plus a little old Bordeaux, Burgundy, Port and Madeira.
 
-**Book and the table is yours for the whole evening.** Space is always kept for walk-ins, but it gets busy, especially midweek; groups of up to 15 can be seated, and bookings for six or more go by email.
+The food is built for the glass: the cheese is from Mons and the charcuterie from Cobble Lane Cured, and there are mortadella, duck rillette and sardine pâté too, with bread from St. John's Bakery.
+
+**Book and the table is yours for the whole evening.** It gets busy, especially midweek.
 
 ### Noble Rot — walk-in bars attached to restaurants
 
 *££–£££ · Bloomsbury, Soho and Mayfair · Cited by 6 sources*
 
+```venue-card
+What it is: Wine-led restaurants with walk-in bars
+Price: ££–£££
+Opening times: Bloomsbury bar noon to 11pm, Monday to Saturday
+Bar food: 4pm to 9.30pm in Bloomsbury
+Dogs: In the bars and on the terraces
+Where: Bloomsbury, Soho and Mayfair
+Booking: walk-in | The dining rooms run on bookings
+```
+
 ![The dark green and gold frontage of Noble Rot at night, lettered Noble Rot Wine Bar, with WINE BAR etched on one window and RESTAURANT on the other and tables on the pavement](../../assets/articles/best-wine-bars-london/noble-rot.jpg)
 
 *Noble Rot.*
 
-Three branches, and they are best understood as **wine-led restaurants, not wine bars**: the dining rooms run on bookings, and the Soho branch has no bar at all. **Bloomsbury and Mayfair both keep dedicated bar spaces that are walk-in only**, so you can drink there without a reservation. In Bloomsbury the wine bar is the front room of a Lamb's Conduit Street townhouse, open for drinks from noon to 11pm Monday to Saturday and closed on Sundays, with a bar food menu from 4pm to 9.30pm and a terrace that is also walk-in only. Mayfair's two bars and part of its terrace keep space back for walk-ins too, and dogs are welcome in the bars and on the terraces at both.
+Of the three branches, the Soho one has no bar at all. **Bloomsbury and Mayfair both keep dedicated bar spaces that are walk-in only**, so you can drink there without a reservation. In Bloomsbury the wine bar is the front room of a Lamb's Conduit Street townhouse, closed on Sundays, with a terrace that is also walk-in only. Mayfair's two bars and part of its terrace keep space back for walk-ins too.
 
 ### Half Cut Market — restaurant, wine bar and shop on York Way
 
 *££ · 396 York Way, N7 9LW · Cited by 6 sources*
 
-A restaurant, wine bar and shop open Tuesday to Saturday, with wine to take away whenever it is open. The menu changes with the produce, built around seasonal vegetables and grilled meat from the Ethical Butcher. The shop and bar open at 5pm Tuesday to Thursday and 4pm on Friday and Saturday; the kitchen runs 5.30pm to 9.30pm.
+```venue-card
+What to drink: Wine from the shop, or to take away
+What to eat: Seasonal vegetables and grilled meat
+Price: ££; two courses £24 on Tue and Wed
+Opening times: From 5pm Tue to Thu, 4pm Fri and Sat
+Kitchen: 5.30pm to 9.30pm
+Where: 396 York Way, N7 9LW
+Booking: ahead
+```
 
-**It takes bookings, and there is a set menu on Tuesdays and Wednesdays: two courses £24, three for £28.**
+The menu changes with the produce, and the meat is from the Ethical Butcher.
+
+**On the Tuesday and Wednesday set menu, three courses are £28.**
 
 ### The 10 Cases — ten cases of any wine, and a walk-in cave
 
 *££ · 16–18 Endell Street, WC2H 9BD · Covent Garden · Cited by 5 sources*
 
-Two halves: a bistrot à vin serving modern Franco-European food, and a *cave à vin* for wine with cheese and charcuterie. It only ever orders 10 cases of any wine, hence the name.
+```venue-card
+What to drink: Any wine, never more than 10 cases of it
+What to eat: Franco-European food, or cheese and charcuterie
+Price: ££
+Opening times: From noon, Monday to Saturday
+Where: 16–18 Endell Street, WC2H 9BD · Covent Garden
+Booking: easy | Bistrot books; the cave is for walk-ins
+```
 
-**The cave is reserved for walk-ins; the bistrot takes reservations.** Open from noon Monday to Saturday, closed Sunday.
+Two halves: a bistrot à vin with the modern cooking, and a *cave à vin* for wine with cheese and charcuterie.
 
 ### Dan's — no bookings, and it spills onto the street
 
 *£–££ · 2–4 Tottenham Road, Dalston, N1 4BZ · Cited by 5 sources*
 
-A candlelit room of mismatched vintage wooden furniture, where groups of friends sit or lean with a glass, and a dog-friendly neighbourhood bar from the founder of Natty Boy Wines. **Order from the chalkboard**, which describes each wine in plain terms, a "summery white" or an "easy red", so nobody needs the vocabulary; bar snacks sit alongside. **No reservations**: its own advice is to rock up early, and it spills out onto the street when the weather allows. Star Wine List records that bottles are sold at retail prices as well as for drinking on site. Time Out also points to Sidepiece, a 15-seat restaurant next door.
+```venue-card
+What to drink: Whatever the chalkboard says
+What to eat: Bar snacks
+Price: £–££
+Arrive: Early
+Dogs: Welcome
+Where: 2–4 Tottenham Road, N1 4BZ · Dalston
+Booking: nobookings
+```
+
+A candlelit room of mismatched vintage wooden furniture, where groups of friends sit or lean with a glass, from the founder of Natty Boy Wines. **The chalkboard** describes each wine in plain terms, a "summery white" or an "easy red", so nobody needs the vocabulary. The crowd spills out onto the street when the weather allows. Star Wine List records that bottles are sold at retail prices as well as for drinking on site. Time Out also points to Sidepiece, a 15-seat restaurant next door.
 
 ### Bar Levan — natural wine, thirty seconds from the station
 
 *££ · Peckham · Cited by 5 sources*
 
-Natural wine and small plates, **less than a minute's walk from Peckham Rye station** on Blenheim Grove. The list is organic and biodynamic wine from across Europe, plus a short aperitif list and a mezcal selection. Food is a Parisian-style wine-bar menu of snacks and small plates, such as shallot tarte tatin or bavette and frites to share. Seating mixes regular tables with a counter and kitchen-counter stools, all on high stools. It takes bookings for up to six online and holds back space for walk-ins, running Tuesday to Thursday 5pm to midnight, Friday from 5pm and Saturday from 3pm.
+```venue-card
+What to drink: Organic and biodynamic European wine
+What to eat: Shallot tarte tatin, or bavette and frites
+Price: ££
+Opening times: From 5pm Tue to Fri, 3pm Sat
+Seats: High stools throughout
+Where: Blenheim Grove · by Peckham Rye station
+Booking: easy | Up to six online, space kept for walk-ins
+```
+
+The bar is **less than a minute's walk from the station**. Beside the natural wine are a short aperitif list and a mezcal selection. Food is a Parisian-style wine-bar menu of snacks and small plates; the bavette is to share. Seating mixes tables with a counter and a kitchen counter. It closes at midnight Tuesday to Thursday.
 
 ### Gordon's Wine Bar — a candlelit cellar, and no reservations
 
 *££ · 47 Villiers Street, WC2N 6NE · Between Charing Cross and Embankment · Cited by 6 sources*
 
+```venue-card
+The room: A vaulted cellar, open since 1890
+What to drink: Sherry and port from the barrel
+Price: ££
+Outside: Heated awnings all year
+Where: 47 Villiers Street, WC2N 6NE · Charing Cross or Embankment
+Booking: nobookings | Turn up early
+```
+
 ![The vaulted candlelit cellar at Gordon's Wine Bar, blackened rough stone ceiling low overhead, candles stuck in bottles on wooden tables with people drinking](../../assets/articles/best-wine-bars-london/gordons-wine-bar.jpg)
 
 *Gordon's Wine Bar's cellar.*
 
-Gordon's, established 1890, is thought to be the oldest wine bar in London. The cellar is vaulted and candlelit, the walls are covered in old photographs and newspaper clippings, and **old oak barrels of sherry and port** sit behind the bar.
+Gordon's is thought to be the oldest wine bar in London. The cellar is candlelit, the walls are covered in old photographs and newspaper clippings, and **old oak barrels of sherry and port** sit behind the bar.
 
-> ⚠️ **It takes no reservations at all.** Its own advice is to turn up early and speak to staff on arrival. **The outdoor seating runs under heated awnings all year.**
+> ⚠️ **Speak to staff when you arrive.** That is Gordon's own advice, since no table can be reserved.
 
 ### Lady of the Grapes — every wine on the list made by a woman
 
 *££ · Covent Garden and London Bridge · Cited by 5 sources*
 
+```venue-card
+What to drink: Wine made only by women
+What to eat: Modern French cooking
+Price: ££
+Where: Covent Garden and London Bridge
+Booking: ahead | Both sites
+```
+
 ![Shelves of wine bottles reaching to the ceiling behind the counter at Lady of the Grapes, with jars and preserves below and a candlelit table in front](../../assets/articles/best-wine-bars-london/lady-of-the-grapes.jpg)
 
 *Lady of the Grapes.*
 
-**Every wine on the list is made by a female winemaker**, and the selection is organic, biodynamic and minimal-intervention.
+The selection is organic, biodynamic and minimal-intervention.
 
-The cooking is modern French. Two sites — the **Covent Garden** room is a wine bar and restaurant together, and **London Bridge**, near Borough Market, is the restaurant, with a second bar called Forbidden Fruit alongside it. **Both take bookings.**
+The **Covent Garden** room is a wine bar and restaurant together, and **London Bridge**, near Borough Market, is the restaurant, with a second bar called Forbidden Fruit alongside it.
 
 ---
 
