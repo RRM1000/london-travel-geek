@@ -177,9 +177,17 @@ Several hostels discount their own sites:
 
 ### [Wombat's City Hostel](hotel:wombats-city-hostel-london) — book this one
 
-7 Dock Street, E1 8LL, between Shadwell DLR and Aldgate East, ten minutes' walk from Tower Bridge. **The only hostel here where every dorm has a private shower and toilet en-suite.**
+```venue-card
+Dorms: Social, quiet, classic and female, all en-suite
+Age limit: 18 and over
+Check-in: From 2pm, reception 24 hours
+Included: Welcome drink, sheets, locker and earplugs
+Where: 7 Dock Street, E1 8LL · Shadwell DLR or Aldgate East
+```
 
-The dorms come in categories: **Social Dorms** for people who want to meet the room; **Quiet Dorms** with free earplugs and a stated calm-nights policy; classic multi-bed dorms; female dorms; and private doubles. Every bed gets a phone holder, a USB socket, a locker and sheets. Check-in from 2pm, 24-hour reception, guest kitchen, laundry, a free-food shelf and the WomBAR downstairs. Minimum age 18. A free welcome drink on arrival.
+Between Shadwell DLR and Aldgate East, ten minutes' walk from Tower Bridge. **The only hostel here where every dorm has a private shower and toilet en-suite.**
+
+The dorms come in categories: **Social Dorms** for people who want to meet the room; **Quiet Dorms** with free earplugs and a stated calm-nights policy; classic multi-bed dorms; female dorms; and private doubles. Every bed gets a phone holder, a USB socket, a locker and sheets. There is a guest kitchen, a laundry, a free-food shelf and the WomBAR downstairs.
 
 Reddit describes it as clean, comfortable and well fitted (52 mentions across 21 threads). Travellers raise two caveats: it has become expensive for the tier, and it is **quiet** in the social sense as well as the sleeping one ("pretty dry, there isn't much social activity"). Two people described **the walk from the nearest bus stop after dark as poorly lit and empty**, while a third said she felt fine; the DLR and Tube approaches are better lit, and worth choosing at night.
 
@@ -195,7 +203,15 @@ Reddit describes it as clean, comfortable and well fitted (52 mentions across 21
 
 ### St Christopher's — four sites, and they are not the same hostel
 
-St Christopher's runs **four London hostels**: The Inn and The Village on Borough High Street, Shepherd's Bush, and Liverpool Street. All four check in at 3pm and out at 11am, include linen, charge for towels, and sit above a bar — Belushi's at the Village and Shepherd's Bush, the pub at The Inn, the Flying Horse at Liverpool Street.
+```venue-card
+Dorms: Female-only space at The Village and Liverpool Street
+Check-in: 3pm, out by 11am
+Included: Linen; towels cost extra
+Good for: A bar downstairs at all four
+Where: Borough High Street (two), Shepherd's Bush and Liverpool Street
+```
+
+St Christopher's runs **four London hostels**: The Inn and The Village on Borough High Street, Shepherd's Bush, and Liverpool Street. All four sit above a bar: Belushi's at the Village and Shepherd's Bush, the pub at The Inn, the Flying Horse at Liverpool Street.
 
 **[The Village](hotel:st-christophers-village)** is the one to book, and specifically for **Oasis**: a female-only space with its own bathrooms, showers and key card access. It has Japanese-inspired capsule pods and private rooms with a view of the Shard, two minutes from Borough Market.
 
@@ -225,9 +241,17 @@ Reviews differ sharply by branch (the Village collects both "exceptionally clean
 
 ### [Clink 261](hotel:clink261) — pod beds, adults only
 
-261–265 Gray's Inn Road, WC1X 8QT, ten minutes from King's Cross St Pancras. Pod beds with privacy screens, mixed dorms sleeping 1 to 18, female dorms 4 to 10, private rooms 1 to 6, a self-catering kitchen, a bar and a café. **Every one of those room types uses a shared bathroom.**
+```venue-card
+Dorms: Mixed for 1 to 18, female for 4 to 10
+Bathrooms: Shared in every room type
+Age limit: 18 and over, no exceptions
+Check-in: 4pm, out by 10am
+Where: 261–265 Gray's Inn Road, WC1X 8QT · 10 min from King's Cross St Pancras
+```
 
-Strict 18+, no exceptions. Check-in is **4pm** and check-out **10am**; early check-in and late checkout to noon are sold as extras. Every pod bed has its own locker; larger ones cost extra; towels are included in private rooms and rented to dorm guests. No curfew, 24-hour reception, no outside food deliveries. Book direct with `SEEYOUSOON` for up to 15% off.
+Pod beds with privacy screens, private rooms for 1 to 6, a self-catering kitchen, a bar and a café. **Every one of those room types uses a shared bathroom.**
+
+Early check-in and late checkout to noon are sold as extras. Every pod bed has its own locker; larger ones cost extra; towels are included in private rooms and rented to dorm guests. No curfew, 24-hour reception, no outside food deliveries. Book direct with `SEEYOUSOON` for up to 15% off.
 
 ![One of Clink 261's dorms, with red privacy screens between bunks and a skylight over the room](../../assets/articles/best-hostels-london/clink261-dorm.jpg)
 
@@ -235,9 +259,17 @@ Strict 18+, no exceptions. Check-in is **4pm** and check-out **10am**; early che
 
 ### [Generator London King's Cross](hotel:generator-london) — the cheapest, and it says why
 
-37 Tavistock Place, WC1H 9SE, five minutes from Russell Square. Seven hundred and fifty rooms, a bar with a red bus parked next to the dance floor, and **the lowest published rate in this guide: from £11 a bed in a large dorm, £13 in a 4-bed**.
+```venue-card
+Dorms: Female-only for up to 12, and a female private room for 8
+Price: From £11 a bed in a large dorm, £13 in a 4-bed
+Good for: Meeting people, not an early start
+Included: 24-hour reception and luggage storage
+Where: 37 Tavistock Place, WC1H 9SE · 5 min from Russell Square
+```
 
-It is a party hostel: good for meeting people, poor for an early start. Female-only dorms sleep up to 12, and there is an unusual **8-bed female private room** for groups. Rooms are hairdryer-equipped in the shared female rooms and lamp-equipped in the privates. Wheelchair accessible, 24-hour reception, luggage storage, laundry, restaurant and travel shop. Book on staygenerator.com for 20% off plus free breakfast and late checkout.
+Seven hundred and fifty rooms, a bar with a red bus parked next to the dance floor, and **the lowest published rate in this guide**.
+
+It is a party hostel. There is an unusual **8-bed female private room** for groups. Rooms are hairdryer-equipped in the shared female rooms and lamp-equipped in the privates. It is wheelchair accessible, with a laundry, restaurant and travel shop. Book on staygenerator.com for 20% off plus free breakfast and late checkout.
 
 It is now called **Generator London King's Cross**. **Generator London Greenwich**, on Greenwich High Road, is taking bookings for 2027.
 
@@ -247,17 +279,33 @@ It is now called **Generator London King's Cross**. **Generator London Greenwich
 
 ### Kabannas London St Pancras — the one that used to be YHA
 
-79–81 Euston Road, three minutes from St Pancras International. **This is no longer a YHA.** YHA's own site says the hostel has left the network and continues under a new operator; it trades as Kabannas, and old guides, booking pages and search results still carry the YHA name.
+```venue-card
+Rooms: Pods, some female-only; cabins; en-suite Nests
+Price: Pods from £50, cabins from £60, Nests from £130
+Check-in: 3pm, out by 11am, open 24 hours
+Included: Bedding and towels
+Where: 79–81 Euston Road · 3 min from St Pancras International
+```
 
-It sells **Pods** from £50 — a private single sleeping space inside a shared room, with a laptop-size locker, adjustable filtered airflow and shared bathrooms nearby — **Cabins** from £60 (compact private rooms, single or double, shared bathrooms), and **Nest** rooms from £130, which are private en-suite doubles with air conditioning. A **Tribe** room sleeping 4 to 6 with an en-suite is planned from £150.
+**This is no longer a YHA.** YHA's own site says the hostel has left the network and continues under a new operator; it trades as Kabannas, and old guides, booking pages and search results still carry the YHA name.
 
-**Female-only Pod rooms are available.** Step-free access and accessible rooms are available. Digital key check-in, open 24 hours, fresh bedding and towels in all room types, breakfast daily in The Commons, a natural wine bar and a Mission Coffee Works café. Check-in 3pm, check-out 11am. No on-site parking.
+It sells **Pods**, a private single sleeping space inside a shared room, with a laptop-size locker, adjustable filtered airflow and shared bathrooms nearby; **Cabins** (compact private rooms, single or double, shared bathrooms); and **Nest** rooms, which are private en-suite doubles with air conditioning. A **Tribe** room sleeping 4 to 6 with an en-suite is planned from £150.
+
+Step-free access and accessible rooms are available. Digital key check-in, breakfast daily in The Commons, a natural wine bar and a Mission Coffee Works café. No on-site parking.
 
 ### [YHA London Central](hotel:yha-london-central) — the sensible one, and the family one
 
-104 Bolsover Street, W1W 5NU, five minutes from Oxford Circus. Purpose-built rather than converted, on a quiet Fitzrovia street, with **key card access to both the bedrooms and the corridors**.
+```venue-card
+Rooms: Shared, private or private en-suite
+Age limit: None; 12 to 15s need an adult in the dorm
+Included: Unlimited continental breakfast, 07:00 to 10:30
+Good to know: No female-only dorm
+Where: 104 Bolsover Street, W1W 5NU · 5 min from Oxford Circus
+```
 
-Three room types: a bed in a shared room, a private room, and a private en-suite room. A standard YHA private room has a storage cupboard per bed, a reading light and a wash basin, with the bathroom nearby. **Unlimited continental breakfast** 07:00–10:30, a self-catering kitchen, a licensed bar (you cannot bring your own alcohol), a lift, luggage store, 24-hour reception, and **wheelchair-accessible rooms**. No parking, no pets, assistance dogs welcome.
+Purpose-built rather than converted, on a quiet Fitzrovia street, with **key card access to both the bedrooms and the corridors**.
+
+A standard YHA private room has a storage cupboard per bed, a reading light and a wash basin, with the bathroom nearby. There is a self-catering kitchen, a licensed bar (you cannot bring your own alcohol), a lift, luggage store, 24-hour reception, and **wheelchair-accessible rooms**. No parking, no pets, assistance dogs welcome.
 
 **It is the only hostel here that takes children on ordinary terms** — all ages welcome, with 12 to 15-year-olds needing an adult of the same gender in the dorm. YHA membership is not required but cuts the rate: £20 a year by direct debit, £25 single year, £500 for life.
 
@@ -269,11 +317,19 @@ The trade-off: **no female-only dorm**, at this hostel or anywhere in YHA's publ
 
 ### [Astor Hyde Park](hotel:astor-hyde-park) — a Victorian townhouse, with a drawback
 
-191 Queen's Gate, SW7 5EU, opposite the Royal Albert Hall and walking distance from the three free museums. A Victorian townhouse with the cornicing and fireplaces intact.
+```venue-card
+Dorms: Mixed for 4, 5 or 6; female for 4 or 10; all en-suite
+Price: Dorm beds from £22, private rooms from £99
+Age limit: 18 to 39 in dorms
+Included: Breakfast and luggage storage
+Where: 191 Queen's Gate, SW7 5EU
+```
 
-**Mixed dorms of 4, 5 and 6 beds, en-suite, from £22. Female rooms of 4 and 10 beds, en-suite, from £22. Double and twin private rooms, en-suite, from £99.** Fully equipped kitchen, free high-speed Wi-Fi, free PC access, laundry, free hairdryer, CCTV, luggage storage free on arrival. Free breakfast.
+Opposite the Royal Albert Hall and walking distance from the three free museums. A Victorian townhouse with the cornicing and fireplaces intact.
 
-**The age line**: Astor welcomes guests aged **18 to 39 in shared dormitories**. Over that, the private rooms are the only option. Padlocks are sold rather than lent. Townhouse stairs, no lift — hard work with a big bag, and not accessible.
+The private rooms are en-suite doubles and twins. Fully equipped kitchen, free high-speed Wi-Fi, free PC access, laundry, free hairdryer, CCTV. Luggage storage is free on arrival.
+
+**Over 39**, the private rooms are the only option. Padlocks are sold rather than lent. Townhouse stairs, no lift — hard work with a big bag, and not accessible.
 
 ![A shared dorm at Astor Hyde Park, with red-framed bunk beds and a tall sash window](../../assets/articles/best-hostels-london/astor-hyde-park-dorm.jpg)
 
@@ -281,11 +337,19 @@ The trade-off: **no female-only dorm**, at this hostel or anywhere in YHA's publ
 
 ### [Astor Victoria](hotel:astor-victoria) — for the coach station
 
-73 Belgrave Road, SW1V 2BG. In Pimlico, a short walk from Victoria's coach, rail and Tube interchange.
+```venue-card
+Dorms: Large mixed; female for 4, 6, 8 or 10
+Price: Mixed beds from £18, female from £22, twins from £99
+Age limit: 18 to 39 in dorms
+Good to know: Lockers, towels and breakfast cost extra
+Where: 73 Belgrave Road, SW1V 2BG
+```
 
-**Large mixed dorms from £18, female rooms of 4, 6, 8 and 10 beds from £22, twin private rooms with en-suite from £99**. Fully equipped kitchen, lounge, terrace, laundry, free Wi-Fi and PC access, projector screen. Lockers, towels and breakfast all cost extra; padlocks are for sale; luggage storage is free on arrival.
+In Pimlico, a short walk from Victoria's coach, rail and Tube interchange.
 
-Same age rule as Hyde Park: **shared dormitories are 18 to 39 only**, and the twin is the way round it.
+The twin private rooms are en-suite. Fully equipped kitchen, lounge, terrace, laundry, free Wi-Fi and PC access, projector screen. Padlocks are for sale; luggage storage is free on arrival.
+
+The age rule is the same as Hyde Park's, and the twin is the way round it.
 
 ![A shared dorm at Astor Victoria, with red-framed bunk beds either side of a communal storage unit](../../assets/articles/best-hostels-london/astor-victoria-dorm.jpg)
 
@@ -293,11 +357,19 @@ Same age rule as Hyde Park: **shared dormitories are 18 to 39 only**, and the tw
 
 ### [Palmers Lodge Swiss Cottage](hotel:palmers-lodge-swiss-cottage) — the mansion
 
-40 College Crescent, NW3 5LB, a short walk from Swiss Cottage station on the Jubilee line, about fifteen minutes from Bond Street. An 1882 Victorian mansion, panelled and galleried.
+```venue-card
+Dorms: For 4 to 8 or 10 to 18; female for 4 to 12
+Price: Large dorms from £18, female £20, small £22, private rooms £48
+Good to know: Bring a padlock
+Included: Linen, a locker and a privacy curtain
+Where: 40 College Crescent, NW3 5LB · Swiss Cottage
+```
 
-**Private rooms sleeping 1 to 4 from £48. Small dorms of 4 to 8 from £22. Large dorms of 10 to 18 from £18. Female dorms of 4 to 12 from £20.** Deluxe rooms, both private and shared, are **en-suite**; the rest use shared bathrooms. Every bed gets a locker and a privacy curtain, and linen is free. Self-service kitchen, laundry, a bar serving continental breakfast, 24-hour staff, full CCTV, key card access throughout, safes at reception — and **car parking**.
+A short walk from Swiss Cottage station on the Jubilee line, about fifteen minutes from Bond Street. An 1882 Victorian mansion, panelled and galleried.
 
-**Bring a padlock** for the in-room lockers.
+Private rooms sleep 1 to 4. Deluxe rooms, both private and shared, are **en-suite**; the rest use shared bathrooms. Self-service kitchen, laundry, a bar serving continental breakfast, 24-hour staff, full CCTV, key card access throughout, safes at reception — and **car parking**.
+
+The padlock is for the in-room lockers.
 
 ![One of Palmers Lodge's large dorms, with black-framed bunk beds, orange privacy curtains and a red carpet running to the corridor](../../assets/articles/best-hostels-london/palmers-lodge-swiss-cottage-dorm.jpg)
 
@@ -305,9 +377,17 @@ Same age rule as Hyde Park: **shared dormitories are 18 to 39 only**, and the tw
 
 ### [Safestay London Kensington Holland Park](hotel:safestay-kensington-holland-park) — inside the park
 
-Holland Walk, W8 7QU. A listed building standing in the East Wing of a Jacobean house inside Holland Park, so you walk out of the dorm into the park.
+```venue-card
+Dorms: For 4 and up; female dorms en-suite
+Kitchen: None for guests
+Good for: Waking up inside Holland Park
+Good to know: Luggage storage £3 per item for up to 24 hours
+Where: Holland Walk, W8 7QU
+```
 
-**Private rooms en-suite, shared rooms sleeping 4 and up, and female dorms en-suite.** 24-hour reception, free Wi-Fi, free bed linen, a café bar, garden, laundry, billiards, secure key card access. Free towels with family and triple rooms "and below". **Luggage storage is £3 per item for up to 24 hours**, and breakfast added at reception rather than in advance is £8.
+A listed building standing in the East Wing of a Jacobean house inside Holland Park, so you walk out of the dorm into the park.
+
+The private rooms are en-suite too. 24-hour reception, free Wi-Fi, free bed linen, a café bar, garden, laundry, billiards, secure key card access. Free towels with family and triple rooms "and below". Breakfast added at reception rather than in advance is £8.
 
 **There is no self-catering kitchen**, so if cooking is how you keep the trip affordable, this is not the hostel.
 
@@ -323,9 +403,16 @@ Holland Walk, W8 7QU. A listed building standing in the East Wing of a Jacobean 
 
 ### [Barmy Badger Backpackers](hotel:barmy-badger-backpackers) — the small one
 
-17 Longridge Road, Earl's Court, SW5 9SB. A family-run house on a residential street with dogs living on site.
+```venue-card
+Dorms: Mixed or female-only for 4 or 6; two female en-suite
+Included: Breakfast, a kitchen and a locker with laptop safe
+Good to know: Bring a padlock
+Where: 17 Longridge Road, Earl's Court, SW5 9SB
+```
 
-**Mixed or female-only 4 and 6-bed dorms with freshly renovated shared bathrooms — plus two female-only en-suite dorms.** A private double has a double bed, sprung mattress, washbasin, safe and a shared bathroom; the twin has bunks, a sink and a large cupboard with a laptop safe. Every dorm guest gets a large locker with a laptop safe inside it — **bring your own padlock**. Free breakfast, a full kitchen.
+A family-run house on a residential street with dogs living on site.
+
+The shared bathrooms are freshly renovated. A private double has a double bed, sprung mattress, washbasin, safe and a shared bathroom; the twin has bunks, a sink and a large cupboard with a laptop safe. The dorm lockers are large, and take your own padlock.
 
 <div class="photo-row">
 
@@ -341,9 +428,17 @@ Holland Walk, W8 7QU. A listed building standing in the East Wing of a Jacobean 
 
 ### [Onefam Notting Hill](hotel:onefam-notting-hill) — the social one, with a caveat
 
-63 Prince's Square, London W2 4PX — which is Bayswater rather than Notting Hill proper, a short walk from Notting Hill Gate.
+```venue-card
+Dorms: Mixed for 4, 6 or 8
+Bathrooms: Shared, for private rooms too
+Check-in: 3pm, out by 11am, no curfew
+Included: Free dinner most evenings, sheets and luggage storage
+Where: 63 Prince's Square, W2 4PX
+```
 
-The model is a **free dinner** most evenings rather than a bar, plus a nightly outing, a day activity, free city tours and a WhatsApp group. Pod beds with curtains, lockers in every room, complimentary luggage storage, a kitchen open until midnight, laundry, a terrace. Check-in 3pm, check-out 11am. **No curfew.** Sheets included, towels rented.
+In Bayswater rather than Notting Hill proper, a short walk from Notting Hill Gate.
+
+The model is a free dinner rather than a bar, plus a nightly outing, a day activity, free city tours and a WhatsApp group. Pod beds with curtains, lockers in every room, a kitchen open until midnight, laundry, a terrace. Towels are rented.
 
 Its published room list is a **private twin and a private double, both with shared bathrooms, and 4, 6 and 8-bed mixed dorms**. The same page also advertises female-only dorms, which are not in that list, so ask for one when you book.
 
@@ -355,17 +450,33 @@ Reddit praises the free dinner, the pub crawls and quiet hours that are enforced
 
 ### [Urbany Hostel London](hotel:urbany-hostel-london) — read the age line first
 
-48–49 Prince's Square, W2 4PX, on the same Bayswater garden square as Onefam. From a Barcelona group, with guest kitchens you can cook in, a private locker at every bed, international plugs and USB beside each bed, and free dinners, nights out and city walks run by staff.
+```venue-card
+Rooms: XL dorm for 4 to 8, XL private, double or twin
+Bathrooms: Shared in every room type
+Age limit: 18 to 40
+Check-in: 3pm, out by 11am, desk open 24/7
+Where: 48–49 Prince's Square, W2 4PX
+```
+
+On the same Bayswater garden square as Onefam. From a Barcelona group, with guest kitchens you can cook in, a private locker at every bed, international plugs and USB beside each bed, and free dinners, nights out and city walks run by staff.
 
 **The operator's own FAQ says the London hostel takes guests aged 18 to 40 only**, and asks anyone outside that to contact the hostel directly.
 
-**Every room type has a shared bathroom** — the XL dorm sleeping 4 to 8, the XL private room, the double and the twin. Towels are included only with a private double or twin and otherwise rented at the desk. **Bring your own padlock.** Check-in 3pm, check-out 11am, 24/7 front desk, luggage room. The female "pink dorms" the brand advertises are a Barcelona product.
+Towels are included only with a private double or twin and otherwise rented at the desk. **Bring your own padlock.** There is a luggage room. The female "pink dorms" the brand advertises are a Barcelona product.
 
 ### [Park Villa](hotel:park-villa-hostel) — Georgian, small, and out east
 
-51 Grove Road, Bow, E3 4PE, two minutes from Mile End station and ten minutes on the Central line from Holborn. A restored Georgian Regency villa and its coach house: oak floors, plantation shutters, customised bunk pods rather than metal frames, cotton bedding.
+```venue-card
+Rooms: Bunk-pod dorms and twins, half of them en-suite
+Age limit: No under-10s in dorms
+Price: Breakfast £5 a day, parking £10 a day, towels £5 once
+Group size: Up to eight
+Where: 51 Grove Road, Bow, E3 4PE · 2 min from Mile End
+```
 
-**Half the rooms are en-suite and half use shared bathrooms, some with full-size baths.** Private rooms have two single beds. A kitchenette with an induction hob, a real coffee machine, fridges and a combination microwave-grill-oven; free superfast Wi-Fi, free shower gel and soap, free left luggage, coin-operated laundry, a lounge. Continental breakfast £5 a day, parking £10 a day, towels £5 once with free exchange. Two Zipcars outside the door.
+Ten minutes on the Central line from Holborn. A restored Georgian Regency villa and its coach house: oak floors, plantation shutters, customised bunk pods rather than metal frames, cotton bedding.
+
+**Half the rooms are en-suite and half use shared bathrooms, some with full-size baths.** Private rooms have two single beds. A kitchenette with an induction hob, a real coffee machine, fridges and a combination microwave-grill-oven; free superfast Wi-Fi, free shower gel and soap, free left luggage, coin-operated laundry, a lounge. Breakfast is continental, and towels are exchanged free. Two Zipcars outside the door.
 
 The operator calls it "a very small hostel" and caps groups at eight. It welcomes families, but **under-10s cannot use a dorm at all** and need a private family room with an adult.
 
@@ -375,15 +486,25 @@ The operator calls it "a very small hostel" and caps groups at eight. It welcome
 
 ### The Walrus
 
-*172 Westminster Bridge Road, SE1 7RW · Waterloo 5 min · [thewalrusbarandhostel.co.uk](hotel:the-walrus-hostel)*
+*172 Westminster Bridge Road, SE1 7RW · Waterloo 5 min*
+
+```venue-card
+Dorms: Female-only and mixed, plus private rooms
+Check-in: Self-service from 2.30pm; out by 10am
+Included: Linen, Wi-Fi, kitchen, lockers and earplugs
+Good to know: Under-18s need an adult and a private dorm
+Where: 172 Westminster Bridge Road, SE1 7RW · 5 min from Waterloo
+```
+
+**Rooms and prices:** [thewalrusbarandhostel.co.uk](hotel:the-walrus-hostel)
 
 **A bar with a hostel above it**, ten minutes' walk from Big Ben. The bar is the main business, and the drinking crowd is local as much as passing through.
 
-**The rate includes** bed linen, Wi-Fi, use of the kitchen, lockers in the rooms, maps, printing for bookings and tickets, and earplugs. **Book direct and you also get breakfast, towel hire and 10% off the bar.**
+**The rate also includes** maps, and printing for bookings and tickets. **Book direct and you also get breakfast, towel hire and 10% off the bar.**
 
-**Check-in is self-service from 2.30pm** with documents sent before noon, or reception between 3pm and 11pm. **Check-out is 10am**, which is early. Luggage storage is free before check-in and **£3 a bag afterwards**, 8am to 11pm. Groups need a minimum of two nights, and cancellation is 72 hours.
+Self-service check-in needs documents sent before noon, or reception between 3pm and 11pm. Luggage storage is free before check-in and **£3 a bag afterwards**, 8am to 11pm. Groups need a minimum of two nights, and cancellation is 72 hours.
 
-It has female-only and mixed dorms as well as private rooms. Under-18s can stay only with a parent or guardian over 25, in a privately booked dorm.
+Under-18s can stay only with a parent or guardian over 25, in a privately booked dorm.
 
 ![A four-bed dorm at The Walrus, with grey metal bunks labelled by bed and an armchair by the window](../../assets/articles/best-hostels-london/the-walrus-hostel-dorm.jpg)
 
