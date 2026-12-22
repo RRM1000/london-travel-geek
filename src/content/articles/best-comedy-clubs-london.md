@@ -70,7 +70,14 @@ The trade-off is certainty. A £30 ticket buys a booked bill of professionals. A
 
 *££ · 3 min from Piccadilly Circus*
 
-Don Ward opened it in **May 1979**, in the old Gargoyle nightclub on Dean Street. It has since moved to **1a Oxendon Street, SW1Y 4EE**.
+```venue-card
+What it is: Stand-up, and improv on Sundays
+Price: ££
+The Players: Sundays at 7.30pm
+Where: 1a Oxendon Street, SW1Y 4EE · 3 min from Piccadilly Circus
+```
+
+Don Ward opened it in **May 1979**, in the old Gargoyle nightclub on Dean Street, and it has since moved to Oxendon Street.
 
 ![The circular neon sign of The Comedy Store, showing a pair of red lips and the club's name, mounted on a stone building](../../assets/articles/best-comedy-clubs-london/the-comedy-store-neon-sign.jpg)
 
@@ -78,25 +85,32 @@ Don Ward opened it in **May 1979**, in the old Gargoyle nightclub on Dean Street
 
 **The Comedy Store Players** have performed here since **October 1985**, with Paul Merton, Josie Lawrence, Neil Mullarkey, Richard Vranch and Lee Simpson among them. *Whose Line Is It Anyway?* took their short-form improv to Channel 4 in 1988, and **Guinness confirmed in 2010 that it is the world's longest-running comedy show with the same cast**.
 
-> 💡 **The Players play Sundays at 7:30pm.** It is improv rather than stand-up.
-
 <div data-venue-listings="Comedy Store" data-compact data-label="the Comedy Store"></div>
 
 ### Top Secret Comedy Club, Covent Garden
 
 *£–££ · 4 min from Covent Garden*
 
-A basement in the West End running shows **every day of the week**. It is known for **unannounced drop-ins**: established comedians working out material in a room of a hundred people who paid a few pounds.
+```venue-card
+What it is: Stand-up with unannounced drop-ins
+Price: £11 to £22, concessions £9 to £18
+When: Every day of the week
+Doors: An hour before most shows
+Where: 170 Drury Lane and 23 Kingsway · 4 min from Covent Garden
+Booking: ahead | Several weekend shows sell out days before
+```
+
+A basement in the West End. The drop-ins are established comedians working out material in a room of a hundred people who paid a few pounds.
 
 ![A queue of people outside the Top Secret Comedy Club entrance, with a "SOLD OUT" notice on the door](../../assets/articles/best-comedy-clubs-london/top-secret-comedy-club-queue.jpg)
 
 *Top Secret Comedy Club, sold out.*
 
-**It is two rooms, not one**, and the tickets do not make that clear: **170 Drury Lane** and **23 Kingsway**, a few minutes apart. Check which address is on your booking before you set off.
+**It is two rooms, not one**, and the tickets do not make that clear. They are a few minutes apart. Check which address is on your booking before you set off.
 
-**Prices run £11 to £22, with concessions at £9 to £18**, and vary by slot rather than by night: the early 7pm show is typically the cheapest and the 9pm the dearest. Doors open an hour before most shows. Pints at the bar start at £4.20.
+**Prices vary by slot rather than by night**: the early 7pm show is typically the cheapest and the 9pm the dearest. Pints at the bar start at £4.20.
 
-> ⚠️ **It sells out, routinely and days ahead.** Several shows on any given weekend are gone before the day, so book. A sold-out show has a QR code on the door for a virtual waiting list.
+> ⚠️ **It sells out, routinely and days ahead.** A sold-out show has a QR code on the door for a virtual waiting list.
 
 <div data-venue-listings="The Top Secret Comedy Club" data-compact data-label="Top Secret Comedy Club"></div>
 
@@ -104,11 +118,18 @@ A basement in the West End running shows **every day of the week**. It is known 
 
 *££ · 5 min from Bethnal Green*
 
-A purpose-built club rather than a room above a pub, founded by the comedian Lee Hurst. It has a raked floor, a real stage and booked bills, so everyone can see the stage for the whole two-hour bill.
+```venue-card
+What it is: Booked bills in a purpose-built club
+Price: ££, cheaper midweek
+How long: Two hours
+Good for: A clear view from every seat
+Where: Resolution Way, E2 0EL · 5 min from Bethnal Green
+Booking: ahead | For weekend bills
+```
+
+A purpose-built club rather than a room above a pub, founded by the comedian Lee Hurst. It has a raked floor and a real stage, so everyone can see.
 
 ![The red Backyard Comedy Club sign above a lit-up brick shopfront in the evening, with posters in the windows](../../assets/articles/best-comedy-clubs-london/backyard-comedy-club-entrance.jpg)
-
-**It is on Resolution Way at E2 0EL**, about five minutes from Bethnal Green station. Weekend bills book ahead; midweek is cheaper.
 
 ---
 
@@ -120,17 +141,26 @@ These are free rooms with professional acts, not open-mic nights.
 
 *Free · every single night*
 
-**Free stand-up every night of the week**, in a pub near Angel. Angel Comedy books working professionals.
+```venue-card
+What it is: Working professionals, three to six shows a night
+Price: Free, but buy a drink
+When: Every night; Friday shows 7.15pm and 9.15pm
+Arrive: Up to ninety minutes early at weekends
+Where: Camden Passage, N1 8DY · 3 min from Angel
+Booking: free | Collect a stamp at the door
+```
 
-The **RAW** nights on Monday, Tuesday, Wednesday, Thursday and Sunday are where new material gets tested; **Friday shows run at 7.15pm and 9.15pm** and are the polished bills.
+Stand-up in a pub near Angel. Angel Comedy books working professionals.
 
-Between three and six consecutive shows run each night, so you can stay for one or for the evening, and leaving early costs you nothing.
+The **RAW** nights on Monday, Tuesday, Wednesday, Thursday and Sunday are where new material gets tested; **Friday shows** are the polished bills.
+
+The shows run one after another, so you can stay for one or for the evening, and leaving early costs you nothing.
 
 ![The upstairs room at The Camden Head set for comedy, rows of wooden pub chairs and leather stools facing a black curtain with an angel emblem](../../assets/articles/best-comedy-clubs-london/angel-comedy-camden-head-stage.jpg)
 
-**The Camden Head is at N1 8DY**, on Camden Passage, three minutes from Angel station. The bar is downstairs and the room is upstairs, and you are expected to buy a drink.
+The bar is downstairs and the room is upstairs.
 
-> ⚠️ **Free does not mean easy to get into.** At weekends, arrive up to **ninety minutes early** to collect a stamp.
+> ⚠️ **Free does not mean easy to get into.** At weekends the stamps go early.
 
 <div data-stay-strip></div>
 
@@ -138,37 +168,56 @@ Between three and six consecutive shows run each night, so you can stay for one 
 
 *Free seats · seven nights*
 
+```venue-card
+What it is: New material, previews and professional shows
+Price: A few free seats at most shows
+When: Seven nights, several shows a day at weekends
+Best time: June to early August, for Edinburgh previews
+Where: Queen's Head Street, N1 8NQ
+```
+
 Angel Comedy's second venue, a refurbished pub they run themselves, five minutes from the first. It carries **the heavier programme of the two**: on a typical weekend it runs shows at 6pm, 5.30pm, 4pm, 7pm and 9.30pm across Friday to Sunday, which is four or five separate bills a day.
 
 ![The corner exterior of The Bill Murray pub, with large painted portraits of comedians on red panels along the ground floor and the pub's name in gold lettering](../../assets/articles/best-comedy-clubs-london/the-bill-murray-mural.jpg)
 
 *The Bill Murray, Islington.*
 
-New-material nights, Edinburgh previews and professional shows, with **at least a few free seats at most of them**.
-
 **The Edinburgh preview season, roughly June to early August,** brings full-length hours for a few pounds, performed to a room of thirty, before the same show goes north.
 
-**It is at N1 8NQ on Queen's Head Street**, a dedicated comedy venue rather than a pub that hosts comedy, with a published schedule you can plan around.
+It is a dedicated comedy venue rather than a pub that hosts comedy, with a published schedule you can plan around.
 
 ### Comedy Virgins
 
 *Free · four pubs across London*
 
+```venue-card
+What it is: Open-mic, five minutes an act
+Price: Free
+When: Different days at each pub; check first
+Where: Haggerston, Putney, Kentish Town and Tooting Bec
+Booking: free
+```
+
 Free nights at **Signature Brew in Haggerston, The Railway in Putney, The Gipsy Queen in Kentish Town and The Wheatsheaf in Tooting Bec**. They are the most geographically spread of the free options, and the only ones in south-west and north London.
 
-**Open-mic means what it says.** Five-minute slots, mostly people starting out, and quality swings from act to act. Do not judge it against Angel Comedy's booked professionals.
+**Open-mic means what it says.** Most acts are people starting out, and quality swings from act to act. Do not judge it against Angel Comedy's booked professionals.
 
-**Check the night before travelling.** The four venues run on different days and the schedules move.
+**The schedules move**, so check the night before travelling.
 
 ### Comedy Cabin, Hoxton
 
 *Free Thursdays · around £5 otherwise*
 
-A small Hoxton room mixing established acts with new ones. **Free on Thursdays**, and rarely more than a fiver the rest of the time.
+```venue-card
+What it is: Established acts mixed with new ones
+Price: Free on Thursdays, around £5 otherwise
+Arrive: Early for the free Thursday
+Where: Hoxton · a short walk from Hoxton or Old Street
+```
 
-**The free Thursday fills**, so arrive early rather than on time.
+A small room, and rarely more than a fiver.
 
-Hoxton and Old Street stations are both a short walk. Comedy Cabin is within ten minutes of Angel Comedy's two venues and MOTH Club.
+Comedy Cabin is within ten minutes of Angel Comedy's two venues and MOTH Club.
 
 ---
 
@@ -182,7 +231,15 @@ Cheap neighbourhood nights with line-ups that outclass their ticket prices.
 
 *£ · a pub back room*
 
-A Kennington pub back room known for **big-name special guests turning up unannounced** alongside the booked bill.
+```venue-card
+What it is: A booked bill plus surprise big names
+Price: £
+When: Monthly
+Where: Kennington, 5 min from Kennington or Oval
+Booking: ahead | Dates go on sale in advance and sell
+```
+
+The back room of a Kennington pub.
 
 ![A comedian holding a microphone on a small stage in front of an "Always Be Comedy" banner, with an audience seated in front of tropical-print wallpaper](../../assets/articles/best-comedy-clubs-london/always-be-comedy-performer.jpg)
 
@@ -190,43 +247,61 @@ A Kennington pub back room known for **big-name special guests turning up unanno
 
 The surprise act is never advertised in advance, so the line-up you book against is not the line-up you get.
 
-**It runs monthly rather than weekly.** Dates go on sale in advance and sell. Kennington and Oval stations are each about five minutes away.
-
 ### The Harrison, King's Cross
 
 *£ · around £4*
 
-**Around four pounds** for a bill mixing up-and-coming acts with comedians you will recognise from television, in the back room of a King's Cross pub.
+```venue-card
+What it is: Up-and-coming acts and television faces
+Price: £, around £4
+When: Not every night; Mondays are a pub quiz
+Pints: £5
+Where: Harrison Street, WC1H 8JF · 7 min from King's Cross
+```
 
-The pub is open every day noon to 11pm, food until 9.30pm, **pints at £5**, and 10% off food between noon and 4pm on weekdays with 20% for students.
+The back room of a King's Cross pub.
+
+The pub is open every day noon to 11pm, food until 9.30pm, with 10% off food between noon and 4pm on weekdays with 20% for students.
 
 ![The ground-floor bar at The Harrison, with mismatched wooden chairs and a door signed The Harrison Basement Venue](../../assets/articles/best-comedy-clubs-london/the-harrison-kings-cross-room.jpg)
 
 *The Harrison's ground-floor bar.*
 
-**There is a pub quiz on Mondays, 7pm to 9.30pm**, and the back room does not run comedy every night, so check which night you are coming for. The comedy runs in its own room down a separate staircase, not the ground-floor bar.
-
-**WC1H 8JF on Harrison Street**, about seven minutes from King's Cross St Pancras.
+The Monday quiz runs from 7pm to 9.30pm. The comedy runs in its own room down a separate staircase, not the ground-floor bar.
 
 ### Happy Mondays Comedy, New Cross
 
 *£ · around £5*
 
-Established names and newcomers in a New Cross pub for **about five pounds**. It runs on Mondays, the night working comedians are free and big names try things out.
+```venue-card
+What it is: Established names and newcomers
+Price: £, around £5
+When: Mondays
+Where: New Cross, twenty minutes by train from London Bridge
+```
 
-It is a twenty-minute train from London Bridge. New Cross and New Cross Gate stations are both close, and the Overground runs late enough to get back.
+A pub night. Monday is the night working comedians are free and big names try things out.
+
+New Cross and New Cross Gate stations are both close, and the Overground runs late enough to get back.
 
 ### Knock2Bag at MOTH Club, Hackney
 
 *£–££ · Valette Street*
 
-Big names and new acts in the **glittery ex-servicemen's club** on Valette Street, about eight minutes from Hackney Central Overground. Tickets cost a little more than the pub nights.
+```venue-card
+What it is: Big names and new acts
+Price: £–££, a little more than the pub nights
+Don't miss: The original tinsel-curtained stage
+Where: Valette Street · 8 min from Hackney Central
+```
+
+The room is a **glittery ex-servicemen's club**.
 
 ![A stage at MOTH Club with a gold tinsel curtain spelling "MOTH", a glittery gold ceiling and a black-and-red checkerboard floor](../../assets/articles/best-comedy-clubs-london/moth-club-stage.jpg)
 
 *MOTH Club, Hackney.*
 
-MOTH stands for Memorable Order of Tin Hats, a veterans' association; the tinsel-curtained stage and Artex ceiling are original fittings. The entrance is unmarked enough that people walk past it.
+MOTH stands for Memorable Order of Tin Hats, a veterans' association; the stage curtain and Artex ceiling are original fittings. The entrance is unmarked enough that people walk past it.
 
 > **Knock2Bag is sometimes listed as free. It is not.** Mailing-list subscribers occasionally get free or heavily reduced tickets.
 
@@ -240,17 +315,24 @@ MOTH stands for Memorable Order of Tin Hats, a veterans' association; the tinsel
 
 *££ · around 275 · Thu–Sun*
 
-Founded in **1991 by Malcolm Hardee** in an old church hall. **The heckling is part of the format**, and comedians either handle it or are eaten. It won the **first ever Chortle Award for Best Large Venue** in 2002.
+```venue-card
+What it is: Stand-up where heckling is part of it
+Price: ££
+When: Thursday to Sunday, usually 8pm
+Doors: From 7pm; unreserved, so arrive early
+Size: Around 275
+Where: Creek Road, SE10 9SW · 5 min from Cutty Sark DLR, 10 from Greenwich
+```
+
+Founded in **1991 by Malcolm Hardee** in an old church hall. Comedians either handle the hecklers or are eaten. It won the **first ever Chortle Award for Best Large Venue** in 2002.
 
 ![The purple, gothic-arched former church hall frontage of Up the Creek, with painted comedy banners and an awning reading "Disco Party Nites" and "Hilariously Funny Live Comedy"](../../assets/articles/best-comedy-clubs-london/up-the-creek-exterior.jpg)
 
 Not the room for a nervous first-timer.
 
-**Seating is unreserved**, doors open an hour or more before the show, and the club advises arriving early for the best seats. The front rows are part of the act.
+The front rows are part of the act.
 
-Typical timings are **doors 7pm for an 8pm start**, with earlier 7.30pm shows on some nights and a later 8.45pm on others, so check the specific date.
-
-**SE10 9SW on Creek Road**, five minutes from Cutty Sark DLR and ten from Greenwich.
+Some nights start at 7.30pm and others at 8.45pm, so check the specific date.
 
 <div data-venue-listings="Up the Creek" data-compact></div>
 
@@ -258,7 +340,15 @@ Typical timings are **doors 7pm for an 8pm start**, with earlier 7.30pm shows on
 
 *£ · 100 seats · 2 min from King's Cross St Pancras*
 
-Opened in **June 2017**, and used by comedians for previews and works-in-progress. A hundred seats, **step-free from the street**.
+```venue-card
+What it is: Previews and works-in-progress
+Price: £
+Step-free: Yes, from the street
+Size: 100 seats
+Where: 2 min from King's Cross St Pancras
+```
+
+Opened in **June 2017**.
 
 Tickets are cheap, but shows are unpolished by design, run from notes, and sometimes stop and restart. Almost every other room in this guide is a pub cellar or an upstairs function room, so this is the step-free option in central London comedy. Being two minutes from a mainline station also makes it easy to get home from a late show.
 
@@ -266,13 +356,21 @@ Tickets are cheap, but shows are unpolished by design, run from notes, and somet
 
 *££ · Dean Street*
 
+```venue-card
+What it is: Hour-long solo shows, theatre and cabaret
+Price: ££
+Best time: September to Christmas, for Edinburgh transfers
+Where: Dean Street, W1D 3NE · 4 min from Tottenham Court Road
+Booking: ahead | Good runs sell out weeks in advance
+```
+
 New theatre, cabaret and full-length stand-up hours, and the London stop for most Edinburgh transfers, so a show you missed in August turns up here between September and Christmas.
 
 Club nights give you five acts doing twenty minutes; Soho Theatre gives you one act doing an hour.
 
-**A second venue, Soho Theatre Walthamstow,** is on Hoe Street, **E17 4QH**, in a restored art deco cinema. The original is at **W1D 3NE on Dean Street**, four minutes from Tottenham Court Road.
+**A second venue, Soho Theatre Walthamstow,** is on Hoe Street, **E17 4QH**, in a restored art deco cinema.
 
-**Book ahead.** These are theatre runs with named performers, and the good ones sell out weeks in advance.
+These are theatre runs with named performers.
 
 <div data-venue-listings="Soho Theatre" data-compact></div>
 
@@ -280,32 +378,51 @@ Club nights give you five acts doing twenty minutes; Soho Theatre gives you one 
 
 *£ · above a pub*
 
-Above the Camden Head pub, **not the Islington pub of the same name** where Angel Comedy runs. This one is **NW1 0LU**, on Camden High Street.
+```venue-card
+What it is: Touring acts, previews and new material
+Price: £
+Seating: Unreserved, above the bar
+Where: Camden High Street, NW1 0LU · 2 min from Camden Town
+```
+
+Above the Camden Head pub, **not the Islington pub of the same name** where Angel Comedy runs.
 
 ![The corner exterior of The Camden Head pub, established 1787, with a blue "Camden Comedy Club" sign on the roofline above hanging flower baskets](../../assets/articles/best-comedy-clubs-london/camden-comedy-club-camden-head.jpg)
 
 *The Camden Head, Camden Town.*
 
-Touring acts, previews and new-material nights in a small upstairs room. Seating is unreserved and the sound of the bar carries. **Camden Town station is two minutes away.**
+The room is small and the sound of the bar carries.
 
 ### Covent Garden Comedy Club, Covent Garden
 
 *££ · central*
 
-A long-running central club with a weekend bill. **It is at WC2N 6NG**, in the streets between Covent Garden and Charing Cross, within five minutes of most West End theatres, so a 6pm or late show either side of a theatre booking is practical.
+```venue-card
+What it is: A weekend bill
+Price: ££
+Good for: Before or after a West End show
+Where: WC2N 6NG · 4 min from Charing Cross, Leicester Square or Covent Garden
+```
 
-Charing Cross, Leicester Square and Covent Garden stations are each about four minutes away.
+A long-running central club in the streets between Covent Garden and Charing Cross, within five minutes of most West End theatres, so a 6pm or late show either side of a theatre booking is practical.
 
 ### Big Belly Comedy Club, Waterloo
 
 *£–££ · a vaulted cellar*
 
-In a **brick vaulted cellar** near Waterloo, with low arched ceilings and no natural light.
+```venue-card
+What it is: Weekend bills in a brick vaulted cellar
+Price: Under £20; midweek from £5
+Weekends: Friday 7pm and 9pm, Saturday 6pm and 8.30pm
+Sundays: New-act competition
+Where: SE1 9LQ, a few minutes from Waterloo
+```
 
-**Weekend timetable**: Friday shows at 7pm and 9pm, Saturday at 6pm and 8.30pm. Their Midweek Madness nights start **from £5**, against weekend tickets that stay under £20. **Sunday is a new-act competition**, five minutes each.
+The cellar has low arched ceilings and no natural light.
 
-**SE1 9LQ**, a few minutes from Waterloo, and the last trains from there run late enough for the 9pm show.
+The cheap midweek nights are called Midweek Madness. Acts in the Sunday competition get five minutes each.
 
+The last trains from Waterloo run late enough for the 9pm show.
 
 ---
 
