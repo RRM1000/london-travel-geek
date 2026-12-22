@@ -166,7 +166,7 @@ The menu is written each day around meat for the table. The showpiece is a **lam
 
 ### The Baring, Islington
 
-*££ · Angel · Cited by 2 sources · #17, Estrella Damm Top 50 Gastropubs 2026*
+*££ · Essex Road · Cited by 2 sources · #17, Estrella Damm Top 50 Gastropubs 2026*
 
 ```venue-card
 What to order: Highland beef rump
@@ -318,7 +318,7 @@ The most-cited pub roast in south London — four independent sources, more than
 
 ### The Drapers Arms, Islington
 
-*££ · Highbury & Islington · Cited by 2 sources · #67, Estrella Damm extended list (51–100)*
+*££ · Caledonian Road & Barnsbury · Cited by 2 sources · #67, Estrella Damm extended list (51–100)*
 
 ```venue-card
 What to order: 48-day-aged sirloin

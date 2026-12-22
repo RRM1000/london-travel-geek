@@ -432,7 +432,7 @@ The bar stays open when the kitchen is closed. The pub closes after lunch on 23 
 
 ### The Drapers Arms, Islington — a pie that funds a charity
 
-*££ · Highbury & Islington · Cited by 8 sources · #14 of 20, Time Out · #14 of 50, Evening Standard · #67, Estrella Damm extended list (51–100) · [book a table](https://www.opentable.co.uk/the-drapers-arms-reservations-london?restref=53308)*
+*££ · Caledonian Road & Barnsbury · Cited by 8 sources · #14 of 20, Time Out · #14 of 50, Evening Standard · #67, Estrella Damm extended list (51–100) · [book a table](https://www.opentable.co.uk/the-drapers-arms-reservations-london?restref=53308)*
 
 ```venue-card
 What to order: The pie, with £1 to charity

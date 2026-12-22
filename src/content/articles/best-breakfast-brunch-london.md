@@ -350,7 +350,7 @@ The **ricotta hotcakes with fresh banana and honeycomb butter** are the signatur
 
 ### Caravan, Clerkenwell
 
-*£ · Exmouth Market · 9 London sites · its own roastery · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/caravanrestaurants/reservations/create/search?venues=caravankingscross,caravancanarywharf,caravancity,caravancoventgarden,caravanexmouthmarket,caravanfitzrovia,caravanbankside,vardochelsea,caravanmanchester)*
+*££ · Exmouth Market · 9 London sites · its own roastery · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/caravanrestaurants/reservations/create/search?venues=caravankingscross,caravancanarywharf,caravancity,caravancoventgarden,caravanexmouthmarket,caravanfitzrovia,caravanbankside,vardochelsea,caravanmanchester)*
 
 ```venue-card
 What to order: Cornbread with a fried egg and avocado, £15

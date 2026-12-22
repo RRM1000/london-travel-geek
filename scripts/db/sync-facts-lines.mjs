@@ -1,0 +1,57 @@
+// Refreshes the italic facts line under a venue's heading from the database, one venue at a time.
+//
+// scripts/sync-article-facts.mjs rebuilds a whole line from the Sheet and only knows headings that are exactly the
+// venue's name. Most guides head an entry "The Baring, Islington" and carry a citation count and a booking link in the
+// line, so this changes only what the database holds and leaves the rest of the line alone:
+//
+//   the price band   from places.price_band
+//   the place        the part after the price: attributes "Facts Line".place, else the nearest station (with --place)
+//   the hours        the part that holds a time of day: attributes "Facts Line".hours
+//
+//   node scripts/db/sync-facts-lines.mjs <guide> "<Venue>" ["<Venue>" ...] [--place] [--write]
+//
+// Run it from a folder with work/.env (see lib.mjs). LTG_SITE names the site folder when that is somewhere else.
+import fs from "node:fs";
+import path from "node:path";
+import { connect } from "./lib.mjs";
+
+const args = process.argv.slice(2);
+const flags = new Set(args.filter((a) => a.startsWith("--")));
+const [guide, ...venues] = args.filter((a) => !a.startsWith("--"));
+if (!guide || !venues.length) { console.error('usage: sync-facts-lines.mjs <guide> "<Venue>" [...] [--place] [--write]'); process.exit(1); }
+
+const file = path.join(process.env.LTG_SITE ?? ".", "src/content/articles", `${guide}.md`);
+const raw = fs.readFileSync(file, "utf8");
+const eol = raw.includes("\r\n") ? "\r\n" : "\n";
+const lines = raw.split(/\r?\n/);
+const client = await connect();
+let changed = 0, failed = 0;
+
+for (const venue of venues) {
+  const { rows: [row] } = await client.query(
+    `select id, name, price_band, nearest_station, attributes->'Facts Line' as line from places
+     where lower(name) = lower($1) and duplicate_of is null and category <> 'hotel' order by recommended desc, id limit 1`, [venue]);
+  const h = lines.findIndex((l) => /^#{2,3} /.test(l) && l.replace(/^#+ (\d+\. )?/, "").toLowerCase().startsWith(venue.toLowerCase()));
+  const end = lines.findIndex((l, i) => i > h && /^#{1,3} /.test(l));
+  // A photo caption is italic too: the facts line is the one with separators.
+  const at = h < 0 ? -1 : lines.findIndex((l, i) => i > h && (end < 0 || i < end) && /^\*[^*].* · .*\*$/.test(l.trim()));
+  if (!row || at < 0) { console.log(`  ! ${venue}: ${row ? "no facts line in the guide" : "not in the database"}`); failed++; continue; }
+
+  const parts = lines[at].trim().slice(1, -1).split(" · ");
+  const priced = /^£+(–£+)?$/.test(parts[0]);
+  if (priced && row.price_band) parts[0] = row.price_band;
+  const place = row.line?.place ?? (flags.has("--place") ? row.nearest_station : null);
+  if (place) parts[priced ? 1 : 0] = place;
+  if (row.line?.hours) {
+    const t = parts.findIndex((p) => !p.includes("](") && /\b(noon|midnight|\d{1,2}(\.\d\d)?(am|pm))\b/.test(p));
+    if (t >= 0) parts[t] = row.line.hours;
+  }
+  const next = `*${parts.join(" · ")}*`;
+  if (next === lines[at].trim()) { console.log(`  = ${venue}`); continue; }
+  console.log(`  ${venue}\n    - ${lines[at].trim().slice(0, 150)}\n    + ${next.slice(0, 150)}`);
+  lines[at] = next; changed++;
+}
+await client.end();
+if (changed && flags.has("--write")) fs.writeFileSync(file, lines.join(eol));
+console.log(`${guide}: ${changed} changed${changed && !flags.has("--write") ? " (dry run)" : ""}`);
+if (failed) process.exitCode = 1;

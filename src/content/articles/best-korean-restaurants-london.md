@@ -197,7 +197,7 @@ Where: 282 Burlington Road, New Malden
 
 ### Tongdak, Kingston Road
 
-*£ · fried chicken · Cited by 1 source*
+*££ · fried chicken · Cited by 1 source*
 
 ```venue-card
 What to order: Garlic soy or yangnyeom chicken

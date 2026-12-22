@@ -387,7 +387,7 @@ The short version: **A. Wong** in Victoria is the two-starred lunch; **Royal Chi
 
 ### Wong Kei, Chinatown
 
-*££ · 41–43 Wardour Street · Cited by 3 sources*
+*£ · 41–43 Wardour Street · Cited by 3 sources*
 
 ```venue-card
 What to order: Roast meats over rice, wonton soup

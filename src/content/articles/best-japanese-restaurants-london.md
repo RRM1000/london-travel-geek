@@ -338,7 +338,7 @@ The original London Nobu, from **chef Nobu Matsuhisa and his business partner Ro
 
 *SUSHISAMBA Covent Garden.*
 
-*££££ · 39th floor · Cited by 2 sources*
+*££££ · 38th and 39th floors · Cited by 2 sources*
 
 ```venue-card
 What to order: Sushi, robata, seviche and churrasco

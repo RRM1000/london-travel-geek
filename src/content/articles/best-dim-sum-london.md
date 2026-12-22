@@ -223,7 +223,7 @@ The name is the menu: dim sum, and Cantonese roast duck carved to order. Add the
 
 ### Yauatcha City, Broadgate
 
-*£££ · Broadgate Circle · noon to midnight Monday to Saturday*
+*£££ · Broadgate Circle · noon to midnight Monday to Wednesday, to 1am Thursday to Saturday*
 
 ```venue-card
 What to order: Infinite Yum Cha brunch, £49

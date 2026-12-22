@@ -228,7 +228,7 @@ The prices are Time Out's. A counter faces the chefs and a lower room has banque
 
 ### Sushi Kyu, Soho — ten seats, from £51.80
 
-*££ · 30 Brewer Street, W1F 0SS · Cited by 7 sources · #10 of 20, Time Out · [book a table](https://www.opentable.co.uk/r/sushi-kyu-reservations-london?restref=347577)*
+*£££ · 30 Brewer Street, W1F 0SS · Cited by 7 sources · #10 of 20, Time Out · [book a table](https://www.opentable.co.uk/r/sushi-kyu-reservations-london?restref=347577)*
 
 ```venue-card
 What to order: The omakase
@@ -372,7 +372,7 @@ The **prestige omakase** runs to about 22 courses, and a sommelier's pairing is 
 
 ### Takahashi, South Wimbledon — eight guests a night
 
-*£££ · 228 Merton Road, SW19 1EQ · Cited by 5 sources · [book a table](https://www.takahashi-restaurant.co.uk/rsvp)*
+*££££ · 228 Merton Road, SW19 1EQ · Cited by 5 sources · [book a table](https://www.takahashi-restaurant.co.uk/rsvp)*
 
 ```venue-card
 What to order: The omakase
@@ -393,7 +393,7 @@ The price is for its winter menu. It cannot cater for intolerances either.
 
 ### Cubé, Mayfair — omakase at a counter or a table
 
-*£££ · 4 Blenheim Street, W1S 1LB · Cited by 4 sources · [book a table](https://www.opentable.co.uk/restaurant/profile/143934/reserve?rid=143934&restref=143934)*
+*££££ · 4 Blenheim Street, W1S 1LB · Cited by 4 sources · [book a table](https://www.opentable.co.uk/restaurant/profile/143934/reserve?rid=143934&restref=143934)*
 
 ```venue-card
 What to order: The Cubé omakase, at the counter
@@ -434,7 +434,7 @@ The menu is free of gluten, nuts and celery.
 
 ### Mayha, Marylebone — eleven seats, with a lunch you can walk into
 
-*£££ · 43 Chiltern Street, W1U 6LS · Cited by 4 sources · [book a table](https://www.sevenrooms.com/reservations/mayha)*
+*££££ · 43 Chiltern Street, W1U 6LS · Cited by 4 sources · [book a table](https://www.sevenrooms.com/reservations/mayha)*
 
 ```venue-card
 What to order: The lunch omakase
@@ -475,7 +475,7 @@ Service begins promptly for everyone at once.
 
 ### Kikuchi, Fitzrovia — a sushi bar since 1998
 
-*£££ · 14 Hanway Street, W1T 1UD · Cited by 3 sources*
+*££££ · 14 Hanway Street, W1T 1UD · Cited by 3 sources*
 
 ```venue-card
 What to order: The omakase, or a sushi selection

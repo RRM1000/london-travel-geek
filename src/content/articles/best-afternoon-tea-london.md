@@ -208,7 +208,7 @@ The champagne is poured tableside. Sandwiches run to **Dorrington ham with truff
 
 ### The Savoy, Covent Garden
 
-*££££ · the Thames Foyer · Cited by 3 sources*
+*££££ · The Gallery · Cited by 3 sources*
 
 ```venue-card
 What to order: The hotel's signature scones

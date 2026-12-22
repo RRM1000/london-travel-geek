@@ -181,7 +181,7 @@ Started in a **nineteenth-century watchman's hut** on Bermondsey Street and now 
 
 ### Caravan, Clerkenwell
 
-*£ · 10 min from Farringdon*
+*££ · 10 min from Farringdon*
 
 An all-day kitchen with its own roastery attached, in a big industrial room.
 

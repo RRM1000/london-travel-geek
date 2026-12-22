@@ -92,7 +92,7 @@ Where: Market Halls, Holles Street, 2 min from Oxford Circus
 
 ### Chick'N'Sours — joint second, and it is in a Canada Water food hall
 
-*£–££ · King's Cross · Joint second, Fried Chicken Championships 2026 · Cited by 7 sources*
+*£–££ · Canada Water · Joint second, Fried Chicken Championships 2026 · Cited by 7 sources*
 
 ```venue-card
 What to order: Fried chicken sandwich and a sour cocktail
