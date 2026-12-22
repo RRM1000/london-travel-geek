@@ -69,107 +69,184 @@ There is no judged award for London barbecue: **the British BBQ Society judges c
 
 *££ · Shoreditch · Cited by 9 sources*
 
+```venue-card
+What to order: The beef brisket bun
+Price: £15 to £30 a head
+Opening times: Mon–Sat noon to 11pm, Sun noon to 10pm
+Good for: A loud night, not quiet conversation
+Payment: Card only
+Where: 35 Sclater Street, Shoreditch
+Booking: walk-in | Or online, for up to six
+```
+
 ![A tray of sliced beef brisket with a black bark and a pink smoke ring, glazed pork ribs and pulled pork, with pickles and a pot of sauce on a wooden table](../../assets/articles/best-barbecue-london/smokestak-brisket.jpg)
 
 *Smokestak's brisket, with ribs and pulled pork.*
 
 **Nine of fifteen sources name it**, and it holds a Michelin Bib Gourmand, a general award rather than a barbecue one.
 
-**The beef brisket is the dish.** It is smoked overnight for twelve to fourteen hours over English oak, then served in a slightly sweet, pillowy bun — moist and smoky rather than dry and bark-heavy.
+**The beef brisket** is smoked overnight for twelve to fourteen hours over English oak, then served in a slightly sweet, pillowy bun — moist and smoky rather than dry and bark-heavy.
 
-The room is dark, semi-industrial and loud; Time Out likens it to eating in a medieval nightclub, so it is not a place for quiet conversation.
-
-It is at 35 Sclater Street, open Monday to Saturday noon to 11pm and Sunday noon to 10pm. Walk-ins are welcome; online bookings cover tables of up to six. It takes card only.
+The room is dark, semi-industrial and loud; Time Out likens it to eating in a medieval nightclub.
 
 ### Acme Fire Cult — second on the list, and the vegetables lead
 
 *££ · Dalston · Cited by 7 sources*
 
+```venue-card
+What to order: The vegetables, or a chop to share
+Price: £15 to £30 a head
+Lunch: Thu–Fri noon to 4pm, Sun noon to 4pm
+Dinner: Tue–Fri from 5.30pm; Sat from 1pm
+Closed: Mondays
+Where: The Bootyard, Abbot Street, Dalston
+Booking: ahead | Online for one to eight
+```
+
 ![A sliced T-bone steak resting in its juices on a white plate, with two dishes of roast new potatoes and herbs on a wooden table](../../assets/articles/best-barbecue-london/acme-fire-cult.jpg)
 
 *Acme Fire Cult's chop.*
 
-The second most-cited restaurant here **builds its menu primarily around vegetables**. Chef Andrew Clarke cooks over live fire but has moved deliberately away from what the trade calls dude food, using fermenting and preserving to cut waste. There is a chop to share, but meat is not the organising idea.
+The second most-cited restaurant here **builds its menu primarily around vegetables**. Chef Andrew Clarke cooks over live fire but has moved deliberately away from what the trade calls dude food, using fermenting and preserving to cut waste. Meat is not the organising idea.
 
-It sits in the Bootyard on Abbot Street in Dalston, in a former wine bar **opposite the 40FT Brewery taproom**, and the draught beer is 40FT's. The kitchen is on a covered outdoor terrace, so it is smoky and loud outside and quieter inside.
+It sits in a former wine bar **opposite the 40FT Brewery taproom**, and the draught beer is 40FT's. The kitchen is on a covered outdoor terrace, so it is smoky and loud outside and quieter inside.
 
-**It takes bookings** for one to eight guests online, and groups of nine or more get a set family-style feasting menu. It is **closed Monday**: Tuesday and Wednesday dinner from 5.30pm, Thursday and Friday lunch (noon to 4pm) and dinner, Saturday from 1pm, Sunday noon to 4pm.
+Groups of nine or more get a set family-style feasting menu.
 
 ### Texas Joe's — Hill Country, and closed half the week
 
 *££ · Bermondsey, by London Bridge · Cited by 6 sources*
 
-**Joe Walters opened it in 2013 specifically to bring Hill Country barbecue to London**, and it is the closest thing here to the Texan original: a canteen-style room by London Bridge where slow-smoked meat is the whole menu.
+```venue-card
+What to order: Oak-smoked brisket or pork ribs
+Price: £15 to £30 a head
+Lunch: Thu–Fri noon to 3pm, Sat from noon
+Dinner: Tue–Sat, to 10pm (Tue–Fri from 5pm)
+Closed: Sunday and Monday
+Where: 8–9 Snowsfields, by London Bridge
+Booking: walk-in
+```
 
-**Beef brisket, chicken thighs, pork ribs and mutton shoulder go over oak**. Sides include bacon-wrapped jalapeños and a cakey jalapeño cornbread.
+**Joe Walters opened it in 2013 specifically to bring Hill Country barbecue to London**, and it is the closest thing here to the Texan original: a canteen-style room where slow-smoked meat is the whole menu.
 
-> ⚠️ **Check the day before you go.** It is **closed Sunday and Monday**. Lunch runs **Thursday and Friday only**, noon to 3pm; dinner Tuesday to Friday from 5pm, Saturday from noon, all until 10pm. It is at 8-9 Snowsfields, and walk-ins are welcome.
+**Chicken thighs and mutton shoulder go over the oak too**. Sides include bacon-wrapped jalapeños and a cakey jalapeño cornbread.
 
 ### Cue Point — Afghan flavours, Texan technique
 
 *££ · The Garden Bar, Notting Hill · Cited by 5 sources*
 
+```venue-card
+What to order: Brisket burnt ends with torshi pickles
+Price: £15 to £30 a head
+Opening times: Tue–Sat noon to 4pm and 5pm to 10pm
+Sunday: Barbecue roast platters, noon to 8pm
+Halal: The whole kitchen
+Where: 41 Bramley Road, W10 6SZ
+Booking: ahead | Takes bookings
+```
+
 **Time Out's number one.** **Mursal Saiq and Joshua Moroney** cook Afghan flavours through Texan tradition — torshi pickles alongside brisket burnt ends and hot link sausages.
 
 Saiq and Moroney also run the business as a training route for refugees: professional catering courses and qualifications, alongside language teaching and trauma therapy.
 
-After years of residencies across the city it now has a permanent home — **The Garden Bar, Grill & Smokehouse, 41 Bramley Road, W10 6SZ**, open Tuesday to Saturday for lunch from noon to 4pm and dinner from 5pm to 10pm, with barbecue roast platters on Sunday from noon to 8pm. **It takes bookings, and the kitchen is fully halal.**
+After years of residencies across the city it now has a permanent home at **The Garden Bar, Grill & Smokehouse** in Notting Hill.
 
 ### Cinder — the one that is fun about it
 
 *££ · St John's Wood and Belsize Park · Cited by 4 sources*
 
+```venue-card
+What to order: Josper-grilled steak, octopus salad
+Price: £15 to £30 a head
+Lunch: Mon–Sat noon to 2.30pm, Sun noon to 3pm
+Dinner: Mon–Sat from 5pm, Sun 5.30pm to 8.30pm
+Where: 5 St John's Wood High Street; also Belsize Park
+Booking: ahead | Both sites take bookings
+```
+
 Painted tiles and bare plaster, with LEGO figurines and miniature chairs made out of Champagne cages scattered through the room. The cooking is serious; the room is not.
 
-**It is the debut solo project of Jake Finn, formerly of the Ritz**, and there are two of them - St John's Wood and Belsize Park. The heat comes off a **charcoal Josper oven** rather than a smoker, so this is fire-and-small-plates, not low-and-slow: roasted squash with dukkah, octopus salad, steaks butchered in-house.
-
-**Both sites take bookings.** St John's Wood (5 St John's Wood High Street) and Belsize Park serve lunch from noon to 2.30pm and dinner from 5pm Monday to Saturday; on Sunday lunch runs noon to 3pm and dinner 5.30pm to 8.30pm.
+**It is the debut solo project of Jake Finn, formerly of the Ritz.** The heat comes off a **charcoal Josper oven** rather than a smoker, so this is fire-and-small-plates, not low-and-slow: roasted squash with dukkah, octopus salad, steaks butchered in-house. Both sites keep the same hours.
 
 ### Big Easy — ribs and cheap lobster
 
 *££ · Canary Wharf and Covent Garden · Cited by 4 sources*
 
+```venue-card
+What to order: Lobster alongside pit-cooked ribs
+Price: £15 to £30 a head
+Weekend deal: From £35.50, unlimited barbecue or half a lobster
+Canary Wharf: Mon and Sun noon to 9pm, Tue–Thu to 10pm, Fri–Sat to 10.30pm
+Good for: Large groups, with live bands
+Where: Crossrail Place, E14 5AR; 12 Maiden Lane, WC2E 7NA
+```
+
 ![The Big Easy Bar-B-Q and Crabshack sign on the Park Level of Crossrail Place at Canary Wharf, under the timber lattice roof of the building, which rises straight out of the dock water with the towers behind](../../assets/articles/best-barbecue-london/big-easy-crossrail-place.jpg)
 
 *Big Easy, Canary Wharf.*
 
-Big Easy built its reputation on **lobster alongside pit-cooked ribs**, and the weekend deal still pairs them: half a lobster or unlimited barbecue from £35.50 on Saturday and Sunday. It is a mini-chain, loud, with live bands, and suits a large group.
+Big Easy built its reputation on **lobster alongside pit-cooked ribs**, and the Saturday and Sunday deal offers one or the other. It is a mini-chain, and loud.
 
-**The Canary Wharf branch** sits on the Park Level of Crossrail Place, under the timber lattice roof, with the roof garden alongside. **Park Level, Crossrail Place, E14 5AR.** Monday noon to 9pm, Tuesday to Thursday noon to 10pm, Friday and Saturday to 10.30pm, Sunday noon to 9pm.
+**The Canary Wharf branch** sits on the Park Level of Crossrail Place, under the timber lattice roof, with the roof garden alongside.
 
-**Covent Garden** is at 12 Maiden Lane, WC2E 7NA: noon to 9pm Monday to Thursday, later on Friday and Saturday.
+**Covent Garden** opens noon to 9pm Monday to Thursday, later on Friday and Saturday.
 
 ### Temper — a short menu, held to
 
 *££ · Soho · Cited by 4 sources*
 
+```venue-card
+What to order: Rare-breed steak, aged 60 days on average
+Price: £15 to £30 a head
+Tacos: £9.50 on Taco Tuesday
+Sunday roast: From £29.90, sells out by Friday
+Opening times: Sun–Mon noon to 9pm, Tue–Sat to 10.15pm
+Where: 25 Broadwick Street, Soho; also the City
+Booking: ahead | Takes bookings
+```
+
 ![The open kitchen at temper seen across a marble counter laid for service, with chefs working by a wood-fired oven and a chalkboard above the pass](../../assets/articles/best-barbecue-london/temper-counter.jpg)
 
 *Temper's counter, wrapping the fire.*
 
-Open-fire cooking around a counter that wraps the kitchen, so you sit watching the wood oven work. Two sites, **Soho (25 Broadwick Street, open since 2016) and the City (2 Angel Court)**, and the menu runs tacos alongside the meat, with a £9.50 Taco Tuesday.
+Open-fire cooking around a counter that wraps the kitchen, so you sit watching the wood oven work. Soho has been open since 2016, and the City site is at 2 Angel Court. The menu runs tacos alongside the meat.
 
-The steaks are butchered in-house from rare-breed beef from one North Yorkshire farm, dry-aged for 60 days on average, and the restaurant warns *when they're gone, they're gone*.
-
-It takes bookings. Soho serves a Sunday roast from £29.90, which it says sells out by Friday; Soho is open noon to 9pm on Monday and Sunday and to 10.15pm Tuesday to Saturday.
+The steaks are butchered in-house and dry-aged, from one North Yorkshire farm, and the restaurant warns *when they're gone, they're gone*. The Sunday roast is at Soho.
 
 ### Burnt Smokehouse — Leyton, and worth the Central line
 
 *£–££ · Leyton · Cited by 3 sources*
 
+```venue-card
+What to order: Smoked brisket, by weight
+Price: Up to £30 a head
+Best time: Before the meat sells out
+Where: 161a Midland Road, Leyton, E10 6JT
+```
+
 A local couple, **Sufia Khan and Abidur Tarafder**, opened it in 2023; Abidur is the pitmaster.
 
-The cooking is **Texas-style rather than British-live-fire**: order the smoked brisket, sold by weight and served until it sells out, so the menu changes daily.
+The cooking is **Texas-style rather than British-live-fire**: the meat is served until it sells out, so the menu changes daily.
 
-**It is out at Leyton**, at 161a Midland Road, E10 6JT, twenty-odd minutes on the Central line from Oxford Circus.
+**It is out at Leyton**, twenty-odd minutes on the Central line from Oxford Circus.
 
 ### Whole Beast — nose-to-tail live fire in Brixton
 
 *Brixton · Cited by 3 sources*
 
-A restaurant at 336 Coldharbour Lane, SW9 8QH, cooking nose to tail over live fire. The YouTube creator Aton of Food singles out the **cherry cola barbecue chicken**, brined overnight and cooked low and slow, and the **beef dripping hash browns**.
+```venue-card
+What to order: Cherry cola barbecue chicken
+Open: Wed–Thu 5pm to 9pm, Fri 5pm to 9.30pm, Sat noon to 3pm
+Saturday evening: Burger smile meal, 5pm to 9.30pm
+Closed: Sunday to Tuesday
+Where: 336 Coldharbour Lane, Brixton, SW9 8QH
+Booking: ahead | On its website
+Button: Visit the website | https://www.wholebeast.co.uk/
+```
 
-**It is open from Wednesday to Saturday only.** Wednesday and Thursday it serves 5pm to 9pm and Friday 5pm to 9.30pm; Saturday is noon to 3pm, then the Ace of Hearts Burger Club smile meal from 5pm to 9.30pm. Book through [its website](https://www.wholebeast.co.uk/).
+A restaurant cooking nose to tail over live fire. The YouTube creator Aton of Food singles out the **cherry cola barbecue chicken**, brined overnight and cooked low and slow, and the **beef dripping hash browns**.
+
+The smile meal on Saturday evenings is from the Ace of Hearts Burger Club.
 
 ---
 
