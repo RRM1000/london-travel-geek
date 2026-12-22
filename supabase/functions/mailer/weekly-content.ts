@@ -238,10 +238,10 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
       items: picks.map((d) => {
         const price = String(d.price ?? "").trim();
         const offer = String(d.offer).replace(/\.$/, "");
-        const where = d.branches && !/^all$/i.test(String(d.branches)) ? ` (${String(d.branches)})` : "";
+        const where = branchNote(d);
         const when = [String(d.days ?? "").trim(), String(d.times ?? "").trim()].filter(Boolean).map((s, i) => (i ? s.charAt(0).toLowerCase() + s.slice(1) : s)).join(", ");
         return {
-          title: `${d.place_name}${where}`, url: String(d.source_url),
+          title: `${d.place_name}${where}`, url: String(d.source_url), linkLabel: detailsAt(String(d.source_url)),
           text: `${offer}${price && !/^free$/i.test(price) && !offer.includes(price.split(/[ /]/)[0]) ? ` (${price})` : ""}.${when ? ` ${when}.` : ""}`,
         };
       }),
@@ -321,6 +321,14 @@ const inSeason = (g: FeedGuide, today: string) => {
 };
 const guideItem = (g: FeedGuide): EditionItem => ({ title: g.title, url: g.url, text: brief(g.description, 190), image: g.image, alt: g.alt });
 
+/** "Details at dishoom.com": what the link under a deal says when it leaves our site. */
+export const detailsAt = (url: string) => `Details at ${url.replace(/^https?:\/\/(www\.)?/i, "").split(/[/?#]/)[0].toLowerCase()}`;
+/** A deal's branches in brackets, unless it runs at all of them or the note only says we don't know. */
+export const branchNote = (d: any) => {
+  const b = String(d.branches ?? "").trim();
+  return b && !/^(all|not stated|n\/a|unknown|one|single)\b/i.test(b) && !String(d.place_name).includes("(") ? ` (${b})` : "";
+};
+
 /**
  * Adds up to three of our guides, with photos: the most-read ones in season, one published in the last ten days,
  * and the most-read of the rest. Leaves out anything the edition links already or that the last few editions carried.
@@ -338,7 +346,7 @@ export function addGuides(ed: Edition, feed: FeedGuide[], today: string, recentU
   }) }) };
   const used = new Set([...recentUrls, ...ed.sections.filter((s) => s.key !== "guide").flatMap((s) => s.items.map((i) => i.url))]);
   // An area guide is already behind most event links, and a page whose season has gone is no use to anyone.
-  const pool = feed.filter((g) => !used.has(g.url) && !/-area-guide$/.test(g.slug) && (!g.season || inSeason(g, today)))
+  const pool = feed.filter((g) => !used.has(g.url) && !/-area-guide$/.test(g.slug) && !/has finished|have finished|is over/i.test(g.description) && (!g.season || inSeason(g, today)))
     .sort((a, b) => b.score - a.score);
   const season = pool.filter((g) => g.season).slice(0, 2);
   const fresh = pool.filter((g) => !season.includes(g) && g.published <= today && g.published > addDays(today, -10)).slice(0, 1);
@@ -348,7 +356,9 @@ export function addGuides(ed: Edition, feed: FeedGuide[], today: string, recentU
   const section: EditionSection = { key: "guides", title: ed.kind === "deals" ? "Guides for this month" : "Guides for this week", interests: [], items: picked.map(guideItem) };
   const sections = ed.sections.filter((s) => s.key !== "guide");
   // After the second section, so it is on the first screen or two and not under everything else.
-  sections.splice(Math.min(2, Math.max(0, sections.length - 1)), 0, section);
+  // After the first two sections, where people still are; the on-sale list isn't broken up, so there they close it.
+  const last = Math.max(0, sections.length - 1);
+  sections.splice(ed.kind === "on-sale" ? last : Math.min(2, last), 0, section);
   return { ...ed, sections };
 }
 

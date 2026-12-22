@@ -6,6 +6,7 @@
 //
 // Pure of Deno and Node APIs, so the edge function and scripts/mailer/kinds/monthly.mjs both import it.
 import { addDays, dayMonth, MONTHS } from "../_shared/mail/dates.ts";
+import { branchNote, detailsAt } from "./weekly-content.ts";
 import type { Edition, EditionItem, EditionSection, Query } from "./weekly-content.ts";
 
 const SITE = "https://www.londontravelgeek.co.uk";
@@ -36,7 +37,7 @@ const DEAL_GROUPS: { key: string; title: string; interests: string[]; types: str
 ];
 
 function dealItem(d: any): EditionItem {
-  const where = d.branches && !/^all$/i.test(String(d.branches)) && !String(d.place_name).includes("(") ? ` (${String(d.branches)})` : "";
+  const where = branchNote(d);
   const offer = String(d.offer).trim().replace(/\.$/, "");
   const price = String(d.price ?? "").trim();
   const when = [String(d.days ?? "").trim(), String(d.times ?? "").trim()].filter(Boolean)
@@ -46,12 +47,19 @@ function dealItem(d: any): EditionItem {
   const saysEnd = d.ends_on && new RegExp(`\\b${endDay}\\s*${endMon}`, "i").test(`${when} ${cond0}`);
   const ends = d.ends_on && !saysEnd ? ` Ends ${dayMonth(String(d.ends_on))}.` : "";
   const cond = String(d.conditions ?? "").trim();
+  const showPrice = price && !/^free$/i.test(price) && !offer.includes(price.split(/[ /]/)[0]);
+  // Brackets inside brackets read badly, so a price goes in its own sentence when either half already has some.
+  const ownSentence = showPrice && /\(/.test(offer + price);
   const text = [
-    `${offer}${price && !/^free$/i.test(price) && !offer.includes(price.split(/[ /]/)[0]) ? ` (${price})` : ""}.`,
+    `${offer}${showPrice && !ownSentence ? ` (${price})` : ""}.`,
+    ownSentence ? sentence(price) : "",
     when ? sentence(when.charAt(0).toUpperCase() + when.slice(1)) : "",
     cond && cond.length <= 140 ? sentence(cond) : "",
   ].filter(Boolean).join(" ") + ends;
-  return { title: `${d.place_name}${where}`, url: String(d.article_url || d.source_url), text };
+  // A bold name alone doesn't look like a link, so each deal says where it goes.
+  const url = String(d.article_url || d.source_url);
+  const linkLabel = d.article_url ? "See it in our guide" : detailsAt(url);
+  return { title: `${d.place_name}${where}`, url, linkLabel, text };
 }
 
 /** "London deals for January: Dishoom, Bancone and 18 more" */
