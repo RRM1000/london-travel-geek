@@ -51,67 +51,129 @@ Of the seven hotel spas below, four sell access on its own, two bundle it with a
 
 ### St Pancras London
 
-*King's Cross · Station: King's Cross St Pancras · [Hotels.com](hotelscom:360456)*
+*King's Cross · Station: King's Cross St Pancras*
+
+```venue-card
+Price: £80 for four hours
+What you get: Relaxation pool, sauna, steam room and gym
+Opening times: 7am to 9pm daily
+Good to know: Cards and phone payments, not cash
+Where: King's Cross St Pancras
+Button: Buy the pass | https://stpancraslondon.com/wellness/
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:360456)
 
 ![The red-brick Gothic entrance arch of the St Pancras hotel on Euston Road, with a clock tower at the right of the frontage](../../assets/articles/hotel-spa-pool-day-passes-london/st-pancras-hotel-entrance.jpg)
 
 *The St Pancras hotel frontage. Photo: [www.mgaylard.co.uk](https://commons.wikimedia.org/wiki/File:St_Pancras_Renaissance_Hotel_and_Station_Facade-6333.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-**The Spa Day Pass costs £80 and runs four hours**, with a personal welcome, a tour of the spa and a robe. It covers the relaxation pool with hydro loungers, the sauna, the steam room, the relaxation lounge and the gym. The spa occupies the hotel's original Victorian kitchens below ground, with a salt-wall sauna, and is open 7am to 9pm daily. Treatments are booked separately, and some include two hours of spa access. [St Pancras London's wellness page](https://stpancraslondon.com/wellness/) sells the pass online.
+**The Spa Day Pass** comes with a personal welcome, a tour of the spa and a robe. It covers the relaxation pool with hydro loungers, the sauna, the steam room, the relaxation lounge and the gym. The spa occupies the hotel's original Victorian kitchens below ground, with a salt-wall sauna. Treatments are booked separately, and some include two hours of spa access.
 
-**The one thing that decides a visit:** the spa's children's swimming hours are for in-house guests only, and the spa takes cards and phone payments, not cash.
+**The one thing that decides a visit:** the spa's children's swimming hours are for in-house guests only.
 
 ### The Landmark London
 
-*Marylebone · Station: Marylebone · [Hotels.com](hotel:the-landmark-london)*
+*Marylebone · Station: Marylebone*
 
-**The Thermal Journey is £150 for two hours**: entry to the wellness facilities, a reserved lounger, a heated neck and shoulder bag and a Yin tea. The spa has a vitality pool, a sauna and an aromatic steam room. It runs Monday to Sunday except bank holidays.
+```venue-card
+Price: £150 for two hours
+What you get: Vitality pool, sauna, steam room and a lounger
+Opening times: Daily except bank holidays
+Where: Marylebone
+Booking: ahead | Advance booking is required
+Button: Book the Thermal Journey | https://www.landmarklondon.co.uk/promotions/thermal-journey/
+```
 
-**The one thing that decides a visit:** for non-residents, a spa day or a treatment is the only way in, and advance booking is required. The longer Wellness Reset Journey, with a 90-minute massage, two hours of access and a detox lunch at the Champagne Bar, is £340 Monday to Thursday and £360 Friday to Sunday, booked at least 24 hours ahead. [Book the Thermal Journey on The Landmark's site](https://www.landmarklondon.co.uk/promotions/thermal-journey/).
+**Rooms and prices:** [Hotels.com](hotel:the-landmark-london)
+
+**The Thermal Journey** is entry to the wellness facilities, a reserved lounger, a heated neck and shoulder bag and a Yin tea. The spa has a vitality pool, a sauna and an aromatic steam room.
+
+**The one thing that decides a visit:** for non-residents, a spa day or a treatment is the only way in. The longer Wellness Reset Journey, with a 90-minute massage, two hours of access and a detox lunch at the Champagne Bar, is £340 Monday to Thursday and £360 Friday to Sunday, booked at least 24 hours ahead.
 
 ### Corinthia London
 
-*Whitehall · Station: Embankment · [Hotels.com](hotel:corinthia-london)*
+*Whitehall · Station: Embankment*
 
-The Biome spa is on a black-marble thermal floor, with the heat and water circuit built around an indoor swimming pool, a vitality pool, an amphitheatre sauna, an ice fountain, heated marble loungers and sleep pods. **The Spa Experience Pass includes the vitality pool, sauna, steam room, cold plunge, heated lounger, sleep pod and relaxation areas: £175 Monday to Friday and £200 Saturday and Sunday.** The spa is open 7am to 9pm.
+```venue-card
+Price: £175 Monday to Friday, £200 weekends
+What you get: Vitality pool, sauna, steam room and sleep pod
+Opening times: 7am to 9pm
+Where: Whitehall · Embankment
+Button: Visit the website | https://www.corinthia.com/en-gb/london/spa-at-corinthia-london/
+```
 
-**The one thing that decides a visit:** the price is for one person and the pass is for access only; non-residents also get in with a treatment of 60 minutes or longer. Day spa experiences, which add treatments and a light lunch with a glass of Bollinger, start at £375. [Corinthia's spa page](https://www.corinthia.com/en-gb/london/spa-at-corinthia-london/) books the pass.
+**Rooms and prices:** [Hotels.com](hotel:corinthia-london)
+
+The Biome spa is on a black-marble thermal floor, with the heat and water circuit built around an indoor swimming pool, a vitality pool, an amphitheatre sauna, an ice fountain, heated marble loungers and sleep pods. **The Spa Experience Pass includes the vitality pool, sauna, steam room, cold plunge, heated lounger, sleep pod and relaxation areas.**
+
+**The one thing that decides a visit:** the price is for one person and the pass is for access only; non-residents also get in with a treatment of 60 minutes or longer. Day spa experiences, which add treatments and a light lunch with a glass of Bollinger, start at £375.
 
 ## Spa days that include a treatment or a meal
 
 ### Pan Pacific London
 
-*City · Station: Liverpool Street · [Hotels.com](hotelscom:2162317984)*
+*City · Station: Liverpool Street*
+
+```venue-card
+Price: £120 for six hours, £240 for two people
+What you get: 18.5m infinity pool, sauna, steam room and gym
+Good for: A Sunday roast with the spa, £157.50
+Where: City · Liverpool Street
+Button: Buy the day pass | https://panpacificlondon.wearegifted.co.uk/sensory-wellbeing-day-pass
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:2162317984)
 
 ![The 18.5m infinity pool at Pan Pacific London, with floor-to-ceiling windows over the surrounding City buildings and loungers along the far side](../../assets/articles/hotel-spa-pool-day-passes-london/pan-pacific-london-pool.jpg)
 
 *The pool at Pan Pacific London.*
 
-**The SENSORY Wellbeing Day Pass is £120 for six hours** with the 18.5m infinity pool, sauna, steam room and gym, plus a glass of Champagne or a soft drink and 10% off treatments; it is £240 for two. [Buy it from Pan Pacific London's voucher page](https://panpacificlondon.wearegifted.co.uk/sensory-wellbeing-day-pass), and use it within 12 months.
+**The SENSORY Wellbeing Day Pass** adds a glass of Champagne or a soft drink and 10% off treatments, and is valid for 12 months.
 
-**The Sunday Roast and Wellbeing Day Pass is £157.50**: a roast at Straits Kitchen (Hereford sirloin, pork belly, chicken ballotine, sea bass or roasted cauliflower), then four hours in the spa before or after, with the gym, steam rooms, saunas and the 18.5m infinity pool overlooking Bishopsgate Plaza. The roast is served 1pm to 4pm. Robes, slippers and wet clothing are not allowed in the restaurant.
+**The Sunday Roast and Wellbeing Day Pass** is a roast at Straits Kitchen (Hereford sirloin, pork belly, chicken ballotine, sea bass or roasted cauliflower), then four hours in the spa before or after, with the gym, steam rooms, saunas and the 18.5m infinity pool overlooking Bishopsgate Plaza. The roast is served 1pm to 4pm. Robes, slippers and wet clothing are not allowed in the restaurant.
 
 **The one thing that decides a visit:** the Sunday pass is sold as a voucher that cannot be used until 7 days after purchase, and bookings are made by emailing the hotel's dining team. [Buy it from Pan Pacific London's voucher page](https://panpacificlondon.wearegifted.co.uk/sunday-roast-wellbeing-day-pass). On weekdays, the hotel also opens its wellbeing floor to external guests who book a treatment.
 
 ### Hotel Café Royal
 
-*Regent Street · Station: Piccadilly Circus · [Hotels.com](hotel:hotel-cafe-royal)*
+*Regent Street · Station: Piccadilly Circus*
 
-**Two packages for non-guests.** The **Weekday Escape** (Monday to Thursday, £229) is a 60-minute massage or facial with 90 minutes in the Akasha spa and a cold-pressed juice. The **Indulgent Spa Day** (Monday to Friday, £295) adds three hours of spa access and a three-course lunch at Akasha. Both include the 18m lap pool, sauna and jacuzzi. Akasha is open 7.15am to 9pm, and the fitness centre and massages are for ages 16 and over.
+```venue-card
+Price: £229 Monday to Thursday, £295 with lunch
+What you get: A treatment, 18m lap pool, sauna and jacuzzi
+Opening times: 7.15am to 9pm
+Where: Regent Street · Piccadilly Circus
+Button: Book the Weekday Escape | https://www.hotelcaferoyal.com/offers/weekday-escape/
+```
 
-**The one thing that decides a visit:** the price includes a treatment, and the Weekday Escape runs Monday to Thursday only. [Book the Weekday Escape](https://www.hotelcaferoyal.com/offers/weekday-escape/).
+**Rooms and prices:** [Hotels.com](hotel:hotel-cafe-royal)
+
+**Two packages for non-guests.** The **Weekday Escape** (Monday to Thursday, £229) is a 60-minute massage or facial with 90 minutes in the Akasha spa and a cold-pressed juice. The **Indulgent Spa Day** (Monday to Friday, £295) adds three hours of spa access and a three-course lunch at Akasha. Both include the 18m lap pool, sauna and jacuzzi. The fitness centre and massages are for ages 16 and over.
+
+**The one thing that decides a visit:** the price includes a treatment, and the Weekday Escape runs Monday to Thursday only.
 
 ### Rena Spa at Leonardo Royal London St Paul's
 
-*St Paul's · 10 Godliman Street, EC4V 5AJ · Station: St Paul's · [Hotels.com](hotelscom:275564)*
+*St Paul's · 10 Godliman Street, EC4V 5AJ · Station: St Paul's*
+
+```venue-card
+Price: £125 Monday to Thursday, £135 Friday to Sunday
+What you get: 50-minute treatment and three hours of spa
+Good to know: For over-18s
+Where: 10 Godliman Street, EC4V 5AJ · St Paul's
+Button: Visit the website | https://renaspa.co.uk/st-pauls/
+```
+
+**Rooms and prices:** [Hotels.com](hotelscom:275564)
 
 ![The indoor pool at Leonardo Royal London St Paul's, with tiled columns along both sides and palms in planters](../../assets/articles/hotel-spa-pool-day-passes-london/leonardo-royal-st-pauls-pool.jpg)
 
 *The pool at Leonardo Royal London St Paul's.*
 
-**The Indulgence Spa Day and the Wellness Spa Day are £125 Monday to Thursday and £135 Friday to Sunday**: a 50-minute treatment, three hours of spa access, a robe and slippers and a £10 skincare voucher. Time For You (£179 to £190) adds a 25-minute treatment, afternoon tea or a light lunch and a glass of Prosecco, and the Ultimate Tranquil Spa Day (£195 to £209) has two 50-minute treatments with lunch or tea. The hotel's pool is 16.6m, heated, with a spa pool, steam room and sauna beside it.
+**The Indulgence Spa Day and the Wellness Spa Day** are the same price: a 50-minute treatment, three hours of spa access, a robe and slippers and a £10 skincare voucher. Time For You (£179 to £190) adds a 25-minute treatment, afternoon tea or a light lunch and a glass of Prosecco, and the Ultimate Tranquil Spa Day (£195 to £209) has two 50-minute treatments with lunch or tea. The hotel's pool is 16.6m, heated, with a spa pool, steam room and sauna beside it.
 
-**The one thing that decides a visit:** the spa is for over-18s (16 and 17 under conditions you arrange with the spa), and cancelling within 48 hours costs the full price. Rena also runs spas at Leonardo Royal London Tower Bridge, which has a 25m heated indoor pool, at Leonardo London City and at NYX London Holborn, which has a 13m pool; [renaspa.co.uk](https://renaspa.co.uk/st-pauls/) has a page for each club.
+**The one thing that decides a visit:** 16 and 17-year-olds can use the spa only under conditions you arrange with it, and cancelling within 48 hours costs the full price. Rena also runs spas at Leonardo Royal London Tower Bridge, which has a 25m heated indoor pool, at Leonardo London City and at NYX London Holborn, which has a 13m pool; [renaspa.co.uk](https://renaspa.co.uk/st-pauls/) has a page for each club.
 
 ## Where a treatment buys the swim
 
