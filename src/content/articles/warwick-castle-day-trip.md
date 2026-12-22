@@ -35,6 +35,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 > 💡 **The Short Version:** **Book a tour** if you also want Oxford, Stratford-upon-Avon and the Cotswolds: Golden Tours' coach tour is **about 10 hours from £71.10**, leaving Victoria at 08:30, and it saves the train fare and the changes between towns, at the price of a short time at each stop. **On your own,** take **Chiltern from Marylebone to Warwick**, which Warwick Castle puts at **1 hour 45 minutes**, with Advance fares from **£6.40 one way**, then walk 15 minutes. **Tickets are from £22 in advance** and £39 at the gate. **The castle is open every day** except Christmas Day and a short closure in January, with **10am to 4pm daytime entry, last entry 3pm,** to 3 January 2027.
 
+```book-box
+Title: Ways to book Warwick Castle
+Option: Four stops | Oxford, Stratford, Cotswolds and the castle | From £71.10 | 10 to 11 hours by coach from Victoria, with a short time at each stop. | Check dates | 965
+Option: Three stops | Oxford, Stratford and Warwick | From £111.60 | The same length of day without the Cotswolds. | Check dates | 388694
+Option: More castle time | Train and an advance ticket | £22 plus the train | Direct from Marylebone, from £6.40 each way booked ahead, then a 15-minute walk. | See how it works | #by-train-from-marylebone
+Note: Prices are for one adult in November 2026. Check that the tour option you pick includes castle entry.
+```
+
 > ⚠️ **The Great Hall and State Rooms close early on some dates for weddings,** at 3pm on 9 December, and the castle shuts on Christmas Day and for a short closure in January. Check the attraction closures page before you book, and buy tickets in advance: they are £17 cheaper than at the gate.
 
 ## Tickets and prices

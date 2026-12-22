@@ -35,6 +35,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 > 💡 **The Short Version:** **Tours from London are private only:** the ones GetYourGuide lists are private, **from £595 for 9 hours** (Bletchley Park and Trent Park) and **from £860** for a private day, while **the train is 34 to 50 minutes from Euston** and the park is a five-minute walk from the station, so a tour saves the journey and little else. **On your own,** book an **adult ticket at £25.87 online**, which is an **Annual Pass** valid for 12 months. **Opening hours are short in winter:** 9:30 to 16:00 until 28 February 2027, with last admission at 14:00. **The computing museum on the same site is separate,** with its own ticket.
 
+```book-box
+Title: Ways to book Bletchley Park
+Option: Cheapest | Train and a direct ticket | £25.87 plus the train | From £6.80 each way from Euston, then a five-minute walk. The ticket lasts 12 months. | See the trains | #by-train-from-euston
+Option: Two wartime sites | Private tour with Trent Park | From £595 | 9 hours, Bletchley Park and Trent Park. | Check dates | 1515285
+Option: Bletchley only | Private day tour | From £860 | 9 hours. | Check dates | 649817
+Note: Prices in November 2026. There is no regular group tour from London, and a private one only makes sense for a group.
+```
+
 > ⚠️ **Bletchley Park is closed on 24, 25 and 26 December, and winter last admission is 14:00.** The Trust says to allow four to five hours, so from 1 November to 28 February arrive by 10:00 and book the earliest train you can.
 
 ## Tickets

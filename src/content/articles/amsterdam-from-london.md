@@ -35,11 +35,14 @@ faq:
 
 > 💡 **The Short Version:** **St Pancras to Amsterdam Centraal, about 4 hours direct**, no change of train (it calls at Brussels-Midi and Rotterdam Centraal on the way). Eurostar Standard **from £39** one-way, booked 10–11 months ahead for the cheapest fares. **Arrive 75–90 minutes before departure at both ends** — Amsterdam's own "UK Terminal" opened February 2025 and runs full UK and Dutch border checks before you board, same as St Pancras. You need **a passport, not an ID card**, issued within **10 years** and valid **3 months** after you leave; **ETIAS isn't required yet**. **As a day trip**, the realistic 08:16 train gives you under four hours in the city before you need to be back at the station — **one or two nights suits Amsterdam far better**. **Staying over?** See Where to stay below for four hotels, from opposite Centraal Station to the canal ring. **Van Gogh Museum tickets sell out**; Anne Frank House releases tickets exactly **six weeks ahead**, every Tuesday at 10am. **Or book a canal cruise now** — <a href="https://www.getyourguide.com/activity/-t56671?partner_id=WWP7I0R&amp;cmp=amsterdam-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">from £11</a>, with daytime departures near Centraal Station.
 
-**Book direct:**
-
-- **From £11** — <a href="https://www.getyourguide.com/activity/-t56671?partner_id=WWP7I0R&amp;cmp=amsterdam-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canal Cruise from Anne Frank House, Rijksmuseum or Centraal Station</a> — 4.3 from 21,641 reviews, 1 hour, several daytime departure points so it fits around a day-tripper's schedule
-- **From £23** — <a href="https://www.getyourguide.com/activity/-t56969?partner_id=WWP7I0R&amp;cmp=amsterdam-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Van Gogh Museum entry ticket</a> — 4.7 from 57,513 reviews, and the one ticket in this guide worth buying well before you travel
-- **From £23** — <a href="https://www.getyourguide.com/activity/-t7135?partner_id=WWP7I0R&amp;cmp=amsterdam-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Rijksmuseum entry ticket</a> — 4.7 from 33,424 reviews, and the easier of the two big museums to get into at short notice
+```book-box
+Title: What to book for Amsterdam
+Option: Fits a day trip | One-hour canal cruise | From £11 | Several daytime departures, including near Centraal Station. 4.3 from 21,641 reviews. | Check dates | 56671
+Option: Sells out first | Van Gogh Museum ticket | From £23 | No tickets are sold at the door. 4.7 from 57,513 reviews. | Check dates | 56969
+Option: Easier to get | Rijksmuseum ticket | From £23 | A few minutes' walk from the Van Gogh Museum. 4.7 from 33,424 reviews. | Check dates | 7135
+Option: Getting there | Direct Eurostar from St Pancras | From £39 one way | 4h19 out and 4h09 back. Cheapest booked 10 to 11 months ahead. | See the trains | #getting-there-the-eurostar
+Note: Prices are for one adult. The cruise and museum tickets do not include travel from London.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="56671" data-gyg-locale-code="en-GB" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

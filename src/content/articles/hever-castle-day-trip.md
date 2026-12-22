@@ -35,6 +35,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 
 > 💡 **The Short Version:** **Book a tour** only if you want it private: GetYourGuide lists a **Hever Castle and Chartwell private guided tour from £995** (10 hours) and a **Henry VIII, Hever Castle and Chiddingstone tour from £480** (8 hours); it saves the 1-mile walk from the station. **On your own,** take a **Southern train from London Bridge or Victoria** to **Hever station**, then walk about a mile. **An adult ticket was £25.50 online from 2 September to 19 November 2026.** **The castle opens at 12:00** in 2027, and it is closed on Mondays and Tuesdays until 30 November 2026.
 
+```book-box
+Title: Ways to book Hever Castle
+Option: Tudor day | Private tour with Chiddingstone | From £480 | 8 hours, with Hever and a preserved Tudor village. | Check dates | 1407220
+Option: Two great houses | Private tour with Chartwell | From £995 | 10 hours with a guide, Hever and Winston Churchill's home. | Check dates | 1585762
+Option: Cheapest | Train and castle ticket | £25.50 plus the train | From London Bridge or Victoria to Hever station, then about a mile on foot. | See how it works | #by-train-to-hever-or-edenbridge
+Note: Tour prices in December 2026. The castle ticket is the autumn 2026 online price for one adult.
+```
+
 > ⚠️ **The castle opens at midday, not with the gardens.** In 2027 the grounds open at 10:30 and the castle itself at 12:00, with final entry at 15:30 or 17:00 depending on the season, so a morning-only visit misses the inside.
 
 ## Opening times

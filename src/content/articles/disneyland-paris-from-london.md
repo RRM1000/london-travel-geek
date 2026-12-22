@@ -33,6 +33,15 @@ faq:
 
 > 💡 **The Short Version:** **No direct train.** Eurostar's **through ticket via Lille Europe** is one booking and Eurostar quotes **2h59** at best, but the four departures on Tuesday 10 November took **3h to 4h05** and cost **£82 to £170** one way in Standard, about **£201** return. **Eurostar to Gare du Nord, then the RER B and A**, takes about **an hour** from the Paris station to **Marne-la-Vallée–Chessy**, a **2-minute walk** from the gates, on a **€2.55** ticket. On that Tuesday the lowest Standard fares to Paris were **£53 out and £49.50 back**, about **£103** return. **A day trip works by way of Paris**: the 06:01 puts you at the gates about **10:30**, and the 21:02 home leaves you about **7 hours 45 minutes** in the park; via Lille it is about **6 hours**, and on a **Sunday** there is no through train before 11:04. **Book a park ticket with a date on it**: Disneyland Paris does not sell at the gate except for cash, vouchers or gift cards, and only while the parks have room. **Or book a package or ticket instead** — the <a href="https://www.getyourguide.com/activity/-t395320?partner_id=WWP7I0R&amp;cmp=disneyland-paris-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide 1-day ticket</a> is from **£45** and cancellable up to 3 days ahead, and Disney's own Eurostar packages bundle train, hotel and tickets. **Both parks in one day is a squeeze**; Disney's own advice for a first visit is two days.
 
+```book-box
+Title: What to book for Disneyland Paris
+Option: One day | 1-day ticket, one or two parks | From £45 | Dated mobile ticket, free to cancel up to 3 days ahead. | Check dates | 395320
+Option: Both parks | 2, 3 or 4-day ticket | From £125 | Disney advises two days for a first visit. | Check dates | 395319
+Option: Cheapest train | Eurostar to Paris, then the RER | About £103 return | Plus €5.10 for the RER. Up to about 7h45 in the park. | Compare the plans | #a-day-trip-or-a-night
+Option: One train ticket | Eurostar through ticket via Lille | About £201 return | A change at Lille but no Paris crossing. About 6 hours in the park. | See the times | #two-eurostar-routes-to-the-gates
+Note: Train fares are the lowest for one adult on Tuesday 10 November 2026. Park tickets do not include travel.
+```
+
 ## Two Eurostar routes to the gates
 
 **Route 1: the through ticket via Lille.** One booking on [Eurostar's London to Disneyland Paris page](https://www.eurostar.com/uk-en/train/london-to-disneyland-paris) takes you from St Pancras to Lille Europe on a direct Eurostar (1h22), then onto a TGV to Marne-la-Vallée–Chessy (a little over an hour). Eurostar sells through tickets up to 180 days before the return date. Departures and lowest Standard fares for Tuesday 10 November (Eurostar, 30 September), with arrival times in French time:

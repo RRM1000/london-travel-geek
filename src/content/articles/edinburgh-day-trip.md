@@ -33,10 +33,12 @@ faq:
 
 > 💡 **The Short Version:** **King's Cross to Edinburgh Waverley, roughly hourly, from 4h08** on LNER's fastest trains (most take nearer **4h30**). **Advance singles from £41.40** (**£27.55** with a railcard), booked about three weeks out; **Lumo runs the same route from £31.90**, calling at Stevenage, Newcastle and Morpeth. **Edinburgh Castle is £23.50 online, £26.00 at the gate** — book ahead, it sells out in summer. **A same-day return means 8 to 9 hours of travel alone**, so **one night beats a day trip**. **The Caledonian Sleeper**, from London Euston: board by 22:30, **vacate your room in Edinburgh by 08:00**, no travel day lost. **Or book it as one trip** — the <a href="https://www.getyourguide.com/activity/-t16135?partner_id=WWP7I0R&amp;cmp=edinburgh-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£219 rail day trip with castle entry</a> bundles the train, a bus tour and the castle ticket, though doing it yourself costs less. **Staying over?** Four hotels below, all Old Town or by Waverley.
 
-**Book a tour direct:**
-
-- **£219** — <a href="https://www.getyourguide.com/activity/-t16135?partner_id=WWP7I0R&amp;cmp=edinburgh-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Day Trip to Edinburgh by Rail with Castle Entry</a> — the train, a hop-on-hop-off bus tour and Edinburgh Castle entry bundled into one 15-hour day, 3.8 from 87 reviews
-- **£239** — <a href="https://www.getyourguide.com/activity/-t2275?partner_id=WWP7I0R&amp;cmp=edinburgh-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Edinburgh: The Royal City Tour from London</a> — an unescorted full-day rail trip, no castle entry included, 4.4 from 35 reviews
+```book-box
+Title: Ways to book Edinburgh
+Option: Castle entry included | Day trip by rail | £219 | Return train, hop-on hop-off bus and castle ticket in one 15-hour day. | Check dates | 16135
+Option: Cheapest | Train and castle, booked yourself | About £107 | Two £41.40 Advance singles and a £23.50 castle ticket. You choose the trains. | See how it works | #the-day-trip-products-compared
+Note: Prices are for one adult. The round trip is 8 to 9 hours on trains, so one night beats a day trip.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="16135" data-gyg-locale-code="en-GB" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

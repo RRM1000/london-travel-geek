@@ -38,11 +38,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 > - **The furthest:** [Rathfinny](#rathfinny-alfriston), near Alfriston on the South Downs, about two hours from Victoria. Tour and tasting £40. Book the taxi before you go.
 > - **Over 18s only** on most tours and tastings.
 
-**Book a tour:**
-
-- **£150** — <a href="https://www.getyourguide.com/activity/-t222855?partner_id=WWP7I0R&amp;cmp=vineyard-tours-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Full-day English wine tour with lunch</a>, 8 hours and three vineyards from London, rated 4.7 from 18 reviews (December 2026)
-- **£165** — <a href="https://www.getyourguide.com/activity/-t556234?partner_id=WWP7I0R&amp;cmp=vineyard-tours-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Sussex vintage bus wine tour with return train tickets</a>, 8 hours with a vineyard lunch, rated 4.6 from 9 reviews
-- **£175 for up to three** — <a href="https://www.getyourguide.com/activity/-t1462277?partner_id=WWP7I0R&amp;cmp=vineyard-tours-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">private wine tour with tastings and lunch</a>, 6 hours, three to five wineries, pick-up in London or the south-east
+```book-box
+Title: Ways to book a wine day
+Option: Three vineyards | Full-day English wine tour | £150 | 8 hours from London with tastings and lunch. 4.7 from 18 reviews. | Check dates | 222855
+Option: Vintage bus | Sussex vineyards by bus | £165 | Return train tickets, tastings and a vineyard lunch. 8 hours. 4.6 from 9 reviews. | Check dates | 556234
+Option: Private group | Wine tour for up to three | £175 a group | Three to five wineries, tastings, lunch and a pick-up. 6 hours. | Check dates | 1462277
+Option: Cheapest | Denbies by train | From £16.95 | An indoor tasting, 15 minutes' walk from Dorking station. The train is extra. | See the tours | #denbies-dorking
+Note: Prices in December 2026, for one person unless it says otherwise. Most tours and tastings are for over-18s only.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="222855" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

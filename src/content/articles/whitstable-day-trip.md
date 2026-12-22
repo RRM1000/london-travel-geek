@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 > 💡 **The Short Version:** **Whitstable is a train trip, and the tours to book are guided walks in the town:** GetYourGuide's **guided walking tour of town and shore is from £30 for 3 hours** and a **walk with beer tastings is from £60**. **On your own,** take **Southeastern high-speed from St Pancras, around 1 hour 15 minutes**, or from **Victoria in 1 hour 18 minutes at best**, with an **Anytime Day Single at £31.30**. **Book your oysters:** the Royal Native Oyster Stores and the Sportsman at Seasalter need booking ahead. **The beaches are pebbles,** and the station is under 10 minutes from the sea.
 
+```book-box
+Title: What to book for Whitstable
+Option: Town and shore | Guided walking tour | From £30 | 3 hours with a local guide. | Check dates | 1457308
+Option: With beer | Walking tour and beer tastings | From £60 | 4.5 hours. | Check dates | 1431259
+Option: With lunch | Walk, beer tastings and lunch | From £115 | 5 hours. | Check dates | 1457354
+Option: Getting there | Train from Victoria | £31.30 each way | Anytime single. 1h18 at best, or around 1h15 from St Pancras. | See the trains | #by-train
+Note: Prices are for one person in November 2026. The tours start in Whitstable, so the train is extra. The town and beach are free.
+```
+
 > ⚠️ **The popular oyster places fill up, so book before you board.** Southeastern says the Royal Native Oyster Stores gets very busy, and Visit Canterbury tells readers to book the Michelin-starred Sportsman well in advance.
 
 ## By train

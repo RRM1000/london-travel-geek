@@ -35,10 +35,13 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 > - **Once you are there:** Mountain Goat's **Ten Lakes Spectacular** minibus tour, **from £42** direct, collects at Oxenholme station at 09:00 and Windermere at 09:30, all year.
 > - **Stay a night** if you can: the trains are the same, and the day in the Lakes doubles.
 
-**Book a Lake District tour:**
-
-- **£349** — <a href="https://www.getyourguide.com/activity/-t2273?partner_id=WWP7I0R&amp;cmp=lake-district-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Lake District day tour from London with cream tea and cruise</a>, by train from Euston, rated 4.4 from 64 reviews
-- **£79** — <a href="https://www.getyourguide.com/activity/-t11889?partner_id=WWP7I0R&amp;cmp=lake-district-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Ten Lake full-day tour from Windermere</a>, 8 hours, rated 4.8 from 938 reviews, for when you are already in the Lakes
+```book-box
+Title: Ways to book the Lake District
+Option: There and back in a day | Rail tour from Euston | £349 | Train, guide, Windermere cruise and cream tea. Lunch is extra. 4.4 from 64 reviews. | Check dates | 2273
+Option: Already in the Lakes | Ten Lakes tour from Windermere | £79 | 8 hours. No travel from London. 4.8 from 938 reviews. | Check dates | 11889
+Option: Cheapest with a night | Mountain Goat's Ten Lakes tour | From £42 | Picks up at Oxenholme station at 09:00. Add trains from £44 each way and a room. | Visit Mountain Goat's site | https://www.mountain-goat.com/tours/ten-lakes-spectacular
+Note: Prices are for one adult in December 2026.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="2273" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

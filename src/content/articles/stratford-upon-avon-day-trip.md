@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 > 💡 **The Short Version:** **Book a tour** and the coach handles the route: GetYourGuide's **Shakespeare's Stratford and Cotswolds day tour** is **from £68.90 for 10.5 hours**, and **Oxford, Stratford and Cotswolds** tours start **from £75**, but the day is split across several stops. **On your own,** take **Chiltern from Marylebone** with a change at **Leamington Spa**, with Advance fares **from £6.40 one way**, then walk 10 minutes from the station. **Birthplace tickets are £25 online** and last 12 months. **The Birthplace closes 4 to 15 January 2027** for conservation work.
 
+```book-box
+Title: Ways to book Stratford-upon-Avon
+Option: Two places in a day | Stratford and the Cotswolds | From £68.90 | 10½ hours by coach from London. | Check dates | 595854
+Option: With a castle | Oxford, Stratford, Cotswolds and Warwick | From £71.10 | Four stops in 10 to 11 hours. | Check dates | 965
+Option: With Stonehenge | Stonehenge, Bath and Stratford | From £93 | 12 hours, the longest day of the three. | Check dates | 1297
+Option: On your own | Train and a Birthplace ticket | £25 plus the train | From £6.40 each way booked ahead, changing at Leamington Spa. The ticket lasts 12 months. | See how it works | #by-train-from-marylebone
+Note: Prices are for one adult in November 2026. Check whether the Shakespeare houses are in the tour price.
+```
+
 > ⚠️ **Shakespeare's Birthplace is closed to visitors from 4 to 15 January 2027, and everything is shut on 25 and 26 December.** The Birthplace Shop stays open. Anne Hathaway's Cottage and the New Place Gardens close on the same January dates, reopening on Saturday 16 January.
 
 ## Tickets

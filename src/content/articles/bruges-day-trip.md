@@ -39,11 +39,14 @@ The old centre is small enough to cover on foot, ringed by a canal. The Belfry, 
 
 > 💡 **The Short Version:** **St Pancras to Brussels-Midi on Eurostar, then change for Bruges**, about 3h20 in all. Eurostar Standard from **£39** one-way; the Belgian train is **€17.60** each way in 2nd class on weekdays, **€12.30** at weekends, valid on any train that day. **Arrive 75 minutes before departure** at St Pancras (Standard/Plus): UK exit, EU entry and EES biometric registration all happen before you board. You need **a passport, not an ID card**, issued within **10 years** and valid **3 months** after you leave; **ETIAS is not yet in operation**. The **07:04 Eurostar** gets you into Bruges by **11:26** local time, and the last train that gets you home the same day leaves Bruges at **18:58**: **seven and a half hours** in the city. **There's no London coach tour to Bruges.** Individual canal boat tickets can't be pre-booked, but the <a href="https://www.getyourguide.com/activity/-t399508?partner_id=WWP7I0R&amp;cmp=bruges-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£38 boat, chocolate and walking tour</a> guarantees a seat. **To stay the night**, [Where to stay](#where-to-stay) has four hotels, one a level walk from Brugge station.
 
-**Book a tour direct:**
-
-- **£38** — <a href="https://www.getyourguide.com/activity/-t399508?partner_id=WWP7I0R&amp;cmp=bruges-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bruges: Boat, Chocolate and Guided Walking Tour, small group</a> — 4.8 from 4,999 reviews, 2.5 hours, and the boat seat is guaranteed rather than queued for
-- **£51** — <a href="https://www.getyourguide.com/activity/-t851218?partner_id=WWP7I0R&amp;cmp=bruges-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Belgian Chocolate-Making Workshop with Beer Tasting</a> — make your own pralines, then taste your way through Belgian beer, 2 hours
-- **£34** — <a href="https://www.getyourguide.com/activity/-t1184030?partner_id=WWP7I0R&amp;cmp=bruges-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Walking Tour with Chocolate Tasting and Boat Ride</a> — the same three elements on a different schedule, 4.8 from 229 reviews
+```book-box
+Title: What to book for Bruges
+Option: Boat seat guaranteed | Boat, chocolate and walking tour | £38 | Small group, 2½ hours. 4.8 from 4,999 reviews. | Check dates | 399508
+Option: Cheapest tour | Walk, chocolate tasting and boat ride | £34 | The same three things on a different schedule. 4.8 from 229 reviews. | Check dates | 1184030
+Option: Hands on | Chocolate workshop and beer tasting | £51 | Make your own pralines, then try Belgian beers. 2 hours. | Check dates | 851218
+Option: Getting there | Eurostar and a Belgian train | From £39 one way | Then €17.60 each way from Brussels on weekdays. About 3h20 from St Pancras. | See the trains | #getting-there-eurostar-to-brussels-then-a-belgian-train
+Note: Prices are for one adult. The tours start in Bruges; no coach tour runs there from London. A canal boat on its own is €15.00 at the jetty.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="399508" data-gyg-locale-code="en-GB" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

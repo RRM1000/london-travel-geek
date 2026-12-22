@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 > 💡 **The Short Version:** **Book a tour** if you want the train, the **Magical Mystery Tour bus**, the **Cavern Club** and **The Beatles Story** in one booking: GetYourGuide's **Liverpool and The Beatles Day Tour from London is from £199** and the **Full-Day Beatles and Liverpool Tour from £194 for 14 hours**, which saves working out the connections between the sites. **On your own,** take **Avanti West Coast from Euston to Lime Street, just over two hours**, buy **The Beatles Story at £20** and pay **£6 at the Cavern Club**. **The Beatles Story is open daily except 25 and 26 December,** with last entry at 16:15 on weekdays.
 
+```book-box
+Title: Ways to book Liverpool and the Beatles
+Option: Everything included | Liverpool and The Beatles day tour | From £199 | Return train, two-hour Magical Mystery Tour, Cavern Club and Beatles Story entry. | Check dates | 2271
+Option: Reserved seats | Full-day Beatles and Liverpool tour | From £194 | Trains, Magical Mystery Tour and Beatles Story. The Cavern Club is not confirmed. 14 hours. | Check dates | 16138
+Option: Stay the night | Beatles tour with an overnight stay | From £499 | Two days, with a night in Liverpool. | Check dates | 800582
+Option: Cheapest | Train and tickets, booked yourself | From £14 each way | Add £20 for The Beatles Story and £6 for the Cavern Club. Just over two hours from Euston. | See the trains | #by-train-from-euston
+Note: Prices are for one adult in November 2026.
+```
+
 > ⚠️ **The Beatles Story closes on Christmas Day and Boxing Day,** and last entry is at 4:15pm Sunday to Friday and 5:15pm on Saturday from 5 October 2026 to 1 March 2027. The Cavern Club is a cashless venue, so take a card.
 
 ## The Beatles Story

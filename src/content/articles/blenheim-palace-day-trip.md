@@ -35,6 +35,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 > 💡 **The Short Version:** **Book a tour** and it saves the changes: GetYourGuide's **From London: Blenheim Palace Day Trip with Admission** is **from £69** and **The Cotswolds and Blenheim Palace** is **from £77 for 10 hours**, but you keep to the coach's timetable. **On your own,** take **Chiltern from Marylebone to Oxford Parkway**, then the **S7 bus**, which Blenheim calls the quickest route, and book a **Palace, Park and Gardens ticket at £41**, valid for 12 months. **Arriving by train, bus or bike takes 20% off** with the code GREEN20. **Until 3 January 2027 the Palace is a Christmas event** with timed tickets, and Park and Gardens day tickets are not sold.
 
+```book-box
+Title: Ways to book Blenheim Palace
+Option: Entry included | Blenheim Palace from London | From £69 | A day at Blenheim only, with admission. | Check dates | 1116311
+Option: Villages too | The Cotswolds and Blenheim | From £77 | 10 hours by coach. Check the option you pick includes palace entry. | Check dates | 2259
+Option: Churchill's story | War Rooms and Blenheim | From £79 | 11 hours. Check the option you pick includes both entries. | Check dates | 64189
+Option: On your own | Train, bus and palace ticket | £41 plus travel | Trains from £5.40 one way booked ahead, then the S7 bus. 20% off the ticket if you arrive by train. | See how it works | #by-train-then-a-bus
+Note: Prices are for one adult in November 2026. Until 3 January 2027 the Palace is a Christmas event with its own tickets.
+```
+
 > ⚠️ **Between 13 November 2026 and 3 January 2027 the normal day tickets are not on sale.** Christmas at Blenheim Palace is sold through Ticketek with timed Palace entry, and parking is charged after 10:00. The Palace State Rooms then close on 4, 5 and 6 January 2027 and reopen on Thursday 7 January.
 
 ## Tickets
