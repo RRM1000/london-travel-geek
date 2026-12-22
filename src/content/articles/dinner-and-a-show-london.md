@@ -137,6 +137,9 @@ The kitchen is à la carte and cooked to order: a rib-eye with chips at £29.35,
 
 ### Jazz Cafe, Camden
 
+<!-- evidence: Jazz Cafe Camden -->
+*££ · Camden · 5 Parkway, NW1 · Cited by 5 sources · #9 of 10, Time Out · [restaurant tickets](https://thejazzcafe.com/restaurant-bookings/)*
+
 ```venue-card
 The show: Soul, Afrobeat, jazz and singer-songwriters
 What to order: Dry-aged cheeseburger, £17
@@ -146,9 +149,6 @@ Where: 5 Parkway, NW1 · Camden
 Booking: ticket | The restaurant ticket is the table
 Button: Book a restaurant ticket | https://thejazzcafe.com/restaurant-bookings/
 ```
-
-<!-- evidence: Jazz Cafe Camden -->
-*££ · Camden · 5 Parkway, NW1 · Cited by 5 sources · #9 of 10, Time Out · [restaurant tickets](https://thejazzcafe.com/restaurant-bookings/)*
 
 A two-level music venue where the first-floor restaurant is a mezzanine looking down on the stage. You do not book a table separately: each gig sells **restaurant tickets** beside standing ones. Standing was £15 to £20 for the acts listed in late September 2026. The menu that month ran from a birria taco at £11.50 to a rib-eye with chimichurri at £34.
 
@@ -296,6 +296,9 @@ Children are not allowed in the bar after 6pm. Saturday brunch has a five-piece 
 
 ### The Parlour at The Ned, Bank
 
+<!-- evidence: The Ned -->
+*££ · Bank · 27 Poultry, EC2R · Cited by 5 sources · [its site](https://www.thened.com/london/restaurants/the-parlour)*
+
 ```venue-card
 The show: Jazz and cabaret, Wed–Sat from 6pm
 What to order: Fillet steak au poivre, or the chicken Kiev
@@ -303,9 +306,6 @@ Price: "Jazz It Up" set menu £80, or à la carte plus £20
 Where: 27 Poultry, EC2R · Bank
 Button: Visit the website | https://www.thened.com/london/restaurants/the-parlour
 ```
-
-<!-- evidence: The Ned -->
-*££ · Bank · 27 Poultry, EC2R · Cited by 5 sources · [its site](https://www.thened.com/london/restaurants/the-parlour)*
 
 The only one of The Ned's restaurants with live music, open to 11pm midweek and to midnight at weekends. The **"Jazz It Up" set menu** is three courses and a welcome drink, with the entertainment included; book off the à la carte instead and **an entertainment cover** goes on the bill for each guest. The kitchen does caviar, shellfish, fillet steak au poivre and a chicken Kiev with black truffle.
 
@@ -369,6 +369,9 @@ A wine bar and kitchen off Wigmore Street that turns into a jazz room at the end
 
 ### Dishoom Kensington, High Street Kensington
 
+<!-- evidence: Dishoom -->
+*£ · Kensington · 4 Derry Street, W8 · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/dishoomkensington/reservations/create/search)*
+
 ```venue-card
 The show: Live music, Thursday and Friday evenings
 What to order: Chicken ruby and house black daal
@@ -376,9 +379,6 @@ Price: £, no cover charge
 Where: 4 Derry Street, W8 · 3 min from High Street Kensington
 Button: Book a table | https://www.sevenrooms.com/explore/dishoomkensington/reservations/create/search
 ```
-
-<!-- evidence: Dishoom -->
-*£ · Kensington · 4 Derry Street, W8 · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/dishoomkensington/reservations/create/search)*
 
 This is the Kensington branch of the Bombay café chain, with the ordinary Dishoom menu, from samosas to the nalli nihari biryani. The Sauce, The Handbook, The Nudge and London The Inside all single out this branch for it. Book an evening table and the music comes with it.
 
@@ -396,11 +396,14 @@ Where: 139 Graham Street, N1 · Angel
 Button: Book a table | https://www.sevenrooms.com/reservations/plaqueminelock
 ```
 
-A Cajun and Creole pub with music **on Friday nights, Saturday brunch and dinner, and Sunday brunch** , from around 8.30pm at dinner. The bands are named week by week. Brunch adds Eggs Sardou with artichoke, spinach and cornbread. A 13.5% service charge applies.
+A Cajun and Creole pub with music **on Friday nights, Saturday brunch and dinner, and Sunday brunch**, from around 8.30pm at dinner. The bands are named week by week. Brunch adds Eggs Sardou with artichoke, spinach and cornbread. A 13.5% service charge applies.
 
 ![Tables beneath a painted mural of a Louisiana paddle steamer and the Plaquemine Lock building](../../assets/articles/dinner-and-a-show-london/plaquemine-lock.jpg)
 
 ### The Blues Kitchen, Camden, Shoreditch and Brixton
+
+<!-- evidence: The Blues Kitchen -->
+*£ · Camden, Shoreditch and Brixton · 111–113 Camden High Street, NW1 · Cited by 9 sources · [book a table in Camden](https://theblueskitchen.com/camden/bookings/)*
 
 ```venue-card
 The show: Live music every night
@@ -410,9 +413,6 @@ Good to know: Under-18s only in the restaurant
 Where: 111–113 Camden High Street, NW1; Shoreditch; Brixton
 Button: Book a table in Camden | https://theblueskitchen.com/camden/bookings/
 ```
-
-<!-- evidence: The Blues Kitchen -->
-*£ · Camden, Shoreditch and Brixton · 111–113 Camden High Street, NW1 · Cited by 9 sources · [book a table in Camden](https://theblueskitchen.com/camden/bookings/)*
 
 Three American-style bar-restaurants with a different named night each evening (soul, R&B, blues, a Sunday blues jam). From the Camden menu: a birria taco at £11.50, a dry-aged cheeseburger at £13, a Hereford fillet at £35. A 12.5% service charge goes on food.
 
@@ -463,6 +463,9 @@ These sell a show first. You buy a ticket at a set time, and dinner is either in
 
 ### 58th Street by The Lost Estate, Peckham
 
+<!-- evidence: 58th Street -->
+*£££ · Peckham · 133 Rye Lane, SE15 · Cited by 4 sources · [book](https://58thstreet.co.uk/reservations/)*
+
 ```venue-card
 The show: 1930s speakeasy, live jazz and burlesque
 Price: £74.85, or from £119.85 with six courses
@@ -472,10 +475,7 @@ Where: 133 Rye Lane, SE15 · 3 min from Peckham Rye
 Button: Book tickets | https://58thstreet.co.uk/reservations/
 ```
 
-<!-- evidence: 58th Street -->
-*£££ · Peckham · 133 Rye Lane, SE15 · Cited by 4 sources · [book](https://58thstreet.co.uk/reservations/)*
-
-A New York speakeasy show with **three sets of live jazz** from The 58th Street Stompers, burlesque and a story told around you.**The cheaper ticket is experience-only, and the dining one is called "Park Avenue"**, so you can see the whole show without the dinner. The first evening course is at 6.30pm and there is no admission after 7pm, with matinees from noon.
+A New York speakeasy show with **three sets of live jazz** from The 58th Street Stompers, burlesque and a story told around you. **The cheaper ticket is experience-only, and the dining one is called "Park Avenue"**, so you can see the whole show without the dinner. The first evening course is at 6.30pm and there is no admission after 7pm, with matinees from noon.
 
 ![A singer in a feathered headdress and beaded 1920s dress performs at a vintage microphone, with diners at lamplit tables behind](../../assets/articles/dinner-and-a-show-london/58th-street.jpg)
 
@@ -495,7 +495,7 @@ Booking: ticket | Non-refundable
 Button: Book tickets | https://www.thelondoncabaretclub.com/book-tickets/
 ```
 
-A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. **A Gatsby Christmas** runs from 26 November to 19 December, and there is a Great Gatsby New Year's Eve party on 31 December. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
+A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. There is a Great Gatsby New Year's Eve party on 31 December. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
 
 ![Dancers in gold feathered headdresses and capes performing on stage](../../assets/articles/dinner-and-a-show-london/the-london-cabaret-club.jpg)
 
@@ -561,7 +561,7 @@ The West End production of *Cabaret* sells **stageside dining**: canapés and co
 The show: Tributes and Latin, with opera on Sundays
 What to order: Akçaabat köfte, £26.95
 Price: ££, no entertainment charge
-Opening times: Shows Thu–Sun at 8pm, tributes 8.30pm
+Shows: Thu–Sun at 8pm, tributes 8.30pm
 Good to know: Over-14s only from 7pm, Thu–Sat
 Where: 126 Drury Lane, WC2B · Covent Garden
 Button: Book a table | https://cloudeu01.avenista.net/SarastroRestaurant/Bookings/sarastro
@@ -666,7 +666,6 @@ A Greek taverna set inside The O2, where a Sandi Toksvig story plays out around,
 
 ![Looking down on the Greek taverna set of Mamma Mia! The Party, with diners at long tables, balconies and a fountain](../../assets/articles/dinner-and-a-show-london/mamma-mia-the-party.jpg)
 
-
 ### Comedy with dinner
 
 None of London's comedy clubs is a restaurant, so these are the ways to eat and laugh on one booking. [Our comedy clubs guide](/articles/best-comedy-clubs-london/) covers the clubs themselves.
@@ -698,6 +697,9 @@ Rotating hosts perform through the afternoon, and the drink comes on arrival. Th
 
 ### Ginger's Big Drag Brunch, Liverpool Street
 
+<!-- evidence: Ginger's Big Drag Brunch -->
+*££ · City · Balls Brothers, 10–11 Austin Friars, EC2N · Cited by 2 sources · [book](https://www.designmynight.com/london/whats-on/daytime/gingers-big-drag-bottomless-brunch)*
+
 ```venue-card
 The show: Drag, games and quizzes, Saturday 1pm to 4pm
 Price: £53.94 upstairs, £59.34 downstairs
@@ -707,9 +709,6 @@ Where: 10–11 Austin Friars, EC2N · 5 min from Liverpool Street
 Booking: ahead | Saturdays sell out
 Button: Book tickets | https://www.designmynight.com/london/whats-on/daytime/gingers-big-drag-bottomless-brunch
 ```
-
-<!-- evidence: Ginger's Big Drag Brunch -->
-*££ · City · Balls Brothers, 10–11 Austin Friars, EC2N · Cited by 2 sources · [book](https://www.designmynight.com/london/whats-on/daytime/gingers-big-drag-bottomless-brunch)*
 
 Ms Ginger Phlappage and her drag squad run the games and dance numbers at Balls Brothers. The bottomless drinks are Prosecco, mimosas or bellinis; dessert is vanilla cheesecake or a chocolate pot. Groups of ten or more should email to avoid booking fees. If you are planning a hen party, [our hen do guide](/articles/hen-do-london/) prices the alternatives.
 
@@ -785,14 +784,14 @@ A bar and restaurant inside a Grade II-listed former church. Its brunch is not a
 ```venue-card
 The show: Live singers and dancing, nightly at 7.45pm
 What to order: Three British courses
-Price: ££; the murder mystery cruise is £109 in January
+Price: £79 to £120; the jazz and murder mystery cruises are £109
 Takes: Three hours
 Good to know: Ages 13 and over
 Where: Westminster Pier, SW1A
 Button: Visit the website | https://www.cityexperiences.com/london/city-cruises/
 ```
 
-City Cruises runs the Thames dinner sailings from Westminster Pier. Its **dinner cruise** is the nightly one; a VIP upgrade adds Champagne, front seats, canapés and a cheeseboard. Its **jazz dinner cruise** puts a jazz band on the same route over three courses, on selected dates, not nightly. The **murder mystery dinner cruise**, with actors running a whodunnit at your table, leaves from **Tower Millennium Pier, not Westminster**, at 8pm for three hours on selected nights, at £109 a head on its January 2027 dates.
+City Cruises runs the Thames dinner sailings from Westminster Pier. Its **dinner cruise** is the nightly one; a VIP upgrade adds Champagne, front seats, canapés and a cheeseboard. Its **jazz dinner cruise** puts a jazz band on the same route over three courses, on selected dates, not nightly. The **murder mystery dinner cruise**, with actors running a whodunnit at your table, leaves from **Tower Millennium Pier, not Westminster**, at 8pm for three hours on selected nights. The prices are for late December 2026 and January 2027.
 
 GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=dinner-and-a-show-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour Thames dinner cruise with a live performance and dancing</a> from £79. Our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the dinner sailings, window tables and the Bustronome dinner bus, and our [Thames cruises guide](/articles/thames-river-cruises-london/) covers the cheaper lunch cruise that passes the same landmarks.
 

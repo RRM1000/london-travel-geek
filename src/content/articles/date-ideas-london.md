@@ -123,7 +123,7 @@ Indoor crazy golf with street food and a cocktail bar, which gives a nervous dat
 ```venue-card
 Don't miss: The view from Parliament Hill
 Price: Free
-Opening times: The pub 11am to 11pm Mon–Sat, noon to 10.30pm Sun
+The pub: 11am to 11pm Mon–Sat, noon to 10.30pm Sun
 Best time: Before dusk in winter
 Where: Hampstead · The Flask, 14 Flask Walk
 ```
@@ -170,10 +170,10 @@ Price: £££
 Opening times: Tue–Sat, noon to 3pm and 6pm to 10pm
 Seating: Ask for the semi-private balcony
 Where: 66 Cowcross Street, EC1M 6BP · Farringdon
-Button: Book a table | https://www.bouchonracine.com/
+Button: Visit the website | https://www.bouchonracine.com/
 ```
 
-French bistro cooking from Henry Harris on the top floor of a 300-year-old pub, with candles on every table. **Time Out puts it first** on its 2026 list and suggests asking for the semi-private balcony, strung with fairy lights over Turnmill Street; the Infatuation and SquareMeal list it too. The chalkboard menu leans on dishes like tête de veau and snails; SquareMeal's advice for a less adventurous date is steak, red wine and a cheese course. It is upstairs at the Three Compasses, and you can also book on 020 7253 3368.
+French bistro cooking from Henry Harris on the top floor of a 300-year-old pub, with candles on every table. **Time Out puts it first** on its 2026 list and suggests asking for the semi-private balcony, strung with fairy lights over Turnmill Street; the Infatuation and SquareMeal list it too. The chalkboard menu leans on dishes like tête de veau and snails; SquareMeal's advice for a less adventurous date is steak, red wine and a cheese course. It is upstairs at the Three Compasses, and you can book online or on 020 7253 3368.
 
 ### Andrew Edmunds, Soho
 
@@ -253,12 +253,12 @@ Provençal and Tuscan cooking in a conservatory with blossom across the ceiling,
 
 ```venue-card
 Price: Three-course lunch £68.50 before service
-Good for: Free corkage on Sunday evenings
+Corkage: Free on Sunday evenings
 Where: 2 Bellevue Road, SW17 7EG · Wandsworth Common
 Button: Book a table | https://www.chezbruce.co.uk/booking/
 ```
 
-White tablecloths and French cooking by the Common, on both of the Infatuation's lists: romantic restaurants and date-night restaurants. **On Sunday evenings corkage is free**, for one bottle per person and up to four a table: tell the reservations team when you book.
+White tablecloths and French cooking by the Common, on both of the Infatuation's lists: romantic restaurants and date-night restaurants. **The free corkage** is for one bottle per person and up to four a table: tell the reservations team when you book.
 
 For a view with dinner, our [rooftop and riverside restaurants guide](/articles/best-rooftop-restaurants-london/) has Duck & Waffle on the 40th floor of 110 Bishopsgate, open 24 hours, and Aqua Shard on level 31 of the Shard. The [French restaurants guide](/articles/best-french-restaurants-london/) has more bistros in the same vein as Bouchon Racine and Casse-Croûte.
 
@@ -342,7 +342,7 @@ The roof of the ME London hotel on the corner of the Strand and Aldwych, with he
 ```venue-card
 Price: From £29 online, £39 at the gate
 Best time: Board 30 minutes before sunset
-Good for: Champagne on board, £49 a person
+With Champagne: £49 a person
 Where: South Bank
 Button: Book the Champagne Experience | https://ticketing.londoneye.com/en/tickets/london-eye-champagne-experience
 ```
@@ -355,7 +355,7 @@ A slot half an hour before sunset boards in daylight, reaches the top at dusk an
 
 ```venue-card
 What to order: Three courses, with a live singer
-Price: £99 to £137 a head
+Price: £79 to £120 a head
 Takes: Three hours, from 7.45pm
 Dress code: Smart casual
 Seating: Window tables for two sell out first
@@ -363,7 +363,7 @@ Where: Westminster Pier
 Button: Visit the website | https://www.cityexperiences.com/london/city-cruises/london-dinner-cruise-river-thames/
 ```
 
-**City Cruises' dinner sailing** serves British food, and there is dancing. The prices are for autumn 2026 dates. GetYourGuide sells the same kind of evening as a <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=date-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with live performance and dancing</a>. For the river without dinner, the Uber Boat from Westminster to Greenwich is £12.40 by contactless; our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the dinner sailings and our [Thames river cruises guide](/articles/thames-river-cruises-london/) the rest.
+**City Cruises' dinner sailing** serves British food, and there is dancing. The prices are for late December 2026. GetYourGuide sells the same kind of evening as a <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=date-ideas-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with live performance and dancing</a>. For the river without dinner, the Uber Boat from Westminster to Greenwich is £12.40 by contactless; our [Thames dinner cruises guide](/articles/thames-dinner-cruises/) compares the dinner sailings and our [Thames river cruises guide](/articles/thames-river-cruises-london/) the rest.
 
 ### The South Bank at night
 
@@ -491,7 +491,7 @@ Our [2-for-1 deals](/articles/two-for-one-deals-london/), [happy hour](/articles
 
 ```venue-card
 Price: £750 a pod on November 2026 dates
-Takes: 30-minute rotation
+Takes: 30 minutes, one rotation
 Good to know: Two adults, 18 and over
 Where: South Bank
 Button: Book the Cupid's Pod | https://ticketing.londoneye.com/en/tickets/london-eye-cupids-pod

@@ -327,7 +327,7 @@ Don't miss: The Pink Car in Ely's Yard
 Price: Free
 Best time: Sunday, when the markets run
 Takes: About two hours
-Where: Shoreditch High Street or Liverpool Street
+Nearest station: Shoreditch High Street or Liverpool Street
 ```
 
 **Rivington Street, Redchurch Street, Hanbury Street and the Brick Lane side streets** are the core, and you can walk the lot without a guide. It changes month to month.
@@ -390,7 +390,7 @@ Best time: January, when flowers appear
 Where: Tunstall Road, on the side of Morleys · Brixton
 ```
 
-James Cochran's **Aladdin Sane portrait** on the side of Morleys, painted in 2013. Flowers appear against it every January.
+James Cochran's **Aladdin Sane portrait** on the side of Morleys, painted in 2013.
 
 It is behind protective glass and has been **locally listed by Lambeth Council since 2016**, so it cannot be altered or demolished without planning permission.
 
@@ -407,7 +407,7 @@ Don't miss: Banksy's pelicans, Pretoria Avenue
 Price: Free
 Takes: An hour or more
 Best time: Sunday, when God's Own Junkyard opens
-Where: Wood Street or Walthamstow Central
+Nearest station: Wood Street or Walthamstow Central
 ```
 
 The **Wood Street Walls** project has put dozens of community-backed murals on gable ends across E17 over a decade, negotiated with residents.

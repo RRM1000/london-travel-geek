@@ -100,7 +100,9 @@ Hawley Wharf also holds a Curzon cinema, the Lane7 bowling bar and **Babylon Par
 
 ![Inside Babylon Park, with arcade machines, a small rollercoaster and neon alien screens on two levels](../../assets/articles/camden-market-guide/babylon-park-hawley-wharf.jpg)
 
-*Babylon Park at Hawley Wharf.* It has a Changing Places toilet. Entrances are off Camden High Street, along Water Lane from Kentish Town Road, and from the canal towpath.
+*Babylon Park at Hawley Wharf.*
+
+Hawley Wharf has a Changing Places toilet. Entrances are off Camden High Street, along Water Lane from Kentish Town Road, and from the canal towpath.
 
 ![Brick warehouses and new blocks along the Regent's Canal at Hawley Wharf, with the towpath curving below](../../assets/articles/camden-market-guide/camden-canal-hawley-wharf.jpg)
 
@@ -288,7 +290,6 @@ Ice cream frozen to order with liquid nitrogen, in clouds of vapour behind the c
 
 ```venue-card
 What to order: Apple crumble with hot custard
-Good to know: The dessert with the queue
 Where: Stables, unit 739
 Button: See the market listing | https://camdenmarket.com/food-drink/humble-crumble
 ```
@@ -321,7 +322,7 @@ Where: Stables, 45 Gin House
 Button: See the market listing | https://camdenmarket.com/shops/cyberdog
 ```
 
-Neon clubwear and futuristic fashion , behind two giant robot statues at the door. Staff dance on podiums to a DJ. It has been there since 1994.
+Neon clubwear and futuristic fashion, behind two giant robot statues at the door. Staff dance on podiums to a DJ. It has been there since 1994.
 
 ![The neon-lit shop floor of Cyberdog under a pink sign reading Raving Since '94](../../assets/articles/camden-market-guide/cyberdog-raving-since-94.jpg)
 

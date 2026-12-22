@@ -94,7 +94,7 @@ Where: Bloomsbury · Chancery Lane
 ```venue-card
 Don't miss: The blue whale and the dinosaurs
 Price: Free
-Opening times: From 10.00 daily, to 17.50 and 18.00
+Opening times: Daily from 10.00; Natural History to 17.50, Science to 18.00
 Where: Exhibition Road · South Kensington
 Booking: free | Book the ticket to skip the queue
 ```
@@ -334,8 +334,8 @@ Don't miss: The mummies
 Price: Free
 Opening times: Daily 10.00–17.00, Fridays to 20.30
 Pushchairs: Fold-up ones go in the cloakroom, free
-Where: Russell Square
-Booking: walk-in
+Where: Great Russell Street · Russell Square
+Booking: free | Timed ticket advised
 ```
 
 The mummies are why most children want to come. **Pick three things and leave**: the museum is large enough that completeness is not an option. Free family trails are handed out at the information desks, and the Great Court is one of very few places in central London where you can sit down indoors without buying something first. Last entry is at 16.45. Bags cost £4 to £6 to leave. Special exhibitions are ticketed separately. Our [British Museum guide](/articles/british-museum-guide/) has the rooms for the mummies and the other headline objects.

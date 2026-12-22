@@ -81,7 +81,7 @@ Where: SE10 · Greenwich DLR, Cutty Sark or Greenwich
 
 ```venue-card
 Don't miss: Blossom against the lake, from the Blue Bridge
-Later on: Daffodils, primroses and tulips
+Also in flower: Daffodils, primroses and tulips
 Where: Westminster, SW1A · St James's Park or Green Park
 ```
 
@@ -113,7 +113,7 @@ Later on: Tulips, daffodils and summer roses
 Where: NW1 · Regent's Park or Baker Street
 ```
 
-**The Avenue Gardens, where clusters of cherry trees line the walkways, and Queen Mary's Gardens, known for its summer roses.** Many of the park's cherry trees were gifts from Japan as part of the Japan-UK Season of Culture 2019-20. Crocuses on the Broad Walk come first, and tulips and daffodils follow. The [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/) passes through, and [Primrose Hill](/articles/hampstead-heath-primrose-hill-walk/) is on the same side.
+**The Avenue Gardens, where clusters of cherry trees line the walkways, and Queen Mary's Gardens, known for its summer roses.** Many of the park's cherry trees were gifts from Japan as part of the Japan-UK Season of Culture 2019-20. Crocuses on the Broad Walk come first. The [Regent's Park and Marylebone walk](/articles/regents-park-marylebone-walk/) passes through, and [Primrose Hill](/articles/hampstead-heath-primrose-hill-walk/) is on the same side.
 
 ## Notting Hill and its streets
 
@@ -135,7 +135,7 @@ Where: Richmond Park, TW10
 Getting there: Bus to Warren Road, then 15 minutes on foot
 ```
 
-**A 40-acre woodland garden in a Victorian plantation, first opened to the public in 1953, with evergreen azaleas lining its ponds and streams that peak in late April and early May.** It holds the National Plant Collection of Wilson 50 Kurume Azaleas, brought from Japan in the 1920s, plus large collections of rhododendron, magnolia and camellia. Bluebells and wood anemones flower on the woodland floor. It has five pedestrian gates, including Broomfield Hill Gate and Peg's Pond Gate; the Warren Road bus stop is for the Ladderstile Gate into the park. See the [Richmond Park guide](/articles/richmond-park-deer/) and the [Richmond guide](/articles/richmond-area-guide/).
+**A 40-acre woodland garden in a Victorian plantation, first opened to the public in 1953.** It holds the National Plant Collection of Wilson 50 Kurume Azaleas, brought from Japan in the 1920s, plus large collections of rhododendron, magnolia and camellia. Bluebells and wood anemones flower on the woodland floor. It has five pedestrian gates, including Broomfield Hill Gate and Peg's Pond Gate; the Warren Road bus stop is for the Ladderstile Gate into the park. See the [Richmond Park guide](/articles/richmond-park-deer/) and the [Richmond guide](/articles/richmond-area-guide/).
 
 ### Bluebells
 

@@ -72,7 +72,7 @@ Opening times: Mon–Sat 10am to 9pm
 Where: Brompton Road
 ```
 
-Harrods fills a block of Brompton Road and has 18 restaurants, bars and cafés. Most visitors come for the **Food Halls** on the ground floorand for afternoon tea at **The Georgian**, opened in 1911. Its restaurants allow sportswear, trainers included. **[Our Harrods guide](/articles/harrods-guide/)** has the floors, the restaurants and tax-free shipping.
+Harrods fills a block of Brompton Road and has 18 restaurants, bars and cafés. Most visitors come for the **Food Halls** on the ground floor and for afternoon tea at **The Georgian**, opened in 1911. Its restaurants allow sportswear, trainers included. **[Our Harrods guide](/articles/harrods-guide/)** has the floors, the restaurants and tax-free shipping.
 
 ### Fortnum & Mason
 

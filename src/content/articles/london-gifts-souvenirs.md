@@ -106,7 +106,7 @@ Where: 194 Kensington Park Road, Notting Hill
 Button: Visit the website | https://www.biscuiteers.com/pages/biscuiteers-shop-icing-cafe-notting-hill
 ```
 
-[Biscuiteers](https://www.biscuiteers.com/pages/biscuiteers-shop-icing-cafe-notting-hill)is a shop and café in one. The 2026 Christmas catalogue has the gift box, a tote bag at £8.75 and *An Iced Christmas Book* at £20. Our [Notting Hill guide](/articles/notting-hill-area-guide/) covers the streets around it.
+[Biscuiteers](https://www.biscuiteers.com/pages/biscuiteers-shop-icing-cafe-notting-hill) is a shop and café in one. The 2026 Christmas catalogue has the gift box, a tote bag at £8.75 and *An Iced Christmas Book* at £20. Our [Notting Hill guide](/articles/notting-hill-area-guide/) covers the streets around it.
 
 ### Stanfords
 
@@ -170,7 +170,7 @@ Where: 157 Wardour Street, Soho
 Button: Visit the website | https://www.minalima.com/visit
 ```
 
-[House of MinaLima](https://www.minalima.com/visit)is the gallery and shop of the two designers behind the graphic props in the Harry Potter films. The shop can run timed entry when it is busy. The [Harry Potter guide](/articles/harry-potter-london/) has the rest. The [Soho guide](/articles/soho-area-guide/) covers the street around it.
+[House of MinaLima](https://www.minalima.com/visit) is the gallery and shop of the two designers behind the graphic props in the Harry Potter films. The shop can run timed entry when it is busy. The [Harry Potter guide](/articles/harry-potter-london/) has the rest. The [Soho guide](/articles/soho-area-guide/) covers the street around it.
 
 ## £30 and over
 
@@ -207,13 +207,13 @@ Fortnum & Mason's hampers start with the Bellini Box at £40. After the Cream Te
 
 ```venue-card
 What to buy: Your own mix from the wall of tea bags
-Price: First Flush Darjeeling, 90g, £65
+The splurge: First Flush Darjeeling, 90g, £65
 Opening times: 11am to 6pm, Thursday 11.30am to 6.30pm
 Where: 216 Strand
 Button: Visit the website | https://www.twinings.co.uk/pages/twinings-flagship-store-216-strand
 ```
 
-[Twinings](https://www.twinings.co.uk/pages/twinings-flagship-store-216-strand) says its flagship at 216 Strand is the oldest tea shop in London, on the site where Thomas Twining bought Tom's Coffee House in 1706. A wall of tea-bag envelopes lets you pick your own mix, alone or in a wooden box, and there is a loose-leaf sampling bar. The splurge is the First Flush Darjeeling, a limited 2026 tea.
+[Twinings](https://www.twinings.co.uk/pages/twinings-flagship-store-216-strand) says its flagship at 216 Strand is the oldest tea shop in London, on the site where Thomas Twining bought Tom's Coffee House in 1706. A wall of tea-bag envelopes lets you pick your own mix, alone or in a wooden box, and there is a loose-leaf sampling bar. The First Flush Darjeeling is a limited 2026 tea.
 
 ## Museum and palace shops you can enter without an admission ticket
 

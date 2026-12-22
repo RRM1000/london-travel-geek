@@ -89,13 +89,13 @@ Tell someone when you arrive that you are new and they pair you with a runner at
 ```venue-card
 Price: Free
 When: Wednesday 7pm and Saturday 10am
-Good to know: Wednesday runs at least 6 minutes per kilometre
+Pace: At least 6 minutes per kilometre on Wednesdays
 Where: National Theatre, SE1; Royal Garden Hotel, Kensington
 Booking: free | RSVP on Meetup
 Button: RSVP on Meetup | https://www.meetup.com/londonsocialrunners/
 ```
 
-**Two weekly runs on Meetup, each ending at a bar or a brunch table.** On Wednesday evenings the group runs beside the river from the National Theatre and then drinks at The Understudy, the bar in the theatre building. On Saturday mornings it meets outside the Royal Garden Hotel at 2–24 Kensington High Street, runs in the park and goes for brunch. The crowd is international and mixed in ability, but the Wednesday run asks for a pace of **at least 6 minutes per kilometre**.
+**Two weekly runs on Meetup, each ending at a bar or a brunch table.** On Wednesday evenings the group runs beside the river from the National Theatre and then drinks at The Understudy, the bar in the theatre building. On Saturday mornings it meets outside the Royal Garden Hotel at 2–24 Kensington High Street, runs in the park and goes for brunch. The crowd is international and mixed in ability.
 
 The National Theatre's cloakroom takes bags for anyone at £1.50 an item, but a space is not guaranteed.
 
@@ -106,7 +106,7 @@ The National Theatre's cloakroom takes bags for anyone at £1.50 an item, but a 
 ```venue-card
 Price: Free
 When: Saturday 9am
-Good for: A timed 5km you can run, jog or walk
+What you do: Run, jog or walk a timed 5km
 Good to know: Bring your barcode
 Where: Dozens of London parks
 Booking: free | Register once before your first run
@@ -128,13 +128,12 @@ The barcode comes when you register; bring it printed or on your phone; without 
 ```venue-card
 Price: £2, or £6 after 8.30pm
 When: Wednesday and Friday, from 7pm
-Good for: Practising with a badge of your languages
 Where: Mostly Craft Beer Co pubs
 Booking: ahead | Show your Meetup confirmation
 Button: See dates on Meetup | https://www.meetup.com/languages-in-london-exchange-social-events/
 ```
 
-**A language exchange in a pub, where you collect a badge with the languages you speak and want to practise, and start talking.** Its regular venues include The Catherine Eddowes at 29–31 Mitre Street near Aldgate, where the Friday social is on 20 and 27 November, and Craft Beer Co pubs in Clerkenwell, Covent Garden and Hammersmith. English, Spanish, French, Italian and Portuguese are among the languages on the badges. Organisers remove members who RSVP and do not show up.
+**A language exchange in a pub, where you collect a badge with the languages you speak and want to practise, and start talking.** Its regular venues include The Catherine Eddowes at 29–31 Mitre Street near Aldgate, which hosts a Friday social, and Craft Beer Co pubs in Clerkenwell, Covent Garden and Hammersmith. English, Spanish, French, Italian and Portuguese are among the languages on the badges. Organisers remove members who RSVP and do not show up.
 
 Drinks are on you at the bar. Each night's venue is on the Meetup page.
 
@@ -149,14 +148,14 @@ Drinks are on you at the bar. Each night's venue is on the Meetup page.
 ```venue-card
 Price: £8 for four hours
 When: Every other Monday, 7pm to 11pm
-Good for: More than 1,000 board games
+Games: More than 1,000 to choose from
 Good to know: Over 18s only
 Where: Arch 16, Leake Street, SE1 7NN
 Booking: ahead | Spaces fill
 Button: Book on DesignMyNight | https://www.designmynight.com/london/bars/waterloo/draughts-waterloo/boardgame-meetup-at-waterloo-1?t=tickets
 ```
 
-**A board-game night for people who come alone or with one friend**, in a railway arch inside the Leake Street graffiti tunnel under Waterloo station. You sit down at a table, pick a game from the library, and play with whoever sits next to you. Food and drink are ordered to the table. The next one is on Monday 7 December 2026.
+**A board-game night for people who come alone or with one friend**, in a railway arch inside the Leake Street graffiti tunnel under Waterloo station. You sit down at a table, pick a game from the library, and play with whoever sits next to you. Food and drink are ordered to the table.
 
 Our [board game cafés guide](/articles/board-game-cafes-london/) has the table fees and game libraries of the other London cafés.
 
@@ -171,12 +170,12 @@ Our [board game cafés guide](/articles/board-game-cafes-london/) has the table 
 ```venue-card
 Price: Free entry
 When: Quiz on Thursday at 7pm
-Good for: Teams of two to six, and £5 happy hour drinks
+Happy hour: 4pm to 7pm Mon–Fri, most drinks £5
 Where: 161–165 Borough High Street, SE1 1HR
 Button: Visit the website | https://belushis.com/london-bridge/
 ```
 
-**The bar under St Christopher's Village hostel, open to everyone, not just guests.** On Thursdays from 7pm it hosts **Funky Bunch Trivia**, a free quiz with music, film and sport rounds and prizes, for teams of two to six. If you arrive alone, ask a table that is short of players. Monday is karaoke from 10pm, Saturday has live music from 7.30pm, and happy hour runs 4pm to 7pm Monday to Friday with most drinks at £5.
+**The bar under St Christopher's Village hostel, open to everyone, not just guests.** On Thursdays from 7pm it hosts **Funky Bunch Trivia**, a free quiz with music, film and sport rounds and prizes, for teams of two to six. If you arrive alone, ask a table that is short of players. Monday is karaoke from 10pm, and Saturday has live music from 7.30pm.
 
 For a bed with a social bar attached, our [London hostels guide](/articles/best-hostels-london/) says which hostels are built for meeting people and which are quiet.
 
@@ -212,7 +211,7 @@ Button: Book tickets | https://londonpubcrawl.co.uk/central-london-pub-crawl
 ```venue-card
 Price: Membership, plus your own food and drink
 When: Dinner on Wednesday and Friday at 7pm
-Good for: Four to six others, matched by a quiz
+Your group: Four to six others, matched by a quiz
 Where: Soho, Chelsea, Shoreditch, London Bridge, Clapham
 Button: See dates | https://timeleft.com/london/
 ```
@@ -240,7 +239,7 @@ Booking: ahead | Closes 23:59 on the Tuesday before
 Button: Book a seat | https://sienasociety.com/winter
 ```
 
-**A dinner club for making friends, where most guests arrive alone.** A short quiz asks your age, your languages and what you like to talk about; Siena seats people of a similar age who share a language, books the restaurant and emails you the address on the Wednesday. You say "Siena" at the door and sit down with the table. Afterwards you pick anyone you would like to see again, and if they pick you too and book the same Thursday, you are seated together. The next dinners are on 10 and 17 December 2026 and 7 and 21 January 2027.
+**A dinner club for making friends, where most guests arrive alone.** A short quiz asks your age, your languages and what you like to talk about; Siena seats people of a similar age who share a language, books the restaurant and emails you the address on the Wednesday. You say "Siena" at the door and sit down with the table. Afterwards you pick anyone you would like to see again, and if they pick you too and book the same Thursday, you are seated together. The next dinners are on 7 and 21 January 2027.
 
 **Until 15 January 2027 a seat is free for anyone spending the winter on their own:** email hi@sienasociety.com and Siena replies with a code to book any dinner. You still pay for your meal, and there is no dinner on 24 or 31 December.
 
@@ -307,9 +306,7 @@ Where: Bars across central London
 Button: See events | https://www.internations.org/london-expats
 ```
 
-*Monthly evening events in bars across central London*
-
-**A network with an official social every month.** The next official events are on 4 December 2026 at The Fable by Drake&Morgan in the City and on 11 December 2026 at Stereo in Covent Garden. Basic members buy each ticket in advance.
+**A network with an official social every month.** December 2026's were at The Fable by Drake&Morgan in the City and Stereo in Covent Garden. Basic members buy each ticket in advance.
 
 ### More ways in
 
