@@ -172,7 +172,7 @@ The menu is written each day around meat for the table. The showpiece is a **lam
 What to order: Highland beef rump
 Price: £27 to £29
 Sunday roast: 12pm to 4pm
-Nearest station: Angel
+Nearest station: Essex Road
 Booking: ahead | Online
 Vegetarian roast: None
 Button: Book a table | https://www.sevenrooms.com/explore/thebaring/reservations/create/search/
@@ -324,7 +324,7 @@ The most-cited pub roast in south London — four independent sources, more than
 What to order: 48-day-aged sirloin
 Price: £24 to £28.50
 Sunday roast: Until 8.30pm
-Nearest station: Highbury & Islington
+Nearest station: Caledonian Road & Barnsbury
 Booking: ahead | Online; garden tables by phone only
 Sharing joints: £55 to £100, ordered when you book
 Button: Book a table | https://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308

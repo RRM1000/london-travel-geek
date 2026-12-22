@@ -194,7 +194,7 @@ Six places across the price range, each from our ranked guides:
 - **Pie and mash:** [M Manze](/articles/classic-british-food-london/), 87 Tower Bridge Road, at the same address since 1902, for a pie, mash and green parsley liquor. It closes at 5.45pm Monday to Thursday and 3.45pm on Sundays.
 - **A market:** [Borough Market](/articles/best-london-markets/), closed Mondays. Kappacasein's toastie is £8, Thursday to Saturday only.
 - **A classic:** [Poppies](/articles/best-fish-and-chips-london/) in Spitalfields, a fifties-style chip shop that has traded since 1952.
-- **A pub:** [Ye Olde Cheshire Cheese](/articles/historic-pubs-dining-rooms-london/), rebuilt in 1667 down an alley off Fleet Street. Walk-in, and cash is preferred.
+- **A pub:** [Ye Olde Cheshire Cheese](/articles/historic-pubs-dining-rooms-london/), rebuilt in 1667 down an alley off Fleet Street. Book a table online, or ring 020 7353 6170 for the same day. Cash is preferred.
 - **A splurge:** [The Cinnamon Club](/articles/best-indian-restaurants-london/), Indian fine dining in the old Westminster Library with the shelves still up. Closed Sunday, and it books weeks ahead.
 
 ![An aisle in Borough Market under strings of festoon lights and the green iron roof, with a jam and preserves stall on the left and the Food & Forest nut stall on the right](../../assets/articles/london-travel-guide/borough-market.jpg)

@@ -455,7 +455,7 @@ Where: 126 Newgate Street
 Booking: ahead | Closed Sundays
 ```
 
-A surviving **Victorian gin palace**: etched as well as gilded glass, panels painted in pre-Raphaelite style, and a rare surviving cashier's booth. Built 1874–75 and remodelled by Arthur Dixon around 1900.
+A surviving **Victorian gin palace**: etched as well as gilded glass, panels painted in pre-Raphaelite style, and a rare surviving cashier's booth. Built 1874–75 and remodelled between 1898 and 1900 under Arthur Dixon.
 
 > ⚠️ **Closed Sundays.**
 

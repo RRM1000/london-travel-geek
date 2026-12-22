@@ -134,7 +134,7 @@ Button: Visit the pub's site | https://www.viaducttavern.co.uk/
 
 *The Pre-Raphaelite-style wall.*
 
-Opened in 1869 across from the Old Bailey, and **remodelled between 1898 and 1900 under Arthur Dixon**, an Arts and Crafts designer. Historic England describes a wall of alternating mirrors and paintings of Pre-Raphaelite-style women set in marble and alabaster frames; The 500 Hidden Secrets adds etched glass and a rich red ceiling.
+Built in 1874–75 across from the Old Bailey, and **remodelled between 1898 and 1900 under Arthur Dixon**, an Arts and Crafts designer. Historic England describes a wall of alternating mirrors and paintings of Pre-Raphaelite-style women set in marble and alabaster frames; The 500 Hidden Secrets adds etched glass and a rich red ceiling.
 
 ### The Argyll Arms, Oxford Circus — the mirrors that survived the Blitz
 

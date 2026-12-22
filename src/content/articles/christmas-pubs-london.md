@@ -48,7 +48,7 @@ faq:
 | **[The George](#the-george-southwark)** | Southwark | £76.95, £10 deposit |
 | **[Horniman at Hays](#the-horniman-at-hays-london-bridge)** | London Bridge | Opens 9am daily |
 | **[Oyster Shed](#the-oyster-shed-city-of-london)** | City, by the river | £90, 11am to 5pm |
-| **[Ye Olde Cheshire Cheese](#ye-olde-cheshire-cheese-fleet-street)** | Fleet Street | Walk-in, cash preferred |
+| **[Ye Olde Cheshire Cheese](#ye-olde-cheshire-cheese-fleet-street)** | Fleet Street | Book online; same-day tables by phone |
 | **[Cadogan Arms](#the-cadogan-arms-chelsea)** | Chelsea | Christmas Day fully booked; waitlist by email |
 | **[The Mayflower](#the-mayflower-rotherhithe)** | Rotherhithe | Bookable inside; jetty walk-in |
 | **[The Gun](#the-gun-docklands)** | Docklands | £150 |
@@ -201,14 +201,14 @@ On Christmas Eve and Boxing Day it also closes at 5pm.
 
 ### Ye Olde Cheshire Cheese, Fleet Street
 
-*145 Fleet Street, EC4A 2BU · Blackfriars or City Thameslink*
+*145 Fleet Street, EC4A 2BP · Blackfriars or City Thameslink*
 
 ```venue-card
 What to see: Dark panelled rooms and an open fire
 What to order: Steak and kidney pudding, or a roast
 Payment: Cash preferred
 House rules: No music and no phones
-Booking: walk-in
+Booking: ahead | Online; same-day tables by phone only
 Button: Read our historic pubs guide | /articles/historic-pubs-dining-rooms-london/
 ```
 
@@ -218,7 +218,7 @@ Button: Read our historic pubs guide | /articles/historic-pubs-dining-rooms-lond
 
 **Rebuilt in 1667 after the Great Fire.** It is a warren of rooms and cellars down an alley off Fleet Street, with sawdust on some floors.
 
-The food is a chophouse's, pies included, and the roast is on Sundays. It is a Samuel Smith's pub, so the drink is cheap. When the front bar is full there is usually a room free in the cellars. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
+The food is a chophouse's, pies included, and the roast is on Sundays. It is a Samuel Smith's pub, so the drink is cheap. When the front bar is full there is usually a room free in the cellars. **Tables can be booked online, but not for the same day**: ring 020 7353 6170 for those. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
 
 ### The Cadogan Arms, Chelsea
 
