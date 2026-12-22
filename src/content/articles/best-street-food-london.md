@@ -141,7 +141,7 @@ The outdoor tables are uncovered and close at 10pm. Live music and DJs run from 
 
 ```venue-card
 What to eat: Southern Thai at Plaza Khao Gaeng, or BAO
-Stalls: 7 to 13 kitchens per site
+Stalls: 6 to 11 kitchens per site
 Opening times: New Oxford Street 11.30am to 11pm, Sunday to 9pm
 Seating: Plenty, indoors
 Where: 103–105 New Oxford Street; also Covent Garden and Battersea
@@ -163,7 +163,7 @@ Stalls: 25+ kiosks
 Opening times: 12pm to 9.30pm, Fri and Sat to 10pm
 Seating: Around 450 covers
 Where: 399 Edgware Road · Colindale
-Booking: walk-in | No reservations
+Booking: nobookings
 Button: Visit the website | https://bangbangoriental.com/
 ```
 
@@ -209,7 +209,6 @@ Kitchens close an hour before the venue. Breakfast is Farm Girl at Paddington an
 What to eat: Mexican, Neapolitan pizza, pasta or grills
 Stalls: 9 traders plus a bar
 Opening times: Mon–Thu 9am to 9pm, Fri–Sat to 9.30pm, Sun 10am to 7pm
-Good for: Families, with a soft play area
 Closed: Christmas Day
 Where: 45 Selborne Walk, E17 7JR · Walthamstow Central
 Button: Book a table | https://17foodhall.co.uk/book-a-table
@@ -229,7 +228,6 @@ It is on the first floor of the centre, with two event spaces. Walthamstow Centr
 What to eat: Korean fried chicken, musakhan or gyros
 Stalls: 13 kitchens
 Opening times: Daily 8am to 10.30pm
-Good for: Children and dogs
 Where: 1 Horselydown Lane, a minute from Tower Bridge
 Booking: walk-in | Bookings for 6 to 12 people
 Button: Visit the website | https://www.towerbridgecollective.co.uk/
@@ -253,12 +251,11 @@ Food is served until 9.30pm (10pm Thursday to Saturday), and only some kitchens 
 Stalls: Over forty independent traders
 Opening times: From noon Mon–Fri, 11am at weekends; to 1am Fri and Sat
 Seating: Piazzas, warehouses and a garden
-Good to know: Open until late 2026
+Closing: Late 2026
 Where: 42 Newington Causeway
 Button: Visit the website | https://www.mercatometropolitano.com/
 ```
 
-The late 2026 date is from its own site.
 
 The site covers 17,000 square feet of outdoor piazzas, indoor warehouses and a garden with bars. Open every day, including bank holidays: noon to 11pm Monday to Wednesday, to midnight on Thursday, to 1am on Friday, 11am to 1am on Saturday and 11am to 10pm on Sunday.
 
@@ -317,11 +314,9 @@ Duck frites, Ethiopian from Amen, banh mi from Banh Mi Nen, Mr Dumpling, La Crio
 What to eat: Dosas, Afghan cooking or smash burgers
 Opening times: Fri 12pm–9pm, Sat 11am–9pm, Sun 12pm–6pm
 Seating: Picnic benches and the wall
-Good to know: Many traders no longer take cash
+Payment: Many traders no longer take cash
 Where: Southbank Centre Square · Waterloo
 ```
-
-*Friday to Sunday only*
 
 Dosas, Afghan home cooking, Oklahoma-style smash burgers and desserts.
 
@@ -341,8 +336,6 @@ Seating: None, so take food into London Fields
 Where: Hackney
 Button: Visit the website | https://broadwaymarket.co.uk/
 ```
-
-*Saturday and Sunday only*
 
 Global street food alongside produce, bakery and cheese, on a street of shops.
 
@@ -405,8 +398,6 @@ Seating: Scarce
 Where: 83 Brick Lane, in the Old Truman Brewery
 ```
 
-*daily, 11am–6pm, Sunday 10am–6pm*
-
 There are artisan produce stalls too.
 
 ![A stall at Upmarket on Brick Lane serving Beijing dumplings and Chinese food, its trays of crispy chicken and stir-fries under heat lamps, with hand-lettered signs and further stalls stretching down the hall behind](../../assets/articles/best-street-food-london/upmarket-brick-lane.jpg)
@@ -422,8 +413,6 @@ Shelter: Covered but open-sided
 Where: West Handyside Canopy, behind Granary Square
 Button: Visit the website | https://canopymarket.co.uk/
 ```
-
-*Tuesday to Sunday to 23 December, then usually Wednesday to Sunday*
 
 The canopy is a Victorian goods canopy.
 

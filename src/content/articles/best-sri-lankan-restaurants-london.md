@@ -83,7 +83,7 @@ Three restaurants are rated by the MICHELIN Guide or the Good Food Guide.
 
 ```venue-card
 What to order: Egg hopper, then the black pork kari
-Price: £20 to £40 a head
+Price: Hoppers £6.60, karis from £14.20
 Opening times: Mon–Wed noon to 3pm and 5pm to 10pm, Thu–Sat noon to 10.45pm, Sun noon to 9pm
 Where: Frith Street, Soho; also Marylebone, King's Cross and Shoreditch
 Booking: ahead | Up to three months ahead, for up to 12; some walk-in tables
@@ -165,7 +165,7 @@ No award, but the widest agreement after the three above.
 ```venue-card
 What to order: Chicken curry, £9.75, with an egg hopper
 Price: Under £20 a head; takeaway is cheaper
-Good for: Fridays, for a 12-item thaali at £11.45
+On Fridays: A 12-item thaali, £11.45
 Where: Tooting High Street, 2 min from Tooting Broadway
 Booking: walk-in | Or book online, or on 020 8672 7786
 Button: Book a table | https://jaffna-house.co.uk/reservations.html
@@ -189,7 +189,7 @@ Price: Under £20 a head
 Opening times: Mon–Thu 5.30pm to 10.30pm; lunch too Fri–Sun
 To drink: Bring your own bottle
 Where: 190 Tooting High Street, 5 min from Tooting Broadway
-Booking: easy | On its site
+Booking: easy
 Button: Visit the website | https://apollobananaleaf.uk/
 ```
 
@@ -208,7 +208,6 @@ What to order: Chicken kothu roti
 Price: Under £20 a head
 Canary Wharf: Mon–Fri 7am to 8pm
 Old Spitalfields: Mon–Wed 11am to 6pm, Thu–Sun 11am to 7pm
-Good for: Vegans, as the curries use coconut milk
 Where: Unit 14, inside Canary Wharf station; also two markets
 Booking: nobookings
 Button: Visit the website | https://karapinchakitchen.com/

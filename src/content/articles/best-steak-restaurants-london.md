@@ -102,7 +102,7 @@ What to order: The flat iron steak, with creamed spinach
 Price: Steak £15, sides £4.50
 Opening times: From 11.30am, to 10pm Sun–Tue, 11pm Wed–Thu, 11.30pm Fri–Sat
 Where: 17 Beak Street, Soho
-Booking: walk-in | Room kept for walk-ins; bookings on its site
+Booking: easy | Room is kept for walk-ins
 Button: Visit the website | https://flatironsteak.co.uk/restaurant/soho/
 ```
 
@@ -125,7 +125,7 @@ Lunch: Daily, noon to 3pm
 Dinner: Daily, 6pm to 10pm
 Breakfast: Daily, 7am to 10.30am
 Where: 45 Park Lane, 5 min from Hyde Park Corner
-Booking: ahead | Recommended
+Booking: ahead
 ```
 
 **Wolfgang Puck's only London restaurant, on the ground floor of the 45 Park Lane hotel.**
@@ -187,7 +187,7 @@ The Sunday roast is in our [Sunday roast guide](/articles/best-sunday-roast-lond
 What to order: Beef with a side of confit potatoes
 Price: £40 to £70 a head
 Set lunch: Three courses £29, Tuesday to Friday
-Sunday lunch: £59 set menu with roasts
+Sunday lunch: £49 for two courses, £59 for three
 Where: 4 min from Farringdon
 Booking: ahead
 Button: Book a table | https://thequalitychophouse.com/bookings
@@ -213,7 +213,7 @@ Price: £13.50 to £18 per 100g on the daily specials
 Opening times: Mon 5pm to 11pm, Tue–Sat noon to 11pm
 Closed: Sundays
 Where: Maddox Street, 4 min from Oxford Circus
-Button: Book a table | https://www.sevenrooms.com/explore/goodmanmayfair/reservations/create/search?venues=beast%2Cpinnamayfair%2Cgoodmanmayfair%2Cfantomas
+Button: Book a table | https://www.sevenrooms.com/explore/goodmanmayfair/reservations/create/search
 ```
 
 The flagship, open since 2008, with a sister in the City. **USDA Prime from Nebraska and grass-fed British Angus cross sit on the same daily specials list**, The Cut, so you can compare them in one sitting: £18 and £13.50 per 100g in a November 2026 sample. Off the à la carte, a 250g Irish grass-fed fillet is £38; béarnaise, peppercorn and Stilton sauces are £2.50 each.
@@ -240,7 +240,7 @@ Dry-aged native breeds over charcoal — Longhorn, Hereford, Aberdeen Angus. [Ha
 What to order: Prime rib, carved at your table
 Price: £90 and over a head
 Unlimited prime rib: Fridays and Sundays
-Good for: Trolley service in a wood-panelled room
+The room: Wood-panelled, with trolley service
 Where: The Ned, 1 min from Bank
 Button: Visit the website | https://www.thened.com/london/restaurants/lutyens-grill
 ```
@@ -254,7 +254,7 @@ The room was the bank manager's office. **The prime rib is rare-breed and aged 4
 ```venue-card
 What to order: Dry-aged USDA Prime steak
 Price: £90 and over a head
-Good for: A pre- or post-theatre menu
+Theatre menu: Before or after the show
 Where: 1-11 John Adam Street, 4 min from Embankment
 ```
 
@@ -277,7 +277,7 @@ What to order: Galician Blond rib chop
 Price: £135 to £160 a kilo
 Opening times: Monday to Saturday, noon to 10pm
 Where: 4 min from Barbican
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/landing/ibailondon
 ```
 
@@ -290,12 +290,11 @@ Button: Book a table | https://www.sevenrooms.com/landing/ibailondon
 ```venue-card
 What to order: Txuleton, grilled over oak
 Price: £10.50 per 100g, or £105 to £136 a chop
-Good for: The cheapest of the three asadors
 Where: 9 min from Old Street
 Button: Visit the website | https://www.sagardi.co.uk/
 ```
 
-**The beef is from cows at least six years old**, and a chop weighs 1kg to 1.3kg (November 2026 prices).
+**The beef is from cows at least six years old**, and a chop weighs 1kg to 1.3kg (November 2026 prices). It is the cheapest of the three asadors here.
 
 #### Lurra, Marylebone
 
@@ -306,8 +305,8 @@ What to order: Galician txuleta, or wild turbot
 Price: £90 and over a head
 Opening times: Mon evening, Tue–Sat lunch and dinner, Sun lunch
 Where: 3 min from Marble Arch
-Booking: ahead | Online
-Button: Book a table | http://www.sevenrooms.com/reservations/lurramarylebone
+Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/lurramarylebone
 ```
 
 **Aged Galician txuleta and wild turbot over charcoal**, from cows kept until they are twelve to sixteen years old.
@@ -335,7 +334,7 @@ Tomos Parry cooking over wood in a first-floor room. The **whole grilled turbot*
 What to order: Battuta Albese, £19, then steak
 Price: £40 to £70 a head
 Opening times: Mon–Thu noon to 3pm and 6pm to 10pm, Fri–Sat noon to 11pm, Sun noon to 10pm
-To drink: Corkage is free
+Corkage: Free
 Where: 5 min from South Kensington
 Button: Visit the website | https://www.macellaiorc.com/
 ```
@@ -353,7 +352,6 @@ Button: Visit the website | https://www.macellaiorc.com/
 ```venue-card
 What to order: Scottish beef, dry-aged on site
 Price: £15 to £35 a head
-Good for: A walk-in pint in the downstairs pub
 Where: 3 min from Piccadilly Circus
 Booking: hard | Tables released Thursdays at 10.30am, three weeks ahead
 Button: Visit the pub's site | https://devonshiresoho.co.uk/

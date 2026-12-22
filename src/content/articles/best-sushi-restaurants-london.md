@@ -92,7 +92,7 @@ What to order: The omakase, for around three hours
 Price: £187 a head, £167 at Saturday lunch
 Lunch: Tuesday, Wednesday and Saturday
 Dinner: Tuesday to Saturday
-Good to know: No photos
+House rule: No photos
 Where: 12 Jerusalem Passage, EC1V 4JP
 Booking: hard | Tables released Mondays at noon, for the following week
 Button: Book a table | https://www.sevenrooms.com/reservations/sushitetsu
@@ -117,7 +117,7 @@ What to order: The omakase, around 18 pieces
 Price: £420 a head before drinks and service
 Dinner: Tue–Sat, 6pm and 8.30pm
 Closed: 1 to 21 January 2027
-Good to know: Ages 12 and over; no perfume
+House rules: Ages 12 and over; no perfume
 Where: 45 Park Lane, W1K 1PN
 Booking: ahead | Weeks ahead
 Button: Visit the website | https://www.dorchestercollection.com/london/45-park-lane/dining/sushi-kanesaka
@@ -143,7 +143,6 @@ The omakase is nigiri interspersed with steamed abalone or grilled Kobe beef, mu
 What to order: Toro-taku temaki, then chef's sashimi
 Price: Nigiri £12 to £18 a pair, sashimi £28
 Opening times: Daily, Monday from 5.30pm
-Good for: A lively room with a terrace
 Where: 157 Westbourne Grove, W11 2RS; also Marylebone
 Booking: ahead | A few days ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/sumi
@@ -194,7 +193,7 @@ Price: £4 to £12 a piece
 Opening times: Daily, noon to 10pm
 Best time: Before noon, when the queue forms
 Where: 118 Talbot Road, W11 1JR
-Booking: walk-in | Or book on SevenRooms
+Booking: easy | Walk-ins are taken too
 Button: Book a table | https://www.sevenrooms.com/reservations/eelsushi
 ```
 
@@ -214,7 +213,7 @@ Price: Sushi sets £28 to £34
 Opening times: Tue–Fri noon to 3pm and 5.30pm to 10pm, Sat noon to 10pm
 Closed: Sunday and Monday
 Where: 114 Great Portland Street, W1W 6PH
-Booking: walk-in | Or book a few days ahead
+Booking: easy | A few days ahead; walk-ins welcome
 Button: Book a table | https://booking.resdiary.com/widget/Standard/SushiAtelier/1265
 ```
 
@@ -276,7 +275,7 @@ Price: Sets from £24 (2024)
 Opening times: Daily, noon to 3pm and 5pm to 11pm
 Last seating: 10pm
 Where: 11 Maddox Street, W1S 2QF
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://temaki.co.uk/
 ```
 
@@ -358,7 +357,7 @@ Price: £180 at lunch, prestige omakase £380
 Open: Wednesday to Saturday
 Sittings: 12.30pm, 6pm and 8.30pm
 Where: 36 Albemarle Street, W1S 4JE
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/amamotolondon
 ```
 
@@ -398,7 +397,7 @@ The price is for its winter menu. It cannot cater for intolerances either.
 ```venue-card
 What to order: The Cubé omakase, at the counter
 Price: £95 at lunch, £138 for the full omakase
-Good for: Groups of seven, in the private room
+Private room: For seven
 Where: 4 Blenheim Street, W1S 1LB
 Booking: ahead | A few days ahead
 Button: Book a table | https://www.opentable.co.uk/restaurant/profile/143934/reserve?rid=143934&restref=143934
@@ -501,7 +500,7 @@ The prices are the guide's. A Reddit reply says to "clear it with your bank mana
 What to order: Akami and chutoro tartare, then nigiri
 Price: £100 and over a head
 Chef's table: £175 a head, Fri–Sat from 7pm
-Good for: The terrace, facing Big Ben
+The terrace: Faces Big Ben
 Where: Raffles London at The OWO, sixth floor, SW1A 2BD
 Booking: ahead | A few days ahead; ask for the terrace
 Button: Book a table | https://www.sevenrooms.com/reservations/kiokurestaurant
@@ -555,7 +554,7 @@ Lunch: Friday and Saturday
 Closed: Sunday and Monday
 Late cancellation: £30 a head
 Where: 22 Harcourt Street, W1H 4HH
-Booking: ahead | Opens one month ahead
+Booking: ahead | Tables are released one month ahead
 Button: Book a table | https://booking.resdiary.com/widget/FixedSize/Dinings/656
 ```
 
@@ -596,7 +595,7 @@ Price: £50 to £100 a head
 To share: Sashimi for two, £63.40
 Mayfair: Lunch and dinner Mon–Sat, Sun from 1pm
 Where: 22–23 Woodstock Street, W1C 2AR; 31 Beauchamp Place, SW3 1NU
-Booking: ahead | Online
+Booking: ahead
 Button: Book Mayfair | https://booking.resdiary.com/widget/Standard/Chisou/68284
 ```
 
@@ -612,7 +611,6 @@ A Reddit poster in Knightsbridge says it is decent regular sushi rather than the
 What to order: Nigiri omakase, or tuna sanshoku
 Price: From £24
 Opening times: Daily, Mon from 5pm, Sun from 1pm
-Good for: Good-value family-run sushi
 Where: 370 St John Street, EC1V 4NN
 Booking: ahead | Counter omakase on OpenTable Experiences
 Button: Book a table | https://www.sasasushi.co.uk/book-a-table
@@ -637,7 +635,7 @@ Dinner omakase: £35 for eight pieces, £45 for eleven
 Lunch sets: £16 to £45
 Opening times: Daily, noon to 3pm and 6pm to 11pm
 Where: 1A Argyll Road, W8 7DB
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/yashinsushibar
 ```
 
@@ -656,7 +654,7 @@ What to order: The omakase sushi
 Price: £30 for eight pieces, £40 for ten, £50 for twelve
 Opening times: Mon–Sat noon to 3pm and 6pm to 11pm, Sun noon to 4.30pm and 6pm to 10pm
 Where: 117–119 Old Brompton Road, SW7 3RN
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/yashinoceanhouse
 ```
 
@@ -714,7 +712,7 @@ Weekday set lunch: £32, noon to 3.30pm
 Weekend brunch: Sat noon to 3pm, Sun noon to 6pm
 Omakase counter: Tue–Sun, 7pm and 9pm
 Where: 19 Motcomb Street, SW1X 8LB
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/sachilondon
 ```
 
@@ -742,7 +740,7 @@ Button: Visit the website | https://kibou.co.uk/
 
 The London branch of a Cheltenham restaurant, with graffiti and pop art on the walls. Hot Dinners says it caters well for vegetarians and vegans.
 
-The **volcano roll** is salmon, avocado and tobiko; the **surf-and-turf nigiri** is seared salmon with wagyu and truffle mayonnaise. The bottomless price is from Time Out's list, which recommends it for groups and children but says the rolls are not the most authentic.
+The **volcano roll** is salmon, avocado and tobiko; the **surf-and-turf nigiri** is seared salmon with wagyu and truffle mayonnaise. The bottomless price is from Time Out's list, which says the rolls are not the most authentic.
 
 ### NIJŪ, Mayfair — a sushi counter among sharing plates
 
@@ -751,7 +749,7 @@ The **volcano roll** is salmon, avocado and tobiko; the **surf-and-turf nigiri**
 ```venue-card
 What to order: Sharing dishes with a sushi selection
 Price: £50 to £100 a head
-Good for: Japanese beef cooked over charcoal
+Also on the menu: Japanese beef cooked over charcoal
 Where: 20 Berkeley Street, W1J 8EE
 ```
 
@@ -778,10 +776,9 @@ A handroll is a cone of nori filled and handed over to eat within seconds, so th
 ```venue-card
 What to order: Salmon and avocado crisp temaki
 Price: £20 to £50 a head
-Good value: A set, or the tasting menu
 Opening times: Mon–Sat noon to 10pm, Sun noon to 9pm
 Where: 8 Slingsby Place, WC2E 9AB
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.opentable.co.uk/r/ukiyo-hand-roll-bar-london
 ```
 
@@ -798,7 +795,7 @@ What to order: Crispy rice with tuna
 Price: Three handrolls £24, or £9 to £16 each
 Opening times: Monday from 5.30pm
 Where: 26 Denman Street, W1D 7HX
-Booking: walk-in | Reservations recommended
+Booking: easy | Recommended, but walk-ins are welcome
 ```
 
 Time Out says it feels more like an expensive spa than a restaurant: handrolls in a set of three to five or à la carte, plus some torched nigiri, and no omakase. Its tip is the **crispy rice with tuna** and the torched salmon belly and fatty tuna nigiri.
@@ -815,7 +812,7 @@ Price: £20 to £50 a head
 To start: Two or three starters between two
 Seating: 20 seats, at a counter facing the chefs
 Where: 7–8 Warwick Street, W1B 5LU
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://miokuru.co.uk/reservations/
 ```
 
@@ -863,7 +860,6 @@ What to order: Plates off the belt
 Price: £20 to £50 a head
 Opening times: Mon 11.30am to 3pm, Tue–Fri 11.30am to 10pm
 Closed: Weekends, bank holidays, Christmas to New Year
-Fish: Bought with the Slow Fish campaign in mind
 Where: Liverpool Street station, above platform 1
 ```
 
@@ -887,7 +883,7 @@ Price: Maki £6 to £10
 Opening times: Mon–Sat noon to 9pm, Sun noon to 7pm
 Best value: Closing time, when sushi is marked down
 Where: 28 Camden Passage, N1 8ED; 136 Bethnal Green Road, E2 6DG
-Booking: walk-in | Walk-in only
+Booking: nobookings
 Button: Visit the website | https://sushishowlondon.com/
 ```
 

@@ -15,7 +15,7 @@ tags: [speakeasy bars, hidden bars, secret bars, cocktail bars, bars, nightlife,
 draft: false
 faq:
   - q: "What is the best speakeasy in London?"
-    a: "Discount Suit Company in Spitalfields and Nightjar on City Road are named by more sources than any other hidden bar in this pass. For a judged verdict, Archive & Myth, reached through the Hippodrome Casino, is No.18 in the Top 50 Cocktail Bars 2026, and The Spy Bar at The OWO is No.43 and has the 2026 CLASS Bar Manager of the Year. Time Out's speakeasy list puts 69 Colebrooke Row, the bar with no name in Angel, first."
+    a: "Discount Suit Company in Spitalfields and Nightjar on City Road are named by more sources than any other hidden bar in this guide. For a judged verdict, Archive & Myth, reached through the Hippodrome Casino, is No.18 in the Top 50 Cocktail Bars 2026, and The Spy Bar at The OWO is No.43 and has the 2026 CLASS Bar Manager of the Year. Time Out's speakeasy list puts 69 Colebrooke Row, the bar with no name in Angel, first."
   - q: "Which London bar do you enter through a fridge?"
     a: "The Mayor of Scaredy Cat Town, under The Breakfast Club at 12-16 Artillery Lane in Spitalfields. Its own address line reads 'Through the fridge…'. It opens at 5pm, at noon on Saturdays for a boozy brunch, and takes bookings."
   - q: "Do I need a password for London speakeasies?"
@@ -122,7 +122,7 @@ Price: £££, cocktails £15 to £19
 Happy hour: Classics £10, 5pm to 7pm every day
 Opening times: From 5pm until late, every day
 What to eat: Dim sum
-Booking: ahead | Online, or walk in
+Booking: easy | Book or walk in
 Button: Book a table | https://www.sevenrooms.com/explore/opiumchinatown/reservations/create/search/
 ```
 
@@ -215,7 +215,7 @@ The way in: Through the fridge; ask for the Mayor
 Price: ££
 Opening times: From 5pm, Saturdays from noon
 Closes: 11pm Sun to Wed, midnight Thu to Sat
-Best time: Saturday, for the boozy brunch
+Brunch: Boozy, from noon on Saturdays
 Booking: easy | Book or walk in
 Button: Book a table | https://www.sevenrooms.com/explore/thebreakfastclub/reservations/create/search/?venues=themayorofscaredycattown
 ```
@@ -396,7 +396,7 @@ DesignMyNight, The Handbook and The Sauce name it, the last as one of ten secret
 The way in: The intercom, then the detective's office
 Price: £££
 Inside: A Prohibition-era basement den
-Booking: ahead | On its website
+Booking: ahead
 Button: Visit the bar's site | https://www.evansandpeel.com/
 ```
 
@@ -418,7 +418,7 @@ The drinks list is a "cocktail notebook".
 The way in: The red door, then downstairs
 What to drink: Provence, £13, or Tongue Twister, £15
 Price: £££, cocktails £13 to £15
-Booking: walk-in | Book for Friday and Saturday
+Booking: easy | Walk-ins every night; book for Friday and Saturday
 Button: Book a table | https://www.designmynight.com/london/bars/soho/basement-sate?tab=bookings
 ```
 
@@ -442,7 +442,7 @@ These are named by the same lists, often near the top, but each has its name ove
 
 *Cahoots in Kingly Court. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Cahoots,_Soho,_W1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-* **[Cahoots](https://www.cahoots.co.uk/underground/)**, Kingly Court — **the most-named "speakeasy" in this pass**, a 1940s Underground station in a former air-raid shelter, with seats in a tube carriage. The sign is lit over the door. Book for a group. Cited by 17 sources.
+* **[Cahoots](https://www.cahoots.co.uk/underground/)**, Kingly Court — **the "speakeasy" the lists name most**, a 1940s Underground station in a former air-raid shelter, with seats in a tube carriage. The sign is lit over the door. Book for a group. Cited by 17 sources.
 * **[Happiness Forgets](https://www.happinessforgets.com/)**, Hoxton Square — a basement cocktail bar at 8-9 Hoxton Square, No.44 in the Top 50 Cocktail Bars 2026, open from 5pm every day. Cited by 9 sources.
 * **[Disrepute](https://www.disrepute.co.uk/)**, Kingly Court — No.45 in the Top 50 Cocktail Bars 2026, with cocktails at £17 to £19 on its current menu and a 3am close Monday to Saturday. It calls itself "a hideaway", but its name is lit over the door at 4 Kingly Court. Cited by 7 sources.
 * **[69 Colebrooke Row](https://www.69colebrookerow.com/)**, Angel — Time Out's number one London speakeasy. It calls itself "the Bar with No Name", but the address is printed on the awning over the door. Live jazz, blues and rock and roll, house cocktails £15, and it is closed on Mondays. Cited by 3 sources.

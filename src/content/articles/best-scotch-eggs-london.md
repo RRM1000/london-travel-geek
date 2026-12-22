@@ -256,7 +256,7 @@ The Standard calls its egg "among the best around". It is on the bar snacks menu
 ```venue-card
 The egg: Black pudding, with Oxford sauce
 Price: £12.50
-Opening times: Food daily, noon to 10pm
+Opening times: Food noon to 10pm, Sunday to 9pm
 Where: 55 Great Portland Street, W1W 7LQ · Great Portland Street or Oxford Circus
 Booking: easy
 Button: Book a table | https://www.sevenrooms.com/explore/thegeorgepub/reservations/create/search
