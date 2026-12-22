@@ -356,7 +356,7 @@ Neither judges the roast: both rank the pub across the whole week, and The Frenc
 | **#3** | The Red Lion & Sun | Highgate | ££ |
 | **#11** | Canton Arms | Stockwell | ££ |
 | **#17** | The Baring | Islington | ££ |
-| **#23** | The Marksman | Hackney | ££ |
+| **#23** | The Marksman | Hackney | £££ |
 | **#24** | The Hero of Maida | Maida Vale | ££ |
 | **#25** | The Kerfield Arms | Camberwell | ££ |
 | **#33** | The Waterman's Arms | Barnes | ££ |

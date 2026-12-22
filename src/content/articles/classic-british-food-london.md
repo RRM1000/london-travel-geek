@@ -173,7 +173,7 @@ Stewed fruit under a rubble of flour, butter and sugar baked until crisp, eaten 
 * **Rules, The Ivy, J Sheekey and Simpson's-in-the-Strand** are all around Covent Garden and the Strand, so one afternoon can cover steak and kidney pudding, shepherd's pie, Welsh rarebit and spotted dick on foot.
 * **Pie and mash shops close early.** M Manze shuts at 5.45pm Monday to Thursday and Goddards at 7.30pm.
 * **"Liquor" is a sauce, not a drink**, and "pudding" means dessert in general — both catch visitors out on a menu.
-* **Greggs, Wetherspoons and museum cafés are the cheap versions of most of this.** For a full English or a Sunday roast at a lower price, see our **[Wetherspoons guide](/articles/best-wetherspoons-pubs-london/)**; several branches open for breakfast from 7 or 8am.
+* **Greggs, Wetherspoons and museum cafés are the cheap versions of most of this.** For a full English or a Sunday roast at a lower price, see our **[Wetherspoons guide](/articles/best-wetherspoons-pubs-london/)**; breakfast is served from 8am until noon.
 * **A gastropub often covers several dishes on one menu**: a pie, a Sunday roast and a steamed pudding.
 * **Several of London's oldest pubs serve a pie or pudding** — see our **[historic pubs and dining rooms guide](/articles/historic-pubs-dining-rooms-london/)**.
 

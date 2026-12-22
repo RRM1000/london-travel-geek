@@ -33,7 +33,7 @@ faq:
 The published lists follow the stars and cover thinly the part of the scene the stars came out of: Chishuru began as a three-month pop-up in Brixton Village, won in a cooking competition; The Flygerians started as street food in 2016; Suuyar was a stall on a Peckham street corner before it took a shop. Most of this food is still sold from places like those.
 
 > 💡 **The Short Version.**
-> - **The star:** **Chishuru** in Fitzrovia (ten sources), a Michelin star for Nigerian cooking. Set menu only: £55 at lunch, £105 at dinner.
+> - **The star:** **Chishuru** in Fitzrovia (ten sources), a Michelin star for Nigerian cooking. Set menu only: £55 at lunch, £105 at dinner (£115 from 29 January 2027).
 > - **Also starred:** **Akoko**, four streets away (ten sources). The tasting menu is £130 and takes two and a half hours, and the shorter lunch menu is £65.
 > - **Without a tasting menu:** **Akara** in Borough Yards (nine sources), a Bib Gourmand in the 2026 guide. Ask for a counter seat.
 > - **Nigerian small plates:** **Chuku's** in Tottenham (seven sources). Closed Mondays, and dinner only from Tuesday to Friday, from 5.30pm.
@@ -87,7 +87,7 @@ Price: Lunch £55, dinner £105
 Pre-theatre: £65, from 5.30pm to 6pm
 Closed: Weekends and Wednesday lunch
 Where: 3 Great Titchfield Street, W1W 8AX
-Booking: ahead | Online
+Booking: ahead | Online, up to 60 days ahead
 Button: Book a table | https://www.chishuru.com/reservations
 ```
 
@@ -396,7 +396,7 @@ Brixton is the other cluster: Enish on Coldharbour Lane, Sato's Kitchen on Stock
 
 ## Booking
 
-* **Weeks ahead:** Ikoyi, where reservations open on the 1st of each month at noon and are gone the same day. Chishuru and Akoko at weekends.
+* **Weeks ahead:** Ikoyi, where reservations open on the 1st of each month at noon and are gone the same day. Chishuru, which opens bookings 60 days ahead and is closed at weekends. Akoko on Fridays and Saturdays.
 * **A few days:** Akara, Chuku's, Pitanga, Sikatiô, Papa L's Kitchen.
 * **Bookable but rarely needed:** 805, Enish, Aso Rock, Eko Bar, 19FiftySeven.
 * **Walk in:** Bola Cuisine, Angels Bakery, Waakye Joint, Alhaji Suya, Uncle John's Bakery, Lolak Afrique. None takes reservations. Waakye Joint has a queue, at the counter: long but moving.

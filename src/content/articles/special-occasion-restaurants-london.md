@@ -180,13 +180,13 @@ Notting Hill Gate is ten minutes away, and Core by Clare Smyth is a five-minute 
 ```venue-card
 Price: £90 and over a head
 Where: 9 Conduit Street, by Oxford Circus
-Booking: ahead
+Booking: ahead | Months ahead for the Lecture Room
 Button: Visit the website | https://sketch.london/
 ```
 
 Pierre Gagnaire's London restaurant.
 
-**Books weeks rather than months ahead** and is six minutes from Oxford Circus. The Gallery takes bookings separately and is a cheaper way into the same building.
+**Book months ahead.** It is six minutes' walk from Oxford Circus, and serves dinner Tuesday to Saturday and lunch on Friday and Saturday only. The Gallery takes bookings separately, weeks ahead, and is a cheaper way into the same building.
 
 ![The Georgian stone frontage of sketch on Conduit Street, with a small red sketch sign beside the door](../../assets/articles/special-occasion-restaurants-london/sketch-exterior.jpg)
 
@@ -302,7 +302,7 @@ Button: Visit the website | https://sketch.london/
 
 *The egg-shaped lavatory pods at Sketch.*
 
-**Book the specific room, not "Sketch"**, and book months ahead for the Lecture Room. Oxford Circus is three minutes away.
+**Book the specific room, not "Sketch"**, and book months ahead for the Lecture Room. Oxford Circus is six minutes' walk away.
 
 ### Carbone, Mayfair
 

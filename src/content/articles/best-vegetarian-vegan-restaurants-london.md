@@ -622,7 +622,7 @@ What to order: The Bubala Knows Best set menu
 Price: £35 to £60 a head
 Weekdays: 12pm to 3pm and 5.30pm to 11.15pm
 The menu: Vegetarian, with vegan set menus
-Good to know: Set menus only in the evening and all day Saturday
+Good to know: Set menus only on weekday evenings and all day Saturday
 Where: Spitalfields; also Soho, King's Cross and Covent Garden
 Booking: ahead
 Button: Visit the website | https://bubala.co.uk/
@@ -630,7 +630,7 @@ Button: Visit the website | https://bubala.co.uk/
 
 **Vegetarian cooking inspired by the flavours of the Middle East.**
 
-**Bubala Knows Best** is chosen by the kitchen and served in waves for the whole table to share. Through November and December the **Bubala Knows Better** menu is £55 a head.
+**Bubala Knows Best**, £45 a head, is chosen by the kitchen and served in waves for the whole table to share. The à la carte menu runs at weekday lunch and all day Sunday. Through November and December the **Bubala Knows Better** menu is £55 a head.
 
 ### Petersham Nurseries, Richmond
 

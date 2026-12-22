@@ -27,7 +27,7 @@ faq:
 London has plenty of restaurants with a nice view and a good designer. This is not a guide to those. Everything here is somewhere the **premises are strange** — a tent, a boat, a lavatory, a bank vault, a courthouse nobody repaired.
 
 > 💡 **The Short Version.**
-> - **A yurt:** **The Yurt Café** in Limehouse, a working café inside a Mongolian yurt. Ring before an evening visit, as the website and the printed menu disagree on which days it opens.
+> - **A yurt:** **The Yurt Café** in Limehouse, a working café inside a Mongolian yurt. Open every day, until 8pm Monday to Saturday and 5pm on Sunday.
 > - **A floating pagoda:** **Feng Shang Princess** on the Regent's Canal. No lunch Monday to Friday, and food orders between 5pm and 7pm are 20% off.
 > - **A Victorian lavatory:** **The Attendant** in Fitzrovia, with the urinals as the counter.
 > - **No sign:** **Rochelle Canteen** in Shoreditch, behind a buzzer. Supper is Wednesday to Saturday only, 5.30 to 7.30pm.
@@ -87,10 +87,10 @@ The test we applied: a rooftop with a good view is not unusual in London, becaus
 
 ```venue-card
 The setting: A Mongolian yurt with a felt roof
-What to order: The Yurterita pizza, £11, on warm evenings
-Price: Pizzas £9 to £14
-Opening times: Daytime; evenings 5pm to 8pm, ring to check the days
-Good for: Live music on Thursdays
+What to order: A full English, or focaccia at lunch
+Price: Under £15 a head
+Opening times: Mon–Fri 8am to 8pm, Sat 9am to 8pm, Sun 9am to 5pm
+Good for: Live music and community events
 Where: St Katharine's Precinct, 2 Butcher Row, E14 8DS
 Button: Visit the website | https://www.rfsk.org.uk/yurt-cafe
 ```
@@ -99,9 +99,9 @@ Button: Visit the website | https://www.rfsk.org.uk/yurt-cafe
 
 *The Yurt Café in Limehouse.*
 
-A working café **inside an actual Mongolian yurt**, in the grounds of a Limehouse charity that has held the site since 1950. It opened in 2016 and runs as a social enterprise, with profits going to the Royal Foundation of St Katharine's community work. Daytime it does a full English, focaccias and Mission Coffee Works espresso. In the warmer months it turns into a pizza kitchen in the evenings: **marinara £9, a capricciosa £13, the meaty one £14**, with saffron and nduja arancini at £6, tiramisù at £6.50 and gelato at £2.50 a scoop. The live music is on an outdoor stage.
+A working café **inside an actual Mongolian yurt**, in the grounds of a Limehouse charity that has held the site since 1950. It opened in 2016 and runs as a social enterprise, with profits going to the Royal Foundation of St Katharine's community work. It does a full English, vegan sausage sandwiches, focaccias, soups and Mission Coffee Works espresso, and hosts live music and exhibitions by local artists.
 
-**The website and the printed menu disagree on which evenings it opens**: the café page says Monday to Saturday, the summer menu says Thursday to Saturday.
+**The two yurts are new.** They went up in October 2026 to replace the worn-out originals, and new menus and longer evening hours followed that November.
 
 > ⚠️ Not to be confused with St Katharine Docks by Tower Bridge. This is St Katharine's **Precinct**, a mile and a half east.
 
@@ -157,14 +157,14 @@ The setting: A 125-year-old Dutch barge
 What to order: The Sunday roast, served aboard
 Price: £40 to £70 a head
 The barge: Thu–Fri from 4pm, Sat–Sun from noon
-The gardens: Daily, noon to 10pm
+The gardens: Sat–Sun, noon to 10pm, on winter hours
 Where: Sweetwater Mooring, 98 White Post Lane
 Button: Visit the website | https://www.bargeeast.com/
 ```
 
 The barge was sailed over from the Netherlands and is permanently moored on the River Lea, with a garden alongside and the Olympic Park skyline behind it. The kitchen, under Kayla Dimmick, holds two AA Rosettes and cooks a seasonal British menu of snacks and small and large plates, a good deal of it grown in the restaurant's own gardens. There is a Saturday bottomless lunch, burgers and small plates in the riverside garden, and a converted milk float on site selling gelato, coffee and buns.
 
-**The barge itself only opens four days a week.** Turning up earlier in the week gets you the gardens and terrace but not the boat, which is what you came for.
+**The barge opens four days a week, Thursday to Sunday.** On winter hours the gardens and terrace open on Saturday and Sunday only, so from Monday to Wednesday everything is shut.
 
 ![A converted Dutch barge moored on the River Lea with a canopied deck](../../assets/articles/unusual-restaurants-london/barge-east.jpg)
 
@@ -310,7 +310,7 @@ Campanian cooking just off Columbia Road, in a small room with a courtyard besid
 The setting: A 1930s bank, with wine in the vault
 What to order: Molokhiye, on Sundays
 Price: £40 to £70 a head
-Opening times: Sun–Thu noon to 11pm, Fri–Sat to midnight
+Opening times: Sun–Thu noon to 11pm, Fri–Sat to midnight; last food orders 10.30pm
 Where: 50 Notting Hill Gate, W11 3JD
 Button: Visit the website | https://kinzrestaurant.com/
 ```
@@ -319,9 +319,9 @@ Button: Visit the website | https://kinzrestaurant.com/
 
 *The dining room at Kinz.*
 
-A **1930s Lloyds Bank** designed by Sir Edward Maufe, converted into a Lebanese brasserie that opened on 1 June 2026. The main dining room is triple height and seats around 130, and **the original bank vault is now the wine room**, with small dining spaces built inside it. The cooking is home-style rather than the usual mezze-house list: **manā'eesh in the morning, moujadara, mouneh pickles and rosewater desserts**, and on Sundays **molokhiye** — jute mallow leaves slow-cooked with chicken, served with rice, crisped pitta and a sharp onion-and-vinegar mignonette, which the kitchen offers as the Lebanese answer to a Sunday roast.
+A **1930s Lloyds Bank** designed by Sir Edward Maufe, converted into a Lebanese brasserie that opened on 1 June 2026. The main dining room is triple height and seats around 130, and **the original bank vault is now the wine room**, with small dining spaces built inside it. The cooking is home-style rather than the usual mezze-house list: **shish barak**, lamb dumplings in a garlic yoghurt and coriander stew, and vine leaves stuffed with rice and lamb, and on Sundays **molokhiye** — jute mallow leaves slow-cooked with chicken, served with rice, crisped pitta and a sharp onion-and-vinegar mignonette, which the kitchen offers as the Lebanese answer to a Sunday roast.
 
-No food prices are published, so ring if you want to know the bill.
+Mezze are mostly £8 to £15 and mains £19 to £29, on the December 2026 menu.
 
 ### The Captain Kidd, Wapping
 
@@ -375,7 +375,7 @@ The pub has step-free access. Wetherspoon publishes no prices online — they ar
 The setting: The gilded ballroom of a railway hotel
 What to order: A beer under the ceiling
 Price: Under £15 a head
-Opening times: Weekdays from 7am, closes 11.30pm
+Opening times: From 7am Mon–Sat, 9am Sun; closes 11.30pm, 10.30pm Sun
 Where: Liverpool Street station, street-level concourse
 Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/hamilton-hall-city-of-london
 ```
@@ -602,7 +602,7 @@ A discretionary 15% service charge is added.
 ## What to know
 
 * **Several of these are small and take no bookings.** Rochelle Canteen fills weeks ahead, and The Attendant runs first come, first served across every one of its sites.
-* **The Yurt Café's yurt is at the end of its life.** The charity is running an **£80,000 appeal for a replacement, closing 30 September 2026**, and had raised roughly a third of it by late August. The café is open and the appeal is about the structure, not the business, but check before making a special trip for it.
+* **The Yurt Café is still raising money for its rebuild.** Donations of more than £40,000 helped to pay for the two yurts installed in October 2026, and the charity takes more through its website.
 * **Feng Shang Princess publishes no menu and no prices at all.** Go for the pagoda, not the cooking, and expect not to know what dinner costs until the bill arrives.
 * **Redemption Roasters no longer roasts inside prisons.** Since December 2025 the roasting has been done at a Wembley site; the barista training is what still happens in HMP High Down, Wandsworth, Downview and Wormwood Scrubs.
 * **Three entries have hard rules on who gets in.** Bob Bob Ricard admits nobody under 15, The Crosse Keys allows under-18s only between 8am and 9pm, and Ye Olde Cheshire Cheese says outright that it is totally inaccessible for wheelchairs.

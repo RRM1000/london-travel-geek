@@ -359,7 +359,7 @@ Button: Book a table | https://www.sevenrooms.com/explore/sushisambalondon/reser
 
 The cooking is Japanese, Brazilian and Peruvian. Order across all three.
 
-The Covent Garden site runs along the east side of the market and looks over the piazza.
+The Covent Garden site is on the Opera Terrace, on top of the Market Building, and looks over the Piazza.
 
 ### Los Mochis, Notting Hill
 

@@ -33,7 +33,7 @@ faq:
 Lebanese mezze, a Turkish charcoal grill in Dalston, Palestinian home cooking in a Notting Hill townhouse and Kuwaiti machboos in Knightsbridge are four different cuisines, arranged here **by tradition**. Greek food has its own page: [**The Best Greek Restaurants in London**](/articles/best-greek-restaurants-london/).
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Bubala** in Spitalfields (five sources), entirely vegetarian, with plates made for sharing. Evenings are set menus only at Spitalfields.
+> - **The most cited:** **Bubala** in Spitalfields (five sources), entirely vegetarian, with plates made for sharing. At Spitalfields, weekday evenings and all of Saturday are set menus only.
 > - **The Lebanese pick:** **Al Waha** in Bayswater (four sources), where the menu runs from hummus and fattoush to kibbeh and makanek sausages.
 > - **Palestinian:** **Akub** in Notting Hill (four sources), for Fadi Kattan's bukjet mousakhan, chicken, onion and sumac in a bread parcel.
 > - **Syrian:** **Imad's Syrian Kitchen** in Kingly Court (four sources), a Michelin Bib Gourmand for 2026. Walk-ins are welcome subject to space.
@@ -247,7 +247,7 @@ The seasonal menu runs to grilled hispi cabbage and a list of pickles and fermen
 What to order: The Bubala Knows Best set menu
 Price: £40 to £70 a head
 Weekday lunch: 12pm to 3pm, à la carte or set mezze
-Evenings: Set menus only, from 5pm and all day Saturday
+Set menus only: Weekday evenings and all day Saturday
 Good for: Vegetarians and vegans
 Where: 65 Commercial Street; also Soho, King's Cross and Covent Garden
 Button: Visit the website | https://bubala.co.uk/
@@ -259,7 +259,7 @@ Button: Visit the website | https://bubala.co.uk/
 
 **Entirely vegetarian**, and named by five independent sources.
 
-Middle Eastern-inspired plates made to share, with vegan and vegetarian versions of each set menu. **Bubala Knows Best** is served in waves, and is how the restaurant likes you to eat.
+Middle Eastern-inspired plates made to share, with vegan and vegetarian versions of each set menu. **Bubala Knows Best**, £45 a head, is served in waves, and is how the restaurant likes you to eat. Weekday dinner starts at 5.30pm, and Sunday is à la carte all day.
 
 Groups of six or more eat from a set menu.
 

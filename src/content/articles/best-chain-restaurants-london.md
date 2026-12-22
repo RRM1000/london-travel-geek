@@ -454,7 +454,7 @@ Bubala has four London restaurants: Spitalfields on Commercial Street, Soho, Kin
 ![The red-brick arcaded corner building at King's Cross that houses Bubala, with terrace tables and potted plants outside](../../assets/articles/best-chain-restaurants-london/bubala-kings-cross.jpg)
 *Bubala, King's Cross. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Bubala,_King's_Cross,_N1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-On the Spitalfields menu, order the **falafel with tahini, amba and sumac onions (£9.50)**, the **hummus with burnt butter (£9)** and the **Herefordshire fryer "halloumi" with chamomile and fennel honey (£13)**, with the **oyster mushroom skewer (£5.50)** on the side. Bubala Knows Best is a set menu for the table, served in waves. More in the [Middle Eastern guide](/articles/best-middle-eastern-restaurants-london/).
+On the Spitalfields menu, order the **falafel with tahini, amba and sumac onions (£9.50)**, the **hummus with burnt butter (£9)** and the **Herefordshire fryer "halloumi" with cranberry and sage (£13)**, with the **oyster mushroom skewer (£5.50)** on the side. Bubala Knows Best is a set menu for the table, served in waves. More in the [Middle Eastern guide](/articles/best-middle-eastern-restaurants-london/).
 
 ### Barrafina
 

@@ -346,11 +346,11 @@ The cooking is contemporary British and charcoal-led, with responsibly sourced f
 *££ · Hackney Road · first-floor terrace, 254 Hackney Road E2 7SB · #3 of 15, Time Out · [its site](https://www.marksmanpublichouse.com/)*
 
 ```venue-card
-What to order: Sunday lunch
-Price: £42 for two courses, £48 for three
-Opening times: Tue–Sun, from 4pm Tue and Wed
+What to order: Cocktails and the snack menu
 The terrace: First floor, room for about twenty
-Where: 254 Hackney Road, E2 7SB
+Opening times: Tue–Sat in good weather, from 4pm Tue and Wed
+Indoors: Sunday lunch, £42 for two courses, £48 for three
+Where: 254 Hackney Road
 Booking: walk-in | The terrace is first come, first served
 Button: Visit the website | https://www.marksmanpublichouse.com/
 ```
@@ -361,7 +361,7 @@ Third on Time Out's rooftop ranking, though it is only one floor up, above a Hac
 
 *The Marksman, Hackney Road.*
 
-You can eat the full gastropub menu outside. Go early on a bright day.
+The terrace opens Tuesday to Saturday when the weather allows, for cocktails and a snack menu; the beef and barley bun is £7.50. The full menu and Sunday lunch are served indoors, where you can book. Go early on a bright day.
 
 ### The Devonshire, Soho
 

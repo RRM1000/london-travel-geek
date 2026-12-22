@@ -74,16 +74,16 @@ In the order this guide covers them, not a ranking.
 | **Cometa** | Fitzrovia | £££ | Book; closed Sunday and Monday | Prawn ceviche, crab chilpachole rice |
 | **Los Mochis** | Notting Hill | ££££ | Book | Sashimi, ceviche, tiradito, tacos |
 | **Mestizo** | Euston | £££ | Book online | Tequila list, Mexican menu |
-| **Ixchel** | Chelsea | £££ | Walk-ins welcome; closed Monday | Tacos, ceviche, tequila bar; £28 lunch Monday to Friday |
+| **Ixchel** | Chelsea | £££ | Book; walk-ins welcome; open daily | Tacos, ceviche, tequila bar; £28 three-course lunch Monday to Friday |
 | **El Pastor** | Borough, Soho, King's Cross, Battersea | ££ | Bookings and walk-ins | Tacos al pastor off the trompo |
 | **Zapote** | Shoreditch | £££ | Takes bookings; £29 three-course lunch Tuesday to Saturday | Seafood aguachile, open-fire cooking |
 | **Corrochio's** | Dalston | £££ | Book; closed Monday | Tacos, weekend brunch with birria quesadillas |
 | **Fonda** | Mayfair | £££ | Book | Regional Mexican classics on British produce |
-| **Homies on Donkeys** | Leytonstone | £ | Takes bookings; closed Sunday and Monday | Tacos |
+| **Homies on Donkeys** | Leytonstone | ££ | Takes bookings; closed Sunday and Monday | Tacos |
 | **Guacamoles** | Peckham, Tooting, Hackney Wick | £ | Walk-in | Birria tacos, pozole |
 | **Tacos Padre** | Borough Market | ££ | Walk-up; closed Monday | Beef suadero tacos, three for £11.90 |
 | **Taquiza** | Peckham | £ | Takes bookings; Wednesday to Saturday, evenings | Suadero, carnitas en adobo, £6 a taco |
-| **Taca Tacos** | Deptford, Peckham | ££ | Deptford walk-in, Peckham Saturday and Sunday only; closed Monday | Six-hour beef birria |
+| **Taca Tacos** | Deptford, Peckham | ££ | Deptford walk-in, Peckham bookable; closed Monday | Six-hour beef birria |
 | **Comalera** | Walthamstow | £ | Walk-in | Chilaquiles, quesadillas de comal; £5 to £8 a dish |
 | **Club Mexicana** | Mayfair, Liverpool Street | ££ | Walk-in | Jackfruit carnitas, vegan al pastor |
 
@@ -247,14 +247,14 @@ The late party room is downstairs, and entry is charged per person.
 
 ```venue-card
 What to order: Tacos, ceviches and quesadillas
-Price: Three-course set lunch £28, selected weekdays
-Closed: Monday
+Price: Three-course set lunch £28, Mon–Fri
+Opening times: Daily; from noon Mon–Fri, 9am Sat–Sun
 Where: King's Road, 7 min from Sloane Square
 Booking: walk-in | Book for a guaranteed table
 Button: Visit the website | https://www.ixchellondon.com/
 ```
 
-**A Mexican restaurant and tequila bar** named for the Maya goddess. Ximena Gayosso Gonzalez is the chef.
+**A Mexican restaurant and tequila bar** named for the Maya goddess. Ximena Gayosso Gonzalez is the chef. The set lunch runs noon to 3pm, and there is a DJ from 8.30pm on Fridays and Saturdays.
 
 ![A table at Ixchel in front of a planter of lit cacti, with a rattan lampshade above](../../assets/articles/best-mexican-restaurants-london/ixchel.jpg)
 
@@ -357,7 +357,7 @@ A Mayfair *fonda*; the word means a family-owned eatery.
 *££ · 686 High Road · closed Sunday and Monday · Cited by 5 sources*
 
 ```venue-card
-What to order: Al pastor, birria or baja fish tacos
+What to order: Birria, carnitas or bavette steak tacos
 Opening times: Tue–Thu 5pm to 10pm, Fri–Sat 12pm to 4pm and 5pm to 11pm
 Closed: Sunday and Monday
 Where: 686 High Road, Leytonstone
@@ -369,7 +369,7 @@ Button: Book a table | https://www.sevenrooms.com/explore/homiesondonkeysrestaur
 
 *Homies On Donkeys.*
 
-**A modern Mexican taqueria** on Leytonstone High Road.
+**A modern Mexican taqueria** on Leytonstone High Road. Tacos come in pairs, £8.50 to £10.50 on its sample menu, and you eat them with your hands: there is no cutlery.
 
 ---
 
@@ -446,7 +446,7 @@ Suadero is Mexico City-style confit beef. The other tacos are courgette and bean
 ```venue-card
 What to order: Six-hour beef birria taco
 Deptford: Tue–Thu 6pm to 9.30pm, Fri 12pm to 3pm and 5pm to 10pm, Sat 12pm to 4pm and 6pm to 10pm, Sun 12pm to 5pm
-Peckham: Sat 12pm to 10pm, Sun 12pm to 6pm
+Peckham: Tue–Thu 6pm to 9.30pm, Fri 12pm to 3pm and 5pm to 10pm, Sat 12pm to 10pm, Sun 12pm to 6pm
 Closed: Monday
 Where: Deptford Market Yard; 200 Rye Lane, Peckham
 Booking: walk-in | Peckham takes bookings on Tock
@@ -459,7 +459,7 @@ Button: Visit the website | https://www.tacatacos.co.uk/
 
 The **birria taco** is the signature: the beef is braised in chillies and spices, and there is a birria combo for the full version. A taco of the month changes monthly.
 
-Deptford is walk-in only, with an email for groups of six or more.
+Most tacos are £5 to £6.50 each, and the menu recommends three a person. Deptford is walk-in only, with an email for groups of six or more.
 
 ### Comalera, Walthamstow
 

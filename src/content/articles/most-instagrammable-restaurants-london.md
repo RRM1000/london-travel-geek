@@ -23,7 +23,7 @@ faq:
   - q: "Do these restaurants serve good food?"
     a: "Some do and some do not, and this page ranks the room, not the kitchen. Spring at Somerset House and Sessions Arts Club are cited as often for the cooking as the setting. The Ivy Chelsea Garden is a chain, and Sky Garden is a viewing platform with restaurants in it."
   - q: "How far ahead do I need to book?"
-    a: "Sessions Arts Club runs months out. Bacchanalia, Sketch, Bob Bob Ricard, NoMad London, Spring and Isabel are weeks. Bar Douro, Sucre, Tattu, Dalloway Terrace and The Ivy Chelsea Garden are usually days; The Ivy Chelsea Garden takes bookings by phone only. Sky Garden needs a free timed slot booked in advance even if you are not eating."
+    a: "Sessions Arts Club runs months out. Bacchanalia, Sketch's Gallery, Bob Bob Ricard, NoMad London, Spring and Isabel are weeks. Bar Douro, Sucre, Tattu, Dalloway Terrace and The Ivy Chelsea Garden are usually days; The Ivy Chelsea Garden takes bookings by phone only. Sky Garden needs a free timed slot booked in advance even if you are not eating."
 ---
 
 > 📌 **The short version.**
@@ -35,7 +35,7 @@ faq:
 > *Evidence rebuilt 3 September 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **How far ahead to book.**
-> **Months:** Sessions Arts Club. **Weeks:** Bacchanalia, Sketch, Circolo Popolare, Ave Mario, Gloria, Bob Bob Ricard, NoMad London, Spring, Isabel, Joia, Petersham Nurseries, Seabird, Winter Garden. **Days:** Brasserie of Light, Dalloway Terrace, Bar Douro, Sucre, Tattu, Sticks'n'Sushi, The Ivy Chelsea Garden. **Timed slot, book free in advance:** Sky Garden.
+> **Months:** Sessions Arts Club. **Weeks:** Bacchanalia, Sketch's Gallery, Circolo Popolare, Ave Mario, Gloria, Bob Bob Ricard, NoMad London, Spring, Isabel, Joia, Petersham Nurseries, Seabird, Winter Garden. **Days:** Brasserie of Light, Dalloway Terrace, Bar Douro, Sucre, Tattu, Sticks'n'Sushi, The Ivy Chelsea Garden. **Timed slot, book free in advance:** Sky Garden.
 
 ## Where they are
 

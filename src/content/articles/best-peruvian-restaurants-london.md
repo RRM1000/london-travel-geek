@@ -247,7 +247,7 @@ Japanese, Brazilian and Peruvian on one menu, with an orange tree sculpture on t
 
 Order the Peruvian half deliberately rather than letting the sushi carry the table. Its two sections share a menu with Japanese tempura and sushi and Brazilian churrasco. Harden's readers rate the food and object to the price and the pace — "they churn out huge numbers of covers".
 
-Read our [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) if the sushi side is what you are actually after. A ground-floor Covent Garden site has the food without the view.
+Read our [Japanese restaurants guide](/articles/best-japanese-restaurants-london/) if the sushi side is what you are actually after. The Covent Garden site is on top of the Market Building, with a terrace over the Piazza instead of the skyline.
 
 ### Chakana, Hackney — the chef who won Lima its star
 

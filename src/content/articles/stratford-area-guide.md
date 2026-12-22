@@ -157,7 +157,7 @@ It is for drinking and wandering, not sightseeing. It is best on a summer aftern
 | **Crate Brewery** | Brewery and pizza | ££ | Canal-side at Hackney Wick, twenty minutes west |
 | **The Cow** | Pub | ££ | In Westfield, with outdoor seating |
 | **Stratford covered market** | Market stalls | £ | East of the station |
-| **Barge East** | Restaurant on a barge | ££ | A restored Dutch barge moored on the River Lea; floating restaurant open Thursday to Sunday |
+| **Barge East** | Restaurant on a barge | £££ | A restored Dutch barge moored on the River Lea; floating restaurant open Thursday to Sunday |
 | **Hackney Wick canal bars** | Various | ££ | Best on a summer afternoon |
 
 Bamboo Mat in East Village cooks Nikkei, the Japanese-Peruvian cuisine, and opens every day. It is in our [fusion restaurants guide](/articles/best-fusion-restaurants-london/).

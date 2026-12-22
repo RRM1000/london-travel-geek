@@ -47,13 +47,13 @@ French cooking in London runs from two three-star hotel dining rooms to a Farrin
 | --- | --- |
 | **Mayfair** | Alain Ducasse at The Dorchester, Hélène Darroze at The Connaught |
 | **Belgravia** | La Poule au Pot, Brooklands |
-| **Clerkenwell & Farringdon** | Bouchon Racine, Pique-Nique |
+| **Clerkenwell & Farringdon** | Bouchon Racine |
 | **Gray's Inn Road** | Otto's |
 | **Covent Garden** | Mon Plaisir |
 | **St James's** | Maison François |
 | **Soho** | The French House, L'Escargot |
 | **Fitzrovia** | 64 Goodge Street |
-| **Borough & Bermondsey** | Camille, Casse-Croûte |
+| **Borough & Bermondsey** | Camille, Casse-Croûte, Pique-Nique |
 | **Spitalfields** | Galvin La Chapelle |
 | **East London** | Planque (Haggerston) |
 | **South & north** | Chez Bruce (Wandsworth), Les 2 Garçons (Crouch End) |

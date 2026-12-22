@@ -21,7 +21,7 @@ faq:
   - q: "Do I need to book brunch in London?"
     a: "At weekends, yes for the popular rooms — Granger & Co, Caravan and The Wolseley all fill. Dishoom takes bookings before 6pm for any party size. Most independent cafés are walk-in and the queue moves."
   - q: "Where can I get a cheap breakfast in London?"
-    a: "Wetherspoons serve a cooked breakfast for a few pounds from opening time, between 7am and 9am at the central branches. The Crosse Keys (a former banking hall) and Hamilton Hall (a former hotel ballroom) are two in notable buildings. Ginger & White in Hampstead does a proper bacon sandwich and flat white, and Beany Green sits on the Little Venice towpath."
+    a: "Wetherspoons serve a cooked breakfast for a few pounds, from 8am until noon every day. The Crosse Keys (a former banking hall) and Hamilton Hall (a former hotel ballroom) are two in notable buildings. Ginger & White in Hampstead does a proper bacon sandwich and flat white, and Beany Green sits on the Little Venice towpath."
   - q: "What is the difference between London brunch and a full English?"
     a: "Brunch here mostly means the Australian import — smashed avocado, ricotta hotcakes, flat whites — which arrived with Granger & Co and Caravan. A full English is the traditional fry-up, and the best ones are in cafés and pubs rather than brunch rooms."
 ---
@@ -964,7 +964,7 @@ The **Middle Eastern breakfast** is feta, a fried egg, chopped salad and pita. A
 
 #### Pubs and odd hours
 
-* **Wetherspoons**: a cooked breakfast from opening time for a few pounds. Three are in notable buildings: **The Crosse Keys** (a 1913 banking hall, open from 8am on weekdays), **Hamilton Hall** (the Great Eastern Hotel's former ballroom, from 7am) and **The Ledger Building** (an 1802 West India Dock office, from 9am).
+* **Wetherspoons**: a cooked breakfast for a few pounds, from 8am until noon. Three are in notable buildings: **The Crosse Keys** (a 1913 banking hall, open from 8am on weekdays), **Hamilton Hall** (the Great Eastern Hotel's former ballroom, open from 7am, 9am on Sunday) and **The Ledger Building** (an 1802 West India Dock office, from 9am).
 * **Polo Bar**, Liverpool Street — a fry-up at any hour, open 24 hours a day since 1953.
 * **The Attendant**, Fitzrovia — brunch inside a Victorian public lavatory, with the urinals as the counter.
 

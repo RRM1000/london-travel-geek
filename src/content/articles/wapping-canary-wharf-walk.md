@@ -68,7 +68,7 @@ For the rest of both areas, see the [Wapping area guide](/articles/wapping-area-
 | **11** | Canary Wharf | Free | Always |
 | **+** | Wapping Woods | Free | Always |
 | **+** | Tobacco Dock | Free to look | Outside only, except during public events |
-| **+** | The Yurt Café | £ | Breakfast to lunch; evenings from November 2026 |
+| **+** | The Yurt Café | £ | Daily from breakfast; to 8pm Monday to Saturday, 5pm Sunday |
 
 ---
 
@@ -195,7 +195,7 @@ Three places worth five minutes each, none of them on the direct line.
 
 ![Inside the Yurt Café: a round timber-ribbed ceiling hung with lights and flowers, wooden tables on a patterned rug and the counter at the back](../../assets/articles/wapping-canary-wharf-walk/yurt-cafe.jpg)
 
-**The Yurt Café** is a café inside a yurt, in the grounds of the Royal Foundation of St Katharine on Butcher Row — five minutes north of the river between stops 8 and 9, and **not** St Katharine Docks at stop 1. It runs as a social enterprise, installed two new yurts in October 2026 and has opened later in the evenings since November 2026. **Worth the five minutes if** you are walking with children, or you want a cheap meal away from the pubs.
+**The Yurt Café** is a café inside a yurt, in the grounds of the Royal Foundation of St Katharine on Butcher Row — five minutes north of the river between stops 8 and 9, and **not** St Katharine Docks at stop 1. It runs as a social enterprise, installed two new yurts in October 2026 and has opened later in the evenings since November 2026: 8am to 8pm Monday to Friday, 9am to 8pm on Saturday and 9am to 5pm on Sunday. **Worth the five minutes if** you are walking with children, or you want a cheap meal away from the pubs.
 
 ---
 

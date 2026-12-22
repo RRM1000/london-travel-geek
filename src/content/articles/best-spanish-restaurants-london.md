@@ -252,14 +252,14 @@ Besides the rib-eye, expect **Dorset lamb cutlets, coal-roasted halibut** and gr
 ```venue-card
 What to order: Croquetas
 Price: £7.50 for two
-Opening times: Sun–Wed noon to 11pm, Fri–Sat to midnight
+Opening times: Sun–Wed noon to 11pm, Thu to 11.30pm, Fri–Sat to midnight
 Where: Beak Street; also St Christopher's Place and Broadgate Circle
 Booking: ahead | Up to eight at Beak Street
 ```
 
 **A tapas and drinks bar with the croqueta at its core.**
 
-The **croquetas** include jamón, king prawn, salt cod, lamb and grey oyster mushroom, alongside tortilla, anchovy and larger plates, with vermút and sidra. The Beak Street bar has a counter for a quick drink.
+The **croquetas** include jamón, king prawn, salt cod, lamb and grey oyster mushroom, alongside tortilla, anchovy and larger plates, with vermút and sidra. The Beak Street bar has a counter for a quick drink, and stays open until 11.30pm on Thursday and midnight on Friday and Saturday.
 
 ### Morito, Exmouth Market
 
@@ -276,7 +276,7 @@ Button: Visit the website | https://www.morito.co.uk/
 
 **The little sister of Moro** — Spanish and North African tapas and mezze behind an orange counter.
 
-The menu on 30 November included the aubergine, which comes with date molasses, **beetroot borani, salt cod croquetas and gambas ajillo**, with two lamb chops for £18.
+The menu on 21 December 2026 included the aubergine, which comes with date molasses, **beetroot borani, salt cod croquetas and gambas ajillo**, with two lamb chops for £18.
 
 ### Copita, Soho
 

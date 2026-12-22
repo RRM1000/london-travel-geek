@@ -118,7 +118,7 @@ The room is small enough that a Saturday goes early. The pie is pre-ordered thro
 
 ```venue-card
 What to order: Tempura cod pandesal, a handful made a day
-Price: Mains just over £30
+Price: Mains £18 to £33
 Opening times: Dinner Wed–Fri, from noon Sat–Sun
 Closed: Monday and Tuesday
 Where: 157 Kentish Town Road
@@ -132,7 +132,7 @@ The highest-ranked Filipino restaurant in London on the one list that publishes 
 
 *Belly Bistro's cured scallops.*
 
-Fish leads. **Cured scallops** arrive in their shells in coconut cream with basil oil and pickled chilli, the flavours of **Bicol Express**, the coconut-and-chilli stew from southern Luzon; **smoked trout kinilaw** is the Philippine answer to ceviche, raw fish firmed in vinegar and citrus rather than cooked. The dish people come for is the **cod pandesal**: a chunk of battered cod, a slice of American cheese and salmon roe tartare in a slightly sweet Filipino milk roll. The mains include wagyu picanha in **bistek** sauce, which is soy, citrus, garlic and pepper reduced to something close to gravy, and a **seafood caldereta** of clams, mussels and squid. Finish with the frozen custard profiterole in fish sauce caramel.
+Fish leads. **Cured scallops** arrive in their shells in coconut cream with basil oil and pickled chilli, the flavours of **Bicol Express**, the coconut-and-chilli stew from southern Luzon; **smoked trout kinilaw** is the Philippine answer to ceviche, raw fish firmed in vinegar and citrus rather than cooked. The dish people come for is the **cod pandesal**: a chunk of battered cod, a slice of American cheese and salmon roe tartare in a slightly sweet Filipino milk roll. Mains run from £18 for the braised cabbage to £33 for the **seafood caldereta** of clams, mussels and squid. The wagyu comes in **bistek** sauce, which is soy, citrus, garlic and pepper reduced to something close to gravy, with the day's cut and price on the board. Finish with the frozen custard profiterole in fish sauce caramel.
 
 ---
 
