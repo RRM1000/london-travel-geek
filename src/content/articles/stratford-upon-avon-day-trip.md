@@ -1,7 +1,7 @@
 ---
 title: "Stratford-upon-Avon Day Trip from London: Train, Tickets and Tours"
 seoTitle: "Stratford-upon-Avon Day Trip from London: Tickets"
-description: "Shakespeare's Birthplace with New Place Gardens is £25 online and tickets last 12 months. Chiltern runs from Marylebone with a change at Leamington Spa, from £6.40 one way, or a coach tour is from £68.90. Opening times and January closure."
+description: "Shakespeare's Birthplace with New Place Gardens is £25 online and tickets last 12 months. Chiltern runs from Marylebone with a change at Leamington Spa, from £6.40 one way, or a coach tour is from £75. Opening times and January closure."
 publishedAt: 2026-11-28
 updatedAt: 2026-11-28
 reviewBy: 2026-12-20
