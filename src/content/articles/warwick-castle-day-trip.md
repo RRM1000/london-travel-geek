@@ -37,10 +37,10 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 ```book-box
 Title: Ways to book Warwick Castle
-Option: Four stops | Oxford, Stratford, Cotswolds and the castle | From £71.10 | 10 to 11 hours by coach from Victoria, with a short time at each stop. | Check dates | 965
+Option: Four stops | Oxford, Stratford, Cotswolds and the castle | From £79 | 10 to 11 hours by coach from Victoria, with a short time at each stop. | Check dates | 965
 Option: Three stops | Oxford, Stratford and Warwick | From £111.60 | The same length of day without the Cotswolds. | Check dates | 388694
 Option: More castle time | Train and an advance ticket | £22 plus the train | Direct from Marylebone, from £6.40 each way booked ahead, then a 15-minute walk. | See how it works | #by-train-from-marylebone
-Note: Prices are for one adult in November 2026. Check that the tour option you pick includes castle entry.
+Note: Prices are for one adult. Check that the tour option you pick includes castle entry.
 ```
 
 > ⚠️ **The Great Hall and State Rooms close early on some dates for weddings,** at 3pm on 9 December, and the castle shuts on Christmas Day and for a short closure in January. Check the attraction closures page before you book, and buy tickets in advance: they are £17 cheaper than at the gate.
@@ -65,10 +65,10 @@ Note: Prices are for one adult in November 2026. Check that the tour option you 
 
 Warwick Castle names Evan Evans and Golden Tours as its London tour partners. Coach tours do Warwick as one stop among four, so they are about seeing the places, not the castle in depth. Golden Tours' own listing is [Oxford, Stratford, Cotswolds and Warwick Castle](https://www.goldentours.com/oxford-stratford-cotswolds-and-warwick-castle): about 10 hours from £71.10, leaving Victoria Bus Stop 1, Bulleid Way, with check-in at 08:15 for an 08:30 departure.
 
-| Tour | Price (November 2026) | Length | What it covers |
+| Tour | Price | Length | What it covers |
 |---|---|---|---|
-| <a href="https://www.getyourguide.com/activity/-t965?partner_id=WWP7I0R&amp;cmp=warwick-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Stratford, Cotswolds and Warwick Castle</a> | from £71.10 | 10 to 11 hours | Oxford, the Cotswolds, Stratford-upon-Avon and the castle |
-| <a href="https://www.getyourguide.com/activity/-t71368?partner_id=WWP7I0R&amp;cmp=warwick-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Warwick, Oxford, Stratford and Cotswolds</a> | from £79 | 10 hours | The same four stops |
+| <a href="https://www.getyourguide.com/activity/-t965?partner_id=WWP7I0R&amp;cmp=warwick-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Stratford, Cotswolds and Warwick Castle</a> | from £79 | 10 to 11 hours | Oxford, the Cotswolds, Stratford-upon-Avon and the castle |
+| <a href="https://www.getyourguide.com/activity/-t71368?partner_id=WWP7I0R&amp;cmp=warwick-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Warwick, Oxford, Stratford and Cotswolds</a> | from £71.10 | 10 hours | The same four stops |
 | <a href="https://www.getyourguide.com/activity/-t1441567?partner_id=WWP7I0R&amp;cmp=warwick-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Cotswolds, Stratford and Warwick Castle</a> | from £85.82 | 11 hours | A longer day over the same stops |
 | <a href="https://www.getyourguide.com/activity/-t388694?partner_id=WWP7I0R&amp;cmp=warwick-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Stratford-upon-Avon and Warwick</a> | from £111.60 | 10 to 11 hours | Without the Cotswolds |
 

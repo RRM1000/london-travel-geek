@@ -14,7 +14,7 @@ faq:
   - q: "How much is a Windsor, Stonehenge and Bath tour from London?"
     a: "From £71 to £79 a person on GetYourGuide in December 2026 for the coach and guide. With entry to Windsor Castle and Stonehenge included it is £135, and Evan Evans sells the day direct at £129 with those two tickets or £169 with the Roman Baths as well."
   - q: "Does the Windsor, Stonehenge and Bath tour include entry tickets?"
-    a: "Not at the cheapest price. The most-booked one lists admissions to Windsor Castle, Stonehenge and the Roman Baths as 'if purchased', so you choose an option with entry in the date picker or pay at each gate. Bought ahead, the three tickets cost about £87 to £94 on top."
+    a: "Not at the cheapest price. The most-booked one lists admissions to Windsor Castle, Stonehenge and the Roman Baths as 'if purchased', so you choose an option with entry in the date picker or pay at each gate. Bought ahead, the three tickets cost about £85 to £93 on top."
   - q: "How long is the Windsor, Stonehenge and Bath day trip?"
     a: "11 to 12½ hours. Evan Evans leaves Victoria Coach Station at 08:00 and is back at 19:00; Premium Tours' version with a pub lunch at Lacock leaves at 07:45 and returns at about 21:00."
   - q: "Can you go inside Windsor Castle on a Tuesday or Wednesday?"
@@ -34,7 +34,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 > 💡 **The Short Version.**
 > - **Book the tour, not three trains:** Stonehenge has no station, and Windsor to Stonehenge to Bath by public transport is not possible in a day. A coach does all three for **£71 to £79**.
 > - **Check the option name:** the cheapest price buys a coach seat. The castle, the stones and the Roman Baths come with the **"with entry"** option, or at the gate.
-> - **All three tickets bought ahead** cost about **£87 to £94** on top. Evan Evans sells the day direct at **£169 with all three included**.
+> - **All three tickets bought ahead** cost about **£85 to £93** on top. Evan Evans sells the day direct at **£169 with all three included**.
 > - **Windsor Castle is closed on Tuesdays and Wednesdays**, so on those days the Windsor stop is the town and the outside of the castle.
 > - **The Oxford version** (£71 to £73) always includes a guided walk in Oxford; the castle and Stonehenge entries are still options.
 
@@ -70,10 +70,10 @@ Note: Prices are for one adult in December 2026. Evan Evans sells the three-stop
 |---|---|
 | Windsor Castle (2027) | £33.00 |
 | Stonehenge | £27.20–£32.30, by date |
-| Roman Baths (from 19 December 2026) | £26.50 weekdays, £29.00 weekends |
-| **All three** | **about £87 to £94** |
+| Roman Baths (4 January to 25 March 2027) | £24.50 weekdays, £27.50 weekends |
+| **All three** | **about £85 to £93** |
 
-So the £79 tour plus every ticket comes to about £166 to £173, and Evan Evans' all-in £169 is the same money in one booking. The £135 tour with the castle and Stonehenge included is the better buy if you would rather walk round Bath than go into the Roman Baths, which most tours leave you two to three hours for. Our guides to [Windsor](/articles/windsor-day-trip/), [Stonehenge](/articles/stonehenge-day-trip/) and [Bath](/articles/bath-day-trip/) have every ticket band.
+So the £79 tour plus every ticket comes to about £164 to £172, and Evan Evans' all-in £169 is the same money in one booking. The £135 tour with the castle and Stonehenge included is the better buy if you would rather walk round Bath than go into the Roman Baths, which most tours leave you two to three hours for. Our guides to [Windsor](/articles/windsor-day-trip/), [Stonehenge](/articles/stonehenge-day-trip/) and [Bath](/articles/bath-day-trip/) have every ticket band.
 
 > ⚠️ **Windsor Castle is closed to visitors on Tuesdays and Wednesdays.** A combo tour on those days still stops in Windsor, and Premium Tours replaces the castle with a guided walk of the town, but nobody goes inside. St George's Chapel is closed to visitors on Sundays.
 

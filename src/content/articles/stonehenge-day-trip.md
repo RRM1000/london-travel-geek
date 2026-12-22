@@ -40,8 +40,8 @@ Stonehenge sits off the A303 with no station near it. The public transport route
 ```book-box
 Title: Ways to book Stonehenge
 Option: Entry included | Stonehenge morning trip | £66 | Coach from Cromwell Road with a driver-guide, entry and audio guide. Back in 6½ hours. | Check dates | 219849
-Option: Two places in a day | Stonehenge and Bath | £85 | Stonehenge entry, then an afternoon in Bath. 11 hours. Roman Baths about £23.50 extra. | Check dates | 61147
-Option: Inside the stones | Inner circle, Bath and Lacock | £140.25 | You stand inside the circle at sunrise or sunset, when the site is closed. 12 hours. | Check dates | 11109
+Option: Two places in a day | Stonehenge and Bath | £85 | Stonehenge entry, then an afternoon in Bath. 11 hours. Roman Baths from £24.50 extra. | Check dates | 61147
+Option: Inside the stones | Inner circle, Bath and Lacock | £140 | You stand inside the circle at sunrise or sunset, when the site is closed. 12 hours. | Check dates | 11109
 Option: Cheapest | Stonehenge, morning or afternoon | £36.80 | Coach and entry. No live guide, only the audio guide on your own phone. | Check dates | 657
 Note: Prices are for one adult. Going alone by train and bus costs about £80, more than the cheaper coaches.
 ```
@@ -190,7 +190,7 @@ Sixty GetYourGuide products leave London for the stones. They sort into seven ki
 | **Windsor or Oxford, Stonehenge and Bath** | 10–12½ | £71.10 | **Rarely** — only the £135 tour includes it as standard |
 | **Stonehenge and the Cotswolds** | 10–11 | £85 | Yes on the minibus, no on the small-group day |
 | **Stonehenge with Avebury or Glastonbury** | 10–11 | £98 | **Yes** |
-| **Inside the circle** | 11–12 | £140.25 | Yes, and you stand among the stones |
+| **Inside the circle** | 11–12 | £140 | Yes, and you stand among the stones |
 | **[Private car with driver](/articles/private-day-trips-from-london/)** | 8–12 | £330 | Check the option list before booking |
 
 ### Stonehenge only: £66
@@ -201,15 +201,15 @@ Sixty GetYourGuide products leave London for the stones. They sort into seven ki
 
 ### Stonehenge plus Bath: £85
 
-<a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath Day Trip with Entry Ticket</a> — **£85, 11 hours, 4.8 from 3,158 reviews**, leaving opposite Gloucester Road station at 07:00. Express entry to Stonehenge, the shuttle, the audio guide and the exhibition are in the price; **the Roman Baths are in the exclusions list**, and cost about £23.50 bought separately. It is the only Stonehenge-and-Bath coach on GetYourGuide that commits to the Stonehenge ticket.
+<a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath Day Trip with Entry Ticket</a> — **£85, 11 hours, 4.8 from 3,158 reviews**, leaving opposite Gloucester Road station at 07:00. Express entry to Stonehenge, the shuttle, the audio guide and the exhibition are in the price; **the Roman Baths are in the exclusions list**, and cost from £24.50 bought separately. It is the only Stonehenge-and-Bath coach on GetYourGuide that commits to the Stonehenge ticket.
 
 ### Stonehenge plus Windsor: nothing includes both as standard
 
-Every two-stop Windsor-and-Stonehenge product makes one or both entry tickets a paid option. Start with <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> — **£81, 10 hours**, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House — and check which tickets each option carries. Otherwise go to <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £71.10 Windsor, Stonehenge and Oxford day</a> (4.4 from 5,876, the most-booked of all sixty) and choose the option literally named "with Stonehenge and Windsor Castle Entry", not the cheapest one on the list. Check Windsor's Tuesday and Wednesday closures first.
+Every two-stop Windsor-and-Stonehenge product makes one or both entry tickets a paid option. Start with <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> — **£82, 10 hours**, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House — and check which tickets each option carries. Otherwise go to <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the £71.10 Windsor, Stonehenge and Oxford day</a> (4.4 from 5,876, the most-booked of all sixty) and choose the option literally named "with Stonehenge and Windsor Castle Entry", not the cheapest one on the list. Check Windsor's Tuesday and Wednesday closures first.
 
-### Inside the circle: £140.25
+### Inside the circle: £140
 
-<a href="https://www.getyourguide.com/activity/-t11109?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Private Inner Circle Tour with Bath</a> — **£140.25, 12 hours, 4.9 from 208.** Access to the inner circle when the site is closed to the public, sunrise or sunset, plus Bath and a 14th-century pub in Lacock; Roman Baths entry is the one option. The most-reviewed is <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle and Windsor</a> at £189 (4.9 from 439) — the inner-circle visit is included, the Windsor Castle ticket is the option.
+<a href="https://www.getyourguide.com/activity/-t11109?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge Private Inner Circle Tour with Bath</a> — **£140, 12 hours, 4.8 from 231.** Access to the inner circle when the site is closed to the public, sunrise or sunset, plus Bath and a 14th-century pub in Lacock; Roman Baths entry is the one option. The most-reviewed is <a href="https://www.getyourguide.com/activity/-t320558?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle and Windsor</a> at £189 (4.9 from 439) — the inner-circle visit is included, the Windsor Castle ticket is the option.
 
 Both are cheaper than doing it yourself only if you count the coach: English Heritage sells the Stone Circle Experience from £70, and you still have to get to Wiltshire at 05:00.
 

@@ -45,7 +45,7 @@ faq:
 Title: Ways to book a Thames cruise
 Option: Cheapest | One-day river pass | £9 | Hop on and off at Westminster, the London Eye, Tower and Greenwich, with the captain's commentary. | Check dates | 1382143
 Option: Lunch on board | Two-course lunch cruise | £36 | 105 minutes on the river, with tea and coffee. | Check dates | 26664
-Option: An evening out | Dinner cruise with dancing | £81 | Three hours with a live performance. | Check dates | 5275
+Option: An evening out | Dinner cruise with dancing | From £79 | Three hours with a live performance. | Check dates | 5275
 Option: Fast | Speedboat with a comedian guide | From £65 | 50 minutes. Not for pregnant passengers or anyone with a back or neck condition. | Check dates | 16670
 Note: Prices are for one adult in September 2026.
 ```
@@ -140,9 +140,9 @@ Lunch and afternoon tea add a £25 VIP upgrade for priority service and front se
 
 GetYourGuide sells its own set of dining cruises:
 
-- **£81** — <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with a live performance and dancing</a> — 4.3 from 2,501 reviews
+- **From £79** — <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">three-hour dinner cruise with a live performance and dancing</a> — 4.3 from 2,614 reviews
 - **£36** — <a href="https://www.getyourguide.com/activity/-t26664?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">105-minute lunch cruise, two courses with tea and coffee</a> — 4.5 from 2,245 reviews
-- **£32** — <a href="https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour evening cruise with bubbly, canapés and live singers</a> — 4.4 from 2,841 reviews
+- **From £40** — <a href="https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour evening cruise with bubbly, canapés and live singers</a> — 4.4 from 2,904 reviews
 - **£22** — <a href="https://www.getyourguide.com/activity/-t1397467?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Tea on the Thames: afternoon tea, top-deck coffee or a two-course dinner</a> — 4.6 from 109 reviews
 - **£45** — <a href="https://www.getyourguide.com/activity/-t1164540?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">afternoon tea with Champagne or gin at the riverside Clipper Lounge on the Embankment</a> — one hour, with views of the river
 

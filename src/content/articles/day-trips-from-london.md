@@ -58,7 +58,7 @@ Note: Prices are for one adult. Oxford, Cambridge and Bath have direct trains to
 | **[Oxford](/articles/oxford-day-trip/)** | Paddington or Marylebone | About 1 hour | Off-peak return £37.70; coach £28 | Colleges charge separately; museums free |
 | **[Cambridge](/articles/cambridge-day-trip/)** | King's Cross | **49 min** fast | Advance from £15.20 single | King's College **£15.75** booked early, punting from £28.50 |
 | **[Harry Potter Studio Tour](/articles/harry-potter-studio-tour/)** | Euston to Watford Junction | 18–21 min, then a free bus | £7.20 off-peak each way | **£58.50**, pre-booked only |
-| **[Bath](/articles/bath-day-trip/)** | Paddington | **1h15** direct | £47.60 return booked ahead, £75.90 walk-up | Roman Baths **£26.50** weekdays, £29 weekends |
+| **[Bath](/articles/bath-day-trip/)** | Paddington | **1h15** direct | £47.60 return booked ahead, £75.90 walk-up | Roman Baths **£24.50** weekdays, £27.50 weekends from 4 January 2027 |
 | **[Canterbury and Dover](/articles/canterbury-dover-day-trip/)** | St Pancras high-speed | **54–58 min** to Canterbury, 1h06 to Dover | Super Off-Peak singles from £43 | Cathedral **£18–£19.50**; Dover Castle from £24.65 |
 | **[Brighton and the Seven Sisters](/articles/brighton-seven-sisters-day-trip/)** | Victoria or London Bridge | **58 min** direct to Brighton | Advance singles from £8 one way | Royal Pavilion **£21.50**; Seven Sisters bus £3 flat fare |
 | **[Stonehenge](/articles/stonehenge-day-trip/)** | Waterloo to Salisbury, then a bus | About 3 hours each way | Advance from £16.40 single, bus £20.50 | Entry **£27.20–£32.30** booked ahead; tours from £66 with entry |
@@ -78,15 +78,15 @@ Some of these places are easy by train. Others — Stonehenge, the Cotswolds, Hi
 | <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge, with entry</a> | **£66** | There is no direct train, and the bus from Salisbury eats the day |
 | <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The Cotswolds</a> | **£89** | No village-to-village transport at all |
 | <a href="https://www.getyourguide.com/activity/-t1408790?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, with castle entry</a> | £75 | Cheap by train instead, if you only want the castle |
-| <a href="https://www.getyourguide.com/activity/-t391446?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canterbury and the White Cliffs</a> | £79 | Two places, one coach |
-| <a href="https://www.getyourguide.com/activity/-t2259?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Blenheim Palace and the Cotswolds</a> | £79 | Awkward pairing by train |
+| <a href="https://www.getyourguide.com/activity/-t391446?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Canterbury and the White Cliffs</a> | £75 | Two places, one coach |
+| <a href="https://www.getyourguide.com/activity/-t2259?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Blenheim Palace and the Cotswolds</a> | £77 | Awkward pairing by train |
 | <a href="https://www.getyourguide.com/activity/-t965?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Oxford, Stratford and Warwick Castle</a> | £79 | Three stops no train links |
 | <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND Windsor, with entry</a> | £85 | Saves the Windsor shuttle |
 | <a href="https://www.getyourguide.com/activity/-t388125?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Hampton Court with Windsor Castle</a> | £89 | Both palaces in a day |
 | <a href="https://www.getyourguide.com/activity/-t1309?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury and Dover</a> | £105 | Leeds Castle has no station |
-| <a href="https://www.getyourguide.com/activity/-t122247?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Brighton and the Seven Sisters</a> | £109 | The cliffs are the bit buses do badly |
-| <a href="https://www.getyourguide.com/activity/-t123059?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Highclere Castle (Downton Abbey)</a> | £229 | Opens to visitors on limited dates |
-| <a href="https://www.getyourguide.com/activity/-t11108?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Paris, by Eurostar</a> | £254 | A long but real day |
+| <a href="https://www.getyourguide.com/activity/-t122247?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Brighton and the Seven Sisters</a> | £89 | The cliffs are the bit buses do badly |
+| <a href="https://www.getyourguide.com/activity/-t123059?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Highclere Castle (Downton Abbey)</a> | £209 | Opens to visitors on limited dates |
+| <a href="https://www.getyourguide.com/activity/-t11108?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Paris, by Eurostar</a> | £375 | A long but real day |
 | <a href="https://www.getyourguide.com/activity/-t2275?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Edinburgh</a> | £239 | Realistically an overnight sold as a day |
 
 **More tour guides:** [Windsor, Stonehenge and Bath in one day](/articles/windsor-stonehenge-bath-tour/) compares the three-stop coach tours; [Stonehenge inner circle tours](/articles/stonehenge-inner-circle-tours/) get you inside the stones; [private day trips](/articles/private-day-trips-from-london/) put you in your own car with a driver; and [multi-day tours](/articles/multi-day-tours-from-london/) add the hotel nights for Bath, the Cotswolds and Scotland.
@@ -137,7 +137,7 @@ Euston to Watford Junction is 18 minutes, and **the shuttle bus from there is fr
 
 ## Bath
 
-**1h15 direct from Paddington**, and much cheaper booked ahead: £47.60 return in advance singles against £75.90 walk-up. The Roman Baths are **£26.50 on weekdays and £29 at weekends**, Thermae Bath Spa's rooftop pool is £44 for two hours on weekdays, and Pulteney Bridge and the Royal Crescent are free.
+**1h15 direct from Paddington**, and much cheaper booked ahead: £47.60 return in advance singles against £75.90 walk-up. The Roman Baths are **£24.50 on weekdays and £27.50 at weekends** from 4 January to 25 March 2027, Thermae Bath Spa's rooftop pool is £44 for two hours on weekdays, and Pulteney Bridge and the Royal Crescent are free.
 
 Most coach tours pair Bath with Stonehenge and give you two or three hours in the city, and Roman Baths entry is often an optional extra.
 

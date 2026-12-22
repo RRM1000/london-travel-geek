@@ -58,7 +58,7 @@ Note: Prices are the lowest adult price for the standard option.
 | Harry Potter | The Most Comprehensive Harry Potter Tour, Tours Teatralizados RV | £22 | 3¼–3½ hours |
 | Food | East End Food Tour, Eating London | £89 | 3½ hours |
 | Street art | The Original London Street Art Tour, Alternative London | £20 | 2 hours |
-| Ghosts | Ghastly Ghosts, Meet The Street Tours | £20 | 2 hours |
+| Ghosts | Ghastly Ghosts, Meet The Street Tours | £25 | 2 hours |
 
 ## First time in London: the big sights
 
@@ -104,7 +104,7 @@ From the Eros statue at **Piccadilly Circus**, where the guide waits with an ope
 
 ### Ancient Pubs and Historic Taverns — Side Routes
 
-*From £28 · 2–2½ hours · small group · 4.9 from 217 reviews · <a href="https://www.getyourguide.com/activity/-t1188504?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+*From £19.46 · 2–3 hours · small group · 4.9 from 345 reviews · <a href="https://www.getyourguide.com/activity/-t1188504?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
 A small-group walk through cobbled streets and courtyards, from coaching inns to Victorian gin palaces, with pubs dating back to the 16th century. For where to eat and drink in the oldest rooms afterwards, see our guide to [London's historic pubs and dining rooms](/articles/historic-pubs-dining-rooms-london/).
 
@@ -142,7 +142,7 @@ The guides carry **handheld projectors** and cast period photographs, crime-scen
 
 ### Ghastly Ghosts — Meet The Street Tours
 
-*£20 · 2 hours · after dark · starts at All Hallows by the Tower · 4.9 from 815 reviews · <a href="https://www.getyourguide.com/activity/-t56795?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+*£25 · 2 hours · after dark · starts at All Hallows by the Tower · 4.9 from 819 reviews · <a href="https://www.getyourguide.com/activity/-t56795?partner_id=WWP7I0R&amp;cmp=best-walking-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
 After dark from **All Hallows by the Tower**, one of London's oldest churches, with a Saxon arch and recycled Roman tiles, through the alleys of the City to **St Paul's Cathedral**, on crimes, unsolved murders and the ghosts that followed. Visit London picks this company's walk as its London ghost tour. It's the same operator as the best-scoring Ripper walk above.
 

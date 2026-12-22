@@ -67,7 +67,7 @@ Note: Prices are for one adult booking ahead. Check the date first: matches and 
 
 *Adult £34 · child (5 to 15) £24 · concession £29 · family of four £99 · 60 minutes · <a href="https://tours.chelseafc.com/booking/stadium-tours.htm" target="_blank" rel="noopener">Book on the club's site</a>*
 
-**Stamford Bridge, SW6 1HS.** Fulham Broadway is the nearest station, 400 metres away. A live guide takes you through the dressing rooms, the press room, the players' tunnel and pitchside, and the **Chelsea FC Museum** is included, either before or after the tour. Each guest gets a free Chelsea lanyard, and a photo with the Club World Cup and the club's trophies is on sale separately. The club recommends the tour for all ages, and under-5s are free. Booking in advance saves £2 against the £38 walk-up adult price.
+**Stamford Bridge, SW6 1HS.** Fulham Broadway is the nearest station, 400 metres away. A live guide takes you through the dressing rooms, the press room, the players' tunnel and pitchside, and the **Chelsea FC Museum** is included, either before or after the tour. Each guest gets a free Chelsea lanyard, and a photo with the Club World Cup and the club's trophies is on sale separately. The club recommends the tour for all ages, and under-5s are free. Booking ahead is cheaper than the £38 walk-up adult price.
 
 ![The pitch at Stamford Bridge seen from the touchline, with the stands on three sides](../../assets/articles/football-stadium-tours-london/stamford-bridge-pitch.jpg)
 *The pitch at Stamford Bridge. Photo: [Ank kumar](https://commons.wikimedia.org/wiki/File:Chelsea_Football_Club,_Stamford_Bridge_08.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*

@@ -36,12 +36,12 @@ faq:
 
 **Ranger's House in Greenwich, the Bridgertons' front door, costs nothing to look at; its rooms open on select dates in 2027.** Most Bridgerton locations are real stately homes with their own tickets and opening days, and most are outside London. The London ones come first, then the day trips.
 
-> 💡 **The Short Version:** **Ranger's House in Greenwich Park is the Bridgerton House exterior** — free to view, with the interior open on **select dates in 2027**. **Ham House in Richmond** doubles as Bridgerton House, Penwood House and Benedict's cottage in series four; **£18 for house and garden**, no booking needed. **Castle Howard in Yorkshire** played Clyvedon Castle. **Hampton Court Palace**'s Privy Garden is the exterior of Queen Charlotte's palace, included in the **£30** off-peak ticket. **Lancaster House has no public entry at all.** **Bath's Assembly Rooms are closed until 2027.** **Or book a tour:** a 2½-hour Bridgerton walk around Greenwich costs **£27**, and a half-day coach trip to Hampton Court with palace tickets **£80**, which saves the train from Waterloo.
+> 💡 **The Short Version:** **Ranger's House in Greenwich Park is the Bridgerton House exterior** — free to view, with the interior open on **select dates in 2027**. **Ham House in Richmond** doubles as Bridgerton House, Penwood House and Benedict's cottage in series four; **£18 for house and garden**, no booking needed. **Castle Howard in Yorkshire** played Clyvedon Castle. **Hampton Court Palace**'s Privy Garden is the exterior of Queen Charlotte's palace, included in the **£30** off-peak ticket. **Lancaster House has no public entry at all.** **Bath's Assembly Rooms are closed until 2027.** **Or book a tour:** a 2½-hour Bridgerton walk around Greenwich costs **£27**, and a 7-hour day trip to Hampton Court and Windsor Castle is **from £113**, which saves the train from Waterloo.
 
 ```book-box
 Title: Which Bridgerton trip to book
 Option: In London | Greenwich walking tour | £27 | 2½ hours round the Greenwich locations, with the Queen's House on the route. 4.9 from 8 reviews. | Check dates | 1219258
-Option: Two palaces | Hampton Court and Windsor Castle day trip | From £112 | 7 hours from London. Hampton Court's Privy Garden plays Queen Charlotte's. | Check dates | 1455301
+Option: Two palaces | Hampton Court and Windsor Castle day trip | From £113 | 7 hours from London. Hampton Court's Privy Garden plays Queen Charlotte's. | Check dates | 1455301
 Option: In Bath | Bridgerton filming locations walk | £20 | 2 hours with photographs of the scenes at each stop. The train is extra. 4.6 from 408 reviews. | Check dates | 561078
 Option: On your own | Ranger's House, Greenwich | £0 outside | The Bridgertons' front door and a free rose garden in Greenwich Park. | See the details | #rangers-house-greenwich
 Note: Prices are for one adult in November 2026. Check whether the day trip option you pick includes entry to both palaces.
@@ -67,7 +67,7 @@ Note: Prices are for one adult in November 2026. Check whether the day trip opti
 | Bridgerton walking tour, Greenwich | £27.00 | GetYourGuide |
 | Hampton Court Palace, off-peak | £30.00 | Historic Royal Palaces |
 | Blenheim Palace, Park and Gardens | £34.00 | Blenheim Palace |
-| Hampton Court and Windsor Castle day trip from London | From £112 | GetYourGuide |
+| Hampton Court and Windsor Castle day trip from London | From £113 | GetYourGuide |
 
 ## Tours
 
@@ -77,7 +77,7 @@ Most Bridgerton locations are stately homes with their own tickets, so a tour bu
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1219258" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
-**<a href="https://www.getyourguide.com/activity/-t1455301?partner_id=WWP7I0R&amp;cmp=bridgerton-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">London: Hampton Court Palace and Windsor Castle Day Trip</a>** is **from £112** for **7 hours**: a day trip from London to Hampton Court Palace, whose Privy Garden plays Queen Charlotte's, and Windsor Castle, with a panoramic bus tour of London on the way. The Hampton Court ticket alone is £30 off-peak.
+**<a href="https://www.getyourguide.com/activity/-t1455301?partner_id=WWP7I0R&amp;cmp=bridgerton-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">London: Hampton Court Palace and Windsor Castle Day Trip</a>** is **from £113** for **7 hours**: a day trip from London to Hampton Court Palace, whose Privy Garden plays Queen Charlotte's, and Windsor Castle, with a panoramic bus tour of London on the way. The Hampton Court ticket alone is £30 off-peak.
 
 **In Bath**, which stands in for Regency London's Grosvenor Square, two Bridgerton walks have far more reviews than anything in London. **<a href="https://www.getyourguide.com/activity/-t561078?partner_id=WWP7I0R&amp;cmp=bridgerton-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath: Guided Tour of Iconic Bridgerton Filming Locations</a>** is **£20** for 2 hours, **4.6 from 408 reviews**, with photographs of the scenes at each stop. **<a href="https://www.getyourguide.com/activity/-t396938?partner_id=WWP7I0R&amp;cmp=bridgerton-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bath: Bridgerton Filming Locations Walking Tour with Music</a>** is **£22** for 1½ hours, **4.7 from 519 reviews**, with the show's music on headphones. Our [Bath day trip guide](/articles/bath-day-trip/) covers the train.
 

@@ -42,7 +42,7 @@ Entry to Windsor Castle is included in the London Pass, which pays off only if y
 ```book-box
 Title: Ways to book Windsor Castle
 Option: Entry and coach | Windsor Castle in an afternoon | £69 | Castle ticket, audio guide and the coach both ways. No live guide. | Check dates | 18994
-Option: Two sights in a day | Windsor Castle and Stonehenge | £81 | 10 hours by coach. Pick the option that names both entry tickets. | Check dates | 1460124
+Option: Two sights in a day | Windsor Castle and Stonehenge | £82 | 10 hours by coach. Pick the option that names both entry tickets. | Check dates | 1460124
 Option: Three stops | Windsor Castle, Bath and Stonehenge | £135 | Castle and Stonehenge entry included, 11 hours. The Roman Baths are extra. | Check dates | 18402
 Option: Cheapest | Train and castle ticket | £48.80 | £33 ticket booked ahead and two £7.90 off-peak fares from Paddington. | See how it works | #if-you-only-want-the-castle-take-the-train
 Note: Prices are for one adult, with the 2027 castle ticket. The Castle is closed on Tuesdays and Wednesdays.
@@ -97,7 +97,7 @@ GetYourGuide sells dozens of day trips from London that stop at Windsor, and the
 | The day | Length | From | What entry is included |
 | --- | --- | --- | --- |
 | **Windsor Castle alone** | 4–6 hours | **£69** | **Castle entry, no conditions** |
-| Windsor + Stonehenge | 9½–11 hours | £69 | Nothing at £69; the £81 tour lists the State Apartments and St George's Chapel |
+| Windsor + Stonehenge | 9½–11 hours | £69 | Nothing at £69; the £82 tour lists the State Apartments and St George's Chapel |
 | Windsor + Stonehenge + Bath | 11–12½ hours | £71 | Nothing at £71; castle and Stonehenge at £135, never the Roman Baths |
 | Windsor + Hampton Court | 7–9 hours | £89 | Neither palace unless you pick the entry option |
 | Windsor + Stonehenge + Oxford | 10–12 hours | £71 | Oxford walking tour always; both entries optional |
@@ -112,9 +112,9 @@ GetYourGuide sells dozens of day trips from London that stop at Windsor, and the
 
 > ⚠️ **Do not book the £39 one.** <a href="https://www.getyourguide.com/activity/-t166535?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle with Transport</a> has 965 reviews and its own page says entry applies "only if selecting the inclusive option". At £39 it is a coach seat, and you will pay £36 at the gate.
 
-### Castle plus Stonehenge: £81, and check the option
+### Castle plus Stonehenge: £82, and check the option
 
-This is where a coach earns its fare — Stonehenge has no useful train. <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> is **£81** for 10 hours, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House at Windsor. Pick the option that names both entry tickets. The <a href="https://www.getyourguide.com/activity/-t565163?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£69 Stonehenge and Windsor Tour</a> and the <a href="https://www.getyourguide.com/activity/-t1247476?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£87 Premium Tours version</a> include neither entry at the headline price, and the cheaper one treats Windsor as a photo stop.
+This is where a coach earns its fare — Stonehenge has no useful train. <a href="https://www.getyourguide.com/activity/-t1460124?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle and Stonehenge Day Trip</a> is **£82** for 10 hours, listing the State Apartments, St George's Chapel and Queen Mary's Dolls' House at Windsor. Pick the option that names both entry tickets. The <a href="https://www.getyourguide.com/activity/-t565163?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£69 Stonehenge and Windsor Tour</a> and the <a href="https://www.getyourguide.com/activity/-t1247476?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£87 Premium Tours version</a> include neither entry at the headline price, and the cheaper one treats Windsor as a photo stop.
 
 ### A three-stop day: one product includes the admissions
 

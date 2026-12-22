@@ -122,7 +122,7 @@ These listings give the bus type, the route highlights and the price. They do no
 
 *£47 · 90 minutes · 4.7 from 1,141 reviews · <a href="https://www.getyourguide.com/activity/-t860156?partner_id=WWP7I0R&amp;cmp=afternoon-tea-bus-tours-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
-A specially converted **1960s Routemaster** on a round-London sightseeing route that takes in Tower Bridge and Big Ben, with a choice of tea, coffee or hot chocolate. It has the highest rating of the two buses with more than a thousand reviews, 4.7 against 4.4, and costs £10 more than the Prosecco bus. Free cancellation, and you must book 10 hours ahead.
+A specially converted **1960s Routemaster** on a round-London sightseeing route that takes in Tower Bridge and Big Ben, with a choice of tea, coffee or hot chocolate. It has the highest rating of the two buses with more than a thousand reviews, 4.7 against 4.4, and at £47 costs £2 less than the Prosecco bus. Free cancellation, and you must book 10 hours ahead.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="860156" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

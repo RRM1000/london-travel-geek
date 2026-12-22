@@ -34,7 +34,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 > 💡 **The Short Version.**
 > - **Last night: 30 December 2026** on the Routemaster, Big Bus and the open-top tours. **No tours on Christmas Day**; the Routemaster also skips Christmas Eve.
 > - **Book a tour:** the bus does the [lights walk](/articles/christmas-lights-walk-london/) in 75 to 90 minutes with a guide, no blisters and a seat on the top deck. It cannot go down Carnaby Street, Covent Garden or Seven Dials.
-> - **The vintage Routemaster** from Trafalgar Square, 75 minutes, **£25** an adult on its own site, from £22 on GetYourGuide. Pushchairs fold downstairs; no wheelchairs.
+> - **The vintage Routemaster** from Trafalgar Square, 75 minutes, **£25** an adult on its own site, from £22.40 on GetYourGuide. Pushchairs fold downstairs; no wheelchairs.
 > - **Open-top with a live guide:** from Green Park, Waterloo or the London Eye, **£24 to £34**, some wheelchair accessible.
 > - **With afternoon tea:** Brigit's Routemaster from Victoria Coach Station, **£59** on GetYourGuide, running to **5 January 2027**.
 > - **Private:** a black cab for up to six, **about £300 to £330**, picking you up at your hotel.

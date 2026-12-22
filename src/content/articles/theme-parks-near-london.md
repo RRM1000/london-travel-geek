@@ -79,7 +79,7 @@ Note: Prices are per person and do not include the train. The three Merlin parks
 
 GetYourGuide sells the parks' own tickets, so the price matches the from-price direct. What changes is the small print. The <a href="https://www.getyourguide.com/activity/-t111550?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thorpe Park</a>, <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Chessington</a> and <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND</a> day tickets can be **cancelled free up to 24 hours before**; booked direct, they are non-refundable. For a date chosen weeks ahead, that is worth having.
 
-The only package with transport is the <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND Windsor ticket with a return coach from Victoria Coach Station</a>, £85, which saves the change at Slough and the bus from Windsor. Against a £32 ticket and the train, that is a premium of roughly £47 a seat; our [LEGOLAND guide](/articles/legoland-windsor-day-trip/) compares the two.
+The only package with transport is the <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND Windsor ticket with a return coach from Victoria Coach Station</a>, £85, which saves the change at Slough and the bus from Windsor. A £32 ticket, two £7.90 off-peak trains from Paddington and two £3 buses come to £53.80, so the coach costs about £31 more a seat; our [LEGOLAND guide](/articles/legoland-windsor-day-trip/) compares the two.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="645578" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -116,7 +116,7 @@ A theme park, a zoo and a SEA LIFE aquarium on one ticket, for children of about
 
 ## LEGOLAND Windsor
 
-*Windsor, Berkshire · Paddington via Slough or Waterloo direct to Windsor, then the 702 or 703 bus · from £32 online, under-90cm free · Christmas dates to 2 January 2027*
+*Windsor, Berkshire · Paddington via Slough or Waterloo direct to Windsor, then the 702 or 703 bus · from £32 online, under-90cm free · Christmas dates to 3 January 2027*
 
 Built for children of about 2 to 12. Trains from Paddington take 28 to 38 minutes with a change at Slough, or 53 minutes direct from Waterloo, then the 702 or 703 bus from Windsor Parish Church takes about 15 minutes for £3; the 702 also runs from Victoria to the gate in about two hours. **The park opens on selected dates in November and for Christmas**, and is **closed from 4 January to 11 February 2027**. Tickets bought on the day cost £68.
 

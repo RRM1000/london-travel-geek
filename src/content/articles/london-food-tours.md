@@ -12,7 +12,7 @@ tags: [food tours, tours, food and drink, gin, afternoon tea, things to do]
 draft: false
 faq:
   - q: "What is the best food tour in London for a first visit?"
-    a: "The Secret Food Tours walk round Borough Market and London Bridge. It is the most reviewed food tour on this page, 4.8 from 625 reviews on GetYourGuide, and covers six or more British dishes, a drink, a dessert and a secret dish for £92 over three hours."
+    a: "The Secret Food Tours walk round Borough Market and London Bridge. It is the most reviewed food walk on this page, 4.8 from 625 reviews on GetYourGuide, and covers six or more British dishes, a drink, a dessert and a secret dish for £92 over three hours."
   - q: "How much does a food tour in London cost?"
     a: "Food tours that replace a meal cost £58 to £92 a person. The cheapest is No Diet Club's East London tour at £58. Tastings of one thing cost less: a cheese walk is £39, a distillery tour with four gins £30, and a scone workshop with tea £23."
   - q: "How long do food and drink tours last?"
@@ -39,7 +39,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **Another market:** **Camden Market**, with seven street-food tastings for £92.
 > - **A rainy day:** the **Sipsmith distillery tour** (£30) and the **scone workshop** (£29) are both indoors.
 > - **A gift:** **make your own gin** and take the bottle home, £68.
-> - **Tea with a view:** the **Great British Afternoon Tea Bus Tour**, £59, runs a vintage Routemaster.
+> - **Tea with a view:** the **Great British Afternoon Tea Bus Tour**, £47, runs a vintage Routemaster.
 
 ```book-box
 Title: Which food tour to book
@@ -69,7 +69,7 @@ Note: Prices are the lowest adult price for the standard option.
 
 *£92 · 3 hours · 4.8 from 625 reviews · <a href="https://www.getyourguide.com/activity/-t67794?partner_id=WWP7I0R&amp;cmp=london-food-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
 
-Six or more British classics in and around **Borough Market** and London Bridge, with a drink, a dessert and a "secret" dish the guide doesn't name in advance. It is the most reviewed food tour on this page. To eat round the market on your own, our [Bankside and Borough walk](/articles/bankside-borough-walk/) has the route, and [Borough Market food tours compared](/articles/borough-market-tours/) sets this one against the other operators.
+Six or more British classics in and around **Borough Market** and London Bridge, with a drink, a dessert and a "secret" dish the guide doesn't name in advance. It is the most reviewed food walk on this page. To eat round the market on your own, our [Bankside and Borough walk](/articles/bankside-borough-walk/) has the route, and [Borough Market food tours compared](/articles/borough-market-tours/) sets this one against the other operators.
 
 ![Large pans of hot food on a stall at Borough Market, with a stallholder serving and shoppers queuing behind](../../assets/articles/london-food-tours/borough-market-stall.jpg)
 *Hot food stall at Borough Market. Photo: [Mike Pennington](https://commons.wikimedia.org/wiki/File:Stall_in_Borough_Market,_Southwark_-_geograph.org.uk_-_4414179.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*

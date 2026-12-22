@@ -63,7 +63,7 @@ The main car park opens at 9:45. The Castle View restaurant serves from 11:30 to
 |---|---|---|
 | **Adult Explorer** | **£34.50** | £38.50 |
 | Child, 3 to 15 | £24.50 | £28 |
-| Family, 1 adult and up to 3 children | £87 | £97 |
+| Family, 1 adult and up to 3 children | £87 | £97.50 |
 | Family, 2 adults and up to 3 children | £115 | £128.50 |
 | Adult Ultimate Explorer | £45.50 | £49.50 |
 | Under 3 | Free | Free |
@@ -83,7 +83,7 @@ Leeds Castle names Evan Evans, Golden Tours and Premium Tours as coach operators
 |---|---|---|---|---|
 | <a href="https://www.getyourguide.com/activity/-t2257?partner_id=WWP7I0R&amp;cmp=leeds-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury Cathedral & Dover</a> | £105 | 10 hours | 4.4 from 814 | A full day through Kent; notes that Leeds Castle belonged to six different English queens |
 | <a href="https://www.getyourguide.com/activity/-t1309?partner_id=WWP7I0R&amp;cmp=leeds-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury, Dover and Greenwich</a> | £105 | 10 hours | 4.7 from 125 | Fast-track entry, the White Cliffs on a coastal drive, a walk through Greenwich and a Thames cruise |
-| <a href="https://www.getyourguide.com/activity/-t969?partner_id=WWP7I0R&amp;cmp=leeds-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury, Dover and Greenwich Boat Ride</a> | £109 | 10 hours | 4.4 from 342 | Early entry and mead tasting at Leeds Castle, entry to Canterbury Cathedral and a boat ride |
+| <a href="https://www.getyourguide.com/activity/-t969?partner_id=WWP7I0R&amp;cmp=leeds-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury, Dover and Greenwich Boat Ride</a> | £109 | 10 hours | 4.4 from 347 | Early entry and mead tasting at Leeds Castle, entry to Canterbury Cathedral and a boat ride |
 | <a href="https://www.getyourguide.com/activity/-t388695?partner_id=WWP7I0R&amp;cmp=leeds-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds Castle, Canterbury, Dover, Greenwich Day Trip</a> | £124 | 10 hours | 4.1 from 5 | Luxury coach; a photo stop at the White Cliffs |
 | <a href="https://www.getyourguide.com/activity/-t388581?partner_id=WWP7I0R&amp;cmp=leeds-castle-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Leeds, Canterbury Christmas Market and Greenwich</a> | £104 | 10 hours | no reviews yet | Leeds Castle, Canterbury's Christmas markets, a drive through Greenwich and a return to Victoria |
 

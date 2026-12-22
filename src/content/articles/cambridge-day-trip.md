@@ -98,7 +98,7 @@ Cambridge is about 106km by road, off the M11 at Junction 13 for Madingley Road.
 
 **A coach from London earns nothing here.** Cambridge is 49 minutes and £32.40 return, so the useful question is not how to get there — it is what to book for the hours once you arrive. GetYourGuide lists nine day trips from London that stop at Cambridge, against dozens for Windsor, and most of what there is to book is sold in Cambridge itself.
 
-**Every walking tour that puts King's College in its title makes the £16.75 entry an upgrade**, and two of the three punting prices are per boat, not per head. Links below are affiliate links; the price is the same either way.
+**Every walking tour that puts King's College in its title makes the entry an upgrade**, and two of the three punting prices are per boat, not per head. Links below are affiliate links; the price is the same either way.
 
 | The day | Length | From | What entry is included |
 | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ Cambridge is about 106km by road, off the M11 at Junction 13 for Madingley Road.
 
 <a href="https://www.getyourguide.com/activity/-t91614?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cambridge Walking Tour by Alumni</a> is **£23**, 1½ to 2½ hours, 4.7 from 1,427 reviews, and led by a current student or graduate. Its excludes list is explicit: **"Entry to King's College Chapel (unless upgrade selected)"**, along with any indoor access beyond public areas. <a href="https://www.getyourguide.com/activity/-t339406?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The Footprints Tours version</a> is **£40**, two hours, 4.7 from 1,410 reviews, and does the same thing from the other side — "Entrance to King's College (if option selected)" sits in its **includes** list with a tick beside it.
 
-**£23 plus £16.75 at the King's desk is £39.75.** That is the number to beat before you pay £40 for a walk that still does not include the chapel.
+**£23 plus £17 at the King's desk is £40**, or £38.75 with the £15.75 early ticket. That buys the walk and the chapel for what the £40 walk costs without it.
 
 ### Punting: a seat, a row, or the whole boat
 
@@ -144,7 +144,7 @@ Cambridge is about 106km by road, off the M11 at Junction 13 for Madingley Road.
 
 ### What to actually book
 
-- **A guided walk:** the <a href="https://www.getyourguide.com/activity/-t91614?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£23 alumni walking tour</a>, and buy King's separately at the door for £16.75 if the upgrade costs more than that.
+- **A guided walk:** the <a href="https://www.getyourguide.com/activity/-t91614?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£23 alumni walking tour</a>, and buy King's separately, £15.75 early or £17 at the door, if the upgrade costs more than that.
 - **Punting:** <a href="https://www.getyourguide.com/activity/-t472139?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£15 a head shared</a> on your own, <a href="https://www.getyourguide.com/activity/-t281312?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£25 a row</a> for two, and Scudamore's direct at £28.50 if you want to punt yourself.
 - **Both universities:** do them on separate days by train. If you will not, <a href="https://www.getyourguide.com/activity/-t2095?partner_id=WWP7I0R&amp;cmp=cambridge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">the Oxford and Cambridge Universities Tour</a> is the least bad, and at £119 it is £48.90 more than both return fares combined.
 
