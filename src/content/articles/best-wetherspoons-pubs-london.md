@@ -80,6 +80,14 @@ Tea and coffee are **£1.89 each**, with free refills all day, every day; decaff
 
 *9 Gracechurch Street, EC3V 0DR · opens 8am Mon–Fri, 8.30am Sat, 9.30am Sun · closes 11pm (midnight Fri) · under-18s 8am–9pm only*
 
+```venue-card
+What to see: The glass-domed marble banking hall
+Opening times: From 8am Mon–Fri, 8.30am Sat, 9.30am Sun
+Closes: 11pm, midnight on Friday
+Children: Under-18s 8am–9pm only
+Where: 9 Gracechurch Street, EC3V 0DR
+```
+
 The former headquarters of the Hongkong and Shanghai Banking Corporation, opened on 22 October 1913, with marble columns, a glass-domed ceiling and a banking hall running the length of the room. Wetherspoon has traded here since 1999.
 
 ![The banking hall interior of The Crosse Keys, with marble columns, hanging lamps and a stained-glass domed skylight above the bar](../../assets/articles/best-wetherspoons-pubs-london/the-crosse-keys.jpg)
@@ -89,6 +97,14 @@ The former headquarters of the Hongkong and Shanghai Banking Corporation, opened
 ### Hamilton Hall, Liverpool Street
 
 *Street-level concourse, Liverpool Street station, EC2M 7PY · opens 7am Mon–Sat, 9am Sun, closes 11.30pm (10.30pm Sun) · under-18s 8am–6pm only*
+
+```venue-card
+What to see: A former ballroom with chandeliers
+Opening times: From 7am Mon–Sat, 9am Sun
+Closes: 11.30pm, 10.30pm on Sunday
+Children: Under-18s 8am–6pm only
+Where: Street-level concourse, Liverpool Street station, EC2M 7PY
+```
 
 The former ballroom of the Great Eastern Hotel, with gilded plasterwork, chandeliers and cornicing kept intact under a Grade II listing. It opened as a Wetherspoons on 6 December 1991, **the company's first pub in central London and its first inside a train station**. CAMRA records around ten handpumps on the bar.
 
@@ -100,7 +116,13 @@ The former ballroom of the Great Eastern Hotel, with gilded plasterwork, chandel
 
 *15 Trinity Square, EC3N 4AA · opens 8am · closes midnight*
 
-Named for its position just outside the old boundary, or "liberty", of the City of London, close to the Tower Hill scaffold site where prisoners from the Tower were executed. Wetherspoon has run it since 1999. Breakfast runs until noon, with free refills on tea and Lavazza coffee all day.
+```venue-card
+What to order: Breakfast until noon, with free coffee refills
+Opening times: 8am to midnight
+Where: 15 Trinity Square, EC3N 4AA
+```
+
+Named for its position just outside the old boundary, or "liberty", of the City of London, close to the Tower Hill scaffold site where prisoners from the Tower were executed. Wetherspoon has run it since 1999. The free refills cover tea and Lavazza coffee, all day.
 
 ![The self-service coffee station inside The Liberty Bounds near Tower Hill, with a free refills sign above the machines](../../assets/articles/best-wetherspoons-pubs-london/the-liberty-bounds.jpg)
 
@@ -109,6 +131,14 @@ Named for its position just outside the old boundary, or "liberty", of the City 
 ### The Ledger Building, Canary Wharf
 
 *4 Hertsmere Road, West India Quay, E14 4AL · opens 9am · closes midnight (11pm Sun) · under-18s 9am–9pm only*
+
+```venue-card
+What to see: The colonnaded quayside dock building
+Opening times: From 9am
+Closes: Midnight, 11pm on Sunday
+Children: Under-18s 9am–9pm only
+Where: 4 Hertsmere Road, West India Quay, E14 4AL
+```
 
 An early-1800s dock building at the northwest corner of the old Import Dock, named for storing the ledgers of the West India Docks. CAMRA lists the building Grade I, a step above the Grade II of Hamilton Hall. It is a colonnaded quayside room that predates every tower around it by close to two centuries. Wetherspoon has traded here since 2001.
 
@@ -128,7 +158,14 @@ Besides Hamilton Hall, above, four more London termini have a Wetherspoons, and 
 
 *St Pancras International station, N1C 4QP · opened 2018 · opens 6.30am (7.30am Sun) · closes midnight (1am Fri–Sat)*
 
-The pub is inside St Pancras International, on the King's Cross/St Pancras interchange. It is named for the undercroft beneath the train shed, supported by hundreds of cast-iron columns and used historically to store barrels of Burton beer.
+```venue-card
+What to see: The undercroft beneath the train shed
+Opening times: From 6.30am, 7.30am Sunday
+Closes: Midnight, 1am Fri–Sat
+Where: St Pancras International station, N1C 4QP
+```
+
+The pub opened in 2018, on the King's Cross/St Pancras interchange. It is named for the undercroft beneath the train shed, supported by hundreds of cast-iron columns and used historically to store barrels of Burton beer.
 
 ![The entrance to The Barrel Vault inside St Pancras International, with rows of barrel-shaped light fixtures hanging above the bar](../../assets/articles/best-wetherspoons-pubs-london/the-barrel-vault.jpg)
 
@@ -138,7 +175,13 @@ The pub is inside St Pancras International, on the King's Cross/St Pancras inter
 
 *34–38 Eversholt Street, NW1 1DA · opened February 2024 · closes 11.30pm (12.30am Fri–Sat, 10.30pm Sun)*
 
-Named for Captain Matthew Flinders, the Royal Navy explorer who led the first circumnavigation of Australia (1801–03). His remains were discovered by archaeologists during the HS2 dig at Euston, and a statue of Flinders leaning over a map, with his cat Trim, now stands on the station's main concourse.
+```venue-card
+Known for: The explorer whose remains were found at Euston
+Closes: 11.30pm, 12.30am Fri–Sat, 10.30pm Sun
+Where: 34–38 Eversholt Street, NW1 1DA
+```
+
+Opened in February 2024 and named for Captain Matthew Flinders, the Royal Navy explorer who led the first circumnavigation of Australia (1801–03). His remains were discovered by archaeologists during the HS2 dig at Euston, and a statue of Flinders leaning over a map, with his cat Trim, now stands on the station's main concourse.
 
 ![The corner exterior of The Captain Flinders near Euston, with a hanging pub sign portrait of Captain Matthew Flinders in naval dress](../../assets/articles/best-wetherspoons-pubs-london/the-captain-flinders.jpg)
 
@@ -147,6 +190,12 @@ Named for Captain Matthew Flinders, the Royal Navy explorer who led the first ci
 ### The Sir Alexander Fleming, Paddington
 
 *5 Merchant Square, Paddington Basin, W2 1AS · opened October 2025 · closes 11pm (11.30pm Fri–Sat, 10.30pm Sun)*
+
+```venue-card
+Known for: The discoverer of penicillin
+Closes: 11pm, 11.30pm Fri–Sat, 10.30pm Sun
+Where: 5 Merchant Square, Paddington Basin, W2 1AS
+```
 
 Opened in October 2025 in the Merchant Square development by Paddington station. Alexander Fleming discovered penicillin at St Mary's Hospital, Paddington, in 1928.
 
@@ -158,7 +207,14 @@ Opened in October 2025 in the Merchant Square development by Paddington station.
 
 *Upper-Ground Floor, The Sidings (under platforms 20–24), Waterloo station, SE1 7BH · opened September 2024 · opens 7.30am Mon–Fri · closes midnight (1am Fri–Sat)*
 
-Named after the Lion and Unicorn Pavilion, one of the structures built for the 1951 Festival of Britain on the South Bank.
+```venue-card
+Known for: The 1951 Festival of Britain pavilion
+Opening times: From 7.30am Mon–Fri
+Closes: Midnight, 1am Fri–Sat
+Where: The Sidings, under platforms 20–24, Waterloo station, SE1 7BH
+```
+
+Opened in September 2024 on the upper-ground floor of The Sidings, and named after the Lion and Unicorn Pavilion, one of the structures built for the 1951 Festival of Britain on the South Bank.
 
 ![Signage for The Lion, The Unicorn at Waterloo station, seen from the concourse beneath the platforms with exposed ceiling ductwork above](../../assets/articles/best-wetherspoons-pubs-london/the-lion-the-unicorn.jpg)
 
@@ -172,6 +228,12 @@ Victoria has two branches: **Willow Walk** on Wilton Road, and one inside the st
 
 *143–145 Stoke Newington High Street, N16 0NY · closes midnight (1am Fri–Sat)*
 
+```venue-card
+Known for: A pub site since at least 1702
+Closes: Midnight, 1am Fri–Sat
+Where: 143–145 Stoke Newington High Street, N16 0NY
+```
+
 The earliest recorded pub on this site was The Green Dragon, trading by at least 1702. The current building replaced it in 1801 and is named after its builder, Richard Payne, who came from Rochester. Wetherspoon has run it since 5 May 1991.
 
 ![The ornate red-brick and terracotta frontage of The Rochester Castle on Stoke Newington High Street, with its Dutch-style gable and bunting strung across the entrance](../../assets/articles/best-wetherspoons-pubs-london/the-rochester-castle.jpg)
@@ -182,6 +244,12 @@ The earliest recorded pub on this site was The Green Dragon, trading by at least
 
 *258 Muswell Hill Broadway, N10 3SH · closes midnight (1am Fri–Sat)*
 
+```venue-card
+Known for: A former Express Dairy tea room
+Closes: Midnight, 1am Fri–Sat
+Where: 258 Muswell Hill Broadway, N10 3SH
+```
+
 This building was Belle Vue Lodge by the early 1800s, an Express Dairy tea room from 1900, and licensed premises from the early 1980s before Wetherspoon took it over in October 2015. The very first Wetherspoons pub opened less than a mile away, on Colney Hatch Lane, on 9 December 1979, in a former bookmaker's shop.
 
 ![The white gabled frontage of The Mossy Well in Muswell Hill, with the date 1900 set into the tilework above the entrance](../../assets/articles/best-wetherspoons-pubs-london/the-mossy-well.jpg)
@@ -191,6 +259,12 @@ This building was Belle Vue Lodge by the early 1800s, an Express Dairy tea room 
 ### The Montagu Pyke, Soho
 
 *105–107 Charing Cross Road, WC2H 0BP · closes 11pm (11.30pm Fri–Sat, 10.30pm Sun)*
+
+```venue-card
+What to see: A 1911 cinema auditorium
+Closes: 11pm, 11.30pm Fri–Sat, 10.30pm Sun
+Where: 105–107 Charing Cross Road, WC2H 0BP
+```
 
 Built in 1911 as Pyke's Cambridge Circus Cinematograph Theatre, the last of the cinemas opened by the exhibitor Montagu Pyke. It later traded as the Tatler, Filmcenta and a three-screen Cannon, and from 1988 to 1996 was a home of the Marquee Club music venue. Wetherspoon moved in afterwards.
 
