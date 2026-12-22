@@ -62,23 +62,37 @@ Spanish food in London splits into two things: **tapas bars and counters** where
 
 ### Sabor, Mayfair
 
-*££££ · 6 min from Piccadilly Circus · Michelin star* · Cited by 5 sources
+*££££ · 6 min from Piccadilly Circus · Michelin star · Cited by 5 sources*
 
-**Nieves Barragán Mohacho cooks regional Spanish food, from Andalusian tapas to Castilian roasts and Galician seafood, in two rooms on Heddon Street.** It has held a Michelin star since 2018.
+```venue-card
+What to order: Segovian suckling pig, upstairs
+Price: £85 for a quarter pig
+Closed: Sunday, and Monday lunch
+Where: Heddon Street, 6 min from Piccadilly Circus
+Booking: ahead | Up to ten; the Bar is walk-in only
+```
 
-Downstairs is the Counter and a tapas menu. **Upstairs is El Asador**, reached by a spiral staircase, where **Segovian suckling pig** (£85 for a quarter) sits alongside *pulpo a feira*, Galician-style octopus. Climb the stairs for the pig.
+**Nieves Barragán Mohacho cooks regional Spanish food, from Andalusian tapas to Castilian roasts and Galician seafood, in two rooms.** It has held a Michelin star since 2018.
 
-**££££, closed Sunday and Monday lunch, and bookings are for up to ten.** Choose El Asador, the Counter or La Mesa when you book; the Bar is walk-in only.
+Downstairs is the Counter and a tapas menu. **Upstairs is El Asador**, reached by a spiral staircase, where the pig sits alongside *pulpo a feira*, Galician-style octopus.
+
+Choose El Asador, the Counter or La Mesa when you book.
 
 ### Legado, Shoreditch
 
-*££££ · 2 min from Shoreditch High Street · Michelin star* · Cited by 3 sources
+*££££ · 2 min from Shoreditch High Street · Michelin star · Cited by 3 sources*
+
+```venue-card
+What to order: Suckling pig or milk-fed lamb, pre-ordered
+Price: £90 and over a head
+Opening times: Dinner only Monday, lunch only Sunday, 12 to 3pm
+Where: Shoreditch, 2 min from Shoreditch High Street
+Booking: ahead
+```
 
 **Nieves Barragán Mohacho's second restaurant after Sabor**, and it **holds a Michelin star in the 2026 guide**.
 
-The menu sets out to feature the lesser-known regional food of Spain and its islands. Expect **milk-fed lamb and Segovian suckling pig (both pre-order)**, rice dishes, offal and vegetable dishes given the same weight as the meat.
-
-**££££. Monday is dinner only and Sunday is lunch only (12 to 3pm); book ahead.**
+The menu sets out to feature the lesser-known regional food of Spain and its islands. The suckling pig is Segovian. Expect rice dishes, offal and vegetable dishes given the same weight as the meat.
 
 ---
 
@@ -88,23 +102,36 @@ A grill house built around a coal fire and aged beef.
 
 ### Lurra, Marylebone
 
-*££££ · 3 min from Marble Arch* · Cited by 2 sources
+*££££ · 3 min from Marble Arch · Cited by 2 sources*
+
+```venue-card
+What to order: The txuleta, one rib-eye for two
+Price: £90 and over a head
+Opening times: Daily, with Sunday lunch
+Where: Marylebone, 3 min from Marble Arch
+Booking: ahead | Online
+```
 
 **Galician beef and whole wild turbot grilled over charcoal**, from the owners of Donostia, in the Basque **asador** format: the fire does the cooking and the kitchen does little else.
 
-The **txuleta** is the order. Lurra's Galician Blond cattle are kept for twelve to sixteen years, and one rib-eye is enough for two. Whole grilled wild **turbot** is the other signature, with octopus and a burnt Basque cheesecake, both on the menu since it opened in 2015.
-
-**££££, open daily with Sunday lunch, and it takes bookings online.** Order the beef for two.
+Lurra's Galician Blond cattle are kept for twelve to sixteen years. Whole grilled wild **turbot** is the other signature, with octopus and a burnt Basque cheesecake, both on the menu since it opened in 2015.
 
 ### Ibai, Farringdon
 
-*££££ · 4 min from Barbican* · Cited by 3 sources
+*££££ · 4 min from Barbican · Cited by 3 sources*
+
+```venue-card
+What to order: Steak, sold by the kilo
+Price: Black Angus £135 a kilo, Galician Blond £150
+Opening times: Mon–Sat 12 to 10pm
+Closed: Sunday
+Where: Farringdon, 4 min from Barbican
+Booking: ahead | On SevenRooms
+```
 
 **Fire-led Basque cooking** backed by a co-owner of Donostia, with a French lean in dishes such as the Croque Ibai of carabinero prawn and black pudding.
 
-Steak is sold by the kilo: **Black Angus at £135, Galician Blond at £150**, and Yorkshire Wagyu at £160. A turbot chop and slowly grilled Basque chicken sit alongside, and the *From the Embers* section holds the rice and octopus dishes.
-
-**££££, open 12 to 10pm Monday to Saturday, closed Sunday.** Book through SevenRooms.
+Yorkshire Wagyu is £160 a kilo. A turbot chop and slowly grilled Basque chicken sit alongside, and the *From the Embers* section holds the rice and octopus dishes.
 
 ---
 
@@ -112,55 +139,81 @@ Steak is sold by the kilo: **Black Angus at £135, Galician Blond at £150**, an
 
 ### Barrafina
 
-*£££ · counter seating, bookable* · Cited by 5 sources
+*£££ · counter seating, bookable · Cited by 5 sources*
 
-**A marble counter where you eat facing the chefs.** The format comes from Barcelona's Cal Pep. Borough Yards also has high-top tables, and Adelaide Street, Drury Lane and Coal Drops Yard have a main dining room as well as the counter.
+```venue-card
+What to order: Prawns, razor clams and tortilla
+Price: £40 to £70 a head
+Good for: Watching the chefs from a marble counter
+Where: Dean Street, Adelaide Street, Drury Lane, Coal Drops Yard and Borough Yards
+Booking: ahead | Dean Street is walk-in only
+```
 
-Order from the specials board rather than the printed menu: **prawns, razor clams, tortilla**, and whatever came in that morning, cooked a foot in front of you. The **jamón** is carved to order.
+**The counter format comes from Barcelona's Cal Pep.** Borough Yards also has high-top tables, and Adelaide Street, Drury Lane and Coal Drops Yard have a main dining room as well as the counter.
 
-**You can book** through its own site at every branch except **Dean Street, which is walk-in only**, and walk-ins are taken if there is space. Five London sites: Dean Street, Adelaide Street, Drury Lane, Coal Drops Yard and Borough Yards.
+Order from the specials board rather than the printed menu, for whatever came in that morning, cooked a foot in front of you. The **jamón** is carved to order.
+
+Bookings are through its own site, and the branches that take them also take walk-ins if there is space.
 
 ### José, Bermondsey
 
-*£££ · no bookings · Michelin Selected 2026* · Cited by 4 sources
+*£££ · no bookings · Michelin Selected 2026 · Cited by 4 sources*
 
-**José Pizarro's tapas bar on Bermondsey Street, open since 2011 and run without bookings.** It is modelled on the bars around La Boquería market in Barcelona and on Andalusian tapas bars, and it is made for squeezing in.
+```venue-card
+What to order: Two plates at a time, off the blackboard
+Price: £40 to £70 a head
+Opening times: Mon–Sat 12pm to 10.15pm, Sun 12pm to 9pm
+Time limit: 1 hour 30
+Where: Bermondsey Street
+Booking: nobookings | If there is a wait, the team says how long
+```
 
-The menu is written on blackboards, changes daily with what looks best at the market, and comes with **50 Spanish wines and sherries by the glass**. Order a couple of plates at a time as you drink.
+**José Pizarro's tapas bar has been open since 2011.** It is modelled on the bars around La Boquería market in Barcelona and on Andalusian tapas bars, and it is made for squeezing in.
 
-**£££, walk-in only, with a seating time of 1 hour 30.** Open 12pm to 10.15pm Monday to Saturday and 12pm to 9pm Sunday. If there is a wait the team will tell you how long.
+The menu is written on blackboards, changes daily with what looks best at the market, and comes with **50 Spanish wines and sherries by the glass**.
 
 ![Croquetas on a white plate](../../assets/articles/best-spanish-restaurants-london/jose.jpg)
 *José, Bermondsey. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/8722630539), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-
 ### Pizarro, Bermondsey
 
-*£££ · a few doors up* · Cited by 3 sources
+*£££ · a few doors up · Cited by 3 sources*
 
-**The sit-down sibling to José a few doors along** — same chef, an open kitchen, and **you can book**.
+```venue-card
+What to order: Roast milk-fed lamb leg, or hake
+Price: £40 to £70 a head
+Outside: A terrace
+Where: Bermondsey Street, a few doors from José
+Booking: ahead | 1 to 24 guests, up to three months ahead
+```
 
-The menu runs from tapas to larger dishes: **roast milk-fed lamb leg, hake in a sweet pepper and garlic sauce, seared tuna**, plus jamón and croquetas. There is a terrace.
+**The sit-down sibling to José**, with the same chef and an open kitchen.
 
-**£££, bookable online for 1 to 24 guests up to three months ahead.** Choose this one if you want a table you can reserve, José if you want the bar.
+The menu runs from tapas to larger dishes: the lamb, **hake in a sweet pepper and garlic sauce, seared tuna**, plus jamón and croquetas.
+
+Choose this one if you want a table you can reserve, José if you want the bar.
 
 ![Crab with olives and herbs on a white plate](../../assets/articles/best-spanish-restaurants-london/pizarro.jpg)
 *Pizarro, Bermondsey. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/53936325626), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-
 ### Salt Yard, Fitzrovia
 
-*£££ · Spanish-Italian · open since 2005* · Cited by 2 sources
+*£££ · Spanish-Italian · open since 2005 · Cited by 2 sources*
 
-**A charcuterie bar and restaurant on Goodge Street that has fused Spanish and Italian small plates since 2005.**
+```venue-card
+What to order: Ibérico slider with chilli jam and Manchego
+Price: Hand-carved jamón ibérico from £14
+Opening times: Daily, from lunchtime
+Where: Goodge Street, Fitzrovia
+Booking: ahead | Online
+```
 
-The signature snack is an **ibérico slider with chilli jam, aged Manchego and alioli**, and **jamón ibérico is hand-carved** from £14. The current menu also has croquetas, gambas pil pil, chargrilled octopus and a goat's cheese and orange blossom honey courgette terrine.
+**A charcuterie bar and restaurant that has fused Spanish and Italian small plates since 2005.**
 
-**£££, open daily from lunchtime.** Book online.
+The **slider** is the signature snack, with alioli and aged Manchego. The current menu also has croquetas, gambas pil pil, chargrilled octopus and a goat's cheese and orange blossom honey courgette terrine.
 
 ![Croquetas topped with sauce on a white plate](../../assets/articles/best-spanish-restaurants-london/salt-yard.jpg)
 *Salt Yard, Fitzrovia. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/4094273174), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
-
 
 ---
 
@@ -170,91 +223,144 @@ The signature snack is an **ibérico slider with chilli jam, aged Manchego and a
 
 ### ALTA, Soho
 
-*£££ · Kingly Court* · Cited by 3 sources
+*£££ · Kingly Court · Cited by 3 sources*
+
+```venue-card
+What to order: 35-day aged Gaelic Gold rib-eye
+Price: £42 for 350g of rib-eye
+Opening times: Daily; Monday from 5pm, Sunday to 8pm
+Where: Kingly Court, Soho
+Booking: ahead | Up to ten, two months ahead; terrace and counter are walk-in
+```
 
 **Live-fire cooking inspired by Navarra in northern Spain, centred on an open kitchen and grill.** Plates are meant for sharing and use seasonal British produce.
 
-Expect **35-day aged Gaelic Gold rib-eye (£42 for 350g), Dorset lamb cutlets, coal-roasted halibut** and grilled squid. Bar ALTA sits below the restaurant.
-
-**£££, open daily; Sunday closes at 8pm and Monday opens at 5pm.** Tables can be booked for up to ten, two months ahead. The terrace and counter seats are walk-in only.
+Besides the rib-eye, expect **Dorset lamb cutlets, coal-roasted halibut** and grilled squid. Bar ALTA sits below the restaurant.
 
 ### Bar Kroketa, Soho
 
-*££ · Beak Street · croquetas* · Cited by 3 sources
+*££ · Beak Street · croquetas · Cited by 3 sources*
+
+```venue-card
+What to order: Croquetas
+Price: £7.50 for two
+Opening times: Sun–Wed noon to 11pm, Fri–Sat to midnight
+Where: Beak Street; also St Christopher's Place and Broadgate Circle
+Booking: ahead | Up to eight at Beak Street
+```
 
 **A tapas and drinks bar with the croqueta at its core.**
 
-**Croquetas** at £7.50 for two, on a list that includes jamón, king prawn, salt cod, lamb and grey oyster mushroom, alongside tortilla, anchovy and larger plates, with vermút and sidra. The Beak Street bar has a counter for a quick drink.
-
-**££, bookable on its site for up to eight at Beak Street.** Open noon to 11pm Sunday to Wednesday, until midnight Friday and Saturday. Further sites are at St Christopher's Place and Broadgate Circle.
+The **croquetas** include jamón, king prawn, salt cod, lamb and grey oyster mushroom, alongside tortilla, anchovy and larger plates, with vermút and sidra. The Beak Street bar has a counter for a quick drink.
 
 ### Morito, Exmouth Market
 
-*££ · Moorish tapas and mezze* · Cited by 4 sources
+*££ · Moorish tapas and mezze · Cited by 4 sources*
 
-**The little sister of Moro next door** — Spanish and North African tapas and mezze behind an orange counter.
+```venue-card
+What to order: Crispy aubergine with whipped feta
+Price: Most plates £8 to £18
+Opening times: Tue–Sat 12pm to 10.30pm, Sun 12pm to 9.30pm, Mon shut 3pm to 5pm
+Where: Exmouth Market, next door to Moro
+Booking: ahead | On OpenTable
+```
 
-The menu on 30 November included **crispy aubergine with whipped feta and date molasses, beetroot borani, salt cod croquetas and gambas ajillo**, with two lamb chops for £18. Most plates cost between £8 and £18.
+**The little sister of Moro** — Spanish and North African tapas and mezze behind an orange counter.
 
-**££, bookable through OpenTable.** Open 12pm to 10.30pm Tuesday to Saturday, Monday lunch and dinner with a gap from 3pm to 5pm, and 12pm to 9.30pm Sunday.
+The menu on 30 November included the aubergine, which comes with date molasses, **beetroot borani, salt cod croquetas and gambas ajillo**, with two lamb chops for £18.
 
 ### Copita, Soho
 
-*££ · d'Arblay Street* · Cited by 3 sources
+*££ · d'Arblay Street · Cited by 3 sources*
+
+```venue-card
+What to order: The day's specials, with sherry by the glass
+Price: £15 to £35 a head
+Opening times: Mon from 4pm, Tue–Sat from 12pm; kitchen to 10.30pm
+Closed: Sunday
+Where: d'Arblay Street, Soho
+Booking: ahead
+```
 
 **A Soho tapas bar open since 2011**, with an all-Spanish wine list and a wide range of sherry by the glass. Its name is the small tulip glass sherry is served in.
 
 The menu is seasonal, with specials that change weekly or daily. The bar also makes Spanish-style gin and tonics. Soho is bar-level only, with wheelchair access.
 
-**££, takes reservations, closed Sunday.** Open from 4pm Monday and 12pm Tuesday to Saturday, with the kitchen closing at 10.30pm.
-
 ![The dark frontage and pavement tables of Copita on d'Arblay Street](../../assets/articles/best-spanish-restaurants-london/copita.jpg)
 *Copita, Soho. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/6435938511), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-
 ### Dehesa, Soho
 
-*££ · Ganton Street* · Cited by 3 sources
+*££ · Ganton Street · Cited by 3 sources*
 
-**A tapas bar on Ganton Street, off Carnaby Street, running Spanish and Italian small plates side by side.**
+```venue-card
+What to order: Grilled ibérico secreto
+Price: £15 to £35 a head
+Opening times: Daily, from noon
+Outside: A heated corner terrace
+Where: Ganton Street, off Carnaby Street
+Booking: ahead | Online
+```
 
-From the Salt Yard group, so the **ibérico slider** and jamón croquetas are here too, alongside patatas bravas, crispy cod cheeks and Italian dishes such as mushroom and truffle ravioli. **Grilled ibérico secreto** is the cut the name points at — a dehesa is the oak pasture the pigs forage in.
+**A tapas bar running Spanish and Italian small plates side by side.**
 
-**Book online; open daily from noon.** The restaurant calls its heated corner terrace the largest in Soho.
+From the Salt Yard group, so the **ibérico slider** and jamón croquetas are here too, alongside patatas bravas, crispy cod cheeks and Italian dishes such as mushroom and truffle ravioli. The **secreto** is the cut the name points at — a dehesa is the oak pasture the pigs forage in.
+
+The restaurant calls its terrace the largest in Soho.
 
 ![The awnings and pavement seating of Dehesa on Ganton Street](../../assets/articles/best-spanish-restaurants-london/dehesa.jpg)
 *Dehesa, Soho. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2512459014), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-
 ### Parrillan, King's Cross
 
-*£££ · Coal Drops Yard · grill at the table · closed for the winter, reopens March 2027* · Cited by 2 sources
+*£££ · Coal Drops Yard · grill at the table · closed for the winter, reopens March 2027 · Cited by 2 sources*
+
+```venue-card
+What to order: Meat or seafood to grill yourself
+Price: £40 to £70 a head
+Opening times: Closed until March 2027
+Where: Unit 27, Coal Drops Yard
+```
 
 **You cook your own meat, seafood and vegetables on a mini grill on the terrace.**
 
 Parrillan serves Spanish para picar (snacks) and arroces (rice dishes), and the choice of raw ingredients is grilled by guests themselves, to their own timing. A sister restaurant to Barrafina.
 
-**£££.** Unit 27, Coal Drops Yard. It closed for the winter and reopens in March 2027; Barrafina next door is open as usual. Its Borough Yards branch has closed for good.
+While it is shut for the winter, Barrafina next door is open as usual. Parrillan's Borough Yards branch has closed for good.
 
 ### Lobos, Soho and Borough
 
-*££ · Frith Street and Borough High Street* · Cited by 3 sources
+*££ · Frith Street and Borough High Street · Cited by 3 sources*
 
-**A tapas bar built around meat**, on Frith Street in Soho and under a railway arch beside Borough Market. The name means wolves.
+```venue-card
+What to order: Roast ibérico pork, or the ribeye to share
+Price: £15 to £35 a head
+Opening times: Mon–Sat 12pm to 11pm, Sun to 10pm
+Where: Frith Street, Soho; Borough High Street
+Booking: ahead | Online
+```
 
-The orders are **roast ibérico pork, lamb shoulder and the bone-in ribeye built for sharing**, with jamón, croquetas and prawns in garlic. The menu is short and changes with the seasons.
+**A tapas bar built around meat.** The Borough one is under a railway arch beside Borough Market. The name means wolves.
 
-**Open 12pm to 11pm Monday to Saturday and to 10pm Sunday; book online.** Soho has pavement tables.
+The ribeye is on the bone, and there is **lamb shoulder**, with jamón, croquetas and prawns in garlic. The menu is short and changes with the seasons.
+
+Soho has pavement tables.
 
 ### Escocesa, Stoke Newington
 
-*££ · seafood tapas* · Cited by 2 sources
+*££ · seafood tapas · Cited by 2 sources*
+
+```venue-card
+What to order: Oysters
+Price: £15 to £35 a head
+Half-price oysters: Mon–Fri before 7pm, all day Sunday
+Opening times: Kitchen Mon–Thu from 6pm, Fri from 5pm, weekends from noon
+Where: 67 Stoke Newington Church Street
+```
 
 **Scottish seafood served with Spanish produce, wine and sherry in Stoke Newington.**
 
 The owner started it after reading that the best Scottish seafood is shipped to Spain, and set out to keep some of it in London alongside Spanish produce, wines and sherries.
-
-**Half-price oysters before 7pm Monday to Friday and all day Sunday.** Kitchen from 6pm Monday to Thursday, 5pm Friday, and from noon at weekends. It is at 67 Stoke Newington Church Street.
 
 ---
 
