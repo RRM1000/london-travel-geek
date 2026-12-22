@@ -65,9 +65,16 @@ The restaurant's own statement that the whole kitchen is halal is the evidence h
 
 *££ · Covent Garden · WC2H 9NJ*
 
+```venue-card
+What to order: Tagines, couscous and charcoal grills
+Halal: Fully, on its own word
+Good for: Large, loud groups, with a set menu
+Where: Covent Garden, WC2H 9NJ
+```
+
 Asked "Is your food Halal?" in its own FAQ, Souk answers: **"Yes it's 100% Halal HMC certified."** If an independently audited kitchen is what you need, ask when you book.
 
-It has cooked in central London **since 1998**: **tagines, couscous and charcoal grills**, in a low-lit basement fitted out with lanterns, rugs and cushioned banquettes.
+It has cooked North African food in central London **since 1998**, in a low-lit basement fitted out with lanterns, rugs and cushioned banquettes.
 
 There is a **set group menu** alongside the à la carte, and the room is built for long tables and noise rather than a quiet dinner.
 
@@ -75,39 +82,72 @@ There is a **set group menu** alongside the à la carte, and the room is built f
 
 *£££ · Islington Square · N1 1WL*
 
+```venue-card
+What to order: Binchotan-grilled steak, or Beef Wellington
+Halal: Fully, on its own word
+Alcohol: None; an alcohol-free bar
+Opening times: Tue 5.30pm to 9pm, Wed–Fri to 10pm, Sat noon to 10pm, Sun noon to 9pm
+Closed: Mondays
+Where: Islington Square, N1 1WL
+Booking: ahead | Needed for the Sunday roast; tables up to six
+```
+
 Its page title reads **halal fine dining and an alcohol-free bar**, its sourcing statement reads **"High-welfare, and fully Halal,"** and the site has a page called *Why Halal?*
 
-**Binchotan-grilled steak, dry-aged beef, Beef Wellington, and a Sunday roast** with a lamb roast alongside the beef. The bar runs on **rare teas and botanical dry cocktails**.
+There is also **dry-aged beef, and a Sunday roast** with a lamb roast alongside the beef. The bar runs on **rare teas and botanical dry cocktails**.
 
-**Closed Mondays.** Tuesday 5.30pm to 9pm, Wednesday to Friday 5.30pm to 10pm, Saturday noon to 10pm, Sunday noon to 9pm (roasts only). The Sunday roast needs booking, and the largest table seats six.
+On Sundays it serves roasts only.
 
 ### HS&Co — a British steakhouse where the beef is halal
 
 *££ · Stratford · E15 4QZ*
 
-**"Proudly fully Halal"**, on its own homepage, from a restaurant that has been running since **2016** and calls itself Stratford's original British steakhouse. It describes its kitchen as **hand-cut, dry-aged halal prime steaks**, with British classics on the menu alongside.
+```venue-card
+What to order: Hand-cut, dry-aged steak
+Halal: Fully, on its own word
+Also: British classics
+Where: Stratford, E15 4QZ, a few minutes from the Elizabeth line
+```
 
-It is a few minutes from the Elizabeth line.
+**"Proudly fully Halal"**, on its own homepage, from a restaurant that has been running since **2016** and calls itself Stratford's original British steakhouse. It describes its kitchen as **hand-cut, dry-aged halal prime steaks**.
 
 ### Cue Point — Afghan-led barbecue
 
 *££ · Notting Hill · The Garden Bar, Grill & Smokehouse, 41 Bramley Road, W10 6SZ*
 
-Its site says all its food is halal, and that alcohol is served. Director **Mursal Saiq's Afghan heritage runs through the branding, the ethos and the recipes**, and head chef **Joshua Moroney** brings smoked barbecue technique drawn from Argentinian, Texan, Afghan, Guyanese and Brazilian traditions. In practice that means **brisket burnt ends and hot link sausages served alongside torshi**, the Afghan pickles. Time Out opens its halal guide with it.
+```venue-card
+What to order: Brisket burnt ends with torshi
+Halal: All the food, on its own word
+Alcohol: Served
+Opening times: Tue–Sat noon to 10pm, Sun noon to 8pm
+Closed: Mondays
+Where: 41 Bramley Road, Notting Hill, W10 6SZ
+Booking: ahead
+```
+
+The restaurant is The Garden Bar, Grill & Smokehouse. Director **Mursal Saiq's Afghan heritage runs through the branding, the ethos and the recipes**, and head chef **Joshua Moroney** brings smoked barbecue technique drawn from Argentinian, Texan, Afghan, Guyanese and Brazilian traditions. In practice that means **brisket burnt ends and hot link sausages served alongside torshi**, the Afghan pickles. Time Out opens its halal guide with it.
 
 Saiq and Moroney also run the business as a **training route for refugees**, with professional catering qualifications alongside language teaching.
 
-After years of moving between residencies it has a permanent site in Notting Hill. **Open Tuesday to Saturday noon to 10pm and Sunday noon to 8pm; closed Monday.** Book.
+After years of moving between residencies, this is its permanent site.
 
 ### Berenjak — Persian kababs, halal at every London site
 
 *££ · Soho and Borough*
 
+```venue-card
+What to order: Kababs over charcoal
+Halal: The meat, at every London restaurant
+Alcohol: Licensed
+Good for: Watching the grill, at the Soho counter
+Where: Soho and Borough
+```
+
 Asked in its FAQ whether it serves halal meat, Berenjak answers: **"We do serve halal meat at all our London restaurants."** That confirms the meat, and confirms it **across every branch**.
 
-The cooking is Tehran hole-in-the-wall food: **kababs over charcoal, mahi and jujeh, flatbread baked in the room, and the salads and torshi that go with them.** The Soho original is a narrow counter-led space where you watch the grill work; Borough is the larger room. It is a JKS restaurant.
+The cooking is Tehran hole-in-the-wall food: **kababs over charcoal, mahi and jujeh, flatbread baked in the room, and the salads and torshi that go with them.** The Soho original is a narrow counter-led space; Borough is the larger room. It is a JKS restaurant.
 
-This is a statement about the meat rather than the whole operation: the restaurants are licensed.
+This is a statement about the meat rather than the whole operation.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-halal-restaurants-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -119,39 +159,67 @@ These are restaurants with a halal component, not halal restaurants.
 
 *£ · Branches across London*
 
+```venue-card
+What to order: A fried halal chicken burger
+Halal: All the chicken, but not the beef
+Alcohol: Beer from local breweries
+Proof: Ask a server for the certificate
+Where: Branches across London
+```
+
 Honest Burgers publishes its full policy:
 
-**All chicken in its restaurants is halal.** The supplier's halal certificate **can be requested from a server** on arrival. Halal products are **stored separately**, with processes intended to stop cross-contamination. Halal chicken is **handled with separate utensils and gloves**. Fried halal chicken burgers and wings **do not share fryers** with non-halal items.
+The supplier's halal certificate **can be requested** on arrival. Halal products are **stored separately**, with processes intended to stop cross-contamination. Halal chicken is **handled with separate utensils and gloves**. Fried halal chicken burgers and wings **do not share fryers** with non-halal items.
 
-**The beef is not halal**, and the restaurants serve beer from local breweries: a halal chicken burger in a licensed restaurant that is not halal throughout.
+**The beef is not halal**, so this is a halal chicken burger in a licensed restaurant that is not halal throughout.
 
 ### Dishoom — halal-certified suppliers, and a bacon naan on the same menu
 
 *££ · Branches across London*
 
+```venue-card
+Halal: Lamb, chicken and turkey only
+Also on the menu: Pork, including the bacon naan
+Alcohol: Licensed
+Where: Branches across London
+```
+
 Halal round-ups often describe Dishoom as verified or fully halal. It is not.
 
 Dishoom states that **its lamb, chicken and turkey are sourced from halal-certified suppliers**, and that it **holds copies of the certificates**.
 
-It also serves **pork**, including the bacon naan, and it is licensed. The certification covers the supply of certain meats rather than the kitchen. Whether that is acceptable is your call.
+The kitchen also cooks **pork**. The certification covers the supply of certain meats rather than the kitchen. Whether that is acceptable is your call.
 
 ### Pizza Pilgrims — halal pepperoni, and a per-branch answer
 
 *£ · Branches across London and beyond*
 
+```venue-card
+What to order: Pizza with halal pepperoni, at no extra cost
+Halal: Turkey pepperoni and all the cheese
+Before you go: Check your branch on its locations list
+Where: Branches across London and beyond
+```
+
 Named by four of the eight lists in this pass.
 
-The company says **halal pepperoni is available at no extra cost**, describes the spicy turkey pepperoni it sources as its halal solution, and says **all its cheese is halal**, which rules out animal rennet. **"Halal Options Available" is flagged branch by branch** on its locations list rather than applied to the company as a whole, so check the branch you are going to. The pizza is Neapolitan.
+The company describes the spicy turkey pepperoni it sources as its halal solution, and says its cheese is halal, which rules out animal rennet. **"Halal Options Available" is flagged branch by branch** on its locations list rather than applied to the company as a whole. The pizza is Neapolitan.
 
 ### Rasa Sayang — Malaysian and Singaporean hawker food in Chinatown
 
 *£ · Chinatown · W1D 6AY*
 
+```venue-card
+What to order: Malaysian and Singaporean hawker staples
+Halal: Part of the menu, on its own word
+Good for: A quick, cheap meal
+Opening times: Mon–Fri noon to 10pm, Sat 11.30am to 10pm, Sun 11.30am to 9pm
+Where: Chinatown, W1D 6AY
+```
+
 Rasa Sayang describes itself as born out of the hawker scene of Malaysia and Singapore, and its site refers to **its halal offerings**, which points to part of the menu rather than the whole kitchen.
 
-**Hawker staples, quick and cheap**, in a loud room.
-
-**Monday to Friday noon to 10pm, Saturday 11.30am to 10pm, Sunday 11.30am to 9pm.**
+It is a loud room.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-halal-restaurants-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
