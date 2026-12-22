@@ -149,7 +149,7 @@ What it is: Cabaret and variety theatre, 192 seats
 Price: From £16; Christmas show £35 to £50
 Ages: Vary by show; 16 and over at Christmas
 Step-free: Yes, throughout
-Where: 6 Walker's Court, W1F 0BT · Leicester Square
+Where: 6 Walker's Court, W1F 0BT · Tottenham Court Road or Leicester Square
 Booking: ticket
 Button: Book the Christmas show | https://underbellyboulevard.com/tickets/sophies-surprise-christmas-party/
 ```
@@ -294,10 +294,10 @@ It is a restored Edwardian variety house from 1900 on several levels, and it run
 ### Wilton's Music Hall
 
 ```venue-card
-What it is: The oldest surviving grand music hall
+What it is: Victorian music hall
 What's on: Mostly theatre and opera, some cabaret
 Seats: Seated
-Where: Graces Alley, E1 8JB · Tower Hill or Shadwell
+Where: Graces Alley, E1 8JB · Tower Hill, Shadwell or Aldgate East
 Booking: ahead | Its shows sell out
 ```
 
@@ -307,7 +307,7 @@ Booking: ahead | Its shows sell out
 
 *Graces Alley, E1 8JB · Tower Hill, Shadwell, Aldgate East · seated*
 
-**No older grand music hall survives anywhere in the world.** Aldgate East is a third station within reach.
+**The oldest surviving grand music hall in the world.**
 
 The important distinction, and the one that catches people out: **Wilton's programmes cabaret rather than being a cabaret room.** Its own categories include Cabaret, Music Hall, Musical Theatre and Comedy, but the programme is mostly theatre and opera. Turn up expecting a variety bill on a random Tuesday and you may get a play.
 
@@ -395,7 +395,7 @@ Access is good: **step-free, wheelchair accessible, and a complimentary ticket f
 ```venue-card
 What it is: A pub with a downstairs cabaret room
 Live acts: Cabaret or karaoke seven nights a week
-Opening times: 12:00 to 23:00 daily, later at weekends
+Best for a long show: Saturday, from 4.30pm to 12.30am
 Seats: Standing
 Where: 7 Duncannon Street, WC2N 4JF · Charing Cross
 Booking: nobookings | Nothing is sold in advance
@@ -407,7 +407,7 @@ Booking: nobookings | Nothing is sold in advance
 
 *7 Duncannon Street, WC2N 4JF · Charing Cross · standing*
 
-The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tuesdays** 8.30–10.30pm; **Miss Penny's Cash, Cards and Cabaret on Wednesdays** 8–10.30pm; alternating **Wheel of Wonder Karaoke with Miss Moppe and Martha D'Arthur Spills The Tea on Thursdays** 8.30–10.30pm; **Friday Follies** 8pm to midnight; **all-day cabaret on Saturdays** from 4.30pm to 12.30am; and **The Sunday Sips** 5–8pm. It has traded under this name since 1991.
+The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tuesdays** 8.30–10.30pm; **Miss Penny's Cash, Cards and Cabaret on Wednesdays** 8–10.30pm; alternating **Wheel of Wonder Karaoke with Miss Moppe and Martha D'Arthur Spills The Tea on Thursdays** 8.30–10.30pm; **Friday Follies** 8pm to midnight; **all-day cabaret on Saturdays** from 4.30pm to 12.30am; and **The Sunday Sips** 5–8pm. It has traded under this name since 1991 and opens 12:00 to 23:00 daily.
 
 ### Freedom Bar Soho
 
@@ -417,7 +417,7 @@ Best night: Monday, for Kinky Kabaret
 Opening times: 4pm to 3am, from 2pm on Saturday
 Ages: Over-21s
 Seats: Standing
-Where: 66 Wardour Street · Piccadilly Circus
+Where: 66 Wardour Street · Piccadilly Circus or Leicester Square
 ```
 
 ![Freedom Bar in London](../../assets/articles/best-cabaret-london/freedom-bar-soho.jpg)
@@ -426,7 +426,7 @@ Where: 66 Wardour Street · Piccadilly Circus
 
 *66 Wardour Street, Soho · Piccadilly Circus, Leicester Square · standing · 21+*
 
-**Kinky Kabaret** is a hosted show rather than a DJ set. The rest of the week is themed DJ nights: Anthems, High on Heels, Pop, House Party, Fabulous and Soho Sundays, with occasional Live Jam nights featuring live vocals. Leicester Square station is as handy as Piccadilly Circus.
+**Kinky Kabaret** is a hosted show rather than a DJ set. The rest of the week is themed DJ nights: Anthems, High on Heels, Pop, House Party, Fabulous and Soho Sundays, with occasional Live Jam nights featuring live vocals.
 
 **The age limit is higher than most of this list** and catches people out.
 
@@ -621,7 +621,7 @@ Price: £18 Sunday to Thursday, £23 Friday and Saturday
 Sunday lunch: £16, doors 12.30pm
 Doors: 6.30pm, or 7pm Friday and Saturday
 Ages: No limit; under-18s supervised
-Where: 90 Lots Road, SW10 0QD · Imperial Wharf
+Where: 90 Lots Road, SW10 0QD · Imperial Wharf or Fulham Broadway
 Booking: ahead | Recommended; non-members welcome
 ```
 
@@ -633,7 +633,7 @@ Booking: ahead | Recommended; non-members welcome
 
 **The music runs from 8pm to 10.30pm** Sunday to Thursday, 9pm to 11.45pm on Friday and Saturday, and 1.30pm to 3.30pm at Sunday lunch. Prices vary occasionally, so check the monthly gig guide.
 
-It is a seated basement room with à la carte and fixed-price menus. Fulham Broadway is the other nearby station. The programme changes nightly across jazz, Latin, soul and groove, with UK-based artists.
+It is a seated basement room with à la carte and fixed-price menus. The programme changes nightly across jazz, Latin, soul and groove, with UK-based artists.
 
 ---
 
@@ -672,7 +672,7 @@ What it is: A nightclub with circus performers
 Opening times: Mon, Wed, Fri and Sat, 11pm to 3.30am
 Ages: 19+ Mon and Wed, 20+ Fri and Sat
 Seats: Standing and table space; no dining
-Where: 15–21 Ganton Street, W1F 9BN · Oxford Circus
+Where: 15–21 Ganton Street, W1F 9BN · Oxford Circus or Piccadilly Circus
 Booking: ahead | Tables by phone or WhatsApp only
 ```
 
@@ -684,9 +684,9 @@ Booking: ahead | Tables by phone or WhatsApp only
 
 **A circus-themed nightclub, not a dinner show or a seated performance.**
 
-It runs on bottle service and champagne shows, with the performers appearing between DJ sets. Piccadilly Circus is the other nearby station.
+It runs on bottle service and champagne shows, with the performers appearing between DJ sets.
 
-**Bring valid photo ID**, because the age limit is enforced by the night. **The door policy is also explicit — "groups must be mixed; all-male groups may be turned away"** — and the dress code is "dress up, show out, get involved."
+**Valid photo ID is required.** **The door policy is also explicit — "groups must be mixed; all-male groups may be turned away"** — and the dress code is "dress up, show out, get involved."
 
 ---
 
@@ -730,7 +730,7 @@ Button: See dates and tickets | https://www.southbankcentre.co.uk/whats-on/cirqu
 ### The Vaults
 
 ```venue-card
-What it is: Immersive shows in railway tunnels
+What it is: Immersive shows in graffiti tunnels
 What's on: Club NVRLND, to 31 January 2027
 Seats: Seated and standing
 Where: Leake Street · 5 min from Waterloo
