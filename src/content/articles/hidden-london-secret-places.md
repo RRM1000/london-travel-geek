@@ -48,7 +48,15 @@ This guide splits London's hidden places in two: those most Londoners have not b
 
 ### Postman's Park, the City
 
-A small churchyard garden behind St Botolph Aldersgate, and along one side a wooden loggia holding the Watts Memorial to Heroic Self-Sacrifice: **54 hand-painted ceramic tablets naming 62 ordinary people who died saving somebody else.** Alice Ayres, a builder's daughter, who saved three children from a burning house and died of her injuries. Leigh Pitt, a print technician who drowned pulling a nine-year-old out of a canal in Thamesmead in 2007 — his tablet went up in 2009, the first added in 78 years. Reading the wall takes ten minutes. Free, nothing to book, and open in daylight. St Paul's, exit 1.
+```venue-card
+Don't miss: The Watts Memorial tablets
+Price: Free
+Opening times: Daylight
+Takes: Ten minutes to read the wall
+Where: Behind St Botolph Aldersgate · St Paul's, exit 1
+```
+
+A small churchyard garden behind St Botolph Aldersgate, and along one side a wooden loggia holding the Watts Memorial to Heroic Self-Sacrifice: **54 hand-painted ceramic tablets naming 62 ordinary people who died saving somebody else.** Alice Ayres, a builder's daughter, who saved three children from a burning house and died of her injuries. Leigh Pitt, a print technician who drowned pulling a nine-year-old out of a canal in Thamesmead in 2007 — his tablet went up in 2009, the first added in 78 years.
 
 ![Two rows of hand-painted ceramic tablets set in amber glazed tiles, each recording a person who died saving someone else](../../assets/articles/hidden-london-secret-places/postmans-park-watts-memorial.jpg)
 
@@ -56,7 +64,15 @@ A small churchyard garden behind St Botolph Aldersgate, and along one side a woo
 
 ### London's Roman Amphitheatre, Guildhall
 
-The eastern entrance, drain and wall stubs of Londinium's amphitheatre, found in 1988 while the Guildhall Art Gallery was being built above them and opened to the public in 2002. What survives is a few metres of dark stone and timber; the missing bowl is drawn around it in green light on a black floor, with the silhouettes of a crowd projected on the walls. It held six to seven thousand people, roughly a quarter of Roman London. It sits twenty feet below the pavement. **Free, open daily 10am to 5pm with last admission at 4.45pm.** You can book a general admission slot or simply walk in. Free introductory tours run Tuesday to Sunday at 12.15pm and 1.15pm, no booking.
+```venue-card
+Price: Free
+Opening times: Daily 10am to 5pm, last admission 4.45pm
+Good for: Free tours, Tue–Sun 12.15pm and 1.15pm
+Where: Under the Guildhall Art Gallery
+Booking: walk-in | Or book a general admission slot
+```
+
+The eastern entrance, drain and wall stubs of Londinium's amphitheatre, found in 1988 while the Guildhall Art Gallery was being built above them and opened to the public in 2002. What survives is a few metres of dark stone and timber; the missing bowl is drawn around it in green light on a black floor, with the silhouettes of a crowd projected on the walls. It held six to seven thousand people, roughly a quarter of Roman London. It sits twenty feet below the pavement. The free introductory tours need no booking.
 
 ![A dark basement gallery at the Guildhall Art Gallery, with a low stretch of Roman stone wall lit from above and green outlines of spectators on the far wall](../../assets/articles/hidden-london-secret-places/roman-amphitheatre.jpg)
 
@@ -64,7 +80,15 @@ The eastern entrance, drain and wall stubs of Londinium's amphitheatre, found in
 
 ### The London Silver Vaults, Holborn
 
-Two floors below Chancery Lane, behind a steel vault door three feet thick, a corridor of **30 independent dealers** selling antique and modern silver — cutlery, candelabra, christening mugs, vintage jewellery and watches. It opened in 1882 as the Chancery Lane Safe Deposit Company, and dealers moved into the rooms in the 1930s. A bomb destroyed the building above in the Blitz; the vaults underneath survived. **Free, no appointment: Monday to Friday 9am to 5.20pm, Saturday 9am to 12.50pm, closed Sunday and bank holidays.** The entrance is on Southampton Buildings, not Chancery Lane.
+```venue-card
+Price: Free
+Opening times: Mon–Fri 9am to 5.20pm, Sat 9am to 12.50pm
+Closed: Sunday and bank holidays
+Where: Entrance on Southampton Buildings, Holborn
+Booking: walk-in | No appointment
+```
+
+Two floors below Chancery Lane, behind a steel vault door three feet thick, a corridor of **30 independent dealers** selling antique and modern silver — cutlery, candelabra, christening mugs, vintage jewellery and watches. It opened in 1882 as the Chancery Lane Safe Deposit Company, and dealers moved into the rooms in the 1930s. A bomb destroyed the building above in the Blitz; the vaults underneath survived. The entrance is not on Chancery Lane.
 
 ![A dealer's shop in the London Silver Vaults, with glass cabinets and the tops of the walls packed with silver teapots, trophies and candelabra above a green carpet](../../assets/articles/hidden-london-secret-places/london-silver-vaults.jpg)
 
@@ -72,7 +96,14 @@ Two floors below Chancery Lane, behind a steel vault door three feet thick, a co
 
 ### The Fitzrovia Chapel
 
-The last surviving fragment of the Middlesex Hospital, which was demolished around it — the chapel now stands alone in Pearson Square inside the Fitzroy Place development. John Loughborough Pearson began it in 1891, his son Frank finished it, and between them it took over forty years and more than forty kinds of marble. The first service was held on Christmas Day 1891. From outside it is plain red brick; inside is a gold mosaic ceiling. **Free and no booking, but it only opens most Mondays, Tuesdays and Wednesdays 11am to 5pm, plus at least one Sunday a month from noon.** During exhibitions it usually opens daily; the What's On page lists the dates.
+```venue-card
+Price: Free, no booking
+Opening times: Most Mondays to Wednesdays, 11am to 5pm
+Don't miss: The gold mosaic ceiling
+Where: Pearson Square, Fitzroy Place
+```
+
+The last surviving fragment of the Middlesex Hospital, which was demolished around it — the chapel now stands alone in Pearson Square inside the Fitzroy Place development. John Loughborough Pearson began it in 1891, his son Frank finished it, and between them it took over forty years and more than forty kinds of marble. The first service was held on Christmas Day 1891. From outside it is plain red brick; inside is a gold mosaic ceiling. **It also opens on at least one Sunday a month from noon.** During exhibitions it usually opens daily; the What's On page lists the dates.
 
 ![The gold mosaic vaulting of the Fitzrovia Chapel, with stars on the ceiling, pink marble walls, stained glass and a Latin inscription above the organ](../../assets/articles/hidden-london-secret-places/fitzrovia-chapel.jpg)
 
@@ -80,7 +111,14 @@ The last surviving fragment of the Middlesex Hospital, which was demolished arou
 
 ### All Saints, Margaret Street
 
-Butterfield's 1859 High Victorian Gothic church, one street back from Oxford Circus and invisible from it. The pattern is structural, not painted: every surface is banded brick, inlaid tile or coloured marble. **Open every day from 11am to 7pm for visiting and private prayer, free.** Mass is said at noon and 6.30pm Monday to Saturday and 11am on Sundays. Arriving during a service is fine, but you will be joining it, not wandering. The entrance is through a small brick courtyard off Margaret Street.
+```venue-card
+Price: Free
+Opening times: Daily, 11am to 7pm
+Good to know: Mass noon and 6.30pm Mon–Sat, 11am Sunday
+Where: Off Margaret Street, behind Oxford Circus
+```
+
+Butterfield's 1859 High Victorian Gothic church, one street back from Oxford Circus and invisible from it. The pattern is structural, not painted: every surface is banded brick, inlaid tile or coloured marble. Arriving during a service is fine, but you will be joining it, not wandering. The entrance is through a small brick courtyard off Margaret Street.
 
 ![The nave of All Saints, Margaret Street, with patterned tile and brickwork on the walls and arches and a gilded reredos behind the altar](../../assets/articles/hidden-london-secret-places/all-saints-margaret-street.jpg)
 
@@ -88,7 +126,14 @@ Butterfield's 1859 High Victorian Gothic church, one street back from Oxford Cir
 
 ### Colville Place, Fitzrovia
 
-A pedestrian lane about a hundred metres long running between Charlotte Street and Whitfield Street, built from 1766 by John Colvill. Air raids took the eastern end of both terraces, and the gap is now Crabtree Fields, a small public garden. What is left is a double row of narrow three-storey brick houses, painted doors, pot plants on every step, and old lamp standards down the centre line where the two sloping pavements meet. There are no cars because there is no way in for one. **It is free, always open and a public right of way.** These are people's homes, so keep the noise down. Two minutes from Goodge Street.
+```venue-card
+Price: Free
+Opening times: Always open
+Good to know: People live here, so keep the noise down
+Where: Off Charlotte Street · 2 min from Goodge Street
+```
+
+A pedestrian lane about a hundred metres long running between Charlotte Street and Whitfield Street, built from 1766 by John Colvill. Air raids took the eastern end of both terraces, and the gap is now Crabtree Fields, a small public garden. What is left is a double row of narrow three-storey brick houses, painted doors, pot plants on every step, and old lamp standards down the centre line where the two sloping pavements meet. There are no cars because there is no way in for one. It is a public right of way.
 
 ![Colville Place, a narrow flagstone lane between brick terraces, with potted plants along both sides and a single lamp standard down the middle](../../assets/articles/hidden-london-secret-places/colville-place.jpg)
 
@@ -98,7 +143,14 @@ A pedestrian lane about a hundred metres long running between Charlotte Street a
 
 ### Camley Street Natural Park, King's Cross
 
-Two acres of woodland, marsh and pond wedged between the Regent's Canal and the railway lines into St Pancras. It was a coal drop for King's Cross, and London Wildlife Trust opened it as a nature reserve in 1985. There are boardwalks over the water, a visitor centre and the Kingfisher Café, and kingfishers, reed warblers, Cetti's warbler, common toads and emperor dragonflies have all been recorded. Entry is free and it opens daily, but on much shorter hours than a park: **10am to 5pm April to September, and only 10am to 4pm October to March.** Assistance dogs only.
+```venue-card
+Price: Free
+Opening times: Daily 10am to 5pm, or 4pm October to March
+Good to know: Assistance dogs only
+Where: King's Cross, by the Regent's Canal
+```
+
+Two acres of woodland, marsh and pond wedged between the Regent's Canal and the railway lines into St Pancras. It was a coal drop for King's Cross, and London Wildlife Trust opened it as a nature reserve in 1985. There are boardwalks over the water, a visitor centre and the Kingfisher Café, and kingfishers, reed warblers, Cetti's warbler, common toads and emperor dragonflies have all been recorded. It keeps much shorter hours than a park; the 5pm close runs from April to September.
 
 ![A pond fringed with reeds and overhanging trees inside Camley Street Natural Park](../../assets/articles/hidden-london-secret-places/camley-street-natural-park-pond.jpg)
 
@@ -106,11 +158,19 @@ Two acres of woodland, marsh and pond wedged between the Regent's Canal and the 
 
 ### The Ornamental Canal, Wapping
 
+```venue-card
+Price: Free
+Opening times: Always open
+Takes: About fifteen minutes end to end
+Best time: October, when the trees turn
+Where: Wapping · Wapping or Shadwell
+```
+
 A **narrow channel of water running through Wapping between Tobacco Dock and Shadwell Basin**, with brick warehouse-style housing on both banks, a towpath the whole way, and almost nobody on it. It is not a working canal: it was laid out in the 1980s along the line of the filled-in London Docks, and stops at each end.
 
-**Wapping Wood** runs alongside it, planted on the filled dock itself, and the tower on the skyline as you look north-west is **Hawksmoor's St George in the East**. The whole stretch takes about fifteen minutes end to end.
+**Wapping Wood** runs alongside it, planted on the filled dock itself, and the tower on the skyline as you look north-west is **Hawksmoor's St George in the East**.
 
-**Free and open at all times.** It is a residential backwater, so there is nothing to buy or book. Wapping station is at the southern end and Shadwell at the northern. The trees along the water turn in October. It is stop five on our [riverside pub walk from Wapping to Canary Wharf](/articles/wapping-canary-wharf-walk/), between the Captain Kidd and the Prospect of Whitby.
+It is a residential backwater, so there is nothing to buy or book. Wapping station is at the southern end and Shadwell at the northern. It is stop five on our [riverside pub walk from Wapping to Canary Wharf](/articles/wapping-canary-wharf-walk/), between the Captain Kidd and the Prospect of Whitby.
 
 ![The Ornamental Canal in Wapping, with still water reflecting autumn leaves, brick warehouse-style housing on both banks and a church tower in the distance](../../assets/articles/hidden-london-secret-places/wapping-ornamental-canal.jpg)
 
@@ -118,13 +178,27 @@ A **narrow channel of water running through Wapping between Tobacco Dock and Sha
 
 ### The Rolling Bridge and Fan Bridge, Paddington
 
-Two kinetic bridges over Paddington Basin. Thomas Heatherwick's Rolling Bridge, installed in 2004, is twelve metres of eight hinged triangular segments that curl up into an octagon on the towpath. The Fan Bridge, by Knight Architects and finished in 2014, is twenty metres long and lifts in five separate fins like a hand fan. **Both are out of action.** The basin walkways are free and open at all hours, and there is nothing to book. Come for the water, the floating pocket park and the food.
+```venue-card
+Price: Free
+Opening times: Basin walkways open at all hours
+Good to know: Neither bridge is moving
+Where: Paddington Basin
+```
+
+Two kinetic bridges over Paddington Basin. Thomas Heatherwick's Rolling Bridge, installed in 2004, is twelve metres of eight hinged triangular segments that curl up into an octagon on the towpath. The Fan Bridge, by Knight Architects and finished in 2014, is twenty metres long and lifts in five separate fins like a hand fan. **Both are out of action.** Come for the water, the floating pocket park and the food.
 
 ![The Fan Bridge at Paddington Basin raised into its fan shape, steel fins angled up against a grey sky beside a red-brick apartment block](../../assets/articles/hidden-london-secret-places/fan-bridge-paddington.jpg)
 
 *The Fan Bridge, Paddington Basin. Photo: [-JvL-](https://commons.wikimedia.org/wiki/File:The_Fan_Bridge_in_London.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
 ### Alexandra Road Estate, South Hampstead
+
+```venue-card
+Price: Free
+Opening times: Always open
+Good to know: Tripods and crews need a licence
+Where: Rowley Way, South Hampstead
+```
 
 ![The stepped concrete terraces of the Alexandra Road Estate, planted with shrubs along a pedestrian street](../../assets/articles/hidden-london-secret-places/alexandra-road-terraces.jpg)
 
@@ -134,7 +208,7 @@ Officially the Alexandra and Ainsworth Estate, and known to almost everyone as R
 
 Eggsy lives here in *Kingsman: The Secret Service*, and the terraces turn up repeatedly on television as shorthand for London brutalism. The residents run their own Film Group, and the estate publishes filming guidelines that describe it as a popular filming location.
 
-The walkway is a public right of way, but this is housing, not an attraction: organised filming and photography need a licence through Camden&rsquo;s FilmFixer unit, with the estate&rsquo;s Film Group signing it off. The rules are aimed at tripods and crews, not a phone snapshot. Free, open at all hours, nothing to book.
+The walkway is a public right of way, but this is housing, not an attraction: organised filming and photography need a licence through Camden&rsquo;s FilmFixer unit, with the estate&rsquo;s Film Group signing it off. The rules are aimed at tripods and crews, not a phone snapshot.
 
 ---
 
@@ -146,7 +220,15 @@ Both are run by the London Transport Museum, release tickets in batches and sell
 
 ### Kingsway Tram Tunnel, Holborn
 
-Opened in 1906 by the London County Council, this ran trams under Kingsway from Holborn down to the Embankment, linking the north and south London tram networks, and closed in 1952. More than half of it survives, along with the remains of a subterranean tram station. The tour takes you down through the gate on the street into a wet, uneven, sixty-minute walk under the road. **Tickets are £49 adult and £45 concession plus a £1.50 booking fee.** Dates are released in batches rather than to a timetable, and the museum runs a notification list for each release. **Age 14 and over, photo ID required at the gate, and flat sturdy shoes** — sandals and heels are refused. No toilets, no cloakroom. Meet at Theobalds Road and Southampton Row, WC1B 4AP.
+```venue-card
+Price: £49, concessions £45
+Takes: Sixty minutes
+Good to know: Age 14 and over, with photo ID
+Where: Theobalds Road and Southampton Row, WC1B 4AP
+Booking: ticket | Dates are released in batches
+```
+
+Opened in 1906 by the London County Council, this ran trams under Kingsway from Holborn down to the Embankment, linking the north and south London tram networks, and closed in 1952. More than half of it survives, along with the remains of a subterranean tram station. The tour takes you down through the gate on the street into a wet, uneven, sixty-minute walk under the road. There is a £1.50 booking fee on top. The museum runs a notification list for each release. **Bring the ID to the gate and wear flat sturdy shoes**: sandals and heels are refused. There are no toilets and no cloakroom.
 
 ![A cobbled ramp with tram rails running down between white-tiled walls topped with iron railings, towards a dark tunnel mouth](../../assets/articles/hidden-london-secret-places/kingsway-tram-subway.jpg)
 
@@ -154,7 +236,15 @@ Opened in 1906 by the London County Council, this ran trams under Kingsway from 
 
 ### Clapham South Deep Shelter
 
-One of eight deep-level shelters dug beneath Underground stations during the Second World War, opened in 1944 with bunks for 8,000 people, complete with canteen, medical posts and a warden's cabin. After the war it housed Caribbean arrivals off the *Empire Windrush* in 1948 and visitors to the Festival of Britain in 1951, and their graffiti is still on the walls. You descend eleven storeys and walk over a mile of tunnel with Northern line trains audible overhead; the canteen and cabin have been restored to their 1940s state. **£39 adult, £36 concessions and children, 75 minutes, age 10 and over with 10 to 16s accompanied.** Tours run at 11am, 1pm and 3pm on selected dates. **Meet at the Marks & Spencer Food Hall on Balham Hill, SW12 9EA**, not at the station.
+```venue-card
+Price: £39, concessions and children £36
+Takes: 75 minutes
+Good to know: Age 10 and over, 10 to 16s accompanied
+Where: Meet at M&S Food Hall, Balham Hill, SW12 9EA
+Booking: ticket | 11am, 1pm and 3pm on selected dates
+```
+
+One of eight deep-level shelters dug beneath Underground stations during the Second World War, opened in 1944 with bunks for 8,000 people, complete with canteen, medical posts and a warden's cabin. After the war it housed Caribbean arrivals off the *Empire Windrush* in 1948 and visitors to the Festival of Britain in 1951, and their graffiti is still on the walls. You descend eleven storeys and walk over a mile of tunnel with Northern line trains audible overhead; the canteen and cabin have been restored to their 1940s state. **The meeting point is the Marks & Spencer Food Hall**, not the station.
 
 ![A long arched tunnel in black and white, its walls ribbed with bolted segments and a pale strip down the middle of the floor](../../assets/articles/hidden-london-secret-places/clapham-south-deep-shelter.jpg)
 
@@ -168,13 +258,27 @@ All of these are worth an hour, and none is a secret. The issue is timing.
 
 ### St Dunstan in the East
 
-A church stood here from about 1100. Wren rebuilt it after the Great Fire, the Blitz gutted it in 1941, and the shell became a garden in 1970. The tower and steeple still stand. Inside the roofless nave there are climbing plants through the window tracery, a small fountain, benches and a canopy of trees where the ceiling was. It is free and needs no ticket. The City of London Corporation runs the garden, and the gates are open in daylight. **Come before 9am, or on a Sunday.**
+```venue-card
+Price: Free, no ticket
+Opening times: Daylight
+Best time: Before 9am, or on a Sunday
+Where: The City
+```
+
+A church stood here from about 1100. Wren rebuilt it after the Great Fire, the Blitz gutted it in 1941, and the shell became a garden in 1970. The tower and steeple still stand. Inside the roofless nave there are climbing plants through the window tracery, a small fountain, benches and a canopy of trees where the ceiling was. The City of London Corporation runs the garden.
 
 ![The empty gothic window arches of St Dunstan in the East, overgrown with ivy and open to the sky](../../assets/articles/hidden-london-secret-places/st-dunstan-in-the-east.jpg)
 
 ### Leadenhall Market
 
-A covered market in cream, maroon and green wrought iron, built by Horace Jones in 1881 and Grade II listed, standing directly on the site of the Roman forum and basilica. There has been a market here since 1321. Today it holds boutiques, wine bars, restaurants and a pub, and it was filmed as the street leading to the Leaky Cauldron in the first Harry Potter film. **The arcade itself is a public thoroughfare and never closes; the shops and bars inside keep City hours.** On a Sunday you get the ironwork, the cobbles and nobody at all, but nothing open; on a weekday lunchtime you get the market working and no room to photograph it. Free either way.
+```venue-card
+Price: Free
+Opening times: Arcade always open, shops on City hours
+Best time: Sunday for photos, weekday lunch for shops
+Where: The City
+```
+
+A covered market in cream, maroon and green wrought iron, built by Horace Jones in 1881 and Grade II listed, standing directly on the site of the Roman forum and basilica. There has been a market here since 1321. Today it holds boutiques, wine bars, restaurants and a pub, and it was filmed as the street leading to the Leaky Cauldron in the first Harry Potter film. **The arcade itself is a public thoroughfare and never closes; the shops and bars inside keep City hours.** On a Sunday you get the ironwork, the cobbles and nobody at all, but nothing open; on a weekday lunchtime you get the market working and no room to photograph it.
 
 ![The painted iron and glass roof of Leadenhall Market in cream, maroon and green, with the Lamb Tavern sign, City of London dragon shields and people at barrel tables below](../../assets/articles/hidden-london-secret-places/leadenhall-market.jpg)
 
@@ -182,7 +286,16 @@ A covered market in cream, maroon and green wrought iron, built by Horace Jones 
 
 ### Sir John Soane's Museum, Holborn
 
-The architect's own house at 13 Lincoln's Inn Fields, preserved by an Act of Parliament of 1833 exactly as he left it at his death in 1837 — the sarcophagus of Seti I in the basement crypt, casts stacked to the ceiling, mirrors angled to steal daylight, and rooms so tightly packed you move through them sideways. **Entry is free and there is no need to book: walk in.** It opens **Wednesday to Sunday, 10am to 5pm, with last admission usually 4.30pm, and is closed Monday and Tuesday** though it opens on bank holidays. Capacity is small, so expect to queue. **Time your visit for the Picture Room panels, which are swung open at set hours — 2pm for the Rake's Progress on the north wall, and 11am, 3pm and 4pm for the south recess.** No café, no seating, no air conditioning.
+```venue-card
+Price: Free
+Opening times: Wed–Sun 10am to 5pm, last admission 4.30pm
+Closed: Monday and Tuesday, except bank holidays
+Best time: 2pm, for the Rake's Progress panels
+Where: 13 Lincoln's Inn Fields, Holborn
+Booking: walk-in | Expect to queue
+```
+
+The architect's own house , preserved by an Act of Parliament of 1833 exactly as he left it at his death in 1837 — the sarcophagus of Seti I in the basement crypt, casts stacked to the ceiling, mirrors angled to steal daylight, and rooms so tightly packed you move through them sideways. Capacity is small. **Time your visit for the Picture Room panels, which are swung open at set hours — 2pm for the Rake's Progress on the north wall, and 11am, 3pm and 4pm for the south recess.** No café, no seating, no air conditioning.
 
 ![The Picture Room at Sir John Soane's Museum, with gilt-framed paintings hung from floor to ceiling on dark walls below a skylight](../../assets/articles/hidden-london-secret-places/soane-museum-picture-room.jpg)
 
@@ -190,7 +303,14 @@ The architect's own house at 13 Lincoln's Inn Fields, preserved by an Act of Par
 
 ### Cecil Court, Covent Garden
 
-A short Victorian shopping street between Charing Cross Road and St Martin's Lane, with bow windows, lamp standards and around two dozen shops, all independent and most of them dealers: Goldsboro Books for signed first editions, Marchpane for children's books, Watkins for the occult, Travis & Emery for sheet music, plus coin, medal, map, print and antiques specialists. It is free to walk down at any hour, **but the shops set their own hours — most keep roughly 10.30am to 5.30pm, Monday to Saturday, and a good many are closed on Sunday**, so a Sunday visit gets you an empty alley and locked doors.
+```venue-card
+Price: Free
+Opening times: Most shops 10.30am to 5.30pm, Mon–Sat
+Good for: Signed first editions, maps and prints
+Where: Charing Cross Road to St Martin's Lane
+```
+
+A short Victorian shopping street between Charing Cross Road and St Martin's Lane, with bow windows, lamp standards and around two dozen shops, all independent and most of them dealers: Goldsboro Books for signed first editions, Marchpane for children's books, Watkins for the occult, Travis & Emery for sheet music, plus coin, medal, map, print and antiques specialists. You can walk down it at any hour, **but the shops set their own hours and a good many are closed on Sunday**, so a Sunday visit gets you an empty alley and locked doors.
 
 ![Cecil Court, a narrow pedestrian street of antiquarian shops, with hanging signs for Mark Sullivan Antiques and Darnley Fine Art](../../assets/articles/hidden-london-secret-places/cecil-court.jpg)
 
@@ -198,7 +318,14 @@ A short Victorian shopping street between Charing Cross Road and St Martin's Lan
 
 ### Neal's Yard, Covent Garden
 
-A courtyard about twenty metres across, reached through narrow alleys off Monmouth Street and Short's Gardens. Nicholas Saunders filled the former warehouse yard with wholefood and natural-remedy businesses from 1976, and Neal's Yard Dairy arrived in 1979. Every wall is a different colour, plants hang off every ledge, and there are cafés, wine bars and restaurants around the edges. **It is free and always open; a dozen people with cameras fill it, so come before 10am.**
+```venue-card
+Price: Free
+Opening times: Always open
+Best time: Before 10am
+Where: Off Monmouth Street, Covent Garden
+```
+
+A courtyard about twenty metres across, reached through narrow alleys off Monmouth Street and Short's Gardens. Nicholas Saunders filled the former warehouse yard with wholefood and natural-remedy businesses from 1976, and Neal's Yard Dairy arrived in 1979. Every wall is a different colour, plants hang off every ledge, and there are cafés, wine bars and restaurants around the edges. A dozen people with cameras fill it.
 
 ![Neal's Yard with a yellow-painted building, flower boxes, strings of lights and crowded outdoor tables](../../assets/articles/hidden-london-secret-places/neals-yard.jpg)
 
@@ -208,7 +335,14 @@ A courtyard about twenty metres across, reached through narrow alleys off Monmou
 
 ### Greenwich Foot Tunnel
 
-A white-tiled pedestrian tunnel under the Thames, opened in 1902 so that workers living in Greenwich could reach the docks and shipyards on the Isle of Dogs. You enter through a glazed brick rotunda by the *Cutty Sark*, go down a spiral staircase or a lift, and come up at Island Gardens with the whole Greenwich waterfront laid out behind you across the river. It is entirely free and **open 24 hours, and since the refurbishment the lifts run around the clock too**. **You must not cycle through — dismount and walk, and e-bikes are barred altogether.** It is free; most visitors pay for the DLR instead.
+```venue-card
+Price: Free
+Opening times: 24 hours, lifts included
+Good to know: No cycling, and no e-bikes at all
+Where: By the Cutty Sark · Island Gardens at the far end
+```
+
+A white-tiled pedestrian tunnel under the Thames, opened in 1902 so that workers living in Greenwich could reach the docks and shipyards on the Isle of Dogs. You enter through a glazed brick rotunda by the *Cutty Sark*, go down a spiral staircase or a lift, and come up at Island Gardens with the whole Greenwich waterfront laid out behind you across the river. The lifts have run around the clock since the refurbishment. Cyclists must dismount and walk. Most visitors pay for the DLR instead.
 
 ![The white-tiled Greenwich Foot Tunnel stretching ahead, with walkers and a yellow line down the floor](../../assets/articles/hidden-london-secret-places/greenwich-foot-tunnel.jpg)
 
@@ -216,7 +350,14 @@ A white-tiled pedestrian tunnel under the Thames, opened in 1902 so that workers
 
 ### Word on the Water, King's Cross
 
-A 1920s Dutch barge, the *Dianti*, moored on the Regent's Canal towpath between Granary Square and the York Way bridge, trading as a bookshop. There is a wood-burning stove in the cabin, secondhand and new stock crammed floor to ceiling, and a roof deck that hosts jazz and poetry on summer weekends. The cabin holds about six people comfortably. **It is free to browse and opens midday to 7pm every day except Christmas Day**, so it is shut all morning.
+```venue-card
+Price: Free to browse
+Opening times: Midday to 7pm, every day but Christmas Day
+Good for: Jazz and poetry on summer weekends
+Where: Regent's Canal towpath, by Granary Square
+```
+
+A 1920s Dutch barge, the *Dianti*, moored on the Regent's Canal towpath between Granary Square and the York Way bridge, trading as a bookshop. There is a wood-burning stove in the cabin, secondhand and new stock crammed floor to ceiling, and a roof deck that hosts jazz and poetry on summer weekends. The cabin holds about six people comfortably.
 
 ![The Word on the Water bookshop barge moored on the canal, with books laid out along the roof and a deck of plants and speakers](../../assets/articles/hidden-london-secret-places/word-on-the-water.jpg)
 
@@ -224,7 +365,14 @@ A 1920s Dutch barge, the *Dianti*, moored on the Regent's Canal towpath between 
 
 ### The King's Cross Light Tunnel
 
-The pedestrian subway running from King's Cross and St Pancras under the road to King's Boulevard, Granary Square and Coal Drops Yard. It is 90 metres long and gently curved, and one whole wall is a light installation — 190 individually controllable vertical pixels behind 12mm toughened glass, designed by Allies and Morrison with Speirs Major and The Light Lab. The colour shifts as you walk through it. **It is free and open 7am to 8pm daily**, so it is not a route home from a late train. It is a 30-second walk, not a destination.
+```venue-card
+Price: Free
+Opening times: Daily, 7am to 8pm
+Takes: 30 seconds to walk through
+Where: King's Cross station to King's Boulevard
+```
+
+The pedestrian subway running from King's Cross and St Pancras under the road to King's Boulevard, Granary Square and Coal Drops Yard. It is 90 metres long and gently curved, and one whole wall is a light installation — 190 individually controllable vertical pixels behind 12mm toughened glass, designed by Allies and Morrison with Speirs Major and The Light Lab. The colour shifts as you walk through it. It closes too early to be a route home from a late train.
 
 ![The curved wall of the King's Cross Light Tunnel glowing blue, lilac and yellow, opposite a wall of black and white vertical bands](../../assets/articles/hidden-london-secret-places/kings-cross-light-tunnel.jpg)
 
