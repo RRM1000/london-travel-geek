@@ -105,13 +105,24 @@ Only Time Out ranks London's karaoke, and its number one, Rowans in Finsbury Par
 
 *Soho: 52 Poland Street, W1F 7NQ · Holborn: 84 Chancery Lane, WC2A 1DL · Liverpool Street: Devonshire Square, EC2M 4YP · Cited by 14 sources · #6 of 14, Time Out · [book a room](https://bookings.luckyvoice.com/)*
 
+```venue-card
+What it is: Soundproofed private rooms
+Price: £8 off-peak, £11 to £14 peak, a head an hour
+Rooms for: Two to 15 in Soho; one room for 30 in Holborn
+How long: Two or three hours
+Open until: 3am in Holborn, Thursday to Saturday
+Where: Soho, Holborn and Liverpool Street
+Booking: ahead | Book the room online
+Button: Book a room | https://bookings.luckyvoice.com/
+```
+
 ![The basement entrance to Lucky Voice on Poland Street, with a pink Lucky Voice sign over the stairs and a banner reading cocktail bar, karaoke rooms](../../assets/articles/best-karaoke-london/lucky-voice-soho.jpg)
 
 *Lucky Voice, Poland Street. Photo: [Ewan Munro](https://commons.wikimedia.org/wiki/File:Lucky_Voice,_Soho,_W1_(7293681070).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Named by 14 of the 24 sources, more than any other venue here**, from Time Out and Londonist to two YouTube channels and Reddit. It opened on Poland Street in 2005, and calls itself London's first dedicated private karaoke venue. Each soundproofed room has two microphones and a "Thirsty?" button that brings cocktails and sharing plates to the door.
+**Named by 14 of the 24 sources, more than any other venue here**, from Time Out and Londonist to two YouTube channels and Reddit. It opened on Poland Street in 2005, and calls itself London's first dedicated private karaoke venue. Each room has two microphones and a "Thirsty?" button that brings cocktails and sharing plates to the door.
 
-Soho has nine rooms for two to 15; Holborn, the biggest, has ten rooms, an LED dance floor and DJs at weekends, with one room for 30. **Every booking is two or three hours, at £8 a head an hour off-peak and £11 to £14 at peak**, which starts at 7pm on weekdays and 5pm on Saturday. Holborn runs to 3am Thursday to Saturday and is closed Sunday and Monday.
+Soho is at 52 Poland Street, W1F 7NQ, with nine rooms. Holborn, at 84 Chancery Lane, WC2A 1DL, is the biggest, with ten rooms, an LED dance floor and DJs at weekends, and is closed Sunday and Monday. Liverpool Street is in Devonshire Square, EC2M 4YP. **Peak prices start at 7pm on weekdays and 5pm on Saturday.**
 
 **Students get 50% off karaoke, food and selected drinks** on Mondays at Liverpool Street and Wednesdays at Holborn, as long as one person in the group shows a student card. The offer is paused from 26 November to 23 December 2026. Details on [Lucky Voice's student night page](https://www.luckyvoice.com/student-night).
 
@@ -121,31 +132,62 @@ Soho has nine rooms for two to 15; Holborn, the biggest, has ten rooms, an LED d
 
 *74 Victoria Street, SW1E 6SQ · Cited by 12 sources · [book a room](https://booking.bam-karaokebox.com/london)*
 
+```venue-card
+What it is: 22 themed rooms and an open-mic stage
+Price: £45 a head for two hours, hen and stag package
+Rooms for: Four to 35
+Songs: 48,000
+Open until: 1am Thursday to Saturday, 9pm Sunday
+Booking: ahead | Book the room online
+Button: Book a room | https://booking.bam-karaokebox.com/london
+```
+
 A Paris karaoke brand in Victoria that bills itself as Europe's largest premium karaoke venue. **Twelve sources name it**, the most after Lucky Voice; on Reddit it comes up for cheap rooms and two-for-one drinks.
 
 ![A karaoke room at BAM, with a long navy banquette, small round tables with microphones, patterned copper walls and the BAM logo on a screen](../../assets/articles/best-karaoke-london/bam-karaoke-room.jpg)
 
 *A karaoke room at BAM.*
 
-There are 22 rooms over three floors, each themed around Nell Gwyn and 18th-century excess, from four-person rooms such as the Library and the Slipper Room up to rooms for 35, with 48,000 songs and in-room games. **Thursday to Saturday the bar runs open-mic karaoke on its stage**, so you can sing to strangers after your room time ends.
+The rooms are over three floors, each themed around Nell Gwyn and 18th-century excess, with in-room games; the Library and the Slipper Room are among the four-person ones. **Thursday to Saturday the bar runs open-mic karaoke on its stage**, so you can sing to strangers after your room time ends.
 
-**The hen and stag package is £45 a head for two hours with a drink on arrival and two house drinks, or £62.50 with food**, and in a group of ten the bride or groom goes free. Open until 1am Thursday to Saturday and 9pm on Sunday. Groups of four or more get 50% off from 27 December 2026 to 31 January 2027, excluding Saturdays.
+**The hen and stag package includes a drink on arrival and two house drinks, and is £62.50 with food**; in a group of ten the bride or groom goes free. Groups of four or more get 50% off from 27 December 2026 to 31 January 2027, excluding Saturdays.
 
 ### BAO KTV, five restaurants — no room fee
 
 *Borough, the City, Marylebone, Shoreditch and Battersea · Cited by 9 sources · #4 of 14, Time Out · [book a room](https://baolondon.com/bookings/karaoke/)*
 
-The Taiwanese bun restaurants have six private KTV rooms, the East Asian karaoke format where you eat in the room, and **charge no room hire: you spend at least £35 a head on food and drink in a two-hour slot**. Nine sources name it.
+```venue-card
+What it is: Private karaoke rooms inside bao restaurants
+Price: No room fee; spend £35 a head minimum
+Rooms for: Up to 23
+How long: Two hours
+What to order: Mini baos and xiao chi platters
+Booking: ahead | Book the room online
+Button: Book a room | https://baolondon.com/bookings/karaoke/
+```
+
+The Taiwanese bun restaurants have six private KTV rooms, the East Asian karaoke format where you eat in the room. Nine sources name it.
 
 ![BAO Borough's narrow dining room, with red stools at a wooden counter, menu boards in Chinese characters along the walls and ceiling fans](../../assets/articles/best-karaoke-london/bao-borough-dining-room.jpg)
 
 *BAO Borough.*
 
-The City has two rooms: the Taipei Room, 11 to 23 people, with a wrap-around LED screen, and the New York Room for up to 10, which switches between dining and karaoke mode. Borough's red Paris, Texas Room takes 16; Marylebone's Hong Kong Room takes 10. **Order from the KTV menu of mini baos and xiao chi platters**, or pre-order the set so the food arrives through the session.
+The City has two rooms: the Taipei Room, 11 to 23 people, with a wrap-around LED screen, and the New York Room for up to 10, which switches between dining and karaoke mode. Borough's red Paris, Texas Room takes 16; Marylebone's Hong Kong Room takes 10. **Pre-order the set from the KTV menu** and the food arrives through the session.
 
 ### Moyagi, Marylebone — Japanese-styled rooms off one corridor
 
 *5 Cavendish Place, W1G 0QA · Cited by 8 sources · [book a room](https://moyagi.com/london/book)*
+
+```venue-card
+What it is: Japanese-styled rooms and a cocktail bar
+Price: £22 to £30 a head per session
+Rooms for: Six to 30
+How long: 1 hour 45 minutes
+Songs: 200,000
+Age limit: 21
+Booking: ahead | Fridays and Saturdays go weeks ahead
+Button: Book a room | https://moyagi.com/london/book
+```
 
 A Swedish karaoke brand behind Oxford Circus. Private rooms open off one corridor; Country & Town House compares it to a members' club. Two Reddit users single out the drinks.
 
@@ -153,21 +195,39 @@ A Swedish karaoke brand behind Oxford Circus. Private rooms open off one corrido
 
 *A karaoke room at Moyagi.*
 
-Rooms take six to 30, with 200,000 songs, a host and drinks served to the room, and the age limit is 21; an izakaya-inspired cocktail bar in the same building is open to people who are not singing. **A session is 1 hour 45 minutes at £22 to £30 a head**, cheapest early on Wednesday or Sunday and dearest late on Thursday to Saturday, and food and drink are extra.
+Each room has a host and drinks served to it; the izakaya-inspired cocktail bar in the same building is open to people who are not singing. **Sessions are cheapest early on Wednesday or Sunday** and dearest late on Thursday to Saturday, and food and drink are extra.
 
-**Closed Monday and Tuesday. You pay when you book, and Friday and Saturday slots usually go weeks ahead**, by Moyagi's own account. Free cancellation ends 72 hours before.
+**Closed Monday and Tuesday. You pay when you book.** Free cancellation ends 72 hours before.
 
 ### All Star Lanes, four bowling alleys
 
 *Brick Lane, Holborn, Stratford and White City · Cited by 8 sources · #12 of 14, Time Out · [book a booth](https://www.allstarlanes.co.uk/play/karaoke)*
 
-A 1950s-styled bowling chain with American diner food, where the karaoke booths sit beside the lanes. Eight sources name it, from Time Out to LondonWorld, mostly as a cheaper room for a group that also wants to bowl.
+```venue-card
+What it is: Karaoke booths beside bowling lanes
+Price: £10 off-peak, £12 peak, a head an hour
+Rooms for: Up to 14; seven at Holborn
+Food and drink: American diner food, drinks to the booth
+Booking: ahead | Book the booth online
+Button: Book a booth | https://www.allstarlanes.co.uk/play/karaoke
+```
 
-**Booths are £10 a head an hour off-peak and £12 at peak**, booked by the hour. Brick Lane and Stratford have two booths each for up to 14, White City two for up to 12, and Holborn one for seven, so a group of more than seven at Holborn needs another site. Drinks are served in the booth.
+A 1950s-styled bowling chain. Eight sources name it, from Time Out to LondonWorld, mostly as a cheaper room for a group that also wants to bowl.
+
+**Booths are booked by the hour.** Brick Lane and Stratford have two booths each for up to 14, White City two for up to 12, and Holborn one for seven, so a group of more than seven at Holborn needs another site.
 
 ### Rowans, Finsbury Park — Time Out's number one
 
 *10 Stroud Green Road, N4 2DF · Cited by 3 sources · #1 of 14, Time Out · [booking request](https://rowans.co.uk/karaoke/)*
+
+```venue-card
+What it is: Glass-fronted booths in a bowling alley
+Price: £28 to £80 a room an hour
+Ages: Over-21s after 7pm Friday and Saturday, with photo ID
+Open until: 2.30am on Friday and Saturday
+Booking: ahead | A 50% deposit holds the booth
+Button: Send a booking request | https://rowans.co.uk/karaoke/
+```
 
 ![Rowans' bowling lanes 9 to 12 lit in blue and purple, with pins glowing under ultraviolet light and a projected cloudscape above](../../assets/articles/best-karaoke-london/rowans-lanes.jpg)
 
@@ -175,7 +235,7 @@ A 1950s-styled bowling chain with American diner food, where the karaoke booths 
 
 **Time Out's number one**, and its pick for "getting messy": a bowling alley open since 1913 with "a private-ish karaoke booth (glass windows mean everyone can see you, even if they can't hear you)". There are six booths, together taking groups of up to 50, beside the lanes, pool tables and a dance floor.
 
-**The room is charged by the hour, not by the head: £28 on weekday daytimes, £38 at weekend daytimes, £50 Sunday to Thursday evenings and £80 on Friday and Saturday evenings**, when bookings are capped at two hours. A 50% deposit holds it, and the balance is paid on arrival with the centre's admission fee (£1, or £5 on Friday and Saturday evenings). Open until 2.30am on Friday and Saturday; only over-21s are admitted after 7pm, with photo ID.
+**The room is charged by the hour, not by the head: £28 on weekday daytimes, £38 at weekend daytimes, £50 Sunday to Thursday evenings and £80 on Friday and Saturday evenings**, when bookings are capped at two hours. The balance is paid on arrival with the centre's admission fee (£1, or £5 on Friday and Saturday evenings).
 
 ---
 
@@ -185,53 +245,101 @@ A 1950s-styled bowling chain with American diner food, where the karaoke booths 
 
 *44 Essex Road, N1 8LN · Cited by 6 sources · #11 of 14, Time Out · [booking form](https://theoldqueenshead.com/parties-group-bookings/)*
 
+```venue-card
+What it is: An upstairs pub room with its own host
+Rooms for: 15, or 60 in the Playroom
+What to order: Hot Saint pizza
+Open until: 2am on Friday, 3am on Saturday
+Booking: ahead | Through the pub's form
+Button: Send a booking request | https://theoldqueenshead.com/parties-group-bookings/
+```
+
 ![The Old Queen's Head on Essex Road, a three-storey corner pub with a green tiled ground floor and drinkers at tables outside](../../assets/articles/best-karaoke-london/old-queens-head.jpg)
 
 *The Old Queen's Head. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Old_Queen%27s_Head,_Islington,_N1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-A late-licence pub on Essex Road whose upstairs karaoke room takes 15, with **its own host serving drinks and pizza**. The food is Hot Saint pizza. For bigger groups the Playroom takes 60, with beer pong, karaoke, its own sound system and a private bar. Six sources name it.
-
-Book rooms through the form. The pub is open until 2am on Friday and 3am on Saturday.
+A late-licence pub where **the host serves drinks and pizza to the room**. For bigger groups the Playroom has beer pong, karaoke, its own sound system and a private bar. Six sources name it.
 
 ### The Star of Bethnal Green — five themed rooms, a few pounds a head
 
 *359 Bethnal Green Road, E2 6LG · Cited by 6 sources · [karaoke rooms](https://starofbethnalgreen.co.uk/karaoke/)*
 
+```venue-card
+What it is: Five themed rooms in an East End pub
+Price: £4 to £10 off-peak, £6 to £13 peak, a head an hour
+Rooms for: Six to 18
+How long: One or two hours
+Open until: 2am on Friday and Saturday
+Booking: ahead | Two hours minimum on Saturday
+Button: See the karaoke rooms | https://starofbethnalgreen.co.uk/karaoke/
+```
+
 ![The Star of Bethnal Green, a three-storey Victorian corner pub with a dark blue ground floor and yellow-brick upper floors](../../assets/articles/best-karaoke-london/star-of-bethnal-green.jpg)
 
 *The Star of Bethnal Green. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Star_of_Bethnal_Green,_Bethnal_Green,_E2.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-An East End party pub whose karaoke grew into five themed rooms the pub calls Karaoke Heaven, on a Lucky Voice system: Studio 54 for 18, the Viper Room and the Love Heart Room for 15, the Wild Room for eight and the Rainbow Room for six. Food comes from the pub's Peck Peck kitchen.
+A party pub that calls its karaoke rooms Karaoke Heaven, on a Lucky Voice system: Studio 54 for 18, the Viper Room and the Love Heart Room for 15, the Wild Room for eight and the Rainbow Room for six. Food comes from the pub's Peck Peck kitchen.
 
-**Rooms start at £4 a head an hour: £4 to £10 off-peak and £6 to £13 at peak**, which starts at 6pm (5pm on Saturday), with Sunday and Monday cheapest and Saturday dearest. Rooms book in one- or two-hour slots for two to 25 people, two hours minimum on Saturday, and Christmas 2026 rates run £8 to £15. Open until 2am on Friday and Saturday.
+**Peak prices start at 6pm (5pm on Saturday)**, with Sunday and Monday cheapest and Saturday dearest. Bookings are for two to 25 people, and Christmas 2026 rates run £8 to £15.
 
 ### Bloomsbury Lanes, Bloomsbury — rooms by the hour, half price three days a week
 
 *Basement, Tavistock Hotel, Bedford Way, WC1H 9EU · Cited by 5 sources · #10 of 14, Time Out · [book a room](https://bloomsburybowling.com/book-now)*
 
-A basement bowling alley under a hotel, with an American diner and five karaoke rooms beside the eight lanes, each with a big screen, banquettes and a hand-picked library of 30,000 songs.
+```venue-card
+What it is: Five karaoke rooms beside bowling lanes
+Price: £60 to £120 a room an hour
+Half price: Sunday to Tuesday, not over the festive period
+Rooms for: Eight to 30
+Songs: 30,000
+Ages: Over-18s after 8pm, 7pm Friday and Saturday
+Booking: ahead | No refunds, but dates can move
+Button: Book a room | https://bloomsburybowling.com/book-now
+```
+
+A basement bowling alley under a hotel, with an American diner and eight lanes. Each karaoke room has a big screen, banquettes and a hand-picked library of songs.
 
 ![Bloomsbury Lanes' bowling lanes 1 to 4, polished wood running to the pins under a lit mask above each lane](../../assets/articles/best-karaoke-london/bloomsbury-lanes-lanes.jpg)
 
 *The lanes at Bloomsbury Lanes.*
 
-**Rooms are hired by the hour, not the head: £60 for eight to ten people, up to £120 for 21 to 30, and half price on Sunday, Monday and Tuesday.** For twelve people off-peak that is about £3 a head an hour. Half price does not apply over the festive period, when rates vary from 18 November 2026 and a minimum spend of £25 a head is added. Card only, no under-18s after 8pm (7pm on Friday and Saturday), and no refunds, though a booking can be moved with 72 hours' notice.
+**Rooms are hired by the hour, not the head: the lowest price is for eight to ten people and the highest for 21 to 30.** For twelve people off-peak that is about £3 a head an hour. Half price does not apply over the festive period, when rates vary from 18 November 2026 and a minimum spend of £25 a head is added. Card only. Moving a booking takes 72 hours' notice.
 
 ### The Exhibit, Balham — a Lucky Voice suite south of the river
 
 *12 Balham Station Road, SW12 9SG · Cited by 5 sources · [book the suite](https://book.theexhibit.co.uk/)*
 
-A Balham bar, restaurant and cinema with one karaoke suite running the Lucky Voice system and its 10,000 songs. Five sources name it, all as the south London alternative to the central rooms.
+```venue-card
+What it is: A Lucky Voice suite in a bar and cinema
+Songs: 10,000
+Open until: 2am Friday and Saturday, 11pm other nights
+Private hire only: Monday and Tuesday
+Booking: ahead | Packages with drinks and food
+Button: Book the suite | https://book.theexhibit.co.uk/
+```
+
+A Balham bar, restaurant and cinema with one karaoke suite. Five sources name it, all as the south London alternative to the central rooms.
 
 ![The restaurant at The Exhibit, with wooden tables, leather banquettes, pendant lamps, pot plants and glazed doors onto a balcony](../../assets/articles/best-karaoke-london/the-exhibit-restaurant.jpg)
 
 *The restaurant at The Exhibit.*
 
-The suite takes groups for packages with drinks and food from the bar. **It is open until 2am on Friday and Saturday, and on Monday and Tuesday it is private hire only.** Wednesday, Thursday and Sunday close at 11pm.
+The 11pm close is on Wednesday, Thursday and Sunday.
 
 ### Bunga 90, Covent Garden — 1990s rooms and karaoke at the bar
 
 *167 Drury Lane, WC2B 5PG · Cited by 5 sources · #5 of 14, Time Out · [book a room](https://www.bunga90.com/karaoke/)*
+
+```venue-card
+What it is: 1990s-themed bar with three private rooms
+Price: Per room; varies by size and day
+Rooms for: Six, eight or ten
+How long: 90 minutes, with pizza and cocktails
+Ages: 18 or over, with photo ID
+Open until: 3am on Friday and Saturday
+Booking: easy | Walk-ins except Saturday before 4pm
+Button: Book a room | https://www.bunga90.com/karaoke/
+```
 
 The old Bunga Bunga site, now a 1990s bar you enter through a mock video-rental shop. Time Out notes karaoke "in various spaces", from the main bar to a set-up in the toilet lobby; several lists still call it Bunga Bunga.
 
@@ -239,43 +347,75 @@ The old Bunga Bunga site, now a 1990s bar you enter through a mock video-rental 
 
 *The main bar at Bunga 90.*
 
-Three private rooms — Mel B's for six, Mark's for eight and Gwen's for ten — are booked for 90 minutes with pizza and cocktails sent in. **The price is for the room, not per head, and varies by room size and day.** The bar is open until 3am on Friday and Saturday, and everyone must be 18 or over with photo ID. **Walk-ins are welcome every day except Saturday before 4pm**, subject to capacity.
+The rooms are Mel B's for six, Mark's for eight and Gwen's for ten. **The price is for the room, not per head.** Walk-ins are subject to capacity.
 
 ### The Star by Hackney Downs — one room upstairs
 
 *35 Queensdown Road, E5 8NN · Cited by 5 sources · #2 of 14, Time Out · [karaoke room](https://starbyhackneydowns.co.uk/karaoke/)*
 
-**Time Out's number two**: "a somewhat scruffy but deeply charming pub" by Hackney Downs with one karaoke room upstairs for 15, where the staff bring pints up. The kitchen is Dragon Flame BBQ.
+```venue-card
+What it is: One karaoke room above a pub
+Price: £49 to £109 a room an hour
+Rooms for: 15
+What to eat: Dragon Flame BBQ
+Ages: Over-18s only after 8pm
+Open until: 1am on Friday and Saturday
+Booking: ahead | A few days
+Button: See the karaoke room | https://starbyhackneydowns.co.uk/karaoke/
+```
+
+**Time Out's number two**: "a somewhat scruffy but deeply charming pub" by Hackney Downs, where the staff bring pints up to the room.
 
 ![The Star by Hackney Downs, a corner pub with a painted Star Hackney Downs sign, a blue fascia and a planted terrace of tables under parasols](../../assets/articles/best-karaoke-london/star-by-hackney-downs.jpg)
 
 *The Star by Hackney Downs.*
 
-**The room is £49 an hour Sunday to Wednesday, £69 on Thursday and £109 on Friday and Saturday** (£10 more in December). Over-18s only after 8pm; open until 1am on Friday and Saturday.
+**The room is £49 an hour Sunday to Wednesday, £69 on Thursday and £109 on Friday and Saturday** (£10 more in December).
 
 ### The Star by Liverpool Street — five rooms and free open karaoke
 
 *94 Middlesex Street, E1 7EZ · Cited by 5 sources · #13 of 14, Time Out · [karaoke rooms](https://starbyliverpoolstreet.co.uk/karaoke-liverpool-street/)*
 
-The same group's City pub, with five private karaoke rooms: the Disco and Star Rooms for eight, the Gold and Jungle Rooms for ten and the Pink Room for 14, with over 10,000 songs. Two function rooms with karaoke take bigger parties, the Backstage Room up to 50 and the Glam Palace up to 80, and there is a karaoke bottomless brunch. **Open karaoke is free every Thursday, Friday and Saturday**, for over-18s, with free tickets.
+```venue-card
+What it is: Five rooms and an open stage in a pub
+Price: £5 to £9 off-peak, £7.50 to £14 peak, a head an hour
+Free: Open karaoke, Thursday to Saturday
+Rooms for: Eight to 14, or parties up to 80
+Songs: Over 10,000
+Open until: 1am Thursday to Saturday, otherwise 11pm
+Booking: ahead | Two hours minimum on Saturday
+Button: See the karaoke rooms | https://starbyliverpoolstreet.co.uk/karaoke-liverpool-street/
+```
+
+The same group's City pub, where the Disco and Star Rooms take eight, the Gold and Jungle Rooms ten and the Pink Room 14. Two function rooms with karaoke take bigger parties, the Backstage Room up to 50 and the Glam Palace up to 80, and there is a karaoke bottomless brunch. **Open karaoke is for over-18s**, with free tickets.
 
 ![Two women singing into microphones in front of a leafy wall with a neon sign reading Jungle Massive](../../assets/articles/best-karaoke-london/star-by-liverpool-street-singers.jpg)
 
 *Singing at The Star by Liverpool Street.*
 
-**£5 to £9 a head an hour off-peak and £7.50 to £14 at peak** from Tuesday to Saturday, with a two-hour minimum on Saturday; festive rates in December are £9 to £16. Food isn't allowed in the rooms. **Closed Sunday and Monday**; open until 11pm on Tuesday and Wednesday and 1am Thursday to Saturday.
+Festive rates in December are £9 to £16 a head an hour. Food isn't allowed in the rooms. **Closed Sunday and Monday.**
 
 ### Karaoke Box, Soho and Mayfair
 
 *Soho: 18 Frith Street, W1D 4RQ · Mayfair: Basement, 14 Maddox Street, W1S 1PQ · Cited by 5 sources · #14 of 14, Time Out · [book a room](https://karaokebox.co.uk/book.php)*
 
-By its own account the UK's first private karaoke booths, open on Frith Street, next door to Ronnie Scott's, since 1997; the Mayfair basement on Maddox Street followed in 2010. **Time Out's entry was the Smithfield branch, which has closed**; the two West End sites carry on under the same management.
+```venue-card
+What it is: Private booths, open in Soho since 1997
+Price: Per room, set when you book
+How long: Two or three hours
+Open until: 3am in Soho, Thursday to Saturday
+Where: 18 Frith Street, W1D 4RQ, and 14 Maddox Street, W1S 1PQ
+Booking: easy | Walk-ins when a room is free
+Button: Book a room | https://karaokebox.co.uk/book.php
+```
+
+By its own account these were the UK's first private karaoke booths. The Soho branch is next door to Ronnie Scott's; the Mayfair basement followed in 2010. **Time Out's entry was the Smithfield branch, which has closed**; the two West End sites carry on under the same management.
 
 ![A small karaoke room at Karaoke Box Soho, with a grey padded corner sofa, a stool, a brick-effect wall and a screen showing the Karaoke Box logo](../../assets/articles/best-karaoke-london/karaoke-box-soho-room.jpg)
 
 *A room at Karaoke Box, Soho.*
 
-Soho has eight private rooms and Mayfair ten, and both take walk-ins when a room is free. Rooms are charged for the room, with the price set by room and session when you book, in two- or three-hour bookings. **Soho is open until 3am Thursday to Saturday; Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.** Both close 24 to 26 December 2026 and on 1 January 2027.
+Soho has eight private rooms and Mayfair ten, and the price depends on the room and session. **Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.** Both close 24 to 26 December 2026 and on 1 January 2027.
 
 ---
 
@@ -287,49 +427,99 @@ KTV is the East Asian format: a private room in or next to a restaurant, with fo
 
 *353A Kennington Lane, SE11 5QY · Cited by 4 sources · [booking page](https://www.jihwaja.co.uk/booking)*
 
-A Korean restaurant with private rooms for four to 30 and lyrics in English, Korean, Chinese and Japanese. The Infatuation covers it as a place for fried chicken and karaoke; two Reddit threads recommend it for KTV.
+```venue-card
+What it is: Korean restaurant with private song rooms
+Price: £35 to £180 a room an hour
+Rooms for: Four to 30
+How long: Three hours, with up to an hour to eat
+Songs in: English, Korean, Chinese and Japanese
+Open until: 3am Friday and Saturday, 1am Thursday
+Booking: ahead | £50 deposit
+Button: Book a room | https://www.jihwaja.co.uk/booking
+```
+
+The Infatuation covers it as a place for fried chicken and karaoke; two Reddit threads recommend it for KTV.
 
 ![Jihwaja at night, its sign in Korean and English over a red awning reading Bar, Korean Restaurant, Karaoke, with people on the pavement outside](../../assets/articles/best-karaoke-london/jihwaja-kennington-lane.jpg)
 
 *Jihwaja on Kennington Lane.*
 
-**Rooms are priced by size and time: £35 an hour for up to four at lunch, £45 in the evening, rising to £180 an hour for 26 to 30**, with 10% added on Thursday and Friday nights and all day at weekends, and December prices differ. A booking is a three-hour slot: up to an hour for eating, then two hours of karaoke. Open until 3am on Friday and Saturday and 1am on Thursday; Sunday is evenings only. A £50 deposit secures a booking.
+**Rooms are priced by size and time: £35 an hour for up to four at lunch, £45 in the evening, rising to £180 an hour for 26 to 30**, with 10% added on Thursday and Friday nights and all day at weekends, and December prices differ. The eating comes first, then two hours of karaoke. Sunday is evenings only.
 
 ### Plum Valley, Chinatown — four rooms above the dim sum
 
 *20 Gerrard Street, W1D 6JQ · Cited by 4 sources · [karaoke rooms](https://plumvalley.co.uk/karaoke-room-hire/)*
 
-A Cantonese restaurant serving dim sum all day, with four karaoke rooms upstairs where food and drink come to the room. SquareMeal and Country & Town House both list it.
+```venue-card
+What it is: Four rooms above a dim sum restaurant
+Price: From £70 plus a £200 minimum spend
+Rooms for: Six to 30
+How long: Two or three hours
+Payment: Final bill cash only
+Booking: ahead | A deposit secures it
+Button: See the karaoke rooms | https://plumvalley.co.uk/karaoke-room-hire/
+```
 
-Each booking is a room fee plus a minimum spend: **two hours in K3, for six to eight, is £70 plus £200 on food and drink**, and K4, for 13 to 30, is £250 plus £750 for three hours. A deposit secures it; **the final bill is cash only**, with 12.5% service.
+A Cantonese restaurant serving dim sum all day, and sending food and drink up to the rooms. SquareMeal and Country & Town House both list it.
+
+Each booking is a room fee plus a minimum spend: **two hours in K3, for six to eight, is £70 plus £200 on food and drink**, and K4, for 13 to 30, is £250 plus £750 for three hours. Service is 12.5%.
 
 ### Karaoke Epoc, Soho — Japanese-style boxes
 
 *30 Brewer Street, W1F 0SS · Cited by 3 sources · [book a room](https://epoclondon.com/reserve/)*
 
-Londonist calls it "as authentic experience as you're going to get on this side of the globe": a Japanese karaoke box with a large Japanese, Korean and Chinese catalogue, plus yakitori and highballs.
+```venue-card
+What it is: A Japanese karaoke box
+Price: £42 to £312 a room, by group size
+Rooms for: Up to twelve
+What to order: Yakitori and highballs
+Opening times: 2pm to 11pm weekdays, from noon weekends
+Booking: easy | Walk-ins when a room is free
+Button: Book a room | https://epoclondon.com/reserve/
+```
+
+Londonist calls it "as authentic experience as you're going to get on this side of the globe": it has a large Japanese, Korean and Chinese catalogue.
 
 ![A woman singing in a dark karaoke room at Karaoke Epoc, with lyrics in English and Japanese on the screen and drinks on a small table](../../assets/articles/best-karaoke-london/karaoke-epoc-room.jpg)
 
 *A room at Karaoke Epoc.*
 
-**Rooms are priced by group size: from £42 for up to three people on a weekday afternoon (2pm to 4pm) to £312 for up to twelve on a Saturday evening.** Walk-ins are welcome when a room is free. It opens at 2pm Monday to Friday and noon at the weekend, and **it closes at 11pm every night.**
+**Rooms are priced by group size: from £42 for up to three people on a weekday afternoon (2pm to 4pm) to £312 for up to twelve on a Saturday evening.**
 
 ### U9, Leicester Square — suites on a minimum spend
 
 *47 Whitcomb Street, WC2H 7DH · Cited by 2 sources · [private rooms](https://www.u9-london.com/private-roomsu9)*
 
-A basement karaoke bar with nine suites for ten to 35, 450,000 songs, East Asian food and a lounge for 120 with a DJ.
+```venue-card
+What it is: Nine basement suites and a lounge with a DJ
+Price: No room fee; a minimum spend instead
+Rooms for: Ten to 35
+Songs: 450,000
+What to eat: East Asian food
+Open until: 3am Thursday to Saturday
+Booking: ahead | A deposit comes off the spend
+Button: See the private rooms | https://www.u9-london.com/private-roomsu9
+```
 
-**There is no room fee; each suite carries a minimum spend on food and drink**, set by room, day and session, and a deposit comes off it. Minimum spends are 30% higher from the last week of November through December 2026. **Closed Monday**; open until 3am Thursday to Saturday. Bring valid ID.
+**The minimum spend on food and drink is set by room, day and session.** Minimum spends are 30% higher from the last week of November through December 2026. The lounge holds 120. **Closed Monday.** Bring valid ID.
 
 ### SuperStar BBQ, St Giles — one room under a Korean grill
 
 *4 Central St Giles Piazza, WC2H 8AB · Cited by 1 source · [karaoke room](https://www.superstarbbq.co.uk/karaoke)*
 
-A Korean barbecue restaurant with one wood-clad karaoke room underneath for up to 14, with English, Korean and Japanese songs. There is no dining in the room, only drinks and a short list of sides, so eat upstairs first. Hot Dinners lists it.
+```venue-card
+What it is: One room under a Korean barbecue restaurant
+Price: £70 an hour, or £100 Thursday to Sunday
+Rooms for: Up to 14
+Songs in: English, Korean and Japanese
+Food and drink: Drinks and a few sides only
+Booking: ahead | By form
+Button: See the karaoke room | https://www.superstarbbq.co.uk/karaoke
+```
 
-**The room is a flat fee: £70 an hour Monday to Wednesday and £100 Thursday to Sunday.** Rates differ in December. Book by form; the restaurant closes at 10pm Monday to Thursday, 11pm on Friday and Saturday and 9.30pm on Sunday.
+The room is wood-clad. There is no dining in it, so eat upstairs first. Hot Dinners lists it.
+
+**The price is a flat fee for the room**, and rates differ in December. The restaurant closes at 10pm Monday to Thursday, 11pm on Friday and Saturday and 9.30pm on Sunday.
 
 ---
 
@@ -339,69 +529,159 @@ A Korean barbecue restaurant with one wood-clad karaoke room underneath for up t
 
 *41 Kingsland High Street, E8 2JS · Cited by 2 sources · #3 of 14, Time Out · [the pub's site](https://www.theblackeel.uk/)*
 
+```venue-card
+What it is: A party room with a stage, up a flight of stairs
+Price: By enquiry
+Rooms for: Up to 25
+Songs: 140,000
+Booking: ahead | By enquiry, not online
+Button: Visit the pub's site | https://www.theblackeel.uk/
+```
+
 ![The Black Eel's narrow red-brick frontage on Kingsland High Street, with a blue and gold painted sign over the old shopfront](../../assets/articles/best-karaoke-london/black-eel.jpg)
 
 *The Black Eel, Dalston. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Black_Eel,_Dalston,_E8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Time Out's number three**: Exale Brewery's pub in the Grade II-listed F Cooke pie and mash shop, with a karaoke party room that has a leopard-print carpet, a stage and 140,000 songs, for up to 25. **It is up a flight of stairs**, and the pub prices it by enquiry rather than online. **It closes at 3pm on 3 December** for a private event. {until=2026-12-04}
+**Time Out's number three**: Exale Brewery's pub in the Grade II-listed F Cooke pie and mash shop, with a leopard-print carpet in the karaoke room. **It closes at 3pm on 3 December** for a private event. {until=2026-12-04}
 
 ### The Cocktail Club, Shoreditch
 
 *29 Sclater Street, E1 6HT · Cited by 3 sources · [karaoke packages](https://www.thecocktailclub.com/bars/shoreditch/occasions/karaoke)*
 
-A cocktail bar off Brick Lane with one private karaoke room. **The room is £10 a head an hour for a minimum of ten guests**, and packages from £15 a head add a glass of prosecco and a cocktail. Condé Nast Traveller lists jam-jar daiquiris and espresso martinis among the drinks sent to the room. The bar is open until 12.30am Sunday to Thursday and 1.30am on Friday and Saturday, and the room books through the form on the karaoke page.
+```venue-card
+What it is: One private room in a cocktail bar
+Price: £10 a head an hour, minimum ten guests
+What to drink: Daiquiris and espresso martinis
+Open until: 12.30am, 1.30am Friday and Saturday
+Booking: ahead | Through the form
+Button: See the karaoke packages | https://www.thecocktailclub.com/bars/shoreditch/occasions/karaoke
+```
+
+A bar off Brick Lane. **Packages from £15 a head add a glass of prosecco and a cocktail.** Condé Nast Traveller lists the daiquiris, served in jam jars, among the drinks sent to the room.
 
 ### The Blues Kitchen, Shoreditch, Brixton and Camden
 
 *Shoreditch: 134–146 Curtain Road, EC2A 3AR · Cited by 3 sources · [karaoke rooms](https://theblueskitchen.com/shoreditch/bookings/)*
 
+```venue-card
+What it is: Private rooms at a live blues bar
+Rooms for: 30 in the Shoreditch Playroom
+Live music: Blues, soul and funk most nights
+What to eat: Barbecue
+Booking: ahead | By enquiry at each site
+Button: See the karaoke rooms | https://theblueskitchen.com/shoreditch/bookings/
+```
+
 ![The Blues Kitchen in Camden, a Victorian corner building with blue neon signs over a red-tiled ground floor](../../assets/articles/dinner-and-a-show-london/the-blues-kitchen.jpg)
 
 *The Blues Kitchen, Camden.*
 
-A bar and barbecue kitchen with live blues, soul and funk most nights and private karaoke rooms at its sites; the Shoreditch Playroom takes 30 with its own sound system and server. **Karaoke rooms are booked by enquiry** at each site. The [dinner and a show guide](/articles/dinner-and-a-show-london/) covers its music.
+The Shoreditch Playroom has its own sound system and server. The [dinner and a show guide](/articles/dinner-and-a-show-london/) covers its music.
 
 ### Simmons, eight bars
 
 *Soho, Greek Street, Leicester Square, King's Cross, Old Street, Oxford Street, Liverpool Street and Monument · Cited by 3 sources · [karaoke rooms](https://www.simmonsbar.co.uk/event/karaoke/)*
 
-A late-night bar chain with happy hours and private karaoke rooms in several branches and 50,000 songs: **Soho's room takes 25; Old Street's takes five, from £5 a head**; and Oxford Street has a karaoke recording studio for 15. Condé Nast Traveller and DesignMyNight name it for happy-hour drinks.
+```venue-card
+What it is: Private rooms in a late-night bar chain
+Price: From £5 a head at Old Street
+Rooms for: 25 in Soho, five at Old Street
+Songs: 50,000
+Good for: Happy hour drinks
+Button: See the karaoke rooms | https://www.simmonsbar.co.uk/event/karaoke/
+```
+
+Several branches have karaoke rooms, and **Oxford Street has a karaoke recording studio for 15**. Condé Nast Traveller and DesignMyNight name it for happy-hour drinks.
 
 ### The Old School Yard, London Bridge
 
 *111 Long Lane, SE1 4PH · Cited by 3 sources · [the bar's site](https://theoldschoolyard.com/)*
 
-A school-themed cocktail bar, open Tuesday to Saturday from 5.30pm, with five karaoke rooms downstairs for two to 20. **Two-hour sessions start at 5.45pm, 8pm and 10.15pm** (Saturday also 3.30pm). Choose a fixed price, £20 a head for up to eight (charged for at least four and never more than seven, so £80 to £140) or a flat £166.70 on Tuesday and Wednesday and £225 Thursday to Saturday for nine or more, or a drinks minimum spend of £200 for up to eight and £250 (Tuesday and Wednesday) or £300 (Thursday to Saturday) for nine or more. Bookings are online only.
+```venue-card
+What it is: Five rooms under a school-themed bar
+Price: £20 a head for up to eight
+Rooms for: Two to 20
+How long: Two hours, from 5.45pm, 8pm or 10.15pm
+Opening times: Tuesday to Saturday from 5.30pm
+Booking: ahead | Online only
+Button: Visit the bar's site | https://theoldschoolyard.com/
+```
+
+On Saturday there is also a 3.30pm session. **Choose a fixed price or a drinks minimum spend.** The fixed price is £20 a head for up to eight (charged for at least four and never more than seven, so £80 to £140) or a flat £166.70 on Tuesday and Wednesday and £225 Thursday to Saturday for nine or more. The minimum spend is £200 for up to eight and £250 (Tuesday and Wednesday) or £300 (Thursday to Saturday) for nine or more.
 
 ### Molly Mc's, Waterloo — singing rooms in an Irish pub
 
 *96 Isabella Street, SE1 8DD · Cited by 2 sources · [the pub's site](https://mollymcs.com/)*
 
-An Irish pub under the railway arches with singing rooms in a range of sizes: Slim's upstairs is the smallest, for up to four, and the largest takes ten to 15. **The kitchen is Thai**, and there is live trad music Thursday to Saturday.
+```venue-card
+What it is: Singing rooms in an Irish pub
+Rooms for: Up to four, or up to 15
+What to eat: Thai food
+Live music: Irish trad, Thursday to Saturday
+Button: Visit the pub's site | https://mollymcs.com/
+```
+
+The pub is under the railway arches. **The singing rooms come in a range of sizes**: Slim's upstairs is the smallest, and the largest takes ten to 15.
 
 ### Three Colts Tavern, Bethnal Green
 
 *199 Cambridge Heath Road, E2 0EL · Cited by 2 sources · #7 of 14, Time Out · [party bookings](https://www.threecoltstavern.co.uk/party)*
 
-**Time Out's pick for a private party**: Exale's other pub, whose Glue Factory room has a karaoke set-up, a self-serve private bar, disco balls and a mirrored ceiling, for up to 80. Karaoke may cost extra. The pizza is Short Road's Romana-style thin crust, and the room is booked as a private hire through the pub's party enquiry form.
+```venue-card
+What it is: A party room with its own bar
+Rooms for: Up to 80
+Price: Karaoke may cost extra
+What to eat: Short Road's thin-crust pizza
+Booking: ahead | Private hire, by enquiry form
+Button: Send a party enquiry | https://www.threecoltstavern.co.uk/party
+```
+
+**Time Out's pick for a private party**: Exale's other pub, whose Glue Factory room has a karaoke set-up, a self-serve private bar, disco balls and a mirrored ceiling. The pizza is Romana-style.
 
 ### The Thieves, Battersea
 
 *51 Lavender Gardens, SW11 1DJ · Cited by 2 sources · [the pub's site](https://www.thethieves.pub/)*
 
-The old Four Thieves, now The Thieves, with arcade games, darts, pool and private karaoke booths it calls Singpods, plus live-band karaoke every Saturday. The kitchen's dish is chicken parmigiana, two for £20 on Tuesdays from 5pm to 9pm. Book a pod on the pub's booking page.
+```venue-card
+What it is: Private Singpods in a games pub
+Also here: Arcade games, darts and pool
+Live-band karaoke: Every Saturday
+What to eat: Chicken parmigiana, two for £20 on Tuesdays
+Booking: ahead | Book a pod online
+Button: Visit the pub's site | https://www.thethieves.pub/
+```
+
+The old Four Thieves, now The Thieves. Singpods is its name for the karaoke booths, and the Tuesday offer runs from 5pm to 9pm.
 
 ### Stokey Karaoke, Stamford Hill
 
 *20 Stamford Hill, N16 6XZ · Cited by 1 source · #9 of 14, Time Out · [the venue's site](https://www.stokeykaraoke.com/)*
 
-**Time Out's number nine**: an independent basement venue, the old Cotton Club, still run by the same family, with props and fancy dress and room for up to 60. **Two hours start at £125 and three hours at £175, two hours minimum**, booked by email through the site.
+```venue-card
+What it is: One basement room with props and fancy dress
+Price: £125 for two hours, £175 for three
+Rooms for: Up to 60
+How long: Two hours minimum
+Booking: ahead | By email
+Button: Visit the venue's site | https://www.stokeykaraoke.com/
+```
+
+**Time Out's number nine**: an independent basement venue, the old Cotton Club, still run by the same family. The prices are where each session starts.
 
 ### Infernos, Clapham
 
 *146 Clapham High Street, SW4 7UH · Cited by 3 sources · [the club's site](https://www.infernos.co.uk/)*
 
-A two-floor nightclub with private karaoke suites, where a pre-booked suite comes with drinks ordered in advance and **queue-jump entry before midnight**. Country & Town House notes the suites are booked from 10pm to 3am, for groups of 15 or 30, and everyone in the room needs club entry too.
+```venue-card
+What it is: Private suites in a two-floor nightclub
+Rooms for: 15 or 30
+Opening times: Suites from 10pm to 3am
+Tickets: Everyone needs club entry too
+Booking: ahead | Drinks are ordered in advance
+Button: Visit the club's site | https://www.infernos.co.uk/
+```
+
+A pre-booked suite comes with **queue-jump entry before midnight**. The suite hours and sizes are from Country & Town House.
 
 ### More rooms named by two sources
 
@@ -418,17 +698,36 @@ A two-floor nightclub with private karaoke suites, where a pre-booked suite come
 
 *126 York Way, N1 0AX · Cited by 2 sources · [open karaoke](https://starofkings.co.uk/whats-on/open-karaoke/)*
 
+```venue-card
+What it is: Open-stage karaoke in a pub
+Price: Free
+When: Fridays, 8pm to 1am
+Private room: For 25, £49 to £109 an hour
+Ages: Over-18s only after 8pm
+Booking: walk-in
+Button: See open karaoke | https://starofkings.co.uk/whats-on/open-karaoke/
+```
+
 ![The Star of Kings on York Way, a white-painted pub with grey striped awnings over a planted terrace and a sign advertising its private karaoke room](../../assets/articles/best-karaoke-london/star-of-kings.jpg)
 
 *The Star of Kings. Photo: [Bex Walton](https://commons.wikimedia.org/wiki/File:Star_of_Kings,_King%27s_Cross_2026-08-22.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-**Free open karaoke every Friday from 8pm to 1am** in a pub by the King's Cross development; Reddit also points here for Rockaoke, karaoke with a live band, on some nights. The pub has a private karaoke room for 25 as well, at £49 to £109 an hour. Over-18s only after 8pm.
+A pub by the King's Cross development. Reddit also points here for Rockaoke, karaoke with a live band, on some nights.
 
 ### Sebright Arms, Bethnal Green — Fridays
 
 *31–35 Coate Street, E2 9AG · Cited by 2 sources · [the pub's site](https://www.sebrightarms.com/)*
 
-A back-street pub with Yard Sale pizza and club nights, running **Sebright Karaoke every Friday**, open until 2am. Named on Reddit for public karaoke and listed by DesignMyNight.
+```venue-card
+What it is: Open-stage karaoke in a back-street pub
+Price: Free
+When: Every Friday, open until 2am
+What to eat: Yard Sale pizza
+Booking: walk-in
+Button: Visit the pub's site | https://www.sebrightarms.com/
+```
+
+The Friday night is called **Sebright Karaoke**, and the pub has club nights too. It is named on Reddit for public karaoke and listed by DesignMyNight.
 
 **The Star by Liverpool Street** runs free open karaoke every Thursday, Friday and Saturday, **BAM's bar** in Victoria has open-mic karaoke Thursday to Saturday from 8.30pm to 11.30pm, and **Bunga 90** has karaoke at the bar as well as its rooms; all three are described above.
 
