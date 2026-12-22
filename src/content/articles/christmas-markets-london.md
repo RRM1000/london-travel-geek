@@ -246,7 +246,8 @@ Dates: 26 November 2026 to 3 January 2027
 Opening times: Until 23 December, 11am–10pm, to 11pm Fri–Sat
 Closed: 25 and 26 December, and 1 January
 Where: Granary Square · King's Cross St Pancras
-Booking: free | Cashless
+Good to know: Cashless
+Booking: free
 Button: Visit the website | https://www.kingscross.co.uk/event/kings-cross-winter-market
 ```
 

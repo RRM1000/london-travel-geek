@@ -530,7 +530,7 @@ Price: £9.95 a game online; half price Tuesdays
 How long: Roughly ten minutes a player per game
 Karaoke: £25 for 30 minutes, up to ten people
 Where: Acton, Bexleyheath, Croydon, Feltham and Kingston
-Booking: ahead | Online
+Booking: ahead
 ```
 
 Five sites around the edge of London, each pairing lanes with some of the other games; escape rooms and table tennis are on the list too.
