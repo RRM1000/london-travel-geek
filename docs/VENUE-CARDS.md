@@ -36,7 +36,8 @@ to the top of the card and hides the line). If there is no facts line, it goes d
   Use only the level the page supports. The note says how far ahead, or the rule that catches people. The note is optional.
 - `Button: <text> | <url>`. Reuse a link already on the page for that venue. "Book a table" or "Book tickets"
   only when the link lands on a booking page; otherwise "Visit the website" (or "Visit the pub's site").
-  No button for a place the page gives no link for. Never a booking button for a venue that takes no bookings.
+  Where the page has no link, use the one in the database (`places.booking_url`, then `website`), but load it first and
+  make sure it opens this venue and this branch. No button if neither does. Never a booking button for a venue that takes no bookings.
   Never put a `hotel:`, `partner:` or affiliate link in a card.
 
 ## Then cut the repeats
