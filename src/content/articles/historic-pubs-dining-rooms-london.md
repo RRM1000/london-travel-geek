@@ -214,7 +214,7 @@ The kitchen does pub food, from noon to 9pm on Saturday and noon to 6pm on Sunda
 *£ · 14 Watts Street · a back-street local*
 
 ```venue-card
-What to see: The local JMW Turner is said to have owned
+What it is: A back-street local dating to 1830
 What to drink: Two cask ales, London Pride and Doom Bar
 Price: £
 Opening times: Noon to 11pm; Fri and Sat to midnight, Sun 10.30pm
@@ -223,7 +223,7 @@ Where: 14 Watts Street
 Booking: ahead | On the pub's website
 ```
 
-**A back-street local dating to 1830 that JMW Turner is said to have owned and run for a mistress**, among the warehouse conversions of Wapping.
+**JMW Turner is said to have owned this pub and run it for a mistress**, among the warehouse conversions of Wapping.
 
 No river view and no dining room: a bar with Sky Sports screens. The pub's own history says Turner inherited two cottages in Wapping, converted them into a tavern and installed his mistress Sophia Booth as landlady; it was renamed Turner's Old Star after a refurbishment in 1987. The documentation is thinner than the story.
 
