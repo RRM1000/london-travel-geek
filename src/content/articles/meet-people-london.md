@@ -64,9 +64,19 @@ A run club is the most reliable way in. They are free, they meet at a fixed time
 
 *Marquis of Wellington, 21 Druid Street, SE1 · Tuesday and Thursday 6.15pm, Sunday 10.30am · free*
 
+```venue-card
+Price: Free
+When: Tue and Thu 6.15pm, Sunday 10.30am
+Good for: A drink in the pub afterwards
+Good to know: No bag drop on Sundays
+Where: Marquis of Wellington, 21 Druid Street, SE1
+Booking: free | Make a profile before you go
+Button: Make a profile | https://www.londoncityrunners.com/river-runs
+```
+
 **A run along the Thames from a pub on the Bermondsey Beer Mile, then back to the pub.** On Tuesday and Thursday evenings waves head west: over the Millennium Bridge and back is about 6.5km, and over Westminster Bridge about 11km. Tuesdays add an **easy riders group at 6.45pm** at 6.30 minutes per kilometre or the pace of the slowest runner. On Sundays the club runs east instead, to Greenland Pier and back (about 10km) or through the Greenwich foot tunnel (about 18km), and many people stay for coffee and drinks when the pub opens at noon.
 
-**Make a profile on the [London City Runners site](https://www.londoncityrunners.com/river-runs) before you go**, then turn up. Tell someone when you arrive that you are new and they pair you with a runner at your pace who knows the route. There is no bag drop on Sundays.
+Tell someone when you arrive that you are new and they pair you with a runner at your pace who knows the route.
 
 ![The Marquis of Wellington pub in Bermondsey, a red-brick corner building painted navy blue at street level, with picnic tables and a chalkboard outside](../../assets/articles/meet-people-london/marquis-of-wellington-bermondsey.jpg)
 
@@ -76,17 +86,36 @@ A run club is the most reliable way in. They are free, they meet at a fixed time
 
 *Wednesday 7pm from the National Theatre, SE1 · Saturday 10am from the Royal Garden Hotel, Kensington High Street · free*
 
+```venue-card
+Price: Free
+When: Wednesday 7pm and Saturday 10am
+Good to know: Wednesday runs at least 6 minutes per kilometre
+Where: National Theatre, SE1; Royal Garden Hotel, Kensington
+Booking: free | RSVP on Meetup
+Button: RSVP on Meetup | https://www.meetup.com/londonsocialrunners/
+```
+
 **Two weekly runs on Meetup, each ending at a bar or a brunch table.** On Wednesday evenings the group runs beside the river from the National Theatre and then drinks at The Understudy, the bar in the theatre building. On Saturday mornings it meets outside the Royal Garden Hotel at 2–24 Kensington High Street, runs in the park and goes for brunch. The crowd is international and mixed in ability, but the Wednesday run asks for a pace of **at least 6 minutes per kilometre**.
 
-RSVP on the [London Social Runners Meetup page](https://www.meetup.com/londonsocialrunners/). The National Theatre's cloakroom takes bags for anyone at £1.50 an item, but a space is not guaranteed.
+The National Theatre's cloakroom takes bags for anyone at £1.50 an item, but a space is not guaranteed.
 
 ### parkrun, every Saturday at 9am
 
 *Dozens of London parks · Saturday 9am · free*
 
-**A timed 5km that you can run, jog or walk, in parks across London every Saturday at 9am.** It is a free weekly event rather than a club, and each one has regulars who go for coffee afterwards. At **Hackney Marshes** runners gather at the café in the Hackney Marshes Centre, and some go on to La Mela Bistro on Marsh Hill for brunch. At **Finsbury Park** they meet at the Finsbury Park Café.
+```venue-card
+Price: Free
+When: Saturday 9am
+Good for: A timed 5km you can run, jog or walk
+Good to know: Bring your barcode
+Where: Dozens of London parks
+Booking: free | Register once before your first run
+Button: Register | https://www.parkrun.org.uk/register/
+```
 
-**[Register with parkrun](https://www.parkrun.org.uk/register/) once before your first run** and bring the barcode it gives you, printed or on your phone; without it you get no time. The [Hackney Marshes](https://www.parkrun.org.uk/hackneymarshes/) and [Finsbury Park](https://www.parkrun.org.uk/finsbury/) event pages list other parkruns nearby.
+**It is a weekly event rather than a club**, and each one has regulars who go for coffee afterwards. At **Hackney Marshes** runners gather at the café in the Hackney Marshes Centre, and some go on to La Mela Bistro on Marsh Hill for brunch. At **Finsbury Park** they meet at the Finsbury Park Café.
+
+The barcode comes when you register; bring it printed or on your phone; without it you get no time. The [Hackney Marshes](https://www.parkrun.org.uk/hackneymarshes/) and [Finsbury Park](https://www.parkrun.org.uk/finsbury/) event pages list other parkruns nearby.
 
 ---
 
@@ -96,9 +125,18 @@ RSVP on the [London Social Runners Meetup page](https://www.meetup.com/londonsoc
 
 *Wednesday and Friday evenings from 7pm, mostly in Craft Beer Co pubs · £2*
 
+```venue-card
+Price: £2, or £6 after 8.30pm
+When: Wednesday and Friday, from 7pm
+Good for: Practising with a badge of your languages
+Where: Mostly Craft Beer Co pubs
+Booking: ahead | Show your Meetup confirmation
+Button: See dates on Meetup | https://www.meetup.com/languages-in-london-exchange-social-events/
+```
+
 **A language exchange in a pub, where you collect a badge with the languages you speak and want to practise, and start talking.** Its regular venues include The Catherine Eddowes at 29–31 Mitre Street near Aldgate, where the Friday social is on 20 and 27 November, and Craft Beer Co pubs in Clerkenwell, Covent Garden and Hammersmith. English, Spanish, French, Italian and Portuguese are among the languages on the badges. Organisers remove members who RSVP and do not show up.
 
-**Show your Meetup confirmation on arrival and pay the £2 fee, which rises to £6 if you arrive after 8.30pm.** Drinks are on you at the bar. Dates and each night's venue are on the [Languages in London Meetup page](https://www.meetup.com/languages-in-london-exchange-social-events/).
+Drinks are on you at the bar. Each night's venue is on the Meetup page.
 
 ---
 
@@ -108,9 +146,19 @@ RSVP on the [London Social Runners Meetup page](https://www.meetup.com/londonsoc
 
 *Arch 16, Leake Street, SE1 7NN · every other Monday, 7pm to 11pm · £8*
 
-**A board-game night for people who come alone or with one friend**, in a railway arch inside the Leake Street graffiti tunnel under Waterloo station. You sit down at a table, pick from a library of more than 1,000 games, and play with whoever sits next to you. Food and drink are ordered to the table. Over 18s only. The next one is on Monday 7 December 2026.
+```venue-card
+Price: £8 for four hours
+When: Every other Monday, 7pm to 11pm
+Good for: More than 1,000 board games
+Good to know: Over 18s only
+Where: Arch 16, Leake Street, SE1 7NN
+Booking: ahead | Spaces fill
+Button: Book on DesignMyNight | https://www.designmynight.com/london/bars/waterloo/draughts-waterloo/boardgame-meetup-at-waterloo-1?t=tickets
+```
 
-**£8 covers four hours of games. [Book a place on DesignMyNight](https://www.designmynight.com/london/bars/waterloo/draughts-waterloo/boardgame-meetup-at-waterloo-1?t=tickets)**; Draughts says spaces fill. Our [board game cafés guide](/articles/board-game-cafes-london/) has the table fees and game libraries of the other London cafés.
+**A board-game night for people who come alone or with one friend**, in a railway arch inside the Leake Street graffiti tunnel under Waterloo station. You sit down at a table, pick a game from the library, and play with whoever sits next to you. Food and drink are ordered to the table. The next one is on Monday 7 December 2026.
+
+Our [board game cafés guide](/articles/board-game-cafes-london/) has the table fees and game libraries of the other London cafés.
 
 ![The entrance to Draughts in a railway arch in the Leake Street tunnel, with wooden benches outside and every wall covered in graffiti](../../assets/articles/meet-people-london/draughts-waterloo-leake-street.jpg)
 
@@ -120,7 +168,15 @@ RSVP on the [London Social Runners Meetup page](https://www.meetup.com/londonsoc
 
 *161–165 Borough High Street, SE1 1HR · quiz Thursday 7pm · free entry*
 
-**The bar under St Christopher's Village hostel, open to everyone, not just guests.** On Thursdays from 7pm it hosts **Funky Bunch Trivia**, a free quiz with music, film and sport rounds and prizes, for teams of two to six. If you arrive alone, ask a table that is short of players. Monday is karaoke from 10pm, Saturday has live music from 7.30pm, and happy hour runs 4pm to 7pm Monday to Friday with most drinks at £5. Details are on [Belushi's London Bridge page](https://belushis.com/london-bridge/).
+```venue-card
+Price: Free entry
+When: Quiz on Thursday at 7pm
+Good for: Teams of two to six, and £5 happy hour drinks
+Where: 161–165 Borough High Street, SE1 1HR
+Button: Visit the website | https://belushis.com/london-bridge/
+```
+
+**The bar under St Christopher's Village hostel, open to everyone, not just guests.** On Thursdays from 7pm it hosts **Funky Bunch Trivia**, a free quiz with music, film and sport rounds and prizes, for teams of two to six. If you arrive alone, ask a table that is short of players. Monday is karaoke from 10pm, Saturday has live music from 7.30pm, and happy hour runs 4pm to 7pm Monday to Friday with most drinks at £5.
 
 For a bed with a social bar attached, our [London hostels guide](/articles/best-hostels-london/) says which hostels are built for meeting people and which are quiet.
 
@@ -132,9 +188,18 @@ For a bed with a social bar attached, our [London hostels guide](/articles/best-
 
 *Zoo Bar, 13–17 Bear Street, WC2H 7AQ · Sunday, Tuesday, Thursday, Friday and Saturday, 8pm · from £17.50*
 
+```venue-card
+Price: From £17.50
+When: Sun, Tue, Thu, Fri and Sat, 8pm
+Good to know: Over 18s, with a physical passport or licence
+Dress code: Smart casual, no sportswear or flip-flops
+Where: Zoo Bar, 13–17 Bear Street, WC2H 7AQ
+Button: Book tickets | https://londonpubcrawl.co.uk/central-london-pub-crawl
+```
+
 **A guided crawl through four bars and a club, with a free shot at each and drinks deals all night.** You meet the guides in orange lanyards at Zoo Bar near Leicester Square, and the night ends at a club, sometimes one as big as Heaven or Ministry of Sound. It is for people who want a loud night with a group straight away. The same company runs crawls in Shoreditch and Camden.
 
-**Over 18s only, with a physical passport or driving licence; a photo on your phone is refused.** Dress is smart casual, with no sportswear or flip-flops. Tickets are cheapest [booked on the London Pub Crawl site](https://londonpubcrawl.co.uk/central-london-pub-crawl); a few are sold on the door at full price. Our [London pub crawls guide](/articles/london-pub-crawls/) compares it with the other crawls and the historic pub walks.
+**A photo of your ID on your phone is refused.** Tickets are cheapest on the London Pub Crawl site; a few are sold on the door at full price. Our [London pub crawls guide](/articles/london-pub-crawls/) compares it with the other crawls and the historic pub walks.
 
 ---
 
@@ -144,6 +209,14 @@ For a bed with a social bar attached, our [London hostels guide](/articles/best-
 
 *Soho, Chelsea, Shoreditch, London Bridge and Clapham · membership, plus your own food and drink*
 
+```venue-card
+Price: Membership, plus your own food and drink
+When: Dinner on Wednesday and Friday at 7pm
+Good for: Four to six others, matched by a quiz
+Where: Soho, Chelsea, Shoreditch, London Bridge, Clapham
+Button: See dates | https://timeleft.com/london/
+```
+
 **An app that books you onto a table with strangers matched by personality**, after a short quiz. You pick the night; Timeleft picks the restaurant and the group, and the app shows the venue shortly before. London's schedule:
 
 - **Dinners**, Wednesdays and Fridays at 7pm, with four to six others
@@ -152,15 +225,24 @@ For a bed with a social bar attached, our [London hostels guide](/articles/best-
 - **Coffee**, Saturdays at 3pm, with a singles version at the same time
 - **Walks**, Sundays at 3pm in Chelsea
 
-**Booking needs a Timeleft membership**, a subscription that covers every event while it is active; the app shows the price before you pay, and you pay for your own meal. Upcoming dates are on [Timeleft's London page](https://timeleft.com/london/).
+**Booking needs a Timeleft membership**, a subscription that covers every event while it is active; the app shows the price before you pay, and you pay for your own meal.
 
 ### Siena Society: a Thursday dinner with strangers
 
 *Restaurants across London · Thursday 7.30pm · £9.99 a seat, plus your own food and drink*
 
-**A dinner club for making friends, where most guests arrive alone.** A short quiz asks your age, your languages and what you like to talk about; Siena seats people of a similar age who share a language, books the restaurant and emails you the address on the Wednesday. You say "Siena" at the door and sit down with the table for about two hours. Afterwards you pick anyone you would like to see again, and if they pick you too and book the same Thursday, you are seated together. The next dinners are on 10 and 17 December 2026 and 7 and 21 January 2027.
+```venue-card
+Price: £9.99 a seat, plus your own food and drink
+When: Thursday 7.30pm
+Takes: About two hours
+Where: Restaurants across London
+Booking: ahead | Closes 23:59 on the Tuesday before
+Button: Book a seat | https://sienasociety.com/winter
+```
 
-**Until 15 January 2027 a seat is free for anyone spending the winter on their own:** email hi@sienasociety.com and Siena replies with a code to book any dinner. You still pay for your meal, and there is no dinner on 24 or 31 December. Booking closes at 23:59 on the Tuesday before each dinner; book on [Siena Society's winter page](https://sienasociety.com/winter).
+**A dinner club for making friends, where most guests arrive alone.** A short quiz asks your age, your languages and what you like to talk about; Siena seats people of a similar age who share a language, books the restaurant and emails you the address on the Wednesday. You say "Siena" at the door and sit down with the table. Afterwards you pick anyone you would like to see again, and if they pick you too and book the same Thursday, you are seated together. The next dinners are on 10 and 17 December 2026 and 7 and 21 January 2027.
+
+**Until 15 January 2027 a seat is free for anyone spending the winter on their own:** email hi@sienasociety.com and Siena replies with a code to book any dinner. You still pay for your meal, and there is no dinner on 24 or 31 December.
 
 If you would rather eat alone and talk to the chef, our guide to [eating alone in London](/articles/eating-alone-london/) lists the counters that take one.
 
@@ -172,19 +254,44 @@ If you would rather eat alone and talk to the chef, our guide to [eating alone i
 
 *Venues across London · seasons from £7 a week*
 
-**Social sports leagues that take you on your own and put you in a team with others who signed up alone.** Volleyball, netball, football, dodgeball, touch rugby and more, at levels from beginner to competitive; mixed volleyball is six-a-side with at least two women on court. It suits someone staying for a couple of months or longer. **You pay for the whole season before it starts**, and GO Mammoth sends the fixtures a week ahead. Sign up on the [GO Mammoth volleyball page](https://www.gomammoth.co.uk/volleyball/london/) or through its other sports.
+```venue-card
+Price: From £7 a week
+Good for: A stay of a couple of months or longer
+Sports: Volleyball, netball, football and dodgeball
+Where: Venues across London
+Booking: ahead | Pay for the whole season first
+Button: Sign up | https://www.gomammoth.co.uk/volleyball/london/
+```
+
+**Social sports leagues that take you on your own and put you in a team with others who signed up alone.** Volleyball, netball, football, dodgeball, touch rugby and more, at levels from beginner to competitive; mixed volleyball is six-a-side with at least two women on court. GO Mammoth sends the fixtures a week ahead.
 
 ### London Bouldering Socials
 
 *City Bouldering, White City and Stratford · from £9.50 including shoes*
 
-**A Meetup group that climbs together several nights a week at a discounted rate.** Mondays at 7pm is a **beginners' club at White City Bouldering** on Ariel Way with an instructor (£14.95). Wednesdays at 7pm there is a beginners' session at **City Bouldering Stratford**, 234 High Street, E15, and a social climb for people who have bouldered before at White City (both £9.50, against a usual £17 plus £4.50 for shoes). Sundays at 6pm, **Routes & Roots** is a weekly social for Black and POC climbers at Stratford, also £9.50. **RSVP on the [group's Meetup page](https://www.meetup.com/london-climbing-meetup-group/) by 6.30pm on the day** to get the group rate.
+```venue-card
+Price: From £9.50 including shoes
+When: Mon and Wed 7pm, Sunday 6pm
+Good for: Beginners, on Mondays with an instructor
+Where: White City and Stratford
+Booking: ahead | RSVP by 6.30pm on the day
+Button: RSVP on Meetup | https://www.meetup.com/london-climbing-meetup-group/
+```
+
+**A Meetup group that climbs together several nights a week at a discounted rate.** Mondays at 7pm is a **beginners' club at White City Bouldering** on Ariel Way with an instructor (£14.95). Wednesdays at 7pm there is a beginners' session at **City Bouldering Stratford**, 234 High Street, E15, and a social climb for people who have bouldered before at White City (both £9.50, against a usual £17 plus £4.50 for shoes). Sundays at 6pm, **Routes & Roots** is a weekly social for Black and POC climbers at Stratford, also £9.50. The RSVP gets you the group rate.
 
 ### Outdooraholics day hikes out of London
 
 *Saturdays and Sundays · £31 to £36, return train included*
 
-**Guided group walks in the Chilterns, the Surrey Hills, Kent and along the coast**, with the return train from London included. Each listing gives the distance, climb and grade: a beginners' hike to Ivinghoe Beacon is 16km over about five hours. Most members are in their 20s to 40s and many come on their own. Book on the [Outdooraholics Meetup page](https://www.meetup.com/outdooraholics/).
+```venue-card
+Price: £31 to £36, return train included
+When: Saturdays and Sundays
+Where: The Chilterns, Surrey Hills, Kent and the coast
+Button: Book on Meetup | https://www.meetup.com/outdooraholics/
+```
+
+**Guided group walks in the Chilterns, the Surrey Hills, Kent and along the coast**. Each listing gives the distance, climb and grade: a beginners' hike to Ivinghoe Beacon is 16km over about five hours. Most members are in their 20s to 40s and many come on their own.
 
 ---
 
@@ -192,9 +299,17 @@ If you would rather eat alone and talk to the chef, our guide to [eating alone i
 
 ### InterNations London
 
+```venue-card
+Price: Free basic membership, plus a ticket per event
+When: Monthly, in the evening
+Good for: People who have moved to a new country
+Where: Bars across central London
+Button: See events | https://www.internations.org/london-expats
+```
+
 *Monthly evening events in bars across central London*
 
-**A network for people who have moved to a new country, with an official social every month.** The next official events are on 4 December 2026 at The Fable by Drake&Morgan in the City and on 11 December 2026 at Stereo in Covent Garden. Joining as a basic member is free; basic members buy a ticket for each event in advance, linked from the [InterNations London page](https://www.internations.org/london-expats).
+**A network with an official social every month.** The next official events are on 4 December 2026 at The Fable by Drake&Morgan in the City and on 11 December 2026 at Stereo in Covent Garden. Basic members buy each ticket in advance.
 
 ### More ways in
 
