@@ -77,37 +77,70 @@ Valentine's Day is the same Sunday as England v France, so allow extra time on t
 
 *45 Southwark Street, SE1 9HP · closed Mondays · [book a table](https://flatironsquare.co.uk/book-a-table)*
 
+```venue-card
+Screens: 19, and a 16-foot one in the Taproom
+What to eat: Souvlaki, Korean fried chicken or pizza
+Opening times: Noon to midnight Wed to Sat, 8pm Sunday
+Closed: Mondays
+Where: 45 Southwark Street, SE1 9HP · London Bridge
+Booking: ahead | Sign up for early access
+Button: Book a table | https://flatironsquare.co.uk/book-a-table
+```
+
 ![The bar under a railway arch at Flat Iron Square, with a rugby match on the screen above the taps](../../assets/articles/best-sports-bars-london/flat-iron-square.jpg)
 
 *Flat Iron Square, London Bridge.*
 
-A yard of railway arches and street-food stalls under the Shard that calls itself "London's Home of Sport": 19 HD screens and a 16-foot screen in the Taproom, with rugby on the fixtures list alongside the football. The food comes from the traders: Greek souvlaki, Korean fried chicken and New York-style pizza slices.
+A yard of railway arches and street-food stalls under the Shard that calls itself "London's Home of Sport", with rugby on the fixtures list alongside the football. The screens are HD. The food comes from the traders: the souvlaki is Greek and the pizza is New York-style, by the slice.
 
-**What decides a visit:** it recommends booking, and has a [Six Nations 2027 page](https://flatironsquare.co.uk/6-nations-2027/) where you sign up for early access to tickets and table bookings. It is open 12pm to midnight Wednesday to Saturday and 12pm to 8pm on Sundays, so the Sunday games fit.
+**The early access** covers tickets and table bookings, and the sign-up is on its [Six Nations 2027 page](https://flatironsquare.co.uk/6-nations-2027/). The Sunday games fit inside its opening hours.
 
 ### Boxpark, Shoreditch, Wembley and Croydon
 
 *Shoreditch: 2–10 Bethnal Green Road, E1 6GY · [rugby fixtures and tickets](https://www.boxpark.co.uk/sports-bar/where-to-watch-rugby)*
 
-Food halls built from shipping containers, with big screens over communal tables. Boxpark's rugby page lists the Six Nations games one by one, each marked "Sound on", with a ticket for each match.
+```venue-card
+Screens: Big screens over communal tables
+Commentary: Sound on for every listed match
+Refunds: None
+Where: 2–10 Bethnal Green Road, E1 6GY · Shoreditch
+Also at: Wembley and Croydon
+Booking: ticket | One for each match, through Eventbrite
+Button: Book tickets | https://www.boxpark.co.uk/sports-bar/where-to-watch-rugby
+```
 
-**What decides a visit:** you buy a ticket rather than book a table, through Eventbrite, and tickets are not refundable.
+Food halls built from shipping containers. Boxpark's rugby page lists the Six Nations games one by one, and **you buy a ticket rather than book a table**.
 
 ### BOX Piccadilly, Shaftesbury Avenue
 
 *21–23 Shaftesbury Avenue, W1D 7EF · [book a table](https://www.theboxbar.co.uk/bars/london-piccadilly/bookings)*
 
-A sports bar of 33 screens over three floors by Piccadilly Circus, with room for 550. It shows rugby among the football, F1 and NFL, and plays the commentary on key fixtures.
+```venue-card
+Screens: 33 over three floors
+Commentary: On for key fixtures
+Opening times: Noon to midnight, Saturday 11am to 2am
+Where: 21–23 Shaftesbury Avenue, W1D 7EF · Piccadilly Circus
+Booking: ahead | Online, for the England games
+Button: Book a table | https://www.theboxbar.co.uk/bars/london-piccadilly/bookings
+```
 
-**What decides a visit:** book online for the England games. It is open 12pm to midnight Sunday to Friday and 11am to 2am on Saturdays.
+A sports bar with room for 550, which shows rugby among the football, F1 and NFL.
 
 ### Greenwood, Victoria
 
 *170 Victoria Street, SW1E 5LB · [book a table](https://www.sportlondon.com/book)*
 
-The flagship of Sport London's six sports pubs: more than 30 screens and a 150-inch LED wall, with matches shown sound on. Sport London lists the Six Nations games on its site, starting with Ireland v England on 5 February.
+```venue-card
+Screens: More than 30, and a 150-inch LED wall
+Commentary: Sound on
+Where: 170 Victoria Street, SW1E 5LB · Victoria
+Booking: ahead | Online, by match
+Button: Book a table | https://www.sportlondon.com/book
+```
 
-**What decides a visit:** bookings are taken online by match, and it gets busy on big match days, so book.
+The flagship of Sport London's six sports pubs. Sport London lists the Six Nations games on its site, starting with Ireland v England on 5 February.
+
+**It gets busy on big match days**, so book.
 
 ## Where to watch with Irish fans
 
@@ -115,41 +148,69 @@ The flagship of Sport London's six sports pubs: more than 30 screens and a 150-i
 
 *21–22 Maiden Lane, WC2E 7NA · walk-in only at weekends*
 
+```venue-card
+Screens: 18 around the building
+The crowd: Irish, and big for the Six Nations
+Closing time: 10pm on Sundays
+Where: 21–22 Maiden Lane, WC2E 7NA · Covent Garden
+Booking: nobookings | At weekends, so arrive early
+```
+
 ![Drinkers at the bar of the Porterhouse, seen from the gallery above, among copper vessels and racks of bottles](../../assets/articles/six-nations-london/porterhouse-covent-garden-bar.jpg)
 
 *The Porterhouse, Covent Garden. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:Inside_the_Porterhouse.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-Irish-owned, founded in Dublin, and in Covent Garden since 2000: several bars over several floors, brass and copper everywhere, and 18 screens around the building. It calls itself a rugby pub, and says the Six Nations always brings a big crowd.
+Irish-owned, founded in Dublin, and in Covent Garden since 2000: several bars over several floors, with brass and copper everywhere. It calls itself a rugby pub.
 
-**What decides a visit:** it takes **no bookings on Saturdays or Sundays**, which is when most of the matches are, so arrive well before kick-off. It closes at 10pm on Sundays.
+**Saturdays and Sundays are when most of the matches are**, so be there well before kick-off.
 
 ### The Faltering Fullback, Finsbury Park
 
 *19 Perth Road, N4 3HB · Finsbury Park station*
 
+```venue-card
+Screens: Outdoors too, in a tiered garden
+The crowd: Irish, singing "Ireland's Call"
+What to eat: Thai food
+Where: 19 Perth Road, N4 3HB · Finsbury Park
+Booking: nobookings | Arrive early for Ireland games
+```
+
 ![Inside the Faltering Fullback: a bicycle, a guitar and sports shirts hanging from the ceiling over wooden tables](../../assets/articles/best-sports-bars-london/the-faltering-fullback.jpg)
 
 *The Faltering Fullback, Finsbury Park.*
 
-A family-run Irish pub on a side street, owned by a Limerick family and home to London's Limerick GAA community. Out back is a garden built upwards in tiers, with outdoor screens. On match days The Infatuation says the pub sings "Ireland's Call" and you will struggle for a seat. The kitchen serves Thai food.
-
-**What decides a visit:** there is no booking system on its site, so arrive early for Ireland games.
+A family-run Irish pub on a side street, owned by a Limerick family and home to London's Limerick GAA community. The garden out back is built upwards. On match days The Infatuation says you will struggle for a seat.
 
 ### Gibney's, Old Street
 
 *Basement, 70–74 City Road, EC1Y 2BJ · [Gibney's site](https://www.daffodilmulligan.com/gibneys)*
 
-The Irish bar beneath Richard Corrigan's Daffodil Mulligan, set up with the family behind Gibney's of Malahide: dark wood, red leather, five big screens and Guinness, Beamish and its own Gibney's stout.
+```venue-card
+Screens: Five big ones
+What to drink: Guinness, Beamish or Gibney's own stout
+Opening times: 2pm Wed to Fri and Sun, noon Sat
+Closed: Mondays, and from 9pm on Sundays
+Where: Basement, 70–74 City Road, EC1Y 2BJ · Old Street
+Booking: ahead | Suits the Friday-night games
+Button: Visit the bar's site | https://www.daffodilmulligan.com/gibneys
+```
 
-**What decides a visit:** it takes bookings, which suits the Friday-night games. It is closed on Mondays, opens at 2pm Wednesday to Friday and on Sundays (closing at 9pm), and at noon on Saturdays.
+The Irish bar beneath Richard Corrigan's Daffodil Mulligan, set up with the family behind Gibney's of Malahide. The room is dark wood and red leather.
 
 ### The Sheephaven Bay, Camden
 
 *2 Mornington Street, NW1 7QD · Mornington Crescent station*
 
-An Irish locals' pub off Camden High Street, with a conservatory, a beer garden and seven screens for sport. It has a regular Guinness tap beside an extra-cold one, and staff ask which you want.
+```venue-card
+Screens: Seven
+What to drink: Guinness, regular or extra-cold
+Outside: A beer garden
+Arrive: Well before kick-off on big match days
+Where: 2 Mornington Street, NW1 7QD · Mornington Crescent
+```
 
-**What decides a visit:** on big match days it fills up well before kick-off.
+An Irish locals' pub off Camden High Street, with a conservatory. The two Guinness taps are side by side, and staff ask which you want.
 
 ## Where to watch in south-west London
 
@@ -157,33 +218,62 @@ An Irish locals' pub off Camden High Street, with a conservatory, a beer garden 
 
 *41 Jews Row, SW18 1TB · Wandsworth Town station · [the pub's site](https://www.theship.co.uk/)*
 
-A Young's pub on the Thames that shows the international rugby on screens inside and out; the Evening Standard counted 13, including a cinema screen, for the World Cup.
+```venue-card
+Screens: Inside and out
+The setting: On the Thames
+Where: 41 Jews Row, SW18 1TB · Wandsworth Town
+Booking: ahead | For England weekends
+Button: Visit the pub's site | https://www.theship.co.uk/
+```
 
-**What decides a visit:** book for an England weekend.
+A Young's pub that shows the international rugby. The Evening Standard counted 13 screens, including a cinema screen, for the World Cup.
 
 ### The Alma, Wandsworth
 
 *499 Old York Road, SW18 1TF · Wandsworth Town station · [the pub's site](https://www.almawandsworth.com/)*
 
-A large Victorian Young's pub built around a low island bar, which says it shows every Six Nations match.
+```venue-card
+What's on: Every Six Nations match
+The room: Victorian, round a low island bar
+Where: 499 Old York Road, SW18 1TF · Wandsworth Town
+Booking: ahead | Rugby bookings on its site
+Button: Visit the pub's site | https://www.almawandsworth.com/
+```
 
-**What decides a visit:** it takes rugby bookings on its site.
+A large Young's pub, and the promise to show every match is its own.
 
 ### The Orange Tree, Richmond
 
 *45 Kew Road, TW9 2NQ · opposite Richmond station · [the pub's site](https://www.orangetreerichmond.co.uk/)*
 
-A Young's pub hotel by Richmond station, where England fans eat before the train on to Twickenham and others watch on the screens. The Evening Standard names it the pub for Scotland fans, which makes Saturday 13 March its biggest day.
+```venue-card
+Best for: England home days, before the train
+The crowd: England fans, and Scotland's
+Biggest day: Saturday 13 March
+Where: 45 Kew Road, TW9 2NQ · opposite Richmond station
+Button: Visit the pub's site | https://www.orangetreerichmond.co.uk/
+```
 
-**What decides a visit:** it sells itself as the pre-match stop on England's home days, and as a screen for every other match.
+A Young's pub hotel where England fans eat before the train on to Twickenham and others watch on the screens. The Evening Standard names it the pub for Scotland fans, and England v Scotland is on 13 March.
+
+It sells itself as the pre-match stop on England's home days, and as a screen for every other match.
 
 ### Famous Three Kings, West Kensington
 
 *171 North End Road, W14 9NL · West Kensington station · [the pub's site](https://www.famousthreekings.co.uk/)*
 
-A sports pub of more than 30 screens, including a 140-inch one, showing Sky Sports and TNT Sports. The Evening Standard calls it the pub for Wales fans.
+```venue-card
+Screens: More than 30, one of them 140-inch
+The crowd: Wales fans
+Channels: Sky Sports and TNT Sports
+Where: 171 North End Road, W14 9NL · West Kensington
+Booking: ahead | Name your match when you book
+Button: Visit the pub's site | https://www.famousthreekings.co.uk/
+```
 
-**What decides a visit:** when you book, write your match in the Special Requests box, so you are seated in view of the right screen.
+It is the Evening Standard that calls this sports pub the one for Wales fans.
+
+**Write your match in the Special Requests box** when you book, so you are seated in view of the right screen.
 
 ## Before you go
 
