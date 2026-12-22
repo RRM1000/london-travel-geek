@@ -215,7 +215,7 @@ const breadcrumbs = [
     padding: 0.65rem 0.9rem;
     font: inherit;
     border: 1px solid var(--line-strong, #cbc2b2);
-    border-radius: 0.6rem;
+    border-radius: 8px;
     background: var(--surface, #fff);
     color: var(--ink, #0e1b2c);
   }
@@ -228,7 +228,7 @@ const breadcrumbs = [
   :global(.plaques-filters button) {
     font: inherit; font-size: 0.82rem;
     padding: 0.28rem 0.7rem 0.28rem 0.5rem;
-    border-radius: 999px;
+    border-radius: 6px;
     border: 1px solid var(--line-strong, #cbc2b2);
     background: var(--surface, #fff);
     color: var(--ink, #0e1b2c);
@@ -240,11 +240,10 @@ const breadcrumbs = [
     border: 1px solid rgb(0 0 0 / 0.25);
     display: inline-block;
   }
-  /* A light tint of the accent, not a solid fill - a solid dark/red chip
-     read as harsh once several were active at once. */
+  /* Ink fill for "switched on", as everywhere else on the site. */
   :global(.plaques-filters button[aria-pressed="true"]) {
-    background: rgb(214 57 47 / 0.12); color: var(--accent, #d6392f);
-    border-color: var(--accent, #d6392f); font-weight: 600;
+    background: var(--ink, #0e1b2c); color: #fff;
+    border-color: var(--ink, #0e1b2c); font-weight: 600;
   }
   :global(.plaques-filters button.is-star) {
     border-color: var(--highlight, #f2a93b); color: var(--amber-ink, #8a5a0d);
@@ -262,7 +261,7 @@ const breadcrumbs = [
     margin: 0; padding: 0.25rem; list-style: none;
     background: var(--surface, #fff);
     border: 1px solid var(--line-strong, #cbc2b2);
-    border-radius: 0.6rem;
+    border-radius: 8px;
     box-shadow: 0 12px 32px rgb(14 27 44 / 0.16);
     max-height: 19rem; overflow-y: auto;
   }
@@ -272,7 +271,7 @@ const breadcrumbs = [
   :global(.plaques-suggest button) {
     display: flex; gap: 0.5rem; align-items: baseline;
     width: 100%; text-align: left; font: inherit; font-size: 0.88rem;
-    padding: 0.42rem 0.55rem; border: 0; border-radius: 0.4rem;
+    padding: 0.42rem 0.55rem; border: 0; border-radius: 6px;
     background: none; color: var(--ink, #0e1b2c); cursor: pointer;
   }
   :global(.plaques-suggest button:hover),
@@ -296,7 +295,7 @@ const breadcrumbs = [
 
   .plaques-legend {
     border: 1px solid var(--line, #e2dbcf);
-    border-radius: 0.6rem;
+    border-radius: 8px;
     background: var(--surface, #fff);
     padding: 0.15rem 0.8rem;
   }
@@ -337,7 +336,7 @@ const breadcrumbs = [
   .area-chip {
     display: inline-flex; align-items: center; gap: 0.35rem;
     font: inherit; font-size: 0.82rem; font-weight: 600;
-    padding: 0.25rem 0.65rem; border-radius: 999px;
+    padding: 0.25rem 0.65rem; border-radius: 6px;
     border: 1px solid var(--accent, #d6392f);
     background: rgb(214 57 47 / 0.12); color: var(--accent, #d6392f);
     cursor: pointer;
@@ -351,7 +350,7 @@ const breadcrumbs = [
   .reset-btn {
     display: inline-flex; align-items: center;
     font: inherit; font-size: 0.82rem; font-weight: 600;
-    padding: 0.25rem 0.7rem; border-radius: 999px;
+    padding: 0.25rem 0.7rem; border-radius: 6px;
     border: 1px solid var(--line-strong, #cbc2b2);
     background: var(--surface, #fff); color: var(--muted, #5a6a7d);
     cursor: pointer;
@@ -360,20 +359,20 @@ const breadcrumbs = [
 
   .plaques-viewtoggle {
     display: inline-flex; border: 1px solid var(--line-strong, #cbc2b2);
-    border-radius: 999px; padding: 0.15rem; gap: 0.15rem;
+    border-radius: 6px; padding: 0.15rem; gap: 0.15rem;
   }
   .plaques-viewtoggle button {
     font: inherit; font-size: 0.82rem; font-weight: 600;
-    padding: 0.28rem 0.85rem; border: 0; border-radius: 999px;
+    padding: 0.28rem 0.85rem; border: 0; border-radius: 6px;
     background: none; color: var(--muted, #5a6a7d); cursor: pointer;
   }
   .plaques-viewtoggle button[aria-pressed="true"] {
-    background: rgb(214 57 47 / 0.12); color: var(--accent, #d6392f);
+    background: var(--ink, #0e1b2c); color: #fff;
   }
 
   .plaques-map {
     height: min(72vh, 40rem);
-    border-radius: 0.9rem;
+    border-radius: 10px;
     border: 1px solid var(--line, #e2dbcf);
     overflow: hidden;
     background: var(--surface-strong, #f0ebe2);
@@ -388,7 +387,7 @@ const breadcrumbs = [
 
   .plaques-list {
     border: 1px solid var(--line, #e2dbcf);
-    border-radius: 0.9rem;
+    border-radius: 10px;
     background: var(--surface, #fff);
     padding: 0.6rem 0.9rem 0.9rem;
   }
@@ -400,7 +399,7 @@ const breadcrumbs = [
   }
   .plaques-list-head select {
     font: inherit; margin-left: 0.4rem;
-    border: 1px solid var(--line-strong, #cbc2b2); border-radius: 0.4rem;
+    border: 1px solid var(--line-strong, #cbc2b2); border-radius: 6px;
     background: var(--surface, #fff); color: var(--ink, #0e1b2c);
     padding: 0.15rem 0.4rem;
   }
@@ -431,7 +430,7 @@ const breadcrumbs = [
   .plaques-list-more {
     display: block; width: 100%; margin-top: 0.7rem;
     font: inherit; font-weight: 600; padding: 0.6rem;
-    border: 1px dashed var(--line-strong, #cbc2b2); border-radius: 0.6rem;
+    border: 1px dashed var(--line-strong, #cbc2b2); border-radius: 8px;
     background: var(--surface-strong, #f0ebe2); color: var(--ink, #0e1b2c);
     cursor: pointer;
   }
@@ -448,7 +447,7 @@ const breadcrumbs = [
     font: inherit; font-size: 0.85rem; text-align: left; width: 100%;
     padding: 0.5rem 0.7rem;
     border: 1px solid var(--line, #e2dbcf);
-    border-radius: 0.6rem;
+    border-radius: 8px;
     background: var(--surface, #fff);
     color: var(--ink, #0e1b2c);
     cursor: pointer;
@@ -462,7 +461,7 @@ const breadcrumbs = [
   /* Leaflet chrome, restyled to the site's own tokens. :global() because
      Leaflet builds these nodes at runtime, outside Astro's scoping. */
   :global(.plaques-map .leaflet-popup-content-wrapper) {
-    border-radius: 0.7rem;
+    border-radius: 8px;
     box-shadow: 0 2px 6px rgb(14 27 44 / 0.12), 0 12px 32px rgb(14 27 44 / 0.18);
   }
   :global(.plaque-pop) { font-family: inherit; max-width: 17rem; padding: 0.15rem 0.1rem; }
