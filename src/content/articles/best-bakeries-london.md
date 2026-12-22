@@ -98,101 +98,176 @@ Seven of the ten are new entries: Arôme, August, Chatsworth, Don't Tell Dad, Fr
 
 *The queue · Cited by 4 sources · Good Food Guide 2026*
 
-An independent bakery at 44 Peckham Road in Camberwell, with a second site in Deptford Market Yard. Fridays and Saturdays get very busy, and the bakery's own FAQ recommends allowing at least 30 minutes to queue.
+```venue-card
+What to order: A sandwich on long-fermented bread
+Price: £6 to £8 for a pastry and coffee
+Best time: After 10.30am and before 11am
+Closed: Mondays
+Where: 44 Peckham Road, Camberwell
+Booking: walk-in | Queue; pre-order three working days ahead
+```
+
+An independent bakery with a second site in Deptford Market Yard. Fridays and Saturdays get very busy, and the bakery's own FAQ recommends allowing at least 30 minutes to queue.
 
 **Sandwiches and pastries** are the trade: thick fillings on its own long-fermented bread, changing weekly, plus laminated viennoiserie and a rotating list of tarts and buns.
 
-**£, walk-in, closed Monday.** Most of the counter is out when it opens at 8am, and the weekend specials and sandwiches follow around 10.30am. Arrive before 11am for the best choice, or pre-order for collection at least three working days ahead. There are three small tables outside and no indoor seating.
+Most of the counter is out when it opens at 8am, and the weekend specials and sandwiches follow around 10.30am. Arrive before 11am for the best choice. Pre-orders are for collection. There are three small tables outside and no indoor seating.
 
 ### Eric's, East Dulwich
 
 *Open Thursday to Saturday · Cited by 3 sources · Good Food Guide 2026*
 
+```venue-card
+What to order: A wholemeal and emmer croissant
+Price: £6 to £8 for a pastry and coffee
+Open: Thursday to Saturday, until sold out
+Best time: Early on Friday or Saturday
+Where: East Dulwich
+Booking: walk-in
+```
+
 An East Dulwich bakery run by Helen Evans, formerly of Flor, and named on the national fifty.
 
-Order the **laminated pastries**. The croissants are made with wholemeal and emmer flour, and the savouries include an aubergine and fermented fava bean swirl; there are also pain au chocolat and cinnamon buns, and sourdough and sandwiches on it. It serves only filter coffee.
+The **laminated pastries** are the thing to order. The savouries include an aubergine and fermented fava bean swirl; there are also pain au chocolat and cinnamon buns, and sourdough and sandwiches on it. It serves only filter coffee.
 
-**£, walk-in, and go early.** By late morning the pastry case is picked over; by early afternoon it is largely gone.
+By late morning the pastry case is picked over; by early afternoon it is largely gone.
 
-
-> ⚠️ **Open Thursday to Saturday only.** Thursday is bread and sandwiches, without the full pastry range; Friday and Saturday have both, from 8am and 9am until sold out.
+> ⚠️ **Thursday is bread and sandwiches,** without the full pastry range. Friday and Saturday have both, from 8am and 9am.
 
 ### Arôme Bakery, Covent Garden
 
 *French technique, East Asian flavours · Cited by 2 sources · Good Food Guide 2026*
 
+```venue-card
+What to order: Honey butter toast, miso bacon escargot
+Price: £6 to £8 for a pastry and coffee
+Style: French technique, East Asian flavours
+Seating: Limited
+Where: 9 Mercer Street; also Marylebone
+Booking: walk-in
+```
+
 ![Rows of egg custard tarts with glossy yellow filling in fluted pastry cases, on wire racks on a wooden bakery counter](../../assets/articles/best-bakeries-london/arome-bakery.jpg)
 *Egg tarts at Arôme.*
 
-A bakery café at 9 Mercer Street, founded by Singaporean restaurateur Ellen Chew and French-born pâtissier Alix André. There is a second site at 27 Duke Street in Marylebone, and a Bread & Ice Cream counter at 90–92 Shaftesbury Avenue selling baked goods and soft serve.
+A bakery café founded by Singaporean restaurateur Ellen Chew and French-born pâtissier Alix André. There is a second site at 27 Duke Street in Marylebone, and a Bread & Ice Cream counter at 90–92 Shaftesbury Avenue selling baked goods and soft serve.
 
-Order the **honey butter toast**, a take on Japanese shokupan milk bread, and the **miso bacon escargots**. Also on the counter: hotdog croissants with Japanese BBQ sauce, gula melaka coconut buns, pandan and matcha pastries and egg tarts in a laminated shell.
+The **honey butter toast** is a take on Japanese shokupan milk bread. Also on the counter: hotdog croissants with Japanese BBQ sauce, gula melaka coconut buns, pandan and matcha pastries and egg tarts in a laminated shell.
 
-**£, walk-in.** The Mercer Street café has limited seating, and everything is also sold to take away.
+Everything is also sold to take away.
 
 ### E5 Bakehouse, Hackney
 
 *Under the railway arches · Cited by 3 sources · Good Food Guide 2026*
 
-**Sourdough baked under the London Fields arches**, with a café attached and **flour sold by the bag**.
+```venue-card
+What to order: Hackney Wild sourdough, or a croissant
+Price: £6 to £8 for a pastry and coffee
+To take home: Flour by the bag
+Busiest: Saturdays, when the market is on
+Where: Under the London Fields arches
+Booking: walk-in | The queue moves quickly
+```
 
 The grain is ground on site: the croissants use three heritage flours and raw cultured butter, and the **Hackney Wild** sourdough is sold beside the flour it is made from. The café does soup, sourdough sandwiches and seasonal specials, with currant buns, florentines and rye cookies always on. There are also branches in Poplar and Hackney Wick, and a bakery school in the arch.
 
-**£, walk-in.** The counter queue is permanent but moves quickly; busiest on a Saturday when the market is on.
+The counter queue is permanent.
 
 ### August Bakery, Battersea
 
 *Opened late 2024 · Cited by 3 sources · Good Food Guide 2026*
 
+```venue-card
+What to order: A sourdough loaf or focaccia sandwich
+Price: £6 to £8 for a pastry and coffee
+Best time: Before mid-morning at weekends
+Closed: Mondays
+Where: Battersea
+Booking: walk-in | Almost nowhere to sit
+```
+
 Run by Harry Robins and Florrie Beard, who began by delivering loaves and pastries by cargo bike from a Putney flat and crowdfunded the shop, which opened in December 2024.
 
 **Sourdough**, sweet seasonal buns and **focaccia sandwiches** are the offer. The bread is sold by the loaf and goes by mid-morning at weekends, and the pastry case is picked over well before that.
-
-**£, walk-in, closed Monday.** Almost nowhere to sit.
 
 ### Don't Tell Dad, Queen's Park
 
 *Bakery and restaurant · Cited by 1 source · Good Food Guide 2026*
 
+```venue-card
+What to order: Brown-butter maple challah doughnut
+Price: £ at the counter, more to sit down
+Daytime: Bakery, with weekday sandwiches
+Evening: Restaurant and wine bar
+Where: Queen's Park
+Booking: walk-in | For pastries; book a table in the evening
+```
+
 A bakery by day and a restaurant and wine bar by night, in one Queen's Park room.
 
 Head baker Keren Sternberg makes the **brown-butter maple challah doughnuts** and a bergamot sfogliatella. There are sandwiches on weekday lunchtimes, pies at weekends and seasonal small plates in the evening.
-
-**£ at the counter, more if you sit down.** Walk-in for pastries; book for a table in the evening.
 
 ### Fred Bakery, Oxford Circus
 
 *Warm all day · Cited by 1 source · Good Food Guide 2026*
 
-Fred has bakeries at 52–53 Margaret Street, Oxford Circus, and 1 Northington Street, Holborn, with a third coming on Thayer Street in Marylebone. Oxford Circus opens 7.30am to 6pm on weekdays and 8.30am to 6pm at weekends.
+```venue-card
+What to order: Pistachio pain au chocolat
+Price: £6 to £8 for a pastry and coffee
+Opening times: Mon–Fri 7.30am to 6pm, Sat–Sun 8.30am to 6pm
+Good for: Pastries warm all day
+Where: 52–53 Margaret Street; also Holborn
+Booking: walk-in
+```
+
+Fred has bakeries at 52–53 Margaret Street, Oxford Circus, and 1 Northington Street, Holborn, with a third coming on Thayer Street in Marylebone.
 
 **Pastries and coffee** rather than a full bread operation: almond croissants, a pistachio pain au chocolat, a tiramisu croissant, cinnamon rolls and cruffins.
-
-**£, walk-in.**
 
 ### Chatsworth Bakehouse, Crystal Palace
 
 *Savoury · Cited by 2 sources · Good Food Guide 2026*
 
+```venue-card
+What to order: Focaccia sandwich, or pizza by the slice
+Price: £6 to £8 for a pastry and coffee
+Open: Wed–Fri 12.30pm to 4pm, Sat 11am to 4pm
+Closed: Sunday to Tuesday
+Where: Crystal Palace
+Booking: walk-in | Or pre-order for pick-up
+```
+
 **Sian Evans and Tom Mathews started with lockdown loaves for neighbours**; the Good Food Guide says you know you are near when you spot the queue.
 
 **Focaccia sandwiches and pizza by the slice** are the savoury draw, with malted-milk maritozzi and pumpkin spiced doughnuts, and sourdough as the foundation. There is a pre-order pick-up at 120a and a walk-in site a few doors down.
-
-**£, walk-in, and open Wednesday to Friday 12.30pm–4pm and Saturday 11am–4pm only.** It is closed Sunday, Monday and Tuesday, which catches people out.
 
 ### Suba Bakery, Walthamstow
 
 *African and Asian influences · Cited by 3 sources · Good Food Guide 2026*
 
+```venue-card
+What to order: Mango baobab danish
+Price: £6 to £8 for a pastry and coffee
+Best time: Early, as the pastry case empties fast
+Other sites: Spitalfields and Upper Clapton
+Where: Walthamstow
+Booking: walk-in
+```
+
 Pa Modou came to Walthamstow from the Gambia by way of Hackney, and his African- and Asian-inflected bakes are why Suba is on the national fifty.
 
-The croissants are glazed with mango syrup; there are **bantu buns** fragrant with caraway, the signature **mango baobab danish** with cardamom cream, and a Japanese egg mayo sandwich. There are also branches in Spitalfields and Upper Clapton.
-
-**£, walk-in.** Small counter; the pastry case empties fast.
+The croissants are glazed with mango syrup; there are **bantu buns** fragrant with caraway, the signature **mango baobab danish** with cardamom cream, and a Japanese egg mayo sandwich. The counter is small.
 
 ### Lucky Yu Bakery, Walthamstow
 
 *British-Cantonese · Cited by 1 source · Good Food Guide 2026*
+
+```venue-card
+What to order: Pineapple bun
+To take home: Sesame soy congee sourdough
+Opening times: The baker's own schedule
+Where: A home bakery in Walthamstow
+```
 
 A micro-bakery run by Hai Lin Leung from her Walthamstow home alongside a full-time medical career, so it works to her own schedule.
 
@@ -210,81 +285,132 @@ Not in the 2026 fifty.
 
 *Go early · Cited by 4 sources*
 
+```venue-card
+What to order: Bacon and maple croissant
+Price: £6 to £8 for a pastry and coffee
+Best time: Before 11am, for the full pastry range
+Good for: Breakfast, brunch and lunch
+Where: Islington; also Hackney and Victoria Park
+Booking: walk-in
+```
+
 ![A thick laminated pastry roll on a brown paper bag, cut open to show its many layers wrapped around a mushroom filling](../../assets/articles/best-bakeries-london/pophams.jpg)
 *A pastry at Pophams.*
 
-**Pastries at the counter and a small kitchen behind it**, so it works for breakfast and lunch.
+The **bacon and maple croissant** is the dish Pophams is known for, and the laminated pastries around it are made in the room. A small kitchen behind the counter runs a short brunch menu, and there is fresh pasta at some sites in the evening.
 
-The **bacon and maple croissant** is the dish Pophams is known for, and the laminated pastries around it are made in the room. The kitchen runs a short brunch menu, and there is fresh pasta at some sites in the evening.
-
-**£, walk-in.** Islington is the original; there are sites in Hackney and Victoria Park. Get there before eleven for the full pastry range.
+Islington is the original.
 
 ### Jolene, Newington Green
 
 *Bakery and restaurant · Cited by 2 sources*
 
+```venue-card
+What to order: Sourdough, from flour milled in-house
+Price: £ at the counter
+Good for: A short seasonal menu at a table
+Where: Newington Green; also Shoreditch, Islington, Hornsey Road
+Booking: walk-in | For bread; book for a table
+```
+
 **A bakery and restaurant milling its own flour**, from grain sourced from British farms and ground in-house.
 
 **Sourdough** from that flour is the foundation, with pastries and a short seasonal menu alongside.
 
-**£ at the counter.** Newington Green is the original; there are sites on Redchurch Street, Colebrooke Row in Islington and Hornsey Road. Walk-in for bread, book for a table.
+Newington Green is the original; there are sites on Redchurch Street, Colebrooke Row in Islington and Hornsey Road.
 
 ### Dusty Knuckle, Dalston
 
 *A social enterprise · Cited by 1 source*
 
+```venue-card
+What to order: A thick-cut sourdough sandwich
+Price: £6 to £8 for a pastry and coffee
+Best time: Lunch for sandwiches, early for bread
+Good for: Supporting a social enterprise
+Where: A railway arch in Dalston; also Harringay
+Booking: walk-in
+```
+
 **Bread and sandwiches from a bakery that runs a training programme for young people facing barriers to work.**
 
 The **sandwiches on their own sourdough** are what people queue for: thick-cut and heavily filled. The bread is sold by the loaf alongside.
 
-**£, walk-in.** Dalston is the original railway-arch site; there is a Harringay branch. Go at lunch for the sandwich, early for the bread.
+Dalston is the original site.
 
 ### Little Bread Pedlar, Bermondsey
 
 *Wholesale and retail*
 
-A bakery in Arch 4–6, Spa Business Park, Dockley Road, Bermondsey, that supplies restaurants wholesale and has a counter of its own. It also has shops in Primrose Hill and Chalk Farm.
+```venue-card
+What to order: A croissant
+Price: £6 to £8 for a pastry and coffee
+Open: Friday to Sunday, 8am to 2pm
+Other shops: Primrose Hill and Chalk Farm
+Where: Arch 4–6, Dockley Road, Bermondsey
+Booking: walk-in
+```
+
+A bakery in Arch 4–6, Spa Business Park, Dockley Road, Bermondsey, that supplies restaurants wholesale and has a counter of its own.
 
 **Sourdough, viennoiserie and cakes** made in the arch behind the shop. The croissants are the counter's strength and the loaves are what the wholesale trade is built on.
-
-**£, walk-in.** The Bermondsey counter is open Friday to Sunday, 8am to 2pm.
 
 ### Fortitude Bakehouse, Bloomsbury
 
 *Small and excellent · Cited by 3 sources*
 
+```venue-card
+What to order: Cardamom bun
+Price: £6 to £8 for a pastry and coffee
+Best time: Mid-afternoon, when it is quietest
+Seating: A handful of seats
+Where: A couple of minutes from Russell Square
+Booking: walk-in
+```
+
 ![Trays of pain au chocolat, sugar-dusted morning buns and cinnamon swirls on a bakery counter, with a baker in an apron working behind it](../../assets/articles/best-bakeries-london/fortitude-bakehouse.jpg)
 *The counter at Fortitude Bakehouse.*
 
-**A small Bloomsbury bakehouse a couple of minutes from Russell Square.**
+**Pastries, buns and cakes** are made in the room, and there is coffee. The **cardamom buns** and the seasonal tarts are what regulars come back for, and the range is deliberately short.
 
-**Pastries, buns and cakes** made in the room, with coffee and a handful of seats. The **cardamom buns** and the seasonal tarts are what regulars come back for, and the range is deliberately short.
-
-**£, walk-in.** Tiny, so it fills at lunchtime with people from the surrounding museums and colleges. Quietest mid-afternoon.
+It is tiny, so it fills at lunchtime with people from the surrounding museums and colleges.
 
 ### Tarn, Archway
 
 *UK-grown grain · Cited by 1 source*
 
-A bakery and café at 83 Hazellville Road, N19, on the Archway side of Highgate, open Tuesday to Saturday: bread, pastry and a short menu.
+```venue-card
+What to order: Laminated pastries, or a lunchtime sandwich
+Price: £6 to £8 for a pastry and coffee
+Open: Tue 8.30am to 2pm, Wed–Sat 8am to 3pm
+Good to know: Baked with UK-grown grain
+Where: 83 Hazellville Road, N19
+Booking: walk-in
+```
+
+A bakery and café on the Archway side of Highgate, with bread, pastry and a short menu.
 
 **Sourdough and laminated pastries** through the morning, with **sandwiches on their own bread** at lunch. The range is short on purpose, and what is there is made that day.
-
-**£, walk-in.** Open Tuesday 8.30am to 2pm and Wednesday to Saturday 8am to 3pm.
 
 ### Sourdough Sophia, Crouch End
 
 *Cruffins · Cited by 2 sources*
 
-Started as a lockdown home bakery and now has seven London shops. The Crouch End shop is at 4 Topsfield Parade, Tottenham Lane, open Monday to Saturday 8am to 4.30pm and Sunday 9am to 4.30pm.
+```venue-card
+What to order: Sourdough, and a cruffin
+Price: £6 to £8 for a pastry and coffee
+Opening times: Mon–Sat 8am to 4.30pm, Sun 9am to 4.30pm
+Busiest: Saturday mornings
+Where: 4 Topsfield Parade, Tottenham Lane
+Booking: walk-in
+```
+
+Started as a lockdown home bakery and now has seven London shops.
 
 **Sourdough** is the foundation and the name, with **laminated pastries and filled buns** beside it. The bread is long-fermented and the crust is the selling point.
 
-**£, walk-in.** Busiest on a Saturday morning.
-
 ![The frontage of Sourdough Sophia bakery with pavement seating](../../assets/articles/best-bakeries-london/sourdough-sophia.jpg)
 *Sourdough Sophia, Crouch End. Photo: [Keith Page](https://commons.wikimedia.org/w/index.php?curid=196207114), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
-
 
 ---
 
@@ -308,11 +434,18 @@ Five bakeries carried by two or more independent sources.
 
 ### Peggy Porschen, Belgravia
 
+```venue-card
+What to order: Seasonal cake from the counter
+Opening times: Mon–Thu 8.30am to 5pm, Fri–Sat to 6pm, Sun 9am to 5.30pm
+Breakfast and brunch: 8.30am to 3.30pm
+Payment: Cards only
+Where: 116 Ebury Street, SW1W 9QQ
+Booking: walk-in | Set-menu teas are bookable
+```
+
 ![The pink Peggy Porschen shopfront on a corner, its windows and doorway framed by dense floral displays](../../assets/articles/best-bakeries-london/peggy-porschen.jpg)
 
-**A pink shopfront framed by floral displays**, redressed seasonally, at 116 Ebury Street, SW1W 9QQ.
-
-There is a patisserie counter of seasonal cakes and an all-day breakfast and brunch menu, walk-in only, served 8.30am to 3.30pm. Set-menu morning and afternoon teas are bookable. It opens Monday to Thursday 8.30am to 5pm, Friday and Saturday to 6pm, and Sunday 9am to 5.30pm, and takes cards only.
+**A pink shopfront framed by floral displays**, redressed seasonally. The breakfast and brunch menu is walk-in only; the set-menu teas are in the morning and the afternoon.
 
 ### Buns from Home, many branches
 
@@ -320,9 +453,16 @@ There is a patisserie counter of seasonal cakes and an all-day breakfast and bru
 
 *Chain · mostly central and west*
 
+```venue-card
+What to order: Cinnamon bun
+Best time: Early, for a particular bun
+Good for: When Eric's is shut or Toad has sold out
+Where: Many branches, mostly central and west
+```
+
 Started a month into the first lockdown, when founder Barney baked pastries for neighbours from his mother's kitchen in Notting Hill, and now **a chain across central London** including Charing Cross Road, Leadenhall Market, Canary Wharf, King's Cross station and Camden Market.
 
-The cinnamon buns are large and generously filled, the flavours rotate, and you are rarely more than a few stops from a branch. It is the fallback when Eric's is shut or Toad has sold out.
+The cinnamon buns are large and generously filled, the flavours rotate, and you are rarely more than a few stops from a branch.
 
 > ⚠️ **Favourites sell out.** The bakery bakes fresh through the day and says that coming earlier is the best way to get a particular bun.
 
@@ -334,15 +474,29 @@ The cinnamon buns are large and generously filled, the flavours rotate, and you 
 
 *Golborne Road · since 1984*
 
+```venue-card
+What to order: Pastéis de nata
+Good for: Lower prices than central London
+Payment: Cash moves the queue faster
+Where: Golborne Road
+Booking: walk-in | Order at the counter
+```
+
 **Pastéis de nata** with scorched tops and shattering pastry, at a fraction of what central London charges. Trading since 1984.
 
-Golborne Road is the north end of Portobello, past the antiques, in the Portuguese community that has been on this street for decades. Order at the counter and take it standing.
+Golborne Road is the north end of Portobello, past the antiques, in the Portuguese community that has been on this street for decades. You take it standing.
 
 ### Beigel Bake, Brick Lane
 
 *Open 24 hours*
 
-**Salt beef beigels at any hour of the day or night**, for a few pounds, from a counter open 24 hours.
+```venue-card
+What to order: Salt beef beigel
+Price: Under £8
+Opening times: 24 hours
+Where: Brick Lane
+Booking: walk-in | Counter service
+```
 
 The other Brick Lane beigel shop a few doors down has a long-running rivalry with this one. Try both.
 
@@ -354,15 +508,21 @@ The other Brick Lane beigel shop a few doors down has a long-running rivalry wit
 
 *Doughnuts*
 
+```venue-card
+What to order: Crème brûlée doughnut
+Price: £6 to £8 for a pastry and coffee
+Best time: Before midday at weekends
+Closed: Mondays
+Where: Borough Market, and across London
+Booking: walk-in
+```
+
 **The crème brûlée doughnut is blowtorched in front of you.** It started as one Borough Market stall and now has bakeries and baking schools across London, including Borough Market, Leicester Square, South Kensington, King's Cross and Granary Square.
 
 The **doughnuts** are the whole business: filled to order with vanilla custard, salted caramel or seasonal fillings. Bread and pastries alongside, and a **baking school** in the same building.
 
-**£, walk-in, closed Monday.** Borough Market is busy by midday at weekends; go early.
-
 ![A sugar-dusted doughnut with a honeycomb shard on a blue plate](../../assets/articles/best-bakeries-london/bread-ahead.jpg)
 *The doughnuts at Bread Ahead. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/35138538481), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
-
 
 ---
 
@@ -372,25 +532,39 @@ The **doughnuts** are the whole business: filled to order with vanilla custard, 
 
 *Swedish*
 
-**A tiny Swedish bakery on Rose Street**, down an alley off Covent Garden.
+```venue-card
+What to order: Kanelbullar, or a slice of prinsesstårta
+Price: £6 to £8 for a pastry and coffee
+Opening times: Mon–Fri 9am to 6.30pm, Sat 10am to 6.30pm
+Closed: Sundays
+Where: Rose Street, Covent Garden
+Booking: walk-in | Seats about six
+```
+
+**A tiny Swedish bakery** down an alley off Covent Garden.
 
 **Kanelbullar** — the cardamom-heavy Swedish cinnamon bun, a different thing from the American version — plus **prinsesstårta**, the green marzipan-domed princess cake, and semlor in season. Everything is made in the basement below the shop.
 
-**£, walk-in.** It seats about six, so most people take it away. Open Monday to Friday 9am–6.30pm and Saturday 10am–6.30pm; closed Sunday.
+Most people take it away.
 
 ### Lina Stores, Soho
 
 *Italian · since 1944*
 
+```venue-card
+What to order: Fresh pasta, sold by weight
+Price: ££ at the deli
+Good for: Cured meats, cheese, oils and tinned fish
+Where: Brewer Street, Soho
+Booking: walk-in | For the shop; the restaurants take bookings
+```
+
 **The mint-green Brewer Street deli, open since 1944**, now with restaurants attached.
 
-A **fresh pasta counter** with the pasta made daily and sold by weight, plus a full Italian deli: cured meats, cheese, oils and tinned fish. The restaurants came later than the shop.
-
-**££ at the deli.** Walk-in for the shop; the restaurants take bookings.
+The pasta is made daily. The restaurants came later than the shop.
 
 ![The green-tiled corner shopfront of Lina Stores on Brewer Street](../../assets/articles/best-bakeries-london/lina-stores.jpg)
 *Lina Stores, Brewer Street. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/48224733512), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
-
 
 ---
 
