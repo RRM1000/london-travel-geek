@@ -76,7 +76,15 @@ The **Fried Chicken Championships** was held in January 2026: four judges, five 
 
 *£ · Holles Street, W1 · 2 min from Oxford Circus · Champion, Fried Chicken Championships 2026*
 
-**It won on the 20Ft Hot Chicken Burger,** and no editorial list names it. It trades from a joint kitchen with Black Bear Burger at Market Halls Oxford Street on Holles Street, just behind Oxford Street, and from the same pairing at Market Halls Paddington.
+```venue-card
+What to order: 20Ft Hot Chicken Burger
+Price: Under £15 a head
+Kitchen shared with: Black Bear Burger
+Second counter: Market Halls Paddington
+Where: Market Halls, Holles Street, 2 min from Oxford Circus
+```
+
+**It won on the 20Ft Hot Chicken Burger,** and no editorial list names it. It trades from a joint kitchen with Black Bear Burger at Market Halls Oxford Street, just behind Oxford Street, and from the same pairing at Paddington.
 
 ![Fried chicken tenders on branded chicken shop paper beside crinkle-cut fries and a rice bowl under a thick orange sauce, on a metal tray](../../assets/articles/best-fried-chicken-london/20ft-fried-chicken.jpg)
 
@@ -86,35 +94,61 @@ The **Fried Chicken Championships** was held in January 2026: four judges, five 
 
 *£–££ · King's Cross · Joint second, Fried Chicken Championships 2026 · Cited by 7 sources*
 
+```venue-card
+What to order: Fried chicken sandwich and a sour cocktail
+Price: Up to £30 a head
+Opening times: Thu–Sat noon to 10pm, Sun noon to 8pm
+Closed: Monday to Wednesday
+Good to know: Eat-in only
+Where: Corner Corner, Canada Water
+Booking: walk-in
+```
+
 ![A spread of Chick'N'Sours dishes on a wooden board - a fried chicken sandwich, hot-sauced wings, seasoned fries, watermelon salad and dipping sauces](../../assets/articles/best-fried-chicken-london/chick-n-sours-spread.jpg)
 
 *A Chick'N'Sours spread.*
 
-**Go to Corner Corner in Canada Water**, a food hall with a bar, live music, outdoor seating and a working vertical farm. Chick'N'Sours serves fried chicken and sour cocktails there, with cocktails on tap; it is eat-in only and walk-ins are welcome. The spread in our photo is a fried chicken sandwich, wings in hot sauce, seasoned fries and a watermelon salad.
+**Go to Corner Corner in Canada Water**, a food hall with a bar, live music, outdoor seating and a working vertical farm. The cocktails are on tap. The spread in our photo is a fried chicken sandwich, wings in hot sauce, seasoned fries and a watermelon salad.
 
-**It is open Thursday to Saturday from noon to 10pm and Sunday from noon to 8pm, and closed Monday to Wednesday.** The brand also cooks in other venues as residencies and runs delivery kitchens across London, but its own site lists Corner Corner as the place to visit.
+The brand also cooks in other venues as residencies and runs delivery kitchens across London, but its own site lists Corner Corner as the place to visit.
 
 ### Butchies — joint second, and the tenders beat the burger
 
 *£ · Shoreditch · Joint second, Fried Chicken Championships 2026 · Cited by 8 sources*
 
+```venue-card
+What to order: Tenders, with extra dips
+Price: Under £15 a head
+Known for: Buttermilk-fried chicken sandwiches
+Other sites: Market Halls Canary Wharf and Victoria
+Where: 22 Rivington Street, Shoreditch
+```
+
 ![Six buttermilk-fried chicken tenders on a metal tray lined with Butchies branded paper, with a cup of cheese fries and mayonnaise sachets](../../assets/articles/best-fried-chicken-london/butchies-tenders.jpg)
 
 *Butchies' tenders, Shoreditch.*
 
-Tied with Chick'N'Sours on points, and it won the championship's Bloggers' Choice Award with its kimchi honey butter tenders. It is known for buttermilk-fried **chicken sandwiches**, but Time Out says **the tenders are the better order**. Besides Shoreditch (22 Rivington Street), there are kitchens at Market Halls Canary Wharf and Market Halls Victoria.
+Tied with Chick'N'Sours on points, and it won the championship's Bloggers' Choice Award with its kimchi honey butter tenders. Time Out says **the tenders are a better order** than the sandwiches, so for chicken tenders in London this is the one to try first.
 
-They arrive with house BBQ sauce as standard. Order extra dips; skip the blue cheese, which Time Out describes as watery. For chicken tenders in London, this is the one to try first: Time Out rates them above the sandwich, and the kimchi honey butter tenders won the championship's Bloggers' Choice Award.
+They arrive with house BBQ sauce as standard. Skip the blue cheese dip, which Time Out describes as watery.
 
 ### Fortune Fried Chicken — third place, in a market stall
 
 *£ · Old Spitalfields Market, Horner Square, E1 6EW · Third, Fried Chicken Championships 2026*
 
-**Third in the championship, from a counter in Old Spitalfields Market.** It is a sister brand of the Indian restaurant Gunpowder, and the judged dish was the **Nam Jim chicken tenders**: Thai, sharp and hot rather than American and sweet.
+```venue-card
+What to order: Nam Jim chicken tenders
+Price: Under £15 a head
+Opening times: The market's hours
+Where: Old Spitalfields Market, Horner Square, E1 6EW
+Booking: none | Walk up to the counter
+```
+
+**Third in the championship.** It is a sister brand of the Indian restaurant Gunpowder, and the judged dish was the **Nam Jim chicken tenders**: Thai, sharp and hot rather than American and sweet.
 
 Like the champion, it appears on no editorial list.
 
-Walk up to the counter. **The market's hours are its hours**, and our [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) passes the door.
+Our [Shoreditch and Spitalfields walk](/articles/shoreditch-spitalfields-walk/) passes the door.
 
 ---
 
@@ -126,31 +160,55 @@ Walk up to the counter. **The market's hours are its hours**, and our [Shoreditc
 
 *£ · 14 Little Newport Street, WC2H 7JJ · 1 min from Leicester Square · Cited by 7 sources*
 
+```venue-card
+What to order: Popcorn chicken with plum and chilli
+Price: Under £15 a head
+Good for: Takeaway
+Where: 14 Little Newport Street, WC2H 7JJ, 1 min from Leicester Square
+Booking: walk-in | Usually a queue, which moves fast
+```
+
 ![A paper bag of Taiwanese popcorn chicken held in one hand on a busy street, with wooden chopsticks pushed into it](../../assets/articles/best-fried-chicken-london/good-friend-popcorn-chicken.jpg)
 
 *Good Friend, Little Newport Street.*
 
 **Seven independent sources — five mastheads and two YouTube channels — name this Taiwanese counter, more than anything else in the city.** No judge has given it anything.
 
-**Popcorn chicken** is the order: boneless, bite-size, fried dark, then shaken with a seasoning from a bar of **up to twelve powders**. Plum and chilli is the one two sources single out.
+**Popcorn chicken** is boneless, bite-size, fried dark, then shaken with a seasoning from a bar of **up to twelve powders**. Plum and chilli is the one two sources single out.
 
-**There is nearly always a queue out of the yellow shopfront, and it moves fast.** Takeaway is the norm.
+The queue runs out of the yellow shopfront.
 
 ### Morley's — the chicken shop the critics actually name
 
 *£ · Branches across London · Cited by 8 sources*
 
+```venue-card
+What to order: The spicy wings
+Price: Under £15 a head
+Good for: A late order, or a cheap meal
+Seating: Takeaway rather than restaurant
+Where: Branches from Edmonton to Brick Lane
+```
+
 It started in Sydenham, south London, and now runs from **Edmonton to Finsbury Park to Brick Lane**. Eater dates the company to 1985 and counts more than 30 franchises, mostly south of the river.
 
-A branch is a chicken shop with red neon signage, a brightly lit interior and late opening hours, according to Eater, and the draw is price: cheap fried chicken and sticky barbecue ribs. **The spicy wings are the order**, fried in a peppery spice mix, and the one Time Out says it keeps coming back for. It is a takeaway rather than a restaurant, so it suits a late order or a cheap meal on the way home.
+A branch is a chicken shop with red neon signage, a brightly lit interior and late opening hours, according to Eater, and the draw is price: cheap fried chicken and sticky barbecue ribs. **The spicy wings** are fried in a peppery spice mix, and are the order Time Out says it keeps coming back for.
 
 ### Chick King — Tottenham, and worth the journey
 
 *£ · 755 High Road, N17 8AH · Cited by 4 sources*
 
+```venue-card
+What to order: Wings or strips, with chips
+Price: Under £15 a head
+Seating: None, takeaway only
+Where: 755 High Road, N17 8AH, 2 min from White Hart Lane
+Booking: none
+```
+
 A Tottenham takeaway that four sources treat as a destination. The chicken stays crunchy without turning greasy, and is seasoned without going salty.
 
-**Order the wings or strips**, bathed in buttermilk and coated in the house eight-spice blend, with chips. The rest of the board is peri peri chicken and a chicken fillet burger, which Eater singles out for its size. **There is nothing to book and nowhere to sit**: it is a shopfront on the High Road, two minutes from White Hart Lane station.
+**The wings and strips** are bathed in buttermilk and coated in the house eight-spice blend. The rest of the board is peri peri chicken and a chicken fillet burger, which Eater singles out for its size.
 
 ![Fried chicken pieces, some crumbed red and some plain, piled over chips in a takeaway box with a pot of red sauce](../../assets/articles/best-fried-chicken-london/chick-king.jpg)
 
@@ -160,25 +218,50 @@ A Tottenham takeaway that four sources treat as a destination. The chicken stays
 
 *£ · 147 Eagle Yard Arch, Walworth, SE1 6SP · Cited by 4 sources*
 
-**The five-piece Dominican fried chicken plate** comes with plantain and a pile of chicharrónes, and is a lot of food. The batter is thick and deeply crunchy. Squeeze the lemon over it and ask for the house chilli sauce.
+```venue-card
+What to order: Five-piece Dominican fried chicken plate
+Price: Under £15 a head
+Good for: Groups
+Where: 147 Eagle Yard Arch, Walworth, SE1 6SP
+```
 
-An Elephant and Castle railway arch, good for groups, and cheap.
+**The Dominican fried chicken plate** comes with plantain and a pile of chicharrónes, and is a lot of food. The batter is thick and deeply crunchy. Squeeze the lemon over it and ask for the house chilli sauce.
+
+It is in an Elephant and Castle railway arch.
 
 ### Coqfighter — five sites, and it takes bookings
 
 *£–££ · Liverpool Street, Soho, King's Cross, Finsbury Park and Canary Wharf · Cited by 4 sources*
 
+```venue-card
+What to order: The original sandwich, £11.75
+Price: Up to £30 a head
+Wings: £10 for six
+Express lunch: £12.75, Mon–Fri noon to 3pm
+Good for: Groups, or sitting down without a queue
+Where: Liverpool Street, Soho, King's Cross, Finsbury Park, Canary Wharf
+Booking: ahead | Takes bookings
+```
+
 Named by the Evening Standard, SquareMeal, Secret London and Hungry Soles.
 
-The breast is brined overnight and twice-fried in a house flour blend, then built into a **sandwich at £11.75** on a sesame bun. The original comes with sambal mayo, Korean glaze and pink onions; the Nashville version is hot-dipped in Nashville oil and finished with slaw and chipotle mayo. **Wings are £10 for six**, tossed in a sauce of your choice: a sweet and spicy Korean glaze, a Malaysian laksa butter, or a Thai butter finished with toasted rice and lime. There is also half a chicken, marinated 24 hours and basted in the house sauces, at £13.75.
+The breast is brined overnight and twice-fried in a house flour blend, then built into a **sandwich** on a sesame bun. The original comes with sambal mayo, Korean glaze and pink onions; the Nashville version is hot-dipped in Nashville oil and finished with slaw and chipotle mayo. **Wings** are tossed in a sauce of your choice: a sweet and spicy Korean glaze, a Malaysian laksa butter, or a Thai butter finished with toasted rice and lime. There is also half a chicken, marinated 24 hours and basted in the house sauces, at £13.75.
 
-Five London sites, all by a mainline or Tube station (Canary Wharf is inside Market Halls), and it takes bookings, which almost nothing else here does. Express lunch is **Monday to Friday, noon to 3pm**: a fried chicken sandwich and a side for £12.75. It is the one to pick for a group, or to sit down without queueing.
+Five London sites, all by a mainline or Tube station (Canary Wharf is inside Market Halls). Almost nothing else here takes bookings. The express lunch is a fried chicken sandwich and a side.
 
 ### Smoking Goat — the wings that are not really fried chicken
 
 *££ · 64 Shoreditch High Street, E1 6JJ · Cited by 3 sources*
 
-A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chicken guide. Sweet, sour and crunchy. It is a proper dining room rather than a counter, so this is the one on the list for dinner. It is mostly walk-in, with a limited number of bookings for groups of up to 15.
+```venue-card
+What to order: Chilli fish sauce wings
+Price: £15 to £30 a head
+Good for: Dinner in a proper dining room
+Where: 64 Shoreditch High Street, E1 6JJ
+Booking: walk-in | A few bookings, for groups up to 15
+```
+
+A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chicken guide. They are sweet, sour and crunchy. This is the one on the list for dinner, as it is a restaurant rather than a counter.
 
 ![Glazed chicken wings on a pink oval plate, scattered with coriander, sliced red chilli and shallot in a pool of orange fish sauce dressing](../../assets/articles/best-fried-chicken-london/smoking-goat-wings.jpg)
 
@@ -188,21 +271,39 @@ A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chic
 
 *££ · 53 Lexington Street, W1F 9AS · Cited by 3 sources*
 
-The order is **Taiwanese fried chicken in hot sauce**, or the **chilli lime fried chicken steak** if you want a slab. The batter is light, with a sharp vinegary hot sauce over the top. There is also a fried chicken bao.
+```venue-card
+What to order: Taiwanese fried chicken in hot sauce
+Price: £15 to £30 a head
+Good for: Eating alone, at the counter
+Kitchen closed: Mon–Thu, 3pm to 5pm
+Where: 53 Lexington Street, W1F 9AS
+Booking: nobookings | Walk-ins only
+```
 
-**Order two portions.** This is the original BAO, on Lexington Street since 2015 and a Michelin Bib Gourmand winner for nine years. Counter seating suits eating alone. **Walk-ins only**; the kitchen shuts between 3pm and 5pm Monday to Thursday.
+Order the **chilli lime fried chicken steak** if you want a slab. The batter is light, with a sharp vinegary hot sauce over the top. There is also a fried chicken bao.
+
+**Order two portions.** This is the original BAO, on Lexington Street since 2015 and a Michelin Bib Gourmand winner for nine years.
 
 ### Chick and Beers — Korean, in New Malden
 
 *£ · 282 Burlington Road, New Malden, KT3 4NL · Cited by 3 sources*
 
+```venue-card
+What to order: Sticky nuggets
+Price: Under £15 a head
+Opening times: Tue–Sun 4.30pm to 8.45pm, also Sat 1.15pm to 3.45pm
+Closed: Mondays
+Where: 282 Burlington Road, New Malden, KT3 4NL
+Button: Visit the website | https://www.chickandbeers.uk/
+```
+
 ![A metal tray of Korean fried chicken wings glazed and topped with crisp fried shallots, on newspaper](../../assets/articles/best-fried-chicken-london/chick-and-beers-wings.jpg)
 
 *Chick and Beers, New Malden.*
 
-Family-owned. The chicken is **double-fried**, and **sticky nuggets** are the order.
+It is family-owned, and the chicken is **double-fried**.
 
-It is a shopfront on Burlington Road, not the High Street where Imone sits, and takes collection and delivery orders on [its own site](https://www.chickandbeers.uk/). **Closed Mondays.** Tuesday to Sunday it is open 4.30pm to 8.45pm, with an extra Saturday session from 1.15pm to 3.45pm.
+It is a shopfront on Burlington Road, not the High Street where Imone sits, and takes collection and delivery orders on its own site.
 
 ---
 
