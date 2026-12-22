@@ -63,21 +63,40 @@ The Scotch Egg Challenge is a judged cook-off founded by the publican Oisín Rog
 
 *86 Fulham Road, SW3 6HR · South Kensington · Cited by 1 source · Scotch Egg Challenge winner 2022 · [book a table](https://www.sevenrooms.com/explore/thehuntersmoon/reservations/create/search/)*
 
-Oliver Marlowe and Hugh Beatson-Hird won the 2022 Challenge with a "Golden Egg": a Burford Brown egg in sausage meat with cured foie gras and white truffle, crumbed in panko, finished with gold leaf and served with truffle mayonnaise. That was a competition piece. The egg on the pub's menu now is **mutton and leek**.
+```venue-card
+The egg: Mutton and leek
+Opening times: From noon every day
+Closed: 24 to 26 December 2026
+Good for: Bar snacks all day, Monday to Saturday
+Where: 86 Fulham Road, SW3 6HR · South Kensington
+Booking: easy
+Button: Book a table | https://www.sevenrooms.com/explore/thehuntersmoon/reservations/create/search/
+```
 
-It calls itself a countryside pub and dining room, with rustic decor and bar snacks served all day Monday to Saturday, a short walk along Fulham Road from South Kensington station. **What decides a visit:** it opens at noon every day and closes from 24 to 26 December 2026, reopening on 27 December.
+Oliver Marlowe and Hugh Beatson-Hird won the 2022 Challenge with a "Golden Egg": a Burford Brown egg in sausage meat with cured foie gras and white truffle, crumbed in panko, finished with gold leaf and served with truffle mayonnaise. That was a competition piece, not the egg on the pub's menu now.
+
+It calls itself a countryside pub and dining room, with rustic decor, a short walk along Fulham Road from South Kensington station.
 
 ### Holborn Dining Room
 
 *252 High Holborn, WC1V 7EN · Holborn · Cited by 3 sources · Scotch Egg Challenge 2022, third · [the restaurant's site](https://holborndiningroom.com/)*
 
+```venue-card
+The egg: With herb mayonnaise and celeriac remoulade
+Price: £18, the most expensive on this page
+Seating: Red leather banquettes and two copper-topped bars
+Where: 252 High Holborn, WC1V 7EN · Holborn
+Booking: ahead | It's a starter in a hotel brasserie
+Button: Visit the website | https://holborndiningroom.com/
+```
+
 ![Two halves of a Scotch egg on a white plate with a pot of mustard sauce, the yolks soft and orange](../../assets/articles/best-scotch-eggs-london/scotch-egg-cut-open-pub.jpg)
 
 *A Scotch egg cut open. Photo: [Ewan Munro](https://commons.wikimedia.org/wiki/File:Draft_House,_Tower_Bridge,_London_(8050544942).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-The brasserie of the Rosewood hotel, with its own Pie Room, placed in the Challenge twice: Nokx Majozi's spiced beef and pork egg came **third in 2022**, and its 2019 entry was the most liked on social media. Hot Dinners and Eater London both list it. On the current menu the Scotch egg comes with **herb mayonnaise and celeriac remoulade, at £18**, the most expensive on this page.
+The brasserie of the Rosewood hotel, with its own Pie Room, placed in the Challenge twice: Nokx Majozi's spiced beef and pork egg came **third in 2022**, and its 2019 entry was the most liked on social media. Hot Dinners and Eater London both list it.
 
-A grand room of reclaimed oak, antique mirrors and red leather banquettes, with two copper-topped bars and a gin bar of more than 300 gins. **What decides a visit:** this is a starter in a hotel brasserie, so book rather than drop in.
+A grand room of reclaimed oak and antique mirrors, with a gin bar of more than 300 gins.
 
 ## The most named
 
@@ -85,69 +104,128 @@ A grand room of reclaimed oak, antique mirrors and red leather banquettes, with 
 
 *181 Piccadilly, W1A 1ER · Green Park or Piccadilly Circus · Cited by 7 sources · no booking*
 
-Fortnum & Mason says it **invented the Scotch egg in 1738**, as something for coach travellers leaving Piccadilly. Its Traditional Scotch Egg is **£4.50**: a free-range egg in British outdoor-reared pork with a homemade breadcrumb coat, about 160g. Boxes of four are £24.95. Time Out's readers named it, and five of the YouTube and TikTok creators read for this page filmed it, more than any other egg.
+```venue-card
+The egg: Traditional, in outdoor-reared pork
+Price: £4.50, or £24.95 for four
+Opening times: Mon–Sat 10am to 8pm, Sun noon to 6pm
+Christmas hours: 9am to 10pm, 14 to 23 December 2026
+Where: 181 Piccadilly, W1A 1ER · Green Park or Piccadilly Circus
+Booking: none | Sold in the food hall, lower ground floor
+```
 
-The eggs are sold from the food hall on the lower ground floor, which also has the pork pies and a butcher. See our [Fortnum & Mason guide](/articles/fortnum-and-mason-guide/) for the rest of the store. **What decides a visit:** the shop is open 10am to 8pm Monday to Saturday and noon to 6pm on Sunday, and 9am to 10pm from 14 to 23 December 2026.
+Fortnum & Mason says it **invented the Scotch egg in 1738**, as something for coach travellers leaving Piccadilly. Its Traditional Scotch Egg is a free-range egg in British outdoor-reared pork with a homemade breadcrumb coat, about 160g. Time Out's readers named it, and five of the YouTube and TikTok creators read for this page filmed it, more than any other egg.
+
+The food hall also has the pork pies and a butcher. See our [Fortnum & Mason guide](/articles/fortnum-and-mason-guide/) for the rest of the store.
 
 ### The Harwood Arms
 
 *Walham Grove, SW6 1QP · Fulham Broadway · Cited by 5 sources · [the pub's site](https://www.harwoodarms.com/)*
 
+```venue-card
+The egg: Venison, or Glamorgan vegetarian
+Price: £12
+Opening times: Lunch Fri–Sun, dinner Mon–Sat
+Closed: 24 to 26 December 2026
+Where: Walham Grove, SW6 1QP · Fulham Broadway
+Booking: ahead | Tables open 90 days ahead
+Button: Visit the pub's site | https://www.harwoodarms.com/
+```
+
 ![A Scotch egg cut in half, showing a soft egg yolk inside sausage meat and a breadcrumb coating, served with a small pot of sauce](../../assets/articles/classic-british-food-london/the-harwood-arms-scotch-egg.jpg)
 
 *A Scotch egg, served hot.*
 
-The **venison Scotch egg, £12**, is the dish the sources name this pub for, from the Standard in 2012 to Hot Dinners' gastropub guide in January 2026 and a TikTok in December 2026. There is a **Glamorgan vegetarian Scotch egg** at the same price. The Harwood is the one pub in London with a Michelin star, and game runs through the whole menu; Brett Graham of The Ledbury is a director.
+The **venison egg** is the dish the sources name this pub for, from the Standard in 2012 to Hot Dinners' gastropub guide in January 2026 and a TikTok in December 2026. The Harwood is the one pub in London with a Michelin star, and game runs through the whole menu; Brett Graham of The Ledbury is a director.
 
-It is a backstreet pub off Fulham Broadway, and the egg is on the snacks menu. **What decides a visit:** lunch is only on Friday, Saturday and Sunday, dinner Monday to Saturday, and tables open 90 days ahead. Closed 24 to 26 December 2026. More in our [gastropubs guide](/articles/best-gastropubs-london/).
+It is a backstreet pub off Fulham Broadway, and the egg is on the snacks menu. More in our [gastropubs guide](/articles/best-gastropubs-london/).
 
 ### The Ginger Pig
 
 *Three Crown Square, Borough Market, SE1 1TL · London Bridge · Cited by 4 sources · no booking*
 
+```venue-card
+The egg: Traditional, in homemade sausage meat, eaten cold
+Price: £5.50
+Opening times: Tue–Sat 9am to 5pm, Sun 10am to 3pm
+Closed: Monday
+Where: Three Crown Square, Borough Market, SE1 1TL · London Bridge
+Booking: none
+```
+
 ![Glass counter stacked with sausage rolls, Scotch eggs and pork pies at The Ginger Pig in Borough Market](../../assets/articles/best-market-stalls-london/the-ginger-pig.jpg)
 
 *Sausage rolls and Scotch eggs at The Ginger Pig.*
 
-A butcher with its own farms in North Yorkshire. Its traditional Scotch egg is a whole free-range egg in the shop's homemade sausage meat, crumbed and fried, **£5.50**. It sits in the glass counter beside the sausage rolls and pork pies, so you eat it cold, standing up in the market. Rebecca Seal put it in her top three for the Standard, and two YouTube food channels filmed it on Borough Market visits.
-
-**What decides a visit:** the Borough counter is **closed on Mondays**; it opens 9am to 5pm Tuesday to Saturday and 10am to 3pm on Sunday.
+A butcher with its own farms in North Yorkshire. Its traditional Scotch egg is a whole free-range egg in the shop's homemade sausage meat, crumbed and fried. It sits in the glass counter beside the sausage rolls and pork pies, so you eat it cold, standing up in the market. Rebecca Seal put it in her top three for the Standard, and two YouTube food channels filmed it on Borough Market visits.
 
 ### The Cadogan Arms
 
 *298 King's Road, SW3 5UG · Sloane Square · Cited by 3 sources · [book a table](https://www.sevenrooms.com/explore/thecadoganarms/reservations/create/search)*
 
+```venue-card
+The egg: Bratwurst and sauerkraut, with beer mustard
+Price: £12
+Opening times: Until 1am Fri and Sat, from 11am at weekends
+Where: 298 King's Road, SW3 5UG · Sloane Square
+Booking: easy
+Button: Book a table | https://www.sevenrooms.com/explore/thecadoganarms/reservations/create/search
+```
+
 ![A black pudding Scotch egg cut in half, showing the soft egg yolk inside, on a plate marked The Cadogan Arms](../../assets/articles/best-gastropubs-london/the-cadogan-arms-scotch-egg.jpg)
 
 *A Scotch egg at The Cadogan Arms.*
 
-Hot Dinners and two food creators named it for a **black pudding Scotch egg**. The egg on the menu in December 2026 is a **bratwurst and sauerkraut Scotch egg with beer mustard, £12**, on both the all-day and Sunday menus. Run by the team behind The George in Fitzrovia.
+Hot Dinners and two food creators named it for a **black pudding Scotch egg**. The egg in December 2026 is the bratwurst one, on both the all-day and Sunday menus. Run by the team behind The George in Fitzrovia.
 
-A King's Road pub whose restoration recreated its lost early Georgian panelling and won CAMRA's Refurbishment Award in 2023. **What decides a visit:** it is open until 1am on Friday and Saturday, and opens at 11am at weekends.
+A King's Road pub whose restoration recreated its lost early Georgian panelling and won CAMRA's Refurbishment Award in 2023.
 
 ### The Princess Victoria
 
 *217 Uxbridge Road, W12 9DH · Shepherd's Bush Market · Cited by 3 sources · [the pub's site](https://princessvictoria.co.uk/)*
 
-Time Out ranked its Tamworth pork Scotch egg **number one of nine London bar snacks**, and the Standard says Anthony Bourdain and Nigella Lawson have both eaten one. It is now a **classic Scotch egg with coronation mayonnaise, £7**, on the Monday-to-Saturday and Sunday menus. That Best Bite wrote it up in 2023.
+```venue-card
+The egg: Classic, with coronation mayonnaise
+Price: £7
+Good for: More than 100 gins at a horseshoe bar
+Where: 217 Uxbridge Road, W12 9DH · Shepherd's Bush Market
+Booking: walk-in | A bar snack, on every menu
+Button: Visit the pub's site | https://princessvictoria.co.uk/
+```
 
-One of London's original gin palaces, built in 1829, with a horseshoe bar stocking more than 100 gins, a dining room and bedrooms upstairs. **What decides a visit:** the egg is on every menu, so it works as a bar snack without booking a table.
+Time Out ranked its Tamworth pork Scotch egg **number one of nine London bar snacks**, and the Standard says Anthony Bourdain and Nigella Lawson have both eaten one. The classic egg is on the Monday-to-Saturday and Sunday menus. That Best Bite wrote it up in 2023.
+
+One of London's original gin palaces, built in 1829, with a dining room and bedrooms upstairs.
 
 ### The Guinea Grill
 
 *30 Bruton Place, W1J 6NL · Bond Street or Green Park · Cited by 2 sources · bar: no booking*
 
-The Infatuation calls it fist-sized with a yolk "as orange as a sunset". It is **£7.50** on the **bar menu only**, not in the steak restaurant behind. The Guinea hosted the 2022 Scotch Egg Challenge; Hot Dinners names the egg in both its Scotch egg list and its gastropub guide.
+```venue-card
+The egg: Fist-sized, on the bar menu only
+Price: £7.50
+Opening times: Food Mon–Sat noon to 9pm, Sun noon to 7pm
+Where: 30 Bruton Place, W1J 6NL · Bond Street or Green Park
+Booking: nobookings | At the bar
+```
 
-A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers ran the bar before the Devonshire. It is also in our [Guinness guide](/articles/best-guinness-london/). **What decides a visit:** food is served noon to 9pm Monday to Saturday and noon to 7pm on Sunday.
+The Infatuation calls it fist-sized with a yolk "as orange as a sunset". It isn't sold in the steak restaurant behind. The Guinea hosted the 2022 Scotch Egg Challenge; Hot Dinners names the egg in both its Scotch egg list and its gastropub guide.
+
+A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers ran the bar before the Devonshire. It is also in our [Guinness guide](/articles/best-guinness-london/).
 
 ### The Wigmore
 
 *15 Langham Place, W1B 3DE · Oxford Circus · Cited by 2 sources · [book a table](https://www.sevenrooms.com/reservations/thewigmoreatthelangham)*
 
-A **masala spiced Scotch egg with dahl relish, £7**, named by DesignMyNight and Eater London. It is the Langham hotel's pub, and its cheese toastie is the other snack people come for.
+```venue-card
+The egg: Masala spiced, with dahl relish
+Price: £7
+Seating: A bar, or a green dining room with sofas
+Where: 15 Langham Place, W1B 3DE · Oxford Circus
+Booking: ahead | For the dining room; the bar is walk-in
+Button: Book a table | https://www.sevenrooms.com/reservations/thewigmoreatthelangham
+```
 
-There is a bar to walk into for a drink and a separate dining room in green, with sofas and armchairs. **What decides a visit:** the dining room is best booked; the bar is walk-in.
+DesignMyNight and Eater London both name the egg. It is the Langham hotel's pub, and its cheese toastie is the other snack people come for.
 
 ## More pubs serving one
 
@@ -155,7 +233,15 @@ There is a bar to walk into for a drink and a separate dining room in green, wit
 
 *41–43 Mount Street, W1K 2RX · Bond Street · Cited by 1 source · bar: no booking*
 
-The Standard calls its egg "among the best around", with fatty, salty pork and a jammy yolk. It is **£10** on the bar snacks menu. A Mayfair pub on Mount Street, reopened in 2022, with a long mahogany bar under a painted ceiling. **What decides a visit:** food runs noon to 10pm Monday to Saturday and to 9pm on Sunday.
+```venue-card
+The egg: Fatty, salty pork and a jammy yolk
+Price: £10
+Opening times: Food Mon–Sat noon to 10pm, Sun to 9pm
+Where: 41–43 Mount Street, W1K 2RX · Bond Street
+Booking: nobookings | At the bar
+```
+
+The Standard calls its egg "among the best around". It is on the bar snacks menu. A Mayfair pub, reopened in 2022, with a long mahogany bar under a painted ceiling.
 
 ![The bar of The Audley in Mayfair: a long mahogany bar, green stools, round tables and a painted ceiling](../../assets/articles/best-gastropubs-london/the-audley-interior.jpg)
 
@@ -165,49 +251,121 @@ The Standard calls its egg "among the best around", with fatty, salty pork and a
 
 *55 Great Portland Street, W1W 7LQ · Great Portland Street or Oxford Circus · Cited by 1 source · [book a table](https://www.sevenrooms.com/explore/thegeorgepub/reservations/create/search)*
 
-The Standard names its **black pudding Scotch egg with Oxford sauce, £12.50**. Over Christmas 2026 the all-day menu carries a Christmas Scotch egg with cranberry chutney at the same price. An 18th-century, Grade II listed pub with a dark-panelled ground-floor bar, from the team behind The Cadogan Arms. **What decides a visit:** food is served noon to 10pm every day.
+```venue-card
+The egg: Black pudding, with Oxford sauce
+Price: £12.50
+Opening times: Food daily, noon to 10pm
+Where: 55 Great Portland Street, W1W 7LQ · Great Portland Street or Oxford Circus
+Booking: easy
+Button: Book a table | https://www.sevenrooms.com/explore/thegeorgepub/reservations/create/search
+```
+
+The Standard names the black pudding egg. Over Christmas 2026 the all-day menu carries a Christmas Scotch egg with cranberry chutney at the same price. An 18th-century, Grade II listed pub with a dark-panelled ground-floor bar, from the team behind The Cadogan Arms.
 
 ### The Devonshire
 
 *17 Denman Street, W1D 7HW · Piccadilly Circus · Cited by 1 source · pub: no booking*
 
-The Standard calls the Scotch eggs "lovingly and precisely made". The egg is **£8** on the bar menu in the ground-floor pub, a few minutes from Piccadilly Circus, where most people stand at the bar with a Guinness. **What decides a visit:** the pub is walk-in only; the dining room upstairs releases tables at 10.30am every Thursday, three weeks ahead.
+```venue-card
+The egg: On the bar menu in the ground-floor pub
+Price: £8
+Good for: A Guinness, standing at the bar
+Where: 17 Denman Street, W1D 7HW · Piccadilly Circus
+Booking: walk-in | The pub is walk-in only
+```
+
+The Standard calls the Scotch eggs "lovingly and precisely made". Most people stand. The dining room upstairs releases tables at 10.30am every Thursday, three weeks ahead.
 
 ### The Pig and Butcher
 
 *80 Liverpool Road, N1 0QD · Angel · Cited by 1 source · [book a table](https://www.sevenrooms.com/explore/thepigandbutcherlondon/reservations/create/search/)*
 
-A **Pig and Butcher Scotch egg with rapeseed mayonnaise, £9**, named by Time Out's readers. The pub butchers its meat on site, in a room downstairs, in a building from the mid-1800s, when Islington was still a village. **What decides a visit:** the menu changes daily, and the kitchen closes between 3pm and 6pm on weekdays.
+```venue-card
+The egg: With rapeseed mayonnaise
+Price: £9
+Kitchen closed: 3pm to 6pm on weekdays
+Good to know: The menu changes daily
+Where: 80 Liverpool Road, N1 0QD · Angel
+Booking: easy
+Button: Book a table | https://www.sevenrooms.com/explore/thepigandbutcherlondon/reservations/create/search/
+```
+
+Time Out's readers name the egg. The pub butchers its meat on site, in a room downstairs, in a building from the mid-1800s, when Islington was still a village.
 
 ### The Princess of Shoreditch
 
 *76–78 Paul Street, EC2A 4NE · Old Street · Cited by 1 source · [book a table](https://www.sevenrooms.com/explore/theprincessofshoreditch/reservations/create/search/)*
 
-The **black pudding Scotch egg with butcher sauce, £8**, is on the pub menu served **downstairs only**, in the bar, as Hot Dinners notes. From the team behind The Pig and Butcher. **What decides a visit:** **closed on Mondays**; open noon to 10.30pm Tuesday to Saturday and to 9pm on Sunday.
+```venue-card
+The egg: Black pudding, with butcher sauce
+Price: £8
+Opening times: Tue–Sat noon to 10.30pm, Sun to 9pm
+Closed: Monday
+Seating: Downstairs only, in the bar
+Where: 76–78 Paul Street, EC2A 4NE · Old Street
+Booking: easy
+Button: Book a table | https://www.sevenrooms.com/explore/theprincessofshoreditch/reservations/create/search/
+```
+
+The egg is on the pub menu, which is why it is only served downstairs, as Hot Dinners notes. From the team behind The Pig and Butcher.
 
 ### Lamb Tavern
 
 *10–12 Leadenhall Market, EC3V 1LR · Monument or Bank · Cited by 1 source · [the pub's site](https://www.lambtavernleadenhall.com/)*
 
-A **wild venison Scotch egg with burnt toffee apple sauce, £9.50**, in the starters. DesignMyNight lists it. A pub inside Leadenhall Market's covered arcade in the City, where drinkers stand outside under the roof after work. **What decides a visit:** it closes at 7pm on Sunday, with food until 6pm, and runs 11am to 11pm the rest of the week.
+```venue-card
+The egg: Wild venison, with burnt toffee apple sauce
+Price: £9.50
+Opening times: Mon–Sat 11am to 11pm, Sun to 7pm
+Where: 10–12 Leadenhall Market, EC3V 1LR · Monument or Bank
+Button: Visit the pub's site | https://www.lambtavernleadenhall.com/
+```
+
+The egg is in the starters, and DesignMyNight lists it. A pub inside Leadenhall Market's covered arcade in the City, where drinkers stand outside under the roof after work. On Sunday food stops at 6pm.
 
 ### The Horseshoe, Hampstead
 
 *28 Heath Street, NW3 6TE · Hampstead · Cited by 1 source · [the pub's site](https://www.urbanpubsandbars.com/venues/the-horseshoe)*
 
-A **Duroc pork Scotch egg with HP brown sauce, £7.50**, from the snacks on the main menu. Becca Saud's Scotch egg newsletter picked it as her London entry. An airy Hampstead pub with arched windows on Heath Street, a few minutes' walk from Hampstead Heath. **What decides a visit:** it has a pub quiz every Monday at 7.30pm, so go another night for a quiet table.
+```venue-card
+The egg: Duroc pork, with HP brown sauce
+Price: £7.50
+Good to know: Pub quiz every Monday at 7.30pm
+Where: 28 Heath Street, NW3 6TE · Hampstead
+Button: Visit the pub's site | https://www.urbanpubsandbars.com/venues/the-horseshoe
+```
+
+The egg is in the snacks on the main menu. Becca Saud's Scotch egg newsletter picked it as her London entry. An airy Hampstead pub with arched windows, a few minutes' walk from Hampstead Heath. Avoid quiz night for a quiet table.
 
 ### Dirty Dicks
 
 *202 Bishopsgate, EC2M 4NR · Liverpool Street · Cited by 1 source · [the pub's site](https://www.dirtydicks.co.uk/)*
 
-A **classic Scotch egg with English mustard, £7**, in the small plates; it also comes on the ploughman's board. DesignMyNight lists it. An old pub opposite Liverpool Street station, busy with City drinkers after work. **What decides a visit:** it opens at 11am on weekdays and 10am at weekends, and serves food until 10pm Monday to Saturday.
+```venue-card
+The egg: Classic, with English mustard
+Price: £7
+Opening times: From 11am weekdays, 10am weekends
+Food served: Until 10pm, Monday to Saturday
+Where: 202 Bishopsgate, EC2M 4NR · Liverpool Street
+Button: Visit the pub's site | https://www.dirtydicks.co.uk/
+```
+
+The egg is in the small plates; it also comes on the ploughman's board. DesignMyNight lists it. An old pub opposite Liverpool Street station, busy with City drinkers after work.
 
 ### The Castle, Islington
 
 *54 Pentonville Road, N1 9HF · Angel · Cited by 1 source · [the pub's site](https://www.thecastleislington.co.uk/)*
 
-A **Guinness Scotch egg, £6**, in the snacks: the cheapest pub egg on this page. DesignMyNight lists it. A sports pub on Pentonville Road between Angel and King's Cross, with five screens downstairs and a rooftop garden with a big screen. **What decides a visit:** food runs 11am to 10pm Monday to Saturday and noon to 9pm on Sunday.
+```venue-card
+The egg: Guinness Scotch egg
+Price: £6, the cheapest pub egg on this page
+Opening times: Food Mon–Sat 11am to 10pm, Sun noon to 9pm
+Good for: Sport, on five screens
+Where: 54 Pentonville Road, N1 9HF · Angel
+Button: Visit the pub's site | https://www.thecastleislington.co.uk/
+```
+
+The egg is in the snacks, and DesignMyNight lists it. A sports pub between Angel and King's Cross, with the screens downstairs and a rooftop garden with a big screen.
 
 ## Restaurants
 
@@ -217,7 +375,17 @@ Holborn Dining Room, above, serves its egg as a starter. One other restaurant on
 
 *19–21 Blandford Street, W1U 3DH · Baker Street · Cited by 1 source · [book a table](https://www.sevenrooms.com/reservations/jikoni)*
 
-Ravinder Bhogal's restaurant serves a **prawn toast Scotch egg with banana ketchup and pickled cucumbers, £14**, on its December 2026 à la carte and festive menus. Hot Dinners listed it as a brunch dish in 2020. Bhogal was born in Kenya to Indian parents, and her menu draws on South Asia, the Middle East, East Africa and Britain. **What decides a visit:** it is open Tuesday to Sunday, and brunch runs 10am to 3pm at weekends.
+```venue-card
+The egg: Prawn toast, with banana ketchup and pickled cucumbers
+Price: £14
+Opening times: Tuesday to Sunday
+Brunch: Weekends, 10am to 3pm
+Where: 19–21 Blandford Street, W1U 3DH · Baker Street
+Booking: easy
+Button: Book a table | https://www.sevenrooms.com/reservations/jikoni
+```
+
+Ravinder Bhogal's restaurant serves the egg on its December 2026 à la carte and festive menus. Hot Dinners listed it as a brunch dish in 2020. Bhogal was born in Kenya to Indian parents, and her menu draws on South Asia, the Middle East, East Africa and Britain.
 
 ## By type
 
