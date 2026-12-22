@@ -13,7 +13,7 @@ tags: [restaurants, Indian restaurants, Indian food, vegetarian restaurants, din
 draft: false
 faq:
   - q: "What is the best Indian restaurant in London?"
-    a: "Gymkhana, on the evidence. It holds two Michelin stars — the only Indian kitchen in Britain that does — it is a British Indian Good Food Guide London Icon, and eleven independent sources name it, more than any other Indian restaurant in the city. Trishna is the easier answer for most people: one star, a three-course lunch at £50, and named by nine sources."
+    a: "Gymkhana, on the evidence. It holds two Michelin stars, it is a British Indian Good Food Guide London Icon, and eleven independent sources name it, more than any other Indian restaurant in the city. Trishna is the easier answer for most people: one star, a three-course lunch at £50, and named by nine sources."
   - q: "How far ahead should I book?"
     a: "Book Gymkhana as soon as you know your dates. BiBi, Veeraswamy, Jamavar, Benares, Tamarind, Quilon, Oudh 1722, Darjeeling Express and Jikoni all want weeks; Veeraswamy opens its book three months ahead and the Tamil Prince opens 28 days ahead at 10am. Dishoom takes any party size before 6pm but only groups of six or more after that, and Shree Krishna Vada Pav and every market stall here are walk-in only."
   - q: "Where do I eat Indian food in London cheaply?"
@@ -96,7 +96,7 @@ Where: 3 min from Green Park
 Booking: hard | Book as soon as you know your dates
 ```
 
-The only Indian kitchen in Britain with two stars, and the most-cited Indian restaurant here: eleven independent sources, including six of the year's food videos. The room takes its cue from the clubs of colonial India and is split over two levels: ground-floor booths suit lunch, the red basement is more intimate. The Michelin Guide singles out the lamb chops, the kid goat methi keema and the dal maharani.
+The most-cited Indian restaurant here, with two Michelin stars: eleven independent sources, including six of the year's food videos. The room takes its cue from the clubs of colonial India and is split over two levels: ground-floor booths suit lunch, the red basement is more intimate. The Michelin Guide singles out the lamb chops, the kid goat methi keema and the dal maharani.
 
 **Gymkhana manages its own bookings.**
 
