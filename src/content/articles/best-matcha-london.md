@@ -63,23 +63,47 @@ London's matcha bars have multiplied since Jenki opened its first in 2021, and t
 
 *Covent Garden, Spitalfields, Borough Market, Soho, Canary Wharf, Battersea Power Station and more · Cited by 13 sources*
 
-Jenki was founded in 2020 and sources its matcha from Uji, near Kyoto. Its signature is the **Flat Green**, a shot of matcha topped with milk, and the flavoured lattes go further: rose and collagen, ginger and turmeric, and a monthly special such as pistachio tiramisu. The Infatuation finds some of them miss (the vanilla and sea salt "can be too salty") and suggests a plain latte with vanilla syrup instead. The bars are green-fronted and built for takeaway. The Covent Garden one at 50A Long Acre is 40 metres from the station, and the Borough Market counter on Stoney Street trades as Whisk.
+```venue-card
+What to order: The Flat Green, or a plain latte with vanilla syrup
+Good for: Takeaway
+Where: Covent Garden, Spitalfields, Soho, Canary Wharf and more
+```
+
+Jenki was founded in 2020 and sources its matcha from Uji, near Kyoto. Its signature is the **Flat Green**, a shot of matcha topped with milk, and the flavoured lattes go further: rose and collagen, ginger and turmeric, and a monthly special such as pistachio tiramisu. The Infatuation finds some of them miss (the vanilla and sea salt "can be too salty") and suggests a plain latte with vanilla syrup instead. The bars are green-fronted, and there is one at Battersea Power Station too. The Covent Garden one at 50A Long Acre is 40 metres from the station, and the Borough Market counter on Stoney Street trades as Whisk.
 
 ## Tsujiri
 
 *33 Newport Court, Chinatown; also Camden, Stratford and both Westfields · Cited by 10 sources*
 
-A Japanese tea house founded in 1860 by Riemon Tsuji. It is the dessert stop: **matcha or hojicha soft serve** (Japan Nakama says hojicha is the best seller), parfaits, and a matcha tiramisu latte that Luxury London and Japan Nakama both single out. The Chinatown shop is two minutes from Leicester Square station. **It is open late:** noon to 10.30pm Sunday to Thursday and until 11pm on Fridays and Saturdays.
+```venue-card
+What to order: Hojicha soft serve, or a matcha parfait
+Opening times: Noon to 10.30pm Sun–Thu, 11pm Fri–Sat
+Where: 33 Newport Court, Chinatown; also Camden, Stratford and both Westfields
+```
+
+A Japanese tea house founded in 1860 by Riemon Tsuji. It is the dessert stop: **matcha or hojicha soft serve** (Japan Nakama says hojicha is the best seller), parfaits, and a matcha tiramisu latte that Luxury London and Japan Nakama both single out. The Chinatown shop is two minutes from Leicester Square station. The hours above are for Chinatown.
 
 ## How Matcha
 
 *47 Blandford Street, Marylebone and 52 Ledbury Road, Notting Hill · Cited by 9 sources*
 
-An all-day matcha bar using ceremonial-grade matcha from Kagoshima, with a pink interior laid out on feng shui principles. The Infatuation's order is the **iced Spanish latte**, sweet but still nutty; DesignMyNight's is the dirty matcha, with a shot of espresso. The menu runs to a wasabi matcha shot and the Matcha Noir, made with black sesame, roasted chestnut and activated charcoal. The Marylebone bar hosts DJ pop-ups.
+```venue-card
+What to order: Iced Spanish latte
+Good for: DJ pop-ups at the Marylebone bar
+Where: 47 Blandford Street, Marylebone; 52 Ledbury Road, Notting Hill
+```
+
+An all-day matcha bar using ceremonial-grade matcha from Kagoshima, with a pink interior laid out on feng shui principles. The Infatuation's order is the **iced Spanish latte**, sweet but still nutty; DesignMyNight's is the dirty matcha, with a shot of espresso. The menu runs to a wasabi matcha shot and the Matcha Noir, made with black sesame, roasted chestnut and activated charcoal.
 
 ## Frothee
 
 *60 Caledonian Road, King's Cross · Cited by 7 sources*
+
+```venue-card
+What to order: Iced matcha with salted vanilla cold foam
+Good for: Working on a laptop
+Where: 60 Caledonian Road, King's Cross
+```
 
 A minimalist café on Caledonian Road, a few minutes' walk from King's Cross. The matcha is weighed and whisked fresh for each drink. The order both The Infatuation and DesignMyNight give is an **iced matcha with salted vanilla cold foam**; there's also an earl grey matcha latte. DesignMyNight recommends it for working on a laptop.
 
@@ -87,76 +111,149 @@ A minimalist café on Caledonian Road, a few minutes' walk from King's Cross. Th
 
 *119 Lower Stable Street, King's Cross; 5 Chiswick Common Road, Chiswick; Acton and newer branches · Cited by 6 sources*
 
-Founded by the Japanese tea specialist Hiromi Matsunobu, Matchado started as a stall and now has a takeaway window in King's Cross. The Infatuation calls the matcha "perfectly balanced and full-bodied"; at lunch it's whisked in batches every couple of hours to keep up with the queue. Order the **classic hot matcha latte** or the mango or blueberry versions, and a chestnut matcha brownie. The Chiswick branch is open 8am to 6pm on weekdays, 9am to 5pm at weekends.
+```venue-card
+What to order: Classic hot matcha latte
+Opening times: Chiswick 8am to 6pm weekdays, 9am to 5pm weekends
+Seating: A takeaway window at King's Cross
+Where: 119 Lower Stable Street, King's Cross; 5 Chiswick Common Road
+```
+
+Founded by the Japanese tea specialist Hiromi Matsunobu, Matchado started as a stall and now has a takeaway window in King's Cross. The Infatuation calls the matcha "perfectly balanced and full-bodied"; at lunch it's whisked in batches every couple of hours to keep up with the queue. The latte also comes in mango or blueberry versions, and there's a chestnut matcha brownie. Acton and newer branches have opened since.
 
 ## Moko Made
 
 *211 Kingsland Road, Hoxton · Cited by 6 sources*
 
-A Japanese café whose shelves are covered in miniature furniture, dolls'-house pieces and ceramics, which you can buy. The matcha is sweetened with honey and whipped to a froth: order the **matcha and honey latte** with a slice of yuzu cheesecake, or a tuna onigiri. **Closed on Mondays, and it shuts at 5pm** every day it opens.
+```venue-card
+What to order: Matcha and honey latte, with yuzu cheesecake
+Opening times: Shuts at 5pm
+Closed: Monday
+Where: 211 Kingsland Road, Hoxton
+```
+
+A Japanese café whose shelves are covered in miniature furniture, dolls'-house pieces and ceramics, which you can buy. The matcha is sweetened with honey and whipped to a froth. There are tuna onigiri too.
 
 ## Katsute 100
 
 *100 Islington High Street, Angel; 147 Brick Lane; 21 Long Acre, Covent Garden · Cited by 6 sources*
 
-Quiet Japanese tea rooms furnished with antique Japanese pieces. Order a **ceremonial matcha** with a slice of **matcha crêpe cake**; there are yuzu cakes, other teas and sake too. The Islington branch has a small garden at the back. Brick Lane is open 11am to 8pm daily; Covent Garden is open 10am to 8pm Monday to Saturday and noon to 6pm on Sundays.
+```venue-card
+What to order: Ceremonial matcha and matcha crêpe cake
+Opening times: Brick Lane 11am to 8pm; Covent Garden from 10am, noon on Sunday
+Where: 100 Islington High Street; 147 Brick Lane; 21 Long Acre
+```
+
+Quiet Japanese tea rooms furnished with antique Japanese pieces. There are yuzu cakes, other teas and sake too. The Islington branch has a small garden at the back. Brick Lane keeps the same hours daily; Covent Garden closes at 8pm Monday to Saturday and 6pm on Sundays.
 
 ## WA Café
 
 *5 New Row, Covent Garden; 32 Haven Green, Ealing; Marylebone; Aldgate · Cited by 5 sources*
 
-A Japanese patisserie that started in Ealing and bakes with French technique. Come for the cakes as much as the drinks: **matcha Swiss roll**, matcha tiramisu and matcha croissants, with a **hojicha latte**. The rooms are white and minimal, and there's no Wi-Fi. New Row is open 10.30am to 7pm every day.
+```venue-card
+What to order: Matcha Swiss roll and a hojicha latte
+Opening times: New Row daily, 10.30am to 7pm
+Good to know: No Wi-Fi
+Where: 5 New Row, Covent Garden; 32 Haven Green, Ealing; Marylebone; Aldgate
+```
+
+A Japanese patisserie that started in Ealing and bakes with French technique. Come for the cakes as much as the drinks: **matcha Swiss roll**, matcha tiramisu and matcha croissants, with a **hojicha latte**. The rooms are white and minimal.
 
 ## Blank Street
 
 *Dozens of branches across London · Cited by 5 sources*
 
+```venue-card
+What to order: Iced blueberry matcha latte
+Good for: A branch near almost anywhere
+Where: Dozens of branches across London
+```
+
 ![Blank Street Coffee's pale-green shopfront under the glass roof of the Gloucester Road station arcade, with commuters walking past](../../assets/articles/best-matcha-london/blank-street-gloucester-road.jpg)
 *Blank Street at Gloucester Road station. Photo: Wutthichai Charoenburi, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)*
 
-The Brooklyn coffee chain with pastel-green cafés all over the city. Time Out calls its **iced blueberry matcha latte** hugely popular, and it comes out pink; the white chocolate matcha and the summer mango passionfruit special are the others the lists mention. It's the one on this page you'll find near almost anywhere.
+The Brooklyn coffee chain with pastel-green cafés all over the city. Time Out calls its **iced blueberry matcha latte** hugely popular, and it comes out pink; the white chocolate matcha and the summer mango passionfruit special are the others the lists mention.
 
 ## Jujuhome
 
 *Studio 14, 14 Wyke Road, Hackney Wick; also a counter in Shoreditch · Cited by 4 sources*
 
-A matcha bar inside a homeware shop on Fish Island, Hackney Wick. Order the **Matcha Cloud with brown sugar syrup**, made with Okinawan brown sugar syrup. Three of the six YouTube reviewers went there, as many as went to Jenki.
+```venue-card
+What to order: Matcha Cloud with brown sugar syrup
+Where: 14 Wyke Road, Hackney Wick; also Shoreditch
+```
+
+A matcha bar inside a homeware shop on Fish Island, Hackney Wick. The syrup in the **Matcha Cloud** is made with Okinawan brown sugar. It is in Studio 14, and there's a counter in Shoreditch. Three of the six YouTube reviewers went there, as many as went to Jenki.
 
 ## Kuro Coffee
 
 *3 Hillgate Street, Notting Hill · Cited by 3 sources*
 
-A minimalist coffee bar 100 metres from Notting Hill Gate station, with Kuro Bakery next door. The matcha is whisked by hand, so expect a short wait. Order an **iced mango matcha latte**, or a plain one with coconut milk as The Infatuation suggests. It's largely takeaway, and the bench outside is rarely empty.
+```venue-card
+What to order: Iced mango matcha latte
+Seating: Largely takeaway, with one bench outside
+Where: 3 Hillgate Street · near Notting Hill Gate station
+```
+
+A minimalist coffee bar 100 metres from Notting Hill Gate station, with Kuro Bakery next door. The matcha is whisked by hand, so expect a short wait. The Infatuation suggests a plain latte with coconut milk. The bench outside is rarely empty.
 
 ## Tombo
 
 *29 Thurloe Place, South Kensington · Cited by 3 sources*
 
-A Japanese café two minutes from South Kensington station that serves a full lunch and dinner menu, so it's the one here for a meal. It has its own section of **organic ceremonial matcha and hojicha** drinks, including an iced strawberry matcha latte, plus mochi and matcha cakes. Open until 8.30pm Tuesday to Saturday, but **only until 4pm on Mondays**.
+```venue-card
+What to order: Iced strawberry matcha latte, or lunch
+Opening times: To 8.30pm Tue–Sat, 4pm on Monday
+Where: 29 Thurloe Place · 2 min from South Kensington
+```
+
+A Japanese café that serves a full lunch and dinner menu, so it's the one here for a meal. It has its own section of **organic ceremonial matcha and hojicha** drinks, including an iced strawberry matcha latte, plus mochi and matcha cakes.
 
 ## Café Kitsuné
 
 *Pantechnicon, 19 Motcomb Street, Belgravia; 55 Monmouth Street, Covent Garden · Cited by 3 sources*
 
-The café of the Paris–Tokyo fashion label Maison Kitsuné, with fox motifs on the woodwork. The order is the **iced strawberry matcha latte**. SheerLuxe calls it "the fashion favourite".
+```venue-card
+What to order: Iced strawberry matcha latte
+Where: 19 Motcomb Street, Belgravia; 55 Monmouth Street, Covent Garden
+```
+
+The café of the Paris–Tokyo fashion label Maison Kitsuné, with fox motifs on the woodwork. The Belgravia one is in the Pantechnicon. SheerLuxe calls it "the fashion favourite".
 
 ## Konveni Matcha Café
 
 *395–399 King Street, Hammersmith · Cited by 3 sources*
 
-A bright café that has only ever been about matcha. There are **three matcha powders** to choose from, varying in nuttiness and strength, and a whole board of flavours: The Infatuation likes the malty ube matcha, and DesignMyNight's pick is the Kuromitsu No. 2. Unlike most places here, it has plenty of seating.
+```venue-card
+What to order: Malty ube matcha, or Kuromitsu No. 2
+Seating: Plenty
+Where: 395–399 King Street, Hammersmith
+```
+
+A bright café that has only ever been about matcha. There are **three matcha powders** to choose from, varying in nuttiness and strength, and a whole board of flavours: The Infatuation likes the malty ube matcha, and DesignMyNight's pick is the Kuromitsu No. 2.
 
 ## Tokkia
 
 *3 Monmouth Street, Covent Garden; also in Soho · Cited by 3 sources*
 
-A Korean matcha house: matcha and hojicha whisked slowly to order, with Korean salt bread. Order the regular **iced matcha latte**, or the seasonal persimmon cinnamon latte. **There's almost always a queue down the pavement**, because only people ordering are let inside, which keeps the tiny room quiet.
+```venue-card
+What to order: Iced matcha latte, with Korean salt bread
+Good to know: Almost always a queue down the pavement
+Where: 3 Monmouth Street, Covent Garden; also in Soho
+```
+
+A Korean matcha house: matcha and hojicha whisked slowly to order, with Korean salt bread. There's a seasonal persimmon cinnamon latte. **The queue** builds because only people ordering are let inside, which keeps the tiny room quiet.
 
 ## Japan House London
 
 *The Stand, 101–111 Kensington High Street · Cited by 3 sources*
 
-The takeaway drinks bar on the ground floor of Japan House, the Japanese cultural centre on Kensington High Street. It serves hot or iced **matcha, hojicha and sencha**, and matcha and hojicha lattes, with seasonal Japanese sweets. It's two minutes from High Street Kensington station.
+```venue-card
+What to order: Hot or iced matcha, hojicha or sencha
+Seating: Takeaway
+Where: 101–111 Kensington High Street · 2 min from High Street Kensington
+```
+
+The takeaway drinks bar on the ground floor of Japan House, the Japanese cultural centre. It also serves matcha and hojicha lattes, with seasonal Japanese sweets.
 
 ## Named by two sources
 
