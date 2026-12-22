@@ -37,7 +37,7 @@ faq:
 > 💡 **The Short Version.**
 > - **The most cited:** **Oma** in Borough Market (17 sources), the only Greek restaurant in London with a Michelin star. Tables are released 30 days ahead.
 > - **The walk-in:** **Agora**, Oma's souvla bar downstairs and a Bib Gourmand, is mostly walk-in between 5pm and 9.30pm.
-> - **Time Out's number one:** **Tsiakkos & Charcoal** in Maida Vale, for the house meze, £40 a head for groups of eight or more, who book by email.
+> - **Time Out's number one:** **Tsiakkos & Charcoal** in Maida Vale, for the house meze at £40 a head. Groups of eight or more book by email.
 > - **The Reddit pick:** **Andy's Taverna** in Camden, open since 1967. Reservations are by email.
 > - **Modern Greek:** **Opso** in Marylebone, with a £35 set lunch Monday to Friday.
 > - **Greek seafood:** **Kima**, across Paddington Street from Opso, with a two-course lunch at £35 on Thursday and Friday.
@@ -141,7 +141,7 @@ The bookings are released 14 days ahead.
 
 ```venue-card
 What to order: The house meze
-Price: £35 a head per Time Out, £40 for groups
+Price: House meze £40 a head, minimum two
 Opening times: Tue–Fri from 6pm, Sat from 1pm
 Closed: Sunday and Monday
 Where: 5 Marylands Road, W9 2DU
@@ -155,7 +155,7 @@ A family-run Greek-Cypriot taverna on a residential street in Maida Vale, with f
 
 *The garden room at Tsiakkos & Charcoal.*
 
-There is one thing to order: **the house meze**, which The Infatuation calls "one of the best-value feasts in London": tahini-rich houmous, a garlicky tzatziki and Greek salad, then whole sea bass from the grill and kleftiko from the oven. The group price is for eight or more. Reddit's advice for everyone else is to book ahead.
+There is one thing to order: **the house meze**, which The Infatuation calls "one of the best-value feasts in London": tahini-rich houmous, a garlicky tzatziki and Greek salad, then whole sea bass from the grill and kleftiko from the oven. The whole table takes the meze, and groups of eight or more are offered nothing else. Reddit's advice is to book ahead.
 
 ---
 
@@ -191,7 +191,7 @@ Also on the all-day menu: **giouvarlakia** lamb and beef dumplings in egg-and-le
 ```venue-card
 What to order: Whole fish on charcoal, £110 to £130 a kilo
 Price: £80 and over a head
-Two-course lunch: £35, Thursday and Friday
+Lunch: Thu–Sat from noon; two courses £35 Thu and Fri
 Dinner: Tue–Sat from 5pm, and Sunday evening
 Where: 57 Paddington Street, W1U 4HZ
 Booking: ahead | A few days ahead
