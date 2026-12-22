@@ -65,11 +65,25 @@ faq:
 
 ### Harrods
 
-Harrods fills a block of Brompton Road and has 18 restaurants, bars and cafés. Most visitors come for the **Food Halls** on the ground floor, which are free to walk through, and for afternoon tea at **The Georgian** on the fourth floor, opened in 1911. It is open 10am to 9pm Monday to Saturday, and its restaurants allow sportswear, trainers included. **[Our Harrods guide](/articles/harrods-guide/)** has the floors, the restaurants and tax-free shipping.
+```venue-card
+Don't miss: The Food Halls, free to walk through
+Good for: Afternoon tea at The Georgian, fourth floor
+Opening times: Mon–Sat 10am to 9pm
+Where: Brompton Road
+```
+
+Harrods fills a block of Brompton Road and has 18 restaurants, bars and cafés. Most visitors come for the **Food Halls** on the ground floorand for afternoon tea at **The Georgian**, opened in 1911. Its restaurants allow sportswear, trainers included. **[Our Harrods guide](/articles/harrods-guide/)** has the floors, the restaurants and tax-free shipping.
 
 ### Fortnum & Mason
 
-Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the food hall below it, the hampers on the third floor and the **Diamond Jubilee Tea Salon** on the fourth. Hampers start at £40. It opens 9am to 10pm Monday to Saturday from 14 to 23 December 2026 and **closes on 25 and 26 December**. **[Our Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)** has the tea menus and the Christmas hours.
+```venue-card
+Don't miss: Tea on the ground floor, hampers from £40
+Good for: Diamond Jubilee Tea Salon, fourth floor
+Closed: 25 and 26 December
+Where: Piccadilly
+```
+
+Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the food hall below it, the hampers on the third floor and the **Diamond Jubilee Tea Salon** on the fourth. It opens 9am to 10pm Monday to Saturday from 14 to 23 December 2026. **[Our Fortnum & Mason guide](/articles/fortnum-and-mason-guide/)** has the tea menus and the Christmas hours.
 
 ![Fortnum & Mason's clock above the Piccadilly entrance, with gilded scrolls and two small doors either side of the dial](../../assets/articles/fortnum-and-mason-guide/fortnum-and-mason-clock.jpg)
 
@@ -77,11 +91,24 @@ Fortnum's has traded on Piccadilly since 1707. Tea is on the ground floor, the f
 
 ### Selfridges
 
-Selfridges is on the north side of Oxford Street at the Marble Arch end, three minutes from Bond Street station on the Central, Jubilee and Elizabeth lines. In December 2026 it is open **9am to 10pm** Monday to Saturday, the longest hours of the six. Its restaurants include Harry Gordon's, The Fount Bar, Downtown Café and Alto by San Carlo. **[Our Selfridges guide](/articles/selfridges-guide/)** has the floors, the Foodhall and the windows.
+```venue-card
+Good for: Late shopping, the longest hours of the six
+Opening times: Mon–Sat 9am to 10pm in December 2026
+Where: Oxford Street · Bond Street
+```
+
+Selfridges is on the north side of Oxford Street at the Marble Arch end. Bond Street station, three minutes away, is on the Central, Jubilee and Elizabeth lines. Its restaurants include Harry Gordon's, The Fount Bar, Downtown Café and Alto by San Carlo. **[Our Selfridges guide](/articles/selfridges-guide/)** has the floors, the Foodhall and the windows.
 
 ### Liberty
 
-Liberty is a Tudor-revival building of 1924 on Great Marlborough Street, just off Regent Street and Carnaby. It is known for Liberty print fabrics and scarves, and its restaurant, **Seventy Five**, on the second floor, serves afternoon tea from 1pm. It opens 10am to 8pm Monday to Saturday and noon to 6pm on Sunday. **[Our Liberty guide](/articles/liberty-london-guide/)** has the floors and the Christmas Shop.
+```venue-card
+Don't miss: Liberty print fabrics and scarves
+Good for: Afternoon tea at Seventy Five, from 1pm
+Opening times: Mon–Sat 10am to 8pm, Sunday noon to 6pm
+Where: Great Marlborough Street
+```
+
+Liberty is a Tudor-revival building of 1924 on Great Marlborough Street, just off Regent Street and Carnaby. Its restaurant, **Seventy Five**, is on the second floor. **[Our Liberty guide](/articles/liberty-london-guide/)** has the floors and the Christmas Shop.
 
 ![Liberty's black-and-white timbered building on Great Marlborough Street, under a cloudy sky](../../assets/articles/london-department-stores-compared/liberty-great-marlborough-street.jpg)
 
@@ -89,11 +116,26 @@ Liberty is a Tudor-revival building of 1924 on Great Marlborough Street, just of
 
 ### Harvey Nichols
 
-Harvey Nichols stands on the corner of Knightsbridge and Sloane Street, opposite Knightsbridge station and five minutes from Harrods. It is a fashion and beauty store, with a **food market, restaurant and café on the fifth floor**. It opens 10am to 8pm Monday to Saturday and 11.30am to 6pm on Sunday, browsing only until noon. Its [online sale](https://www.harveynichols.com/sale/) was at up to 50% off in December 2026.
+```venue-card
+Don't miss: The fifth-floor food market and restaurant
+Good for: Fashion and beauty
+Opening times: Mon–Sat 10am to 8pm, Sunday 11.30am to 6pm
+Where: Opposite Knightsbridge station
+```
+
+Harvey Nichols stands on the corner of Knightsbridge and Sloane Street, five minutes from Harrods. There is a **café on the fifth floor** too. On Sundays it is browsing only until noon. Its [online sale](https://www.harveynichols.com/sale/) was at up to 50% off in December 2026.
 
 ### John Lewis, Oxford Street
 
-John Lewis is at 300 Oxford Street, by Oxford Circus. It sells fashion, homeware and electricals, and price-matches other retailers on the same item. There is a **Waitrose Foodhall** in the basement and the **1864 Rooftop Bar & Kitchen** on the sixth floor, open to 10pm. The store opens 10am to 8pm Monday to Saturday, to 9pm on Thursday, and 11.30am to 6pm on Sunday. It is **closed on 25 and 26 December and on New Year's Day**.
+```venue-card
+Don't miss: The 1864 Rooftop Bar & Kitchen, sixth floor
+Good for: Homeware and electricals, price-matched
+Opening times: Mon–Sat 10am to 8pm, Thu to 9pm, Sun 11.30am to 6pm
+Closed: 25 and 26 December and New Year's Day
+Where: 300 Oxford Street · Oxford Circus
+```
+
+John Lewis sells fashion as well, and price-matches other retailers on the same item. There is a **Waitrose Foodhall** in the basement and the **1864 Rooftop Bar & Kitchen** is open to 10pm.
 
 ![John Lewis on a traffic-free Oxford Street, with star lights strung across the road and shoppers walking down the middle](../../assets/articles/london-department-stores-compared/john-lewis-oxford-street.jpg)
 
