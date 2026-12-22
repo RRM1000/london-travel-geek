@@ -8,7 +8,6 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
 
 <BaseLayout title="Your London trip plan" description="Your day-by-day London itinerary." noindex>
   <article class="trip container" id="trip" data-endpoint={ENDPOINT}>
-    <p class="eyebrow">London Travel Geek</p>
     <h1 id="trip-title">Your London trip plan</h1>
     <p class="trip__status" id="trip-status" role="status">Loading your plan...</p>
     <div id="trip-body" hidden></div>
@@ -379,7 +378,7 @@ const ENDPOINT = "https://edaiinwgjnqdthjanmrd.supabase.co/functions/v1/newslett
   .trip__tag {
     padding: 0.15rem 0.55rem;
     border: 1px solid var(--line-strong);
-    border-radius: 999px;
+    border-radius: 8px;
     font-size: 0.8rem;
   }
 

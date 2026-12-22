@@ -19,6 +19,8 @@ interface Props {
   publishedAt?: Date;
   updatedAt?: Date;
   breadcrumbs?: Array<{ label: string; href?: string }>;
+  /** The places a list guide covers, in page order, each with its heading's anchor. */
+  listItems?: Array<{ name: string; anchor: string }>;
 }
 
 const {
@@ -32,6 +34,7 @@ const {
   publishedAt,
   updatedAt,
   breadcrumbs = [],
+  listItems = [],
 } = Astro.props;
 
 const pageTitle =
@@ -76,6 +79,11 @@ const structuredData = {
   datePublished: publishedAt?.toISOString(),
   dateModified: (updatedAt ?? publishedAt)?.toISOString(),
   inLanguage: "en-GB",
+  // No named writers on the site, so the publication is the author.
+  author:
+    contentType === "article"
+      ? { "@type": "Organization", name: activeSite.name, url: new URL("/", siteOrigin).toString() }
+      : undefined,
   publisher: {
     "@type": "Organization",
     name: activeSite.name,
@@ -99,8 +107,24 @@ const breadcrumbData =
         })),
       }
     : undefined;
+const listData =
+  listItems.length > 2
+    ? {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: title,
+        numberOfItems: listItems.length,
+        itemListElement: listItems.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.name,
+          url: `${canonicalUrl}#${item.anchor}`,
+        })),
+      }
+    : undefined;
+const graph = [structuredData, breadcrumbData, listData].filter(Boolean);
 const jsonLd = JSON.stringify(
-  breadcrumbData ? [structuredData, breadcrumbData] : structuredData,
+  graph.length > 1 ? graph : structuredData,
 ).replace(/</g, "\\u003c");
 ---
 

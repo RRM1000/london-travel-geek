@@ -139,10 +139,9 @@ const walkabilityLabel = `${walkability} out of 5`;
   .at-a-glance {
     overflow: hidden;
     margin: var(--space-5) 0;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-lg);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
     background: var(--surface);
-    box-shadow: var(--shadow-sm);
   }
 
   .at-a-glance .at-a-glance__head {
@@ -152,33 +151,15 @@ const walkabilityLabel = `${walkability} out of 5`;
     padding: 1.1rem var(--space-4) 0;
   }
 
-  /* The rule runs from the title to the card edge - a labelled divider,
-     not a floating caption. */
-  .at-a-glance .at-a-glance__head::after {
-    flex: 1;
-    height: 1px;
-    background: var(--line);
-    content: "";
-  }
-
   .at-a-glance .at-a-glance__title {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     margin: 0;
     color: var(--ink);
-    font-family: var(--body);
-    font-size: 0.86rem;
-    font-variation-settings: "wght" 700;
-  }
-
-  /* A little roundel in front of the title - the one decorative note. */
-  .at-a-glance .at-a-glance__title::before {
-    width: 0.6rem;
-    height: 0.6rem;
-    border: 2.5px solid var(--accent);
-    border-radius: 50%;
-    content: "";
+    font-family: var(--display);
+    font-size: 1.3rem;
+    font-variation-settings: "opsz" 30, "wght" 600;
   }
 
   .at-a-glance .at-a-glance__grid {
@@ -250,7 +231,6 @@ const walkabilityLabel = `${walkability} out of 5`;
     gap: var(--space-4);
     padding: var(--space-4);
     border-top: 1px solid var(--line);
-    background: color-mix(in srgb, var(--surface-strong) 42%, var(--surface));
   }
 
   .at-a-glance .at-a-glance__label {
@@ -273,10 +253,9 @@ const walkabilityLabel = `${walkability} out of 5`;
     display: inline-block;
     padding: 0.28rem 0.7rem;
     border: 1px solid var(--line);
-    border-radius: 999px;
+    border-radius: 6px;
     background: var(--surface);
-    font-size: 0.84rem;
-    font-variation-settings: "wght" 600;
+    font-size: 0.9rem;
   }
 
   .at-a-glance .at-a-glance__stations {

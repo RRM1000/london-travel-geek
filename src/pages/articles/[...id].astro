@@ -86,6 +86,16 @@ if (entry.data.area) {
   headings = rendered.headings;
 }
 
+// The places this guide gives a card, in order, for its ItemList data.
+const plain = (t: string) => t.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase();
+const carded = (entry.body ?? "").split(/^(?=#{2,4} )/m)
+  .filter((part) => /^#{2,4} /.test(part) && part.includes("```venue-card"))
+  .map((part) => plain(part.slice(part.indexOf(" "), part.indexOf("\n"))));
+const listItems = carded
+  .map((key) => headings.find((h: { text: string }) => plain(h.text) === key))
+  .filter(Boolean)
+  .map((h: any) => ({ name: h.text, anchor: h.slug }));
+
 // A {camden map} marker: load that venue map, mark our picks on it, and render it below so the
 // inline script can move it into the marker's slot before the map script mounts.
 const mapSlug = venueMapSlug(entry.body ?? "");
@@ -115,6 +125,7 @@ if (mapSlug && fs.existsSync(`data/3d-maps/${mapSlug}.json`)) {
   heroImageLicense={entry.data.heroImageLicense}
   heroImageLicenseUrl={entry.data.heroImageLicenseUrl}
   headings={headings}
+  listItems={listItems}
   closingHtml={closingHtml}
   closingHeadings={closingHeadings}
   whereToStayHtml={whereToStayHtml}

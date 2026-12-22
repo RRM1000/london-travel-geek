@@ -78,6 +78,8 @@ interface Props {
   heroImageLicense?: string;
   heroImageLicenseUrl?: string;
   headings?: Heading[];
+  /** The places a list guide covers, for its ItemList data. */
+  listItems?: Array<{ name: string; anchor: string }>;
   area?: AreaMeta;
   // A venue with upcoming events but no area guide of its own (ExCeL, Olympia)
   // - the exact `venue` string used in src/data/events.json. Renders the same
@@ -110,6 +112,7 @@ const {
   heroImageLicense,
   heroImageLicenseUrl,
   headings = [],
+  listItems = [],
   area,
   venueEvents,
   faq = [],
@@ -282,6 +285,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
   publishedAt={publishedAt}
   updatedAt={updatedAt}
   breadcrumbs={breadcrumbs}
+  listItems={listItems}
 >
   <article class="article">
     <!-- Full-Width Hero Banner right under the navbar -->
@@ -301,7 +305,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
       <div class="container article__hero-content">
         <Breadcrumbs items={breadcrumbs} />
         <header class="article__header">
-          <p class="eyebrow"><a href={categoryHref(category)}>{category}</a></p>
           <h1>{title}</h1>
           <p class="article__description">{description}</p>
         </header>
@@ -1070,16 +1073,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
     gap: 0.75rem;
   }
 
-  .article__header .eyebrow a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  .article__header .eyebrow a:hover {
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-  }
-
   .article__header h1 {
     font-size: clamp(1.9rem, 3.6vw, 3rem);
     line-height: 1.12;
@@ -1122,7 +1115,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
       aspect-ratio: 2 / 1;
     }
     .article__description { font-size: 1rem; }
-    .article__header .eyebrow { display: none; }
     .article__hero-credit { display: none; }
     .article__sub-hero .article__tags { display: none; }
   }
@@ -1164,7 +1156,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
   .article__walks-note {
     margin: 0 0 var(--space-5);
     padding: 0.7rem 1rem;
-    border-left: 3px solid var(--accent);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
     background: var(--surface);
     font-size: 0.95rem;
   }
@@ -1176,13 +1169,12 @@ const hasAds = !isAdFree(Astro.url.pathname);
   }
 
   .article__tags li {
-    padding: 0.35rem 0.75rem;
+    padding: 0.3rem 0.65rem;
     border: 1px solid var(--line);
-    border-radius: 999px;
+    border-radius: 6px;
     background: var(--surface);
     color: var(--muted);
-    font-size: 0.76rem;
-    font-weight: 750;
+    font-size: 0.86rem;
     transition: all 0.15s ease;
   }
 
@@ -1387,10 +1379,9 @@ const hasAds = !isAdFree(Astro.url.pathname);
   .article__body :global(.stay-strip) {
     margin-block: 1.75rem;
     padding: 0.6rem 0.65rem 0.65rem 0.85rem;
-    border: 1px solid var(--line);
-    border-radius: 0.9rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
     background: var(--surface);
-    box-shadow: 0 0.35rem 1rem rgb(15 39 54 / 0.05);
   }
 
   .article__body :global(.stay-strip__form) {
@@ -1725,10 +1716,9 @@ const hasAds = !isAdFree(Astro.url.pathname);
   .article__body :global(.line-guide) {
     margin: 0.85rem 0 1.15rem;
     padding: 1rem 1.15rem;
-    border: 1px solid var(--line);
-    border-radius: var(--card-radius);
-    background: linear-gradient(135deg, var(--surface), color-mix(in srgb, var(--page) 70%, var(--surface)));
-    box-shadow: 0 0.55rem 1.35rem rgb(15 39 54 / 0.07);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
   }
 
   .article__body :global(.line-name) {
@@ -1828,8 +1818,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
   .article__body :global(.line-guide__likelihood) {
     margin: 1.1rem 0 1.25rem;
     padding: 0.8rem 0.9rem;
-    border-left: 0.25rem solid var(--accent);
-    border-radius: 0 0.5rem 0.5rem 0;
+    border: 1px solid var(--line);
+    border-radius: 8px;
     background: var(--page);
   }
 

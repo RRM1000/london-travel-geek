@@ -791,6 +791,13 @@ const heroSlides = [
       linear-gradient(0deg, rgb(14 27 44 / 0.55) 0%, transparent 38%);
   }
 
+  /* On a phone the text runs the full width of the photo, so the shade does too. */
+  @media (max-width: 48rem) {
+    .hero__overlay {
+      background: linear-gradient(0deg, rgb(14 27 44 / 0.72) 0%, rgb(14 27 44 / 0.52) 100%);
+    }
+  }
+
   .hero__content {
     position: relative;
     z-index: 3;
