@@ -43,7 +43,13 @@ Camden Market's own site divides it into three quarters, Lock, Stables and Hawle
 
 ### Camden Lock
 
-**Camden Lock Place, NW1 8AF.** The original market, opened as a weekend crafts market beside Hampstead Road Lock in 1974. The main entrance is on Camden Lock Place, just over the canal bridge on Chalk Farm Road, and there is a second way in from the towpath.
+```venue-card
+Good for: Street food, crafts and gifts
+Where: Camden Lock Place, NW1 8AF
+Getting in: Over the canal bridge, or from the towpath
+```
+
+The original market, opened as a weekend crafts market beside Hampstead Road Lock in 1974. The main entrance is on Camden Lock Place, just over the canal bridge on Chalk Farm Road, and there is a second way in from the towpath.
 
 It has three parts. **West Yard**, on the cobbles around the lock basin, has the biggest run of street food counters, with seating by the water. **Middle Yard** and **East Yard** hold craft and gift stalls. The **Market Hall**, built in brick and cast iron in 1991, has three floors of jewellery, gifts and clothing round an open atrium.
 
@@ -61,7 +67,13 @@ It has three parts. **West Yard**, on the cobbles around the lock basin, has the
 
 ### The Stables
 
-**Chalk Farm Road, NW1 8AH.** The largest part, in the former Pickfords stables and the Grade II listed horse hospital that served the horses pulling vans and canal barges. Most shops sit in railway arches and the brick **Horse Tunnels** beneath them, with bronze horses along the way. Enter from Chalk Farm Road or through the Horse Hospital entrance.
+```venue-card
+Good for: Vintage clothing, antiques and furniture
+Where: Chalk Farm Road, NW1 8AH
+Getting in: Chalk Farm Road, or the Horse Hospital entrance
+```
+
+The largest part, in the former Pickfords stables and the Grade II listed horse hospital that served the horses pulling vans and canal barges. Most shops sit in railway arches and the brick **Horse Tunnels** beneath them, with bronze horses along the way.
 
 This is where the vintage clothing, antiques and furniture are, plus a second cluster of food stalls around **Stables Yard** and **Italian Alley**. **North Yard**, at the back, is the market's restaurant quarter and stays open in the evenings. The cobbles and listed buildings make parts of the Stables uneven underfoot; lifts run between Saddle Row and the basement.
 
@@ -71,7 +83,14 @@ This is where the vintage clothing, antiques and furniture are, plus a second cl
 
 ### Hawley Wharf
 
-**Chalk Farm Road, NW1 8AA.** The newest part, on the canal east of Chalk Farm Road, opened in stages from 2021 on the site of the old Canal Market and Camden Lock Village. Its covered food courts, the **Waterside Halls**, are the place to eat sitting down in bad weather, and they run later than the rest: **food halls 11.30am to 11pm daily**. Its shops keep shorter hours (12pm to 6pm Monday to Wednesday, to 7pm on Fridays and Saturdays).
+```venue-card
+Good for: Eating sitting down in bad weather
+Opening times: Food halls 11.30am to 11pm daily
+Good to know: Step-free, with lifts to every floor
+Where: Chalk Farm Road, NW1 8AA
+```
+
+The newest part, on the canal east of Chalk Farm Road, opened in stages from 2021 on the site of the old Canal Market and Camden Lock Village. Its covered food courts, the **Waterside Halls**, run later than the rest. Its shops keep shorter hours (12pm to 6pm Monday to Wednesday, to 7pm on Fridays and Saturdays).
 
 ![Café and bar terraces under a glazed brick railway arch at Hawley Wharf, with people sitting among planters in the sun](../../assets/articles/camden-market-guide/hawley-wharf-arches.jpg)
 
@@ -81,7 +100,7 @@ Hawley Wharf also holds a Curzon cinema, the Lane7 bowling bar and **Babylon Par
 
 ![Inside Babylon Park, with arcade machines, a small rollercoaster and neon alien screens on two levels](../../assets/articles/camden-market-guide/babylon-park-hawley-wharf.jpg)
 
-*Babylon Park at Hawley Wharf.* **It is step-free**, with lifts to every floor and a Changing Places toilet. Entrances are off Camden High Street, along Water Lane from Kentish Town Road, and from the canal towpath.
+*Babylon Park at Hawley Wharf.* It has a Changing Places toilet. Entrances are off Camden High Street, along Water Lane from Kentish Town Road, and from the canal towpath.
 
 ![Brick warehouses and new blocks along the Regent's Canal at Hawley Wharf, with the towpath curving below](../../assets/articles/camden-market-guide/camden-canal-hawley-wharf.jpg)
 
@@ -93,9 +112,15 @@ The counters that line the lock basin are West Yard, part of Camden Lock. Food i
 
 ### BOXPARK Camden, the old Buck Street Market
 
-**192–198 Camden High Street, NW1 8QP.** Buck Street Market, the shipping-container market by the station, became **BOXPARK Camden** in September 2024 after BOXPARK took over the site. It now has three floors of street food counters, bars, shops and a roof terrace.
+```venue-card
+Good for: Street food, bars and a roof terrace
+Opening times: 10am to 11pm Mon–Thu, 11.30pm Fri–Sat, 9pm Sun
+Where: 192–198 Camden High Street, NW1 8QP
+```
 
-**It runs to its own hours**, later than the market's: 10am to 11pm Monday to Thursday, to 11.30pm on Fridays and Saturdays, and to 9pm on Sundays. Its [traders](https://www.boxpark.co.uk/venues/camden) include Jhol Momo, Pho Kae, Black Bear Burger, Elia and a second Yorkshire Burrito counter.
+Buck Street Market, the shipping-container market by the station, became **BOXPARK Camden** in September 2024 after BOXPARK took over the site. It now has three floors of street food counters, bars, shops and a roof terrace.
+
+**It runs to its own hours**, later than the market's. Its [traders](https://www.boxpark.co.uk/venues/camden) include Jhol Momo, Pho Kae, Black Bear Burger, Elia and a second Yorkshire Burrito counter.
 
 ![The BOXPARK Camden building of stacked black and blue shipping containers lettered Eat Drink Play, with tables outside](../../assets/articles/camden-market-guide/boxpark-camden.jpg)
 
@@ -113,19 +138,39 @@ These are the stalls that independent reviewers and food channels keep naming: T
 
 *Stables Market, units 705–706 · [Camden Market listing](https://camdenmarket.com/food-drink/funky-chips)*
 
+```venue-card
+What to order: Masala fries
+Where: Stables Market, units 705–706
+Button: See the market listing | https://camdenmarket.com/food-drink/funky-chips
+```
+
 Fresh-cut chips fried to order and piled into boxes with sauces, spices, cheese, chillies, pickles and crispy onions; the **masala fries** are the order The Infatuation names. Only Scrans, FoodyFella, Randomly Food and The JNLT Channel all film it. It is a few units from Asador, and The Infatuation's advice is steak from one and chips from the other.
 
 ### Asador
 
 *West Yard unit 8 and Stables Yard 704 · daily 10am–6pm · [Camden Market listing](https://camdenmarket.com/food-drink/asador)*
 
-An Argentinian charcoal grill doing **steak and chips** and steak sandwiches, topped with melted cheese and chimichurri. The Infatuation says the queue at the Stables counter can be quoted as an hour but is usually half that, and both Only Scrans and Nicole Danner start their Camden films here.
+```venue-card
+What to order: Steak and chips, or a steak sandwich
+Opening times: Daily 10am–6pm
+Where: West Yard unit 8 and Stables Yard 704
+Button: See the market listing | https://camdenmarket.com/food-drink/asador
+```
+
+An Argentinian charcoal grill whose steak comes topped with melted cheese and chimichurri. The Infatuation says the queue at the Stables counter can be quoted as an hour but is usually half that, and both Only Scrans and Nicole Danner start their Camden films here.
 
 ### Yorkshire Burrito
 
 *West Yard · Monday–Thursday 11am–6pm, Friday–Sunday 11am–7pm · [Camden Market listing](https://camdenmarket.com/food-drink/yorkshire-burrito)*
 
-A Sunday roast wrapped in a Yorkshire pudding: beef, chicken or cauliflower cheese with roast potatoes and stuffing, and gravy on the side. Secret London, Only Scrans, FoodyFella and Randomly Food all order it. It is the black-and-pink kiosk in West Yard, and there is a second counter at BOXPARK Camden.
+```venue-card
+What to order: A Sunday roast wrapped in a Yorkshire pudding
+Opening times: Mon–Thu 11am–6pm, Fri–Sun 11am–7pm
+Where: West Yard, and BOXPARK Camden
+Button: See the market listing | https://camdenmarket.com/food-drink/yorkshire-burrito
+```
+
+The roast is beef, chicken or cauliflower cheese with roast potatoes and stuffing, and gravy on the side. Secret London, Only Scrans, FoodyFella and Randomly Food all order it. It is the black-and-pink kiosk in West Yard, and there is a second counter at BOXPARK Camden.
 
 ![Shoppers walking past the Mamma Focaccia and Yorkshire Burrito kiosks in Camden Market's West Yard](../../assets/articles/best-street-food-london/camden-market-food-stalls.jpg)
 
@@ -135,11 +180,25 @@ A Sunday roast wrapped in a Yorkshire pudding: beef, chicken or cauliflower chee
 
 *West Yard unit 19 · Monday–Friday 11am–6pm, weekends to 7pm · [Camden Market listing](https://camdenmarket.com/food-drink/meathead-mexican)*
 
-**Beef birria tacos**: slow-cooked meat and cheese in corn tortillas, with birria sauce for dipping. The Infatuation calls them "excellent" and suggests them as the thing to eat while you wait for Asador. An and Freddie, Nicole Danner and Randomly Food all stop here.
+```venue-card
+What to order: Beef birria tacos
+Opening times: Mon–Fri 11am–6pm, weekends to 7pm
+Where: West Yard unit 19
+Button: See the market listing | https://camdenmarket.com/food-drink/meathead-mexican
+```
+
+The tacos are slow-cooked meat and cheese in corn tortillas, with birria sauce for dipping. The Infatuation calls them "excellent" and suggests them as the thing to eat while you wait for Asador. An and Freddie, Nicole Danner and Randomly Food all stop here.
 
 ### The Mac Factory
 
 *West Yard · Monday–Thursday 11am–6pm, Friday–Sunday 11am–7pm · [Camden Market listing](https://camdenmarket.com/food-drink/mac-factory)*
+
+```venue-card
+What to order: Truffled Shroom macaroni cheese
+Opening times: Mon–Thu 11am–6pm, Fri–Sun 11am–7pm
+Where: West Yard
+Button: See the market listing | https://camdenmarket.com/food-drink/mac-factory
+```
 
 Macaroni cheese cooked to order in half a dozen versions, from the plain Nostalgic to the **Truffled Shroom** and a lobster mac, each finished with a sourdough, parmesan and thyme crumb. Secret London lists it, and Only Scrans and FoodyFella both film it. A small walk-up counter.
 
@@ -147,11 +206,24 @@ Macaroni cheese cooked to order in half a dozen versions, from the plain Nostalg
 
 *West Yard and Hawley Wharf · [Camden Market listing](https://camdenmarket.com/food-drink/khaao-karachi)*
 
-**Cheesy naan melts** from a Karachi family: Pakistani naan filled with chicken malai or a lamb seekh kebab, cheddar, salad and mint yoghurt. The menu is halal. Only Scrans, Nicole Danner and Randomly Food all try the naan.
+```venue-card
+What to order: Cheesy naan melt
+Good to know: The menu is halal
+Where: West Yard and Hawley Wharf
+Button: See the market listing | https://camdenmarket.com/food-drink/khaao-karachi
+```
+
+**Cheesy naan melts** from a Karachi family: Pakistani naan filled with chicken malai or a lamb seekh kebab, cheddar, salad and mint yoghurt. Only Scrans, Nicole Danner and Randomly Food all try the naan.
 
 ### Peckish by Bill or Beak
 
 *West Yard · [Camden Market listing](https://camdenmarket.com/food-drink/peckish-by-bill-or-beak)*
+
+```venue-card
+What to order: Smash burger, or honey-butter fried chicken
+Where: West Yard
+Button: See the market listing | https://camdenmarket.com/food-drink/peckish-by-bill-or-beak
+```
 
 **Smashed-patty cheeseburgers** and honey-butter fried chicken with jalapeño mayo, at Camden Market since 2014. FoodyFella and Latifs Inspired both pick the smash burger, and Latifs lists it as halal.
 
@@ -159,31 +231,69 @@ Macaroni cheese cooked to order in half a dozen versions, from the plain Nostalg
 
 *Stables, Italian Alley unit 3 · Tuesday–Sunday 11am–7pm, closed Monday · [Camden Market listing](https://camdenmarket.com/food-drink/uh-k-dogs-n-juicy)*
 
-**Korean corn dogs** fried to order, with halal and vegetarian versions and fillings and coatings from mozzarella to fries and hot Cheetos. An and Freddie and Randomly Food both stop here. It is the one pick on this page that is shut on Mondays.
+```venue-card
+What to order: Korean corn dogs
+Opening times: Tue–Sun 11am–7pm
+Closed: Monday
+Good to know: Halal and vegetarian versions
+Where: Stables, Italian Alley unit 3
+Button: See the market listing | https://camdenmarket.com/food-drink/uh-k-dogs-n-juicy
+```
+
+**Korean corn dogs** fried to order, with fillings and coatings from mozzarella to fries and hot Cheetos. An and Freddie and Randomly Food both stop here.
 
 ### Pino's Warung
 
 *Stables, Italian Alley unit 4 · daily 10am–6pm · [Camden Market listing](https://camdenmarket.com/food-drink/pinos-warung)*
 
-Indonesian cooking from owner Pino Edwards: **chicken satay grilled over charcoal**, bakso (meatballs in a 12-hour bone broth) and gado gado salad. An and Freddie and Latifs Inspired both eat here, and Latifs lists it as halal. It is next door to Uh K-Dogs.
+```venue-card
+What to order: Chicken satay grilled over charcoal
+Opening times: Daily 10am–6pm
+Where: Stables, Italian Alley unit 4
+Button: See the market listing | https://camdenmarket.com/food-drink/pinos-warung
+```
+
+Indonesian cooking from owner Pino Edwards, whose menu also has bakso (meatballs in a 12-hour bone broth) and gado gado salad. An and Freddie and Latifs Inspired both eat here, and Latifs lists it as halal. It is next door to Uh K-Dogs.
 
 ### Magic Falafel
 
 *Stables, 312–313 Paddock Lane · daily 10am–8pm · [Camden Market listing](https://camdenmarket.com/food-drink/magic-falafel)*
 
-Vegan, gluten-free falafel made from chickpeas, in pitta or on salad, with pickled chillies. Secret London and Mob both name it among London's best falafel. It closes an hour after most of the market.
+```venue-card
+What to order: Falafel in pitta or on salad
+Opening times: Daily 10am–8pm
+Good for: Vegans, and gluten-free eating
+Where: Stables, 312–313 Paddock Lane
+Button: See the market listing | https://camdenmarket.com/food-drink/magic-falafel
+```
+
+The falafel is made from chickpeas and comes with pickled chillies. Secret London and Mob both name it among London's best falafel. It closes an hour after most of the market.
 
 ### Chin Chin Labs
 
 *49–50 Camden Lock Place · daily 12pm–7pm · [Camden Market listing](https://camdenmarket.com/food-drink/chin-chin-labs)*
 
-Ice cream frozen to order with liquid nitrogen, in clouds of vapour behind the counter, and the **hot chocolate topped with blowtorched marshmallow**. Secret London and The Infatuation both list it, and it opens at noon.
+```venue-card
+What to order: Nitro ice cream, or the marshmallow hot chocolate
+Opening times: Daily 12pm–7pm
+Where: 49–50 Camden Lock Place
+Button: See the market listing | https://camdenmarket.com/food-drink/chin-chin-labs
+```
+
+Ice cream frozen to order with liquid nitrogen, in clouds of vapour behind the counter, and the **hot chocolate topped with blowtorched marshmallow**. Secret London and The Infatuation both list it.
 
 ### Humble Crumble
 
 *Stables, unit 739 · [Camden Market listing](https://camdenmarket.com/food-drink/humble-crumble)*
 
-**Apple crumble with hot custard**, plus seasonal fruit versions and extra toppings. Only Scrans, FoodyFella, Nicole Danner and The JNLT Channel all end their Camden films here, and it is the dessert with the queue. There is a second Humble Crumble at Old Spitalfields; see our [market stalls guide](/articles/best-market-stalls-london/#humble-crumble).
+```venue-card
+What to order: Apple crumble with hot custard
+Good to know: The dessert with the queue
+Where: Stables, unit 739
+Button: See the market listing | https://camdenmarket.com/food-drink/humble-crumble
+```
+
+The crumble also comes in seasonal fruit versions, with extra toppings. Only Scrans, FoodyFella, Nicole Danner and The JNLT Channel all end their Camden films here, and it is the dessert with the queue. There is a second Humble Crumble at Old Spitalfields; see our [market stalls guide](/articles/best-market-stalls-london/#humble-crumble).
 
 ![A Humble Crumble pot of crumble under a layer of custard, held on a black tray](../../assets/articles/camden-market-guide/humble-crumble-custard.jpg)
 
@@ -203,7 +313,15 @@ The Stables holds most of the vintage, antiques and subculture shops; one record
 
 *Stables, 45 Gin House · Monday–Thursday 11am–7.30pm, Friday–Sunday 10am–8pm · [Camden Market listing](https://camdenmarket.com/shops/cyberdog)*
 
-Neon clubwear and futuristic fashion on three floors, behind two giant robot statues at the door. Staff dance on podiums to a DJ, and it is free to walk through. It has been there since 1994.
+```venue-card
+What to buy: Neon clubwear, over three floors
+Opening times: Mon–Thu 11am–7.30pm, Fri–Sun 10am–8pm
+Good to know: Free to walk through
+Where: Stables, 45 Gin House
+Button: See the market listing | https://camdenmarket.com/shops/cyberdog
+```
+
+Neon clubwear and futuristic fashion , behind two giant robot statues at the door. Staff dance on podiums to a DJ. It has been there since 1994.
 
 ![The neon-lit shop floor of Cyberdog under a pink sign reading Raving Since '94](../../assets/articles/camden-market-guide/cyberdog-raving-since-94.jpg)
 
@@ -217,37 +335,79 @@ Neon clubwear and futuristic fashion on three floors, behind two giant robot sta
 
 *Stables, units 25–27 · daily 10am–7pm · [Camden Market listing](https://camdenmarket.com/shops/dr-martens)*
 
+```venue-card
+What to buy: Classic boots and limited editions
+Opening times: Daily 10am–7pm
+Where: Stables, units 25–27
+Button: See the market listing | https://camdenmarket.com/shops/dr-martens
+```
+
 A two-storey Dr. Martens shop with the classic boots, exclusives and limited editions, and displays on the brand's history.
 
 ### Collectif
 
 *Stables, 36 Stables Yard · Monday–Friday 10am–6.30pm, weekends to 7pm · [Camden Market listing](https://camdenmarket.com/shops/collectif)*
 
-Womenswear, accessories and shoes in 1940s-to-1970s styles with a rock-and-roll streak. It started as a Camden Market stall in 2000 and is now a two-floor shop.
+```venue-card
+What to buy: Womenswear in 1940s-to-1970s styles
+Opening times: Mon–Fri 10am–6.30pm, weekends to 7pm
+Where: Stables, 36 Stables Yard
+Button: See the market listing | https://camdenmarket.com/shops/collectif
+```
+
+The clothes, accessories and shoes have a rock-and-roll streak. It started as a Camden Market stall in 2000 and is now a two-floor shop.
 
 ### Modfather
 
 *Stables, 37 Stables Yard · daily 11am–6.30pm · [Camden Market listing](https://camdenmarket.com/shops/modfather)*
 
-A father-and-son shop for mods, skinheads and scooter fans, selling heritage brands such as Merc, Gabicci and Lambretta among 1960s memorabilia and signed scooter helmets. It won Best Market Trader at the Camden Inspire Awards in 2018.
+```venue-card
+What to buy: Merc, Gabicci and Lambretta
+Opening times: Daily 11am–6.30pm
+Where: Stables, 37 Stables Yard
+Button: See the market listing | https://camdenmarket.com/shops/modfather
+```
+
+A father-and-son shop for mods, skinheads and scooter fans, selling heritage brands among 1960s memorabilia and signed scooter helmets. It won Best Market Trader at the Camden Inspire Awards in 2018.
 
 ### Fleming Fine Antiques
 
 *Stables, Arch 68 Saddle Row · daily 10am–6pm · [Camden Market listing](https://camdenmarket.com/shops/fleming-antiques)*
 
-An antiques dealer in a railway arch, with small decorative pieces, collectables, furniture and design classics from several periods. The stock changes constantly.
+```venue-card
+What to buy: Small decorative pieces and collectables
+Opening times: Daily 10am–6pm
+Where: Stables, Arch 68 Saddle Row
+Button: See the market listing | https://camdenmarket.com/shops/fleming-antiques
+```
+
+An antiques dealer in a railway arch, with furniture and design classics from several periods too. The stock changes constantly.
 
 ### Time Tunnel Vintage
 
 *Stables, D04 Horse Tunnels · Monday–Friday 11am–6pm, weekends 10.30am–6pm · [Camden Market listing](https://camdenmarket.com/shops/time-tunnel-vintage)*
 
-Second-hand clothing with a focus on motorcycle jackets, denim, military and British youth-culture pieces, in the Horse Tunnels. It has been buying and selling vintage for over 25 years. Our [vintage shopping guide](/articles/vintage-shopping-london/) puts it alongside the other shops, markets and charity shops across London.
+```venue-card
+What to buy: Motorcycle jackets, denim and military clothing
+Opening times: Mon–Fri 11am–6pm, weekends 10.30am–6pm
+Where: Stables, D04 Horse Tunnels
+Button: See the market listing | https://camdenmarket.com/shops/time-tunnel-vintage
+```
+
+Second-hand clothing, British youth-culture pieces included. It has been buying and selling vintage for over 25 years. Our [vintage shopping guide](/articles/vintage-shopping-london/) puts it alongside the other shops, markets and charity shops across London.
 
 ### Camden Lock Vinyl
 
 *Camden Lock, 35b Middle Yard · Monday–Friday 11am–5pm, weekends from 9am · [Camden Market listing](https://camdenmarket.com/shops/camden-lock-vinyl)*
 
-Records leaning to Motown, Bob Marley and other classics, with music on the stereo. If they do not have something, they will try to find it within about a week.
+```venue-card
+What to buy: Motown and Bob Marley records
+Opening times: Mon–Fri 11am–5pm, weekends from 9am
+Where: Camden Lock, 35b Middle Yard
+Button: See the market listing | https://camdenmarket.com/shops/camden-lock-vinyl
+```
+
+The stock leans to the classics, with music on the stereo. If they do not have something, they will try to find it within about a week.
 
 ## Opening hours and when to go
 
