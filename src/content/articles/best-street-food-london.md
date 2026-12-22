@@ -114,11 +114,21 @@ Trade most days, have seating and work in the rain; they suit groups who want di
 
 *21 traders · daily · Cited by 3 sources*
 
-A covered food hall in a former banana warehouse off Earlham Street: 21 independent traders and two bars.
+```venue-card
+What to eat: Bleecker burgers, or cheese off a conveyor belt
+Stalls: 21 traders and two bars
+Opening times: Daily; 24 and 26 December 11am to 8pm
+Closed: 25 December
+Seating: Plenty, on communal benches and a mezzanine
+Where: Earlham Street · Covent Garden station
+Booking: walk-in | Tables of five or more can book
+```
+
+A covered food hall in a former banana warehouse off Earlham Street.
 
 **Bleecker Burger** won World's Best Burger 2026 and **Bad Boy Pizza Society** won the National Pizza Awards; **Pick & Cheese** runs a cheese conveyor belt, and a long run of pan-global counters fills the rest. Communal benches downstairs, a mezzanine above.
 
-**Plenty of seating, mainly walk-in; tables of five or more can book.** The outdoor tables are uncovered and close at 10pm. Live music and DJs run from 7pm every Friday and Saturday. It is closed on 25 December and open 11am to 8pm on 24 and 26 December. Covent Garden is the nearest station.
+The outdoor tables are uncovered and close at 10pm. Live music and DJs run from 7pm every Friday and Saturday.
 
 ![The two-level hall of Seven Dials Market, with communal benches under a glass roof](../../assets/articles/best-street-food-london/seven-dials-market.jpg)
 
@@ -128,35 +138,60 @@ A covered food hall in a former banana warehouse off Earlham Street: 21 independ
 
 *7–13 kitchens per site · daily · Cited by 3 sources*
 
+```venue-card
+What to eat: Southern Thai at Plaza Khao Gaeng, or BAO
+Stalls: 7 to 13 kitchens per site
+Opening times: New Oxford Street 11.30am to 11pm, Sunday to 9pm
+Seating: Plenty, indoors
+Where: 103–105 New Oxford Street; also Covent Garden and Battersea
+Booking: easy | Walk in or book ahead
+```
+
 **Chef-led**: closer to restaurants sharing a room than a street food market.
 
 Tottenham Court Road has seven kitchens including **Plaza Khao Gaeng** for Southern Thai curries. Covent Garden has six. Battersea, inside Battersea Power Station, has eleven food brands and three standalone restaurants, the widest cuisine spread of the three, including the noodle-shop version of **BAO**.
-
-**Plenty of seating, indoors; walk in or book ahead.** The Tottenham Court Road site is at 103–105 New Oxford Street and opens 11.30am to 11pm, to 9pm on Sunday.
 
 ### Bang Bang Oriental, Colindale
 
 *25+ kiosks · daily · Cited by 3 sources*
 
+```venue-card
+What to eat: Roast duck, hand-pulled noodles and dim sum
+Stalls: 25+ kiosks
+Opening times: 12pm to 9.30pm, Fri and Sat to 10pm
+Seating: Around 450 covers
+Where: 399 Edgware Road · Colindale
+Booking: walk-in | No reservations
+```
+
 ![The interior of Bang Bang Oriental, a timber-ceilinged food hall with long communal tables full of people eating, kiosks including a Yo Tokyo sushi and ramen counter along the far wall](../../assets/articles/best-street-food-london/bang-bang-oriental.jpg)
 
 *Bang Bang Oriental.*
 
-A pan-Asian food hall and the successor to Oriental City — Chinese, Korean, Japanese, Vietnamese, Malaysian, Thai and Taiwanese counters around 450 covers.
+A pan-Asian food hall and the successor to Oriental City — Chinese, Korean, Japanese, Vietnamese, Malaysian, Thai and Taiwanese counters.
 
 The draw is regional cooking: **Four Seasons** for Cantonese roast meats and Hong Kong-style roast duck, **Very Duck** for hand-pulled noodles, **Royal China One68 Dim Sum**, **Yo Tokyo** for sushi and ramen, **Coconut Tree** for Malaysian, **Café La Viet** for pho, **Harune Korean Kitchen**, **Ji The Chicken Shop** for Taiwanese fried chicken and **Tiger Hill** for bubble tea.
 
-**Allow for the journey.** Colindale is on the Northern line, at 399 Edgware Road. **Walk-in only, no reservations.** Open 12pm to 9.30pm, to 10pm on Friday and Saturday; cash and card accepted.
+**Allow for the journey.** Colindale is on the Northern line. Cash and card are accepted.
 
 ### Market Halls, Victoria, Oxford Street, Canary Wharf and Paddington
 
 *8–11 kitchens per site · daily · Cited by 3 sources*
 
-**Four sites**, each with between eight and eleven kitchens plus bars.
+```venue-card
+What to eat: Le Bab kebabs, Gopal's Corner or Black Bear Burger
+Stalls: 8 to 11 kitchens per site
+Opening times: Daily to 10pm, 11pm at Oxford Street
+Breakfast: From 8am at Paddington and Canary Wharf
+Where: Victoria, Oxford Street, Canary Wharf and Paddington
+Booking: easy | Walk in or book; plenty of seating
+```
+
+Each of the four sites has bars too.
 
 Recurring names worth ordering from: **Le Bab** for gourmet kebabs, **Gopal's Corner** for Malaysian Tamil cooking (banana leaf rice, dosas) from the founder of Roti King, and **Black Bear Burger**. Victoria has nine kitchens over three floors and a roof terrace; Paddington has eight and is seconds from the station; Oxford Street has nine and Canary Wharf eleven.
 
-**Plenty of seating; walk in or book.** Venues close at 10pm (11pm at Oxford Street) and kitchens an hour earlier. Breakfast is served at Paddington (Farm Girl from 8am) and Canary Wharf (Eggslut from 8am); other kitchens open at 11.30am.
+Kitchens close an hour before the venue. Breakfast is Farm Girl at Paddington and Eggslut at Canary Wharf; other kitchens open at 11.30am.
 
 ![The upper floor of Market Halls Paddington, with the Gopal's Corner Malaysian counter under a banana-leaf mural on the left, a souvlaki and taco counter beyond it, and long communal tables running along a full-height glass wall](../../assets/articles/best-street-food-london/market-halls-paddington.jpg)
 
@@ -166,23 +201,39 @@ Recurring names worth ordering from: **Le Bab** for gourmet kebabs, **Gopal's Co
 
 *9 traders plus a bar · daily from 9am*
 
+```venue-card
+What to eat: Mexican, Neapolitan pizza, pasta or grills
+Stalls: 9 traders plus a bar
+Opening times: Mon–Thu 9am to 9pm, Fri–Sat to 9.30pm, Sun 10am to 7pm
+Good for: Families, with a soft play area
+Closed: Christmas Day
+Where: 45 Selborne Walk, E17 7JR · Walthamstow Central
+```
+
 Inside the 17&Central centre a minute from Walthamstow Central, with a **soft play area** built into it.
 
-Nine street food vendors and a cocktail bar: **Carne** for Mexico City and Tijuana street food, **Grano Fresco** for Neapolitan pizza, **Condito** for hand-made pasta, **Rice N Spice** for South Asian grills and kebabs, **Hi Wok** for American-Chinese boxes, **On Fries** for steak and fries with green sauce, and **Perky Blenders**, the east London roaster, for coffee. **The Drift** does the cocktails.
+**Carne** for Mexico City and Tijuana street food, **Grano Fresco** for Neapolitan pizza, **Condito** for hand-made pasta, **Rice N Spice** for South Asian grills and kebabs, **Hi Wok** for American-Chinese boxes, **On Fries** for steak and fries with green sauce, and **Perky Blenders**, the east London roaster, for coffee. **The Drift** does the cocktails.
 
-**Open 9am to 9pm Monday to Thursday, 9am to 9.30pm on Friday and Saturday, and 10am to 7pm on Sunday.** Closed on Christmas Day.
-
-It is on the first floor of the centre, with two event spaces. **45 Selborne Walk, E17 7JR**; Walthamstow Central, on the Victoria line, is under five minutes' walk.
+It is on the first floor of the centre, with two event spaces. Walthamstow Central is on the Victoria line.
 
 ### Tower Bridge Collective, Shad Thames
 
 *13 kitchens · daily from 8am*
 
-Thirteen independent kitchens a minute from the southern end of Tower Bridge, at 1 Horselydown Lane, with views of the bridge from the first floor.
+```venue-card
+What to eat: Korean fried chicken, musakhan or gyros
+Stalls: 13 kitchens
+Opening times: Daily 8am to 10.30pm
+Good for: Children and dogs
+Where: 1 Horselydown Lane, a minute from Tower Bridge
+Booking: walk-in | Bookings for 6 to 12 people
+```
+
+Independent kitchens by the southern end of Tower Bridge, with views of the bridge from the first floor.
 
 Korean fried chicken from **Clapping Seoul**, Palestinian **musakhan** from Baity, Greek gyros from Thatziki, Eritrean and Ethiopian stews from **House of Habesha**, and pizza from Leopard Pie.
 
-**Open 8am to 10.30pm every day**, with food served until 9.30pm (10pm Thursday to Saturday) and only some kitchens open for breakfast. Bookings are taken for 6 to 12 people. There is a children's play area and sandpit, and well-behaved dogs are welcome.
+Food is served until 9.30pm (10pm Thursday to Saturday), and only some kitchens open for breakfast. There is a children's play area and sandpit, and well-behaved dogs are welcome.
 
 ![Long high tables under a neon sign inside the Tower Bridge Collective food hall](../../assets/articles/best-street-food-london/tower-bridge-collective.jpg)
 
@@ -190,11 +241,19 @@ Korean fried chicken from **Clapping Seoul**, Palestinian **musakhan** from Bait
 
 ### Mercato Metropolitano, Elephant & Castle
 
-*40+ traders · daily · **open until late 2026** · Cited by 2 sources*
+*40+ traders · daily · **open until late 2026* · Cited by 2 sources**
 
-Its own site says the Elephant & Castle market is open until late 2026, at 42 Newington Causeway.
+```venue-card
+Stalls: Over forty independent traders
+Opening times: From noon Mon–Fri, 11am at weekends; to 1am Fri and Sat
+Seating: Piazzas, warehouses and a garden
+Good to know: Open until late 2026
+Where: 42 Newington Causeway
+```
 
-Over forty independent traders across 17,000 square feet of outdoor piazzas, indoor warehouses and a garden with bars. Open every day, including bank holidays: noon to 11pm Monday to Wednesday, to midnight on Thursday, to 1am on Friday, 11am to 1am on Saturday and 11am to 10pm on Sunday.
+The late 2026 date is from its own site.
+
+The site covers 17,000 square feet of outdoor piazzas, indoor warehouses and a garden with bars. Open every day, including bank holidays: noon to 11pm Monday to Wednesday, to midnight on Thursday, to 1am on Friday, 11am to 1am on Saturday and 11am to 10pm on Sunday.
 
 **Go before it ends.** The Mayfair and Wood Wharf markets are separate sites; Wood Wharf is a riverside food market in Canary Wharf.
 
@@ -208,11 +267,20 @@ Over forty independent traders across 17,000 square feet of outdoor piazzas, ind
 
 *100+ stalls · open daily, many stalls closed Mondays · Cited by 2 sources*
 
+```venue-card
+What to eat: Bao, chicken shawarma or vegetarian Indian
+Stalls: 100+
+Opening times: Mon–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm
+Closed: 25–27 December and 1 January
+Best time: Tuesday or Wednesday morning
+Where: London Bridge
+```
+
 A wholesale market since at least the 12th century, now produce traders and hot food side by side under the railway.
 
 **Borough Market Kitchen** is the dedicated street food section. Elsewhere it is cheese, fish, charcuterie and produce, plus **Bao Borough** (13 Stoney Street) for Taiwanese bao and **Arabica To Go** for chicken shawarma. **Horn OK Please** (dosas, kati rolls) and **Gujarati Rasoi** are vegetarian Indian stalls at Borough Market Kitchen, both open Tuesday to Sunday.
 
-**Open every day since 30 November:** Monday to Friday 10am–5pm, Saturday 9am–5pm, Sunday 10am–4pm, apart from 25–27 December and 1 January; Christmas Eve is 8am–3pm and 31 December 10am–3pm. Many stalls, including Kappacasein and Bread Ahead, still close on Mondays. Saturday is heaving; **Tuesday or Wednesday morning has room to move.** Seating is scarce.
+**Open every day since 30 November.** Christmas Eve is 8am–3pm and 31 December 10am–3pm. Many stalls, including Kappacasein and Bread Ahead, still close on Mondays. Saturday is heaving. Seating is scarce.
 
 ![Crowds moving between produce stalls under the iron roof of Borough Market](../../assets/articles/best-street-food-london/borough-market.jpg)
 
@@ -222,19 +290,33 @@ A wholesale market since at least the 12th century, now produce traders and hot 
 
 *~11 traders plus arch businesses · **Friday evening to Sunday only***
 
-A cramped railway alley called the Ropewalk, ten minutes from Borough.
+```venue-card
+What to eat: Duck frites, banh mi, dumplings or toasties
+Stalls: About 11, plus arch businesses
+Opening times: Fri 5.30–9pm, Sat 10am–5pm, Sun 11am–4pm
+Seating: Scarce and largely uncovered
+Where: Bermondsey, ten minutes from Borough
+```
+
+A cramped railway alley called the Ropewalk.
 
 Duck frites, Ethiopian from Amen, banh mi from Banh Mi Nen, Mr Dumpling, La Criolla empanadas, Mooncheese toasties and Maltby Smash'd burgers, plus permanent arches with a pizzeria, a Spanish bodega, a craft beer shop and a French bar.
 
-**Friday 5.30–9pm, Saturday 10am–5pm, Sunday 11am–4pm — and nothing the rest of the week.** Seating is scarce and largely uncovered.
-
 ### Southbank Centre Food Market, Waterloo
+
+```venue-card
+What to eat: Dosas, Afghan cooking or smash burgers
+Opening times: Fri 12pm–9pm, Sat 11am–9pm, Sun 12pm–6pm
+Seating: Picnic benches and the wall
+Good to know: Many traders no longer take cash
+Where: Southbank Centre Square · Waterloo
+```
 
 *Friday to Sunday only*
 
 Dosas, Afghan home cooking, Oklahoma-style smash burgers and desserts.
 
-**Friday 12pm–9pm, Saturday 11am–9pm, Sunday 12pm–6pm.** **It is on Southbank Centre Square, the Belvedere Road side of the Royal Festival Hall — not on the river.** Seating is picnic benches and the wall. Many traders no longer take cash.
+**The square is the Belvedere Road side of the Royal Festival Hall — not on the river.**
 
 ![Black gazebos of the Southbank Centre Food Market with a jerk chicken stall in front](../../assets/articles/best-street-food-london/southbank-food-market.jpg)
 
@@ -242,19 +324,34 @@ Dosas, Afghan home cooking, Oklahoma-style smash burgers and desserts.
 
 ### Broadway Market, Hackney
 
+```venue-card
+What to eat: Global street food, bakery and cheese
+Stalls: 28 for street food on Saturday, 10 on Sunday
+Opening times: Sat 9am–5pm, Sun 10am–4pm
+Seating: None, so take food into London Fields
+Where: Hackney
+```
+
 *Saturday and Sunday only*
 
 Global street food alongside produce, bakery and cheese, on a street of shops.
 
-The market lists 28 street food stalls on Saturdays and 10 on Sundays, alongside produce, bakery, meat, fish and olive stalls.
+There are also meat, fish and olive stalls.
 
-**Saturday 9am–5pm and Sunday 10am–4pm.** There is no seating; take food into London Fields. **Netil Market** is two minutes away, smaller and open more days.
+**Netil Market** is two minutes away, smaller and open more days.
 
 ### Portobello Road Market, Notting Hill
 
 *Hot food stalls Friday and Saturday · Cited by 9 sources*
 
-An antiques market with food on two fronts. On Portobello Road itself, in the middle of the market, street vendors serve paella, bratwurst, crêpes, churros and curry on Fridays and Saturdays. At the Golborne Road end, the market lists North African and Caribbean street food throughout the week.
+```venue-card
+What to eat: Paella, bratwurst, crêpes, churros and curry
+Opening times: Hot food stalls Friday and Saturday
+Best time: Saturday, the full market
+Where: Portobello Road, and the Golborne Road end
+```
+
+An antiques market with food on two fronts. On Portobello Road itself, in the middle of the market, street vendors trade on Fridays and Saturdays. At the Golborne Road end, the market lists North African and Caribbean street food throughout the week.
 
 ![Hot food stalls on Portobello Road, with a Vietnamese stall's menu board in the foreground, a food trailer behind it and shoppers walking between the stalls](../../assets/articles/best-street-food-london/portobello-road-food-stalls.jpg)
 
@@ -262,17 +359,25 @@ An antiques market with food on two fronts. On Portobello Road itself, in the mi
 
 **BAO Kusina** sells bao on Saturdays and Sundays, and **Falafel Point** trades Monday to Saturday.
 
-**Saturday is the full market and the day to go.** The market's own site gives trading days of Monday to Sunday, 8am to 7pm, and our [Portobello Road Market guide](/articles/portobello-road-market-guide/) sets out what trades on each. Our [best streets guide](/articles/best-streets-london/#portobello-road--antiques-on-saturday) covers the road itself.
+The market's own site gives trading days of Monday to Sunday, 8am to 7pm, and our [Portobello Road Market guide](/articles/portobello-road-market-guide/) sets out what trades on each. Our [best streets guide](/articles/best-streets-london/#portobello-road--antiques-on-saturday) covers the road itself.
 
 ### Old Spitalfields Market, Spitalfields
 
 *46 food and drink businesses · daily · Cited by 1 source*
 
-A retail market with food, under a Victorian roof between Liverpool Street and Brick Lane.
+```venue-card
+What to eat: The Kitchens, counters with communal tables
+Stalls: 46 food and drink businesses
+Opening times: Mon–Wed and Fri 10am–8pm, Thu 8am–6pm, Sat 10am–6pm, Sun 10am–5pm
+Seating: Covered, and reasonable
+Where: Between Liverpool Street and Brick Lane
+```
+
+A retail market with food, under a Victorian roof.
 
 **The Kitchens** is the food section, with counters around long communal tables, and a run of sit-down restaurants around the edge.
 
-**Open daily: Monday, Tuesday, Wednesday and Friday 10am–8pm, Thursday 8am–6pm (antiques day), Saturday 10am–6pm, Sunday 10am–5pm.** Covered, so it works in the rain, with reasonable seating.
+Thursday is antiques day. The roof means it works in the rain.
 
 ![Long communal tables full of people eating in front of the food counters at Old Spitalfields Market](../../assets/articles/best-street-food-london/old-spitalfields-kitchens.jpg)
 
@@ -280,13 +385,17 @@ A retail market with food, under a Victorian roof between Liverpool Street and B
 
 ### Upmarket, Brick Lane
 
+```venue-card
+What to eat: Street food and desserts
+Opening times: Mon–Sat 11am–6pm, Sun 10am–6pm
+Best time: Weekday lunchtimes
+Seating: Scarce
+Where: 83 Brick Lane, in the Old Truman Brewery
+```
+
 *daily, 11am–6pm, Sunday 10am–6pm*
 
-Street food, desserts and artisan produce stalls at 83 Brick Lane, in the Old Truman Brewery.
-
-It is open **Monday to Saturday 11am–6pm and Sunday 10am–6pm**, so everything shuts at 6pm.
-
-Seating is scarce. Weekday lunchtimes are quieter than weekends.
+There are artisan produce stalls too.
 
 ![A stall at Upmarket on Brick Lane serving Beijing dumplings and Chinese food, its trays of crispy chicken and stir-fries under heat lamps, with hand-lettered signs and further stalls stretching down the hall behind](../../assets/articles/best-street-food-london/upmarket-brick-lane.jpg)
 
@@ -294,13 +403,20 @@ Seating is scarce. Weekday lunchtimes are quieter than weekends.
 
 ### Canopy Market, King's Cross
 
+```venue-card
+What to eat: Bread Ahead, Casa Jorba, Aegean Deli and Casa Cannoli
+Opening times: Tue–Sun to 23 December, then usually Wed–Sun
+Shelter: Covered but open-sided
+Where: West Handyside Canopy, behind Granary Square
+```
+
 *Tuesday to Sunday to 23 December, then usually Wednesday to Sunday*
 
-Under the West Handyside Canopy, a Victorian goods canopy behind Granary Square.
+The canopy is a Victorian goods canopy.
 
 Street food alongside produce and makers, with **Bread Ahead**, **Casa Jorba** (Spanish deli), **Aegean Deli** and **Casa Cannoli** among the traders.
 
-**Christmas Under the Canopy runs 20 November to 23 December, Tuesday to Sunday:** Tuesday and Wednesday 12pm–7pm, Thursday and Friday 12pm–8pm, Saturday and Sunday 11am–6pm, closed Mondays except 21 December. Outside it, the market runs Friday to Sunday, with a street food edition on Wednesday and Thursday. Covered but open-sided — sheltered from rain, not from cold.
+**Christmas Under the Canopy runs 20 November to 23 December, Tuesday to Sunday:** Tuesday and Wednesday 12pm–7pm, Thursday and Friday 12pm–8pm, Saturday and Sunday 11am–6pm, closed Mondays except 21 December. Outside it, the market runs Friday to Sunday, with a street food edition on Wednesday and Thursday. It is sheltered from rain, not from cold.
 
 ---
 
