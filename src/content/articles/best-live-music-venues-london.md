@@ -399,8 +399,6 @@ Nearest station: Hackney Central, five minutes away
 Button: Visit the website | https://www.mothclub.co.uk/
 ```
 
-*around 200*
-
 **A Memorable Order of Tin Hats club**, still run as a members' social club during the day, with bingo and cheap pints, before it becomes a music room at night.
 
 ![A band setting up in front of the gold tinsel curtain at MOTH Club, under a gold glitter ceiling](../../assets/articles/best-live-music-venues-london/moth-club.jpg)
@@ -431,8 +429,6 @@ Where: 42–49 St Martin's Lane, WC2N 4EJ
 Booking: ticket | Tickets are issued by Ticketmaster
 Button: Book tickets | https://www.ticketmaster.co.uk/blue-note-london-tickets-london/venue/289099
 ```
-
-*Open since 23 September 2026*
 
 The club is in the basement beneath the St Martins Lane hotel. It opened on 23 September 2026, what would have been **John Coltrane's 100th birthday**. The second room, **B-Side**, hosts late sets and emerging artists.
 
@@ -506,7 +502,7 @@ Tickets are roughly half the price of the main room.
 What it is: Basement club; dinner while the band plays
 Price: £18 Sun to Thu, £23 Fri and Sat
 Sunday lunch: £16
-Doors: 6.30pm weeknights, 7pm weekends
+Doors: 6.30pm, or 7pm Friday and Saturday
 Where: 90 Lots Road, SW10 0QD
 Booking: easy | Recommended, not required; non-members welcome
 Button: Visit the website | https://www.606club.co.uk/
@@ -610,8 +606,6 @@ Booking: easy | It rarely sells out, so decide on the day
 Button: Visit the website | https://www.cafeoto.co.uk/
 ```
 
-*around 150*
-
 **Time Out's own pick as London's most consistently committed live venue.**
 
 ![A mixing desk and electronic instruments set up at Cafe OTO](../../assets/articles/best-live-music-venues-london/cafe-oto.jpg)
@@ -712,8 +706,6 @@ Where: Covent Garden Piazza, two minutes from the Tube
 Booking: ahead | Particularly at weekends
 Button: Visit the website | https://www.stereocoventgarden.com/
 ```
-
-*Covent Garden Piazza*
 
 **Live music, cocktails and dining on the Piazza**, useful when half your party wants a gig and the other half wants dinner.
 

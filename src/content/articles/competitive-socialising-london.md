@@ -192,7 +192,7 @@ That is £70 for a pair and £280 for eight adults, with **no booking fee**.
 What it is: Social darts with automatic scoring
 Price: From £10 a head
 How long: 90 minutes, fixed
-Group size: Six or more after 4pm, Wednesday to Saturday
+Group size: Six or more after 4pm Wed to Fri, and all day Sat
 Ages: 18+ after 5pm and all day Saturday
 Where: Bloomsbury, Islington, Shoreditch and Victoria
 Booking: ahead | Online for up to 36
@@ -206,7 +206,7 @@ There are seven multiplayer games, food and drink brought to the oche, and a cam
 
 **The booking rules.** Sessions cannot be extended. There is a **minimum group size** to book after 4pm: four people on Monday and Tuesday, **six from Wednesday to Friday and all day Saturday**, and six every day through December. A couple cannot book a Friday night. The [hen do](/articles/hen-do-london/) and [stag do](/articles/stag-do-london/) guides price Flight Club against the other group activities for a party of twelve.
 
-Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events team. Family Sessions run Sunday to Friday until 4.30pm for ages 12 and up, but the venues are **strictly 18+ after 5pm Sunday to Friday and all day Saturday**. Bloomsbury has restricted wheelchair access.
+Groups over 12 get two oches, over 24 get three, and 37-plus goes to the events team. Family Sessions run Sunday to Friday until 4.30pm for ages 12 and up. Bloomsbury has restricted wheelchair access.
 
 ![A darts bay at Flight Club, with a board set in oak panelling, deep green leather booths and rings of bare bulbs hung from an exposed-pipe ceiling](../../assets/articles/competitive-socialising-london/flight-club-darts-interior.jpg)
 
@@ -539,7 +539,7 @@ Five sites around the edge of London, each pairing lanes with some of the other 
 
 *Bowling at Tenpin.*
 
-**The half-price day is called Tenpin Tuesday.** Friday Frenzy is 20% off up to three games, and there are meal deals from £10 for two games and food.
+Friday Frenzy is 20% off up to three games, and there are meal deals from £10 for two games and food.
 
 Laser tag is £36 for 30 minutes, and a bowling party is £13.99 a child.
 
@@ -550,7 +550,7 @@ Acton opens **10am to 1am Monday to Thursday and to 2am on Friday and Saturday**
 *Granary Square and Paddington Basin · free · no booking*
 
 ```venue-card
-What it is: Free tables on two estates
+What it is: Table tennis on two estates
 Price: Free, bats and balls included
 Season: All year at Merchant Square
 Where: King's Cross and Merchant Square, Paddington
@@ -594,7 +594,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 
 ## What to know
 
-* **Check the group minimum before the price.** Flight Club will not take fewer than six after 4pm from Wednesday to Saturday. Bounce, Electric Shuffle and Fairgame will take two, and Fairgame will take one.
+* **Check the group minimum before the price.** Flight Club will not take fewer than six after 4pm from Wednesday to Friday, or at any time on Saturday. Bounce, Electric Shuffle and Fairgame will take two, and Fairgame will take one.
 * **Check the group maximum too.** Online booking caps at 12 at Boom Battle Bar, 24 at Swingers, 32 at Electric Shuffle and 36 at Flight Club. Above those numbers you are dealing with an events team, a quote and usually a pre-order.
 * **The age cut-off is a different hour at every venue.** Flight Club is 18+ from 5pm, Swingers from 6pm, Bat & Ball and Boom Battle Bar from 7pm. Fairgame is 18+ all day. Rowans is **over-21s only** after 7pm on Friday and Saturday. Eclipso takes children from 8 and Mission: Breakout from 9.
 * **Walk-ins work at a handful of places and nowhere else.** Bat & Ball, Boom Battle Bar and Bunga 90 welcome them; Bloomsbury Lanes has a walk-in rate but will not hold a lane. Everywhere else, assume you need a booking Thursday to Saturday.

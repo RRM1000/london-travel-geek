@@ -145,7 +145,7 @@ Check a kick-off against the hours.
 ```venue-card
 Screens: HD screens and projectors in the Dugout
 Opening times: Until 2am Sun–Thu, 3am Fri–Sat
-Happy hour: Mon–Fri, 4pm to 7pm, most drinks £5
+Happy hour: Mon–Fri, 4pm to 7pm, almost all drinks £5
 Good to know: Bring ID
 Where: 161–165 Borough High Street, SE1 1HR
 Button: Visit the website | https://belushis.com/london-bridge
@@ -326,7 +326,7 @@ Seven sources name it within a year of opening, level with the most-cited bars. 
 Screens: 30-plus, for sport and cult horror films
 Opening times: Daily, 12pm to 2am
 Sound: Ask when you book; none in the main bar
-Price: £10 a head for no-shows and late cancellations
+No-show fee: £10 a head, and for late cancellations
 Where: 27–29 Endell Street, WC2H 9BA
 Booking: ahead | For big fixtures; space kept for walk-ins
 Button: Book a table | https://www.sevenrooms.com/explore/bloodsports/reservations/create/search/
@@ -416,7 +416,7 @@ Sound: Indoors only, never in the garden
 Opening times: From 4pm Mon–Thu; garden shuts 9.30pm without a screening
 Children: Not after 5pm at weekends or 7pm on weekdays
 Where: 204 Ferndale Road, SW9 8AG
-Booking: ahead | First come, first served; card details for groups
+Booking: ahead | Book early; groups give card details
 Button: Visit the pub's site | https://www.dukeofedinburghpub.com/
 ```
 
@@ -434,7 +434,7 @@ Booking: ahead | Choose the sports booking type for a view of a screen
 Button: Visit the pub's site | https://www.pubonthepark.com/
 ```
 
-A pub on the edge of London Fields with a projector. A Saturday table seats up to ten people, with the last booking at 3pm.
+A pub on the edge of London Fields with a projector. On those Saturdays a table seats up to ten people, and the last booking is at 3pm.
 
 #### The Leyton Star, Leyton — group bookings for fan groups
 
@@ -633,7 +633,6 @@ Sport London shows AFL, with surround sound, at its six pubs.
 
 ```venue-card
 Shows: Every available Liverpool match
-Good to know: No Saturday 3pm games
 Opening times: From 5pm on Monday
 Where: 425 New Kings Road, SW6 4RN
 Booking: easy

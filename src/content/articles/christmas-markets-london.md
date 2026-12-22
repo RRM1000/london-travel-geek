@@ -83,7 +83,7 @@ Dates: 2 November 2026 to 2 January 2027
 Opening times: Stalls 11am–10pm, bars to 11pm
 Closed: Christmas Day, New Year's Eve and New Year's Day
 Getting there: 5 min from Waterloo
-Booking: free | Cash-free, so bring a card
+Booking: free
 Button: Visit the website | https://www.southbankcentre.co.uk/whats-on/winter-market
 ```
 
@@ -111,7 +111,6 @@ Booking: free
 
 *The Festive Bar, in front of the National Gallery.*
 
-- **The market** returns every year.
 - **The tree:** a Norway spruce given by the people of Oslo every year since 1947. Once lit, it stays until just before Twelfth Night. From the lighting until Christmas, charity choirs sing carols in one-hour sessions at its base most evenings, free to stand and listen.
 - **Getting there:** Leicester Square station is about five minutes.
 
@@ -126,7 +125,7 @@ Rink hours: 10.15am to 10pm, last session 9.15pm
 Closed: Christmas Day
 Getting there: 1 min from Leicester Square station
 Booking: free | The rink is ticketed
-Button: Visit the website | https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november
+Button: See the dates | https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november
 ```
 
 **Chalets in the gardens around a circular ice rink**, run by Underbelly as Skate Leicester Square.

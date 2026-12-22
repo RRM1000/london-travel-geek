@@ -114,11 +114,9 @@ Where: 2 Television Centre, 101 Wood Lane, W12 7FR
 Booking: easy | Rarely sells out
 ```
 
-*2 Television Centre, 101 Wood Lane, W12 7FR*
-
 The second Electric has the same format as Portobello and is easier to get into.
 
-**Book a specific seat.** Each kind is priced differently.
+**Book a specific seat.** Armchairs, sofas and beds are priced differently.
 
 White City (Central line) and Wood Lane are each about five minutes away.
 

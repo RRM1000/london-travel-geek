@@ -71,7 +71,7 @@ Ages: Under-12s free; under-18s out by 9pm
 Food: From the kitchen until 10pm
 Where: Leake Street, SE1 7NN · Waterloo
 Also at: Queen Elizabeth Olympic Park, E20 2AS · Stratford
-Booking: ahead | 15 or more by email
+Booking: ahead | Groups of 15 or more by email
 Button: Book a table | https://draughtslondon.com/book/
 ```
 

@@ -203,7 +203,7 @@ Where: Nine Elms, SW8 5EQ
 Button: Visit the website | https://mercatobattersea.com
 ```
 
-A wholesale market that supplies London restaurants, chefs and fine-food shops during the week and opens to the public on Saturdays, selling produce direct from growers and producers.
+A wholesale market that supplies London restaurants, chefs and fine-food shops during the week and opens to the public on Saturdays.
 
 ### Broadway Market, Hackney
 

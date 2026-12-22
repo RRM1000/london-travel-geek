@@ -218,7 +218,7 @@ Button: Read our historic pubs guide | /articles/historic-pubs-dining-rooms-lond
 
 **Rebuilt in 1667 after the Great Fire.** It is a warren of rooms and cellars down an alley off Fleet Street, with sawdust on some floors.
 
-The food is a chophouse's, pies included, and the roast is on Sundays. It is a Samuel Smith's pub, so the drink is cheap. When the front bar is full there is usually a room free in the cellars. **Tables can be booked online, but not for the same day**: ring 020 7353 6170 for those. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
+The food is a chophouse's, pies included, and the roast is on Sundays. It is a Samuel Smith's pub, so the drink is cheap. When the front bar is full there is usually a room free in the cellars. For a table the same day, ring 020 7353 6170. Its history is in our [historic pubs guide](/articles/historic-pubs-dining-rooms-london/).
 
 ### The Cadogan Arms, Chelsea
 
@@ -368,7 +368,7 @@ Button: Send an enquiry | https://thewrestlershighgate.com/book-a-table/
 *Riverside, off Water Lane, TW9 1TH · Richmond*
 
 ```venue-card
-What to see: A coal fire by the river at high tide
+What to see: A coal fire, and the Thames over the road at high tide
 What to drink: Mulled red wine, £9
 What to order: Festive Feast, £42 for three courses
 Christmas Day: £95 a head, 11am to 6pm

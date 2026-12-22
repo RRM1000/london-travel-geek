@@ -185,7 +185,7 @@ Included: Welcome drink, sheets, locker and earplugs
 Where: 7 Dock Street, E1 8LL · Shadwell DLR or Aldgate East
 ```
 
-Between Shadwell DLR and Aldgate East, ten minutes' walk from Tower Bridge. **The only hostel here where every dorm has a private shower and toilet en-suite.**
+Ten minutes' walk from Tower Bridge. **The only hostel here where every dorm has a private shower and toilet en-suite.**
 
 The dorms come in categories: **Social Dorms** for people who want to meet the room; **Quiet Dorms** with free earplugs and a stated calm-nights policy; classic multi-bed dorms; female dorms; and private doubles. Every bed gets a phone holder, a USB socket, a locker and sheets. There is a guest kitchen, a laundry, a free-food shelf and the WomBAR downstairs.
 
@@ -249,7 +249,7 @@ Check-in: 4pm, out by 10am
 Where: 261–265 Gray's Inn Road, WC1X 8QT · 10 min from King's Cross St Pancras
 ```
 
-Pod beds with privacy screens, private rooms for 1 to 6, a self-catering kitchen, a bar and a café. **Every one of those room types uses a shared bathroom.**
+Pod beds with privacy screens, private rooms for 1 to 6, a self-catering kitchen, a bar and a café.
 
 Early check-in and late checkout to noon are sold as extras. Every pod bed has its own locker; larger ones cost extra; towels are included in private rooms and rented to dorm guests. No curfew, 24-hour reception, no outside food deliveries. Book direct with `SEEYOUSOON` for up to 15% off.
 
@@ -469,7 +469,7 @@ Towels are included only with a private double or twin and otherwise rented at t
 ```venue-card
 Rooms: Bunk-pod dorms and twins, half of them en-suite
 Age limit: No under-10s in dorms
-Price: Breakfast £5 a day, parking £10 a day, towels £5 once
+Extras: Breakfast £5 a day, parking £10 a day, towels £5 once
 Group size: Up to eight
 Where: 51 Grove Road, Bow, E3 4PE · 2 min from Mile End
 ```

@@ -88,7 +88,7 @@ Button: Book a slot | https://www.ladydinahs.com/pages/bookings
 What to know: A Cat Lounge, and kittens downstairs
 Price: From £12, children the same
 Ages: From 6; Kitten Lounge from 10
-Opening times: From 10am, to 8pm, Fri and Sat 9pm
+Opening times: 10am–8pm, Fri and Sat to 9pm
 Step-free: The Cat Lounge only
 Where: 105 Great Portland Street, W1W 6QF · Oxford Circus, 8 minutes
 Booking: ahead | Groups of up to six
@@ -137,7 +137,7 @@ What to know: Every booking includes a drink
 Price: £18, or £35 with afternoon tea
 How long: 90 minutes
 Children: Under-11s £15, booked by email
-Opening times: From 10am, to 5pm, weekends 5:30pm
+Opening times: 10am–5pm, weekends to 5:30pm
 Closed: Wednesday
 Where: 593 Holloway Road, N19 4DJ · Upper Holloway
 Booking: ahead | Up to four online, with a deposit

@@ -151,7 +151,7 @@ Where: South Kensington · Gloucester Road
 
 A cobbled mews of 33 houses, built between 1862 and 1879 as stabling for the houses on Cornwall Gardens, and entered through three stone arches that Historic England lists at Grade II. Virginia creeper turns red over the arches in October and the wisteria flowers in April, which is why it is in our [autumn leaves guide](/articles/best-places-autumn-leaves-london/).
 
-By mid-morning there is a queue for a clear shot of the arch. The houses are private homes, so photograph from the cobbles and keep moving.
+By mid-morning there is a queue for a clear shot of the arch. Photograph from the cobbles.
 
 ### Oxford Street — traffic-free between Orchard Street and Great Portland Street
 
@@ -311,7 +311,7 @@ Where: Notting Hill · Ladbroke Grove
 
 *The painted terrace on Lancaster Road, Notting Hill.*
 
-The road people mean when they say the rainbow houses of Notting Hill: purple, blue, green, yellow and red, running east from Ladbroke Grove. It draws the most photographers of the Notting Hill streets. **Hillgate Place** is two minutes from Notting Hill Gate station and far quieter; our [colourful houses guide](/articles/notting-hill-colourful-houses/) ranks all eleven.
+The road people mean when they say the rainbow houses of Notting Hill: purple, blue, green, yellow and red, running east from Ladbroke Grove. It draws the most photographers of the Notting Hill streets. **Hillgate Place** is two minutes from Notting Hill Gate station; our [colourful houses guide](/articles/notting-hill-colourful-houses/) ranks all eleven.
 
 ### The rest of the mews and crescents
 
@@ -342,7 +342,7 @@ Booking: free | No ticket for the crossing; the studio is closed to visitors
 
 *Visitors photographing the zebra crossing on Abbey Road. Photo: [Steve Bowbrick](https://commons.wikimedia.org/wiki/File:Abbey_Road_zebra_crossing_-_2025-07-22.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons.*
 
-**Abbey Road Studios is a working recording studio, so you cannot go inside**; what you can see is the crossing, the graffiti-covered wall and a live webcam trained on the crossing. The studio has a shop. Cars use the road, so wait for a gap. The rest of the Beatles trail is in our [Beatles guide](/articles/beatles-london/).
+**Abbey Road Studios is a working recording studio, so you cannot go inside**; what you can see is the crossing, the graffiti-covered wall and a live webcam trained on the crossing. Cars use the road, so wait for a gap. The rest of the Beatles trail is in our [Beatles guide](/articles/beatles-london/).
 
 - **Baker Street** — 221b is signed on the Sherlock Holmes Museum, but the building sits between numbers 237 and 241; the museum opens every day 9:30am to 6pm. See our [Sherlock Holmes guide](/articles/sherlock-holmes-london/). *Cited by 7 sources.*
 - **Downing Street** — gated since 1989, so you see the black iron gate, armed police and a slice of the street from Whitehall in about ninety seconds. It is stop 5 of our [Westminster walk](/articles/westminster-walk/). *Cited by 7 sources.*
@@ -429,7 +429,7 @@ A working Victorian street market running down to the Regent's Canal, with **Lon
 ```venue-card
 Good for: Antiques and vintage
 Best time: Saturday, Sunday or Wednesday
-Closed: Markets, after Christmas Eve until 2 January 2027
+Markets closed: After Christmas Eve, reopening on 2 January 2027
 Where: Islington · Angel
 ```
 
@@ -437,7 +437,7 @@ Where: Islington · Angel
 
 *Café tables down Camden Passage, Islington.*
 
-A car-free lane off Upper Street lined with antique, vintage and contemporary shops, outdoor markets and cafés. **Its main market days are Saturday, Sunday and Wednesday**, with other markets on other days; the street's own site says to check before going, since weather can affect openings. The markets are due to open most days in December up to Christmas Eve, then close and reopen on 2 January 2027. See the [Islington guide](/articles/islington-area-guide/).
+A car-free lane off Upper Street lined with antique, vintage and contemporary shops, outdoor markets and cafés. Other markets run on other days; the street's own site says to check before going, since weather can affect openings. The markets are due to open most days in December up to Christmas Eve. See the [Islington guide](/articles/islington-area-guide/).
 
 ### Golborne Road — Time Out's second-coolest street in the world
 
@@ -502,7 +502,7 @@ A riverside street with cobbles underfoot and iron walkways overhead, most of th
 
 ```venue-card
 Don't miss: The blue door on Bull's Head Passage
-Best time: Around six on a weekday evening
+Best time: Around six on a weekday evening, when it is fullest
 Where: The City · Bank or Monument
 ```
 
@@ -510,7 +510,7 @@ Where: The City · Bank or Monument
 
 *Leadenhall Market, City of London.*
 
-An 1881 covered market in cream, maroon and green ironwork on the site of the Roman forum, designed by Horace Jones. The blue door on Bull's Head Passage that stood in for the Leaky Cauldron in the first *Harry Potter* film is now a coffee shop. **The public areas are open at any hour, but the shops, bars and restaurants keep City hours**, so it is quiet at weekends and fullest around six on a weekday evening. It sits on the [City of London walk](/articles/city-of-london-walk/) and is covered in full in our [markets guide](/articles/best-london-markets/).
+An 1881 covered market in cream, maroon and green ironwork on the site of the Roman forum, designed by Horace Jones. The blue door on Bull's Head Passage that stood in for the Leaky Cauldron in the first *Harry Potter* film is now a coffee shop. **The public areas are open at any hour, but the shops, bars and restaurants keep City hours**, so it is quiet at weekends. It sits on the [City of London walk](/articles/city-of-london-walk/) and is covered in full in our [markets guide](/articles/best-london-markets/).
 
 - **Fournier Street, Spitalfields** — built in the early 1700s for the Huguenot silk weavers, who used the houses as homes and workshops; the silk for Queen Victoria's coronation gown was woven at No. 14. Dennis Severs' House is nearby. *Cited by 2 sources.*
 - **Little Green Street, Kentish Town** — a terrace of eight Georgian cottages, and the backdrop for the Kinks' video for *Dead End Street*. *Cited by 2 sources.*

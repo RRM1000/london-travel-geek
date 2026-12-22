@@ -250,7 +250,7 @@ Don't miss: Trees growing through a Wren church's windows
 Price: Free
 Best time: Early morning
 Busiest: Weekends and good weather, with photographers
-Where: City of London · 5 min from Monument
+Where: City of London · 5 min from Monument or Tower Hill
 Button: See our City of London walk | /articles/city-of-london-walk/
 ```
 
@@ -287,7 +287,7 @@ Price: Free, with a ticket
 Opening days: Selected dates only
 Bags: No large bags, prams or buggies
 Where: Level 3 of the Barbican
-Booking: ahead | Online from 9.30am on each open day
+Booking: ticket | Released online at 9.30am on each open day
 ```
 
 Around **1,500 species of plants and trees**, some rare or endangered in the wild, grow across 23,000 square feet under a steel and glass roof.
@@ -338,7 +338,7 @@ The train sheds sit directly behind it. It is stop three of ten on our [King's C
 
 ```venue-card
 Don't miss: The Palm House and the treetop walkway
-Price: About £22; £10 on Tuesdays until 29 December 2026
+Price: £17 online or £20 at the gate until 31 January 2027; £10 online on Tuesdays until 29 December
 How long: Half a day
 Size: Three hundred acres
 Status: A UNESCO World Heritage Site

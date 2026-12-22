@@ -25,7 +25,7 @@ faq:
   - q: "Is it worth staying outside central London with a family?"
     a: "Rarely, on this evidence. Central London has by far the deepest bench of family-specific hotels - three or more independent sources name 20 of them. Only one hotel further out cleared the bar on both family evidence and a fast train: Town Hall Hotel and Apartments in Bethnal Green, which has a pool and a two-Michelin-starred restaurant downstairs."
   - q: "Which family hotel is closest to the South Kensington museums?"
-    a: "The Ampersand Hotel, two minutes from the Natural History Museum and three from the Science Museum, with a Science Museum-themed family suite. DoubleTree by Hilton London Kensington is a short walk further, with a private garden and a split-level family room."
+    a: "The Ampersand Hotel, three minutes from the Natural History Museum and a short walk from the Science Museum, with a Science Museum-themed family suite. DoubleTree by Hilton London Kensington is a short walk further, with a private garden and a split-level family room."
 ---
 
 > 💡 **The Short Version.**
@@ -452,7 +452,7 @@ Booking: ahead | Wizard Chambers go about eight months ahead
 
 *A Wizard Chamber, Georgian House Hotel.*
 
-The hotel's own site says the Victoria Quad room "can sleep up to 4 guests," and sells family rooms with an extra single or pull-out bed for children up to 12, plus cots on request. Family blogs keep coming back to the four Wizard Chambers, reached through a bookcase that swings open like a door, with four-poster beds, stone walls and Harry Potter props. Marcie in Mommyland, Kids Are A Trip and Travel Mad Mum all name it for Harry Potter-obsessed children. **It is a Grade II listed Victorian townhouse with no lift, and some rooms are up flights of stairs.** Ask for a ground-floor room at booking if you need one. Marcie in Mommyland's family waited on a cancellation list to get one.
+The hotel's own site says the Victoria Quad room "can sleep up to 4 guests," and sells family rooms with an extra single or pull-out bed for children up to 12, plus cots on request. Family blogs keep coming back to the four Wizard Chambers, reached through a bookcase that swings open like a door, with four-poster beds, stone walls and Harry Potter props. Marcie in Mommyland, Kids Are A Trip and Travel Mad Mum all name it for Harry Potter-obsessed children. **It is a Grade II listed Victorian townhouse with no lift, and some rooms are up flights of stairs.** Ask for a ground-floor room at booking if you need one. Marcie in Mommyland's family waited on a cancellation list to get a Wizard Chamber.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-family-hotels-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

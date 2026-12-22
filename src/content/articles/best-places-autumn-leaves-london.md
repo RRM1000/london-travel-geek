@@ -68,7 +68,7 @@ This guide is about autumn colour: which trees, in which named spot inside each 
 ```venue-card
 Don't miss: The maples of the Acer Glade, and the deer
 Opening times: Pedestrian gates from 7:30am
-Getting there: Richmond, then a bus or a walk
+Nearest station: Richmond, then a bus or a walk
 Booking: free
 ```
 
@@ -91,7 +91,7 @@ Don't miss: Red oaks on the Riverside Walk
 Price: £17 online or £20 at the gate until 31 January 2027
 Cheapest day: Tuesday until 29 December, £10 online or £11 at the gate
 Opening times: 10am to 3.15pm until 3 January, last entry 2.30pm
-Getting there: Kew Gardens, District line and Overground
+Nearest station: Kew Gardens, District line and Overground
 Booking: ticket | Cheaper online than at the gate
 ```
 
@@ -107,7 +107,7 @@ The Guardian reported on 1 September 2026 that Kevin Martin, Kew's head of tree 
 Don't miss: The reflection from the Blue Bridge
 Best time: A weekday morning in September or October
 Opening times: 5am to midnight
-Getting there: 2 min from St James's Park station
+Nearest station: St James's Park, 2 min away
 Booking: free
 ```
 
@@ -124,7 +124,7 @@ The Evening Standard's own favourite spot: "the Blue Bridge that crosses the lak
 ```venue-card
 Don't miss: Sweet chestnut avenues, and Blackheath Avenue
 Opening times: Pedestrian gates from 6am
-Getting there: Greenwich or Blackheath, DLR and National Rail
+Nearest station: Greenwich or Blackheath, DLR and National Rail
 Booking: free
 ```
 
@@ -143,7 +143,7 @@ The climb to the Observatory gives the view over all of it. The Royal Observator
 ```venue-card
 Don't miss: The Broad Walk, a "golden tunnel"
 Opening times: Pedestrian gates from 5am
-Getting there: Baker Street
+Nearest station: Baker Street
 Booking: free
 ```
 
@@ -164,7 +164,7 @@ The closing time follows the season.
 ```venue-card
 Don't miss: The avenues along the Serpentine
 Opening times: 5am to midnight
-Getting there: Hyde Park Corner, Marble Arch or Lancaster Gate
+Nearest station: Hyde Park Corner, Marble Arch or Lancaster Gate
 Booking: free
 ```
 
@@ -177,7 +177,7 @@ More than 4,000 trees, per Time Out, with the beeches, limes and chestnuts along
 ```venue-card
 Good for: The start of a loop through four Royal Parks
 Opening times: 5am to midnight
-Getting there: Green Park
+Nearest station: Green Park
 Booking: free
 ```
 
@@ -194,7 +194,7 @@ Named independently by a YouTube walking channel, a travel blogger and Metro's L
 ```venue-card
 Don't miss: The meadows and oak-lined trails
 Opening times: All year
-Getting there: Hampstead Heath Overground, or Hampstead
+Nearest station: Hampstead Heath Overground, or Hampstead on the Northern line
 Booking: free
 ```
 
@@ -216,7 +216,7 @@ Swimming is separate: the Hampstead Mixed Pond is open to swimmers from April to
 Don't miss: Japanese maples round the koi pond
 Best time: Early, not a clear weekend afternoon
 Opening times: 7:30am to dusk
-Getting there: Holland Park
+Nearest station: Holland Park
 Booking: free
 ```
 
@@ -241,7 +241,7 @@ The Independent reported a person taken to hospital by London Ambulance Service 
 ```venue-card
 Don't miss: The rut, without Richmond's weekend crowds
 Opening times: Pedestrian gates from 8am
-Getting there: Hampton Court or Teddington
+Nearest station: Hampton Court or Teddington
 Booking: free
 ```
 
@@ -261,7 +261,7 @@ Named alongside Richmond by BBC News and the Independent for its own rutting dee
 Don't miss: The domed chapel among the leaves
 Best time: A weekday morning
 Opening times: Pedestrian gates from 7am, to 4pm in winter
-Getting there: West Brompton or Earl's Court
+Nearest station: West Brompton or Earl's Court
 Booking: free
 ```
 
@@ -275,7 +275,7 @@ One of London's "Magnificent Seven" Victorian cemeteries. Londonist describes "a
 Don't miss: The view to St Paul's from the top
 Best time: The afternoon
 Opening times: 8.30am to 5pm in October, to 4pm Nov–Mar
-Getting there: Nunhead, from Victoria and Blackfriars
+Nearest station: Nunhead, direct from Victoria and Blackfriars
 Booking: free
 ```
 
@@ -303,7 +303,7 @@ News Shopper's local reporting adds four further sites within a few miles of Gre
 ```venue-card
 Don't miss: Ancient beech and hornbeam
 Opening times: All year
-Getting there: Chingford, Leytonstone, Snaresbrook or Wanstead
+Nearest station: Chingford (Overground); Leytonstone, Snaresbrook or Wanstead (Central line)
 Booking: free
 ```
 
@@ -338,7 +338,7 @@ Epping Forest runs 13 miles from east London into Essex, and the part inside Gre
 ```venue-card
 Don't miss: The creeper over the arches
 Best time: Early on a weekday, late in the season
-Getting there: Gloucester Road
+Where: Kynance Place, Kensington · Gloucester Road
 Booking: free
 ```
 

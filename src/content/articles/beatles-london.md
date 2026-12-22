@@ -174,7 +174,7 @@ Trains run from **London Euston to Liverpool Lime Street** on **Avanti West Coas
 Don't miss: Live music from 11.15am daily
 Price: £6, or £8.50 for an all-day, all-night pass
 Opening times: From 11am; to midnight Sun–Wed, 1am Thu, 2am Fri–Sat
-Children: Under-12s free, 12–17s £3 and out by 8pm
+Children: Under-12s free; 12–17s £3, admitted until 8pm
 Good to know: Cashless, and £2 an item in the cloakroom
 Where: 8–10 Mathew Street, Liverpool
 ```

@@ -118,7 +118,7 @@ You cook in a group and then eat what you have made, with red or white wine and 
 What you make: Pasta, pastry, bakery, fish or knife skills
 Price: £210 including VAT
 Takes: 10am to 2.30pm, with lunch
-Good to know: Two places take 20% off
+Good to know: 20% off if you book two places
 Where: 16–20 Wendell Road, W12 9RT · 15 min from Stamford Brook
 Button: Book a class | https://leiths.com/culinary-masterclasses/culinary-masterclass-pasta-skills/
 ```
@@ -189,8 +189,6 @@ Where: A Pasta Evangelists restaurant
 Two hours making fresh pasta in a **Pasta Evangelists restaurant**, with unlimited Prosecco or soft drinks and antipasti. It is the cheapest of the pasta classes here.
 
 ### Indian Cooking Masterclass with Food Shop Visit
-
-*£89 · 2½ hours · small group · 5.0 from 6 reviews*
 
 ```venue-card
 What you make: Indian dishes, after a food shop visit
