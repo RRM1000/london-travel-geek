@@ -59,11 +59,20 @@ London has **six three-Michelin-star restaurants** in the 2026 guide, and a seco
 
 *££££ · 68 Royal Hospital Road · book months ahead*
 
-**Three stars held continuously since 2001**, the longest run in London. A small Chelsea dining room.
+```venue-card
+What to order: The lunch menu, the cheapest way in
+Price: Festive lunch £175, à la carte £190
+Closed: Sunday and Monday
+Atmosphere: Small and quiet
+Where: 68 Royal Hospital Road, 14 min from Sloane Square
+Booking: hard | Months ahead
+```
 
-**Closed Sunday and Monday**, and bookings open well ahead and go. **The lunch menu is the cheapest way in**, from the same kitchen.
+**Three stars held continuously since 2001**, the longest run in London.
 
-A quiet room rather than a scene. Fourteen minutes from Sloane Square. The group's other London restaurants, from Pétrus to Street Pizza, are ranked in our [Gordon Ramsay restaurants guide](/articles/gordon-ramsay-restaurants-london/).
+Bookings open well ahead and go. Lunch comes from the same kitchen as dinner.
+
+The group's other London restaurants, from Pétrus to Street Pizza, are ranked in our [Gordon Ramsay restaurants guide](/articles/gordon-ramsay-restaurants-london/).
 
 ![A small dining room at Restaurant Gordon Ramsay, with pink-grey upholstered chairs and round tables laid for service](../../assets/articles/special-occasion-restaurants-london/restaurant-gordon-ramsay-dining-room.jpg)
 
@@ -73,13 +82,21 @@ A quiet room rather than a scene. Fourteen minutes from Sloane Square. The group
 
 *££££ · book months ahead*
 
+```venue-card
+What to order: Potato and roe, then core apple
+Price: £90 and over a head
+Closed: Sunday and Monday
+Where: 92 Kensington Park Road, 9 min from Holland Park
+Booking: hard | Months ahead; dates go the day they are released
+```
+
 Smyth was the first British woman to run a three-star kitchen, and the cooking is built on British produce rather than French technique.
 
 **Two signature dishes.** The **"potato and roe"** — a single charlotte potato cooked for hours, dressed in trout roe and a dulse beurre blanc — and **"core apple"**, a dessert built to look exactly like an apple. Both have been on since it opened.
 
-**Closed Sunday and Monday.** Reservations open on a rolling window and go the day they release.
+Reservations open on a rolling window.
 
-**92 Kensington Park Road, W11 2PN**, nine minutes from Holland Park, in a residential street, not a hotel. The Ledbury is five minutes away.
+The restaurant is in a residential street, not a hotel. The Ledbury is five minutes away.
 
 ![The black front door of Core by Clare Smyth at number 92, with a red Michelin 2026 plaque mounted beside it](../../assets/articles/special-occasion-restaurants-london/core-by-clare-smyth-entrance.jpg)
 
@@ -89,15 +106,20 @@ Smyth was the first British woman to run a three-star kitchen, and the cooking i
 
 *££££ · Park Lane*
 
+```venue-card
+What to order: Sauté gourmand of lobster, then baba au rhum
+Price: From £215, for three courses
+Closed: Sunday and Monday
+Dress code: Jacket preferred, no sportswear
+Where: The Dorchester, 53 Park Lane, 7 min from Hyde Park Corner
+Booking: hard | Months ahead; ask for the Table Lumière
+```
+
 Classical French haute cuisine, including the **Table Lumière** — a private table for two to seven guests ringed by a curtain of 4,500 optical fibres.
 
-**Ask about the Table Lumière specifically when you book**; it is not offered by default.
+The Table Lumière is not offered by default.
 
-**Two long-standing dishes:** the **sauté gourmand of lobster** with truffled chicken quenelles, and the **baba au rhum**, wheeled over and finished at the table with your choice of rum.
-
-**Jacket preferred and no sportswear**, so dress for it.
-
-**Closed Sunday and Monday, and it books months ahead.** It sits inside The Dorchester at **53 Park Lane, W1K 1QA**, about seven minutes from Hyde Park Corner.
+**Two long-standing dishes:** the **lobster**, with truffled chicken quenelles, and the **baba**, wheeled over and finished at the table with your choice of rum.
 
 ![Round tables laid for dinner at Alain Ducasse at The Dorchester, with a curtain of fine lit strands behind them](../../assets/articles/special-occasion-restaurants-london/alain-ducasse-dining-room.jpg)
 
@@ -107,13 +129,19 @@ Classical French haute cuisine, including the **Table Lumière** — a private t
 
 *££££ · Carlos Place*
 
+```venue-card
+What to order: Landes chicken, or truffle in season
+Price: Two-course lunch about £96, tasting menus from £230
+Closed: Sunday and Monday
+Where: The Connaught, Carlos Place, 8 min from Bond Street
+Booking: hard | Months ahead
+```
+
 Three stars for cooking rooted in Darroze's native Landes  — **regional French**. The third star came in 2021.
 
-**The cooking is south-western French:** Landes chicken, foie gras, Périgord truffle in season, and a tasting menu built around named growers.
+**The cooking is south-western French:** foie gras, Périgord truffle in season, and a tasting menu built around named growers.
 
-It sits inside The Connaught, whose bar is downstairs, takes no reservations and mixes its martini at your table from a trolley for £30.
-
-**Closed Sunday and Monday, and it books months ahead.** Inside The Connaught at **Carlos Place, W1K 2AL**, about eight minutes from Bond Street.
+The Connaught's bar is downstairs, takes no reservations and mixes its martini at your table from a trolley for £30.
 
 ![A caviar course served over crushed ice at Hélène Darroze at The Connaught](../../assets/articles/special-occasion-restaurants-london/helene-darroze-caviar-course.jpg)
 
@@ -123,13 +151,19 @@ It sits inside The Connaught, whose bar is downstairs, takes no reservations and
 
 *££££*
 
+```venue-card
+What to order: Game in autumn
+Price: Lunch £220 for six courses, dinner £295
+Closed: Sunday and Monday
+Where: 127 Ledbury Road, 9 min from Westbourne Park
+Booking: hard | Months ahead, and no walk-ins
+```
+
 Brett Graham reopened it in 2022 with a tighter focus on British sourcing, and it took its **third Michelin star in 2024**.
 
-**It grows its own mushrooms:** the kitchen runs its own mushroom farm and a deer park supplies the venison. Expect game in autumn.
+**It grows its own mushrooms:** the kitchen runs its own mushroom farm and a deer park supplies the venison.
 
-**Closed Sunday and Monday, and it books months ahead.** There is no walk-in alternative.
-
-**127 Ledbury Road, W11 2AQ**, nine minutes from Westbourne Park and ten from Notting Hill Gate. Core by Clare Smyth is a five-minute walk away.
+Notting Hill Gate is ten minutes away, and Core by Clare Smyth is a five-minute walk.
 
 ![The dark green frontage of The Ledbury on Ledbury Road, with its name lettered on the awning](../../assets/articles/special-occasion-restaurants-london/the-ledbury-exterior.jpg)
 
@@ -139,7 +173,13 @@ Brett Graham reopened it in 2022 with a tighter focus on British sourcing, and i
 
 *££££*
 
-Pierre Gagnaire's London restaurant, on Conduit Street.
+```venue-card
+Price: £90 and over a head
+Where: 9 Conduit Street, by Oxford Circus
+Booking: ahead
+```
+
+Pierre Gagnaire's London restaurant.
 
 **Books weeks rather than months ahead** and is six minutes from Oxford Circus. The Gallery takes bookings separately and is a cheaper way into the same building.
 
@@ -157,6 +197,15 @@ Pierre Gagnaire's London restaurant, on Conduit Street.
 
 *££££ · two stars · closing January 2027*
 
+```venue-card
+What to order: Meat Fruit, then Tipsy Cake
+Price: £90 and over a head
+Best seats: On the park side
+Closed: Tuesday; for good in January 2027
+Where: Mandarin Oriental, 2 min from Knightsbridge
+Booking: hard | Months ahead
+```
+
 Dishes rebuilt from British historical recipes as far back as the fourteenth century, each one dated on the menu — the **Meat Fruit (c.1500)**, a chicken liver parfait moulded and glazed to look exactly like a mandarin, is the signature.
 
 ![The Meat Fruit at Dinner by Heston Blumenthal, a chicken liver parfait moulded and glazed to look like a mandarin, served on a board with grilled sourdough](../../assets/articles/special-occasion-restaurants-london/dinner-by-heston-blumenthal-meat-fruit.jpg)
@@ -165,11 +214,9 @@ Dishes rebuilt from British historical recipes as far back as the fourteenth cen
 
 **The other two to know** are the **Tipsy Cake (c.1810)**, a spit-roasted pineapple brioche that takes long enough to cook that you order it at the start of the meal, and **Rice & Flesh (c.1390)**, saffron rice with calf's tail.
 
-**Ask for a table on the park side.** The dining room looks over Hyde Park, and the kitchen's glass-walled pineapple spit is visible from parts of the room.
+The dining room looks over Hyde Park, and the kitchen's glass-walled pineapple spit is visible from parts of the room.
 
 > ⚠️ **Closing in January 2027** when the Knightsbridge lease ends.
-
-**Closed Tuesdays** and books months ahead. It is inside the Mandarin Oriental, two minutes from Knightsbridge station.
 
 ---
 
@@ -181,9 +228,18 @@ Where the building is the occasion.
 
 *£££ · the conservatory*
 
+```venue-card
+What to order: Rack of lamb, or the hand-made pasta
+Price: £40 to £70 a head
+Good for: A proposal
+Good value: The pre- and post-theatre menu
+Where: 33 King Street, 2 min from Covent Garden
+Booking: ahead | Ask for the conservatory and say why
+```
+
 A **blossom-covered conservatory** with a fire and a retractable roof.
 
-The cooking is Provençal and northern Italian: **rack of lamb, hand-made pasta, a long French wine list** that runs to several hundred bins.
+The cooking is Provençal and northern Italian, with **a long French wine list** that runs to several hundred bins.
 
 ![A rack of lamb with charred greens, tomato and a herbed sauce at Clos Maggiore](../../assets/articles/special-occasion-restaurants-london/clos-maggiore-rack-of-lamb.jpg)
 
@@ -191,7 +247,7 @@ The cooking is Provençal and northern Italian: **rack of lamb, hand-made pasta,
 
 > 💡 **Book the conservatory specifically and say why.** The restaurant has several rooms and only one is the conservatory in the photographs. Mention the occasion.
 
-**33 King Street, WC2E 8JD**, two minutes from Covent Garden, and there is a **pre- and post-theatre menu** that is a fraction of the à la carte.
+The theatre menu is a fraction of the à la carte.
 
 ![The frontage of Clos Maggiore in Covent Garden, lit and decorated](../../assets/articles/special-occasion-restaurants-london/clos-maggiore.jpg)
 
@@ -201,9 +257,15 @@ The cooking is Provençal and northern Italian: **rack of lamb, hand-made pasta,
 
 *££££ · book months ahead*
 
-Michelin-starred simplicity on the Thames, and the kitchen where both Jamie Oliver and Hugh Fearnley-Whittingstall trained. Informal in atmosphere, expensive in practice.
+```venue-card
+Price: £90 and over a head
+Best seats: The terrace, on the Thames
+Atmosphere: Informal
+Where: Thames Wharf, Hammersmith
+Booking: hard | Months ahead, and longest for the terrace
+```
 
-**The terrace tables book furthest ahead.** It is eighteen minutes' walk from Barons Court.
+Michelin-starred simplicity on the Thames, and the kitchen where both Jamie Oliver and Hugh Fearnley-Whittingstall trained. It is expensive in practice, and eighteen minutes' walk from Barons Court.
 
 ![The River Café's lit terrace on the Thames at dusk, beneath the Thames Wharf sign, with tables and patio heaters set outside](../../assets/articles/special-occasion-restaurants-london/river-cafe-terrace.jpg)
 
@@ -213,29 +275,55 @@ Michelin-starred simplicity on the Thames, and the kitchen where both Jamie Oliv
 
 *££££ · the Gallery and the egg pods*
 
+```venue-card
+What to order: Afternoon tea in the Gallery
+Price: £90 and over a head
+Don't miss: The egg-shaped lavatory pods
+Where: 9 Conduit Street, by Oxford Circus
+Booking: ahead | Weeks ahead for the Gallery; the East Bar takes walk-ins
+```
+
 **Four separate rooms behind one door**, different restaurants at different prices.
 
 **The Gallery**, rebuilt in 2022 in yellow and copper by Yinka Shonibare and India Mahdavi, doing afternoon tea and a modern European menu. **The Lecture Room & Library** upstairs is the **three-Michelin-star** restaurant and a different proposition entirely. The **Glade** is the woodland-themed room, and the **Parlour** is the casual one.
 
-**The egg-shaped lavatory pods** are in the East Bar, which takes walk-ins.
+**The egg-shaped lavatory pods** are in the East Bar.
 
 ![One of sketch's white egg-shaped lavatory pods, beneath a ceiling painted in bands of colour, next to a display of oversized paper flowers](../../assets/articles/special-occasion-restaurants-london/sketch-egg-lavatories.jpg)
 
 *The egg-shaped lavatory pods at Sketch.*
 
-**Book the specific room, not "Sketch"**, and book weeks ahead for the Gallery and months for the Lecture Room. **9 Conduit Street, W1S 2XG**, three minutes from Oxford Circus.
+**Book the specific room, not "Sketch"**, and book months ahead for the Lecture Room. Oxford Circus is three minutes away.
 
 ### Carbone, Mayfair
 
 *££££ · dress code · [book a table](https://www.sevenrooms.com/explore/carbonelondon/reservations/create/search/)*
 
-The New York Italian-American restaurant's first in Europe, opened in September 2025 in the former US Embassy at **30 Grosvenor Square, W1K**. Ken Fulk designed two floors of velvet banquettes, mosaic tiles and lacquered wood, captains in burgundy tuxedos make the Caesar alla ZZ and the Dover sole at the table, and the desserts come round on a tray for you to choose from. Order the **spicy rigatoni vodka (£29)**; the veal parmesan, at £69, is meant to share.
+```venue-card
+What to order: Spicy rigatoni vodka, £29
+Price: £90 and over a head
+Opening times: Daily, 12pm to 2.30pm and 5pm to 10pm
+Dress code: No shorts, open-toed shoes or vests
+Where: 30 Grosvenor Square, W1K
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/carbonelondon/reservations/create/search/
+```
 
-**Dress for it.** No shorts, open-toed shoes or vests, and the restaurant says it may turn away anyone not "sufficiently well-presented". Lunch is 12pm to 2.30pm and dinner 5pm to 10pm, every day. [Carbone London](https://carbonelondon.com/).
+The New York Italian-American restaurant's first in Europe, opened in September 2025 in the former US Embassy. Ken Fulk designed two floors of velvet banquettes, mosaic tiles and lacquered wood, captains in burgundy tuxedos make the Caesar alla ZZ and the Dover sole at the table, and the desserts come round on a tray for you to choose from. The veal parmesan, at £69, is meant to share.
+
+**Dress for it.** The restaurant says it may turn away anyone not "sufficiently well-presented". [Carbone London](https://carbonelondon.com/).
 
 ### Bob Bob Ricard, Soho
 
 *££££ · Press for Champagne*
+
+```venue-card
+What to order: Beef Wellington for two, or chicken Kiev
+Price: £90 and over a head
+Seats: Booths only, for four to six
+Where: 1 Upper James Street, 5 min from Piccadilly Circus; also the City
+Booking: ahead | Weeks ahead
+```
 
 Booth-only, art deco throughout in blue leather and brass, and a **button at every table marked Press for Champagne**.
 
@@ -243,43 +331,55 @@ Booth-only, art deco throughout in blue leather and brass, and a **button at eve
 
 *The Press for Champagne button on a booth wall.*
 
-**The food is Anglo-Russian:** **beef Wellington for two**, **chicken Kiev**, **lobster mac and cheese**, and a caviar list. Puddings arrive under a gold-leaf dome.
+**The food is Anglo-Russian**, with **lobster mac and cheese** and a caviar list. Puddings arrive under a gold-leaf dome.
 
-> ⚠️ **Every table is a booth and there are no bar seats**, so this is a fixed booking for a fixed number rather than somewhere to add a person to. Booths seat four to six and are allocated by party size.
-
-**1 Upper James Street, W1F 9DF**, and there is a second site in the City.
+> ⚠️ **Every table is a booth and there are no bar seats**, so this is a fixed booking for a fixed number rather than somewhere to add a person to. Booths are allocated by party size.
 
 ![Blinis with caviar and soured cream on a gold-rimmed plate](../../assets/articles/special-occasion-restaurants-london/bob-bob-ricard.jpg)
 
 *Blinis and caviar. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/5111925674), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Books weeks ahead.** Five minutes from Piccadilly Circus.
-
 ### Duck & Waffle, City of London
 
 *££££ · forty floors up, 24 hours*
 
-**Open 24 hours**, forty floors up in the Heron Tower, so a celebration can start at 2am and end with sunrise over the City.
+```venue-card
+What to order: The duck and waffle, £26
+Price: £90 and over a head
+Opening times: 24 hours
+Dress code: Smart casual
+Paying: Card only
+Where: 110 Bishopsgate, 3 min from Liverpool Street
+Booking: ahead | Up to two months ahead, even for 2am
+```
+
+**Forty floors up in the Heron Tower**, and never shut, so a celebration can start at 2am and end with sunrise over the City.
 
 ![The view over the City of London skyline at dusk from a booth at Duck & Waffle, forty floors up](../../assets/articles/special-occasion-restaurants-london/duck-and-waffle-sunset-view.jpg)
 
 *The view from forty floors up in 110 Bishopsgate.*
 
-**The signature is the dish it is named after** — confit duck leg, a fried duck egg and mustard maple syrup on a waffle, **£26**, on the menu at any hour.
+**The signature is the dish it is named after** — confit duck leg, a fried duck egg and mustard maple syrup on a waffle, on the menu at any hour.
 
 ![The Duck & Waffle signature dish: confit duck leg and a fried egg on a waffle, with a small pot of mustard maple syrup](../../assets/articles/special-occasion-restaurants-london/duck-and-waffle-signature-dish.jpg)
 
 *Duck & Waffle's namesake dish.*
 
-**Book even at 2am.** Reservations run up to two months ahead. **Card only, no cash**, smart casual.
-
 **Ask for a window table.**
 
-**110 Bishopsgate, EC2N 4AY**, three minutes from Liverpool Street — and Liverpool Street stops running long before the restaurant does, so settle the journey home first.
+Liverpool Street stops running long before the restaurant does, so settle the journey home first.
 
 ### Rules, Covent Garden
 
 *££££ · since 1798*
+
+```venue-card
+What to order: Game in autumn; steak and kidney pudding
+Price: £90 and over a head
+Best seats: The ground floor, as seen in Spectre
+Where: 35 Maiden Lane, 3 min from Covent Garden
+Booking: ahead | Well ahead; walk-ins are unlikely
+```
 
 **London's oldest restaurant**, trading since 1798, and written into *Spectre* as Bond's own regular.
 
@@ -287,15 +387,13 @@ Booth-only, art deco throughout in blue leather and brass, and a **button at eve
 
 *Rules, on Maiden Lane.*
 
-**Game is the speciality and it is seasonal**: grouse from mid-August, then partridge, pheasant, woodcock and venison through the autumn, hung and served from the restaurant's own estate in the Pennines. **Steak and kidney pudding** and **jugged hare** are the other things to order.
+**Game is the speciality and it is seasonal**: grouse from mid-August, then partridge, pheasant, woodcock and venison through the autumn, hung and served from the restaurant's own estate in the Pennines. **Jugged hare** is the other thing to order.
 
 ![A steak and kidney pudding in suet pastry with chips and gravy at Rules](../../assets/articles/special-occasion-restaurants-london/rules-steak-and-kidney-pudding.jpg)
 
 *Steak and kidney pudding at Rules.*
 
-**Come in autumn for the game.**
-
-**Book well ahead.** It is small and walk-ins are unlikely. The ground-floor room is the one from the film. **35 Maiden Lane, WC2E 7LB**, three minutes from Covent Garden.
+The restaurant is small.
 
 ---
 
