@@ -141,6 +141,21 @@ const dealPage = (href: string) => {
 };
 const weekDeals = getWeekDeals(6).map((d) => ({ ...d, page: dealPage(d.href) }));
 
+// The trips and tickets readers book, each opening on our own guide to it. No prices here: they
+// are kept up to date on the guides.
+const BOOKABLE: { slug: string; title: string; text: string }[] = [
+  { slug: "harry-potter-studio-tour", title: "Harry Potter Studio Tour", text: "Coach packages, hotel pickup, or the train on your own." },
+  { slug: "stonehenge-day-trip", title: "Stonehenge", text: "Half-day coaches, and full days with Bath or Windsor." },
+  { slug: "cotswolds-day-trip", title: "The Cotswolds", text: "The villages a day tour reaches that the train does not." },
+  { slug: "paris-day-trip", title: "Paris in a day", text: "The Eurostar on your own, or a tour with lunch on the Eiffel Tower." },
+  { slug: "thames-dinner-cruises", title: "Thames dinner cruises", text: "Jazz nights, canapé cruises and the dinner bus, compared." },
+  { slug: "canterbury-dover-day-trip", title: "Canterbury and Dover", text: "The cathedral, the castle and the White Cliffs in one day." },
+];
+const bookable = BOOKABLE.flatMap((b) => {
+  const a = articles.find((x) => x.id === b.slug);
+  return a?.data.heroImage ? [{ ...b, href: `/articles/${a.id}/`, image: a.data.heroImage }] : [];
+});
+
 const topicTiles = [
   { label: "Eat & Drink", href: "/topics/food-and-drink/", image: eatHero },
   { label: "Areas", href: "/topics/london-areas/", image: areasHero },
@@ -358,6 +373,31 @@ const heroSlides = [
           </li>
         ))}
       </ul>
+    </div>
+  </section>
+
+  <!-- ============================================== trips to book -->
+  <section class="section home-links home-book" aria-label="Day trips and tours to book">
+    <div class="container">
+      <SectionHeading
+        eyebrow="Book ahead"
+        title="Day trips and tours"
+        description="What each one costs, what the price includes and which version to book."
+      />
+      <ul class="home-links__list home-book__list">
+        {bookable.map((b) => (
+          <li>
+            <a class="home-link" href={b.href}>
+              <Image src={b.image} alt="" widths={[400, 640]} sizes="(max-width: 48rem) 75vw, 24rem" loading="lazy" />
+              <span class="home-link__body">
+                <span class="home-link__title">{b.title}<span aria-hidden="true"> →</span></span>
+                <span class="home-link__text">{b.text}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="section__more"><a href="/articles/day-trips-from-london/">All day trips from London<span aria-hidden="true"> →</span></a></p>
     </div>
   </section>
 
@@ -715,6 +755,34 @@ const heroSlides = [
 </script>
 
 <style>
+  .home-links__list.home-book__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  /* On a phone each row swipes sideways instead of stacking, so the whole page can be seen. */
+  @media (max-width: 48rem) {
+    .home-links__list,
+    .category-row .grid,
+    #articles .grid,
+    .start-grid {
+      display: flex !important;
+      gap: 0.9rem;
+      padding-block-end: 0.6rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: x proximity;
+    }
+    .home-links__list > *,
+    .category-row .grid > :global(*),
+    #articles .grid > :global(*),
+    .start-grid > * {
+      flex: 0 0 76%;
+      scroll-snap-align: start;
+    }
+    .category-row :global(.article-card__description),
+    .category-row :global(.article-card__tags),
+    #articles :global(.article-card__description),
+    #articles :global(.article-card__tags) { display: none; }
+  }
+
   .start-here__lead { margin: 0 0 var(--space-5); font-weight: 600; }
   .section__more {
     margin-block-start: var(--space-4);

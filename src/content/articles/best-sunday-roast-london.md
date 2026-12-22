@@ -80,13 +80,22 @@ The ranked pubs are mostly a Tube ride out, in Highgate, Islington, Stockwell, H
 
 *££ · Piccadilly Circus · Cited by 6 sources · #1, Estrella Damm Top 50 Gastropubs 2026 · #1, Industry's Choice 2026*
 
-The most-cited roast in this guide and the top-ranked gastropub in the UK. It also took the National Pub & Bar Awards' **[Industry's Choice Award](https://www.nationalpubandbarawards.co.uk/industrys-choice) for the second year running** in 2026, a top ten voted by 400 people who run pubs.
+```venue-card
+What to order: Rib of beef, the only roast
+Price: £33
+Sunday roast: 12pm to 4pm
+Booking: hard | Tables released Thursdays at 10.30am, three weeks ahead
+Children: Not in the ground-floor pub at weekends
+Button: Visit the pub's site | https://www.devonshiresoho.co.uk/
+```
 
-There is one roast: **rib of beef at £33**, with roast potatoes, creamed leeks, peas with onion and bacon, a Yorkshire pudding and gravy, served upstairs from 12pm to 4pm. The ground floor is a walk-in Guinness pub, with no children at weekends.
+The most-cited roast in this guide. It took the National Pub & Bar Awards' **[Industry's Choice Award](https://www.nationalpubandbarawards.co.uk/industrys-choice) for the second year running** in 2026, a top ten voted by 400 people who run pubs.
 
-Three video reviewers who filmed here in 2026 all describe the same problem: getting in. **Tables are released every Thursday at 10.30am, for three weeks ahead.**
+The **rib of beef** comes with roast potatoes, creamed leeks, peas with onion and bacon, a Yorkshire pudding and gravy, served upstairs. The ground floor is a walk-in Guinness pub.
 
-**The venue's site:** [devonshiresoho.co.uk](https://www.devonshiresoho.co.uk/) · **two minutes from Blacklock**
+Three video reviewers who filmed here in 2026 all describe the same problem: getting in.
+
+**Two minutes from Blacklock.**
 
 ![The frontage of The Devonshire pub on Denman Street in Soho](../../assets/articles/best-sunday-roast-london/the-devonshire-soho.jpg)
 
@@ -96,11 +105,20 @@ Three video reviewers who filmed here in 2026 all describe the same problem: get
 
 *££ · Highgate · Cited by 3 sources · #3, Estrella Damm Top 50 Gastropubs 2026 · #4, Industry's Choice 2026 · London Pub of the Year 2025*
 
+```venue-card
+What to order: Roast rib of beef
+Price: £32
+Children's roast: Beef, £15
+Booking: ahead | Garden tables by phone, 48 hours ahead
+Vegetarian roast: Vegetable and chestnut, £22
+Button: Book a table | https://booking.resdiary.com/widget/Standard/TheRedLionandSun/15205
+```
+
 Third in the UK, named London's pub of the year at the 2025 National Pub & Bar Awards and fourth in the trade's own 2026 vote, yet the editorial roast lists barely mention it: three sources here against The Camberwell Arms' four. It is also the roast **Oisin Rogers of The Devonshire sends people to**.
 
-Order the **roast rib of beef (£32)**, or a côte de boeuf for two or three (£95); lamb shank, chicken, pork belly and a vegetable and chestnut roast fill out the menu, all with a Yorkshire pudding and red wine jus. Children get their own roast beef for £15.
+Order the **roast rib of beef (£32)**, or a côte de boeuf for two or three (£95); lamb shank, chicken, pork belly and a vegetable and chestnut roast fill out the menu, all with a Yorkshire pudding and red wine jus.
 
-The pub has two beer gardens in Highgate Village. Garden tables are booked by phone, 48 hours ahead and weather permitting.
+The pub has two beer gardens in Highgate Village, open weather permitting.
 
 <div class="photo-row">
 
@@ -112,19 +130,26 @@ The pub has two beer gardens in Highgate Village. Garden tables are booked by ph
 
 *The roast at The Red Lion & Sun.*
 
-**Book:** [a table on ResDiary](https://booking.resdiary.com/widget/Standard/TheRedLionandSun/15205) · **four minutes from The Bull**
+**Four minutes from The Bull.**
 
 ### Canton Arms, Stockwell
 
 *££ · Stockwell · Cited by 2 sources · #11, Estrella Damm Top 50 Gastropubs 2026 · #19, Time Out*
 
-**Eleventh in the country, and it still keeps tables back for anyone who turns up.** The South Lambeth Road pub takes bookings up to four weeks ahead, then seats walk-ins in what is left.
+```venue-card
+What to order: The day's joint for the table
+Price: Mains from £24
+Sunday roast: Until 3.45pm
+Booking: walk-in | Some tables kept back; bookings up to four weeks ahead
+Dogs: Welcome, in the bar area
+Button: Book a table | https://cantonarms.com/bookings/
+```
 
-The menu is written each day around meat for the table. The showpiece is a **lamb shoulder for five**, £145 in Time Out's October 2026 list, which puts single mains from £24. Dogs are welcome; book a bar-area table if you bring one.
+**Eleventh in the country, and it still keeps tables back for anyone who turns up.** The pub is on South Lambeth Road.
 
-**Sunday lunch stops at 3.45pm and there is no Sunday dinner.** The kitchen is closed on Mondays.
+The menu is written each day around meat for the table. The showpiece is a **lamb shoulder for five**, £145 in Time Out's October 2026 list, which puts single mains from £24.
 
-**Book:** [cantonarms.com](https://cantonarms.com/bookings/)
+**There is no Sunday dinner, and the kitchen is closed on Mondays.**
 
 <div class="photo-row">
 
@@ -140,23 +165,41 @@ The menu is written each day around meat for the table. The showpiece is a **lam
 
 *££ · Angel · Cited by 2 sources · #17, Estrella Damm Top 50 Gastropubs 2026*
 
+```venue-card
+What to order: Highland beef rump
+Price: £27 to £29
+Sunday roast: 12pm to 4pm
+Booking: ahead | Online
+Vegetarian roast: None
+Button: Book a table | https://www.sevenrooms.com/explore/thebaring/reservations/create/search/
+```
+
 ![The Baring's bar: blue panelled counter, wooden stools and tables by tall windows, empty before service](../../assets/articles/best-sunday-roast-london/the-baring.jpg)
 
 **A pub dining room on Baring Street that The Infatuation calls more a sit-down restaurant than a pub you can drink in.**
 
-Three plated roasts with roast potatoes, hispi cabbage and gravy: **dry-aged Highland beef rump with Yorkshire pudding and horseradish (£29)**, Swaledale pork shoulder with apple ketchup (£28), or chicken with bread sauce (£27). A Highland sirloin for two is £78. There is no vegetarian roast.
+Three plated roasts with roast potatoes, hispi cabbage and gravy: **dry-aged Highland beef rump with Yorkshire pudding and horseradish (£29)**, Swaledale pork shoulder with apple ketchup (£28), or chicken with bread sauce (£27). A Highland sirloin for two is £78.
 
-**Food is served 12pm to 4pm on Sundays, and The Baring is closed on Mondays.** [Book on SevenRooms](https://www.sevenrooms.com/explore/thebaring/reservations/create/search/).
+**Closed on Mondays.**
 
 ### The Marksman, Hackney
 
 *££ · Bethnal Green · Cited by 2 sources · #23, Estrella Damm Top 50 Gastropubs 2026*
 
+```venue-card
+What to order: Beef rump, then the honey tart
+Price: £42 for two courses, £48 for three
+Sunday roast: 12pm to 4pm, 6pm to 9pm
+Booking: ahead | Online
+Groups: Nine or more can have it family-style
+Button: Book a table | https://www.opentable.co.uk/r/the-marksman-hackney-reservations-london?lang=en-GB&ot_source=website&restref=208518
+```
+
 **Downstairs is a pub; upstairs is a dining room designed by Martino Gamper.** The Marksman was the first pub in London to be named Michelin's Pub of the Year.
 
-Sunday is a set menu: **£42 for two courses or £48 for three.** The roast is Hereford beef rump with Yorkshire pudding and horseradish cream, or roast chicken; a Hereford wing rib for two costs £25 extra. The pudding to order is the **brown butter and honey tart**. Parties of nine or more can have it served family-style.
+Sunday is a set menu. The roast is Hereford beef rump with Yorkshire pudding and horseradish cream, or roast chicken; a Hereford wing rib for two costs £25 extra. The pudding to order is the **brown butter and honey tart**.
 
-The kitchen is open on Sundays from 12pm to 4pm and again from 6pm to 9pm. [Book on OpenTable](https://www.opentable.co.uk/r/the-marksman-hackney-reservations-london?lang=en-GB&ot_source=website&restref=208518), and drink downstairs first.
+Drink downstairs first.
 
 ![A sharing roast at The Marksman: beef and pork on a bed of carrot puree with charred hispi cabbage, under two large Yorkshire puddings, one filled with cauliflower cheese](../../assets/articles/best-sunday-roast-london/the-marksman-roast.jpg)
 
@@ -170,15 +213,31 @@ The kitchen is open on Sundays from 12pm to 4pm and again from 6pm to 9pm. [Book
 
 *££ · Barnes Bridge · Cited by 2 sources · #33, Estrella Damm Top 50 Gastropubs 2026*
 
+```venue-card
+What to order: Piri-piri chicken for two
+Price: £50 to £52 for two
+Sunday lunch: Until 4.45pm
+Booking: walk-in | Some tables kept back; also online
+Balcony: Six tables for two, first come, first served
+Button: Book a table | https://www.watermansarms.co.uk/reservations
+```
+
 **A Barnes pub on the Thames where Sunday lunch is cooked for two.** The sample Sunday menu is built on sharing plates: **piri-piri spit-roast chicken (£50)**, porchetta (£50) or lamb shoulder (£52), with roast potatoes as a £6.50 side and a £30 bavette for one. There is no Yorkshire pudding on it.
 
-The balcony has six tables for two, first come, first served, and the pub keeps tables back for walk-ins.
-
-**The kitchen stops at 4.45pm on Sundays, and it is closed on Mondays.** [Book on SevenRooms](https://www.watermansarms.co.uk/reservations).
+**Closed on Mondays.**
 
 ### The Tamil Crown, Islington
 
 *££ · Angel · Cited by 3 sources · #35, Estrella Damm Top 50 Gastropubs 2026*
+
+```venue-card
+What to order: The masala chicken thali
+Price: £42 to £45
+Sunday roast: 11am to 9.30pm
+Booking: ahead | Online
+Vegetarian roast: Thali, £42
+Button: Book a table | https://www.sevenrooms.com/explore/thetamilcrown/reservations/create/search
+```
 
 ![The Tamil Crown's Sunday roast on a steel thali: tandoori chicken, roast potatoes, parathas, poppadoms, red cabbage and curry sauces](../../assets/articles/best-sunday-roast-london/tamil-crown-roast.jpg)
 
@@ -186,29 +245,43 @@ The balcony has six tables for two, first come, first served, and the pub keeps 
 
 The Sunday roast arrives as a thali. **Roasted masala chicken (£42)**, masala lamb shank (£45) or sea bream (£42) comes with roast potatoes and gravy beside avial (vegetables in coconut and yoghurt), gobi 65 (fried spiced cauliflower), potato and pea masala, mango pickle and roti. The vegetarian version (£42) brings sambar and rice. There is no beef.
 
-**It is served all day Sunday, 11am to 9.30pm.** Sibling to The Tamil Prince, also in Islington; two separate pubs. [Book for Sunday](https://www.sevenrooms.com/explore/thetamilcrown/reservations/create/search).
+Sibling to The Tamil Prince, also in Islington; two separate pubs.
 
 ### The Harwood Arms, Fulham
 
 *£££ · Fulham Broadway · Cited by 3 sources · #36, Estrella Damm Top 50 Gastropubs 2026*
 
+```venue-card
+What to order: Venison scotch egg, then a roast for two
+Price: £64 for two courses, £79 for three
+Sunday roast: Until 8.15pm
+Booking: hard | Opens 90 days ahead; a no-show costs £50 a head
+Button: Visit the pub's site | https://harwoodarms.com/
+```
+
 ![A roast at the Harwood Arms on a board: two tall Yorkshire puddings, roast potatoes, pink beef and broccoli](../../assets/articles/best-sunday-roast-london/harwood-arms-roast.jpg)
 
 **London's only Michelin-starred pub**, on Walham Grove. Two of its directors supply the kitchen: Mike Robinson's Deer Box sends wild venison from the 60,000 acres of deer land he oversees, and Brett Graham's Capability Graham sends Jersey beef and Iberian pork.
 
-Sunday is **£64 for two courses or £79 for three**, and the roast is carved for two: Jersey beef sirloin (£7.50 a head extra), bacon-wrapped deer shoulder, Cumbrian pork belly or Cornish cod, with Yorkshire puddings and cauliflower cheese. Start with the £12 **venison scotch egg**, a soft-yolked egg fried in venison sausagemeat.
-
-**Roasts run all day Sunday until 8.15pm.** Tables open 90 days ahead, and a no-show costs £50 a head. Book through [the venue's site](https://harwoodarms.com/).
+The roast is carved for two: Jersey beef sirloin (£7.50 a head extra), bacon-wrapped deer shoulder, Cumbrian pork belly or Cornish cod, with Yorkshire puddings and cauliflower cheese. Start with the £12 **venison scotch egg**, a soft-yolked egg fried in venison sausagemeat.
 
 ### The Bull & Last, Highgate
 
 *££ · Tufnell Park · Cited by 2 sources · #39, Estrella Damm Top 50 Gastropubs 2026*
 
+```venue-card
+What to order: Shorthorn beef sirloin
+Price: £28 to £33
+Vegetarian roast: Aubergine wellington, £28
+Booking: ahead | Online; seven or more by email or phone
+Button: Book a table | https://www.sevenrooms.com/reservations/thebullandlast
+```
+
 **A Highgate Road pub a few minutes' walk from Hampstead Heath.**
 
 The menu changes daily. A late-October Sunday had **roast sirloin of native Shorthorn beef with Yorkshire pudding** and Old Spot porchetta at £33 each, an aubergine parmigiana wellington at £28, and Shorthorn prime rib for two at £98. Extra gravy is £4.
 
-**Not The Bull, a separate Highgate pub with different owners.** [Book for Sunday](https://www.sevenrooms.com/reservations/thebullandlast); groups of seven or more book by email or phone.
+**Not The Bull, a separate Highgate pub with different owners.**
 
 ![A roast at The Bull and Last: pink beef and roast potatoes in a deep pool of gravy with kale, a large Yorkshire pudding balanced on top](../../assets/articles/best-sunday-roast-london/bull-and-last-roast.jpg)
 
@@ -218,21 +291,33 @@ The menu changes daily. A late-October Sunday had **roast sirloin of native Shor
 
 *££ · Denmark Hill · Cited by 4 sources · #60, Estrella Damm extended list (51–100) · #13, Time Out*
 
-The most-cited pub roast in south London — four independent sources, more than any pub above it here except The Devonshire. Its Estrella Damm place is **#60, on the extended 51–100 list, not the Top 50 itself.**
+```venue-card
+What to order: Saddleback porchetta
+Price: £45 to £60 a sharing plate
+Booking: ahead | Goes two to three weeks out
+Button: Book a table | https://www.sevenrooms.com/reservations/thecamberwellarms
+```
+
+The most-cited pub roast in south London — four independent sources, more than any pub above it here except The Devonshire.
 
 **Everything on the Sunday menu is served to share**, with roast potatoes: Saddleback porchetta, half a Sladesdown Farm chicken, a beef, ale and bone marrow pie, slow-cooked Romney lamb, or dry-aged Hereford onglet with horseradish crème fraîche. Plates for the table run £45 to £60, and every source agrees on the portion size.
-
-**Sunday tables go two to three weeks out.** [Book on SevenRooms](https://www.sevenrooms.com/reservations/thecamberwellarms).
 
 ![A Sunday roast at The Camberwell Arms: sliced beef with a herb dressing, swede wedges and greens in gravy](../../assets/articles/best-sunday-roast-london/camberwell-arms-roast.jpg)
 
 *The roast at The Camberwell Arms.*
 
-**The venue's site:** [thecamberwellarms.co.uk](https://thecamberwellarms.co.uk/)
-
 ### The Drapers Arms, Islington
 
 *££ · Highbury & Islington · Cited by 2 sources · #67, Estrella Damm extended list (51–100)*
+
+```venue-card
+What to order: 48-day-aged sirloin
+Price: £24 to £28.50
+Sunday roast: Until 8.30pm
+Booking: ahead | Online; garden tables by phone only
+Sharing joints: £55 to £100, ordered when you book
+Button: Book a table | https://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308
+```
 
 **A Barnsbury pub named by both the extended gastropub ranking and The Infatuation.**
 
@@ -242,7 +327,7 @@ Two plated roasts, **rare 48-day-aged sirloin with Yorkshire pudding (£28.50)**
 
 *The Drapers Arms, Islington.*
 
-**The kitchen serves until 8.30pm on Sundays.** [Book on OpenTable](https://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308); garden tables are by phone only, on 020 7619 0348.
+The number for garden tables is 020 7619 0348.
 
 ---
 
@@ -308,41 +393,66 @@ Four of the best-supported roasts in London are served in restaurants: no bar to
 
 *££ · Piccadilly Circus · Cited by 5 sources, all video*
 
+```venue-card
+What to order: The All In, for two or more
+Price: £28 a head, or £18 to £27 a plate
+Sunday roast: All day, last table 8pm
+Booking: walk-in | Some tables kept back; also online
+Step-free: No, a basement with no lift
+Button: Book a table | https://theblacklock.com/soho-reservations/
+```
+
 The second most-cited roast in this guide, behind The Devonshire, with no award or masthead roast list among its five sources.
 
 The order for a table is the **All In: beef, lamb and pork together for £28 a head**, for two or more. Single plates are beef rump (£27), lamb leg (£26), pork loin (£25) or a barbecued cauliflower chop (£18), each with a beef-dripping Yorkshire, duck-fat potatoes and **unlimited gravy**.
 
-The same menu runs at all five London sites (Soho, the City, Shoreditch, Covent Garden and Canary Wharf), all day, with the last table at 8pm and some kept back for walk-ins. Soho is a basement with no lift.
+The same menu runs at all five London sites (Soho, the City, Shoreditch, Covent Garden and Canary Wharf).
 
 ![A bone-in chop at Blacklock, carved at the table, with confit potato and bacon-wrapped sausages alongside](../../assets/articles/best-sunday-roast-london/blacklock-chop.jpg)
 
 *Blacklock's bone-in chop.*
 
-**Book:** [the Soho site](https://theblacklock.com/soho-reservations/) · **two minutes from The Devonshire**
+**Two minutes from The Devonshire.**
 
 ### Hawksmoor, Spitalfields
 
 *££££ · Shoreditch High Street · Cited by 2 sources*
 
+```venue-card
+What to order: Dry-aged rump or sirloin
+Price: £29.50 to £35
+Sunday roast: Guaranteed until 5pm
+Booking: ahead | Online, for groups of up to 14
+Children: A smaller roast if you ask when booking
+Button: Book a table | https://thehawksmoor.com/book-a-table/?location=11335
+```
+
 **British beef dry-aged and grilled over charcoal.** Spitalfields was the first Hawksmoor; there are now eight in London, and every one serves the same Sunday roast.
 
-That roast is **dry-aged rump (£29.50) or sirloin (£35)** with beef-dripping potatoes, a Yorkshire pudding, roasted garlic and bone-marrow and onion gravy. For two or more, Sunday Feasting brings a sharing cut from the blackboard, with the trimmings at £9.50 a head. Mention children when you book and the kitchen does them a smaller roast.
+That roast is **dry-aged rump (£29.50) or sirloin (£35)** with beef-dripping potatoes, a Yorkshire pudding, roasted garlic and bone-marrow and onion gravy. For two or more, Sunday Feasting brings a sharing cut from the blackboard, with the trimmings at £9.50 a head.
 
 ![Gravy being poured over a Sunday roast at Hawksmoor: beef, a Yorkshire pudding, roast potatoes, glazed carrots and greens](../../assets/articles/best-sunday-roast-london/hawksmoor-roast.jpg)
 
 *The Sunday roast at Hawksmoor.*
 
-**The roast is guaranteed only until 5pm.** [Book Spitalfields](https://thehawksmoor.com/book-a-table/?location=11335) for groups of up to 14.
-
 ### The Quality Chop House, Clerkenwell
 
 *£££ · Farringdon · Cited by 2 sources · #12, Time Out*
 
+```venue-card
+What to order: A roast, with the confit potatoes
+Price: £49 for two courses, £59 for three
+Sunday roast: 12pm to 3.30pm
+Booking: ahead | Online
+Payment: Card only, plus 13.5% service
+Button: Book a table | https://www.opentable.co.uk/the-quality-chop-house-reservations-london?restref=96150&lang=en-GB&ot_source=Restaurant%20website
+```
+
 **The dining room on Farringdon Road dates from 1869, and its wooden booths are Grade II listed.**
 
-Sunday is a set lunch: **£49 for two courses or £59 for three.** On 1 November 2026 the roasts were Aberdeen Angus rump with smoked brisket, Middle White pork loin, Yorkshire pheasant, monkfish, celeriac, and a chicken for two. The house **confit potatoes**, thin slices pressed into a block and fried until the layers separate, are an £11 side.
+Sunday is a set lunch. On 1 November 2026 the roasts were Aberdeen Angus rump with smoked brisket, Middle White pork loin, Yorkshire pheasant, monkfish, celeriac, and a chicken for two. The house **confit potatoes**, thin slices pressed into a block and fried until the layers separate, are an £11 side.
 
-**Lunch only, 12pm to 3.30pm, with no Sunday dinner; card only, and 13.5% service.** [Book on OpenTable](https://www.opentable.co.uk/the-quality-chop-house-reservations-london?restref=96150&lang=en-GB&ot_source=Restaurant%20website).
+**There is no Sunday dinner.**
 
 ### Fallow, Piccadilly
 
@@ -350,11 +460,20 @@ Sunday is a set lunch: **£49 for two courses or £59 for three.** On 1 November
 
 *£££ · Piccadilly Circus · Cited by 2 sources, both video*
 
+```venue-card
+What to order: Dairy cow rump
+Price: £32, plus 15% service
+Sunday roast: All day, last table 9pm
+Booking: ahead | Cancelling within 48 hours costs £50 a head
+Vegan roast: Maitake mushroom, £32
+Button: Book a table | https://www.sevenrooms.com/reservations/fallowstjames
+```
+
 **A Haymarket restaurant named for underused resources**, whose à la carte is known for a **smoked cod's head** and **corn ribs with kombu seasoning**.
 
-The Sunday roasts are **all £32**: dairy cow rump, roast chicken, rolled pork belly or a maitake mushroom for vegans, each with a Yorkshire pudding and roast potatoes. Service is 15%, plus a £2 charity donation.
+The Sunday roasts are dairy cow rump, roast chicken, rolled pork belly or a maitake mushroom for vegans, each with a Yorkshire pudding and roast potatoes. The bill adds a £2 charity donation.
 
-**The roast runs all day, with the last table at 9pm.** [Book on SevenRooms](https://www.sevenrooms.com/reservations/fallowstjames); cancelling within 48 hours costs £50 a head, and large groups are sent to its sister restaurant, Roe.
+Large groups are sent to its sister restaurant, Roe.
 
 ---
 

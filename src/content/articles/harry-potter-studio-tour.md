@@ -33,6 +33,15 @@ It is a walking tour of the sets, props and costumes the films were made on, at 
 
 > 💡 **The Short Version:** **£58.50 adult, £47.00 child, £188 for a family of four** on any 2026 date; for 2027 dates it is £61 adult, £48 child and £192 for the family. **Book ahead**: Saturdays sell out weeks out. Get there by **train from Euston to Watford Junction (£7.20 off-peak) and the free shuttle bus**, or drive and park free. **Butterbeer is £7.95** and only sold halfway round. The **Digital Guide is £4.75 if you pre-book it**, and £5.25 on the day. **Hogwarts in the Snow runs from 14 November**, included in the ticket, and the tour is **closed 9 to 13 November**. **Sold out, or would rather not change at Watford Junction?** A <a href="https://www.getyourguide.com/activity/-t52391?partner_id=WWP7I0R&amp;cmp=harry-potter-studio-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">coach from Victoria, Paddington or Marble Arch</a> includes entry, from £92.
 
+```book-box
+Title: Ways to book the Studio Tour
+Option: Entry and coach | Coach from Victoria, Paddington or Marble Arch | From £92 | Ticket and return coach. About four hours inside, or six on the extended stay. | Check dates | 52391
+Option: Door to door | Hotel pickup in Zone 1 | From £158 | Ticket and a shared car, up to eight people. Free cancellation up to 14 days before. | Check dates | 297085
+Option: Ticket and a boat trip | Studio Tour and Thames cruise | From £82.64 | Ticket and a hop-on hop-off cruise, usable on another day. No transport to the studio, and no refunds. | Check dates | 469400
+Option: Cheapest | Ticket direct, and the train | £72.90 | £58.50 ticket, £14.40 return train from Euston and the free shuttle bus. | See how it works | #tour-packages-compared-and-what-they-really-cost
+Note: Prices are for one adult in December 2026. If the studio's own site is sold out for your date, check the packages for the same day.
+```
+
 ## What it costs
 
 | Ticket | Price |
