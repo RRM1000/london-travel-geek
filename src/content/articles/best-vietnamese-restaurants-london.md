@@ -73,35 +73,58 @@ The [Shoreditch area guide](/articles/shoreditch-area-guide/) covers the Mile's 
 
 *£ · Kingsland Road, Shoreditch · Cited by 8 sources*
 
+```venue-card
+What to order: Crispy pancake with prawn and chicken
+Price: Under £15 a head
+Opening times: Mon–Fri noon to 3pm and 5.30pm to 11pm, Sat noon to 11pm, Sun to 10.30pm
+Where: 134 Kingsland Road, E2 8DY
+Booking: ahead | By phone, 020 7613 3222
+```
+
 ![A clay pot of caramel-braised fish topped with sliced red chilli and spring onion, photographed from above on a white plate](../../assets/articles/best-vietnamese-restaurants-london/song-que-clay-pot.jpg)
 
 *Sông Quê's clay pot fish.*
 
 A bright green corner site that has drawn **queues since 2002**, family-run, with recipes from the owner Mrs Ánh Phạm. The cooking is **southern** — sweeter and herbier than the northern style.
 
-Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. The restaurant's own list of its famous dishes is the place to start: **the crispy pancake with prawn and chicken**, served with salad and herbs to wrap; **the hot and spicy beef and pork noodle soup**; **the phở combination of rare steak, well-done flank, tendon and tripe**; **grilled beef wrapped in betel leaf**; **grilled pork chops**; and **the stewed fish pot**, the clay pot in the photograph above.
+Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. The restaurant's own list of its famous dishes is the place to start: **the crispy pancake**, served with salad and herbs to wrap; **the hot and spicy beef and pork noodle soup**; **the phở combination of rare steak, well-done flank, tendon and tripe**; **grilled beef wrapped in betel leaf**; **grilled pork chops**; and **the stewed fish pot**, the clay pot in the photograph above.
 
-The original is at 134 Kingsland Road, E2 8DY. Lunch is noon to 3pm and dinner 5.30pm to 11pm Monday to Friday, noon to 11pm on Saturday and noon to 10.30pm on Sunday. **Bookings are by phone on 020 7613 3222.** There is a second Sông Quê at 44 Commercial Street, E1 6LT.
+There is a second Sông Quê at 44 Commercial Street, E1 6LT.
 
 ### Việt Grill — Vietnamese barbecue and Hanoi rice rolls
 
 *££ · Kingsland Road, Hoxton · Cited by 6 sources*
 
+```venue-card
+What to order: Steamed rice rolls (bánh cuốn)
+Price: Rice rolls from £12.75
+Where: 58 Kingsland Road, Hoxton
+Booking: walk-in | Book for busy times
+```
+
 ![A bowl of clear Vietnamese noodle soup with prawns, squid, spring onion and herbs, on a wooden table with chopsticks alongside](../../assets/articles/best-vietnamese-restaurants-london/viet-grill-noodle-soup.jpg)
 
 *A seafood noodle soup at Việt Grill.*
 
-At 58 Kingsland Road since 2006, from **Hieu Bui**, whose group also runs Cây Tre and the Kêu bánh mì shops. Walk-ins are welcome and booking is advisable at busy times.
+On Kingsland Road since 2006, from **Hieu Bui**, whose group also runs Cây Tre and the Kêu bánh mì shops.
 
-The order is the **Hanoi-style steamed rice rolls (bánh cuốn)**, filled with pork or chicken and topped with pork floss and crispy shallots, from £12.75. The rest of the menu is Vietnamese barbecue cooked over charcoal.
+The **rice rolls** are Hanoi-style, filled with pork or chicken and topped with pork floss and crispy shallots. The rest of the menu is Vietnamese barbecue cooked over charcoal.
 
 ### Mien Tay — south-western cooking, and it grew
 
 *£ · 106-108 Kingsland Road and 45 Fulham High Street · Cited by 4 sources*
 
+```venue-card
+What to order: Mekong catfish clay pot
+Price: Under £15 a head
+Fulham hours: Tue–Sun noon to 3pm, 5pm to 10pm
+Where: 106–108 Kingsland Road; 45 Fulham High Street
+Booking: ahead | Kingsland Road by phone, 020 7739 3841
+```
+
 Specialises in **south-western Vietnamese** food, not the general menu the strip mostly serves, and became popular enough that it **expanded into the building next door** — the Kingsland Road room now runs across 106 and 108 — before opening a Fulham site.
 
-The family are from the Mekong Delta and the menu follows the river: the **Mekong catfish clay pot** is braised in caramelised palm sugar with shallots and black pepper, and the menu runs to goat with galangal and chargrilled quail with honey and garlic. Chef Su Tran cooks, Mrs My Le runs the room, and each site is managed by a different member of the family. **Kingsland Road takes bookings by phone** on 020 7739 3841. **Fulham** opens Tuesday to Sunday, noon to 3pm and 5pm to 10pm, and books online or on 020 7731 0670.
+The family are from the Mekong Delta and the menu follows the river: the **catfish** is braised in caramelised palm sugar with shallots and black pepper, and the menu runs to goat with galangal and chargrilled quail with honey and garlic. Chef Su Tran cooks, Mrs My Le runs the room, and each site is managed by a different member of the family. **Fulham** books online or on 020 7731 0670.
 
 ---
 
@@ -113,19 +136,37 @@ The family are from the Mekong Delta and the menu follows the river: the **Mekon
 
 *££ · Rye Lane, Peckham · Michelin Bib Gourmand 2026 · Cited by 2 sources*
 
+```venue-card
+What to order: Prawn lollies, then beef tartare
+Price: Plates £4 to £18
+Opening times: Tue–Fri from 6pm; weekends all day, shut 4pm to 5pm
+Bánh mì: Fri–Sun, noon to 3pm
+Closed: Monday
+Where: Rye Lane, Peckham
+Booking: ahead | Seven or more take a set menu, £45 a head
+Button: Book a table | https://www.sevenrooms.com/explore/lairai/reservations/create/search/
+```
+
 **The only Vietnamese restaurant in the UK or Ireland with a Michelin Bib Gourmand**, awarded in February 2026 — the guide's mark for good cooking at a fair price rather than a star.
 
 ![A banh mi sandwich and a green papaya-style salad laid out on a table at Lai Rai, with steel cups](../../assets/articles/best-vietnamese-restaurants-london/lai-rai.jpg)
 
 *Bánh mì at Lai Rai.*
 
-The name means "little by little", and the menu is built to be ordered plate by plate: **prawn lollies on sugarcane with fragrant young rice, £4 each**, a grilled pork neck skewer with lemongrass and toasted coriander for the same, **beef tartare with lemongrass and salted egg yolk at £14**, mussels in a coconut and lemongrass broth at £18. By day it is a **bánh mì** counter instead — soy-braised pork belly with yolk sauce and pickled mustard greens, £12, with Vietnamese coffee at £5 — but only from noon to 3pm on Friday, Saturday and Sunday.
+The name means "little by little", and the menu is built to be ordered plate by plate: **prawn lollies on sugarcane with fragrant young rice, £4 each**, a grilled pork neck skewer with lemongrass and toasted coriander for the same, **beef tartare with lemongrass and salted egg yolk at £14**, mussels in a coconut and lemongrass broth at £18. By day it is a **bánh mì** counter instead — soy-braised pork belly with yolk sauce and pickled mustard greens, £12, with Vietnamese coffee at £5.
 
-It is a **split-level room of forty seats** on Rye Lane. **Evening service starts at 6pm on weekdays**, it is shut on Mondays, and it runs all day at the weekend with a break from 4pm to 5pm; groups of seven or more eat a £45-a-head set menu on a two-and-a-half-hour table. [Book a table](https://www.sevenrooms.com/explore/lairai/reservations/create/search/).
+It is a **split-level room of forty seats**. The set menu for large groups comes with a two-and-a-half-hour table.
 
 ### Phở Thúy Tây — northern phở, and a position on it
 
 *£ · 1B Rotherhithe Old Road, SE16 2PP · Steps from Surrey Quays Overground · Cited by 4 sources*
+
+```venue-card
+What to order: Beef phở, cooked for around twenty hours
+Price: Under £15 a head
+Good for: Northern phở, without hoisin
+Where: 1B Rotherhithe Old Road, SE16 2PP · by Surrey Quays Overground
+```
 
 ![Steamed rice rolls topped with crisp fried shallots on a black oval plate, with a bowl of dipping sauce and a pile of shredded herbs beside them](../../assets/articles/best-vietnamese-restaurants-london/pho-thuy-tay-rice-rolls.jpg)
 
@@ -133,7 +174,7 @@ It is a **split-level room of forty seats** on Rye Lane. **Evening service start
 
 Chef patron **Thúy Nguyễn's parents ran a phở stand in Hanoi**, and she opened here in 2014. The room is café-style; most of the customers are Vietnamese.
 
-**The beef phở takes around twenty hours**, and she makes her own chilli sauce for it — declining the southern practice of adding hoisin and Thai basil to the bowl. The menu runs past the familiar into eel, frog's legs and a crab and shrimp-paste vermicelli soup with a snail patty (*bún riêu cua chả ốc*).
+She makes her own chilli sauce for the **phở**, declining the southern practice of adding hoisin and Thai basil to the bowl. The menu runs past the familiar into eel, frog's legs and a crab and shrimp-paste vermicelli soup with a snail patty (*bún riêu cua chả ốc*).
 
 In 2024 she was cooking Thursday-to-Sunday specials from whatever she had sourced that week.
 
@@ -141,29 +182,53 @@ In 2024 she was cooking Thursday-to-Sunday specials from whatever she had source
 
 *£ · 234 Evelyn Street, Deptford, SE8 5BZ*
 
+```venue-card
+What to order: Lemongrass quails, then bánh khọt
+Price: Under £15 a head
+Opening times: Daily, lunch and dinner
+Where: 234 Evelyn Street, Deptford, SE8 5BZ
+```
+
 Family-run by Bình Lê and Shelly, cooking from the **Vietnamese Midlands and South** with recipes from Shelly's mother and mother-in-law. **Sixty per cent of the customers are Vietnamese and the chefs live locally.**
 
-Order the **quails marinated in lemongrass** off the charcoal, and the *bánh khọt* — mini coconut pancakes with prawns, eaten wrapped in lettuce with herbs and pickled carrot, then dipped. Time Out names it their pick for Vietnamese barbecue.
+The **quails** come off the charcoal. *Bánh khọt* are mini coconut pancakes with prawns, eaten wrapped in lettuce with herbs and pickled carrot, then dipped. Time Out names it their pick for Vietnamese barbecue.
 
-The restaurant is open daily, with lunch and dinner. **A second site at 244 Evelyn Street, a few doors along, keeps the same hours but is closed on Tuesdays.**
+**A second site at 244 Evelyn Street, a few doors along, keeps the same hours but is closed on Tuesdays.**
 
 ### Hoa Sen — Vietnamese and Chinese, on Drury Lane
 
 *££ · 22 Drury Lane, WC2B 5RH · Cited by 3 sources*
 
+```venue-card
+What to order: Lạng Sơn roast duck
+Price: £15 to £30 a head
+Opening times: Daily from 11am, to 10pm Sun–Wed, 11pm Thu–Sat
+Where: 22 Drury Lane, WC2B 5RH
+Booking: ahead
+```
+
 Chef patron **Bình Nguyễn left Hanoi at fourteen** to work in Hong Kong kitchens, and his kitchen fuses the two cuisines deliberately.
 
-The **Lạng Sơn roast duck** is spiced with *hạt*, and there is a fresh papaya salad with beef jerky (*gỏi đu đủ bò khô*). It is open daily from 11am, to 10pm Sunday to Wednesday and 11pm Thursday to Saturday, and takes bookings. It would sit just as comfortably in our [Chinese and East Asian guide](/articles/best-chinese-east-asian-restaurants-london/).
+The **duck** is spiced with *hạt*, and there is a fresh papaya salad with beef jerky (*gỏi đu đủ bò khô*). It would sit just as comfortably in our [Chinese and East Asian guide](/articles/best-chinese-east-asian-restaurants-london/).
 
 ### Green Papaya — stir-fries and Xi'an noodles in London Fields
 
 *£–££ · London Fields · Cited by 4 sources*
 
+```venue-card
+What to order: Mount Qi pork noodles, £13.95
+Price: £13.45 for dan dan noodles
+Opening times: Tue–Fri from 5pm, weekends from 1pm
+Closed: Monday
+Where: Mare Street, London Fields
+Booking: ahead | Two hours for tables of four or more
+```
+
 Family-run, and it **leads on stir-fries and other Vietnamese mainstays rather than on phở**.
 
-It trades as Green Papaya Xi'Viet, and the second half of the name is the part to read: a **Xi'an noodle list** runs down the menu beside the Vietnamese one. **Mount Qi pork noodles, £13.95** — chunks of pork belly in house chilli oil and Sichuan peppercorns, with soya tofu over wheat noodles — and **dan dan noodles at £13.45** sit on the same page as phở and the cold bún bowls.
+It trades as Green Papaya Xi'Viet, and the second half of the name is the part to read: a **Xi'an noodle list** runs down the menu beside the Vietnamese one. The **Mount Qi** noodles — chunks of pork belly in house chilli oil and Sichuan peppercorns, with soya tofu over wheat noodles — and the **dan dan noodles** sit on the same page as phở and the cold bún bowls.
 
-One room on Mare Street, which the family will close off entirely for a private booking; tables of four or more are held to two hours. **It is closed on Mondays and does not open until 5pm Tuesday to Friday**; weekends it opens at 1pm.
+It is one room, which the family will close off entirely for a private booking.
 
 ---
 
