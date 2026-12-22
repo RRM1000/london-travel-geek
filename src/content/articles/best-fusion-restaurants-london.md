@@ -86,19 +86,40 @@ No source here ranks fusion restaurants in order. This section leads with the tw
 
 *££ · 77 Berwick Street, W1F 8TH, and 6 Maiden Lane, WC2E 7NA · Cited by 8 sources · [book Soho](https://www.fattpundit.co.uk/soho/reserve-a-table/) · [book Covent Garden](https://www.sevenrooms.com/reservations/fattpunditcoventgarden)*
 
+```venue-card
+What to order: Kid goat momos, £8.50, then Kolkata chilli duck
+Price: £20 to £40 a head
+Pre-theatre: £33.50 for two courses
+Closed: Soho on Sunday, Covent Garden on Monday
+Where: 77 Berwick Street, W1F 8TH; 6 Maiden Lane, WC2E 7NA
+Booking: ahead | A few days
+Button: Book a table in Soho | https://www.fattpundit.co.uk/soho/reserve-a-table/
+```
+
 **Named by eight of the twenty-eight sources, more than any other restaurant on this page**, from Luxury London and The Handbook to two YouTube creators and two Reddit threads. Its menu says the Hakka people moved from Canton to Kolkata and their food became Indo-Chinese, "traditional Chinese cooking techniques with the spices of India".
 
 ![Fatt Pundit's small plates from above: chilli chicken lollipops in a bamboo steamer, paneer in lettuce cups, battered crackling spinach with chilli, a bowl of chaat with pomegranate, and two cocktails](../../assets/articles/best-fusion-restaurants-london/fatt-pundit-small-plates.jpg)
 
 *Small plates at Fatt Pundit.*
 
-Start with the **kid goat momos** (£8.50) and the **crackling spinach** (£11), then **Kolkata chilli duck** and the **shredded chilli venison**, a dish the menu credits to Mumbai's Leopold Café. The **lamb chops in black bean dust** (£26) are the most expensive thing on the card.
+Start with the **crackling spinach** (£11) as well as the momos, and add the **shredded chilli venison**, a dish the menu credits to Mumbai's Leopold Café. The **lamb chops in black bean dust** (£26) are the most expensive thing on the card.
 
-The Infatuation rated the Covent Garden branch 7 out of 10, and one Reddit reviewer finds it "way too tapas-style" for Indo-Chinese. **The two branches shut on different days: Soho on Sunday, Covent Garden on Monday.** A two-course pre-theatre menu is £33.50.
+The Infatuation rated the Covent Garden branch 7 out of 10, and one Reddit reviewer finds it "way too tapas-style" for Indo-Chinese. [Covent Garden has its own booking page](https://www.sevenrooms.com/reservations/fattpunditcoventgarden).
 
 ### Angelina, Dalston — Japanese-Italian, as a set menu
 
 *£££ · 56 Dalston Lane, E8 3AH · Cited by 7 sources · [book a table](https://www.sevenrooms.com/explore/angelina/reservations/create/search/)*
+
+```venue-card
+What to order: The kondate, the only menu
+Price: £74 a head, plus 15% service
+Opening times: Dinner daily, lunch Sat–Sun
+How long: About two hours
+Good to know: Can't cater for soya, allium or chilli allergies
+Where: 56 Dalston Lane, E8 3AH
+Booking: ahead | Weeks ahead at weekends
+Button: Book a table | https://www.sevenrooms.com/explore/angelina/reservations/create/search/
+```
 
 A family-owned room. Three of the five fusion lists in this pass name it. Michelin files it under "Italian and Japanese", one of only two London restaurants with that label, and Time Out gave it four stars.
 
@@ -106,13 +127,21 @@ A family-owned room. Three of the five fusion lists in this pass name it. Michel
 
 *Angelina on Dalston Lane.*
 
-There is one menu, a **kondate**, the Japanese idea of composing a meal as a sequence, at **£74**. The menu of 30 November 2026 listed **bluefin tuna with plum and tarragon**, **shokupan** milk bread with robiola, umeboshi and pistachio, **chicken karaage with Sicilian red prawn** and **duck kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
-
-**Allow about two hours, and add 15% service.** Dinner Monday to Friday, and lunch and dinner on Saturday and Sunday. The kitchen cannot work around soya, allium or chilli allergies.
+A **kondate** is the Japanese idea of composing a meal as a sequence. The menu of 30 November 2026 listed **bluefin tuna with plum and tarragon**, **shokupan** milk bread with robiola, umeboshi and pistachio, **chicken karaage with Sicilian red prawn** and **duck kabayaki** glazed like eel, ending on a **genmaicha purin**, a brown-rice-tea custard. Michelin's tip is the marble counter facing the open kitchen.
 
 ### Sollip, Bermondsey — Korean-European, with a Michelin star
 
 *££££ · Unit 1, 8 Melior Street, SE1 3QP · One Michelin star, 2026 guide · Cited by 5 sources · [book a table](https://booking.resdiary.com/widget/Standard/Sollip/19413)*
+
+```venue-card
+What to order: Moo tarte tatin, made with daikon radish
+Price: Dinner £152, lunch £78
+Opening times: Dinner Wed–Sat, lunch Fri–Sat
+Good to know: No gluten-free or dairy-free diets
+Where: Unit 1, 8 Melior Street, SE1 3QP
+Booking: hard | Released on the 1st of each month, two months ahead
+Button: Book a table | https://booking.resdiary.com/widget/Standard/Sollip/19413
+```
 
 **The only Michelin-starred restaurant on this page.** A Korean husband-and-wife team cooking European and French styles coloured by London and by the Korean technique and ingredients they grew up with. The Good Food Guide rates it Very Good and Time Out gave it five stars.
 
@@ -120,13 +149,21 @@ There is one menu, a **kondate**, the Japanese idea of composing a meal as a seq
 
 *Sollip's dining room.*
 
-The room is calm and pastel, in a new-build in the shadow of the Shard. The dish Michelin, the Good Food Guide and Dish Cult all single out is the **moo tarte tatin**, the French upside-down tart made with daikon radish and finished with kimchi; around it the autumn menu runs **myeon** noodles in perilla seed oil with scorched rice and chestnut, and **Iberico pork with curry and sundae**, the Korean blood sausage.
-
-**Dinner is £152, lunch £78, and it opens only Wednesday to Saturday** (lunch on Friday and Saturday). **Tables are released two months ahead on the 1st of each month.** It cannot cater for gluten-free or dairy-free diets.
+The room is calm and pastel, in a new-build in the shadow of the Shard. The dish Michelin, the Good Food Guide and Dish Cult all single out is the **tarte tatin**, the French upside-down tart, here finished with kimchi; around it the autumn menu runs **myeon** noodles in perilla seed oil with scorched rice and chestnut, and **Iberico pork with curry and sundae**, the Korean blood sausage.
 
 ### Cálong, Stoke Newington — the same pairing at a quarter of the price
 
 *££ · 35 Stoke Newington Church Street, N16 0NX · Bib Gourmand, 2026 guide · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/calong/reservations/create/search/)*
+
+```venue-card
+What to order: JFC, Joo's fried chicken, then tofu mandu
+Price: £20 to £40 a head
+Opening times: Dinner Wed–Sat, lunch Fri–Sun
+Closed: Monday and Tuesday
+Where: 35 Stoke Newington Church Street, N16 0NX
+Booking: ahead | Some tables always kept for walk-ins
+Button: Book a table | https://www.sevenrooms.com/explore/calong/reservations/create/search/
+```
 
 Joo Young Won, formerly of Galvin at Windows, runs this 30-cover neighbourhood room, cooking "Korean & European inspired dishes using the best of British seasonal ingredients". **The Good Food Guide is the only source in this pass that files a restaurant under "Korean Fusion"**, and it is this one; Michelin gives it a Bib Gourmand, its mark for good cooking at a moderate price.
 
@@ -134,13 +171,23 @@ Joo Young Won, formerly of Galvin at Windows, runs this 30-cover neighbourhood r
 
 *Cálong's dining room.*
 
-Order **JFC**, Joo's fried chicken, which Michelin notes has been on the menu since the first day, then **tofu mandu** dumplings, **kimchi risotto** and **pork jeyuk**, the chilli-marinated stir-fry. The menu is chalked on a blackboard.
+Michelin notes that the **JFC** has been on the menu since the first day. After the **mandu**, which are dumplings, come **kimchi risotto** and **pork jeyuk**, the chilli-marinated stir-fry. The menu is chalked on a blackboard.
 
-**Dinner Wednesday to Saturday, lunch Friday to Sunday, closed Monday and Tuesday** apart from dinner on Monday 21 and Tuesday 22 December 2026, for a Korean festive menu. It always holds some tables back for walk-ins.
+It also opens for dinner on Monday 21 and Tuesday 22 December 2026, for a Korean festive menu.
 
 ### Bar des Prés, Mayfair — French-Japanese, Cyril Lignac's London room
 
 *££££ · 41A South Audley Street, W1K 2PS · Cited by 5 sources · [book a table](https://www.bardespres.com/london-book-a-table/)*
+
+```venue-card
+What to order: Black cod caramelised with miso, £45
+Price: Sushi from £8 a piece; service 15%
+Best seats: The counter, facing the chefs
+Good to know: No under-10s after 7pm, no drinks-only tables
+Where: 41A South Audley Street, W1K 2PS
+Booking: ahead | Up to 60 days ahead
+Button: Book a table | https://www.bardespres.com/london-book-a-table/
+```
 
 The French chef Cyril Lignac's first restaurant outside France: "French savoir-faire" with "a touch of Japanese individuality". The Infatuation rates it 7.9 and calls it pricey.
 
@@ -148,9 +195,7 @@ The French chef Cyril Lignac's first restaurant outside France: "French savoir-f
 
 *The counter at Bar des Prés.*
 
-The menu splits into sushi from £8 a piece, a robata grill and French plates. The signatures are **black cod caramelised with miso** (£45), **Scottish langoustine ravioli in bisque** (£32), **crispy rice with Oscietra caviar** (£38 for three) and an **A4 Kagoshima wagyu sando** at £89. Counter seats face the chefs; the back room is quieter.
-
-**No drinks-only tables, and no children under ten after 7pm.** Bookings open 60 days ahead, and service is 15%.
+The menu splits into sushi, a robata grill and French plates. The other signatures are **Scottish langoustine ravioli in bisque** (£32), **crispy rice with Oscietra caviar** (£38 for three) and an **A4 Kagoshima wagyu sando** at £89. The back room is quieter than the counter.
 
 ---
 
@@ -162,33 +207,64 @@ Japanese families settled in Peru from the late nineteenth century, and their co
 
 *£££ · 11–13 Frith Street, W1D 4RB · Cited by 4 sources · [book a table](https://www.sevenrooms.com/reservations/chottomattelondon)*
 
+```venue-card
+What to order: Chotto ceviche, £21, then black cod aji miso, £44
+Price: Sharing menu £74.50, weekday express lunch £29.95
+Opening times: To 1.30am Mon–Sat, midnight Sun
+Good for: A late night, with DJs
+Where: 11–13 Frith Street, W1D 4RB
+Booking: ahead | A few days
+Button: Book a table | https://www.sevenrooms.com/reservations/chottomattelondon
+```
+
 Kurt Zdesar founded the group in 2013. A lounge on the ground floor and a dining room above it on the corner of Frith and Bateman Streets, with an itamae sushi counter, a robata grill and DJs.
 
 ![The corner of Frith Street and Bateman Street in Soho, with a black-tiled restaurant front, a pink neon Chotto Matte sign and diners at pavement tables under a grey awning](../../assets/articles/best-fusion-restaurants-london/chotto-matte-frith-street.jpg)
 
 *Chotto Matte, Frith Street. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Chotto_Matte,_Soho,_W1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-Order the **Chotto ceviche** (£21), the **sato maki** of sea bass and salmon tartare, flamed at the table, and **black cod aji miso** (£44), the miso glaze sharpened with Peruvian chilli. The Nikkei sharing menu is £74.50 a head.
+Between the two, order the **sato maki** of sea bass and salmon tartare, flamed at the table. The **black cod** has its miso glaze sharpened with Peruvian chilli.
 
-**Open until 1.30am Monday to Saturday and midnight on Sunday.** The weekday express lunch is £29.95, noon to 5pm.
+The express lunch runs noon to 5pm.
 
 ### SUSHISAMBA, the City and Covent Garden — Japanese, Brazilian and Peruvian
 
 *££££ · Heron Tower, 110 Bishopsgate, EC2N 4AY, and 35 The Market Building, WC2E 8RF · Cited by 3 sources · [book Heron Tower](https://www.sevenrooms.com/reservations/sushisambalondon) · [book Covent Garden](https://www.sevenrooms.com/reservations/sushisambacoventgarden)*
 
-Three cuisines rather than two: Japan, Brazil and Peru. The City site is on the 38th and 39th floors of Heron Tower, with a terrace the operator calls the highest outdoor dining terrace in Europe.
+```venue-card
+What to order: Tuna seviche, £22, and black cod anticucho, £34
+Price: £80 and over a head; Covent Garden lunch £29.50
+Dress code: Smart casual
+Paying: Card only
+Good for: The view, from the 38th and 39th floors
+Where: Heron Tower, 110 Bishopsgate, EC2N 4AY; 35 The Market Building, WC2E 8RF
+Booking: ahead | Up to two months ahead; weeks ahead for weekends
+Button: Book Heron Tower | https://www.sevenrooms.com/reservations/sushisambalondon
+```
+
+Three cuisines rather than two: Japan, Brazil and Peru. The City site has a terrace the operator calls the highest outdoor dining terrace in Europe.
 
 ![A high dining room on the 38th floor of Heron Tower, with arched bamboo poles and hanging plants overhead, orange velvet banquettes and floor-to-ceiling windows over London](../../assets/articles/unusual-restaurants-london/sushisamba.jpg)
 
 *SUSHISAMBA, Heron Tower.*
 
-Order across the three passports: **tuna seviche** (£22), **black cod anticucho** off the robata (£34) and the **moqueca mista**, a Brazilian seafood stew (£46). The Infatuation rated it 3 out of 10 and called almost everything but the view appalling, so book it for the view.
+Order across the three passports: the **seviche**, the **anticucho** off the robata and the **moqueca mista**, a Brazilian seafood stew (£46). The Infatuation rated it 3 out of 10 and called almost everything but the view appalling, so book it for the view.
 
-**Card only, smart casual, and bookings open two months ahead.** The Covent Garden site, on top of the Market Building, does a two-course lunch for £29.50.
+The Covent Garden site is on top of the Market Building, and its lunch is two courses. [Book Covent Garden](https://www.sevenrooms.com/reservations/sushisambacoventgarden).
 
 ### Ayllu, Paddington — Nikkei for £29 at lunch
 
 *£££ · 25 Sheldon Square, W2 6EY · Cited by 1 source · [book a table](https://www.ayllu.co.uk/book)*
+
+```venue-card
+What to order: Lubina clásica ceviche, £12, then the black cod, £31
+Price: Tasting menus £54 and £69
+Weekday lunch: Five courses £29, noon to 3pm
+Live music: Spanish guitar, Friday and Saturday nights
+Where: 25 Sheldon Square, W2 6EY
+Booking: ahead | A few days
+Button: Book a table | https://www.ayllu.co.uk/book
+```
 
 A Japanese-Peruvian restaurant on the lower level beneath Smith's Bar & Grill in Paddington Central.
 
@@ -196,33 +272,49 @@ A Japanese-Peruvian restaurant on the lower level beneath Smith's Bar & Grill in
 
 *Ayllu's dining room, Paddington.*
 
-Start with the raw dishes: **lubina clásica ceviche** (£12), **bluefin tuna tataki** (£16) and the **black cod** in orange dashi butter (£31). Tasting menus are £54 and £69 for the whole table.
+Start with the raw dishes, which include **bluefin tuna tataki** (£16). The **black cod** comes in orange dashi butter. Tasting menus are for the whole table.
 
-**The five-course weekday lunch is £29, noon to 3pm, but it does not run from 23 November to 25 December 2026.** No sushi between 4pm and 5pm, and live Spanish guitar on Friday and Saturday nights.
+**The weekday lunch does not run from 23 November to 25 December 2026.** There is no sushi between 4pm and 5pm.
 
 ### Fan, Notting Hill — Japanese, Peruvian and Cantonese
 
 *££££ · 6 Chepstow Road, W2 5BH · Cited by 2 sources · [the restaurant's site](https://www.fan-restaurant.com/)*
 
+```venue-card
+What to order: Pachikay nigiri
+Price: Tasting menu £120, day menu £39
+Good to know: No day menu on Friday or Saturday evenings
+Where: 6 Chepstow Road, W2 5BH
+Booking: ahead | A few days
+Button: Visit the website | https://www.fan-restaurant.com/
+```
+
 Chef Coco Sasaki calls it "neo-Nikkei", and the site spells the pairing out as "Japanese-Peruvian-Cantonese": ingredients from Peru and China brought together through Japanese technique. It is in the 2026 Michelin Guide.
 
-The dish to order is the **pachikay nigiri**, dressed with the Cantonese-Peruvian chilli oil, alongside **maki acevichado** and the **torched scallop nigiri with spicy crab**. The tasting menu is **£120**.
+**Pachikay** is the Cantonese-Peruvian chilli oil the nigiri is dressed with. Order it alongside **maki acevichado** and the **torched scallop nigiri with spicy crab**.
 
-**The £39 day menu** — a cold starter, two nigiri, two maki and a main — **does not run on Friday or Saturday evenings.** The tasting menu is not offered to vegetarians or vegans.
+The day menu is a cold starter, two nigiri, two maki and a main. The tasting menu is not offered to vegetarians or vegans.
 
 ### Bamboo Mat, Stratford and Canary Wharf — Nikkei, open every day
 
 *£££ · 21–24 Victory Parade, East Village, E20 1FS, and 1 North Lane, Canary Wharf · Cited by 2 sources · [book a table](https://www.bamboo-mat.co.uk/reservation)*
 
-Two sites, both open seven days, with a menu built only on Nikkei. Stratford has an open sushi counter and a summer terrace; Canary Wharf is two floors on the Wood Wharf waterfront.
+```venue-card
+What to order: Hamachi tiradito, £15.50
+Price: Tasting menu £67 in Stratford, £71 at Canary Wharf
+Weekday lunch: From £14.50 in Stratford
+Opening times: Daily, at both sites
+Where: 21–24 Victory Parade, E20 1FS; 1 North Lane, Canary Wharf
+Button: Book a table | https://www.bamboo-mat.co.uk/reservation
+```
+
+Two sites, with a menu built only on Nikkei. Stratford has an open sushi counter and a summer terrace; Canary Wharf is two floors on the Wood Wharf waterfront.
 
 ![Thin slices of pink-edged yellowtail arranged in a star in a golden marinade, dotted with yellow purée and topped with shredded daikon and chopped chives](../../assets/articles/best-peruvian-restaurants-london/bamboo-mat-hamachi-tiradito.jpg)
 
 *Bamboo Mat's hamachi tiradito.*
 
-Order the **hamachi tiradito** (£15.50), the **seabass ceviche** (£13) and the **chicken anticucho** (£19 in Stratford), skewered and grilled. The Nikkei Voyage tasting menu is £67 in Stratford and £71 at Canary Wharf.
-
-**Weekday lunch in Stratford starts at £14.50.**
+With the tiradito, order the **seabass ceviche** (£13) and the **chicken anticucho** (£19 in Stratford), skewered and grilled. The tasting menu is called the Nikkei Voyage.
 
 ---
 
@@ -234,35 +326,61 @@ Kolkata's Chinese community settled in the Tangra district, and the food they co
 
 *££ · 17 Frith Street, W1D 4RG · Cited by 4 sources · [book a table](https://www.sevenrooms.com/explore/tangra/reservations/create/search)*
 
+```venue-card
+What to order: Tangra Hakka noodles, £10.50, and gobi 65
+Price: Sharing menu £32 a head
+Opening times: Daily, until midnight Thu–Sat
+Good for: Vegetarians and vegans
+Where: 17 Frith Street, W1D 4RG
+Booking: ahead | Nine or more book by email
+Button: Book a table | https://www.sevenrooms.com/explore/tangra/reservations/create/search
+```
+
 Fully vegetarian: everything not marked vegetarian is vegan, and no egg is used.
 
 ![The mustard-yellow shopfront of Tangra at 17 Frith Street, with the name in red lettering and window panels reading momos and rolls, snacks and chaat, rice and noodles](../../assets/articles/best-fusion-restaurants-london/tangra-frith-street.jpg)
 
 *Tangra on Frith Street.*
 
-Order **Tangra Hakka noodles** (£10.50), **gobi 65**, the fried cauliflower (£12.50), the **Manchurian kofta** and the **black truffle xiao bao**. The Tangra Edit sharing menu is £32 a head. Food with Chetna and Just Veganin both filmed visits in 2026, and Just Veganin calls it the best vegetarian Indo-Chinese in London; Reddit opinion is split.
-
-**Open every day, until midnight Thursday to Saturday.** Parties of nine or more book by email.
+**Gobi 65** is the fried cauliflower (£12.50). Add the **Manchurian kofta** and the **black truffle xiao bao**. The sharing menu is called the Tangra Edit. Food with Chetna and Just Veganin both filmed visits in 2026, and Just Veganin calls it the best vegetarian Indo-Chinese in London; Reddit opinion is split.
 
 ### Dalchini, Wimbledon Park — Indo-Chinese since 2000
 
 *££ · 147 Arthur Road, SW19 8AB · Cited by 1 source · [request a table](https://www.dalchini.co.uk/reservations)*
 
-It calls itself "the first authentic Indo-Chinese restaurant in the UK, established in London, 2000", and two separate Reddit threads in 2026 name it as the place to go, one adding that it is still excellent. It is by Wimbledon Park station.
+```venue-card
+What to order: Hakka chilli chicken, £14.35
+Price: £20 to £40 a head
+Opening times: Daily from noon
+Where: 147 Arthur Road, by Wimbledon Park station
+Booking: ahead | £25 a head for late cancellations, for four or more
+Button: Request a table | https://www.dalchini.co.uk/reservations
+```
 
-The menu is the Hakka canon: **Hakka chilli chicken** (£14.35), **chicken Manchurian**, **dry gobi Manchurian** (£10.95), **Mahim fish koliwada** in the Mumbai style, and **Hakka steamed fish** (£15.25).
+It calls itself "the first authentic Indo-Chinese restaurant in the UK, established in London, 2000", and two separate Reddit threads in 2026 name it as the place to go, one adding that it is still excellent.
 
-**Open every day from noon.** Parties of four or more give card details, and a £25 a head charge applies to late cancellations.
+The menu is the Hakka canon: the chilli chicken, **chicken Manchurian**, **dry gobi Manchurian** (£10.95), **Mahim fish koliwada** in the Mumbai style, and **Hakka steamed fish** (£15.25).
+
+Parties of four or more give card details when they book.
 
 ### Bombay Chow, Northwood and Wembley — Fatt Pundit's suburban sister
 
 *££ · Haste Hill Golf Club, The Drive, Northwood, HA6 1HN, and 299 Harrow Road, Wembley, HA9 6BD · Cited by 1 source · [booking page](https://bombaychow.co.uk/en/reservation)*
 
+```venue-card
+What to order: Kolkata chilli paneer, £11.95
+Price: £20 to £40 a head
+Northwood: From 8.30am for breakfast; closed Monday
+Wembley: Daily
+Good to know: All meat is halal
+Where: Haste Hill Golf Club, HA6 1HN; 299 Harrow Road, Wembley, HA9 6BD
+Booking: ahead
+Button: Book a table | https://bombaychow.co.uk/en/reservation
+```
+
 Its site lists Fatt Pundit among "our other establishments". Northwood is inside a golf club with outdoor seating and parking; Wembley is a few minutes from the stadium.
 
-Order the **Kolkata chilli paneer** (£11.95), **chicken lollypop** wings with Szechuan chutney (£10.95) and the **Bombay Chow special mogo**, the East African cassava stir-fried in soy (£10.85), alongside Mumbai chaat and tandoor dishes. All meat is halal.
-
-**Northwood opens for breakfast at 8.30am and closes on Mondays.** Wembley opens every day.
+After the paneer, order **chicken lollypop** wings with Szechuan chutney (£10.95) and the **Bombay Chow special mogo**, the East African cassava stir-fried in soy (£10.85), alongside Mumbai chaat and tandoor dishes.
 
 ---
 
@@ -274,11 +392,18 @@ Itameshi is the Japanese word for Italian food made the Japanese way. **[Angelin
 
 *£££ · 1 Nicholls Clarke Yard, E1 6SH · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/osteriaangelina/reservations/create/search/)*
 
-Angelina's sister, and the one to choose if you want to order for yourself: itameshi à la carte, in a post-industrial room behind Liverpool Street with an open kitchen and a glass-walled pasta lab. Time Out gave it five stars and The Infatuation says it makes some of London's best pasta.
+```venue-card
+What to order: Tagliolini with sweet corn, tuna and uni, £19
+Price: Pasta £10 to £24; service 15%
+Closed: Monday lunch
+Where: 1 Nicholls Clarke Yard, behind Liverpool Street
+Booking: ahead | A few days
+Button: Book a table | https://www.sevenrooms.com/explore/osteriaangelina/reservations/create/search/
+```
 
-Order the **tagliolini with sweet corn, tuna and uni** (£19), the **pappardelle with veal and rabbit ragù and a soy-cured egg yolk** (£21), **tortellini with truffle and kombu** (£14) and something off the binchotan grill: **lamb chops with enoki**. Miso leek focaccia is £4.
+Angelina's sister, and the one to choose if you want to order for yourself: itameshi à la carte, in a post-industrial room with an open kitchen and a glass-walled pasta lab. Time Out gave it five stars and The Infatuation says it makes some of London's best pasta.
 
-**No lunch on Monday.** Pasta runs £10 to £24, and service is 15%.
+The other orders are the **pappardelle with veal and rabbit ragù and a soy-cured egg yolk** (£21), **tortellini with truffle and kombu** (£14) and something off the binchotan grill: **lamb chops with enoki**. Miso leek focaccia is £4.
 
 ---
 
@@ -290,21 +415,39 @@ Order the **tagliolini with sweet corn, tuna and uni** (£19), the **pappardelle
 
 *££ · Bow Wharf, 221 Grove Road, E3 5SN · Cited by 2 sources · [book a table](https://www.sevenrooms.com/explore/mexicanseoul/reservations/create/search/)*
 
+```venue-card
+What to order: Elote ribs, then a spicy pork belly taco
+Price: £20 to £40 a head
+Closed: Monday and Tuesday
+Good to know: Most dishes carry chilli, soy and sesame
+Where: Bow Wharf, 221 Grove Road, E3 5SN
+Booking: ahead | More than four book by email
+Button: Book a table | https://www.sevenrooms.com/explore/mexicanseoul/reservations/create/search/
+```
+
 A brand that started during lockdown on a Brick Lane market and now has its own room at Bow Wharf, cooking Mexican-Korean street food. The Infatuation rated it 7.8.
 
-Order the **elote ribs**, strips of corn on the cob with miso mayo, pecorino and Korean chilli flakes; the **tuna tostada** with oi-muchim, the Korean cucumber salad; and a **spicy pork belly** or **bulgogi beef taco**. The wings are the award-winners: the brand says it has won 15 awards at Wing Fest.
-
-**Closed Monday and Tuesday; groups of more than four book by email.** Most dishes carry chilli, soy and sesame.
+The **elote ribs** are strips of corn on the cob with miso mayo, pecorino and Korean chilli flakes. There is a **tuna tostada** with oi-muchim, the Korean cucumber salad, and a **bulgogi beef taco**. The wings are the award-winners: the brand says it has won 15 awards at Wing Fest.
 
 ### Vegan Yes, Brick Lane — Italian-Korean, and all vegan
 
 *££ · 64 Brick Lane, E1 6RF · Cited by 3 sources · [the restaurant's site](https://veganyes.co.uk/)*
 
+```venue-card
+What to order: Toppognocchi, rice cakes and gnocchi with gochujang
+Price: £20 to £40 a head
+Opening times: Daily, from 4pm Mon–Wed
+Good for: Vegans, as everything is
+Where: 64 Brick Lane, E1 6RF
+Booking: walk-in | Or phone 07749 799469
+Button: Visit the website | https://veganyes.co.uk/
+```
+
 Chef Mauro's Florentine cooking and Dr Min's Korean heritage, on one vegan menu since 2016. Three YouTube creators filmed visits there between 2018 and 2021.
 
-The dish that sums it up is **toppognocchi**: Korean rice cakes and potato gnocchi in tomato passata with gochujang. Also **kimchi pasta**, **kimchi kimbap** and a pistachio gelato. The kimchi is sold by the jar.
+The **toppognocchi** sums it up: the rice cakes are Korean, the gnocchi potato and the sauce tomato passata. Also **kimchi pasta**, **kimchi kimbap** and a pistachio gelato. The kimchi is sold by the jar.
 
-**Open every day, from 4pm Monday to Wednesday, with no online booking** — phone 07749 799469, or walk in.
+There is no online booking.
 
 ---
 
@@ -314,15 +457,25 @@ The dish that sums it up is **toppognocchi**: Korean rice cakes and potato gnocc
 
 *£££ · 2–4 Farmer Street, W8 7SN, and 9th Floor, 100 Liverpool Street, EC2M 2AT · Cited by 4 sources · [book a table](https://www.losmochis.co.uk/reservations)*
 
+```venue-card
+What to order: Spicy salmon on crispy rice, £23
+Price: £40 to £80 a head
+Open late: To 3am Thu–Sat, in the City
+Good to know: No gluten, nuts or celery on the menu
+Where: 2–4 Farmer Street, W8 7SN; 9th Floor, 100 Liverpool Street, EC2M 2AT
+Booking: ahead | A few days
+Button: Book a table | https://www.losmochis.co.uk/reservations
+```
+
 **The only London restaurant Harden's files under "Fusion"**. Notting Hill opened in 2021 on two floors with a terrace; the City site is nine floors up above Broadgate Circle, with a 3,000 sq ft rooftop terrace facing St Paul's.
 
 ![A table at Los Mochis seen from above: guacamole, tortilla chips, a white fish ceviche with an edible flower, salmon tiradito in a dark dressing and pulled duck on crispy rice, with chopsticks](../../assets/articles/best-fusion-restaurants-london/los-mochis-ceviche-tiradito.jpg)
 
 *Guacamole, ceviche and tiradito at Los Mochis.*
 
-Order **spicy salmon on crispy rice** (£23), **maguro ceviche** (£28), the **black cod volcano maki** (£26) and a **dynamite prawn taco** (£23). The whole menu is free of gluten, nuts and celery.
+The other orders are **maguro ceviche** (£28), the **black cod volcano maki** (£26) and a **dynamite prawn taco** (£23).
 
-**The City site stays open until 3am Thursday to Saturday.** Harden's readers warn it is "easy to rack up a large bill", and service is 13.5% in Notting Hill and 15% in the City.
+Harden's readers warn it is "easy to rack up a large bill". Service is 13.5% in Notting Hill and 15% in the City.
 
 ---
 
@@ -334,25 +487,41 @@ The [Filipino restaurants guide](/articles/best-filipino-restaurants-london/) co
 
 *£££ · 157 Kentish Town Road, NW1 8PD · Cited by 3 sources · [reservations](https://www.bellylondon.com/reservations)*
 
+```venue-card
+What to order: Tempura cod pandesal, £17
+Price: Mains £18 to £33; service 13.5%
+Closed: Monday and Tuesday
+Where: 157 Kentish Town Road, NW1 8PD
+Booking: ahead | Walk-ins when there is room
+Button: Book a table | https://www.bellylondon.com/reservations
+```
+
 Omar Shah's restaurant reworks classic French bistro cooking through a Filipino lens, with a wood fire at the back. The Handbook files it under "Filipino & French"; Michelin added it to the 2026 guide.
 
 ![Two scallop shells set on a bed of dried white beans, each holding scallop in a pale coconut sauce with red chilli rings, coriander and drops of green and orange oil](../../assets/articles/best-filipino-restaurants-london/belly-bistro-scallops.jpg)
 
 *Belly's scallops 'Bicol Express'.*
 
-Order the **chargrilled scallops "Bicol Express"**, after the coconut-and-chilli stew of southern Luzon; **trout kinilaw**, raw fish firmed in vinegar (£13); the **tempura cod pandesal** in a Filipino milk roll (£17); and the **seafood caldereta** (£33). Mains run £18 to £33.
-
-**Closed Monday and Tuesday.** Walk-ins are taken when there is room, and service is 13.5%.
+The other orders are the **chargrilled scallops "Bicol Express"**, after the coconut-and-chilli stew of southern Luzon; **trout kinilaw**, raw fish firmed in vinegar (£13); and the **seafood caldereta** (£33). A **pandesal** is a Filipino milk roll.
 
 ### Bintang, Kentish Town — Filipino-Asian since 1987
 
 *££ · 93 Kentish Town Road, NW1 8NY · Cited by 2 sources · [reservations](https://www.bintangrestaurant.co.uk/reservations)*
 
+```venue-card
+What to order: Oak-smoked chicken inasal, £16
+Price: Mains £16 to £19
+Brunch: Sat 11am to 3pm, all day Sun to 6pm
+Closed: Monday
+Paying: Card only
+Where: 93 Kentish Town Road, NW1 8NY
+Booking: ahead
+Button: Book a table | https://www.bintangrestaurant.co.uk/reservations
+```
+
 On the same street since 1987, and by its own account London's oldest Filipino restaurant; its karaoke page calls it "Filipino-Asian fusion". Big tables at the back, a garden, and a private karaoke room downstairs.
 
-Order the **oak-smoked chicken inasal** (£16), **spicy beef sisig** (£17.50), **oxtail kare-kare** in peanut sauce (£19) and the **ulek curry** with tofu and aubergine, chicken or prawns. Mains sit between £16 and £19.
-
-**Card only, and closed on Monday.** Brunch runs 11am to 3pm on Saturday and all day Sunday, when it closes at 6pm.
+The other orders are **spicy beef sisig** (£17.50), **oxtail kare-kare** in peanut sauce (£19) and the **ulek curry** with tofu and aubergine, chicken or prawns.
 
 ---
 
@@ -362,33 +531,61 @@ Order the **oak-smoked chicken inasal** (£16), **spicy beef sisig** (£17.50), 
 
 *£££ · 19–21 Blandford Street, W1U 3DH · Cited by 4 sources · [book a table](https://www.sevenrooms.com/reservations/jikoni)*
 
+```venue-card
+What to order: Prawn toast Scotch egg, £14, then kuku paka, £28.50
+Price: £40 to £80 a head; service 13.5%
+Set lunch: Wed–Fri, £32 for two courses
+Closed: Monday
+Where: 19–21 Blandford Street, W1U 3DH
+Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/jikoni
+```
+
 Ravinder Bhogal was born in Kenya to Indian parents, and her menu draws on South Asia, the Far East, the Middle East, East Africa and Britain. Time Out gave it five stars; the Good Food Guide files it under "Global"; Shortlist calls it one of London's best fusion restaurants.
 
 ![The pastel peach exterior of Jikoni on Blandford Street in Marylebone with outdoor cane chairs and planters](../../assets/articles/best-indian-restaurants-london/jikoni.jpg)
 
 *Jikoni on Blandford Street.*
 
-The October menu shows the range in four dishes: a **prawn toast Scotch egg with banana ketchup** (£14), **kuku paka**, the Kenyan coconut chicken curry, with sukuma wiki greens and saffron rice (£28.50), **Sichuan caramel aubergine** (£24) and a **scrag-end pie** (£30).
+The October menu shows the range in four dishes: the **Scotch egg** with banana ketchup, **kuku paka**, the Kenyan coconut chicken curry, with sukuma wiki greens and saffron rice, **Sichuan caramel aubergine** (£24) and a **scrag-end pie** (£30).
 
-**Closed Monday; the set lunch is £32 for two courses, Wednesday to Friday.** Service is 13.5%. Café Jikoni, its walk-in sister at V&A East in Stratford, opened in April 2026.
+Café Jikoni, its walk-in sister at V&A East in Stratford, opened in April 2026.
 
 ### The Regency Club, Queensbury — Indian and Kenyan since 1991
 
 *££ · 18–21 Queensbury Station Parade, Edgware, HA8 5NR · Cited by 2 sources · [book a table](https://www.sevenrooms.com/reservations/regencyclub)*
 
+```venue-card
+What to order: Garlic mogo, then a mixed grill for the table
+Price: £20 to £40 a head
+Evening sittings: From 6pm, for two hours, and from 8pm
+Closed: Monday lunchtime
+Children: Welcome, with their own menu and high chairs
+Good to know: All meat is halal
+Where: 18–21 Queensbury Station Parade, HA8 5NR
+Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/regencyclub
+```
+
 Opened in 1991 as a members' club by Navin Sharma, and themed on the community clubs of Kenya: its own description is "the fusion of Indian spices and influences of Kenyan cooking techniques".
 
-Order the **garlic mogo** (cassava), then **chilli garlic prawns**, **lamb cutlets** off the grill and a **mixed grill** for the table. There are more than 70 dishes, and a large bar to wait at. All the meat is halal.
-
-**Evening tables come in two sittings, from 6pm and from 8pm, and the first has to hand the table back within two hours.** Families are welcome, with a children's menu and high chairs. Closed Monday lunchtime.
+**Mogo** is cassava. Between it and the grill, order **chilli garlic prawns** and **lamb cutlets**. There are more than 70 dishes, and a large bar to wait at.
 
 ### Jurkish, Brixton — Jamaican and Turkish
 
 *££ · Effra Social, 89 Effra Road, SW2 1DF · Cited by 1 source · [book a table](https://bookings.designmynight.com/book?venue_id=517f92910df690b96f0000a5)*
 
-A kitchen inside the Effra Social pub in Brixton, picked by London On The Inside for its fusion list.
+```venue-card
+What to order: Curry goat manti and the oxtail pide
+Price: £20 to £40 a head
+Where: Effra Social, 89 Effra Road, SW2 1DF
+Booking: ahead
+Button: Book a table | https://bookings.designmynight.com/book?venue_id=517f92910df690b96f0000a5
+```
 
-The dishes do what the name says: **curry goat manti**, the Turkish dumplings filled with Jamaican curry goat, an **oxtail pide**, **plantain hummus** and a **jerk chicken shish** plate. Pudding is **plantain lokma**, fried plantain doughnuts with pistachio milk sauce.
+A kitchen inside a Brixton pub, picked by London On The Inside for its fusion list.
+
+The dishes do what the name says: **manti** are Turkish dumplings, here filled with Jamaican curry goat. There is **plantain hummus** and a **jerk chicken shish** plate. Pudding is **plantain lokma**, fried plantain doughnuts with pistachio milk sauce.
 
 ---
 
@@ -398,15 +595,23 @@ The dishes do what the name says: **curry goat manti**, the Turkish dumplings fi
 
 *£££ · 47b Great Marlborough Street, W1F 7JP · Cited by 2 sources · [the restaurant's site](https://sucrerestaurant.com/)*
 
+```venue-card
+What to order: Iberico pork matambre, £42
+Price: Set lunch £19.50 for two courses
+Set lunch: Mon–Sat, noon to 4pm
+Opening times: To 1am, except Sunday
+Good for: Theatre, at the lunch prices before and after
+Where: 47b Great Marlborough Street, W1F 7JP
+Button: Visit the website | https://sucrerestaurant.com/
+```
+
 A modern Argentine restaurant led by chef Jack Godik, whose menu, in its own words, "blends Spanish and Italian influences with South American flair". The Handbook files it under "Latin American & European", and Michelin under Latin American. The room is a former concert hall under chandeliers made from wine and cocktail glasses, with the open fire at the far end.
 
 ![The long dining room at Sucre, clusters of glass chandeliers over leather chairs and banquettes, with the open kitchen lit at the far end](../../assets/articles/most-instagrammable-restaurants-london/sucre-room.jpg)
 
 *Sucre's chandeliers.*
 
-Off the grill, the **Iberico pork matambre** (£42) and the **Argentine sirloin** (£44); to start, a **cheddar and caramelised onion empanada** (£8.50) or the **sea bream tiradito** with strawberry and shiso (£15).
-
-**The set lunch runs Monday to Saturday noon to 4pm**, and the same prices run before and after the theatre. Open until 1am except on Sunday.
+Off the grill there is also the **Argentine sirloin** (£44); to start, a **cheddar and caramelised onion empanada** (£8.50) or the **sea bream tiradito** with strawberry and shiso (£15).
 
 ---
 
