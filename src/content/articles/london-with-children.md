@@ -61,25 +61,60 @@ Most of the best of London with children is free: a museum built entirely around
 
 *Free · no booking · Bethnal Green*
 
-The V&A's museum for children, reopened in 2023 on the old Museum of Childhood site, and Art Fund Museum of the Year in 2024. Three galleries (Imagine, Play and Design) run from a sensory area for babies through dressing-up, building and a small stage, to design benches aimed at teenagers, and nearly all of it is meant to be handled. **Admission is free and you do not need to book.** It opens daily 10.00 to 17.45, though the galleries start closing from 17.00, and it is closed 24 to 26 December. **There is buggy parking in the Welcome Area by the main entrance**, plus 24 free lockers on the lower ground floor. Children must be supervised throughout.
+```venue-card
+Don't miss: Dressing-up, building and the small stage
+Price: Free
+Opening times: Daily 10.00 to 17.45
+Closed: 24 to 26 December
+Pushchairs: Buggy parking by the main entrance
+Where: Bethnal Green
+Booking: nobookings
+```
+
+The V&A's museum for children, reopened in 2023 on the old Museum of Childhood site, and Art Fund Museum of the Year in 2024. Three galleries (Imagine, Play and Design) run from a sensory area for babies through dressing-up, building and a small stage, to design benches aimed at teenagers, and nearly all of it is meant to be handled. The galleries start closing from 17.00. The buggy parking is in the Welcome Area, and there are 24 free lockers on the lower ground floor. Children must be supervised throughout.
 
 ### The Postal Museum and Mail Rail, Bloomsbury
 
 *Adult £20.50, child (2–17) £11 · Tuesday to Sunday · Chancery Lane*
 
-**Mail Rail puts you in a narrow train running through the actual tunnels of the Post Office's own underground line**, which carried letters beneath London from 1927 to 1993. The ride takes about 15 minutes, the tunnels are no wider than 2.1 metres at their tightest, and it includes pitch darkness, loud noise and flashing light. **Adults are £20.50 and children aged 2 to 17 are £11, under-2s go free, and the ticket converts to an annual pass.** **No buggies are allowed on the lower ground floor where the train runs**; buggy parking is upstairs. The queue for the train reaches 45 minutes in school holidays. Sorted!, the play space for ages 1 to 8, is a separate £5 ticket.
+```venue-card
+Don't miss: Mail Rail, about 15 minutes underground
+Price: £20.50, ages 2 to 17 £11, under-2s free
+Opening times: Tuesday to Sunday
+Pushchairs: Parked upstairs, not on the train level
+Where: Bloomsbury · Chancery Lane
+```
+
+**Mail Rail puts you in a narrow train running through the actual tunnels of the Post Office's own underground line**, which carried letters beneath London from 1927 to 1993. The tunnels are no wider than 2.1 metres at their tightest, and it includes pitch darkness, loud noise and flashing light. The ticket converts to an annual pass. The queue for the train reaches 45 minutes in school holidays. Sorted!, the play space for ages 1 to 8, is a separate £5 ticket.
 
 ### Natural History Museum and Science Museum, South Kensington
 
 *Both free · book a free entry ticket · South Kensington*
 
-Next door to each other on Exhibition Road, **and both free**. The Natural History Museum has Hintze Hall with the blue whale hung overhead, and the dinosaur gallery; it opens daily 10.00 to 17.50, last entry 17.30, and is closed 24 to 26 December. Our [Natural History Museum guide](/articles/natural-history-museum-guide/) has the entrances, a route through the galleries and where children can eat. The [Science Museum](/articles/science-museum-guide/) suits children old enough to press things, opens daily 10.00 to 18.00, last entry 17.15, and its hands-on Wonderlab gallery is the one part that carries a charge. **General admission at both is free, but book the free ticket** instead of queueing: at weekends and in school holidays the Natural History Museum can have a queue to enter, and ticket holders skip it. With anyone under about eight, pick one and go at opening or after three.
+```venue-card
+Don't miss: The blue whale and the dinosaurs
+Price: Free
+Opening times: From 10.00 daily, to 17.50 and 18.00
+Where: Exhibition Road · South Kensington
+Booking: free | Book the ticket to skip the queue
+```
+
+Next door to each other. The Natural History Museum has Hintze Hall with the blue whale hung overhead, and the dinosaur gallery; it opens daily 10.00 to 17.50, last entry 17.30, and is closed 24 to 26 December. Our [Natural History Museum guide](/articles/natural-history-museum-guide/) has the entrances, a route through the galleries and where children can eat. The [Science Museum](/articles/science-museum-guide/) suits children old enough to press things, opens daily 10.00 to 18.00, last entry 17.15, and its hands-on Wonderlab gallery is the one part that carries a charge. **General admission at both is free, but book the free ticket** instead of queueing: at weekends and in school holidays the Natural History Museum can have a queue to enter, and ticket holders skip it. With anyone under about eight, pick one and go at opening or after three.
 
 ### London Transport Museum, Covent Garden
 
 *Adult £27 for a year, under-18s free · daily 10am–6pm · Covent Garden*
 
-Real Tube carriages, trams, trolleybuses and horse-drawn omnibuses under the iron roof of the old Covent Garden flower market, and **you can climb into most of them**. There is a stamp trail, the All Aboard play zone for children up to seven and a Tube driving simulator upstairs. **Children and under-18s go free, and the £27 adult ticket is an annual pass, not a day ticket**: it covers unlimited return visits for twelve months. An off-peak version is £22.50 for weekday afternoons in term time. Free tickets for children still need booking. Open every day 10.00 to 18.00, last entry 17.15, and closed 24 to 26 December 2026. Our [London Transport Museum guide](/articles/london-transport-museum-guide/) has the rest.
+```venue-card
+Don't miss: Climbing into the old trains and buses
+Price: £27 for a year, under-18s free
+Opening times: Daily 10am–6pm, last entry 17.15
+Closed: 24 to 26 December 2026
+Where: Covent Garden
+Booking: ahead | Children's free tickets need booking too
+```
+
+Real Tube carriages, trams, trolleybuses and horse-drawn omnibuses under the iron roof of the old Covent Garden flower market, and **you can climb into most of them**. There is a stamp trail, the All Aboard play zone for children up to seven and a Tube driving simulator upstairs. **The adult ticket is an annual pass, not a day ticket**: it covers unlimited return visits for twelve months. An off-peak version is £22.50 for weekday afternoons in term time. Our [London Transport Museum guide](/articles/london-transport-museum-guide/) has the rest.
 
 ---
 
@@ -89,29 +124,69 @@ Real Tube carriages, trams, trolleybuses and horse-drawn omnibuses under the iro
 
 *Adult from £27.70, child (3–15) from £19.40 · under-3s free · Camden Town*
 
-Opened in 1828 as the world's first scientific zoo, with listed Victorian and modernist buildings, including the old Snowdon Aviary, reworked as Monkey Valley. It is a full day, with a long walk built into it. **Under-3s go free and need no ticket at all. Children aged 3 to 15 start at £19.40 and adults at £27.70 for an off-peak weekday if you book online, rising to £24.10 and £34.50 at peak**, and buying at the gate adds roughly two pounds a head. Last entry is an hour before closing and some animal houses shut half an hour before that, so a late-afternoon arrival is poor value. Children under 16 are not admitted without an adult. Our [London Zoo guide](/articles/london-zoo-guide/) has the full price table, the daily talks and the Christmas events.
+```venue-card
+Don't miss: Monkey Valley, in the old Snowdon Aviary
+Price: From £27.70, ages 3 to 15 £19.40, under-3s free
+Takes: A full day
+Where: Regent's Park · Camden Town
+Booking: easy | Cheaper online than at the gate
+```
+
+Opened in 1828 as the world's first scientific zoo, with listed Victorian and modernist buildings, including the old Snowdon Aviary, reworked as Monkey Valley. There is a long walk built into the day. **Under-3s need no ticket at all. The starting prices are for an off-peak weekday booked online, and rise to £24.10 for a child and £34.50 for an adult at peak**, and buying at the gate adds roughly two pounds a head. Last entry is an hour before closing and some animal houses shut half an hour before that, so a late-afternoon arrival is poor value. Children under 16 are not admitted without an adult. Our [London Zoo guide](/articles/london-zoo-guide/) has the full price table, the daily talks and the Christmas events.
 
 ### Battersea Park Children's Zoo
 
 *Adult £17.50, child (2–15) £13.95, family £53.95 · under-2s free*
 
-A small zoo built around young children, with meerkats, monkeys, otters, lemurs, a barnyard of sheep and goats to get close to, and two adventure playgrounds. It takes an afternoon rather than a day. **Adults are £17.50, children aged 2 to 15 are £13.95, under-2s go free, and the family ticket is £53.95 for two adults and two children or one adult and three children**, about £9 less than buying the same tickets separately. Open 10am to 5.30pm with last entry at 5pm, dropping to 4.30pm from late September. Under-16s must be with an adult.
+```venue-card
+Don't miss: Meerkats, otters and lemurs
+Price: £17.50, ages 2 to 15 £13.95, family £53.95
+Opening times: 10am to 5.30pm, 4.30pm from late September
+Takes: An afternoon
+Where: Battersea Park
+```
+
+A small zoo built around young children, with monkeys, a barnyard of sheep and goats to get close to, and two adventure playgrounds. **Under-2s go free, and the family ticket is for two adults and two children or one adult and three children**, about £9 less than buying the same tickets separately. Last entry is at 5pm until the hours shorten. Under-16s must be with an adult.
 
 ### SEA LIFE London Aquarium, South Bank
 
 *From £28 online · under-2s free · Waterloo*
 
-In the basement of County Hall beside the London Eye: fourteen zones over three floors, a walk-through tunnel with sharks and rays passing overhead, and a gentoo penguin colony. **Their own estimate is one to one and a half hours, against a standard online ticket from £28**, and walking up on the day costs meaningfully more. Under-2s go free, and under-16s must be with someone over 18. **There is no cloakroom for bags**; pushchairs can go round, with lifts throughout, and a free buggy bay opens at weekends and on peak dates such as 16 to 31 December. In late 2026 it opens 10am to 5pm on weekdays, to 7pm on Saturdays and to 6pm on Sundays, with last entry an hour before closing. Book a timeslot, as queues build from mid-morning. Our [SEA LIFE London guide](/articles/sea-life-london-aquarium-guide/) goes through the zones, the combos and why winter penguin-spotting is a morning job.
+```venue-card
+Don't miss: The shark tunnel and gentoo penguins
+Price: From £28 online, under-2s free
+Opening times: 10am to 5pm, 7pm Saturday, 6pm Sunday
+Takes: One to one and a half hours
+Where: County Hall, South Bank · Waterloo
+Booking: ahead | Timed slots; queues build from mid-morning
+```
+
+In the basement of County Hall beside the London Eye: fourteen zones over three floors, a walk-through tunnel with sharks and rays passing overhead, and a gentoo penguin colony. Walking up on the day costs meaningfully more. Under-16s must be with someone over 18. **There is no cloakroom for bags**; pushchairs can go round, with lifts throughout, and a free buggy bay opens at weekends and on peak dates such as 16 to 31 December. The hours are for late 2026, with last entry an hour before closing. Our [SEA LIFE London guide](/articles/sea-life-london-aquarium-guide/) goes through the zones, the combos and why winter penguin-spotting is a morning job.
 
 ### WWT London Wetland Centre, Barnes
 
 *Adult £17.10, junior (3–17) £11.12, family £48.11 · under-3s free*
 
-Reedbed, lagoon and marsh in a loop of the Thames at Barnes, made out of four disused Victorian reservoirs and now a national nature reserve. Otters, bitterns, kingfishers and a large collection of ducks, geese and swans, plus pond dipping, adventure play areas and hides you can sit in out of the rain. Allow three hours. **Booked online without Gift Aid it is £17.10 for an adult, £11.12 for a junior aged 3 to 17 and £48.11 for a family of two adults and two children; under-3s are free and parking costs nothing.** Open 364 days a year, 10am to 5.30pm in summer and 4.30pm in winter, last admission an hour before closing.
+```venue-card
+Don't miss: Otters, pond dipping and the hides
+Price: £17.10, ages 3 to 17 £11.12, family £48.11
+Opening times: 10am to 5.30pm summer, 4.30pm winter
+Takes: Three hours
+Where: Barnes
+```
+
+Reedbed, lagoon and marsh in a loop of the Thames at Barnes, made out of four disused Victorian reservoirs and now a national nature reserve. Bitterns, kingfishers and a large collection of ducks, geese and swans, plus adventure play areas; you can sit in the hides out of the rain. **The prices are for booking online without Gift Aid, and the family ticket is for two adults and two children; under-3s are free and parking costs nothing.** Open 364 days a year, with last admission an hour before closing.
 
 ### Cat cafes, Marylebone and White City
 
 *Entry from £12 · children from 6 at Java Whiskers*
+
+```venue-card
+Price: Entry from £12
+Good to know: Children from 6 at Java Whiskers
+Where: Marylebone and White City
+Button: Read the guide | /articles/cat-cafes-london/
+```
 
 Java Whiskers has a Cat Lounge for children aged 6 and over and a Kitten Lounge for those aged 10 and over, with one adult for every two children aged 6 to 15. Lady Dinah's in Greenwich admits nobody under 12. Prices, rules and the other cafes are in our [cat cafes in London guide](/articles/cat-cafes-london/).
 
@@ -119,7 +194,16 @@ Java Whiskers has a Cat Lounge for children aged 6 and over and a Kitten Lounge 
 
 *Free · no booking · most close one day a week*
 
-London has eight city farms, all free to walk into with no booking. Each has goats, sheep, pigs and poultry in small paddocks you walk between, most have donkeys, and most have a café. Mudchute is the one worth a trip in itself; the others take under an hour and suit a stop on the way to something else. **Check the day before you go: four close on Mondays and Freightliners on Tuesdays.**
+```venue-card
+Don't miss: Mudchute, worth a trip in itself
+Price: Free
+Closed: Most close one day a week
+Takes: Under an hour, apart from Mudchute
+Where: Eight farms, from Kentish Town to the Isle of Dogs
+Booking: nobookings
+```
+
+Each of London's city farms has goats, sheep, pigs and poultry in small paddocks you walk between, most have donkeys, and most have a café. The smaller ones suit a stop on the way to something else. **Check the day before you go: four close on Mondays and Freightliners on Tuesdays.**
 
 ![A brown horned ram standing in the sun beside a water trough in a grass paddock, behind a low post and wire fence](../../assets/articles/london-with-children/city-farm-sheep.jpg)
 
@@ -146,7 +230,15 @@ London has eight city farms, all free to walk into with no booking. Each has goa
 
 *Free entry, pay per ride · 105cm minimum on the big two · Camden Town*
 
-An indoor amusement park on Castlehaven Road, a minute from Camden Lock, on three levels: reception at street level, a restaurant and toddler soft play on the mezzanine, and the rides down in the basement: **a rollercoaster, a drop tower, bumper cars, a carousel, VR and a wall of arcade machines**. **Entry is free and there is no minimum age, but the rollercoaster and the drop tower both require a minimum height of 105cm**, which rules out most three-year-olds and some fours. You either buy a wristband for unlimited rides or load Babylon coins and pay per go; for an hour with one child, the coins work out cheaper. Prams are allowed, with a buggy park inside. Open daily from 10am, to 9pm most days and 10pm on Saturdays.
+```venue-card
+Don't miss: The rollercoaster, drop tower and bumper cars
+Price: Free entry, pay per ride
+Opening times: Daily from 10am to 9pm most days, 10pm Saturday
+Good to know: 105cm minimum on the two big rides
+Where: Castlehaven Road · Camden Town
+```
+
+An indoor amusement park a minute from Camden Lock, on three levels: reception at street level, a restaurant and toddler soft play on the mezzanine, and the rides down in the basement: **a rollercoaster, a drop tower, bumper cars, a carousel, VR and a wall of arcade machines**. **There is no minimum age, but the height rule covers the rollercoaster and the drop tower**, which rules out most three-year-olds and some fours. You either buy a wristband for unlimited rides or load Babylon coins and pay per go; for an hour with one child, the coins work out cheaper. Prams are allowed, with a buggy park inside.
 
 ![Neon-lit alien-themed rides and a flying saucer carousel inside Babylon Park in Camden](../../assets/articles/london-with-children/babylon-park-camden.jpg)
 
@@ -154,25 +246,49 @@ An indoor amusement park on Castlehaven Road, a minute from Camden Lock, on thre
 
 ### Granary Square Fountains, King's Cross
 
+*Free · daylight hours, every day · King's Cross St Pancras*
+
+```venue-card
+Don't miss: Over 1,000 jets in the paving
+Price: Free
+Opening times: Daylight hours, every day
+Good to know: Bring a towel and a change of clothes
+Where: 5 min from King's Cross St Pancras
+```
+
 ![Children running through the ground fountains at Granary Square in King's Cross on a summer afternoon](../../assets/articles/london-with-children/granary-square-fountains.jpg)
 
 *The Granary Square fountains.*
 
-*Free · daylight hours, every day · King's Cross St Pancras*
-
-Four banks of jets set flush into the paving in front of the old Granary Building, **over 1,000 of them, individually controlled and individually lit**, with no fence, no queue and no ticket. It is five minutes from the King's Cross and St Pancras concourses. **They run daily during daylight hours and cost nothing**, though the display varies between a low, intermittent pattern and the full choreographed programme. Bring a towel and a complete change of clothes. The paving is hard and children fall over on it.
+Four banks of jets set flush into the paving in front of the old Granary Building, **individually controlled and individually lit**, with no fence, no queue and no ticket. The display varies between a low, intermittent pattern and the full choreographed programme. The paving is hard and children fall over on it.
 
 ### Go Ape, Battersea Park
 
 *From £28.95 · age 6 and 1.2m, or age 10 and 1.4m · Battersea Park rail*
 
-High ropes strung through the plane trees in Battersea Park. Two courses run here. **Treetop Adventure Plus is from £28.95, with a minimum age of 6 and a minimum height of 1.2 metres, and takes 60 to 90 minutes; the full Treetop Challenge is from £39.95, minimum age 10 and minimum height 1.4 metres, and runs one to three hours.** Both cap participants at 130kg. There is also an indoor escape room, Codebreakers, from £24.95 and age 8 up. **Book ahead**: sessions are timed, and holiday weekends go early. Heights are checked at the gate and there are no exceptions, so measure your child before paying.
+```venue-card
+Price: From £28.95, or £39.95 for the longer course
+Ages: 6 and 1.2 metres, or 10 and 1.4 metres
+Takes: 60 to 90 minutes, or one to three hours
+Where: Battersea Park
+Booking: ahead | Timed sessions; holiday weekends go early
+```
+
+High ropes strung through the plane trees in Battersea Park. **Treetop Adventure Plus is the shorter course, and the full Treetop Challenge the longer one.** Both cap participants at 130kg. There is also an indoor escape room, Codebreakers, from £24.95 and age 8 up. Heights are checked at the gate and there are no exceptions, so measure your child before paying.
 
 ### Shrek's Adventure, South Bank
 
 *From £21 online · recommended ages 6–12 · Waterloo*
 
-A guided walkthrough on the South Bank with live actors, built sets and a 4D flying bus ride, finishing in a DreamWorks play area with characters from Kung Fu Panda and Madagascar. **The operator recommends it for ages 6 to 12, and says a tour lasts about an hour on top of a queue that typically runs 10 to 30 minutes and can reach an hour when busy.** There is no age limit as such, under-2s go free, and anyone 15 or under must be with an adult over 18. Standard tickets start at £21 online. There are witches in it and a couple of deliberate jump moments, so a cautious five-year-old will find it a lot. Closing time is often 3pm, so check before building an afternoon on it. Our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours.
+```venue-card
+Price: From £21 online, under-2s free
+Ages: Recommended for 6 to 12
+Takes: About an hour, plus a 10 to 30 minute queue
+Good to know: Closing time is often 3pm
+Where: South Bank · Waterloo
+```
+
+A guided walkthrough on the South Bank with live actors, built sets and a 4D flying bus ride, finishing in a DreamWorks play area with characters from Kung Fu Panda and Madagascar. **The queue can reach an hour when busy.** There is no age limit as such, and anyone 15 or under must be with an adult over 18. There are witches in it and a couple of deliberate jump moments, so a cautious five-year-old will find it a lot. Check the closing time before building an afternoon on it. Our [Shrek's Adventure guide](/articles/shreks-adventure-london-guide/) has the shows in order and the hours.
 
 > ⚠️ **The London Dungeon is in the same building.** Merlin recommend it for 12+ and it frightens younger children; our [London Dungeon guide](/articles/london-dungeon-guide/) sets out the age rules.
 
@@ -180,7 +296,14 @@ A guided walkthrough on the South Bank with live actors, built sets and a 4D fly
 
 *From £30 a head · ages 9 and up · King's Cross and Chancery Lane*
 
-For children of about nine and over, **clueQuest** (169–171 Caledonian Road) has spy-themed rooms with no frightening elements, and **Enigma Quests** (86 Fetter Lane) has a wizard-school room. **The deciding fact is the supervision rule.** clueQuest needs one paying adult in the room for any team of under-16s. Enigma Quests wants an adult in the room for under-12s and on the premises for 12 to 15. Both are private bookings, so your family is not mixed with strangers. Prices, rooms and the rules at other operators are in our [escape rooms in London guide](/articles/escape-rooms-london/), including Escape Hunt's outdoor City Hunts, which are free for under-8s with two paying players.
+```venue-card
+Price: From £30 a head
+Ages: 9 and up
+Where: 169–171 Caledonian Road; 86 Fetter Lane
+Button: Read the guide | /articles/escape-rooms-london/
+```
+
+For children of about nine and over, **clueQuest**, near King's Cross, has spy-themed rooms with no frightening elements, and **Enigma Quests**, near Chancery Lane, has a wizard-school room. **The deciding fact is the supervision rule.** clueQuest needs one paying adult in the room for any team of under-16s. Enigma Quests wants an adult in the room for under-12s and on the premises for 12 to 15. Both are private bookings, so your family is not mixed with strangers. Prices, rooms and the rules at other operators are in our [escape rooms in London guide](/articles/escape-rooms-london/), including Escape Hunt's outdoor City Hunts, which are free for under-8s with two paying players.
 
 ---
 
@@ -192,43 +315,99 @@ For children of about nine and over, **clueQuest** (169–171 Caledonian Road) h
 
 *Adult £38, child (5–15) £19 · under-5s free · Tower Hill*
 
-Armour, the Crown Jewels on a moving walkway, the ravens, and a Yeoman Warder tour included in the price. **Adults are £38 and children aged 5 to 15 are £19, while under-5s go free and need no ticket at all**, which puts two adults and two toddlers at £76 against the £114 a family with two older children pays. Open 09.00 to 17.30, last entry 16.30, and **the last included Warder tour leaves at 14.00**. Arrive at opening, as the Jewel House queue builds by midday.
+```venue-card
+Don't miss: The Crown Jewels, ravens and a Warder tour
+Price: £38, ages 5 to 15 £19, under-5s free
+Opening times: 09.00 to 17.30, last entry 16.30
+Best time: At opening, before the Jewel House queue
+Where: Tower Hill
+```
+
+Armour, the Crown Jewels on a moving walkway, the ravens, and a Yeoman Warder tour included in the price. **Under-5s need no ticket at all**, which puts two adults and two toddlers at £76 against the £114 a family with two older children pays. **The last included Warder tour leaves at 14.00**, and the Jewel House queue builds by midday.
 
 ### The British Museum
 
 *Free · daily 10.00–17.00 · Russell Square*
 
-The mummies are why most children want to come. **Pick three things and leave**: the museum is large enough that completeness is not an option. Free family trails are handed out at the information desks, and the Great Court is one of very few places in central London where you can sit down indoors without buying something first. **Entry is free and needs no ticket; it opens daily 10.00 to 17.00 with last entry at 16.45, and Fridays run to 20.30.** Fold-up pushchairs go in the cloakroom free, though bags cost £4 to £6 to leave. Special exhibitions are ticketed separately. Our [British Museum guide](/articles/british-museum-guide/) has the rooms for the mummies and the other headline objects.
+```venue-card
+Don't miss: The mummies
+Price: Free
+Opening times: Daily 10.00–17.00, Fridays to 20.30
+Pushchairs: Fold-up ones go in the cloakroom, free
+Where: Russell Square
+Booking: walk-in
+```
+
+The mummies are why most children want to come. **Pick three things and leave**: the museum is large enough that completeness is not an option. Free family trails are handed out at the information desks, and the Great Court is one of very few places in central London where you can sit down indoors without buying something first. Last entry is at 16.45. Bags cost £4 to £6 to leave. Special exhibitions are ticketed separately. Our [British Museum guide](/articles/british-museum-guide/) has the rooms for the mummies and the other headline objects.
 
 ### Tower Bridge
 
 *Adult £18, child (5–15) £9 · under-5s free · Tower Hill · [full guide](/articles/tower-bridge-guide/)*
 
-The **glass floors in the high-level walkways** are what children come for, and a bus passing underneath your feet is the draw. The ticket also covers the Victorian engine rooms on the south side: the original coal-fired pumping engines that raised the bascules. **Adults are £18 and children aged 5 to 15 are £9, with under-5s free though they still need a ticket on the booking.** Open daily 09.30 to 18.00, last entry 17.00, and an hour covers it. **Watching the bridge lift from the pavement is free**, and the lift times are published on their site weeks ahead.
+```venue-card
+Don't miss: The glass floors in the walkways
+Price: £18, ages 5 to 15 £9, under-5s free
+Opening times: Daily 09.30 to 18.00, last entry 17.00
+Takes: An hour
+Where: Tower Hill
+Button: Read the guide | /articles/tower-bridge-guide/
+```
+
+The **glass floors in the high-level walkways** are what children come for, and a bus passing underneath your feet is the draw. The ticket also covers the Victorian engine rooms on the south side: the original coal-fired pumping engines that raised the bascules. **Under-5s still need a ticket on the booking.** **Watching the bridge lift from the pavement is free**, and the lift times are published on their site weeks ahead.
 
 ### HMS Belfast
 
 *Adult £26.80, child (5–15) £13.40 · under-5s free · London Bridge · [full guide](/articles/hms-belfast-guide/)*
 
-A Second World War cruiser on the Thames where children climb ladders, sit in the Captain's chair and take part in free family activities every weekend and daily in school holidays. **It suits ages 5 and up who can manage ladders; pushchairs stay on the outer decks.** Allow at least three hours.
+```venue-card
+Don't miss: Ladders, and the Captain's chair
+Price: £26.80, ages 5 to 15 £13.40, under-5s free
+Ages: 5 and up, if they can manage ladders
+Takes: At least three hours
+Where: London Bridge
+Button: Read the guide | /articles/hms-belfast-guide/
+```
+
+A Second World War cruiser on the Thames where children climb ladders, sit in the Captain's chair and take part in free family activities every weekend and daily in school holidays. **Pushchairs stay on the outer decks.**
 
 ### The London Eye
 
 *Adult from £29 online, £39 walk-up · under-2s free · Waterloo*
 
-Thirty minutes, one slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booked online it is from £29 for an adult and £26 for a child aged 2 to 15; walk up on the day and it is £39 and £35, so booking ahead saves a family of four around £38.** Under-2s go free.
+```venue-card
+Price: From £29 online, ages 2 to 15 £26, under-2s free
+Takes: Thirty minutes
+Where: Waterloo
+Booking: ahead | £39 and £35 if you walk up
+```
+
+One slow rotation in a sealed pod with no way off once the door shuts. No walking is involved, which counts for a lot at the end of a long day. **Booking ahead saves a family of four around £38.**
 
 ### Westminster Abbey and Buckingham Palace
 
 *Abbey £32 adult, £14 child (6–17) · Palace £35 and £17.50 · Westminster*
 
-Neither is designed for children. **[Westminster Abbey](/articles/westminster-abbey-guide/) is £32 for an adult and £14 for a child aged 6 to 17, under-6s free, with general sightseeing from 9.30am to 3.30pm**; hours shift around services, and Sunday is for worship, not visits. **Buckingham Palace's State Rooms open only in summer, cost £35 for an adult and £17.50 for a child aged 5 to 17 booked in advance (summer 2027), and under-5s go free.** For most families the version worth having is the free one outside: **Changing the Guard costs nothing to watch**, happens on the forecourt and along the Mall, and does not run every day, so check the schedule.
+```venue-card
+Price: Abbey £32, ages 6 to 17 £14; Palace £35 and £17.50
+Opening times: Abbey 9.30am to 3.30pm; Palace summer only
+Good for: Changing the Guard, free to watch
+Where: Westminster
+```
+
+Neither is designed for children. **[Westminster Abbey](/articles/westminster-abbey-guide/) is free for under-6s**; hours shift around services, and Sunday is for worship, not visits. **At Buckingham Palace the prices are for the State Rooms, booked in advance for summer 2027; the child price is for ages 5 to 17 and under-5s go free.** For most families the version worth having is the free one outside: **Changing the Guard costs nothing to watch**, happens on the forecourt and along the Mall, and does not run every day, so check the schedule.
 
 ### Madame Tussauds
 
 *From £27 online, £39 walk-up · under-2s free · Baker Street*
 
-The draw is photographs beside waxworks, plus a short dark ride at the end. **Book online and it starts at £27 for an adult and £24 for a child aged 2 to 15; walking up on the day is £39 and £35.** Under-2s go free. Closing times move around a great deal, so look them up instead of assuming a late slot exists. Pushchairs have to go in the free cloakroom; our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) has the zones, the combos and the age advice for the Chamber of Horrors.
+```venue-card
+Price: From £27 online, ages 2 to 15 £24, under-2s free
+Pushchairs: Left in the free cloakroom
+Where: Baker Street
+Booking: ahead | £39 and £35 if you walk up
+```
+
+The draw is photographs beside waxworks, plus a short dark ride at the end. Closing times move around a great deal, so look them up instead of assuming a late slot exists. Our [Madame Tussauds guide](/articles/madame-tussauds-london-guide/) has the zones, the combos and the age advice for the Chamber of Horrors.
 
 ---
 
@@ -297,19 +476,43 @@ Two of the five are narrow: the **Dungeon is 12+** and **Shrek's Adventure is pi
 
 *13 November to 24 December 2026 · adults £29.90–£34.90, children £24.90–£29.90 · ages 3 to 8 · Custom House*
 
-A timed walk-through to Santa's grotto in Immerse LDN, on ExCeL's waterfront. Children ride a lift to the North Pole, sort toys in the Elves' Workshop, meet Mrs Claus in her kitchen and then Santa, who gives each of them a small gift. **The walk-through takes about 50 minutes, and the Elves' Playground after it (light installations, gentle fairground rides, food stalls) adds at least 30 more.** Every child needs a ticket, babies included, though under-12-month tickets are free, and pushchairs stay outside the walk-through. Rides and food are paid for on the day, by card only. [Dates and tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas).
+```venue-card
+When: 13 November to 24 December 2026
+Price: £29.90–£34.90, children £24.90–£29.90
+Ages: 3 to 8
+Takes: About 50 minutes, plus 30 in the playground
+Where: Immerse LDN, ExCeL · Custom House
+Button: See dates and tickets | https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas
+```
+
+A timed walk-through to Santa's grotto on ExCeL's waterfront. Children ride a lift to the North Pole, sort toys in the Elves' Workshop, meet Mrs Claus in her kitchen and then Santa, who gives each of them a small gift. **The Elves' Playground after the walk-through has light installations, gentle fairground rides and food stalls, and takes at least 30 minutes.** Every child needs a ticket, babies included, though under-12-month tickets are free, and pushchairs stay outside the walk-through. Rides and food are paid for on the day, by card only.
 
 ### Scrooge: Cirque Extravaganza, ExCeL
 
 *23, 24, 27 and 28 December 2026 · seated · Prince Regent*
 
-A circus version of *A Christmas Carol* with aerialists, acrobats and fire breathers, which the organiser describes as suitable for kids, teens and grandparents alike. It warns of water effects, loud noises, strobe lights and pyrotechnics, so it is not a first show for a nervous toddler. One seat number is drawn at each performance and wins £1,000 cash on stage. [Dates and tickets](https://scroogecirque.com/london).
+```venue-card
+When: 23, 24, 27 and 28 December 2026
+What's on: A Christmas Carol with aerialists and acrobats
+Good to know: Strobe lights, loud noises and pyrotechnics
+Where: ExCeL · Prince Regent
+Button: See dates and tickets | https://scroogecirque.com/london
+```
+
+A circus version of *A Christmas Carol* with aerialists, acrobats and fire breathers, which the organiser describes as suitable for kids, teens and grandparents alike. It warns of water effects, loud noises, strobe lights and pyrotechnics, so it is not a first show for a nervous toddler. One seat number is drawn at each performance and wins £1,000 cash on stage.
 
 ### Disney On Ice presents Discover the Magic, The O2
 
 *24 December 2026 to 3 January 2027 · North Greenwich*
 
-An ice show following the search for Tinker Bell through scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*, with Stitch causing trouble. The Lion King, Mundo Pixar and the other Disney shows are in [Disney in London](/articles/disney-london/). Doors open at 12pm and 3.30pm on Christmas Eve and at 9.30am and 1.30pm on 2 and 3 January. [Dates and tickets](https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic).
+```venue-card
+When: 24 December 2026 to 3 January 2027
+What's on: Coco, Moana, Beauty and the Beast and Frozen
+Where: The O2 · North Greenwich
+Button: See dates and tickets | https://www.theo2.co.uk/events/detail/disney-on-ice-presents-discover-the-magic
+```
+
+An ice show following the search for Tinker Bell through scenes from *Coco*, *Moana*, *Beauty and the Beast* and *Frozen*, with Stitch causing trouble. The Lion King, Mundo Pixar and the other Disney shows are in [Disney in London](/articles/disney-london/). Doors open at 12pm and 3.30pm on Christmas Eve and at 9.30am and 1.30pm on 2 and 3 January.
 
 ### Theatre for under-eights
 
