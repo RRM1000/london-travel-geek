@@ -71,13 +71,19 @@ Omakase means the chef chooses: you sit at the counter and courses arrive in seq
 
 ### Sushi Tetsu, Clerkenwell
 
-*££££ · seven seats, two people running it* · Cited by 3 sources
+*££££ · seven seats, two people running it · Cited by 3 sources*
 
-**Seven seats at a counter in Jerusalem Passage, Clerkenwell**, run by Toru Takahashi and his wife Harumi. He prepares the sushi; she hosts.
+```venue-card
+What to order: The Edomae omakase
+Price: £120 and over a head
+Seats: Seven, at the counter
+Where: Jerusalem Passage, Clerkenwell
+Booking: ahead | Online, through SevenRooms
+```
 
-Edomae omakase: nigiri served piece by piece, in the style of Tokyo's old sushi houses.
+**A counter** run by Toru Takahashi and his wife Harumi. He prepares the sushi; she hosts.
 
-**Reservations are online through SevenRooms.** ££££.
+Edomae nigiri is served piece by piece, in the style of Tokyo's old sushi houses.
 
 ![The plain frontage of Sushi Tetsu in Clerkenwell](../../assets/articles/best-japanese-restaurants-london/sushi-tetsu.jpg)
 *Sushi Tetsu, Clerkenwell. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/7670311580), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -88,27 +94,40 @@ Edomae omakase: nigiri served piece by piece, in the style of Tokyo's old sushi 
 
 *The Araki.*
 
-*££££ · £310 a head · two sittings a night* · Cited by 2 sources
+*££££ · £310 a head · two sittings a night · Cited by 2 sources*
 
-**One omakase menu at £310 a head (December 2026)**, served at a nine-seat counter in two sittings, 6pm and 8.30pm.
+```venue-card
+What to order: The one omakase menu
+Price: £310 a head (December 2026)
+Dinner: Tue–Sat, 6pm and 8.30pm
+Closed: Sunday and Monday
+Lunch: Parties of four or more
+Where: Mayfair
+Booking: ahead | Give dietary restrictions when you book
+```
 
-Mitsuhiro Araki ran a three-Michelin-star restaurant in Ginza, Tokyo, before opening here in 2015. The sushi is Edomae, the Tokyo style, served at the chef's counter with no à la carte. Tell the restaurant about dietary restrictions when you book; there is no meat and no alternative menu.
-
-**Dinner Tuesday to Saturday, closed Sunday and Monday.** Lunch is offered to parties of four or more. ££££.
+Mitsuhiro Araki ran a three-Michelin-star restaurant in Ginza, Tokyo, before opening here in 2015. The sushi is Edomae, the Tokyo style, served at the chef's nine-seat counter with no à la carte. There is no meat and no alternative menu.
 
 ### Sushi Kanesaka, Mayfair
 
-*££££ · 45 Park Lane · One Michelin star, 2026 guide* · Cited by 4 sources
+*££££ · 45 Park Lane · One Michelin star, 2026 guide · Cited by 4 sources*
 
-**Chef Shinji Kanesaka's London outpost, in a hidden first-floor room at 45 Park Lane**, doing **omakase only**.
+```venue-card
+What to order: The omakase, around eighteen pieces
+Price: £120 and over a head
+Dinner: Tuesday to Saturday
+Closed: Sunday and Monday
+Where: 45 Park Lane, first floor
+Booking: ahead | Direct with the restaurant
+```
+
+**Chef Shinji Kanesaka's London outpost, in a hidden room**, doing **omakase only**.
 
 ![The hinoki counter at Sushi Kanesaka, laid with red lacquer trays](../../assets/articles/best-japanese-restaurants-london/sushi-kanesaka.jpg)
 
 *The counter at Sushi Kanesaka.*
 
-**No à la carte.** The menu runs to around eighteen pieces: nigiri, with dishes such as steamed abalone or grilled Kobe beef between them. Much of the seafood is from European waters and the rice is from Yamagata. The counter is a single piece of hinoki cypress.
-
-**££££, dinner Tuesday to Saturday, closed Sunday and Monday.** The restaurant takes its own bookings.
+**There is no à la carte.** The menu is nigiri, with dishes such as steamed abalone or grilled Kobe beef between them. Much of the seafood is from European waters and the rice is from Yamagata. The counter is a single piece of hinoki cypress.
 
 ### Sushi Atelier, Fitzrovia
 
@@ -116,13 +135,20 @@ Mitsuhiro Araki ran a three-Michelin-star restaurant in Ginza, Tokyo, before ope
 
 *Sushi Atelier 🇯🇵🍣.*
 
-*£££ · 114 Great Portland Street · the value pick* · Cited by 3 sources
+*£££ · 114 Great Portland Street · the value pick · Cited by 3 sources*
+
+```venue-card
+What to order: The one-hour omakase
+Price: £50 to £90 a head
+Omakase: Tuesday to Friday, 6pm
+Closed: Sunday and Monday
+Where: 114 Great Portland Street, a short walk from Oxford Circus
+Booking: ahead | On its site, or 020 7636 4455
+```
 
 **Omakase at a sushi counter, named by three sources for its value** — the same counter format as the Mayfair rooms, with an à la carte menu alongside.
 
-A one-hour omakase runs Tuesday to Friday at 6pm, served piece by piece at the counter. The à la carte has nigiri topped with ponzu jelly, rolls filled with yellowtail and truffle mayonnaise, sashimi and ceviche.
-
-**£££. Open Tuesday to Saturday, closed Sunday and Monday.** Book on its site, or phone 020 7636 4455. A short walk from Oxford Circus.
+The omakase is served piece by piece at the counter. The à la carte has nigiri topped with ponzu jelly, rolls filled with yellowtail and truffle mayonnaise, sashimi and ceviche.
 
 ---
 
@@ -132,13 +158,21 @@ A one-hour omakase runs Tuesday to Friday at 6pm, served piece by piece at the c
 
 ### Umu, Mayfair
 
-*££££ · 7 min from Green Park · One Michelin star, 2026 guide* · Cited by 3 sources
+*££££ · 7 min from Green Park · One Michelin star, 2026 guide · Cited by 3 sources*
+
+```venue-card
+What to order: The seasonal kaiseki menu
+Price: £120 and over a head
+Lunch: Tuesday to Saturday
+Dinner: Monday to Saturday
+Closed: Sundays
+Where: Mayfair, 7 min from Green Park
+Booking: ahead | On its site; few walk-in tables
+```
 
 **Kaiseki in the Kyoto tradition** — a fixed seasonal progression rather than a sushi counter.
 
 Kaiseki follows a set order of preparations — raw, simmered, grilled, steamed — built around what is in season. Expect charcoal-grilled fish, dashi and vegetables.
-
-**££££, closed Sunday.** Lunch Tuesday to Saturday, dinner Monday to Saturday. Book on its site; walk-in space is limited. Seven minutes from Green Park.
 
 ![The wooden frontage and doorway of Umu in Mayfair](../../assets/articles/best-japanese-restaurants-london/umu.jpg)
 *Umu, Mayfair. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2570835137), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -149,17 +183,34 @@ Kaiseki follows a set order of preparations — raw, simmered, grilled, steamed 
 
 *Engawa.*
 
-*£££ · Ham Yard, Soho · courses from £38* · Cited by 2 sources
+*£££ · Ham Yard, Soho · courses from £38 · Cited by 2 sources*
 
-**Built around wagyu**, with sushi and sashimi alongside, in a 29-seat room in Ham Yard.
+```venue-card
+What to order: A5 wagyu sirloin on a hot stone, from £80
+Price: Set courses from £38 to £115
+Closed: Mondays
+Where: Ham Yard, 2 min from Piccadilly Circus
+Booking: ahead | On its site
+```
 
-A5 wagyu sirloin comes on a hot stone or a plate, from £80; A5 Kobe sirloin is from £160; wagyu sukiyaki is from £44. Set courses start at £38 for the Sakura course and £115 for the Kuromatsu, which adds wagyu steak (December 2026).
+**Built around wagyu**, with sushi and sashimi alongside, in a 29-seat room.
 
-**Closed Monday.** Book on its site. Two minutes from Piccadilly Circus.
+The A5 wagyu sirloin comes on a hot stone or a plate; A5 Kobe sirloin is from £160; wagyu sukiyaki is from £44. The cheapest set course is the Sakura; the Kuromatsu adds wagyu steak (December 2026 prices).
 
 ### Dinings SW3, Chelsea
 
-*££££ · izakaya plates and a garden terrace* · Cited by 5 sources
+*££££ · izakaya plates and a garden terrace · Cited by 5 sources*
+
+```venue-card
+What to order: Tar-tar chips, £7 to £7.50 a piece
+Price: £120 and over a head
+Set lunch: Three courses, £35
+Opening times: Lunch Wed–Sun, dinner daily
+Payment: Card only
+Good for: The garden terrace in warmer months
+Where: Chelsea
+Booking: ahead | On its site
+```
 
 **The most-cited Japanese room in this guide, with five sources** — izakaya-scale plates with sushi-counter finish, a sushi counter, and **a garden terrace**.
 
@@ -167,9 +218,7 @@ A5 wagyu sirloin comes on a hot stone or a plate, from £80; A5 Kobe sirloin is 
 
 *The courtyard at Dinings SW3.*
 
-The format is small plates rather than a set sequence: **tar-tar chips** (toro tuna, salmon or seared wagyu on a crisp disc, £7 to £7.50 a piece), grilled hand-dived scallop, amazake-marinated black cod at £40, and nigiri from the same kitchen (December 2026).
-
-**££££.** Lunch Wednesday to Sunday, dinner daily, card only, and a three-course £35 set lunch. The terrace is for the warmer months.
+The format is small plates rather than a set sequence: **tar-tar chips** (toro tuna, salmon or seared wagyu on a crisp disc), grilled hand-dived scallop, amazake-marinated black cod at £40, and nigiri from the same kitchen (December 2026).
 
 ---
 
@@ -179,13 +228,19 @@ The Japanese pub format — small plates and grilled skewers, ordered across the
 
 ### Roka, Fitzrovia
 
-*££££ · 5 min from Goodge Street* · Cited by 1 source
+*££££ · 5 min from Goodge Street · Cited by 1 source*
 
-**The robata grill sits at the heart of the room.** The first Roka opened here on Charlotte Street in 2004, with a flaming grill at its centre.
+```venue-card
+What to order: Black cod in yuzu miso, £39.50 (December 2026)
+Price: £120 and over a head
+Good for: Sharing small plates by the robata
+Where: Charlotte Street, 5 min from Goodge Street
+Booking: ahead | On its site
+```
 
-The black cod is marinated in yuzu miso (£39.50 in December 2026). Around it, robata lamb cutlets with Korean spices, angus beef fillet and a sushi and sashimi menu, ordered as small plates across the table.
+**The robata grill sits at the heart of the room.** This was the first Roka, opened in 2004.
 
-**££££.** Book on its site. Five minutes from Goodge Street.
+Around the black cod, there are robata lamb cutlets with Korean spices, angus beef fillet and a sushi and sashimi menu, ordered as small plates across the table.
 
 ![The corner frontage of Roka on Charlotte Street](../../assets/articles/best-japanese-restaurants-london/roka.jpg)
 *Roka, Fitzrovia. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/3694773151), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -196,13 +251,19 @@ The black cod is marinated in yuzu miso (£39.50 in December 2026). Around it, r
 
 *Zuma London.*
 
-*££££ · 2 min from Knightsbridge* · Cited by 2 sources
+*££££ · 2 min from Knightsbridge · Cited by 2 sources*
+
+```venue-card
+What to order: Black cod wrapped in hoba leaf
+Price: £120 and over a head
+Also order: Robata lamb chops, two for £34 (December 2026)
+Where: 2 min from Knightsbridge
+Booking: ahead | On its site; the bar takes walk-ins
+```
 
 An **izakaya-inspired Japanese restaurant**, opened in London in 2008 by chef Rainer Becker and since opened in cities worldwide.
 
-The room is arranged around an open kitchen with **sushi and robata counters**, and the menu is built to be ordered across both. The **black cod wrapped in hoba leaf** and the robata-grilled lamb chops (two chops, £34 in December 2026) are the dishes to order.
-
-**££££.** Book on its site; the bar takes walk-ins. Two minutes from Knightsbridge.
+The room is arranged around an open kitchen with **sushi and robata counters**, and the menu is built to be ordered across both.
 
 ### The Aubrey, Knightsbridge
 
@@ -210,23 +271,36 @@ The room is arranged around an open kitchen with **sushi and robata counters**, 
 
 *The Aubrey.*
 
-*££££ · inside the Mandarin Oriental* · Cited by 2 sources
+*££££ · inside the Mandarin Oriental · Cited by 2 sources*
+
+```venue-card
+What to order: Izakaya dishes, or the seven-course omakase
+Price: £120 and over a head
+Opening times: Sun–Thu 5pm to 1am, Fri–Sat to 2am
+Good for: A late night out
+Where: Mandarin Oriental, Knightsbridge
+```
 
 **A Ginza-style night out inside the Mandarin Oriental**, closer to a late-night bar than a hotel dining room, with over 250 pieces of Japanese-inspired art on the walls.
 
-Izakaya dishes served nightly alongside a cocktail and sake list, and a seven-course omakase on the menu.
-
-**££££.** Dinner only, 5pm to 1am Sunday to Thursday and to 2am Friday and Saturday. Go late.
+It serves dinner only, with a cocktail and sake list. Go late.
 
 ### Jin Kichi, Hampstead
 
-*£££ · 2 min from Hampstead* · Cited by 1 source
+*£££ · 2 min from Hampstead · Cited by 1 source*
 
-**A small family-run izakaya on Heath Street** doing charcoal yakitori.
+```venue-card
+What to order: Yakitori, using the whole bird
+Price: £50 to £90 a head
+Opening times: Lunch and dinner, Tue–Sun
+Closed: Mondays
+Where: Heath Street, 2 min from Hampstead
+Booking: ahead | It is small
+```
 
-**Yakitori** is the order: skewers grilled over binchōtan charcoal, using the whole bird — thigh, skin, liver, heart, tail — rather than just breast. Sushi and sashimi alongside, and a short list of izakaya plates.
+**A small family-run izakaya** doing charcoal yakitori.
 
-**£££. Open Tuesday to Sunday**, lunch and dinner, and closed Monday. Book, because it is small. Two minutes from Hampstead station.
+The skewers are grilled over binchōtan charcoal, and use thigh, skin, liver, heart and tail rather than just breast. Sushi and sashimi alongside, and a short list of izakaya plates.
 
 ![Salmon roe over grated daikon in a ceramic bowl](../../assets/articles/best-japanese-restaurants-london/jin-kichi.jpg)
 *Jin Kichi, Hampstead. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/3955871266), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -243,13 +317,20 @@ Izakaya dishes served nightly alongside a cocktail and sake list, and a seven-co
 
 *Nobu London (Old Park Lane).*
 
-*££££ · the original* · Cited by 2 sources
+*££££ · the original · Cited by 2 sources*
+
+```venue-card
+What to order: Black cod with miso, £55
+Price: £120 and over a head
+Also order: Yellowtail with jalapeño, £29
+Good for: The original London Nobu
+Where: Old Park Lane, Mayfair
+Booking: ahead | On its site
+```
 
 The original London Nobu, from **chef Nobu Matsuhisa and his business partner Robert De Niro**.
 
-**Black cod with miso** is the dish (£55 in December 2026), marinated in Den miso for a few days, baked and finished under the salamander. Yellowtail with jalapeño (£29) and new-style sashimi are the other originals.
-
-**££££.** Book on its site.
+**The black cod** is marinated in Den miso for a few days, baked and finished under the salamander. The yellowtail and new-style sashimi are the other originals (December 2026 prices).
 
 ### SUSHISAMBA, City of London and Covent Garden
 
@@ -257,13 +338,21 @@ The original London Nobu, from **chef Nobu Matsuhisa and his business partner Ro
 
 *SUSHISAMBA Covent Garden.*
 
-*££££ · 39th floor* · Cited by 2 sources
+*££££ · 39th floor · Cited by 2 sources*
 
-**An orange tree sculpture on the west terrace of the 38th and 39th floors** of Heron Tower, reached by two panoramic glass lifts.
+```venue-card
+What to order: Sushi, robata, seviche and churrasco
+Price: £120 and over a head
+Opening times: Heron Tower daily, midday to 1.30am
+Good for: A terrace on the 38th and 39th floors
+Where: Heron Tower; also Covent Garden's Opera Terrace
+```
 
-Japanese-Brazilian-Peruvian cooking: **sushi and robata** alongside seviche and Brazilian churrasco. Order across all of them.
+**An orange tree sculpture stands on the west terrace** at Heron Tower, which is reached by two panoramic glass lifts.
 
-**££££.** The Heron Tower site is open daily from midday to 1.30am. A second site on the Opera Terrace in Covent Garden runs along the east side of the market and looks over the piazza.
+The cooking is Japanese, Brazilian and Peruvian. Order across all three.
+
+The Covent Garden site runs along the east side of the market and looks over the piazza.
 
 ### Los Mochis, Notting Hill
 
@@ -271,13 +360,21 @@ Japanese-Brazilian-Peruvian cooking: **sushi and robata** alongside seviche and 
 
 *Los Mochis Notting Hill.*
 
-*££££ · Japanese-Mexican* · Cited by 1 source
+*££££ · Japanese-Mexican · Cited by 1 source*
+
+```venue-card
+What to order: Maki alongside ceviche and tacos
+Price: £120 and over a head
+Opening times: Daily, with breakfast from 9.30am Sat–Sun
+Good for: A rooftop terrace
+Second site: 100 Liverpool Street, 9th floor
+Where: Notting Hill
+Booking: ahead | On its site
+```
 
 **Sashimi and maki on the same menu as ceviche, tiradito and tacos**, in Japanese-Mexican cooking.
 
-The Notting Hill site has a rooftop terrace and an agaveria and lounge, and a six-seat omakase, Juno, tucked inside. A second site is on the 9th floor of 100 Liverpool Street in the City.
-
-**££££.** Open daily; weekend breakfast from 9.30am on Saturday and Sunday. Book on its site.
+The Notting Hill site has a rooftop terrace and an agaveria and lounge, and a six-seat omakase, Juno, tucked inside. The second site is in the City.
 
 ---
 
@@ -291,13 +388,20 @@ The ramen shops are covered in full, by broth style and with prices and booking 
 
 *Kanada-Ya 金田家.*
 
-*£ · no bookings* · Cited by 4 sources
+*£ · no bookings · Cited by 4 sources*
 
-**Tonkotsu ramen** from a chain that began in Yukuhashi, Japan. The St Giles High Street branch takes **no bookings**; the Piccadilly branch does.
+```venue-card
+What to order: Tonkotsu ramen
+Price: Under £20 a head
+Opening times: Sun–Wed to 10pm, Thu–Sat to 10.30pm
+Second branch: Piccadilly, which takes bookings
+Where: St Giles High Street
+Booking: nobookings | Walk-in only at St Giles
+```
 
-Order the **tonkotsu ramen**: pork-bone broth boiled for up to eighteen hours until creamy, thin noodles and chāshū on top.
+**Tonkotsu ramen** from a chain that began in Yukuhashi, Japan.
 
-**£, walk-in only at St Giles.** Open daily, to 10pm Sunday to Wednesday and 10.30pm Thursday to Saturday.
+The **tonkotsu ramen** is pork-bone broth boiled for up to eighteen hours until creamy, thin noodles and chāshū on top.
 
 ### Monohon Ramen, Old Street
 
@@ -305,13 +409,20 @@ Order the **tonkotsu ramen**: pork-bone broth boiled for up to eighteen hours un
 
 *Monohon Ramen.*
 
-*£ · walk-in* · Cited by 4 sources
+*£ · walk-in · Cited by 4 sources*
+
+```venue-card
+What to order: Shouyu tonkotsu
+Price: Under £20 a head
+Opening times: Lunch and dinner Mon–Fri, dinner Sat–Sun
+Good for: Soupless abura soba and mazemen too
+Where: Old Street
+Booking: nobookings
+```
 
 **Ramen with the noodles made in house every day**, named by four independent sources.
 
-The core bowls are **shouyu tonkotsu** (soy seasoning in a creamy pork-bone soup) and a spicy version, with soupless **abura soba** and mazemen on the menu too.
-
-**£, no reservations.** Old Street. Open Monday to Friday for lunch and dinner, and Saturday and Sunday for dinner only.
+The core bowls are **shouyu tonkotsu** (soy seasoning in a creamy pork-bone soup) and a spicy version.
 
 ### Koya Ko, Hackney
 
@@ -319,13 +430,21 @@ The core bowls are **shouyu tonkotsu** (soy seasoning in a creamy pork-bone soup
 
 *Koya Ko on Broadway Market Mews.*
 
-*£ · udon* · Cited by 2 sources
+*£ · udon · Cited by 2 sources*
+
+```venue-card
+What to order: Kake udon, £9.80
+Price: Bowls £9.80 to £14.90
+Opening times: Daily, to 10pm
+Good for: A quick bowl, standing if you like
+Where: 10–12 Broadway Market Mews
+```
 
 **Udon rather than ramen**, made fresh with dashi at the heart of the bowl.
 
-The classic order is **kake udon**, plain noodles in fish or vegan dashi, at £9.80 (December 2026). The Kitsune (sweet tofu and spring onion) is £13.50 and the tempura prawn £14.90.
+The classic order is **kake udon**, plain noodles in fish or vegan dashi. The Kitsune (sweet tofu and spring onion) is £13.50 and the tempura prawn £14.90 (December 2026).
 
-**£.** Koya Ko, at 10–12 Broadway Market Mews, is the more casual, fast-paced little sister of Koya Soho and City, with room for standing while you eat. Open daily to 10pm.
+Koya Ko is the more casual, fast-paced little sister of Koya Soho and City.
 
 ### Cocoro, Bloomsbury
 
@@ -333,13 +452,20 @@ The classic order is **kake udon**, plain noodles in fish or vegan dashi, at £9
 
 *Cocoro.*
 
-*££ · Japanese, all-day menu* · Cited by 2 sources
+*££ · Japanese, all-day menu · Cited by 2 sources*
 
-Neither sushi counter nor ramen shop: a broad **everyday Japanese menu** on Coptic Street.
+```venue-card
+What to order: Chicken katsu donburi, £15
+Price: £20 to £45 a head
+Ramen: Tonkotsu, £14.50
+Opening times: Daily, 11.30am to 3pm and 5pm to 9.30pm
+Where: Coptic Street
+Booking: ahead | On its website
+```
 
-**Donburi** are the core: rice bowls with chicken katsu at £15, teriyaki or char siu, served with miso soup. **Tonkotsu ramen** is £14.50, and there are sushi combos and izakaya plates too (December 2026).
+Neither sushi counter nor ramen shop: a broad **everyday Japanese menu**.
 
-**££.** Open daily, 11.30am to 3pm and 5pm to 9.30pm. Book through its website.
+**Donburi** are the core: rice bowls with chicken katsu, teriyaki or char siu, served with miso soup. There are sushi combos and izakaya plates too (December 2026 prices).
 
 ---
 
