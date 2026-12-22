@@ -63,103 +63,229 @@ Most London restaurants will seat a child; these are the ones the lists keep nam
 
 *Covent Garden, Carnaby, King's Cross, Shoreditch, Kensington, Battersea, Canary Wharf · Cited by 5 sources · [book a table](https://www.dishoom.com/reservations/)*
 
+```venue-card
+Children's menu: £9.70 for a main, side and drink
+What to order: Murgh malai, or chicken or paneer pau
+Good for: High chairs, and milk warmed on request
+Where: Covent Garden, King's Cross, Kensington and more
+Booking: ahead | Say how many high chairs
+Button: Book a table | https://www.dishoom.com/reservations/
+```
+
 ![Inside Dishoom King's Cross: a huge station-style clock hangs from the steel roof beams above a staircase to the mezzanine, with green enamel lamps over the bar below](../../assets/articles/best-family-restaurants-london/dishoom-kings-cross.jpg)
 *Dishoom King's Cross. Photo: Bex Walton, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)*
 
-Dishoom's cafés are modelled on Bombay's old Irani cafés: big, busy rooms with ceiling fans and dark wood. The **children's menu** runs all day: from lunch, a main and a side for £9.70, with salli crisps, tomato-jam mayo and a fruit juice or mango lassi. The mains are murgh malai (grilled chicken thigh) and chicken or paneer pau, a filled soft bun. It has high chairs (say how many when you book) and staff will warm milk.
+Dishoom's cafés are modelled on Bombay's old Irani cafés: big, busy rooms with ceiling fans and dark wood. The **children's menu** runs all day; the £9.70 meal, from lunch, comes with salli crisps, tomato-jam mayo and a fruit juice or mango lassi. Murgh malai is grilled chicken thigh, and pau is a filled soft bun. The branches are in Covent Garden, Carnaby, King's Cross, Shoreditch, Kensington, Battersea and Canary Wharf.
 
 ## Sticks'n'Sushi
 
 *Covent Garden, Victoria, Soho, Canary Wharf, Battersea Power Station, Greenwich, Wimbledon and more · Cited by 5 sources*
 
-A Danish-Japanese chain that serves sushi alongside yakitori, grilled sticks of meat and fish. The **kids' menus** are £10: two nigiri, eight thin rolls and edamame with a miso dip, or two salmon teriyaki or chicken meatball sticks with rice and edamame; a mixed menu is £12. Babies count in the booking: note it if you need a high chair or room for a pushchair. It also runs **kids' sushi masterclasses** at some branches through the year, from £40, for older primary children. Book on [its own site](https://www.sticksnsushi.com/gb/en/).
+```venue-card
+Children's menu: £10, or £12 for the mixed menu
+What to order: Nigiri and thin rolls, or salmon teriyaki sticks
+Where: Covent Garden, Victoria, Soho, Greenwich and more
+Booking: ahead | Count babies, and note a high chair or pushchair
+Button: Visit the website | https://www.sticksnsushi.com/gb/en/
+```
+
+A Danish-Japanese chain that serves sushi alongside yakitori, grilled sticks of meat and fish. The **kids' menus** are two nigiri, eight thin rolls and edamame with a miso dip, or two salmon teriyaki or chicken meatball sticks with rice and edamame. There are branches in Canary Wharf, Battersea Power Station and Wimbledon too. It also runs **kids' sushi masterclasses** at some branches through the year, from £40, for older primary children.
 
 ## Caravan
 
 *Granary Building, King's Cross; also Bankside, Exmouth Market, Fitzrovia, City, Canary Wharf · Cited by 4 sources · [book King's Cross](https://www.sevenrooms.com/explore/caravankingscross/reservations/create/search)*
 
-An all-day restaurant with a menu that wanders the world, from brunch to small plates. The King's Cross branch fills a high-ceilinged former grain warehouse, and Country & Town House recommends it for the space. **There's no children's menu**: Caravan says its main menu has something for every age, and Time Out says the staff are good with children. High chairs at every branch; for a buggy, put a note on the booking.
+```venue-card
+Children's menu: None; the main menu is for sharing
+What to order: Brunch, or small plates
+Good to know: High chairs at every branch
+Where: Granary Building, King's Cross; five more branches
+Booking: ahead | Add a note for a buggy
+Button: Book King's Cross | https://www.sevenrooms.com/explore/caravankingscross/reservations/create/search
+```
+
+An all-day restaurant with a menu that wanders the world, from brunch to small plates. The other branches are at Bankside, Exmouth Market, Fitzrovia, the City and Canary Wharf. The King's Cross branch fills a high-ceilinged former grain warehouse, and Country & Town House recommends it for the space. **There's no children's menu**: Caravan says its main menu has something for every age, and Time Out says the staff are good with children.
 
 ## Where The Pancakes Are
 
 *Flat Iron Square, Borough; Battersea · Cited by 4 sources · [the restaurants' site](https://www.wherethepancakesare.com/locations/)*
 
-A pancake restaurant: buttermilk stacks, sweet and savoury. The **children's menu** is a build-your-own stack of three small buttermilk pancakes with a drink: £6.50 with one topping, £7.50 with two, £8.50 with three, from baked beans and egg to banana, blueberries and maple syrup. Both branches have high chairs, but pushchair space is short, especially at Borough. Online booking is for up to eight, and about half the tables are kept for walk-ins.
+```venue-card
+Children's menu: £6.50 with one topping, £8.50 with three
+What to order: Buttermilk stacks, sweet or savoury
+Good to know: Little room for pushchairs
+Where: Flat Iron Square, Borough; Battersea
+Booking: easy | For up to eight; half the tables are for walk-ins
+Button: Visit the website | https://www.wherethepancakesare.com/locations/
+```
+
+A pancake restaurant: buttermilk stacks, sweet and savoury. The **children's menu** is a build-your-own stack of three small buttermilk pancakes with a drink (£7.50 with two toppings), from baked beans and egg to banana, blueberries and maple syrup. Both branches have high chairs. Pushchair space is shortest at Borough.
 
 ## Pizza Pilgrims
 
 *Covent Garden, Soho, King's Cross, Canary Wharf, Shoreditch and many more · Cited by 4 sources · [book a table](https://www.pizzapilgrims.co.uk/bookings/)*
 
-Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual rooms across London. The **kids' meal**, for 12 and under, is a half-size margherita with up to two toppings, an orange or apple juice and a scoop of gelato with Nutella. You can always walk in. At Canary Wharf it runs **Little Slice pizza-making classes** for children on Sundays, from £33, monthly to June 2027.
+```venue-card
+Children's menu: Half pizza, juice and gelato, 12 and under
+Good for: Pizza-making classes at Canary Wharf, from £33
+Where: Covent Garden, Soho, King's Cross and many more
+Booking: walk-in | You can always walk in
+Button: Book a table | https://www.pizzapilgrims.co.uk/bookings/
+```
+
+Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual rooms across London. The **kids' meal**is a half-size margherita with up to two toppings, an orange or apple juice and a scoop of gelato with Nutella. At Canary Wharf it runs **Little Slice pizza-making classes** for children on Sundays, monthly to June 2027.
 
 ## Heddon Street Kitchen
 
 *Heddon Street, off Regent Street · Cited by 4 sources*
 
-Gordon Ramsay's all-day brasserie on a pedestrian street of restaurants just off Regent Street, five minutes from Piccadilly Circus. **Children 10 and under eat free every day**: one free main from the kids' menu for each adult ordering two courses à la carte, one of them a main. It doesn't apply on Christmas Day or New Year's Eve, or with the seasonal set menu. The full terms are in our [kids eat free guide](/articles/kids-eat-free-london/#gordon-ramsay-restaurants).
+```venue-card
+Children's menu: Free for 10 and under with a paying adult
+Good to know: Not on Christmas Day or New Year's Eve
+Where: Heddon Street · 5 min from Piccadilly Circus
+```
+
+Gordon Ramsay's all-day brasserie on a pedestrian street of restaurants just off Regent Street. **The children's offer runs every day**: one free main from the kids' menu for each adult ordering two courses à la carte, one of them a main. It doesn't apply with the seasonal set menu either. The full terms are in our [kids eat free guide](/articles/kids-eat-free-london/#gordon-ramsay-restaurants).
 
 ## Big Penny Social
 
 *Walthamstow · Cited by 3 sources · [book](https://bigpennysocial.co.uk/book-now)*
 
-A cavernous food hall and bar with big screens, which Londonist and Hot Dinners both list for watching football. **Children are welcome every day until 7pm**, supervised. It runs family events through the winter: a family Christmas concert, a family disco on New Year's Eve and a Burns Night ceilidh. DesignMyNight singles out its child-sized Sunday roasts. Some seats are held back for walk-ins.
+```venue-card
+Children: Welcome every day until 7pm, supervised
+What to order: A child-sized Sunday roast
+Good for: A family disco on New Year's Eve
+Where: Walthamstow
+Booking: easy | Some seats kept for walk-ins
+Button: Book a table | https://bigpennysocial.co.uk/book-now
+```
+
+A cavernous food hall and bar with big screens, which Londonist and Hot Dinners both list for watching football. It runs family events through the winter: a family Christmas concert, a family disco on New Year's Eve and a Burns Night ceilidh. DesignMyNight singles out the child-sized roasts.
 
 ## Poppies
 
 *Spitalfields, Soho, Camden, Portobello · Cited by 3 sources · [book a table](https://poppiesfishandchips.co.uk/reservations/)*
 
-A fish and chip restaurant styled on a 1950s chippy. The **kids' menu** is £9.95: fish bites, a fish cake or a sausage, each with chips.
+```venue-card
+Children's menu: £9.95 with chips
+What to order: Fish bites, a fish cake or a sausage
+Where: Spitalfields, Soho, Camden and Portobello
+Button: Book a table | https://poppiesfishandchips.co.uk/reservations/
+```
+
+A fish and chip restaurant styled on a 1950s chippy.
 
 ## Wahaca
 
 *Covent Garden, Southbank, Canary Wharf, Stratford, White City and more · Cited by 3 sources · [book a table](https://www.wahaca.co.uk/booking/)*
 
-Mexican street food: tacos, quesadillas and tostadas in bright, busy rooms. The **kids' menu**, for children up to 8, is a dish and a drink for £7.95: build-your-own tacos, a cheesy quesadilla sandwich or a rainbow bowl, with tortilla chips and carrot and cucumber sticks. A babyccino is free. Parents on Mumsnet recommend it with children.
+```venue-card
+Children's menu: £7.95 with a drink, up to age 8
+What to order: Build-your-own tacos, or a rainbow bowl
+Good to know: Babyccinos are free
+Where: Covent Garden, Southbank, Stratford and more
+Button: Book a table | https://www.wahaca.co.uk/booking/
+```
+
+Mexican street food: tacos, quesadillas and tostadas in bright, busy rooms. The **kids' menu** has a cheesy quesadilla sandwich too, and each dish comes with tortilla chips and carrot and cucumber sticks. There are branches in Canary Wharf and White City as well. Parents on Mumsnet recommend it with children.
 
 ## Din Tai Fung
 
 *Covent Garden, Centre Point, Canary Wharf, King's Cross, Selfridges · Cited by 3 sources*
 
+```venue-card
+What to order: Xiao long bao, soup dumplings pleated 18 times
+Children's class: Half-term dumpling class, ages 9 to 12, £55
+Good to know: The Canary Wharf class is up stairs only
+Where: Covent Garden, Centre Point, Canary Wharf, King's Cross and Selfridges
+```
+
 ![Din Tai Fung's white arched shopfront on a pink-painted building in Covent Garden, with a toddler in a pink coat walking past the entrance](../../assets/articles/best-family-restaurants-london/din-tai-fung-covent-garden.jpg)
 *Din Tai Fung, Covent Garden. Photo: Heeheemalu, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*
 
-The Taiwanese dumpling restaurant famous for xiao long bao, soup dumplings pleated 18 times, which you can watch being made through the kitchen window. During school **half-terms** it runs a **kids' dumpling masterclass** for ages 9 to 12 at Canary Wharf and Centre Point: 90 minutes, £55 a child. At Canary Wharf the class is on the mezzanine, reached only by stairs. SheerLuxe's parents name the Covent Garden branch.
+The Taiwanese dumpling restaurant famous for its dumplings, which you can watch being made through the kitchen window. During school **half-terms** it runs a **kids' dumpling masterclass** at Canary Wharf and Centre Point, lasting 90 minutes. At Canary Wharf the class is on the mezzanine, reached only by stairs. SheerLuxe's parents name the Covent Garden branch.
 
 ## Padella
 
 *Borough Market, Shoreditch, Soho · Cited by 3 sources*
 
-Fresh pasta, rolled by hand in the window. **There's no children's menu.** **Borough takes no bookings**: join the virtual queue with the QR code at the door or the Dojo app, and Country & Town House says go early. Shoreditch and Soho take bookings up to four weeks ahead, and Time Out suggests Shoreditch for pasta after school.
+```venue-card
+Children's menu: None
+What to order: Fresh pasta, rolled in the window
+Good for: Pasta after school, at Shoreditch
+Where: Borough Market, Shoreditch and Soho
+Booking: nobookings | At Borough; the others book up to four weeks ahead
+```
+
+The pasta is rolled by hand. **At Borough**, join the virtual queue with the QR code at the door or the Dojo app, and Country & Town House says go early. Time Out suggests Shoreditch for pasta after school.
 
 ## The Coal Shed
 
 *One Tower Bridge, by Potters Fields · Cited by 3 sources · [book a table](https://www.sevenrooms.com/reservations/thecoalshedlondon)*
 
-A steak and seafood restaurant on the south bank, a few minutes from Tower Bridge. The **children's menu** is two courses for £12: chicken goujons, mini fish fingers or a cheeseburger with fries, or mac and cheese, then ice cream or sorbet. **It's card only.**
+```venue-card
+Children's menu: Two courses, £12
+What to order: Chicken goujons, a cheeseburger or mac and cheese
+Good to know: Card only
+Where: One Tower Bridge, by Potters Fields
+Button: Book a table | https://www.sevenrooms.com/reservations/thecoalshedlondon
+```
+
+A steak and seafood restaurant on the south bank, a few minutes from Tower Bridge. The **children's menu** also has mini fish fingers with fries, and ends with ice cream or sorbet.
 
 ## Benihana
 
 *Covent Garden; King's Road, Chelsea · Cited by 3 sources · [book a table](https://www.sevenrooms.com/explore/benihana/reservations/create/search?venues=benihanacoventgarden%2Cbenihanachelsea)*
 
-Teppanyaki: a chef cooks your meal on a hot steel plate built into the table, with tricks along the way. You share a table of up to eight. The **Ninja kids' menu**, for children up to 12, runs from £14.75 for teriyaki chicken to £20.75, each with onion soup, steamed rice and cucumber roll.
+```venue-card
+Children's menu: £14.75 to £20.75, up to age 12
+What to order: Teriyaki chicken from the hot plate
+Seating: Shared tables of up to eight
+Where: Covent Garden; King's Road, Chelsea
+Button: Book a table | https://www.sevenrooms.com/explore/benihana/reservations/create/search?venues=benihanacoventgarden%2Cbenihanachelsea
+```
+
+Teppanyaki: a chef cooks your meal on a hot steel plate built into the table, with tricks along the way. Teriyaki chicken is the cheapest dish on the **Ninja kids' menu**; each comes with onion soup, steamed rice and cucumber roll.
 
 ## Cinnamon Kitchen
 
 *Devonshire Square, City; Battersea Power Station · Cited by 3 sources · [book a table](https://www.cinnamon-kitchen.com/book/)*
 
-Modern Indian cooking from the team behind The Cinnamon Club, in a converted warehouse courtyard in the City and in the power station at Battersea. The **junior menu**, for under-8s, includes rice and lentil khichdi, chicken skewers with chips, and a naan "pizza" with cheesy peas.
+```venue-card
+Children's menu: Junior menu, for under-8s
+What to order: Khichdi, chicken skewers or a naan "pizza"
+Where: Devonshire Square, City; Battersea Power Station
+Button: Book a table | https://www.cinnamon-kitchen.com/book/
+```
+
+Modern Indian cooking from the team behind The Cinnamon Club, in a converted warehouse courtyard in the City and in the power station at Battersea. On the **junior menu**, the khichdi is rice and lentils, the skewers come with chips and the naan "pizza" with cheesy peas.
 
 ## Giraffe
 
 *Southbank Centre, behind the Royal Festival Hall; Wilton Road, Victoria · Cited by 3 sources · [book a table](https://www.giraffe.net/book)*
 
-A colourful all-day family chain, most useful here for its Southbank branch between the river and the Royal Festival Hall. The **kids' menu**, for 10 and under, has mains at £8: fish, sausages, a chicken burger, pizza, tomato pasta or chicken strips. Drinks and desserts are £2 each.
+```venue-card
+Children's menu: Mains £8, 10 and under
+What to order: Fish, sausages, pizza or tomato pasta
+Good to know: Drinks and desserts £2 each
+Where: Southbank Centre; Wilton Road, Victoria
+Button: Book a table | https://www.giraffe.net/book
+```
+
+A colourful all-day family chain, most useful here for its Southbank branch between the river and the Royal Festival Hall. The **kids' menu** also has a chicken burger and chicken strips.
 
 ## Côte
 
 *Dozens of branches, including Covent Garden, Soho, St Paul's, Kensington and the Southbank · Cited by 3 sources · [book a table](https://www.cote.co.uk/book-a-table)*
 
-A French brasserie chain: steak frites, moules and croque monsieurs. It has a **kids' menu**, including pasta, haddock goujons, a burger and a build-your-own sundae, and a **kids' breakfast** menu.
+```venue-card
+Children's menu: Kids' menu, and a kids' breakfast
+What to order: Haddock goujons and a build-your-own sundae
+Where: Covent Garden, Soho, Kensington and dozens more
+Button: Book a table | https://www.cote.co.uk/book-a-table
+```
+
+A French brasserie chain: steak frites, moules and croque monsieurs. The **kids' menu** has pasta and a burger too. St Paul's and the Southbank also have branches.
 
 ## Named by two sources
 
