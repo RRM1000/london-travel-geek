@@ -72,21 +72,38 @@ London's cocktail scene splits in two. The **Mayfair and St James's hotel bars**
 
 *££££ · Mon–Sat 4pm–1am · no reservations, ever*
 
+```venue-card
+What to drink: The martini, mixed at your table
+Price: ££££, martini £30
+Opening times: Monday to Saturday, 4pm to 1am
+Best time: 4pm, when it opens
+Where: Carlos Place, W1K 2AL · five minutes from Bond Street
+Booking: nobookings | At any hour, for anyone
+```
+
 ![Green leather armchairs around small round tables in the Connaught Bar, with a lit back bar of bottles at the far end under a moulded plaster ceiling](../../assets/articles/best-cocktail-bars-london/the-connaught-bar-room.jpg)
 
 *The Connaught Bar.*
 
 **No.8 in the World's 50 Best Bars 2026** · world No.1 in 2020 and 2021
 
-The **martini is mixed at your table** from a trolley of tinctures: you pick the gin, then choose from bergamot, cardamom, coriander, liquorice and lavender as the bartender works, which takes several minutes. It is £30.
+The **martini is mixed at your table** from a trolley of tinctures: you pick the gin, then choose from bergamot, cardamom, coriander, liquorice and lavender as the bartender works, which takes several minutes.
 
-> 💡 **It takes no bookings at all.** The bar's policy is no reservations, at any hour, for anyone, so the only strategy is to arrive early. Four o'clock, when it opens, is the answer.
+> 💡 **It takes no bookings at all.** The only strategy is to arrive early.
 
-**Monday to Saturday, 4pm to 1am.** At The Connaught, Carlos Place, W1K 2AL, five minutes from Bond Street, through Mount Street.
+The bar is inside The Connaught; from Bond Street, walk through Mount Street.
 
 ### Artesian, Marylebone
 
 *££££ · £15–£85 · Sun–Wed 4pm–midnight, Thu–Sat 4pm–1am*
+
+```venue-card
+Price: ££££, £15 to £85
+Opening times: 4pm to midnight, Thursday to Saturday to 1am
+Dress code: Smart casual
+Ages: Over-18s after 6pm, over-15s with an adult before
+Where: The Langham, 1c Portland Place, W1B 1JA
+```
 
 ![Artesian's back bar, a row of lit bottle cabinets topped with pagoda roofs, with two gold pagoda-shaped chandeliers above and purple leather chairs around small round tables](../../assets/articles/best-cocktail-bars-london/artesian-back-bar.jpg)
 
@@ -94,11 +111,11 @@ The **martini is mixed at your table** from a trolley of tinctures: you pick the
 
 **Four consecutive years as the best bar in the world** in the 2010s. It is a high-ceilinged, chinoiserie-panelled bar off the lobby of The Langham, with a back bar that runs the full width of the room.
 
-**Drinks run £15 to £85.** Head bartender Giulia Cuccurullo took the GQ Food & Drink award in 2022.
+Head bartender Giulia Cuccurullo took the GQ Food & Drink award in 2022.
 
-**Dress code is smart casual.** **Strictly over-18s after 6pm**; accompanied over-15s are admitted before that, so come before 6pm with older teenagers.
+Come before 6pm with older teenagers.
 
-At The Langham, 1c Portland Place, W1B 1JA, at the top of Regent Street opposite Broadcasting House.
+The hotel is at the top of Regent Street opposite Broadcasting House.
 
 **Tayēr + Elementary** on Old Street has closed after a fire in the building on 5 May 2026.
 
@@ -106,17 +123,24 @@ At The Langham, 1c Portland Place, W1B 1JA, at the top of Regent Street opposite
 
 *££££ · £17–£31 · Mon–Thu 5pm–midnight, Fri 4pm–1am, weekends from 1pm*
 
+```venue-card
+What to drink: The Pink Belly Gimlet, £17
+Price: ££££, £17 to £31
+Opening times: Mon to Thu 5pm to midnight, Fri 4pm to 1am
+Weekends: From 1pm
+Where: Sea Containers, 20 Upper Ground, SE1 9PD
+Booking: walk-in | Subject to space; tables on SevenRooms
+```
+
 ![A raised lounge with blue velvet banquette seating around low brass-legged tables, grey armchairs in the foreground, a faceted brass octagonal mirror on a panelled blue wall, and a dark herringbone wood floor](../../assets/articles/best-cocktail-bars-london/lyaness-bar-room.jpg)
 
 *Lyaness, at Sea Containers London.*
 
 Ryan Chetiyawardana builds the menu around a handful of house-made ingredients and **rewrites it wholesale** each time rather than editing it. The current one is called **Collaboration 2.0**, with a separate five-drink Special Editions list beside it.
 
-**Drinks run £17 to £31**, with 13.5% discretionary service. The Pink Belly Gimlet is £17, and its non-alcoholic version is £11.
+Service is 13.5%, discretionary. The non-alcoholic Pink Belly Gimlet is £11.
 
-**Weekends open at 1pm.** SevenRooms for tables; walk-ins are taken subject to space.
-
-At Sea Containers London, 20 Upper Ground, SE1 9PD, in the same building as 12th Knot upstairs.
+The bar is in the same building as 12th Knot upstairs.
 
 ---
 
@@ -126,15 +150,24 @@ At Sea Containers London, 20 Upper Ground, SE1 9PD, in the same building as 12th
 
 *££££ · Mon–Sat noon–midnight, Sun noon–10pm*
 
+```venue-card
+What to drink: The White Lady
+Price: ££££
+Opening times: Noon to midnight, Sundays to 10pm
+Dress code: Elegant, no sports jerseys
+Where: The Savoy, Covent Garden
+Booking: ahead | On SevenRooms
+```
+
 ![Tan leather armchairs with orange cushions around small round tables on a grey-and-gold geometric carpet, with framed black-and-white photographs on the walls and a curved back bar at the far end](../../assets/articles/best-cocktail-bars-london/the-american-bar-room.jpg)
 
 *Where the Savoy Cocktail Book was written.*
 
 The room where **Harry Craddock compiled the Savoy Cocktail Book in 1930**, and where the White Lady was popularised. There is a pianist at the baby grand and the staff wear white jackets. The Savoy says it has been serving since 1893.
 
-**Noon opening, seven days.** An afternoon drink here has the same room as an evening one.
+An afternoon drink here has the same room as an evening one.
 
-**No formal dress code**, but dress elegantly; sports jerseys are strictly prohibited. Book through SevenRooms.
+There is **no formal dress code**, but the ban on sports jerseys is strict.
 
 It was **World's Best Bar in 2017** and is not in the current top 100.
 
@@ -142,29 +175,46 @@ It was **World's Best Bar in 2017** and is not in the current top 100.
 
 *££££ · walk-in only · Mon–Sat 3pm–10pm*
 
+```venue-card
+What to drink: The Vesper; two martinis at most
+Price: ££££
+Opening times: Mon to Sat from 3pm, last orders 10pm
+Dress code: Smart casual; no sportswear, shorts or T-shirts
+Ages: Over-18s only
+Where: 35 St James's Place, SW1A 1NY
+Booking: walk-in | No bookings taken
+```
+
 ![A bartender in a white jacket pouring from a frosted bottle into a martini glass on a wooden drinks trolley, beside a bottle of No.3 London Dry Gin and a bowl of citrus fruit](../../assets/articles/best-cocktail-bars-london/dukes-bar-martini-trolley.jpg)
 
 *The Dukes martini trolley.*
 
-The **martini is made at your table from frozen bottles**, poured with no ice and no dilution, and the house holds guests to two. Ian Fleming drank here and the Vesper is the order.
+The **martini is made at your table from frozen bottles**, poured with no ice and no dilution. Ian Fleming drank here.
 
-> ⚠️ **Do not try to book.** The bar is **walk-in only**. During busy periods there may be a short wait for a table.
+> ⚠️ **Do not try to book.** During busy periods there may be a short wait for a table.
 
-**Last orders are 10pm and the bar closes at 10.30**, so this is a pre-dinner room, not a late one.
+**The bar closes at 10.30**, so this is a pre-dinner room, not a late one.
 
-**Smart casual and strictly over-18s:** no sportswear, shorts or T-shirts, with short-sleeved collared shirts the one exception. The hotel is mid-refurbishment and its entrance is **not wheelchair accessible**. It is at 35 St James's Place, SW1A 1NY, down a cul-de-sac off St James's Street that is easy to walk past.
+Short-sleeved collared shirts are the one exception to the dress code. The hotel is mid-refurbishment and its entrance is **not wheelchair accessible**. It is down a cul-de-sac off St James's Street that is easy to walk past.
 
 ### Scarfes Bar, Holborn
 
 *££££ · £20–£24 · from 5pm*
 
+```venue-card
+What to drink: High Society, £22
+Price: ££££, £20 to £24
+Opening times: From 5pm until late
+Live music: A band most nights
+Where: Rosewood, 252 High Holborn, WC1V 7EN · two minutes from Holborn
+Booking: ahead | On SevenRooms
+```
+
 **No.77 in the World's 50 Best Bars 2026**
 
-Gerald Scarfe's caricatures cover the walls, there is a real fire and about a thousand antiquarian books, and a live band plays most nights.
+Gerald Scarfe's caricatures cover the walls, and there is a real fire and about a thousand antiquarian books.
 
-**The current menu is called Heroes & Villains**, and each drink is printed as a matched pair, a Hero version and a Villain version of the same idea. Prices are **£20 to £24** (High Society £22, Hot-Air Balloon £24, Divided Kingdom £20), with 15% discretionary service.
-
-Open from 5pm until late. Book through SevenRooms. At the Rosewood, 252 High Holborn, WC1V 7EN, two minutes from Holborn.
+**The current menu is called Heroes & Villains**, and each drink is printed as a matched pair, a Hero version and a Villain version of the same idea. The Hot-Air Balloon is £24 and the Divided Kingdom £20, with 15% discretionary service.
 
 ![A cocktail on a bar counter](../../assets/articles/best-cocktail-bars-london/scarfes-bar.jpg)
 
@@ -174,13 +224,21 @@ Open from 5pm until late. Book through SevenRooms. At the Rosewood, 252 High Hol
 
 *££££ · 52 Stratton Street W1J 8LN · 5pm–1.30am, seven days*
 
+```venue-card
+What to drink: The five-course drink tasting menu
+Price: ££££
+Opening times: 5pm to 1.30am, every day
+Where: 52 Stratton Street, W1J 8LN
+Booking: ahead | By email
+```
+
 **No.79 in the World's 50 Best Bars 2025**; not in the 2026 top 100
 
 Erik Lorincz, formerly head bartender at the Savoy's American Bar, runs a basement room off Piccadilly.
 
-**The signature is a five-course drink tasting menu**, so you sit down for a sequence rather than ordering a round.
+The tasting menu is the signature, so you sit down for a sequence rather than ordering a round.
 
-**Open 5pm until 1.30am, every day of the week.** Booking and enquiries go through kwantmayfair@icloud.com.
+Booking and enquiries go through kwantmayfair@icloud.com.
 
 ![Two cocktails on yellow coasters on a wood bar](../../assets/articles/best-cocktail-bars-london/kwant.jpg)
 
@@ -198,6 +256,14 @@ Cheaper and later.
 
 *£££ · book by phone only · from 5pm daily*
 
+```venue-card
+What to drink: Whatever is on that day's menu
+Price: £££
+Opening times: From 5pm daily, later Fridays and Saturdays
+Where: 343 Cambridge Heath Road, E2 9RA · five minutes from Bethnal Green
+Booking: walk-in | Reservations by phone only, recommended
+```
+
 ![A bartender making drinks behind the bar, with customers seated along the counter, green glass bottles on the rail and shelves of spirits behind him](../../assets/articles/best-cocktail-bars-london/satans-whiskers-bar-counter.jpg)
 
 *Satan's Whiskers.*
@@ -206,21 +272,26 @@ Cheaper and later.
 
 **Taxidermy on the walls, hip-hop loud enough to talk over**, and a menu rewritten daily since it opened in late 2013.
 
-Walk-in guests are accepted, and reservations are recommended but not essential, but **reservations are taken by telephone only**.
-
-Open **from 5pm every day**, running later on Fridays and Saturdays. 343 Cambridge Heath Road, E2 9RA, five minutes from Bethnal Green.
-
 ### Coupette, Bethnal Green
 
 *£££ · £11–£15 · Sun–Thu 6pm–11.30pm, Fri–Sat 5pm–1am*
 
+```venue-card
+What to drink: The Champagne Piña Colada, £15
+Price: £££, £11 to £15
+Opening times: Sun to Thu 6pm to 11.30pm, Fri, Sat 5pm to 1am
+Cheapest: Sundays from 4pm, every drink £9
+Where: 423 Bethnal Green Road, E2 0AN
+Booking: easy | Online, by phone or by email
+```
+
 Calvados and apple run through the whole menu, in a corner site on Bethnal Green Road with a zinc bar and a lot of mirror.
 
-**Drinks are £11 to £15** with 13% discretionary service: the Caravela is £13, the Champagne Piña Colada £15 under a Coupette Legacy Cocktails heading, and a "Guilt Free" non-alcoholic list runs **£7**.
+Service is 13%, discretionary. The Caravela is £13, the piña colada is under a Coupette Legacy Cocktails heading, and a "Guilt Free" non-alcoholic list runs **£7**.
 
-**On Sundays** a "Biblio-Coupette" bartenders' book-club session runs from 4pm with **every drink at £9**.
+**On Sundays** a "Biblio-Coupette" bartenders' book-club session comes with the £9 drinks.
 
-It was **No.18 in the World's 50 Best Bars in 2018 and No.23 in 2019** and is no longer ranked. Bookings by Quandoo, OpenTable, phone or email. 423 Bethnal Green Road, E2 0AN.
+It was **No.18 in the World's 50 Best Bars in 2018 and No.23 in 2019** and is no longer ranked. Online bookings are on Quandoo or OpenTable.
 
 ![The corner frontage of Coupette in Bethnal Green](../../assets/articles/best-cocktail-bars-london/coupette.jpg)
 
@@ -230,13 +301,22 @@ It was **No.18 in the World's 50 Best Bars in 2018 and No.23 in 2019** and is no
 
 *£££ · £9–£16 · Mon–Sat 3pm–midnight, Sun 3pm–11pm*
 
+```venue-card
+What to drink: The Droplet, £13, or a whisky
+Price: £££, £9 to £16
+Happy hour: £7 cocktails, Mon to Thu before 6pm
+Opening times: 3pm to midnight, Sundays to 11pm
+Payment: Card only
+Where: 12 Old Compton Street, W1D 4TQ
+```
+
 **Two bars in one building**: a bright room upstairs for a quick drink before dinner, and a dark one downstairs with a long whisky list for after it.
 
-**Upstairs is £9 to £16**, downstairs £12 to £16. The Droplet is £13, the Carmen and the Chiffon £16, the Imperial Gimlet downstairs £14.
+**Upstairs is £9 to £16**, downstairs £12 to £16. The Carmen and the Chiffon £16, the Imperial Gimlet downstairs £14.
 
-> 💡 **£7 cocktails, Monday to Thursday before 6pm.** Named drinks, the Droplet and the Pippin among them, drop to £7 in that window, against £13 and £14 the rest of the time.
+> 💡 **The £7 list is a set of named drinks**, the Droplet and the Pippin among them, against £13 and £14 the rest of the time.
 
-**Downstairs has live jazz on Tuesdays 6–8pm and Sundays 6–9pm.** Card only, no cash, and 12.5% optional service which goes entirely to staff. 12 Old Compton Street, W1D 4TQ.
+**Downstairs has live jazz on Tuesdays 6–8pm and Sundays 6–9pm.** The 12.5% optional service goes entirely to staff.
 
 ![The blue frontage of Swift on Old Compton Street](../../assets/articles/best-cocktail-bars-london/swift.jpg)
 
@@ -246,21 +326,36 @@ It was **No.18 in the World's 50 Best Bars in 2018 and No.23 in 2019** and is no
 
 *£££ · classics from £15.50, house negroni £9.50*
 
+```venue-card
+What to drink: The house negroni, £9.50
+Price: £££, everything else from £15.50
+Good for: Bottled negronis to take away
+Where: 7 Old Compton Street, W1D 5JE
+Booking: walk-in | Bookings are open too
+```
+
 ![A red cocktail served without ice in a small stemmed glass, on a coaster printed with a large T on a marble counter, with steel shakers and shelves of bottles behind](../../assets/articles/best-cocktail-bars-london/bar-termini-marble-counter.jpg)
 
 *The house negroni, on the marble counter.*
 
 A tiny Italian counter bar on Old Compton Street, done as a Roman station bar, with an espresso machine at the front, a marble counter and waiter service. It is small enough that you should expect to wait.
 
-**Order the negroni.** The house build is £9.50, and there are four of them; everything else on the list starts at **£15.50**.
+**Order the negroni.** There are four of them.
 
 **The negronis are also sold bottled to take away**: Superiore, Rosato, Classico, Robusto, Terroir and an Old Fashioned, in 200ml at £16.25 and 700ml from £38.95, with nationwide delivery.
 
-Bookings are open and walk-ins welcome. 7 Old Compton Street, W1D 5JE. 14.5% discretionary service.
+Service is 14.5%, discretionary.
 
 ### Three Sheets, Soho and Dalston
 
 *£££ · Dalston Tue–Sun · Soho seven days*
+
+```venue-card
+Price: £££
+Dalston: 510b Kingsland Road, E8, Tuesday to Sunday
+Soho: 13 Manette Street, W1D, every day from the afternoon
+What to eat: Oysters with champagne, in Soho
+```
 
 ![A pink drink over one large ice cube with a raspberry on top, on a Three Sheets napkin next to a black menu on a marble counter](../../assets/articles/best-cocktail-bars-london/three-sheets-cocktail.jpg)
 
@@ -270,11 +365,18 @@ Bookings are open and walk-ins welcome. 7 Old Compton Street, W1D 5JE. 14.5% dis
 
 Brothers **Max and Noel Venning** run a short menu with **no theatre**: the drinks arrive without a speech.
 
-**Dalston came first, in 2016**, at 510b Kingsland Road, E8. Its menu is divided into **One, Two and Three Sheet sections by intensity**, so you order by how much you want the drink to do. Open Tuesday to Sunday.
+**Dalston came first, in 2016.** Its menu is divided into **One, Two and Three Sheet sections by intensity**, so you order by how much you want the drink to do.
 
-**Soho** is at **13 Manette Street, W1D 4AP**, just off Greek Street, and open in the afternoon until late, **seven days a week**. It does British oysters with champagne and a burger alongside the drinks.
+**Soho** (W1D 4AP) is just off Greek Street and open until late. It does British oysters with champagne and a burger alongside the drinks.
 
 ### A Bar with Shapes for a Name, Haggerston
+
+```venue-card
+What to drink: One of about a dozen, on a Bauhaus theme
+Price: £££
+Look for: The sign, which is three shapes
+Where: Haggerston
+```
 
 *£££*
 
@@ -290,35 +392,59 @@ Built on **Bauhaus principles down to the glassware**, with a menu of about a do
 
 *££ · 20 Broadway Parade · open Tue–Sat · 30% off 6–7pm*
 
+```venue-card
+What to drink: The Snickers Old Fashioned
+Price: ££, £10.50 to £12.50; mini drinks £7
+Happy hour: 30% off every drink, 6pm to 7pm
+Opening times: Tuesday to Saturday, 6pm to midnight
+Where: 20 Broadway Parade, Crouch End
+```
+
 ![A long concrete bar counter with stools along one side, black pendant lamps overhead, high tables with candles against a brick wall, and the street through the front window](../../assets/articles/best-cocktail-bars-london/little-mercies-bar-room.jpg)
 
 *Little Mercies, Crouch End.*
 
 A low-waste neighbourhood bar from the same family behind Three Sheets, built around house distillates, ferments and bottled spirits, and named **Sustainable Bar of the Year in 2022, 2023 and 2025**.
 
-The Snickers Old Fashioned, Moro Margarita and Rhubarb Negroni are the signatures, £10.50–£12.50, with £7 "mini drinks" for something smaller.
+The Snickers Old Fashioned, Moro Margarita and Rhubarb Negroni are the signatures, with "mini drinks" for something smaller.
 
-**Thirty per cent off every drink between 6 and 7pm, on every day they open.** The bar runs **6pm to midnight, Tuesday to Saturday, closed Sunday and Monday**.
+The happy hour runs **every day they open**.
 
 ### Half Cut Market, York Way
 
 *££ · 396 York Way N7 9LW · Tue–Sat only · restaurant first*
 
+```venue-card
+What to drink: Half Cut Martini, £10
+Price: ££; set menu £24 for two courses, Tue and Wed
+Opening times: Tue to Thu from 5pm, Fri and Sat from 4pm
+Kitchen: 5.30pm to 9.30pm
+Nearest station: Caledonian Road & Barnsbury
+Where: 396 York Way, N7 9LW
+```
+
 ![Half Cut's shopfront, with a blue fascia and awning, the name in orange neon in the window, and wooden folding tables and chairs on the pavement](../../assets/articles/best-cocktail-bars-london/half-cut-market-shopfront.jpg)
 
 *Half Cut Market's shopfront on York Way.*
 
-**This is a restaurant, wine bar and bottle shop, not a cocktail bar.** It earns a place here on price: the **Half Cut Martini is £10** and a vermouth and soda **£7**.
+**This is a restaurant, wine bar and bottle shop, not a cocktail bar.** It earns a place here on price: a vermouth and soda is **£7**.
 
 Around eighty low-intervention bottles to drink in or carry out, and a Konro-grilled seasonal menu. **Wine is available to take away any time they are open.**
 
-**Shop hours Tuesday and Wednesday 5–10pm, Thursday 5–10.30pm, Friday and Saturday 4–11pm. Closed Sunday and Monday.** The kitchen runs a narrower 5.30–9.30pm inside those. **A set menu on Tuesdays and Wednesdays is £24 for two courses, £28 for three.**
-
-Caledonian Road & Barnsbury is the nearest station.
+**It closes at 10pm on Tuesday and Wednesday, 10.30pm on Thursday and 11pm on Friday and Saturday, and stays shut on Sunday and Monday.** Three courses on the set menu are £28.
 
 ### Bar Crispin, Soho
 
 *££ · 19 Kingly Street · Mon–Sat noon–9.30pm, Sun 1pm–9pm*
+
+```venue-card
+What to drink: The olive oil negroni
+Price: ££
+Opening times: Noon to 9.30pm, Sundays 1pm to 9pm
+Best time: Before dinner
+Where: 19 Kingly Street, W1B 5PY · behind Liberty
+Booking: ahead | On OpenTable
+```
 
 ![Tall grey tables with black wire bar stools lined up along a banquette, set with wine glasses and candles, beside green-framed windows onto the street](../../assets/articles/best-cocktail-bars-london/bar-crispin-high-tables.jpg)
 
@@ -326,15 +452,23 @@ Caledonian Road & Barnsbury is the nearest station.
 
 A low-intervention wine bar with a short cocktail list of four drinks: an **olive oil negroni**, a burnt butter old fashioned, a tonka bean espresso martini and a citrus margarita.
 
-**It closes early**, at 9.30pm on weekdays and Saturdays and 9pm on Sunday, on a street where everything else runs to midnight. It suits the hour before dinner or instead of it.
+**It closes early**, on a street where everything else runs to midnight. It suits a drink instead of dinner too.
 
 **There is a 14-seat back room called the Green Room** and a terrace on Kingly Street itself, which is pedestrianised. It is part of the HAM Restaurants group, with a sibling Crispin in Spitalfields on White's Row.
-
-Booking through OpenTable. 19 Kingly Street, W1B 5PY, in the lane behind Liberty.
 
 ### Seed Library, Shoreditch
 
 *£££ · Wed–Thu & Sun 6pm–1am, Fri–Sat 5pm–2am · closed Mon–Tue*
+
+```venue-card
+What to drink: Short, low-alcohol drinks
+Price: £££
+Opening times: Wed, Thu, Sun 6pm to 1am; Fri, Sat 5pm to 2am
+Music: Vinyl DJs, Fridays and Saturdays
+Ages: Over-18s only
+Where: 100 Shoreditch High Street, E1
+Booking: walk-in | Tables for up to 15 on SevenRooms
+```
 
 ![A Seed Library x Mr Lyan sign on a patterned brick wall, beside steps up to a coffee shop entrance](../../assets/articles/best-cocktail-bars-london/seed-library-sign.jpg)
 
@@ -344,19 +478,25 @@ Ryan Chetiyawardana of Lyaness runs this stripped concrete basement, serving **s
 
 East London vinyl collective **Diggers Dozen** hold a residency every Friday and Saturday, playing jazz-laced disco-funk on two turntables and a Bozak mixer through a system specified for listening.
 
-**Closed Mondays and Tuesdays**, and open until 2am on Friday and Saturday. Walk-ins are accommodated; tables up to 15 through SevenRooms. Over-18s only.
+**Closed Mondays and Tuesdays.**
 
-In the basement of One Hundred Shoreditch, 100 Shoreditch High Street, E1 6JQ, two minutes from Shoreditch High Street station.
+In the basement of One Hundred Shoreditch (E1 6JQ), two minutes from Shoreditch High Street station.
 
 ### Happiness Forgets, Hoxton
 
 *£££ · from 5pm, every day*
 
+```venue-card
+Price: £££
+Opening times: From 5pm every day
+Size: About thirty people
+Where: 8-9 Hoxton Square, five minutes from Old Street
+Booking: hard | On its website; no chance of walking in on a Friday
+```
+
 A basement bar under Hoxton Square with low ceilings, low light and a short menu. Its own tagline is "Great Cocktails, No Wallies".
 
-**Open from 5pm every day.**
-
-Book through the widget on their site: the room holds about thirty people, and you will not walk into it on a Friday. At **8-9 Hoxton Square, N1 6NU**, with a basement entrance below a restaurant and only a pavement board at street level. Old Street is five minutes.
+The basement entrance (N1 6NU) is below a restaurant, with only a pavement board at street level.
 
 ![A pavement A-board outside Happiness Forgets in Hoxton Square](../../assets/articles/best-cocktail-bars-london/happiness-forgets.jpg)
 
@@ -366,9 +506,19 @@ Book through the widget on their site: the room holds about thirty people, and y
 
 *£££ · 129 City Road · live jazz*
 
-Historic cocktails in a basement off Old Street: Singapore Slings, Zombies and Charlie Chaplins rebuilt from the original specifications, at **£15 or so a drink**.
+```venue-card
+What to drink: A Singapore Sling or a Zombie
+Price: £££, about £15 a drink
+On top: £6 or £10 music cover, £15 an hour minimum spend
+Live jazz: Three sets a night
+Ages: Over-21s
+Where: 129 City Road, off Old Street
+Booking: ahead | None taken for 9.15pm to 11pm during live sets
+```
 
-Live jazz three sets a night, with a **music cover of £6 standard or £10 premium per person**, paid to the musicians, and a **minimum spend of £15 per person per hour**. No bookings between 9.15pm and 11pm during live sets. Over-21s.
+Historic cocktails in a basement off Old Street: Singapore Slings, Zombies and Charlie Chaplins rebuilt from the original specifications.
+
+The **music cover** is per person, £6 standard or £10 premium, and is paid to the musicians. The **minimum spend** is per person too.
 
 > The Carnaby Street site closed permanently in September 2025. Shoreditch is the one that trades.
 
@@ -380,17 +530,26 @@ Live jazz three sets a night, with a **music cover of £6 standard or £10 premi
 
 *££££ · 7-9 Slingsby Place · £14–£16 · Tue–Sat*
 
+```venue-card
+What to drink: Syracuse, £16, or Bergerac, £14
+Price: ££££, £14 to £16 plus a music charge
+Opening times: Tue, Wed from 3pm; Thu to Sat from noon
+Live music: Nightly
+Where: 7-9 Slingsby Place, WC2E
+Booking: ahead | On SevenRooms
+```
+
 ![A long curved bar with a lit upholstered front and a dark wood top, under globe pendant lights and a coffered ceiling, with glass shelves of bottles and ornaments behind](../../assets/articles/best-cocktail-bars-london/oriole-bar-counter.jpg)
 
 *Oriole, Covent Garden.*
 
-Live music nightly and a menu organised by continent: the current Eighth Edition runs sections headed Europe & Africa and onwards, and you order by where a drink comes from. It is a sibling of Nightjar and charges the same way, with **the musicians paid directly through a live-music charge**.
+The menu is organised by continent: the current Eighth Edition runs sections headed Europe & Africa and onwards, and you order by where a drink comes from. It is a sibling of Nightjar and charges the same way, with **the musicians paid directly through a live-music charge**.
 
-Drinks run **£14 to £16** (Syracuse £16, Bergerac £14, Kalahari Julep £15) with 13.5% discretionary service on top. Booking is through SevenRooms, shared with Nightjar Shoreditch.
+A Kalahari Julep is £15, with 13.5% discretionary service on top. The booking page is shared with Nightjar Shoreditch.
 
-**Closed Sunday and Monday.** Tuesday 3pm–11pm, Wednesday 3pm–midnight, Thursday noon–midnight, Friday and Saturday noon–1am.
+**Closed Sunday and Monday.** It shuts at 11pm on Tuesday, midnight on Wednesday and Thursday and 1am on Friday and Saturday.
 
-7-9 Slingsby Place, WC2E 9AB, down a flight of stairs off the courtyard behind St Martin's Lane.
+The bar (WC2E 9AB) is down a flight of stairs off the courtyard behind St Martin's Lane.
 
 ---
 
