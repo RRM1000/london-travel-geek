@@ -162,11 +162,19 @@ The rooms you can walk into off the street, most open round the clock.
 
 *Cranbourn Street, WC2H 7JH · Leicester Square 1 min · 24/7 · free entry*
 
+```venue-card
+Opening times: 24 hours, every day but Christmas Day
+Entry: Free, no membership
+Dress code: None
+Good for: Bars and shows without placing a bet
+Where: Cranbourn Street, WC2H 7JH · 1 min from Leicester Square
+```
+
 **A casino that works as a night out without placing a bet.** It runs to 80,000 square feet over seven floors: three casinos, nine bars, three roof terraces, Heliot Steak House, Chop Chop and Magic Mike Live in its own theatre.
 
 The Grand Casino fills the ground floor of a 1900 variety theatre, the original Minstrel's Gallery sixty feet above the tables, and **PokerStars LIVE takes the whole third floor** — noon to 6am on weekdays, straight through from Friday to Monday.
 
-**Open 24 hours a day, every day but Christmas Day**, no set dress code, electronic bets from 20p, free cloakrooms, directly above Leicester Square tube.
+Electronic bets start at 20p, and the cloakrooms are free.
 
 One of London's hidden bars is in the building: **Archive & Myth**, No.18 in the Top 50 Cocktail Bars 2026, is reached at your booking time through the Magic Mike Live entrance, by the door to the left of the lift. The [speakeasy guide](/articles/best-speakeasy-bars-london/) has it.
 
@@ -174,51 +182,85 @@ One of London's hidden bars is in the building: **Archive & Myth**, No.18 in the
 
 *5–6 Leicester Square, WC2H 7NA · Leicester Square 2 mins · 24/7 · free entry*
 
+```venue-card
+Opening times: 24/7
+Entry: Free, with ID after 9pm
+Dress code: Smart casual, no jacket required
+Good for: Poker and a sports bar around the clock
+Where: 5–6 Leicester Square, WC2H 7NA · 2 min from the station
+```
+
 **A Vegas-styled room.** Metropolitan Gaming's flagship spreads over three levels off the square, running blackjack, roulette, punto banco, slots and electronic games, with a poker room working cash games and tournaments around the clock.
 
 The bars include a **sports bar open 24/7**, a balcony bar over the square, and a Chinese kitchen.
 
-**Valid ID to enter after 9pm**, and photo ID in the daytime if you look under 25 — even if you only plan to visit a bar or the restaurant. Dress is smart casual, no jacket required.
+In the daytime you need photo ID if you look under 25, even if you only plan to visit a bar or the restaurant.
 
 ### Horizons Casino
 
 *1 Leicester Place, WC2H 7BP · Leicester Square 2 mins · tables 11am–6am*
 
-**Roulette from £2, baccarat and three-card poker from £5, blackjack from £10, slots from 1p.**
+```venue-card
+Opening times: Slots from 10am, live tables 11am–6am
+Entry: Free, no membership
+Dress code: Smart casual; no sportswear or football shirts
+Minimum bets: Roulette £2, blackjack £10, slots 1p
+Where: 1 Leicester Place, WC2H 7BP · 2 min from Leicester Square
+```
+
+**Baccarat and three-card poker start at £5.**
 
 It is an independent, smaller than its neighbours: roulette, baccarat, blackjack, three-card poker and Heads Up Hold'em, two late-night bars, a shisha terrace, and a restaurant cooking over open-fire charcoal with tables out on the square.
 
-**Slots open at 10am; live tables run 11am to 6am.** Free entry, no membership, photo ID if you look under 25. Smart casual, and it names what is refused: sportswear, football shirts, soiled clothing.
+Bring photo ID if you look under 25. Soiled clothing is refused as well.
 
 ### Grosvenor Casino The Rialto
 
 *3–4 Coventry Street, W1D 6BL · Piccadilly Circus 3 mins · 24 hours*
 
+```venue-card
+Opening times: 24 hours, live tables included
+Entry: Sign in with a passport or driving licence
+Good for: A live roulette table at 5am
+Where: 3–4 Coventry Street, W1D 6BL · 3 min from Piccadilly Circus
+```
+
 **A casino inside a Grade II listed theatre building.** The traditional décor survives: table games on the main floor within it, the electronic games climbing to a balcony, and a bar looking out over Coventry Street.
 
 Around forty slots include the £20,000 jackpot games, alongside Grosvenor's usual roulette, blackjack and electronic tables.
-
-**Open 24 hours with tables running 24 hours**, so you can sit at a live roulette table at 5am. Reception signs you in with a passport or driving licence.
 
 ### Genting Casino London Chinatown
 
 *93–107 Shaftesbury Avenue, W1D 5DY · Leicester Square 4 mins · 12pm–5am*
 
+```venue-card
+Opening times: 12pm–5am, live gaming from 1pm
+Entry: Signed in at reception
+Good for: Squeeze Baccarat
+Where: 93–107 Shaftesbury Avenue, W1D 5DY · 4 min from Leicester Square
+```
+
 **A baccarat-led room.** Alongside standard baccarat it deals **Squeeze Baccarat**, with blackjack, roulette, live e-tables and slots carrying a £10,000 jackpot.
 
 It is smaller and less theatrical than the Leicester Square casinos, on a stretch of Shaftesbury Avenue otherwise given to theatres and restaurants.
 
-**Doors open at noon but live gaming starts at 1pm**, so arriving early gets slots and electronics only. The late bar runs to 3am. Allow a few minutes at reception to be signed in.
+Arriving at noon gets you slots and electronics only. The late bar runs to 3am. Allow a few minutes at reception.
 
 ### Grosvenor Casino St Giles
 
 *262 Tottenham Court Road, W1T 7RG · Tottenham Court Road 2 mins · tables 12pm–6am*
 
-**The building is open 24 hours — but live gaming runs only from noon to 6am**, so between 6am and midday there are machines and no croupiers.
+```venue-card
+Opening times: 24 hours, live tables 12pm–6am
+Good for: Slots, live sport and sports betting
+Where: 262 Tottenham Court Road, W1T 7RG · 2 min from the station
+```
+
+Between 6am and midday there are machines and no croupiers.
 
 It is built around a ground-floor slots hall: exclusive games with jackpots up to £20,000, electronic roulette, live sport on big screens and self-service sports betting, all in one room.
 
-Food and drink on site, step-free access, and the station two minutes away.
+It has food and drink on site, and step-free access.
 
 ---
 
@@ -230,21 +272,33 @@ Two venues where poker is the main event.
 
 *150–162 Edgware Road, W2 2DT · Edgware Road 5 mins · 24 hours*
 
+```venue-card
+Opening times: 24 hours, live tables included
+Entry: No membership needed
+Good for: Poker, seven days a week
+Where: 150–162 Edgware Road, W2 2DT · 5 min from Edgware Road
+```
+
 **"The Vic" is Grosvenor's flagship poker room**, after a **£15 million refurbishment**. The poker room runs cash games and tournaments seven days a week and hosts the group's major events, including a £100,000 championship series and a progressive Royal Flush jackpot on the Hold'em cash tables.
 
 Away from the cards it is a full casino: roulette, blackjack, baccarat, electronic tables and **around 80 slot machines**, with its own restaurant and an outdoor terrace bar.
 
-**Open 24 hours with tables running the whole time**, no membership needed, and on-site parking.
+There is on-site parking.
 
 ### Genting Casino Stratford
 
 *Westfield Stratford City, E20 1ET · Stratford 5 mins · 24/7*
 
+```venue-card
+Opening times: 24/7
+Entry: No membership, but photo ID is scanned
+Good for: Poker, and £1 live roulette
+Where: Westfield Stratford City, E20 1ET · 5 min from Stratford
+```
+
 **By Genting's own claim, the biggest poker room in the country**, and the only room here nowhere near the West End. It was Aspers Casino Westfield before it became Genting.
 
 There are **150 slot machines**, roulette, blackjack, three-card poker, baccarat, Heads Up Hold'em and Perfect Pairs, plus **£1 live roulette and a low-stakes zone**. A sports betting shop sits inside it, along with two bars and live music weekly.
-
-**Open 24 hours and no membership needed**, but you must show valid photo ID at entry, and ID scanning operates here.
 
 ---
 
@@ -256,61 +310,95 @@ There are **150 slot machines**, roulette, blackjack, three-card poker, baccarat
 
 *30 Berkeley Street, W1J 8EH · Green Park 3 mins · 12pm–6am*
 
+```venue-card
+Opening times: 12pm–6am, live gaming from 1pm
+Entry: Signed in at reception
+Good for: Blackjack, roulette and baccarat in Mayfair
+Where: 30 Berkeley Street, W1J 8EH · 3 min from Green Park
+```
+
 **A Mayfair casino for over fifty years**, behind an unassuming Berkeley Street frontage. Blackjack, roulette, baccarat, three-card poker, slots and electronic gaming fill the main floor, with private gaming rooms behind it.
 
 There is a restaurant with a lounge bar alongside.
-
-**Doors at noon, live gaming from 1pm**, closing at 6am. Green Park is three minutes away. Allow time to be signed in at reception.
 
 ### The Colony Club
 
 *24 Hertford Street, W1J 7SA · Hyde Park Corner 6 mins · 12pm–6am*
 
+```venue-card
+Opening times: 12pm–6am
+Entry: The lounge bar needs no membership
+Good for: Teppanyaki, 6.30pm to 2am
+Where: 24 Hertford Street, W1J 7SA · 6 min from Hyde Park Corner
+```
+
 **A Mayfair gaming floor of polished marble and plush interiors**, running roulette, blackjack, baccarat and poker, with VIP tables and private rooms behind them.
 
-The rest of the building: a restaurant and a **teppanyaki bar**, both 6.30pm to 2am, and a lounge bar from 6.30pm until late with live DJs. **The lounge bar states plainly that membership is not required.**
-
-The casino floor opens at noon and closes at 6am.
+The rest of the building: a restaurant with the same hours as the **teppanyaki bar**, and a lounge bar from 6.30pm until late with live DJs.
 
 ### Metropolitan Mayfair
 
 *14 Old Park Lane, W1K 1ND · Hyde Park Corner 6 mins · 12pm–6am*
 
+```venue-card
+Opening times: 12pm–6am
+Entry: Free membership; Challenge 25 applies
+Good for: High stakes in a small room
+Where: 14 Old Park Lane, W1K 1ND · 6 min from Hyde Park Corner
+```
+
 **A high-stakes casino in a small room**, which calls itself London's newest luxury casino. It is built to feel private, with a terrace attached.
 
 Dining is at **Parlay**, reached through a crystal wall, with a bar for stepping away from the tables.
-
-**Open 12pm to 6am with free membership.** Challenge 25 applies.
 
 ### Park Lane Club
 
 *22 Park Lane, W1K 1BE · Hyde Park Corner 7 mins · from 2pm*
 
-**Open from 2pm and running past the 6am closing of the other Mayfair rooms.**
+```venue-card
+Opening times: From 2pm, past 6am
+Entry: Free membership; Challenge 25 applies
+Good for: Guests of the Hilton, who reach it indoors
+Where: 22 Park Lane, W1K 1BE · 7 min from Hyde Park Corner
+```
+
+**It closes later than the other Mayfair rooms.**
 
 **The club sits inside the Hilton London Park Lane, and hotel guests reach the casino from inside the hotel.** Above it are the hotel's sky bar and restaurants; below, a gaming floor with a menu designed to be eaten at the table.
 
-**It does not open until 2pm.** Free membership, Challenge 25, and parking in the Hilton.
+You can park in the Hilton.
 
 ### The Sportsman
 
 *16 Old Quebec Street, W1H 7AF · Marble Arch 1 min · 12pm–6am*
 
+```venue-card
+Opening times: 12pm–6am
+Entry: Free, no membership; Challenge 25 applies
+Dress code: Smart casual
+Where: 16 Old Quebec Street, W1H 7AF · 1 min from Marble Arch
+```
+
 **Las Vegas styling a minute from Marble Arch**: classic table games, slots, bars and a restaurant, plus **an outdoor terrace** for dining and drinks.
 
 Its slots club runs a monthly rewards programme.
-
-**Entry is free and, in its own words, you don't have to be a member.** Challenge 25 applies, dress is smart casual, and it is open noon to 6am beside Marble Arch station.
 
 ### Grosvenor Casino The Park Tower
 
 *101 Knightsbridge, SW1X 7RQ · Knightsbridge 2 mins · 24 hours*
 
+```venue-card
+Opening times: 24 hours, live gaming included
+Entry: Sign in with valid ID
+Good for: Eating above the gaming floor
+Where: 101 Knightsbridge, SW1X 7RQ · 2 min from Knightsbridge
+```
+
 Grosvenor calls it the home of serious gaming in a discreet yet relaxed environment.
 
 The **gallery-style restaurant overlooks the gaming floor**: you eat above the tables, not beside them.
 
-**Open 24 hours with live gaming 24 hours.** Step-free access, and reception signs you in with valid ID.
+It has step-free access.
 
 ---
 
@@ -320,7 +408,13 @@ The **gallery-style restaurant overlooks the gaming floor**: you eat above the t
 
 *1 Baker Street, W1U 8ED · Marble Arch or Bond Street, 6–8 mins · 11am–5am*
 
-**The only Grosvenor in this guide that does not run 24 hours**: it opens at 11am and shuts at 5am, so check before building a very late plan around it.
+```venue-card
+Opening times: 11am–5am
+Good for: A quieter club room, and poker
+Where: 1 Baker Street, W1U 8ED · 6–8 min from Marble Arch or Bond Street
+```
+
+**The only Grosvenor in this guide that does not run 24 hours**, so check the hours before building a very late plan around it.
 
 The floor splits in two: a main room with the usual roulette, blackjack and slots, and **a quieter club room** for regulars. There is a **poker room** and a restaurant arranged so you can eat while watching the main floor.
 
@@ -332,31 +426,48 @@ There is on-site parking at the Portman Square end of Baker Street.
 
 *79–81 Queensway, W2 4QH · Bayswater, next door · tables 12pm–6am*
 
+```venue-card
+Opening times: 24 hours, live tables 12pm–6am
+Food: Arabic-influenced restaurant, 6pm to 2am
+Where: 79–81 Queensway, W2 4QH · Next to Bayswater station
+```
+
 Grosvenor's own description makes the restaurant the draw, on an **Arabic-influenced menu**.
 
 It is a traditional room, not a modern one, with a **poker room** alongside the slots and live tables.
 
-**The hours split three ways: the building is open 24 hours, live tables run noon to 6am, and the restaurant serves 6pm to 2am.** Next door to Bayswater tube, with step-free access.
+It has step-free access.
 
 ### Grosvenor Casino Gloucester Road
 
 *4–18 Harrington Gardens, SW7 4LJ · Gloucester Road 2 mins · 24 hours*
 
+```venue-card
+Opening times: 24 hours, live tables included
+Food: Arabic-influenced menu
+Where: 4–18 Harrington Gardens, SW7 4LJ · 2 min from Gloucester Road
+```
+
 **"Exclusively for everyone" is the venue's own phrase.** A South Kensington room with an intimate bar and restaurant.
 
 The menu is Arabic-influenced, like Bayswater's, and eating and playing happen in the same space.
-
-**Open 24 hours with tables running 24 hours**, and two minutes from the station.
 
 ### Genting Casino Cromwell Road
 
 *43–45 Cromwell Road, SW7 2EF · South Kensington 5 mins · 12pm–5am*
 
+```venue-card
+Opening times: 12pm–5am, live tables from 2pm
+Entry: Signed in at reception
+Good for: A smoking terrace and live sport
+Where: 43–45 Cromwell Road, SW7 2EF · 5 min from South Kensington
+```
+
 **Formerly Forty Five Kensington**, a floor designed to feel spacious, not crowded.
 
 Roulette, blackjack, baccarat, three-card poker, slots and jackpot games, with a **lounge bar from 3pm**, a full restaurant, live sport and a **smoking terrace**.
 
-**Doors at noon, but live tables do not start until 2pm**, so an early evening plan works and an early afternoon one does not. It sits between the Natural History Museum and the V&A.
+The late start at the tables means an early evening plan works and an early afternoon one does not. It sits between the Natural History Museum and the V&A.
 
 ---
 
@@ -368,9 +479,16 @@ Two Mayfair clubs you cannot walk into.
 
 *5 Hamilton Place, W1J 7ED · Hyde Park Corner 4 mins · members and their guests*
 
+```venue-card
+Opening times: Any hour of the day or night
+Entry: Members and their guests only
+Games: Roulette, blackjack and three-card poker
+Where: 5 Hamilton Place, W1J 7ED · 4 min from Hyde Park Corner
+```
+
 **A members-only gambling club for the premium player — the club's own description.** It occupies a Georgian house on a quiet corner off Park Lane.
 
-**Sixteen tables fill the main floor**, running roulette, blackjack and three-card poker, with private gaming rooms behind them and a fine-dining restaurant for time away from the tables. Gaming is available at any hour of the day or night.
+**Sixteen tables fill the main floor**, running roulette, blackjack and three-card poker, with private gaming rooms behind them and a fine-dining restaurant for time away from the tables.
 
 You cannot decide to go on the night: members book, and nobody walks in off Hamilton Place.
 
@@ -378,9 +496,16 @@ You cannot decide to go on the night: members book, and nobody walks in off Hami
 
 *27–28 Curzon Street, W1J 7TJ · Green Park 7 mins · members and their guests*
 
+```venue-card
+Entry: Members and their guests only
+Games: Baccarat, blackjack and roulette
+Good for: Gaming on a rooftop terrace
+Where: 27–28 Curzon Street, W1J 7TJ · 7 min from Green Park
+```
+
 **Private salons run baccarat, blackjack and roulette**, and **gaming is also available on an open-air rooftop terrace**.
 
-There is a bar doing cocktails and small bites, and a dining room for members and their guests. Over-18s and members only.
+There is a bar doing cocktails and small bites, and a dining room for members and their guests.
 
 ---
 
