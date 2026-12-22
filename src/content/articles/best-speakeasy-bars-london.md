@@ -75,17 +75,33 @@ Two judged awards for 2026 reach London's hidden bars. The Top 50 Cocktail Bars 
 
 *£££ · Hippodrome Casino, Cranbourn Street, WC2H 7JH · No.18, Top 50 Cocktail Bars 2026 · Cited by 5 sources · [book a table](https://www.sevenrooms.com/explore/archiveandmythhippodromecasino/reservations/create/search/)*
 
+```venue-card
+The way in: The Magic Mike Live entrance, then downstairs
+Price: £££
+Look out for: Guest shifts and one-night tastings
+Booking: ahead | You arrive at your booking time
+Button: Book a table | https://www.sevenrooms.com/explore/archiveandmythhippodromecasino/reservations/create/search/
+```
+
 **The highest-placed hidden bar in the Top 50 Cocktail Bars 2026.** The bar's own directions: at your booking time, use the **Magic Mike Live entrance to the Hippodrome off Cranbourn Street**, go through the door to the left of the lift and head downstairs.
 
 ![The bar at Archive & Myth, a long backlit counter with red-cushioned stools against a brick wall, under rows of spotlights](../../assets/articles/best-speakeasy-bars-london/archive-and-myth-bar.jpg)
 
 *The bar at Archive & Myth.*
 
-DesignMyNight calls it "a secret within a secret", and one Reddit verdict is that the drinks "are on the pricier side". The bar runs guest shifts and one-night tastings with their own prices.
+DesignMyNight calls it "a secret within a secret", and one Reddit verdict is that the drinks "are on the pricier side". The guest shifts and tastings have their own prices.
 
 ### The Spy Bar, Whitehall — the old War Office's rooms 006 and 007
 
 *££££ · Raffles London at The OWO, SW1A 2BX · No.43, Top 50 Cocktail Bars 2026 · CLASS Bar Manager of the Year 2026 · Cited by 4 sources · [the bar's site](https://www.raffles.com/london/experiences/spy-bar-tasting-experience/)*
+
+```venue-card
+The way in: A door marked with a tiny 007
+What to drink: A martini, or the Vesper
+Price: ££££; guided tasting £150 a head
+Opening times: Tuesday to Saturday, from 5pm
+Button: Visit the bar's site | https://www.raffles.com/london/experiences/spy-bar-tasting-experience/
+```
 
 **The only hidden bar among the 2026 CLASS winners**: Sotiris Konomi, who runs it, is the 2026 Bar Manager of the Year. Raffles places it "in the secret corridors" of the Old War Office, in rooms 006 and 007. Time Out, which puts it first of fifteen secret bars, found it "behind a door marked with a tiny 007" in the basement.
 
@@ -93,13 +109,21 @@ DesignMyNight calls it "a secret within a secret", and one Reddit verdict is tha
 
 *Martinis at The Spy Bar.*
 
-The order is a martini: The OWO's own line is "descend to The Spy Bar for a secret Martini", and Time Out names the Vesper. A guided Spy Bar tasting is £150 a head.
-
-**Open Tuesday to Saturday from 5pm.** Closed Sunday and Monday.
+The order is a martini: The OWO's own line is "descend to The Spy Bar for a secret Martini", and Time Out names the Vesper.
 
 ### Opium, Chinatown — the jade door
 
 *£££ · 15-16 Gerrard Street, W1D 6JE · No.46, Top 50 Cocktail Bars 2026 · #4 of 11, Time Out · Cited by 9 sources · [book a table](https://www.sevenrooms.com/explore/opiumchinatown/reservations/create/search/)*
+
+```venue-card
+The way in: A jade door near Chinatown's main gate
+Price: £££, cocktails £15 to £19
+Happy hour: Classics £10, 5pm to 7pm every day
+Opening times: From 5pm until late, every day
+What to eat: Dim sum
+Booking: ahead | Online, or walk in
+Button: Book a table | https://www.sevenrooms.com/explore/opiumchinatown/reservations/create/search/
+```
 
 Opium's own directions are "Find our hidden jade door" on Gerrard Street; Time Out places the door close to Chinatown's main gate. Behind it are **three cocktail bars** inspired by 1920s Shanghai, with dim sum from the kitchen.
 
@@ -107,23 +131,28 @@ Opium's own directions are "Find our hidden jade door" on Gerrard Street; Time O
 
 *One of Opium's three bars.*
 
-Cocktails run **£15 to £19**. **Classic Hour, 5pm to 7pm every day, puts every classic at £10.** Nine sources name it, the most of any award-listed hidden bar, from Time Out and SquareMeal to The Nudge and Secret London.
-
-**Open every day from 5pm until late.** Book through the bar's site.
+The happy hour is called **Classic Hour**. Nine sources name it, the most of any award-listed hidden bar, from Time Out and SquareMeal to The Nudge and Secret London.
 
 ### SOMA Soho, Piccadilly Circus — the unmarked door on Denman Street
 
 *£££ · 14 Denman Street, W1D 7HJ · No.48, Top 50 Cocktail Bars 2026 · Cited by 4 sources · [the bar's site](https://soma.london/soho/)*
 
-Through an unmarked door, you descend the stairs from Denman Street to a stainless steel counter, with curtained walls leading to a snug at one end and a lounge at the other, and cocktails built on flavours from the Indian subcontinent. GQ named it Best Bar at its 2022 Food & Drink Awards.
+```venue-card
+The way in: An unmarked door, then down the stairs
+What to drink: Cocktails with flavours of the Indian subcontinent
+Price: £££
+Opening times: To 1am Mon, Tue; 2am Wed, Thu; 3am Fri, Sat; 10.30pm Sun
+Booking: walk-in | A few tables book, then a first-in-line queue
+Button: Visit the bar's site | https://soma.london/soho/
+```
+
+Through an unmarked door, you descend the stairs from Denman Street to a stainless steel counter, with curtained walls leading to a snug at one end and a lounge at the other. GQ named it Best Bar at its 2022 Food & Drink Awards.
 
 ![SOMA Soho's long stainless steel counter with wooden stools, globe pendant lights and dark curtained walls](../../assets/articles/best-speakeasy-bars-london/soma-soho-counter.jpg)
 
 *The counter at SOMA Soho.*
 
 The music changes with the hour: jazz early in the evening, Golden Age hip hop after that. A second SOMA under the DLR at Canary Wharf is not a hidden bar.
-
-**A limited number of tables can be booked; after that it is a first-in-line queue.** Open until 1am Monday and Tuesday, 2am Wednesday and Thursday, 3am Friday and Saturday, and 10.30pm on Sunday.
 
 ---
 
@@ -135,31 +164,60 @@ These five are named most often, across editorial lists, blogs and Reddit alike.
 
 *££ · 29A Wentworth Street, E1 7TB · #8 of 11, Time Out · Cited by 13 sources · [booking enquiry](https://discountsuitcompany.co.uk/booking-enquiries/)*
 
+```venue-card
+Price: ££
+Opening times: From 5pm, Saturdays from 2pm
+Closes: Midnight Sun to Wed, 1am Thu, 2am Fri and Sat
+Music: Northern Soul and vintage rock 'n' roll
+Booking: ahead | Send an enquiry for the weekend
+Button: Send a booking enquiry | https://discountsuitcompany.co.uk/booking-enquiries/
+```
+
 ![A long wooden bar with drawer fronts and iron hooks, bentwood stools, bare brick walls and old ceiling joists, with leather armchairs at the back of the room](../../assets/articles/best-cocktail-bars-london/discount-suit-company-bar-room.jpg)
 
 *Discount Suit Company.*
 
 **Named by thirteen sources, joint most of any hidden bar in this guide**, and the most recommended name in r/london's 2025 thread on speakeasies. It opened in January 2014 in a former suit tailor's store room; Time Out describes it as "hidden away under one of the many clothiers" around Petticoat Lane.
 
-Inside it is a low room of bare brick and old joists, with classically inspired cocktails to a soundtrack the bar gives as Northern Soul and vintage rock 'n' roll.
+Inside it is a low room of bare brick and old joists, with classically inspired cocktails.
 
-**Send a booking enquiry for the weekend:** the Reddit verdict is that it "ended getting a bit too busy". It opens at 5pm every day except Saturday, when it opens at 2pm, and closes at midnight Sunday to Wednesday, 1am Thursday and 2am Friday and Saturday.
+The Reddit verdict on weekends is that it "ended getting a bit too busy".
 
 ### Nightjar, Old Street — the door beside the KFC
 
 *£££ · 129 City Road, EC1V 1JB · #3 of 11, Time Out · Cited by 13 sources · [book a table](https://www.sevenrooms.com/explore/nightjarshoreditch/reservations/create/search/)*
 
+```venue-card
+The way in: Dark wooden doors beside the KFC
+What to drink: Singapore Sling, £15
+Price: £££, cocktails £15 to £22
+Live music: Every night from 9pm, with a cover charge
+Groups: Up to 20, Sunday to Thursday only
+Booking: ahead | Recommended; walk-ins are taken
+Button: Book a table | https://www.sevenrooms.com/explore/nightjarshoreditch/reservations/create/search/
+```
+
 ![A plain pair of dark wooden doors with a small brass bird plaque, beside a KFC on City Road, under three floors of yellow-brick flats](../../assets/articles/best-speakeasy-bars-london/nightjar-door.jpg)
 
 *Nightjar on City Road. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Nightjar,_Shoreditch,_EC1_-_2026-07-12.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Thirteen sources, level with Discount Suit Company.** The door is a pair of dark wooden doors with a small brass nightjar on them, next to a KFC, and the bar is in the basement. The menu runs by era, pre-Prohibition to modern: a Singapore Sling at £15, a Charlie Chaplin at £15, an El Presidente at £17, and **cocktails at £15 to £22** in all.
+**Thirteen sources, level with Discount Suit Company.** The door is a pair of dark wooden doors with a small brass nightjar on them, next to a KFC, and the bar is in the basement. The menu runs by era, pre-Prohibition to modern: a Charlie Chaplin is £15 and an El Presidente £17.
 
-**Live jazz, blues, swing and funk every night from 9pm**, with a cover charge that goes to the musicians. Walk-ins are taken, but Nightjar recommends booking, and groups of up to 20 are accepted Sunday to Thursday only.
+The music is **jazz, blues, swing and funk**, and the cover charge goes to the musicians.
 
 ### The Mayor of Scaredy Cat Town, Spitalfields — through the fridge
 
 *££ · The Breakfast Club, 12-16 Artillery Lane, E1 7LS · #9 of 11, Time Out · Cited by 11 sources · [book a table](https://www.sevenrooms.com/explore/thebreakfastclub/reservations/create/search/?venues=themayorofscaredycattown)*
+
+```venue-card
+The way in: Through the fridge; ask for the Mayor
+Price: ££
+Opening times: From 5pm, Saturdays from noon
+Closes: 11pm Sun to Wed, midnight Thu to Sat
+Best time: Saturday, for the boozy brunch
+Booking: easy | Book or walk in
+Button: Book a table | https://www.sevenrooms.com/explore/thebreakfastclub/reservations/create/search/?venues=themayorofscaredycattown
+```
 
 The bar's address line on its own page reads "Through the fridge…": you walk into The Breakfast Club café on Artillery Lane and the bar is behind a door built to look like a big SMEG fridge, as Time Out puts it. The Reddit advice, from 2022, still holds: go in and ask for the Mayor.
 
@@ -167,7 +225,7 @@ The bar's address line on its own page reads "Through the fridge…": you walk i
 
 *The basement at The Mayor of Scaredy Cat Town.*
 
-The basement is candlelit. **Saturdays open at noon with a boozy brunch**; every other day it opens at 5pm, until 11pm Monday to Wednesday and Sunday and midnight Thursday to Saturday.
+The basement is candlelit.
 
 Eleven sources name it, more than any other bar that is hidden behind another business.
 
@@ -175,19 +233,38 @@ Eleven sources name it, more than any other bar that is hidden behind another bu
 
 *£££ · Chelsea Cloisters, Sloane Avenue, SW3 · Cited by 8 sources · [the bar's site](https://www.barts-london.com/)*
 
+```venue-card
+The way in: An unmarked black door, with a password
+Price: £££, cocktails £15 to £17
+Opening times: From 5pm, closed Mondays
+Closes: 1am Tue, Wed; 2am Thu; 2.30am Fri, Sat; midnight Sun
+Ages: Over-21s only
+Dress code: Smart casual, no sportswear
+Booking: ahead | Walk-ins from 11pm, Thursday to Saturday
+Button: Visit the bar's site | https://www.barts-london.com/
+```
+
 **The only bar on this page that asks for a password.** Barts' own story sends you to "an unmarked black door at the back of the building on the ground floor" of Chelsea Cloisters, an apartment block off Sloane Avenue, dressed inside as a 1920s gangster's Chicago flat. "To gain entry, you'll need the password, whispered only to those in the know."
 
 ![The bar room at Barts, with fringed lampshades, framed pictures covering the ceiling, patterned armchairs and a doorway to a garden at the back](../../assets/articles/best-speakeasy-bars-london/barts-bar-room.jpg)
 
 *Inside Barts.*
 
-Cocktails arrive in antique books and cigar boxes, at **£15 to £17**, with alcohol-free versions at £12. At the back is the Agave Garden, covered and heated.
+Cocktails arrive in antique books and cigar boxes, with alcohol-free versions at £12. At the back is the Agave Garden, covered and heated.
 
-**Closed Monday.** Open from 5pm, until 1am Tuesday and Wednesday, 2am Thursday, 2.30am Friday and Saturday and midnight Sunday. Over-21s only, and the bar asks for smart-casual dress with no sportswear. On Thursday to Saturday nights from 11pm the late "Speakeasy Sundowners" take walk-ins who give the password at the door.
+The late "Speakeasy Sundowners" take walk-ins who give the password at the door.
 
 ### Experimental Cocktail Club, Chinatown — upstairs from Gerrard Street
 
 *£££ · 13a Gerrard Street, W1D 5PS · #6 of 11, Time Out · Cited by 7 sources · [the bar's site](https://www.experimentalgroup.com/explore-experimental-cocktail-club)*
+
+```venue-card
+The way in: An unmarked door, then up the stairs
+Price: £££
+Music: Acoustic, then vinyl, then deep house
+Booking: walk-in | Half the room is kept back, says Time Out
+Button: Visit the bar's site | https://www.experimentalgroup.com/explore-experimental-cocktail-club
+```
 
 The London branch of the Paris bar that opened in 2007. Stylist describes "a discreet, unmarked door" on Gerrard Street and stairs up to a room designed by Dorothée Meilichzon to look plucked from the 1920s, across three floors of an old townhouse by Time Out's account.
 
@@ -195,7 +272,7 @@ The London branch of the Paris bar that opened in 2007. Stylist describes "a dis
 
 *The back bar at Experimental Cocktail Club.*
 
-The evening runs from an acoustic set to vinyl to deep house as it gets later. **Time Out says half the room is kept back for walk-ins**, so a booking is worth having but not essential; reservations go to reservation@chinatownecc.com or through the group's site.
+A booking is worth having but not essential; reservations go to reservation@chinatownecc.com or through the group's site.
 
 ---
 
@@ -207,19 +284,37 @@ The evening runs from an acoustic set to vinyl to deep house as it gets later. *
 
 *££ · 489 Hackney Road, E2 9ED · #10 of 15, Time Out · Cited by 6 sources · [the bar's site](https://www.naturalphilosopher.co.uk/)*
 
+```venue-card
+The way in: Through The MacSmiths Repair Shop
+Price: ££, every cocktail £13
+Happy hour: Pickle cocktails £10 before 10pm
+Opening times: Wed, Thu 6pm to 11pm; Fri 6pm, Sat 4pm, to 1am
+Booking: walk-in | Booking recommended
+Button: Visit the bar's site | https://www.naturalphilosopher.co.uk/
+```
+
 ![A black shopfront signed The MacSmiths, 489 Hackney Rd, with a small Natural Philosopher cocktail bar sign in the window, under a brick terrace](../../assets/articles/best-speakeasy-bars-london/natural-philosopher-macsmiths.jpg)
 
 *The MacSmiths on Hackney Road. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Natural_Philosopher,_Bethnal_Green,_E2.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 "Enter through The MacSmiths Repair Shop", the bar says, and the front on Hackney Road is still the repair shop's. Behind it is a low-lit cocktail and whisky bar.
 
-**Every house cocktail, classic and freezer martini is £13.** Before 10pm, every day, the Pickleback Sour, Pickle Martini and Pickle Marg are **£10**, and on Thursdays drams from the "odd bins" shelf are £5.
+The £13 price covers every house cocktail, classic and freezer martini. The pickle cocktails are the Pickleback Sour, Pickle Martini and Pickle Marg, and on Thursdays drams from the "odd bins" shelf are £5.
 
-**Open Wednesday to Saturday only**: 6pm to 11pm Wednesday and Thursday, 6pm to 1am Friday, 4pm to 1am Saturday. Closed Sunday to Tuesday. Walk-ins are welcome; booking is recommended.
+**Closed Sunday to Tuesday.**
 
 #### The Vault at Milroy's, Soho — behind the bookcase
 
 *£££ · Milroy's of Soho, 3 Greek Street, W1D 4NX · #4 of 15, Time Out · Cited by 4 sources · [the bar's site](https://milroysofsoho.com/pages/the-vault)*
+
+```venue-card
+The way in: Through the bookcase, at the back of the shop
+What to drink: Whisky, or a cocktail made with it
+Price: £££
+On some nights: Jazz
+Booking: ahead | On Milroy's website
+Button: Visit the bar's site | https://milroysofsoho.com/pages/the-vault
+```
 
 ![The blue shopfront of Milroy's of Soho on Greek Street, with Whisky Shop and Whisky Bar painted on the fascia and bottles in the window, under a four-storey brick house](../../assets/articles/best-speakeasy-bars-london/milroys-of-soho.jpg)
 
@@ -227,11 +322,20 @@ The evening runs from an acoustic set to vinyl to deep house as it gets later. *
 
 Milroy's, a whisky shop established in 1964, keeps its bar under the shop, and Milroy's own page for it is headed "Through the bookcase, Soho". Time Out describes the bookcase as "unassuming", at the rear of the shop, with stairs down to a small basement where the cocktails are made from potent spirits, whisky included.
 
-Milroy's lists jazz nights, a seasonal menu and private hire for the room. **Book through Milroy's site.**
+Milroy's lists a seasonal menu and private hire for the room.
 
 #### Supermax, King's Cross — under a pizzeria
 
 *££ · 14-18 Handyside Street, N1C 4DN · Cited by 3 sources · [book a table](https://bookings.designmynight.com/book?venue_id=5f283807d4ea515f642871d3&source=partner)*
+
+```venue-card
+The way in: Through Happy Face Pizza
+Price: ££, cocktails £9 until 7pm
+Opening times: Wed, Thu 5pm to midnight; Fri, Sat 5pm to 1am
+Later on: Disco
+Booking: easy | Book or walk in
+Button: Book a table | https://bookings.designmynight.com/book?venue_id=5f283807d4ea515f642871d3&source=partner
+```
 
 ![The glazed front of Happy Face pizzeria on Handyside Street, pink-framed windows with a hanging Pizza sign and a menu board by the door](../../assets/articles/best-speakeasy-bars-london/supermax-happy-face.jpg)
 
@@ -239,15 +343,22 @@ Milroy's lists jazz nights, a seasonal menu and private hire for the room. **Boo
 
 "A late-night cocktail and disco spot in King's Cross hidden beneath Happy Face Pizza", in the bar's own words: the door you want is the pizzeria's. DesignMyNight files it with London's hidden basement bars and The Handbook with its secret underground drinking spots.
 
-**Aperitivo hour puts cocktails at £9 until 7pm**, the cheapest standing price of any bar on this page. Later it is a disco bar.
-
-**Open Wednesday to Saturday only:** 5pm to midnight Wednesday and Thursday, 5pm to 1am Friday and Saturday.
+The aperitivo hour price is **the cheapest standing price of any bar on this page**.
 
 ### Hidden inside a hotel
 
 #### Blind Spot, Covent Garden — inside St Martins Lane
 
 *£££ · St Martins Lane hotel, WC2N 4HX · Cited by 6 sources · [the bar's site](https://morgansoriginals.com/st-martins-lane/restaurants-bars/blind-spot/)*
+
+```venue-card
+The way in: Through the hotel, with no sign on the street
+Price: £££
+Happy hour: Second cocktail free, 5pm to 7pm, Tue to Thu
+Opening times: Tue to Thu 5pm to 1am, Fri and Sat to 2am
+Booking: ahead | On the hotel's website
+Button: Visit the bar's site | https://morgansoriginals.com/st-martins-lane/restaurants-bars/blind-spot/
+```
 
 The hotel calls it "a secret bar", and a Reddit user says "it's not signposted or visible from the street". The menu is a trip round the world, from Harare to Turin and Havana.
 
@@ -257,17 +368,22 @@ The hotel calls it "a secret bar", and a Reddit user says "it's not signposted o
 
 Six sources name it, including The Handbook, London x London, The Sauce and Devour Tours.
 
-**Open Tuesday to Thursday 5pm to 1am and Friday and Saturday 5pm to 2am; closed Sunday and Monday.** The second cocktail is free from 5pm to 7pm, Tuesday to Thursday. Book through the hotel's site.
-
 #### Sibin, Westminster — inside the Great Scotland Yard Hotel
 
 *£££ · Great Scotland Yard Hotel, 3-5 Great Scotland Yard, SW1A 2HN · Cited by 3 sources · [the bar's site](https://www.hyattrestaurants.com/en/london/bar/sibin-speakeasy-cocktail-bar)*
 
-The hotel calls it "a clandestine haven" for heritage whiskies, wines and Champagnes. The current menu is titled "Tales from a Speakeasy", and the bar runs cocktail masterclasses and live music.
+```venue-card
+The way in: Inside the Great Scotland Yard Hotel
+What to drink: Heritage whiskies
+Price: £££
+On some nights: Masterclasses and live music
+Booking: ahead | On the hotel's website
+Button: Visit the bar's site | https://www.hyattrestaurants.com/en/london/bar/sibin-speakeasy-cocktail-bar
+```
+
+The hotel calls it "a clandestine haven" for heritage whiskies, wines and Champagnes. The current menu is titled "Tales from a Speakeasy", and the masterclasses are in cocktails.
 
 DesignMyNight, The Handbook and The Sauce name it, the last as one of ten secret speakeasies.
-
-**Book through the hotel's site.**
 
 ### Behind a false front
 
@@ -275,15 +391,21 @@ DesignMyNight, The Handbook and The Sauce name it, the last as one of ten secret
 
 *£££ · 310c Earls Court Road, SW5 9BA · #11 of 11, Time Out · Cited by 5 sources · [the bar's site](https://www.evansandpeel.com/)*
 
+```venue-card
+The way in: The intercom, then the detective's office
+Price: £££
+Inside: A Prohibition-era basement den
+Booking: ahead | On its website
+Button: Visit the bar's site | https://www.evansandpeel.com/
+```
+
 The bar presents itself as "a highly renowned Detective duo who operate from our hidden Agency": the street door on Earls Court Road leads to a detective's office, and the bar is behind it. Time Out describes an intercom at the door and "a dapper chap behind a desk" inside it.
 
 ![The basement bar at Evans & Peel seen past a red velvet curtain, with candlelit tables, stools along a wooden counter and a tiled floor](../../assets/articles/best-speakeasy-bars-london/evans-and-peel-basement.jpg)
 
 *Inside Evans & Peel Detective Agency.*
 
-Inside it is a basement done as a Prohibition-era den, and the drinks list is a "cocktail notebook".
-
-**Book through the bar's site.**
+The drinks list is a "cocktail notebook".
 
 ### Behind an unmarked door
 
@@ -291,15 +413,23 @@ Inside it is a basement done as a Prohibition-era den, and the drinks list is a 
 
 *£££ · 8 Broadwick Street, W1F 8HN · Cited by 4 sources · [book a table](https://www.designmynight.com/london/bars/soho/basement-sate?tab=bookings)*
 
+```venue-card
+The way in: The red door, then downstairs
+What to drink: Provence, £13, or Tongue Twister, £15
+Price: £££, cocktails £13 to £15
+Booking: walk-in | Book for Friday and Saturday
+Button: Book a table | https://www.designmynight.com/london/bars/soho/basement-sate?tab=bookings
+```
+
 "You won't spot us from the street", the bar says: look for **the red door at 8 Broadwick Street** and go downstairs. It is a low-lit, candlelit room of leather seats.
 
 ![A row of cocktails on a glass table in front of a green buttoned-leather sofa at Basement Sate](../../assets/articles/best-speakeasy-bars-london/basement-sate-cocktails.jpg)
 
 *Cocktails at Basement Sate.*
 
-The seasonal list runs **£13 to £15**: a Provence of vodka, lavender, cucumber and mint at £13, a Tongue Twister of hibiscus mezcal, Lapsang Souchong tequila and Sichuan pepper at £15, and ten alcohol-free cocktails at £11.
+On the seasonal list, Provence is vodka, lavender, cucumber and mint, and Tongue Twister is hibiscus mezcal, Lapsang Souchong tequila and Sichuan pepper. There are ten alcohol-free cocktails at £11.
 
-**Walk-ins are taken every night; book for Friday and Saturday**, because the room is small.
+**It fills up on Friday and Saturday** because the room is small.
 
 ---
 
