@@ -111,78 +111,117 @@ Hakata-style shops ask how firm you want your noodles. Kanada-Ya offers *yawa* (
 
 *££ · Covent Garden · 4 min from Covent Garden*
 
+```venue-card
+What to order: Origin Tonkotsu, £16.60
+Price: Bowls £16.50 to £20.95
+Vegan: Spicy Yuzu, £16.95
+Where: St Giles, 4 min from Covent Garden; also Piccadilly
+Booking: nobookings | At St Giles; Piccadilly takes them
+Button: Book Piccadilly | https://www.sevenrooms.com/explore/kanadayapiccadilly/reservations/create/search/
+```
+
 Kanada-Ya has two central branches: 64 St Giles High Street, WC2H 8DA, and 3 Panton Street, SW1Y 4DL. The group was founded in Yukuhashi, Japan, in 2009, and the menu is built around **tonkotsu**. Orders at St Giles go through a QR code on the table.
 
 ![A queue along the pavement outside Kanada-Ya on St Giles High Street](../../assets/articles/late-night-eating-london/kanada-ya-queue.jpg)
 *Kanada-Ya on St Giles High Street.*
 
-The **Origin Tonkotsu (£16.60)** is pork bone broth with chashu pork belly, spring onion and wood ear fungus. **Tonkotsu X (£16.50)**, on the London menu only, mixes pork and corn-fed chicken bone broths and finishes with yuzu-shoyu. The **Truffle (£20.95)** adds porcini truffle paste and white truffle oil over pork loin. **Vegan Spicy Yuzu (£16.95)** is the vegan bowl, and the brothless **Tofu Abura Soba (£16.95)** and **Pork Belly Abura Soba (£17.95)** are thick egg noodles in sesame sauce with a very soft poached egg. A marinated egg is £2.50 extra.
+The **Origin Tonkotsu** is pork bone broth with chashu pork belly, spring onion and wood ear fungus. **Tonkotsu X (£16.50)**, on the London menu only, mixes pork and corn-fed chicken bone broths and finishes with yuzu-shoyu. The **Truffle (£20.95)** adds porcini truffle paste and white truffle oil over pork loin. **Vegan Spicy Yuzu (£16.95)** is the vegan bowl, and the brothless **Tofu Abura Soba (£16.95)** and **Pork Belly Abura Soba (£17.95)** are thick egg noodles in sesame sauce with a very soft poached egg. A marinated egg is £2.50 extra.
 
-**St Giles takes no reservations; Piccadilly takes them through SevenRooms.** Pick *barikata*, the firmest setting, which the menu recommends.
+Pick *barikata*, the firmest setting, which the menu recommends.
 
 **The venue's site:** [kanada-ya.com](https://www.kanada-ya.com/)
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/explore/kanadayapiccadilly/reservations/create/search/)
 
 ### Monohon Ramen
 
 *££ · Shoreditch · 7 min from Old Street · walk-in only*
 
-Ian Wheatley left an office job, worked six months at Ippudo and launched Monohon as a pop-up in the summer of 2015 before taking the shop at 102 Old Street. It seats 32. The noodles are made in the kitchen every day from Japanese flour, and the pork broth is boiled for a whole day with kelp and shiitake.
+```venue-card
+What to order: Shouyu Tonkotsu, or brothless Abura Soba
+Price: Bowls £15.50 to £20
+Opening times: Mon–Fri 12:00 to 14:15 and 17:00 to 21:30, Sat 17:00 to 21:30, Sun 17:00 to 21:00
+Vegan: Tan Tan Men, £18.50
+Where: 102 Old Street, 7 min from Old Street
+Booking: nobookings | The whole party must be there to be seated
+Button: Visit the website | https://monohonramen.com/
+```
+
+Ian Wheatley left an office job, worked six months at Ippudo and launched Monohon as a pop-up in the summer of 2015 before taking this shop. It seats 32. The noodles are made in the kitchen every day from Japanese flour, and the pork broth is boiled for a whole day with kelp and shiitake.
 
 ![A black bowl of ramen at Monohon Ramen with golden-orange broth, a halved marinated egg, bamboo shoots, pork belly chashu, wood ear mushrooms, spring onions and red chilli paste](../../assets/articles/late-night-eating-london/monohon-ramen-bowl.jpg)
 *A bowl at Monohon Ramen.*
 
 The **Shouyu Tonkotsu (£15.50, £16.50 large)** is soy seasoning in creamy pork soup with pork belly and wood ear mushrooms. The **Abura Soba (£16, £17)** is brothless: thick chewy noodles in a sesame-oil sauce with slow-cooked pork, fried shallots, cayenne and a very soft poached egg. The **Spicy Tonkotsu (£19, £20)** adds spicy miso pork mince, and the **Vegan Tan Tan Men (£18.50, £19.50)** has a creamy sesame soup with spicy miso-fried soy mince. A marinated egg is £2.50 extra on the soup bowls.
 
-**No reservations, and the whole party has to be there before you are seated.** Monohon opens Monday to Friday 12:00 to 14:15 and 17:00 to 21:30, Saturday 17:00 to 21:30 and Sunday 17:00 to 21:00, and is closed on bank holidays. The counter seats nine in a row, and there is one table for four or five, easiest to get if you arrive before the 17:00 opening.
-
-**The venue's site:** [monohonramen.com](https://monohonramen.com/)
+Monohon is closed on bank holidays. The counter seats nine in a row, and there is one table for four or five, easiest to get if you arrive before the 17:00 opening.
 
 ### Ramen Moto
 
 *Fitzrovia · 5 min from Goodge Street · walk-in only*
 
-Ramen Moto cooks Sapporo-style ramen at 6 Charlotte Street, with a second branch on the fifth floor of Harvey Nichols in Knightsbridge. Its centrepiece is a chicken white broth worked into a silky, foamy soup. The noodles come from Nishiyama Seimen of Sapporo, which Ramen Moto says it alone is licensed to use in London.
+```venue-card
+What to order: Creamy Chicken Ramen
+Opening times: Mon and Wed–Fri 12:00 to 15:00 and 16:30 to 21:30, Sat–Sun 12:00 to 21:30
+Closed: Tuesdays
+Second branch: Harvey Nichols, Knightsbridge
+Where: 6 Charlotte Street, 5 min from Goodge Street
+Booking: walk-in | Walk-in only
+Button: Visit the website | https://www.ramenmoto.uk/
+```
+
+Ramen Moto cooks Sapporo-style ramen. The Harvey Nichols branch is on the fifth floor. Its centrepiece is a chicken white broth worked into a silky, foamy soup. The noodles come from Nishiyama Seimen of Sapporo, which Ramen Moto says it alone is licensed to use in London.
 
 ![A bowl of creamy white chicken ramen at Ramen Moto, topped with fried burdock, pork chashu, black fungus and red cabbage](../../assets/articles/best-ramen-london/ramen-moto.jpg)
 *Creamy chicken ramen at Ramen Moto.*
 
 The **Creamy Chicken Ramen** is a chicken and pork broth with soft chicken, smoked pork chashu, a seasoned egg, burdock and black fungus. The rest of the list runs through **Miso**, **Shoyu**, **Shio Yuzu**, **Spicy Tan Tan** and a **Veg Ramen** in kombu and mushroom broth, with deep-fried shrimp rolls, karaage and crispy squid tentacles on the side.
 
-**Walk-in only, and closed on Tuesdays.** Charlotte Street opens 12:00 to 15:00 and 16:30 to 21:30 on Mondays and Wednesdays to Fridays, and from 12:00 to 21:30 at weekends. Ramen Moto says it cannot guarantee a halal option.
-
-**The venue's site:** [ramenmoto.uk](https://www.ramenmoto.uk/)
+Ramen Moto says it cannot guarantee a halal option.
 
 ### Ivan Ramen
 
 *££ · Clerkenwell · 9 min from Farringdon · walk-in only*
 
-Ivan Orkin, a New Yorker, opened his first ramen shop in Tokyo's Setagaya ward in 2007 and later Ivan Ramen in New York. The London shop at 98 Farringdon Road opened in late 2025.
+```venue-card
+What to order: Shoyu, or the Tori Paitan
+Price: Bowls £16 to £18
+Opening times: Mon–Tue 12:00 to 21:00, Wed–Sat 12:00 to 22:00, Sun 12:00 to 20:00
+Vegan: Truffled Veggie, £16
+Where: 98 Farringdon Road, 9 min from Farringdon
+Booking: walk-in | Walk-in only
+Button: Visit the website | https://www.ivanramen.co.uk/
+```
+
+Ivan Orkin, a New Yorker, opened his first ramen shop in Tokyo's Setagaya ward in 2007 and later Ivan Ramen in New York. The London shop opened in late 2025.
 
 ![The black shopfront of Ivan Ramen at 98 Farringdon Road](../../assets/articles/best-ramen-london/ivan-ramen.jpg)
 *Ivan Ramen on Farringdon Road.*
 
 The bowls are **Shoyu (£17)** with shoyu-braised pork chashu and roasted tomato, **Tonkotsu (£17)**, **Tori Paitan (£18)** with minced chicken and crispy togarashi chicken, **Spicy Miso Red Chilli (£18)**, **Roasted Garlic Tonkotsu (£18)** and a vegan **Truffled Veggie (£16)**. **Cold Sesame Noodles (£17)** come in a chilled sesame broth with pulled chilli chicken. Small plates include chicken gyoza and buttermilk karaage, and there are pastrami and fried chicken buns.
 
-**Walk-in only.** With the weekday lunch bowl, adding three chicken gyoza is £1.95, and upgrading to the Tori Paitan or the Spicy Miso Red Chilli is £1. It opens 12:00 to 21:00 on Monday and Tuesday, 12:00 to 22:00 Wednesday to Saturday and 12:00 to 20:00 on Sunday.
-
-**The venue's site:** [ivanramen.co.uk](https://www.ivanramen.co.uk/)
+With the weekday lunch bowl, adding three chicken gyoza is £1.95, and upgrading to the Tori Paitan or the Spicy Miso Red Chilli is £1.
 
 ### Hakata Ramen + Bar
 
 *£ · Bermondsey · 16 min from Borough · walk-in only*
 
-Hakata Ramen + Bar at 177 Bermondsey Street has communal and bar-style seating only, and an izakaya bar (a Japanese pub that serves small plates) in the basement where waiting guests can have a drink.
+```venue-card
+What to order: Hakata Tonkotsu or Kumamoto
+Price: Every ramen £14.95
+Opening times: Mon–Tue 17:00 to 22:00, Wed–Fri 12:00 to 15:00 and 17:00 to 22:00, Sat–Sun 12:00 to 22:00
+Vegan: A version of all five bowls
+Where: 177 Bermondsey Street, 16 min from Borough
+Booking: nobookings | Walk-in only
+Button: Visit the website | https://www.hakata.co.uk/
+```
+
+Hakata Ramen + Bar has communal and bar-style seating only, and an izakaya bar (a Japanese pub that serves small plates) in the basement where waiting guests can have a drink.
 
 ![Customers outside the grey shopfront of Hakata Ramen + Bar on Bermondsey Street](../../assets/articles/best-ramen-london/hakata-ramen-bar.jpg)
 *Hakata Ramen + Bar on Bermondsey Street.*
 
-Every ramen is **£14.95** and comes with a soft-boiled egg, menma (bamboo shoots), beansprouts, spring onion and nori. **Hakata Tonkotsu** and **Kumamoto** use a 12-hour pork broth, Kumamoto with chashu, wood ear mushrooms, garlic chips and burnt garlic oil. **Shoyu**, **Miso** and **Spicy Miso** use a shiitake mushroom broth with a choice of pork, chicken or mushrooms. Each of the five has a vegan version. Noodles arrive hard unless you ask for soft or very hard. A **Pork Katsu Sando** is £8.95.
+Every ramen comes with a soft-boiled egg, menma (bamboo shoots), beansprouts, spring onion and nori. **Hakata Tonkotsu** and **Kumamoto** use a 12-hour pork broth, Kumamoto with chashu, wood ear mushrooms, garlic chips and burnt garlic oil. **Shoyu**, **Miso** and **Spicy Miso** use a shiitake mushroom broth with a choice of pork, chicken or mushrooms. Noodles arrive hard unless you ask for soft or very hard. A **Pork Katsu Sando** is £8.95.
 
-**No reservations.** It opens Monday and Tuesday 17:00 to 22:00, Wednesday to Friday 12:00 to 15:00 and 17:00 to 22:00, and Saturday and Sunday 12:00 to 22:00. The basement bar runs Wednesday to Saturday, 17:00 to 22:00.
-
-**The venue's site:** [hakata.co.uk](https://www.hakata.co.uk/)
+The basement bar runs Wednesday to Saturday, 17:00 to 22:00.
 
 ---
 
@@ -194,63 +233,88 @@ Every ramen is **£14.95** and comes with a soft-boiled egg, menma (bamboo shoot
 
 *££ · Fitzrovia · 2 min from Oxford Circus · walk-in only*
 
-Tenmaru opened in Finsbury Park in November 2019, at 8 Clifton Terrace, and added 50 Margaret Street, by Oxford Circus, in January 2023. It styles itself on a lively Japanese izakaya, and its ramen menu is built on a chicken broth, with four vegan bowls and a brothless mazesoba.
+```venue-card
+What to order: Tori Paitan, £16.90
+Price: Bowls £16.90 to £18.90
+Closed: 15:00 to 17:30 on weekdays (Margaret Street)
+Vegan: Four bowls
+Where: 50 Margaret Street, 2 min from Oxford Circus
+Booking: walk-in | Walk-in only at both branches
+Button: Visit the website | https://www.tenmaru.co.uk/
+```
+
+Tenmaru opened in Finsbury Park in November 2019, at 8 Clifton Terrace, and added Margaret Street in January 2023. It styles itself on a lively Japanese izakaya, and its ramen menu is built on a chicken broth, with a brothless mazesoba.
 
 ![Tenmaru at night, with a red neon sign and a paper ramen lantern in the window](../../assets/articles/best-ramen-london/tenmaru.jpg)
 *Tenmaru at night.*
 
-The **Tori Paitan (£16.90)** is topped with sous-vide chicken chashu, a seasoned egg, black fungus, bamboo shoots and spring onion. The **Lemon Ramen (£17.50)** adds fresh lemon. The **Mazesoba (£17.90)** is soup-less ramen with miso pork mince, chives, garlic, nori and a raw egg yolk, and the **Tan Tan Men (£18.90)** has pork mince, sesame and red chilli. The vegan bowls are **Vegan Tonkotsu-flavour (£16.90)**, **Vegan Lemon (£17.50)**, **Vegan Spicy (£17.90)** and **Basil Ramen (£18.90)**. **Yamitsuki Cabbage (£4.90)**, with salted kelp and ponzu, is the side.
+The **Tori Paitan** is topped with sous-vide chicken chashu, a seasoned egg, black fungus, bamboo shoots and spring onion. The **Lemon Ramen (£17.50)** adds fresh lemon. The **Mazesoba (£17.90)** is soup-less ramen with miso pork mince, chives, garlic, nori and a raw egg yolk, and the **Tan Tan Men (£18.90)** has pork mince, sesame and red chilli. The vegan bowls are **Vegan Tonkotsu-flavour (£16.90)**, **Vegan Lemon (£17.50)**, **Vegan Spicy (£17.90)** and **Basil Ramen (£18.90)**. **Yamitsuki Cabbage (£4.90)**, with salted kelp and ponzu, is the side.
 
-**Walk-in only at both branches.** On weekdays both close from 15:00, reopening at 17:00 in Finsbury Park and 17:30 on Margaret Street, and Finsbury Park is closed on Mondays.
-
-**The venue's site:** [tenmaru.co.uk](https://www.tenmaru.co.uk/)
+Finsbury Park also closes from 15:00 on weekdays, reopening at 17:00, and is closed on Mondays.
 
 ### Koi Ramen Bar
 
 *£ · Brixton · 1 min from Brixton*
+
+```venue-card
+What to order: Pure White Tonkotsu, £12.95
+Price: Bowls £9.95 to £12.95, takeaway £1 less
+Opening times: Daily 11:30 to 22:00, Fri–Sat to 22:30
+Where: Brixton Station Road, 1 min from Brixton
+Button: Visit the website | https://www.koiramenbar.co.uk/
+```
 
 Koi has five sites: Brixton Station Road, Sayer Street in Elephant and Castle, Tooting Market, Herne Hill and Aldgate East. The menu is one page of four ramens.
 
 ![Koi Ramen Bar in a railway arch at 8 Brixton Station Road](../../assets/articles/best-ramen-london/koi-ramen-bar.jpg)
 *Koi Ramen Bar on Brixton Station Road.*
 
-Eating in, the **Pure White Tonkotsu** is £12.95, the **Mellow Miso** £12.50, the **Old Skool Shoyu** £11.95 and the soup-less **Naked Ramen** £9.95; takeaway prices are £1 lower. Miso, Shoyu and Naked Ramen can be ordered with pork, chicken, tofu or prawn. A whole marinated egg is £2.25, and **kaedama** is £2.95.
+Eating in, the **Mellow Miso** is £12.50, the **Old Skool Shoyu** £11.95 and the soup-less **Naked Ramen** £9.95. Miso, Shoyu and Naked Ramen can be ordered with pork, chicken, tofu or prawn. A whole marinated egg is £2.25, and **kaedama** is £2.95.
 
-**Open from 11:30 daily,** closing at 22:00, or 22:30 on Fridays and Saturdays, at Brixton, Elephant and Castle and Tooting.
-
-**The venue's site:** [koiramenbar.co.uk](https://www.koiramenbar.co.uk/)
+Brixton, Elephant and Castle and Tooting keep the same hours.
 
 ### Taro
 
 *£ · Soho · 2 min from Piccadilly Circus*
 
-Mr Taro opened Taro at 61 Brewer Street in 1999 as an everyday Japanese dining room, a *taishu shokudo*. It seats 50 and its menu runs across ramen, udon, sushi and bento, so it suits a table where only some people want noodles. There are further branches in Finchley Central, Kennington, Balham, Pimlico and Walthamstow.
+```venue-card
+What to order: Tonkotsu Ramen, £14.90
+Price: Bowls from £12.90
+Opening times: Seven days a week
+Good for: Tables where only some want noodles
+Where: 61 Brewer Street, 2 min from Piccadilly Circus
+Booking: ahead | At least three hours ahead, online or by phone
+Button: Book a table | https://tarorestaurants.uk/locations/soho/reservation/
+```
+
+Mr Taro opened Taro in 1999 as an everyday Japanese dining room, a *taishu shokudo*. It seats 50 and its menu runs across ramen, udon, sushi and bento. There are further branches in Finchley Central, Kennington, Balham, Pimlico and Walthamstow.
 
 ![The stone frontage of a Taro restaurant with its yellow sign](../../assets/articles/best-ramen-london/taro.jpg)
 *Taro's Pimlico branch, near Victoria station.*
 
-The **Tonkotsu Ramen (£14.90)** is a thick, milky pork-bone soup with roast pork, a boiled egg, seaweed, red ginger and beansprouts. The **Taro Vegan Ramen (£14.90)** is red and white miso broth with vegan noodles, fried tofu, grilled tomato, broccoli and wakame. There are also Chicken, Pork, Beef, Kimchi and Seafood ramens, and plainer Shoyu, Spicy and Moyashi bowls, from £12.90.
+The **Tonkotsu Ramen** is a thick, milky pork-bone soup with roast pork, a boiled egg, seaweed, red ginger and beansprouts. The **Taro Vegan Ramen (£14.90)** is red and white miso broth with vegan noodles, fried tofu, grilled tomato, broccoli and wakame. There are also Chicken, Pork, Beef, Kimchi and Seafood ramens, and plainer Shoyu, Spicy and Moyashi bowls, from £12.90.
 
-**Open seven days, and it takes reservations,** booked at least three hours ahead on its website or by phone. An optional 10% service charge is added.
-
-**The venue's site:** [tarorestaurants.uk](https://tarorestaurants.uk/location/soho/)
-
-**Book:** [Reserve a table](https://tarorestaurants.uk/locations/soho/reservation/)
+An optional 10% service charge is added.
 
 ### Cocoro
 
 *£ · Bloomsbury · 5 min from Holborn*
 
-Cocoro at 25 Coptic Street is the Bloomsbury branch of a group with sites in Marylebone, Highgate and Bayswater, and describes its Bloomsbury dining as casual and izakaya-style. The menu runs from sushi and donburi to six ramens.
+```venue-card
+What to order: Tonkotsu Ramen, £14.50
+Price: Bowls £14 to £14.50
+Good for: Groups, up to 50 people
+Where: 25 Coptic Street, 5 min from Holborn
+Booking: ahead | On its own website
+Button: Visit the website | https://www.cocorobloomsbury.co.uk/
+```
+
+Cocoro is the Bloomsbury branch of a group with sites in Marylebone, Highgate and Bayswater, and describes its Bloomsbury dining as casual and izakaya-style. The menu runs from sushi and donburi to six ramens.
 
 ![The red and black shopfront of Cocoro Japanese izakaya on Coptic Street](../../assets/articles/best-ramen-london/cocoro.jpg)
 *Cocoro on Coptic Street.*
 
 The **Tonkotsu Ramen** (pork broth) and **Miso Tonkotsu Ramen** are £14.50, and the **Shoyu**, **Vegetable**, **Miso** and **Shio** ramens are £14. Each takes a main topping of char siu pork, kara-age fried chicken or tofu katsu. A **Ramen Salad** with chilled ramen noodles, tomato and sesame dressing is £10.
-
-**Bookings are made on its own website, and Bloomsbury can seat groups of up to 50.**
-
-**Booking:** [cocorobloomsbury.co.uk](https://www.cocorobloomsbury.co.uk/) — book through their site
 
 ---
 
@@ -264,115 +328,151 @@ Tonkotsu is also in the [chain restaurants guide](/articles/best-chain-restauran
 
 *££ · Soho · 5 min from Leicester Square*
 
-Tonkotsu opened at 63 Dean Street in 2012, after a pop-up the year before, and now has restaurants across London. Noodles, broths, gyoza and katsu curries are made from scratch, and the noodles are cooked for 32 seconds. Soho has two floors, a few seats outside and beer on tap.
+```venue-card
+What to order: The Tonkotsu, £15.95
+Price: Bowls £13.95 to £16.95, weekday lunch £10.50
+Small sizes: Every ramen, for 25% off
+Vegan: Japanese Mushroom Miso, £13.95
+Where: 63 Dean Street, 5 min from Leicester Square
+Booking: walk-in | Space left for walk-ins; also bookable
+Button: Book a table | https://app.walkup.co/create_booking/vendor/restaurant_000000Bo6urTUyCADsYOiM7Vi1SCO
+```
+
+Tonkotsu opened here in 2012, after a pop-up the year before, and now has restaurants across London. Noodles, broths, gyoza and katsu curries are made from scratch, and the noodles are cooked for 32 seconds. Soho has two floors, a few seats outside and beer on tap.
 
 ![Red banquettes and wooden tables upstairs at Tonkotsu, looking out over Dean Street](../../assets/articles/best-ramen-london/tonkotsu.jpg)
 *Upstairs at Tonkotsu on Dean Street.*
 
-The namesake **Tonkotsu (£15.95)** is pork broth with lardo, roast pork belly, bamboo shoots, beansprouts and burnt garlic oil. **Geki Kara (£16.95)** is the extra-hot one, with scotch bonnet mash. **Chilli Chicken (£15.95)** and **Kakugiri (£13.95)** are chicken-broth bowls, and the vegan **Japanese Mushroom Miso (£13.95)** uses a konbu and shiitake broth. Every ramen comes in a small size for 25% off the listed price, and every non-vegan bowl has half a soy-marinated egg.
-
-Soho takes bookings and leaves space for walk-ins.
-
-**The venue's site:** [tonkotsu.co.uk](https://tonkotsu.co.uk/locations/soho/)
-
-**Book:** [Reserve a table](https://app.walkup.co/create_booking/vendor/restaurant_000000Bo6urTUyCADsYOiM7Vi1SCO)
+The namesake **Tonkotsu** is pork broth with lardo, roast pork belly, bamboo shoots, beansprouts and burnt garlic oil. **Geki Kara (£16.95)** is the extra-hot one, with scotch bonnet mash. **Chilli Chicken (£15.95)** and **Kakugiri (£13.95)** are chicken-broth bowls, and the vegan **Japanese Mushroom Miso (£13.95)** uses a konbu and shiitake broth. Every non-vegan bowl has half a soy-marinated egg.
 
 ### Ippudo
 
 *Covent Garden · walk-in only*
 
-Ippudo opened in Fukuoka in 1985 and runs four London shops: Central St Giles, Villiers Street, Goodge Street and Canary Wharf. Its UK menu says the pork broth is cooked for 18 hours and then matured for a further day. The brand's design uses wooden signs, hand-dyed fabric dividers and jazz, with staff in samue robes.
+```venue-card
+What to order: Shiromaru Classic
+Vegetarian: Veggie Ramen with fried tofu
+Where: Central St Giles, Villiers Street, Goodge Street, Canary Wharf
+Booking: nobookings | Walk-in only
+Button: Visit the website | https://www.ippudo.co.uk/
+```
+
+Ippudo opened in Fukuoka in 1985 and runs four London shops. Its UK menu says the pork broth is cooked for 18 hours and then matured for a further day. The brand's design uses wooden signs, hand-dyed fabric dividers and jazz, with staff in samue robes.
 
 ![The glass frontage of Ippudo under the orange facade of Central St Giles](../../assets/articles/best-ramen-london/ippudo.jpg)
 *Ippudo at Central St Giles.*
 
-**Shiromaru Classic** is the original creamy tonkotsu with thin straight noodles, pork belly chashu, kikurage, bean sprouts and bamboo shoots. **Akamaru Modern** adds a blended miso paste and garlic oil, and **Karaka-Men** adds a spicy miso paste, roasted cashew nuts and sansho pepper. **Tori Shoyu**, a lighter chicken bowl, is at Central St Giles only, and **Hakata Niku Ton**, with simmered sweet and spicy pork, is at Villiers Street only. There is also a **Veggie Ramen** with fried tofu.
-
-**It takes no reservations.**
-
-**The venue's site:** [ippudo.co.uk](https://www.ippudo.co.uk/)
+**Shiromaru Classic** is the original creamy tonkotsu with thin straight noodles, pork belly chashu, kikurage, bean sprouts and bamboo shoots. **Akamaru Modern** adds a blended miso paste and garlic oil, and **Karaka-Men** adds a spicy miso paste, roasted cashew nuts and sansho pepper. **Tori Shoyu**, a lighter chicken bowl, is at Central St Giles only, and **Hakata Niku Ton**, with simmered sweet and spicy pork, is at Villiers Street only.
 
 ### Bone Daddies
 
 *Soho · 3 min from Leicester Square*
 
-Bone Daddies opened at 31 Peter Street, Soho, in 2012, and has since added Old Compton Street, Bermondsey, Bond Street, High Street Kensington, Leicester Square, Old Street and Victoria. Old Compton Street, at 14A, seats 80 across counter seats, low tables and group booths, with exposed brick, red neon and a classic-rock soundtrack.
+```venue-card
+What to order: Tonkotsu [The OG]
+Opening times: Sun–Wed 10:00 to 22:00, Thu–Sat 10:00 to 23:00
+Good for: Groups, in the Old Compton Street booths
+Where: 31 Peter Street, 3 min from Leicester Square
+Booking: walk-in | Peter Street takes bookings too
+Button: Book a table | https://web.dojo.app/create_booking/vendor/Oam-qapPTqVzjo6FpZopCsgE2borLTWWX26QRfpsY5E_restaurant
+```
+
+Bone Daddies opened here in 2012, and has since added Old Compton Street, Bermondsey, Bond Street, High Street Kensington, Leicester Square, Old Street and Victoria. Old Compton Street, at 14A, seats 80 across counter seats, low tables and group booths, with exposed brick, red neon and a classic-rock soundtrack.
 
 ![A red-rimmed bowl of Yuzu Tonkotsu at Bone Daddies, seen from above, with fried pork belly, bamboo shoots, beansprouts, spring onion and a halved soy egg in pale pork broth](../../assets/articles/best-ramen-london/bone-daddies-yuzu-tonkotsu.jpg)
 *Yuzu Tonkotsu at Bone Daddies. Photo: [Andy Li](https://commons.wikimedia.org/wiki/File:Yuzu_Tonkotsu_Ramen_-_Bone_Daddies_2026-03-24.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).*
 
 The pork bowls are **Tonkotsu [The OG]** with chashu pork belly and burnt garlic, **Yuzu Tonkotsu** with fried chashu pork belly, **Pork Pork Chilli** and the hot **Spicy Miso Tonkotsu**. The chicken bowls are **Tokyo Cock Cock**, with fried chicken, "cock scratchings" and yuzu, **T22** and **Tantanmen**. A new ramen is added every month, and a **Breakfast Ramen** of Cumberland sausage mince, hash browns and HP tonkatsu sauce is on the menu.
 
-**Peter Street takes bookings, and walk-ins are welcome.** Both Soho branches open 10:00 to 22:00 Sunday to Wednesday and 10:00 to 23:00 Thursday to Saturday.
-
-**The venue's site:** [bonedaddies.com](https://bonedaddies.com/)
-
-**Book:** [Reserve a table](https://web.dojo.app/create_booking/vendor/Oam-qapPTqVzjo6FpZopCsgE2borLTWWX26QRfpsY5E_restaurant)
+Both Soho branches keep the same hours.
 
 ### Shoryu Ramen
 
 *££ · Soho · 1 min from Piccadilly Circus*
 
-Tak Tokumine and Kanji Furukawa opened the first Shoryu in 2012. The West End branches are Soho (3 Denman Street), Regent Street, Covent Garden (Great Queen Street) and Carnaby (Kingly Court), with more in Shoreditch and Westfield Stratford City. The ramen is a 12-hour pork broth seasoned with a soy stock called *motodare*, and the noodles are made daily.
+```venue-card
+What to order: Shoryu Ganso Tonkotsu, £15.90
+Price: Bowls £14.90 to £17.50
+Opening times: Mon–Wed 11:00 to 23:00, Thu–Fri to 23:30, Sat to midnight, Sun to 22:00
+Vegan: White Natural, £15.90
+Where: 3 Denman Street, 1 min from Piccadilly Circus
+Booking: walk-in | Some tables kept back; bookings last 90 minutes
+Button: Book a table | https://www.shoryuramen.com/bookings
+```
+
+Tak Tokumine and Kanji Furukawa opened the first Shoryu in 2012. The West End branches are Soho, Regent Street, Covent Garden (Great Queen Street) and Carnaby (Kingly Court), with more in Shoreditch and Westfield Stratford City. The ramen is a 12-hour pork broth seasoned with a soy stock called *motodare*, and the noodles are made daily.
 
 ![Inside a Shoryu Ramen branch, with a bar counter, a taiko drum and a brick wall](../../assets/articles/best-ramen-london/shoryu-ramen.jpg)
 *Inside Shoryu Ramen.*
 
-On the Soho menu the **Origin Tonkotsu (£14.90)** has three classic toppings and the **Shoryu Ganso Tonkotsu (£15.90)** adds a gooey orange-yolk egg, red ginger and nori. **Kotteri Hakata Tonkotsu (£17.50)** is the thicker, richer broth with a double egg, and **Karamiso Tonkotsu (£17.50)** is spicy miso. **Vegan White Natural (£15.90)** uses a tonyu soy milk broth. Braised pork belly buns are £6.95 each.
+On the Soho menu the **Origin Tonkotsu (£14.90)** has three classic toppings and the **Shoryu Ganso Tonkotsu** adds a gooey orange-yolk egg, red ginger and nori. **Kotteri Hakata Tonkotsu (£17.50)** is the thicker, richer broth with a double egg, and **Karamiso Tonkotsu (£17.50)** is spicy miso. **Vegan White Natural (£15.90)** uses a tonyu soy milk broth. Braised pork belly buns are £6.95 each.
 
-**Takes bookings, each for 90 minutes, and keeps tables for walk-ins.** Parties are seated only when complete. The Soho branch opens 11:00 to 23:00 on Mondays to Wednesdays, 23:30 on Thursdays and Fridays, midnight on Saturdays and 22:00 on Sundays. A 12.5% service charge is optional.
-
-**The venue's site:** [shoryuramen.com](https://www.shoryuramen.com/stores/11-soho)
-
-**Book:** [Reserve a table](https://www.shoryuramen.com/bookings)
+Parties are seated only when complete. A 12.5% service charge is optional.
 
 ### Maki & Ramen
 
 *£ · Soho · 3 min from Leicester Square*
 
-Teddy Lee opened the first Maki & Ramen in Edinburgh in 2015, and the Soho branch is at 9 Old Compton Street. All its chicken and beef is halal-certified, chicken gyoza excepted; the pork bowls are not, so say which you want.
+```venue-card
+What to order: Halal Chicken ramen, £14.50
+Price: Bowls £14.50 to £17.50
+Opening times: Sun–Thu 11:30 to 22:00, Fri–Sat to midnight
+Halal: All chicken and beef, except the gyoza
+Vegan: Bowls £14.50 to £14.90
+Where: 9 Old Compton Street, 3 min from Leicester Square
+Booking: ahead | Online
+Button: Book a table | https://web.dojo.app/create_booking/vendor/oJzsg1WJou2r34ZeC68FjmdRmjuPmG_VzG35Y9J0dZ8_restaurant
+```
+
+Teddy Lee opened the first Maki & Ramen in Edinburgh in 2015. All its chicken and beef is halal-certified, chicken gyoza excepted; the pork bowls are not, so say which you want.
 
 ![A sesame-crusted maki roll with pickled ginger and wasabi on a Maki & Ramen wooden board](../../assets/articles/best-ramen-london/maki-ramen.jpg)
 *A maki roll at Maki & Ramen.*
 
-The tonkotsu broth is cooked for eight hours. The **Tonkotsu (£14.50)** has chashu, wakame and a half egg, the **Hell Ramen (£14.90)** is a chilli-infused tonkotsu with chashu, and the **Black Garlic Tonkotsu** and **Tantan** are also £14.90. The halal-marked bowls include the **Chicken ramen (£14.50)**, a lightly spiced miso broth with chicken karaage, and the **Seafood Hell (£17.50)**. The vegan bowls are £14.50 to £14.90.
-
-**Open until midnight on Fridays and Saturdays** (11:30 to 22:00 Sunday to Thursday), and it takes bookings on its website.
-
-**The venue's site:** [makiramen.com](https://www.makiramen.com/our-venues/soho/)
-
-**Book:** [Reserve a table](https://web.dojo.app/create_booking/vendor/oJzsg1WJou2r34ZeC68FjmdRmjuPmG_VzG35Y9J0dZ8_restaurant)
+The tonkotsu broth is cooked for eight hours. The **Tonkotsu (£14.50)** has chashu, wakame and a half egg, the **Hell Ramen (£14.90)** is a chilli-infused tonkotsu with chashu, and the **Black Garlic Tonkotsu** and **Tantan** are also £14.90. The halal-marked bowls include the **Chicken ramen**, a lightly spiced miso broth with chicken karaage, and the **Seafood Hell (£17.50)**.
 
 ### Uzumaki
 
 *££ · Bloomsbury · 2 min from Tottenham Court Road*
 
-Uzumaki at 107 Great Russell Street is an anime-themed Japanese restaurant, and its ramens are named for anime references.
+```venue-card
+What to order: Naruto Ramen, £21.95
+Price: Bowls £16.95 to £21.95
+Opening times: Tue–Thu and Sun 11:30 to 21:30, Fri–Sat 11:30 to 22:00
+Halal: The Halal Naruto Ramen, and selected dishes
+Where: 107 Great Russell Street, 2 min from Tottenham Court Road
+Booking: ahead | On SevenRooms; closed Mondays
+Button: Book a table | https://www.sevenrooms.com/explore/uzumaki/reservations/create/search/
+```
 
-The **Naruto Ramen (£21.95)** is tonkotsu broth with four slices of chashu pork, a whole marinated egg, naruto fishcake, menma and nori. The **Halal Naruto Ramen (£21.95)** swaps the pork for chashu chicken. The **Bankai! Beef Ramen (£18.95)** has glazed beef and charred corn, the **Karai Goma Ramen (£17.95)** is shiitake miso with spicy sesame paste and chicken chashu, and the **Kakiage Udon (£16.95)** is topped with vegetable kakiage tempura. Selected dishes are available halal.
+Uzumaki is an anime-themed Japanese restaurant, and its ramens are named for anime references.
 
-**Closed on Mondays, and it takes bookings through SevenRooms.** It opens 11:30 to 21:30 Tuesday to Thursday and Sunday, and 11:30 to 22:00 on Fridays and Saturdays. A 12.5% service charge is added to the bill.
+The **Naruto Ramen** is tonkotsu broth with four slices of chashu pork, a whole marinated egg, naruto fishcake, menma and nori. The **Halal Naruto Ramen (£21.95)** swaps the pork for chashu chicken. The **Bankai! Beef Ramen (£18.95)** has glazed beef and charred corn, the **Karai Goma Ramen (£17.95)** is shiitake miso with spicy sesame paste and chicken chashu, and the **Kakiage Udon (£16.95)** is topped with vegetable kakiage tempura.
 
-**The venue's site:** [uzumakilondon.com](https://www.uzumakilondon.com/)
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/explore/uzumaki/reservations/create/search/)
+A 12.5% service charge is added to the bill.
 
 ### Kinoya
 
 *£££ · Knightsbridge · 6 min from Knightsbridge*
 
-Kinoya at Harrods, on the ground floor at 87–135 Brompton Road, is the London branch of a Dubai ramen izakaya founded by Neha Mishra, whose flagship holds a Michelin Bib Gourmand. The London menu concentrates on ramen and sushi.
+```venue-card
+What to order: Shio Paitan Ramen, from £32.50
+Price: Bowls £29.90 to £49.50
+Opening times: Mon 11:30 to 21:00, Tue–Sat to 22:30, Sun to 18:00
+Cover charge: £1 a person
+Where: Harrods ground floor, 6 min from Knightsbridge
+Booking: ahead | Takes bookings
+Button: Book a table | https://www.sevenrooms.com/reservations/kinoyaramenbar
+```
+
+Kinoya, in Harrods at 87–135 Brompton Road, is the London branch of a Dubai ramen izakaya founded by Neha Mishra, whose flagship holds a Michelin Bib Gourmand. The London menu concentrates on ramen and sushi.
 
 ![A bowl of ramen at Kinoya with seared chicken, chilli oil and spring onion](../../assets/articles/best-ramen-london/kinoya-at-harrods.jpg)
 *Ramen at Kinoya.*
 
 The **Shio Paitan Ramen** is a slow-cooked chicken broth with dashi, seared chicken and mayu (black garlic oil), £32.50 with chicken and £32.95 with pork. The **Spicy Miso** is the same price in a creamy chicken broth. The **Shoyu** is £36 with beef and £49.50 with A5 wagyu, the **Duck** is £36 and the **Vegetarian** £29.90.
 
-**Harrods adds a compulsory £1 cover charge per person, and a 12.5% service charge is discretionary.** Kinoya takes bookings, and opens 11:30 to 21:00 on Mondays, 22:30 Tuesday to Saturday and 18:00 on Sundays.
-
-**The venue's site:** [kinoya.com](https://www.kinoya.com/Kinoya-London.html)
-
-**Book:** [Reserve a table](https://www.sevenrooms.com/reservations/kinoyaramenbar)
+**Harrods makes the cover charge compulsory; a 12.5% service charge is discretionary.**
 
 ---
 
