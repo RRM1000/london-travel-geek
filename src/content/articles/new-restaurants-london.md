@@ -229,15 +229,15 @@ The Exmouth Market sandwich shop has opened a second counter, with the bread bak
 
 ### Chez Wan, Dalston
 
-*Dalston · 2–4 Tottenham Road, N1 4BZ · Dalston Junction or Haggerston · opens 17 December 2026 · [website](https://www.chezwan.co.uk/)*
+*Dalston · 2–4 Tottenham Road, N1 4BZ · Dalston Junction or Haggerston · new in December 2026 · [website](https://www.chezwan.co.uk/)*
 
-Eric Wan and Dan Long, who run Tempo together, open a 20-seat Chinese and Vietnamese wine bar next door to Long's Dalston wine bar, Dan's. The soft-opening menu has shiitake spring rolls with a black vinegar glaze, whipped tofu with mapo courgettes, a Vietnamese coconut chicken curry (cà ri) with sweet potato, and toasted rice panna cotta with black sesame and plum ([Hot Dinners](https://www.hot-dinners.com/2026112315548/Gastroblog/Latest-news/chez-wan-wine-bar-dalston-tempo-london)). The wine list comes from Long's company, Parched Wines. It is mostly walk-in, with a few tables to book.
+Eric Wan and Dan Long, who run Tempo together, run this 20-seat Chinese and Vietnamese wine bar next door to Long's Dalston wine bar, Dan's. The soft-opening menu has shiitake spring rolls with a black vinegar glaze, whipped tofu with mapo courgettes, a Vietnamese coconut chicken curry (cà ri) with sweet potato, and toasted rice panna cotta with black sesame and plum ([Hot Dinners](https://www.hot-dinners.com/2026112315548/Gastroblog/Latest-news/chez-wan-wine-bar-dalston-tempo-london)). The wine list comes from Long's company, Parched Wines. It opens Wednesday to Saturday, 5.30pm to 10.30pm, and is mostly walk-in, with a few tables to book.
 
 ### The Hero's Return, Battersea Power Station
 
-*Battersea · Unit 29, Circus West, Battersea Power Station, SW8 4NN · Battersea Power Station · opens 18 December 2026 · [website](https://www.theherosreturn.pub/)*
+*Battersea · Unit 29, Circus West, Battersea Power Station, SW8 4NN · Battersea Power Station · new in December 2026 · [website](https://www.theherosreturn.pub/)*
 
-The group behind the pasta restaurant Bancone opens a riverside pub in the old No 29 bar, next to Wright Brothers. The executive chef is Jonathan Woolway, chef-patron of The Shed in Swansea after 17 years at St John, and the menu promised includes ox heart with hand-cut chips and peppercorn sauce, and cold roast Gower lamb with celeriac remoulade and pickled walnut ([Hot Dinners](https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station)). The terrace on the river seats 40. Bookings are open through its website.
+The group behind the pasta restaurant Bancone runs this riverside pub in the old No 29 bar, next to Wright Brothers. The executive chef is Jonathan Woolway, chef-patron of The Shed in Swansea after 17 years at St John, and the menu includes ox heart with hand-cut chips and peppercorn sauce, and cold roast Gower lamb with celeriac remoulade and pickled walnut ([Hot Dinners](https://www.hot-dinners.com/2026072015236/Gastroblog/Latest-news/hero-s-return-pub-battersea-power-station)). The terrace on the river seats 40. Bookings are open through its website.
 
 ### Digby's Bar, Marylebone
 

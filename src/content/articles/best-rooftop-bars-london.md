@@ -358,7 +358,7 @@ Button: Book a table | https://www.sevenrooms.com/reservations/rooftophoxton
 
 *Inside Seabird, Blackfriars Road. Photo: [Seabird](https://maps.google.com/maps/contrib/111935620262001373544) on Google Maps.*
 
-A seafood restaurant with a marble raw bar at the top of The Hoxton on Blackfriars Road, with Spanish and Portuguese cooking. **Drinks bookings start at 9.30pm**, and terrace tables cannot be guaranteed. On Sundays until 6 December 2026, Ronnie Scott's runs live music from 5pm. More on the food in the [rooftop restaurants guide](/articles/best-rooftop-restaurants-london/).
+A seafood restaurant with a marble raw bar at the top of The Hoxton on Blackfriars Road, with Spanish and Portuguese cooking. **Drinks bookings start at 9.30pm**, and terrace tables cannot be guaranteed. More on the food in the [rooftop restaurants guide](/articles/best-rooftop-restaurants-london/).
 
 ### Queen of Hoxton — a heated yurt on a Shoreditch roof
 

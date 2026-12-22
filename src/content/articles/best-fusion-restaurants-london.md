@@ -173,8 +173,6 @@ Joo Young Won, formerly of Galvin at Windows, runs this 30-cover neighbourhood r
 
 Michelin notes that the **JFC** has been on the menu since the first day. After the **mandu**, which are dumplings, come **kimchi risotto** and **pork jeyuk**, the chilli-marinated stir-fry. The menu is chalked on a blackboard.
 
-It also opens for dinner on Monday 21 and Tuesday 22 December 2026, for a Korean festive menu.
-
 ### Bar des Prés, Mayfair — French-Japanese, Cyril Lignac's London room
 
 *££££ · 41A South Audley Street, W1K 2PS · Cited by 5 sources · [book a table](https://www.bardespres.com/london-book-a-table/)*

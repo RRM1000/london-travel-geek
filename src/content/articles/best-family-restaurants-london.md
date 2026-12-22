@@ -90,7 +90,7 @@ A pancake restaurant: buttermilk stacks, sweet and savoury. The **children's men
 
 *Covent Garden, Soho, King's Cross, Canary Wharf, Shoreditch and many more · Cited by 4 sources · [book a table](https://www.pizzapilgrims.co.uk/bookings/)*
 
-Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual rooms across London. The **kids' meal**, for 12 and under, is a half-size margherita with up to two toppings, an orange or apple juice and a scoop of gelato with Nutella. You can always walk in. At Canary Wharf it runs **Little Slice pizza-making classes** for children on Sundays, from £33: 20 December 2026, then monthly to June 2027.
+Neapolitan pizza, soft-centred and blistered from a very hot oven, in casual rooms across London. The **kids' meal**, for 12 and under, is a half-size margherita with up to two toppings, an orange or apple juice and a scoop of gelato with Nutella. You can always walk in. At Canary Wharf it runs **Little Slice pizza-making classes** for children on Sundays, from £33, monthly to June 2027.
 
 ## Heddon Street Kitchen
 

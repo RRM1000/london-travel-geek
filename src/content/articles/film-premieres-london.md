@@ -22,7 +22,7 @@ faq:
   - q: "Can I still get tickets to the Avengers: Doomsday premiere in London?"
     a: "No. The London event took place at Olympia on 7 December 2026 and no other London premiere has been announced. The way to see it first now is an opening-day screening on 16 December 2026. Resellers that advertise premiere access charge £1,999 to £4,000, and for Doomsday the London event has already happened."
   - q: "When was the Dune: Part Three premiere in London?"
-    a: "The UK premiere was in Leicester Square on Tuesday 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy, Jason Momoa and the director Denis Villeneuve. The world premiere was at the TCL Chinese Theatre in Hollywood on 2 December. Dune: Part Three opens in UK cinemas on 18 December 2026."
+    a: "The UK premiere was in Leicester Square on Tuesday 8 December 2026, with Timothée Chalamet, Zendaya, Florence Pugh, Robert Pattinson, Anya Taylor-Joy, Jason Momoa and the director Denis Villeneuve. The world premiere was at the TCL Chinese Theatre in Hollywood on 2 December. Dune: Part Three is in UK cinemas from 18 December 2026."
   - q: "Can anyone go to a film premiere in London?"
     a: "Not by turning up. Most premieres are invitation only. The public can apply for free fan-pen places beside the red carpet through Applause Store, join a studio's fan-zone ballot where one is run, or buy a ticket to the few premieres that sell them: the Royal Film Performance, from £150 before fees in 2026, and the BFI London Film Festival galas, £21 to £30 in 2026."
   - q: "How do I get free tickets to a film premiere in London?"
@@ -145,7 +145,7 @@ For screenings you can simply book, such as 70mm prints, Q&As and live-music nig
 
 - **Applause Store**: register interest on every premiere listing, and on the BAFTA red carpet listing.
 - **The film's official accounts**: the place to catch a studio ballot.
-- **The big December releases**: both London events have happened. *Avengers: Doomsday* opens in UK cinemas on 16 December 2026; *Dune: Part Three* opens on 18 December.
+- **The big December releases**: both London events have happened. *Avengers: Doomsday* is in UK cinemas from 16 December 2026 and *Dune: Part Three* from 18 December.
 
 More London ceremonies and big nights, and which ones the public can get into, are in [award ceremonies in London](/articles/award-ceremonies-london/).
 

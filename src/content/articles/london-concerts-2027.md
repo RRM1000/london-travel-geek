@@ -124,7 +124,7 @@ The O2 sells through AXS, and OVO Arena Wembley through AXS too; each link below
 | 10 Apr | **Anthrax** | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/anthrax): on sale |
 | 21, 22, 24 and 25 Apr | **Teddy Swims** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/teddy-swims): 21 and 22 April sold out; 24 and 25 April on sale |
 | 23 Apr | **Thomas Rhett** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/thomas-rhett): on sale |
-| 24 Apr | **Ren**, extra date | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/ren-1): on sale from 10am, Tuesday 15 December 2026 |
+| 24 Apr | **Ren**, extra date | OVO Arena Wembley | [OVO Arena Wembley](https://www.ovoarena.co.uk/events/detail/ren-1): on sale since 15 December 2026 |
 | 26 and 27 Apr | **Steve Lacy** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/steve-lacy): on sale |
 | 28 Apr | **Thirty Seconds to Mars** | The O2 | [The O2](https://www.theo2.co.uk/events/detail/thirty-seconds-to-mars-2027): on sale |
 | 30 Apr, 1, 3 and 4 May | **Gracie Abrams**, The Look at My Life | The O2 | [The O2](https://www.theo2.co.uk/events/detail/gracie-abrams-2027): on sale |

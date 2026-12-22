@@ -107,7 +107,7 @@ The Shakespeare Birthplace Trust runs the family homes: **Shakespeare's Birthpla
 ![A black-and-white half-timbered house with two gables and a central doorway](../../assets/articles/stratford-upon-avon-day-trip/nashs-house.jpg)
 *Nash's House beside New Place Gardens, Stratford-upon-Avon. Photo: [Elliott Brown](https://commons.wikimedia.org/wiki/File:Nash_House%27s_New_Place_-_Stratford_Upon_Avon.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-The Trust's free family trail across its homes runs to 3 January 2027, and its Hamnet tours at Anne Hathaway's Cottage run to 19 December 2026 and need booking.
+The Trust's free family trail across its homes runs to 3 January 2027.
 
 ![Flower beds with tulips and daffodils and a wicker plant frame in a cottage garden, with a timber-framed house behind](../../assets/articles/stratford-upon-avon-day-trip/anne-hathaways-cottage-garden.jpg)
 *The garden at Anne Hathaway's Cottage, Shottery. Photo: [Michael Garlick](https://commons.wikimedia.org/wiki/File:Shottery,_Anne_Hathaway%27s_Cottage,_the_garden_-_geograph.org.uk_-_4934575.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*

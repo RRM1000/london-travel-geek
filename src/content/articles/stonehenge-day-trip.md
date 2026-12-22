@@ -4,7 +4,7 @@ seoTitle: "Stonehenge from London: Tickets, Trains and Tours"
 description: "Stonehenge admission is £27.20 to £32.30 in advance depending on the date. The train-and-bus route really works, but only five buses a day leave Salisbury in winter — and the Stone Circle Experience is the only way inside the stones."
 publishedAt: 2026-06-05
 updatedAt: 2026-10-26
-reviewBy: 2026-12-22
+reviewBy: 2027-03-01
 sites: [london]
 canonicalSite: london
 category: "Day trips"
@@ -24,7 +24,7 @@ faq:
   - q: "Can you go inside the stone circle?"
     a: "Only on a Stone Circle Experience, which runs for an hour in the early morning or evening outside normal opening hours, from £70 adult and £40 child. Sessions take a maximum of 52 people, split into two groups of 26, and there are none in October or November. During normal opening hours everyone stays on the visitor path, which comes within about 5m of the stones."
   - q: "Is Stonehenge free at the solstice?"
-    a: "Yes. English Heritage gives free managed open access at both solstices and both equinoxes. The next is the winter solstice on 22 December 2026. For the summer solstice the car park must be pre-booked and sells out, and no public transport runs for the equinoxes at all."
+    a: "Yes. English Heritage gives free managed open access at both solstices and both equinoxes. After the winter solstice on 22 December 2026, the next is the spring equinox in March 2027. For the summer solstice the car park must be pre-booked and sells out, and no public transport runs for the equinoxes at all."
   - q: "How long do you need at Stonehenge?"
     a: "Two hours is enough for the exhibition, the shuttle out and a full circuit of the stones. English Heritage also publishes half-day and full-day itineraries. Last admission is two hours before closing and the last ticket is sold at 14:30, or 16:30 in June, July and August."
   - q: "Do you have to take the shuttle bus to the stones?"
@@ -35,7 +35,7 @@ faq:
 
 Stonehenge sits off the A303 with no station near it. The public transport route works, but depends on a bus from Salisbury that runs hourly and stops by mid-afternoon.
 
-> 💡 **The Short Version:** **Adult advance £27.20–£32.30** by date, **15% more on the day**, children half price, **members free** — and **National Trust England members free too**. **Open 09:30–17:00 daily**, shut only on Christmas Day, **last ticket sold 14:30**. Train **Waterloo to Salisbury, 1h23, from £16.40**, then the **Stonehenge Tour bus, £43.50 including admission** — but only **five buses out in winter, the last at 14:05**. **Inside the circle is the Stone Circle Experience only, from £70.** **Free at the solstices and equinoxes** — next up **22 December 2026**. **Allow two hours** on site. Parking **£4**. **Or skip the once-an-hour bus from Salisbury** — a <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£66 coach tour with admission included</a> covers the transport and the ticket in one booking.
+> 💡 **The Short Version:** **Adult advance £27.20–£32.30** by date, **15% more on the day**, children half price, **members free** — and **National Trust England members free too**. **Open 09:30–17:00 daily**, shut only on Christmas Day, **last ticket sold 14:30**. Train **Waterloo to Salisbury, 1h23, from £16.40**, then the **Stonehenge Tour bus, £43.50 including admission** — but only **five buses out in winter, the last at 14:05**. **Inside the circle is the Stone Circle Experience only, from £70.** **Free at the solstices and equinoxes** — the next after 22 December 2026 is in **March 2027**. **Allow two hours** on site. Parking **£4**. **Or skip the once-an-hour bus from Salisbury** — a <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£66 coach tour with admission included</a> covers the transport and the ticket in one booking.
 
 ```book-box
 Title: Ways to book Stonehenge
@@ -157,7 +157,7 @@ English Heritage opens the monument field free four times a year, and you can wa
 
 The conditions are the same every time: do not touch or climb the stones, no alcohol or drugs, no glass, no drones, no naked flames including incense, no tents or sleeping bags, no amplified music, bags no bigger than about 30 × 25 × 15cm, assistance dogs only. Acoustic instruments are fine. It is dark, the ground is uneven, and you need a torch.
 
-**Winter solstice 2026 falls on 22 December.** The summer solstice is on 21 June 2027: [Stonehenge summer solstice 2027](/articles/stonehenge-summer-solstice/) covers the night, the parking and the two tours from London.
+**The next opening after the winter solstice on 22 December 2026 is the spring equinox in March 2027.** The summer solstice is on 21 June 2027: [Stonehenge summer solstice 2027](/articles/stonehenge-summer-solstice/) covers the night, the parking and the two tours from London.
 
 ## On site: time, the shuttle and access
 

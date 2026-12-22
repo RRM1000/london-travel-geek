@@ -41,7 +41,7 @@ faq:
 > 💡 **The Short Version:**
 > - **The price:** An adult ticket is **from £28 online** and **£39 at the door**; a child aged 2 to 15 is **from £25 online** and **£35 at the door**; under-2s go free (4 December 2026). Online prices rise with demand.
 > - **Combos:** SEA LIFE plus the London Eye is **from £49**; all five Merlin London attractions (SEA LIFE, the Eye, Madame Tussauds, the London Dungeon and Shrek's Adventure) are **from £59**. You get seven days to use the rest.
-> - **Allow one to two hours.** Last entry is an hour before closing: 16:00 on weekdays until 18 December 2026.
+> - **Allow one to two hours.** Last entry is an hour before closing.
 > - **Penguins in winter:** their lights follow the southern-hemisphere day, so they go to sleep early. Book a morning slot if you want to see them awake.
 > - **Quietest:** weekdays in term time, especially afternoons. Weekends and school holidays are busiest.
 > - **Leave the suitcase at the hotel.** Suitcases and backpacks over 30 litres are refused, and there is no cloakroom. Pushchairs can go all the way round.
@@ -121,9 +121,6 @@ Travel to London on a National Rail ticket and SEA LIFE is **one third off** thr
 
 | Dates (2026) | Open | Last entry |
 | :--- | :--- | :--- |
-| Mondays to Fridays, to 18 December | 10:00–17:00 | 16:00 |
-| Saturdays, to 12 December | 10:00–19:00 | 18:00 |
-| Sundays, to 13 December | 10:00–18:00 | 17:00 |
 | 19 to 23 December | 10:00–19:00 | 18:00 |
 | 24 December | 10:00–16:00 | 15:00 |
 | 25 December | Closed | — |
