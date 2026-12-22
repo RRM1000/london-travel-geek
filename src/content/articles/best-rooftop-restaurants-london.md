@@ -222,11 +222,11 @@ The pub and the first-floor restaurant stay open while the roof is shut: the res
 
 ### Forza Wine, Peckham
 
-*££ · Peckham · The Rooftop, 133A Rye Lane · Cited by 5 sources · #2 of 15, Time Out · [its site](https://forzawine.com/)*
+*£££ · Peckham · The Rooftop, 133A Rye Lane · Cited by 5 sources · #2 of 15, Time Out · [its site](https://forzawine.com/)*
 
 ```venue-card
 What to order: Cauliflower fritti with aioli
-Price: £15 to £30 a head
+Price: Cocktails £10 to £13
 Opening times: Mon–Sat noon to midnight, Sunday to 8pm
 Food until: 10.30pm Monday to Saturday
 The terrace: Along the front of the room
@@ -675,7 +675,7 @@ Everything here is **£**, under £15 a head. Frank's Cafe and Towpath take no b
 - **[Towpath](#towpath-haggerston)**, Haggerston — canal-side eggs, sandwiches and cake; no bookings. *Cited by 6 sources · #2 of 16, Time Out*
 - **[Crate Brewery](#also-on-the-water)**, Hackney Wick — pizza and own-brewed beer on benches by the Lea. *Cited by 5 sources*
 - **[Pear Tree Cafe](https://www.peartreecafe.co.uk/)**, Battersea — a lakeside café in Battersea Park. *Cited by 2 sources*
-- **[Market Halls Victoria](https://markethalls.co.uk/locations/victoria/)** — a food hall of nine kitchens at 191 Victoria Street with a roof terrace, open from 8am daily. *Cited by 2 sources*
+- **[Market Halls Victoria](https://markethalls.co.uk/locations/victoria/)** — a food hall of nine kitchens at 191 Victoria Street with a roof terrace, open from 11am daily. *Cited by 2 sources*
 
 ## Recent arrivals
 

@@ -342,7 +342,7 @@ Where: Kynance Place, Kensington · Gloucester Road
 Booking: free
 ```
 
-A cobbled mews off Kynance Place, where ivy and Virginia creeper turn into what Londonist calls "a waterfall of vermillion" over its two stone arches. A queue forms for the arch by mid-morning. The creeper turns weeks after the parks do.
+A cobbled mews off Kynance Place, where ivy and Virginia creeper turn into what Londonist calls "a waterfall of vermillion" over its three stone arches. A queue forms for the arch by mid-morning. The creeper turns weeks after the parks do.
 
 ![Red Virginia creeper hanging over a stone arch across a cobbled mews, fallen leaves on the setts below](../../assets/articles/best-places-autumn-leaves-london/kynance-mews-creeper.jpg)
 

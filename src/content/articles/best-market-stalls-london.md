@@ -41,7 +41,7 @@ These are the individual traders, not the markets. Every stall below is ranked b
 > *Evidence rebuilt 21 November 2026 · [How we rank →](/how-we-rank/)*
 
 > ⏱️ **When to go.**
-> **Borough Market opens Tuesday to Sunday, and every day through December**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades Friday evening to Sunday only.** Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
+> **Borough Market opens Tuesday to Sunday, and every day through December**, though many of its stalls, Kappacasein, JUMA and Bread Ahead among them, stay closed on Mondays. **Maltby Street trades at weekends only**, and reopens after Christmas on 9 January 2027. Several stalls keep shorter hours than their market, so check the day in each entry. Weekday mornings have the shortest queues everywhere.
 
 ---
 
@@ -164,7 +164,7 @@ The doughnuts: crème brûlée, and sea-salted caramel with honeycomb, which Des
 
 ```venue-card
 What to order: "The Best One", slow-roast pork in ciabatta
-Price: £13 in June 2026
+Price: £11.50 to £13.50
 Opening times: Tue–Fri 10am to 5pm, Sat from 9am, Sun 10am to 4pm
 Closed: Monday
 Where: Borough Market Kitchen
@@ -357,16 +357,16 @@ A butcher's shop whose sausage roll is the thing to eat on the spot. Mark Wiens 
 
 ## Maltby Street Market
 
-Ten minutes' walk east of Borough under the railway arches of Ropewalk, and much smaller: about a dozen traders down one alley. It trades **Friday 5.30pm to 9pm, Saturday 10am to 5pm and Sunday 11am to 4pm** only.
+Ten minutes' walk east of Borough under the railway arches of Ropewalk, and much smaller: about a dozen traders down one alley. It trades **Saturday 10.30am to 5pm and Sunday 11am to 4pm** only.
 
 ### Duck Frites
 
-*£ · Ropewalk · Friday evening to Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
+*£ · Ropewalk · Saturday and Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
 
 ```venue-card
 What to order: Duck-fat chips with raclette, or duck arancini
 Price: £
-Opening times: Friday evening to Sunday
+Opening times: Sat 10.30am to 5pm, Sun 11am to 4pm
 Best time: Friday, from 5.30pm
 Seating: None, you eat standing
 Where: Ropewalk
@@ -377,16 +377,16 @@ Button: See the traders | https://www.maltbystreetmarket.co.uk/traders
 
 *Duck Frites, Maltby Street Market. Photo: [Cloud Ramza](https://maps.google.com/maps/contrib/117065471609691886304) on Google Maps.*
 
-Everything here is duck: chips fried in duck fat and finished with melted raclette, duck arancini, and duck wraps. London x London says to make sure you try the arancini. Secret London lists it in both of its Maltby Street guides. On Friday evening, when the market opens, you beat the weekend crowd.
+Everything here is duck: chips fried in duck fat and finished with melted raclette, duck arancini, and duck wraps. London x London says to make sure you try the arancini. Secret London lists it in both of its Maltby Street guides.
 
 ### Amen Ethiopian
 
-*£ · Ropewalk · Friday evening to Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
+*£ · Ropewalk · Saturday and Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
 
 ```venue-card
 What to order: A plate of several stews together
 Price: £
-Opening times: Friday evening to Sunday afternoon
+Opening times: Sat 10.30am to 5pm, Sun 11am to 4pm
 Where: Ropewalk
 Button: See the traders | https://www.maltbystreetmarket.co.uk/traders
 ```
@@ -399,12 +399,12 @@ Ethiopian stews of sautéed meat, vegetables and lentils, wok-cooked and served 
 
 ### Mooncheese toasties
 
-*£ · Ropewalk · Friday evening to Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
+*£ · Ropewalk · Saturday and Sunday · Cited by 2 sources · [Maltby Street traders](https://www.maltbystreetmarket.co.uk/traders)*
 
 ```venue-card
 What to order: Ham and cheese toastie
 Price: £
-Opening times: Friday evening to Sunday
+Opening times: Sat 10.30am to 5pm, Sun 11am to 4pm
 Where: Ropewalk
 Button: See the traders | https://www.maltbystreetmarket.co.uk/traders
 ```
@@ -555,7 +555,7 @@ The cheapest full meals here cost about £8 to £11: [Kappacasein](#kappacasein)
 ## What to know
 
 - **No market stall here takes bookings.** The cost is the queue, and it is shortest before noon on weekdays.
-- **Check the stall's own days, not just the market's.** Kappacasein trades Thursday to Saturday, Joy & Gladness Monday to Wednesday, and Maltby Street only from Friday evening.
+- **Check the stall's own days, not just the market's.** Kappacasein trades Thursday to Saturday, Joy & Gladness Monday to Wednesday, and Maltby Street only at weekends.
 - **Seven Dials and Old Spitalfields are covered**, so they are the two to pick on a wet day.
 
 ---

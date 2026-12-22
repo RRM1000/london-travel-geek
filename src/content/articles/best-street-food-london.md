@@ -15,7 +15,7 @@ faq:
   - q: "What is the best street food market in London?"
     a: "Borough Market is the biggest, with 100-plus stalls, and the one for produce, though it is crowded. For a covered food hall, Seven Dials Market, Arcade Food Hall, Bang Bang Oriental and Market Halls are each named by three sources. Bang Bang Oriental in Colindale has 25-plus pan-Asian food stalls, but it is out on the Northern line, not in central London."
   - q: "Which London street food markets are open on weekdays?"
-    a: "The covered food halls — Seven Dials, Arcade, Market Halls, Boxpark, Market Place, Tower Bridge Collective — all trade most days. The outdoor markets are far more restricted: Maltby Street is Friday evening to Sunday, the Southbank Centre Food Market is Friday to Sunday, and Broadway Market is Saturday and Sunday only. Leather Lane, Whitecross Street and Exmouth Market are weekdays only."
+    a: "The covered food halls — Seven Dials, Arcade, Market Halls, Boxpark, Market Place, Tower Bridge Collective — all trade most days. The outdoor markets are far more restricted: Maltby Street is Saturday and Sunday, the Southbank Centre Food Market is Friday to Sunday, and Broadway Market is Saturday and Sunday only. Leather Lane, Whitecross Street and Exmouth Market are weekdays only."
   - q: "Is Borough Market open on Mondays?"
     a: "Yes, since 30 November 2026. It trades seven days a week: 10am–5pm Monday to Friday, 9am–5pm on Saturday and 10am–4pm on Sunday, apart from 25–27 December and 1 January. Many individual stalls still close on Mondays."
   - q: "Where can I sit down to eat street food in London?"
@@ -31,9 +31,9 @@ heroImageAlt: "Traders and shoppers under the green ironwork and festoon lights 
 > 💡 **The Short Version.**
 > - **The biggest:** **Borough Market**, 100-plus stalls by London Bridge, open every day since 30 November, though many stalls close on Mondays.
 > - **Under cover, in the centre:** **Seven Dials Market** in Covent Garden, 21 traders, open daily.
-> - **At weekends:** **Maltby Street**, ten minutes from Borough, trades only Friday evening, Saturday and Sunday. The **Southbank Centre Food Market** runs Friday to Sunday, and **Broadway Market** in Hackney is Saturday and Sunday.
+> - **At weekends:** **Maltby Street**, ten minutes from Borough, trades only on Saturday and Sunday, and reopens after Christmas on 9 January 2027. The **Southbank Centre Food Market** runs Friday to Sunday, and **Broadway Market** in Hackney is Saturday and Sunday.
 > - **On a Monday:** go to a food hall. Seven Dials, Arcade, Market Halls and Mercato Mayfair all trade every day.
-> - **Closing soon:** **Mercato Metropolitano at Elephant & Castle** is open until late 2026, according to its own site.
+> - **Due for redevelopment:** **Mercato Metropolitano at Elephant & Castle**. Check it is still open before you plan a 2027 visit.
 
 ## Which markets are open on which day
 
@@ -45,8 +45,8 @@ The covered food halls trade every day, so this lists only the markets that do n
 | **Tuesday** | Maltby Street, Southbank Centre, Broadway Market, Pop Brixton | Old Spitalfields, Upmarket, Camden, Leather Lane, Whitecross Street, Canopy Market until 23 December |
 | **Wednesday** | Maltby Street, Southbank Centre, Broadway Market | Borough, plus Canopy Market at King's Cross (street food only after 23 December) |
 | **Thursday** | Maltby Street, Southbank Centre, Broadway Market | Borough, Canopy Market (street food only after 23 December), Camden's Thursday night markets until 9pm this festive season, and antiques day at Old Spitalfields from 8am |
-| **Friday** | Broadway Market | Maltby Street from 5.30pm to 9pm, the Southbank Centre from noon, the full Canopy Market, hot food stalls on Portobello Road |
-| **Saturday** | Leather Lane and Whitecross Street | Everything: Borough from 9am, Broadway Market 9am–5pm, Maltby Street 10am–5pm, Brockley Market 10am–2pm, Portobello Road at its fullest |
+| **Friday** | Broadway Market, Maltby Street | The Southbank Centre from noon, the full Canopy Market, hot food stalls on Portobello Road |
+| **Saturday** | Leather Lane and Whitecross Street | Everything: Borough from 9am, Broadway Market 9am–5pm, Maltby Street 10.30am–5pm, Brockley Market 10am–2pm, Portobello Road at its fullest |
 | **Sunday** | Leather Lane, Whitecross Street, Vinegar Yard, Market Place St Paul's | Borough 10am–4pm, Broadway Market 10am–4pm, Maltby Street 11am–4pm, Southbank Centre noon–6pm, Herne Hill Market, Upmarket from 10am |
 
 **Borough trades seven days a week**, apart from 25–27 December and 1 January, and the Cutty Sark street food market finished for 2026 on 29 November.
@@ -92,10 +92,10 @@ The covered food halls trade every day, so this lists only the markets that do n
 | **Bang Bang Oriental** | Colindale | Food hall | 25+ | Pan-Asian | Plenty, 450 covers | Daily |
 | **Market Halls** | Victoria, Oxford Circus, Canary Wharf, Paddington | Food hall | 8–11 per site, plus bars | Thai, Malaysian, burgers, Caribbean, Argentine grill | Plenty | Daily |
 | **Tower Bridge Collective** | Shad Thames | Food hall | 13 | Korean, Thai, Ethiopian, Palestinian | Plenty | Daily from 8am |
-| **Mercato Metropolitano** | Elephant & Castle | Food hall | 40+ | Global | Plenty | Daily · **open until late 2026** |
+| **Mercato Metropolitano** | Elephant & Castle | Food hall | 40+ | Global | Plenty | Daily · **due for redevelopment** |
 | **Old Spitalfields Market** | Spitalfields | Market | 46 food and drink businesses | Global, plus restaurants | Some, covered | Daily · **Thu is antiques, opens 8am** |
 | **Upmarket, Brick Lane** | Brick Lane | Market hall | Not published | Street food, desserts, produce | Scarce | Daily, **11am–6pm; Sunday from 10am** |
-| **Maltby Street** | Bermondsey | Market | ~11 + arches | French, Ethiopian, Vietnamese, Latin American | Scarce | **Fri 5.30–9pm, Sat, Sun only** |
+| **Maltby Street** | Bermondsey | Market | ~11 + arches | French, Ethiopian, Vietnamese, Latin American | Scarce | **Sat and Sun only** |
 | **Broadway Market** | Hackney | Market | 28 street food stalls Sat, 10 Sun | Global, plus produce | Scarce | **Sat and Sun only** |
 | **Portobello Road Market** | Notting Hill | Market | Not published | Paella, bratwurst, crêpes, North African, Caribbean | Standing, tables at a few stalls | **Hot food Fri–Sat**, Sat is the full market |
 | **Southbank Centre Food Market** | Waterloo | Market | Not published | Dosas, Afghan, smash burgers, desserts | Scarce | **Fri–Sun only** |
@@ -137,7 +137,7 @@ The outdoor tables are uncovered and close at 10pm. Live music and DJs run from 
 
 ### Arcade Food Hall, Tottenham Court Road, Covent Garden and Battersea
 
-*7–13 kitchens per site · daily · Cited by 3 sources*
+*6–11 kitchens per site · daily · Cited by 3 sources*
 
 ```venue-card
 What to eat: Southern Thai at Plaza Khao Gaeng, or BAO
@@ -245,7 +245,7 @@ Food is served until 9.30pm (10pm Thursday to Saturday), and only some kitchens 
 
 ### Mercato Metropolitano, Elephant & Castle
 
-*40+ traders · daily · **open until late 2026* · Cited by 2 sources**
+*40+ traders · daily · Cited by 2 sources*
 
 ```venue-card
 Stalls: Over forty independent traders
@@ -293,12 +293,12 @@ A wholesale market since at least the 12th century, now produce traders and hot 
 
 ### Maltby Street Market, Bermondsey
 
-*~11 traders plus arch businesses · **Friday evening to Sunday only***
+*~11 traders plus arch businesses · **Saturday and Sunday only***
 
 ```venue-card
 What to eat: Duck frites, banh mi, dumplings or toasties
 Stalls: About 11, plus arch businesses
-Opening times: Fri 5.30–9pm, Sat 10am–5pm, Sun 11am–4pm
+Opening times: Sat 10.30am–5pm, Sun 11am–4pm; back on 9 January 2027
 Seating: Scarce and largely uncovered
 Where: Bermondsey, ten minutes from Borough
 Button: Visit the website | https://maltbystmarket.squarespace.com/
@@ -488,7 +488,7 @@ Ticketed festivals such as Taste of London, Meatopia and Foodies Festival are in
 
 ## Going, or already gone
 
-* **Mercato Metropolitano, Elephant & Castle** — open **until late 2026**, according to its own site.
+* **Mercato Metropolitano, Elephant & Castle** — due for redevelopment, so check before a 2027 visit.
 * **Peckham Levels** — its bar, café and food hall are being refurbished ahead of Level Six London, which opens on the sixth floor in March 2027.
 * **Street Feast's four sites** — Dinerama, Hawker House, Giant Robot and Model Market are **all closed**.
 * **Buck Street Market**, Camden — now Boxpark Camden.

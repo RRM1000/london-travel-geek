@@ -65,6 +65,7 @@ London's historic interiors range from royal palaces to a chapel that is the las
 Don't miss: The Picture Room panels at 11am, 2pm, 3pm or 4pm
 Price: Free
 Opening times: Wed to Sun, 10am to 5pm
+Closed: 4 to 12 January 2027
 House rules: Photography, but no sketching
 Step-free: With 24 hours' notice
 Where: Lincoln's Inn Fields, Holborn

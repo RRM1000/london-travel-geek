@@ -1,7 +1,7 @@
 ---
 title: "London's Most Unusual Restaurants: 23 Strange Rooms"
 seoTitle: "Unusual Restaurants London 2027: 23 Strange Places"
-description: "A Mongolian yurt, a floating pagoda, a Victorian lavatory, a prison-roasted coffee shop and a former school bike shed — London restaurants where the room comes first."
+description: "A Mongolian yurt, a floating pagoda, a Victorian lavatory, a coffee shop run by prison leavers and a former school bike shed — London restaurants where the room comes first."
 heroImage: "../../assets/articles/unusual-restaurants-london/feng-shang-princess.jpg"
 heroImageAlt: "The Feng Shang Princess, a red three-tiered Chinese pagoda restaurant moored on the Regent's Canal"
 publishedAt: 2026-06-26

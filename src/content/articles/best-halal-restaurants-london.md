@@ -119,7 +119,7 @@ Where: Stratford, E15 4QZ, a few minutes from the Elizabeth line
 What to order: Brisket burnt ends with torshi
 Halal: All the food, on its own word
 Alcohol: Served
-Opening times: Tue–Sat noon to 10pm, Sun noon to 8pm
+Opening times: Tue–Sat noon to 4pm and 5pm to 10pm, Sun noon to 8pm
 Closed: Mondays
 Where: 41 Bramley Road, Notting Hill, W10 6SZ
 Booking: ahead
@@ -134,7 +134,7 @@ After years of moving between residencies, this is its permanent site.
 
 ### Berenjak — Persian kababs, halal at every London site
 
-*££ · Soho and Borough*
+*£££ · Soho and Borough*
 
 ```venue-card
 What to order: Kababs over charcoal
@@ -194,7 +194,7 @@ The kitchen also cooks **pork**. The certification covers the supply of certain 
 
 ### Pizza Pilgrims — halal pepperoni, and a per-branch answer
 
-*£ · Branches across London and beyond*
+*££ · Branches across London and beyond*
 
 ```venue-card
 What to order: Pizza with halal pepperoni, at no extra cost
@@ -210,7 +210,7 @@ The company describes the spicy turkey pepperoni it sources as its halal solutio
 
 ### Rasa Sayang — Malaysian and Singaporean hawker food in Chinatown
 
-*£ · Chinatown · W1D 6AY*
+*££ · Chinatown · W1D 6AY*
 
 ```venue-card
 What to order: Malaysian and Singaporean hawker staples

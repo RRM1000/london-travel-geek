@@ -18,11 +18,11 @@ tags: [where to stay, hotels, Bermondsey, London Bridge, planning]
 draft: false
 faq:
   - q: "Is Bermondsey a good area to stay in London?"
-    a: "It suits a long weekend better than a working week. Everything the area is known for — Maltby Street Market, the Beer Mile arches, the Friday antiques market — runs Friday to Sunday, and on a Tuesday it is a quiet residential district with a restaurant street. What holds up all week is the position: Tower Bridge and Borough Market are both about fifteen minutes on foot from Bermondsey Square, and London Bridge puts you one train from Gatwick and one from St Pancras."
+    a: "It suits a long weekend better than a working week. Everything the area is known for — Maltby Street Market, the Beer Mile arches, the Friday antiques market — happens between Friday and Sunday, and on a Tuesday it is a quiet residential district with a restaurant street. What holds up all week is the position: Tower Bridge and Borough Market are both about fifteen minutes on foot from Bermondsey Square, and London Bridge puts you one train from Gatwick and one from St Pancras."
   - q: "Is there a night Tube from London Bridge and Bermondsey?"
     a: "Yes, on the Jubilee line, Friday and Saturday nights, and that is the only night service either station has. London Bridge also carries the Northern line, but the Night Tube's Northern service runs on the Charing Cross branch — Waterloo, Embankment, Leicester Square — and not through Bank or London Bridge at all. Coming home from the West End after midnight means changing at Green Park or Waterloo onto the Jubilee."
   - q: "When is Maltby Street Market open?"
-    a: "Fridays 5.30pm to 9pm, Saturdays 10am to 5pm and Sundays 11am to 4pm, on Ropewalk under the railway arches at SE1 3PA. The Friday evening session is why a Friday arrival in Bermondsey is worth more than a Thursday one. There is no midweek market."
+    a: "Saturdays 10.30am to 5pm and Sundays 11am to 4pm, on Ropewalk under the railway arches at SE1 3PA. There is no midweek market."
   - q: "How much is a hotel in Bermondsey?"
     a: "Bermonds Locke is a mid-range aparthotel with a kitchen in every studio, Bermondsey Square Hotel is about £180 for a boutique double, and Shangri-La The Shard is about £550. For anything cheaper, walk ten minutes west to Borough High Street, where a private double capsule at St Christopher's Village ran £53 to £166."
   - q: "Should I stay on Bermondsey Street or near London Bridge station?"
@@ -35,7 +35,7 @@ Bermondsey is a good base if you want a kitchen, a short walk to Tower Bridge an
 
 The first thing to understand is the shape of the place. **Bermondsey is long and thin**, running a mile and a half east from the back of London Bridge station towards Rotherhithe and Canada Water, and the hotels are all clustered at the western end. Bermondsey Tube station is three-quarters of a mile from Bermondsey Square, on the other side of Jamaica Road. Wherever you stay you will be walking.
 
-The second is the calendar. **Maltby Street Market runs Friday evening, Saturday and Sunday**, the antiques market is Friday morning, and most of the Beer Mile arches only open on a Saturday. Come on a Tuesday and you get a residential area with one restaurant street.
+The second is the calendar. **Maltby Street Market runs on Saturday and Sunday**, the antiques market is Friday morning, and most of the Beer Mile arches only open on a Saturday. Come on a Tuesday and you get a residential area with one restaurant street.
 
 > 💡 **The Short Version.**
 > - **Why here rather than Bankside:** **[Bermonds Locke](hotel:bermonds-locke)**, with 143 studios that have real kitchens and a washer-dryer in the room, ten minutes from London Bridge.
@@ -205,7 +205,7 @@ Then you walk. From London Bridge to Bermondsey Square is fifteen minutes down B
 
 If the market and the arches are why you picked Bermondsey, arrive on a Friday.
 
-**Maltby Street Market opens Friday 5.30pm to 9pm**, then Saturday 10am to 5pm and Sunday 11am to 4pm, on Ropewalk under the arches.
+**Maltby Street Market opens Saturday 10.30am to 5pm** and Sunday 11am to 4pm, on Ropewalk under the arches.
 
 **The antiques market is Friday, 6am to 2pm**, on Bermondsey Square. **The Beer Mile taprooms are mostly a weekend proposition**, with Saturday the day nearly all of them trade.
 

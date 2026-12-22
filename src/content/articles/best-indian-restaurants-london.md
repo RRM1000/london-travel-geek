@@ -527,11 +527,11 @@ The same coast as Quilon at a fraction of the price: a Keralan kitchen which its
 
 #### Hoppers, Soho
 
-*£££ · Soho · Cited by 4 sources · British Indian Good Food Guide 2025*
+*££ · Soho · Cited by 4 sources · British Indian Good Food Guide 2025*
 
 ```venue-card
 What to order: Hoppers
-Price: £50 to £80 a head
+Price: Hoppers £6.60, karis from £14.20
 Other sites: Marylebone, King's Cross and Shoreditch
 Where: Soho
 Button: Book a table | https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/

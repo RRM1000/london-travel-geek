@@ -1,7 +1,7 @@
 ---
 title: "Bermondsey Area Guide: Maltby Street, the Beer Mile and Shad Thames"
 seoTitle: "Bermondsey Guide: Maltby Street Market & the Beer Mile"
-description: "A complete Bermondsey guide: Maltby Street Market hours including Friday evenings, the Bermondsey Beer Mile, White Cube, Shad Thames warehouses and the Friday antiques market."
+description: "A complete Bermondsey guide: Maltby Street Market's weekend hours, the Bermondsey Beer Mile, White Cube, Shad Thames warehouses and the Friday antiques market."
 publishedAt: 2026-08-19
 updatedAt: 2026-10-26
 reviewBy: 2027-01-26
@@ -56,7 +56,7 @@ faq:
   - q: "What is the Bermondsey Beer Mile?"
     a: "A run of breweries and taprooms in the railway arches between Bermondsey and South Bermondsey, most of which open at weekends. It is not an official route and the line-up changes, so check opening hours before setting out. Saturdays are when nearly all of them trade."
   - q: "When is Maltby Street Market open?"
-    a: "Fridays 5.30pm to 9pm, Saturdays 10am to 5pm and Sundays 11am to 4pm. It runs along Ropewalk, a narrow alley under the railway arches, so go before midday at the weekend. Monday to Thursday there is no market."
+    a: "Saturdays 10.30am to 5pm and Sundays 11am to 4pm. It is shut over Christmas and reopens on Saturday 9 January 2027. It runs along Ropewalk, a narrow alley under the railway arches, so go before midday at the weekend. Monday to Thursday there is no market."
   - q: "Is White Cube Bermondsey free?"
     a: "Yes, entry is free. White Cube describes the Bermondsey gallery as Europe's largest commercial gallery space. It shows major contemporary artists on Bermondsey Street and closes between exhibitions, so check what is on."
   - q: "What is the Bermondsey Antiques Market?"
@@ -71,7 +71,7 @@ heroImageLicense: "CC BY-SA 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by-sa/2.0
 ---
 
-Bermondsey's railway viaducts now hold breweries, the leather warehouses are flats, and a narrow alley under the arches holds Maltby Street Market on Friday evenings and weekends.
+Bermondsey's railway viaducts now hold breweries, the leather warehouses are flats, and a narrow alley under the arches holds Maltby Street Market at weekends.
 
 It sits immediately east of [Borough Market](/articles/borough-market-guide/). Our [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at London Bridge station and covers Borough's inn yards, the market and Shakespeare's Bankside. The Shard's viewing gallery is beside the station: see [The View from The Shard](/articles/the-shard-guide/).
 
@@ -81,13 +81,13 @@ Bermondsey has its own share of the commemorative plaques marking where notable 
 
 ## Why visit — and who should skip it
 
-**Come here if** it is a weekend and you like eating and drinking. Maltby Street Market and the Beer Mile are both under railway arches, about fifteen minutes apart on foot; the market also opens on Friday evenings.
+**Come here if** it is a weekend and you like eating and drinking. Maltby Street Market and the Beer Mile are both under railway arches, about fifteen minutes apart on foot.
 
-**Skip it if** you come Monday to Thursday. Maltby Street does not run and most of the breweries are shut. Friday evening is the earliest the weekend starts here.
+**Skip it if** you come Monday to Thursday. Maltby Street runs only at weekends and most of the breweries are shut.
 
 ## Top sights and activities
 
-1. **Maltby Street Market** — Friday evenings and weekends along **Ropewalk**, a narrow alley beneath the arches. Go before midday at the weekend.
+1. **Maltby Street Market** — Saturdays and Sundays along **Ropewalk**, a narrow alley beneath the arches. Go before midday at the weekend.
 2. **The Bermondsey Beer Mile** — Breweries and taprooms in the arches between Bermondsey and South Bermondsey, mostly open at weekends. The line-up changes, so check before you go.
 3. **White Cube Bermondsey** — Free, and described by White Cube as Europe's largest commercial gallery space, showing major contemporary work on Bermondsey Street.
 4. **Shad Thames** — The warehouse canyon east of [Tower Bridge](/articles/tower-bridge-guide/), with the original iron gantries still spanning the street overhead.
@@ -117,7 +117,7 @@ The spine of the area, running south from London Bridge: Georgian houses, wareho
 
 A run of railway arches under the Bermondsey viaduct, smaller and less polished than Borough Market ten minutes north.
 
-> ⚠️ **Check the day before you travel.** The market runs **Friday 5.30pm to 9pm, Saturday 10am to 5pm and Sunday 11am to 4pm**. Monday to Thursday, Ropewalk is an alley with shuttered arches.
+> ⚠️ **Check the day before you travel.** The market runs **Saturday 10.30am to 5pm and Sunday 11am to 4pm**, and reopens after Christmas on **Saturday 9 January 2027**. On weekdays Ropewalk is an alley with shuttered arches.
 
 **A handful of arches trade through the week**: **40 Maltby Street** is a wine shop and restaurant, open for dinner Wednesday to Saturday and lunch Thursday to Saturday.
 
@@ -176,9 +176,9 @@ A modern square at the southern end of Bermondsey Street, built on the site of B
 
 | Spot | Style | Price | Why go |
 | --- | --- | --- | --- |
-| **Maltby Street Market** | Street food | £ | Friday evening to Sunday |
+| **Maltby Street Market** | Street food | £ | Saturday and Sunday |
 | **St. John Bakery** | Bakery | £ | On Ropewalk; the custard doughnuts sell out |
-| **Casse-Croûte** | French bistro | ££ | Tiny, chalkboard menu; reserve by phone or walk in |
+| **Casse-Croûte** | French bistro | £££ | Tiny, chalkboard menu; reserve by phone or walk in |
 | **José Tapas Bar** | Spanish | ££ | Bermondsey Street; standing room, no bookings |
 | **The Woolpack** | Pub | £ | Proper local pub away from the market crowds |
 | **Butler's Wharf Chop House** | British | £££ | Riverside with a Tower Bridge view |

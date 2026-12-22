@@ -395,11 +395,11 @@ The ramen shops are covered in full, by broth style and with prices and booking 
 
 *Kanada-Ya 金田家.*
 
-*£ · no bookings · Cited by 4 sources*
+*££ · no bookings · Cited by 4 sources*
 
 ```venue-card
 What to order: Tonkotsu ramen
-Price: Under £20 a head
+Price: Bowls £16.50 to £20.95
 Opening times: Sun–Wed to 10pm, Thu–Sat to 10.30pm
 Second branch: Piccadilly, which takes bookings
 Where: St Giles High Street
@@ -417,11 +417,11 @@ The **tonkotsu ramen** is pork-bone broth boiled for up to eighteen hours until 
 
 *Monohon Ramen.*
 
-*£ · walk-in · Cited by 4 sources*
+*££ · walk-in · Cited by 4 sources*
 
 ```venue-card
 What to order: Shouyu tonkotsu
-Price: Under £20 a head
+Price: Bowls £15.50 to £20
 Opening times: Lunch and dinner Mon–Fri, dinner Sat–Sun
 Also on the menu: Soupless abura soba and mazemen
 Where: Old Street
@@ -462,11 +462,11 @@ Koya Ko is the more casual, fast-paced little sister of Koya Soho and City.
 
 *Cocoro.*
 
-*££ · Japanese, all-day menu · Cited by 2 sources*
+*£ · Japanese, all-day menu · Cited by 2 sources*
 
 ```venue-card
 What to order: Chicken katsu donburi, £15
-Price: £20 to £45 a head
+Price: Bowls £14 to £14.50
 Ramen: Tonkotsu, £14.50
 Opening times: Daily, 11.30am to 3pm and 5pm to 9.30pm
 Where: Coptic Street

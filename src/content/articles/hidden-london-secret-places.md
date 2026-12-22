@@ -289,6 +289,7 @@ A covered market in cream, maroon and green wrought iron, built by Horace Jones 
 ```venue-card
 Price: Free
 Opening times: Wed–Sun 10am to 5pm, last admission 4.30pm
+Closed: 4 to 12 January 2027
 Closed: Monday and Tuesday, except bank holidays
 Best time: 2pm, for the Rake's Progress panels
 Where: 13 Lincoln's Inn Fields, Holborn

@@ -40,13 +40,13 @@ London has **six three-Michelin-star restaurants** in the 2026 guide, and a seco
 
 | If you are near… | Where to book |
 | --- | --- |
-| **Mayfair** | Alain Ducasse at The Dorchester, Hélène Darroze at The Connaught, Sketch, Carbone, Murano, Umu |
+| **Mayfair** | Alain Ducasse at The Dorchester, Hélène Darroze at The Connaught, Sketch, Carbone |
 | **Chelsea** | Restaurant Gordon Ramsay |
 | **Notting Hill** | Core by Clare Smyth, The Ledbury |
 | **Knightsbridge** | Dinner by Heston Blumenthal |
 | **Hammersmith** | River Café |
 | **Covent Garden** | Clos Maggiore, Rules |
-| **The City** | Duck & Waffle, SUSHISAMBA |
+| **The City** | Duck & Waffle |
 | **Soho** | Bob Bob Ricard |
 
 **Price guide:** **£££** £40–£70 · **££££** £90+. Among the three-star rooms, the range actually runs from about **£96** for two courses at lunch at Hélène Darroze to **£295** for dinner at The Ledbury.

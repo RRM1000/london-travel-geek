@@ -247,7 +247,7 @@ A three-hour food tour pays for a guide, the market's history and a meal's worth
 - **Southwark Cathedral**, free to enter, is at the market's north-east corner.
 - **The Thames** is two minutes north: walk west past the Golden Hinde to [Shakespeare's Globe](/articles/shakespeares-globe-guide/) and [Tate Modern](/articles/tate-modern-guide/), or east to [HMS Belfast](/articles/hms-belfast-guide/) and [Tower Bridge](/articles/tower-bridge-guide/).
 - **[The Shard](/articles/the-shard-guide/)** is across Borough High Street, beside London Bridge station.
-- **Maltby Street Market**, in the railway arches east of London Bridge in Bermondsey, trades Friday evening to Sunday; its stalls are in our [market stalls guide](/articles/best-market-stalls-london/#maltby-street-market), and the area is in our [Bermondsey area guide](/articles/bermondsey-area-guide/).
+- **Maltby Street Market**, in the railway arches east of London Bridge in Bermondsey, trades on Saturday and Sunday; its stalls are in our [market stalls guide](/articles/best-market-stalls-london/#maltby-street-market), and the area is in our [Bermondsey area guide](/articles/bermondsey-area-guide/).
 
 ---
 

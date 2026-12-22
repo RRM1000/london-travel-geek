@@ -406,7 +406,7 @@ The bar is the cheap way in.
 What to order: The fish sando
 Price: £16.50
 Payment: Card only
-Where: 18–20 Bedford Hill, SW12 9RG · 5 min from Balham
+Where: 18–20 Bedford Hill, SW12 9RG · 3 min from Balham
 Booking: nobookings | First come, first served
 Button: Visit the website | https://www.milk.london/
 ```

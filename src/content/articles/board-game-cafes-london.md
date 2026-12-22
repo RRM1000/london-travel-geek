@@ -215,7 +215,7 @@ Food: House-made ice cream and build-your-own pizza
 Opening days: Tuesday to Sunday
 Ages: All
 Where: 10 Church Road, TW11 8PB · Teddington
-Booking: ahead | Big parties by phone
+Booking: easy | Big parties by phone
 Button: Book a table | https://drinksanddice.co.uk/reservation
 ```
 

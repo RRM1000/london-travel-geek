@@ -21,7 +21,7 @@ faq:
   - q: "Do you pay extra for the music at London restaurants?"
     a: "Often, and it is added to the bill rather than sold as a ticket. Toulouse Lautrec adds £5 a head on Thursdays and £7 on Fridays and Saturdays; Oriole's cover runs £4 to £12; Mu's £8 is optional; The Ned's Parlour charges £20 unless you take its £80 set menu; the 606 Club's is £16 to £23. Brasserie Zédel, Quaglino's, Dishoom Kensington and The Blues Kitchen's nightly music carry no charge."
   - q: "Is there a gospel brunch in London?"
-    a: "The House Gospel Choir brunch at O2 Academy Islington in Angel Central has two sittings, at noon and 3pm, on Sundays 13 and 20 December 2026. Amazing Grace near London Bridge is in a former church and is often called a gospel brunch, but its weekend brunch is live acoustic music, not a choir."
+    a: "The House Gospel Choir sang brunches at O2 Academy Islington in December 2026, and Ticketmaster sells its next dates. Amazing Grace near London Bridge is in a former church and is often called a gospel brunch, but its weekend brunch is live acoustic music, not a choir."
   - q: "What is the cheapest dinner and a show in London?"
     a: "Dalston Superstore's drag brunch is £8 with a mimosa or soft drink, every Saturday and Sunday. The Blues Kitchen's live music is free and mains start around £13. Brasserie Zédel's house band costs nothing on top of a £16.95 two-course prix fixe. For a jazz club, the 606 Club's Sunday lunch music charge is £16."
 ---
@@ -719,27 +719,28 @@ Ms Ginger Phlappage and her drag squad run the games and dance numbers at Balls 
 *££ · Shoreditch · 1–5 Curtain Road, EC2A · Cited by 2 sources · [book](https://www.designmynight.com/london/bars/shoreditch/queen-of-hoxton/drag-bingo-bottomless-brunch)*
 
 ```venue-card
-The show: Drag bingo brunch, Saturday 2pm to 6pm
-Price: From £43.20 with bottomless drinks
+The show: Drag bingo brunch, Saturday 2pm to 5pm
+Price: £40 booked direct, £43.20 on DesignMyNight
 Good to know: 18+, no hoodies, trainers or sportswear
 Where: 1–5 Curtain Road, EC2A · Shoreditch
-Button: Book tickets | https://www.designmynight.com/london/bars/shoreditch/queen-of-hoxton/drag-bingo-bottomless-brunch
+Button: Book at Queen of Hoxton | https://queenofhoxton.com/brunch/
 ```
 
-A drag bingo brunch across three floors of a Shoreditch bar with a rooftop. The drinks are bubbles or mimosa cocktails, and there are games as well as bingo. A later drag and disco day party, from 4.30pm, is £5.50 entry without the brunch.  [Our bottomless brunch guide](/articles/bottomless-brunch-london/) compares it with the brunches that come without a show.
+A drag bingo brunch across three floors of a Shoreditch bar with a rooftop. The drinks are bubbles or mimosa cocktails, and there are games as well as bingo. A later drag and disco day party, from 4pm, is £5 entry without the brunch. [Our bottomless brunch guide](/articles/bottomless-brunch-london/) compares it with the brunches that come without a show.
 
-### House Gospel Choir brunch, Islington
+### Soul Mama, Islington — themed music brunches
 
 *££ · Angel · Angel Central, 21 Parkfield Street, N1*
 
 ```venue-card
-The show: The choir, noon and 3pm, 20 December 2026
+The show: Live music brunches, soul to Afrobeats
 Price: ££
 Where: Angel Central, 21 Parkfield Street, N1 · Angel
-Booking: ticket | Sold through Ticketmaster
+Booking: ticket
+Button: See the brunches | https://www.soulmama.co.uk/brunches
 ```
 
-The House Gospel Choir performs a brunch at O2 Academy Islington in Angel Central on **Sundays 13 and 20 December 2026**, with **two sittings, at noon and 3pm**. Tickets are sold through Ticketmaster. Soul Mama, on the floor above, runs its own themed live-music brunches on other weekends, from soul and Lovers Rock to Afrobeats, so check you are booking the choir; its programme is on its [brunches page](https://www.soulmama.co.uk/brunches).
+Soul Mama is upstairs in Angel Central and runs themed live-music brunches at weekends, from soul and Lovers Rock to Afrobeats. The **House Gospel Choir** sang its December 2026 brunches at O2 Academy Islington on the floor below; Ticketmaster sells its dates.
 
 ![Diners at tables in Soul Mama, with the glittering Soul Mama stage behind them](../../assets/articles/dinner-and-a-show-london/soul-mama.jpg)
 

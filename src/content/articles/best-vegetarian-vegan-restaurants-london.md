@@ -205,7 +205,7 @@ Groups of 12 or more go through an enquiry form.
 
 ### Rasa, Stoke Newington
 
-*££ · 55 Stoke Newington Church Street · Cited by 1 source*
+*£ · 55 Stoke Newington Church Street · Cited by 1 source*
 
 ```venue-card
 What to order: The Keralan snack tray, then a dosa

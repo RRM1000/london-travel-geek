@@ -531,7 +531,7 @@ Several oyster bars discount in the hours between lunch and dinner.
 
 * **Furness Oyster Bar**, Borough Market — 5 Bedale Street. A stall rather than a restaurant, named by both The Infatuation and Luxury London. Grab-and-go.
 * **Richard Haward's Oysters**, Borough Market — Mersea Island oysters from the Haward family, who have cultivated native oysters in the island's creeks since the 1700s.
-* **Maltby Street Market**, Bermondsey — Friday 5:30pm to 9pm, Saturday 10am to 5pm and Sunday 11am to 4pm, under the railway arches.
+* **Maltby Street Market**, Bermondsey — Saturday 10:30am to 5pm and Sunday 11am to 4pm, under the railway arches.
 
 > **Native oysters run September to April**; rock oysters are year-round. The natives cost more and are the ones the season applies to.
 

@@ -296,7 +296,7 @@ Dinner is a seasonal sharing menu, and there is a pre-theatre set menu. The coun
 
 ### Berenjak, Soho — Persian
 
-*££ · 27 Romilly Street · Michelin Bib Gourmand for 2026 · Cited by 3 sources*
+*£££ · 27 Romilly Street · Michelin Bib Gourmand for 2026 · Cited by 3 sources*
 
 ```venue-card
 What to order: Kababs and flatbread

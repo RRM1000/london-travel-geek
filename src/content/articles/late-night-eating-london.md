@@ -126,7 +126,7 @@ Open round the clock since 1953.
 
 ### Tayyabs, Whitechapel
 
-*££ · 7 min from Whitechapel · walk-in only*
+*££ · 7 min from Whitechapel · book ahead or queue*
 
 ```venue-card
 What to order: Sizzling lamb chops
@@ -134,7 +134,8 @@ Price: ££
 Opening times: Until 11.30pm
 Good to know: Bring your own alcohol
 Where: 83 Fieldgate Street, E1 1JU · 7 min from Whitechapel
-Booking: walk-in | Expect to queue on the pavement
+Booking: ahead | Or queue on the pavement
+
 Button: Visit the website | https://www.tayyabs.co.uk/
 ```
 
@@ -148,7 +149,6 @@ There is no licence, and little corkage.
 
 > ⚠️ **Tayyabs closes at 11.30pm.** After midnight, go to Beigel Bake or Edgware Road.
 
-**No bookings for small groups at peak.**
 
 ### Original Lahore Kebab House, Whitechapel
 

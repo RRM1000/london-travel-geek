@@ -291,7 +291,7 @@ Booking: ticket
 
 *The Clapham Grand.*
 
-It is a restored Edwardian variety house from 1900 on several levels, and it runs a dedicated **Drag & Cabaret strand**, including Riot Cabaret Wrestling (Jingle Bell Brawl on Tuesday 15 December 2026, doors 6.30pm), alongside Bongo's Bingo, club nights, comedy and podcasts.
+It is a restored Edwardian variety house from 1900 on several levels, and it runs a dedicated **Drag & Cabaret strand**, including Riot Cabaret Wrestling, alongside Bongo's Bingo, club nights, comedy and podcasts.
 
 **Check access before booking.** The ground floor is wheelchair accessible, but the **Circle and Balcony are three flights up and the Upper Circle is eight flights to the fifth floor — none of it wheelchair accessible.** Personal assistant tickets and accessible seating go through the venue's access email rather than general sale.
 
@@ -486,7 +486,7 @@ Booking: ticket
 
 **Built around a full themed production rather than a bill of variety turns.**
 
-Shows rotate: current productions include All About Gatsby, A Gatsby Christmas and a one-night Great Gatsby NYE Party on 31 December 2026, with Roxie Rocks Chicago and Copacabana also in the rotation. You are seated at tables.
+Shows rotate: current productions include All About Gatsby and a one-night Great Gatsby NYE Party on 31 December 2026, with Roxie Rocks Chicago and Copacabana also in the rotation. You are seated at tables.
 
 **Four tiers, all inclusive of fees:** **Silver £73.09** gets a reserved area, the show and the after-party but **no food at all**. **Gold £134.89** adds a premium table and a three-course menu, **Diamond £196.69** adds canapés, a welcome drink and a VIP table, and **Royal Diamond £237.89** adds half a bottle of Moët, cloakroom and petit fours.
 
@@ -590,7 +590,7 @@ Booking: easy | Most tickets are on the door too
 
 **The main-room shows in the same building cost several times more.**
 
-A DJ plays before and after the live sets, and each night has its own residency. The Friday and Saturday one is the least like straight-ahead jazz — **jazz-funk, soul, R&B and hip hop** — in the same intimate seated club, with the audience metres from the players: the Late Late Show with Future Movers, **to 5 December 2026**, musical director Phil Meadows, with the line-up changing each month. Wednesdays and Thursdays have their own hosts, such as drummer Jamie Murray on Wednesdays.
+A DJ plays before and after the live sets, and each night has its own residency. The Friday and Saturday one is the least like straight-ahead jazz — **jazz-funk, soul, R&B and hip hop** — in the same intimate seated club, with the audience metres from the players. Wednesdays and Thursdays have their own hosts, such as drummer Jamie Murray on Wednesdays.
 
 The tickets on the door are there even if advance sales have gone.
 

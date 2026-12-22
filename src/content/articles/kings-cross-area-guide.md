@@ -242,7 +242,7 @@ A low-lit café-bar built around the **grilled cheese**, on sourdough with a hou
 
 *Lower Stable Street, down the steps from Stable Street · [Redemption Roasters](https://redemptionroasters.com/pages/locations_sub_page/kings-cross)*
 
-A speciality coffee bar under a brick arch. Since 2016 the company has trained people in prison to roast coffee and work as baristas, and helped them into coffee jobs after release. It serves espresso coffees and batch filter, with sourdough toast and eggs on a short brunch menu. When it's full, there are communal tables outside.
+A speciality coffee bar under a brick arch. Since 2016 the company has trained people in prison as baristas, and helped them into coffee jobs after release. It serves espresso coffees and batch filter, with sourdough toast and eggs on a short brunch menu. When it's full, there are communal tables outside.
 
 ### Le Chocolat Alain Ducasse
 

@@ -424,7 +424,7 @@ Taken in the light-filled **Berkeley Café**, or at the **Chef's Counter** if yo
 
 ```venue-card
 What to order: Sweets built to match the yellow room
-Price: £90 and over
+Price: £85 a head, £55 for children up to 15
 Tea served: Mon–Thu noon to 4pm, Fri–Sun 11am to 4.30pm
 On the walls: Jonathan Baldock's Mask series
 Where: The Gallery at Sketch, Mayfair
@@ -674,7 +674,7 @@ The festive tea runs until 4 January 2027 and is £105 with champagne. The Celes
 
 ### One Aldwych, Covent Garden
 
-*£££ · 5 min from Temple*
+*££££ · 5 min from Temple*
 
 ```venue-card
 What to order: The Charlie and the Chocolate Factory tea

@@ -205,11 +205,11 @@ A wine bar and restaurant with wooden interiors and a chalkboard menu, and a win
 
 ### Casse-Croûte, Bermondsey
 
-*££ · 109 Bermondsey Street, SE1 3XB · bookings by phone*
+*£££ · 109 Bermondsey Street, SE1 3XB · bookings by phone*
 
 ```venue-card
 What to order: The mille-feuille
-Price: ££
+Price: £££
 Opening times: Lunch from noon daily, dinner from 6pm Mon–Sat
 Where: 109 Bermondsey Street, SE1 3XB
 Booking: easy | Walk in, or ring 020 7407 2140
@@ -219,13 +219,13 @@ A small French bistro with red-and-white checked tablecloths and a blackboard me
 
 ### Sessions Arts Club, Clerkenwell
 
-*£££ · Old Sessions House, 22 Clerkenwell Green, EC1R 0NA · over-18s only*
+*££££ · Old Sessions House, 24 Clerkenwell Green, EC1R 0NA · over-18s only*
 
 ```venue-card
 Price: £££
 Opening times: Dinner Mon–Sat 5.30pm to 10pm, lunch Tue–Sun
 Good to know: Over-18s only
-Where: Old Sessions House, 22 Clerkenwell Green, EC1R 0NA
+Where: Old Sessions House, 24 Clerkenwell Green, EC1R 0NA
 Button: Book a table | https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing
 ```
 

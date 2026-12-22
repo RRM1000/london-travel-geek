@@ -367,7 +367,7 @@ Last orders at dinner are at 10.30pm.
 
 ### The French House, Soho
 
-*££ · Dean Street · no music, no phones · Cited by 5 sources*
+*£££ · Dean Street · no music, no phones · Cited by 5 sources*
 
 ```venue-card
 What to order: From the day's menu, upstairs
@@ -456,7 +456,7 @@ You do not need to be a member to eat there. Saturday lunch is the set menu only
 
 ### Borough Market
 
-The cheapest French lunch is at the stalls of **Borough Market**, where Camille sits on Stoney Street. Jumi Cheese sells raclette there. The market is open 10am to 5pm Monday to Friday, 9am to 5pm Saturday and 10am to 4pm Sunday, with different hours over Christmas and the new year.
+The cheapest French lunch is at the stalls of **Borough Market**, where Camille sits on Stoney Street. Jumi Cheese sells raclette there. The market is open 10am to 5pm Tuesday to Friday, 9am to 5pm Saturday and 10am to 4pm Sunday, and on Mondays in December.
 
 #### Pre-theatre and set lunch
 

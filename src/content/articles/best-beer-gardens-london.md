@@ -563,7 +563,6 @@ Button: Book for 8 or more | https://bookings.designmynight.com/book?venue_id=68
 
 Exale Brewing's pub inside the Grade II-listed former Cooke's pie and mash shop, with the garden out the back. **The group rule does not apply on Sundays**, and when the garden is full it is one in, one out. **Closed 24 to 26 December 2026.**
 
-**The Black Eel closes at 3pm on 3 December.** {until=2026-12-04}
 
 ### Bank of Friendship and The Chesham Arms — no bookings
 

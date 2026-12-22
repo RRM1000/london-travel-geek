@@ -71,7 +71,7 @@ Order from the specials board. The tortilla is barely set, the jamón is carved 
 
 ### Kiln, Soho
 
-*58 Brewer Street, W1F 9TL · counter is walk-in*
+*58 Brewer Street, W1F 9TL · walk-in only*
 
 ```venue-card
 What to order: Clay-pot glass noodles and short rib curry
@@ -324,11 +324,11 @@ A covered food hall in a former banana-ripening warehouse, with 21 traders over 
 
 ### Market Halls, Victoria, Oxford Street, Canary Wharf and Paddington
 
-*Four sites · daily, most from 8am · walk-in*
+*Four sites · daily, most kitchens from 11.30am · walk-in*
 
 ```venue-card
 What to order: Roti canai at Gopal's Corner, or a Le Bab kebab
-Opening times: Daily, most from 8am
+Opening times: Daily, lunch from 11.30am; breakfast at Paddington and Canary Wharf
 Where to sit: Long shared tables
 Where: Victoria, Oxford Street, Canary Wharf and Paddington
 Booking: walk-in
@@ -362,7 +362,7 @@ Hot food stalls among the cheese, fish and produce traders under the railway. Th
 
 ```venue-card
 What to order: Oysters, then a Bread Ahead doughnut
-Opening times: Wednesday to Sunday
+Opening times: Tuesday to Sunday until 23 December, then usually Wednesday to Sunday
 Closed: Monday and Tuesday
 Shelter: Covered but open-sided
 Where: Granary Square

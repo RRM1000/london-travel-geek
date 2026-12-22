@@ -295,7 +295,7 @@ Read the [Wapping area guide](/articles/wapping-area-guide/), or walk [four rive
 
 *Zone 1–2 · London Bridge · half a day · Saturday before midday*
 
-Maltby Street Market fills the railway arches on Ropewalk on Fridays from 5.30pm to 9pm, Saturdays 10am to 5pm and Sundays 11am to 4pm. White Cube on Bermondsey Street is free, Shad Thames has its iron gantries over a brick canyon, and the Beer Mile's taprooms mostly open on Saturdays. The Friday antiques market in Bermondsey Square runs from 6am to 2pm.
+Maltby Street Market fills the railway arches on Ropewalk on Saturdays from 10.30am to 5pm and Sundays from 11am to 4pm, and reopens after Christmas on 9 January 2027. White Cube on Bermondsey Street is free, Shad Thames has its iron gantries over a brick canyon, and the Beer Mile's taprooms mostly open on Saturdays. The Friday antiques market in Bermondsey Square runs from 6am to 2pm.
 
 From Monday to Thursday Ropewalk is shuttered arches and most breweries are closed production sites. Ropewalk is one alley wide and stops moving by lunchtime on a Saturday. Borough Market is ten minutes west, and the [Bankside and Borough walk](/articles/bankside-borough-walk/) starts at London Bridge.
 

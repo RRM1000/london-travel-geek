@@ -430,7 +430,7 @@ hub London Paddington, 40 Eastbourne Terrace W2, sells a **Bigger room – Inter
 
 ### Point A Hotels — the only chain that sells it as a feature
 
-*Windowless rooms at Kensington, Liverpool Street and Paddington · Free breakfast booking direct*
+*Windowless rooms at Kensington, King's Cross, Liverpool Street and Paddington · Free breakfast booking direct*
 
 ```venue-card
 Name on the room: "Windowless"

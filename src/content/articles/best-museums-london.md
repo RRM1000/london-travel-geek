@@ -263,6 +263,7 @@ Our [National Gallery guide](/articles/national-gallery-guide/) has the exhibiti
 Don't miss: The Picture Room's hinged walls
 Price: Free
 Opening times: Wednesday to Sunday, 10am to 5pm
+Closed: 4 to 12 January 2027
 How long: An hour
 Where: Lincoln's Inn Fields, Holborn
 Booking: nobookings | Go on a weekday morning to avoid the queue

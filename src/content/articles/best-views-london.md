@@ -896,13 +896,13 @@ Proof of age is requested.
 
 ### Forza Wine, National Theatre
 
-*Free entry · Mon–Sat noon–midnight, Sun to 6.30pm*
+*Free entry · Mon–Sat noon–midnight, closed Sunday*
 
 ```venue-card
 The view: Waterloo Bridge to the Houses of Parliament
 What to drink: The Forza Fiver, white vermouth, £5
 Price: Free entry; cocktails £10 to £13
-Opening times: Noon to midnight, Sundays to 6.30pm
+Opening times: Mon–Sat noon to midnight, closed Sundays
 Kitchen: Stops at 10.30pm, Monday to Saturday
 Where: National Theatre, South Bank
 Booking: walk-in | Or book on its reservations page

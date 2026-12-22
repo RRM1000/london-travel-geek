@@ -102,7 +102,7 @@ Dishoom keeps most tables back for walk-ins. On weekdays from 12pm to 5pm, lunch
 
 ### Hoppers
 
-*£££ · Soho · 4 min from Leicester Square · book weeks ahead*
+*££ · Soho · 4 min from Leicester Square · book weeks ahead*
 
 ```venue-card
 What to order: A hopper with a kari
@@ -255,7 +255,7 @@ Price: Handkerchiefs £14.50; Feasting Menu £49 a head
 Payment: Cashless
 Where: William IV Street · 3 min from Charing Cross; five more
 Booking: ahead | Online only, up to 120 days ahead
-Button: Book a table | https://www.sevenrooms.com/explore/banconegroup/reservations/create/search/?venues=banconerussellsquare%2Cbanconecity%2Cbanconekensington%2Cbanconeboroughyards%2C%2Cbanconesoho%2Cbanconecoventgarden
+Button: Book a table | https://www.sevenrooms.com/explore/banconegroup/reservations/create/search/?venues=banconerussellsquare%2Cbanconecity%2Cbanconekensington%2Cbanconeboroughyards%2Cbanconesoho%2Cbanconecoventgarden
 ```
 
 Bancone has six London restaurants: Covent Garden, Golden Square in Soho, Borough Yards, Kensington, the City and Russell Square. The Covent Garden restaurant on William IV Street holds a 2026 Bib Gourmand.

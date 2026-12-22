@@ -161,7 +161,7 @@ A **vada pav** is a spiced potato fritter in a soft bun with chutneys, Mumbai's 
 ```venue-card
 What to order: Samosa chaat
 Price: £
-Opening times: Tue–Fri 10am to 5pm, Sat from 9am, Sun 10am to 4pm
+Opening times: Tue–Sat 10am to 5pm, Sun 10am to 4pm
 Closed: Monday
 Where: Borough Market · 4 min from London Bridge
 Booking: walk-in

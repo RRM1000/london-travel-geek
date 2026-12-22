@@ -150,6 +150,7 @@ For other places to work, see our [laptop-friendly cafés](/articles/laptop-frie
 ```venue-card
 Price: Free
 Opening times: Wed–Sun 10am to 5pm
+Closed: 4 to 12 January 2027
 Closed: Monday and Tuesday
 Best time: 2pm, when the Picture Room panels open
 Where: 13 Lincoln's Inn Fields, WC2A 3BP

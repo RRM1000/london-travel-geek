@@ -205,7 +205,7 @@ Every multi-attraction ticket gives you 7 days to visit the rest and can be resc
 - **[Tower of London](/articles/tower-of-london-guide/)** (up to £38)
 - **[Westminster Abbey](/articles/westminster-abbey-guide/)** (up to £32)
 - **St Paul's Cathedral** (up to £27)
-- **[Kew Gardens](/articles/kew-gardens-guide/)** (up to £22)
+- **[Kew Gardens](/articles/kew-gardens-guide/)** (£17 to £25 online)
 - **Tower Bridge Exhibition** (up to £18)
 - **Uber Boat by Thames Clippers** 1-Day River Roamer (£24.00 value)
 - **[The View from The Shard](/articles/the-shard-guide/)** (£26.00–£32.00 value)

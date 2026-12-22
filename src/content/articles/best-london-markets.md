@@ -34,7 +34,7 @@ Several markets are also streets worth walking for their own sake: our [best str
 > 💡 **The Short Version.**
 > - **The big food market:** **Borough**, closed Mondays.
 > - **Sunday only:** **Columbia Road**, worth the alarm.
-> - **The smaller food market:** **Maltby Street**, ten minutes from Borough and open from Friday evening to Sunday.
+> - **The smaller food market:** **Maltby Street**, ten minutes from Borough and open Saturday and Sunday.
 > - **Antiques:** **Portobello Road** on Saturday. Friday is a smaller antiques day and better if you want to buy.
 > - **Every day:** **Camden Market**, about 1,000 traders, with most open 10am to 6pm.
 > - **Before dawn:** **Billingsgate** trades early and closes at 8:30am.
@@ -104,7 +104,7 @@ Horn OK Please and Gujarati Rasoi both serve vegetarian Indian food.
 
 ```venue-card
 What to eat: Oysters and waffles, with gin
-Trading days: Fri 5.30pm to 9pm, Sat 10am to 5pm, Sun 11am to 4pm
+Trading days: Sat 10.30am to 5pm, Sun 11am to 4pm
 Best time: At opening; it is packed by midday Saturday
 Where: Ropewalk · 8 min from Bermondsey, 10 from London Bridge
 Button: Visit the website | https://maltbystmarket.squarespace.com/
@@ -112,7 +112,7 @@ Button: Visit the website | https://maltbystmarket.squarespace.com/
 
 A **narrow ropewalk of food traders under the railway arches** since 2010, with about twenty stalls in a corridor. Borough is ten minutes away.
 
-> ⚠️ **Friday evening to Sunday only.** The rest of the week Ropewalk is an alley of shuttered arches.
+> ⚠️ **Weekends only, and back on Saturday 9 January 2027.** The rest of the week Ropewalk is an alley of shuttered arches.
 
 **A few arches do trade midweek**: **40 Maltby Street** is a wine shop and restaurant, open for dinner Wednesday to Saturday and lunch Thursday to Saturday.
 
@@ -429,7 +429,7 @@ An **1881 covered market in cream, maroon and green wrought iron**, standing on 
 
 **Day to day it is shops, bars and restaurants under the ironwork**, not stalls.
 
-> ⚠️ **It keeps City hours and is quiet at weekends.** The shops, bars and restaurants trade on weekdays, and around six on a weekday evening is when it is fullest. At weekends, pop-up markets run from noon to 5pm: SoLo Craft Fair on the second Saturday of the month (next on 12 December 2026).
+> ⚠️ **It keeps City hours and is quiet at weekends.** The shops, bars and restaurants trade on weekdays, and around six on a weekday evening is when it is fullest. At weekends, pop-up markets run from noon to 5pm: SoLo Craft Fair on the second Saturday of the month (next on 9 January 2027).
 
 The market is roofed. It is stop three of eleven on our [City of London walk](/articles/city-of-london-walk/).
 

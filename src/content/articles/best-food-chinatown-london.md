@@ -224,7 +224,7 @@ Our [dim sum guide](/articles/best-dim-sum-london/) compares these with the rest
 
 ### Tao Tao Ju
 
-*££ · 15 Lisle Street · £15 minimum spend · [book a table](https://web.dojo.app/create_booking/vendor/zVkxS5iHOE0AEx5AITZIlNNd3NEbhcfG4qNmfRPt4Gg_restaurant)*
+*£££ · 15 Lisle Street · £15 minimum spend · [book a table](https://web.dojo.app/create_booking/vendor/zVkxS5iHOE0AEx5AITZIlNNd3NEbhcfG4qNmfRPt4Gg_restaurant)*
 
 ```venue-card
 What to order: Har gau, siu mai and xiao long bao
@@ -246,7 +246,7 @@ The crispy aromatic duck starts at £20.80 for a quarter.
 
 ### Plum Valley
 
-*££ · 20 Gerrard Street · dim sum all day · [book a table](https://plumvalley.co.uk/reservations/)*
+*£££ · 20 Gerrard Street · dim sum all day · [book a table](https://plumvalley.co.uk/reservations/)*
 
 ```venue-card
 What to order: Har gau and siu mai, £6.10
