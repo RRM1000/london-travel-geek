@@ -193,7 +193,7 @@ Seven Dials was lit with the rest of Covent Garden on **Thursday 12 November 202
 
 *The Sundial Pillar under the Canopies of Light.*
 
-**Seven Dials Market**, in the old banana warehouse on Earlham Street, has 21 independent street-food traders and two bars, walk-in for small groups. Open **Monday and Tuesday noon to 10pm, Wednesday to Saturday 11am to 11pm, Sunday 11am to 9pm**, and **11am to 8pm on Christmas Eve and Boxing Day**, noon to 8pm on 27 December and closed on Christmas Day ([Seven Dials Market](https://www.sevendialsmarket.com/)).
+**Seven Dials Market**, in the old banana warehouse on Earlham Street, has 21 independent street-food traders and two bars, walk-in for small groups. Open **Monday and Tuesday 11am to 10pm, Wednesday to Saturday 11am to 11pm, Sunday 11am to 9pm**, and **11am to 8pm on Christmas Eve and Boxing Day**, noon to 8pm on 27 December and closed on Christmas Day ([Seven Dials Market](https://www.sevendialsmarket.com/)).
 
 ## 8. Floral Street
 

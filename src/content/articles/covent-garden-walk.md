@@ -16,7 +16,7 @@ faq:
   - q: "What is the best walking route around Covent Garden?"
     a: "Leicester Square to Somerset House, going north into Seven Dials first and coming down into the Piazza in the middle. It is about 2km and takes around two hours with stops. Doing it this way means you see Seven Dials and Neal's Yard before the crowds reach them, and you finish at Somerset House on the Strand, six minutes from the Piazza."
   - q: "What day of the week should I walk around Covent Garden?"
-    a: "Monday, if you like antiques. It is the one day the Apple Market drops handmade craft for antiques and collectables, and Jubilee Market next door runs its Antiques and Collectables market from 5am to 5pm. Every other day both halls sell something else. The cost of a Monday is that Seven Dials Market does not open until noon. Avoid Saturday afternoon, when the Piazza is busiest."
+    a: "Monday, if you like antiques. It is the one day the Apple Market drops handmade craft for antiques and collectables, and Jubilee Market next door runs its Antiques and Collectables market from 5am to 5pm. Every other day both halls sell something else. Avoid Saturday afternoon, when the Piazza is busiest."
   - q: "Is there a free view over Covent Garden Piazza?"
     a: "Yes. Bar Cicoria on level five of the Royal Opera House has a covered, heated terrace looking down over the market roof, it takes walk-ins, and no ticket is needed. It opens daily from midday — until 11pm Monday to Saturday and 9.15pm on Sunday."
   - q: "Can you go inside the Royal Opera House without a ticket?"
@@ -61,7 +61,7 @@ It is about **2km and takes around two hours** with stops. Everything on it is f
 | **2** | Cecil Court | Free | Street always; dealers vary |
 | **3** | Seven Dials | Free | Always |
 | **4** | Neal's Yard | Free | Always |
-| **5** | Seven Dials Market | Free to enter | **Noon on Mon & Tue** |
+| **5** | Seven Dials Market | Free to enter | 11am daily |
 | **6** | Long Acre and Mercer Walk | Free | Shop hours |
 | **7** | St Paul's, the Actors' Church | Free | **Weekdays 9am–5.30pm** |
 | **8** | The Piazza and the Apple Market | Free | Daily 10am–6pm; **antiques Mondays** |
@@ -139,11 +139,11 @@ It is **free to walk into**, mainly walk-in for tables, and it takes bookings on
 
 | Day | Open |
 | --- | --- |
-| **Monday & Tuesday** | **12pm – 10pm** |
+| **Monday & Tuesday** | **11am – 10pm** |
 | Wednesday to Saturday | 11am – 11pm |
 | Sunday | 11am – 9pm |
 
-An early Monday walk arrives before it opens. Traders include **Bleecker**, **Bad Boy Pizza Society** and **Pick & Cheese**, which runs its cheese along a conveyor belt.
+An early walk arrives before it opens. Traders include **Bleecker**, **Bad Boy Pizza Society** and **Pick & Cheese**, which runs its cheese along a conveyor belt.
 
 It has **full step-free access, a lift and wheelchair-accessible toilets**, and a free water refill station.
 
@@ -251,7 +251,7 @@ It is also the handover point to another walk. **Waterloo Bridge is immediately 
 
 ## Where to eat
 
-**Seven Dials Market at stop five** has twenty-one traders, no booking needed for a table of two or three, and full step-free access with a lift. On Monday and Tuesday it does not open until noon.
+**Seven Dials Market at stop five** has twenty-one traders, no booking needed for a table of two or three, and full step-free access with a lift. It opens at 11am every day.
 
 If that does not work:
 
@@ -274,13 +274,13 @@ The [area guide](/articles/covent-garden-area-guide/#where-to-eat-and-drink) cov
 
 | Day | What you get |
 | --- | --- |
-| **Monday** | **Antiques day.** Apple Market switches to antiques and collectables; Jubilee runs its antiques market from 5am. Seven Dials Market not until noon |
+| **Monday** | **Antiques day.** Apple Market switches to antiques and collectables; Jubilee runs its antiques market from 5am. |
 | **Tue–Thu** | Handmade craft in the Apple Market, general market in Jubilee, the calmest crowds of the week |
 | **Friday** | The same, and Seven Dials Market runs to 11pm |
 | **Saturday** | Arts and crafts in Jubilee. The Piazza is at its worst from about noon. Matinee day, so restaurants go early |
 | **Sunday** | Markets open, shops open later at about 11am, **Monmouth Coffee shut**, Seven Dials Market closes at 9pm |
 
-On a Monday, plan lunch late or eat at the Lamb & Flag, as Seven Dials Market opens at noon. **St Paul's Church** is the one weekday-only stop, with visiting hours of 9am to 5.30pm and nothing for the weekend.
+**St Paul's Church** is the one weekday-only stop, with visiting hours of 9am to 5.30pm and nothing for the weekend.
 
 **On time of day:** start at 10am and you get Seven Dials and Neal's Yard before the coach parties, reach the Piazza as the performers start and arrive at the Transport Museum in the afternoon, when it is quieter. At 9am on a Sunday Neal's Yard is empty.
 
