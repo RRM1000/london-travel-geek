@@ -82,9 +82,19 @@ Three Italian restaurants in London hold a Michelin star in the 2026 guide.
 
 *££££ · book online · Cited by 4 sources · 1 Michelin star*
 
+```venue-card
+What to order: Wood-roasted fish and the chocolate nemesis
+Price: £90 and over a head
+Set lunch: £65 or £80, Monday to Thursday
+Lunch: Daily
+Dinner: Monday to Saturday
+Where: On the Thames in Hammersmith
+Booking: ahead | Online for up to eight; larger parties call
+```
+
 **Michelin-starred cooking on the Thames**, in a building designed by Richard Rogers, with an open kitchen and a riverside garden terrace. The menu changes daily and leans on the wood oven: **wood-roasted whole fish** and langoustines, hand-made pasta, and the **chocolate nemesis**, a flourless cake.
 
-**Book online for up to eight people**; larger parties call. Lunch is served daily and dinner Monday to Saturday. The set lunch, Monday to Thursday, is £65 for two courses and £80 for three.
+The set lunch is two courses or three.
 
 ![A triangular slice of dark chocolate nemesis cake with a spoon of crème fraîche, on a white plate](../../assets/articles/best-italian-restaurants-london/river-cafe-chocolate-nemesis.jpg)
 *The chocolate nemesis.*
@@ -93,9 +103,16 @@ Three Italian restaurants in London hold a Michelin star in the 2026 guide.
 
 *£££ · 4 min from Farringdon · closed Sunday · Cited by 8 sources · 1 Michelin star*
 
-**Italian cooking through British produce, from the Clove Club team.** The **parmesan fries** are the starter, but the pasta is the main order, built on British ingredients. There is a bar at the front and a dining room behind it.
+```venue-card
+What to order: Parmesan fries, then pasta
+Price: £40 to £70 a head
+Closed: Sundays
+Bar lunch menu: In the bar only
+Where: 4 min from Farringdon
+Booking: ahead | Online for up to six, or four in the bar
+```
 
-**Closed Sunday.** Book online for up to six; a bar lunch menu is served in the bar only, with bookings for up to four.
+**Italian cooking through British produce, from the Clove Club team.** The **parmesan fries** are the starter, but the pasta is the main order, built on British ingredients. There is a bar at the front and a dining room behind it.
 
 ![Crisp parmesan fries piled on paper and dusted with grated cheese, on a white plate](../../assets/articles/best-italian-restaurants-london/luca-parmesan-fries.jpg)
 *Luca's parmesan fries.*
@@ -104,15 +121,21 @@ Three Italian restaurants in London hold a Michelin star in the 2026 guide.
 
 *££££ · 5 min from Green Park · Cited by 3 sources · 1 Michelin star*
 
+```venue-card
+What to order: Hand-rolled gnocchi or anolini in brodo
+Price: Three courses £95, six £155
+Where: Queen Street, 5 min from Green Park
+Booking: ahead | Online; fee possible within 48 hours
+```
+
 **Angela Hartnett's Mayfair dining room**, starred within four months of opening in 2008 and holding it since. British-Italian cooking from British produce, with **hand-made pasta** and a set-price menu.
 
-The menu is priced by the number of courses, from **three for £95 to six for £155**; order the **hand-rolled gnocchi** or the **anolini in brodo**, small filled pasta in a beef and veal broth.
+The menu is priced by the number of courses. The **anolini in brodo** are small filled pasta in a beef and veal broth.
 
-**Book ahead** online, on Queen Street. Booking takes card details, and a fee may apply for a no-show or a cancellation within 48 hours.
+Booking takes card details, and the fee applies to a no-show or a late cancellation.
 
 ![A slice of pink-cooked loin in red jus with pea puree, on a white plate with leaves and shaved onion](../../assets/articles/best-italian-restaurants-london/murano.jpg)
 *Murano's set-price menu.*
-
 
 ---
 
@@ -124,56 +147,96 @@ No star, but the most citations from the sources.
 
 *£££ · 3 min from Highbury & Islington · dinner Monday to Saturday · Cited by 9 sources*
 
+```venue-card
+What to order: Pappardelle with beef shin ragù
+Price: £40 to £70 a head
+Dinner: Mon–Thu from 6pm, Fri–Sat from 5:30pm
+Sunday: Bank holiday weekends only
+Where: St Paul's Road, 3 min from Highbury & Islington
+Booking: ahead | Online
+```
+
 **Tim Siadatan's seasonal menu of hand-made pasta and charcoal-grilled meats.** The signature is **pappardelle with eight-hour beef shin ragù**. The charcoal grill does whatever is in season.
 
-Dinner starts at 6pm Monday to Thursday and 5:30pm Friday and Saturday; Sunday opens only on bank holiday weekends. Sibling to Padella. St Paul's Road.
+Sibling to Padella.
 
 ![A grilled steak with mashed peas and gravy](../../assets/articles/best-italian-restaurants-london/trullo.jpg)
 *Trullo, Highbury. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/14194656052), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
-
 
 ### Padella, Borough
 
 *£ · virtual queue at Borough · Cited by 9 sources*
 
-**A short menu of hand-rolled pasta at low prices**, with a queue since 2016. Pastas from £9.50 to £16.50: **pici cacio e pepe**, **tagliarini with Dorset crab**, and the pappardelle with beef shin ragù it shares with Trullo. Pasta is cooked to order at a counter you can watch.
+```venue-card
+What to order: Pici cacio e pepe
+Price: Pastas £9.50 to £16.50
+Queue opens: 11am for lunch, 4:30pm for dinner
+Group size: Up to six
+Where: Borough Market
+Booking: nobookings | Join the virtual queue; Soho and Shoreditch book
+```
 
-**No reservations at Borough Market: join the virtual queue** by scanning the QR code at the door or through the Dojo app, and go for a drink until it calls you. The Borough queue opens from 11am for lunch and 4:30pm for dinner, and it seats groups of up to six. Soho and Shoreditch take reservations up to four weeks ahead.
+**A short menu of hand-rolled pasta at low prices**, with a queue since 2016. Beside the pici there are **tagliarini with Dorset crab**, and the pappardelle with beef shin ragù it shares with Trullo. Pasta is cooked to order at a counter you can watch.
+
+**Join the virtual queue** by scanning the QR code at the door or through the Dojo app, and go for a drink until it calls you. Soho and Shoreditch take reservations up to four weeks ahead.
 
 ![The interior counter of Padella with cooks working behind it](../../assets/articles/best-italian-restaurants-london/padella.jpg)
 *Padella, Borough. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/28035454561), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-
 ### Manteca, Shoreditch
 
 *£££ · 10 min from Old Street · Cited by 8 sources · Bib Gourmand*
+
+```venue-card
+What to order: House salumi, then the pasta
+Price: £40 to £70 a head
+Opening times: Daily, lunch and dinner
+Lunch deal: Weekdays, built on rigatoni
+Where: 10 min from Old Street
+Booking: ahead | Online
+```
 
 ![Thick strands of pasta coated in a glossy orange sauce with cracked black pepper, in a dark pan](../../assets/articles/best-italian-restaurants-london/manteca.jpg)
 *The pig skin ragù rigatoni.*
 
 **Chris Leach and David Carter's nose-to-tail Italian**, with **whole-animal butchery feeding a menu of house-cured salumi and hand-rolled pasta**. The salumeria is on site and visible.
 
-The pasta follows the season: the dinner menu has **malloreddus with Leghorn chicken ragù** and **campanelle with goat ragù**, and weekdays have a lunch deal built on rigatoni. Start with the **house salumi**.
-
-**Book online.** Open daily for lunch and dinner.
+The pasta follows the season: the dinner menu has **malloreddus with Leghorn chicken ragù** and **campanelle with goat ragù**.
 
 ### Bocca di Lupo, Soho
 
 *£££ · 2 min from Piccadilly Circus · book ahead · Cited by 7 sources*
 
+```venue-card
+What to order: Small plates from several regions
+Price: £40 to £70 a head
+Opening times: Monday to Saturday, Sunday 5pm to 9:30pm
+Post-theatre menu: After 9:30pm
+Best seats: The Chef's Counter
+Where: Archer Street, 2 min from Piccadilly Circus
+Booking: ahead | Some seats held for walk-ins
+```
+
 **Regional cooking from across Italy, served trattoria-style in a buzzy Soho room**, with **every dish labelled with the region it comes from**. The menu is a phrasebook of the twenty main dialects of Italian cuisine and is updated twice a day. Dishes come in **small or large plate sizes**, so a table can order eight regional dishes rather than three courses. The **Chef's Counter seats face the open kitchen**.
 
-**It books ahead, and some seats are held for walk-ins.** Archer Street. Open Monday to Saturday, with a post-theatre menu after 9:30pm; Sunday is 5pm to 9:30pm. Gelupo across the road is the same owners' ice cream shop — go afterwards.
+Gelupo across the road is the same owners' ice cream shop — go afterwards.
 
 ![The frontage of Bocca di Lupo on Archer Street in Soho](../../assets/articles/best-italian-restaurants-london/bocca-di-lupo.jpg)
 *Bocca di Lupo, Archer Street. Photo: [Andrew Davidson](https://commons.wikimedia.org/wiki/File:Bocca_Di_Lupo.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).*
-
 
 ### Lina Stores, Soho
 
 *££ · Brewer Street · deli open daily · Cited by 5 sources*
 
-The **mint-green deli on Brewer Street, open since 1944.** The deli sells fresh handmade pasta and sauces, open Monday to Saturday 10am to 8pm and Sunday 11am to 7pm. The group also runs restaurants, including one on Greek Street. **Take the pasta home.**
+```venue-card
+What to order: Fresh handmade pasta to take home
+Price: £15 to £35 a head
+Opening times: Mon–Sat 10am to 8pm, Sun 11am to 7pm
+Restaurants: Several, one on Greek Street
+Where: Brewer Street, Soho
+```
+
+The **mint-green deli has been open since 1944.** It sells sauces as well as the pasta, and the group also runs restaurants.
 
 ![The mint-green frontage of the Lina Stores deli on Brewer Street](../../assets/articles/best-italian-restaurants-london/lina-stores.jpg)
 
@@ -183,9 +246,16 @@ The **mint-green deli on Brewer Street, open since 1944.** The deli sells fresh 
 
 *££ · 3 min from Charing Cross · Cited by 5 sources · Bib Gourmand*
 
+```venue-card
+What to order: Silk handkerchief pasta
+Price: £15 to £35 a head
+Where: 3 min from Charing Cross
+Booking: ahead | Up to 120 days ahead, for up to four guests
+```
+
 The **silk handkerchief pasta** is the signature, and the carbonara version comes with confit egg yolk.
 
-Covent Garden takes online bookings for up to four guests, up to 120 days ahead; Kensington books parties of up to 30. The pasta is the same at every Bancone.
+Kensington books parties of up to 30. The pasta is the same at every Bancone.
 
 ![The Bancone restaurant frontage on Lower James Street in Soho](../../assets/articles/best-italian-restaurants-london/bancone.jpg)
 
@@ -195,9 +265,15 @@ Covent Garden takes online bookings for up to four guests, up to 120 days ahead;
 
 *£ · 5 min from Russell Square · Cited by 5 sources*
 
-**A Lamb's Conduit Street Italian restaurant, open since 1983.** Order **lasagne, spaghetti alle vongole or spaghetti alla carbonara**, with garlic bread to start. 
+```venue-card
+What to order: Lasagne, or spaghetti alle vongole
+Price: Under £15 a head
+Opening times: Daily from noon
+Where: Lamb's Conduit Street, 5 min from Russell Square
+Booking: ahead | By phone only, 020 7242 4119
+```
 
-**Booking is by phone only** (020 7242 4119). It is open daily from noon.
+**An Italian restaurant open since 1983.** The spaghetti alla carbonara is the third order, with garlic bread to start.
 
 ---
 
@@ -211,9 +287,15 @@ Each of these cooks somewhere specific rather than "Italy".
 
 *£££ · 5 min from Goodge Street · Cited by 4 sources · Michelin Guide*
 
-**Sicilian cooking with the Moorish influence kept in**, across the first two floors of a Fitzrovia townhouse, with private dining above. Sicily's Arab inheritance shows in **saffron, almonds, raisins, cinnamon and spice**. Expect **pasta alla Norma** with fried aubergine and ricotta salata, and arancini.
+```venue-card
+What to order: Pasta alla Norma and arancini
+Price: £40 to £70 a head
+Opening times: Monday to Saturday, 10:30am to 10:30pm
+Closed: Sundays
+Where: Charlotte Street, 5 min from Goodge Street
+```
 
-**Closed Sunday**; open Monday to Saturday from 10:30am to 10:30pm. Charlotte Street.
+**Sicilian cooking with the Moorish influence kept in**, across the first two floors of a Fitzrovia townhouse, with private dining above. Sicily's Arab inheritance shows in **saffron, almonds, raisins, cinnamon and spice**. The **pasta alla Norma** comes with fried aubergine and ricotta salata.
 
 ![The Norma frontage on a sunny day, with diners at outdoor tables under a striped awning](../../assets/articles/best-italian-restaurants-london/norma-fitzrovia-frontage.jpg)
 *Norma, Charlotte Street.*
@@ -222,9 +304,17 @@ Each of these cooks somewhere specific rather than "Italy".
 
 *£££ · Ezra Street · Cited by 4 sources*
 
-Cooking from Campania, the coast around Naples and Amalfi, on Ezra Street, a minute from Columbia Road flower market. Pasta is made by hand every day, and you can buy it fresh to take home along with the restaurant's ragù.
+```venue-card
+What to order: The handmade pasta
+Price: £40 to £70 a head
+Sunday: Noon to 5pm
+Good for: After the flower market
+Where: Ezra Street, by Columbia Road
+```
 
-**Go on a Sunday** and do the flower market first — it runs 8am to about 3pm. The restaurant opens Sundays from noon to 5pm.
+Cooking from Campania, the coast around Naples and Amalfi, a minute from Columbia Road flower market. Pasta is made by hand every day, and you can buy it fresh to take home along with the restaurant's ragù.
+
+**Go on a Sunday** and do the flower market first — it runs 8am to about 3pm.
 
 ![A plate of pasta with clams and mussels in a light tomato sauce](../../assets/articles/best-italian-restaurants-london/campania-and-jones-seafood-pasta.jpg)
 *The seafood pasta at Campania & Jones.*
@@ -233,11 +323,18 @@ Cooking from Campania, the coast around Naples and Amalfi, on Ezra Street, a min
 
 *££ · 4 min from Farringdon · Cited by 4 sources*
 
+```venue-card
+What to order: Bistecca alla fiorentina
+Price: £15 to £35 a head
+To drink: Negronis and spritzes, £5
+Closed: 24 to 28 December 2026
+Where: 4 min from Farringdon
+Booking: ahead | Online
+```
+
 Unfussy Florentine cooking from the late Russell Norman.
 
-**The bistecca alla fiorentina is the order**, the restaurant's signature dish. The menu is classic Florentine, and the bar pours £5 negronis and spritzes.
-
-It is closed 24 to 28 December 2026 inclusive. Book online.
+**The bistecca is the restaurant's signature dish.** The rest of the menu is classic Florentine.
 
 ![The gold-lettered Trattoria Brutto sign above pale green shopfront doors, with an Aperto sign hanging](../../assets/articles/best-italian-restaurants-london/brutto-trattoria-frontage.jpg)
 *Brutto, Clerkenwell.*
@@ -246,36 +343,58 @@ It is closed 24 to 28 December 2026 inclusive. Book online.
 
 *££ · 5 min from Peckham Rye · Cited by 4 sources*
 
-**Homely Italian cooking and an all-Italian wine list** in a Peckham dining room on Bellenden Road. The menu changes seasonally.
+```venue-card
+What to order: Pasta from the seasonal menu
+Price: £15 to £35 a head
+Opening times: Daily, Monday dinner only, Sunday until 4pm
+To drink: An all-Italian wine list
+Where: Bellenden Road, 5 min from Peckham Rye
+```
+
+**Homely Italian cooking** in a Peckham dining room.
 
 ![A plate of casarecce pasta with capers, dressed simply and finished with grated parmesan](../../assets/articles/best-italian-restaurants-london/artusi.jpg)
 
 *Artusi's casarecce.*
 
-Open daily; Monday is dinner only and Sunday closes at 4pm.
-
 ### Legare, Shad Thames — modern Italian
 
 *££ · 10 min from London Bridge · Cited by 4 sources*
 
+```venue-card
+What to order: Fettuccine with fennel sausage ragù, £23
+Price: £15 to £35 a head
+Opening times: Monday dinner only, Sunday until 4pm
+Children: Over 16 only at dinner
+Where: By Tower Bridge, 10 min from London Bridge
+Booking: ahead | On OpenTable
+```
+
 ![Wide ribbons of fresh egg pasta with sausage ragu, crisp breadcrumbs and grated cheese in a shallow bowl](../../assets/articles/best-italian-restaurants-london/legare.jpg)
 *Legare's pasta.*
 
-**A neighbourhood restaurant in the warehouse streets by Tower Bridge**, with a regularly changing menu of seasonal antipasti and pasta built on British produce. The wine list is drawn from small Italian producers.
+**A neighbourhood restaurant in the warehouse streets**, with a regularly changing menu of seasonal antipasti and pasta built on British produce. The wine list is drawn from small Italian producers.
 
-The menu changes every week and carries four fresh pastas, such as **fettuccine with fennel sausage and cavolo nero ragù** (£23 in December 2026) or **pumpkin and ricotta ravioli** with brown butter and sage.
-
-**Monday is dinner only and Sunday closes at 4pm. Book on OpenTable; at dinner, children must be over 16.** A stone's throw from Tower Bridge.
+The menu changes every week and carries four fresh pastas, such as the fettuccine, which has cavolo nero in the ragù (December 2026 price), or **pumpkin and ricotta ravioli** with brown butter and sage.
 
 ### Noci, Islington — pasta-led
 
 *££ · 4 min from Angel · Cited by 4 sources*
 
+```venue-card
+What to order: Cacio e pepe on paccheri
+Price: £15 to £35 a head
+Deal: Pasta and wine £20, weekdays from 5:30pm
+Other sites: Shoreditch, Battersea and Richmond
+Where: Islington Green, 4 min from Angel
+Booking: ahead | Takes bookings
+```
+
 **A pasta-led menu of fresh pasta and Italian wine**, in a dining room overlooking Islington Green.
 
-Order the **cacio e pepe** on paccheri or the **beef shin and Chianti ragù** with pappardelle.
+The other order is the **beef shin and Chianti ragù** with pappardelle.
 
-**It takes bookings.** Islington is the original; there are sites in Shoreditch, Battersea and Richmond. Islington has a pasta-and-wine deal at £20 from 5:30pm, Monday to Friday.
+Islington is the original.
 
 ![A dark bowl of wide paccheri tubes in a brown ragù, topped with a curl of soft cheese](../../assets/articles/best-italian-restaurants-london/noci-pasta-ragu.jpg)
 *Noci's paccheri.*
@@ -284,9 +403,14 @@ Order the **cacio e pepe** on paccheri or the **beef shin and Chianti ragù** wi
 
 *££ · 7 min from Hackney Central*
 
-**A Milanese restaurant on Wilton Way** from the team behind Lupa. Milanese means butter and rice rather than olive oil and tomato; the classics to look for are **risotto alla milanese**, stained with saffron, and **cotoletta**, the breaded veal cutlet.
+```venue-card
+What to order: Risotto alla milanese or cotoletta
+Price: £15 to £35 a head
+Where: Wilton Way, 7 min from Hackney Central
+Booking: ahead | Online
+```
 
-**Book online.**
+**A Milanese restaurant** from the team behind Lupa. Milanese means butter and rice rather than olive oil and tomato: the risotto is stained with saffron, and the cotoletta is a breaded veal cutlet.
 
 ![Saffron-yellow risotto alla milanese topped with a braised, bone-in veal shank and gremolata](../../assets/articles/best-italian-restaurants-london/ornella-risotto-milanese.jpg)
 *Ornella's risotto alla milanese.*
@@ -295,9 +419,18 @@ Order the **cacio e pepe** on paccheri or the **beef shin and Chianti ragù** wi
 
 *£££ · 5 min from South Kensington*
 
-**A butcher's-shop restaurant** (*macellaio* means butcher) built around Piedmontese **Fassona** beef. Fassona is a lean breed served rare and unadorned: **carpaccio** and **battuta**, a hand-cut tartare. The restaurant is corkage free.
+```venue-card
+What to order: Fassona beef carpaccio or battuta
+Price: £40 to £70 a head
+To drink: Corkage is free
+Other sites: Soho and Clerkenwell
+Where: 5 min from South Kensington
+Booking: ahead | Online
+```
 
-**Book online.** There are sites in South Kensington, Soho and Clerkenwell; South Kensington is the original.
+**A butcher's-shop restaurant** (*macellaio* means butcher) built around Piedmontese **Fassona** beef. Fassona is a lean breed served rare and unadorned: **carpaccio** and **battuta**, a hand-cut tartare.
+
+South Kensington is the original site.
 
 ![Sliced tagliata steak with the bone alongside, seared and pink in the middle, on a dark plate with sea salt](../../assets/articles/best-italian-restaurants-london/macellaio-rc-tagliata.jpg)
 *Macellaio RC's tagliata.*
@@ -312,7 +445,13 @@ Rooms worth booking for the room.
 
 ### The Big Mamma group
 
-Five London restaurants from the same French-Italian group, each with its own theme. What you are booking is the room.
+```venue-card
+What to expect: A themed room at each
+Where: Fitzrovia, Covent Garden, Kensington, Shoreditch, Marylebone
+Booking: ahead | Opens 30 days ahead at 9am; some tables kept for walk-ins
+```
+
+Five London restaurants from the same French-Italian group. What you are booking is the room.
 
 ![The dining room at Circolo Popolare, its walls stacked with bottles under a ceiling of hanging greenery, wisteria and fairy lights](../../assets/articles/best-italian-restaurants-london/circolo-popolare-room.jpg)
 *Circolo Popolare, on Rathbone Place.*
@@ -323,15 +462,25 @@ Five London restaurants from the same French-Italian group, each with its own th
 - **Gloria**, Shoreditch — a trattoria with 1970s Capri vibes, and a six-inch lemon pie topped with a tower of meringue. [Book](https://www.sevenrooms.com/explore/gloria/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf&tracking=bmg)
 - **Carlotta**, Marylebone — Italian-American rather than Italian, a tribute to the families who took their recipes to America, with a Rosso Levanto marble bar and a terrace. [Book](https://www.sevenrooms.com/explore/carlottauk/reservations/create/search?venues=avemariolondon%2Ccircolopopolare%2Ccarlottauk%2Cgloria%2Cjacuzzi%2Cbarbarellacanarywharf&tracking=bmg)
 
-> ⚠️ **Bookings open 30 days ahead at 9am.** If the website shows no time slot, the restaurant is full. Each keeps some tables for walk-ins.
+> ⚠️ **If the website shows no time slot, the restaurant is full.**
 
 ### Forza Wine, South Bank
 
 *£££ · 5 min from Waterloo · Cited by 4 sources*
 
+```venue-card
+What to order: Sharing plates and natural wine
+Price: £40 to £70 a head
+Opening times: Monday to Saturday, noon to midnight
+Kitchen: Until 10.30pm
+Closed: Sundays
+Where: National Theatre, 5 min from Waterloo
+Booking: ahead | Online
+```
+
 A wine bar at the **National Theatre** with a wraparound terrace, no theatre ticket required. It serves seasonal, Italian-ish sharing plates rather than a full menu, and the wine is natural and low-intervention.
 
-**The National Theatre bar books online and opens Monday to Saturday, noon to midnight, with the kitchen serving until 10.30pm; it is closed on Sundays.** Forza Wine also has sites in Soho and Peckham.
+Forza Wine also has sites in Soho and Peckham.
 
 ![Two hands clinking cocktail glasses on a rooftop terrace at sunset, with the London skyline behind](../../assets/articles/best-italian-restaurants-london/forza-wine-golden-hour-terrace.jpg)
 *Forza Wine's terrace.*
@@ -340,11 +489,18 @@ A wine bar at the **National Theatre** with a wraparound terrace, no theatre tic
 
 *£££ · 3 min from Knightsbridge · Cited by 3 sources*
 
+```venue-card
+What to order: Vitello alla Milanese, £80
+Price: £40 to £70 a head
+Lunch deal: Three courses £38, weekdays noon to 4pm
+Payment: Card only, 15% service added
+Where: Pavilion Road, 3 min from Knightsbridge
+Booking: ahead | Online
+```
+
 **A Knightsbridge trattoria open since 1974**, a two-minute walk from Harrods and Harvey Nichols. The cooking is the classic Italian repertoire, and the sister restaurant Sale e Pepe Mare at The Langham cooks seafood.
 
-Order the **vitello alla Milanese**, a pan-fried 600g bone-in veal chop (£80), or the **bucatini cacio e pepe** (£23 as a starter); every pasta comes in starter and main portions. It is card only, and 15% service is added. The weekday lunch is **three courses for £38**, Monday to Friday from noon to 4pm, and the desserts come from a daily display.
-
-**Book online.** Pavilion Road.
+The **vitello alla Milanese** is a pan-fried 600g bone-in veal chop. The other order is the **bucatini cacio e pepe** (£23 as a starter); every pasta comes in starter and main portions. The desserts come from a daily display.
 
 ![A trolley of desserts including cheesecake, lemon meringue pie and cannoli, plated and ready to serve](../../assets/articles/best-italian-restaurants-london/sale-e-pepe-dessert-trolley.jpg)
 *The dessert trolley at Sale e Pepe.*
@@ -353,13 +509,19 @@ Order the **vitello alla Milanese**, a pan-fried 600g bone-in veal chop (£80), 
 
 *££££ · 3 min from Green Park · Cited by 3 sources*
 
-**A Mayfair restaurant since 1978**, now part of the Soho House group, on Burlington Gardens. All-day Italian inspired by Northern Italy: breakfast, lunch and dinner, with **cicchetti** (Venetian small plates) and spritzes at the bar.
+```venue-card
+What to order: Cicchetti and a spritz at the bar
+Price: £90 and over a head
+Breakfast: Weekdays from 7am, weekends from 8am
+Good for: Breakfast, lunch or dinner
+Where: Burlington Gardens, 3 min from Green Park
+Booking: ahead | Online
+```
 
-**Book online.** Open for breakfast from 7am on weekdays and 8am at weekends.
+**A Mayfair restaurant since 1978**, now part of the Soho House group. It serves all-day Italian inspired by Northern Italy, and **cicchetti** are Venetian small plates.
 
 ![The green-and-white striped awnings of Cecconi's on Burlington Gardens](../../assets/articles/best-italian-restaurants-london/cecconis.jpg)
 *Cecconi's, Burlington Gardens. Photo: [Ewan Munro](https://commons.wikimedia.org/wiki/File:Cecconis,_Mayfair,_London_(3872025826).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).*
-
 
 ---
 
