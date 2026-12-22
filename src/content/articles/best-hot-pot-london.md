@@ -108,16 +108,24 @@ Save the noodles for the end and drink some of the soup off a clear base before 
 
 *£££ · Leicester Square · Cited by 7 sources · book a few days ahead*
 
+```venue-card
+What to order: A Sichuan broth with wagyu slices
+Price: £40 to £60 a head
+Good for: Your first hot pot
+Opening times: The O2 from 11.30am Mon–Fri, 11am Sat–Sun
+Second branch: The O2, quieter except on arena nights
+Where: The Trocadero, near Leicester Square
+Booking: ahead | A few days ahead
+```
+
 ![A Haidilao table: a divided rectangular pot of mala and clear broth, raw plates of fish, beef and prawn paste, and a ring of dipping sauces and dry seasonings from the counter](../../assets/articles/best-hot-pot-london/haidilao-table.jpg)
 *Haidilao's sauce counter.*
 
-**The most-cited hot pot in London**, named by seven of the seventeen sources read for this page, and the one to start with if you have never done this. Sichuan broths (mala, tomato, mushroom, pork bone) with wagyu slices, prawn paste, tripe and duck blood if you want it, and noodles stretched by hand at the table.
+**The most-cited hot pot in London**, named by seven of the seventeen sources read for this page. Sichuan broths (mala, tomato, mushroom, pork bone) with wagyu slices, prawn paste, tripe and duck blood if you want it, and noodles stretched by hand at the table.
 
 On arrival you get an apron, a hair tie and a fabric bag so your coat does not smell of chilli oil. There is a tablet menu with pictures, a large sauce counter with printed recipes, and free snacks and manicures for anyone waiting.
 
-**You can book.** The O2 branch takes reservations online and opens at 11.30am on weekdays and 11am at weekends.
-
-**There are two London branches, and the second one is the tip.** The original is at the Trocadero off Piccadilly Circus; the other is **inside The O2**, and it is quieter except on arena nights.
+**There are two London branches, and the second one is the tip.** The original is at the Trocadero off Piccadilly Circus; the other is **inside The O2**, and takes reservations online.
 
 ### Happy Lamb Hot Pot, Holborn
 
@@ -127,9 +135,18 @@ On arrival you get an apron, a hair tie and a fabric bag so your coat does not s
 
 *££ · Holborn · Cited by 6 sources · book a few days ahead*
 
+```venue-card
+What to order: Lamb in the Mongolian herbal broth
+Price: £20 to £40 a head
+Opening times: Daily, noon to 10.30pm
+Good for: Hot pot without the chilli
+Where: Holborn; also Bayswater
+Booking: ahead | A few days ahead
+```
+
 Mongolian rather than Sichuan, and clear proof that hot pot is not synonymous with chilli. The house broth is a clear herbal bone stock simmered for six hours with goji berries, jujubes and ginseng, and the lamb is sliced thin enough to curl. The Mongolian principle is that a good broth should not need a dipping sauce.
 
-It was founded by the original team behind Little Sheep, and came first in a UK-wide readers' poll run by the diaspora site Red Scarf in 2023. Two London branches, Holborn and Bayswater, and the Holborn one is open daily from noon to 10.30pm. Loud, bright and full of students.
+It was founded by the original team behind Little Sheep, and came first in a UK-wide readers' poll run by the diaspora site Red Scarf in 2023. The Holborn branch is loud, bright and full of students.
 
 ### Shu Xiang Ge, Chinatown
 
@@ -139,9 +156,17 @@ It was founded by the original team behind Little Sheep, and came first in a UK-
 
 *£££ · Chinatown · Cited by 5 sources · book a few days ahead*
 
+```venue-card
+What to order: The nine-grid pot
+Price: £40 to £60 a head
+If you want it mild: The yuanyang split pot
+Where: Gerrard Street, Chinatown
+Booking: ahead | A few days ahead
+```
+
 The nine-grid pot, or jiugongge: one broth divided into nine compartments, so tripe that wants thirty seconds and beef aorta that wants five minutes each cook in the grid that suits them. Almost nobody else in London serves it. A yuanyang split pot is the way out for anyone at the table who cannot take the mala.
 
-It claims to be London's first dedicated Sichuan hot pot restaurant, and has moved from New Oxford Street to Gerrard Street since. The room is basic, and one guide says the service can be hit and miss while the flavours are not.
+It claims to be London's first dedicated Sichuan hot pot restaurant, and has moved here from New Oxford Street since. The room is basic, and one guide says the service can be hit and miss while the flavours are not.
 
 ### Tian Fu, Shepherd's Bush
 
@@ -151,9 +176,17 @@ It claims to be London's first dedicated Sichuan hot pot restaurant, and has mov
 
 *££ · Shepherd's Bush · Cited by 5 sources · book a few days ahead*
 
+```venue-card
+What to order: The pot, with offal or lamb and beef
+Price: £20 to £40 a head
+Good for: Anyone who would rather not cook
+Where: Shepherd's Bush
+Booking: ahead | A few days ahead
+```
+
 A West London Sichuanese that the guides keep sending people to, with offal taken seriously: intestine, tripe, blood tofu and ox tongue, alongside lamb and beef.
 
-The stir-fry menu is rated as highly as the pot, so it works for someone who does not want to cook their own dinner. A neighbourhood restaurant rather than a night out.
+The stir-fry menu is rated as highly as the pot. It is a neighbourhood restaurant rather than a night out.
 
 ### Hotto Potto, Aldgate
 
@@ -163,9 +196,16 @@ The stir-fry menu is rated as highly as the pot, so it works for someone who doe
 
 *££ · Aldgate · Cited by 4 sources · book a few days ahead*
 
-Sichuan hot pot with fiery broths and a charcoal barbecue list alongside the pot. Mixed platters help anyone frozen by the length of the order sheet.
+```venue-card
+What to order: Sichuan hot pot with a mixed platter
+Price: £20 to £40 a head
+Opening times: Daily, noon to 10.30pm
+Good for: Karaoke, in a room booked separately
+Where: Aldgate
+Booking: ahead | Online, a few days ahead
+```
 
-It opens daily from noon to 10.30pm, takes bookings online, and has a karaoke room (KTV) that can be booked separately.
+Sichuan hot pot with fiery broths and a charcoal barbecue list alongside the pot. Mixed platters help anyone frozen by the length of the order sheet.
 
 ### Da Long Yi, Fitzrovia
 
@@ -175,11 +215,20 @@ It opens daily from noon to 10.30pm, takes bookings online, and has a karaoke ro
 
 *£££ · Fitzrovia · Cited by 3 sources · book a few days ahead*
 
+```venue-card
+What to order: Volcano Beef
+Price: £40 to £60 a head
+All you can eat: £33.99, children £18.99
+If you want it milder: Dual pot with tomato and fried egg
+Where: Off Berners Street, Fitzrovia
+Booking: ahead | A few days ahead; all-you-can-eat is walk-in
+```
+
 The signature broth is beef tallow, dried chillies, Sichuan peppercorns and more than twenty aromatics, and reviewers say the heat builds in layers. Order it as a dual pot with the tomato and fried egg base on the other side.
 
-The dish to order is the Volcano Beef: marbled beef built into a cone over crushed ice with chilli oil poured down the middle, which cooks in seconds. The room off Berners Street is warmer and softer-lit than most.
+The Volcano Beef is marbled beef built into a cone over crushed ice with chilli oil poured down the middle, which cooks in seconds. The room is warmer and softer-lit than most.
 
-There is also an all-you-can-eat pot, **walk-ins only**, at **£33.99** in December 2026 (children £18.99, service charge extra): Monday to Wednesday all day, and Thursday to Sunday if you pay and leave before 6pm or sit after 9pm.
+The all-you-can-eat pot (December 2026 prices, service charge extra) runs Monday to Wednesday all day, and Thursday to Sunday if you pay and leave before 6pm or sit after 9pm.
 
 ### Super Three, Poplar
 
@@ -189,9 +238,17 @@ There is also an all-you-can-eat pot, **walk-ins only**, at **£33.99** in Decem
 
 *££ · Poplar · Cited by 3 sources · book a few days ahead*
 
-All-you-can-eat Sichuan hot pot on a spicy butter base with a Korean charcoal grill built into the same table, so a group that cannot agree between hot pot and barbecue does not have to. You grill while the pot comes up to heat, then swap.
+```venue-card
+What to order: All-you-can-eat Sichuan pot and grill
+Price: £20 to £40 a head
+Good for: Groups split between hot pot and barbecue
+Where: East India Dock Road, Poplar
+Booking: ahead | Takes bookings
+```
 
-On East India Dock Road, a few doors from Han Restaurant. This is the value end of Sichuan cooking in London, and the Sichuan à la carte menu is as well regarded as the pot.
+The hot pot has a spicy butter base, and a Korean charcoal grill is built into the same table. You grill while the pot comes up to heat, then swap.
+
+It is a few doors from Han Restaurant. This is the value end of Sichuan cooking in London, and the Sichuan à la carte menu is as well regarded as the pot.
 
 ### Han Restaurant, Poplar
 
@@ -201,9 +258,17 @@ On East India Dock Road, a few doors from Han Restaurant. This is the value end 
 
 *££ · Poplar · Cited by 2 sources · book a few days ahead*
 
-The beef tallow arrives moulded into the shape of a bear and melts into the broth in front of you. The reason to come is the Hainanese coconut chicken pot: sweet, clear and gentle, with no heat at all.
+```venue-card
+What to order: Hainanese coconut chicken pot
+Price: £20 to £40 a head
+Good for: No heat at all
+Where: Two doors from Super Three, Poplar
+Booking: ahead | Takes bookings
+```
 
-Crab pot, barbecue, Dongbei stews and Sichuan stir-fries fill out a long menu. It sits two doors from Super Three, so if one has a queue the other will not.
+The beef tallow arrives moulded into the shape of a bear and melts into the broth in front of you. The reason to come is the coconut chicken pot, which is sweet, clear and gentle.
+
+Crab pot, barbecue, Dongbei stews and Sichuan stir-fries fill out a long menu. If Super Three has a queue, try here.
 
 ### Shujie Hotpot, Holborn
 
@@ -212,6 +277,14 @@ Crab pot, barbecue, Dongbei stews and Sichuan stir-fries fill out a long menu. I
 *Shujie.*
 
 *££ · Holborn · Cited by 2 sources · book a few days ahead*
+
+```venue-card
+What to order: Sichuan pot, then red sugar ciba
+Price: £20 to £40 a head
+Good for: Duck intestine, pork brain and beef aorta
+Where: Holborn
+Booking: ahead | A few days ahead
+```
 
 Regulars call it the most Sichuanese pot in London, with duck intestine, pork brain and beef aorta on the menu in earnest. Both sources naming it are Chinese-language, and both recommend the red sugar ciba, glutinous rice cakes fried and rolled in brown sugar, to finish.
 
@@ -225,9 +298,17 @@ It came third in Red Scarf's 2023 UK readers' poll once the list is narrowed to 
 
 *£ · Aldgate · Cited by 2 sources · walk in*
 
-Malatang rather than shared hot pot, and the easiest first solo meal in this guide. You take a basket to a chilled counter and load it with what you want (beef rolls, tripe, lotus root, Fuzhou fish balls, frozen tofu, sweet potato vermicelli, greens), then it is weighed, priced and cooked into one bowl.
+```venue-card
+What to order: A basket of 400g to 500g, by weight
+Price: Under £20 a head
+Good for: Your first solo hot pot
+Where: Aldgate
+Booking: walk-in
+```
 
-Broadsheet's rule of thumb is 400 to 500 grams of ingredients per person, which most first-timers overshoot. The milky beef bone broth absorbs the sauce better than the clear bases. Build the dip from Chinkiang black vinegar, light soy, sesame paste, chilli powder, minced garlic and a lot of coriander.
+Malatang rather than shared hot pot. You take a basket to a chilled counter and load it with what you want (beef rolls, tripe, lotus root, Fuzhou fish balls, frozen tofu, sweet potato vermicelli, greens), then it is weighed, priced and cooked into one bowl.
+
+The weight is Broadsheet's rule of thumb per person, which most first-timers overshoot. The milky beef bone broth absorbs the sauce better than the clear bases. Build the dip from Chinkiang black vinegar, light soy, sesame paste, chilli powder, minced garlic and a lot of coriander.
 
 ### Yangguofu Malatang, Chinatown
 
@@ -237,7 +318,13 @@ Broadsheet's rule of thumb is 400 to 500 grams of ingredients per person, which 
 
 *£ · Chinatown · Cited by 2 sources · walk in*
 
-The other malatang place, at 47-49 Charing Cross Road.
+```venue-card
+What to order: A basket in herbal beef bone broth
+Price: Under £20 a head
+Good for: A quick solo lunch
+Where: 47–49 Charing Cross Road
+Booking: walk-in
+```
 
 There are over a hundred things to put in the basket: sliced meat, fish, tofu in every form, fresh ramen noodles, mini youtiao, pak choi and gai lan. The herbal beef bone broth is creamy, lightly spiced and not oily, and a chef quoted by Broadsheet skips the sauce station when she orders it. Two floors, and quicker than it looks at lunchtime.
 
@@ -255,9 +342,18 @@ There are over a hundred things to put in the basket: sliced meat, fish, tofu in
 
 *££ · Chinatown · Cited by 1 source · book a few days ahead*
 
+```venue-card
+What to order: Shuan yang rou, instant-boiled lamb
+Price: £20 to £40 a head
+Good for: Hot pot without chilli oil
+Halal: Available
+Where: Chinatown
+Booking: ahead | By phone, 020 7287 2818
+```
+
 The northern format: a charcoal-fired copper pot with a chimney up the middle, broth that is water with preserved cabbage, and lamb sliced so thin it cooks in the time it takes to count to ten. You dip it in sesame sauce, not chilli oil.
 
-This is shuan yang rou, instant-boiled lamb, and it is what most of northern China means by hot pot. The charcoal adds a faint smokiness and holds the broth at a steady simmer. Reservations are by phone, on 020 7287 2818.
+This is what most of northern China means by hot pot. The charcoal adds a faint smokiness and holds the broth at a steady simmer.
 
 ### Mailinda, Isle of Dogs
 
@@ -267,9 +363,17 @@ This is shuan yang rou, instant-boiled lamb, and it is what most of northern Chi
 
 *££ · Isle of Dogs · Cited by 2 sources · book a few days ahead*
 
-The other copper pot in this guide, and the cheaper one. Old Beijing pot on one side of the order and charcoal skewers on the other, plus chive boxes and guo bao rou, pork in a sweet-sour batter, from the northern menu.
+```venue-card
+What to order: Old Beijing pot and charcoal skewers
+Price: £20 to £40 a head
+Good for: A meal if you are already east
+Where: Isle of Dogs
+Booking: ahead | Takes bookings
+```
 
-A neighbourhood canteen; both sources that name it are Chinese-language guides. Worth the trip only if you are already east.
+The other copper pot in this guide, and the cheaper one. The northern menu also has chive boxes and guo bao rou, pork in a sweet-sour batter.
+
+A neighbourhood canteen; both sources that name it are Chinese-language guides.
 
 ### Niu Hot Pot, Spitalfields
 
@@ -279,9 +383,18 @@ A neighbourhood canteen; both sources that name it are Chinese-language guides. 
 
 *££ · Spitalfields · Cited by 1 source · no online booking*
 
+```venue-card
+What to order: Chaoshan beef in beef bone clear soup
+Price: £20 to £40 a head
+Opening times: Mon–Sat noon to 10.30pm, Sun to 10pm
+Halal: A section on the ordering sheet
+Where: Spitalfields
+Booking: ahead | Ask the restaurant in person
+```
+
 Chaoshan beef, the third great hot pot tradition, where the broth deliberately stays out of the way. The menu is organised by cut rather than by dish (sirloin, short rib, rump, brisket, hand-cut omasum, ox aorta, hand-made beef balls), and each has its own cooking time measured in seconds. A mala pot would drown the beef, so people order the beef bone clear soup or the spring water base.
 
-There is a congee base served with two live crabs, a halal section on the ordering sheet, charcoal skewers, and a private karaoke room. It opens noon to 10.30pm Monday to Saturday and noon to 10pm on Sunday; the site says to ask the restaurant team in person about tables. Teo Hot Pot in Fitzrovia does the same Chaoshan thing at a higher price.
+There is a congee base served with two live crabs, charcoal skewers, and a private karaoke room. Teo Hot Pot in Fitzrovia does the same Chaoshan thing at a higher price.
 
 ### Shan Shui Jian, Limehouse
 
@@ -291,9 +404,17 @@ There is a congee base served with two live crabs, a halal section on the orderi
 
 *££ · Limehouse · Cited by 1 source · book a few days ahead*
 
-Yang xie zi, lamb spine hot pot, and the only place in this guide that does it. The spines arrive stewed to the point of collapse and you eat them with your hands and a pair of gloves; then the pot is topped up with broth and used to cook everything else.
+```venue-card
+What to order: Yang xie zi, lamb spine hot pot
+Price: £20 to £40 a head
+Opening times: Noon to 2pm and 5pm to 10.30pm
+Where: Limehouse
+Booking: ahead | Takes bookings
+```
 
-The London branch, opened in 2014, of a chain founded in Beijing in 2001. The lamb hot pot is the signature, and the same menu runs through Sichuan and Dongbei stir-fries such as boiled fish fillet and Kung Po chicken. It serves lunch from noon to 2pm and dinner from 5pm to 10.30pm. Not to be confused with Shan Shui Social, a different restaurant.
+It is the only place in this guide that does lamb spine. The spines arrive stewed to the point of collapse and you eat them with your hands and a pair of gloves; then the pot is topped up with broth and used to cook everything else.
+
+The London branch, opened in 2014, of a chain founded in Beijing in 2001. The lamb hot pot is the signature, and the same menu runs through Sichuan and Dongbei stir-fries such as boiled fish fillet and Kung Po chicken. Not to be confused with Shan Shui Social, a different restaurant.
 
 ### Simmer Huang, Canary Wharf
 
@@ -303,9 +424,18 @@ The London branch, opened in 2014, of a chain founded in Beijing in 2001. The la
 
 *££ · Canary Wharf · Cited by 1 source · book a few days ahead*
 
+```venue-card
+What to order: A simmer pot, topped up with broth
+Price: £20 to £40 a head
+Opening times: Daily, noon to 3pm and 5pm to 11pm
+Halal: Part of the menu
+Where: Baltimore Wharf
+Booking: ahead | Online
+```
+
 Not quite hot pot. A simmer pot arrives with the ingredients already stacked in the pan, cooking down dry, and once you have eaten the top layers the staff pour broth in and it becomes a hot pot for the second half of the meal.
 
-The simmer pots come in halal and pork versions and the menu is only partly halal, so a mixed group should say so when booking. Baltimore Wharf, a walk from Canary Wharf proper. It opens daily from noon to 3pm and 5pm to 11pm and takes bookings online.
+The simmer pots come in halal and pork versions, so a mixed group should say so when booking. It is a walk from Canary Wharf proper.
 
 ### Dragon Inn Club, Pimlico
 
@@ -315,7 +445,17 @@ The simmer pots come in halal and pork versions and the menu is only partly hala
 
 *£££ · Pimlico · Cited by 2 sources · book a few days ahead*
 
-A Sichuan restaurant at 16-18 Upper Tachbrook Street, between Victoria and Pimlico, with hot pot set menus (classic at £35 a head for two or more, vegetarian at £32, a set for two and a Peking duck set) and an express lunch menu. The Dragon Special pots, at £39.80 for a single pot, include a coconut corn-fed chicken base and sea bass with preserved vegetables, and premium fish maw is a £38 extra (prices from its menus, December 2026). It opens daily at noon and takes bookings online.
+```venue-card
+What to order: Classic hot pot set, £35 a head
+Price: £40 to £60 a head
+Vegetarian: £32 set menu
+Single pots: £39.80
+Opening times: Daily, from noon
+Where: 16–18 Upper Tachbrook Street
+Booking: ahead | Online, a few days ahead
+```
+
+A Sichuan restaurant between Victoria and Pimlico. The classic set is for two or more, and there is also a set for two, a Peking duck set and an express lunch menu. The Dragon Special single pots include a coconut corn-fed chicken base and sea bass with preserved vegetables, and premium fish maw is a £38 extra (prices from its menus, December 2026).
 
 It draws a mix of students and office tables from around Victoria. The Sichuan stir-fry side of the menu is good too.
 
@@ -327,9 +467,17 @@ It draws a mix of students and office tables from around Victoria. The Sichuan s
 
 *££ · Shepherd's Bush · Cited by 2 sources · book a few days ahead*
 
-One pot per person rather than one for the table: the mini hot pot. You get your own broth and your own spice level at a shared table.
+```venue-card
+What to order: Hand-made fish balls
+Price: £20 to £40 a head
+Good for: Your own pot and spice level
+Where: Shepherd's Bush, near Tian Fu
+Booking: ahead | Takes bookings
+```
 
-Order the hand-made fish balls, with black fungus, quail eggs and rice cake; the menu runs on into pig intestine, trotters and bamboo. Barbecue alongside. A short walk from Tian Fu.
+This is the mini hot pot: one pot per person at a shared table, rather than one for the table.
+
+With the fish balls, order black fungus, quail eggs and rice cake; the menu runs on into pig intestine, trotters and bamboo, with barbecue alongside.
 
 ### Crystal China, Bermondsey
 
@@ -339,9 +487,17 @@ Order the hand-made fish balls, with black fungus, quail eggs and rice cake; the
 
 *££ · Bermondsey · Cited by 2 sources · book a few days ahead*
 
+```venue-card
+What to order: Dry hot pot, stir-fried in mala oil
+Price: £20 to £40 a head
+Good for: Anyone squeamish about raw meat
+Where: Tower Bridge Road
+Booking: ahead | A few days ahead
+```
+
 Dry hot pot, which is not hot pot in the broth sense: the ingredients are stir-fried together in mala oil and arrive already cooked, so there is no simmering and no cooking times to learn.
 
-Useful when you want the taste on a weeknight, or for a mixed group where somebody is squeamish about raw meat on the table. On Tower Bridge Road, and named by Strictly Dumpling on a Chinatown food tour that walked all the way here for it.
+Useful when you want the taste on a weeknight, or for a mixed group. It was named by Strictly Dumpling on a Chinatown food tour that walked all the way here for it.
 
 ### Leong's Legend, Chinatown
 
@@ -351,7 +507,15 @@ Useful when you want the taste on a weeknight, or for a mixed group where somebo
 
 *££ · Chinatown · Cited by 2 sources · book a few days ahead*
 
-A Taiwanese snack house at 39 Gerrard Street where hot pot sits alongside the Taiwanese and Sichuan menu, and in the Chinese-language guides for the better part of a decade. Open daily from noon to 11pm, Sundays to 10pm.
+```venue-card
+What to order: Hot pot with xiao long bao
+Price: £20 to £40 a head
+Opening times: Mon–Sat noon to 11pm, Sun to 10pm
+Where: 39 Gerrard Street
+Booking: ahead | A few days ahead
+```
+
+A Taiwanese snack house where hot pot sits alongside the Taiwanese and Sichuan menu, and in the Chinese-language guides for the better part of a decade.
 
 The Taiwanese menu is the other half of the reason to come: xiao long bao, braised pork rice, oyster omelette. Small and busy; the hot pot is simpler than the Sichuan rooms up the street.
 
