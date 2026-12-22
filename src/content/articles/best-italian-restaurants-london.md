@@ -215,7 +215,7 @@ The pasta follows the season: the dinner menu has **malloreddus with Leghorn chi
 ```venue-card
 What to order: Small plates from several regions
 Price: £40 to £70 a head
-Opening times: Monday to Saturday, Sunday 5pm to 9:30pm
+Opening times: Daily, lunch and dinner
 Post-theatre menu: After 9:30pm
 Best seats: The Chef's Counter
 Where: Archer Street, 2 min from Piccadilly Circus
@@ -316,7 +316,7 @@ Button: Book a table | https://normalondon.com/book-now/
 
 ```venue-card
 What to order: The handmade pasta
-Price: £40 to £70 a head
+Price: Lunch £14 for one course and wine, £20 for two
 Sunday: Noon to 5pm
 Good for: After the flower market
 Where: Ezra Street, by Columbia Road
@@ -464,7 +464,7 @@ Rooms worth booking for the room.
 ```venue-card
 What to expect: A themed room at each
 Where: Fitzrovia, Covent Garden, Kensington, Shoreditch, Marylebone
-Booking: ahead | Opens 30 days ahead at 9am; some tables kept for walk-ins
+Booking: ahead | Tables released 30 days ahead at 9am; some kept for walk-ins
 ```
 
 Five London restaurants from the same French-Italian group. What you are booking is the room.

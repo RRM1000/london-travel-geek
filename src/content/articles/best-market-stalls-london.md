@@ -145,7 +145,7 @@ The choice is rocks, natives and cherrystone clams, picked from the tray at the 
 
 ```venue-card
 What to order: A crème brûlée or honeycomb doughnut
-Price: £4.75 in June 2026
+Price: Crème brûlée doughnut £4.75 in June 2026
 Opening times: Tue–Sat 9am to 5pm, Sun 10am to 4pm
 Closed: Monday
 Where: Cathedral Street and Three Crown Square
@@ -156,7 +156,7 @@ Button: See the market listing | https://boroughmarket.org.uk/traders/bread-ahea
 
 *A honeycomb doughnut from Bread Ahead.*
 
-The doughnuts: crème brûlée, which is the one priced above, and sea-salted caramel with honeycomb, which DesignMyNight picks. The bakery also sells sourdough and focaccia and runs a bakery school. Cathedral Street is the shop and Three Crown Square the stall. The Tour Guy warns the crème brûlée one "might just ruin you".
+The doughnuts: crème brûlée, and sea-salted caramel with honeycomb, which DesignMyNight picks. The bakery also sells sourdough and focaccia and runs a bakery school. Cathedral Street is the shop and Three Crown Square the stall. The Tour Guy warns the crème brûlée one "might just ruin you".
 
 ### The Black Pig
 
@@ -275,7 +275,7 @@ Middle Eastern stuffed pitas: chicken shawarma is The Infatuation's order, and T
 
 ```venue-card
 What to order: Nasi lemak, or ox cheek rendang
-Price: £15.50 in June 2026
+Price: Nasi lemak £15.50 in June 2026
 Closed: Monday
 Where: Borough Market
 Button: See the market listing | https://boroughmarket.org.uk/traders/mei-mei/
@@ -285,7 +285,7 @@ Button: See the market listing | https://boroughmarket.org.uk/traders/mei-mei/
 
 *Mei Mei at Borough Market.*
 
-Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops: nasi lemak (coconut rice with sambal, fried anchovies, peanuts and egg) and an ox cheek rendang curry. The nasi lemak, at the price above, is the dearest plate in this guide. Mark Wiens and The Tour Guy both stop here.
+Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops: nasi lemak (coconut rice with sambal, fried anchovies, peanuts and egg) and an ox cheek rendang curry. The nasi lemak is the dearest plate in this guide. Mark Wiens and The Tour Guy both stop here.
 
 ### La Tua Pasta
 
@@ -293,7 +293,7 @@ Singaporean street food inspired by the kopi tiam, Singapore's old coffee shops:
 
 ```venue-card
 What to order: Hot handmade pasta, such as tortelloni
-Price: £11 in June 2026
+Price: Tortelloni £11 in June 2026
 Seating: Takeaway, with communal seating nearby
 Where: Borough Market Kitchen; Broadway Market, Saturdays 9am to 4pm
 Button: See the market listing | https://boroughmarket.org.uk/traders/la-tua-pasta/
@@ -303,7 +303,7 @@ Button: See the market listing | https://boroughmarket.org.uk/traders/la-tua-pas
 
 *La Tua Pasta, Borough Market. Photo: [Nicolas Gerzenstein](https://maps.google.com/maps/contrib/114559455128615924110) on Google Maps.*
 
-Hot handmade pasta and gnocchi from a business Francesco and Caroline Boggian started in London in 2006, cooked at the counter while you watch, as Visit London points out. The price is for the tortelloni on Mark Wiens's visit. The Borough stall also sells fresh pasta to take home. Its Broadway Market stall is in Hackney.
+Hot handmade pasta and gnocchi from a business Francesco and Caroline Boggian started in London in 2006, cooked at the counter while you watch, as Visit London points out. The Borough stall also sells fresh pasta to take home. Its Broadway Market stall is in Hackney.
 
 ### Gelateria 3Bis
 
@@ -329,7 +329,7 @@ Italian gelato and gelato-filled crêpes, from a shop on Park Street rather than
 
 ```venue-card
 What to order: A sausage roll, or the Scotch egg
-Price: £7 in June 2026, Scotch egg £5.50
+Price: Sausage roll £7 in June 2026, Scotch egg £5.50
 Opening times: Tue–Sat 9am to 5pm, Sun 10am to 3pm
 Closed: Monday
 Where: Three Crown Square
@@ -456,7 +456,7 @@ The Infatuation calls it "TikTok-viral" and says both the Argentinian steak and 
 ```venue-card
 What to order: Masala fries
 Price: £
-Good for: A lunch for one, or a side for two
+Portion: A lunch for one, or a side for two
 Where: Stables Market, units 705–706
 Button: See the market listing | https://camdenmarket.com/food-drink/funky-chips
 ```

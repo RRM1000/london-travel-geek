@@ -89,7 +89,7 @@ A Japanese tea house founded in 1860 by Riemon Tsuji. It is the dessert stop: **
 
 ```venue-card
 What to order: Iced Spanish latte
-Good for: DJ pop-ups at the Marylebone bar
+Events: DJ pop-ups at the Marylebone bar
 Where: 47 Blandford Street, Marylebone; 52 Ledbury Road, Notting Hill
 ```
 
@@ -152,7 +152,7 @@ Quiet Japanese tea rooms furnished with antique Japanese pieces. There are yuzu 
 ```venue-card
 What to order: Matcha Swiss roll and a hojicha latte
 Opening times: New Row daily, 10.30am to 7pm
-Good to know: No Wi-Fi
+Wi-Fi: None
 Where: 5 New Row, Covent Garden; 32 Haven Green, Ealing; Marylebone; Aldgate
 ```
 
@@ -237,7 +237,7 @@ A bright café that has only ever been about matcha. There are **three matcha po
 
 ```venue-card
 What to order: Iced matcha latte, with Korean salt bread
-Good to know: Almost always a queue down the pavement
+Queue: Almost always, down the pavement
 Where: 3 Monmouth Street, Covent Garden; also in Soho
 ```
 

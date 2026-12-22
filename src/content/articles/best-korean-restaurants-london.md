@@ -91,8 +91,7 @@ The restaurants run along **three streets** rather than one: New Malden High Str
 ```venue-card
 What to order: Marinated pork on the grill, and gae jang
 Price: £40 to £70 a head
-Best time: As the doors open, as it fills in ten minutes
-Good for: Real charcoal, not gas
+Best time: When the doors open; it fills in ten minutes
 Where: Burlington Road, New Malden
 Button: Visit the website | https://jingogae.wordpress.com/
 ```
@@ -114,7 +113,7 @@ Opening times: Mon, Tue, Thu, Fri 12pm to 3pm and 5pm to 10.30pm, Sat–Sun 12pm
 Closed: Wednesdays
 Where: 169 New Malden High Street
 Booking: ahead | On its own site
-Button: Book a table | https://imonebbq.com/bookings
+Button: Visit the website | https://www.imonelondon.com/
 ```
 
 ![A cast-iron platter of sizzling beef bulgogi with onion, spring onion and sesame at Imone, with bowls of cabbage kimchi, seasoned bean sprouts and cubed radish kimchi beside it](../../assets/articles/best-korean-restaurants-london/imone-bulgogi.jpg)
@@ -151,7 +150,7 @@ What to order: Dry-aged beef or pork, two portions minimum
 Price: £15 to £35 a head
 Opening times: Lunch and dinner, Tue–Sun
 Closed: Mondays
-Good for: A grill at every table
+The grill: One at every table
 Where: 79–81 Kingston Road, New Malden
 Booking: walk-in | Or book online or by phone
 ```
@@ -226,7 +225,6 @@ Button: Visit the website | https://tongdak.co.uk/
 ```venue-card
 What to order: Beef for the grill, or bossam
 Price: £40 to £70 a head
-Good for: A grill at every table
 Deposit: £20 to £50 for eight or more
 Where: 86–88 Shaftesbury Avenue
 Booking: ahead | By phone, 020 7287 1979; email for eight or more

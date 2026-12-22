@@ -138,7 +138,7 @@ The **mousakhan** is the signature, with onions, sumac and almonds. Around it ar
 What to order: Muhammara, then something from the grill
 Price: £40 to £70 a head
 Opening times: Daily, breakfast, lunch and dinner
-Good to know: Halal
+Halal: Yes
 Where: Top Floor, Kingly Court; also 14 Blossom Street, Shoreditch
 Booking: walk-in | Subject to space; book ahead at weekends
 Button: Visit the website | https://imadssyriankitchen.co.uk/
@@ -245,7 +245,7 @@ The seasonal menu runs to grilled hispi cabbage and a list of pickles and fermen
 
 ```venue-card
 What to order: The Bubala Knows Best set menu
-Price: £40 to £70 a head
+Price: Set menu £45 a head
 Weekday lunch: 12pm to 3pm, à la carte or set mezze
 Set menus only: Weekday evenings and all day Saturday
 Good for: Vegetarians and vegans
@@ -300,7 +300,7 @@ Dinner is a seasonal sharing menu, and there is a pre-theatre set menu. The coun
 
 ```venue-card
 What to order: Kababs and flatbread
-Price: £15 to £35 a head
+Price: Kababs £26 and £28
 Best seats: At the kitchen counter
 Where: 27 Romilly Street; also 1 Bedale Street, Borough Market
 ```
@@ -365,7 +365,7 @@ Opening times: Daily, 12pm to midnight
 Good for: Vegans and vegetarians
 Where: 5–7 Wells Terrace; also 10 Clifton Terrace
 Booking: ahead | Online
-Button: Book a table | https://palmyraskitchen.com/bookings-clifton-terrace/
+Button: Book a table | https://www.sevenrooms.com/explore/palmyraskitchen/reservations/create/search/?venues=palmyrarestaurantcliftonterrace,palmyraskitchenwellsterrace
 ```
 
 ![Palmyra’s Kitchen in London](../../assets/articles/best-middle-eastern-restaurants-london/palmyras-kitchen.jpg)
@@ -407,7 +407,7 @@ What to order: Mezze across the table, then grills
 Price: £15 to £35 a head
 Opening times: Sun–Thu 12pm to 11pm, Fri–Sat to 11.30pm
 Where: 34 Trinity Road, Tooting Bec
-Booking: ahead | Lunch, early dinner, dinner or late dinner
+Booking: ahead
 Button: Visit the website | https://www.mezarestaurant.com/
 ```
 

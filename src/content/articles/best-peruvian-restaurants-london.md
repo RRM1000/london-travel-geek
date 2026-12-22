@@ -15,7 +15,7 @@ tags: [restaurants, Peruvian restaurants, Nikkei, ceviche, Latin American, dinin
 draft: false
 faq:
   - q: "What is the best Peruvian restaurant in London?"
-    a: "It depends which of the three Peruvian scenes you want. Time Out puts Lima in Fitzrovia first of twenty, and it is the only Peruvian restaurant in Greater London ever to hold a Michelin star — from the 2014 guide to the 2018, and not since. Coya is named by seven of the thirteen independent sources in this pass. Tierra Peru on Essex Road is the one Peruvian Londoners name: six sources, including a Peruvian cook in London who calls it the best in the city."
+    a: "It depends which of the three Peruvian scenes you want. Time Out puts Lima in Fitzrovia first of twenty, and it is the only Peruvian restaurant in Greater London ever to hold a Michelin star — from the 2014 guide to the 2018, and not since. Coya is named by seven of the thirteen independent sources read for this page. Tierra Peru on Essex Road is the one Peruvian Londoners name: six sources, including a Peruvian cook in London who calls it the best in the city."
   - q: "What is Nikkei food?"
     a: "Japanese-Peruvian cooking, from the Japanese families who moved to Peru for plantation work in the nineteenth century. In practice it means raw fish cut with Japanese precision and dressed Peruvian: sashimi under lime, chilli and ají amarillo rather than soy. Bamboo Mat in Stratford and Fan in Notting Hill are built on it, Ayllu in Paddington leads with it, and Chotto Matte and Sushisamba are the big rooms that sell it."
   - q: "What is leche de tigre?"
@@ -108,7 +108,7 @@ Booking: ahead | On SevenRooms
 Button: Visit the website | https://coyarestaurant.com/coya-mayfair/
 ```
 
-**Named by seven of the thirteen independent sources in this pass.** A gilded dining room with an open kitchen and a pisco bar; Harden's readers call it a "great place for something different" and then note the meal "came at an excessive price".
+**Named by seven of the thirteen independent sources.** A gilded dining room with an open kitchen and a pisco bar; Harden's readers call it a "great place for something different" and then note the meal "came at an excessive price".
 
 ![A low-lit dining room with gilded ironwork screens, olive-green and blue velvet chairs, a round marble table laid for six, and flames in an open kitchen beyond](../../assets/articles/best-peruvian-restaurants-london/coya-dining-room.jpg)
 
@@ -126,13 +126,13 @@ The second site, Coya City, is behind the Bank of England.
 What to order: Ceviche, then ají de gallina
 Price: Mains £21 to £30
 Opening times: Mon–Wed 5pm to 10pm, Thu–Sun noon to 10pm
-Good for: Two, with a £65 sharing platter
+To share: £65 platter for two
 Where: 164 Essex Road, N1 8LY
 Booking: ahead | Phone 020 7354 5586
 Button: Visit the website | https://www.tierraperu.co.uk/
 ```
 
-Run by **two brothers from Huánuco in central Peru**, and open on Essex Road since 2010. Six sources name it, including the only Peruvian voice in this pass: Cecilia Tupac, a Peruvian cook based in London, filmed a visit in August 2026 and called it the best Peruvian restaurant in the city, "not just me saying so but a lot of Peruvians".
+Run by **two brothers from Huánuco in central Peru**, and open on Essex Road since 2010. Six sources name it, including the only Peruvian voice among them: Cecilia Tupac, a Peruvian cook based in London, filmed a visit in August 2026 and called it the best Peruvian restaurant in the city, "not just me saying so but a lot of Peruvians".
 
 ![A small, full restaurant with white walls, black pendant lamps, Peruvian textile cushions on the banquette and a dense gallery wall of framed photographs, every table occupied](../../assets/articles/best-peruvian-restaurants-london/tierra-peru-dining-room.jpg)
 
@@ -325,7 +325,7 @@ The **tiradito** is yellowtail kingfish with yuzu truffle soy, daikon and ají a
 ```venue-card
 What to order: Nigiri with ají amarillo or pachikay
 Price: Tasting menu £120, day menu £39
-Good to know: No day menu on Friday or Saturday evenings
+No day menu: Friday and Saturday evenings
 Where: 6 Chepstow Road, W2 5BH
 Button: Visit the website | https://www.fan-restaurant.com/
 ```
