@@ -50,7 +50,8 @@ It covers restaurants where sushi, sashimi or handrolls are what the kitchen is 
 
 ## Booking at a glance
 
-* **Weeks ahead:** Sushi Tetsu (a waiting list), Takahashi (a month opens on the 1st of the month before), ENDO in Chelsea (two-month blocks; January and February 2027 are fully booked, with a waiting list), Sushi Kanesaka, The Araki, Maru, Juno and Luna (£230 pre-paid).
+* **Released weekly:** Sushi Tetsu, on Mondays at 12pm for the following week, with a waiting list.
+* **Weeks ahead:** Takahashi (a month opens on the 1st of the month before), ENDO in Chelsea (two-month blocks; January and February 2027 are fully booked, with a waiting list), Sushi Kanesaka, The Araki, Maru, Juno and Luna (£230 pre-paid).
 * **A few days:** Sushi Atelier, Sushi Kyu, Cubé, Mayha, Dinings, Himi, Sasa, Sumi and Kioku.
 * **Book, but walk-ins are taken:** Eel Sushi, Sushi Atelier and Mayha at lunch.
 * **Walk-in counters:** Kulu Kulu and Sushi Show.
@@ -374,8 +375,8 @@ The **prestige omakase** runs to about 22 courses, and a sommelier's pairing is 
 *£££ · 228 Merton Road, SW19 1EQ · Cited by 5 sources · [book a table](https://www.takahashi-restaurant.co.uk/rsvp)*
 
 ```venue-card
-What to order: The omakase, £170 plus 12.5% service
-Price: £50 to £100 a head
+What to order: The omakase
+Price: £170 a head, plus 12.5% service
 Sake pairing: £95
 Opening times: Wednesday to Sunday, 7.30pm
 Allergies: Not catered for
@@ -386,7 +387,7 @@ Button: Book a table | https://www.takahashi-restaurant.co.uk/rsvp
 
 Nobuhisa Takahashi, previously at Nobu, and his wife Yuko opened in the winter of 2015 and take **a maximum of eight guests a day**. Michelin describes small otsumami dishes first, then nigiri one piece at a time: chutoro, otoro, hamachi, scallop.
 
-The price is from its autumn menu. It cannot cater for intolerances either.
+The price is for its winter menu. It cannot cater for intolerances either.
 
 **Bookings go through a request form only, not phone, email or Instagram. February 2027 opens at noon on Friday 1 January, and March on Monday 1 February.**
 
