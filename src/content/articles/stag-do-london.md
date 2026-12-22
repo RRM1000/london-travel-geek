@@ -25,7 +25,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: https://creativecommons.org/licenses/by/2.0
 faq:
   - q: "How much does a stag do in London cost per person?"
-    a: "£94 a head covers a day and an evening with no bed, £214 adds one night in a private hostel room, and £414 buys a two-night weekend with a private speedboat charter and a proper dinner. The games are cheap — £6 at Bounce, £8 for off-peak axe throwing, £10 for darts. Beds and bars are what cost money."
+    a: "£94 a head covers a day and an evening with no bed, £214 adds one night in a private hostel room, and £439 buys a two-night weekend with a private speedboat charter and a proper dinner. The games are cheap — £6 at Bounce, £8 for off-peak axe throwing, £10 for darts. Beds and bars are what cost money."
   - q: "Which London venues turn away stag groups?"
     a: "Cirque le Soir's door policy states that groups must be mixed and that all-male groups may be turned away. Swift refuses stag parties in writing at Soho, Borough and Shoreditch, runs a 21-and-over door and will not seat a booking of more than six in Soho. Nightjar takes groups of up to 20 but only from Sunday to Thursday."
   - q: "Can you still go karting in London for a stag do?"
@@ -67,12 +67,12 @@ Prices are per person for a group of twelve, from each operator's own booking pa
 | Escape room, Mission: Breakout, Camden | From £28 | 60 mins | 3–6 a room, 18 max | 4 weeks |
 | Treasure hunt, Race Across The World | £35 | 3 hours | Teams of 2–8 | 3 weeks |
 | Bottomless brunch, Electric Shuffle | £38 | 2 hours | 2 to 32 | 3 weeks |
-| Prohibition bar, Moonshine Saloon | £38 + £3.04 fee | 105 mins | No max, 30+ via events | 3 weeks |
+| Prohibition bar, Moonshine Saloon | From £38 + £3.04 fee | 105 mins | No max, 30+ via events | 3 weeks |
 | Karaoke package, BAM Victoria | £45 (£62.50 with food) | 2 hours | 4 to 40 | 4 weeks |
 | Crystal Maze LIVE, Piccadilly Circus | From £47 | 75 mins | Teams of 8 | 4 weeks |
 | THE CUBE, Canary Wharf | £48.65–£57.69 | 90–120 mins | Played in fours | 4 weeks |
 | Speedboat charter, Thames Rockets | £57.92 for 12 | 60 mins | 8 to 12 | 4 weeks |
-| Immersive dinner, Murdér Express | £60 (carriage of 6) | 2 hours | Min 2 | 6 weeks |
+| Immersive dinner, Murdér Express | £85 (carriage of 6) | 2 hours | Min 2 | 6 weeks |
 
 ---
 
@@ -146,9 +146,9 @@ The karting venue that publishes a price and takes a group in central London is 
 
 **BAM Karaoke Box at 74 Victoria Street has a stag package.** **Liquid Courage is £45 a head** for two hours in a private room with prosecco or beer on arrival and two house drinks; **Final Mic Drop is £62.50** with three drinks and food. Sold for groups of four or more, **and the groom goes free in a group of ten**. Twenty-two rooms take four to forty; no confetti; 12.5% service on food and drink.
 
-**Moonshine Saloon at Aldgate is £38 plus a £3.04 fee** for a Prohibition saloon where the barkeeps mix in front of you and actors work the room. It has **no minimum or maximum table size**, and the trick is that **you bring your own spirit** — a sealed 35cl bottle between two or 70cl between four — while the venue supplies every mixer and garnish for three to four rounds. Strictly 18-plus, and there is more of this in the [immersive experiences guide](/articles/immersive-experiences-london/).
+**Moonshine Saloon at Aldgate is from £38 plus a £3.04 fee** for a Prohibition saloon where the barkeeps mix in front of you and actors work the room. It has **no minimum or maximum table size**, and the trick is that **you bring your own spirit** — a sealed 35cl bottle between two or 70cl between four — while the venue supplies every mixer and garnish for three to four rounds. Strictly 18-plus, and there is more of this in the [immersive experiences guide](/articles/immersive-experiences-london/).
 
-**The Murdér Express in Bethnal Green** has a group discount: general admission is £88 plus a £4.90 fee, but **the Group Carriage is £66.25 a head for four and £60 for six, wine included and seats together**. Arriving as a six costs a third less each than arriving as a pair.
+**The Murdér Express in Bethnal Green** has a group discount: for 22 December 2026, before any offers, general admission was £98, but **the Group Carriage was £89 a head for four and £85 for six, with seats together**. Each ticket has a £4.90 fee on top, and drinks are extra.
 
 **Bunga 90 in Covent Garden** — a 1990s world entered through a Blockbuster-style video shop, with arcade cabinets and private karaoke rooms — **welcomes walk-ins daily except Saturdays before 4pm**, though **groups of 21 or more have to ring rather than book online.** The rest of London's karaoke rooms are compared in our [karaoke guide](/articles/best-karaoke-london/).
 
@@ -194,7 +194,7 @@ Twelve people, the prices above, and an £8.90 Zones 1–2 travel cap on each da
 
 **The £214 Saturday with a bed.** F1 Arcade Sprint Social (£25), Fairgame Canary Wharf off-peak (£15), food-hall dinner (£25), BAM's Liquid Courage karaoke (£45, groom free), £8.90 of travel, £30 of drinks, £65 for a private hostel room. **Total £213.90.**
 
-**The £414 two-night weekend.** A private Thames Rockets charter (£57.92), THE CUBE on a Friday (£48.65), the Murdér Express group carriage (£60), £50 of drinks, £17.80 of travel and £180 a head for two nights in an apartment. **Total £414.37** — and the bed is the biggest single line, not the activities.
+**The £439 two-night weekend.** A private Thames Rockets charter (£57.92), THE CUBE on a Friday (£48.65), the Murdér Express group carriage (£85), £50 of drinks, £17.80 of travel and £180 a head for two nights in an apartment. **Total £439.37** — and the bed is the biggest single line, not the activities.
 
 **On splitting it.** Nothing here takes a group payment as standard, so the organiser fronts the money unless they collect first. Collect at the point of booking and treat every deposit as spent: Clink's 20% is non-refundable, Rocket Room refunds nothing inside seven days, and **Boom Battle Bar charges £10 a head if you cancel inside 24 hours or arrive more than fifteen minutes late**.
 

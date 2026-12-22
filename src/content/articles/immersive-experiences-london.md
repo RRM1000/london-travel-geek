@@ -45,10 +45,10 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **The Traitors: Live Experience** | Covent Garden | £29.50 | **Yes — you are a player** |
 | **Faulty Towers** | Bloomsbury | £65.50 | **Yes — there is no back row** |
 | **Alcotraz** | Shoreditch | £51 | **Yes — you smuggle** |
-| **Moonshine Saloon** | Aldgate | £39.99 | Yes |
+| **Moonshine Saloon** | Aldgate | £38 | Yes |
 | **Hexmoor** | Shoreditch | £48 | Yes |
 | **Avora** | Shoreditch | £44.50 | Yes |
-| **The Murdér Express** | Bethnal Green | £74.50 | Encouraged |
+| **The Murdér Express** | Bethnal Green | £98 in December 2026 | Encouraged |
 | **Mamma Mia! The Party** | North Greenwich | £120 off-peak | Dancing, not acting |
 | **Peaky Blinders: Underworld** | London Bridge | **£19.95 online** | Free-roam, some |
 | **The Crystal Maze** | Piccadilly Circus | £47 | **Yes — constantly** |
@@ -304,11 +304,11 @@ Basil, Sybil and Manuel serve three courses. You are a hotel guest, so being spo
 
 ### Alcotraz, Shoreditch and Moonshine Saloon, Aldgate
 
-*From £51 and £39.99 · both 18+ with ID · 1 hour 45*
+*From £51 and £38 · both 18+ with ID · 1 hour 45*
 
 ```venue-card
 What it is: Smuggle in your spirits, drink them as cocktails
-Price: From £51 Alcotraz, £39.99 Moonshine Saloon
+Price: From £51 Alcotraz, £38 Moonshine Saloon
 How long: 1 hour 45
 Ages: Both 18+ with ID
 Joining in: Yes, and you smuggle
@@ -322,7 +322,7 @@ In both, someone is paid to catch you, and the cast mix the drinks. **Alcotraz**
 
 *Moonshine Saloon on Houndsditch.*
 
-Both let you pay extra to play a named character, first come first served (£11 at Alcotraz). Moonshine Saloon is fully accessible. At Alcotraz, book the 11:30, 13:45, 16:10, 18:35 or 21:00 sentence for guaranteed step-free entry.
+Both let you pay extra to play a named character, first come first served (£11 at Alcotraz). Moonshine Saloon has a £3.04 fee on top of its £38 ticket and is fully accessible. At Alcotraz, book the 11:30, 13:45, 16:10, 18:35 or 21:00 sentence for guaranteed step-free entry.
 
 ### Avora, Shoreditch
 
@@ -458,20 +458,20 @@ The cheap way in is Tier C, £154 peak or £120 off-peak, with restricted views 
 
 ### The Murdér Express, Bethnal Green
 
-*From £74.50 · 5+ at shows before 8pm · 2 hours · Pedley Street Station, Arch 63*
+*£98 in December 2026 · 5+ at shows before 8pm · 2 hours · Pedley Street Station, Arch 63*
 
 ```venue-card
 What it is: Dinner and a murder in a 1937 dining car
-Price: From £74.50
+Price: £98 in December 2026; £85 a head for a six
 How long: 2 hours
-Ages: 5+ at shows before 8pm, full price
+Ages: 5+; under 15 at shows before 8pm only
 Joining in: Encouraged
 What to wear: 1930s dress welcome, not required
 Where: Pedley Street Station, Arch 63
 Booking: ticket
 ```
 
-The dining car never leaves the station. Dinner is three courses, and the current show is *Jewel of the Empire*. The producers want you in character. There are three steps up into the train, with a ramp for most wheelchairs; tell them in advance.
+The dining car never leaves the station. Dinner is three courses, and the current show is *Jewel of the Empire*. The producers want you in character. The price moves with the date: for 22 December 2026, before any offers, it was £98 a head, or £85 a head as a group of six, plus a £4.90 fee, with drinks extra. Children's tickets, with their own menu, are sold only for selected matinees. There are three steps up into the train, with a ramp for most wheelchairs; tell them in advance.
 
 ![A braised beef main course with charred lettuce and a glossy sauce](../../assets/articles/immersive-experiences-london/the-murdr-express.jpg)
 

@@ -86,14 +86,14 @@ Three games run in the station: Codebreakers, The Lost Passenger and UNDER-GROUN
 
 ### The Murdér Express, Bethnal Green
 
-*Arch 63, 63 Pedley Street, E1 5BW · immersive dinner · from £88*
+*Arch 63, 63 Pedley Street, E1 5BW · immersive dinner · £98 in December 2026*
 
 ```venue-card
 What it is: Dinner and a murder in a 1937 dining car
-Price: £88 a head for two; £60 a head for six
+Price: £98 a head; £85 a head for a six
 How long: Two hours from doors
 What to eat: Three courses by Lunar
-Ages: 5+; under 15 at early shows only
+Ages: 5+; under 15 at shows before 8pm only
 Where: Arch 63, 63 Pedley Street, E1 5BW
 Booking: ticket | Minimum two tickets
 ```
@@ -106,7 +106,7 @@ The dining car is **built inside a railway arch**, and you solve the murder betw
 
 The carriage is cleared within fifteen minutes of the train "arriving back". Actors work the carriage and you are expected to play along.
 
-**Group size changes the price.** General admission has a £4.90 fee on top. The Group Carriage is £66.25 a head for four and less again for six, wine included and seats together — so arriving as a six costs a third less each than arriving as a pair. Children of 5 to 14 can only go to shows finishing by 8pm.
+**Group size changes the price, and so does the date.** For 22 December 2026, before any offers, general admission was £98 a head and the Group Carriage, with seats together, £89 a head for four and £85 for six. Each ticket has a £4.90 fee on top, and drinks are extra. Children of 5 to 14 can only go to shows starting before 8pm.
 
 ### Bunga 90, Covent Garden
 
@@ -442,7 +442,7 @@ It is a basement and **is not wheelchair accessible**. It holds up to 180 people
 
 ```venue-card
 What it is: Cocktails in a Prohibition saloon, in costume
-Price: £38, £48 or £54.50
+Price: From £38 for the Rookie ticket
 How long: 1 hour 45 minutes
 Bring: Your own spirit, unopened
 Ages: 18+ with ID
@@ -459,7 +459,7 @@ You are cast as an outlaw and the barkeeps mix cocktails in front of you as part
 
 **The venue asks for a 35cl bottle between two guests or 70cl between four**, new and sealed. Every mixer, bitter, syrup, liqueur, juice and garnish is included in the ticket, and the bar turns your bottle into **three to four rounds** across the session. Bring wine or beer instead and they will serve that.
 
-**The three tickets are the Rookie, the Bandit and the Outlaw**, and the Rookie has a £3.04 fee on top. Groups over 30 must book through the group bookings page.
+**The three tickets are the Rookie, the Bandit and the Outlaw.** The Rookie is from £38 plus a £3.04 fee. Peak dates cost more: on 22 December 2026 the three were £44, £54 and £61 before fees. Groups over 30 must book through the group bookings page.
 
 ---
 
@@ -581,7 +581,7 @@ Most venues charge per lane, per oche or per time band rather than a flat per-he
 
 * **The spread is £6 to £57.69 a head for the game alone.** Bounce is £6, Rocket Room off-peak is £8, Flight Club and Electric Shuffle are £10, Fairgame Canary Wharf is £15, Swingers is £12 to £16, and THE CUBE is £48.65 to £57.69.
 * **Book the earliest slot.** Almost every venue here is cheaper before 5pm on a weekday: Electric Shuffle drops from £13 to £10, Rocket Room from £12 to £8, Fairgame City from £25 to £22, Swingers from £16 to £12.
-* **Group rates beat individual rates, sharply.** The Murdér Express falls from £88 a head to £60 if you book as a six. Bloomsbury Lanes charges £45 for a lane of six off-peak, which is £7.50 each. Gravity's MAX3 pass is £28.50 for three activities that would cost £37.49 as karting, bowling and darts bought individually.
+* **Group rates beat individual rates.** The Murdér Express falls from £98 a head to £85 if you book as a six. Bloomsbury Lanes charges £45 for a lane of six off-peak, which is £7.50 each. Gravity's MAX3 pass is £28.50 for three activities that would cost £37.49 as karting, bowling and darts bought individually.
 * **Drinks are on top** at most venues here.
 * **The free options are real.** King's Cross and Merchant Square both run free table tennis with no booking, and Swingers, Bat & Ball and Boom Battle Bar all let you in for food and drinks with no entry fee if you skip the game.
 

@@ -355,7 +355,7 @@ Basil, Sybil and Manuel serve you a three-course set menu in a Bloomsbury hotel 
 
 *££ · Bethnal Green · Arch 63, Pedley Street, E1 · Cited by 2 sources · [its site](https://themurderexpress.com/bethnalgreen/)*
 
-A 1937 dining car in a railway arch, seven minutes from Bethnal Green station, where the current production, *Part Deux: The Jewel of the Empire*, puts a diamond on board and you solve the murder over three courses — the published example is asparagus velouté, chicken breast with peppercorn sauce and a chocolate brownie. It lasts two hours from the moment the doors open; drinks are extra. The producers want you in character, so dress for dinner. **Children from 5 are allowed only at shows before 8pm.** There are three steps up into the train, with a ramp for most wheelchairs if you ask ahead.
+A 1937 dining car in a railway arch, seven minutes from Bethnal Green station, where the current production, *Part Deux: The Jewel of the Empire*, puts a diamond on board and you solve the murder over three courses — the published example is asparagus velouté, chicken breast with peppercorn sauce and a chocolate brownie. It lasts two hours from the moment the doors open; drinks are extra. The producers want you in character, so dress for dinner. **Children of 5 to 14 are allowed only at shows starting before 8pm.** There are three steps up into the train, with a ramp for most wheelchairs if you ask ahead.
 
 ![A waiter in a waistcoat and bow tie serves a dish to diners in the train-carriage dining car, with a landscape projected in the windows](../../assets/articles/dinner-and-a-show-london/the-murder-express.jpg)
 
