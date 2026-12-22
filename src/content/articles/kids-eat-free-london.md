@@ -74,31 +74,71 @@ Three different things are sold as kids eat free:
 
 *Bond Street, Oxford Circus and other branches · daily 12–5pm · 8 and under*
 
-One child aged 8 or under eats free from the kids' menu with every full-paying adult who orders a main from the Main Menu. It runs every day from 12pm to 5pm, except on Saturdays at the Bond Street and Oxford Circus branches, and does not combine with other offers.
+```venue-card
+The offer: One free kids' meal per adult main
+Ages: 8 and under
+When: Daily, 12pm to 5pm
+Where: Bond Street, Oxford Circus and other branches
+Button: Visit the website | https://www.angussteakhouse.co.uk/
+```
+
+The adult pays full price and orders from the Main Menu; the child's meal is from the kids' menu. It does not run on Saturdays at the Bond Street and Oxford Circus branches, and it does not combine with other offers.
 
 ### [Gordon Ramsay restaurants](https://www.gordonramsayrestaurants.com/whats-on/kids-eat-free-at-gordon-ramsay-restaurants/)
 
 *West End, City, Limehouse, Stratford, Battersea · 10 and under · two adult courses*
 
-For every adult ordering two courses from the à la carte, one of them a main, one child aged 10 or under gets a free main from the Ramsay Kids' Menu. It runs every day at Heddon Street Kitchen off Regent Street and at Bread Street Kitchen in St Paul's, Limehouse and Stratford, and on weekdays only at Bread Street Kitchen in the City and Battersea and at Bar & Grill Mayfair. Not on Christmas Day or New Year's Eve, and not with the seasonal set menu.
+```venue-card
+The offer: Free kids' main per adult ordering two courses
+Ages: 10 and under
+When: Daily, or weekdays only at some branches
+Where: West End, City, Limehouse, Stratford and Battersea
+Button: See the offer | https://www.gordonramsayrestaurants.com/whats-on/kids-eat-free-at-gordon-ramsay-restaurants/
+```
+
+The adult's two courses are from the à la carte, one of them a main, and the child's main is from the Ramsay Kids' Menu. It runs every day at Heddon Street Kitchen off Regent Street and at Bread Street Kitchen in St Paul's, Limehouse and Stratford, and on weekdays only at Bread Street Kitchen in the City and Battersea and at Bar & Grill Mayfair. Not on Christmas Day or New Year's Eve, and not with the seasonal set menu.
 
 ### [Preto](https://www.preto.co.uk/offers/)
 
 *Soho, Victoria, Angel, Queensway, Putney · up to 10 · weekday evenings and weekends*
 
-Children up to 10 eat free when an adult pays full price for the Brazilian rodízio, one child per adult, on weekdays from 4pm and all weekend. Tell the restaurant when you book; staff may ask for proof of age.
+```venue-card
+The offer: One child free per adult rodízio
+Ages: Up to 10
+When: Weekdays from 4pm, all weekend
+Where: Soho, Victoria, Angel, Queensway and Putney
+Booking: ahead | Tell them about the offer when you book
+Button: See the offer | https://www.preto.co.uk/offers/
+```
+
+The adult pays full price for the Brazilian rodízio. Staff may ask for proof of age.
 
 ### [Mamuska!](https://mamuska.net/mamuska-menu)
 
 *Waterloo · daily · 12 and under*
 
-Mamuska! gives one free kids' meal to a child of 12 or under with each adult meal, all day, every day, with no app or membership.
+```venue-card
+The offer: One free kids' meal per adult meal
+Ages: 12 and under
+When: All day, every day
+Where: Waterloo
+Button: See the menu | https://mamuska.net/mamuska-menu
+```
+
+There is no app or membership.
 
 ### [Café Rouge](https://www.caferouge.com/restaurant-offers)
 
 *All branches · daily 12–4pm*
 
-Children eat free with any adult main from 12pm to 4pm every day, though Café Rouge says the dates can vary by restaurant, so check your branch's page.
+```venue-card
+The offer: Children eat free with any adult main
+When: Daily, 12pm to 4pm
+Where: All branches
+Button: See the offer | https://www.caferouge.com/restaurant-offers
+```
+
+Café Rouge says the dates can vary by restaurant, so check your branch's page.
 
 ## Sundays only
 
@@ -106,19 +146,43 @@ Children eat free with any adult main from 12pm to 4pm every day, though Café R
 
 *Covent Garden, Soho, St Martin's Lane, Marylebone, Bankside, St Paul's, Tower Bridge, Westfield Stratford · Sundays · under 12*
 
-One free kids' meal, with a drink and an ice cream or sorbet, for every £15 an adult spends, on Sundays at every Real Greek. Dine-in only, and the lunch menu and the Filoxenia set menu do not count towards the £15.
+```venue-card
+The offer: Free kids' meal for every £15 an adult spends
+Ages: Under 12
+When: Sundays
+Where: Covent Garden, Soho, Marylebone, Bankside and four more
+Button: See the offer | https://www.therealgreek.com/offers/
+```
+
+The meal comes with a drink and an ice cream or sorbet, at every Real Greek: Covent Garden, Soho, St Martin's Lane, Marylebone, Bankside, St Paul's, Tower Bridge and Westfield Stratford. Dine-in only, and the lunch menu and the Filoxenia set menu do not count towards the £15.
 
 ### [Banana Tree](https://bananatree.co.uk/kids-eat-free)
 
 *All branches · Sundays*
 
-A free kids' main, drink and dessert for each full-price adult main, every Sunday, up to six guests a table. Not at the O2 branch on event days, and not on delivery or takeaway.
+```venue-card
+The offer: Free kids' main, drink and dessert per adult main
+When: Sundays
+Group size: Up to six guests a table
+Where: All branches
+Button: See the offer | https://bananatree.co.uk/kids-eat-free
+```
+
+The adult main has to be full price. Not at the O2 branch on event days, and not on delivery or takeaway.
 
 ### [The Pembury Tavern](https://www.pemburytavern.co.uk/events/)
 
 *Hackney, Amhurst Road · Sundays 12–9pm*
 
-The Five Points Brewing Company's pub, with ACE Pizza in the kitchen, between Hackney Downs and Hackney Central stations. Kids eat free all day on Sundays, from 12pm to 9pm; the pub does not publish an age limit, so ask when you book.
+```venue-card
+The offer: Kids eat free
+When: Sundays, 12pm to 9pm
+Where: Amhurst Road, Hackney
+Booking: ahead | Ask about the age limit when you book
+Button: Visit the pub's site | https://www.pemburytavern.co.uk/events/
+```
+
+The Five Points Brewing Company's pub, with ACE Pizza in the kitchen, between Hackney Downs and Hackney Central stations. The pub does not publish an age limit.
 
 ---
 
@@ -126,9 +190,16 @@ The Five Points Brewing Company's pub, with ACE Pizza in the kitchen, between Ha
 
 ### Bella Italia — and its exclusion list
 
-**Three courses and a drink free with one adult main per child, Sunday to Thursday outside school holidays and every day during them (in England it ran every day from 17 October to 1 November 2026).** No voucher, no app: tell the server when you order and remind them at the bill. Dine-in only, and it does not combine with any other offer, set menu, voucher or Tesco Clubcard voucher.
+```venue-card
+The offer: Three courses and a drink per adult main
+When: Sun–Thu, and every day in school holidays
+Where: Croydon, Valley Leisure Park, CR0 4YA
+Good to know: Dine-in only, tell the server when you order
+```
 
-Then read the terms. Bella Italia's own page excludes **Cranbourn Street, Paddington, Irving Street, Queensway 110, Queensway 55, St Martins Lane, Strand, South Kensington, Shaftesbury Avenue and Wellington Street**. Bella Italia has eleven London restaurants. **Croydon — Valley Leisure Park, CR0 4YA — is the only one the exclusion list does not name.**
+**One adult main covers one child, and in England the offer ran every day from 17 October to 1 November 2026.** No voucher, no app: remind the server at the bill. It does not combine with any other offer, set menu, voucher or Tesco Clubcard voucher.
+
+Then read the terms. Bella Italia's own page excludes **Cranbourn Street, Paddington, Irving Street, Queensway 110, Queensway 55, St Martins Lane, Strand, South Kensington, Shaftesbury Avenue and Wellington Street**. Bella Italia has eleven London restaurants. **Croydon is the only one the exclusion list does not name.**
 
 ![Pizzas, pasta, dough balls with garlic butter and olives on a marble table at Bella Italia](../../assets/articles/kids-eat-free-london/bella-italia.jpg)
 
@@ -136,9 +207,17 @@ Then read the terms. Bella Italia's own page excludes **Cranbourn Street, Paddin
 
 ### Las Iguanas
 
-**A free kids' main, two sides and a dessert from the Niños menu for every adult who orders an à la carte main, seven days a week, all year.** Children under 12. You claim it as a perk in the Las Iguanas app, and the lunch menu does not count as a qualifying main.
+```venue-card
+The offer: Free kids' main, two sides and a dessert
+Ages: Under 12
+When: Seven days a week, all year
+Where: The O2 and Wembley
+Good to know: Claimed in the Las Iguanas app
+```
 
-Las Iguanas has two London restaurants, **The O2 and Wembley**, and the terms exclude "event or selected days" at both. On a gig night at either, assume the offer is off.
+**One child eats from the Niños menu for every adult who orders an à la carte main.** The lunch menu does not count as a qualifying main.
+
+Those are its two London restaurants, and the terms exclude "event or selected days" at both. On a gig night at either, assume the offer is off.
 
 ![The glass front of a Las Iguanas restaurant with its neon sign and orange and green terrace chairs](../../assets/articles/kids-eat-free-london/las-iguanas.jpg)
 
@@ -146,7 +225,15 @@ Las Iguanas has two London restaurants, **The O2 and Wembley**, and the terms ex
 
 ### Prezzo's Kids Club
 
-**£1.99 a month or £19.99 a year through the Club Prezzo app buys a free three-course kids' meal for up to three children per visit, any day, with one full-priced adult main.** Once per day, unlimited visits, cancel or pause in the app.
+```venue-card
+The offer: Three-course kids' meal for up to three children
+Price: £1.99 a month or £19.99 a year
+Ages: 2 to 12
+When: Any day, once per day
+Good to know: Through the Club Prezzo app
+```
+
+**You need one full-priced adult main per visit.** Unlimited visits, cancel or pause in the app.
 
 **Three children free on one adult main**; every other offer here is one child per adult main, or two at best. The standard kids' menu is labelled ages 2 to 8 but Prezzo states it is available to any child aged 2 to 12.
 
@@ -156,9 +243,17 @@ Las Iguanas has two London restaurants, **The O2 and Wembley**, and the terms ex
 
 ### Morrisons Café
 
-**A free kids' meal and any kids' drink — normally £4.00 — with an adult main of £5 or over, every day, seven days a week.** Children under 16 and with an adult. The adult main has to come from "The Breakfasts" or "The Classics"; extras do not count. The free meal is Birds Eye chicken dippers, fish fingers, veggie fingers or a Goodfella's mini pizza, and it also works on the Kids Pick n Mix deal.
+```venue-card
+The offer: Free kids' meal and drink with an adult main
+Price: Adult main £5 or over
+Ages: Under 16
+When: Every day
+Where: King Street, Acton, W3
+```
 
-Of the ten Morrisons nearest Covent Garden — Southwark, Camden, Camberwell, Holloway, Peckham, Stamford Hill, Canning Town, Wood Green, Stratford and Acton — **only Acton, on King Street W3, lists a café.**
+**The kids' meal and drink are normally £4.00.** Children must be with an adult. The adult main has to come from "The Breakfasts" or "The Classics"; extras do not count. The free meal is Birds Eye chicken dippers, fish fingers, veggie fingers or a Goodfella's mini pizza, and it also works on the Kids Pick n Mix deal.
+
+Of the ten Morrisons nearest Covent Garden — Southwark, Camden, Camberwell, Holloway, Peckham, Stamford Hill, Canning Town, Wood Green, Stratford and Acton — **only Acton lists a café.**
 
 ![A Morrisons Café full breakfast of bacon, sausages, egg, beans, mushrooms, hash brown and toast](../../assets/articles/kids-eat-free-london/morrisons-caf.jpg)
 
@@ -184,7 +279,14 @@ Two things run without a published end date.
 
 ### YO! Sushi
 
-**One free kiddos bento for every £10 an adult spends on food, Monday to Friday.** Children 12 and under. It runs on your local school holiday dates, not one national window. Its four London restaurants are all outer.
+```venue-card
+The offer: One free kiddos bento for every £10 an adult spends
+Ages: 12 and under
+When: Monday to Friday in local school holidays
+Where: Four restaurants in outer London
+```
+
+The £10 is spent on food. It runs on your local school holiday dates, not one national window.
 
 ![Staff behind a YO! counter of packed sushi, gyoza and bowls](../../assets/articles/kids-eat-free-london/yo-sushi.jpg)
 
@@ -192,7 +294,15 @@ Two things run without a published end date.
 
 ### Zizzi through Kids Pass
 
-Zizzi has partnered with **Kids Pass**, whose members get "one free Bambini Meal with the purchase of an adult main meal, seven days a week at participating restaurants". Zizzi has 28 London branches, including Bow Street, The Strand, Central St Giles, Bankside and Paddington Central.
+```venue-card
+The offer: One free kids' meal per adult main
+Price: £1 for a 30-day Kids Pass trial, then a subscription
+When: Seven days a week at participating restaurants
+Where: 28 London branches
+Good to know: Not in Greenwich or St Katharine Docks
+```
+
+Zizzi has partnered with **Kids Pass**, whose members get "one free Bambini Meal with the purchase of an adult main meal, seven days a week at participating restaurants". The London branches include Bow Street, The Strand, Central St Giles, Bankside and Paddington Central.
 
 ![A Zizzi dining room with shelves of pasta jars, a yellow and blue banquette and wooden tables](../../assets/articles/kids-eat-free-london/zizzi-through-kids-pass.jpg)
 
