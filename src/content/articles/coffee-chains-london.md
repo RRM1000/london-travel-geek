@@ -69,7 +69,7 @@ The deals for each chain are in its entry below, and the [London food deals page
 What to order: Brown Sugar Oat Shaken Espresso
 Matcha: A matcha section on the menu
 Loyalty: 10 Stars per £1, Gold at 2,500 Stars
-Good to know: Order and pay ahead in the app
+App: Order and pay ahead
 Button: Visit the website | https://www.starbucks.co.uk/
 ```
 
@@ -191,8 +191,6 @@ Known for: An all-day bakery from Denmark
 Button: Visit the website | https://oleandsteen.co.uk/
 ```
 
-*An all-day bakery from Denmark*
-
 ![A glass counter of Danish pastries including custard danishes, cinnamon swirls and chocolate swirls.](../../assets/articles/coffee-chains-london/ole-and-steen.jpg)
 
 *The pastry counter at Ole & Steen, Strand. Photo: [Dirty Kitty](https://maps.google.com/maps/contrib/113797744231416226120) on Google Maps.*
@@ -206,7 +204,7 @@ Button: Visit the website | https://oleandsteen.co.uk/
 ```venue-card
 What to order: Ceremonial grade matcha, or robusta-led coffee
 Loyalty: App points
-Good to know: Order ahead in the app
+App: Order ahead
 Button: Visit the website | https://blacksheepcoffee.co.uk/
 ```
 
@@ -239,7 +237,8 @@ You earn by ordering in the app or scanning your Wallet in the shop. See [Blank 
 *Oat and soya offered · six stamps, one free · began 2014*
 
 ```venue-card
-What to order: A coffee at the original, which seats ten
+What to order: A coffee at the original
+Seats: Ten
 Opening times: Weekdays 7am to 5pm, weekends 8am to 6pm
 Loyalty: Six stamps, one free
 Plant milk: Oat and soya
@@ -299,8 +298,8 @@ Button: Visit the website | https://www.joejuice.com/
 
 ```venue-card
 What to order: Hot chocolate, from 28% to 100% cocoa
-Price: 50% off coffee before midday
-Good for: Vegans, with the 38% oat milk and the 54% and darker
+Before midday: 50% off selected coffees
+Vegan: The 38% oat milk chocolate, and 54% and darker
 Where: Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill
 Button: See the loyalty app | https://knoops.com/pages/loyalty-app
 ```

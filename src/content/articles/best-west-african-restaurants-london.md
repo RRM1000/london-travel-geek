@@ -83,7 +83,7 @@ Ten independent sources name Chishuru and ten name Akoko. Both took a chef award
 
 ```venue-card
 What to order: The set menu, the only format
-Price: Lunch £55, dinner £105
+Price: Lunch £55, dinner £105 (£115 from 29 January 2027)
 Pre-theatre: £65, from 5.30pm to 6pm
 Closed: Weekends and Wednesday lunch
 Where: 3 Great Titchfield Street, W1W 8AX
@@ -110,7 +110,7 @@ What to order: The full tasting menu, two and a half hours
 Price: £130; shorter lunch menu £65
 Opening times: Dinner Mon–Sat, lunch Thu–Sat
 Closed: Sunday
-Good to know: Check its list of allergies it can't accommodate
+Allergies: Some can't be catered for; check its list
 Where: 21 Berners Street, W1T 3LP
 Booking: hard | Weeks ahead for a weekend
 Button: Book a table | https://www.sevenrooms.com/reservations/akoko
@@ -240,7 +240,7 @@ What to order: The 2 Fly Chicks Plate, £17.50
 Price: Jollof £9.50, gizdodo £6.50
 Opening times: Tue–Sat 1pm to 11pm, Sun 1pm to 10pm
 Closed: Monday
-Good for: Vegans, with options on the menu
+Vegan: Options on the menu
 Where: 14 Bournemouth Close, Peckham Palms, SE15 4PB
 Booking: ahead | On OpenTable
 Button: Visit the website | https://theflygerians.com/
@@ -283,7 +283,6 @@ What to order: Goat suya, or the Taste of Nigeria set menu
 Price: £20 to £45 a head
 Opening times: Tue–Thu noon to 9pm, Fri noon to 11pm, Sat 10am to 11pm, Sun 10am to 9pm
 Closed: Monday
-Good for: Vegans, vegetarians and gluten-free diners
 Where: 220 North End Road, W14 9NX
 Booking: ahead | Online; by phone for more than six
 Button: Visit the website | https://www.pitangalondon.com/

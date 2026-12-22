@@ -5,7 +5,7 @@ description: "Coal Drops Yard, Canary Wharf, Eccleston Yards and Exchange Square
 heroImage: "../../assets/articles/eat-outside-london/coal-drops-yard-summer.jpg"
 heroImageAlt: "Crowds eating at red bistro tables under the curved roofs of Coal Drops Yard, with a summer stage at the far end and people on the brick arch balconies above"
 publishedAt: 2026-06-03
-updatedAt: 2026-09-23
+updatedAt: 2026-12-22
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -25,7 +25,7 @@ faq:
   - q: "Is Crossrail Place Roof Garden outdoors?"
     a: "Not really. It sits under Foster + Partners' timber lattice roof at Canary Wharf, which encloses the whole garden. It is free, open daily until 9pm or sunset in summer, and it is a lovely place to sit with a coffee — but if you want sky above you, walk down to Eden Dock or Harbour Quay instead."
   - q: "Which market days should I avoid getting wrong?"
-    a: "Borough Market is closed on Mondays. Maltby Street is Friday evening, Saturday and Sunday only. Duke of York Square's food market is Saturday only, 10am to 4pm. Broadway Market is Saturday 9am to 5pm with a smaller Sunday market. Vinegar Yard is closed Sunday to Tuesday. Frank's Café in Peckham runs mid-May to mid-September, Wednesday to Sunday."
+    a: "Borough Market is closed on Mondays, except in December. Maltby Street is Friday evening, Saturday and Sunday only. Duke of York Square's food market is Saturday only, 10am to 4pm. Broadway Market is Saturday 9am to 5pm with a smaller Sunday market. Vinegar Yard is closed on Sundays and Mondays, and Flat Iron Square on Mondays. Frank's Café in Peckham runs mid-May to mid-September, Wednesday to Sunday."
 ---
 
 Ask where to eat outside in London and most answers give you a list of restaurants with terraces, which is the wrong shape of answer. A terrace is one table. What you actually want is somewhere you can spend three hours: arrive without a plan, walk between a dozen options, sit down in the sun, and still be there when it goes dark.
@@ -360,7 +360,7 @@ A low-rise courtyard of independent shops, galleries and small kitchens set back
 What to eat: Food courts, taken out to the canal
 Price: £–££
 Shelter: Food courts covered, canal side open
-Good to know: Step-free, with a Changing Places facility
+Access: Step-free, with a Changing Places facility
 Where: 4 min from Camden Town
 Button: Visit the website | https://camdenmarket.com/journal/camden-market-hawley-wharf
 ```
@@ -386,8 +386,8 @@ The newest part of Camden Market, reopened in stages from 2021 into restored rai
 ```venue-card
 What to eat: Street food traders and bars
 Price: £
-Opening times: Wed 5–10.30pm, Thu–Fri 4–11pm, Sat noon–11pm
-Closed: Sunday, Monday and Tuesday
+Opening times: Tue–Wed 2–10.30pm, Thu–Sat noon–11pm
+Closed: Sunday and Monday
 In winter: Stretch tents, heaters and an indoor space
 Where: 1 min from London Bridge
 Button: Visit the website | https://www.vinegaryard.london/
@@ -395,7 +395,6 @@ Button: Visit the website | https://www.vinegaryard.london/
 
 A yard of food traders, bars, art and a weekend flea market wedged beside London Bridge station on St Thomas Street. Its own booking notes state the weather risk plainly: from spring, about a third of the outdoor space is under cover; from late autumn most of the site goes under stretch tents; in winter there are heaters, and an indoor space that runs all year.
 
-Every other yard on this page trades most days; this one does not.
 
 ### Flat Iron Square, Borough
 
@@ -404,7 +403,8 @@ Every other yard on this page trades most days; this one does not.
 ```venue-card
 What to eat: Souvlaki, fried chicken or Neapolitan pizza
 Price: £
-Opening times: Mon 4–10pm, Tue noon–11pm, Wed–Sat noon–midnight, Sun noon–8pm
+Opening times: Tue noon–11pm, Wed–Sat noon–midnight, Sun noon–8pm
+Closed: Monday
 In winter: Heated garden
 Good for: Sport on big screens
 Where: Borough · 4 min from London Bridge
@@ -489,7 +489,7 @@ London's food markets mostly don't have good outdoor seating, and the famous one
 
 | Market | Days | Outdoors? |
 | --- | --- | --- |
-| **Borough Market** | Tue–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm, **closed Monday** | No. Borough Market Kitchen — the street-food end, behind Roast — is a large covered space with communal tables and stepped bench seating |
+| **Borough Market** | Tue–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm, **closed Monday** except in December | No. Borough Market Kitchen — the street-food end, behind Roast — is a large covered space with communal tables and stepped bench seating |
 | **Old Spitalfields** | Mon–Wed & Fri 10am–8pm, Thu 8am–6pm (antiques), Sat 10am–6pm, Sun 10am–5pm | No. A covered Victorian hall under an iron-and-glass roof |
 | **Seven Dials Market** | Mon–Tue noon–10pm, Wed–Sat 11am–11pm, Sun 11am–9pm | Mostly no. Indoors in the old Thomas Neal banana warehouse; a limited number of tables on Earlham Street outside are first come, first served, uncovered, and close at 10pm |
 | **Canopy Market, King's Cross** | Wed–Thu noon–7/8pm, Fri noon–8pm, Sat–Sun 11am–6pm | No. Under the steel-and-glass West Handyside Canopy |
@@ -501,7 +501,7 @@ London's food markets mostly don't have good outdoor seating, and the famous one
 | **Mercato Metropolitano** | Daily | **Partly.** Outdoor piazza and garden, indoor warehouse |
 | **The Lunch Market, Canary Wharf** | Thursdays, warmer months | **Yes.** Montgomery Square, rotating traders |
 
-> ⚠️ **Borough Market is shut on Mondays.** And because its seating is covered anyway, a wet Tuesday gets you more than a sunny Monday does.
+> ⚠️ **Borough Market is shut on Mondays, except in December.** And because its seating is covered anyway, a wet Tuesday gets you more than a sunny Monday does.
 
 ---
 
@@ -524,7 +524,7 @@ Everything on this page is pleasant in July. This is the shorter list that survi
 
 ## What to know before you go
 
-* **Check the day, not just the hours.** Borough Market is closed Mondays. Vinegar Yard is closed Sunday to Tuesday. Duke of York Square's market is Saturday only. Maltby Street is Friday evening to Sunday. Broadway Market is Saturday, with a smaller Sunday.
+* **Check the day, not just the hours.** Borough Market is closed on Mondays, except in December. Vinegar Yard is closed on Sundays and Mondays, and Flat Iron Square on Mondays. Duke of York Square's market is Saturday only. Maltby Street is Friday evening to Sunday. Broadway Market is Saturday, with a smaller Sunday.
 * **Two of the most-recommended "outdoor" spaces are indoors.** Crossrail Place Roof Garden and Borough Market Kitchen are both under a roof. They are good; they are not alfresco.
 * **Bring-your-own works in the parks and squares, not in the yards.** Granary Square, Bagley Walk, Exchange Square, Jubilee Park, Harbour Quay, Power Station Park and Bernie Spain Gardens are all free to sit in with your own food. Kingly Court, Eccleston Yards, Broadgate Circle and the Coal Drops terraces are not.
 * **The waterside beats the square for sun.** In the tower districts the light goes off the paving early. Eden Dock's new terraces face south and west; Granary Square's steps face south; Malaysia Square at Battersea is the estate's own nominated sun trap.

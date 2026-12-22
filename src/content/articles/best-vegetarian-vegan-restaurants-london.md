@@ -5,7 +5,7 @@ description: "London's best vegetarian and vegan restaurants, from the UK's firs
 heroImage: "../../assets/articles/best-vegetarian-vegan-restaurants-london/club-mexicana.jpg"
 heroImageAlt: "Two loaded tacos on a metal tray at Club Mexicana, piled with pickled red onion, jalapenos, coriander, crema and chilli sauce"
 publishedAt: 2026-06-23
-updatedAt: 2026-12-01
+updatedAt: 2026-12-22
 lastFullCheck: 2026-12-01
 reviewBy: 2026-12-12
 sites: [london]
@@ -88,7 +88,7 @@ What to order: The tasting menu
 Price: £80 and over a head
 Opening times: Wed–Sat; dinner sittings 5.30pm to 6pm and 8.30pm to 9pm
 The menu: Entirely vegan
-Good to know: No under-10s; no nut, soy or allium allergies
+House rules: No under-10s; can't cater for nut, soy or allium allergies
 Where: 320 Old Street, Shoreditch
 Booking: hard | Released in seasonal windows; tables open to 27 February 2027
 Button: Visit the website | https://plates-london.com/
@@ -143,7 +143,7 @@ Price: £15 to £30 a head
 Opening times: From 9am at Soho and Covent Garden
 The menu: Entirely vegan
 Where: 45 Lexington Street; also Camden, Covent Garden, King's Cross and Victoria
-Booking: walk-in | When there is room, or book
+Booking: easy | Walk-ins when there is room
 Button: Visit the website | https://www.mildreds.com/
 ```
 
@@ -241,7 +241,7 @@ Price: £14.95 for the buffet
 Buffet times: Fri 12pm to 2.30pm, Sat–Sun 12pm to 4pm
 The menu: Entirely vegetarian
 Where: 121–123 Drummond Street, by Euston Station
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.diwanalondon.com/reservations
 ```
 
@@ -263,6 +263,7 @@ Price: Under £15 a head
 Opening times: Mon–Sat 7.30am to 10pm, Sun to 9pm
 The menu: Vegetarian, with vegan, Jain-friendly and gluten-free options
 Where: 9–10 Soho Street; also Holborn
+Booking: easy | Walk-ins always welcome
 Button: Book a table | https://govindas.london/reservation
 ```
 
@@ -345,7 +346,7 @@ There are several London sites.
 ```venue-card
 What to order: Moong dal dosa, dosa chaat or bhel
 Price: Under £15 a head
-Horn OK Please: Tue–Fri 10am to 5pm, Sat 9am to 5pm, Sun 10am to 4pm
+Horn OK Please: Tue–Sat 10am to 5pm, Sun 10am to 4pm
 Gujarati Rasoi: Saturday, 10am to 5pm
 The menu: Vegetarian
 Where: Borough Market; Gujarati Rasoi is off Winchester Walk
@@ -380,7 +381,7 @@ Price: £15 to £30 a head
 Opening times: Dinner Tue–Sat, 6pm to 11pm
 The menu: Entirely vegan
 Where: 1a Bayford Street, London Fields
-Booking: ahead | On SevenRooms
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/facingheaven/reservations/create/search
 ```
 
@@ -395,10 +396,10 @@ The menu is short and built on vegetables. **Noodles and French toast** are list
 ```venue-card
 What to order: "Oxtail" coco bread, £14
 Price: Large plates £22 to £23
-Good for: Sharing, at two or three plates a head
+To share: Two or three plates a head
 The menu: Entirely vegan
 Where: 1 Tolpuddle Street, Angel
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://www.jamdelish.co.uk/
 ```
 
@@ -484,7 +485,7 @@ Price: £15 to £30 a head
 Opening times: Mon–Thu noon to 10.15pm, Fri–Sat to 10.30pm, Sun to 9.15pm
 The menu: Entirely vegan
 Where: 105 Upper Street, Islington, and five other sites
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://tofuvegan.com/
 ```
 
@@ -619,10 +620,10 @@ The shawarma comes with fermented tomato. The à la carte also has grilled cucum
 
 ```venue-card
 What to order: The Bubala Knows Best set menu
-Price: £35 to £60 a head
+Price: Set menu £45 a head
 Weekdays: 12pm to 3pm and 5.30pm to 11.15pm
 The menu: Vegetarian, with vegan set menus
-Good to know: Set menus only on weekday evenings and all day Saturday
+Menu: Set menus only on weekday evenings and all day Saturday
 Where: Spitalfields; also Soho, King's Cross and Covent Garden
 Booking: ahead
 Button: Visit the website | https://bubala.co.uk/
@@ -642,7 +643,7 @@ Price: £80 and over a head
 The menu: Meat too
 Service charge: 13.5%, discretionary
 Where: Church Lane, Petersham, near Richmond
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/landing/petershamnurseriesrestaurantrichmond
 ```
 

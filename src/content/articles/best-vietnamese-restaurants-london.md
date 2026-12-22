@@ -88,7 +88,7 @@ Button: Visit the website | https://www.songque.co.uk/
 
 A bright green corner site that has drawn **queues since 2002**, family-run, with recipes from the owner Mrs Ánh Phạm. The cooking is **southern** — sweeter and herbier than the northern style.
 
-Eight sources name it, including both YouTube channels in this pass and Thuy Hoang, whose own family have been regulars for years. The restaurant's own list of its famous dishes is the place to start: **the crispy pancake**, served with salad and herbs to wrap; **the hot and spicy beef and pork noodle soup**; **the phở combination of rare steak, well-done flank, tendon and tripe**; **grilled beef wrapped in betel leaf**; **grilled pork chops**; and **the stewed fish pot**, the clay pot in the photograph above.
+Eight sources name it, including two YouTube channels and Thuy Hoang, whose own family have been regulars for years. The restaurant's own list of its famous dishes is the place to start: **the crispy pancake**, served with salad and herbs to wrap; **the hot and spicy beef and pork noodle soup**; **the phở combination of rare steak, well-done flank, tendon and tripe**; **grilled beef wrapped in betel leaf**; **grilled pork chops**; and **the stewed fish pot**, the clay pot in the photograph above.
 
 There is a second Sông Quê at 44 Commercial Street, E1 6LT.
 
@@ -167,7 +167,7 @@ It is a **split-level room of forty seats**. The set menu for large groups comes
 ```venue-card
 What to order: Beef phở, cooked for around twenty hours
 Price: Under £15 a head
-Good for: Northern phở, without hoisin
+Style: Northern
 Where: 1B Rotherhithe Old Road, SE16 2PP · by Surrey Quays Overground
 ```
 

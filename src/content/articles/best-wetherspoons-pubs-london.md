@@ -179,7 +179,7 @@ The pub opened in 2018, on the King's Cross/St Pancras interchange. It is named 
 *34–38 Eversholt Street, NW1 1DA · opened February 2024 · closes 11.30pm (12.30am Fri–Sat, 10.30pm Sun)*
 
 ```venue-card
-Known for: The explorer whose remains were found at Euston
+Named after: The explorer whose remains were found at Euston
 Closes: 11.30pm, 12.30am Fri–Sat, 10.30pm Sun
 Where: 34–38 Eversholt Street, NW1 1DA
 ```
@@ -195,7 +195,7 @@ Opened in February 2024 and named for Captain Matthew Flinders, the Royal Navy e
 *5 Merchant Square, Paddington Basin, W2 1AS · opened October 2025 · closes 11pm (11.30pm Fri–Sat, 10.30pm Sun)*
 
 ```venue-card
-Known for: The discoverer of penicillin
+Named after: The discoverer of penicillin
 Closes: 11pm, 11.30pm Fri–Sat, 10.30pm Sun
 Where: 5 Merchant Square, Paddington Basin, W2 1AS
 ```
@@ -211,7 +211,7 @@ Opened in October 2025 in the Merchant Square development by Paddington station.
 *Upper-Ground Floor, The Sidings (under platforms 20–24), Waterloo station, SE1 7BH · opened September 2024 · opens 7.30am Mon–Fri · closes midnight (1am Fri–Sat)*
 
 ```venue-card
-Known for: The 1951 Festival of Britain pavilion
+Named after: The 1951 Festival of Britain pavilion
 Opening times: From 7.30am Mon–Fri
 Closes: Midnight, 1am Fri–Sat
 Where: The Sidings, under platforms 20–24, Waterloo station, SE1 7BH

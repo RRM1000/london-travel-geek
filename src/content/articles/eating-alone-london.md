@@ -3,7 +3,7 @@ title: "Eating Alone in London: Counters, Bars and Restaurants That Suit a Table
 seoTitle: "Eating Alone in London: Counters That Take Solo Diners"
 description: "London restaurants where one person sits at a counter or bar, with what to order and how each takes a solo diner: walk-in only, a queue, a booking for one, or a seat held back."
 publishedAt: 2026-11-19
-updatedAt: 2026-12-04
+updatedAt: 2026-12-22
 reviewBy: 2027-01-05
 sites: [london]
 canonicalSite: london
@@ -20,9 +20,9 @@ faq:
   - q: "Is it OK to eat alone in a London restaurant?"
     a: "Yes, and the format helps. Many of London's busiest kitchens are built around a counter where a single diner sits facing the chefs, as at Barrafina, Kiln and Padella. Hot Dinners calls counter dining perfect for solo diners."
   - q: "Can you book a table for one in London?"
-    a: "At some places, yes. Impala in Soho states it seats tables of 1 to 6 at dinner and 1 to 8 at lunch, with reservations open up to 56 days ahead. Bocca di Lupo's online booking for the chef's counter starts at two, so ring or walk in for one. Others, such as Barrafina's Dean Street restaurant, Kiln's counter and Monohon, take no bookings at all."
+    a: "At some places, yes. Impala in Soho states it seats tables of 1 to 6 at dinner and 1 to 8 at lunch, with reservations open up to 56 days ahead. Bocca di Lupo's online booking for the chef's counter starts at two, so ring or walk in for one. Others, such as Barrafina's Dean Street restaurant, Kiln and Monohon, take no bookings at all."
   - q: "Where can I walk in and eat alone without a booking?"
-    a: "Barrafina on Dean Street is walk-in only. Kiln keeps its counter for walk-ins, Padella at Borough Market runs a virtual queue, Monohon Ramen on Old Street takes no reservations, and Sweetings in the City takes none at its lunchtime marble counters. Singburi in Shoreditch and The Palomar in Soho keep seats back for walk-ins."
+    a: "Barrafina on Dean Street is walk-in only. Kiln takes no bookings, Padella at Borough Market runs a virtual queue, Monohon Ramen on Old Street takes no reservations, and Sweetings in the City takes none at its lunchtime marble counters. Singburi in Shoreditch and The Palomar in Soho keep seats back for walk-ins."
   - q: "What time should I arrive to get a counter seat?"
     a: "Go when the doors open, or in the gap between services. Impala's lunch is the easier time to get in as one. Sweetings serves lunch only, from 11.30am to 3pm on weekdays, and queues form before noon."
   - q: "How much does a solo meal at a London counter cost?"
@@ -37,7 +37,7 @@ faq:
 
 | How you get in | Restaurants |
 | --- | --- |
-| **Walk-in only** | Barrafina (Dean Street), Kiln (counter), Monohon, Sweetings |
+| **Walk-in only** | Barrafina (Dean Street), Kiln, Monohon, Sweetings |
 | **Queue or virtual queue** | Padella (Borough Market) |
 | **Seats held back for walk-ins** | Singburi, The Palomar, Bocca di Lupo |
 | **Book for one online** | Impala |
@@ -57,7 +57,7 @@ What to order: The tortilla, prawns, razor clams and jamón
 Opening times: Sun–Mon 12 to 3pm, 5 to 10pm; Tue–Sat to 11pm
 Where to sit: The counter
 Where: 26-27 Dean Street, Soho, W1D 3LL
-Booking: walk-in | Walk-in only, first-come, first-served
+Booking: nobookings | First come, first served
 Button: Visit the website | https://www.barrafina.com/restaurants/dean-street
 ```
 
@@ -78,7 +78,7 @@ What to order: Clay-pot glass noodles and short rib curry
 Price: Lunch is cheaper than dinner
 Where to sit: The ground-floor counter
 Where: 58 Brewer Street, W1F 9TL
-Booking: walk-in | At the counter; tables can be booked
+Booking: nobookings | Queue, or leave a number and be texted
 Button: Visit the website | https://www.kilnsoho.com/
 ```
 
@@ -88,7 +88,7 @@ Button: Visit the website | https://www.kilnsoho.com/
 
 Hot Dinners says the draw at this Thai grill is the **ground-floor counter that runs the length of the room**, rather than the tables downstairs. The Infatuation says a single seat at the bar is much easier to get than a table in the queue, and calls it the best place to be anyway.
 
-The portions suit one. **The wait for the counter is real.** The lunch price is for the same counter. Kiln's full entry is in our [Thai restaurants guide](/articles/best-thai-restaurants-london/#kiln-soho).
+The portions suit one. **The wait for the counter is real.** Kiln's full entry is in our [Thai restaurants guide](/articles/best-thai-restaurants-london/#kiln-soho).
 
 ### Monohon Ramen, Old Street
 
@@ -101,7 +101,7 @@ Opening times: Mon–Fri 12 to 2.15pm, 5 to 9.30pm; Sat and Sun from 5pm
 Closed: Bank holidays
 Where to sit: Nine seats along the counter
 Where: 102 Old Street, EC1V 9AY
-Booking: walk-in | No reservations taken
+Booking: nobookings
 Button: Visit the website | https://monohonramen.com/
 ```
 
@@ -123,7 +123,7 @@ Opening times: Mon–Fri, 11.30am to 3pm, lunch only
 Best time: Before noon
 Where to sit: Stools at the marble counters
 Where: 39 Queen Victoria Street, EC4N 4SF
-Booking: walk-in | No reservations
+Booking: nobookings
 ```
 
 A City fish restaurant that has traded at this address since 1889. Diners sit on stools at long marble counters, and the waiters serve from behind them. The Infatuation lists it among London's places to eat alone.
@@ -310,7 +310,7 @@ No booking, no table to fill and no waiting to be seated: you order at a stall a
 ```venue-card
 What to order: A Bleecker cheeseburger, or cheese off the belt
 Opening times: Daily
-Best time: Weekday lunch
+Quietest: Weekday lunch
 Where: Earlham Street, Covent Garden
 Booking: walk-in
 Button: Visit the website | https://www.sevendialsmarket.com/

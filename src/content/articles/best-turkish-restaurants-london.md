@@ -35,7 +35,7 @@ faq:
 This guide is arranged by area.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Mangal II** in Dalston and **Antepliler** on Green Lanes (five sources each). Mangal II takes bookings, which most of this list does not.
+> - **The most cited:** **Mangal II** in Dalston and **Antepliler** on Green Lanes (five sources each). Mangal II takes bookings.
 > - **The big grill:** **Gökyüzü** on Green Lanes (four sources), open since 1999 and serving from 9am to 2am daily. Its mixed grill platters serve three or five.
 > - **Modern Turkish in Soho:** **Zahter** and **Yeni**, both in the Michelin Guide. Book.
 > - **Bring your own:** **Mangal 1** in Dalston, a loud ocakbaşı with no licence.
@@ -109,10 +109,6 @@ Joint most-cited; Time Out calls it synonymous with Turkish cuisine in the capit
 
 ### Gökyüzü, Green Lanes
 
-![Gökyüzü Green Lanes in London](../../assets/articles/best-turkish-restaurants-london/gkyz.jpg)
-
-*Gökyüzü Green Lanes.*
-
 *££ · Harringay · Cited by 4 sources*
 
 ```venue-card
@@ -121,9 +117,13 @@ Price: £15 to £35 a head
 Opening times: Daily, 9am to 2am
 To drink: Wine and rakı
 Where: Green Lanes, 5 min from Harringay Green Lanes
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://gokyuzurestaurant.co.uk/
 ```
+
+![Gökyüzü Green Lanes in London](../../assets/articles/best-turkish-restaurants-london/gkyz.jpg)
+
+*Gökyüzü Green Lanes.*
 
 Open since 1999: the group's first restaurant, now one of six.
 
@@ -155,7 +155,6 @@ The menu is East Mediterranean sharing plates and a charcoal grill: **adana keba
 What to order: À la carte, or a set sharing feast
 Price: £40 to £70 a head
 Closed: Mondays
-Good for: Open-fire cooking from an Istanbul chef
 Where: 55 Beak Street, Soho
 Booking: ahead | A small room
 ```
@@ -178,30 +177,26 @@ Nine of the twenty-seven restaurants here are on or just off this road, which ru
 
 ### Hala, Green Lanes
 
-![Women making gozleme in the window of Hala Restaurant on Green Lanes, Harringay, during the Green Lanes Festival](../../assets/articles/best-turkish-restaurants-london/green-lanes-hala.jpg)
-
-*Gözleme at Hala.*
-
 *££ · Harringay · Cited by 2 sources*
 
 ```venue-card
 What to order: Charcoal lamb ribs, chops or adana
 Price: £15 to £35 a head
-Also: Stone-oven pides, soups and chicken wings
+Also on the menu: Stone-oven pides, soups and chicken wings
 To drink: Wine and spirits
 Where: Green Lanes, near Harringay Green Lanes
 Booking: ahead
 ```
+
+![Women making gozleme in the window of Hala Restaurant on Green Lanes, Harringay, during the Green Lanes Festival](../../assets/articles/best-turkish-restaurants-london/green-lanes-hala.jpg)
+
+*Gözleme at Hala.*
 
 **Family-run since 2002.** Time Out calls it an undeniable leader among London's Turkish restaurants.
 
 The **chicken wings** come plain or peri peri.
 
 ### Köfteci Metin, Green Lanes
-
-![Kofteci Metin London in London](../../assets/articles/best-turkish-restaurants-london/kfteci-metin.jpg)
-
-*Kofteci Metin London.*
 
 *££ · Harringay · Cited by 2 sources*
 
@@ -215,35 +210,34 @@ Booking: ahead
 Button: Book a table | https://kofteci-metin.orin.app/reservation/new-reservation
 ```
 
+![Kofteci Metin London in London](../../assets/articles/best-turkish-restaurants-london/kfteci-metin.jpg)
+
+*Kofteci Metin London.*
+
 **Köfte and very little else** — a specialist rather than a full ocakbaşı. The menu is köfte, the same with cheese, or a mixed plate, each with grilled tomato, pepper and pide.
 
 Sides are piyaz (white bean salad), usta salad with goat's cheese and walnut, and cacık.
 
 ### Durak Tantuni, West Green
 
-![Durak Tantuni in London](../../assets/articles/best-turkish-restaurants-london/durak-tantuni.jpg)
-
-*Durak Tantuni.*
-
 *£ · West Green · Cited by 2 sources*
 
 ```venue-card
 What to order: Tantuni, beef rolled in thin flatbread
 Price: Under £15 a head
-Good for: A cheap late-night wrap
 Seating: A handful of seats
 Where: 390 West Green Road, 12 min from Turnpike Lane
 ```
+
+![Durak Tantuni in London](../../assets/articles/best-turkish-restaurants-london/durak-tantuni.jpg)
+
+*Durak Tantuni.*
 
 An all-day and late-night **tantuni house** serving finely chopped beef cooked on a flat iron plate with cottonseed oil, seasoned hard, and rolled into thin flatbread with tomato, onion and parsley. It comes from Mersin on the southern coast.
 
 That is essentially the whole menu. The tantuni is assembled in front of you at the counter in about ninety seconds.
 
 ### Diyarbakır Kitchen, Harringay
-
-![Diyarbakir Kitchen in London](../../assets/articles/best-turkish-restaurants-london/diyarbakr-kitchen.jpg)
-
-*Diyarbakir Kitchen.*
 
 *££ · Harringay · Cited by 3 sources*
 
@@ -257,15 +251,15 @@ Where: Grand Parade, Harringay
 Booking: ahead
 ```
 
+![Diyarbakir Kitchen in London](../../assets/articles/best-turkish-restaurants-london/diyarbakr-kitchen.jpg)
+
+*Diyarbakir Kitchen.*
+
 A family-run ocakbaşı, going since 1991.
 
 The charcoal platters include lamb ribs. It serves wine, beer and rakı; drink **ayran**, the salted yoghurt drink, if you would rather not.
 
 ### Enfes Ocakbaşı, Harringay
-
-![Enfes Ocakbasi Haringey in London](../../assets/articles/best-turkish-restaurants-london/enfes-ocakba.jpg)
-
-*Enfes Ocakbasi Haringey.*
 
 *££ · Harringay · Cited by 2 sources*
 
@@ -274,19 +268,19 @@ What to order: Kebabs, şiş and ribs off the charcoal
 Price: £15 to £35 a head
 Good for: Groups
 Where: 485–487 Green Lanes, 5 min from Harringay Green Lanes
-Booking: ahead | On its site
+Booking: ahead
 Button: Book a table | https://enfesocakbasiharingey.co.uk/booking/
 ```
+
+![Enfes Ocakbasi Haringey in London](../../assets/articles/best-turkish-restaurants-london/enfes-ocakba.jpg)
+
+*Enfes Ocakbasi Haringey.*
 
 A Green Lanes ocakbaşı. The Infatuation calls it a grill master, and both sources naming it lead on the meat.
 
 The grill is at the centre of the kitchen. Bread, hummus, salads and warm pide arrive first.
 
 ### Haringey Corbacisi, Green Lanes
-
-![Haringey Corbacisi in London](../../assets/articles/best-turkish-restaurants-london/haringey-corbacisi.jpg)
-
-*Haringey Corbacisi.*
 
 *£ · Harringay · Cited by 2 sources*
 
@@ -298,6 +292,10 @@ Good for: A cheap, quick meal
 Where: 6–7 Salisbury Promenade, Green Lanes
 ```
 
+![Haringey Corbacisi in London](../../assets/articles/best-turkish-restaurants-london/haringey-corbacisi.jpg)
+
+*Haringey Corbacisi.*
+
 **A no-menu restaurant**: the pots are behind the counter.
 
 A *çorbacı* is a soup house. Expect soups and slow-cooked stews that change with what has been made that day. Nothing is grilled.
@@ -307,10 +305,6 @@ A *çorbacı* is a soup house. Expect soups and slow-cooked stews that change wi
 ## Newington Green and Stoke Newington
 
 ### 19 Numara Bos Cirrik 2, Stoke Newington
-
-![19 Numara Bos Cirrik II in London](../../assets/articles/best-turkish-restaurants-london/19-numara-bos-cirrik-2.jpg)
-
-*19 Numara Bos Cirrik II.*
 
 *££ · Stoke Newington · Cited by 3 sources*
 
@@ -324,15 +318,15 @@ Booking: ahead
 Button: Visit the website | https://www.19numaraboscirrik2.co.uk/
 ```
 
+![19 Numara Bos Cirrik II in London](../../assets/articles/best-turkish-restaurants-london/19-numara-bos-cirrik-2.jpg)
+
+*19 Numara Bos Cirrik II.*
+
 Sources write the name as Cirrik, Cirrik 19 Numara Bos and 19 Numara Bos Cirrik; this branch says it runs independently of the similarly named Cirrik at 34 Stoke Newington Road in Dalston.
 
 Reviewers single out the **kebabs**. You can bring wine only, and buy every other drink there, which makes it the BYO option away from Mangal 1.
 
 ### Üstün Lahmacun & Pide Salonu, Newington Green
-
-![Ustun Lahmacun & Pide Salonu in London](../../assets/articles/best-turkish-restaurants-london/stn-lahmacun-pide-salonu.jpg)
-
-*Ustun Lahmacun & Pide Salonu.*
 
 *£ · Newington Green · Cited by 2 sources*
 
@@ -346,15 +340,15 @@ Where: 107 Green Lanes, Newington Green
 Button: Visit the website | https://ustunlahmacun.co.uk/
 ```
 
+![Ustun Lahmacun & Pide Salonu in London](../../assets/articles/best-turkish-restaurants-london/stn-lahmacun-pide-salonu.jpg)
+
+*Ustun Lahmacun & Pide Salonu.*
+
 A dedicated **lahmacun and pide shop**, a *salonu*, not a full restaurant. Its oven chef has over thirty years' experience of traditional Turkish baking.
 
 The lahmacun is thin, crisp dough topped with minced meat, vegetables and spices. The pides run from lamb and Turkish sausage to spinach, mushroom and cheese, and it also does Trabzon-style rolled pide, gözleme and wood-fired pizzas.
 
 ### 01 Adana, Newington Green
-
-![01 Adana Restaurant in London](../../assets/articles/best-turkish-restaurants-london/01-adana.jpg)
-
-*01 Adana Restaurant.*
 
 *££ · Newington Green · Cited by 2 sources*
 
@@ -363,6 +357,10 @@ What to order: Adana, or the mixed grill
 Price: £15 to £35 a head
 Where: 25–27 Green Lanes, Newington Green
 ```
+
+![01 Adana Restaurant in London](../../assets/articles/best-turkish-restaurants-london/01-adana.jpg)
+
+*01 Adana Restaurant.*
 
 An ocakbaşı named after the **number plate code for Adana**, the southern city that gave the kebab its name. The mixed grill is what the room is for.
 
@@ -373,10 +371,6 @@ The **adana** is the dish to judge it on: hand-minced lamb, seasoned with red pe
 ## Dalston
 
 ### Mangal 1, Dalston
-
-![Mangal 1 in London](../../assets/articles/best-turkish-restaurants-london/mangal-1.jpg)
-
-*Mangal 1.*
 
 *££ · Dalston · Cited by 2 sources*
 
@@ -389,15 +383,15 @@ Where: Arcola Street, Dalston
 Booking: walk-in | A line outside at busy times
 ```
 
+![Mangal 1 in London](../../assets/articles/best-turkish-restaurants-london/mangal-1.jpg)
+
+*Mangal 1.*
+
 The original, opened in 1991, and a **BYOB ocakbaşı** just off the Dalston strip. The Infatuation calls it a boisterous institution.
 
 The dining room is usually packed with groups cracking open bottles they brought, and the **flatbread and salad arrive within seconds** of sitting down. Off the grill: **köfte**, pink **lamb chops**, and the **sweetbreads** that regulars order specifically.
 
 ### Umut 2000, Dalston
-
-![Yeni Umut 2000 Dalston in London](../../assets/articles/best-turkish-restaurants-london/umut-2000.jpg)
-
-*Yeni Umut 2000 Dalston.*
 
 *££ · Kingsland Road · Cited by 2 sources*
 
@@ -408,6 +402,10 @@ Where to sit: In view of the grill
 Where: Just off Kingsland Road
 ```
 
+![Yeni Umut 2000 Dalston in London](../../assets/articles/best-turkish-restaurants-london/umut-2000.jpg)
+
+*Yeni Umut 2000 Dalston.*
+
 This is an ocakbaşı. The fat on the **lamb ribs** renders over the charcoal, and the meat is pink and coming off the bone.
 
 ---
@@ -417,10 +415,6 @@ This is an ocakbaşı. The fat on the **lamb ribs** renders over the charcoal, a
 ## The modern rooms
 
 ### Zahter, Soho
-
-![Zahter in London](../../assets/articles/best-turkish-restaurants-london/zahter.jpg)
-
-*Zahter.*
 
 *£££ · Soho · Cited by 3 sources*
 
@@ -434,15 +428,15 @@ Booking: walk-in | Book for evenings and weekends
 Button: Visit the website | https://zahter.co.uk/
 ```
 
+![Zahter in London](../../assets/articles/best-turkish-restaurants-london/zahter.jpg)
+
+*Zahter.*
+
 Zahter is listed in the Michelin Guide, as is Yeni. Istanbul-style cooking rather than grill-house Turkish: wood-oven pide, and fish and skewers from the charcoal grill.
 
 The menu includes **grilled octopus**, a **muhammara** — the walnut and red pepper paste — şakşuka with garlic yoghurt, marinated chicken thigh and whole grilled sea bass.
 
 ### Ishtar, Marylebone
-
-![Ishtar in London](../../assets/articles/best-turkish-restaurants-london/ishtar.jpg)
-
-*Ishtar.*
 
 *£££ · Marylebone · Cited by 2 sources*
 
@@ -456,15 +450,15 @@ Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/ishtar/reservations/create/search/
 ```
 
+![Ishtar in London](../../assets/articles/best-turkish-restaurants-london/ishtar.jpg)
+
+*Ishtar.*
+
 A Marylebone room, open since 2004, that now calls its food contemporary Aegean.
 
 There is a mezze spread of hummus, smoked aubergine, vine leaves and pastırma, and a charcoal grill with lamb skewers, spiced lamb köfte, lamb chops and a mixed grill platter. Seafood, steaks and risotto sit alongside.
 
 ### Dükkan, Hoxton
-
-![Dükkan. in London](../../assets/articles/best-turkish-restaurants-london/dkkan.jpg)
-
-*Dükkan..*
 
 *££ · Hoxton · Cited by 2 sources*
 
@@ -475,24 +469,28 @@ Style: Turkish and Anatolian technique, not a grill house
 Where: Hoxton
 ```
 
+![Dükkan. in London](../../assets/articles/best-turkish-restaurants-london/dkkan.jpg)
+
+*Dükkan..*
+
 Not a traditional Turkish restaurant: the mezze are rebuilt rather than taken from the ocakbaşı menu.
 
 ### The Mantl, Knightsbridge
-
-![The Mantl in London](../../assets/articles/best-turkish-restaurants-london/the-mantl.jpg)
-
-*The Mantl.*
 
 *£££ · Knightsbridge · Cited by 2 sources*
 
 ```venue-card
 What to order: Mantı, or the sarma beyti
 Price: £40 to £70 a head
-Good value: The weekday set lunch
+Set lunch: On weekdays
 Where: A few steps from Harrods
-Booking: ahead | On its site
+Booking: ahead
 Button: Visit the website | https://themantl.com/
 ```
+
+![The Mantl in London](../../assets/articles/best-turkish-restaurants-london/the-mantl.jpg)
+
+*The Mantl.*
 
 Turkish cooking at Knightsbridge prices. Time Out has ranked it the best Turkish restaurant in London, a placing its menu advertises.
 
@@ -506,28 +504,24 @@ Harden's lists three Turkish restaurants in London, all in the City.
 
 ### Haz, City of London
 
-![HAZ Plantation Place in London](../../assets/articles/best-turkish-restaurants-london/haz.jpg)
-
-*HAZ Plantation Place.*
-
 *££ · City of London · Cited by 2 sources · Harden's*
 
 ```venue-card
 What to order: Mezze, then a charcoal-grilled kebab
 Price: £15 to £35 a head
 Where: Premier Place, Plantation Place, St Paul's, Bishopsgate, Finsbury Square
-Booking: ahead | On its site
+Booking: ahead
 ```
+
+![HAZ Plantation Place in London](../../assets/articles/best-turkish-restaurants-london/haz.jpg)
+
+*HAZ Plantation Place.*
 
 A City group that Time Out calls **chic and contemporary**, with a sister restaurant, Olea Social, in Covent Garden.
 
 The menu is Mediterranean with Turkish roots: a long mezze list, then **kebabs, lamb shish and fish** from the charcoal grill.
 
 ### Leydi, City of London
-
-![Leydi in London](../../assets/articles/best-turkish-restaurants-london/leydi.jpg)
-
-*Leydi.*
 
 *£££ · City of London · Cited by 2 sources · Harden's*
 
@@ -539,6 +533,10 @@ Weekend brunch: To 3pm; closes after it on Sunday
 Where: Hyde London City hotel, 15 Old Bailey
 Button: Visit the website | https://leydilondon.com/
 ```
+
+![Leydi in London](../../assets/articles/best-turkish-restaurants-london/leydi.jpg)
+
+*Leydi.*
 
 Turkish cooking inside a hotel. Chef Selin Kiazim, previously of Oklava, runs the kitchen.
 
@@ -571,10 +569,6 @@ The cooking is Anatolian.
 
 ### Kismet, Borough
 
-![Kismet in London](../../assets/articles/best-turkish-restaurants-london/kismet.jpg)
-
-*Kismet.*
-
 *£££ · Borough · books weeks ahead · Named by 4 new-opening guides, not yet by the Turkish lists*
 
 ```venue-card
@@ -584,9 +578,13 @@ Age limit: 16 and over at dinner
 Access: Up stairs, not step-free
 Closed: 24 to 28 December 2026
 Where: The Globe, Bedale Street, 1 min from Borough Market
-Booking: hard | Opens 60 days ahead; no tables for walk-ins
+Booking: hard | Tables released 60 days ahead; none for walk-ins
 Button: Visit the website | https://kismet.london/
 ```
+
+![Kismet in London](../../assets/articles/best-turkish-restaurants-london/kismet.jpg)
+
+*Kismet.*
 
 **A meyhane in the style of Istanbul and northern Cyprus**, upstairs in the building used as Bridget Jones's flat.
 

@@ -9,7 +9,7 @@ heroImageSource: "https://www.pexels.com/photo/cooked-food-on-the-table-7521555/
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-29
-updatedAt: 2026-12-01
+updatedAt: 2026-12-22
 lastFullCheck: 2026-12-01
 reviewBy: 2027-01-05
 sites: [london]
@@ -96,9 +96,9 @@ Sour, salty and hot, from the region bordering Laos. Som tam papaya salad, larb,
 What to order: Som tam with sticky rice
 Price: £15 to £35 a head
 Opening times: Evenings, Mon–Sat 5pm to 10pm
-Good to know: Ask for Thai heat if you mean it
+Heat: Ask for Thai heat if you mean it
 Where: 314 Uxbridge Road, Shepherd's Bush
-Booking: ahead | Recommended
+Booking: ahead
 Button: Book a table | https://esarnkheaw.com/reservations/
 ```
 
@@ -119,9 +119,8 @@ Collection takeaway is available.
 ```venue-card
 What to order: Isaan-style deep-fried seabass
 Price: £40 to £70 a head
-Good for: Groups, who have their own booking page
 Where: 43a Commercial Street, Spitalfields
-Booking: ahead | Up to six online
+Booking: ahead | Up to six online; groups have their own page
 Button: Book a table | https://www.sevenrooms.com/reservations/somsaa?venues=somsaa,kolae
 ```
 
@@ -139,7 +138,7 @@ Regional Thai food, with a daily specials list. The sample menu includes the **s
 What to order: Som tam plara, the fermented fish version
 Price: £15 to £35 a head
 Where: The Salutation, 154 King Street
-Booking: ahead | On the pub's site
+Booking: ahead
 Button: Visit the pub's site | https://www.salutationhammersmith.co.uk/
 ```
 
@@ -187,7 +186,7 @@ Price: £15 to £35 a head
 Opening times: Mon–Sat 12pm to 10.30pm, Sun 12pm to 8.30pm
 Where: Centre Point, Borough Yards and Covent Garden
 Booking: ahead | At all three sites
-Button: Book a table | https://www.sevenrooms.com/explore/plazakhaogaengcoventgarden/reservations/create/search
+Button: Book Covent Garden | https://www.sevenrooms.com/explore/plazakhaogaengcoventgarden/reservations/create/search
 ```
 
 ![A shared spread of fried eggs, a minced meat stir-fry, a pot of yellow curry, jasmine rice and iced tea on a blue floral cloth](../../assets/articles/best-thai-restaurants-london/plaza-khao-gaeng.jpg)
@@ -224,7 +223,7 @@ It holds a **Bib Gourmand for 2026**.
 ```venue-card
 What to order: Crab rice noodle curry
 Price: £15 to £35 a head
-Good to know: Halal menu, changed weekly
+Halal: Yes, on a menu that changes weekly
 Where: Wimbledon Racquets and Fitness Club
 Button: Visit the website | https://flavourhubb.com/
 ```
@@ -263,8 +262,8 @@ What to order: Fish sauce chilli wings, two a head
 Price: Wings £3.90
 Opening times: Mon–Sat 12pm to 11pm, Sun 12pm to 10pm
 Where: 64 Shoreditch High Street
-Booking: ahead | Online
-Button: Book a table | https://www.smokinggoatbar.com/reservations
+Booking: walk-in | A few bookings, for groups up to 15
+Button: Visit the website | https://www.smokinggoatbar.com/
 ```
 
 **Thai bar and grill, Kiln's Shoreditch cousin** and, per Time Out, brooding, buzzing and bustling.
@@ -281,7 +280,7 @@ Two **wings** a head is Time Out's minimum. Also on the menu are fried egg rice 
 ```venue-card
 What to order: Kolae chicken skewer, £8
 Price: £40 to £70 a head
-Good to know: The chicken is halal
+Halal: The chicken
 Where: 6 Park Street, Borough
 Booking: walk-in | Or book online
 Button: Visit the website | https://www.kolae.com/
@@ -336,7 +335,7 @@ Price: Festive menu £135, to the end of December 2026
 Lunch: From January, Wednesday to Saturday
 Dinner: Tuesday to Saturday
 Where: 22–24 Seymour Place, Marylebone
-Booking: ahead | Online
+Booking: ahead
 Button: Book a table | https://www.sevenrooms.com/explore/anglothai/reservations/create/search/landing
 ```
 
@@ -358,7 +357,6 @@ The festive menu runs at lunch and dinner. From January the full tasting menu is
 What to order: Duck phaenang curry, oysters with nam jim
 Price: £15 to £35 a head
 Opening times: Wed from 5pm, Thu–Sat from noon, Sun noon to 5pm
-Good for: Vegetarians
 Where: 213 Blenheim Grove, Peckham
 Booking: ahead | Parties under six online
 Button: Book a table | https://krukthai.com/bookings
@@ -416,7 +414,7 @@ What to order: Miang kham betel leaf wraps
 Price: £40 to £70 a head
 Lunch: Friday to Sunday
 Dinner: Tuesday to Saturday
-Good to know: Rice is unlimited
+Rice: Unlimited
 Where: 168 Bellenden Road, Peckham
 Button: Book a table | https://www.sevenrooms.com/explore/thebeggingbowl/reservations/create/search/
 ```

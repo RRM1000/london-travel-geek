@@ -21,7 +21,7 @@ faq:
   - q: "Can you buy a bottle and drink it there?"
     a: "At some of the hybrids, yes. Stable Wines on Essex Road is a shop and cellar bar, Half Cut Market sells wine to take away whenever it is open, and Peckham Cellars sells bottles to take away as well as pouring them. Diogenes the Dog and Winemakers Club run a shop alongside the bar. Ask what the corkage is before you open a bottle from the shelf."
   - q: "Where are the natural wine bars in London?"
-    a: "East and south, mostly. Dalston has Dan's, Binch and Newcomer Wines within a short walk; Peckham has Bar Levan and Peckham Cellars; 40 Maltby Street in Bermondsey serves wine from the importer Gergovie Wines. Eight of the publications in this pass run a separate natural wine guide alongside their general one."
+    a: "East and south, mostly. Dalston has Dan's, Binch and Newcomer Wines within a short walk; Peckham has Bar Levan and Peckham Cellars; 40 Maltby Street in Bermondsey serves wine from the importer Gergovie Wines. Eight of the publications behind this guide run a separate natural wine guide alongside their general one."
   - q: "Do London wine bars take bookings?"
     a: "Policies vary. Dan's in Dalston takes none at all. Noble Rot's Bloomsbury and Mayfair branches keep dedicated walk-in-only bar spaces alongside the bookable restaurant. 40 Maltby Street takes no reservations either. Winemakers Club goes the other way — book and the table is yours for the whole evening."
   - q: "Which London wine bars are open late, and which close early?"
@@ -77,7 +77,7 @@ What to eat: A new Spanish-leaning menu each month
 Price: ££
 Opening times: Tue to Fri 5.30pm to 11pm, Sat from 1pm
 Where: 125 Queens Road, SE15 2ND · Peckham
-Booking: ahead | Online
+Booking: ahead
 Button: Visit the website | https://peckhamcellars.co.uk/
 ```
 
@@ -219,12 +219,12 @@ The menu changes with the produce, and the meat is from the Ethical Butcher.
 *££ · 16–18 Endell Street, WC2H 9BD · Covent Garden · Cited by 5 sources*
 
 ```venue-card
-What to drink: Any wine, never more than 10 cases of it
+What to drink: Wines bought ten cases at a time
 What to eat: Franco-European food, or cheese and charcuterie
 Price: ££
 Opening times: From noon, Monday to Saturday
 Where: 16–18 Endell Street, WC2H 9BD · Covent Garden
-Booking: easy | Bistrot books; the cave is for walk-ins
+Booking: easy | For the bistrot; the cave is walk-in only
 Button: Visit the website | https://10cases.co.uk/
 ```
 
@@ -238,10 +238,9 @@ Two halves: a bistrot à vin with the modern cooking, and a *cave à vin* for wi
 What to drink: Whatever the chalkboard says
 What to eat: Bar snacks
 Price: £–££
-Arrive: Early
 Dogs: Welcome
 Where: 2–4 Tottenham Road, N1 4BZ · Dalston
-Booking: nobookings
+Booking: nobookings | Arrive early
 ```
 
 A candlelit room of mismatched vintage wooden furniture, where groups of friends sit or lean with a glass, from the founder of Natty Boy Wines. **The chalkboard** describes each wine in plain terms, a "summery white" or an "easy red", so nobody needs the vocabulary. The crowd spills out onto the street when the weather allows. Star Wine List records that bottles are sold at retail prices as well as for drinking on site. Time Out also points to Sidepiece, a 15-seat restaurant next door.
@@ -309,7 +308,7 @@ The **Covent Garden** room is a wine bar and restaurant together, and **London B
 
 ## Natural or classical, because the market has already split
 
-**Eight of the sources in this pass run a separate natural wine guide alongside their general one.**
+**Eight of the sources behind this guide run a separate natural wine guide alongside their general one.**
 
 **Natural and low-intervention** clusters east and south. Dalston alone has Dan's, Binch — a bottle shop and bar on Greenwood Road — and Newcomer Wines on Dalston Lane, which took the 2026 Best Austrian Wine List and is the only wine bar in the country's Gold Stars. Peckham has Bar Levan and Peckham Cellars, both within a walk of Rye Lane — the [Peckham area guide](/articles/peckham-area-guide/) has the rest of that evening. Bermondsey has 40 Maltby Street, on the street the [Bermondsey area guide](/articles/bermondsey-area-guide/) is largely about, and a short walk from the Beer Mile if the table does not come free.
 
