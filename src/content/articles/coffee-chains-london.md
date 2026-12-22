@@ -65,11 +65,19 @@ The deals for each chain are in its entry below, and the [London food deals page
 
 *Rewards: 10 Stars per £1 · matcha range · Gold at 2,500 Stars*
 
+```venue-card
+What to order: Brown Sugar Oat Shaken Espresso
+Matcha: A matcha section on the menu
+Loyalty: 10 Stars per £1, Gold at 2,500 Stars
+Good to know: Order and pay ahead in the app
+Button: Visit the website | https://www.starbucks.co.uk/
+```
+
 ![A glass-fronted corner Starbucks with customers at tables on two floors](../../assets/articles/coffee-chains-london/starbucks-london.jpg)
 
 *A Starbucks in central London. Photo: [Roy Katzenberg](https://commons.wikimedia.org/wiki/File:Starbucks_DSCF1486_%2852496821503%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-**Order** the Brown Sugar Oat Shaken Espresso, or a drink from the matcha section of the menu. The Starbucks app lets you order and pay ahead and pick up in the shop.
+Drinks ordered in the app are picked up in the shop.
 
 More on [Starbucks' site](https://www.starbucks.co.uk/).
 
@@ -77,11 +85,19 @@ More on [Starbucks' site](https://www.starbucks.co.uk/).
 
 *Bean per drink · matcha latte, hot and iced · plant milk is extra*
 
+```venue-card
+What to order: Iced Matcha Latte, or a cortado
+Price: Breakfast deal from £7.74 before 11am
+Loyalty: A Bean per drink
+Plant milk: Extra
+Button: See the loyalty club | https://www.costa.co.uk/costa-club
+```
+
 ![A maroon Costa Coffee kiosk with its hatch open and a barista inside](../../assets/articles/coffee-chains-london/costa-london.jpg)
 
 *The Costa Coffee kiosk on St Mary Axe. Photo: [Ymblanter](https://commons.wikimedia.org/wiki/File:London_St_Mary_Axe_Costa_Coffee.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Order** the Iced Matcha Latte, a cortado, or the breakfast deal: a select breakfast bap, a coffee and a 250ml innocent juice from £7.74 before 11am in participating shops. Costa says price and participation vary by shop, so check before you queue.
+**The breakfast deal** is a select breakfast bap, a coffee and a 250ml innocent juice in participating shops. The matcha latte comes hot or iced. Costa says price and participation vary by shop, so check before you queue.
 
 Members can swap 2 Beans for a dairy alternative, an extra shot, a drop of syrup or a dash of cream, and free-drink rewards expire three months after they are issued. See [Costa's site](https://www.costa.co.uk/costa-club).
 
@@ -89,11 +105,19 @@ Members can swap 2 Beans for a dairy alternative, an extra shot, a drop of syrup
 
 *Stamp card, 10th drink free · seasonal matcha lattes · since 1997*
 
+```venue-card
+What to order: The Flat White
+Matcha: Seasonal matcha lattes
+Loyalty: Stamp card, 10th drink free
+Seating: Leather chairs, café stools and booths
+Button: Visit the website | https://www.caffenero.com/uk/help/the-app
+```
+
 ![A pale blue Caffè Nero shopfront with bistro chairs outside and people walking past](../../assets/articles/coffee-chains-london/caffe-nero-london.jpg)
 
 *Caffè Nero on Garratt Lane, Earlsfield. Photo: [Edward Hands](https://commons.wikimedia.org/wiki/File:Caffe_Nero,_Garratt_Lane,_Earlsfield,_London_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Order** the Flat White, which Nero builds on a ristretto, a shorter and more concentrated shot, with whole milk. Matcha lattes have included Banoffee, Honeycomb iced and Vanilla Protein iced.
+Nero, trading since 1997, builds its flat white on a ristretto, a shorter and more concentrated shot, with whole milk. Matcha lattes have included Banoffee, Honeycomb iced and Vanilla Protein iced.
 
 **The shops** are the chain's selling point: Nero says its stores have soft leather chairs, café stools and private booths, and invites customers to stay as long as they like.
 
@@ -105,23 +129,38 @@ Water and juice do not count towards the card, and the free drink expires 18 mon
 
 *Large latte £4.35 · soya, coconut and oat free · Club Pret £5 a month*
 
+```venue-card
+What to order: A flat white or an iced matcha
+Price: Large latte £4.35
+Loyalty: Club Pret, £5 a month
+Plant milk: Soya, coconut and oat free
+Button: See Club Pret | https://www.pret.co.uk/en-GB/club-pret
+```
+
 ![A red-fronted Pret A Manger on a street corner with pedestrians crossing](../../assets/articles/coffee-chains-london/pret-a-manger-london.jpg)
 
 *The Pret A Manger on St Martin's Lane. Photo: [Philafrenzy](https://commons.wikimedia.org/wiki/File:Pret_a_Manger,_St_Martin%27s_Lane,_London.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Order** a flat white or an iced matcha, both of which Club Pret names on its page. Pret says its baristas train for twelve weeks before they serve in a shop.
+Pret says its baristas train for twelve weeks before they serve in a shop.
 
-Pret says a large (16oz) latte or cappuccino is £4.35 in the vast majority of shops, a mocha £4.60 and an americano £4.00, so Club Pret pays for itself by the third large latte of the month. Frappés and smoothies are excluded, redemptions must be 30 minutes apart, and soya, coconut and oat milk cost nothing extra. See [Club Pret](https://www.pret.co.uk/en-GB/club-pret).
+The £4.35 is for a large (16oz) latte or cappuccino in the vast majority of shops. Pret says a mocha is £4.60 and an americano £4.00, so Club Pret pays for itself by the third large latte of the month. Frappés and smoothies are excluded and redemptions must be 30 minutes apart. See [Club Pret](https://www.pret.co.uk/en-GB/club-pret).
 
 ### Gail's
 
 *9 stamps for a free drink or loaf · white chocolate matcha latte*
 
+```venue-card
+What to order: White chocolate matcha latte
+Loyalty: 9 stamps for a free drink or loaf
+Take home: A loaf of sourdough
+Button: See the loyalty terms | https://gails.com/pages/loyalty-terms-and-conditions
+```
+
 ![A navy GAIL's corner shop with loaves on wooden shelves and shoppers outside in the rain](../../assets/articles/coffee-chains-london/gails-london.jpg)
 
 *GAIL's in Hampstead. Photo: [GAIL's Bakery](https://commons.wikimedia.org/wiki/File:GAIL%27s_Hampstead.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Order** the white chocolate matcha latte from its new white chocolate range, with a loaf of sourdough to take home. Gail's started with a bakery on Hampstead High Street in 2005 and now has more than 175 bakeries across the UK.
+The matcha latte is from its new white chocolate range. Gail's started with a bakery on Hampstead High Street in 2005 and now has more than 175 bakeries across the UK.
 
 The voucher is valid for two months and covers dairy-free milks, but not extra shots, whipped cream or pre-packaged drinks. See [Gail's loyalty terms](https://gails.com/pages/loyalty-terms-and-conditions).
 
@@ -129,15 +168,28 @@ The voucher is valid for two months and covers dairy-free milks, but not extra s
 
 *Sixth drink free after five · oat, soya and almond included on the free drink*
 
+```venue-card
+What to order: Coffee with a pastry from the counter
+Loyalty: Sixth drink free after five
+Plant milk: Oat, soya and almond on the free drink
+Button: See the loyalty card | https://www.paul-uk.com/our-stores/loyaltyapp
+```
+
 ![A stone and brick PAUL bakery with wooden café tables outside](../../assets/articles/coffee-chains-london/paul-london.jpg)
 
 *Paul in Paternoster Square, beside St Paul's Cathedral. Photo: [Achim Hepp](https://commons.wikimedia.org/wiki/File:Paul,_St._Paul%27s_2_Paternoster_Square_2009-10-17.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Order** a barista-made coffee with a pastry from the counter: Paul's in-store menu covers viennoiserie, cakes, hot savouries and sandwiches, and it varies by bakery. Paul is a French family bakery company whose story starts in 1889 near Lille.
+Paul's in-store menu covers viennoiserie, cakes, hot savouries and sandwiches, and it varies by bakery. Paul is a French family bakery company whose story starts in 1889 near Lille.
 
-**The deal:** buy five eligible barista-made drinks and the sixth is free, on the Paul app or a physical card. Frappes, smoothies and bottled drinks are excluded. Stamps on the app and on a card cannot be combined. See [Paul's site](https://www.paul-uk.com/our-stores/loyaltyapp).
+**The deal** runs on barista-made drinks, through the Paul app or a physical card. Frappes, smoothies and bottled drinks are excluded. Stamps on the app and on a card cannot be combined. See [Paul's site](https://www.paul-uk.com/our-stores/loyaltyapp).
 
 ### Ole & Steen
+
+```venue-card
+What to order: Coffee with something from the bakery
+Known for: An all-day bakery from Denmark
+Button: Visit the website | https://oleandsteen.co.uk/
+```
 
 *An all-day bakery from Denmark*
 
@@ -145,28 +197,39 @@ The voucher is valid for two months and covers dairy-free milks, but not extra s
 
 *The pastry counter at Ole & Steen, Strand. Photo: [Dirty Kitty](https://maps.google.com/maps/contrib/113797744231416226120) on Google Maps.*
 
-**Order** coffee with something from the bakery counter; the chain presents itself as an all-day bakery from Denmark. See [Ole & Steen's site](https://oleandsteen.co.uk/).
-
 ## London coffee chains
 
 ### Black Sheep Coffee
 
 *Ceremonial grade matcha · app points · order ahead*
 
+```venue-card
+What to order: Ceremonial grade matcha, or robusta-led coffee
+Loyalty: App points
+Good to know: Order ahead in the app
+```
+
 ![A glass shopfront with a lit Black Sheep Coffee sign and #LEAVETHEHERD painted on the window](../../assets/articles/coffee-chains-london/black-sheep-coffee-london.jpg)
 
 *Black Sheep Coffee on Bishopsgate. Photo: [Jös](https://commons.wikimedia.org/wiki/File:Black_Sheep_Coffee_Bishopsgate.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Order** the matcha, which Black Sheep says is ceremonial grade, or the robusta-led coffee: the chain says it serves the first specialty-grade robusta on the market. You can order through the app or Uber Eats, Deliveroo and Just Eat.
+The ceremonial grade is Black Sheep's own description, and the chain says it serves the first specialty-grade robusta on the market. You can also order through Uber Eats, Deliveroo and Just Eat.
 ### Blank Street
 
 *Coffee and matcha · 1 point per £1 · from Brooklyn*
+
+```venue-card
+What to order: A matcha latte, hot or iced
+Loyalty: 1 point per £1
+Where: Liverpool Street, Canary Wharf, Angel, Charing Cross Road and more
+Button: See the rewards | https://blankstreet.com/en-GB/rewards
+```
 
 ![A pale green Blank Street Coffee kiosk in a station concourse with a customer at the counter](../../assets/articles/coffee-chains-london/blank-street-london.jpg)
 
 *Blank Street Coffee inside Gloucester Road station. Photo: [Wutthichai Charoenburi](https://commons.wikimedia.org/wiki/File:Blank_Street_Coffee,_Gloucester_Road_Station_2026-05-06.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-**Order** a matcha latte. The menu is headed Coffee & Matcha and lists signature matchas hot or iced, including hojicha, toasted s'mores, sticky toffee pudding and shaken vanilla bean versions. Blank Street opened its first shop in 2020 as a coffee cart in Williamsburg, Brooklyn, and now has over 100 shops across the US and UK. London shops include Liverpool Street, Canary Wharf, Angel and Charing Cross Road.
+The menu is headed Coffee & Matcha and lists signature matchas including hojicha, toasted s'mores, sticky toffee pudding and shaken vanilla bean versions. Blank Street opened its first shop in 2020 as a coffee cart in Williamsburg, Brooklyn, and now has over 100 shops across the US and UK.
 
 You earn by ordering in the app or scanning your Wallet in the shop. See [Blank Street's site](https://blankstreet.com/en-GB/rewards).
 
@@ -174,11 +237,19 @@ You earn by ordering in the app or scanning your Wallet in the shop. See [Blank 
 
 *Oat and soya offered · six stamps, one free · began 2014*
 
+```venue-card
+What to order: A coffee at the original, which seats ten
+Opening times: Weekdays 7am to 5pm, weekends 8am to 6pm
+Loyalty: Six stamps, one free
+Plant milk: Oat and soya
+Where: Bermondsey Street, the first House
+```
+
 ![The cream-painted former watch house on Bermondsey Street that holds the original WatchHouse, with a customer stepping through the door](../../assets/articles/coffee-chains-london/watchhouse-bermondsey-exterior.jpg)
 
 *The original WatchHouse on Bermondsey Street.*
 
-**Order** a coffee at the original: a 19th-century watch house on Bermondsey Street that seats ten, open 7am to 5pm on weekdays and 8am to 6pm at weekends. WatchHouse opened the first House there in 2014, started roasting in 2020 and now runs both espresso houses and brunch houses. It serves skimmed milk, oat drink and soya milk as alternatives to whole milk.
+The original is a 19th-century watch house. WatchHouse opened the first House there in 2014, started roasting in 2020 and now runs both espresso houses and brunch houses. It serves skimmed milk, oat drink and soya milk as alternatives to whole milk.
 
 More roasters and counters are in the [best coffee in London](/articles/best-coffee-london/) guide.
 
@@ -186,11 +257,19 @@ More roasters and counters are in the [best coffee in London](/articles/best-cof
 
 *Fourteen London locations · 1 point per £1 · coffee by day, cocktails by night*
 
+```venue-card
+What to order: A flat white, or an Espresso Martini at night
+Loyalty: 1 point per £1
+Known for: Coffee by day, cocktails by night
+Where: Fourteen London locations
+Button: See the rewards | https://grind.co.uk/pages/grind-rewards
+```
+
 ![A round black-brick building with a Shoreditch Grind sign and red benches outside](../../assets/articles/coffee-chains-london/grind-london.jpg)
 
 *Shoreditch Grind on Old Street. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Shoreditch_Grind,_Shoreditch,_EC1.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**Order** a flat white in the morning or an Espresso Martini in the evening: Grind began in 2011 when its founders turned a former mobile phone shop in Shoreditch into a café by day and cocktail bar by night. It says it has fourteen London locations. Grind also sells matcha.
+Grind began in 2011 when its founders turned a former mobile phone shop in Shoreditch into a café by day and cocktail bar by night. Grind also sells matcha.
 
 At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-restaurant-apps-london/) offers 50% off food at off-peak tables until 9 January 2027, with a £3 booking fee for two at Greenwich breakfast and £6 at lunch and dinner. See [Grind's site](https://grind.co.uk/pages/grind-rewards).
 
@@ -200,11 +279,15 @@ At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-res
 
 *App points · five visits in two weeks earns a coffee*
 
+```venue-card
+What to order: A coffee, juice, sandwich or shake
+Loyalty: App points; five visits in two weeks earns a coffee
+Button: Visit the website | https://www.joejuice.com/
+```
+
 ![A green-tiled Joe & the Juice shopfront with its round pink sign and people passing](../../assets/articles/coffee-chains-london/joe-and-the-juice-london.jpg)
 
 *Joe & the Juice on Dean Street, Soho. Photo: [Roy Katzenberg](https://commons.wikimedia.org/wiki/File:Joe_%26_The_Juice_46_Dean_Street_2022-02-10.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
-
-**Order** a coffee, juice, sandwich or shake.
 
 **Status tiers:** Yellow Gold status adds 10% to your points from 15 items a year, and Pink Diamond adds 20% from 50. See [Joe & the Juice's site](https://www.joejuice.com/).
 
@@ -212,13 +295,21 @@ At Grind Greenwich and Grind London Bridge, [First Table](/articles/off-peak-res
 
 *Five London stores · 50% off coffee before midday · hot chocolate by cocoa percentage*
 
+```venue-card
+What to order: Hot chocolate, from 28% to 100% cocoa
+Price: 50% off coffee before midday
+Good for: Vegans, with the 38% oat milk and the 54% and darker
+Where: Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill
+Button: See the loyalty app | https://knoops.com/pages/loyalty-app
+```
+
 ![An iced chocolate in a Knoops cup on a wooden table, with a small Knoops paper cup behind it](../../assets/articles/coffee-chains-london/knoops-iced-chocolate.webp)
 
 *An iced chocolate at Knoops.*
 
-**Order** a hot chocolate: Knoops sells it by cocoa percentage, from 28% to 100% extra dark, plus a matcha latte and a full range of coffee. The 38% oat milk chocolate and the 54% dark and above are vegan.
+Knoops also sells a matcha latte and a full range of coffee.
 
-Knoops also gives a free small hot or iced chocolate in the week before and after your birthday. Its London stores are Chelsea, Covent Garden, Kensington, Knightsbridge and Notting Hill. More chocolate shops are in the [best hot chocolate in London](/articles/best-hot-chocolate-london/) guide. See [Knoops' site](https://knoops.com/pages/loyalty-app).
+Knoops also gives a free small hot or iced chocolate in the week before and after your birthday. More chocolate shops are in the [best hot chocolate in London](/articles/best-hot-chocolate-london/) guide. See [Knoops' site](https://knoops.com/pages/loyalty-app).
 
 ## Matcha in London's chains
 
