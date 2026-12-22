@@ -67,49 +67,78 @@ Lebanese mezze, a Turkish charcoal grill in Dalston, Palestinian home cooking in
 
 ### Al Waha, Bayswater
 
+*£££ · 7 min from Bayswater · the consensus pick · Cited by 4 sources*
+
+```venue-card
+What to order: Hummus, kibbeh and makanek sausages
+Price: £40 to £70 a head
+Where: 75 Westbourne Grove, 7 min from Bayswater
+```
+
 ![Al Waha in London](../../assets/articles/best-middle-eastern-restaurants-london/al-waha.jpg)
 
 *Al Waha.*
 
-*£££ · 7 min from Bayswater · the consensus pick* · Cited by 4 sources
-
 **The most-cited Lebanese room in London** across these sources, with mezze as the main event.
 
-Order **hummus, fattoush, kibbeh and makanek**, the small homemade Lebanese sausages. The menu also runs to charcoal-grilled chicken wings, shish tawouk and a mixed grill.
-
-**£££.** 75 Westbourne Grove, seven minutes from Bayswater.
+**Makanek** are small homemade Lebanese sausages. The menu also runs to fattoush, charcoal-grilled chicken wings, shish tawouk and a mixed grill.
 
 ### The Barbary, Covent Garden
+
+*£££ · Neal's Yard · Michelin Bib Gourmand since 2017 · Cited by 1 source*
+
+```venue-card
+What to order: Naan e barbari, then the lamb chop
+Price: £40 to £70 a head
+Seats: A horseshoe counter around the fire
+Where: Neal's Yard; also 112 Westbourne Grove, Notting Hill
+Booking: walk-in | Parties of up to four can book
+```
 
 ![The Barbary in London](../../assets/articles/best-middle-eastern-restaurants-london/the-barbary.jpg)
 
 *The Barbary.*
 
-*£££ · Neal's Yard · Michelin Bib Gourmand since 2017* · Cited by 1 source
+**Open since 2016 and built around its fire.** You watch every plate being made.
 
-**A single horseshoe counter built around an open fire** in Neal's Yard, open since 2016. You watch every plate being made.
+The menu takes its cues from the Barbary Coast, from Southern Europe to Northern Africa: besides the bread and the chop there is **Jerusalem bagel**, octopus with smoked pumpkin and **pata negra pluma**.
 
-The menu takes its cues from the Barbary Coast, from Southern Europe to Northern Africa: **naan e barbari**, **Jerusalem bagel**, octopus with smoked pumpkin, **lamb chop** and **pata negra pluma**.
-
-**Walk-ins are always welcome, and parties of up to four can book.** If it is full, wait at the leaner by the counter until a seat comes up. £££. The same group runs a second Barbary at 112 Westbourne Grove, Notting Hill.
+If it is full, wait at the leaner by the counter until a seat comes up.
 
 ### Akub, Notting Hill
+
+*£££ · 3 min from Notting Hill Gate · Cited by 4 sources*
+
+```venue-card
+What to order: Bukjet mousakhan, chicken in a bread parcel
+Price: £40 to £70 a head
+Opening times: Lunch and dinner Tue–Sat, lunch Sunday
+Brunch: Saturday and Sunday
+Closed: Monday
+Where: 27 Uxbridge Street, 3 min from Notting Hill Gate
+Booking: ahead | Online
+```
 
 ![Akub Restaurant in London](../../assets/articles/best-middle-eastern-restaurants-london/akub.jpg)
 
 *Akub Restaurant.*
 
-*£££ · 3 min from Notting Hill Gate* · Cited by 4 sources
+**Fadi Kattan**, author of *Bethlehem: A Celebration of Palestinian Food*, cooks **Palestinian food** from British seasonal produce.
 
-**Fadi Kattan**, author of *Bethlehem: A Celebration of Palestinian Food*, cooks **Palestinian food** from British seasonal produce on Uxbridge Street, Notting Hill.
-
-The signature is **bukjet mousakhan**: chicken, onions and sumac in a bread parcel with almonds. Around it are dishes built on Palestinian ingredients, and a weekend brunch of qalayet bandora, zahra fritters and Arabic Coffee French Toast.
-
-**£££, with reservations on its site.** Open Tuesday to Saturday for lunch and dinner and Sunday for lunch (brunch on Saturday and Sunday); closed Mondays. 27 Uxbridge Street.
+The **mousakhan** is the signature, with onions, sumac and almonds. Around it are dishes built on Palestinian ingredients, and the brunch is qalayet bandora, zahra fritters and Arabic Coffee French Toast.
 
 ### Imad's Syrian Kitchen, Soho
 
-*£££ · Top Floor, Kingly Court · Michelin Bib Gourmand* · Cited by 4 sources
+*£££ · Top Floor, Kingly Court · Michelin Bib Gourmand · Cited by 4 sources*
+
+```venue-card
+What to order: Muhammara, then something from the grill
+Price: £40 to £70 a head
+Opening times: Daily, breakfast, lunch and dinner
+Good to know: Halal
+Where: Top Floor, Kingly Court; also 14 Blossom Street, Shoreditch
+Booking: walk-in | Subject to space; book ahead at weekends
+```
 
 **Imad Alarnab lost his Damascus restaurants to the war**, cooked for other refugees on his way across Europe, ran his first London pop-up on Columbia Road, opened in Kingly Court in 2020 and moved to a bigger space there in 2023. It holds a **Michelin Bib Gourmand for 2026**.
 
@@ -117,37 +146,49 @@ The signature is **bukjet mousakhan**: chicken, onions and sumac in a bread parc
 
 *Muhammara at Imad's Syrian Kitchen.*
 
-Start with mezze: **muhammara**, the walnut and red pepper paste. The menu runs from dips and mezze to flame-grilled dishes and Syrian desserts, and the food is halal.
+**Muhammara** is a walnut and red pepper paste. The menu runs from dips and mezze to flame-grilled dishes and Syrian desserts.
 
-**£££.** Open daily with breakfast, lunch and dinner menus. The restaurant recommends booking ahead at weekends and welcomes walk-ins subject to space. A second restaurant, Imad's Syrian Kitchen East, is at 14 Blossom Street, Shoreditch.
+The Shoreditch restaurant is called Imad's Syrian Kitchen East.
 
 ### Em Sherif at Harrods, Knightsbridge
+
+*££££ · Lebanese · inside Harrods · Cited by 3 sources*
+
+```venue-card
+What to order: Cold and hot mezze, then the grills
+Price: £90 and over a head
+Opening times: Mon–Sat 12pm to 9pm, Sun 12pm to 6pm
+Where: Inside Harrods, Knightsbridge
+Booking: ahead | Online
+```
 
 ![Em Sherif at Harrods in London](../../assets/articles/best-middle-eastern-restaurants-london/em-sherif-at-harrods.jpg)
 
 *Em Sherif at Harrods.*
 
-*££££ · Lebanese · inside Harrods* · Cited by 3 sources
+Em Sherif's London restaurant serves **Lebanese mezze and grills** in a family-run style: it was founded by Mireille Hayek, and her daughter Yasmina is head chef.
 
-Em Sherif's London restaurant inside Harrods serves **Lebanese mezze and grills** in a family-run style: it was founded by Mireille Hayek, and her daughter Yasmina is head chef.
-
-The menu is ordered dish by dish in sections: cold mezze, hot mezze, then grills and mains, including wagyu beef skewers, lamb chops and kibbeh.
-
-**££££, with reservations on its site.** Open Monday to Saturday 12pm to 9pm and Sunday 12pm to 6pm.
+The menu is ordered dish by dish, and includes wagyu beef skewers, lamb chops and kibbeh.
 
 ### Freej Swalieh, Knightsbridge
+
+*£££ · Kuwaiti · Cited by 2 sources*
+
+```venue-card
+What to order: Majbous, with chicken or mutton
+Price: £40 to £70 a head
+Opening times: Daily, 12pm to 11pm
+Where: 86 Brompton Road
+Booking: ahead | Waits of an hour or more at weekends and on holidays
+```
 
 ![Freej Swaileh Kuwaiti Food Restaurant in London](../../assets/articles/best-middle-eastern-restaurants-london/freej-swaileh.jpg)
 
 *Freej Swaileh Kuwaiti Food Restaurant.*
 
-*£££ · Kuwaiti* · Cited by 2 sources
-
 **A Kuwaiti kitchen**, so Gulf cooking rather than the Levantine mezze everywhere else on this page.
 
-**Majbous** (machboos) is the dish to order: spiced rice cooked with chicken or mutton. The menu also lists Swalieh kapsa, biryani and mixed grills.
-
-**£££, open daily 12pm to 11pm, with reservations.** The restaurant warns of a wait of an hour or more at weekends and on holidays. 86 Brompton Road.
+**Majbous** (machboos) is spiced rice cooked with the meat. The menu also lists Swalieh kapsa, biryani and mixed grills.
 
 ---
 
@@ -175,41 +216,62 @@ Mezze is vegetable-led by tradition, so this is the easiest cuisine on the site 
 
 ### Rovi, Fitzrovia
 
+*£££ · Ottolenghi group · Cited by 1 source*
+
+```venue-card
+What to order: Celeriac shawarma, beetroot pastrami
+Price: £40 to £70 a head
+Where: 59 Wells Street
+Booking: ahead | On the Ottolenghi site
+```
+
 ![ROVI by Ottolenghi in London](../../assets/articles/best-middle-eastern-restaurants-london/rovi.jpg)
 
 *ROVI by Ottolenghi.*
 
-*£££ · Ottolenghi group* · Cited by 1 source
-
 The Ottolenghi group's room built on **vegetables, fire and fermentation**, with its own kitchen garden at Wolves Lane in north London.
 
-The seasonal menu runs to grilled hispi cabbage, celeriac shawarma, beetroot pastrami and a list of pickles and ferments, with fish and meat dishes alongside.
-
-**£££, booked through the Ottolenghi site.** 59 Wells Street.
+The seasonal menu runs to grilled hispi cabbage and a list of pickles and ferments, with fish and meat dishes alongside.
 
 ### Bubala, Spitalfields
+
+*£££ · entirely vegetarian · Cited by 5 sources*
+
+```venue-card
+What to order: The Bubala Knows Best set menu
+Price: £40 to £70 a head
+Weekday lunch: 12pm to 3pm, à la carte or set mezze
+Evenings: Set menus only, from 5pm and all day Saturday
+Good for: Vegetarians and vegans
+Where: 65 Commercial Street; also Soho, King's Cross and Covent Garden
+```
 
 ![Bubala Spitalfields in London](../../assets/articles/best-middle-eastern-restaurants-london/bubala.jpg)
 
 *Bubala Spitalfields.*
 
-*£££ · entirely vegetarian* · Cited by 5 sources
-
 **Entirely vegetarian**, and named by five independent sources.
 
-Middle Eastern-inspired plates made to share, with vegan and vegetarian versions of each set menu. **Bubala Knows Best**, served in waves, is how the restaurant likes you to eat.
+Middle Eastern-inspired plates made to share, with vegan and vegetarian versions of each set menu. **Bubala Knows Best** is served in waves, and is how the restaurant likes you to eat.
 
-**£££.** 65 Commercial Street. Weekday lunch is à la carte or a set mezze (12pm to 3pm), and from 5pm Monday to Friday and all day Saturday only the set menus are served. Groups of six or more eat from a set menu. There are also sites in Soho, King's Cross and Covent Garden.
+Groups of six or more eat from a set menu.
 
 ### Ottolenghi, Islington
 
 *£££ · 12 min from Angel*
 
-**The window display of salads and cakes**, in a deli and neighbourhood restaurant on Upper Street.
+```venue-card
+What to order: Salads and cakes from the window
+Price: £40 to £70 a head
+Opening times: Mon–Sat 8am to 9pm, Sun 9am to 5pm
+Breakfast: Until 11.45am
+Where: Upper Street, 12 min from Angel
+Booking: ahead | On the Ottolenghi site
+```
 
-Breakfast runs until 11.45am, dinner is a seasonal sharing menu, and there is a pre-theatre set menu. The counter sells pastries and cakes to take away.
+**A deli and neighbourhood restaurant** with a window display.
 
-**£££.** Open 8am to 9pm Monday to Saturday and 9am to 5pm Sunday. Book through the Ottolenghi site.
+Dinner is a seasonal sharing menu, and there is a pre-theatre set menu. The counter sells pastries and cakes to take away.
 
 ![A slice of tart with poached egg, tomato and watercress on a blue plate](../../assets/articles/best-middle-eastern-restaurants-london/ottolenghi.jpg)
 *A counter tart at Ottolenghi. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2466885795), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
@@ -226,87 +288,121 @@ Breakfast runs until 11.45am, dinner is a seasonal sharing menu, and there is a 
 
 ### Berenjak, Soho — Persian
 
+*££ · 27 Romilly Street · Michelin Bib Gourmand for 2026 · Cited by 3 sources*
+
+```venue-card
+What to order: Kababs and flatbread
+Price: £15 to £35 a head
+Best seats: At the kitchen counter
+Where: 27 Romilly Street; also 1 Bedale Street, Borough Market
+```
+
 ![Berenjak Soho in London](../../assets/articles/best-middle-eastern-restaurants-london/berenjak.jpg)
 
 *Berenjak Soho.*
 
-*££ · 27 Romilly Street · Michelin Bib Gourmand for 2026* · Cited by 3 sources
-
-**Modelled on the hole-in-the-wall kabab houses of Tehran**, from Kian Samyani and the JKS group, with the best seats at the kitchen counter.
+**Modelled on the hole-in-the-wall kabab houses of Tehran**, from Kian Samyani and the JKS group.
 
 Persian kababs and flatbreads are cooked in view, and the tandoor is part of the show.
 
-**££.** 27 Romilly Street, with a second site at 1 Bedale Street, Borough Market.
-
 ### Nandine, Camberwell — Kurdish
+
+*££ · 45 Camberwell Church Street · also Vestry Road · Cited by 3 sources*
+
+```venue-card
+What to order: Kurdish home cooking
+Price: £15 to £35 a head
+To drink: Bring your own at Vestry Road
+Where: 45 Camberwell Church Street; also Vestry Road
+Booking: ahead | At both sites
+```
 
 ![Nandine in London](../../assets/articles/best-middle-eastern-restaurants-london/nandine.jpg)
 
 *Nandine.*
 
-*££ · 45 Camberwell Church Street · also Vestry Road* · Cited by 3 sources
-
 **A Kurdish kitchen.** Pary Baban came to the UK as a refugee from Kurdistan and cooks the food she grew up with, a cuisine that most menus fold into Turkish or Persian.
 
-The name means 'kitchen'. The Church Street restaurant is the main site, with a smaller café nearby on Vestry Road.
-
-**££, and both sites take bookings.** Vestry Road is BYOB.
+The name means 'kitchen'. The Church Street restaurant is the main site, and Vestry Road is a smaller café nearby.
 
 ### The Palomar, Soho — Jerusalem
+
+*£££ · 34 Rupert Street · Michelin Bib Gourmand since 2014 · Cited by 3 sources*
+
+```venue-card
+What to order: The breads, baked in-house daily
+Price: £40 to £70 a head
+Where: 34 Rupert Street
+Booking: walk-in | Or reserve: up to six a month ahead, 7 to 14 two months
+```
 
 ![The Palomar in London](../../assets/articles/best-middle-eastern-restaurants-london/the-palomar.jpg)
 
 *The Palomar.*
 
-*£££ · 34 Rupert Street · Michelin Bib Gourmand since 2014* · Cited by 3 sources
-
 A Soho room for **Middle Eastern-inspired cooking** from an open kitchen, holding a **Michelin Bib Gourmand since 2014**.
 
-Breads are baked in-house daily and the menu is prepared fresh every morning.
-
-**£££. Tables are always held for walk-ins.** Groups of up to six can reserve up to a month ahead, and groups of 7 to 14 up to two months. 34 Rupert Street.
+The menu is prepared fresh every morning, and tables are always held for walk-ins.
 
 ### Palmyra's Kitchen, Finsbury Park — Syrian and Lebanese
+
+*££ · 5–7 Wells Terrace · open to midnight · Cited by 2 sources*
+
+```venue-card
+What to order: Mezze, then kafta meshwi
+Price: £15 to £35 a head
+Opening times: Daily, 12pm to midnight
+Good for: Vegans and vegetarians
+Where: 5–7 Wells Terrace; also 10 Clifton Terrace
+Booking: ahead | Online
+```
 
 ![Palmyra’s Kitchen in London](../../assets/articles/best-middle-eastern-restaurants-london/palmyras-kitchen.jpg)
 
 *Palmyra’s Kitchen.*
 
-*££ · 5–7 Wells Terrace · open to midnight* · Cited by 2 sources
+**Syrian and Lebanese dishes in Finsbury Park**, from an independently owned restaurant whose second site is next to Park Theatre.
 
-**Syrian and Lebanese dishes in Finsbury Park**, from an independently owned restaurant with a second site on Clifton Terrace, next to Park Theatre.
-
-**Mezze** is the format: hummus, moutabal and fattoush, with **kafta meshwi**, grilled minced meat, among the house specialities. The menu caters for vegans, vegetarians, fish-eaters and meat-eaters.
-
-**££, open daily 12pm to midnight.** 5–7 Wells Terrace and 10 Clifton Terrace; bookings go through the website.
+The mezze runs to hummus, moutabal and fattoush. **Kafta meshwi**, grilled minced meat, is among the house specialities, and there is fish too.
 
 ### Maramia Cafe, Golborne Road — Palestinian
+
+*££ · 48 Golborne Road · closed Mondays · Cited by 2 sources*
+
+```venue-card
+What to order: Chicken mousakhan
+Price: £15 to £35 a head
+Opening times: Wed–Sun lunch 12pm to 4pm, and dinner; Tue dinner only
+Music nights: Fri–Sat 8.30pm to 11pm, set menu
+Closed: Monday
+Where: 48 Golborne Road; also 274 Portobello Road
+```
 
 ![Maramia Cafe in London](../../assets/articles/best-middle-eastern-restaurants-london/maramia-cafe.jpg)
 
 *Maramia Cafe.*
 
-*££ · 48 Golborne Road · closed Mondays* · Cited by 2 sources
-
 **Palestinian and Arabic home cooking on Golborne Road since 2005.**
 
-Hot and cold mezze, Palestinian sandwiches in flatbread and grilled meat and fish, including **chicken mousakhan**, with a **set menu on Friday and Saturday nights, 8.30pm to 11pm, with music**.
-
-**££, closed Mondays, and open for dinner only on Tuesdays.** Wednesday to Sunday it serves lunch (12pm to 4pm) and dinner. 48 Golborne Road, with a second site at 274 Portobello Road.
+The menu also has hot and cold mezze, Palestinian sandwiches in flatbread and grilled meat and fish.
 
 ### Meza, Tooting — Lebanese
+
+*££ · 34 Trinity Road · Cited by 3 sources*
+
+```venue-card
+What to order: Mezze across the table, then grills
+Price: £15 to £35 a head
+Opening times: Sun–Thu 12pm to 11pm, Fri–Sat to 11.30pm
+Where: 34 Trinity Road, Tooting Bec
+Booking: ahead | Lunch, early dinner, dinner or late dinner
+```
 
 ![Meza London in London](../../assets/articles/best-middle-eastern-restaurants-london/meza.jpg)
 
 *Meza London.*
 
-*££ · 34 Trinity Road* · Cited by 3 sources
-
-**A Lebanese restaurant on Trinity Road, Tooting Bec**, built around mezze.
-
-Mezze is the format, ordered across the table, with grills on the menu as well.
-
-**££, and it takes reservations** for lunch, early dinner, dinner and late dinner. Open 12pm to 11pm Sunday to Thursday and to 11.30pm on Friday and Saturday.
+**A Lebanese restaurant built around mezze.**
 
 ---
 
@@ -316,73 +412,108 @@ The cheapest Middle Eastern food in London is sold across a counter, not at a ta
 
 ### Al-Jabal Bakery, Park Royal
 
+*£ · manakeesh £2–£3 · 8am–4pm*
+
+```venue-card
+What to order: Lahem beajin, minced-lamb flatbread
+Price: Mana'eesh £2 to £3
+Opening times: Daily, 8am to 4pm
+Seats: None; eat standing or take away
+Where: An Acton business centre, Park Royal
+Booking: walk-in
+```
+
 ![Al-London Royal in London](../../assets/articles/best-middle-eastern-restaurants-london/al.jpg)
 
 *Al-London Royal.*
 
-*£ · manakeesh £2–£3 · 8am–4pm*
+A Lebanese bakery of **more than twenty years**. You order at the counter.
 
-A Lebanese bakery of **more than twenty years** in an Acton business centre, with **no dining room**. You order at the counter and eat standing or take it away.
-
-**Mana'eesh from £2**: **za'atar, cheese, kishek, spinach or lahem beajin**, the minced-lamb flatbread at £3, plus cocktail pastries at 50p each.
-
-**Open 8am to 4pm every day.** Walk-in.
+The **mana'eesh** come with za'atar, cheese, kishek or spinach as well as the lamb, which is the £3 one. Cocktail pastries are 50p each.
 
 ### Ta'mini Lebanese Bakery, Fulham, Bloomsbury and Kensington
+
+*£ · za'atar manakish £3.95 · falafel wrap £8.95*
+
+```venue-card
+What to order: Za'atar manakish, £3.95
+Price: £1.45 to £8.95
+Opening times: Mon–Fri 7.30am to 6.30pm, Sat 8am to 6.30pm, Sun 8.30am to 5pm
+Where: Fulham Road, Bloomsbury and Kensington
+Booking: walk-in | Counter service
+```
 
 ![TA’MINI Lebanese bakery in London](../../assets/articles/best-middle-eastern-restaurants-london/tamini-lebanese-bakery.jpg)
 
 *TA’MINI Lebanese bakery.*
 
-*£ · za'atar manakish £3.95 · falafel wrap £8.95*
+Lebanese husband and wife **Ali, from north Lebanon, and Nermin, from Beirut**, started on Fulham Road and now have three London counters.
 
-Lebanese husband and wife **Ali, from north Lebanon, and Nermin, from Beirut**, started on Fulham Road and now have three London counters: Fulham, Bloomsbury and Kensington.
-
-**Za'atar manakish £3.95**, **ka'ak**, the sesame-coated Lebanese street bread, filled with pistachio cream cheese and honey at £4.95, a falafel wrap at £8.95 and **spinach fatayer** mini bites at £1.45.
-
-**Counter service, walk-in.** Open 7.30am to 6.30pm Monday to Friday, 8am to 6.30pm Saturday and 8.30am to 5pm Sunday.
+**Ka'ak**, the sesame-coated Lebanese street bread, is £4.95 filled with pistachio cream cheese and honey. There is a falafel wrap at £8.95 and **spinach fatayer** mini bites at £1.45.
 
 ### Common Breads, Belgravia
+
+*£ · open 8am to 6pm daily*
+
+```venue-card
+What to order: Ka'ak, or a manouche flatbread
+Price: Under £15 a head
+Opening times: Daily, 8am to 6pm
+Where: Buckingham Palace Road, a short walk from Victoria
+Booking: walk-in | Or click and collect
+```
 
 ![Common Breads in London](../../assets/articles/best-middle-eastern-restaurants-london/common-breads.jpg)
 
 *Common Breads.*
 
-*£ · open 8am to 6pm daily*
+**A Beirut-style bakery.**
 
-**A Beirut-style bakery on Buckingham Palace Road**, a short walk from Victoria station.
+**Ka'ak** is a purse-shaped street bread from Lebanon. Salads and sweet treats are made fresh daily.
 
-Purse-shaped **ka'ak**, a street bread from Lebanon, and **manouche** flatbread are the specialities, with salads and sweet treats made fresh daily.
-
-**Walk-in, or click and collect and Deliveroo.** Open 8am to 6pm daily.
+It is on Deliveroo too.
 
 ### Mr Falafel, Shepherd's Bush Market
+
+*£ · Palestinian · market stall*
+
+```venue-card
+What to order: A falafel wrap, medium or large
+Price: Under £15 a head
+Good for: Vegetarians and vegans
+Where: The entrance of New Shepherd's Bush Market
+Booking: none | Eat in or take away
+```
 
 ![Mr Falafel in London](../../assets/articles/best-middle-eastern-restaurants-london/mr-falafel.jpg)
 
 *Mr Falafel.*
 
-*£ · Palestinian · market stall*
+**Palestinian falafel** from a small sandwich bar, trading since 1999.
 
-**Palestinian falafel** from a small sandwich bar at the entrance of New Shepherd's Bush Market, trading since 1999.
+There are twelve **wraps**, all vegetarian and most vegan. The medium also comes on wholemeal bread.
 
-Twelve falafel **wraps**, in medium and large, with the medium also on wholemeal bread. All are vegetarian and most are vegan.
-
-**Eat in, take away or order on Deliveroo** (delivery Monday to Saturday, 12pm to 5.30pm).
+Deliveroo delivers Monday to Saturday, 12pm to 5.30pm.
 
 ### Green Valley, Edgware Road
+
+*£ · grocery and deli · 8am to midnight*
+
+```venue-card
+What to order: The day's menu at the food bar
+Price: Under £15 a head
+Opening times: Daily, 8am to midnight
+Good for: Stocking a Middle Eastern kitchen
+Where: Upper Berkeley Street, by Edgware Road
+```
 
 ![Green Valley in London](../../assets/articles/best-middle-eastern-restaurants-london/green-valley.jpg)
 
 *Green Valley.*
 
-*£ · grocery and deli · 8am to midnight*
+**A Lebanese grocery and delicatessen.**
 
-**A Lebanese grocery and delicatessen** on Upper Berkeley Street, by Edgware Road.
-
-The **food bar** serves a fresh daily menu, alongside a butcher, a sweets and patisserie counter, a creamery and juice counter and grocery shelves that stock what the restaurants on this page cook with.
-
-**Open 8am to midnight, seven days a week.**
+The **food bar** sits alongside a butcher, a sweets and patisserie counter, a creamery and juice counter and grocery shelves that stock what the restaurants on this page cook with.
 
 ---
 
