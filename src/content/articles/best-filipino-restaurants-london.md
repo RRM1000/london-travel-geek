@@ -92,19 +92,39 @@ Two restaurants here carry a judged verdict rather than a write-up, and the two 
 
 *£££ · top floor of Kingly Court, off Carnaby Street · nearest Tube Oxford Circus · Cited by 9 sources · #18 of 25, The Infatuation · Bib Gourmand, 2026 Michelin Guide · [book a table](https://www.doniarestaurant.com/reservations)*
 
+```venue-card
+What to order: Lamb shoulder caldereta pie, pre-ordered
+Price: £30 to £50 a head
+Opening times: Tue–Sat noon to 3pm and 5pm to 10pm, Sun to 8pm
+Closed: Monday
+Where: Top floor of Kingly Court, near Oxford Circus
+Booking: ahead | Up to 42 days ahead, eight people at most
+Button: Book a table | https://www.doniarestaurant.com/reservations
+```
+
 The most-cited Filipino restaurant in London, and the only one holding an award: a **Bib Gourmand in the 2026 Michelin Guide**, which is Michelin's mark for good cooking at a moderate price.
 
 ![A round choux bun dusted heavily with icing sugar and topped with a piped white cream rosette and a dark glossy disc, on a white plate](../../assets/articles/best-filipino-restaurants-london/donia-choux.jpg)
 
 *The ube choux at Donia.*
 
-The room is on the top floor of Kingly Court, with putty-coloured walls, high beams and paper napkins. Michelin's inspector warns about the acoustics and tells you to bring friends anyway. The **lamb shoulder caldereta pie** turns a tomato-and-liver stew into a lattice-topped pie and is the single dish most often named by the sources. Beside it, crisp **adobo mushroom croquetas**; **prawn and pork dumplings** under a crab salad in a brown butter and lime sauce; **chicken inasal**, marinated in calamansi, lemongrass and annatto and charred until the skin caramelises; and **lechon** — roast suckling pig — under a silky sauce built on Mang Tomas, the bottled liver condiment every Filipino kitchen keeps. The **ube choux** is a tennis-ball-sized bun filled with purple yam ice cream.
+The room has putty-coloured walls, high beams and paper napkins. Michelin's inspector warns about the acoustics and tells you to bring friends anyway. The **caldereta pie** turns a tomato-and-liver stew into a lattice-topped pie and is the single dish most often named by the sources. Beside it, crisp **adobo mushroom croquetas**; **prawn and pork dumplings** under a crab salad in a brown butter and lime sauce; **chicken inasal**, marinated in calamansi, lemongrass and annatto and charred until the skin caramelises; and **lechon** — roast suckling pig — under a silky sauce built on Mang Tomas, the bottled liver condiment every Filipino kitchen keeps. The **ube choux** is a tennis-ball-sized bun filled with purple yam ice cream.
 
-**Closed Mondays.** Open Tuesday to Saturday, noon to 3pm and 5pm to 10pm, and on Sunday until 8pm. Bookings open 42 days out and cap at eight people, and the room is small enough that a Saturday goes early. The lamb caldereta pie must be pre-ordered through OpenTable.
+The room is small enough that a Saturday goes early. The pie is pre-ordered through OpenTable.
 
 ### Belly Bistro, Kentish Town
 
 *£££ · 157 Kentish Town Road · Cited by 5 sources · #13 of 25, The Infatuation · in the 2026 Michelin Guide · [book a table](https://www.bellylondon.com/reservations)*
+
+```venue-card
+What to order: Tempura cod pandesal, a handful made a day
+Price: Mains just over £30
+Opening times: Dinner Wed–Fri, from noon Sat–Sun
+Closed: Monday and Tuesday
+Where: 157 Kentish Town Road
+Booking: ahead | Days ahead, always for a weekend
+Button: Book a table | https://www.bellylondon.com/reservations
+```
 
 The highest-ranked Filipino restaurant in London on the one list that publishes an order, and the only entry here cooking French bistro technique through a Filipino lens. It is **Omar Shah's**, and it cooks over a wood fire. Time Out gave it five stars in September 2025 and called it the best new restaurant in Kentish Town in years; Michelin added it to the 2026 guide and tagged it an inspectors' favourite.
 
@@ -112,9 +132,7 @@ The highest-ranked Filipino restaurant in London on the one list that publishes 
 
 *Belly Bistro's cured scallops.*
 
-Fish leads. **Cured scallops** arrive in their shells in coconut cream with basil oil and pickled chilli, the flavours of **Bicol Express**, the coconut-and-chilli stew from southern Luzon; **smoked trout kinilaw** is the Philippine answer to ceviche, raw fish firmed in vinegar and citrus rather than cooked. The dish people come for is the **tempura cod pandesal** — a chunk of battered cod, a slice of American cheese and salmon roe tartare in a slightly sweet Filipino milk roll, and they make only a handful a day. Mains run just over £30: wagyu picanha in **bistek** sauce, which is soy, citrus, garlic and pepper reduced to something close to gravy, and a **seafood caldereta** of clams, mussels and squid. Finish with the frozen custard profiterole in fish sauce caramel.
-
-**Closed Monday and Tuesday**, and dinner only from Wednesday to Friday — it opens at noon on Saturday and Sunday.
+Fish leads. **Cured scallops** arrive in their shells in coconut cream with basil oil and pickled chilli, the flavours of **Bicol Express**, the coconut-and-chilli stew from southern Luzon; **smoked trout kinilaw** is the Philippine answer to ceviche, raw fish firmed in vinegar and citrus rather than cooked. The dish people come for is the **cod pandesal**: a chunk of battered cod, a slice of American cheese and salmon roe tartare in a slightly sweet Filipino milk roll. The mains include wagyu picanha in **bistek** sauce, which is soy, citrus, garlic and pepper reduced to something close to gravy, and a **seafood caldereta** of clams, mussels and squid. Finish with the frozen custard profiterole in fish sauce caramel.
 
 ---
 
@@ -124,33 +142,59 @@ Fish leads. **Cured scallops** arrive in their shells in coconut cream with basi
 
 *££ · 52–53 Poland Street · nearest Tube Oxford Circus · Cited by 8 sources · [the restaurant's site](https://kasaandkin.co.uk/)*
 
-Named by eight of the sources, one behind Donia, and the one place on this page that is a restaurant, a bar and a Filipino bakery at once. The room is L-shaped around a rainforest mural by the Filipino artist Kulay Labitigan, with live music on the second Wednesday of every month.
+```venue-card
+What to order: Beef kare-kare, then ube tsunami cheesecake
+Price: £15 to £30 a head
+Bakery counter: Mon–Sat 11am to 8pm, Sun to 6pm
+Live music: Second Wednesday of the month
+Where: 52–53 Poland Street, near Oxford Circus
+Booking: easy | Usually available
+Button: Visit the website | https://kasaandkin.co.uk/
+```
+
+Named by eight of the sources, one behind Donia, and the one place on this page that is a restaurant, a bar and a Filipino bakery at once. The room is L-shaped around a rainforest mural by the Filipino artist Kulay Labitigan.
 
 ![The Kasa and Kin shopfront under a bright orange awning reading "contemporary Filipino flavours" on one side and "Filipino bakery and patisserie" on the other, with pavement barriers, A-boards and a menu case beside the door](../../assets/articles/best-filipino-restaurants-london/kasa-and-kin-shopfront.jpg)
 
 *Kasa and Kin, Poland Street.*
 
-Executive chef **Jeremy Villanueva** cooks the home dishes at dining-room size: **beef kare-kare**, brisket stewed until it collapses in a thick peanut sauce with roast bone marrow, aubergine and pak choi, and a spoon of **bagoong** — fermented shrimp paste — served on the side to stir in yourself. There is a **vegetable adobo** built on squash, okra and padrón peppers in the same soy, garlic and cane vinegar braise, and at lunch an *imbento* box you build from a spring roll, a broth, a base and a topping. The **ube tsunami cheesecake** is the dessert.
-
-Bookings are taken, and the bakery counter runs 11am to 8pm Monday to Saturday and closes at 6pm on Sunday.
+Executive chef **Jeremy Villanueva** cooks the home dishes at dining-room size. The **kare-kare** is brisket stewed until it collapses in a thick peanut sauce with roast bone marrow, aubergine and pak choi, and a spoon of **bagoong**, fermented shrimp paste, served on the side to stir in yourself. There is a **vegetable adobo** built on squash, okra and padrón peppers in the same soy, garlic and cane vinegar braise, and at lunch an *imbento* box you build from a spring roll, a broth, a base and a topping.
 
 ### Panadera, Soho and Marylebone
 
 *£ · 3 Hopkins Street, W1F 0HS, and 7 Picton Place, W1U 1BN · Cited by 7 sources · [see the menu](https://www.panaderabakery.com/menu)*
 
-Five stars from Time Out in October 2025, and named by seven of the sources here, more than any Filipino restaurant except Donia and Kasa and Kin. The counter is built around **pandesal**, a soft, faintly sweet bread roll rolled in breadcrumbs that Filipino households eat for breakfast. Here it comes as a sturdy square **sando**: corned beef hash, or panko aubergine for vegetarians. A sando and a coffee comes to under a tenner.
+```venue-card
+What to order: Corned beef hash sando in pandesal
+Price: Sando and coffee under £10
+Opening times: Mon–Fri 9am to 5pm (Picton Place 8.30am), Sat–Sun 10am to 5pm
+Paying: Cards only
+Where: 3 Hopkins Street, W1F 0HS; 7 Picton Place, W1U 1BN
+Booking: nobookings | The sandos sell out
+Button: See the menu | https://www.panaderabakery.com/menu
+```
+
+Five stars from Time Out in October 2025, and named by seven of the sources here, more than any Filipino restaurant except Donia and Kasa and Kin. The counter is built around **pandesal**, a soft, faintly sweet bread roll rolled in breadcrumbs that Filipino households eat for breakfast. Here it comes as a sturdy square **sando**, with panko aubergine for vegetarians.
 
 ![A pandesal sando cut in half in an open takeaway box, thick soft bread around a slab of pink meat and lettuce, beside a glazed flaky pastry roll scattered with black sesame seeds and two iced drinks in Panadera-branded cups](../../assets/articles/best-filipino-restaurants-london/panadera-sando-and-pastry.jpg)
 
 *Panadera's sando and pastry.*
 
-The sando range runs from corned beef hash and panko aubergine to chicken and mushroom and ube toast, with breakfast sandos served until noon. Drinks include an ube latte, a Milo mocha, a calamansi cooler and ube and matcha specials. Coffee comes from Catalyst.
+The range also has chicken and mushroom and ube toast, with breakfast sandos served until noon. Drinks include an ube latte, a Milo mocha, a calamansi cooler and ube and matcha specials. Coffee comes from Catalyst.
 
-**No bookings and no table service**, and the sandos sell out. Hopkins Street opens 9am to 5pm on weekdays and Picton Place 8.30am to 5pm; both open 10am to 5pm at weekends. Cards only, no cash, and a select range including the pandesal can be pre-ordered for collection. Hopkins Street is the bigger of the two; Picton Place, beside Selfridges, is a counter.
+There is **no table service**. A select range including the pandesal can be pre-ordered for collection. Hopkins Street is the bigger of the two; Picton Place, beside Selfridges, is a counter.
 
 ### Lutong Pinoy, Earl's Court
 
 *££ · 10 Kenway Road, SW5 0RR · Cited by 5 sources · [the restaurant's site](https://www.lutongpinoyuk.com/)*
+
+```venue-card
+What to order: Lechon, then the halo-halo special
+Price: £15 to £30 a head
+Good for: Party trays, sold as bilao
+Where: 10 Kenway Road, SW5 0RR
+Button: Visit the website | https://www.lutongpinoyuk.com/
+```
 
 Founded in **1996 by Mario Malata** — *lutong pinoy* means home cooking — and the place the community's own filmmakers keep going back to: three of its five citations are videos rather than published lists.
 
@@ -158,25 +202,44 @@ Founded in **1996 by Mario Malata** — *lutong pinoy* means home cooking — an
 
 *A banana-leaf spread at Lutong Pinoy.*
 
-The menu runs through the regions of the Philippines: crisp deep-fried **lechon**, **lumpia** spring rolls, creamy **kare-kare**, **sinigang** broth, **daing na bangus** (fried milkfish) and **inihaw na bangus** (grilled milkfish stuffed with tomato, onion and garlic), and **tocino**, sweet cured pork. Finish with the **halo-halo special**, shaved ice with evaporated milk, ube, caramel custard, sweetened beans and jackfruit in a tall glass, stirred hard before the first spoonful.
+The menu runs through the regions of the Philippines: crisp deep-fried **lechon**, **lumpia** spring rolls, creamy **kare-kare**, **sinigang** broth, **daing na bangus** (fried milkfish) and **inihaw na bangus** (grilled milkfish stuffed with tomato, onion and garlic), and **tocino**, sweet cured pork. The **halo-halo** is shaved ice with evaporated milk, ube, caramel custard, sweetened beans and jackfruit in a tall glass, stirred hard before the first spoonful.
 
-They also sell **bilao**, the big woven trays Filipino families order for a party, and fiesta platters.
+**Bilao** are the big woven trays Filipino families order for a party. There are fiesta platters too.
 
 ### Cirilo Filipino Kainan, Cable Street
 
 *££ · 4 Cable Street, E1 8JG · Cited by 5 sources · [Tower Hamlets Slice's review](https://towerhamletsslice.co.uk/whitechapel/cirilo-filipino-cable-street-restaurant-review/)*
 
+```venue-card
+What to order: Chicken adobo and a sizzling sisig
+Price: £15 to £30 a head; wine from £21 a bottle
+Opening times: Tue from 6pm, Wed from 5.30pm, Thu–Sun from noon
+Closed: Monday
+Where: 4 Cable Street, E1 8JG
+Booking: easy | Book ahead for a group, up to ten
+Button: Read a review | https://towerhamletsslice.co.uk/whitechapel/cirilo-filipino-cable-street-restaurant-review/
+```
+
 A low, single-storey building under the railway arches at the western end of Cable Street. Chef **Cirilo Ragasa** opened it with his wife in **2008** and has kept it to one site.
 
-His **adobo** is chicken thigh in a sauce the colour of dark espresso, thick enough to cling and sweeter than most, with potatoes to soak it up. There are three **sisig** — pork, chicken or beef, chopped and crisped and brought out spitting on an iron plate — plus crab and prawn lumpia, a beef **kaldereta** with olives and gherkins, and **pancit bihon**, thin rice noodles with vegetables. Wine starts at £21 a bottle, and the **Red Horse** lager on the list is 8%.
+His **adobo** is chicken thigh in a sauce the colour of dark espresso, thick enough to cling and sweeter than most, with potatoes to soak it up. There are three **sisig** — pork, chicken or beef, chopped and crisped and brought out spitting on an iron plate — plus crab and prawn lumpia, a beef **kaldereta** with olives and gherkins, and **pancit bihon**, thin rice noodles with vegetables. The **Red Horse** lager on the list is 8%.
 
-Small room, close tables. It opens Tuesday from 6pm, Wednesday from 5.30pm and Thursday to Sunday from noon, and is closed Monday. Book ahead for a group; it takes parties of up to ten.
+The room is small and the tables are close.
 
 ### Kamayan sa Earl's Court
 
 *££ · 12 Kenway Road, SW5 0RR · Cited by 4 sources · [book a table](https://kamayansaearlscourt.co.uk/#book-a-table)*
 
-Next door to Lutong Pinoy and a separate business. Its site shows a **boodle fight** on banana leaves, and it takes bookings and orders for collection.
+```venue-card
+What to order: The boodle fight, or pork sisig
+Price: £15 to £30 a head
+Good for: Groups eating off banana leaves
+Where: 12 Kenway Road, SW5 0RR
+Booking: easy | Phone first for a feast
+Button: Book a table | https://kamayansaearlscourt.co.uk/#book-a-table
+```
+
+Next door to Lutong Pinoy and a separate business. Its site shows a **boodle fight** on banana leaves, and it takes orders for collection.
 
 ![A banana leaf running down the middle of a table, laid with mounds of rice, spring rolls, onion rings, tomato and cucumber slices, grilled prawns, split fried fish, a whole fried fish under pickled papaya and a flat golden omelette, with diners' hands at the edge of the frame](../../assets/articles/best-filipino-restaurants-london/kamayan-boodle-fight.jpg)
 
@@ -188,39 +251,75 @@ Off the platter, the menu has sizzling pork **sisig**, **kare-kare** with bagoon
 
 *££ · 93 Kentish Town Road, NW1 8NY · Cited by 3 sources · [book a table](https://www.bintangrestaurant.co.uk/reservations)*
 
+```venue-card
+What to order: Pandesal slider, or oxtail kare-kare at £19
+Price: £15 to £30 a head
+Opening times: Tue–Thu 5pm to 9.30pm, Fri–Sat 11am to 10pm, Sun 11am to 6pm
+Closed: Monday
+Paying: Cards only
+Where: 93 Kentish Town Road, NW1 8NY
+Booking: easy | On OpenTable
+Button: Book a table | https://www.bintangrestaurant.co.uk/reservations
+```
+
 Trading on the same stretch of Kentish Town Road since **1987**, which it says makes it **the oldest Filipino restaurant in London**, and part of the Maginhawa Group, which also runs Belly Bistro and Mamasons. The big tables are at the back, there is outdoor seating in the Barrio Garden, and it does karaoke.
 
-The **pandesal slider** is a beef patty in a pandesal bun with American cheese, toyomansi onions and bagoong aioli. There is **beef sisig** on a sizzling plate with chicharon, chilli and soy, an oxtail **kare-kare** (£19) in thick peanut sauce, and on the brunch menu four **silog** plates: garlic fried rice, a fried egg and your choice of laing, milkfish, longanisa or chicken tocino. Brunch runs 11am to 3pm on Saturday and all day Sunday.
-
-**Closed Mondays.** Dinner only from 5pm to 9.30pm Tuesday to Thursday, open from 11am to 10pm on Friday and Saturday, and 11am to 6pm on Sunday. Cards only, and bookings go through OpenTable.
+The **slider** is a beef patty in a pandesal bun with American cheese, toyomansi onions and bagoong aioli. There is **beef sisig** on a sizzling plate with chicharon, chilli and soy, **kare-kare** in thick peanut sauce, and on the brunch menu four **silog** plates: garlic fried rice, a fried egg and your choice of laing, milkfish, longanisa or chicken tocino. Brunch runs 11am to 3pm on Saturday and all day Sunday.
 
 ### Turo Turo, Tooting
 
 *££ · 102 Tooting High Street, SW17 0RR · Cited by 3 sources · [the restaurant's site](https://www.turoturo.co.uk/)*
 
-*Turo turo* means "point point", after the Philippine roadside canteens where you choose by pointing at trays. **Rex de Guzman** spent years on market stalls and in pub residencies before this became his first permanent room. It is a bar and grill first: tropical cocktails from £10, karaoke and live music nights, brunch at weekends.
+```venue-card
+What to order: Thrice-cooked pig's head hash
+Price: Boodle fight £34.50 a head, plus service
+Opening times: Wed–Thu dinner only, Sun until 7pm
+Brunch: Sat–Sun 11am to 4pm
+Closed: Monday and Tuesday
+Where: 102 Tooting High Street, SW17 0RR
+Booking: easy | By WhatsApp or email; feasts need four people and 24 hours' notice
+Button: Visit the website | https://www.turoturo.co.uk/
+```
+
+*Turo turo* means "point point", after the Philippine roadside canteens where you choose by pointing at trays. **Rex de Guzman** spent years on market stalls and in pub residencies before this became his first permanent room. It is a bar and grill first: tropical cocktails from £10, karaoke and live music nights.
 
 ![A green painted shopfront reading Turo Turo, Filipino BBQ and grill, under a red awning, with gold lettering across the windows and folding bistro tables on a black and white tiled pavement](../../assets/articles/best-filipino-restaurants-london/turo-turo-shopfront.jpg)
 
-The cooking is charcoal-led — **thrice-cooked pig's head hash**, ginger wings glazed with fermented shrimp, mushroom and tofu skewers — and there is a **boodle fight** at £34.50 a head plus service, for a minimum of four with 24 hours' notice, plus a standalone kamayan supper club. **Brunch runs 11am to 4pm on Saturday and Sunday.**
-
-**Closed Monday and Tuesday**, dinner only on Wednesday and Thursday, and open until 7pm on Sunday. Bookings go through WhatsApp or email rather than a form.
+The cooking is charcoal-led, with ginger wings glazed with fermented shrimp and mushroom and tofu skewers alongside the hash. As well as the **boodle fight** there is a standalone kamayan supper club.
 
 ### Kapihan, Battersea
 
 *£ · 547 Battersea Park Road, SW11 3BL, and 138 Battersea Park Road, SW11 4LY · Cited by 3 sources*
 
-A family-run Filipino coffee house and bakery, and the only place on this page pouring **single-origin coffee grown in the Philippines**. *Kapihan* means a place to drink coffee, and the baking is built around **bibingka**, a coconut rice cake baked in a banana leaf and gluten free — the classic, plus seasonal versions running from chocolate churro and black forest to ube and blueberry, and a savoury one with roasted oyster mushroom and cheese.
+```venue-card
+What to order: Bibingka and Philippine coffee
+Price: Under £15 a head
+Opening times: Mon–Fri 7.30am to 3pm, Sat–Sun 8.30am to 4pm
+Good for: Gluten-free cake
+Where: 547 Battersea Park Road, SW11 3BL; also number 138
+```
+
+A family-run Filipino coffee house and bakery, and the only place on this page pouring **single-origin coffee grown in the Philippines**. *Kapihan* means a place to drink coffee, and the baking is built around **bibingka**, a coconut rice cake baked in a banana leaf. There is the classic, plus seasonal versions running from chocolate churro and black forest to ube and blueberry, and a savoury one with roasted oyster mushroom and cheese.
 
 ![A glass bakery counter of Filipino bakes on woven mats, each behind a printed label: bibingka in banana leaves, glazed bicho-bicho doughnuts, an ube cheese bomba, a slice of purple-filled pie and a stack of pandesal](../../assets/articles/best-filipino-restaurants-london/kapihan-bibingka-counter.jpg)
 
 *Kapihan's bibingka counter.*
 
-It closed in 2021 and came back to Battersea Park Road in January 2023. The 547 counter opens 7.30am to 3pm on weekdays and 8.30am to 4pm at weekends; a second room at 138 Battersea Park Road, SW11 4LY, opens 7.30am to 4pm on weekdays.
+It closed in 2021 and came back to Battersea Park Road in January 2023. The second room, at 138 Battersea Park Road, SW11 4LY, opens 7.30am to 4pm on weekdays.
 
 ### Filishack, Peckham, Elephant & Castle and White City
 
 *£ · 130 Peckham Hill Street, SE15 5JT, plus two more · Cited by 2 sources · [see the menu](https://www.filishack.co.uk/menu)*
+
+```venue-card
+What to order: A chicken inasal rice box
+Price: Under £15 a head
+Opening times: Mon–Fri from 11am, Sat from noon
+Closed: Sunday
+Where: 130 Peckham Hill Street, SE15 5JT; also Elephant & Castle and White City
+Booking: walk-in
+Button: See the menu | https://www.filishack.co.uk/menu
+```
 
 Brothers Jonathan and Justice Cacho have built three sites in four years on one dish: **chicken inasal**, marinated in lemongrass, ginger, vinegar and calamansi, then charred. It comes in three sizes of rice box, two of burrito, or a salad box, and there is an **adobo burrito** if you want the braise instead — soy, pepper, vinegar, garlic, bay and a splash of coconut milk.
 
@@ -228,11 +327,18 @@ Brothers Jonathan and Justice Cacho have built three sites in four years on one 
 
 *Filishack, Peckham.*
 
-Peckham has been open since 2021, Elephant & Castle since 2024 and White City since 2025. **All three close on Sundays**, open from 11am on weekdays and noon on Saturday.
+Peckham has been open since 2021, Elephant & Castle since 2024 and White City since 2025. All three keep the same days and opening times.
 
 ### Jollibee, Earl's Court, Leicester Square and beyond
 
 *£ · 180 Earl's Court Road, SW5 9QG, and 22 Leicester Square, WC2H 7LE · Cited by 5 sources*
+
+```venue-card
+What to order: Chickenjoy with gravy, and a peach mango pie
+Price: Under £15 a head
+Where: 180 Earl's Court Road, SW5 9QG; 22 Leicester Square, WC2H 7LE
+Booking: walk-in | Leicester Square queues at weekends
+```
 
 The Philippines' own fast-food chain; **the Earl's Court branch was the first it opened in Britain**. Five of the sources here name it, as many as name Cirilo or Lutong Pinoy.
 
@@ -336,6 +442,5 @@ You can walk the whole thing in ten minutes. **Lutong Pinoy** at 10 Kenway Road 
 - 🛒 **[The Best Street Food in London](/articles/best-street-food-london/)**
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)**
 - 🛒 **[Asian Supermarkets in London](/articles/asian-supermarkets-london/)**: Hoo Hing stocks Filipino products
-- 🕌 **[The Best Halal Restaurants in London](/articles/best-halal-restaurants-london/)**
 - 🎸 **[Camden Area Guide](/articles/camden-area-guide/)** — Bintang, Belly Bistro and Mamasons are all within a few minutes of each other.
 - 🎭 **[Soho Area Guide](/articles/soho-area-guide/)**
