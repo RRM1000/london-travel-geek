@@ -79,37 +79,59 @@ Several markets are also streets worth walking for their own sake: our [best str
 
 *Free to enter · most days*
 
+```venue-card
+What to eat: Kappacasein toastie, £8, or Black Pig porchetta
+Trading days: Tue to Fri 10am to 5pm, Sat 9am to 5pm, Sun 10am to 4pm
+Best time: Friday mid-morning
+Avoid: 11am to 2pm on Saturday
+Where: 8 Southwark Street, SE1 1TL · beside London Bridge
+Button: Read our guide | /articles/borough-market-guide/
+```
+
 Produce stalls and hot-food counters under a Victorian iron roof beside Southwark Cathedral.
 
-It is busiest **between 11am and 2pm on Saturday**. **Friday mid-morning** is the better window: everything is stocked and the crush has not started. Tuesday and Wednesday are quiet but several traders are missing.
+On a Friday morning everything is stocked and the crush has not started. Tuesday and Wednesday are quiet but several traders are missing.
 
-**Kappacasein's toastie is £8**; Kappacasein trades **Thursday, Friday and Saturday only**. **The Black Pig** does porchetta thirty seconds away, Tuesday to Sunday, £11.50 to £13.50.
+Kappacasein trades **Thursday, Friday and Saturday only**. **The Black Pig** does porchetta thirty seconds away, Tuesday to Sunday, £11.50 to £13.50.
 
 Horn OK Please and Gujarati Rasoi both serve vegetarian Indian food.
 
-**8 Southwark Street, SE1 1TL, beside London Bridge station.** Free to enter, and the Borough Market Kitchen section at the back has the seating. **Closed on Mondays**; open Tuesday to Friday 10am to 5pm, Saturday 9am to 5pm and Sunday 10am to 4pm. It is the lunch stop on our [Bankside and Borough walk](/articles/bankside-borough-walk/), between Cross Bones and Southwark Cathedral, and a stop on our [South Bank walk](/articles/south-bank-walk/) and [Christmas walk](/articles/christmas-walk-london/). Our [Borough Market guide](/articles/borough-market-guide/) goes stall by stall through its three areas, and for a guided tasting, see our [Borough Market food tours](/articles/borough-market-tours/).
+**Closed on Mondays.** It is free to enter, and the Borough Market Kitchen section at the back has the seating. It is the lunch stop on our [Bankside and Borough walk](/articles/bankside-borough-walk/), between Cross Bones and Southwark Cathedral, and a stop on our [South Bank walk](/articles/south-bank-walk/) and [Christmas walk](/articles/christmas-walk-london/). Our [Borough Market guide](/articles/borough-market-guide/) goes stall by stall through its three areas, and for a guided tasting, see our [Borough Market food tours](/articles/borough-market-tours/).
 
 ![A cheese stall hung with French flags and stacked with whole cheeses under the iron roof of Borough Market](../../assets/articles/best-london-markets/borough-market-cheese-stall.jpg)
 
 ### Maltby Street Market, Bermondsey
 
-*Weekends*
+```venue-card
+What to eat: Oysters and waffles, with gin
+Trading days: Fri 5.30pm to 9pm, Sat 10am to 5pm, Sun 11am to 4pm
+Best time: At opening; it is packed by midday Saturday
+Where: Ropewalk · 8 min from Bermondsey, 10 from London Bridge
+```
 
-A **narrow ropewalk of food traders under the railway arches** since 2010: oysters, waffles, gin, and about twenty stalls in a corridor. Borough is ten minutes away.
+A **narrow ropewalk of food traders under the railway arches** since 2010, with about twenty stalls in a corridor. Borough is ten minutes away.
 
-> ⚠️ **Friday evening to Sunday only.** Friday 5.30pm to 9pm, Saturday 10am to 5pm, Sunday 11am to 4pm. The rest of the week Ropewalk is an alley of shuttered arches.
+> ⚠️ **Friday evening to Sunday only.** The rest of the week Ropewalk is an alley of shuttered arches.
 
 **A few arches do trade midweek**: **40 Maltby Street** is a wine shop and restaurant, open for dinner Wednesday to Saturday and lunch Thursday to Saturday.
 
-**It is tight.** By midday on a Saturday you are shuffling single file, so go at opening. Bermondsey station is about eight minutes' walk, London Bridge ten.
+**It is tight.** By midday on a Saturday you are shuffling single file.
 
 ### Canopy Market, King's Cross
 
 *Free to enter · Wednesday to Sunday*
 
-Food traders, producers and designer-makers under the glass roof of the **West Handyside Canopy**, a Victorian goods canopy behind Granary Square. There are long communal benches and a bar.
+```venue-card
+What to buy: Street food, produce and designer-made goods
+Full market: Fri 12pm to 8pm, weekends 11am to 6pm
+Street food only: Wed 12pm to 7pm, Thu 12pm to 8pm
+Seating: Long communal benches and a bar
+Where: West Handyside Canopy, behind Granary Square
+```
 
-**It runs on two schedules.** Wednesday and Thursday are street food only: noon to 7pm on Wednesday, noon to 8pm on Thursday. **Friday to Sunday is the full market**, with produce, jewellery, homeware and accessories alongside the food: noon to 8pm on Friday, 11am to 6pm at the weekend and on bank holiday Mondays.
+Food traders, producers and designer-makers under the glass roof of the **West Handyside Canopy**, a Victorian goods canopy.
+
+**The full market adds produce, jewellery, homeware and accessories** to the food, and it also runs from 11am to 6pm on bank holiday Mondays.
 
 ![Traders and long picnic benches under the glass roof of Canopy Market in King's Cross](../../assets/articles/best-london-markets/canopy-market-kings-cross.jpg)
 
@@ -117,17 +139,26 @@ Food traders, producers and designer-makers under the glass roof of the **West H
 
 *Free to enter · before dawn*
 
-The **UK's largest inland fish market**, open **Tuesday to Saturday, 4am to 8:30am**, ten minutes' walk from Canary Wharf. **The public can buy**, and you do not need a trade card.
+```venue-card
+What to buy: Fish by the box
+Trading days: Tuesday to Saturday, 4am to 8:30am
+Bring: Cash and a cool bag without wheels
+Wear: Non-slip closed shoes
+Not allowed: Under-12s, dogs, anything on wheels
+Where: 5 min from Poplar or Blackwall, 10 from Canary Wharf
+```
 
-**Children under 12, dogs, flip-flops, open-toed shoes and anything on wheels (trolleys, suitcases, folding carts) are not allowed on the floor.** Wear non-slip closed shoes.
+The **UK's largest inland fish market**, where **the public can buy**, and you do not need a trade card.
 
-**Bring cash and a cool bag without wheels.** Traders sell in boxes rather than portions, so this suits a group or a freezer, not a dinner for one.
+**The wheels rule covers trolleys, suitcases and folding carts**, and flip-flops and open-toed shoes are banned from the floor too.
+
+Traders sell in boxes rather than portions, so this suits a group or a freezer, not a dinner for one.
 
 **The market café does a bacon and scallop roll**, with the scallops bought on the floor downstairs.
 
 > ⚠️ **Billingsgate is due to leave Poplar.** Traders stay until at least 2028, then move to a new site at Albert Island in the Royal Docks, subject to a Parliamentary bill. The Poplar site is planned for up to 4,000 homes.
 
-Poplar and Blackwall DLR stations are five minutes' walk and Canary Wharf (Jubilee line) ten. Trains are sparse at 4am, so many people take a taxi or a night bus.
+Trains are sparse at 4am, so many people take a taxi or a night bus.
 
 ---
 
@@ -137,37 +168,58 @@ Poplar and Blackwall DLR stations are five minutes' walk and Canary Wharf (Jubil
 
 ### Columbia Road Flower Market, Bethnal Green
 
-*Sunday only*
+```venue-card
+What to buy: Cut flowers and plants
+Trading days: Sunday only, roughly 8am to 3pm
+Best time: 8am for choice, after 2pm for prices
+Avoid: 10am to 1pm
+Nearest station: Hoxton, 7 to 10 minutes' walk
+Where: Columbia Road, E2 7RG
+Button: Read our guide | /articles/columbia-road-flower-market-guide/
+```
 
 Flower sellers line a Victorian street, with about sixty independent shops in the terraces behind: a cheesemonger, a perfumer, galleries and cafés.
 
-**Sunday only, roughly 8am to 3pm. It does not exist any other day**, and the shops behind it largely close with it.
+**The market does not exist any other day**, and the shops behind it largely close with it.
 
-**Arrive at 8am** for the best stock and room to move, or **after 2pm**, when sellers cut prices and a bunch that was £15 goes for £5. Between 10am and 1pm the street is too crowded to carry a plant.
+There is room to move at 8am, and after 2pm a bunch that was £15 goes for £5. At its busiest the street is too crowded to carry a plant.
 
 **Do not drive or bring a pushchair.** The street is narrow and closed to traffic.
 
-**E2 7RG.** Hoxton is the nearest station, 7 to 10 minutes' walk; Bethnal Green and Old Street are both around fifteen. The shops to find, Ezra Street's cafés and the Christmas late openings are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
+Bethnal Green and Old Street are both around fifteen minutes' walk. The shops to find, Ezra Street's cafés and the Christmas late openings are in our [Columbia Road Flower Market guide](/articles/columbia-road-flower-market-guide/).
 
 ### Mercato Battersea, Nine Elms
 
 *Saturday 8am–1pm · Nine Elms, SW8 5EQ*
 
-A wholesale market that supplies London restaurants, chefs and fine-food shops during the week and opens to the public on Saturdays, selling produce direct from growers and producers.
+```venue-card
+What to buy: Produce direct from growers
+Trading days: Saturday, 8am to 1pm
+Bring: A bag
+Where: Nine Elms, SW8 5EQ
+Button: Visit the website | https://mercatobattersea.com
+```
 
-**Open every Saturday from 8am to 1pm** ([Mercato Battersea](https://mercatobattersea.com)). Bring a bag.
+A wholesale market that supplies London restaurants, chefs and fine-food shops during the week and opens to the public on Saturdays, selling produce direct from growers and producers.
 
 ### Broadway Market, Hackney
 
 *Saturday 9am–5pm, Sunday 10am–4pm · 35 Broadway Market E8 4PH*
 
+```venue-card
+What to buy: Produce, bread, cheese and vintage
+Trading days: Saturday 9am to 5pm, Sunday 10am to 4pm
+Good for: A picnic on London Fields
+Where: 35 Broadway Market, E8 4PH · 8 min from Cambridge Heath
+```
+
 Food, produce and vintage along a single street running down to the Regent's Canal, with **London Fields at the northern end** to eat what you buy.
 
-**The market runs Saturday 9am to 5pm and Sunday 10am to 4pm**, all year. The permanent shops and cafés along the street trade through the week.
+**The market runs all year.** The permanent shops and cafés along the street trade through the week.
 
 **The stalls are produce, bread and cheese** as much as street food.
 
-**Cambridge Heath is the nearest station**, about eight minutes, and London Fields station is about the same. Bethnal Green on the Central line is a fifteen-minute walk.
+London Fields station is about as close as Cambridge Heath. Bethnal Green on the Central line is a fifteen-minute walk.
 
 ---
 
@@ -175,15 +227,20 @@ Food, produce and vintage along a single street running down to the Regent's Can
 
 ### Portobello Road, Notting Hill
 
-*Antiques Saturday*
+```venue-card
+What to buy: Antiques, vintage and food
+Trading days: Antiques Saturday, and a smaller day Friday
+Best time: Friday, if you want to buy
+How long: About a mile, walked north
+Where: Notting Hill Gate to Ladbroke Grove
+Button: Read our guide | /articles/portobello-road-market-guide/
+```
 
-Antiques on Saturday, and a different market on the other days of the week.
-
-**Saturday is antiques**, and the road fills end to end. **Friday is a smaller antiques day** and better if you want to buy: room to negotiate and no crowd. The rest of the week the northern end is fruit and veg and general goods.
+**On Saturday the road fills end to end.** On Friday there is room to negotiate and no crowd. The rest of the week the northern end is fruit and veg and general goods.
 
 ![A dense crowd filling Portobello Road between market stalls and pastel shopfronts](../../assets/articles/best-london-markets/portobello-road-market-crowd.jpg)
 
-**It is about a mile long.** Antiques are at the Notting Hill Gate end, food in the middle, and vintage and the Westway arches at the northern end towards Ladbroke Grove. Our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) covers the food stalls and the Acklam food market under the Westway.
+Antiques are at the Notting Hill Gate end, food in the middle, and vintage and the Westway arches at the northern end towards Ladbroke Grove. Our [street food guide](/articles/best-street-food-london/#portobello-road-market-notting-hill) covers the food stalls and the Acklam food market under the Westway.
 
 ![A covered stall of second-hand records and prints under the Westway, with browsers going through the crates](../../assets/articles/best-london-markets/portobello-green-record-stall.jpg)
 
@@ -193,53 +250,74 @@ Antiques on Saturday, and a different market on the other days of the week.
 
 ### Inverness Street Market, Camden
 
-*Most days*
+```venue-card
+What to buy: Fruit and veg, street food, general goods
+Trading days: Most days, winding down in the afternoon
+How long: Twenty minutes
+Where: Off Camden High Street · 2 min from Camden Town
+```
 
-A short street market off Camden High Street: produce, street food and general goods along a single row.
+A short street market along a single row.
 
 **It is the calm alternative to Camden Market**, five minutes away, with stalls selling vegetables rather than novelty T-shirts.
 
-**It is small.** Twenty minutes covers it, so treat it as one stop on a Camden trip: this, then the canal, then the main market.
-
-**Most days rather than every day**, and it winds down in the afternoon. Camden Town station is two minutes away.
+**It is small**, so treat it as one stop on a Camden trip: this, then the canal, then the main market.
 
 ![The Inverness Street Market sign spanning the road above a busy street market in Camden](../../assets/articles/best-london-markets/inverness-street-market.jpg)
 
 ### Old Spitalfields Market, Shoreditch
 
-*Most days*
+```venue-card
+What to buy: Antiques Thursday, makers Wednesday
+Records: First and third Friday of the month
+Trading days: Daily 10am to 6pm, Thu from 8am, Sun to 5pm
+In the rain: Covered
+Where: 16 Horner Square, E1 6EW · 5 min from Liverpool Street
+```
 
-A covered market hall of 1887 with market stalls and restaurants, and **a different line-up on different days**: antiques on Thursday, when the hall opens early at 8am; **records on the first and third Friday of the month**; makers on Wednesday; and independent traders, art and fashion the rest of the week.
+A covered market hall of 1887 with market stalls and restaurants, and **a different line-up on different days**: independent traders, art and fashion fill the days without antiques, records or makers.
 
-**It is covered**, so it works in the rain, and the food traders around the edge run all week. The daily market is open 10am to 6pm (5pm on Sunday).
+The food traders around the edge run all week.
 
-**16 Horner Square, E1 6EW.** Liverpool Street is about five minutes and Aldgate East eight, and Brick Lane is directly behind it, so the two combine into one walk.
+Aldgate East is about eight minutes away, and Brick Lane is directly behind it, so the two combine into one walk.
 
 ![The signed entrance arcade of Old Spitalfields Market, with traders' units under a glass and steel roof](../../assets/articles/best-london-markets/old-spitalfields-market.jpg)
 
 ### Camden Market, Camden Town
 
-*Every day*
+```venue-card
+What to buy: Vintage in the Stables, food at Camden Lock
+Trading days: Every day, most traders 10am to 6pm
+Best time: Weekday lunch
+Where: 32 Camden Lock Place, NW1 8AL · 5 min from Camden Town
+Button: Read our guide | /articles/camden-market-guide/
+```
 
-**Camden Lock, the Stables and Hawley Wharf** run together into one market of about 1,000 independent traders, open seven days a week. Most traders open 10am to 6pm.
+**Camden Lock, the Stables and Hawley Wharf** run together into one market of about 1,000 independent traders.
 
 **Weekday lunch is the same food without the crush**: the food traders are there all week, and a Saturday afternoon adds queues rather than choice.
 
 **The Stables**, built as a horse hospital and stables for the canal, holds the antiques and vintage; Camden Lock has the food; Hawley Wharf is the newest section.
 
-**32 Camden Lock Place, NW1 8AL**, five minutes from Camden Town station; Chalk Farm is closer to the Stables. Which part is which, the stalls to eat at and the hours are in our [Camden Market guide](/articles/camden-market-guide/). Camden Lock and the Stables are the last two stops on our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/).
+Chalk Farm is the closer station for the Stables. Which part is which, the stalls to eat at and the hours are in our [Camden Market guide](/articles/camden-market-guide/). Camden Lock and the Stables are the last two stops on our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/).
 
 ### Greenwich Market, Greenwich
 
-*Most days*
+```venue-card
+What to buy: Arts and crafts, or antiques on Tue, Thu and Fri
+Trading days: Daily, 10am to 5.30pm
+How long: Half an hour
+In the rain: Covered
+Where: 3 min from Cutty Sark DLR
+```
 
 A small covered hall of designer-makers, antiques and food stalls, inside the Maritime Greenwich World Heritage Site. The market dates to 1737.
 
-**It is open daily, 10am to 5:30pm**, and closed on Christmas Day and the first six Mondays of the year. **The stalls change by day**: arts and crafts on Mondays, Wednesdays, Fridays and weekends, antiques and collectables on Tuesdays, Thursdays and Fridays.
+**It is closed on Christmas Day and the first six Mondays of the year.** The stalls change by day: arts and crafts on Mondays, Wednesdays, Fridays and weekends, antiques and collectables on Tuesdays, Thursdays and Fridays.
 
-**It takes half an hour.** The Old Royal Naval College, the Cutty Sark and the park viewpoint are all within ten minutes.
+The Old Royal Naval College, the Cutty Sark and the park viewpoint are all within ten minutes.
 
-**Cutty Sark DLR is three minutes away.** The market is covered, so it works in the rain. It is the lunch stop, stop eight of eleven, on our [Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/).
+It is the lunch stop, stop eight of eleven, on our [Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/).
 
 ---
 
@@ -247,11 +325,19 @@ A small covered hall of designer-makers, antiques and food stalls, inside the Ma
 
 *Sundays for the whole stretch · the Vintage Market daily*
 
+```venue-card
+What to buy: Vintage clothes, records and street food
+Trading days: Sundays for the whole stretch
+Vintage Market: Daily; Mon to Fri 11am to 6.30pm
+Best time: Early for vintage, late for food
+Where: Vintage Market at 85 Brick Lane, F Block
+```
+
 On Sundays the whole stretch becomes a patchwork of markets, including **Upmarket, Backyard Market** and the Old Truman Brewery yards, selling vintage clothes, records, antiques and street food.
 
-**The Brick Lane Vintage Market itself runs seven days a week**, in the basement at F Block, 85 Brick Lane: Mon–Fri 11am–6.30pm, Sat 11am–6pm, Sun 10am–6pm. It covers the 1920s to the 1990s, so if you only want the clothes and records, **come on a weekday**.
+**The Brick Lane Vintage Market itself runs seven days a week**, in a basement, and closes at 6pm at weekends (from 11am on Saturday, 10am on Sunday). It covers the 1920s to the 1990s, so if you only want the clothes and records, **come on a weekday**.
 
-Go early on a Sunday if you want the vintage, late if you want the food. **[Our vintage shopping guide →](/articles/vintage-shopping-london/)** lists the shops nearby and across London, with hours. **[Our Shoreditch and Spitalfields walking route →](/articles/shoreditch-spitalfields-walk/)** strings Columbia Road, Brick Lane, Spitalfields and Petticoat Lane into one numbered walk with the days set out stop by stop.
+**[Our vintage shopping guide →](/articles/vintage-shopping-london/)** lists the shops nearby and across London, with hours. **[Our Shoreditch and Spitalfields walking route →](/articles/shoreditch-spitalfields-walk/)** strings Columbia Road, Brick Lane, Spitalfields and Petticoat Lane into one numbered walk with the days set out stop by stop.
 
 ![A pink-painted entrance lit by vertical neon tubes, signed Huge Vintage Clothing Market Downstairs, on Brick Lane](../../assets/articles/best-london-markets/brick-lane-vintage-market.jpg)
 
@@ -261,19 +347,30 @@ Go early on a Sunday if you want the vintage, late if you want the food. **[Our 
 
 *Tue–Sat · Church Street*
 
-Alfies calls itself **London's largest indoor antiques market**: nearly a hundred dealers over four floors of a former department store on Church Street, with **a rooftop café** at the top.
+```venue-card
+What to buy: Twentieth-century design, vintage fashion, jewellery
+Trading days: Tuesday to Saturday, 10am to 6pm
+Don't miss: The rooftop café
+Where: Church Street · 8 min from Edgware Road or Marylebone
+```
 
-Mostly twentieth-century design, vintage fashion and jewellery rather than antiques in the auction-house sense. Each dealer keeps their own unit.
+Alfies calls itself **London's largest indoor antiques market**: nearly a hundred dealers over four floors of a former department store on Church Street.
 
-**Open Tuesday to Saturday, 10am to 6pm; closed Sunday and Monday.**
+Do not expect antiques in the auction-house sense. Each dealer keeps their own unit.
 
 **Church Street** has more antiques shops either side.
-
-Edgware Road and Marylebone stations are each about eight minutes.
 
 ### Brixton Village and Market Row, Brixton
 
 *Daily · covered arcades*
+
+```venue-card
+What to eat: Small independent restaurants
+What to buy: Caribbean groceries, fish and meat
+Trading days: Most days; traders keep their own hours
+In the rain: Covered
+Where: Off Electric Avenue · 2 min from Brixton
+```
 
 Two covered arcades off Electric Avenue holding independent restaurants alongside the Caribbean grocers, fishmongers and butchers that were there first.
 
@@ -281,21 +378,26 @@ Two covered arcades off Electric Avenue holding independent restaurants alongsid
 
 **The restaurants are small**, with units seating around a dozen, so an evening here means eating early or waiting.
 
-**Both arcades are covered and open most days.** Traders keep their own hours, and the restaurants open later than the shops.
+The restaurants open later than the shops.
 
-**Brixton station is two minutes away**, and Electric Avenue, the street Eddy Grant's song is named after, is directly outside.
+Electric Avenue, the street Eddy Grant's song is named after, is directly outside.
 
 ### Victoria Park Market, Hackney
 
 *Sundays · east London*
 
-Street food, groceries, fashion and cut flowers on the edge of Victoria Park.
+```venue-card
+What to buy: Street food, groceries, fashion, flowers
+Trading days: Sundays, 10am to 4pm
+Good for: Lunch before a walk in the park
+Where: Bonner Gate Plaza · 15 min from Hackney Wick or Bethnal Green
+```
 
-**Sundays only**, 10am to 4pm, on Bonner Gate Plaza at the western edge of the park.
+The market is at the western edge of Victoria Park.
 
 **Combine it with the park.** Buy lunch at the market and walk in; there is a boating lake and a pavilion café inside.
 
-**There is no station close.** Hackney Wick and Bethnal Green are each about fifteen minutes' walk.
+**There is no station close.**
 
 ---
 
@@ -307,21 +409,35 @@ Street food, groceries, fashion and cut flowers on the edge of Victoria Park.
 
 *Free · weekdays*
 
+```venue-card
+Don't miss: The ironwork, and the Leaky Cauldron door
+Price: Free to walk through at any hour
+Trading days: Weekdays; pop-ups some weekends, 12pm to 5pm
+Best time: Around six on a weekday evening
+Where: Gracechurch Street, EC3V 1LT · 2 min from Bank or Monument
+```
+
 An **1881 covered market in cream, maroon and green wrought iron**, standing on the site of the Roman forum and designed by Horace Jones, who also designed Billingsgate and Tower Bridge. It played the London streets leading to the Leaky Cauldron in the first Harry Potter film, and the blue door used as the Leaky Cauldron entrance, on Bull's Head Passage, is now the Two Eyes Coffee House.
 
 **Day to day it is shops, bars and restaurants under the ironwork**, not stalls.
 
 > ⚠️ **It keeps City hours and is quiet at weekends.** The shops, bars and restaurants trade on weekdays, and around six on a weekday evening is when it is fullest. At weekends, pop-up markets run from noon to 5pm: SoLo Craft Fair on the second Saturday of the month (next on 12 December 2026).
 
-**Gracechurch Street EC3V 1LT**, two minutes from Bank or Monument. Free, roofed, and open to walk through at any hour. It is stop three of eleven on our [City of London walk](/articles/city-of-london-walk/).
+The market is roofed. It is stop three of eleven on our [City of London walk](/articles/city-of-london-walk/).
 
 ![The cream, maroon and green painted ironwork of Leadenhall Market's arcade, with shopfronts down both sides](../../assets/articles/best-london-markets/leadenhall-market.jpg)
 
 ### The Apple Market, Covent Garden
 
-*Daily*
+```venue-card
+What to buy: Antiques Monday, crafts the rest of the week
+Trading days: Daily, about 10am to 6pm
+Don't miss: The classical musicians in the North Hall
+In the rain: Covered
+Where: 2 min from Covent Garden
+```
 
-Under the glass roof of Charles Fowler's 1830 market building — **antiques on Monday, crafts and general goods the rest of the week**, from about 10am to 6pm daily.
+Under the glass roof of Charles Fowler's 1830 market building, with general goods alongside the crafts.
 
 **The antiques dealers appear on Mondays only.**
 
@@ -329,7 +445,7 @@ Under the glass roof of Charles Fowler's 1830 market building — **antiques on 
 
 **The performers in the North Hall are classical musicians**; those pitches are balloted separately. Free to watch; they pass a hat.
 
-**Free to walk through, roofed, and open every day.** Covent Garden station is two minutes, but it is **exit-only at busy times** — Leicester Square is often faster. It is stop eight of eleven on our [Covent Garden walk](/articles/covent-garden-walk/).
+Covent Garden station is **exit-only at busy times** — Leicester Square is often faster. It is stop eight of eleven on our [Covent Garden walk](/articles/covent-garden-walk/).
 
 ---
 
