@@ -104,7 +104,7 @@ Price: £15 to £30 a head
 Opening times: Mon–Thu 4pm to 9pm, Fri–Sat noon to 9pm, Sun noon to 7pm
 Vegan: An award-winning vegan pizza
 Where: William The Fourth, 816 High Road, Leyton
-Booking: easy | Reservations online
+Booking: ahead | Reservations online
 Button: Visit the website | https://shortroadpizza.com/
 ```
 
