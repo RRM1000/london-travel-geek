@@ -71,11 +71,21 @@ This guide is arranged by area.
 
 *££ · Dalston · Cited by 5 sources*
 
+```venue-card
+What to order: Lamb ribs with sour cherry molasses
+Price: £15 to £35 a head
+Lunch: Sandwiches, Thursday and Friday
+Groups: Set menu for seven or more
+To drink: Wine list
+Where: Dalston, a short walk from Mangal 1
+Booking: ahead | Takes bookings
+```
+
 Joint most-cited in this guide. The Infatuation calls it a classic Turkish restaurant doing things a bit differently; Time Out describes it as refined but endlessly satisfying. Ali Dirik opened Mangal 1 in 1991 and Mangal II in 1994; his sons Ferhat and Sertaç Dirik run it now.
 
-The ocakbaşı grill is still the engine, but the menu now reads as a modern restaurant's: **lamb ribs with sour cherry molasses**, **lamb neck with bulgur and smoked yoghurt**, a whole poussin with chilli sauce, muhammara and imam bayıldı, with sourdough pide to start.
+The ocakbaşı grill is still the engine, but the menu now reads as a modern restaurant's: the lamb ribs, **lamb neck with bulgur and smoked yoghurt**, a whole poussin with chilli sauce, muhammara and imam bayıldı, with sourdough pide to start.
 
-**It takes bookings, which most of this list does not**; tables of seven or more must take the set menu. It serves wine, and lunch (sandwiches) runs Thursday and Friday. **It is not Mangal 1**, which is a short walk away.
+**It is not Mangal 1**, so check which one you are heading for.
 
 ![The frontage of Mangal II on Stoke Newington Road in Dalston](../../assets/articles/best-turkish-restaurants-london/mangal-ii-dalston.jpg)
 
@@ -85,7 +95,13 @@ The ocakbaşı grill is still the engine, but the menu now reads as a modern res
 
 *££ · Harringay · Cited by 5 sources*
 
-Joint most-cited; Time Out calls it synonymous with Turkish cuisine in the capital. It sits on Grand Parade, with a separate **Antepliler Künefe** a few doors along doing the sweet half — künefe, the shredded-pastry-and-cheese dessert served hot.
+```venue-card
+What to order: Künefe from the shop a few doors along
+Price: £15 to £35 a head
+Where: Grand Parade, Green Lanes, Harringay
+```
+
+Joint most-cited; Time Out calls it synonymous with Turkish cuisine in the capital. A separate shop, **Antepliler Künefe**, does the sweet half — künefe, the shredded-pastry-and-cheese dessert served hot.
 
 ![The Antepliler restaurant frontage on Green Lanes in Harringay](../../assets/articles/best-turkish-restaurants-london/antepliler-green-lanes.jpg)
 
@@ -99,31 +115,52 @@ Joint most-cited; Time Out calls it synonymous with Turkish cuisine in the capit
 
 *££ · Harringay · Cited by 4 sources*
 
+```venue-card
+What to order: Mixed grill, for three or five
+Price: £15 to £35 a head
+Opening times: Daily, 9am to 2am
+To drink: Wine and rakı
+Where: Green Lanes, 5 min from Harringay Green Lanes
+Booking: ahead | On its site
+```
+
 Open since 1999: the group's first restaurant, now one of six.
 
-Order the **mixed grill**. The menu sells charcoal platters that serve three or five, built from adana, lamb and chicken shish, lamb ribs and chops, wings and doner; lamb liver is sold separately. It serves wine and rakı.
-
-**Open 9am to 2am every day, and it takes bookings** through its site. Harringay Green Lanes overground is five minutes.
+The charcoal **mixed grill** platters are built from adana, lamb and chicken shish, lamb ribs and chops, wings and doner; lamb liver is sold separately.
 
 ### The Counter, Soho
 
 *£££ · Soho · 15 Kingly Street · Cited by 4 sources*
 
-The Counter now trades from Kingly Street in Soho, with a heated terrace and a late-night music room downstairs, Under the Counter.
+```venue-card
+What to order: Adana kebap with muhammara
+Price: £40 to £70 a head
+Good for: A late night, with a music room downstairs
+Outside: Heated terrace
+Where: 15 Kingly Street, Soho
+Booking: walk-in | Any time; online for up to six
+```
+
+The late-night music room is called Under the Counter.
 
 The menu is East Mediterranean sharing plates and a charcoal grill: **adana kebap** made with hand-minced lamb rib, wood-fired chicken, Turkish meatballs, **muhammara** and **babaganoush**, with grilled sea bass and octopus to follow.
-
-**Online booking covers tables of up to six**, and walk-ins are welcome at any time.
 
 ### Yeni, Soho
 
 *£££ · Soho · Cited by 4 sources*
 
-The London offshoot of **Yeni Lokanta in Istanbul**, at 55 Beak Street.
+```venue-card
+What to order: À la carte, or a set sharing feast
+Price: £40 to £70 a head
+Closed: Mondays
+Good for: Open-fire cooking from an Istanbul chef
+Where: 55 Beak Street, Soho
+Booking: ahead | A small room
+```
 
-Chef-owner Civan Er brings the open-fire cooking of his Istanbul restaurant, Yeni Lokanta, to Beak Street, with an à la carte, a tasting menu and set sharing feasts. Listed in the Michelin Guide, as is Zahter.
+The London offshoot of **Yeni Lokanta in Istanbul**.
 
-**Closed Mondays; book.** The room is small.
+Chef-owner Civan Er brings the open-fire cooking of his Istanbul restaurant to Soho, and there is a tasting menu as well. Yeni is listed in the Michelin Guide, as is Zahter.
 
 ---
 
@@ -145,11 +182,18 @@ Nine of the twenty-seven restaurants here are on or just off this road, which ru
 
 *££ · Harringay · Cited by 2 sources*
 
+```venue-card
+What to order: Charcoal lamb ribs, chops or adana
+Price: £15 to £35 a head
+Also: Stone-oven pides, soups and chicken wings
+To drink: Wine and spirits
+Where: Green Lanes, near Harringay Green Lanes
+Booking: ahead | Takes bookings
+```
+
 **Family-run since 2002.** Time Out calls it an undeniable leader among London's Turkish restaurants.
 
-The charcoal grill does lamb ribs, lamb chops and adana, the pides come out of a stone oven, and the **chicken wings** (plain or peri peri) and the soups are on the menu too. It serves wine and spirits.
-
-**It takes bookings.** Harringay Green Lanes is a few minutes away.
+The **chicken wings** come plain or peri peri.
 
 ### Köfteci Metin, Green Lanes
 
@@ -159,11 +203,18 @@ The charcoal grill does lamb ribs, lamb chops and adana, the pides come out of a
 
 *££ · Harringay · Cited by 2 sources*
 
-**Köfte and very little else** — a specialist rather than a full ocakbaşı. The menu is Ottoman-style köfte (£15 for six pieces), the same with cheese, or a mixed plate, each with grilled tomato, pepper and pide.
+```venue-card
+What to order: Ottoman-style köfte, £15 for six
+Price: £15 to £35 a head
+Opening times: Daily from noon, Mon to 10pm, Tue–Sun to 11pm
+To drink: Efes, rakı and Turkish wine
+Where: 553 Green Lanes, Harringay
+Booking: ahead | Takes bookings
+```
 
-Sides are piyaz (white bean salad), usta salad with goat's cheese and walnut, and cacık. It serves Efes, rakı and Turkish wine.
+**Köfte and very little else** — a specialist rather than a full ocakbaşı. The menu is köfte, the same with cheese, or a mixed plate, each with grilled tomato, pepper and pide.
 
-**It takes bookings, and opens at noon every day** (to 10pm Monday, 11pm other days), at 553 Green Lanes.
+Sides are piyaz (white bean salad), usta salad with goat's cheese and walnut, and cacık.
 
 ### Durak Tantuni, West Green
 
@@ -173,11 +224,17 @@ Sides are piyaz (white bean salad), usta salad with goat's cheese and walnut, an
 
 *£ · West Green · Cited by 2 sources*
 
-An all-day and late-night **tantuni house** at 390 West Green Road, serving finely chopped beef cooked on a flat iron plate with cottonseed oil, seasoned hard, and rolled into thin flatbread with tomato, onion and parsley. It comes from Mersin on the southern coast.
+```venue-card
+What to order: Tantuni, beef rolled in thin flatbread
+Price: Under £15 a head
+Good for: A cheap late-night wrap
+Seating: A handful of seats
+Where: 390 West Green Road, 12 min from Turnpike Lane
+```
 
-That is essentially the whole menu. A counter with a handful of seats, with the tantuni assembled in front of you in about ninety seconds.
+An all-day and late-night **tantuni house** serving finely chopped beef cooked on a flat iron plate with cottonseed oil, seasoned hard, and rolled into thin flatbread with tomato, onion and parsley. It comes from Mersin on the southern coast.
 
-**Cheap and open late.** Twelve minutes from Turnpike Lane.
+That is essentially the whole menu. The tantuni is assembled in front of you at the counter in about ninety seconds.
 
 ### Diyarbakır Kitchen, Harringay
 
@@ -187,11 +244,19 @@ That is essentially the whole menu. A counter with a handful of seats, with the 
 
 *££ · Harringay · Cited by 3 sources*
 
-A family-run ocakbaşı on Grand Parade, going since 1991 and open from 9am to 1am every day.
+```venue-card
+What to order: Adana kebab, or a charcoal platter
+Price: £15 to £35 a head
+To start: Lahmacun, £6.90
+Opening times: Daily, 9am to 1am
+Good for: Mixed groups, as the menu is broad
+Where: Grand Parade, Harringay
+Booking: ahead | Takes bookings
+```
 
-The **adana kebab** and the charcoal platters, which include lamb ribs, are the things to order, with **lahmacun** at £6.90. It serves wine, beer and rakı; drink **ayran**, the salted yoghurt drink, if you would rather not.
+A family-run ocakbaşı, going since 1991.
 
-**It takes bookings**; the menu is broad enough for a mixed group.
+The charcoal platters include lamb ribs. It serves wine, beer and rakı; drink **ayran**, the salted yoghurt drink, if you would rather not.
 
 ### Enfes Ocakbaşı, Harringay
 
@@ -201,11 +266,17 @@ The **adana kebab** and the charcoal platters, which include lamb ribs, are the 
 
 *££ · Harringay · Cited by 2 sources*
 
-A Green Lanes ocakbaşı at 485-487 Green Lanes. The Infatuation calls it a grill master, and both sources naming it lead on the meat.
+```venue-card
+What to order: Kebabs, şiş and ribs off the charcoal
+Price: £15 to £35 a head
+Good for: Groups
+Where: 485–487 Green Lanes, 5 min from Harringay Green Lanes
+Booking: ahead | On its site
+```
 
-The kebabs, şiş and ribs come off a charcoal grill at the centre of the kitchen. Bread, hummus, salads and warm pide arrive first.
+A Green Lanes ocakbaşı. The Infatuation calls it a grill master, and both sources naming it lead on the meat.
 
-**It takes bookings** through its site, and groups are catered for. It is five minutes from Harringay Green Lanes.
+The grill is at the centre of the kitchen. Bread, hummus, salads and warm pide arrive first.
 
 ### Haringey Corbacisi, Green Lanes
 
@@ -215,11 +286,17 @@ The kebabs, şiş and ribs come off a charcoal grill at the centre of the kitche
 
 *£ · Harringay · Cited by 2 sources*
 
-**A no-menu restaurant specialising in soups and stews**: you look at what is in the pots behind the counter and point.
+```venue-card
+What to order: The day's soup or stew
+Price: Under £15 a head
+How to order: Look in the pots and point
+Good for: A cheap, quick meal
+Where: 6–7 Salisbury Promenade, Green Lanes
+```
+
+**A no-menu restaurant**: the pots are behind the counter.
 
 A *çorbacı* is a soup house. Expect soups and slow-cooked stews that change with what has been made that day. Nothing is grilled.
-
-**Cheap and quick.** It is at 6-7 Salisbury Promenade on Green Lanes.
 
 ---
 
@@ -233,11 +310,18 @@ A *çorbacı* is a soup house. Expect soups and slow-cooked stews that change wi
 
 *££ · Stoke Newington · Cited by 3 sources*
 
-A Turkish restaurant at 194 Stoke Newington High Street. Sources write the name as Cirrik, Cirrik 19 Numara Bos and 19 Numara Bos Cirrik; this branch says it runs independently of the similarly named Cirrik at 34 Stoke Newington Road in Dalston.
+```venue-card
+What to order: The kebabs
+Price: £15 to £35 a head
+To drink: Bring your own wine, no corkage
+Opening times: Mon–Thu from 4pm, Fri–Sun from noon
+Where: 194 Stoke Newington High Street
+Booking: ahead | Takes bookings
+```
 
-Reviewers single out the **kebabs**. It lets you **bring your own wine with no corkage** (wine only; every other drink is bought there), which makes it the BYO option away from Mangal 1.
+Sources write the name as Cirrik, Cirrik 19 Numara Bos and 19 Numara Bos Cirrik; this branch says it runs independently of the similarly named Cirrik at 34 Stoke Newington Road in Dalston.
 
-Open from 4pm Monday to Thursday and from noon Friday to Sunday. **It takes bookings.**
+Reviewers single out the **kebabs**. You can bring wine only, and buy every other drink there, which makes it the BYO option away from Mangal 1.
 
 ### Üstün Lahmacun & Pide Salonu, Newington Green
 
@@ -247,11 +331,18 @@ Open from 4pm Monday to Thursday and from noon Friday to Sunday. **It takes book
 
 *£ · Newington Green · Cited by 2 sources*
 
-A dedicated **lahmacun and pide shop** at 107 Green Lanes, at the Newington Green end, and a *salonu*, not a full restaurant. Its oven chef has over thirty years' experience of traditional Turkish baking.
+```venue-card
+What to order: Lahmacun, or a pide
+Price: Under £15 a head
+Vegetarian: Vegetarian and vegan lahmacun
+Opening times: 11am to 10pm
+Closed: Mondays
+Where: 107 Green Lanes, Newington Green
+```
 
-The lahmacun is thin, crisp dough topped with minced meat, vegetables and spices, and there are vegetarian and vegan versions. The pides run from lamb and Turkish sausage to spinach, mushroom and cheese, and it also does Trabzon-style rolled pide, gözleme and wood-fired pizzas.
+A dedicated **lahmacun and pide shop**, a *salonu*, not a full restaurant. Its oven chef has over thirty years' experience of traditional Turkish baking.
 
-**Open 11am to 10pm, closed Mondays.**
+The lahmacun is thin, crisp dough topped with minced meat, vegetables and spices. The pides run from lamb and Turkish sausage to spinach, mushroom and cheese, and it also does Trabzon-style rolled pide, gözleme and wood-fired pizzas.
 
 ### 01 Adana, Newington Green
 
@@ -261,7 +352,13 @@ The lahmacun is thin, crisp dough topped with minced meat, vegetables and spices
 
 *££ · Newington Green · Cited by 2 sources*
 
-An ocakbaşı at 25-27 Green Lanes, named after the **number plate code for Adana**, the southern city that gave the kebab its name. The mixed grill is what the room is for.
+```venue-card
+What to order: Adana, or the mixed grill
+Price: £15 to £35 a head
+Where: 25–27 Green Lanes, Newington Green
+```
+
+An ocakbaşı named after the **number plate code for Adana**, the southern city that gave the kebab its name. The mixed grill is what the room is for.
 
 The **adana** is the dish to judge it on: hand-minced lamb, seasoned with red pepper, pressed onto a flat skewer and grilled over charcoal.
 
@@ -277,11 +374,18 @@ The **adana** is the dish to judge it on: hand-minced lamb, seasoned with red pe
 
 *££ · Dalston · Cited by 2 sources*
 
-The original, opened in 1991 on Arcola Street, and a **BYOB ocakbaşı** just off the Dalston strip. The Infatuation calls it a boisterous institution.
+```venue-card
+What to order: Lamb chops, or the sweetbreads
+Price: £15 to £35 a head
+To drink: Bring your own; no licence
+Good for: Loud groups
+Where: Arcola Street, Dalston
+Booking: walk-in | A line outside at busy times
+```
+
+The original, opened in 1991, and a **BYOB ocakbaşı** just off the Dalston strip. The Infatuation calls it a boisterous institution.
 
 The dining room is usually packed with groups cracking open bottles they brought, and the **flatbread and salad arrive within seconds** of sitting down. Off the grill: **köfte**, pink **lamb chops**, and the **sweetbreads** that regulars order specifically.
-
-**Bring your own; there is no licence.** Loud, with a line outside at busy times.
 
 ### Umut 2000, Dalston
 
@@ -291,11 +395,14 @@ The dining room is usually packed with groups cracking open bottles they brought
 
 *££ · Kingsland Road · Cited by 2 sources*
 
-An ocakbaşı just off Kingsland Road.
+```venue-card
+What to order: Lamb ribs
+Price: £15 to £35 a head
+Where to sit: In view of the grill
+Where: Just off Kingsland Road
+```
 
-The **lamb ribs** are the dish to order: fat rendering over the charcoal, meat pink and coming off the bone.
-
-**Sit where you can see the grill.**
+This is an ocakbaşı. The fat on the **lamb ribs** renders over the charcoal, and the meat is pink and coming off the bone.
 
 ---
 
@@ -311,11 +418,18 @@ The **lamb ribs** are the dish to order: fat rendering over the charcoal, meat p
 
 *£££ · Soho · Cited by 3 sources*
 
-At 30-32 Foubert's Place, just off Carnaby Street, listed in the Michelin Guide, as is Yeni. Istanbul-style cooking rather than grill-house Turkish: wood-oven pide, meze to share, and fish and skewers from the charcoal grill.
+```venue-card
+What to order: Grilled octopus and muhammara
+Price: £40 to £70 a head
+Opening times: Mon–Sat 11.30am to 10.30pm, Sun to 9.30pm
+Good for: Meze to share
+Where: 30–32 Foubert's Place, off Carnaby Street
+Booking: walk-in | Book for evenings and weekends
+```
+
+Zahter is listed in the Michelin Guide, as is Yeni. Istanbul-style cooking rather than grill-house Turkish: wood-oven pide, and fish and skewers from the charcoal grill.
 
 The menu includes **grilled octopus**, a **muhammara** — the walnut and red pepper paste — şakşuka with garlic yoghurt, marinated chicken thigh and whole grilled sea bass.
-
-**Open daily, 11.30am to 10.30pm (9.30pm Sunday).** Walk-ins are welcome; booking is recommended for evenings and weekends.
 
 ### Ishtar, Marylebone
 
@@ -325,11 +439,18 @@ The menu includes **grilled octopus**, a **muhammara** — the walnut and red pe
 
 *£££ · Marylebone · Cited by 2 sources*
 
-A Marylebone room at 10-12 Crawford Street, open since 2004, that now calls its food contemporary Aegean.
+```venue-card
+What to order: Beef manti with garlic yoghurt
+Price: £40 to £70 a head
+Opening times: Daily from noon, to 11pm, Fri–Sat to midnight
+Good for: Anyone who doesn't want a grill house
+Where: 10–12 Crawford Street, 5 min from Baker Street
+Booking: ahead | Takes bookings
+```
 
-Not pure grill house: a mezze spread of hummus, smoked aubergine, vine leaves and pastırma, **beef manti** with garlic yoghurt, and a charcoal grill with lamb skewers, spiced lamb köfte, lamb chops and a mixed grill platter. Seafood, steaks and risotto sit alongside.
+A Marylebone room, open since 2004, that now calls its food contemporary Aegean.
 
-**Open daily from noon to 11pm (midnight Friday and Saturday), and it takes bookings.** Five minutes from Baker Street.
+There is a mezze spread of hummus, smoked aubergine, vine leaves and pastırma, and a charcoal grill with lamb skewers, spiced lamb köfte, lamb chops and a mixed grill platter. Seafood, steaks and risotto sit alongside.
 
 ### Dükkan, Hoxton
 
@@ -339,7 +460,14 @@ Not pure grill house: a mezze spread of hummus, smoked aubergine, vine leaves an
 
 *££ · Hoxton · Cited by 2 sources*
 
-Not a traditional Turkish restaurant. The cooking works from Turkish and Anatolian technique rather than the ocakbaşı menu: mezze rebuilt with British produce.
+```venue-card
+What to order: Mezze made with British produce
+Price: £15 to £35 a head
+Style: Turkish and Anatolian technique, not a grill house
+Where: Hoxton
+```
+
+Not a traditional Turkish restaurant: the mezze are rebuilt rather than taken from the ocakbaşı menu.
 
 ### The Mantl, Knightsbridge
 
@@ -349,11 +477,17 @@ Not a traditional Turkish restaurant. The cooking works from Turkish and Anatoli
 
 *£££ · Knightsbridge · Cited by 2 sources*
 
-Turkish cooking at Knightsbridge prices, a few steps from Harrods. Time Out has ranked it the best Turkish restaurant in London, a placing its menu advertises.
+```venue-card
+What to order: Mantı, or the sarma beyti
+Price: £40 to £70 a head
+Good value: The weekday set lunch
+Where: A few steps from Harrods
+Booking: ahead | On its site
+```
 
-The menu runs from **mezze** and **mantı** — the small lamb and beef dumplings under garlic yoghurt — to a charcoal grill of lamb fillet skewers, **adana**, lamb ribs and a mixed grill, and **sarma beyti**, minced lamb wrapped in lavash with halep sauce. There is a weekday set lunch.
+Turkish cooking at Knightsbridge prices. Time Out has ranked it the best Turkish restaurant in London, a placing its menu advertises.
 
-**Book** through its site.
+The menu runs from **mezze** and **mantı** — the small lamb and beef dumplings under garlic yoghurt — to a charcoal grill of lamb fillet skewers, **adana**, lamb ribs and a mixed grill, and **sarma beyti**, minced lamb wrapped in lavash with halep sauce.
 
 ---
 
@@ -369,11 +503,16 @@ Harden's lists three Turkish restaurants in London, all in the City.
 
 *££ · City of London · Cited by 2 sources · Harden's*
 
-A City group that Time Out calls **chic and contemporary**, with restaurants at Premier Place, Plantation Place, St Paul's, Bishopsgate and Finsbury Square, plus a sister restaurant, Olea Social, in Covent Garden.
+```venue-card
+What to order: Mezze, then a charcoal-grilled kebab
+Price: £15 to £35 a head
+Where: Premier Place, Plantation Place, St Paul's, Bishopsgate, Finsbury Square
+Booking: ahead | On its site
+```
 
-A Mediterranean menu with Turkish roots: a long mezze list, then **charcoal-grilled kebabs, lamb shish and fish**.
+A City group that Time Out calls **chic and contemporary**, with a sister restaurant, Olea Social, in Covent Garden.
 
-Book through its site.
+The menu is Mediterranean with Turkish roots: a long mezze list, then **kebabs, lamb shish and fish** from the charcoal grill.
 
 ### Leydi, City of London
 
@@ -383,9 +522,17 @@ Book through its site.
 
 *£££ · City of London · Cited by 2 sources · Harden's*
 
-Turkish cooking inside the **Hyde London City hotel**, at 15 Old Bailey. Chef Selin Kiazim, previously of Oklava, runs the kitchen.
+```venue-card
+What to order: Mezze spreads and mangal-grilled meat
+Price: £40 to £70 a head
+Opening times: Breakfast until late
+Weekend brunch: To 3pm; closes after it on Sunday
+Where: Hyde London City hotel, 15 Old Bailey
+```
 
-It opens from breakfast until late, with **mezze spreads** and **mangal-grilled meat and fish**. On Saturdays brunch runs until 3pm and the à la carte starts then; on Sundays brunch runs until 3pm and it then closes.
+Turkish cooking inside a hotel. Chef Selin Kiazim, previously of Oklava, runs the kitchen.
+
+The **mangal** grills fish as well as meat. On Saturdays the à la carte starts when brunch ends.
 
 Listed by Harden's.
 
@@ -393,12 +540,20 @@ Listed by Harden's.
 
 *££ · City of London · Cited by 1 source · Harden's*
 
+```venue-card
+What to order: Mezze, then grilled meat or fish
+Price: £15 to £35 a head
+Payment: Card only
+Where: 1 Finsbury Avenue, Broadgate
+Booking: ahead | Takes bookings
+```
+
 The third of Harden's three City Turkish rooms; no other source in this guide names it.
 
 ![Orange Baraka parasols over a planted terrace in front of the restaurant's glass frontage](../../assets/articles/best-turkish-restaurants-london/baraka.jpg)
 *Baraka's terrace.*
 
-Anatolian cooking at 1 Finsbury Avenue, Broadgate: a menu of **mezze, grilled meats and fish**. It takes bookings, and payment is by card only.
+The cooking is Anatolian.
 
 ---
 
@@ -412,11 +567,19 @@ Anatolian cooking at 1 Finsbury Avenue, Broadgate: a menu of **mezze, grilled me
 
 *£££ · Borough · books weeks ahead · Named by 4 new-opening guides, not yet by the Turkish lists*
 
-**A meyhane in the style of Istanbul and northern Cyprus**, upstairs at The Globe on Bedale Street, the building used as Bridget Jones's flat.
+```venue-card
+What to order: Rakı, and let the kitchen run it
+Price: £40 to £70 a head
+Age limit: 16 and over at dinner
+Access: Up stairs, not step-free
+Closed: 24 to 28 December 2026
+Where: The Globe, Bedale Street, 1 min from Borough Market
+Booking: hard | Opens 60 days ahead; no tables for walk-ins
+```
 
-A meyhane is a drinking house that feeds you, and the format is **long tables, rakı, and food that keeps arriving** — cold mezze first, then hot, then things off the grill, paced to the drinking rather than to a service. Order the rakı and let the kitchen run it.
+**A meyhane in the style of Istanbul and northern Cyprus**, upstairs in the building used as Bridget Jones's flat.
 
-**£££, and reservations open 60 days ahead.** It holds no tables for walk-ins, serves guests aged 16 and over at dinner, and is reached by stairs, so it is not step-free. It closes from 24 to 28 December 2026 and reopens on 29 December. It is a minute from Borough Market.
+A meyhane is a drinking house that feeds you, and the format is **long tables, rakı, and food that keeps arriving** — cold mezze first, then hot, then things off the grill, paced to the drinking rather than to a service. It reopens after Christmas on 29 December.
 
 Four independent guides name it, all as a *new restaurant* rather than as a Turkish one.
 
