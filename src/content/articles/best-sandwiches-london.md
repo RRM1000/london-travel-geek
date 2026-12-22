@@ -85,11 +85,16 @@ The classic is a **salt beef beigel on Brick Lane**, sold at four in the morning
 
 *£7.50 salt beef beigel · open 24 hours, every day*
 
+```venue-card
+What to order: Salt beef beigel with mustard and a gherkin
+Price: £7.50; smoked salmon and cream cheese £4.50
+Opening times: 24 hours, every day of the year
+Where: Brick Lane, the white shopfront
+```
+
 **The white shopfront.** Opened in 1974 by Asher Cohen after a falling-out with his brother, whose family still runs the shop a few doors down.
 
-The **salt beef beigel is £7.50**, with mustard and a gherkin, and the salt beef sandwich £8.50. Smoked salmon and cream cheese is £4.50.
-
-Open **twenty-four hours a day, every day of the year**.
+The salt beef sandwich is £8.50.
 
 ![Salt beef being carved behind a hot salt beef window, with beigels filled and waiting](../../assets/articles/best-sandwiches-london/beigel-bake-salt-beef.jpg)
 
@@ -97,11 +102,17 @@ Open **twenty-four hours a day, every day of the year**.
 
 ### The Beigel Shop, Brick Lane
 
+```venue-card
+What to order: A bacon beigel, or a rainbow one
+Opening times: 24 hours, every day
+Where: Brick Lane, the yellow shopfront
+```
+
 *Open 24 hours, every day*
 
 **The yellow shopfront**, which claims beigels have been sold at this address since **1855**.
 
-It closed in February 2024 and **reopened that June**, now run by the next generation. It sells rainbow beigels and **bacon** beigels.
+It closed in February 2024 and **reopened that June**, now run by the next generation.
 
 > **Which one?** Go by the colour, not the street number. White is Beigel Bake and strictly traditional; yellow is the Beigel Shop and sells bacon on a beigel.
 
@@ -109,9 +120,17 @@ It closed in February 2024 and **reopened that June**, now run by the next gener
 
 *£8 salt beef sandwich · also Goodge Street and Wardour Street*
 
-Home-cured salt beef carved to order. **Classic salt beef £8**, or £10 large; the **Reuben is £9.50**; ox tongue the same price as the beef.
+```venue-card
+What to order: Salt beef sandwich, or the Reuben
+Price: £8, £10 large; Reuben £9.50
+Opening times: Mon–Fri 7.30am–4pm, Sat 10am–3pm
+Closed: Sunday, except Wardour Street
+Where: 24–26 Leather Lane, EC1N 7SU; also Goodge Street and Wardour Street
+```
 
-**Leather Lane runs Monday to Friday 7.30am–4pm and Saturday 10am–3pm, closed Sunday**, at 24–26 Leather Lane, EC1N 7SU. **Wardour Street** (199 Wardour Street, W1F 8JP) goes to 8pm and is **the only branch open on a Sunday**, 11am–6.30pm. There is a third at **23 Goodge Street, W1T 2PL**, open to 6.30pm on Thursdays and Fridays.
+Home-cured salt beef carved to order. Ox tongue is the same price as the beef.
+
+**Wardour Street** (199 Wardour Street, W1F 8JP) goes to 8pm and is **the only branch open on a Sunday**, 11am–6.30pm. There is a third at **23 Goodge Street, W1T 2PL**, open to 6.30pm on Thursdays and Fridays.
 
 Leather Lane is the original, Wardour Street suits a Sunday or after 4pm, and Goodge Street is for north of Oxford Street.
 
@@ -123,13 +142,19 @@ Leather Lane is the original, Wardour Street suits a Sunday or after 4pm, and Go
 
 *Weekdays only · hot food 7am–2pm*
 
-A butcher's counter that describes itself as **the last butcher left in the City of London**, trading since 1983, with a salt beef baguette and pickles.
+```venue-card
+What to order: Salt beef baguette with pickles
+Price: £8.50, £10.50 large
+Opening times: Mon–Fri, hot food 7am–2pm
+Closed: Saturday and Sunday
+Where: 72 Watling Street, EC4M 9BJ · 2 min from Mansion House
+```
 
-**Monday to Friday only**, and the hot counter stops at 2pm; the butcher's counter itself runs 6am to 6pm. The baguette is **£8.50 regular, £10.50 large**, and mustard is 20p extra.
+A butcher's counter that describes itself as **the last butcher left in the City of London**, trading since 1983.
+
+The butcher's counter itself runs 6am to 6pm. Mustard is 20p extra.
 
 **There is a queue after midday.** Online ordering for collection through porterfordshotfood.co.uk skips it, but carries a **£20 minimum**, so it only works for a group.
-
-At **72 Watling Street, EC4M 9BJ**, two minutes from Mansion House.
 
 ![A salt beef baguette cut open, filled with hand-carved beef, yellow mustard and a whole gherkin laid along the length of it](../../assets/articles/best-sandwiches-london/porterford-butchers.jpg)
 
@@ -145,11 +170,20 @@ At **72 Watling Street, EC4M 9BJ**, two minutes from Mansion House.
 
 *19 Crouch Hill N4 4AP · £15.50–£16.50 · closed Mon–Tue*
 
+```venue-card
+What to order: Ham, Egg 'n' Chips, £15.95
+Price: £15.50 to £16.50
+Opening times: Wed–Fri noon–3pm, 6pm–11pm; Sat from 11am; Sun 11am–6pm
+Closed: Monday and Tuesday
+Where: 19 Crouch Hill, N4 4AP
+Booking: nobookings
+```
+
 ![A sandwich in a soft split bun filled with ham, shoestring fries, pickles and a soft egg](../../assets/articles/best-sandwiches-london/maxs-sandwich-shop.jpg)
 
 *The Ham, Egg 'n' Chips.*
 
-**"Ham, Egg 'n' Chips"** is slow-cooked ham hock, piccalilli, a fried egg, shoestring fries and malt vinegar mayo, **£15.95**. Other sandwiches are **This Is How We Spring Roll** at £15.50, **The Korean Gangster** at £16.50 and **Et Tu, Brute?** at £15.95.
+**"Ham, Egg 'n' Chips"** is slow-cooked ham hock, piccalilli, a fried egg, shoestring fries and malt vinegar mayo. Other sandwiches are **This Is How We Spring Roll** at £15.50, **The Korean Gangster** at £16.50 and **Et Tu, Brute?** at £15.95.
 
 > ⚠️ **Closed Monday and Tuesday.** Open Wednesday to Friday noon–3pm and 6pm–11pm, Saturday 11am–3.30pm and 5pm–11pm, and Sunday 11am–6pm. It shuts for three weeks at Christmas and two weeks in August, and does not take reservations.
 
@@ -157,17 +191,28 @@ At **72 Watling Street, EC4M 9BJ**, two minutes from Mansion House.
 
 *35 Marylebone Lane · trading since 1900*
 
-A fourth-generation family delicatessen that has been on Marylebone Lane **since 1900**, cutting sandwiches into triangles.
+```venue-card
+What to order: Egg mayonnaise with anchovy
+Known for: Sandwiches cut into triangles since 1900
+Where: 35 Marylebone Lane
+```
 
-**Egg mayonnaise with anchovy** is the order. The pastrami, cheese and pickle and the roast beef with mango chutney are the alternatives.
+A fourth-generation family delicatessen .
+
+The pastrami, cheese and pickle and the roast beef with mango chutney are the alternatives.
 
 ### Secret Sandwich Shop, Notting Hill
 
 *103 Talbot Road W11 2AT · around £8.80 · shuts at 3pm*
 
-Japanese-style **sando** on white Tokyo milk bread — soft, crustless, and cut to show the filling. The **egg salad** is the signature: egg front and centre, watercress, dijon and Kewpie mayo, about **£8.80**. **Crispy Greens** is green beans, avocado, pickles, cucumber, jalapeños and salt-and-vinegar McCoy's.
+```venue-card
+What to order: The egg salad sando
+Price: About £8.80
+Opening times: Until 3pm, seven days a week
+Where: 103 Talbot Road, W11 2AT · 5 min from Ladbroke Grove or Westbourne Park
+```
 
-**It closes at 3pm, seven days a week.** Ladbroke Grove or Westbourne Park, five minutes either way.
+Japanese-style **sando** on white Tokyo milk bread — soft, crustless, and cut to show the filling. The **egg salad** has egg front and centre, watercress, dijon and Kewpie mayo. **Crispy Greens** is green beans, avocado, pickles, cucumber, jalapeños and salt-and-vinegar McCoy's.
 
 ![A sando cut in two in a white takeaway box, crustless white bread around a filling of patty, avocado, tomato and egg, with a branded Kewpie sachet tucked in beside it](../../assets/articles/best-sandwiches-london/secret-sandwich-shop.jpg)
 
@@ -177,9 +222,16 @@ Japanese-style **sando** on white Tokyo milk bread — soft, crustless, and cut 
 
 *Abbot Street Car Park E8 3DP · £7.60 · daily 8am–3.30pm*
 
-A bakery first and a sandwich shop second. Order the **Egg, Chilli & Cheese**: pickled green chillies, spring onions and coriander on focaccia, **£7.60**, or £9.80 with bacon added.
+```venue-card
+What to order: Egg, Chilli & Cheese on focaccia
+Price: £7.60, £9.80 with bacon
+Opening times: Daily, 8am to 3.30pm
+Where: Abbot Street Car Park, E8 3DP; also Harringay and Highbury Fields
+```
 
-**It opens every day, 8am to 3.30pm.** The Dalston site is in a car park off Abbot Street. The other lunch options are a sweet potato and tofu sarnie, a fennel sausage and greens sarnie, a gorgonzola, cavolo and walnut sarnie, and a cheese toastie.
+A bakery first and a sandwich shop second. The **Egg, Chilli & Cheese** has pickled green chillies, spring onions and coriander.
+
+The other lunch options are a sweet potato and tofu sarnie, a fennel sausage and greens sarnie, a gorgonzola, cavolo and walnut sarnie, and a cheese toastie.
 
 Three sites: Dalston, **Harringay at 429 Green Lanes N4 1HA**, and a van at Highbury Fields. It is also a social enterprise that trains young people at risk.
 
@@ -191,25 +243,40 @@ Three sites: Dalston, **Harringay at 429 Green Lanes N4 1HA**, and a van at High
 
 *60 Dean Street, W1D 6AW · Old Spitalfields Market, E1 6EW*
 
+```venue-card
+What to order: Chicken katsu on brioche
+Price: £12; lobster roll £19
+Opening times: Soho Mon–Sat 11.30am–9pm, Sun 11am–8pm
+Seating: Ten seats in Soho, a counter in Spitalfields
+Where: 60 Dean Street, W1D 6AW; Old Spitalfields Market, E1 6EW
+Booking: walk-in | Walk-in only
+```
+
 ![A fried chicken sandwich in thick golden brioche, in a takeaway box beside a skewer of fried potato](../../assets/articles/best-sandwiches-london/crunch-fried-chicken.jpg)
 
 *Crunch's chicken katsu, on brioche.*
 
-Everything is built on a **golden brioche loaf** rather than bread: rich, sweet and closer to a bun than a sandwich. Order the **chicken katsu**: deep-fried breast, tonkatsu sauce and Japanese apple jam, the cheapest thing on the board at **£12**. The **lobster roll** is **£19**. Soho has ten seats and fast turnover; Spitalfields is a market counter.
+Everything is built on a **golden brioche loaf** rather than bread: rich, sweet and closer to a bun than a sandwich. The **chicken katsu** is deep-fried breast, tonkatsu sauce and Japanese apple jam, and the cheapest thing on the board. Soho has fast turnover.
 
-**Spitalfields opened in July 2022 and Soho in April 2025.** Soho runs Mon–Sat 11.30am–9pm and Sunday 11am–8pm; Spitalfields 11am–8pm. Both are walk-in only, and both deliver.
+**Spitalfields opened in July 2022 and Soho in April 2025.** Spitalfields runs 11am–8pm. Both deliver.
 
 ### Chatsworth Bakehouse, Crystal Palace
 
 *116 and 120a Anerley Road SE19 2AN · Wed–Sat only*
 
-Weekly limited-edition focaccia, run out of two units on Anerley Road that do different jobs.
+```venue-card
+What to order: The week's limited-edition focaccia
+Opening times: Wed–Fri 12.30–4pm, Sat 11am–4pm
+Closed: Sunday to Tuesday
+Where: 116 and 120a Anerley Road, SE19 2AN · 10 min from Crystal Palace or Anerley
+Booking: walk-in | At 116; order online to collect from 120a
+```
+
+Two units on Anerley Road do different jobs.
 
 **120a is the pre-order collection point.** You order online, you collect between **12.30pm and 4pm, Wednesday to Friday**, and on Saturdays it serves fresh slices straight from the oven **from 1pm**.
 
-**116 is the walk-in bakery**, two doors down from 120a, open **Wednesday to Friday 12.30–4pm and Saturday 11am–4pm.**
-
-**Closed Monday and Tuesday** either way. Crystal Palace or Anerley station, both about ten minutes.
+**116 is the walk-in bakery**, two doors down from 120a, and the hours above are its own.
 
 ---
 
@@ -219,7 +286,15 @@ Weekly limited-edition focaccia, run out of two units on Anerley Road that do di
 
 *£8 · Thursday to Saturday only*
 
-**A mix of cheeses, mostly Montgomery's cheddar**, with onions and leeks between two slices of Poilâne sourdough, for **£8**. Bill Oglethorpe started the stall in 2008 and makes the raclette himself in Bermondsey.
+```venue-card
+What to order: The toastie, mostly Montgomery's cheddar
+Price: £8
+Opening times: Thu–Fri 10am–5pm, Sat 9am–5pm
+Closed: Sunday to Wednesday
+Where: 1 Stoney Street, SE1 9AA
+```
+
+**A mix of cheeses, mostly Montgomery's cheddar**, with onions and leeks between two slices of Poilâne sourdough. Bill Oglethorpe started the stall in 2008 and makes the raclette himself in Bermondsey.
 
 **The raclette is a separate dish, not part of the toastie**: Ogleshield or London Raclette melted over potatoes, also £8.
 
@@ -229,13 +304,19 @@ Weekly limited-edition focaccia, run out of two units on Anerley Road that do di
 
 *Borough Market Kitchen · £11.50–£13.50 · closed Monday*
 
+```venue-card
+What to order: "The best one", slow-roast pork
+Price: £11.50 to £13.50
+Opening times: Tue–Sat 10am–5pm, Sun 10am–4pm
+Closed: Monday
+Where: Borough Market Kitchen, Winchester Walk, SE1 9AG
+```
+
 Thirty seconds from Kappacasein, with three sandwiches:
 
 * **"The best one"**, £13.50 — slow-roast free-range pork with honey truffle parm mayo, fennel and apple slaw, peperoncini sott'olio, salsa verde and 30-month aged parmesan.
 * **Honey Truffle Parm**, £12.50.
 * **"The veggie one"**, £11.50 — smoked pulled oyster mushroom.
-
-**Tuesday to Saturday 10am–5pm, Sunday 10am–4pm, closed Monday.** At Borough Market Kitchen, Winchester Walk, SE1 9AG.
 
 ---
 
@@ -246,6 +327,12 @@ Thirty seconds from Kappacasein, with three sandwiches:
 ### St John Bread and Wine, Spitalfields
 
 *94–96 Commercial Street E1 6LZ · lunch from noon, daily*
+
+```venue-card
+What to order: The bacon sandwich, when it is on
+Opening times: Daily from noon; supper 5.30pm weekdays, 6pm weekends
+Where: 94–96 Commercial Street, E1 6LZ
+```
 
 Fergus Henderson's **bacon sandwich** on soft white bread.
 
@@ -259,19 +346,27 @@ Fergus Henderson's **bacon sandwich** on soft white bread.
 
 *156–158 Great Suffolk Street SE1 1PE · daily 7.30am–3pm*
 
-Family-run since 1982, founded by Terry and now run by his son **Austin**. Go for the bacon and sausage sandwiches; there is also a Terry's Breakfast Burger.
+```venue-card
+What to order: Bacon or sausage sandwich
+Opening times: Daily 7.30am–3pm, kitchen until 2.30pm
+Where: 156–158 Great Suffolk Street, SE1 1PE · 5 min from Borough or Southwark
+```
 
-**The kitchen stops at 2.30pm even though the room stays open until 3.**
+Family-run since 1982, founded by Terry and now run by his son **Austin**. There is also a Terry's Breakfast Burger.
 
-Bread is from **St John Bakery**, coffee from **Monmouth**, and produce from Davies Bakery in Bermondsey. It trades as Terry's Bar & Grill in the evening, bookable through OpenTable. Borough or Southwark, five minutes.
+Bread is from **St John Bakery**, coffee from **Monmouth**, and produce from Davies Bakery in Bermondsey. It trades as Terry's Bar & Grill in the evening, bookable through OpenTable.
 
 ### Scotti's Snack Bar, Clerkenwell
 
 *Clerkenwell Green · open since 1967*
 
-Known for a **chicken escalope sandwich** thick enough to need two hands, and egg and bacon rolls.
+```venue-card
+What to order: Chicken escalope sandwich
+Known for: Black-cab drivers, since 1967
+Where: Clerkenwell Green · 5 min from Farringdon
+```
 
-**It has been on Clerkenwell Green since 1967** and is a regular stop for London's black-cab drivers. Farringdon is five minutes away.
+The **escalope sandwich** is thick enough to need two hands. Egg and bacon rolls are the other order.
 
 ---
 
@@ -281,9 +376,18 @@ Known for a **chicken escalope sandwich** thick enough to need two hands, and eg
 
 *26–29 Dean Street · closed Sundays*
 
-**The smoked eel sandwich** — toasted bread, horseradish cream, pickled onion — is **£18.50**, made in Jeremy Lee's restaurant kitchen.
+```venue-card
+What to order: The smoked eel sandwich
+Price: £18.50
+Opening times: Mon–Sat, noon to 2.30pm and 5pm to 10pm
+Closed: Sunday
+Where: 26–29 Dean Street, W1D 3LL
+Booking: walk-in | At the bar, for the sandwich
+```
 
-**Lunch is noon to 2.30pm and dinner 5pm to 10pm, Monday to Saturday, closed Sunday.** The bar is the cheap way in: you can have the sandwich there without booking a table. 26–29 Dean Street, W1D 3LL.
+**The smoked eel sandwich** — toasted bread, horseradish cream, pickled onion — is made in Jeremy Lee's restaurant kitchen.
+
+The bar is the cheap way in.
 
 ![The black frontage of Quo Vadis on Dean Street](../../assets/articles/best-sandwiches-london/quo-vadis.jpg)
 
@@ -293,17 +397,31 @@ Known for a **chicken escalope sandwich** thick enough to need two hands, and eg
 
 *18–20 Bedford Hill SW12 9RG · £16.50 · walk-in only*
 
-The **fish sando** — panko-fried fish on shokupan with house tonkatsu sauce, Japanese mayo, fukujinzuke daikon and togarashi, **£16.50** — at an Antipodean café open since 2012.
+```venue-card
+What to order: The fish sando
+Price: £16.50
+Good to know: Card only
+Where: 18–20 Bedford Hill, SW12 9RG · 5 min from Balham
+Booking: walk-in | No bookings, first come first served
+```
+
+The **fish sando** — panko-fried fish on shokupan with house tonkatsu sauce, Japanese mayo, fukujinzuke daikon and togarashi — at an Antipodean café open since 2012.
 
 **The fish changes**, so ask; red snapper is one option.
 
-**No bookings**, first come first served, and the host tells you the wait when you arrive. **Card only.** Balham station is five minutes.
+The host tells you the wait when you arrive.
 
 ### Billingsgate Market Café, Poplar
 
 *Trafalgar Way · very early morning only · closing by 2028*
 
-A **bacon and scallop roll** in a market traders' café, where the scallops come off the floor downstairs. Go before the fish market shuts for the day.
+```venue-card
+What to order: Bacon and scallop roll
+Opening times: Very early morning only
+Where: Trafalgar Way, Poplar
+```
+
+A market traders' café, where the scallops come off the floor downstairs. Go before the fish market shuts for the day.
 
 > ⚠️ **Billingsgate is due to leave Poplar.** Traders stay until at least 2028, then move to Albert Island in the Royal Docks, subject to a Parliamentary bill. The London Fish Merchants Association says around 90% of traders intend to carry on somewhere else.
 
@@ -313,13 +431,26 @@ A **bacon and scallop roll** in a market traders' café, where the scallops come
 
 ### Sam Sandwiches, Shepherd's Bush
 
+```venue-card
+What to order: Sam's Special, with chips inside
+Good for: Halal
+Where: 9 Shepherd's Bush Market
+```
+
 *9 Shepherd's Bush Market*
 
-**"Sam's Special"** — an Algerian street sandwich with merguez, kofte, egg, salad and **chips inside it**. Halal and enormous.
+**"Sam's Special"** — an Algerian street sandwich with merguez, kofte, egg, salad and chips. It is enormous.
 
 ### Mr Falafel, Shepherd's Bush
 
 *Units T4/T5, New Shepherd's Bush Market W12 8LH · £8–£9.75*
+
+```venue-card
+What to order: The classic falafel wrap
+Price: £8 to £9.75
+Good for: Vegetarians, with cauliflower and potato versions
+Where: Units T4/T5, New Shepherd's Bush Market, W12 8LH
+```
 
 ![A falafel wrap in flatbread held in one hand, filled with salad, pickles and red cabbage](../../assets/articles/best-sandwiches-london/mr-falafel.jpg)
 
@@ -333,19 +464,29 @@ You can order ahead through Deliveroo rather than queue. A few minutes from Sam 
 
 ### Bánh, Dalston
 
+```venue-card
+What to order: Bánh mì, from char siu pork to pork belly
+Where: Kingsland Road
+```
+
 *Kingsland Road*
 
-Six **bánh mì** on the menu — char siu pork, pâté, pork belly — on the stretch of Kingsland Road that has been London's Vietnamese quarter for decades.
+Six **bánh mì** on the menu — char siu pork, pâté, pork belly — on the stretch of road that has been London's Vietnamese quarter for decades.
 
 ### Shree Krishna Vada Pav, Harrow
 
 *57 Station Road, Harrow HA1 2TY · 100% vegetarian*
 
+```venue-card
+What to order: Vada pav
+Opening times: Mon–Thu 10am–9pm, Fri–Sat 9am–9.30pm, Sun 9am–9pm
+Good for: Vegetarians, 100% vegetarian
+Where: 57 Station Road, Harrow, HA1 2TY · 5 min from Harrow-on-the-Hill
+```
+
 **Vada pav**: a spiced potato filling fried in gram-flour batter, served in a bap with a fried green chilli and three chutneys, from Maharashtra.
 
-**Everything is vegetarian.** It has grown from one Harrow shop into a chain of fifteen-plus branches, including Wembley, Tooting, Croydon, Southall, Ilford, Vauxhall and Eastcastle Street in central London. The Harrow original is the one worth the trip.
-
-**Monday to Thursday 10am–9pm, Friday and Saturday 9am–9.30pm, Sunday 9am–9pm.** Harrow-on-the-Hill is five minutes' walk.
+It has grown from one Harrow shop into a chain of fifteen-plus branches, including Wembley, Tooting, Croydon, Southall, Ilford, Vauxhall and Eastcastle Street in central London. The Harrow original is the one worth the trip.
 
 ---
 
