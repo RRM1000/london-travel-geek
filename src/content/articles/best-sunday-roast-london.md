@@ -188,7 +188,7 @@ Three plated roasts with roast potatoes, hispi cabbage and gravy: **dry-aged Hig
 
 ### The Marksman, Hackney
 
-*££ · Bethnal Green · Cited by 2 sources · #23, Estrella Damm Top 50 Gastropubs 2026*
+*£££ · Bethnal Green · Cited by 2 sources · #23, Estrella Damm Top 50 Gastropubs 2026*
 
 ```venue-card
 What to order: Beef rump, then the honey tart

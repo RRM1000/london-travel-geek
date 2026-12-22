@@ -441,7 +441,7 @@ Suadero is Mexico City-style confit beef. The other tacos are courgette and bean
 
 ### Taca Tacos — Deptford and Peckham
 
-*£ · market yard and sit-down · Cited by 2 sources*
+*££ · market yard and sit-down · Cited by 2 sources*
 
 ```venue-card
 What to order: Six-hour beef birria taco

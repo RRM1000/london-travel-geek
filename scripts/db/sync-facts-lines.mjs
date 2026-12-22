@@ -7,6 +7,8 @@
 //   the price band   from places.price_band
 //   the place        the part after the price: attributes "Facts Line".place, else the nearest station (with --place)
 //   the hours        the part that holds a time of day: attributes "Facts Line".hours
+//   the walk         the part that says how far the station is: attributes "Facts Line".walk
+//   the postcode     wherever one is printed: places.postcode
 //
 //   node scripts/db/sync-facts-lines.mjs <guide> "<Venue>" ["<Venue>" ...] [--place] [--write]
 //
@@ -29,9 +31,9 @@ let changed = 0, failed = 0;
 
 for (const venue of venues) {
   const { rows: [row] } = await client.query(
-    `select id, name, price_band, nearest_station, attributes->'Facts Line' as line from places
+    `select id, name, price_band, postcode, nearest_station, attributes->'Facts Line' as line from places
      where lower(name) = lower($1) and duplicate_of is null and category <> 'hotel' order by recommended desc, id limit 1`, [venue]);
-  const h = lines.findIndex((l) => /^#{2,3} /.test(l) && l.replace(/^#+ (\d+\. )?/, "").toLowerCase().startsWith(venue.toLowerCase()));
+  const h = lines.findIndex((l) => /^#{2,3} /.test(l) && l.replace(/^#+ (\d+\. )?/, "").toLowerCase().replace(/^the /, "").startsWith(venue.toLowerCase().replace(/^the /, "")));
   const end = lines.findIndex((l, i) => i > h && /^#{1,3} /.test(l));
   // A photo caption is italic too: the facts line is the one with separators.
   const at = h < 0 ? -1 : lines.findIndex((l, i) => i > h && (end < 0 || i < end) && /^\*[^*].* · .*\*$/.test(l.trim()));
@@ -46,6 +48,11 @@ for (const venue of venues) {
     const t = parts.findIndex((p) => !p.includes("](") && /\b(noon|midnight|\d{1,2}(\.\d\d)?(am|pm))\b/.test(p));
     if (t >= 0) parts[t] = row.line.hours;
   }
+  if (row.line?.walk) {
+    const w = parts.findIndex((p) => / min(utes?)? from /.test(p));
+    if (w >= 0) parts[w] = row.line.walk;
+  }
+  if (row.postcode) parts.forEach((p, i) => { if (!p.includes("](")) parts[i] = p.replace(/\b[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}\b/, row.postcode); });
   const next = `*${parts.join(" · ")}*`;
   if (next === lines[at].trim()) { console.log(`  = ${venue}`); continue; }
   console.log(`  ${venue}\n    - ${lines[at].trim().slice(0, 150)}\n    + ${next.slice(0, 150)}`);

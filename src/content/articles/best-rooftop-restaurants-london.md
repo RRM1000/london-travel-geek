@@ -343,7 +343,7 @@ The cooking is contemporary British and charcoal-led, with responsibly sourced f
 
 ### The Marksman, Hackney Road
 
-*££ · Hackney Road · first-floor terrace, 254 Hackney Road E2 7SB · #3 of 15, Time Out · [its site](https://www.marksmanpublichouse.com/)*
+*£££ · Hackney Road · first-floor terrace, 254 Hackney Road E2 7SJ · #3 of 15, Time Out · [its site](https://www.marksmanpublichouse.com/)*
 
 ```venue-card
 What to order: Cocktails and the snack menu

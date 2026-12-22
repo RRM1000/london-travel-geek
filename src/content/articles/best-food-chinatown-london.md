@@ -67,7 +67,7 @@ faq:
 
 ### Noodle Inn
 
-*£ · 4–6 Old Compton Street · no bookings at this branch · [the venue's site](https://noodleinn.com/locations/)*
+*££ · 4–6 Old Compton Street · no bookings at this branch · [the venue's site](https://noodleinn.com/locations/)*
 
 ```venue-card
 What to order: Biang biang noodles in chilli oil

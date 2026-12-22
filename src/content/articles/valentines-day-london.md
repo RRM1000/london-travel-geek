@@ -65,7 +65,7 @@ London's oldest restaurant, trading since **1798**. Order the **steak and kidney
 
 ### Sketch, Mayfair
 
-*££££ · 9 Conduit Street, W1S 2XG · three minutes from Oxford Circus*
+*££££ · 9 Conduit Street, W1S 2XG · six minutes from Oxford Circus*
 
 Four restaurants behind one door. **The Gallery**, rebuilt in yellow and copper by Yinka Shonibare and India Mahdavi in 2022, is the one for a date; the **Lecture Room & Library** upstairs is the three-Michelin-star room. The egg-shaped lavatory pods are in the East Bar, which takes walk-ins. **Book the specific room**: weeks ahead for the Gallery, months for the Lecture Room.
 

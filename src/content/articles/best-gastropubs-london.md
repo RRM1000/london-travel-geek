@@ -247,7 +247,7 @@ Michelin's inspectors mention the chicken and leek pie and the ham, egg and chip
 
 ### The Marksman, Hackney — St John alumni, and a brown butter tart
 
-*££ · Hackney Road · Cited by 11 sources · #23, Estrella Damm Top 50 Gastropubs 2026 · #5 of 50, Evening Standard · #10 of 20, Time Out · [the pub's site](https://www.marksmanpublichouse.com/)*
+*£££ · Hackney Road · Cited by 11 sources · #23, Estrella Damm Top 50 Gastropubs 2026 · #5 of 50, Evening Standard · #10 of 20, Time Out · [the pub's site](https://www.marksmanpublichouse.com/)*
 
 ```venue-card
 What to order: Brown butter and honey tart
