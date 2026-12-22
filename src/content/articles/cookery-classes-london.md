@@ -60,7 +60,17 @@ heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/"
 
 *Pasta Master £75 · 2 hours · 18+ · <a href="https://jamieolivercookeryschool.com/cooking-classes/pasta-master/" target="_blank" rel="noopener">Book on the school's site</a>*
 
-In the **Pasta Master** you make pasta dough from scratch, roll it with a pasta machine and cut it into tagliatelle, farfalle and vermicelli. You then learn three simple sauces and cook a creamy mushroom one, and sit down at the chef's table to eat the pasta with a rocket and radicchio salad. A glass of bubbles on arrival, or tea or coffee before noon, is included, and you can buy other drinks. You work in pairs, and if you book alone you may be paired with another guest. You can eat at the chef's table or box your pasta to take home, and a digital recipe pack comes with the class. Spectators are not allowed and there is no waiting area for friends. The class takes over-18s, and 15 to 17-year-olds can come with an adult who is also taking part. It is not suitable for gluten-free diets.
+```venue-card
+What you make: Tagliatelle, farfalle and a mushroom sauce
+Price: Pasta Master £75
+Takes: 2 hours
+Group size: Up to 18 at Islington, 48 at Oxford Street
+Good to know: 18 and over, or 15 to 17 with an adult; not gluten-free
+Where: 160 Holloway Road, N7 8DD; John Lewis, Oxford Street
+Button: Book a class | https://jamieolivercookeryschool.com/cooking-classes/pasta-master/
+```
+
+In the **Pasta Master** you make pasta dough from scratch, roll it with a pasta machine and cut it into tagliatelle, farfalle and vermicelli. You then learn three simple sauces and cook a creamy mushroom one, and sit down at the chef's table to eat the pasta with a rocket and radicchio salad. A glass of bubbles on arrival, or tea or coffee before noon, is included, and you can buy other drinks. You work in pairs, and if you book alone you may be paired with another guest. You can eat at the chef's table or box your pasta to take home, and a digital recipe pack comes with the class. Spectators are not allowed and there is no waiting area for friends. Adults bringing 15 to 17-year-olds must take part too.
 
 The school has two London kitchens. **Islington** is at 160 Holloway Road, N7 8DD, inside Jamie Oliver's head office, for up to 18 people; Holloway Road station is the closest. **Oxford Street** is on the third floor of John Lewis, with two classrooms and a communal dining area for groups of up to 48. For less time, the **Hand-Shaped Fresh Pasta** class is £60 for 1½ hours, cooking and dining included. For more, **The Complete Guide to Pasta** is £190 for 5 hours. You get a full refund or a free reschedule with at least 7 days' notice.
 
@@ -71,7 +81,16 @@ The school has two London kitchens. **Islington** is at 160 Holloway Road, N7 8D
 
 *1 Day Pasta Workshop £180 · 10am to 4pm · <a href="https://www.caldesi.com/caldesi-italian-restaurants-and-cookery-schools/la-cucina-caldesi-italian-cookery-school/" target="_blank" rel="noopener">See classes on the school's site</a>*
 
-**4 Cross Keys Close, W1U 2DG**, about 400 metres from Bond Street station. Over six hours you make long, coloured, shaped and stuffed pasta, learn sauces to go with them and make soft gnocchi. The sample menu, which changes with the season, includes a lasagne, a mushroom and mascarpone pasta roll, large spinach and ricotta ravioli and cacio e pepe bucatini. You make lunch together and eat it with wine, and there is plenty to take home, including the school's oven-baked pasta. The price includes coffee and a croissant on arrival, two drinks with the meal, an apron to keep and a recipe pack emailed afterwards. The minimum age on its courses is 6. A course can move to another date up to 28 days before for a £10 fee; inside 28 days you can send someone else in your place but not rebook.
+```venue-card
+What you make: Coloured, shaped and stuffed pasta, and gnocchi
+Price: 1 Day Pasta Workshop £180
+Takes: 10am to 4pm
+Children: From age 6
+Where: 4 Cross Keys Close, W1U 2DG · Bond Street
+Button: See the classes | https://www.caldesi.com/caldesi-italian-restaurants-and-cookery-schools/la-cucina-caldesi-italian-cookery-school/
+```
+
+Bond Street station is about 400 metres away. Over six hours you make long, coloured, shaped and stuffed pasta, learn sauces to go with them and make soft gnocchi. The sample menu, which changes with the season, includes a lasagne, a mushroom and mascarpone pasta roll, large spinach and ricotta ravioli and cacio e pepe bucatini. You make lunch together and eat it with wine, and there is plenty to take home, including the school's oven-baked pasta. The price includes coffee and a croissant on arrival, two drinks with the meal, an apron to keep and a recipe pack emailed afterwards. A course can move to another date up to 28 days before for a £10 fee; inside 28 days you can send someone else in your place but not rebook.
 
 For an evening, the **Make Ravioli like my Nonna** class is £85 for two hours: you make tagliatelle and spinach and ricotta ravioli, then sit down and eat them with wine. Our [Marylebone area guide](/articles/marylebone-area-guide/) covers the neighbourhood.
 
@@ -79,21 +98,52 @@ For an evening, the **Make Ravioli like my Nonna** class is £85 for two hours: 
 
 *Cookery classes £145 · about 3½ hours · <a href="https://www.foodat52.co.uk/products/indian-street-feast-cookery-class-new" target="_blank" rel="noopener">Book the Indian Street Feast</a>*
 
-**96 Central Street, EC1V 8AJ**, a 10-minute walk from Old Street. You cook in a group and then eat what you have made, with red or white wine and soft drinks included in the price. The **Indian Street Feast** menu is pani puri with a chickpea stuffing and herb water, handmade chapatis, saag paneer, curry leaf chicken or cauliflower and cumin pilau rice. Public classes have up to 12 people, and the school provides the ingredients, drinks, equipment and apron; you bring flat comfortable shoes. The Indian Street Feast runs on Friday 22 January 2027 from 6pm to 9:30pm, and on Saturday 13 March and 3 July from 4pm to 7:30pm and 8 May from 11am to 2:30pm. Anyone can come alone from 18, and children aged 8 to 17 must come with a paying adult. Payment is in full at booking and refunds are not given; the date can be changed free more than 28 days ahead, for £25 a person from 28 to 14 days, and not at all inside 14 days, though you can send someone else. The Indian, French, Vietnamese, Mexican and fish and seafood classes start at £145. The **Authentic Italian Pasta Masterclass** comes in two lengths, £115 for 2½ hours or £175 for 5 hours, and finishes with a chocolate torta. The school describes the feel as a dinner party rather than a classroom.
+```venue-card
+What you make: Pani puri, chapatis and saag paneer
+Price: £145
+Takes: About 3½ hours
+Group size: Up to 12
+Children: Ages 8 to 17 with a paying adult
+Where: 96 Central Street, EC1V 8AJ · 10 min from Old Street
+Button: Book the Indian Street Feast | https://www.foodat52.co.uk/products/indian-street-feast-cookery-class-new
+```
+
+You cook in a group and then eat what you have made, with red or white wine and soft drinks included in the price. The **Indian Street Feast** menu is pani puri with a chickpea stuffing and herb water, handmade chapatis, saag paneer, curry leaf chicken or cauliflower and cumin pilau rice. The school provides the ingredients, drinks, equipment and apron; you bring flat comfortable shoes. The Indian Street Feast runs on Friday 22 January 2027 from 6pm to 9:30pm, and on Saturday 13 March and 3 July from 4pm to 7:30pm and 8 May from 11am to 2:30pm. Anyone can come alone from 18. Payment is in full at booking and refunds are not given; the date can be changed free more than 28 days ahead, for £25 a person from 28 to 14 days, and not at all inside 14 days, though you can send someone else. The Indian, French, Vietnamese, Mexican and fish and seafood classes start at £145. The **Authentic Italian Pasta Masterclass** comes in two lengths, £115 for 2½ hours or £175 for 5 hours, and finishes with a chocolate torta. The school describes the feel as a dinner party rather than a classroom.
 
 ### Leiths Culinary Masterclasses — Wendell Road, W12
 
 *£210 including VAT · 10am to 2.30pm · <a href="https://leiths.com/culinary-masterclasses/culinary-masterclass-pasta-skills/" target="_blank" rel="noopener">Book on Leiths' site</a>*
 
-**16–20 Wendell Road, W12 9RT.** Stamford Brook is a 15-minute walk and Goldhawk Road 20 minutes. Leiths teaches professional cooks, and its one-day masterclasses use the same techniques for home cooks. The masterclasses are **Pasta Skills** (dough, rolling, filling and sauces), **Pastry Skills** (sablé pastry and puff pastry), **Bakery Skills** (pastry and cakes), **Fish Skills** and **Knife Skills** (jointing poultry and filleting fish). Classes run in small groups with the ingredients weighed out for you. The class starts at 10am, cooking ends about 1.45pm, and you eat lunch with the others. The day ends at 2.30pm. The washing-up is done for you. Booking two places on one masterclass takes 20% off. Arrival is from 9.30am. Wear long trousers, a long-sleeved top and closed, flat-soled shoes, and bring a container for food to take home.
+```venue-card
+What you make: Pasta, pastry, bakery, fish or knife skills
+Price: £210 including VAT
+Takes: 10am to 2.30pm, with lunch
+Good to know: Two places take 20% off
+Where: 16–20 Wendell Road, W12 9RT · 15 min from Stamford Brook
+Button: Book a class | https://leiths.com/culinary-masterclasses/culinary-masterclass-pasta-skills/
+```
+
+Goldhawk Road is a 20-minute walk. Leiths teaches professional cooks, and its one-day masterclasses use the same techniques for home cooks. The masterclasses are **Pasta Skills** (dough, rolling, filling and sauces), **Pastry Skills** (sablé pastry and puff pastry), **Bakery Skills** (pastry and cakes), **Fish Skills** and **Knife Skills** (jointing poultry and filleting fish). Classes run in small groups with the ingredients weighed out for you. Cooking ends about 1.45pm, and you eat lunch with the others. The washing-up is done for you. The discount is for two places on one masterclass. Arrival is from 9.30am. Wear long trousers, a long-sleeved top and closed, flat-soled shoes, and bring a container for food to take home.
 
 ## Smaller studios
 
 ### Cook and Craft Collective — Islington
 
-*Pork pie £60 · 3 hours · small group · 4.9 from 18 reviews · <a href="https://www.getyourguide.com/activity/-t608869?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a> or <a href="https://cookandcraftcollective.com/products/byob-pork-pie-workshop" target="_blank" rel="noopener">on the studio's site</a>*
+*Pork pie £60 · 3 hours · small group · 4.9 from 18 reviews · <a href="https://cookandcraftcollective.com/products/byob-pork-pie-workshop" target="_blank" rel="noopener">on the studio's site</a>*
 
-**Tradestars Islington, 4–10 North Road, N7 9EY**, 400 metres from Caledonian Road station. JoJo or her team show you how to make the pastry, choose your fillings and assemble **pork pies**, and you eat a warm one from the oven with a drink of your choice. You bring your own bottle, or soft drinks. A booking cannot be refunded; Cook and Craft issues a voucher for the same price or lets you reschedule.
+```venue-card
+What you make: A pork pie, eaten warm
+Price: £60
+Takes: 3 hours, in a small group
+Rating: 4.9 from 18 reviews on GetYourGuide
+Good to know: No refunds; a voucher or a new date instead
+Where: Tradestars Islington, 4–10 North Road, N7 9EY · Caledonian Road
+Button: Book on the studio's site | https://cookandcraftcollective.com/products/byob-pork-pie-workshop
+```
+
+**Tickets:** <a href="https://www.getyourguide.com/activity/-t608869?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>
+
+It is 400 metres from Caledonian Road station. JoJo or her team show you how to make the pastry, choose your fillings and assemble **pork pies**, and you eat a warm one from the oven with a drink of your choice. You bring your own bottle, or soft drinks. A booking cannot be refunded; Cook and Craft issues a voucher for the same price or lets you reschedule.
 
 ![A single pork pie with a crimped golden crust on a white plate](../../assets/articles/cookery-classes-london/pork-pie.jpg)
 *A pork pie. Photo: [Palladian](https://commons.wikimedia.org/wiki/File:Pork_pie_on_plate.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
@@ -104,7 +154,17 @@ The studio's **pizza class** is £45 for 2½ hours, rated 4.3 from 32 reviews on
 
 ### Scone Workshop and Afternoon Tea — near Camden Market
 
-*£29 · 1 hour · 4.9 from 1,236 reviews · <a href="https://www.getyourguide.com/activity/-t826151?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+*£29 · 1 hour · 4.9 from 1,236 reviews*
+
+```venue-card
+What you make: Scones, with tea, jam and cream
+Price: £29
+Takes: 1 hour
+Rating: 4.9 from 1,236 reviews on GetYourGuide
+Where: A short walk from Camden Market
+```
+
+**Tickets:** <a href="https://www.getyourguide.com/activity/-t826151?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>
 
 You bake **traditional British scones** a short walk from Camden Market, with a cup of English tea while you work, and eat them warm from the oven with jam and cream. It is the cheapest class on this page and by far the most reviewed. Our [Camden area guide](/articles/camden-area-guide/) has what to do afterwards.
 
@@ -113,13 +173,33 @@ You bake **traditional British scones** a short walk from Camden Market, with a 
 
 ### Pasta-Making Classes with Unlimited Prosecco and Antipasti
 
-*£50 · 2 hours · 4.9 from 40 reviews · <a href="https://www.getyourguide.com/activity/-t1198349?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+*£50 · 2 hours · 4.9 from 40 reviews*
+
+```venue-card
+What you make: Fresh pasta
+Price: £50
+Takes: 2 hours
+Rating: 4.9 from 40 reviews on GetYourGuide
+Included: Unlimited Prosecco or soft drinks, and antipasti
+Where: A Pasta Evangelists restaurant
+```
+
+**Tickets:** <a href="https://www.getyourguide.com/activity/-t1198349?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>
 
 Two hours making fresh pasta in a **Pasta Evangelists restaurant**, with unlimited Prosecco or soft drinks and antipasti. It is the cheapest of the pasta classes here.
 
 ### Indian Cooking Masterclass with Food Shop Visit
 
-*£89 · 2½ hours · small group · 5.0 from 6 reviews · <a href="https://www.getyourguide.com/activity/-t1044904?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>*
+*£89 · 2½ hours · small group · 5.0 from 6 reviews*
+
+```venue-card
+What you make: Indian dishes, after a food shop visit
+Price: £89
+Takes: 2½ hours, in a small group
+Rating: 5.0 from 6 reviews on GetYourGuide
+```
+
+**Tickets:** <a href="https://www.getyourguide.com/activity/-t1044904?partner_id=WWP7I0R&amp;cmp=cookery-classes-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Book on GetYourGuide</a>
 
 You cook authentic Indian dishes with a professional chef, and the class includes a visit to a local Indian food shop and blending spices, then you eat the meal together. For a ready-made meal afterwards, see our [best Indian restaurants in London](/articles/best-indian-restaurants-london/).
 
