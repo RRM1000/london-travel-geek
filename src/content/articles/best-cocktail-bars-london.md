@@ -355,6 +355,7 @@ Price: £££
 Dalston: 510b Kingsland Road, E8, Tuesday to Sunday
 Soho: 13 Manette Street, W1D, every day from the afternoon
 What to eat: Oysters with champagne, in Soho
+Where: Dalston and Soho
 ```
 
 ![A pink drink over one large ice cube with a raspberry on top, on a Three Sheets napkin next to a black menu on a marble counter](../../assets/articles/best-cocktail-bars-london/three-sheets-cocktail.jpg)
