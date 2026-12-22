@@ -1,7 +1,7 @@
 ---
 title: "The Best Barbecue in London, Cross-Referenced Across Every Major List"
 seoTitle: "Best Barbecue London 2027: Ranked Across Major Lists"
-description: "Fifteen independent sources and no judged award: what each London smokehouse cooks, and when they are shut."
+description: "Sixteen independent sources and no judged award: what each London smokehouse cooks, and when they are shut."
 heroImage: "../../assets/articles/best-barbecue-london/smokestak-hero.jpg"
 heroImageAlt: "A tray of sliced beef brisket with a black bark and a pink smoke ring, glazed pork ribs and pulled pork, with pickles and a pot of sauce on a wooden table"
 publishedAt: 2026-09-08
@@ -15,7 +15,7 @@ tags: [restaurants, barbecue, American restaurants, dining, Shoreditch]
 draft: false
 faq:
   - q: "What is the best barbecue in London?"
-    a: "Smokestak in Shoreditch, by a distance — nine of the fifteen independent sources in this pass name it, more than anything else. Its beef brisket is smoked over English oak for twelve to fourteen hours overnight and served in a sweet bun. Acme Fire Cult in Dalston is second at seven and cooks mostly vegetables."
+    a: "Smokestak in Shoreditch, by a distance — nine of the sixteen independent sources name it, more than anything else. Its beef brisket is smoked over English oak for twelve to fourteen hours overnight and served in a sweet bun. Acme Fire Cult in Dalston is second at seven and cooks mostly vegetables."
   - q: "Is there an award for the best barbecue in the UK?"
     a: "Not for restaurants. The British BBQ Society is real but judges competition cook teams rather than places you can eat at, and publishes no dated restaurant results. Grillstock, the other name people remember, ceased trading in 2018. Smokestak holds a Michelin Bib Gourmand, but that is one venue's award, not a barbecue prize."
   - q: "Where do I get proper Texas brisket in London?"
@@ -33,7 +33,7 @@ faq:
 There is no judged award for London barbecue: **the British BBQ Society judges competition cook teams, not restaurants**, and Grillstock, the other name people remember, ceased trading in 2018.
 
 > 💡 **The Short Version.**
-> - **The most cited:** **Smokestak** in Shoreditch (nine of fifteen sources), brisket smoked overnight over English oak. The room is dark and loud.
+> - **The most cited:** **Smokestak** in Shoreditch (nine of sixteen sources), brisket smoked overnight over English oak. The room is dark and loud.
 > - **Vegetables first:** **Acme Fire Cult** (seven sources), opposite the 40FT brewery taproom in Dalston. Closed Monday; it takes bookings.
 > - **The Texan:** **Texas Joe's** by London Bridge, Hill Country barbecue, **closed Sunday and Monday**. Lunch is Thursday and Friday only.
 > - **Time Out's number one:** **Cue Point** in Notting Hill, Afghan flavours cooked through Texan technique. Open Tuesday to Sunday, takes bookings, fully halal.
@@ -83,7 +83,7 @@ Booking: walk-in | Or online, for up to six
 
 *Smokestak's brisket, with ribs and pulled pork.*
 
-**Nine of fifteen sources name it**, and it holds a Michelin Bib Gourmand, a general award rather than a barbecue one.
+**Nine of sixteen sources name it**, and it holds a Michelin Bib Gourmand, a general award rather than a barbecue one.
 
 **The beef brisket** is smoked overnight for twelve to fourteen hours over English oak, then served in a slightly sweet, pillowy bun — moist and smoky rather than dry and bark-heavy.
 
@@ -138,7 +138,7 @@ Booking: walk-in
 ```venue-card
 What to order: Brisket burnt ends with torshi pickles
 Price: £15 to £30 a head
-Opening times: Tue–Sat noon to 4pm and 5pm to 10pm
+Opening times: Tue–Sat noon to 10pm
 Sunday: Barbecue roast platters, noon to 8pm
 Halal: The whole kitchen
 Where: 41 Bramley Road, W10 6SZ
