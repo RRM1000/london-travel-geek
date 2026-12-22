@@ -81,19 +81,40 @@ Ten independent sources name Chishuru and ten name Akoko. Both took a chef award
 
 *£££ · 3 Great Titchfield Street, W1W 8AX · Cited by 10 sources · One Michelin star, 2026 guide · #77 of 100, National Restaurant Awards 2026 · [book a table](https://www.chishuru.com/reservations)*
 
+```venue-card
+What to order: The set menu, the only format
+Price: Lunch £55, dinner £105
+Pre-theatre: £65, from 5.30pm to 6pm
+Closed: Weekends and Wednesday lunch
+Where: 3 Great Titchfield Street, W1W 8AX
+Booking: ahead | Online
+Button: Book a table | https://www.chishuru.com/reservations
+```
+
 Adejoké Bakare won the amateur category of the Brixton Kitchen competition in 2019, opened the prize three-month pop-up in Brixton Village in September 2020, moved to Fitzrovia in September 2023 and was awarded a Michelin star on 5 February 2024, the first Black woman in the United Kingdom to hold one.
 
 ![The dining room at Chishuru: green leather chairs at pale timber tables, a faceted wooden bar front, and glasses hanging above the open pass](../../assets/articles/best-west-african-restaurants-london/chishuru-dining-room.jpg)
 
 *The dining room at Chishuru.*
 
-The kitchen cooks across three Nigerian traditions, Yoruba, Igbo and Hausa, and calls itself "a modern west African restaurant". Set menu only: **sinasir**, a fermented rice cake, under butternut squash purée; **àsáró**, a creamy yam and sweet potato porridge, with smoked eel; **mọ́ínmọ́ín**, a steamed black-eyed bean cake, salted with cured trout; a spiral of cabbage slathered in egusi.
+The kitchen cooks across three Nigerian traditions, Yoruba, Igbo and Hausa, and calls itself "a modern west African restaurant". The menu has had **sinasir**, a fermented rice cake, under butternut squash purée; **àsáró**, a creamy yam and sweet potato porridge, with smoked eel; **mọ́ínmọ́ín**, a steamed black-eyed bean cake, salted with cured trout; a spiral of cabbage slathered in egusi.
 
-Tables are inscribed with Nsibidi, the ideographic script of southeastern Nigeria, and the wine list is entirely French. **Lunch is £55 a head and dinner £105, set menu only both times**, with a £65 pre-theatre menu bookable between 5.30pm and 6pm. The kitchen lists dietary requirements it cannot accommodate; read that page before booking a group. **It is closed at weekends and for Wednesday lunch.** It closes on 24 and 25 December 2026, opens on New Year's Eve, then shuts for its holiday and reopens for dinner on Monday 18 January 2027.
+Tables are inscribed with Nsibidi, the ideographic script of southeastern Nigeria, and the wine list is entirely French. The kitchen lists dietary requirements it cannot accommodate; read that page before booking a group. It closes on 24 and 25 December 2026, opens on New Year's Eve, then shuts for its holiday and reopens for dinner on Monday 18 January 2027.
 
 ### Akoko, Fitzrovia — twelve courses and a hand-washing ritual
 
 *£££ · 21 Berners Street, W1T 3LP · Cited by 10 sources · One Michelin star, 2026 guide · #52 of 100, National Restaurant Awards 2025 · [book a table](https://www.sevenrooms.com/reservations/akoko)*
+
+```venue-card
+What to order: The full tasting menu, two and a half hours
+Price: £130; shorter lunch menu £65
+Opening times: Dinner Mon–Sat, lunch Thu–Sat
+Closed: Sunday
+Good to know: Check its list of allergies it can't accommodate
+Where: 21 Berners Street, W1T 3LP
+Booking: hard | Weeks ahead for a weekend
+Button: Book a table | https://www.sevenrooms.com/reservations/akoko
+```
 
 Aji Akokomi's restaurant took its Michelin star in 2024 and holds it in the 2026 guide. The name means first, or time, in Yoruba.
 
@@ -103,11 +124,21 @@ Aji Akokomi's restaurant took its Michelin star in 2024 and holds it in the 2026
 
 The tasting menu draws on Nigeria, Ghana, Senegal and The Gambia, not one of them. **Tatale** — a pancake made from over-ripe plantain and warm Ghanaian spices — arrives with goat cashew cream and caviar; **ọ̀jọ̀jọ̀**, a water yam fritter, carries baobab and yaji; there is a version of **ebunuebunu**, the green seafood soup of Ghana's Akan communities, with ribbons of squid. Dessert is ice cream scented with **uda**, grains of selim, a spice that tastes somewhere between smoke and black pepper.
 
-The room is pastel and quiet with an open kitchen and a counter, and the meal opens with a scented hand-washing. **The full tasting menu is £130 at lunch and dinner and takes two and a half hours; a shorter lunch menu is £65.** Lunch is Thursday to Saturday, dinner Monday to Saturday, and it is closed Sundays. The kitchen publishes a list of allergies it cannot accommodate — tomato, allium, ginger, coconut milk, bell pepper, shiitake, soy and chilli among them — so check it before booking.
+The room is pastel and quiet with an open kitchen and a counter, and the meal opens with a scented hand-washing. The full menu is served at lunch as well as dinner. The allergens the kitchen cannot accommodate include tomato, allium, ginger, coconut milk, bell pepper, shiitake, soy and chilli.
 
 ### Akara, Borough Yards — the fritter the Atlantic carried, at a third of the price
 
 *££ · Arch 208, 18 Stoney Street, SE1 9AD · Cited by 9 sources · Michelin Bib Gourmand, 2026 guide · [book a table](https://www.sevenrooms.com/reservations/akara)*
+
+```venue-card
+What to order: Akara with two fillings, then short rib suya
+Price: £20 to £45 a head
+Opening times: Mon from 5pm, Tue–Sun from noon; to 11pm, 10.30pm Sun
+Best seats: The counter, facing the open kitchen
+Where: Arch 208, 18 Stoney Street, SE1 9AD
+Booking: ahead | A few days
+Button: Book a table | https://www.sevenrooms.com/reservations/akara
+```
 
 Aji Akokomi's second restaurant, open since September 2023, took a Bib Gourmand in the 2026 guide, Michelin's award for good cooking at a fair price. Choose it over Akoko if a tasting menu is more evening than you want.
 
@@ -117,15 +148,24 @@ Aji Akokomi's second restaurant, open since September 2023, took a Bib Gourmand 
 
 It is built around **akara**: a black-eyed bean fritter, crisp outside and cotton-loose inside, that travelled with enslaved West Africans to Brazil, where it is acarajé. The kitchen serves both, and Michelin files its cuisine as African and Brazilian.
 
-Order more than one filling — BBQ tiger prawn, crab kulikuli, and a vegan BBQ celeriac. Then **efik rice**, a coconut-scented rice from southeastern Nigeria and western Cameroon, **short rib suya** with a nutty yaji crumb, and **lamb fataya**, the Senegalese pastry, under a squid-ink yassa sauce. Drink a Chapman, the Nigerian punch.
+The fillings are BBQ tiger prawn, crab kulikuli and a vegan BBQ celeriac. The **short rib suya** has a nutty yaji crumb. Around it are **efik rice**, a coconut-scented rice from southeastern Nigeria and western Cameroon, and **lamb fataya**, the Senegalese pastry, under a squid-ink yassa sauce. Drink a Chapman, the Nigerian punch.
 
-A railway arch with blond wood and a long counter facing the open kitchen. Michelin's inspectors mark it good for solo dining, and the counter is the seat to ask for. It opens at 5pm on Mondays and at noon Tuesday to Sunday, closing at 11pm (10.30pm on Sundays). The same allergy restrictions as Akoko apply.
+The room is a railway arch with blond wood and a long counter. Michelin's inspectors mark it good for solo dining. The same allergy restrictions as Akoko apply.
 
 ---
 
 ## Ikoyi, and what its two stars are actually for
 
 *££££ · 180 Strand, WC2R 1EA · Cited by 8 sources · Two Michelin stars, 2026 guide · #24 of 100, National Restaurant Awards 2026 · #15, The World's 50 Best Restaurants 2025 · [the restaurant's site](https://ikoyilondon.com/)*
+
+```venue-card
+What to order: The tasting menu; look for the smoked jollof rice
+Price: £395, or £180 for the shorter menu
+Opening times: Dinner Mon–Fri, lunch Wed–Fri
+Where: 180 Strand, WC2R 1EA
+Booking: hard | Opens on the 1st of each month at noon, two months ahead
+Button: Visit the website | https://ikoyilondon.com/
+```
 
 It is named after a district of Lagos, eight of the fifteen sources here name it, and its two Michelin stars are the most of any restaurant on this page. It is **not in Michelin's African selection: the 2026 guide gives its cuisine as "Creative"**.
 
@@ -137,7 +177,7 @@ Ikoyi's own website describes "spice-based cuisine around British micro-seasonal
 
 The West African thread that remains is **smoked jollof rice**, on the menu in some form since the start and arriving late in the meal. Around it are dried citrus, squid worked into marshmallow and Scotch bonnet in the puddings.
 
-It won the Highest Climber Award at the 2025 World's 50 Best and sits 15th on that list. **The tasting menu is £395, with a shorter one at £180**, served for dinner Monday to Friday and lunch Wednesday to Friday. **Reservations open on the 1st of each month at noon, two months ahead**, and that is the only realistic way in. Do not go expecting the food in the rest of this guide.
+It won the Highest Climber Award at the 2025 World's 50 Best and sits 15th on that list. The day reservations open is the only realistic way in. Do not go expecting the food in the rest of this guide.
 
 ---
 
@@ -147,33 +187,64 @@ It won the Highest Climber Award at the 2025 World's 50 Best and sits 15th on th
 
 *££ · 274 High Road, N15 4AJ · Cited by 7 sources · [book a table](https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-bookings)*
 
+```venue-card
+What to order: Sticky zobo wings and jollof quinoa
+Price: £20 to £45 a head
+Opening times: Tue–Fri from 5.30pm, Sat–Sun from noon
+Brunch: Sat–Sun 12pm to 4pm, £45 a head
+Closed: Monday
+Where: 274 High Road, 2 min from Seven Sisters
+Booking: ahead | A few days
+Button: Book a table | https://www.chukuslondon.co.uk/nigerian-tapas-restaurant-bookings
+```
+
 Run by **siblings Ifeyinwa and Emeka Frederick** and billed as the world's first Nigerian tapas restaurant. The Good Food Guide named it in **Best Local Restaurants in London 2025**.
 
 ![An overhead spread of Nigerian small plates: a central bowl divided between a green stew, a yellow-orange one and a red one, each with a smooth white ball of pounded yam on it, held between two pairs of hands, with okra spears, jollof rice, peanut-crusted wings, meatballs in tomato and prawns in bowls around it](../../assets/articles/best-west-african-restaurants-london/chukus-small-plates.jpg)
 
 *Chuku's small plates, shared.*
 
-**Jollof quinoa**, plantain waffles, suya-spiced meatballs, **ojojo** (yam croquettes) and **sticky zobo wings**, glazed with the hibiscus-and-citrus drink Nigerians drink cold. The tricoloured egusi bowl takes the stew apart and rebuilds it as a shareable vegan dish. Finish with chin chin cheesecake, built on the deep-fried snack.
+The **zobo wings** are glazed with the hibiscus-and-citrus drink Nigerians drink cold. There are plantain waffles, suya-spiced meatballs and **ojojo** (yam croquettes) too. The tricoloured egusi bowl takes the stew apart and rebuilds it as a shareable vegan dish. Finish with chin chin cheesecake, built on the deep-fried snack.
 
-Two minutes from Seven Sisters on the Victoria line. **Closed Mondays, and dinner only from Tuesday to Friday** — it opens at 5.30pm. Weekends run from noon, and the Saturday and Sunday brunch, 12pm to 4pm, is three sharing plates and three drinks for £45 a head.
+The brunch is three sharing plates and three drinks. Seven Sisters is on the Victoria line.
 
 ### 805, Old Kent Road — the Nigerian institution, open since 2001
 
 *££ · 805 Old Kent Road, SE15 1NX · Cited by 5 sources · [the restaurant's site](https://www.805restaurants.com/)*
 
-Open since 2001, with further London sites at Hyde Park and Hendon. The Infatuation calls it a pioneer of British West African fine dining.
+```venue-card
+What to order: Monika fish, fierce with Scotch bonnet
+Price: £20 to £45 a head
+Opening times: Mon–Sat noon to midnight, Sun 1pm to midnight
+Where: 805 Old Kent Road, SE15 1NX; also Hyde Park and Hendon
+Booking: easy | Walk-ins and bookings both
+Button: Visit the website | https://www.805restaurants.com/
+```
+
+The Infatuation calls it a pioneer of British West African fine dining.
 
 ![Two plates seen from above: a green leaf stew, thick and flecked, with a spoonful of red pepper sauce over it, and a smooth white oval of pounded yam on a plate of its own](../../assets/articles/best-west-african-restaurants-london/805-leaf-stew-pounded-yam.jpg)
 
 *805's leaf stew and pounded yam.*
 
-The signature is **monika fish**, crisp-skinned and fierce with Scotch bonnet. Beyond it, **efo riro** — a spinach stew loaded with pepper sauce, goat, crayfish and iru, fermented locust bean — with pounded yam to tear and dip, **edikaikong**, and coconut fried rice. Lamb suya as a starter.
+The **monika fish** is the signature, and crisp-skinned. Beyond it, **efo riro** — a spinach stew loaded with pepper sauce, goat, crayfish and iru, fermented locust bean — with pounded yam to tear and dip, **edikaikong**, and coconut fried rice. Lamb suya as a starter.
 
-Smart service and loud music. **It takes walk-ins and bookings both** and runs late: noon to midnight Monday to Saturday, and 1pm to midnight on Sundays.
+Expect smart service and loud music.
 
 ### The Flygerians, Peckham — street food that stayed in the neighbourhood
 
 *£ · 14 Bournemouth Close, Peckham Palms, SE15 4PB · Cited by 4 sources · [the restaurant's site](https://theflygerians.com/)*
+
+```venue-card
+What to order: The 2 Fly Chicks Plate, £17.50
+Price: Jollof £9.50, gizdodo £6.50
+Opening times: Tue–Sat 1pm to 11pm, Sun 1pm to 10pm
+Closed: Monday
+Good for: Vegans, with options on the menu
+Where: 14 Bournemouth Close, Peckham Palms, SE15 4PB
+Booking: ahead | On OpenTable
+Button: Visit the website | https://theflygerians.com/
+```
 
 **Sisters Jess and Jo Edun** learned to cook from their grandmother, began trading street food in 2016 and now run a small bar inside **Peckham Palms**, a hair and beauty hub.
 
@@ -181,31 +252,46 @@ Smart service and loud music. **It takes walk-ins and bookings both** and runs l
 
 *Fried plantain, The Flygerians.*
 
-The **2 Fly Chicks Plate** is the order — two pieces of chicken in Mama's Forbidden Sauce, a sweet smoky red marinade, with jollof and plantain, £17.50. Jollof on its own is £9.50, gizdodo (gizzard with sweet pepper and plantain) £6.50, and there is a **Naija fish and chips**: battered red bream with cassava chips and hot sauce, £13.50. Sweet agege bread comes toasted with garlic butter.
-
-Vegan options on the menu. **Closed Mondays, and it does not open until 1pm** any other day; it closes at 11pm Tuesday to Saturday and 10pm on Sunday. Bookings go through OpenTable.
+The **2 Fly Chicks Plate** is two pieces of chicken in Mama's Forbidden Sauce, a sweet smoky red marinade, with jollof and plantain. **Gizdodo** is gizzard with sweet pepper and plantain, and there is a **Naija fish and chips**: battered red bream with cassava chips and hot sauce, £13.50. Sweet agege bread comes toasted with garlic butter.
 
 ### Sikatiô, Brockley — Ivorian, and ranked 34th in the city
 
 *££ · 5 Brockley Cross, SE4 2AB · Cited by 4 sources · #34 of 99, The Vittles 99, 2025*
 
+```venue-card
+What to order: Soupe du pêcheur, then the croaker
+Price: £20 to £45 a head
+Good for: Two or more, as the plates are for sharing
+Where: 5 Brockley Cross, a minute from Brockley station
+Booking: ahead | A few days
+```
+
 **Lynda Beble and Brice Assemian opened it in November 2022**; they also run Akwaba Market, the Ivorian grocery in Deptford that supplies it. Jonathan Nunn's ranked ninety-nine puts it 34th in London and says a restaurant this accomplished "should, by rights, be in Paris". Olive's writer adds: "There aren't many places to dig into Ivorian cuisine in London."
 
 ![An Ivorian table from above: a whole grilled fish under a heap of sliced onion and sweet pepper on a wooden board, a moulded dome of pale granular attiéké on one plate, an earthenware pot of orange-red stew, and a row of small pots of condiments including chopped green chilli, ground brown spice and red chilli sauce](../../assets/articles/best-west-african-restaurants-london/sikatio-grilled-fish-attieke.jpg)
 
-The dish is the **soupe du pêcheur**, a fisherman's soup of gently poached fish, crab and prawn served in an Asanka earthenware grinder, and after that the **croaker**, deep-fried in what Vittles calls a chainmail of crispy skin. **Choukouya** is on-bone lamb smoked through to the marrow. Sides are Ivorian: **attiéké**, a fluffy cassava couscous, **abolo**, faintly sweet steamed rice cakes, and alloco, ripe fried plantain. Drink bissap, the hibiscus infusion.
+The **soupe du pêcheur** is a fisherman's soup of gently poached fish, crab and prawn served in an Asanka earthenware grinder, and the **croaker** is deep-fried in what Vittles calls a chainmail of crispy skin. **Choukouya** is on-bone lamb smoked through to the marrow. Sides are Ivorian: **attiéké**, a fluffy cassava couscous, **abolo**, faintly sweet steamed rice cakes, and alloco, ripe fried plantain. Drink bissap, the hibiscus infusion.
 
-A small, casual room a minute from Brockley station. The plates are for sharing, so go with at least one other person.
+The room is small and casual.
 
 ### Pitanga, West Kensington — Nigerian food with a twist, since 2018
 
 *££ · 220 North End Road, W14 9NX · Cited by 4 sources · [the restaurant's site](https://www.pitangalondon.com/)*
 
-Opened on 31 May 2018 by **Nky Iweka**, who bills herself Executive Mamaput after the roadside cooks of Lagos. The menu suits people new to Nigerian food: shredded stockfish stew and goat suya sit next to a Taste of Nigeria set menu.
+```venue-card
+What to order: Goat suya, or the Taste of Nigeria set menu
+Price: £20 to £45 a head
+Opening times: Tue–Thu noon to 9pm, Fri noon to 11pm, Sat 10am to 11pm, Sun 10am to 9pm
+Closed: Monday
+Good for: Vegans, vegetarians and gluten-free diners
+Where: 220 North End Road, W14 9NX
+Booking: ahead | Online; by phone for more than six
+Button: Visit the website | https://www.pitangalondon.com/
+```
+
+Opened on 31 May 2018 by **Nky Iweka**, who bills herself Executive Mamaput after the roadside cooks of Lagos. The menu suits people new to Nigerian food, and runs to shredded stockfish stew.
 
 Vegan, vegetarian and gluten-free versions run right through the list. The Lagos Jump Salad is the signature.
-
-Closed Mondays; open noon to 9pm Tuesday to Thursday, noon to 11pm on Fridays, 10am to 11pm on Saturdays and 10am to 9pm on Sundays. **Bookable online**, and groups over six book by phone.
 
 ---
 
@@ -325,7 +411,6 @@ Brixton is the other cluster: Enish on Coldharbour Lane, Sato's Kitchen on Stock
 - 🥘 **[The Best Street Food in London](/articles/best-street-food-london/)** — every multi-trader market and food hall, compared on traders, seating and which days they exist
 - 💷 **[Cheap Eats in London](/articles/cheap-eats-london/)** — the same under-£15 territory across every other cuisine
 - 🍗 **[The Best Fried Chicken in London](/articles/best-fried-chicken-london/)**
-- 🕌 **[The Best Halal Restaurants in London](/articles/best-halal-restaurants-london/)** — several kitchens on this page are halal
 - 🎨 **[Peckham Area Guide](/articles/peckham-area-guide/)**
 - 🏛️ **[Fitzrovia Area Guide](/articles/fitzrovia-area-guide/)** — Akoko and Chishuru are four streets apart in it
 
