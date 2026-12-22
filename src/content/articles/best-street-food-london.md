@@ -122,6 +122,7 @@ Closed: 25 December
 Seating: Plenty, on communal benches and a mezzanine
 Where: Earlham Street · Covent Garden station
 Booking: walk-in | Tables of five or more can book
+Button: Visit the website | https://www.sevendialsmarket.com/
 ```
 
 A covered food hall in a former banana warehouse off Earlham Street.
@@ -145,6 +146,7 @@ Opening times: New Oxford Street 11.30am to 11pm, Sunday to 9pm
 Seating: Plenty, indoors
 Where: 103–105 New Oxford Street; also Covent Garden and Battersea
 Booking: easy | Walk in or book ahead
+Button: Visit the website | https://www.arcade-london.com/
 ```
 
 **Chef-led**: closer to restaurants sharing a room than a street food market.
@@ -162,6 +164,7 @@ Opening times: 12pm to 9.30pm, Fri and Sat to 10pm
 Seating: Around 450 covers
 Where: 399 Edgware Road · Colindale
 Booking: walk-in | No reservations
+Button: Visit the website | https://bangbangoriental.com/
 ```
 
 ![The interior of Bang Bang Oriental, a timber-ceilinged food hall with long communal tables full of people eating, kiosks including a Yo Tokyo sushi and ramen counter along the far wall](../../assets/articles/best-street-food-london/bang-bang-oriental.jpg)
@@ -185,6 +188,7 @@ Opening times: Daily to 10pm, 11pm at Oxford Street
 Breakfast: From 8am at Paddington and Canary Wharf
 Where: Victoria, Oxford Street, Canary Wharf and Paddington
 Booking: easy | Walk in or book; plenty of seating
+Button: Visit the website | https://markethalls.co.uk/
 ```
 
 Each of the four sites has bars too.
@@ -208,6 +212,7 @@ Opening times: Mon–Thu 9am to 9pm, Fri–Sat to 9.30pm, Sun 10am to 7pm
 Good for: Families, with a soft play area
 Closed: Christmas Day
 Where: 45 Selborne Walk, E17 7JR · Walthamstow Central
+Button: Book a table | https://17foodhall.co.uk/book-a-table
 ```
 
 Inside the 17&Central centre a minute from Walthamstow Central, with a **soft play area** built into it.
@@ -227,6 +232,7 @@ Opening times: Daily 8am to 10.30pm
 Good for: Children and dogs
 Where: 1 Horselydown Lane, a minute from Tower Bridge
 Booking: walk-in | Bookings for 6 to 12 people
+Button: Visit the website | https://www.towerbridgecollective.co.uk/
 ```
 
 Independent kitchens by the southern end of Tower Bridge, with views of the bridge from the first floor.
@@ -249,6 +255,7 @@ Opening times: From noon Mon–Fri, 11am at weekends; to 1am Fri and Sat
 Seating: Piazzas, warehouses and a garden
 Good to know: Open until late 2026
 Where: 42 Newington Causeway
+Button: Visit the website | https://www.mercatometropolitano.com/
 ```
 
 The late 2026 date is from its own site.
@@ -274,6 +281,7 @@ Opening times: Mon–Fri 10am–5pm, Sat 9am–5pm, Sun 10am–4pm
 Closed: 25–27 December and 1 January
 Best time: Tuesday or Wednesday morning
 Where: London Bridge
+Button: Visit the website | https://boroughmarket.org.uk/
 ```
 
 A wholesale market since at least the 12th century, now produce traders and hot food side by side under the railway.
@@ -296,6 +304,7 @@ Stalls: About 11, plus arch businesses
 Opening times: Fri 5.30–9pm, Sat 10am–5pm, Sun 11am–4pm
 Seating: Scarce and largely uncovered
 Where: Bermondsey, ten minutes from Borough
+Button: Visit the website | https://maltbystmarket.squarespace.com/
 ```
 
 A cramped railway alley called the Ropewalk.
@@ -330,6 +339,7 @@ Stalls: 28 for street food on Saturday, 10 on Sunday
 Opening times: Sat 9am–5pm, Sun 10am–4pm
 Seating: None, so take food into London Fields
 Where: Hackney
+Button: Visit the website | https://broadwaymarket.co.uk/
 ```
 
 *Saturday and Sunday only*
@@ -349,6 +359,7 @@ What to eat: Paella, bratwurst, crêpes, churros and curry
 Opening times: Hot food stalls Friday and Saturday
 Best time: Saturday, the full market
 Where: Portobello Road, and the Golborne Road end
+Button: Visit the website | https://visitportobello.com/
 ```
 
 An antiques market with food on two fronts. On Portobello Road itself, in the middle of the market, street vendors trade on Fridays and Saturdays. At the Golborne Road end, the market lists North African and Caribbean street food throughout the week.
@@ -371,6 +382,7 @@ Stalls: 46 food and drink businesses
 Opening times: Mon–Wed and Fri 10am–8pm, Thu 8am–6pm, Sat 10am–6pm, Sun 10am–5pm
 Seating: Covered, and reasonable
 Where: Between Liverpool Street and Brick Lane
+Button: Visit the website | https://oldspitalfieldsmarket.com/
 ```
 
 A retail market with food, under a Victorian roof.
@@ -408,6 +420,7 @@ What to eat: Bread Ahead, Casa Jorba, Aegean Deli and Casa Cannoli
 Opening times: Tue–Sun to 23 December, then usually Wed–Sun
 Shelter: Covered but open-sided
 Where: West Handyside Canopy, behind Granary Square
+Button: Visit the website | https://canopymarket.co.uk/
 ```
 
 *Tuesday to Sunday to 23 December, then usually Wednesday to Sunday*

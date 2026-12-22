@@ -86,6 +86,7 @@ What to order: Ricotta and sour cherry
 Opening times: From noon, to 11pm Sun–Thu, midnight Fri–Sat
 Good for: Vegans, with sorbets marked by an asterisk
 Where: 7 Archer Street
+Button: Visit the website | https://gelupo.com/
 ```
 
 Opened in 2010 by Victor Hugo and the chef Jacob Kenedy, across the road from Kenedy's restaurant Bocca di Lupo.
@@ -125,6 +126,7 @@ Opening times: Noon to 10pm in winter
 Closed: 15 December to 20 January
 Best time: Not Saturday, when the queue is longest
 Where: 29 The Pavement
+Button: Visit the website | https://www.nardulli.co.uk/
 ```
 
 Four writers describe the queue independently, one noting it **stretches towards the tube station on Saturdays**; all four note that it moves fast.
@@ -184,6 +186,7 @@ Opening times: Daily from noon, 11am at weekends; to 10pm or 11pm
 Good for: Avoiding dairy, with sorbets and soya gelato
 Where: 14 Bute Street; seven shops
 Booking: walk-in
+Button: Visit the website | https://www.oddonos.com/
 ```
 
 A South Kensington gelateria that has traded since July 2004, with Bute Street the original shop.
@@ -207,6 +210,7 @@ Opening times: From 1pm Mon–Fri, noon at weekends
 Good for: After a show
 Where: 27 New Row; also East Village and OXO Tower Wharf
 Booking: walk-in
+Button: Visit the website | https://www.lagelatiera.co.uk/
 ```
 
 A Covent Garden gelateria churning small batches daily, with on-site production at its East Village shop.
@@ -230,6 +234,7 @@ What to order: Banana split, cornflake or dulce de leche
 Opening times: Daily
 Good to know: Two flavours to a cone, any number to a cup
 Where: 166 Pavilion Road; also Soho
+Button: Visit the website | https://www.icecreamunion.com/
 ```
 
 Supplying restaurants since 2006, and making its own nut pastes, fruit juices, ripple sauces and honeycomb rather than buying them in. The parlours make over 100 flavours between them and hold about 20 at a time, so the menu changes daily. **Banana split, cornflake, dulce de leche** and honeycomb are among them.
@@ -291,6 +296,7 @@ Opening times: Mon–Fri noon to 11pm, weekends from 11am
 Good for: Vegans, with flavours marked on the menu
 Where: 187 Upper Street; also Covent Garden, Camden and Crouch End
 Booking: walk-in
+Button: Visit the website | https://udderlicious.co.uk/
 ```
 
 An Islington ice cream shop with a long flavour list, including **Biscoff and honeycomb, baklava, banana caramel, and dark chocolate and sea salt**.
@@ -329,6 +335,7 @@ The ice cream is served at its scoop bars in Battersea, Greenwich and Oxford.
 What to order: A bilog, a milk bun stuffed with ube ice cream
 Good to know: Ube runs out regularly and early
 Where: 91 Kentish Town Road and 32 Newport Court
+Button: Visit the website | https://mamasonsdirtyicecream.com/
 ```
 
 Filipino *sorbetes*, or "dirty ice cream", so called because it was traditionally sold from street carts.
@@ -352,6 +359,7 @@ Opening times: Daily, 12.30pm to 8.30pm
 Good for: Vegans, with five flavours
 Where: 65 Weymouth Street
 Booking: walk-in
+Button: Visit the website | https://www.festok.london/
 ```
 
 A Marylebone producer of **Lebanese ice cream**, started in 2019 and known for its light, elastic texture.

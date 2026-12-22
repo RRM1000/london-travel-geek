@@ -111,6 +111,7 @@ Opening times: Mon–Sat 10am to 8pm, Sun noon to 6pm
 Christmas hours: 9am to 10pm, 14 to 23 December 2026
 Where: 181 Piccadilly, W1A 1ER · Green Park or Piccadilly Circus
 Booking: none | Sold in the food hall, lower ground floor
+Button: Visit the website | https://www.fortnumandmason.com/
 ```
 
 Fortnum & Mason says it **invented the Scotch egg in 1738**, as something for coach travellers leaving Piccadilly. Its Traditional Scotch Egg is a free-range egg in British outdoor-reared pork with a homemade breadcrumb coat, about 160g. Time Out's readers named it, and five of the YouTube and TikTok creators read for this page filmed it, more than any other egg.
@@ -206,6 +207,7 @@ Price: £7.50
 Opening times: Food Mon–Sat noon to 9pm, Sun noon to 7pm
 Where: 30 Bruton Place, W1J 6NL · Bond Street or Green Park
 Booking: nobookings | At the bar
+Button: Visit the pub's site | https://www.theguinea.co.uk/
 ```
 
 The Infatuation calls it fist-sized with a yolk "as orange as a sunset". It isn't sold in the steak restaurant behind. The Guinea hosted the 2022 Scotch Egg Challenge; Hot Dinners names the egg in both its Scotch egg list and its gastropub guide.
@@ -272,6 +274,7 @@ Price: £8
 Good for: A Guinness, standing at the bar
 Where: 17 Denman Street, W1D 7HW · Piccadilly Circus
 Booking: walk-in | The pub is walk-in only
+Button: Visit the pub's site | https://devonshiresoho.co.uk/
 ```
 
 The Standard calls the Scotch eggs "lovingly and precisely made". Most people stand. The dining room upstairs releases tables at 10.30am every Thursday, three weeks ahead.

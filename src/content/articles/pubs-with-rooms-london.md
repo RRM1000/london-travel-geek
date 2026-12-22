@@ -77,6 +77,7 @@ Rooms: 5
 Where: Spitalfields · 3 min from Aldgate East
 Good to know: The rooftop closes in winter
 Booking: ahead | Weekends go first
+Button: Visit the pub's site | https://www.theculpeper.com/
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:1088560416)
@@ -295,6 +296,7 @@ Breakfast: Extra
 Where: Wandsworth · opposite Wandsworth Town station
 Good for: Big rugby and football matches on screen
 Good to know: Expect a crowd on match weekends
+Button: Visit the pub's site | https://almamillbakery.com/
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:363318)
@@ -400,6 +402,7 @@ Rooms: 12
 Breakfast: Included
 Where: Herne Hill · 4 min from Herne Hill
 Good for: Brockwell Park and its lido, five minutes' walk
+Button: Visit the pub's site | https://halfmoonhernehill.co.uk/
 ```
 
 **Rooms and prices:** [Hotels.com](hotelscom:664363)

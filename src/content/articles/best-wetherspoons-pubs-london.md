@@ -86,6 +86,7 @@ Opening times: From 8am Mon–Fri, 8.30am Sat, 9.30am Sun
 Closes: 11pm, midnight on Friday
 Children: Under-18s 8am–9pm only
 Where: 9 Gracechurch Street, EC3V 0DR
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-crosse-keys-city-of-london
 ```
 
 The former headquarters of the Hongkong and Shanghai Banking Corporation, opened on 22 October 1913, with marble columns, a glass-domed ceiling and a banking hall running the length of the room. Wetherspoon has traded here since 1999.
@@ -104,6 +105,7 @@ Opening times: From 7am Mon–Sat, 9am Sun
 Closes: 11.30pm, 10.30pm on Sunday
 Children: Under-18s 8am–6pm only
 Where: Street-level concourse, Liverpool Street station, EC2M 7PY
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/hamilton-hall-city-of-london
 ```
 
 The former ballroom of the Great Eastern Hotel, with gilded plasterwork, chandeliers and cornicing kept intact under a Grade II listing. It opened as a Wetherspoons on 6 December 1991, **the company's first pub in central London and its first inside a train station**. CAMRA records around ten handpumps on the bar.
@@ -138,6 +140,7 @@ Opening times: From 9am
 Closes: Midnight, 11pm on Sunday
 Children: Under-18s 9am–9pm only
 Where: 4 Hertsmere Road, West India Quay, E14 4AL
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-ledger-building-docklands
 ```
 
 An early-1800s dock building at the northwest corner of the old Import Dock, named for storing the ledgers of the West India Docks. CAMRA lists the building Grade I, a step above the Grade II of Hamilton Hall. It is a colonnaded quayside room that predates every tower around it by close to two centuries. Wetherspoon has traded here since 2001.
