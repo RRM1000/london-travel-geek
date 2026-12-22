@@ -76,7 +76,7 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <div class="container site-header__inner">
-    <SiteLogo site={site} variant="dark" />
+    <SiteLogo site={site} variant="light" />
 
     <nav class="main-nav" aria-label="Primary navigation">
       <ul class="main-nav__list">
@@ -119,7 +119,7 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
                         <a class="mega-panel__feature" href={item.href} tabindex="-1" aria-hidden="true">
                           <Image src={image} alt="" widths={[420, 640]} sizes="26rem" loading="lazy" />
                           <span class="mega-panel__feature-label">
-                            <span class="eyebrow eyebrow--on-dark">{item.label}</span>
+                            <span class="mega-panel__name">{item.label}</span>
                             {item.description && <span class="mega-panel__blurb">{item.description}</span>}
                           </span>
                         </a>
@@ -174,6 +174,12 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
     <div class="site-header__actions">
       <form class="header-search" action="/search" method="get" role="search">
+        <button type="submit" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
         <input
           type="search"
           name="q"
@@ -182,13 +188,9 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
           data-header-search
         />
         <kbd class="header-search__key" aria-hidden="true">/</kbd>
-        <button type="submit" aria-label="Search">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-          </svg>
-        </button>
       </form>
+
+      <a class="button site-header__plan" href="/plan-my-trip/">Plan my trip</a>
 
       <button
         class="menu-toggle"
@@ -297,8 +299,8 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
         {/* Dropped from the desktop bar for room; it belongs here, where
             there is plenty. */}
-        <a class="mobile-menu__all" href="/guides/">Browse all guides &rarr;</a>
-        <a class="button mobile-menu__cta" href="/articles/london-travel-guide/">Plan your trip &rarr;</a>
+        <a class="mobile-menu__all" href="/guides/">All guides</a>
+        <a class="button mobile-menu__cta" href="/plan-my-trip/">Plan my trip</a>
       </nav>
     </div>
   </div>
@@ -309,13 +311,20 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     position: sticky;
     top: 0;
     z-index: 90;
+    /* The bar, its panels and the phone menu are white. Remapping the chrome tokens here is what
+       does it: every rule below still reads --chrome, and the footer keeps the dark ones. */
+    --chrome: #ffffff;
+    --chrome-soft: #ffffff;
+    --chrome-text: var(--ink);
+    --chrome-muted: var(--muted);
+    border-bottom: 1px solid var(--line);
     background: var(--chrome);
     color: var(--chrome-text);
     transition: box-shadow var(--transition), translate 260ms var(--ease);
   }
 
   .site-header.is-scrolled {
-    box-shadow: 0 6px 24px rgb(5 12 22 / 0.35);
+    box-shadow: 0 1px 2px rgb(14 27 44 / 0.04), 0 8px 24px rgb(14 27 44 / 0.07);
   }
 
   /* Hide on scroll down, return on scroll up. This replaces a min-height
@@ -397,10 +406,8 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     align-items: center;
     padding: 0 0.55rem 0 0.95rem;
     color: var(--chrome-text);
-    font-size: 0.87rem;
+    font-size: 1rem;
     font-variation-settings: "wght" 600;
-    letter-spacing: 0.045em;
-    text-transform: uppercase;
     text-decoration: none;
     white-space: nowrap;
     transition: color var(--transition);
@@ -426,11 +433,11 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
   .main-nav__item::after {
     position: absolute;
     right: 0.75rem;
-    bottom: 0.9rem;
+    bottom: -1px;
     left: 0.95rem;
-    height: 2px;
-    border-radius: 2px;
-    background: var(--highlight);
+    height: 3px;
+    border-radius: 3px 3px 0 0;
+    background: var(--accent);
     content: "";
     scale: 0 1;
     transform-origin: left;
@@ -447,17 +454,15 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     scale: 1 1;
   }
 
-  /* The active section keeps its underline permanently, at lower contrast so
-     hover still reads as a change. */
+  /* The active section keeps its underline permanently. */
   .main-nav__item:has(.is-current)::after {
     scale: 1 1;
-    background: color-mix(in srgb, var(--highlight) 55%, transparent);
   }
 
   .main-nav__item:hover .main-nav__link,
   .main-nav__item:focus-within .main-nav__link,
   .main-nav__link.is-current {
-    color: #ffffff;
+    color: var(--accent-deep);
   }
 
   .main-nav__caret {
@@ -488,7 +493,8 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     visibility: hidden;
     overflow: hidden;
     background: var(--chrome-soft);
-    box-shadow: 0 30px 60px rgb(5 12 22 / 0.45);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 32px 48px -12px rgb(14 27 44 / 0.18);
     opacity: 0;
     translate: 0 -8px;
     transition:
@@ -589,11 +595,18 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     background: linear-gradient(to top, rgb(5 12 22 / 0.85), transparent);
   }
 
-  .mega-panel__blurb {
+  .mega-panel__name {
     color: #ffffff;
+    font-family: var(--display);
+    font-size: 1.45rem;
+    font-variation-settings: "opsz" 40, "wght" 580;
+    line-height: 1.1;
+  }
+
+  .mega-panel__blurb {
+    color: rgb(255 255 255 / 0.9);
     font-size: 0.95rem;
-    font-variation-settings: "wght" 550;
-    line-height: 1.35;
+    line-height: 1.4;
   }
 
   .mega-panel__links {
@@ -626,13 +639,13 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
   .mega-panel__links a:hover,
   .mega-panel__links a:focus-visible {
-    background: color-mix(in srgb, var(--chrome-text) 9%, transparent);
-    color: #ffffff;
+    background: var(--surface-strong);
+    color: var(--accent-deep);
   }
 
   .mega-panel__links a[aria-current="page"] {
-    background: color-mix(in srgb, var(--highlight) 14%, transparent);
-    color: #ffffff;
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    color: var(--accent-deep);
   }
 
   .mega-panel__links a:hover svg,
@@ -651,11 +664,10 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
   .mega-panel__seasonal-title {
     margin: 0 0 0.6rem;
-    color: var(--highlight);
-    font-size: 0.72rem;
-    font-variation-settings: "wght" 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    padding-inline: 0.6rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-variation-settings: "wght" 600;
   }
 
   .mega-panel__seasonal ul {
@@ -677,8 +689,8 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
   .mega-panel__seasonal a:hover,
   .mega-panel__seasonal a:focus-visible,
   .mega-panel__seasonal a[aria-current="page"] {
-    background: color-mix(in srgb, var(--chrome-text) 9%, transparent);
-    color: #ffffff;
+    background: var(--surface-strong);
+    color: var(--accent-deep);
   }
 
   /* ---------------------------------------------------------- actions --- */
@@ -690,49 +702,54 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
   .header-search {
     display: flex;
+    height: 2.75rem;
     align-items: center;
-    gap: 0.35rem;
-    padding: 0.2rem 0.2rem 0.2rem 0.85rem;
-    border: 1.5px solid color-mix(in srgb, var(--chrome-text) 22%, transparent);
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--chrome-text) 7%, transparent);
-    transition: border-color var(--transition), background var(--transition);
+    padding-right: 0.6rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: #ffffff;
+    transition: border-color var(--transition), box-shadow var(--transition);
+  }
+
+  .header-search:hover {
+    border-color: var(--muted);
   }
 
   .header-search:focus-within {
-    border-color: var(--highlight);
-    background: color-mix(in srgb, var(--chrome-text) 12%, transparent);
+    border-color: var(--ink);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ink) 12%, transparent);
   }
 
   .header-search input {
-    width: clamp(6.5rem, 9vw, 9rem);
-    padding: 0.25rem 0.35rem;
+    width: 8.5rem;
+    height: 100%;
+    padding: 0;
     border: 0;
     background: transparent;
-    color: var(--chrome-text);
-    font-size: 0.88rem;
+    color: var(--ink);
+    font-size: 0.95rem;
     outline: none;
     transition: width var(--transition);
   }
 
   /* Give the field real room the moment it is being used. */
   .header-search:focus-within input {
-    width: clamp(10rem, 16vw, 15rem);
+    width: 13rem;
   }
 
   .header-search input::placeholder {
-    color: var(--chrome-muted);
+    color: var(--muted);
+    opacity: 1;
   }
 
   .header-search__key {
-    padding: 0.05rem 0.35rem;
-    border: 1px solid color-mix(in srgb, var(--chrome-text) 25%, transparent);
-    border-radius: 0.3rem;
-    color: var(--chrome-muted);
-    font-family: var(--mono, monospace);
-    font-size: 0.7rem;
-    line-height: 1.35;
-    transition: opacity var(--transition);
+    padding: 0 0.4rem;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.75rem;
+    line-height: 1.5;
   }
 
   .header-search:focus-within .header-search__key {
@@ -741,21 +758,26 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
   .header-search button {
     display: inline-flex;
-    width: 1.9rem;
-    height: 1.9rem;
+    width: 2.5rem;
+    height: 100%;
     align-items: center;
     justify-content: center;
+    padding: 0;
     border: 0;
-    border-radius: 50%;
-    background: var(--accent);
-    color: #ffffff;
+    background: transparent;
+    color: var(--muted);
     cursor: pointer;
-    transition: background var(--transition), scale var(--transition);
   }
 
   .header-search button:hover {
-    background: var(--accent-deep);
-    scale: 1.06;
+    color: var(--ink);
+  }
+
+  .site-header__plan {
+    min-height: 2.75rem;
+    padding: 0 1.15rem;
+    font-size: 0.95rem;
+    white-space: nowrap;
   }
 
   /* ---------------------------------------------------- mobile toggle --- */
@@ -767,8 +789,9 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     height: 2.75rem;
     align-items: center;
     justify-content: center;
-    border: 1.5px solid color-mix(in srgb, var(--chrome-text) 25%, transparent);
-    border-radius: 0.6rem;
+    border: 0;
+    border-radius: 8px;
+    margin-right: -0.6rem;
     background: transparent;
     cursor: pointer;
     transition: background var(--transition), border-color var(--transition);
@@ -828,9 +851,10 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     align-items: center;
     gap: 0.5rem;
     padding: 0.3rem 0.3rem 0.3rem 1rem;
-    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
     background: #ffffff;
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.75rem;
   }
 
   .mobile-menu__search input {
@@ -839,7 +863,7 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     border: 0;
     background: transparent;
     color: var(--ink);
-    font-size: 0.95rem;
+    font-size: 1rem;
     outline: none;
   }
 
@@ -851,9 +875,8 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     align-items: center;
     justify-content: center;
     border: 0;
-    border-radius: 50%;
-    background: var(--accent);
-    color: #ffffff;
+    background: transparent;
+    color: var(--ink);
     cursor: pointer;
   }
 
@@ -861,7 +884,10 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
   .mobile-nav {
     display: flex;
     flex-direction: column;
-    gap: 0.2rem;
+  }
+
+  .mobile-nav__item {
+    border-bottom: 1px solid var(--line);
   }
 
   .mobile-nav__row {
@@ -881,18 +907,16 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     flex: 1;
     align-items: center;
     gap: 0.8rem;
-    min-height: 3.4rem;
-    padding: 0.5rem 0.6rem;
+    min-height: 4.25rem;
+    padding: 0.5rem 0;
     color: var(--chrome-text);
-    font-size: 1.02rem;
+    font-size: 1.15rem;
     font-variation-settings: "wght" 650;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
     text-decoration: none;
   }
 
   .mobile-nav__link.is-current {
-    color: var(--highlight);
+    color: var(--accent-deep);
   }
 
   .mobile-nav__thumb {
@@ -931,9 +955,7 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
   }
 
   .mobile-nav__sub {
-    padding: 0.15rem 0 0.6rem 0.7rem;
-    margin-left: 0.7rem;
-    border-left: 2px solid color-mix(in srgb, var(--chrome-text) 18%, transparent);
+    padding: 0 0 1rem 3.2rem;
   }
 
   .mobile-nav__sub ul {
@@ -945,44 +967,38 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
     display: block;
     padding: 0.65rem 0.6rem;
     border-radius: var(--radius-sm);
-    color: var(--chrome-muted);
-    font-size: 0.98rem;
-    font-variation-settings: "wght" 550;
+    color: var(--ink-soft);
+    font-size: 1.02rem;
+    font-variation-settings: "wght" 500;
     text-decoration: none;
     transition: background var(--transition), color var(--transition);
   }
 
   .mobile-nav__sub a:hover,
   .mobile-nav__sub a[aria-current="page"] {
-    background: color-mix(in srgb, var(--chrome-text) 9%, transparent);
-    color: #ffffff;
+    background: var(--surface-strong);
+    color: var(--accent-deep);
   }
 
   .mobile-nav__sub-title {
     margin: 0.7rem 0 0.2rem 0.6rem;
-    color: var(--highlight);
-    font-size: 0.7rem;
-    font-variation-settings: "wght" 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-variation-settings: "wght" 600;
   }
 
   .mobile-menu__all {
     display: block;
-    padding: 0.9rem 0.6rem;
-    margin-top: 0.75rem;
-    border-top: 1px solid color-mix(in srgb, var(--chrome-text) 15%, transparent);
+    padding: 1.3rem 0 1.3rem 3.8rem;
     color: var(--chrome-text);
-    font-size: 1rem;
+    font-size: 1.15rem;
     font-variation-settings: "wght" 650;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
     text-decoration: none;
     transition: color var(--transition);
   }
 
   .mobile-menu__all:hover {
-    color: var(--highlight);
+    color: var(--accent-deep);
   }
 
   .mobile-menu__cta {
@@ -1018,7 +1034,7 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
   @media (max-width: 90rem) {
     .main-nav__link {
       padding-left: 0.7rem;
-      font-size: 0.84rem;
+      font-size: 0.96rem;
     }
 
     .main-nav__toggle {
@@ -1032,6 +1048,10 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
 
     .header-search__key {
       display: none;
+    }
+
+    .header-search input {
+      width: 7.5rem;
     }
   }
 
@@ -1055,7 +1075,8 @@ const inSeason = (item: (typeof site.navigation)[number]): NavigationChild[] => 
      spare, at 1216 it has room. */
   @media (max-width: 76rem) {
     .main-nav,
-    .header-search {
+    .header-search,
+    .site-header__plan {
       display: none;
     }
 

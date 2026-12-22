@@ -1,0 +1,53 @@
+/* Callouts printed by src/lib/remark-callouts.mjs, on the same panel as the venue cards. */
+.article__body blockquote.callout {
+  margin-block: 1.6rem;
+  padding: 1.25rem 1.4rem 1.35rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.article__body blockquote.callout > :last-child { margin-bottom: 0; }
+.article__body blockquote.callout > p + p { margin-top: 0.75rem; }
+.article__body blockquote.callout > ul,
+.article__body blockquote.callout > ol { margin-block: 0.6rem 0; }
+
+.article__body .callout strong.callout__title {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-family: var(--display);
+  font-size: 1.18rem;
+  font-variation-settings: "opsz" 40, "wght" 620;
+  line-height: 1.25;
+}
+
+/* The answer to the page's question, so it is the one readers should see first. */
+.article__body blockquote.callout--short {
+  margin-top: 0;
+  padding: 1.5rem 1.6rem 1.6rem;
+  border-color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.article__body .callout--short strong.callout__title {
+  margin-bottom: 0.5rem;
+  font-size: 1.55rem;
+}
+
+.article__body blockquote.callout--warn {
+  border-color: #ecca8a;
+  background: #fff8ea;
+}
+
+.article__body blockquote.callout--evidence {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--ink) 5%, #ffffff);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 40rem) {
+  .article__body blockquote.callout { padding: 1.1rem; }
+}

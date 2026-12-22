@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import "../styles/cards.css";
+import "../styles/callouts.css";
 import type { ImageMetadata } from "astro";
 import { getCollection } from "astro:content";
 import BaseLayout from "./BaseLayout.astro";
@@ -1288,18 +1289,16 @@ const hasAds = !isAdFree(Astro.url.pathname);
   }
 
   .article__body :global(li)::marker {
-    color: var(--accent);
-    font-weight: 800;
+    color: var(--muted);
   }
 
   .article__body :global(blockquote) {
     margin: 1.75rem 0;
-    padding: 1.25rem 1.4rem;
-    border-left: 0.3rem solid var(--accent);
+    padding: 1.2rem 1.4rem;
+    border-radius: 10px;
     background: var(--surface-strong);
-    font-family: var(--display);
-    font-size: 1.2rem;
-    line-height: 1.45;
+    font-size: 1.05rem;
+    line-height: 1.6;
   }
 
   .article__body :global(blockquote p) {
@@ -1365,12 +1364,11 @@ const hasAds = !isAdFree(Astro.url.pathname);
     table-layout: auto;
     margin-block: 1.5rem 2rem;
     overflow: visible;
-    border: 1px solid var(--line);
-    border-radius: var(--card-radius);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
     border-spacing: 0;
-    background: var(--surface);
-    box-shadow: 0 0.5rem 1.5rem rgb(15 39 54 / 0.06);
-    font-size: 0.9rem;
+    background: #ffffff;
+    font-size: 0.95rem;
     line-height: 1.45;
   }
 
@@ -1446,8 +1444,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
     color: var(--muted);
     font-size: 0.58rem;
     font-variation-settings: "wght" 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
   }
 
   /* "In" and "Out" sit inside the box, so the dates cost one row, not two. */
@@ -1465,9 +1461,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
     color: var(--muted);
     font-size: 0.56rem;
     font-variation-settings: "wght" 750;
-    letter-spacing: 0.08em;
     pointer-events: none;
-    text-transform: uppercase;
     translate: 0 -50%;
   }
 
@@ -1584,32 +1578,28 @@ const hasAds = !isAdFree(Astro.url.pathname);
   }
 
   .article__body :global(th) {
-    background: var(--ink);
-    color: var(--accent-contrast);
-    font-family: var(--display);
-    font-size: 0.78rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+    border-bottom-color: var(--line-strong);
+    background: color-mix(in srgb, var(--ink) 4%, #ffffff);
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    font-variation-settings: "wght" 650;
   }
 
   .article__body :global(th:first-child) {
-    border-top-left-radius: calc(var(--card-radius) - 1px);
+    border-top-left-radius: 9px;
   }
 
   .article__body :global(th:last-child) {
-    border-top-right-radius: calc(var(--card-radius) - 1px);
+    border-top-right-radius: 9px;
   }
 
-  .article__body :global(tbody tr:nth-child(even)) {
-    background: var(--bg);
-  }
 
   .article__body :global(tbody tr:last-child td) {
     border-bottom: 0;
   }
 
   .article__body :global(tbody tr:hover) {
-    background: var(--surface-strong);
+    background: color-mix(in srgb, var(--ink) 2.5%, #ffffff);
   }
 
   .article__body :global(table a) {
@@ -1807,10 +1797,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
     min-height: 2.4rem;
     color: var(--muted);
     font-family: var(--display);
-    font-size: 0.78rem;
+    font-size: 0.86rem;
     font-weight: 800;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
   }
 
   .article__body :global(.line-guide dd) {
@@ -1848,10 +1836,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
   .article__body :global(.line-guide__likelihood dt) {
     color: var(--muted);
     font-family: var(--display);
-    font-size: 0.7rem;
+    font-size: 0.86rem;
     font-weight: 800;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
   }
 
   .article__body :global(.line-guide__likelihood dd) {
@@ -2089,7 +2075,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
       border: 1px solid var(--line);
       border-radius: var(--card-radius);
       background: var(--surface);
-      box-shadow: 0 0.5rem 1.5rem rgb(15 39 54 / 0.06);
+      box-shadow: none;
     }
 
     .article__body :global(.table--stack tbody tr:nth-child(even)),
@@ -2120,10 +2106,8 @@ const hasAds = !isAdFree(Astro.url.pathname);
       margin-bottom: 0.2rem;
       color: var(--muted);
       font-family: var(--display);
-      font-size: 0.7rem;
+      font-size: 0.86rem;
       font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
       content: attr(data-label);
     }
 
@@ -2134,8 +2118,9 @@ const hasAds = !isAdFree(Astro.url.pathname);
        title reads better than "label: value" for both shapes. */
     .article__body :global(.table--stack td:first-child) {
       padding-block: 0.75rem;
-      background: var(--ink);
-      color: var(--accent-contrast);
+      border-bottom-color: var(--line-strong);
+      background: color-mix(in srgb, var(--ink) 4%, #ffffff);
+      color: var(--ink);
       font-family: var(--display);
       font-size: 1.02rem;
       font-weight: 800;
@@ -2145,8 +2130,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
        body text stays readable; th strong two screens up already has to
        undo that for the same reason this does - bold text on the --ink
        title band below would otherwise be dark text on a dark band. */
-    .article__body :global(.table--stack td:first-child strong),
-    .article__body :global(.table--stack td:first-child a) {
+    .article__body :global(.table--stack td:first-child strong) {
       color: inherit;
     }
 
@@ -2194,10 +2178,6 @@ const hasAds = !isAdFree(Astro.url.pathname);
 
     .article__body :global(.table--scroll td:first-child) {
       background: var(--surface);
-    }
-
-    .article__body :global(.table--scroll tbody tr:nth-child(even) td:first-child) {
-      background: var(--bg);
     }
 
     @supports (width: 1cqi) {
@@ -2252,7 +2232,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
       border: 1px solid var(--line);
       border-radius: var(--card-radius);
       background: var(--surface);
-      box-shadow: 0 0.5rem 1.5rem rgb(15 39 54 / 0.06);
+      box-shadow: none;
     }
 
     .article__body :global(.underground-comparison tbody tr:nth-child(even)),
@@ -2272,18 +2252,17 @@ const hasAds = !isAdFree(Astro.url.pathname);
       margin-bottom: 0.2rem;
       color: var(--muted);
       font-family: var(--display);
-      font-size: 0.7rem;
+      font-size: 0.86rem;
       font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
       content: attr(data-label);
     }
 
     .article__body :global(.underground-comparison td:first-child) {
       grid-column: 1 / -1;
       padding-block: 0.8rem;
-      background: var(--ink);
-      color: var(--accent-contrast);
+      border-bottom-color: var(--line-strong);
+      background: color-mix(in srgb, var(--ink) 4%, #ffffff);
+      color: var(--ink);
       font-family: var(--display);
       font-size: 1.05rem;
       font-weight: 800;

@@ -50,10 +50,9 @@ const isDesktop = variant === "desktop";
        height, and now cannot drift from it. */
     --toc-summary-height: 3.4rem;
     --toc-border: 2px;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-md);
-    background: var(--surface);
-    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: #ffffff;
   }
 
   summary {
@@ -67,8 +66,8 @@ const isDesktop = variant === "desktop";
     list-style: none;
     color: var(--ink);
     font-family: var(--display);
-    font-size: 1rem;
-    font-weight: 800;
+    font-size: 1.1rem;
+    font-variation-settings: "wght" 620;
   }
 
   summary::-webkit-details-marker {
@@ -197,8 +196,8 @@ const isDesktop = variant === "desktop";
     padding: 0.5rem 0.65rem 0.5rem 0.85rem;
     border-left: 2px solid transparent;
     color: var(--muted);
-    font-size: 0.84rem;
-    font-variation-settings: "wght" 600;
+    font-size: 0.92rem;
+    font-variation-settings: "wght" 500;
     line-height: 1.35;
     text-decoration: none;
     transition:
