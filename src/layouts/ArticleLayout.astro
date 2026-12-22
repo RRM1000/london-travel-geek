@@ -36,6 +36,9 @@ import restaurantMapData from "../data/restaurants.json";
 import AreaHotels from "../components/AreaHotels.astro";
 import ListHotels from "../components/ListHotels.astro";
 import PublicToiletsMap from "../components/PublicToiletsMap.astro";
+import AreaPlanLinks from "../components/AreaPlanLinks.astro";
+import { articleScore } from "../lib/pageAnalytics";
+import { outOfSeason } from "../lib/season";
 import CombineWith from "../components/CombineWith.astro";
 import ArticleFaq from "../components/ArticleFaq.astro";
 import ShareButton from "../components/ShareButton.astro";
@@ -241,20 +244,30 @@ const shownTags = tags.filter(
     tags.findIndex((t) => tagToSlug(t) === tagToSlug(tag)) === i,
 );
 const relatedArticles = siteArticles
-  .filter((article) => article.id !== articleId)
-  .map((article) => ({
-    article,
-    score:
-      (article.data.category === category ? 4 : 0) +
-      article.data.tags.filter((tag) => tags.includes(tag)).length,
-  }))
-  .filter(({ score }) => score > 0)
+  .filter((article) => article.id !== articleId && !outOfSeason(article.id))
+  .map((article) => {
+    // A rare tag in common ("Stonehenge") says far more than a common one ("things to do"), so each shared
+    // tag counts for less the more guides carry it. How well read a guide is decides between close matches.
+    const theirs = new Set(article.data.tags.map(tagToSlug));
+    const shared = [...new Set(tags.map(tagToSlug))].filter((tag) => theirs.has(tag));
+    return {
+      article,
+      score:
+        shared.reduce((sum, tag) => sum + 4 / Math.log2(1 + (tagCounts.get(tag) ?? 1)), 0) +
+        (article.data.category === category ? 0.75 : 0) +
+        // Next door beats alike: an Islington reader can walk to King's Cross.
+        (area?.nearby.some((n) => n.slug === article.id) ? 2 : 0) +
+        Math.log10(1 + articleScore(article.id)) / 4,
+      linked: shared.length > 0 || article.data.category === category,
+    };
+  })
+  .filter(({ linked }) => linked)
   .sort(
     (a, b) =>
       b.score - a.score ||
       b.article.data.publishedAt.valueOf() - a.article.data.publishedAt.valueOf(),
   )
-  .slice(0, 3)
+  .slice(0, 6)
   .map(({ article }) => article);
 const breadcrumbs = [
   { label: "Home", href: "/" },
@@ -384,6 +397,7 @@ const hasAds = !isAdFree(Astro.url.pathname);
             walkingRoute={area.walkingRoute}
           />
         )}
+        {area && <AreaPlanLinks articleId={articleId} areaName={area.name} articles={siteArticles} walkSlug={area.walkingRoute?.slug} />}
         {/* BEFORE the body, not after it, and this is the only component that
             gets that treatment. Everything else here is a section of a guide
             someone is reading; this one is the answer to "public toilets near

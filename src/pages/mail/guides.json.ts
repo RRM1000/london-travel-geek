@@ -7,16 +7,11 @@ import { getCollection } from "astro:content";
 import { getImage } from "astro:assets";
 import { activeSite } from "../../sites";
 import { articleScore } from "../../lib/pageAnalytics";
-import seasonalPages from "../../../data/seasonal-pages.json";
+import { seasonWindows as windowsFor } from "../../lib/season";
 
 const SITE = "https://www.londontravelgeek.co.uk";
 const MOST_READ = 60;
 const NEW_FOR_DAYS = 62;
-
-const windowsFor = (slug: string): string[][] | null => {
-  const rule = seasonalPages.rules.find((r) => new RegExp(r.match).test(slug));
-  return rule && "windows" in rule ? (rule.windows as string[][]) : null;
-};
 
 export const GET: APIRoute = async () => {
   const all = (await getCollection("articles")).filter(

@@ -27,7 +27,7 @@ import SectionHeading from "../components/SectionHeading.astro";
 import PlannerBox from "../components/PlannerBox.astro";
 import NewsletterSignup from "../components/NewsletterSignup.astro";
 import { articleScore } from "../lib/pageAnalytics";
-import seasonalPages from "../../data/seasonal-pages.json";
+import { outOfSeason } from "../lib/season";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { activeSite } from "../sites";
 import { categoryHref } from "../lib/taxonomy";
@@ -133,13 +133,7 @@ const latestArticles = articles.filter((a) => !featuredIds.has(a.id));
 // The most-read guides of the last 28 days, by the part of the title before the colon. Under the
 // hero, so a visitor sees what other readers came for.
 const shortTitle = (t: string) => t.split(/[:(,]| [-–] /)[0].replace(/^(The|A) /, "").replace(/ 20\d\d$/, "").trim();
-const todayMMDD = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" }).slice(5);
-// A page whose season has passed (Black Friday in December) keeps its views for weeks; leave it out.
-const outOfSeason = (slug: string) => {
-  const rule = seasonalPages.rules.find((r) => new RegExp(r.match).test(slug));
-  const windows = rule && "windows" in rule ? (rule.windows as string[][]) : [];
-  return windows.length > 0 && !windows.some(([from, to]) => (from <= to ? todayMMDD >= from && todayMMDD <= to : todayMMDD >= from || todayMMDD <= to));
-};
+// A page whose season has passed (Black Friday in December) keeps its views for weeks; outOfSeason leaves it out.
 const popular = [...articles]
   .filter((a) => !outOfSeason(a.id))
   .sort((a, b) => articleScore(b.id) - articleScore(a.id))

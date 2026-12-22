@@ -2,6 +2,7 @@
 import RestaurantList from "../../components/RestaurantList.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { filterRoutes, matches, restaurants, type FilterRoute } from "../../lib/restaurants";
+import { getCollection } from "astro:content";
 import routeGuides from "../../data/restaurant-route-guides.json";
 
 export function getStaticPaths() {
@@ -27,7 +28,9 @@ const description =
     : `${list.length} places across London, with what each one is for and where it is.`;
 
 // Only areas with a guide get the cross-link, and only when it exists.
-const guide = route.kind === "area" ? list.find((r) => r.guide)?.guide : undefined;
+const published = new Set((await getCollection("articles")).filter((a) => !a.data.draft).map((a) => a.id));
+const areaGuide = route.kind === "area" ? list.find((r) => r.guide)?.guide : undefined;
+const guide = areaGuide && published.has(areaGuide) ? areaGuide : undefined;
 
 // A list that chases the same search as a ranked guide stays out of the index
 // and sends the reader to the guide: one page per search intent.

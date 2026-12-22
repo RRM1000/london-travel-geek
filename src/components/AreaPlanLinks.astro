@@ -1,0 +1,86 @@
+---
+// "Plan your day in Islington": the site's other pages about this area, under the At a glance box, where
+// most readers of an area guide still are. Every link is to a page of ours that exists.
+import type { CollectionEntry } from "astro:content";
+import { articleScore } from "../lib/pageAnalytics";
+import { outOfSeason } from "../lib/season";
+import { filterRoutes } from "../lib/restaurants";
+
+interface Props {
+  articleId: string;
+  areaName: string;
+  articles: CollectionEntry<"articles">[];
+  /** Already in the At a glance box. */
+  walkSlug?: string;
+}
+
+const { articleId, areaName, articles, walkSlug } = Astro.props;
+const areaSlug = articleId.replace(/-area-guide$/, "");
+const eat = filterRoutes().find((r) => r.kind === "area" && r.slug === areaSlug);
+
+const esc = areaName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+// "Kensington" must not claim the South Kensington guides, nor "Hampstead" the West Hampstead ones.
+const named = new RegExp(`(?<!(?:South|North|East|West) )\\b${esc}\\b(?!-)`, "i");
+const short = (t: string) => t.split(/[:(]/)[0].trim();
+
+const guides = articles
+  .filter((a) => a.id !== articleId && a.id !== walkSlug && !outOfSeason(a.id))
+  .filter((a) => named.test(a.data.title) || a.data.tags.some((t) => t.toLowerCase() === areaName.toLowerCase()))
+  .sort((a, b) =>
+    Number(b.id.startsWith("where-to-stay")) - Number(a.id.startsWith("where-to-stay")) ||
+    Number(named.test(b.data.title)) - Number(named.test(a.data.title)) ||
+    articleScore(b.id) - articleScore(a.id))
+  .slice(0, 4)
+  .map((a) => ({ href: `/articles/${a.id}/`, label: short(a.data.title) }));
+
+const links = [
+  ...(eat ? [{ href: `/restaurants/area/${eat.slug}/`, label: `Where to eat in ${areaName}` }] : []),
+  ...guides,
+  { href: "/whats-on/", label: "What's on in London this week" },
+  { href: "/plan-my-trip/", label: "Get a free day-by-day plan by email" },
+];
+---
+
+<nav class="area-plan" aria-labelledby="area-plan-title">
+  <p class="area-plan__title" id="area-plan-title">Plan your day in {areaName}</p>
+  <ul class="area-plan__list">
+    {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+  </ul>
+</nav>
+
+<style>
+  /* Doubled with the block class to outrank ArticleLayout's prose rules for lists and links. */
+  .area-plan {
+    margin: calc(var(--space-5) * -0.5) 0 var(--space-5);
+    padding: var(--space-3) var(--space-4) var(--space-4);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+
+  .area-plan .area-plan__title {
+    margin: 0 0 0.6rem;
+    font-family: var(--display);
+    font-size: 1.3rem;
+    font-variation-settings: "opsz" 30, "wght" 600;
+  }
+
+  .area-plan ul.area-plan__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 0.45rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .area-plan ul.area-plan__list li {
+    margin: 0;
+    padding: 0;
+  }
+
+  .area-plan ul.area-plan__list li::before,
+  .area-plan ul.area-plan__list li::marker {
+    content: none;
+  }
+</style>
