@@ -106,10 +106,6 @@ A working café **inside an actual Mongolian yurt**, in the grounds of a Limehou
 
 ### Feng Shang Princess, Regent's Park
 
-![The Feng Shang Princess, a red three-tiered Chinese pagoda restaurant moored on the Regent's Canal](../../assets/articles/unusual-restaurants-london/feng-shang-princess.jpg)
-
-*The Feng Shang Princess.*
-
 *Price not published · Cumberland Basin, Prince Albert Road, NW1 7SS*
 
 ```venue-card
@@ -119,6 +115,10 @@ Opening times: Mon–Thu 6pm to 11pm, Fri to midnight, Sat noon to midnight, Sun
 Best time: 5pm to 7pm, when food orders are 20% off
 Where: Cumberland Basin, Prince Albert Road, NW1 7SS
 ```
+
+![The Feng Shang Princess, a red three-tiered Chinese pagoda restaurant moored on the Regent's Canal](../../assets/articles/unusual-restaurants-london/feng-shang-princess.jpg)
+
+*The Feng Shang Princess.*
 
 A **three-tiered Chinese pagoda**, painted red and hung with lanterns, moored at Cumberland Basin on the Regent's Canal, ten minutes' walk from London Zoo. It was hand-built in the 1980s as the first floating restaurant of its kind in London, and the boat is the entire reason to book. The restaurant publishes no menu. Third-party listings show crispy aromatic duck rolls and wasabi king prawns.
 
