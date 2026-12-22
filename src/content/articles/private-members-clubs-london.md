@@ -70,6 +70,14 @@ Home House states that its rates include VAT. Soho House, Home House and the Gro
 
 *Soho: 40 Greek Street and 76 Dean Street · Shoreditch House, Ebor Street, E1 6AW · Every House £4,500 a year (2026)*
 
+```venue-card
+Price: Every House £4,500 a year, Local House from £1,300
+To join: £550 House Introduction Fee, returned as credit
+Guests: Up to three
+Without joining: Book a bedroom
+Where: 40 Greek Street, 76 Dean Street; Ebor Street, E1 6AW
+```
+
 Soho House has 48 Houses in 19 countries. In London the members-only Houses include the original **40 Greek Street** and **76 Dean Street** in Soho, **Shoreditch House** in the old Tea Building with a rooftop pool, **180 House** on the Strand with a rooftop pool and terrace, **White City House** in the former BBC Television Centre, **Electric House** in Notting Hill and **Little House Mayfair**.
 
 **What it costs in 2026:**
@@ -87,9 +95,19 @@ Soho House has 48 Houses in 19 countries. In London the members-only Houses incl
 
 ### Annabel's
 
-*46 Berkeley Square, W1J 5AT · £3,750 a year plus £1,850 to join ([Spear's](https://spearswms.com/luxury/london-best-private-members-clubs/), January 2026) · Mon–Tue 7.30am–1am, Wed–Fri 7.30am–3am, Sat 11.30am–3am, Sun 11.30am–midnight*
+*46 Berkeley Square, W1J 5AT · £3,750 a year plus £1,850 to join (Spear's, January 2026) · Mon–Tue 7.30am–1am, Wed–Fri 7.30am–3am, Sat 11.30am–3am, Sun 11.30am–midnight*
 
-Annabel's occupies No. 46, a Grade I listed Georgian house. It has restaurants, bars, a garden terrace and the nightclub downstairs. Spear's gave the under-35 rate as £2,250 a year with a £600 joining fee.
+```venue-card
+Price: £3,750 a year; under 35, £2,250
+To join: £1,850
+Opening times: From 7.30am Mon–Fri, 11.30am weekends
+Closes: 1am Mon–Tue, 3am Wed–Sat, midnight Sun
+Guests: Up to three
+Without joining: Tours on a few set days a year
+Where: 46 Berkeley Square, W1J 5AT
+```
+
+Annabel's occupies No. 46, a Grade I listed Georgian house. It has restaurants, bars, a garden terrace and the nightclub downstairs. The prices are [Spear's](https://spearswms.com/luxury/london-best-private-members-clubs/) figures from January 2026, which put the under-35 joining fee at £600.
 
 **How to apply:** through the online application form on the Birley Clubs site. The club rules forbid applying through a concierge service and forbid members from selling a proposal.
 
@@ -111,11 +129,20 @@ Annabel's occupies No. 46, a Grade I listed Georgian house. It has restaurants, 
 
 ### Ned's Club at The Ned
 
-*27 Poultry, EC2R 8AJ · £4,100 a year plus £1,250 to join (2026) · [Hotels.com](hotel:the-ned)*
+*27 Poultry, EC2R 8AJ · £4,100 a year plus £1,250 to join (2026)*
+
+```venue-card
+Price: £4,100 a year; under 30, £2,750
+To join: £1,250; under 30, £450
+Without joining: The hotel and ground-floor restaurants
+Where: 27 Poultry, EC2R 8AJ
+```
+
+**Rooms and prices:** [Hotels.com](hotel:the-ned)
 
 The Ned fills the former Midland Bank headquarters at Bank: a 250-room hotel, a banking hall of public restaurants, and **Ned's Club** above and below them. Upstairs is the rooftop with a heated pool, terraces and a restaurant; downstairs is **The Vault**, a late-night bar in the old bank vault, plus the Long Bar, a 620-square-metre gym and a spa built around a 20-metre pool. Membership covers the Ned's Clubs abroad too.
 
-**What it costs in 2026:** £4,100 a year and a £1,250 joining fee; under 30, £2,750 and £450. Soho House members pay the same subscription with a smaller joining fee (£625, or £225 under 30), but a Soho House card does not open Ned's Club. The application form asks for proposers, and the Ned's Club Committee decides.
+**What it costs in 2026:** Soho House members pay the same subscription with a smaller joining fee (£625, or £225 under 30), but a Soho House card does not open Ned's Club. The application form asks for proposers, and the Ned's Club Committee decides.
 
 **The dress code:** no gym or sportswear, no sliders, scruffy trainers or ripped trousers. Tailored shorts are allowed on the rooftop in summer only, never indoors after 5pm and never in The Vault. Bags go into the members' cloakroom.
 
@@ -125,9 +152,16 @@ The Ned fills the former Midland Bank headquarters at Bank: a 250-room hotel, a 
 
 *40 Dover Street, W1S 4NP · £3,200 a year plus a £1,600 assessment fee (2026) · Open 8am–3am*
 
+```venue-card
+Price: £3,200 a year; under 33, £1,500
+To join: £1,600 assessment fee; under 33, £500
+Opening times: 8am–3am
+Where: 40 Dover Street, W1S 4NP
+```
+
 A Mayfair townhouse with restaurants including Kyubi and Leo's, a members' lounge, a programme of exhibitions and live music, and hotel rooms on the top two floors. Members come from art, music and writing.
 
-**What it costs in 2026:** £3,200 a year for anyone 33 or older, plus a £1,600 member assessment fee. Under 33 it is £1,500 a year and a £500 fee; a spouse or partner at the same address pays £1,400 with no fee. London members can add The Arts Club Dubai for £1,400 more.
+**What it costs in 2026:** a spouse or partner at the same address pays £1,400 with no fee. London members can add The Arts Club Dubai for £1,400 more.
 
 **The dress code is "always elegant":** men are encouraged to wear a blazer after 6pm. Not allowed: T-shirts with large logos or slogans, ripped jeans, gym shoes, shorts or cargo trousers on men, sportswear and hooded tops, flip-flops and sliders, baseball caps and beanies, and **backpacks**. The front desk can turn away someone who meets the rules but is not, in its words, sufficiently well-presented.
 
@@ -137,13 +171,20 @@ A Mayfair townhouse with restaurants including Kyubi and Leo's, a members' loung
 
 *20 Portman Square, W1H 6LW · £2,250 a year plus £499 to join (2026)*
 
+```venue-card
+Price: £2,250 a year; under 35, £1,560
+To join: £499, and a member to propose you
+Guests: Up to three
+Where: 20 Portman Square, W1H 6LW
+```
+
 Robert Adam remodelled the house in the 1770s; his hand-painted ceilings, imperial staircase and glass dome survive. It spreads across three Georgian townhouses with a walled garden, a gym, sauna and steam room, and bedrooms for members and their guests.
 
 ![The brick Georgian front of Home House on Portman Square, with a pedimented porch, iron balconies and railings, and a white car parked outside](../../assets/articles/private-members-clubs-london/home-house-portman-square.jpg)
 
 *Home House, Portman Square. Photo: [No Swan So Fine](https://commons.wikimedia.org/wiki/File:Home_House,_20_Portman_Square,_Marylebone,_March_2023.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**What it costs in 2026:** full membership £2,250 a year; under 35, £1,560; **Social membership** £1,440, which covers weekdays after 6pm and all day at weekends and bank holidays, with no gym. Members living outside the UK pay £1,560. Each adds a £499 joining fee, and the rates include VAT.
+**What it costs in 2026:** **Social membership** £1,440, which covers weekdays after 6pm and all day at weekends and bank holidays, with no gym. Members living outside the UK pay £1,560. The joining fee is added to each, and the rates include VAT.
 
 **How to apply:** a member who knows you proposes you, and the Membership Committee votes by secret ballot; **two "no" votes** and you are not elected, with no reason given. The minimum age is 21.
 
@@ -153,19 +194,41 @@ Robert Adam remodelled the house in the 1770s; his hand-painted ceilings, imperi
 
 *2–5 Hertford Street, W1J 7RB · From £1,800 a year (Spear's, January 2026) · Mon–Tue 7am–1am, Wed 7am–2am, Thu–Fri 7am–3am, Sat noon–3am, closed Sunday*
 
+```venue-card
+Price: From £1,800 a year (Spear's, January 2026)
+Opening times: From 7am Mon–Fri, noon on Saturday
+Closes: 1am Mon–Tue, 2am Wed, 3am Thu–Sat
+Closed: Sunday
+Dress code: Jacket at all times
+Where: 2–5 Hertford Street, W1J 7RB
+```
+
 A run of houses on the corner of Shepherd Market with dining rooms, its own cigar shop and **Loulou's**, the nightclub in the basement. Membership enquiries go to the club's membership office by email.
 
-**The dress code:** a **jacket at all times**, which can come off on the Loulou's dance floor after 11pm. Collared or mandarin-collared shirts; chinos, cords, or jeans if they are smart, unfrayed and one colour; smart, clean trainers. No shorts, no sportswear of any kind (polo shirts included), no collarless shirts or T-shirts, no flip-flops or sandals and no dirty or "distressed" shoes.
+**The dress code:** the jacket can come off on the Loulou's dance floor after 11pm. Collared or mandarin-collared shirts; chinos, cords, or jeans if they are smart, unfrayed and one colour; smart, clean trainers. No shorts, no sportswear of any kind (polo shirts included), no collarless shirts or T-shirts, no flip-flops or sandals and no dirty or "distressed" shoes.
 
 ### Oswald's
 
 *25 Albemarle Street, W1S 4HU · Mon–Fri 10am–1am, Sat 6pm–1am, closed Sunday*
 
-A second Mayfair club from the same owner as 5 Hertford Street, serving vintage wines at more affordable prices. **Jackets are required at all times**, the same shirt, jeans and trainer rules apply as at 5 Hertford Street, and **photography is not permitted anywhere in the club at any time**.
+```venue-card
+Opening times: Mon–Fri 10am–1am, Sat 6pm–1am
+Closed: Sunday
+Dress code: Jacket at all times
+Where: 25 Albemarle Street, W1S 4HU
+```
+
+A second Mayfair club from the same owner as 5 Hertford Street, serving vintage wines at more affordable prices. The same shirt, jeans and trainer rules apply as at 5 Hertford Street, and **photography is not permitted anywhere in the club at any time**.
 
 ### The Groucho Club
 
 *45 Dean Street, W1D 4QB · £1,500 a year (2026)*
+
+```venue-card
+Price: £1,500 a year; 35 and under, £880
+To join: Two members to propose you
+Where: 45 Dean Street, W1D 4QB
+```
 
 Members come mostly from publishing, media, film, music and the arts. There are bars, restaurants, a snooker room and 17 bedrooms for members and their guests.
 
@@ -173,15 +236,25 @@ Members come mostly from publishing, media, film, music and the arts. There are 
 
 *The Groucho Club, Dean Street. Photo: [Ewan Munro](https://commons.wikimedia.org/wiki/File:Groucho_Club,_Soho,_W1_%282711860818%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-**What it costs in 2026:** £1,500 a year for London members aged 36 and over, **£880 for 35 and under**, and £1,100 for members living outside London (£880 if 35 or under). Applications go through the club's online form, and an applicant needs two existing members to propose them.
+**What it costs in 2026:** the full rate is for London members aged 36 and over. Members living outside London pay £1,100, or £880 if 35 or under. Applications go through the club's online form.
 
 ### The Conduit
 
 *6 Langley Street, Covent Garden, WC2H 9JA · £1,500 a year (2026) · Mon–Thu 7am–11pm, Fri 7am–midnight, Sat 10am–11pm, closed Sunday*
 
-A club for people working on social and environmental change, with talks, events, bars and workspace. Membership is £1,500 a year, or **£1,250 for people working in the not-for-profit sector**, and cheaper out-of-town rates exist for those living outside the M25. Applicants usually hear within 14 days. There is no strict dress code, but shoes must be worn.
+```venue-card
+Price: £1,500 a year; not-for-profit staff £1,250
+Opening times: From 7am Mon–Fri, 10am Sat
+Closes: 11pm, midnight on Friday
+Closed: Sunday
+Guests: Two in the day, plus two at evening events
+Without joining: Tours, a café and a rooftop restaurant
+Where: 6 Langley Street, Covent Garden, WC2H 9JA
+```
 
-**The rules:** two guests in the day, plus two more at evening events, each registered in the members' app on the day. A guest can visit **three times in any 12 months**, after which they are expected to apply.
+A club for people working on social and environmental change, with talks, events, bars and workspace. Cheaper out-of-town rates exist for those living outside the M25. Applicants usually hear within 14 days. There is no strict dress code, but shoes must be worn.
+
+**The rules:** guests are registered in the members' app on the day. A guest can visit **three times in any 12 months**, after which they are expected to apply.
 
 **The way in without joining:** the club runs **30-minute tours** on weekdays between 7am and 7pm, open days from 3pm and open evenings from 6pm, booked through [its visit page](https://www.theconduit.com/visit-the-conduit/). Its two restaurants take the public: **Birchwood**, the ground-floor café, is open to everyone every day, and **[Nettle](https://www.sevenrooms.com/explore/nettle/reservations/create/search/)**, the rooftop restaurant cooking seasonal British produce over fire, takes bookings.
 
