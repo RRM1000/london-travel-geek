@@ -383,7 +383,7 @@ Button: Visit the website | https://burgerandbeyond.co.uk/
 
 *The whole table at Burger & Beyond.*
 
-**Second in the 2026 National Burger Awards**, and the most-cited name here after the top two.
+**Second in the signature round of the 2026 National Burger Awards**, and the most-cited name here after the top two.
 
 The **Bacon Butter Burger** is what it entered: a dry-aged patty, **double American cheese, crispy pancetta, burnt butter mayo and onion** (October 2026 prices). Beyond it, the **Bougie Burger** (£22) with two patties, marrownaise and beef-fat onions, and a **Krispie fried chicken burger** with miso maple butter.
 
