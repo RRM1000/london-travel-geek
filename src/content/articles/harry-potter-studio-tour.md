@@ -38,7 +38,7 @@ Title: Ways to book the Studio Tour
 Option: Entry and coach | Coach from Victoria, Paddington or Marble Arch | From £92 | Ticket and return coach. About four hours inside, or six on the extended stay. | Check dates | 52391
 Option: Door to door | Hotel pickup in Zone 1 | From £158 | Ticket and a shared car, up to eight people. Free cancellation up to 14 days before. | Check dates | 297085
 Option: Ticket and a boat trip | Studio Tour and Thames cruise | From £82.64 | Ticket and a hop-on hop-off cruise, usable on another day. No transport to the studio, and no refunds. | Check dates | 469400
-Option: Cheapest | Ticket direct, and the train | £72.90 | £58.50 ticket, £14.40 return train from Euston and the free shuttle bus. | See how it works | #tour-packages-compared-and-what-they-really-cost
+Option: Cheapest | Ticket direct, and the train | £72.90 | £58.50 ticket, two £7.20 off-peak trains and the free shuttle bus. | See how it works | #tour-packages-compared-and-what-they-really-cost
 Note: Prices are for one adult in December 2026. If the studio's own site is sold out for your date, check the packages for the same day.
 ```
 

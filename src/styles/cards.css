@@ -95,6 +95,8 @@
 .venue-card__level--ahead::before { background: #d98a12; }
 .venue-card__level--hard::before { background: var(--accent); }
 
+.venue-card__rating { font-variation-settings: "wght" 720; }
+
 .venue-card__note {
   color: var(--muted);
   font-size: 0.88rem;

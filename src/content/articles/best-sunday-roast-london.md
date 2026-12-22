@@ -84,6 +84,7 @@ The ranked pubs are mostly a Tube ride out, in Highgate, Islington, Stockwell, H
 What to order: Rib of beef, the only roast
 Price: £33
 Sunday roast: 12pm to 4pm
+Nearest station: Piccadilly Circus
 Booking: hard | Tables released Thursdays at 10.30am, three weeks ahead
 Children: Not in the ground-floor pub at weekends
 Button: Visit the pub's site | https://www.devonshiresoho.co.uk/
@@ -109,6 +110,7 @@ Three video reviewers who filmed here in 2026 all describe the same problem: get
 What to order: Roast rib of beef
 Price: £32
 Children's roast: Beef, £15
+Nearest station: Highgate
 Booking: ahead | Garden tables by phone, 48 hours ahead
 Vegetarian roast: Vegetable and chestnut, £22
 Button: Book a table | https://booking.resdiary.com/widget/Standard/TheRedLionandSun/15205
@@ -140,6 +142,7 @@ The pub has two beer gardens in Highgate Village, open weather permitting.
 What to order: The day's joint for the table
 Price: Mains from £24
 Sunday roast: Until 3.45pm
+Nearest station: Stockwell
 Booking: walk-in | Some tables kept back; bookings up to four weeks ahead
 Dogs: Welcome, in the bar area
 Button: Book a table | https://cantonarms.com/bookings/
@@ -169,6 +172,7 @@ The menu is written each day around meat for the table. The showpiece is a **lam
 What to order: Highland beef rump
 Price: £27 to £29
 Sunday roast: 12pm to 4pm
+Nearest station: Angel
 Booking: ahead | Online
 Vegetarian roast: None
 Button: Book a table | https://www.sevenrooms.com/explore/thebaring/reservations/create/search/
@@ -190,6 +194,7 @@ Three plated roasts with roast potatoes, hispi cabbage and gravy: **dry-aged Hig
 What to order: Beef rump, then the honey tart
 Price: £42 for two courses, £48 for three
 Sunday roast: 12pm to 4pm, 6pm to 9pm
+Nearest station: Bethnal Green
 Booking: ahead | Online
 Groups: Nine or more can have it family-style
 Button: Book a table | https://www.opentable.co.uk/r/the-marksman-hackney-reservations-london?lang=en-GB&ot_source=website&restref=208518
@@ -217,6 +222,7 @@ Drink downstairs first.
 What to order: Piri-piri chicken for two
 Price: £50 to £52 for two
 Sunday lunch: Until 4.45pm
+Nearest station: Barnes Bridge
 Booking: walk-in | Some tables kept back; also online
 Balcony: Six tables for two, first come, first served
 Button: Book a table | https://www.watermansarms.co.uk/reservations
@@ -234,6 +240,7 @@ Button: Book a table | https://www.watermansarms.co.uk/reservations
 What to order: The masala chicken thali
 Price: £42 to £45
 Sunday roast: 11am to 9.30pm
+Nearest station: Angel
 Booking: ahead | Online
 Vegetarian roast: Thali, £42
 Button: Book a table | https://www.sevenrooms.com/explore/thetamilcrown/reservations/create/search
@@ -255,6 +262,7 @@ Sibling to The Tamil Prince, also in Islington; two separate pubs.
 What to order: Venison scotch egg, then a roast for two
 Price: £64 for two courses, £79 for three
 Sunday roast: Until 8.15pm
+Nearest station: Fulham Broadway
 Booking: hard | Opens 90 days ahead; a no-show costs £50 a head
 Button: Visit the pub's site | https://harwoodarms.com/
 ```
@@ -273,6 +281,7 @@ The roast is carved for two: Jersey beef sirloin (£7.50 a head extra), bacon-wr
 What to order: Shorthorn beef sirloin
 Price: £28 to £33
 Vegetarian roast: Aubergine wellington, £28
+Nearest station: Tufnell Park
 Booking: ahead | Online; seven or more by email or phone
 Button: Book a table | https://www.sevenrooms.com/reservations/thebullandlast
 ```
@@ -294,6 +303,7 @@ The menu changes daily. A late-October Sunday had **roast sirloin of native Shor
 ```venue-card
 What to order: Saddleback porchetta
 Price: £45 to £60 a sharing plate
+Nearest station: Denmark Hill
 Booking: ahead | Goes two to three weeks out
 Button: Book a table | https://www.sevenrooms.com/reservations/thecamberwellarms
 ```
@@ -314,6 +324,7 @@ The most-cited pub roast in south London — four independent sources, more than
 What to order: 48-day-aged sirloin
 Price: £24 to £28.50
 Sunday roast: Until 8.30pm
+Nearest station: Highbury & Islington
 Booking: ahead | Online; garden tables by phone only
 Sharing joints: £55 to £100, ordered when you book
 Button: Book a table | https://www.opentable.co.uk/the-drapers-arms-reservations-london?rid=53308&restref=53308
@@ -397,6 +408,7 @@ Four of the best-supported roasts in London are served in restaurants: no bar to
 What to order: The All In, for two or more
 Price: £28 a head, or £18 to £27 a plate
 Sunday roast: All day, last table 8pm
+Nearest station: Piccadilly Circus
 Booking: walk-in | Some tables kept back; also online
 Step-free: No, a basement with no lift
 Button: Book a table | https://theblacklock.com/soho-reservations/
@@ -422,6 +434,7 @@ The same menu runs at all five London sites (Soho, the City, Shoreditch, Covent 
 What to order: Dry-aged rump or sirloin
 Price: £29.50 to £35
 Sunday roast: Guaranteed until 5pm
+Nearest station: Shoreditch High Street
 Booking: ahead | Online, for groups of up to 14
 Children: A smaller roast if you ask when booking
 Button: Book a table | https://thehawksmoor.com/book-a-table/?location=11335
@@ -443,6 +456,7 @@ That roast is **dry-aged rump (£29.50) or sirloin (£35)** with beef-dripping p
 What to order: A roast, with the confit potatoes
 Price: £49 for two courses, £59 for three
 Sunday roast: 12pm to 3.30pm
+Nearest station: Farringdon
 Booking: ahead | Online
 Payment: Card only, plus 13.5% service
 Button: Book a table | https://www.opentable.co.uk/the-quality-chop-house-reservations-london?restref=96150&lang=en-GB&ot_source=Restaurant%20website
@@ -464,6 +478,7 @@ Sunday is a set lunch. On 1 November 2026 the roasts were Aberdeen Angus rump wi
 What to order: Dairy cow rump
 Price: £32, plus 15% service
 Sunday roast: All day, last table 9pm
+Nearest station: Piccadilly Circus
 Booking: ahead | Cancelling within 48 hours costs £50 a head
 Vegan roast: Maitake mushroom, £32
 Button: Book a table | https://www.sevenrooms.com/reservations/fallowstjames
