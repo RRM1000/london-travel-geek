@@ -72,7 +72,7 @@ Good for: Large, loud groups, with a set menu
 Where: Covent Garden, WC2H 9NJ
 ```
 
-Asked "Is your food Halal?" in its own FAQ, Souk answers: **"Yes it's 100% Halal HMC certified."** If an independently audited kitchen is what you need, ask when you book.
+Asked "Is your food Halal?" in its own FAQ, Souk answers: **"Yes it's 100% Halal HMC certified."** **The HMC's public register does not list Souk**, so if an independently audited kitchen is what you need, ask to see the certificate when you book.
 
 It has cooked North African food in central London **since 1998**, in a low-lit basement fitted out with lanterns, rugs and cushioned banquettes.
 
