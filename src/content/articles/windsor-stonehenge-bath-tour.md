@@ -38,11 +38,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 > - **Windsor Castle is closed on Tuesdays and Wednesdays**, so on those days the Windsor stop is the town and the outside of the castle.
 > - **The Oxford version** (£71 to £73) always includes a guided walk in Oxford; the castle and Stonehenge entries are still options.
 
-**Book the combo:**
-
-- **£79** — <a href="https://www.getyourguide.com/activity/-t945?partner_id=WWP7I0R&amp;cmp=windsor-stonehenge-bath-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge, Bath and the Roman Baths</a>, 11 to 12 hours, rated 4.5 from 6,156 reviews; choose the option with entries
-- **£135** — <a href="https://www.getyourguide.com/activity/-t18402?partner_id=WWP7I0R&amp;cmp=windsor-stonehenge-bath-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor Castle, Bath and Stonehenge with both admissions included</a>, 11 hours; the Roman Baths are extra
-- **£71** — <a href="https://www.getyourguide.com/activity/-t71373?partner_id=WWP7I0R&amp;cmp=windsor-stonehenge-bath-tour" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Windsor, Stonehenge and Oxford</a>, with a guided walk in Oxford, rated 4.4 from 6,005 reviews
+```book-box
+Title: Ways to book Windsor, Stonehenge and Bath
+Option: Two tickets included | Windsor Castle, Bath and Stonehenge | £135 | Castle and Stonehenge entry in the price. 11 hours. The Roman Baths are extra. | Check dates | 18402
+Option: Choose your tickets | Windsor, Stonehenge and Bath | From £79 | Coach and guide, no entry at this price: pick the option with entries. 4.5 from 6,156 reviews. | Check dates | 945
+Option: Oxford, not Bath | Windsor, Stonehenge and Oxford | From £71 | Guided walk in Oxford included, castle and stones optional. 4.4 from 6,005 reviews. | Check dates | 71373
+Option: Two stops, more time | Stonehenge and Bath | £85 | Stonehenge entry included, and the afternoon in Bath. | Check dates | 61147
+Note: Prices are for one adult in December 2026. Evan Evans sells the three-stop day direct at £169 with all three tickets.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="945" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

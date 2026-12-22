@@ -34,13 +34,16 @@ faq:
 
 > 💡 **The Short Version:** **Paddington to Moreton-in-Marsh, 1h25, £54.00 off-peak return** — and a single is £53.00, so always buy the return. The **Pulhams 801** leaves the station for **Stow in 20 minutes and Bourton in 40**, hourly, **including Sundays**. The **855 to Bibury runs Monday to Saturday and not at all on Sunday**; nor does the **606** to Broadway or the Stagecoach **1/2/3** to Chipping Campden. A **£8.50 day ticket** on the bus covers the lot. Driving is **2h14 and 88 miles** to Bourton, where 10 hours' parking is **£10.60** — against **free** at Stow Fosseway and **free** at Burford. **Bibury has no car park.** Nothing in the Cotswolds needs a ticket, so the paid attractions are all optional. **Or skip the buses** — the <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£89 small-group tour</a> covers Burford, Bibury, Bourton and Stow in 9½ hours from South Kensington.
 
+```book-box
+Title: Ways to book the Cotswolds
+Option: Small group | Burford, Bibury, Bourton and Stow | £89 | No more than 16 people, 9½ hours from South Kensington. No children under seven. | Check dates | 215430
+Option: Stonehenge as well | Stonehenge and Bourton by minibus | £85 | Stonehenge entry included, with early access, then 1½ hours in Bourton. | Check dates | 876613
+Option: Cheapest coach | Burford, Bibury and Bourton | £74 | Full-size coach from Paddington, 10 hours, with 2h20 in Bourton. | Check dates | 795342
+Option: Cheapest | Train and the 801 bus | £54 plus £8.50 | Return train to Moreton and a bus day ticket, for Bourton and Stow. Also runs on Sundays. | See how it works | #the-one-day-pairings-that-work
+Note: Prices are for one adult. The villages are free to walk round, so there is no entry ticket to add.
+```
+
 > ⚠️ **Great Western trains cannot run to or from Paddington from Sunday 27 December 2026 to Sunday 3 January 2027, for the Dolphin Junction upgrade.** Most long-distance trains start and finish at Reading; check your date before you book ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
-
-**Book a tour direct:**
-
-- **£89** — <a href="https://www.getyourguide.com/activity/-t215430?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Small-Group Tour</a>, Burford, Bibury, Bourton and Stow — the classic four villages, 4.8 from 5,186 reviews
-- **£74** — <a href="https://www.getyourguide.com/activity/-t795342?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Cotswolds Villages Group Tour</a> — the cheapest coach, Burford, Bibury and Bourton
-- **£89** — <a href="https://www.getyourguide.com/activity/-t927065?partner_id=WWP7I0R&amp;cmp=cotswolds-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">7 Unmissable Cotswolds Stops</a> — the widest line-up, including Chipping Campden and Snowshill
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="215430" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

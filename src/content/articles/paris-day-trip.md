@@ -39,9 +39,12 @@ This is an international border, and Eurostar does the checks at St Pancras befo
 
 > 💡 **The Short Version:** **St Pancras to Gare du Nord, from 2h16 direct.** Eurostar Standard around **£55** booked two weeks ahead, up to **£220+** booking on the day; **Eurostar Plus** roughly **£95–£300**; **Eurostar Premier** a flatter **£245–£361** whatever the date. **Arrive 75 minutes before departure** for Standard or Plus (45 for Premier) — UK exit, French entry and EU Entry/Exit System registration all happen at the station before you board. You need **a passport, not an ID card**, issued within **10 years** and valid **3 months** after you leave France — no ETA or visa required for a UK citizen heading out. **Luggage: 2 bags + 1 daypack** (3 for Premier), 85cm max. The earliest sensible train (07:01) and the last one with reliable seats (about 19:11) give you **roughly 7 hours in Paris** — nearer 8 if you take the 06:01. That's **two or three things**, not five rushed. **Or let someone else plan the day** — the <a href="https://www.getyourguide.com/activity/-t11108?partner_id=WWP7I0R&amp;cmp=paris-day-trip-eurostar-package" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£289 escorted day trip</a> bundles the Eurostar, a Seine cruise and Eiffel Tower entry into one booking. **If you'd rather stay the night** — four hotels below, from a design hotel opposite Gare du Nord to a budget three-star in the Marais.
 
-**Book a tour direct:**
-
-- **From £289** — <a href="https://www.getyourguide.com/activity/-t11108?partner_id=WWP7I0R&amp;cmp=paris-day-trip-eurostar-package" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Paris day trip with lunch on the Eiffel Tower, Eurostar travel included</a> — a coach tour, a Seine cruise and entry to the tower
+```book-box
+Title: Ways to book a day in Paris
+Option: Planned for you | Escorted day trip with Eurostar | From £289 | Return Eurostar, coach tour, lunch on the Eiffel Tower, entry to the tower and a Seine cruise. | Check dates | 11108
+Option: Cheapest | Eurostar on your own | About £55 each way | Standard, booked two weeks ahead. A week ahead is about £75, and the same day £220. | See the fares | #booking-ahead-is-the-whole-game
+Note: Prices are for one adult. Sights, meals and the Métro are extra if you go on your own.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="11108" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

@@ -41,6 +41,15 @@ faq:
 > - **Winter:** the big sightseeing boats run all year, and the last City Cruises sailing to Greenwich drops to 14:40 from 26 October.
 > - **Or book on GetYourGuide:** the <a href="https://www.getyourguide.com/activity/-t71379?partner_id=WWP7I0R&amp;cmp=thames-river-cruises-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Westminster to Greenwich cruise</a> there has 25,506 reviews at 4.5, from £17. Prices September 2026.
 
+```book-box
+Title: Ways to book a Thames cruise
+Option: Cheapest | One-day river pass | £9 | Hop on and off at Westminster, the London Eye, Tower and Greenwich, with the captain's commentary. | Check dates | 1382143
+Option: Lunch on board | Two-course lunch cruise | £36 | 105 minutes on the river, with tea and coffee. | Check dates | 26664
+Option: An evening out | Dinner cruise with dancing | £81 | Three hours with a live performance. | Check dates | 5275
+Option: Fast | Speedboat with a comedian guide | From £65 | 50 minutes. Not for pregnant passengers or anyone with a back or neck condition. | Check dates | 16670
+Note: Prices are for one adult in September 2026.
+```
+
 ## Which cruise to pick
 
 | If you want | Book | Adult price | Details |

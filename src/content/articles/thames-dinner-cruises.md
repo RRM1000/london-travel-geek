@@ -41,12 +41,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 > - **Cheaper:** the two-hour **evening cruise with canapés** from Tower Millennium Pier at 6.30pm, **£45 to £49**, no fixed seats.
 > - **On land:** **Bustronome**, a glass-roofed double-decker, serves six courses for **£120** from Victoria Embankment at 7.15pm.
 
-**Book a cruise direct:**
-
-- **£79** — <a href="https://www.getyourguide.com/activity/-t5275?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thames dinner cruise from Westminster Pier, three courses and live music</a> — the nightly sailing, rated 4.3 from 2,610 reviews (December 2026)
-- **£109** — <a href="https://www.getyourguide.com/activity/-t37172?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thames dinner cruise with a live jazz band</a> — the same route with two jazz sets, selected nights only
-- **£40** — <a href="https://www.getyourguide.com/activity/-t29923?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">two-hour evening cruise with bubbly and canapés from Tower Pier</a> — the cheaper evening on the water, without a sit-down meal
-- **£160** — <a href="https://www.getyourguide.com/activity/-t176220?partner_id=WWP7I0R&amp;cmp=thames-dinner-cruises" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Bustronome six-course dinner on a glass-roofed bus</a> — the land version, with drinks
+```book-box
+Title: Ways to book a dinner cruise
+Option: Every evening | Three-course dinner cruise | From £79 | Three hours from Westminster Pier at 7.45pm, with a live singer and dancing. Drinks are extra. | Check dates | 5275
+Option: Jazz night | Dinner cruise with a live band | £109 | Three courses and two jazz sets from Westminster Pier, on selected nights only. | Check dates | 37172
+Option: Cheapest | Evening cruise with canapés | From £40 | Two hours from Tower Pier at 6.30pm, with bubbly. No sit-down meal and no fixed seats. | Check dates | 29923
+Option: On land | Bustronome six-course dinner | From £160 | A glass-roofed bus, with drinks. £120 on Bustronome's own site with water and hot drinks only. | Check dates | 176220
+Note: Prices are for one adult in December 2026. The nightly cruise is rated 4.3 from 2,610 reviews.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="5275" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

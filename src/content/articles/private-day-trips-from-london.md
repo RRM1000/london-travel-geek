@@ -36,11 +36,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
 > - **The Cotswolds and Highclere are where a car pays off:** the villages are far apart and badly served by buses, and Highclere has no public transport from its station.
 > - **Black cab versions** cost £575 to Stonehenge and Woodhenge and £950 for a Downton Cotswolds day.
 
-**Book a private day trip:**
-
-- **£345** — <a href="https://www.getyourguide.com/activity/-t1458253?partner_id=WWP7I0R&amp;cmp=private-day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge private day trip with driver</a>, 8 hours, with optional stops at Salisbury or Avebury
-- **£540** — <a href="https://www.getyourguide.com/activity/-t1447270?partner_id=WWP7I0R&amp;cmp=private-day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Private Cotswolds day trip with driver</a>, 10 hours, with a pub lunch stop
-- **£865** — <a href="https://www.getyourguide.com/activity/-t1500508?partner_id=WWP7I0R&amp;cmp=private-day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Downton Abbey private day tour</a>, 10 hours, Highclere Castle and the filming villages, for up to six
+```book-box
+Title: Private day trips with your own driver
+Option: Stonehenge | Stonehenge, with Salisbury or Avebury | From £345 | 8 hours. The stops at Salisbury and Avebury are optional. | Check dates | 1458253
+Option: Two places in a day | Stonehenge and Bath | From £390 | 10 hours, with the stops and the timing up to you. | Check dates | 1421682
+Option: Village to village | The Cotswolds, with a pub lunch stop | From £540 | 10 hours, to villages the buses barely link. | Check dates | 1447270
+Option: Downton Abbey | Highclere Castle and the filming villages | From £865 | 10 hours, for up to six people. Check the castle is open on your date. | Check dates | 1500508
+Note: Lowest prices in December 2026. They change with group size, and entry tickets are usually extra. One or two people pay less on a coach, at £71 to £79 each.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="1458253" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

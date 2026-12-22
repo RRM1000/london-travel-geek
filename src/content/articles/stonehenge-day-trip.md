@@ -37,11 +37,14 @@ Stonehenge sits off the A303 with no station near it. The public transport route
 
 > 💡 **The Short Version:** **Adult advance £27.20–£32.30** by date, **15% more on the day**, children half price, **members free** — and **National Trust England members free too**. **Open 09:30–17:00 daily**, shut only on Christmas Day, **last ticket sold 14:30**. Train **Waterloo to Salisbury, 1h23, from £16.40**, then the **Stonehenge Tour bus, £43.50 including admission** — but only **five buses out in winter, the last at 14:05**. **Inside the circle is the Stone Circle Experience only, from £70.** **Free at the solstices and equinoxes** — next up **22 December 2026**. **Allow two hours** on site. Parking **£4**. **Or skip the once-an-hour bus from Salisbury** — a <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£66 coach tour with admission included</a> covers the transport and the ticket in one booking.
 
-**Book a tour direct:**
-
-- **£66** — <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge morning trip, entry included</a>, 6½ hours from Cromwell Road — the simplest way in if the stones are the whole point
-- **£85** — <a href="https://www.getyourguide.com/activity/-t61147?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Stonehenge and Bath, with Stonehenge entry</a> — pairs the stones with an afternoon in Bath
-- **£140.25** — <a href="https://www.getyourguide.com/activity/-t11109?partner_id=WWP7I0R&amp;cmp=stonehenge-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Inner Circle access, inside the stones</a> — inside the circle at sunrise or sunset, plus Bath and Lacock
+```book-box
+Title: Ways to book Stonehenge
+Option: Entry included | Stonehenge morning trip | £66 | Coach from Cromwell Road with a driver-guide, entry and audio guide. Back in 6½ hours. | Check dates | 219849
+Option: Two places in a day | Stonehenge and Bath | £85 | Stonehenge entry, then an afternoon in Bath. 11 hours. Roman Baths about £23.50 extra. | Check dates | 61147
+Option: Inside the stones | Inner circle, Bath and Lacock | £140.25 | You stand inside the circle at sunrise or sunset, when the site is closed. 12 hours. | Check dates | 11109
+Option: Cheapest | Stonehenge, morning or afternoon | £36.80 | Coach and entry. No live guide, only the audio guide on your own phone. | Check dates | 657
+Note: Prices are for one adult. Going alone by train and bus costs about £80, more than the cheaper coaches.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="219849" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

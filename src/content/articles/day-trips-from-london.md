@@ -39,6 +39,15 @@ The good day trips from London are about an hour away, and the money is in the e
 > - **Where a coach tour beats the train:** **Stonehenge** and **the Cotswolds**.
 > - **Or book a tour:** <a href="https://www.getyourguide.com/activity/-t219849?partner_id=WWP7I0R&amp;cmp=day-trips-from-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided day trips from £66</a> cover the transport and the ticket in one booking.
 
+```book-box
+Title: Ways to book a day trip
+Option: Entry included | Stonehenge by coach | £66 | Transport and the ticket in one booking. There is no direct train. | Check dates | 219849
+Option: Small group | The Cotswolds | £89 | The villages have almost no transport between them. No entry tickets to add. | Check dates | 215430
+Option: Three stops | Leeds Castle, Canterbury and Dover | £105 | By coach, because Leeds Castle has no useful station. | Check dates | 1309
+Option: Cheapest | Windsor by train | £7.90 each way | 28 to 38 minutes from Paddington. Castle ticket £32 booked ahead, closed Tuesdays and Wednesdays. | Read the guide | /articles/windsor-day-trip/
+Note: Prices are for one adult. Oxford, Cambridge and Bath have direct trains too.
+```
+
 > ⚠️ **Paddington is closed to Great Western trains from Sunday 27 December 2026 to Sunday 3 January 2027, which cuts the Windsor, Oxford, Bath and Cotswolds trains.** The detail for each is on its guide, and on [National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work).
 
 ## The day trips, compared

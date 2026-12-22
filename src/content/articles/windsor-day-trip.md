@@ -39,6 +39,15 @@ Entry to Windsor Castle is included in the London Pass, which pays off only if y
 
 > 💡 **The Short Version:** **2027 tickets: £33.00 adult in advance, £16.50 child, £99.00 for two and two.** **Closed Tuesdays and Wednesdays.** **Paddington via Slough, 28–38 minutes, £7.90 off-peak**, or **Waterloo direct, 53 minutes, £8.90**. **Contactless works, Oyster does not.** **St George's Chapel is shut to visitors on Sundays.** **Changing of the Guard is Thursday and Saturday at 11:00.** Allow **1½ to 2 hours** inside. **2FOR1 does not cover the Castle.** Sign your ticket on the way out and it becomes a **free pass for a year**. **Or book a coach tour** — the <a href="https://www.getyourguide.com/activity/-t18994?partner_id=WWP7I0R&amp;cmp=windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">£69 afternoon sightseeing tour</a> includes Castle entry and the coach both ways.
 
+```book-box
+Title: Ways to book Windsor Castle
+Option: Entry and coach | Windsor Castle in an afternoon | £69 | Castle ticket, audio guide and the coach both ways. No live guide. | Check dates | 18994
+Option: Two sights in a day | Windsor Castle and Stonehenge | £81 | 10 hours by coach. Pick the option that names both entry tickets. | Check dates | 1460124
+Option: Three stops | Windsor Castle, Bath and Stonehenge | £135 | Castle and Stonehenge entry included, 11 hours. The Roman Baths are extra. | Check dates | 18402
+Option: Cheapest | Train and castle ticket | £48.80 | £33 ticket booked ahead and two £7.90 off-peak fares from Paddington. | See how it works | #if-you-only-want-the-castle-take-the-train
+Note: Prices are for one adult, with the 2027 castle ticket. The Castle is closed on Tuesdays and Wednesdays.
+```
+
 > ⚠️ **Great Western trains do not run between Paddington and Slough from Sunday 27 to Wednesday 30 December 2026, and the Elizabeth line does not run between Paddington and Reading.** From Thursday 31 December to Sunday 3 January the Elizabeth line stops at Hayes & Harlington, with replacement buses on to Slough, and on Saturday 28 and Sunday 29 November the lines to and from Paddington are shut. Waterloo to Windsor & Eton Riverside is the other route, and South Western Railway has its own engineering work over the same dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
 
 **The Windsor, Stonehenge and Bath coach tour, from £71, does not get you inside the Castle.** Its inclusions list reads "Admissions to Windsor Castle, Stonehenge and Roman Baths (IF PURCHASED)" — so the tickets are yours to buy on top, and on a Tuesday or Wednesday there is nothing to go into at the Windsor end. [Which tours include what](#day-tours-that-include-windsor-compared) is below. [Stonehenge from London](/articles/stonehenge-day-trip/) and [Bath from London](/articles/bath-day-trip/) price the other two stops.
