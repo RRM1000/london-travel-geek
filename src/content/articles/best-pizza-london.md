@@ -84,13 +84,29 @@ The [2026 National Pizza Awards](https://nationalpizzaawards.co.uk/the-uks-best-
 
 *Bermondsey · 4 Tanner Street · opened 11 November 2026 · Cited by 1 source · National Pizza of the Year and Pizza Chef of the Year 2026, National Pizza Awards · [website](https://fivefeet.co.uk/)*
 
-The title is decided at a live cook-off, where finalists make their pizza in front of the judges, so Five Feet won it a week before opening its doors. Jack Ellingham won with a Sicilian, or Grandma-style, square pie: sausage and broccoli over vodka sauce, with fior di latte, provolone, friarielli greens, pickled chillies, ricotta and Coolea cheese. He also took Pizza Chef of the Year in the technical round. Ellingham was a baker at Dusty Knuckle; the restaurant comes from Jay Patel of Legare, also in Bermondsey.
+```venue-card
+What to order: Sausage and broccoli square pie
+Opening times: Tuesday to Saturday, 5pm to 10pm
+Opened: 11 November 2026
+Where: 4 Tanner Street, Bermondsey
+Button: Visit the website | https://fivefeet.co.uk/
+```
 
-> ⚠️ **Evenings only.** Five Feet serves Tuesday to Saturday, 5pm to 10pm.
+The title is decided at a live cook-off, where finalists make their pizza in front of the judges, so Five Feet won it a week before opening its doors. Jack Ellingham won with a Sicilian, or Grandma-style, square pie: sausage and broccoli over vodka sauce, with fior di latte, provolone, friarielli greens, pickled chillies, ricotta and Coolea cheese. He also took Pizza Chef of the Year in the technical round. Ellingham was a baker at Dusty Knuckle; the restaurant comes from Jay Patel of Legare, also in Bermondsey.
 
 ### Short Road Pizza, Leyton
 
 *££ · Leyton · William The Fourth, 816 High Road · Cited by 4 sources · Winner, National Pizza Awards 2025 · #1 of 21, Time Out · [website](https://shortroadpizza.com/)*
+
+```venue-card
+What to order: Short Road Marinara
+Price: £15 to £30 a head
+Opening times: Mon–Thu 4pm to 9pm, Fri–Sat noon to 9pm, Sun noon to 7pm
+Vegan: An award-winning vegan pizza
+Where: William The Fourth, 816 High Road, Leyton
+Booking: easy | Reservations online
+Button: Visit the website | https://shortroadpizza.com/
+```
 
 Short Road won the 2025 national title from the back of a Leyton brewery pub. Riccardo Demuru's Short Road Marinara took the title and Time Out's top spot in London: confit garlic purée, spicy chimichurri, fresh stracciatella and Cantabrian anchovies on a Romana base — thin, long-fermented, crisp right to the edge. He took the Alternative Slice Award the same night with a vegan one.
 
@@ -98,15 +114,25 @@ Short Road won the 2025 national title from the back of a Leyton brewery pub. Ri
 
 *Not the award-winning marinara — the pepperoni, on the same base.*
 
-> ⚠️ **A residency, not a restaurant.** Short Road cooks inside Exale Brewery's two pubs, William The Fourth in Leyton and Three Colts in Bethnal Green, so the kitchen keeps shorter hours than the bar. Both open Monday to Thursday 4pm to 9pm, Friday and Saturday noon to 9pm and Sunday noon to 7pm, and both take reservations online; Three Colts does Tavern-style pizza on Tuesdays only.
+> ⚠️ **A residency, not a restaurant.** Short Road cooks inside Exale Brewery's two pubs, William The Fourth in Leyton and Three Colts in Bethnal Green, so the kitchen keeps shorter hours than the bar. The hours and online reservations are the same at both; Three Colts does Tavern-style pizza on Tuesdays only.
 
 ### Napoli on the Road, Chiswick
 
 *££ · Chiswick · 8 min from Turnham Green · Cited by 9 sources · #1 in Europe and Top Pizzeria in England, 50 Top Pizza 2026 · #16 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/napoliontheroad/reservations)*
 
+```venue-card
+What to order: The margherita
+Price: £15 to £30 a head
+Opening times: Mon–Thu 5pm to 10pm, Fri–Sun noon to 10.15pm
+Other sites: Soho and Richmond
+Where: 9A Devonshire Road, 8 min from Turnham Green
+Booking: ahead | Each site has its own booking page
+Button: Book a table | https://www.sevenrooms.com/explore/napoliontheroad/reservations
+```
+
 A long-fermented Neapolitan base with **seasonal toppings**. Order the **margherita** first. The pizzeria's own site also lists World's No.1 Pizzeria 2026 from 50 Top Pizza.
 
-**££.** The Chiswick pizzeria is at 9A Devonshire Road, open from 5pm to 10pm Monday to Thursday and noon to 10.15pm Friday to Sunday. Napoli on the Road also has sites at 140 Wardour Street in Soho and 12 Red Lion Street in Richmond, each with its own booking page, so check which one you are booking.
+The other sites are at 140 Wardour Street in Soho and 12 Red Lion Street in Richmond, so check which one you are booking.
 
 ![A Neapolitan pizza at Napoli on the Road with a puffed, leopard-spotted crust, tomato and mozzarella swirled across the base and fresh basil leaves on top](../../assets/articles/best-pizza-london/napoli-on-the-road.jpg)
 
@@ -116,13 +142,21 @@ A long-fermented Neapolitan base with **seasonal toppings**. Order the **margher
 
 *££ · Mayfair · 4 min from Bond Street · Cited by 13 sources · #15 of 21, Time Out · #1 of 12, The Infatuation · [book a table](https://www.sevenrooms.com/explore/crispmayfair/reservations)*
 
+```venue-card
+What to order: The Tie-Dye
+Price: £15 to £30 a head
+Opening times: Daily, 4pm to 10pm (pizzeria)
+Other site: The Chancellors, Hammersmith
+Where: North Audley Street, 4 min from Bond Street
+Booking: walk-in | In the pub; the pizzeria takes bookings
+Button: Book a table | https://www.sevenrooms.com/explore/crispmayfair/reservations
+```
+
 The most-cited pizza in London. Carl McCluskey's New Haven-style pizza — charred, thin, deliberately scorched at the edge — moved from a Hammersmith pub into The Marlborough, a Mayfair pub on the corner of North Audley Street and North Row.
 
 ![A New Haven-style pepperoni pizza at Crisp, its edge charred dark, topped with cupped pepperoni, tomato and spoonfuls of ricotta](../../assets/articles/best-pizza-london/crisp-pizza.jpg)
 
 *Crisp's New Haven-style pepperoni.*
-
-> ⚠️ **Two rooms.** The pub holds space for walk-ins. The pizzeria takes [bookings](https://www.sevenrooms.com/explore/crispmayfair/reservations) and is open from 4pm to 10pm every day.
 
 > 📍 **Two pubs, one kitchen.** Crisp runs at The Chancellors on Crisp Road in Hammersmith — the original, and the one The Infatuation actually ranked first — and at The Marlborough in Mayfair. The citations above cover both. If you are travelling for the ranked one, that is W6, not W1.
 
@@ -136,9 +170,19 @@ Named by many sources, with no single ranking behind them.
 
 *££ · Marylebone · Paddington Street · Cited by 11 sources · #6 of 21, Time Out · #4 of 12, The Infatuation · [book a table](https://www.sevenrooms.com/explore/alleycatsmarylebone/reservations/create/search/)*
 
+```venue-card
+What to order: A 14-inch New York-style pizza
+Price: £15 to £30 a head
+Opening times: Daily, noon to 11pm
+Other sites: Chelsea, Westbourne Grove, Portobello Road
+Where: 22 Paddington Street, Marylebone
+Booking: ahead | Each site has its own booking page
+Button: Book a table | https://www.sevenrooms.com/explore/alleycatsmarylebone/reservations/create/search/
+```
+
 The only New York-style pizzeria that Time Out, The Infatuation and Country & Town House all name. Its own site describes an NYC-style pizzeria serving 14-inch pizzas, salads and desserts.
 
-There are four sites — 22 Paddington Street in Marylebone, 342 King's Road in Chelsea, 84 Westbourne Grove and 233 Portobello Road — each open noon to 11pm every day and each with its own booking page.
+The other three sites are at 342 King's Road in Chelsea, 84 Westbourne Grove and 233 Portobello Road, and keep the same hours.
 
 ![An Alley Cats pizza cut into slices on a metal tray, tomato sauce and thin melted cheese under dollops of green pesto and a scatter of dried oregano, held up on the pavement outside](../../assets/articles/best-pizza-london/alley-cats-portobello-road.jpg)
 
@@ -148,9 +192,19 @@ There are four sites — 22 Paddington Street in Marylebone, 342 King's Road in 
 
 *£ · Covent Garden · Seven Dials Market · Cited by 8 sources · 3rd, National Pizza Awards 2026 · #3 of 21, Time Out · #6 of 12, The Infatuation · [website](https://badboypizzasoc.com/locations/)*
 
+```venue-card
+What to order: A slice of the 22-inch New York pie
+Price: Under £15 a head
+Opening times: Mon–Sat noon to 10pm, Sun noon to 8pm
+Good for: Pizza by the slice
+Where: Seven Dials Market, Covent Garden
+Booking: walk-in | A counter in the market
+Button: Visit the website | https://badboypizzasoc.com/locations/
+```
+
 Twenty-two-inch New York pies sold by the slice from a counter inside Seven Dials Market, and a two-time National Pizza of the Year winner — 2022 with the Pepperoni Alla Vodka, 2024 with the Sausage Party. It took third in 2026 with the Vodka Sausage.
 
-The brand also trades at Vinegar Yard in London Bridge, on the Village Underground rooftop in Shoreditch and at The Railway in Tulse Hill, and runs its first permanent restaurant, Bad Boy Pizzeria, at 419 Bethnal Green Road, closed on Mondays. Seven Dials Market is open noon to 10pm Monday to Saturday and noon to 8pm on Sunday.
+The brand also trades at Vinegar Yard in London Bridge, on the Village Underground rooftop in Shoreditch and at The Railway in Tulse Hill, and runs its first permanent restaurant, Bad Boy Pizzeria, at 419 Bethnal Green Road, closed on Mondays.
 
 ![The two-level hall of Seven Dials Market, with communal benches and festoon lighting](../../assets/articles/best-pizza-london/seven-dials-market.jpg)
 
@@ -160,13 +214,21 @@ The brand also trades at Vinegar Yard in London Bridge, on the Village Undergrou
 
 *£ · Soho · Berwick Street · walk-in · Cited by 8 sources · #10 of 21, Time Out · [website](https://www.breadstall.com/)*
 
+```venue-card
+What to order: A Margherita, or the 'New York' Vodka
+Price: Under £15 a head
+Good for: Pizza by the quarter, half or whole
+Eating in: No extra charge
+Where: Berwick Street, Soho
+Booking: walk-in
+Button: Visit the website | https://www.breadstall.com/
+```
+
 **A Soho slice counter selling big round pizzas by the quarter, half or whole**, not by weight and not Roman *al taglio*. Its own site calls the result *"isn't Neapolitan or New York style, it's our style"*.
 
 The dough uses a **biga pre-ferment**, a stiff overnight starter, which keeps the base crisp underneath while the crust puffs light and open.
 
 **The standing order is a Margherita or a pepperoni**, but the one to ask about is the **'New York' Vodka**, and there is a Chicken Parm and a rotating specials board. Crust dippers on the side.
-
-**£, walk-in, and no extra charge to eat in.**
 
 ![The Breadstall counter on Berwick Street in Soho, staff cutting large round pizzas behind a glass display with a menu board and stacked pizza boxes](../../assets/articles/best-pizza-london/breadstall.jpg)
 
@@ -176,11 +238,21 @@ The dough uses a **biga pre-ferment**, a stiff overnight starter, which keeps th
 
 *££ · Hackney · 7 min from London Fields · Cited by 7 sources · #2 of 21, Time Out · #7 of 12, The Infatuation · [website](https://www.doughhands.com/)*
 
+```venue-card
+What to order: Confit garlic and fermented chilli toppings
+Price: £15 to £30 a head
+Opening times: Mon–Fri 4.30pm to 9pm, Sat noon to 9pm, Sun noon to 6pm
+Second kitchen: Hackney Wick, Wednesday to Sunday
+Where: The Spurstowe Arms, 7 min from London Fields
+Booking: walk-in
+Button: Visit the website | https://www.doughhands.com/
+```
+
 **A pub residency in Hackney.**
 
 A **long-fermented, heavily blistered base** with toppings away from the Neapolitan canon: **confit garlic, fermented chilli and unusual cheeses** rather than a straight margherita.
 
-**££, walk-in.** It cooks at The Spurstowe Arms, 68 Greenwood Road, Monday to Friday 4.30pm to 9pm, Saturday noon to 9pm and Sunday noon to 6pm. A second kitchen at All My Friends in Hackney Wick runs Wednesday to Sunday.
+The Spurstowe Arms is at 68 Greenwood Road. The second kitchen is at All My Friends.
 
 > ⚠️ It runs on the pub's **kitchen** hours, which are shorter than the pub's own.
 
@@ -188,9 +260,19 @@ A **long-fermented, heavily blistered base** with toppings away from the Neapoli
 
 *£ · Shoreditch · 122 Bethnal Green Road · walk-in · Cited by 7 sources · #9 of 21, Time Out · #3 of 12, The Infatuation · [website](https://vincenzospizzas.com/)*
 
+```venue-card
+What to order: New York-style pepperoni, by the slice
+Price: Under £15 a head
+Opening times: Mon–Wed noon to 10pm, Thu–Sat noon to 11pm, Sun noon to 7.30pm
+Second branch: 42 High Street, Bushey
+Where: 122 Bethnal Green Road, Shoreditch
+Booking: walk-in
+Button: Visit the website | https://vincenzospizzas.com/
+```
+
 **A Shoreditch counter selling New York-style pizza by the slice**, from a founder who learned the slice counters of Manhattan and Brooklyn, then went to Naples. Its own site says "NYC fold meets Italian soul".
 
-The Shoreditch counter is open from noon: to 10pm Monday to Wednesday, to 11pm Thursday to Saturday and to 7.30pm on Sunday. There is a second branch at 42 High Street, Bushey, open Tuesday to Sunday from 3pm to 9.30pm.
+The Bushey branch is open Tuesday to Sunday from 3pm to 9.30pm.
 
 ![A wide New York-style pepperoni pizza on a metal tray at Vincenzo's, cut into slices and covering most of the table, with shakers of chilli flakes and dried oregano beside it](../../assets/articles/best-pizza-london/vincenzos.jpg)
 
@@ -200,7 +282,17 @@ The Shoreditch counter is open from noon: to 10pm Monday to Wednesday, to 11pm T
 
 *££ · Clapton · 105 Lower Clapton Road · Cited by 9 sources · 3rd, National Pizza Awards 2025 · #8 of 21, Time Out · [website](https://yardsalepizza.com/shop/clapton/)*
 
-The Clapton shop opened in May 2014 and is the smallest of the group; **it does delivery and collection only, with dine-in closed**, and is open from 4pm Monday to Thursday and from noon Friday to Sunday, closing at 10pm (10.30pm on Friday and Saturday). British ingredients and a vegan menu. Paolo Burini's Ragu Pazzo took third in Britain in 2025, and the kitchen reached the 2026 final with The Gaeng Pizza Gang.
+```venue-card
+What to order: The Ragu Pazzo
+Price: £15 to £30 a head
+Opening times: Mon–Thu from 4pm, Fri–Sun from noon
+Closes: 10pm, or 10.30pm Friday and Saturday
+Eating in: No, delivery and collection only
+Where: 105 Lower Clapton Road, Clapton
+Button: Visit the website | https://yardsalepizza.com/shop/clapton/
+```
+
+The Clapton shop opened in May 2014 and is the smallest of the group. British ingredients and a vegan menu. Paolo Burini's Ragu Pazzo took third in Britain in 2025, and the kitchen reached the 2026 final with The Gaeng Pizza Gang.
 
 The group has shops across London, from Chiswick and Queen's Park to Bermondsey, Balham and Walthamstow, which are listed on its site.
 
@@ -224,7 +316,16 @@ The formal end. Long-fermented dough, a wet centre you are supposed to eat with 
 
 *££ · Trafalgar Square · 1 min from Charing Cross · Cited by 2 sources · #4 in Europe and Best Fried Food, 50 Top Pizza 2026 · [book a table](https://www.sevenrooms.com/reservations/50kalopizzerialondon)*
 
-Ciro Salvo's London outpost: fourth in Europe, one minute from Charing Cross.
+```venue-card
+What to order: The fritti, then a Neapolitan pizza
+Price: £15 to £30 a head
+Good for: Eating by Trafalgar Square
+Where: 1 min from Charing Cross
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/reservations/50kalopizzerialondon
+```
+
+Ciro Salvo's London outpost.
 
 The same panel gave it Best Fried Food in Europe for 2026, so order the fritti as a starter.
 
@@ -232,13 +333,30 @@ The same panel gave it Best Fried Food in Europe for 2026, so order the fritti a
 
 *££ · Marylebone · 2 min from Baker Street · Cited by 6 sources · #28 in Europe, 50 Top Pizza 2026 · [website](https://www.anticapizzeriadamichele.co.uk/)*
 
-The London arm of the Naples pizzeria founded in 1870. The menu is deliberately short, and **it takes no reservations, only walk-ins**. Baker Street is the branch named in the 2026 rankings.
+```venue-card
+What to order: Neapolitan pizza from a short menu
+Price: £15 to £30 a head
+Where: 2 min from Baker Street
+Booking: nobookings | Walk-ins only
+Button: Visit the website | https://www.anticapizzeriadamichele.co.uk/
+```
+
+The London arm of the Naples pizzeria founded in 1870. The menu is deliberately short. Baker Street is the branch named in the 2026 rankings.
 
 #### Connie's Pizza, Peckham
 
 *££ · Peckham · 1 min from Queen's Road Peckham · Cited by 2 sources · #48 in Europe, 50 Top Pizza · [book a table](https://conniespizzeria.com/)*
 
-Entered the European ranking at 48 within a year of opening and took the One to Watch award for 2026 with it. It is at 133 Station Passage, in the railway arches under Queen's Road Peckham station, open Monday to Thursday 5pm to 10pm, Friday and Saturday noon to 10pm and Sunday noon to 9pm.
+```venue-card
+What to order: A "Bri-talian" crisp-based pizza
+Price: £15 to £30 a head
+Opening times: Mon–Thu 5pm to 10pm, Fri–Sat noon to 10pm, Sun noon to 9pm
+Where: 133 Station Passage, 1 min from Queen's Road Peckham
+Booking: ahead | Online
+Button: Book a table | https://conniespizzeria.com/
+```
+
+Entered the European ranking at 48 within a year of opening and took the One to Watch award for 2026 with it. It is in the railway arches under the station.
 
 Andrea Asciuti, who founded 081 Pizzeria, calls the style "Bri-talian": a crisp London base built with Italian method.
 
@@ -248,7 +366,17 @@ Andrea Asciuti, who founded 081 Pizzeria, calls the style "Bri-talian": a crisp 
 
 *£££ · Soho · 140 Wardour Street · tasting menu booked online · [book a table](https://www.sevenrooms.com/explore/napoliontheroadsoho/reservations)*
 
-The Soho pizzeria at 140 Wardour Street serves an à la carte menu from noon to 10.30pm every day, and children under 10 are welcome until 6pm. The tasting menu is booked separately, on its [own page](https://www.sevenrooms.com/experiences/napoliontheroadsoho/tasting-menu-6264467751878656).
+```venue-card
+What to order: The tasting menu, or à la carte
+Price: £35 and over a head
+Opening times: Daily, noon to 10.30pm
+Children: Under 10s welcome until 6pm
+Where: 140 Wardour Street, Soho
+Booking: ahead | The tasting menu has its own page
+Button: Book a table | https://www.sevenrooms.com/explore/napoliontheroadsoho/reservations
+```
+
+The Soho pizzeria serves an à la carte menu all day. The tasting menu is booked separately, on its [own page](https://www.sevenrooms.com/experiences/napoliontheroadsoho/tasting-menu-6264467751878656).
 
 ### New York
 
@@ -258,13 +386,32 @@ Thinner, wider, foldable, often sold by the slice.
 
 *££ · Borough · Arch 32, Southwark Street · Cited by 6 sources · #4 of 21, Time Out · #9 of 12, The Infatuation · [book a table](https://www.opentable.co.uk/r/spring-street-pizza-reservations-southwark?restref=400773&lang=en-GB)*
 
+```venue-card
+What to order: An 18-inch New York-inspired pizza
+Price: £15 to £30 a head
+Opening times: Tue–Sat noon to 10pm, Sun noon to 9pm
+Closed: Mondays
+Where: Arch 32, Southwark Street, by Borough Market
+Booking: ahead | Online
+Button: Book a table | https://www.opentable.co.uk/r/spring-street-pizza-reservations-southwark?restref=400773&lang=en-GB
+```
+
 A pizzeria in Borough led by Michelin-starred chef Tom Kemble, under the railway arches. The 18-inch New York-inspired pizzas start with a house-made biga dough fermented for up to 72 hours.
 
-Open Tuesday to Saturday noon to 10pm and Sunday noon to 9pm, closed Monday. A few minutes from Borough Market, London Bridge and the Shard.
+It is a few minutes from Borough Market, London Bridge and the Shard.
 
 #### Paulie's, Spitalfields
 
 *££ · Spitalfields · 146 Commercial Street · walk-in · Cited by 5 sources · #12 of 12, The Infatuation · [website](https://paulieslondon.com/)*
+
+```venue-card
+What to order: The Paulie's Pie, fennel-seed pepperoni
+Price: £15 to £30 a head
+Good for: A slice or a whole pie, sitting down
+Where: 146 Commercial Street, Spitalfields
+Booking: walk-in
+Button: Visit the website | https://paulieslondon.com/
+```
 
 The Paulie's Pie — fennel-seed pepperoni under hot honey — sold by the slice or whole on Commercial Street, with room to sit down.
 
@@ -272,25 +419,55 @@ The Paulie's Pie — fennel-seed pepperoni under hot honey — sold by the slice
 
 *££ · Victoria Park · 126–128 Lauriston Road · Cited by 7 sources · #5 of 21, Time Out*
 
-A chewy base somewhere between New York and Naples, on the Victoria Park village strip. **Closed Mondays.** It also cooks in the Pembury Tavern on Hackney Downs. Howard Quayle took the Bloggers' Choice award at the 2025 National Pizza Awards with The Capish, a 20-inch pie with house vodka sauce and secret-recipe meatballs.
+```venue-card
+What to order: The Capish, with vodka sauce and meatballs
+Price: £15 to £30 a head
+Closed: Mondays
+Second kitchen: Pembury Tavern, Hackney Downs
+Where: 126–128 Lauriston Road, Victoria Park
+```
+
+A chewy base somewhere between New York and Naples, on the Victoria Park village strip. Howard Quayle took the Bloggers' Choice award at the 2025 National Pizza Awards with The Capish, a 20-inch pie with house vodka sauce and secret-recipe meatballs.
 
 #### Carmela's Pizzeria, Islington
 
 *££ · Islington · 149A Upper Street · Cited by 4 sources · #12 of 21, Time Out · #11 of 12, The Infatuation · [website](https://linktr.ee/Carmelaspizzeria)*
 
-Pizzas inspired by East Coast US pizzerias: a cheese pie rooted in the New York slice and a tomato pie closer to New Haven. It serves whole 13-inch pies only, not slices. Half the room takes bookings, for up to four people online, and the other half is kept for walk-ins.
+```venue-card
+What to order: The cheese pie or the tomato pie
+Price: £15 to £30 a head
+Size: Whole 13-inch pies only, no slices
+Where: 149A Upper Street, Islington
+Booking: walk-in | Half the room; the rest books online, up to four people
+Button: Visit the website | https://linktr.ee/Carmelaspizzeria
+```
+
+Pizzas inspired by East Coast US pizzerias: a cheese pie rooted in the New York slice and a tomato pie closer to New Haven.
 
 #### Lauretta's, Bethnal Green
 
 *££ · Bethnal Green · 93 Columbia Road · Cited by 4 sources · #5 of 12, The Infatuation*
 
-Thin pizza with a puffy crust, at 93 Columbia Road.
+```venue-card
+What to order: Thin pizza with a puffy crust
+Price: £15 to £30 a head
+Where: 93 Columbia Road, Bethnal Green
+```
 
 #### 67 Sourdough, East Finchley
 
 *££ · East Finchley · 82–92 Great North Road · Cited by 2 sources · #8 of 12, The Infatuation · [website](https://www.67sourdough.com/)*
 
-Thin-crust New York pizza served inside a working car dealership on the Great North Road. Open Wednesday to Sunday only: from 4pm to 9pm on Wednesday and Thursday, noon to 10pm on Friday and Saturday and noon to 4pm on Sunday.
+```venue-card
+What to order: Thin-crust New York pizza
+Price: £15 to £30 a head
+Opening times: Wed–Thu 4pm to 9pm, Fri–Sat noon to 10pm, Sun noon to 4pm
+Closed: Monday and Tuesday
+Where: 82–92 Great North Road, East Finchley
+Button: Visit the website | https://www.67sourdough.com/
+```
+
+The pizza is served inside a working car dealership.
 
 ### Detroit and Chicago
 
@@ -300,15 +477,35 @@ Detroit squares and Chicago deep dish.
 
 *££ · Notting Hill · 29 All Saints Road · Cited by 7 sources · #21 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/riasnottinghill/reservations/create/search/?venues=riasnottinghill%2Criassoho)*
 
+```venue-card
+What to order: A crisp-edged Detroit square
+Price: £15 to £30 a head
+Opening times: Mon–Sat noon to 11pm, Sun noon to 10pm
+Second site: 29 Foubert's Place, Soho
+Where: 29 All Saints Road, Notting Hill
+Booking: walk-in | Some tables kept back; bookings for up to five
+Button: Book a table | https://www.sevenrooms.com/explore/riasnottinghill/reservations/create/search/?venues=riasnottinghill%2Criassoho
+```
+
 Thick, crisp-edged Detroit pies, baked in a rectangular steel pan so the cheese caramelises against the sides into what Detroit calls the frico edge. Matched to a natural wine list.
 
-A second site is at 29 Foubert's Place in Soho. Both open noon to 11pm Monday to Saturday and noon to 10pm on Sunday, take bookings for up to five people and keep tables back for walk-ins.
+The Soho site has the same hours and the same booking rules.
 
 #### Detroit Pizza London, Spitalfields
 
 *££ · Spitalfields · 75 Commercial Street · Cited by 4 sources · [website](https://detroitpizzalondon.com/)*
 
-Baked in blue steel pans so the cheese caramelises against the edge — crunchy corners and a light middle. Walk-in, pickup and delivery; open from 4pm on Monday and noon to 10pm Tuesday to Sunday.
+```venue-card
+What to order: A Detroit square with crunchy corners
+Price: £15 to £30 a head
+Opening times: Mon from 4pm, Tue–Sun noon to 10pm
+Takeaway: Pickup and delivery
+Where: 75 Commercial Street, Spitalfields
+Booking: walk-in
+Button: Visit the website | https://detroitpizzalondon.com/
+```
+
+Baked in blue steel pans so the cheese caramelises against the edge — crunchy corners and a light middle.
 
 ![The dining room at Detroit Pizza London, brick walls hung with framed American memorabilia above a long shared table](../../assets/articles/best-pizza-london/detroit-pizza-london.jpg)
 
@@ -318,9 +515,19 @@ Baked in blue steel pans so the cheese caramelises against the edge — crunchy 
 
 *££ · Soho · 22–25 Dean Street · Cited by 5 sources · #19 of 21, Time Out · [book a table](https://www.sevenrooms.com/explore/japescamden/reservations/create/search/)*
 
-Chicago deep dish, in a pan deep enough for a long cheese pull, plus the "London Style" pizza the Soho kitchen invented in 2023, which combines the deep dish with Detroit, Sicilian and Grandma styles and a caramelised cheese edge. Also in Greenwich and Camden.
+```venue-card
+What to order: Chicago deep dish, or the "London Style"
+Price: £15 to £30 a head
+Good to know: Deep dish is slow, so expect a wait
+Other sites: Greenwich and Camden
+Where: 22–25 Dean Street, Soho
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/japescamden/reservations/create/search/
+```
 
-Deep dish is slow to cook, so expect a wait and do not arrive starving.
+Chicago deep dish, in a pan deep enough for a long cheese pull, plus the "London Style" pizza the Soho kitchen invented in 2023, which combines the deep dish with Detroit, Sicilian and Grandma styles and a caramelised cheese edge.
+
+Do not arrive starving.
 
 ### Sit-down pizzerias and small groups
 
@@ -328,27 +535,62 @@ Deep dish is slow to cook, so expect a wait and do not arrive starving.
 
 *££ · Soho · 80 Wardour Street · Cited by 9 sources · #7 of 21, Time Out · Highly Commended, PAPA Industry Awards 2025 · [book a table](https://www.rudyspizza.co.uk/book-now)*
 
+```venue-card
+What to order: Neapolitan pizza, made to the official standard
+Price: £15 to £30 a head
+Opening times: 11.45am to 9.30pm, Fri–Sat to 10.30pm
+Good for: Small groups and larger parties
+Where: 80 Wardour Street, Soho
+Booking: ahead | Online
+Button: Book a table | https://www.rudyspizza.co.uk/book-now
+```
+
 Accredited by the Associazione Verace Pizza Napoletana, meaning the dough, the flour and the oven all meet the association's written standard.
 
-A 2025 National Pizza Awards finalist, highly commended behind Pizza Pilgrims for the PAPA Industry Awards' chain of the year that year, with sites including Wardour Street and Tottenham Court Road. Soho is open from 11.45am to 9.30pm, or 10.30pm on Friday and Saturday, and takes bookings for small groups and larger parties.
+A 2025 National Pizza Awards finalist, highly commended behind Pizza Pilgrims for the PAPA Industry Awards' chain of the year that year, with sites including Wardour Street and Tottenham Court Road.
 
 #### Zia Lucia, Holloway
 
 *££ · Holloway · 7 min from Highbury & Islington · Cited by 5 sources · [website](https://zialucia.com/)*
 
-Four doughs, each fermented for 48 hours. A 2025 National Pizza Awards finalist.
+```venue-card
+What to order: A choice of four 48-hour doughs
+Price: £15 to £30 a head
+Where: 7 min from Highbury & Islington
+Button: Visit the website | https://zialucia.com/
+```
+
+Each dough is fermented for 48 hours. A 2025 National Pizza Awards finalist.
 
 #### Berberè, Stratford
 
 *££ · Stratford · Cited by 5 sources · #13 of 21, Time Out · [book a table](https://www.berberepizzeria.co.uk/book-here/)*
 
-An Italian group doing sourdough bases with crisp bottoms and a light, fluffy rim, split into halves so a table can order two things. London sites are in Westfield Stratford, Clapham, Kentish Town, Marylebone and Tottenham Court Road; the last takes no bookings.
+```venue-card
+What to order: Two halves on one sourdough base
+Price: £15 to £30 a head
+Other sites: Clapham, Kentish Town, Marylebone, Tottenham Court Road
+Where: Westfield Stratford
+Booking: ahead | Tottenham Court Road takes no bookings
+Button: Book a table | https://www.berberepizzeria.co.uk/book-here/
+```
+
+An Italian group doing sourdough bases with crisp bottoms and a light, fluffy rim, split into halves so a table can order two things.
 
 #### Homeslice, Covent Garden
 
 *££ · Covent Garden · 2 min from Covent Garden · Cited by 7 sources · [book a table](https://www.sevenrooms.com/explore/homeslicecity/reservations/create/search/)*
 
-Twenty-inch pizzas sold whole or by the slice, with toppings split across halves. Built for groups rather than couples — two people will struggle and four will do fine. Neal's Yard is the original, and it is walk-in only; the City site in Bloomberg Arcade takes bookings.
+```venue-card
+What to order: A 20-inch pizza, split into halves
+Price: £15 to £30 a head
+Good for: Groups of four rather than couples
+Where: Neal's Yard, 2 min from Covent Garden
+Booking: walk-in | The City site takes bookings
+Button: Book the City site | https://www.sevenrooms.com/explore/homeslicecity/reservations/create/search/
+```
+
+Twenty-inch pizzas sold whole or by the slice, with toppings split across halves. Built for groups rather than couples — two people will struggle and four will do fine. Neal's Yard is the original and is walk-in only; the City site is in Bloomberg Arcade.
 
 #### Pizza Pilgrims, Soho
 
@@ -358,7 +600,16 @@ Twenty-inch pizzas sold whole or by the slice, with toppings split across halves
 
 *££ · Soho · 5 min from Tottenham Court Road · bookable, rarely needed · Cited by 8 sources · Pizza Restaurant Chain of the Year, PAPA Industry Awards 2025 · [book a table](https://www.pizzapilgrims.co.uk/bookings)*
 
-Started as a Soho market cart in 2012 and now runs across London. It won Pizza Restaurant Chain of the Year at the 2025 PAPA Industry Awards, reached the National Pizza Awards final that year, and reached the 2026 one with a pizza called Che Cavolo. You can walk into any branch. Order the fried pizza starter.
+```venue-card
+What to order: The fried pizza starter
+Price: £15 to £30 a head
+Good for: Turning up without a table booked
+Where: 5 min from Tottenham Court Road
+Booking: walk-in | At any branch; bookable, rarely needed
+Button: Book a table | https://www.pizzapilgrims.co.uk/bookings
+```
+
+Started as a Soho market cart in 2012 and now runs across London. It won Pizza Restaurant Chain of the Year at the 2025 PAPA Industry Awards, reached the National Pizza Awards final that year, and reached the 2026 one with a pizza called Che Cavolo.
 
 ![A margherita pizza on a checked tablecloth](../../assets/articles/best-pizza-london/pizza-pilgrims.jpg)
 
@@ -368,19 +619,45 @@ Started as a Soho market cart in 2012 and now runs across London. It won Pizza R
 
 *££ · Clapton · 126 Upper Clapton Road · Cited by 4 sources · #20 of 21, Time Out · [website](https://www.sodopizza.co.uk/)*
 
-Sourdough bases, natural wine and local craft beer, a short walk from Clapton Pond. Clapton is open Tuesday to Sunday from 5pm to 10pm and closed Mondays. Also in Bethnal Green, Deptford, Walthamstow, Hoxton and Hammersmith.
+```venue-card
+What to order: Sourdough pizza with natural wine
+Price: £15 to £30 a head
+Opening times: Tuesday to Sunday, 5pm to 10pm
+Other sites: Bethnal Green, Deptford, Walthamstow, Hoxton, Hammersmith
+Where: 126 Upper Clapton Road, Clapton
+Button: Visit the website | https://www.sodopizza.co.uk/
+```
+
+Sourdough bases, natural wine and local craft beer, a short walk from Clapton Pond.
 
 #### Mamma Dough, Brixton
 
 *££ · Brixton · 354 Coldharbour Lane · Cited by 2 sources · [website](https://mammadough.co.uk/)*
 
-A south London sourdough chain whose head pizzaiolo, Antonio Raspone, took Pizza Chef of the Year at the 2025 National Pizza Awards for The Big Apple Blue. Also in Ladywell and South Norwood.
+```venue-card
+What to order: The Big Apple Blue
+Price: £15 to £30 a head
+Other sites: Ladywell and South Norwood
+Where: 354 Coldharbour Lane, Brixton
+Button: Visit the website | https://mammadough.co.uk/
+```
+
+A south London sourdough chain whose head pizzaiolo, Antonio Raspone, took Pizza Chef of the Year at the 2025 National Pizza Awards for The Big Apple Blue.
 
 #### Santa Maria, Ealing
 
 *££ · Ealing · 7 min from Ealing Broadway · Cited by 3 sources · [book a table](https://www.sevenrooms.com/explore/santamariaealing/reservations/create/search/)*
 
-A Neapolitan pizzeria group with six London sites: Ealing, Paddington, Kew, Islington, Fulham and Fitzrovia. Ealing is at 11 Bond Street.
+```venue-card
+What to order: Neapolitan pizza
+Price: £15 to £30 a head
+Other sites: Paddington, Kew, Islington, Fulham, Fitzrovia
+Where: 11 Bond Street, 7 min from Ealing Broadway
+Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/santamariaealing/reservations/create/search/
+```
+
+A Neapolitan pizzeria group with six London sites, Ealing among them.
 
 ![The white frontage of Santa Maria pizzeria at night](../../assets/articles/best-pizza-london/santa-maria.jpg)
 
