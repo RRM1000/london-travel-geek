@@ -79,6 +79,7 @@ Opening times: Monday to Saturday, 4pm to 1am
 Best time: 4pm, when it opens
 Where: Carlos Place, W1K 2AL · five minutes from Bond Street
 Booking: nobookings | At any hour, for anyone
+Button: Visit the website | https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/connaught-bar
 ```
 
 ![Green leather armchairs around small round tables in the Connaught Bar, with a lit back bar of bottles at the far end under a moulded plaster ceiling](../../assets/articles/best-cocktail-bars-london/the-connaught-bar-room.jpg)
@@ -103,6 +104,7 @@ Opening times: 4pm to midnight, Thursday to Saturday to 1am
 Dress code: Smart casual
 Ages: Over-18s after 6pm, over-15s with an adult before
 Where: The Langham, 1c Portland Place, W1B 1JA
+Button: Book a table | https://www.sevenrooms.com/reservations/artesianbar
 ```
 
 ![Artesian's back bar, a row of lit bottle cabinets topped with pagoda roofs, with two gold pagoda-shaped chandeliers above and purple leather chairs around small round tables](../../assets/articles/best-cocktail-bars-london/artesian-back-bar.jpg)
@@ -130,6 +132,7 @@ Opening times: Mon to Thu 5pm to midnight, Fri 4pm to 1am
 Weekends: From 1pm
 Where: Sea Containers, 20 Upper Ground, SE1 9PD
 Booking: walk-in | Subject to space; tables on SevenRooms
+Button: Visit the website | https://lyaness.com/
 ```
 
 ![A raised lounge with blue velvet banquette seating around low brass-legged tables, grey armchairs in the foreground, a faceted brass octagonal mirror on a panelled blue wall, and a dark herringbone wood floor](../../assets/articles/best-cocktail-bars-london/lyaness-bar-room.jpg)
@@ -157,6 +160,7 @@ Opening times: Noon to midnight, Sundays to 10pm
 Dress code: Elegant, no sports jerseys
 Where: The Savoy, Covent Garden
 Booking: ahead | On SevenRooms
+Button: Book a table | https://www.sevenrooms.com/reservations/americanbarlondon/website
 ```
 
 ![Tan leather armchairs with orange cushions around small round tables on a grey-and-gold geometric carpet, with framed black-and-white photographs on the walls and a curved back bar at the far end](../../assets/articles/best-cocktail-bars-london/the-american-bar-room.jpg)
@@ -183,6 +187,7 @@ Dress code: Smart casual; no sportswear, shorts or T-shirts
 Ages: Over-18s only
 Where: 35 St James's Place, SW1A 1NY
 Booking: walk-in | No bookings taken
+Button: Visit the website | https://www.dukeshotel.com/dukesbar.html
 ```
 
 ![A bartender in a white jacket pouring from a frosted bottle into a martini glass on a wooden drinks trolley, beside a bottle of No.3 London Dry Gin and a bowl of citrus fruit](../../assets/articles/best-cocktail-bars-london/dukes-bar-martini-trolley.jpg)
@@ -208,6 +213,7 @@ Opening times: From 5pm until late
 Live music: A band most nights
 Where: Rosewood, 252 High Holborn, WC1V 7EN · two minutes from Holborn
 Booking: ahead | On SevenRooms
+Button: Book a table | https://www.sevenrooms.com/explore/rwldnscarfesbar/reservations/create/search
 ```
 
 **No.77 in the World's 50 Best Bars 2026**
@@ -262,6 +268,7 @@ Price: £££
 Opening times: From 5pm daily, later Fridays and Saturdays
 Where: 343 Cambridge Heath Road, E2 9RA · five minutes from Bethnal Green
 Booking: walk-in | Reservations by phone only, recommended
+Button: Visit the website | https://www.satanswhiskers.com/
 ```
 
 ![A bartender making drinks behind the bar, with customers seated along the counter, green glass bottles on the rail and shelves of spirits behind him](../../assets/articles/best-cocktail-bars-london/satans-whiskers-bar-counter.jpg)
@@ -283,6 +290,7 @@ Opening times: Sun to Thu 6pm to 11.30pm, Fri, Sat 5pm to 1am
 Cheapest: Sundays from 4pm, every drink £9
 Where: 423 Bethnal Green Road, E2 0AN
 Booking: easy | Online, by phone or by email
+Button: Visit the website | https://www.coupette.co.uk/coupette-bethnal-green
 ```
 
 Calvados and apple run through the whole menu, in a corner site on Bethnal Green Road with a zinc bar and a lot of mirror.
@@ -308,6 +316,7 @@ Happy hour: £6 aperitivos upstairs until 6pm, every day
 Opening times: 3pm to midnight, Sundays to 11pm
 Payment: Card only
 Where: 12 Old Compton Street, W1D 4TQ
+Button: Book a table | https://www.sevenrooms.com/explore/barswiftsoho/reservations/create/search/?venues=barswiftsoho%2Cbarswiftborough%2Cbarswiftshoreditch
 ```
 
 **Two bars in one building**: a bright room upstairs for a quick drink before dinner, and a dark one downstairs with a long whisky list for after it.
@@ -332,6 +341,7 @@ Price: £££, everything else from £15.50
 Good for: Bottled negronis to take away
 Where: 7 Old Compton Street, W1D 5JE
 Booking: walk-in | Bookings are open too
+Button: Visit the website | https://bar-termini-soho.com/
 ```
 
 ![A red cocktail served without ice in a small stemmed glass, on a coaster printed with a large T on a marble counter, with steel shakers and shelves of bottles behind](../../assets/articles/best-cocktail-bars-london/bar-termini-marble-counter.jpg)
@@ -356,6 +366,7 @@ Dalston: 510b Kingsland Road, E8, Tuesday to Sunday
 Soho: 13 Manette Street, W1D, every day from the afternoon
 What to eat: Oysters with champagne, in Soho
 Where: Dalston and Soho
+Button: Book a table | https://www.threesheets-bar.com/booking
 ```
 
 ![A pink drink over one large ice cube with a raspberry on top, on a Three Sheets napkin next to a black menu on a marble counter](../../assets/articles/best-cocktail-bars-london/three-sheets-cocktail.jpg)
@@ -422,6 +433,7 @@ Opening times: Tue to Thu from 5pm, Fri and Sat from 4pm
 Kitchen: 5.30pm to 9.30pm
 Nearest station: Caledonian Road & Barnsbury
 Where: 396 York Way, N7 9LW
+Button: Visit the website | https://www.halfcut.world/
 ```
 
 ![Half Cut's shopfront, with a blue fascia and awning, the name in orange neon in the window, and wooden folding tables and chairs on the pavement](../../assets/articles/best-cocktail-bars-london/half-cut-market-shopfront.jpg)
@@ -445,6 +457,7 @@ Opening times: Noon to 9.30pm, Sundays 1pm to 9pm
 Best time: Before dinner
 Where: 19 Kingly Street, W1B 5PY · behind Liberty
 Booking: ahead | On OpenTable
+Button: Visit the website | https://www.crispinlondon.com/bar-crispin
 ```
 
 ![Tall grey tables with black wire bar stools lined up along a banquette, set with wine glasses and candles, beside green-framed windows onto the street](../../assets/articles/best-cocktail-bars-london/bar-crispin-high-tables.jpg)
@@ -469,6 +482,7 @@ Music: Vinyl DJs, Fridays and Saturdays
 Ages: Over-18s only
 Where: 100 Shoreditch High Street, E1
 Booking: walk-in | Tables for up to 15 on SevenRooms
+Button: Visit the website | https://www.seedlibraryshoreditch.com/
 ```
 
 ![A Seed Library x Mr Lyan sign on a patterned brick wall, beside steps up to a coffee shop entrance](../../assets/articles/best-cocktail-bars-london/seed-library-sign.jpg)
@@ -493,6 +507,7 @@ Opening times: From 5pm every day
 Size: About thirty people
 Where: 8-9 Hoxton Square, five minutes from Old Street
 Booking: hard | On its website; no chance of walking in on a Friday
+Button: Visit the website | https://www.happinessforgets.com/
 ```
 
 A basement bar under Hoxton Square with low ceilings, low light and a short menu. Its own tagline is "Great Cocktails, No Wallies".
@@ -515,6 +530,7 @@ Live jazz: Three sets a night
 Ages: Over-21s
 Where: 129 City Road, off Old Street
 Booking: ahead | None taken for 9.15pm to 11pm during live sets
+Button: Book a table | https://www.sevenrooms.com/explore/nightjarshoreditch/reservations/create/search/?venues=nightjarshoreditch%2Coriolebar
 ```
 
 Historic cocktails in a basement off Old Street: Singapore Slings, Zombies and Charlie Chaplins rebuilt from the original specifications.
@@ -538,6 +554,7 @@ Opening times: Tue, Wed from 3pm; Thu to Sat from noon
 Live music: Nightly
 Where: 7-9 Slingsby Place, WC2E
 Booking: ahead | On SevenRooms
+Button: Book a table | https://www.sevenrooms.com/explore/oriolebar/reservations/create/search/?venues=oriolebar%2Cnightjarshoreditch
 ```
 
 ![A long curved bar with a lit upholstered front and a dark wood top, under globe pendant lights and a coffered ceiling, with glass shelves of bottles and ornaments behind](../../assets/articles/best-cocktail-bars-london/oriole-bar-counter.jpg)

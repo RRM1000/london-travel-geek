@@ -98,6 +98,7 @@ Opening times: Lunch and dinner, Tue–Sat
 Closed: Sunday and Monday
 À la carte: At lunch only
 Where: The Connaught, Carlos Place
+Button: Visit the website | https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/helene-darroze-at-the-connaught
 ```
 
 **Three Michelin stars for cooking rooted in Hélène Darroze's native south-west France.** Her menus are built around producers she has worked with for decades.
@@ -125,6 +126,7 @@ Opening times: Lunch and dinner, Tue–Sat
 Closed: Sunday and Monday
 Where: Cowcross Street, a few steps from Farringdon station
 Booking: ahead | Phone 020 7253 3368, 9am to 11am, up to 30 days ahead
+Button: Visit the website | https://www.bouchonracine.com/new-home
 ```
 
 **Henry Harris cooking French bistro food above the Three Compasses pub**, and **named the best restaurant in the UK at the 2026 National Restaurant Awards**.
@@ -145,6 +147,7 @@ Price: £90 and over a head
 Good for: A romantic dinner
 Outside: Seating in the warmer months
 Where: Ebury Street, Belgravia
+Button: Visit the website | https://www.pouleaupot.co.uk/
 ```
 
 **A Belgravia restaurant whose interior of dried flowers and bric-à-brac has changed little since the 1960s.**
@@ -172,6 +175,7 @@ Opening times: Lunch Tue–Fri, dinner Tue–Sat
 Christmas: Shuts after lunch on 23 December, reopens 8 January 2027
 Where: Gray's Inn Road
 Booking: ahead | Duck by pre-booking only; £50 a head to cancel inside a week
+Button: Visit the website | https://www.ottos-restaurant.com/
 ```
 
 **Canard à la presse carved and pressed at the table by Otto himself**, a classical French service few London restaurants still perform.
@@ -212,6 +216,7 @@ Price: £40 to £70 a head
 Opening times: Mon dinner, Tue–Sat lunch and dinner, Sun lunch
 Where: Stoney Street, Borough Market
 Booking: ahead | Up to six; walk-ins sit at the bar
+Button: Book a table | https://www.camillerestaurant.co.uk/reservations
 ```
 
 A casual bistro built around regional French cooking, with a small bar and window counter seats.
@@ -228,6 +233,7 @@ Price: £40 to £70 a head
 Opening times: Lunch daily from noon, dinner Mon–Sat from 6pm
 Where: Bermondsey Street
 Booking: walk-in | Or phone 020 7407 2140
+Button: Visit the website | https://www.cassecroute.co.uk/
 ```
 
 **Three starters, three mains and three puddings chalked on a blackboard each day**, in a small bistro of gingham tablecloths and vintage aperitif posters.
@@ -247,6 +253,7 @@ Price: £40 to £70 a head
 Opening times: Mon–Tue from 5.30pm, Wed–Sat from noon, Sun noon to 5pm
 Where: Tanner Street Park, Bermondsey
 Booking: ahead | On OpenTable
+Button: Visit the website | https://pique-nique.co.uk/
 ```
 
 **The Casse-Croûte team's French restaurant and rôtisserie**, with Sylvain Soulard also heading the kitchen here.
@@ -263,6 +270,7 @@ Last bookings: 2.15pm and 9.30pm
 Closed: Sunday
 Where: 64 Goodge Street
 Booking: ahead | On OpenTable
+Button: Visit the website | https://64goodgestreet.co.uk/
 ```
 
 **A one-Michelin-star Fitzrovia restaurant from the Woodhead Restaurant Group**, alongside Portland, Clipstone and The Quality Chop House, with British Racing Green walls, candlelit tables and a semi-open kitchen.
@@ -300,6 +308,7 @@ Price: £40 to £70 a head
 Opening times: Tue–Fri from 5pm, Sat from 1pm, Sun 1pm to 8pm
 Closed: Monday
 Where: Middle Lane, Crouch End
+Button: Book a table | https://www.sevenrooms.com/explore/les2garcons/reservations/create/search/
 ```
 
 **A Crouch End bistro de quartier run by Robert Reid and Jean-Christophe Slowik, who met in 1998 at The Oak Room under Marco Pierre White.**
@@ -323,6 +332,7 @@ Opening times: Daily from noon; last seating 10pm, 8pm Sunday
 Good for: Theatre, with a pre-theatre menu
 Where: Monmouth Street, Covent Garden
 Booking: ahead | Tell them your curtain time
+Button: Visit the website | https://www.monplaisir.co.uk/
 ```
 
 **Open since 1943**, long known as London's oldest family-run French restaurant, with a celebrated bar from Lyon and four dining rooms. Fabio Lauro bought it in April 2022.
@@ -366,6 +376,7 @@ Dinner: Mon–Sat, 6pm to 9.30pm
 House rules: No music, no phones
 Where: Dean Street, Soho
 Booking: ahead | Up to 60 days ahead, six people at most
+Button: Book a table | https://www.sevenrooms.com/explore/thefrenchhouse/reservations/
 ```
 
 **A Soho pub with a small restaurant upstairs.** The bar's rule is no music, no machines, no television and no mobile phones.
@@ -386,6 +397,7 @@ Price: Sunday lunch £52 for two courses, £58 for three
 Tasting menu: Eight courses, £155
 Opening times: Daily, lunch and dinner
 Where: Spital Square, Spitalfields
+Button: Visit the website | https://galvinrestaurants.com/s/galvin-la-chapelle
 ```
 
 **A Michelin-starred dining room in a Grade II listed former school**, with soaring stone ceilings and arched windows.
@@ -406,6 +418,7 @@ Opening times: Lunch and dinner Tue–Sun
 Closed: Monday, and 4 to 19 January 2027
 To drink: Bring your own bottle, for corkage
 Where: Bellevue Road, by Wandsworth Common
+Button: Visit the website | https://www.chezbruce.co.uk/
 ```
 
 **A neighbourhood restaurant that the Michelin Guide credits with a standard of cooking held for over 20 years.**
@@ -428,6 +441,7 @@ Opening times: Dinner Tue–Sat, lunch Saturday
 Good to know: Alcohol only with food
 Where: Acton Mews, Haggerston
 Booking: ahead | Up to 60 days ahead; a few seats for walk-ins
+Button: Book a table | https://www.sevenrooms.com/reservations/planque
 ```
 
 **A wine warehouse with a restaurant attached**; members keep wine in their own cellar space there.

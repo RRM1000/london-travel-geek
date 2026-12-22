@@ -91,6 +91,7 @@ Opening times: Mon–Sat noon to 10pm, Sun 2pm to 10pm
 Gluten-free and vegan: Options on the menu
 Click and collect: On its site
 Where: 317 Brockley Road, SE4
+Button: Visit the website | https://www.brockleysrock.co.uk/
 ```
 
 **The only London chippy in the UK top ten.** The National Federation of Fish Friers named its ten Takeaway of the Year finalists in November 2025 and Brockley's Rock was the single London entry, against three from Yorkshire and two from Scotland. It did not win the title.
@@ -111,6 +112,7 @@ Price: £12 to £22 a head
 Opening times: Tue–Sun 4pm to 9pm, plus Fri–Sat noon to 2pm
 Closed: Mondays
 Where: 331 Horn Lane, W3
+Button: Visit the website | https://stonesfishandchips.co.uk/
 ```
 
 **On the 40-shop National Fish and Chip Awards 2026 shortlist.**
@@ -138,6 +140,7 @@ Opening times: 11am to 10pm most days, Thu–Sat to 11pm
 Other sites: Camden, Soho and Notting Hill
 Where: 9 min from Aldgate East
 Booking: ahead | Through its own site
+Button: Book a table | https://poppiesfishandchips.co.uk/reservations/
 ```
 
 **Trading since 1952 and done out as a nostalgic chip shop**: a jukebox, newspaper cuttings, model aeroplanes and wartime memorabilia. Four sites: Spitalfields, Camden, Soho, and 152–154 Portobello Road in Notting Hill, the one to know if you are doing Portobello Market and want lunch without leaving the street.
@@ -165,6 +168,7 @@ To drink: Bring your own bottle
 Minimum order: A main and a side
 Where: Marylebone Lane, 5 min from Bond Street
 Booking: ahead | Takes bookings
+Button: Visit the website | https://www.goldenhindrestaurant.com/
 ```
 
 **Open since 1914**, in a sit-down room.
@@ -185,6 +189,7 @@ Price: Fish and chips from £9.50
 Vegetarian: Nothing, not even the chips
 Where: 6 min from Holborn
 Booking: walk-in
+Button: Visit the website | https://thefryersdelight.co.uk/
 ```
 
 **Formica-topped tables and long benches.**
@@ -206,6 +211,7 @@ Opening times: Mon–Thu noon to 9pm, Fri–Sat noon to 10pm, Sun noon to 8pm
 Outdoor tables: On a Covent Garden side street
 Where: 4 min from Covent Garden
 Booking: ahead | Takes bookings
+Button: Visit the website | https://www.rockandsoleplaice.com/
 ```
 
 **Claims a lineage back to 1871**, which would make it the oldest chippy in London, with two floors of seating as well as the outdoor tables.
@@ -227,6 +233,7 @@ Opening times: Mon–Sat noon to 10pm, Sun noon to 7pm
 Halal: All seven fish
 Where: Lisson Grove, 2 min from Marylebone
 Booking: ahead | Takes bookings
+Button: Book a table | https://www.sevenrooms.com/explore/theseashelloflissongrove/reservations/create/search/
 ```
 
 **On Lisson Grove since 1964**, on the site of a fish bar that opened there after the First World War.
@@ -245,6 +252,7 @@ Vegan: Plant-based fish and chips
 Good for: Dinner before a show
 Where: 6 min from Oxford Circus
 Booking: ahead | Takes bookings
+Button: Visit the website | https://www.goldenunion.co.uk/
 ```
 
 **The Soho option**, for fish and chips inside the theatre district, and **one of six finalists for Restaurant of the Year at the National Fish and Chip Awards 2027**, the only one in London. The winner is announced on 24 February 2027.
@@ -285,6 +293,7 @@ Opening times: Mon–Sat 11.30am to 10pm, Sun noon to 9pm
 Grilled fish: £1.50 extra
 Where: Muswell Hill
 Booking: ahead | Takes bookings
+Button: Book a table | https://www.toffsfish.co.uk/book
 ```
 
 **A Muswell Hill chippy** run by the Georgiou brothers from 1999 until the Chesterford Group took it over in 2024.
@@ -418,6 +427,7 @@ Price: Pies £4.95, regular cod or haddock £9.95
 Opening times: Mon–Sat 11am to 10pm, Sun noon to 9pm
 Seating: Eat in or take away
 Where: 184–186 Goswell Road
+Button: Visit the website | https://www.kennedyslondon.co.uk/
 ```
 
 **Pies baked on the premises**, such as steak and Guinness and steak and Stilton, alongside the fryer, from a brand that says it has been trading for nearly **150 years**.
@@ -490,6 +500,7 @@ Opening times: Noon to 10pm, Fri–Sat to 10.30pm
 Vegan: A full menu at every restaurant
 Where: 218 Graham Road, 2 min from Hackney Central
 Booking: ahead | By phone, to the branch you want
+Button: Visit the website | https://www.suttonandsons.co.uk/
 ```
 
 **The vegan "fish" is banana blossom** marinated in seaweed and samphire, then battered, instead of cod.
@@ -509,6 +520,7 @@ Opening times: Daily, lunch and dinner
 Second restaurant: 138 Brompton Road, Knightsbridge
 Where: 4 min from Bond Street
 Booking: ahead | A few days ahead
+Button: Visit the website | https://www.mayfairchippy.com/
 ```
 
 **Fish and chips as a restaurant dish rather than a takeaway**, with oysters, crab and mussels alongside. Trading since 2015, with an **AA rosette**, which no other shop in this guide has.
@@ -535,6 +547,7 @@ Price: £12 to £22 a head
 Opening times: Mon–Sat 11am to 11pm, Sun noon to 11pm
 Halal: Options on request
 Where: 62 Greenwich High Road
+Button: Visit the website | https://www.thegoldenchippy.co.uk/
 ```
 
 **A Greenwich chip shop** with fresh fish delivered daily.
@@ -557,6 +570,7 @@ Price: £13.90 a fillet
 Also on the menu: Grilled fish and Turkish wraps
 Where: 424–426 Kingsland Road
 Booking: ahead | Takes bookings
+Button: Visit the website | https://www.faulknersfishandchips.co.uk/
 ```
 
 A **Kingsland Road institution**, founded in the early 1980s according to Time Out, in a sit-down dining room.

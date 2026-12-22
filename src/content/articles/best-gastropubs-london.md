@@ -514,6 +514,7 @@ What to order: The steak sandwich
 Opening times: Sundays, lunch only; closes 5pm
 Nearest station: Farringdon
 Booking: walk-in | Groups of five to ten phone ahead
+Button: Visit the pub's site | https://www.theeaglefarringdon.co.uk/
 ```
 
 ![A blackboard menu at The Eagle, handwritten in chalk, listing a rump steak sandwich and other daily specials](../../assets/articles/best-gastropubs-london/the-eagle-blackboard-menu.jpg)

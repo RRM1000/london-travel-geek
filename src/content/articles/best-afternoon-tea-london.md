@@ -128,6 +128,7 @@ Tea served: Daily, five sittings, 11.30am to 7.30pm
 Dress code: Jacket and tie for men
 Where: 2 min from Green Park
 Booking: hard | Weekend sittings go months out
+Button: Book a table | https://www.sevenrooms.com/explore/theritzrestaurant/reservations/create/search?venues=theritzrestaurant,ritzlondoncigars,thelonggallery,ritzafternoontea,therivolibar
 ```
 
 The most-cited tea room on this page, and the most formal. Served in the Palm Court of the **18th-century William Kent House** under gilt and mirrors, with a pianist or harpist through most sittings and a piano, cello and violin trio on weekday evenings.
@@ -217,6 +218,7 @@ Tea served: Daily, noon to 6.45pm
 Twilight Tea: 6pm to 9.30pm
 Dress code: Elegant, no jacket-and-tie rule
 Where: The Gallery, The Savoy
+Button: Book a table | https://www.sevenrooms.com/reservations/galleryrestaurant/afternoon-tea-website
 ```
 
 London's first purpose-built luxury hotel, and the tea is now taken in **The Gallery** rather than the Thames Foyer — peach-lit, with sculpted palms, stained glass and a marble catwalk down the middle of the room.
@@ -625,6 +627,7 @@ What to order: Freshly baked scones
 Price: £105 festive menu, £115 with champagne
 Room: The Veranda, with garden views
 Where: 2 min from Victoria
+Button: Book a table | https://eu.sevenrooms.com/reservations/afternoonteaatthegoringtheveranda
 ```
 
 Run by the Goring family since 1910; the Middletons stayed here the night before the 2011 royal wedding.

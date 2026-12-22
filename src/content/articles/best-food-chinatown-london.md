@@ -296,6 +296,7 @@ Price: £15 to £30 a head
 Opening times: Until 2am Thu–Sat, 9pm Sunday
 Where: 15–16 Gerrard Street
 Booking: walk-in
+Button: Visit the website | https://chinatown.co.uk/en/brands/dumplings-legend/
 ```
 
 ![Chefs folding xiao long bao dumplings behind the glass-walled kitchen inside Dumplings' Legend](../../assets/articles/best-food-chinatown-london/dumplings-legend-glass-kitchen.jpg)
@@ -487,6 +488,7 @@ Price: Under £15 a head
 Opening times: Daily, 10.30am to 9pm
 Where: Newport Place; also Wardour Street, to 10.30pm
 Booking: none | Usually a queue
+Button: Visit the website | https://chinatown.co.uk/en/bar-cafe/chinatown-bakery/
 ```
 
 ![Trays of glazed egg yolk pastries, mini mooncakes and pandan cakes inside the glass counter at Chinatown Bakery](../../assets/articles/best-food-chinatown-london/chinatown-bakery.jpg)
@@ -552,6 +554,7 @@ Opening times: Noon to 10pm
 Best time: Early, before the ube runs out
 Where: 32 Newport Court
 Booking: walk-in
+Button: Visit the website | https://mamasonsdirtyicecream.com/
 ```
 
 ![A warm toasted pandesal ice cream bun filled with purple ube ice cream at Mamasons Dirty Ice Cream](../../assets/articles/best-food-chinatown-london/mamasons-bilog.jpg)

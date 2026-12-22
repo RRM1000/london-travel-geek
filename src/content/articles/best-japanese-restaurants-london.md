@@ -168,6 +168,7 @@ Dinner: Monday to Saturday
 Closed: Sundays
 Where: Mayfair, 7 min from Green Park
 Booking: ahead | On its site; few walk-in tables
+Button: Visit the website | https://umurestaurant.com/
 ```
 
 **Kaiseki in the Kyoto tradition** — a fixed seasonal progression rather than a sushi counter.
@@ -191,6 +192,7 @@ Price: Set courses from £38 to £115
 Closed: Mondays
 Where: Ham Yard, 2 min from Piccadilly Circus
 Booking: ahead | On its site
+Button: Book a table | https://www.sevenrooms.com/explore/engawa/reservations/create/search
 ```
 
 **Built around wagyu**, with sushi and sashimi alongside, in a 29-seat room.
@@ -210,6 +212,7 @@ Payment: Card only
 Good for: The garden terrace in warmer months
 Where: Chelsea
 Booking: ahead | On its site
+Button: Book a table | https://www.sevenrooms.com/reservations/diningssw3
 ```
 
 **The most-cited Japanese room in this guide, with five sources** — izakaya-scale plates with sushi-counter finish, a sushi counter, and **a garden terrace**.
@@ -259,6 +262,7 @@ Price: £120 and over a head
 Also order: Robata lamb chops, two for £34 (December 2026)
 Where: 2 min from Knightsbridge
 Booking: ahead | On its site; the bar takes walk-ins
+Button: Visit the website | https://www.zumarestaurant.com/en/london
 ```
 
 An **izakaya-inspired Japanese restaurant**, opened in London in 2008 by chef Rainer Becker and since opened in cities worldwide.
@@ -279,6 +283,7 @@ Price: £120 and over a head
 Opening times: Sun–Thu 5pm to 1am, Fri–Sat to 2am
 Good for: A late night out
 Where: Mandarin Oriental, Knightsbridge
+Button: Book a table | https://www.sevenrooms.com/reservations/theaubreymolon/?venues=theaubreymolon,theroseberymolon,dinnerbyhestonmolon,hydeparkgarden
 ```
 
 **A Ginza-style night out inside the Mandarin Oriental**, closer to a late-night bar than a hotel dining room, with over 250 pieces of Japanese-inspired art on the walls.
@@ -326,6 +331,7 @@ Also order: Yellowtail with jalapeño, £29
 Good for: The original London Nobu
 Where: Old Park Lane, Mayfair
 Booking: ahead | On its site
+Button: Book a table | https://www.noburestaurants.com/london-old-park-lane/reservations
 ```
 
 The original London Nobu, from **chef Nobu Matsuhisa and his business partner Robert De Niro**.
@@ -346,6 +352,7 @@ Price: £120 and over a head
 Opening times: Heron Tower daily, midday to 1.30am
 Good for: A terrace on the 38th and 39th floors
 Where: Heron Tower; also Covent Garden's Opera Terrace
+Button: Book a table | https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon,sushisambacoventgarden
 ```
 
 **An orange tree sculpture stands on the west terrace** at Heron Tower, which is reached by two panoramic glass lifts.
@@ -370,6 +377,7 @@ Good for: A rooftop terrace
 Second site: 100 Liverpool Street, 9th floor
 Where: Notting Hill
 Booking: ahead | On its site
+Button: Book a table | https://www.losmochis.co.uk/reservations
 ```
 
 **Sashimi and maki on the same menu as ceviche, tiradito and tacos**, in Japanese-Mexican cooking.
@@ -397,6 +405,7 @@ Opening times: Sun–Wed to 10pm, Thu–Sat to 10.30pm
 Second branch: Piccadilly, which takes bookings
 Where: St Giles High Street
 Booking: nobookings | Walk-in only at St Giles
+Button: Visit the website | https://www.kanada-ya.com/
 ```
 
 **Tonkotsu ramen** from a chain that began in Yukuhashi, Japan.
@@ -418,6 +427,7 @@ Opening times: Lunch and dinner Mon–Fri, dinner Sat–Sun
 Good for: Soupless abura soba and mazemen too
 Where: Old Street
 Booking: nobookings
+Button: Visit the website | https://monohonramen.com/
 ```
 
 **Ramen with the noodles made in house every day**, named by four independent sources.
@@ -438,6 +448,7 @@ Price: Bowls £9.80 to £14.90
 Opening times: Daily, to 10pm
 Good for: A quick bowl, standing if you like
 Where: 10–12 Broadway Market Mews
+Button: Visit the website | https://www.koya.co.uk/restaurant/hackney/
 ```
 
 **Udon rather than ramen**, made fresh with dashi at the heart of the bowl.
@@ -461,6 +472,7 @@ Ramen: Tonkotsu, £14.50
 Opening times: Daily, 11.30am to 3pm and 5pm to 9.30pm
 Where: Coptic Street
 Booking: ahead | On its website
+Button: Visit the website | https://www.cocorobloomsbury.co.uk/
 ```
 
 Neither sushi counter nor ramen shop: a broad **everyday Japanese menu**.

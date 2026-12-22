@@ -122,6 +122,7 @@ Opening times: Daily, 9am to 2am
 To drink: Wine and rakı
 Where: Green Lanes, 5 min from Harringay Green Lanes
 Booking: ahead | On its site
+Button: Visit the website | https://gokyuzurestaurant.co.uk/
 ```
 
 Open since 1999: the group's first restaurant, now one of six.
@@ -139,6 +140,7 @@ Good for: A late night, with a music room downstairs
 Outside: Heated terrace
 Where: 15 Kingly Street, Soho
 Booking: walk-in | Any time; online for up to six
+Button: Visit the website | https://thecounterlondon.com/
 ```
 
 The late-night music room is called Under the Counter.
@@ -210,6 +212,7 @@ Opening times: Daily from noon, Mon to 10pm, Tue–Sun to 11pm
 To drink: Efes, rakı and Turkish wine
 Where: 553 Green Lanes, Harringay
 Booking: ahead | Takes bookings
+Button: Book a table | https://kofteci-metin.orin.app/reservation/new-reservation
 ```
 
 **Köfte and very little else** — a specialist rather than a full ocakbaşı. The menu is köfte, the same with cheese, or a mixed plate, each with grilled tomato, pepper and pide.
@@ -272,6 +275,7 @@ Price: £15 to £35 a head
 Good for: Groups
 Where: 485–487 Green Lanes, 5 min from Harringay Green Lanes
 Booking: ahead | On its site
+Button: Book a table | https://enfesocakbasiharingey.co.uk/booking/
 ```
 
 A Green Lanes ocakbaşı. The Infatuation calls it a grill master, and both sources naming it lead on the meat.
@@ -317,6 +321,7 @@ To drink: Bring your own wine, no corkage
 Opening times: Mon–Thu from 4pm, Fri–Sun from noon
 Where: 194 Stoke Newington High Street
 Booking: ahead | Takes bookings
+Button: Visit the website | https://www.19numaraboscirrik2.co.uk/
 ```
 
 Sources write the name as Cirrik, Cirrik 19 Numara Bos and 19 Numara Bos Cirrik; this branch says it runs independently of the similarly named Cirrik at 34 Stoke Newington Road in Dalston.
@@ -338,6 +343,7 @@ Vegetarian: Vegetarian and vegan lahmacun
 Opening times: 11am to 10pm
 Closed: Mondays
 Where: 107 Green Lanes, Newington Green
+Button: Visit the website | https://ustunlahmacun.co.uk/
 ```
 
 A dedicated **lahmacun and pide shop**, a *salonu*, not a full restaurant. Its oven chef has over thirty years' experience of traditional Turkish baking.
@@ -425,6 +431,7 @@ Opening times: Mon–Sat 11.30am to 10.30pm, Sun to 9.30pm
 Good for: Meze to share
 Where: 30–32 Foubert's Place, off Carnaby Street
 Booking: walk-in | Book for evenings and weekends
+Button: Visit the website | https://zahter.co.uk/
 ```
 
 Zahter is listed in the Michelin Guide, as is Yeni. Istanbul-style cooking rather than grill-house Turkish: wood-oven pide, and fish and skewers from the charcoal grill.
@@ -446,6 +453,7 @@ Opening times: Daily from noon, to 11pm, Fri–Sat to midnight
 Good for: Anyone who doesn't want a grill house
 Where: 10–12 Crawford Street, 5 min from Baker Street
 Booking: ahead | Takes bookings
+Button: Book a table | https://www.sevenrooms.com/explore/ishtar/reservations/create/search/
 ```
 
 A Marylebone room, open since 2004, that now calls its food contemporary Aegean.
@@ -483,6 +491,7 @@ Price: £40 to £70 a head
 Good value: The weekday set lunch
 Where: A few steps from Harrods
 Booking: ahead | On its site
+Button: Visit the website | https://themantl.com/
 ```
 
 Turkish cooking at Knightsbridge prices. Time Out has ranked it the best Turkish restaurant in London, a placing its menu advertises.
@@ -528,6 +537,7 @@ Price: £40 to £70 a head
 Opening times: Breakfast until late
 Weekend brunch: To 3pm; closes after it on Sunday
 Where: Hyde London City hotel, 15 Old Bailey
+Button: Visit the website | https://leydilondon.com/
 ```
 
 Turkish cooking inside a hotel. Chef Selin Kiazim, previously of Oklava, runs the kitchen.
@@ -575,6 +585,7 @@ Access: Up stairs, not step-free
 Closed: 24 to 28 December 2026
 Where: The Globe, Bedale Street, 1 min from Borough Market
 Booking: hard | Opens 60 days ahead; no tables for walk-ins
+Button: Visit the website | https://kismet.london/
 ```
 
 **A meyhane in the style of Istanbul and northern Cyprus**, upstairs in the building used as Bridget Jones's flat.

@@ -79,6 +79,7 @@ Height: 15th floor
 Closes for: High wind, storms, ice or extreme heat
 Where: City of London
 Booking: none | Walk straight in
+Button: Visit the website | https://fen-court.com/
 ```
 
 **The single most useful viewpoint in London.** A 360-degree open-air rooftop garden with a water rill and wisteria, with no ticket and no queue system.
@@ -301,6 +302,7 @@ Opening times: 12pm to midnight, Fridays and Saturdays to 1am
 Height: Level 31
 Where: The Shard, London Bridge
 Booking: ahead | On its website; no ticket needed
+Button: Book a table | https://www.sevenrooms.com/explore/aquashard/reservations/create/search/?venues=aquashard%2Chutonglondon%2Caquakyoto%2Caquanueva%2Cshiro%2Cazzurra%2Cdimsumlibrary
 ```
 
 The same building as the viewing gallery, with a three-storey atrium window. You are buying a drink, not admission.
@@ -573,6 +575,7 @@ Price: Free
 Opening times: 6am to dusk
 Best spot: The top of the Grand Ascent
 Where: Greenwich Park
+Button: Visit the website | https://www.royalparks.org.uk/parks/greenwich-park
 ```
 
 The classic Greenwich composition down through the Old Royal Naval College to the Queen's House, with St Paul's and Tower Bridge beyond and The Monument just to the right of the bridge. Royal Parks puts the free panorama specifically **at the top of the Grand Ascent**, behind the Wolfe statue.
@@ -704,6 +707,7 @@ The view: The Tower of London and St Paul's
 Price: Free
 Best spot: The North Bastion, upstream side
 Nearest station: Tower Hill, two minutes away
+Button: Visit the website | https://www.towerbridge.org.uk/
 ```
 
 The **North Bastion** on the upstream side is the designated viewpoint — the framework gives Tower Bridge a single assessment point, 10A.1, and this is it. Its landmark list: the **Tower of London**, **St Paul's**, **The Monument**, **HMS Belfast**, City Hall and the Gherkin, with what the framework itself calls the free sky space around the White Tower.
@@ -772,6 +776,7 @@ Opening times: Wednesday to Sunday, 11am to 11pm, in season
 Season: 15 May to 12 September in 2026
 Where: 95a Rye Lane, 150 metres from Peckham Rye
 Booking: nobookings | First come, first served
+Button: Visit the website | https://boldtendencies.com/visit/franks-cafe/
 ```
 
 A bar on the top deck of a **multi-storey car park** on Rye Lane, run as part of Bold Tendencies, with an uninterrupted central London skyline laid out across the whole of south London. The best free-entry rooftop view in the city, and the least likely building to be delivering it.
@@ -836,6 +841,7 @@ Price: Set menus £80 to £135 a head
 Opening times: Noon to 1.30am; bar to 3am Thursday to Saturday
 Height: 38th and 39th floors
 Where: Heron Tower
+Button: Book a table | https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon,sushisambacoventgarden
 ```
 
 An orange tree growing through an open-air terrace on the 39th floor of the Heron Tower — one of very few outdoor high terraces in London, and still there on the venue's own current page, which is worth confirming because rooftop trees have a habit of disappearing.
@@ -877,6 +883,7 @@ Dress code: Smart casual, no sportswear or flip-flops
 Ages: Over-18s only
 Where: Top of Sea Containers, South Bank
 Booking: walk-in | Where possible; booking recommended
+Button: Visit the website | https://seacontainerslondon.com/eat-drink/12th-knot
 ```
 
 The Thames and the City from the top of Sea Containers, looking straight across at the north bank — one of the few south-bank rooftops facing the right way.

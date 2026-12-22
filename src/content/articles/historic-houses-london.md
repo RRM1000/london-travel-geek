@@ -118,6 +118,7 @@ Opening times: 10am to 5.30pm, last entry 4.30pm
 Closed: Tuesdays
 Step-free: Every floor
 Where: Kensington
+Button: Visit the website | https://www.rbkc.gov.uk/museums
 ```
 
 ![The red brick front of Leighton House on Holland Park Road, with a blue plaque to Lord Leighton between its first-floor windows](../../assets/articles/best-galleries-london/leighton-house.jpg)
@@ -199,6 +200,7 @@ In winter: Weekends only, early November to mid-February
 Step-free: No; the lift is out of service
 Where: Eltham
 Booking: easy | By midnight the day before, to save
+Button: Visit the website | https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/
 ```
 
 A **1930s millionaire couple built an art deco house onto Henry VIII's childhood palace.**
@@ -277,6 +279,7 @@ Opening times: 10am to 5pm daily, last entry 4.30pm
 Closed: 8 to 11 February 2027
 Step-free: No; the lift is out of order
 Where: Old Royal Naval College, Greenwich
+Button: Visit the website | https://ornc.org/explore-whats-here/painted-hall/
 ```
 
 **3,700 square metres of baroque painting and around 200 figures**, which took James Thornhill nineteen years and is often called Britain's Sistine Chapel. **2026 is the 300th anniversary of its completion.** There are mirrors to see the ceiling in, as well as the beanbags.
@@ -304,6 +307,7 @@ Grounds: 8am to 11pm daily
 Chapel: 10am to 5pm daily
 Skittle alley: Noon to 3pm daily
 Where: Greenwich
+Button: Visit the website | https://ornc.org/
 ```
 
 Christopher Wren's riverside campus, which the college calls Britain's most filmed heritage site: *Les Misérables*, *The Crown* and *Thor* among others.
@@ -336,6 +340,7 @@ Last entry: Around 4pm
 Sunday: Closed to sightseers
 Climb: 528 steps to the top, no lift
 Where: City of London
+Button: Visit the website | https://www.stpauls.co.uk/
 ```
 
 Wren's 1710 dome, the Whispering Gallery, and **528 steps in total to the Golden Gallery**: 257 to the Whispering, 376 to the Stone. The admission covers the cathedral floor, the crypt and all three galleries.
@@ -354,6 +359,7 @@ Price: Free
 Opening times: Through the day, shut around dusk
 Also here: Benches and a fountain
 Where: City of London · five minutes from Monument
+Button: Visit the website | https://www.cityoflondon.gov.uk/things-to-do/city-gardens/find-a-garden/st-dunstan-in-the-east-church-garden
 ```
 
 A church has stood here since about 1100. **Wren repaired it after the Great Fire and added the tower and steeple, which survived the Blitz when the rest of the church did not.** The City turned the shell, now Grade I listed, into a public garden in 1970, and trees now grow where the roof was.
@@ -448,6 +454,7 @@ Exhibition: Tue to Sun, 9am to 5pm
 How long: 90 minutes for the tour
 Free on Sundays: Chapel services, 9am and 11am
 Where: Chelsea
+Button: Visit the website | https://www.chelsea-pensioners.co.uk/
 ```
 
 Christopher Wren's hospital, begun in 1682 and **still home to the Chelsea Pensioners** in their scarlet coats.
@@ -473,6 +480,7 @@ Weekdays: 9.30am to 4.30pm, last entry 3.30pm
 Saturday: 9am to 4pm, last entry 3pm
 Sunday: Services only
 Where: Westminster
+Button: Visit the website | https://westminster-abbey.org/visit-us/prices-entry-times
 ```
 
 Every English monarch since 1066 has been crowned here, and more than three thousand people are buried or commemorated in it.

@@ -126,6 +126,7 @@ Food and drink: Drinks and snacks; dinner is upstairs
 Seats: Small tables
 Where: 20 Sherwood Street, W1F 7ED · Piccadilly Circus
 Booking: ticket | Email about seating and age limits
+Button: Visit the website | https://www.brasseriezedel.com/crazy-coqs/
 ```
 
 ![Crazy Coqs in London](../../assets/articles/best-cabaret-london/crazy-coqs.jpg)
@@ -177,6 +178,7 @@ Late show: 9.15pm in Soho Downstairs
 Food and drink: Drinks served, no dinner
 Where: 21 Dean Street, W1D 3NE · Tottenham Court Road
 Booking: ticket
+Button: Visit the website | https://www.sohotheatre.com/
 ```
 
 ![Soho Theatre in London](../../assets/articles/best-cabaret-london/soho-theatre.jpg)
@@ -222,6 +224,7 @@ Doors: 9pm
 Afterwards: A late-night cocktail bar
 Where: 1 Phoenix Street, WC2H 8BU · Tottenham Court Road
 Booking: ticket | Non-members get in with a show ticket
+Button: Visit the website | https://phoenixartsclub.com/
 ```
 
 **The theatre industry's own after-hours club.**
@@ -299,6 +302,7 @@ What's on: Mostly theatre and opera, some cabaret
 Seats: Seated
 Where: Graces Alley, E1 8JB · Tower Hill, Shadwell or Aldgate East
 Booking: ahead | Its shows sell out
+Button: Visit the website | https://www.wiltons.org.uk/
 ```
 
 ![Wilton's Music Hall in London](../../assets/articles/best-cabaret-london/wiltons-music-hall.jpg)
@@ -438,6 +442,7 @@ Brunches: Saturdays and Sundays
 Other nights: Club nights, and karaoke on Sundays
 Seats: Seated and standing
 Where: 117 Kingsland High Street, E8 2PB · Dalston Kingsland
+Button: Visit the website | https://dalstonsuperstore.com/
 ```
 
 ![Dalston Superstore in London](../../assets/articles/best-cabaret-london/dalston-superstore.jpg)
@@ -623,6 +628,7 @@ Doors: 6.30pm, or 7pm Friday and Saturday
 Ages: No limit; under-18s supervised
 Where: 90 Lots Road, SW10 0QD · Imperial Wharf or Fulham Broadway
 Booking: ahead | Recommended; non-members welcome
+Button: Visit the website | https://www.606club.co.uk/
 ```
 
 ![606 Club in London](../../assets/articles/best-cabaret-london/606-club.jpg)
@@ -674,6 +680,7 @@ Ages: 19+ Mon and Wed, 20+ Fri and Sat
 Seats: Standing and table space; no dining
 Where: 15–21 Ganton Street, W1F 9BN · Oxford Circus or Piccadilly Circus
 Booking: ahead | Tables by phone or WhatsApp only
+Button: Visit the website | https://www.cirquelesoir.com/
 ```
 
 ![Cirque le Soir in London](../../assets/articles/best-cabaret-london/cirque-le-soir.jpg)
@@ -735,6 +742,7 @@ What's on: Club NVRLND, to 31 January 2027
 Seats: Seated and standing
 Where: Leake Street · 5 min from Waterloo
 Booking: ticket
+Button: Visit the website | https://www.thevaults.london/
 ```
 
 ![The Vaults in London](../../assets/articles/best-cabaret-london/the-vaults.jpg)

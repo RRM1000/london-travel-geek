@@ -80,6 +80,7 @@ Price: £14 to £16 per 100g
 Set menu: £30 or £35, Mon–Sat noon to 5pm
 Where: Spitalfields; also Guildhall and Air Street
 Booking: ahead | For dinner
+Button: Visit the website | https://thehawksmoor.com/locations/spitalfields/
 ```
 
 **British beef dry-aged and grilled over charcoal**, in converted buildings, among them a former brewery at Seven Dials and a former hops warehouse at Borough. Spitalfields, opened in 2006, was the original.
@@ -102,6 +103,7 @@ Price: Steak £15, sides £4.50
 Opening times: From 11.30am, to 10pm Sun–Tue, 11pm Wed–Thu, 11.30pm Fri–Sat
 Where: 17 Beak Street, Soho
 Booking: walk-in | Room kept for walk-ins; bookings on its site
+Button: Visit the website | https://flatironsteak.co.uk/restaurant/soho/
 ```
 
 **One cut, one price.** It is the second most-cited restaurant on this page. If there is a wait, staff take your details rather than make you queue. The other side to order is the beef dripping chips.
@@ -143,6 +145,7 @@ Opening times: Mon–Sat 11am to 11pm, Sun to 9pm, food from noon
 Children: 12 and over in the restaurant
 Where: 7 min from Green Park
 Booking: ahead | For the restaurant
+Button: Visit the pub's site | https://www.theguinea.co.uk/
 ```
 
 **A Mayfair pub with a restaurant behind it, serving steak since 1952**, on a site where there has been an inn since 1423.
@@ -210,6 +213,7 @@ Price: £13.50 to £18 per 100g on the daily specials
 Opening times: Mon 5pm to 11pm, Tue–Sat noon to 11pm
 Closed: Sundays
 Where: Maddox Street, 4 min from Oxford Circus
+Button: Book a table | https://www.sevenrooms.com/explore/goodmanmayfair/reservations/create/search?venues=beast%2Cpinnamayfair%2Cgoodmanmayfair%2Cfantomas
 ```
 
 The flagship, open since 2008, with a sister in the City. **USDA Prime from Nebraska and grass-fed British Angus cross sit on the same daily specials list**, The Cut, so you can compare them in one sitting: £18 and £13.50 per 100g in a November 2026 sample. Off the à la carte, a 250g Irish grass-fed fillet is £38; béarnaise, peppercorn and Stilton sauces are £2.50 each.
@@ -238,6 +242,7 @@ Price: £90 and over a head
 Unlimited prime rib: Fridays and Sundays
 Good for: Trolley service in a wood-panelled room
 Where: The Ned, 1 min from Bank
+Button: Visit the website | https://www.thened.com/london/restaurants/lutyens-grill
 ```
 
 The room was the bank manager's office. **The prime rib is rare-breed and aged 45 days.**
@@ -287,6 +292,7 @@ What to order: Txuleton, grilled over oak
 Price: £10.50 per 100g, or £105 to £136 a chop
 Good for: The cheapest of the three asadors
 Where: 9 min from Old Street
+Button: Visit the website | https://www.sagardi.co.uk/
 ```
 
 **The beef is from cows at least six years old**, and a chop weighs 1kg to 1.3kg (November 2026 prices).
@@ -331,6 +337,7 @@ Price: £40 to £70 a head
 Opening times: Mon–Thu noon to 3pm and 6pm to 10pm, Fri–Sat noon to 11pm, Sun noon to 10pm
 To drink: Corkage is free
 Where: 5 min from South Kensington
+Button: Visit the website | https://www.macellaiorc.com/
 ```
 
 **"Butchery with tables"**, as the group puts it: the steak is butchered and shown to you before it is cooked. The raw dishes use Fassona, a lean Piedmontese beef; the **battuta Albese** is chopped raw Fassona with olive oil, salt and pepper.
@@ -349,6 +356,7 @@ Price: £15 to £35 a head
 Good for: A walk-in pint in the downstairs pub
 Where: 3 min from Piccadilly Circus
 Booking: hard | Opens Thursdays at 10.30am, for the next three weeks
+Button: Visit the pub's site | https://devonshiresoho.co.uk/
 ```
 
 A Soho pub with a wood-ember grill restaurant upstairs, which butchers its own beef and placed 45th in the world. The downstairs pub is walk-in only.

@@ -147,6 +147,7 @@ Group size: Fours; pairs are matched on arrival
 Ages: 9+, under-16s supervised
 Where: 14 Charter Street, E14 5GZ
 Booking: ahead | Walk-in tickets are never guaranteed
+Button: Visit the website | https://bookthecube.com/venue/london-canary-wharf/
 ```
 
 **Twenty-one glass cubes across three floors**, playing against a running score. Beat 10,000 points and you have beaten the Cube.
@@ -351,6 +352,7 @@ Group size: No minimum
 Ages: 18+ always, with physical photo ID
 Where: 25–35 Fisherman's Walk, E14 4DH, and 1 New Change, EC4M 9AF
 Booking: ahead | No refunds inside 24 hours
+Button: Visit the website | https://www.wearefairgame.com/
 ```
 
 The games include Down-the-Clown, skeeball and water guns, and an RFID card tallies everything as you go round.
@@ -374,6 +376,7 @@ Opening times: From 11am, 10am at weekends
 Open until: 10pm Monday to Thursday, 11pm Friday and Saturday
 Where: Southside, Wandsworth High Street, SW18 4TF
 Booking: ahead | Online fees are extra
+Button: Visit the website | https://gravity-global.com/max/wandsworth
 ```
 
 Under one roof: indoor karting, ten-pin bowling, AR digital darts, urban street golf, shuffleboard, batting cages, beer pong, Hologate VR, Sandbox VR, Immersive Gamebox and a Pixel Hyperfloor.

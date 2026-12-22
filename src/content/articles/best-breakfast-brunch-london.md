@@ -338,6 +338,7 @@ Opening times: Mon–Sat from 7am, Sun from 8am
 When to go: Before 10am, or around 3pm
 Where: Notting Hill
 Booking: nobookings | None for breakfast; bookings start at 5pm
+Button: Visit the website | https://www.grangerandco.com/
 ```
 
 ![A Granger & Co plate of poached eggs, smoked salmon, avocado, spinach and grilled sourdough](../../assets/articles/best-breakfast-brunch-london/granger-and-co.jpg)
@@ -382,6 +383,7 @@ Queue: Rarely more than half an hour
 Payment: Card only
 Where: Hildreth Street Market, 3 min from Balham
 Booking: nobookings
+Button: Visit the website | https://www.milk.london/
 ```
 
 On **Hildreth Street Market since 2012**, opened by **Julian Porter and Lauren Johns**, who knocked through into the shop next door in 2015. It is still small and loud at 11am on a Sunday.
@@ -408,6 +410,7 @@ Brunch menu: Every day until 4pm
 Good for: A large canalside terrace
 Where: The towpath, Paddington Basin
 Booking: walk-in | The terrace is first come, first served
+Button: Visit the website | https://www.daisygreenfood.com/location-beany-green-little-venice
 ```
 
 ![The counter at Beany Green, its bright painted walls and food display with customers queuing](../../assets/articles/best-breakfast-brunch-london/beany-green.jpg)
@@ -546,6 +549,7 @@ Seats: Ten
 Coffee: Roasted in-house
 Where: St Mary Magdalen churchyard, Bermondsey
 Booking: walk-in
+Button: Visit the website | https://watchhouse.com/blogs/locations/bermondsey-street
 ```
 
 The original site is a **watch house built between 1810 and 1812** to guard the graves in St Mary Magdalen churchyard next door from body snatchers.
@@ -568,6 +572,7 @@ Coffee: Square Mile
 Seating: Indoor and outdoor tables
 Where: Perrins Court, off Hampstead High Street
 Booking: nobookings
+Button: Visit the website | https://www.gingerandwhite.com/
 ```
 
 A small café in a narrow pedestrian alley.
@@ -879,6 +884,7 @@ Vegan: A blueberry pancake version
 When to go: A weekday or an early start
 Where: Soho, Hoxton, London Bridge and more
 Booking: ahead | Through its site; weekend queues are real
+Button: Visit the website | https://thebreakfastclubcafes.com/
 ```
 
 Started as one café in Soho in 2005, American-diner in spirit.

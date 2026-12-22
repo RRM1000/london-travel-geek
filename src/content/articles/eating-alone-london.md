@@ -79,6 +79,7 @@ Price: Lunch is cheaper than dinner
 Where to sit: The ground-floor counter
 Where: 58 Brewer Street, W1F 9TL
 Booking: walk-in | At the counter; tables can be booked
+Button: Visit the website | https://www.kilnsoho.com/
 ```
 
 ![A curved steel counter with black stools in front of an open kitchen.](../../assets/articles/eating-alone-london/kiln-soho.jpg)
@@ -101,6 +102,7 @@ Closed: Bank holidays
 Where to sit: Nine seats along the counter
 Where: 102 Old Street, EC1V 9AY
 Booking: walk-in | No reservations taken
+Button: Visit the website | https://monohonramen.com/
 ```
 
 ![A black bowl of ramen with egg, sliced pork, nori, bean sprouts and spiced mince.](../../assets/articles/eating-alone-london/monohon-ramen-old-street.jpg)
@@ -142,6 +144,7 @@ Closed: Monday
 Where to sit: A stool at the counter
 Where: Unit 7, Montacute Yards, Shoreditch High Street, E1 6HU
 Booking: walk-in
+Button: Visit the website | https://singburi.london/
 ```
 
 A Thai restaurant that moved from Leytonstone to a railway arch in Shoreditch in 2025, and holds a Bib Gourmand for 2026. Hot Dinners says to take a stool at the counter and watch the chefs, and The Infatuation lists it for eating alone.
@@ -181,6 +184,7 @@ Where to sit: The counter
 Group size: Up to six when booking
 Where: 34 Rupert Street, W1D 6DN
 Booking: walk-in | Tables kept for walk-ins; or book up to a month ahead
+Button: Visit the website | https://thepalomar.co.uk/
 ```
 
 ![A long counter with round stools facing an open kitchen under a mirrored ceiling.](../../assets/articles/eating-alone-london/the-palomar-soho.jpg)
@@ -202,6 +206,7 @@ Closed: 24 to 26 December
 Where to sit: The seats up at the pass
 Where: 12 Archer Street, W1D 7BB
 Booking: walk-in | Ring or turn up; online the counter is for two
+Button: Visit the website | https://www.boccadilupo.com/
 ```
 
 An Italian restaurant with a menu of regional dishes that it updates twice a day. Hot Dinners says the seats up at the pass are the best in the house, and The Infatuation lists the counter in its Soho guide.
@@ -308,6 +313,7 @@ Opening times: Daily
 Best time: Weekday lunch
 Where: Earlham Street, Covent Garden
 Booking: walk-in
+Button: Visit the website | https://www.sevendialsmarket.com/
 ```
 
 ![A two-storey market hall under a glass roof with seating on the ground floor.](../../assets/articles/eating-alone-london/seven-dials-market-covent-garden.jpg)
@@ -326,6 +332,7 @@ Opening times: Daily, most from 8am
 Where to sit: Long shared tables
 Where: Victoria, Oxford Street, Canary Wharf and Paddington
 Booking: walk-in
+Button: Visit the website | https://markethalls.co.uk/
 ```
 
 Eight to eleven kitchens per site. **Gopal's Corner** is from the founder of Roti King. The early opening makes them a breakfast option too, and Paddington is seconds from the station. More in our [street food guide](/articles/best-street-food-london/#market-halls-victoria-oxford-street-canary-wharf-and-paddington).
@@ -340,6 +347,7 @@ Opening times: Seven days a week from 30 November
 Closed: 25 to 27 December and 1 January
 Best time: Tuesday or Wednesday morning
 Where: Southwark
+Button: Visit the website | https://boroughmarket.org.uk/
 ```
 
 ![A stall with wooden shelves of olive oil under the market's green ironwork roof.](../../assets/articles/eating-alone-london/borough-market-london-bridge.jpg)
@@ -358,6 +366,7 @@ Opening times: Wednesday to Sunday
 Closed: Monday and Tuesday
 Shelter: Covered but open-sided
 Where: Granary Square
+Button: Visit the website | https://canopymarket.co.uk/
 ```
 
 ![Market stalls and a food van under a steel-framed roof, with people seated at tables.](../../assets/articles/eating-alone-london/canopy-market-king-s-cross.jpg)

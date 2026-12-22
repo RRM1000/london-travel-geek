@@ -79,6 +79,7 @@ Price: Under £15 a head
 Opening times: Mon–Fri noon to 3pm and 5.30pm to 11pm, Sat noon to 11pm, Sun to 10.30pm
 Where: 134 Kingsland Road, E2 8DY
 Booking: ahead | By phone, 020 7613 3222
+Button: Visit the website | https://www.songque.co.uk/
 ```
 
 ![A clay pot of caramel-braised fish topped with sliced red chilli and spring onion, photographed from above on a white plate](../../assets/articles/best-vietnamese-restaurants-london/song-que-clay-pot.jpg)
@@ -100,6 +101,7 @@ What to order: Steamed rice rolls (bánh cuốn)
 Price: Rice rolls from £12.75
 Where: 58 Kingsland Road, Hoxton
 Booking: walk-in | Book for busy times
+Button: Visit the website | https://www.vietgrillrestaurant.co.uk/
 ```
 
 ![A bowl of clear Vietnamese noodle soup with prawns, squid, spring onion and herbs, on a wooden table with chopsticks alongside](../../assets/articles/best-vietnamese-restaurants-london/viet-grill-noodle-soup.jpg)
@@ -120,6 +122,7 @@ Price: Under £15 a head
 Fulham hours: Tue–Sun noon to 3pm, 5pm to 10pm
 Where: 106–108 Kingsland Road; 45 Fulham High Street
 Booking: ahead | Kingsland Road by phone, 020 7739 3841
+Button: Visit the website | https://mientay.co.uk/
 ```
 
 Specialises in **south-western Vietnamese** food, not the general menu the strip mostly serves, and became popular enough that it **expanded into the building next door** — the Kingsland Road room now runs across 106 and 108 — before opening a Fulham site.
@@ -187,6 +190,7 @@ What to order: Lemongrass quails, then bánh khọt
 Price: Under £15 a head
 Opening times: Daily, lunch and dinner
 Where: 234 Evelyn Street, Deptford, SE8 5BZ
+Button: Visit the website | https://www.eat-vietnam.co.uk/
 ```
 
 Family-run by Bình Lê and Shelly, cooking from the **Vietnamese Midlands and South** with recipes from Shelly's mother and mother-in-law. **Sixty per cent of the customers are Vietnamese and the chefs live locally.**
@@ -205,6 +209,7 @@ Price: £15 to £30 a head
 Opening times: Daily from 11am, to 10pm Sun–Wed, 11pm Thu–Sat
 Where: 22 Drury Lane, WC2B 5RH
 Booking: ahead
+Button: Book a table | https://www.hoasen.co.uk/book-a-table
 ```
 
 Chef patron **Bình Nguyễn left Hanoi at fourteen** to work in Hong Kong kitchens, and his kitchen fuses the two cuisines deliberately.
@@ -222,6 +227,7 @@ Opening times: Tue–Fri from 5pm, weekends from 1pm
 Closed: Monday
 Where: Mare Street, London Fields
 Booking: ahead | Two hours for tables of four or more
+Button: Visit the website | https://green-papaya.com/
 ```
 
 Family-run, and it **leads on stir-fries and other Vietnamese mainstays rather than on phở**.

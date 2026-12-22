@@ -61,6 +61,7 @@ Screens: 300 velvet seats downstairs, 104 leather upstairs
 Membership: £15 a year; pays off in six visits
 Where: Off Leicester Square
 Booking: ticket
+Button: Visit the website | https://princecharlescinema.com/
 ```
 
 The programme is **old films rather than new releases**, such as *The Thing* at midnight, with quote-alongs and sing-alongs.
@@ -74,6 +75,7 @@ Seats: 185
 Don't miss: The restored 1936 organ
 Where: Oxford Circus
 Booking: ticket
+Button: Visit the website | https://www.regentstreetcinema.com/
 ```
 
 Where the **Lumière brothers' Cinematographe had its first British showing in late February 1896**, and still a cinema. It reopened in 2015 after a **£6.1 million restoration**, which included its John Compton organ.
@@ -128,6 +130,7 @@ Price: £4 for anyone aged 16 to 25
 Free: The Mediatheque's archive film
 Where: South Bank
 Booking: ticket
+Button: Visit the website | https://www.bfi.org.uk/bfi-southbank
 ```
 
 The BFI's own cinema. Each October it is one of the venues for the [BFI London Film Festival](/articles/london-film-festival/).
@@ -145,6 +148,7 @@ Best seats: Further back than feels right
 Way in: Pedestrian subways only
 Where: The roundabout north of Waterloo station
 Booking: ticket
+Button: Visit the website | https://www.bfi.org.uk/bfi-imax
 ```
 
 A glass drum, whose screen is the largest by the BFI's own measure. It is one of only three cinemas in the country that can still project genuine **70mm IMAX film** rather than digital.
@@ -187,6 +191,7 @@ Food and drink: All-day café, kitchen and bar
 Adverts: None before films
 Where: Clapton
 Booking: ticket
+Button: Visit the website | https://thecastlecinema.com/
 ```
 
 A **1913 cinema that became a bingo hall, a shoe factory and a snooker club** before Clapton crowdfunded it back into use.
@@ -203,6 +208,7 @@ Screens: Three, with 40, 60 and 70 seats
 Food and drink: Downstairs bar, open to anyone
 Where: Parker Street · 5 min from Holborn or Covent Garden
 Booking: ticket
+Button: Visit the website | https://www.thegardencinema.co.uk/
 ```
 
 Opened in 2022, with regular post-screening discussions with filmmakers.
@@ -255,6 +261,7 @@ Screens: Five
 Food and drink: Bar and cafe, open without a ticket
 Where: 5 min from Mile End station
 Booking: ticket
+Button: Visit the website | https://genesiscinema.co.uk/
 ```
 
 Mile End station is on the Central, District and Hammersmith & City lines.
@@ -330,6 +337,7 @@ Screens: Two
 Also here: A cafe and a French bookshop, open to anyone
 Where: Queensberry Place · 2 min from South Kensington
 Booking: ticket
+Button: Visit the website | https://www.institut-francais.org.uk/cine-lumiere/
 ```
 
 The cinema is inside the Institut français, and is often the only place a given title screens. You do not need to speak French.
@@ -390,6 +398,7 @@ Price: £6.99 any day, plus a 60p booking fee
 3D films: £1 more
 Where: 5 min from Peckham Rye station
 Booking: ticket
+Button: Visit the website | https://peckhamplex.london/
 ```
 
 An independent cinema. With the booking fee a ticket is £7.59 in total.

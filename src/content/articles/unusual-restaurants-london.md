@@ -92,6 +92,7 @@ Price: Pizzas £9 to £14
 Opening times: Daytime; evenings 5pm to 8pm, ring to check the days
 Good for: Live music on Thursdays
 Where: St Katharine's Precinct, 2 Butcher Row, E14 8DS
+Button: Visit the website | https://www.rfsk.org.uk/yurt-cafe
 ```
 
 ![The Yurt Café, a canvas yurt with outdoor tables under a railway arch](../../assets/articles/unusual-restaurants-london/the-yurt-cafe.jpg)
@@ -114,6 +115,7 @@ Price: Not published
 Opening times: Mon–Thu 6pm to 11pm, Fri to midnight, Sat noon to midnight, Sun noon to 11pm
 Best time: 5pm to 7pm, when food orders are 20% off
 Where: Cumberland Basin, Prince Albert Road, NW1 7SS
+Button: Book a table | https://www.fengshang.co.uk/reservations/
 ```
 
 ![The Feng Shang Princess, a red three-tiered Chinese pagoda restaurant moored on the Regent's Canal](../../assets/articles/unusual-restaurants-london/feng-shang-princess.jpg)
@@ -157,6 +159,7 @@ Price: £40 to £70 a head
 The barge: Thu–Fri from 4pm, Sat–Sun from noon
 The gardens: Daily, noon to 10pm
 Where: Sweetwater Mooring, 98 White Post Lane
+Button: Visit the website | https://www.bargeeast.com/
 ```
 
 The barge was sailed over from the Netherlands and is permanently moored on the River Lea, with a garden alongside and the Olympic Park skyline behind it. The kitchen, under Kayla Dimmick, holds two AA Rosettes and cooks a seasonal British menu of snacks and small and large plates, a good deal of it grown in the restaurant's own gardens. There is a Saturday bottomless lunch, burgers and small plates in the riverside garden, and a converted milk float on site selling gelato, coffee and buns.
@@ -177,6 +180,7 @@ What to order: Brunch, lunch or morning bakes
 Price: £10 to £20 a head
 Opening times: Mon–Sat 9am to 5.30pm, Sun 10.30am to 4.30pm
 Where: 5A Clifton Villas, W9 2PH
+Button: Visit the website | https://www.clifton.co.uk/london-nursery-garden-centre/cafe
 ```
 
 A café inside a **glasshouse** in the grounds of Clifton Nurseries, a working garden centre that has stood on this Maida Vale site since 1851 and once boasted the largest palm house in London bar Kew. You eat among the plants, with a terrace outside. The menu is brunch and lunch dishes, morning bakes and cakes, coffee and tea, plus wine, beer and cocktails.
@@ -198,6 +202,7 @@ Price: Under £15 a head
 Dogs: Welcome
 Where: 27A Foley Street, W1W 6DY
 Booking: nobookings | First come, first served, and very small
+Button: Visit the website | https://attendantcoffee.com/pages/fitzrovia
 ```
 
 ![A café counter built along a row of restored Victorian porcelain urinals](../../assets/articles/unusual-restaurants-london/the-attendant.jpg)
@@ -220,6 +225,7 @@ Supper: Wed–Sat, 5.30pm to 7.30pm
 Access: Wheelchair accessible
 Where: 16 Playground Gardens, E2 7FA
 Booking: ahead | Fills weeks ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/rochellecanteen
 ```
 
 ![Diners at tables under umbrellas on the covered terrace at Rochelle Canteen](../../assets/articles/unusual-restaurants-london/rochelle-canteen.jpg)
@@ -241,6 +247,7 @@ Price: About £95 for three courses with wine
 Lunch: Tue–Sun, to 4.30pm on Sunday
 Dinner: Mon–Sat
 Where: 4th floor, 24 Clerkenwell Green, EC1R 0NA
+Button: Book a table | https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing
 ```
 
 ![Tables under white umbrellas on a terrace beside an arched window](../../assets/articles/unusual-restaurants-london/sessions-arts-club.jpg)
@@ -262,6 +269,7 @@ Price: Plates £5 to £47
 Last dinner sitting: 20:00 Mon, 20:45 Tue–Wed, 21:00 Thu–Sat
 Service charge: 13.5%, discretionary
 Where: 2 Bagley Walk, N1C 4PQ
+Button: Book a table | https://www.sevenrooms.com/reservations/coalofficerestaurant
 ```
 
 ![A long bar with stools and an open kitchen inside a brick-walled room](../../assets/articles/unusual-restaurants-london/coal-office.jpg)
@@ -283,6 +291,7 @@ Price: Lunch £14 for one course and wine, £20 for two
 Opening times: Tue–Fri noon to 3.30pm and from 6pm, Sat to 5pm and evening, Sun lunch
 Closed: Monday, and Sunday evening
 Where: 23 Ezra Street, E2 7RH
+Button: Book a table | https://www.sevenrooms.com/explore/campania/reservations/create/search/
 ```
 
 ![Four plates of pasta on a table, with cobbles at the edge of the frame](../../assets/articles/unusual-restaurants-london/campania-and-jones.jpg)
@@ -303,6 +312,7 @@ What to order: Molokhiye, on Sundays
 Price: £40 to £70 a head
 Opening times: Sun–Thu noon to 11pm, Fri–Sat to midnight
 Where: 50 Notting Hill Gate, W11 3JD
+Button: Visit the website | https://kinzrestaurant.com/
 ```
 
 ![A high-ceilinged dining room with exposed brick above, round tables and mustard banquettes](../../assets/articles/unusual-restaurants-london/kinz.jpg)
@@ -324,6 +334,7 @@ Price: Mains £16.95 to £30.95
 Kitchen: Shut 3pm to 5pm weekdays, stops 6pm Sunday
 Opening times: Bar until 11pm
 Where: 108 Wapping High Street, E1W 2NE
+Button: Visit the pub's site | https://thecaptainkidd.co.uk/
 ```
 
 The pub is on the river at Wapping and named for the pirate hanged a few yards away at Execution Dock. It is a Samuel Smith's house, so every beer is brewed in Tadcaster and the cask Old Brewery Bitter comes from oak casks in the cellar. The food is pub cooking done seriously: **the cod, Kentish hop sausage and mash at £16.95, Whitby Bay whole-tail scampi at £16.95, an 8oz ribeye and chips at £30.95**, and bar snacks including Korean fried chicken at £8.50 and crispy squid at £9.25.
@@ -345,6 +356,7 @@ Price: Under £15 a head
 Opening times: Mon–Thu 8am to 11pm, Fri to midnight, Sat from 8.30am, Sun from 9.30am
 Children: Under-18s from 8am to 9pm only
 Where: 9 Gracechurch Street, EC3V 0DR
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-crosse-keys-city-of-london
 ```
 
 ![A long marble-columned banking hall with a bar at the far end and diners at tables](../../assets/articles/unusual-restaurants-london/the-crosse-keys.jpg)
@@ -365,6 +377,7 @@ What to order: A beer under the ceiling
 Price: Under £15 a head
 Opening times: Weekdays from 7am, closes 11.30pm
 Where: Liverpool Street station, street-level concourse
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/hamilton-hall-city-of-london
 ```
 
 ![The gilded plasterwork ceiling, chandeliers and mirrors of Hamilton Hall, with the bar below](../../assets/articles/unusual-restaurants-london/hamilton-hall-2.jpg)
@@ -386,6 +399,7 @@ Price: Grills £21.50 to £32.50
 Opening times: Mon–Sat noon to 11pm, Sun to 10.30pm
 Access: None for wheelchairs
 Where: 145 Fleet Street, EC4A 2BP
+Button: Book a table | https://ye-olde-cheshire-cheese.co.uk/book/
 ```
 
 ![A dark timber-beamed bar with bottles on the shelves behind](../../assets/articles/unusual-restaurants-london/ye-olde-cheshire-cheese-3.jpg)
@@ -434,6 +448,7 @@ Last entry: 22:00
 Ages: 15 and over
 Where: 1–3 Upper James Street, W1F 9DF
 Booking: ahead | Full meals only: two courses, one a main
+Button: Book a table | https://www.sevenrooms.com/explore/bobbobricardsoho/reservations/create/search/?venues=bobbobricardcity,bebebob,bobbobricardsoho
 ```
 
 ![A dark art deco bar with navy leather stools and a patterned floor](../../assets/articles/unusual-restaurants-london/bob-bob-ricard.jpg)
@@ -453,6 +468,7 @@ The idea: Afternoon tea inside an art installation
 Price: £85 a head, £55 for children up to 15
 Tea served: Mon–Thu noon to 4pm, Fri–Sun 11am to 4.30pm
 Where: 9 Conduit Street, W1S 2XG
+Button: Visit the website | https://sketch.london/
 ```
 
 ![A three-tier afternoon tea stand on a table in a yellow dining room](../../assets/articles/unusual-restaurants-london/sketch.jpg)
@@ -475,6 +491,7 @@ Opening times: Dinner Tue–Sat from 6pm, lunch Saturday
 Good to know: No drinks without food
 Where: Under the railway arches, Haggerston
 Booking: ahead | £50 a head if you cancel inside 24 hours
+Button: Book a table | https://www.sevenrooms.com/reservations/planque
 ```
 
 ![A long communal table and booths under an exposed brick railway arch](../../assets/articles/unusual-restaurants-london/planque-2.jpg)
@@ -525,6 +542,7 @@ Breakfast: From 8.30am
 Payment: Cashless
 Where: Level 36, Sky Garden, 20 Fenchurch Street
 Booking: ahead | A window table is £10 to £15 extra a head
+Button: Visit the website | https://skygarden.london/restaurants/darwin-brasserie/
 ```
 
 ![A table by the window looking over the planted terraces of the Sky Garden and the city beyond](../../assets/articles/unusual-restaurants-london/darwin-brasserie.jpg)
@@ -544,6 +562,7 @@ The setting: 38th and 39th floors, with open-air terraces
 What to order: Sushi, seviche and churrasco
 Price: £80 and over a head
 Where: Heron Tower, 110 Bishopsgate
+Button: Book a table | https://www.sevenrooms.com/explore/sushisambalondon/reservations/create/search/?venues=sushisambalondon,sushisambacoventgarden
 ```
 
 ![A high dining room with a branched wooden ceiling hung with plants and floor-to-ceiling windows](../../assets/articles/unusual-restaurants-london/sushisamba.jpg)

@@ -211,6 +211,7 @@ Old Spitalfields: Mon–Wed 11am to 6pm, Thu–Sun 11am to 7pm
 Good for: Vegans, as the curries use coconut milk
 Where: Unit 14, inside Canary Wharf station; also two markets
 Booking: nobookings
+Button: Visit the website | https://karapinchakitchen.com/
 ```
 
 Twin sisters Vasanthini and Dharshini Perumal, from Kandy, started as market traders and now run three counters: Canary Wharf, Old Spitalfields Market and Mercato Metropolitano at Elephant & Castle. *Karapincha* is Sinhalese for curry leaf, which goes into nearly every spice blend they grind.

@@ -116,6 +116,7 @@ Opening times: The O2 from 11.30am Mon–Fri, 11am Sat–Sun
 Second branch: The O2, quieter except on arena nights
 Where: The Trocadero, near Leicester Square
 Booking: ahead | A few days ahead
+Button: Visit the website | https://www.haidilaoattheo2.com/
 ```
 
 ![A Haidilao table: a divided rectangular pot of mala and clear broth, raw plates of fish, beef and prawn paste, and a ring of dipping sauces and dry seasonings from the counter](../../assets/articles/best-hot-pot-london/haidilao-table.jpg)
@@ -142,6 +143,7 @@ Opening times: Daily, noon to 10.30pm
 Good for: Hot pot without the chilli
 Where: Holborn; also Bayswater
 Booking: ahead | A few days ahead
+Button: Visit the website | https://happylambuk.com/restaurants/holborn/
 ```
 
 Mongolian rather than Sichuan, and clear proof that hot pot is not synonymous with chilli. The house broth is a clear herbal bone stock simmered for six hours with goji berries, jujubes and ginseng, and the lamb is sliced thin enough to curl. The Mongolian principle is that a good broth should not need a dipping sauce.
@@ -203,6 +205,7 @@ Opening times: Daily, noon to 10.30pm
 Good for: Karaoke, in a room booked separately
 Where: Aldgate
 Booking: ahead | Online, a few days ahead
+Button: Visit the website | https://hottopotto.co.uk/
 ```
 
 Sichuan hot pot with fiery broths and a charcoal barbecue list alongside the pot. Mixed platters help anyone frozen by the length of the order sheet.
@@ -222,6 +225,7 @@ All you can eat: £33.99, children £18.99
 If you want it milder: Dual pot with tomato and fried egg
 Where: Off Berners Street, Fitzrovia
 Booking: ahead | A few days ahead; all-you-can-eat is walk-in
+Button: Visit the website | https://dalongyi.uk/
 ```
 
 The signature broth is beef tallow, dried chillies, Sichuan peppercorns and more than twenty aromatics, and reviewers say the heat builds in layers. Order it as a dual pot with the tomato and fried egg base on the other side.
@@ -410,6 +414,7 @@ Price: £20 to £40 a head
 Opening times: Noon to 2pm and 5pm to 10.30pm
 Where: Limehouse
 Booking: ahead | Takes bookings
+Button: Visit the website | https://shanshuijian.co.uk/
 ```
 
 It is the only place in this guide that does lamb spine. The spines arrive stewed to the point of collapse and you eat them with your hands and a pair of gloves; then the pot is topped up with broth and used to cook everything else.
@@ -431,6 +436,7 @@ Opening times: Daily, noon to 3pm and 5pm to 11pm
 Halal: Part of the menu
 Where: Baltimore Wharf
 Booking: ahead | Online
+Button: Visit the website | https://simmerhuang.co.uk/
 ```
 
 Not quite hot pot. A simmer pot arrives with the ingredients already stacked in the pan, cooking down dry, and once you have eaten the top layers the staff pour broth in and it becomes a hot pot for the second half of the meal.
@@ -453,6 +459,7 @@ Single pots: £39.80
 Opening times: Daily, from noon
 Where: 16–18 Upper Tachbrook Street
 Booking: ahead | Online, a few days ahead
+Button: Visit the website | https://dragoninnclub.co.uk/
 ```
 
 A Sichuan restaurant between Victoria and Pimlico. The classic set is for two or more, and there is also a set for two, a Peking duck set and an express lunch menu. The Dragon Special single pots include a coconut corn-fed chicken base and sea bass with preserved vegetables, and premium fish maw is a £38 extra (prices from its menus, December 2026).

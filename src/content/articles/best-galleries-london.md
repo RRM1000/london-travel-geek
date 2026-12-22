@@ -220,6 +220,7 @@ Price: Some exhibitions free, others ticketed
 Opening times: 10am to 6pm; ground floor last entry 5.20pm
 Size: Fifteen rooms over three floors
 Where: Duke of York's HQ, SW3 4RY · 3 min from Sloane Square
+Button: Visit the website | https://www.saatchigallery.com/
 ```
 
 ![A white-walled gallery room at Saatchi Gallery with three colourful figurative paintings on the walls and a polished wood floor](../../assets/articles/best-galleries-london/saatchi-gallery-white-walled-room.jpg)
@@ -245,6 +246,7 @@ Price: Free; under-16s free to ticketed shows
 Opening times: 11am to 6pm, Thursdays to 9pm; closed Mondays
 Good for: A sit-down that isn't a cafe
 Where: E1 7QX · Aldgate East station is outside
+Button: Visit the website | https://www.whitechapelgallery.org/
 ```
 
 ![The Art Nouveau stone facade of Whitechapel Gallery with a large arched entrance and Whitechapel Art Gallery carved in gold lettering above the doors](../../assets/articles/best-galleries-london/whitechapel-gallery-facade.jpg)
@@ -270,6 +272,7 @@ Opening times: From 10.30am, Sun 11am; to 6pm, Thu and Fri 8pm
 Last admission: 30 minutes before close
 Where: Ramillies Street, W1F 7LW · 3 min from Oxford Circus
 Booking: ticket | The bookshop and print sales room are free
+Button: Visit the website | https://thephotographersgallery.org.uk/
 ```
 
 ![The ground floor of the Photographers' Gallery with signage for the Print Sales Gallery and Bookshop, and a small café with a few tables in the background](../../assets/articles/best-galleries-london/the-photographers-gallery-bookshop.jpg)
@@ -347,6 +350,7 @@ Opening times: 10am to 5pm
 How long: Ninety minutes
 Where: Manchester Square, W1U 3BN · 5 min from Bond Street
 Booking: none
+Button: Visit the website | https://www.wallacecollection.org/
 ```
 
 ![A suit of armour on a model of a horse and rider, surrounded by glass cases of swords, helmets and armour in the Wallace Collection's armoury](../../assets/articles/best-galleries-london/the-wallace-collection-armoury.jpg)
@@ -467,6 +471,7 @@ Don't miss: The Arab Hall
 Price: Ticketed
 Where: Holland Park Road · 15 min from High Street Kensington
 Booking: ticket
+Button: Visit the website | https://www.rbkc.gov.uk/museums
 ```
 
 ![The red brick front of Leighton House on Holland Park Road, with a blue plaque to Lord Leighton between its first-floor windows](../../assets/articles/best-galleries-london/leighton-house.jpg)
@@ -490,6 +495,7 @@ Don't miss: Designer Maker User, on the top floor
 Price: Free; exhibitions ticketed
 Opening times: Mon to Thu 10am to 5pm, Fri to Sun 10am to 6pm
 Where: Kensington High Street · 8 min from the station
+Button: Visit the website | https://designmuseum.org/
 ```
 
 The permanent gallery, *Designer Maker User*, has around a thousand objects tracing modern design from the Anglepoise lamp to road signage.

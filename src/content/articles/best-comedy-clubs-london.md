@@ -98,6 +98,7 @@ When: Every day of the week
 Doors: An hour before most shows
 Where: 170 Drury Lane and 23 Kingsway · 4 min from Covent Garden
 Booking: ahead | Several weekend shows sell out days before
+Button: Visit the website | https://thetopsecretcomedyclub.co.uk/
 ```
 
 A basement in the West End. The drop-ins are established comedians working out material in a room of a hundred people who paid a few pounds.
@@ -125,6 +126,7 @@ How long: Two hours
 Good for: A clear view from every seat
 Where: Resolution Way, E2 0EL · 5 min from Bethnal Green
 Booking: ahead | For weekend bills
+Button: Visit the website | https://backyardcomedyclub.co.uk/
 ```
 
 A purpose-built club rather than a room above a pub, founded by the comedian Lee Hurst. It has a raked floor and a real stage, so everyone can see.
@@ -257,6 +259,7 @@ Price: £, around £4
 When: Not every night; Mondays are a pub quiz
 Pints: £5
 Where: Harrison Street, WC1H 8JF · 7 min from King's Cross
+Button: Visit the pub's site | https://theharrisonpub.com/
 ```
 
 The back room of a King's Cross pub.
@@ -362,6 +365,7 @@ Price: ££
 Best time: September to Christmas, for Edinburgh transfers
 Where: Dean Street, W1D 3NE · 4 min from Tottenham Court Road
 Booking: ahead | Good runs sell out weeks in advance
+Button: Visit the website | https://www.sohotheatre.com/
 ```
 
 New theatre, cabaret and full-length stand-up hours, and the London stop for most Edinburgh transfers, so a show you missed in August turns up here between September and Christmas.

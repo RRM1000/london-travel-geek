@@ -163,6 +163,7 @@ CAMRA rating: Three stars
 What to eat: Sunday roast
 Opening times: Seven days
 Where: Maida Vale · Warwick Avenue
+Button: Visit the pub's site | https://theprincealfred.com/
 ```
 
 ![The curved wooden bar at The Prince Alfred, with etched-glass snob screens on carved frames either side of the beer pumps](../../assets/articles/most-beautiful-pubs-london/the-prince-alfred-snob-screens.jpg)
@@ -183,6 +184,7 @@ CAMRA rating: Three stars
 What to eat: Pub classics and a Sunday roast
 Open until: 12.30am on Friday and Saturday
 Where: St Martin's Lane · Leicester Square
+Button: Book a table | https://www.greeneking.co.uk/pubs/greater-london/salisbury/book
 ```
 
 ![Etched glass mirrors and a gold chandelier inside The Salisbury on St Martin's Lane, with the pub's name lettered in gold across the mirror](../../assets/articles/most-beautiful-pubs-london/the-salisbury-covent-garden-etched-glass.jpg)
@@ -369,6 +371,7 @@ What to eat: Poplars grill, on the top floor
 Opening times: From noon Mon to Wed, 10am Thu to Sun
 Where: St Katharine Docks · Tower Hill
 Booking: walk-in | Tavern books 15 or more; Poplars takes tables
+Button: Visit the pub's site | https://www.dickensinn.co.uk/
 ```
 
 ![The Dickens Inn at St Katharine Docks, a timber-framed warehouse with three tiers of balconies covered in hanging baskets of flowers](../../assets/articles/most-beautiful-pubs-london/dickens-inn-st-katharine-docks.jpg)
@@ -436,6 +439,7 @@ What to see: Glazed screens and a ceramic bar front
 What to drink: Allsopp's, from the brewery that owns it
 Payment: Card only
 Where: 127–129 Kensington Church Street
+Button: Book a table | https://www.sevenrooms.com/explore/thebluestoops/reservations/create/search
 ```
 
 ![A dark wood bar back with gold Allsopp's brewery lettering, above a blue ceramic bar front with a raised hand emblem, at The Blue Stoops](../../assets/articles/most-beautiful-pubs-london/the-blue-stoops-allsopps-ceramic-bar-front.jpg)

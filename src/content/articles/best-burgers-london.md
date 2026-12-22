@@ -161,6 +161,7 @@ Opening times: Daily, 11.30am to 11pm
 Other sites: South Kensington and Mayfair
 Where: 25 Peter Street, 3 min from Piccadilly Circus
 Booking: walk-in
+Button: Visit the website | https://supernovaburger.com/
 ```
 
 ![Two Supernova cheeseburgers in paper wrappers, one held up and one in an open takeaway box, each with a thin crisp-edged patty, pickles, melted cheese and house sauce, beside fries in paper printed with the Supernova name](../../assets/articles/best-burgers-london/supernova-2.jpg)
@@ -184,6 +185,7 @@ Halal: Most of the menu
 Good for: Groups who want different things
 Where: Arcade Food Hall, 1 min from Tottenham Court Road
 Booking: walk-in | Food hall hours
+Button: Visit the website | https://mannaburgers.co.uk/
 ```
 
 ![A double cheeseburger on a metal plate, American cheese melting over two thin seared patties in a glossy bun, sitting on greaseproof paper printed with the Manna name](../../assets/articles/best-burgers-london/manna.jpg)
@@ -326,6 +328,7 @@ Opening times: Tue–Sat dinner, Thu–Sun lunch
 Closed: 21 to 27 December
 Where: 31 Kensington Park Road, off Portobello Road
 Booking: ahead | SevenRooms, or the walk-in waitlist
+Button: Book a table | https://www.sevenrooms.com/explore/Dove/reservations/create/search/
 ```
 
 **A burger from a Notting Hill restaurant, served as a supplement course on its private dining menu.**
@@ -401,6 +404,7 @@ Price: £15 to £30 a head
 Food-hall counters: Six, from Boxpark Shoreditch to Oxford Street
 Where: Brixton Village, Exmouth Market and Westfield
 Booking: ahead | At the three restaurants
+Button: Visit the website | https://blackbearburger.com/
 ```
 
 ![A Black Bear burger on a metal tray lined with bear-print paper: a thick beef patty with dark caramelised onions, melted cheese, bacon and a pale mayo in a sesame-crusted bun](../../assets/articles/best-burgers-london/black-bear-burger-2.jpg)

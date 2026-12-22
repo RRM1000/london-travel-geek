@@ -197,6 +197,7 @@ Its Guinness was set up with the help of Oisín Rogers. The Spectator, the Stand
 Atmosphere: Rugby crowds singing on match days
 Best time: A quiet afternoon, to see the whole place
 Where: 19 Perth Road, N4 3HB · Finsbury Park
+Button: Visit the pub's site | https://falteringfullback.com/
 ```
 
 An Irish pub built around rugby. On match days The Infatuation says you will struggle for a seat as the pub sings "Ireland's Call". Named by The Spectator, The Infatuation, DesignMyNight and the Guinness Guru.
@@ -247,6 +248,7 @@ Tom Conran's pub has long been known for its Guinness and oysters; the Beamish i
 What to order: Guinness and oysters
 On tap: Three Guinness taps
 Where: 30 Bruton Place, W1J 6NL · Bond Street or Green Park
+Button: Visit the pub's site | https://www.theguinea.co.uk/
 ```
 
 A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers made his name before the Devonshire. whynow found the pint served in an old-style straight glass. Named by whynow, the Guinness Guru and Schooner Scorer.

@@ -86,6 +86,7 @@ Opening times: Mon–Sat, 7.30am to 6pm
 Closed: Sunday
 Seating: None, a standing counter
 Where: 2 Park Street, SE1 9AB · 3 min from London Bridge
+Button: Visit the website | https://www.monmouthcoffee.co.uk/
 ```
 
 The Borough Market shop is the one to visit, with a long queue.
@@ -109,6 +110,7 @@ Opening times: Mon–Fri 7.30am to 4.30pm, Sat 8am to 5pm, Sun 9am to 5pm
 Best time: Mid-morning
 Where: Leather Lane · 3 min from Chancery Lane
 Booking: walk-in | Walk-in only
+Button: Visit the website | https://www.prufrockcoffee.com/
 ```
 
 A Leather Lane counter that **runs its own barista training centre**.
@@ -163,6 +165,7 @@ Opening times: Mon–Fri, 6.30am to 5pm
 Closed: Saturday and Sunday
 Best time: Mid-morning or mid-afternoon
 Where: 118 London Wall, EC2Y 5JA · 2 min from Moorgate
+Button: Visit the website | https://www.rosslyncoffee.com/
 ```
 
 A **tiny City counter** with almost nowhere to sit, built for a queue of people on their way somewhere else.
@@ -187,6 +190,7 @@ Price: £
 Seating: Small, so expect to stand at busy moments
 Where: Hammersmith · 8 min from Barons Court
 Booking: walk-in | Walk-in only
+Button: Visit the website | https://carbonkopi.com/
 ```
 
 The move was in 2019.
@@ -209,6 +213,7 @@ Price: £
 Seating: About ten at Bermondsey Street
 Where: Bermondsey Street, and several other sites
 Booking: walk-in
+Button: Visit the website | https://watchhouse.com/blogs/locations/bermondsey-street
 ```
 
 Started in a **nineteenth-century watchman's hut** on Bermondsey Street.
@@ -237,6 +242,7 @@ Price: £
 Seating: A big industrial room, with space to work
 Where: 11–13 Exmouth Market, EC1R 4QD · 10 min from Farringdon
 Booking: ahead | At weekends, when brunch runs long
+Button: Book a table | https://www.sevenrooms.com/explore/caravanrestaurants/reservations/create/search?venues=caravankingscross,caravancanarywharf,caravancity,caravancoventgarden,caravanexmouthmarket,caravanfitzrovia,caravanbankside,vardochelsea,caravanmanchester
 ```
 
 The kitchen has its own roastery attached.
@@ -287,6 +293,7 @@ What to eat: Pastries and a short toastie list
 Price: £
 Best time: Between two and four
 Where: 65 Charlotte Road, EC2A 3PE · 3 min from Old Street
+Button: Visit the website | https://www.origincoffee.co.uk/pages/origin-coffee-shoreditch
 ```
 
 Roasted in **Cornwall** and poured in a modern Shoreditch room.
@@ -310,6 +317,7 @@ Price: £
 Best time: A weekday, to avoid the wait
 Where: 11 Leonard Street, EC2A 4AQ · 4 min from Old Street
 Booking: nobookings | The weekend queue peaks around 11am
+Button: Visit the website | https://www.ozonecoffee.co.uk/
 ```
 
 A **working roastery in the basement with a full kitchen above it**, busy for brunch as much as for coffee.
@@ -355,6 +363,7 @@ Price: £
 Best time: A weekday for a seat, Saturday for the market
 Where: Broadway Market · 6 min from Cambridge Heath
 Booking: walk-in
+Button: Visit the website | https://www.climpsonandsons.com/
 ```
 
 On **Broadway Market**, roasting its own.
@@ -380,6 +389,7 @@ Closed: Saturday and Sunday
 Seating: Small, so a seat is not certain
 Where: 3 min from Chancery Lane
 Booking: walk-in
+Button: Visit the website | https://catalyst.coffee/
 ```
 
 A Scandinavian-style room a few streets from Prufrock.
@@ -402,6 +412,7 @@ Price: £
 Seating: Room to sit
 Where: 54 Peckham Rye, SE15 4JR · 5 min from Peckham Rye
 Booking: walk-in
+Button: Visit the website | https://www.oldspikeroastery.com/
 ```
 
 A Peckham roastery that **employs and trains people who have experienced homelessness**.
@@ -430,6 +441,7 @@ What to order: An espresso from the hatch
 Price: £
 Seating: None, you drink on the pavement
 Where: Old Compton Street
+Button: Visit the website | https://www.algeriancoffeestores.com/
 ```
 
 A bean shop first, with **nowhere at all to sit**.
@@ -448,6 +460,7 @@ Price: £
 Seating: Perhaps a dozen seats, in a basement
 Best time: Outside the lunch hour
 Where: 27A Foley Street, W1W 6DY · 7 min from Goodge Street
+Button: Visit the website | https://attendantcoffee.com/pages/fitzrovia
 ```
 
 The original porcelain urinals are now the counter you sit at.
@@ -475,6 +488,7 @@ Opening times: Mon–Fri 7.30am–5.30pm, Sat 7.30am–6pm, Sun 8am–6pm
 Seating: Indoors and outdoors
 Where: Perrins Court · 2 min from Hampstead
 Booking: nobookings
+Button: Visit the website | https://www.gingerandwhite.com/
 ```
 
 Coffee and a British breakfast down a Hampstead alley.
@@ -498,6 +512,7 @@ Seating: A big terrace on the canal towpath
 Best time: A weekday, for full service
 Where: Sheldon Square, W2 6EZ · 5 min from Paddington
 Booking: walk-in
+Button: Visit the website | https://www.daisygreenfood.com/location-beany-green-little-venice
 ```
 
 ![The counter at Beany Green, its bright painted walls and food display with customers queuing](../../assets/articles/best-coffee-london/beany-green.jpg)

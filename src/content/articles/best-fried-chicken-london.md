@@ -102,6 +102,7 @@ Closed: Monday to Wednesday
 Good to know: Eat-in only
 Where: Corner Corner, Canada Water
 Booking: walk-in
+Button: Visit the website | https://chicknsours.co.uk/
 ```
 
 ![A spread of Chick'N'Sours dishes on a wooden board - a fried chicken sandwich, hot-sauced wings, seasoned fries, watermelon salad and dipping sauces](../../assets/articles/best-fried-chicken-london/chick-n-sours-spread.jpg)
@@ -241,6 +242,7 @@ Express lunch: £12.75, Mon–Fri noon to 3pm
 Good for: Groups, or sitting down without a queue
 Where: Liverpool Street, Soho, King's Cross, Finsbury Park, Canary Wharf
 Booking: ahead | Takes bookings
+Button: Visit the website | https://coqfighter.com/
 ```
 
 Named by the Evening Standard, SquareMeal, Secret London and Hungry Soles.
@@ -259,6 +261,7 @@ Price: £15 to £30 a head
 Good for: Dinner in a proper dining room
 Where: 64 Shoreditch High Street, E1 6JJ
 Booking: walk-in | A few bookings, for groups up to 15
+Button: Visit the website | https://www.smokinggoatbar.com/
 ```
 
 A Thai restaurant; the **chilli fish sauce wings** are why it is in a fried chicken guide. They are sweet, sour and crunchy. This is the one on the list for dinner, as it is a restaurant rather than a counter.

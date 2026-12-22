@@ -105,6 +105,7 @@ Best time: After 10.30am and before 11am
 Closed: Mondays
 Where: 44 Peckham Road, Camberwell
 Booking: walk-in | Queue; pre-order three working days ahead
+Button: Visit the website | https://www.toadbakery.com/
 ```
 
 An independent bakery with a second site in Deptford Market Yard. Fridays and Saturdays get very busy, and the bakery's own FAQ recommends allowing at least 30 minutes to queue.
@@ -167,6 +168,7 @@ To take home: Flour by the bag
 Busiest: Saturdays, when the market is on
 Where: Under the London Fields arches
 Booking: walk-in | The queue moves quickly
+Button: Visit the website | https://e5bakehouse.com/
 ```
 
 The grain is ground on site: the croissants use three heritage flours and raw cultured butter, and the **Hackney Wild** sourdough is sold beside the flour it is made from. The café does soup, sourdough sandwiches and seasonal specials, with currant buns, florentines and rye cookies always on. There are also branches in Poplar and Hackney Wick, and a bakery school in the arch.
@@ -184,6 +186,7 @@ Best time: Before mid-morning at weekends
 Closed: Mondays
 Where: Battersea
 Booking: walk-in | Almost nowhere to sit
+Button: Visit the website | https://www.august-bakery.com/
 ```
 
 Run by Harry Robins and Florrie Beard, who began by delivering loaves and pastries by cargo bike from a Putney flat and crowdfunded the shop, which opened in December 2024.
@@ -235,6 +238,7 @@ Open: Wed–Fri 12.30pm to 4pm, Sat 11am to 4pm
 Closed: Sunday to Tuesday
 Where: Crystal Palace
 Booking: walk-in | Or pre-order for pick-up
+Button: Visit the website | https://chatsworthbakehouse.com/
 ```
 
 **Sian Evans and Tom Mathews started with lockdown loaves for neighbours**; the Good Food Guide says you know you are near when you spot the queue.
@@ -252,6 +256,7 @@ Best time: Early, as the pastry case empties fast
 Other sites: Spitalfields and Upper Clapton
 Where: Walthamstow
 Booking: walk-in
+Button: Visit the website | https://www.subabakery.com/
 ```
 
 Pa Modou came to Walthamstow from the Gambia by way of Hackney, and his African- and Asian-inflected bakes are why Suba is on the national fifty.
@@ -292,6 +297,7 @@ Best time: Before 11am, for the full pastry range
 Good for: Breakfast, brunch and lunch
 Where: Islington; also Hackney and Victoria Park
 Booking: walk-in
+Button: Visit the website | https://www.pophamsbakery.com/
 ```
 
 ![A thick laminated pastry roll on a brown paper bag, cut open to show its many layers wrapped around a mushroom filling](../../assets/articles/best-bakeries-london/pophams.jpg)
@@ -330,6 +336,7 @@ Best time: Lunch for sandwiches, early for bread
 Good for: Supporting a social enterprise
 Where: A railway arch in Dalston; also Harringay
 Booking: walk-in
+Button: Visit the website | https://www.thedustyknuckle.com/
 ```
 
 **Bread and sandwiches from a bakery that runs a training programme for young people facing barriers to work.**
@@ -349,6 +356,7 @@ Open: Friday to Sunday, 8am to 2pm
 Other shops: Primrose Hill and Chalk Farm
 Where: Arch 4–6, Dockley Road, Bermondsey
 Booking: walk-in
+Button: Visit the website | https://www.lbpedlar.com/
 ```
 
 A bakery in Arch 4–6, Spa Business Park, Dockley Road, Bermondsey, that supplies restaurants wholesale and has a counter of its own.
@@ -366,6 +374,7 @@ Best time: Mid-afternoon, when it is quietest
 Seating: A handful of seats
 Where: A couple of minutes from Russell Square
 Booking: walk-in
+Button: Visit the website | https://www.fortitudebakehouse.com/
 ```
 
 ![Trays of pain au chocolat, sugar-dusted morning buns and cinnamon swirls on a bakery counter, with a baker in an apron working behind it](../../assets/articles/best-bakeries-london/fortitude-bakehouse.jpg)
@@ -403,6 +412,7 @@ Opening times: Mon–Sat 8am to 4.30pm, Sun 9am to 4.30pm
 Busiest: Saturday mornings
 Where: 4 Topsfield Parade, Tottenham Lane
 Booking: walk-in
+Button: Visit the website | https://sourdoughsophia.co.uk/
 ```
 
 Started as a lockdown home bakery and now has seven London shops.
@@ -496,6 +506,7 @@ Price: Under £8
 Opening times: 24 hours
 Where: Brick Lane
 Booking: walk-in | Counter service
+Button: Visit the website | https://www.beigelbake.co.uk/
 ```
 
 The other Brick Lane beigel shop a few doors down has a long-running rivalry with this one. Try both.
@@ -515,6 +526,7 @@ Best time: Before midday at weekends
 Closed: Mondays
 Where: Borough Market, and across London
 Booking: walk-in
+Button: Visit the website | https://www.breadahead.com/
 ```
 
 **The crème brûlée doughnut is blowtorched in front of you.** It started as one Borough Market stall and now has bakeries and baking schools across London, including Borough Market, Leicester Square, South Kensington, King's Cross and Granary Square.
@@ -557,6 +569,7 @@ Price: ££ at the deli
 Good for: Cured meats, cheese, oils and tinned fish
 Where: Brewer Street, Soho
 Booking: walk-in | For the shop; the restaurants take bookings
+Button: Visit the website | https://linastores.co.uk/
 ```
 
 **The mint-green Brewer Street deli, open since 1944**, now with restaurants attached.

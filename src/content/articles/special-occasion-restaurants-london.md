@@ -66,6 +66,7 @@ Closed: Sunday and Monday
 Atmosphere: Small and quiet
 Where: 68 Royal Hospital Road, 14 min from Sloane Square
 Booking: hard | Months ahead
+Button: Visit the website | https://www.gordonramsayrestaurants.com/restaurant-gordon-ramsay/
 ```
 
 **Three stars held continuously since 2001**, the longest run in London.
@@ -88,6 +89,7 @@ Price: £90 and over a head
 Closed: Sunday and Monday
 Where: 92 Kensington Park Road, 9 min from Holland Park
 Booking: hard | Months ahead; dates go the day they are released
+Button: Visit the website | https://www.corebyclaresmyth.com/
 ```
 
 Smyth was the first British woman to run a three-star kitchen, and the cooking is built on British produce rather than French technique.
@@ -135,6 +137,7 @@ Price: Two-course lunch about £96, tasting menus from £230
 Closed: Sunday and Monday
 Where: The Connaught, Carlos Place, 8 min from Bond Street
 Booking: hard | Months ahead
+Button: Visit the website | https://www.maybourne.com/en/hotels/the-connaught/restaurants-bars/helene-darroze-at-the-connaught
 ```
 
 Three stars for cooking rooted in Darroze's native Landes  — **regional French**. The third star came in 2021.
@@ -157,6 +160,7 @@ Price: Lunch £220 for six courses, dinner £295
 Closed: Sunday and Monday
 Where: 127 Ledbury Road, 9 min from Westbourne Park
 Booking: hard | Months ahead, and no walk-ins
+Button: Visit the website | https://www.theledbury.com/
 ```
 
 Brett Graham reopened it in 2022 with a tighter focus on British sourcing, and it took its **third Michelin star in 2024**.
@@ -177,6 +181,7 @@ Notting Hill Gate is ten minutes away, and Core by Clare Smyth is a five-minute 
 Price: £90 and over a head
 Where: 9 Conduit Street, by Oxford Circus
 Booking: ahead
+Button: Visit the website | https://sketch.london/
 ```
 
 Pierre Gagnaire's London restaurant.
@@ -204,6 +209,7 @@ Best seats: On the park side
 Closed: Tuesday; for good in January 2027
 Where: Mandarin Oriental, 2 min from Knightsbridge
 Booking: hard | Months ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/dinnerbyhestonmolon?venues=dinnerbyhestonmolon,theroseberymolon,theaubreymolon,hydeparkgarden
 ```
 
 Dishes rebuilt from British historical recipes as far back as the fourteenth century, each one dated on the menu — the **Meat Fruit (c.1500)**, a chicken liver parfait moulded and glazed to look exactly like a mandarin, is the signature.
@@ -235,6 +241,7 @@ Good for: A proposal
 Good value: The pre- and post-theatre menu
 Where: 33 King Street, 2 min from Covent Garden
 Booking: ahead | Ask for the conservatory and say why
+Button: Visit the website | https://www.closmaggiore.com/
 ```
 
 A **blossom-covered conservatory** with a fire and a retractable roof.
@@ -263,6 +270,7 @@ Best seats: The terrace, on the Thames
 Atmosphere: Informal
 Where: Thames Wharf, Hammersmith
 Booking: hard | Months ahead, and longest for the terrace
+Button: Book a table | https://www.sevenrooms.com/explore/rivercafelondon/reservations/create/search/
 ```
 
 Michelin-starred simplicity on the Thames, and the kitchen where both Jamie Oliver and Hugh Fearnley-Whittingstall trained. It is expensive in practice, and eighteen minutes' walk from Barons Court.
@@ -281,6 +289,7 @@ Price: £90 and over a head
 Don't miss: The egg-shaped lavatory pods
 Where: 9 Conduit Street, by Oxford Circus
 Booking: ahead | Weeks ahead for the Gallery; the East Bar takes walk-ins
+Button: Visit the website | https://sketch.london/
 ```
 
 **Four separate rooms behind one door**, different restaurants at different prices.
@@ -323,6 +332,7 @@ Price: £90 and over a head
 Seats: Booths only, for four to six
 Where: 1 Upper James Street, 5 min from Piccadilly Circus; also the City
 Booking: ahead | Weeks ahead
+Button: Book a table | https://www.sevenrooms.com/explore/bobbobricardsoho/reservations/create/search/?venues=bobbobricardcity,bebebob,bobbobricardsoho
 ```
 
 Booth-only, art deco throughout in blue leather and brass, and a **button at every table marked Press for Champagne**.

@@ -107,6 +107,7 @@ What to eat: Oysters and waffles, with gin
 Trading days: Fri 5.30pm to 9pm, Sat 10am to 5pm, Sun 11am to 4pm
 Best time: At opening; it is packed by midday Saturday
 Where: Ropewalk · 8 min from Bermondsey, 10 from London Bridge
+Button: Visit the website | https://maltbystmarket.squarespace.com/
 ```
 
 A **narrow ropewalk of food traders under the railway arches** since 2010, with about twenty stalls in a corridor. Borough is ten minutes away.
@@ -127,6 +128,7 @@ Full market: Fri 12pm to 8pm, weekends 11am to 6pm
 Street food only: Wed 12pm to 7pm, Thu 12pm to 8pm
 Seating: Long communal benches and a bar
 Where: West Handyside Canopy, behind Granary Square
+Button: Visit the website | https://canopymarket.co.uk/
 ```
 
 Food traders, producers and designer-makers under the glass roof of the **West Handyside Canopy**, a Victorian goods canopy.
@@ -146,6 +148,7 @@ Bring: Cash and a cool bag without wheels
 Wear: Non-slip closed shoes
 Not allowed: Under-12s, dogs, anything on wheels
 Where: 5 min from Poplar or Blackwall, 10 from Canary Wharf
+Button: Visit the website | https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/billingsgate-market
 ```
 
 The **UK's largest inland fish market**, where **the public can buy**, and you do not need a trade card.
@@ -211,6 +214,7 @@ What to buy: Produce, bread, cheese and vintage
 Trading days: Saturday 9am to 5pm, Sunday 10am to 4pm
 Good for: A picnic on London Fields
 Where: 35 Broadway Market, E8 4PH · 8 min from Cambridge Heath
+Button: Visit the website | https://broadwaymarket.co.uk/
 ```
 
 Food, produce and vintage along a single street running down to the Regent's Canal, with **London Fields at the northern end** to eat what you buy.
@@ -273,6 +277,7 @@ Records: First and third Friday of the month
 Trading days: Daily 10am to 6pm, Thu from 8am, Sun to 5pm
 In the rain: Covered
 Where: 16 Horner Square, E1 6EW · 5 min from Liverpool Street
+Button: Visit the website | https://oldspitalfieldsmarket.com/
 ```
 
 A covered market hall of 1887 with market stalls and restaurants, and **a different line-up on different days**: independent traders, art and fashion fill the days without antiques, records or makers.
@@ -309,6 +314,7 @@ Trading days: Daily, 10am to 5.30pm
 How long: Half an hour
 In the rain: Covered
 Where: 3 min from Cutty Sark DLR
+Button: Visit the website | https://www.greenwichmarket.london/
 ```
 
 A small covered hall of designer-makers, antiques and food stalls, inside the Maritime Greenwich World Heritage Site. The market dates to 1737.
@@ -391,6 +397,7 @@ What to buy: Street food, groceries, fashion, flowers
 Trading days: Sundays, 10am to 4pm
 Good for: Lunch before a walk in the park
 Where: Bonner Gate Plaza · 15 min from Hackney Wick or Bethnal Green
+Button: Visit the website | https://victoriaparkmarket.com/
 ```
 
 The market is at the western edge of Victoria Park.
@@ -415,6 +422,7 @@ Price: Free to walk through at any hour
 Trading days: Weekdays; pop-ups some weekends, 12pm to 5pm
 Best time: Around six on a weekday evening
 Where: Gracechurch Street, EC3V 1LT · 2 min from Bank or Monument
+Button: Visit the website | https://leadenhallmarket.co.uk/
 ```
 
 An **1881 covered market in cream, maroon and green wrought iron**, standing on the site of the Roman forum and designed by Horace Jones, who also designed Billingsgate and Tower Bridge. It played the London streets leading to the Leaky Cauldron in the first Harry Potter film, and the blue door used as the Leaky Cauldron entrance, on Bull's Head Passage, is now the Two Eyes Coffee House.

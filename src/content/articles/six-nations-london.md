@@ -174,6 +174,7 @@ The crowd: Irish, singing "Ireland's Call"
 What to eat: Thai food
 Where: 19 Perth Road, N4 3HB · Finsbury Park
 Booking: nobookings | Arrive early for Ireland games
+Button: Visit the pub's site | https://falteringfullback.com/
 ```
 
 ![Inside the Faltering Fullback: a bicycle, a guitar and sports shirts hanging from the ceiling over wooden tables](../../assets/articles/best-sports-bars-london/the-faltering-fullback.jpg)

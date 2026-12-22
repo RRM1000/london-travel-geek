@@ -111,6 +111,7 @@ Closed: Sunday and Monday
 To drink: Mezcal in the Mezcaleria bar
 Where: Marylebone
 Booking: hard | Two months ahead, up to six; released the last Friday of each month
+Button: Visit the website | https://www.kolrestaurant.com/
 ```
 
 **Santiago Lastra cooks Mexican technique using British ingredients, with no imported produce at all.** It holds a Michelin star.
@@ -134,6 +135,7 @@ Closed: Monday
 The bar: Maya Hi Fi, Tue–Sat until 12.30am
 Where: Wigmore Street, 3 min from Bond Street
 Booking: ahead
+Button: Visit the website | https://www.cavitarestaurant.com/
 ```
 
 ![Cavita in London](../../assets/articles/best-mexican-restaurants-london/cavita.jpg)
@@ -155,6 +157,7 @@ Opening times: Mon–Tue from 5pm, Wed–Sat from 12pm, Sun 12pm to 9pm
 Brunch: Sat–Sun, 12pm to 4.30pm
 Where: 152 Tooley Street, 10 min from London Bridge
 Booking: ahead
+Button: Visit the website | https://www.santoremedio.co.uk/
 ```
 
 ![Santo Remedio - Asador, London Bridge in London](../../assets/articles/best-mexican-restaurants-london/santo-remedio.jpg)
@@ -182,6 +185,7 @@ Opening times: Tue–Sat 12pm to 3pm and 5pm to 11pm
 Closed: Sunday and Monday
 Where: Charlotte Street, 5 min from Goodge Street
 Booking: ahead
+Button: Visit the website | https://cometa.restaurant/
 ```
 
 ![Cometa in London](../../assets/articles/best-mexican-restaurants-london/cometa.jpg)
@@ -202,6 +206,7 @@ Price: £90 and over a head
 Opening times: Mon–Fri 12pm to 3.30pm and 5pm to midnight, Sat 9.30am to midnight, Sun 9.30am to 11pm
 Where: Farmer Street, Notting Hill; also 100 Liverpool Street
 Booking: ahead
+Button: Book a table | https://www.losmochis.co.uk/reservations
 ```
 
 ![Los Mochis Notting Hill in London](../../assets/articles/best-mexican-restaurants-london/los-mochis.jpg)
@@ -225,6 +230,7 @@ Opening times: Daily, 12pm to 11pm
 Party room: From 8pm, £10; free entry from 7pm to 8pm
 Where: Hampstead Road, 4 min from Euston Square
 Booking: ahead | Online
+Button: Visit the website | https://london.mestizomx.com/
 ```
 
 ![Mestizo Mexican Restaurant & Tequila Bar in London](../../assets/articles/best-mexican-restaurants-london/mestizo.jpg)
@@ -245,6 +251,7 @@ Price: Three-course set lunch £28, selected weekdays
 Closed: Monday
 Where: King's Road, 7 min from Sloane Square
 Booking: walk-in | Book for a guaranteed table
+Button: Visit the website | https://www.ixchellondon.com/
 ```
 
 **A Mexican restaurant and tequila bar** named for the Maya goddess. Ximena Gayosso Gonzalez is the chef.
@@ -272,6 +279,7 @@ What to order: Tacos al pastor off the spit
 Price: £15 to £35 a head
 Where: 7A Stoney Street; also Soho, King's Cross and Battersea
 Booking: walk-in | At Borough and Soho, or book
+Button: Visit the website | https://www.tacoselpastor.co.uk/
 ```
 
 ![El Pastor London Bridge in London](../../assets/articles/best-mexican-restaurants-london/el-pastor.jpg)
@@ -292,6 +300,7 @@ Price: Three-course lunch £29, Tuesday to Saturday
 Opening times: Lunch and dinner Tue–Sat, dinner Monday
 Where: 70 Leonard Street, Shoreditch
 Booking: ahead | On SevenRooms
+Button: Book a table | https://www.sevenrooms.com/reservations/zapote
 ```
 
 Head chef Yahir Gonzalez, born in Aguascalientes, cooks over open fire. Besides the aguachiles there are handmade tortillas, and fire-grilled meats and vegetables, with heritage corn on the menu daily.
@@ -312,6 +321,7 @@ The bar: Until 2am Friday and Saturday
 Closed: Monday
 Where: 76 Stoke Newington Road, Dalston
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/corrochiosrestaurant/reservations/create/search/
 ```
 
 ![Corrochio's in London](../../assets/articles/best-mexican-restaurants-london/corrochios.jpg)
@@ -352,6 +362,7 @@ Opening times: Tue–Thu 5pm to 10pm, Fri–Sat 12pm to 4pm and 5pm to 11pm
 Closed: Sunday and Monday
 Where: 686 High Road, Leytonstone
 Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/explore/homiesondonkeysrestaurant/reservations/create/search/
 ```
 
 ![Homies On Donkeys in London](../../assets/articles/best-mexican-restaurants-london/homies-on-donkeys.jpg)
@@ -396,6 +407,7 @@ Closed: Monday
 Good for: Gluten-free eating, and vegans
 Where: Borough Market Kitchen, Winchester Walk
 Booking: nobookings | Walk up
+Button: Visit the website | https://tacospadre.com/
 ```
 
 **A taqueria**, started by chef Nicholas Fitzgerald as a pop-up in 2017 and in the market since late 2019. It is named by five sources.
@@ -416,6 +428,7 @@ Opening times: Wed–Fri 6pm to 10pm, Sat 12pm to 3pm and 6pm to 10pm
 Bottomless brunch: Saturday 12pm to 3pm, £35
 Where: Arch 166, 115 Rye Lane, Peckham
 Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/explore/taquiza/reservations/create/search/
 ```
 
 ![TAQUIZA - Cocina Mexicana in London](../../assets/articles/best-mexican-restaurants-london/taquiza.jpg)
@@ -437,6 +450,7 @@ Peckham: Sat 12pm to 10pm, Sun 12pm to 6pm
 Closed: Monday
 Where: Deptford Market Yard; 200 Rye Lane, Peckham
 Booking: walk-in | Peckham takes bookings on Tock
+Button: Visit the website | https://www.tacatacos.co.uk/
 ```
 
 ![Taca Tacos Deptford in London](../../assets/articles/best-mexican-restaurants-london/taca-tacos.jpg)
@@ -477,6 +491,7 @@ Price: £15 to £35 a head
 Good for: Vegans; everything on the menu is
 Where: Mercato Mayfair, North Audley Street; also Boxhall City
 Booking: walk-in
+Button: Visit the website | https://clubmexicana.com/
 ```
 
 ![Club Mexicana, Mayfair in London](../../assets/articles/best-mexican-restaurants-london/club-mexicana.jpg)

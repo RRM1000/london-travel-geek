@@ -207,6 +207,7 @@ Button: Visit the website | https://oleandsteen.co.uk/
 What to order: Ceremonial grade matcha, or robusta-led coffee
 Loyalty: App points
 Good to know: Order ahead in the app
+Button: Visit the website | https://blacksheepcoffee.co.uk/
 ```
 
 ![A glass shopfront with a lit Black Sheep Coffee sign and #LEAVETHEHERD painted on the window](../../assets/articles/coffee-chains-london/black-sheep-coffee-london.jpg)
@@ -243,6 +244,7 @@ Opening times: Weekdays 7am to 5pm, weekends 8am to 6pm
 Loyalty: Six stamps, one free
 Plant milk: Oat and soya
 Where: Bermondsey Street, the first House
+Button: Visit the website | https://watchhouse.com/blogs/locations/bermondsey-street
 ```
 
 ![The cream-painted former watch house on Bermondsey Street that holds the original WatchHouse, with a customer stepping through the door](../../assets/articles/coffee-chains-london/watchhouse-bermondsey-exterior.jpg)

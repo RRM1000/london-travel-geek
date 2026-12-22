@@ -123,6 +123,7 @@ Opening times: Tue–Sat noon to 10pm, Sun noon to 8pm
 Closed: Mondays
 Where: 41 Bramley Road, Notting Hill, W10 6SZ
 Booking: ahead
+Button: Visit the pub's site | https://cue-point.co.uk/
 ```
 
 The restaurant is The Garden Bar, Grill & Smokehouse. Director **Mursal Saiq's Afghan heritage runs through the branding, the ethos and the recipes**, and head chef **Joshua Moroney** brings smoked barbecue technique drawn from Argentinian, Texan, Afghan, Guyanese and Brazilian traditions. In practice that means **brisket burnt ends and hot link sausages served alongside torshi**, the Afghan pickles. Time Out opens its halal guide with it.
@@ -182,6 +183,7 @@ Halal: Lamb, chicken and turkey only
 Also on the menu: Pork, including the bacon naan
 Alcohol: Licensed
 Where: Branches across London
+Button: Book a table | https://www.sevenrooms.com/explore/dishoom/reservations/create/search?venues=dishoombattersea%2Cdishoomcarnaby%2Cdishoomcanarywharf%2Cdishoomcoventgarden%2Cdishoomkensington%2Cdishoomkingscross%2Cdishoomshoreditch%2Cdishoombirmingham%2Cdishoomedinburgh%2Cdishoomglasgow%2Cdishoomleeds%2Cdishoommanche
 ```
 
 Halal round-ups often describe Dishoom as verified or fully halal. It is not.
@@ -199,6 +201,7 @@ What to order: Pizza with halal pepperoni, at no extra cost
 Halal: Turkey pepperoni and all the cheese
 Before you go: Check your branch on its locations list
 Where: Branches across London and beyond
+Button: Book a table | https://www.pizzapilgrims.co.uk/bookings
 ```
 
 Named by four of the eight lists in this pass.
@@ -215,6 +218,7 @@ Halal: Part of the menu, on its own word
 Good for: A quick, cheap meal
 Opening times: Mon–Fri noon to 10pm, Sat 11.30am to 10pm, Sun 11.30am to 9pm
 Where: Chinatown, W1D 6AY
+Button: Visit the website | https://www.rasasayangfood.com/
 ```
 
 Rasa Sayang describes itself as born out of the hawker scene of Malaysia and Singapore, and its site refers to **its halal offerings**, which points to part of the menu rather than the whole kitchen.

@@ -288,6 +288,7 @@ Don't miss: Medical objects and the reading room
 Price: Free
 Opening times: Tuesday to Sunday, 10am to 6pm
 Where: Euston Road, a short walk from Euston
+Button: Visit the website | https://www.wellcomecollection.org/
 ```
 
 ![A curved metal and glass staircase spiralling up to the Wellcome Collection's Reading Room level](../../assets/articles/best-museums-london/wellcome-collection-reading-room-stairs.jpg)
@@ -359,6 +360,7 @@ Price: Free
 Opening times: 10am to 6pm, Thursdays and Saturdays to 10pm
 Where: Stratford
 Booking: free | Order an Object is by appointment
+Button: Visit the website | https://www.vam.ac.uk/east
 ```
 
 ![A multi-storey warehouse hall at V&A East Storehouse with open metal racking on both sides holding objects, models and furniture](../../assets/articles/best-museums-london/va-east-storehouse-open-racking.jpg)
@@ -380,6 +382,7 @@ Don't miss: The Music is Black: A British Story
 Price: Free
 Opening times: 10am to 6pm, Thursdays and Saturdays to 10pm
 Where: East Bank, Olympic Park
+Button: Visit the website | https://www.vam.ac.uk/east/museum/visit
 ```
 
 ![The angular pale stone facade of V&A East Museum on East Bank, with a large V&A logo mounted near the roofline](../../assets/articles/best-museums-london/va-east-museum-building.jpg)
@@ -428,6 +431,7 @@ Opening times: 10am to 5.45pm
 Ages: Under 14
 Quietest time: Weekdays in term time
 Where: Bethnal Green
+Button: Visit the website | https://www.vam.ac.uk/young
 ```
 
 ![A wall-mounted display of dozens of miniature dolls' houses in different architectural styles, lit from within, at Young V&A](../../assets/articles/best-museums-london/young-va-dolls-houses.jpg)

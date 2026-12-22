@@ -90,6 +90,7 @@ Lunch: Daily
 Dinner: Monday to Saturday
 Where: On the Thames in Hammersmith
 Booking: ahead | Online for up to eight; larger parties call
+Button: Book a table | https://www.sevenrooms.com/explore/rivercafelondon/reservations/create/search/
 ```
 
 **Michelin-starred cooking on the Thames**, in a building designed by Richard Rogers, with an open kitchen and a riverside garden terrace. The menu changes daily and leans on the wood oven: **wood-roasted whole fish** and langoustines, hand-made pasta, and the **chocolate nemesis**, a flourless cake.
@@ -126,6 +127,7 @@ What to order: Hand-rolled gnocchi or anolini in brodo
 Price: Three courses £95, six £155
 Where: Queen Street, 5 min from Green Park
 Booking: ahead | Online; fee possible within 48 hours
+Button: Book a table | https://www.sevenrooms.com/reservations/muranolondon
 ```
 
 **Angela Hartnett's Mayfair dining room**, starred within four months of opening in 2008 and holding it since. British-Italian cooking from British produce, with **hand-made pasta** and a set-price menu.
@@ -154,6 +156,7 @@ Dinner: Mon–Thu from 6pm, Fri–Sat from 5:30pm
 Sunday: Bank holiday weekends only
 Where: St Paul's Road, 3 min from Highbury & Islington
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/trullo/reservations/create/search/?venues=trullo%2Cburro
 ```
 
 **Tim Siadatan's seasonal menu of hand-made pasta and charcoal-grilled meats.** The signature is **pappardelle with eight-hour beef shin ragù**. The charcoal grill does whatever is in season.
@@ -174,6 +177,7 @@ Queue opens: 11am for lunch, 4:30pm for dinner
 Group size: Up to six
 Where: Borough Market
 Booking: nobookings | Join the virtual queue; Soho and Shoreditch book
+Button: Visit the website | https://www.padella.co/
 ```
 
 **A short menu of hand-rolled pasta at low prices**, with a queue since 2016. Beside the pici there are **tagliarini with Dorset crab**, and the pappardelle with beef shin ragù it shares with Trullo. Pasta is cooked to order at a counter you can watch.
@@ -194,6 +198,7 @@ Opening times: Daily, lunch and dinner
 Lunch deal: Weekdays, built on rigatoni
 Where: 10 min from Old Street
 Booking: ahead | Online
+Button: Book a table | https://mantecarestaurant.co.uk/book
 ```
 
 ![Thick strands of pasta coated in a glossy orange sauce with cracked black pepper, in a dark pan](../../assets/articles/best-italian-restaurants-london/manteca.jpg)
@@ -215,6 +220,7 @@ Post-theatre menu: After 9:30pm
 Best seats: The Chef's Counter
 Where: Archer Street, 2 min from Piccadilly Circus
 Booking: ahead | Some seats held for walk-ins
+Button: Book a table | https://www.sevenrooms.com/reservations/boccadilupo
 ```
 
 **Regional cooking from across Italy, served trattoria-style in a buzzy Soho room**, with **every dish labelled with the region it comes from**. The menu is a phrasebook of the twenty main dialects of Italian cuisine and is updated twice a day. Dishes come in **small or large plate sizes**, so a table can order eight regional dishes rather than three courses. The **Chef's Counter seats face the open kitchen**.
@@ -234,6 +240,7 @@ Price: £15 to £35 a head
 Opening times: Mon–Sat 10am to 8pm, Sun 11am to 7pm
 Restaurants: Several, one on Greek Street
 Where: Brewer Street, Soho
+Button: Visit the website | https://linastores.co.uk/
 ```
 
 The **mint-green deli has been open since 1944.** It sells sauces as well as the pasta, and the group also runs restaurants.
@@ -251,6 +258,7 @@ What to order: Silk handkerchief pasta
 Price: £15 to £35 a head
 Where: 3 min from Charing Cross
 Booking: ahead | Up to 120 days ahead, for up to four guests
+Button: Book a table | https://www.sevenrooms.com/explore/banconegroup/reservations/create/search/?venues=banconerussellsquare%2Cbanconecity%2Cbanconekensington%2Cbanconeboroughyards%2Cbanconesoho%2Cbanconecoventgarden
 ```
 
 The **silk handkerchief pasta** is the signature, and the carbonara version comes with confit egg yolk.
@@ -271,6 +279,7 @@ Price: Under £15 a head
 Opening times: Daily from noon
 Where: Lamb's Conduit Street, 5 min from Russell Square
 Booking: ahead | By phone only, 020 7242 4119
+Button: Visit the website | https://www.ciaobellarestaurant.co.uk/
 ```
 
 **An Italian restaurant open since 1983.** The spaghetti alla carbonara is the third order, with garlic bread to start.
@@ -293,6 +302,7 @@ Price: £40 to £70 a head
 Opening times: Monday to Saturday, 10:30am to 10:30pm
 Closed: Sundays
 Where: Charlotte Street, 5 min from Goodge Street
+Button: Book a table | https://normalondon.com/book-now/
 ```
 
 **Sicilian cooking with the Moorish influence kept in**, across the first two floors of a Fitzrovia townhouse, with private dining above. Sicily's Arab inheritance shows in **saffron, almonds, raisins, cinnamon and spice**. The **pasta alla Norma** comes with fried aubergine and ricotta salata.
@@ -310,6 +320,7 @@ Price: £40 to £70 a head
 Sunday: Noon to 5pm
 Good for: After the flower market
 Where: Ezra Street, by Columbia Road
+Button: Book a table | https://www.sevenrooms.com/explore/campania/reservations/create/search/
 ```
 
 Cooking from Campania, the coast around Naples and Amalfi, a minute from Columbia Road flower market. Pasta is made by hand every day, and you can buy it fresh to take home along with the restaurant's ragù.
@@ -349,6 +360,7 @@ Price: £15 to £35 a head
 Opening times: Daily, Monday dinner only, Sunday until 4pm
 To drink: An all-Italian wine list
 Where: Bellenden Road, 5 min from Peckham Rye
+Button: Book a table | https://artusi.co.uk/booking
 ```
 
 **Homely Italian cooking** in a Peckham dining room.
@@ -368,6 +380,7 @@ Opening times: Monday dinner only, Sunday until 4pm
 Children: Over 16 only at dinner
 Where: By Tower Bridge, 10 min from London Bridge
 Booking: ahead | On OpenTable
+Button: Visit the website | https://www.legarelondon.com/
 ```
 
 ![Wide ribbons of fresh egg pasta with sausage ragu, crisp breadcrumbs and grated cheese in a shallow bowl](../../assets/articles/best-italian-restaurants-london/legare.jpg)
@@ -388,6 +401,7 @@ Deal: Pasta and wine £20, weekdays from 5:30pm
 Other sites: Shoreditch, Battersea and Richmond
 Where: Islington Green, 4 min from Angel
 Booking: ahead | Takes bookings
+Button: Book a table | https://nocirestaurant.co.uk/book-a-table/
 ```
 
 **A pasta-led menu of fresh pasta and Italian wine**, in a dining room overlooking Islington Green.
@@ -408,6 +422,7 @@ What to order: Risotto alla milanese or cotoletta
 Price: £15 to £35 a head
 Where: Wilton Way, 7 min from Hackney Central
 Booking: ahead | Online
+Button: Visit the website | https://ornella.restaurant/
 ```
 
 **A Milanese restaurant** from the team behind Lupa. Milanese means butter and rice rather than olive oil and tomato: the risotto is stained with saffron, and the cotoletta is a breaded veal cutlet.
@@ -426,6 +441,7 @@ To drink: Corkage is free
 Other sites: Soho and Clerkenwell
 Where: 5 min from South Kensington
 Booking: ahead | Online
+Button: Visit the website | https://www.macellaiorc.com/
 ```
 
 **A butcher's-shop restaurant** (*macellaio* means butcher) built around Piedmontese **Fassona** beef. Fassona is a lean breed served rare and unadorned: **carpaccio** and **battuta**, a hand-cut tartare.
@@ -496,6 +512,7 @@ Lunch deal: Three courses £38, weekdays noon to 4pm
 Payment: Card only, 15% service added
 Where: Pavilion Road, 3 min from Knightsbridge
 Booking: ahead | Online
+Button: Book a table | https://www.saleepepe.co.uk/reservations
 ```
 
 **A Knightsbridge trattoria open since 1974**, a two-minute walk from Harrods and Harvey Nichols. The cooking is the classic Italian repertoire, and the sister restaurant Sale e Pepe Mare at The Langham cooks seafood.
@@ -516,6 +533,7 @@ Breakfast: Weekdays from 7am, weekends from 8am
 Good for: Breakfast, lunch or dinner
 Where: Burlington Gardens, 3 min from Green Park
 Booking: ahead | Online
+Button: Visit the website | https://www.cecconisrestaurants.com/mayfair/
 ```
 
 **A Mayfair restaurant since 1978**, now part of the Soho House group. It serves all-day Italian inspired by Northern Italy, and **cicchetti** are Venetian small plates.

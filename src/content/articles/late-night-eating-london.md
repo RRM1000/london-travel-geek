@@ -107,6 +107,7 @@ Opening times: 24 hours, every day
 Good for: A cheap meal in the middle of the night
 Where: 176 Bishopsgate, EC2M 4NQ, opposite Liverpool Street station
 Booking: nobookings
+Button: Visit the website | https://polobar.co.uk/
 ```
 
 Open round the clock since 1953.
@@ -134,6 +135,7 @@ Opening times: Until 11.30pm
 Good to know: Bring your own alcohol
 Where: 83 Fieldgate Street, E1 1JU · 7 min from Whitechapel
 Booking: walk-in | Expect to queue on the pavement
+Button: Visit the website | https://www.tayyabs.co.uk/
 ```
 
 The **sizzling lamb chops** are the reason the queue forms outside before service. Trading since 1972, loud and packed.
@@ -206,6 +208,7 @@ Good for: A table at 1am
 Seating: Indoors and a shisha terrace
 Where: 105a Edgware Road, W2 2HX · 6 min from Marble Arch
 Booking: nobookings | Take a table when one goes
+Button: Visit the website | https://cafe-helen.menujoys.com/
 ```
 
 An Edgware Road institution that trades late; the room fills as the rest of the street winds down.
@@ -231,6 +234,7 @@ What to order: Har gau, siu mai and cheung fun
 Price: ££
 Opening times: Mon–Sat until 10.30pm, Sunday until 10pm
 Where: 3 Leicester Street, WC2H 7BL · 2 min from Leicester Square
+Button: Book a table | https://joykinglau.co.uk/reservation/
 ```
 
 Four floors of **dim sum ordered from a paper sheet with a pencil**, close to the West End theatres.
@@ -249,6 +253,7 @@ Price: £££
 Good for: A table after 10pm
 Where: Baker Street · 2 min from the station
 Booking: easy | Evenings; no bookings at weekend lunch
+Button: Book a table | https://www.royalchinagroup.co.uk/reservation
 ```
 
 A large, formal room that stays open later than most.
@@ -272,6 +277,7 @@ What to order: New York-style slices
 Price: £
 Opening times: Until 2am Fri and Sat, 10pm or 11pm other nights
 Where: Dalston, E8 2PB, near Dalston Junction
+Button: Visit the website | https://www.voodoorays.com/
 ```
 
 ![A giant pepperoni pizza slice on a paper plate at Voodoo Ray's, Dalston](../../assets/articles/late-night-eating-london/voodoo-rays-pizza-slice.jpg)

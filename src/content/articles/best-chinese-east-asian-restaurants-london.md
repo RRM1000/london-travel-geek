@@ -81,6 +81,7 @@ Opening times: Tue dinner, Wed–Sat lunch and dinner
 Closed: Sunday and Monday
 Where: 70 Wilton Road, a minute from Victoria
 Booking: ahead | Charge for changes within 72 hours
+Button: Book a table | https://www.sevenrooms.com/reservations/awong
 ```
 
 ![A. Wong's dining room with purple and burgundy velvet chairs, a green marble bar and a bronze guardian lion statue](../../assets/articles/best-chinese-east-asian-restaurants-london/a-wong-dining-room.jpg)
@@ -102,6 +103,7 @@ Opening times: Daily from noon
 Vegan: A set menu
 Where: 15 Lisle Street, two minutes from Leicester Square
 Booking: walk-in | Some tables held; online for up to ten
+Button: Visit the website | https://www.taotaoju.co.uk/
 ```
 
 ![Three siu mai dumplings with pink pork and shrimp filling topped with a red dot, one lifted by chopsticks from a bamboo steamer](../../assets/articles/best-chinese-east-asian-restaurants-london/tao-tao-ju-siu-mai.jpg)
@@ -123,6 +125,7 @@ Opening times: 12pm to 11pm, Fri–Sat to midnight
 Vegetarian: A large menu
 Good for: Groups, with private karaoke rooms
 Where: 20 Gerrard Street, three minutes from Leicester Square
+Button: Visit the website | https://plumvalley.co.uk/
 ```
 
 ![Plum Valley's black shopfront on Gerrard Street, with pink neon signage, a wreath and a dim sum menu board outside](../../assets/articles/best-chinese-east-asian-restaurants-london/plum-valley-shopfront.jpg)
@@ -144,6 +147,7 @@ Opening times: 12pm to 11pm, Fri–Sat to 11.30pm
 Other sites: Chinatown and Colindale
 Where: 84 Queensway, Bayswater
 Booking: ahead | Online
+Button: Visit the website | https://www.fs-restaurants.co.uk/
 ```
 
 ![Four Seasons' red shopfront at 84 Queensway, with gold lettering and a menu board in the window](../../assets/articles/best-chinese-east-asian-restaurants-london/four-seasons-shopfront.jpg)
@@ -167,6 +171,7 @@ Opening times: Daily to 10pm, from 8am or 11.30am in Mayfair
 Other sites: Euston, Mayfair, Elephant & Castle
 Where: City of London
 Booking: ahead | On its site
+Button: Book a table | https://murgerhan.com/reservations/
 ```
 
 ![A rou jia mo flatbread bun split open to show shredded, spiced meat filling, in a wire basket](../../assets/articles/best-chinese-east-asian-restaurants-london/murger-han-rou-jia-mo.jpg)
@@ -220,6 +225,7 @@ Price: £40 to £70 a head
 Closes: 10pm, or 10.30pm Friday and Saturday
 Where: 28 Frith Street, two minutes from Leicester Square
 Booking: ahead | On its site
+Button: Visit the website | https://www.barshurestaurant.co.uk/
 ```
 
 ![Bar Shu's blue-grey corner shopfront with red lanterns strung along the front and street signs for Frith Street and Romilly Street above](../../assets/articles/best-chinese-east-asian-restaurants-london/barshu-shopfront.jpg)
@@ -259,6 +265,7 @@ Price: £15 to £35 a head
 Second branch: Hammersmith Road
 Where: 13 Cosmo Place, near Holborn and Russell Square
 Booking: ahead | On its site
+Button: Visit the website | https://www.master-wei.com/
 ```
 
 ![A bowl of wide, hand-pulled biang biang noodles with beef, bok choy and chilli flakes](../../assets/articles/best-chinese-east-asian-restaurants-london/master-wei-biang-biang-noodles.jpg)
@@ -320,6 +327,7 @@ Opening times: 12pm to 10pm, Sat from 11.30am, Sun to 9pm
 Halal: Yes
 Where: 5 Macclesfield Street, Chinatown
 Booking: walk-in | Bookable online too
+Button: Visit the website | https://www.rasasayangfood.com/
 ```
 
 ![An overhead shot of a table with nasi lemak, fried egg, prawn crackers and cucumber on one side, and Singapore chilli crab with mantou buns on the other](../../assets/articles/best-chinese-east-asian-restaurants-london/rasa-sayang-nasi-lemak-and-chilli-crab.jpg)
@@ -340,6 +348,7 @@ Price: Lobster at seasonal price
 Opening times: Daily, noon to 11.15pm, Sun to 11pm
 Where: 14–16 Queensway
 Booking: ahead | By phone only
+Button: Visit the website | https://mandarin.kitchen/
 ```
 
 ![A whole lobster in its shell piled with noodles, spring onion and coriander, on a white plate](../../assets/articles/best-chinese-east-asian-restaurants-london/mandarin-kitchen-lobster-noodles.jpg)
@@ -362,6 +371,7 @@ Dim sum: All day
 Second site: 45 Wardour Street, Chinatown
 Where: 100–102 Queensway
 Booking: ahead | On its site
+Button: Book a table | https://www.goldminerestaurant.com/reservations
 ```
 
 ![Sliced roast duck with dark lacquered skin, arranged on an oval white plate](../../assets/articles/best-chinese-east-asian-restaurants-london/gold-mine-roast-duck.jpg)
@@ -416,6 +426,7 @@ Opening times: Daily, 10.30am to 9pm
 Second shop: 25 Wardour Street
 Where: 7–9 Newport Place, Chinatown
 Booking: walk-in
+Button: Visit the website | https://chinatown.co.uk/en/bar-cafe/chinatown-bakery/
 ```
 
 ![A queue of customers outside Chinatown Bakery's brown and orange shopfront on Newport Place](../../assets/articles/best-chinese-east-asian-restaurants-london/chinatown-bakery-queue.jpg)
@@ -435,6 +446,7 @@ Opening times: Daily from 11.30am, Thu–Sat to 2am
 Good for: Watching the dumplings folded
 Where: 15–16 Gerrard Street, three minutes from Leicester Square
 Booking: walk-in
+Button: Visit the website | https://chinatown.co.uk/en/brands/dumplings-legend/
 ```
 
 ![Staff in white uniforms and caps folding dumplings behind a glass-walled kitchen counter, with stacks of bamboo steamers](../../assets/articles/best-chinese-east-asian-restaurants-london/dumplings-legend-glass-kitchen.jpg)

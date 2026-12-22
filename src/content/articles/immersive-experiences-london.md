@@ -223,6 +223,7 @@ Joining in: Yes, you cannot hide
 Step-free: Yes, throughout
 Where: 63-64 Albert Embankment · 2 min from Vauxhall
 Booking: ticket
+Button: Visit the website | https://bridgecommand.space/
 ```
 
 The bridge is full scale, and your job is Comms, Weapons, Helm or Science, at a console that works, alongside live actors playing your senior officers. There are no VR headsets. The mission responds to what you decide, so the ending is not fixed.
@@ -248,6 +249,7 @@ Joining in: Yes, among strangers
 Dates: Booking to 11 April 2027
 Where: Covent Garden
 Booking: ticket | Private tables available
+Button: Visit the website | https://www.thetraitorslive.co.uk/
 ```
 
 The format comes from the television series: Traitors, Faithfuls, murders and banishments. It is two hours of game plus onboarding and a bar either side. You are mixed in with strangers unless you book a private table.
@@ -314,6 +316,7 @@ Ages: Both 18+ with ID
 Joining in: Yes, and you smuggle
 Where: 127 Hackney Road, and 28-30 Houndsditch
 Booking: ticket
+Button: Visit the website | https://www.alcotraz.co.uk/
 ```
 
 In both, someone is paid to catch you, and the cast mix the drinks. **Alcotraz** in Shoreditch puts you in an orange jumpsuit in Cell Block 212 under the Warden's eye. **Moonshine Saloon** in Aldgate is a Wild West saloon with a Sheriff to avoid. Non-drinkers get mocktails and smuggle nothing.
@@ -352,6 +355,7 @@ Ages: 16+
 Opening days: Wednesday to Sunday
 Where: Arches London Bridge, 8 Bermondsey Street
 Booking: ticket | Cheapest online
+Button: Visit the website | https://peakyblinders.london/
 ```
 
 You start in a recreation of the Garrison pub, which is free to enter. Then you go down into the Underworld proper: Garrison Lane, the Bookies, Chinatown and the Small Heath Fairground, each with its own actors and puzzles. You explore at your own pace.
@@ -375,6 +379,7 @@ Group size: Teams of up to eight
 Joining in: Yes, constantly
 Where: Piccadilly Circus
 Booking: ticket
+Button: Visit the website | https://the-crystal-maze.com/london/
 ```
 
 The zones are Aztec, Medieval, Industrial and Futuristic. In school holidays, family tickets start at £39.50 per adult, with one adult (18+) per team that includes children aged 9 to 16.
@@ -417,6 +422,7 @@ Ages: All; under-15s accompanied
 Step-free: Yes, all on one level
 Where: 248 Oxford Street · next to Oxford Circus
 Booking: ticket | Arrive 15 minutes before your slot
+Button: Visit the website | https://twistmuseum.com/
 ```
 
 The hands-on exhibits are about how perception fails. A family of four pays £10 in fees. The museum is wheelchair accessible, and lockers are free.
@@ -562,6 +568,7 @@ Last entry: Two hours before closing
 Joining in: No
 Where: Marble Arch
 Booking: ticket | Online is 20% cheaper than at the door
+Button: Visit the website | https://frameless.com/
 ```
 
 The four galleries show more than forty works by Van Gogh, Monet, Klimt, Dalí, Kandinsky and Canaletto, with an original score.

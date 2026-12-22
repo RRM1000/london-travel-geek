@@ -154,6 +154,7 @@ Price: £40 to £70 a head
 Oysters at £1: 3pm to 6pm, Mon–Wed Borough, Mon–Fri Battersea
 Good for: A platter for the table
 Where: Borough Market, Battersea, South Kensington, Covent Garden
+Button: Book a table | https://www.sevenrooms.com/reservations/wrightbrosbatterseapowerstation/web-nav?venues=wrightbrossouthkensington,wrightbrosboroughmarket,wrightbrosbatterseapowerstation
 ```
 
 **An oyster bar from a company that started in 2002 with a passion for oysters and is now a seafood supplier as well as a restaurant group.**
@@ -180,6 +181,7 @@ Closed: Mondays
 Good for: A rooftop view at sunset
 Where: The Hoxton, Blackfriars Road, near Blackfriars
 Booking: ahead | Terrace tables not guaranteed
+Button: Book a table | https://seabirdlondon.com/reservations
 ```
 
 **A rooftop restaurant and terrace on top of The Hoxton Southwark.**
@@ -245,6 +247,7 @@ Oyster happy hour: £1.50 an oyster, every day
 Opening times: Daily, from 12pm
 Where: Dean Street, near Tottenham Court Road
 Booking: walk-in | 60% of tables kept for walk-ins
+Button: Visit the website | https://www.theseafoodbar.com/
 ```
 
 **A Dutch import** — Fons de Visscher opened his first fish shop in Helmond in 1984 and the first Seafood Bar in Amsterdam in 2012. Dean Street is the only London site.
@@ -269,6 +272,7 @@ Price: £40 to £70 a head
 Opening times: Daily from noon, Mon–Thu to 10:30pm, Fri–Sat to 11:30pm
 Where: Brewer Street, near Piccadilly Circus
 Booking: walk-in | Tables held back daily; also on SevenRooms
+Button: Visit the website | https://www.randallandaubin.com/
 ```
 
 **Marble dining surfaces and a lively room**, open since 1996.
@@ -390,6 +394,7 @@ Opening times: Mon–Fri 11:30am to 10pm, Sat 11am to 10pm, Sun 11am to 5pm
 Where to sit: The chef's counter, or the terrace
 Where: Stoney Street, Borough Market, near London Bridge
 Booking: walk-in | Tables held back; also online
+Button: Visit the website | https://applebeesfish.com/
 ```
 
 **A family-run restaurant that has traded in Borough Market for over 25 years**, with a **chef's counter looking into the open kitchen and grill**, a dining room under the brick arches, high tables and a terrace on Stoney Street.
@@ -413,6 +418,7 @@ Matching wines: £88
 Cheaper lunch: Six courses for £64, Thursday and Friday
 Closed: Sunday to Tuesday
 Where: London Fields
+Button: Book a table | https://www.behindrestaurant.co.uk/book
 ```
 
 **Andy Beynon's eighteen kitchen-table seats took a Michelin star in January 2021 after roughly twenty days of trading.**
@@ -434,6 +440,7 @@ Lunch: Tue–Fri 12pm to 2:15pm
 Dinner: Tue–Sat 6pm to 9:15pm
 Where: South Place Hotel, near Moorgate
 Booking: ahead | Online for up to ten; terrace takes walk-ins
+Button: Visit the website | https://www.anglerrestaurant.com/
 ```
 
 **A hotel rooftop dining room** with a signature tasting menu and an à la carte, built around British seafood.
@@ -454,6 +461,7 @@ Price: £40 to £70 a head
 Opening times: Daily, from noon
 Lobster Lunch Club: Mon–Fri 12pm to 3pm
 Where: Hammersmith Road
+Button: Book a table | https://www.faberrestaurants.co.uk/book/
 ```
 
 **A wine and seafood restaurant from a team that has run restaurants and pubs for over 17 years.**
@@ -475,6 +483,7 @@ Oysters: £2 each at happy hour
 Good for: A river view at lunch or early evening
 Where: By Hammersmith Bridge
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/samsriverside/reservations/create/search?venues=dinneratsk%2Csamsriverside%2Csamswaterside
 ```
 
 **A Thames-side room with a terrace** — Sam Harrison's brasserie.
@@ -498,6 +507,7 @@ What to order: Lobster, crab, oysters and caviar
 Price: £90 and over a head
 Set lunch: Two or three courses, Mon–Fri 12pm to 3pm
 Where: Mayfair, near Green Park
+Button: Book a table | https://www.sevenrooms.com/reservations/lilibets
 ```
 
 **Named in both The Handbook's survey and a 2026 video review.**
@@ -547,6 +557,7 @@ Children: 12 and over on the market floor
 Dogs: Assistance dogs only
 Where: By Canary Wharf
 Booking: free | Non-slip shoes, no flip-flops
+Button: Visit the website | https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/billingsgate-market
 ```
 
 **The UK's largest inland fish market** is open to the public before dawn. Wear non-slip footwear, as open-toed shoes are not permitted.

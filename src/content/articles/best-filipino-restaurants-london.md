@@ -297,6 +297,7 @@ Price: Under £15 a head
 Opening times: Mon–Fri 7.30am to 3pm, Sat–Sun 8.30am to 4pm
 Good for: Gluten-free cake
 Where: 547 Battersea Park Road, SW11 3BL; also number 138
+Button: Visit the website | https://www.kapihan.coffee/
 ```
 
 A family-run Filipino coffee house and bakery, and the only place on this page pouring **single-origin coffee grown in the Philippines**. *Kapihan* means a place to drink coffee, and the baking is built around **bibingka**, a coconut rice cake baked in a banana leaf. There is the classic, plus seasonal versions running from chocolate churro and black forest to ube and blueberry, and a savoury one with roasted oyster mushroom and cheese.
@@ -338,6 +339,7 @@ What to order: Chickenjoy with gravy, and a peach mango pie
 Price: Under £15 a head
 Where: 180 Earl's Court Road, SW5 9QG; 22 Leicester Square, WC2H 7LE
 Booking: walk-in | Leicester Square queues at weekends
+Button: Visit the website | https://jollibee.uk/
 ```
 
 The Philippines' own fast-food chain; **the Earl's Court branch was the first it opened in Britain**. Five of the sources here name it, as many as name Cirilo or Lutong Pinoy.

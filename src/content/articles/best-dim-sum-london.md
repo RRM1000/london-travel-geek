@@ -84,6 +84,7 @@ Opening times: From noon Mon–Sat, from 11am Sun
 Good for: Groups and families
 Where: 24–26 Baker Street, 8 min from Bond Street
 Booking: nobookings | At weekend lunch; expect a queue
+Button: Visit the website | https://www.royalchinagroup.co.uk/
 ```
 
 A black-and-gold banquet hall where weekend dim sum runs at high volume. After the har gau, order the char siu cheung fun (rice noodle rolls with barbecued pork), the turnip cake and a plate of crispy chilli beef, the three dishes The Infatuation singles out.
@@ -105,6 +106,7 @@ Lunch: Wed–Sat, noon to 2.30pm
 Closed: Sunday and Monday
 Where: 7 min from Victoria
 Booking: hard | Dinner books months ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/awong
 ```
 
 The only **two-Michelin-starred Chinese restaurant in Europe**. Andrew Wong cooks the regional cuisines of China. The dim sum lunch is cheaper than dinner.
@@ -119,6 +121,7 @@ Price: £35 to £55 a head
 Good for: Groups, dates and families
 Style: The refined end of Chinatown
 Where: 2 min from Leicester Square
+Button: Book a table | https://www.taotaoju.co.uk/reservation
 ```
 
 **Towering bamboo baskets** of dim sum, made on site each day rather than bought in.
@@ -160,6 +163,7 @@ Price: £35 to £55 a head
 Good for: A date or a small group
 The room: Family-run, with tablecloths
 Where: Gerrard Street, 3 min from Leicester Square
+Button: Visit the website | https://plumvalley.co.uk/
 ```
 
 A **family-run room** with tablecloths rather than laminate.
@@ -173,6 +177,7 @@ What to order: Trolley-era dim sum
 Price: £15 to £30 a head
 Good for: Families and groups
 Where: 3 min from Leicester Square
+Button: Book a table | https://joykinglau.co.uk/reservation/
 ```
 
 Four floors off Leicester Square doing **trolley-era dim sum the old way**. It is cheaper than the £££ rooms nearby.
@@ -186,6 +191,7 @@ What to order: Xiao long bao
 Price: £15 to £30 a head
 Good for: Children, or before a show
 Where: Gerrard Street, 3 min from Leicester Square
+Button: Visit the website | https://chinatown.co.uk/en/brands/dumplings-legend/
 ```
 
 A glass-walled kitchen where the **xiao long bao are folded in front of the queue**: Shanghainese soup dumplings rather than Cantonese steamed baskets. It is quick.
@@ -215,6 +221,7 @@ Price: £15 to £30 a head
 Good for: Lower prices than Chinatown
 Where: King's Cross Road
 Booking: walk-in
+Button: Visit the website | https://www.dimsumduck.com/
 ```
 
 The dumplings are handmade, and roast meats hang in the window.
@@ -249,6 +256,7 @@ Closed: Thursdays
 Good for: The view of City Airport's runway
 Where: Six min from Royal Albert (DLR)
 Booking: ahead | A few days ahead
+Button: Book a table | https://yi-ban.co.uk/reservations/
 ```
 
 A Cantonese dining room over the Royal Albert Dock with **City Airport's runway through the window**.
@@ -263,6 +271,7 @@ Price: £70 and over a head
 Set lunch: Monday to Friday
 Good for: A business lunch
 Where: 9 Waterloo Place, SW1
+Button: Visit the website | https://www.imperialtreasure.com/
 ```
 
 A formal Cantonese dining room off Pall Mall. The **dim sum set lunch** is the cheapest way in, with a glass of wine or a cocktail for £8 more until 3pm (prices December 2026). It closes on 24 and 25 December 2026.
@@ -279,6 +288,7 @@ Price: £15 to £30 a head
 Good for: Groups
 Where: 114 Walworth Road, 7 min from Elephant & Castle
 Booking: easy | No need to book a group far ahead
+Button: Visit the website | https://dragoncastlechinesesouthwark.co.uk/
 ```
 
 A **full-size Cantonese banqueting room** at roughly half the central mark-up. Dim sum is not only a lunch here.
@@ -297,6 +307,7 @@ Price: £35 to £55 a head
 Good for: A table that wants to share
 Where: 2 min from Paddington
 Booking: ahead | A few days ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/pearlliang
 ```
 
 A large **basement dining room behind Paddington station**. The **set menus** save a table ordering dish by dish.
@@ -318,6 +329,7 @@ What to order: Cocktails first, dumplings after
 Price: £35 to £55 a head
 Good for: A date, or pre-theatre
 Where: 3 min from Covent Garden
+Button: Book a table | https://www.sevenrooms.com/explore/dimsumlibrary/reservations/create/search?venues=dimsumlibrary%2Caquashard%2Chutonglondon%2Caquakyoto%2Caquanueva%2Cshiro%2Cazzurra
 ```
 
 Dim sum in a **bar-led room** rather than a banquet hall, open into the evening.

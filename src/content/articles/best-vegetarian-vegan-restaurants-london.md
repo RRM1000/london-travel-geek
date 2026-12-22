@@ -91,6 +91,7 @@ The menu: Entirely vegan
 Good to know: No under-10s; no nut, soy or allium allergies
 Where: 320 Old Street, Shoreditch
 Booking: hard | Released in seasonal windows; tables open to 27 February 2027
+Button: Visit the website | https://plates-london.com/
 ```
 
 In 2025 this became **the first fully vegan restaurant in Britain to win a Michelin star**. Kirk Haworth cooks, and his sister Keeley Haworth co-founded the restaurant.
@@ -115,6 +116,7 @@ The menu: Entirely vegan
 Closed: Sunday and Monday
 Where: 21 Romilly Street, Soho
 Booking: ahead
+Button: Book a table | https://www.gauthiersoho.co.uk/bookings.php
 ```
 
 **Alexis Gauthier turned a classical French restaurant entirely vegan in 2021**: the same townhouse dining room and technique, with no animal products.
@@ -142,6 +144,7 @@ Opening times: From 9am at Soho and Covent Garden
 The menu: Entirely vegan
 Where: 45 Lexington Street; also Camden, Covent Garden, King's Cross and Victoria
 Booking: walk-in | When there is room, or book
+Button: Visit the website | https://www.mildreds.com/
 ```
 
 **Open since 1988**, and the Soho restaurant is where it all began.
@@ -166,6 +169,7 @@ The menu: Entirely vegan
 Access: Six steps and no ramp
 Where: 1 Cathedral Street, Borough Market
 Booking: ahead | Up to three months ahead, for up to two hours
+Button: Book a table | https://www.sevenrooms.com/explore/mallowboroughmarket/reservations/create/search
 ```
 
 **The first fully plant-based restaurant in Borough Market**, a market that has been on its present site since 1756.
@@ -186,6 +190,7 @@ Price: £35 to £60 a head
 The menu: Vegetarian, with most dishes available vegan
 Where: 51 Queen Caroline Street, Hammersmith
 Booking: ahead | Above all before Eventim Apollo events
+Button: Visit the website | https://www.thegaterestaurants.com/
 ```
 
 **Opened in 1989 by the brothers Michael and Adrian Daniel**, and still independent.
@@ -209,6 +214,7 @@ Opening times: Dinner daily 5.30pm to 10.30pm, lunch Sat–Sun noon to 2.30pm
 The menu: Entirely vegetarian
 Where: 55 Stoke Newington Church Street
 Booking: ahead | On OpenTable or Dojo
+Button: Visit the website | https://rasarestaurants.com/
 ```
 
 **A Keralan kitchen**, small and cosy, and the first of the Rasa restaurants. Its own site says it twice earned the title Time Out Best Vegetarian Restaurant.
@@ -236,6 +242,7 @@ Buffet times: Fri 12pm to 2.30pm, Sat–Sun 12pm to 4pm
 The menu: Entirely vegetarian
 Where: 121–123 Drummond Street, by Euston Station
 Booking: ahead | Online
+Button: Book a table | https://www.diwanalondon.com/reservations
 ```
 
 **Trading on Drummond Street since 1971.**
@@ -256,6 +263,7 @@ Price: Under £15 a head
 Opening times: Mon–Sat 7.30am to 10pm, Sun to 9pm
 The menu: Vegetarian, with vegan, Jain-friendly and gluten-free options
 Where: 9–10 Soho Street; also Holborn
+Button: Book a table | https://govindas.london/reservation
 ```
 
 Part of the Radha Krishna Temple, and feeding Soho since 1979. The **thali** is rice, dal, a seasonal sabji, fresh bread, salad and something sweet. Dosa, idli, uttapam and a lasagne it is known for are on the à la carte list.
@@ -280,6 +288,7 @@ Price: Under £15 a head
 Opening times: Daily, noon to 11.30pm
 The menu: Entirely vegetarian
 Where: 92–93 Chapel Market, Islington
+Button: Visit the website | https://theindianveg.wordpress.com/
 ```
 
 The room is **covered in posters making the case for vegetarianism**.
@@ -297,6 +306,7 @@ Opening times: Daily, 12pm to 10pm
 The menu: Entirely vegan
 Where: 10 Morning Lane, Hackney; 43 Parkway, Camden
 Booking: nobookings
+Button: Visit the website | https://www.templeofseitan.co.uk/
 ```
 
 **A vegan fried chicken shop** with the same menu board as any high-street counter.
@@ -319,6 +329,7 @@ Price: Under £15 a head
 The menu: Has vegan and no-onion-no-garlic versions
 Where: Eastcastle Street, 4 min from Oxford Circus
 Booking: walk-in
+Button: Visit the website | https://www.skvp.co.uk/
 ```
 
 **A counter, not a dining room.**
@@ -370,6 +381,7 @@ Opening times: Dinner Tue–Sat, 6pm to 11pm
 The menu: Entirely vegan
 Where: 1a Bayford Street, London Fields
 Booking: ahead | On SevenRooms
+Button: Book a table | https://www.sevenrooms.com/explore/facingheaven/reservations/create/search
 ```
 
 **A neighbourhood restaurant inspired by regional Chinese food**, founded by Julian Denis and named for the facing-heaven chilli, which points upward on the plant.
@@ -387,6 +399,7 @@ Good for: Sharing, at two or three plates a head
 The menu: Entirely vegan
 Where: 1 Tolpuddle Street, Angel
 Booking: ahead | Online
+Button: Visit the website | https://www.jamdelish.co.uk/
 ```
 
 **Plant-based Caribbean from siblings Jordan and Chyna, cooking from their grandparents' recipes**, and it won **Best Caribbean Restaurant at the FACT Dining Awards London 2025**, an award judged against Caribbean kitchens generally rather than vegan ones.
@@ -408,6 +421,7 @@ Time limit: 1 hour 30 minutes
 The menu: Entirely vegan
 Where: 139 King's Cross Road
 Booking: ahead | Up to ten; £10 a head for no-shows and late cancellations
+Button: Book a table | https://www.itadakizen-uk.com/reservation
 ```
 
 **A Japanese kitchen** open since 2009, with a seasonal menu and a bento and takeaway lunch list.
@@ -443,6 +457,7 @@ Opening times: Mon–Thu 12pm to 10pm, Fri–Sat to 10.30pm, Sun to 9pm
 The menu: Entirely vegan
 Where: 45–47 Parkway, Camden
 Booking: ahead
+Button: Book a table | https://purezza.co.uk/reservations/
 ```
 
 **The UK's first vegan pizzeria**, by its own account, founded in Brighton in 2015 by Tim Barclay and Stefania Evangelisti.
@@ -470,6 +485,7 @@ Opening times: Mon–Thu noon to 10.15pm, Fri–Sat to 10.30pm, Sun to 9.15pm
 The menu: Entirely vegan
 Where: 105 Upper Street, Islington, and five other sites
 Booking: ahead | Online
+Button: Visit the website | https://tofuvegan.com/
 ```
 
 **Vegan Chinese cooking**, and the most-cited vegan restaurant in this guide at seven sources.
@@ -488,6 +504,7 @@ Price: £6 a taco, three for £15
 The menu: Entirely vegan
 Where: Mercato Mayfair, North Audley Street; also Boxhall City
 Booking: walk-in
+Button: Visit the website | https://clubmexicana.com/
 ```
 
 **Plant-based tacos, burritos and nachos**, from a Mexican-inspired kitchen in St Mark's Church.
@@ -510,6 +527,7 @@ Price: £55 a head, service extra (December 2026)
 The menu: Entirely vegan
 Where: 56 Goldsmith Road, Peckham
 Booking: ticket | Ticketed dinners only
+Button: Book a table | https://booking.resdiary.com/widget/Standard/naifs/19344
 ```
 
 A small independent restaurant, started in October 2019 by Anne and Tom and **recommended by the Michelin Guide**, a Guide entry rather than a star or a Bib Gourmand.
@@ -526,6 +544,7 @@ Price: Set lunch £39 Tue–Fri, early bird £45
 Early bird: Mon–Fri, 5pm to 6.30pm
 The menu: Mostly vegan; dairy dishes marked (nv)
 Where: 5 Princes Street, a minute off Regent Street
+Button: Visit the website | https://www.tendrilkitchen.co.uk/
 ```
 
 Vegetable-led cooking with global borrowings, in a room that behaves like a neighbourhood restaurant.
@@ -544,6 +563,7 @@ Price: £35 to £60 a head
 Opening times: Mon–Thu noon to 3.30pm and 5.30pm to 10.30pm, longer Fri–Sun
 The menu: Entirely vegan here
 Where: 156 Portobello Road, Notting Hill
+Button: Book a table | https://www.holycarrot.co.uk/bookings
 ```
 
 Plant-based cooking built on seasonal vegetables, live-fire cooking and fermentation, with a near-zero-waste menu and **no meat substitutes**. Notting Hill also serves brunch, lunch and dinner.
@@ -568,6 +588,7 @@ The menu: Entirely vegan
 Christmas: Shut 24 to 26 December and 31 December to 4 January
 Where: 60 Wentworth Street, Shoreditch
 Booking: ahead | Recommended for the carvery
+Button: Visit the website | https://www.unitydiner.co.uk/
 ```
 
 **A vegan diner and cocktail bar that donates all its potential profits to Surge Sanctuary**, a home for more than 150 rescued farm animals.
@@ -585,6 +606,7 @@ Opening times: Mon–Thu noon to 2.30pm and 5pm to 9.30pm, Fri–Sun noon to 10.
 The menu: Meat and fish too
 Where: 59 Wells Street, Fitzrovia
 Booking: ahead
+Button: Visit the website | https://ottolenghi.co.uk/pages/locations/rovi
 ```
 
 **The Ottolenghi group's room for vegetables from root to tip, with a focus on fermentation and cooking over fire.**
@@ -603,6 +625,7 @@ The menu: Vegetarian, with vegan set menus
 Good to know: Set menus only in the evening and all day Saturday
 Where: Spitalfields; also Soho, King's Cross and Covent Garden
 Booking: ahead
+Button: Visit the website | https://bubala.co.uk/
 ```
 
 **Vegetarian cooking inspired by the flavours of the Middle East.**
@@ -620,6 +643,7 @@ The menu: Meat too
 Service charge: 13.5%, discretionary
 Where: Church Lane, Petersham, near Richmond
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/landing/petershamnurseriesrestaurantrichmond
 ```
 
 **A restaurant with a Michelin Green Star for sustainability.**

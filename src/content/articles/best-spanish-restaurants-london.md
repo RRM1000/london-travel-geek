@@ -70,6 +70,7 @@ Price: £85 for a quarter pig
 Closed: Sunday, and Monday lunch
 Where: Heddon Street, 6 min from Piccadilly Circus
 Booking: ahead | Up to ten; the Bar is walk-in only
+Button: Book a table | https://www.sevenrooms.com/explore/saborrestaurant/reservations/create/search?venues=legado%2Csaborrestaurant
 ```
 
 **Nieves Barragán Mohacho cooks regional Spanish food, from Andalusian tapas to Castilian roasts and Galician seafood, in two rooms.** It has held a Michelin star since 2018.
@@ -88,6 +89,7 @@ Price: £90 and over a head
 Opening times: Dinner only Monday, lunch only Sunday, 12 to 3pm
 Where: Shoreditch, 2 min from Shoreditch High Street
 Booking: ahead
+Button: Book a table | https://www.sevenrooms.com/explore/legado/reservations/create/search?venues=saborrestaurant%2Clegado
 ```
 
 **Nieves Barragán Mohacho's second restaurant after Sabor**, and it **holds a Michelin star in the 2026 guide**.
@@ -110,6 +112,7 @@ Price: £90 and over a head
 Opening times: Daily, with Sunday lunch
 Where: Marylebone, 3 min from Marble Arch
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/reservations/lurramarylebone?venues=lurramarylebone,donostiamarylebone,maset
 ```
 
 **Galician beef and whole wild turbot grilled over charcoal**, from the owners of Donostia, in the Basque **asador** format: the fire does the cooking and the kitchen does little else.
@@ -127,6 +130,7 @@ Opening times: Mon–Sat 12 to 10pm
 Closed: Sunday
 Where: Farringdon, 4 min from Barbican
 Booking: ahead | On SevenRooms
+Button: Visit the website | https://www.ibai.london/
 ```
 
 **Fire-led Basque cooking** backed by a co-owner of Donostia, with a French lean in dishes such as the Croque Ibai of carabinero prawn and black pudding.
@@ -166,6 +170,7 @@ Opening times: Mon–Sat 12pm to 10.15pm, Sun 12pm to 9pm
 Time limit: 1 hour 30
 Where: Bermondsey Street
 Booking: nobookings | If there is a wait, the team says how long
+Button: Visit the website | https://josepizarro.com/venues/jose-tapas-bar-bermondsey/
 ```
 
 **José Pizarro's tapas bar has been open since 2011.** It is modelled on the bars around La Boquería market in Barcelona and on Andalusian tapas bars, and it is made for squeezing in.
@@ -185,6 +190,7 @@ Price: £40 to £70 a head
 Outside: A terrace
 Where: Bermondsey Street, a few doors from José
 Booking: ahead | 1 to 24 guests, up to three months ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/pizarrorestaurantbermondseystreet
 ```
 
 **The sit-down sibling to José**, with the same chef and an open kitchen.
@@ -206,6 +212,7 @@ Price: Hand-carved jamón ibérico from £14
 Opening times: Daily, from lunchtime
 Where: Goodge Street, Fitzrovia
 Booking: ahead | Online
+Button: Book a table | https://www.saltyard.co.uk/reservations
 ```
 
 **A charcuterie bar and restaurant that has fused Spanish and Italian small plates since 2005.**
@@ -231,6 +238,7 @@ Price: £42 for 350g of rib-eye
 Opening times: Daily; Monday from 5pm, Sunday to 8pm
 Where: Kingly Court, Soho
 Booking: ahead | Up to ten, two months ahead; terrace and counter are walk-in
+Button: Book a table | https://www.sevenrooms.com/explore/altarestaurant/reservations/create/search/?venues=altarestaurant%2Cmoirestaurant
 ```
 
 **Live-fire cooking inspired by Navarra in northern Spain, centred on an open kitchen and grill.** Plates are meant for sharing and use seasonal British produce.
@@ -263,6 +271,7 @@ Price: Most plates £8 to £18
 Opening times: Tue–Sat 12pm to 10.30pm, Sun 12pm to 9.30pm, Mon shut 3pm to 5pm
 Where: Exmouth Market, next door to Moro
 Booking: ahead | On OpenTable
+Button: Visit the website | https://www.morito.co.uk/
 ```
 
 **The little sister of Moro** — Spanish and North African tapas and mezze behind an orange counter.
@@ -280,6 +289,7 @@ Opening times: Mon from 4pm, Tue–Sat from 12pm; kitchen to 10.30pm
 Closed: Sunday
 Where: d'Arblay Street, Soho
 Booking: ahead
+Button: Visit the website | https://copita.co.uk/
 ```
 
 **A Soho tapas bar open since 2011**, with an all-Spanish wine list and a wide range of sherry by the glass. Its name is the small tulip glass sherry is served in.
@@ -300,6 +310,7 @@ Opening times: Daily, from noon
 Outside: A heated corner terrace
 Where: Ganton Street, off Carnaby Street
 Booking: ahead | Online
+Button: Book a table | https://www.dehesa.co.uk/reservations
 ```
 
 **A tapas bar running Spanish and Italian small plates side by side.**
@@ -338,6 +349,7 @@ Price: £15 to £35 a head
 Opening times: Mon–Sat 12pm to 11pm, Sun to 10pm
 Where: Frith Street, Soho; Borough High Street
 Booking: ahead | Online
+Button: Visit the website | https://lobostapas.co.uk/
 ```
 
 **A tapas bar built around meat.** The Borough one is under a railway arch beside Borough Market. The name means wolves.
@@ -356,6 +368,7 @@ Price: £15 to £35 a head
 Half-price oysters: Mon–Fri before 7pm, all day Sunday
 Opening times: Kitchen Mon–Thu from 6pm, Fri from 5pm, weekends from noon
 Where: 67 Stoke Newington Church Street
+Button: Visit the website | https://www.escocesa.co.uk/
 ```
 
 **Scottish seafood served with Spanish produce, wine and sherry in Stoke Newington.**

@@ -118,6 +118,7 @@ Price: £50 to £80 a head
 Set menu: £50 or £55, 12 to 2.15pm and 5 to 6.15pm
 Where: 8 min from Bond Street
 Booking: ahead | Weeks ahead
+Button: Book a table | https://www.sevenrooms.com/explore/trishna/reservations/create/search?venues=ambassadorsclubhouse%2Ctrishna
 ```
 
 ![Butter pepper garlic soft-shell crab served with coconut crab salad and chilli chutney on blue patterned china at Trishna](../../assets/articles/best-indian-restaurants-london/trishna.jpg)
@@ -140,6 +141,7 @@ Price: £100 and over a head
 Lunch menu: £50 or £55, daily noon to 2.30pm
 Where: 8 Mount Street, 8 min from Bond Street
 Booking: ahead | Weeks ahead
+Button: Visit the website | https://jamavarrestaurants.com/london/
 ```
 
 ![The dining room at Jamavar in Mayfair with dark leather banquettes, marble columns, cane-backed chairs and framed Indian artwork](../../assets/articles/best-indian-restaurants-london/jamavar.jpg)
@@ -164,6 +166,7 @@ Children: Over 10 only, over 6 at weekend lunch
 Dress code: Full-length trousers for men
 Where: Above Regent Street, 4 min from Piccadilly Circus
 Booking: ahead | Weeks ahead; three months for up to eight
+Button: Book a table | https://www.veeraswamy.com/reservations/
 ```
 
 **Open since 1926 and the oldest surviving Indian restaurant in Britain**, above Regent Street.
@@ -188,6 +191,7 @@ Dress code: Smart casual, no shorts or flip-flops
 Children: Under 7s seated by 7pm
 Where: Berkeley Square, 4 min from Green Park
 Booking: ahead | Weeks ahead
+Button: Visit the website | https://www.benaresrestaurant.com/
 ```
 
 ![The dining room at Benares on Berkeley Square with white linen tables, leather armchairs and soft lamplight](../../assets/articles/best-indian-restaurants-london/benares.jpg)
@@ -208,6 +212,7 @@ Price: £100 and over a head
 Minimum spend: £60 a head at dinner, none at lunch
 Where: Halkin Arcade, 6 min from Knightsbridge
 Booking: ahead | Weeks ahead
+Button: Book a table | https://www.amaya.biz/reservations/
 ```
 
 ![The dining room at Amaya in Belgravia with red polished tables and terracotta sculpture looking toward the open grill kitchen](../../assets/articles/best-indian-restaurants-london/amaya.jpg)
@@ -254,6 +259,7 @@ Jazz brunch: Saturday 12 to 2.30pm, £45
 Step-free: Ask first, no street-level access
 Where: 30-32 Great Smith Street, 7 min from St. James's Park
 Booking: ahead | Weeks ahead
+Button: Visit the website | https://cinnamonclub.com/
 ```
 
 **Inside the Grade II listed former Westminster Library**, a stone's throw from the Houses of Parliament and Westminster Abbey.
@@ -275,6 +281,7 @@ Lunch: Daily, 12 to 3pm
 To drink: Tequila and mezcal cocktails
 Where: 25 Heddon Street, Mayfair
 Booking: ahead | Weeks ahead
+Button: Visit the website | https://ambassadorsclubhouse.com/
 ```
 
 ![A silver platter of tandoori meats, seekh kebabs, green chutney and salad at Ambassadors Clubhouse](../../assets/articles/best-indian-restaurants-london/ambassadors-clubhouse.jpg)
@@ -352,6 +359,7 @@ Opening times: 8am to 11pm, Fri–Sat to midnight, Sunday from 9am
 Good for: Breakfast and lunch, with barely a queue
 Where: 3 min from Covent Garden
 Booking: walk-in | Bookings for any size before 6pm, six or more after
+Button: Visit the website | https://www.dishoom.com/covent-garden/
 ```
 
 **The Irani cafés of old Bombay recreated as an all-day room.**
@@ -376,6 +384,7 @@ Pre-theatre: 3 to 5pm
 Dinner: Mon–Wed from 6pm, Thu–Sat from 5pm
 Where: 36–40 Rupert Street, 3 min from Piccadilly Circus
 Booking: ahead | Weeks ahead; closed Sunday
+Button: Book a table | https://www.darjeeling-express.com/book-a-table
 ```
 
 ![A royal thali at Darjeeling Express with puffed puris, curries, dal, steamed rice and chutneys beside an embroidered napkin](../../assets/articles/best-indian-restaurants-london/darjeeling-express.jpg)
@@ -398,6 +407,7 @@ Opening times: 12pm to 10.30pm, 9pm on Sunday
 Step-free: No
 Where: 1 min from Piccadilly Circus
 Booking: walk-in | At the counter and communal tables
+Button: Visit the website | https://www.kricketrestaurants.com/
 ```
 
 **Soho was Kricket's first permanent restaurant; Brixton, Canary Wharf and Shoreditch followed**, all doing Indian cooking as **small plates rather than curries**. Soho holds a Michelin Bib Gourmand.
@@ -422,6 +432,7 @@ Lunch: Wednesday to Saturday
 Sunday: Noon to 5pm
 Where: 5 min from Borough
 Booking: ahead | Weeks ahead
+Button: Book a table | https://www.sevenrooms.com/reservations/oudh1722
 ```
 
 ![A composed Awadhi dish at Oudh 1722 with spiced patty, yoghurt, sev, pomegranate seeds and greens in a gold-patterned bowl](../../assets/articles/best-indian-restaurants-london/oudh-1722.jpg)
@@ -446,6 +457,7 @@ Vegan: A vegan tasting menu
 Service charge: 15%
 Where: 10 Lincoln Street, 6 min from Sloane Square
 Booking: ahead
+Button: Visit the website | https://kutir.co.uk/
 ```
 
 ![A table spread of small dishes, samosas and copper pots of dal at Kutir](../../assets/articles/best-indian-restaurants-london/kutir.jpg)
@@ -469,6 +481,7 @@ Opening times: Weekdays 12 to 3pm and 5 to 10pm, weekends 11am to 10pm
 Breakfast: Weekends, 8.30am to 10.30am
 Where: Islington
 Booking: ahead | Opens 28 days ahead at 10am, up to six people
+Button: Book a table | https://www.sevenrooms.com/explore/thetamilprince/reservations/create/search?venues=thetamilcrown%2Cthetamilprince%2Ctamilasoho%2Ctamilaclapham%2Ctamilakingscross
 ```
 
 ![The Tamil Crown Sunday roast on a steel thali: tandoori chicken, roast potatoes, parathas, poppadoms, red cabbage and curry sauces](../../assets/articles/best-indian-restaurants-london/tamil-crown-roast.jpg)
@@ -502,6 +515,7 @@ Opening times: Mon–Fri dinner only, weekends lunch and dinner
 Vegetarian: The whole menu
 Where: 55 Stoke Newington Church Street
 Booking: ahead | On OpenTable or Dojo
+Button: Visit the website | https://rasarestaurants.com/
 ```
 
 The same coast as Quilon at a fraction of the price: a Keralan kitchen which its site says twice won Time Out's Best Vegetarian Restaurant.
@@ -519,6 +533,7 @@ What to order: A hopper, a bowl-shaped rice pancake
 Price: £50 to £80 a head
 Other sites: Marylebone, King's Cross and Shoreditch
 Where: Soho
+Button: Book a table | https://www.sevenrooms.com/explore/hopperssoho/reservations/create/search/
 ```
 
 ![A table at Hoppers with spiced fried meats, flaky roti, pol sambol, cassava chips and iced drink](../../assets/articles/best-indian-restaurants-london/hoppers.jpg)
@@ -602,6 +617,7 @@ Price: £50 to £80 a head
 Opening times: Lunch and dinner, Sunday dinner only
 Afternoon tea: Weekdays
 Where: 193-197 High Holborn, Bloomsbury
+Button: Visit the website | https://colonelsaab.co.uk/
 ```
 
 ![The dining room at Colonel Saab in the old Holborn Town Hall with antique crystal chandeliers and leather banquettes](../../assets/articles/best-indian-restaurants-london/colonel-saab.jpg)
@@ -640,6 +656,7 @@ What to order: Raan, a slow-roasted leg of lamb
 Price: £50 to £80 a head
 Sunday: A buffet
 Where: 119 Brockley Rise, Brockley
+Button: Book a table | https://www.babur.info/reservations
 ```
 
 ![A slow-roasted whole leg of lamb raan with pickled red onions and mint sauce on a wooden board at Babur](../../assets/articles/best-indian-restaurants-london/babur.jpg)

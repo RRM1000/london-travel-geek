@@ -73,6 +73,7 @@ Lebanese mezze, a Turkish charcoal grill in Dalston, Palestinian home cooking in
 What to order: Hummus, kibbeh and makanek sausages
 Price: £40 to £70 a head
 Where: 75 Westbourne Grove, 7 min from Bayswater
+Button: Visit the website | https://www.alwahalondon.co.uk/
 ```
 
 ![Al Waha in London](../../assets/articles/best-middle-eastern-restaurants-london/al-waha.jpg)
@@ -93,6 +94,7 @@ Price: £40 to £70 a head
 Seats: A horseshoe counter around the fire
 Where: Neal's Yard; also 112 Westbourne Grove, Notting Hill
 Booking: walk-in | Parties of up to four can book
+Button: Visit the website | https://www.thebarbary.co.uk/neals-yard
 ```
 
 ![The Barbary in London](../../assets/articles/best-middle-eastern-restaurants-london/the-barbary.jpg)
@@ -117,6 +119,7 @@ Brunch: Saturday and Sunday
 Closed: Monday
 Where: 27 Uxbridge Street, 3 min from Notting Hill Gate
 Booking: ahead | Online
+Button: Visit the website | https://www.akub-restaurant.com/
 ```
 
 ![Akub Restaurant in London](../../assets/articles/best-middle-eastern-restaurants-london/akub.jpg)
@@ -138,6 +141,7 @@ Opening times: Daily, breakfast, lunch and dinner
 Good to know: Halal
 Where: Top Floor, Kingly Court; also 14 Blossom Street, Shoreditch
 Booking: walk-in | Subject to space; book ahead at weekends
+Button: Visit the website | https://imadssyriankitchen.co.uk/
 ```
 
 **Imad Alarnab lost his Damascus restaurants to the war**, cooked for other refugees on his way across Europe, ran his first London pop-up on Columbia Road, opened in Kingly Court in 2020 and moved to a bigger space there in 2023. It holds a **Michelin Bib Gourmand for 2026**.
@@ -160,6 +164,7 @@ Price: £90 and over a head
 Opening times: Mon–Sat 12pm to 9pm, Sun 12pm to 6pm
 Where: Inside Harrods, Knightsbridge
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/reservations/emsherifrestaurant
 ```
 
 ![Em Sherif at Harrods in London](../../assets/articles/best-middle-eastern-restaurants-london/em-sherif-at-harrods.jpg)
@@ -223,6 +228,7 @@ What to order: Celeriac shawarma, beetroot pastrami
 Price: £40 to £70 a head
 Where: 59 Wells Street
 Booking: ahead | On the Ottolenghi site
+Button: Visit the website | https://ottolenghi.co.uk/pages/locations/rovi
 ```
 
 ![ROVI by Ottolenghi in London](../../assets/articles/best-middle-eastern-restaurants-london/rovi.jpg)
@@ -244,6 +250,7 @@ Weekday lunch: 12pm to 3pm, à la carte or set mezze
 Evenings: Set menus only, from 5pm and all day Saturday
 Good for: Vegetarians and vegans
 Where: 65 Commercial Street; also Soho, King's Cross and Covent Garden
+Button: Visit the website | https://bubala.co.uk/
 ```
 
 ![Bubala Spitalfields in London](../../assets/articles/best-middle-eastern-restaurants-london/bubala.jpg)
@@ -267,6 +274,7 @@ Opening times: Mon–Sat 8am to 9pm, Sun 9am to 5pm
 Breakfast: Until 11.45am
 Where: Upper Street, 12 min from Angel
 Booking: ahead | On the Ottolenghi site
+Button: Visit the website | https://ottolenghi.co.uk/pages/locations/islington
 ```
 
 **A deli and neighbourhood restaurant** with a window display.
@@ -315,6 +323,7 @@ Price: £15 to £35 a head
 To drink: Bring your own at Vestry Road
 Where: 45 Camberwell Church Street; also Vestry Road
 Booking: ahead | At both sites
+Button: Visit the website | https://nandine.co.uk/
 ```
 
 ![Nandine in London](../../assets/articles/best-middle-eastern-restaurants-london/nandine.jpg)
@@ -334,6 +343,7 @@ What to order: The breads, baked in-house daily
 Price: £40 to £70 a head
 Where: 34 Rupert Street
 Booking: walk-in | Or reserve: up to six a month ahead, 7 to 14 two months
+Button: Visit the website | https://thepalomar.co.uk/
 ```
 
 ![The Palomar in London](../../assets/articles/best-middle-eastern-restaurants-london/the-palomar.jpg)
@@ -355,6 +365,7 @@ Opening times: Daily, 12pm to midnight
 Good for: Vegans and vegetarians
 Where: 5–7 Wells Terrace; also 10 Clifton Terrace
 Booking: ahead | Online
+Button: Book a table | https://palmyraskitchen.com/bookings-clifton-terrace/
 ```
 
 ![Palmyra’s Kitchen in London](../../assets/articles/best-middle-eastern-restaurants-london/palmyras-kitchen.jpg)
@@ -376,6 +387,7 @@ Opening times: Wed–Sun lunch 12pm to 4pm, and dinner; Tue dinner only
 Music nights: Fri–Sat 8.30pm to 11pm, set menu
 Closed: Monday
 Where: 48 Golborne Road; also 274 Portobello Road
+Button: Book a table | https://www.maramia.com/reservation/
 ```
 
 ![Maramia Cafe in London](../../assets/articles/best-middle-eastern-restaurants-london/maramia-cafe.jpg)
@@ -396,6 +408,7 @@ Price: £15 to £35 a head
 Opening times: Sun–Thu 12pm to 11pm, Fri–Sat to 11.30pm
 Where: 34 Trinity Road, Tooting Bec
 Booking: ahead | Lunch, early dinner, dinner or late dinner
+Button: Visit the website | https://www.mezarestaurant.com/
 ```
 
 ![Meza London in London](../../assets/articles/best-middle-eastern-restaurants-london/meza.jpg)
@@ -421,6 +434,7 @@ Opening times: Daily, 8am to 4pm
 Seats: None; eat standing or take away
 Where: An Acton business centre, Park Royal
 Booking: walk-in
+Button: Visit the website | https://www.aljabalbakery.com/
 ```
 
 ![Al-London Royal in London](../../assets/articles/best-middle-eastern-restaurants-london/al.jpg)
@@ -441,6 +455,7 @@ Price: £1.45 to £8.95
 Opening times: Mon–Fri 7.30am to 6.30pm, Sat 8am to 6.30pm, Sun 8.30am to 5pm
 Where: Fulham Road, Bloomsbury and Kensington
 Booking: walk-in | Counter service
+Button: Visit the website | https://www.taminilebanesebakery.com/
 ```
 
 ![TA’MINI Lebanese bakery in London](../../assets/articles/best-middle-eastern-restaurants-london/tamini-lebanese-bakery.jpg)
@@ -461,6 +476,7 @@ Price: Under £15 a head
 Opening times: Daily, 8am to 6pm
 Where: Buckingham Palace Road, a short walk from Victoria
 Booking: walk-in | Or click and collect
+Button: Visit the website | https://www.commonbreads.com/
 ```
 
 ![Common Breads in London](../../assets/articles/best-middle-eastern-restaurants-london/common-breads.jpg)
@@ -483,6 +499,7 @@ Price: Under £15 a head
 Good for: Vegetarians and vegans
 Where: The entrance of New Shepherd's Bush Market
 Booking: none | Eat in or take away
+Button: Visit the website | https://www.mrfalafel.co.uk/
 ```
 
 ![Mr Falafel in London](../../assets/articles/best-middle-eastern-restaurants-london/mr-falafel.jpg)
@@ -505,6 +522,7 @@ Price: Under £15 a head
 Opening times: Daily, 8am to midnight
 Good for: Stocking a Middle Eastern kitchen
 Where: Upper Berkeley Street, by Edgware Road
+Button: Visit the website | https://green-valley.co/
 ```
 
 ![Green Valley in London](../../assets/articles/best-middle-eastern-restaurants-london/green-valley.jpg)

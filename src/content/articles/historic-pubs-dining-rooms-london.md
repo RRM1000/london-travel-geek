@@ -82,6 +82,7 @@ Opening times: From noon; to 11pm, Sunday 10.30pm
 Last food orders: 2.45pm and 8.45pm
 Where: 145 Fleet Street
 Booking: ahead | Same-day tables by phone only
+Button: Book a table | https://ye-olde-cheshire-cheese.co.uk/book/
 ```
 
 Rebuilt in about **1667, after the Great Fire**, down an alley off Fleet Street; the pub says a pub has stood on the site since 1538. A labyrinth of rooms including the Chop Room, Cellar Bar and Cheshire Bar, where the sawdust is changed twice daily.
@@ -107,6 +108,7 @@ Opening times: Noon to 11pm, Sunday to 10.30pm
 Kitchen: Noon to 4pm and 5pm to 9pm
 Where: Wapping Old Stairs, Wapping
 Booking: walk-in | Diners can book, up to six online
+Button: Visit the pub's site | https://www.townoframsgate.pub/
 ```
 
 **A pub on this spot since at least 1545**, by its own account, in a long, narrow room that opens onto the terrace. The pub says that at low tide you can still see the post where condemned pirates were chained to drown as the tide rose.
@@ -130,6 +132,7 @@ Quiz: Mondays from 8pm
 Ages: Over-18s only
 Where: 76 Narrow Street
 Booking: nobookings | Except festive menus, by phone
+Button: Visit the pub's site | https://thegrapes.co.uk/
 ```
 
 **A narrow Thames-side pub that its own history puts at nearly five centuries old**, with Sir Ian McKellen, Sean Mathias and Evgeny Lebedev as leaseholders. **Dickens knew the district, and the pub appears, barely disguised, in the opening chapter of *Our Mutual Friend*** as the Six Jolly Fellowship Porters.
@@ -149,6 +152,7 @@ Opening times: 11am to 11pm, Sunday noon to 10pm
 Kitchen: Noon to 9pm
 Where: 57 Wapping Wall
 Booking: ahead
+Button: Book a table | https://www.greeneking.co.uk/pubs/greater-london/prospect-of-whitby/book
 ```
 
 **A riverside pub dating to 1520**, according to owner Greene King. **The original flagstone floor survives**, as does a pewter-topped bar.
@@ -201,6 +205,7 @@ Opening times: Noon to 11pm, Sunday to 10.30pm
 Kitchen: Noon to 3pm and 5pm to 9pm weekdays
 Where: 108 Wapping High Street
 Booking: ahead | Online
+Button: Visit the pub's site | https://thecaptainkidd.co.uk/
 ```
 
 **A converted coffee warehouse laid out like a ship's hulk**, named for the pirate William Kidd, executed at nearby Execution Dock in 1701.
@@ -221,6 +226,7 @@ Opening times: Noon to 11pm; Fri and Sat to midnight, Sun 10.30pm
 Outside: A garden, partly roofed
 Where: 14 Watts Street
 Booking: ahead | On the pub's website
+Button: Visit the pub's site | https://www.turnersoldstar.co.uk/
 ```
 
 **JMW Turner is said to have owned this pub and run it for a mistress**, among the warehouse conversions of Wapping.
@@ -248,6 +254,7 @@ Opening times: From 8am weekdays, 8.30am Sat, 9.30am Sun
 Open until: 11pm, midnight on Fridays
 Under-18s: Until 9pm
 Where: 9 Gracechurch Street
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-crosse-keys-city-of-london
 ```
 
 **The former headquarters of the Hongkong and Shanghai Banking Corporation, opened 22 October 1913** and designed by W Campbell Jones, **now at Wetherspoon prices**. The pub is named after an ancient inn that stood near the site.
@@ -270,6 +277,7 @@ Opening times: From 7am, 9am Sunday
 Open until: 11.30pm, 10.30pm Sunday
 Under-18s: Until 6pm
 Where: On the station concourse
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/hamilton-hall-city-of-london
 ```
 
 **The former ballroom of the Great Eastern Hotel**, off the Liverpool Street concourse, with **gilded plasterwork, chandeliers and cornicing kept intact**.
@@ -294,6 +302,7 @@ Price: £, at Wetherspoon prices
 Opening times: 9am to midnight, Sunday to 11pm
 Outside: A licensed area on the quay
 Where: 4 Hertsmere Road, West India Quay
+Button: Visit the pub's site | https://www.jdwetherspoon.com/pubs/all-pubs/england/london/the-ledger-building-docklands
 ```
 
 **A Grade I listed dock building of 1803-4 on West India Quay that once held the West India Docks ledgers**, and is now a Wetherspoon.
@@ -319,6 +328,7 @@ Price: ££££
 Brunch: Saturdays, with jazz
 Step-free: No, at the entrance
 Where: 30-32 Great Smith Street
+Button: Visit the pub's site | https://cinnamonclub.com/
 ```
 
 The **old Westminster Library**, Grade II listed, with shelves of vintage books in its Library Bar and the gallery still running round the dining room. Indian cooking, a short walk from Parliament.
@@ -342,6 +352,7 @@ Dinner: Mon to Sat, 5.30pm to 10pm
 Ages: Over-18s only
 Where: 24 Clerkenwell Green
 Booking: ahead | Through SevenRooms
+Button: Book a table | https://www.sevenrooms.com/explore/sessionsartsclub/reservations/create/search/landing
 ```
 
 **The old judges' dining room at Sessions House**, a Grade II* listed building in Clerkenwell, with three terraces, a rooftop bar and a garden around it.
@@ -453,6 +464,7 @@ Opening times: Mon to Fri 11am to 11pm, Sat noon to 8pm
 Listed: Grade II
 Where: 126 Newgate Street
 Booking: ahead | Closed Sundays
+Button: Visit the pub's site | https://viaducttavern.co.uk/
 ```
 
 A surviving **Victorian gin palace**: etched as well as gilded glass, panels painted in pre-Raphaelite style, and a rare surviving cashier's booth. Built 1874–75 and remodelled between 1898 and 1900 under Arthur Dixon.
@@ -477,6 +489,7 @@ Opening times: Mon to Fri 11am to 11pm, Sat to 9pm
 Closed: Sundays
 Where: 1 Ely Court
 Booking: ahead
+Button: Visit the pub's site | https://www.yeoldemitreholborn.co.uk/
 ```
 
 It stands on land that belonged to the Bishop of Ely; the pub is believed to date from 1546, when it served the bishop's household staff.
@@ -530,6 +543,7 @@ Price: ££
 Quiz: Tuesday evenings
 Where: 117 Rotherhithe Street
 Booking: ahead | The jetty is walk-in only
+Button: Visit the pub's site | https://www.mayflowerpub.co.uk/
 ```
 
 The Pilgrims' ship sailed from **the landing steps next door** in 1620, and the mooring point is still visible at low tide from the pub's small river terrace.

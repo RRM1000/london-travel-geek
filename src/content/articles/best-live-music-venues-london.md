@@ -97,6 +97,7 @@ What it is: Art deco former cinema with a sloping floor
 Best spot: Anywhere; the back sees as well as the front
 Capacity: Around 5,000
 Where: Brixton
+Button: Visit the website | https://www.academymusicgroup.com/o2academybrixton/
 ```
 
 The building is **Grade II\* listed**.
@@ -119,6 +120,7 @@ Good for: Acts too big to play anywhere else
 Avoid: The seated blocks at the very back
 Capacity: 20,000
 Nearest station: North Greenwich
+Button: Visit the website | https://www.theo2.co.uk/
 ```
 
 The sound is competent rather than special, and the upper tiers are a long way from the stage.
@@ -141,6 +143,7 @@ Seating: Seated or standing, depending on the show
 Best spot: The balcony
 Capacity: Around 5,000
 Nearest station: Hammersmith, directly opposite
+Button: Visit the website | https://www.eventimapollo.com/
 ```
 
 **Grade II\* listed**, and where many bands too big for Shepherd's Bush and too small for an arena end up, alongside Brixton.
@@ -185,6 +188,7 @@ Best spot: Near the front; there is no raked floor
 Don't miss: The free terrace view over London
 Capacity: Up to around 10,400
 Nearest station: Alexandra Palace, 15 minutes downhill
+Button: Visit the website | https://www.alexandrapalace.com/
 ```
 
 **A Victorian palace with a view over north London**, whose Great Hall takes upwards of ten thousand for a concert. It also has a theatre, an ice rink and hosts the World Darts Championship.
@@ -256,6 +260,7 @@ What it is: Circular 1847 railway shed
 Seating: Standing, or seats in the gallery
 Capacity: Around 1,700
 Nearest station: Chalk Farm, two minutes away
+Button: Visit the website | https://www.roundhouse.org.uk/
 ```
 
 **It was built to turn locomotives around.** The iron columns that held the roof up are still there, and because the space is round the crowd wraps the stage rather than facing it in a block. There is no deep floor, so it feels more intimate than its capacity suggests. The gallery runs round the upper level.
@@ -277,6 +282,7 @@ What it is: 1900 theatre with three tiers of balconies
 Best spot: The second-tier balcony
 Capacity: Around 1,400
 Nearest station: Mornington Crescent
+Button: Visit the website | https://www.koko.co.uk/
 ```
 
 The balconies are horseshoe-shaped. The theatre has been the Camden Palace, the Music Machine and a BBC theatre; Charlie Chaplin, the Goons and Madonna's first UK show all happened here.
@@ -301,6 +307,7 @@ Price: Usually £10 to £25
 Watch for: Pillars, and a stage at floor level
 Capacity: Around 350
 Where: Oxford Street
+Button: Visit the website | https://www.the100club.co.uk/
 ```
 
 It opened as the Feldman Jazz Club, and the live music has been **continuous since then**. It has traded as the 100 Club since 1964 and claims to be **the oldest independent music venue in the world**.
@@ -320,6 +327,7 @@ Drinks: Alcohol stays in the bar upstairs
 Step-free: Yes, by ramp and platform lift
 Capacity: Around 900
 Where: Islington
+Button: Visit the website | https://unionchapel.org.uk/
 ```
 
 A **Congregational church**, Grade I listed and built 1874–77, with gigs between Sunday services.
@@ -343,6 +351,7 @@ What it is: Victorian warehouse for club nights and bands
 Seating: None; flat floor, high stage
 Capacity: Around 700
 Nearest station: Shoreditch High Street, three minutes away
+Button: Visit the website | https://www.villageunderground.co.uk/
 ```
 
 **A Victorian warehouse with four disused Jubilee line tube carriages on the roof**, converted into artists' studios.
@@ -364,6 +373,7 @@ What it is: Two venues in a 1937 art deco cinema
 EartH Hall: Standing, downstairs, 1,200
 EartH Theatre: Seated, upstairs, 680
 Nearest station: Dalston Kingsland, a few minutes away
+Button: Visit the website | https://earthackney.co.uk/about
 ```
 
 **The former Savoy**, shut for decades and reopened in 2018 (the name stands for Evolutionary Arts Hackney).
@@ -386,6 +396,7 @@ Price: Cheap tickets, rarely sold out weeks ahead
 Best time: Weeknights, if you want room to move
 Capacity: Around 200
 Nearest station: Hackney Central, five minutes away
+Button: Visit the website | https://www.mothclub.co.uk/
 ```
 
 *around 200*
@@ -498,6 +509,7 @@ Sunday lunch: £16
 Doors: 6.30pm weeknights, 7pm weekends
 Where: 90 Lots Road, SW10 0QD
 Booking: easy | Recommended, not required; non-members welcome
+Button: Visit the website | https://www.606club.co.uk/
 ```
 
 ![The 606 Club stage, a grand piano, double bass and drums in front of a blue curtain](../../assets/articles/best-live-music-venues-london/the-606-club.jpg)
@@ -539,6 +551,7 @@ What it is: Jazz room behind a riverside pub
 When: Live music every week
 Good for: A gig and Sunday lunch in one outing
 Where: 373 Lonsdale Road, SW13 9PY · 5 min from Barnes Bridge
+Button: Visit the pub's site | https://www.thebullsheadbarnes.com/
 ```
 
 A jazz venue since 1959, the same year Ronnie Scott's opened. It is a **Young's pub on the Thames** with a dedicated **Jazz Room** behind the bar.
@@ -560,6 +573,7 @@ Music: From 9pm nightly
 Ages: Over-21s only, smart casual
 Where: 129 City Road, EC1V 1JB
 Booking: ahead | For music nights; walk-ins are taken
+Button: Book a table | https://www.sevenrooms.com/explore/nightjarshoreditch/reservations/create/search/?venues=nightjarshoreditch%2Coriolebar
 ```
 
 **A Prohibition-style cocktail bar off Old Street roundabout**, with blues as well as jazz. The cocktail list runs to house-made liqueurs and vintage spirits, and the band plays a few metres from the tables.
@@ -575,6 +589,7 @@ What it is: French restaurant with a jazz club and piano room
 Kitchen: To 9.30pm, Fridays and Saturdays 10.30pm
 Where: 140 Newington Butts, SE11 4RN
 Booking: ahead | It closes earlier on quiet nights
+Button: Book a table | https://www.sevenrooms.com/explore/toulouselautrec/reservations/create/search/
 ```
 
 Jazz and cabaret have run here since 2008: bebop, swing and gypsy jazz, plus jam sessions. It sits between Kennington and Elephant & Castle stations, and it hosts a share of the [EFG London Jazz Festival](/articles/london-jazz-festival/) each November.
@@ -592,6 +607,7 @@ When: Most nights of the week
 Capacity: Around 150
 Where: Dalston
 Booking: easy | It rarely sells out, so decide on the day
+Button: Visit the website | https://www.cafeoto.co.uk/
 ```
 
 *around 150*
@@ -618,6 +634,7 @@ Price: Usually under £15
 Capacity: Around 200
 Nearest station: Dalston Kingsland
 Booking: ahead | Gigs often sell out by word of mouth
+Button: Visit the website | https://shacklewellarms.com/
 ```
 
 **Ranked among Time Out's UK top venues.**
@@ -642,6 +659,7 @@ Price: Jazz Sundays £9.50, at the door
 When: Live music most days
 Where: 265–267 Old Brompton Road, SW5 9JA
 Booking: ahead | Recommended for Jazz Sundays
+Button: Visit the website | https://www.troubadourlondon.com/
 ```
 
 Bob Dylan, Paul Simon and Davey Graham played it during the folk revival; Adele and Florence and the Machine played it on the way up. There is a garden at the back.
@@ -657,6 +675,7 @@ What it is: Basement for new bands and club nights
 When: Many shows run 7pm to 11pm
 Capacity: Around 200
 Nearest station: Notting Hill Gate
+Button: Visit the website | https://nottinghillartsclub.com/
 ```
 
 **Open since 1993**, it is a low, dark room under Notting Hill Gate; Adele, Franz Ferdinand and the Libertines all played here early. The programme leans towards DJ nights later in the week.
@@ -675,6 +694,7 @@ It is **cheap**, and the early finish suits a weeknight.
 What it is: Electronic and club nights under a chapel
 Capacity: Around 250
 Where: Shaftesbury Avenue, ninety seconds from Tottenham Court Road
+Button: Visit the website | https://stonenest.org/below-stone-nest
 ```
 
 **A basement underneath a former Welsh Presbyterian chapel on Shaftesbury Avenue.** The chapel above, Stone Nest, is a Grade II\* listed 1888 building left deliberately unrestored. The venue below it has a low arched ceiling, and experimental bookings too.
@@ -690,6 +710,7 @@ What it is: Restaurant with live soul, funk and covers
 Good for: A gig and dinner in one place
 Where: Covent Garden Piazza, two minutes from the Tube
 Booking: ahead | Particularly at weekends
+Button: Visit the website | https://www.stereocoventgarden.com/
 ```
 
 *Covent Garden Piazza*

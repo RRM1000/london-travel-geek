@@ -134,6 +134,7 @@ Price: Free; the children's zoo is ticketed
 Also here: A boating lake and a bandstand
 Size: 200 acres
 Where: Battersea, beside the Thames
+Button: Visit the website | https://www.wandsworth.gov.uk/batterseapark
 ```
 
 The **Japanese Peace Pagoda** stands on the Thames path.
