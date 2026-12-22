@@ -186,7 +186,7 @@ Button: Visit the website | https://armentspieandmash.com/
 
 *Arments on Westmoreland Road. Photo: Spudgun67, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arments_Pie_and_Mash_7-9_Westmoreland_Road_Walworth_London_SE17_2AX_London_Borough_of_Southwark.jpg).*
 
-The Arment family has made pies in Walworth since 1914 and moved to Westmoreland Road in 1979; Southwark has put a blue plaque on the building. It is the one pie and mash shop here that publishes its prices: from 1 August 2026 a **steak pie is £4.10**, steak and kidney £4.25, a vegan pie £4.10, mash £1.90, liquor 70p and eels £5.30. The room is cream tiles and wooden booths, and it is a 15-minute walk from Elephant and Castle.
+The Arment family has made pies in Walworth since 1914 and moved to Westmoreland Road in 1979; Southwark has put a blue plaque on the building. From 1 August 2026 a **steak pie is £4.10**, steak and kidney £4.25, a vegan pie £4.10, mash £1.90, liquor 70p and eels £5.30. The room is cream tiles and wooden booths, and it is a 15-minute walk from Elephant and Castle.
 
 Over Christmas it closes from 25 to 28 December and on 1 January.
 
@@ -646,7 +646,7 @@ The pie and mash shops all sell a meat-free pie: a **vegan soya pie** at [M. Man
 
 ## Cheapest
 
-The pie and mash shops are the cheapest pies in London by a distance, and Arments is the one that publishes its prices.
+The pie and mash shops are the cheapest pies in London by a distance.
 
 - **[Arments](#arments-pie-and-mash):** pie, mash and liquor £6.70; a steak pie alone £4.10.
 - **[Lidgate](#lidgate):** Melton Mowbray pork pie £4.38, to take away.
