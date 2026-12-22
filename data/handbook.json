@@ -1,9 +1,18 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "inProgress": [],
   "nextUp": [
+    {
+      "what": "January date tidy: about 70 guides reach their review date by 31 December, and the Christmas lines lapse by 2 January."
+    },
+    {
+      "what": "Tour prices that may have moved, to check on GetYourGuide: activities 215430, 2257, 1309, 795342, 365450, 1301, 64192 and 1247476."
+    },
+    {
+      "what": "After the redesign is live: load attractions to the database, and add Trooping the Colour and the July 2027 military concerts to its events."
+    },
     {
       "what": "Places rows the full checks found missing are being added (Taquiza, the Dark Horse, a dozen rooftop bars and about 30 more)."
     },
@@ -42,6 +51,8 @@
     "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why."
   ],
   "waitingOnRob": [
+    "Publish the London Travel Geek redesign and the new emails together: one paid Vercel build plus the newsletter and mailer functions. It needs to be live before 7am on Thursday 24 December, or the Christmas email goes out in the old design.",
+    "Halal guide: still a draft; publish it, and pick a hero photo.",
     "Breakfast and brunch refresh: go-ahead for the fixes and additions from the 30 Nov review, and whether Hawksmoor still serves breakfast. Booking windows unknown for Nina, Lagana and Tiella (OpenTable); Carbone and Dorian need confirming.",
     "What to book in advance: four restaurants we could not settle (The Ledbury, Core, Trivet, St John: no window on their sites, and their OpenTable/Resy pages can't be read). ENDO Chelsea's line names the 7 December release, so it needs updating after that date.",
     "Unique experiences guide: Lee Valley rafting summer price and Active 360 prices; whether to add it (and the London travel guide) to the home page FEATURED list; whether to add Skuna's barbecue boats back in spring.",
@@ -102,6 +113,30 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-22",
+      "what": "Redesign of London Travel Geek (branch ltg-redesign, not pushed): new header with search and Plan my trip, home page, article header, plain panels, tables and callouts, sidebar tours with photos, and area pages with a planning panel. Venue cards on the listicles, about 2,500 of them, each checked against its entry; the rules are in docs/VENUE-CARDS.md and scripts/check-cards.mjs. Booking boxes with GetYourGuide options near the top of the tour, day trip and attraction guides."
+    },
+    {
+      "date": "2026-12-22",
+      "what": "Facts made to agree between guides, settled on the venues' own sites: Maltby Street Market is weekends only and back on 9 January 2027, plus hours, prices and booking notes for several dozen venues. Price signs now come from the database (scripts/db/sync-facts-lines.mjs)."
+    },
+    {
+      "date": "2026-12-22",
+      "what": "Newsletters redesigned (not deployed): new look, photo guides, specific subject lines, clearer sign-ups and a page to share. New guides: Trooping the Colour 2027 and St Patrick's Day 2027."
+    },
+    {
+      "date": "2026-12-21",
+      "what": "GetYourGuide: 16 new tour and day trip pages (dinner cruises, night tours, black cab tours, Stonehenge inner circle and others), seven deactivated tours replaced, prices corrected."
+    },
+    {
+      "date": "2026-12-19",
+      "what": "New guides: best pies, pubs with rooms, best Scotch eggs, Six Nations 2027 and Easter 2027. Weekend email gained Only this weekend and Free this weekend. Places API rule: main session only, after Rob's yes."
+    },
+    {
+      "date": "2026-12-17",
+      "what": "Answer-first Short Versions and refreshed sources on budget hotels, pizza, fish and chips, Sunday roast and family hotels; freshness passes on the seasonal and 2027 pages (15 to 19 Dec)."
+    },
     {
       "date": "2026-12-10",
       "what": "Search Console page-2 pass (commits 67053e61 to 94f457f9): 34 pages ranking 8 to 30 improved in content, not titles - fares, 2-for-1, luggage, SIMs, pod/capsule hotels, aparthotels, O2 hotels, dog-friendly, day hotels, Canary Wharf, Gordon Ramsay, hot pot, Filipino, breakfast, fish and chips, fried chicken, dim sum, sushi, Sunday roast, gastropubs, sandwiches, all-you-can-eat, Christmas markets, film premieres, Lunar New Year, Valentine's, February, half-term, January, concerts 2027. Build passes. Not pushed."
