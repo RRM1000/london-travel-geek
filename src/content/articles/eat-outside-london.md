@@ -81,11 +81,21 @@ The best afternoons use both. Buy lunch from a counter in the precinct, carry it
 
 ### Coal Drops Yard and King's Cross
 
+*££ · King's Cross · 5 min from King's Cross St Pancras · shops Mon–Sat 11am–7pm, Sun 11am–5pm; restaurants later · [Coal Drops Yard](https://www.kingscross.co.uk/coal-drops-yard)*
+
+```venue-card
+What to eat: Tacos, tapas or a grill set in the table
+Price: ££
+Opening times: Shops Mon–Sat 11am–7pm, Sun 11am–5pm; restaurants later
+Sit for free: Granary Square steps and Bagley Walk
+In winter: Covered, heated terraces
+Where: 5 min from King's Cross St Pancras
+Button: Visit the website | https://www.kingscross.co.uk/coal-drops-yard
+```
+
 ![Red bistro tables filled with people eating outside at Coal Drops Yard, under the curved warehouse roofs with brick arch balconies above](../../assets/articles/eat-outside-london/coal-drops-yard-tables.jpg)
 
 *Coal Drops Yard.*
-
-*££ · King's Cross · 5 min from King's Cross St Pancras · shops Mon–Sat 11am–7pm, Sun 11am–5pm; restaurants later · [Coal Drops Yard](https://www.kingscross.co.uk/coal-drops-yard)*
 
 Two Victorian coal drops — the eastern one built in 1851, the western in 1860 — where coal from South Yorkshire was tipped from trains into canal boats and carts below. They opened as a shopping and eating yard on 26 October 2018, joined by Thomas Heatherwick's "kissing roof": two slate roofs pulled up and across a 35-metre gap until they touch.
 
@@ -105,11 +115,20 @@ Around Granary Square itself: **Caravan** has a sunny terrace, **Granary Square 
 
 ### Canary Wharf
 
+*£–£££ · Canary Wharf · Elizabeth line, Jubilee line and DLR · [Canary Wharf](https://canarywharf.com/)*
+
+```venue-card
+What to eat: Hawksmoor, Dishoom or Roe, on the water
+Price: £–£££
+Sit for free: Jubilee Park, Harbour Quay and Eden Dock
+In winter: Heaters, blankets and igloos
+Where: Canary Wharf · Elizabeth line, Jubilee line and DLR
+Button: Visit the website | https://canarywharf.com/
+```
+
 ![Tables along the dockside at Canary Wharf outside the Henry Addington, with a DLR train crossing the water and towers behind](../../assets/articles/eat-outside-london/canary-wharf-dockside.jpg)
 
 *West India Quay, Canary Wharf.*
-
-*£–£££ · Canary Wharf · Elizabeth line, Jubilee line and DLR · [Canary Wharf](https://canarywharf.com/)*
 
 Sixteen acres of landscaped squares, docksides and parks with about eighty cafés, bars and restaurants scattered through them — which is why nobody ever finds all of it. Split it into three.
 
@@ -129,11 +148,20 @@ Elsewhere on the estate: **ROKA** has a heated terrace over Canada Square Park, 
 
 ### Broadgate: Exchange Square and Broadgate Circle
 
+*£–£££ · Liverpool Street · 2 min from Liverpool Street · [Broadgate](https://broadgate.co.uk/eatdrinkshop/)*
+
+```venue-card
+What to eat: Dim sum, pasta or steak on Broadgate Circle
+Price: £–£££
+Sit for free: Exchange Square's lawn and steps
+In winter: An ice rink at Exchange Square
+Where: 2 min from Liverpool Street
+Button: Visit the website | https://broadgate.co.uk/eatdrinkshop/
+```
+
 ![The sunken circular plaza of Broadgate Circle from above, ringed with restaurant terraces and coloured parasols](../../assets/articles/eat-outside-london/broadgate-circle.jpg)
 
 *Broadgate Circle.*
-
-*£–£££ · Liverpool Street · 2 min from Liverpool Street · [Broadgate](https://broadgate.co.uk/eatdrinkshop/)*
 
 Broadgate is the largest pedestrianised estate in central London, and it has two very different outdoor spaces sitting a hundred metres apart.
 
@@ -149,6 +177,14 @@ Broadgate is the largest pedestrianised estate in central London, and it has two
 
 *£–£££ · Battersea · 2 min from Battersea Power Station · public areas free to walk · [Battersea Power Station](https://batterseapowerstation.co.uk/eat-and-drink/)*
 
+```venue-card
+What to eat: Roti King, Tonkotsu or seafood
+Price: £–£££, public areas free to walk
+Sit for free: Power Station Park, Malaysia Square and the jetty
+Where: 2 min from Battersea Power Station
+Button: Visit the website | https://batterseapowerstation.co.uk/eat-and-drink/
+```
+
 The one big development that actively tells you to bring your own. Its own guide points people at **Power Station Park**, the **riverside walk** and the benches in **Malaysia Square**, which it describes as a real sun trap, and there are free deck chairs to use in the park.
 
 **The Coaling Jetty** is the piece worth walking out onto: 110 metres of Grade II\* listed jetty built between 1929 and 1932 to unload coal into the power station, decommissioned in 1983 and open to the public with wildflower planters, seating and festoon lighting strung above the Thames.
@@ -163,15 +199,23 @@ Buy from any of those, walk two minutes, and eat on the river. That is the trip.
 
 ### Eccleston Yards, Belgravia
 
+*££–£££ · Belgravia · 5 min from Victoria · [Eccleston Yards](https://www.belgraviavillage.com/eccleston-yards)*
+
+```venue-card
+What to eat: Wild by Tart, Cornus or Weezie's pizza
+Price: ££–£££
+Seating: Every seat belongs to a venue
+Where: Belgravia · 5 min from Victoria
+Button: Visit the website | https://www.belgraviavillage.com/eccleston-yards
+```
+
 ![The brick courtyard at Eccleston Yards in Belgravia, with planting and outdoor tables between converted warehouse buildings](../../assets/articles/eat-outside-london/eccleston-yards.jpg)
 
 *Eccleston Yards.*
 
-*££–£££ · Belgravia · 5 min from Victoria · [Eccleston Yards](https://www.belgraviavillage.com/eccleston-yards)*
-
 Eighty thousand square feet of industrial buildings behind Victoria station — including a five-storey former ice factory at 27 Eccleston Place — arranged around a single courtyard. Grosvenor rebuilt it as about nineteen units of independent food, fashion and wellbeing, and the whole thing revolves around that yard: the tables spill into it, and the programme of Sunday farmers' markets, live music, yoga and outdoor screenings happens in the same space.
 
-It is also the smallest precinct here: one courtyard, five minutes' walk from one of the busiest stations in Britain, and you cannot hear the station from it. Every seat in the yard belongs to one of its venues.
+It is also the smallest precinct here: one courtyard, five minutes' walk from one of the busiest stations in Britain, and you cannot hear the station from it.
 
 **What to eat.** **Wild by Tart** is the anchor — a restaurant, bar, coffee kiosk and shop in one, in the Michelin Guide since 2022, with festoon lights over the outside tables. **Cornus**, upstairs on the roof, holds a Michelin star awarded in the 2025 guide; it comes from David O'Connor and Joe Mercer Nairne of Medlar with Gary Foulkes cooking, and the set lunch is the way in. **Weezie's** opened in April 2026 in the old Biscuiteers unit, from the pair behind amie wine studio next door: thin-crust pizza, a couple of small plates, Guinness and good wine, walk-ins only, seven days a week from noon to 11pm. **Morena** does brunch on green-striped chairs and a £6 happy hour Monday to Friday. **The Jones Family Kitchen** does grass-fed British steak dry-aged at least 28 days.
 
@@ -181,17 +225,25 @@ It is also the smallest precinct here: one courtyard, five minutes' walk from on
 
 ### St Katharine Docks
 
+*££ · Wapping · 8 min from Tower Hill · [St Katharine Docks](https://www.skdocks.co.uk/cats/bars-restaurants/)*
+
+```venue-card
+What to eat: Cheese boards, Basque small plates or pizza
+Price: ££
+Seating: Tables belong to venues; the quays are public
+Where: Wapping · 8 min from Tower Hill
+Button: Visit the website | https://www.skdocks.co.uk/cats/bars-restaurants/
+```
+
 ![Boats moored at St Katharine Docks with restaurant tables along the quayside opposite](../../assets/articles/eat-outside-london/st-katharine-docks.jpg)
 
 *St Katharine Docks.*
-
-*££ · Wapping · 8 min from Tower Hill · [St Katharine Docks](https://www.skdocks.co.uk/cats/bars-restaurants/)*
 
 Opened in 1828 as one of the busiest ports in Britain, now central London's only marina, sitting immediately east of Tower Bridge and largely ignored by the crowds photographing the bridge two hundred metres away. Yachts and barges instead of towers, cobbles instead of paving, and the water is the main feature.
 
 **Traders Wine Bar** has a terrace right at the water's edge and does cheese and charcuterie boards, which is the low-effort way to spend two hours here. **The Dickens Inn** is a rebuilt eighteenth-century warehouse with balcony dining and a beer garden looking at Tower Bridge; the food is pizza and pub, and you are paying for the view. **Bravas Tapas** does modern Basque small plates on the waterside, **Kilikya** is the Turkish one with an outdoor area, and **Zizzi**, worth naming for once, has one of the largest outdoor seating areas in the docks. **Emilia's Crafted Pasta**, **Fatto a Mano**, **Côte** and the seafood-led **Melusine** fill in the rest.
 
-The quaysides are public and you can walk the whole basin for nothing. The tables on them are not.
+You can walk the whole basin for nothing.
 
 ---
 
@@ -203,25 +255,50 @@ The quaysides are public and you can walk the whole basin for nothing. The table
 
 *££ · Soho · 3 min from Oxford Circus · [Kingly Court](https://www.thisissoho.co.uk/eat-and-drink/kingly-court/)*
 
+```venue-card
+What to eat: Twenty-odd kitchens over three levels
+Price: ££
+Seating: Every seat belongs to a venue
+In winter: Seasonal roof and outdoor heaters
+Where: Soho · 3 min from Oxford Circus
+Button: Visit the website | https://www.thisissoho.co.uk/eat-and-drink/kingly-court/
+```
+
 Three storeys of balconies around a courtyard behind Carnaby Street, with entrances on Carnaby Street, Beak Street and Kingly Street. **Be clear about what it is:** the courtyard is open air through the summer and then covered for the winter with a seasonal roof, with outdoor heaters running underneath. That hedge is the case for choosing it — you are never quite rained off, and you are never quite outside in January either. Shaftesbury Capital consulted in March 2026 on replacing that seasonal cover with a proper retractable roof.
 
-Twenty-odd kitchens across the three levels. **ALTA** does Basque cooking on the ground floor, alongside **Bar Kroketa**, **Goldies**, **Paradiso** and **Pizza Pilgrims**. Upstairs: **Imad's Syrian Kitchen**, **Le Bab**, **Señor Ceviche**, **Donia** for Filipino, **Liu Xiaomian** for Chongqing noodles, **Shoryu** for ramen and **The Life Goddess** for Greek. **Cahoots**, **Disrepute** and **Two Floors** are underneath it.
+**ALTA** does Basque cooking on the ground floor, alongside **Bar Kroketa**, **Goldies**, **Paradiso** and **Pizza Pilgrims**. Upstairs: **Imad's Syrian Kitchen**, **Le Bab**, **Señor Ceviche**, **Donia** for Filipino, **Liu Xiaomian** for Chongqing noodles, **Shoryu** for ramen and **The Life Goddess** for Greek. **Cahoots**, **Disrepute** and **Two Floors** are underneath it.
 
 Ground-floor tables in the middle of the courtyard get whatever sun there is; the balcony tables get the noise and the view down.
 
 ### Duke of York Square, Chelsea
 
+*£–££ · Chelsea · 3 min from Sloane Square · market Saturdays 10am–4pm · [Duke of York Square](https://dukeofyorksquare.com/food-and-dining/categories/duke-of-york-square-market)*
+
+```venue-card
+What to eat: Around 45 market stalls
+Price: £–££
+Opening times: Market Saturdays, 10am–4pm
+Sit for free: The lawn and the steps
+Where: Chelsea · 3 min from Sloane Square
+Button: Visit the website | https://dukeofyorksquare.com/food-and-dining/categories/duke-of-york-square-market
+```
+
 ![The wide flagstone pedestrian street at Duke of York Square with bunting overhead and restaurant tables under teal parasols along one side](../../assets/articles/eat-outside-london/duke-of-york-square.jpg)
 
 *Duke of York Square.*
 
-*£–££ · Chelsea · 3 min from Sloane Square · market Saturdays 10am–4pm · [Duke of York Square](https://dukeofyorksquare.com/food-and-dining/categories/duke-of-york-square-market)*
-
-An open square off the King's Road beside the Saatchi Gallery, with a lawn in the middle, and every Saturday since 2004 around 45 stalls arrange themselves around it from 10am to 4pm. Cheese, charcuterie, oysters, fresh pasta, sourdough and hot plates from most of the world, with the lawn and the steps to eat it on.
+An open square off the King's Road beside the Saatchi Gallery, with a lawn in the middle, and the market has set up around it every Saturday since 2004. Cheese, charcuterie, oysters, fresh pasta, sourdough and hot plates from most of the world.
 
 It is open-air, free to sit in, and only one day a week — a Tuesday visit gets you a pleasant square with restaurant terraces on it and no market at all.
 
 ### Exhibition Road, South Kensington
+
+```venue-card
+What to eat: Spanish tapas at Casa Brindisa
+Seating: Tables belong to restaurants
+Best time: Summer evenings, when the light arrives
+Where: Between South Kensington station and the museums
+```
 
 ![Diners under navy parasols along the pedestrianised Exhibition Road in South Kensington at golden hour, with red brick mansion blocks behind](../../assets/articles/eat-outside-london/exhibition-road.jpg)
 
@@ -231,28 +308,45 @@ Not a yard or a precinct but a **street that behaves like one**. Exhibition Road
 
 It runs past the **V&A, the Natural History Museum and the Science Museum**, which is the densest run of museums in the country, so the crowd is a mix of people who have spent the day in one and people who live in South Kensington and never go.
 
-**Casa Brindisa** does Spanish tapas from a terrace directly on the street, and **Comptoir Libanais** is a few doors up. The parasols are the restaurants’, so this is venue seating, not anywhere to bring your own — but the width of the street means the tables are not squeezed against a wall, which is unusual in central London.
+**Casa Brindisa** does Spanish tapas from a terrace directly on the street, and **Comptoir Libanais** is a few doors up. The width of the street means the tables are not squeezed against a wall, which is unusual in central London.
 
 **It faces roughly north-south and the light arrives late**, so the terrace end of the day here runs well into the evening in summer — the photograph above was taken at about six in September.
 ### The Yards, Covent Garden
 
 *££ · Covent Garden · 4 min from Covent Garden · [The Yards](https://theyardscoventgarden.co.uk/)*
 
+```venue-card
+What to eat: Hand rolls, Burmese or sharing plates
+Price: ££
+Seating: Restaurant terraces and courtyards
+Best time: Before 10am for a table in Neal's Yard
+Where: 4 min from Covent Garden
+Button: Visit the website | https://theyardscoventgarden.co.uk/
+```
+
 The Covent Garden back streets — Slingsby Place, St Martin's Courtyard, Mercer Walk — where the tables sit away from the main tourist channel and traffic. **UKIYO** on Slingsby Place does hand rolls, cocktails and a weekday caviar hour from 4pm to 6pm. **Brother Marcus** has an outdoor terrace on St Martin's Courtyard doing Eastern Mediterranean sharing plates. **Lahpet** is one of very few London restaurants cooking Burmese food and runs a summer terrace. **Dalla Terra**, **Dishoom**, **L'ETO** and **Bill's** all put seating out into the courtyards.
 
-Two minutes north, **Neal's Yard** is a twenty-metre courtyard of painted walls and hanging plants with cafés and wine bars round the edge. It is about the size of a tennis court, so a dozen people with cameras fills it; come before 10am if you want a table in it.
+Two minutes north, **Neal's Yard** is a twenty-metre courtyard of painted walls and hanging plants with cafés and wine bars round the edge. It is about the size of a tennis court, so a dozen people with cameras fills it.
 
 📍 More in our **[Covent Garden area guide](/articles/covent-garden-area-guide/)**.
 
 ### Gabriel's Wharf and the South Bank
 
+*£–££ · South Bank · 8 min from Waterloo · [Gabriel's Wharf](https://www.coinstreet.org/gabriels-wharf)*
+
+```venue-card
+What to eat: Trinidadian, pizza, vegan or toasties
+Price: £–££
+Seating: Sit anywhere, with food from any kitchen
+Where: South Bank · 8 min from Waterloo
+Button: Visit the website | https://www.coinstreet.org/gabriels-wharf
+```
+
 ![Painted picnic tables and deck chairs in the yard at Gabriel's Wharf, with papel picado bunting strung overhead and small independent units around the edge](../../assets/articles/eat-outside-london/gabriels-wharf.jpg)
 
 *Gabriel's Wharf.*
 
-*£–££ · South Bank · 8 min from Waterloo · [Gabriel's Wharf](https://www.coinstreet.org/gabriels-wharf)*
-
-A low-rise courtyard of independent shops, galleries and small kitchens set back one block from the river between Queen's Walk and Upper Ground, and one of the few places on the South Bank where you are not paying river-frontage prices. **Limin'** does Trinidadian food, **The Gourmet Pizza Company** and **Hola Guacamole** cover the obvious, **Fed By Plants** the vegan end, **Hot Mess Toasties** the cheap one. In summer the tables spread into a sand-covered area in the middle of the courtyard, and unlike most yards in this guide, none of them belong to a single venue — sit anywhere with food from any of the kitchens.
+A low-rise courtyard of independent shops, galleries and small kitchens set back one block from the river between Queen's Walk and Upper Ground, and one of the few places on the South Bank where you are not paying river-frontage prices. **Limin'** does Trinidadian food, **The Gourmet Pizza Company** and **Hola Guacamole** cover the obvious, **Fed By Plants** the vegan end, **Hot Mess Toasties** the cheap one. In summer the tables spread into a sand-covered area in the middle of the courtyard, and unlike most yards in this guide, none of them belong to a single venue.
 
 **Bernie Spain Gardens** sits immediately next door between the Oxo Tower and the wharf — a riverside park laid out in the 1980s across two halves of Upper Ground, and the obvious place to take food you bought, not food you sat down for.
 
@@ -260,13 +354,22 @@ A low-rise courtyard of independent shops, galleries and small kitchens set back
 
 ### Camden Market Hawley Wharf
 
+*£–££ · Camden Town · 4 min from Camden Town · [Camden Market Hawley Wharf](https://camdenmarket.com/journal/camden-market-hawley-wharf)*
+
+```venue-card
+What to eat: Food courts, taken out to the canal
+Price: £–££
+Shelter: Food courts covered, canal side open
+Good to know: Step-free, with a Changing Places facility
+Where: 4 min from Camden Town
+Button: Visit the website | https://camdenmarket.com/journal/camden-market-hawley-wharf
+```
+
 ![Outdoor tables under brick railway arches at Hawley Wharf in Camden, with a brewery tap room and beer hall behind and overhead railway wires above](../../assets/articles/eat-outside-london/camden-hawley-wharf.jpg)
 
 *Hawley Wharf, Camden.*
 
-*£–££ · Camden Town · 4 min from Camden Town · [Camden Market Hawley Wharf](https://camdenmarket.com/journal/camden-market-hawley-wharf)*
-
-The newest part of Camden Market, reopened in stages from 2021 into restored railway arches and waterside halls on the edge of the Regent's Canal. **The food courts themselves are covered**, and Hawley Wharf stands apart from the rest of Camden Market for its position on the water. The canal-side spaces and rooftops around the halls are the outdoor half, and they are where to take the food. It is also the accessible corner of Camden Market: step-free throughout, with a Changing Places facility.
+The newest part of Camden Market, reopened in stages from 2021 into restored railway arches and waterside halls on the edge of the Regent's Canal. **The food courts themselves are covered**, and Hawley Wharf stands apart from the rest of Camden Market for its position on the water. The canal-side spaces and rooftops around the halls are the outdoor half, and they are where to take the food. It is also the accessible corner of Camden Market.
 
 📍 More in our **[Camden area guide](/articles/camden-area-guide/)**.
 
@@ -280,13 +383,33 @@ The newest part of Camden Market, reopened in stages from 2021 into restored rai
 
 *£ · London Bridge · 1 min from London Bridge · Wed 5–10.30pm, Thu–Fri 4–11pm, Sat noon–11pm · [Vinegar Yard](https://www.vinegaryard.london/)*
 
+```venue-card
+What to eat: Street food traders and bars
+Price: £
+Opening times: Wed 5–10.30pm, Thu–Fri 4–11pm, Sat noon–11pm
+Closed: Sunday, Monday and Tuesday
+In winter: Stretch tents, heaters and an indoor space
+Where: 1 min from London Bridge
+Button: Visit the website | https://www.vinegaryard.london/
+```
+
 A yard of food traders, bars, art and a weekend flea market wedged beside London Bridge station on St Thomas Street. Its own booking notes state the weather risk plainly: from spring, about a third of the outdoor space is under cover; from late autumn most of the site goes under stretch tents; in winter there are heaters, and an indoor space that runs all year.
 
-**The thing that ruins a visit: it is closed Sunday, Monday and Tuesday.** Every other yard on this page trades most days; this one does not.
+Every other yard on this page trades most days; this one does not.
 
 ### Flat Iron Square, Borough
 
 *£ · Borough · 4 min from London Bridge · Mon 4–10pm, Tue noon–11pm, Wed–Sat noon–midnight, Sun noon–8pm · [Flat Iron Square](https://flatironsquare.co.uk/)*
+
+```venue-card
+What to eat: Souvlaki, fried chicken or Neapolitan pizza
+Price: £
+Opening times: Mon 4–10pm, Tue noon–11pm, Wed–Sat noon–midnight, Sun noon–8pm
+In winter: Heated garden
+Good for: Sport on big screens
+Where: Borough · 4 min from London Bridge
+Button: Visit the website | https://flatironsquare.co.uk/
+```
 
 Railway arches off Southwark Street converted into a taproom and a garden, with a handful of resident food traders — flame-grilled Greek souvlaki, buttermilk fried chicken, Neapolitan pizza — and a serious number of screens. The outdoor garden is heated and runs through the winter, and there is a large outdoor screen with heaters above it plus indoor screens for when that fails. It is a sport venue as much as a food one: pick a different night if you want to hear the person opposite you.
 
@@ -294,7 +417,16 @@ Railway arches off Southwark Street converted into a taproom and a garden, with 
 
 *£ · Bermondsey · 8 min from London Bridge · Fri 5.30–9pm, Sat 10am–5pm, Sun 11am–4pm · [Maltby Street Market](https://www.maltbystreetmarket.co.uk/)*
 
-A narrow alley called the Ropewalk running between the brick arches of the 1836 London-to-Greenwich viaduct, strung with flags, with traders down both sides and no roof over any of it. Of all the markets on this page it is the one with the least shelter, which cuts both ways. Raclette, confit, bavette steak and tacos are the standing order; the arches either side hold the bars.
+```venue-card
+What to eat: Raclette, confit, bavette steak and tacos
+Price: £
+Opening times: Fri 5.30–9pm, Sat 10am–5pm, Sun 11am–4pm
+Shelter: No roof
+Where: Bermondsey · 8 min from London Bridge
+Button: Visit the website | https://www.maltbystreetmarket.co.uk/
+```
+
+A narrow alley called the Ropewalk running between the brick arches of the 1836 London-to-Greenwich viaduct, strung with flags, with traders down both sides and no roof over any of it. Of all the markets on this page it is the one with the least shelter, which cuts both ways. The arches either side hold the bars.
 
 **Weekends only**, apart from the summer Friday evenings, and it is small enough that turning up at 1pm on a Saturday means queuing.
 
@@ -304,20 +436,46 @@ A narrow alley called the Ropewalk running between the brick arches of the 1836 
 
 *£ · Brixton · 3 min from Brixton · free entry · [Pop Brixton](https://www.popbrixton.org/)*
 
-Shipping containers stacked two high on Brixton Station Road, opened in 2015 on council land, filled with independent kitchens and bars around an open yard. It trades all year: open-air through the summer, weather-proofed to keep people warm and dry in winter. Free to walk in, and the traders change often enough that naming them dates quickly — go and read the boards.
+```venue-card
+What to eat: Whatever the traders' boards list that day
+Price: £
+Shelter: Open-air in summer, weather-proofed in winter
+Where: 3 min from Brixton
+Booking: free
+Button: Visit the website | https://www.popbrixton.org/
+```
+
+Shipping containers stacked two high on Brixton Station Road, opened in 2015 on council land, filled with independent kitchens and bars around an open yard. It trades all year, and the traders change often.
 
 ### Mercato Metropolitano, Elephant & Castle
 
 *£ · Elephant & Castle · 5 min from Elephant & Castle · [Mercato Metropolitano](https://mercatometropolitano.com/locations/elephant-and-castle/)*
 
-Seventeen thousand square feet of former paper factory on Newington Causeway with more than forty independent traders. The reason it belongs here rather than in the covered list is that it is both: indoor warehouses with sheltered dining, and an outdoor piazza and garden area with its own bars and seating. On a warm evening the outside fills first.
+```venue-card
+What to eat: More than forty independent traders
+Price: £
+Shelter: Indoor warehouses, outdoor piazza and garden
+Where: Newington Causeway · 5 min from Elephant & Castle
+Button: Visit the website | https://mercatometropolitano.com/locations/elephant-and-castle/
+```
+
+Seventeen thousand square feet of former paper factory. The reason it belongs here rather than in the covered list is that it is both: indoor warehouses with sheltered dining, and an outdoor piazza and garden area with its own bars and seating. On a warm evening the outside fills first.
 
 ### Frank's Café, Peckham
 
 *£ · Peckham · 5 min from Peckham Rye · mid-May to mid-September, Wed–Sun 11am–11pm · [Bold Tendencies](https://boldtendencies.com/franks-cafe/)*
 
-The top of the multi-storey car park at 95a Rye Lane, floors seven to ten, run by the Bold Tendencies arts organisation. Frank's opened in 2009, designed by Practice Architecture, and it is nothing but a bar and some benches on a roof — and it needs nothing more, because the view runs from the London Eye across to the O2 and Crystal Palace. Entry is first come, first served, so arrive early on a clear evening.
+```venue-card
+What to do: Drink with a view from the London Eye to Crystal Palace
+Price: £
+Opening times: Mid-May to mid-September, Wed–Sun 11am–11pm
+Best time: Early, on a clear evening
+Where: 95a Rye Lane, floors seven to ten · 5 min from Peckham Rye
+Booking: nobookings | First come, first served
+Button: Visit the website | https://boldtendencies.com/franks-cafe/
+```
 
+The top of a multi-storey car park, run by the Bold Tendencies arts organisation. Frank's opened in 2009, designed by Practice Architecture, and it is nothing but a bar and some benches on a roof — and it needs nothing more, because the view runs from the London Eye across to the O2 and Crystal Palace.
 
 📍 More in our **[Peckham area guide](/articles/peckham-area-guide/)**.
 
