@@ -964,7 +964,7 @@ The **Middle Eastern breakfast** is feta, a fried egg, chopped salad and pita. A
 
 #### Pubs and odd hours
 
-* **Wetherspoons**: a cooked breakfast for a few pounds, from 8am until noon. Three are in notable buildings: **The Crosse Keys** (a 1913 banking hall, open from 8am on weekdays), **Hamilton Hall** (the Great Eastern Hotel's former ballroom, open from 7am, 9am on Sunday) and **The Ledger Building** (an 1802 West India Dock office, from 9am).
+* **Wetherspoons**: a cooked breakfast for a few pounds, from 8am until noon. Three are in notable buildings: **The Crosse Keys** (a 1913 banking hall, open from 8am on weekdays), **Hamilton Hall** (the Great Eastern Hotel's former ballroom, open from 7am, 9am on Sunday) and **The Ledger Building** (an early-1800s West India Dock office, from 9am).
 * **Polo Bar**, Liverpool Street — a fry-up at any hour, open 24 hours a day since 1953.
 * **The Attendant**, Fitzrovia — brunch inside a Victorian public lavatory, with the urinals as the counter.
 

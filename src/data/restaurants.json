@@ -5537,7 +5537,7 @@
    "borough": "Hackney",
    "guide": "hackney-area-guide",
    "address": "254 Hackney Rd",
-   "postcode": "E2 7SB",
+   "postcode": "E2 7SJ",
    "lat": 51.530859,
    "lng": -0.069858,
    "station": "Bethnal Green",
@@ -10743,7 +10743,7 @@
    "slug": "the-savoy-tea",
    "name": "The Savoy",
    "cuisine": "British",
-   "style": "Thames Foyer afternoon tea",
+   "style": "Afternoon tea in The Gallery",
    "specialities": [
     "afternoon-tea"
    ],
@@ -10771,7 +10771,7 @@
     "date",
     "families"
    ],
-   "whyGo": "Under the glass cupola of the Thames Foyer, with a pianist, in London's first purpose-built luxury hotel.",
+   "whyGo": "Tea in The Gallery, with sculpted palms and stained glass, in London's first purpose-built luxury hotel.",
    "signals": "3 domains",
    "lists": [
     "afternoon-tea",

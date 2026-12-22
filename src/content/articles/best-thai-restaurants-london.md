@@ -99,6 +99,7 @@ Opening times: Evenings, Mon–Sat 5pm to 10pm
 Good to know: Ask for Thai heat if you mean it
 Where: 314 Uxbridge Road, Shepherd's Bush
 Booking: ahead | Recommended
+Button: Book a table | https://esarnkheaw.com/reservations/
 ```
 
 **Open since 1992 and still run by the Puntar family**, Esarn Kheaw bills itself as London's first Isaan restaurant. It cooks the food of Ubon Ratchathani in north-east Thailand, the region the Puntar family come from.
@@ -121,6 +122,7 @@ Price: £40 to £70 a head
 Good for: Groups, who have their own booking page
 Where: 43a Commercial Street, Spitalfields
 Booking: ahead | Up to six online
+Button: Book a table | https://www.sevenrooms.com/reservations/somsaa?venues=somsaa,kolae
 ```
 
 Regional Thai food, with a daily specials list. The sample menu includes the **seabass**, with Isaan herbs and roasted rice powder, a dry green jungle curry of minced chicken and a venison curry. The same team runs Kolae, and Som Saa reopened after a kitchen fire.
@@ -138,6 +140,7 @@ What to order: Som tam plara, the fermented fish version
 Price: £15 to £35 a head
 Where: The Salutation, 154 King Street
 Booking: ahead | On the pub's site
+Button: Visit the pub's site | https://www.salutationhammersmith.co.uk/
 ```
 
 ![A plate of stir-fried rice noodles with prawns, bean sprouts, egg and crushed peanuts](../../assets/articles/best-thai-restaurants-london/khun-pakin-thai.jpg)
@@ -157,6 +160,7 @@ Price: £15 to £35 a head
 Opening times: Tue–Sun 12pm to 3pm, 6pm to 10.30pm
 Closed: Monday
 Where: 352 King Street, Hammersmith
+Button: Visit the website | https://www.101thaikitchen.uk/
 ```
 
 **Isaan and Southern dishes from one kitchen.** Its site calls it one of the country's oldest Isaan restaurants and the only Southern Thai restaurant in the UK. Ordering from both sides of the menu shows you the difference.
@@ -183,6 +187,7 @@ Price: £15 to £35 a head
 Opening times: Mon–Sat 12pm to 10.30pm, Sun 12pm to 8.30pm
 Where: Centre Point, Borough Yards and Covent Garden
 Booking: ahead | At all three sites
+Button: Book a table | https://www.sevenrooms.com/explore/plazakhaogaengcoventgarden/reservations/create/search
 ```
 
 ![A shared spread of fried eggs, a minced meat stir-fry, a pot of yellow curry, jasmine rice and iced tea on a blue floral cloth](../../assets/articles/best-thai-restaurants-london/plaza-khao-gaeng.jpg)
@@ -203,6 +208,7 @@ Opening times: Tue–Sat 12pm to 3pm and 5pm to 10.30pm, Sun to 10pm
 Closed: Monday
 Where: Unit 7, Montacute Yards, Shoreditch
 Booking: walk-in
+Button: Visit the website | https://singburi.london/
 ```
 
 It moved from Leytonstone to a Shoreditch railway arch in 2025.
@@ -220,6 +226,7 @@ What to order: Crab rice noodle curry
 Price: £15 to £35 a head
 Good to know: Halal menu, changed weekly
 Where: Wimbledon Racquets and Fitness Club
+Button: Visit the website | https://flavourhubb.com/
 ```
 
 **Southern Thai cooked inside a racquets club.** Chef Supanno Yingviriya has roots in Surat Thani, and Time Out's picks are the **curry**, which is canary yellow, beef massaman and house-made roti.
@@ -240,6 +247,7 @@ Price: £40 to £70 a head
 Opening times: Mon–Sat 12pm to 11pm, Sun 12pm to 9pm
 Where: 58 Brewer Street, Soho
 Booking: nobookings | Queue, or leave a number and be texted
+Button: Visit the website | https://www.kilnsoho.com/
 ```
 
 **A Thai grill, seafood and claypot restaurant.** The menu changes often, with grilled meats, salads, curries and stir-fries; Time Out names the **aged cull yaw and cumin skewer** and the **clay-pot glass noodles with Tamworth belly and brown crab** as the dishes that stay.
@@ -256,6 +264,7 @@ Price: Wings £3.90
 Opening times: Mon–Sat 12pm to 11pm, Sun 12pm to 10pm
 Where: 64 Shoreditch High Street
 Booking: ahead | Online
+Button: Book a table | https://www.smokinggoatbar.com/reservations
 ```
 
 **Thai bar and grill, Kiln's Shoreditch cousin** and, per Time Out, brooding, buzzing and bustling.
@@ -275,6 +284,7 @@ Price: £40 to £70 a head
 Good to know: The chicken is halal
 Where: 6 Park Street, Borough
 Booking: walk-in | Or book online
+Button: Visit the website | https://www.kolae.com/
 ```
 
 **Southern Thai grilling from the team behind Som Saa.** Kolae is a cooking style where ingredients are coated in a curry-like coconut marinade and grilled over open flames. Time Out singles out the **chicken**, on a bamboo skewer, and the **grilled mussel skewers with calamansi lime** (£7). Follow them with a Southern curry such as the stonebass gati curry (£18).
@@ -294,6 +304,7 @@ Opening times: Soho Mon–Thu noon to midnight, Fri–Sat to 1am, Sun to 11pm
 Happy hour: From 10pm
 Where: 30 Rupert Street, Soho; 191 Portobello Road, Notting Hill
 Booking: ahead | Up to 12 people, up to three months ahead
+Button: Book a table | https://www.sevenrooms.com/explore/speedboat/reservations/create/search
 ```
 
 ![A metal pot of orange-red soup with prawns, crisp pork belly, a raw egg yolk, lime slices and coriander](../../assets/articles/best-thai-restaurants-london/speedboat-bar.jpg)
@@ -326,6 +337,7 @@ Lunch: From January, Wednesday to Saturday
 Dinner: Tuesday to Saturday
 Where: 22–24 Seymour Place, Marylebone
 Booking: ahead | Online
+Button: Book a table | https://www.sevenrooms.com/explore/anglothai/reservations/create/search/landing
 ```
 
 **The only Michelin-starred Thai restaurant in the UK.** John Chantarasak won the star within three months of opening, in the 2025 Great Britain and Ireland guide.
@@ -349,6 +361,7 @@ Opening times: Wed from 5pm, Thu–Sat from noon, Sun noon to 5pm
 Good for: Vegetarians
 Where: 213 Blenheim Grove, Peckham
 Booking: ahead | Parties under six online
+Button: Book a table | https://krukthai.com/bookings
 ```
 
 Kruk **does not pick a region**: its menu is inspired by Thailand's diverse regions, and Time Out reports a vegetarian counterpart for every dish.
@@ -371,6 +384,7 @@ Price: £40 to £70 a head
 Opening times: Mon–Sat 12pm to 10.30pm, Sun 12pm to 4pm
 Where: 9–10 Market Place, Fitzrovia
 Booking: walk-in | Reserve for weekends and evenings
+Button: Visit the website | https://www.khaosoilondon.com/
 ```
 
 Named for the northern Thai coconut curry noodle it is built around.
@@ -388,6 +402,7 @@ Lunch: Thursday to Saturday
 Dinner: Wednesday to Saturday
 Where: 72 Highbury Park, Highbury
 Booking: ahead | It gets busy
+Button: Visit the website | https://www.faranglondon.co.uk/
 ```
 
 Modern Thai food cooked "for flavour, not authenticity", with seasonal British produce wherever it is better. It began at London street food markets, became a Highbury pop-up in 2016 and has held a **Bib Gourmand every year since 2019**. The menu changes with the seasons.
@@ -403,6 +418,7 @@ Lunch: Friday to Sunday
 Dinner: Tuesday to Saturday
 Good to know: Rice is unlimited
 Where: 168 Bellenden Road, Peckham
+Button: Book a table | https://www.sevenrooms.com/explore/thebeggingbowl/reservations/create/search/
 ```
 
 ![A whole fried fish under coriander, shredded ginger and sliced shallots in a dark sauce, on a blue and white plate](../../assets/articles/best-thai-restaurants-london/the-begging-bowl.jpg)
@@ -419,6 +435,7 @@ What to order: Fried chicken with Thai seasoning
 Price: £40 to £70 a head
 Opening times: Daily, 7am to 4pm and 5:30pm to midnight
 Where: The Hoxton, Shepherd's Bush
+Button: Book a table | https://www.sevenrooms.com/reservations/chets
 ```
 
 **Thai flavours in an LA-inspired American diner.** The crossover runs to larb-spiced burgers and noodles, alongside a cocktail list.

@@ -22,7 +22,7 @@ faq:
   - q: "Does Wetherspoons have a loyalty card or points scheme?"
     a: "No. The Wetherspoon app orders to your table, pays by card, Apple Pay, Payit or PayPal, reorders a round, and books its hotels. It has no points or rewards."
   - q: "Which London Wetherspoons is worth visiting just for the building?"
-    a: "The Crosse Keys, a marble-columned 1913 banking hall on Gracechurch Street, and Hamilton Hall, the former ballroom of the Great Eastern Hotel at Liverpool Street station. The Ledger Building at Canary Wharf is a Grade I-listed dock office from around 1800."
+    a: "The Crosse Keys, a marble-columned 1913 banking hall on Gracechurch Street, and Hamilton Hall, the former ballroom of the Great Eastern Hotel at Liverpool Street station. The Ledger Building at Canary Wharf is a Grade I-listed dock office from the early 1800s."
   - q: "Do Wetherspoons pubs take table bookings?"
     a: "No. Every branch is walk-in, order at the bar or through the app."
 ---
@@ -72,7 +72,7 @@ Tea and coffee are **£1.89 each**, with free refills all day, every day; decaff
 | **The Crosse Keys** | City, EC3V 0DR | 1999 | HQ of the Hongkong and Shanghai Banking Corporation, opened 1913 |
 | **Hamilton Hall** | Liverpool Street station, EC2M 7PY | 1991 — the chain's first pub in central London and at a station | Ballroom of the Great Eastern Hotel; Grade II listed |
 | **The Liberty Bounds** | Tower Hill, EC3N 4AA | 1999 | Just outside the City's old "liberty" boundary, by the Tower Hill scaffold site |
-| **The Ledger Building** | West India Quay, Canary Wharf, E14 4AL | 2001 | c.1800 dock office that held the West India Docks' ledgers; Grade I listed |
+| **The Ledger Building** | West India Quay, Canary Wharf, E14 4AL | 2001 | Early-1800s dock office that held the West India Docks' ledgers; Grade I listed |
 | **The Rochester Castle** | Stoke Newington, N16 0NY | 1991 | Rebuilt 1801 on a site trading as The Green Dragon since at least 1702 |
 | **The Mossy Well** | Muswell Hill, N10 3SH | 2015 | An Express Dairy tea room from 1900, later licensed premises |
 
