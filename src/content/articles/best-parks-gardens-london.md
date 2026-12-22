@@ -54,27 +54,47 @@ London is nearly half green space. Beyond the famous parks are a bombed Wren chu
 
 *Free · 2,500 acres · free-roaming deer*
 
+```venue-card
+Don't miss: The deer, and the view from Pembroke Lodge
+Price: Free
+Best time: Late April and May for the azaleas
+Size: 2,500 acres, so pick a gate first
+Keep away: 50 metres from the deer
+Where: Richmond, west London
+Button: Read our deer guide | /articles/richmond-park-deer/
+```
+
 The largest of the Royal Parks, with around 600 **free-roaming red and fallow deer**.
 
 For where to look, the autumn rut and the 50-metre rule, see our [guide to the deer in Richmond Park and Bushy Park](/articles/richmond-park-deer/).
 
-The Isabella Plantation, a woodland garden inside the park, peaks with the azaleas in late April and May.
+The azaleas are in the Isabella Plantation, a woodland garden inside the park.
 
 Our [spring blossom guide](/articles/spring-blossom-london/) covers the Isabella Plantation, the cherry trees in the Royal Parks and the wisteria on Hampstead Heath.
 
-**It is big enough to need a plan.** Pick a gate near what you want: Pembroke Lodge for the protected view to St Paul's, Isabella for the planting.
+**It is big enough to need a plan.** Use the gate near Pembroke Lodge for the protected view to St Paul's, or the one near Isabella for the planting.
 
-> ⚠️ **Keep 50 metres from the deer**, especially in the September–November rut and the May–July birthing season.
+> ⚠️ **Take most care around the deer** in the September–November rut and the May–July birthing season.
 
 ### Hampstead Heath
 
 *Free · swimming ponds £5*
 
-Eight hundred acres of wild-feeling ground, with **three bathing ponds** (men's, women's and mixed), a lido and the protected Parliament Hill view south over the City.
+```venue-card
+Don't miss: The Parliament Hill view and Kenwood House
+Price: Free; ponds £5, £3 concessions
+Swimming: Three ponds and a lido
+In winter: The mixed pond closes
+Size: Eight hundred acres
+Where: Hampstead, north London
+Button: See our Heath walk | /articles/hampstead-heath-primrose-hill-walk/
+```
+
+Wild-feeling ground, with **men's, women's and mixed bathing ponds**. The view from Parliament Hill is a protected one, south over the City.
 
 **Kenwood House** at the north end is free and holds a Rembrandt and a Vermeer. Our [Hampstead Heath and Primrose Hill walk](/articles/hampstead-heath-primrose-hill-walk/) takes in Kenwood, the ponds and Parliament Hill in one route.
 
-The ponds cost £5 for an adult (£3 concessions), cashless. The men's and women's ponds stay open through winter; the mixed pond closes for it.
+Payment at the ponds is cashless. The men's and women's ponds stay open through winter.
 
 ![Dense woodland and shrubbery near the Hill Garden and Pergola on Hampstead Heath](../../assets/articles/best-parks-gardens-london/hampstead-heath-woodland.jpg)
 
@@ -82,11 +102,17 @@ The ponds cost £5 for an adult (£3 concessions), cashless. The men's and women
 
 ### Regent's Park
 
-*Free*
+```venue-card
+Don't miss: Queen Mary's Gardens
+Price: Free
+Best time: Early June, for the roses
+Also here: The Open Air Theatre and London Zoo
+Button: See our Regent's Park walk | /articles/regents-park-marylebone-walk/
+```
 
 Formal gardens, the Open Air Theatre, [London Zoo](/articles/london-zoo-guide/) and, at the north end, Primrose Hill for the skyline.
 
-**Queen Mary's Gardens** holds London's largest rose collection, in 85 beds, and peaks in early June.
+**Queen Mary's Gardens** holds London's largest rose collection, in 85 beds.
 
 For a walk through it, our [Regent's Park and Marylebone walking route](/articles/regents-park-marylebone-walk/) crosses from Baker Street past the rose garden and the Nash terraces to Bond Street.
 
@@ -102,9 +128,15 @@ For a walk through it, our [Regent's Park and Marylebone walking route](/article
 
 *Free · 200 acres*
 
-A boating lake, a children's zoo, a **Japanese Peace Pagoda** on the Thames path and a bandstand.
+```venue-card
+Don't miss: The Japanese Peace Pagoda by the Thames
+Price: Free; the children's zoo is ticketed
+Also here: A boating lake and a bandstand
+Size: 200 acres
+Where: Battersea, beside the Thames
+```
 
-The park is free, but **the children's zoo is ticketed**.
+The **Japanese Peace Pagoda** stands on the Thames path.
 
 ---
 
@@ -112,9 +144,19 @@ The park is free, but **the children's zoo is ticketed**.
 
 *Free · London's oldest enclosed royal park*
 
-**183 acres and the oldest enclosed royal park in London**, rising steeply from the Old Royal Naval College to the Observatory on the hill, with a deer herd in The Wilderness.
+```venue-card
+Don't miss: The view from the General Wolfe statue
+Price: Free
+Size: 183 acres
+Opening times: 6am to dusk
+Also here: A deer herd in The Wilderness
+Where: Above the Old Royal Naval College
+Button: See our walk to Greenwich | /articles/canary-wharf-greenwich-walk/
+```
 
-The view from the General Wolfe statue is free and sits outside the Royal Observatory, which has been closed for refurbishment since 2 November 2026. The park is the last stop on our [Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/).
+**The oldest enclosed royal park in London** rises steeply from the Old Royal Naval College to the Observatory on the hill.
+
+The statue sits outside the Royal Observatory, which has been closed for refurbishment since 2 November 2026. The park is the last stop on our [Canary Wharf to Greenwich walk](/articles/canary-wharf-greenwich-walk/).
 
 ![Greenwich Park in spring, looking down the grass slope over the Old Royal Naval College to Canary Wharf and the O2 under a clear blue sky](../../assets/articles/best-parks-gardens-london/greenwich-park-spring.jpg)
 
@@ -123,6 +165,15 @@ The view from the General Wolfe statue is free and sits outside the Royal Observ
 ### Kensington Gardens
 
 *Free · beside Hyde Park*
+
+```venue-card
+Don't miss: The Italian Gardens and the Sunken Garden
+Price: Free
+With children: The Diana Memorial Playground and Round Pond
+Opening times: 6am to dusk
+Where: Beside Hyde Park
+Button: Read our Kensington Palace guide | /articles/kensington-palace-guide/
+```
 
 Quieter and more formal than Hyde Park next door. The **Italian Gardens** are at the Lancaster Gate end, with the Serpentine Galleries, the Albert Memorial and, at the western edge, Kensington Palace, whose gardens and Sunken Garden are free (see our [Kensington Palace guide](/articles/kensington-palace-guide/)).
 
@@ -134,27 +185,40 @@ Quieter and more formal than Hyde Park next door. The **Italian Gardens** are at
 
 *The Serpentine, Kensington Gardens.*
 
-The Round Pond and the Diana Memorial Playground are the family draws.
-
 ### St James's Park
 
 *Free · the pelicans*
 
-Runs from Buckingham Palace to Horse Guards, with a lake of waterfowl and **a resident colony of pelicans**. It is stop seven of eleven on our [Westminster walk](/articles/westminster-walk/), between the Churchill War Rooms and Buckingham Palace.
+```venue-card
+Don't miss: The pelicans, fed at 14:30
+Price: Free
+Best view: From the bridge over the lake
+Opening times: 5am to midnight
+Where: Between Buckingham Palace and Horse Guards
+Button: Read our Buckingham Palace guide | /articles/buckingham-palace-changing-of-the-guard-guide/
+```
+
+The park has a lake of waterfowl and **a resident colony of pelicans**. It is stop seven of eleven on our [Westminster walk](/articles/westminster-walk/), between the Churchill War Rooms and Buckingham Palace.
 
 ![A flowerbed of red and pink tulips and wallflowers in St James's Park](../../assets/articles/best-parks-gardens-london/st-james-park-tulips.jpg)
 
 *Flowerbeds in St James's Park.*
 
-The bridge over the lake gives the postcard view of Buckingham Palace one way and the Horse Guards rooftops the other. The pelicans are fed at 14:30 by Duck Island Cottage; the [Buckingham Palace, Changing of the Guard and St James's Park guide](/articles/buckingham-palace-changing-of-the-guard-guide/) has the details and the guard's schedule.
+The bridge gives the postcard view of Buckingham Palace one way and the Horse Guards rooftops the other. The pelicans are fed by Duck Island Cottage; the [Buckingham Palace, Changing of the Guard and St James's Park guide](/articles/buckingham-palace-changing-of-the-guard-guide/) has the details and the guard's schedule.
 
 ### Crystal Palace Park
 
 *Free · the Victorian dinosaurs*
 
-Two hundred acres in south London built around the **Crystal Palace Dinosaurs** — thirty Victorian sculptures from 1854, the first attempt anywhere to model prehistoric animals at full size.
+```venue-card
+Don't miss: The thirty Victorian dinosaurs
+Price: Free
+Size: Two hundred acres
+Also here: The restored Crystal Palace Subway, on occasional free days
+Where: South London
+```
 
-The restored **Crystal Palace Subway** opens to the public on occasional free days.
+The park is built around the **Crystal Palace Dinosaurs**, sculptures from 1854 that were the first attempt anywhere to model prehistoric animals at full size.
 
 ---
 
@@ -164,9 +228,15 @@ The restored **Crystal Palace Subway** opens to the public on occasional free da
 
 ### Gunnersbury Park, Ealing/Hounslow
 
-*Free*
+```venue-card
+Don't miss: The Gothic Ruins folly and walled garden
+Price: Free
+Size: 186 acres
+Also here: A boating lake
+Where: Ealing/Hounslow
+```
 
-A 186-acre former Rothschild estate, mostly sports pitches and a boating lake. **Head for the old pleasure gardens around the mansion and museum**, where the Gothic Ruins folly, an orangery and a walled kitchen garden survive.
+This is a former Rothschild estate, now mostly sports pitches. **Head for the old pleasure gardens around the mansion and museum**, where an orangery survives as well as the folly and the walled kitchen garden.
 
 ![The small castellated Gothic Ruins folly on a lawn at Gunnersbury Park](../../assets/articles/best-parks-gardens-london/gunnersbury-park-gothic-ruins.jpg)
 
@@ -174,13 +244,20 @@ A 186-acre former Rothschild estate, mostly sports pitches and a boating lake. *
 
 ### St Dunstan in the East, City of London
 
-*Free*
+```venue-card
+Don't miss: Trees growing through a Wren church's windows
+Price: Free
+Best time: Early morning
+Busiest: Weekends and good weather, with photographers
+Where: City of London · 5 min from Monument or Tower Hill
+Button: See our City of London walk | /articles/city-of-london-walk/
+```
 
-A **Wren church gutted in the Blitz and left as a shell**, now filled with climbing plants and trees growing through the windows.
+A **Wren church gutted in the Blitz and left as a shell**, now filled with climbing plants.
 
 The City of London opened the ruin as a public garden in 1971. The walls and the steeple still stand.
 
-Expect photographers at weekends and in good weather; early morning is quietest. Monument and Tower Hill are both about five minutes away. It is stop seven of eleven on our [City of London walk](/articles/city-of-london-walk/), between the Monument and All Hallows by the Tower.
+The garden is stop seven of eleven on our [City of London walk](/articles/city-of-london-walk/), between the Monument and All Hallows by the Tower.
 
 ![The Gothic window tracery of St Dunstan in the East standing roofless, with ivy growing over the walls and planting along the base](../../assets/articles/best-parks-gardens-london/st-dunstan-in-the-east.jpg)
 
@@ -188,39 +265,65 @@ Expect photographers at weekends and in good weather; early morning is quietest.
 
 ### Postman's Park, City of London
 
-*Free*
+```venue-card
+Don't miss: The Watts Memorial's ceramic tablets
+Price: Free
+How long: Ten minutes
+Where: City of London · 2 min from St Paul's
+```
 
-A wall of hand-painted ceramic tablets, each recording **an ordinary person who died saving someone else**. It takes ten minutes.
+The tablets are hand-painted, and each records **an ordinary person who died saving someone else**.
 
-It is the **Watts Memorial to Heroic Self-Sacrifice**, opened in 1900. Each tablet gives the name, the date and what happened in a couple of lines. The park is two minutes from St Paul's.
+It is the **Watts Memorial to Heroic Self-Sacrifice**, opened in 1900. Each tablet gives the name, the date and what happened in a couple of lines.
 
 ### Barbican Conservatory, City of London
 
 *Free, but ticketed · selected dates only*
 
-Around **1,500 species of plants and trees**, some rare or endangered in the wild, and a pond of koi and terrapins — grown across 23,000 square feet under a steel and glass roof on Level 3 of the Barbican.
+```venue-card
+Don't miss: The pond of koi and terrapins
+Price: Free, with a ticket
+Opening days: Selected dates only
+Bags: No large bags, prams or buggies
+Where: Level 3 of the Barbican
+Booking: ahead | Online from 9.30am on each open day
+```
 
-> ⚠️ **It is free, but you still need a ticket, and turning up does not work.** The Conservatory opens on **selected dates only** — it is closed on any date not listed — and **a limited number of day tickets are released online from 9.30am on each open day**, for timed entry slots. Check the Barbican's own listing for the dates, then book.
+Around **1,500 species of plants and trees**, some rare or endangered in the wild, grow across 23,000 square feet under a steel and glass roof.
 
-**Two practical things.** **Large bags, luggage, prams and buggies are not allowed**, and there is nowhere to leave them. And there are **steps in parts of the Conservatory**, so wheelchair access is limited. Guide dogs are welcome; other dogs are not.
+> ⚠️ **Turning up without a ticket does not work.** The Conservatory is closed on any date not listed, and **the day tickets are limited**, for timed entry slots. Check the Barbican's own listing for the dates, then book.
+
+**Two practical things.** **There is nowhere to leave luggage, a pram or a buggy**, and none of them is allowed in. And there are **steps in parts of the Conservatory**, so wheelchair access is limited. Guide dogs are welcome; other dogs are not.
 
 ### Crystal Palace Dinosaurs
 
-*Free*
+```venue-card
+Don't miss: The Iguanodon with a spike on its nose
+Price: Free
+Opening times: Whenever the park is open
+Where: Crystal Palace Park · Crystal Palace station
+```
 
 Built in **1854, the first dinosaur sculptures ever made anywhere**, before anyone knew what dinosaurs actually looked like.
 
-They were made by **Benjamin Waterhouse Hawkins working with Richard Owen**, the anatomist who coined the word dinosaur, five years before Darwin's *Origin of Species*. The Iguanodon wears its thumb spike on its nose.
+They were made by **Benjamin Waterhouse Hawkins working with Richard Owen**, the anatomist who coined the word dinosaur, five years before Darwin's *Origin of Species*. The spike on the Iguanodon's nose belongs on its thumb.
 
-Grade I listed, spread across islands in the lake, and free to walk round whenever the park is open. Crystal Palace station sits at the top of the park.
+They are Grade I listed and spread across islands in the lake. Crystal Palace station sits at the top of the park.
 
 ### Camley Street Natural Park, King's Cross
 
-*Free*
+```venue-card
+Don't miss: Reedbed, pond and woodland by the canal
+Price: Free
+Also here: A visitor centre and a cafe
+Size: Two acres
+Where: 5 min from King's Cross station
+Button: See our canal walk | /articles/kings-cross-camden-canal-walk/
+```
 
-Two acres of reedbed, pond and woodland on a former coal yard beside the Regent's Canal, run by the **London Wildlife Trust** and opened in 1985.
+The reserve is on a former coal yard beside the Regent's Canal. It is run by the **London Wildlife Trust** and opened in 1985.
 
-There is a visitor centre and a cafe, five minutes from King's Cross station, and the train sheds sit directly behind the reserve. It is stop three of ten on our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/).
+The train sheds sit directly behind it. It is stop three of ten on our [King's Cross to Camden canal walk](/articles/kings-cross-camden-canal-walk/).
 
 ---
 
@@ -232,7 +335,16 @@ There is a visitor centre and a cafe, five minutes from King's Cross station, an
 
 *About £22 · £10 on Tuesdays until 29 December 2026 · a UNESCO World Heritage Site*
 
-Three hundred acres of botanic garden with the Victorian Palm House, the Temperate House and a **treetop walkway eighteen metres up**. Allow a half-day.
+```venue-card
+Don't miss: The Palm House and the treetop walkway
+Price: About £22; £10 on Tuesdays until 29 December 2026
+How long: Half a day
+Size: Three hundred acres
+Status: A UNESCO World Heritage Site
+Where: Kew, west London
+```
+
+The botanic garden has two great glasshouses, the Victorian Palm House and the Temperate House, and the **treetop walkway is eighteen metres up**.
 
 ![The curved glass and iron Palm House at Kew Gardens, framed by lawns and formal flowerbeds](../../assets/articles/best-parks-gardens-london/kew-palm-house.jpg)
 
@@ -240,23 +352,35 @@ Three hundred acres of botanic garden with the Victorian Palm House, the Tempera
 
 ### Chelsea Physic Garden
 
-*From £13.50*
+```venue-card
+Don't miss: 5,000 medicinal plants behind a high wall
+Price: From £13.50
+How long: A couple of hours
+Opening days: Seasonal, so check first
+Where: On the Embankment
+Button: See our Chelsea walk | /articles/chelsea-belgravia-plaques-walk/
+```
 
 ![A spiral of rusted steel bands engraved with names, wound around a small tree at the Chelsea Physic Garden, with autumn borders of purple monkshood and verbena in front and a red-brick house beyond the wall](../../assets/articles/best-parks-gardens-london/chelsea-physic-garden.jpg)
 
 *Chelsea Physic Garden.*
 
-Founded by the Apothecaries in **1673 to grow medicinal plants**, and still growing 5,000 of them behind a high wall on the Embankment. It is the oldest botanic garden in London.
+Founded by the Apothecaries in **1673 to grow medicinal plants**, which it still does. It is the oldest botanic garden in London.
 
 The walls and the river keep it warm enough for olives, grapefruit and pomegranates to fruit outdoors.
 
-It is small - a couple of hours is plenty - and **opening is seasonal**, so check before travelling. It is stop three of eleven on our [Chelsea and Belgravia plaques walk](/articles/chelsea-belgravia-plaques-walk/).
+It is small, and it is stop three of eleven on our [Chelsea and Belgravia plaques walk](/articles/chelsea-belgravia-plaques-walk/).
 
 ### WWT London Wetland Centre, Barnes
 
-*£17.10 adult, £18.85 with Gift Aid*
+```venue-card
+Don't miss: Kingfishers, otters and rare wildfowl
+Price: £17.10 adult, £18.85 with Gift Aid
+Size: 105 acres
+Where: Barnes · twenty minutes from Hammersmith
+```
 
-**105 acres built on four disused Victorian reservoirs** — kingfishers, otters and rare wildfowl, twenty minutes from Hammersmith.
+**The centre was built on four disused Victorian reservoirs.**
 
 ---
 
