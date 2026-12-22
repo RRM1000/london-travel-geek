@@ -87,6 +87,15 @@ Cabaret runs on short leases, small rooms and thin margins; the closed venues ar
 
 ### Bethnal Green Working Men's Club
 
+```venue-card
+What it is: Burlesque and queer performance
+How to pay: On the door
+Seats: Standing
+Season: Closes for the summer
+Where: 42–46 Pollard Row, E2 6NB · Bethnal Green
+Booking: walk-in
+```
+
 ![Bethnal Green Working Men's Club in London](../../assets/articles/best-cabaret-london/bethnal-green-working-mens-club.jpg)
 
 *Bethnal Green Working Men's Club.*
@@ -99,7 +108,7 @@ The building is owned collectively by the original working men's club members, a
 
 Listing and ACV status slow a sale; they do not stop one.
 
-The night is small and standing, built on bills of acts rather than one show. Pay on the door. It **closes for the summer**, so check the calendar before travelling.
+The night is small, and built on bills of acts rather than one show. Check the calendar before travelling.
 
 ---
 
@@ -109,6 +118,16 @@ Seated, ticketed, and built for watching turns rather than dancing.
 
 ### Crazy Coqs, Brasserie Zédel
 
+```venue-card
+What it is: Art Deco cabaret and jazz room
+Price: £37.50 for The Black Cat Cabaret
+Late show: 9.15pm
+Food and drink: Drinks and snacks; dinner is upstairs
+Seats: Small tables
+Where: 20 Sherwood Street, W1F 7ED · Piccadilly Circus
+Booking: ticket | Email about seating and age limits
+```
+
 ![Crazy Coqs in London](../../assets/articles/best-cabaret-london/crazy-coqs.jpg)
 
 *Crazy Coqs.*
@@ -117,13 +136,23 @@ Seated, ticketed, and built for watching turns rather than dancing.
 
 **An Art Deco basement under Brasserie Zédel that books international names**: Ann Hampton Callaway and George Salazar have both played it.
 
-It is seated at small tables, with cocktails, wine, champagne and snacks served before and during. **There is no dinner in the room**: you eat in the brasserie upstairs before or after. The bill changes nearly nightly across cabaret, jazz, comedy, magic, musical theatre and spoken word, with residencies returning on fixed dates — The Black Cat Cabaret and The Cocoa Butter Club's Black Burlesque Revue among them. Box office opens daily from 3pm and the late cabaret slot runs at 9.15pm.
+Cocktails, wine, champagne and snacks are served before and during. **There is no dinner in the room**: you eat in the brasserie before or after. The bill changes nearly nightly across cabaret, jazz, comedy, magic, musical theatre and spoken word, with residencies returning on fixed dates — The Black Cat Cabaret and The Cocoa Butter Club's Black Burlesque Revue among them. The box office opens daily from 3pm.
 
 **This is a listening room, not a party.** If you want to talk through the act, go somewhere else.
 
-The Black Cat Cabaret is £37.50 full price through the venue's own ticketing system. Email the venue about age restrictions. The room is wheelchair accessible; give advance notice and email seating requests.
+The Black Cat Cabaret price is the full price through the venue's own ticketing system. The room is wheelchair accessible; give advance notice.
 
 ### Underbelly Boulevard Soho
+
+```venue-card
+What it is: Cabaret and variety theatre, 192 seats
+Price: From £16; Christmas show £35 to £50
+Ages: Vary by show; 16 and over at Christmas
+Step-free: Yes, throughout
+Where: 6 Walker's Court, W1F 0BT · Leicester Square
+Booking: ticket
+Button: Book the Christmas show | https://underbellyboulevard.com/tickets/sophies-surprise-christmas-party/
+```
 
 ![Underbelly Boulevard Soho in London](../../assets/articles/best-cabaret-london/underbelly-boulevard-soho.jpg)
 
@@ -131,15 +160,24 @@ The Black Cat Cabaret is £37.50 full price through the venue's own ticketing sy
 
 *6 Walker's Court, W1F 0BT · Tottenham Court Road, Leicester Square · seated*
 
-**The former Boulevard Theatre, now a 192-seat main house with a bar and a studio alongside it**, programmed like a year-round Edinburgh Fringe venue.
+**The former Boulevard Theatre, with a bar and a studio alongside the main house**, programmed like a year-round Edinburgh Fringe venue.
 
-Runs go from a single night to three months, several shows a night, and the programme is booked through **10 January 2027**. Fringe transfers start at **£16**, and the Christmas show — Sophie's Surprise Christmas Party, 13 November to 10 January — is **£35 in the stalls and £50 ringside**, where the ringside price includes front-row seats and complimentary fizz. It runs 90 minutes with a 20-minute interval, and the 9.30pm "Sophie's Lates" run 70 minutes straight through. A separate bar programme — Bar Burlesque, Bar Jams, Bar Icons, Bar Sounds — runs alongside the theatre.
+Runs go from a single night to three months, several shows a night, and the programme is booked through **10 January 2027**. The cheapest seats are for Fringe transfers, and the Christmas show — Sophie's Surprise Christmas Party, 13 November to 10 January — is **£35 in the stalls and £50 ringside**, where the ringside price includes front-row seats and complimentary fizz. It runs 90 minutes with a 20-minute interval, and the 9.30pm "Sophie's Lates" run 70 minutes straight through. A separate bar programme — Bar Burlesque, Bar Jams, Bar Icons, Bar Sounds — runs alongside the theatre.
 
 **Group discounts:** £2 off per ticket for five or more with the code FESTFRIENDS, and 15% off for ten or more.
 
-Access: **wheelchair accessible throughout, step-free entry, accessible toilets on the first and second floors** with fixed and drop-down rails, and accessible seating on request. **Age limits vary by show rather than being set venue-wide**, so check the individual listing; Sophie's Surprise Christmas Party is 16 and over, from £30 including the booking fee. [Book via Underbelly](https://underbellyboulevard.com/tickets/sophies-surprise-christmas-party/).
+Access: **wheelchair accessible throughout, with accessible toilets on the first and second floors** that have fixed and drop-down rails, and accessible seating on request. **Age limits vary by show rather than being set venue-wide**, so check the individual listing. Sophie's Surprise Christmas Party starts at £30 including the booking fee.
 
 ### Soho Theatre
+
+```venue-card
+What it is: Cabaret, drag and comedy
+Price: £16 to £20 for cabaret and variety
+Late show: 9.15pm in Soho Downstairs
+Food and drink: Drinks served, no dinner
+Where: 21 Dean Street, W1D 3NE · Tottenham Court Road
+Booking: ticket
+```
 
 ![Soho Theatre in London](../../assets/articles/best-cabaret-london/soho-theatre.jpg)
 
@@ -149,11 +187,19 @@ Access: **wheelchair accessible throughout, step-free entry, accessible toilets 
 
 **Drag and cabaret acts often play here before a West End run**, and roughly 49 shows are on sale at any one time.
 
-There are three spaces, and the cabaret room is **Soho Downstairs**, with late slots at 9.15pm. Seated, drinks served, no dinner. Runs are short, from a single night up to a fortnight.
+There are three seated spaces, and the cabaret room is **Soho Downstairs**. Runs are short, from a single night up to a fortnight.
 
-**Cabaret and variety tickets run from £16 to £20.** Access provision is strong and clearly stated: **audio-described, BSL, captioned and relaxed performances** are all offered across the programme.
+Access provision is strong and clearly stated: **audio-described, BSL, captioned and relaxed performances** are all offered across the programme.
 
 ### Soho Theatre Walthamstow
+
+```venue-card
+What it is: Variety in a restored 1930s cinema
+Price: From £20.50; varies by show
+Seats: 960
+Where: 186 Hoe Street, E17 4QH · Walthamstow Central
+Booking: ticket
+```
 
 ![Soho Theatre Walthamstow in London](../../assets/articles/best-cabaret-london/soho-theatre-walthamstow.jpg)
 
@@ -161,29 +207,46 @@ There are three spaces, and the cabaret room is **Soho Downstairs**, with late s
 
 *186 Hoe Street, E17 4QH · Walthamstow Central · seated*
 
-**A 960-seat variety house outside the centre.**
+It opened on **1 May 2025** in the restored 1930s Granada — later the MGM, the ABC and the EMD — a Grade II* listed cinema that sat empty for twenty years before a **£30m restoration**. It is far bigger than Dean Street, and the programme runs to comedy, cabaret, theatre, music, talks and podcasts, with dedicated South Asian heritage and LGBTQ+ strands.
 
-It opened on **1 May 2025** in the restored 1930s Granada — later the MGM, the ABC and the EMD — a Grade II* listed cinema that sat empty for twenty years before a **£30m restoration**. It seats **960**, far bigger than Dean Street, and the programme runs to comedy, cabaret, theatre, music, talks and podcasts, with dedicated South Asian heritage and LGBTQ+ strands.
-
-Ticket prices vary by show. The same access provision as Dean Street applies — **audio-described, BSL, captioned and relaxed performances**.
+The same access provision as Dean Street applies — **audio-described, BSL, captioned and relaxed performances**.
 
 ### The Phoenix Arts Club
 
 *1 Phoenix Street, WC2H 8BU · Tottenham Court Road · seated*
 
+```venue-card
+What it is: A nightly bill of drag, burlesque and comedy
+Price: From £15
+Doors: 9pm
+Afterwards: A late-night cocktail bar
+Where: 1 Phoenix Street, WC2H 8BU · Tottenham Court Road
+Booking: ticket | Non-members get in with a show ticket
+```
+
 **The theatre industry's own after-hours club.**
 
-It is a basement club under the Phoenix Theatre, now advertising "35+ years," and the format is a **multi-act bill rather than a single show** — drag, musical theatre, burlesque, aerial and comedy, with changing line-ups nightly. **Doors are at 9pm**, and a late-night cocktail bar carries on afterwards, which is what separates it from a theatre that closes when the curtain falls.
+It is a basement club under the Phoenix Theatre, now advertising "35+ years," and the format is a **multi-act bill rather than a single show** — drag, musical theatre, burlesque, aerial and comedy, with changing line-ups nightly. The bar carries on after the show, which is what separates it from a theatre that closes when the curtain falls.
 
 ![A performer in a leopard-print gown and wide brimmed hat lit by pink and purple spotlights on the small stage at the Phoenix Arts Club, with an audience seated at tables a few feet away](../../assets/articles/best-cabaret-london/phoenix-arts-club.jpg)
 
 *Photo: The Phoenix Arts Club.*
 
-**Show tickets start at £15.** Annual membership starts at £150, but you do not need it: **non-members can buy a show ticket and receive temporary membership for that night**.
+Annual membership starts at £150, but you do not need it: **non-members can buy a show ticket and receive temporary membership for that night**.
 
 It is a basement under a listed theatre, so ring ahead if steps are a problem.
 
 ### CellarDoor
+
+```venue-card
+What it is: A tiny bar with cabaret, in an old lavatory
+Price: No door charge
+Live acts: Every evening from 9pm
+Opening times: 4pm to 1am daily
+Happy hour: 2-for-1 every day before 8pm
+Where: Zero Aldwych, WC2R 0HS · Temple
+Booking: walk-in | Tables reserved for groups of up to six
+```
 
 ![CellarDoor in London](../../assets/articles/best-cabaret-london/cellardoor.jpg)
 
@@ -193,9 +256,9 @@ It is a basement under a listed theatre, so ring ahead if steps are a problem.
 
 **A converted Victorian public lavatory that seats a couple of dozen people, and the only free live cabaret in this guide.**
 
-There is **no door charge at all** and walk-ins are welcome. **Live acts run every evening from 9pm.** The venue calls itself "Covent Garden's smallest bar", and you watch acts from a few feet away.
+The venue calls itself "Covent Garden's smallest bar", and you watch acts from a few feet away.
 
-It opens from **4pm daily and closes at 1am every night**, occasionally from 2pm at weekends for one-off events. **Table reservations are taken for groups of up to six.** There is **2-for-1 on selected cocktails, bubbles and beer every day before 8pm**.
+It occasionally opens at 2pm at weekends for one-off events. The **2-for-1 covers selected cocktails, bubbles and beer**.
 
 It is a basement conversion reached by stairs, so step-free access is unlikely.
 
@@ -209,19 +272,34 @@ Rooms where the building is the draw.
 
 ### The Clapham Grand
 
+```venue-card
+What it is: Drag, cabaret and variety theatre
+Seats: Seated and standing; 1,250 capacity
+Ages: Vary by show
+Step-free: Ground floor only
+Where: 21–25 St John's Hill, SW11 1TT · Clapham Junction
+Booking: ticket
+```
+
 ![The Clapham Grand in London](../../assets/articles/best-cabaret-london/the-clapham-grand.jpg)
 
 *The Clapham Grand.*
 
 *21–25 St John's Hill, SW11 1TT · Clapham Junction · seated and standing*
 
-**A 1,250-capacity Edwardian variety house.**
+It is a restored Edwardian variety house from 1900 on several levels, and it runs a dedicated **Drag & Cabaret strand**, including Riot Cabaret Wrestling (Jingle Bell Brawl on Tuesday 15 December 2026, doors 6.30pm), alongside Bongo's Bingo, club nights, comedy and podcasts.
 
-It is a restored variety house from 1900 on several levels, with a mix of seated and standing space, and it runs a dedicated **Drag & Cabaret strand**, including Riot Cabaret Wrestling (Jingle Bell Brawl on Tuesday 15 December 2026, doors 6.30pm), alongside Bongo's Bingo, club nights, comedy and podcasts.
-
-**Check access before booking.** The ground floor is wheelchair accessible, but the **Circle and Balcony are three flights up and the Upper Circle is eight flights to the fifth floor — none of it wheelchair accessible.** Personal assistant tickets and accessible seating go through the venue's access email rather than general sale. **Age limits vary show by show.**
+**Check access before booking.** The ground floor is wheelchair accessible, but the **Circle and Balcony are three flights up and the Upper Circle is eight flights to the fifth floor — none of it wheelchair accessible.** Personal assistant tickets and accessible seating go through the venue's access email rather than general sale.
 
 ### Wilton's Music Hall
+
+```venue-card
+What it is: The oldest surviving grand music hall
+What's on: Mostly theatre and opera, some cabaret
+Seats: Seated
+Where: Graces Alley, E1 8JB · Tower Hill or Shadwell
+Booking: ahead | Its shows sell out
+```
 
 ![Wilton's Music Hall in London](../../assets/articles/best-cabaret-london/wiltons-music-hall.jpg)
 
@@ -229,13 +307,19 @@ It is a restored variety house from 1900 on several levels, with a mix of seated
 
 *Graces Alley, E1 8JB · Tower Hill, Shadwell, Aldgate East · seated*
 
-**The oldest surviving grand music hall in the world.**
+**No older grand music hall survives anywhere in the world.** Aldgate East is a third station within reach.
 
 The important distinction, and the one that catches people out: **Wilton's programmes cabaret rather than being a cabaret room.** Its own categories include Cabaret, Music Hall, Musical Theatre and Comedy, but the programme is mostly theatre and opera. Turn up expecting a variety bill on a random Tuesday and you may get a play.
 
-**Its shows sell out**, so book well ahead.
-
 ### Hoxton Hall
+
+```venue-card
+What it is: A Victorian music hall with its original galleries
+What's on: Cabaret, theatre, musicals, community events
+Seats: Seated
+Where: 130 Hoxton Street, N1 6SH · Hoxton or Old Street
+Booking: ticket
+```
 
 ![Hoxton Hall in London](../../assets/articles/best-cabaret-london/hoxton-hall.jpg)
 
@@ -243,11 +327,11 @@ The important distinction, and the one that catches people out: **Wilton's progr
 
 *130 Hoxton Street, N1 6SH · Hoxton, Old Street · seated*
 
-**A surviving Victorian saloon-style music hall with its original galleries.**
+**It was built as a saloon-style music hall.**
 
-The programme is mixed, so read the listing rather than the venue name: cabaret nights sit among theatre, musicals and community events.
+The programme is mixed, so read the listing rather than the venue name.
 
-It is a Victorian galleried building, so phone about access before you book.
+Phone about access before you book.
 
 ---
 
@@ -256,6 +340,15 @@ It is a Victorian galleried building, so phone about access before you book.
 Cheap, frequent cabaret.
 
 ### The Divine
+
+```venue-card
+What it is: Drag and queer cabaret
+Price: Free, or £8 to £12 for specials
+Best nights: LIPSYNC1000 Wednesdays, Werk In Progress Tuesdays
+Seats: Standing
+Step-free: The bar only; the stage is down 17 steps
+Where: 33 Stoke Newington Road, N16 8BJ · Dalston Kingsland 5 mins
+```
 
 ![The Divine in London](../../assets/articles/best-cabaret-london/the-divine.jpg)
 
@@ -269,9 +362,19 @@ Cabaret runs on many nights each month. Weekly residencies are **LIPSYNC1000 on 
 
 **Most of it costs nothing. LIPSYNC1000 heats are free to enter and free to watch**, and ticketed specials are £8 early bird or £12 standard. The booking policy is explicitly **non-curated** — new artists can get free space if they are self-sufficient, while established producers negotiate fees or door splits for premium slots.
 
-**Access is partial.** The ground-floor bar is fully wheelchair accessible with street-level entry, a wide main door and a gender-accessible toilet with key access. **The basement performance space is down 17 steps and is not wheelchair accessible.** The venue says it is not fully accessible and is working on it.
+**Access is partial.** The ground-floor bar is fully wheelchair accessible with street-level entry, a wide main door and a gender-accessible toilet with key access. **The basement performance space is not wheelchair accessible.** The venue says it is not fully accessible and is working on it.
 
 ### Royal Vauxhall Tavern
+
+```venue-card
+What it is: Drag and queer cabaret
+Price: £8 plus 90p fee for Sunday Cabaret
+Best night: Sunday, doors 4pm, show 5.45pm to 10pm
+Ages: 18+
+Seats: Standing, very few seats
+Where: 372 Kennington Lane, SE11 5HY · Vauxhall
+Booking: easy | On the door too, unless sold out
+```
 
 ![Royal Vauxhall Tavern in London](../../assets/articles/best-cabaret-london/royal-vauxhall-tavern.jpg)
 
@@ -281,13 +384,22 @@ Cabaret runs on many nights each month. Weekly residencies are **LIPSYNC1000 on 
 
 **The oldest surviving queer venue in London**, Grade II listed, and at £8 the cheapest ticketed cabaret in this guide.
 
-It runs a weekly rhythm rather than a resident show. **Sunday Cabaret is the flagship** — doors 4pm, show from 5.45pm, running to 10pm, with changing hosts, at **£8 plus a 90p booking fee**. **Thursdays are the big ticketed slot**, where **David Hoyle's Almanac runs monthly at £13** plus fee across eleven shows in 2026. Fridays and Saturdays are club nights — Cheer Up, Honcho, BeefMince, Push The Button, Dandy — running 10pm to 3 or 4am, with Saturday afternoon slots like Bingo and Bakes in between.
+It runs a weekly rhythm rather than a resident show. **Sunday Cabaret is the flagship**, with changing hosts. **Thursdays are the big ticketed slot**, where **David Hoyle's Almanac runs monthly at £13** plus fee across eleven shows in 2026. Fridays and Saturdays are club nights — Cheer Up, Honcho, BeefMince, Push The Button, Dandy — running 10pm to 3 or 4am, with Saturday afternoon slots like Bingo and Bakes in between.
 
-**It is almost entirely standing**, with only a very few seats on a first-come basis, and a cloakroom you are expected to use for bags and coats. **Tickets are available on the door from doors-open if the show has not sold out.**
+**The few seats are first come, first served**, and you are expected to use the cloakroom for bags and coats. Tickets on the door go on sale when the doors open.
 
-Access is good: **step-free, wheelchair accessible, and a complimentary ticket for a personal assistant.** The venue asks people to respect it as an LGBTQ+ space and **prohibits hen and stag parties**. **18+.**
+Access is good: **step-free, wheelchair accessible, and a complimentary ticket for a personal assistant.** The venue asks people to respect it as an LGBTQ+ space and **prohibits hen and stag parties**.
 
 ### Halfway II Heaven
+
+```venue-card
+What it is: A pub with a downstairs cabaret room
+Live acts: Cabaret or karaoke seven nights a week
+Opening times: 12:00 to 23:00 daily, later at weekends
+Seats: Standing
+Where: 7 Duncannon Street, WC2N 4JF · Charing Cross
+Booking: nobookings | Nothing is sold in advance
+```
 
 ![Halfway To Heaven in London](../../assets/articles/best-cabaret-london/halfway-ii-heaven.jpg)
 
@@ -295,13 +407,18 @@ Access is good: **step-free, wheelchair accessible, and a complimentary ticket f
 
 *7 Duncannon Street, WC2N 4JF · Charing Cross · standing*
 
-**A pub with a downstairs cabaret room**, running live cabaret or karaoke **seven nights a week**.
-
-The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tuesdays** 8.30–10.30pm; **Miss Penny's Cash, Cards and Cabaret on Wednesdays** 8–10.30pm; alternating **Wheel of Wonder Karaoke with Miss Moppe and Martha D'Arthur Spills The Tea on Thursdays** 8.30–10.30pm; **Friday Follies** 8pm to midnight; **all-day cabaret on Saturdays** from 4.30pm to 12.30am; and **The Sunday Sips** 5–8pm. It has traded under this name since 1991 and opens 12:00 to 23:00 daily.
-
-**Nothing is sold in advance**; it is a walk-in.
+The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tuesdays** 8.30–10.30pm; **Miss Penny's Cash, Cards and Cabaret on Wednesdays** 8–10.30pm; alternating **Wheel of Wonder Karaoke with Miss Moppe and Martha D'Arthur Spills The Tea on Thursdays** 8.30–10.30pm; **Friday Follies** 8pm to midnight; **all-day cabaret on Saturdays** from 4.30pm to 12.30am; and **The Sunday Sips** 5–8pm. It has traded under this name since 1991.
 
 ### Freedom Bar Soho
+
+```venue-card
+What it is: Drag cabaret and DJ bar
+Best night: Monday, for Kinky Kabaret
+Opening times: 4pm to 3am, from 2pm on Saturday
+Ages: Over-21s
+Seats: Standing
+Where: 66 Wardour Street · Piccadilly Circus
+```
 
 ![Freedom Bar in London](../../assets/articles/best-cabaret-london/freedom-bar-soho.jpg)
 
@@ -309,13 +426,19 @@ The week reads: **It's a Knockout on Mondays** 7–10.30pm; **Mother Tucking Tue
 
 *66 Wardour Street, Soho · Piccadilly Circus, Leicester Square · standing · 21+*
 
-**Open until 3am seven nights a week.**
+**Kinky Kabaret** is a hosted show rather than a DJ set. The rest of the week is themed DJ nights: Anthems, High on Heels, Pop, House Party, Fabulous and Soho Sundays, with occasional Live Jam nights featuring live vocals. Leicester Square station is as handy as Piccadilly Circus.
 
-The cabaret night specifically is **Monday, which is Kinky Kabaret** — a hosted show rather than a DJ set. The rest of the week is themed DJ nights: Anthems, High on Heels, Pop, House Party, Fabulous and Soho Sundays, with occasional Live Jam nights featuring live vocals. Saturday is a DJ night, so go on Monday for cabaret.
-
-Hours are 4pm to 3am Monday to Friday and Sunday, and 2pm to 3am on Saturday. **The age limit is over-21s**, which is higher than most of this list and catches people out.
+**The age limit is higher than most of this list** and catches people out.
 
 ### Dalston Superstore
+
+```venue-card
+What it is: Drag brunch and club
+Brunches: Saturdays and Sundays
+Other nights: Club nights, and karaoke on Sundays
+Seats: Seated and standing
+Where: 117 Kingsland High Street, E8 2PB · Dalston Kingsland
+```
 
 ![Dalston Superstore in London](../../assets/articles/best-cabaret-london/dalston-superstore.jpg)
 
@@ -325,7 +448,7 @@ Hours are 4pm to 3am Monday to Friday and Sunday, and 2pm to 3am on Saturday. **
 
 **Drag brunch rather than evening cabaret.**
 
-**Drag brunches run Saturdays and Sundays**, with KHOLE Sundays karaoke alongside them, and the rest of the week is club nights — BodySwap, Happy Endings, Cruise Control. It is a queer bar first and a performance space second, and the brunch is a shorter, brighter version of a drag show than a midnight bill at the RVT.
+The Sunday karaoke is KHOLE Sundays, and the club nights are BodySwap, Happy Endings and Cruise Control. It is a queer bar first and a performance space second, and the brunch is a shorter, brighter version of a drag show than a midnight bill at the RVT.
 
 It sits a two-minute walk from The Divine, which makes the pair of them a straightforward double bill: brunch here, cabaret up the road later.
 
@@ -339,6 +462,16 @@ For jazz suppers, restaurants with a band and drag brunches as well, see [Dinner
 
 ### The London Cabaret Club
 
+```venue-card
+What it is: A themed dinner show and after-party
+Price: £73.09 without food; £134.89 with three courses
+Times: Pre-show 6.30pm, show 7pm
+Ages: 7+
+Dress code: "Smart elegance"
+Where: Victoria House, Bloomsbury Square, WC1B 4DA · Holborn 4 mins
+Booking: ticket
+```
+
 ![The London Cabaret Club in London](../../assets/articles/best-cabaret-london/the-london-cabaret-club.jpg)
 
 *The London Cabaret Club.*
@@ -347,13 +480,22 @@ For jazz suppers, restaurants with a band and drag brunches as well, see [Dinner
 
 **Built around a full themed production rather than a bill of variety turns.**
 
-Shows rotate: current productions include All About Gatsby, A Gatsby Christmas and a one-night Great Gatsby NYE Party on 31 December 2026, with Roxie Rocks Chicago and Copacabana also in the rotation. Pre-show entertainment starts at 6.30pm, the show at 7pm, and an after-party follows. You are seated at tables and the dress code is "smart elegance."
+Shows rotate: current productions include All About Gatsby, A Gatsby Christmas and a one-night Great Gatsby NYE Party on 31 December 2026, with Roxie Rocks Chicago and Copacabana also in the rotation. You are seated at tables.
 
 **Four tiers, all inclusive of fees:** **Silver £73.09** gets a reserved area, the show and the after-party but **no food at all**. **Gold £134.89** adds a premium table and a three-course menu, **Diamond £196.69** adds canapés, a welcome drink and a VIP table, and **Royal Diamond £237.89** adds half a bottle of Moët, cloakroom and petit fours.
 
-**Minimum age 7**, which makes it one of the few cabaret rooms in London that takes children.
+It is one of the few cabaret rooms in London that takes children.
 
 ### London Cabaret Collective: The Scarlet Lotus
+
+```venue-card
+What it is: Dinner cabaret with fire and aerial acts
+Price: £50 with drinks; £89 with three courses
+Times: Thursdays, 6pm to 9pm
+What to eat: European, with Chinese-inspired dishes
+Where: 194 Piccadilly, W1J 9LN · Piccadilly Circus
+Booking: ticket | Ask about the age policy
+```
 
 ![London Cabaret Collective in London](../../assets/articles/best-cabaret-london/london-cabaret-collective-the-scarlet-lotus.jpg)
 
@@ -361,31 +503,47 @@ Shows rotate: current productions include All About Gatsby, A Gatsby Christmas a
 
 *194 Piccadilly, W1J 9LN · Piccadilly Circus · seated*
 
-**Dinner cabaret with circus in it** — fire, burlesque, aerial and acrobatics building to a finale. You arrive to welcome drinks, watch an immersive opening, then eat while the show works around the room. The menu is European with Chinese-inspired dishes, under executive chef Stefano Tortelli.
+**Dinner cabaret with circus in it** — fire, burlesque, aerial and acrobatics building to a finale. You arrive to welcome drinks, watch an immersive opening, then eat while the show works around the room. The executive chef is Stefano Tortelli.
 
-**The Scarlet Lotus runs Thursdays only, 6pm to 9pm**, as a limited seasonal run; the company stages a small number of branded shows in short bursts.
+**The Scarlet Lotus is a limited seasonal run**; the company stages a small number of branded shows in short bursts.
 
 The Scarlet Lotus is **£50 for a Silver drinks table, £89 Platinum with three courses, £149 Diamond with five, and £225 for a seven-course Chef's Table with a four-glass wine flight.** Santa's Secret Cabaret runs in November at £69, £99, £180 and **£360 for the Chef's Table**, then December at £69, £99 and £139, with roaming canapés addable at £40 a head.
-
-The venue is at 194 Piccadilly; ask the collective about its age policy when you book.
 
 ### The Lost Estate: 58th Street
 
 *Peckham — address issued on booking · seated · from £74.85*
 
+```venue-card
+What it is: 1930s New York jazz supper show
+Price: From £74.85; £119.85 with six courses
+Times: Tuesday to Sunday 7pm, with 1pm matinees
+Dress code: Black, white and metallics
+Where: Peckham; address issued on booking
+Booking: ticket
+```
+
 **You can buy a ticket without the dinner and still see the whole show.**
 
-The setting is 1930s New York: **three sets of live jazz** wrapped in theatrical performance and storytelling, with a **six-course period tasting menu** for those who want it. **Experience-only tickets are £74.85 and six-course dining starts at £119.85.** Shows run Tuesday to Sunday at 7pm with 1pm matinees, and there is a dress code — "blacks, whites, and metallics, elevated by satin, silk, sharp suiting."
+The setting is 1930s New York: **three sets of live jazz** wrapped in theatrical performance and storytelling, with a **six-course period tasting menu** for those who want it. The dress code asks for its colours to be "elevated by satin, silk, sharp suiting."
 
 ![The 58th Street room set as a supper club, with a grand piano and drum kit on a low stage, pink shaded table lamps on every table and a lit sign reading 58th Street Country Club behind the bar](../../assets/articles/best-cabaret-london/lost-estate-58th-street.jpg)
 
 *Photo: The Lost Estate.*
 
-**The address is issued to ticket holders.** It is in Peckham, so plan your route home.
+Plan your route home from Peckham.
 
 The same company's **Great Christmas Feast**, its Dickens and *A Christmas Carol* show, runs **6 November to 31 December 2026**, with three courses included in every ticket: Classic Dining from £150, Private Dining from £195 and VIP Dining from £235, plus a £4.85 booking fee.
 
 ### Sarastro
+
+```venue-card
+What it is: A restaurant with live music and opera
+Price: £27.50 for two courses before 6pm
+Best night: Sunday, opera and strings 8–9pm
+Ages: Over-14s from 7pm, Thursday to Saturday
+Where: 126 Drury Lane, WC2B 5SU · Covent Garden or Holborn
+Booking: ahead | Book a table; there is no show ticket
+```
 
 ![Sarastro in London](../../assets/articles/best-cabaret-london/sarastro.jpg)
 
@@ -395,11 +553,11 @@ The same company's **Great Christmas Feast**, its Dickens and *A Christmas Carol
 
 **A restaurant where you book a table rather than a seat.**
 
-**There is no separate entertainment charge**: you pay for dinner and the music happens. The **pre-theatre menu is £27.50 for two courses**, plus £6 for dessert, available daily until 6pm; à la carte runs from Akçaabat köfte at £26.95 to rack of lamb at £37.50. On music nights, tables under six must order at least two courses. The room is done out in opera boxes and the food is Mediterranean with a Turkish accent.
+**There is no separate entertainment charge**: you pay for dinner and the music happens. The two-course price is the **pre-theatre menu**, daily until 6pm, with dessert £6 more; à la carte runs from Akçaabat köfte at £26.95 to rack of lamb at £37.50. On music nights, tables under six must order at least two courses. The room is done out in opera boxes and the food is Mediterranean with a Turkish accent.
 
 **The schedule is published weekly and is worth choosing your night by.** Thursdays alternate piano from 8–10pm with Hot Swing Bohème 8–11.30pm. Fridays alternate a Rat Pack set 8–10pm with Latin 8–11.30pm. Saturdays alternate 70s and 80s hits with ABBA, 8.30–10.30pm. And **Sundays are opera with a string quartet, 8–9pm** — the one to book.
 
-**It is over-14s only from 7pm on Thursday to Saturday**, and the balcony is up a narrow staircase. It also opens for lunch from noon on weekdays through November and December.
+The balcony is up a narrow staircase. It also opens for lunch from noon on weekdays through November and December.
 
 ---
 
@@ -409,19 +567,37 @@ Jazz rooms that cross into cabaret, all seated, all cheaper than the dinner show
 
 ### Ronnie Scott's: The Late Late Show
 
+```venue-card
+What it is: Late jazz, then a DJ
+Price: £12
+Times: Wednesday to Saturday, 11.15pm to around 3am
+Seats: Seated
+Where: 47 Frith Street · Leicester Square or Tottenham Court Road
+Booking: easy | Most tickets are on the door too
+```
+
 ![Ronnie Scott's in London](../../assets/articles/best-cabaret-london/ronnie-scotts-the-late-late-show.jpg)
 
 *Ronnie Scott's.*
 
 *47 Frith Street, Soho · Leicester Square, Tottenham Court Road · seated · £12*
 
-**£12 gets you into Ronnie Scott's**, several times less than the main-room shows in the same building.
+**The main-room shows in the same building cost several times more.**
 
-It runs **Wednesday to Saturday from 11.15pm** through to around 3am, with a DJ playing before and after the live sets, and each night has its own residency. The Friday and Saturday one is the least like straight-ahead jazz — **jazz-funk, soul, R&B and hip hop** — in the same intimate seated club, with the audience metres from the players: the Late Late Show with Future Movers, **to 5 December 2026**, musical director Phil Meadows, with the line-up changing each month. Wednesdays and Thursdays have their own hosts, such as drummer Jamie Murray on Wednesdays.
+A DJ plays before and after the live sets, and each night has its own residency. The Friday and Saturday one is the least like straight-ahead jazz — **jazz-funk, soul, R&B and hip hop** — in the same intimate seated club, with the audience metres from the players: the Late Late Show with Future Movers, **to 5 December 2026**, musical director Phil Meadows, with the line-up changing each month. Wednesdays and Thursdays have their own hosts, such as drummer Jamie Murray on Wednesdays.
 
-**Most tickets are available on the door** if advance sales have gone.
+The tickets on the door are there even if advance sales have gone.
 
 ### PizzaExpress Live: The Pheasantry
+
+```venue-card
+What it is: Supper club, a different act nightly
+Price: £20 to £25, plus your meal
+Times: Doors 6.30pm, show 8pm
+What to eat: PizzaExpress food
+Where: 152 King's Road · Sloane Square or South Kensington
+Booking: ticket
+```
 
 ![PizzaExpress in London](../../assets/articles/best-cabaret-london/pizzaexpress-live-the-pheasantry.jpg)
 
@@ -431,13 +607,23 @@ It runs **Wednesday to Saturday from 11.15pm** through to around 3am, with a DJ 
 
 **Dinner and a full band** in a Grade II listed building on the King's Road, now branded PizzaExpress Live (Chelsea).
 
-**A ticket plus a meal, not a minimum spend.** **Doors 6.30pm, show 8pm** as standard, seated at tables in the basement room, eating PizzaExpress food. Confirmed Chelsea prices from the venue's own listings run **£20 to £25** — the Billy Thompson Dynamo Quartet and The Swing Commanders at £25, Elvira Rey and Vianne at £20 — and across the wider group tickets run £20 to £45.
+**You pay for a ticket plus a meal, not a minimum spend**, and sit at tables in the basement room. The Billy Thompson Dynamo Quartet and The Swing Commanders are £25, and Elvira Rey and Vianne £20; across the wider group tickets run £20 to £45.
 
-There is **a different act every night of the week**: jazz, cabaret, fado, folk and tribute shows.
+The acts cover jazz, cabaret, fado, folk and tribute shows.
 
 **Sister venues:** the PizzaExpress Jazz Club on Dean Street in Soho, PizzaExpress Live in Holborn, and a newer Piano Lounge at Leicester Square.
 
 ### 606 Club
+
+```venue-card
+What it is: Jazz supper club, two sets a night
+Price: £18 Sunday to Thursday, £23 Friday and Saturday
+Sunday lunch: £16, doors 12.30pm
+Doors: 6.30pm, or 7pm Friday and Saturday
+Ages: No limit; under-18s supervised
+Where: 90 Lots Road, SW10 0QD · Imperial Wharf
+Booking: ahead | Recommended; non-members welcome
+```
 
 ![606 Club in London](../../assets/articles/best-cabaret-london/606-club.jpg)
 
@@ -445,11 +631,9 @@ There is **a different act every night of the week**: jazz, cabaret, fado, folk 
 
 *90 Lots Road, Chelsea, SW10 0QD · Imperial Wharf, Fulham Broadway · seated*
 
-**Monday to Thursday and Sunday evening are £18 a head**, doors 6.30pm with two sets from 8pm to 10.30pm. **Friday and Saturday are £23**, doors 7pm with two sets from 9pm to 11.45pm. And **Sunday lunch is £16**, doors 12.30pm with the performance from 1.30pm to 3.30pm. Prices vary occasionally, so check the monthly gig guide.
+**The music runs from 8pm to 10.30pm** Sunday to Thursday, 9pm to 11.45pm on Friday and Saturday, and 1.30pm to 3.30pm at Sunday lunch. Prices vary occasionally, so check the monthly gig guide.
 
-It is a basement room, seated, with à la carte and fixed-price menus, and the format is **two sets rather than one show**. The programme changes nightly across jazz, Latin, soul and groove, with UK-based artists.
-
-**It is not members-only**: non-members are welcome, though booking is recommended. **There is no age limit**, though under-18s must be supervised.
+It is a seated basement room with à la carte and fixed-price menus. Fulham Broadway is the other nearby station. The programme changes nightly across jazz, Latin, soul and groove, with UK-based artists.
 
 ---
 
@@ -461,21 +645,36 @@ Two nightclubs that look like cabaret in photographs.
 
 ### The Box Soho
 
+```venue-card
+What it is: A burlesque nightclub with table service
+Price: Agents quote table minimums from £1,500
+Opening times: Wednesday to Saturday, 11pm to 4am
+Where: 11–12 Walker's Court, W1F 0BS · Piccadilly Circus
+Booking: ahead | A table, not a ticket
+```
+
 ![The Box Soho in London](../../assets/articles/best-cabaret-london/the-box-soho.jpg)
 
 *The Box Soho.*
 
 *11–12 Walker's Court, W1F 0BS · Piccadilly Circus · table service*
 
-**A table-service nightclub.**
-
-It opened on 9 February 2011 and runs **Wednesday to Saturday, 11pm to 4am**, next door to Underbelly Boulevard. The format is a table-service nightclub built around deliberately transgressive burlesque and variety turns — **not seated theatre, and not dinner.** If you are picturing a ticket, a seat and a show with an interval, this is the wrong venue entirely.
+It opened on 9 February 2011, next door to Underbelly Boulevard. The night is built around deliberately transgressive burlesque and variety turns — **not seated theatre, and not dinner.** If you are picturing a ticket, a seat and a show with an interval, this is the wrong venue entirely.
 
 Third-party booking agents quote table minimums of £1,500 for standard and £3,000 for VIP; **these figures come from agents, not from The Box.**
 
 It is included because readers searching for burlesque will find it.
 
 ### Cirque le Soir
+
+```venue-card
+What it is: A nightclub with circus performers
+Opening times: Mon, Wed, Fri and Sat, 11pm to 3.30am
+Ages: 19+ Mon and Wed, 20+ Fri and Sat
+Seats: Standing and table space; no dining
+Where: 15–21 Ganton Street, W1F 9BN · Oxford Circus
+Booking: ahead | Tables by phone or WhatsApp only
+```
 
 ![Cirque le Soir in London](../../assets/articles/best-cabaret-london/cirque-le-soir.jpg)
 
@@ -485,11 +684,9 @@ It is included because readers searching for burlesque will find it.
 
 **A circus-themed nightclub, not a dinner show or a seated performance.**
 
-It runs **Monday, Wednesday, Friday and Saturday, 11pm to 3.30am**, on bottle service and champagne shows, with circus performers appearing between DJ sets. **There is no dining.** Standing and table space only.
+It runs on bottle service and champagne shows, with the performers appearing between DJ sets. Piccadilly Circus is the other nearby station.
 
-**The age limit is the strictest here and unusually specific: 19+ on Mondays and Wednesdays, 20+ on Fridays and Saturdays**, with valid photo ID required. **The door policy is also explicit — "groups must be mixed; all-male groups may be turned away"** — and the dress code is "dress up, show out, get involved."
-
-Table reservations are taken only by phone or WhatsApp.
+**Bring valid photo ID**, because the age limit is enforced by the night. **The door policy is also explicit — "groups must be mixed; all-male groups may be turned away"** — and the dress code is "dress up, show out, get involved."
 
 ---
 
@@ -499,17 +696,46 @@ Table reservations are taken only by phone or WhatsApp.
 
 *ICC Auditorium, ExCeL London · Prince Regent (DLR) · seated · **23, 24, 27 and 28 December 2026***
 
+```venue-card
+What it is: A family circus telling of A Christmas Carol
+Price: Christmas Eve £94.99 or £124.99
+Dates: 23, 24, 27 and 28 December 2026
+Watch out for: Water, strobes and pyrotechnics
+Where: ICC Auditorium, ExCeL · Prince Regent (DLR)
+Booking: ticket | £25 off each for four or more
+Button: See dates and tickets | https://scroogecirque.com/london
+```
+
 **A family show, not a late-night one**: Dickens's *A Christmas Carol* told by an international cast of aerialists, acrobats, fire breathers and a trampoline wall, with a musical-theatre storyline holding it together. The organiser warns of water effects, audience participation, loud noises, strobe lights and pyrotechnics.
 
-**One seat number is drawn at every performance, and its holder wins £1,000 cash on stage** (school matinees excluded). There are seven performances: 6pm on Wednesday 23 December, 11am and 3pm on Thursday 24 December, 1pm and 6pm on Sunday 27 December and 1pm and 5pm on Monday 28 December. Seats are sold in bands; Christmas Eve's Band A is £124.99 and Band B £94.99, each £25 cheaper per ticket for four or more. [Dates and tickets](https://scroogecirque.com/london).
+**One seat number is drawn at every performance, and its holder wins £1,000 cash on stage** (school matinees excluded). There are seven performances: 6pm on Wednesday 23 December, 11am and 3pm on Thursday 24 December, 1pm and 6pm on Sunday 27 December and 1pm and 5pm on Monday 28 December. Seats are sold in bands; Christmas Eve's Band A is £124.99 and Band B £94.99, and the group price comes off each.
 
 ### Cirque Alice
 
 *Royal Festival Hall · Waterloo, Embankment · seated, with on-stage seats · **12 December 2026 – 3 January 2027***
 
-**The European premiere of an acrobatic *Alice in Wonderland*** from the creators of *Circus 1903*: aerialists, contortionists and puppetry, set to reworked classical hits. It runs about two hours and the producers describe it as suitable for all ages. [Dates and tickets](https://www.southbankcentre.co.uk/whats-on/cirque-alice/).
+```venue-card
+What it is: Acrobatic Alice in Wonderland
+Dates: 12 December 2026 – 3 January 2027
+How long: About two hours
+Ages: All, say the producers
+Seats: Seated, some on stage
+Where: Royal Festival Hall · Waterloo or Embankment
+Booking: ticket
+Button: See dates and tickets | https://www.southbankcentre.co.uk/whats-on/cirque-alice/
+```
+
+**The European premiere of an acrobatic *Alice in Wonderland*** from the creators of *Circus 1903*: aerialists, contortionists and puppetry, set to reworked classical hits.
 
 ### The Vaults
+
+```venue-card
+What it is: Immersive shows in railway tunnels
+What's on: Club NVRLND, to 31 January 2027
+Seats: Seated and standing
+Where: Leake Street · 5 min from Waterloo
+Booking: ticket
+```
 
 ![The Vaults in London](../../assets/articles/best-cabaret-london/the-vaults.jpg)
 
@@ -521,13 +747,23 @@ Table reservations are taken only by phone or WhatsApp.
 
 The show worth planning around is **Club NVRLND, running 14 November 2026 to 31 January 2027** — an immersive nightclub musical transferring after a sold-out 2025 Edinburgh run, which turns the venue into Peter Pan's underground nightclub and runs on 2000s anthems.
 
-The tunnels are five minutes from Waterloo; check the specific show, as the range runs from close-up magic to a full club night.
+Check the specific show, as the range runs from close-up magic to a full club night.
 
 ---
 
 ## Called cabaret, but not what you think
 
 ### Cabaret at the Kit Kat Club
+
+```venue-card
+What it is: A musical, staged in the round
+Price: From £37.15
+How long: 2 hours 45 minutes with the interval
+Ages: 13+
+Booking until: 18 September 2027
+Where: Playhouse Theatre · Embankment or Charing Cross
+Booking: ticket
+```
 
 ![Cabaret at the Kit Kat Club in London](../../assets/articles/best-cabaret-london/cabaret-at-the-kit-kat-club.jpg)
 
@@ -537,13 +773,23 @@ The tunnels are five minutes from Waterloo; check the specific show, as the rang
 
 **A musical rather than a variety bill.**
 
-The Playhouse has been reconfigured in the round, with the audience seated as patrons of the Kit Kat Club and **pre-show performance running in the surrounding spaces** before the show proper begins — that pre-show is the immersive part, so arrive early. It runs **2 hours 45 minutes including the interval**, is in its **fifth West End year** and is **booking to 18 September 2027**, with tickets **from £37.15**.
+The Playhouse has been reconfigured in the round, with the audience seated as patrons of the Kit Kat Club and **pre-show performance running in the surrounding spaces** before the show proper begins — that pre-show is the immersive part, so arrive early. It is in its **fifth West End year**. The Playhouse is on Northumberland Avenue.
 
-**Age guidance is 13+** — the production recommends that younger children do not attend, citing adult content, firearms and one sudden loud noise in Act 2.
+**The production recommends that younger children do not attend**, citing adult content, firearms and one sudden loud noise in Act 2.
 
 **There are no accessibility performances scheduled.**
 
 ### Magic Mike Live
+
+```venue-card
+What it is: Dance and variety in a 180-seat theatre
+Price: From £42
+Times: Wed to Sun, up to three shows a day
+Ages: 18+
+Where: Hippodrome Casino, WC2H 7JH · Leicester Square
+Booking: ticket | Use the Hippodrome or an official agent
+Button: Book tickets | https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/
+```
 
 ![The Matcham Room at the Hippodrome Casino, a small galleried theatre with the audience wrapped around a thrust stage](../../assets/articles/best-cabaret-london/magic-mike-live.jpg)
 
@@ -551,9 +797,9 @@ The Playhouse has been reconfigured in the round, with the audience seated as pa
 
 *The Matcham Room, Hippodrome Casino, WC2H 7JH · Leicester Square · seated · 18+*
 
-**A dance and variety show in a 180-seat theatre inside a 24-hour casino.**
+**The casino around the theatre is open 24 hours.**
 
-The show has returned to its home in the Hippodrome's own theatre, and performance times are more frequent than most: **Wednesday 7pm; Thursday and Friday 7pm and 10pm; Saturday 4pm, 7pm and 10pm; Sunday 4pm and 7pm.** Tickets are **from £42** through official theatre channels — third-party agents quote from £62 for the same seats, so **book through the Hippodrome or an official theatre agent** rather than the first result you find. Book on [Ticketmaster](https://theatre.ticketmaster.co.uk/book/1FHAC-magic-mike-live-bp-9/).
+The show has returned to its home in the Hippodrome's own theatre, the Matcham Room, and performance times are more frequent than most: **Wednesday 7pm; Thursday and Friday 7pm and 10pm; Saturday 4pm, 7pm and 10pm; Sunday 4pm and 7pm.** The £42 price is through official theatre channels; third-party agents quote from £62 for the same seats.
 
 ### Three that are not cabaret rooms
 
