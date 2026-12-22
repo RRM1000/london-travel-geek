@@ -39,12 +39,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 > - **On the river:** the **Illuminated River** boat, **Saturdays 9.30pm** from Tower Pier, 50 minutes, **£19.90**, until 8 May 2027; or a [Thames dinner cruise](/articles/thames-dinner-cruises/) at 7.45pm.
 > - **Private:** a black cab night tour for up to six, **£248** per cab, hotel pickup.
 
-**Book a tour direct:**
-
-- **£23** — <a href="https://www.getyourguide.com/activity/-t22275?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">London by night open-top bus tour with a live guide</a> — 90 minutes from Green Park, rated 4.5 from 6,161 reviews (December 2026)
-- **£12.50** — <a href="https://www.getyourguide.com/activity/-t1236950?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">vintage open-top Routemaster night tour</a> — 75 minutes from Trafalgar Square, rated 4.6 from 980 reviews
-- **£19.90** — <a href="https://www.getyourguide.com/activity/-t933492?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Illuminated River boat tour</a> — 50 minutes under nine lit bridges from Tower Pier
-- **£248** — <a href="https://www.getyourguide.com/activity/-t670329?partner_id=WWP7I0R&amp;cmp=london-night-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">private black cab night tour</a> — per cab for up to six, with hotel pickup
+```book-box
+Title: Which night tour to book
+Option: Live guide | See London by Night open-top bus | £23 | 90 minutes from Green Park, at 7.30pm and 9.20pm from October to March. 4.5 from 6,161 reviews. | Check dates | 22275
+Option: Vintage bus | Open-top Routemaster with a live guide | £12.50 | 75 minutes from Trafalgar Square. The Christmas lights tour until 30 December. 4.6 from 980 reviews. | Check dates | 1236950
+Option: By boat | Illuminated River boat tour | £19.90 | 50 minutes under nine lit bridges from Tower Pier. Mostly Saturdays, at 9.30pm. | Check dates | 933492
+Option: Private | Black cab night tour | £248 a cab | Two to three hours for up to six people, with hotel pickup and stops where you choose. | Check dates | 670329
+Note: Prices are for December 2026, per person except the cab. Shared by six, the cab is about £41 each.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="22275" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

@@ -42,6 +42,15 @@ This page lists **every Big Bus stop** and the routes of the other operators, th
 > - **With walking tours:** **Tootbus** at £35.20 includes six of them.
 > - **The free alternative:** **route 11** or **route 24** for £1.85.
 
+```book-box
+Title: Ways to book a tour bus
+Option: With the London Eye | Big Bus, London Eye and a river cruise | From £60 | A 24- or 48-hour bus ticket, Eye entry and a one-way boat. Bought separately the same comes to £65.99. | Check dates | 292175
+Option: Bus only | City Sightseeing hop-on hop-off | From £25 | One day, three routes and 45 stops, with recorded commentary. 4.3 from 8,662 reviews. | Check dates | 400017
+Option: Live guide | Vintage open-top Routemaster | From £30 | One 90-minute loop from Embankment. Not hop-on hop-off. 4.6 from 4,302 reviews. | Check dates | 685713
+Option: Cheapest | Ordinary red buses | £1.85 a ride | Capped at £5.55 a day. Route 11 passes St Paul's, Trafalgar Square and Westminster Abbey. No commentary. | See the routes | #the-routes-worth-riding-and-what-they-pass
+Note: Tour prices are for one adult in September 2026. You reserve the London Eye slot yourself after paying.
+```
+
 ## What they cost
 
 Prices as published by the operators in August 2026; City Sightseeing, the Big Bus London Eye ticket and the two vintage tours are GetYourGuide prices from September 2026.

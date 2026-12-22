@@ -38,11 +38,14 @@ heroImageLicenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
 > - **Value depends on numbers:** £318 is £53 each for six and £159 each for two. For one or two people an [open-top bus](/articles/london-tour-buses-compared/) at about £25 to £35 a head does the same route.
 > - **Book a tour instead of a taxi on the meter:** the tour fixes the price for three or four hours, includes the commentary and lets you leave bags in the cab while you get out at each stop.
 
-**Book a black cab tour:**
-
-- **£318 for up to six** — <a href="https://www.getyourguide.com/activity/-t607903?partner_id=WWP7I0R&amp;cmp=london-black-cab-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Sightseeing Black Cab Tour with hotel pick-up</a>, 3 to 4 hours, up to 50 sights, rated 5.0 from 333 reviews
-- **£310 for up to six** — <a href="https://www.getyourguide.com/activity/-t636293?partner_id=WWP7I0R&amp;cmp=london-black-cab-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Iconic London Taxi Tour in an electric cab with a glass roof</a>, 3 to 8 hours, rated 5.0 from 75 reviews
-- **£318 for up to six** — <a href="https://www.getyourguide.com/activity/-t650718?partner_id=WWP7I0R&amp;cmp=london-black-cab-tours" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Rock 'n' Roll and Beatles Black Cab Tour</a>, Abbey Road Studios and the homes of Hendrix, Jimmy Page and Freddie Mercury, rated 5.0 from 82 reviews
+```book-box
+Title: Which cab tour to book
+Option: The sights | Sightseeing tour with hotel pick-up | £318 a cab | 3 to 4 hours for up to six people, with up to 50 sights and photo stops. 5.0 from 333 reviews. | Check dates | 607903
+Option: Glass roof | Iconic London Taxi Tour | £310 a cab | The same landmarks from an electric cab, 3 to 8 hours, for up to six. 5.0 from 75 reviews. | Check dates | 636293
+Option: Music | Rock 'n' Roll and Beatles tour | £318 a cab | Abbey Road Studios and the homes of Hendrix, Jimmy Page and Freddie Mercury. 5.0 from 82 reviews. | Check dates | 650718
+Option: Shorter and cheaper | Two hours, booked direct | From £185 a cab | Black Taxi Tours of London. You pay the driver on the day. | See the details | #booking-direct-with-black-taxi-tours-of-london
+Note: Prices are per cab in December 2026 and do not include entry tickets. For one or two people, an open-top bus is about £25 to £35 each.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="607903" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

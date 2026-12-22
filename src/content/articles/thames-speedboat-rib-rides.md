@@ -42,6 +42,15 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/4.0/"
 > - **The Thames Barrier, longer:** Thames Rockets' **Thames Barrier Voyage**, 80 minutes from London Eye Pier, from £84.95.
 > - **Who cannot ride:** nobody who is pregnant, and a back complaint rules you out or is advised against.
 
+```book-box
+Title: Which speedboat to book
+Option: Longest | Thames Barrier speedboat tour | From £52.84 | 70 minutes, with the Thames Barrier at the far end. | Check dates | 207834
+Option: Sights and speed | Speedboat sightseeing tour | From £40.70 | 45 minutes on the river. | Check dates | 53075
+Option: Cheapest | Tower RIB Blast | From £26.42 | 20 minutes from Tower Millennium Pier, mostly speed and little commentary. | Check dates | 436030
+Option: Comedian guide | Ultimate London Adventure, booked direct | From £59.95 | 50 minutes from London Eye Pier with Thames Rockets, all ages welcome. | See the details | #thames-rockets
+Note: Prices are for one adult in November 2026. Neither operator carries pregnant passengers.
+```
+
 > ⚠️ **Pregnant passengers cannot ride on either operator, at any stage, and a missed departure is not refunded.** Thames Rockets turns away expectant mothers without exception and asks you to be at the pier 15 minutes before departure. Thames RIB Experience refuses pregnant passengers and anyone with a heart or back complaint, and cannot refund or move a trip you arrive late for.
 
 ## The rides compared

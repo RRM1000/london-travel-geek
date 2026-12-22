@@ -40,12 +40,14 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 > - **For Camden:** a two-hour walk round four music pubs from £22.50, or the London Pub Crawl's Camden night on Fridays and Saturdays.
 > - **Over 18s only, with a physical passport or driving licence.**
 
-**Book a crawl or a pub walk:**
-
-- **£24.66** — <a href="https://www.getyourguide.com/activity/-t40410?partner_id=WWP7I0R&amp;cmp=london-pub-crawls" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">bar and club crawl to five central London venues</a>, 6 hours with free entry, free shots and drink deals, rated 4.4 from 1,516 reviews (December 2026)
-- **£27.40** — <a href="https://www.getyourguide.com/activity/-t420463?partner_id=WWP7I0R&amp;cmp=london-pub-crawls" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">West End pub crawl with drink deals</a>, 4½ hours, five venues with party reps, a shot at each and wristband discounts
-- **£22.50** — <a href="https://www.getyourguide.com/activity/-t1593400?partner_id=WWP7I0R&amp;cmp=london-pub-crawls" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Camden pub crawl: four music pubs</a>, 2 hours with a guide born and raised in Camden, small group
-- **£35** — <a href="https://www.getyourguide.com/activity/-t27204?partner_id=WWP7I0R&amp;cmp=london-pub-crawls" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Historic Pubs of Central London walking tour</a>, 3½ hours, four pubs from St Paul's, rated 4.9 from 1,289 reviews
+```book-box
+Title: Which crawl or pub walk to book
+Option: Party crawl | Five bars and clubs in central London | £24.66 | 6 hours with free entry, free shots and drink deals. 4.4 from 1,516 reviews. | Check dates | 40410
+Option: Old pubs | Historic Pubs of Central London walk | £35 | 3½ hours and four pubs from St Paul's with a guide. You buy your own drinks. 4.9 from 1,289 reviews. | Check dates | 27204
+Option: Camden | Four music pubs | £22.50 | 2 hours in a small group, with a guide born and raised in Camden. | Check dates | 1593400
+Option: Cheapest crawl | The London Pub Crawl, booked direct | From £17.50 | Four bars and a club from 8pm near Leicester Square, five nights a week. | See the details | #the-london-pub-crawl
+Note: Prices are per person in December 2026. The crawls are for over-18s with a physical passport or driving licence.
+```
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="40410" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -58,7 +60,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 | **[London Pub Crawl, central](#the-london-pub-crawl)** | Leicester Square and the West End | from £17.50 online | Evening, from 8pm | Sun, Tue, Thu, Fri, Sat. Cheapest booked direct; door price is higher |
 | **London Pub Crawl, Camden** | Camden | from £17.50 online | Evening, from 7.30pm | Friday and Saturday; meets at Hot Toddy's |
 | **Bar and club crawl, five venues** | Central London | from £24.66 on GetYourGuide | 6 hours | The most reviewed crawl on GetYourGuide |
-| **Central London pub crawl** | West End | from £27.40 on GetYourGuide | 4½ hours | Party games and a wristband for drink deals |
+| **<a href="https://www.getyourguide.com/activity/-t420463?partner_id=WWP7I0R&amp;cmp=london-pub-crawls" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Central London pub crawl</a>** | West End | from £27.40 on GetYourGuide | 4½ hours | Party games and a wristband for drink deals |
 | **<a href="https://www.getyourguide.com/activity/-t37235?partner_id=WWP7I0R&amp;cmp=london-pub-crawls" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">The Original Shoreditch Pub Crawl</a>** | Shoreditch | £25 on GetYourGuide | 4½ hours | East London bars rather than the West End; rated 4.1 from 58 reviews |
 
 Every one of these covers entry and a shot at each stop and sells you discounted drinks; the drinks themselves are on you. Most finish in a club.

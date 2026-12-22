@@ -34,14 +34,17 @@ heroImageAlt: "A red pagoda-roofed floating building reflected in the Regent's C
 > - **No stop at the zoo.** You see into it from the water; the nearest landing is Camden, 15 minutes' walk away.
 > - **Free:** the towpath walk between the two takes about 45 minutes.
 
+```book-box
+Title: Which canal trip to book
+Option: Round trip | Canal boat from Camden Lock | £23 | 1½ hours through a working lock and past London Zoo, with live commentary. 4.6 from 1,354 reviews. | Check dates | 447952
+Option: Live music | Regent's Canal punt | £20 | 50 minutes past the floating pagoda, the zoo and St Mark's Church. Open to the weather. 4.3 from 72 reviews. | Check dates | 1298125
+Option: On foot | Guided walk, Little Venice to Camden | £33 | 2½ hours past the houseboats and Browning's Pool, with the view from Primrose Hill. | Check dates | 1068468
+Option: Cheapest boat | London Waterbus | £17 one way | About 45 minutes between Little Venice and Camden Lock, all year. Booked on its own site. | See the times | #london-waterbus
+Note: Prices are for one adult in December 2026. The Waterbus leaves you at the other end of the route; the canal boat and the punt bring you back to Camden.
+```
+
 ![A narrowboat with blue panels and gold scrollwork moored at a timber wharf in Camden Lock, with the market crowd behind](../../assets/articles/regents-canal-boat-trips/waterbus-camden-wharf.jpg)
 *A canal boat at the boarding wharf in Camden Lock.*
-
-**Book a tour:**
-
-- **£23** — <a href="https://www.getyourguide.com/activity/-t447952?partner_id=WWP7I0R&amp;cmp=regents-canal-boat-trips" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">canal boat ride from Camden Lock</a>, 1½ hours through Hampstead Road Lock and past London Zoo and Regent's Park, with live commentary, rated 4.6 from 1,354 reviews (December 2026)
-- **£20** — <a href="https://www.getyourguide.com/activity/-t1298125?partner_id=WWP7I0R&amp;cmp=regents-canal-boat-trips" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Regent's Canal punt with live music</a>, 50 minutes past the floating Chinese pagoda, London Zoo and St Mark's Church, rated 4.3 from 72 reviews
-- **£33** — <a href="https://www.getyourguide.com/activity/-t1068468?partner_id=WWP7I0R&amp;cmp=regents-canal-boat-trips" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">guided walk from Little Venice to Camden</a>, 2½ hours along the towpath past the houseboats and Browning's Pool, with the view from Primrose Hill
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="447952" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

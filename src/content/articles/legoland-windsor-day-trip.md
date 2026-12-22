@@ -37,6 +37,14 @@ The park is built for children aged 2 to 12, with over 55 rides and attractions 
 
 > 💡 **The Short Version:** **Built for ages 2 to 12**; under-90cm children are free, and the fastest coaster tops out at 30mph. **Tickets from £32 online, booked at least a day ahead; £68 on the day.** Go by **train to Windsor and the 702 or 703 bus** (about 15 minutes, £3), or the **702 direct from Victoria**. Parking is **£13 online, £15 on the day**. Arriving by National Rail? The **Days Out Guide takes a third off**. **Would rather keep the option to cancel?** <a href="https://www.getyourguide.com/activity/-t111115?partner_id=WWP7I0R&amp;cmp=legoland-windsor-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells the same ticket from £32</a> with free cancellation up to 24 hours ahead, which LEGOLAND's own tickets do not have. **The trap is the calendar:** the park is shut most weekdays from November to February, and closed outright from **4 January to 11 February 2027**.
 
+```book-box
+Title: Ways to book LEGOLAND Windsor
+Option: Can be cancelled | LEGOLAND day ticket | From £32 | LEGOLAND's own ticket at the same price, with free cancellation up to 24 hours before. Rated 4.4 from 488 reviews. | Check dates | 111115
+Option: Coach included | Ticket and coach from Victoria | £85 | Park entry, about an hour each way by coach and about six hours in the park. | Check dates | 645578
+Option: Cheapest by train | Days Out Guide offer | A third off | For up to six people, each with a National Rail ticket. Contactless does not count. Main season only. | See the rules | #the-cheapest-legitimate-routes
+Note: Adults and children pay the same, and under-90cm children go free. For a family, the ticket and the train cost less than the coach.
+```
+
 > ⚠️ **Engineering work at Slough affects the Paddington route on LEGOLAND open days.** On 28 and 29 November 2026, buses replace trains between Ealing Broadway and Slough. Great Western trains do not run between Paddington and Slough from Sunday 27 to Wednesday 30 December, and from 31 December to 3 January the Elizabeth line stops at Hayes & Harlington, with replacement buses on to Slough. Allow extra time, or use Waterloo to Windsor & Eton Riverside: South Western Railway has engineering work over Christmas, and its trains will be extremely busy on 28 and 29 November because of the rugby at Twickenham ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
 
 ## What tickets cost

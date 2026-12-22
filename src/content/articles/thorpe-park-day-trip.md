@@ -37,6 +37,14 @@ It is a thrill park outside Chertsey in Surrey, about 20 miles from central Lond
 
 > 💡 **The Short Version:** **Teenagers and adults** get the most from it; most of the big rides need **1.4m**. **Book online**: from **£32**, against **£68** on the day, and **under-1.2m free**. **Waterloo to Staines, 34–38 minutes, £7.40 off-peak on contactless (not Oyster)**, then the **950 bus, cash or contactless only**. Driving, park for **£13**. **The park is shut for the winter** and reopens on 19 March 2027; the 2026 season ended on Sunday 1 November with the last night of Fright Nights. For a group, the **Days Out Guide takes a third off** with a National Rail ticket. **Or book through GetYourGuide**: the <a href="https://www.getyourguide.com/activity/-t111550?partner_id=WWP7I0R&amp;cmp=thorpe-park-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">official day ticket</a> costs the same from-price but can be **cancelled up to 24 hours before**, which a ticket bought direct cannot.
 
+```book-box
+Title: Ways to book Thorpe Park
+Option: Can be cancelled | Thorpe Park day ticket | From £32 | The park's own ticket at the same from-price. Free cancellation up to 24 hours before; a direct booking has no refund. | Check dates | 111550
+Option: Cheapest for a group | Days Out Guide offer | From £23 a head | A third off for up to six people with a National Rail ticket to Staines. Contactless does not count. | See the rules | #the-cheapest-way-in
+Option: Two days | Thorpe Shark Cabins | From £77 a person | Two days' park entry, breakfast, parking and an hour of Fastrack on the second day. | See the cabins | #staying-over
+Note: The park is shut until 19 March 2027. Everyone 1.2m and over pays the same, and anyone shorter goes free.
+```
+
 ## What tickets cost
 
 | Ticket | Online | On the day |

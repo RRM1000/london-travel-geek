@@ -37,6 +37,14 @@ It is a park for families with children of about 3 to 12. Only one ride needs 1.
 
 > 💡 **The Short Version:** **Best for children of about 3 to 12.** **Book online**: from **£32**, against **£68** at the gate, with the **zoo and SEA LIFE included** and **under-90cm free**. **Waterloo to Chessington South, 36 minutes, every half hour, £5.20 off-peak on Oyster or contactless**, then a **10-minute walk**. Driving, park for **£13** booked ahead, and check the ULEZ. **Open only on set dates in winter**: **Christmas at Chessington** runs on selected days from 21 November 2026 to 3 January 2027. **Or book through GetYourGuide**: the <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=chessington-world-of-adventures-day-trip" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">official day ticket</a> can be **cancelled free up to 24 hours before**.
 
+```book-box
+Title: Ways to book Chessington
+Option: Can be cancelled | Day ticket through GetYourGuide | Official ticket | Issued by the resort, with free cancellation up to 24 hours before. Theme park, zoo and SEA LIFE. | Check dates | 112474
+Option: Cheapest for a group | Days Out Guide offer | From £23 a head | A third off for up to six people with a National Rail ticket. Not valid with Oyster, or for the winter event. | See the rules | #the-cheapest-way-in
+Option: Stay the night | Short break at the park | From £73 a person | Two adults and two children sharing, with a day's entry, breakfast, Early Ride Time and parking. | See the hotels | #staying-over
+Note: Day tickets are from £32 online and £68 at the gate. Under-90cm children go free.
+```
+
 ## What tickets cost
 
 | Ticket | Online | At the gate |

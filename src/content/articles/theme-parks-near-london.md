@@ -43,6 +43,15 @@ This page compares every park that works as a day trip from London: the train, t
 > - **By train as a group:** the Days Out Guide takes a third off at the three Merlin parks.
 > - **Or book through GetYourGuide:** it sells the official <a href="https://www.getyourguide.com/activity/-t111550?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Thorpe Park</a> and <a href="https://www.getyourguide.com/activity/-t112474?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Chessington</a> day tickets with free cancellation up to 24 hours before, and a <a href="https://www.getyourguide.com/activity/-t645578?partner_id=WWP7I0R&amp;cmp=theme-parks-near-london" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">LEGOLAND ticket with a coach from Victoria</a>.
 
+```book-box
+Title: Which park to book
+Option: Coach included | LEGOLAND Windsor with a coach | £85 | Entry and a return coach from Victoria Coach Station, for ages 2 to 12. A ticket on its own is from £32. | Check dates | 645578
+Option: Ages 3 to 12 | Chessington day ticket | From £32 | Rides, a zoo and SEA LIFE, 36 minutes by train from Waterloo. Free cancellation up to 24 hours before. | Check dates | 112474
+Option: Teenagers | Thorpe Park day ticket | From £32 | Most coasters need 1.4m. Shut until 19 March 2027. Free cancellation up to 24 hours before. | Check dates | 111550
+Option: Under-5s | Paultons Park and Peppa Pig World | £29 to £41 online | Under-1m go free. The longest trip of the four, by train and then the X7 bus. | Read the guide | /articles/paultons-park-day-trip/
+Note: Prices are per person and do not include the train. The three Merlin parks charge £68 on the day.
+```
+
 ## The parks, compared
 
 | Park | Train from London | Journey | Ticket | Season, autumn and winter 2026 |
