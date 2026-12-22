@@ -68,17 +68,34 @@ Both are dinner-and-a-film packages on a hotel roof, booked by the evening, and 
 
 *art'otel London Battersea Power Station, 1 Electric Boulevard, SW11 8BJ · 19 November to 24 December 2026*
 
+```venue-card
+Season: 19 November to 24 December 2026
+Price: £75 on a chair, £95 on a sofa, with dinner
+What's on: A Christmas film every night
+Where: art'otel, 1 Electric Boulevard, SW11 8BJ
+Button: Book a table | https://www.designmynight.com/london/bars/battersea/joia/joia-rooftop-christmas-movie-pop-up-dinner-at-artotel-london-battersea-power-station-2?t=tickets
+```
+
 **A Christmas film every night of the run, on the roof above JOIA, the Portuguese restaurant from chef Henrique Sá Pessoa**, looking across at the Power Station's chimneys. You eat first: dinner in JOIA Monday to Saturday, or Sunday lunch, then go up for the film with popcorn and a blanket. The programme runs from *It's a Wonderful Life* to *National Lampoon's Christmas Vacation* and *The Grinch*. On a few dates dinner is in TOZI Pizzeria and Cicchetti Bar instead; the ticket says which.
 
-**£75 a head on a chair and £95 a head on a sofa**, dinner included. [Book through DesignMyNight](https://www.designmynight.com/london/bars/battersea/joia/joia-rooftop-christmas-movie-pop-up-dinner-at-artotel-london-battersea-power-station-2?t=tickets), which adds a booking fee. The full film list is on [JOIA's site](https://www.joiabattersea.co.uk/event/joia-rooftop-christmas-movies/). For the rest of the estate, see the [Battersea guide](/articles/battersea-area-guide/).
+Booking is through DesignMyNight, which adds a fee. The full film list is on [JOIA's site](https://www.joiabattersea.co.uk/event/joia-rooftop-christmas-movies/). For the rest of the estate, see the [Battersea guide](/articles/battersea-area-guide/).
 
 ### Kitchen at Holmes, Marylebone
 
 *Holmes Hotel, Marylebone, near Baker Street station · Thursdays to Sundays, 26 November to 20 December 2026*
 
+```venue-card
+Season: Thu–Sun, 26 November to 20 December 2026
+Price: £75 a head, sold in pairs
+What's on: Christmas films, with a cheese fondue
+Seating: Rooftop huts for two
+Where: Holmes Hotel, Marylebone · Baker Street
+Button: Book on DesignMyNight | https://www.designmynight.com/uk/whats-on/christmas-themed/holmes-rooftop-festive-cinema
+```
+
 **A cheese fondue made with La Fromagerie, a mulled wine on arrival, then a Christmas film on the roof**, watched from rooftop huts that seat two. Evening screenings run Thursday to Saturday, with Sunday afternoon films (*Home Alone*, *Home Alone 2*, *Elf*, *The Polar Express*) that take one child per adult. *Love Actually* screens every Saturday; *Die Hard* is on 11 December.
 
-**£75 a head, sold in pairs** because each hut takes two. Glühwein, Austrian beers and cocktails cost extra. [Book on DesignMyNight](https://www.designmynight.com/uk/whats-on/christmas-themed/holmes-rooftop-festive-cinema), which lists every date and film. The [Marylebone guide](/articles/marylebone-area-guide/) covers the streets around it.
+Glühwein, Austrian beers and cocktails cost extra. The booking page lists every date and film. The [Marylebone guide](/articles/marylebone-area-guide/) covers the streets around it.
 
 ---
 
@@ -91,16 +108,25 @@ Both are dinner-and-a-film packages on a hotel roof, booked by the evening, and 
 
 *Bussey Building, 133 Rye Lane, SE15 4ST · Roof East, 8th floor, Stratford Shopping Centre, E15 1XE*
 
+```venue-card
+Season: Back in spring 2027
+Price: From £14, or £20 a head for a two-person seat
+What's on: New releases, cult films and classics
+In rain: On in light rain, with free ponchos
+Where: Bussey Building, SE15 4ST; Stratford Shopping Centre, E15 1XE
+Button: Visit the website | https://rooftopcinemaclub.com/uk/london
+```
+
 **Deckchairs and two-person seats on two roofs, a wireless headset at every seat**, so the film is in your ears and the street below hears nothing. The programme is new releases, cult films and classics, plus drag nights and family events at Stratford. Doors open up to an hour before; seats are first come, first served within the type you booked, so arriving early gets you the better view.
 
-- **Peckham** looks back across the south London skyline from the top of the Bussey Building, a two-minute walk from Peckham Rye station. The bar does cocktails, beer, wine and pizza, brought to your seat. Dogs are welcome. The lift is a service lift that staff run for you, and the toilets are not yet fully accessible, so email ahead if you need either.
-- **Stratford** faces the ArcelorMittal Orbit, the Olympic Park and Canary Wharf, and is the step-free one, with accessible toilets. Food from the traders at Roof East can be taken into the cinema.
+- **Peckham** looks back across the south London skyline from the top of the Bussey Building at 133 Rye Lane, a two-minute walk from Peckham Rye station. The bar does cocktails, beer, wine and pizza, brought to your seat. Dogs are welcome. The lift is a service lift that staff run for you, and the toilets are not yet fully accessible, so email ahead if you need either.
+- **Stratford**, at Roof East on the 8th floor, faces the ArcelorMittal Orbit, the Olympic Park and Canary Wharf, and is the step-free one, with accessible toilets. Food from the traders at Roof East can be taken into the cinema.
 
-**From £14 for a single seat and £20 a head for a two-person seat** (2026 season). No outside food or drink, apart from a birthday cake. Tickets are non-refundable but can be moved to another screening up to the start time.
+The prices are from the 2026 season. No outside food or drink, apart from a birthday cake. Tickets are non-refundable but can be moved to another screening up to the start time.
 
-**In rain:** screenings carry on through light rain, with free ponchos. A storm or high winds cancels the show, with an email at least an hour before and a credit to rebook. Blankets are on sale, but bring a layer.
+**In rain:** A storm or high winds cancels the show, with an email at least an hour before and a credit to rebook. Blankets are on sale, but bring a layer.
 
-**For 2027:** both roofs have closed for the winter, and Rooftop Cinema Club says it will be back in spring 2027. [Rooftop Cinema Club's London page](https://rooftopcinemaclub.com/uk/london) carries the dates once they are set. The [Peckham](/articles/peckham-area-guide/) and [Stratford](/articles/stratford-area-guide/) guides cover where to eat beforehand.
+Both roofs have closed for the winter. The [Peckham](/articles/peckham-area-guide/) and [Stratford](/articles/stratford-area-guide/) guides cover where to eat beforehand.
 
 ![Pink and wooden bar tables and stools on the decked roof of the Bussey Building in Peckham, with the brick bar and its menu boards behind](../../assets/articles/outdoor-cinema-london/bussey-rooftop-peckham.jpg)
 
@@ -110,11 +136,20 @@ Both are dinner-and-a-film packages on a hotel roof, booked by the evening, and 
 
 *Barbican Centre, level 3, outside the Art Gallery · 19 to 30 August 2026*
 
-**Eleven nights of film in the Barbican's brutalist Sculpture Court, with the estate's towers above the screen.** The programme is repertory rather than new releases: 2026 ran from *Arrival* and the anime *Weathering with You* to *Beautiful Thing*, set on a Thamesmead estate, and David Byrne's *American Utopia*. Films start at 8.30pm and the sound comes through headphones you collect on arrival.
+```venue-card
+Season: 19 to 30 August 2026
+Price: £20, concessions £18, under-18s £10
+What's on: Repertory films at 8.30pm, through headphones
+Good to know: No blankets, so bring one and a cushion
+Where: Barbican Centre, level 3
+Button: See the 2026 programme | https://www.barbican.org.uk/whats-on/2026/series/outdoor-cinema
+```
 
-**£20, or £18 concessions, £12.50 for Young Barbican members and £10 for under-18s** (2026 season), plus a £1.50 booking fee per transaction online and none in person. The Barbican sets out chairs, first come, first served from an hour before; it doesn't provide blankets, so bring one and a cushion. Food stalls and bars are on site, and only drink bought there can be taken in.
+**Eleven nights of film in the Barbican's brutalist Sculpture Court, with the estate's towers above the screen.** The programme is repertory rather than new releases: 2026 ran from *Arrival* and the anime *Weathering with You* to *Beautiful Thing*, set on a Thamesmead estate, and David Byrne's *American Utopia*. You collect the headphones on arrival. The court is outside the Art Gallery.
 
-**In rain:** bring a waterproof; there are biodegradable ponchos if you forget, and the headphones need keeping dry. There is no cloakroom, so travel light. The [Barbican Outdoor Cinema page](https://www.barbican.org.uk/whats-on/2026/series/outdoor-cinema) has the 2026 programme. Our [Barbican guide](/articles/barbican-centre-guide/) covers the rest of the centre.
+Young Barbican members paid £12.50 in 2026. There is a £1.50 booking fee per transaction online and none in person. The Barbican sets out chairs, first come, first served from an hour before. Food stalls and bars are on site, and only drink bought there can be taken in.
+
+**In rain:** bring a waterproof; there are biodegradable ponchos if you forget, and the headphones need keeping dry. There is no cloakroom, so travel light. Our [Barbican guide](/articles/barbican-centre-guide/) covers the rest of the centre.
 
 ![The Barbican's Sculpture Court, a brick-paved terrace with planters, ringed by the curved Frobisher Crescent and its arched roofline, with Cromwell Tower behind](../../assets/articles/outdoor-cinema-london/barbican-sculpture-court.jpg)
 
@@ -124,11 +159,21 @@ Both are dinner-and-a-film packages on a hotel roof, booked by the evening, and 
 
 *The lawn near the Pavilion Bar and Grill, Kew Gardens · 18 to 21 June 2026*
 
+```venue-card
+Season: 18 to 21 June 2026
+What's on: Sing-alongs, family films and classics
+Good to know: Bring a chair or blanket; no glass
+In rain: The show goes on; small umbrellas only
+Where: Kew Gardens, near the Pavilion Bar and Grill
+Booking: ticket | Online in advance only
+Button: Visit the website | https://adventurecinema.co.uk/venues/kew-gardens/
+```
+
 **A long weekend of screenings on the grass at Kew**, mixing sing-alongs and family films with evening classics: 2026 had *Mamma Mia! ExtrABBAganza* with an ABBA disco, *The Gruffalo* and *Stick Man*, *Pride and Prejudice* and *Jurassic Park*. Gates open about an hour and a half before the film. Evening audiences enter by one gate and leave by Pavilion Gate onto Kew Road, as the others are shut.
 
-**Bring your own chair or blanket** unless you book Premium, which includes a deckchair in a prime spot, or Director's View, a front-row director's chair with a blanket and a treat bag. Tickets are sold online in advance only, and under-2s go free. Picnics and your own drinks are welcome but glass is not; there is hot food and a bar, and some traders take cash only.
+**Bring your own chair or blanket** unless you book Premium, which includes a deckchair in a prime spot, or Director's View, a front-row director's chair with a blanket and a treat bag. Under-2s go free. Picnics and your own drinks are welcome; there is hot food and a bar, and some traders take cash only.
 
-**In rain:** the show goes on. Small umbrellas are allowed, parasols and big ones are not. Adventure Cinema says it hopes to return to Kew in 2027 and puts on-sale dates in its newsletter first; [its Kew page](https://adventurecinema.co.uk/venues/kew-gardens/) will carry them. The [Kew Gardens guide](/articles/kew-gardens-guide/) covers the gardens by day.
+Parasols and big umbrellas are not allowed. Adventure Cinema says it hopes to return to Kew in 2027 and puts on-sale dates in its newsletter first. The [Kew Gardens guide](/articles/kew-gardens-guide/) covers the gardens by day.
 
 ---
 
@@ -140,33 +185,78 @@ All five are open-air and summer-only.
 
 *Granary Square steps, Regent's Canal · 29 June to 16 August 2026*
 
+```venue-card
+Season: 29 June to 16 August 2026
+Price: Free, with no ticket
+What's on: Wimbledon by day, films in the evening
+Where: Granary Square steps, King's Cross
+Booking: free | First come, first served
+Button: See the 2026 programme | https://www.kingscross.co.uk/media/KINGS-X-programme-2026-updated-w5-digital-posters-no-QR.pdf
+```
+
 **Turfed steps down to the Regent's Canal facing a screen on the far bank**, so the water runs between you and the film. Wimbledon is shown in the daytime during the championships, with films in the evening, often two a night: *Jaws*, *Paddington*, *Moonrise Kingdom* and *Roman Holiday* were among the 2026 titles. An Everyman bar on the square sells drinks and snacks.
 
-**Free, with no ticket**: seating is first come, first served and capacity is limited, so arrive well before a popular title. The steps close at 10pm. The steps are uncovered, so dress for the weather. King's Cross publishes the [2026 programme](https://www.kingscross.co.uk/media/KINGS-X-programme-2026-updated-w5-digital-posters-no-QR.pdf). Our [King's Cross guide](/articles/kings-cross-area-guide/) covers Granary Square and Coal Drops Yard around it.
+Capacity is limited, so arrive well before a popular title. The steps close at 10pm. The steps are uncovered, so dress for the weather. Our [King's Cross guide](/articles/kings-cross-area-guide/) covers Granary Square and Coal Drops Yard around it.
 
 ### Summer Screens, Canary Wharf
 
 *Canada Square Park, above Canary Wharf station (Jubilee line) · June to late August*
 
-**A big screen on the lawn in the middle of the towers**, showing films and live sport through the summer. It is a bring-your-own set-up: take a blanket and a picnic, and the Waitrose in the Canada Place mall is a short walk for supplies. **Free.** Canary Wharf publishes each season's programme on its [Summer Screens page](https://canarywharf.com/whats-on/summer-screens/). Our [Canary Wharf guide](/articles/canary-wharf-area-guide/) covers the estate around it.
+```venue-card
+Season: June to late August
+Price: Free
+What's on: Films and live sport
+Good to know: Bring a blanket and a picnic
+Where: Canada Square Park · Canary Wharf
+Button: Visit the website | https://canarywharf.com/whats-on/summer-screens/
+```
+
+**A big screen on the lawn in the middle of the towers**, showing films and live sport through the summer. The Waitrose in the Canada Place mall is a short walk for supplies. Our [Canary Wharf guide](/articles/canary-wharf-area-guide/) covers the estate around it.
 
 ### Vauxhall Summer Screens, Vauxhall Pleasure Gardens
 
 *Vauxhall Pleasure Gardens, SE11 · Tuesdays in July, 7pm to 9pm*
 
-**Four Tuesday-night films on the grass**, with street food on site. The 2026 run was *Zootropolis*, *Cool Runnings*, *Clueless* and *Mamma Mia! Here We Go Again*. Arrive from 6pm and bring a blanket. **Free, but register for a ticket** through [Vauxhall One](https://vauxhallone.co.uk/events/summer-screens-cool-runnings/), the local business district that runs it.
+```venue-card
+Season: Tuesdays in July, 7pm to 9pm
+Price: Free
+Good to know: Arrive from 6pm and bring a blanket
+Where: Vauxhall Pleasure Gardens, SE11
+Booking: free | Register for a ticket
+Button: Visit the website | https://vauxhallone.co.uk/events/summer-screens-cool-runnings/
+```
+
+**Four Tuesday-night films on the grass**, with street food on site. The 2026 run was *Zootropolis*, *Cool Runnings*, *Clueless* and *Mamma Mia! Here We Go Again*. Vauxhall One, the local business district, runs it.
 
 ### Lower Marsh Lates, Waterloo
 
 *Lower Marsh, behind Waterloo station · last Thursday of June, July and August, 6pm to 9pm*
 
-**The old market street closes for an evening of film, live acts and food and drink deals from its own shops and bars.** 2026 had a 1990s theme: *Cool Runnings*, *Romeo + Juliet* and *Mrs. Doubtfire*. Deckchairs and seats are first come, first served. **Free, but register** through [We Are Waterloo](https://wearewaterloo.co.uk/what-we-do/placemaking/whats-happening/lower-marsh-lates-4/). The [South Bank guide](/articles/south-bank-area-guide/) covers the rest of Waterloo.
+```venue-card
+Season: Last Thursday of June, July and August, 6pm to 9pm
+Price: Free
+What's on: Film, live acts and food and drink deals
+Where: Lower Marsh, behind Waterloo station
+Booking: free | Register for a ticket
+Button: Visit the website | https://wearewaterloo.co.uk/what-we-do/placemaking/whats-happening/lower-marsh-lates-4/
+```
+
+**The old market street closes for an evening of film, live acts and food and drink deals from its own shops and bars.** 2026 had a 1990s theme: *Cool Runnings*, *Romeo + Juliet* and *Mrs. Doubtfire*. Deckchairs and seats are first come, first served. We Are Waterloo runs it. The [South Bank guide](/articles/south-bank-area-guide/) covers the rest of Waterloo.
 
 ### Devonshire Square Cinema Under the Stars, Liverpool Street
 
 *Devonshire Square's Central Courtyard, EC2M · weekdays, June and July*
 
-**A big screen in a courtyard of lawns and trees near Liverpool Street**, up from 11 June to 16 July 2026 for sport, with a few early-evening films. The courtyard opens at 5pm with music and a pop-up bar, and the film starts at 5.45pm. You can order food and drink to your deckchair from the square's restaurants with the QR code on the seat. **Free tickets are limited**; [Devonshire Square's page](https://www.dsq.london/events/educational/nuveen-big-screen-returns-to-dsq-for-a-summer-of-sport-and-cinema/) explains how to reserve one. The [City of London guide](/articles/city-of-london-area-guide/) covers the area.
+```venue-card
+Season: Weekdays, 11 June to 16 July 2026
+Price: Free
+What's on: Sport, and films at 5.45pm
+Where: Central Courtyard, EC2M · Liverpool Street
+Booking: free | Tickets are limited
+Button: Visit the website | https://www.dsq.london/events/educational/nuveen-big-screen-returns-to-dsq-for-a-summer-of-sport-and-cinema/
+```
+
+**A big screen in a courtyard of lawns and trees near Liverpool Street**, up for sport, with a few early-evening films. The courtyard opens at 5pm with music and a pop-up bar. You can order food and drink to your deckchair from the square's restaurants with the QR code on the seat. Devonshire Square's page explains how to reserve a ticket. The [City of London guide](/articles/city-of-london-area-guide/) covers the area.
 
 ---
 
