@@ -68,37 +68,68 @@ The pubs below are ranked by how many independent guides, critics and Guinness r
 
 *105 Stoke Newington Church Street, N16 0UD · Stoke Newington station · Cited by 7 sources · Harp Guide 2026 · no bookings*
 
-A narrow Irish pub that opened in 1991, owned by the Roscommon brothers Aonghus and Tomas Leydon. The small red front opens into a long bar and a garden at the back. The Spectator says it gets through more than 40 kegs in a normal week, which keeps every pint fresh, and The Independent's source, Ian Ryan of the @shitlondonguinness Instagram account, calls it his favourite. There are trad music sessions every other Thursday and Friday at 9pm.
+```venue-card
+What to know: More than 40 kegs in a normal week
+Opening times: From noon daily, to 1am Thursday to Saturday
+Music: Trad, every other Thursday and Friday at 9pm
+Outside: A garden at the back
+Harp Guide: In the 2026 edition
+Where: 105 Stoke Newington Church Street, N16 0UD · Stoke Newington
+Booking: nobookings | Arrive early on Friday and Saturday
+```
 
-**What decides a visit:** the pub takes no table bookings, so arrive early on Friday and Saturday nights. It opens at noon daily and stays open until 1am from Thursday to Saturday.
+A narrow Irish pub that opened in 1991, owned by the Roscommon brothers Aonghus and Tomas Leydon. The small red front opens into a long bar. The Spectator says the number of kegs it gets through keeps every pint fresh, and The Independent's source, Ian Ryan of the @shitlondonguinness Instagram account, calls it his favourite.
 
 ## The Sheephaven Bay
 
 *2 Mornington Street, Camden, NW1 7QD · Mornington Crescent station · Cited by 7 sources*
 
+```venue-card
+What to order: Guinness from the regular tap, not the extra-cold
+Sport: Seven screens
+Busiest: Big match days, well before kick-off
+Outside: A beer garden
+Where: 2 Mornington Street, NW1 7QD · Mornington Crescent
+```
+
 ![The green-painted front of the Sheephaven Bay on a Camden street corner, with a banner for its beer garden](../../assets/articles/best-guinness-london/sheephaven-bay-camden.jpg)
 
 *The Sheephaven Bay, Camden. Photo: [Reading Tom](https://commons.wikimedia.org/wiki/File:The_Sheephaven_Bay_(49445766697).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-An Irish locals' pub on a side street off Camden High Street, with a conservatory, a beer garden and seven screens for sport. It is the only pub named by both of the Guinness Guru's London videos and by Pubs of London's Camden crawl. The Standard notes it has a regular Guinness tap beside an extra-cold one, and staff ask which you want.
-
-**What decides a visit:** order from the regular tap. On big match days it fills up well before kick-off.
+An Irish locals' pub on a side street off Camden High Street, with a conservatory. It is the only pub named by both of the Guinness Guru's London videos and by Pubs of London's Camden crawl. The Standard notes that staff ask which of the two Guinness taps you want.
 
 ## The Devonshire
 
 *17 Denman Street, Soho, W1D 7HW · Piccadilly Circus station · Cited by 5 sources · Harp Guide 2026 · [book the dining room](https://www.devonshiresoho.co.uk/)*
 
+```venue-card
+What to eat: Lamb hotpot and duck-fat chips, upstairs
+Opening times: 11am to 11pm, Sunday to 10pm
+Harp Guide: In the 2026 edition
+Where: 17 Denman Street, W1D 7HW · Piccadilly Circus
+Booking: walk-in | Restaurant tables go three weeks ahead
+Button: Visit the website | https://www.devonshiresoho.co.uk/
+```
+
 ![The green-and-gold front of the Devonshire on the corner of Denman Street, with plants along the first floor and people outside](../../assets/articles/best-guinness-london/devonshire-denman-street.jpg)
 
 *The Devonshire, Soho. Photo: [Matt Brown](https://commons.wikimedia.org/wiki/File:The_Devonshire_17_Denman_Street_2025-02-28.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-Opened in late 2023 by Oisín Rogers, formerly landlord of the Guinea Grill, and already the London pub most often filmed for its Guinness. The Standard credits the bar manager and his assistant, both from Kehoe's in Dublin, and the sheer volume it sells. Downstairs is a crowded public bar that spills onto the pavement towards Piccadilly Circus; upstairs is a dining room with an open fire, where The Infatuation drinks its pint with lamb hotpot and duck-fat chips.
+Opened in late 2023 by Oisín Rogers, formerly landlord of the Guinea Grill, and already the London pub most often filmed for its Guinness. The Standard credits the bar manager and his assistant, both from Kehoe's in Dublin, and the sheer volume it sells. Downstairs is a crowded public bar that spills onto the pavement towards Piccadilly Circus; upstairs is a dining room with an open fire, where The Infatuation drinks its pint with the hotpot.
 
-**What decides a visit:** the pub is open to walk-ins, 11am to 11pm Monday to Saturday and to 10pm on Sundays. Restaurant tables are released every Thursday at 10.30am for the following three weeks. It closes on Christmas Day.
+**Restaurant tables are released every Thursday at 10.30am** for the following three weeks. The pub closes on Christmas Day.
 
 ## The Toucan
 
 *19 Carlisle Street, Soho, W1D 3BY · Tottenham Court Road station · Cited by 5 sources · Harp Guide 2026*
+
+```venue-card
+What to see: Old Guinness posters and toucans
+Best time: The afternoon, before the after-work rush
+Quieter bar: Downstairs
+Harp Guide: In the 2026 edition
+Where: 19 Carlisle Street, W1D 3BY · Tottenham Court Road
+```
 
 ![The black front of the Toucan on Carlisle Street, with Guinness signs and a 'Great Guinness and Good Food' board by the door](../../assets/articles/best-guinness-london/toucan-soho.jpg)
 
@@ -106,27 +137,42 @@ Opened in late 2023 by Oisín Rogers, formerly landlord of the Guinea Grill, and
 
 A small two-level Irish bar named after the toucan in Guinness's old posters, with the memorabilia to match: toucans on the walls, fraying advertisements and bar mats that say "Don't Worry Drink Guinness". whynow's reviewer was not even asked what he wanted. The Guinness Guru put it in his central London round.
 
-**What decides a visit:** the street-level bar is tiny and fills fast after work. Go downstairs, or go in the afternoon.
+**The street-level bar is tiny** and fills fast after work.
 
 ## Gibney's
 
 *Basement, 70–74 City Road, EC1Y 2BJ · Old Street station · Cited by 5 sources · [book](https://www.daffodilmulligan.com/gibneys)*
 
-The bar beneath Richard Corrigan's Daffodil Mulligan restaurant, set up with the family behind Gibney's of Malahide, which has poured pints since 1937. It is dark wood and red leather, with big screens for sport and live music. The Standard says it brought Beamish, the Cork stout, to London, and it pours Guinness and its own Gibney's stout too. The Infatuation finds the Guinness tastes "a bit like coffee and a bit like chocolate"; The Spectator found it served slightly cold.
+```venue-card
+What to order: Guinness, Beamish or Gibney's own stout
+Atmosphere: Dark wood, red leather and big screens
+Music: Live
+Groups: Up to 120 can hire it
+Where: Basement, 70–74 City Road, EC1Y 2BJ · Old Street
+Booking: ahead | Few pubs on this page take them
+Button: Visit the bar's site | https://www.daffodilmulligan.com/gibneys
+```
 
-**What decides a visit:** it takes bookings, which few pubs on this page do, and groups of up to 120 can hire it.
+The bar beneath Richard Corrigan's Daffodil Mulligan restaurant, set up with the family behind Gibney's of Malahide, which has poured pints since 1937. The screens are for sport. The Standard says it brought Beamish, the Cork stout, to London. The Infatuation finds the Guinness tastes "a bit like coffee and a bit like chocolate"; The Spectator found it served slightly cold.
 
 ## Coach & Horses, Covent Garden
 
 *42 Wellington Street, WC2E 7BD · Covent Garden station · Cited by 5 sources*
 
+```venue-card
+What to order: Guinness and a hot roast beef sandwich
+Best time: After 8pm, once the theatres are in
+Also on tap: Murphy's
+Where: 42 Wellington Street, WC2E 7BD · Covent Garden
+```
+
 ![The Coach & Horses on Wellington Street at night, lit gold, with a crowd of drinkers outside](../../assets/articles/best-guinness-london/coach-and-horses-wellington-street.jpg)
 
 *The Coach & Horses, Wellington Street. Photo: [Elliott Brown](https://commons.wikimedia.org/wiki/File:Coach_%26_Horses_-_Wellington_Street,_London_(6446867559).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-A one-room Irish freehouse a minute from the Lyceum and the Royal Opera House, its walls covered in newspaper cuttings. Signs outside quote The Irish Post naming it the best Guinness in London, and it sells hot roast beef sandwiches at the bar. It also pours Murphy's.
+A one-room Irish freehouse a minute from the Lyceum and the Royal Opera House, its walls covered in newspaper cuttings. Signs outside quote The Irish Post naming it the best Guinness in London. The sandwiches are sold at the bar.
 
-**What decides a visit:** the room is small and busy before shows; go after 8pm, once the theatres are in.
+**The room is small and busy before shows.**
 
 This is not the Coach & Horses at 29 Greek Street, Soho, which The Infatuation also lists for a quick pint.
 
@@ -134,43 +180,90 @@ This is not the Coach & Horses at 29 Greek Street, Soho, which The Infatuation a
 
 *41–43 Mount Street, Mayfair, W1K 2RX · Bond Street or Green Park station · Cited by 4 sources · Harp Guide 2026*
 
-A Mayfair pub on Mount Street, reopened in 2022, whose Guinness was set up with the help of Oisín Rogers. The Spectator, the Standard and DesignMyNight all name it. The Standard's one caveat: the pint can dip when the bar is packed, so go in the afternoon.
+```venue-card
+What it is: A pub reopened in 2022
+Best time: The afternoon
+Harp Guide: In the 2026 edition
+Where: 41–43 Mount Street, W1K 2RX · Bond Street or Green Park
+```
+
+Its Guinness was set up with the help of Oisín Rogers. The Spectator, the Standard and DesignMyNight all name it. The Standard's one caveat: the pint can dip when the bar is packed.
 
 ## The Faltering Fullback
 
 *19 Perth Road, Finsbury Park, N4 3HB · Finsbury Park station · Cited by 4 sources*
 
-An Irish pub built around rugby. On match days The Infatuation says you will struggle for a seat as the pub sings "Ireland's Call"; on a quiet afternoon you can see the whole place. Named by The Spectator, The Infatuation, DesignMyNight and the Guinness Guru.
+```venue-card
+Atmosphere: Rugby crowds singing on match days
+Best time: A quiet afternoon, to see the whole place
+Where: 19 Perth Road, N4 3HB · Finsbury Park
+```
+
+An Irish pub built around rugby. On match days The Infatuation says you will struggle for a seat as the pub sings "Ireland's Call". Named by The Spectator, The Infatuation, DesignMyNight and the Guinness Guru.
 
 ## Mc & Sons
 
 *160 Union Street, SE1 0LH (Southwark station) and 355 Kennington Lane, SE11 5QY (Vauxhall station) · Cited by 4 sources · Harp Guide 2026*
 
-A family-run Irish pub, the McElhinneys', with photos of the family on the walls and a Thai kitchen. The Guinness Guru and Schooner Scorer both picked it. The Union Street pub is ten minutes' walk from Borough Market; DesignMyNight's pick is the Vauxhall branch, which has live music on Saturdays.
+```venue-card
+What to eat: Thai food
+Music: Live on Saturdays, at the Vauxhall branch
+Harp Guide: In the 2026 edition
+Where: 160 Union Street, SE1 0LH · Southwark
+Also at: 355 Kennington Lane, SE11 5QY · Vauxhall
+```
+
+A family-run Irish pub, the McElhinneys', with photos of the family on the walls. The Guinness Guru and Schooner Scorer both picked it. The Union Street pub is ten minutes' walk from Borough Market; DesignMyNight's pick is the Vauxhall branch.
 
 ## Homeboy
 
 *108 Essex Road, Islington, N1 8LX · Essex Road station · Cited by 4 sources*
 
-A modern Irish bar opened in 2018 by the bartenders Aaron Wall and Ciarán Smith, with a hip-hop soundtrack and a cocktail list as well as stout. The Spectator says the team checks everything from cellar temperature to glassware, and serious drinkers order its pint-and-a-shot special.
+```venue-card
+What to order: The pint-and-a-shot special
+Atmosphere: A hip-hop soundtrack, and cocktails too
+Where: 108 Essex Road, N1 8LX · Essex Road
+```
+
+A modern Irish bar opened in 2018 by the bartenders Aaron Wall and Ciarán Smith. The Spectator says the team checks everything from cellar temperature to glassware, and that the special is what serious drinkers order.
 
 ## The Cow
 
 *89 Westbourne Park Road, W2 5QH · Westbourne Park or Royal Oak station · Cited by 4 sources*
 
-Tom Conran's pub, long known for Guinness with oysters, and now pouring Beamish too. It was named [London's best pub in the Good Food Guide 2026](https://www.timeout.com/london/news/good-food-guide-2026-best-pub-london-the-cow-120126) and second in Britain.
+```venue-card
+What to order: Guinness with oysters
+Also on tap: Beamish
+Where: 89 Westbourne Park Road, W2 5QH · Westbourne Park or Royal Oak
+```
+
+Tom Conran's pub has long been known for its Guinness and oysters; the Beamish is newer. It was named [London's best pub in the Good Food Guide 2026](https://www.timeout.com/london/news/good-food-guide-2026-best-pub-london-the-cow-120126) and second in Britain.
 
 ## The Guinea Grill
 
 *30 Bruton Place, Mayfair, W1J 6NL · Bond Street or Green Park station · Cited by 3 sources*
 
-A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers made his name before the Devonshire. whynow counted three Guinness taps and found the pint served in an old-style straight glass; order oysters with it. Named by whynow, the Guinness Guru and Schooner Scorer.
+```venue-card
+What to order: Guinness and oysters
+On tap: Three Guinness taps
+Where: 30 Bruton Place, W1J 6NL · Bond Street or Green Park
+```
+
+A small pub and steak restaurant in a Mayfair mews, where Oisín Rogers made his name before the Devonshire. whynow found the pint served in an old-style straight glass. Named by whynow, the Guinness Guru and Schooner Scorer.
 
 ## Skehans
 
 *1 Kitto Road, Telegraph Hill, SE14 5TW · Nunhead or Queens Road Peckham station · Cited by 3 sources · Harp Guide 2026*
 
-An Irish freehouse wrapped in creeper, with a book-lined corner, a wood-burning stove and trad music jam nights. The Infatuation, the Standard and the Harp Guide all name it, and it pours Murphy's as well.
+```venue-card
+Also on tap: Murphy's
+Music: Trad jam nights
+Atmosphere: Creeper outside, a wood-burning stove inside
+Harp Guide: In the 2026 edition
+Where: 1 Kitto Road, SE14 5TW · Nunhead or Queens Road Peckham
+```
+
+An Irish freehouse on Telegraph Hill, with a book-lined corner. The Infatuation, the Standard and the Harp Guide all name it.
 
 ## Named by two sources
 
@@ -178,29 +271,62 @@ An Irish freehouse wrapped in creeper, with a book-lined corner, a wood-burning 
 
 *178 Hoxton Street, N1 5LH · Hoxton station · Cited by 2 sources*
 
-A big, friendly Hoxton pub with a Sunday trad session alongside the roasts, quiz nights and rugby on the screens. The Infatuation and DesignMyNight both name it.
+```venue-card
+What to eat: Sunday roasts, with a trad session
+On other nights: Quizzes, and rugby on the screens
+Where: 178 Hoxton Street, N1 5LH · Hoxton
+```
+
+A big, friendly Hoxton pub. The Infatuation and DesignMyNight both name it.
 
 ### Waxy O'Connor's
 
 *14–16 Rupert Street, W1D 6DD · Piccadilly Circus station · Cited by 2 sources*
 
-A large Irish pub on six levels, built round a tree with staircases and passages, between Soho and Leicester Square, with live music most nights from 9pm. Named by the Standard and DesignMyNight; go early in the evening, before it fills with groups.
+```venue-card
+What to see: Six levels built round a tree
+Music: Live most nights from 9pm
+Best time: Early evening, before the groups
+Where: 14–16 Rupert Street, W1D 6DD · Piccadilly Circus
+```
+
+A large Irish pub of staircases and passages, between Soho and Leicester Square. Named by the Standard and DesignMyNight.
 
 ### The Twelve Pins
 
 *263 Seven Sisters Road, N4 2DE · Finsbury Park station · Cited by 2 sources*
 
-A plain Irish local that Ian Ryan of @shitlondonguinness rates alongside the Faltering Fullback, making Finsbury Park, in the Standard's words, "something of a Guinness goldmine". The Guinness Guru visited it too.
+```venue-card
+Atmosphere: A plain Irish local
+Nearby: The Faltering Fullback
+Where: 263 Seven Sisters Road, N4 2DE · Finsbury Park
+```
+
+Ian Ryan of @shitlondonguinness rates it alongside the Faltering Fullback, making Finsbury Park, in the Standard's words, "something of a Guinness goldmine". The Guinness Guru visited it too.
 
 ### The George, Fitzrovia
 
 *55 Great Portland Street, W1W 7LQ · Oxford Circus or Great Portland Street station · Cited by 2 sources*
 
-An 18th-century, Grade II-listed pub on two floors of dark green walls and red upholstery. whynow and DesignMyNight both name it.
+```venue-card
+What to see: Dark green walls and red upholstery
+Building: 18th-century, Grade II-listed
+Where: 55 Great Portland Street, W1W 7LQ · Oxford Circus or Great Portland Street
+```
+
+The pub is on two floors. whynow and DesignMyNight both name it.
 
 ## The Guinness brewery in Covent Garden
 
-The **Guinness Open Gate Brewery** opened on 11 December 2025 at 1 Mercer Walk, in Old Brewer's Yard off Long Acre. It brews small-batch stouts on site that you cannot get anywhere else, alongside standard Guinness from Dublin, with a restaurant and tours. One source here names it for its pint; see [the Guinness brewery's own site](https://opengatelondon.guinness.com/) for tours and bookings, and our [Covent Garden guide](/articles/covent-garden-area-guide/) for the rest of the area.
+```venue-card
+What to drink: Small-batch stouts brewed on site
+Also here: A restaurant and tours
+Opened: 11 December 2025
+Where: 1 Mercer Walk, Old Brewer's Yard
+Button: Visit the brewery's site | https://opengatelondon.guinness.com/
+```
+
+The **Guinness Open Gate Brewery** is off Long Acre. You cannot get its small-batch stouts anywhere else, and it pours standard Guinness from Dublin alongside them. One source here names it for its pint. Tours are booked on the brewery's own site; see our [Covent Garden guide](/articles/covent-garden-area-guide/) for the rest of the area.
 
 ## The Harp Guide
 
