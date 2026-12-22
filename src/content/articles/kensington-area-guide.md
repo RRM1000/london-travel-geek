@@ -66,9 +66,6 @@ faq:
     a: "A summer opera season staged under a temporary canopy in the grounds of the ruined Holland House, running June to August. The 2027 season opens on 1 June."
 heroImage: ../../assets/articles/kensington-area-guide/victoria-and-kensington-palace.jpg
 heroImageAlt: "Kensington Palace and the Queen Victoria statue in Kensington Gardens"
-heroImageSource: https://commons.wikimedia.org/wiki/File:Victoria_and_Kensington_Palace.jpg
-heroImageLicense: "CC BY 3.0"
-heroImageLicenseUrl: https://creativecommons.org/licenses/by/3.0
 ---
 
 Kensington is the stretch between Notting Hill and the museums: a royal palace, two very different parks, and a calm high street.
