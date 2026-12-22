@@ -53,6 +53,15 @@ faq:
 > - **In one hour,** see the Rosetta Stone (Room 4), the Parthenon sculptures (Room 18) and the Assyrian lion hunt reliefs (Room 10a). **In two,** go upstairs for the Egyptian mummies (Rooms 62 and 63), the Sutton Hoo helmet (Room 41) and the Lewis Chessmen (Room 40); our [two-hour highlights route](#bm-highlights-route) puts them in walking order on the map.
 > - **Quietest:** 10:00 to 11:00 and after 16:00. **Closures:** Room 4 (the Rosetta Stone) is shut 11 to 22 January 2027.
 
+```book-box
+Title: What to book at the British Museum
+Option: Guided highlights | Two-hour tour with priority entrance | Paid tour | A guide takes you to the main objects in order. You pay for the guide, as entry is free. | Check dates | 765419
+Option: Before it opens | The museum's out-of-hours tours | £35 | An hour from 09:00 for up to 20 people. You can stay on in the galleries afterwards. | See the official site | https://www.britishmuseum.org/visit/out-hours-tours
+Option: Cheaper tour | Around the world in 90 minutes | £15 | The museum's own volunteer-led tour, Fridays to Sundays at 11:30 and 14:00. | See the official site | https://www.britishmuseum.org/visit/tours-and-talks
+Option: On your own | Free timed ticket | Free | Priority entry in busy periods. Use the two-hour route on this page. | See the official site | https://ticketing.britishmuseum.org/events?k=general%20admission
+Note: Prices are for one adult. None of these includes the Bayeux Tapestry, which is sold out to 31 March 2027.
+```
+
 > ⚠️ **Bayeux Tapestry tickets to 31 March 2027 are sold out, and a free museum ticket does not include them.** The free events around the exhibition are free to attend, but none of them gets you into Room 30.
 
 ---

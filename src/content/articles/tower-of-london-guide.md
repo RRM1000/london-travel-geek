@@ -48,6 +48,14 @@ Historic Royal Palaces, the independent charity that runs the Tower, prices tick
 > - **The Ceremony of the Keys** is pay-what-you-choose (HRP suggests £30, from £10 to £50), booked online only, in advance.
 > - **If you have The London Pass**, entry is included — show your digital pass at the ticket office.
 
+```book-box
+Title: Ways to book the Tower of London
+Option: Entry | Timed entry ticket | £38.00 | The Crown Jewels and the Yeoman Warder tour included. The gate price, with free cancellation up to 24 hours before. | Check dates | 21253
+Option: With a guide | Guided tour and Thames cruise | From £66 | A storyteller takes you round the Crown Jewels, then you go on the river. | Check dates | 458141
+Option: At night | Ceremony of the Keys | £10 to £50 | The locking of the gates, 21:30 to 22:05. You choose what to pay. Booked online in advance only. | See how to book | #the-ceremony-of-the-keys
+Note: Prices are for one adult in November 2026. A child aged 5 to 15 pays £19.00 for entry.
+```
+
 ---
 
 ## Tickets and prices

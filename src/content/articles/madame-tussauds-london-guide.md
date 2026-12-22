@@ -48,6 +48,15 @@ Madame Tussauds London is the original of the waxworks chain, on Marylebone Road
 > - **Leave the suitcase at the hotel.** Security refuses suitcases and large hand luggage, and the cloakroom will not take them. Pushchairs can't go in either, but are stored free.
 > - **By train?** A National Rail ticket gets **one third off** through the Days Out Guide. It is not 2FOR1.
 
+```book-box
+Title: Ways to book Madame Tussauds
+Option: Just Tussauds | Standard timed ticket | From £27 | All eight zones, the Spirit of London ride and the 4D film. It is £39 at the door. | Check dates | 174429
+Option: Most-bought pair | Tussauds and the London Eye | From £49 | Visit the second within seven days. Merlin's price for the two bought separately is £78. | Check dates | 432130
+Option: Several sights | Five Merlin attractions | From £59 | Adds SEA LIFE, the London Dungeon and Shrek's Adventure, all within seven days. | See the combinations | #merlins-combination-tickets
+Option: By train | Days Out Guide offer | A third off | For visitors who travel to London on a National Rail ticket. | See the rules | #one-third-off-by-train
+Note: Prices are the cheapest online adult dates, November and December 2026. Busy days cost more.
+```
+
 ---
 
 ## Tickets and prices

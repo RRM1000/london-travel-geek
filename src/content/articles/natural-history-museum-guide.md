@@ -42,6 +42,15 @@ faq:
 > - **Two paid exhibitions.** **Wildlife Photographer of the Year** runs 16 October 2026 to 11 July 2027 (adults £17–£21). **Jurassic Oceans: Monsters of the Deep** runs to 21 February 2027 (adults £15–£17.50).
 > - **Audio guides are free** on the museum's own site. If you would rather have reserved entry and an audio tour in one booking, <a href="https://www.getyourguide.com/activity/-t1396447?partner_id=WWP7I0R&amp;cmp=natural-history-museum-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">GetYourGuide sells one</a>.
 
+```book-box
+Title: What to book at the museum
+Option: Free entry | Museum entry ticket | Free | Guarantees you a way in at weekends and in school holidays. | See the official site | https://ticketing.nhm.ac.uk/events/GENAD-ADM
+Option: Before it opens | Out of Hours Dino Tour | £30 | An hour in the Dinosaurs gallery from 09:00 on selected dates, for ages 7 and over. | See the official site | https://www.nhm.ac.uk/events/dinotours.html
+Option: Exhibition | Wildlife Photographer of the Year | From £17 | 100 images, until 11 July 2027. Museum entry is included. | See the official site | https://ticketing.nhm.ac.uk/events/EXH-WPY62
+Option: Entry and audio | Reserved entry with an audio tour | Paid ticket | Both in one booking. The museum's own entry ticket and audio guides are free. | Check dates | 1396447
+Note: Prices are for one adult in December 2026. The galleries are free without a ticket, but you may have to queue.
+```
+
 Alfred Waterhouse's terracotta building on Cromwell Road, opened in 1881, was the UK's most visited attraction in 2025, with 7,116,929 visits according to the [Association of Leading Visitor Attractions](https://www.alva.org.uk/details.cfm?p=423). It holds 80 million specimens.
 
 *Prices and hours as of 4 December 2026.*

@@ -46,6 +46,14 @@ faq:
 > - **Combos:** the Dungeon plus the London Eye is **from £49**; all five Merlin London attractions are **from £59**, with seven days to use the rest.
 > - **What decides a visit:** the scares are jump scares, darkness, noise and smells, played for laughs. Actors pick people out of the crowd but never touch or chase anyone, and you can leave at any point.
 
+```book-box
+Title: Ways to book the London Dungeon
+Option: Just the Dungeon | Standard timed ticket | From £27 | The 75-minute tour and the drop ride. It is £35 at the door. | Check dates | 174546
+Option: Several sights | Five Merlin attractions | From £59 | Adds the London Eye, Madame Tussauds, SEA LIFE and Shrek's Adventure, within seven days. With the Eye alone it is from £49. | See the combinations | #merlins-combination-tickets
+Option: For a group | Guy Fawkes escape room | £120 a room | 60 minutes for 2 to 6 players, booked 48 hours ahead. The Dungeon tour is not included. | See the details | #the-escape-room
+Note: Prices are the cheapest online adult dates, December 2026. Under-5s are not admitted.
+```
+
 Dates, slots and prices through GetYourGuide:
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="174546" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>

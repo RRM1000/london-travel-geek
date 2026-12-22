@@ -46,6 +46,14 @@ faq:
 > - **Combos:** with the London Eye or SEA LIFE **from £49**; all five Merlin London attractions **from £59**.
 > - **What decides a visit:** it shuts at 15:00 on most weekdays, and from 5 January 2027 it is **closed on Tuesdays and Wednesdays** for the rest of January.
 
+```book-box
+Title: Ways to book Shrek's Adventure
+Option: Just Shrek | Standard timed ticket | From £21 | About an hour with live actors, then the play area. A child is from £16. | Check dates | 174660
+Option: Two sights | Shrek with the London Eye or SEA LIFE | From £49 | Both are beside it at County Hall. All five Merlin attractions are from £59, but the Dungeon takes no under-5s. | See the combinations | #merlins-combination-tickets
+Option: By train | Days Out Guide offer | A third off | For visitors who travel to London on a National Rail ticket. | See the rules | #tickets-and-prices
+Note: Prices are the cheapest online adult dates, December 2026. At the door it is £32 an adult and £26 a child.
+```
+
 Dates, slots and prices through GetYourGuide:
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="174660" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>

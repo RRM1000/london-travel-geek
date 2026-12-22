@@ -47,6 +47,15 @@ faq:
 > - **£1 tickets and free 1-Year Passes.** Anyone on Universal Credit or other named UK benefits can pre-book **£1 tickets** for up to six people per household at the State Rooms, King's Gallery and Royal Mews. Standard tickets bought direct from the Royal Collection Trust convert free to a **1-Year Pass** before you leave.
 > - **St James's Park is free (05:00–midnight).** Stand on the **Blue Bridge** for the view of the palace one way and Horse Guards and Whitehall the other, and be by **Duck Island Cottage at 14:30** when the park's pelicans are fed.
 
+```book-box
+Title: Ways to see the guard and the palace
+Option: The ceremony | Changing of the Guard walking tour | From £15 | 2 hours walking alongside the guards with an expert. 4.8 from 2,718 reviews. | Check dates | 413142
+Option: Summer | Palace entry and the Guard | From £72 | 2½ hours with timed entry to the State Rooms during the summer opening. 4.4 from 2,979 reviews. | Check dates | 49917
+Option: Winter | East Wing guided tour | £100 | The way inside while the State Rooms are closed, until 31 January 2027. Booked with the Royal Collection Trust. | See the official site | https://www.rct.uk/visit/buckingham-palace
+Option: On your own | Watch the ceremony | Free | Monday, Wednesday and Friday, weather permitting. Be at St James's Palace or Wellington Barracks from 10:00. | See where to stand | #changing-of-the-guard-days-timings-and-where-to-stand
+Note: Prices are for one adult in November 2026. State Rooms tickets on their own are £35.00 in advance.
+```
+
 Buckingham Palace, the Changing of the Guard and St James's Park sit along a single one-kilometre stretch between Victoria and Whitehall, but each runs on its own calendar. Outside is free every day of the year; going inside depends on the month, the day of the week and which entrance on Buckingham Gate you book.
 
 > ⚠️ **Rain cancels the Changing of the Guard, sometimes as late as 10:45 on the morning itself.** Check the [Household Division's official schedule](https://www.householddivision.org.uk/changing-the-guard-calendar) before setting out.

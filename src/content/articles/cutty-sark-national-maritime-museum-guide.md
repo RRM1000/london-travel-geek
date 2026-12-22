@@ -52,6 +52,14 @@ faq:
 > - **Cheaper:** National Rail 2FOR1 covers Cutty Sark if you travel by train; £3 tickets for benefit claimants; 10% off with a Max Card.
 > - **Winter 2026/27:** Santa's Grotto and an open-air ice rink at the Queen's House.
 
+```book-box
+Title: What to book in maritime Greenwich
+Option: The ship | Cutty Sark entry | Entry ticket | All decks and the hull from below, with a free audio guide on your phone. Adults pay £22 direct. | Check dates | 98235
+Option: Tea under the hull | Cutty Sark Afternoon Tea | Ship entry included | Fridays, Saturdays and Sundays at 12pm and 3pm. | See the details | #combination-tickets-since-the-observatory-closed
+Option: Free | National Maritime Museum | Free | Five minutes' walk from the ship, with Nelson's Trafalgar coat. No booking needed. | See what is there | #the-national-maritime-museum
+Note: A child aged 4 to 15 is £11 for the ship. The Royal Observatory is closed, so no ticket here includes it.
+```
+
 *Prices, hours and dates are from Royal Museums Greenwich's own pages, as of 15 November 2026.*
 
 ---

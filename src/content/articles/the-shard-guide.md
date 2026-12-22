@@ -52,6 +52,15 @@ faq:
 > - **Sunset:** in winter it falls between about 15:55 and 16:45, so a slot around 15:00 gets you daylight, dusk and the lit city.
 > - **Bags:** nothing larger than 55 x 38 x 20 cm, and no cloakroom.
 
+```book-box
+Title: Ways to book the Shard
+Option: Booked direct | Standard ticket | From £28 | Levels 68, 69 and 72 for as long as you like, with the View Guarantee if cloud hides the landmarks. | See the official site | https://www.theviewfromtheshard.com/ticket-types/
+Option: With champagne | All Inclusive ticket | From £38 | Standard entry, a glass of champagne or a non-alcoholic cocktail, and £5 to spend in the shop. | See what is included | #ticket-prices
+Option: Through GetYourGuide | The View from The Shard | Priced by date | Instant confirmation. Check the listing for its cancellation terms and whether the View Guarantee applies. | Check dates | 24625
+Option: Two by train | National Rail 2FOR1 | Two for the price of one | Booked 24 hours ahead with rail tickets. Listed until 31 December 2026. | See the discounts | #discounts-that-apply
+Note: Prices are from November 2026 and move with the day and time. The Shard is closed on most Mondays and Tuesdays until March 2027.
+```
+
 > ⚠️ **The Shard is shut on Mondays and Tuesdays from November 2026 to March 2027.** The operator's calendar runs to March 2027 and shows the gallery closed those two days, except 22 December, 28 and 29 December, and 15 and 16 February. It is also closed on 24, 25 and 26 December. Tickets are non-refundable, so check the date before you pay.
 
 ---

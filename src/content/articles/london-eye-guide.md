@@ -63,6 +63,15 @@ faq:
 > - **Weather:** Tickets are non-refundable, but you can reschedule for free up to an hour before arrival (up to 24 hours, three times, on a multi-attraction ticket) through the booking portal.
 > - **Luggage:** Suitcases can't ride the wheel; the ticket hall stores them for **£5 an item (£25 overnight)** and takes buggies for free.
 
+```book-box
+Title: Ways to book the London Eye
+Option: Just the Eye | London Eye timed ticket | From £29 | A 30-minute ride. The same price as booking direct, with free cancellation up to 24 hours before. | Check dates | 170451
+Option: Add a boat | London Eye and river cruise | From £49 | A 40-minute circular cruise from the pier at the foot of the wheel. Book your Eye slot separately, within 7 days. | Check dates | 193403
+Option: Add a bus | Eye, Big Bus and a river cruise | From £60 | A 24- or 48-hour hop-on hop-off ticket and a one-way boat. 4.4 from 6,698 reviews. | Check dates | 292175
+Option: Several sights | Five Merlin attractions | From £59 | The Eye, Madame Tussauds, SEA LIFE, the London Dungeon and Shrek's Adventure, within 7 days. | See what it saves | #1-merlin-multi-attraction-combination-tickets
+Note: Adult prices, December 2026. The Eye is £39 at the gate, and closed from 11 to 24 January 2027.
+```
+
 ## Check London Eye availability
 
 Standard entry from £29, with free cancellation up to 24 hours before your slot. Pick a date to see the slots left:

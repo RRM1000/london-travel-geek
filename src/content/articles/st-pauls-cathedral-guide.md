@@ -52,6 +52,14 @@ faq:
 > - **Bags: 45 x 30 x 25 cm at most, and there is no cloakroom.**
 > - **Passes:** the London Pass needs no booking; National Rail 2FOR1 has to be booked online.
 
+```book-box
+Title: Ways to visit St Paul's
+Option: Sightseeing | Cathedral entry ticket | £27 | The floor, crypt, dome galleries and a multimedia guide. The cathedral's price, with free cancellation up to 24 hours before. | Check dates | 19600
+Option: Behind the scenes | Treasures tour | £16 on top of entry | 60 minutes in the Triforium, with the library, Wren's Great Model and the Geometric Staircase. 141 steps. | See the tours | #tours
+Option: Free | Choral Evensong | Free | Usually 17:00 Monday to Saturday and 15:00 on Sunday. No ticket, and no sightseeing. | See the services | #free-services-and-evensong
+Note: The 90-minute floor and crypt tour is free with a ticket: ask at the Guiding Desk on the day.
+```
+
 > ⚠️ **The Cathedral is closed to sightseers on Sundays.** Services run all day, but there is no sightseeing, crypt or dome access. In 2026 the Dome Galleries opened on Sundays from 15 March to 25 October.
 
 ---

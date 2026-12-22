@@ -55,6 +55,14 @@ faq:
 > - **Dogs are welcome** on a lead. Suitcases and bags over 45 x 35 x 20 cm are not.
 > - **London Pass holders must book a slot** through Go City; **National Rail 2FOR1** is a ticket type at checkout.
 
+```book-box
+Title: Ways to visit Tower Bridge
+Option: Go inside | Tower Bridge entry ticket | £18 | The towers, glass floors and Engine Rooms. The same price as direct, with free cancellation up to 24 hours before. | Check dates | 439425
+Option: With a guide | Guided tour | £35 | 90 minutes round the towers, walkways and Engine Rooms, for up to 12 people on selected dates. | See the official site | https://www.towerbridge.org.uk/whats-on/guided-tours
+Option: Free | Watch a bridge lift | Free | Around 500 a year, best seen from the riverside. Times are published in advance. | See how to time it | #watching-a-bridge-lift
+Note: Prices are for one adult. A booked slot does not skip the bag-check queue.
+```
+
 > ⚠️ **Your booked time does not get you past the queue, and the queue is outside on the bridge.** The ticket check and bag search are at the North Tower entrance, so allow extra time and dress for the weather.
 
 ---

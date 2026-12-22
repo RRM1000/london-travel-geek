@@ -45,6 +45,14 @@ faq:
 > - **The Abbey is closed to tourist sightseeing on Sundays** — it's open for worship only.
 > - **Tickets and the London Pass.** Standard adult admission is **£32**, children (6–17) are **£14**, and concessions (65+ and students) are **£29**; under-6s go free. Pre-book a <a href="https://www.getyourguide.com/activity/-t399163?partner_id=WWP7I0R&amp;cmp=westminster-abbey-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">timed entry ticket on GetYourGuide</a>, or use **The London Pass**, which includes admission if you reserve a slot online.
 
+```book-box
+Title: Ways to visit Westminster Abbey
+Option: Sightseeing | Timed entry ticket | £32 | The royal tombs, Poets' Corner and the cloisters, with a multimedia guide. Free cancellation up to 24 hours before. | Check dates | 399163
+Option: The shrine as well | Verger tour | £10 on top of entry | The only way to reach the Shrine of Edward the Confessor. Booked in person when you arrive, not online. | See how it works | #the-verger-tour-and-what-it-gets-you
+Option: Free | Choral Evensong | Free | A sung service with no ticket. You cannot tour the tombs before or after it. | See the times | #choral-evensong-free-to-attend
+Note: A child aged 6 to 17 pays £14 for sightseeing. The Abbey is closed to sightseers on Sundays.
+```
+
 ---
 
 ## 2026 ticket prices and booking options

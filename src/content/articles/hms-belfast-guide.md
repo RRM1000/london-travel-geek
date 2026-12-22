@@ -53,6 +53,13 @@ faq:
 > - **Ladders, not lifts:** only the Main Deck, Quarterdeck, Boat Deck and café are step-free. The rest is steep ladders and hatches.
 > - **On until 11 April 2027:** *Pressure: The D-Day Decision*, a temporary display on the weather forecast behind the 1944 landings, included in your ticket.
 
+```book-box
+Title: Ways to visit HMS Belfast
+Option: On your own | General ticket | £26.80 | Nine decks, many reached only by ladder, and an audio guide. The same price as booking with IWM. | Check dates | 1499219
+Option: With a guide | Second World War tour | From £36.80 | Admission and a guided tour on Wednesdays, using ladders only. Recommended for over-16s. | See the details | #events-and-displays-winter-202627
+Note: Prices are for one adult until 31 March 2027. A child aged 5 to 15 is £13.40 and under-5s go free.
+```
+
 > ⚠️ **Most of the ship is reached by ladder, and wheelchair users cannot get below the Main Deck.** IWM warns that seeing every deck means climbing several ladders, and advises people with restricted mobility, and children under four feet tall, to skip the engine room because of its vertical ladders and narrow walkways. Pushchairs stay on the outside decks. Wear trousers or shorts rather than a skirt, and flat shoes.
 
 ---

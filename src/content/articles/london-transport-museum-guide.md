@@ -45,6 +45,14 @@ faq:
 > - **Allow an hour or two.** The galleries are open daily, 10am to 6pm, last entry 5.15pm.
 > - **What decides a visit:** it is **closed 24 to 26 December 2026**. For a quieter visit go in the afternoon; weekday afternoons in term time are the quietest.
 
+```book-box
+Title: Ways to book the Transport Museum
+Option: A year of visits | Unlimited Annual Pass | £27 | Any day the museum is open, for 12 months. Under-18s go free. | Check dates | 300767
+Option: Cheaper | Off Peak Annual Pass | £22.50 | Weekdays after 2pm, in term time and the summer holidays only. | See the passes | #tickets-and-the-annual-pass
+Option: Two by train | Days Out Guide offer | A friend goes free | Buy one Annual Pass and show a National Rail ticket and eVoucher at the museum. | See the rules | #discounts-and-the-london-pass
+Note: Adult prices, December 2026. There is no day ticket, and each visit needs a free timed slot.
+```
+
 Dates and prices through GetYourGuide:
 
 <div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="300767" data-gyg-locale-code="en-US" data-gyg-currency="GBP" data-gyg-widget="availability" data-gyg-variant="horizontal" data-gyg-partner-id="WWP7I0R"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
