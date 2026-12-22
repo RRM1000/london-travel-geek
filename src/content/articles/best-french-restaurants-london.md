@@ -68,11 +68,20 @@ French cooking in London runs from two three-star hotel dining rooms to a Farrin
 
 *££££ · Park Lane · dinner Tuesday to Saturday*
 
-**Contemporary French cooking at three Michelin stars**, inside The Dorchester on Park Lane, under chef patron Jean-Philippe Blondet.
+```venue-card
+What to order: Hand-dived scallop with citrus beurre blanc
+Price: £90 and over a head
+Opening times: Dinner Tue–Sat, 6pm to 9.30pm
+Dress code: Jackets preferred, long trousers required for men
+Where: The Dorchester, Park Lane
+Booking: ahead | Ask early for the Table Lumière
+```
 
-The restaurant puts the weight on sauces and seasonal British and French produce; signature dishes include hand-dived scallop with citrus beurre blanc and Kristal caviar. The **Table Lumière** is a private table for two to seven guests, ringed by a curtain of 4,500 optical fibres and laid with Hermès china.
+**Contemporary French cooking at three Michelin stars**, under chef patron Jean-Philippe Blondet.
 
-**Open for dinner Tuesday to Saturday, 6pm to 9.30pm, and closed Sunday and Monday.** Book the Table Lumière through the restaurant's private dining enquiry.
+The restaurant puts the weight on sauces and seasonal British and French produce; the scallop is one of the signature dishes, and comes with Kristal caviar. The **Table Lumière** is a private table for two to seven guests, ringed by a curtain of 4,500 optical fibres and laid with Hermès china.
+
+Book the Table Lumière through the restaurant's private dining enquiry.
 
 ![Two slices of rare-cooked beef with crisped artichoke, mushrooms and slivers of pear on a plain cream plate](../../assets/articles/best-french-restaurants-london/alain-ducasse-dorchester.jpg)
 
@@ -80,13 +89,22 @@ The restaurant puts the weight on sauces and seasonal British and French produce
 
 ### Hélène Darroze at The Connaught, Mayfair
 
-*££££ · Carlos Place · lunch and dinner Tuesday to Saturday* · Cited by 1 source
+*££££ · Carlos Place · lunch and dinner Tuesday to Saturday · Cited by 1 source*
+
+```venue-card
+What to order: Isle of Mull lobster, then the baba
+Price: £90 and over a head
+Opening times: Lunch and dinner, Tue–Sat
+Closed: Sunday and Monday
+À la carte: At lunch only
+Where: The Connaught, Carlos Place
+```
 
 **Three Michelin stars for cooking rooted in Hélène Darroze's native south-west France.** Her menus are built around producers she has worked with for decades.
 
-The Michelin Guide singles out the Isle of Mull lobster with tandoori spices and the signature baba with a choice of Armagnacs. The restaurant runs a seasonal tasting menu and an à la carte at lunch only.
+The Michelin Guide singles out the lobster, which comes with tandoori spices, and the signature baba with a choice of Armagnacs. There is a seasonal tasting menu.
 
-**Closed Sunday and Monday.** It is inside The Connaught, in a wood-panelled room.
+The dining room is wood-panelled.
 
 ![A seared, seed-crusted piece of foie gras in a dark jus, with a small ravioli, charred onion petals, purée dots and a blue cornflower on a ridged white plate](../../assets/articles/best-french-restaurants-london/helene-darroze-connaught.jpg)
 
@@ -98,13 +116,20 @@ The Michelin Guide singles out the Isle of Mull lobster with tandoori spices and
 
 ### Bouchon Racine, Clerkenwell
 
-*£££ · Cowcross Street · above the Three Compasses pub* · Cited by 3 sources
+*£££ · Cowcross Street · above the Three Compasses pub · Cited by 3 sources*
 
-**Henry Harris cooking French bistro food above the Three Compasses pub**, a few steps from Farringdon station, **named the best restaurant in the UK at the 2026 National Restaurant Awards**.
+```venue-card
+What to order: Escargots, duck confit or steak tartare
+Price: £40 to £70 a head
+Opening times: Lunch and dinner, Tue–Sat
+Closed: Sunday and Monday
+Where: Cowcross Street, a few steps from Farringdon station
+Booking: ahead | Phone 020 7253 3368, 9am to 11am, up to 30 days ahead
+```
 
-The menu is the Gallic classics: **escargots, duck confit and steak tartare**, with sharing dishes.
+**Henry Harris cooking French bistro food above the Three Compasses pub**, and **named the best restaurant in the UK at the 2026 National Restaurant Awards**.
 
-**Open for lunch and dinner Tuesday to Saturday; closed Sunday and Monday.** Bookings open 30 days ahead and are taken by phone: call between 9am and 11am on 020 7253 3368.
+The menu is the Gallic classics, with sharing dishes.
 
 ![Tomatoes, green beans, anchovy fillets, almonds and croutons piled on a bed of cream on a white plate, on a white tablecloth](../../assets/articles/best-french-restaurants-london/bouchon-racine.jpg)
 
@@ -112,11 +137,19 @@ The menu is the Gallic classics: **escargots, duck confit and steak tartare**, w
 
 ### La Poule au Pot, Belgravia
 
-*££££ · Ebury Street · outdoor seating in warmer months* · Cited by 1 source
+*££££ · Ebury Street · outdoor seating in warmer months · Cited by 1 source*
+
+```venue-card
+What to order: La poule au pot, chicken in a pot
+Price: £90 and over a head
+Good for: A romantic dinner
+Outside: Seating in the warmer months
+Where: Ebury Street, Belgravia
+```
 
 **A Belgravia restaurant whose interior of dried flowers and bric-à-brac has changed little since the 1960s.**
 
-The house dish is **la poule au pot**, chicken in a pot, alongside **coq au vin**, **bœuf bourguignon** and rabbit with mustard sauce. The restaurant has an extensive outdoor seating area for the warmer months, and Harden's guide has voted it best for romance in London.
+The house dish is on the menu alongside **coq au vin**, **bœuf bourguignon** and rabbit with mustard sauce. The outdoor seating area is extensive, and Harden's guide has voted it best for romance in London.
 
 ![Coq au vin in a terracotta dish set on a green-patterned plate, with mashed potato in a floral bowl, a glass of white wine and a wooden pepper mill on the table](../../assets/articles/best-french-restaurants-london/la-poule-au-pot.jpg)
 
@@ -130,23 +163,36 @@ The house dish is **la poule au pot**, chicken in a pot, alongside **coq au vin*
 
 ### Otto's, Gray's Inn Road
 
-*££££ · Gray's Inn Road · pressed duck pre-booked only* · Cited by 4 sources
+*££££ · Gray's Inn Road · pressed duck pre-booked only · Cited by 4 sources*
+
+```venue-card
+What to order: Pressed duck, five courses
+Price: £250 a head, for two or more
+Opening times: Lunch Tue–Fri, dinner Tue–Sat
+Christmas: Shuts after lunch on 23 December, reopens 8 January 2027
+Where: Gray's Inn Road
+Booking: ahead | Duck by pre-booking only; £50 a head to cancel inside a week
+```
 
 **Canard à la presse carved and pressed at the table by Otto himself**, a classical French service few London restaurants still perform.
 
-The pressed duck is a five-course menu at **£250 a head, for a minimum of two guests, pre-booking required**, with a card taken at booking and a £50-a-head charge for cancelling inside a week. It opens with Oscietra caviar and ends with duck leg in black truffle sauce. Otto's also presses lobster and pigeon.
-
-**Lunch Tuesday to Friday, dinner Tuesday to Saturday; closed Sunday and Monday.** The restaurant closes after lunch on 23 December and reopens on Friday 8 January 2027.
+A card is taken at booking. The duck menu opens with Oscietra caviar and ends with duck leg in black truffle sauce. Otto's also presses lobster and pigeon.
 
 ### Brooklands, Belgravia
 
 *££££ · on the roof of the Peninsula · dinner Tuesday to Saturday*
 
-**Claude Bosi cooking on the roof of The Peninsula**, in a room named after the Surrey racetrack, with a **scale model of Concorde hanging from the ceiling**.
+```venue-card
+What to order: Lake District lamb, Cornish squid
+Price: £90 and over a head
+Opening times: Dinner Tue–Sat, 6pm to 9.30pm
+Closed: Sunday and Monday
+Where: The roof of The Peninsula, Belgravia
+```
 
-The Michelin Guide, which lists it as modern cuisine, describes finely detailed cooking built on British ingredients such as Lake District lamb and Cornish squid.
+**Claude Bosi's cooking**, in a room named after the Surrey racetrack, with a **scale model of Concorde hanging from the ceiling**.
 
-**Dinner Tuesday to Saturday, 6pm to 9.30pm; closed Sunday and Monday.**
+The Michelin Guide, which lists it as modern cuisine, describes finely detailed cooking built on British ingredients.
 
 ![Four small tasting-menu courses on separate white plates and a bowl, each holding a single mouthful, on a white tablecloth](../../assets/articles/best-french-restaurants-london/brooklands.jpg)
 
@@ -158,45 +204,70 @@ The Michelin Guide, which lists it as modern cuisine, describes finely detailed 
 
 ### Camille, Borough
 
-*£££ · Stoney Street, Borough Market* · Cited by 3 sources
+*£££ · Stoney Street, Borough Market · Cited by 3 sources*
 
-A casual bistro in the heart of Borough Market, built around regional French cooking, with a small bar and window counter seats.
+```venue-card
+What to order: Snout cassoulet, then burnt milk tart
+Price: £40 to £70 a head
+Opening times: Mon dinner, Tue–Sat lunch and dinner, Sun lunch
+Where: Stoney Street, Borough Market
+Booking: ahead | Up to six; walk-ins sit at the bar
+```
 
-The à la carte runs from **Carlingford oysters and venison tartare** to **snout cassoulet**, calves' brain with café de Paris butter and a **burnt milk tart**, with a daily specials board. The wine list is living wines from growers across France who avoid chemicals in the vineyard and cellar.
+A casual bistro built around regional French cooking, with a small bar and window counter seats.
 
-Open Monday dinner, lunch and dinner Tuesday to Saturday, and Sunday lunch. It takes bookings for up to six; walk-ins sit at the bar.
+The à la carte also has **Carlingford oysters, venison tartare** and calves' brain with café de Paris butter, with a daily specials board. The wine list is living wines from growers across France who avoid chemicals in the vineyard and cellar.
 
 ### Casse-Croûte, Bermondsey
 
-*£££ · Bermondsey Street* · Cited by 5 sources
+*£££ · Bermondsey Street · Cited by 5 sources*
+
+```venue-card
+What to order: Off the day's blackboard
+Price: £40 to £70 a head
+Opening times: Lunch daily from noon, dinner Mon–Sat from 6pm
+Where: Bermondsey Street
+Booking: walk-in | Or phone 020 7407 2140
+```
 
 **Three starters, three mains and three puddings chalked on a blackboard each day**, in a small bistro of gingham tablecloths and vintage aperitif posters.
 
 Chef Sylvain Soulard, from Normandy, writes the board around what his suppliers send that day. The wine list is French only, from small and organic producers.
 
-Lunch is served from noon Monday to Sunday and dinner from 6pm Monday to Saturday. **Walk in or phone on 020 7407 2140 to book.**
-
 ![A plate of galette with charcuterie and salad on a checked tablecloth](../../assets/articles/best-french-restaurants-london/casse-croute.jpg)
 *Casse-Croûte, Bermondsey Street. Photo: [Bex.Walton](https://www.flickr.com/photos/7831824@N04/34881836400), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-
 ### Pique-Nique, Bermondsey
 
-*£££ · Tanner Street Park* · Cited by 4 sources
+*£££ · Tanner Street Park · Cited by 4 sources*
 
-**The Casse-Croûte team's French restaurant and rôtisserie in Tanner Street Park, Bermondsey**, with Sylvain Soulard also heading the kitchen here.
+```venue-card
+What to order: Something off the rôtisserie
+Price: £40 to £70 a head
+Opening times: Mon–Tue from 5.30pm, Wed–Sat from noon, Sun noon to 5pm
+Where: Tanner Street Park, Bermondsey
+Booking: ahead | On OpenTable
+```
 
-Open Monday and Tuesday from 5.30pm, Wednesday to Saturday from noon and Sunday noon to 5pm. Bookings go through OpenTable.
+**The Casse-Croûte team's French restaurant and rôtisserie**, with Sylvain Soulard also heading the kitchen here.
 
 ### 64 Goodge Street, Fitzrovia
 
-*££££ · Michelin star · 64 Goodge Street* · Cited by 3 sources
+*££££ · Michelin star · 64 Goodge Street · Cited by 3 sources*
+
+```venue-card
+What to order: Save room for the tarte Tatin
+Price: £90 and over a head; less on the early-evening menu
+Opening times: Lunch and dinner Mon–Sat
+Last bookings: 2.15pm and 9.30pm
+Closed: Sunday
+Where: 64 Goodge Street
+Booking: ahead | On OpenTable
+```
 
 **A one-Michelin-star Fitzrovia restaurant from the Woodhead Restaurant Group**, alongside Portland, Clipstone and The Quality Chop House, with British Racing Green walls, candlelit tables and a semi-open kitchen.
 
-Chef Stuart Andrew cooks what the restaurant calls French cooking from an outsider's perspective; the Michelin Guide says to save room for the tarte Tatin and notes an early-evening menu that offers value. Bookings go through OpenTable.
-
-Lunch and dinner Monday to Saturday (last bookings 2.15pm and 9.30pm); closed Sunday.
+Chef Stuart Andrew cooks what the restaurant calls French cooking from an outsider's perspective; the tarte Tatin and the value of the early-evening menu are the Michelin Guide's tips.
 
 ![A chicken breast with crisp skin and a slice of stuffed ballotine in a glossy red wine sauce, with mushrooms, glazed shallots, watercress and a quenelle, on a blue-rimmed plate](../../assets/articles/best-french-restaurants-london/64-goodge-street.jpg)
 
@@ -204,23 +275,36 @@ Lunch and dinner Monday to Saturday (last bookings 2.15pm and 9.30pm); closed Su
 
 ### Maison François, St James's
 
-*£££ · Duke Street · breakfast, lunch and dinner* · Cited by 3 sources
+*£££ · Duke Street · breakfast, lunch and dinner · Cited by 3 sources*
 
-**A Parisian-style brasserie on Duke Street, St James's**, serving breakfast, lunch and dinner.
+```venue-card
+What to order: Plateau de fruits de mer, or steak frites
+Price: £40 to £70 a head
+Opening times: Breakfast, lunch and dinner
+Kitchen: To 9.30pm Mon–Thu, 10pm Fri–Sat, 9pm Sun
+Where: Duke Street, St James's
+Booking: ahead | Up to two months ahead
+```
 
-The menu runs to a **plateau de fruits de mer** for the table, steak frites with béarnaise or bordelaise, beef tartare prepared to order, and a **steak Diane carved at the table, pre-order only**. **Frank's**, the deli and bar à vin, takes no reservations; the brasserie books two months ahead.
+**A Parisian-style brasserie with a deli and bar à vin, Frank's**, which takes no reservations.
 
-The kitchen closes at 9.30pm Monday to Thursday, 10pm Friday and Saturday and 9pm on Sunday.
+The seafood platter is for the table, and the steak frites come with béarnaise or bordelaise. There is beef tartare prepared to order, and a **steak Diane carved at the table, pre-order only**.
 
 ### Les 2 Garçons, Crouch End
 
-*£££ · Middle Lane, Crouch End* · Cited by 2 sources
+*£££ · Middle Lane, Crouch End · Cited by 2 sources*
+
+```venue-card
+What to order: Confit de canard, then tarte fine aux pommes
+Price: £40 to £70 a head
+Opening times: Tue–Fri from 5pm, Sat from 1pm, Sun 1pm to 8pm
+Closed: Monday
+Where: Middle Lane, Crouch End
+```
 
 **A Crouch End bistro de quartier run by Robert Reid and Jean-Christophe Slowik, who met in 1998 at The Oak Room under Marco Pierre White.**
 
-Expect hearty French country food: **confit de canard with white haricot beans and mushrooms, steak frites and tarte fine aux pommes**, alongside a daily blackboard menu.
-
-Open Tuesday to Friday from 5pm, Saturday from 1pm and Sunday 1pm to 8pm; **closed Monday**.
+Expect hearty French country food. The confit comes with white haricot beans and mushrooms, and there are **steak frites** and a daily blackboard menu.
 
 ---
 
@@ -230,13 +314,20 @@ Open Tuesday to Friday from 5pm, Saturday from 1pm and Sunday 1pm to 8pm; **clos
 
 ### Mon Plaisir, Covent Garden
 
-*£££ · Monmouth Street · pre-theatre menu* · Cited by 3 sources
+*£££ · Monmouth Street · pre-theatre menu · Cited by 3 sources*
 
-**Open on Monmouth Street since 1943**, long known as London's oldest family-run French restaurant, with a celebrated bar from Lyon and four dining rooms. Fabio Lauro bought it in April 2022.
+```venue-card
+What to order: Onion soup, then beef cheek bourguignon
+Price: £40 to £70 a head
+Opening times: Daily from noon; last seating 10pm, 8pm Sunday
+Good for: Theatre, with a pre-theatre menu
+Where: Monmouth Street, Covent Garden
+Booking: ahead | Tell them your curtain time
+```
 
-The à la carte starts with onion soup or escargots in garlic butter and goes on to beef cheek bourguignon or sole meunière. The Cambridge Theatre and Donmar Warehouse are about two minutes away, so tell them your curtain time when you book.
+**Open since 1943**, long known as London's oldest family-run French restaurant, with a celebrated bar from Lyon and four dining rooms. Fabio Lauro bought it in April 2022.
 
-Open Monday to Saturday from noon, last seating 10pm, and Sunday from noon, last seating 8pm.
+The à la carte also has escargots in garlic butter and sole meunière. The Cambridge Theatre and Donmar Warehouse are about two minutes away.
 
 ![A tureen of soup with croutons on a lion-footed bowl](../../assets/articles/best-french-restaurants-london/mon-plaisir.jpg)
 
@@ -244,25 +335,42 @@ Open Monday to Saturday from noon, last seating 10pm, and Sunday from noon, last
 
 ### L'Escargot, Soho
 
-*£££ · Greek Street · prix fixe for the theatre* · Cited by 3 sources
+*£££ · Greek Street · prix fixe for the theatre · Cited by 3 sources*
+
+```venue-card
+What to order: Escargots with garlic butter, tournedos Rossini
+Price: £40 to £70 a head
+Opening times: Mon–Sat noon to 3pm and 5pm to 10.30pm, Sun noon to 3.30pm
+Late-night menu: Thursday to Saturday
+Good for: Theatre, with a prix fixe
+Where: Greek Street, Soho
+```
 
 **Established in 1896 and on Greek Street since 1927**, with private dining rooms upstairs.
 
-The menu is Parisian grand brasserie: **escargots with garlic butter**, lobster bisque, pâté en croûte, **tournedos Rossini** and a soufflé. The prix fixe is built to get you to your theatre seat before the curtain.
+The menu is Parisian grand brasserie: besides the snails and the Rossini there is lobster bisque, pâté en croûte and a soufflé. The prix fixe is built to get you to your theatre seat before the curtain.
 
-Lunch noon to 3pm and dinner 5pm to 10.30pm Monday to Saturday (last orders), with a late-night menu Thursday to Saturday; Sunday is lunch only, to 3.30pm.
+Last orders at dinner are at 10.30pm.
 
 ![The green awnings and frontage of L'Escargot on Greek Street](../../assets/articles/best-french-restaurants-london/l-escargot.jpg)
 *L'Escargot, Greek Street. Photo: [michaeljohnbutton](https://www.flickr.com/photos/73156278@N08/9671711481), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-
 ### The French House, Soho
 
-*££ · Dean Street · no music, no phones* · Cited by 5 sources
+*££ · Dean Street · no music, no phones · Cited by 5 sources*
+
+```venue-card
+What to order: From the day's menu, upstairs
+Lunch: Mon–Sat, noon to 3pm
+Dinner: Mon–Sat, 6pm to 9.30pm
+House rules: No music, no phones
+Where: Dean Street, Soho
+Booking: ahead | Up to 60 days ahead, six people at most
+```
 
 **A Soho pub with a small restaurant upstairs.** The bar's rule is no music, no machines, no television and no mobile phones.
 
-The upstairs room serves lunch from noon to 3pm and dinner from 6pm to 9.30pm, Monday to Saturday, on a menu that changes daily, in two sittings. Reservations open 60 days ahead, take card details and are limited to six people. The bar takes no reservations.
+The upstairs menu changes daily and is served in two sittings. Reservations take card details. The bar takes no reservations.
 
 ![The upstairs dining room at The French House, red walls hung with framed black-and-white photographs around an ornate silver mirror, with bentwood chairs and white-clothed tables](../../assets/articles/best-french-restaurants-london/the-french-house.jpg)
 
@@ -270,41 +378,61 @@ The upstairs room serves lunch from noon to 3pm and dinner from 6pm to 9.30pm, M
 
 ### Galvin La Chapelle, Spitalfields
 
-*££££ · Michelin star · Grade II listed former school* · Cited by 3 sources
+*££££ · Michelin star · Grade II listed former school · Cited by 3 sources*
 
-**A Michelin-starred dining room in a Grade II listed former school** on Spital Square, with soaring stone ceilings and arched windows.
+```venue-card
+What to order: Dorset crab raviolo
+Price: Sunday lunch £52 for two courses, £58 for three
+Tasting menu: Eight courses, £155
+Opening times: Daily, lunch and dinner
+Where: Spital Square, Spitalfields
+```
 
-The Michelin Guide calls the cooking classically French; Galvin's own site calls the menu Mediterranean. Expect **Dorset crab raviolo**, wood-fired Anjou pigeon and barbecued Cornish monkfish, or an eight-course tasting menu at £155 (checked 1 December 2026).
+**A Michelin-starred dining room in a Grade II listed former school**, with soaring stone ceilings and arched windows.
 
-Sunday lunch is £52 for two courses or £58 for three. The restaurant opens for lunch and dinner every day.
+The Michelin Guide calls the cooking classically French; Galvin's own site calls the menu Mediterranean. Besides the raviolo, expect wood-fired Anjou pigeon and barbecued Cornish monkfish. The tasting menu price was checked on 1 December 2026.
 
 ![Sliced duck breast with red cabbage and a dark sauce](../../assets/articles/best-french-restaurants-london/galvin-la-chapelle.jpg)
 *Galvin La Chapelle, Spitalfields. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/4286655868), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-
 ### Chez Bruce, Wandsworth
 
-*££££ · Michelin star · by Wandsworth Common* · Cited by 2 sources
+*££££ · Michelin star · by Wandsworth Common · Cited by 2 sources*
 
-**A neighbourhood restaurant on Bellevue Road that the Michelin Guide credits with a standard of cooking held for over 20 years.**
+```venue-card
+What to order: The standard lunch menu
+Price: £68.50 for three courses at lunch
+Opening times: Lunch and dinner Tue–Sun
+Closed: Monday, and 4 to 19 January 2027
+To drink: Bring your own bottle, for corkage
+Where: Bellevue Road, by Wandsworth Common
+```
 
-The Michelin Guide describes traditional, carefully prepared dishes built on quality seasonal produce, and a corkage option that lets you bring a bottle from your own cellar. The standard lunch menu is £68.50 for three courses, excluding service (checked 1 December 2026).
+**A neighbourhood restaurant that the Michelin Guide credits with a standard of cooking held for over 20 years.**
 
-Open lunch and dinner Tuesday to Sunday; closed Monday. It closes from 4 January until the evening of 19 January 2027.
+The Michelin Guide describes traditional, carefully prepared dishes built on quality seasonal produce. The lunch price excludes service (checked 1 December 2026).
+
+After the January break it reopens on the evening of the 19th.
 
 ![The frontage of Chez Bruce beside Wandsworth Common](../../assets/articles/best-french-restaurants-london/chez-bruce.jpg)
 *Chez Bruce, Wandsworth. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2879798210), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-
 ### Planque, Haggerston
 
-*£££ · Acton Mews, Haggerston · a wine warehouse* · Cited by 2 sources
+*£££ · Acton Mews, Haggerston · a wine warehouse · Cited by 2 sources*
 
-**A wine warehouse with a restaurant attached** on Acton Mews in Haggerston; members keep wine in their own cellar space there.
+```venue-card
+What to order: French-leaning dishes to share
+Price: £40 to £70 a head; Saturday set lunch £45
+Opening times: Dinner Tue–Sat, lunch Saturday
+Good to know: Alcohol only with food
+Where: Acton Mews, Haggerston
+Booking: ahead | Up to 60 days ahead; a few seats for walk-ins
+```
 
-The à la carte is French-leaning dishes meant for sharing. On Saturday lunch there is only a **£45 set menu**. You do not need to be a member to eat there, but alcohol is served only with food.
+**A wine warehouse with a restaurant attached**; members keep wine in their own cellar space there.
 
-Open for dinner Tuesday to Saturday and lunch on Saturday. Reservations open 60 days ahead and a few seats are held for walk-ins.
+You do not need to be a member to eat there. Saturday lunch is the set menu only.
 
 ---
 
