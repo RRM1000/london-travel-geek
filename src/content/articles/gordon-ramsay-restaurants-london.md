@@ -114,7 +114,7 @@ Michelin gives three stars to Chelsea and one each to High, Pétrus and 1890. Ti
 
 ```venue-card
 What to order: Lobster, langoustine and salmon ravioli
-Price: £190 à la carte, festive lunch £175
+Price: £190 à la carte
 Opening times: Tue–Sat, lunch from noon, dinner from 6pm
 Paying: Card only
 Where: 68 Royal Hospital Road, SW3 4HP
@@ -128,7 +128,9 @@ The flagship opened in 1998 and has held three stars since 2001. The Good Food G
 
 *The dining room on Royal Hospital Road.*
 
-The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. The festive lunch menu, dated 1 December 2026, is three courses; the à la carte price is from the menu dated 8 October 2026. Chef de Cuisine Kim Ratcharoen runs the kitchen.
+The room is small and quiet, with cream walls, a low ceiling and pink upholstered chairs; The Infatuation compares it to the inside of a suede driving shoe. The à la carte price is from the October 2026 menu. Chef de Cuisine Kim Ratcharoen runs the kitchen.
+
+The three-course festive lunch is £175. {until=2026-12-31}
 
 ### Restaurant Gordon Ramsay High, 22 Bishopsgate
 
@@ -220,7 +222,7 @@ Button: Book a table | https://www.gordonramsayrestaurants.com/savoy-grill/book-
 
 The Savoy's grill room opened in 1904, and Ramsay's name has been over the door for about a quarter of a century. The **soufflé** comes with a smoked haddock and Montgomery cheddar sauce, and the **Wellington** with truffle and red wine jus; the charcoal grill carries a côte de bœuf for two at £150. Michelin calls the décor "elegant and opulent in equal measure".
 
-Last bookings are an hour before closing. The pre-theatre menu is £68 for three courses; both prices are for its November 2026 festive form. Time Out gave it four out of five in 2023.
+Last bookings are an hour before closing. The pre-theatre menu was £62 for two courses and £68 for three in November 2026. Time Out gave it four out of five in 2023.
 
 ### Lucky Cat at 22 Bishopsgate, The City
 
