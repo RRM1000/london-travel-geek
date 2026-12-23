@@ -9,9 +9,9 @@ heroImageSource: "https://www.pexels.com/photo/delicious-tacos-al-pastor-with-fr
 heroImageLicense: "Pexels License"
 heroImageLicenseUrl: "https://www.pexels.com/license/"
 publishedAt: 2026-08-31
-updatedAt: 2026-12-19
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-31
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -106,7 +106,7 @@ The nearest to Oxford Circus and Piccadilly Circus:
 
 ```venue-card
 What to order: The seven-course menu
-Price: £165 (December 2026)
+Price: £165
 Closed: Sunday and Monday
 To drink: Mezcal in the Mezcaleria bar
 Where: Marylebone
@@ -115,6 +115,8 @@ Button: Visit the website | https://www.kolrestaurant.com/
 ```
 
 **Santiago Lastra cooks Mexican technique using British ingredients, with no imported produce at all.** It holds a Michelin star.
+
+It is closed from 24 to 28 December and on 3 and 4 January. {until=2027-01-04}
 
 Instead of avocados and imported chillies, Lastra cooks with British produce.
 
