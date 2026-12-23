@@ -3,8 +3,8 @@ title: "The Best Immersive Experiences in London: What's Actually Still Open"
 seoTitle: "Best Immersive Experiences London 2027: Still Open"
 description: "Immersive shows close constantly. What is open, what opens next and what has shut, with prices and dates from the operators."
 publishedAt: 2026-07-02
-updatedAt: 2026-11-21
-reviewBy: 2026-12-25
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -18,7 +18,7 @@ faq:
   - q: "Can you still do You Me Bum Bum Train?"
     a: "No. The last run ended in 2025 and there is no ballot open or announced return. The only way in is the mailing list on its own site."
   - q: "Which immersive experiences are good for children?"
-    a: "Shrek's Adventure and the Paddington Bear Experience are built for young families. Alice Immersive Wonderland (from 13 November) and the Euphoria balloon museum at ExCeL are for all ages, and Wundrful World of Christmas is for ages 3 to 8. Most of the rest have age limits: Bridge Command and Peaky Blinders are 16+, Alcotraz and Moonshine Saloon 18+, and the standard Traitors sessions 18+."
+    a: "Shrek's Adventure and the Paddington Bear Experience are built for young families. Alice Immersive Wonderland (to 21 March 2027), Wallace & Gromit at Lightroom (to 21 February) and the Euphoria balloon museum at ExCeL are for all ages. Most of the rest have age limits: Bridge Command and Peaky Blinders are 16+, Alcotraz and Moonshine Saloon 18+, and the standard Traitors sessions 18+."
   - q: "Do you have to join in at immersive shows?"
     a: "At some, yes, and you cannot hide. Faulty Towers, Bridge Command, Alcotraz and The Traitors all require you to play a part. Frameless, Lightroom, ABBA Voyage and Outernet ask nothing of you."
 heroImage: "../../assets/articles/immersive-experiences-london/immersive-experiences-london.jpg"
@@ -29,9 +29,9 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 ---
 
-> 💡 **The Short Version:** **Bridge Command** is the most interactive: you crew a starship with a real job. **Mamma Mia! The Party** is the big night out. **Faulty Towers** is the funniest, and you cannot hide from it. **Frameless** is for people who hate being spoken to. **Outernet is free.** Open now: Alice Immersive Wonderland (from 13 November) and Wundrful World of Christmas (until 24 December). Opening next: Phantom Peak at Stratford (12 February) and Secret Cinema's Pirates of the Caribbean (16 February). Closed: Jeff Wayne's War of the Worlds, Vikings, the Gunpowder Plot and LUMINISCENCE.
+> 💡 **The Short Version:** **Bridge Command** is the most interactive: you crew a starship with a real job. **Mamma Mia! The Party** is the big night out. **Faulty Towers** is the funniest, and you cannot hide from it. **Frameless** is for people who hate being spoken to. **Outernet is free.** Ending soon: Monopoly Lifesized (January 2027), Wallace & Gromit at Lightroom (21 February) and Alice Immersive Wonderland (21 March). Opening next: Lightroom's Matisse (27 January), Phantom Peak at Stratford (12 February), Secret Cinema's Pirates of the Caribbean (16 February) and Lightroom's dinosaurs (27 March). Closed: Jeff Wayne's War of the Worlds, Vikings, the Gunpowder Plot and LUMINISCENCE.
 
-*Prices and dates as of October 2026.*
+*Prices and dates as of December 2026.*
 
 ---
 
@@ -59,10 +59,11 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **ABBA Voyage** | Pudding Mill Lane | £40.50 | No |
 | **Frameless** | Marble Arch | £29.50 | No |
 | **Absurd City** | White City | see below | Optional |
-| **Lightroom: Wallace & Gromit** | King's Cross | £25 · **to 4 Jan** | No |
-| **Lightroom: David Bowie** | King's Cross | £25 · **to 10 Jan** | No |
+| **Alice Immersive Wonderland** | Canada Water | £26 · **to 21 March** | Live performers |
+| **Lightroom: Wallace & Gromit** | King's Cross | £25 · **to 21 February** | No |
+| **Lightroom: David Bowie** | King's Cross | £25 · **to 10 April** | No |
 | **Euphoria, Balloon Museum** | Custom House | see below | Hands-on |
-| **House of Dreamers** | Custom House | see below | No · **to January** |
+| **House of Dreamers** | Custom House | see below | No · **to 25 February** |
 | **Timewalk** | Custom House | see below | No |
 | **Outernet** | Tottenham Court Rd | **Free** | No |
 | **[The London Dungeon](/articles/london-dungeon-guide/)** | Waterloo | £27 | You may be picked on |
@@ -96,26 +97,7 @@ Button: Book tickets | https://www.aliceimmersivewonderland.com
 
 The spaces follow Alice from the rabbit hole to the Queen's court, ending with a 20-minute projection-mapped finale. Children who cannot walk must be carried. Strobe lighting is used. Seniors, students and NHS staff pay £22.50, under-4s need a £1.50 ticket, and under-16s need a ticket-holding adult.
 
-### Wundrful World of Christmas, Immerse LDN at ExCeL — until 24 December 2026
-
-*Adults £29.90 off-peak, £34.90 peak; children £24.90 and £29.90 · about 50 minutes, plus the Elves' Playground · ages 3 to 8 · Custom House*
-
-```venue-card
-What it is: A timed walk to Santa's Grotto
-Price: £29.90 to £34.90; children £24.90 to £29.90
-How long: About 50 minutes, plus the playground
-Ages: 3 to 8
-Dates: Selected days until 24 December 2026
-Where: Immerse LDN, ExCeL · Custom House
-Booking: ticket | Arrive 15 minutes before your slot
-Button: See dates and tickets | https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas
-```
-
-The route to the North Pole takes in a lift ride, a snow-covered Enchanted Forest, the Elves' Workshop, Mrs Claus's kitchen and Santa's Grotto, where each group has its photo taken. Every child leaves with a small gift and a letter to post to Santa.
-
-Every child needs a ticket, babies included (under-12-months tickets are free). The lower prices are off-peak. The Elves' Playground afterwards has light installations, gentle fairground rides and food stalls, which cost extra; cards only.
-
-### Lightroom: Matisse: Joy, King's Cross — 27 January to 8 May 2027
+### Lightroom: Matisse: Joy, King's Cross — 27 January to 9 May 2027
 
 *Adults from £25, students and under-18s from £15 · about 1 hour · all ages*
 
@@ -124,13 +106,29 @@ What it is: Paintings and cut-outs projected on the walls
 Price: From £25, students and under-18s £15
 How long: About 1 hour
 Ages: All
-Dates: 27 January to 8 May 2027
+Dates: 27 January to 9 May 2027
 Where: King's Cross
 Booking: ticket
 Button: Book tickets | https://lightroom.uk/whats-on/matisse-joy/
 ```
 
 The work covers four 11-metre walls and the floor, with new artwork by Yinka Ilori. BSL and relaxed showings run in March and April. A £2 transaction fee applies per order.
+
+### Lightroom: Prehistoric Planet, King's Cross — 27 March to 6 June 2027
+
+*Adults from £25, students and under-18s from £15, under-3s free · all ages*
+
+```venue-card
+What it is: Life-size dinosaurs, narrated by Damian Lewis
+Price: From £25, students and under-18s £15
+Ages: All; under-3s free
+Dates: 27 March to 6 June 2027
+Where: Lightroom, King's Cross
+Booking: ticket
+Button: Book tickets | https://lightroom.uk/whats-on/prehistoric-planet/
+```
+
+*Prehistoric Planet: Discovering Dinosaurs* mixes scenes from the Apple TV series with new computer-generated sequences, to a score by Hans Zimmer, Anže Rozman and Kara Talve. A £2 transaction fee applies per order.
 
 ### Phantom Peak, Westfield Stratford City — from 12 February 2027
 
@@ -252,7 +250,7 @@ Button: Visit the website | https://www.thetraitorslive.co.uk/
 
 The format comes from the television series: Traitors, Faithfuls, murders and banishments. It is two hours of game plus onboarding and a bar either side. You are mixed in with strangers unless you book a private table.
 
-Family Friendly slots are recommended for 14+, with identical gameplay, murders included. The cheapest tickets are available in every time slot, and doors open 45 minutes early.
+Dates after April 2027 are still to be released. Family Friendly slots are recommended for 14+, with identical gameplay, murders included. The cheapest tickets are available in every time slot, and doors open 45 minutes early.
 
 ![The bar at The Traitors Live Experience, panelled in dark wood with green velvet curtains and patterned wallpaper](../../assets/articles/immersive-experiences-london/traitors-live-bar.jpg)
 
@@ -540,16 +538,16 @@ The Wunderground Bar & Kitchen is open without a ticket. Adult-only After Hours 
 What it is: Three shows of art, light and history
 How long: 1 to 1.5 hours for Euphoria
 Ages: All
-Dates: Euphoria to August 2027, Dreamers January, Timewalk October
+Dates: Euphoria to August 2027, Dreamers February, Timewalk October
 Cable Car: £3 single for ticket holders
 Where: Immerse LDN, ExCeL · 3 min from Custom House
 Booking: ticket
 Button: Book Euphoria | https://london.balloonmuseum.world/en/shop/tickets
 ```
 
-**[Euphoria: Art is in the Air](https://london.balloonmuseum.world/en/shop/tickets)** (Balloon Museum, 24 October 2026 to August 2027) has 13 giant artworks that react to you: an inflatable maze, a vortex, a room of hundreds of balloons. It spans two floors with lift access.
+**[Euphoria: Art is in the Air](https://london.balloonmuseum.world/en/shop/tickets)** (Balloon Museum, to 22 August 2027) has 13 giant artworks that react to you: an inflatable maze, a vortex, a room of hundreds of balloons. It spans two floors with lift access.
 
-**[House of Dreamers](https://www.immerseldn.com/events/house-dreamers-london)** (to January 2027) is 16 installations by the designers Elena and Giulia Sella.
+**[House of Dreamers](https://www.immerseldn.com/events/house-dreamers-london)** (to 25 February 2027) is 16 installations by the designers Elena and Giulia Sella.
 
 **[Timewalk](https://www.immerseldn.com/events/timewalk-immersive-experience-museum)** (to October 2027) tells the story of ancient civilisations, from Babylon and Egypt to the Maya and Rapa Nui, in projection and sound. It has narration in 25 languages and a separate children's version.
 
@@ -571,13 +569,13 @@ Button: Visit the website | https://frameless.com/
 
 The four galleries show more than forty works by Van Gogh, Monet, Klimt, Dalí, Kandinsky and Canaletto, with an original score.
 
-Friday and Saturday close at 10pm, Sunday at 6pm. The Lates are on Friday and Saturday evenings, and under-18s have to be out by 4pm those days. Chilled sessions and deaf and hard-of-hearing support run, and carers get a free ticket.
+Friday and Saturday close at 10pm, Sunday at 6pm. The Lates are on Friday and Saturday evenings: child tickets stop at 4pm on those days, and under-18s must leave by 6pm. An adult ticket rises to £33.50, plus a £1.25 booking fee, over the Christmas holidays. Chilled sessions and deaf and hard-of-hearing support run, and carers get a free ticket.
 
 ![A visitor silhouetted against Van Gogh's Starry Night Over the Rhone projected across two walls and the floor at Frameless](../../assets/articles/immersive-experiences-london/frameless-van-gogh.jpg)
 
 *Van Gogh's Starry Night at Frameless.*
 
-### Larger Than Life: Wallace & Gromit, Lightroom — to 4 January 2027
+### Larger Than Life: Wallace & Gromit, Lightroom — to 21 February 2027
 
 *Adults from £25, students and under-18s from £15, under-3s free in selected slots · 50 minutes · King's Cross*
 
@@ -586,7 +584,7 @@ What it is: Aardman's 50 years on eleven-metre walls
 Price: From £25, students and under-18s £15
 How long: 50 minutes, on a loop
 Under-3s: Free in selected slots
-Dates: To 4 January 2027
+Dates: To 21 February 2027
 Where: Lightroom, King's Cross
 Booking: ticket | Half-hour entry slots
 Button: Book tickets | https://lightroom.uk/whats-on/larger-than-life/
@@ -594,17 +592,17 @@ Button: Book tickets | https://lightroom.uk/whats-on/larger-than-life/
 
 The show marks Aardman's 50th anniversary on four walls and the floor, from the kitchen table where Peter Lord and David Sproxton started to the train chase in *The Wrong Trousers*, with new animation made for the space. There is no fixed start, and you can stay for more than one loop if there is room.
 
-BSL showings are on 29 November, 4, 7, 12 and 22 December, and relaxed showings on 6, 8, 15 and 21 December and 2 January. A £2 transaction fee applies per order. [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1JAP4-TICKETMASTER/) sells tickets too.
+BSL and relaxed showings are listed on the [show's page](https://lightroom.uk/whats-on/larger-than-life/). A £2 transaction fee applies per order. [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1JAP4-TICKETMASTER/) sells tickets too.
 
 ### Lightroom: David Bowie — You're Not Alone, King's Cross
 
-*Adults from £25, students and under-18s from £15 · to 10 January 2027 · about 1 hour*
+*Adults from £25, students and under-18s from £15 · to 10 April 2027 · about 1 hour*
 
 ```venue-card
 What it is: Concert footage and interviews in the round
 Price: From £25, students and under-18s £15
 How long: About 1 hour, not a loop
-Dates: To 10 January 2027
+Dates: To 10 April 2027
 Where: Lightroom, King's Cross
 Booking: ticket
 Button: Book tickets | https://lightroom.uk/whats-on/david-bowie-youre-not-alone/
@@ -668,6 +666,8 @@ Booking: none
 
 The programme rotates, and some of the art responds to your movement. The app tells you when a particular piece is on.
 
+The Now Building and Now Trending spaces are closed for maintenance from Monday 4 to Sunday 10 January 2027. {until=2027-01-10}
+
 ![The wraparound screens of the Now Building at Outernet showing a coastline from above, with people watching from the floor below](../../assets/articles/immersive-experiences-london/outernet-now-building.jpg)
 
 *The Now Building at Outernet.*
@@ -678,7 +678,7 @@ The programme rotates, and some of the art responds to your movement. The app te
 
 ## For children
 
-Three of these are on the same block at County Hall in Waterloo. Bubble Planet is in Wembley. Alice Immersive Wonderland, Wundrful World of Christmas and Euphoria are covered above.
+Three of these are on the same block at County Hall in Waterloo. Bubble Planet is in Wembley. Alice Immersive Wonderland, Lightroom and Euphoria are covered above.
 
 ### Shrek's Adventure! and the Paddington Bear Experience, Waterloo
 
