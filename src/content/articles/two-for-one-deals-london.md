@@ -3,8 +3,8 @@ title: "2-for-1 Restaurant and Cocktail Deals in London"
 seoTitle: "2-for-1 Deals London: Restaurants and Cocktails"
 description: "Every London restaurant and bar running a 2-for-1 offer on food or cocktails, with the day, the hours, the branch and the condition that decides whether you get it."
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites:
   - london
 canonicalSite: london
@@ -34,7 +34,11 @@ Two-for-one in London is mostly a drinks offer: cocktail chains run it every day
 
 > ⚠️ **Most cocktail offers need two of the same drink, and none combine with another offer.** Order the pair together, and show any app or card before you order.
 
-*Offers as listed by each restaurant, November 2026.*
+*Offers as listed by each restaurant, December 2026.*
+
+**The Mayfair Chippy** in Mayfair and Knightsbridge gives a second Mayfair Classic fish and chips free on weekdays if you arrive by black cab and show a same-day receipt for £20 or more. The offer ends on 31 December. {until=2026-12-31}
+
+**The Waterway's Sunday two-for-one doesn't run in December.** Its Winter Club card works again from 1 January to 31 March 2027. {until=2027-01-31}
 
 ---
 

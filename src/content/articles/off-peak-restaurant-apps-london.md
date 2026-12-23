@@ -3,8 +3,8 @@ title: "Off-Peak Restaurant Apps in London: First Table, EatClub and the Rest"
 seoTitle: "First Table vs EatClub London: 50% Off and the Rules"
 description: "First Table takes 50% off food at more than 900 London restaurants for a £6 fee; EatClub takes up to 50% off the whole bill at more than 1,400 but cannot hold you a table. Both bury the same line: the service charge is worked out before your discount."
 publishedAt: 2026-09-04
-updatedAt: 2026-10-26
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites:
   - london
 canonicalSite: london
@@ -22,7 +22,7 @@ heroImage: "../../assets/articles/off-peak-restaurant-apps-london/empty-dining-r
 heroImageAlt: "An empty restaurant dining room in the evening, tables laid with wine glasses and napkins under warm lighting, every chair unoccupied"
 faq:
   - q: "Is First Table worth the booking fee?"
-    a: "On a decent-sized food bill, comfortably. The fee is £6 for two people at most London restaurants and £4 for one, and it buys 50% off the food. On an £80 food bill you save £40 and pay £6, so you are £34 up. On a £30 food bill you save £15 and pay £6, which is a much thinner deal. The fee is charged per booking, not per person, and it is never refunded."
+    a: "On a decent-sized food bill, comfortably. The fee is £6 for two people at most London restaurants and £4 for one, and it buys 50% off the food. On an £80 food bill you save £40 and pay £6, so you are £34 up. On a £30 food bill you save £15 and pay £6, which is a much thinner deal. The fee is charged per booking, not per person."
   - q: "Does the 50% off include drinks?"
     a: "Not on First Table. Its FAQ is blunt about it: the deal is \"strictly 50% off food only, drinks are always full price\". EatClub is the exception — its offers come off the total bill including drinks, which is why its headline percentages are lower. And watch for per-restaurant conditions: Bala Baya in Southwark requires a minimum purchase of one beverage per diner, so the drinks you buy at full price are effectively compulsory."
   - q: "Do I have to leave early?"
@@ -30,7 +30,7 @@ faq:
   - q: "Can I use these apps for a group?"
     a: "Up to a point. First Table takes one to six diners, with each venue setting its own range within that, and the fee rises with the party — £6 for two at Bala Baya, £9 for six. Booking two First Tables and pushing them together is expressly prohibited, and if more people turn up than you booked, the offer is void and the fee is forfeited. EatClub voids the offer if you exceed the guest maximum shown on it."
   - q: "What happens if I cancel?"
-    a: "First Table refunds nothing. Its terms allow no refunds except where the restaurant cannot accommodate you, and bookings cannot be moved to another date, venue or time — so a cancellation costs you the booking fee. EatClub is gentler: free cancellation before your arrival time, after which a £6 fee may apply. Too Good To Go lets you cancel in the app any time before the end of the collection window."
+    a: "First Table gives account credit, not cash. Cancel within 60 minutes of booking and the whole fee is credited; cancel before the day of the meal and half is, with the other half added if someone else takes the table. On the day you get nothing unless the table is rebooked. The credit lasts 90 days. EatClub is gentler: free cancellation before your arrival time, after which a £6 fee may apply. Too Good To Go lets you cancel in the app any time before the end of the collection window."
   - q: "Is the service charge worked out on the full price?"
     a: "Yes, and nobody advertises it. First Table's terms say plainly that \"any applicable service charges will be calculated on the whole bill and are not subject to the offer\". EatClub's terms say its discount \"excludes tips, service charges\". So on an £80 food bill halved to £40, a 12.5% service charge is still levied on the £80 — costing you £5 more than you might expect."
 ---
@@ -58,7 +58,7 @@ Like [set lunch menus](/articles/restaurant-deals-london/), these discounts fill
 
 | App | Cost | Discount | Slots | London reach | Main catch |
 | --- | --- | --- | --- | --- | --- |
-| First Table | £6 to book for 2 | 50% off food only | 4pm to 10pm, 5pm commonest | 900+ restaurants | Fee never refunded |
+| First Table | £6 to book for 2 | 50% off food only | 4pm to 10pm, 5pm commonest | 900+ restaurants | Late cancellation loses the fee |
 | EatClub | Free + 1–6% fee | 25–45% off total bill | Live, 7 days | 1,400+ venues | No booking; you may wait |
 | TheFork | Free | Up to 50% off food | Varies by day | Thousands of restaurants | 10 bookings earn £20 |
 | Too Good To Go | Bag price only | ½ price or less | 1 collection window | 7 UK chains named | You collect; you don't dine |
@@ -77,7 +77,7 @@ You pay a booking fee, the restaurant halves your food bill, and drinks stay at 
 
 **The 5pm sitting is what is left at the popular restaurants, not what the app offers.** 5pm is the commonest slot, but the range runs 4pm to 10pm and about a third of slots are 8pm or later. The newer, less-booked restaurants have the later tables; the hardest rooms to get into often have nothing after six.
 
-**The catches.** The booking fee is **never refunded**, whether you cancel or reduce your party. Bring more people than you booked and the offer is void and the fee forfeited. Arrive more than **15 minutes** late and the restaurant need not honour it. Restaurants attach their own conditions, and they are enforced: Bala Baya's, in First Table's own data, is a **minimum purchase of one beverage per diner**. First Table's terms, updated on 21 October 2026, also add **Dine Now** in certain locations: a same-day offer where no table is reserved, you must arrive within a stated window, and the booking fee is still payable.
+**The catches.** The booking fee comes back only as **account credit, valid for 90 days**: all of it if you cancel within 60 minutes of booking, half if you cancel before the day, and nothing on the day unless another diner takes the table. You get nothing back for reducing your party. Bring more people than you booked and the offer is void and the fee forfeited. Arrive more than **15 minutes** late and the restaurant need not honour it. Restaurants attach their own conditions, and they are enforced: Bala Baya's, in First Table's own data, is a **minimum purchase of one beverage per diner**. First Table's terms also cover **Dine Now** in certain locations: a same-day offer where no table is reserved, you must arrive within a stated window, and the booking fee is still payable.
 
 In September 2026 it stood at **4.9 out of 5 from 8,000 App Store ratings, against 3.0 out of 5 from 60 on Trustpilot**, where 38% were one-star. The complaints are consistent: the service charge worked out on the full pre-discount amount (a reviewer on 13 July 2026), and full-price drinks required that cancelled the saving (26 June 2026).
 
@@ -93,7 +93,7 @@ In September 2026 it stood at **4.9 out of 5 from 8,000 App Store ratings, again
 
 There is **no booking**: offers are walk-in only, and "if the venue is busy, you may have to wait for a free table". You set up an EatClub card in Apple or Google Wallet, walk in, order normally and tap to pay; the discount comes off automatically and the venue "won't even know that you are using an EatClub offer".
 
-**The London reality.** Offers are live rather than scheduled, so what you see is what is quiet now. Examples on 26 October: **Maresco at 45%**, **Chotto Matte Soho at 40%**, **Coqfighter Soho at 35%**, **Kanada-Ya Piccadilly at 30%**, **Kolamba Soho at 30%**, **Spagnoletti at 30%**, **Skylon at 25%** and **Quaglino's at 25%**.
+**The London reality.** Offers are live rather than scheduled, so what you see is what is quiet now. Examples from late October 2026: **Maresco at 45%**, **Chotto Matte Soho at 40%**, **Coqfighter Soho at 35%**, **Kanada-Ya Piccadilly at 30%**, **Kolamba Soho at 30%**, **Spagnoletti at 30%**, **Skylon at 25%** and **Quaglino's at 25%**.
 
 **It is not quite free.** EatClub charges a service fee of **1% to 6% of the amount put through the card, minimum 20p**, and its optional paid tier, EatClub Premium, "does not reduce or waive Service Fees". Cancel after your stated arrival time and **a £6 fee may apply**. The discount **excludes tips and service charges**. One wrinkle from a reviewer on 16 August: the card shows the **full amount at the till, with the deduction landing on your bank statement afterwards**.
 
@@ -214,4 +214,4 @@ No app combines with another app, none combines with a [Tastecard or Gourmet Soc
 - 🎓 **[Student Restaurant Discounts](/articles/student-discounts-london/)**: what UNiDAYS, Student Beans and a student card get you
 - 🎂 **[Birthday Freebies in London](/articles/birthday-freebies-london/)**: the free meals, desserts and drinks for signing up
 
-*Fees and discounts as at September 2026; venue counts and EatClub offers as at 26 October 2026. Offers on these platforms change daily, so confirm in the app before you travel.*
+*First Table's fees, terms and restaurant count, and EatClub's fees, as at December 2026; the other apps' terms as at September 2026. Offers on these platforms change daily, so confirm in the app before you travel.*

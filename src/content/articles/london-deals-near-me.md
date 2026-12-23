@@ -3,8 +3,8 @@ title: "London Deals Near Me: Find Food, Drink, Gym and Cinema Offers by Station
 seoTitle: "London Deals Near Me: Food, Drink, Gyms and Cinemas"
 description: "Pick a Tube or rail station, or share your location, and see the London deals with a branch nearby: happy hours, set menus, bottomless brunches, kids-eat-free offers, cinema and gym deals, nearest first, for the day you choose."
 publishedAt: 2026-11-24
-updatedAt: 2026-11-24
-reviewBy: 2026-12-08
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites: [london]
 canonicalSite: london
 category: "Plan your trip"
