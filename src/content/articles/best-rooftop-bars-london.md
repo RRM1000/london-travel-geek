@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_Sk
 heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-11-16
-updatedAt: 2026-12-01
-reviewBy: 2026-12-23
+updatedAt: 2026-12-23
+reviewBy: 2027-02-01
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -21,9 +21,9 @@ faq:
   - q: "What is the best rooftop bar in London?"
     a: "Four bars are named by ten of the 20 sources in this guide: Netil 360 in Hackney, Frank's Cafe on the Peckham car park, Sabine by St Paul's and 12th Knot on the South Bank. Time Out's number one is the Queen Elizabeth Hall Roof Garden, which is closed until spring 2027."
   - q: "Which London rooftop bars are open in winter?"
-    a: "Sabine (retractable roofs and heating), Radio Rooftop (heated patios), Los Mochis (a terrace that can be fully enclosed and heated), Stanley's in Mayfair (retractable roof), London Bridge Rooftop (every table under cover), Netil 360 (a heated winter tent) and the Queen of Hoxton (a heated yurt) are all open in winter 2026–27. The Sky Garden is indoors, behind glass."
+    a: "Sabine (retractable roofs and heating), Radio Rooftop (heated patios), Los Mochis (a terrace that can be fully enclosed and heated), Stanley's in Mayfair (retractable roof), London Bridge Rooftop (every table under cover), Netil 360 (a heated winter tent), Aviary (heated lodges until 28 February) and the Queen of Hoxton (a heated yurt) are all open in winter 2026–27. The Sky Garden is indoors, behind glass."
   - q: "Which London rooftop bars are closed for winter?"
-    a: "Frank's Cafe is closed until May 2027. The Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East are closed until spring 2027. The Rooftop at The Standard is closed until April 2027, though Sweeties on the floor below is open. JOIA's roof is open only for ticketed Christmas film nights."
+    a: "Frank's Cafe is closed until May 2027. The Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East are closed until spring 2027. The Rooftop at The Standard is closed until April 2027, though Sweeties on the floor below is open. JOIA's roof is closed for the season. Coq d'Argent leaves its Bank roof after New Year's Eve and reopens at One Millennium Bridge in February 2027."
   - q: "Is there a free rooftop bar in London?"
     a: "The Sky Garden at 20 Fenchurch Street is free to enter with a ticket booked online, released weekly up to three weeks ahead, and has bars inside. Frank's Cafe in Peckham charges no entry either, but it only opens in summer."
   - q: "Do London rooftop bars have age limits?"
@@ -59,19 +59,20 @@ This guide counts how many independent lists name each bar. For a roof where the
 | **London Bridge Rooftop** | London Bridge | Every table under cover, heaters, blankets |
 | **Netil 360** | Hackney | Covered, heated areas and a winter tent |
 | **Queen of Hoxton** | Shoreditch | A heated yurt with fire pits on the roof |
+| **Aviary** | Moorgate | Heated lodges on the terrace, until 28 February 2027 |
 | **Jin Bo Law** | Aldgate | Partly covered with heaters, plus an indoor bar |
 | **Florattica** | Aldgate | Heated igloos on the 11th-floor terrace |
 | **1864** | Oxford Street | Heated igloos and huts on the John Lewis roof |
 | **The Sky Garden** | City | Glass-roofed and indoors, but naturally ventilated, so dress for the weather |
 
-**Closed until spring 2027:** the Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East. **Closed until May 2027:** Frank's Cafe. **Closed for the season:** The Rooftop at The Standard until April 2027 (Sweeties, the floor below, is open) and JOIA's roof, which opens only for ticketed Christmas film nights.
+**Closed until spring 2027:** the Queen Elizabeth Hall Roof Garden, The Culpeper's roof, Bussey Rooftop Bar and Roof East. **Closed until May 2027:** Frank's Cafe. **Closed for the season:** The Rooftop at The Standard until April 2027 (Sweeties, the floor below, is open) and JOIA's roof.
 
 ## Booking
 
 | How far ahead | Bars |
 | --- | --- |
 | **Two weeks or more** | Sabine (14 days for Wednesday to Saturday), Stanley's (no walk-ins; tables released four weeks ahead), The Berkeley Rooftop Cabins |
-| **Bookable, worth doing on a Friday** | Flute, Radio Rooftop, Florattica, Forza Wine, Boundary, Coq d'Argent, Jin Bo Law, Queen of Hoxton, London Bridge Rooftop, Savage Garden |
+| **Bookable, worth doing on a Friday** | Flute, Radio Rooftop, Florattica, Forza Wine, Boundary, Jin Bo Law, Queen of Hoxton, London Bridge Rooftop, Savage Garden |
 | **Walk-in only, or for part of the venue** | 12th Knot's terrace, SUSHISAMBA's Tree Terrace, Savage Garden's terrace, Bōkan's 39th-floor terrace, Madison for drinks under ten people, The Nest Thursday to Saturday after 5pm for groups of up to five |
 | **Dining only** | Seabird takes table bookings for dining; drinks bookings start at 9.30pm |
 
@@ -128,7 +129,7 @@ A red canvas canopy on timber A-frames, built in 2009 by Practice Architecture o
 ```venue-card
 What to drink: Ascent, the signature cocktail
 Price: £18; £50 a head minimum on bookings from 4pm
-Opening times: Mon to Wed from 4pm, Thu to Sat from noon, to 11.30pm
+Opening times: Tue and Wed from 4pm, Thu to Sat from noon, to 11.30pm
 In winter: Retractable roofs and heating
 Ages: 21 and over after 4pm
 Where: Carter Lane, by St Paul's
@@ -140,7 +141,9 @@ Button: Book a table | https://www.sevenrooms.com/explore/sabinelondon/reservati
 
 *The terrace at Sabine, Godliman Street. Photo: [Sabine Rooftop Bar](https://maps.google.com/maps/contrib/102413098179041690327) on Google Maps.*
 
-A rooftop terrace on Carter Lane looking straight at the dome of St Paul's, open all year. Velvet Bloom (Tanqueray, lychee, rose and Champagne) is £16.50. The minimum spend buys two hours, and **walk-ins avoid it**. The winter hours run to 1 March 2027; the bar is closed on Sundays, and from 24 December until 5 January 2027.
+A rooftop terrace on Carter Lane looking straight at the dome of St Paul's, open all year. Velvet Bloom (Tanqueray, lychee, rose and Champagne) is £16.50. The minimum spend buys two hours, and **walk-ins avoid it**. The winter hours run to 1 March 2027; the bar is closed on Sundays.
+
+It shuts for Christmas from 24 December and reopens on 5 January 2027. {until=2027-01-04}
 
 ### 12th Knot — the South Bank, first come on the terrace
 
@@ -160,11 +163,13 @@ Button: Book a table | https://www.sevenrooms.com/explore/12thknot/reservations/
 
 *The bar at 12th Knot, Sea Containers London. Photo: [12th Knot](https://maps.google.com/maps/contrib/108339731463251079467) on Google Maps.*
 
-The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked**. The Golden Hour cocktail is Laurent-Perrier, Grey Goose, strawberry and basil. **It is closed until 30 December 2026**, then opens from 7pm to 2am on New Year's Eve for a ticketed party.
+The bar at the top of the Sea Containers hotel by Blackfriars Bridge, with the Thames and the City in front. Inside is a bright, open-plan bar with DJs on Fridays and Saturdays playing afrobeats, house and R&B; outside is an **open-air terrace that cannot be booked**. The Golden Hour cocktail is Laurent-Perrier, Grey Goose, strawberry and basil.
+
+**It is closed until 30 December 2026**, then opens from 7pm to 2am on New Year's Eve for a ticketed party. {until=2026-12-31}
 
 ## Named by nine sources
 
-Time Out's number one is the **Queen Elizabeth Hall Roof Garden**, which Ugo Arinzeh puts tenth. Her number one is **Brooklands**, the two-Michelin-star dining room at the Peninsula, which Time Out's bar list leaves out; it is in the [rooftop restaurants guide](/articles/best-rooftop-restaurants-london/).
+Time Out's number one is the **Queen Elizabeth Hall Roof Garden**, which Ugo Arinzeh puts tenth. Her number one is **Brooklands**, the two-Michelin-star dining room at the Peninsula, which closes in January 2027 and which Time Out's bar list leaves out; it is in the [rooftop restaurants guide](/articles/best-rooftop-restaurants-london/).
 
 ### Flute — Soho, phones away
 
@@ -186,17 +191,15 @@ Button: Book a table | https://www.sevenrooms.com/reservations/flute
 
 The bar on top of the Broadwick Soho hotel: animal-print upholstery, cork walls, mirrored ceilings and a palm-frond carpet inside, a landscaped wraparound terrace outside. Life on Mars?, with pisco and Midori, is £19; Back to Black, a Hennessy VSOP sour with coconut and saffron, is £24.
 
-### Coq d'Argent — the Bank roof, until February 2027
+### Coq d'Argent — leaving Bank for One Millennium Bridge
 
 *Bank · roof of No. 1 Poultry · Cited by 9 sources · [venue's site](https://coqdargent.co.uk/)*
 
 ```venue-card
-What to drink: Cloud Nine, £17.50, or White Gold Martini, £18
-Closed: Sundays, except festive lunches in December
-In winter: Two private chalets, £350 for up to eight
-Last chance: Leaves for One Millennium Bridge in February 2027
-Where: Roof of No. 1 Poultry, Bank
-Booking: ahead
+What to drink: Cloud Nine or the White Gold Martini
+Last night at Bank: New Year's Eve closing party, 31 December 2026
+Reopens: One Millennium Bridge, February 2027
+Where: Roof of No. 1 Poultry, Bank, until 31 December 2026
 Button: Visit the website | https://coqdargent.co.uk/
 ```
 
@@ -204,7 +207,9 @@ Button: Visit the website | https://coqdargent.co.uk/
 
 *The roof terrace at Coq d'Argent, Poultry. Photo: [Coq d'Argent](https://maps.google.com/maps/contrib/115940935511267065976) on Google Maps.*
 
-Landscaped terraces and gardens across the roof of No. 1 Poultry, looking over the Bank of England, beside a Conran-designed restaurant. Cloud Nine is Belvedere, St-Germain, lychee and Prosecco. The winter 2026–27 chalets, the Lodge d'Argent, come with Champagne, cocktails and alpine sharing plates. **This is its final winter here**, and it closes from 1 to 11 January 2027.
+After nearly 30 years on the roof of No. 1 Poultry, over the Bank of England, **Coq d'Argent leaves after New Year's Eve 2026 and reopens on a new roof at One Millennium Bridge in February 2027**. Cloud Nine is Belvedere, St-Germain, lychee and Prosecco.
+
+It is closed from 26 to 30 December, and the closing party runs from 4pm to 3am on 31 December. {until=2026-12-31}
 
 ### Boundary Shoreditch — Redchurch Street
 
@@ -240,7 +245,7 @@ Button: Visit the website | https://etmcollection.co.uk/venue/wagtail-rooftop-ba
 
 *The roof terrace at Wagtail, King William Street. Photo: [Wagtail](https://maps.google.com/maps/contrib/101365206707082497874) on Google Maps.*
 
-A restaurant with two terraces and a rooftop terrace bar in the eaves of an art deco building by Monument, with Tower Bridge, St Paul's, the Shard, the Gherkin and the Walkie Talkie all in view. On 12 December 2026 the La Folie Douce après-ski party takes over the roof (£20). **It closes at 11.30pm on Monday and Tuesday and at midnight on Wednesday.**
+A restaurant with two terraces and a rooftop terrace bar in the eaves of an art deco building by Monument, with Tower Bridge, St Paul's, the Shard, the Gherkin and the Walkie Talkie all in view. **It closes at 11.30pm on Monday and Tuesday and at midnight on Wednesday.**
 
 ### The Rooftop at The Standard — closed until April 2027; Sweeties is open
 
@@ -260,7 +265,9 @@ Button: Book Sweeties | https://www.sevenrooms.com/reservations/sweeties
 
 *The Standard on Euston Road; the roof bars sit in the glass boxes on top. Photo: [Daniel Lu](https://commons.wikimedia.org/wiki/File:The_Standard_London_Camden_Town_Hall_Annexe_facade_at_night_2025_dllu.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-An open-air roof eleven floors above King's Cross, on the former Camden Town Hall annexe opposite St Pancras. One floor down, **Sweeties** is open: a cocktail bar and discotheque with floor-to-ceiling windows and DJs. Sweeties is closed 20 to 30 December and 1 to 5 January, with a New Year's Eve party on 31 December from 9pm.
+An open-air roof eleven floors above King's Cross, on the former Camden Town Hall annexe opposite St Pancras. One floor down, **Sweeties** is open: a cocktail bar and discotheque with floor-to-ceiling windows and DJs.
+
+Sweeties is closed 20 to 30 December and 1 to 5 January, with a New Year's Eve party on 31 December from 9pm. {until=2027-01-05}
 
 ### Radio Rooftop — Strand, heated patios, 21 and over
 
@@ -287,6 +294,7 @@ The roof of the ME London hotel on the corner of the Strand and Aldwych, with an
 The view: The City towers
 Opening times: Rooftop closes at 10pm daily
 Breakfast: From 6.30am, 7am at weekends
+In winter: Heated lodges for up to ten, to 28 February 2027
 At weekends: Birdsong Brunch with DJs
 Where: Montcalm Royal London House, Finsbury Square
 Booking: ahead
@@ -297,7 +305,7 @@ Button: Visit the website | https://etmcollection.co.uk/venue/aviary-rooftop-res
 
 *Royal London House on Finsbury Square; Aviary is in the glass storey on top. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Montcalm_Royal_London_House,_Shoreditch,_EC2.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-A restaurant and bar in the glass top storey of a hotel on Finsbury Square, with an open-air terrace. The hotel's restaurant and bar run to midnight every day, but **the 10th-floor rooftop closes earlier**. The weekend brunch comes with live entertainment.
+A restaurant and bar in the glass top storey of a hotel on Finsbury Square, with an open-air terrace. In winter 2026–27 the terrace has the Winter Lodge, with cheese fondue at £35 a head ([London x London](https://www.londonxlondon.com/aviary-winter-lodge-rooftop-fondue/)). The hotel's restaurant and bar run to midnight every day, but **the 10th-floor rooftop closes earlier**. The weekend brunch comes with live entertainment.
 
 ### The Culpeper — Spitalfields, roof shut until spring
 
@@ -398,7 +406,7 @@ Button: Book free tickets | https://skygarden.london/booking/book-a-free-ticket/
 
 *The Sky Garden at sunset. Photo: [Andrei Nicolae](https://commons.wikimedia.org/wiki/File:20_Fenchurch_Street_Sky_Garden,_Golden_hour_2025-01-03.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-A landscaped garden under the glass roof at the top of the Walkie Talkie, with the Sky Pod bar and the City Garden bar among the planting. [Bar tables](https://www.sevenrooms.com/reservations/skygardenbars) can be booked too, and walk-ins are let in at the door when there is room. The bars are naturally ventilated. From 16 November 2026 there is a Christmas programme with ticketed music nights. An Aperol Spritz is £15. Our [Sky Garden guide](/articles/sky-garden-guide/) covers tickets in detail.
+A landscaped garden under the glass roof at the top of the Walkie Talkie, with the Sky Pod bar and the City Garden bar among the planting. [Bar tables](https://www.sevenrooms.com/reservations/skygardenbars) can be booked too, and walk-ins are let in at the door when there is room. The bars are naturally ventilated. An Aperol Spritz is £15. Our [Sky Garden guide](/articles/sky-garden-guide/) covers tickets in detail.
 
 ### Forza Wine, Peckham — natural wine above Rye Lane
 
@@ -419,7 +427,7 @@ Button: Book a table | https://www.sevenrooms.com/explore/forzawine/reservations
 
 *The rooftop at Forza Wine, Rye Lane, Peckham. Photo: [Nathan R](https://maps.google.com/maps/contrib/111340659149497932570) on Google Maps.*
 
-A roof bar and kitchen above Rye Lane with a view back across London, serving natural and low-intervention wine and short cocktails: a Frozen Picante with scotch bonnet is £13, a Plum Negroni £12, spritzes £11. **It is open all year**, with a £50 a head Christmas sharing menu for tables of four or more from 16 November to 23 December 2026.
+A roof bar and kitchen above Rye Lane with a view back across London, serving natural and low-intervention wine and short cocktails: a Frozen Picante with scotch bonnet is £13, a Plum Negroni £12, spritzes £11. **It is open all year**.
 
 ### Jin Bo Law Skybar — Aldgate, 14 floors up
 
@@ -439,7 +447,9 @@ Button: Visit the website | https://jinbolaw.co.uk/
 
 *The terrace at Jin Bo Law, Aldgate High Street. Photo: [Jin Bo Law](https://maps.google.com/maps/contrib/101428138221431029320) on Google Maps.*
 
-A terrace bar on top of the hotel at 9 Aldgate High Street, looking at Tower Bridge, the Shard, the Walkie Talkie and the Gherkin. There is an indoor bar as well as the terrace. The draw is a cocktail menu built on unusual ingredients, and DJs at weekends; in winter 2026–27 there is a Christmas party on 19 December and a New Year's Eve party on 31 December 2026.
+A terrace bar on top of the hotel at 9 Aldgate High Street, looking at Tower Bridge, the Shard, the Walkie Talkie and the Gherkin. There is an indoor bar as well as the terrace. The draw is a cocktail menu built on unusual ingredients, and DJs at weekends.
+
+There is a New Year's Eve party on 31 December 2026. {until=2026-12-31}
 
 ### 1864 Rooftop Bar and Kitchen — igloos on John Lewis
 
@@ -493,14 +503,13 @@ Button: Visit the website | https://busseyrooftopbar.com/
 ```venue-card
 Bar: JOIA
 Opening times: Roof bar closed for the season
-In winter: Film nights with dinner, to 24 December 2026
-Price: £75 to £95 a head
+Restaurant: Open, on the 15th floor
 Where: art'otel, Battersea Power Station
-Booking: ticket
-Button: Book tickets | https://www.designmynight.com/london/bars/battersea/joia/joia-rooftop-christmas-movie-pop-up-dinner-at-artotel-london-battersea-power-station-2?t=tickets
 ```
 
-**Bussey** is a tropical-themed roof with pizza and an open shelter over the seats. **JOIA** is the roof of the art'otel at Battersea Power Station, looking at the chimneys. The Christmas film nights run on the roof from 19 November, after dinner in the 15th-floor restaurant. Henrique Sá Pessoa's Portuguese cooking in JOIA and the Perola cocktail bar stay open.
+**Bussey** is a tropical-themed roof with pizza and an open shelter over the seats. **JOIA** is the roof of the art'otel at Battersea Power Station, looking at the chimneys. Henrique Sá Pessoa's Portuguese cooking in JOIA and the Perola cocktail bar stay open.
+
+Christmas film nights run on JOIA's roof to 24 December 2026, after dinner in the restaurant, at £75 to £95 a head. {until=2026-12-24}
 
 ## Named by five or six sources
 
@@ -521,7 +530,9 @@ Button: Visit the website | https://www.losmochis.co.uk/lc/rooftop-terrace
 
 *The bar at Los Mochis, Liverpool Street. Photo: [Los Mochis London City](https://maps.google.com/maps/contrib/104135199239526659160) on Google Maps.*
 
-A Mexican-Japanese restaurant, sushi bar and agave lounge on the ninth floor above Broadgate Circle, with a 3,000 sq ft terrace and a line of sight to the dome of St Paul's. The Los Mochis Tommy's is made on Patrón Reposado; the lychee wasabi margarita is £21. Tulum Nights take over the terrace every Friday from 9pm. It is closed on 25 and 26 December and 1 January.
+A Mexican-Japanese restaurant, sushi bar and agave lounge on the ninth floor above Broadgate Circle, with a 3,000 sq ft terrace and a line of sight to the dome of St Paul's. The Los Mochis Tommy's is made on Patrón Reposado; the lychee wasabi margarita is £21. Tulum Nights take over the terrace every Friday from 9pm.
+
+It is closed on 25 and 26 December and 1 January. {until=2027-01-01}
 
 ### SUSHISAMBA Heron Tower — glass lifts to the 39th floor
 
@@ -578,7 +589,7 @@ Button: Visit the website | https://www.londonbridgerooftop.com/
 
 *The roof at London Bridge Rooftop, Colechurch House. Photo: [London Bridge Rooftop Bar](https://maps.google.com/maps/contrib/112508728848911916332) on Google Maps.*
 
-A roof six storeys up with the Shard overhead. In winter 2026–27 there are Christmas trees, mulled wine at £5 on Sundays, and an indoor heated darts room. DJs play house, disco and garage through the week. In winter it closes at 11pm Monday to Thursday, midnight on Friday and Saturday and 10pm on Sunday.
+A roof six storeys up with the Shard overhead. In winter 2026–27 there is mulled wine at £5 on Sundays and an indoor heated darts room. DJs play house, disco and garage through the week. In winter it closes at 11pm Monday to Thursday, midnight on Friday and Saturday and 10pm on Sunday.
 
 ### Savage Garden — Tower Hill, terrace weather permitting
 
@@ -690,12 +701,12 @@ Button: Visit the website | https://www.vintryandmercer.com/dining-in-the-city/m
 
 *The roof terrace at Mercer, Garlick Hill. Photo: [Mercer Roof Terrace](https://maps.google.com/maps/contrib/111305384618181112023) on Google Maps.*
 
-The roof of the Vintry & Mercer hotel on Garlick Hill, between Mansion House and the river, where a warm indoor room opens through floor-to-ceiling glass doors onto a terrace bar. The Lychee Bloom is gin, lychee, Cocchi Americano and jasmine tea foam.
+The roof of the Vintry & Mercer hotel on Garlick Hill, between Mansion House and the river, where a warm indoor room opens through floor-to-ceiling glass doors onto a terrace bar. In winter 2026–27 the terrace has candlelit cabins with Charles Heidsieck Champagne. The Lychee Bloom is gin, lychee, Cocchi Americano and jasmine tea foam.
 
 ## Also named
 
 - **[Forza Wine at the National Theatre](https://www.sevenrooms.com/reservations/forzawinenationaltheatre)**, South Bank — a wraparound terrace on the riverside of the National Theatre, open noon to midnight Monday to Saturday, with a £5 Negroni from noon to 5pm Monday to Thursday. *Cited by 4 sources.*
-- **[The Fire Garden at Ham Yard Hotel](https://ticketing.designmynight.com/events/652bf821e0d2e74a88399e7b/tickets/selection?item-ids=652bf821e0d2e74a88399e7b)**, Soho — a heated roof terrace with a fire pit, 12 November to 23 December 2026, Thursday to Saturday in November and Tuesday to Saturday in December; the £19 ticket includes a Smoky Gimlet and s'mores. *Cited by 4 sources.*
+- **[The Fire Garden at Ham Yard Hotel](https://ticketing.designmynight.com/events/652bf821e0d2e74a88399e7b/tickets/selection?item-ids=652bf821e0d2e74a88399e7b)**, Soho — a heated roof terrace with a fire pit, 12 November to 23 December 2026, Thursday to Saturday in November and Tuesday to Saturday in December; the £19 ticket includes a Smoky Gimlet and s'mores. *Cited by 4 sources.* {until=2026-12-23}
 - **[Roof East](https://www.roofeast.com/)**, Stratford — bars, bowls, batting cages and a cinema on floors 7 and 8 of a car park, free to enter; closed until spring 2027. *Cited by 6 sources.*
 
 ## Cheapest
@@ -708,7 +719,7 @@ The roof of the Vintry & Mercer hotel on Garlick Hill, between Mansion House and
 ## Winter pop-ups on a roof
 
 - **[The Berkeley Rooftop](https://www.maybourne.com/en/hotels/the-berkeley/the-berkeley-rooftop-cabins)** — cabins from 13 November 2026, £90 a head. *Cited by 5 sources.*
-- **[Coq d'Argent](https://coqdargent.co.uk/)** — two Lodge d'Argent chalets, £350 for up to eight. *Cited by 9 sources.*
+- **[Aviary](https://www.londonxlondon.com/aviary-winter-lodge-rooftop-fondue/)** — the Winter Lodge, to 28 February 2027, with fondue at £35 a head. *Cited by 9 sources.*
 - **[1864 Rooftop Bar and Kitchen](https://1864rooftopbar.co.uk/)** — igloos from £65 a head. *Cited by 7 sources.*
 - **[Florattica](https://www.sevenrooms.com/reservations/florattica)** — the Winter Buds igloos. *Cited by 6 sources.*
 

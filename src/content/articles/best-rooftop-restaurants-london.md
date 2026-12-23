@@ -5,8 +5,8 @@ description: "Not our opinion. Every rooftop and riverside restaurant here is ra
 heroImage: "../../assets/articles/best-rooftop-restaurants-london/coq-dargent-terrace.jpg"
 heroImageAlt: "A rooftop restaurant terrace with white-clothed tables and rattan chairs under furled parasols, climbing greenery along the parapet and City buildings beyond"
 publishedAt: 2026-09-23
-updatedAt: 2026-12-01
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 lastFullCheck: 2026-12-01
 sites: [london]
 canonicalSite: london
@@ -15,13 +15,13 @@ tags: [restaurants, rooftop, riverside, outdoor dining, views, dining]
 draft: false
 faq:
   - q: "Which London rooftop restaurant has the best food?"
-    a: "Five restaurants with a roof terrace, a riverside table or a skyline hold a Michelin star in the 2026 guide. Brooklands by Claude Bosi at The Peninsula has two. Angler on the roof of the South Place Hotel, The River Café beside the Thames at Hammersmith, OMA above Borough Market and Restaurant Gordon Ramsay High at 22 Bishopsgate each have one. No other venue in this guide holds a star, and that includes the towers everyone can name."
+    a: "Five restaurants with a roof terrace, a riverside table or a skyline hold a Michelin star in the 2026 guide. Brooklands by Claude Bosi at The Peninsula has two, and closes in January 2027. Angler on the roof of the South Place Hotel, The River Café beside the Thames at Hammersmith, OMA above Borough Market and Restaurant Gordon Ramsay High at 22 Bishopsgate each have one. No other venue in this guide holds a star, and that includes the towers everyone can name."
   - q: "What happens at a London rooftop restaurant if it rains?"
-    a: "It depends entirely on the roof, and almost no list tells you. Alto by San Carlo at Selfridges and Angler have roofs that close over the terrace, so the booking survives the forecast. Boundary Shoreditch has a glass orangery, Coq d'Argent and Smiths of Smithfield run heaters, and Aviary puts up igloos in winter. Rick Stein's riverside courtyard in Barnes says outright that it may have to close in bad weather."
+    a: "It depends entirely on the roof, and almost no list tells you. Alto by San Carlo at Selfridges and Angler have roofs that close over the terrace, so the booking survives the forecast. Boundary Shoreditch has a glass orangery, Smiths of Smithfield runs heaters, and Aviary has heated lodges in winter. Rick Stein's riverside courtyard in Barnes says outright that it may have to close in bad weather."
   - q: "Which London rooftops are seasonal?"
     a: "Frank's Cafe on the roof of Peckham's multi-storey car park is summer only: it opens May to September, Wednesday to Sunday, with no reservations, and is closed until May 2027. The Culpeper's roof garden in Spitalfields is closed until spring 2027. Towpath on the Regent's Canal is closed for the winter and returns in March. JOIA's rooftop above Battersea Power Station is closed for the winter season, though its restaurant is open. The Devonshire's third-floor terrace in Soho is seasonal and takes no bookings at all."
   - q: "Do you have to book a table to get onto a London rooftop?"
-    a: "Often the opposite. Several of the best roofs hold their outdoor seats for walk-ins and take bookings only for the indoor restaurant: The Devonshire and Rick Stein Barnes's courtyard work that way. Peggy Jean's terrace in Richmond can be booked like its indoor tables, in parties of up to six. Where the roof is the restaurant — Seabird, Angler, Coq d'Argent, Brooklands — you book like anywhere else."
+    a: "Often the opposite. Several of the best roofs hold their outdoor seats for walk-ins and take bookings only for the indoor restaurant: The Devonshire and Rick Stein Barnes's courtyard work that way. Peggy Jean's terrace in Richmond can be booked like its indoor tables, in parties of up to six. Where the roof is the restaurant — Seabird, Angler, Brooklands — you book like anywhere else."
   - q: "Is Sky Garden free, and do you need to eat there?"
     a: "Sky Garden is free with a timed ticket booked in advance, so eating at Darwin Brasserie or Fenchurch is a choice rather than the price of entry. The same is true one tower over: Horizon 22 at 22 Bishopsgate is a free viewing platform on Level 58, which is two floors below the Michelin-starred restaurant in the same building."
   - q: "Which riverside restaurants in London are actually good?"
@@ -36,7 +36,7 @@ Several of these are bars that serve food, and several are not rooftops at all b
 
 > 💡 **The Short Version.**
 > - **The most cited:** **Seabird** in Southwark (nine sources, level with The River Café), on the 14th floor looking north to St Paul's. The oyster happy hour runs 3pm to 6pm; it is closed on Mondays.
-> - **The Michelin-starred terrace:** **Brooklands by Claude Bosi** at the top of The Peninsula has two stars and a terrace for 26, with dinner Tuesday to Saturday. If the weather turns, staff move you inside.
+> - **The Michelin-starred terrace:** **Brooklands by Claude Bosi** at the top of The Peninsula has two stars and a terrace for 26, with dinner Tuesday to Saturday. **It closes in January 2027.**
 > - **All year:** **Angler** in Moorgate, one Michelin star, with a terrace whose roof retracts and, for winter 2026-27, a Laurent-Perrier terrace with blankets that takes walk-ins.
 > - **By the river:** **The River Café** in Hammersmith (nine sources), open since 1987. Book summer lunch on the terrace.
 > - **Time Out's number one:** **The Culpeper** in Spitalfields, a pub with a herb garden on the roof. The roof is closed until spring 2027, but the pub and restaurant stay open.
@@ -51,7 +51,7 @@ Several of these are bars that serve food, and several are not rooftops at all b
 
 | If you are near… | Rooftops | On the water |
 | --- | --- | --- |
-| **The City & Liverpool Street** | Angler, Coq d'Argent, SUSHISAMBA, Aviary, Wagtail, Mercer Roof Terrace, Madison | Hawksmoor Wood Wharf (Canary Wharf), Bōkan (Canary Wharf) |
+| **The City & Liverpool Street** | Angler, Coq d'Argent (moving in February 2027), SUSHISAMBA, Aviary, Wagtail, Mercer Roof Terrace, Madison | Hawksmoor Wood Wharf (Canary Wharf), Bōkan (Canary Wharf) |
 | **Soho & Leicester Square** | The Devonshire, 8 at The Londoner, 1 Leicester Square Rooftop | — |
 | **Mayfair & Belgravia** | Brooklands by Claude Bosi, Shanghai Me, Alto by San Carlo (Oxford Street) | — |
 | **South Bank & Southwark** | Seabird, Forza Wine at the National Theatre, Aqua Shard | Skylon, OXO Tower, Sea Containers, Swan at the Globe |
@@ -78,6 +78,7 @@ Brooklands is both a Michelin two-star and the number one pick of the only video
 
 ```venue-card
 What to order: Turbot with wild sea leeks
+Closing: January 2027
 Price: £90 and over a head
 Opening times: Dinner, Tue–Sat 6pm to 9.30pm
 The terrace: Seats 26; staff move you inside in bad weather
@@ -92,7 +93,7 @@ Two Michelin stars, first awarded in 2024 and held in the 2025 and 2026 guides. 
 
 *The dining room at Brooklands.*
 
-The cooking is Claude Bosi's. Besides the turbot there is Cornish squid with artichoke, and Lake District lamb with mint and pastrami.
+**Brooklands closes in January 2027**, when Claude Bosi returns to Michelin House on the Fulham Road. Besides the turbot there is Cornish squid with artichoke, and Lake District lamb with mint and pastrami.
 
 ### Angler, Moorgate
 
@@ -116,6 +117,8 @@ A star every year since 2014. **The terrace roof closes**, so an outdoor table i
 
 The fish comes from day boats and named suppliers around the British Isles, under head chef Craig Johnston, who won the Roux Scholarship in 2025. The terrace runs noon to 9.15pm Tuesday to Saturday and noon to 9pm on Monday and Sunday, for drinks only. Tables are taken for up to ten; larger groups go through the events team.
 
+Angler is closed from 1 to 11 January 2027. {until=2027-01-11}
+
 ### The River Café, Hammersmith
 
 *£££ · Hammersmith · Thames Wharf, Rainville Road W6 · Cited by 9 sources · One Michelin star, 2026 · #1 of 16, Time Out · The Good Food Guide, waterside · [book a table](https://www.sevenrooms.com/explore/rivercafelondon/reservations/create/search/)*
@@ -137,6 +140,8 @@ Nine sources name it, more than any other restaurant on the water here, and it i
 *The open kitchen at The River Café.*
 
 The squid comes with chilli and rocket. The Good Food Guide marks the restaurant ££££, the only London waterside entry it rates that high.
+
+It is closed from 24 December to 3 January. {until=2027-01-03}
 
 ### OMA, Borough
 
@@ -285,10 +290,9 @@ The food is grill-led Mediterranean: besides the prawns, lamb köfte, octopus wi
 ```venue-card
 What to order: Escargots de Bourgogne, filet de bœuf
 Price: £35 and over a head
-Opening times: Mon–Sat noon to midnight
-Closed: Sundays, and 1 to 11 January 2027
-The terrace: Roof garden with heaters and blankets
-Where: Roof of 1 Poultry, Bank
+Last night at Bank: New Year's Eve closing party, 31 December 2026
+Reopens: One Millennium Bridge, February 2027
+Where: Roof of 1 Poultry, Bank, until 31 December 2026
 Booking: ahead | Groups of up to 12
 Button: Book a table | https://coqdargent.co.uk/book-a-table/
 ```
@@ -299,7 +303,7 @@ Eighty feet above the junction at Bank, with a formal French menu that runs to c
 
 *The dining room at Coq d'Argent.*
 
-**It leaves 1 Poultry after Christmas 2026 and moves to One Millennium Bridge in February 2027.**
+**It leaves 1 Poultry after New Year's Eve 2026 and reopens on a new roof at One Millennium Bridge in February 2027.**
 
 ### Smiths of Smithfield, Farringdon
 
@@ -331,12 +335,12 @@ The roof is the top floor of a four-floor, Young's-owned building with three sep
 What to order: Prime cuts from the charcoal Bertha oven
 Price: £15 to £30 a head
 Opening times: From 6.30am weekdays, 7am weekends; rooftop to 10pm
-The terrace: Open-air, with heated igloos in winter
+The terrace: Open-air, with heated lodges to 28 February 2027
 Where: 10th floor, Montcalm Royal London House, Finsbury Square
 Button: Visit the website | https://etmcollection.co.uk/venue/aviary-rooftop-restaurant-terrace-bar/
 ```
 
-The terrace is wide, and inside is a full dining room, so a downpour does not cancel the booking.
+The terrace is wide, and inside is a full dining room, so a downpour does not cancel the booking. In winter 2026–27 the terrace has the Winter Lodge, with cheese fondue at £35 a head ([London x London](https://www.londonxlondon.com/aviary-winter-lodge-rooftop-fondue/)).
 
 The cooking is contemporary British and charcoal-led, with responsibly sourced fish as well as the meat.
 
@@ -397,7 +401,7 @@ Rain decides a booking in London. There are four kinds of shelter.
 | --- | --- | --- |
 | **Roof that closes** | The booking holds whatever the forecast says | [Alto by San Carlo](#alto-by-san-carlo-oxford-street), [Angler](#angler-moorgate) |
 | **Glass room beside the terrace** | You move indoors and keep the view | [Boundary Shoreditch](#boundary-shoreditch-shoreditch), [Mercer Roof Terrace](#also-named-briefly), [Smiths of Smithfield](#smiths-of-smithfield-farringdon), [SUSHISAMBA](#where-you-are-paying-for-the-view) |
-| **Heaters, blankets or igloos** | Cold is solved, rain is not | [Coq d'Argent](#coq-dargent-bank), [Aviary](#aviary-finsbury-square), [Peggy Jean](#peggy-jean-richmond), [Rick Stein Barnes](#rick-stein-barnes-barnes) |
+| **Heaters, blankets or igloos** | Cold is solved, rain is not | [Aviary](#aviary-finsbury-square), [Peggy Jean](#peggy-jean-richmond), [Rick Stein Barnes](#rick-stein-barnes-barnes) |
 | **Open air, nothing over it** | A forecast-dependent evening | [The Marksman](#the-marksman-hackney-road), [The Devonshire](#the-devonshire-soho), [Frank's Cafe](#the-cheap-ones), La'Yam above Holborn station |
 
 ### Alto by San Carlo, Oxford Street
@@ -609,7 +613,6 @@ A wall of glass runs across the room, with a bar at one end for people who only 
 What to order: The River View menu, upstairs
 Price: £15 to £30 a head
 Dinner: Until 9.30pm; last Sunday sitting 7pm
-Closed: 25 and 26 December 2026
 The view: The river and St Paul's
 Where: 21 New Globe Walk, Bankside
 Booking: ahead | Ask for a window seat; the bar takes walk-ins
@@ -619,6 +622,8 @@ Button: Book a table | https://swanlondon.co.uk/reserve-online/
 Attached to Shakespeare's Globe on Bankside, with St Paul's lit up across the river after dark. The upstairs restaurant's menu is seasonal British cooking — fish from UK waters only, meat from Cumbrian smallholdings, a Sunday roast and a theatrical afternoon tea — while the ground-floor bar does fish and chips, small plates and Guinness for people who have not booked.
 
 Dinner stops early if you are eating after a performance.
+
+It is closed on 25 and 26 December. {until=2026-12-26}
 
 ### Also on the water
 
@@ -713,12 +718,12 @@ Named by the sources but without a full entry.
 
 ## Booking and practical essentials
 
-* **Five hold a Michelin star and nothing else does.** Brooklands (two), Angler, The River Café, OMA and Restaurant Gordon Ramsay High.
+* **Five hold a Michelin star and nothing else does.** Brooklands (two, closing in January 2027), Angler, The River Café, OMA and Restaurant Gordon Ramsay High.
 * **Book weeks ahead** for Brooklands, The River Café, OMA and Restaurant Gordon Ramsay High — twelve seats at the last one.
 * **Several roofs cannot be booked at all.** The Devonshire's terrace, The Marksman's twenty seats, Frank's Cafe, Towpath, Rick Stein Barnes's courtyard and Riverside Bar and Forza Taps are all walk-in. The Culpeper's roof takes food bookings only when it reopens, and Peggy Jean's terrace can be booked in parties of up to six.
 * **Check the roof before you check the forecast.** Only Alto by San Carlo and Angler have a roof that closes over the terrace. Boundary's orangery and the glass rooms at Smiths, Mercer and SUSHISAMBA keep you dry beside the view. Heaters solve cold, not rain.
 * **Some of it closes for the winter.** Frank's Cafe is summer only and is closed until May 2027; The Culpeper's roof is closed until spring 2027; Towpath is closed until March 2027; JOIA's rooftop is closed for the winter season; Kioku's terrace is summer only.
-* **Coq d'Argent is leaving 1 Poultry.** It is open until Christmas and closed 1 to 11 January 2027, then moves to One Millennium Bridge in February 2027.
+* **Coq d'Argent is leaving 1 Poultry.** Its last night there is New Year's Eve 2026, and it reopens at One Millennium Bridge in February 2027.
 * **You never have to buy a meal for the view.** [Sky Garden](/articles/sky-garden-guide/) is free with a timed ticket, and Horizon 22 on Level 58 of 22 Bishopsgate is a free viewing platform two floors below a Michelin-starred restaurant.
 * **A cheaper way onto a good roof** is the oyster happy hour at Seabird, 3–6pm (not Mondays), or Frank's Cafe in season (May to September).
 * **Two family notes.** Children are not allowed in The Devonshire's pub after 5pm on weekdays or at all at weekends, though they are welcome in the restaurant; and Peggy Jean sits on a working pontoon on tidal water with open edges, so children need supervising and prams have to be folded at the entrance.
