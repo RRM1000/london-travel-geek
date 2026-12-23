@@ -3,8 +3,8 @@ title: "All You Can Eat in London: Sushi, Korean BBQ, Rodízio and Buffets"
 seoTitle: "All You Can Eat London 2027: Sushi, BBQ, Rodízio & More"
 description: "All-you-can-eat restaurants in London by style: sushi, Korean barbecue, hot pot, rodízio, dim sum and buffets, with each price, time limit and rule."
 publishedAt: 2026-11-12
-updatedAt: 2026-12-21
-reviewBy: 2026-12-14
+updatedAt: 2026-12-23
+reviewBy: 2027-03-15
 sites:
   - london
 canonicalSite: london
@@ -27,7 +27,7 @@ faq:
   - q: "How much is all-you-can-eat Korean BBQ in London?"
     a: "Keonbae's Royal Wharf branch charges £32 for its Silver tier and £45 for Gold on Tuesdays, with a 90-minute table limit. Its Kidbrooke branch charges £35 on Wednesdays. 113 K-BBQ & Karaoke in Euston charges £38 on weekdays and £40 at weekends."
   - q: "Where can I get all-you-can-eat dim sum in London?"
-    a: "FeiEr Cottage in Westminster serves unlimited dim sum every day for £38 a head (£20 for under-9s) with a two-hour limit. Ping Pong's Lazy Sumday is £29.95 at four London restaurants on Sundays and bank holiday Mondays. Yauatcha City's Infinite Yum Cha brunch is £49 on Fridays and Saturdays, noon to 4pm."
+    a: "FeiEr Cottage in Westminster serves unlimited dim sum every day for £38 a head (£20 for under-9s) with a two-hour limit. Yauatcha City's Infinite Yum Cha brunch is £49 on Fridays and Saturdays, noon to 4pm."
   - q: "Where can I get unlimited hot pot in London?"
     a: "Da Long Yi in Fitzrovia charges £33.99, walk-ins only; from Thursday to Sunday you must pay and leave before 6pm or sit after 9pm. FeiEr Cottage in Westminster is £38 for two hours. Sanshun in Hammersmith combines hot pot and Korean barbecue for £36 Monday to Thursday and £38 Friday to Sunday, and DAIU in Wembley is £35."
   - q: "What is rodízio?"
@@ -37,7 +37,7 @@ faq:
   - q: "What is the best buffet in London?"
     a: "No judged award exists for buffets, so the honest measure is how many independent lists name one. Of 23 round-ups and video reviews, 11 name the Sunday feast at The Ned in Bank and 8 name The Glasshouse at The Grove near Watford. Royal Nawaab in Perivale and Indian Veg in Islington are next, with five each."
   - q: "How much is Ned's Feast at The Ned?"
-    a: "£120 a head on Sundays, or £190 with free-flowing Champagne, and £140 or £210 from 29 November to 27 December. Cecconi's Feast, the Italian version in the same building, costs the same. Children three and under eat free and four to 12s pay half."
+    a: "£120 a head on Sundays, or £190 with free-flowing Champagne, rising to £140 and £210 on the Sundays before Christmas. Cecconi's Feast, the Italian version in the same building, costs the same. Children three and under eat free and four to 12s pay half."
   - q: "How much is The Glasshouse buffet at The Grove?"
     a: "£79 a head Monday to Thursday and £99 from Friday dinner to Sunday, when lobster, beef Wellington and truffle are added. Drinks are extra, under-4s eat free, 4 to 12s pay half, and tables are held for two hours. It is in Chandler's Cross near Watford, under two miles from the Warner Bros. Studio Tour."
   - q: "Do all-you-can-eat restaurants have a time limit?"
@@ -47,11 +47,11 @@ faq:
 All-you-can-eat in London is a fixed price for as much food as you can order inside a set time, and the time limit and the table rules matter as much as the price. Each entry below gives the price, the days and the limit as the restaurant lists them, plus the one condition that decides the visit.
 
 > 💡 **The Short Version.**
-> - **The buffet the most lists name:** **Ned's Feast at The Ned** in Bank, every Sunday, £120 a head (£140 in December). 11 of the 23 sources below name it.
+> - **The buffet the most lists name:** **Ned's Feast at The Ned** in Bank, every Sunday, £120 a head. 11 of the 23 sources below name it.
 > - **The big one outside London:** **The Glasshouse at The Grove**, near Watford and under two miles from the Harry Potter studio, £79 midweek and £99 at weekends.
 > - **The lowest price:** **Mr Wu** in Soho, a Chinese buffet at £9.95 to eat in.
 > - **Vegetarian Indian:** **Chutneys** and **Diwana Bhel Poori House** in Euston, both £14.95.
-> - **Dim sum and dumplings:** **FeiEr Cottage** in Westminster, £38 for two hours every day; **Ping Pong**, £29.95 on Sundays.
+> - **Dim sum and dumplings:** **FeiEr Cottage** in Westminster, £38 for two hours every day; **Yauatcha City**, £49 at Friday and Saturday brunch.
 > - **Hot pot:** **Da Long Yi** in Fitzrovia, £33.99, walk-ins only; **Sanshun** in Hammersmith adds Korean barbecue to the pot from £36.
 > - **Korean barbecue:** **Keonbae**, from £32 at Royal Wharf on Tuesdays and £35 at Kidbrooke on Wednesdays, 90 minutes.
 > - **Sushi:** **Sushi Cafe** in Battersea, £25.80 for 90 minutes.
@@ -117,7 +117,7 @@ The two at the top are the expensive ones, and they are on the lists for differe
 
 ```venue-card
 What you get: Lobster, oysters and roasts, or pasta and pizza
-Price: £120, £190 with Champagne; £140 and £210 until 27 December
+Price: £120, £190 with Champagne
 When: Sundays, Ned's Feast noon to 7pm, Cecconi's to 4pm
 Children: Three and under free, 4 to 12s half price
 Where: Poultry, Bank
@@ -126,6 +126,8 @@ Button: Visit the website | https://www.thened.com/london/restaurants/neds-feast
 ```
 
 Named by 11 sources: two eat-as-much-as-you-like Sunday feasts inside the former Midland Bank headquarters on Poultry. [**Ned's Feast**](https://www.thened.com/london/restaurants/neds-feast) is in Millie's Lounge and the booths of The Nickel Bar, among the marble columns of the old banking hall: lobster, oysters, roasts with all the trimmings, salads, then cheese and desserts. [**Cecconi's Feast**](https://www.thened.com/london/restaurants/cecconis-feast), in Cecconi's and Malibu Kitchen, swaps some of the roast for pasta and pizza and ends on Italian desserts; its £120 includes a glass of prosecco. The price is the same at both. The higher price has free-flowing Champagne. Of the reviewers, Rayscafe notes that the lobster is boiled in advance and served cold, and Gary Eats titled his video "I wasn't impressed".
+
+On Sunday 27 December the feast is £140, or £210 with Champagne. {until=2026-12-27}
 
 ### The Glasshouse at The Grove, near Watford
 
@@ -202,7 +204,7 @@ Button: Visit the website | https://www.highyaki.co.uk/all-you-can-eat
 ```venue-card
 What you get: Sushi, rolls, nigiri and desserts off the belt
 Price: £34.95
-When: Thursdays 4pm to 8pm; daily 7 to 13 December 2026
+When: Thursdays 4pm to 8pm
 Time limit: 60 minutes
 Children: £17.50 for 12 and under
 Where: Participating restaurants
@@ -210,6 +212,8 @@ Button: Visit the website | https://yosushi.com/restaurants/offers/bottomless-be
 ```
 
 The [Bottomless Belt](https://yosushi.com/restaurants/offers/bottomless-belt) is dine-in only, and dishes eaten after the 60 minutes are charged. The slot ends 60 minutes before closing, so it stops at 7pm in restaurants that close earlier.
+
+There is no Bottomless Belt on 24 or 31 December. {until=2026-12-31}
 
 ### Shiro, Liverpool Street
 
@@ -366,7 +370,6 @@ Price: £36 Mon–Thu, £38 Fri–Sun
 When: Every day, from 4.30pm Mon–Fri and noon at weekends
 Time limit: 1 hour 45 minutes when booked
 Children: £25 under 16 and under 150cm
-Closed: 24 and 25 December
 Where: Hammersmith
 Button: Visit the website | https://sanshun.co.uk/
 ```
@@ -376,6 +379,8 @@ Button: Visit the website | https://sanshun.co.uk/
 *A barbecue table at Sanshun, Hammersmith. Photo: [Phil Stone](https://maps.google.com/maps/contrib/107830755438531122900) on Google Maps.*
 
 [Hot pot and Korean barbecue](https://sanshun.co.uk/) in one buffet: beef, pork, lamb, seafood and chicken to grill, plus sushi, bibimbap and desserts. Children are measured at reception. It closes at 9.30pm Sunday to Thursday and 10.30pm on Friday and Saturday, with last entrance an hour before.
+
+It is closed on 24 and 25 December. {until=2026-12-25}
 
 ---
 
@@ -542,22 +547,6 @@ Button: Visit the website | https://brazalondon.com/
 ---
 
 ## Dim sum
-
-### Ping Pong
-
-*Four London restaurants · £29.95, £12.95 for under-12s · up to 2 hours · Sundays and bank holiday Mondays*
-
-```venue-card
-What you get: Dim sum, buns and bowls from a selected menu
-Price: £29.95
-When: Sundays and bank holiday Mondays, all day
-Time limit: Up to 2 hours
-Children: £12.95 for under-12s
-Where: Four London restaurants
-Button: Visit the website | https://www.pingpongdimsum.com/lazy-sumday/
-```
-
-[Lazy Sumday](https://www.pingpongdimsum.com/lazy-sumday/) is the unlimited menu, and the table limit may be imposed. A bottle of bubbly is £15 more (over-18s, one bottle per person). It cannot be combined with other offers.
 
 ### FeiEr Cottage, Westminster
 
@@ -884,7 +873,7 @@ Truffle pizza and truffle tagliatelle carry supplements, and the Aperol or Limon
 ```venue-card
 What you get: Tapas from the Bottomless Tapas menu
 Price: From £17.95
-When: Tuesdays, plus 24, 26 and 27 December 2026
+When: Tuesdays, all day
 Time limit: 90 minutes
 Where: Most branches
 Booking: ahead | Pre-booking is essential
@@ -892,6 +881,8 @@ Button: Visit the website | https://www.iguanas.co.uk/bottomless-tapas
 ```
 
 It is dine-in only and the whole table must take part. Dishes arrive at most three per two people at a time, and sides and desserts are extra. It may not run on some days at event locations (The O2, Wembley, Royal Festival Hall).
+
+It also runs all day on 24, 26 and 27 December and 1 to 3 January. {until=2027-01-03}
 
 ### Pick & Cheese, Covent Garden
 
@@ -995,7 +986,7 @@ Button: Visit the website | https://randyswingbar.co.uk/
 
 ```venue-card
 What you get: Buttermilk chicken wings or battered cauliflower
-Price: From £17.95
+Price: £18.95
 When: Wednesdays
 Time limit: 90 minutes
 Where: Canary Wharf, Paddington and Waterloo
@@ -1009,7 +1000,7 @@ Button: Visit the website | https://brewdog.com/uk/wings-wednesday
 
 The offer is called Wings Wednesday. The cauliflower is beer-battered, and a leaderboard records how many wings each table has eaten when the time runs out.
 
-### Dirty Bones
+### Dirty Bones, Soho
 
 *London branches · £18 · 90 minutes · Monday to Wednesday from 3pm*
 
@@ -1018,7 +1009,7 @@ What you get: Bottomless chicken wings
 Price: £18
 When: Monday to Wednesday from 3pm
 Time limit: 90 minutes
-Where: London branches
+Where: Denman Street, Soho
 Button: Visit the website | https://dirty-bones.com/wingsday
 ```
 
@@ -1075,7 +1066,7 @@ Button: Visit the website | https://bananatree.co.uk/bottomless-bowls
 ```venue-card
 What you get: Thai starters, mains and desserts, cooked to order
 Price: £30
-When: Every day, to 31 December 2026
+When: Every day
 Time limit: 90 minutes
 Where: Covent Garden
 Button: Visit the website | https://thaisq.com/promotions/allyoucaneat/
@@ -1085,7 +1076,7 @@ Button: Visit the website | https://thaisq.com/promotions/allyoucaneat/
 
 *The dining room at Thai Square, Covent Garden. Photo: [Thai Square Covent Garden](https://maps.google.com/maps/contrib/104076884282024585445) on Google Maps.*
 
-A [pre-theatre all-you-can-eat Thai menu](https://thaisq.com/promotions/allyoucaneat/) valid from 1 October, served at the table, not a buffet. The whole table must take part, with a maximum of two dishes per person per round and 12 guests per booking. It is dine-in only; tell the server your showtime on arrival. Unlimited drinks are a £15 upgrade, and children under 12 have separate pricing.
+A [pre-theatre all-you-can-eat Thai menu](https://thaisq.com/promotions/allyoucaneat/), served at the table, not a buffet. The whole table must take part, with a maximum of two dishes per person per round and 12 guests per booking. It is dine-in only; tell the server your showtime on arrival. Unlimited drinks are a £15 upgrade, and children under 12 have separate pricing.
 
 ### Ayllu, Paddington
 
