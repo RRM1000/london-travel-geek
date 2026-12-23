@@ -130,8 +130,8 @@ Next to the dining room, the agave-led Mezcaleria bar serves antojitos and a dri
 *££££ · 3 min from Bond Street · Cited by 5 sources*
 
 ```venue-card
-What to order: The dinner or brunch menu
-Price: Tacos £17 to £42 a plate; tasting menu £105
+What to order: Mole Cavita, half a chicken in mole rojo, £39
+Price: Two tacos £12 to £17, mains £28 to £69
 Last booking: 10.30pm
 Closed: Monday
 The bar: Maya Hi Fi, Tue–Sat until 12.30am
