@@ -7,9 +7,9 @@ heroImageAlt: "The glass front of BAM Karaoke Box on Victoria Street, with green
 heroImageCredit: "Ewan-M"
 heroImageSource: "https://commons.wikimedia.org/wiki/File:BAM_Karaoke_Box,_Victoria,_SW1.jpg"
 publishedAt: 2026-10-08
-updatedAt: 2026-12-01
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-24
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -39,7 +39,8 @@ Prices come in three shapes: **per person per hour**, **for the room by the hour
 > - **The themed rooms:** **BAM Karaoke Box** in Victoria (12 sources), 22 rooms, with an open-mic stage in the bar from Thursday to Saturday.
 > - **No room fee:** **BAO KTV** (nine sources), where you spend at least £35 a head on food and drink in a two-hour slot.
 > - **Time Out's number one:** **Rowans** in Finsbury Park, a bowling alley open since 1913. Rooms are charged by the hour, from £28 on weekday daytimes to £80 on Friday and Saturday evenings.
-> - **Half price:** **Bloomsbury Lanes** charges half on Sunday, Monday and Tuesday, around £3 a head an hour for twelve people, except over the festive period from 18 November 2026.
+> - **Half price:** **Bloomsbury Lanes** charges half on Sunday, Monday and Tuesday, around £3 a head an hour for twelve people, except over the festive period.
+> - **Half price in January:** the four **Star** pubs, in Bethnal Green, Hackney, King's Cross and by Liverpool Street, take 50% off private rooms booked in advance from 2 to 31 January, any day except Saturday. {until=2027-01-31}
 > - **Late and free:** **Jihwaja** in Vauxhall, a Korean noraebang open until 3am on Friday and Saturday, and **The Star of Kings** in King's Cross, with free open karaoke every Friday from 8pm.
 
 > 📊 **The evidence behind this guide.**
@@ -124,7 +125,7 @@ Button: Book a room | https://bookings.luckyvoice.com/
 
 Soho is at 52 Poland Street, W1F 7NQ, with nine rooms. Holborn, at 84 Chancery Lane, WC2A 1DL, is the biggest, with ten rooms, an LED dance floor and DJs at weekends, and is closed Sunday and Monday. Liverpool Street is in Devonshire Square, EC2M 4YP. **Peak prices start at 7pm on weekdays and 5pm on Saturday.**
 
-**Students get 50% off karaoke, food and selected drinks** on Mondays at Liverpool Street and Wednesdays at Holborn, as long as one person in the group shows a student card. The offer is paused from 26 November to 23 December 2026. Details on [Lucky Voice's student night page](https://www.luckyvoice.com/student-night).
+**Students get 50% off karaoke, food and selected drinks** on Mondays at Liverpool Street and Wednesdays at Holborn, as long as one person in the group shows a student card. Details on [Lucky Voice's student night page](https://www.luckyvoice.com/student-night).
 
 > ⚠️ **Islington and Waterloo have closed.** Several lists still name five branches; three are open.
 
@@ -280,7 +281,9 @@ Button: See the karaoke rooms | https://starofbethnalgreen.co.uk/karaoke/
 
 A party pub that calls its karaoke rooms Karaoke Heaven, on a Lucky Voice system: Studio 54 for 18, the Viper Room and the Love Heart Room for 15, the Wild Room for eight and the Rainbow Room for six. Food comes from the pub's Peck Peck kitchen.
 
-**Peak prices start at 6pm (5pm on Saturday)**, with Sunday and Monday cheapest and Saturday dearest. Bookings are for two to 25 people, and Christmas 2026 rates run £8 to £15.
+**Peak prices start at 6pm (5pm on Saturday)**, with Sunday and Monday cheapest and Saturday dearest. Bookings are for two to 25 people.
+
+December rates are £8 to £15, and rooms are [half price in January](https://starofbethnalgreen.co.uk/january-offers/), from 2 January, any day except Saturday, booked in advance. {until=2027-01-31}
 
 ### Bloomsbury Lanes, Bloomsbury — rooms by the hour, half price three days a week
 
@@ -303,7 +306,7 @@ A basement bowling alley under a hotel, with an American diner and eight lanes. 
 
 *The lanes at Bloomsbury Lanes.*
 
-**Rooms are hired by the hour, not the head: the lowest price is for eight to ten people and the highest for 21 to 30.** For twelve people off-peak that is about £3 a head an hour. Half price does not apply over the festive period, when rates vary from 18 November 2026 and a minimum spend of £25 a head is added. Card only. Moving a booking takes 72 hours' notice.
+**Rooms are hired by the hour, not the head: the lowest price is for eight to ten people and the highest for 21 to 30.** For twelve people off-peak that is about £3 a head an hour. Half price does not apply over the festive period, when rates vary and a minimum spend of £25 a head is added. Card only. Moving a booking takes 72 hours' notice.
 
 ### The Exhibit, Balham — a Lucky Voice suite south of the river
 
@@ -370,6 +373,8 @@ Button: See the karaoke room | https://starbyhackneydowns.co.uk/karaoke/
 
 **The room is £49 an hour Sunday to Wednesday, £69 on Thursday and £109 on Friday and Saturday** (£10 more in December).
 
+In January the room is [half price](https://starbyhackneydowns.co.uk/january-offers/) from 2 January, any day except Saturday, booked in advance. {until=2027-01-31}
+
 ### The Star by Liverpool Street — five rooms and free open karaoke
 
 *94 Middlesex Street, E1 7EZ · Cited by 5 sources · #13 of 14, Time Out · [karaoke rooms](https://starbyliverpoolstreet.co.uk/karaoke-liverpool-street/)*
@@ -391,7 +396,9 @@ The same group's City pub, where the Disco and Star Rooms take eight, the Gold a
 
 *Singing at The Star by Liverpool Street.*
 
-Festive rates in December are £9 to £16 a head an hour. Food isn't allowed in the rooms. **Closed Sunday and Monday.**
+Food isn't allowed in the rooms. **Closed Sunday and Monday.**
+
+December rates are £9 to £16 a head an hour. From 2 to 31 January rooms are [half price](https://starbyliverpoolstreet.co.uk/january-offers/), any day except Saturday, booked in advance. {until=2027-01-31}
 
 ### Karaoke Box, Soho and Mayfair
 
@@ -413,7 +420,9 @@ By its own account these were the UK's first private karaoke booths. The Soho br
 
 *A room at Karaoke Box, Soho.*
 
-Soho has eight private rooms and Mayfair ten, and the price depends on the room and session. **Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.** Both close 24 to 26 December 2026 and on 1 January 2027.
+Soho has eight private rooms and Mayfair ten, and the price depends on the room and session. **Mayfair runs to 3am on Thursday, 2am on Friday and 2.30am on Saturday.**
+
+Both close from 24 to 26 December 2026 and on 1 January 2027. {until=2027-01-01}
 
 ---
 
@@ -499,7 +508,7 @@ Booking: ahead | A deposit comes off the spend
 Button: See the private rooms | https://www.u9-london.com/private-roomsu9
 ```
 
-**The minimum spend on food and drink is set by room, day and session.** Minimum spends are 30% higher from the last week of November through December 2026. The lounge holds 120. **Closed Monday.** Bring valid ID.
+**The minimum spend on food and drink is set by room, day and session**, and is 30% higher in December. The lounge holds 120. **Closed Monday.** Bring valid ID.
 
 ### SuperStar BBQ, St Giles — one room under a Korean grill
 
@@ -540,7 +549,7 @@ Button: Visit the pub's site | https://www.theblackeel.uk/
 
 *The Black Eel, Dalston. Photo: [Ewan-M](https://commons.wikimedia.org/wiki/File:Black_Eel,_Dalston,_E8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-**Time Out's number three**: Exale Brewery's pub in the Grade II-listed F Cooke pie and mash shop, with a leopard-print carpet in the karaoke room. **It closes at 3pm on 3 December** for a private event. {until=2026-12-04}
+**Time Out's number three**: Exale Brewery's pub in the Grade II-listed F Cooke pie and mash shop, with a leopard-print carpet in the karaoke room.
 
 ### The Cocktail Club, Shoreditch
 
@@ -709,6 +718,8 @@ Button: See open karaoke | https://starofkings.co.uk/whats-on/open-karaoke/
 ![The Star of Kings on York Way, a white-painted pub with grey striped awnings over a planted terrace and a sign advertising its private karaoke room](../../assets/articles/best-karaoke-london/star-of-kings.jpg)
 
 *The Star of Kings. Photo: [Bex Walton](https://commons.wikimedia.org/wiki/File:Star_of_Kings,_King%27s_Cross_2026-08-22.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+The private room is [half price in January](https://starofkings.co.uk/january-offers-2/) from 2 January, any day except Saturday, booked in advance. {until=2027-01-31}
 
 A pub by the King's Cross development. Reddit also points here for Rockaoke, karaoke with a live band, on some nights.
 
