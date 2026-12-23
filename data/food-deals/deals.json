@@ -1047,35 +1047,6 @@
   }
  },
  {
-  "name": "Ping Pong",
-  "slug": null,
-  "site": "https://www.pingpongdimsum.com/",
-  "type": "all-you-can-eat",
-  "endDate": null,
-  "checked": "2026-11-12",
-  "offer": "Lazy Sumday: all-you-can-eat dim sum, buns and bowls from a selected menu. Add a bottle of bubbly for £15.",
-  "price": "£29.95 per adult; £12.95 under 12s",
-  "days": "Every Sunday and bank holiday Monday",
-  "times": null,
-  "conditions": "Selected menu only; groups of 20 or more book by email",
-  "branches": "4 London restaurants (not named on the page)",
-  "sourceUrl": "https://www.pingpongdimsum.com/lazy-sumday/",
-  "quote": "Every Sunday and bank holiday Monday, indulge in unlimited dim sum at 4 of our London restaurants for only £29.95 per adult and £12.95 for under 12s.",
-  "style": "dim-sum",
-  "area": null,
-  "show": {
-   "all-you-can-eat-london#every-offer-side-by-side": {
-    "pos": 20,
-    "cells": [
-     "Ping Pong",
-     "Dim sum",
-     "£29.95",
-     "2 hours"
-    ]
-   }
-  }
- },
- {
   "name": "Pizza Pilgrims",
   "slug": null,
   "site": "https://www.pizzapilgrims.co.uk/",
@@ -4702,22 +4673,6 @@
   }
  },
  {
-  "name": "Ping Pong",
-  "slug": null,
-  "site": "https://www.pingpongdimsum.com/",
-  "type": "bottomless",
-  "offer": "Bottomless Saturday brunch",
-  "price": null,
-  "days": "Sat",
-  "times": null,
-  "conditions": null,
-  "branches": "Soho and Southbank",
-  "endDate": null,
-  "sourceUrl": "https://www.pingpongdimsum.com/offers-events/",
-  "checked": "2026-11-11",
-  "quote": "Bottomless Saturday Brunch at Ping Pong Soho & Southbank."
- },
- {
   "name": "Polo Bar",
   "slug": "polo-bar",
   "site": "https://www.polobar.co.uk/",
@@ -8256,33 +8211,6 @@
   }
  },
  {
-  "name": "Ping Pong",
-  "slug": null,
-  "site": "https://www.pingpongdimsum.com/",
-  "type": "discount-group",
-  "offer": "15% off for students",
-  "price": "15% off",
-  "days": null,
-  "times": null,
-  "conditions": "Student card required",
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.pingpongdimsum.com/offers-events/",
-  "checked": "2026-11-11",
-  "quote": "15% off for all students. Just bring your Student card.",
-  "show": {
-   "student-discounts-london#deals": {
-    "pos": 11,
-    "cells": [
-     "[Ping Pong](https://www.pingpongdimsum.com/offers-events/)",
-     "15% off",
-     "—",
-     "Student card. All branches"
-    ]
-   }
-  }
- },
- {
   "name": "Pizza Pilgrims",
   "slug": null,
   "site": "https://www.pizzapilgrims.co.uk/",
@@ -9805,32 +9733,6 @@
      "**Patty & Bun**, All branches",
      "Monday to Friday 4–7pm",
      "Two cocktails £14; cans of beer £4"
-    ]
-   }
-  }
- },
- {
-  "name": "Ping Pong",
-  "slug": null,
-  "site": "https://www.pingpongdimsum.com/",
-  "type": "happy-hour",
-  "offer": "Half-price drinks and dim sum on over thirty menu items",
-  "price": "half price",
-  "days": "Mon–Fri",
-  "times": "15:00–18:00",
-  "conditions": "Must be requested before ordering; items marked HH only; wine bottles only; not on bank holidays",
-  "branches": "four central London Ping Pong restaurants",
-  "endDate": null,
-  "sourceUrl": "https://www.pingpongdimsum.com/happy-hour/",
-  "checked": "2026-11-11",
-  "quote": "every weekday between 3pm – 6pm**, it’s Ping Pong time! Enjoy half-price drinks and dim sum on over thirty of our best menu items",
-  "show": {
-   "happy-hour-london#every-happy-hour-at-a-glance": {
-    "pos": 21,
-    "cells": [
-     "**Ping Pong**, Four central branches",
-     "Monday to Friday 3–6pm",
-     "Half price on over thirty drinks and dim sum"
     ]
    }
   }
@@ -32761,32 +32663,6 @@
   "quote": "Fresh oysters for £1 each, every Monday."
  },
  {
-  "name": "Ping Pong",
-  "slug": null,
-  "site": "https://www.pingpongdimsum.com/",
-  "type": "other",
-  "offer": "All-you-can-eat dim sum",
-  "price": "£29.95 per adult / £12.95 under 12s",
-  "days": "Sun",
-  "times": null,
-  "conditions": null,
-  "branches": "4 Ping Pong locations",
-  "endDate": null,
-  "sourceUrl": "https://www.pingpongdimsum.com/offers-events/",
-  "checked": "2026-11-11",
-  "quote": "All you can eat dim sum every Sunday at 4 Ping Pong locations. Just £29.95 per adult and £12.95 for under 12s.",
-  "show": {
-   "food-deals-london#sunday": {
-    "pos": 2,
-    "cells": [
-     "[Ping Pong](https://www.pingpongdimsum.com/offers-events/)",
-     "All-you-can-eat dim sum, £29.95 an adult and £12.95 under 12s",
-     "4 Ping Pong locations"
-    ]
-   }
-  }
- },
- {
   "name": "ASK Italian",
   "slug": null,
   "site": "https://www.askitalian.co.uk/",
@@ -36349,32 +36225,6 @@
   "sourceUrl": "https://www.piazzafirenze.com/teddington",
   "checked": "2026-12-02",
   "quote": "A great Set Lunch Menu available weekdays 11.30- 4.30 pm at £13.95"
- },
- {
-  "name": "Ping Pong",
-  "slug": null,
-  "site": "https://www.pingpongdimsum.com/",
-  "type": "set-menu",
-  "offer": "Bento lunch set",
-  "price": "£11.95",
-  "days": null,
-  "times": null,
-  "conditions": null,
-  "branches": "all",
-  "endDate": null,
-  "sourceUrl": "https://www.pingpongdimsum.com/offers-events/",
-  "checked": "2026-11-11",
-  "quote": "Bento Lunch Set £11.95",
-  "show": {
-   "restaurant-deals-london#chain-and-mini-chain-set-menus": {
-    "pos": 7,
-    "cells": [
-     "**[Ping Pong](https://www.pingpongdimsum.com/offers-events/)**",
-     "£11.95 bento lunch set",
-     "Lunch"
-    ]
-   }
-  }
  },
  {
   "name": "PizzaExpress",

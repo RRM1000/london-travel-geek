@@ -23,7 +23,7 @@ faq:
   - q: "Which London restaurants give the biggest student discount?"
     a: "Las Iguanas gives 30% off food and drink and Frankie & Benny's 30% off food, both Sunday to Thursday with a sign-up code. The Real Greek, Comptoir Libanais, Yo! Sushi and Ivan Ramen give 25%. Shoryu Ramen gives 20% off food and drink every day, and Côte, Franco Manca, Rosa's Thai and Masala Zone 20%, mostly Sunday to Thursday."
   - q: "Do I need UNiDAYS or Student Beans?"
-    a: "It depends on the restaurant. Côte asks for a UNiDAYS code and Shoryu, Franco Manca and Rosa's Thai for Student Beans; both are free to join. Yo! Sushi, Ping Pong, Pizza Pilgrims and Patty & Bun take a student card instead, and Bone Daddies asks you to register with a university email."
+    a: "It depends on the restaurant. Côte asks for a UNiDAYS code and Shoryu, Franco Manca and Rosa's Thai for Student Beans; both are free to join. Yo! Sushi, Pizza Pilgrims and Patty & Bun take a student card instead, and Bone Daddies asks you to register with a university email."
   - q: "Can I use a student discount on a Friday or Saturday?"
     a: "At some. Las Iguanas, Frankie & Benny's, Côte, Franco Manca, Rosa's Thai, Masala Zone and The Real Greek run theirs Sunday to Thursday only. Shoryu Ramen, Megan's and Patty & Bun apply every day."
 ---

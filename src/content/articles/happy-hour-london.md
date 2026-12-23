@@ -1,9 +1,9 @@
 ---
 title: "Happy Hour in London: Drink and Food Deals by Area"
 seoTitle: "Happy Hour London 2027: Food and Drink Deals by Area"
-description: "London happy hours by area, with the days, times and prices as each venue lists them: £2 oysters, £5 pints, 2-for-1 cocktails and half-price dim sum, from Soho to Battersea."
+description: "London happy hours by area, with the days, times and prices as each venue lists them: £2 oysters, £5 pints and 2-for-1 cocktails, from Soho to Battersea."
 publishedAt: 2026-11-11
-updatedAt: 2026-12-21
+updatedAt: 2026-12-23
 reviewBy: 2027-02-01
 sites:
   - london
@@ -21,7 +21,7 @@ faq:
   - q: "What time is happy hour in London?"
     a: "Most run between 3pm and 7pm on weekdays. Ippudo (2pm to 7pm) and Simmons (4pm to 9pm) have the longest weekday windows, Manzi's runs 3pm to 7pm daily and all day Sunday, and Las Iguanas, Frankie & Benny's and Turtle Bay run their cocktail deals all day."
   - q: "Where can I get a happy hour deal with food as well as drinks?"
-    a: "Ping Pong halves the price of drinks and dim sum on over thirty items, Kricket sells a snack and a drink for £10, and Manzi's and Rick Stein in Barnes sell oysters at £2 each."
+    a: "Kricket sells a snack and a drink for £10, and Manzi's and Rick Stein in Barnes sell oysters at £2 each."
   - q: "Are there happy hours at the weekend?"
     a: "Yes, but fewer. Manzi's, Rick Stein, Seabird, Kricket, The Real Greek and Arcade run on Saturdays and Sundays, and Simmons keeps its 2-for-1 cocktails on Saturdays. Bread Street Kitchen, Nightjar, Sucre and Escocesa add Sundays."
 heroImage: "../../assets/articles/best-cocktail-bars-london/best-cocktail-bars-london.jpg"
@@ -33,7 +33,6 @@ London happy hours mostly run from 3pm to 7pm on weekdays. Every entry below set
 > 💡 **The Short Version.**
 > - **Oysters:** **Manzi's** in Soho, daily from 3pm to 7pm and all day Sunday, with oysters at £2 each and martinis at £10. **Plaquemine Lock** in Islington has oysters at £1.
 > - **The longest weekday windows:** **Ippudo** and **Simmons**, five hours each. Simmons does 2-for-1 cocktails.
-> - **With dim sum:** **Ping Pong** puts dim sum into the deal.
 > - **All day:** **Las Iguanas** and **Frankie & Benny's** run their cocktail offers all day.
 
 📍 **[Deals near me](/articles/london-deals-near-me/)**: pick a station or share your location and see the offers nearby, nearest first.
@@ -368,17 +367,6 @@ Five hours a day, the longest weekday window on this page.
 
 ![The glass frontage of Ippudo under the orange facade of Central St Giles](../../assets/articles/best-ramen-london/ippudo.jpg)
 *Ippudo at Central St Giles.*
-
-### [Ping Pong](https://www.pingpongdimsum.com/happy-hour/)
-
-```venue-card
-Deal: Half price on over thirty drinks and dim sum
-When: Monday to Friday 3–6pm
-Where: Four central London restaurants
-Button: Visit the website | https://www.pingpongdimsum.com/happy-hour/
-```
-
-Ask for it before you order. Wine by the bottle only, and not on bank holidays.
 
 ### [Shoryu Ramen](https://www.shoryuramen.com/deals)
 
