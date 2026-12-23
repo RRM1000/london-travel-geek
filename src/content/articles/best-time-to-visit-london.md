@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London%27s_Skyline_fro
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
 publishedAt: 2026-09-18
-updatedAt: 2026-11-21
-reviewBy: 2026-12-15
+updatedAt: 2026-12-23
+reviewBy: 2027-02-20
 sites: [london]
 canonicalSite: london
 category: "Plan your trip"
@@ -23,10 +23,10 @@ faq:
     a: "Saturday is the expensive night. Across the budget London hotels we priced on 14-15 September 2026, the median was £135 for Wednesday 17 February 2027, against £169 for Saturday 17 April 2027 and £201.50 for Saturday 12 December 2026. A Sunday-to-Thursday night outside school holidays is the reliable way to pay less."
   - q: "What is the wettest month in London?"
     a: "November, averaging 67mm of rain, just ahead of October's 65mm (Met Office, Heathrow, 1991-2020 average). March is the driest month, at 39mm."
-  - q: "When are the school holidays in London in 2026 and 2027?"
-    a: "Individual boroughs and academies set their own dates, but Camden's 2026-27 calendar is typical: Christmas holidays 21 December 2026 to 1 January 2027, February half term 15-19 February 2027, Easter holidays 26 March to 9 April 2027, and the May half term 31 May to 4 June 2027. The 2027 summer holidays start 23 July 2027. Always check the specific school or borough before booking around a half term."
+  - q: "When are the school holidays in London in 2027?"
+    a: "Individual boroughs and academies set their own dates, but Camden's 2026-27 calendar is typical: February half term 15-19 February 2027, Easter holidays 26 March to 9 April 2027, and the May half term 31 May to 4 June 2027. The 2027 summer holidays start 23 July 2027. Always check the specific school or borough before booking around a half term."
   - q: "Is London busy in December?"
-    a: "December packs the most into a few weeks: Winter Wonderland, the Christmas markets, West End shopping and, at the very end, New Year's Eve, with schools breaking up on 21 December 2026. The median budget hotel price for Saturday 12 December 2026 was £201.50."
+    a: "December packs the most into a few weeks: Winter Wonderland, the Christmas markets, West End shopping and, at the very end, New Year's Eve, with schools breaking up a few days before Christmas. The median budget hotel price for Saturday 12 December 2026 was £201.50, against £135 for a Wednesday in February."
   - q: "What is the sunniest month in London?"
     a: "July, averaging 206 hours of sunshine, just ahead of June's 197 (Met Office, Heathrow, 1991-2020 average). December has the least, at 53 hours."
   - q: "How much daylight does London get in winter compared with summer?"
@@ -65,9 +65,9 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 ## How busy, and what it costs
 
-**School holidays set London's crowds.** Boroughs set their own calendars; Camden's 2026-27 dates are one example: the Christmas break runs **21 December 2026 to 1 January 2027**, February half term is **15-19 February 2027**, the Easter holidays run **26 March to 9 April 2027**, and the May half term is **31 May to 4 June 2027**. The 2027 summer holidays start **23 July 2027**. Layer UK bank holidays on top — Good Friday and Easter Monday (**26 and 29 March 2027**), the early May and spring bank holidays (**3 and 31 May 2027**), the summer bank holiday (**30 August 2027**), and Christmas Day and Boxing Day (**25 and 28 December 2026**, the 28th a substitute day because the 26th falls on a Saturday).
+**School holidays set London's crowds.** Boroughs set their own calendars; Camden's 2026-27 dates are one example: February half term is **15-19 February 2027**, the Easter holidays run **26 March to 9 April 2027**, and the May half term is **31 May to 4 June 2027**. The 2027 summer holidays start **23 July 2027**. Layer UK bank holidays on top — Good Friday and Easter Monday (**26 and 29 March 2027**), the early May and spring bank holidays (**3 and 31 May 2027**), the summer bank holiday (**30 August 2027**), and the two Christmas ones (**27 and 28 December 2027**, because Christmas Day falls on a Saturday).
 
-**Overseas visitors follow the same shape.** The last monthly breakdown the Office for National Statistics has published, for January to June 2024, showed overseas visits to Great Britain ranging from **2.46 million in February**, the quietest month of that run, to **3.91 million in May**, with January at 3.36 million.
+**Overseas visitors follow the same shape.** Office for National Statistics figures for January to June 2024 show overseas visits to Great Britain ranging from **2.46 million in February**, the quietest month of the six, to **3.91 million in May**, with January at 3.36 million.
 
 **Saturday is the expensive hotel night.** Across the budget London hotels we priced (one room, two adults, including tax) on 14-15 September 2026, the median was **£135** for Wednesday **17 February 2027**, against **£169** for Saturday **17 April 2027** and **£201.50** for Saturday **12 December 2026**. If price decides your dates, book a Sunday-to-Thursday night outside school holidays.
 
@@ -77,12 +77,12 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 ### Winter: December to February
 
-**December** has 53 hours of sunshine and under 8 hours of daylight, and packs in the most events: **Hyde Park Winter Wonderland** runs from 19 November 2026 to 3 January 2027, Christmas Day falls on **Friday 25 December**, and school holidays start **21 December**. The Thames fireworks on **31 December** are ticketed rather than free to watch from the riverside enclosures, and have sold out in past years. Our [December guide](/articles/things-to-do-in-london-in-december/) has the dates, closures and transport plan.
+**December** has 53 hours of sunshine and under 8 hours of daylight, and packs in the most events: the Christmas lights and markets, pantomimes, and **Hyde Park Winter Wonderland**, which runs from mid-November to early January (this season's closes on 3 January 2027). Schools break up a few days before Christmas, and on Christmas Day itself no trains, Tubes or TfL buses run. The Thames fireworks on **31 December** are ticketed rather than free to watch from the riverside enclosures, and have sold out in past years. Our [December guide](/articles/things-to-do-in-london-in-december/) has the dates, closures and transport plan.
 
 ![People in winter coats walking past snow-topped wooden food chalets lit up at dusk at Hyde Park Winter Wonderland](../../assets/articles/best-time-to-visit-london/winter-wonderland-food-stalls.jpg)
 *Hyde Park Winter Wonderland at dusk.*
 
-**January:** schools are back by **4 January 2027**, there's no half term, and the only bank holiday is New Year's Day (**Friday 1 January 2027**). The average high is 8°C. Our [January guide](/articles/things-to-do-in-london-in-january/) has the Parade, the end of the Christmas season and the month's openings.
+**January:** schools go back in the first week, there's no half term, and the only bank holiday is New Year's Day (**Friday 1 January 2027**). The average high is 8°C. Our [January guide](/articles/things-to-do-in-london-in-january/) has the Parade, the end of the Christmas season and the month's openings.
 
 **February** averages 9°C and 76 hours of sunshine, against January's 59. Half term, **15-19 February 2027**, briefly refills the big family attractions. **Lunar New Year's Day falls on Saturday 6 February 2027**, the start of the Year of the Goat; Chinatown's celebrations run from 6 to 20 February. Our [February guide](/articles/things-to-do-in-london-in-february/) has the month, and the [February half-term guide](/articles/february-half-term-london/) covers the family week.
 
@@ -92,7 +92,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 
 **March** is the driest month (39mm) and still cold (12°C average high). Good Friday and Easter Monday fall on **26 and 29 March 2027**, with the Easter school holidays starting the same Friday and running to **9 April**. British Summer Time begins on **28 March 2027** — clocks go forward at 1am — which is Easter Sunday that year. Our [March guide](/articles/things-to-do-in-london-in-march/) has the Easter weekend, the last Six Nations game and the exhibitions opening.
 
-**April** averages 15°C (March: 12°C) and has just over two more hours of daylight than March by mid-month. **The Boat Race** is on **Sunday 11 April 2027**, and the **TCS London Marathon** runs across **two days, Saturday 24 and Sunday 25 April 2027**. Our [April guide](/articles/things-to-do-in-london-in-april/) has both, with Vaisakhi and the month's openings.
+**April** averages 15°C (March: 12°C) and has just over two more hours of daylight than March by mid-month. **The Boat Race** is on **Sunday 11 April 2027**, and the **TCS London Marathon** runs across **two days, Saturday 24 and Sunday 25 April 2027**, for the only time, with 100,000 runners. Our [April guide](/articles/things-to-do-in-london-in-april/) has both, with Vaisakhi and the month's openings.
 
 ![The elite women's field running past spectators and a brass band on a London street during the TCS London Marathon](../../assets/articles/best-time-to-visit-london/london-marathon-runners.jpg)
 *The Marathon's elite women's field.*
@@ -121,7 +121,7 @@ Averages are the Met Office's 1991-2020 normals for **Heathrow**. Sunrise and su
 ![A scarlet tree reflected in a pond in Isabella Plantation, Richmond Park, with yellow and orange trees around it](../../assets/articles/best-time-to-visit-london/richmond-park-autumn-foliage.jpg)
 *Isabella Plantation, Richmond Park.*
 
-**November is the wettest month (67mm) and one of the darkest**, with daylight down to under 9 hours by mid-month. **Bonfire Night is on 5 November**, and **Hyde Park Winter Wonderland runs from 19 November 2026 to 3 January 2027**. In between, the [EFG London Jazz Festival](/articles/london-jazz-festival/) takes over 82 venues from **13 to 22 November**, with 19 of its concerts free. Beyond the fireworks displays it's one of the quieter months for crowds, with no half term and no bank holiday. Our [November guide](/articles/things-to-do-in-london-in-november/) has the dates, exhibitions and openings.
+**November is the wettest month (67mm) and one of the darkest**, with daylight down to under 9 hours by mid-month. **Bonfire Night is on 5 November**, and **Hyde Park Winter Wonderland** opens around the third week of the month. The [EFG London Jazz Festival](/articles/london-jazz-festival/) runs **12 to 21 November 2027**; the 2026 one filled 82 venues, with 19 of its concerts free. Beyond the fireworks displays it's one of the quieter months for crowds, with no half term and no bank holiday. Our [November guide](/articles/things-to-do-in-london-in-november/) has the dates, exhibitions and openings.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-time-to-visit-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 

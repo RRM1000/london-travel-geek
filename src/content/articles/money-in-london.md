@@ -3,8 +3,8 @@ title: "Money in London: Cash, Cards, Cash Machines and Tipping Explained"
 seoTitle: "Money in London: Cash, Cards and ATMs Guide"
 description: "Whether London takes cash, what the contactless limit actually is, which cash machines charge, how to change money without losing on the rate, and what to tip."
 publishedAt: 2026-09-17
-updatedAt: 2026-10-26
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-03-20
 sites:
   - london
 canonicalSite: london
@@ -32,7 +32,7 @@ faq:
   - q: "What's the contactless payment limit in London?"
     a: "£100 per tap at every major bank in March 2026. The Financial Conduct Authority scrapped the single regulatory cap in March 2026 and let banks set their own limit if they have strong fraud controls, but Barclays, HSBC, Lloyds, Nationwide, NatWest, Santander and Monzo have all kept £100 regardless, citing low customer demand for anything higher. Apple Pay and Google Pay aren't held to it, because your face or fingerprint authenticates each payment."
   - q: "Can I still use the old paper £20 and £50 notes?"
-    a: "No. The last paper notes — the £20 and £50 Series F — stopped being legal tender on 30 September 2022, when the Bank of England completed the move to polymer. If you're holding one, it still has its face value: pay it into a UK bank account, or take it to one of 51 Post Office branches (if it's £300 or less and you have photo ID), or send it to the Bank of England directly, which will exchange old notes at any time, with no deadline."
+    a: "No. The last paper notes — the £20 and £50 Series F — stopped being legal tender on 30 September 2022, when the Bank of England completed the move to polymer. If you're holding one, it still has its face value: pay it into a UK bank account, or take it to one of 49 Post Office branches (if it's £300 or less and you have photo ID), or send it to the Bank of England directly, which will exchange old notes at any time, with no deadline."
   - q: "Are Scottish and Northern Irish banknotes accepted in London?"
     a: "Legally, they're not legal tender anywhere in the UK, including in Scotland and Northern Ireland themselves: that status only applies to Bank of England notes, and only in England and Wales. Most London banks, shops and machines will take them, but acceptance is at a shop's discretion, so carry Bank of England notes for London."
   - q: "How much does it cost to use a cash machine in London?"
@@ -51,7 +51,7 @@ A card works almost everywhere in London, but not for everything: a bus that won
 
 British money is the **pound sterling (£)**, in notes of £5, £10, £20 and £50, and coins of 1p, 2p, 5p, 10p, 20p, 50p, £1 and £2.
 
-**Two portraits share the currency.** The Bank of England began issuing notes with King Charles III's portrait on 5 June 2024, and notes with Queen Elizabeth II remain legal tender alongside them. King Charles III coins have been rolling out denomination by denomination since December 2022: the 50p first, then the £1, the 5p from October 2025 and the 10p from August 2026. Queen Elizabeth II coins keep working. Both spend exactly the same.
+**Two portraits share the currency.** The Bank of England began issuing notes with King Charles III's portrait on 5 June 2024, and notes with Queen Elizabeth II remain legal tender alongside them. King Charles III coins have been rolling out denomination by denomination since December 2022: the 50p first, then the £1, the 5p from October 2025 and the 10p from August 2026. Queen Elizabeth II coins keep working. Both spend exactly the same. The next series of notes, due over the next few years, swaps the historical figures for a puffin, a barn owl, a bumblebee and a hedgehog.
 
 ![A selection of Bank of England polymer banknotes including £5, £20 and £50 notes showing holographic windows and security foil patches](../../assets/articles/money-in-london/british-polymer-banknotes.jpg)
 
@@ -69,8 +69,8 @@ British money is the **pound sterling (£)**, in notes of £5, £10, £20 and £
 The paper **£20 and £50 (Series F)** ceased to be legal tender on 30 September 2022, so a shop will not take one. They keep their face value, and the Bank of England will exchange them **with no deadline**. The easiest routes:
 
 * **Pay it into a UK bank account.** Barclays, Halifax, Lloyds, Nationwide, NatWest and Santander all accept old paper notes as ordinary deposits.
-* **51 Post Office branches** will swap it on the spot if it's £300 or less, you have photo ID, and you don't need a bank account.
-* **Post it to the Bank of England** (Dept NEX, Bank of England, Langston Road, Loughton, Essex IG10 3TN) or take it to the Bank's own counter on Threadneedle Street, open Monday to Friday, 9.30am to 3pm. Postal exchanges take up to 90 working days.
+* **49 Post Office branches**, including the ones on the Strand, Regent Street and Brick Lane, will swap it on the spot if it's £300 or less, you have photo ID, and you don't need a bank account.
+* **Post it to the Bank of England** (Dept NEX, Bank of England, Langston Road, Loughton, Essex IG10 3TN) or take it to the Bank's own counter on Threadneedle Street, open Monday to Friday, 9.30am to 3pm (last entry 2.45pm), and closed on bank holidays, Christmas Eve and New Year's Eve. Postal exchanges take up to 90 working days.
 
 ### Scottish and Northern Irish notes
 
@@ -133,7 +133,7 @@ Read the screen before you confirm, and if a fee appears, cancel and find a free
 
 **Your own bank can also charge, separately from the machine.** That is a fee from your card issuer, and LINK's Cash Locator won't show it, so check with your bank before you travel. Withdrawal limits are also set by your bank, not the machine.
 
-**How much to carry:** £20–£40 in notes and coins covers markets, a bus-fare mishap, tips and the odd cash-only counter, topped up as needed.
+**How much to carry:** £20–£40 in notes and coins covers markets, tips and the odd cash-only counter, topped up as needed.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="money-in-london-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -163,6 +163,8 @@ Restaurant discount schemes and set menus lower the bill before a tip is calcula
 **Every price you see already has VAT in it.** VAT is 20%, and a trader must display the selling price **inclusive of VAT and all other taxes**. What's on the shelf, the menu or the till screen is what you pay; there's no tax added at the register as there is in the US.
 
 **There's no VAT refund for visitors.** Tax-free shopping for overseas visitors ended across Great Britain on 1 January 2021. The one thing that still works is having a retailer ship a purchase directly to an address outside the UK, which zero-rates the sale at the till; our [tax-free shopping in London](/articles/tax-free-shopping-london/) guide covers which stores offer it.
+
+**London has no tourist tax.** The Mayor gets the power to charge one on overnight stays from 2028, and says it will be no more than 5% of the room price ([BBC](https://www.bbc.com/news/articles/cvgyre58e33o)). Edinburgh already charges 5% on the first five nights.
 
 **Carrying £10,000 or more in cash, in any currency or as a family group's combined total, must be declared to UK customs** when entering or leaving Great Britain. You can declare online up to 72 hours before travelling, or in person at the "goods to declare" channel on arrival. If you fail to declare, a Border Force officer can seize the cash, and you can be fined up to £5,000.
 

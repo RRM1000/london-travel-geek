@@ -3,8 +3,8 @@ title: "Healthcare in London for Visitors: NHS, A&E, GPs and What It Costs"
 seoTitle: "Healthcare in London for Visitors: NHS, A&E and Costs"
 description: "What to do if you're ill or hurt in London: 999 or 111, A&E versus an urgent treatment centre, what's free on the NHS and what visitors pay, GHIC/EHIC and reciprocal cover, and the current prescription charge — from NHS and GOV.UK's own rules."
 publishedAt: 2026-06-08
-updatedAt: 2026-10-26
-reviewBy: 2026-12-31
+updatedAt: 2026-12-23
+reviewBy: 2027-03-20
 sites:
   - london
 canonicalSite: london
@@ -70,6 +70,8 @@ This is information from NHS and GOV.UK rules, not medical advice. For the medic
 | Uncomplicated urinary tract infection | Women aged 16 to 64 |
 
 Walk into a participating pharmacy directly for any of these, or be referred in by a GP, NHS 111 or an urgent care setting. The pharmacy notifies your GP (if you have one) by the next working day.
+
+**Over Christmas and New Year**, 999, 111 and A&E run as normal every day, but most GP surgeries and many pharmacies close on 25, 26 and 28 December and 1 January. Search the NHS [pharmacy finder](https://www.nhs.uk/service-search/pharmacy/find-a-pharmacy) for one that is open, and collect any repeat medicine before the holiday. {until=2027-01-01}
 
 ## A&E, urgent treatment centres and walk-in centres
 
@@ -146,7 +148,7 @@ Most adults pay for NHS dental treatment, visitor or resident alike, on the same
 
 ## Private GPs and urgent care, if you'd rather pay
 
-For a same-day appointment without going through 111, or care outside NHS hours, London has private GP clinics with published prices. **[DocTap](https://doctap.co.uk/prices/)** runs 8 London clinics, with GP appointments from £55 by video or £75 in a clinic on weekdays (£85 at weekends) for a standard 15-minute consultation. **[London Doctors Clinic](https://www.londondoctorsclinic.co.uk/prices)** runs 16 London locations, with 15-minute face-to-face GP appointments from £89 on weekdays and weekday evenings, rising to £105 on weekends and bank holidays; longer appointments and same-day blood tests cost more. Neither replaces A&E: for anything urgent or serious, use NHS 111 or A&E as above.
+For a same-day appointment without going through 111, or care outside NHS hours, London has private GP clinics with published prices. **[DocTap](https://doctap.co.uk/prices/)** runs 8 London clinics, with GP appointments from £50 by video on weekdays (£65 at weekends), or £75 in a clinic (£85 at weekends) for a standard 15 minutes. **[London Doctors Clinic](https://www.londondoctorsclinic.co.uk/prices)** has clinics including King's Cross, Oxford Street, Victoria and London Bridge, with 15-minute face-to-face GP appointments from £89 on weekdays and weekday evenings, rising to £105 on weekends and bank holidays, and online appointments at £70; longer appointments and same-day blood tests cost more. Neither replaces A&E: for anything urgent or serious, use NHS 111 or A&E as above.
 
 ## Continue planning your London trip
 
