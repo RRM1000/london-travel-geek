@@ -98,7 +98,7 @@ The **801** calls at Moreton-in-Marsh Railway Station, and on a weekday leaves a
 
 **The X52** starts in [Oxford](/articles/oxford-day-trip/) and runs through Witney to Burford, Northleach and Cheltenham every two hours, with five journeys on a Sunday, which makes Burford the one southern village you can reach on a Sunday without a car. Oxford is 55 minutes from Paddington by train, and a coach runs back to London from there through the night.
 
-> 💡 **Get the day ticket.** Every Pulhams single is capped at **£3** and a return at **£6**, and a **CotswoldZone day ticket is £8.00 in the Pulhams app or £8.50 on the bus**, £6.50 for 18s and under, £22 for a group of up to five on the bus. Two hops pay for it.
+> 💡 **Get the day ticket.** Every Pulhams single is capped at **£3**, falling to **£2** on 1 January 2027 under the national cap, and a **CotswoldZone day ticket is £8.00 in the Pulhams app or £8.50 on the bus**, £6.50 for 18s and under, £22 for a group of up to five on the bus. Two hops pay for it.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="cotswolds-day-trip-cotswolds" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="215430,795342,593863"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
