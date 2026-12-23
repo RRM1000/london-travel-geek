@@ -493,7 +493,7 @@ Price: Mains £18 to £33; service 13.5%
 Closed: Monday and Tuesday
 Where: 157 Kentish Town Road, NW1 8PD
 Booking: ahead | Walk-ins when there is room
-Button: Book a table | https://www.bellylondon.com/reservations
+Button: Visit the website | https://www.bellylondon.com/
 ```
 
 Omar Shah's restaurant reworks classic French bistro cooking through a Filipino lens, with a wood fire at the back. The Handbook files it under "Filipino & French"; Michelin added it to the 2026 guide.
