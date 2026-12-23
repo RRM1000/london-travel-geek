@@ -1,7 +1,7 @@
 {
   "note": "The hand-kept half of the project handbook (scripts/build-handbook.mjs builds the rest from the repo). Update this when work starts, finishes or gets blocked, then rebuild and republish the page. Keep entries short and in plain words: this is read by Rob, not by scripts.",
   "artifactUrl": "https://claude.ai/artifact/LZmYYNyRzyAAzDzpetQANE",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "inProgress": [],
   "nextUp": [
     {
@@ -51,7 +51,7 @@
     "Weekly radar triage (idea, not set up; Rob said leave it for now, 30 Nov 2026). The 6.30am events digest and the Monday openings digest (ltg-radar/digests) are read-only: nothing gets added unless Rob asks. Option: a Monday job that reads the week's digests, checks each 'NOT ON THE SITE' item on the operator's own page, adds the real ones to the review branch, and lists what it skipped and why."
   ],
   "waitingOnRob": [
-    "Publish the London Travel Geek redesign and the new emails together: one paid Vercel build plus the newsletter and mailer functions. It needs to be live before 7am on Thursday 24 December, or the Christmas email goes out in the old design.",
+    "Run npx supabase login and approve it in the browser, so Claude can update the newsletter and mailer functions. Needed before 7am on Thursday 24 December, or the Christmas weekend email is drafted in the old design.",
     "Halal guide: still a draft; publish it, and pick a hero photo.",
     "Breakfast and brunch refresh: go-ahead for the fixes and additions from the 30 Nov review, and whether Hawksmoor still serves breakfast. Booking windows unknown for Nina, Lagana and Tiella (OpenTable); Carbone and Dorian need confirming.",
     "What to book in advance: four restaurants we could not settle (The Ledbury, Core, Trivet, St John: no window on their sites, and their OpenTable/Resy pages can't be read). ENDO Chelsea's line names the 7 December release, so it needs updating after that date.",
@@ -113,6 +113,10 @@
     "New niche pages, 30 Nov: vintage shops not confirmed trading (Atika, Rellik, Pennies, Hornets, Blackout II); Asian shops not confirmed (H Mart, Talad Thai, Tawana, Raja, Nirmal's, Seafood City) and which Southall shops to add; Tooting Bec and Beckenham Place swim prices; whether Draughts Hackney has closed; the Ludoquist's child price; a real cat café photo for the cat cafés hero (now a Pexels stock shot)."
   ],
   "recentlyDone": [
+    {
+      "date": "2026-12-23",
+      "what": "LIVE: the London Travel Geek redesign, the venue cards, 22 new guides and a full seasonal check (commit 5b1a56ae). Christmas, January, transport, attraction and restaurant pages were checked against the operators' own sites. Planque and E5 Bakehouse came off the guides, the Blenheim Palace light trail went on, and 607 First Table deals now say the booking fee comes back as account credit. scripts/db/sync-facts-lines.mjs can take a whole facts line from the database."
+    },
     {
       "date": "2026-12-22",
       "what": "Redesign of London Travel Geek (branch ltg-redesign, not pushed): new header with search and Plan my trip, home page, article header, plain panels, tables and callouts, sidebar tours with photos, and area pages with a planning panel. Venue cards on the listicles, about 2,500 of them, each checked against its entry; the rules are in docs/VENUE-CARDS.md and scripts/check-cards.mjs. Booking boxes with GetYourGuide options near the top of the tour, day trip and attraction guides."
