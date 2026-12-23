@@ -5,9 +5,9 @@ description: "Not our opinion. Every restaurant here is ranked by how many indep
 heroImage: "../../assets/articles/best-italian-restaurants-london/bocca-di-lupo.jpg"
 heroImageAlt: "The frontage of Bocca di Lupo on Archer Street in Soho"
 publishedAt: 2026-08-30
-updatedAt: 2026-12-09
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-29
+reviewBy: 2027-01-12
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -97,6 +97,8 @@ Button: Book a table | https://www.sevenrooms.com/explore/rivercafelondon/reserv
 
 The set lunch is two courses or three.
 
+It is closed from 24 December to 3 January. {until=2027-01-03}
+
 ![A triangular slice of dark chocolate nemesis cake with a spoon of crème fraîche, on a white plate](../../assets/articles/best-italian-restaurants-london/river-cafe-chocolate-nemesis.jpg)
 *The chocolate nemesis.*
 
@@ -114,6 +116,8 @@ Booking: ahead | Online for up to six, or four in the bar
 ```
 
 **Italian cooking through British produce, from the Clove Club team.** The **parmesan fries** are the starter, but the pasta is the main order, built on British ingredients. There is a bar at the front and a dining room behind it.
+
+It is closed from 24 to 27 December and from 1 January, and reopens on Tuesday 12 January 2027. {until=2027-01-11}
 
 ![Crisp parmesan fries piled on paper and dusted with grated cheese, on a white plate](../../assets/articles/best-italian-restaurants-london/luca-parmesan-fries.jpg)
 *Luca's parmesan fries.*
@@ -338,12 +342,13 @@ Cooking from Campania, the coast around Naples and Amalfi, a minute from Columbi
 What to order: Bistecca alla fiorentina
 Price: £15 to £35 a head
 To drink: Negronis and spritzes, £5
-Closed: 24 to 28 December 2026
 Where: 4 min from Farringdon
 Booking: ahead
 ```
 
 Unfussy Florentine cooking from the late Russell Norman.
+
+It is closed from 24 to 28 December, from the evening of 31 December and on 1 January. {until=2027-01-01}
 
 **The bistecca is the restaurant's signature dish.** The rest of the menu is classic Florentine.
 
@@ -388,7 +393,7 @@ Button: Visit the website | https://www.legarelondon.com/
 
 **A neighbourhood restaurant in the warehouse streets**, with a regularly changing menu of seasonal antipasti and pasta built on British produce. The wine list is drawn from small Italian producers.
 
-The menu changes every week and carries four fresh pastas, such as the fettuccine, which has cavolo nero in the ragù (December 2026 price), or **pumpkin and ricotta ravioli** with brown butter and sage.
+The menu changes every week and carries four fresh pastas, such as the fettuccine, which has cavolo nero in the ragù, or **pumpkin and ricotta ravioli** with brown butter and sage.
 
 ### Noci, Islington — pasta-led
 
