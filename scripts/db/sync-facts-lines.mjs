@@ -9,6 +9,7 @@
 //   the hours        the part that holds a time of day: attributes "Facts Line".hours
 //   the walk         the part that says how far the station is: attributes "Facts Line".walk
 //   the postcode     wherever one is printed: places.postcode (with --postcode: a guide may list another branch)
+//   the whole line    attributes "Facts Line".guides["<guide>"], a list of parts, where a price or date changes too
 //   the booking link the [book a table](...) part, from places.booking_url (with --link)
 //
 //   node scripts/db/sync-facts-lines.mjs <guide> "<Venue>" ["<Venue>" ...] [--place] [--link] [--postcode] [--heading="<text>"] [--write]
@@ -38,23 +39,25 @@ for (const venue of venues) {
   const wanted = (headingArg ?? venue).toLowerCase().replace(/^the /, "");
   const { rows: [row] } = await client.query(
     `select id, name, price_band, postcode, booking_url, nearest_station, attributes->'Facts Line' as line from places
-     where lower(name) = lower($1) and duplicate_of is null and category <> 'hotel' order by recommended desc, id limit 1`, [venue]);
+     where lower(name) = lower($1) and duplicate_of is null and (category <> 'hotel' or attributes->'Facts Line'->'guides' ? $2)
+     order by (attributes->'Facts Line'->'guides' ? $2) desc nulls last, recommended desc, id limit 1`, [venue, guide]);
   const h = lines.findIndex((l) => /^#{2,4} /.test(l) && l.replace(/^#+ (\d+\. )?/, "").toLowerCase().replace(/^the /, "").startsWith(wanted));
   const end = lines.findIndex((l, i) => i > h && /^#{1,4} /.test(l));
   // A photo caption is italic too: the facts line is the one with separators.
   const at = h < 0 ? -1 : lines.findIndex((l, i) => i > h && (end < 0 || i < end) && /^\*[^*].* · .*\*$/.test(l.trim()));
   if (!row || at < 0) { console.log(`  ! ${venue}: ${row ? "no facts line in the guide" : "not in the database"}`); failed++; continue; }
 
-  const parts = lines[at].trim().slice(1, -1).split(" · ");
+  const held = row.line?.guides?.[guide];
+  const parts = held ? [...held] : lines[at].trim().slice(1, -1).split(" · ");
   const priced = /^£+(–£+)?$/.test(parts[0]);
-  if (priced && row.price_band) parts[0] = row.price_band;
-  const place = row.line?.place ?? (flags.has("--place") ? row.nearest_station : null);
+  if (!held && priced && row.price_band) parts[0] = row.price_band;
+  const place = held ? null : row.line?.place ?? (flags.has("--place") ? row.nearest_station : null);
   if (place) parts[priced ? 1 : 0] = place;
-  if (row.line?.hours) {
+  if (!held && row.line?.hours) {
     const t = parts.findIndex((p) => !p.includes("](") && /\b(noon|midnight|\d{1,2}(\.\d\d)?(am|pm))\b/.test(p));
     if (t >= 0) parts[t] = row.line.hours;
   }
-  if (row.line?.walk) {
+  if (!held && row.line?.walk) {
     const w = parts.findIndex((p) => / min(utes?)? from /.test(p));
     if (w >= 0) parts[w] = row.line.walk;
   }

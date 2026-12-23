@@ -109,6 +109,7 @@ GetYourGuide sells a <a href="https://www.getyourguide.com/activity/-t1553456?pa
 ## Continue planning your London trip
 
 - 🌿 **[Kew Gardens guide](/articles/kew-gardens-guide/)** — daytime tickets, gates, winter hours and the glasshouses.
+- ✨ **[Blenheim Palace](/articles/blenheim-palace-day-trip/#christmas-at-blenheim-palace)** — the Oxfordshire light trail, every evening to 3 January except Christmas Day. {until=2027-01-03}
 - 🎅 **[Christmas in London](/articles/christmas-in-london/)** — the other light trails, markets and rinks.
 - 🎄 **[Christmas lights bus tours](/articles/christmas-lights-bus-tours-london/)** — the West End lights from an open-top bus.
 - 🗓️ **[Things to do in London in December](/articles/things-to-do-in-london-in-december/)** and **[in January](/articles/things-to-do-in-london-in-january/)**.

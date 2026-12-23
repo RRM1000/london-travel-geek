@@ -111,6 +111,8 @@ These are paid, walk-through experiences.
 
 **Chelsea Winter Village & Illuminations**, at the Royal Hospital Chelsea, is an outdoor light trail — 1.5km, 45–75 minutes — running **25 November – 28 December 2026**, with timed entry to the trail from 4:30pm and closed on Christmas Day. Adult tickets are **£18 to £29.95** and children's £12 to £19.95, depending on the date and time; the Winter Village around it is free to enter.
 
+**Outside London, the [Blenheim Palace light trail](/articles/blenheim-palace-day-trip/#christmas-at-blenheim-palace)** in Oxfordshire runs to **3 January 2027**, closed on Christmas Day: more than a million lights, an hour to an hour and a half to walk, and **£25 to £36** for an adult depending on the date. {until=2027-01-03}
+
 **What has gone:** Kenwood House's Neverland trail on Hampstead Heath has been **cancelled for 2026** after weak ticket sales.
 
 ---

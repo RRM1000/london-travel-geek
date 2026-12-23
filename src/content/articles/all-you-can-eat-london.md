@@ -113,7 +113,7 @@ The two at the top are the expensive ones, and they are on the lists for differe
 
 ### The Ned, Bank
 
-*Bank · Sundays · £120, £190 with free-flowing Champagne; £140 and £210 until 27 December · named by 11 sources*
+*Bank · Sundays · £120, £190 with free-flowing Champagne · named by 11 sources*
 
 ```venue-card
 What you get: Lobster, oysters and roasts, or pasta and pizza
@@ -199,7 +199,7 @@ Button: Visit the website | https://www.highyaki.co.uk/all-you-can-eat
 
 ### YO! Sushi, Bottomless Belt
 
-*Participating restaurants · £34.95, £17.50 for children 12 and under · 60 minutes · Thursdays 4pm to 8pm, and daily 7 to 13 December 2026*
+*Participating restaurants · £34.95, £17.50 for children 12 and under · 60 minutes · Thursdays 4pm to 8pm*
 
 ```venue-card
 What you get: Sushi, rolls, nigiri and desserts off the belt
@@ -868,7 +868,7 @@ Truffle pizza and truffle tagliatelle carry supplements, and the Aperol or Limon
 
 ### Las Iguanas, Tapas Tuesdays
 
-*Most branches · from £17.95 · 90 minutes · Tuesdays, plus 24, 26 and 27 December 2026*
+*Most branches · from £17.95 · 90 minutes · Tuesdays*
 
 ```venue-card
 What you get: Tapas from the Bottomless Tapas menu
@@ -982,7 +982,7 @@ Button: Visit the website | https://randyswingbar.co.uk/
 
 ### BrewDog, Canary Wharf, Paddington and Waterloo
 
-*Canary Wharf, Paddington, Waterloo · from £17.95 · 90 minutes · Wednesdays*
+*Canary Wharf, Paddington, Waterloo · from £18.95 · 90 minutes · Wednesdays*
 
 ```venue-card
 What you get: Buttermilk chicken wings or battered cauliflower
@@ -1002,7 +1002,7 @@ The offer is called Wings Wednesday. The cauliflower is beer-battered, and a lea
 
 ### Dirty Bones, Soho
 
-*London branches · £18 · 90 minutes · Monday to Wednesday from 3pm*
+*Denman Street, Soho · £18 · 90 minutes · Monday to Wednesday from 3pm*
 
 ```venue-card
 What you get: Bottomless chicken wings
@@ -1061,7 +1061,7 @@ Button: Visit the website | https://bananatree.co.uk/bottomless-bowls
 
 ### Thai Square, Covent Garden
 
-*Covent Garden · £30 · 90 minutes · every day, to 31 December 2026*
+*Covent Garden · £30 · 90 minutes · every day*
 
 ```venue-card
 What you get: Thai starters, mains and desserts, cooked to order

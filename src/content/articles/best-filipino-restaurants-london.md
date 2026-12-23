@@ -114,7 +114,7 @@ The room is small enough that a Saturday goes early. The pie is pre-ordered thro
 
 ### Belly Bistro, Kentish Town
 
-*£££ · 157 Kentish Town Road · Cited by 5 sources · #13 of 25, The Infatuation · in the 2026 Michelin Guide · [book a table](https://www.bellylondon.com/reservations)*
+*£££ · 157 Kentish Town Road · Cited by 5 sources · #13 of 25, The Infatuation · in the 2026 Michelin Guide · [book a table](https://www.opentable.co.uk/r/belly-reservations-london-2)*
 
 ```venue-card
 What to order: Tempura cod pandesal, a handful made a day
@@ -123,7 +123,7 @@ Opening times: Dinner Wed–Fri, from noon Sat–Sun
 Closed: Monday and Tuesday
 Where: 157 Kentish Town Road
 Booking: ahead | Days ahead, always for a weekend
-Button: Book a table | https://www.bellylondon.com/reservations
+Button: Book a table | https://www.opentable.co.uk/r/belly-reservations-london-2
 ```
 
 The highest-ranked Filipino restaurant in London on the one list that publishes an order, and the only entry here cooking French bistro technique through a Filipino lens. It is **Omar Shah's**, and it cooks over a wood fire. Time Out gave it five stars in September 2025 and called it the best new restaurant in Kentish Town in years; Michelin added it to the 2026 guide and tagged it an inspectors' favourite.
@@ -356,7 +356,7 @@ The Philippines' own fast-food chain; **the Earl's Court branch was the first it
 
 **Modern Filipino dining rooms** — a short menu of sharing plates reworking home dishes with British produce.
 * **[Donia](https://www.doniarestaurant.com/reservations)**, Soho — the Bib Gourmand and the lamb caldereta pie. *Cited by 9 sources*
-* **[Belly Bistro](https://www.bellylondon.com/reservations)**, Kentish Town — Filipino-French over a wood fire. *Cited by 5 sources*
+* **[Belly Bistro](https://www.opentable.co.uk/r/belly-reservations-london-2)**, Kentish Town — Filipino-French over a wood fire. *Cited by 5 sources*
 * **[Kasa and Kin](https://kasaandkin.co.uk/)**, Soho — the biggest room of the three, and a bakery attached. *Cited by 8 sources*
 
 **Kainan and carinderia** — a family canteen cooking what a Filipino household eats on a weekday.

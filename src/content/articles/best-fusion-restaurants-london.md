@@ -485,7 +485,7 @@ The [Filipino restaurants guide](/articles/best-filipino-restaurants-london/) co
 
 ### Belly, Kentish Town — a French bistro, through a Filipino lens
 
-*£££ · 157 Kentish Town Road, NW1 8PD · Cited by 3 sources · [reservations](https://www.bellylondon.com/reservations)*
+*£££ · 157 Kentish Town Road, NW1 8PD · Cited by 3 sources · [book a table](https://www.opentable.co.uk/r/belly-reservations-london-2)*
 
 ```venue-card
 What to order: Tempura cod pandesal, £17

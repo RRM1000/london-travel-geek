@@ -100,6 +100,7 @@ The Abbey's services and times are on its [Advent and Christmas page](https://ww
 - **Chelsea Winter Village & Illuminations**, at the Royal Hospital Chelsea, 25 November to Monday 28 December, closed on Christmas Day. Gates are open from 4.30pm and the trail closes at 10pm; adults from £18. [chelseawintervillage.com](https://www.chelseawintervillage.com/).
 - **Winter Palace: The Christmas Beast Ball**, Hampton Court Palace, 28 November to 3 January, included in palace admission with pre-booking. See our [Hampton Court guide](/articles/hampton-court-palace-guide/).
 - **Victoria's Countryside Christmas** at Kensington Palace, 25 November to 3 January, is included in palace admission; the palace is closed Mondays, Tuesdays and 24–26 December. See our [Kensington Palace guide](/articles/kensington-palace-guide/).
+- **Blenheim Palace**, in Oxfordshire, has an illuminated trail with more than a million lights every evening to 3 January, except Christmas Day; adults £25 to £36. Dates, prices and the train are in our [Blenheim Palace guide](/articles/blenheim-palace-day-trip/#christmas-at-blenheim-palace).
 - **The Shard's Advent lights**, free from the street. From 1 to 24 December, the top 20 storeys show a new animated design each evening, every 15 minutes from 4pm, and the festive animations run on to 5 January. London Bridge station is at its foot.
 
 **Chiswick House's Christmas programme runs to 24 December**, with Father Christmas on selected dates and Quantum Theatre's family *A Christmas Carol* in the house on 21 and 22 December.

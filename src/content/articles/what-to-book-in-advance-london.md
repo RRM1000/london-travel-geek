@@ -16,7 +16,7 @@ faq:
   - q: "Which London restaurants are hardest to book?"
     a: "The ones that release tables on a set day. Ikoyi releases the next two months at noon on the 1st of each month, Sollip on the 1st, Kol on the last Friday of each month, and The Devonshire every Thursday at 10.30am for three weeks ahead. ENDO Chelsea sells two-month blocks on its own site; January and February 2027 are fully booked, with a waiting list."
   - q: "How far ahead should I book a London restaurant?"
-    a: "Check when its bookings open, then book that day. Most of the sought-after rooms run a rolling window of 30 days to three months: Oma 30 days, Donia 42, The French House, Planque and Chishuru 60, The Harwood Arms 90, Restaurant Gordon Ramsay four months."
+    a: "Check when its bookings open, then book that day. Most of the sought-after rooms run a rolling window of 30 days to three months: Oma 30 days, Donia 42, The French House and Chishuru 60, The Harwood Arms 90, Restaurant Gordon Ramsay four months."
   - q: "Which famous London restaurants don't take bookings?"
     a: "Padella at Borough Market runs a virtual queue instead. Barrafina on Dean Street, Bao in Soho and Koya in Soho are walk-in only, and Smoking Goat and Rambutan are mostly walk-in. Dishoom takes bookings before 6pm, but after 6pm only for groups of six or more."
   - q: "What do I need to book before I fly to London?"
@@ -85,7 +85,6 @@ These open a new day's tables each day, a set number of days ahead. To get a Fri
 | [Chishuru](/articles/best-west-african-restaurants-london/) | Fitzrovia | 60 days ahead | Closed at weekends. |
 | [Da Terra](https://www.daterra.co.uk/faq/) | Bethnal Green | 60 days ahead | Card taken; a fee for cancelling within 48 hours. |
 | [Maison François](/articles/best-breakfast-brunch-london/) | St James's | Two months ahead, breakfast included | The terrace and Frank's bar take no bookings. |
-| [Planque](/articles/best-french-restaurants-london/) | Haggerston | 60 days ahead | £50 a head at dinner for cancelling within 24 hours; some seats kept for walk-ins. |
 | [The French House](/articles/best-gastropubs-london/) | Soho | 60 days ahead | Bookings are for the upstairs dining room; the bar is first come, first served. |
 | [Trishna](/articles/best-indian-restaurants-london/) | Marylebone | About two months ahead |  |
 | [Kismet](/articles/best-middle-eastern-restaurants-london/) | London Bridge | About two months ahead |  |

@@ -23,7 +23,7 @@ faq:
   - q: "Which London restaurant is most romantic?"
     a: "La Poule au Pot in Belgravia has an interior of dried flowers and bric-à-brac that its own site says has changed little since the 1960s, and outdoor seating in the warmer months. Harden's guide has voted it best for romance."
   - q: "Is French food in London expensive?"
-    a: "The starred rooms are. Planque runs a £45 set lunch on Saturdays, and Galvin La Chapelle's Sunday lunch is £52 for two courses or £58 for three (checked 1 December 2026)."
+    a: "The starred rooms are. For less, Galvin La Chapelle's Sunday lunch is £52 for two courses or £58 for three (checked 1 December 2026)."
 ---
 
 French cooking in London runs from two three-star hotel dining rooms to a Farringdon pub upstairs doing bourgeois classics.
@@ -34,7 +34,7 @@ French cooking in London runs from two three-star hotel dining rooms to a Farrin
 > - **The bistro revival:** **Bouchon Racine** above a Clerkenwell pub, named best restaurant in the UK at the 2026 National Restaurant Awards. Closed Sunday and Monday.
 > - **The duck:** **Otto's** on Gray's Inn Road, which presses duck at your table as a £250-a-head menu for two or more. Pre-booking is required.
 > - **The cheaper way in:** **Pique-Nique** in Bermondsey (four sources), a rotisserie from the Casse-Croûte team, and it takes bookings on OpenTable where Casse-Croûte takes walk-ins and phone calls.
-> - **Lunch:** Planque's Saturday set lunch is £45 and Galvin La Chapelle's Sunday lunch is £52 for two courses (checked 1 December 2026).
+> - **Lunch:** Galvin La Chapelle's Sunday lunch is £52 for two courses (checked 1 December 2026).
 
 > 📊 **The evidence behind this guide.**
 > **7 sources carrying 114 citations** across **72 named restaurants**. **19 restaurants are named by two or more independent sources; 27 carry a dated Good Food Guide listing.**
@@ -46,7 +46,7 @@ French cooking in London runs from two three-star hotel dining rooms to a Farrin
 | If you are near… | Where to eat |
 | --- | --- |
 | **Mayfair** | Alain Ducasse at The Dorchester, Hélène Darroze at The Connaught |
-| **Belgravia** | La Poule au Pot, Brooklands |
+| **Belgravia** | La Poule au Pot, Brooklands (closes January 2027) |
 | **Clerkenwell & Farringdon** | Bouchon Racine |
 | **Gray's Inn Road** | Otto's |
 | **Covent Garden** | Mon Plaisir |
@@ -55,7 +55,6 @@ French cooking in London runs from two three-star hotel dining rooms to a Farrin
 | **Fitzrovia** | 64 Goodge Street |
 | **Borough & Bermondsey** | Camille, Casse-Croûte, Pique-Nique |
 | **Spitalfields** | Galvin La Chapelle |
-| **East London** | Planque (Haggerston) |
 | **South & north** | Chez Bruce (Wandsworth), Les 2 Garçons (Crouch End) |
 
 **Price guide:** **£££** £40–£70 · **££££** £90+ · tasting menus £150+.
@@ -194,7 +193,7 @@ Closed: Sunday and Monday
 Where: The roof of The Peninsula, Belgravia
 ```
 
-**Claude Bosi's cooking**, in a room named after the Surrey racetrack, with a **scale model of Concorde hanging from the ceiling**.
+**Claude Bosi's cooking**, in a room named after the Surrey racetrack, with a **scale model of Concorde hanging from the ceiling**. **It closes in January 2027.**
 
 The Michelin Guide, which lists it as modern cuisine, describes finely detailed cooking built on British ingredients.
 
@@ -430,24 +429,6 @@ After the January break it reopens on the evening of the 19th.
 ![The frontage of Chez Bruce beside Wandsworth Common](../../assets/articles/best-french-restaurants-london/chez-bruce.jpg)
 *Chez Bruce, Wandsworth. Photo: [Ewan-M](https://www.flickr.com/photos/55935853@N00/2879798210), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
-### Planque, Haggerston
-
-*£££ · Acton Mews, Haggerston · a wine warehouse · Cited by 2 sources*
-
-```venue-card
-What to order: French-leaning dishes to share
-Price: £40 to £70 a head; Saturday set lunch £45
-Opening times: Dinner Tue–Sat, lunch Saturday
-Drinks: Alcohol only with food
-Where: Acton Mews, Haggerston
-Booking: ahead | Up to 60 days ahead; a few seats for walk-ins
-Button: Book a table | https://www.sevenrooms.com/reservations/planque
-```
-
-**A wine warehouse with a restaurant attached**; members keep wine in their own cellar space there.
-
-You do not need to be a member to eat there. Saturday lunch is the set menu only.
-
 ---
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-french-restaurants-london-river-and-views" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="71379,439425,24625"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
@@ -462,7 +443,6 @@ The cheapest French lunch is at the stalls of **Borough Market**, where Camille 
 
 * **Mon Plaisir's pre-theatre menu** is the cheaper way into one of the oldest French restaurants in town.
 * **L'Escargot's prix fixe** is aimed at getting you to a Soho theatre on time.
-* **Planque's Saturday set lunch** is £45 a head.
 * **Galvin La Chapelle's Sunday lunch** is £52 for two courses, £58 for three.
 
 #### The bistros

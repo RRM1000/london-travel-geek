@@ -15,7 +15,7 @@ tags: [bakeries, pastries, breakfast, cheap eats, dining]
 draft: false
 faq:
   - q: "What is the best bakery in London?"
-    a: "Ten London bakeries made the Good Food Guide's 50 Best British Bakeries 2026. Toad in Camberwell and Pophams in Islington are named by the most sources, four each. Eric's in East Dulwich is the croissant bakery: the Good Food Guide calls its croissants arguably the best in London. E5 Bakehouse in Hackney grinds its own flour on site."
+    a: "Ten London bakeries made the Good Food Guide's 50 Best British Bakeries 2026. Toad in Camberwell and Pophams in Islington are named by the most sources, four each. Eric's in East Dulwich is the croissant bakery: the Good Food Guide calls its croissants arguably the best in London. Jolene in Newington Green mills its own flour."
   - q: "Which London bakery has the longest queue?"
     a: "Toad in Camberwell: its own FAQ says to allow at least 30 minutes to queue on Fridays and Saturdays."
   - q: "Where do I get the best pastel de nata in London?"
@@ -34,7 +34,7 @@ Many of London's best bakeries now put other cuisines through French technique: 
 > - **The queue:** **Toad Bakery** in Camberwell (four sources), for sandwiches on its own long-fermented bread. Walk-in, closed Monday, and the weekend queue reaches the corner.
 > - **The croissant:** **Eric's** in East Dulwich, with wholemeal and emmer croissants. Open Thursday to Saturday only, and the full pastry range is Friday and Saturday.
 > - **The bacon croissant:** **Pophams** in Islington (four sources). Walk-in; get there before eleven for the full range.
-> - **The sourdough:** **E5 Bakehouse** under the London Fields arches, grinding its own grain and selling the flour by the bag. The queue is permanent but moves quickly.
+> - **The sourdough:** **Jolene** in Newington Green, from British grain it mills in-house. Walk in for bread; book for a table.
 > - **The custard tart:** **Lisboa Patisserie** on Golborne Road, making pastéis de nata since 1984. Order at the counter.
 > - **Any hour:** **Beigel Bake** on Brick Lane, salt beef beigels from a counter open 24 hours.
 
@@ -65,7 +65,7 @@ Many of London's best bakeries now put other cuisines through French technique: 
 | **Covent Garden** | Arôme, Bageriet |
 | **Soho & Oxford Circus** | Fred, Lina Stores |
 | **Bloomsbury** | Fortitude Bakehouse |
-| **Hackney & London Fields** | E5 Bakehouse, Dusty Knuckle |
+| **Hackney & London Fields** | Dusty Knuckle |
 | **Islington & Newington Green** | Pophams, Jolene |
 | **Archway & Crouch End** | Tarn, Sourdough Sophia |
 | **Walthamstow** | Lucky Yu, Suba |
@@ -156,24 +156,6 @@ A bakery café founded by Singaporean restaurateur Ellen Chew and French-born p�
 The **honey butter toast** is a take on Japanese shokupan milk bread. Also on the counter: hotdog croissants with Japanese BBQ sauce, gula melaka coconut buns, pandan and matcha pastries and egg tarts in a laminated shell.
 
 Everything is also sold to take away.
-
-### E5 Bakehouse, Hackney
-
-*Under the railway arches · Cited by 3 sources · Good Food Guide 2026*
-
-```venue-card
-What to order: Hackney Wild sourdough, or a croissant
-Price: £6 to £8 for a pastry and coffee
-To take home: Flour by the bag
-Busiest: Saturdays, when the market is on
-Where: Under the London Fields arches
-Booking: walk-in | The queue moves quickly
-Button: Visit the website | https://e5bakehouse.com/
-```
-
-The grain is ground on site: the croissants use three heritage flours and raw cultured butter, and the **Hackney Wild** sourdough is sold beside the flour it is made from. The café does soup, sourdough sandwiches and seasonal specials, with currant buns, florentines and rye cookies always on. There are also branches in Poplar and Hackney Wick, and a bakery school in the arch.
-
-The counter queue is permanent.
 
 ### August Bakery, Battersea
 

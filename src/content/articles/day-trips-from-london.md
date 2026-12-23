@@ -50,6 +50,7 @@ Note: Prices are for one adult. Oxford, Cambridge and Bath have direct trains to
 
 > ⚠️ **Check the trains for your date before you book the attraction.** Engineering work closes whole lines in December, January and February:
 >
+> - **Christmas lights:** the [Blenheim Palace light trail](/articles/blenheim-palace-day-trip/#christmas-at-blenheim-palace) runs every evening to 3 January except Christmas Day, from £25. {until=2027-01-03}
 > - **Christmas Day and Boxing Day:** no trains anywhere on 25 December, and almost none on the 26th. {until=2026-12-26}
 > - **Windsor, Oxford, Bath and the Cotswolds:** Paddington is closed to Great Western trains from Sunday 27 December to Sunday 3 January. Each guide has the way round it, and so does [National Rail](https://www.nationalrail.co.uk/dolphinjunction/). {until=2027-01-03}
 > - **Edinburgh:** no trains between King's Cross and Grantham on the weekends of 16–17, 23–24 and 30–31 January. {until=2027-01-31}

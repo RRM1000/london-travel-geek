@@ -262,12 +262,6 @@
           "type": "happy-hour",
           "text": "A snack and a drink for £10",
           "when": "Daily 4–6pm"
-        },
-        {
-          "name": "Ping Pong",
-          "type": "happy-hour",
-          "text": "Half price on dim sum and drinks",
-          "when": "Mon–Fri 3–6pm"
         }
       ]
     },
@@ -360,12 +354,6 @@
           "text": "Southeast Asian small plates, £17 booked",
           "when": "90 minutes",
           "offer": "Bottomless Bowls"
-        },
-        {
-          "name": "Ping Pong",
-          "type": "all-you-can-eat",
-          "text": "Unlimited dim sum, £29.95",
-          "when": "Sundays and bank holiday Mondays"
         }
       ]
     }

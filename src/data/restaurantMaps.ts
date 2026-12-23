@@ -255,16 +255,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       articleAnchor: "#toad-bakery-camberwell",
     },
     {
-      name: "E5 Bakehouse",
-      area: "London Fields",
-      price: "£",
-      station: "London Fields",
-      latitude: 51.540989,
-      longitude: -0.057661,
-      type: "editorial",
-      articleAnchor: "#e5-bakehouse-hackney",
-    },
-    {
       name: "Chatsworth Bakehouse",
       area: "Crystal Palace",
       price: "£",
@@ -2030,16 +2020,6 @@ export const restaurantMaps: Record<string, RestaurantMapMarker[]> = {
       longitude: -0.125924,
       type: "editorial",
       articleAnchor: "#coal-office-kings-cross",
-    },
-    {
-      name: "Planque",
-      area: "Haggerston",
-      price: "£££",
-      station: "Haggerston",
-      latitude: 51.538232,
-      longitude: -0.075833,
-      type: "editorial",
-      articleAnchor: "#planque-haggerston",
     },
     {
       name: "Duck & Waffle",

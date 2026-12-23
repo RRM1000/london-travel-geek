@@ -146,7 +146,7 @@ Belgravia eats expensively. Arrive fed if you are on a budget.
 | **Weezie's** | Pizza | ££ | Thin crust, Guinness and a serious wine list, in the Eccleston Yards courtyard |
 | **La Poule au Pot** | French bistro | £££ | Trading since the 1960s on coq au vin and candlelight |
 | **[The Goring](hotel:the-goring)** | British, afternoon tea | ££££ | A family-owned grand hotel |
-| **Brooklands** | French, rooftop | ££££ | Claude Bosi on the roof of The Peninsula, over Hyde Park Corner |
+| **Brooklands** | French, rooftop | ££££ | Claude Bosi on the roof of The Peninsula, over Hyde Park Corner; closes in January 2027 |
 | **Canton Blue** | Cantonese | ££££ | Inside The Peninsula, themed on a 19th-century trading ship |
 
 Sachi on Motcomb Street is in our [sushi restaurants guide](/articles/best-sushi-restaurants-london/).

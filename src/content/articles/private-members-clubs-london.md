@@ -240,7 +240,7 @@ Members come mostly from publishing, media, film, music and the arts. There are 
 
 ### The Conduit
 
-*6 Langley Street, Covent Garden, WC2H 9JA · £1,500 a year (2026) · Mon–Thu 7am–11pm, Fri 7am–midnight, Sat 10am–11pm, closed Sunday*
+*6 Langley Street, Covent Garden, WC2H 9JA · £1,500 a year (2026) · Mon–Thu 7am–11pm, Fri 7am–midnight, Sat 11am–11pm, closed Sunday*
 
 ```venue-card
 Price: £1,500 a year; not-for-profit staff £1,250

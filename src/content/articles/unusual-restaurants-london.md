@@ -40,7 +40,7 @@ The test we applied: a rooftop with a good view is not unusual in London, becaus
 
 **The room comes first and the food is incidental.** Feng Shang Princess, The Crosse Keys, Hamilton Hall, Sketch's Gallery and Darwin Brasserie. Go for the pagoda, the banking hall, the ballroom, the installation and the glass dome. Do not go hungry expecting to be impressed.
 
-**Good restaurants that happen to be in a strange room.** Rochelle Canteen, Sessions Arts Club, Coal Office, Campania & Jones, Hunan, The Cheese Barge, Barge East, Planque, Kinz and Ye Olde Cheshire Cheese. Every one of these would be worth a table in an ordinary room. The room is a bonus.
+**Good restaurants that happen to be in a strange room.** Rochelle Canteen, Sessions Arts Club, Coal Office, Campania & Jones, Hunan, The Cheese Barge, Barge East, Kinz and Ye Olde Cheshire Cheese. Every one of these would be worth a table in an ordinary room. The room is a bonus.
 
 **In between**: The Yurt Café, The Attendant, Redemption Roasters, The Captain Kidd, Bob Bob Ricard, SUSHISAMBA and Duck & Waffle. Good food, but you are still paying something for the story.
 
@@ -69,7 +69,7 @@ The test we applied: a rooftop with a good view is not unusual in London, becaus
 | **Soho & Mayfair** | Bob Bob Ricard, Sketch |
 | **Fitzrovia** | The Attendant |
 | **The City** | Ye Olde Cheshire Cheese, Duck & Waffle, Darwin Brasserie, SUSHISAMBA, The Crosse Keys |
-| **Shoreditch & Hackney** | Rochelle Canteen, Barge East, Campania & Jones, Planque |
+| **Shoreditch & Hackney** | Rochelle Canteen, Barge East, Campania & Jones |
 | **King's Cross & Clerkenwell** | Coal Office, Sessions Arts Club |
 | **Paddington, Little Venice & Regent's Park** | The Cheese Barge, Clifton Nurseries Café, Feng Shang Princess |
 | **Wapping & Limehouse** | The Captain Kidd, The Yurt Café |
@@ -476,29 +476,6 @@ Button: Visit the website | https://sketch.london/
 The building runs five rooms that do five different things, and tea is in the Gallery. **The Gallery is no longer pink.** India Mahdavi's 2014 candyfloss room, hung with David Shrigley drawings, was redesigned in 2022 into a sunshine-yellow and copper-gold space carrying thirteen site-specific Yinka Shonibare works. The egg-shaped lavatory pods survive, under their stained-glass dome. The tea itself is finger sandwiches, scones and a run of French pastries, and it is fine rather than remarkable.
 
 The Lecture Room & Library upstairs is the serious restaurant and only opens for lunch on Friday and Saturday.
-
-### Planque, Haggerston
-
-*£££ · under the railway arches, Haggerston*
-
-```venue-card
-The idea: A members' wine cellar anyone can drink from
-What to order: Sharing plates, then a dessert
-Price: Saturday lunch £45 a head; groups of seven or more £75
-Opening times: Dinner Tue–Sat from 6pm, lunch Saturday
-Good to know: No drinks without food
-Where: Under the railway arches, Haggerston
-Booking: ahead | £50 a head if you cancel inside 24 hours
-Button: Book a table | https://www.sevenrooms.com/reservations/planque
-```
-
-![A long communal table and booths under an exposed brick railway arch](../../assets/articles/unusual-restaurants-london/planque-2.jpg)
-
-*The dining room under the railway arch at Planque.*
-
-The restaurant has 60 seats and is built around the cellar. The list runs to rare bottles matured downstairs alongside current releases, and the food follows the bottle rather than the other way round: French-leaning small plates meant for sharing, with the desserts drawing the most praise — one reviewer singled out a sheep's curd and plum plate as the best thing on the table. Members can drink from their own stored cases; nobody else may bring wine in.
-
-Saturday lunch and large groups are on set menus.
 
 ### Hunan, Pimlico
 

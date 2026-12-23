@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-20",
- "count": 1028,
+ "count": 1026,
  "withCoords": 816,
  "facets": {
   "cuisine": [
@@ -20051,48 +20051,6 @@
    "sourceUrls": "https://www.timeout.com/london/news/the-top-100-restaurants-in-the-uk-in-2026-full-list-of-56-award-winning-places-to-eat-in-london-061326 | https://www.designmynight.com/london/blog/national-restaurant-awards-2026-revealed | https://www.squaremeal.co.uk/restaurants/best/londons-top-100-restaurants_262"
   },
   {
-   "slug": "planque",
-   "name": "Planque",
-   "cuisine": "Modern European",
-   "style": "Wine-led dining",
-   "specialities": [
-    "wine-led",
-    "seasonal",
-    "small-plates"
-   ],
-   "format": "Restaurant / Wine Bar",
-   "chainType": "independent",
-   "area": "Haggerston",
-   "zone": "2",
-   "district": "East",
-   "borough": "Hackney",
-   "address": "322-324 Acton Mews, London E8 4EA, UK",
-   "postcode": "E8 4EA",
-   "lat": 51.538232,
-   "lng": -0.075833,
-   "station": "Haggerston",
-   "walkMin": 1,
-   "price": "£££",
-   "booking": "weeks",
-   "bookingUrl": "https://www.sevenrooms.com/reservations/planque",
-   "website": "http://www.planque.co.uk/",
-   "setting": "railway-arch",
-   "goodFor": [
-    "date",
-    "groups",
-    "solo"
-   ],
-   "whyGo": "Built around a members' wine cellar you can drink from - the food follows the bottle rather than the other way round.",
-   "lists": [
-    "unusual",
-    "nicest-dining",
-    "showstopper"
-   ],
-   "sourceCount": "9",
-   "sourceTiers": "B6 C3",
-   "sourceUrls": "https://www.timeout.com/london/news/the-top-100-restaurants-in-the-uk-in-2026-full-list-of-56-award-winning-places-to-eat-in-london-061326 | https://www.theinfatuation.com/london/guides/the-best-french-restaurants-in-london | https://www.designmynight.com/london/blog/national-restaurant-awards-2026-revealed"
-  },
-  {
    "slug": "brawn",
    "name": "Brawn",
    "cuisine": "Modern European",
@@ -26369,45 +26327,6 @@
    "sourceCount": "5",
    "sourceTiers": "A1 B2 C2",
    "sourceUrls": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-bakeries-in-london | https://www.timeout.com/london/news/the-27-best-bakeries-in-london-according-to-a-luxury-travel-magazine-050825 | https://www.theinfatuation.com/london/guides/londons-new-restaurant-openings"
-  },
-  {
-   "slug": "e5-bakehouse",
-   "name": "E5 Bakehouse",
-   "style": "Railway-arch bakery",
-   "specialities": [
-    "bakery",
-    "breakfast"
-   ],
-   "format": "Bakery",
-   "chainType": "independent",
-   "area": "London Fields",
-   "zone": "2",
-   "district": "East",
-   "borough": "Hackney",
-   "guide": "hackney-area-guide",
-   "address": "396 Mentmore Terrace, London E8 3PH, UK",
-   "postcode": "E8 3PH",
-   "lat": 51.540989,
-   "lng": -0.057661,
-   "station": "London Fields",
-   "walkMin": 2,
-   "price": "£",
-   "booking": "walk-in",
-   "website": "http://e5bakehouse.com/",
-   "setting": "railway-arch",
-   "goodFor": [
-    "quick",
-    "solo",
-    "families"
-   ],
-   "whyGo": "Sourdough milled and baked under the London Fields arches, with a cafe attached and flour sold by the bag.",
-   "signals": "3 consensus domains; Good Food Guide 50 Best Bakeries",
-   "lists": [
-    "bakery"
-   ],
-   "sourceCount": "4",
-   "sourceTiers": "A1 B1 C2",
-   "sourceUrls": "https://www.thegoodfoodguide.co.uk/where-to-eat/best-bakeries-in-london | https://www.timeout.com/london/news/the-27-best-bakeries-in-london-according-to-a-luxury-travel-magazine-050825 | https://thenudge.com/features/the-ultimate-london-brunch-guide/"
   },
   {
    "slug": "chatsworth-bakehouse",

@@ -22,7 +22,7 @@ faq:
   - q: "Which London restaurant is best for a proposal?"
     a: "Clos Maggiore in Covent Garden: a blossom-covered conservatory with a fire. Book the conservatory specifically, well ahead, and say why."
   - q: "Is Dinner by Heston still open?"
-    a: "It is trading now but closes in January 2027 when its Knightsbridge lease ends."
+    a: "Until 9 January 2027, its final service. Its Knightsbridge lease ends that month."
 ---
 
 London has **six three-Michelin-star restaurants** in the 2026 guide, and a second tier of rooms where the building does as much work as the kitchen.
@@ -32,7 +32,7 @@ London has **six three-Michelin-star restaurants** in the 2026 guide, and a seco
 > - **Clare Smyth's:** **Core** in Notting Hill, for the potato and roe. Closed Sunday and Monday, and it books months ahead.
 > - **The terrace:** **River Café** in Hammersmith, where the terrace tables book furthest ahead.
 > - **A proposal:** **Clos Maggiore** in Covent Garden. Book the conservatory specifically and say why.
-> - **Closing:** **Dinner by Heston** closes in January 2027. It is closed Tuesdays and books months ahead.
+> - **Closing:** **Dinner by Heston** holds its final service on 9 January 2027. It is closed Tuesdays. {until=2027-01-09}
 
 *No paid placements.*
 
@@ -203,7 +203,7 @@ Pierre Gagnaire's London restaurant.
 ```venue-card
 What to order: Meat Fruit, then Tipsy Cake
 Best seats: On the park side
-Closed: Tuesday; for good in January 2027
+Closed: Tuesday; for good after 9 January 2027
 Where: Mandarin Oriental, 2 min from Knightsbridge
 Booking: hard | Months ahead
 Button: Book a table | https://www.sevenrooms.com/reservations/dinnerbyhestonmolon?venues=dinnerbyhestonmolon,theroseberymolon,theaubreymolon,hydeparkgarden
@@ -219,7 +219,7 @@ Dishes rebuilt from British historical recipes as far back as the fourteenth cen
 
 The dining room looks over Hyde Park, and the kitchen's glass-walled pineapple spit is visible from parts of the room.
 
-> ⚠️ **Closing in January 2027** when the Knightsbridge lease ends.
+> ⚠️ **The final service is on 9 January 2027**, when the Knightsbridge lease ends.
 
 ---
 
