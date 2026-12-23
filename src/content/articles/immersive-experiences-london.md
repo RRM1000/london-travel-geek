@@ -31,7 +31,7 @@ heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0"
 
 > 💡 **The Short Version:** **Bridge Command** is the most interactive: you crew a starship with a real job. **Mamma Mia! The Party** is the big night out. **Faulty Towers** is the funniest, and you cannot hide from it. **Frameless** is for people who hate being spoken to. **Outernet is free.** Ending soon: Monopoly Lifesized (January 2027), Wallace & Gromit at Lightroom (21 February) and Alice Immersive Wonderland (21 March). Opening next: Lightroom's Matisse (27 January), Phantom Peak at Stratford (12 February), Secret Cinema's Pirates of the Caribbean (16 February) and Lightroom's dinosaurs (27 March). Closed: Jeff Wayne's War of the Worlds, Vikings, the Gunpowder Plot and LUMINISCENCE.
 
-*Prices and dates as of December 2026.*
+*Prices and dates as of December 2026, except Arcade Arena and Absurd City, which are October 2026.*
 
 ---
 
@@ -68,7 +68,7 @@ Prices are adult starting prices. Several use dynamic pricing, so treat them as 
 | **Outernet** | Tottenham Court Rd | **Free** | No |
 | **[The London Dungeon](/articles/london-dungeon-guide/)** | Waterloo | £27 | You may be picked on |
 | **[Shrek's Adventure!](/articles/shreks-adventure-london-guide/)** | Waterloo | £21 | Gently |
-| **Bubble Planet** | Wembley | £19.90 | Yes — bring socks |
+| **Bubble Planet** | Wembley | £17.90 | Yes — bring socks |
 | **Paddington Bear Experience** | Waterloo | £34 | Gently |
 | **COME ALIVE!** | Earls Court | £58 | **In the pre-show, yes** |
 | **Twist Museum** | Oxford Circus | £24.50 + £2.50 fee | **Yes — all 80+ exhibits** |
@@ -364,13 +364,13 @@ Entry is a 30-minute window and late arrivals may be refused. The higher door pr
 
 ### The Crystal Maze LIVE Experience, Piccadilly Circus
 
-*From £47 · 9+ · over 60 minutes on your feet*
+*From £47 · 8+ · over 60 minutes on your feet*
 
 ```venue-card
 What it is: Four zones of challenges, then the Crystal Dome
 Price: From £47
 How long: Over 60 minutes on your feet
-Ages: 9+
+Ages: 8+
 Group size: Teams of up to eight
 Joining in: Yes, constantly
 Where: Piccadilly Circus
@@ -378,7 +378,7 @@ Booking: ticket
 Button: Visit the website | https://the-crystal-maze.com/london/
 ```
 
-The zones are Aztec, Medieval, Industrial and Futuristic. In school holidays, family tickets start at £39.50 per adult, with one adult (18+) per team that includes children aged 9 to 16.
+The zones are Aztec, Medieval, Industrial and Futuristic. In school holidays, family tickets start at £39.50 per adult, with one adult (18+) per team that includes children aged 8 to 15.
 
 ![Players in bomber jackets grabbing at gold and silver tokens blowing around inside the Crystal Dome](../../assets/articles/immersive-experiences-london/the-crystal-maze-live-experience.jpg)
 
@@ -702,11 +702,11 @@ Button: Read our Shrek guide | /articles/shreks-adventure-london-guide/
 
 ### Bubble Planet, Wembley
 
-*£19.90 · 60–90 minutes · all ages · Fulton Road, Wembley Park*
+*From £17.90, children from £13.90 · 60–90 minutes · all ages · Fulton Road, Wembley Park*
 
 ```venue-card
 What it is: Themed rooms made for photographs
-Price: £19.90; under-2s free
+Price: From £17.90, children £13.90; under-2s free
 How long: 60–90 minutes
 Ages: All; under-17s with an adult
 Bring: Socks
