@@ -15,7 +15,7 @@ heroImage: "../../assets/articles/dinner-and-a-show-london/quaglinos.jpg"
 heroImageAlt: "A singer and band perform on the stage at Quaglino's while diners eat at candlelit tables in front"
 faq:
   - q: "Where can I get dinner and a show in London?"
-    a: "It depends how much of a show you want. For a band playing while you eat, with no ticket at all, Brasserie Zédel's house band plays every day and the prix fixe is £16.95 for two courses. For a proper jazz gig with dinner at your table, the 606 Club in Chelsea charges £16 to £23 a head for the music and serves à la carte. For a full production with dinner, The London Cabaret Club's Gold tier includes three courses from £99.50, and 58th Street in Peckham is six courses and three sets of live jazz from £124.85."
+    a: "It depends how much of a show you want. For a band playing while you eat, with no ticket at all, Brasserie Zédel's house band plays every day and the prix fixe is £16.95 for two courses. For a proper jazz gig with dinner at your table, the 606 Club in Chelsea charges £16 to £23 a head for the music and serves à la carte. For a full production with dinner, The London Cabaret Club's Gold tier includes three courses from £103.99, and 58th Street in Peckham is six courses and three sets of live jazz from £124.85."
   - q: "Which London restaurants have live music every night?"
     a: "Brasserie Zédel has a house band every day of the week, lunchtimes at the weekend as well as evenings. The Blues Kitchen in Camden has a named music night every night with free entry from 9.45pm. PizzaExpress Live's Holborn and Chelsea rooms book an act every night of the week, and the 606 Club runs two sets every evening. Quaglino's has music Monday to Saturday."
   - q: "Do you pay extra for the music at London restaurants?"
@@ -35,7 +35,7 @@ A restaurant with a band lets you book a table for two on a Thursday and pay for
 > - **A band at no extra charge:** **Brasserie Zédel** in Piccadilly, where the house band plays every day. Two courses are £16.95.
 > - **Jazz at your table:** **The 606 Club** in Chelsea, £18 a head for the music Sunday to Thursday and £23 on Friday and Saturday. Book by phone.
 > - **The dressed-up one:** **Quaglino's** in St James's, with a band Monday to Saturday and no music charge.
-> - **A full production:** **The London Cabaret Club** in Holborn, three courses and a show from £99.50, or **58th Street** in Peckham, six courses and three sets of jazz.
+> - **A full production:** **The London Cabaret Club** in Holborn, three courses and a show from £103.99, or **58th Street** in Peckham, six courses and three sets of jazz.
 > - **The cheapest ticket:** **Dalston Superstore's** drag brunch, £8 a head including a mimosa or a soft drink, every Saturday and Sunday.
 
 > 📊 **The evidence behind this guide.**
@@ -487,7 +487,7 @@ It is best suited to over-18s. No photography inside, and late arrivals are held
 
 ```venue-card
 The show: All About Gatsby, to 27 March 2027
-Price: £49.50 without food, from £99.50 with dinner
+Price: £52.49 without food, from £103.99 with dinner
 Dress code: "Smart elegance"
 Good to know: Ages 7 and over
 Where: Victoria House, Bloomsbury Square, WC1B · Holborn
@@ -495,7 +495,7 @@ Booking: ticket | Non-refundable
 Button: Book tickets | https://www.thelondoncabaretclub.com/book-tickets/
 ```
 
-A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. A Valentine's edition, Gatsby with Love, is on 13 February 2027, and La Notte Italiana, a show of Italian music and dance, takes over from 15 April to 28 August 2027. For All About Gatsby, tiers start at **Silver from £49.50, which includes no food at all**, then Gold from £99.50 with three courses, Diamond from £154.50 with a VIP three-course menu, and Royal Diamond from £199.50 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
+A full themed production in an Art Deco room, with pre-show entertainment from 6.30pm, the main show around 7pm to 7.30pm and an after-party. **All About Gatsby**, the regular show, is a Roaring Twenties dining and cabaret evening. A Valentine's edition, Gatsby with Love, is on 13 February 2027, and La Notte Italiana, a show of Italian music and dance, takes over from 15 April to 28 August 2027. For All About Gatsby, tiers start at **Silver from £52.49, which includes no food at all**, then Gold from £103.99 with three courses, Diamond from £160.64 with a VIP three-course menu, and Royal Diamond from £206.99 with half a bottle of Moët. Fridays and Saturdays cost far more than weekdays.
 
 ![Dancers in gold feathered headdresses and capes performing on stage](../../assets/articles/dinner-and-a-show-london/the-london-cabaret-club.jpg)
 
