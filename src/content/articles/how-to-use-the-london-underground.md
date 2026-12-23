@@ -3,8 +3,8 @@ title: "How to Use the London Underground: A First-Time Visitor’s Guide"
 seoTitle: "How to Use the London Underground"
 description: "A practical guide to planning Tube journeys, paying the correct fare, navigating stations and travelling confidently on the London Underground."
 publishedAt: 2026-08-08
-updatedAt: 2026-12-17
-reviewBy: 2026-12-18
+updatedAt: 2026-12-23
+reviewBy: 2027-01-15
 sites:
   - london
 canonicalSite: london
@@ -32,7 +32,17 @@ The London Underground—**the Tube**—is the world's oldest underground railwa
 > - **Fares:** Automatic daily capping ensures you never pay more than the daily maximum (£8.90 for Zones 1–2).
 > - **Weekend Closures:** TfL regularly conducts track maintenance on weekends. Always check line status on the TfL Go app before travelling on Saturday or Sunday.
 
-> ⚠️ **RMT Tube drivers have called 24-hour strikes from noon on Wednesday 17, Tuesday 23 and Thursday 25 February 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). The December and January dates were suspended on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). Check TfL Go before you travel on those days. {until=2027-02-27}
+> ⚠️ **Check your line before you set out.** [TfL's status page](https://tfl.gov.uk/tube-dlr-overground/status/) lists every closure by date.
+>
+> - **Christmas Eve:** services thin out from 6pm and most finish early. {until=2026-12-24}
+> - **Christmas Day:** no Tube, DLR, Overground or Elizabeth line trains at all, and no TfL buses. {until=2026-12-25}
+> - **Boxing Day:** the Tube starts later than normal, the Elizabeth line doesn't run, and there is no Night Tube. {until=2026-12-26}
+> - **To Heathrow, 26 to 30 December:** the Piccadilly line is the only train. {until=2026-12-30}
+> - **New Year's Eve:** most TfL services run through the night, at normal fares ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)). {until=2027-01-01}
+> - **Saturday 30 and Sunday 31 January:** no Piccadilly line through central London or to Heathrow. {until=2027-01-31}
+> - **Saturday 6 and Sunday 7 February:** no District line between Earl's Court and Whitechapel, and no Circle line between Edgware Road and Aldgate via Victoria. {until=2027-02-07}
+> - **Monday 15 to Wednesday 17 February:** no Piccadilly line through central London or to Heathrow. {until=2027-02-17}
+> - **17 to 26 February:** RMT Tube drivers have called three 24-hour strikes, from noon on Wednesday 17, Tuesday 23 and Thursday 25 February 2027 ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). TfL expects trains on most lines. The December and January strikes were suspended. {until=2027-02-26}
 
 ---
 
@@ -52,10 +62,10 @@ For almost all adult visitors, tapping a **contactless bank card or mobile walle
 
 > ⚠️ **Critical Payment Rules:**  
 > 1. **Use the exact same device:** Tapping in with a physical bank card and tapping out with Apple Pay on your phone counts as two separate cards. You will be charged two incomplete maximum fares (£9.40 each)!  
-> 2. **One card per person:** Every traveller over 11 must tap their own separate card or phone. Two people cannot share one card.  
+> 2. **One card per person:** Every traveller aged 11 or over must tap their own separate card or phone. Two people cannot share one card.  
 > 3. **Avoid Card Clash:** Keep your payment card separate from other contactless cards so the yellow reader doesn't charge the wrong card.
 
-For full pricing details, peak hours, and Travelcard comparisons, read our complete guide to [London Transport Fares and Costs 2026](/articles/london-public-transport-costs-and-fares/).
+Tube fares hold until March 2027. For full pricing details, peak hours, and Travelcard comparisons, read our complete guide to [London Transport Fares and Costs 2027](/articles/london-public-transport-costs-and-fares/).
 
 ---
 
@@ -173,6 +183,8 @@ Standard off-peak fares apply.
 ### Weekend Engineering Work
 TfL does track maintenance and signalling upgrades over weekends. Before heading out on Saturday or Sunday, especially for airport flights or theatre shows, check our [tube status page](/tube-status/), which lists the weekend closures as TfL publishes them, or use the **TfL Go App**.
 
+**Angel station** (Northern line) is exit-only at weekends and on bank holidays from Saturday 2 January 2027. To board there on those days, walk to Old Street or King's Cross St Pancras instead.
+
 **Changing between King's Cross St Pancras and the main line stations** is via the King's Cross Lightwall pedestrian tunnel. Follow signs for St Pancras International rather than heading up to street level.
 
 ![A long curving pedestrian tunnel lined with a colour-changing light wall, linking King's Cross and St Pancras](../../assets/articles/how-to-use-the-london-underground/kings-cross-lightwall-tunnel.jpg)
@@ -202,15 +214,13 @@ Use the **wide gate** at the ticket barrier rather than wrestling a case through
 ### What to expect
 
 * **The Elizabeth line is the one to take if you need to work.** TfL lists the whole line as covered, with 4G in every station and 4G and 5G in the tunnel sections. It also has air conditioning and room for luggage.
-* **Everywhere else, assume you are offline between stations.** Download your map, your tickets and anything you want to read before you go down. The TfL Go app plans journeys offline; a browser tab does not.
-* **Coverage arrives by tunnel section, not by line.** The Piccadilly line, for example, has continuous coverage between Knightsbridge and Holloway Road, but not beyond.
-* **A dropped call is not a fault.** If a call drops between two stations on a covered line, you have crossed into a section that is not finished.
+* **Most of the central Tube has signal between stations.** The Central line is covered from Shepherd's Bush to Bank, the Jubilee from Westminster to Canning Town, the Northern from Hampstead and East Finchley through the West End to Waterloo, and the Piccadilly from Knightsbridge to King's Cross.
+* **Outside those sections, expect gaps.** Download your map, your tickets and anything you want to read before you go down. The TfL Go app plans journeys offline; a browser tab does not.
+* **A dropped call is not a fault.** If a call drops between two stations on a covered line, you have crossed into a section that isn't covered yet.
 
 > 📶 **Mobile coverage.** Sections of the Circle, District, Central, Jubilee, Piccadilly, Bakerloo, Victoria and Northern lines have 4G and 5G in stations and tunnels, and the whole Elizabeth line is covered. Further sections of the Northern, Piccadilly, Victoria and Bakerloo lines are next.
 >
 > [TfL's connectivity page](https://tfl.gov.uk/travel-information/improvements-and-projects/improving-digital-connectivity-on-our-network) lists coverage line by line.
-
-**If you need to be reachable underground**, route the journey on the Elizabeth line where you can.
 
 ---
 
@@ -232,7 +242,7 @@ Use the **wide gate** at the ticket barrier rather than wrestling a case through
 
 * 🛡️ [Is London Safe?](/articles/is-london-safe/) – Crime data, common scams, and who to call.
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
-* 💷 [London Transport Fares & Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [London Transport Fares & Costs 2027](/articles/london-public-transport-costs-and-fares/)
 * 💳 [Oyster Card vs. Contactless Guide](/articles/oyster-card-guide-london/)
 * 🗺️ [London Tube and Rail Lines Guide](/articles/london-tube-and-rail-lines-guide/)
 * ♿ [Step-Free London](/articles/step-free-london/) – Which stations work, turn up and go, and attraction access

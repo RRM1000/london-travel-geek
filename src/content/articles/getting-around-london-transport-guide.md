@@ -3,8 +3,8 @@ title: "Getting Around London: A Complete Transport Overview"
 seoTitle: "Getting Around London: Transport Guide"
 description: "An introduction to every practical way to travel around London, including trains, buses, trams, boats, taxis, the cable car and all six main airports."
 publishedAt: 2026-07-31
-updatedAt: 2026-12-07
-reviewBy: 2026-12-20
+updatedAt: 2026-12-23
+reviewBy: 2027-01-15
 sites:
   - london
 canonicalSite: london
@@ -33,9 +33,19 @@ The Underground (the "Tube") is the network most visitors know, but buses, commu
 > - **Airports:** Heathrow, Gatwick, and London City are linked by train/DLR. Stansted and Luton accept contactless cards, but **do NOT accept Oyster cards**.  
 > - **Paying:** Always tap in and out using the exact same contactless card or Oyster card for automatic daily capping.
 
-> ⚠️ **RMT Tube drivers have called 24-hour strikes from noon on Wednesday 17, Tuesday 23 and Thursday 25 February 2027** ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). The December and January dates were suspended on 15 December 2026 after progress at ACAS talks ([RMT](https://www.rmt.org.uk/news/tube-strikes-suspended/)). Check TfL Go before you travel on those days. {until=2027-02-27}
-
-> ⚠️ **No Elizabeth line or Heathrow Express trains run to or from Heathrow** from Sunday 27 to Wednesday 30 December, when the Piccadilly line is the only train service to the airport ([TfL status](https://tfl.gov.uk/tube-dlr-overground/status/)). Paddington is closed to Great Western trains until Monday 4 January ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). The Great Eastern Main Line is closed for 10 days from Christmas Day for track renewal at Forest Gate, so no Greater Anglia or Elizabeth line trains run through the area until the early hours of Monday 4 January ([Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)). TfL's festive plan is on [tfl.gov.uk/christmas-travel](https://tfl.gov.uk/christmas-travel).
+> ⚠️ **Check for closures before you travel.** [TfL's status page](https://tfl.gov.uk/tube-dlr-overground/status/) covers the Tube, DLR, Overground and Elizabeth line by date; [National Rail](https://www.nationalrail.co.uk/) covers the rest.
+>
+> - **Christmas Eve:** TfL services thin out from 6pm and most finish early. There are no night buses. {until=2026-12-24}
+> - **Christmas Day:** no trains, trams or TfL buses. Black cabs, minicabs, coaches, Santander Cycles and a few bus routes run by other operators are all there is ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel)). {until=2026-12-25}
+> - **Boxing Day:** the Tube and buses start later than normal and there is no Elizabeth line. Nearly all National Rail trains stay off; Chiltern, Southern and the Stansted Express run on some routes. {until=2026-12-26}
+> - **Heathrow, 26 to 30 December:** no Elizabeth line or Heathrow Express, so the Piccadilly line is the only train. {until=2026-12-30}
+> - **New Year's Eve:** most TfL services run through the night, at normal fares. {until=2027-01-01}
+> - **Paddington, 27 December to 3 January:** no Great Western trains. Bristol and South Wales trains use Euston; most others start from Reading ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)). {until=2027-01-03}
+> - **Liverpool Street, 27 December to 3 January:** no Greater Anglia trains to Shenfield and beyond, and no Elizabeth line from Liverpool Street or Stratford to Romford. The Stansted Express runs. {until=2027-01-03}
+> - **Kew Gardens and Richmond, 16–17 and 23–24 January:** no District line or Overground trains; replacement buses run from Turnham Green. {until=2027-01-24}
+> - **Saturday 30 and Sunday 31 January:** no Piccadilly line between Cockfosters, central London and Heathrow. {until=2027-01-31}
+> - **Monday 15 to Wednesday 17 February:** the same Piccadilly line closure, on weekdays. {until=2027-02-17}
+> - **17 to 26 February:** RMT Tube drivers have called three 24-hour strikes, from noon on Wednesday 17, Tuesday 23 and Thursday 25 February 2027 ([RMT](https://www.rmt.org.uk/news/tube-drivers-to-take-eight-days-of-strike-action-over-attacks/)). TfL expects trains on most lines. The December and January strikes were suspended. {until=2027-02-26}
 
 ---
 
@@ -132,7 +142,7 @@ For commentary between the major landmarks (Buckingham Palace, Big Ben, Tower of
 
 * **Audio Commentary & Guides:** Multi-language audio commentary, live guides, and stops outside top attractions.
 * **TfL Differences:** Hop-On Hop-Off buses are private sightseeing tours, not part of TfL. They **do not accept Oyster or contactless taps** and require a pre-booked tour pass.
-* **Bonus Inclusions:** Most 24-hour and 48-hour pass options include a free Thames river cruise ticket.
+* **Bonus Inclusions:** Some passes include a Thames river cruise; check which before you buy.
 
 * **Full Bus & Tram Guide:** [How to Use London Buses and Trams](/articles/how-to-use-london-buses-and-trams/)
 
@@ -162,7 +172,7 @@ Crosses the Thames between Greenwich Peninsula (The O2) and Royal Docks. Flights
 
 ## Black Cabs & Private Hire (Uber & Taxis)
 
-* **Official Black Cabs:** Can be hailed on the street or picked up at ranks. Fully metered, wheelchair-accessible, and driven by licensed drivers who have passed "The Knowledge". Fares start at **£4.40**.
+* **Official Black Cabs:** Can be hailed on the street or picked up at ranks. Fully metered, wheelchair-accessible, and driven by licensed drivers who have passed "The Knowledge". Fares start at **£4.40**, with £4 added over Christmas (8pm on 24 December to 6am on 27 December) and New Year (8pm on 31 December to 6am on 2 January).
 * **Private Hire (Uber, Bolt, FreeNow):** Must be pre-booked via mobile app. App shows an exact upfront fare quote before booking.
 *(Visiting from abroad? Ensure your phone has active mobile data for ride-hailing apps with our [UK Travel SIM & eSIM Guide](/articles/travel-sim-esim-guide/).)*
 
@@ -196,7 +206,7 @@ Explore our in-depth guides for specific networks, airport transfers, and ticket
 * 🚢 **[How to Use London River Boats](/articles/how-to-use-london-river-boats/)** – Pier maps, Uber Boat zones, and scenic cruises.
 * 💳 **[Oyster Card & Contactless Guide](/articles/oyster-card-guide-london/)** – Oyster fees vs contactless bank cards.
 * 🗺️ **[London Tube and Rail Lines Guide](/articles/london-tube-and-rail-lines-guide/)** – Every line rated for crowding and comfort, with the best exit for each attraction.
-* 💷 **[London Transport Fares & Costs 2026](/articles/london-public-transport-costs-and-fares/)** – Peak rates, caps, and Travelcard comparisons.
+* 💷 **[London Transport Fares & Costs 2027](/articles/london-public-transport-costs-and-fares/)** – Peak rates, caps, and Travelcard comparisons.
 * ♿ **[Step-Free London](/articles/step-free-london/)** – Which stations are step-free, how turn up and go works, and what each big attraction says about its own access.
 
 ### Airport Transfer Guides

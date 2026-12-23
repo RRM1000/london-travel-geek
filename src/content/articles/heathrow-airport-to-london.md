@@ -3,8 +3,8 @@ title: "Heathrow Airport to London: Every Transport Option Compared"
 seoTitle: "Heathrow to London: Tube £5.90, Elizabeth Line £15.50"
 description: "The Piccadilly line is the cheapest way in at £5.90 and runs straight to South Kensington, the West End and King's Cross. The Elizabeth line costs £15.50 and is faster. Heathrow Express only reaches Paddington."
 publishedAt: 2026-08-04
-updatedAt: 2026-12-07
-reviewBy: 2026-12-26
+updatedAt: 2026-12-23
+reviewBy: 2027-01-15
 sites:
   - london
 canonicalSite: london
@@ -40,7 +40,14 @@ The Heathrow Express stops at Paddington and goes no further; the **Elizabeth li
 > - **Best for Paddington & Advance Deals:** Take the **Heathrow Express** (15 mins non-stop to Paddington, best if pre-booked for £10).  
 > - **Best for Groups & Heavy Bags:** Pre-book a private transfer or take a licensed London Black Cab.
 
-> ⚠️ **No Elizabeth line or Heathrow Express trains run to or from Heathrow from Sunday 27 to Wednesday 30 December 2026.** The Piccadilly line is the only rail link between central London and the airport on those dates. Both services resume on Thursday 31 December, and Paddington is closed to Great Western trains until Monday 4 January for the Dolphin Junction upgrade ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/), [Network Rail](https://www.networkrailmediacentre.co.uk/news/most-of-britains-railway-open-for-christmas-with-passengers-advised-to-plan-ahead-around-engineering-work)).
+> ⚠️ **Check the trains for your date.** Engineering work closes one line or the other on some days, and [TfL's status page](https://tfl.gov.uk/tube-dlr-overground/status/) lists the closures.
+>
+> - **Christmas Day:** no Piccadilly line, Elizabeth line or Heathrow Express. Coaches, taxis and minicabs are the way in. {until=2026-12-25}
+> - **Saturday 26 to Wednesday 30 December:** no Elizabeth line or Heathrow Express trains to or from the airport, or between its terminals ([Heathrow Express](https://www.heathrowexpress.com/service-updates)). The Piccadilly line is the only train, and starts later than normal on Boxing Day. {until=2026-12-30}
+> - **New Year:** both services are back on Thursday 31 December, but no Elizabeth line trains run to or from Heathrow in the small hours of 1 January ([National Rail](https://www.nationalrail.co.uk/travel-information/new-years-eve-overnight-trains-from-london/)). {until=2027-01-01}
+> - **Saturday 30 and Sunday 31 January 2027:** no Piccadilly line between Heathrow and central London. Take the Elizabeth line. {until=2027-01-31}
+> - **Monday 15 to Wednesday 17 February 2027:** no Piccadilly line between Heathrow and central London. Take the Elizabeth line. {until=2027-02-17}
+> - **Saturday 27 and Sunday 28 February 2027:** no Piccadilly line between Heathrow and Acton Town. Take the Elizabeth line. {until=2027-02-28}
 
 > 🛂 **Flying in from abroad?** Unless you're British or Irish, a visa-free visit to the UK now needs an [ETA](/articles/uk-eta-guide/) approved before you travel: £20 on GOV.UK or the official UK ETA app, and you can't get one at the airport. On a layover? [What a Heathrow layover leaves you time for](/articles/heathrow-layover-london/) covers leaving the airport, the ETA and what 8, 10 and 12 hours buy.
 
@@ -55,9 +62,11 @@ The Heathrow Express stops at Paddington and goes no further; the **Elizabeth li
 | **Elizabeth Line** | **£15.50** *(PAYG)* | 28–48 mins | 4/5 | Most visitors, luggage & direct cross-city trips |
 | **Piccadilly Line (Tube)** | **£5.90** *(any time)* | 50–60 mins | 2/5 | Budget travellers & hotels near Piccadilly line stops |
 | **Heathrow Express** | **£26.00** *(Walk-up)* / **From £10.00** *(Advance)* | 15 mins to Paddington | 5/5 | Staying near Paddington Station or pre-booked deals |
-| **National Express Coach** | From **£10.00** | 45–90 mins | 3/5 | Travel to Victoria Coach Station or late-night arrivals |
-| **London Black Cab** | **£70.00 – £120.00** *(Metered)* | 30–75 mins | 4/5 | Families, heavy luggage & door-to-door convenience |
+| **National Express Coach** | From **£12.00** | 45–90 mins | 3/5 | Travel to Victoria Coach Station or late-night arrivals |
+| **London Black Cab** | **£70.00 – £120.00** *(Metered)* | 30–60 mins | 4/5 | Families, heavy luggage & door-to-door convenience |
 | **Private Hire / Uber** | Quoted in app *(Approx £50–£90)* | 45–90 mins | 4/5 | Fixed-price pre-booked airport transfers |
+
+The Tube and Elizabeth line fares hold until March 2027. TfL's budget assumes an average rise of 4.2% then, which the Mayor has yet to confirm ([Time Out](https://www.timeout.com/london/news/tube-fare-increase-2027-date-amount-121726)).
 
 ---
 
@@ -109,10 +118,12 @@ The **Heathrow Express** runs non-stop between Heathrow Central (Terminals 2 & 3
 
 ![The purple upholstered interior of a Heathrow Express carriage, with luggage racks and an overhead information screen](../../assets/articles/heathrow-airport/heathrow-express-interior.jpg)
 
-| Ticket Class | Walk-up Single | Advance Single *(30–90 days ahead)* | Return Ticket |
-| --- | ---: | ---: | ---: |
-| **Standard Class** | **£26.00** | **From £10.00** | **£30.00 – £42.00** |
-| **Business First** | **£32.00** | Not offered | **£36.00 – £46.00** |
+| Ticket Class | Walk-up Single | Advance Single *(30+ days ahead)* | Same-Day Return | Return Within a Month |
+| --- | ---: | ---: | ---: | ---: |
+| **Standard Class** | **£26.00** | **From £10.00** | **£35.00** | **£45.00** |
+| **PREMIER+** | **£32.00** | Not offered | **£44.00** | **£56.00** |
+
+PREMIER+ adds a larger seat and Fast Track security at Heathrow, which costs £12.50 on its own.
 
 > ⚠️ **Important Heathrow Express Rules:**  
 > - **Excluded from TfL Caps:** Tapping contactless or Oyster at the barrier charges the full **£26.00** walk-up fare and **does NOT count towards daily TfL caps**.  
@@ -123,9 +134,9 @@ The **Heathrow Express** runs non-stop between Heathrow Central (Terminals 2 & 3
 
 ## 4. Taxis, Private Hire & Airport Transfers
 
-* **Official London Black Cabs:** Licensed black cabs wait at official ranks outside every terminal. Metered fare to Central London is typically **£70.00 – £120.00** (30–75 minutes depending on traffic).
+* **Official London Black Cabs:** Licensed black cabs wait at official ranks outside every terminal. Metered fare to Central London is typically **£70.00 – £120.00** (30–60 minutes), plus £1.60 from the airport ranks. Between 8pm on 24 December and 6am on 27 December, and from 8pm on 31 December to 6am on 2 January, every black cab fare has £4 added.
 * **Pre-Booked Transfers / Uber:** Private hire drivers pick up in short-stay parking garages. Quoted fares range from **£50.00 – £90.00**.
-* **Drop-Off Charge:** Drivers dropping off passengers at Heathrow terminals incur a **£7 drop-off charge**.
+* **Drop-Off Charge:** Drivers dropping off passengers at Heathrow terminals pay a **£7 drop-off charge**, online or by phone, by midnight the next day. Missing it brings an £80 charge. Drop-offs at the Park & Ride car parks are free, with a free bus to the terminals.
 
 ---
 
@@ -157,7 +168,7 @@ Heathrow operates four active passenger terminals: **Terminals 2, 3, 4, and 5**.
 
 * 📱 [Should You Buy a SIM Card at Heathrow Airport?](/articles/should-you-buy-sim-card-at-airport/)
 * 🚊 [Getting Around London: Complete Transport Overview](/articles/getting-around-london-transport-guide/)
-* 💷 [London Transport Fares and Costs 2026](/articles/london-public-transport-costs-and-fares/)
+* 💷 [London Transport Fares and Costs 2027](/articles/london-public-transport-costs-and-fares/)
 * 💳 [Oyster Card vs. Contactless Guide](/articles/oyster-card-guide-london/)
 * 🚇 [How to Use the London Underground](/articles/how-to-use-the-london-underground/)
 * 💷 [Money in London: Cash, Cards and ATMs](/articles/money-in-london/)

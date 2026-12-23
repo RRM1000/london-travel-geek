@@ -3,8 +3,8 @@ title: "London Tube and Rail Lines: Which to Take and What to Expect"
 seoTitle: "London Tube Lines and Map: Which Are Cool or Crowded"
 description: "The official Tube map, then each Underground line plus the Elizabeth line, DLR and Overground: which are air-conditioned, which crowd, and the exit to use."
 publishedAt: 2026-08-05
-updatedAt: 2026-12-07
-reviewBy: 2027-03-01
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -27,9 +27,21 @@ The Elizabeth line, Overground, DLR, Thameslink and trams take the same Oyster c
 
 > **The short answer:** The Elizabeth line, the sub-surface Tube lines and the London Overground are air-conditioned and comfortable; the deep-level Tube lines are faster through the centre but hot and crowded. Every line below is rated for crowding and comfort, with the attractions at each station and the exit to use.
 
-Oyster and contactless work on every line covered here. For the National Rail exceptions and the Elizabeth line boundary at West Drayton, see the [Oyster card and contactless guide](/articles/oyster-card-guide-london/). New to the network? [How to Use the London Underground](/articles/how-to-use-the-london-underground/) explains touching in and out, fare zones and interchanges. For what a journey costs, see the [2026 fares guide](/articles/london-public-transport-costs-and-fares/).
+Oyster and contactless work on every line covered here. For the National Rail exceptions and the Elizabeth line boundary at West Drayton, see the [Oyster card and contactless guide](/articles/oyster-card-guide-london/). New to the network? [How to Use the London Underground](/articles/how-to-use-the-london-underground/) explains touching in and out, fare zones and interchanges. For what a journey costs, see the [2027 fares guide](/articles/london-public-transport-costs-and-fares/).
 
-> ⚠️ **No Elizabeth line or Heathrow Express trains run to or from Heathrow** from Sunday 27 to Wednesday 30 December, and the Piccadilly line is the only train service to the airport on those dates ([National Rail](https://www.nationalrail.co.uk/dolphinjunction/)).
+> ⚠️ **Lines close for engineering work, mostly at weekends.** [TfL's status page](https://tfl.gov.uk/tube-dlr-overground/status/) lists every closure by date.
+>
+> - **Christmas Day:** no trains on any line. {until=2026-12-25}
+> - **Boxing Day:** the Tube starts later than normal. No Elizabeth, Liberty, Lioness, Suffragette or Weaver line trains, and only part of the Central, Mildmay and Windrush lines. {until=2026-12-26}
+> - **Elizabeth line, 27 to 30 December:** nothing west of Paddington, including Heathrow, or between Liverpool Street and Romford. {until=2026-12-30}
+> - **Elizabeth line, 31 December to 3 January:** Heathrow trains run again, but not trains beyond West Drayton to Slough, or between Liverpool Street and Romford ([TfL](https://tfl.gov.uk/status-updates/major-works-and-events/christmas-and-new-year-travel/christmas-tube-and-rail-changes)). {until=2027-01-03}
+> - **Northern line, 9 and 10 January:** no trains between Kennington and Morden. {until=2027-01-10}
+> - **District line, 16–17 and 23–24 January:** no trains to Kew Gardens or Richmond. {until=2027-01-24}
+> - **Mildmay line, every weekend in January from the 9th:** no trains between Camden Road and Stratford. {until=2027-01-31}
+> - **Piccadilly line, 30 and 31 January:** no trains through central London or to Heathrow. {until=2027-01-31}
+> - **District and Circle lines, 6 and 7 February:** no trains between Earl's Court and Whitechapel, or on the Circle via Victoria. {until=2027-02-07}
+> - **Jubilee and Metropolitan lines, 13 and 14 February:** no trains to Wembley Park; the Jubilee stops at Waterloo. {until=2027-02-14}
+> - **Piccadilly line, 15 to 17 February:** no trains through central London or to Heathrow. {until=2027-02-17}
 
 ## Official London rail and Tube map
 
@@ -58,7 +70,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
 
 <details class="line-details">
 <summary><span class="line-name line-name--piccadilly"><span aria-hidden="true" class="line-name__swatch"></span>Piccadilly</span> <span class="line-details__meta">crowding 5/5 &middot; comfort 2/5 &middot; ease 3/5</span></summary>
-<div class="line-guide"><dl><div><dt>Crowding</dt><dd>5/5</dd></div><div><dt>Comfort</dt><dd>2/5</dd></div><div><dt>Air-conditioning</dt><dd>Existing fleet: no. New fleet: yes</dd></div><div><dt>Night Tube</dt><dd>Yes</dd></div><div><dt>Ease of use</dt><dd>3/5</dd></div><div><dt>Visitor likelihood</dt><dd>Very likely — Heathrow, the Museum Quarter and the West End.</dd></div></dl><h4>Attractions and areas</h4><table class="line-attractions"><thead><tr><th>Attraction / area</th><th>Station</th><th>Best exit</th></tr></thead><tbody><tr><td>Natural History Museum, Science Museum and V&amp;A Museum</td><td>South Kensington</td><td>Museum Subway pedestrian tunnel</td></tr><tr><td>Harrods, Harvey Nichols and Hyde Park</td><td>Knightsbridge</td><td>Brompton Road for Harrods; Sloane Street for Harvey Nichols</td></tr><tr><td>Piccadilly Circus lights, Shaftesbury Avenue and Soho</td><td>Piccadilly Circus</td><td>Exit 1 or 3</td></tr><tr><td>Chinatown, Leicester Square and West End shows</td><td>Leicester Square</td><td>Exit 1 or 3</td></tr><tr><td>Covent Garden Piazza, Royal Opera House and London Transport Museum</td><td>Covent Garden</td><td>James Street exit; lifts/stairs only, no escalators</td></tr></tbody></table><h4>Useful to know</h4><p>Direct to Heathrow but awkward with luggage at busy times.</p><h4>Watch out for</h4><p>Check whether a Heathrow train is for Terminal 4 or Terminal 5.</p><h4>Navigating it</h4><p>Essential tourist line connecting Heathrow Airport directly to the West End. Deep-level, hot in summer, and gets crowded with airport luggage. Western trains split between Heathrow Airport (Terminal 4 vs. Terminal 5) and Uxbridge.</p></div>
+<div class="line-guide"><dl><div><dt>Crowding</dt><dd>5/5</dd></div><div><dt>Comfort</dt><dd>2/5</dd></div><div><dt>Air-conditioning</dt><dd>No; new trains from 2027 will have it</dd></div><div><dt>Night Tube</dt><dd>Yes</dd></div><div><dt>Ease of use</dt><dd>3/5</dd></div><div><dt>Visitor likelihood</dt><dd>Very likely — Heathrow, the Museum Quarter and the West End.</dd></div></dl><h4>Attractions and areas</h4><table class="line-attractions"><thead><tr><th>Attraction / area</th><th>Station</th><th>Best exit</th></tr></thead><tbody><tr><td>Natural History Museum, Science Museum and V&amp;A Museum</td><td>South Kensington</td><td>Museum Subway pedestrian tunnel</td></tr><tr><td>Harrods, Harvey Nichols and Hyde Park</td><td>Knightsbridge</td><td>Brompton Road for Harrods; Sloane Street for Harvey Nichols</td></tr><tr><td>Piccadilly Circus lights, Shaftesbury Avenue and Soho</td><td>Piccadilly Circus</td><td>Exit 1 or 3</td></tr><tr><td>Chinatown, Leicester Square and West End shows</td><td>Leicester Square</td><td>Exit 1 or 3</td></tr><tr><td>Covent Garden Piazza, Royal Opera House and London Transport Museum</td><td>Covent Garden</td><td>James Street exit; lifts/stairs only, no escalators</td></tr></tbody></table><h4>Useful to know</h4><p>Direct to Heathrow but awkward with luggage at busy times.</p><h4>Watch out for</h4><p>Check whether a Heathrow train is for Terminal 4 or Terminal 5.</p><h4>Navigating it</h4><p>Essential tourist line connecting Heathrow Airport directly to the West End. Deep-level, hot in summer, and gets crowded with airport luggage. Western trains split between Heathrow Airport (Terminal 4 vs. Terminal 5) and Uxbridge.</p></div>
 </details>
 
 <details class="line-details">
@@ -93,7 +105,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
 
 <details class="line-details">
 <summary><span class="line-name line-name--bakerloo"><span aria-hidden="true" class="line-name__swatch"></span>Bakerloo</span> <span class="line-details__meta">crowding 3/5 &middot; comfort 2/5 &middot; ease 4/5</span></summary>
-<div class="line-guide"><dl><div><dt>Crowding</dt><dd>3/5</dd></div><div><dt>Comfort</dt><dd>2/5</dd></div><div><dt>Air-conditioning</dt><dd>No</dd></div><div><dt>Night Tube</dt><dd>No</dd></div><div><dt>Ease of use</dt><dd>4/5</dd></div><div><dt>Visitor likelihood</dt><dd>Likely — Paddington, the West End and Waterloo.</dd></div></dl><h4>Attractions and areas</h4><table class="line-attractions"><thead><tr><th>Attraction / area</th><th>Station</th><th>Best exit</th></tr></thead><tbody><tr><td>Sherlock Holmes Museum, Madame Tussauds and Regent's Park</td><td>Baker Street</td><td>Marylebone Road for Tussauds; Baker Street for the museum</td></tr><tr><td>Oxford Street and Regent Street shopping</td><td>Oxford Circus</td><td>Exit 1 or 2 for Regent Street; Exit 3 or 8 for Oxford Street</td></tr><tr><td>West End theatres, Chinatown, Shaftesbury Avenue and Soho</td><td>Piccadilly Circus</td><td>Exit 1 (Sherwood Street) or Exit 2 (Covent Street)</td></tr><tr><td>Trafalgar Square, National Gallery and The Mall</td><td>Charing Cross</td><td>Exit 1 for Trafalgar Square</td></tr><tr><td>Southbank Centre, London Eye and National Theatre</td><td>Waterloo</td><td>South Bank exit</td></tr></tbody></table><h4>Useful to know</h4><p>Useful between Paddington, the West End and Waterloo.</p><h4>Watch out for</h4><p>It can get hot through central London.</p><h4>Navigating it</h4><p>Very simple continuous line with no complex branches in Central London. Uses older 1972-vintage deep-level trains that can get warm during summer peak hours.</p></div>
+<div class="line-guide"><dl><div><dt>Crowding</dt><dd>3/5</dd></div><div><dt>Comfort</dt><dd>2/5</dd></div><div><dt>Air-conditioning</dt><dd>No</dd></div><div><dt>Night Tube</dt><dd>No</dd></div><div><dt>Ease of use</dt><dd>4/5</dd></div><div><dt>Visitor likelihood</dt><dd>Likely — Paddington, the West End and Waterloo.</dd></div></dl><h4>Attractions and areas</h4><table class="line-attractions"><thead><tr><th>Attraction / area</th><th>Station</th><th>Best exit</th></tr></thead><tbody><tr><td>Sherlock Holmes Museum, Madame Tussauds and Regent's Park</td><td>Baker Street</td><td>Marylebone Road for Tussauds; Baker Street for the museum</td></tr><tr><td>Oxford Street and Regent Street shopping</td><td>Oxford Circus</td><td>Exit 1 or 2 for Regent Street; Exit 3 or 8 for Oxford Street</td></tr><tr><td>West End theatres, Chinatown, Shaftesbury Avenue and Soho</td><td>Piccadilly Circus</td><td>Exit 1 (Sherwood Street) or Exit 2 (Coventry Street)</td></tr><tr><td>Trafalgar Square, National Gallery and The Mall</td><td>Charing Cross</td><td>Exit 1 for Trafalgar Square</td></tr><tr><td>Southbank Centre, London Eye and National Theatre</td><td>Waterloo</td><td>South Bank exit</td></tr></tbody></table><h4>Useful to know</h4><p>Useful between Paddington, the West End and Waterloo.</p><h4>Watch out for</h4><p>It can get hot through central London.</p><h4>Navigating it</h4><p>Very simple continuous line with no complex branches in Central London. Uses older 1972-vintage deep-level trains that can get warm during summer peak hours.</p></div>
 </details>
 
 <details class="line-details">
@@ -129,7 +141,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
       <td data-label="Underground line">Piccadilly</td>
       <td data-label="Typical crowding">5/5</td>
       <td data-label="Comfort">2/5</td>
-      <td data-label="Air-conditioning">Existing fleet: no. New fleet: yes</td>
+      <td data-label="Air-conditioning">No; new trains from 2027 will have it</td>
       <td data-label="Major visitor attractions">
         <ul class="attractions-list">
           <li>V&amp;A South Kensington &mdash; South Kensington</li>
@@ -138,7 +150,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
         </ul>
       </td>
       <td data-label="Visitor likelihood">Very likely &mdash; Heathrow, the Museum Quarter and the West End.</td>
-      <td data-label="Useful to know">Direct to Heathrow but awkward with luggage at busy times. Air-conditioned replacement trains are expected between December 2026 and June 2027, according to TfL.</td>
+      <td data-label="Useful to know">Direct to Heathrow but awkward with luggage at busy times. The first air-conditioned replacement trains are due by June 2027.</td>
     </tr>
     <tr>
       <td data-label="Underground line">Jubilee</td>
@@ -286,7 +298,7 @@ All 11 Tube lines are rated below; tap any line to open it. Check the platform d
   </tbody>
 </table>
 
-The Circle, District, Hammersmith & City and Metropolitan lines use modern S-stock trains with walk-through carriages and air-conditioning. The deep-level lines generally use forced ventilation, not passenger air-conditioning. The Piccadilly line's air-conditioned replacement trains are expected by June 2027; until they arrive, the line runs its 1973 trains, which have no air-conditioning.
+The Circle, District, Hammersmith & City and Metropolitan lines use modern S-stock trains with walk-through carriages and air-conditioning. The deep-level lines generally use forced ventilation, not passenger air-conditioning. The Piccadilly line's first air-conditioned trains are due by June 2027, with the rest arriving over the following years; until then the line runs its 1973 trains, which have no air-conditioning.
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="london-tube-and-rail-lines-guide-london-classics" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="170451,21253,399163"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
@@ -316,7 +328,7 @@ Most DLR stations do not have ticket gates. Instead, tap your Oyster card, conta
 
 <h4>Attractions and areas</h4>
 
-<table class="line-attractions"><thead><tr><th>Attraction / area</th><th>Station</th><th>Best exit</th></tr></thead><tbody><tr><td>Tower of London and Tower Bridge</td><td>Tower Gateway</td><td>Main exit; around three minutes' walk to Tower Hill</td></tr><tr><td>Cutty Sark, National Maritime Museum, Greenwich Market and Greenwich Park (the Royal Observatory is closed from 2 November 2026)</td><td>Cutty Sark for Maritime Greenwich</td><td>Main street exit onto Cutty Sark Gardens / Greenwich Church Street</td></tr><tr><td>ExCeL London</td><td>Custom House</td><td>Direct covered walkway into the main entrance</td></tr><tr><td>ABBA Voyage / ABBA Arena</td><td>Pudding Mill Lane</td><td>Single exit directly opposite the arena entrance</td></tr><tr><td>London City Airport terminal</td><td>London City Airport</td><td>Escalators lead directly into the check-in hall</td></tr></tbody></table>
+<table class="line-attractions"><thead><tr><th>Attraction / area</th><th>Station</th><th>Best exit</th></tr></thead><tbody><tr><td>Tower of London and Tower Bridge</td><td>Tower Gateway</td><td>Main exit; around three minutes' walk to Tower Hill</td></tr><tr><td>Cutty Sark, National Maritime Museum, Greenwich Market and Greenwich Park (the Royal Observatory is closed for building work)</td><td>Cutty Sark for Maritime Greenwich</td><td>Main street exit onto Cutty Sark Gardens / Greenwich Church Street</td></tr><tr><td>ExCeL London</td><td>Custom House</td><td>Direct covered walkway into the main entrance</td></tr><tr><td>ABBA Voyage / ABBA Arena</td><td>Pudding Mill Lane</td><td>Single exit directly opposite the arena entrance</td></tr><tr><td>London City Airport terminal</td><td>London City Airport</td><td>Escalators lead directly into the check-in hall</td></tr></tbody></table>
 
 Services around Canary Wharf are busier at commuter times. Every DLR station is step-free from street to platform. The front seats give a driver's-eye view when free.
 
