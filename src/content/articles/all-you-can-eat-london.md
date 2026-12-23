@@ -503,7 +503,9 @@ Button: Visit the website | https://rodiziorico.com/rodizio-rico-london.html
 
 *Rodizio Rico at The O2. Photo: [Andy Martin](https://maps.google.com/maps/contrib/101832575045909613341) on Google Maps.*
 
-[Grilled meats carved at the table](https://rodiziorico.com/rodizio-rico-london.html) plus a hot dish and salad buffet. A December price list runs until 26 December 2026, with a one-price dinner of £39.10 (£44.10 with dessert) every day.
+[Grilled meats carved at the table](https://rodiziorico.com/rodizio-rico-london.html) plus a hot dish and salad buffet.
+
+A December price list runs until 26 December 2026, with a one-price dinner of £39.10 (£44.10 with dessert) every day. {until=2026-12-26}
 
 ### Fogo de Chão, Bishopsgate
 

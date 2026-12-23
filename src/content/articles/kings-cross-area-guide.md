@@ -272,7 +272,7 @@ Rack after rack of hand-picked vintage clothing from around the world. Bring you
 
 *Lewis Cubitt Square, a short walk north · [Lightroom](https://lightroom.uk/)*
 
-A four-storey room of floor-to-ceiling projection and sound, designed by Haworth Tompkins as a sister venue to the Bridge Theatre. **David Bowie: You're Not Alone** runs until 10 January 2027. The venue closes from 11 to 25 January, and a Henri Matisse show opens on 27 January. The foyer café-bar is run with St. John. Our [immersive experiences guide](/articles/immersive-experiences-london/) has the ticket prices.
+A four-storey room of floor-to-ceiling projection and sound, designed by Haworth Tompkins as a sister venue to the Bridge Theatre. **David Bowie: You're Not Alone** runs to 10 April 2027, the Aardman show **Larger Than Life** to 21 February, and a Henri Matisse show opens on 27 January. The foyer café-bar is run with St. John. Our [immersive experiences guide](/articles/immersive-experiences-london/) has the ticket prices.
 
 ## Where to eat and drink
 

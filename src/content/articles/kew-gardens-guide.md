@@ -219,7 +219,9 @@ Accessibility differs between them: the Temperate House and Alpine House take wh
 | :--- | :--- | :--- | :--- |
 | **To 3 January 2027** | 10am | **2.30pm** | 3.15pm |
 
-The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027. Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13 November 2026 to 3 January 2027, 4.20pm to 10pm, with tickets from £25.50 sold separately from daytime admission; our [Christmas at Kew guide](/articles/christmas-at-kew/) has the last-entry times by gate and the transport.
+The glasshouses and the Treetop Walkway close at 3pm (Walkway last entry 2.45pm). The Princess of Wales Conservatory is closed from 4 January to 4 February 2027.
+
+Christmas at Kew, a ticketed evening light trail, runs on selected dates from 13 November 2026 to 3 January 2027, 4.20pm to 10pm, with tickets from £25.50 sold separately from daytime admission; our [Christmas at Kew guide](/articles/christmas-at-kew/) has the last-entry times by gate and the transport. {until=2027-01-03}
 
 > ⚠️ **Winter hours are short.** To 3 January 2027, last entry is 2.30pm and the gates close at 3.15pm. Lion Gate is also weekends-only throughout.
 

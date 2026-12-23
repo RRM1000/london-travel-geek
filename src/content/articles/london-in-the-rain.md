@@ -85,7 +85,7 @@ The **British Library's Treasures Gallery** is free and holds Magna Carta, the L
 
 *The King's Library tower, British Library.*
 
-**Lightroom**, a purpose-built 360-degree projection room, shows *David Bowie: You're Not Alone* until 10 January 2027, alongside the Aardman show *Larger Than Life: Starring Wallace & Gromit, Shaun and More*, which runs until 4 January 2027; both are covered in our [immersive experiences guide](/articles/immersive-experiences-london/). **Word on the Water**, the canal-boat bookshop moored at Granary Square, has a wood stove and a roof.
+**Lightroom**, a purpose-built 360-degree projection room, shows *David Bowie: You're Not Alone* to 10 April 2027, alongside the Aardman show *Larger Than Life: Starring Wallace & Gromit, Shaun and More*, which runs to 21 February 2027; both are covered in our [immersive experiences guide](/articles/immersive-experiences-london/). **Word on the Water**, the canal-boat bookshop moored at Granary Square, has a wood stove and a roof.
 
 ### The West End: Covent Garden, Soho and the theatre district
 

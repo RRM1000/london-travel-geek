@@ -237,7 +237,7 @@ The other genuine location is the Bodleian's **Divinity School**, which the libr
 
 ### The Bodleian: free courtyard, paid interiors
 
-**You can walk into the Old Schools Quadrangle for free** whenever the gates are open, and into Blackwell Hall in the Weston Library for the free exhibitions; *Wonder of Birds* runs to 3 January 2027.
+**You can walk into the Old Schools Quadrangle for free** whenever the gates are open, and into Blackwell Hall in the Weston Library for the free exhibitions.
 
 Everything else is ticketed:
 

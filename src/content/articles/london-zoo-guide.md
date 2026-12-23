@@ -46,7 +46,7 @@ faq:
 > - **Winter hours:** **10am to 4pm, last entry 3pm**, until 12 February 2027.
 > - **Don't miss:** Land of the Lions, Gorilla Kingdom, Tiger Territory, Penguin Beach and the walk-through Rainforest Life. The daily talks run from 10.45am to 3.30pm; the gibbons eat breakfast at the first and the penguins are fed at the last.
 > - **Getting there:** Camden Town is a 16-minute walk; the **274 bus** stops outside on Prince Albert Road.
-> - **Christmas:** The Magic of Christmas runs **21 November 2026 to 3 January 2027**; Meet Santa is a separate ticket from **£19.50 a child**.
+> - **Christmas:** The Magic of Christmas runs **21 November 2026 to 3 January 2027**; Meet Santa is a separate ticket from **£19.50 a child**. {until=2027-01-03}
 
 ---
 
@@ -186,7 +186,7 @@ The talks run from 10.45am to 3.30pm, so seeing most of them fills a day. A **mu
 
 ## Christmas 2026
 
-**The Magic of Christmas** runs from **21 November 2026 to 3 January 2027**. A Christmas forest leads to a North Pole HQ with letter-writing to Santa and cracker-making, and the keepers give festive versions of their talks. On peak days (21, 22, 28 and 29 November, 5 and 6 December, and 12 to 24 December), there are elf game shows at 11am, 2pm and 3pm, Mrs Claus storytime, live Christmas music at lunch and Santa's "Santa-Mobile" through the zoo at about 12.30pm and 1.30pm.
+**The Magic of Christmas** runs from **21 November 2026 to 3 January 2027**. A Christmas forest leads to a North Pole HQ with letter-writing to Santa and cracker-making, and the keepers give festive versions of their talks. On peak days (21, 22, 28 and 29 November, 5 and 6 December, and 12 to 24 December), there are elf game shows at 11am, 2pm and 3pm, Mrs Claus storytime, live Christmas music at lunch and Santa's "Santa-Mobile" through the zoo at about 12.30pm and 1.30pm. {until=2027-01-03}
 
 **Meet Santa** is a separate ticket on top of zoo entry:
 

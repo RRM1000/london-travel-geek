@@ -101,7 +101,7 @@ There is also a Winter Birds of Prey show. **The Castle Dungeon** is the extra-c
 
 ## Christmas at the Castle
 
-From **21 November 2026 to 3 January 2027** the castle runs an ice rink (from £8), the evening Light Trail (from £17, over half a million lights across the grounds) and Stories with Santa (castle entry with Santa from £29). A Castle and Ice Skating or Castle and Light Trail upgrade is from £10 a person.
+From **21 November 2026 to 3 January 2027** the castle runs an ice rink (from £8), the evening Light Trail (from £17, over half a million lights across the grounds) and Stories with Santa (castle entry with Santa from £29). A Castle and Ice Skating or Castle and Light Trail upgrade is from £10 a person. {until=2027-01-03}
 
 ## What people get wrong
 

@@ -45,7 +45,7 @@ faq:
 > - **Free to enter:** both turbine halls, more than 50 places to eat and drink, the shops and the riverside. Open **10:00 to 20:00 Monday to Saturday, 12:00 to 18:00 on Sunday**.
 > - **The Chimney Lift** takes you 109 metres up the north-west chimney: **from £16 online** for adults against £24 on the day, **from £12** for children. Allow 45 to 50 minutes. [Book on the Chimney Lift's site](https://thechimneylift.co.uk/tickets/) or <a href="https://www.getyourguide.com/activity/-t517553?partner_id=WWP7I0R&amp;cmp=battersea-power-station-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">book on GetYourGuide</a>.
 > - **Explore it in 3D:** the [3D map below](#explore-it-in-3d) shows the building, the chimneys and the lift.
-> - **Winter 2026–27:** the Glide ice rink on the riverbank until 3 January 2027, Santa's Workshop until 24 December, and Christmas huts in Malaysia Square until 3 January.
+> - **Winter 2026–27:** the Glide ice rink on the riverbank until 3 January 2027, Santa's Workshop until 24 December, and Christmas huts in Malaysia Square until 3 January. {until=2027-01-03}
 > - **Getting there:** Battersea Power Station station on the Northern line (Charing Cross branch), or the river bus to Battersea Power Station Pier.
 > - **Next door:** Arches Lane under the railway, the Circus West Village riverside, and Battersea Park about ten minutes' walk west.
 
@@ -178,13 +178,13 @@ The Power Station lists more than 50 places to eat and drink. These are the ones
 
 | Event | Dates | Where and what |
 |---|---|---|
-| [Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/) | Until 3 January 2027 | Three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). |
+| [Glide](https://batterseapowerstation.co.uk/events/glide-at-battersea-power-station/) | Until 3 January 2027 | Three ice rinks and a 200-metre skate trail on the riverbank, with fairground rides and igloos. Rink times and prices are in our [ice skating guide](/articles/ice-skating-london/). {until=2027-01-03} |
 | [Santa's Workshop](https://batterseapowerstation.co.uk/events/santas-workshop-at-battersea-power-station/) | Until 24 December | Check in on the Upper Ground Floor of Turbine Hall A, outside Starbucks. |
 | Curated Makers Christmas Market | Until 22 December | Stalls from independent makers. |
 | London Children's Ballet: The Nutcracker | 5 to 13 December | The company's Christmas production. |
 | Baubles on Battersea | Until 24 December | Projections on the building. |
-| Winter Warmers | Until 3 January 2027 | Food and drink huts in Malaysia Square. |
-| Horrible Histories Live at the Museum | Until 3 January 2027 | At NEON, 2 Circus Road East. |
+| Winter Warmers | Until 3 January 2027 | Food and drink huts in Malaysia Square. {until=2027-01-03} |
+| Horrible Histories Live at the Museum | Until 3 January 2027 | At NEON, 2 Circus Road East. {until=2027-01-03} |
 | New Year's Eve | 31 December | Control Room B's Silent Disco Ball and Joia's Cirque de JOIA party. |
 
 ![A Christmas tree with red, gold and silver baubles at the foot of the Power Station's brick towers and two chimneys](../../assets/articles/battersea-power-station/christmas-tree.jpg)

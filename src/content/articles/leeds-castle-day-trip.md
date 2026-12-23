@@ -127,7 +127,9 @@ Admission covers the Castle, the gardens and about 500 acres of grounds. Inside,
 
 ## Christmas and winter events
 
-**Wallace & Gromit: A Cracking Christmas Caper** runs from 21 November 2026 to 3 January 2027 and is included with an admission ticket, as is the February half term from 13 to 21 February 2027. **Christmas Lights at Leeds Castle** runs from 20 November to 3 January as an evening event with its own tickets. Father Christmas visits from 21 November to 24 December, and a Christmas afternoon tea runs from 21 November to 3 January.
+**Wallace & Gromit: A Cracking Christmas Caper** runs from 21 November 2026 to 3 January 2027 and is included with an admission ticket. **Christmas Lights at Leeds Castle** runs from 20 November to 3 January as an evening event with its own tickets. Father Christmas visits from 21 November to 24 December, and a Christmas afternoon tea runs from 21 November to 3 January. {until=2027-01-03}
+
+The February half-term event, 13 to 21 February 2027, is included with an admission ticket.
 
 ## What people get wrong
 

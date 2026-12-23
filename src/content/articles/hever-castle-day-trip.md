@@ -53,7 +53,7 @@ Note: Tour prices in December 2026. The castle ticket is the autumn 2026 online 
 | March to October 2027, daily | 10:30 | 12:00 | 16:30 / 17:00 |
 | October to November 2027, daily | 10:30 | 12:00 | 15:00 / 15:30 |
 
-The Christmas event runs from 20 November 2026 to 2 January 2027 with its own tickets and times, and the daily 2027 times start in February. Hever says the castle is usually busiest in the morning and early afternoon, and recommends at least an hour for it. Until 30 November 2026 the castle and gardens are closed on Mondays and Tuesdays.
+The Christmas event runs from 20 November 2026 to 2 January 2027 with its own tickets and times, and the daily 2027 times start in February. Hever says the castle is usually busiest in the morning and early afternoon, and recommends at least an hour for it.
 
 ## Tickets
 

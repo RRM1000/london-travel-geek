@@ -197,7 +197,7 @@ For a West End base, [Strand Palace](hotel:strand-palace) has nearly 800 rooms o
 
 ### PDC World Darts Championship — to Sunday 3 January
 
-**The Paddy Power World Darts Championship ends on 3 January 2027 at Alexandra Palace, in the Great Hall for the first time.** Tickets have sold out, though a small number may be released nearer the time. Details and the release alert are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/).
+**The Paddy Power World Darts Championship ends on 3 January 2027 at Alexandra Palace, in the Great Hall for the first time.** Tickets have sold out, though a small number may be released nearer the time. Details and the release alert are on [Alexandra Palace's page](https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/). {until=2027-01-03}
 
 ### Masters snooker — Alexandra Palace, 10 to 17 January
 

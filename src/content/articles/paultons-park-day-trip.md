@@ -189,7 +189,7 @@ Across 2025, queue-times.com, which logs each park's official wait times, record
 
 **Halloween Spooktacular ran from 9 October to 2 November 2026**, included in the normal ticket. It was pitched at families rather than scare fans: Peppa and George in Halloween costumes, The Great Halloween Mystery show, the Ghostly Manor dark ride, and Viking characters, magic and storytelling in Valgard from 15:00, with a fire show on selected dates. Our [Halloween in London guide](/articles/halloween-london/) covers the scare events closer to town.
 
-**A Celebration of Christmas runs on the dates in the opening table, 5 December 2026 to 3 January 2027.** Peppa Pig World, Valgard, Tornado Springs and Lost Kingdom's rides run; Edge, Cat-O-Pillar, the water rides and a few others close for winter maintenance. Santa's Storytime runs until 24 December, and Santa's Grotto is an extra booked with your ticket before the day. More festive days out are in our [Christmas in London guide](/articles/christmas-in-london/).
+**A Celebration of Christmas runs on the dates in the opening table, 5 December 2026 to 3 January 2027.** Peppa Pig World, Valgard, Tornado Springs and Lost Kingdom's rides run; Edge, Cat-O-Pillar, the water rides and a few others close for winter maintenance. Santa's Storytime runs until 24 December, and Santa's Grotto is an extra booked with your ticket before the day. More festive days out are in our [Christmas in London guide](/articles/christmas-in-london/). {until=2027-01-03}
 
 ## Staying over
 

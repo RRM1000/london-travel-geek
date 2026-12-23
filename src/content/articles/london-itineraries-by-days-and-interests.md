@@ -128,7 +128,7 @@ A good arrival day: drop the bag, have a full meal, walk one riverside stretch i
 | --- | --- | --- |
 | **Until summer 2027** | Buckingham Palace's State Rooms are closed to visitors; they reopen on 8 July 2027 | The summer-only sight is not an option on a winter trip |
 | **From 25 October 2026** | The clocks went back; sunset moved from about 5.50pm to 4.48pm overnight | Every outdoor plan loses its last hour. Move the viewpoint earlier |
-| **From 12 November 2026 to 3 January 2027** | Kew closes at **3.15pm**, last entry 2.30pm | Kew plus anything else in one day stops working |
+| **From 12 November 2026 to 3 January 2027** | Kew closes at **3.15pm**, last entry 2.30pm | Kew plus anything else in one day stops working {until=2027-01-03} |
 | **Mid-December** | Under 8 hours of daylight — sunrise about 7.57am, sunset about 3.53pm | Two outdoor things a day, not three |
 | **25 December** | TfL runs no service at all: no Tube, bus, Overground, DLR, Elizabeth line, tram or river boat | Everything has to be walkable from your room |
 

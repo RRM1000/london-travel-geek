@@ -120,7 +120,7 @@ Ham House stood in for **Bridgerton House, Penwood House and Benedict Bridgerton
 ![Ham House in Richmond, a red-brick Jacobean mansion with tall chimneys, seen across the garden lawn and its reclining stone statue](../../assets/articles/bridgerton-london/ham-house-richmond.jpg)
 *Ham House, Richmond.*
 
-**Ham Street, Ham, Richmond, Surrey, TW10 7RS.** **Garden 10am–4pm in November; Christmas at Ham House runs 28 November 2026 to 3 January 2027.** No pre-booking for the garden — go to Visitor Reception on arrival. **Adult £18.00 (£19.80 with Gift Aid), child (5–17) £9.00, family (2 adults + up to 3 children) £45.00.** National Trust members go free.
+**Ham Street, Ham, Richmond, Surrey, TW10 7RS.** **Christmas at Ham House runs to 3 January 2027.** No pre-booking for the garden — go to Visitor Reception on arrival. **Adult £18.00 (£19.80 with Gift Aid), child (5–17) £9.00, family (2 adults + up to 3 children) £45.00.** National Trust members go free.
 
 ### Osterley Park and House, Isleworth
 

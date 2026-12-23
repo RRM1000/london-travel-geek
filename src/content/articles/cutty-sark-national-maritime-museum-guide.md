@@ -158,7 +158,7 @@ The museum is free and does not need booking. RMG describes it as the largest mu
 
 | What | When | Price |
 | :--- | :--- | :--- |
-| **Windrush Food Culture** | Daily until 3 January 2027 | Free |
+| **Windrush Food Culture** | Daily until 3 January 2027 | Free {until=2027-01-03} |
 | **ZWO Astronomy Photographer of the Year 18** | Open daily; opened 18 September 2026 | Adult £12, child £6, student £9; free for Members |
 | **Astronomers Take Over** | Dates and times vary; 10am to 5pm | Experience plus planetarium £18 adult, £16 child; experience only £8 |
 | **Unboxing the Universe** (science theatre show) | Saturday 12 and Sunday 13 December | £8 |

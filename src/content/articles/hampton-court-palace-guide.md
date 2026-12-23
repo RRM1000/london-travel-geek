@@ -159,7 +159,7 @@ The vine is harvested every **September**, and the grapes (an average crop of ar
 
 ## Christmas at Hampton Court
 
-**The Winter Palace**, an immersive Christmas walkthrough themed around mythical creatures, runs **28 November 2026 – 3 January 2027** and is included in admission at the Winter Palace prices above. Historic Royal Palaces members get in free with pre-booking. On 9–11, 16–17 and 19–30 December the palace stays open until 7.30pm for it.
+**The Winter Palace**, an immersive Christmas walkthrough themed around mythical creatures, runs **28 November 2026 – 3 January 2027** and is included in admission at the Winter Palace prices above. Historic Royal Palaces members get in free with pre-booking. On 9–11, 16–17 and 19–30 December the palace stays open until 7.30pm for it. {until=2027-01-03}
 
 > ⚠️ **The ice rink is a separate ticket from palace admission.** It runs on the East Front lawn from **20 November 2026 to 3 January 2027** (closed Christmas Day), 10am to 8pm daily in 45-minute sessions. Adult tickets are **£19.50 off-peak / £21.50 peak**, child (3–12) £14.50/£16.00, and a family ticket for four is £59.50/£65.50. Book through the [rink's own site](https://hamptoncourtpalaceicerink.co.uk/); a palace ticket does not include skating, and a rink ticket does not include the palace.
 

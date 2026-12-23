@@ -197,7 +197,7 @@ Billed by its operator, Wake The Tiger, as Europe's largest immersive art experi
 
 ### Larger Than Life: Starring Wallace & Gromit, Shaun and More: Lightroom, King's Cross, from 14 October
 
-A new Aardman show on Lightroom's walls, booking to **4 January 2027**. It runs about 50 minutes on a loop, in half-hour entry slots; adults from **£25**, students and under-18s from **£15**. Book on [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1JAP4-TICKETMASTER/). Both this and Absurd City are in our [immersive experiences guide](/articles/immersive-experiences-london/).
+A new Aardman show on Lightroom's walls, booking to **21 February 2027**. It runs about 50 minutes on a loop, in half-hour entry slots; adults from **£25**, students and under-18s from **£15**. Book on [Ticketmaster](https://attractions.ticketmaster.co.uk/book/1JAP4-TICKETMASTER/). Both this and Absurd City are in our [immersive experiences guide](/articles/immersive-experiences-london/).
 
 ### Blue Note London
 

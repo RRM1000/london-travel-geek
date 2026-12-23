@@ -178,7 +178,7 @@ The **Christmas Shop** is on the fourth floor, with the Food Hall, where you can
 | :--- | :--- | :--- |
 | **[Gift Curators](https://www.libertylondon.com/uk/department/our-store/experiences/book-liberty-gift-curator-in-store/)**: a booked one-hour session in the Gift Consultation Suite, where Liberty staff pick gifts for your list | Since 5 November | 4 |
 | **Roxy Wraps**: hand wrapping with your name or a message foil-printed on the ribbon, from £13 | Store hours | 4 |
-| **Moët & Chandon Bow Atelier** | Until 3 January 2027 | 4 |
+| **Moët & Chandon Bow Atelier** | Until 3 January 2027 | 4 {until=2027-01-03} |
 | **London Gay Men's Chorus**, free | Sunday 13 December, 1pm–3pm | Central Atrium, G |
 
 *From [Liberty's Christmas events page](https://www.libertylondon.com/uk/department/our-store/event-hub/christmas-events/), 7 December 2026.*
