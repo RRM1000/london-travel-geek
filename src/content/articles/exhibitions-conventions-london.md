@@ -6,7 +6,7 @@ heroImage: "../../assets/articles/exhibitions-conventions-london/excel-london.jp
 heroImageAlt: "Visitors queuing beside the Royal Victoria Dock outside ExCeL London, with dockside cranes, moored boats and a large screen advertising a show at the entrance"
 publishedAt: 2026-06-17
 updatedAt: 2026-12-23
-reviewBy: 2027-02-01
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -35,18 +35,13 @@ This is a calendar of the exhibitions, conventions, consumer shows and fairs in 
 
 Dates and prices come from each show's own organiser site. A show that sells tiered tickets, such as MCM Comic Con, can have its cheapest tickets gone well before the date below.
 
-### December 2026
+### December 2026 and January 2027
 
 | Show | Venue | Dates | From | What it is |
 | --- | --- | --- | --- | --- |
 | **Wundrful World of Christmas** | ExCeL London | Until 24 Dec | £29.90–£34.90 adult | A timed meet-Santa walk-through for ages 3 to 8, with children from £24.90. [Tickets](https://wundr.seetickets.com/timeslot/wundrful-world-of-christmas). {until=2026-12-24} |
 | **Scrooge: Cirque Extravaganza** | ExCeL London | 23, 24, 27, 28 Dec | Sold in bands | A festive circus and theatre show for families, with a £1,000 cash prize drawn at every performance. [Tickets](https://scroogecirque.com/london). {until=2026-12-28} |
 | **[The Collector's Cabinet](https://www.olympia.co.uk/events/the-collectors-cabinet)** | Olympia London | Until 22 Jan | Free | A light projection on the front of the Grand Hall, every night from 5pm to 10pm. {until=2027-01-22} |
-
-### January 2027
-
-| Show | Venue | Dates | From | What it is |
-| --- | --- | --- | --- | --- |
 | **[Adventure Travel Show](https://www.adventureshow.com/)** | Business Design Centre | 9–10 Jan | £11 in advance, £4 ages 5–15 | Talks and tour companies for trekking, wildlife and overland trips. {until=2027-01-10} |
 | **[London Art Fair](https://www.londonartfair.co.uk/tickets/)** | Business Design Centre | 20–24 Jan, preview 19 Jan | £21.25 for the Wednesday late, £27.75 for a day | Modern and contemporary art from galleries, with talks and tours. {until=2027-01-24} |
 | **[MegaCon Live (London)](https://megaconlive.com/london/)** | ExCeL London | 23–24 Jan | £24 | A film, anime, comics and gaming convention with guests from TV and film. Children aged 10 and under go free. {until=2027-01-24} |
