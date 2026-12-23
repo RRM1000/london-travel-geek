@@ -3,8 +3,8 @@ title: "Royal Academy of Arts: Exhibitions, Tickets, Opening Hours and the Free 
 seoTitle: "Royal Academy of Arts London: Exhibitions, Hours, Tips"
 description: "How to visit the Royal Academy on Piccadilly: Painting the French Riviera, Peggy Guggenheim and Rembrandt dates and prices, the free Fine Rooms, Friday and Saturday lates, and the bag rule."
 publishedAt: 2026-12-08
-updatedAt: 2026-12-08
-reviewBy: 2026-12-27
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites:
   - london
 canonicalSite: london
@@ -29,7 +29,7 @@ faq:
   - q: "Is the Royal Academy of Arts free?"
     a: "Partly. The John Madejski Fine Rooms, the RA Schools show and the selling displays are free with no booking. The main exhibitions are ticketed: Painting the French Riviera is £24 to £26 and Peggy Guggenheim in London is £17. Under-16s go free to every RA exhibition, and visitors aged 25 and under get half-price tickets after a free sign-up."
   - q: "What are the Royal Academy's opening hours?"
-    a: "Closed on Mondays. Tuesday to Thursday and Sunday 10:00 to 18:00, Friday 10:00 to 21:00, and Saturday 10:00 to 21:00 while Painting the French Riviera is on, until 31 January 2027. Last entry is 30 minutes before closing. Over Christmas it is closed 24 to 26 December 2026 and opens 12:00 to 21:00 on 1 January 2027."
+    a: "Closed on Mondays. Tuesday to Thursday and Sunday 10:00 to 18:00, Friday 10:00 to 21:00, and Saturday 10:00 to 21:00 while Painting the French Riviera is on, until 31 January 2027. Last entry is 30 minutes before closing. It closes from 24 to 26 December, and on New Year's Day 2027 it opens from 12:00 to 21:00."
   - q: "What exhibitions are on at the Royal Academy?"
     a: "Painting the French Riviera, 2 October 2026 to 31 January 2027, and Peggy Guggenheim in London, 21 November 2026 to 14 March 2027. Rembrandt: Radical Printmaker follows from 9 April to 19 September 2027, at £17."
   - q: "Can you take a backpack or suitcase into the Royal Academy?"
@@ -41,10 +41,11 @@ faq:
 ---
 
 > 💡 **The Short Version:**
-> - **Closed Mondays.** Open Tuesday to Thursday and Sunday 10:00 to 18:00, and **Friday and Saturday until 21:00**; the Saturday late runs until 31 January 2027. Closed 24 to 26 December 2026; 1 January 2027 is 12:00 to 21:00.
+> - **Closed Mondays.** Open Tuesday to Thursday and Sunday 10:00 to 18:00, and **Friday and Saturday until 21:00**; the Saturday late runs until 31 January 2027.
+> - **Christmas:** closed 24 to 26 December 2026; 1 January 2027 is 12:00 to 21:00. {until=2027-01-01}
 > - **Two paid exhibitions:** *Painting the French Riviera* to 31 January 2027 (£24 to £26) and *Peggy Guggenheim in London* to 14 March 2027 (£17). *Rembrandt: Radical Printmaker* opens on 9 April 2027 (£17).
 > - **Under-16s go free** to every exhibition; 25 and unders pay half price after a free sign-up.
-> - **Free with no booking:** the John Madejski Fine Rooms, the 18th-century state rooms of Burlington House hung with the RA's own collection, 11:00 to 16:00 (until 21:00 on Fridays and Saturdays). They close for maintenance from 4 to 22 January 2027.
+> - **Free with no booking:** the John Madejski Fine Rooms, the 18th-century state rooms of Burlington House hung with the RA's own collection, 11:00 to 16:00 (until 21:00 on Fridays and Saturdays). They are closed for maintenance from 4 to 22 January 2027.
 > - **No backpacks, suitcases or large bags** in the galleries, and the RA will not store them. It is also cashless.
 > - **Enter from Piccadilly.** Burlington Gardens, the back entrance, is closed until autumn 2027.
 
@@ -62,6 +63,7 @@ The Royal Academy was founded in 1768 by 40 artists and architects, with Joshua 
 | **Peggy Guggenheim in London: The Making of a Collector** | 21 November 2026 to 14 March 2027 | Sackler Wing | £17 {until=2027-03-14} |
 | **SEQUENCE**, RA Schools students | 20 November 2026 to 10 January 2027 | Weston Studio | Free, no booking {until=2027-01-10} |
 | **Rembrandt: Radical Printmaker** | 9 April to 19 September 2027 | Sackler Wing | £17, or £19.50 with a donation |
+| **Simone Leigh** | 18 September to 12 December 2027 | See the exhibition page | Not on sale yet |
 
 Tickets are sold on each [exhibition page](https://www.royalacademy.org.uk/exhibitions-and-events). Under-16s go free to all RA exhibitions. Visitors aged 25 and under get half-price tickets to every exhibition once they sign up online, which is free. Disabled visitors pay a reduced rate and a companion or carer goes free: book one concession ticket and one free companion ticket. Friends of the RA go free to both current exhibitions and can bring a family member as a guest.
 
@@ -105,7 +107,7 @@ The **John Madejski Fine Rooms** are the historic state rooms at the heart of Bu
 ## Opening hours and getting in
 
 - **Galleries:** closed Mondays. Tuesday to Thursday and Sunday 10:00 to 18:00; Friday and Saturday 10:00 to 21:00. Last entry is 30 minutes before closing. The Saturday late is tied to *Painting the French Riviera* and runs until 31 January 2027.
-- **Christmas:** closed 24, 25 and 26 December 2026; open 27 to 31 December; 1 January 2027 is 12:00 to 21:00. Normal hours resume on 2 January 2027.
+- **Christmas:** closed 24, 25 and 26 December 2026; open 27 to 31 December; 1 January 2027 is 12:00 to 21:00. Normal hours resume on 2 January 2027. {until=2027-01-01}
 - **Entrance:** the gateway on Piccadilly into the Burlington House courtyard, for the Main Galleries, the Sackler Wing and the Fine Rooms. **6 Burlington Gardens**, at the back, is closed until autumn 2027 while the RA rebuilds its Collection Gallery there, and there is no way through from Burlington House.
 - **Security:** every visitor is checked on arrival.
 
