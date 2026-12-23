@@ -115,7 +115,7 @@
   "recentlyDone": [
     {
       "date": "2026-12-23",
-      "what": "LIVE: the London Travel Geek redesign, the venue cards, 22 new guides and a full seasonal check (commit 5b1a56ae). Christmas, January, transport, attraction and restaurant pages were checked against the operators' own sites. Planque and E5 Bakehouse came off the guides, the Blenheim Palace light trail went on, and 607 First Table deals now say the booking fee comes back as account credit. scripts/db/sync-facts-lines.mjs can take a whole facts line from the database."
+      "what": "LIVE: the London Travel Geek redesign, the venue cards, 23 new guides and a full seasonal check (commit 5b1a56ae). Christmas, January, transport, attraction and restaurant pages were checked against the operators' own sites. Planque and E5 Bakehouse came off the guides, the Blenheim Palace light trail went on, and 607 First Table deals now say the booking fee comes back as account credit. scripts/db/sync-facts-lines.mjs can take a whole facts line from the database."
     },
     {
       "date": "2026-12-22",
