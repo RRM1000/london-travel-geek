@@ -5,8 +5,8 @@ description: "Gringotts is a working high commission, Sherlock's flat is on the 
 heroImage: "../../assets/articles/best-london-markets/leadenhall-market.jpg"
 heroImageAlt: "The cream, maroon and green painted ironwork of Leadenhall Market's arcade under its glass roof, with shopfronts and lanterns down both sides"
 publishedAt: 2026-06-24
-updatedAt: 2026-12-21
-reviewBy: 2026-12-21
+updatedAt: 2026-12-23
+reviewBy: 2027-03-21
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -157,7 +157,7 @@ Bond's Shanghai hotel pool was filmed **at the riverside hotel at 46 Westferry C
 
 Bond drives a **tank through St Petersburg** in **GoldenEye (1995)** — in a courtyard three minutes' walk from Waterloo Bridge. The neoclassical facades passed for Russian imperial architecture.
 
-**The courtyard is free and open daily**: fifty-five fountains you can walk through in summer, and an ice rink from 11 November 2026 to 10 January 2027. Exhibitions inside are ticketed and separate.
+**The courtyard is free and open daily**: fifty-five fountains you can walk through in summer, and an ice rink in winter. Exhibitions inside are ticketed and separate.
 
 **Strand WC2R 1LA**, with Temple two minutes away and Covent Garden five, and the river terrace at the back is also free.
 
@@ -509,7 +509,7 @@ Only if you come across one. Nobody publishes a schedule of London shoots with a
 
 ### The one official feed
 
-Film London, the capital's film agency, posts a monthly "What's On Screen and Filming" roundup on its [news pages](https://filmlondon.org.uk/latest). It names the productions filming in London that month, such as Bridgerton series five and the second series of HBO's Harry Potter in October 2026, and sometimes a borough. It gives no dates and no streets.
+Film London, the capital's film agency, posts a monthly "What's On Screen and Filming" roundup on its [news pages](https://filmlondon.org.uk/latest). It names the productions filming in London that month, such as the third series of Mobland in December 2026, and sometimes a borough. It gives no dates and no streets.
 
 Spotlight and Screen Daily list productions the same way, by title.
 

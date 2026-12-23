@@ -5,8 +5,8 @@ description: "A numbered route past eleven original Banksys still standing in Lo
 heroImage: "../../assets/articles/banksy-walk-london/blind-patriotism-waterloo-place.jpg"
 heroImageAlt: "Banksy's Blind Patriotism statue on its plinth on Waterloo Place, a flag blowing across the figure's face, with a crowd photographing it from behind green barriers"
 publishedAt: 2026-09-14
-updatedAt: 2026-12-07
-reviewBy: 2026-12-21
+updatedAt: 2026-12-23
+reviewBy: 2027-03-21
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -27,7 +27,7 @@ faq:
     a: "Some are. The Cannon Street rat is faded, the Pink Car is weathered, and the Stargazing Children at Centre Point has been damaged with paint. The Basquiat pair, the I Love London rat, the Foundry pieces and the Royal Family are in much better condition, and Blind Patriotism is a statue behind fencing rather than paint on a wall. The Michael Caine tribute, painted in December 2026, is the newest, on the wall of a government building."
 ---
 
-**Every stop on this route is a Banksy still in place in 2026.**
+**Every stop on this route is an original Banksy still in place.**
 
 It runs from **Whitehall to Stoke Newington**, past **eleven original Banksys at nine stops**: a December 2026 tribute to Michael Caine, a 2026 statue, a 2025 mural, three rats spanning twenty years, two tributes to Basquiat, two stencils rescued from a demolished nightclub, a pink car in a perspex box, and one of the earliest pieces he painted in London.
 
@@ -174,9 +174,9 @@ It is **small and faded**, with no sign or frame, and easy to walk past, so look
 
 ## The detour: the piranhas at the London Museum
 
-**From 28 November 2026, one of the 2024 animals is back on show.** Banksy's piranhas — a shoal painted on the glass of a City of London police sentry box, so it read as an aquarium — appeared on Ludgate Hill in August 2024 and have been in storage since.
+**One of the 2024 animals is on show indoors.** Banksy's piranhas — a shoal painted on the glass of a City of London police sentry box, so it read as an aquarium — appeared on Ludgate Hill in August 2024 and were later taken into storage.
 
-They are on display at the **new London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 5 and 6.
+They are on display at the **London Museum at Smithfield**, which opened on 28 November 2026. The museum is **free to enter**, and it is about **11 minutes' walk west** of the Basquiat murals, so it slots in between stops 5 and 6.
 
 ![The Victorian market building at Smithfield with its green-domed corner tower, on a clear morning](../../assets/articles/banksy-walk-london/london-museum-smithfield.jpg)
 

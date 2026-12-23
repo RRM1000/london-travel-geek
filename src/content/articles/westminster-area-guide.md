@@ -3,8 +3,8 @@ title: "Westminster Area Guide: Big Ben, the Abbey and Whitehall"
 seoTitle: "Westminster Guide: Big Ben, Westminster Abbey & Timings"
 description: "A complete Westminster guide: the best view of Big Ben, what to book ahead, Abbey opening days, the Churchill War Rooms and how to avoid the worst crowds."
 publishedAt: 2026-08-04
-updatedAt: 2026-12-07
-reviewBy: 2026-12-21
+updatedAt: 2026-12-23
+reviewBy: 2027-03-21
 sites:
   - london
 canonicalSite: london
@@ -135,6 +135,8 @@ The government spine running north from Parliament Square to Trafalgar Square, a
 
 **Horse Guards is the free ceremony**, and in June the parade ground behind it holds [Trooping the Colour](/articles/trooping-the-colour-london/) (12 June in 2027). The full mounted **Changing of the King's Life Guard is at 11am on Monday, Wednesday and Friday** — Tuesday and Thursday get a Patrol instead, around 10.30 to 11.15, and the weekend an 11am inspection. It is far easier to see than the Buckingham Palace version — no crowd barriers, no railings, and you can stand a few feet away.
 
+There is no ceremony at Horse Guards or the Palace on Friday 25 or Saturday 26 December 2026. {until=2026-12-26}
+
 **There is also a free dismounted inspection at 4pm every day**, which takes about ten minutes and draws no crowd at all.
 
 **You can walk straight onto the parade ground**, which is not obvious from the street — go through the archway.
@@ -159,7 +161,7 @@ The ceremonial route to Buckingham Palace, walk it for the park rather than take
 
 **Buckingham Palace State Rooms open only in summer**, roughly July to September, and are ticketed and timed. City Wonders' <a href="https://www.getyourguide.com/activity/-t49917?partner_id=WWP7I0R&amp;cmp=westminster-area-guide" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Buckingham Palace Entry & Changing of the Guard Tour</a> is the ceremony with a guide followed by State Rooms entry, from £72 on GetYourGuide, 4.4 from 2,979 reviews; it runs only during the summer opening, from 9 July in 2027. The **Changing of the Guard at the Palace is free** but the crowd is deep — the Horse Guards version ten minutes away is the better watch.
 
-**The Royal Mews Christmas Shop**, on Buckingham Palace Road, needs no ticket. It is open from 13 November 2026 to 4 January 2027 and closed 24 to 26 December; see our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/).
+**The Royal Mews Christmas Shop**, on Buckingham Palace Road, needs no ticket. It is open until 4 January 2027 and closed 24 to 26 December; see our [gifts and souvenirs guide](/articles/london-gifts-souvenirs/). {until=2027-01-04}
 
 **The park is free and open dawn to midnight.** St James's Park station is at the western end, Charing Cross at the eastern.
 

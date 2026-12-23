@@ -10,7 +10,7 @@ heroImageLicense: "CC BY 2.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by/2.0/"
 publishedAt: 2026-09-03
 updatedAt: 2026-12-21
-reviewBy: 2026-12-21
+reviewBy: 2027-03-21
 sites: [london]
 canonicalSite: london
 category: "Things to do"

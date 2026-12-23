@@ -9,8 +9,8 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:London_-_Albert_Embank
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-06-05
-updatedAt: 2026-12-07
-reviewBy: 2026-12-20
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "London areas"
@@ -24,7 +24,7 @@ faq:
   - q: "Can you go inside the UK Supreme Court, and is it free?"
     a: "Yes to both. The Supreme Court sits on Parliament Square directly opposite the Houses of Parliament, it is free, and it is open to the public Monday to Friday from 9am to 5pm with last entry at 4.30pm. You can sit in on a hearing if one is running, and there is a permanent exhibition on the lower ground floor with a set of ceremonial robes and an exemplification of Magna Carta in modern English. It closes at weekends and on bank holidays."
   - q: "Is Westminster Abbey open on Sundays?"
-    a: "Not to sightseers. The Abbey opens 9.30am to 3.30pm Monday to Friday and 9.30am to 3pm on Saturday; on Sunday it opens for services only, which anyone may attend free of charge. Adult admission is £32, over-65s and students £29, and children aged 6 to 17 are £14."
+    a: "Not to sightseers. The Abbey opens 9.30am to 3.30pm Monday to Friday and 9am to 3pm on Saturday; on Sunday it opens for services only, which anyone may attend free of charge. Adult admission is £32, over-65s and students £29, and children aged 6 to 17 are £14."
   - q: "Where can you watch the Changing of the Guard for free without the crowd?"
     a: "Horse Guards, on Whitehall. The King's Life Guard changes on Horse Guards Parade at 11am on Monday, Wednesday and Friday, with no barriers and a fraction of the audience at the Palace gates. A dismounted inspection at 4pm happens every day of the week."
   - q: "How long does the Westminster walk take?"
@@ -133,7 +133,9 @@ Three things to see:
 
 The coronation church since 1066. Our [Westminster Abbey guide](/articles/westminster-abbey-guide/) covers tickets and the Coronation Chair.
 
-**Open 9.30am to 3.30pm Monday to Friday and 9.30am to 3pm on Saturday.** On **Sunday it opens for services only**. Admission is **£32 adult, £29 for over-65s and students, £14 for children aged 6 to 17**, and under-6s are free. That covers the Cloisters, College Garden, the Chapter House and the Pyx Chamber; **the Queen's Diamond Jubilee Galleries are £5 more** on a timed ticket bought alongside, and free for children.
+**Christmas 2026:** the Abbey is open to sightseers from 10am to 3pm on 26 December, 9.30am to 3.30pm from 28 to 31 December and 10am to 3.30pm on 1 January. {until=2027-01-01}
+
+**Open 9.30am to 3.30pm Monday to Friday and 9am to 3pm on Saturday.** On **Sunday it opens for services only**. Admission is **£32 adult, £29 for over-65s and students, £14 for children aged 6 to 17**, and under-6s are free. That covers the Cloisters, College Garden, the Chapter House and the Pyx Chamber; **the Queen's Diamond Jubilee Galleries are £5 more** on a timed ticket bought alongside, and free for children.
 
 Two ways to pay less:
 
@@ -191,13 +193,15 @@ Out of the Clive Steps, across Horse Guards Road, and into St James's Park. **Pe
 
 Out of the park at the western end, and the Victoria Memorial is in front of you with the Palace behind it.
 
+There is no ceremony at the Palace or Horse Guards on Friday 25 or Saturday 26 December 2026. {until=2026-12-26}
+
 **Changing the King's Guard happens on Monday, Wednesday and Friday**, and not on the other four days. The Household Division's own schedule puts the ceremony **in front of the Palace at 10.45**, running about **45 minutes**, with the soldiers gathering at St James's Palace and Wellington Barracks **from 10am**. On the days when there is no change, **the Guard is inspected by the Captain at 3pm** instead — a much shorter thing, and much less watched.
 
 On **Sunday** the ceremony is the Sunday Parade at **10am**: the Colour is trooped through the Guard while the national anthem plays, then marched back to St James's Palace.
 
 > ⚠️ **It can be cancelled at short notice**, especially in wet weather, and the Household Division says the decision can be made **as late as 10.45 on the day**. Check before you build a morning around it.
 
-**The State Rooms open only in summer.** The 2026 season has ended, and tickets for summer 2027 go on sale in November. Between October and May the Palace opens on selected dates for Exclusive Guided Tours at £100 a head; the East Wing tour runs from 6 November 2026 to 31 January 2027. City Wonders' <a href="https://www.getyourguide.com/activity/-t49917?partner_id=WWP7I0R&amp;cmp=westminster-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Buckingham Palace Entry & Changing of the Guard Tour</a> puts the two together: the ceremony with a guide, then timed entry to the State Rooms with the official audio guide, 2½ hours from the Duke of York Column, from £72 on GetYourGuide and rated 4.4 from 2,979 reviews. It runs only while the State Rooms are open, so not until summer 2027 (the Royal Collection Trust announces the dates in November), and on Tuesday, Thursday and Saturday, when the guard does not change, the first half is a walk round Westminster instead. Everything else about the Palace — the gates, the memorial, the ceremony — is free and needs no ticket at all. Days, times, where to stand and the ticket options are in our [Buckingham Palace and Changing of the Guard guide](/articles/buckingham-palace-changing-of-the-guard-guide/).
+**The State Rooms open only in summer.** In 2027 that is 8 July to 26 September, and tickets are on sale. Between October and May the Palace opens on selected dates for Exclusive Guided Tours at £100 a head; the East Wing tour runs until 31 January 2027. City Wonders' <a href="https://www.getyourguide.com/activity/-t49917?partner_id=WWP7I0R&amp;cmp=westminster-walk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="gyg">Buckingham Palace Entry & Changing of the Guard Tour</a> puts the two together: the ceremony with a guide, then timed entry to the State Rooms with the official audio guide, 2½ hours from the Duke of York Column, from £72 on GetYourGuide and rated 4.4 from 2,979 reviews. It runs only while the State Rooms are open, and on Tuesday, Thursday and Saturday, when the guard does not change, the first half is a walk round Westminster instead. Everything else about the Palace — the gates, the memorial, the ceremony — is free and needs no ticket at all. Days, times, where to stand and the ticket options are in our [Buckingham Palace and Changing of the Guard guide](/articles/buckingham-palace-changing-of-the-guard-guide/).
 
 ## 9. The Mall
 
@@ -236,7 +240,7 @@ Turn off The Mall onto the gravel and you are on **Horse Guards Parade**, which 
 
 **Horse Guards Parade is where [Trooping the Colour](/articles/trooping-the-colour-london/) is held each June**, and the Cenotaph on Whitehall is the setting for Remembrance Sunday; both are in our guide to [seeing the royal family in London](/articles/see-the-royal-family-london/), and our [Remembrance Sunday guide](/articles/remembrance-sunday-london/) covers the service at the Cenotaph.
 
-**Straight across Whitehall is the Banqueting House**, the only surviving fragment of the old Whitehall Palace, with a Rubens ceiling painted for Charles I and the site of his execution in 1649 outside it. After its summer season it opens to the general public only on **Sunday 20 December**. It is **£10 adult and free for children aged 5 to 15**, and pre-booking is recommended. Dates are on the [Banqueting House visiting page](https://www.hrp.org.uk/banqueting-house/visit/).
+**Straight across Whitehall is the Banqueting House**, the only surviving fragment of the old Whitehall Palace, with a Rubens ceiling painted for Charles I and the site of his execution in 1649 outside it. It opens to the general public on selected dates only. It is **£10 adult and free for children aged 5 to 15**, and pre-booking is recommended. Dates are on the [Banqueting House visiting page](https://www.hrp.org.uk/banqueting-house/visit/).
 
 **Next door to the Banqueting House is Gwydyr House**, where Banksy painted his tribute to Michael Caine in December 2026: two CCTV cameras on the brick for eyes, with a nose and a smile sprayed beneath. It is free to see from the pavement. Our guide to [Michael Caine's London](/articles/michael-caine-london/) has the rest of his city.
 

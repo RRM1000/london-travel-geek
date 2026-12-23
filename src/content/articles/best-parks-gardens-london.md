@@ -5,8 +5,8 @@ description: "A Wren church left as a shell and filled with vines, dinosaurs bui
 heroImage: "../../assets/articles/best-parks-gardens-london/greenwich-park-spring.jpg"
 heroImageAlt: "Greenwich Park in spring, the grass slope running down past the Old Royal Naval College to Canary Wharf beyond"
 publishedAt: 2026-09-11
-updatedAt: 2026-11-09
-reviewBy: 2026-12-30
+updatedAt: 2026-12-23
+reviewBy: 2027-01-31
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -338,7 +338,7 @@ The train sheds sit directly behind it. It is stop three of ten on our [King's C
 
 ```venue-card
 Don't miss: The Palm House and the treetop walkway
-Price: £17 online or £20 at the gate until 31 January 2027; £10 online on Tuesdays until 29 December
+Price: £17 online or £20 at the gate until 31 January 2027
 How long: Half a day
 Size: Three hundred acres
 Status: A UNESCO World Heritage Site

@@ -3,8 +3,8 @@ title: "How to Watch a Trial in London: Old Bailey, Supreme Court and Royal Cour
 seoTitle: "Watch a Trial in London: Old Bailey, Hours & Rules"
 description: "How to sit in on a real trial in London for free: what the Old Bailey, Supreme Court, Royal Courts of Justice and magistrates' courts allow, with the ID, phone, bag and age rules for each."
 publishedAt: 2026-12-05
-updatedAt: 2026-12-05
-reviewBy: 2026-12-19
+updatedAt: 2026-12-23
+reviewBy: 2027-03-23
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -34,7 +34,7 @@ faq:
 > - **The [Royal Courts of Justice](#royal-courts-of-justice-the-strand)** on the Strand hear civil cases in a Gothic palace you can walk into.
 > - **Nobody can photograph or record a hearing,** in any court.
 
-*Rules and hours are each court's own, as at 5 December 2026.*
+*Rules and hours are each court's own, as at December 2026.*
 
 ## Which court, at a glance
 
@@ -79,7 +79,7 @@ faq:
 
 **Court times.** Hearings usually run Mondays 11am to 1pm and 2pm to 4pm, and Tuesdays to Fridays 10.30am to 1pm and 2pm to 4pm. Fridays are usually reserved for costs hearings. The list of upcoming cases is on the Court's website, and every hearing is also streamed live.
 
-The Registry is closed for the Christmas vacation and reopens on Monday 4 January 2027. {until=2027-01-03}
+**The Court sits in terms, with gaps between them.** In 2027 they are 11 January to 24 March, 6 April to 28 May, 8 June to 30 July and 1 October to 21 December. The building is closed at weekends and on bank holidays.
 
 **Phones.** You may text or post from the courtroom with your device on silent, but not make or take calls, and laptops are not allowed. Photographs and recordings are banned in the courtroom during a hearing, though you can take photographs in the public areas and the exhibition. Clothing bearing slogans or political statements is not permitted. Security queues are longest between 9.30 and 10.30 and between 13.45 and 14.15.
 
