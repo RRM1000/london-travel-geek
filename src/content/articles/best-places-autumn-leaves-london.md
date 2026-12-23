@@ -1,13 +1,13 @@
 ---
 title: "The Best Places to See Autumn Leaves in London, Cross-Referenced Across Every Major List"
 seoTitle: "Best Places to See Autumn Leaves in London 2026"
-description: "Seven of fifteen independent sources name Richmond Park, Kew closing at 3.15pm through the winter, and Kew's head of tree collections is worried about autumn 2026."
+description: "Seven of fifteen independent sources name Richmond Park, with Kew Gardens second. When the colour peaks, which trees to look for in each park, and how to watch the deer rut."
 heroImage: "../../assets/articles/best-places-autumn-leaves-london/richmond-park-autumn-reflection.jpg"
 heroImageAlt: "A Japanese maple in scarlet and orange reflected in a still pond in Richmond Park"
 publishedAt: 2026-09-16
-updatedAt: 2026-12-04
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-30
+reviewBy: 2027-02-01
 sites: [london]
 canonicalSite: london
 category: "Things to do"
@@ -15,15 +15,15 @@ tags: [autumn, parks, gardens, things to do, outdoors, free things to do]
 draft: false
 faq:
   - q: "When is the best time to see autumn leaves in London?"
-    a: "Most years, colour builds through October and peaks in the last week of October and the first two weeks of November — Kew Gardens names October as the month its whole garden is at its most colourful. 2026 is unusual: the Guardian reported on 1 September that many trees were dropping their leaves early after May's 35C heatwave, and Kew's head of tree collections, Kevin Martin, said he was 'really worried' about autumn 2026."
+    a: "Most years, colour builds through October and peaks in the last week of October and the first two weeks of November — Kew Gardens names October as the month its whole garden is at its most colourful. 2026 was unusual: the Guardian reported on 1 September that many trees were dropping their leaves early after May's 35C heatwave."
   - q: "Where can I see autumn leaves in London for free?"
     a: "Nearly everywhere on this page. Richmond Park, Bushy Park, Hyde Park, Regent's Park, St James's Park, Greenwich Park, Green Park, Hampstead Heath, Kensington Gardens, Victoria Park, Holland Park, Epping Forest and every cemetery here are free, open dawn to dusk or later, and need no ticket. Kew Gardens is the one paid entry among the London parks; Ham House, Osterley's house and garden, Sheffield Park and Westonbirt also charge."
   - q: "Is Kew Gardens worth paying for in autumn?"
-    a: "It has the widest range of autumn colour of anywhere on this list — the Arboretum alone holds 11,000 trees, with more than 2,700 oaks among them, including maples, sweet gums and ginkgoes, plus deciduous conifers few free London parks grow at all, such as swamp cypress and larch. Peak entry (2 September to 31 October 2026) was £25 online or £28 at the gate; off-peak entry from 1 November 2026 to 31 January 2027 is £17 online or £20 at the gate. Every Tuesday from 8 September to 29 December 2026, tickets are £10 online or £11 at the gate."
+    a: "It has the widest range of autumn colour of anywhere on this list — the Arboretum alone holds 11,000 trees, with more than 2,700 oaks among them, including maples, sweet gums and ginkgoes, plus deciduous conifers few free London parks grow at all, such as swamp cypress and larch. In autumn 2026 entry was £25 online or £28 at the gate to 31 October, then £17 online or £20 at the gate from 1 November 2026 to 31 January 2027, so a November visit cost £8 less. Tuesday tickets were £10 online that autumn."
   - q: "Where can I see the deer rut near London in autumn?"
     a: "Richmond Park and Bushy Park, the only two London parks with free-roaming deer — about 950 between them. The rut runs from late September to early November, and BBC News has quoted both parks' own managers warning visitors to keep at least 50 metres back; the Independent has reported real injuries from people getting closer. Both parks are free."
-  - q: "What happens to London's parks when the clocks go back in October 2026?"
-    a: "Closing times follow the daylight, so parks shut much earlier in winter. The clocks go back on the last Sunday of October (25 October in 2026). Kew Gardens' published hours from 12 November 2026 to 3 January 2027 are 10am to 3.15pm, with last entry at 2.30pm, against 10am to 6pm in early autumn."
+  - q: "What happens to London's parks when the clocks go back in October?"
+    a: "Closing times follow the daylight, so parks shut much earlier in winter. The clocks go back on the last Sunday of October, which is 31 October in 2027. Kew Gardens' hours from 12 November 2026 to 3 January 2027 are 10am to 3.15pm, with last entry at 2.30pm, against 10am to 6pm in early autumn."
   - q: "Which London park is named by the most independent sources for autumn?"
     a: "Richmond Park, named by seven of this guide's fifteen independent sources — for the Isabella Plantation's Acer Glade, the wider park's deer and its Tamsin Trail. Kew Gardens is second, with six."
 ---
@@ -31,12 +31,13 @@ faq:
 This guide is about autumn colour: which trees, in which named spot inside each place, and when to go. For London's green spaces more broadly, including the swimming ponds and Richmond Park as a deer park, see our [guide to London's best parks and gardens](/articles/best-parks-gardens-london/).
 
 > 💡 **The Short Version.**
+> - **When:** most years the colour builds through October and peaks from the last week of October to mid-November. By December the branches are bare, so out of season use this page to plan the next one; [spring blossom](/articles/spring-blossom-london/) starts in March.
 > - **The most cited:** **Richmond Park** (seven of 15 sources), for the Isabella Plantation's Acer Glade. Free. It and **Bushy Park** are London's two deer parks, and the rut runs from late September to early November, so keep 50 metres back.
-> - **The widest range of trees:** **Kew Gardens** (six sources), and the only park that charges: £25 to £28 at peak (2 September to 31 October), £17 to £20 off-peak (1 November to 31 January).
+> - **The widest range of trees:** **Kew Gardens** (six sources), and the only park that charges. In autumn 2026 that was £25 to £28 until 31 October, and £17 to £20 from 1 November.
 > - **Central and free:** **St James's Park** (five sources), for the view from the Blue Bridge. Open 5am to midnight.
 > - **Old trees:** **Greenwich Park** (four sources), with 400-year-old chestnuts and a 750-year-old oak. Free, pedestrian gates open from 6am.
 > - **The Broad Walk:** **Regent's Park and Primrose Hill** (four sources), a golden tunnel of trees. Free.
-> - **Before a special trip:** in 2026 many trees dropped leaves early after May's 35C heatwave, the Guardian reported on 1 September, so check a park's own update.
+> - **Before a special trip:** a hot, dry summer brings leaves down early, as it did in 2026, so check a park's own update.
 
 > 📊 **The evidence behind this guide.**
 > **15 independent sources carrying 60 citations** across **28 named places**, of which **11 are named by two or more independent sources.**
@@ -89,15 +90,19 @@ Autumn is also rutting season; see "Richmond and Bushy: the deer rut," below. Pe
 ```venue-card
 Don't miss: Red oaks on the Riverside Walk
 Price: £17 online or £20 at the gate until 31 January 2027
-Cheapest day: Tuesday until 29 December, £10 online or £11 at the gate
-Opening times: 10am to 3.15pm until 3 January, last entry 2.30pm
+Cheapest time: From 1 November, when the off-peak price starts
+Opening times: From 10am; closes 3.15pm to 3 January, 4pm later in January
 Nearest station: Kew Gardens, District line and Overground
 Booking: ticket | Cheaper online than at the gate
 ```
 
 Kew's Arboretum holds 11,000 trees, and the Gardens have more than 2,700 oaks of 112 species. The Independent picks out specifics few visitors find alone: the red oak (*Quercus rubra*) puts on "a flashy show of crimson along the Riverside Walk," and russet-leaved pin oaks (*Quercus palustris*) grow near the Treetop Walkway. The Evening Standard adds Kew's deciduous conifers — golden larch and fiery orange swamp cypress by the lake — which few free London parks grow at all.
 
-The Guardian reported on 1 September 2026 that Kevin Martin, Kew's head of tree collections, was "really worried" about autumn 2026: after May's 35C heatwave the growing season was under stress, and he expected heat and drought to kill trees at Kew and across the south-east. **Peak pricing ran from 2 September to 31 October 2026** (£25 online, £28 at the gate); off-peak pricing applies from 1 November 2026 to 31 January 2027. The Tuesday price began on 8 September 2026. Hours shorten after the clocks go back. The shortest hours run from 12 November 2026 to 3 January 2027, then it is 10am to 4pm in January, 5pm in February and 6pm in March. The Treetop Walkway closes earlier, at 2.30pm in that winter spell. General admission does not include Christmas at Kew.
+**What it costs:** Kew charges by season, and the price drops part-way through the colour. In 2026 the peak price ran from 2 September to 31 October (£25 online, £28 at the gate). The off-peak price, £17 online or £20 at the gate, runs from 1 November 2026 to 31 January 2027.
+
+Tuesday tickets are £10 online until 29 December 2026. {until=2026-12-29}
+
+**When it shuts:** early, once the clocks have gone back. From 12 November 2026 to 3 January 2027 the Gardens are open 10am to 3.15pm, last entry 2.30pm. They then close at 4pm in January, 5pm in February and 6pm in March. For the longest day among the leaves, go before the last Sunday of October. General admission does not include Christmas at Kew.
 
 ### St James's Park — the view from the Blue Bridge
 
@@ -361,23 +366,25 @@ A cobbled mews off Kynance Place, where ivy and Virginia creeper turn into what 
 
 ## When to go
 
-Most years the earliest trees turn from September, most of London peaks in October, and by mid-November it is over for everything except a handful of late colourers. **2026 is not most years.** The Guardian reported on 1 September 2026 that many trees across England were losing their leaves early to cope with the heat, after a May heatwave that reached 35C, and that autumn storms linked to El Niño could hit trees already weakened by heat and drought.
+Most years the earliest trees turn from September, the colour builds through October and peaks around the end of the month, and after mid-November only a handful of late colourers are left. A hot summer changes that: the Guardian reported on 1 September 2026 that many trees across England were losing their leaves early to cope with the heat, after a May heatwave that reached 35C.
 
 | Period | What's happening |
 | --- | --- |
-| **September** | In 2026 the most drought-stressed trees dropped leaves early without full colour, a "false autumn" per Kew. In a normal year the Grass Garden and the first golds and reds are the highlights. |
+| **September** | Kew's Grass Garden and the first golds and reds. After a drought, stressed trees can drop their leaves now without full colour, a "false autumn" per Kew. |
 | **Late September–early November** | The deer rut runs in Richmond and Bushy Parks. |
-| **October** | Kew says autumn leaves are at their most colourful across the Gardens in October. In 2026 different trees were on very different timetables, so there was no clear peak date. |
-| **Last Sunday of October** | Clocks go back at 2am (25 October in 2026). Daylight shortens at once, and Kew's gates shut earlier through the winter: at 3.15pm from 12 November 2026. |
+| **October** | Kew says autumn leaves are at their most colourful across the Gardens in October. |
+| **Last Sunday of October** | Clocks go back at 2am (31 October in 2027). The light goes an hour earlier at once, and Kew's gates shut earlier through the winter. |
 | **November** | Kew names ginkgo, swamp cypress by the Palm House Pond and American smoke-trees near Victoria Gate as at their strongest in November. |
+| **December to February** | The trees are bare. Holland Park, Hampstead Heath and the cemeteries stay open for the walk and the long views. |
+| **March to May** | Blossom, azaleas and bluebells take over: see [spring blossom in London](/articles/spring-blossom-london/). |
 
 <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="3" data-gyg-cmp="best-places-autumn-leaves-london-family-favourites" data-gyg-partner-id="WWP7I0R" data-gyg-tour-ids="174429,174549,174546"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/london-l57/">GetYourGuide</a></span></div>
 
 ## Practical tips
 
-- **Check the park's own update before a special trip.** In a year like 2026, with trees on very different timetables, a plan built around "late October" can be a week too late for some species and too early for others.
+- **Check the park's own update before a special trip.** Species turn at different times, and after a dry summer like 2026's the gap widens: a plan built around "late October" can be a week too late for some trees and too early for others.
 - **Weekday mornings are quietest everywhere on this list.** St James's Park's Blue Bridge, the Isabella Plantation and Kynance Mews all draw a weekend photography crowd; at 8am on a weekday they are usually empty.
-- **Plan visits for the middle of the day** once the clocks go back: from 12 November 2026 Kew's gates shut at 3.15pm, with last entry at 2.30pm.
+- **Plan visits for the middle of the day** once the clocks go back. In December the sun sets just before 4pm, and Kew's last entry is 2.30pm.
 
 ## Just outside London
 
