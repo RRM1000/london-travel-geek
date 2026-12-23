@@ -9,9 +9,9 @@ heroImageSource: "https://commons.wikimedia.org/wiki/File:Din_Tai_Fung_Covent_Ga
 heroImageLicense: "CC BY-SA 4.0"
 heroImageLicenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 publishedAt: 2026-12-13
-updatedAt: 2026-12-21
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-13
-reviewBy: 2026-12-21
+reviewBy: 2027-01-24
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -159,7 +159,11 @@ Booking: easy | Some seats kept for walk-ins
 Button: Book a table | https://bigpennysocial.co.uk/book-now
 ```
 
-A cavernous food hall and bar with big screens, which Londonist and Hot Dinners both list for watching football. It runs family events through the winter: a family Christmas concert, a family disco on New Year's Eve and a Burns Night ceilidh. DesignMyNight singles out the child-sized roasts.
+A cavernous food hall and bar with big screens, which Londonist and Hot Dinners both list for watching football. DesignMyNight singles out the child-sized roasts.
+
+The [family Burns Night ceilidh](https://bigpennysocial.co.uk/whats-on/family-burns-night-ceilidh) is on 23 and 24 January 2027, £8.50 a head. {until=2027-01-24}
+
+The family disco on New Year's Eve runs from 10.30am to 4.30pm, £7 a head. {until=2026-12-31}
 
 ## Poppies
 
