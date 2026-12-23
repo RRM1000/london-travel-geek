@@ -120,6 +120,14 @@ function whenLabel(s: string | null, e: string | null, fri: string): string {
   return `Until ${longDay(end)}`;
 }
 
+/** What a reader has to know before anything else when the weekend takes in Christmas Day or New Year's Day. */
+function holidayNote(fri: string, sun: string): string {
+  const covers = (md: string) => [fri.slice(0, 4), sun.slice(0, 4)].some((y) => `${y}-${md}` >= fri && `${y}-${md}` <= sun);
+  if (covers("12-25")) return "On Christmas Day there are no Tubes, trains or buses, and most museums, markets and restaurants are closed. Check opening hours before you go on Boxing Day too.";
+  if (covers("01-01")) return "Many places open late or close on New Year's Day, so check the hours before you go.";
+  return "";
+}
+
 export async function buildWeekend(query: Query, today: string): Promise<Edition> {
   const fri = fridayOnOrAfter(today), sun = addDays(fri, 2);
   const events = await query(
@@ -232,7 +240,8 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
   const KINDS = [["bottomless"], ["set-menu", "pre-theatre", "meal-deal", "day-deal", "two-for-one"], ["kids-eat-free"]];
   const picks = KINDS.map((types) => weekendDeal.filter((d) => types.includes(String(d.type))))
     .filter((pool) => pool.length).map((pool) => pool[hash(fri) % pool.length]);
-  if (picks.length) {
+  // Restaurant offers mostly stop over Christmas, so that weekend's edition carries none.
+  if (picks.length && !/Christmas Day/.test(holidayNote(fri, sun))) {
     sections.push({
       key: "deal", title: picks.length > 1 ? "Deals this weekend" : "One deal", interests: ["food-markets", "free"],
       items: picks.map((d) => {
@@ -273,7 +282,7 @@ export async function buildWeekend(query: Query, today: string): Promise<Edition
     kind: "weekend", weekOf: fri,
     subject: weekendSubject(sections, fri, sun),
     intro: n
-      ? `${span}: ${weekendCounts(sections, n)}.`
+      ? [`${span}: ${weekendCounts(sections, n)}.`, holidayNote(fri, sun)].filter(Boolean).join(" ")
       : `Nothing on our events list runs from ${span}. The listings page has the full weekend.`,
     sections,
   };
