@@ -5,9 +5,9 @@ description: "Japanese-Italian, Indo-Chinese, Nikkei, Korean-European and Mexica
 heroImage: "../../assets/articles/unusual-restaurants-london/sushisamba.jpg"
 heroImageAlt: "A high dining room on the 38th floor of Heron Tower, with arched bamboo poles and hanging plants overhead, orange velvet banquettes and floor-to-ceiling windows over London"
 publishedAt: 2026-10-07
-updatedAt: 2026-12-04
+updatedAt: 2026-12-23
 lastFullCheck: 2026-12-01
-reviewBy: 2026-12-22
+reviewBy: 2027-03-20
 sites: [london]
 canonicalSite: london
 category: "Food and drink"
@@ -25,7 +25,7 @@ faq:
   - q: "Do I need to book a fusion restaurant in London?"
     a: "For Sollip, yes, and early: tables are released two months ahead on the first of each month. Angelina, Bar des Prés, Chotto Matte and SUSHISAMBA all take online bookings and fill at weekends. Cálong keeps some tables back for walk-ins, Belly takes walk-ins when it has room, and Vegan Yes on Brick Lane runs no online booking at all."
   - q: "Is fusion food in London expensive?"
-    a: "It can be. Sollip's dinner menu is £152 and SUSHISAMBA's set menus start at £95. But Tangra's sharing menu is £32 a head, Bintang's mains are £16 to £19, Fatt Pundit's momos are under £9, and Ayllu's five-course weekday lunch is £29 (not 23 November to 25 December 2026)."
+    a: "It can be. Sollip's dinner menu is £152 and SUSHISAMBA's set menus start at £95. But Tangra's sharing menu is £32 a head, Bintang's mains are £16 to £19, Fatt Pundit's momos are under £9, and Ayllu's five-course weekday lunch is £29."
 ---
 
 **This guide is the narrow version of fusion**: restaurants that put two named cuisines into the same dish and say so on their own menus. A pan-Asian menu with sushi on one page and pad thai on the next is not on it, and the sushi counters are in the [best sushi restaurants guide](/articles/best-sushi-restaurants-london/).
@@ -272,7 +272,9 @@ A Japanese-Peruvian restaurant on the lower level beneath Smith's Bar & Grill in
 
 Start with the raw dishes, which include **bluefin tuna tataki** (£16). The **black cod** comes in orange dashi butter. Tasting menus are for the whole table.
 
-**The weekday lunch does not run from 23 November to 25 December 2026.** There is no sushi between 4pm and 5pm.
+There is no sushi between 4pm and 5pm.
+
+**The £29 weekday lunch is off until 4 January 2027.** {until=2027-01-03}
 
 ### Fan, Notting Hill — Japanese, Peruvian and Cantonese
 
@@ -619,7 +621,7 @@ Off the grill there is also the **Argentine sirloin** (£44); to start, a **ched
 * **Fatt Pundit**, Soho and Covent Garden — momos under £9, a two-course pre-theatre menu £33.50. Cited by 8 sources.
 * **Bombay Chow**, Northwood and Wembley — Indo-Chinese starters from £8.25. Cited by 1 source.
 * **Sucre**, Soho — two courses for **£19.50** at lunch. Cited by 2 sources.
-* **Ayllu**, Paddington — five courses for **£29** at weekday lunch, except 23 November to 25 December 2026. Cited by 1 source.
+* **Ayllu**, Paddington — five courses for **£29** at weekday lunch. Cited by 1 source.
 * **Lunch is the way into the expensive rooms**: £78 at Sollip against £152 at dinner, £29.95 at Chotto Matte, £29.50 at SUSHISAMBA Covent Garden.
 
 ## Late
